@@ -12,6 +12,7 @@ Fees & compounding · what 1% really costs
 Foraging Return Rates
 The Gini coefficient: meaning and calculation
 Explanations of the Great Depression
+The rater effect: part of the rating is the rater
 The imperial examination system (keju)
 Interest rates & bond prices · rates up, prices down
 The Malthusian Trap: Progress Turned into More People
@@ -36,6 +37,7 @@ The Domestication Syndrome
 The tempo effect: postponement lowers period fertility
 Bid shading: from second price to first price
 Comparing Gini coefficients by country
+The halo effect: one impression colours every rating
 Heaps' law: the more you read, the slower new words come
 High Wages, Cheap Energy and Induced Innovation (Allen)
 Loans create deposits
@@ -52,6 +54,7 @@ Duverger's tendency
 Independent Origins of Agriculture
 Indirect reciprocity: how reputation supports cooperation
 The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr)
+Inter-rater reliability: how far two managers agree
 Labour Scarcity and Real Wages
 Phono-semantic compounds: a meaning class and a worn sound hint
 Population momentum: the people already born set the next decades
@@ -76,6 +79,7 @@ The gold standard between the wars
 Redundancy and entropy rate of language
 The median voter theorem
 The Health Cost of Early Farming
+Employee performance: bell curve or long tail
 Preferential attachment and hubs: scale-free networks
 The public goods game: why contributions decline
 Money growth and inflation
@@ -89,6 +93,7 @@ The Condorcet paradox (majority cycles)
 Costly punishment and cooperation
 Dialect continuum: language or dialect
 Diminishing returns on complexity (Tainter)
+Forced ranking and rank and yank
 The friendship paradox: your friends have more friends
 Who wins and loses from inflation
 Intergenerational income mobility
@@ -113,6 +118,7 @@ Interest as the price of time
 The frontier of research on the keju (2026)
 Frontier: bits per second, bits per character
 Spreading on networks: thresholds, hubs and complex contagion
+The Peter principle: the best worker may not be the best manager
 The population frontier (December 2026)
 Reference class forecasting: how similar projects turned out
 The Smoot-Hawley tariff
@@ -127,6 +133,7 @@ What ended the Great Depression: open debates (2026)
 The frontier of language change (2026)
 Loan amortisation and extra payments
 Open questions about online ads (2026)
+The frontier of performance appraisal: what is not known
 Ancient DNA and the Black Death: Open Questions (2026)
 The frontier of project forecasting: what is not known
 Apportionment and the Alabama paradox

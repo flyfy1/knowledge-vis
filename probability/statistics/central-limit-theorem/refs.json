@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "central-limit-theorem",
- "refs": [],
+ "refs": [
+  {
+   "from": "s4e",
+   "to": "why-performance-ratings-go-wrong",
+   "anchor": "ch5"
+  }
+ ],
  "backlinks": [
   {
    "from": "noise-into-pictures",
@@ -177,6 +183,19 @@
     {
      "from": "step5",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "why-performance-ratings-go-wrong",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step2"
+    },
+    {
+     "from": "ch5",
+     "to": "step4"
     }
    ]
   },

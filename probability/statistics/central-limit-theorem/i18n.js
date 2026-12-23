@@ -87,7 +87,7 @@ const STR = {
     s4t: "诚实展览角：磨得慢的，和磨不出来的",
     nav4: "4 慢与坏",
     s4k: "第 4 步 · 慢的与坏的",
-    s4e: "左：<strong>指数分布</strong>，n = 2 / 5 / 10 / 30——偏态被一点点磨平的现场。偏态越重、需要的 n 越大，「n ≥ 30 就够」只是经验法则、不是定律。右：<strong>帕累托 α = 1.5</strong>——方差无穷，经典的中心极限定理<strong>不适用</strong>：n 拉到 100，均值直方图依然野，单个极端值能把整组平均拽走。它不趋向正态——会收敛到另一种稳定分布（点名而已，不展开）。",
+    s4e: "左：<strong>指数分布</strong>，n = 2 / 5 / 10 / 30——偏态被一点点磨平的现场。偏态越重、需要的 n 越大，「n ≥ 30 就够」只是经验法则、不是定律。右：<strong>帕累托 α = 1.5</strong>——方差无穷，经典的中心极限定理<strong>不适用</strong>：n 拉到 100，均值直方图依然野，单个极端值能把整组平均拽走。它不趋向正态——会收敛到另一种稳定分布（点名而已，不展开）。员工的产出像钟形还是长尾，争的也是这件事，见<a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch5\">《绩效考核为什么常常不准》第 5 章</a>。",
     s4lt: "慢：指数分布——偏态被磨平",
     n2: "n = 2",
     n5: "n = 5",
@@ -155,8 +155,9 @@ const STR = {
     "site.bl.15": "<a href=\"../../stochastic/poisson-process/\">泊松过程：定义、公式和算例</a>：<a href=\"../../stochastic/poisson-process/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.16": "<a href=\"../../stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../stochastic/random-walks/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step3\">本页第 3 步</a>",
     "site.bl.17": "<a href=\"../../stochastic/risk-pooling/\">风险池化与保险 · 一万人各摊一点</a>：<a href=\"../../stochastic/risk-pooling/#step1\">该课第 1 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../stochastic/risk-pooling/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.18": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.19": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.18": "<a href=\"../../../society/work/why-performance-ratings-go-wrong/\">绩效考核为什么常常不准：评分者、强制分布和彼得原理</a>：<a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.19": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.20": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     docTitle: "Central Limit Theorem · Averages Always Become Bell-Shaped · Step by Step",
@@ -236,7 +237,7 @@ const STR = {
     s4t: "The Honesty Exhibit: Slow to Converge, and Failing Entirely",
     nav4: "4 Slow & Broken",
     s4k: "Step 4 · Slow & Broken",
-    s4e: "Left: the <strong>exponential distribution</strong>, n = 2 / 5 / 10 / 30 — skewness being ground away, live. The more skewed the parent, the larger the n needed; \"n ≥ 30 suffices\" is a rule of thumb, not a law. Right: <strong>Pareto α = 1.5</strong> — infinite variance, so the classical central limit theorem <strong>does not apply</strong>: at n = 100 the mean histogram is still wild, and one extreme draw can drag the whole group's average with it. It does not head for the normal — it converges to a different stable distribution (named, not unfolded).",
+    s4e: "Left: the <strong>exponential distribution</strong>, n = 2 / 5 / 10 / 30 — skewness being ground away, live. The more skewed the parent, the larger the n needed; \"n ≥ 30 suffices\" is a rule of thumb, not a law. Right: <strong>Pareto α = 1.5</strong> — infinite variance, so the classical central limit theorem <strong>does not apply</strong>: at n = 100 the mean histogram is still wild, and one extreme draw can drag the whole group's average with it. It does not head for the normal — it converges to a different stable distribution (named, not unfolded). Whether employees’ output looks like a bell or has a long tail turns on the same question; see <a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch5\">Why Performance Reviews Go Wrong, chapter 5</a>.",
     s4lt: "Slow: exponential — skewness ground away",
     n2: "n = 2",
     n5: "n = 5",
@@ -304,8 +305,9 @@ const STR = {
     "site.bl.15": "<a href=\"../../stochastic/poisson-process/\">Poisson Process: Definition, Formulas and Worked Examples</a>: <a href=\"../../stochastic/poisson-process/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.16": "<a href=\"../../stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../stochastic/random-walks/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step3\">this page step 3</a>",
     "site.bl.17": "<a href=\"../../stochastic/risk-pooling/\">Risk Pooling & Insurance · Ten Thousand People Each Chip In</a>: <a href=\"../../stochastic/risk-pooling/#step1\">its step 1</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../stochastic/risk-pooling/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.18": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.19": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step3\">this page step 3</a>"
+    "site.bl.18": "<a href=\"../../../society/work/why-performance-ratings-go-wrong/\">Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle</a>: <a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step4\">this page step 4</a>",
+    "site.bl.19": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.20": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step3\">this page step 3</a>"
   }
 };
 

@@ -1426,6 +1426,16 @@ chapters.push(
   ['最大挤出流量', 'why does 3D printing take so long', PRINT3D + '#ch7'],
   ['光固化打印', 'resin 3D printing', PRINT3D + '#ch9'],
 );
+// why-performance-ratings-go-wrong (2026-12-23, society/work).
+const RATING = 'society/work/why-performance-ratings-go-wrong/';
+chapters.push(
+  ['绩效评分不公平', 'performance review bias', RATING + '#ch1'],
+  ['光环效应', 'halo effect', RATING + '#ch2'],
+  ['评分者间信度', 'inter-rater reliability', RATING + '#ch3'],
+  ['绩效正态分布', 'performance review bell curve', RATING + '#ch5'],
+  ['末位淘汰', 'stack ranking', RATING + '#ch6'],
+  ['彼得原理', 'Peter principle', RATING + '#ch9'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

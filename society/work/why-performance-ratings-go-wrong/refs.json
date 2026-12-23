@@ -8,6 +8,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch2.p4",
+   "to": "why-we-believe-wrong-things",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch3.p1",
    "to": "regression-correlation",
    "anchor": "step0"
@@ -28,6 +33,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch4.limit",
+   "to": "why-projects-run-late",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch5.p4",
    "to": "central-limit-theorem",
    "anchor": "step2"
@@ -46,17 +56,90 @@
    "from": "ch10.limit",
    "to": "numbers-lie",
    "anchor": "c9"
+  },
+  {
+   "from": "ch10.limit",
+   "to": "what-keeps-us-going",
+   "anchor": "ch6"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "numbers-lie",
+   "links": [
+    {
+     "from": null,
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-we-know-what-causes-what",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "central-limit-theorem",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "regression-correlation",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "signal-detection",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-we-believe-wrong-things",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "what-keeps-us-going",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-projects-run-late",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
  "related": [
-  "signal-detection",
-  "regression-correlation",
   "why-we-choose-badly",
-  "numbers-lie",
-  "central-limit-theorem",
-  "random-walks",
-  "how-we-know-what-causes-what"
+  "random-walks"
  ],
  "bindings": [
   "ch1.raw",

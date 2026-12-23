@@ -74,7 +74,7 @@ const STR = {
     nav5: "5 回归到平均",
     s5step: "第 5 步 · ",
     s5k: "回归到平均",
-    s5e: "这一步要回答：为什么“极端”的父母，孩子平均没那么极端？本图模拟 300 对父母与孩子身高（平均 170 cm，标准差 7 cm），设定父母与孩子的相关度为 ρ。灰虚线是“孩子和父母一样高”的 y = x 线，绿线是最小二乘线，斜率约等于 ρ。若 ρ &lt; 1，最小二乘线比 y = x 平，所以最高的 10% 父母（橙点）的孩子平均更接近 170——这就是<strong>回归到平均</strong>。它不是遗传在“拉回”，而是因为父母身高只能解释孩子身高的一部分。<strong>观察：</strong>拖动 ρ：ρ = 1 时橙色大点落在 y = x 上，ρ 越小越向下靠近平均。",
+    s5e: "这一步要回答：为什么“极端”的父母，孩子平均没那么极端？本图模拟 300 对父母与孩子身高（平均 170 cm，标准差 7 cm），设定父母与孩子的相关度为 ρ。灰虚线是“孩子和父母一样高”的 y = x 线，绿线是最小二乘线，斜率约等于 ρ。若 ρ &lt; 1，最小二乘线比 y = x 平，所以最高的 10% 父母（橙点）的孩子平均更接近 170——这就是<strong>回归到平均</strong>。它不是遗传在“拉回”，而是因为父母身高只能解释孩子身高的一部分。<strong>观察：</strong>拖动 ρ：ρ = 1 时橙色大点落在 y = x 上，ρ 越小越向下靠近平均。今年评分第一的员工，明年为什么常常掉下来，也是这个道理，见<a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch4\">《绩效考核为什么常常不准》第 4 章</a>。",
     s5cv: "父母与孩子的身高：y = x（灰虚线）、最小二乘线（绿）、最高 10% 父母的平均（橙）",
     rho5L: "父母与孩子的相关度 ρ",
     recapTitle: "回顾",
@@ -111,7 +111,8 @@ const STR = {
     "site.bl.11": "<a href=\"../../everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#step5\">本页第 5 步</a>、<a href=\"#step3\">本页第 3 步</a>",
     "site.bl.12": "<a href=\"../../inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：→ <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.13": "<a href=\"../../../psychology/emotion/what-makes-people-happy/\">钱能买到多少快乐</a>：<a href=\"../../../psychology/emotion/what-makes-people-happy/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.14": "<a href=\"../../../psychology/social/what-couples-arguments-predict/\">夫妻吵架能预测离婚吗：研究到底发现了什么</a>：<a href=\"../../../psychology/social/what-couples-arguments-predict/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.14": "<a href=\"../../../psychology/social/what-couples-arguments-predict/\">夫妻吵架能预测离婚吗：研究到底发现了什么</a>：<a href=\"../../../psychology/social/what-couples-arguments-predict/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.15": "<a href=\"../../../society/work/why-performance-ratings-go-wrong/\">绩效考核为什么常常不准：评分者、强制分布和彼得原理</a>：<a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch3\">该文第 3 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch4\">该文第 4 章</a> → <a href=\"#step5\">本页第 5 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -186,7 +187,7 @@ const STR = {
     nav5: "5 Regression to the mean",
     s5step: "STEP 5 · ",
     s5k: "Regression to the mean",
-    s5e: "This step asks: why are children of “extreme” parents on average less extreme? The plot simulates 300 parent–child height pairs (mean 170 cm, standard deviation 7 cm) with correlation ρ. The grey dashes are y = x (“child as tall as parent”), the green line is the least-squares line whose slope is about ρ. For ρ &lt; 1 the fitted line is flatter than y = x, so the tallest 10% of parents (orange dots) have children closer to 170 on average — <strong>regression to the mean</strong>. It is not heredity “pulling back”; it is that parent height explains only part of child height. <strong>What to do:</strong> drag ρ: at ρ = 1 the big orange dot sits on y = x; the smaller ρ, the lower it falls toward the mean.",
+    s5e: "This step asks: why are children of “extreme” parents on average less extreme? The plot simulates 300 parent–child height pairs (mean 170 cm, standard deviation 7 cm) with correlation ρ. The grey dashes are y = x (“child as tall as parent”), the green line is the least-squares line whose slope is about ρ. For ρ &lt; 1 the fitted line is flatter than y = x, so the tallest 10% of parents (orange dots) have children closer to 170 on average — <strong>regression to the mean</strong>. It is not heredity “pulling back”; it is that parent height explains only part of child height. <strong>What to do:</strong> drag ρ: at ρ = 1 the big orange dot sits on y = x; the smaller ρ, the lower it falls toward the mean. It is also why this year’s top-rated employee often slips next year; see <a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch4\">Why Performance Reviews Go Wrong, chapter 4</a>.",
     s5cv: "Parent and child heights: y = x (grey dashes), least-squares line (green), the average of the tallest 10% of parents (orange)",
     rho5L: "Parent–child correlation ρ",
     recapTitle: "Recap",
@@ -223,7 +224,8 @@ const STR = {
     "site.bl.11": "<a href=\"../../everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#step5\">this page step 5</a>, <a href=\"#step3\">this page step 3</a>",
     "site.bl.12": "<a href=\"../../inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>: → <a href=\"#step1\">this page step 1</a>",
     "site.bl.13": "<a href=\"../../../psychology/emotion/what-makes-people-happy/\">How Much Happiness Money Buys</a>: <a href=\"../../../psychology/emotion/what-makes-people-happy/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.14": "<a href=\"../../../psychology/social/what-couples-arguments-predict/\">Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen</a>: <a href=\"../../../psychology/social/what-couples-arguments-predict/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.14": "<a href=\"../../../psychology/social/what-couples-arguments-predict/\">Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen</a>: <a href=\"../../../psychology/social/what-couples-arguments-predict/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.15": "<a href=\"../../../society/work/why-performance-ratings-go-wrong/\">Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle</a>: <a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch3\">its chapter 3</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch4\">its chapter 4</a> → <a href=\"#step5\">this page step 5</a>"
   }
 };
 let currentLang = 'en';

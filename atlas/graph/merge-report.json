@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1761,
-    "edges": 3076,
+    "nodes": 1768,
+    "edges": 3088,
     "trails": 14,
     "questions": 124,
-    "fragments": 355
+    "fragments": 356
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -19071,6 +19071,134 @@
       ]
     },
     {
+      "concept": "idiosyncratic-rater-effect",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "idiosyncratic-rater-effect",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "halo-effect",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "interrater-reliability-ratings",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "interrater-reliability-ratings",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "performance-bell-or-long-tail",
+      "page": "central-limit-theorem",
+      "taughtBy": [
+        "gaussian",
+        "variance"
+      ]
+    },
+    {
+      "concept": "performance-bell-or-long-tail",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "forced-distribution-ranking",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "peter-principle",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "peter-principle",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "performance-appraisal-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
       "concept": "lift-momentum-pressure",
       "page": "newton-laws",
       "taughtBy": [
@@ -21189,10 +21317,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3812701,
+  "sizeBytes": 3827376,
   "questionsBytes": 173006,
-  "combinedBytes": 3985707,
-  "indexBytes": 70549,
+  "combinedBytes": 4000382,
+  "indexBytes": 70828,
   "chunkBytes": {
     "math.nodes": 72088,
     "math.edges": 213393,
@@ -21207,13 +21335,13 @@
     "systems.edges": 136869,
     "systems.questions": 21577,
     "measurement.nodes": 61837,
-    "measurement.edges": 231563,
+    "measurement.edges": 234630,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 99092,
     "matter.questions": 7898,
     "life.nodes": 159747,
-    "life.edges": 145303,
+    "life.edges": 146256,
     "life.questions": 2806,
     "earth.nodes": 64364,
     "earth.edges": 102971,
@@ -21221,8 +21349,8 @@
     "computing.nodes": 515751,
     "computing.edges": 488197,
     "computing.questions": 2766,
-    "society.nodes": 354422,
-    "society.edges": 510991,
+    "society.nodes": 360961,
+    "society.edges": 516999,
     "society.questions": 3743,
     "tech.nodes": 69799,
     "tech.edges": 122808,
@@ -21237,7 +21365,7 @@
     "titles.zh.life": 8181,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 15329,
+    "titles.zh.society": 15621,
     "titles.zh.tech": 3408,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
@@ -21248,7 +21376,7 @@
     "titles.en.life": 9925,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
-    "titles.en.society": 17951,
+    "titles.en.society": 18307,
     "titles.en.tech": 4035
   },
   "titleBytes": {
@@ -21261,7 +21389,7 @@
     "titles.zh.life": 8181,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 15329,
+    "titles.zh.society": 15621,
     "titles.zh.tech": 3408,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
@@ -21272,12 +21400,12 @@
     "titles.en.life": 9925,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
-    "titles.en.society": 17951,
+    "titles.en.society": 18307,
     "titles.en.tech": 4035
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 98004
+  "upfrontBytes": 98283
 }

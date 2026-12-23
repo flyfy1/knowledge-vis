@@ -386,6 +386,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-online-ads-pay-a-page",
   "what-couples-arguments-predict",
   "why-3d-prints-fail",
+  "why-performance-ratings-go-wrong",
   "scarcity-moves"
 ];
 
@@ -3243,6 +3244,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "生育率今天降下来，为什么人口要几十年后才开始减，而且很难再升回去？从人口金字塔和总和生育率讲起：2.1 为什么是更替水平，推迟生育怎样让数字暂时偏低，人口惯性怎样让已经出生的人决定未来三十年，人口转变的几个阶段和生育率下降的原因，东亚为什么低到 1 以下，鼓励生育的政策效果有多大，老龄化怎样改变养老金的账，联合国和 IHME 的预测为什么不同。六个可以动手的模型，最后是 2026 年的前沿和读人口新闻的五个问题。", en: "If fertility falls today, why does a population take decades to start shrinking, and why is it so hard to turn back? Starting from the population pyramid and the total fertility rate: why 2.1 is the replacement level, how postponing births pushes the numbers down for a while, how population momentum lets the people already born set the next thirty years, the stages of the demographic transition and why fertility falls, why East Asia has fallen to around one child per woman or below, how much pro-natal policies achieve, how ageing changes the arithmetic of pensions, and why the UN and IHME projections differ. Six hands-on models, ending with the 2026 frontier and five questions for reading population news." },
     tags: [{ zh: "人口学", en: "Demography" }, { zh: "生育率", en: "Fertility" }, { zh: "老龄化", en: "Population Ageing" }, { zh: "人口预测", en: "Population Projections" }, { zh: "长文", en: "Long-form Essay" }],
     category: "society", subtopic: "population", stage: "senior", status: "live", path: "society/population/why-fewer-babies/", created: "2026-12-10"
+  },
+  {
+    slug: "why-performance-ratings-go-wrong",
+    title: { zh: "绩效考核为什么常常不准：评分者、强制分布和彼得原理", en: "Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle" },
+    desc: { zh: "同一个人换个主管，分数就变了。绩效评分里有多少是被评的人，有多少是打分的人？强制分布、末位淘汰和彼得原理有什么证据，哪些办法真能让评分准一点？", en: "How accurate are performance reviews? What studies say about rater bias, forced ranking, the bell curve and the Peter principle, and what makes ratings fairer." },
+    tags: [{ zh: "绩效考核", en: "Performance Reviews" }, { zh: "测量", en: "Measurement" }, { zh: "统计", en: "Statistics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "society", subtopic: "work", stage: "senior", status: "live", path: "society/work/why-performance-ratings-go-wrong/", created: "2026-12-23"
   },
   {
     slug: "why-projects-run-late",

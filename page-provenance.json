@@ -5375,6 +5375,21 @@
       "path": "engineering/making/why-3d-prints-fail/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-performance-ratings-go-wrong": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-performance-ratings-go-wrong-20261223",
+      "kind": "original",
+      "sourceRevision": "9fc65da64cb786709b56258f42183dd4f75300af",
+      "previousSourceRevision": "9fc65da64cb786709b56258f42183dd4f75300af",
+      "scope": {
+        "zh": "整篇长文从零编写：为什么换个主管，分数就不一样？；什么是光环效应？一个优点会照亮全部吗？；两个主管给同一个人打分，有多一致？；今年第一，明年为什么掉下来？；员工的表现，是钟形还是少数人包办？；强制分布公平吗？每组真的必须有人垫底？；末位淘汰能让队伍变强吗？；评分里有性别和群体的偏见吗？；彼得原理是真的吗？最好的员工会是好经理吗？；什么办法真能让评分更准？能准多少？；还不知道什么？可以做什么？",
+        "en": "Whole essay written from scratch: Why do different managers rate the same person differently?; What is the halo effect in performance reviews?; How much do two managers agree? Inter-rater reliability; Why does this year's top performer slip next year?; Does employee performance follow a bell curve?; Is forced ranking fair? Must every team have a worst performer?; Does rank and yank work? Evidence on firing the bottom 10%; Are performance reviews biased by gender or race?; Is the Peter principle true? Do the best workers make good managers?; What makes performance ratings more accurate, and by how much?; What is still unknown, and what can you do about your review?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "society/work/why-performance-ratings-go-wrong/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

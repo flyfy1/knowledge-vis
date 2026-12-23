@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1761 个概念 · 3076 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1768 个概念 · 3088 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -4051,6 +4051,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 采集一小时换多少 / Foraging Return Rates | ../history/economy/why-farming-began/#ch2 | why-farming-began |
 | 基尼系数：意思和算法 / The Gini coefficient: meaning and calculation | ../society/inequality/why-the-rich-get-richer/#ch1 | why-the-rich-get-richer |
 | 大萧条的几种解释 / Explanations of the Great Depression | ../history/economy/what-caused-the-great-depression/#ch11 | what-caused-the-great-depression |
+| 评分者效应：分数里有打分的人 / The rater effect: part of the rating is the rater | ../society/work/why-performance-ratings-go-wrong/#ch1 | why-performance-ratings-go-wrong |
 | 科举制度 / The imperial examination system (keju) | ../history/states/how-the-keju-selected-officials/#ch1 | how-the-keju-selected-officials |
 | 利率与债券价格 · 利率升，债价跌 / Interest rates & bond prices · rates up, prices down | ../investment/rates/interest-rates-bonds/#step3 | interest-rates-bonds#step3 |
 | 马尔萨斯陷阱：技术进步变成了更多的人 / The Malthusian Trap: Progress Turned into More People | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch1 | why-the-industrial-revolution-started-in-britain |
@@ -4075,6 +4076,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 进度效应：推迟生育让时期生育率偏低 / The tempo effect: postponement lowers period fertility | ../society/population/why-fewer-babies/#ch3 | why-fewer-babies |
 | 压价：第二价格换成第一价格以后 / Bid shading: from second price to first price | ../economics/markets/how-online-ads-pay-a-page/#ch4 | how-online-ads-pay-a-page |
 | 各国基尼系数能不能直接比 / Comparing Gini coefficients by country | ../society/inequality/why-the-rich-get-richer/#ch3 | why-the-rich-get-richer |
+| 光环效应：总印象渗进每一项评分 / The halo effect: one impression colours every rating | ../society/work/why-performance-ratings-go-wrong/#ch2 | why-performance-ratings-go-wrong |
 | 希普斯定律：读得越多，新词来得越慢 / Heaps' law: the more you read, the slower new words come | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch2 | why-a-few-words-do-most-of-the-work |
 | 高工资、廉价能源与诱致性创新（Allen） / High Wages, Cheap Energy and Induced Innovation (Allen) | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch3 | why-the-industrial-revolution-started-in-britain |
 | 贷款创造存款 / Loans create deposits | ../economics/money/where-money-comes-from/#ch2 | where-money-comes-from |
@@ -4091,6 +4093,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 农业的几个起点 / Independent Origins of Agriculture | ../history/economy/why-farming-began/#ch6 | why-farming-began |
 | 间接回报：名声怎样撑住合作 / Indirect reciprocity: how reputation supports cooperation | ../society/cooperation/why-strangers-cooperate/#ch5 | why-strangers-cooperate |
 | 工业启蒙：知识和手艺之间的桥（Mokyr） / The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr) | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch5 | why-the-industrial-revolution-started-in-britain |
+| 评分者间信度：两个主管有多一致 / Inter-rater reliability: how far two managers agree | ../society/work/why-performance-ratings-go-wrong/#ch3 | why-performance-ratings-go-wrong |
 | 人少了，工资为什么涨 / Labour Scarcity and Real Wages | ../history/economy/what-the-black-death-changed/#ch6 | what-the-black-death-changed |
 | 形声字：形旁给类别，声旁给一个被磨模糊的读音 / Phono-semantic compounds: a meaning class and a worn sound hint | ../language/writing/how-chinese-characters-work/#ch3 | how-chinese-characters-work |
 | 人口惯性：已经出生的人决定未来几十年 / Population momentum: the people already born set the next decades | ../society/population/why-fewer-babies/#ch4 | why-fewer-babies |
@@ -4115,6 +4118,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 语言的冗余度与熵率 / Redundancy and entropy rate of language | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch4 | why-a-few-words-do-most-of-the-work |
 | 中位选民定理 / The median voter theorem | ../society/civics/same-votes-different-winner/#ch3 | same-votes-different-winner |
 | 农业的健康代价 / The Health Cost of Early Farming | ../history/economy/why-farming-began/#ch7 | why-farming-began |
+| 员工表现：钟形还是长尾 / Employee performance: bell curve or long tail | ../society/work/why-performance-ratings-go-wrong/#ch5 | why-performance-ratings-go-wrong |
 | 优先连接与枢纽：无标度网络 / Preferential attachment and hubs: scale-free networks | ../society/networks/how-small-choices-become-big-patterns/#ch4 | how-small-choices-become-big-patterns |
 | 公共品实验：贡献为什么越来越少 / The public goods game: why contributions decline | ../society/cooperation/why-strangers-cooperate/#ch6 | why-strangers-cooperate |
 | 货币数量与通胀 / Money growth and inflation | ../economics/money/where-money-comes-from/#ch4 | where-money-comes-from |
@@ -4128,6 +4132,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 花钱罚人：惩罚能不能保住合作 / Costly punishment and cooperation | ../society/cooperation/why-strangers-cooperate/#ch7 | why-strangers-cooperate |
 | 方言连续体：语言和方言的界线 / Dialect continuum: language or dialect | ../language/change/how-languages-change/#ch8 | how-languages-change |
 | 复杂性的回报递减（泰恩特） / Diminishing returns on complexity (Tainter) | ../history/states/why-dynasties-cycle/#ch5 | why-dynasties-cycle |
+| 强制分布和末位淘汰 / Forced ranking and rank and yank | ../society/work/why-performance-ratings-go-wrong/#ch6 | why-performance-ratings-go-wrong |
 | 友谊悖论：你的朋友比你朋友多 / The friendship paradox: your friends have more friends | ../society/networks/how-small-choices-become-big-patterns/#ch5 | how-small-choices-become-big-patterns |
 | 通胀的赢家和输家 / Who wins and loses from inflation | ../economics/money/where-money-comes-from/#ch5 | where-money-comes-from |
 | 代际收入流动 / Intergenerational income mobility | ../society/inequality/why-the-rich-get-richer/#ch8 | why-the-rich-get-richer |
@@ -4152,6 +4157,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 科举研究的前沿（2026） / The frontier of research on the keju (2026) | ../history/states/how-the-keju-selected-officials/#ch11 | how-the-keju-selected-officials |
 | 前沿：每秒多少比特，每字多少比特 / Frontier: bits per second, bits per character | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch7 | why-a-few-words-do-most-of-the-work |
 | 网络上的传播：门槛、枢纽和复杂传染 / Spreading on networks: thresholds, hubs and complex contagion | ../society/networks/how-small-choices-become-big-patterns/#ch6 | how-small-choices-become-big-patterns |
+| 彼得原理：最好的员工不一定是好经理 / The Peter principle: the best worker may not be the best manager | ../society/work/why-performance-ratings-go-wrong/#ch9 | why-performance-ratings-go-wrong |
 | 人口前沿（2026 年 12 月） / The population frontier (December 2026) | ../society/population/why-fewer-babies/#ch10 | why-fewer-babies |
 | 参考类预测：同类的项目最后用了计划的几倍 / Reference class forecasting: how similar projects turned out | ../society/work/why-projects-run-late/#ch9 | why-projects-run-late |
 | 斯穆特—霍利关税法 / The Smoot-Hawley tariff | ../history/economy/what-caused-the-great-depression/#ch9 | what-caused-the-great-depression |
@@ -4166,6 +4172,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 语言变化的前沿（2026） / The frontier of language change (2026) | ../language/change/how-languages-change/#ch10 | how-languages-change |
 | 等额本息与提前还款 / Loan amortisation and extra payments | ../economics/money/where-money-comes-from/#ch7 | where-money-comes-from |
 | 网络广告的未解问题（2026） / Open questions about online ads (2026) | ../economics/markets/how-online-ads-pay-a-page/#ch10 | how-online-ads-pay-a-page |
+| 绩效评估的前沿：还不知道什么 / The frontier of performance appraisal: what is not known | ../society/work/why-performance-ratings-go-wrong/#ch11 | why-performance-ratings-go-wrong |
 | 古 DNA 与黑死病：前沿与争论（2026） / Ancient DNA and the Black Death: Open Questions (2026) | ../history/economy/what-the-black-death-changed/#ch11 | what-the-black-death-changed |
 | 项目预测的前沿：还不知道什么 / The frontier of project forecasting: what is not known | ../society/work/why-projects-run-late/#ch10 | why-projects-run-late |
 | 席位分配与阿拉巴马悖论 / Apportionment and the Alabama paradox | ../society/civics/same-votes-different-winner/#ch7 | same-votes-different-winner |
@@ -4528,7 +4535,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-384 个页面拥有 1758 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+385 个页面拥有 1765 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -8826,6 +8833,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 人口转变与生育率为什么下降 / The demographic transition and why fertility falls | `society/population/why-fewer-babies/#ch5` |
 | 鼓励生育的政策效果有多大 / How much pro-natal policies achieve | `society/population/why-fewer-babies/#ch7` |
 | 人口前沿（2026 年 12 月） / The population frontier (December 2026) | `society/population/why-fewer-babies/#ch10` |
+
+### 绩效考核为什么常常不准：评分者、强制分布和彼得原理 / Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle
+
+`society/work/why-performance-ratings-go-wrong/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 评分者效应：分数里有打分的人 / The rater effect: part of the rating is the rater | `society/work/why-performance-ratings-go-wrong/#ch1` |
+| 光环效应：总印象渗进每一项评分 / The halo effect: one impression colours every rating | `society/work/why-performance-ratings-go-wrong/#ch2` |
+| 评分者间信度：两个主管有多一致 / Inter-rater reliability: how far two managers agree | `society/work/why-performance-ratings-go-wrong/#ch3` |
+| 员工表现：钟形还是长尾 / Employee performance: bell curve or long tail | `society/work/why-performance-ratings-go-wrong/#ch5` |
+| 强制分布和末位淘汰 / Forced ranking and rank and yank | `society/work/why-performance-ratings-go-wrong/#ch6` |
+| 彼得原理：最好的员工不一定是好经理 / The Peter principle: the best worker may not be the best manager | `society/work/why-performance-ratings-go-wrong/#ch9` |
+| 绩效评估的前沿：还不知道什么 / The frontier of performance appraisal: what is not known | `society/work/why-performance-ratings-go-wrong/#ch11` |
 
 ### 项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律 / Why Projects Run Late: The Planning Fallacy, Critical Path and Brooks's Law
 

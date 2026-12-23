@@ -98,6 +98,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch3.limit",
+   "to": "why-performance-ratings-go-wrong",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch4.p8",
    "to": "why-some-countries-got-rich",
    "anchor": "ch8"
@@ -527,6 +532,15 @@
     {
      "from": "ch8",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-performance-ratings-go-wrong",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch3"
     }
    ]
   },

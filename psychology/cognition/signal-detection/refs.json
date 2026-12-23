@@ -3,6 +3,11 @@
  "page": "signal-detection",
  "refs": [
   {
+   "from": "s2e",
+   "to": "why-performance-ratings-go-wrong",
+   "anchor": "ch1"
+  },
+  {
    "from": "s3e",
    "to": "why-we-believe-wrong-things",
    "anchor": "ch10"
@@ -105,6 +110,15 @@
     {
      "from": "ch5",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "why-performance-ratings-go-wrong",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
     }
    ]
   },

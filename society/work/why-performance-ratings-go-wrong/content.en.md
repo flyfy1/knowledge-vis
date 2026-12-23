@@ -103,7 +103,7 @@ Thorndike described this in 1920. In 2005 Viswesvaran, Schmidt and Ones pooled n
 
 So if someone's ratings are all about the same, you cannot conclude that the manager was lazy. A 1993 review by Murphy, Jako and Anhalt even advised against using "halo scores" to judge the quality of ratings, because true and false agreement often cannot be separated (again, only the abstract).
 
-For people who rate, there is a practical reminder here. Before each item, think of one thing you actually saw. If nothing comes to mind, write "not observed". That is more honest than a mark that fits your overall impression. Reaching a verdict first and then finding examples for it is a common human habit: see <a href="../../../psychology/cognition/why-we-believe-wrong-things/#ch1">Confirmation Bias and the Dunning–Kruger Effect, chapter 1</a>.
+For people who rate, there is a practical reminder here. Before each item, think of one thing you actually saw. If nothing comes to mind, write "not observed". That is more honest than a mark that fits your overall impression. Reaching a verdict first and then finding examples for it is a common human habit: see [[why-we-believe-wrong-things#ch1|Confirmation Bias and the Dunning–Kruger Effect, chapter 1]].
 
 A halo has a dark side too: one bad incident can dim everything else. The reasoning is the same, but the figures above do not separate the two directions. {.take}
 
@@ -213,7 +213,7 @@ This changes how to judge what works. If the bottom group is put on an improveme
 
 It also points to something useful: two or three years of records are more reliable than the latest one, as long as neither the job nor the person has changed much.
 
-People really do improve and decline, of course. The same review found that the correlation between two measurements falls the further apart they are, though it does not fall to zero. Regression to the mean only says that not every change is real. {.take}
+People really do improve and decline, of course. The same review found that the correlation between two measurements falls the further apart they are, though it does not fall to zero. Regression to the mean only says that not every change is real. Late work is often not one person’s doing either; see [[why-projects-run-late#ch5|Why Projects Run Late, chapter 5]]. {.take}
 
 ## Does employee performance follow a bell curve? {#ch5}
 
@@ -476,7 +476,7 @@ A better thermometer gives a number you can trust more, but it does not cure the
 
 There is one good example for conversation itself. Manthei, Sliwka and Vogelsang ran a randomised experiment in 224 stores of a retail chain. When store managers met their supervisors regularly to discuss what they had done to raise profit, **profits rose by about 7%.** Bonuses alone brought no significant increase. With both together, the benefit of the conversations disappeared. These were regular talks about the work, not annual ratings, and again it is one company.
 
-I found no study that shows whether these methods add up when used together. And once ratings decide money, people will work on the rating, and not always on the work: that is [[numbers-lie#c9|Goodhart's law]]. {.take}
+I found no study that shows whether these methods add up when used together. And once ratings decide money, people will work on the rating, and not always on the work: that is [[numbers-lie#c9|Goodhart's law]]. For when money and rewards work, see [[what-keeps-us-going#ch6|Intrinsic vs Extrinsic Motivation, chapter 6]]. {.take}
 
 ## What is still unknown, and what can you do about your review? {#ch11}
 

@@ -33,6 +33,11 @@
    "anchor": "c5"
   },
   {
+   "from": "ch6.limit",
+   "to": "why-performance-ratings-go-wrong",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch7.p7",
    "to": "numbers-lie",
    "anchor": "c9"
@@ -111,6 +116,15 @@
     {
      "from": "ch6",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-performance-ratings-go-wrong",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch6"
     }
    ]
   }

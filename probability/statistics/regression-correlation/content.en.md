@@ -154,7 +154,7 @@ s5step: "STEP 5 · "
 s5k: Regression to the mean
 :::
 
-This step asks: why are children of “extreme” parents on average less extreme? The plot simulates 300 parent–child height pairs (mean 170 cm, standard deviation 7 cm) with correlation ρ. The grey dashes are y = x (“child as tall as parent”), the green line is the least-squares line whose slope is about ρ. For ρ &lt; 1 the fitted line is flatter than y = x, so the tallest 10% of parents (orange dots) have children closer to 170 on average — **regression to the mean**. It is not heredity “pulling back”; it is that parent height explains only part of child height. **What to do:** drag ρ: at ρ = 1 the big orange dot sits on y = x; the smaller ρ, the lower it falls toward the mean. {#s5e .explain}
+This step asks: why are children of “extreme” parents on average less extreme? The plot simulates 300 parent–child height pairs (mean 170 cm, standard deviation 7 cm) with correlation ρ. The grey dashes are y = x (“child as tall as parent”), the green line is the least-squares line whose slope is about ρ. For ρ &lt; 1 the fitted line is flatter than y = x, so the tallest 10% of parents (orange dots) have children closer to 170 on average — **regression to the mean**. It is not heredity “pulling back”; it is that parent height explains only part of child height. **What to do:** drag ρ: at ρ = 1 the big orange dot sits on y = x; the smaller ρ, the lower it falls toward the mean. It is also why this year’s top-rated employee often slips next year; see [[why-performance-ratings-go-wrong#ch4|Why Performance Reviews Go Wrong, chapter 4]]. {#s5e .explain}
 
 ::: html step5-2
 s5cv: Parent and child heights: y = x (grey dashes), least-squares line (green), the average of the tallest 10% of parents (orange)

@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2558 linked page pairs · 1624 covered by an atlas edge · 14 with no concept on one side · **920 to do**.
+2574 linked page pairs · 1636 covered by an atlas edge · 14 with no concept on one side · **924 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -3522,6 +3522,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-we-know-what-causes-what` → `bayes-updating#step0`: ? → probability
 
+## 怎么知道是 A 导致了 B / How Do We Know What Causes What? → 绩效考核为什么常常不准：评分者、强制分布和彼得原理 / Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle
+
+- `how-we-know-what-causes-what#ch3` → `why-performance-ratings-go-wrong#ch4`: difference-in-differences → ?
+
 ## 随机游走与布朗运动 / Random Walks and Brownian Motion → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
 
 - `random-walks#ch1` → `probability-distribution`
@@ -3880,6 +3884,18 @@ anchor; a link to the page top has no anchor).
 
 - `why-fewer-babies#ch8` → `why-some-countries-got-rich#ch8`: ? → demographics-dependency-growth, institutions-growth-evidence
 - `why-fewer-babies#ch10` → `why-some-countries-got-rich#ch8`: population-frontier-2026 → demographics-dependency-growth, institutions-growth-evidence
+
+## 绩效考核为什么常常不准：评分者、强制分布和彼得原理 / Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `why-performance-ratings-go-wrong#ch4` → `how-we-know-what-causes-what#ch3`: ? → difference-in-differences
+
+## 绩效考核为什么常常不准：评分者、强制分布和彼得原理 / Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle → 项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律 / Why Projects Run Late: The Planning Fallacy, Critical Path and Brooks's Law
+
+- `why-performance-ratings-go-wrong#ch4` → `why-projects-run-late#ch5`: ? → work-handoff-queues
+
+## 项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律 / Why Projects Run Late: The Planning Fallacy, Critical Path and Brooks's Law → 绩效考核为什么常常不准：评分者、强制分布和彼得原理 / Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle
+
+- `why-projects-run-late#ch5` → `why-performance-ratings-go-wrong#ch4`: work-handoff-queues → ?
 
 ## 智能手表准吗：心率、血压、睡眠和卡路里是怎么测的 / How Accurate Are Smartwatches? What They Measure and What They Guess → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
 
