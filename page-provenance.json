@@ -5149,7 +5149,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-noise-cancelling-works-20261223",
       "kind": "original",
-      "sourceRevision": "0ea10c68b4cb32c179746257fd40cb3116c127a4",
+      "sourceRevision": "8de1e78a7ac101604e20e5afc41a06ba6f28508d",
       "previousSourceRevision": "0ea10c68b4cb32c179746257fd40cb3116c127a4",
       "scope": {
         "zh": "整篇长文从零编写：声音是怎么被另一个声音抵消的？；反相声要多准，噪声才会消失？；为什么降噪只对低沉的声音管用？；能量去哪了？两个声音加起来怎么会更少；耳机怎么提前知道噪声要来？；耳朵边的麦克风怎么纠错？又为什么会啸叫？；为什么稳定的嗡嗡声好消，突然的响声难消？；为什么开了降噪还听得见人声？；通透模式是怎么工作的？；耳压感从哪来？降噪耳机能保护听力吗？；降噪的前沿在哪里？怎么读懂一条降噪曲线？",
