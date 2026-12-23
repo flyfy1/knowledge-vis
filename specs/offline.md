@@ -155,6 +155,11 @@ package, never source pages.
    - The root page owns only its references: root-level folders such as `pagefind/` are shared data, cached when
      used.
 
+A page inside a route's directory without a route of its own (`atlas/galaxy.html`) travels with that route: its own
+references are added, plus the files named in its `<meta name="offline-files">` (what it loads at run time from
+elsewhere, here Three.js; a missing file stops the publication). `atlas/data.js` and `atlas/questions.js` are left
+out of the list since 2026-12-23: no page loads them.
+
 ## Worker rules (`sw.mjs`)
 
 - **Caches.**
@@ -247,7 +252,7 @@ OFFLINE_BASE_URL=https://knowledge.integ.life/ NODE_PATH=… node tests/offline-
   pack is downloaded again. Asset copies the old worker keyed under `/en/` stay until clearing (still used offline).
 - A background tab holding the `kg-offline-auto` lock is throttled by the browser and keeps the visible tab from
   prefetching until it finishes or closes.
-- `/site-nav.js?v=sn-20261121a` is edge-cached by Cloudflare (`max-age=14400`, HIT): the search-modal change reaches
+- `/site-nav.js?v=sn-20261223c` is edge-cached by Cloudflare (`max-age=14400`, HIT): the search-modal change reaches
   readers within up to 4 h edge + 4 h browser cache unless the `?v=` is bumped site-wide.
 
 ## Not done / later

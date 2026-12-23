@@ -67,3 +67,23 @@ Links in: reaction-rates#step5, which-way-reactions-go (now anchored to step 0).
 
 ## 2026-12-23 independent review (Claude Code, claude-opus-5-6; a different session from the rewrite)
 Examples 1 and 2 recomputed and confirmed. Fixed: example 1 sent readers to step 2 for 162 / 108, but that seeded run settles at 153.4 / 116.6 (now stated); example 1 did not say it leaves out step 0, which uses equal probabilities; step 4 told readers to turn on a catalyst that has no switch; the "Does K change?" header broke inside a word at 390 px.
+
+## 2026-12-23 Claude edition merged and retired (Claude Code, claude-opus-5-6; self-check only)
+- Owner decision of 2026-12-23: this page is the main edition; `variants/claude-code/chemical-equilibrium/` is now a redirect here (specs/claude-code-editions.md).
+- Borrowed: the history of a single particle (step 0, hidden until the bet is placed); why warming moves K and a catalyst does not, in terms of the barrier in each direction (steps 3 and 4); a worked example of the size of the shift (step 6, example 3).
+- Numbers: barriers 30 and 20 kJ/mol, R = 8.314 J/(mol K), 300 → 340 K: factors 4.12 and 2.57, K 0.667 → 1.069, B share 40.0% → 51.7%.
+- Not borrowed: the "measure the balance share" temperature lab (step 3 already compares three temperatures) and the reaction-quotient readout (step 6 has it). The old edition used 200 particles and forward/reverse chances of 2% and 3%, the same ratio as here, so the editions agree.
+
+## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
+- Fixed: example 3 ends at 52% B, while Warm in step 3 ends near 47% (its factors are 1.6 and 1.2); the text now says the two are not the same calculation.
+- `tests/core.cjs` is new and derives example 3 from the barriers.
+- Checked: placing a bet alone reveals the single-particle strip.
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Search Console showed queries for "10 examples of chemical equilibrium"; the Q&A step now opens with a table of ten.
+drawParticles: the last row of dots now ends above the caption line (it was covered at 320 px).
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+The canvas took its height from the height attribute, which it had just overwritten with the pixel height, so on screens with a pixel ratio above 1 it grew on every redraw. The first height is now remembered.

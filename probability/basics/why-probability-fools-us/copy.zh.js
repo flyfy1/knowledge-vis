@@ -374,6 +374,6 @@ window.ESSAY_COPY.zh = {
   "site.bl.7": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：<a href=\"../../../psychology/decision/why-we-choose-badly/#ch6\">该文第 6 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../inference/bayes-diagnostics/\">贝叶斯诊断 · 阳性结果说明什么？</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/genetics-probability/\">遗传与概率 · 从配子到表型</a>",
+  "site.rel.2": "<a href=\"../genetics-probability/\">遗传与概率 · 从配子到表型</a>",
   "site.rel.3": "<a href=\"../../stochastic/random-walks/\">随机游走与布朗运动</a>"
 };

@@ -17,3 +17,11 @@
 理想连续钟，不含秒针影响；真实钟可能按格跳动。所有读数由 hourAngle/minuteAngle/crossings 等纯函数计算。
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：共用的 `text()` 加了标注避让和限界（同一次绘制中重叠的标注错开一行，文字不伸出画布），见 specs/reviews/canvas-text-survey-20261109.md。修后 `tests/canvas-text-overlap.cjs --sweep` 通过。
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+People searching for the astronomical hour angle see this page; step 1 now points them to day-night-rotation.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6)
+
+The added passage on hour angle is right (15 degrees an hour), and its link target fits. Corrected in the older text: a second hand was said to change the position of the minute hand, and overlaps were said never to fall on the hour although 12:00 is one.

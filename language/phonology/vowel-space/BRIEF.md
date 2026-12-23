@@ -72,3 +72,12 @@
 - 第 3、4 步样本标注：默认放在点右下，若会压到模板标注（320 宽下 ʊ 压在 ʌ 上）就依次换到右上、左下、左上（2026-11-09，`tests/canvas-text-overlap.cjs` 发现）。
 
 - 2026-11-09 复查（self-check）：补全 canvas 检查器后（两滑杆组合、change 事件、出界检查），修了标注重叠和出界问题，见 specs/reviews/claude-pages-review-20261109.md §11。
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Search Console, 2026-12-10 to 12-22: 83 impressions over the "formant" queries, average position 9.4.
+Title and description lead with formants; step 1 has a table of F1 and F2 for ten vowels and three speaker groups, generated from MEANS in sim-core.js, and one worked reading.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6)
+
+The script replaced the search title with the short heading after loading; it now keeps docTitle. No error in the text. All 30 table cells equal MEANS in sim-core.js; the 300 / 2250 Hz example and the lowest and highest vowels agree with the table.

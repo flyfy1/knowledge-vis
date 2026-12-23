@@ -27,3 +27,16 @@ Links in: gravity-orbits#step0, lens#step5.
 
 ## 2026-12-23 independent review (Claude Code, claude-opus-5-6; a different session from the rewrite)
 Examples 1 to 3 and the solar focal distance recomputed and confirmed. Fixed: step 4 filled a solid disc where the text promises a ring (both outlines were filled; now one even-odd path), and the readout called it a ring only below 0.6 ρ (now β < ρ, when the source covers the axis); the step 2 axis claimed to start at 1 µas but starts at 0.3 mas; the zh link text promised rings from a glass lens.
+
+## 2026-12-23 Claude edition merged and retired (Claude Code, claude-opus-5-6; self-check only)
+- Owner decision of 2026-12-23: this page is the main edition; `variants/claude-code/gravitational-lensing/` is now a redirect here (specs/claude-code-editions.md).
+- Borrowed: the two-colour source in step 4, traced back from the sky, which shows that the inner image is mirror-flipped; the 1.34× brightness at u = 1; how a small error in the ring radius doubles in the mass.
+- Numbers: A(1) = 3/√5 = 1.342; 1.05² = 1.1025.
+- Not borrowed: the old edition's 1/b chart, lens-equation chart, θE-against-distance chart and mass chart. Each repeats a relation that steps 0–5 already let the reader drag. No disagreement on facts (deflection 1.75″, focus about 550 AU, same formulas).
+
+## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
+- No error found. Traced the default source of step 4 independently: above the axis the outer image is all cyan and the inner one all violet, as the text says; A(1) = 1.342; 5% in radius is 10% in mass.
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Step 4 at beta = rho joined the two crescents with a straight line through the lens. The outline is now sampled more densely near the axis, lifts the pen at the point on the axis and draws the Einstein ring there; the readout names the case.

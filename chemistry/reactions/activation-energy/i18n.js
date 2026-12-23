@@ -62,16 +62,17 @@ const STR={
     "site.crumb.cat": "化学",
     "site.crumb.sub": "化学反应",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../biology/cells/enzymes/\">酶 · 生物体内的催化剂</a>：<a href=\"../../../biology/cells/enzymes/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.1": "<a href=\"../../../biology/cells/enzymes/\">酶：怎样起作用，受什么影响，酶活力单位怎么算</a>：<a href=\"../../../biology/cells/enzymes/#step0\">该课第 0 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../biology/cells/enzymes/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.2": "<a href=\"../../matter/isomers/\">同分异构体 · 同一组原子，不同的拼法</a>：<a href=\"../../matter/isomers/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../electrochemistry/\">电化学 · 电子沿导线跑，还是被电推着跑</a>：<a href=\"../electrochemistry/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.4": "<a href=\"../which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../which-way-reactions-go/#ch7\">该文第 7 章</a>",
-    "site.bl.5": "<a href=\"../why-batteries-hold-so-little/\">电池为什么就是装不下更多电</a>：<a href=\"../why-batteries-hold-so-little/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../why-batteries-hold-so-little/#ch10\">该文第 10 章</a>",
-    "site.bl.6": "<a href=\"../../solutions/acid-base-equilibrium/\">酸碱平衡 · 分子在两边来回走</a>：<a href=\"../../solutions/acid-base-equilibrium/#step4\">该课第 4 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.7": "<a href=\"../../../food/cooking/why-browning-tastes-good/\">为什么煎过烤过的更香</a>：<a href=\"../../../food/cooking/why-browning-tastes-good/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.8": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../../../food/cooking/why-cooking-times-vary/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../food/cooking/why-cooking-times-vary/#ch9\">该文第 9 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.9": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch5\">该文第 5 章</a>；<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
-    "site.bl.10": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../../physics/modern/why-fusion-is-hard/#ch11\">该文第 11 章</a>"
+    "site.bl.3": "<a href=\"../chemical-equilibrium/\">化学平衡 · 人数不变，人还在跑</a>：<a href=\"../chemical-equilibrium/#step3\">该课第 3 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../electrochemistry/\">电化学 · 电子沿导线跑，还是被电推着跑</a>：<a href=\"../electrochemistry/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.5": "<a href=\"../which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../which-way-reactions-go/#ch7\">该文第 7 章</a>",
+    "site.bl.6": "<a href=\"../why-batteries-hold-so-little/\">电池为什么就是装不下更多电</a>：<a href=\"../why-batteries-hold-so-little/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../why-batteries-hold-so-little/#ch10\">该文第 10 章</a>",
+    "site.bl.7": "<a href=\"../../solutions/acid-base-equilibrium/\">酸碱平衡 · 分子在两边来回走</a>：<a href=\"../../solutions/acid-base-equilibrium/#step4\">该课第 4 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.8": "<a href=\"../../../food/cooking/why-browning-tastes-good/\">为什么煎过烤过的更香</a>：<a href=\"../../../food/cooking/why-browning-tastes-good/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.9": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../../../food/cooking/why-cooking-times-vary/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../food/cooking/why-cooking-times-vary/#ch9\">该文第 9 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.10": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch5\">该文第 5 章</a>；<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
+    "site.bl.11": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../../physics/modern/why-fusion-is-hard/#ch11\">该文第 11 章</a>"
   },
   en: {
     pageTitle: "Activation Energy · The Hill a Reaction Has to Climb",
@@ -135,16 +136,17 @@ const STR={
     "site.crumb.cat": "Chemistry",
     "site.crumb.sub": "Reactions",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../biology/cells/enzymes/\">Enzymes · Catalysts of the Living World</a>: <a href=\"../../../biology/cells/enzymes/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.1": "<a href=\"../../../biology/cells/enzymes/\">Enzymes: How They Work, What Affects Them, Enzyme Units</a>: <a href=\"../../../biology/cells/enzymes/#step0\">its step 0</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../biology/cells/enzymes/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.2": "<a href=\"../../matter/isomers/\">Isomers · The Same Atoms, Put Together Differently</a>: <a href=\"../../matter/isomers/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../electrochemistry/\">Electrochemistry · Electrons Running Down the Wire, or Pushed Along</a>: <a href=\"../electrochemistry/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.4": "<a href=\"../which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../which-way-reactions-go/#ch7\">its chapter 7</a>",
-    "site.bl.5": "<a href=\"../why-batteries-hold-so-little/\">Why Batteries Just Can't Hold More Charge</a>: <a href=\"../why-batteries-hold-so-little/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../why-batteries-hold-so-little/#ch10\">its chapter 10</a>",
-    "site.bl.6": "<a href=\"../../solutions/acid-base-equilibrium/\">Acid–Base Equilibrium · Molecules Move Both Ways</a>: <a href=\"../../solutions/acid-base-equilibrium/#step4\">its step 4</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.7": "<a href=\"../../../food/cooking/why-browning-tastes-good/\">Why Browned Food Tastes Better</a>: <a href=\"../../../food/cooking/why-browning-tastes-good/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.8": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../../../food/cooking/why-cooking-times-vary/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../food/cooking/why-cooking-times-vary/#ch9\">its chapter 9</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.9": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch5\">its chapter 5</a>; <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
-    "site.bl.10": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../../physics/modern/why-fusion-is-hard/#ch11\">its chapter 11</a>"
+    "site.bl.3": "<a href=\"../chemical-equilibrium/\">Chemical Equilibrium · Still Moving at Balance</a>: <a href=\"../chemical-equilibrium/#step3\">its step 3</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../electrochemistry/\">Electrochemistry · Electrons Running Down the Wire, or Pushed Along</a>: <a href=\"../electrochemistry/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.5": "<a href=\"../which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../which-way-reactions-go/#ch7\">its chapter 7</a>",
+    "site.bl.6": "<a href=\"../why-batteries-hold-so-little/\">Why Batteries Just Can't Hold More Charge</a>: <a href=\"../why-batteries-hold-so-little/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../why-batteries-hold-so-little/#ch10\">its chapter 10</a>",
+    "site.bl.7": "<a href=\"../../solutions/acid-base-equilibrium/\">Acid–Base Equilibrium · Molecules Move Both Ways</a>: <a href=\"../../solutions/acid-base-equilibrium/#step4\">its step 4</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.8": "<a href=\"../../../food/cooking/why-browning-tastes-good/\">Why Browned Food Tastes Better</a>: <a href=\"../../../food/cooking/why-browning-tastes-good/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.9": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../../../food/cooking/why-cooking-times-vary/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../food/cooking/why-cooking-times-vary/#ch9\">its chapter 9</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.10": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch5\">its chapter 5</a>; <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
+    "site.bl.11": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../../physics/modern/why-fusion-is-hard/#ch11\">its chapter 11</a>"
   }
 };
 

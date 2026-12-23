@@ -6,6 +6,11 @@
    "from": "s2model",
    "to": "how-stars-live-and-die",
    "anchor": "ch6"
+  },
+  {
+   "from": "s3e",
+   "to": "periodic-trends",
+   "anchor": "step0"
   }
  ],
  "backlinks": [
@@ -34,6 +39,10 @@
   {
    "from": "periodic-trends",
    "links": [
+    {
+     "from": "step7",
+     "to": "step2"
+    },
     {
      "from": "step5",
      "to": "step2"

@@ -189,7 +189,7 @@ s3wLab: Input digital frequency ω (rad/sample)
 s3pZero: Feed the zero 2π/M
 s3pSide: Feed the first sidelobe peak
 s3pPass: Feed a passband tone, 0.20
-s3hint: Range: 0.05 to π rad/sample. Slider arrows step 0.005; Shift+arrow steps 0.05; Home selects 0.05 and End exact π. Presets keep exact frequencies rather than rounding to displayed decimals. With M=2 the first zero isπ; then change M to 3, predict amplitude 1/3 and compare analytic and measured values. A zero output cannot measure phase or delay. Sidelobes are not zeros: a moving average smooths but is no ideal stopband filter. <a class="fourier-link" href="https://www.analog.com/media/en/technical-documentation/dsp-book/dsp_book_ch15.pdf">Basis: Smith · moving-average response →</a>
+s3hint: Range: 0.05 to π rad/sample. Slider arrows step 0.005; Shift+arrow steps 0.05; Home selects 0.05 and End exact π. Presets keep exact frequencies rather than rounding to displayed decimals. With M=2 the first zero is π; then change M to 3, predict amplitude 1/3 and compare analytic and measured values. A zero output cannot measure phase or delay. Sidelobes are not zeros: a moving average smooths but is no ideal stopband filter. <a class="fourier-link" href="https://www.analog.com/media/en/technical-documentation/dsp-book/dsp_book_ch15.pdf">Basis: Smith · moving-average response →</a>
 :::
 
 ::: strings
@@ -211,7 +211,7 @@ nav4: 4 Phase Wrecks Waveforms
 
 Step 4 · Phase {#s4k .step-kicker i18n=text}
 
-The first three steps stared at |H|. Now the other half of the character: **phase**. Two boxes compete: a **pure delay** (|H| identically 1 — it cuts no frequency at all — with phase −ωτ<sub>d</sub> growing linearly with frequency) and the **RC low-pass** (|H| cuts the highs, and its phase −atan(ωτ) is bent). Feed both the same pulse train: the delay’s output is merely late, its **shape identical**; the RC output has rounded edges and a tail. Two things cause that: its high frequencies come out weaker, and its components are delayed by different amounts, so they no longer line up. Below are the two phase curves and the RC’s **group delay** τ<sub>g</sub>(ω) = −dφ/dω, computed by numerically differentiating the phase formula: it varies with frequency, and that variation is the part of the damage that phase does. {#s4e .explain}
+The first three steps stared at |H|. Now the other half of the character: **phase**. Two boxes compete: a **pure delay** (|H| identically 1 — it cuts no frequency at all — with phase −ωτ<sub>d</sub> growing linearly with frequency) and the **RC low-pass** (|H| cuts the highs, and its phase −atan(ωτ) is bent). Feed both the same pulse train: the delay’s output is merely late, its **shape identical**; the RC output has rounded edges and a tail. Two things cause that: its high frequencies come out weaker, and its components are delayed by different amounts, so they no longer line up. Below are the two phase curves and the RC’s **group delay** τ<sub>g</sub>(ω) = −dφ/dω, computed by numerically differentiating the phase formula: it varies with frequency, and that variation is the part of the damage that phase does. Turn that around: components far below 1/τ are barely weakened and all arrive about τ late, so a slowly changing signal leaves the RC later but with almost the same shape. {#s4e .explain}
 
 ::: html step4-1
 s4sigLab: Test signal
@@ -247,7 +247,7 @@ Same R and C — just take the output across the **resistor** instead, and the l
 s5tauLab: RC high-pass τ (ωc = 1/τ)
 :::
 
-One more step: put a low-pass and a high-pass back to back so only a **middle band** of frequencies passes — a **band-pass**. The standard second-order band-pass H(jω) = 1 / (1 + jQ(ω/ω₀ − ω₀/ω)) peaks at ω₀ with height 1, and the **quality factor Q** sets how fat the peak is — larger Q, sharper peak. One readout below is a live audit: the half-power bandwidth Δω measured off the curve (the distance between the two points where |H| falls to 1/√2 of the peak) must satisfy **Q = ω₀/Δω** — whether the measured number matches the slider is for the digits to say. This is a normalized band-pass output. A spring’s displacement/force response has a different numerator, so its peak location and height cannot be copied from this curve. <a class="fourier-link" href="../../../atlas/?trail=response&amp;node=resonance#response-lab">Compare damping, displacement peaks and poles in the atlas →</a> {#s5e2 .explain}
+One more step: put a low-pass and a high-pass back to back so only a **middle band** of frequencies passes — a **band-pass**. The standard second-order band-pass H(jω) = 1 / (1 + jQ(ω/ω₀ − ω₀/ω)) peaks at ω₀ with height 1, and the **quality factor Q** sets how fat the peak is — larger Q, sharper peak. One readout below is a live audit: the half-power bandwidth Δω measured off the curve (the distance between the two points where |H| falls to 1/√2 of the peak) must satisfy **Q = ω₀/Δω** — whether the measured number matches the slider is for the digits to say. The two half-power points also satisfy f₁·f₂ = f₀². With f₀ = 100 Hz and Q = 1 they sit near 61.8 Hz and 161.8 Hz: not equally far from the peak in hertz. The plot below looks symmetric because its frequency axis is logarithmic. This is a normalized band-pass output. A spring’s displacement/force response has a different numerator, so its peak location and height cannot be copied from this curve. <a class="fourier-link" href="../../../atlas/?trail=response&amp;node=resonance#response-lab">Compare damping, displacement peaks and poles in the atlas →</a> {#s5e2 .explain}
 
 ::: html step5-2
 s5f0Lab: Band-pass peak f₀
@@ -292,7 +292,7 @@ Two conventions, stated plainly. First, the second-order option is an **ideal ca
 
 ::: html step6-2
 s6card1T: The equalizer
-s6card1: The bass / mid / treble knobs on a stereo are a row of band-passes (step 5) with staggered peak frequencies wired in parallel: each governs one slice of the spectrum — a whole equalizer is a frequency-response curve cut into strips.
+s6card1: A graphic equalizer is a row of band-passes (step 5) with staggered peak frequencies: each slider turns one slice of the spectrum up or down. Set them all and you have shaped a frequency-response curve by hand, strip by strip.
 s6card2T: Image blur
 s6card2: In a photo, high frequencies are edges and detail, low frequencies are broad color fields. A two-dimensional low-pass over the image (average each pixel with its neighbors) is the naive form of Gaussian blur — the same act as step 3’s moving average, with a sheet of pixels instead of a row of samples.
 s6card3T: Radio tuning

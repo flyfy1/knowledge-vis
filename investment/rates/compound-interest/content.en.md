@@ -33,6 +33,18 @@ lblRate: Yearly rate r (%)
 lblYears: Years t
 :::
 
+What is a flat rate, and why does it look cheap? {#s0h2 .sub tag=h3 i18n=text}
+
+A **flat rate** on a loan charges interest on the full original amount for the whole term, even though you are paying the loan back. It is simple interest, so it cannot be compared directly with a normal loan rate. {#s0fa .explain}
+
+::: html step0-3
+fl1: "Borrow 10,000 for 3 years at a flat 5%: interest is 10,000 × 0.05 × 3 = 1,500, and 36 equal payments are 11,500/36 ≈ <b>319.44</b> a month."
+fl2: "At 5% charged only on what you still owe, the payment is 299.71 a month and the interest comes to about 790."
+fl3: "To arrive at 319.44 a month, the rate on what you still owe would have to be about <b>9.3%</b> a year, nearly twice the flat rate."
+:::
+
+So compare loans by the annual percentage rate or the total repaid, not by the flat rate. The other side of the same sum, what a fixed stream of payments is worth, is on [[interest-rates-bonds#step2|Interest Rates & Bonds]]. {#s0fb .explain}
+
 ## Compounding yearly, daily or continuously: does the result grow without bound? {#step1 h2=s1t pre=1}
 
 ::: strings

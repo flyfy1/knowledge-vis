@@ -55,6 +55,19 @@ reveal: Reveal
 reset: Reset this step
 :::
 
+Follow one particle {#s0h2 .sub tag=h3 i18n=text}
+
+A steady total does not mean steady particles. Place your bet first, then look at the strip below. It records a single particle, showing whether it was A or B in every frame so far. {#s0f .explain}
+
+::: html step0-3
+trackAria: The history of one particle, left to right in time; cyan while it is A, orange while it is B
+:::
+
+::: strings
+trackWait: Place a bet or press Reveal above first.
+trackRo: Up to frame {f} this particle has switched {k} times and is now {s}. Over the same frames the number of B stayed between {lo} and {hi}.
+:::
+
 ::: strings
 guessPrompt: Place your bet: did the reaction stop at balance?
 events: conversion events
@@ -159,6 +172,8 @@ warm: Warm
 
 Temperature is qualitative here: both probabilities change with different amplitudes; this is not a quantitative Arrhenius calculation. {#step3hint .hint i18n=text}
 
+**Why does warming not speed both directions up by the same factor?** Every conversion has to clear an energy barrier, and the hotter it is, the better the odds. The direction with the higher barrier is the more sensitive to temperature. That is the endothermic direction, so warming speeds it up more and K grows. [[activation-energy#step2|Activation energy]] covers this exponential law, and example 3 in the worked examples puts numbers to it. {#s3a .explain}
+
 ::: strings
 heatSensitive: this page treats forward as endothermic
 equilibriumB: B share at balance
@@ -188,6 +203,8 @@ Both runs are drawn together: compare their frames to balance and check whether 
 :::
 
 A catalyst changes the time to balance, not the thermodynamic balance position. {#step4hint .hint i18n=text}
+
+The reason is again the barrier. A catalyst opens a route with a lower one, and lowers it by the same amount in both directions, so both rates are multiplied by the same factor and their ratio, K, stays the same. {#s4a .explain}
 
 Le Chatelier’s principle: what shifts an equilibrium {#s4h .sub tag=h3 i18n=text}
 
@@ -246,6 +263,18 @@ ex7: "Solve: x = 7.07 / 9.07 ≈ 0.78"
 ex8: "[H₂] = [I₂] ≈ 0.22 mol/L and [HI] ≈ 1.56 mol/L. Check: 1.56² / 0.22² ≈ 50"
 :::
 
+Example 3: how far does 40 K of warming move the balance? {#s6h4 .sub tag=h3 i18n=text}
+
+Suppose A ⇌ B has a barrier of 30 kJ/mol forward and 20 kJ/mol in reverse. The difference, 10 kJ/mol, is the heat the forward reaction absorbs. At 300 K, K = 0.67. Rates change with temperature as e<sup>−E/RT</sup>. {#s6e .explain}
+
+::: html step6-4
+ex9: "From 300 K to 340 K the forward rate becomes 4.1 times as fast and the reverse rate 2.6 times"
+ex10: "K becomes 0.67 × 4.12 / 2.57 ≈ 1.07"
+ex11: "The share of B, K/(1 + K), rises from 40% to about 52%"
+:::
+
+Both directions are faster, so balance is also reached sooner; it moves only because they do not speed up equally. The barriers are chosen for illustration and do not belong to a real reaction. The Warm button in step 3 uses its own schematic factors, so the share of B rises less there. {#s6f .explain}
+
 Which way will a reaction go? Compare Q with K {#s6h3 .sub tag=h3 i18n=text}
 
 The **reaction quotient Q** has the same formula as K but uses the concentrations at this moment, whether or not the system is at equilibrium. {#s6d .explain}
@@ -287,6 +316,35 @@ nav7: Q&A
 :::
 
 QUESTIONS AND COMMON MISTAKES {#step7k .step-kicker i18n=text}
+
+What are ten examples of chemical equilibrium? {#egh .sub tag=h3 i18n=text}
+
+Each of these reactions runs both ways. The right-hand column says which change moves the balance. {#ega .explain}
+
+::: html step7-1
+egH1: "Reversible reaction"
+egH2: "Where it matters, and what shifts it"
+eg1: "N₂ + 3 H₂ ⇌ 2 NH₃"
+eg1a: "Making ammonia for fertiliser. High pressure favours ammonia; heat favours the starting gases."
+eg2: "2 SO₂ + O₂ ⇌ 2 SO₃"
+eg2a: "Making sulfuric acid. Extra oxygen pushes it to the right."
+eg3: "CO + H₂O ⇌ CO₂ + H₂"
+eg3a: "Making hydrogen. It gives out heat, so a cooler reactor leaves less CO."
+eg4: "CaCO₃ ⇌ CaO + CO₂"
+eg4a: "Lime kilns. Heat and a draught that carries CO₂ away drive it to the right."
+eg5: "CO₂(g) ⇌ CO₂(aq)"
+eg5a: "Fizzy drinks. Opening the bottle lowers the pressure, and gas comes out."
+eg6: "CO₂ + H₂O ⇌ H⁺ + HCO₃⁻"
+eg6a: "Blood. Breathing out CO₂ pulls it to the left and makes blood less acidic."
+eg7: "Hb + O₂ ⇌ HbO₂"
+eg7a: "Haemoglobin (simplified). Oxygen loads in the lungs, where there is plenty, and unloads in working muscle."
+eg8: "CaCO₃ + CO₂ + H₂O ⇌ Ca²⁺ + 2 HCO₃⁻"
+eg8a: "Caves and kettles. Water rich in CO₂ dissolves limestone; when CO₂ escapes, limescale forms."
+eg9: "N₂O₄ ⇌ 2 NO₂"
+eg9a: "A sealed tube in class. Heat turns the pale gas brown; ice water reverses it."
+eg10: "acid + alcohol ⇌ ester + water"
+eg10a: "Fruity-smelling esters. Removing the water gives more ester."
+:::
 
 Are the concentrations of reactants and products equal at equilibrium? {#q1 .sub tag=h3 i18n=text}
 

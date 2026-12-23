@@ -57,6 +57,24 @@ function render1() { const { ctx, w, h } = setup($('cv1')), m = +$('m1').value; 
 function render2() { const { ctx, w, h } = setup($('cv2')), k = +$('k2').value, x = +$('x2').value; $('k2v').textContent = k; $('x2v').textContent = x; const g = axes(ctx, w, h, 10, 10, [0, 2, 4, 6, 8, 10], [0, 2, 4, 6, 8, 10]), y = inv(k, x);
   ctx.fillStyle = 'rgba(246,164,91,0.3)'; ctx.fillRect(g.X(0), g.Y(Math.min(y, 10)), g.X(x) - g.X(0), g.Y(0) - g.Y(Math.min(y, 10))); curve(ctx, g, v => inv(k, v), 0.2, 10, COL.cyan, 10); if (y <= 10) { dot(ctx, g.X(x), g.Y(y), 7, COL.orange); line(ctx, g.X(x), g.Y(0), g.X(x), g.Y(y), COL.orange, 1, [4, 4]); line(ctx, g.X(0), g.Y(y), g.X(x), g.Y(y), COL.orange, 1, [4, 4]); }
   text(ctx, 'k = ' + k, g.X(0) + 8, g.Y(0) - 8, { size: 12, color: COL.orange, bold: true }); $('ro2').textContent = t('s2ro', { k, x, y: fmt(y), A: fmt(x * y) }) + (y > 10 ? ' ' + t('s2roOff') : ''); }
+/* Both branches of y = k/x for any sign of k (moved from the Claude Code edition, 2026-12-23). Axes run from −8 to 8. */
+const quadrant = (x, y) => x > 0 ? (y > 0 ? 1 : 4) : (y > 0 ? 2 : 3), QUAD = ['', 'I', 'II', 'III', 'IV'];
+function branchCase(k, x) { return k === 0 ? 'zero' : x === 0 ? 'x0' : 'point'; }
+function renderBranches() {
+  const N = 8, { ctx, w, h } = setup($('cv2b')), k = +$('kb').value, x = +$('xb').value, side = Math.min(w, h) - 24, ox = (w - side) / 2, oy = (h - side) / 2;
+  $('kbv').textContent = k; $('xbv').textContent = x;
+  const X = v => ox + (v + N) / (2 * N) * side, Y = v => oy + (N - v) / (2 * N) * side, what = branchCase(k, x), y = what === 'point' ? inv(k, x) : 0;
+  for (let v = -N; v <= N; v += 2) { line(ctx, X(v), Y(-N), X(v), Y(N), v ? COL.dim : COL.muted, v ? 1 : 1.5); line(ctx, X(-N), Y(v), X(N), Y(v), v ? COL.dim : COL.muted, v ? 1 : 1.5); if (v && v % 4 === 0) { text(ctx, String(v), X(v), Y(0) + 13, { align: 'center', size: 11 }); text(ctx, String(v), X(0) - 5, Y(v) + 4, { align: 'right', size: 11 }); } }
+  const on = k > 0 ? [1, 3] : k < 0 ? [2, 4] : [];
+  [[1, 6.6, 7], [2, -6.6, 7], [3, -6.6, -7.2], [4, 6.6, -7.2]].forEach(q => text(ctx, QUAD[q[0]], X(q[1]), Y(q[2]), { align: 'center', size: 13, bold: on.includes(q[0]), color: on.includes(q[0]) ? COL.cyan : COL.muted }));
+  if (what === 'point') { const yy = clamp(y, -N, N); ctx.fillStyle = 'rgba(246,164,91,0.28)'; ctx.fillRect(Math.min(X(0), X(x)), Math.min(Y(0), Y(yy)), Math.abs(X(x) - X(0)), Math.abs(Y(yy) - Y(0))); }
+  ctx.strokeStyle = COL.cyan; ctx.lineWidth = 2.5;
+  if (k === 0) { line(ctx, X(-N), Y(0), X(-0.12), Y(0), COL.cyan, 2.5); line(ctx, X(0.12), Y(0), X(N), Y(0), COL.cyan, 2.5); }
+  else [-1, 1].forEach(s => { const a = Math.abs(k) / N; ctx.beginPath(); for (let i = 0; i <= 160; i++) { const v = s * a * Math.pow(N / a, i / 160); if (i) ctx.lineTo(X(v), Y(k / v)); else ctx.moveTo(X(v), Y(k / v)); } ctx.stroke(); });
+  if (what === 'x0') line(ctx, X(0), Y(-N), X(0), Y(N), COL.red, 2, [5, 5]);
+  if (what === 'point' && Math.abs(y) <= N) dot(ctx, X(x), Y(y), 7, COL.orange);
+  $('ro2b').textContent = what === 'zero' ? t('brZero') : what === 'x0' ? t('brX0', { k }) : t('brRo', { k, x, d: x < 0 ? `(${x})` : x, y: fmt(y), q: QUAD[quadrant(x, y)], a: Math.abs(k) }) + (Math.abs(y) > N ? ' ' + t('brOff') : '');
+}
 function bars(ctx, box, fn, col, title, hl, ymax) { const n = 6, bw = box.w / n; text(ctx, title, box.x, box.y - 4, { size: 11, color: COL.ink }); line(ctx, box.x, box.y + box.h, box.x + box.w, box.y + box.h, COL.grid, 1); for (let x = 1; x <= n; x++) { const v = fn(x), hh = Math.min(box.h, v / ymax * box.h); ctx.fillStyle = x === hl ? COL.orange : col; ctx.fillRect(box.x + (x - 1) * bw + 3, box.y + box.h - hh, bw - 6, hh); text(ctx, fmt(v), box.x + (x - 0.5) * bw, box.y + box.h - hh - 3, { align: 'center', size: 9, color: COL.ink }); text(ctx, String(x), box.x + (x - 0.5) * bw, box.y + box.h + 11, { align: 'center', size: 9 }); } }
 function render3() { const { ctx, w, h, wide } = setup($('cv3')), x = +$('x3').value; $('x3v').textContent = x; const cw = wide ? w / 2 - 20 : w - 20, ch = wide ? h / 2 - 34 : h / 4 - 30, pos = (i, j) => wide ? { x: 10 + j * (w / 2), y: 22 + i * (h / 2), w: cw, h: ch } : { x: 10, y: 22 + (i * 2 + j) * (h / 4), w: cw, h: ch };
   bars(ctx, pos(0, 0), v => ratio(v, 2 * v), COL.cyan, t('dirRatio'), x, 14); bars(ctx, pos(0, 1), v => product(v, 2 * v), COL.green, t('dirProd'), x, 80); bars(ctx, pos(1, 0), v => ratio(v, 12 / v), COL.green, t('invRatio'), x, 14); bars(ctx, pos(1, 1), v => product(v, 12 / v), COL.cyan, t('invProd'), x, 14);
@@ -68,11 +86,11 @@ function render5() { const { ctx, w, h } = setup($('cv5')), q = QUESTIONS[S.q % 
   const y1 = k / q.x1; line(ctx, g.X(q.x1), g.Y(0), g.X(q.x1), g.Y(Math.min(ymax, y1)), COL.green, 1.5, [4, 4]); if (S.checked) dot(ctx, g.X(q.x1), g.Y(y1), 7, COL.green); else text(ctx, '?', g.X(q.x1), g.Y(Math.min(ymax, y1)) - 8, { align: 'center', size: 16, color: COL.green, bold: true });
   const gs = parseFloat($('g5').value); if (!S.checked) { $('ro5').textContent = t('s5roAsk', { x0: q.x0, y0: q.y0, x1: q.x1 }); return; } $('ro5').textContent = Math.abs(gs - y1) < 0.01 ? t('s5roOk', { k, x1: q.x1, y1: fmt(y1) }) : t('s5roNo', { x0: q.x0, y0: q.y0, k, x1: q.x1, y1: fmt(y1), g: isNaN(gs) ? '?' : gs }); }
 function wire() {
-  slider('L0', render0); slider('m1', render1); slider('k2', render2); slider('x2', render2); slider('x3', render3); [0, 1].forEach(i => $('sc' + i).addEventListener('click', () => { S.sc = i; const v = $('v4'); if (i === 0) { v.min = 20; v.max = 120; v.step = 10; v.value = 60; } else { v.min = 5; v.max = 60; v.step = 5; v.value = 20; } render4(); })); slider('v4', render4);
+  slider('L0', render0); slider('m1', render1); slider('k2', render2); slider('x2', render2); slider('kb', renderBranches); slider('xb', renderBranches); slider('x3', render3); [0, 1].forEach(i => $('sc' + i).addEventListener('click', () => { S.sc = i; const v = $('v4'); if (i === 0) { v.min = 20; v.max = 120; v.step = 10; v.value = 60; } else { v.min = 10; v.max = 60; v.step = 5; v.value = 20; } render4(); })); slider('v4', render4);
   $('chk5').addEventListener('click', () => { S.checked = true; render5(); }); $('nx5').addEventListener('click', () => { S.q++; S.checked = false; $('g5').value = ''; render5(); }); $('g5').addEventListener('input', () => { S.checked = false; render5(); });
 }
 
-const RENDERS = [typeof render0 === 'function' && render0, typeof render1 === 'function' && render1, typeof render2 === 'function' && render2, typeof render3 === 'function' && render3, typeof render4 === 'function' && render4, typeof render5 === 'function' && render5].filter(Boolean);
+const RENDERS = [typeof render0 === 'function' && render0, typeof render1 === 'function' && render1, typeof render2 === 'function' && render2, renderBranches, typeof render3 === 'function' && render3, typeof render4 === 'function' && render4, typeof render5 === 'function' && render5].filter(Boolean);
 function renderAll() { RENDERS.forEach(f => f()); }
 function boot() {
   initLang();
@@ -86,4 +104,4 @@ function boot() {
   renderAll();
 }
 if (typeof document !== 'undefined' && document.getElementById('ro0')) boot();
-if (typeof module !== 'undefined') module.exports = { inv,product,ratio,QUESTIONS,tripTime,workDays };
+if (typeof module !== 'undefined') module.exports = { quadrant,branchCase,inv,product,ratio,QUESTIONS,tripTime,workDays };

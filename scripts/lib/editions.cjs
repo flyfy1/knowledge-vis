@@ -9,6 +9,7 @@
  *
  * What is detected here (scripts/lib/registry.cjs writes it into every generated KNOWLEDGE_PAGES row):
  *   editions        {"claude-code": "variants/claude-code/<slug>/"} when variants/claude-code/<slug>/index.html exists
+ *                   and is a lesson: a retired edition leaves a redirect page there, which is not an edition
  *   defaultEdition  "original" (the pin) when the page.json says so, or when page-provenance.json says the page at the
  *                   canonical address is itself by Claude Code (its variant is the same lesson, promoted 2026-11-17)
  * Plain node, no dependencies; every function takes an explicit site root.
@@ -22,9 +23,20 @@ const SWITCH_VALUES = ['original', ...Object.keys(EDITION_DIRS)];
 // page-provenance.json developer of each edition: a canonical page by that developer is never sent to the copy.
 const EDITION_DEVELOPER = { 'claude-code': 'Claude Code' };
 
+// A retired edition: its index.html is only a meta-refresh page to the original (specs/claude-code-editions.md「退役」).
+const REFRESH = /<meta\b[^>]*http-equiv=["']refresh["'][^>]*content=["']\s*0\s*;\s*url=([^"']+)["']/i;
+function redirectTarget(file) {
+  if (!fs.existsSync(file)) return null;
+  const m = fs.readFileSync(file, 'utf8').match(REFRESH);
+  return m ? m[1] : null;
+}
+
 function detect(root, slug) {
   const out = {};
-  for (const [id, dir] of Object.entries(EDITION_DIRS)) if (fs.existsSync(path.join(root, dir, slug, 'index.html'))) out[id] = dir + slug + '/';
+  for (const [id, dir] of Object.entries(EDITION_DIRS)) {
+    const file = path.join(root, dir, slug, 'index.html');
+    if (fs.existsSync(file) && !redirectTarget(file)) out[id] = dir + slug + '/';
+  }
   return Object.keys(out).length ? out : null;
 }
 
@@ -65,4 +77,4 @@ function switchProblems(config) {
   return out;
 }
 
-module.exports = { EDITION_DIRS, SWITCH_VALUES, detect, pinOf, defaultPath, switchProblems };
+module.exports = { EDITION_DIRS, SWITCH_VALUES, redirectTarget, detect, pinOf, defaultPath, switchProblems };

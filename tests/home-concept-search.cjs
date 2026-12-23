@@ -3,6 +3,11 @@
 //   NODE_PATH=~/Documents/integ-life/integ-games/node_modules HOME_TEST_URL=http://127.0.0.1:18890/ node tests/home-concept-search.cjs
 const { chromium } = require('playwright');
 const assert = require('node:assert/strict');
+// All concepts of the sharded index. The page uses them only when every chunk has loaded, so a query must not be judged before that.
+const TOTAL = (() => { const fs = require('node:fs'), vm = require('node:vm'), root = require('node:path').resolve(__dirname, '..') + '/', w = { window: {} };
+  vm.runInNewContext(fs.readFileSync(root + 'search/manifest.js', 'utf8'), w);
+  for (const c of w.window.KNOWLEDGE_CONCEPTS.chunks) vm.runInNewContext(fs.readFileSync(root + c.split('?')[0], 'utf8'), w);
+  return w.window.KNOWLEDGE_CONCEPTS.concepts.length; })();
 const base = process.env.HOME_TEST_URL || 'http://127.0.0.1:18776/';
 let checks = 0; const ok = (v, m) => { assert.ok(v, m); checks++; };
 (async () => {
@@ -18,7 +23,7 @@ let checks = 0; const ok = (v, m) => { assert.ok(v, m); checks++; };
       await page.goto(base);
       ok(lazy.length === 0, `${lang}: first paint does not load the concept index`);
       await page.locator('#siteSearch').focus();
-      await page.waitForFunction(() => window.KNOWLEDGE_CONCEPTS && window.ConceptSearch && window.KNOWLEDGE_CONCEPTS.concepts.length > 0);
+      await page.waitForFunction(n => window.KNOWLEDGE_CONCEPTS && window.ConceptSearch && window.KNOWLEDGE_CONCEPTS.concepts.length === n, TOTAL);
       ok(lazy.some(u => u.includes('search/concept-search.js')) && lazy.some(u => u.includes('search/manifest.js')) && lazy.some(u => u.includes('search/chunks/')), `${lang}: focus loads matcher + manifest + chunks`);
 
       // A layperson's word that only an alias knows: "利息"/"interest" is in no page title.

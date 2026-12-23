@@ -59,3 +59,19 @@ select{background:var(--panel2);color:var(--text);border:1px solid var(--line);b
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 .chk{flex-direction:row!important;align-items:center;gap:8px!important}.chk input{width:20px;height:20px}
 select{max-width:100%;width:100%}.controls label{min-width:0}
+
+/* ---------- table, worked examples, Q&A ---------- */
+.sub{font-size:18px;line-height:1.4;margin:24px 0 8px}
+.cmp{width:100%;border-collapse:collapse;margin:14px 0 18px;font-size:15px}
+.cmp th,.cmp td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+.cmp thead th{color:var(--accent)}
+.cmp tbody th{font-weight:600;color:var(--text)}
+.calc{color:#c9d4e2;font-size:16px;margin:10px 0 18px;padding-left:1.4em}
+.calc li{margin:4px 0}
+@media(max-width:520px){.cmp{font-size:13px;table-layout:fixed;overflow-wrap:break-word}.cmp th,.cmp td{padding:6px 5px}}
+/* landforms (moved from the Claude edition, 2026-12-23) */
+.stage.twin{display:grid;grid-template-columns:1fr 1fr;gap:10px}.stage.twin canvas{min-width:0}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;color:var(--muted);font-size:13px;margin:-4px 0 10px}.legend>span{display:inline-flex;align-items:center;gap:6px}
+.sw{display:inline-block;width:16px;height:3px;flex:none;background:#e8edf4}.sw-cut{background:#ffb454}.sw-ring{height:13px;width:13px;background:transparent;border:2px dashed #ffb454;border-radius:50%}
+.feature-row .btn[aria-pressed="true"]{border-color:var(--accent2);color:var(--accent2);font-weight:700}
+@media(max-width:640px){.stage.twin{grid-template-columns:1fr}}

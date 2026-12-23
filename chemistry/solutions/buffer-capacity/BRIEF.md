@@ -27,3 +27,24 @@
 - Step 2's axis labels were swapped (acid was printed on the base side), and adding acid raised the pH shown for water (10.85 after 0.05 mol/L). `net` is now base minus acid everywhere.
 - Excess strong acid used pH = 1 − log c instead of −log c, and water used an invented exponential. `solvePH` now solves the charge balance; tests/core.cjs pins known limits.
 - Step 2's sliders end where the chart ends (0.18 mol/L) and the chart marks the current position; step 3 names base when base is added; the pKa slider can represent 4.8.
+
+## 2026-12-23 second review (Claude Code, claude-opus-5-6; reviewer did not write the page)
+
+Corrected in the model: after excess acid, added base rebuilt A⁻ instead of first neutralising the excess, so the state depended on the order of additions; `bufferState` now uses the net amount. The step 0 gauge was upside down. The message no longer says pH moves a little once A⁻ or HA is used up. The step 3 chart follows the dose chosen on the page and marks the current C.
+Pinned in tests/core.cjs.
+After a dose larger than the buffer, the next opposite dose is said to neutralize the leftover strong acid or base. The percentage no longer runs into the pH gauge on phones.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6; reviewer did not write the page)
+
+The reworked model was checked against a separately written charge-balance solver over all 360 step-2 slider positions: largest pH difference 5e-13, inventories exact in either order of addition. No error found.
+
+## 2026-12-23 merged with the Claude Code edition (Claude Code, claude-opus-5-6)
+
+Owner's decision: one edition per topic. Borrowed, in new words and with this page's own numbers: the comparison with pure water, where the formula comes from and when it fails, capacity ≈ 0.41 × C with the 1/2 → 1/11 argument, the useful range pKa ± 1 with three pairs, why an off-centre ratio resists only one direction, and the blood example.
+Not borrowed: the buffer-index chart, the two-beaker drawing and the pair picker; the four interactions here already cover their ideas.
+Also new: worked examples, a Q&A step, and a title that says what the page answers. All numbers were computed with app.js or a separate charge-balance solver.
+
+## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
+
+Corrected: the dilution answer said that capacity shrinks by the same factor as the concentration, right after an example at 0.0001 mol/L. A charge-balance solver gives acid capacity / C = 0.41 at 0.1, 0.43 at 0.01, 0.57 at 0.001 and 1.47 at 0.0001 mol/L, so the rule now states its limit. The Chinese wrap-up now says, like the English, that buffering is strongest near pKa.
+Recomputed and unchanged: 4.62, 5.06, 5.00, 4.79, 4.96, 3.05, 0.41 C, 0.08 C, 7.40, ratio 1.5.

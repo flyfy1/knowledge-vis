@@ -163,6 +163,15 @@ axRatio: T_c / T_h
 axEta: 卡诺效率
 s4ro: T_h = {Th} K，T_c = {Tc} K（比值 {q}）：效率上限 {eta}%。要达到 100%，需要 T_c = 0 K。
 lblReverse: 倒转：制冷
+axS: 熵 S
+s6ro: "T_h = {Th} K，T_c = {Tc} K，V₂/V₁ = 2.5：宽度 ΔS = ln 2.5 = {ds} J/K。整块 Q_h = {qh} J，绿色 W = {w} J，青色 Q_c = {qc} J；W/Q_h = {eta}%。"
+barHot: "热源：{v} J/K"
+barCold: "冷源：{v} J/K"
+barTotal: "总计：{v} J/K"
+s7ro: "声称效率 {e}%（卡诺上限 {eta}%）。吸热 1000 J，要做功 W = {w} J、排热 Q_c = {qc} J。总熵变化 {tot} J/K：{verdict}"
+vOver: 不可能，总熵会减少。
+vAt: 正好是可逆极限，也就是卡诺热机。
+vUnder: 可以存在，但浪费了一些功。
 s5ro: 热侧 {Th} K，冷侧 {Tc} K：COP = T_c/(T_h − T_c) = {cop}；搬走 1000 J 的热要做功 {w} J，向热侧放出 {qh} J。
 :::
 
@@ -185,7 +194,7 @@ ex3: 净功：W = Q<sub>h</sub> − Q<sub>c</sub> ≈ 183 J
 ex4: 效率：η = W/Q<sub>h</sub> = 183/458 ≈ 40%，与 1 − 300/500 相同
 :::
 
-第二行用到了 V<sub>3</sub>/V<sub>4</sub> = V<sub>2</sub>/V<sub>1</sub>。原因是绝热过程中 TV<sup>γ−1</sup> 不变，两段绝热过程把体积放大或缩小的倍数相同，都是 (T<sub>h</sub>/T<sub>c</sub>)<sup>1/(γ−1)</sup>。于是两个对数相等、可以约掉，只剩 Q<sub>c</sub>/Q<sub>h</sub> = T<sub>c</sub>/T<sub>h</sub>。所以效率公式里既没有气体的种类，也没有热机的大小。 {#s6b .explain}
+第二行用到了 V<sub>3</sub>/V<sub>4</sub> = V<sub>2</sub>/V<sub>1</sub>。原因是绝热过程中 TV<sup>γ−1</sup> 不变，两段绝热过程把体积放大或缩小的倍数相同，都是 (T<sub>h</sub>/T<sub>c</sub>)<sup>1/(γ−1)</sup>。于是两个对数相等、可以约掉，只剩 Q<sub>c</sub>/Q<sub>h</sub> = T<sub>c</sub>/T<sub>h</sub>。所以效率公式里既没有气体的种类，也没有热机的大小。换成 1 mol 气体，nR = 8.314 J/K，上面的能量都乘以 8.314（Q<sub>h</sub> ≈ 3809 J，W ≈ 1524 J），效率仍是 40%。 {#s6b .explain}
 
 例 2：蒸汽 600 ℃、冷却水 30 ℃ 的电厂 {#s6h2 .sub tag=h3 i18n=text}
 
@@ -193,7 +202,21 @@ ex4: 效率：η = W/Q<sub>h</sub> = 183/458 ≈ 40%，与 1 − 300/500 相同
 
 用熵得到同样的结果 {#s6h3 .sub tag=h3 i18n=text}
 
-可逆循环不改变总[[which-way-reactions-go#ch1|熵]]：热源失去的 Q<sub>h</sub>/T<sub>h</sub>，正好等于冷源得到的 Q<sub>c</sub>/T<sub>c</sub>。例 1 中两者都约为 0.916 J/K。画在温度–熵（T–S）图上，卡诺循环就是一个矩形：等温过程是上下两条水平边，绝热过程是左右两条竖直边。 {#s6d .explain}
+可逆循环不改变总[[which-way-reactions-go#ch1|熵]]：热源失去的 Q<sub>h</sub>/T<sub>h</sub>，正好等于冷源得到的 Q<sub>c</sub>/T<sub>c</sub>。例 1 中两者都约为 0.916 J/K。画在温度–熵（T–S）图上，卡诺循环就是一个矩形：等温过程是上下两条水平边，绝热过程是左右两条竖直边。下图的纵轴从绝对零度画起：上边以下的整块面积是 Q<sub>h</sub>，两个温度之间的绿色部分是 W，再往下的青色部分是 Q<sub>c</sub>。绿色占总高度的比例是 (T<sub>h</sub> − T<sub>c</sub>)/T<sub>h</sub>，正好就是效率。 {#s6d .explain}
+
+::: html step6-2
+s6cv: 从绝对零度画起的卡诺循环温度–熵图：上方绿色矩形是功 W，下方青色矩形是排出的热 Q_c
+:::
+
+有人声称热机效率很高，怎么判断可不可能？ {#s6h4 .sub tag=h3 i18n=text}
+
+还是算熵。只要热机工作在两个温度之间，不管用什么气体、走什么循环，都可以这样算。转完一圈，热机回到原来的状态，自身的熵没有变；热源的熵减少 Q<sub>h</sub>/T<sub>h</sub>，冷源的熵增加 Q<sub>c</sub>/T<sub>c</sub>，而热力学第二定律要求总熵不能减少。这里设热机每圈吸热 1000 J。把「声称的效率」往上拖，看总熵的变化：大于零，这台热机可以存在，但浪费了一些功；等于零，正是卡诺热机；小于零，谁也造不出来。 {#s6e .explain}
+
+::: html step6-3
+s7cv: 三根条：热源减少的熵、冷源增加的熵，以及两者之和
+lblClaim: 声称的效率（%）
+setCarnot: 设为卡诺效率
+:::
 
 ## 把循环倒过来，花功就能把热从冷处搬到热处吗？ {#step5 h2=s5t pre=1}
 
@@ -257,6 +280,6 @@ nav7: 问答
 
 卡诺循环倒过来有什么用？ {#q7 .sub tag=h3 i18n=text}
 
-它给出冰箱和热泵的上限。制冷时，性能系数 COP 最高是 T<sub>c</sub>/(T<sub>h</sub> − T<sub>c</sub>)，见第 5 步；制热时最高是 T<sub>h</sub>/(T<sub>h</sub> − T<sub>c</sub>)。[[how-a-heat-pump-moves-heat#ch3|真实的热泵离上限有多远]]，另有一篇长文细算。 {#a7 .explain}
+它给出冰箱和热泵的上限。制冷时，性能系数 COP 最高是 T<sub>c</sub>/(T<sub>h</sub> − T<sub>c</sub>)，见第 5 步；制热时最高是 T<sub>h</sub>/(T<sub>h</sub> − T<sub>c</sub>)，总是正好多 1，因为输入的功最后也变成了热侧的热。[[how-a-heat-pump-moves-heat#ch3|真实的热泵离上限有多远]]，另有一篇长文细算。 {#a7 .explain}
 
 本页完成。 {#done .readout .success i18n=text}

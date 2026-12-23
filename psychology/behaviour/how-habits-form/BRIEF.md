@@ -155,3 +155,25 @@ replacements was applied with a small Python script (exact-match, count-checked)
 
 Checks after edits: `build-pages` built 339 keys/lang, `--check` OK (outputs match the sources); `tests/models.cjs`
 227/227 (one more than before: the added alias); `tests/browser.cjs` on port 18926 58/58. No test was changed.
+
+## 2026-12-23 search-intent change (Claude Code, claude-opus-5-6; self-check only)
+
+Search Console, 2026-12-10 to 12-22: "habit formation" had 313 impressions, all on the Chinese page: 302 from Hong Kong and 11 from Taiwan, all desktop. The English page had none. Both URLs are indexed, each is its own canonical, and hreflang and the sitemap agree, so Google showed the Chinese edition to readers in Chinese-language markets. No tag was wrong.
+The English page never used the phrase outside its source list. Title, description, an opening definition and three headings now do. The Chinese page gives the English term once for readers who search with it.
+Titles before: "How Habits Form, and Why They're Hard to Break · A Hands-on Essay" / 习惯是怎么养成的，又为什么那么难改 · 一篇可以动手的长文.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6)
+
+Model figures recomputed and consistent with the prose (4.5% by day 21, about day 157 for nine in ten, 13 against 29 presses, 82% to 24.4%). Corrected: two passages announced the child-development essays as not yet live; both are, and are now linked. In Chinese, the bar height was called a per-minute rate although it is relative, and 复燃 was given as a translation of renewal although it usually names another effect. The literature figures (Lally, Webb and Sheeran, Gollwitzer and Sheeran and others) were compared with the reviewer's own knowledge only, not looked up again.
+
+- The canvas sweep also found the vertical-axis label of the chapter 4 chart cut off at 390 and 320 px; the label is shorter now in both languages.
+
+## 2026-12-23 study figures checked against the papers (Claude Code, claude-opus-5-6)
+
+Table rows 2, 4, 5, 11 to 13, 20, 21, 23, 25 to 27, 30, 32, 34, 35, 37 to 39 were compared with the papers (which ones in full, in abstract or through another paper is listed under Sources on the page). Corrected:
+- Lally 2010: the examples "water after breakfast" and "50 sit-ups" are not in the paper; it gives water with lunch, fruit with lunch and a 15-minute run before dinner. 96 volunteers, 82 with enough data, curve fitted for 62, good fit for 39. The median of 66 and the range 18 to 254 belong to those 39, as the page said. Exercise 91 days, drinking 59, p = .328, so "simple becomes automatic faster" is now worded as not significant (chapters 3 and 8).
+- Wood, Quinn and Kashy 2002: 35% and 43% in its two studies, not "over 40%".
+- Quinn 2010: monitoring beat stimulus control; distraction did not differ from either.
+- Verplanken and Roy 2016: 800 recruited; the intervention worked better among recent movers. Not a few hundred households.
+- Rozin 2011: 8 to 16%, not "a tenth". Kaushal and Rhodes 2015: at least four visits a week for six weeks. Milkman 2021: 8% still measurable afterwards.
+Not confirmed: the devaluation method of Adams 1982 (lithium chloride) was seen only in search summaries.

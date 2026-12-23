@@ -24,3 +24,7 @@ After this lesson, a learner can read a discrete probability distribution, compu
 
 - `tests/core.cjs` checks normalization, moments, tail monotonicity, skew response, and misconception feedback.
 - Manual smoke path: preset → adjust all sliders → threshold → quiz → language toggle → reset.
+
+## 2026-12-23 language of the English address (Claude Code, claude-opus-5-6; self-check only)
+
+The page under /en/ showed Chinese to every visitor: its script started in Chinese and ignored the address. It now starts in the language of `data-lang-url`, which scripts/build-lang-pages.cjs writes on `<html>`.

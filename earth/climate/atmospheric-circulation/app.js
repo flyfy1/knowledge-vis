@@ -63,6 +63,12 @@ function surfaceMeridional(lat) { const c = cellOf(lat), s = lat >= 0 ? 1 : -1; 
 function zonalSign(lat) { return Math.sign(coriolis(lat) * surfaceMeridional(lat)); } // +1 toward east (westerly wind), -1 toward west (easterly wind)
 function beltName(lat) { const c = cellOf(lat); return ['trade', 'westerlies', 'polar'][c]; }
 function verticalAt(lat) { const a = Math.abs(lat); return a < 12 ? 'rise' : (a >= 24 && a <= 36) ? 'sink' : (a >= 54 && a <= 66) ? 'rise' : a > 80 ? 'sink' : 'none'; }
+/* Energy balance by latitude (North's two-term solution): absorbed Q(x) = Q0 + Q2 P2(x), emitted A + B T, transport as diffusion D; x = sin(latitude).
+   T = T0 + T2 P2(x) with T0 = (Q0 - A) / B and T2 = Q2 / (B + 6 D). Northward power across a latitude circle: -2 pi a^2 D (1 - x^2) dT/dx, largest at x = 1/sqrt(3), 35.3 degrees. */
+const EB = { A: 203.3, B: 2.09, Q0: 340 * (0.68 + 0.2 * 0.477 / 5), Q2: -340 * (0.68 * 0.477 + 0.2 - 0.2 * 0.477 * 2 / 7), a: 6.371e6 };
+const P2 = x => (3 * x * x - 1) / 2;
+function tempAt(lat, D) { return (EB.Q0 - EB.A) / EB.B + EB.Q2 / (EB.B + 6 * D) * P2(Math.sin(lat * Math.PI / 180)); }
+function transportPW(lat, D) { const x = Math.sin(lat * Math.PI / 180); return -2 * Math.PI * EB.a * EB.a * D * (1 - x * x) * 3 * x * EB.Q2 / (EB.B + 6 * D) / 1e15; }
 function loopSpeed(dT) { return dT <= 0 ? 0 : 0.35 * Math.sqrt(dT / 30); }       // toy: speed grows with the temperature contrast, arbitrary units
 function landSeaDelta(month) { const ph = (month - 7) / 12 * 2 * Math.PI; return 10 * Math.cos(ph) ; } // land minus sea temperature anomaly (K, toy) peaking in July
 function monsoonWind(month) { const d = landSeaDelta(month); return Math.abs(d) < 0.5 ? 'calm' : d > 0 ? 'onshore' : 'offshore'; }
@@ -70,7 +76,7 @@ function wetIndex(lat, shift) { return Math.round((0.5 + 0.5 * Math.cos(6 * (lat
 const fmt1 = v => (Math.round(v * 10) / 10).toFixed(1), fmt2 = v => (Math.round(v * 100) / 100).toFixed(2);
 const fmtF = v => Number.isFinite(v) ? fmt2(v) : '∞';
 const fmtE = v => { const [m, x] = v.toExponential(2).split('e'); return m.replace('-', '−') + '×10' + x.replace(/[-\d]/g, c => c === '-' ? '⁻' : '⁰¹²³⁴⁵⁶⁷⁸⁹'[c]); };
-const S = { lat0: 60, dT: 30, parcel: 0, lat2: 20, lat3: 15, month: 7, lat5: 30, shift: 0 };
+const S = { lat0: 60, dT: 30, parcel: 0, lat2: 20, lat3: 15, month: 7, lat5: 30, shift: 0, D6: 0.6 };
 const loop1 = ticker(dt => { S.parcel = (S.parcel + dt * loopSpeed(S.dT) * 0.6) % 1; render1(); });
 
 /* ---- Step 0: heating vs latitude ---- */
@@ -126,6 +132,7 @@ function render2() {
   ctx.strokeStyle = COL.grid; ctx.lineWidth = 1; for (let i = 1; i < 6; i++) { line(ctx, 0, h * i / 6, w, h * i / 6, '#16283a', 1); }
   text(ctx, t('north'), cx, 14, { align: 'center', size: 11 }); text(ctx, t('south'), cx, h - 6, { align: 'center', size: 11 });
   text(ctx, t('west'), 8, cy, { size: 11 }); text(ctx, t('east'), w - 8, cy, { align: 'right', size: 11 });
+  if (Math.abs(lat) === 30 || Math.abs(lat) === 60) { dot(ctx, cx, cy, 5, COL.ink); $('ro2').textContent = t('s2roB', { lat: lat, f: fmtE(f), dir: f > 0 ? t('deflR') : t('deflL') }); return; } // edge of two cells: no steady push, as step 3 says
   const mv = surfaceMeridional(lat), zs = zonalSign(lat), len = Math.min(w, h) * 0.3;
   // raw push (toward the equator) in cyan, deflected resultant in orange
   const dy = -mv * len * 0.9, dx = zs * len * Math.min(1, Math.abs(f) / (2 * OMEGA) * 1.4);
@@ -177,7 +184,18 @@ function render5() {
   line(ctx, X(lat), L.y, X(lat), L.y + L.h, COL.ink, 1.5, [4, 3]); dot(ctx, X(lat), Y(wetIndex(lat, sft)), 6, COL.orange);
   const wi = wetIndex(lat, sft); $('ro5').textContent = t('s5ro', { lat: lat, s: sft, wi: fmt2(wi), kind: t(wi > 0.75 ? 'k_wet' : wi < 0.25 ? 'k_dry' : 'k_mid') });
 }
+function render6() {
+  const { ctx, w, h } = setup($('cv6')), D = S.D6, L = { x: 44, y: 26, w: w - 60, h: h - 62 }, lo = -80, hi = 60, X = a => L.x + a / 90 * L.w, Y = v => L.y + L.h - (v - lo) / (hi - lo) * L.h;
+  axes(ctx, L); [-80, -40, 0, 40].forEach(v => { line(ctx, L.x, Y(v), L.x + L.w, Y(v), '#1d3040', 1); text(ctx, String(v).replace('-', '−'), L.x - 4, Y(v) + 3, { align: 'right', size: 10 }); });
+  [0, 30, 60, 90].forEach(a => text(ctx, a + '°', X(a), L.y + L.h + 14, { align: 'center', size: 10 })); text(ctx, t('axLat'), L.x + L.w, L.y + L.h + 28, { align: 'right', size: 11 }); text(ctx, t('axTemp'), 8, 14, { size: 11 });
+  const pts = d => { const o = []; for (let a = 0; a <= 90; a += 2) o.push([X(a), Y(tempAt(a, d))]); return o; };
+  ctx.setLineDash([5, 4]); curve(ctx, pts(0), COL.muted, 1.5); ctx.setLineDash([]); text(ctx, t('noTr'), X(66), Y(tempAt(66, 0)) + 18, { align: 'right', size: 11 });
+  if (D > 0) curve(ctx, pts(D), COL.orange, 3); dot(ctx, X(0), Y(tempAt(0, D)), 5, COL.orange); dot(ctx, X(90), Y(tempAt(90, D)), 5, COL.orange);
+  const n0 = v => String(Math.round(v)).replace('-', '−'), eq = tempAt(0, D), po = tempAt(90, D), q = { D: fmt2(D), eq: n0(eq), po: n0(po), gap: n0(Math.round(eq) - Math.round(po)), pw: fmt1(transportPW(35.264, D)) };
+  $('ro6').textContent = t(D > 0 ? 's1rob' : 's1rob0', q);
+}
 function wire() {
+  slider('tr6', v => { S.D6 = v; render6(); });
   slider('lat0', v => { S.lat0 = v; render0(); }); slider('dt1', v => { S.dT = v; render1(); });
   $('play1').addEventListener('click', () => { if (loop1.running) loop1.stop(); else if (!reduceMotion()) loop1.start(); else { S.parcel = (S.parcel + 0.1) % 1; } render1(); });
   $('reset1').addEventListener('click', () => { loop1.stop(); S.parcel = 0; S.dT = 30; $('dt1').value = 30; $('dt1v').textContent = 30; render1(); });
@@ -186,7 +204,7 @@ function wire() {
 }
 
 /* boot */
-const RENDERS = [render0, render1, render2, render3, render4, render5];
+const RENDERS = [render0, render1, render2, render3, render4, render5, render6];
 function renderAll() { RENDERS.forEach(f => f()); }
 function boot() {
   initLang();
@@ -201,4 +219,4 @@ function boot() {
 }
 if (typeof document !== 'undefined' && document.getElementById('ro0')) boot();
 
-if (typeof module !== 'undefined') module.exports = { insolation, footprint, coriolis, cellOf, surfaceMeridional, zonalSign, beltName, verticalAt, loopSpeed, landSeaDelta, monsoonWind, wetIndex };
+if (typeof module !== 'undefined') module.exports = { tempAt, transportPW, EB, insolation, footprint, coriolis, cellOf, surfaceMeridional, zonalSign, beltName, verticalAt, loopSpeed, landSeaDelta, monsoonWind, wetIndex };

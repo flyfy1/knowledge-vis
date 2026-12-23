@@ -38,6 +38,15 @@
    ]
   },
   {
+   "from": "genetics-probability",
+   "links": [
+    {
+     "from": null,
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "why-probability-fools-us",
    "links": [
     {

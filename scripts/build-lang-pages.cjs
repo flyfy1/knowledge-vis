@@ -294,6 +294,9 @@ function finish(html, lang, route, canonicalPair) {
   });
   // The GA tag was injected before this step with the page's root path: the English page reports its own URL.
   if (lang === 'en') html = html.replace(/(<script\b[^>]*\bsrc="\/google-analytics\.js[^"]*"[^>]*\bdata-page=")(\/[^"]*")/g, (m, a, b) => a + '/' + EN_DIR + b);
+  // Root-absolute links to the home page ("back to the index" on some lessons) would drop an English reader on the
+  // Chinese home. A link that names its language (hreflang) is a language switch and stays as it is.
+  if (lang === 'en') html = html.replace(/<a\b[^>]*>/gi, tag => /\bhreflang=/i.test(tag) ? tag : tag.replace(/(\shref=(["']))\/(?=[#?"'])/i, '$1/' + EN_DIR + '/'));
   const head = html.match(/<head\b[^>]*>/i);
   if (!head) throw new Error('No <head>: ' + route);
   html = html.replace(head[0], () => head[0] + '\n' + headBlock(lang, route, canonicalPair));
@@ -326,6 +329,7 @@ function build(root) {
   const reg = registry(root);
   const result = {pages: 0, paired: [], single: [], residual: []};
   const outputs = []; // {rel, zh, en}
+  const redirects = []; // meta-refresh pages: one file for both languages (their targets are relative)
 
   (function walk(dir) {
     for (const entry of fs.readdirSync(dir, {withFileTypes: true})) {
@@ -334,9 +338,10 @@ function build(root) {
       if (entry.isDirectory()) { walk(file); continue; }
       if (!entry.isFile() || !entry.name.endsWith('.html') || entry.name === 'layout.html' || entry.name === '404.html') continue;
       const html = fs.readFileSync(file, 'utf8');
-      if (!/<head\b/i.test(html) || html.includes('{{title}}') || /<meta\b[^>]*http-equiv=["']refresh["']/i.test(html)) continue;
-      if (/<meta\b[^>]*name=["']robots["'][^>]*noindex/i.test(html)) continue;
+      if (!/<head\b/i.test(html) || html.includes('{{title}}')) continue;
       const rel = path.relative(root, file).split(path.sep).join('/');
+      if (/<meta\b[^>]*http-equiv=["']refresh["']/i.test(html)) { redirects.push(rel); continue; }
+      if (/<meta\b[^>]*name=["']robots["'][^>]*noindex/i.test(html)) continue;
       if (!/^[a-zA-Z0-9/_\.\-]+$/.test(rel)) throw new Error('Unsupported public path: ' + rel);
       const route = routeOf(rel);
       result.pages++;
@@ -383,10 +388,15 @@ function build(root) {
     fs.writeFileSync(target, o.en);
     for (let d = path.posix.dirname(o.rel); d !== '.'; d = path.posix.dirname(d)) realDirs.add(d);
   }
+  // A page that became a redirect keeps a real directory under /en/ holding a link to the redirect page: the live
+  // server still has the old page's real directory there, and rsync without --delete cannot replace a directory
+  // with a symlink.
+  for (const rel of redirects) for (let d = path.posix.dirname(rel); d !== '.'; d = path.posix.dirname(d)) realDirs.add(d);
   // Everything else under /en/ is a relative symlink to the same path in the root tree.
   let links = 0;
   (function mirror(rel) {
     const from = path.join(root, rel), to = path.join(root, EN_DIR, rel);
+    fs.mkdirSync(to, {recursive: true}); // a redirect page's directory holds no generated page
     for (const entry of fs.readdirSync(from, {withFileTypes: true})) {
       if ((rel === '' && entry.name === EN_DIR) || omitted(root, from, entry.name) || /\.(md|cjs|sh)$/.test(entry.name)) continue; // solution.py stays: lessons link to it
       const child = rel ? rel + '/' + entry.name : entry.name;

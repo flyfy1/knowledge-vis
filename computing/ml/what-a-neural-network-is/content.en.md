@@ -113,8 +113,8 @@ cv.x1: Input 1
 cv.y1: Input 2
 cv.raw: unripe
 cv.ripe: ripe
-cv.neg: should be no
-cv.pos: should be yes
+cv.neg: answer no
+cv.pos: answer yes
 read.right: Correct
 read.n: Mistakes it has fixed
 say.done: <em>All correct</em>, after fixing {n} mistakes. It could do this because a straight line can separate these two groups.

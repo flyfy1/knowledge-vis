@@ -362,7 +362,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.sub": "认知",
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#ch8\">本页第 8 章</a>",
-  "site.bl.2": "<a href=\"../../behaviour/how-habits-form/\">习惯是怎么养成的，又为什么那么难改</a>：<a href=\"../../behaviour/how-habits-form/#ch2\">该文第 2 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.2": "<a href=\"../../behaviour/how-habits-form/\">习惯养成：习惯是怎么形成的，要多少天，为什么难改</a>：<a href=\"../../behaviour/how-habits-form/#ch2\">该文第 2 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.3": "<a href=\"../../../signal/systems/convolution/\">卷积 · 一步一交互</a>：<a href=\"../../../signal/systems/convolution/#step5\">该课第 5 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.4": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch5\">该文第 5 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",

@@ -27,3 +27,16 @@
 - `node tests/core.cjs`
 - `node --check app.js`
 - 手工重点：`Aa × Aa` 得到 1:2:1 / 3:1；`r=50%` 得到 9:3:3:1；显性证据 + Aa 得到 2/3；三题可完成。
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Search Console, 2026-12-10 to 12-22: 78 impressions over the "gamete" queries, average position 40.6. Step 0 now says how to list the gametes of a genotype, with four examples (2, 4, 4 and 8 kinds).
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6)
+
+The added list of gametes is right (2, 4, 4 and 8 kinds). Corrected in the older text: the dominant phenotype leaves three cells, not two; the 9 : 3 : 3 : 1 chip rounded to whole numbers and so still showed 9 : 3 : 3 : 1 at r = 40%, and gamete shares could add up to 102%, so both now keep one decimal; the readout for linked genes says that A and B are taken to sit on the same chromosome; three labels on the conditional cards were English on the Chinese page; the phenotype bars had been empty since the page was made (an inline span has no width) and now show; the map legend said darker where the cells get brighter; the filter list showed two remaining cells instead of three; the chapter button had dark text on a dark ground because the page and the shared button used the same colour name.
+
+## 2026-12-23 merged with the Claude Code edition (Claude Code, claude-opus-5-6)
+
+Owner's decision: one edition per topic. Moved: the small batch of offspring (binomial bars and a simulation), now at the end of step 1. It answers the most common misreading of 3:1, and this page had nothing on scatter.
+Not borrowed: the gamete-by-gamete draw, the 16-cell square and the linkage step (step 2 here), the test-cross simulation, the probability tree for the next generation.

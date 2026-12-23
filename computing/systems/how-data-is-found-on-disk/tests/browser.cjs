@@ -60,8 +60,9 @@ async function drive(page, tag) {
   const a = await txt('#c6Fp'); await range('#c6K', 1); ok(await txt('#c6Fp') !== a, `${tag}: filter responds`); await click('#c6S');
   await click('input[name=c7P][value=tier]'); ok(await txt('#c7Runs') === '27', `${tag}: tiering T = 10 has 27 files`); await range('#c7T', 2); ok(await txt('#c7Runs') === '10', `${tag}: T = 2 has 10`);
   for (const id of ['c2', 'c3', 'c4', 'c5', 'c6', 'c7']) {
-    await page.$eval(`#${id}Cv`, e => e.scrollIntoView({ block: 'center' })); await page.waitForTimeout(120);
-    ok(await page.$eval(`#${id}Cv`, c => { const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let k = 0; for (let i = 3; i < d.length; i += 4) if (d[i]) k++; return k > 500; }), `${tag}: ${id} canvas is drawn`);
+    await page.$eval(`#${id}Cv`, e => e.scrollIntoView({ block: 'center' })); // canvases draw once in view, after the smooth scroll (0.5 to 0.8 s)
+    const drawn = await page.waitForFunction(q => { const c = document.querySelector(q), d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let k = 0; for (let i = 3; i < d.length; i += 4) if (d[i]) k++; return k > 500; }, `#${id}Cv`, { timeout: 5000 }).then(() => true, () => false);
+    ok(drawn, `${tag}: ${id} canvas is drawn`);
   }
 }
 (async () => {

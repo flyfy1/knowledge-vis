@@ -367,12 +367,12 @@ window.ESSAY_COPY.zh = {
   "site.rel.14": "<a href=\"../../../variants/claude-code/pressure/\">压强</a>",
   "site.rel.15": "<a href=\"../../../variants/claude-code/buoyancy-archimedes/\">浮力与阿基米德</a>",
   "site.rel.16": "<a href=\"../../../variants/claude-code/resonance/\">共振 · 踩中节拍，小推也能荡高</a>",
-  "site.rel.17": "<a href=\"../../../variants/claude-code/frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>",
+  "site.rel.17": "<a href=\"../../../signal/systems/frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>",
   "site.rel.18": "<a href=\"../../../variants/claude-code/standing-wave/\">驻波 · 原地起伏的波</a>",
   "site.rel.19": "<a href=\"../../control/step-response/\">阶跃响应 · 阻尼比决定冲多远，固有频率决定多快</a>",
   "site.rel.20": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>",
   "site.rel.21": "<a href=\"../../../variants/claude-code/mechanical-energy/\">机械能守恒 · 过山车的能量账本</a>",
   "site.rel.22": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>",
-  "site.rel.23": "<a href=\"../../../variants/claude-code/poisson-process/\">泊松过程 · 随机到达的规律</a>",
+  "site.rel.23": "<a href=\"../../../probability/stochastic/poisson-process/\">泊松过程：定义、公式和算例</a>",
   "site.rel.24": "<a href=\"../../../variants/claude-code/risk-pooling/\">风险池化与保险 · 一万人各摊一点</a>"
 };

@@ -130,7 +130,7 @@
   }
 </style>
 <link rel="stylesheet" href="../../../page-provenance.css">
-<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261121a">
+<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261223c">
 </head>
 <body>
 <div class="topbar">
@@ -526,7 +526,7 @@
       <li data-i18n-html="site.rel.2"><a href="../a-secret-in-public/">当着所有人的面约定一个秘密</a></li>
       <li data-i18n-html="site.rel.3"><a href="../../software/how-git-stores-history/">Git 如何存下全部历史</a></li>
       <li data-i18n-html="site.rel.4"><a href="../how-a-computer-boots/">电脑是怎么开机的</a></li>
-      <li data-i18n-html="site.rel.5"><a href="../../../variants/claude-code/poisson-process/">泊松过程 · 随机到达的规律</a></li>
+      <li data-i18n-html="site.rel.5"><a href="../../../probability/stochastic/poisson-process/">泊松过程：定义、公式和算例</a></li>
       <li data-i18n-html="site.rel.6"><a href="../../../probability/stochastic/random-walks/">随机游走与布朗运动</a></li>
       <li data-i18n-html="site.rel.7"><a href="../../../variants/claude-code/bayes-updating/">贝叶斯 · 先查底子，再看证据</a></li>
       <li data-i18n-html="site.rel.8"><a href="../../../economics/money/what-makes-a-stablecoin-stable/">稳定币、数字人民币和“新钱”</a></li>
@@ -545,10 +545,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>S. Nakamoto，Bitcoin: A Peer-to-Peer Electronic Cash System（2008）：第 4 节工作量证明，第 8 节简化支付验证，第 11 节追赶概率和结果表（https://bitcoin.org/bitcoin.pdf，2026 年 12 月 2 日读取）。Bitcoin Core 源代码 src/kernel/chainparams.cpp（两周目标、10 分钟间隔、210,000 块减半）与 src/pow.cpp（4 倍上下限）。L. Lamport、R. Shostak、M. Pease，The Byzantine Generals Problem，ACM TOPLAS 4(3)，382–401，1982。M. Fischer、N. Lynch、M. Paterson，Impossibility of Distributed Consensus with One Faulty Process，J. ACM 32(2)，374–382，1985。M. Castro、B. Liskov，Practical Byzantine Fault Tolerance，OSDI 1999。R. Merkle，Secrecy, Authentication, and Public Key Systems（博士论文，斯坦福，1979）。I. Eyal、E. G. Sirer，Majority is not Enough: Bitcoin Mining is Vulnerable，Financial Cryptography 2014（arXiv 1311.0243）。C. Grunspan、R. Pérez-Marco，Double spend races，IJTAF 21(8)，2018（arXiv 1702.02867）。E. Budish，The Economic Limits of Bitcoin and the Blockchain，NBER w24717，2018；发表版 Trust at Scale，QJE 140，2025。V. Buterin、V. Griffith，Casper the Friendly Finality Gadget（arXiv 1710.09437，2017）；V. Buterin 等，Combining GHOST and Casper（arXiv 2003.03052，2020）。以太坊共识规范（github.com/ethereum/consensus-specs：phase0 与 electra 的 beacon-chain.md），ethereum.org 的权益证明、合并、Pectra、单时隙最终性和 Glamsterdam 页面，以太坊基金会博客（Pectra 2025 年 4 月 23 日、Fusaka 2025 年 11 月 6 日公告），EIP-1559、EIP-7251、EIP-7732、EIP-7782。剑桥大学贾奇商学院：2025 年 4 月 28 日比特币挖矿报告、2026 年 7 月 10 日以太坊气候足迹报告；The Energy Mag 2026 年 7 月 25 日报道；Decrypt 2022 年 9 月 15 日关于 CCRI 报告的报道。FBI IC3 公告 I-022625-PSA（2025 年 2 月 26 日）。BIP-360（github.com/bitcoin/bips）。实测数字：blockchain.com、Blockscout、mempool.space、ETHBEAT 和公共以太坊节点，均为 2026 年 12 月 2 日读取。</p><p><strong>模型。</strong>第 1 章：真 SHA-256（FIPS 180-4），块头为“序号|前一块哈希|交易|随机数”，难度为哈希开头的十六进制 0 的个数，随机数从 0 开始逐个试。第 2 章：单次 SHA-256 的默克尔树，奇数层复制最后一个。第 3 章：指数分布的块间隔（固定种子的伪随机数），每 2016 块按实际用时调整难度，上下限 4 倍；分叉率 1 − e^(−d/T)。第 4 章：中本聪的泊松近似和 Grunspan–Pérez-Marco 的负二项精确公式，以及逐块的蒙特卡洛赛跑（落后 60 块即判失败）。第 5 章：一轮投票，诚实者平分两边、坏人两边都投的最坏情况。第 6 章：Eyal–Sirer 的自私挖矿收益公式（第 8 式）与逐块模拟；攻击成本按“诚实算力每个出块间隔花一份区块奖励”计，赛跑时间用动态规划精确求期望。第 7 章：乘积恒定的兑换池，手续费 0.3%，池子 1,000 A 和 1,000 B。这篇文章由 Claude（Anthropic 的 AI）写成。</p></div></footer>
 
-<script src="models.js?v=20261209a"></script>
-<script src="copy.zh.js?v=20261209a"></script>
-<script src="copy.en.js?v=20261209a" onerror="void 0"></script>
-<script src="app.js?v=20261209a"></script>
-<script defer src="../../../site-nav.js?v=sn-20261121a"></script>
+<script src="models.js?v=20261223b"></script>
+<script src="copy.zh.js?v=20261223b"></script>
+<script src="copy.en.js?v=20261223b" onerror="void 0"></script>
+<script src="app.js?v=20261223b"></script>
+<script defer src="../../../site-nav.js?v=sn-20261223c"></script>
 </body>
 </html>

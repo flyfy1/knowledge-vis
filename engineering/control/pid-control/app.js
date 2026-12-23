@@ -20,7 +20,8 @@ function settle(value) { return value === null ? t('settleNA') : fmt(value, 1) +
 function fitCanvas(canvas) {
   const dpr = Math.min(3, window.devicePixelRatio || 1);
   const width = Math.max(260, canvas.clientWidth || 900);
-  const height = Number(canvas.getAttribute('height')) || 330;
+  const height = Number((canvas.dataset.cssH || (canvas.dataset.cssH = canvas.getAttribute('height') || ''))) || 330;
+  canvas.style.height = height + 'px';
   if (canvas.width !== Math.round(width * dpr) || canvas.height !== Math.round(height * dpr)) {
     canvas.width = Math.round(width * dpr);
     canvas.height = Math.round(height * dpr);

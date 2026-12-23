@@ -27,4 +27,9 @@ near(api.waterPH(0),4.8,1e-9,'water starts at the buffer pH');
 near(api.bufferState({acid:.05}).pH,2.90,.02,'buffer with A⁻ used up');
 near(api.bufferState({acid:.15}).pH,1.0,.02,'0.10 mol/L acid in excess');
 near(api.bufferState({acid:.01}).pH,4.8+Math.log10(.04/.06),.002,'inside the buffer region it matches Henderson–Hasselbalch');
+// Base added after too much acid first neutralizes the leftover strong acid; it does not rebuild A⁻.
+const over=api.bufferState({acid:.07,base:.01});
+assert(over.a===0&&Math.abs(over.excessAcid-.01)<1e-12,'leftover strong acid is neutralized before HA');
+const back=api.bufferState({acid:.03,base:.03});
+assert(Math.abs(back.a-.05)<1e-12&&back.excessAcid===0&&back.excessBase===0,'equal acid and base restore the buffer');
 console.log('buffer-capacity core ok');

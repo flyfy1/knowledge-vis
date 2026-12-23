@@ -8,3 +8,17 @@
 - 许可：定义本站原创；Investor.gov 仅术语对照（译文标注译自 Investor.gov，不代表 SEC 认可）；OpenStax / Saylor / Khan 原文零引用；Wikidata 仅结构化数据。
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：共用的 `text()` 加了标注避让和限界（同一次绘制中重叠的标注错开一行，文字不伸出画布），见 specs/reviews/canvas-text-survey-20261109.md。修后 `tests/canvas-text-overlap.cjs --sweep` 通过。
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Search Console, 2026-12-10 to 12-22: 134 impressions over 53 bond queries, average position 39.9. The title already asks the question and stays.
+New step 6: a full price calculation at 8% (880.22), a table of prices by rate and maturity, and four questions. Prices recomputed from the discounting formula with annual coupons.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6)
+
+All twelve prices in the table, the 880.22 example and the 5.7% current yield recomputed, all right. Link target what-the-yield-curve-says#ch3 fits. Corrected: the step 4 readout said "the long bond falls further" at every rate, although below 5% both prices rise. The step 4 chart cut off the 10-year curve below about 2.5% (1,379 at 1%); its scale now reaches 1,400.
+
+## 2026-12-23 merged with the Claude Code edition (Claude Code, claude-opus-5-6)
+
+Owner's decision: one edition per topic. Moved: setting an asking price and seeing the buyer's yield to maturity (end of step 3). It shows why the price stops where it does; the two bars here only state it. As text: prices rise a little more than they fall (Q&A).
+Not borrowed: the present-value bars and strip (step 2 and the worked example), the three maturities (step 4), and the duration step, because step 4 here deliberately stays with direction and relative size.

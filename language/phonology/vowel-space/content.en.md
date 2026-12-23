@@ -3,6 +3,7 @@ lang: en
 ---
 
 ::: strings
+docTitle: "Vowel Formants: F1 and F2 Chart for American English Vowels"
 pageTitle: Vowel Space · Placing Vowels by Two Formants
 back: ← Knowledge index
 navLabel: Vowel space steps
@@ -48,6 +49,59 @@ You can read straight off the data: “heed” and “who’d” have the lowest
 s1readout: {word} /{ipa}/: F1 {f1} Hz · F2 {f2} Hz · F3 {f3} Hz
 s1er: Note that the F3 of “heard” /ɝ/ is only {f3} Hz, clearly below the other nine vowels (all ≥ {min} Hz): the handout below only says /ɝ/ is the exception to “F1 and F2 explain the vowels” and does not mention F3; linking the two is this page’s inference.
 :::
+
+Table: F1 and F2 of ten American English vowels {#s1h .sub tag=h3 i18n=text}
+
+Averages from Peterson and Barney’s 1952 recordings of 33 men, 28 women and 15 children. As a rough guide, F1 rises as the mouth opens and the tongue drops, and F2 rises as the tongue moves forward. {#s1a .explain}
+
+::: html step1-2
+fvH1: "Vowel"
+fvH2: "Men F1 / F2 (Hz)"
+fvH3: "Women F1 / F2 (Hz)"
+fvH4: "Children F1 / F2 (Hz)"
+fv1: "heed /i/"
+fv1a: "267 / 2294"
+fv1b: "310 / 2783"
+fv1c: "360 / 3178"
+fv2: "hid /ɪ/"
+fv2a: "392 / 1993"
+fv2b: "441 / 2474"
+fv2c: "534 / 2744"
+fv3: "head /ɛ/"
+fv3a: "526 / 1854"
+fv3b: "608 / 2334"
+fv3c: "700 / 2616"
+fv4: "had /æ/"
+fv4a: "664 / 1727"
+fv4b: "863 / 2049"
+fv4c: "1017 / 2334"
+fv5: "hud /ʌ/"
+fv5a: "631 / 1192"
+fv5b: "758 / 1409"
+fv5c: "855 / 1592"
+fv6: "hod /ɑ/"
+fv6a: "718 / 1091"
+fv6b: "864 / 1229"
+fv6c: "1030 / 1383"
+fv7: "hawed /ɔ/"
+fv7a: "568 / 836"
+fv7b: "587 / 915"
+fv7c: "694 / 1064"
+fv8: "hood /ʊ/"
+fv8a: "437 / 1023"
+fv8b: "469 / 1162"
+fv8c: "560 / 1402"
+fv9: "who’d /u/"
+fv9a: "307 / 876"
+fv9b: "378 / 961"
+fv9c: "432 / 1193"
+fv10: "heard /ɝ/"
+fv10a: "489 / 1360"
+fv10b: "503 / 1641"
+fv10c: "569 / 1806"
+:::
+
+**Example.** Suppose a man’s vowel has F1 = 300 Hz and F2 = 2,250 Hz. In the men’s column the closest row is “heed” (267 / 2294). A child’s “heed” is at 360 / 3178, so the men’s numbers cannot simply be reused for a child; steps 2 to 4 show what to do. {#s1b .explain}
 
 ## The same vowel lands in different places for three speaker groups {#step2 h2=s2t}
 

@@ -3,7 +3,7 @@ lang: en
 ---
 
 ::: strings
-docTitle: "Linear Transformations in 2D: Matrices and Worked Examples"
+docTitle: "Linear Map (Linear Transformation): Matrix and Examples"
 back: ← Knowledge Index
 pageTitle: 2D Linear Maps · How Basis Vectors Carry a Plane
 tagline: Treat every point as a combination of two basis vectors. Drag the matrix and watch the grid stretch, shear, or flip; the determinant reports the area change and shows when a whole plane collapses to a line.
@@ -11,7 +11,7 @@ provenance: A self-contained lesson on 2D real matrices, basis vectors, determin
 foot: knowledge.integ.life · 2D Linear Maps 二维线性变换
 :::
 
-## What is a linear transformation? {#step0 h2=s0t}
+## What is a linear map, or linear transformation? {#step0 h2=s0t}
 
 ::: strings
 nav0: 0 Warp the Grid
@@ -19,7 +19,7 @@ nav0: 0 Warp the Grid
 
 Step 0 · Hook {#s0k .step-kicker i18n=text}
 
-A **linear transformation**, or **linear map**, is a rule T that moves vectors and keeps two things intact: T(u + v) = T(u) + T(v), and T(cu) = cT(u) for any number c. In the plane, every such rule is multiplication by a 2 × 2 matrix. Its first column is where (1, 0) lands and its second column is where (0, 1) lands. {#s0a .explain}
+A **linear map**, or **linear transformation**, is a rule T that moves vectors and keeps two things intact: T(u + v) = T(u) + T(v), and T(cu) = cT(u) for any number c. In the plane, every such rule is multiplication by a 2 × 2 matrix. Its first column is where (1, 0) lands and its second column is where (0, 1) lands. {#s0a .explain}
 
 ::: html step0-3
 mtH1: "Map"
@@ -123,6 +123,8 @@ invCard2: The output basis vectors lie on one line; information is flattened and
 
 Treat “can we run it backwards?” as a geometry question first: did the grid get flattened? The determinant is the single-number answer to that question. {#s3hint .hint}
 
+When the determinant is close to 0 but not 0, running backwards works in theory and is unreliable in practice. Take [[1, 1.8], [0.5, 1]]: its determinant is only 0.1 and its inverse is [[10, −18], [−5, 10]]. Mismeasure the second output coordinate by 0.01 and the recovered point moves by (−0.18, 0.10). Systems of equations have the same trouble: the closer two lines are to parallel, the less stable their crossing point; see [[simultaneous-equations#step4|simultaneous equations, step 4]]. {#s3near .explain}
+
 ## A then B: order really changes the result {#step4 h2=s4t}
 
 ::: strings
@@ -190,6 +192,8 @@ ex10: "A then B: Ap = (1.78, 0.39), then B(Ap) ≈ (1.31, 1.23)"
 ex11: "B then A: Bp = (0.76, 1.4425), then A(Bp) ≈ (1.42, 1.00)"
 ex12: "The two end points are about 0.25 apart, so BA and AB are different maps"
 :::
+
+The end points differ, but the area factor does not. A multiplies areas by 1.03 and B by 0.8 × 1.1 − (−0.3) × 0.45 = 1.015; one after the other, in either order, they give 1.03 × 1.015 ≈ 1.05. As a formula: det(AB) = det(BA) = det A × det B. {#s5det .explain}
 
 ## Questions people ask about linear transformations {#step6 h2=s6t}
 

@@ -38,12 +38,13 @@ try {
     " en: {docTitle: 'Blood Circulation · Two Loops', pageTitle: 'Blood Circulation', s0e: '" + enText + "<strong>two loops</strong>', nav: 'Step navigation', live: 'Heart rate {v}'}};\n" +
     "function getLang(){ try { return localStorage.getItem('knowledge-lang'); } catch (e) {} return (navigator.language || 'en').startsWith('zh') ? 'zh' : 'en'; }\ngetLang();\nif (typeof module !== 'undefined') module.exports = {STR};\n");
   const lesson = '<!doctype html>\n<html lang="zh-CN" data-template="lesson"><head><meta charset="utf-8"><title>血液循环 · 双环路线</title><script src="i18n.js"></script><script defer src="/google-analytics.js?v=1" data-page="/bio/blood/"></script></head><body>' +
-    '<nav data-i18n-aria="nav" aria-label="步骤导航"><a href="../../">home</a></nav><h1 data-i18n="pageTitle">血液循环</h1>' +
+    '<nav data-i18n-aria="nav" aria-label="步骤导航"><a href="../../">home</a><a class="top" href="/">index</a></nav><h1 data-i18n="pageTitle">血液循环</h1>' +
     '<div class="explain" data-i18n-html="s0e">' + zhText + '<strong>两个环</strong></div><p id="ro" data-i18n="live"></p><script src="app.js"></script></body></html>';
   write('bio/blood/index.html', lesson);
   write('bio/blood/app.js', '// app');
   write('bio/blood/figures/a.svg', '<svg/>');
   // Alternate edition of the same lesson: English static text, canonical is the original.
+  write('variants/alt/gone/index.html', '<html><head><meta http-equiv="refresh" content="0; url=../../../bio/blood/"></head></html>');
   write('variants/alt/blood/i18n.js', read('bio/blood/i18n.js'));
   write('variants/alt/blood/index.html', lesson.replace('lang="zh-CN"', 'lang="en"').replace('<title>血液循环 · 双环路线', '<title>Blood Circulation · Two Loops')
     .replace('aria-label="步骤导航"', 'aria-label="Step navigation"').replace('>血液循环</h1>', '>Blood Circulation</h1>').replace(zhText + '<strong>两个环</strong>', enText + '<strong>two loops</strong>'));
@@ -78,6 +79,7 @@ try {
   assert.match(en, /<h1 data-i18n="pageTitle">Blood Circulation<\/h1>/);
   assert.ok(en.includes(enText + '<strong>two loops</strong></div>') && !en.includes('两个环'), 'data-i18n-html content replaced, markup kept');
   assert.match(en, /data-i18n-aria="nav" aria-label="Step navigation"/);
+  assert.ok(en.includes('<a class="top" href="/en/">') && zh.includes('<a class="top" href="/">'), 'a root-absolute home link stays in the language of the page');
   assert.match(en, /<p id="ro" data-i18n="live"><\/p>/, 'a value with {placeholders} is left empty for the runtime');
   assert.ok(zh.includes(zhText + '<strong>两个环</strong></div>') && zh.includes('aria-label="步骤导航"'));
   assert.ok(languageCheck(en, 'en').ok && languageCheck(zh, 'zh').ok && !languageCheck(zh, 'en').ok && !languageCheck(en, 'zh').ok);
@@ -110,6 +112,8 @@ try {
   assert.equal(read('en/bio/blood/app.js'), '// app');
   assert.ok(isLink('en/bio/draft') && isLink('en/bio/plain') && isLink('en/leetcode/index.html'), 'pages without an English URL are reachable under /en/ as the same file');
   assert.equal(read('bio/draft/index.html'), draft);
+  // A page that became a redirect: a real directory under /en/ (rsync cannot turn the old one into a symlink) with the same file.
+  assert.ok(!isLink('en/variants/alt/gone') && isLink('en/variants/alt/gone/index.html') && read('en/variants/alt/gone/index.html') === read('variants/alt/gone/index.html'));
 
   // Later steps on both trees.
   seo.inject(root, {dates: {'bio/blood/app.js': '2026-12-01T10:00:00+08:00'}});

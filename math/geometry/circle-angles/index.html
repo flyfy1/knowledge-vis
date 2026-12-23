@@ -6,15 +6,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="category" content="math">
 <meta name="stage" content="junior">
-<title>圆周角定理</title>
-<link rel="stylesheet" href="style.css">
+<title>圆周角定理：定义、证明、推论和算例</title>
+<link rel="stylesheet" href="style.css?v=20261223a">
 <script src="../../../canvas-label-guard.js"></script>
-<script src="../../../pages.config.js?v=20261108-cc47171e">
+<script src="../../../pages.config.js?v=20261223-053cfa87">
 </script>
-<script src="i18n.js?v=20261116a">
+<script src="i18n.js?v=20261223s">
 </script>
-  <link rel="stylesheet" href="../../../edition-compare.css">
-<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261121a">
+<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261223c">
 </head>
 <body>
 <header class="site-head">
@@ -40,7 +39,6 @@
 <button type="button" data-lang="en">EN</button>
 </div>
 </header>
-<p class="edition-compare"><a href="../../../variants/claude-code/circle-angles/"><span class="ec-zh" lang="zh-CN">对照 Claude Code 版 →</span><span class="ec-en" lang="en">Compare with the Claude Code edition →</span></a></p>
 <nav class="step-nav" id="stepNav" data-i18n-aria="navLabel" aria-label="步骤导航">
 <a class="nav-step" href="#step0" data-nav="0" data-i18n="nav0">
 </a>
@@ -56,6 +54,10 @@
 </a>
 <a class="nav-step" href="#step6" data-nav="6" data-i18n="nav6">
 </a>
+<a class="nav-step" href="#step7" data-nav="7" data-i18n="nav7">
+</a>
+<a class="nav-step" href="#step8" data-nav="8" data-i18n="nav8">
+</a>
 </nav>
 <main>
 <section class="step" id="step0" data-step="0">
@@ -64,6 +66,10 @@
 </p>
 <h2 data-i18n="s0t">
 </h2>
+<p class="explain" data-i18n-html="s0a"><strong>圆周角</strong>是顶点在圆上、两边都是圆的弦的角。两边之间夹着的那段弧，叫它所对的弧。<strong>圆周角定理</strong>说：圆周角等于同一段弧所对圆心角的一半。圆心角是 80°，这段弧所对的每一个圆周角就都是 40°，顶点在哪里都一样。</p>
+<table class="cmp"><thead><tr><th scope="col" data-i18n="foH1">情形</th><th scope="col" data-i18n="foH2">规律</th><th scope="col" data-i18n="foH3">例子</th></tr></thead><tbody><tr><th scope="row" data-i18n-html="fo1">同一段弧所对的圆周角和圆心角</th><td data-i18n-html="fo1a">圆周角 = ½ × 圆心角</td><td data-i18n-html="fo1b">圆心角 80°，圆周角 40°</td></tr><tr><th scope="row" data-i18n-html="fo2">同一段弧所对的两个圆周角</th><td data-i18n-html="fo2a">相等</td><td data-i18n-html="fo2b">40° 和 40°</td></tr><tr><th scope="row" data-i18n-html="fo3">所对的弧是半圆</th><td data-i18n-html="fo3a">恒为 90°（泰勒斯定理）</td><td data-i18n-html="fo3b">½ × 180° = 90°</td></tr><tr><th scope="row" data-i18n-html="fo4">圆内接四边形的对角</th><td data-i18n-html="fo4a">相加等于 180°</td><td data-i18n-html="fo4b">40° 和 140°</td></tr></tbody></table>
+<p class="explain" data-i18n-html="s0b">第 1 到第 4 步逐行检验这张表，第 2 步讲为什么正好是一半。</p>
+<h3 class="sub" data-i18n="s0h">先认部件：两个角，顶点站得不一样</h3>
 <p class="explain" data-i18n-html="s0e">
 </p>
 <div class="stage">
@@ -328,6 +334,40 @@
 </div>
 </div>
 </section>
+<section class="step" id="step7" data-step="7">
+<div class="step-inner">
+<p class="step-kicker" data-i18n="s7k">第 7 步</p>
+<h2 data-i18n="s7t">圆周角的算例</h2>
+<h3 class="sub" data-i18n="s7h1">由圆周角求弧</h3>
+<ol class="calc"><li data-i18n-html="ex1">∠APB = 35°，是弧 AB 所对的圆周角。</li><li data-i18n-html="ex2">同一段弧所对的圆心角是 2 × 35° = <b>70°</b>，弧 AB 的度数也是 70°。</li><li data-i18n-html="ex3">弧长是圆周长的 70/360。半径 6 cm 时，弧长是 70/360 × 2π × 6 ≈ <b>7.3 cm</b>。</li></ol>
+<h3 class="sub" data-i18n="s7h2">直径上的三角形</h3>
+<ol class="calc"><li data-i18n-html="ex4">AB 是直径，P 在圆上，∠PAB = 28°。</li><li data-i18n-html="ex5">P 处的角所对的弧是半圆，所以 ∠APB = 90°。</li><li data-i18n-html="ex6">三个角相加是 180°，所以 ∠PBA = 180° − 90° − 28° = <b>62°</b>。</li></ol>
+<h3 class="sub" data-i18n="s7h3">弦有多长？</h3>
+<ol class="calc"><li data-i18n-html="ex7">圆的半径是 5，弦 AB 所对的一个圆周角是 30°。</li><li data-i18n-html="ex8">圆心角是 60°，又有 OA = OB = 5，三角形 OAB 的三个角都是 60°，所以 AB = <b>5</b>。</li><li data-i18n-html="ex9">一般地，弦所对的圆周角是 θ 时，AB = 2r sin θ。这里是 2 × 5 × 0.5 = 5。</li></ol>
+<h3 class="sub" data-i18n="s7h4">用三角尺找圆板的圆心</h3>
+<p class="explain" data-i18n-html="s7sq">一块圆板没有标出圆心，手里只有一把三角尺。把直角顶点 V 放在圆周上，两条直角边各与圆周再交于 X、Y。第 3 步反过来也成立：∠XVY 是 90°，所对弧的圆心角就是 180°，所以 XY 是直径。画下这条线，把直角顶点挪到别处，再画一条。</p>
+<div class="stage"><canvas id="sq-canvas" height="360" role="img" data-i18n-aria="sqAria" aria-label="三角尺的直角顶点在圆周上；画出两条直径后圆心出现"></canvas></div>
+<div class="controls"><label><span data-i18n="sqPos">直角顶点 V 的位置（度）</span><input id="sq-pos" type="range" min="0" max="359" step="1" value="40"></label><label><span data-i18n="sqTilt">三角尺倾斜的角度</span><input id="sq-tilt" type="range" min="-40" max="40" step="1" value="10"></label></div>
+<div class="btn-row"><button type="button" class="btn big" id="sq-draw" data-i18n="sqDraw">画出 XY</button><button type="button" class="btn big" id="sq-clear" data-i18n="sqClear">擦掉画过的线</button></div>
+<p class="readout" id="sq-ro" aria-live="polite"></p>
+</div>
+</section>
+<section class="step" id="step8" data-step="8">
+<div class="step-inner">
+<p class="step-kicker" data-i18n="s8k">第 8 步</p>
+<h2 data-i18n="s8t">关于圆周角的常见问题</h2>
+<h3 class="sub" data-i18n="fq1">圆周角和圆心角有什么区别？</h3>
+<p class="explain" data-i18n-html="fa1">区别在顶点。圆心角的顶点在圆心，两边是半径；圆周角的顶点在圆上，两边是弦（半径、直径和弦见<a href="../circle-intro/#step1">《圆的认识》第 1 步</a>）。对着同一段弧时，圆心角是圆周角的两倍。</p>
+<h3 class="sub" data-i18n="fq2">这个定理怎样证明才完整？</h3>
+<p class="explain" data-i18n-html="fa2">分三种情形。圆心在角的一条边上时，一个等腰三角形加上它的外角就得到一半。圆心在角的内部时，过顶点作直径，把角分成两个前面那样的角，再相加，第 2 步演示的就是这种。圆心在角的外部时，改成相减。</p>
+<h3 class="sub" data-i18n="fq3">为什么有时是 140°，而不是 40°？</h3>
+<p class="explain" data-i18n-html="fa3">因为顶点换到了另一段弧上。这时它所对的是较长的那段弧，圆心角是 360° − 80° = 280°，一半就是 140°。第 4 步可以看到这个跳变。</p>
+<h3 class="sub" data-i18n="fq4">90° 的圆周角一定对着直径吗？</h3>
+<p class="explain" data-i18n-html="fa4">是的。A、B、P 都在圆上且 ∠APB = 90° 时，所对弧的圆心角是 180°，所以 AB 过圆心。（只知道三边怎样判断直角，见<a href="../pythagoras/#step4">勾股定理第 4 步</a>。）用这一点可以找圆盘的圆心：把一张纸的直角顶点放在圆周上，在纸的两条边与圆周相交处做记号，连起来就是直径；再做一次，两条直径的交点就是圆心。第 7 步末尾可以动手试。</p>
+<h3 class="sub" data-i18n="fq5">切线和弦的夹角呢？</h3>
+<p class="explain" data-i18n-html="fa5">它等于弦另一侧的圆周角，也就是所夹弧的圆心角的一半，叫弦切角定理。可以想象顶点 P 沿圆周滑到 A：直线 PA 就变成了 A 点的切线。</p>
+</div>
+</section>
 </main>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="step-inner">
@@ -342,8 +382,8 @@
 </section>
 <footer class="site-foot" data-i18n="foot">
 </footer>
-<script src="app.js">
+<script src="app.js?v=20261223s">
 </script>
-<script defer src="../../../site-nav.js?v=sn-20261121a"></script>
+<script defer src="../../../site-nav.js?v=sn-20261223c"></script>
 </body>
 </html>

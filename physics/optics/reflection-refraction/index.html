@@ -4,15 +4,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>光的反射与折射</title>
-<link rel="stylesheet" href="style.css?v=focus-1">
-<script src="../../../pages.config.js?v=20261108-cc47171e">
+<title>光的反射与折射：区别、定律和算例</title>
+<link rel="stylesheet" href="style.css?v=20261223a">
+<script src="../../../pages.config.js?v=20261223-053cfa87">
 </script>
-<script src="i18n.js?v=20261202a">
+<script src="i18n.js?v=20261223s">
 </script>
 <link rel="stylesheet" href="../../../page-provenance.css?v=a0991b31aabc">
-  <link rel="stylesheet" href="../../../edition-compare.css">
-<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261121a">
+<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261223c">
 </head>
 <body>
 <header class="site-head">
@@ -31,11 +30,12 @@
 <p class="tagline" data-i18n="tagline">
 </p>
 
-    <details class="page-provenance" data-developer="Codex" data-edition="codex-20261026" data-source-revision="cee87945439930aeacbefeb819c3ac079eb6e77c">
+    <details class="page-provenance" data-developer="Codex" data-edition="codex-20261026" data-source-revision="1ad4f50d9cb39d0bfc90e065b13f7c2e9656798d" data-model="model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6" data-thinking="thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable">
       <summary><span class="provenance-zh" lang="zh-CN">Codex 开发 · 改进版本</span><span class="provenance-en" lang="en">Developed with Codex · Revised edition</span></summary>
+      <p><span class="provenance-zh" lang="zh-CN">模型：model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6 · 思考深度：thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable</span><span class="provenance-en" lang="en">Model: model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6 · Thinking: thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable</span></p>
       <p><span class="provenance-zh" lang="zh-CN">原页面的贡献保留；本版本的改进由 Codex 完成。</span><span class="provenance-en" lang="en">This edition includes Codex improvements and retains the original contributors’ work.</span></p>
       <p><span class="provenance-zh" lang="zh-CN">改进范围：法线角度、折射和全反射边界。</span><span class="provenance-en" lang="en">Scope: Angles to the normal, refraction and total-reflection boundaries.</span></p>
-      <p><span class="provenance-zh" lang="zh-CN">版本：</span><span class="provenance-en" lang="en">Edition: </span><code>codex-20261026</code> · <a href="https://github.com/flyfy1/knowledge-vis/commit/cee87945439930aeacbefeb819c3ac079eb6e77c"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span>&nbsp;cee87945</a></p>
+      <p><span class="provenance-zh" lang="zh-CN">版本：</span><span class="provenance-en" lang="en">Edition: </span><code>codex-20261026</code> · <a href="https://github.com/flyfy1/knowledge-vis/commit/1ad4f50d9cb39d0bfc90e065b13f7c2e9656798d"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span>&nbsp;1ad4f50d</a></p>
     </details>
 </div>
 <div class="lang-toggle" id="langToggle" role="group" aria-label="Language">
@@ -43,7 +43,6 @@
 <button type="button" data-lang="en">EN</button>
 </div>
 </header>
-<p class="edition-compare"><a href="../../../variants/claude-code/reflection-refraction/"><span class="ec-zh" lang="zh-CN">对照 Claude Code 版 →</span><span class="ec-en" lang="en">Compare with the Claude Code edition →</span></a></p>
 <nav class="step-nav" id="stepNav" data-i18n-aria="navLabel" aria-label="步骤导航">
 <a class="nav-step" href="#step0" data-nav="0" data-i18n="nav0">
 </a>
@@ -55,6 +54,10 @@
 </a>
 <a class="nav-step" href="#step4" data-nav="4" data-i18n="nav4">
 </a>
+<a class="nav-step" href="#step5" data-nav="5" data-i18n="nav5">
+</a>
+<a class="nav-step" href="#step6" data-nav="6" data-i18n="nav6">
+</a>
 </nav>
 <main>
 <section class="step" id="step0" data-step="0">
@@ -63,6 +66,10 @@
 </p>
 <h2 data-i18n="s0t">
 </h2>
+<p class="explain" data-i18n-html="s0a"><strong>反射</strong>是光在表面弹回，回到原来的介质里。<strong>折射</strong>是光进入另一种介质时改变方向，因为光在两种介质里的速度不同。在水面上两者同时发生：一部分光被反射，其余的光折射进水里。</p>
+<table class="cmp"><thead><tr><th scope="col" data-i18n="foH1">比较</th><th scope="col" data-i18n="foH2">反射</th><th scope="col" data-i18n="foH3">折射</th></tr></thead><tbody><tr><th scope="row" data-i18n-html="fo1">光往哪里走</th><td data-i18n-html="fo1a">弹回原来的介质</td><td data-i18n-html="fo1b">进入第二种介质</td></tr><tr><th scope="row" data-i18n-html="fo2">角度规律</th><td data-i18n-html="fo2a">反射角 = 入射角</td><td data-i18n-html="fo2b">n₁ sin θ₁ = n₂ sin θ₂<br>（斯涅尔定律）</td></tr><tr><th scope="row" data-i18n-html="fo3">光速</th><td data-i18n-html="fo3a">不变</td><td data-i18n-html="fo3b">改变：v = c/n</td></tr><tr><th scope="row" data-i18n-html="fo4">频率和波长</th><td data-i18n-html="fo4a">都不变</td><td data-i18n-html="fo4b">频率不变，波长改变</td></tr><tr><th scope="row" data-i18n-html="fo5">光沿法线射来</th><td data-i18n-html="fo5a">原路返回</td><td data-i18n-html="fo5b">直着穿过去</td></tr><tr><th scope="row" data-i18n-html="fo6">生活中的例子</th><td data-i18n-html="fo6a">镜子、平静的湖面、看见书上的字</td><td data-i18n-html="fo6b">透镜、水里像折断的吸管、看起来变浅的水池</td></tr></tbody></table>
+<p class="explain" data-i18n-html="s0b">所有角度都从<strong>法线</strong>量起，法线是垂直于表面的那条线。</p>
+<h3 class="sub" data-i18n="s0h">镜面弹射：入射角等于反射角</h3>
 <p class="explain" data-i18n-html="s0e">
 </p>
 <div class="stage">
@@ -303,26 +310,58 @@
 </div>
 </div>
 </section>
+<section class="step" id="step5" data-step="5">
+<div class="step-inner">
+<p class="step-kicker" data-i18n="s5k">第 5 步</p>
+<h2 data-i18n="s5t">算例：求角度、深度和光速</h2>
+<h3 class="sub" data-i18n="s5h1">光以 40° 射入水中</h3>
+<ol class="calc"><li data-i18n-html="ex1">由斯涅尔定律，sin θ₂ = sin 40°/1.33 = 0.643/1.33 = 0.483，所以 θ₂ ≈ <b>28.9°</b>。</li><li data-i18n-html="ex2">折射光线向法线偏了 40° − 28.9° = 11.1°。反射光线在法线另一侧，以 40° 离开。</li><li data-i18n-html="ex3">把第 2 步的滑杆拖到 40° 对一对。</li></ol>
+<h3 class="sub" data-i18n="s5h2">什么时候两条光线互相垂直？</h3>
+<ol class="calc"><li data-i18n-html="ex4">入射光线与反射光线：夹角是入射角的两倍，所以入射角为 <b>45°</b> 时互相垂直。</li><li data-i18n-html="ex5">反射光线与折射光线：tan θ₁ = n₂/n₁ 时互相垂直。空气到水，θ₁ = arctan 1.33 ≈ <b>53.1°</b>，θ₂ ≈ 36.9°。这个角叫布儒斯特角，此时反射光是完全偏振的。</li></ol>
+<h3 class="sub" data-i18n="s5h3">水池、玻璃块和光速</h3>
+<ol class="calc"><li data-i18n-html="ex6">从正上方看，1.2 米深的水池看起来只有约 1.2/1.33 ≈ <b>0.90 米</b>深。</li><li data-i18n-html="ex7">光在 n = 1.5 的玻璃里射向空气，入射角超过 arcsin(1/1.5) ≈ <b>41.8°</b> 就会全反射；水的界限是 48.8°。</li><li data-i18n-html="ex8">光在水里的速度是 c/n ≈ 299,800/1.33 ≈ <b>225,000 千米/秒</b>。</li></ol>
+<h3 class="sub" data-i18n="s5h4">光纤怎样把光关在里面？</h3>
+<ol class="calc"><li data-i18n-html="ex9">光从空气射进一根直玻璃棒（n = 1.5）的平整端面。无论多斜，折射后与棒轴的夹角都小于 41.8°，所以碰到侧壁时的入射角大于 48.2°。</li><li data-i18n-html="ex10">这超过了玻璃对空气的临界角 41.8°，于是每次碰壁都全反射，光一路弹到另一头。</li><li data-i18n-html="ex11">真正的光纤外面包着折射率略低的一层，例如 1.46。临界角变成 arcsin(1.46/1.5) ≈ 76.7°，只有与轴的夹角在约 <b>20°</b> 以内射入的光才关得住：sin θ = √(1.5² − 1.46²) ≈ 0.344。包层能防止灰尘或相邻的光纤碰到纤芯，把光漏出去。</li></ol>
+</div>
+</section>
+<section class="step" id="step6" data-step="6">
+<div class="step-inner">
+<p class="step-kicker" data-i18n="s6k">第 6 步</p>
+<h2 data-i18n="s6t">关于反射和折射的常见问题</h2>
+<h3 class="sub" data-i18n="fq1">什么是反射角？</h3>
+<p class="explain" data-i18n-html="fa1">反射角是反射光线与法线的夹角，法线是过落点、垂直于表面的线。它总等于入射角。如果光线与镜面本身成 30°，入射角就是 60°，反射角也是 60°。</p>
+<h3 class="sub" data-i18n="fq2">光能同时反射和折射吗？</h3>
+<p class="explain" data-i18n-html="fa2">能。光垂直射向水面时，约 2% 被反射，其余进入水中。光越贴近水面斜射，反射的比例越大。水中的光超过临界角后会全部反射回去，见第 3 步。</p>
+<h3 class="sub" data-i18n="fq3">水里的吸管为什么看起来断了？</h3>
+<p class="explain" data-i18n-html="fa3">水下那一段发出的光，离开水面时会拐弯。眼睛以为光走直线，就把那一段看得比实际高。看得越斜，水下的东西显得越浅。第 4 步用一条鱼画出了同样的效果。</p>
+<h3 class="sub" data-i18n="fq4">彩虹是反射还是折射形成的？</h3>
+<p class="explain" data-i18n-html="fa4">两者都有。阳光进入雨滴时折射，在雨滴背面反射，出来时再折射一次。水对不同颜色的折射率略有差别，所以各种颜色从不同方向出来。本页的模型对所有颜色只用一个折射率。</p>
+<h3 class="sub" data-i18n="fq5">其他波也会反射和折射吗？</h3>
+<p class="explain" data-i18n-html="fa5">会。声音反射产生回声；<a href="../../../earth/geo/seismic-waves/#step2">地震波</a>在地球内部速度随深度变化，路线也会弯曲。<a href="../lens/#step0">透镜</a>则是利用折射，把平行光折向一点。</p>
+</div>
+</section>
 </main>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="step-inner">
     <h2 data-i18n="site.bl.title">被这些页面引用</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.bl.1"><a href="../../../earth/astronomy/gravitational-lensing/">引力透镜 · 宇宙里的凸透镜</a>：<a href="../../../earth/astronomy/gravitational-lensing/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
-      <li data-i18n-html="site.bl.2"><a href="../../../earth/geo/seismic-waves/">地震波探地心 · 地核是被波“照”出来的</a>：<a href="../../../earth/geo/seismic-waves/#step2">该课第 2 步</a> → <a href="#step1">本页第 1 步</a>；<a href="../../../earth/geo/seismic-waves/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.3"><a href="../../../math/geometry/trigonometry/">三角函数 · 单位圆</a>：<a href="../../../math/geometry/trigonometry/#step1">该课第 1 步</a> → <a href="#snell-bridge">本页#snell-bridge</a></li>
-      <li data-i18n-html="site.bl.4"><a href="../../electromagnetism/what-travels-through-empty-space/">信号穿过真空的时候，到底是什么在传</a>：<a href="../../electromagnetism/what-travels-through-empty-space/#ch4">该文第 4 章</a>；<a href="../../electromagnetism/what-travels-through-empty-space/#ch10">该文第 10 章</a>；<a href="../../electromagnetism/what-travels-through-empty-space/#ch13">该文第 13 章</a></li>
-      <li data-i18n-html="site.bl.5"><a href="../eye-vision/">眼睛与眼镜 · 为什么近视要戴凹透镜</a>：<a href="../eye-vision/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
-      <li data-i18n-html="site.bl.6"><a href="../lens/">凸透镜成像 · 远近变像</a>：<a href="../lens/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
-      <li data-i18n-html="site.bl.7"><a href="../pinhole-camera/">小孔成像 · 一个孔的相机</a>：<a href="../pinhole-camera/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
-      <li data-i18n-html="site.bl.8"><a href="../../thermal/frozen-bubble/">冰冻肥皂泡 · 水膜里的结晶</a>：<a href="../../thermal/frozen-bubble/#step2">该课第 2 步</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.1"><a href="../../../arts/colour/what-colour-is/">颜色到底是什么</a>：<a href="../../../arts/colour/what-colour-is/#ch7">该文第 7 章</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../../earth/astronomy/gravitational-lensing/">引力透镜 · 宇宙里的凸透镜</a>：<a href="../../../earth/astronomy/gravitational-lensing/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../../earth/geo/seismic-waves/">地震波探地心 · 地核是被波“照”出来的</a>：<a href="../../../earth/geo/seismic-waves/#step2">该课第 2 步</a> → <a href="#step2">本页第 2 步</a>；<a href="../../../earth/geo/seismic-waves/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../../math/geometry/trigonometry/">三角函数 · 单位圆</a>：<a href="../../../math/geometry/trigonometry/#step1">该课第 1 步</a> → <a href="#snell-bridge">本页#snell-bridge</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../electromagnetism/what-travels-through-empty-space/">信号穿过真空的时候，到底是什么在传</a>：<a href="../../electromagnetism/what-travels-through-empty-space/#ch4">该文第 4 章</a>；<a href="../../electromagnetism/what-travels-through-empty-space/#ch10">该文第 10 章</a>；<a href="../../electromagnetism/what-travels-through-empty-space/#ch13">该文第 13 章</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../eye-vision/">眼睛与眼镜 · 为什么近视要戴凹透镜</a>：<a href="../eye-vision/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.7"><a href="../lens/">凸透镜成像 · 远近变像</a>：<a href="../lens/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.8"><a href="../pinhole-camera/">小孔成像 · 一个孔的相机</a>：<a href="../pinhole-camera/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
+      <li data-i18n-html="site.bl.9"><a href="../../thermal/frozen-bubble/">冰冻泡泡怎么做，为什么会结出冰花</a>：<a href="../../thermal/frozen-bubble/#step2">该课第 2 步</a> → <a href="#step2">本页第 2 步</a></li>
     </ul>
   </div>
 </section>
 <footer class="site-foot" data-i18n="foot">
 </footer>
+<script src="../../../canvas-label-guard.js"></script>
 <script src="app.js?v=normal-1">
 </script>
-<script defer src="../../../site-nav.js?v=sn-20261121a"></script>
+<script defer src="../../../site-nav.js?v=sn-20261223c"></script>
 </body>
 </html>

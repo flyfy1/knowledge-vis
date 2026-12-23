@@ -13,7 +13,7 @@ pageTitle: Inverse Proportion · One Up, One Down
 tagline: A rectangle of fixed area gets shorter as it gets longer; two quantities with a constant product graph as a hyperbola that never touches the axes.
 :::
 
-## A rectangle of area 12: as the length grows, what happens to the width? {#step0 h2=s0t pre=1}
+## What does “inversely proportional” mean? {#step0 h2=s0t pre=1}
 
 ::: strings
 nav0: 0 Fixed area
@@ -23,6 +23,31 @@ nav0: 0 Fixed area
 s0step: "STEP 0 · "
 s0k: FIXED AREA
 :::
+
+Two quantities are **inversely proportional** when their product stays the same. If one doubles, the other halves. In symbols, y ∝ 1/x, read “y is inversely proportional to x”, or **y = k/x**, where the constant k = x × y is not zero. {#s0a .explain}
+
+::: html step0-3
+foH1: ""
+foH2: "Directly proportional"
+foH3: "Inversely proportional"
+fo1: "In symbols"
+fo1a: "y ∝ x, y = kx"
+fo1b: "y ∝ 1/x, y = k/x"
+fo2: "What stays the same"
+fo2a: "the ratio y ÷ x"
+fo2b: "the product x × y"
+fo3: "Double x"
+fo3a: "y doubles"
+fo3b: "y halves"
+fo4: "Graph"
+fo4a: "a straight line through (0, 0)"
+fo4b: "a hyperbola that never meets the axes"
+fo5: "Example"
+fo5a: "cost and number of tickets"
+fo5b: "speed and time over a fixed distance"
+:::
+
+A rectangle of area 12: as the length grows, what happens to the width? {#s0h .sub tag=h3 i18n=text}
 
 This step answers: when two quantities have a fixed product, what happens to one as the other grows? A rectangle’s **area** = length × width, and here it is fixed at 12. Drag the length: the width is worked out as 12 ÷ length, so a longer rectangle is lower, and the area stays at 12 squares. {#s0e .explain}
 
@@ -81,6 +106,22 @@ s2ro: k = {k}, x = {x}: y = {k} ÷ {x} = {y}; shaded area x × y = {A}.
 s2roOff: (y is beyond 10, the top of the graph, so the point is off the picture.)
 :::
 
+What if k or x is negative? {#s2h2 .sub tag=h3 i18n=text}
+
+The full graph of y = k/x has two separate branches. The axes divide the plane into four **quadrants** ([[coordinate-plane#step4|the signs in each]]), numbered I to IV anticlockwise from the top right. For k > 0 the branches lie in quadrants I and III; for k < 0, in II and IV. Move x through 0 and the point jumps from one branch to the other: nothing can be divided by 0, so the graph has a gap there. {#s2br .explain}
+
+::: html step2-3
+brAria: "Both branches of y = k/x, with the rectangle from the origin to the point"
+brK: "Constant k (may be negative)"
+:::
+
+::: strings
+brRo: "k = {k}, x = {x}: y = {k} ÷ {d} = {y}, in quadrant {q}. The shaded area is {a}, the size of k without its sign."
+brOff: "(The point is off the picture; the shading is cut at the edge.)"
+brX0: "x = 0: {k} ÷ 0 has no value, so there is no point here. The two branches never join."
+brZero: "k = 0: y is 0 whatever x is. Nothing falls as x grows, so this is not an inverse proportion."
+:::
+
 ## How do we tell inverse from direct proportion at a glance? {#step3 h2=s3t pre=1}
 
 ::: strings
@@ -134,6 +175,49 @@ s4roTrip: At {v} km/h it takes {t} hours; speed × time = {p} (km).
 s4roWork: With {v} people it takes {t} days; people × days = {p} (person-days).
 :::
 
+## Worked examples and common questions {#step6 h2=s6t}
+
+::: strings
+nav6: Examples, Q&A
+:::
+
+EXAMPLES AND QUESTIONS {#s6k .step-kicker i18n=text}
+
+Find the formula from one pair {#s6h1 .sub tag=h3 i18n=text}
+
+::: html step6-1
+ex1: "y is inversely proportional to x, and y = 8 when x = 3."
+ex2: "The constant is k = 3 × 8 = 24, so y = 24/x."
+ex3: "When x = 4, y = 24/4 = <b>6</b>. Check: 4 × 6 = 24."
+:::
+
+Fewer workers, more days {#s6h2 .sub tag=h3 i18n=text}
+
+::: html step6-2
+ex4: "Six people finish a job in 10 days, so the job is 6 × 10 = 60 person-days."
+ex5: "At the same pace, four people need 60/4 = <b>15 days</b>."
+:::
+
+Is every “one goes up, the other goes down” an inverse proportion? {#fq1 .sub tag=h3 i18n=text}
+
+No. In y = 10 − x, y falls as x rises, but the products 1 × 9, 2 × 8 and 3 × 7 are 9, 16 and 21. Only a constant product makes an inverse proportion. {#fa1 .explain}
+
+What if y is inversely proportional to the square of x? {#fq2 .sub tag=h3 i18n=text}
+
+Then y = k/x², and doubling x divides y by 4. The light reaching a page from a small lamp follows this rule: twice as far away, a quarter as bright. {#fa2 .explain}
+
+Where does this turn up in science? {#fq3 .sub tag=h3 i18n=text}
+
+At a fixed voltage, current is inversely proportional to resistance ([[ohms-law#step0|Ohm’s law]]). For a gas at a fixed temperature, pressure is inversely proportional to volume. {#fa3 .explain}
+
+Does the curve ever reach the axis? {#fq4 .sub tag=h3 i18n=text}
+
+No. For y = 6/x, x = 10 gives 0.6, x = 100 gives 0.06 and x = 10,000 gives 0.0006. The values get as close to 0 as you like, but 6 divided by a number is never 0. {#fa4 .explain}
+
+Can the graph be separate points instead of a curve? {#fq5 .sub tag=h3 i18n=text}
+
+Yes. If 120 yuan is shared by n people, n can only be a whole number, so the graph is a row of points on the curve. With 7 people it does not even divide exactly: 120 ÷ 7 = 17.142…, so some pay 17.14 and some 17.15. {#fa5 .explain}
+
 ## Given one point, find another {#step5 h2=s5t pre=1}
 
 ::: strings
@@ -169,5 +253,5 @@ Page complete. {#done .readout .success i18n=text}
 s5roAsk: Given ({x0}, {y0}), find y at x = {x1}. Start with k = {x0} × {y0}.
 s5roOk: Correct: k = {k}, y = {k} ÷ {x1} = {y1}.
 s5roNo: Not right: k = {x0} × {y0} = {k}, so y = {k} ÷ {x1} = {y1}. You entered {g}.
-docTitle: Inverse Proportion · One Up, One Down
+docTitle: "Inversely Proportional: Meaning, Formula and Examples"
 :::

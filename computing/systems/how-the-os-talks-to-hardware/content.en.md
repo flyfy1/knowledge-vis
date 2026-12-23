@@ -423,7 +423,7 @@ The default is a ring of {rxDef} slots, 500,000 packets per second, and the core
 
 The same structure is everywhere: the NVMe submission and completion queues (see <a href='../why-nvme-is-fast/#ch4'>“Why NVMe Is So Fast,” chapter 4</a>), GPU command queues, and io_uring in chapter 11. The producer and consumer sit on two different processors (one is the CPU, one is the network card), so the order of writing descriptors and advancing counters matters. That is why the driver puts a memory barrier before ringing the doorbell, to make sure the descriptors arrive first. For why the barrier is needed, see <a href='../how-cores-share-memory/#ch9'>“How Cores Share Memory,” chapter 9</a>.
 
-The model has just one receive ring and one core, with fixed packet sizes, and packets arrive as a Poisson process. Real traffic is burstier, and the card may split one large packet across several buffers. Descriptor formats differ between card makers; only their role is drawn here. How the card fetches descriptors ahead and writes them back: <a href='../how-a-nic-moves-packets/#ch3'>“How a Network Card Moves Packets,” chapter 3</a>. {.take}
+The model has just one receive ring and one core, with fixed packet sizes, and packets arrive as a [[poisson-process#step0|Poisson process]]. Real traffic is burstier, and the card may split one large packet across several buffers. Descriptor formats differ between card makers; only their role is drawn here. How the card fetches descriptors ahead and writes them back: <a href='../how-a-nic-moves-packets/#ch3'>“How a Network Card Moves Packets,” chapter 3</a>. {.take}
 
 ## A page table for devices too: the IOMMU {#ch8}
 

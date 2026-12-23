@@ -43,6 +43,11 @@
    "anchor": null
   },
   {
+   "from": "ch4.p3",
+   "to": "discipline-that-works",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch4.p8",
    "to": "bandit-arms",
    "anchor": "step0"
@@ -71,6 +76,21 @@
    "from": "ch8.p3",
    "to": "what-sleep-does",
    "anchor": "ch11"
+  },
+  {
+   "from": "ch8.p6",
+   "to": "why-children-melt-down",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch8.p6",
+   "to": "discipline-that-works",
+   "anchor": null
+  },
+  {
+   "from": "ch8.p6",
+   "to": "discipline-that-works",
+   "anchor": "ch4"
   },
   {
    "from": "ch9.d2",

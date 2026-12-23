@@ -3,7 +3,7 @@
   const model = window.DistributionModel;
   const $ = selector => document.querySelector(selector);
   const $$ = selector => [...document.querySelectorAll(selector)];
-  const state = { center: 5, spread: 1.7, skew: 0, threshold: 7, lang: localStorage.getItem('knowledge-vis-lang') || 'zh' };
+  const state = { center: 5, spread: 1.7, skew: 0, threshold: 7, lang: document.documentElement.getAttribute('data-lang-url') || localStorage.getItem('knowledge-vis-lang') || 'zh' };
 
   const copy = {
     zh: {

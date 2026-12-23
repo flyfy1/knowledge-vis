@@ -17,3 +17,17 @@
 只画 k>0、x>0 的一支；现实情景是总量固定的理想化；图的范围固定（x≤10 或 120）。
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：共用的 `text()` 加了标注避让和限界（同一次绘制中重叠的标注错开一行，文字不伸出画布），见 specs/reviews/canvas-text-survey-20261109.md。修后 `tests/canvas-text-overlap.cjs --sweep` 通过。
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Search Console, 2026-12-10 to 12-22: 125 impressions over 47 "proportion" queries, average position 19.8.
+The title, description and first heading now say "inversely proportional" with the symbol and formula; step 0 has a definition and a table against direct proportion; step 6 has two examples and three questions.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6)
+
+Examples recomputed, all right. Corrected: in step 4 the worker slider went down to 5 while the drawing and the readout stopped at 10; the slider now starts at 10. One garbled Chinese sentence in step 2.
+
+## 2026-12-23 merged with the Claude Code edition (Claude Code, claude-opus-5-6)
+
+Owner's decision: one edition per topic. Moved: the graph of y = k/x for any sign of k and x, with its quadrants and the gap at x = 0, now the second half of step 2 (this page only drew k > 0, x > 0). As text: why the curve never reaches the axis, and a graph made of separate points (steps 3 and 5 there), in the Q&A.
+Not borrowed: the pinned rectangle and the stretching step (steps 0 and 1 here), the four-situation sorter (step 3 here plus the first question of the Q&A).

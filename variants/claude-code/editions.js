@@ -1,11 +1,6 @@
 /* Generated from page-provenance.json (cc-* entries). Lists every Claude Code parallel edition. */
 window.CLAUDE_EDITIONS = [
  {
-  "slug": "frozen-bubble",
-  "original": "frozen-bubble",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "power-converters",
   "original": "power-converters",
   "model": "claude-opus-5-5"
@@ -86,11 +81,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "frequency-response",
-  "original": "frequency-response",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "modulation",
   "original": "modulation",
   "model": "claude-opus-5-5"
@@ -156,11 +146,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "reflection-refraction",
-  "original": "reflection-refraction",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "derivative",
   "original": "derivative",
   "model": "claude-opus-5-5"
@@ -171,18 +156,8 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "interference",
-  "original": "interference",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "exponents-logarithms",
   "original": "exponents-logarithms",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "circle-angles",
-  "original": "circle-angles",
   "model": "claude-opus-5-5"
  },
  {
@@ -261,11 +236,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "chemical-equilibrium",
-  "original": "chemical-equilibrium",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "acid-base-equilibrium",
   "original": "acid-base-equilibrium",
   "model": "claude-opus-5-5"
@@ -288,11 +258,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "pid-control",
   "original": "pid-control",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "genetics-probability",
-  "original": "genetics-probability",
   "model": "claude-opus-5-5"
  },
  {
@@ -326,11 +291,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "plate-tectonics",
-  "original": "plate-tectonics",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "climate-energy",
   "original": "climate-energy",
   "model": "claude-opus-5-5"
@@ -356,11 +316,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "linear-transform",
-  "original": "linear-transform",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "probability-distribution",
   "original": "probability-distribution",
   "model": "claude-opus-5-5"
@@ -368,11 +323,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "thermodynamics",
   "original": "thermodynamics",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "buffer-capacity",
-  "original": "buffer-capacity",
   "model": "claude-opus-5-5"
  },
  {
@@ -476,11 +426,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "contour-lines",
-  "original": "contour-lines",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "density",
   "original": "density",
   "model": "claude-opus-5-5"
@@ -518,11 +463,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "energy-pyramid",
   "original": "energy-pyramid",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "enzymes",
-  "original": "enzymes",
   "model": "claude-opus-5-5"
  },
  {
@@ -566,11 +506,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "molecules-atoms",
-  "original": "molecules-atoms",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "natural-selection",
   "original": "natural-selection",
   "model": "claude-opus-5-5"
@@ -581,18 +516,8 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "periodic-trends",
-  "original": "periodic-trends",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "ph-scale",
   "original": "ph-scale",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "photoelectric-effect",
-  "original": "photoelectric-effect",
   "model": "claude-opus-5-5"
  },
  {
@@ -678,11 +603,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "intervals-fences",
   "original": "intervals-fences",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "inverse-proportion",
-  "original": "inverse-proportion",
   "model": "claude-opus-5-5"
  },
  {
@@ -786,11 +706,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "atmospheric-circulation",
-  "original": "atmospheric-circulation",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "auction-basics",
   "original": "auction-basics",
   "model": "claude-opus-5-5"
@@ -803,16 +718,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "blackbody-radiation",
   "original": "blackbody-radiation",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "carbon-cycle",
-  "original": "carbon-cycle",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "carnot-cycle",
-  "original": "carnot-cycle",
   "model": "claude-opus-5-5"
  },
  {
@@ -856,11 +761,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "gravitational-lensing",
-  "original": "gravitational-lensing",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "gravity-orbits",
   "original": "gravity-orbits",
   "model": "claude-opus-5-5"
@@ -898,11 +798,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "ohms-law",
   "original": "ohms-law",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "poisson-process",
-  "original": "poisson-process",
   "model": "claude-opus-5-5"
  },
  {
@@ -961,11 +856,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "solid-geometry",
-  "original": "solid-geometry",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "sound-waves",
   "original": "sound-waves",
   "model": "claude-opus-5-5"
@@ -1000,9 +890,4 @@ window.CLAUDE_EDITIONS = [
   "original": "fees-compounding",
   "model": "claude-opus-5-5"
  },
- {
-  "slug": "interest-rates-bonds",
-  "original": "interest-rates-bonds",
-  "model": "claude-opus-5-5"
- }
 ];

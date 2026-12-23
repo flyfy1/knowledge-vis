@@ -19,7 +19,7 @@ const f2 = q => (Math.abs(q) < 0.005 ? 0 : q).toFixed(2).replace('-', '−');
 function fitCanvas(canvas) {
   const dpr = Math.min(3, window.devicePixelRatio || 1);
   const width = Math.max(240, canvas.clientWidth || 600);
-  const maxH = Number(canvas.getAttribute('height')) || 300;
+  const maxH = Number(canvas.dataset.cssH || (canvas.dataset.cssH = canvas.getAttribute('height') || '')) || 300;
   // CSS height: the authored height, or width × aspect when that is smaller (square world views on phones).
   const height = canvas.dataset.aspect ? Math.min(maxH, Math.round(width * Number(canvas.dataset.aspect))) : maxH;
   if (canvas.style.height !== height + 'px') canvas.style.height = height + 'px';

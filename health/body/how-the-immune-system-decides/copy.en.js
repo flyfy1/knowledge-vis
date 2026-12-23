@@ -89,7 +89,7 @@ window.ESSAY_COPY.en = {
   "ch3.cv.x": "Random letters added at the seams",
   "ch3.cv.y": "Possible receptors (log)",
   "ch3.cv.tot": "possible receptors",
-  "ch3.cv.cells": "B cells in one person (rough)",
+  "ch3.cv.cells": "one person’s B cells",
   "ch3.read.pieces": "Gene segments used",
   "ch3.read.heavy": "Heavy-chain combinations",
   "ch3.read.pairs": "Heavy × light",

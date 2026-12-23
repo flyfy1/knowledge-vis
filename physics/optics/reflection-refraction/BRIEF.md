@@ -43,3 +43,22 @@ critical to total-reflection transition is visible as one parameter change.
 
 Step 4 now sequences one outgoing ray and its backward extension so the eye's shallower fish
 position follows directly from the ray path.
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Search Console, 2026-12-10 to 12-22: 188 impressions, average position 15.5, no clicks. Searchers asked for the difference “in tabular form”, for examples, for the angle of reflection, and when the incident and reflected rays are perpendicular; the page now answers each.
+Title and description use the search terms (titleKey is docTitle). Step 0 opens with a definition and a comparison table; steps 5 (worked examples) and 6 (Q&A) are new. Missing spaces in the English text are fixed.
+Numbers recomputed: 40° gives 28.90°; Brewster 53.06° and 36.94°; 1.2/1.33 = 0.902; arcsin(1/1.5) = 41.81°; c/1.33 = 225,408 km/s; (0.33/2.33)² = 2.0%. Links in: what-colour-is#ch7.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6; reviewer did not write the page)
+
+Corrected: 300,000/1.33 is 225,600, not the 225,000 km/s printed; the example now starts from 299,800. Recomputed and unchanged: 28.9°, Brewster 53.1°, 41.8°, 48.8°, 0.90 m, 2% at normal incidence.
+
+## 2026-12-23 merged with the Claude Code edition (Claude Code, claude-opus-5-6)
+
+Owner's decision: one edition per topic. Borrowed as text: light trapped in a glass rod and in a clad fibre, as a worked example (limits recomputed: 41.8°, 48.2°, 76.7°, 20.1°), and that a more slanted view makes things look shallower (step 4's model agrees).
+Not borrowed: the rod, the roughness slider and the sine-segment drawing; steps 1 to 3 here already show the same laws.
+
+## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
+
+No error found. Recomputed: 41.81°, 48.19°, 76.74°, 20.13°; apparent depth / real depth 0.75 straight down, 0.70 at 30° and 0.50 at 60° in air, so a more slanted view does look shallower, as step 4 draws it.

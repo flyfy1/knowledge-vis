@@ -370,7 +370,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../../evidence/how-to-read-a-medical-study/\">一条健康新闻该信几分</a>：<a href=\"../../evidence/how-to-read-a-medical-study/#ch2\">该文第 2 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.3": "<a href=\"../../../probability/inference/bayes-diagnostics/\">贝叶斯诊断 · 阳性结果说明什么？</a>：<a href=\"../../../probability/inference/bayes-diagnostics/#step3\">该课第 3 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.4": "<a href=\"../../../probability/stochastic/markov-chains/\">马尔可夫链 · 下一步只看现在</a>：<a href=\"../../../probability/stochastic/markov-chains/#step3\">该课第 3 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
-  "site.bl.5": "<a href=\"../../../psychology/behaviour/how-habits-form/\">习惯是怎么养成的，又为什么那么难改</a>：<a href=\"../../../psychology/behaviour/how-habits-form/#ch8\">该文第 8 章</a> → <a href=\"#ch11\">本页第 11 章</a>",
+  "site.bl.5": "<a href=\"../../../psychology/behaviour/how-habits-form/\">习惯养成：习惯是怎么形成的，要多少天，为什么难改</a>：<a href=\"../../../psychology/behaviour/how-habits-form/#ch8\">该文第 8 章</a> → <a href=\"#ch11\">本页第 11 章</a>",
   "site.bl.6": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch1\">该文第 1 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.7": "<a href=\"../../../psychology/emotion/what-stress-does/\">压力对身体和脑做了什么</a>：<a href=\"../../../psychology/emotion/what-stress-does/#ch4\">该文第 4 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.rel.title": "相关页面",

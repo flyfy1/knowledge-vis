@@ -3,6 +3,11 @@
  "page": "enzymes",
  "refs": [
   {
+   "from": "s0x",
+   "to": "activation-energy",
+   "anchor": "step3"
+  },
+  {
    "from": "s2e",
    "to": "how-bread-rises",
    "anchor": "ch4"

@@ -327,7 +327,7 @@ window.ESSAY_COPY.en = {
   "site.bl.2": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../../../food/cooking/why-cooking-times-vary/#ch1\">its chapter 1</a> → <a href=\"#ch5\">this page chapter 5</a>, <a href=\"#ch1\">this page chapter 1</a>; <a href=\"../../../food/cooking/why-cooking-times-vary/#ch7\">its chapter 7</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.3": "<a href=\"../../../physics/thermal/carnot-cycle/\">The Carnot Cycle · The Ceiling on Heat-Engine Efficiency</a>: <a href=\"../../../physics/thermal/carnot-cycle/#step7\">its step 7</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/frozen-bubble/\">Frozen Soap Bubbles · Ice in a Thin Film</a>",
+  "site.rel.1": "<a href=\"../../../physics/thermal/frozen-bubble/\">How to Make Frozen Soap Bubbles, and Why They Freeze</a>",
   "site.rel.2": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">Why Atoms Stick Together</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/particles-states/\">Particles & States · Temperature Is How Wildly They Move</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/pressure/\">Pressure</a>",

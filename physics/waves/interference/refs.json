@@ -1,7 +1,33 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "interference",
- "refs": [],
+ "refs": [
+  {
+   "from": "fa3",
+   "to": "what-colour-is",
+   "anchor": "ch7"
+  },
+  {
+   "from": "fa3",
+   "to": "standing-wave",
+   "anchor": "step1"
+  },
+  {
+   "from": "fa4",
+   "to": "double-slit",
+   "anchor": "step0"
+  },
+  {
+   "from": "fa5",
+   "to": "sound-waves",
+   "anchor": "step2"
+  },
+  {
+   "from": "fa6",
+   "to": "double-slit",
+   "anchor": "step0"
+  }
+ ],
  "backlinks": [
   {
    "from": "what-colour-is",
@@ -142,6 +168,15 @@
     {
      "from": "step5",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "sound-waves",
+   "links": [
+    {
+     "from": "step2",
+     "to": "step1"
     }
    ]
   },

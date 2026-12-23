@@ -11,7 +11,7 @@
     compare:{ time:0, running:false, status:'paused' }
   };
   let raf = null, last = null;
-  const canvases = ['growth','cold','warm','history'].map($);
+  const canvases = ['growth','cold','warm','history','stop'].map($);
   const contexts = new Map(canvases.map(c => [c, c.getContext('2d')]));
   function fit(canvas) {
     const ctx = contexts.get(canvas);
@@ -100,6 +100,34 @@
     for(let v=0;v<=time;v+=.1){const px=left+v/M.END*(right-left),py=bottom-M.front(v,'warm')*(bottom-top);if(v===0)ctx.moveTo(px,py);else ctx.lineTo(px,py);}
     ctx.stroke();const now=left+time/M.END*(right-left);ctx.setLineDash([3,4]);ctx.strokeStyle=colors.muted;ctx.beginPath();ctx.moveTo(now,top);ctx.lineTo(now,bottom);ctx.stroke();ctx.setLineDash([]);
   }
+  const signed = v => (v < 0 ? '−' : v > 0 ? '+' : '') + Math.abs(v);
+  function stop() {
+    const air=+$('stop-air').value, z=M.stopHeight(air), fill=(key,vars)=>t(key).replace(/\{(\w+)\}/g,(m,k)=>vars[k]);
+    $('stopValue').textContent=signed(air)+'°C';
+    const text=z>=1?fill('stopFull',{T:signed(air)}):fill('stopRead',{T:signed(air),z:Math.round(z*100)});
+    if($('stop-readout').textContent!==text)$('stop-readout').textContent=text;
+    document.querySelectorAll('[data-stop-air]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.stopAir===air)));
+    const g=fit($('stop'));if(!g)return;
+    const {ctx,w,h}=g, narrow=w<460;
+    // bubble: beside the graph, or above it on a phone; both share the same height scale only when side by side
+    const bw=narrow?w:w*.4, bh=narrow?h*.44:h, r=Math.min(bw*.36,bh*.36), x=bw/2, y=bh*.46;
+    ctx.save();ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fillStyle='#121a24';ctx.fill();ctx.clip();
+    const top=y+r-2*r*z;ctx.fillStyle='#294454';ctx.fillRect(x-r,top,2*r,2*r);
+    for(let row=0;row<8;row++)for(let i=0;i<7;i++){const px=x+(i-3+(row%2)*.5)*r*.32,py=y+r-r*.12-row*r*.26;if(py-r*.1>top)branch(ctx,px,py,r*.1,row+i*.6,1);}
+    if(z<1){ctx.strokeStyle=colors.orange;ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(x-r,top);ctx.lineTo(x+r,top);ctx.stroke();}
+    ctx.restore();ctx.strokeStyle=colors.cyan;ctx.lineWidth=1.5;ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.stroke();
+    ctx.fillStyle=colors.line;ctx.fillRect(x-r*.5,y+r+2,r,6);label(ctx,'−20°C',x,y+r+24);
+    // film temperature (across) against height (up)
+    const left=(narrow?0:bw)+52,right=w-18,t0=(narrow?bh:0)+40,b0=h-44,X=v=>left+(v+30)/60*(right-left),Y=v=>b0-v*(b0-t0);
+    ctx.strokeStyle=colors.line;ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(left,t0);ctx.lineTo(left,b0);ctx.lineTo(right,b0);ctx.stroke();
+    label(ctx,'0',left-10,b0+4,colors.muted,'right');label(ctx,'100%',left-6,t0+5,colors.muted,'right');label(ctx,t('stopY'),left-6,(t0+b0)/2,colors.muted,'right');
+    for(const v of [-20,0,20])label(ctx,signed(v),X(v),b0+17);label(ctx,t('stopX'),(left+right)/2,b0+36);
+    ctx.setLineDash([5,4]);ctx.strokeStyle=colors.muted;ctx.beginPath();ctx.moveTo(X(M.TM),t0-8);ctx.lineTo(X(M.TM),b0);ctx.stroke();ctx.setLineDash([]);
+    label(ctx,t('stopTm'),X(M.TM),t0-16);
+    for(const cold of [true,false]){ctx.strokeStyle=cold?colors.cyan:colors.orange;ctx.lineWidth=2.5;ctx.beginPath();let open=false;
+      for(let i=0;i<=100;i++){const v=i/100,T=M.filmTemp(v,air);if(cold?v>z+1e-9:v<z-1e-9)continue;if(open)ctx.lineTo(X(T),Y(v));else ctx.moveTo(X(T),Y(v));open=true;}ctx.stroke();}
+    if(z<1){ctx.fillStyle=colors.text;ctx.beginPath();ctx.arc(X(M.TM),Y(z),5,0,Math.PI*2);ctx.fill();}
+  }
   function controls() {
     $('underValue').textContent=`ΔT = ${Number($('undercooling').value).toFixed(1)}°C`;
     for(const [id,e] of Object.entries(experiments)) {
@@ -130,7 +158,7 @@
     document.querySelectorAll('[data-moment]').forEach(button=>button.setAttribute('aria-pressed', String(Math.abs(time-Number(button.dataset.moment))<.05)));
 
   }
-  function render() { controls();growth();compare('cold');compare('warm');history(); }
+  function render() { controls();growth();compare('cold');compare('warm');history();stop(); }
   function schedule() { if(raf===null && Object.values(experiments).some(e=>e.running))raf=requestAnimationFrame(frame); }
   function frame(now) {
     raf=null;
@@ -140,7 +168,7 @@
   }
   function applyLang(next) {
     lang=next;try{localStorage.setItem('knowledge-lang',lang);}catch(_){}
-    document.documentElement.lang=lang==='zh'?'zh-CN':'en';document.title=t('title')+' · knowledge.integ.life';
+    document.documentElement.lang=lang==='zh'?'zh-CN':'en';document.title=t('docTitle');
     document.querySelectorAll('[data-i18n]').forEach(el=>el.textContent=t(el.dataset.i18n));
     document.querySelectorAll('[data-i18n-html]').forEach(el=>el.innerHTML=t(el.dataset.i18nHtml));
     document.querySelectorAll('[data-i18n-aria]').forEach(el=>el.setAttribute('aria-label',t(el.dataset.i18nAria)));
@@ -169,7 +197,8 @@
     document.querySelectorAll('[data-scene]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
     render();
   }));
-  $('undercooling').addEventListener('input',render);$('trails').addEventListener('change',render);
+  $('undercooling').addEventListener('input',render);$('stop-air').addEventListener('input',render);
+  document.querySelectorAll('[data-stop-air]').forEach(b=>b.addEventListener('click',()=>{$('stop-air').value=b.dataset.stopAir;render();}));$('trails').addEventListener('change',render);
   document.querySelectorAll('[data-lang]').forEach(el=>el.addEventListener('click',()=>applyLang(el.dataset.lang)));
   document.addEventListener('visibilitychange',()=>{last=null;});
   const observer=new IntersectionObserver(entries=>{

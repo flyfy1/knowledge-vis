@@ -114,9 +114,16 @@
     .ch { padding-top:76px; } .read { grid-template-columns:repeat(2,minmax(0,1fr)); } .read b { font-size:15px; }
     .ctl label.rng { flex-basis:100%; }
   }
+  /* Long slider labels wrap above their track on narrow screens (2026-12-23: English labels ran past 320 and 390 px). */
+  .ctl label.rng > span { flex:0 1 auto; min-width:0; white-space:normal; line-height:1.45; }
+  @media (max-width:1040px) {
+    .ctl label.rng { flex-wrap:wrap; gap:0 10px; justify-content:space-between; min-width:0; }
+    .ctl label.rng output { margin-left:auto; }
+    .ctl label.rng input[type=range] { order:3; flex:1 1 100%; }
+  }
 </style>
 <link rel="stylesheet" href="../../../page-provenance.css">
-<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261121a">
+<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261223c">
 </head>
 <body>
 <div class="topbar">
@@ -501,7 +508,7 @@
     </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/enzymes/">酶 · 生物体内的催化剂</a></li>
+      <li data-i18n-html="site.rel.1"><a href="../../../biology/cells/enzymes/">酶：怎样起作用，受什么影响，酶活力单位怎么算</a></li>
       <li data-i18n-html="site.rel.2"><a href="../../../biology/body/body-in-balance/">身体是怎么稳住的</a></li>
       <li data-i18n-html="site.rel.3"><a href="../../../biology/body/how-vaccines-work/">疫苗是怎么保护人的</a></li>
       <li data-i18n-html="site.rel.4"><a href="../../../probability/inference/how-we-know-what-causes-what/">怎么知道是 A 导致了 B</a></li>
@@ -512,10 +519,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p>本文由 Antigravity（Gemini 4 Hydrogen）基于模型知识撰写，尚未经独立复核。数学模型与参考参数详见 <code>BRIEF.md</code> 与 <code>models.js</code>。</p></div></footer>
 
-<script src="models.js?v=20261223a"></script>
-<script src="copy.zh.js?v=20261223a"></script>
-<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
-<script src="app.js?v=20261223a"></script>
-<script defer src="../../../site-nav.js?v=sn-20261121a"></script>
+<script src="models.js?v=20261223c"></script>
+<script src="copy.zh.js?v=20261223c"></script>
+<script src="copy.en.js?v=20261223c" onerror="void 0"></script>
+<script src="app.js?v=20261223c"></script>
+<script defer src="../../../site-nav.js?v=sn-20261223c"></script>
 </body>
 </html>

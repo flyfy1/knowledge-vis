@@ -1,12 +1,13 @@
 'use strict';
 /* ---------- pure model ---------- */
-const MOLS = { H2: { H: 2 }, O2: { O: 2 }, H2O: { H: 2, O: 1 }, CO2: { C: 1, O: 2 }, CH4: { C: 1, H: 4 }, NH3: { N: 1, H: 3 } };
-const FORM = { H2: 'H₂', O2: 'O₂', H2O: 'H₂O', CO2: 'CO₂', CH4: 'CH₄', NH3: 'NH₃' };
+const MOLS = { H2: { H: 2 }, O2: { O: 2 }, O3: { O: 3 }, H2O: { H: 2, O: 1 }, CO2: { C: 1, O: 2 }, CH4: { C: 1, H: 4 }, NH3: { N: 1, H: 3 } };
+const FORM = { H2: 'H₂', O2: 'O₂', O3: 'O₃', H2O: 'H₂O', CO2: 'CO₂', CH4: 'CH₄', NH3: 'NH₃' };
 const ELS = ['C', 'H', 'N', 'O'];
 const EL_COL = { H: '#e8edf4', O: '#ff7a93', C: '#7f8c9c', N: '#6ea8ff' }, EL_R = { H: 0.28, O: 0.42, C: 0.4, N: 0.4 };
 const GEO = {
   H2: { a: [['H', -0.5, 0], ['H', 0.5, 0]], b: [[0, 1]] },
   O2: { a: [['O', -0.6, 0], ['O', 0.6, 0]], b: [[0, 1], [0, 1]] },
+  O3: { a: [['O', 0, 0.35], ['O', -1.02, -0.32], ['O', 1.02, -0.32]], b: [[0, 1], [0, 2]] },
   H2O: { a: [['O', 0, 0], ['H', -0.77, 0.6], ['H', 0.77, 0.6]], b: [[0, 1], [0, 2]] },
   CO2: { a: [['O', -1.2, 0], ['C', 0, 0], ['O', 1.2, 0]], b: [[0, 1], [1, 2]] },
   CH4: { a: [['C', 0, 0], ['H', -0.8, -0.8], ['H', 0.8, -0.8], ['H', -0.8, 0.8], ['H', 0.8, 0.8]], b: [[0, 1], [0, 2], [0, 3], [0, 4]] },
@@ -15,7 +16,8 @@ const GEO = {
 const SCEN = [
   { b: { H2O: 6 }, a: { H2O: 6 } }, { b: { H2O: 6 }, a: { H2O: 6 } },
   { b: { H2O: 4 }, a: { H2: 4, O2: 2 } }, { b: { H2: 4, O2: 2 }, a: { H2O: 4 } },
-  { b: { CH4: 2, O2: 4 }, a: { CO2: 2, H2O: 4 } }, { b: { H2: 2, O2: 1 }, a: { H2: 2, O2: 1 } }
+  { b: { CH4: 2, O2: 4 }, a: { CO2: 2, H2O: 4 } }, { b: { H2: 2, O2: 1 }, a: { H2: 2, O2: 1 } },
+  { b: { O2: 3 }, a: { O3: 2 } }
 ];
 function atomTotal(counts) { const r = {}; for (const m in counts) for (const el in MOLS[m]) r[el] = (r[el] || 0) + MOLS[m][el] * counts[m]; return r; }
 function fmtAtoms(o) { return ELS.filter(e => o[e] > 0).map(e => e + '×' + o[e]).join(' · '); }
@@ -71,7 +73,7 @@ const Anim = { v: {}, on: false, redraw: null,
 /*KIT-END*/
 
 const S = { mol: 'H2O', n0: 3, T: 20, n2: 8, run2: false, sc: 0, guess: null, e4: 0 };
-const MK = { H2: 'mH2', O2: 'mO2', H2O: 'mH2O', CO2: 'mCO2', CH4: 'mCH4', NH3: 'mNH3' };
+const MK = { H2: 'mH2', O2: 'mO2', O3: 'mO3', H2O: 'mH2O', CO2: 'mCO2', CH4: 'mCH4', NH3: 'mNH3' };
 function fillSel(id, items, cur) {
   const el = $(id); el.innerHTML = '';
   items.forEach(([k, label]) => { const o = document.createElement('option'); o.value = k; o.textContent = label; if (String(k) === String(cur)) o.selected = true; el.appendChild(o); });

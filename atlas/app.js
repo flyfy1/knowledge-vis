@@ -425,6 +425,11 @@
   addEventListener('resize',()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(drawEdges);});
   if(typeof ResizeObserver!=='undefined')new ResizeObserver(()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(drawEdges);}).observe($('map'));
   restoreStartingIdeas();render();
-  if(location.hash==='#route-task-title'&&$('route-task-title'))focusExperiment();
+  // The station's question comes with details/trails.js: a link straight to it waits for that file, then moves there
+  // unless the reader has already started to scroll or type.
+  if(location.hash==='#route-task-title'){
+    if($('route-task-title'))focusExperiment();
+    else if(chunks&&chunks.trails)loadChunk('trails').then(()=>requestAnimationFrame(()=>{if($('route-task-title')&&document.activeElement===document.body&&scrollY<40)focusExperiment();})).catch(()=>{});
+  }
   if(location.hash==='#motion-title'&&state.trail==='motion')focusExperiment();
 })();

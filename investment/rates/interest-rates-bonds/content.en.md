@@ -106,6 +106,26 @@ lblOldBond: Old bond price
 lblNewBond: New bond price
 :::
 
+Now you are the seller: what price will a buyer accept? {#s3h2 .sub tag=h3 i18n=text}
+
+A buyer compares your old bond with a new one by its **yield to maturity**: the yearly return from paying your price and collecting every payment to the end. Move your asking price along the curve. Above the market price the buyer earns less than a new bond pays, so nobody buys; below it, buyers compete and bid the price up. Only one price leaves neither side a reason to move. {#s3ask .explain}
+
+::: html step3-3
+askCv: "Buyer’s yield to maturity against your asking price, with the new rate as a dashed line"
+askLbl: "Your asking price"
+askBtn: "Go to the market price"
+:::
+
+::: strings
+askX: "asking price"
+askY: "buyer’s yield to maturity"
+askNew: "new bond: {r}%"
+askRo: "At {p} the buyer earns {y}% a year; a new bond pays {r}%."
+askCheap: "Better than a new bond: buyers bid the price up."
+askDear: "Worse than a new bond: nobody buys at this price."
+askSame: "The same as a new bond: this is the market price."
+:::
+
 ## For the same 1% rise, why does a long bond fall further? {#step4 h2=s4t pre=1}
 
 ::: strings
@@ -124,10 +144,72 @@ s4cv: Present values of 2-year and 10-year bonds against the rate: the long one 
 :::
 
 ::: strings
-s4ro: At a rate of {r}%: the 2-year bond is worth {p2} ({d2}% against principal), the 10-year {p10} ({d10}%) — the long bond falls further.
+s4ro: At a rate of {r}%: the 2-year bond is worth {p2} ({d2}% against principal), the 10-year {p10} ({d10}%). The further the rate is from 5%, the more the long bond moves, up or down.
 lblShort: 2-year
 lblLong: 10-year
 :::
+
+## Worked example: what is the bond worth at 8%? {#step6 h2=s6t}
+
+::: strings
+nav6: Price example, Q&A
+:::
+
+WORKED PRICE EXAMPLE {#s6k .step-kicker i18n=text}
+
+Take the bond from step 0: principal 1,000, coupon 5%, five years to run. Market rates have risen from 5% to 8%. {#s6a .explain}
+
+::: html step6-1
+ex1: "Divide each coupon by 1.08 once for every year of waiting: 50/1.08 = 46.30, then 42.87, 39.69 and 36.75."
+ex2: "The last payment is 1,050 after five years: 1,050/1.08⁵ = 714.61."
+ex3: "Add them: 46.30 + 42.87 + 39.69 + 36.75 + 714.61 ≈ <b>880.22</b>."
+ex4: "So the price falls by about 12%, although every payment stays the same."
+:::
+
+The same bond with other rates and maturities {#s6h .sub tag=h3 i18n=text}
+
+::: html step6-2
+prH1: "Market rate"
+prH2: "2 years left"
+prH3: "5 years left"
+prH4: "10 years left"
+pr1: "3%"
+pr1a: "1,038.27"
+pr1b: "1,091.59"
+pr1c: "1,170.60"
+pr2: "5%"
+pr2a: "1,000.00"
+pr2b: "1,000.00"
+pr2c: "1,000.00"
+pr3: "6%"
+pr3a: "981.67"
+pr3b: "957.88"
+pr3c: "926.40"
+pr4: "8%"
+pr4a: "946.50"
+pr4b: "880.22"
+pr4c: "798.70"
+:::
+
+Do I lose money if I hold the bond to maturity? {#fq1 .sub tag=h3 i18n=text}
+
+If the issuer pays in full, you still receive every coupon and the 1,000. The fall in price matters if you sell early. What you give up by holding is the higher rate that new bonds now pay. {#fa1 .explain}
+
+What is the difference between coupon rate, current yield and yield to maturity? {#fq2 .sub tag=h3 i18n=text}
+
+The coupon rate is fixed at 5% of the principal. Current yield is the coupon divided by today’s price: 50/880.22 ≈ 5.7%. Yield to maturity also counts the gain from 880.22 back to 1,000; here it is 8%. {#fa2 .explain}
+
+What does it mean when a bond trades at a premium or a discount? {#fq3 .sub tag=h3 i18n=text}
+
+At a premium the price is above the principal, because the coupon is higher than the market rate. At a discount it is below. In the table, the 3% row is at a premium and the 6% and 8% rows are at a discount. {#fa3 .explain}
+
+Why do bonds with different maturities pay different rates? {#fq4 .sub tag=h3 i18n=text}
+
+Because rates are set for each length of loan. [[what-the-yield-curve-says#ch3|What the yield curve says]] shows how to read them side by side. {#fa4 .explain}
+
+Do prices rise as much as they fall? {#fq5 .sub tag=h3 i18n=text}
+
+Not quite. Take the 5% bond with ten years left. If the market rate goes from 5% to 6%, its price falls by 73.60; if it goes from 5% to 4%, the price rises by 81.11. The curve in step 4 bends upward, so it is steeper on the side of low rates. {#fa5 .explain}
 
 ## Rates and bonds in three sentences {#step5 h2=s5t pre=1}
 

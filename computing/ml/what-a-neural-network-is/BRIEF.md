@@ -90,3 +90,6 @@ Registered as computing/ml, stage senior. All 18 proposed edges added. Back-link
 cnn-feature-maps, embeddings, attention-mechanism, how-a-chatbot-writes (ch7) and switches-that-compute (ch2).
 backpropagation carried the tag 神经网络 / Neural Network as a stand-in until this page existed (2026-11-11 gap audit); it is now
 神经网络训练 / Training Neural Networks, so the plain words open this page. No concept alias was added for them.
+
+2026-12-23: the canvas sweep found "Input 2" over "should be yes" in the ch2 lab (XOR, English, 320 px); the legend now reads
+"answer no / answer yes".

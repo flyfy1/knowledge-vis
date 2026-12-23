@@ -53,7 +53,10 @@ const f1 = v => (Math.round(v * 10) / 10).toFixed(1);
 /* Model: PV = FV/(1+r)^t; bond PV = sum of discounted coupons + principal. Pure functions exported. */
 const pv = (fv, r, t) => fv / Math.pow(1 + r, t);
 const bondPV = (coupon, years, principal, r) => { let s = 0; for (let k = 1; k <= years; k++) s += coupon / Math.pow(1 + r, k); return s + principal / Math.pow(1 + r, years); };
-const S = { r1: 5, t1: 5, r2: 5, r3: 8, r4: 5 };
+// Yield to maturity: the one rate at which the bond's payments are worth exactly the price paid (bisection).
+const ytm = (price, coupon, years, principal) => { let lo = -0.5, hi = 1; for (let k = 0; k < 60; k++) { const m = (lo + hi) / 2; if (bondPV(coupon, years, principal, m) > price) lo = m; else hi = m; } return (lo + hi) / 2; };
+const verdict = (y, r) => Math.abs(y - r) < 0.0005 ? 'askSame' : y > r ? 'askCheap' : 'askDear';
+const S = { ask: 1000, r1: 5, t1: 5, r2: 5, r3: 8, r4: 5 };
 function render0() {
   const { ctx, w, h } = setup($('cv0'));
   const L = { x: 44, y: 30, w: w - 60, h: h - 70 };
@@ -112,11 +115,22 @@ function render3() {
   text(ctx, t('lblNewBond'), L.x + bw + 40 + bw / 2, L.y + L.h + 16, { align: 'center', size: 11, color: COL.cyan });
   $('ro3').textContent = t('s3ro', { r: S.r3, p: money(Math.round(old)) });
 }
+// Asking price against the buyer's yield (moved from the Claude Code edition, 2026-12-23)
+function render3b() {
+  const { ctx, w, h } = setup($('cv3b')), L = { x: 46, y: 26, w: w - 62, h: h - 66 }, X = p => L.x + (p - 780) / 260 * L.w, Y = y => L.y + L.h - (y * 100 - 3) / 9 * L.h;
+  axes(ctx, L); [4, 6, 8, 10, 12].forEach(v => { line(ctx, L.x, Y(v / 100), L.x + L.w, Y(v / 100), COL.dim, 1); text(ctx, v + '%', L.x - 6, Y(v / 100) + 4, { align: 'right', size: 11 }); });
+  [800, 900, 1000].forEach(p => text(ctx, money(p), X(p), L.y + L.h + 15, { align: 'center', size: 11 })); text(ctx, t('askX'), L.x + L.w, L.y + L.h + 32, { align: 'right', size: 11 });
+  const pts = []; for (let p = 780; p <= 1040; p += 10) pts.push([X(p), Y(ytm(p, 50, 5, 1000))]); curve(ctx, pts, COL.orange, 2.5);
+  const r = S.r3 / 100, y = ytm(S.ask, 50, 5, 1000), v = verdict(y, r); line(ctx, L.x, Y(r), L.x + L.w, Y(r), COL.cyan, 2, [6, 4]);
+  text(ctx, t('askNew', { r: S.r3 }), L.x + L.w, Y(r) - 7, { align: 'right', size: 12, color: COL.cyan }); text(ctx, t('askY'), L.x, L.y - 10, { size: 11, color: COL.orange });
+  dot(ctx, X(S.ask), Y(y), 6, v === 'askSame' ? COL.green : COL.ink);
+  $('askv').textContent = money(S.ask); $('ro3b').textContent = t('askRo', { p: money(S.ask), y: (y * 100).toFixed(2), r: S.r3 }) + ' ' + t(v);
+}
 function render4() {
   const { ctx, w, h } = setup($('cv4'));
   const L = { x: 52, y: 20, w: w - 68, h: h - 56 };
   axes(ctx, L);
-  const X = r => L.x + (r - 1) / 9 * L.w, Y = v => L.y + L.h - (v - 500) / 700 * L.h;
+  const X = r => L.x + (r - 1) / 9 * L.w, Y = v => L.y + L.h - (v - 500) / 900 * L.h;
   const p2 = [], p10 = [];
   for (let r = 1; r <= 10; r += 0.25) { p2.push([X(r), Y(bondPV(50, 2, 1000, r / 100))]); p10.push([X(r), Y(bondPV(50, 10, 1000, r / 100))]); }
   curve(ctx, p2, COL.cyan, 2.5); curve(ctx, p10, COL.orange, 2.5);
@@ -144,10 +158,11 @@ function render5() {
 function wire() {
   slider('r1', v => { S.r1 = v; render1(); }); slider('t1', v => { S.t1 = v; render1(); });
   slider('r2', v => { S.r2 = v; render2(); });
-  slider('r3', v => { S.r3 = v; render3(); });
+  slider('r3', v => { S.r3 = v; render3(); render3b(); });
+  slider('ask', v => { S.ask = v; render3b(); }); $('askFair').addEventListener('click', () => { S.ask = bondPV(50, 5, 1000, S.r3 / 100); $('ask').value = S.ask; render3b(); });
   slider('r4', v => { S.r4 = v; render4(); });
 }
-const RENDERS = [render0, render1, render2, render3, render4, render5];
+const RENDERS = [render0, render1, render2, render3, render3b, render4, render5];
 function renderAll() { RENDERS.forEach(f => f()); }
 function boot() {
   initLang();
@@ -161,4 +176,4 @@ function boot() {
   renderAll();
 }
 if (typeof document !== 'undefined' && document.getElementById('ro0')) boot();
-if (typeof module !== 'undefined') module.exports = { pv, bondPV };
+if (typeof module !== 'undefined') module.exports = { pv, bondPV, ytm, verdict };

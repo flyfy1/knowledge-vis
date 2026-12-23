@@ -50,14 +50,18 @@ const measure = page => page.evaluate(() => {
 // A copy of pages.config.js with two new categories (4 and 5 pages) and 100 fake essays without thumbnails (§7.2).
 const fakeConfig = (opts = {}) => {
   const add = [];
-  add.push('window.KNOWLEDGE_CATEGORIES.push({id:"fakefour",name:{zh:"假分类四",en:"Fake Four"}},{id:"fakefive",name:{zh:"假分类五",en:"Fake Five"}});');
+  if (opts.cats !== false) add.push('window.KNOWLEDGE_CATEGORIES.push({id:"fakefour",name:{zh:"假分类四",en:"Fake Four"}},{id:"fakefive",name:{zh:"假分类五",en:"Fake Five"}});');
   const row = (slug, cat, created) => 'window.KNOWLEDGE_PAGES.push(' + JSON.stringify({ slug, title: { zh: '测试页 ' + slug, en: 'Test page ' + slug }, desc: { zh: '测试', en: 'Test' },
     category: cat, subtopic: 'x', stage: 'university', status: 'live', path: 'fake/' + slug + '/', created }) + ');';
-  for (let i = 0; i < 4; i++) add.push(row('fake4-' + i, 'fakefour', '2026-01-0' + (i + 1)));
-  for (let i = 0; i < 5; i++) add.push(row('fake5-' + i, 'fakefive', '2026-01-0' + (i + 1)));
-  for (let i = 0; i < (opts.essays === false ? 0 : 100); i++) add.push(row('fake-essay-' + i, 'economics', '2099-12-31'));
-  // Threshold check: with two small domains taken out there is room in the top 12 for a 5-page domain.
-  if (opts.shrink) add.push('window.KNOWLEDGE_PAGES.forEach(function(p){ if (p.category === "tech" || p.category === "psychology") p.status = "planned"; });');
+  for (let i = 0; i < (opts.cats === false ? 0 : 4); i++) add.push(row('fake4-' + i, 'fakefour', '2026-01-0' + (i + 1)));
+  for (let i = 0; i < (opts.cats === false ? 0 : 5); i++) add.push(row('fake5-' + i, 'fakefive', '2026-01-0' + (i + 1)));
+  for (let i = opts.essays === false ? 100 : 100 - (opts.essays || 100); i < 100; i++) add.push(row('fake-essay-' + i, 'economics', '2099-12-31'));
+  // Threshold check: only tech's and the smaller real domains' pages are taken out, so that the ten largest are left and the top 12 has room for a
+  // 5-page domain however many real domains have reached 5 pages (language did in December 2026).
+  if (opts.shrink) add.push('(function(){ var n = {}, P = window.KNOWLEDGE_PAGES.filter(function(p){ return !/^fake/.test(p.category); });'
+    + ' P.forEach(function(p){ if (p.status === "live" && p.category !== "tech") n[p.category] = (n[p.category] || 0) + 1; });'
+    + ' var keep = Object.keys(n).sort(function(a, b){ return n[b] - n[a]; }).slice(0, 10);'
+    + ' P.forEach(function(p){ if (keep.indexOf(p.category) < 0) p.status = "planned"; }); })();');
   return CONFIG + '\n' + add.join('\n') + '\n';
 };
 
@@ -134,9 +138,13 @@ const fakeConfig = (opts = {}) => {
       ok(m.cards === 0 && m.tiles <= 12 && m.latest === 4 && m.linkP === 0 && m.pills === 0, `${tag} A5–A7 hold`);
       ok(m.links <= 38 + m.moreDomains, `${tag} A8 links ${m.links}`);
       ok(m.viewports <= (vn === 'phone' ? 3.5 : 2.5), `${tag} A9 ${m.viewports.toFixed(2)}`);
-      // 48 px (44 until 2026-12-23) allows one wrapped line in Latest on top of the longer "Also" line: whether a meta line
-      // wraps depends on the newest pages (17 px when "Engineering & Control · Dec 22" fitted on one line), not on the page count.
-      ok(Math.abs(m.docH - baseline[vn + '-en'].docH) <= 48, `${tag} height ${baseline[vn + '-en'].docH} → ${m.docH}`);
+      // Compare with 4 fake essays and no new category, so that Latest shows the same four rows (essays 96 to 99) on both sides. Against the real
+      // home page this depended on whether the newest pages' meta lines wrap, not on the page count (17, 45, then 61 px in December 2026).
+      const small = await open(vp, 'en', { config: fakeConfig({ essays: 4, cats: false }) });
+      await small.page.goto(base, { waitUntil: 'networkidle' });
+      const before = (await measure(small.page)).docH;
+      await small.ctx.close();
+      ok(Math.abs(m.docH - before) <= 44, `${tag} height ${before} → ${m.docH}`);
       ok(await page.locator('p.more-domains a[data-cat="fakefour"]').count() === 1 && await page.locator('p.more-domains a[data-cat="fakefive"]').count() === 1, `${tag} both new small domains are in the "Also" line (the top 12 are full)`);
       eq(await page.$$eval('a.latest-item', els => els.map(a => !!a.querySelector('.pic-fallback'))), [true, true, true, true], `${tag} fake essays show the fallback picture in Latest`);
       await ctx.close();

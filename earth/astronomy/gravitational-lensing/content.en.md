@@ -100,6 +100,7 @@ axAmp: total magnification A
 s3ro: u₀ = {u0}: peak magnification A = {peak}; at t = {t} tE: u = {u}, A = {A}.
 lblSourceExt: source
 kRingLike: "a closed ring (the source covers the axis)"
+kTouch: "two crescents that meet at their tips (the edge of the source is exactly on the axis)"
 kArc: a stretched arc
 kTwo: two separate images
 s4ro: β = {b}, source radius ρ = {r}: {kind}.
@@ -122,7 +123,7 @@ s3step: "Step 3 · "
 s3k: The microlensing light curve
 :::
 
-<b>This step answers: how do we detect a lens when the two images cannot be seen?</b> The total magnification of the two images together is A(u) = (u² + 2)/(u√(u² + 4)), where u is the source–lens separation in units of θ<sub>E</sub>. As the source moves past, u(t) = √(u₀² + (t/t<sub>E</sub>)²), the brightness rises and falls, peaking at about 1/u₀ for small u₀. The smaller the closest approach, the higher the peak. Drag u₀ and the time. {#s3e .explain}
+<b>This step answers: how do we detect a lens when the two images cannot be seen?</b> The total magnification of the two images together is A(u) = (u² + 2)/(u√(u² + 4)), where u is the source–lens separation in units of θ<sub>E</sub>. As the source moves past, u(t) = √(u₀² + (t/t<sub>E</sub>)²), the brightness rises and falls, peaking at about 1/u₀ for small u₀. The smaller the closest approach, the higher the peak. At u = 1 the source is 1.34 times as bright as usual, a common threshold for counting an event. Drag u₀ and the time. {#s3e .explain}
 
 ::: html step3-2
 s3cv: Top: the source path and the two images; bottom: the total magnification against time
@@ -141,10 +142,10 @@ s4step: "Step 4 · "
 s4k: Arcs and rings
 :::
 
-<b>This step answers: what shape do the images of a real, extended galaxy take?</b> Map every point of the dashed green circle through the lens equation into two images and you get the two orange shapes: the outer one stretched into an arc and the inner one small and faint. The closer the source is to the axis (small β) the longer the arc. Once the source covers the axis (β < ρ) the two images join into a closed ring, which is even all the way round at β = 0. The larger the source, the thicker the arc. Drag the position and the size. {#s4e .explain}
+<b>This step answers: what shape do the images of a real, extended galaxy take?</b> The dashed green circle is the source, its upper half painted cyan and its lower half violet. Every point in it maps through the lens equation into two images: the outer one stretched into an arc, the inner one small and faint. Look at the colours: the outer image keeps cyan on top, while the inner one is upside down, because it is a mirror image. The closer the source is to the axis (small β) the longer the arc. Once the source covers the axis (β < ρ) the two images join into a closed ring, which is even all the way round at β = 0. The larger the source, the thicker the arc. Drag the position and the size. {#s4e .explain}
 
 ::: html step4-2
-s4cv: The dashed green circle (the source) and its two images in orange (arcs or a ring)
+s4cv: The dashed green circle is the source, cyan above and violet below; its two images are arcs or a ring, and the inner image is upside down
 lblRho: Source radius ρ (θE)
 :::
 
@@ -193,7 +194,7 @@ ex5: "D<sub>l</sub>D<sub>s</sub>/D<sub>ls</sub> = 1000 × 2000 / 1000 = 2000 Mpc
 ex6: "M ≈ 3.37×10²⁶ × (7.27×10⁻⁶)² × 6.17×10²⁵ ≈ 1.1×10⁴² kg, about 5.5×10¹¹ Suns"
 :::
 
-Because θ<sub>E</sub> is squared, a ring twice as wide at the same distances means four times the mass. {#s6d .explain}
+Because θ<sub>E</sub> is squared, a ring twice as wide at the same distances means four times the mass. For the same reason a 5% error in the ring radius becomes about a 10% error in the mass. {#s6d .explain}
 
 Example 3: two images of one source {#s6h3 .sub tag=h3 i18n=text}
 

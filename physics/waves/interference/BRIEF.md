@@ -32,3 +32,23 @@
 The earlier two-preset/absolute-path and broad-classification contract is superseded only by [relative-phase spec](../specs/interference-phase.md), after independent design gate. Existing yAt/ySum/source geometry and other course flow retained. Confirmed defect: near-half-cycle0.03window labelled nonzero motion as strictly still. Canonical strict phase/B helper repairs it, signed d=r2−r1 for continuousφ. S3keeps one P/t/φ and oldclock; changingφ pauses and immediately rebuilds CURRENT-parameter analytic2T traces, not recorded history, with instantaneous y(t) versus B separated. Coherent equal-received-amplitude linear/normalized model, no spreading or energy-flow inference. θ/δ/φ first-use units and source/energy boundaries beside controls. Samepointφ0/π/2/π/2π prediction, reset/oldpresets/nativecoordinates, historyentry paused recovery, ENZHmobilekeyboard acceptance. One existing-course graph node/application link, no new route/model. User-authorized shared graph/provenance/spec edits override the original worker-only file boundary. Original Alberto/Muse contributions are retained and not reattributed as Codex original authorship.
 
 Accepted Codex implementation source: 595ee8e6dc5b07855ce1cba8799eead33b1dd760. One revised-edition header/inventory record credits only this increment; original844643ca Alberto/Muse source retained. Publication and public verification are separate from source identity.
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Search Console, 2026-12-10 to 12-22: 817 impressions, average position 8.7, no clicks; 711 of them for “wave interference”.
+Title and description use the search term (titleKey is docTitle). Step 0 opens with a definition and a table; steps 6 (worked examples) and 7 (Q&A) are new.
+Numbers recomputed: λ = 0.50 m, 1.25 m = 2.5λ; P (1.5, 1.5) gives Δr 2.622 and 1.119A; six still and five strong points between the sources. Links in: sound-waves#step2.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6; reviewer did not write the page)
+
+Corrected: the example said λ = 2 “at first” although step 1 has no wavelength control; step 0 now says that real water also sways back and forth. Recomputed and unchanged: summary table, 680 Hz example, 1.12A, 6 still and 5 strong points, step 7 answers, link targets. The wavelength label ran through its own ruler and now sits beside it; the text names the two pictures by position (“upper”, “lower”) as they stand on the page.
+
+## 2026-12-23 merged with the Claude Code edition (Claude Code, claude-opus-5-6)
+
+Owner's decision: one edition per topic. Borrowed as text: measuring λ from the band spacing (with a loudspeaker example solved exactly: x₁ = 2.594 m), and why real still points only nearly stop.
+Not borrowed: the amplitude map, the detector line and the unequal-frequency animation. This page already covers the same ideas with its envelope view, the phase step and the beats question.
+
+## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
+
+The loudspeaker example now says that the two play in step; otherwise the centre need not be loud. Recomputed and unchanged: x₁ = 2.594 m (path difference exactly 0.5 m), λ estimate 0.52 m.
+tests/phase-core.cjs no longer needs commit 2fdb47b2, which clones of main do not have. The original displacement functions are copied into the test from that commit (read on GitHub); besides the text comparison, all 23,040 displacement values are now compared with them. The fixed graph size 39/51/14 became a lower bound, because the graph has grown.

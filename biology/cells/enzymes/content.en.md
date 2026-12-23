@@ -3,6 +3,7 @@ lang: en
 ---
 
 ::: strings
+docTitle: "Enzymes: How They Work, What Affects Them, Enzyme Units"
 pageTitle: Enzymes · Catalysts of the Living World
 tagline: An enzyme pulls substrates together in a pocket of the right shape so reactions run fast at body temperature: from lock-and-key fit to saturation, temperature, pH and inhibitors.
 :::
@@ -16,7 +17,7 @@ nav0: 0 Lock and key
 ::: html step0-1
 :::
 
-This step answers: how does an enzyme "choose" which reaction to catalyse? An enzyme is a protein with a fixed-shape pocket, the **active site**. Only a molecule of matching shape (the **substrate**) fits in, is turned into a **product** inside the pocket and released, and the enzyme is unchanged and can be used again at once. This is the lock-and-key model (simplified here). The three grey shapes are enzymes and the notch is the active site; the floating shapes are substrates. Press play: substrates move at random, and one that meets a free enzyme and has the right shape is converted. During contact, in every time step the relative chance of binding is 100% for a matching substrate, 15% for a similar one and 0 for a wrong shape (several tries are possible during one contact, so the measured rate ratio need not equal the chance ratio). {#s0e .explain}
+This step answers: how does an enzyme "choose" which reaction to catalyse? Nearly all enzymes are proteins (a few are RNA), and each has a fixed-shape pocket, the **active site**. Only a molecule of matching shape (the **substrate**) fits in, is turned into a **product** inside the pocket and released, and the enzyme is unchanged and can be used again at once. This is the lock-and-key model (simplified here). The three grey shapes are enzymes and the notch is the active site; the floating shapes are substrates. Press play: substrates move at random, and one that meets a free enzyme and has the right shape is converted. During contact, in every time step the relative chance of binding is 100% for a matching substrate, 15% for a similar one and 0 for a wrong shape (several tries are possible during one contact, so the measured rate ratio need not equal the chance ratio). {#s0e .explain}
 
 ::: html step0-2
 s0o: Pick each of the three substrates in turn, play for a while, and compare "products" and "rate" in the readout: the matching shape gives the most products and the wrong shape none; switching substrate clears the count so the comparison is fair.
@@ -33,6 +34,10 @@ kMatch: matching shape
 kNear: similar shape
 kMiss: wrong shape
 :::
+
+How many times faster? {#s0h2 .sub tag=h3 i18n=text}
+
+An enzyme lowers the activation energy, and the rate depends on that energy exponentially: lowering it by ΔEₐ multiplies the rate by e^(ΔEₐ/RT). At 37 °C every 6 kJ/mol or so of lowering gives another factor of 10, so 40 kJ/mol gives about 5 million. The heat released by the reaction does not change ([[activation-energy#step3|Activation energy, step 3]]). {#s0x .explain}
 
 ## Saturation: when every enzyme is busy, more substrate does not speed things up {#step1 h2=s1t pre=1}
 
@@ -65,15 +70,24 @@ nav2: 2 Temperature
 ::: html step2-1
 :::
 
-This step answers: why are enzymes most active near body temperature and useless when too hot? Warming makes molecules collide harder, so the reaction itself speeds up (about 2× per 10 °C, see the activation-energy lesson); but an enzyme is a protein, and at high temperature it **denatures** (its three-dimensional structure is destroyed, the active site is deformed, irreversibly). The two curves are multiplied: the grey dashed line is "speed-up only", the cyan line is the fraction of enzyme still folded (half denatured at 50 °C here), and the orange line is their product, the activity curve, whose peak is the **optimum temperature**. For how enzymes in flour make sugar for yeast, see [[how-bread-rises#ch4|How Dough Becomes Bread, chapter 4]]. {#s2e .explain}
+This step answers: why does warming first speed an enzyme up and then stop it? Warming makes molecules collide harder, so the reaction itself speeds up (about 2× per 10 °C, see the activation-energy lesson); but an enzyme is a protein, and at high temperature it **denatures** (its three-dimensional structure is destroyed, the active site is deformed, usually for good). The two curves are multiplied: the grey dashed line is "speed-up only", the cyan line is the fraction of enzyme still folded (half denatured at 50 °C here), and the orange line is their product, the activity curve, whose peak is the **optimum temperature**. Here it falls at about 46 °C, which follows from the assumed 50 °C midpoint. Real enzymes differ, and a longer test gives a lower optimum, because more of the enzyme denatures while you measure. For how enzymes in flour make sugar for yeast, see [[how-bread-rises#ch4|How Dough Becomes Bread, chapter 4]]. {#s2e .explain}
+
+Does cooling bring a cooked enzyme back? Set the temperature to 60 °C and press “Heat, cool to 37 °C, measure”. The green dot is the activity measured back at 37 °C, drawn above the temperature the tube was heated to. In this model unfolded enzyme never refolds, so what heat has taken away stays lost. Cold is different: it only slows the enzyme, and warming brings the speed back. {#s2cool .explain}
 
 ::: html step2-2
+bHeat: "Heat, cool to 37 °C, measure"
+bFresh: "Fresh tube"
 s2o: Drag the temperature from 0 to 80 °C: activity rises, then falls abruptly past the optimum; compare with the optimum in the readout; between 37 °C and 45 °C notice how activity changes with temperature.
 lT: Temperature T (°C)
 :::
 
 ::: strings
 r2: T = {t} °C: speed-up factor {rate} (relative to 37 °C), folded fraction {fold}%, activity {act} ({pct}% of the maximum); optimum temperature about {topt} °C.
+:::
+
+::: strings
+cool0: "Fresh tube: not heated yet."
+cool1: "Heated to {t} °C at most, then cooled: at 37 °C it works at {p}% of the speed of a fresh tube."
 :::
 
 ## pH: each enzyme has its own optimum {#step3 h2=s3t pre=1}
@@ -126,6 +140,31 @@ kComp: competitive inhibition
 kNonc: non-competitive inhibition
 :::
 
+## What is an enzyme unit? {#step6 h2=s6t}
+
+::: strings
+nav6: Enzyme units
+:::
+
+MEASURING ENZYME ACTIVITY {#s6k .step-kicker i18n=text}
+
+One **enzyme unit (U)** is the amount of enzyme that converts 1 micromole (µmol) of substrate per minute under stated conditions. It measures activity, not mass: the same milligram of enzyme gives fewer units at the wrong temperature or pH. {#s6a .explain}
+
+The SI unit is the **katal**: 1 mol of substrate per second. Since 1 µmol per minute is 1/60 µmol per second, 1 U ≈ 16.67 nanokatals. {#s6b .explain}
+
+Worked example: units, U/mL and U/mg {#s6h .sub tag=h3 i18n=text}
+
+::: html step6-1
+ex1: "50 µL of an enzyme solution converts 0.6 µmol of substrate in 5 minutes."
+ex2: "Activity: 0.6/5 = <b>0.12 U</b>."
+ex3: "Per millilitre: 0.12 U/0.050 mL = <b>2.4 U/mL</b>."
+ex4: "If the solution holds 0.2 mg of protein per mL, the <b>specific activity</b> is 2.4/0.2 = <b>12 U/mg</b>. It rises as other proteins are removed."
+:::
+
+Two cautions. Measure while plenty of substrate is left, so that the rate is steady (step 1 shows why it falls when substrate runs short). And check the label: some products define their own unit, with a different substrate, temperature or time. {#s6c .explain}
+
+
+
 ## Recap and self-check {#step5 h2=s5t pre=1}
 
 ::: strings
@@ -149,5 +188,5 @@ lk2: Acid–base equilibrium: pH changes the ionisation of groups
 :::
 
 ::: strings
-qwhy: Nearly all enzymes are already occupied, so the rate is close to Vmax and extra substrate has no free enzyme to use (step 1: keep raising [S] at the maximum).
+qwhy: Nearly all enzymes are already occupied, so the rate is close to Vmax and extra substrate has no free enzyme to use (step 1 with Kₘ = 1: doubling [S] from 5 to 10 only takes the rate from 83% to 91% of Vmax).
 :::

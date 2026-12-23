@@ -52,7 +52,7 @@
 
 ## 跨页链接（规则 12）
 
-- 出链：s0e → `variants/claude-code/reflection-refraction/#step2`（光进玻璃怎样拐）；终章 → `physics/optics/eye-vision/#step3`、`physics/optics/pinhole-camera/#step2`。
+- 出链：s0e → `physics/optics/reflection-refraction/#step2`（光进玻璃怎样拐）；终章 → `physics/optics/eye-vision/#step3`、`physics/optics/pinhole-camera/#step2`。
 - 页头对照链接 → `../../../physics/optics/lens/`。
 - 入链：本版 reflection-refraction 终章链到本页 `#step0`；站内其他文件未改动（任务书禁止）。
 

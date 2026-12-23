@@ -26,3 +26,16 @@ Work functions are rounded textbook values; real quantum efficiency 0.1–10%; c
 ## 2026-12-23 independent review of the 2026-12-22 text (Claude Code, claude-opus-5-6; a different session from the writer)
 - Examples recomputed: 3.10 / 0.74 eV, 1.19e-19 J, 5.10e5 m/s, 5.71e14 Hz, 525 / 288 nm: all correct.
 - Fixed: step 4 said the photon-model time is "a billionth of a second"; app.js gives 4.6e-11 s at 1e-4 W/m2 and 4.6e-15 s at 1 W/m2. The description now starts with the term. Subscripts in the explanations are set as subscripts.
+
+## 2026-12-23 Claude edition merged and retired (Claude Code, claude-opus-5-6; self-check only)
+- Owner decision of 2026-12-23: this page is the main edition; `variants/claude-code/photoelectric-effect/` is now a redirect here (specs/claude-code-editions.md).
+- Borrowed, as text only: the 1928 Lawrence–Beams time limit; equal power against equal photon rate when colours are compared; copper and platinum thresholds; the term saturation current; "two close points give a poor h" as a thing to try in step 2.
+- Not borrowed: the old edition's phototube, energy-budget, I–V, Planck-constant and waiting-time labs. Steps 0–4 here already have one lab for each of these ideas, and a second would repeat it.
+- Editions differed on: sodium's work function (2.36 eV here, 2.28 eV there) and zinc's (4.3 and 4.33). Both sodium values are in published tables; 2.36 is kept because every number on the page uses it. The emission delay read "< 10⁻⁹ s" here and "within about 3 × 10⁻⁹ s" there; the second is the 1928 measurement and replaces the first.
+- Numbers: 1240 ÷ 4.65 = 267 nm, 1240 ÷ 5.65 = 219 nm.
+
+## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
+- 1928 delay: checked in the paper itself (Lawrence & Beams, Phys. Rev. 32, 478, abstract): emission "begins in less than 3 × 10⁻⁹ sec." It is an upper limit; the page said "within about".
+- Work functions: sodium 2.36 (polycrystalline) and 2.28 are both in the HyperPhysics table, zinc 4.3 there too; 2.36 and 4.3 are kept and the model note now says tables differ. The zinc wavelength 288 nm goes with 4.3 eV. Copper 4.65 and platinum 5.65 lie inside the CRC ranges quoted by Wikipedia (4.53–5.10 and 5.12–5.93).
+- Fixed: "faster, but not in greater numbers" at equal power holds only in this page's one-photon-one-electron picture; it now says so.
+- The "two close points" suggestion was run on the page's model: 7.0 and 7.1 give h = 8.7, four spread points 4.2.

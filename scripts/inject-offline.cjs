@@ -14,7 +14,7 @@ const path = require('node:path');
 const {omitted} = require('./lib/publish-omit.cjs');
 const START = '<!-- offline -->', END = '<!-- /offline -->';
 const MAX_FILE = 5 * 1024 * 1024; // save-all skips any single file above this (none on 2026-12-08)
-const SKIP_FILE = /\.(md|py|cjs|sh|orig|bak)$|(^|\/)(page\.json|REGISTRY\.json|layout\.html)$/i;
+const SKIP_FILE = /\.(md|py|cjs|sh|orig|bak)$|(^|\/)(page\.json|REGISTRY\.json|layout\.html)$|^atlas\/(data|questions)\.js$/i; // atlas/data.js + questions.js: for tools, no page loads them
 const SCHEMA = 2;
 const MAX_NEIGHBOURS = 12;
 const AUTO_PAGE_MAX = 3 * 1024 * 1024; // pages above this (the atlas, 11 MB) are never prefetched automatically
@@ -260,6 +260,14 @@ function inject(root, release) {
     info.refs.forEach(add);
     const versioned = new Set([...files.keys()].map(u => u.split('?')[0]));
     for (const rel of owner.get(route) || []) if (!versioned.has('/' + rel)) add('/' + rel);
+    // A page inside this one without a route of its own (atlas/galaxy.html): what it references, plus what it loads
+    // at run time from outside this directory, named in <meta name="offline-files" content="…">.
+    for (const rel of owner.get(route) || []) if (rel.endsWith('.html')) {
+      const html = fs.readFileSync(path.join(root, rel), 'utf8');
+      const extra = ((html.match(/<meta name="offline-files" content="([^"]*)"/) || [])[1] || '').split(/\s+/).filter(Boolean).map(u => new URL(u, 'https://x/' + rel).pathname);
+      for (const url of extra) if (!exists(url)) throw new Error(rel + ' offline-files: missing ' + url);
+      for (const url of [...references(html, '/' + rel), ...extra]) if (![...files.keys()].some(u => u.split('?')[0] === url.split('?')[0])) add(url);
+    }
     const self = size(route.slice(1) + 'index.html');
     pages.push({p: route, t: info.title, b: self,
       f: [...files].map(([u, b]) => [u.startsWith(route) ? u.slice(route.length) : u, b])});

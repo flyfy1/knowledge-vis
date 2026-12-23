@@ -97,6 +97,14 @@ const eq = (a, b, m) => { assert.deepEqual(a, b, m); checks++; };
           ok(items[0].marks >= 1, `page ${lang}: modal highlights excerpt with <mark>`);
           ok(items.every(it => it.h >= 48), `page ${lang}: modal items >= 48px tall`);
 
+          if (lang === 'zh') {
+            // A page with the whole name goes before one with a fragment of it (条件 and 概率 apart, 蒙特 in 蒙特卡洛).
+            await page.locator('.site-search-input').fill('条件概率');
+            await page.waitForFunction(() => { const e = document.querySelector('.site-search-item-excerpt'); return e && !/范/.test(e.textContent) && /概率/.test(e.textContent); }, null, { timeout: 10000 });
+            const first = await page.locator('.site-search-item').first().getAttribute('href');
+            ok(/probability-frequency|bayes|genetics-probability/.test(first), `page zh: 条件概率 opens a lesson that uses the term (${first})`);
+          }
+
           // Close via Escape
           await page.keyboard.press('Escape');
           ok(await page.locator('.site-search-modal').isHidden(), `page ${lang}: Escape closes modal`);
@@ -110,6 +118,25 @@ const eq = (a, b, m) => { assert.deepEqual(a, b, m); checks++; };
         }
         await ctx.close();
       }
+    }
+
+    // 3. Under /en/ (written at publication) a result must open /en/<path>, not /en/en/<path>. The source tree has no
+    //    /en/, so requests there are answered from the root.
+    {
+      const ctx = await browser.newContext({ viewport: { width: 1280, height: 860 }, locale: 'en-US' });
+      const page = await ctx.newPage(), root = new URL(BASE).pathname;
+      await page.route(u => u.pathname.startsWith(root + 'en/') && !u.pathname.startsWith(root + 'en/en/'), async route => {
+        const r = await route.fetch({ url: route.request().url().replace(root + 'en/', root) });
+        await route.fulfill({ response: r });
+      });
+      await page.goto(BASE + 'en/computing/systems/what-a-drive-is-made-of/');
+      await page.locator('.site-search-fab').click();
+      await page.locator('.site-search-input').fill('compound interest');
+      await page.waitForSelector('.site-search-item', { timeout: 10000 });
+      const paths = await page.locator('.site-search-item').evaluateAll(els => els.map(a => new URL(a.href).pathname));
+      ok(paths.every(p => p.startsWith(root + 'en/') && !p.startsWith(root + 'en/en/')), `page /en/: results stay on one /en/ (${paths[0]})`);
+      ok(paths[0].endsWith('investment/rates/compound-interest/'), `page /en/: compound interest opens its lesson first (${paths[0]})`);
+      await ctx.close();
     }
 
     assert.deepEqual(errors, []);

@@ -21,7 +21,7 @@ window.ESSAY_COPY.zh = {
   "hero.kicker": "投资 · 利率 · 一篇可以动手的长文",
   "hero.sub": "一条连着十几个利率的线，<br>为什么被当成市场对未来的“天气预报”？",
   "hero.lead": "打开任何一个财经网站，都能找到一张图：横轴是一年、两年、五年、十年、三十年，纵轴是美国国债在这些期限上的收益率，连起来就是<strong>收益率曲线</strong>。新闻说它“倒挂了”，说它“陡峭化”，说“十年期收益率涨到了 5%”。这篇文章只问一个问题：<strong>这条曲线上的每一个点，到底在说什么？</strong>哪一部分是市场对未来利率的预期，哪一部分是借钱给别人太久要收的补偿，哪一部分是在担心对方还不上钱？第 1–5 章把曲线拆开：零息债券、远期利率、预期和期限溢价，以及期限溢价为什么只能估。第 6–9 章讲曲线怎么动、动了谁会亏、为什么会倒挂。第 10–11 章离开国债，讲公司债多出来的那几个点。第 12 章是 2022–2026 年这条曲线的真实经历，第 13 章给出读曲线时可以问的五个问题。",
-  "hero.note": "前置知识：一张债券的价格和收益率为什么反着走，见<a href=\"../../../variants/claude-code/interest-rates-bonds/\">利率与债券 · 利率升为什么债价跌</a>；单笔钱怎样折现，见<a href=\"../../../variants/claude-code/compound-interest/\">复利与贴现 · 时间是钱的形状</a>。央行怎样定短期利率、加息怎样传到经济，以及倒挂与美国衰退的完整记录，另一篇长文<a href=\"../../../economics/money/why-one-rate-moves-everything/\">央行调一个利率，为什么所有东西的价格都跟着动</a>已经讲过，这里只在需要时链接过去。文中的数据来自美联储经济数据库（FRED）、纽约联储和 S&P Global Ratings，每一个都标了日期。<strong>这篇文章只解释机制，不构成任何投资建议，也不预测利率。</strong>文章由 AI 写成，每个模型都是教科书或研究里用的真东西，只是规模小；每章最后一段说明它省掉了什么。",
+  "hero.note": "前置知识：一张债券的价格和收益率为什么反着走，见<a href=\"../interest-rates-bonds/\">利率与债券 · 利率升为什么债价跌</a>；单笔钱怎样折现，见<a href=\"../../../variants/claude-code/compound-interest/\">复利与贴现 · 时间是钱的形状</a>。央行怎样定短期利率、加息怎样传到经济，以及倒挂与美国衰退的完整记录，另一篇长文<a href=\"../../../economics/money/why-one-rate-moves-everything/\">央行调一个利率，为什么所有东西的价格都跟着动</a>已经讲过，这里只在需要时链接过去。文中的数据来自美联储经济数据库（FRED）、纽约联储和 S&P Global Ratings，每一个都标了日期。<strong>这篇文章只解释机制，不构成任何投资建议，也不预测利率。</strong>文章由 AI 写成，每个模型都是教科书或研究里用的真东西，只是规模小；每章最后一段说明它省掉了什么。",
   "ch1.title": "曲线的原子：零息债券",
   "toc.ch1": "零息债券",
   "ch1.law": "任何一张按年付息的债券，都可以拆成一串只在某一天付一笔钱的“零息债券”。曲线真正的原料是这些零息债券的利率；新闻里报的收益率，是它们的一种加权平均。",
@@ -472,7 +472,8 @@ window.ESSAY_COPY.zh = {
   "site.bl.7": "<a href=\"../../basics/what-a-stock-is-worth/\">一只股票值多少钱</a>：<a href=\"../../basics/what-a-stock-is-worth/#ch5\">该文第 5 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.8": "<a href=\"../../derivatives/a-fair-price-for-a-bet/\">对未来的一个赌注，怎么可能有“公道价”</a>：<a href=\"../../derivatives/a-fair-price-for-a-bet/#ch1\">该文第 1 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.9": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：→ <a href=\"#ch5\">本页第 5 章</a>",
-  "site.bl.10": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">该文第 3 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.10": "<a href=\"../interest-rates-bonds/\">利率与债券 · 利率升为什么债价跌</a>：<a href=\"../interest-rates-bonds/#step6\">该课第 6 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.11": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">该文第 3 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../economics/money/why-one-rate-moves-everything/\">央行调一个利率，为什么所有东西的价格都跟着动</a>"
 };

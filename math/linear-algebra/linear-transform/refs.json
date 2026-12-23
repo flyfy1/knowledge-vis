@@ -8,6 +8,11 @@
    "anchor": "ch4"
   },
   {
+   "from": "s3near",
+   "to": "simultaneous-equations",
+   "anchor": "step4"
+  },
+  {
    "from": "final3",
    "to": "eigenvectors",
    "anchor": "step1"

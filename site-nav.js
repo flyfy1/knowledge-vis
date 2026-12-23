@@ -610,7 +610,7 @@
     }
 
     function normUrl(u) {
-      return String(u || '').replace(/^\/(\.\/)?/, '').replace(/^en\//, '');
+      return String(u || '').replace(/^(?:\.?\/|en\/)+/, '');
     }
 
     function resolveTarget(relUrl) {
@@ -626,6 +626,15 @@
         }
       }
       return new URL(base + hash, navRootURL).href;
+    }
+
+    // Pagefind cuts a Chinese query into words and ranks a page that has only some of them (蒙特 in 蒙特卡洛) with the
+    // rest. Pages that contain the whole query go first; the order is otherwise Pagefind's. index.html has the same rule.
+    function hasHan(q) { return /[\u3400-\u9fff]/.test(q); }
+    function wholeQueryFirst(q, items) {
+      if (!hasHan(q)) return items;
+      var k = q.toLowerCase(), has = function (d) { return d && (((d.meta && d.meta.title) || '') + '\n' + (d.content || '')).toLowerCase().indexOf(k) !== -1; };
+      return items.filter(has).concat(items.filter(function (d) { return !has(d); }));
     }
 
     function runModalSearch() {
@@ -644,13 +653,13 @@
       pfDebounce = setTimeout(function () {
         pfMod.search(q).then(function (res) {
           if (seq !== pfSeq || input.value.trim() !== q) return;
-          var top = (res && res.results || []).slice(0, global.navigator && global.navigator.onLine === false ? 40 : 10); // offline: look further for stored pages
+          var top = (res && res.results || []).slice(0, global.navigator && global.navigator.onLine === false ? 40 : hasHan(q) ? 20 : 10); // offline: look further for stored pages
           // Offline, a result whose fragment is not stored is dropped, not the whole list (specs/offline.md).
           return Promise.all(top.map(function (r) { return r.data().catch(function () { return null; }); })).then(function (items) {
             if (seq !== pfSeq || input.value.trim() !== q) return;
             listEl.innerHTML = '';
             var rows = [], seen = {};
-            items.forEach(function (d) {
+            wholeQueryFirst(q, items).forEach(function (d) {
               if (!d) return;
               var pageTitle = (d.meta && d.meta.title) || normUrl(d.url);
               var subs = Array.isArray(d.sub_results) && d.sub_results.length ? d.sub_results.slice(0, 2) : [{ title: pageTitle, url: d.url, excerpt: d.excerpt }];

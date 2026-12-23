@@ -102,6 +102,8 @@ const first = q => CS.arrange(CS.rank(items, q).sort((x, y) => y.score - x.score
 const expected = [
   ['傅里叶', 'Fourier', 'signal/transforms/fourier/'],
   ['利息', 'interest', 'investment/rates/'],
+  // The mortgage essay has the tag 复利 / Compound interest; the lesson owns the words (2026-12-23).
+  ['复利', 'compound interest', 'investment/rates/compound-interest/'],
   ['概率', 'probability', 'probability/'],
   ['熵', 'entropy', 'probability/stochastic/entropy/'],
   ['特征向量', 'eigenvector', 'math/linear-algebra/eigenvectors/'],

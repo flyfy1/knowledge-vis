@@ -74,7 +74,7 @@ s2ro: Element {sym} (Z = {z}), electrons e = {e}. Arrangement: <b>{cfg}</b> (ele
 
 ::: html step3-1
 s3k: STEP 3 · TEMPERAMENT
-s3e: This step answers: which number in the arrangement runs the show — why is neon aloof while sodium flares up? Click through the comparison set. The readout reports only three things: the **outermost layer count** (the last number of the arrangement), whether that layer is full, and how many are missing; the outermost layer is highlighted on the diagram. The wording is deliberately 'tends to': this is a qualitative judgement from fullness, not a promise that a reaction will happen.
+s3e: This step answers: which number in the arrangement runs the show — why is neon aloof while sodium flares up? Click through the comparison set. The readout reports only three things: the **outermost layer count** (the last number of the arrangement), whether that layer is full, and how many are missing; the outermost layer is highlighted on the diagram. The wording is deliberately 'tends to': this is a qualitative judgement from fullness, not a promise that a reaction will happen. [[periodic-trends#step0|Periodic trends]] gives the numbers for the main-group elements of the first four periods.
 s3bridge: Check the outer layer first: a full layer is more stable; a gap shows how many electrons are easier to gain or lose.
 cmpLab: Comparison set:
 :::

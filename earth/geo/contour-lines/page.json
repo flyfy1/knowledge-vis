@@ -2,12 +2,12 @@
   "slug": "contour-lines",
   "kind": "lesson",
   "title": {
-    "zh": "等高线",
-    "en": "Contour Lines"
+    "zh": "等高线：怎么看懂，怎么判断坡陡坡缓",
+    "en": "Contour Lines: What They Are and How to Read Them"
   },
   "desc": {
-    "zh": "地图上那些一圈圈的曲线，是把山体按相同高度一层层切开、再从正上方看下去的样子——圈越密的地方越陡。",
-    "en": "The rings on a map come from slicing a hill at equal heights and looking straight down: where the rings crowd together, the ground is steep."
+    "zh": "等高线把海拔相同的点连起来。用一张表学会看坡陡坡缓、山谷、山脊、鞍部和陡崖，再算等高距、坡度和海拔，并在虚构的山上动手检验。",
+    "en": "A contour line joins points of equal height on a map. Learn to read steep slopes, hills, valleys and ridges, with a table, worked examples and a model."
   },
   "tags": [
     {
@@ -23,7 +23,7 @@
   "created": "2026-10-30",
   "order": 1430,
   "layout": "lesson",
-  "titleKey": "pageTitle",
+  "titleKey": "docTitle",
   "legacyLayout": {
     "_note": "Whitespace and markup of the hand-written lesson this page was converted from, so the conversion could be checked byte for byte (specs/site-template.md §3c).",
     "section": {
@@ -34,7 +34,9 @@
         "\n</div></section>",
         "\n</div></section>",
         "\n</div></section>",
-        "</div></section>"
+        "</div></section>",
+        "\n</div></section>",
+        "\n</div></section>"
       ]
     },
     "indent": "",
@@ -57,6 +59,8 @@
       "\n",
       "\n",
       "\n",
+      "\n",
+      "\n",
       "\n"
     ],
     "stepNav": {
@@ -64,5 +68,5 @@
       "end": ""
     }
   },
-  "version": "20261209a"
+  "version": "20261223s"
 }

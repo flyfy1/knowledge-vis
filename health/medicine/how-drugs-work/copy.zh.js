@@ -360,7 +360,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../body/how-the-immune-system-decides/\">免疫系统怎么分清敌我</a>：<a href=\"../../body/how-the-immune-system-decides/#ch7\">该文第 7 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/enzymes/\">酶 · 生物体内的催化剂</a>",
+  "site.rel.1": "<a href=\"../../../biology/cells/enzymes/\">酶：怎样起作用，受什么影响，酶活力单位怎么算</a>",
   "site.rel.2": "<a href=\"../../../biology/body/body-in-balance/\">身体是怎么稳住的</a>",
   "site.rel.3": "<a href=\"../../../biology/body/how-vaccines-work/\">疫苗是怎么保护人的</a>",
   "site.rel.4": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>"

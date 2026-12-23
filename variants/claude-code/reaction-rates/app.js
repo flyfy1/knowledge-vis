@@ -19,7 +19,7 @@ function sci(v, sig = 2) { const e = Math.floor(Math.log10(v)), m = v / Math.pow
 function fitCanvas(canvas, H) {
   const dpr = Math.min(3, window.devicePixelRatio || 1);
   const width = Math.max(240, canvas.clientWidth || 600);
-  const height = H || Number(canvas.getAttribute('height')) || 300;
+  const height = H || Number(canvas.dataset.cssH || (canvas.dataset.cssH = canvas.getAttribute('height') || '')) || 300;
   if (canvas.style.height !== height + 'px') canvas.style.height = height + 'px';
   if (canvas.width !== Math.round(width * dpr) || canvas.height !== Math.round(height * dpr)) { canvas.width = Math.round(width * dpr); canvas.height = Math.round(height * dpr); }
   const ctx = canvas.getContext('2d');

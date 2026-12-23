@@ -1,8 +1,23 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "contour-lines",
- "refs": [],
+ "refs": [
+  {
+   "from": "fa5",
+   "to": "the-best-under-constraints",
+   "anchor": "ch2"
+  }
+ ],
  "backlinks": [
+  {
+   "from": "gradient-descent",
+   "links": [
+    {
+     "from": "step1",
+     "to": "step0"
+    }
+   ]
+  },
   {
    "from": "the-best-under-constraints",
    "links": [

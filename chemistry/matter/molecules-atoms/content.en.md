@@ -96,7 +96,7 @@ nav2: 2 Electrolysis
 
 Step 2 · Electrolysis {#s2k .step-kicker i18n=text}
 
-This step asks: what happens to water molecules under electric current, and what forms? The current tears water molecules apart and the hydrogen and oxygen atoms pair up anew: 2 H₂O → 2 H₂ + O₂. Set the number of water molecules and press “Run current”: with each reaction the water shrinks while hydrogen and oxygen molecules appear; see how many times more H₂ than O₂. {#s2e .explain}
+This step asks: what happens to water molecules under electric current, and what forms? The current tears water molecules apart and the hydrogen and oxygen atoms pair up anew: 2 H₂O → 2 H₂ + O₂. Hydrogen bubbles off at the negative electrode, oxygen at the positive one. Set the number of water molecules and press “Run current”: with each reaction the water shrinks while hydrogen and oxygen molecules appear; see how many times more H₂ than O₂. {#s2e .explain}
 
 ::: html step2-1
 s2stage: Electrolysis cell: hydrogen collects on the left, oxygen on the right; each reaction splits 2 water molecules
@@ -131,7 +131,7 @@ s3phys: My guess: physical
 s3chem: My guess: chemical
 :::
 
-Takeaway: the criterion is molecule kinds (is there a new substance). Holds for molecular substances only; ionic compounds and metals need a separate criterion. {#s3result .readout i18n=text}
+Takeaway: the criterion is molecule kinds (is there a new substance). Charcoal, metals and salt have no molecules to compare, so ask directly whether a new substance has formed: burning charcoal makes carbon dioxide, a chemical change; salt dissolved in water comes back as salt when the water dries, which is usually counted as physical. {#s3result .readout i18n=text}
 
 ::: strings
 sc0: Ice melts into water
@@ -140,6 +140,7 @@ sc2: Electrolysis of water
 sc3: Hydrogen burns in oxygen
 sc4: Methane burns
 sc5: Hydrogen and oxygen mixed (no spark)
+sc6: Oxygen turns into ozone
 s3before: Before
 s3after: After
 s3none: (none)
@@ -171,6 +172,27 @@ s4reset: Back to before
 
 Takeaway: molecules change, the atom ledger does not. Holds in this ideal case: start with 4 methane molecules, enough oxygen, no incomplete burning. {#s4result .readout i18n=text}
 
+How do you read atoms and molecules in a chemical equation? {#s4h .sub tag=h3 i18n=text}
+
+In a **chemical equation**, the large number in front of a formula counts molecules, and the small number inside it counts atoms in one molecule. With no number, the count is 1. So 2 O₂ means two molecules of two oxygen atoms each, 4 oxygen atoms in all. Count both sides of CH₄ + 2 O₂ → CO₂ + 2 H₂O: {#s4a .explain}
+
+::: html step4-2
+ceH1: "Element"
+ceH2: "Left: CH₄ + 2 O₂"
+ceH3: "Right: CO₂ + 2 H₂O"
+ce1: "Carbon"
+ce1a: "1"
+ce1b: "1"
+ce2: "Hydrogen"
+ce2a: "4"
+ce2b: "2 × 2 = 4"
+ce3: "Oxygen"
+ce3a: "2 × 2 = 4"
+ce3b: "2 + 2 × 1 = 4"
+:::
+
+Three molecules go in and three come out here, but that is a coincidence: in 2 H₂ + O₂ → 2 H₂O, three become two. Only the atoms have to match. {#s4b .explain}
+
 ::: strings
 s4e2: Reactions done
 s4ro: After {e} reactions: CH₄ {a}, O₂ {b}, CO₂ {c}, H₂O {d}; atom totals C {tc}, H {th}, O {to} (before: C {c0}, H {h0}, O {o0}).
@@ -187,6 +209,30 @@ Types and a worked example {#s6k .step-kicker i18n=text}
 **Molecules of one element.** Hydrogen (H₂), oxygen (O₂) and nitrogen (N₂) go about in pairs, and ozone is three oxygen atoms, O₃. These are molecules but not compounds, because only one element is present. {#s6a .explain}
 
 **Molecules of different elements.** Water (H₂O), carbon dioxide (CO₂), methane (CH₄) and glucose (C₆H₁₂O₆) are both molecules and compounds. The formula does not say how the atoms are connected: ethanol and dimethyl ether are both C₂H₆O and are quite different substances. See [[isomers#step0|Isomers]]. {#s6b .explain}
+
+Same elements, different molecule, different substance {#s6h2 .sub tag=h3 i18n=text}
+
+What a substance is depends on more than its elements. It also depends on how many of each atom a molecule holds and how they are joined. Oxygen and ozone contain only oxygen; water and hydrogen peroxide contain only hydrogen and oxygen. One extra oxygen atom gives a different boiling point and quite different behaviour. {#s6g .explain}
+
+::: html step6-1
+moH1: Molecule
+moH3: Boils at (normal pressure)
+moH4: What it is like
+mo1: O₂ oxygen
+mo1b: −183 °C
+mo1c: No colour or smell; we breathe it to live
+mo2: O₃ ozone
+mo2b: About −112 °C
+mo2c: Pale blue, sharp smell, harmful to breathe
+mo3: H₂O water
+mo3b: 100 °C
+mo3c: Safe to drink
+mo4: H₂O₂ hydrogen peroxide
+mo4b: About 150 °C
+mo4c: Bleaches and kills germs; burns skin when concentrated
+:::
+
+So oxygen turning into ozone (3 O₂ → 2 O₃) is a chemical change: the element is the same, but the kind of molecule is new. It is the last item in the list in step 3. {#s6i .explain}
 
 **Single atoms.** Helium, neon and argon atoms hardly ever bond, so these gases are made of separate atoms. Some textbooks call them monatomic molecules. {#s6c .explain}
 
@@ -216,7 +262,7 @@ f3b: In a chemical change the atom kinds and totals stay; only the bonding chang
 modelT: Honest model notes
 model1: Bond angles and sizes in ball-and-stick pictures are schematic; real atoms and electron clouds cannot be drawn this way.
 model2: Particle motion is a deterministic sketch, not molecular dynamics; the boiling point assumes normal pressure (100 °C).
-model3: This page covers molecules only; ionic compounds such as table salt and metals are not built from molecules and need a different criterion.
+model3: The pictures show molecules only. Ionic compounds such as table salt, and metals, are not built from molecules; for them, ask directly whether a new substance has formed (step 3).
 nextT: Keep going (on this site)
 l1: Mass Conservation · step 1: split molecules into atoms and count each element
 l2: Particles & States · step 2: melting loosens the particle pattern — a physical change
@@ -245,7 +291,7 @@ No, although the atoms add up the same. 2 H₂O is two separate water molecules.
 
 Do molecules get bigger when a substance is heated? {#q4 .sub tag=h3 i18n=text}
 
-Hardly at all. They move faster and usually end up farther apart, so the substance expands while each molecule stays essentially the same size. [[particles-states#step1|Particles & States]] shows this motion. {#a4 .explain}
+Hardly at all. They move faster and usually end up farther apart, so the substance expands while each molecule stays essentially the same size. When water turns to steam at 100 °C its volume grows about 1600 times, so the molecules end up about 12 times as far apart, and each is still the same H₂O. [[particles-states#step1|Particles & States]] shows this motion. {#a4 .explain}
 
 Is a molecule always bigger than an atom? {#q5 .sub tag=h3 i18n=text}
 
@@ -266,6 +312,7 @@ el_C: carbon
 el_N: nitrogen
 mH2: Hydrogen H₂
 mO2: Oxygen O₂
+mO3: Ozone O₃
 mH2O: Water H₂O
 mCO2: Carbon dioxide CO₂
 mCH4: Methane CH₄

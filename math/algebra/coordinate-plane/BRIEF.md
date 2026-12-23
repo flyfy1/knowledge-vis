@@ -113,3 +113,7 @@ Step 3 now isolates one coordinate at a time: changing x moves the swap twin's y
 - **术语首现**：向量（从 A 指向 B 的有向线段）；中点（把线段分成相等两段的点）；斜率（纵向变化量除以横向变化量，竖直线除外）。
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：页面加载 [`canvas-label-guard.js`](../../../canvas-label-guard.js)（说明见 specs/canvas-label-guard.md），重叠的画布标注会错开、文字不伸出画布。修后 `tests/canvas-text-overlap.cjs --sweep` 结果见 specs/reviews/canvas-text-survey-20261109.md。
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+The canvas took its height from the height attribute, which it had just overwritten with the pixel height, so on screens with a pixel ratio above 1 it grew on every redraw. The first height is now remembered.

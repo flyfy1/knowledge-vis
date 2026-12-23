@@ -48,7 +48,7 @@ fl5a: Rock → air; air → rock
 fl5b: Well under 1
 :::
 
-The first four values are the rounded ones used in the model below. Real estimates differ by a few tens of percent, depending on the year and the method. {#s0b .hint i18n=text}
+The first four values are the rounded ones used in the model below. Real estimates differ by a few tens of percent, depending on the year and the method. For the time before industry, for example, the IPCC’s 2013 report gives about 109 for photosynthesis and about 60 each way at the sea surface. {#s0b .hint i18n=text}
 
 In which reservoirs does Earth’s carbon sit, and how much is in each? {#s0h .sub tag=h3 i18n=text}
 
@@ -138,6 +138,8 @@ s3k: Where the carbon goes
 s3cv: A stacked bar splitting cumulative emissions into air, land and ocean
 :::
 
+**Why can the ocean not just take it all?** Most CO₂ that dissolves in seawater is held only by reacting with carbonate, and each bit used leaves less for the next. As a result, every extra 1% of carbon in surface water pushes CO₂ back into the air about 10% harder. This multiplier is called the **buffer factor**, or Revelle factor, and the model here uses 10. So the surface soon comes back into balance with the air, and the rest has to wait for slow mixing into the deep ocean. {#s3b .explain}
+
 ## If emissions stopped suddenly, would CO₂ fall back right away? {#step4 h2=s4t pre=1}
 
 ::: strings
@@ -155,6 +157,24 @@ s4k: After emissions stop
 s4cv: CO₂ over 300 years when emissions stop in the chosen year
 lblStopYr: Stop year
 :::
+
+The atoms are swapped; the excess remains {#s4h .sub tag=h3 i18n=text}
+
+Suppose 100 GtC is added to the pre-industrial air all at once, and those carbon atoms are marked. The cyan line shows the marked atoms still in the air; the orange line shows how much extra carbon the air still holds. Drag the year and compare them. {#s4b .explain}
+
+::: html step4-3
+s4cvb: Two falling curves; the marked carbon atoms leave the air quickly while the air’s extra carbon falls much more slowly
+lblPulseYr: Years since it was added
+lgTag: marked atoms
+lgExtra: extra carbon
+:::
+
+::: strings
+axPct: percentage left
+s4rob: "Year {t} after the addition: {tag}% of the marked atoms are still in the air, and {ex}% of the extra carbon."
+:::
+
+The marked atoms leave fast because the air trades so much carbon with plants and the sea surface every year. But each one that leaves is usually replaced by an unmarked one coming back. Only a net outflow lowers the total. {#s4c .explain}
 
 ::: strings
 s2ro0: E = 0: at year {yr} the air is at {ppm} ppm, the pre-industrial level.
@@ -186,7 +206,7 @@ ex2: "Air: 590 ÷ (120 + 90) ≈ 2.8 years"
 ex3: "Deep ocean: 37,000 ÷ 60 ≈ 617 years"
 :::
 
-These are average times before a carbon atom moves on to another store. They do not say how quickly extra carbon disappears; see the questions below. {#s6a .explain}
+These are average times before a carbon atom moves on to another store. They do not say how quickly extra carbon disappears; see step 4. They also depend on the flows used. With the pre-industrial flows in the IPCC’s 2013 report, the air gives 589 ÷ (109 + 60) ≈ 3.5 years and the intermediate and deep ocean 37,100 ÷ 101 ≈ 370 years. “A few years” and “centuries” are the safe statements. {#s6a .explain}
 
 Example 2: from tonnes to ppm {#s6h2 .sub tag=h3 i18n=text}
 
@@ -262,7 +282,7 @@ Because nature also takes that amount back. In step 0 the natural flows into and
 
 A carbon atom stays in the air only a few years, so why does the excess last for centuries? {#q4 .sub tag=h3 i18n=text}
 
-Most atoms that leave are swapped for others coming back from plants or the sea surface, so the total hardly changes. The excess shrinks only as carbon is stored for longer, above all in the deep ocean, which mixes slowly. Step 4 shows this: the level falls quickly at first and then very slowly. {#a4 .explain}
+Because these are two different times: how soon one atom is swapped, and how soon the total comes down. The second chart in step 4 shows both. After 100 years only about 6% of the marked atoms are left, but about a third of the extra carbon is. The total keeps falling only as carbon is stored in the deep ocean, which mixes slowly. {#a4 .explain}
 
 Does our breathing add CO₂ to the air? {#q5 .sub tag=h3 i18n=text}
 
@@ -275,6 +295,10 @@ Only in part. A growing forest stores carbon, but a mature one takes up and rele
 What does the extra CO₂ do? {#q7 .sub tag=h3 i18n=text}
 
 In the air it strengthens the greenhouse effect: [[climate-energy#step2|Climate Energy Ledger, step 2]] shows the mechanism, and [[why-the-planet-warms#ch1|Why the Planet Warms]] works through the evidence. In the sea it forms carbonic acid, which has lowered the pH of surface water by about 0.1 since before industry. {#a7 .explain}
+
+How far must emissions fall to hold CO₂ at a fixed level? {#q8 .sub tag=h3 i18n=text}
+
+Holding the level steady does not mean holding emissions steady: they have to keep falling. In this page’s model, 10 GtC a year brings the air to 450 ppm after about 72 years. To stay there, emissions must drop at once to about 6.2 GtC a year, to about 3.2 after 50 years and about 2.4 after 200. Land and the surface ocean gradually catch up with the higher level, so each year they take up less. The figures show the trend and are not a forecast. {#a8 .explain}
 
 Page complete. {#done .readout .success i18n=text}
 

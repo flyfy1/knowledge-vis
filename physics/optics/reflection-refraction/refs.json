@@ -1,8 +1,28 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "reflection-refraction",
- "refs": [],
+ "refs": [
+  {
+   "from": "fa5",
+   "to": "seismic-waves",
+   "anchor": "step2"
+  },
+  {
+   "from": "fa5",
+   "to": "lens",
+   "anchor": "step0"
+  }
+ ],
  "backlinks": [
+  {
+   "from": "what-colour-is",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step2"
+    }
+   ]
+  },
   {
    "from": "gravitational-lensing",
    "links": [
@@ -17,7 +37,7 @@
    "links": [
     {
      "from": "step2",
-     "to": "step1"
+     "to": "step2"
     },
     {
      "from": "step5",

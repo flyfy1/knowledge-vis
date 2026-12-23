@@ -15,3 +15,17 @@ Enzyme, active site, substrate, product (0); Vmax, Kₘ, saturation (1); denatur
 
 ## Simulation vs reality
 No induced fit, allostery, cofactors or multi-substrate kinetics; temperature and pH parameters illustrative; step-0 numbers fluctuate; measured rate ratio ≠ binding-chance ratio by design.
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Search Console, 2026-12-10 to 12-22: "enzyme unit" 76 impressions, average position 8.7; the page did not define the unit.
+New step 6 defines the unit and the katal and works out U, U/mL and U/mg. Title and description name enzyme units.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6)
+
+Unit examples recomputed, all right. Corrected: step 2 asked why enzymes are most active near body temperature, but the model peaks at 46 degrees and still rises between 37 and 45; the question and the text now say where 46 comes from. "An enzyme is a protein" and "irreversibly" were too absolute. The quiz answer told readers to push the slider past its maximum; it now gives a pair that can be tried. The script replaced the search title with the short heading after loading; it now keeps docTitle.
+
+## 2026-12-23 merged with the Claude Code edition (Claude Code, claude-opus-5-6)
+
+Owner's decision: one edition per topic. Moved: heating a tube, cooling it to 37 °C and measuring again (step 2; the original only said "usually for good"). As text: how many times faster an enzyme makes a reaction, in step 0 (e^(40/2.579) = 5.4 million; a factor of 10 per 5.9 kJ/mol).
+Not borrowed: the barrier sliders (activation-energy has them), the single enzyme with three substrates (step 0 here), the 20-molecule pictures (step 1 shows occupied enzymes; step 4's readout gives apparent Vmax and Km).

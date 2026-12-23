@@ -55,3 +55,17 @@ Integration cold-reader correction: English storyboard directions must use the e
 冻结前沿，再回到热与液体运动的解释；不提前引入潜热、表面张力或马兰戈尼流等术语，
 也不改变论文条件、动画模型、滚动布局或物理边界。教学回归断言提示在中英文、移动端
 与桌面端都位于研究卡和比较控件之间。
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Search Console, 2026-12-10 to 12-22: "how to make frozen soap bubbles" 53 impressions, average position 5.6; the page did not say how.
+New step 3 with five steps and two questions. The mixture (79% water, 20% glycerol, 1% dish soap; melting near -6.5 C) and the -18 C setting are those of the study already cited in step 2. The page says the steps were not tried by this site. 160+40+2 mL gives 79.2%, 19.8% and 1.0%.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6)
+
+Checked against the paper itself (Europe PMC full text, PMC6582157): 79% distilled water, 20% glycerol, about 1% dish soap by volume; melting near -6.5 C; -18 +/- 2 C for the all-cold case; the shell froze in about 10 s. The paper does not chill the mixture (it only let it stand overnight), so the text no longer credits that tip to the study; it comes from Science Notes. The page had no safety advice: added dish, cold, children and mouth/eye notes, with the American Academy of Pediatrics limit (-15 F). The warning about glass is general thermal-shock advice; none of the recipe pages mentions it. Added the freezer method and the soap-rich recipe of the Ontario Science Centre. The script replaced the search title with the short heading after loading; it now keeps docTitle.
+
+## 2026-12-23 merged with the Claude Code edition (Claude Code, claude-opus-5-6)
+
+Owner's decision: one edition per topic. Moved: the interaction "where does the ice stop" (air temperature, bubble and temperature curve), because the comparison above it can only show that the front stops, not why. Its fade length was retuned from 0.35 to 1.29 of the bubble height so that +25 C stops at 0.46, the height already drawn in the comparison. Borrowed as text: how little liquid the film holds, and the heat budget (about 14% freezes before the film is back at its melting point).
+Not borrowed: the seed patch and the two-patch comparison (step 1 here has both), the surface-tension strip and the latent-heat chart (one worked number each).

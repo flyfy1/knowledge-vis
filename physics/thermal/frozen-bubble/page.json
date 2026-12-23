@@ -2,12 +2,12 @@
   "slug": "frozen-bubble",
   "kind": "lesson",
   "title": {
-    "zh": "冰冻肥皂泡 · 水膜里的结晶",
-    "en": "Frozen Soap Bubbles · Ice in a Thin Film"
+    "zh": "冰冻泡泡怎么做，为什么会结出冰花",
+    "en": "How to Make Frozen Soap Bubbles, and Why They Freeze"
   },
   "desc": {
-    "zh": "亲手放入冰核，对比枝状生长、潜热驱动的流动与两种环境的冻结趋势，分清薄膜和冰晶的颜色。",
-    "en": "Seed a crystal, compare branching growth and heat-driven transport in two environments, and separate film color from ice optics."
+    "zh": "做冰冻泡泡，要远低于 −6.5°C 的静止空气、结冰的接触面，以及水、甘油和洗洁精的配方。照步骤动手，再看冰晶为什么会沿着膜漂动。",
+    "en": "Frozen soap bubbles need still air well below −6.5 °C, an icy surface and a water, glycerol and soap mix. Follow the steps, then see why the crystals drift."
   },
   "tags": [
     {
@@ -27,7 +27,7 @@
   "created": "2026-10-26",
   "order": 10,
   "layout": "lesson",
-  "version": "20261209a",
+  "version": "20261223s",
   "enCjk": [
     "video"
   ],
@@ -37,6 +37,7 @@
       "open": "<section class=\"step\" id=\"{id}\" data-step=\"{n}\"><div class=\"step-inner\">",
       "close": [
         "</div></section>",
+        "\n</div></section>",
         "\n</div></section>",
         "\n</div></section>"
       ]
@@ -51,9 +52,11 @@
       "\n",
       "\n",
       "\n",
+      "\n",
       "\n"
     ],
     "stepNav": false,
     "label": "<details class=\"page-provenance\" data-developer=\"{{developer}}\" data-edition=\"{{edition}}\" data-source-revision=\"{{sourceRevision}}\">\n      <summary><span class=\"provenance-zh\" lang=\"zh-CN\">{{developer}} 开发 · {{kind.zh}}</span><span class=\"provenance-en\" lang=\"en\">Developed with {{developer}} · {{kind.en}}</span></summary>\n      <p><span class=\"provenance-zh\" lang=\"zh-CN\">原页面的贡献保留；本版本的改进由 {{developer}} 完成。</span><span class=\"provenance-en\" lang=\"en\">This edition includes {{developer}} improvements and retains the original contributors’ work.</span></p>\n      <p><span class=\"provenance-zh\" lang=\"zh-CN\">改进范围：{{scope.zh}}。</span><span class=\"provenance-en\" lang=\"en\">Scope: {{scope.en}}.</span></p>\n      <p><span class=\"provenance-zh\" lang=\"zh-CN\">版本：</span><span class=\"provenance-en\" lang=\"en\">Edition: </span><code>{{edition}}</code> · <a href=\"https://github.com/flyfy1/knowledge-vis/commit/{{sourceRevision}}\"><span class=\"provenance-zh\" lang=\"zh-CN\">源码修订</span><span class=\"provenance-en\" lang=\"en\">Source revision</span>&nbsp;{{short}}</a></p>\n    </details>"
-  }
+  },
+  "titleKey": "docTitle"
 }

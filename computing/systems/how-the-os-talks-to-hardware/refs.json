@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "how-the-os-talks-to-hardware",
- "refs": [],
+ "refs": [
+  {
+   "from": "ch7.limit",
+   "to": "poisson-process",
+   "anchor": "step0"
+  }
+ ],
  "backlinks": [
   {
    "from": "how-containers-isolate-a-process",

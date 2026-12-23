@@ -91,3 +91,7 @@
 - **问题**：`c1ph`（第 1 步 pH 曲线画布标题）在英文表里也是「pH · 横轴：pKa」，英文页的画布上显示中文。变体时就有，转换器把它当成已有的例外记进了 `page.json` 的 `enCjk`；DOM 的「英文页无中文」检查看不到画布文字。
 - **改动**：`content.en.md` 的 `c1ph` 改为「pH · x-axis: pKa」，`page.json` 删掉 `enCjk`，`version` 升到 `20261117b`；`tests/core.cjs` 的 `NEUTRAL` 只留 `c2ph`（两种语言都是「pH」），并新增「英文字符串里没有中文」检查（改之前这一项失败）。
 - **复查**：`node tests/core.cjs`；`node scripts/build-pages.cjs --all --check`。评审记录 specs/reviews/site-template-phase3c-review-20261117.md。
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+The canvas took its height from the height attribute, which it had just overwritten with the pixel height, so on screens with a pixel ratio above 1 it grew on every redraw. The first height is now remembered.

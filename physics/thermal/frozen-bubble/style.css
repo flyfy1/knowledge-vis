@@ -14,3 +14,17 @@
 @media(max-width:640px){.scene-picker{display:grid;grid-template-columns:1fr 1fr;margin:16px 0 8px}.scene-picker button{font-size:14px;padding:8px}.comparison[data-visible-scene=cold] #warm-scene,.comparison[data-visible-scene=warm] #cold-scene{display:none}.research-source{padding:16px}.phase-buttons{display:grid;grid-template-columns:repeat(4,1fr)}.phase-buttons button{font-size:14px;padding:8px 4px}.comparison figcaption{font-size:13px}.comparison .observation{font-size:14px;margin-bottom:0}}
 @media(max-width:640px) and (min-height:600px){.experiment>.stage{position:sticky;top:76px;z-index:2}.experiment>.stage canvas{aspect-ratio:1.55/1}.experiment>.stage .legend{font-size:12px;line-height:1.5}}
 @media(max-width:640px) and (min-height:600px){.comparison-lab>.phase-buttons{position:sticky;top:70px;z-index:3;background:var(--bg);padding:6px 0}.comparison-lab>.scene-picker{position:sticky;top:130px;z-index:3;background:var(--bg);padding:6px 0;margin-top:10px}}
+
+/* ---------- table, worked examples, Q&A ---------- */
+.sub{font-size:18px;line-height:1.4;margin:24px 0 8px}
+.cmp{width:100%;border-collapse:collapse;margin:14px 0 18px;font-size:15px}
+.cmp th,.cmp td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+.cmp thead th{color:var(--accent)}
+.cmp tbody th{font-weight:600;color:var(--text)}
+.calc{color:#c9d4e2;font-size:16px;margin:10px 0 18px;padding-left:1.4em}
+.calc li{margin:4px 0}
+@media(max-width:520px){.cmp{font-size:13px;table-layout:fixed;overflow-wrap:break-word}.cmp th,.cmp td{padding:6px 5px}}
+
+/* where the ice stops (moved from the Claude edition, 2026-12-23) */
+.stop-lab{margin:16px 0 24px}.stop-lab canvas{aspect-ratio:2.1/1}.stop-lab button[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
+@media(max-width:640px){.stop-lab canvas{aspect-ratio:.68/1}}

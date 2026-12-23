@@ -25,3 +25,19 @@ Canvas drawings are schematic. Values in step 2 are relative teaching quantities
 ## 2026-12-23 independent review of the 2026-12-22 text (Claude Code, claude-opus-5-6; a different session from the writer)
 - Rate example recomputed (2,000 km; 200 Myr): correct.
 - Fixed: deep earthquakes lie in the direction the plate sinks, not always "inland"; *Mesosaurus* is no longer called "freshwater" (its habitat is debated); step 0's canvas always said "50 Ma" whatever the slider showed; step 1's transform boundary drew no motion and the convergent arrows crossed, now real arrows, with the transform case drawn as a map view because its motion is horizontal.
+
+## 2026-12-23 Claude edition merged and retired (Claude Code, claude-opus-5-6; self-check only)
+- Owner decision of 2026-12-23: this page is the main edition; `variants/claude-code/plate-tectonics/` is now a redirect here (specs/claude-code-editions.md).
+- Borrowed: a magnetic-stripe lab in step 3 that turns stripe width into a spreading rate; the Wadati–Benioff zone and why the volcanic arc sits where it does; how long a fault takes to store a large earthquake's slip; a question on why ocean plates sink.
+- Numbers: normal intervals 0–0.78, 0.99–1.07, 1.77–1.95, 2.58–3.04, 3.11–3.22, 3.33–3.58 Ma and the four short ones back to 5.23 Ma (Cande & Kent 1995, rounded); 0.78 Myr at 5 cm/yr = 39 km; arc distance = 100 km ÷ tan(dip) = 100 km at 45°, 173 km at 30°; 3 m ÷ 3 cm/yr = 100 yr. Densities 2.7 / 2.9 / 3.3 g/cm³ are typical values.
+- Editions differed on the deepest earthquakes (about 700 km here, 670 km there). Kept 700: 670 km is about the depth of the mantle boundary, and well-located earthquakes occur down to nearly 700 km.
+- Not borrowed: the old edition's own subduction, stick-slip and boundary labs; steps 1, 2 and 4 already carry those ideas.
+
+## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
+- Deepest earthquakes: 700 km is right. The USGS says earthquakes occur from the surface to about 700 km (usgs.gov FAQ "At what depth do earthquakes occur?"), and its catalogue lists M 5.5 to 6.1 events at 688 to 700 km near Fiji (1985, 2002, 2007). 670 km is too shallow.
+- Fixed: the arc-to-trench distances were stated as facts; they are a straight-line estimate, and real slabs steepen with depth. The last question repeated two rows of the step 1 table. The Chinese stripe readout mixed "Myr" into a Chinese sentence.
+- Recomputed: 39 km and 16 km stripe distances, 100 and 173 km, 100 years.
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Search Console, 2026-12-10 to 12-22: "tectonic plates movement" 57 impressions, average position 8.8. The heading of the causes section now names the movement of tectonic plates; nothing else changed.

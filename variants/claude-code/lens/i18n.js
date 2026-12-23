@@ -16,7 +16,7 @@ const STRINGS = {
 
     s0k: '第 0 步 · 焦点',
     s0t: '一束平行光穿过凸透镜，会变成什么样？',
-    s0e: '这一步要回答：凸透镜对光做了什么？凸透镜是中间厚、边缘薄的透明镜片；光在它的前后两个表面各折射一次（<a class="xlink" href="../reflection-refraction/#step2">→ 反射与折射第 2 步：光进入玻璃时怎样拐弯</a>），越靠近边缘的光拐得越多。穿过透镜中心、垂直于镜片的那条线叫<strong>主光轴</strong>，透镜的中心点叫<strong>光心</strong>。平行于主光轴射来的光，穿过透镜后都会聚到主光轴上的同一点，这一点叫<strong>焦点</strong> F；焦点到光心的距离叫<strong>焦距</strong> f。透镜两侧各有一个焦点，离光心一样远。本页把透镜当作很薄的理想透镜，光线离主光轴不远（近轴光线）。',
+    s0e: '这一步要回答：凸透镜对光做了什么？凸透镜是中间厚、边缘薄的透明镜片；光在它的前后两个表面各折射一次（<a class="xlink" href="../../../physics/optics/reflection-refraction/#step2">→ 反射与折射第 2 步：光斜着进入水里时怎样拐弯</a>），越靠近边缘的光拐得越多。穿过透镜中心、垂直于镜片的那条线叫<strong>主光轴</strong>，透镜的中心点叫<strong>光心</strong>。平行于主光轴射来的光，穿过透镜后都会聚到主光轴上的同一点，这一点叫<strong>焦点</strong> F；焦点到光心的距离叫<strong>焦距</strong> f。透镜两侧各有一个焦点，离光心一样远。本页把透镜当作很薄的理想透镜，光线离主光轴不远（近轴光线）。',
     fSlider: '焦距 f', mBeam: '平行光从左边射入', mPoint: '点光源放在左焦点',
     c0title: '侧视：凸透镜与一束光', s0lgIn: '射向透镜的光', s0lgOut: '穿过透镜后的光', s0lgHist: '之前焦距的焦点位置',
     s0beam: '7 条平行光穿过透镜后都交于主光轴上 x = {x} cm 处，正好是焦距 f = {f} cm。焦距越短，光收拢得越急。',
@@ -88,7 +88,7 @@ const STRINGS = {
     formula: '1/f = 1/u + 1/v\nM = −v ÷ u\nu > 2f 缩小实像 · f < u < 2f 放大实像 · u < f 放大虚像',
     boundary: '适用范围：本页是理想薄透镜和近轴光线。真实透镜较厚，边缘的光聚焦位置略有不同（像差），不同颜色的光焦距也略有差别。为了看清，示意图在竖直方向放大了，图上标出了倍数；交点和公式结果不受这种拉伸影响。第 3 步的模糊只按光斑宽度示意，不是亮度计算。',
     linksTitle: '接着去哪',
-    lk1: '→ 反射与折射（Claude 版）第 2 步：光进入玻璃时为什么拐弯',
+    lk1: '→ 反射与折射第 2 步：光斜着进入水里时怎样拐弯',
     lk2: '→ 眼睛与眼镜第 3 步：戴什么镜片能让像回到视网膜上',
     lk3: '→ 小孔成像第 2 步：没有透镜时，像的大小怎样由相似三角形定',
     foot: '本页由 Claude Code（claude-opus-5-5）独立编写，是《凸透镜成像 · 远近变像》的平行版本。'
@@ -106,7 +106,7 @@ const STRINGS = {
 
     s0k: 'Step 0 · The focus',
     s0t: 'A parallel beam passes through a convex lens. What becomes of it?',
-    s0e: 'The question here: what does a convex lens do to light? A convex lens is a clear piece of glass, thicker in the middle than at the edge. Light refracts once at its front surface and once at its back (<a class="xlink" href="../reflection-refraction/#step2">→ Reflection & refraction, step 2: how light turns entering glass</a>), and rays nearer the edge turn more. The line through the lens centre, perpendicular to the lens, is the <strong>principal axis</strong>; the centre point is the <strong>optical centre</strong>. Rays arriving parallel to the axis all meet at one point on the axis after the lens: the <strong>focus</strong> F. Its distance from the optical centre is the <strong>focal length</strong> f. There is a focus on each side, equally far away. This page treats the lens as ideally thin, with rays close to the axis (paraxial rays).',
+    s0e: 'The question here: what does a convex lens do to light? A convex lens is a clear piece of glass, thicker in the middle than at the edge. Light refracts once at its front surface and once at its back (<a class="xlink" href="../../../physics/optics/reflection-refraction/#step2">→ Reflection & refraction, step 2: how slanted light turns entering water</a>), and rays nearer the edge turn more. The line through the lens centre, perpendicular to the lens, is the <strong>principal axis</strong>; the centre point is the <strong>optical centre</strong>. Rays arriving parallel to the axis all meet at one point on the axis after the lens: the <strong>focus</strong> F. Its distance from the optical centre is the <strong>focal length</strong> f. There is a focus on each side, equally far away. This page treats the lens as ideally thin, with rays close to the axis (paraxial rays).',
     fSlider: 'Focal length f', mBeam: 'Parallel beam from the left', mPoint: 'Point source at the left focus',
     c0title: 'Side view: a convex lens and a beam', s0lgIn: 'Light heading for the lens', s0lgOut: 'Light after the lens', s0lgHist: 'Focus positions for earlier f',
     s0beam: 'All seven parallel rays cross the axis at x = {x} cm after the lens — exactly the focal length f = {f} cm. The shorter the focal length, the more sharply the beam is gathered.',
@@ -178,7 +178,7 @@ const STRINGS = {
     formula: '1/f = 1/u + 1/v\nM = −v ÷ u\nu > 2f reduced real · f < u < 2f enlarged real · u < f enlarged virtual',
     boundary: 'Scope: an ideal thin lens with paraxial rays. A real lens has thickness, so rays near its edge focus in slightly different places (aberration), and different colours have slightly different focal lengths. For legibility the diagrams are stretched vertically by the factor shown; crossings and formula results are unaffected by that stretch. The blur in step 3 illustrates the patch width only, not brightness.',
     linksTitle: 'Where to go next',
-    lk1: '→ Reflection & refraction (Claude edition), step 2: why light turns entering glass',
+    lk1: '→ Reflection & refraction, step 2: how slanted light turns entering water',
     lk2: '→ The eye and glasses, step 3: which lens puts the image back on the retina',
     lk3: '→ Pinhole camera, step 2: with no lens, similar triangles set the image size',
     foot: 'Written independently by Claude Code (claude-opus-5-5) as a parallel edition of “The Convex Lens · Near or Far, the Image Transforms”.'

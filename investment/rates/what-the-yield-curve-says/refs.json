@@ -226,6 +226,15 @@
    ]
   },
   {
+   "from": "interest-rates-bonds",
+   "links": [
+    {
+     "from": "step6",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "how-much-is-in-a-table",
    "links": [
     {

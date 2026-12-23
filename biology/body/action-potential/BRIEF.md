@@ -7,3 +7,7 @@ A bilingual causal visual for `stimulus → threshold → Na⁺ positive feedbac
 - A subthreshold stimulus produces a graded local voltage, while a suprathreshold stimulus produces an approximately fixed peak.
 - Na⁺ opening drives depolarization; Na⁺ inactivation and delayed K⁺ opening explain repolarization and hyperpolarization.
 - The refractory period limits spike frequency, so stronger input can change the count per second rather than the height of each spike.
+
+## 2026-12-23 language of the English address (Claude Code, claude-opus-5-6; self-check only)
+
+The page under /en/ showed Chinese to every visitor: its script started in Chinese and ignored the address. It now starts in the language of `data-lang-url`, which scripts/build-lang-pages.cjs writes on `<html>`.

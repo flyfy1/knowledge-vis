@@ -166,7 +166,8 @@ const STR = {
     "site.bl.2": "<a href=\"../seasons-orbit/\">地球公转与四季</a>：<a href=\"../seasons-orbit/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>、<a href=\"#step2\">本页第 2 步</a>",
     "site.bl.3": "<a href=\"../what-causes-tides/\">潮汐是怎么形成的，为什么一天涨两次</a>：→ <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.4": "<a href=\"../../climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../climate/how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.5": "<a href=\"../../geo/latitude-longitude/\">经纬网</a>：<a href=\"../../geo/latitude-longitude/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.5": "<a href=\"../../geo/latitude-longitude/\">经纬网</a>：<a href=\"../../geo/latitude-longitude/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.6": "<a href=\"../../../math/geometry/clock-angles/\">时钟与角度 · 两根针的赛跑</a>：<a href=\"../../../math/geometry/clock-angles/#step1\">该课第 1 步</a> → <a href=\"#step4\">本页第 4 步</a>"
   },
   en: {
     docTitle: "Day and Night · The Earth Itself Is Turning",
@@ -333,7 +334,8 @@ const STR = {
     "site.bl.2": "<a href=\"../seasons-orbit/\">Earth’s Orbit & the Seasons</a>: <a href=\"../seasons-orbit/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>, <a href=\"#step2\">this page step 2</a>",
     "site.bl.3": "<a href=\"../what-causes-tides/\">What Causes Tides, and Why Are There Two High Tides a Day?</a>: → <a href=\"#step2\">this page step 2</a>",
     "site.bl.4": "<a href=\"../../climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../climate/how-weather-is-forecast/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.5": "<a href=\"../../geo/latitude-longitude/\">Latitude & Longitude</a>: <a href=\"../../geo/latitude-longitude/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.5": "<a href=\"../../geo/latitude-longitude/\">Latitude & Longitude</a>: <a href=\"../../geo/latitude-longitude/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.6": "<a href=\"../../../math/geometry/clock-angles/\">Clocks & Angles · A Race Between Two Hands</a>: <a href=\"../../../math/geometry/clock-angles/#step1\">its step 1</a> → <a href=\"#step4\">this page step 4</a>"
   }
 };
 let currentLang;

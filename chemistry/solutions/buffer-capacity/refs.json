@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "buffer-capacity",
- "refs": [],
+ "refs": [
+  {
+   "from": "fa5",
+   "to": "titration-curves",
+   "anchor": "step2"
+  }
+ ],
  "backlinks": [
   {
    "from": "chemical-equilibrium",

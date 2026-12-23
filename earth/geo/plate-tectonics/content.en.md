@@ -99,7 +99,7 @@ relUnit: relative value
 
 These are relative teaching quantities: the model puts “speed × time” and “heat → deformability” on one ledger to expose causal direction, not make a real forecast. {#s2h .hint i18n=text}
 
-## What makes the plates move, and how far do they get? {#step4 h2=s4t}
+## What causes the movement of tectonic plates, and how far do they get? {#step4 h2=s4t}
 
 ::: strings
 nav4: Causes & speed
@@ -145,9 +145,25 @@ chkNo: Select all three evidence cards first, then check.
 
 **Matching stripes on the sea floor.** Basalt that cools at a ridge records the direction of the Earth’s magnetic field. The field has reversed many times, and the stripes on one side of a ridge mirror those on the other, as they should if new sea floor spreads out both ways. {#s3a .explain}
 
+**Reading the spreading rate from the stripes.** The last reversal of the magnetic field was about 0.78 million years ago. Divide the distance from the ridge to that boundary by 0.78 million years and you have the speed of the sea floor on one side. Drag the slider and watch the stripes widen and narrow. {#s3g .explain}
+
+::: html step3-2
+stripeAria: Magnetic stripes on both sides of a ridge; light bands formed when the field was normal, dark bands when it was reversed, and the two sides mirror each other
+stripeLbl: Spreading speed on each side
+stripeTry: "Try it: at 5 cm/yr the boundary lies 39 km from the ridge; at 2 cm/yr only about 16 km. The order of the stripes never changes, only their width."
+:::
+
+::: strings
+stN: normal
+stR: reversed
+stRidge: ridge
+stAxis: distance from the ridge (km)
+stRo: "0.78 Myr × {v} cm/yr = {d} km: the last reversal is recorded {d} km from the ridge on each side. Counting both sides, the two plates move apart by {f} cm a year."
+:::
+
 **Young sea floor, old continents.** Sea floor is youngest at the ridges and older farther away. Almost none of it is older than about 200 million years, because older floor has sunk back into the mantle; some continental rocks are about 4 billion years old. {#s3b .explain}
 
-**Earthquakes that get deeper.** Under a trench, earthquakes start shallow and get deeper in the direction the plate is sinking, down to about 700 km, tracing its path. [[seismic-waves#step1|Seismic Waves]] shows how each one is located, and [[what-magnitude-means#ch1|What “Magnitude 7” Really Means]] shows how a locked fault stores strain. {#s3c .explain}
+**Earthquakes that get deeper.** Under a trench, earthquakes start shallow and get deeper in the direction the plate is sinking, down to about 700 km, tracing its path. This sloping zone is called the Wadati–Benioff zone, and only subduction zones have earthquakes that deep. The volcanic arc stands above the point where the plate has sunk to about 100 km, so if the plate sank in a straight line from the trench, the arc would lie about 100 km away for a dip of 45° and about 170 km for 30°. Real plates bend down gently at first, so the distance is often greater. [[seismic-waves#step1|Seismic Waves]] shows how each one is located, and [[what-magnitude-means#ch1|What “Magnitude 7” Really Means]] shows how a locked fault stores strain. {#s3c .explain}
 
 **Fossils and coastlines.** South America and Africa fit together like puzzle pieces, and fossils of the same small reptile, *Mesosaurus*, which could hardly have swum across an ocean, are found on both. {#s3d .explain}
 
@@ -181,8 +197,12 @@ Most do, but not all. Old faults inside a plate can slip, as in the New Madrid e
 
 Can plate tectonics predict earthquakes? {#q5 .sub tag=h3 i18n=text}
 
-It tells us where large earthquakes are likely and roughly how fast strain builds up, so the chance over some decades can be estimated. No method can yet give the day, place and size of a coming earthquake reliably. {#a5 .explain}
+It tells us where large earthquakes are likely and roughly how fast strain builds up, so the chance over some decades can be estimated. If a fault stores 3 cm of slip a year and a large earthquake releases 3 m, it takes about 100 years on average to store enough; the real gaps are very uneven. No method can yet give the day, place and size of a coming earthquake reliably. {#a5 .explain}
 
 Were all the continents once joined? {#q6 .sub tag=h3 i18n=text}
 
 Yes. About 300 million years ago they formed one supercontinent, Pangaea, which began to break up about 200 million years ago. Earlier supercontinents came before it, and at present speeds the continents will probably gather again in the distant future. {#a6 .explain}
+
+Why does the ocean plate sink under the continent? {#q7 .sub tag=h3 i18n=text}
+
+Because it is heavier. Continental crust has a density of about 2.7 g/cm³, ocean crust about 2.9, and the mantle below about 3.3. As an ocean plate moves away from its ridge it cools and thickens until, taken as a whole, it is slightly denser than the hot mantle beneath it, so it sinks readily. Continental crust is thick and light and resists sinking. The other two kinds of collision in the step 1 table follow from the same rule. {#a7 .explain}

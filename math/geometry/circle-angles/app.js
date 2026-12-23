@@ -430,6 +430,48 @@ function bind() {
   let queued = false;
   window.addEventListener('resize', () => { if (!queued) { queued = true; requestAnimationFrame(() => { queued = false; renderAll(); }); } });
 }
-onLangRefresh(renderAll); bind(); applyLang(getLang());
+/* ---------- 第 7 步：用三角尺找圆心（2026-12-23 从 Claude Code 版移来）---------- */
+/* 直角顶点 V 在圆上，两条直角边与指向圆心的方向各成 45°，再整体倾斜 tilt 度；X、Y 是两边与圆的另一个交点。圆心在画满两条线之前不标。 */
+const SQ = { pos: 40, tilt: 10, lines: [] };
+function setSquare(pos, tilt) {
+  const V = ptAt(pos), hit = deg => {
+    const a = deg*Math.PI/180, u = [Math.cos(a), -Math.sin(a)], k = -2*((V[0]-O[0])*u[0] + (V[1]-O[1])*u[1]);
+    return [V[0] + k*u[0], V[1] + k*u[1]];
+  };
+  const X = hit(pos + 180 + tilt - 45), Y = hit(pos + 180 + tilt + 45);
+  return { V, X, Y, corner: angAt(V, X, Y), len: Math.hypot(X[0]-Y[0], X[1]-Y[1]) / R };
+}
+function crossing([P, Q], [S1, T]) { // 两条直线的交点；几乎平行时返回 null
+  const a = [Q[0]-P[0], Q[1]-P[1]], b = [T[0]-S1[0], T[1]-S1[1]], den = a[0]*b[1] - a[1]*b[0];
+  if (Math.abs(den) < 0.05*Math.hypot(...a)*Math.hypot(...b)) return null;
+  const k = ((S1[0]-P[0])*b[1] - (S1[1]-P[1])*b[0]) / den; return [P[0] + k*a[0], P[1] + k*a[1]];
+}
+function renderSquare() {
+  const g = setSquare(SQ.pos, SQ.tilt), ctx = scene('sq-canvas');
+  ctx.beginPath(); ctx.arc(O[0], O[1], R, 0, 2*Math.PI); ctx.strokeStyle = '#455568'; ctx.lineWidth = 2; ctx.stroke();
+  SQ.lines.forEach(l => line(ctx, l[0], l[1], cyan, 2));
+  line(ctx, g.X, g.Y, orange, 1.4, [5, 5]); line(ctx, g.V, g.X, orange, 4); line(ctx, g.V, g.Y, orange, 4);
+  const u = [g.X, g.Y].map(p => { const l = Math.hypot(p[0]-g.V[0], p[1]-g.V[1]); return [(p[0]-g.V[0])/l*12, (p[1]-g.V[1])/l*12]; });
+  line(ctx, [g.V[0]+u[0][0], g.V[1]+u[0][1]], [g.V[0]+u[0][0]+u[1][0], g.V[1]+u[0][1]+u[1][1]], orange, 1.6);
+  line(ctx, [g.V[0]+u[1][0], g.V[1]+u[1][1]], [g.V[0]+u[0][0]+u[1][0], g.V[1]+u[0][1]+u[1][1]], orange, 1.6);
+  [[g.V, 'V', orange], [g.X, 'X', ink], [g.Y, 'Y', ink]].forEach(([p, n, c]) => { dot(ctx, p, c, 4.5); ptLetter(ctx, p, n, c); });
+  const n = SQ.lines.length; let after = t(n ? 'sqOne' : 'sqNone');
+  for (let i = 1, C0 = null; i < n && !C0; i++) for (let j = 0; j < i && !C0; j++) {
+    C0 = crossing(SQ.lines[j], SQ.lines[i]);
+    if (C0) { ring(ctx, C0, green, 7); dot(ctx, C0, green, 3); const r = [g.V, g.X, g.Y].map(p => (Math.hypot(p[0]-C0[0], p[1]-C0[1]) / R).toFixed(2)); after = t('sqFound', { d1: r[0], d2: r[1], d3: r[2] }); }
+    else after = t('sqSame');
+  }
+  ctx.restore();
+  ro('sq-ro', t('sqRo', { corner: fmt1(g.corner), len: g.len.toFixed(2) }) + ' ' + after);
+  $('sq-pos').value = SQ.pos; $('sq-tilt').value = SQ.tilt;
+}
+$('sq-pos').oninput = e => { SQ.pos = Number(e.target.value); renderSquare(); };
+$('sq-tilt').oninput = e => { SQ.tilt = Number(e.target.value); renderSquare(); };
+$('sq-draw').onclick = () => { const g = setSquare(SQ.pos, SQ.tilt); SQ.lines.push([g.X, g.Y]); if (SQ.lines.length > 6) SQ.lines.shift(); renderSquare(); };
+$('sq-clear').onclick = () => { SQ.lines = []; renderSquare(); };
+drag('sq-canvas', (x, y) => { SQ.pos = Math.round(posOf([x, y])) % 360; renderSquare(); });
+window.addEventListener('resize', () => requestAnimationFrame(renderSquare));
+
+onLangRefresh(() => { renderAll(); renderSquare(); }); bind(); applyLang(getLang());
 // Read-only inspection surface for numerical review; UI remains the mutation path.
 window.CIRCLE = { get state() { return JSON.parse(JSON.stringify(S)); }, angAt, ptAt, posOf, norm360, circDist, clampArcInterior, clampOffPoints, geom0, geom1, geom2, geom3, geom4, geom5 };

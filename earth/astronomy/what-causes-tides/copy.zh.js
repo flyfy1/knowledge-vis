@@ -368,6 +368,6 @@ window.ESSAY_COPY.zh = {
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/newton-laws/\">牛顿运动定律 · F = ma 是调出来的</a>",
   "site.rel.2": "<a href=\"../../climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/interference/\">波的干涉 · 闹与静的图样</a>",
+  "site.rel.3": "<a href=\"../../../physics/waves/interference/\">波的干涉：加强与抵消的条件、公式和算例</a>",
   "site.rel.4": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>"
 };

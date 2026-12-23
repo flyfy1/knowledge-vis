@@ -19,7 +19,16 @@
     const y = 0.84 - Math.min(1.48, age * 0.105);
     return { x, y, age, active: time >= birth, size: Math.min(0.23, age * 0.017) };
   }
-  const api = { END, clamp, radius, front, crystal };
+  // Where can the film stay below its melting point? The film temperature goes from the base value to the air value,
+  // T(z) = air + (base - air) e^(-z/LAMBDA), z = height / bubble height. LAMBDA is chosen, not measured: it makes the
+  // warm case (+25 °C) stop at the height where front(t, 'warm') levels off.
+  const TM = -6.5, BASE = -20, STOP = 0.46, LAMBDA = STOP / Math.log((BASE - 25) / (TM - 25));
+  const filmTemp = (z, air) => air + (BASE - air) * Math.exp(-z / LAMBDA);
+  function stopHeight(air) {
+    if (air <= TM) return 1;
+    return clamp(LAMBDA * Math.log((BASE - air) / (TM - air)), 0, 1);
+  }
+  const api = { END, clamp, radius, front, crystal, TM, BASE, LAMBDA, filmTemp, stopHeight };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.FrozenBubbleModel = api;
 })(typeof window === 'undefined' ? globalThis : window);

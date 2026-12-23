@@ -163,6 +163,15 @@ axRatio: T_c / T_h
 axEta: Carnot efficiency
 s4ro: T_h = {Th} K, T_c = {Tc} K (ratio {q}): efficiency ceiling {eta}%. Reaching 100% would need T_c = 0 K.
 lblReverse: reversed: refrigeration
+axS: entropy S
+s6ro: "T_h = {Th} K, T_c = {Tc} K, V₂/V₁ = 2.5: width ΔS = ln 2.5 = {ds} J/K. Whole block Q_h = {qh} J, green W = {w} J, cyan Q_c = {qc} J; W/Q_h = {eta}%."
+barHot: "hot source: {v} J/K"
+barCold: "cold sink: {v} J/K"
+barTotal: "total: {v} J/K"
+s7ro: "Claimed efficiency {e}% (Carnot limit {eta}%). From 1000 J the engine would deliver W = {w} J and reject Q_c = {qc} J. Total entropy change {tot} J/K: {verdict}"
+vOver: impossible, because total entropy would fall.
+vAt: exactly the reversible limit, a Carnot engine.
+vUnder: possible, but some work is wasted.
 s5ro: Hot side {Th} K, cold side {Tc} K: COP = T_c/(T_h − T_c) = {cop}; moving 1000 J of heat takes {w} J of work and releases {qh} J to the hot side.
 :::
 
@@ -185,7 +194,7 @@ ex3: "Net work: W = Q<sub>h</sub> − Q<sub>c</sub> ≈ 183 J"
 ex4: "Efficiency: η = W/Q<sub>h</sub> = 183/458 ≈ 40%, the same as 1 − 300/500"
 :::
 
-The second line uses V<sub>3</sub>/V<sub>4</sub> = V<sub>2</sub>/V<sub>1</sub>. That holds because on an adiabat TV<sup>γ−1</sup> is constant, so both adiabatic steps change the volume by the same factor (one expands it, the other compresses it), (T<sub>h</sub>/T<sub>c</sub>)<sup>1/(γ−1)</sup>. The two logarithms are therefore equal and cancel, leaving Q<sub>c</sub>/Q<sub>h</sub> = T<sub>c</sub>/T<sub>h</sub>. This is why neither the gas nor the size of the engine appears in the efficiency. {#s6b .explain}
+The second line uses V<sub>3</sub>/V<sub>4</sub> = V<sub>2</sub>/V<sub>1</sub>. That holds because on an adiabat TV<sup>γ−1</sup> is constant, so both adiabatic steps change the volume by the same factor (one expands it, the other compresses it), (T<sub>h</sub>/T<sub>c</sub>)<sup>1/(γ−1)</sup>. The two logarithms are therefore equal and cancel, leaving Q<sub>c</sub>/Q<sub>h</sub> = T<sub>c</sub>/T<sub>h</sub>. This is why neither the gas nor the size of the engine appears in the efficiency. For one mole of gas, nR = 8.314 J/K, so every energy above is 8.314 times larger (Q<sub>h</sub> ≈ 3809 J, W ≈ 1524 J) and the efficiency is still 40%. {#s6b .explain}
 
 Example 2: a steam plant at 600 °C cooled by water at 30 °C {#s6h2 .sub tag=h3 i18n=text}
 
@@ -193,7 +202,21 @@ Convert to kelvin first: T<sub>h</sub> = 873 K and T<sub>c</sub> = 303 K. Then �
 
 The same result from entropy {#s6h3 .sub tag=h3 i18n=text}
 
-A reversible cycle leaves total [[which-way-reactions-go#ch1|entropy]] unchanged: what the hot source loses, Q<sub>h</sub>/T<sub>h</sub>, the cold sink gains, Q<sub>c</sub>/T<sub>c</sub>. In example 1 both are about 0.916 J/K. On a temperature–entropy (T–S) diagram the Carnot cycle is a plain rectangle, with the isothermal steps as its horizontal sides and the adiabatic steps as its vertical ones. {#s6d .explain}
+A reversible cycle leaves total [[which-way-reactions-go#ch1|entropy]] unchanged: what the hot source loses, Q<sub>h</sub>/T<sub>h</sub>, the cold sink gains, Q<sub>c</sub>/T<sub>c</sub>. In example 1 both are about 0.916 J/K. On a temperature–entropy (T–S) diagram the Carnot cycle is a plain rectangle, with the isothermal steps as its horizontal sides and the adiabatic steps as its vertical ones. The diagram below starts at absolute zero. The whole block up to the top edge is Q<sub>h</sub>, the green part between the two temperatures is W, and the cyan part below it is Q<sub>c</sub>. The green share of the height is (T<sub>h</sub> − T<sub>c</sub>)/T<sub>h</sub>, which is the efficiency. {#s6d .explain}
+
+::: html step6-2
+s6cv: "Temperature–entropy diagram of the Carnot cycle from absolute zero: a green rectangle for the work W above a cyan rectangle for the rejected heat Q_c"
+:::
+
+How can you tell whether a claimed efficiency is possible? {#s6h4 .sub tag=h3 i18n=text}
+
+Do the same entropy count. It works for any engine between two temperatures, whatever its gas or cycle. After a full cycle the engine is back in its starting state, so its own entropy has not changed. The hot source has lost Q<sub>h</sub>/T<sub>h</sub> and the cold sink has gained Q<sub>c</sub>/T<sub>c</sub>, and the second law says the total cannot fall. Here the engine takes in 1000 J per cycle. Raise the claimed efficiency and watch the total: above zero the engine could exist but wastes some work, at zero it is a Carnot engine, and below zero nobody can build it. {#s6e .explain}
+
+::: html step6-3
+s7cv: "Bars for the entropy lost by the hot source, the entropy gained by the cold sink and their total"
+lblClaim: Claimed efficiency (%)
+setCarnot: Set to the Carnot efficiency
+:::
 
 ## Run the loop backwards: can work move heat from cold to hot? {#step5 h2=s5t pre=1}
 
@@ -257,6 +280,6 @@ Degree for degree, lowering T<sub>c</sub> helps more. Starting from 500 K and 30
 
 What is the Carnot cycle used for if it runs backwards? {#q7 .sub tag=h3 i18n=text}
 
-It sets the limit for refrigerators and heat pumps. For cooling, the best possible COP is T<sub>c</sub>/(T<sub>h</sub> − T<sub>c</sub>), as in step 5; for heating it is T<sub>h</sub>/(T<sub>h</sub> − T<sub>c</sub>). [[how-a-heat-pump-moves-heat#ch3|How close real heat pumps get]] is worked out in a separate essay. {#a7 .explain}
+It sets the limit for refrigerators and heat pumps. For cooling, the best possible COP is T<sub>c</sub>/(T<sub>h</sub> − T<sub>c</sub>), as in step 5; for heating it is T<sub>h</sub>/(T<sub>h</sub> − T<sub>c</sub>), always exactly 1 more, because the work you put in also ends up as heat on the hot side. [[how-a-heat-pump-moves-heat#ch3|How close real heat pumps get]] is worked out in a separate essay. {#a7 .explain}
 
 Page complete. {#done .readout .success i18n=text}

@@ -285,8 +285,8 @@
   <footer id="footer"></footer>
 </div>
 
-<script src="pages.config.js?v=20261223-reg-science"></script>
-<script src="home-data.js?v=5ab66f06bb"></script>
+<script src="pages.config.js?v=20261223-reg-9f8624"></script>
+<script src="home-data.js?v=b673d54fa3"></script>
 <script>
 (function(){
   'use strict';
@@ -695,7 +695,14 @@
   }
   function normalizePfUrl(rawUrl) {
     if (!rawUrl) return '';
-    return String(rawUrl).replace(/^\/(\.\/)?/, '').replace(/^en\//, '');
+    return String(rawUrl).replace(/^(?:\.?\/|en\/)+/, '');
+  }
+  // Pages that contain the whole Chinese query go before pages with only some of its words; same rule as the search box in the site navigation.
+  function hasHan(q) { return /[\u3400-\u9fff]/.test(q); }
+  function wholeQueryFirst(q, items) {
+    if (!hasHan(q)) return items;
+    var k = q.toLowerCase(), has = function(d){ return d && ((d.meta && d.meta.title || '') + '\n' + (d.content || '')).toLowerCase().indexOf(k) !== -1; };
+    return items.filter(has).concat(items.filter(function(d){ return !has(d); }));
   }
   function schedulePagefind(q) {
     clearTimeout(pfTimer);
@@ -706,12 +713,12 @@
     pfTimer = setTimeout(function(){
       pfInstance.search(q).then(function(res){
         if (token !== pfToken || siteQuery() !== q) return;
-        var top = (res && res.results || []).slice(0, navigator.onLine === false ? 40 : 10); // offline: look further down for stored pages
+        var top = (res && res.results || []).slice(0, navigator.onLine === false ? 40 : hasHan(q) ? 20 : 10); // offline: look further down for stored pages
         // A result whose fragment cannot load (offline, page not stored) is dropped, not the whole list (specs/offline.md).
         return Promise.all(top.map(function(r){ return r.data().catch(function(){ return null; }); })).then(function(dataList){
           if (token !== pfToken || siteQuery() !== q) return;
           var list = [], seenHref = {};
-          dataList.forEach(function(d){
+          wholeQueryFirst(q, dataList).forEach(function(d){
             if (!d) return;
             var baseRel = normalizePfUrl(d.url || d.raw_url).split('#')[0];
             var pg = byPath[baseRel] || (d.meta && d.meta.slug && bySlug[d.meta.slug]) || null;

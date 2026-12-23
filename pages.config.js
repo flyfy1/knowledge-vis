@@ -398,11 +398,10 @@ window.knowledgeEditionPath = function (page, edition) {
 window.KNOWLEDGE_PAGES = [
   {
     slug: "frozen-bubble",
-    title: { zh: "冰冻肥皂泡 · 水膜里的结晶", en: "Frozen Soap Bubbles · Ice in a Thin Film" },
-    desc: { zh: "亲手放入冰核，对比枝状生长、潜热驱动的流动与两种环境的冻结趋势，分清薄膜和冰晶的颜色。", en: "Seed a crystal, compare branching growth and heat-driven transport in two environments, and separate film color from ice optics." },
+    title: { zh: "冰冻泡泡怎么做，为什么会结出冰花", en: "How to Make Frozen Soap Bubbles, and Why They Freeze" },
+    desc: { zh: "做冰冻泡泡，要远低于 −6.5°C 的静止空气、结冰的接触面，以及水、甘油和洗洁精的配方。照步骤动手，再看冰晶为什么会沿着膜漂动。", en: "Frozen soap bubbles need still air well below −6.5 °C, an icy surface and a water, glycerol and soap mix. Follow the steps, then see why the crystals drift." },
     tags: [{ zh: "相变", en: "Phase Change" }, { zh: "表面张力", en: "Surface Tension" }],
-    category: "physics", subtopic: "thermal", stage: "junior", status: "live", path: "physics/thermal/frozen-bubble/", created: "2026-10-26",
-    editions: { "claude-code": "variants/claude-code/frozen-bubble/" }
+    category: "physics", subtopic: "thermal", stage: "junior", status: "live", path: "physics/thermal/frozen-bubble/", created: "2026-10-26"
   },
   {
     slug: "power-converters",
@@ -838,8 +837,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "频率响应与滤波 · 按频率挑食的盒子", en: "Frequency Response & Filters · A Box That Eats by Frequency" },
     desc: { zh: "频率响应说明系统对每个频率的正弦波放大多少、推迟多少。本页教你读波特图、找截止频率，用算例设计滤波器，并在图上亲手验证。", en: "Frequency response is how much a system scales and delays each frequency. Read a Bode plot, find the cutoff, work through RC examples and design a filter." },
     tags: [{ zh: "频率响应", en: "Frequency Response" }, { zh: "滤波器", en: "Filters" }, { zh: "波特图", en: "Bode Plot" }],
-    category: "signal", subtopic: "systems", stage: "university", status: "live", path: "signal/systems/frequency-response/", created: "2026-10-16",
-    editions: { "claude-code": "variants/claude-code/frequency-response/" }
+    category: "signal", subtopic: "systems", stage: "university", status: "live", path: "signal/systems/frequency-response/", created: "2026-10-16"
   },
   {
     slug: "modulation",
@@ -947,11 +945,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "reflection-refraction",
-    title: { zh: "光的反射与折射 · 拐弯的规矩", en: "Reflection & Refraction · How Light Bends" },
-    desc: { zh: "光撞上界面会拐弯，拐多少有规矩：反射角等于入射角、而且都从法线量起；进了水会偏向法线；从水里往外射、角度太陡还会全部反射回去；连鱼在水里的位置都是假的——眼睛看到的虚像比真身浅。", en: "Light bends at a boundary, and the bending follows rules: the angle of reflection equals the angle of incidence, and both are measured from the normal; entering water it bends toward the normal; leaving water too steeply, it reflects entirely back. Even a fish is not where it looks — the virtual image your eye sees sits shallower than the fish itself." },
+    title: { zh: "光的反射与折射：区别、定律和算例", en: "Reflection vs Refraction: Differences, Laws and Examples" },
+    desc: { zh: "反射是光弹回原来的介质，折射是光进入另一种介质时改变方向。本页用对照表讲清两者的区别，再用斯涅尔定律算例题，并在光路图上验证。", en: "Reflection sends light back; refraction bends it as it enters another material. Compare the two in a table, then work through examples with Snell’s law." },
     tags: [{ zh: "反射定律", en: "Law of Reflection" }, { zh: "折射与斯涅尔定律", en: "Snell's Law" }, { zh: "全反射", en: "Total Internal Reflection" }],
-    category: "physics", subtopic: "optics", stage: "junior", status: "live", path: "physics/optics/reflection-refraction/", created: "2026-10-20",
-    editions: { "claude-code": "variants/claude-code/reflection-refraction/" }
+    category: "physics", subtopic: "optics", stage: "junior", status: "live", path: "physics/optics/reflection-refraction/", created: "2026-10-20"
   },
   {
     slug: "derivative",
@@ -971,11 +968,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "interference",
-    title: { zh: "波的干涉 · 闹与静的图样", en: "Interference · A Pattern of Loud and Still" },
-    desc: { zh: "两列波相遇，每一点的振动就是两者相加：步调一致的地方更闹，步调相反的地方反而安静——而且静点永远静、响点永远响。决定加强还是抵消的，是到两个波源的路程差：整数倍波长加强，半整数倍抵消，图样由几何定死。", en: "When two waves meet, every point's motion is the sum of both: where they arrive in step, the motion doubles; where they arrive out of step, it cancels — and the still points stay still forever. The decider is the path difference to the two sources: whole wavelengths reinforce, half wavelengths cancel, and the pattern is fixed by geometry." },
+    title: { zh: "波的干涉：加强与抵消的条件、公式和算例", en: "Wave Interference: Constructive vs Destructive, with Examples" },
+    desc: { zh: "波的干涉是几列波相遇时位移相加的结果。本页用一张表说清加强和抵消的条件，再用路程差算三道例题，并在动画里亲手验证。", en: "Wave interference is what happens when waves meet and add up. See when they reinforce or cancel, use the path difference rule, and work through three examples." },
     tags: [{ zh: "叠加原理", en: "Superposition" }, { zh: "路程差", en: "Path Difference" }, { zh: "干涉图样", en: "Interference Pattern" }],
-    category: "physics", subtopic: "waves", stage: "senior", status: "live", path: "physics/waves/interference/", created: "2026-10-20",
-    editions: { "claude-code": "variants/claude-code/interference/" }
+    category: "physics", subtopic: "waves", stage: "senior", status: "live", path: "physics/waves/interference/", created: "2026-10-20"
   },
   {
     slug: "exponents-logarithms",
@@ -987,11 +983,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "circle-angles",
-    title: { zh: "圆周角 · 为什么恰好是一半", en: "Inscribed Angles · Why Exactly Half" },
-    desc: { zh: "圆上一点看一条弧，张角永远是圆心看它的恰好一半——拖着点满圆跑都变不了。连一条半径，两个等腰三角形把这一半算得明明白白；弧过半圈，张角正好是直角。", en: "From any point on the circle, an arc subtends exactly half the angle it subtends at the centre — drag the point all the way round and it never changes. One extra radius splits the proof into two isosceles triangles; and once the arc passes a semicircle, the angle is exactly a right angle." },
+    title: { zh: "圆周角定理：定义、证明、推论和算例", en: "Inscribed Angle Theorem: Definition, Proof and Examples" },
+    desc: { zh: "圆周角的顶点在圆上，等于同弧所对圆心角的一半。一张表看清四种情形，拖动图形跟着证明走一遍，再做三道算例，看清直径、内接四边形和弦切角。", en: "An inscribed angle has its vertex on the circle and is half the central angle on the same arc. Drag the points, follow the proof, work through three examples." },
     tags: [{ zh: "圆周角", en: "Inscribed Angle" }, { zh: "圆心角", en: "Central Angle" }, { zh: "等腰三角形证明", en: "Isosceles Proof" }],
-    category: "math", subtopic: "geometry", stage: "junior", status: "live", path: "math/geometry/circle-angles/", created: "2026-10-20",
-    editions: { "claude-code": "variants/claude-code/circle-angles/" }
+    category: "math", subtopic: "geometry", stage: "junior", status: "live", path: "math/geometry/circle-angles/", created: "2026-10-20"
   },
   {
     slug: "complex-numbers",
@@ -1118,8 +1113,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "化学平衡 · 人数不变，人还在跑", en: "Chemical Equilibrium · Still Moving at Balance" },
     desc: { zh: "化学平衡是正、逆反应速率相等的状态。本页用粒子模拟看平衡怎样建立，用平衡常数 K 和反应商 Q 做算例，再看浓度、压强、温度和催化剂各有什么影响。", en: "Chemical equilibrium is when forward and reverse reactions run at equal rates. Watch it form, calculate with K and Q, and see what shifts it and what does not." },
     tags: [{ zh: "动态平衡", en: "Dynamic Equilibrium" }, { zh: "勒夏特列", en: "Le Chatelier" }, { zh: "速率相等", en: "Equal Rates" }],
-    category: "chemistry", subtopic: "reactions", stage: "senior", status: "live", path: "chemistry/reactions/chemical-equilibrium/", created: "2026-10-21",
-    editions: { "claude-code": "variants/claude-code/chemical-equilibrium/" }, defaultEdition: "original"
+    category: "chemistry", subtopic: "reactions", stage: "senior", status: "live", path: "chemistry/reactions/chemical-equilibrium/", created: "2026-10-21"
   },
   {
     slug: "acid-base-equilibrium",
@@ -1173,8 +1167,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "遗传与概率 · 从配子到表型", en: "Genetics & Probability · From Gametes to Phenotypes" },
     desc: { zh: "从等位基因分离到 Punnett 方格、独立分配和条件概率，亲手把 3:1 与 9:3:3:1 拆成一条可追踪的因果链。", en: "Trace segregation, Punnett squares, independent assortment and conditional probability until 3:1 and 9:3:3:1 become causal, recomputable outcomes." },
     tags: [{ zh: "孟德尔遗传", en: "Mendelian Genetics" }, { zh: "Punnett 方格", en: "Punnett Squares" }, { zh: "条件概率", en: "Conditional Probability" }],
-    category: "probability", subtopic: "basics", stage: "senior", status: "live", path: "probability/basics/genetics-probability/", created: "2026-10-29",
-    editions: { "claude-code": "variants/claude-code/genetics-probability/" }
+    category: "probability", subtopic: "basics", stage: "senior", status: "live", path: "probability/basics/genetics-probability/", created: "2026-10-29"
   },
   {
     slug: "supply-demand",
@@ -1229,8 +1222,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "板块构造 · 三种边界与证据", en: "Plate Tectonics · Boundaries, Causes and Evidence" },
     desc: { zh: "板块构造认为地球外壳分成若干移动的板块。本页讲清三种板块边界及实例、板块为什么会动、移动有多快，以及磁条、地震和 GPS 等证据，并回答常见问题。", en: "Plate tectonics says the Earth’s outer shell is split into moving plates. See the three boundary types with examples, what drives them, and the evidence." },
     tags: [{ zh: "板块边界", en: "Plate Boundaries" }, { zh: "地质时间", en: "Geologic Time" }, { zh: "地震证据", en: "Earthquake Evidence" }],
-    category: "earth", subtopic: "geo", stage: "senior", status: "live", path: "earth/geo/plate-tectonics/", created: "2026-10-29",
-    editions: { "claude-code": "variants/claude-code/plate-tectonics/" }, defaultEdition: "original"
+    category: "earth", subtopic: "geo", stage: "senior", status: "live", path: "earth/geo/plate-tectonics/", created: "2026-10-29"
   },
   {
     slug: "climate-energy",
@@ -1266,8 +1258,8 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "vowel-space",
-    title: { zh: "元音空间 · 用两个共振峰给元音定位", en: "Vowel Space · Placing Vowels by Two Formants" },
-    desc: { zh: "用 Peterson 与 Barney 1952 年的元音测量，看基频和共振峰的分工、10 个元音在 F1–F2 平面上的位置，以及为什么要先按说话人整体缩放才能认对。", en: "Using Peterson and Barney's 1952 vowel measurements, separate pitch from formants, place ten vowels on the F1–F2 plane, and see why rescaling by speaker comes before recognition." },
+    title: { zh: "元音的共振峰：美式英语元音 F1、F2 对照表", en: "Vowel Formants: F1 and F2 Chart for American English Vowels" },
+    desc: { zh: "共振峰是声道放大的频率，F1 和 F2 基本决定听到的是哪个元音。查男声、女声、童声十个美式英语元音的 F1、F2 对照表，再在图上看它们怎样分布。", en: "Formants are the frequencies the vocal tract boosts. See F1 and F2 for ten American English vowels, for men, women and children, on a chart you can explore." },
     tags: [{ zh: "共振峰", en: "Formants" }, { zh: "元音", en: "Vowels" }, { zh: "说话人归一化", en: "Speaker Normalisation" }],
     category: "language", subtopic: "phonology", stage: "senior", status: "live", path: "language/phonology/vowel-space/", created: "2026-11-08"
   },
@@ -1282,10 +1274,9 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "linear-transform",
     title: { zh: "二维线性变换 · 矩阵如何挪动平面", en: "2D Linear Transformations · How Matrices Move the Plane" },
-    desc: { zh: "线性变换保持向量的加法和数乘，在平面上等于乘一个 2 × 2 矩阵。拖动矩阵看网格变形，并用算例学会求像、行列式、逆矩阵和复合。", en: "A linear transformation keeps vector sums and multiples intact. Drag a 2 × 2 matrix, see the grid move, and work through determinants, inverses and order." },
+    desc: { zh: "线性变换保持向量的加法和数乘，在平面上等于乘一个 2 × 2 矩阵。拖动矩阵看网格变形，并用算例学会求像、行列式、逆矩阵和复合。", en: "A linear map, or linear transformation, keeps vector sums and multiples intact. Drag a 2 × 2 matrix, watch the grid move, and work out images and inverses." },
     tags: [{ zh: "矩阵", en: "Matrices" }, { zh: "行列式", en: "Determinants" }, { zh: "基向量", en: "Basis Vectors" }],
-    category: "math", subtopic: "linear-algebra", stage: "university", status: "live", path: "math/linear-algebra/linear-transform/", created: "2026-10-29",
-    editions: { "claude-code": "variants/claude-code/linear-transform/" }
+    category: "math", subtopic: "linear-algebra", stage: "university", status: "live", path: "math/linear-algebra/linear-transform/", created: "2026-10-29"
   },
   {
     slug: "probability-distribution",
@@ -1305,11 +1296,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "buffer-capacity",
-    title: { zh: "缓冲溶液 · 把 pH 稳住", en: "Buffer Capacity · Holding pH Steady" },
-    desc: { zh: "调节酸碱加入量、浓度与 pKa，观察共轭对如何吸收扰动，以及缓冲容量何时耗尽。", en: "Tune acid/base additions, concentration and pKa to see a conjugate pair absorb disturbance and reveal when capacity runs out." },
+    title: { zh: "缓冲溶液：原理、pH 计算公式和算例", en: "Buffer Solutions: How They Work, pH Formula and Examples" },
+    desc: { zh: "缓冲溶液怎样稳住 pH：弱酸和共轭碱如何接住外来的酸碱，亨德森–哈塞尔巴尔赫公式怎样算 pH，缓冲容量和有效范围，附血液和磷酸盐算例。", en: "How a buffer solution holds its pH: what absorbs added acid or base, the Henderson–Hasselbalch formula, buffer capacity and range, with worked examples." },
     tags: [{ zh: "缓冲溶液", en: "Buffer Solutions" }, { zh: "pH", en: "pH" }, { zh: "共轭酸碱对", en: "Conjugate Pairs" }],
-    category: "chemistry", subtopic: "solutions", stage: "senior", status: "live", path: "chemistry/solutions/buffer-capacity/", created: "2026-10-29",
-    editions: { "claude-code": "variants/claude-code/buffer-capacity/" }
+    category: "chemistry", subtopic: "solutions", stage: "senior", status: "live", path: "chemistry/solutions/buffer-capacity/", created: "2026-10-29"
   },
   {
     slug: "quantum-basics",
@@ -1487,11 +1477,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "contour-lines",
-    title: { zh: "等高线", en: "Contour Lines" },
-    desc: { zh: "地图上那些一圈圈的曲线，是把山体按相同高度一层层切开、再从正上方看下去的样子——圈越密的地方越陡。", en: "The rings on a map come from slicing a hill at equal heights and looking straight down: where the rings crowd together, the ground is steep." },
+    title: { zh: "等高线：怎么看懂，怎么判断坡陡坡缓", en: "Contour Lines: What They Are and How to Read Them" },
+    desc: { zh: "等高线把海拔相同的点连起来。用一张表学会看坡陡坡缓、山谷、山脊、鞍部和陡崖，再算等高距、坡度和海拔，并在虚构的山上动手检验。", en: "A contour line joins points of equal height on a map. Learn to read steep slopes, hills, valleys and ridges, with a table, worked examples and a model." },
     tags: [{ zh: "地球与太空", en: "Earth & Space" }],
-    category: "earth", subtopic: "geo", stage: "junior", status: "live", path: "earth/geo/contour-lines/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/contour-lines/" }
+    category: "earth", subtopic: "geo", stage: "junior", status: "live", path: "earth/geo/contour-lines/", created: "2026-10-30"
   },
   {
     slug: "density",
@@ -1559,11 +1548,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "enzymes",
-    title: { zh: "酶 · 生物体内的催化剂", en: "Enzymes · Catalysts of the Living World" },
-    desc: { zh: "酶用一个形状合适的“口袋”把底物拉到一起，让反应在体温下就能飞快进行：从锁钥配合，到饱和、温度、pH 和抑制剂。", en: "An enzyme pulls substrates together in a pocket of the right shape so reactions run fast at body temperature: from lock-and-key fit to saturation, temperature, pH and inhibitors." },
+    title: { zh: "酶：怎样起作用，受什么影响，酶活力单位怎么算", en: "Enzymes: How They Work, What Affects Them, Enzyme Units" },
+    desc: { zh: "酶怎样起作用，底物浓度、温度、pH 和抑制剂怎样改变它的速率；再讲酶活力单位 U 的定义，并用一道算例算出 U/mL 和比活力 U/mg。", en: "How enzymes work and what changes their speed: substrate, temperature, pH and inhibitors. Also what an enzyme unit (U) is, with a worked U/mL and U/mg example." },
     tags: [{ zh: "生物", en: "Biology" }],
-    category: "biology", subtopic: "cells", stage: "senior", status: "live", path: "biology/cells/enzymes/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/enzymes/" }
+    category: "biology", subtopic: "cells", stage: "senior", status: "live", path: "biology/cells/enzymes/", created: "2026-10-30"
   },
   {
     slug: "equation-balancing",
@@ -1634,8 +1622,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "分子与原子", en: "Atoms and Molecules" },
     desc: { zh: "原子是元素的最小单位，分子是两个或更多原子连成的整体。本页用对照表和可动手的图讲清区别：读懂 H₂O 这样的分子式、数原子、判断物理变化与化学变化。", en: "An atom is the smallest unit of an element; a molecule is two or more atoms bonded together. Compare them, read formulas like H₂O and count the atoms." },
     tags: [{ zh: "化学", en: "Chemistry" }],
-    category: "chemistry", subtopic: "matter", stage: "junior", status: "live", path: "chemistry/matter/molecules-atoms/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/molecules-atoms/" }, defaultEdition: "original"
+    category: "chemistry", subtopic: "matter", stage: "junior", status: "live", path: "chemistry/matter/molecules-atoms/", created: "2026-10-30"
   },
   {
     slug: "natural-selection",
@@ -1655,11 +1642,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "periodic-trends",
-    title: { zh: "元素周期律 · 周期表上的渐变", en: "Periodic Trends · Gradients Across the Periodic Table" },
-    desc: { zh: "把原子半径、电离能、电负性涂成热图：沿周期、沿族有规律的渐变，由核电荷和电子层数解释，也有少数例外。", en: "Colour atomic radius, ionisation energy and electronegativity onto the table: they change in regular gradients along periods and groups, explained by nuclear charge and the number of shells, with a few exceptions." },
+    title: { zh: "元素周期律：原子半径、电离能、电负性的变化规律", en: "Periodic Trends: Atomic Radius, Ionization, Electronegativity" },
+    desc: { zh: "元素周期律：同一周期从左到右，原子半径变小，电离能和电负性变大；同一族从上到下相反。附汇总表、原因、例外和排序算例。", en: "Periodic trends in one table: how atomic radius, ionization energy and electronegativity change across a period and down a group, why, and the exceptions." },
     tags: [{ zh: "化学", en: "Chemistry" }],
-    category: "chemistry", subtopic: "matter", stage: "senior", status: "live", path: "chemistry/matter/periodic-trends/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/periodic-trends/" }
+    category: "chemistry", subtopic: "matter", stage: "senior", status: "live", path: "chemistry/matter/periodic-trends/", created: "2026-10-30"
   },
   {
     slug: "ph-scale",
@@ -1674,8 +1660,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "光电效应 · 光是一份一份的", en: "The Photoelectric Effect · Light Comes in Packets" },
     desc: { zh: "光电效应是光照在金属上打出电子的现象。本页讲清截止频率、逸出功和方程 E = hf − φ，演示遏止电压怎样测，并用例题算出动能和截止波长，附常见错误。", en: "The photoelectric effect is light knocking electrons out of a metal. See the threshold frequency, the equation E = hf − φ, worked examples and common mistakes." },
     tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
-    category: "physics", subtopic: "modern", stage: "university", status: "live", path: "physics/modern/photoelectric-effect/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/photoelectric-effect/" }, defaultEdition: "original"
+    category: "physics", subtopic: "modern", stage: "university", status: "live", path: "physics/modern/photoelectric-effect/", created: "2026-10-30"
   },
   {
     slug: "pressure",
@@ -1815,11 +1800,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "inverse-proportion",
-    title: { zh: "反比例函数 · 此消彼长", en: "Inverse Proportion · One Up, One Down" },
-    desc: { zh: "长方形面积不变，长越长宽越矮；乘积不变的两个量，图像是一条永远碰不到坐标轴的双曲线。", en: "A rectangle of fixed area gets shorter as it gets longer; two quantities with a constant product graph as a hyperbola that never touches the axes." },
+    title: { zh: "反比例函数：什么是成反比，公式 y = k/x、图像和例题", en: "Inversely Proportional: Meaning, Formula and Examples" },
+    desc: { zh: "两个量的乘积不变就是成反比例：y = k/x，x 变成 2 倍，y 就变成一半。用一张表和正比例对照，再拖动图像、做两道例题，学会判断什么是反比例，什么不是。", en: "Inversely proportional means the product stays constant: y = k/x, so when x doubles, y halves. Compare it with direct proportion and work through examples." },
     tags: [{ zh: "数学基础", en: "Mathematical Foundations" }],
-    category: "math", subtopic: "algebra", stage: "junior", status: "live", path: "math/algebra/inverse-proportion/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/inverse-proportion/" }
+    category: "math", subtopic: "algebra", stage: "junior", status: "live", path: "math/algebra/inverse-proportion/", created: "2026-10-30"
   },
   {
     slug: "llm-sampling",
@@ -1986,8 +1970,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "大气环流与季风 · 风从哪里来", en: "Atmospheric Circulation & Monsoons · Where Winds Come From" },
     desc: { zh: "大气环流把热带多余的热量送往两极。本页用可拖动的图讲清三圈环流、地转偏向力、信风与西风带，以及季风为什么随季节反向，附算例和常见误解。", en: "Atmospheric circulation moves heat from the tropics to the poles. See how three cells, the Coriolis effect and land–sea contrast make wind belts and monsoons." },
     tags: [{ zh: "地球与太空", en: "Earth & Space" }],
-    category: "earth", subtopic: "climate", stage: "senior", status: "live", path: "earth/climate/atmospheric-circulation/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/atmospheric-circulation/" }, defaultEdition: "original"
+    category: "earth", subtopic: "climate", stage: "senior", status: "live", path: "earth/climate/atmospheric-circulation/", created: "2026-10-30"
   },
   {
     slug: "auction-basics",
@@ -2018,16 +2001,14 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "碳循环 · 大气里的碳去了哪里", en: "The Carbon Cycle · Where the Atmosphere’s Carbon Goes" },
     desc: { zh: "碳循环是碳在大气、陆地、海洋和岩石之间的流动。本页用可操作的账本看每个碳库有多大、流量有多少，并用算例说明排放的二氧化碳去了哪里、为什么降得慢。", en: "The carbon cycle moves carbon among air, land, ocean and rock. See how big each store is, work out where emitted CO₂ ends up, and why its level falls so slowly." },
     tags: [{ zh: "地球与太空", en: "Earth & Space" }],
-    category: "earth", subtopic: "climate", stage: "senior", status: "live", path: "earth/climate/carbon-cycle/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/carbon-cycle/" }, defaultEdition: "original"
+    category: "earth", subtopic: "climate", stage: "senior", status: "live", path: "earth/climate/carbon-cycle/", created: "2026-10-30"
   },
   {
     slug: "carnot-cycle",
     title: { zh: "卡诺循环 · 热机的效率上限", en: "The Carnot Cycle · The Ceiling on Heat-Engine Efficiency" },
     desc: { zh: "卡诺循环给出两个温度之间热机效率的上限。本页在 p–V 图上走完等温与绝热四个过程，推出效率公式 1 − Tc/Th，并用例题算出热量、功和效率，附常见错误。", en: "No heat engine between two temperatures can beat the Carnot cycle. See its four steps on a P–V diagram, use the formula 1 − Tc/Th, and follow worked examples." },
     tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
-    category: "physics", subtopic: "thermal", stage: "university", status: "live", path: "physics/thermal/carnot-cycle/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/carnot-cycle/" }, defaultEdition: "original"
+    category: "physics", subtopic: "thermal", stage: "university", status: "live", path: "physics/thermal/carnot-cycle/", created: "2026-10-30"
   },
   {
     slug: "chaos-threebody",
@@ -2098,8 +2079,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "引力透镜 · 宇宙里的凸透镜", en: "Gravitational Lensing · A Cosmic Convex Lens" },
     desc: { zh: "引力透镜是把背后天体的光弯折过来的大质量天体。本页用可拖动的图看双像、弧和爱因斯坦环怎样形成，并用算例求偏折角、环的大小和透镜质量。", en: "A gravitational lens is a mass that bends light from something behind it. Watch double images, arcs and rings form, then calculate ring size and lens mass." },
     tags: [{ zh: "地球与太空", en: "Earth & Space" }],
-    category: "earth", subtopic: "astronomy", stage: "university", status: "live", path: "earth/astronomy/gravitational-lensing/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/gravitational-lensing/" }, defaultEdition: "original"
+    category: "earth", subtopic: "astronomy", stage: "university", status: "live", path: "earth/astronomy/gravitational-lensing/", created: "2026-10-30"
   },
   {
     slug: "gravity-orbits",
@@ -2167,11 +2147,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "poisson-process",
-    title: { zh: "泊松过程 · 随机到达的规律", en: "The Poisson Process · The Pattern in Random Arrivals" },
-    desc: { zh: "放射性计数、排队来人：事件随机到达，却有精确的统计规律——间隔是指数分布，窗口里的个数是泊松分布。", en: "Radioactive counts, people joining a queue: arrivals are random yet follow exact statistics — gaps are exponential, counts per window are Poisson." },
+    title: { zh: "泊松过程：定义、公式和算例", en: "Poisson Process: Definition, Formulas and Worked Examples" },
+    desc: { zh: "泊松过程描述以稳定平均速率随机发生的事件。本页给出定义、公式表和三组算例，说明它和泊松分布、泊松抽样的区别，并可动手模拟。", en: "A Poisson process models events that arrive at random at a steady average rate. See the formulas, work through examples, and how Poisson sampling differs." },
     tags: [{ zh: "概率与统计", en: "Probability & Statistics" }],
-    category: "probability", subtopic: "stochastic", stage: "university", status: "live", path: "probability/stochastic/poisson-process/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/poisson-process/" }
+    category: "probability", subtopic: "stochastic", stage: "university", status: "live", path: "probability/stochastic/poisson-process/", created: "2026-10-30"
   },
   {
     slug: "prisoners-dilemma",
@@ -2266,8 +2245,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "立体几何 · 转一转，再切一刀", en: "Solid Geometry · Turn It, Then Cut It" },
     desc: { zh: "立体几何研究三维图形。本页给出七种常见立体的体积和表面积公式，附逐步算例，再让你亲手转动、切开和展开一个立方体。", en: "Solid geometry studies 3D shapes. Get the volume and surface area formulas for seven solids, follow worked examples, then turn, slice and unfold a cube." },
     tags: [{ zh: "数学基础", en: "Mathematical Foundations" }],
-    category: "math", subtopic: "geometry", stage: "junior", status: "live", path: "math/geometry/solid-geometry/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/solid-geometry/" }
+    category: "math", subtopic: "geometry", stage: "junior", status: "live", path: "math/geometry/solid-geometry/", created: "2026-10-30"
   },
   {
     slug: "sound-waves",
@@ -2330,8 +2308,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "利率与债券 · 利率升为什么债价跌", en: "Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise" },
     desc: { zh: "债券是一串未来现金流，利率升了、折现重了，老债券就必须降价才卖得掉。", en: "A bond is a stream of future cash; when rates rise, discounting gets heavier, so an old bond must drop in price to sell." },
     tags: [{ zh: "投资", en: "Investment" }],
-    category: "investment", subtopic: "rates", stage: "senior", status: "live", path: "investment/rates/interest-rates-bonds/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/interest-rates-bonds/" }
+    category: "investment", subtopic: "rates", stage: "senior", status: "live", path: "investment/rates/interest-rates-bonds/", created: "2026-10-30"
   },
   {
     slug: "atlas-investment",
@@ -3091,8 +3068,8 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "how-habits-form",
-    title: { zh: "习惯是怎么养成的，又为什么那么难改", en: "How Habits Form, and Why They're Hard to Break" },
-    desc: { zh: "一进门就摸手机，一坐下就想吃零食，下定决心的事过两周又回到老样子。这篇从心理学对习惯的定义讲起：习惯是情境触发的自动反应，和“想要什么”是两套系统；再看大脑里纹状体和多巴胺做了什么，养成一个习惯到底要多少天，不确定的奖励为什么最黏人，换个环境为什么最容易改，摩擦和“如果—那么”计划有多大用；然后看哪些流行说法站不住，健康和孩子的作息里习惯怎样起作用，以及研究的前沿。六个可以动手的模型。", en: "You walk in and reach for your phone, sit down and reach for a snack, and two weeks after a resolution you are back where you started. This essay starts from how psychology defines a habit: an automatic response triggered by a setting, run by a different system from \"what I want\". Then what the striatum and dopamine do, how many days a habit really takes, why unpredictable rewards stick hardest, why a change of setting is the easiest time to change, and how much friction and if-then plans help; then which popular claims fail, how habits work in health and in children's routines, and the research frontier. Six hands-on models." },
+    title: { zh: "习惯养成：习惯是怎么形成的，要多少天，为什么难改", en: "Habit Formation: How Habits Form, and How Long It Takes" },
+    desc: { zh: "习惯养成（habit formation）是在同一情境里反复做一件事，直到情境本身就能引出动作。本文讲清要多少天、大脑里发生了什么、为什么难改，以及怎样改掉一个习惯，附六个可以动手的模型。", en: "Habit formation means repeating an action in one setting until the setting triggers it. How many days it takes, what the brain does, and how to break a habit." },
     tags: [{ zh: "习惯", en: "Habits" }, { zh: "行为改变", en: "Behaviour Change" }, { zh: "学习心理学", en: "Psychology of Learning" }, { zh: "长文", en: "Long-form Essay" }],
     category: "psychology", subtopic: "behaviour", stage: "senior", status: "live", path: "psychology/behaviour/how-habits-form/", created: "2026-12-10"
   },

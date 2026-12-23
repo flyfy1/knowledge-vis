@@ -7,6 +7,10 @@
    "from": "enzymes",
    "links": [
     {
+     "from": "step0",
+     "to": "step3"
+    },
+    {
      "from": "step5",
      "to": "step3"
     }
@@ -18,6 +22,15 @@
     {
      "from": "step5",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "chemical-equilibrium",
+   "links": [
+    {
+     "from": "step3",
+     "to": "step2"
     }
    ]
   },

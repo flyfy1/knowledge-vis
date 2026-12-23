@@ -327,7 +327,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../../../food/cooking/why-cooking-times-vary/#ch1\">该文第 1 章</a> → <a href=\"#ch5\">本页第 5 章</a>、<a href=\"#ch1\">本页第 1 章</a>；<a href=\"../../../food/cooking/why-cooking-times-vary/#ch7\">该文第 7 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.3": "<a href=\"../../../physics/thermal/carnot-cycle/\">卡诺循环 · 热机的效率上限</a>：<a href=\"../../../physics/thermal/carnot-cycle/#step7\">该课第 7 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/frozen-bubble/\">冰冻肥皂泡 · 水膜里的结晶</a>",
+  "site.rel.1": "<a href=\"../../../physics/thermal/frozen-bubble/\">冰冻泡泡怎么做，为什么会结出冰花</a>",
   "site.rel.2": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">原子为什么会粘在一起</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/particles-states/\">粒子与物态 · 热闹程度即温度</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/pressure/\">压强</a>",

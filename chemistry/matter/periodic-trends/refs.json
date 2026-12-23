@@ -1,8 +1,42 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "periodic-trends",
- "refs": [],
+ "refs": [
+  {
+   "from": "fa1",
+   "to": "atomic-structure",
+   "anchor": "step2"
+  },
+  {
+   "from": "fa5",
+   "to": "why-atoms-stick-together",
+   "anchor": "ch4"
+  },
+  {
+   "from": "fa5",
+   "to": "molecular-shapes",
+   "anchor": "step4"
+  }
+ ],
  "backlinks": [
+  {
+   "from": "atomic-structure",
+   "links": [
+    {
+     "from": "step3",
+     "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "molecular-shapes",
+   "links": [
+    {
+     "from": "step4",
+     "to": "step0"
+    }
+   ]
+  },
   {
    "from": "why-atoms-stick-together",
    "links": [

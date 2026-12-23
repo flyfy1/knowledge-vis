@@ -52,7 +52,7 @@ function pushResponse(sim,control,window=C.pushWindow){
 }
 function windowedRates(sim,n=C.rateWindow){const out=[];let sf=0,sr=0;sim.rates.forEach((x,i)=>{sf+=x.f;sr+=x.r;if(i>=n){sf-=sim.rates[i-n].f;sr-=sim.rates[i-n].r;}const k=Math.min(n,i+1);out.push({f:sf/k,r:sr/k});});return out;}
 function formatPct(x){return (x*100).toFixed(1)+'%';}
-function fitCanvas(canvas){const dpr=Math.min(3,window.devicePixelRatio||1),w=Math.max(1,canvas.clientWidth),h=Number(canvas.getAttribute('height')||300);canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);const ctx=canvas.getContext('2d');ctx.setTransform(dpr,0,0,dpr,0,0);return {ctx,w,h};}
+function fitCanvas(canvas){const dpr=Math.min(3,window.devicePixelRatio||1),w=Math.max(1,canvas.clientWidth),h=Number((canvas.dataset.cssH || (canvas.dataset.cssH = canvas.getAttribute('height') || ''))||300);canvas.style.height=h+'px';canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);const ctx=canvas.getContext('2d');ctx.setTransform(dpr,0,0,dpr,0,0);return {ctx,w,h};}
 // Legend laid out by measured text width (works for both languages).
 function legend(ctx,items,x,y){ctx.font='12px system-ui';items.forEach(it=>{ctx.fillStyle=it.color;ctx.fillRect(x,y-8,8,8);ctx.fillStyle='#9cabbc';ctx.fillText(it.label,x+12,y);x+=12+ctx.measureText(it.label).width+16;});}
 // Line chart. series: [{values,color,dash}], upto: last frame drawn (growing curve), marks: vertical frame markers.
@@ -75,14 +75,25 @@ function drawCounts(sim,canvas,opts={}){
 function drawParticles(sim,canvas,frame){
   const {ctx,w,h}=fitCanvas(canvas);ctx.clearRect(0,0,w,h);ctx.fillStyle='#111a25';ctx.fillRect(0,0,w,h);
   const fi=Math.min(frame,sim.counts.length-1),c=sim.counts[fi],state=sim.states[fi],flipped=new Set(sim.flips[fi]),total=state.length;
-  const cols=Math.max(8,Math.floor(Math.sqrt(total*w/Math.max(h,1)))),rows=Math.ceil(total/cols),gap=Math.min(28,(w-30)/cols),gy=Math.min(28,(h-36)/rows),radius=Math.max(4,Math.min(8,gap*.28));
+  const cols=Math.max(8,Math.floor(Math.sqrt(total*w/Math.max(h,1)))),rows=Math.ceil(total/cols),gap=Math.min(28,(w-30)/cols),gy=Math.min(28,(h-(w<380?76:58))/Math.max(1,rows-1)),radius=Math.max(4,Math.min(8,gap*.28));
   for(let i=0;i<total;i++){const x=15+(i%cols)*gap,y=24+Math.floor(i/cols)*gy;ctx.fillStyle=state[i]?'#ffb454':'#67d7f9';ctx.beginPath();ctx.arc(x,y,radius,0,Math.PI*2);ctx.fill();if(flipped.has(i)){ctx.strokeStyle='#fff';ctx.lineWidth=2;ctx.beginPath();ctx.arc(x,y,radius+3,0,Math.PI*2);ctx.stroke();}}
   ctx.fillStyle='#9cabbc';ctx.font='12px system-ui';ctx.fillText(`${t('countA')}: ${c.a}   ${t('countB')}: ${c.b}   ${t('convertedNow')}: ${flipped.size}   ${t('currentFrame')}: ${fi}`,12,h-10);return c;
 }
 const TEMPS={cool:-1,normal:0,warm:1};
 let s0,s0Frame=0,s0Reveal=false,s0Bet=null,s1,s1Playing=true,s1Rates=false,s1Initial='pure',s1Frame=0,s2,s2Control,s2Injected=false,s3Temp='normal',s3Runs,s4No,s4Yes;
 function s1Sim(){return simulate({seed:C.seed1,initialA:s1Initial==='pure'?C.chartParticles:Math.round(C.chartParticles/4)});}
+// One particle's history (step 0): its state in every frame so far. Shown only after the bet, so it does not give the answer away.
+const TRACK=17;
+function trackStats(sim,id,upto){let k=0;for(let i=1;i<=upto;i++)if(sim.states[i][id]!==sim.states[i-1][id])k++;const b=sim.counts.slice(0,upto+1).map(x=>x.b);return {switches:k,state:sim.states[upto][id],lo:Math.min(...b),hi:Math.max(...b)};}
+function renderTrack(){
+  const {ctx,w,h}=fitCanvas(document.getElementById('s0-track')),el=document.getElementById('s0-track-ro'),n=s0.counts.length,pad=12,bw=(w-pad*2)/n;
+  ctx.fillStyle='#111a25';ctx.fillRect(0,0,w,h);ctx.fillStyle='#1c2939';ctx.fillRect(pad,14,w-pad*2,h-28);
+  if(!s0Reveal){el.textContent=t('trackWait');return;}
+  for(let i=0;i<=s0Frame;i++){ctx.fillStyle=s0.states[i][TRACK]?'#ffb454':'#67d7f9';ctx.fillRect(pad+i*bw,14,bw+.6,h-28);}
+  const q=trackStats(s0,TRACK,s0Frame);el.textContent=t('trackRo',{f:s0Frame,k:q.switches,s:q.state?'B':'A',lo:q.lo,hi:q.hi});
+}
 function render0(){
+  renderTrack();
   drawParticles(s0,document.getElementById('s0-canvas'),s0Frame);const el=document.getElementById('s0-ro');
   if(!s0Reveal){el.innerHTML=`<b>${t('guessPrompt')}</b>`;return;}
   const ev=summarize(s0,s0Frame).events,verdict=s0Bet==='moving'?t('trueGuess'):s0Bet==='stopped'?t('falseGuess'):t('dynamic');
@@ -139,5 +150,5 @@ document.addEventListener('DOMContentLoaded',()=>{
   add.value='16';document.getElementById('s2-add-val').textContent='16';
   reset();applyLang(getLang());setInterval(tick,160);window.addEventListener('resize',renderAll);
 });
-window.CHEMICAL_EQUILIBRIUM={C,clamp,uniform,probabilities,simulate,movingAverage,summarize,firstFlatFrame,balanceFrame,pushResponse,windowedRates};
+window.CHEMICAL_EQUILIBRIUM={C,clamp,uniform,probabilities,simulate,movingAverage,summarize,firstFlatFrame,balanceFrame,pushResponse,windowedRates,trackStats,TRACK};
 })();

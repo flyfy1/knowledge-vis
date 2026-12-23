@@ -5,13 +5,13 @@
       "developer": "Claude Code",
       "edition": "claude-atlas-knowledge-search-20261111",
       "kind": "revised",
-      "sourceRevision": "1ef6c3b980a6448434e5028248838f33efc7f1f9",
+      "sourceRevision": "d15b1720dcecfb0baeb100bbe93193bce157dc7d",
       "scope": {
         "zh": "并入供电与网卡两篇长文的 26 个章节概念与 38 条关系；并入 SIMD 与浮点一篇长文的 13 个章节概念与 21 条关系",
         "en": "adds 26 chapter concepts and 38 relations from the power and NIC essays; adds 13 chapter concepts and 21 relations from the SIMD and floating-point essay"
       },
       "originalAuthorship": "not asserted; prior contributions retained",
-      "previousSourceRevision": "3539c70a30ae329dc2b1af6855529299415cd133"
+      "previousSourceRevision": "1ef6c3b980a6448434e5028248838f33efc7f1f9"
     },
     "complex-numbers": {
       "developer": "Codex",
@@ -45,14 +45,14 @@
       "developer": "Codex",
       "edition": "codex-20261026",
       "kind": "revised",
-      "sourceRevision": "88654398b17a6b4710849eac790c5da77d34a89c",
+      "sourceRevision": "9afb286a2dc5ab870d556c68543ba7288350305a",
       "scope": {
         "zh": "共振、频率响应与稳态边界说明",
         "en": "Resonance, frequency response and steady-state boundaries"
       },
       "originalAuthorship": "not asserted; prior contributions retained",
       "path": "signal/systems/frequency-response/index.html",
-      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "previousSourceRevision": "fb580dc3de868b48a73a6dc1d2333c8e6bea5103",
       "provenanceEvidence": "specs/reviews/frequency-response-search-rewrite-20261223.md",
       "model": "model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6",
       "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"
@@ -131,15 +131,17 @@
       "developer": "Codex",
       "edition": "codex-20261026",
       "kind": "revised",
-      "sourceRevision": "cee87945439930aeacbefeb819c3ac079eb6e77c",
+      "sourceRevision": "1ad4f50d9cb39d0bfc90e065b13f7c2e9656798d",
       "scope": {
         "zh": "法线角度、折射和全反射边界",
         "en": "Angles to the normal, refraction and total-reflection boundaries"
       },
       "originalAuthorship": "not asserted; prior contributions retained",
       "path": "physics/optics/reflection-refraction/index.html",
-      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
-      "provenanceEvidence": "specs/reviews/lesson-string-table-fixes-20261116.md"
+      "previousSourceRevision": "9c4f343bdb265dcdcdd80f83ab39fe74de45247b",
+      "provenanceEvidence": "specs/reviews/reflection-refraction-search-rewrite-20261223.md",
+      "model": "model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6",
+      "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"
     },
     "sampling": {
       "developer": "Codex",
@@ -216,15 +218,15 @@
       "developer": "Codex",
       "edition": "codex-teaching-20261026",
       "kind": "revised",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "77ed641a6a07f1ea5bf41a0bad7f4fa2f551ceac",
       "scope": {
         "zh": "从观察到结冰机制的教学顺序、研究背景与手机对比",
         "en": "Observation-first teaching sequence, research context and mobile comparison"
       },
       "originalAuthorship": "Codex implementation in1d90150c retained; this source records the teaching revision",
-      "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md",
+      "provenanceEvidence": "specs/reviews/frozen-bubble-search-rewrite-20261223.md",
       "path": "physics/thermal/frozen-bubble/index.html",
-      "previousSourceRevision": "4bf835291778b33a14d89968c3267a2307b0cdcf"
+      "previousSourceRevision": "38d835a2161b06d9a8c6b0aa3a83ac57483c4db9"
     },
     "power-converters": {
       "developer": "Codex",
@@ -258,15 +260,15 @@
       "developer": "Claude Code",
       "edition": "claude-atlas-galaxy-knowledge-search-20261111",
       "kind": "revised",
-      "sourceRevision": "1ef6c3b980a6448434e5028248838f33efc7f1f9",
+      "sourceRevision": "0d9de521b301a80effad729b680778b7cb5c21a6",
       "scope": {
-        "zh": "保留既有三维知识星图；标题与说明改为通用知识地图；共享图谱并入另外 66 个课程页的概念，以及十三篇长文、存储系列五篇长文、总线系列五篇长文、体系结构系列十二篇长文与《稀缺会搬家》的章节概念",
-        "en": "Retains the 3D galaxy; title and descriptions reframed for the general knowledge atlas; its shared graph adds concepts for 66 more lesson pages and the chapter concepts of thirteen long-form essays, of the five storage-series essays, of the five bus-series essays, of the twelve architecture-series essays and of Scarcity Moves"
+        "zh": "分步载入：先显示各主题的星云，打开主题后再载入它的概念、页面与联系；位置改在构建时算好。保留 Codex 的三维星图、路径追踪、手势与列表",
+        "en": "Loads in steps: the subject nebulae first, then a subject's concepts, pages and connections when it is opened; positions are computed at build time. Keeps Codex's 3D galaxy, path tracing, gestures and lists"
       },
       "originalAuthorship": "existing atlas contributions retained; galaxy presentation developed with Codex",
       "path": "atlas/galaxy.html",
       "integrationRevision": "cb457b914170078cb61f96eb6377b35ab68fd0a1",
-      "previousSourceRevision": "3539c70a30ae329dc2b1af6855529299415cd133"
+      "previousSourceRevision": "712342775cee36e4a0bcf54e1e2e12fe2317eb58"
     },
     "leetcode/42": {
       "developer": "Codex",
@@ -331,7 +333,7 @@
       "developer": "Codex",
       "edition": "codex-interference-phase-20261026",
       "kind": "revised",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "48f8a5b10605a146d327c924fda77e401dd9ffd9",
       "originalSourceRevision": "29b73a166cf152cd680ec488c3e228449d17ea75",
       "scope": {
         "zh": "连续相位、近抵消判定及图谱连接",
@@ -339,8 +341,10 @@
       },
       "retainedContributions": "Original844643ca commit credits Alberto/Muse; original course, yAt/ySum and other contributors retained; no original Codex authorship asserted",
       "path": "physics/waves/interference/index.html",
-      "previousSourceRevision": "342d2474f6d7f2adc6d0817d90f95192a8bf3f65",
-      "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
+      "previousSourceRevision": "2d0845e23029698885752ef3732660f0fc95fd65",
+      "provenanceEvidence": "specs/reviews/interference-search-rewrite-20261223.md",
+      "model": "model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6",
+      "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"
     },
     "standing-wave": {
       "developer": "Codex",
@@ -420,7 +424,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-vowel-space-20261108",
       "kind": "original",
-      "sourceRevision": "2450f3665cc94a2b4657c226cb43c649b2a72d01",
+      "sourceRevision": "d58c2b87c925f0a7c132593f4f03915220f1616e",
       "scope": {
         "zh": "整课从零编写：基频与共振峰、F1–F2 元音平面、三组说话人与说话人归一化",
         "en": "Whole lesson written from scratch: F0 and formants, the F1–F2 vowel plane, three speaker groups and speaker normalisation"
@@ -428,7 +432,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); independently reviewed 2026-11-09 by a separate Claude Code session (same model), see specs/reviews/claude-pages-review-20261109.md; cross-model review pending",
       "path": "language/phonology/vowel-space/index.html",
       "originalSourceRevision": "0b10e5531f5804abfccf9a7e52904693c7ee0e81",
-      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b"
+      "previousSourceRevision": "3e819da0362a4b5c232d1ba53b7a514ae03132b7"
     },
     "population-ecology": {
       "developer": "Codex",
@@ -448,7 +452,7 @@
       "developer": "Alberto (Muse)",
       "edition": "muse-linear-transform-20261029",
       "kind": "original",
-      "sourceRevision": "8700a9b5488eb8e8127b2d11de92c2e29b8763ee",
+      "sourceRevision": "648f262bacac94aac38448797d0c332d1eb4a03f",
       "scope": {
         "zh": "从零写出二维线性变换课：网格变形、基向量记账、行列式读面积、可逆与坍缩、组合顺序",
         "en": "Wrote the 2D linear-map lesson from scratch: grid deformation, basis bookkeeping, determinant as area, invertible vs collapsed maps, composition order"
@@ -456,7 +460,7 @@
       "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md",
       "path": "math/linear-algebra/linear-transform/index.html",
       "originalSourceRevision": "fec9407f4127c63c9c5ec4753537cbc277e9852c",
-      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "previousSourceRevision": "80f2b49e6bc049da3f5103ea866fc83c8aa91f29",
       "model": "model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6",
       "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"
     },
@@ -541,20 +545,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/intervals-fences/index.html",
-      "originalSourceRevision": "d912bd406fdcb0e180260848d745b4928fd64ff6",
-      "previousSourceRevision": "d912bd406fdcb0e180260848d745b4928fd64ff6"
-    },
-    "cc-inverse-proportion": {
-      "developer": "Claude Code",
-      "edition": "claude-code-inverse-proportion-20261109",
-      "kind": "original",
-      "sourceRevision": "8e5f9286db9edadb54b1ebc5afb859699b5befd7",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《反比例函数 · 此消彼长》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Inverse Proportion · One Up, One Down"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/inverse-proportion/index.html",
       "originalSourceRevision": "d912bd406fdcb0e180260848d745b4928fd64ff6",
       "previousSourceRevision": "d912bd406fdcb0e180260848d745b4928fd64ff6"
     },
@@ -852,20 +842,6 @@
       "originalSourceRevision": "43d8a84d7455dc0904a92ee137d376f2beeaf04c",
       "previousSourceRevision": "43d8a84d7455dc0904a92ee137d376f2beeaf04c"
     },
-    "cc-linear-transform": {
-      "developer": "Claude Code",
-      "edition": "claude-code-linear-transform-20261109",
-      "kind": "original",
-      "sourceRevision": "8e5f9286db9edadb54b1ebc5afb859699b5befd7",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《二维线性变换 · 矩阵如何挪动平面》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson 2D Linear Transformations · How Matrices Move the Plane"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/linear-transform/index.html",
-      "originalSourceRevision": "43d8a84d7455dc0904a92ee137d376f2beeaf04c",
-      "previousSourceRevision": "43d8a84d7455dc0904a92ee137d376f2beeaf04c"
-    },
     "cc-mandelbrot": {
       "developer": "Claude Code",
       "edition": "claude-code-mandelbrot-20261109",
@@ -1146,20 +1122,6 @@
       "originalSourceRevision": "303209d17c00aa7ca2061396a294d9c633acdbe8",
       "previousSourceRevision": "303209d17c00aa7ca2061396a294d9c633acdbe8"
     },
-    "cc-solid-geometry": {
-      "developer": "Claude Code",
-      "edition": "claude-code-solid-geometry-20261109",
-      "kind": "original",
-      "sourceRevision": "8e5f9286db9edadb54b1ebc5afb859699b5befd7",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《立体几何 · 转一转，再切一刀》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Solid Geometry · Turn It, Then Cut It"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/solid-geometry/index.html",
-      "originalSourceRevision": "303209d17c00aa7ca2061396a294d9c633acdbe8",
-      "previousSourceRevision": "303209d17c00aa7ca2061396a294d9c633acdbe8"
-    },
     "cc-velocity-vt": {
       "developer": "Claude Code",
       "edition": "claude-code-velocity-vt-20261109",
@@ -1171,20 +1133,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/velocity-vt/index.html",
-      "originalSourceRevision": "519134fa2064e29e6d6420100281be26effb7975",
-      "previousSourceRevision": "519134fa2064e29e6d6420100281be26effb7975"
-    },
-    "cc-frozen-bubble": {
-      "developer": "Claude Code",
-      "edition": "claude-code-frozen-bubble-20261109",
-      "kind": "original",
-      "sourceRevision": "8e5f9286db9edadb54b1ebc5afb859699b5befd7",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《冰冻肥皂泡 · 水膜里的结晶》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Frozen Soap Bubbles · Ice in a Thin Film"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/frozen-bubble/index.html",
       "originalSourceRevision": "519134fa2064e29e6d6420100281be26effb7975",
       "previousSourceRevision": "519134fa2064e29e6d6420100281be26effb7975"
     },
@@ -1202,18 +1150,6 @@
       "originalSourceRevision": "519134fa2064e29e6d6420100281be26effb7975",
       "previousSourceRevision": "519134fa2064e29e6d6420100281be26effb7975"
     },
-    "cc-reflection-refraction": {
-      "developer": "Claude Code",
-      "edition": "claude-code-reflection-refraction-20261109",
-      "kind": "original",
-      "sourceRevision": "a68a6d1c11cc009842281a22d936d82e9ef2c1ed",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《光的反射与折射 · 拐弯的规矩》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Reflection & Refraction · How Light Bends"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/reflection-refraction/index.html"
-    },
     "cc-lens": {
       "developer": "Claude Code",
       "edition": "claude-code-lens-20261109",
@@ -1225,18 +1161,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/lens/index.html"
-    },
-    "cc-interference": {
-      "developer": "Claude Code",
-      "edition": "claude-code-interference-20261109",
-      "kind": "original",
-      "sourceRevision": "a68a6d1c11cc009842281a22d936d82e9ef2c1ed",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《波的干涉 · 闹与静的图样》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Interference · A Pattern of Loud and Still"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/interference/index.html"
     },
     "cc-momentum-collision": {
       "developer": "Claude Code",
@@ -1309,18 +1233,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/blackbody-radiation/index.html"
-    },
-    "cc-circle-angles": {
-      "developer": "Claude Code",
-      "edition": "claude-code-circle-angles-20261109",
-      "kind": "original",
-      "sourceRevision": "c498ba083dc71a84a0561246d41423eecbf9d828",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《圆周角 · 为什么恰好是一半》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Inscribed Angles · Why Exactly Half"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/circle-angles/index.html"
     },
     "cc-complex-numbers": {
       "developer": "Claude Code",
@@ -1453,18 +1365,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/magnetic-force/index.html"
-    },
-    "cc-photoelectric-effect": {
-      "developer": "Claude Code",
-      "edition": "claude-code-photoelectric-effect-20261109",
-      "kind": "original",
-      "sourceRevision": "47a71f3a512974b97a3a1b82cbe894903c36112a",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《光电效应 · 光是一份一份的》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson The Photoelectric Effect · Light Comes in Packets"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/photoelectric-effect/index.html"
     },
     "cc-pressure": {
       "developer": "Claude Code",
@@ -1706,18 +1606,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/series-parallel/index.html"
     },
-    "cc-carnot-cycle": {
-      "developer": "Claude Code",
-      "edition": "claude-code-carnot-cycle-20261109",
-      "kind": "original",
-      "sourceRevision": "514a978a151ca33868743dcf301c7c006ea5b677",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《卡诺循环 · 热机的效率上限》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson The Carnot Cycle · The Ceiling on Heat-Engine Efficiency"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/carnot-cycle/index.html"
-    },
     "cc-sound-vibration": {
       "developer": "Claude Code",
       "edition": "claude-code-sound-vibration-20261109",
@@ -1753,18 +1641,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/lti-systems/index.html"
-    },
-    "cc-frequency-response": {
-      "developer": "Claude Code",
-      "edition": "claude-code-frequency-response-20261109",
-      "kind": "original",
-      "sourceRevision": "a7b874eb96bdfb8205f45316a5b147067f1ca019",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《频率响应与滤波 · 按频率挑食的盒子》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Frequency Response & Filters · A Box That Eats by Frequency"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/frequency-response/index.html"
     },
     "cc-modulation": {
       "developer": "Claude Code",
@@ -1861,18 +1737,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/bayes-diagnostics/index.html"
-    },
-    "cc-genetics-probability": {
-      "developer": "Claude Code",
-      "edition": "claude-code-genetics-probability-20261109",
-      "kind": "original",
-      "sourceRevision": "185f4c6a52e867c5f0cc3231501f4e24a6b861cc",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《遗传与概率 · 从配子到表型》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Genetics & Probability · From Gametes to Phenotypes"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/genetics-probability/index.html"
     },
     "cc-probability-distribution": {
       "developer": "Claude Code",
@@ -2066,18 +1930,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/distributed-systems/index.html"
     },
-    "cc-poisson-process": {
-      "developer": "Claude Code",
-      "edition": "claude-code-poisson-process-20261109",
-      "kind": "original",
-      "sourceRevision": "678329f6111d1cb83c54d1d6aa6a3f6113673a68",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《泊松过程 · 随机到达的规律》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson The Poisson Process · The Pattern in Random Arrivals"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/poisson-process/index.html"
-    },
     "cc-regression-correlation": {
       "developer": "Claude Code",
       "edition": "claude-code-regression-correlation-20261109",
@@ -2197,18 +2049,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/mass-conservation/index.html"
-    },
-    "cc-chemical-equilibrium": {
-      "developer": "Claude Code",
-      "edition": "claude-code-chemical-equilibrium-20261109",
-      "kind": "original",
-      "sourceRevision": "8ad591fc900164db571776b7e1112108512c538b",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《化学平衡 · 人数不变，人还在跑》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Chemical Equilibrium · Still Moving at Balance"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/chemical-equilibrium/index.html"
     },
     "cc-recursion-divide": {
       "developer": "Claude Code",
@@ -2366,30 +2206,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/molecular-shapes/index.html"
     },
-    "cc-molecules-atoms": {
-      "developer": "Claude Code",
-      "edition": "claude-code-molecules-atoms-20261109",
-      "kind": "original",
-      "sourceRevision": "fb22e334b44c8217197772242fa7e5149c59c50f",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《分子与原子》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Molecules & Atoms"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/molecules-atoms/index.html"
-    },
-    "cc-periodic-trends": {
-      "developer": "Claude Code",
-      "edition": "claude-code-periodic-trends-20261109",
-      "kind": "original",
-      "sourceRevision": "fb22e334b44c8217197772242fa7e5149c59c50f",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《元素周期律 · 周期表上的渐变》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Periodic Trends · Gradients Across the Periodic Table"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/periodic-trends/index.html"
-    },
     "cc-acid-base-equilibrium": {
       "developer": "Claude Code",
       "edition": "claude-code-acid-base-equilibrium-20261109",
@@ -2413,18 +2229,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/reaction-rates/index.html"
-    },
-    "cc-buffer-capacity": {
-      "developer": "Claude Code",
-      "edition": "claude-code-buffer-capacity-20261109",
-      "kind": "original",
-      "sourceRevision": "1cb86a75716c542eb10ddd05ce0d29c4721808a3",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《缓冲溶液 · 把 pH 稳住》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Buffer Capacity · Holding pH Steady"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/buffer-capacity/index.html"
     },
     "cc-ph-scale": {
       "developer": "Claude Code",
@@ -2474,18 +2278,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/kepler-orbits/index.html"
     },
-    "cc-plate-tectonics": {
-      "developer": "Claude Code",
-      "edition": "claude-code-plate-tectonics-20261109",
-      "kind": "original",
-      "sourceRevision": "51e9f8bf8f92b58cc94540bfc552913d3b6d9192",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《板块构造 · 边界如何留下证据》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Plate Tectonics · How Boundaries Leave Evidence"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/plate-tectonics/index.html"
-    },
     "cc-climate-energy": {
       "developer": "Claude Code",
       "edition": "claude-code-climate-energy-20261109",
@@ -2521,18 +2313,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/cosmology-expansion/index.html"
-    },
-    "cc-contour-lines": {
-      "developer": "Claude Code",
-      "edition": "claude-code-contour-lines-20261109",
-      "kind": "original",
-      "sourceRevision": "c2d1cb6d17f789db33eef409d39c0b0b7a718899",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《等高线》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Contour Lines"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/contour-lines/index.html"
     },
     "cc-latitude-longitude": {
       "developer": "Claude Code",
@@ -2582,42 +2362,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/water-cycle/index.html"
     },
-    "cc-atmospheric-circulation": {
-      "developer": "Claude Code",
-      "edition": "claude-code-atmospheric-circulation-20261109",
-      "kind": "original",
-      "sourceRevision": "9adce07a6094aa2469473ea0fc77a4727b8dc23b",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《大气环流与季风 · 风从哪里来》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Atmospheric Circulation & Monsoons · Where Winds Come From"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/atmospheric-circulation/index.html"
-    },
-    "cc-carbon-cycle": {
-      "developer": "Claude Code",
-      "edition": "claude-code-carbon-cycle-20261109",
-      "kind": "original",
-      "sourceRevision": "9adce07a6094aa2469473ea0fc77a4727b8dc23b",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《碳循环 · 大气里的碳去了哪里》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson The Carbon Cycle · Where the Atmosphere’s Carbon Goes"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/carbon-cycle/index.html"
-    },
-    "cc-gravitational-lensing": {
-      "developer": "Claude Code",
-      "edition": "claude-code-gravitational-lensing-20261109",
-      "kind": "original",
-      "sourceRevision": "b671cf3df6062cd1c087e9497080adf9119b484e",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《引力透镜 · 宇宙里的凸透镜》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Gravitational Lensing · A Cosmic Convex Lens"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/gravitational-lensing/index.html"
-    },
     "cc-gravity-orbits": {
       "developer": "Claude Code",
       "edition": "claude-code-gravity-orbits-20261109",
@@ -2665,18 +2409,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/energy-pyramid/index.html"
-    },
-    "cc-enzymes": {
-      "developer": "Claude Code",
-      "edition": "claude-code-enzymes-20261109",
-      "kind": "original",
-      "sourceRevision": "aa68be23df92debf40ad034a66b1d2e7b827d3ea",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《酶 · 生物体内的催化剂》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Enzymes · Catalysts of the Living World"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/enzymes/index.html"
     },
     "cc-cell-structure": {
       "developer": "Claude Code",
@@ -2785,18 +2517,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/blood-circulation/index.html"
-    },
-    "cc-interest-rates-bonds": {
-      "developer": "Claude Code",
-      "edition": "claude-code-interest-rates-bonds-20261109",
-      "kind": "original",
-      "sourceRevision": "dada10b8f5f316890832ce30a0bb1154a75d9e9c",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《利率与债券 · 利率升为什么债价跌》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/interest-rates-bonds/index.html"
     },
     "cc-food-web": {
       "developer": "Claude Code",
@@ -3462,7 +3182,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-the-os-talks-to-hardware-20261115",
       "kind": "original",
-      "sourceRevision": "9a470caf2cbab9074d88816d56817f5a915d3eda",
+      "sourceRevision": "22bc959ae5037d9bdefae965403126588ed3911f",
       "scope": {
         "zh": "整篇长文从零编写：特权级、系统调用与它的代价、设备寄存器（MMIO 与端口 I/O）、中断走过的路、中断与轮询和 NAPI、DMA 与描述符环、IOMMU、驱动怎么认出设备、一次 read() 穿过的每一层、epoll 与 io_uring、绕开内核、操作系统与硬件的前沿",
         "en": "Whole essay written from scratch: privilege levels, system calls and their cost, device registers (MMIO and port I/O), the path of an interrupt, interrupts, polling and NAPI, DMA and descriptor rings, the IOMMU, how drivers find devices, every layer of one read(), epoll and io_uring, kernel bypass, the OS-and-hardware frontier"
@@ -3470,7 +3190,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-15 by a separate Claude Code session (same model), see the page BRIEF.md and specs/reviews/how-the-os-talks-to-hardware-review-20261115.md; cross-model review pending",
       "path": "computing/systems/how-the-os-talks-to-hardware/index.html",
       "originalSourceRevision": "20a942e2f71f7b831c9f3843c8362a004b8558a3",
-      "previousSourceRevision": "c3cef443bee88cb580a52b84e8efa8466f3d1f20"
+      "previousSourceRevision": "9a470caf2cbab9074d88816d56817f5a915d3eda"
     },
     "how-pixels-reach-a-screen": {
       "developer": "Claude Code",
@@ -3545,14 +3265,14 @@
       "developer": "Claude Code",
       "edition": "claude-code-acid-base-equilibrium-20261117",
       "kind": "original",
-      "sourceRevision": "06000bd8296064e342d234cd746bf59cda244058",
+      "sourceRevision": "ffb64e6c5fe3168af99a9eef438e8a71235002fb",
       "scope": {
         "zh": "整课由 claude-opus-5-5 从零编写（2026-11-09 写在 variants/claude-code/acid-base-equilibrium/），2026-11-17 起取代本地址上的原版",
         "en": "Whole lesson written from scratch by claude-opus-5-5 (in variants/claude-code/acid-base-equilibrium/ on 2026-11-09); since 2026-11-17 it replaces the earlier lesson at this address"
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition in 1cb86a75716c542eb10ddd05ce0d29c4721808a3 (variants/claude-code/acid-base-equilibrium/); promoted to this address in b383c6dc1122210c5530cd128b23f92a00240389 after the comparison in specs/reviews/lesson-version-choice-20261117.md; self-checked, then independently reviewed 2026-11-17 by a separate Claude Code session (same model), specs/reviews/site-template-phase3c-review-20261117.md; no human or cross-model review yet",
       "path": "chemistry/solutions/acid-base-equilibrium/index.html",
-      "previousSourceRevision": "2afe5d0c47eda14c131a09b974e93b58bd2e058b"
+      "previousSourceRevision": "06000bd8296064e342d234cd746bf59cda244058"
     },
     "bayes-diagnostics": {
       "developer": "Claude Code",
@@ -3943,7 +3663,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-sets-an-exchange-rate-20261202",
       "kind": "original",
-      "sourceRevision": "60c920ae9df9470f0891b0f79d0e3a55175c18c6",
+      "sourceRevision": "6b34b72b074f57cdc99f9299db8adc0ba629f342",
       "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：汇率是一种价格与国际收支、巨无霸指数与购买力平价、实际汇率、利率平价与远期、汇率超调、套息交易与崩盘、不可能三角、用储备守固定汇率、外币债与资产负债表效应、人民币中间价与有管理的浮动、美元为什么是世界货币、2026 年底的去美元化证据、读汇率新闻的方法",
@@ -3988,7 +3708,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-makes-prices-rise-20261202",
       "kind": "original",
-      "sourceRevision": "60c920ae9df9470f0891b0f79d0e3a55175c18c6",
+      "sourceRevision": "6b34b72b074f57cdc99f9299db8adc0ba629f342",
       "scope": {
         "zh": "整篇长文从零编写：货币数量论、需求冲击与供给冲击、菲利普斯曲线、通胀预期与锚定、工资–物价螺旋、财政与铸币税、通缩与债务通缩、日本和中国的长期低通胀、恶性通胀、2021–2026 年两轮通胀的分解、读物价新闻时问的五件事",
         "en": "Whole essay written from scratch: the quantity theory of money, demand and supply shocks, the Phillips curve, inflation expectations and anchoring, the wage–price spiral, fiscal policy and seigniorage, deflation and debt deflation, long low inflation in Japan and China, hyperinflation, decomposing the 2021–2026 inflations, five questions to ask about price news"
@@ -4288,8 +4008,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-much-a-wire-can-carry-20261202",
       "kind": "original",
-      "sourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
-      "previousSourceRevision": "7959c899da57c96a5161d83168eedba6507182dd",
+      "sourceRevision": "6b34b72b074f57cdc99f9299db8adc0ba629f342",
+      "previousSourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
       "scope": {
         "zh": "整篇长文从零编写：意外有多少比特；压缩有一个底；压缩就是预测；噪声会翻转比特；带宽和信噪比；香农定理最惊人的那半句；汉明码：用距离换纠错；里德–所罗门：有限域上的多项式；逼近极限：稀疏图上的置信传播；极化码：把信道分成好的和坏的；调制：一个符号带几个比特；多根天线：空间里的平行通道；前沿在哪里；读懂一张规格表",
         "en": "Whole essay written from scratch: How many bits is a surprise; Compression has a floor; Compression is prediction; Noise flips bits; Bandwidth and signal-to-noise ratio; The most astonishing half of Shannon's theorem; Hamming codes: trading distance for correction; Reed–Solomon: polynomials over a finite field; Approaching the limit: belief propagation on sparse graphs; Polar codes: sorting the channel into good and bad; Modulation: several bits per symbol; Multiple antennas: parallel channels in space; Where the frontier is; Reading a spec sheet"
@@ -4453,8 +4173,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-colour-is-20261202",
       "kind": "original",
-      "sourceRevision": "73a5e1219b22ecde35940f49e4d17e308bd56bbf",
-      "previousSourceRevision": "945519da39c4087c6a99fb88d770bcf12386133c",
+      "sourceRevision": "2ef999fa28366108b8abbf202d73ef62375f3d78",
+      "previousSourceRevision": "73a5e1219b22ecde35940f49e4d17e308bd56bbf",
       "scope": {
         "zh": "整篇长文从零编写：三种视锥，三个数；把所有颜色画在一张图上；光相加，颜料相减；屏幕、打印机各能显示多少；亮度不是线性的；同一条裙子，两种颜色：大脑在猜光源；颜料和结构色从哪来；前沿在哪（2026 年 12 月）：广色域、色觉缺陷矫正、量子点",
         "en": "Whole essay written from scratch: Three cones, three numbers; Plotting every colour on one chart; Adding light, subtracting paint; Screens and printers: how much they can show; Brightness is not linear; The same dress, two colours: the brain is guessing the light; Where pigment and structural colour come from; Where the frontier is (December 2026): wide gamuts, correcting colour blindness, quantum dots"
@@ -4776,7 +4496,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-habits-form-20261210",
       "kind": "original",
-      "sourceRevision": "d999547106b14e69fd0b2d1847661837d80ff7dc",
+      "sourceRevision": "907f6d3dd85e4580a9a998820f69d4e3637e15a1",
       "scope": {
         "zh": "整篇长文从零编写：习惯是怎么养成的，又为什么那么难改",
         "en": "Whole essay written from scratch: How Habits Form, and Why They're Hard to Break"
@@ -4785,7 +4505,7 @@
       "path": "psychology/behaviour/how-habits-form/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "d42ccffa2270c2ef560241676c878a011d3038ff"
+      "previousSourceRevision": "d0a9b872c0f65c60ed502fdd872b545fa76c3bbb"
     },
     "what-makes-people-happy": {
       "developer": "Claude Code",
@@ -5039,8 +4759,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-a-neural-network-is-20261223",
       "kind": "original",
-      "sourceRevision": "249637eaecf3e01b3b8acb7333386a7845df66a9",
-      "previousSourceRevision": "54fa9766d5ba4082eff33c012f768172ff0ad26f",
+      "sourceRevision": "65b524fb075479b500e45a07feb163e0ecda2c9f",
+      "previousSourceRevision": "249637eaecf3e01b3b8acb7333386a7845df66a9",
       "scope": {
         "zh": "整篇长文从零编写：机器学习是什么：不写规则，给例子；一个人工神经元在算什么；神经网络为什么需要隐藏层；神经网络什么都能学会吗；神经网络怎么说出“九成是猫”；神经网络是怎么训练的；隐藏层里学到了什么；神经网络像大脑吗；神经网络为什么要用 GPU，又有哪些种类；从感知机到大模型：前沿在哪里（2026 年）；看到“AI 学会了……”，先问四件事",
         "en": "Whole essay written from scratch: What Is Machine Learning?; What Does a Single Artificial Neuron Do?; Why Do Neural Networks Need Hidden Layers?; Can a Neural Network Learn Anything?; How Does a Neural Network Turn Scores into Probabilities?; How Is a Neural Network Trained?; What Do the Hidden Layers of a Neural Network Learn?; Is a Neural Network Like a Brain?; Why Do Neural Networks Need GPUs, and What Types Are There?; From the Perceptron to Large Models: Where Is the Frontier in 2026?; Four Questions to Ask When “AI Has Learned to…”"

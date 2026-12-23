@@ -41,6 +41,15 @@
    ]
   },
   {
+   "from": "inverse-proportion",
+   "links": [
+    {
+     "from": "step6",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "series-parallel",
    "links": [
     {

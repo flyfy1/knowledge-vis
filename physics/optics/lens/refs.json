@@ -62,6 +62,10 @@
    "from": "reflection-refraction",
    "links": [
     {
+     "from": "step6",
+     "to": "step0"
+    },
+    {
      "from": "step4",
      "to": "step2"
     }

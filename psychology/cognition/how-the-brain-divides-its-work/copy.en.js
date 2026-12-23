@@ -362,7 +362,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.sub": "Cognition",
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#ch8\">this page chapter 8</a>",
-  "site.bl.2": "<a href=\"../../behaviour/how-habits-form/\">How Habits Form, and Why They're Hard to Break</a>: <a href=\"../../behaviour/how-habits-form/#ch2\">its chapter 2</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.2": "<a href=\"../../behaviour/how-habits-form/\">Habit Formation: How Habits Form, and How Long It Takes</a>: <a href=\"../../behaviour/how-habits-form/#ch2\">its chapter 2</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.3": "<a href=\"../../../signal/systems/convolution/\">Convolution · One Interaction at a Time</a>: <a href=\"../../../signal/systems/convolution/#step5\">its step 5</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.bl.4": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch5\">its chapter 5</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.rel.title": "Related pages",

@@ -3,6 +3,7 @@ lang: en
 ---
 
 ::: strings
+docTitle: "How to Make Frozen Soap Bubbles, and Why They Freeze"
 back: ← Physics & Circuits · Knowledge Index
 eyebrow: ONE THIN FILM, MANY CRYSTALS
 title: Frozen Soap Bubbles
@@ -67,6 +68,8 @@ seedFull: Six-seed limit reached. Reset to place new seeds.
 seedEnd: At the end: seek backward or reset before adding seeds. Existing seeds can still be replayed.
 :::
 
+How little there is to freeze: a bubble 5 cm across with a film 5 µm thick (a hair is about 70 µm) carries only about 0.04 g of liquid, less than one drop of water. The air inside weighs about 0.08 g, twice as much, but nitrogen and oxygen freeze only near −210°C. {#s0mass .explain}
+
 ## How can ice crystals travel over the film? {#step1 h2=s1title pre=1}
 
 ::: html step1-1
@@ -107,15 +110,37 @@ After watching motion, ask what drives it {#mechanismTitle .mechanism-title tag=
 
 ::: html step1-4
 cause1: Freezing releases energy called latent heat. Film near the freezing region becomes temporarily warmer than film farther away; it can still be below 0°C. A’s orange upward arrow shows early liquid motion, not heat flow.
-cause2: Temperature differences can create differences in the surface’s pull. A liquid interface tends to contract: surface tension. In this study, warmer regions have lower tension than colder ones. Unequal pulls drive liquid along the film: Marangoni flow.
+cause2: Temperature differences can create differences in the surface’s pull. A liquid interface tends to contract: surface tension. In this study, warmer regions have lower tension than colder ones. For water the pull weakens by about 0.2% per °C. Unequal pulls drive liquid along the film: Marangoni flow.
 cause3: Flow can detach small crystals from the freezing front and carry them as they grow. In A, cyan trails mark travel and pale branches mark ice. The crystals are on the film, not snow falling inside the bubble.
 :::
+
+Why does the film not freeze all at once? Freezing 1 g of water releases about 334 J, while warming 1 g of water by 1°C takes only about 4.2 J. A film 11.5°C below its melting point can therefore freeze only about 4.18 × 11.5 ÷ 334 ≈ 14% of its water before the released heat brings it back to the melting point. The rest can freeze only as fast as the cold air and the cold base take the heat away. (Values for pure water.) {#s1heat .explain}
 
 Why does B’s orange line slow down? This boundary between frozen and liquid regions is the freezing front. The base is cold, but warm air supplies heat and the thin shell conducts heat poorly to the base. The front can therefore stall. B may also have brief flow; this drawing isolates the longer-term front trend. {#warmWhy i18n=text}
 
 ::: html step1-5
 historyAlt: The warm-air freezing front rises with diagram time, then levels off. A vertical marker shows the current time.
 historyNote: Horizontal: 0–24 diagram time. Vertical: B front height above base ÷ bubble diameter (0–1). Only elapsed history is shown. The prescribed orange curve levels off; its limit is neither measured nor universal.
+:::
+
+Where does the ice stop? Change the air temperature {#stopTitle .mechanism-title tag=h3 i18n=text}
+
+The base stays at −20°C. Near the base the film is cold; farther up, the air decides its temperature. Only film colder than its melting point, −6.5°C, can freeze, so the ice ends at the height where the film has warmed to −6.5°C. Drag the air temperature, or start from the two cases above, and compare the bubble with the curve. {#stopBody i18n=text}
+
+::: html step1-6
+stopAlt: "Left: a bubble with its frozen part shaded and an orange line at the freezing front. Right: film temperature against height, with a dashed line at the melting point."
+stopAir: Air temperature
+stopCold: A · Cold air, −18°C
+stopWarm: B · Warm air, +25°C
+stopNote: "A sketch, not a prediction: film temperature moves from the base value towards the air value by an exponential rule. Its length is chosen so that B stops at the same height as in the comparison above. A real front also depends on film thickness, heat flow through the ice and air currents."
+:::
+
+::: strings
+stopRead: "Air {T}°C: the film warms to −6.5°C at {z}% of the bubble’s height, and the ice stops there."
+stopFull: "Air {T}°C: even the film at the top stays below −6.5°C, so the whole bubble can freeze."
+stopTm: melting point −6.5°C
+stopX: film temperature / °C
+stopY: height
 :::
 
 Model limits: fixed environments share one diagram clock; the buttons do not change real temperatures. Paths, counts, speeds and front curves are prescribed. No fluid or heat-transfer equations are solved, and the display gives no real freezing duration or ice coverage. {#s1limit .boundary i18n=text}
@@ -160,3 +185,35 @@ linkStates: Phase changes: how particle arrangement changes →
 linkInterference: Interference: how path difference reinforces or cancels →
 linkRefraction: Reflection & refraction: light at an interface →
 :::
+
+## How do you make frozen soap bubbles? {#step3 h2=s3title}
+
+::: strings
+nav3: 04 Make your own
+:::
+
+You need air well below freezing, no wind, and something icy for the bubble to rest on. Freezing starts where the film touches ice and spreads from there. The recipe and temperatures below come from the study described in step 2, and the tip to chill the mixture from <a class="xlink" href="https://sciencenotes.org/make-frozen-bubbles-frost-patterns/" rel="noopener">a home guide by Science Notes</a>. This site has not tried the steps itself. {#s3a .explain}
+
+::: html step3-1
+mk1: "<b>Mix.</b> By volume, about 79% water, 20% glycerol and 1% dish soap: for example 160 mL water, 40 mL glycerol and 2 mL dish soap. Stir gently, so that it does not foam."
+mk2: "<b>Chill it.</b> Leave the mixture in the fridge, so the bubble starts out cold."
+mk3: "<b>Wait for the cold.</b> This mixture freezes at about −6.5 °C, so the air has to be colder than that. The study used about −18 °C, which is also a usual setting for a home freezer."
+mk4: "<b>Blow slowly through a straw</b> onto packed snow or an icy metal or plastic plate, so that the bubble sits on the ice and stays there. Blow, never suck: the mixture must not get into your mouth."
+mk5: "<b>Watch the base.</b> Ice grows up from the contact point, and loose crystals may drift over the film. A light behind the bubble makes the branches easier to see."
+:::
+
+Why did my bubble burst before it froze? {#fq1 .sub tag=h3 i18n=text}
+
+The film drains and evaporates while it cools, and wind or a dry surface can break it. Try a colder, calmer moment, a smaller bubble and a surface that is already icy. {#fa1 .explain}
+
+Can it freeze only halfway? {#fq2 .sub tag=h3 i18n=text}
+
+Yes. That is case B in step 2: with warm air around a cold base, the freezing front slows down and can stop partway up. {#fa2 .explain}
+
+How do I do this safely? {#fq3 .sub tag=h3 i18n=text}
+
+Do not take a warm glass or ceramic dish straight into severe cold, because sudden cooling can crack it; use metal, plastic or snow. Do not touch very cold metal with wet hands. Children need an adult with them, several layers, gloves and a hat, and regular breaks indoors. The American Academy of Pediatrics advises against playing outside when the temperature or wind chill is below −15 °F (−26 °C), when bare skin can begin to freeze within minutes (<a class="xlink" href="https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Winter-Safety.aspx" rel="noopener">winter safety tips</a>). If the mixture gets into an eye, rinse it with clean water. {#fa3 .explain}
+
+Can I make one at home if it is not that cold? {#fq4 .sub tag=h3 i18n=text}
+
+You can try the freezer. The Ontario Science Centre blows the bubble onto a small plate, puts it in the freezer and checks it every 10 to 20 minutes (<a class="xlink" href="https://www.ontariosciencecentre.ca/science-at-home/diy-science-fun/make-ice-orbs/" rel="noopener">instructions</a>). Its recipe is different too: 4 cups of water, 1 cup of dish soap and 1/3 cup of glycerin, so far more soap than in the study above. {#fa4 .explain}

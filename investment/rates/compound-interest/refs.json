@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "compound-interest",
- "refs": [],
+ "refs": [
+  {
+   "from": "s0fb",
+   "to": "interest-rates-bonds",
+   "anchor": "step2"
+  }
+ ],
  "backlinks": [
   {
    "from": "why-some-countries-got-rich",

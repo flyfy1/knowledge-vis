@@ -374,6 +374,6 @@ window.ESSAY_COPY.en = {
   "site.bl.7": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>: <a href=\"../../../psychology/decision/why-we-choose-badly/#ch6\">its chapter 6</a> → <a href=\"#ch10\">this page chapter 10</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../inference/bayes-diagnostics/\">Bayes Diagnostics · What Does a Positive Mean?</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/genetics-probability/\">Genetics & Probability · From Gametes to Phenotypes</a>",
+  "site.rel.2": "<a href=\"../genetics-probability/\">Genetics & Probability · From Gametes to Phenotypes</a>",
   "site.rel.3": "<a href=\"../../stochastic/random-walks/\">Random Walks and Brownian Motion</a>"
 };
