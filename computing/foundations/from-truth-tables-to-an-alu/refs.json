@@ -1,0 +1,174 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "from-truth-tables-to-an-alu",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "how-a-transistor-becomes-a-gate",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "how-everything-becomes-bits",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "switches-that-compute",
+   "anchor": "ch3"
+  },
+  {
+   "from": "hero.note",
+   "to": "switches-that-compute",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p2",
+   "to": "switches-that-compute",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch1.p5",
+   "to": "how-a-transistor-becomes-a-gate",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch1.p5",
+   "to": "switches-that-compute",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "the-best-under-constraints",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "switches-that-compute",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "switches-that-compute",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch5.p8",
+   "to": "sorting",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch5.p9",
+   "to": "how-a-cpu-runs-a-program",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "how-a-transistor-becomes-a-gate",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "switches-that-compute",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch6.p7",
+   "to": "area-model",
+   "anchor": null
+  },
+  {
+   "from": "ch6.limit",
+   "to": "how-a-cpu-does-math",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch7.p9",
+   "to": "switches-that-compute",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "how-a-transistor-becomes-a-gate",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "how-a-cpu-does-math",
+   "anchor": null
+  },
+  {
+   "from": "ch8.p5",
+   "to": "how-a-cpu-runs-a-program",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch10.links",
+   "to": "switches-that-compute",
+   "anchor": null
+  },
+  {
+   "from": "ch10.links",
+   "to": "how-a-cpu-does-math",
+   "anchor": null
+  },
+  {
+   "from": "ch10.links",
+   "to": "how-a-cpu-runs-a-program",
+   "anchor": null
+  },
+  {
+   "from": "ch10.links",
+   "to": "what-computers-cannot-compute",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [],
+ "bindings": [
+  "c2.f3",
+  "c2.f4",
+  "c2.majS",
+  "c2.majM",
+  "c2.xor",
+  "c2.rows",
+  "c3.trap",
+  "c3.trapBig",
+  "c3.five",
+  "c3.fiveNo",
+  "c3.avgS",
+  "c3.avgM",
+  "c3.same",
+  "c3.worst",
+  "c4.lut6",
+  "c4.tab",
+  "c4.add",
+  "c5.r8",
+  "c5.f8",
+  "c5.r32",
+  "c5.f32",
+  "c5.r64",
+  "c5.f64",
+  "c5.gr64",
+  "c5.gf64",
+  "c6.a",
+  "c6.b",
+  "c6.p",
+  "c6.mg",
+  "c6.md",
+  "c7.gr",
+  "c7.dr",
+  "c7.gf",
+  "c7.df",
+  "c7.add",
+  "c7.mux",
+  "c7.trap",
+  "c7.all",
+  "c7.bias",
+  "c7.nand",
+  "c7.addNand",
+  "c7.stc",
+  "c8.w32",
+  "c10.rule"
+ ]
+}
