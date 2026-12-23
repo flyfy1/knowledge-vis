@@ -1,0 +1,17 @@
+{
+  "slug": "what-is-eulers-number",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224a",
+  "dynamicKeys": {
+    "u": ["pct", "m"],
+    "ch2.say": ["once", "few", "many", "bad"],
+    "ch3.say": ["low", "high", "near", "coarse"],
+    "ch6.say": ["none", "one", "many"],
+    "ch6.x.say": ["best", "zero", "early", "late"],
+    "ch7.say": ["one", "still", "zero"],
+    "ch8.say": ["line", "shrink", "grow", "rough", "fine"]
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }]
+}
