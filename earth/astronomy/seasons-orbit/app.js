@@ -232,14 +232,14 @@ function draw2() {
   ctx.save(); ctx.strokeStyle = C.text; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(X0 - w / 2, gy + 14); ctx.lineTo(X0 + w / 2, gy + 14); ctx.stroke(); ctx.restore();
   title(ctx, t('c2a'), 8, 18, W - 16);
   ({ ctx, W, H } = fitCanvas($('c2b'), () => 300));
-  const ch = dateChart(ctx, W, H, { yMin: -30, yMax: 95, yTicks: [-30, 0, 30, 60, 90], yFmt: v => v + '°', title: t('c2b') });
+  const ch = dateChart(ctx, W, H, { yMin: -30, yMax: 95, yTicks: [-30, 0, 30, 60, 90], yFmt: v => fmt(v, 0) + '°', title: t('c2b') });
   nowLine(ctx, ch, n);
   curve(ctx, ch, d => M.noonAltitude(lat, M.declination(d)), { color: C.cyan, lw: 2.2 });
   dot(ctx, ch.x(n), ch.y(h), 6, C.yellow, C.bg);
-  const args = { date: dateText(n), lat: latText(lat), phi: lat, dec: fmt(dec, 2), h: fmt(h, 2) };
+  const args = { date: dateText(n), lat: latText(lat), phi: fmt(lat, 0), dec: fmt(dec, 2), h: fmt(h, 2) };
   if (h <= 0) { $('r2').textContent = t('s2below', args); return; }
   const dir = Math.abs(lat - dec) < 0.005 ? t('dirZ') : t(lat > dec ? 'dirS' : 'dirN');
-  $('r2').textContent = t('s2readout', { ...args, dir, stretch: fmt(1 / Math.sin(h * D2R), 2), pct: fmt(100 * Math.sin(h * D2R), 0) });
+  $('r2').textContent = t('s2readout', { ...args, dir, stretch: fmt(1 / Math.sin(h * D2R), 2), pct: fmt(100 * Math.sin(h * D2R), Math.sin(h * D2R) < 0.0095 ? 1 : 0) });
 }
 
 /* ---------- step 3: day length ---------- */

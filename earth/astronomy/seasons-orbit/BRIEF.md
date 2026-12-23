@@ -45,3 +45,12 @@ Sources opened: NASA on Milankovitch cycles (22.1° to 24.5°, 41,000 years, per
 Read: both languages against each other and against the model, and every readout of every control on the live site at 1280 and 390 px (no console errors, no overflow; the same text at both widths).
 Corrected: the 2026 aphelion is on July 6 (17:30 UTC, EarthSky and others citing the US Naval Observatory), not July 5 as the low-precision model gives; text and scope note say so.
 Recomputed without a difference: solstice and equinox dates, 72.7° and 25.9°, 2.2 and 3.2 times, day length at eight latitudes, planet tilts and season lengths.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with both old editions (a1ba43d2c).
+
+| Loss or fault | Now |
+|---|---|
+| Astronomical unit | restored in step 0 |
+| Second paragraph asked the question already answered | reworded |

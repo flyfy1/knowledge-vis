@@ -48,7 +48,7 @@ s0k: "Step 0 · Rule one answer out"
 
 The seasons come from the **tilt of Earth’s axis**. The axis leans about **23.4°** from the perpendicular to Earth’s orbit and keeps the same direction all the way round the Sun. In June the northern hemisphere leans toward the Sun, the Sun climbs high and the days are long: summer. In December it leans away, the Sun stays low and the days are short: winter. The southern hemisphere has the opposite. Distance is not the cause: Earth is closest to the Sun in early January, in the middle of northern winter. {#s0a .explain}
 
-Can the Earth–Sun distance explain the seasons? Earth goes round the Sun once a year — its **orbit**. The orbit is an ellipse, but very nearly a circle: the closest point is called **perihelion**, the farthest **aphelion**. The closer Earth is, the more sunlight each square metre receives per second; that amount falls off with the square of the distance. "Sunlight strength" below always means the value at the top of the atmosphere (before air weakens it), compared with the value at the average distance. Drag the date or press "Play one year" to watch Earth's place on the orbit and the distance curve; then look at the readout's daily-average sunlight at 40° N and 40° S on the same day — two places exactly as far from the Sun. {#s0e .explain}
+Check it yourself. Earth goes round the Sun once a year — its **orbit**. The orbit is an ellipse, but very nearly a circle: the closest point is called **perihelion**, the farthest **aphelion**. The closer Earth is, the more sunlight each square metre receives per second; that amount falls off with the square of the distance. "Sunlight strength" below always means the value at the top of the atmosphere (before air weakens it), compared with the value at the average distance, about 150 million km, which is called one **astronomical unit (AU)**. Drag the date or press "Play one year" to watch Earth's place on the orbit and the distance curve; then look at the readout's daily-average sunlight at 40° N and 40° S on the same day — two places exactly as far from the Sun. {#s0e .explain}
 
 ::: html step0-2
 c0a: "Orbit seen from above (true proportions)"
@@ -307,7 +307,7 @@ s4zero: "Tilt 0°: the subsolar point stays on the equator all year; at 40° N t
 ## Common questions about Earth’s tilt and the seasons {#step6 h2=s6t}
 
 ::: strings
-nav6: "6 Q&A"
+nav6: "Q&A"
 :::
 
 Questions {#s6k .step-kicker i18n=text}
