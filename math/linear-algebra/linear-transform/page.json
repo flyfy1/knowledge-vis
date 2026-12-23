@@ -6,8 +6,8 @@
     "en": "2D Linear Transformations · How Matrices Move the Plane"
   },
   "desc": {
-    "zh": "拖动矩阵四个参数，观察网格、基向量、行列式面积和特征方向如何一起变化。",
-    "en": "Tune four matrix entries and watch the grid, basis vectors, determinant area and eigen-directions move together."
+    "zh": "线性变换保持向量的加法和数乘，在平面上等于乘一个 2 × 2 矩阵。拖动矩阵看网格变形，并用算例学会求像、行列式、逆矩阵和复合。",
+    "en": "A linear transformation keeps vector sums and multiples intact. Drag a 2 × 2 matrix, see the grid move, and work through determinants, inverses and order."
   },
   "tags": [
     {
@@ -44,6 +44,8 @@
     "indent": "\n        ",
     "mainGaps": [
       "\n    ",
+      "\n\n    ",
+      "\n\n    ",
       "\n\n    ",
       "\n\n    ",
       "\n\n    ",
@@ -107,5 +109,5 @@
     ],
     "label": "<details class=\"page-provenance\" data-developer=\"{{developer}}\" data-edition=\"{{edition}}\" data-source-revision=\"{{sourceRevision}}\"><summary><span class=\"provenance-zh\" lang=\"zh-CN\">{{developer}} 开发 · {{kind.zh}}</span><span class=\"provenance-en\" lang=\"en\">Developed with {{developer}} · {{kind.en}}</span></summary><p><span class=\"provenance-zh\" lang=\"zh-CN\">范围：{{scope.zh}}。</span><span class=\"provenance-en\" lang=\"en\">Scope: {{scope.en}}.</span></p><p><span class=\"provenance-zh\" lang=\"zh-CN\">建页提交未写 Built-By；作者由 Yangyu 于 2026-11-09 确认，记在 authorship/overrides.json。</span><span class=\"provenance-en\" lang=\"en\">The creating commit has no Built-By; Yangyu confirmed the author on 2026-11-09 (recorded in authorship/overrides.json).</span></p><p>{{edition}} · <a href=\"https://github.com/flyfy1/knowledge-vis/commit/{{sourceRevision}}\"><span class=\"provenance-zh\" lang=\"zh-CN\">源码修订</span><span class=\"provenance-en\" lang=\"en\">Source revision</span> · {{short}}</a></p></details>"
   },
-  "version": "20261209a"
+  "version": "20261223a"
 }

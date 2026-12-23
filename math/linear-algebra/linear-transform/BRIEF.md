@@ -29,3 +29,9 @@
 
 - Gilbert Strang, *Introduction to Linear Algebra*, sections on linear transformations and determinants.
 - Georgia Tech Interactive Linear Algebra, [Linear Transformations](https://textbooks.math.gatech.edu/ila/linear-transformations.html) and [Determinants](https://textbooks.math.gatech.edu/ila/determinants.html).
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Title and description use the search term. Step 0 opens with a definition and a table of common maps; steps 5 (worked examples) and 6 (Q&A) are new.
+Corrected: the input point is green, not blue; the quiz names its matrix (A may have been changed); the example matrix has no real eigenvector (trace 2, det 1.03), so the closing card no longer implies it does; a zero determinant is no longer called "orientation preserved", and near-zero rounding counts as zero.
+Numbers recomputed: Ap = (2.08, 0.34), det 1.03, inverse, B(Ap) = (1.307, 1.230), A(Bp) = (1.417, 1.002). Links in: vectors#step2.

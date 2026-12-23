@@ -34,7 +34,7 @@ const STR = {
     nav2: "2 数乘与减法",
     s2step: "第 2 步 · ",
     s2k: "拉长、反向、相减",
-    s2e: "这一步要回答：向量还能做什么运算？<strong>数乘</strong> k·a：箭头的长度变成 |k| 倍，k &gt; 0 同向，k &lt; 0 反向，k = 0 变成零向量。<strong>相减</strong> a − b 就是 a + (−b)：把 b 反过来再相加；结果是从 b 的终点指向 a 的终点的箭头（紫色虚线是 −b 的接法）。这里的 a、b 就是上一步滑杆设定的向量。<strong>观察：</strong>拖动 k：橙色箭头沿 a 所在直线伸缩、k 为负时翻到反方向；绿色 a − b 的坐标是各分量相减。",
+    s2e: "这一步要回答：向量还能做什么运算？<strong>数乘</strong> k·a：箭头的长度变成 |k| 倍，k &gt; 0 同向，k &lt; 0 反向，k = 0 变成零向量。<strong>相减</strong> a − b 就是 a + (−b)：把 b 反过来再相加；结果是从 b 的终点指向 a 的终点的箭头（紫色虚线是 −b 的接法）。这里的 a、b 就是上一步滑杆设定的向量。<strong>观察：</strong>拖动 k：橙色箭头沿 a 所在直线伸缩、k 为负时翻到反方向；绿色 a − b 的坐标是各分量相减。<a href=\"../linear-transform/#step0\">线性变换</a>保持不变的，正是相加和数乘。",
     s2cv: "a（青）、k·a（橙）、b（紫）和 a − b（绿）",
     keepAB: "这里的 a、b 就是上一步滑杆设定的向量。",
     kL: "数乘系数 k",
@@ -97,7 +97,8 @@ const STR = {
     "site.crumb.sub": "线性代数",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch1\">该文第 1 章</a>",
-    "site.bl.2": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch1\">该文第 1 章</a>"
+    "site.bl.2": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch1\">该文第 1 章</a>",
+    "site.bl.3": "<a href=\"../linear-transform/\">二维线性变换 · 矩阵如何挪动平面</a>：<a href=\"../linear-transform/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -132,7 +133,7 @@ const STR = {
     nav2: "2 Scaling and subtracting",
     s2step: "STEP 2 · ",
     s2k: "Stretch, reverse, subtract",
-    s2e: "This step asks: what else can be done with vectors? <strong>Scalar multiplication</strong> k·a: the arrow’s length becomes |k| times as long; k &gt; 0 keeps the direction, k &lt; 0 reverses it, k = 0 gives the zero vector. <strong>Subtraction</strong> a − b is a + (−b): reverse b and add; the result is the arrow from the end of b to the end of a (the purple dashes show −b attached). Here a and b are the vectors set with the sliders in the previous step. <strong>What to do:</strong> drag k: the orange arrow stretches along a’s line and flips to the opposite direction when k is negative; the green a − b has components subtracted one by one.",
+    s2e: "This step asks: what else can be done with vectors? <strong>Scalar multiplication</strong> k·a: the arrow’s length becomes |k| times as long; k &gt; 0 keeps the direction, k &lt; 0 reverses it, k = 0 gives the zero vector. <strong>Subtraction</strong> a − b is a + (−b): reverse b and add; the result is the arrow from the end of b to the end of a (the purple dashes show −b attached). Here a and b are the vectors set with the sliders in the previous step. <strong>What to do:</strong> drag k: the orange arrow stretches along a’s line and flips to the opposite direction when k is negative; the green a − b has components subtracted one by one. Adding and scaling are exactly what a <a href=\"../linear-transform/#step0\">linear transformation</a> keeps intact.",
     s2cv: "a (cyan), k·a (orange), b (violet) and a − b (green)",
     keepAB: "Here a and b are the vectors set with the sliders in the previous step.",
     kL: "Scalar k",
@@ -195,7 +196,8 @@ const STR = {
     "site.crumb.sub": "Linear Algebra",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch1\">its chapter 1</a>",
-    "site.bl.2": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>: <a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch1\">its chapter 1</a>"
+    "site.bl.2": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>: <a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch1\">its chapter 1</a>",
+    "site.bl.3": "<a href=\"../linear-transform/\">2D Linear Transformations · How Matrices Move the Plane</a>: <a href=\"../linear-transform/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';
