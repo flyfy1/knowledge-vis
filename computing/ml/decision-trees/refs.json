@@ -22,6 +22,19 @@
      "to": "step3"
     }
    ]
+  },
+  {
+   "from": "what-a-neural-network-is",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step1"
+    },
+    {
+     "from": "ch9",
+     "to": "step1"
+    }
+   ]
   }
  ],
  "related": [],

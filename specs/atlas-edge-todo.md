@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1872 linked page pairs · 1128 covered by an atlas edge · 14 with no concept on one side · **730 to do**.
+1902 linked page pairs · 1150 covered by an atlas edge · 14 with no concept on one side · **738 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -368,6 +368,10 @@ anchor; a link to the page top has no anchor).
 ## Z 变换 · 把 s 平面卷成单位圆 / The Z-Transform · Rolling the s-Plane into the Unit Circle → 傅里叶变换 · 一步一交互 / The Fourier Transform · One Interaction at a Time
 
 - `z-transform#step6` → `fourier#step5`: ? → fourier, spectrum
+
+## 梯度下降 · 摸黑下山 / Gradient Descent · Feeling Your Way Downhill → 神经网络到底是什么 / What Is a Neural Network?
+
+- `gradient-descent#step0` → `what-a-neural-network-is#ch6`: gradient-descent → ?
 
 ## 梯度下降 · 摸黑下山 / Gradient Descent · Feeling Your Way Downhill → 特征值与特征向量 · 矩阵不转的那些方向 / Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn
 
@@ -812,6 +816,10 @@ anchor; a link to the page top has no anchor).
 ## 滴定曲线 · 终点附近 pH 的“悬崖” / Titration Curves · The pH Cliff Near the End Point → 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance
 
 - `titration-curves#step5` → `chemical-equilibrium#step0`
+
+## 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look → 神经网络到底是什么 / What Is a Neural Network?
+
+- `attention-mechanism#step1` → `what-a-neural-network-is#ch5`: ? → softmax-loss
 
 ## 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look → 熵 · 惊讶的平均值 / Entropy · The Average of Surprise
 
@@ -1658,6 +1666,33 @@ anchor; a link to the page top has no anchor).
 ## 造出并运行一个最前沿的大语言模型，需要什么 / What It Takes to Build and Run a Frontier Large Language Model → 过拟合 / Overfitting
 
 - `what-a-frontier-model-takes#ch13` → `overfitting#step0`: reading-ai-news → ?
+
+## 神经网络到底是什么 / What Is a Neural Network? → 决策树与信息增益 / Decision Trees and Information Gain
+
+- `what-a-neural-network-is#ch4` → `decision-trees#step1`: universal-approximation → decision-trees
+- `what-a-neural-network-is#ch9` → `decision-trees#step1`: ? → decision-trees
+
+## 神经网络到底是什么 / What Is a Neural Network? → 大语言模型如何逐词生成 / How an LLM Writes Word by Word
+
+- `what-a-neural-network-is#ch5` → `llm-sampling#step1`: softmax-loss → llm-sampling
+
+## 神经网络到底是什么 / What Is a Neural Network? → 梯度下降 · 摸黑下山 / Gradient Descent · Feeling Your Way Downhill
+
+- `what-a-neural-network-is#ch6` → `gradient-descent#step0`: ? → gradient-descent
+- `what-a-neural-network-is#ch11` → `gradient-descent`
+
+## 神经网络到底是什么 / What Is a Neural Network? → 向量 · 有方向的量 / Vectors · Quantities With a Direction
+
+- `what-a-neural-network-is#ch9` → `vectors#step0`
+
+## 神经网络到底是什么 / What Is a Neural Network? → 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look
+
+- `what-a-neural-network-is#ch9` → `attention-mechanism#step2`: ? → attention-mechanism
+- `what-a-neural-network-is#ch11` → `attention-mechanism`
+
+## 神经网络到底是什么 / What Is a Neural Network? → 大模型的预训练：它到底在学什么，为什么学完就“知道”东西 / What Pretraining Teaches a Language Model
+
+- `what-a-neural-network-is#ch11` → `how-pretraining-works`
 
 ## 量子计算机到底能做什么 / What Quantum Computers Can Actually Do → 概率与频率 · 转得越多，越贴近概率 / Probability & Frequency · The More Spins, the Closer to the Probability
 

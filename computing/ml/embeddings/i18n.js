@@ -39,7 +39,7 @@ const STR = {
     s0t: "一串数字怎样代表一个词？",
     nav0: "0 词变成数",
     s0k: "第 0 步 · 词变成数",
-    s0e: "这一步要回答：为什么说「词可以变成一串数字，而且数字的位置有意义」？<strong>词向量（embedding）</strong>就是给每个词配一个固定长度的数字列表。本页先用手工设定的玩具特征：每个词 5 个数——性别、王室、年龄、是否人类、是否生物。选两个特征当横轴和纵轴，词就变成平面上的点：把横轴设为「性别」、纵轴设为「王室」，看 king 与 queen、man 与 woman 怎样对称；再换别的轴，看哪些词重合。选一个词，读出它的完整向量。真实的词向量由机器从大量文本里学出来，维度没有这样清楚的名字；这里的手工特征只是为了看清思路。",
+    s0e: "这一步要回答：为什么说「词可以变成一串数字，而且数字的位置有意义」？<strong>词向量（embedding）</strong>就是给每个词配一个固定长度的数字列表。本页先用手工设定的玩具特征：每个词 5 个数——性别、王室、年龄、是否人类、是否生物。选两个特征当横轴和纵轴，词就变成平面上的点：把横轴设为「性别」、纵轴设为「王室」，看 king 与 queen、man 与 woman 怎样对称；再换别的轴，看哪些词重合。选一个词，读出它的完整向量。真实的词向量由机器从大量文本里学出来，维度没有这样清楚的名字；这里的手工特征只是为了看清思路。网络为什么会自己学出这样的数字，见<a href=\"../what-a-neural-network-is/#ch7\">《神经网络到底是什么》第 7 章</a>。",
     s0xL: "横轴",
     s0yL: "纵轴",
     s0wL: "查看的词",
@@ -147,8 +147,9 @@ const STR = {
     "site.bl.3": "<a href=\"../how-pretraining-works/\">大模型的预训练：它到底在学什么，为什么学完就“知道”东西</a>：<a href=\"../how-pretraining-works/#ch2\">该文第 2 章</a>；<a href=\"../how-pretraining-works/#ch6\">该文第 6 章</a>",
     "site.bl.4": "<a href=\"../noise-into-pictures/\">AI 是怎么把一团噪声变成一张图的</a>：<a href=\"../noise-into-pictures/#ch9\">该文第 9 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.5": "<a href=\"../what-a-frontier-model-takes/\">造出并运行一个最前沿的大语言模型，需要什么</a>：<a href=\"../what-a-frontier-model-takes/#ch13\">该文第 13 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.6": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.7": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.6": "<a href=\"../what-a-neural-network-is/\">神经网络到底是什么</a>：<a href=\"../what-a-neural-network-is/#ch7\">该文第 7 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.7": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.8": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     docTitle: "Word Embeddings · Words as a Map",
@@ -189,7 +190,7 @@ const STR = {
     s0t: "How can a list of numbers stand for a word?",
     nav0: "0 Words as numbers",
     s0k: "Step 0 · Words as numbers",
-    s0e: "This step answers: why can a word be turned into a list of numbers whose positions carry meaning? A <strong>word embedding</strong> gives every word a fixed-length list of numbers. This page starts with hand-set toy features: five numbers per word for gender, royalty, age, human and alive. Pick two features as the horizontal and vertical axes and the words become points on a plane: set the horizontal axis to “gender” and the vertical axis to “royalty” and see how king/queen and man/woman mirror each other; then change axes and see which words land on top of each other. Pick a word to read its full vector. Real embeddings are learned by machines from large amounts of text and their dimensions have no such tidy names; the hand-set features are only here to make the idea visible.",
+    s0e: "This step answers: why can a word be turned into a list of numbers whose positions carry meaning? A <strong>word embedding</strong> gives every word a fixed-length list of numbers. This page starts with hand-set toy features: five numbers per word for gender, royalty, age, human and alive. Pick two features as the horizontal and vertical axes and the words become points on a plane: set the horizontal axis to “gender” and the vertical axis to “royalty” and see how king/queen and man/woman mirror each other; then change axes and see which words land on top of each other. Pick a word to read its full vector. Real embeddings are learned by machines from large amounts of text and their dimensions have no such tidy names; the hand-set features are only here to make the idea visible. For why a network learns numbers like these by itself, see <a href=\"../what-a-neural-network-is/#ch7\">What Is a Neural Network?, chapter 7</a>.",
     s0xL: "Horizontal axis",
     s0yL: "Vertical axis",
     s0wL: "Word to inspect",
@@ -297,8 +298,9 @@ const STR = {
     "site.bl.3": "<a href=\"../how-pretraining-works/\">What Pretraining Teaches a Language Model</a>: <a href=\"../how-pretraining-works/#ch2\">its chapter 2</a>; <a href=\"../how-pretraining-works/#ch6\">its chapter 6</a>",
     "site.bl.4": "<a href=\"../noise-into-pictures/\">How a Machine Turns Noise into a Picture</a>: <a href=\"../noise-into-pictures/#ch9\">its chapter 9</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.5": "<a href=\"../what-a-frontier-model-takes/\">What It Takes to Build and Run a Frontier Large Language Model</a>: <a href=\"../what-a-frontier-model-takes/#ch13\">its chapter 13</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.6": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.7": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">How Much Is Really in a Big Table?</a>: <a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.6": "<a href=\"../what-a-neural-network-is/\">What Is a Neural Network?</a>: <a href=\"../what-a-neural-network-is/#ch7\">its chapter 7</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.7": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.8": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">How Much Is Really in a Big Table?</a>: <a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';

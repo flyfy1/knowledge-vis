@@ -423,6 +423,8 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "计算与智能",
   "site.crumb.sub": "机器学习",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../what-a-neural-network-is/\">神经网络到底是什么</a>：<a href=\"../what-a-neural-network-is/#ch11\">该文第 11 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../how-a-chatbot-writes/\">聊天 AI 是怎么“写”出一句话的</a>",
   "site.rel.2": "<a href=\"../what-a-frontier-model-takes/\">造出并运行一个最前沿的大语言模型，需要什么</a>",

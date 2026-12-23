@@ -106,7 +106,7 @@ window.ESSAY_COPY.en = {
   "ch2.say.match": "<em>{name}</em> is built, using {n} NAND gates. {extra}",
   "ch2.say.min": "This is already the minimum number.",
   "ch2.say.notmin": "You can do better: the minimum is only {m} gates.",
-  "ch2.p3": "The minimum numbers of gates for the four targets are: NOT, 1 gate (both inputs tied together); AND, 2 gates (a NAND followed by another inversion); OR, 3 gates (invert each input first, then NAND them); XOR, 4 gates. XOR outputs 1 when its two inputs differ, and it is the star of the adder in Chapter 4. I did not estimate these minimums: the page's test program tried every smaller wiring, and none of them works.",
+  "ch2.p3": "The minimum numbers of gates for the four targets are: NOT, 1 gate (both inputs tied together); AND, 2 gates (a NAND followed by another inversion); OR, 3 gates (invert each input first, then NAND them); XOR, 4 gates. XOR outputs 1 when its two inputs differ, and it is the star of the adder in Chapter 4. (A neural network can learn XOR by itself, provided it has a layer in the middle: <a href=\"../../ml/what-a-neural-network-is/#ch3\">What Is a Neural Network?, chapter 3</a>.) I did not estimate these minimums: the page's test program tried every smaller wiring, and none of them works.",
   "ch2.limit": "Real chips do not use only NAND gates. Design tools mix dozens of gate types, because implementing one type directly is often cheaper than assembling it from another. But each gate is only a few transistors, and the principle is the same as here. In our relay model, one NAND gate is two switches. In today's common CMOS chips, a two-input NAND gate is four transistors.",
 
   "ch3.title": "Representing Numbers with Switches",

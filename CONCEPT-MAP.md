@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1473 个概念 · 2601 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1480 个概念 · 2619 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3268,11 +3268,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- | --- |
 | 事务与 ACID：四个字母各管什么 / Transactions and ACID: what each letter promises | ../computing/systems/how-a-database-keeps-its-promises/#ch1 | how-a-database-keeps-its-promises |
 | 一个比特是一次二选一：n 位能分出 2ⁿ 种东西 / A bit is one yes-or-no: n bits tell 2ⁿ things apart | ../computing/foundations/how-everything-becomes-bits/#ch1 | how-everything-becomes-bits |
+| 机器学习：不写规则，给例子 / Machine learning: examples instead of rules | ../computing/ml/what-a-neural-network-is/#ch1 | what-a-neural-network-is |
 | N 管拉低，P 管拉高：晶体管当开关 / NMOS pulls down, PMOS pulls up: the transistor as a switch | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch2 | how-a-transistor-becomes-a-gate |
 | 进程、线程与上下文切换 / Processes, threads and the context switch | ../computing/systems/how-an-os-shares-a-cpu/#ch1 | how-an-os-shares-a-cpu |
 | 开关组成逻辑门 / Switches Make Logic Gates | ../computing/systems/switches-that-compute/#ch1 | switches-that-compute |
 | token 与 BPE 分词 / Tokens and BPE tokenization | ../computing/ml/how-a-chatbot-writes/#ch1 | how-a-chatbot-writes |
 | 图灵机：纸带、读写头和一张有限的规则表 / The Turing machine: a tape, a head and a finite rule table | ../computing/foundations/what-computers-cannot-compute/#ch1 | what-computers-cannot-compute |
+| 人工神经元与感知机 / The artificial neuron and the perceptron | ../computing/ml/what-a-neural-network-is/#ch2 | what-a-neural-network-is |
 | CMOS 反相器：一上一下，总有一边断开 / The CMOS inverter: one above, one below, one always off | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch3 | how-a-transistor-becomes-a-gate |
 | 十六进制：四个位一个字 / Hexadecimal: one digit per four bits | ../computing/foundations/how-everything-becomes-bits/#ch2 | how-everything-becomes-bits |
 | 隔离级别与五种并发异常 / Isolation levels and the five concurrency anomalies | ../computing/systems/how-a-database-keeps-its-promises/#ch2 | how-a-database-keeps-its-promises |
@@ -3283,6 +3285,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 二进制计数 / Counting in Binary | ../computing/systems/switches-that-compute/#ch3 | switches-that-compute |
 | 字符编码与乱码：从 ASCII、GBK 到锟斤拷 / Character encodings and mojibake: ASCII, GBK and garbled text | ../computing/foundations/how-everything-becomes-bits/#ch4 | how-everything-becomes-bits |
 | 对角线法：程序可数，函数不可数 / The diagonal argument: programs are countable, functions are not | ../computing/foundations/what-computers-cannot-compute/#ch5 | what-computers-cannot-compute |
+| 隐藏层与激活函数 / Hidden layers and activation functions | ../computing/ml/what-a-neural-network-is/#ch3 | what-a-neural-network-is |
 | 逻辑电平的恢复：为什么数字电路能串几十亿级 / Logic-level restoration: why digital circuits can chain billions of stages | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch4 | how-a-transistor-becomes-a-gate |
 | 多级反馈队列：用过去猜未来 / The multilevel feedback queue: guessing the future from the past | ../computing/systems/how-an-os-shares-a-cpu/#ch4 | how-an-os-shares-a-cpu |
 | n 元模型与数据稀疏 / n-gram models and data sparsity | ../computing/ml/how-a-chatbot-writes/#ch3 | how-a-chatbot-writes |
@@ -3293,23 +3296,27 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 加法器与进位链 / Adders and the Carry Chain | ../computing/systems/switches-that-compute/#ch4 | switches-that-compute |
 | 多版本、快照隔离与写偏斜 / Multiversioning, snapshot isolation and write skew | ../computing/systems/how-a-database-keeps-its-promises/#ch5 | how-a-database-keeps-its-promises |
 | Unicode 和 UTF-8：码点不是字节 / Unicode and UTF-8: code points are not bytes | ../computing/foundations/how-everything-becomes-bits/#ch5 | how-everything-becomes-bits |
+| 万能近似定理 / The universal approximation theorem | ../computing/ml/what-a-neural-network-is/#ch4 | what-a-neural-network-is |
 | 词向量：把词变成一串数 / Word vectors: words as lists of numbers | ../computing/ml/how-a-chatbot-writes/#ch4 | how-a-chatbot-writes |
 | 一个注意力头怎么算 / How one attention head computes | ../computing/ml/how-a-chatbot-writes/#ch5 | how-a-chatbot-writes |
 | 位图、通道和位深：图和声音怎样变成一串数 / Bitmaps, channels and bit depth: pictures and sounds as numbers | ../computing/foundations/how-everything-becomes-bits/#ch6 | how-everything-becomes-bits |
 | 门为什么要等：负载电容、扇出和环形振荡器 / Why a gate takes time: load capacitance, fan-out and the ring oscillator | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch6 | how-a-transistor-becomes-a-gate |
 | 优先级反转与优先级继承 / Priority inversion and priority inheritance | ../computing/systems/how-an-os-shares-a-cpu/#ch6 | how-an-os-shares-a-cpu |
 | 莱斯定理：程序行为的问题都不可判定 / Rice's theorem: questions about program behaviour are undecidable | ../computing/foundations/what-computers-cannot-compute/#ch7 | what-computers-cannot-compute |
+| softmax 与损失函数 / Softmax and the loss function | ../computing/ml/what-a-neural-network-is/#ch5 | what-a-neural-network-is |
 | 补码与溢出 / Two's Complement and Overflow | ../computing/systems/switches-that-compute/#ch5 | switches-that-compute |
 | 预写日志与崩溃恢复（ARIES 的想法） / Write-ahead logging and crash recovery (the ARIES idea) | ../computing/systems/how-a-database-keeps-its-promises/#ch6 | how-a-database-keeps-its-promises |
 | 同一串位，不同读法：类型、文件头和魔数 / The same bits, read different ways: types, headers and magic numbers | ../computing/foundations/how-everything-becomes-bits/#ch8 | how-everything-becomes-bits |
 | 逻辑晶体管的前沿（2026 年 12 月） / The frontier of logic transistors (December 2026) | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch9 | how-a-transistor-becomes-a-gate |
 | 可计算性的前沿（2026 年 12 月） / The computability frontier (December 2026) | ../computing/foundations/what-computers-cannot-compute/#ch10 | what-computers-cannot-compute |
 | 锁存器与亚稳态 / Latches and Metastability | ../computing/systems/switches-that-compute/#ch6 | switches-that-compute |
+| 学出来的特征与表示 / Learned features and representations | ../computing/ml/what-a-neural-network-is/#ch7 | what-a-neural-network-is |
 | 调度的前沿：EEVDF、sched_ext 与大小核 / The scheduling frontier: EEVDF, sched_ext and hybrid cores | ../computing/systems/how-an-os-shares-a-cpu/#ch9 | how-an-os-shares-a-cpu |
 | 采样温度、top-k 与 top-p / Sampling temperature, top-k and top-p | ../computing/ml/how-a-chatbot-writes/#ch6 | how-a-chatbot-writes |
 | 事务的前沿：确定性数据库、同步时钟与分布式 SQL / Transaction frontier: deterministic databases, synchronized clocks, distributed SQL | ../computing/systems/how-a-database-keeps-its-promises/#ch10 | how-a-database-keeps-its-promises |
 | 时钟、触发器与计数器 / Clocks, Flip-Flops and Counters | ../computing/systems/switches-that-compute/#ch7 | switches-that-compute |
 | 编码的前沿（2026 年 12 月） / The frontier of encoding (December 2026) | ../computing/foundations/how-everything-becomes-bits/#ch10 | how-everything-becomes-bits |
+| 神经网络的前沿（2026）：规模改变了什么 / The frontier of neural networks (2026): what scale changed | ../computing/ml/what-a-neural-network-is/#ch10 | what-a-neural-network-is |
 | 训练：用梯度下降压低交叉熵 / Training: gradient descent on cross-entropy | ../computing/ml/how-a-chatbot-writes/#ch7 | how-a-chatbot-writes |
 | 一次一个 token 的生成循环与规模 / The token-by-token loop, and scale | ../computing/ml/how-a-chatbot-writes/#ch8 | how-a-chatbot-writes |
 | 多路选择器与 ALU / Multiplexers and the ALU | ../computing/systems/switches-that-compute/#ch8 | switches-that-compute |
@@ -4240,7 +4247,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-342 个页面拥有 1470 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+343 个页面拥有 1477 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -6847,6 +6854,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 可解释性：消融、叠加与稀疏自编码器 / Interpretability: ablation, superposition and sparse autoencoders | `computing/ml/what-a-frontier-model-takes/#ch11` |
 | 2026 年的前沿：算力、价格、考卷与法规 / The frontier in 2026: compute, prices, tests and law | `computing/ml/what-a-frontier-model-takes/#ch12` |
 | 读大模型新闻时问的五个问题 / Five questions for the next AI headline | `computing/ml/what-a-frontier-model-takes/#ch13` |
+
+### 神经网络到底是什么 / What Is a Neural Network?
+
+`computing/ml/what-a-neural-network-is/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 机器学习：不写规则，给例子 / Machine learning: examples instead of rules | `computing/ml/what-a-neural-network-is/#ch1` |
+| 人工神经元与感知机 / The artificial neuron and the perceptron | `computing/ml/what-a-neural-network-is/#ch2` |
+| 隐藏层与激活函数 / Hidden layers and activation functions | `computing/ml/what-a-neural-network-is/#ch3` |
+| 万能近似定理 / The universal approximation theorem | `computing/ml/what-a-neural-network-is/#ch4` |
+| softmax 与损失函数 / Softmax and the loss function | `computing/ml/what-a-neural-network-is/#ch5` |
+| 学出来的特征与表示 / Learned features and representations | `computing/ml/what-a-neural-network-is/#ch7` |
+| 神经网络的前沿（2026）：规模改变了什么 / The frontier of neural networks (2026): what scale changed | `computing/ml/what-a-neural-network-is/#ch10` |
 
 ### 量子计算机到底能做什么 / What Quantum Computers Can Actually Do
 

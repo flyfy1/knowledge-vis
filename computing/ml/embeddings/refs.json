@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "embeddings",
- "refs": [],
+ "refs": [
+  {
+   "from": "s0e",
+   "to": "what-a-neural-network-is",
+   "anchor": "ch7"
+  }
+ ],
  "backlinks": [
   {
    "from": "how-a-chatbot-writes",
@@ -53,6 +59,15 @@
     {
      "from": "ch13",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "what-a-neural-network-is",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step1"
     }
    ]
   },

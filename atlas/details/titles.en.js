@@ -517,11 +517,13 @@ A tropical cyclone is a heat engine: potential intensity
 The weather-forecasting frontier (2026): machine-learning and physics models
 Transactions and ACID: what each letter promises
 A bit is one yes-or-no: n bits tell 2ⁿ things apart
+Machine learning: examples instead of rules
 NMOS pulls down, PMOS pulls up: the transistor as a switch
 Processes, threads and the context switch
 Switches Make Logic Gates
 Tokens and BPE tokenization
 The Turing machine: a tape, a head and a finite rule table
+The artificial neuron and the perceptron
 The CMOS inverter: one above, one below, one always off
 Hexadecimal: one digit per four bits
 Isolation levels and the five concurrency anomalies
@@ -532,6 +534,7 @@ The universal Turing machine and the Church–Turing thesis
 Counting in Binary
 Character encodings and mojibake: ASCII, GBK and garbled text
 The diagonal argument: programs are countable, functions are not
+Hidden layers and activation functions
 Logic-level restoration: why digital circuits can chain billions of stages
 The multilevel feedback queue: guessing the future from the past
 n-gram models and data sparsity
@@ -542,23 +545,27 @@ Proportional share: lottery, stride and virtual runtime
 Adders and the Carry Chain
 Multiversioning, snapshot isolation and write skew
 Unicode and UTF-8: code points are not bytes
+The universal approximation theorem
 Word vectors: words as lists of numbers
 How one attention head computes
 Bitmaps, channels and bit depth: pictures and sounds as numbers
 Why a gate takes time: load capacitance, fan-out and the ring oscillator
 Priority inversion and priority inheritance
 Rice's theorem: questions about program behaviour are undecidable
+Softmax and the loss function
 Two's Complement and Overflow
 Write-ahead logging and crash recovery (the ARIES idea)
 The same bits, read different ways: types, headers and magic numbers
 The frontier of logic transistors (December 2026)
 The computability frontier (December 2026)
 Latches and Metastability
+Learned features and representations
 The scheduling frontier: EEVDF, sched_ext and hybrid cores
 Sampling temperature, top-k and top-p
 Transaction frontier: deterministic databases, synchronized clocks, distributed SQL
 Clocks, Flip-Flops and Counters
 The frontier of encoding (December 2026)
+The frontier of neural networks (2026): what scale changed
 Training: gradient descent on cross-entropy
 The token-by-token loop, and scale
 Multiplexers and the ALU

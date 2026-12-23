@@ -83,3 +83,10 @@ Verdict: READY. Read cold in Chinese, then English.
 
 Built-By: Claude Code (claude-opus-5-6, thinking: thinking unavailable); reviewer fixes by a separate Claude Code session (claude-opus-5-6, thinking: on, effort unavailable)
 Verified-By: Claude Code reviewer session (claude-opus-5-6), independent of the writer: full read in both languages, facts, models, search aliases, build, model and browser tests
+
+## Status 2026-12-23 (registrar)
+
+Registered as computing/ml, stage senior. All 18 proposed edges added. Back-links added on gradient-descent, backpropagation, overfitting,
+cnn-feature-maps, embeddings, attention-mechanism, how-a-chatbot-writes (ch7) and switches-that-compute (ch2).
+backpropagation carried the tag 神经网络 / Neural Network as a stand-in until this page existed (2026-11-11 gap audit); it is now
+神经网络训练 / Training Neural Networks, so the plain words open this page. No concept alias was added for them.

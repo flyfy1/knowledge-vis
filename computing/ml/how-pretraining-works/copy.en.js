@@ -423,6 +423,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Computing & AI",
   "site.crumb.sub": "Machine Learning",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../what-a-neural-network-is/\">What Is a Neural Network?</a>: <a href=\"../what-a-neural-network-is/#ch11\">its chapter 11</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../how-a-chatbot-writes/\">How a Chatbot Writes a Sentence</a>",
   "site.rel.2": "<a href=\"../what-a-frontier-model-takes/\">What It Takes to Build and Run a Frontier Large Language Model</a>",

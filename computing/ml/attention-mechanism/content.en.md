@@ -50,7 +50,7 @@ nav1: 1 Scores to weights
 
 Step 1 · Scores to weights {#s1k .step-kicker i18n=text}
 
-This step answers: scores can be positive or negative, so how do they become attention weights that add up to 1? **Softmax** turns each score s into e^(β·s) (always positive; β is the sharpness) and divides by the total. The top chart shows the raw scores of “sat” against every word (the default query from step 0); the bottom chart shows the weights. Drag “sharpness β” with query and keys fixed: as β grows, the top-scoring word takes almost all the weight; as β → 0, the weights approach an even split (1/6 each). β = 0.71 is the standard choice 1/√d_k (here d_k = 2; step 4 explains why we divide by √d_k). {#s1e .explain}
+This step answers: scores can be positive or negative, so how do they become attention weights that add up to 1? **Softmax** turns each score s into e^(β·s) (always positive; β is the sharpness) and divides by the total. The top chart shows the raw scores of “sat” against every word (the default query from step 0); the bottom chart shows the weights. Drag “sharpness β” with query and keys fixed: as β grows, the top-scoring word takes almost all the weight; as β → 0, the weights approach an even split (1/6 each). β = 0.71 is the standard choice 1/√d_k (here d_k = 2; step 4 explains why we divide by √d_k). The same softmax turns scores into probabilities in the last layer of a classifier; see [[what-a-neural-network-is#ch5|What Is a Neural Network?, chapter 5]]. {#s1e .explain}
 
 ::: html step1-1
 cv1: Bar charts of raw scores and softmax weights

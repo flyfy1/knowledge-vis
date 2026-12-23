@@ -13,7 +13,7 @@ const STR = {
     s0t: "网络现在错得有多离谱？",
     nav0: "0 前向与损失",
     s0k: "第 0 步 · 前向与损失",
-    s0e: "这一步要回答：给定两个权重，这个小网络的输出离目标差多远？网络只有一条链：输入 x = 1，乘权重 w1 得到 a，经过 σ（sigmoid，把任意数压到 0 到 1 之间）得到 h，再乘权重 w2 得到输出 ŷ。<strong>损失</strong> L = ½(ŷ − 1.2)² 衡量输出与目标 1.2 的差距，越小越好。拖动两个权重（或直接点击下方的损失地图）：观察链上的数字怎样逐个变化，以及你的位置落在地图的亮处（损失小）还是暗处（损失大）。",
+    s0e: "这一步要回答：给定两个权重，这个小网络的输出离目标差多远？网络只有一条链：输入 x = 1，乘权重 w1 得到 a，经过 σ（sigmoid，把任意数压到 0 到 1 之间）得到 h，再乘权重 w2 得到输出 ŷ。<strong>损失</strong> L = ½(ŷ − 1.2)² 衡量输出与目标 1.2 的差距，越小越好。拖动两个权重（或直接点击下方的损失地图）：观察链上的数字怎样逐个变化，以及你的位置落在地图的亮处（损失小）还是暗处（损失大）。“乘权重、过 σ”的 h 就是一个人工神经元；它单独能做什么、不能做什么，见<a href=\"../what-a-neural-network-is/#ch2\">《神经网络到底是什么》第 2 章</a>。",
     cv0: "网络链条与 w1–w2 损失地图",
     s0w1L: "权重 w1",
     s0w2L: "权重 w2",
@@ -117,7 +117,8 @@ const STR = {
     "site.bl.3": "<a href=\"../how-pretraining-works/\">大模型的预训练：它到底在学什么，为什么学完就“知道”东西</a>：<a href=\"../how-pretraining-works/#ch4\">该文第 4 章</a>",
     "site.bl.4": "<a href=\"../noise-into-pictures/\">AI 是怎么把一团噪声变成一张图的</a>：<a href=\"../noise-into-pictures/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../noise-into-pictures/#ch11\">该文第 11 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.5": "<a href=\"../what-a-frontier-model-takes/\">造出并运行一个最前沿的大语言模型，需要什么</a>：<a href=\"../what-a-frontier-model-takes/#ch2\">该文第 2 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../what-a-frontier-model-takes/#ch13\">该文第 13 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.6": "<a href=\"../../../math/calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../../../math/calculus/the-best-under-constraints/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.6": "<a href=\"../what-a-neural-network-is/\">神经网络到底是什么</a>：<a href=\"../what-a-neural-network-is/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../what-a-neural-network-is/#ch11\">该文第 11 章</a>",
+    "site.bl.7": "<a href=\"../../../math/calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../../../math/calculus/the-best-under-constraints/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     docTitle: "Backpropagation · Error Flows Back Through the Network",
@@ -132,7 +133,7 @@ const STR = {
     s0t: "How wrong is the network right now?",
     nav0: "0 Forward & loss",
     s0k: "Step 0 · Forward pass and loss",
-    s0e: "This step answers: given two weights, how far is this tiny network’s output from the target? The network is one chain: input x = 1, multiplied by weight w1 gives a, passed through σ (the sigmoid, which squeezes any number into 0 to 1) gives h, multiplied by weight w2 gives the output ŷ. The <strong>loss</strong> L = ½(ŷ − 1.2)² measures the gap between the output and the target 1.2; smaller is better. Drag the two weights (or click the loss map below): watch the numbers along the chain change one by one, and whether your position lands on a bright part of the map (small loss) or a dark part (large loss).",
+    s0e: "This step answers: given two weights, how far is this tiny network’s output from the target? The network is one chain: input x = 1, multiplied by weight w1 gives a, passed through σ (the sigmoid, which squeezes any number into 0 to 1) gives h, multiplied by weight w2 gives the output ŷ. The <strong>loss</strong> L = ½(ŷ − 1.2)² measures the gap between the output and the target 1.2; smaller is better. Drag the two weights (or click the loss map below): watch the numbers along the chain change one by one, and whether your position lands on a bright part of the map (small loss) or a dark part (large loss). The step “multiply by a weight, pass through σ” is one artificial neuron; for what a single one can and cannot do, see <a href=\"../what-a-neural-network-is/#ch2\">What Is a Neural Network?, chapter 2</a>.",
     cv0: "The network chain and the w1–w2 loss map",
     s0w1L: "Weight w1",
     s0w2L: "Weight w2",
@@ -236,7 +237,8 @@ const STR = {
     "site.bl.3": "<a href=\"../how-pretraining-works/\">What Pretraining Teaches a Language Model</a>: <a href=\"../how-pretraining-works/#ch4\">its chapter 4</a>",
     "site.bl.4": "<a href=\"../noise-into-pictures/\">How a Machine Turns Noise into a Picture</a>: <a href=\"../noise-into-pictures/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../noise-into-pictures/#ch11\">its chapter 11</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.5": "<a href=\"../what-a-frontier-model-takes/\">What It Takes to Build and Run a Frontier Large Language Model</a>: <a href=\"../what-a-frontier-model-takes/#ch2\">its chapter 2</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../what-a-frontier-model-takes/#ch13\">its chapter 13</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.6": "<a href=\"../../../math/calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../../../math/calculus/the-best-under-constraints/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.6": "<a href=\"../what-a-neural-network-is/\">What Is a Neural Network?</a>: <a href=\"../what-a-neural-network-is/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../what-a-neural-network-is/#ch11\">its chapter 11</a>",
+    "site.bl.7": "<a href=\"../../../math/calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../../../math/calculus/the-best-under-constraints/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

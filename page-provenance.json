@@ -5016,6 +5016,21 @@
       "path": "engineering/flight/why-planes-fly/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "what-a-neural-network-is": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-a-neural-network-is-20261223",
+      "kind": "original",
+      "sourceRevision": "54fa9766d5ba4082eff33c012f768172ff0ad26f",
+      "previousSourceRevision": "54fa9766d5ba4082eff33c012f768172ff0ad26f",
+      "scope": {
+        "zh": "整篇长文从零编写：机器学习是什么：不写规则，给例子；一个人工神经元在算什么；神经网络为什么需要隐藏层；神经网络什么都能学会吗；神经网络怎么说出“九成是猫”；神经网络是怎么训练的；隐藏层里学到了什么；神经网络像大脑吗；神经网络为什么要用 GPU，又有哪些种类；从感知机到大模型：前沿在哪里（2026 年）；看到“AI 学会了……”，先问四件事",
+        "en": "Whole essay written from scratch: What Is Machine Learning?; What Does a Single Artificial Neuron Do?; Why Do Neural Networks Need Hidden Layers?; Can a Neural Network Learn Anything?; How Does a Neural Network Turn Scores into Probabilities?; How Is a Neural Network Trained?; What Do the Hidden Layers of a Neural Network Learn?; Is a Neural Network Like a Brain?; Why Do Neural Networks Need GPUs, and What Types Are There?; From the Perceptron to Large Models: Where Is the Frontier in 2026?; Four Questions to Ask When “AI Has Learned to…”"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-22 from model knowledge; reviewed on 2026-12-22 by a separate Claude Code session (claude-opus-5-6), which corrected both editions and opened the sources listed in the page BRIEF.md",
+      "path": "computing/ml/what-a-neural-network-is/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

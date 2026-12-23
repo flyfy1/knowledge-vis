@@ -37,6 +37,15 @@
    ]
   },
   {
+   "from": "what-a-neural-network-is",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "what-quantum-computers-do",
    "links": [
     {

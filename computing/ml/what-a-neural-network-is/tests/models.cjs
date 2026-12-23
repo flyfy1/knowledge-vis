@@ -52,7 +52,7 @@ near('stacking without a gate', 2 * (3 * 7 + 1) + 5, 6 * 7 + 7, 0);
 /* copy and registry */
 ok('same keys in both languages', Object.keys(Z).sort().join() === Object.keys(E).sort().join());
 ok('no Chinese in English', !Object.values(E).some(s => /[\u4e00-\u9fff]/.test(s)));
-{ const G = json('REGISTRY.json'); ok('7 concepts (6 + frontier), anchors exist', G.concepts.length === 7 && G.concepts.every(c => Z['toc.' + c.anchor.slice(1)])); ok('draft has no status', !json('page.json').status); ok('description about 150 characters', G.desc.en.length >= 130 && G.desc.en.length <= 165); }
+{ const G = json('REGISTRY.json'); ok('7 concepts (6 + frontier), anchors exist', G.concepts.length === 7 && G.concepts.every(c => Z['toc.' + c.anchor.slice(1)])); ok('registered as live', json('page.json').status === 'live'); ok('description about 150 characters', G.desc.en.length >= 130 && G.desc.en.length <= 165); }
 if (process.argv.includes('--retrain')) {
   const f = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'nn-')), 'w.js');
   require('child_process').execFileSync('node', [path.join(DIR, 'train.cjs'), '--out', f]); ok('retraining gives identical weights', fs.readFileSync(f, 'utf8') === fs.readFileSync(path.join(DIR, 'weights.js'), 'utf8')); fs.rmSync(path.dirname(f), { recursive: true });

@@ -69,7 +69,7 @@ const STR = {
     nav5: "5 让机器学核",
     s5step: "第 5 步 · ",
     s5k: "终章 · 让机器学出核",
-    s5e: "<b>这一步回答：CNN 里的核是怎样来的？</b>我们不手写核，而是从“什么都不做”的核出发，给机器一张图和一张目标特征图，用梯度下降反复调整九个权重，使输出与目标的均方误差越来越小。结果和手写的竖直边缘核几乎一样：学出的核与目标逐格对比。点“训练”，调学习率，再看误差曲线（对数刻度）。学习率太大会发散。",
+    s5e: "<b>这一步回答：CNN 里的核是怎样来的？</b>我们不手写核，而是从“什么都不做”的核出发，给机器一张图和一张目标特征图，用梯度下降反复调整九个权重，使输出与目标的均方误差越来越小。结果和手写的竖直边缘核几乎一样：学出的核与目标逐格对比。点“训练”，调学习率，再看误差曲线（对数刻度）。学习率太大会发散。普通的隐藏层也会这样自己长出对笔画敏感的单元，见<a href=\"../what-a-neural-network-is/#ch7\">《神经网络到底是什么》第 7 章</a>。",
     s5cv: "学出的核与目标核的对比，以及训练误差随步数下降的曲线",
     lblLr: "学习率",
     train1: "训练 1 步",
@@ -114,7 +114,8 @@ const STR = {
     "site.crumb.cat": "计算与智能",
     "site.crumb.sub": "机器学习",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../noise-into-pictures/\">AI 是怎么把一团噪声变成一张图的</a>：<a href=\"../noise-into-pictures/#ch4\">该文第 4 章</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.1": "<a href=\"../noise-into-pictures/\">AI 是怎么把一团噪声变成一张图的</a>：<a href=\"../noise-into-pictures/#ch4\">该文第 4 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.2": "<a href=\"../what-a-neural-network-is/\">神经网络到底是什么</a>：<a href=\"../what-a-neural-network-is/#ch7\">该文第 7 章</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../what-a-neural-network-is/#ch9\">该文第 9 章</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -184,7 +185,7 @@ const STR = {
     nav5: "5 Learn the kernel",
     s5step: "Step 5 · ",
     s5k: "Finale · learning the kernel",
-    s5e: "<b>This step answers: where do the kernels in a CNN come from?</b> Instead of hand-writing a kernel we start from the “do nothing” kernel, give the machine an image and a target feature map, and use gradient descent to adjust the nine weights so the mean squared error between output and target keeps shrinking. The result ends up almost identical to the hand-made vertical-edge kernel: compare the learned kernel with the target cell by cell. Press Train, change the learning rate and watch the error curve (log scale). A learning rate that is too large diverges.",
+    s5e: "<b>This step answers: where do the kernels in a CNN come from?</b> Instead of hand-writing a kernel we start from the “do nothing” kernel, give the machine an image and a target feature map, and use gradient descent to adjust the nine weights so the mean squared error between output and target keeps shrinking. The result ends up almost identical to the hand-made vertical-edge kernel: compare the learned kernel with the target cell by cell. Press Train, change the learning rate and watch the error curve (log scale). A learning rate that is too large diverges. Ordinary hidden layers grow stroke detectors in the same way; see <a href=\"../what-a-neural-network-is/#ch7\">What Is a Neural Network?, chapter 7</a>.",
     s5cv: "Learned kernel versus target kernel and the training error falling with steps",
     lblLr: "Learning rate",
     train1: "Train 1 step",
@@ -229,7 +230,8 @@ const STR = {
     "site.crumb.cat": "Computing & AI",
     "site.crumb.sub": "Machine Learning",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../noise-into-pictures/\">How a Machine Turns Noise into a Picture</a>: <a href=\"../noise-into-pictures/#ch4\">its chapter 4</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.1": "<a href=\"../noise-into-pictures/\">How a Machine Turns Noise into a Picture</a>: <a href=\"../noise-into-pictures/#ch4\">its chapter 4</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.2": "<a href=\"../what-a-neural-network-is/\">What Is a Neural Network?</a>: <a href=\"../what-a-neural-network-is/#ch7\">its chapter 7</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../what-a-neural-network-is/#ch9\">its chapter 9</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let currentLang = 'en';

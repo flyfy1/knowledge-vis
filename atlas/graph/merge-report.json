@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1473,
-    "edges": 2601,
+    "nodes": 1480,
+    "edges": 2619,
     "trails": 14,
     "questions": 124,
-    "fragments": 313
+    "fragments": 314
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -9092,6 +9092,181 @@
       ]
     },
     {
+      "concept": "learning-from-examples",
+      "page": "overfitting",
+      "taughtBy": [
+        "overfitting"
+      ]
+    },
+    {
+      "concept": "learning-from-examples",
+      "page": "decision-trees",
+      "taughtBy": [
+        "decision-trees"
+      ]
+    },
+    {
+      "concept": "learning-from-examples",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "artificial-neuron-perceptron",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "artificial-neuron-perceptron",
+      "page": "action-potential",
+      "taughtBy": [
+        "action-potential"
+      ]
+    },
+    {
+      "concept": "artificial-neuron-perceptron",
+      "page": "linear-functions",
+      "taughtBy": [
+        "slope"
+      ]
+    },
+    {
+      "concept": "hidden-layers-nonlinearity",
+      "page": "switches-that-compute",
+      "taughtBy": [
+        "relay-logic-gates",
+        "nand-universality",
+        "binary-numbers",
+        "ripple-carry-adder",
+        "twos-complement-overflow",
+        "latch-metastability",
+        "clock-counter",
+        "mux-alu",
+        "stored-program-machine",
+        "floating-point-rounding",
+        "real-processor-scale"
+      ]
+    },
+    {
+      "concept": "hidden-layers-nonlinearity",
+      "page": "linear-transform",
+      "taughtBy": [
+        "determinant",
+        "matrix-transform"
+      ]
+    },
+    {
+      "concept": "hidden-layers-nonlinearity",
+      "page": "backpropagation",
+      "taughtBy": [
+        "backpropagation"
+      ]
+    },
+    {
+      "concept": "universal-approximation",
+      "page": "overfitting",
+      "taughtBy": [
+        "overfitting"
+      ]
+    },
+    {
+      "concept": "universal-approximation",
+      "page": "taylor-series",
+      "taughtBy": [
+        "taylor-series"
+      ]
+    },
+    {
+      "concept": "universal-approximation",
+      "page": "gradient-descent",
+      "taughtBy": [
+        "gradient-descent"
+      ]
+    },
+    {
+      "concept": "softmax-loss",
+      "page": "entropy",
+      "taughtBy": [
+        "cross-entropy",
+        "information-entropy"
+      ]
+    },
+    {
+      "concept": "softmax-loss",
+      "page": "llm-sampling",
+      "taughtBy": [
+        "llm-sampling"
+      ]
+    },
+    {
+      "concept": "softmax-loss",
+      "page": "how-a-chatbot-writes",
+      "taughtBy": [
+        "tokens-bpe",
+        "next-token-bigram",
+        "ngram-sparsity",
+        "word-vectors",
+        "attention-head",
+        "temperature-top-p",
+        "training-cross-entropy",
+        "generation-loop-scale",
+        "using-chatbots-wisely"
+      ]
+    },
+    {
+      "concept": "learned-features-representation",
+      "page": "cnn-feature-maps",
+      "taughtBy": [
+        "cnn-feature-maps"
+      ]
+    },
+    {
+      "concept": "learned-features-representation",
+      "page": "embeddings",
+      "taughtBy": [
+        "embeddings"
+      ]
+    },
+    {
+      "concept": "neural-network-scale-frontier",
+      "page": "what-a-frontier-model-takes",
+      "taughtBy": [
+        "transformer-block",
+        "induction-head",
+        "residual-layernorm",
+        "parameters-flops",
+        "training-loss-curve",
+        "scaling-laws-chinchilla",
+        "training-cost",
+        "lora-finetuning",
+        "benchmark-noise",
+        "kv-cache",
+        "inference-roofline",
+        "quantization",
+        "mixture-of-experts",
+        "speculative-decoding",
+        "interpretability-ablation",
+        "frontier-2026",
+        "reading-ai-news"
+      ]
+    },
+    {
+      "concept": "neural-network-scale-frontier",
+      "page": "how-pretraining-works",
+      "taughtBy": [
+        "pretraining-data-pipeline",
+        "prediction-is-compression",
+        "distributed-training-parallelism",
+        "mlp-key-value-memory",
+        "long-tail-knowledge-cutoff",
+        "adding-knowledge-to-llm",
+        "pretraining-frontier"
+      ]
+    },
+    {
       "concept": "dcf-valuation",
       "page": "compound-interest",
       "taughtBy": [
@@ -16167,13 +16342,13 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3281390,
+  "sizeBytes": 3298368,
   "questionsBytes": 173006,
-  "combinedBytes": 3454396,
-  "indexBytes": 59261,
+  "combinedBytes": 3471374,
+  "indexBytes": 59559,
   "chunkBytes": {
     "math.nodes": 67019,
-    "math.edges": 200502,
+    "math.edges": 202484,
     "math.questions": 36438,
     "waves.nodes": 74385,
     "waves.edges": 158983,
@@ -16182,22 +16357,22 @@
     "circuits.edges": 83865,
     "circuits.questions": 12351,
     "systems.nodes": 36301,
-    "systems.edges": 116622,
+    "systems.edges": 117189,
     "systems.questions": 21577,
     "measurement.nodes": 46144,
-    "measurement.edges": 181797,
+    "measurement.edges": 183833,
     "measurement.questions": 30126,
     "matter.nodes": 74163,
     "matter.edges": 89624,
     "matter.questions": 7898,
     "life.nodes": 106611,
-    "life.edges": 90646,
+    "life.edges": 91200,
     "life.questions": 2806,
     "earth.nodes": 41408,
     "earth.edges": 75386,
     "earth.questions": 6822,
-    "computing.nodes": 488819,
-    "computing.edges": 446138,
+    "computing.nodes": 493912,
+    "computing.edges": 455688,
     "computing.questions": 2766,
     "society.nodes": 296574,
     "society.edges": 455856,
@@ -16206,12 +16381,12 @@
     "tech.edges": 103872,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 55600,
-    "titles.en": 65063
+    "titles.zh": 55820,
+    "titles.en": 65349
   },
   "titleBytes": {
-    "zh": 55600,
-    "en": 65063
+    "zh": 55820,
+    "en": 65349
   },
-  "upfrontBytes": 124324
+  "upfrontBytes": 124908
 }

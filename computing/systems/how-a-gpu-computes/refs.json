@@ -20,6 +20,19 @@
  ],
  "backlinks": [
   {
+   "from": "what-a-neural-network-is",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch7"
+    },
+    {
+     "from": "ch9",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "how-chromium-renders-a-web-page",
    "links": [
     {

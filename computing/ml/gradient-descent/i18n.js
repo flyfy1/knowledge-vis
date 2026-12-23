@@ -17,7 +17,7 @@ const STR = {
     s0t: "一颗球，一条步长生死线",
     nav0: "0 生死线",
     s0k: "第 0 步 · 钩子",
-    s0e: "先把世界简化到只剩一条抛物线：f(x) = x²，谷底在 x = 0。球从 x = 2 出发，规矩只有一条：<strong>x ← x − η·f′(x)</strong>，其中 f′(x) = 2x 是脚下的坡度，η（学习率）是你迈步的胆量。η 太小，球一步步挪蹭；η = 0.5，一步正落谷底；再大一点，球开始在两壁之间横跳着收敛；η = 1，它在 ±2 之间永远弹下去；η 再大——当场飞出去。整个深度学习调来调去的，本质上就是这根滑杆。<strong>先把它玩到飞出去为止。</strong>",
+    s0e: "先把世界简化到只剩一条抛物线：f(x) = x²，谷底在 x = 0。球从 x = 2 出发，规矩只有一条：<strong>x ← x − η·f′(x)</strong>，其中 f′(x) = 2x 是脚下的坡度，η（学习率）是你迈步的胆量。η 太小，球一步步挪蹭；η = 0.5，一步正落谷底；再大一点，球开始在两壁之间横跳着收敛；η = 1，它在 ±2 之间永远弹下去；η 再大——当场飞出去。整个深度学习调来调去的，本质上就是这根滑杆。<strong>先把它玩到飞出去为止。</strong>（被这样调的那些数是什么、一个网络里有多少个，见<a href=\"../what-a-neural-network-is/#ch6\">《神经网络到底是什么》第 6 章</a>。）",
     s0formula: "xₙ₊₁ = xₙ − η·2xₙ = (1 − 2η)·xₙ",
     s0etaLab: "η · 学习率（步长）",
     s0step: "迈一步",
@@ -183,12 +183,13 @@ const STR = {
     "site.bl.7": "<a href=\"../noise-into-pictures/\">AI 是怎么把一团噪声变成一张图的</a>：<a href=\"../noise-into-pictures/#ch3\">该文第 3 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../noise-into-pictures/#ch11\">该文第 11 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.8": "<a href=\"../overfitting/\">过拟合</a>：<a href=\"../overfitting/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.9": "<a href=\"../what-a-frontier-model-takes/\">造出并运行一个最前沿的大语言模型，需要什么</a>：<a href=\"../what-a-frontier-model-takes/#ch13\">该文第 13 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.10": "<a href=\"../../../earth/geo/contour-lines/\">等高线</a>：<a href=\"../../../earth/geo/contour-lines/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.11": "<a href=\"../../../math/calculus/newton-method/\">牛顿法求根 · 沿切线一刀跳向零点</a>：<a href=\"../../../math/calculus/newton-method/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.12": "<a href=\"../../../math/calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：→ <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../math/calculus/the-best-under-constraints/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>、<a href=\"#step5\">本页第 5 步</a>、<a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../math/calculus/the-best-under-constraints/#ch6\">该文第 6 章</a> → <a href=\"#step4\">本页第 4 步</a>、<a href=\"#step2\">本页第 2 步</a>、<a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.13": "<a href=\"../../../math/linear-algebra/eigenvectors/\">特征值与特征向量 · 矩阵不转的那些方向</a>：<a href=\"../../../math/linear-algebra/eigenvectors/#step4\">该课第 4 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../math/linear-algebra/eigenvectors/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.14": "<a href=\"../../../probability/statistics/regression-correlation/\">回归与相关 · 散点云里拉一条最贴的线</a>：<a href=\"../../../probability/statistics/regression-correlation/#step5\">该课第 5 步</a> → <a href=\"#step6\">本页第 6 步</a>",
-    "site.bl.15": "<a href=\"../../../probability/stochastic/entropy/\">熵 · 惊讶的平均值</a>：<a href=\"../../../probability/stochastic/entropy/#step5\">该课第 5 步</a> → <a href=\"#step6\">本页第 6 步</a>"
+    "site.bl.10": "<a href=\"../what-a-neural-network-is/\">神经网络到底是什么</a>：<a href=\"../what-a-neural-network-is/#ch6\">该文第 6 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../what-a-neural-network-is/#ch11\">该文第 11 章</a>",
+    "site.bl.11": "<a href=\"../../../earth/geo/contour-lines/\">等高线</a>：<a href=\"../../../earth/geo/contour-lines/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.12": "<a href=\"../../../math/calculus/newton-method/\">牛顿法求根 · 沿切线一刀跳向零点</a>：<a href=\"../../../math/calculus/newton-method/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.13": "<a href=\"../../../math/calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：→ <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../math/calculus/the-best-under-constraints/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>、<a href=\"#step5\">本页第 5 步</a>、<a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../math/calculus/the-best-under-constraints/#ch6\">该文第 6 章</a> → <a href=\"#step4\">本页第 4 步</a>、<a href=\"#step2\">本页第 2 步</a>、<a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.14": "<a href=\"../../../math/linear-algebra/eigenvectors/\">特征值与特征向量 · 矩阵不转的那些方向</a>：<a href=\"../../../math/linear-algebra/eigenvectors/#step4\">该课第 4 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../math/linear-algebra/eigenvectors/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.15": "<a href=\"../../../probability/statistics/regression-correlation/\">回归与相关 · 散点云里拉一条最贴的线</a>：<a href=\"../../../probability/statistics/regression-correlation/#step5\">该课第 5 步</a> → <a href=\"#step6\">本页第 6 步</a>",
+    "site.bl.16": "<a href=\"../../../probability/stochastic/entropy/\">熵 · 惊讶的平均值</a>：<a href=\"../../../probability/stochastic/entropy/#step5\">该课第 5 步</a> → <a href=\"#step6\">本页第 6 步</a>"
   },
   en: {
     docTitle: "Gradient Descent · Downhill in the Dark · One Interaction per Step",
@@ -199,7 +200,7 @@ const STR = {
     s0t: "One ball, one step-size line between life and death",
     nav0: "0 The Line",
     s0k: "Step 0 · The Hook",
-    s0e: "Shrink the world to a single parabola: f(x) = x², valley floor at x = 0. The ball starts at x = 2 and obeys one rule: <strong>x ← x − η·f′(x)</strong>, where f′(x) = 2x is the slope underfoot and η (the learning rate) is how bold a step you take. Too small, and the ball inches along; η = 0.5 lands it exactly on the floor in one step; a bit larger and it starts bouncing wall to wall as it converges; at η = 1 it bounces between ±2 forever; any larger — it launches clean off the chart. All of deep learning tuning is, at bottom, this one slider. <strong>Play with it until it explodes.</strong>",
+    s0e: "Shrink the world to a single parabola: f(x) = x², valley floor at x = 0. The ball starts at x = 2 and obeys one rule: <strong>x ← x − η·f′(x)</strong>, where f′(x) = 2x is the slope underfoot and η (the learning rate) is how bold a step you take. Too small, and the ball inches along; η = 0.5 lands it exactly on the floor in one step; a bit larger and it starts bouncing wall to wall as it converges; at η = 1 it bounces between ±2 forever; any larger — it launches clean off the chart. All of deep learning tuning is, at bottom, this one slider. <strong>Play with it until it explodes.</strong> (What the numbers being tuned are, and how many a network has: <a href=\"../what-a-neural-network-is/#ch6\">What Is a Neural Network?, chapter 6</a>.)",
     s0formula: "xₙ₊₁ = xₙ − η·2xₙ = (1 − 2η)·xₙ",
     s0etaLab: "η · learning rate (step size)",
     s0step: "Take a step",
@@ -365,12 +366,13 @@ const STR = {
     "site.bl.7": "<a href=\"../noise-into-pictures/\">How a Machine Turns Noise into a Picture</a>: <a href=\"../noise-into-pictures/#ch3\">its chapter 3</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../noise-into-pictures/#ch11\">its chapter 11</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.8": "<a href=\"../overfitting/\">Overfitting</a>: <a href=\"../overfitting/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.9": "<a href=\"../what-a-frontier-model-takes/\">What It Takes to Build and Run a Frontier Large Language Model</a>: <a href=\"../what-a-frontier-model-takes/#ch13\">its chapter 13</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.10": "<a href=\"../../../earth/geo/contour-lines/\">Contour Lines</a>: <a href=\"../../../earth/geo/contour-lines/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.11": "<a href=\"../../../math/calculus/newton-method/\">Newton’s Method · Leap to the Root Along a Tangent</a>: <a href=\"../../../math/calculus/newton-method/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.12": "<a href=\"../../../math/calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../math/calculus/the-best-under-constraints/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>, <a href=\"#step5\">this page step 5</a>, <a href=\"#step2\">this page step 2</a>; <a href=\"../../../math/calculus/the-best-under-constraints/#ch6\">its chapter 6</a> → <a href=\"#step4\">this page step 4</a>, <a href=\"#step2\">this page step 2</a>, <a href=\"#step5\">this page step 5</a>",
-    "site.bl.13": "<a href=\"../../../math/linear-algebra/eigenvectors/\">Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn</a>: <a href=\"../../../math/linear-algebra/eigenvectors/#step4\">its step 4</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../math/linear-algebra/eigenvectors/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.14": "<a href=\"../../../probability/statistics/regression-correlation/\">Regression & Correlation · The Best Line Through a Cloud</a>: <a href=\"../../../probability/statistics/regression-correlation/#step5\">its step 5</a> → <a href=\"#step6\">this page step 6</a>",
-    "site.bl.15": "<a href=\"../../../probability/stochastic/entropy/\">Entropy · The Average of Surprise</a>: <a href=\"../../../probability/stochastic/entropy/#step5\">its step 5</a> → <a href=\"#step6\">this page step 6</a>"
+    "site.bl.10": "<a href=\"../what-a-neural-network-is/\">What Is a Neural Network?</a>: <a href=\"../what-a-neural-network-is/#ch6\">its chapter 6</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../what-a-neural-network-is/#ch11\">its chapter 11</a>",
+    "site.bl.11": "<a href=\"../../../earth/geo/contour-lines/\">Contour Lines</a>: <a href=\"../../../earth/geo/contour-lines/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.12": "<a href=\"../../../math/calculus/newton-method/\">Newton’s Method · Leap to the Root Along a Tangent</a>: <a href=\"../../../math/calculus/newton-method/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.13": "<a href=\"../../../math/calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../math/calculus/the-best-under-constraints/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>, <a href=\"#step5\">this page step 5</a>, <a href=\"#step2\">this page step 2</a>; <a href=\"../../../math/calculus/the-best-under-constraints/#ch6\">its chapter 6</a> → <a href=\"#step4\">this page step 4</a>, <a href=\"#step2\">this page step 2</a>, <a href=\"#step5\">this page step 5</a>",
+    "site.bl.14": "<a href=\"../../../math/linear-algebra/eigenvectors/\">Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn</a>: <a href=\"../../../math/linear-algebra/eigenvectors/#step4\">its step 4</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../math/linear-algebra/eigenvectors/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.15": "<a href=\"../../../probability/statistics/regression-correlation/\">Regression & Correlation · The Best Line Through a Cloud</a>: <a href=\"../../../probability/statistics/regression-correlation/#step5\">its step 5</a> → <a href=\"#step6\">this page step 6</a>",
+    "site.bl.16": "<a href=\"../../../probability/stochastic/entropy/\">Entropy · The Average of Surprise</a>: <a href=\"../../../probability/stochastic/entropy/#step5\">its step 5</a> → <a href=\"#step6\">this page step 6</a>"
   }
 };
 

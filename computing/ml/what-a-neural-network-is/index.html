@@ -164,6 +164,7 @@
     <p class="sub" data-i18n-html="hero.sub">一堆乘法和加法，<br>怎么就能认出猫、听懂话？</p>
     <p class="lead" data-i18n-html="hero.lead">神经网络是一个带有很多可调数字的计算公式，这些数字的行话叫<strong>参数</strong>。它把输入的数字分别乘上一些系数、加起来、过一道简单的“门”，再把结果交给下一层重复一遍，最后输出一个答案。<strong>这些系数没有人去写，是拿大量例子一点点调出来的；调的过程就叫训练。</strong>手机相册认脸、语音转文字、聊天 AI，里面都是这一种东西，区别主要在大小、接法和喂的例子。这篇文章从只有三个可调数字的一个神经元开始，走到一个在本页里真的能认数字的小网络，最后说到有几千亿个可调数字的大模型。</p>
     <p class="note" data-i18n-html="hero.note">这一页由一个 AI 写成，而写它的那个 AI 本身就是一个神经网络。页面里的模型都很小，但都是真的：第 3、4 章的网络在你的浏览器里当场训练；第 7 章认数字的网络用同目录的 <code>train.cjs</code> 训练好再附上，它学的“手写数字”由程序画出来，不是真人的笔迹。读这篇只需要初中代数。如果忘了，可以先看<a href="../../../math/algebra/linear-functions/#step2">直线的斜率</a>、<a href="../../../math/algebra/coordinate-plane/#step2">平面直角坐标系</a>和<a href="../../../probability/inference/bayes-updating/#step0">概率是什么</a>。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-what-a-neural-network-is-20261223" data-source-revision="54fa9766d5ba4082eff33c012f768172ff0ad26f" data-model="claude-opus-5-6" data-thinking="thinking unavailable"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">由 Claude Code（Claude Opus 5.6）凭模型知识写成，2026-12-22；页面里的数字由本页代码算出，数字分类器由 train.cjs 实际训练。同日由另一个 Claude Opus 5.6 会话独立复核。</span><span class="provenance-en" lang="en">Written by Claude Code (Claude Opus 5.6) from model knowledge, 2026-12-22; the numbers come from this page's own code, and the digit classifier was actually trained by train.cjs. Independently reviewed the same day by a separate Claude Opus 5.6 session.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-6 · 思考深度：thinking unavailable</span><span class="provenance-en" lang="en">Model: claude-opus-5-6 · Thinking: thinking unavailable</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：机器学习是什么：不写规则，给例子；一个人工神经元在算什么；神经网络为什么需要隐藏层；神经网络什么都能学会吗；神经网络怎么说出“九成是猫”；神经网络是怎么训练的；隐藏层里学到了什么；神经网络像大脑吗；神经网络为什么要用 GPU，又有哪些种类；从感知机到大模型：前沿在哪里（2026 年）；看到“AI 学会了……”，先问四件事。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: What Is Machine Learning?; What Does a Single Artificial Neuron Do?; Why Do Neural Networks Need Hidden Layers?; Can a Neural Network Learn Anything?; How Does a Neural Network Turn Scores into Probabilities?; How Is a Neural Network Trained?; What Do the Hidden Layers of a Neural Network Learn?; Is a Neural Network Like a Brain?; Why Do Neural Networks Need GPUs, and What Types Are There?; From the Perceptron to Large Models: Where Is the Frontier in 2026?; Four Questions to Ask When “AI Has Learned to…”.</span></p><p>claude-code-what-a-neural-network-is-20261223 · <a href="https://github.com/flyfy1/knowledge-vis/commit/54fa9766d5ba4082eff33c012f768172ff0ad26f"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 54fa9766</a></p></details>
   </div>
 </header>
 
@@ -493,25 +494,29 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../attention-mechanism/">注意力机制 · 每个词决定看谁</a>：<a href="../attention-mechanism/#step1">该课第 1 步</a> → <a href="#ch5">本页第 5 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../backpropagation/">反向传播 · 误差沿网络回流</a>：<a href="../backpropagation/#step0">该课第 0 步</a> → <a href="#ch2">本页第 2 章</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../cnn-feature-maps/">卷积神经网络的特征图 · 小窗口怎样“看”图</a>：<a href="../cnn-feature-maps/#step5">该课第 5 步</a> → <a href="#ch7">本页第 7 章</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../embeddings/">词向量 · 把词摆成地图</a>：<a href="../embeddings/#step0">该课第 0 步</a> → <a href="#ch7">本页第 7 章</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../gradient-descent/">梯度下降 · 摸黑下山</a>：<a href="../gradient-descent/#step0">该课第 0 步</a> → <a href="#ch6">本页第 6 章</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../how-a-chatbot-writes/">聊天 AI 是怎么“写”出一句话的</a>：<a href="../how-a-chatbot-writes/#ch7">该文第 7 章</a> → <a href="#ch3">本页第 3 章</a></li>
+      <li data-i18n-html="site.bl.7"><a href="../overfitting/">过拟合</a>：<a href="../overfitting/#step1">该课第 1 步</a> → <a href="#ch1">本页第 1 章</a></li>
+      <li data-i18n-html="site.bl.8"><a href="../../systems/switches-that-compute/">一堆开关是怎么学会算数的</a>：<a href="../../systems/switches-that-compute/#ch2">该文第 2 章</a> → <a href="#ch3">本页第 3 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/overfitting/">过拟合</a></li>
-      <li data-i18n-html="site.rel.2"><a href="../../../variants/claude-code/decision-trees/">决策树与信息增益</a></li>
-      <li data-i18n-html="site.rel.3"><a href="../../../variants/claude-code/regression-correlation/">回归与相关 · 散点云里拉一条最贴的线</a></li>
-      <li data-i18n-html="site.rel.4"><a href="../../../variants/claude-code/action-potential/">神经动作电位 · 一次脉冲如何跑过神经元</a></li>
-      <li data-i18n-html="site.rel.5"><a href="../../../variants/claude-code/linear-functions/">一次函数 · 斜率是陡缓，截距是起点</a></li>
-      <li data-i18n-html="site.rel.6"><a href="../../systems/switches-that-compute/">一堆开关是怎么学会算数的</a></li>
-      <li data-i18n-html="site.rel.7"><a href="../../../variants/claude-code/linear-transform/">二维线性变换 · 矩阵如何挪动平面</a></li>
-      <li data-i18n-html="site.rel.8"><a href="../../../variants/claude-code/backpropagation/">反向传播 · 误差沿网络回流</a></li>
-      <li data-i18n-html="site.rel.9"><a href="../../../variants/claude-code/taylor-series/">泰勒级数 · 把曲线一项项贴上去</a></li>
-      <li data-i18n-html="site.rel.10"><a href="../../../variants/claude-code/gradient-descent/">梯度下降 · 摸黑下山</a></li>
-      <li data-i18n-html="site.rel.11"><a href="../../../variants/claude-code/entropy/">熵 · 惊讶的平均值</a></li>
-      <li data-i18n-html="site.rel.12"><a href="../../../variants/claude-code/llm-sampling/">大语言模型如何逐词生成</a></li>
-      <li data-i18n-html="site.rel.13"><a href="../how-a-chatbot-writes/">聊天 AI 是怎么“写”出一句话的</a></li>
-      <li data-i18n-html="site.rel.14"><a href="../../../variants/claude-code/cnn-feature-maps/">卷积神经网络的特征图 · 小窗口怎样“看”图</a></li>
-      <li data-i18n-html="site.rel.15"><a href="../../../variants/claude-code/embeddings/">词向量 · 把词摆成地图</a></li>
-      <li data-i18n-html="site.rel.16"><a href="../what-a-frontier-model-takes/">造出并运行一个最前沿的大语言模型，需要什么</a></li>
-      <li data-i18n-html="site.rel.17"><a href="../how-pretraining-works/">大模型的预训练：它到底在学什么，为什么学完就“知道”东西</a></li>
+      <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/decision-trees/">决策树与信息增益</a></li>
+      <li data-i18n-html="site.rel.2"><a href="../../../variants/claude-code/regression-correlation/">回归与相关 · 散点云里拉一条最贴的线</a></li>
+      <li data-i18n-html="site.rel.3"><a href="../../../variants/claude-code/action-potential/">神经动作电位 · 一次脉冲如何跑过神经元</a></li>
+      <li data-i18n-html="site.rel.4"><a href="../../../variants/claude-code/linear-functions/">一次函数 · 斜率是陡缓，截距是起点</a></li>
+      <li data-i18n-html="site.rel.5"><a href="../../../variants/claude-code/linear-transform/">二维线性变换 · 矩阵如何挪动平面</a></li>
+      <li data-i18n-html="site.rel.6"><a href="../../../variants/claude-code/taylor-series/">泰勒级数 · 把曲线一项项贴上去</a></li>
+      <li data-i18n-html="site.rel.7"><a href="../../../variants/claude-code/entropy/">熵 · 惊讶的平均值</a></li>
+      <li data-i18n-html="site.rel.8"><a href="../../../variants/claude-code/llm-sampling/">大语言模型如何逐词生成</a></li>
+      <li data-i18n-html="site.rel.9"><a href="../what-a-frontier-model-takes/">造出并运行一个最前沿的大语言模型，需要什么</a></li>
+      <li data-i18n-html="site.rel.10"><a href="../how-pretraining-works/">大模型的预训练：它到底在学什么，为什么学完就“知道”东西</a></li>
     </ul>
   </div>
 </section>
@@ -519,11 +524,11 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>罗森布拉特（F. Rosenblatt）1958 年关于感知机的论文（Psychological Review）；明斯基与派珀特《Perceptrons》（1969）；鲁梅尔哈特、辛顿与威廉姆斯 1986 年关于反向传播的论文（Nature）；西本科 1989 年、霍尼克 1991 年、Leshno 等 1993 年关于万能近似的论文；LeCun 等 1998 年的 LeNet-5；Krizhevsky、Sutskever 与 Hinton 2012 年的 AlexNet；Radford 等 2019 年的 GPT-2；Brown 等 2020 年的 GPT-3；Szegedy 等 2013 年关于对抗样本的论文；Jumper 等 2021 年的 AlphaFold 2（Nature）；Belkin 等 2019 年关于双重下降的论文（PNAS）；Hoffmann 等 2022 年关于规模定律的论文；Wei 等 2022 年与 Schaeffer 等 2023 年关于能力“突然出现”的两篇论文；Templeton 等 2024 年《Scaling Monosemanticity》（拆解内部特征）。延伸阅读：Michael Nielsen《Neural Networks and Deep Learning》（网上免费）；Goodfellow、Bengio 与 Courville《Deep Learning》第 6 章（图 4 的异或解法出自这里）。以上凭记忆列出；复核时打开了 AlexNet、Szegedy、Belkin、Hoffmann、Wei、Schaeffer 六篇的摘要页，其余没有重新打开。</p><p><strong>模型。</strong>第 2 章：20 个虚构的瓜，感知机改错规则，步长 0.1。第 3 章：2-2-1 网络，隐藏层 tanh、输出 S 形函数，交叉熵，全部四个例子一起做梯度下降，步长 0.5，4,000 步。第 4 章：一层 ReLU，81 个点，Adam 优化器，6,000 步，误差为均方根。第 5 章：softmax 与交叉熵的精确公式。第 7 章：196-24-10 全连接网络，Adam，每批 32 张，16,000 步；数字由程序按几种写法画出，再随机弯曲、倾斜、拉伸、旋转并加噪，不是 MNIST，也没有用真人笔迹。训练脚本 <code>train.cjs</code> 使用固定的随机种子，可以重新跑出同样的权重。本文由 Claude Code（Claude Opus 5.6）于 2026-12-22 写成，同日由另一个 Claude Opus 5.6 会话独立复核。</p></div></footer>
 
-<script src="models.js?v=20261222a"></script>
-<script src="weights.js?v=20261222a"></script>
-<script src="copy.zh.js?v=20261222a"></script>
-<script src="copy.en.js?v=20261222a" onerror="void 0"></script>
-<script src="app.js?v=20261222a"></script>
+<script src="models.js?v=20261223a"></script>
+<script src="weights.js?v=20261223a"></script>
+<script src="copy.zh.js?v=20261223a"></script>
+<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
+<script src="app.js?v=20261223a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

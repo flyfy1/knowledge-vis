@@ -453,6 +453,10 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../what-a-neural-network-is/">神经网络到底是什么</a>：<a href="../what-a-neural-network-is/#ch11">该文第 11 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../how-a-chatbot-writes/">聊天 AI 是怎么“写”出一句话的</a></li>
@@ -468,10 +472,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>T. Brown 等，Language Models are Few-Shot Learners（GPT-3），2020。A. Radford 等，Improving Language Understanding by Generative Pre-Training（GPT），2018。Llama 3 技术报告：A. Grattafiori 等，The Llama 3 Herd of Models，2024。DeepSeek-AI，DeepSeek-V3 Technical Report，2024。C. Raffel 等，Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer（C4），JMLR 2020。J. Rae 等，Scaling Language Models: Methods, Analysis & Insights from Training Gopher，2021。G. Penedo 等，The FineWeb Datasets，2024。K. Lee 等，Deduplicating Training Data Makes Language Models Better，ACL 2022。C. Shannon，A Mathematical Theory of Communication，1948。G. Delétang 等，Language Modeling Is Compression，2023（ICLR 2024）。K. Li 等，Emergent World Representations（Othello-GPT），ICLR 2023。N. Nanda 等，Emergent Linear Representations in World Models of Self-Supervised Sequence Models，2023。D. Kingma、J. Ba，Adam，2014；I. Loshchilov、F. Hutter，Decoupled Weight Decay Regularization，2017/2019。G. Zhang 等，Which Algorithmic Choices Matter at Which Batch Sizes?（带噪声的二次模型），NeurIPS 2019。A. Chowdhery 等，PaLM，2022。S. Rajbhandari 等，ZeRO，2019。M. Shoeybi 等，Megatron-LM，2019。Y. Huang 等，GPipe，2018。J. Kaplan 等，Scaling Laws for Neural Language Models，2020。J. Hoffmann 等，Training Compute-Optimal Large Language Models，2022。T. Besiroglu 等，Chinchilla Scaling: A Replication Attempt，2024。N. Sardana、J. Frankle，Beyond Chinchilla-Optimal，2023。N. Muennighoff 等，Scaling Data-Constrained Language Models，NeurIPS 2023。</p><p>M. Geva 等，Transformer Feed-Forward Layers Are Key-Value Memories，EMNLP 2021。K. Meng 等，Locating and Editing Factual Associations in GPT（ROME），NeurIPS 2022。M. Geva 等，Dissecting Recall of Factual Associations in Auto-Regressive Language Models，EMNLP 2023。N. Elhage 等，Toy Models of Superposition，2022。Z. Allen-Zhu、Y. Li，Physics of Language Models: Part 3.1（知识的存储与提取）与 Part 3.3（知识容量的规模定律），2023–2024。N. Kandpal 等，Large Language Models Struggle to Learn Long-Tail Knowledge，ICML 2023。L. Berglund 等，The Reversal Curse，2023。A. Kalai 等，Why Language Models Hallucinate，2025。L. Ouyang 等，Training Language Models to Follow Instructions with Human Feedback（InstructGPT），2022。C. Zhou 等，LIMA: Less Is More for Alignment，2023。S. M. Xie 等，An Explanation of In-context Learning as Implicit Bayesian Inference，2021。C. Olsson 等，In-context Learning and Induction Heads，2022。S. Min 等，Rethinking the Role of Demonstrations，2022。J. Wei 等，Larger Language Models Do In-Context Learning Differently，2023。S. Gururangan 等，Don't Stop Pretraining，ACL 2020。B. Rozière 等，Code Llama，2023。O. Ovadia 等，Fine-Tuning or Retrieval? Comparing Knowledge Injection in LLMs，2023。Z. Gekhman 等，Does Fine-Tuning LLMs on New Knowledge Encourage Hallucinations?，2024。P. Lewis 等，Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks，2020。S. Gunasekar 等，Textbooks Are All You Need，2023。P. Villalobos 等，Will We Run Out of Data?，2022/2024。I. Shumailov 等，AI Models Collapse When Trained on Recursively Generated Data，Nature 631，2024。M. Gerstgrasser 等，Is Model Collapse Inevitable?，2024。</p><p><strong>模型。</strong>第 2、3、7 章：一个 64 个 token 的小世界，四种句子按固定规则和固定种子随机生成，城市按齐夫分布被提到；下限是由生成规则精确算出的熵率。模型是插值 Witten–Bell 平滑的 n 元模型（n = 1 到 5），边读边数，在另一段 3,000 个 token 的文本上按比特计分。第 4 章：带噪声的二次模型，100 个方向的曲率为 1/i，梯度噪声的协方差为 H/B，平均损失按递推公式精确计算。第 5 章：Chinchilla 参数化损失，系数取 Besiroglu 等 2024 年的重新拟合；训练每个 token 6N、使用每个 token 2N 次运算。第 6、7、9 章：d 维线性键—值记忆，钥匙和 16 个答案都是随机单位向量，每读一次用 delta 规则（平方误差上的梯度下降，步长 0.5）更新一次，读的次数按齐夫分布分配。所有参数都是为模型挑的，除非注明出处；随机数用固定种子。这篇文章由 Claude（Anthropic 的 AI）写成，出处凭作者的知识写成、未逐条打开核对；2026 年 12 月由另一个模型 Fable 凭自己的知识评审过内容是否合理，评审时同样没有打开原始出处。</p></div></footer>
 
-<script src="models.js?v=20261210b"></script>
-<script src="copy.zh.js?v=20261210b"></script>
-<script src="copy.en.js?v=20261210b" onerror="void 0"></script>
-<script src="app.js?v=20261210b"></script>
+<script src="models.js?v=20261223a"></script>
+<script src="copy.zh.js?v=20261223a"></script>
+<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
+<script src="app.js?v=20261223a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

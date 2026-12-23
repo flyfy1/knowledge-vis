@@ -18,7 +18,7 @@ nav0: 0 The Line
 
 Step 0 · The Hook {#s0k .step-kicker i18n=text}
 
-Shrink the world to a single parabola: f(x) = x², valley floor at x = 0. The ball starts at x = 2 and obeys one rule: **x ← x − η·f′(x)**, where f′(x) = 2x is the slope underfoot and η (the learning rate) is how bold a step you take. Too small, and the ball inches along; η = 0.5 lands it exactly on the floor in one step; a bit larger and it starts bouncing wall to wall as it converges; at η = 1 it bounces between ±2 forever; any larger — it launches clean off the chart. All of deep learning tuning is, at bottom, this one slider. **Play with it until it explodes.** {#s0e .explain}
+Shrink the world to a single parabola: f(x) = x², valley floor at x = 0. The ball starts at x = 2 and obeys one rule: **x ← x − η·f′(x)**, where f′(x) = 2x is the slope underfoot and η (the learning rate) is how bold a step you take. Too small, and the ball inches along; η = 0.5 lands it exactly on the floor in one step; a bit larger and it starts bouncing wall to wall as it converges; at η = 1 it bounces between ±2 forever; any larger — it launches clean off the chart. All of deep learning tuning is, at bottom, this one slider. **Play with it until it explodes.** (What the numbers being tuned are, and how many a network has: [[what-a-neural-network-is#ch6|What Is a Neural Network?, chapter 6]].) {#s0e .explain}
 
 xₙ₊₁ = xₙ − η·2xₙ = (1 − 2η)·xₙ {#s0formula .formula i18n=text}
 

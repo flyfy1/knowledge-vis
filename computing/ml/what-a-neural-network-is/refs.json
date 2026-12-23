@@ -173,23 +173,89 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "attention-mechanism",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "backpropagation",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "cnn-feature-maps",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "embeddings",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "gradient-descent",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-a-chatbot-writes",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "overfitting",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "switches-that-compute",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
  "related": [
-  "overfitting",
   "decision-trees",
   "regression-correlation",
   "action-potential",
   "linear-functions",
-  "switches-that-compute",
   "linear-transform",
-  "backpropagation",
   "taylor-series",
-  "gradient-descent",
   "entropy",
   "llm-sampling",
-  "how-a-chatbot-writes",
-  "cnn-feature-maps",
-  "embeddings",
   "what-a-frontier-model-takes",
   "how-pretraining-works"
  ],
