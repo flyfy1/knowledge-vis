@@ -26,3 +26,9 @@ Kept from the earlier lesson: the question of what warming does (now a table fro
 New: a direct answer, the steps in order (people search 'what comes after evaporation', 'advection water cycle', 'surface flow'), the air's residence time worked out, yearly flows that balance, questions.
 Anchors: 0 what it is and evaporation, 1 cloud, 2 rain, 3 after landing, 4 one drop and the whole cycle, 5 temperature, 6 where the water is, 7 questions, 8 summary. Shown in the order 0, 1, 2, 3, 4, 6, 5, 7, 8 without step numbers.
 Sources opened: NOAA (steps; average precipitation 980 mm), NASA (7% per °C, nine days), a Penn State course page (413, 373, 113, 73, 40 and 12.7 thousand km³). Trenberth et al. 2007 itself could not be opened.
+
+## 2026-12-23 Independent review of the merge (Claude Code, claude-opus-5-6; the reviewer did not do the merge)
+
+Read: both languages against each other and against the model, and every readout of every control on the live site at 1280 and 390 px (no console errors, no overflow; the same text at both widths).
+Corrected wording in readouts only: "filled A 1-litre bottle", "about < 1 cloud droplets", "1 drops simulated".
+Recomputed without a difference: 9.5 days, 3232 years, 0.95 m, three quarters on the sea, saturation at five temperatures, drying times, fall speeds.
