@@ -120,7 +120,7 @@ function render4() {
 }
 function render5() {
   const { ctx, w, h } = setup($('cv5')), Th = S.Th5, Tc = S.Tc5, r = 2.5, st = states(Th, Tc, r), vmax = st[2][0] * 1.08, F = frame(ctx, w, h, vmax, Th * 1.08);
-  drawLoop(ctx, F, Th, Tc, r, 'rgba(224,100,78,.18)'); const mid = loopPoint(0.5, Th, Tc, r); text(ctx, t('lblReverse'), F.X(vmax * 0.5), F.L.y + 20, { align: 'center', size: 12, color: COL.ink, bold: true });
+  drawLoop(ctx, F, Th, Tc, r, 'rgba(224,100,78,.18)'); const mid = loopPoint(0.5, Th, Tc, r); text(ctx, t('lblReverse'), F.L.x + F.L.w - 6, F.L.y + 16, { align: 'right', size: 12, color: COL.ink, bold: true });
   const mk = (s, dx, dy) => { const a = loopPoint(s, Th, Tc, r), b = loopPoint(s + 0.06, Th, Tc, r); arrow(ctx, F.X(b.V), F.Y(b.P), F.X(a.V), F.Y(a.P), COL.ink, 2); }; [0.5, 1.5, 2.5, 3.5].forEach(s => mk(s));
   const c = cop(Th, Tc), Wn = workToCool(1000, Th, Tc);
   $('ro5').innerHTML = t('s5ro', { Th: Th, Tc: Tc, cop: f2(c), w: f0(Wn), qh: f0(1000 + Wn) });
