@@ -44,6 +44,15 @@
    ]
   },
   {
+   "from": "interference",
+   "links": [
+    {
+     "from": "step7",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "resonance",
    "links": [
     {

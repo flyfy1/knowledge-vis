@@ -6,12 +6,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="category" content="physics">
 <meta name="stage" content="senior">
-<title>波的干涉</title>
-<link rel="stylesheet" href="style.css">
+<title>波的干涉：加强与抵消的条件、公式和算例</title>
+<link rel="stylesheet" href="style.css?v=20261223a">
 <link rel="stylesheet" href="../../../page-provenance.css">
 <script src="../../../pages.config.js?v=20261108-cc47171e">
 </script>
-<script src="i18n.js?v=20261209a">
+<script src="i18n.js?v=20261223a">
 </script>
   <link rel="stylesheet" href="../../../edition-compare.css">
 <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261121a">
@@ -55,6 +55,10 @@
 </a>
 <a class="nav-step" href="#step5" data-nav="5" data-i18n="nav5">
 </a>
+<a class="nav-step" href="#step6" data-nav="6" data-i18n="nav6">
+</a>
+<a class="nav-step" href="#step7" data-nav="7" data-i18n="nav7">
+</a>
 </nav>
 <main>
 <section class="step" id="step0" data-step="0">
@@ -63,6 +67,10 @@
 </p>
 <h2 data-i18n="s0t">
 </h2>
+<p class="explain" data-i18n-html="s0a"><strong>波的干涉</strong>是同一种波相遇时发生的事：每一点的位移，等于各列波单独在那里引起的位移相加。步调一致的地方互相加强，叫<strong>相长干涉</strong>；步调恰好相反的地方互相抵消，叫<strong>相消干涉</strong>。如果波源频率相同、相位差固定，强的地方和静止的地方就不会移动，形成一幅稳定的<strong>干涉图样</strong>。</p>
+<table class="cmp"><thead><tr><th scope="col" data-i18n="foH1">干涉类型</th><th scope="col" data-i18n="foH2">路程差（两波源同相）</th><th scope="col" data-i18n="foH3">两列等幅波（振幅 A）的结果</th></tr></thead><tbody><tr><th scope="row" data-i18n-html="fo1">加强（相长干涉）<br>两列波步调一致</th><td data-i18n-html="fo1a">0、λ、2λ、3λ……</td><td data-i18n-html="fo1b">合振幅 2A，振动最强</td></tr><tr><th scope="row" data-i18n-html="fo2">抵消（相消干涉）<br>波峰遇上波谷</th><td data-i18n-html="fo2a">½λ、1½λ、2½λ……</td><td data-i18n-html="fo2b">合振幅 0，成为静点</td></tr><tr><th scope="row" data-i18n-html="fo3">介于两者之间</th><td data-i18n-html="fo3a">其他任何值</td><td data-i18n-html="fo3b">合振幅在 0 与 2A 之间</td></tr></tbody></table>
+<p class="explain" data-i18n-html="s0b">表里的 λ 是波长，<strong>路程差</strong>是一列波比另一列多走的距离。第 1、2 步可以亲手检验每一行。</p>
+<h3 class="sub" data-i18n="s0h">先看清一列波：每一点只是在原地振动</h3>
 <p class="explain" data-i18n-html="s0e">
 </p>
 <div class="stage">
@@ -237,8 +245,8 @@
 <p class="readout" id="s3-cls">
 </p>
 <p class="hint" data-i18n="phaseScope">模型：同频、到达 P 的振幅相同、相位差固定（相干）的线性简谐波。A=1 是归一化位移，T=4s 是演示设定；忽略传播衰减、反射与色散。圆纹只示意波峰位置，不是真实水面求解。静点只用浮点计算误差级容差识别；接近抵消仍会动，小振幅不会四舍五入成“严格零”。</p>
-<details id="phase-energy"><summary data-i18n="phaseEnergyTitle">振幅和强度不是同一个量</summary><p data-i18n="phaseEnergy">振幅是位移偏离的最大值；强度是单位面积上的平均能量流。在适用的同频、同介质行波比较中，平均强度才按振幅平方变化，不能把 2A 叫作“两倍强度”。本页没有计算二维波场的能流或波源功率；不能从单点抵消推断能量被消灭。</p><a href="https://openstax.org/books/university-physics-volume-1/pages/16-4-energy-and-power-of-a-wave" data-i18n="phaseEnergySource">OpenStax16.4 · 波的能量与功率 ↗</a></details>
-<div class="phase-links"><a href="../../../atlas/?node=interference&amp;view=list" data-i18n="phaseMap">回到知识地图：叠加与干涉 →</a><a href="https://openstax.org/books/university-physics-volume-1/pages/16-5-interference-of-waves" data-i18n="phaseSource">OpenStax16.5 · 同一点的波形相加 ↗</a></div>
+<details id="phase-energy"><summary data-i18n="phaseEnergyTitle">振幅和强度不是同一个量</summary><p data-i18n="phaseEnergy">振幅是位移偏离的最大值；强度是单位面积上的平均能量流。在适用的同频、同介质行波比较中，平均强度才按振幅平方变化，不能把 2A 叫作“两倍强度”。本页没有计算二维波场的能流或波源功率；不能从单点抵消推断能量被消灭。</p><a href="https://openstax.org/books/university-physics-volume-1/pages/16-4-energy-and-power-of-a-wave" data-i18n="phaseEnergySource">OpenStax 16.4 · 波的能量与功率 ↗</a></details>
+<div class="phase-links"><a href="../../../atlas/?node=interference&amp;view=list" data-i18n="phaseMap">回到知识地图：叠加与干涉 →</a><a href="https://openstax.org/books/university-physics-volume-1/pages/16-5-interference-of-waves" data-i18n="phaseSource">OpenStax 16.5 · 同一点的波形相加 ↗</a></div>
 </div>
 </section>
 <section class="step" id="step4" data-step="4">
@@ -339,6 +347,34 @@
 </div>
 </div>
 </section>
+<section class="step" id="step6" data-step="6">
+<div class="step-inner">
+<p class="step-kicker" data-i18n="s6k">第 6 步</p>
+<h2 data-i18n="s6t">算例：这个位置是响还是静？</h2>
+<h3 class="sub" data-i18n="s6h1">两个音箱放同一个音</h3>
+<ol class="calc"><li data-i18n-html="ex1">两个音箱同相播放 680 Hz 的音。声速约 340 m/s，所以波长 λ = 340/680 = 0.50 m。</li><li data-i18n-html="ex2">你离一个音箱 3.00 m，离另一个 4.25 m，路程差是 1.25 m = 2.5λ。</li><li data-i18n-html="ex3">这是半整数个波长，所以是<b>相消干涉</b>，你站在一个安静的位置。真实房间里声音很少完全消失，因为还有回声，两列波也不一样强。</li></ol>
+<h3 class="sub" data-i18n="s6h2">本页上的一个点</h3>
+<ol class="calc"><li data-i18n-html="ex4">第 1 步的两个波源在 (−3, 0) 和 (3, 0)，开始时 λ = 2。取 P 在 (1.5, 1.5)。</li><li data-i18n-html="ex5">两段距离是 r₁ = √(4.5² + 1.5²) ≈ 4.74、r₂ = √(1.5² + 1.5²) ≈ 2.12，所以 Δr ≈ 2.62 ≈ 1.31λ。</li><li data-i18n-html="ex6">合振幅是 2A × |cos(π × 1.31)| ≈ <b>1.12A</b>：既没有完全加强，也没有完全抵消。把 P 拖过去，和读数对一对。</li></ol>
+<h3 class="sub" data-i18n="s6h3">两个波源之间有几个静点？</h3>
+<ol class="calc"><li data-i18n-html="ex7">在两个波源的连线上，Δr 从正中间的 0 开始，往两边增大到略小于 6（两波源的距离）。</li><li data-i18n-html="ex8">λ = 2 时，静点要求 Δr = 1、3 或 5，每个值左右各出现一次，共 <b>6 个静点</b>。</li><li data-i18n-html="ex9">加强点要求 Δr = 0、2 或 4：正中间一个，左右各两个，共 <b>5 个</b>。相邻两个静点相距半个波长，和驻波一样。</li></ol>
+</div>
+</section>
+<section class="step" id="step7" data-step="7">
+<div class="step-inner">
+<p class="step-kicker" data-i18n="s7k">第 7 步</p>
+<h2 data-i18n="s7t">关于干涉的常见问题</h2>
+<h3 class="sub" data-i18n="fq1">相消干涉会让能量消失吗？</h3>
+<p class="explain" data-i18n-html="fa1">不会，只是能量的分布变了：静点分不到，加强点分得更多。两列等幅波相遇时，强度与振幅的平方成正比，所以加强点的强度是单列波的 4 倍，静点是 0。对许多强弱位置取平均，正好是单列波的 2 倍，也就是两列波本来该有的能量。</p>
+<h3 class="sub" data-i18n="fq2">稳定的干涉图样需要什么条件？</h3>
+<p class="explain" data-i18n-html="fa2">两列波要是同一种波、有重叠、频率相同、相位差固定。满足这些条件的波叫<strong>相干波</strong>。两盏普通的灯照在一起看不到条纹，因为普通光的相位在随机变化，快得眼睛跟不上。</p>
+<h3 class="sub" data-i18n="fq3">哪里能看到或听到干涉？</h3>
+<p class="explain" data-i18n-html="fa3"><a href="../../../arts/colour/what-colour-is/#ch7">肥皂泡</a>的颜色来自薄膜两面反射的光。降噪耳机会播放与外界声音相反的波。吉他弦上，一列波和它的反射波相加，成为节点永远不动的<a href="../standing-wave/#step1">驻波</a>。</p>
+<h3 class="sub" data-i18n="fq4">干涉和衍射有什么区别？</h3>
+<p class="explain" data-i18n-html="fa4">衍射是波经过边缘或小孔之后向外散开；干涉是重叠的波相加。<a href="../../modern/double-slit/#step0">双缝实验</a>两样都要用到：光从每条缝散开，散开的两列波再互相干涉，形成条纹。</p>
+<h3 class="sub" data-i18n="fq5">两列波的频率稍有不同会怎样？</h3>
+<p class="explain" data-i18n-html="fa5">强弱位置就会移动。在固定的一点上，波会一阵强、一阵弱，听起来就是<a href="../sound-waves/#step2">拍</a>。每秒拍的次数等于两个频率之差。</p>
+</div>
+</section>
 </main>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="step-inner">
@@ -358,14 +394,17 @@
       <li data-i18n-html="site.bl.12"><a href="../doppler-effect/">多普勒效应 · 驶近变尖，驶远变沉</a>：<a href="../doppler-effect/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
       <li data-i18n-html="site.bl.13"><a href="../resonance/">共振 · 踩中节拍，小推也能荡高</a>：<a href="../resonance/#step5">该课第 5 步</a> → <a href="#step3">本页第 3 步</a></li>
       <li data-i18n-html="site.bl.14"><a href="../sound-vibration/">声音从振动来 · 米粒会跳的鼓</a>：<a href="../sound-vibration/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
-      <li data-i18n-html="site.bl.15"><a href="../standing-wave/">驻波 · 原地起伏的波</a>：<a href="../standing-wave/#step2">该课第 2 步</a> → <a href="#step3">本页第 3 步</a>；<a href="../standing-wave/#step6">该课第 6 步</a> → <a href="#step1">本页第 1 步</a>、<a href="#step2">本页第 2 步</a></li>
-      <li data-i18n-html="site.bl.16"><a href="../../../tech/medical/how-we-see-inside-the-body/">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href="../../../tech/medical/how-we-see-inside-the-body/#ch3">该文第 3 章</a> → <a href="#step0">本页第 0 步</a></li>
-      <li data-i18n-html="site.bl.17"><a href="../../../tech/semiconductors/why-chips-are-hard/">芯片为什么越来越难做</a>：<a href="../../../tech/semiconductors/why-chips-are-hard/#ch5">该文第 5 章</a></li>
+      <li data-i18n-html="site.bl.15"><a href="../sound-waves/">声音是波 · 看见自己的声音</a>：<a href="../sound-waves/#step2">该课第 2 步</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.16"><a href="../standing-wave/">驻波 · 原地起伏的波</a>：<a href="../standing-wave/#step2">该课第 2 步</a> → <a href="#step3">本页第 3 步</a>；<a href="../standing-wave/#step6">该课第 6 步</a> → <a href="#step1">本页第 1 步</a>、<a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.17"><a href="../../../tech/medical/how-we-see-inside-the-body/">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href="../../../tech/medical/how-we-see-inside-the-body/#ch3">该文第 3 章</a> → <a href="#step0">本页第 0 步</a></li>
+      <li data-i18n-html="site.bl.18"><a href="../../../tech/semiconductors/why-chips-are-hard/">芯片为什么越来越难做</a>：<a href="../../../tech/semiconductors/why-chips-are-hard/#ch5">该文第 5 章</a></li>
     </ul>
   </div>
 </section>
 <footer class="site-foot" data-i18n="foot">
 </footer>
+<script src="../../../canvas-label-guard.js">
+</script>
 <script src="app.js">
 </script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>

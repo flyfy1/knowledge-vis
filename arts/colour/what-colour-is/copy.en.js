@@ -315,6 +315,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Arts",
   "site.crumb.sub": "Colour",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../physics/waves/interference/\">Wave Interference: Constructive vs Destructive, with Examples</a>: <a href=\"../../../physics/waves/interference/#step7\">its step 7</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/eye-vision/\">The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens</a>",
   "site.rel.2": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>",
@@ -328,7 +330,6 @@ window.ESSAY_COPY.en = {
   "site.rel.10": "<a href=\"../../../computing/software/how-threejs-draws-a-scene/\">How Three.js Draws a Scene</a>",
   "site.rel.11": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>",
   "site.rel.12": "<a href=\"../../../variants/claude-code/blackbody-radiation/\">Blackbody Radiation · Why Hot Things Glow</a>",
-  "site.rel.13": "<a href=\"../../../variants/claude-code/interference/\">Interference · A Pattern of Loud and Still</a>",
-  "site.rel.14": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">Why Atoms Stick Together</a>",
-  "site.rel.15": "<a href=\"../../../variants/claude-code/frozen-bubble/\">Frozen Soap Bubbles · Ice in a Thin Film</a>"
+  "site.rel.13": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">Why Atoms Stick Together</a>",
+  "site.rel.14": "<a href=\"../../../variants/claude-code/frozen-bubble/\">Frozen Soap Bubbles · Ice in a Thin Film</a>"
 };

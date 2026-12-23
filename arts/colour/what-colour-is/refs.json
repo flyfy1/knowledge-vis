@@ -143,7 +143,17 @@
    "anchor": "step0"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "interference",
+   "links": [
+    {
+     "from": "step7",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
   "eye-vision",
   "inside-a-phone",
@@ -157,7 +167,6 @@
   "how-threejs-draws-a-scene",
   "signal-detection",
   "blackbody-radiation",
-  "interference",
   "why-atoms-stick-together",
   "frozen-bubble"
  ],

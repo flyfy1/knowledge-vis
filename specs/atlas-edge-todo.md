@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1905 linked page pairs · 1153 covered by an atlas edge · 14 with no concept on one side · **738 to do**.
+1910 linked page pairs · 1156 covered by an atlas edge · 14 with no concept on one side · **740 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -501,6 +501,10 @@ anchor; a link to the page top has no anchor).
 
 - `lens#step5` → `gravitational-lensing#step0`
 
+## 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples → 声音是波 · 看见自己的声音 / Sound Is a Wave · Seeing Your Own Voice
+
+- `interference#step7` → `sound-waves#step2`
+
 ## 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question → 一次函数 · 斜率是陡缓，截距是起点 / Linear Functions · Slope Is Steepness, Intercept Is the Start
 
 - `exponents-logarithms#step0` → `linear-functions#step0`
@@ -670,11 +674,11 @@ anchor; a link to the page top has no anchor).
 
 - `doppler-effect#step5` → `standing-wave#step0`
 
-## 多普勒效应 · 驶近变尖，驶远变沉 / The Doppler Effect · Higher as It Approaches, Lower as It Leaves → 波的干涉 · 闹与静的图样 / Interference · A Pattern of Loud and Still
+## 多普勒效应 · 驶近变尖，驶远变沉 / The Doppler Effect · Higher as It Approaches, Lower as It Leaves → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
 
 - `doppler-effect#step5` → `interference#step0`
 
-## 电场 · 看不见的力画成图 / Electric Fields · Drawing an Invisible Force → 波的干涉 · 闹与静的图样 / Interference · A Pattern of Loud and Still
+## 电场 · 看不见的力画成图 / Electric Fields · Drawing an Invisible Force → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
 
 - `electric-fields#step5` → `interference#step1`: ? → interference
 
@@ -801,7 +805,7 @@ anchor; a link to the page top has no anchor).
 
 - `pressure#step5` → `particles-states#step1`: ? → particles-states
 
-## 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way → 波的干涉 · 闹与静的图样 / Interference · A Pattern of Loud and Still
+## 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
 
 - `resonance#step5` → `interference#step3`
 
@@ -1013,7 +1017,7 @@ anchor; a link to the page top has no anchor).
 
 - `sound-vibration#step5` → `standing-wave#step0`
 
-## 声音从振动来 · 米粒会跳的鼓 / Sound from Vibration · A Drum with Jumping Rice → 波的干涉 · 闹与静的图样 / Interference · A Pattern of Loud and Still
+## 声音从振动来 · 米粒会跳的鼓 / Sound from Vibration · A Drum with Jumping Rice → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
 
 - `sound-vibration#step5` → `interference#step0`
 
@@ -1254,7 +1258,7 @@ anchor; a link to the page top has no anchor).
 
 - `rsa-encryption#step5` → `division-remainder#step3`
 
-## 地震波探地心 · 地核是被波“照”出来的 / Seismic Waves · The Core Was “Lit Up” by Waves → 波的干涉 · 闹与静的图样 / Interference · A Pattern of Loud and Still
+## 地震波探地心 · 地核是被波“照”出来的 / Seismic Waves · The Core Was “Lit Up” by Waves → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
 
 - `seismic-waves#step5` → `interference#step0`
 
@@ -1291,6 +1295,10 @@ anchor; a link to the page top has no anchor).
 
 - `sound-waves#step2` → `standing-wave#step0`
 - `sound-waves#step5` → `standing-wave#step0`
+
+## 声音是波 · 看见自己的声音 / Sound Is a Wave · Seeing Your Own Voice → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
+
+- `sound-waves#step2` → `interference#step1`: ? → interference
 
 ## 声音是波 · 看见自己的声音 / Sound Is a Wave · Seeing Your Own Voice → 多普勒效应 · 驶近变尖，驶远变沉 / The Doppler Effect · Higher as It Approaches, Lower as It Leaves
 
@@ -1703,7 +1711,7 @@ anchor; a link to the page top has no anchor).
 - `what-quantum-computers-do#ch2` → `linear-transform`: mach-zehnder-interference → ?
 - `what-quantum-computers-do#ch12` → `linear-transform`: reading-quantum-news → ?
 
-## 量子计算机到底能做什么 / What Quantum Computers Can Actually Do → 波的干涉 · 闹与静的图样 / Interference · A Pattern of Loud and Still
+## 量子计算机到底能做什么 / What Quantum Computers Can Actually Do → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
 
 - `what-quantum-computers-do#ch2` → `interference`: mach-zehnder-interference → ?
 
@@ -3205,7 +3213,7 @@ anchor; a link to the page top has no anchor).
 
 - `how-we-see-inside-the-body#ch3` → `sound-waves#step1`: ultrasound-echo-doppler → sound-waves
 
-## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 波的干涉 · 闹与静的图样 / Interference · A Pattern of Loud and Still
+## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
 
 - `how-we-see-inside-the-body#ch3` → `interference#step0`: ultrasound-echo-doppler → ?
 

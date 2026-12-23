@@ -937,8 +937,8 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "interference",
-    title: { zh: "波的干涉 · 闹与静的图样", en: "Interference · A Pattern of Loud and Still" },
-    desc: { zh: "两列波相遇，每一点的振动就是两者相加：步调一致的地方更闹，步调相反的地方反而安静——而且静点永远静、响点永远响。决定加强还是抵消的，是到两个波源的路程差：整数倍波长加强，半整数倍抵消，图样由几何定死。", en: "When two waves meet, every point's motion is the sum of both: where they arrive in step, the motion doubles; where they arrive out of step, it cancels — and the still points stay still forever. The decider is the path difference to the two sources: whole wavelengths reinforce, half wavelengths cancel, and the pattern is fixed by geometry." },
+    title: { zh: "波的干涉：加强与抵消的条件、公式和算例", en: "Wave Interference: Constructive vs Destructive, with Examples" },
+    desc: { zh: "波的干涉是几列波相遇时位移相加的结果。本页用一张表说清加强和抵消的条件，再用路程差算三道例题，并在动画里亲手验证。", en: "Wave interference is what happens when waves meet and add up. See when they reinforce or cancel, use the path difference rule, and work through three examples." },
     tags: [{ zh: "叠加原理", en: "Superposition" }, { zh: "路程差", en: "Path Difference" }, { zh: "干涉图样", en: "Interference Pattern" }],
     category: "physics", subtopic: "waves", stage: "senior", status: "live", path: "physics/waves/interference/", created: "2026-10-20",
     editions: { "claude-code": "variants/claude-code/interference/" }

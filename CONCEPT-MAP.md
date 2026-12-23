@@ -5257,7 +5257,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 凸透镜成像规律 / Convex-lens images | `physics/optics/lens/#step2` |
 
-### 波的干涉 · 闹与静的图样 / Interference · A Pattern of Loud and Still
+### 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
 
 `physics/waves/interference/` · lesson
 

@@ -315,6 +315,8 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "艺术",
   "site.crumb.sub": "色彩",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../physics/waves/interference/\">波的干涉：加强与抵消的条件、公式和算例</a>：<a href=\"../../../physics/waves/interference/#step7\">该课第 7 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/eye-vision/\">眼睛与眼镜 · 为什么近视要戴凹透镜</a>",
   "site.rel.2": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>",
@@ -328,7 +330,6 @@ window.ESSAY_COPY.zh = {
   "site.rel.10": "<a href=\"../../../computing/software/how-threejs-draws-a-scene/\">Three.js 是怎么把一个场景画出来的</a>",
   "site.rel.11": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>",
   "site.rel.12": "<a href=\"../../../variants/claude-code/blackbody-radiation/\">黑体辐射 · 热的物体为什么发光</a>",
-  "site.rel.13": "<a href=\"../../../variants/claude-code/interference/\">波的干涉 · 闹与静的图样</a>",
-  "site.rel.14": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">原子为什么会粘在一起</a>",
-  "site.rel.15": "<a href=\"../../../variants/claude-code/frozen-bubble/\">冰冻肥皂泡 · 水膜里的结晶</a>"
+  "site.rel.13": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">原子为什么会粘在一起</a>",
+  "site.rel.14": "<a href=\"../../../variants/claude-code/frozen-bubble/\">冰冻肥皂泡 · 水膜里的结晶</a>"
 };

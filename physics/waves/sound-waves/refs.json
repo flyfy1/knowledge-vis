@@ -11,6 +11,11 @@
    "from": "s2e",
    "to": "standing-wave",
    "anchor": "step0"
+  },
+  {
+   "from": "s2e",
+   "to": "interference",
+   "anchor": "step1"
   }
  ],
  "backlinks": [
@@ -37,6 +42,15 @@
     {
      "from": "ch4",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "interference",
+   "links": [
+    {
+     "from": "step7",
+     "to": "step2"
     }
    ]
   },

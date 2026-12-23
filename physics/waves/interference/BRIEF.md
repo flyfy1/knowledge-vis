@@ -32,3 +32,9 @@
 The earlier two-preset/absolute-path and broad-classification contract is superseded only by [relative-phase spec](../specs/interference-phase.md), after independent design gate. Existing yAt/ySum/source geometry and other course flow retained. Confirmed defect: near-half-cycle0.03window labelled nonzero motion as strictly still. Canonical strict phase/B helper repairs it, signed d=r2−r1 for continuousφ. S3keeps one P/t/φ and oldclock; changingφ pauses and immediately rebuilds CURRENT-parameter analytic2T traces, not recorded history, with instantaneous y(t) versus B separated. Coherent equal-received-amplitude linear/normalized model, no spreading or energy-flow inference. θ/δ/φ first-use units and source/energy boundaries beside controls. Samepointφ0/π/2/π/2π prediction, reset/oldpresets/nativecoordinates, historyentry paused recovery, ENZHmobilekeyboard acceptance. One existing-course graph node/application link, no new route/model. User-authorized shared graph/provenance/spec edits override the original worker-only file boundary. Original Alberto/Muse contributions are retained and not reattributed as Codex original authorship.
 
 Accepted Codex implementation source: 595ee8e6dc5b07855ce1cba8799eead33b1dd760. One revised-edition header/inventory record credits only this increment; original844643ca Alberto/Muse source retained. Publication and public verification are separate from source identity.
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Search Console, 2026-12-10 to 12-22: 817 impressions, average position 8.7, no clicks; 711 of them for “wave interference”.
+Title and description use the search term (titleKey is docTitle). Step 0 opens with a definition and a table; steps 6 (worked examples) and 7 (Q&A) are new.
+Numbers recomputed: λ = 0.50 m, 1.25 m = 2.5λ; P (1.5, 1.5) gives Δr 2.622 and 1.119A; six still and five strong points between the sources. Links in: sound-waves#step2.
