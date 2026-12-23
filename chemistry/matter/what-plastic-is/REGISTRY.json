@@ -1,0 +1,94 @@
+{
+  "slug": "what-plastic-is",
+  "path": "chemistry/matter/what-plastic-is/",
+  "category": "chemistry",
+  "subtopic": "matter",
+  "stage": "senior",
+  "title": { "zh": "塑料是什么做的，瓶底的数字是什么意思", "en": "What Is Plastic Made Of, and What Do the Recycling Numbers Mean?" },
+  "desc": { "zh": "塑料是什么做的？为什么有的一热就软、有的不会？瓶底三角里的数字是什么意思？“450 年才降解”从哪来？微塑料、回收和可降解塑料说到什么程度算可靠？", "en": "What is plastic made of, why doesn't it decompose, and what do the recycling numbers mean? Long chains, the 450-year claim, microplastics and recycling." },
+  "tags": [
+    { "zh": "化学", "en": "Chemistry" },
+    { "zh": "塑料", "en": "Plastic" },
+    { "zh": "回收", "en": "Recycling" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "polymerisation-chain-growth",
+      "anchor": "#ch2",
+      "title": { "zh": "聚合：小分子连成长短不一的链", "en": "Polymerisation: small molecules joined into chains of uneven length" },
+      "desc": { "zh": "单体一节一节扣上活泼的链头，随机停下，所以同一块塑料里的链有长有短，按条数和按重量算出的平均长度也不同。", "en": "Monomers clip onto a reactive chain end until it stops at random, so one piece of plastic holds chains of many lengths and its average depends on how you count." },
+      "aliases": {
+        "zh": ["塑料是怎么做出来的", "聚合反应", "链增长聚合", "聚合物分子量分布"],
+        "en": ["how is plastic made", "polymerization", "chain-growth polymerization", "molecular weight distribution"]
+      },
+      "relatedPages": ["molecules-atoms", "why-atoms-stick-together"]
+    },
+    {
+      "id": "glass-transition-crystallinity",
+      "anchor": "#ch4",
+      "title": { "zh": "塑料的玻璃化转变和结晶", "en": "Glass transition and crystals in plastics" },
+      "desc": { "zh": "温度过了玻璃化转变，乱的链开始能动；晶体要到熔点才散。两者决定一种塑料在室温下是硬、韧还是软。", "en": "Above the glass transition the loose chains can move, while crystals hold until they melt; together they decide whether a plastic is hard, tough or soft." },
+      "aliases": {
+        "zh": ["塑料加热为什么会变软", "玻璃化转变温度", "结晶度", "增塑剂"],
+        "en": ["glass transition temperature", "semicrystalline polymer", "plasticizer", "why does plastic get brittle in the cold"]
+      },
+      "relatedPages": ["why-3d-prints-fail", "materials-science"]
+    },
+    {
+      "id": "resin-identification-code",
+      "anchor": "#ch6",
+      "title": { "zh": "瓶底三角里的塑料编号", "en": "The recycling numbers on plastic" },
+      "desc": { "zh": "1 到 7 号只说明是哪一种塑料，不表示能不能回收，也不表示能不能加热。", "en": "The numbers 1 to 7 identify the type of plastic; they do not say whether it can be recycled or heated." },
+      "aliases": {
+        "zh": ["塑料瓶底的数字是什么意思", "三角形里的数字", "塑料编号", "1号塑料", "5号塑料能进微波炉吗"],
+        "en": ["what do recycling numbers mean", "resin identification code", "plastic number 5", "can plastic number 5 be microwaved"]
+      },
+      "relatedPages": ["externalities"]
+    },
+    {
+      "id": "plastic-persistence",
+      "anchor": "#ch7",
+      "title": { "zh": "塑料能留多久，“450 年”从哪来", "en": "How long plastic lasts, and where 450 years comes from" },
+      "desc": { "zh": "塑料只从表面慢慢磨掉；寿命随种类、厚度和环境差上千倍，“450 年”没有可靠的测量依据。", "en": "Plastic wears away only from its surface; lifetimes differ a thousandfold with type, thickness and place, and the 450-year figure has no solid measurement behind it." },
+      "aliases": {
+        "zh": ["塑料多久能降解", "塑料瓶450年"],
+        "en": ["how long does plastic take to break down", "450 years plastic bottle"]
+      },
+      "relatedPages": ["enzymes", "activation-energy", "carbon-cycle"]
+    },
+    {
+      "id": "microplastics-measurement-health",
+      "anchor": "#ch9",
+      "title": { "zh": "微塑料：怎么量，有没有害", "en": "Microplastics: how they are measured and whether they do harm" },
+      "desc": { "zh": "小于 5 毫米的塑料碎屑进到了水、食物和空气里；身体里有多少、有没有害还没有定论，争论的一大半在测量方法。", "en": "Bits of plastic under 5 mm are in water, food and air; how much is in the body and whether it does harm is unsettled, largely because measuring it is hard." },
+      "aliases": {
+        "zh": ["微塑料是什么", "微塑料对人体有害吗", "每周吃一张信用卡", "塑料盒能进微波炉吗"],
+        "en": ["what are microplastics", "are microplastics harmful", "credit card of plastic a week", "is it safe to microwave plastic"]
+      },
+      "relatedPages": ["how-to-read-a-medical-study", "externalities"]
+    },
+    {
+      "id": "recycling-yield-downcycling",
+      "anchor": "#ch10",
+      "title": { "zh": "回收的逐圈损失和降级回收", "en": "Recycling losses and downcycling" },
+      "desc": { "zh": "每一圈剩下的是“收回的”乘“留下的”，用几遍是一个等比数列的和；混杂和老化让料越用越低档。", "en": "Each round returns the share collected times the share kept, so total use is a geometric series; mixing and wear push the material into lesser uses." },
+      "aliases": {
+        "zh": ["塑料能回收几次", "塑料回收率", "降级回收", "化学回收"],
+        "en": ["how many times can plastic be recycled", "plastic recycling rate", "downcycling", "chemical recycling"]
+      },
+      "relatedPages": ["externalities"]
+    },
+    {
+      "id": "plastics-frontier",
+      "anchor": "#ch11",
+      "title": { "zh": "塑料的前沿：可降解塑料和酶法回收（2026）", "en": "The frontier of plastics: biodegradable plastics and enzyme recycling (2026)" },
+      "desc": { "zh": "“可堆肥”只在工业堆肥条件下通过检验；酶能把 PET 拆回单体；微塑料怎么量、多少会伤人，还没有定论。", "en": "Compostable plastic passes its tests only in industrial composting; enzymes can take PET back to monomers; how to measure microplastics and what dose does harm are open." },
+      "aliases": {
+        "zh": ["可降解塑料真的能降解吗", "可堆肥塑料"],
+        "en": ["biodegradable vs compostable", "compostable plastic", "EN 13432"]
+      },
+      "relatedPages": ["enzymes", "carbon-cycle"]
+    }
+  ]
+}

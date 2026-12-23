@@ -1,0 +1,109 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-plastic-is",
+ "refs": [
+  {
+   "from": "ch1.p2",
+   "to": "molecules-atoms",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "molecular-shapes",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "why-atoms-stick-together",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "random-walks",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "why-atoms-stick-together",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch3.p6",
+   "to": "materials-science",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "why-3d-prints-fail",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "isomers",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch5.k3",
+   "to": "why-atoms-stick-together",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "enzymes",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "activation-energy",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "what-travels-through-empty-space",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "how-to-read-a-medical-study",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch11.p5",
+   "to": "carbon-cycle",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch12.p4",
+   "to": "externalities",
+   "anchor": "step3"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "molecules-atoms",
+  "why-atoms-stick-together",
+  "why-3d-prints-fail",
+  "materials-science",
+  "externalities",
+  "enzymes",
+  "activation-energy",
+  "carbon-cycle",
+  "how-to-read-a-medical-study"
+ ],
+ "bindings": [
+  "ch2.c98",
+  "ch2.c99",
+  "ch3.w",
+  "ch3.wt",
+  "ch3.kt",
+  "ch4.soft",
+  "ch4.forty",
+  "ch7.uv",
+  "ch7.bottle",
+  "ch7.fast",
+  "ch7.pet",
+  "ch9.week",
+  "ch10.world",
+  "ch10.good"
+ ]
+}
