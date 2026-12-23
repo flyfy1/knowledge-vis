@@ -1166,6 +1166,7 @@ Auctions: bidding and telling the truth
 The dynastic cycle: a contested idea
 Ethical frameworks · consequences, rights, fairness and consent
 Fees & compounding · what 1% really costs
+Explanations of the Great Depression
 Interest rates & bond prices · rates up, prices down
 The Malthusian Trap: Progress Turned into More People
 Money as an IOU everyone accepts
@@ -1191,6 +1192,7 @@ How Many People Died in the Black Death
 The six categories and the three: how characters are classified
 The spoiler effect and independence of irrelevant alternatives
 Threshold models: how many must go first
+The Wall Street crash of 1929
 The amortisation schedule: why early payments are mostly interest
 Bank runs and deposit insurance
 Duverger's tendency
@@ -1201,18 +1203,21 @@ Population momentum: the people already born set the next decades
 Small-world networks and six degrees
 How new forms spread: preference and drift
 The shrinking tax base: heavier loads, more flight
+The banking panics of the 1930s and the shrinking of money
 Why common words are short: Zipf's law of abbreviation and efficient coding
 Character frequency and coverage: a few thousand characters cover a book
 The demographic transition and why fertility falls
 Elite overproduction
 Equal-principal versus equal-payment repayment
 The Great Divergence: Britain and the Yangzi Delta
+The gold standard between the wars
 Redundancy and entropy rate of language
 The median voter theorem
 Preferential attachment and hubs: scale-free networks
 Money growth and inflation
 The Statute of Labourers: Capping Wages by Law
 Tonogenesis: where tones come from
+China's silver standard in the 1930s
 Pinyin input and Unicode: guessing characters, numbering them once
 The Condorcet paradox (majority cycles)
 Dialect continuum: language or dialect
@@ -1233,11 +1238,13 @@ Interest as the price of time
 Frontier: bits per second, bits per character
 Spreading on networks: thresholds, hubs and complex contagion
 The population frontier (December 2026)
+The Smoot-Hawley tariff
 The frontier of research on state collapse (2026)
 Strategic voting and the Gibbard–Satterthwaite theorem
 The true annual rate: IRR and flat-fee instalments
 Arrow's impossibility theorem
 Frontier: large-scale experiments on real social networks
+What ended the Great Depression: open debates (2026)
 The frontier of language change (2026)
 Loan amortisation and extra payments
 Ancient DNA and the Black Death: Open Questions (2026)

@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1576,
-    "edges": 2780,
+    "nodes": 1583,
+    "edges": 2788,
     "trails": 14,
     "questions": 124,
-    "fragments": 328
+    "fragments": 329
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -10760,6 +10760,147 @@
       ]
     },
     {
+      "concept": "great-depression-causes",
+      "page": "why-recessions-happen",
+      "taughtBy": [
+        "paradox-of-thrift",
+        "accelerator-principle",
+        "multiplier-accelerator-cycle",
+        "inventory-bullwhip-cycle",
+        "balance-sheet-recession",
+        "automatic-stabilisers-countercyclical-policy",
+        "leading-indicators-forecasting-record",
+        "recession-calls-2020s"
+      ]
+    },
+    {
+      "concept": "great-depression-causes",
+      "page": "what-makes-prices-rise",
+      "taughtBy": [
+        "aggregate-demand-supply-shocks",
+        "phillips-curve-slope-evidence",
+        "inflation-expectations-anchoring",
+        "wage-price-spiral-disinflation",
+        "deflation-debt-deflation",
+        "hyperinflation-seigniorage",
+        "inflation-decomposition-2021-2026"
+      ]
+    },
+    {
+      "concept": "wall-street-crash-1929",
+      "page": "how-a-crisis-spreads",
+      "taughtBy": [
+        "collateral-haircut-repo",
+        "fire-sales-liquidity-spiral",
+        "procyclical-leverage",
+        "common-holdings-contagion",
+        "contagion-financial-network",
+        "credit-cycle-minsky",
+        "securitisation-shadow-banking",
+        "dash-for-cash-2020",
+        "non-bank-intermediation-leverage"
+      ]
+    },
+    {
+      "concept": "us-banking-panics-1930s",
+      "page": "why-banks-run",
+      "taughtBy": [
+        "maturity-liquidity-transformation",
+        "leverage-balance-sheet",
+        "bank-run-diamond-dybvig",
+        "interest-rate-risk-banking-book",
+        "capital-requirements-lender-of-last-resort",
+        "bank-runs-frontier-2026"
+      ]
+    },
+    {
+      "concept": "us-banking-panics-1930s",
+      "page": "where-money-comes-from",
+      "taughtBy": [
+        "money-as-iou",
+        "loans-create-deposits",
+        "bank-run",
+        "quantity-theory-inflation",
+        "inflation-winners-losers",
+        "interest-price-of-time",
+        "loan-amortisation",
+        "monetary-transmission",
+        "purchasing-power-parity"
+      ]
+    },
+    {
+      "concept": "interwar-gold-standard",
+      "page": "what-sets-an-exchange-rate",
+      "taughtBy": [
+        "balance-of-payments",
+        "exchange-rate-overshooting",
+        "trilemma-exchange-rate-regimes",
+        "currency-crisis-speculative-attack",
+        "foreign-currency-debt-balance-sheet",
+        "rmb-fixing-managed-float",
+        "reserve-currency-dollar",
+        "dollar-rmb-dedollarisation-2026"
+      ]
+    },
+    {
+      "concept": "interwar-gold-standard",
+      "page": "why-one-rate-moves-everything",
+      "taughtBy": [
+        "present-value-discounting",
+        "bond-duration-convexity",
+        "yield-curve-bootstrapping",
+        "term-premium-curve-inversion",
+        "reserves-floor-system",
+        "taylor-rule-neutral-rate",
+        "new-keynesian-model",
+        "equity-duration-house-affordability",
+        "interest-parity-carry-trade",
+        "zero-lower-bound-qe",
+        "debt-dynamics-r-minus-g",
+        "central-banks-2026"
+      ]
+    },
+    {
+      "concept": "china-silver-standard-1930s",
+      "page": "what-sets-an-exchange-rate",
+      "taughtBy": [
+        "balance-of-payments",
+        "exchange-rate-overshooting",
+        "trilemma-exchange-rate-regimes",
+        "currency-crisis-speculative-attack",
+        "foreign-currency-debt-balance-sheet",
+        "rmb-fixing-managed-float",
+        "reserve-currency-dollar",
+        "dollar-rmb-dedollarisation-2026"
+      ]
+    },
+    {
+      "concept": "smoot-hawley-tariff",
+      "page": "who-pays-a-tariff",
+      "taughtBy": [
+        "tariff-incidence-pass-through",
+        "tariff-welfare-accounting",
+        "saving-investment-current-account",
+        "tariff-offsets-currency-retaliation-diversion",
+        "export-controls-chokepoints",
+        "measuring-tariff-pass-through",
+        "tariff-evidence-frontier-2026"
+      ]
+    },
+    {
+      "concept": "great-depression-frontier-2026",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
       "concept": "cone-response-trichromacy",
       "page": "eye-vision",
       "taughtBy": [
@@ -17963,10 +18104,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3483793,
+  "sizeBytes": 3495644,
   "questionsBytes": 173006,
-  "combinedBytes": 3656799,
-  "indexBytes": 63157,
+  "combinedBytes": 3668650,
+  "indexBytes": 63418,
   "chunkBytes": {
     "math.nodes": 67019,
     "math.edges": 205061,
@@ -17995,19 +18136,19 @@
     "computing.nodes": 510579,
     "computing.edges": 479109,
     "computing.questions": 2766,
-    "society.nodes": 317565,
-    "society.edges": 473835,
+    "society.nodes": 323491,
+    "society.edges": 478065,
     "society.questions": 3743,
     "tech.nodes": 59292,
     "tech.edges": 111080,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 59623,
-    "titles.en": 69892
+    "titles.zh": 59857,
+    "titles.en": 70167
   },
   "titleBytes": {
-    "zh": 59623,
-    "en": 69892
+    "zh": 59857,
+    "en": 70167
   },
-  "upfrontBytes": 133049
+  "upfrontBytes": 133585
 }

@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1576 个概念 · 2780 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1583 个概念 · 2788 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3922,6 +3922,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 王朝周期：一种有争议的说法 / The dynastic cycle: a contested idea | ../history/states/why-dynasties-cycle/#ch9 | why-dynasties-cycle |
 | 伦理框架 · 后果、权利、公平与同意 / Ethical frameworks · consequences, rights, fairness and consent | ../psychology/ethics/ethics-decisions/#step0 | ethics-decisions#step0 |
 | 费率与复利 · 1% 吃掉多少 / Fees & compounding · what 1% really costs | ../investment/rates/fees-compounding/#step1 | fees-compounding#step1 |
+| 大萧条的几种解释 / Explanations of the Great Depression | ../history/economy/what-caused-the-great-depression/#ch11 | what-caused-the-great-depression |
 | 利率与债券价格 · 利率升，债价跌 / Interest rates & bond prices · rates up, prices down | ../investment/rates/interest-rates-bonds/#step3 | interest-rates-bonds#step3 |
 | 马尔萨斯陷阱：技术进步变成了更多的人 / The Malthusian Trap: Progress Turned into More People | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch1 | why-the-industrial-revolution-started-in-britain |
 | 钱是一张人人都收的欠条 / Money as an IOU everyone accepts | ../economics/money/where-money-comes-from/#ch1 | where-money-comes-from |
@@ -3947,6 +3948,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 六书与三书：汉字怎样分类 / The six categories and the three: how characters are classified | ../language/writing/how-chinese-characters-work/#ch2 | how-chinese-characters-work |
 | 搅局者与无关选项独立 / The spoiler effect and independence of irrelevant alternatives | ../society/civics/same-votes-different-winner/#ch2 | same-votes-different-winner |
 | 阈值模型：多少人先动我才跟 / Threshold models: how many must go first | ../society/networks/how-small-choices-become-big-patterns/#ch2 | how-small-choices-become-big-patterns |
+| 1929 年股市崩盘 / The Wall Street crash of 1929 | ../history/economy/what-caused-the-great-depression/#ch2 | what-caused-the-great-depression |
 | 还款表：为什么前几年主要还利息 / The amortisation schedule: why early payments are mostly interest | ../economics/money/where-a-mortgage-payment-goes/#ch3 | where-a-mortgage-payment-goes |
 | 银行挤兑与存款保险 / Bank runs and deposit insurance | ../economics/money/where-money-comes-from/#ch3 | where-money-comes-from |
 | 迪韦尔热倾向 / Duverger's tendency | ../society/civics/same-votes-different-winner/#ch2 | same-votes-different-winner |
@@ -3957,18 +3959,21 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 小世界网络与六度分隔 / Small-world networks and six degrees | ../society/networks/how-small-choices-become-big-patterns/#ch3 | how-small-choices-become-big-patterns |
 | 新说法怎样普及：偏好与漂变 / How new forms spread: preference and drift | ../language/change/how-languages-change/#ch4 | how-languages-change |
 | 税基流失：越重越逃，越逃越重 / The shrinking tax base: heavier loads, more flight | ../history/states/why-dynasties-cycle/#ch3 | why-dynasties-cycle |
+| 1930 年代的银行恐慌与货币收缩 / The banking panics of the 1930s and the shrinking of money | ../history/economy/what-caused-the-great-depression/#ch3 | what-caused-the-great-depression |
 | 常用词为什么短：齐夫简略律与高效编码 / Why common words are short: Zipf's law of abbreviation and efficient coding | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch3 | why-a-few-words-do-most-of-the-work |
 | 字频与覆盖率：几千个字覆盖一本书 / Character frequency and coverage: a few thousand characters cover a book | ../language/writing/how-chinese-characters-work/#ch7 | how-chinese-characters-work |
 | 人口转变与生育率为什么下降 / The demographic transition and why fertility falls | ../society/population/why-fewer-babies/#ch5 | why-fewer-babies |
 | 精英过剩 / Elite overproduction | ../history/states/why-dynasties-cycle/#ch4 | why-dynasties-cycle |
 | 等额本金与等额本息 / Equal-principal versus equal-payment repayment | ../economics/money/where-a-mortgage-payment-goes/#ch4 | where-a-mortgage-payment-goes |
 | 大分流：英国与江南 / The Great Divergence: Britain and the Yangzi Delta | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch6 | why-the-industrial-revolution-started-in-britain |
+| 两次大战之间的金本位 / The gold standard between the wars | ../history/economy/what-caused-the-great-depression/#ch5 | what-caused-the-great-depression |
 | 语言的冗余度与熵率 / Redundancy and entropy rate of language | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch4 | why-a-few-words-do-most-of-the-work |
 | 中位选民定理 / The median voter theorem | ../society/civics/same-votes-different-winner/#ch3 | same-votes-different-winner |
 | 优先连接与枢纽：无标度网络 / Preferential attachment and hubs: scale-free networks | ../society/networks/how-small-choices-become-big-patterns/#ch4 | how-small-choices-become-big-patterns |
 | 货币数量与通胀 / Money growth and inflation | ../economics/money/where-money-comes-from/#ch4 | where-money-comes-from |
 | 《劳工法》：用法律压工资 / The Statute of Labourers: Capping Wages by Law | ../history/economy/what-the-black-death-changed/#ch7 | what-the-black-death-changed |
 | 声调的产生 / Tonogenesis: where tones come from | ../language/change/how-languages-change/#ch7 | how-languages-change |
+| 中国的银本位与 1930 年代 / China's silver standard in the 1930s | ../history/economy/what-caused-the-great-depression/#ch8 | what-caused-the-great-depression |
 | 拼音输入法与 Unicode：猜字和统一编号 / Pinyin input and Unicode: guessing characters, numbering them once | ../language/writing/how-chinese-characters-work/#ch9 | how-chinese-characters-work |
 | 孔多塞悖论（多数循环） / The Condorcet paradox (majority cycles) | ../society/civics/same-votes-different-winner/#ch4 | same-votes-different-winner |
 | 方言连续体：语言和方言的界线 / Dialect continuum: language or dialect | ../language/change/how-languages-change/#ch8 | how-languages-change |
@@ -3989,11 +3994,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 前沿：每秒多少比特，每字多少比特 / Frontier: bits per second, bits per character | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch7 | why-a-few-words-do-most-of-the-work |
 | 网络上的传播：门槛、枢纽和复杂传染 / Spreading on networks: thresholds, hubs and complex contagion | ../society/networks/how-small-choices-become-big-patterns/#ch6 | how-small-choices-become-big-patterns |
 | 人口前沿（2026 年 12 月） / The population frontier (December 2026) | ../society/population/why-fewer-babies/#ch10 | why-fewer-babies |
+| 斯穆特—霍利关税法 / The Smoot-Hawley tariff | ../history/economy/what-caused-the-great-depression/#ch9 | what-caused-the-great-depression |
 | 国家兴亡研究的前沿（2026） / The frontier of research on state collapse (2026) | ../history/states/why-dynasties-cycle/#ch10 | why-dynasties-cycle |
 | 策略投票与吉巴德–萨特斯韦特定理 / Strategic voting and the Gibbard–Satterthwaite theorem | ../society/civics/same-votes-different-winner/#ch5 | same-votes-different-winner |
 | 真实年利率：内部收益率与分期手续费 / The true annual rate: IRR and flat-fee instalments | ../economics/money/where-a-mortgage-payment-goes/#ch7 | where-a-mortgage-payment-goes |
 | 阿罗不可能定理 / Arrow's impossibility theorem | ../society/civics/same-votes-different-winner/#ch6 | same-votes-different-winner |
 | 前沿：真实社交网络上的大规模实验 / Frontier: large-scale experiments on real social networks | ../society/networks/how-small-choices-become-big-patterns/#ch7 | how-small-choices-become-big-patterns |
+| 大萧条怎么结束：还在争的问题（2026） / What ended the Great Depression: open debates (2026) | ../history/economy/what-caused-the-great-depression/#ch10 | what-caused-the-great-depression |
 | 语言变化的前沿（2026） / The frontier of language change (2026) | ../language/change/how-languages-change/#ch10 | how-languages-change |
 | 等额本息与提前还款 / Loan amortisation and extra payments | ../economics/money/where-money-comes-from/#ch7 | where-money-comes-from |
 | 古 DNA 与黑死病：前沿与争论（2026） / Ancient DNA and the Black Death: Open Questions (2026) | ../history/economy/what-the-black-death-changed/#ch11 | what-the-black-death-changed |
@@ -4343,7 +4350,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-357 个页面拥有 1573 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+358 个页面拥有 1580 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -7817,6 +7824,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 肝酶相互作用、西柚汁与前药 / Liver enzyme interactions, grapefruit juice, and prodrugs | `health/medicine/how-drugs-work/#ch6` |
 | 抗生素为什么对病毒没用 / Why antibiotics do not work on viruses | `health/medicine/how-drugs-work/#ch7` |
 | 药理学前沿：超越小分子钥匙（2026） / Pharmacology frontier: beyond small-molecule keys (2026) | `health/medicine/how-drugs-work/#ch10` |
+
+### 1929 年大萧条的原因：银行、黄金和物价 / What Caused the Great Depression? Bank Runs, Gold and Falling Prices
+
+`history/economy/what-caused-the-great-depression/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 大萧条的几种解释 / Explanations of the Great Depression | `history/economy/what-caused-the-great-depression/#ch11` |
+| 1929 年股市崩盘 / The Wall Street crash of 1929 | `history/economy/what-caused-the-great-depression/#ch2` |
+| 1930 年代的银行恐慌与货币收缩 / The banking panics of the 1930s and the shrinking of money | `history/economy/what-caused-the-great-depression/#ch3` |
+| 两次大战之间的金本位 / The gold standard between the wars | `history/economy/what-caused-the-great-depression/#ch5` |
+| 中国的银本位与 1930 年代 / China's silver standard in the 1930s | `history/economy/what-caused-the-great-depression/#ch8` |
+| 斯穆特—霍利关税法 / The Smoot-Hawley tariff | `history/economy/what-caused-the-great-depression/#ch9` |
+| 大萧条怎么结束：还在争的问题（2026） / What ended the Great Depression: open debates (2026) | `history/economy/what-caused-the-great-depression/#ch10` |
 
 ### 黑死病是怎么传播、怎么结束的，改变了欧洲什么 / The Black Death: How It Spread, How It Ended and What It Changed
 

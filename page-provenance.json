@@ -5256,6 +5256,21 @@
       "path": "biology/ecology/how-evolution-works/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "what-caused-the-great-depression": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-caused-the-great-depression-20261223",
+      "kind": "original",
+      "sourceRevision": "a7eda4fbb91a5af6cded14c42127dfa9e5a45792",
+      "previousSourceRevision": "a7eda4fbb91a5af6cded14c42127dfa9e5a45792",
+      "scope": {
+        "zh": "整篇长文从零编写：大萧条有多严重，持续了多少年；1929 年股市崩盘是大萧条的原因吗？；银行为什么成批倒闭，倒闭为什么这么要命；东西更便宜了，人们为什么买得更少？；金本位是什么，它怎么把麻烦传到全世界？；1931 年：危机怎么从维也纳传到纽约？；哪些国家先离开金本位，先离开的恢复得更快吗？；中国用的是银子，为什么没有一起跌下去？；关税和紧缩预算让大萧条更严重了吗？；大萧条是怎么结束的，为什么用了十年？；几种解释，各自解释了哪一部分？；大萧条和 2008 年的大衰退有什么不同？",
+        "en": "Whole essay written from scratch: How Bad Was the Great Depression, and How Long Did It Last?; Did the 1929 Stock Market Crash Cause the Great Depression?; Why Did So Many Banks Fail, and Why Did It Matter So Much?; If Everything Got Cheaper, Why Did People Buy Less?; What Was the Gold Standard, and How Did It Spread the Depression?; 1931: How Did a Bank in Vienna Shake New York?; Which Countries Left the Gold Standard First, and Did They Recover Faster?; China Was on Silver. Did It Escape the Great Depression?; Did the Smoot-Hawley Tariff and Tight Budgets Make It Worse?; What Ended the Great Depression, and Why Did It Take Ten Years?; So What Really Caused the Great Depression?; Great Depression vs Great Recession: What Was Different in 2008?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "history/economy/what-caused-the-great-depression/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

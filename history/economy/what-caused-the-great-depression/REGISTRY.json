@@ -17,7 +17,7 @@
     { "id": "great-depression-causes", "anchor": "#ch11",
       "title": { "zh": "大萧条的几种解释", "en": "Explanations of the Great Depression" },
       "desc": { "zh": "银行倒闭和货币收缩、需求与债务、金本位、工资和价格的规矩，各自解释开始、深度、长度和各国差别中的一部分；没有一种能单独解释全部。", "en": "Bank failures and shrinking money, demand and debt, the gold standard, and rules on wages and prices each explain part of the start, depth, length and spread; none explains it all." },
-      "aliases": { "zh": ["大萧条", "大萧条的原因", "1929年大萧条", "经济大萧条", "大萧条持续了多少年"], "en": ["great depression", "what caused the great depression", "causes of the great depression", "how long did the great depression last", "great depression vs great recession"] },
+      "aliases": { "zh": ["大萧条", "大萧条的原因", "1929年大萧条", "经济大萧条"], "en": ["great depression", "what caused the great depression", "causes of the great depression"] },
       "relatedPages": ["why-recessions-happen", "what-makes-prices-rise"] },
     { "id": "wall-street-crash-1929", "anchor": "#ch2",
       "title": { "zh": "1929 年股市崩盘", "en": "The Wall Street crash of 1929" },

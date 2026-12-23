@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2108 linked page pairs · 1305 covered by an atlas edge · 14 with no concept on one side · **789 to do**.
+2126 linked page pairs · 1316 covered by an atlas edge · 14 with no concept on one side · **796 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -2391,6 +2391,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-a-crisis-spreads#ch6` → `a-fair-price-for-a-bet#ch9`: ? → heston-stochastic-volatility, margin-leverage-central-clearing
 
+## 一家出事，为什么全市场一起缺钱 / Why the Whole Market Runs Short of Cash When One Firm Fails → 1929 年大萧条的原因：银行、黄金和物价 / What Caused the Great Depression? Bank Runs, Gold and Falling Prices
+
+- `how-a-crisis-spreads#ch7` → `what-caused-the-great-depression#ch6`: contagion-financial-network → ?
+
 ## 稳定币、数字人民币和“新钱” / Stablecoins, CBDCs and New Kinds of Money → 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight
 
 - `what-makes-a-stablecoin-stable#ch3` → `a-secret-in-public`: bitcoin-unit-of-account → ?
@@ -2715,6 +2719,30 @@ anchor; a link to the page top has no anchor).
 ## 药是怎么起作用的 / How Drugs Work → 免疫系统怎么分清敌我 / How the Immune System Works: Telling Friend from Foe
 
 - `how-drugs-work#ch7` → `how-the-immune-system-decides#ch7`: antibiotics-vs-viruses-trials → ?
+
+## 1929 年大萧条的原因：银行、黄金和物价 / What Caused the Great Depression? Bank Runs, Gold and Falling Prices → 经济是怎样被计量的 / How an Economy Is Measured
+
+- `what-caused-the-great-depression#ch1` → `how-an-economy-is-measured`
+
+## 1929 年大萧条的原因：银行、黄金和物价 / What Caused the Great Depression? Bank Runs, Gold and Falling Prices → 央行调一个利率，为什么所有东西的价格都跟着动 / Why One Central-Bank Rate Moves the Price of Everything
+
+- `what-caused-the-great-depression#ch2` → `why-one-rate-moves-everything`: wall-street-crash-1929 → ?
+
+## 1929 年大萧条的原因：银行、黄金和物价 / What Caused the Great Depression? Bank Runs, Gold and Falling Prices → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `what-caused-the-great-depression#ch3` → `how-we-know-what-causes-what`: us-banking-panics-1930s → ?
+
+## 1929 年大萧条的原因：银行、黄金和物价 / What Caused the Great Depression? Bank Runs, Gold and Falling Prices → 工资是怎么定出来的，AI 会改什么 / Where Wages Come From, and What AI Changes
+
+- `what-caused-the-great-depression#ch4` → `where-wages-come-from`
+
+## 1929 年大萧条的原因：银行、黄金和物价 / What Caused the Great Depression? Bank Runs, Gold and Falling Prices → 一家出事，为什么全市场一起缺钱 / Why the Whole Market Runs Short of Cash When One Firm Fails
+
+- `what-caused-the-great-depression#ch6` → `how-a-crisis-spreads`
+
+## 1929 年大萧条的原因：银行、黄金和物价 / What Caused the Great Depression? Bank Runs, Gold and Falling Prices → 国家会破产吗 / Can a Country Go Bankrupt?
+
+- `what-caused-the-great-depression#ch9` → `can-a-country-go-bankrupt#ch8`: smoot-hawley-tariff → fiscal-multiplier
 
 ## 黑死病是怎么传播、怎么结束的，改变了欧洲什么 / The Black Death: How It Spread, How It Ended and What It Changed → 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle
 

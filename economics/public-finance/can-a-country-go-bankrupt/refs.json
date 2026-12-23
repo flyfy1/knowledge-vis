@@ -227,6 +227,15 @@
    ]
   },
   {
+   "from": "what-caused-the-great-depression",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "why-dynasties-cycle",
    "links": [
     {

@@ -1,9 +1,21 @@
 {
   "slug": "what-caused-the-great-depression",
   "kind": "essay",
+  "created": "2026-12-23",
+  "category": "history",
+  "subtopic": "economy",
+  "stage": "senior",
+  "status": "live",
+  "path": "history/economy/what-caused-the-great-depression/",
+  "tags": [
+    { "zh": "经济史", "en": "Economic History" },
+    { "zh": "大萧条", "en": "Great Depression" },
+    { "zh": "金融危机", "en": "Financial Crises" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261223a",
+  "version": "20261223b",
   "provenanceNote": {
     "zh": "由 Claude 于 2026-12-23 写成。数据取自 FRED、美联储旧统计、麦迪逊项目等原表；研究论文有的读了相关部分，有的只读了摘要，个别日期经维基百科转引，逐条见 BRIEF.md。同日由另一个 Claude 会话独立复核并修改。",
     "en": "Written by Claude on 2026-12-23. Data come from the original tables (FRED, historical Federal Reserve statistics, the Maddison Project and others). Some papers were read in the relevant parts and some only as abstracts, and one or two dates come by way of Wikipedia, itemised in BRIEF.md. Reviewed and corrected the same day by a separate Claude session."

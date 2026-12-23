@@ -127,3 +127,11 @@ Still open:
 - Brandt and Sargent's own Table 4 uses another Shanghai index (Shanghai chieh-fang ch'ien-hou wu-chia tzu-liao hui-pien, 1958), 2 to 3 points a year different after 1932. Against it the rule misses by 14%, not 11.6%; the page now gives both.
 - Not rechecked: the USITC table (the site refused access; 40.1 and 59.1 agree with other accounts), the Fed 1914-41 volume, the September 1940 Bulletin and Margo's table (page images read by the writer).
 - Two-thirds specific duties (Irwin) seen only in a search extract; Irwin 2011 only in reviews; the Danat date only on Wikipedia.
+
+## Status 2026-12-23 (registrar)
+
+Registered as history/economy, stage senior. All 8 proposed edges added after checking each against its chapter. Pages named without a concept: the edge
+from why-banks-run starts at bank-run-diamond-dybvig (the id bank-run is on where-money-comes-from), the one from why-recessions-happen at
+paradox-of-thrift, which ch4 uses. The aliases "how long did the great depression last" / 大萧条持续了多少年 (answered in ch1) and "great depression vs
+great recession" (ch12) were dropped: no concept is anchored in those chapters. Back-links added on why-banks-run (ch7), what-makes-prices-rise (ch7),
+why-recessions-happen (ch6), how-a-crisis-spreads (ch7), what-sets-an-exchange-rate (ch7) and who-pays-a-tariff (ch6).

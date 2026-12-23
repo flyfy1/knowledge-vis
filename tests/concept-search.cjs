@@ -1168,6 +1168,16 @@ for (const [q, href] of [['RAG', 'computing/ml/what-a-frontier-model-takes/#ch10
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
 }
+// what-caused-the-great-depression (2026-12-23, history/economy).
+const SLUMP = 'history/economy/what-caused-the-great-depression/';
+chapters.push(
+  ['1929年股市崩盘', 'stock market crash of 1929', SLUMP + '#ch2'],
+  ['大萧条银行倒闭', 'bank failures 1930s', SLUMP + '#ch3'],
+  ['金本位', 'gold standard', SLUMP + '#ch5'],
+  ['银本位', 'silver purchase act', SLUMP + '#ch8'],
+  ['斯穆特霍利关税法', 'smoot-hawley', SLUMP + '#ch9'],
+  ['新政有没有结束大萧条', 'what ended the great depression', SLUMP + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

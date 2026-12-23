@@ -350,6 +350,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-an-engine-moves-a-car",
   "what-the-black-death-changed",
   "how-evolution-works",
+  "what-caused-the-great-depression",
   "scarcity-moves"
 ];
 
@@ -2834,6 +2835,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一粒几毫克的药，怎么知道该去身体的哪里、做什么？从靶点、占位曲线、激动与拮抗、选择性与副作用，到口服吸收与首过效应、肝酶相互作用（西柚汁与前药）、抗生素为什么对病毒没用、安慰剂与回归均值、三期临床试验与淘汰率账本，最后是前沿和怎样读一张药品说明书。", en: "How does a pill weighing a few milligrams know where to go in the body and what to do? From targets, occupancy curves, agonism and antagonism, selectivity and side effects, to oral absorption and first-pass metabolism, liver enzyme interactions (grapefruit juice and prodrugs), why antibiotics do not touch viruses, placebo and regression to the mean, Phase I–III trials and the attrition ledger, the 2026 frontier, and how to read a drug label." },
     tags: [{ zh: "药理学", en: "Pharmacology" }, { zh: "医学", en: "Medicine" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
     category: "health", subtopic: "medicine", stage: "senior", status: "live", path: "health/medicine/how-drugs-work/", created: "2026-12-10"
+  },
+  {
+    slug: "what-caused-the-great-depression",
+    title: { zh: "1929 年大萧条的原因：银行、黄金和物价", en: "What Caused the Great Depression? Bank Runs, Gold and Falling Prices" },
+    desc: { zh: "1929 年股市崩盘只是开头。银行成批倒闭、钱变少、物价下跌，金本位又把麻烦传到全世界，才把一次衰退变成十年的失业。六个可以动手的模型，逐个检验几种主要解释和它们的反对意见，并看中国的银本位和各国离开黄金的先后。", en: "The 1929 crash alone did not cause the Great Depression. How bank failures, falling prices and the gold standard deepened it, and who disagrees." },
+    tags: [{ zh: "经济史", en: "Economic History" }, { zh: "大萧条", en: "Great Depression" }, { zh: "金融危机", en: "Financial Crises" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "history", subtopic: "economy", stage: "senior", status: "live", path: "history/economy/what-caused-the-great-depression/", created: "2026-12-23"
   },
   {
     slug: "what-the-black-death-changed",
