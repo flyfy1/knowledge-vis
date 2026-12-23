@@ -55,7 +55,7 @@
   async function get(path, tag) {
     let res;
     try {
-      res = await fetch(path + '?kgpack=' + tag, {cache: 'no-store', redirect: 'error', credentials: 'same-origin', signal: AbortSignal.timeout(WAIT_MS)});
+      res = await fetch(path + '?kgpack=' + tag, {cache: 'no-store', redirect: 'error', credentials: 'same-origin', headers: {Accept: '*/*'}, signal: AbortSignal.timeout(WAIT_MS)});
       if (res.ok) return {buf: await res.arrayBuffer(), type: res.headers.get('Content-Type') || ''};
     } catch (e) { throw {net: true}; }
     throw {status: res.status};
