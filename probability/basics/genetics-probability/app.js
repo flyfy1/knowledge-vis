@@ -187,7 +187,7 @@ function draw2() {
   const modeTxt = top2.length > 1 ? t('s2modes', { a: top2[0], b: top2[1], pm }) : t('s2mode', { k: top2[0], pm });
   const quarter = n % 4 === 0 ? t('s2quarter', { k: n / 4, pq: pct(pmf[n / 4]) }) : t('s2noQuarter', { n });
   const simTxt = f ? t('s2sim', { f, mean: fmt(s2.hist.reduce((a, b) => a + b, 0) / f, 2), th: fmt(n / 4, 2) }) : '';
-  $('r2').textContent = t('s2readout', { n, ns: supN(n), mode: modeTxt, p0: pctSay(pmf[0]), pa: pctSay(pmf[n]), quarter, sim: simTxt });
+  $('r2').textContent = t('s2readout', { n, ns: supN(n), mode: modeTxt, p0: pctSay(pmf[0]), pa: (small(pmf[n]) ? t('tinySep') : ' = ') + pctSay(pmf[n]), quarter, sim: simTxt });
 }
 
 /* ---------- step 3: two genes, 16 cells and the product rule ---------- */
