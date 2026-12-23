@@ -124,7 +124,7 @@ brZero: "k = 0: y is 0 whatever x is. Nothing falls as x grows, so this is not a
 
 Does the curve ever touch the axis? Zoom out {#zmh .sub tag=h3 i18n=text}
 
-This is y = 6/x again. Move the slider to show more and more of the x axis. On the picture the curve soon lies on the axis. Read the value of y before you believe it. {#zmb .explain}
+This is y = 6/x. Move the slider to show more and more of the x axis. On the picture the curve soon lies on the axis. Read the value of y before you believe it. {#zmb .explain}
 
 ::: html step2-4
 zmAlt: "The curve y = 6/x drawn over a longer and longer stretch of the x axis"
@@ -218,10 +218,10 @@ val4: Value
 This holds only while the total is fixed: real roads have traffic and larger crews need coordinating, so reality is not exactly inverse. {#s4note .note i18n=text}
 
 ::: strings
-s4roTrip: At {v} km/h it takes {t} hours; speed × time = {p} (km).
+s4roTrip: At {v} km/h, time needed in hours: {t}; speed × time = {p} (km).
 s4roFare1: "1 person pays all {t} yuan; people × share = {p}."
 s4roFare: "{v} people share 120 yuan: {t} yuan each; people × share = {p}."
-s4roWork: With {v} people it takes {t} days; people × days = {p} (person-days).
+s4roWork: With {v} people, days needed: {t}; people × days = {p} (person-days).
 :::
 
 ## Worked examples and common questions {#step6 h2=s6t}
