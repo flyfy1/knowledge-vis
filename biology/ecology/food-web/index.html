@@ -36,7 +36,7 @@
 <p class="legend"><span class="lg"><span class="sw sw-prod"></span><span data-i18n="s0lgProd">生产者（自己造养料）</span></span><span class="lg"><span class="sw sw-cons"></span><span data-i18n="s0lgCons">消费者（靠吃别的生物）</span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s0lgFood">青色箭头：选中者吃的</span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="s0lgEater">橙色箭头：吃选中者的</span></span><span class="lg"><span class="sw sw-green"></span><span data-i18n="s0lgChain">绿色：正在走的那条食物链</span></span></p>
 <div class="btn-row"><button class="btn primary" id="walk0" type="button" data-step="0" data-i18n="walkChains">逐条走一遍食物链</button><button class="btn" id="stop0" type="button" data-step="0" data-i18n="stopWalk">停止</button></div>
 <p class="readout" id="r0" aria-live="polite"></p><p class="readout" id="r0b" aria-live="polite"></p>
-    <p class="hint" data-i18n="s0hint">观察顺序：先点「浮游藻类」，数一数从它出发的青色和橙色箭头；再点「苍鹭」，它只有青色箭头，没有橙色箭头，说明在这个池塘里没有谁吃它。最后按「逐条走一遍」，看 10 条链怎样合起来铺满整张网。</p>
+    <p class="hint" data-i18n="s0hint">观察顺序：先点「浮游藻类」，数一数青色和橙色箭头各有几支（藻类不吃别的，所以没有青色箭头）；再点「苍鹭」，它只有青色箭头，没有橙色箭头，说明在这个池塘里没有谁吃它。最后按「逐条走一遍」，看 10 条链怎样合起来铺满整张网。</p>
   </div>
 </section>
 
@@ -52,7 +52,7 @@
 <tr><td>4+</td><td data-i18n="x6t2r4b">三级消费者及以上</td><td data-i18n="x6t2r4c">狗鱼、苍鹭</td><td data-i18n="x6t2r4d">别的肉食动物</td></tr>
 </tbody></table></div>
     <p class="explain" data-i18n-html="s1e">在一条食物链里，生产者算第 1 级，吃生产者的算第 2 级，再往上依次加一，这个位置叫<strong>营养级</strong>。只吃一种东西的动物，位置很好定；但苍鹭既吃小鱼，又吃吃小鱼的狗鱼，它在不同的链里就落在不同的级上。下图把经过所选生物的每条食物链各画成一行，同一级对齐在同一列，所选生物用橙色框标出。</p>
-    <p class="pick-label" data-i18n="pickSpecies">选一种生物（也可以直接点图上的框）：</p><div class="chips" id="chips1" data-step="1"></div>
+    <p class="pick-label" data-i18n="pickPlain">选一种生物：</p><div class="chips" id="chips1" data-step="1"></div>
 <div class="stage"><canvas id="c1" height="340" role="img" data-i18n-aria="s1t" aria-label="一种动物在食物链里排第几？能不能同时排好几个位置？"></canvas></div>
 <p class="readout" id="r1" aria-live="polite"></p>
     <p class="hint" data-i18n="s1hint">观察顺序：先选「浮游动物」，橙色框始终落在第 2 列；再选「青蛙」和「苍鹭」，橙色框分散到好几列。比较它们直接吃的东西，就能说出位置为什么会分散。</p>
@@ -87,7 +87,7 @@
     <p class="step-kicker" data-i18n="k3">生物富集</p>
     <h2 data-i18n="h3t">为什么毒物越往上越浓？生物富集</h2>
     <p class="explain" data-i18n-html="x3p1">动物要吃掉许多倍于自己体重的食物才长大，食物里的能量烧掉了，<strong>难分解、难排出的毒物却留在身体里</strong>，所以每上一级就更浓。农药 DDT 曾这样在吃鱼的鸟体内积累，使蛋壳变脆（<a class="xlink" href="https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems" rel="noopener">OpenStax</a>）。汞也是这样，所以大型肉食鱼体内的汞比小鱼多（<a class="xlink" href="https://www.epa.gov/mercury/how-people-are-exposed-mercury" rel="noopener">美国环保署</a>）。</p>
-    <p class="explain" data-i18n-html="s3e">这里的<strong>浓度</strong>指每千克身体里含多少毫克毒物（mg/kg）。关键在于<a href="#step1">能量传递效率</a>：一只动物要长 1 kg 肉，得吃下大约「1 ÷ 效率」kg 食物，效率 10% 就是 10 kg。能量在吃的过程中大多被烧掉了，毒物却烧不掉；如果它留住吃进去毒物的比例是 <em>留存率</em>，那么每上一级浓度就乘上「留存率 ÷ 效率」。这种越往上越浓的现象叫<strong>生物富集</strong>。柱高用每格 ×10 的刻度，否则低层的柱子根本看不见。</p>
+    <p class="explain" data-i18n-html="s3e">这里的<strong>浓度</strong>指每千克身体里含多少毫克毒物（mg/kg）。关键在于<a href="#step1">能量传递效率</a>：一只动物要长 1 kg 肉，得吃下大约「1 ÷ 效率」kg 食物，效率 10% 就是 10 kg。能量在吃的过程中大多被烧掉了，毒物却烧不掉；如果它留住吃进去毒物的比例是 <em>留存率</em>，那么每上一级浓度就乘上「留存率 ÷ 效率」。这种越往上越浓的现象叫<strong>生物放大</strong>，课本里常归在<strong>生物富集</strong>里讲。柱高用每格 ×10 的刻度，否则低层的柱子根本看不见。</p>
     <div class="stage"><canvas id="c3" height="330" role="img" data-i18n-aria="s3t" aria-label="池水里一点点难分解的毒物，为什么在苍鹭体内最浓？"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-violet"></span><span data-i18n="s3lgBar">柱：每种生物体内的毒物浓度（mg/kg）</span></span><span class="lg"><span class="sw sw-pink"></span><span data-i18n="s3lgOver">红柱：超过警戒线</span></span><span class="lg"><span class="sw sw-red-dash"></span><span data-i18n="s3lgLine">红虚线：示意警戒线 1 mg/kg</span></span></p>
 <div class="controls">

@@ -22,6 +22,7 @@ function fmtSig(v) {
   return trim(v.toFixed(d));
 }
 const name = id => t('sp_' + id);
+const gap = () => (lang() === 'en' ? ' ' : ''); // Chinese sentences follow each other without a space
 const listName = id => (lang() === 'en' ? name(id).toLowerCase() : name(id));
 const list = ids => (ids.length ? ids.map(listName).join(t('listSep')) : t('none'));
 
@@ -255,7 +256,7 @@ function draw2() {
   const { ctx, W, H } = fitCanvas($('c2'));
   title(ctx, t(s2.log ? 'c2titleLog' : 'c2title'), 8, 18, W - 16);
   const E = LONG.map((_, i) => M.energyAt(eff, i + 1));
-  const o = s2.log ? { lo: Math.floor(Math.log10(E[n - 1])), hi: 4.3 } : { max: M.E1 * 1.18 };
+  const o = s2.log ? { lo: Math.floor(Math.log10(E[n - 1]) - 1e-6), hi: 4.3 } : { max: M.E1 * 1.18 };
   o.ticks = s2.log ? Array.from({ length: Math.floor(o.hi) - o.lo + 1 }, (_, k) => Math.pow(10, o.lo + k)) : [0, 2500, 5000, 7500, 10000];
   const A = barAxes(ctx, W, H, { ...o, n, top: 34, bottom: H - 42, left: 50, log: s2.log });
   const bw = Math.min(56, A.colW * 0.6), base = A.P.b;
@@ -291,7 +292,7 @@ function draw3() {
   colLabels(ctx, A, H, ch);
   const f = M.toxFactor(keep, eff), overList = ch.filter((_, i) => c[i] > M.LIMIT);
   let over = overList.length ? t('s3over', { list: list(overList) }) : t('s3overNone');
-  if (f < 1) over += ' ' + t('s3down');
+  if (f < 1) over += gap() + t('s3down');
   $('r3').textContent = t('s3readout', { keep: num('keep3'), eff: num('eff3'), f: fmtSig(f), c1: fmtSig(c[0]), cTop: fmtSig(c[n - 1]), ratio: fmtSig(c[n - 1] / c[0]), over });
 }
 
@@ -342,8 +343,8 @@ function draw4() {
   const rows = M.LV.names.map((id, k) => t('s4row', { name: name(id), pct: Math.round(last.pct[k]), dir: dir(last.pct[k]) })).join(t('listSep'));
   if (!finished) { $('r4').textContent = t('s4progress', { t: Math.round(last.t), T: M.SIM.T }) + rows; return; }
   let txt = t('s4readout', { scene: t(SCENE[s4.cut]), rows });
-  if (s4.cut < 0) txt += ' ' + t('s4tailNone');
-  else { const a = last.pct[0]; txt += ' ' + t('s4tail', { algae: Math.round(a), water: t(a > 110 ? 'waterGreener' : a < 90 ? 'waterClearer' : 'waterSame') }); }
+  if (s4.cut < 0) txt += gap() + t('s4tailNone');
+  else { const a = last.pct[0]; txt += gap() + t('s4tail', { algae: Math.round(a), water: t(a > 110 ? 'waterGreener' : a < 90 ? 'waterClearer' : 'waterSame') }); }
   $('r4').textContent = txt;
 }
 function run4(cut) {
@@ -357,7 +358,7 @@ const NCOL = { algae: '#7ee2a8', weed: '#c8e06a', zoo: '#67d7f9', snail: '#d9a67
 const TINT = { up: { fill: '#173a4a', line: C.cyan }, down: { fill: '#43331c', line: C.orange }, same: { fill: '#1b2838', line: C.consLine } };
 const s7 = { cut: 'pike', sim: null, shown: 0 };
 const pctOf = v => String(Math.max(v > 0 ? 1 : 0, Math.round(v)));
-const fate = v => (v === 0 ? 'gone' : v > 102 ? 'up' : v < 98 ? 'down' : 'same');
+const fate = v => (v === 0 ? 'gone' : Math.round(v) > 103 ? 'up' : Math.round(v) < 97 ? 'down' : 'same');
 function draw7() {
   labelChips($('chips7'), id => id === s7.cut, b => b.classList.add('removed'));
   $('back7').disabled = !s7.cut; $('replay7').disabled = !s7.cut;
@@ -367,7 +368,7 @@ function draw7() {
   const isCut = id => cutDone && id === s7.cut, mark = { up: ' ↑', down: ' ↓', same: ' ', gone: ' ' };
   drawWeb($('c7'), {
     removed: new Set(cutDone ? [s7.cut] : []), starved: new Set(M.IDS.filter(id => fates[id] === 'gone' && !isCut(id))),
-    label: id => (isCut(id) ? name(id) : name(id) + mark[fates[id]] + pctOf(val[id]) + '%'), tint: id => TINT[fates[id]]
+    label: id => (isCut(id) ? name(id) : (lang() === 'en' && id === 'larva' ? t('ss_larva') : name(id)) + mark[fates[id]] + pctOf(val[id]) + '%'), tint: id => TINT[fates[id]]
   });
   const { ctx, W, H } = fitCanvas($('c7b'));
   title(ctx, t('c7title'), 8, 18, W - 16);

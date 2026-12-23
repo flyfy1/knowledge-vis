@@ -86,6 +86,7 @@ x0t2r5c: "the pond below"
 Each rounded box is one kind of living thing. The algae and pondweed at the bottom are **producers**: they make their own food from sunlight ([[photosynthesis#step1|Photosynthesis: the atom bookkeeping of making food]]). The other seven are **consumers**: they get their energy and materials by eating other living things. For example, “Algae → Zooplankton” reads “zooplankton eat algae”. Start at a producer and follow the arrows until nothing eats the last one: that is one food chain. {#s0e .explain}
 
 ::: html step0-3
+pickPlain: "Pick a species:"
 pickSpecies: "Pick a species (or tap its box in the picture):"
 s0t: "Which way does an arrow point, and how many food chains hide in this web?"
 s0lgProd: "Producer (makes its own food)"
@@ -97,7 +98,7 @@ walkChains: "Walk every food chain"
 stopWalk: "Stop"
 :::
 
-What to watch: tap “Algae” first and count its cyan and orange arrows. Then tap “Herons”: only cyan arrows, no orange ones, so nothing in this pond eats them. Finally press “Walk every food chain” and see the 10 chains add up to the whole web. {#s0hint .hint i18n=text}
+What to watch: tap “Algae” first and count its cyan and orange arrows (algae eat nothing, so there is no cyan one). Then tap “Herons”: only cyan arrows, no orange ones, so nothing in this pond eats them. Finally press “Walk every food chain” and see the 10 chains add up to the whole web. {#s0hint .hint i18n=text}
 
 ::: strings
 s0readout: "{name}: eat {foods}; eaten by {eaters}. They appear in {n} of the web’s {total} food chains."
@@ -148,8 +149,8 @@ What to watch: pick “Zooplankton” first; the orange box stays in column 2. T
 
 ::: strings
 s1colHead: "Level {k}"
-s1readout: "{name} appear in {n} food chains, at trophic level {levels}. They eat: {foods}."
-s1readoutOne: "{name} appear in {n} food chains and sit on level {levels} in every one."
+s1readout: "{name}: part of {n} food chains, at trophic level {levels}. Food: {foods}."
+s1readoutOne: "{name}: part of {n} food chains, on level {levels} in every one."
 s1readoutMany: " (What they eat already sits on different levels, so they have more than one trophic level. Textbooks sometimes quote an average, but each position is real in its own chain.)"
 :::
 
