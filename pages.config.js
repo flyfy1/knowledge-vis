@@ -1637,8 +1637,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "光电效应 · 光是一份一份的", en: "The Photoelectric Effect · Light Comes in Packets" },
     desc: { zh: "光电效应是光照在金属上打出电子的现象。本页讲清截止频率、逸出功和方程 E = hf − φ，演示遏止电压怎样测，并用例题算出动能和截止波长，附常见错误。", en: "The photoelectric effect is light knocking electrons out of a metal. See the threshold frequency, the equation E = hf − φ, worked examples and common mistakes." },
     tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
-    category: "physics", subtopic: "modern", stage: "university", status: "live", path: "physics/modern/photoelectric-effect/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/photoelectric-effect/" }, defaultEdition: "original"
+    category: "physics", subtopic: "modern", stage: "university", status: "live", path: "physics/modern/photoelectric-effect/", created: "2026-10-30"
   },
   {
     slug: "pressure",
