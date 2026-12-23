@@ -255,9 +255,9 @@ What is the difference between a Poisson process and a Poisson distribution? {#f
 
 The process describes **when** events happen along a time line. The distribution describes **how many** of them fall in one window. Count the events of a Poisson process in a window of length t and the count follows a Poisson distribution with mean λt. {#fa1 .explain}
 
-Is Poisson sampling the same thing? {#fq2 .sub tag=h3 i18n=text}
+What is Poisson sampling, and is it the same thing? {#fq2 .sub tag=h3 i18n=text}
 
-No. In survey statistics, **Poisson sampling** means going through a list and deciding for each item separately, with its own probability, whether it joins the sample. The sample size is therefore random. If 1,000 people are each included with probability 0.02, the sample has 20 people on average, with a standard deviation of about 4.4. In engineering, the same words can mean taking measurements at the times of a Poisson process. {#fa2 .explain}
+It is a different idea. In survey statistics, **Poisson sampling** means going through a list and deciding for each item separately, with its own probability, whether it joins the sample. The sample size is therefore random, unlike in simple random sampling, where you fix it in advance. If every item has the same probability, the method is also called Bernoulli sampling: include each of 1,000 people with probability 0.02 and the sample has 20 people on average, with a standard deviation of √(1000 × 0.02 × 0.98) ≈ 4.4. In engineering, the same words can mean taking measurements at the times of a Poisson process. {#fa2 .explain}
 
 Why does the wait for a bus feel longer than the average gap? {#fq3 .sub tag=h3 i18n=text}
 

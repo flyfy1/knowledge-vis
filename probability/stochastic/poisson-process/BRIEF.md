@@ -65,3 +65,7 @@
 Search Console, 2026-12-10 to 12-22: 237 impressions, average position 8.5, no clicks; 195 of them for “poisson sampling”, which this page is not about, so a Q&A entry now says what that is.
 Title and description use the search term (titleKey is docTitle). Step 0 opens with a definition and a formula table; steps 6 (worked examples) and 7 (Q&A) are new.
 Numbers recomputed: P(4; 3) 0.168, e^-2 0.135, e^-2.5 0.082, e^-3 0.050; counts mean 2, variance 2; 5% and 95% points of the ratio for ten Poisson(2) windows 0.35 and 1.66 by simulation. Links in: binomial-normal#step4, how-the-os-talks-to-hardware.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6; reviewer did not write the page)
+
+The question on Poisson sampling now defines it, contrasts it with simple random sampling, and says that the worked numbers are the equal-probability case (Bernoulli sampling). Recomputed and unchanged: formula table, all worked examples; the 90% range of the dispersion ratio for ten windows with mean 2 simulated as 0.35 to 1.65.
