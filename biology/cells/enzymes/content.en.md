@@ -3,6 +3,7 @@ lang: en
 ---
 
 ::: strings
+docTitle: "Enzymes: How They Work, What Affects Them, Enzyme Units"
 pageTitle: Enzymes · Catalysts of the Living World
 tagline: An enzyme pulls substrates together in a pocket of the right shape so reactions run fast at body temperature: from lock-and-key fit to saturation, temperature, pH and inhibitors.
 :::
@@ -125,6 +126,31 @@ r4: {kind}, [I] = {i} mM: Vmax,app = {vm}, Kₘ,app = {kma}; at [S] = {s} mM v =
 kComp: competitive inhibition
 kNonc: non-competitive inhibition
 :::
+
+## What is an enzyme unit? {#step6 h2=s6t}
+
+::: strings
+nav6: Enzyme units
+:::
+
+MEASURING ENZYME ACTIVITY {#s6k .step-kicker i18n=text}
+
+One **enzyme unit (U)** is the amount of enzyme that converts 1 micromole (µmol) of substrate per minute under stated conditions. It measures activity, not mass: the same milligram of enzyme gives fewer units at the wrong temperature or pH. {#s6a .explain}
+
+The SI unit is the **katal**: 1 mol of substrate per second. Since 1 µmol per minute is 1/60 µmol per second, 1 U ≈ 16.67 nanokatals. {#s6b .explain}
+
+Worked example: units, U/mL and U/mg {#s6h .sub tag=h3 i18n=text}
+
+::: html step6-1
+ex1: "50 µL of an enzyme solution converts 0.6 µmol of substrate in 5 minutes."
+ex2: "Activity: 0.6/5 = <b>0.12 U</b>."
+ex3: "Per millilitre: 0.12 U/0.050 mL = <b>2.4 U/mL</b>."
+ex4: "If the solution holds 0.2 mg of protein per mL, the <b>specific activity</b> is 2.4/0.2 = <b>12 U/mg</b>. It rises as other proteins are removed."
+:::
+
+Two cautions. Measure while plenty of substrate is left, so that the rate is steady (step 1 shows why it falls when substrate runs short). And check the label: some products define their own unit, with a different substrate, temperature or time. {#s6c .explain}
+
+
 
 ## Recap and self-check {#step5 h2=s5t pre=1}
 

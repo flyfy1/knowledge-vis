@@ -15,3 +15,8 @@ Enzyme, active site, substrate, product (0); Vmax, Kₘ, saturation (1); denatur
 
 ## Simulation vs reality
 No induced fit, allostery, cofactors or multi-substrate kinetics; temperature and pH parameters illustrative; step-0 numbers fluctuate; measured rate ratio ≠ binding-chance ratio by design.
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Search Console, 2026-12-10 to 12-22: "enzyme unit" 76 impressions, average position 8.7; the page did not define the unit.
+New step 6 defines the unit and the katal and works out U, U/mL and U/mg. Title and description name enzyme units.

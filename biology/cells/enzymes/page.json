@@ -2,12 +2,12 @@
   "slug": "enzymes",
   "kind": "lesson",
   "title": {
-    "zh": "酶 · 生物体内的催化剂",
-    "en": "Enzymes · Catalysts of the Living World"
+    "zh": "酶：怎样起作用，受什么影响，酶活力单位怎么算",
+    "en": "Enzymes: How They Work, What Affects Them, Enzyme Units"
   },
   "desc": {
-    "zh": "酶用一个形状合适的“口袋”把底物拉到一起，让反应在体温下就能飞快进行：从锁钥配合，到饱和、温度、pH 和抑制剂。",
-    "en": "An enzyme pulls substrates together in a pocket of the right shape so reactions run fast at body temperature: from lock-and-key fit to saturation, temperature, pH and inhibitors."
+    "zh": "酶怎样起作用，底物浓度、温度、pH 和抑制剂怎样改变它的速率；再讲酶活力单位 U 的定义，并用一道算例算出 U/mL 和比活力 U/mg。",
+    "en": "How enzymes work and what changes their speed: substrate, temperature, pH and inhibitors. Also what an enzyme unit (U) is, with a worked U/mL and U/mg example."
   },
   "tags": [
     {
@@ -50,6 +50,7 @@
       "\n",
       "\n",
       "\n",
+      "\n",
       "\n"
     ],
     "stepNav": {
@@ -57,5 +58,6 @@
       "end": ""
     }
   },
-  "version": "20261202a"
+  "version": "20261223a",
+  "titleKey": "docTitle"
 }
