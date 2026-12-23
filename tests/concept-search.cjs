@@ -1728,6 +1728,7 @@ chapters.push(
 const STDEV = 'probability/statistics/what-standard-deviation-means/';
 chapters.push(
   ['标准差怎么算', 'how to calculate standard deviation', STDEV + '#ch2'],
+  ['方差', 'variance', STDEV + '#ch4'],
   ['方差和标准差的区别', 'variance vs standard deviation', STDEV + '#ch4'],
   ['为什么除以n-1', 'why divide by n-1', STDEV + '#ch5'],
   ['68-95-99.7法则', 'empirical rule', STDEV + '#ch6'],
@@ -1906,6 +1907,11 @@ for (const [q, href] of [['强化学习', 'probability/stochastic/bandit-arms/']
 for (const [q, href] of [['covered call', FAIR + '#ch2'], ['备兑开仓', FAIR + '#ch2'], ['看跌期权', FAIR + '#ch2'], ['put-call parity', FAIR + '#ch2'], ['提前行权', FAIR + '#ch4'], ['american option early exercise', FAIR + '#ch4'], ['Delta 是什么', FAIR + '#ch7'], ['隐含波动率', FAIR + '#ch8'], ['定投', 'investment/planning/how-long-will-the-money-last/#ch10'], ['幸存者偏差', 'probability/everyday/numbers-lie/#c3']]) {
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
+}
+// The bare words open the essay itself: its first screen has the meaning and the formula (2026-12-24).
+for (const [q, href] of [['标准差', STDEV], ['standard deviation', STDEV], ['Standard Deviation', STDEV]]) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === href, `"${q}" opens the page ${href} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);
