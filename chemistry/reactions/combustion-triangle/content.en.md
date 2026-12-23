@@ -46,7 +46,7 @@ nav0: "Three sides"
 s0k: "The three sides"
 :::
 
-The **fire triangle** names the three things every fire needs at the same time: **fuel** (something that can burn), **oxygen** (usually from the air) and **heat** (enough to bring the fuel to its ignition point). Take away any one side and a fire cannot start, or a burning one goes out. It is also called the combustion triangle. {#s0a .explain}
+Burning is a fast reaction of a fuel with oxygen that gives off heat and light. The **fire triangle** names the three things every fire needs at the same time: **fuel** (something that can burn), **oxygen** (usually from the air) and **heat** (enough to make the fuel start burning). Take away any one side and a fire cannot start, or a burning one goes out. It is also called the combustion triangle. {#s0a .explain}
 
 ::: html step0-3
 tria: "The fire triangle: its sides are fuel, oxygen and heat; a flame stands inside only when all three are present"
@@ -211,6 +211,46 @@ quizC: "Fan it hard"
 check: "Check"
 :::
 
+Try a method on a fire {#fmh .sub tag=h3 i18n=text}
+
+Choose a fire and a way to fight it, and see what happens. Think first: which side does the method remove, and can it remove enough of it? This is an exercise about the triangle. In a real fire, get out and call for help unless you are trained and the fire is small. {#fmb .explain}
+
+::: html step3-6
+fmF: "The fire"
+fmM: "The method"
+fmF0: "Campfire"
+fmF1: "Oil in a pan"
+fmF2: "Burning gas leak"
+fmF3: "Forest"
+fmM0: "Water"
+fmM1: "Cover it"
+fmM2: "Take away the fuel"
+fmM3: "CO₂ extinguisher"
+:::
+
+::: strings
+fmOk: "Works."
+fmNo: "Not enough."
+fmBad: "Dangerous."
+fm00: "Water takes away heat. Soak the wood, stir it and soak it again, because embers can stay hot inside."
+fm01: "Sand or soil shuts out oxygen. But it also keeps the heat in, and embers can glow under it for a long time. Water is better."
+fm02: "Pull the logs apart and add none. The pieces cool, and with no more fuel the fire dies down."
+fm03: "The gas pushes oxygen away and the flames go out. Then it drifts off, the embers are still hot, and the fire can start again."
+fm10: "The water sinks into the hot oil, turns to steam at once and throws burning oil into the air."
+fm11: "The lid shuts out oxygen. Turn off the burner and leave the lid on until the pan is cold, because hot oil can catch fire again."
+fm12: "The oil itself is the fuel, and carrying the pan can spill it. Turning off the burner stops new heat, but hot oil keeps burning."
+fm13: "The jet can throw burning oil out of the pan, and CO₂ hardly cools the oil, so it can catch fire again."
+fm20: "Water cools, but the gas keeps coming. If the flame goes out, the gas collects and can explode."
+fm21: "You cannot shut the air out of a jet of gas that keeps coming."
+fm22: "Shut the valve, if you can reach it safely. Without gas the flame goes out."
+fm23: "The flame may go out while the gas still flows. The gas collects and can explode."
+fm30: "Large amounts of water, from hoses and aircraft, cool the edge of the fire. That is work for fire crews."
+fm31: "A forest is far too big to cover. Crews throw soil only on small flames."
+fm32: "Crews clear a strip down to bare soil. When the fire reaches it, there is nothing left to burn."
+fm33: "An extinguisher is empty in less than a minute, and in the open the wind blows the gas away."
+fmSide: "Side attacked: {s}. "
+:::
+
 Which side to remove for each kind of fire {#fth .sub tag=h3 i18n=text}
 
 ::: html step3-4
@@ -227,15 +267,15 @@ ft2b: "Slide on a lid, turn off the burner, leave the lid on until the pan is co
 ft2c: "Oxygen, then heat"
 ft2d: "Throw water; carry the pan"
 ft3a: "Gasoline and other flammable liquids"
-ft3b: "Class B extinguisher (dry chemical, foam, CO₂)"
-ft3c: "Oxygen; dry chemical also breaks the chain reaction"
+ft3b: "Extinguisher marked B (dry chemical, foam, CO₂)"
+ft3c: "Oxygen; dry chemical also stops the reactions inside the flame"
 ft3d: "Water: the fuel floats on it and spreads"
 ft4a: "Burning gas leak"
 ft4b: "Shut the valve, if you can do so safely"
 ft4c: "Fuel"
 ft4d: "Put out only the flame: the leaking gas can build up and explode"
 ft5a: "Live electrical equipment"
-ft5b: "Cut the power; Class C extinguisher (US classes)"
+ft5b: "Cut the power; extinguisher marked for electrical fires (see the letters below)"
 ft5c: "Heat source and oxygen"
 ft5d: "Water before the power is off: risk of shock"
 ft6a: "Forest"

@@ -20,7 +20,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="s0k">三要素</p>
     <h2 data-i18n="s0t">燃烧三要素是什么？</h2>
-    <p class="explain" data-i18n-html="s0a"><strong>燃烧三要素</strong>是火必须同时具备的三样东西：<strong>可燃物</strong>（能烧的东西）、<strong>氧气</strong>（通常来自空气）和<strong>热量</strong>（把可燃物加热到着火点或更高）。把它们画成三角形的三条边，就叫「火三角」或「燃烧三角形」。少了任何一条边，火就着不起来，正在烧的火也会灭。</p>
+    <p class="explain" data-i18n-html="s0a">燃烧是可燃物和氧气发生的剧烈反应，会发光、放热。<strong>燃烧三要素</strong>是火必须同时具备的三样东西：<strong>可燃物</strong>（能烧的东西）、<strong>氧气</strong>（通常来自空气）和<strong>热量</strong>（足够让可燃物烧起来）。把它们画成三角形的三条边，就叫「火三角」或「燃烧三角形」。少了任何一条边，火就着不起来，正在烧的火也会灭。</p>
     <div class="stage"><canvas id="c0t" height="230" role="img" data-i18n-aria="tria" aria-label="燃烧三角形：三条边是可燃物、氧气、热量，三条边都在时中间有火焰"></canvas></div>
 <div class="controls tri-chk"><label class="chk"><input id="triFuel" data-step="0" type="checkbox" checked> <span data-i18n="sideFuel">可燃物</span></label><label class="chk"><input id="triO2" data-step="0" type="checkbox" checked> <span data-i18n="sideO2">氧气</span></label><label class="chk"><input id="triHeat" data-step="0" type="checkbox" checked> <span data-i18n="sideHeat">热量</span></label></div>
 <p class="readout" id="r0t" aria-live="polite"></p>
@@ -98,13 +98,16 @@
 <p class="readout" id="r3" aria-live="polite"></p>
     <p class="hint" data-i18n="s3hint">观察顺序：先看默认的「浇水 0.5 克」：温度往下一沉，又回升了。把水量一格格加大，找出火刚好灭掉的那一格。再分别按「移走可燃物」「盖上盖子」，看三角形里哪条边变暗。三种办法的共同点：都让燃烧放热跟不上散热，温度一旦跌破着火点，木条就不会自己再烧起来。真实火场里别处可能还有余烬，所以灭火后要继续浇水、翻看。</p>
     <div class="quiz"><p class="quiz-prompt" data-i18n="quizPrompt">小测：炒菜时油锅着了火，最好的做法是？</p><div class="quiz-options"><label><input type="radio" name="quiz" value="a"><span data-i18n="quizA">赶紧浇一大盆冷水</span></label><label><input type="radio" name="quiz" value="b"><span data-i18n="quizB">盖上锅盖，再关火</span></label><label><input type="radio" name="quiz" value="c"><span data-i18n="quizC">用扇子使劲扇</span></label></div><button class="btn" id="checkQuiz" type="button" data-i18n="check">核对</button><p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p></div>
+    <h3 class="sub" data-i18n="fmh">挑一种火，试一种办法</h3>
+    <p class="explain" data-i18n-html="fmb">选一种火和一种灭火办法，看结果如何。先想一想：这个办法拆的是哪条边？拆得够不够？这只是关于火三角的练习。真的着火时，除非受过训练而且火很小，否则先离开再报警。</p>
+    <p class="sub" data-i18n="fmF">什么着火</p><div class="btn-row" id="fmFire"><button class="btn toggle" type="button" data-step="3" data-fire="0" data-i18n="fmF0">篝火</button><button class="btn toggle" type="button" data-step="3" data-fire="1" data-i18n="fmF1">油锅</button><button class="btn toggle" type="button" data-step="3" data-fire="2" data-i18n="fmF2">燃气泄漏着火</button><button class="btn toggle" type="button" data-step="3" data-fire="3" data-i18n="fmF3">森林</button></div><p class="sub" data-i18n="fmM">用什么办法</p><div class="btn-row" id="fmWay"><button class="btn toggle" type="button" data-step="3" data-way="0" data-i18n="fmM0">浇水</button><button class="btn toggle" type="button" data-step="3" data-way="1" data-i18n="fmM1">盖住</button><button class="btn toggle" type="button" data-step="3" data-way="2" data-i18n="fmM2">拿走可燃物</button><button class="btn toggle" type="button" data-step="3" data-way="3" data-i18n="fmM3">二氧化碳灭火器</button></div><p class="readout" id="fmRo" aria-live="polite"></p>
     <h3 class="sub" data-i18n="fth">不同的火，该拆哪条边？</h3>
     <div class="tbl"><table><thead><tr><th data-i18n="ft0a">着火的东西</th><th data-i18n="ft0b">怎么做</th><th data-i18n="ft0c">拆掉的边</th><th data-i18n="ft0d">不要做</th></tr></thead><tbody>
 <tr><td data-i18n="ft1a">木头、纸、布</td><td data-i18n="ft1b">浇水</td><td data-i18n="ft1c">热量</td><td data-i18n="ft1d">只用二氧化碳：余烬会复燃</td></tr>
 <tr><td data-i18n="ft2a">油锅</td><td data-i18n="ft2b">盖上锅盖，关火，冷透之前不掀盖</td><td data-i18n="ft2c">氧气，然后是热量</td><td data-i18n="ft2d">泼水；端着锅走</td></tr>
-<tr><td data-i18n="ft3a">汽油等可燃液体</td><td data-i18n="ft3b">B 类灭火器（干粉、泡沫、二氧化碳）</td><td data-i18n="ft3c">氧气；干粉还会打断链式反应</td><td data-i18n="ft3d">用水：油浮在水上，越流越开</td></tr>
+<tr><td data-i18n="ft3a">汽油等可燃液体</td><td data-i18n="ft3b">标有 B 的灭火器（干粉、泡沫、二氧化碳）</td><td data-i18n="ft3c">氧气；干粉还会打断火焰里的反应</td><td data-i18n="ft3d">用水：油浮在水上，越流越开</td></tr>
 <tr><td data-i18n="ft4a">燃气泄漏着火</td><td data-i18n="ft4b">能安全关阀就先关阀</td><td data-i18n="ft4c">可燃物</td><td data-i18n="ft4d">只扑灭火焰：漏出的气可能积聚爆炸</td></tr>
-<tr><td data-i18n="ft5a">通电的电器</td><td data-i18n="ft5b">先断电，用 C 类灭火器（美国分类）</td><td data-i18n="ft5c">热源与氧气</td><td data-i18n="ft5d">断电前用水：会触电</td></tr>
+<tr><td data-i18n="ft5a">通电的电器</td><td data-i18n="ft5b">先断电；用标明可扑救电气火灾的灭火器（字母见下表）</td><td data-i18n="ft5c">热源与氧气</td><td data-i18n="ft5d">断电前用水：会触电</td></tr>
 <tr><td data-i18n="ft6a">森林</td><td data-i18n="ft6b">砍出隔离带、大量洒水</td><td data-i18n="ft6c">可燃物、热量</td><td data-i18n="ft6d">自己去扑救</td></tr>
 </tbody></table></div>
     <p class="explain" data-i18n-html="ftp">灭火器的用法依据<a class="xlink" href="https://www.osha.gov/etools/evacuation-plans-procedures/emergency-standards/portable-extinguishers/about" rel="noopener">美国职业安全与健康管理局</a>的说明，小的油锅火盖上锅盖、关掉火源，依据<a class="xlink" href="https://www.usfa.fema.gov/gallery/pictographs/pictograph34.html" rel="noopener">美国消防局</a>。各地消防部门的建议并不一致：<a class="xlink" href="https://www.london-fire.gov.uk/safety/the-home/cooking/pan-fires" rel="noopener">伦敦消防队</a>要求不要自己扑救油锅火，只在安全时关火，然后离开、关上门、报警。火已经蔓延到别处、烟正在充满房间，或者退路可能被挡住时，不要自己灭火（<a class="xlink" href="https://www.osha.gov/etools/evacuation-plans-procedures/eap/fight-or-flee" rel="noopener">美国职业安全与健康管理局</a>）：先撤离，再报警。</p>
@@ -175,10 +178,11 @@
   <div class="step-inner">
     <h2 data-i18n="site.bl.title">被这些页面引用</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.bl.1"><a href="../equation-balancing/">化学方程式配平：方法、步骤与例题</a>：<a href="../equation-balancing/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
-      <li data-i18n-html="site.bl.2"><a href="../mass-conservation/">质量守恒定律：内容、原因、计算与敞口实验</a>：<a href="../mass-conservation/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.3"><a href="../../../engineering/flight/how-rockets-reach-orbit/">火箭原理：在太空怎么加速，为什么要分级</a>：<a href="../../../engineering/flight/how-rockets-reach-orbit/#ch1">该文第 1 章</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.1"><a href="../activation-energy/">活化能是什么？定义、能量图与阿伦尼乌斯公式计算</a>：<a href="../activation-energy/#step8">该课第 8 步</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../equation-balancing/">化学方程式配平：方法、步骤与例题</a>：<a href="../equation-balancing/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../mass-conservation/">质量守恒定律：内容、原因、计算与敞口实验</a>：<a href="../mass-conservation/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../../engineering/flight/how-rockets-reach-orbit/">火箭原理：在太空怎么加速，为什么要分级</a>：<a href="../../../engineering/flight/how-rockets-reach-orbit/#ch1">该文第 1 章</a> → <a href="#step3">本页第 3 步</a></li>
     </ul>
   </div>
-</section><footer class="site-foot" data-i18n="foot">燃烧三要素 · 由 Claude Code 制作（claude-opus-5-5 编写，claude-opus-5-6 合并修订）</footer><script src="model.js?v=20261223t"></script><script src="app.js?v=20261223t"></script><script defer src="../../../site-nav.js?v=sn-20261224a"></script>
+</section><footer class="site-foot" data-i18n="foot">燃烧三要素 · 由 Claude Code 制作（claude-opus-5-5 编写，claude-opus-5-6 合并修订）</footer><script src="model.js?v=20261223t"></script><script src="app.js?v=20261223t"></script><script src="fires.js?v=20261224a"></script><script defer src="../../../site-nav.js?v=sn-20261224a"></script>
 </body></html>
