@@ -89,7 +89,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-lens-20261224",
       "kind": "original",
-      "sourceRevision": "9224e2b6fd39ee3afa0b16999fa6649694a84e13",
+      "sourceRevision": "cf7d70e3672dead9e2754dc549663eee2ca9977a",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；成像规律表、透镜公式例题、各节直接答案、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the table of image cases, the lens-formula examples, the direct answers and the questions are new, by claude-opus-5-6"
@@ -97,7 +97,8 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (a68a6d1c11cc009842281a22d936d82e9ef2c1ed, variants/claude-code/lens/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a table of image cases, worked examples of the lens formula, direct answers and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
       "path": "physics/optics/lens/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)",
+      "previousSourceRevision": "9224e2b6fd39ee3afa0b16999fa6649694a84e13"
     },
     "linear-functions": {
       "developer": "Codex",
@@ -122,7 +123,7 @@
         "zh": "相似三角形、带符号放大率与图形联动",
         "en": "Similar triangles, signed magnification and linked diagrams"
       },
-      "originalAuthorship": "not asserted; prior contributions retained",
+      "originalAuthorship": "not asserted; prior contributions retained; one sentence that links to how-a-camera-makes-a-picture added by a Claude Code registrar session on 2026-12-24 (commit cf7d70e36)",
       "path": "physics/optics/pinhole-camera/index.html",
       "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
       "provenanceEvidence": "specs/reviews/lesson-string-table-fixes-20261116.md"
@@ -2232,8 +2233,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-body-in-balance-20261111",
       "kind": "original",
-      "sourceRevision": "3449e1431fa4935f6849cbc5ff3e9dd294e77b28",
-      "previousSourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16",
+      "sourceRevision": "70b87727949b671137857e5f12f0e04ab4926c48",
+      "previousSourceRevision": "3449e1431fa4935f6849cbc5ff3e9dd294e77b28",
       "scope": {
         "zh": "整篇长文从零编写：负反馈与调定点、发烧、药物半衰期与稳态、酒精的零级代谢、治疗窗、抗生素选择与群体免疫",
         "en": "Whole essay written from scratch: negative feedback and set points, fever, drug half-life and plateaus, zero-order alcohol clearance, the therapeutic window, antibiotic selection and herd immunity"
@@ -2246,8 +2247,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-inside-a-phone-20261111",
       "kind": "original",
-      "sourceRevision": "ca9db42acbc9d0582e8711f1b23a3d899e5870dc",
-      "previousSourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
+      "sourceRevision": "cf7d70e3672dead9e2754dc549663eee2ca9977a",
+      "previousSourceRevision": "ca9db42acbc9d0582e8711f1b23a3d899e5870dc",
       "scope": {
         "zh": "整篇长文从零编写：GPS 与钟差、电池内阻、三原色与子像素、加速度计、电容触摸、散粒噪声、纠错码与基站切换",
         "en": "Whole essay written from scratch: GPS and clock bias, battery internal resistance, RGB subpixels, the accelerometer, capacitive touch, shot noise, error-correcting codes and cell handover"
@@ -2904,7 +2905,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-atoms-stick-together-20261118",
       "kind": "original",
-      "sourceRevision": "a9d66d99d477acfe9f1070c5e1ce0f1793b9da35",
+      "sourceRevision": "80d892f7b82de8821084c053c3b1cb7dd65a1863",
       "scope": {
         "zh": "整篇长文从零编写：箱中粒子与动能、H₂⁺ 化学键、往轨道里填电子与休克尔方法、从共价到离子与马德隆常数、能带、分子形状、分子间的弱力与分子动力学、结构决定性质、蛋白质折叠、2026 年 11 月的前沿、看到一样东西时问的四件事",
         "en": "Whole essay written from scratch: a particle in a box and kinetic energy, the H₂⁺ bond, filling orbitals and the Hückel method, from covalent to ionic and the Madelung constant, energy bands, molecular shape, weak forces between molecules and molecular dynamics, structure deciding properties, protein folding, the frontier in November 2026, four questions to ask of a material"
@@ -2912,7 +2913,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-fable-5-2) directly in the Markdown site template; the English text was translated by claude-haiku-5-5; reviewed independently on 2026-11-18 by a second Claude Code instance (claude-fable-5-2). See the page BRIEF.md and specs/reviews/why-atoms-stick-together-review-20261119.md.",
       "path": "chemistry/matter/why-atoms-stick-together/index.html",
       "originalSourceRevision": "351003c0230ce2ca5f99d400317319bc1c8ca8af",
-      "previousSourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7"
+      "previousSourceRevision": "a9d66d99d477acfe9f1070c5e1ce0f1793b9da35"
     },
     "what-quantum-computers-do": {
       "developer": "Claude Code",
@@ -3149,8 +3150,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-random-walks-20261202",
       "kind": "original",
-      "sourceRevision": "0836bf565f0c032a1b68cdf077decba81cccaeb4",
-      "previousSourceRevision": "731d53ceeea461614611faf37b48357710209eb5",
+      "sourceRevision": "70b87727949b671137857e5f12f0e04ab4926c48",
+      "previousSourceRevision": "0836bf565f0c032a1b68cdf077decba81cccaeb4",
       "scope": {
         "zh": "整篇长文从零编写：醉汉走路与平方根距离、方差相加与 √t 定律、布朗运动与扩散（爱因斯坦、佩兰、巴舍利耶）、几何布朗运动与年化波动率、真实指数的肥尾与波动率聚集、赌徒破产与首次到达、期权与 AI 扩散模型、2026 年 11 月的前沿",
         "en": "Whole essay written from scratch: the drunkard's walk and square-root distance, variances adding and the √t law, Brownian motion and diffusion (Einstein, Perrin, Bachelier), geometric Brownian motion and annualised volatility, fat tails and volatility clustering in a real index, gambler's ruin and first passage, options and AI diffusion models, the frontier in November 2026"
@@ -3254,8 +3255,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-much-risk-is-worth-taking-20261202",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
-      "previousSourceRevision": "8a88cabf524726fb8f2355a518fb8e5d61d55168",
+      "sourceRevision": "93c9f569394e2dc5ae0019e7af96fd4bfc16af26",
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：从两只到 N 只资产的风险地板、均值–方差有效前沿、无风险资产与资本市场线、夏普比率的估计误差与多重比较、CAPM、估计误差让最优组合不稳、波动拖累与几何回报、再平衡的分散收益、凯利公式、2026 年 11 月的前沿、看到“高夏普策略”时问的五件事",
         "en": "Whole essay written from scratch: the risk floor from two assets to N, the mean–variance efficient frontier, the risk-free asset and the capital market line, the estimation error of Sharpe ratios and multiple comparisons, CAPM, why estimation error makes optimal portfolios unstable, volatility drag and geometric returns, the diversification return from rebalancing, the Kelly criterion, the frontier in November 2026, five questions to ask about a high-Sharpe strategy"
@@ -3449,8 +3450,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-notes-sound-good-together-20261202",
       "kind": "original",
-      "sourceRevision": "fbf2fea3ebd71e4330fa4e65161678110adada0f",
-      "previousSourceRevision": "355eeab40801c8129fee0cbc5e6141c28dae5b6b",
+      "sourceRevision": "74b9f4823a7f627b55dfd9b92db610eb16327678",
+      "previousSourceRevision": "fbf2fea3ebd71e4330fa4e65161678110adada0f",
       "scope": {
         "zh": "整篇长文从零编写：一个音，其实是一叠音；简单的比，共用的泛音；拍和粗糙；把粗糙加起来；换一种音色，低谷就搬家；一个五度接一个五度；为什么偏偏是十二；平均律：每个调都一样地有点不准；这套解释能走多远；自己去听",
         "en": "Whole essay written from scratch: A Note Is Really a Stack of Notes; Simple Ratios, Shared Partials; Beats and Roughness; Adding Up the Roughness; Change the Timbre and the Valleys Move; One Fifth After Another; Why Twelve, of All Numbers; Equal Temperament: Every Key a Little Out of Tune; How Far This Explanation Goes; Go Listen for Yourself"
@@ -3509,8 +3510,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-noise-into-pictures-20261202",
       "kind": "original",
-      "sourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
-      "previousSourceRevision": "336b6e74c698b340055060ca4296f4955e936f07",
+      "sourceRevision": "93c9f569394e2dc5ae0019e7af96fd4bfc16af26",
+      "previousSourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
       "scope": {
         "zh": "整篇长文从零编写：生成就是抽样；毁掉数据很容易；指向数据的箭头；学会去掉一点噪声；倒着走回去；连续的视角：从扩散到流；引导：用多样性换像不像；完美的去噪器只会抄；压缩成潜空间，用文字指挥；前沿在哪里（截至 2026 年 11 月）；读一篇新的生成模型新闻时，问这五个问题",
         "en": "Whole essay written from scratch: Generating is sampling; Destroying data is easy; The arrow that points to the data; Learning to remove a little noise; Walking back; A continuous view: from diffusion to flow; Guidance: trading diversity for resemblance; A perfect denoiser only copies; Compress into a latent space, steer with text; Where the frontier is (as of November 2026); Five questions to ask when you read news about a new generative model"
@@ -3554,8 +3555,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-much-is-in-a-table-20261202",
       "kind": "original",
-      "sourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
-      "previousSourceRevision": "3e5626c0ae6880ef4fed19e000a5ad02783d73e3",
+      "sourceRevision": "93c9f569394e2dc5ae0019e7af96fd4bfc16af26",
+      "previousSourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
       "scope": {
         "zh": "整篇长文从零编写：任何矩阵都是旋转、拉伸、再旋转；砍掉小的拉伸：最好的低秩近似；数据的主方向；方程比未知数多的时候；给一张填不满的表补空；噪声自己也有奇异值；前沿在哪：2026 年 12 月",
         "en": "Whole essay written from scratch: Every Matrix Is a Rotation, a Stretch and a Rotation; Cut the Small Stretches: The Best Low-Rank Approximation; The Principal Directions of Data; When There Are More Equations Than Unknowns; Filling In a Table That Is Mostly Blank; Noise Has Singular Values Too; Where the Frontier Is: December 2026"
@@ -3689,8 +3690,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-colour-is-20261202",
       "kind": "original",
-      "sourceRevision": "0f9d520f1acfcd19940a7d4c39b8e244904f7590",
-      "previousSourceRevision": "2ef999fa28366108b8abbf202d73ef62375f3d78",
+      "sourceRevision": "cf7d70e3672dead9e2754dc549663eee2ca9977a",
+      "previousSourceRevision": "0f9d520f1acfcd19940a7d4c39b8e244904f7590",
       "scope": {
         "zh": "整篇长文从零编写：三种视锥，三个数；把所有颜色画在一张图上；光相加，颜料相减；屏幕、打印机各能显示多少；亮度不是线性的；同一条裙子，两种颜色：大脑在猜光源；颜料和结构色从哪来；前沿在哪（2026 年 12 月）：广色域、色觉缺陷矫正、量子点",
         "en": "Whole essay written from scratch: Three cones, three numbers; Plotting every colour on one chart; Adding light, subtracting paint; Screens and printers: how much they can show; Brightness is not linear; The same dress, two colours: the brain is guessing the light; Where pigment and structural colour come from; Where the frontier is (December 2026): wide gamuts, correcting colour blindness, quantum dots"
@@ -4103,7 +4104,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-to-read-a-medical-study-20261210",
       "kind": "original",
-      "sourceRevision": "df392b3c25ed574c0a3bf252019c0a4f86d84b4b",
+      "sourceRevision": "80d892f7b82de8821084c053c3b1cb7dd65a1863",
       "scope": {
         "zh": "整篇长文从零编写：一条健康新闻该信几分",
         "en": "Whole essay written from scratch: How to Read a Medical Study"
@@ -4112,7 +4113,7 @@
       "path": "health/evidence/how-to-read-a-medical-study/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "d999547106b14e69fd0b2d1847661837d80ff7dc"
+      "previousSourceRevision": "df392b3c25ed574c0a3bf252019c0a4f86d84b4b"
     },
     "how-we-see-inside-the-body": {
       "developer": "Claude Code",
@@ -4133,7 +4134,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-cooking-times-vary-20261210",
       "kind": "original",
-      "sourceRevision": "8e0a110d6d1d316589d2a007f8834b34dfc97866",
+      "sourceRevision": "70b87727949b671137857e5f12f0e04ab4926c48",
       "scope": {
         "zh": "整篇长文从零编写：一块肉要煮多久",
         "en": "Whole essay written from scratch: How Long Food Takes to Cook"
@@ -4142,7 +4143,7 @@
       "path": "food/cooking/why-cooking-times-vary/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "0836bf565f0c032a1b68cdf077decba81cccaeb4"
+      "previousSourceRevision": "8e0a110d6d1d316589d2a007f8834b34dfc97866"
     },
     "how-machines-agree": {
       "developer": "Claude Code",
@@ -4383,8 +4384,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-perspective-works-20261223",
       "kind": "original",
-      "sourceRevision": "1c4a523cec3422c61d0e7e65ea6f4356befe78e9",
-      "previousSourceRevision": "356576589a01a8ef88d8e839720daf118827f0ee",
+      "sourceRevision": "cf7d70e3672dead9e2754dc549663eee2ca9977a",
+      "previousSourceRevision": "1c4a523cec3422c61d0e7e65ea6f4356befe78e9",
       "scope": {
         "zh": "整篇长文从零编写：一张平的画怎么显出远近？一扇窗，一只眼；平行线为什么会相交于一个消失点？；一点、两点、三点透视有什么区别？；近的东西比远的大多少？地砖该怎么画；中国的长卷为什么不用一个视点？；焦距会改变透视吗？；滑动变焦是怎么拍出来的？；除了透视，还有什么让画面显得深？；眼睛为什么会上当？错觉和歪像；还有哪些问题没有解决？（截至 2026 年 12 月）；怎么在一张照片里找到消失点？",
         "en": "Whole essay written from scratch: How does a flat picture show depth? One window, one eye; Why do parallel lines meet at a vanishing point?; What is the difference between one-, two- and three-point perspective?; How much smaller do things get with distance? Drawing a tiled floor; Why don’t Chinese scroll paintings use a single viewpoint?; Does focal length change perspective?; How does a dolly zoom work?; What creates depth in a picture besides perspective?; Why do optical illusions and anamorphic drawings work?; What is still unsolved? (as of December 2026); How do you find the vanishing point in a photo?"
@@ -4443,8 +4444,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-the-brain-divides-its-work-20261223",
       "kind": "original",
-      "sourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
-      "previousSourceRevision": "0ebb193467fa840faf13184c90ba46642b2839e7",
+      "sourceRevision": "74b9f4823a7f627b55dfd9b92db610eb16327678",
+      "previousSourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
       "scope": {
         "zh": "整篇长文从零编写：大脑各个区域分别管什么？；大脑受伤，为什么会丢掉某一样本事？；怎样才能证明两件事归两处管？；大脑里真的有一张身体地图吗？；大脑地图会改吗？失去一根手指以后；左脑管逻辑，右脑管创意，是真的吗？；切断左右脑的连接，会变成两个人吗？；彩色脑图上的亮点，量的到底是什么？；拿起一杯水，要动用大脑的多少地方？；前沿：连接图谱和脑机接口（2026）；看到“科学家发现大脑某区管某事”，该怎么读？",
         "en": "Whole essay written from scratch: What are the main parts of the brain and their functions?; Why does brain damage take away one particular ability?; How can you prove that two abilities depend on different parts of the brain?; Is there really a map of the body in the brain?; Can the brain rewire itself? What happens after losing a finger; Left brain vs right brain: is the difference real?; What happens if you cut the connection between left and right brain?; How does fMRI work, and what do the coloured spots measure?; How many parts of the brain does it take to pick up a glass of water?; The frontier: connectomes and brain–computer interfaces (2026); “Scientists find the brain area for X”: how should you read that?"
@@ -4593,8 +4594,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-sleep-does-20261223",
       "kind": "original",
-      "sourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
-      "previousSourceRevision": "255e939b32ed3782c4296280a727d4ef0d46a044",
+      "sourceRevision": "70b87727949b671137857e5f12f0e04ab4926c48",
+      "previousSourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
       "scope": {
         "zh": "整篇长文从零编写：睡眠分哪几个阶段？；一个睡眠周期是 90 分钟吗？；深度睡眠和快速眼动睡眠有什么区别？；手表测的深度睡眠准吗？；睡觉真的能帮助记忆吗？；睡觉时大脑真的在“洗澡”吗？；每晚只睡六小时，两周后会怎样？；一天睡几个小时最好？深度睡眠要多久才够？；睡得少真的会让人生病、短命吗？；人为什么要睡觉？；睡不好怎么办，什么时候该看医生？",
         "en": "Whole essay written from scratch: What Are the Stages of Sleep?; How Long Is a Sleep Cycle? Is It 90 Minutes?; Deep Sleep vs REM Sleep: What Is the Difference?; How Accurate Are Sleep Trackers?; Does Sleep Help You Remember?; Does Your Brain Really Wash Itself While You Sleep?; What Happens If You Sleep Six Hours a Night for Two Weeks?; How Much Sleep Do You Need, and How Much Deep Sleep?; Does Too Little Sleep Make You Ill or Shorten Your Life?; Why Do We Sleep?; What to Do If You Sleep Badly, and When to See a Doctor"
@@ -4788,8 +4789,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-noise-cancelling-works-20261223",
       "kind": "original",
-      "sourceRevision": "56fc915d494c9e6d2e21cfadaf2a39551062af77",
-      "previousSourceRevision": "8de1e78a7ac101604e20e5afc41a06ba6f28508d",
+      "sourceRevision": "74b9f4823a7f627b55dfd9b92db610eb16327678",
+      "previousSourceRevision": "56fc915d494c9e6d2e21cfadaf2a39551062af77",
       "scope": {
         "zh": "整篇长文从零编写：声音是怎么被另一个声音抵消的？；反相声要多准，噪声才会消失？；为什么降噪只对低沉的声音管用？；能量去哪了？两个声音加起来怎么会更少；耳机怎么提前知道噪声要来？；耳朵边的麦克风怎么纠错？又为什么会啸叫？；为什么稳定的嗡嗡声好消，突然的响声难消？；为什么开了降噪还听得见人声？；通透模式是怎么工作的？；耳压感从哪来？降噪耳机能保护听力吗？；降噪的前沿在哪里？怎么读懂一条降噪曲线？",
         "en": "Whole essay written from scratch: How can one sound cancel another?; How exact must the opposite sound be?; Why does noise cancelling only work on low sounds?; Where does the energy go?; How do the headphones know the noise is coming?; Why do some headphones squeal? The microphone at your ear; Why is a steady hum easy and a sudden noise hard?; Why can I still hear voices with noise cancelling on?; How does transparency mode work?; Why does noise cancelling cause ear pressure, and does it protect your hearing?; What comes next, and how do you read a noise-cancelling graph?"
@@ -5013,8 +5014,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-3d-prints-fail-20261223",
       "kind": "original",
-      "sourceRevision": "0836bf565f0c032a1b68cdf077decba81cccaeb4",
-      "previousSourceRevision": "2bdfa0809dc640cc6e1aace1f6c94edaaf507bba",
+      "sourceRevision": "80d892f7b82de8821084c053c3b1cb7dd65a1863",
+      "previousSourceRevision": "0836bf565f0c032a1b68cdf077decba81cccaeb4",
       "scope": {
         "zh": "整篇长文从零编写：3D 打印机怎么把一个形状变成实物？；两层塑料是怎么粘在一起的？；3D 打印件为什么总是沿着层断？；为什么会翘边、从平台上脱落？；3D 打印为什么会拉丝？；3D 打印为什么需要支撑？；3D 打印为什么这么慢？；表面的波纹和尺寸不准从哪里来？；光固化和粉末打印有什么不同？；在家里 3D 打印安全吗？；3D 打印还有哪些没解决的问题？；打印失败，先改哪一样？",
         "en": "Whole essay written from scratch: How does a 3D printer turn a shape into an object?; How do 3D printed layers stick together?; Why do 3D prints break along the layers?; Why do 3D prints warp or come off the bed?; What causes stringing in 3D prints?; Why do 3D prints need supports?; Why does 3D printing take so long?; What causes ringing and wrong dimensions?; How are resin and powder 3D printing different?; Is 3D printing safe at home?; What can't 3D printing do well yet?; Why did my 3D print fail, and what should I change first?"
@@ -5280,8 +5281,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-tests-measure-20261224",
       "kind": "original",
-      "sourceRevision": "26c0eb14f89c7478475e19105fc0851055373eed",
-      "previousSourceRevision": "251bd7abda9a64720f7653832440dfe8dc6b0bb6",
+      "sourceRevision": "93c9f569394e2dc5ae0019e7af96fd4bfc16af26",
+      "previousSourceRevision": "26c0eb14f89c7478475e19105fc0851055373eed",
       "scope": {
         "zh": "整篇长文从零编写：智商 100 是什么意思？；同一个人再测一次，会差多少？；“准”是什么意思？信度和效度；真有一个总的“聪明”吗？g 因素的争论；为什么人类的智商分数一代比一代高，最近又停了？；智商能提高吗？上学、刷题和补习的作用有多大；智商能预测成绩、工作和收入吗？；大五人格是什么，怎么数出来的？；MBTI 准吗？16 型人格为什么测两次不一样；测验被怎样误用过？公平是什么意思？；前沿：AI 做智商测验说明什么，手机能看出性格吗？（2026）；怎么读一份测评报告？",
         "en": "Whole essay written from scratch: What does an IQ score of 100 mean?; How accurate is one IQ score? Taking the test twice; What makes a test accurate? Reliability and validity; Is there one general intelligence? The g factor debate; Why did IQ scores rise for a century, and why have some stopped? The Flynn effect; Can you raise your IQ? What schooling, practice and coaching do; Does IQ predict grades, job performance and income?; What are the Big Five personality traits, and where do they come from?; How accurate is the MBTI, and why does your type change?; How have intelligence tests been misused, and what is a fair test?; What happens when AI takes an IQ test? The frontier in 2026; How do you read a test report?"
@@ -5729,7 +5730,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-rhythm-moves-us-20261224",
       "kind": "original",
-      "sourceRevision": "c4bffc8d71dca93b14e59ff071b190cc1808da97",
+      "sourceRevision": "74b9f4823a7f627b55dfd9b92db610eb16327678",
       "previousSourceRevision": "c4bffc8d71dca93b14e59ff071b190cc1808da97",
       "scope": {
         "zh": "整篇长文从零编写：节奏和节拍有什么区别？；多快的拍子最舒服？；拍号是什么意思？3/4 和 6/8 差在哪里？；什么是切分音？；复节奏是怎么算出来的？；摇摆是什么？机器打的鼓为什么听着硬？；你跟拍子能跟多准？；为什么有的音乐让人特别想动？；一起动为什么会亲近？动物也会打拍子吗？；世界各地都是这样数拍子的吗？；还有什么没弄清？怎么给一首歌数拍子？",
@@ -5744,7 +5745,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-coffee-and-tea-extract-20261224",
       "kind": "original",
-      "sourceRevision": "2139c01c6201d507ca6b9f5c08300f69ecb99163",
+      "sourceRevision": "70b87727949b671137857e5f12f0e04ab4926c48",
       "previousSourceRevision": "2139c01c6201d507ca6b9f5c08300f69ecb99163",
       "scope": {
         "zh": "整篇长文从零编写：一杯咖啡的浓淡和萃取，怎么算？；真的是先出酸、后出甜、最后出苦吗？；为什么磨得越细，出味越快？；萃取率 18% 到 22% 真是“黄金区”吗？；意式为什么要加压，为什么会又酸又苦？；水温要多高，冷萃真的不酸吗？；六大茶类差在哪里，只是氧化程度吗？；茶为什么会涩、会苦，怎么泡才不会？；一杯有多少咖啡因，在身体里留多久？；还有哪些问题没有定论？；一杯不好喝，先调哪个？",
@@ -5759,7 +5760,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-camera-makes-a-picture-20261224",
       "kind": "original",
-      "sourceRevision": "0cea3744bc8f0f4b6fae66ce4f6bc8829ba7e859",
+      "sourceRevision": "cf7d70e3672dead9e2754dc549663eee2ca9977a",
       "previousSourceRevision": "0cea3744bc8f0f4b6fae66ce4f6bc8829ba7e859",
       "scope": {
         "zh": "整篇长文从零编写：一个小孔为什么能成像？；镜头比小孔多做了什么？光圈值又是什么意思？；景深是什么？光圈怎么让背景变糊？；快门速度怎么冻住动作，又怎么拍出拖影？；照片为什么有噪点？像素越多越好吗？；ISO 是什么？它真的让传感器更敏感吗？；曝光三要素怎么配合？光圈、快门、ISO 一起动；相机怎么看见颜色？白平衡在平衡什么？；手机没有大镜头，靠什么拍夜景和虚化？；算出来的照片还算照片吗？（截至 2026 年 12 月）；拍照时先动哪个旋钮？五种场面",
@@ -5774,7 +5775,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-plastic-is-20261224",
       "kind": "original",
-      "sourceRevision": "7de36fb6f923d9e409d475abdbda1e2b3cefd2a8",
+      "sourceRevision": "80d892f7b82de8821084c053c3b1cb7dd65a1863",
       "previousSourceRevision": "7de36fb6f923d9e409d475abdbda1e2b3cefd2a8",
       "scope": {
         "zh": "整篇长文从零编写：塑料是什么做的？；小分子怎么连成一条长链？；链长一点，为什么就结实？；塑料为什么有的硬、有的软？；为什么有的能熔化重做，有的不能？；瓶底三角里的数字是什么意思？；塑料为什么这么难降解？“450 年”是真的吗？；微塑料是怎么来的？；微塑料对人有害吗？；塑料能回收几次？；“可降解”塑料真的能降解吗？；纸、玻璃、棉布就比塑料好吗？",
@@ -5789,7 +5790,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-standard-deviation-means-20261224",
       "kind": "original",
-      "sourceRevision": "ae2e16763b23ae3898c49545725736f29419c0ca",
+      "sourceRevision": "93c9f569394e2dc5ae0019e7af96fd4bfc16af26",
       "previousSourceRevision": "ae2e16763b23ae3898c49545725736f29419c0ca",
       "scope": {
         "zh": "整篇长文从零编写：标准差是什么意思？；标准差怎么算？一步一步来；为什么要平方？极差和平均距离不行吗；标准差和方差有什么区别？；为什么要除以 n−1，不是 n？；68–95–99.7 法则什么时候不成立？；z 分数：两门考试，哪门考得更好？；标准差和标准误有什么区别？；两份误差合在一起有多大？；有异常值的时候，标准差还能用吗？；怎样报告一个标准差才算诚实？",
