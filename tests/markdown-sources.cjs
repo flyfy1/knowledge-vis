@@ -7,8 +7,7 @@ const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
 const EXCEPTIONS = {
-  'demos/scarcity-moves/': 'a demo',
-  'probability/everyday/numbers-lie/': 'not converted yet: waiting for release 11, which edits its strings'
+  'demos/scarcity-moves/': 'a demo'
 };
 
 const registry = JSON.parse(fs.readFileSync(path.join(ROOT, 'site-registry.json'), 'utf8')).pages;
