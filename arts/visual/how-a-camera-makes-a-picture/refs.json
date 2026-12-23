@@ -1,0 +1,142 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-a-camera-makes-a-picture",
+ "refs": [
+  {
+   "from": "ch1.p2",
+   "to": "pinhole-camera",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "what-travels-through-empty-space",
+   "anchor": "ch11"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "reflection-refraction",
+   "anchor": null
+  },
+  {
+   "from": "ch2.p3",
+   "to": "lens",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.p5",
+   "to": "how-perspective-works",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch3.p7",
+   "to": "eye-vision",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "photoelectric-effect",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "poisson-process",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "inside-a-phone",
+   "anchor": "camera"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "sampling",
+   "anchor": "step7"
+  },
+  {
+   "from": "ch8.p6",
+   "to": "what-colour-is",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch10.m2",
+   "to": "noise-into-pictures",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch11.p4",
+   "to": "how-a-camera-makes-a-picture",
+   "anchor": "ch7"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "lens",
+  "eye-vision",
+  "inside-a-phone",
+  "poisson-process",
+  "what-colour-is",
+  "sampling",
+  "noise-into-pictures"
+ ],
+ "bindings": [
+  "ch1.best",
+  "ch1.blur",
+  "ch1.N",
+  "ch1.time",
+  "ch1.ray",
+  "ch2.times",
+  "ch2.t",
+  "ch2.v5",
+  "ch2.v2",
+  "ch3.c",
+  "ch3.cum",
+  "ch3.n14",
+  "ch3.f14",
+  "ch3.t14",
+  "ch3.n8",
+  "ch3.f8",
+  "ch3.t8",
+  "ch3.ts",
+  "ch4.rate",
+  "ch4.w30",
+  "ch4.still",
+  "ch5.one",
+  "ch5.same",
+  "ch5.sameR",
+  "ch6.r100",
+  "ch6.r1600",
+  "ch6.g1600",
+  "ch6.dark",
+  "ch6.s100",
+  "ch6.s1600",
+  "ch6.sg100",
+  "ch6.sg1600",
+  "ch6.sat100",
+  "ch6.sat1600",
+  "ch7.a0",
+  "ch7.a1",
+  "ch7.b0",
+  "ch7.b1",
+  "ch7.bm",
+  "ch7.ag",
+  "ch7.cg",
+  "ch7.rt",
+  "ch7.rm",
+  "ch7.ri",
+  "ch8.plain",
+  "ch8.better",
+  "ch8.coarse",
+  "ch8.blue",
+  "ch8.red",
+  "ch9.range",
+  "ch9.apart",
+  "ch9.each",
+  "ch9.all",
+  "ch9.read",
+  "ch9.big",
+  "ch9.small",
+  "ch9.sb",
+  "ch9.ss",
+  "ch9.eq"
+ ]
+}
