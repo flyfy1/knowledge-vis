@@ -25,7 +25,7 @@ oH2: What happens
 o1: Brighter light, above the threshold
 o1a: More electrons each second; their maximum energy stays the same
 o2: Higher frequency
-o2a: A higher maximum energy for each electron
+o2a: The maximum energy of the electrons rises
 o3: Light below the threshold
 o3a: No electrons, however bright the light
 o4: A different metal
@@ -38,7 +38,7 @@ If light were only a continuous wave, brighter light should give faster electron
 
 See it happen: photons in, electrons out {#s0h .sub tag=h3 i18n=text}
 
-Press play: the dots arriving from the left are **photons** (light in packets, with energy E = hf, where h is Planck's constant and f the light frequency), and the metal plate is on the right. When a photon is absorbed and E exceeds the metal's **work function** φ (the least energy needed to pull an electron out), one electron is ejected (idealised here as one electron per photon; real yields are far lower). Colour shows frequency, with dim violet/red for beyond the visible range. The metal here is sodium (φ ≈ 2.36 eV). {#s0e .explain}
+Press play: the dots arriving from the left are **photons** (light in packets, with energy E = hf, where h is Planck's constant and f the light frequency), and the metal plate is on the right. When a photon is absorbed and E exceeds the metal's work function φ, one electron is ejected (idealised here as one electron per photon; real yields are far lower). Colour shows frequency, with dim violet/red for beyond the visible range. The metal here is sodium (φ ≈ 2.36 eV). One eV (electronvolt) is the energy an electron gains in crossing 1 V, about 1.6 × 10⁻¹⁹ J. {#s0e .explain}
 
 ::: html step0-2
 s0o: First set f low (about 4) and play: photons keep arriving but no electrons leave; then raise f to 8 and replay: each photon frees one electron; raise the intensity and watch the electron count grow faster.
@@ -51,8 +51,8 @@ bReset: Reset: clear photons, electrons and counts
 ::: strings
 r0: Photon energy hf = {e} eV, work function φ = {phi} eV: {res}; {np} photons arrived, {ne} electrons ejected; maximum electron kinetic energy {ke} eV.
 lIshort: intensity
-barWave: Wave model: time for one atom to accumulate φ
-barPhoton: Photon model: time to the first electron from the whole plate
+barWave: Wave model: one atom collects φ
+barPhoton: Photon model: first electron, on average
 resYes: hf > φ, electrons can be ejected
 resNo: hf < φ, no electrons
 :::
@@ -76,10 +76,28 @@ mZn: Zinc Zn (φ≈4.3 eV)
 :::
 
 ::: strings
-r1: {metal}: hf = {e} eV, φ = {phi} eV, threshold f₀ = {f0}×10¹⁴ Hz; E_k,max = {ke} eV; photocurrent (relative) = {cur}.
+r1: {metal}: hf = {e} eV, φ = {phi} eV, threshold f₀ = {f0}×10¹⁴ Hz; Eₖ,max = {ke} eV; photocurrent (relative) = {cur}.
 nameCs: Cesium
 nameNa: Sodium
 nameZn: Zinc
+:::
+
+Same power, another wavelength {#s1ph .sub tag=h3 i18n=text}
+
+So far the intensity slider has set how many photons arrive. Lamps and lasers are usually rated by **power**, the energy they give each second. At a fixed power, light of a longer wavelength λ comes in smaller packets (hf = hc/λ, where c is the speed of light), so there are more of them. The longest wavelength that still frees electrons is the **threshold wavelength** λ₀ = hc/φ. The curve shows the current from sodium, with one electron for every photon as before. {#s1pe .explain}
+
+::: html step1-3
+s1po: Keep the power at 1 mW and go from 200 nm to 520 nm. The current climbs from 161 to 419 µA. Move on to 530 nm and it drops to zero, although even more photons arrive. Now raise or lower the power there. Does anything change?
+lLam: Wavelength λ
+lP: Light power
+:::
+
+::: strings
+axI: Current (µA)
+axL: Wavelength (nm)
+l0: λ₀ = 525 nm
+r1pYes: "{p} mW of {lam} nm light: {n} photons per second, each carrying {e} eV, more than sodium's 2.36 eV. Each frees one electron: current {i} µA."
+r1pNo: "{p} mW of {lam} nm light: {n} photons per second, but each carries only {e} eV, {gap} eV short of sodium's 2.36 eV: no electrons, current 0."
 :::
 
 ## Measure Planck's constant from experimental points {#step2 h2=s2t pre=1}
@@ -91,17 +109,22 @@ nav2: 2 Measure h
 ::: html step2-1
 :::
 
-This step answers: can the photoelectric effect measure h? E<sub>k,max</sub> = hf − φ is a straight line in f: the slope is h and the intercept is −φ. Drag f and press Record to add a "measured" point to the plot (with a fixed small simulated measurement error of ±0.04 eV — this is a simulation, not a real measurement). With enough points, a least-squares line fit gives h from the slope (true value 4.136×10⁻¹⁵ eV·s) and φ from the intercept. The right plot shows current against intensity: above threshold, current is proportional to intensity. {#s2e .explain}
+This step answers: can the photoelectric effect measure h? E<sub>k,max</sub> = hf − φ is a straight line in f: the slope is h and the intercept is −φ. Drag f and press Record to add a "measured" point to the plot (with a fixed small simulated measurement error of ±0.04 eV — this is a simulation, not a real measurement). With enough points, a least-squares line fit gives h from the slope (true value 4.136×10⁻¹⁵ eV·s) and φ from the intercept. The second plot shows current against intensity: above threshold, current is proportional to intensity. {#s2e .explain}
 
 ::: html step2-2
-s2o: Choose a metal and record at least 4 points at different f above threshold (the more spread out the better), and see whether the fitted h is close to 4.14; switch metal: the slope stays the same (h does not depend on the metal) and the intercept changes. Then clear the data and record just two points close together: the same reading error now throws h much further off.
+s2o: Choose a metal, record at least 4 points at different f above threshold (the more spread out the better), and see whether the fitted h is close to 4.14. Then switch metal and do the same, or let the button measure all three. The lines are shifted but parallel: h does not depend on the metal. Last, clear the data and record just two points close together: the same reading error now throws h much further off.
 bAdd: Record a data point (f, max kinetic energy)
+bAll: Measure all three metals
 bClear: Clear all data points
 :::
 
 ::: strings
-r2: {metal}: {n} points recorded ({na} above threshold); fit: h ≈ {h}×10⁻¹⁵ eV·s, φ ≈ {phif} eV (true φ = {phi} eV).
-needMore: at least 2 points above threshold are needed for a fit
+r2: {metal}: points recorded: {n}, of which above threshold: {na}; fit: h ≈ {h}×10⁻¹⁵ eV·s, φ ≈ {phif} eV (true φ = {phi} eV).
+r2all: "Slope h for the other metals: "
+r2o: "{metal} {h}"
+sep: ", "
+stop: " (×10⁻¹⁵ eV·s)."
+needMore: "{metal}: points recorded: {n}, of which above threshold: {na}. A fit needs at least 2 points above threshold, at different f."
 :::
 
 ## Stopping voltage: push the electrons back with a retarding voltage {#step3 h2=s3t pre=1}
@@ -113,16 +136,40 @@ nav3: 3 Stopping voltage
 ::: html step3-1
 :::
 
-This step answers: how can you measure the maximum kinetic energy of the electrons directly? Put a retarding voltage V on the collector: electrons must climb an eV barrier to reach it. When eV just equals E<sub>k,max</sub>, even the fastest electrons fail, the photocurrent drops to zero, and that V is the **stopping voltage** V<sub>s</sub> = E<sub>k,max</sub>/e. With no retarding voltage every electron is collected, and the current stays at its **saturation** value however far V is pushed the other way. This page assumes the electron energies are uniformly distributed from 0 to E<sub>k,max</sub>, so I = I₀(1 − V/V<sub>s</sub>); that is a simplification and real curves are rounder. The grey dashed curve is half the intensity: intensity changes the current, not V<sub>s</sub>. {#s3e .explain}
+This step answers: how can you measure the maximum kinetic energy of the electrons directly? Put a retarding voltage V on the collector: electrons must climb an eV barrier to reach it. When eV just equals E<sub>k,max</sub>, even the fastest electrons fail, the photocurrent drops to zero, and that V is the **stopping voltage** V<sub>s</sub> = E<sub>k,max</sub>/e. With no retarding voltage every electron is collected, and the current stays at its **saturation** value however far V is pushed the other way. This page assumes the electron energies are uniformly distributed from 0 to E<sub>k,max</sub>, so I = I₀(1 − V/V<sub>s</sub>); that is a simplification and real curves are rounder. The upper picture shows ten electrons with energies spread evenly up to E<sub>k,max</sub>. Each climbs the hill set by V as far as its energy allows. The lower picture is the current. After you answer the question below, a grey dashed curve shows the same light at half the intensity. {#s3e .explain}
 
 ::: html step3-2
-s3o: Choose a metal, set f above threshold and sweep V from negative to positive: the current reaches zero at V = V_s; raise f and V_s moves right; compare V_s with E_k,max (the same number when E_k,max is in eV).
+s3o: Set f above threshold and sweep V from negative to positive. The slowest electrons turn back first (pink), so the current falls bit by bit. When the fastest one turns back, the current is zero: V = Vₛ. Raise f and Vₛ moves right. Compare Vₛ with Eₖ,max (the same number when Eₖ,max is in eV).
 lV: Retarding voltage V (V)
 :::
 
 ::: strings
-r3: {metal}: hf = {e} eV, E_k,max = {ke} eV, V_s = {vs} V; current V = {v} V, photocurrent (relative) = {cur}.
+r3: "{metal}: hf = {e} eV, Eₖ,max = {ke} eV, Vₛ = {vs} V. At V = {v} V, {n} of the 10 electrons drawn arrive; photocurrent (relative) = {cur}."
+r3none: "{metal}: hf = {e} eV is below φ = {phi} eV. No electrons come out, so the current is zero at every V and there is no stopping voltage to measure."
+rowsAria: Ten electrons climbing against the retarding voltage
+rowFast: fastest electrons on top
+rowMetal: metal
+rowColl: collector
+rowNone: no electrons
+axV: retarding voltage V (V)
 :::
+
+::: html step3-3
+q3t: Check yourself
+q3q: The light on the metal is above the threshold. You halve its brightness. What happens to the stopping voltage Vₛ?
+q3o0: It halves too
+q3o1: It stays the same
+q3o2: It doubles
+:::
+
+::: strings
+q3no: "Not quite. Look at the two curves above: do they reach zero at different voltages?"
+q3why: "Half as many electrons come out each second, so the current halves. The fastest ones still have the energy hf − φ, so the same voltage stops them. The dashed curve that has now appeared above reaches zero at the same Vₛ."
+:::
+
+How is h really measured? {#s3hh .sub tag=h3 i18n=text}
+
+Step 2 plotted E<sub>k,max</sub> as if it could be read off directly. In the laboratory it comes from the stopping voltage. Filters let through one colour of a mercury lamp at a time, and V<sub>s</sub> is found for each. Dividing E<sub>k,max</sub> = hf − φ by the charge e of an electron gives **V<sub>s</sub> = (h/e)·f − φ/e**. So the plot of V<sub>s</sub> against f is a straight line of slope h/e. Try it above: with sodium, V<sub>s</sub> is 0.95 V at f = 8 and 1.78 V at f = 10. The slope is 0.83 V ÷ (2 × 10¹⁴ Hz) = 4.15 × 10⁻¹⁵ V·s, close to the exact 4.136 × 10⁻¹⁵; the difference comes from rounding. {#s3h .explain}
 
 ## Why can't the classical wave model explain it? {#step4 h2=s4t pre=1}
 
@@ -133,21 +180,24 @@ nav4: 4 Where waves fail
 ::: html step4-1
 :::
 
-This step answers: what would happen if light were a continuous wave? The wave model predicts that brighter light gives faster electrons (not seen in experiment), and that with dim light an atom must **accumulate** enough energy from the wave before releasing an electron. Estimate: an atom has a cross-section of about A = 10⁻¹⁹ m² and receives power P = I·A, so accumulating φ takes t = φ/(I·A). Photon model: the whole piece of metal (take 10⁻⁴ m²) receives I·A<sub>plate</sub>/(hf) photons per second, so the first photon arrives after about hf/(I·A<sub>plate</sub>). The bars below use a logarithmic time axis (seconds). In experiments electrons appear almost immediately: in 1928 Lawrence and Beams found that emission begins less than 3 × 10⁻⁹ s after the light arrives (an upper limit), consistent with the photon model. Sodium at f = 7×10¹⁴ Hz here. {#s4e .explain}
+This step answers: what would happen if light were a continuous wave? The wave model predicts that brighter light gives faster electrons (not seen in experiment), and that with dim light an atom must **accumulate** enough energy from the wave before releasing an electron. Estimate: an atom has a cross-section of about A = 10⁻¹⁹ m² and receives power P = I·A, so accumulating φ takes t = φ/(I·A). Photon model: the whole piece of metal (take 10⁻⁴ m²) receives I·A<sub>plate</sub>/(hf) photons per second, so the first photon arrives after about hf/(I·A<sub>plate</sub>). The bars below use a logarithmic time axis: each division is a factor of a million. Photons arrive at random, so the blue bar is only the average wait; the white dots are the moments of the first 12 electrons in one random draw. In experiments electrons appear almost immediately: in 1928 Lawrence and Beams found that emission begins less than 3 × 10⁻⁹ s after the light arrives (an upper limit), consistent with the photon model. Sodium at f = 7×10¹⁴ Hz here. {#s4e .explain}
 
 ::: html step4-2
-s4o: Raise the intensity from 10⁻⁴ to 1 W/m²: watch the orange bar (wave accumulation time) shrink from hours to the order of a second, yet it stays far longer than the blue bar (photon model, at most about 5 × 10⁻¹¹ s).
-lIlog: Intensity I (order of magnitude 10^x W/m²)
+s4o: Raise the intensity from 10⁻⁴ to 1 W/m²: watch the orange bar (wave accumulation time) shrink from about 10 hours to about 4 seconds, yet it stays far longer than the blue bar (photon model, at most about 5 × 10⁻¹¹ s). Then draw new random times: the first dot moves about, often well before the average, but never comes near the orange bar's end.
+bNew: Draw new random times
+lIlog: Intensity I (W/m²)
 :::
 
 ::: strings
-r4: I = {i} W/m²: the wave model needs {tc} s of accumulation per atom; the photon model gives the first electron from the whole plate after about {tp} s.
+r4: I = {i} W/m²: the wave model needs {tc} s of accumulation per atom; the photon model gives the first electron from the whole plate after {tp} s on average. In this random draw it comes after {t1} s.
+dotsPhoton: Photon model: 12 electrons at random
+axT: time (s)
 :::
 
 ## How do you solve a photoelectric effect problem? {#step6 h2=s6t pre=1}
 
 ::: strings
-nav6: Worked example
+nav6: 5 Worked examples
 :::
 
 Worked examples {#s6k .step-kicker i18n=text}
@@ -168,45 +218,48 @@ A wavelength of 400 nm is a frequency of about 7.5 × 10¹⁴ Hz. Choose sodium 
 
 Example 2: red light of 700 nm on sodium {#s6h2 .sub tag=h3 i18n=text}
 
-E = 1240/700 ≈ 1.77 eV, less than 2.36 eV, so no electrons come out. Making the red light ten times brighter sends ten times as many photons, and each one still falls short. Zinc (φ ≈ 4.3 eV) needs wavelengths below about 288 nm, so visible light cannot do it and ultraviolet can. Copper (about 4.65 eV, 267 nm) and platinum (about 5.65 eV, 219 nm) need still shorter ultraviolet, which is why ordinary lamps do not knock electrons out of everyday metals. {#s6c .explain}
+E = 1240/700 ≈ 1.77 eV, less than 2.36 eV, so no electrons come out. Zinc (φ ≈ 4.3 eV) needs wavelengths below about 288 nm, so visible light cannot do it and ultraviolet can. Copper (about 4.65 eV, 267 nm) and platinum (about 5.65 eV, 219 nm) need still shorter ultraviolet, which is why ordinary lamps do not knock electrons out of everyday metals. {#s6c .explain}
 
 ## Recap and self-check {#step5 h2=s5t pre=1}
 
 ::: strings
-nav5: 5 Recap & check
+nav5: 6 Recap & check
 :::
 
 ::: html step5-1
 :::
-
-**Recap**: (1) light comes in photons, E = hf; (2) one photon gives its energy to one electron, E<sub>k,max</sub> = hf − φ, with φ the work function; (3) below the threshold f₀ = φ/h there are no electrons however bright the light; (4) intensity sets only how many electrons (the current), not their maximum energy; (5) V<sub>s</sub> = E<sub>k,max</sub>/e; (6) the slope of the E<sub>k,max</sub>–f line measures h. {#s5e .explain}
 
 ::: html step5-2
 qq: Light below the threshold frequency shines on a metal and you raise its intensity to 10 times. What happens?
 qo0: Electrons come out, 10 times as many as before
 qo1: Still no electrons
 qo2: The electron count stays the same but the energy rises
-s5m: This is an idealised model: one photon frees at most one electron (real quantum efficiency is about 0.1%–10%), electron energies are uniformly distributed (reality is more complex), and contact potentials, temperature, surface condition and space charge are ignored. Work functions are common textbook approximations, and tables differ by a few tenths of an eV with the surface and the method (sodium is often given as 2.28 or 2.36, zinc as 4.3); the measurement error in step 2 is added artificially; step 4 is an order-of-magnitude estimate; the animation is a teaching slow-motion and photon or electron speeds are not real.
-lk0: Atomic structure: why electrons are bound to atoms and need energy to break free
-lk1: Lens: geometric optics, to contrast with light behaving as particles here
-lk2: Interference: evidence for the wave nature of light, complementary to the photoelectric effect
 :::
 
 ::: strings
 qwhy: One photon has hf < φ, which is not enough to free an electron; more intensity just means more photons that each still fall short (check in step 1).
 :::
 
+**Recap**: (1) light comes in photons, E = hf; (2) one photon gives its energy to one electron, E<sub>k,max</sub> = hf − φ, with φ the work function; (3) below the threshold f₀ = φ/h there are no electrons however bright the light; (4) intensity sets only how many electrons (the current), not their maximum energy; (5) V<sub>s</sub> = E<sub>k,max</sub>/e; (6) the slope of the E<sub>k,max</sub>–f line measures h. {#s5e .explain}
+
+::: html step5-3
+s5m: "This is an idealised model: one photon frees at most one electron (real quantum efficiency is about 0.1%–10%), electron energies are uniformly distributed (reality is more complex), and temperature, surface condition and the push from electrons already in the gap are ignored. So is the contact potential: a real metal plate and collector have different work functions, and this adds the same voltage to every measured Vₛ. It shifts the line of Vₛ against f but leaves its slope h/e alone. Work functions are common textbook approximations, and tables differ by a few tenths of an eV with the surface and the method (sodium is often given as 2.28 or 2.36, zinc as 4.3); the measurement error in step 2 is added artificially; step 4 is an order-of-magnitude estimate; the animation is a teaching slow-motion and photon or electron speeds are not real."
+lk0: Atomic structure: why electrons are bound to atoms and need energy to break free
+lk1: Lens: geometric optics, to contrast with light behaving as particles here
+lk2: Interference: evidence for the wave nature of light, complementary to the photoelectric effect
+:::
+
 ## Questions people ask about the photoelectric effect {#step7 h2=s7t pre=1}
 
 ::: strings
-nav7: Q&A
+nav7: 7 Q&A
 :::
 
 Questions and common mistakes {#s7k .step-kicker i18n=text}
 
 Does brighter light give faster electrons? {#q1 .sub tag=h3 i18n=text}
 
-No. At a fixed frequency, brighter light means more photons, so more electrons come out each second, but the energy each photon carries is unchanged. Only a higher frequency (a shorter wavelength) raises the maximum energy. One catch when comparing colours: at the same light power, a shorter wavelength means more energy per photon and so fewer photons per second. With one electron per photon, as on this page, the electrons come out faster but fewer. In a real metal the chance that a photon frees an electron also changes with frequency. {#a1 .explain}
+No. At a fixed frequency, brighter light means more photons, so more electrons come out each second, but the energy each photon carries is unchanged. Only a higher frequency (a shorter wavelength) raises the maximum energy. One catch when comparing colours: at the same light power, a shorter wavelength means fewer photons per second, so the electrons come out faster but fewer (the second figure of step 1). In a real metal the chance that a photon frees an electron also changes with frequency. {#a1 .explain}
 
 Why does the equation give a maximum energy and not one energy? {#q2 .sub tag=h3 i18n=text}
 

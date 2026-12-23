@@ -39,3 +39,25 @@ Work functions are rounded textbook values; real quantum efficiency 0.1–10%; c
 - Work functions: sodium 2.36 (polycrystalline) and 2.28 are both in the HyperPhysics table, zinc 4.3 there too; 2.36 and 4.3 are kept and the model note now says tables differ. The zinc wavelength 288 nm goes with 4.3 eV. Copper 4.65 and platinum 5.65 lie inside the CRC ranges quoted by Wikipedia (4.53–5.10 and 5.12–5.93).
 - Fixed: "faster, but not in greater numbers" at equal power holds only in this page's one-photon-one-electron picture; it now says so.
 - The "two close points" suggestion was run on the page's model: 7.0 and 7.1 give h = 8.7, four spread points 4.2.
+
+## 2026-12-24 what the edition merge had dropped (Claude Code, claude-opus-5-6; self-check only)
+
+The retired edition (`variants/claude-code/photoelectric-effect/` at a1ba43d2c) was compared with this page again. This replaces the "Not borrowed" line of 2026-12-23.
+
+| Loss | Outcome |
+|---|---|
+| Lab: electrons turning back on a voltage hill | restored in step 3 above the current curve, on the same sliders; ten electrons, the fastest at E_k,max, so the drawing and the current reach zero together |
+| Lab: parallel lines for several metals | restored in step 2: every metal keeps its points and its fitted line; one button measures all three. Copper and platinum left out: their thresholds are in Example 2 |
+| Lab: random first electrons | restored in step 4 as dots with a button |
+| Lab: current against wavelength at fixed power | restored at the end of step 1, not in step 0, because it needs f₀ and hf − φ |
+| Text: how h is really measured | restored at the end of step 3, joined to step 2 |
+| Text: contact potential | restored in `s5m`, without "slightly" (see below) |
+| Text: quiz on V_s at half brightness | restored in step 3; the sentence that gave the answer above it is cut |
+| Weaker: final quiz answered just above | the recap now follows the quiz; Example 2 no longer says it either |
+| Weaker: work function defined twice in step 0 | defined once, in `s0a` |
+| Animated phototube with electrons per photon at 10% | left out: the step 0 animation shows the same with one electron per photon |
+
+- Contact potential: V_contact = (φ_anode − φ_cathode)/e, added to every reading (physics.purdue.edu/~sergei/classes/phys342l/photoelect.pdf, Appendix B, opened). The old "slightly" has no support there; the size is the difference of two work functions. Mercury lamp with filters: the MIT Junior Lab guide "The Photoelectric Effect" (ocw.mit.edu 8.13), opened.
+- Old errors of this page: below the threshold step 3 printed V_s = 0.00 V; caesium at f = 15 has V_s = 4.06 V, outside the old 4 V range; in step 4 the photon bar was off the axis at most settings; "10^-2" and hyphens for minus signs.
+- The menu now counts 5, 6, 7 for the last three chapters; the anchors #step6, #step5, #step7 are unchanged.
+- New: `tests/core.cjs`, `figures/step1-3.html`, `figures/step3-3.html`, `figures/step5-3.html`.
