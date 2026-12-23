@@ -201,21 +201,58 @@ function draw2() {
 
 /* ---------- step 3: grow a tree ---------- */
 const TREES3 = Array.from({ length: 7 }, (_, d) => M.grow(TRAIN, d));
-function ruleHTML(node) {
-  if (!node.cut) return `<span class="${node.pred ? 'leaf-p' : 'leaf-f'}">${t('ruleLeaf', { c: cls(node.pred), k: node.k, n: node.n })}</span>`;
-  const q = `<span class="q">${t('ruleQ', { feat: t(FKEY[node.cut.f]), thr: fmt(node.cut.thr, 2) })}</span>`;
-  return `${q}<ul><li><span class="br">${t('ruleYes')} →</span>${ruleHTML(node.left)}</li><li><span class="br">${t('ruleNo')} →</span>${ruleHTML(node.right)}</li></ul>`;
+const GROWN = TREES3.map((_, n) => M.growBestFirst(TRAIN, n));
+// The rules in words, as the description of the tree picture for screen readers.
+function ruleText(node) {
+  if (!node.cut) return t('ruleLeaf', { c: cls(node.pred), k: node.k, n: node.n });
+  return t('ruleQ', { feat: t(FKEY[node.cut.f]), thr: fmt(node.cut.thr, 2) }) + ' ' + t('ruleYes') + ' → ' + ruleText(node.left) + '; ' + t('ruleNo') + ' → ' + ruleText(node.right);
+}
+/* Node-link picture of a tree (added by claude-opus-5-6, 2026-12-24). Leaves share the width equally, a fork stands
+   midway between its two branches. `ref`: the tree that fixes the places, so a growing tree does not jump about.
+   `path`: nodes to light up. */
+function drawTree(canvas, root, { ref = root, path = null, fresh = null } = {}) {
+  const { ctx, W, H } = fitCanvas(canvas);
+  title(ctx, t('treeTitle'), 8, 20, W - 16);
+  const px = {}; let nl = 0;
+  (function place(nd, key) { if (!nd.cut) px[key] = nl++; else { place(nd.left, key + 'l'); place(nd.right, key + 'r'); px[key] = (px[key + 'l'] + px[key + 'r']) / 2; } })(ref, '');
+  const top = 66, dy = Math.min(62, (H - top - 34) / Math.max(1, M.depthOf(ref))), col = (W - 16) / nl, R = Math.min(12, col * 0.36);
+  const nodes = [];
+  (function walk(nd, key, up) { const q = { nd, key, up, X: 8 + (px[key] + 0.5) * col, Y: top + nd.depth * dy }; nodes.push(q); if (nd.cut) { walk(nd.left, key + 'l', q); walk(nd.right, key + 'r', q); } })(root, '', null);
+  const on = q => !path || path.includes(q.nd);
+  ctx.save();
+  nodes.filter(q => q.up).sort((a, b) => on(a) - on(b)).forEach(q => { const lit = path && on(q); ctx.strokeStyle = lit ? C.text : C.axis; ctx.lineWidth = lit ? 3.4 : 1.6; ctx.beginPath(); ctx.moveTo(q.up.X, q.up.Y); ctx.lineTo(q.X, q.Y); ctx.stroke(); });
+  nodes.forEach(q => {
+    const { nd, X, Y } = q, a0 = -Math.PI / 2, a1 = a0 + 2 * Math.PI * nd.k / nd.n, lit = on(q);
+    dot(ctx, X, Y, R + 2, C.bg);
+    ctx.globalAlpha = lit ? 1 : 0.4;
+    [[C.cyan, a0, a1, nd.k], [C.orange, a1, a0 + 2 * Math.PI, nd.n - nd.k]].forEach(([c, s, e, n]) => { if (!n) return; ctx.fillStyle = c; ctx.beginPath(); if (n < nd.n) ctx.moveTo(X, Y); ctx.arc(X, Y, R, s, e); ctx.closePath(); ctx.fill(); });
+    ctx.globalAlpha = 1;
+    if ((path && lit) || nd === fresh) dot(ctx, X, Y, R + 2, null, C.text, 2);
+    if (!nd.cut) { ctx.fillStyle = lit ? C.text : C.muted; ctx.textAlign = 'center'; fitFont(ctx, nd.k + '/' + nd.n, col - 2, 11.5); ctx.fillText(nd.k + '/' + nd.n, X, Y + R + 14); return; }
+    const text = t(nd.cut.f ? 'shortSleep' : 'shortStudy') + ' < ' + fmt(nd.cut.thr, 2);
+    ctx.fillStyle = lit ? C.text : C.muted;
+    if (!q.up) { ctx.textAlign = 'center'; fitFont(ctx, text, W - 16, 12, '600'); ctx.fillText(text, Math.max(60, Math.min(W - 60, X)), Y - R - 7); return; }
+    // beside the node, on the side away from the fork above unless there is more than twice the room on the other
+    const row = nodes.filter(o => o !== q && o.nd.depth === nd.depth), g = R + 7;
+    const roomL = X - g - Math.max(4, ...row.filter(o => o.X < X).map(o => o.X + R + 6)), roomR = Math.min(W - 4, ...row.filter(o => o.X > X).map(o => o.X - R - 6)) - X - g;
+    const right = q.up.X < X ? roomR * 2 > roomL : roomR > roomL * 2;
+    ctx.textAlign = right ? 'left' : 'right'; fitFont(ctx, text, right ? roomR : roomL, 12, '600'); ctx.fillText(text, right ? X + g : X - g, Y + 4);
+  });
+  ctx.restore();
+  canvas.setAttribute('aria-label', t('treeTitle') + ': ' + ruleText(root));
 }
 function draw3() {
-  const d = num('d3'), T = TREES3[d];
+  const d = num('d3'), T = GROWN[d].root, last = GROWN[d].hist[d - 1];
   $('d3v').textContent = String(d);
   const { ctx, W, H } = fitCanvas($('c3'));
   scatter(ctx, W, 30, H - 26, TRAIN, { rects: leafRects(T), wrong: wrongSet(T, TRAIN), ttl: t('c3') });
-  $('tree3').innerHTML = `<p class="tree-title">${t('treeTitle')}</p><ul><li>${ruleHTML(T)}</li></ul>`;
+  let fresh = null; if (last) (function find(nd) { if (!nd.cut) return; if (nd.n === last.n && nd.cut.f === last.f && nd.cut.thr === last.thr) fresh = nd; find(nd.left); find(nd.right); })(T);
+  drawTree($('c3t'), T, { ref: GROWN[6].root, fresh });
   const acc = M.accuracy(T, TRAIN), e = Math.round((1 - acc) * TRAIN.length), nl = M.leaves(T).length;
-  const prev = d > 0 ? TREES3[d - 1] : null;
+  const prev = d > 0 ? GROWN[d - 1].root : null;
   const note = prev && Math.abs(M.accuracy(prev, TRAIN) - acc) < 1e-12 && M.leaves(prev).length < nl ? t('s3same') : '';
-  $('r3').textContent = t('s3readout', { d, real: M.depthOf(T), leaves: nl, acc: fixed(acc * 100, 1), e, note });
+  $('r3').textContent = t('s3readout', { d, real: M.depthOf(T), leaves: nl, acc: fixed(acc * 100, 1), e, note,
+    last: last ? t('s3last', { n: last.n, feat: t(FKEY[last.f]), thr: fmt(last.thr, 2), g: fixed(last.gain, 3), w: fixed(last.weighted, 3) }) : t('s3none', { c: cls(T.pred) }) });
 }
 
 /* ---------- step 4: depth vs accuracy on new data ---------- */
@@ -270,15 +307,16 @@ function draw5() {
 
 /* ---------- classify a new student (added by claude-opus-5-6, 2026-12-24) ---------- */
 function drawNew() {
-  const s = num('s9'), z = num('z9'), T = TREES3[3];
-  $('s9v').textContent = fmt(s, 1); $('z9v').textContent = fmt(z, 1);
+  const s = num('s9'), z = num('z9'), d = num('d9'), T = TREES3[d], nodes = M.pathOf(T, [s, z]), leaf = nodes[nodes.length - 1];
+  $('d9v').textContent = String(d); $('s9v').textContent = fmt(s, 1); $('z9v').textContent = fmt(z, 1);
   const { ctx, W, H } = fitCanvas($('c9'));
   const F = scatter(ctx, W, 30, H - 26, TRAIN, { rects: leafRects(T), ttl: t('c9') });
-  const X = F.x(s), Y = F.y(z);
+  const X = F.x(s), Y = F.y(z), cut = (v, f) => Math.max(M.FEAT[f].min, Math.min(M.FEAT[f].max, v));
+  { const [bx, by] = leaf.box, x0 = F.x(cut(bx[0], 0)), x1 = F.x(cut(bx[1], 0)), y0 = F.y(cut(by[1], 1)), y1 = F.y(cut(by[0], 1)); ctx.strokeStyle = C.text; ctx.lineWidth = 2.4; ctx.strokeRect(x0, y0, x1 - x0, y1 - y0); }
   ctx.save(); ctx.strokeStyle = C.text; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(X - 9, Y); ctx.lineTo(X + 9, Y); ctx.moveTo(X, Y - 9); ctx.lineTo(X, Y + 9); ctx.stroke(); ctx.restore();
-  let node = T; const path = [];
-  while (node.cut) { const yes = [s, z][node.cut.f] < node.cut.thr; path.push(t('r9q', { feat: t(FKEY[node.cut.f]), thr: fmt(node.cut.thr, 2), a: t(yes ? 'ruleYes' : 'ruleNo') })); node = yes ? node.left : node.right; }
-  $('r9').textContent = t('r9', { path: path.join(' → '), c: cls(node.pred), n: node.n, k: node.k });
+  drawTree($('c9t'), T, { path: nodes });
+  const path = nodes.slice(0, -1).map((nd, i) => t('r9q', { feat: t(FKEY[nd.cut.f]), thr: fmt(nd.cut.thr, 2), a: t(nodes[i + 1] === nd.left ? 'ruleYes' : 'ruleNo') }));
+  $('r9').textContent = t('r9', { d, q: path.length, path: path.join(' → '), c: cls(leaf.pred), n: leaf.n, k: leaf.k });
 }
 
 function refresh() { draw0(); draw1(); draw2(); draw3(); drawNew(); draw4(); draw5(); }
@@ -306,7 +344,7 @@ function setup() {
   $('d3').addEventListener('input', () => { stopAnim('s3'); draw3(); });
   $('grow3').addEventListener('click', () => { $('d3').value = 0; draw3(); animate('s3', 6 * 800, p => { $('d3').value = Math.min(6, Math.floor(p * 6.999)); draw3(); }); });
   $('reset3').addEventListener('click', () => { stopAnim('s3'); $('d3').value = 0; draw3(); });
-  $('s9').addEventListener('input', drawNew); $('z9').addEventListener('input', drawNew);
+  $('s9').addEventListener('input', drawNew); $('z9').addEventListener('input', drawNew); $('d9').addEventListener('input', drawNew);
   // step 4
   $('d4').addEventListener('input', draw4); $('z4').addEventListener('input', draw4);
   // step 5

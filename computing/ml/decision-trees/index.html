@@ -48,7 +48,7 @@
 <tr><td>0.4 / 0.6</td><td>0.971</td><td>0.48</td><td>0.4</td></tr>
 <tr><td>0.5</td><td>1</td><td>0.5</td><td>0.5</td></tr>
 </tbody></table></div>
-    <p class="explain" data-i18n-html="s1e">先给一个组的<strong>不纯度</strong>下定义：组里有比例 p 的人及格，组越接近一半一半就越「混」，全是同一类就是 0。三种常见量法：<strong>错分率</strong> min(p, 1 − p)，就是全组猜多数类时的错误比例；<strong>基尼指数</strong> 2p(1 − p)；<strong>熵</strong> −p·log₂p − (1 − p)·log₂(1 − p)，单位是比特（<a href="../../../probability/stochastic/entropy/#step3">熵：二元熵为什么在一半一半时最大</a>）。一刀的得分 = 切前不纯度 − 切后两组不纯度按人数加权的平均，这个差叫<strong>不纯度下降</strong>，用熵算时叫<strong>信息增益</strong>。这里用一个 40 人的小组（28 人及格）单独演示：拖动滑杆决定左边分到几人、其中几人及格，右边是剩下的。</p>
+    <p class="explain" data-i18n-html="s1e">先给一个组的<strong>不纯度</strong>下定义：组里有比例 p 的人及格，组越接近一半一半就越「混」，全是同一类就是 0。三种常见量法：<strong>错分率</strong> min(p, 1 − p)，就是全组猜多数类时的错误比例；<strong>基尼指数</strong> 2p(1 − p)；<strong>熵</strong> −p·log₂p − (1 − p)·log₂(1 − p)，单位是比特（<a href="../../../probability/stochastic/entropy/#step3">熵：二元熵为什么在一半一半时最大</a>）。只有两类时，另一类占 1 − p，所以 1 − Σp² 就等于 2p(1 − p)。一刀的得分 = 切前不纯度 − 切后两组不纯度按人数加权的平均，这个差叫<strong>不纯度下降</strong>，用熵算时叫<strong>信息增益</strong>。这里用一个 40 人的小组（28 人及格）单独演示：拖动滑杆决定左边分到几人、其中几人及格，右边是剩下的。</p>
     <div class="stage"><canvas id="c1" height="460" role="img" data-i18n-aria="s1t" aria-label="一个分组「混」得多厉害，该用什么数来量？"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-white"></span><span data-i18n="s1lgCurve">所选量法的曲线</span></span><span class="lg"><span class="sw sw-raw"></span><span data-i18n="s1lgOther">另外两种量法</span></span><span class="lg"><span class="sw sw-dot" style="background:#7ee2a8"></span><span data-i18n="s1lgChild">左右两组</span></span><span class="lg"><span class="sw sw-dot" style="background:#ffb454"></span><span data-i18n="s1lgAvg">切后加权平均（落在连线上）</span></span><span class="lg"><span class="sw sw-hollow-o" style="border-color:#e8edf4;width:10px;height:10px;border-width:2px"></span><span data-i18n="s1lgParent">切前</span></span></p>
 <div class="seg"><button class="btn toggle" id="m1e" type="button" data-step="1" data-i18n="mError">错分率</button><button class="btn toggle" id="m1g" type="button" data-step="1" data-i18n="mGini">基尼指数</button><button class="btn toggle" id="m1h" type="button" data-step="1" data-i18n="mEntropy">熵</button></div>
@@ -66,7 +66,7 @@
     <p class="step-kicker" data-i18n="k1">信息增益</p>
     <h2 data-i18n="h1t">信息增益怎么算？怎样挑最好的一刀？</h2>
     <p class="explain" data-i18n-html="x1p1"><strong>信息增益 = 切之前的熵 − 切之后各组熵的加权平均</strong>，按各组人数加权。机器把每个特征、每个分界线都试一遍，留下增益最大的那一刀（<a class="xlink" href="https://en.wikipedia.org/wiki/Information_gain_(decision_tree)" rel="noopener">定义</a>）。</p>
-    <p class="explain" data-i18n-html="s2e">办法很笨也很可靠：对每个特征，把分界线从最小值扫到最大值，每个位置都算一次<strong>信息增益</strong>（切前的熵 − 切后两组熵的加权平均，单位比特，越大越好），取最大的那个。分界线只有落在两个相邻数据值之间时，分组才会变化，所以增益曲线是一级一级的台阶。下图记下你扫过的每个位置的增益。</p>
+    <p class="explain" data-i18n-html="s2e">下图记下你扫过的每个位置的增益，单位是比特，越大越好。分界线只有越过某名学生的数据时，分组才会变化，所以增益曲线是一级一级的台阶。</p>
     <div class="stage"><canvas id="c2" height="520" role="img" data-i18n-aria="s2t" aria-label="机器怎样从所有可能的切法里挑出最好的一刀？"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s2lgGain">扫过位置的信息增益</span></span><span class="lg"><span class="sw sw-dot" style="background:#ffb454"></span><span data-i18n="s2lgNow">当前位置</span></span><span class="lg"><span class="sw sw-dot"></span><span data-i18n="s2lgBest">已扫过的最大值</span></span></p>
 <div class="seg"><button class="btn toggle" id="f2a" type="button" data-step="2" data-i18n="study">每周自习（小时）</button><button class="btn toggle" id="f2b" type="button" data-step="2" data-i18n="sleep">每晚睡眠（小时）</button></div>
@@ -98,14 +98,13 @@
     <p class="step-kicker" data-i18n="k2">长成一棵树</p>
     <h2 data-i18n="h2t">决策树是怎样一层层长成的？</h2>
     <p class="explain" data-i18n-html="x2p1">切一刀，得到两组；对每一组再切一刀，直到组里只剩一类，或者达到规定的深度。每一步只取眼前最好的一刀，不回头。要找到整体最好的树，计算量会大得不现实（<a class="xlink" href="https://scikit-learn.org/stable/modules/tree.html" rel="noopener">scikit-learn 文档</a>）。</p>
-    <p class="explain" data-i18n-html="s3e">对切出的每一组重复同样的做法：在组内再扫一遍、挑信息增益最大的一刀。这样一层层往下问，就长成一棵<strong>决策树</strong>：每个分叉是一道题，最底下不再切的组叫<strong>叶子</strong>，叶子猜组内多数类。<strong>深度</strong>是从第一问到叶子最多经过几道题。每一步只看眼前最好的一刀、不回头修改，这种做法叫<strong>贪心</strong>。一组已经全是同一类时就不再切。</p>
-    <div class="stage"><canvas id="c3" height="380" role="img" data-i18n-aria="c3" aria-label="树切出的长方形（底色 = 叶子的猜测，红圈 = 分错）"></canvas></div>
-<p class="legend"><span class="lg"><span class="sw sw-dot" style="background:#67d7f9"></span><span data-i18n="lgPass">及格</span></span><span class="lg"><span class="sw sw-hollow-o"></span><span data-i18n="lgFail">不及格</span></span><span class="lg"><span class="sw sw-guess-p"></span><span data-i18n="lgGuessPass">这一侧猜「及格」</span></span><span class="lg"><span class="sw sw-guess-f"></span><span data-i18n="lgGuessFail">这一侧猜「不及格」</span></span><span class="lg"><span class="sw sw-ring-r"></span><span data-i18n="s3lgWrong">分错的学生</span></span></p>
-<div class="controls"><label><span data-i18n="depthSlider">最大深度</span><output id="d3v"></output><input id="d3" data-step="3" type="range" min="0" max="6" step="1" value="1"></label></div>
-<div class="btn-row"><button class="btn primary" id="grow3" type="button" data-step="3" data-i18n="grow3">一层层长出来</button><button class="btn" id="reset3" type="button" data-step="3" data-i18n="reset3">回到深度 0</button></div>
+    <p class="explain" data-i18n-html="s3e">这种只看眼前、不回头修改的做法叫<strong>贪心</strong>。下面一刀一刀地长。最底下不再切的组叫<strong>叶子</strong>，叶子猜组内多数类；<strong>深度</strong>是从第一问到叶子最多经过几道题。如果有好几组都还能切，就先切<strong>加权增益</strong>最大的那一组：组内的信息增益 × 组人数 ÷ 总人数，也就是对全体帮助最大的一刀。这份数据恰好每次只剩一组还混着，所以切了几刀，深度就是几。</p>
+    <div class="stage twin"><canvas id="c3" height="390" role="img" data-i18n-aria="c3" aria-label="树切出的长方形（底色 = 叶子的猜测，红圈 = 分错）"></canvas><canvas id="c3t" height="390" role="img" data-i18n-aria="treeTitle" aria-label="树（圆饼 = 组内两类的比例，数字 = 及格/人数）"></canvas></div>
+<p class="legend"><span class="lg"><span class="sw sw-dot" style="background:#67d7f9"></span><span data-i18n="lgPass">及格</span></span><span class="lg"><span class="sw sw-hollow-o"></span><span data-i18n="lgFail">不及格</span></span><span class="lg"><span class="sw sw-guess-p"></span><span data-i18n="lgGuessPass">这一侧猜「及格」</span></span><span class="lg"><span class="sw sw-guess-f"></span><span data-i18n="lgGuessFail">这一侧猜「不及格」</span></span><span class="lg"><span class="sw sw-ring-r"></span><span data-i18n="s3lgWrong">分错的学生</span></span><span class="lg"><span class="sw sw-pie"></span><span data-i18n="lgShare">圆饼：青 = 及格的比例，橙 = 不及格的比例</span></span><span class="lg"><span data-i18n="lgSides">左支 = 是，右支 = 否</span></span><span class="lg"><span class="sw sw-fresh"></span><span data-i18n="lgFresh">白圈：最新一刀切开的组</span></span></p>
+<div class="controls"><label><span data-i18n="cutSlider">切了几刀</span><output id="d3v"></output><input id="d3" data-step="3" type="range" min="0" max="6" step="1" value="1"></label></div>
+<div class="btn-row"><button class="btn primary" id="grow3" type="button" data-step="3" data-i18n="grow3">一刀一刀长出来</button><button class="btn" id="reset3" type="button" data-step="3" data-i18n="reset3">回到没切的时候</button></div>
 <p class="readout" id="r3" aria-live="polite"></p>
-<div class="tree" id="tree3" aria-live="polite"></div>
-    <p class="hint" data-i18n="s3hint">观察顺序：按「一层层长出来」，看长方形一块块细分、红圈越来越少，下方规则一层层展开。注意深度 1 到 2：正确率没变，但第 2 层把「睡得多」的一组切成了全及格，深度 3 就能把剩下的分开。深度再加，树开始专门去圈那两个被翻转标签的点。</p>
+    <p class="hint" data-i18n="s3hint">观察顺序：按「一刀一刀长出来」，看长方形一块块细分，树也跟着多出分叉。第 1 刀把正确率从 55% 提到 87.5%。第 2 刀之后正确率没变，但「睡得多」的一组已经全是及格，第 3 刀就升到 97.5%。后 3 刀只在 12 人以内的小组里切，加起来只多分对 2 人：树开始专门去圈那两个被翻转标签的点。</p>
   </div>
 </section>
 
@@ -113,12 +112,13 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="k4">判断新学生</p>
     <h2 data-i18n="h4t">怎样用决策树给新数据分类？</h2>
-    <p class="explain" data-i18n-html="x4p1">从最上面的问题开始回答，走到叶子为止，<strong>叶子里的多数类就是答案</strong>。拖动滑杆换一名新学生，读数写出这棵深度 3 的树问了哪几道题。</p>
-    <div class="stage"><canvas id="c9" height="320" role="img" data-i18n-aria="c9" aria-label="新学生（白色十字）落在哪一块（底色 = 猜测）"></canvas></div>
-<p class="legend"><span class="lg"><span class="sw sw-white"></span><span data-i18n="lgNew">新学生</span></span><span class="lg"><span class="sw sw-guess-p"></span><span data-i18n="lgGuessPass">这一侧猜「及格」</span></span><span class="lg"><span class="sw sw-guess-f"></span><span data-i18n="lgGuessFail">这一侧猜「不及格」</span></span></p>
-<div class="controls"><label><span data-i18n="q9s">新学生每周自习（小时）</span><output id="s9v"></output><input id="s9" data-step="4" type="range" min="0" max="12" step="0.5" value="8"></label><label><span data-i18n="q9z">新学生每晚睡眠（小时）</span><output id="z9v"></output><input id="z9" data-step="4" type="range" min="4" max="10" step="0.5" value="6"></label></div>
+    <p class="explain" data-i18n-html="x4p1">从最上面的问题开始回答，走到叶子为止，<strong>叶子里的多数类就是答案</strong>。拖动滑杆可以换一名新学生，也可以换一棵深一点或浅一点的树：树上亮起的是这名学生走过的路，读数写出问了哪几道题。</p>
+    <div class="stage twin"><canvas id="c9" height="390" role="img" data-i18n-aria="c9" aria-label="新学生（白色十字）落在哪一块（底色 = 猜测）"></canvas><canvas id="c9t" height="390" role="img" data-i18n-aria="treeTitle" aria-label="树（圆饼 = 组内两类的比例，数字 = 及格/人数）"></canvas></div>
+<p class="legend"><span class="lg"><span class="sw sw-white"></span><span data-i18n="lgNew">新学生</span></span><span class="lg"><span class="sw sw-guess-p"></span><span data-i18n="lgGuessPass">这一侧猜「及格」</span></span><span class="lg"><span class="sw sw-guess-f"></span><span data-i18n="lgGuessFail">这一侧猜「不及格」</span></span><span class="lg"><span class="sw sw-path"></span><span data-i18n="lgPath">走过的路和到达的叶子</span></span><span class="lg"><span class="sw sw-pie"></span><span data-i18n="lgShare">圆饼：青 = 及格的比例，橙 = 不及格的比例</span></span><span class="lg"><span data-i18n="lgSides">左支 = 是，右支 = 否</span></span></p>
+<div class="controls"><label><span data-i18n="q9s">新学生每周自习（小时）</span><output id="s9v"></output><input id="s9" data-step="4" type="range" min="0" max="12" step="0.5" value="8"></label><label><span data-i18n="q9z">新学生每晚睡眠（小时）</span><output id="z9v"></output><input id="z9" data-step="4" type="range" min="4" max="10" step="0.5" value="6"></label><label><span data-i18n="q9d">树的深度</span><output id="d9v"></output><input id="d9" data-step="4" type="range" min="1" max="6" step="1" value="3"></label></div>
 <p class="readout" id="r9" aria-live="polite"></p>
-    <p class="explain" data-i18n-html="x4p2">叶子里多数类占的比例可以粗略当作把握，但它只来自少量训练数据，不是准确的概率。</p>
+    <p class="hint" data-i18n="x4p3">观察顺序：先不动学生（自习 8 小时、睡眠 6 小时），把深度从 1 拖到 5。深度 1 只问一题，猜「及格」，那片叶子 46 人里有 36 人及格。深度 3 问三题，改猜「不及格」，叶子里 12 人只有 2 人及格。深度 5 问五题，叶子里只剩 7 人。题问得越多，叶子越纯，人也越少。再把自习拖到 4 小时：不管树多深，第一题就走到了叶子。</p>
+    <p class="explain" data-i18n-html="x4p2">叶子里多数类占的比例可以粗略当作把握，但它只来自少数几十名学生，不是准确的概率。</p>
   </div>
 </section>
 
@@ -126,7 +126,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="k3">过拟合与深度</p>
     <h2 data-i18n="h3t">决策树为什么会过拟合？深度选多少？</h2>
-    <p class="explain" data-i18n-html="x3p1">树可以一直切到每片叶子只剩一两个样本，训练集 100% 正确，却把偶然的噪声也记住了。<strong>没有通用的最佳深度</strong>：用没参与训练的数据比较不同深度，选表现最好的，或者先长大再剪枝。<a href="../overfitting/#step1">过拟合</a>在别的模型里也一样。</p>
+    <p class="explain" data-i18n-html="x3p1">树可以一直切到每片叶子只剩一两个样本，训练集 100% 正确，却把偶然的噪声也记住了。<strong>没有通用的最佳深度</strong>：用没参与训练的数据比较不同深度，选表现最好的，或者先长大再剪枝（把在没见过的数据上没有帮助的分叉去掉）。<a href="../overfitting/#step1">过拟合</a>在别的模型里也一样。</p>
     <p class="explain" data-i18n-html="s4e">拿<strong>训练集</strong>（用来长树的 80 人）的正确率看，树越深越高，最终能到 100%。但我们关心的是<strong>新数据</strong>：另外按同一规则模拟的 600 名学生，每个标签翻转的概率与训练集相同，长树时完全没看过。这 600 人的正确率叫<strong>测试正确率</strong>。虚线是「直接用隐藏规则去猜」能得到的正确率：翻转的标签谁也猜不中，所以这是测试正确率的天花板。树去记住训练集里的偶然（例如被翻转的点）而在新数据上变差，叫<strong>过拟合</strong>。</p>
     <div class="stage twin"><canvas id="c4" height="330" role="img" data-i18n-aria="c4curve" aria-label="正确率随最大深度（训练集 vs 新数据）"></canvas><canvas id="c4b" height="330" role="img" data-i18n-aria="c4part" aria-label="这个深度的切分（训练集 80 人）"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-white"></span><span data-i18n="s4lgTrain">训练集正确率</span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s4lgTest">新数据（测试）正确率</span></span><span class="lg"><span class="sw sw-ceil"></span><span data-i18n="s4lgCeil">隐藏规则本身的正确率（天花板）</span></span></p>
@@ -182,11 +182,12 @@
     <h2 data-i18n="h5t">小结与公式</h2>
     <div class="finale"><p data-i18n-html="s6fin">决策树把一连串<strong>是非题</strong>变成算法：用<strong>熵或基尼指数</strong>量一组人混得多厉害，对每个特征扫遍分界线，取<strong>信息增益</strong>最大的一刀，再对切出的每一组重复。新数据顺着问题走到叶子，得到那片叶子的多数类。树太深会把偶然也背下来，在新数据上变差；贪心也看不见需要两刀配合的规律。</p><p class="formula" data-i18n="formula">熵 H(p) = −p·log₂p − (1−p)·log₂(1−p)
 信息增益 = H(切前) − Σ (组人数/总人数)·H(组)
-叶子的猜测 = 组内多数类</p><p data-i18n="boundary">适用范围：本页的数据都是模拟的，只有两个数值特征，一刀只沿一个特征切（与坐标轴平行）。真实的决策树还要处理类别特征、缺失值，通常用剪枝或交叉验证来选深度，也常把许多棵树合起来用（随机森林、梯度提升树）。关于深度的结论只对这份数据和这些翻转比例成立；「深度 3 最好」不是通用规律。叶子里的多数比例也不是校准过的概率。</p>
+叶子的猜测 = 组内多数类</p><p data-i18n="boundary">适用范围：本页的数据都是模拟的，只有两个数值特征，一刀只沿一个特征切（与坐标轴平行）。真实的决策树还要处理类别特征、缺失值，通常用剪枝或交叉验证（把数据轮流分成训练和测试两部分）来选深度，也常把许多棵树合起来用（随机森林、梯度提升树）。关于深度的结论只对这份数据和这些翻转比例成立；「深度 3 最好」不是通用规律。叶子里的多数比例也不是校准过的概率。</p>
 <p class="links-title" data-i18n="linksTitle">接着去哪</p>
 <a class="xlink" href="../../../probability/stochastic/entropy/#step3" data-i18n="lk1">→ 熵：二元熵和「二十个问题」</a>
 <a class="xlink" href="../../../computing/ml/overfitting/#step1" data-i18n="lk2">→ 过拟合：训练误差和测试误差为什么分道扬镳</a>
 <a class="xlink" href="../../../computing/algorithms/binary-search/#step1" data-i18n="lk3">→ 二分查找：每问一次把范围砍半</a>
+<a class="xlink" href="../../../probability/inference/bayes-updating/#step1" data-i18n="lk4">→ 贝叶斯更新：叶子里的类别比例，用起来很像先验（看到新证据之前的估计）</a>
 </div>
   </div>
 </section>

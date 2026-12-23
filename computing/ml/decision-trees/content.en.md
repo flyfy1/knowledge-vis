@@ -21,7 +21,9 @@ gLeft: "left {k}/{n}"
 gRight: "right {k}/{n}"
 c2scatter: "Current cut (horizontal: study h · vertical: sleep h)"
 c2gain: "Information gain (bits) vs line position: {feat}"
-treeTitle: "The tree’s rules (indent = next layer)"
+treeTitle: "The tree (pie = class shares, numbers = passed/students)"
+shortStudy: "study"
+shortSleep: "sleep"
 ruleQ: "{feat} below {thr}?"
 ruleYes: "yes"
 ruleNo: "no"
@@ -81,7 +83,7 @@ x0t2r0c: "Gini index"
 x0t2r0d: "Error rate"
 :::
 
-First define a group’s **impurity**: if a share p of the group passed, the closer the group is to half and half the more mixed it is, and a group of one class scores 0. Three common measures: the **error rate** min(p, 1 − p), the fraction wrong when the whole group gets the majority guess; the **Gini index** 2p(1 − p); and **entropy** −p·log₂p − (1 − p)·log₂(1 − p), measured in bits ([[entropy#step3|Entropy: why binary entropy peaks at half and half]]). A cut’s score = impurity before − the size-weighted average impurity of the two groups after. That difference is the **impurity decrease**; computed with entropy it is called **information gain**. Here a separate group of 40 (28 passed) is used: the sliders set how many go left and how many of those passed; the rest go right. {#s1e .explain}
+First define a group’s **impurity**: if a share p of the group passed, the closer the group is to half and half the more mixed it is, and a group of one class scores 0. Three common measures: the **error rate** min(p, 1 − p), the fraction wrong when the whole group gets the majority guess; the **Gini index** 2p(1 − p); and **entropy** −p·log₂p − (1 − p)·log₂(1 − p), measured in bits ([[entropy#step3|Entropy: why binary entropy peaks at half and half]]). With two classes the other share is 1 − p, so 1 − Σp² equals 2p(1 − p). A cut’s score = impurity before − the size-weighted average impurity of the two groups after. That difference is the **impurity decrease**; computed with entropy it is called **information gain**. Here a separate group of 40 (28 passed) is used: the sliders set how many go left and how many of those passed; the rest go right. {#s1e .explain}
 
 ::: html step0-3
 s1t: "What number should measure how mixed a group is?"
@@ -118,7 +120,7 @@ k1: "Information gain"
 
 **Information gain = entropy before the split − the weighted average entropy of the groups after it**, weighted by group size. The machine tries every feature and every dividing line and keeps the cut with the largest gain (<a class="xlink" href="https://en.wikipedia.org/wiki/Information_gain_(decision_tree)" rel="noopener">definition</a>). {#x1p1 .explain}
 
-By brute force, and reliably: for each feature, sweep the dividing line from the smallest value to the largest, compute the **information gain** at every position (entropy before − size-weighted entropy of the two groups after, in bits, larger is better), and keep the largest. The groups only change when the line passes between two neighbouring data values, so the gain curve is a staircase. The lower plot records the gain at every position you have visited. {#s2e .explain}
+The lower plot records the gain at every position you have visited, in bits; larger is better. The groups only change when the line crosses a student’s value, so the gain curve is a staircase. {#s2e .explain}
 
 ::: html step1-2
 s2t: "How does a machine pick the best cut out of all possible ones?"
@@ -183,21 +185,26 @@ k2: "Growing a tree"
 
 Make one cut to get two groups, then cut each group again, until a group has only one class or the depth limit is reached. Each step takes the best cut available and never goes back, because finding the best whole tree is computationally out of reach (<a class="xlink" href="https://scikit-learn.org/stable/modules/tree.html" rel="noopener">scikit-learn guide</a>). {#x2p1 .explain}
 
-For each group the cut produced, do the same again: sweep again inside that group and take the cut with the largest information gain. Asking layer after layer grows a **decision tree**: each fork is a question, the groups at the bottom that are not cut further are **leaves**, and a leaf guesses its majority class. The **depth** is the largest number of questions from the first one down to a leaf. Taking the best cut available right now and never revising it is called **greedy**. A group that is already all one class is not cut again. {#s3e .explain}
+Never looking ahead or going back like this is called **greedy**. Below, the tree grows one cut at a time. Groups at the bottom that are not cut further are **leaves**, and a leaf guesses its majority class; the **depth** is the largest number of questions from the first one down to a leaf. When several groups could be cut, the one with the largest **weighted gain** goes first: the information gain inside the group × group size ÷ all students, which is the cut that helps the whole set most. In these data only one group is ever still mixed, so the number of cuts and the depth are the same. {#s3e .explain}
 
 ::: html step2-2
 c3: "The tree’s rectangles (shade = leaf guess, red ring = wrong)"
 s3lgWrong: "sorted wrongly"
-depthSlider: "Maximum depth"
-grow3: "Grow layer by layer"
-reset3: "Back to depth 0"
+lgShare: "Pie: cyan = share that passed, orange = share that failed"
+lgSides: "Left branch = yes, right branch = no"
+lgFresh: "White ring: group split by the latest cut"
+cutSlider: "Cuts made"
+grow3: "Grow cut by cut"
+reset3: "Back to no cuts"
 :::
 
-What to try: press “Grow layer by layer”. The rectangles subdivide, the red rings thin out, and the rules below unfold one layer at a time. Note depth 1 to 2: accuracy does not change, but layer 2 turns the “sleeps a lot” group into all passes, and depth 3 can then separate the rest. Go deeper and the tree starts drawing boxes around the two points whose labels were flipped. {#s3hint .hint i18n=text}
+What to try: press “Grow cut by cut” and watch the rectangles subdivide while the tree gains forks. Cut 1 lifts the accuracy from 55% to 87.5%. Cut 2 leaves it unchanged, but the “sleeps a lot” group is now all passes, and cut 3 reaches 97.5%. The last three cuts work inside groups of 12 students or fewer and together put only 2 more students right: the tree has started to draw boxes around the two points whose labels were flipped. {#s3hint .hint i18n=text}
 
 ::: strings
-s3readout: "Depth limit {d} (actual {real}): {leaves} leaves, training accuracy {acc}% ({e} sorted wrongly). {note}"
-s3same: "This layer’s cut changes no guess, so accuracy stays put; but it makes one half of a group pure, which lets the next layer finish the job. Entropy sees that progress; the error rate does not."
+s3readout: "Cuts: {d}, depth: {real}, leaves: {leaves}. Sorted wrongly among the 80 students the tree is grown on: {e}, accuracy {acc}%. {last}{note}"
+s3last: "The latest cut splits a group of {n}: “{feat} below {thr}?”, gain inside the group {g} bits, weighted gain {g} × {n} ÷ 80 = {w} bits. "
+s3none: "No cut yet: everyone gets the guess “{c}”."
+s3same: "This cut changes no guess, so accuracy stays put; but it splits off a group of one class only, which lets the next cut make progress. Entropy sees that; the error rate does not."
 :::
 
 ## How does a decision tree classify new data? {#step4 h2=h4t pre=1}
@@ -210,19 +217,23 @@ nav4: "A new case"
 k4: "A new case"
 :::
 
-Start at the top question, answer each one, and stop at a leaf: **the leaf’s majority class is the answer**. Move the sliders to describe a new student; the readout lists the questions this depth-3 tree asks. {#x4p1 .explain}
+Start at the top question, answer each one, and stop at a leaf: **the leaf’s majority class is the answer**. Move the sliders to describe a new student, or to use a deeper or shallower tree. The path this student takes lights up in the tree, and the readout lists the questions asked. {#x4p1 .explain}
 
 ::: html step4-2
 c9: "Which rectangle the new student (white cross) falls in"
 lgNew: "new student"
 q9s: "New student: weekly study (h)"
 q9z: "New student: nightly sleep (h)"
+q9d: "Depth of the tree"
+lgPath: "path taken and leaf reached"
 :::
 
-The majority’s share in the leaf gives a rough idea of confidence, but it comes from a few training cases and is not a reliable probability. {#x4p2 .explain}
+What to try: leave the student alone (8 h of study, 6 h of sleep) and drag the depth from 1 to 5. At depth 1 there is one question and the guess is “pass”: 36 of the 46 students in that leaf passed. At depth 3 there are three questions and the guess turns to “fail”: only 2 of the 12 in the leaf passed. At depth 5 there are five questions and just 7 students are left in the leaf. More questions give purer leaves with fewer students in them. Then set study to 4 h: however deep the tree, the first question already leads to a leaf. {#x4p3 .hint i18n=text}
+
+The majority’s share in the leaf gives a rough idea of confidence, but it comes from a few dozen students at most and is not a reliable probability. {#x4p2 .explain}
 
 ::: strings
-r9: "{path} → guess “{c}”. This leaf holds {n} training students, {k} of whom passed."
+r9: "Depth {d}, questions asked: {q}. {path} → guess “{c}”. Of the students the tree was grown on, {n} are in this leaf and {k} of them passed."
 r9q: "{feat} below {thr}? {a}"
 :::
 
@@ -236,7 +247,7 @@ nav3: "Overfitting"
 k3: "Overfitting"
 :::
 
-A tree can keep cutting until every leaf holds a case or two. It is then 100% right on the training set, but it has memorised the noise. **No depth is best for every problem**: compare depths on data the tree has not seen and keep the best, or grow it large and prune it. [[overfitting#step1|Overfitting]] works the same way in other models. {#x3p1 .explain}
+A tree can keep cutting until every leaf holds a case or two. It is then 100% right on the training set, but it has memorised the noise. **No depth is best for every problem**: compare depths on data the tree has not seen and keep the best, or grow it large and prune it (pruning means removing branches that do not help on unseen data). [[overfitting#step1|Overfitting]] works the same way in other models. {#x3p1 .explain}
 
 Accuracy on the **training set** (the 80 students the tree is grown on) rises with depth and can reach 100%. What matters, though, is **new data**: another 600 students simulated from the same rule, with the same chance of a flipped label, never seen while growing the tree. Accuracy on those 600 is the **test accuracy**. The dashed line is what “guess with the hidden rule itself” would score: nobody can predict a flipped label, so it is the ceiling for test accuracy. When a tree memorises accidents of the training set (such as flipped points) and gets worse on new data, that is **overfitting**. {#s4e .explain}
 
@@ -341,9 +352,10 @@ k5: "Summary"
 ::: html step5-2
 s6fin: "A decision tree turns a chain of <strong>yes/no questions</strong> into an algorithm. Measure how mixed a group is with <strong>entropy or Gini</strong>, sweep every dividing line on every feature, take the cut with the largest <strong>information gain</strong>, and repeat inside each group. A new case follows the questions down to a leaf and gets that leaf’s majority class. Grown too deep, the tree memorises accidents and does worse on new data; and greedy growth cannot see patterns that need two cuts working together."
 formula: "Entropy H(p) = −p·log₂p − (1−p)·log₂(1−p)\nInformation gain = H(before) − Σ (group size / total)·H(group)\nLeaf guess = majority class in the leaf"
-boundary: "Scope: all data here are simulated, with two numeric features, and every cut runs along one feature (parallel to an axis). Real decision trees also handle categorical features and missing values, usually choose the depth by pruning or cross-validation, and are often combined into many-tree ensembles (random forests, gradient-boosted trees). The results on depth hold for this data set and these flip rates only; “depth 3 is best” is not a general law. The majority share in a leaf is not a calibrated probability either."
+boundary: "Scope: all data here are simulated, with two numeric features, and every cut runs along one feature (parallel to an axis). Real decision trees also handle categorical features and missing values, usually choose the depth by pruning or cross-validation (taking turns at which part of the data is used for testing), and are often combined into many-tree ensembles (random forests, gradient-boosted trees). The results on depth hold for this data set and these flip rates only; “depth 3 is best” is not a general law. The majority share in a leaf is not a calibrated probability either."
 linksTitle: "Where to go next"
 lk1: "→ Entropy: binary entropy and “twenty questions”"
 lk2: "→ Overfitting: why training error and test error part ways"
 lk3: "→ Binary search: every question halves the range"
+lk4: "→ Bayesian updating: the class shares in a leaf behave like a prior (the estimate before new evidence)"
 :::
