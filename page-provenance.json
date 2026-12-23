@@ -131,15 +131,17 @@
       "developer": "Codex",
       "edition": "codex-20261026",
       "kind": "revised",
-      "sourceRevision": "cee87945439930aeacbefeb819c3ac079eb6e77c",
+      "sourceRevision": "2ef999fa28366108b8abbf202d73ef62375f3d78",
       "scope": {
         "zh": "法线角度、折射和全反射边界",
         "en": "Angles to the normal, refraction and total-reflection boundaries"
       },
       "originalAuthorship": "not asserted; prior contributions retained",
       "path": "physics/optics/reflection-refraction/index.html",
-      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
-      "provenanceEvidence": "specs/reviews/lesson-string-table-fixes-20261116.md"
+      "previousSourceRevision": "cee87945439930aeacbefeb819c3ac079eb6e77c",
+      "provenanceEvidence": "specs/reviews/reflection-refraction-search-rewrite-20261223.md",
+      "model": "model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6",
+      "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"
     },
     "sampling": {
       "developer": "Codex",

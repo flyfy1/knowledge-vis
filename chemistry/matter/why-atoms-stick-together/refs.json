@@ -122,6 +122,15 @@
    ]
   },
   {
+   "from": "periodic-trends",
+   "links": [
+    {
+     "from": "step7",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "which-way-reactions-go",
    "links": [
     {
@@ -198,7 +207,6 @@
   "atomic-structure",
   "eigenvectors",
   "isomers",
-  "periodic-trends",
   "dissolution-saturation",
   "electrochemistry",
   "photoelectric-effect",

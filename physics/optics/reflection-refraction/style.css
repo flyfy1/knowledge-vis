@@ -192,3 +192,15 @@ canvas.dragc:focus{outline:1px solid var(--line);outline-offset:2px}
 
 /* Round12: the new next-lesson link has a full-size keyboard/touch target. */
 .lens-next{display:inline-block;min-height:48px;padding:10px 0;overflow-wrap:anywhere}
+
+/* ---------- table, worked examples, Q&A ---------- */
+.sub{font-size:18px;line-height:1.4;margin:24px 0 8px}
+.cmp{width:100%;border-collapse:collapse;margin:14px 0 18px;font-size:15px}
+.cmp th,.cmp td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+.cmp thead th{color:var(--accent)}
+.cmp tbody th{font-weight:600;color:var(--text)}
+.calc{color:#c9d4e2;font-size:16px;margin:10px 0 18px;padding-left:1.4em}
+.calc li{margin:4px 0}
+.explain a:not([class]){color:#7dd3fc}
+@media(max-width:520px){.cmp{font-size:13px;table-layout:fixed;overflow-wrap:break-word}.cmp th,.cmp td{padding:6px 5px}}
+.btn.active[aria-pressed="true"]{color:#08131a}

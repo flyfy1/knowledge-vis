@@ -3,7 +3,7 @@ lang: en
 ---
 
 ::: strings
-docTitle: Reflection & Refraction · How Light Turns at a Surface — One Interaction at a Time
+docTitle: "Reflection vs Refraction: Differences, Laws and Examples"
 back: ← Knowledge Index
 pageTitle: Reflection & Refraction
 tagline: Light travels straight inside one medium, but at a boundary it turns: it bounces off a mirror with the angle of reflection equal to the angle of incidence, bends as it enters water, and — at too steep an angle — reflects entirely back. Every ray on this page is computed from the real laws before it is drawn. Drag, measure, and see what light actually obeys.
@@ -16,10 +16,43 @@ nav3: 3 Total reflection
 nav4: 4 The fooled eye
 :::
 
-## Mirror bounce: angle in equals angle out {#step0 h2=s0t h2part=1}
+## What is the difference between reflection and refraction? {#step0 h2=s0t h2part=1}
 
 ::: html step0-1
 s0k: Step 0
+:::
+
+**Reflection** is light bouncing back from a surface into the medium it came from. **Refraction** is light changing direction as it passes into a different medium, because its speed is different there. At the surface of water both happen together: part of the light is reflected and the rest is refracted. {#s0a .explain}
+
+::: html step0-3
+foH1: "Compare"
+foH2: "Reflection"
+foH3: "Refraction"
+fo1: "Where the light goes"
+fo1a: "Back into the same medium"
+fo1b: "On into the second medium"
+fo2: "Angle rule"
+fo2a: "Angle of reflection = angle of incidence"
+fo2b: "n₁ sin θ₁ = n₂ sin θ₂<br>(Snell’s law)"
+fo3: "Speed of light"
+fo3a: "Stays the same"
+fo3b: "Changes: v = c/n"
+fo4: "Frequency and wavelength"
+fo4a: "Both stay the same"
+fo4b: "Frequency stays, wavelength changes"
+fo5: "Light arriving along the normal"
+fo5a: "Comes straight back"
+fo5b: "Goes straight on"
+fo6: "Everyday examples"
+fo6a: "Mirror, calm lake, seeing a page of print"
+fo6b: "Lens, a straw that looks broken in water, a pool that looks shallow"
+:::
+
+All the angles are measured from the **normal**, the line at right angles to the surface. {#s0b .explain}
+
+Mirror bounce: angle in equals angle out {#s0h .sub tag=h3 i18n=text}
+
+::: html step0-2
 s0e: Question: when light hits a mirror, which way does it go? Two terms first: the **normal** is the imaginary line perpendicular to the mirror at the point of incidence (the dashed line in the diagram); the **angle of incidence** is measured between the incoming ray and the normal, and the **angle of reflection** between the reflected ray and the normal — both are measured from the normal, never from the mirror surface. Drag the light source in the diagram (or use the slider) and watch the two arc readings: however you drag, the angle of reflection always equals the angle of incidence. This holds for smooth, mirror-like surfaces.
 canvasLabel: Interactive ray diagram for this step; instructions appear above
 s0angLab: Angle of incidence (or drag the source in the diagram)
@@ -64,14 +97,14 @@ cBeam: parallel beam
 
 ::: html step2-1
 s2k: Step 2
-s2e: Question: how does an oblique ray change angle when it enters water from air? The **normal** is perpendicular to the surface at the hit point. Incidence θ₁ and refraction θ₂ are measured from the normal on their respective sides. Drag the source or use the slider with the media fixed. At oblique incidence, the smaller refraction angle turns the ray toward the normal; at normal incidence both angles are0°. Expand the sine relation below to check this same ray.
+s2e: Question: how does an oblique ray change angle when it enters water from air? The **normal** is perpendicular to the surface at the hit point. Incidence θ₁ and refraction θ₂ are measured from the normal on their respective sides. Drag the source or use the slider with the media fixed. At oblique incidence, the smaller refraction angle turns the ray toward the normal; at normal incidence both angles are 0°. Expand the sine relation below to check this same ray.
 s2angLab: Angle of incidence, air side (or drag the source)
 s2p0: Incidence 0° (straight in)
-s2hint: The refractive index n=c/v is vacuum light speed c divided by the phase speed v in the medium; it is dimensionless. This ideal model fixes air at1.00 and water at1.33, with homogeneous, non-absorbing media and no dispersion. It computes ray directions, not travel times or reflected/transmitted energy fractions.
+s2hint: The refractive index n = c/v is vacuum light speed c divided by the phase speed v in the medium; it is dimensionless. This ideal model fixes air at 1.00 and water at 1.33, with homogeneous, non-absorbing media and no dispersion. It computes ray directions, not travel times or reflected/transmitted energy fractions.
 snellTitle: Math connection: can a real refraction angle exist?
-snellIntro: Given indices n₁,n₂ and incidence θ₁ measured from the normal, find refraction θ₂. Snell’s relation is n₁sinθ₁=n₂sinθ₂. First compute s=(n₁/n₂)sinθ₁; only0≤s≤1 gives a real angle from0° to90°. arcsin means the inverse sine function, not1/sin. The values below share the ray diagram’s state.
+snellIntro: Given indices n₁,n₂ and incidence θ₁ measured from the normal, find refraction θ₂. Snell’s law is n₁ sin θ₁ = n₂ sin θ₂. First compute s = (n₁/n₂) sin θ₁; only 0 ≤ s ≤ 1 gives a real angle from 0° to 90°. arcsin means the inverse sine function, not 1/sin. The values below share the ray diagram’s state.
 snellExplain: sinθ is a coordinate on the unit circle, or opposite side divided by hypotenuse in a right triangle. Here θ starts at the normal, so sinθ gives the component along the interface, not an angle measured from the water surface.
-snellAirPredict: Check yourself: air→water at0° does not bend. At30°, sinθ₂=0.5/1.33, so refraction should be below30°. Verify with the original slider, then use step3 to see why the reverse direction may have no real angle.
+snellAirPredict: Check yourself: air→water at 0° does not bend. At 30°, sin θ₂ = 0.5/1.33, so refraction should be below 30°. Verify with the slider above, then use step 3 to see why the reverse direction may have no real angle.
 snellMathLink: Review the unit circle: coordinates define sin and cos →
 snellReturn: Return to this ray and its original controls ↑
 snellSource: Model source: OpenStax · refraction and Snell’s law ↗
@@ -85,26 +118,26 @@ s2zero: At 0° there is no bend — the ray goes straight through. What changes 
 snellValue: n₁={n1}, n₂={n2}; θ₁≈{i}; sinθ₂=s≈{s} → θ₂≈{out}.
 snellNone: n₁={n1}, n₂={n2}; θ₁≈{i}; s≈{s} (rounded); unrounded s>1: no real refraction angle. No arcsin or propagating refracted ray is drawn.
 snellCritical: n₁={n1}, n₂={n2}; θ₁≈{i}; exactly critical s=1 → θ₂=90° (limiting ray).
-s3rounding: θc≈{detail} (extra digits are still approximate). The critical preset keeps the computed value; manual48.8° is above it. Equal rounded48.8° labels do not mean equal states.
+s3rounding: θc≈{detail} (extra digits are still approximate). The critical preset keeps the computed value; manual 48.8° is above it. Equal rounded 48.8° labels do not mean equal states.
 :::
 
 ## The other way: water to air, and total internal reflection {#step3 h2=s3t h2part=1}
 
 ::: html step3-1
 s3k: Step 3
-s3e: Question: when can light in water no longer propagate into air? Both angles are again measured from the **normal**, perpendicular to the surface. Below the critical angle, oblique rays bend away from the normal; at normal incidence both angles are0°. The incidence that gives refraction90°, the limiting ray along the surface, is the **critical angle**. Strictly above it, there is no propagating refracted ray in air: the ideal interface totally reflects the light inside water. Try30°, the exact critical preset and60°; predict whether a refracted ray exists before checking.
+s3e: Question: when can light in water no longer propagate into air? Both angles are again measured from the **normal**, perpendicular to the surface. Below the critical angle, oblique rays bend away from the normal; at normal incidence both angles are 0°. The incidence that gives refraction 90°, the limiting ray along the surface, is the **critical angle**. Strictly above it, there is no propagating refracted ray in air: the ideal interface totally reflects the light inside water. Try 30°, the exact critical preset and 60°; predict whether a refracted ray exists before checking.
 s3bridge: Try 30°, the critical angle and 60°: the refracted ray approaches the surface, runs along it at critical, then disappears above critical while reflection remains.
 s3angLab: Angle of incidence, water side (or drag the source)
 s3p30: Incidence 30°
 s3p60: Incidence 60°
-s3hint: This critical angle requires higher incident index n₁ and lower exit index n₂: θc=arcsin(n₂/n₁). Here n₁=1.33 and n₂=1.00. The displayed48.8° is rounded; the preset uses the unrounded value. Arrow keys change0.1°; Home/End select0°/80°; dragging is continuous. Below critical, the faint orange ray is ordinary reflection. Line thickness and colour do not encode energy fractions.
-snellPredict: Check yourself: keep the water-to-air indices fixed. At30°, s=1.33×sin30°=0.665, so a refracted ray exists. At60°, s≈1.152>1, so total internal reflection occurs. Verify with the original presets. The critical preset does not re-enter the rounded48.8° display.
+s3hint: This critical angle requires higher incident index n₁ and lower exit index n₂: θc = arcsin(n₂/n₁). Here n₁ = 1.33 and n₂ = 1.00. The displayed 48.8° is rounded; the preset uses the unrounded value. Arrow keys change 0.1°; Home/End select 0°/80°; dragging is continuous. Below critical, the faint orange ray is ordinary reflection. Line thickness and colour do not encode energy fractions.
+snellPredict: Check yourself: keep the water-to-air indices fixed. At 30°, s = 1.33 × sin 30° = 0.665, so a refracted ray exists. At 60°, s ≈ 1.152 > 1, so total internal reflection occurs. Verify with the original presets. The critical preset does not re-enter the rounded 48.8° display.
 :::
 
 ::: strings
-s3pCrit: Critical preset (unrounded)≈{crit}
+s3pCrit: Critical preset (unrounded) ≈ {crit}
 s3roRefr: Angle of incidence = {i}, angle of refraction ≈ {r} — larger than the incidence angle; the ray leans away from the normal.
-s3roCrit: Exact critical preset/boundary: incidence≈{crit}, refraction90°. This is the limiting ray along the surface, not the strictly supercritical branch.
+s3roCrit: Exact critical preset/boundary: incidence ≈ {crit}, refraction 90°. This is the limiting ray along the surface, not the strictly supercritical branch.
 s3roTIR: Total internal reflection: unrounded incidence exceeds critical. Displayed incidence≈{i}, critical≈{crit} (both rounded). No propagating refracted ray or real angle; the orange ray still obeys reflection.
 s3ro2: The critical angle is ≈ {crit} (computed from arcsin(1/1.33)) — drag past it and see.
 :::
@@ -133,7 +166,7 @@ finT: Wrap-up: three rules at a boundary
 fc1t: Reflection: equal angles out
 fc1b: Angle of reflection = angle of incidence, both measured from the normal. The smoother the surface, the tidier the reflection; a rough surface only scrambles the normals, not the law.
 fc2t: Refraction: a new medium may change direction
-fc2b: Oblique air-to-water rays bend toward the normal; water-to-air rays bend away below critical. Normal incidence does not bend. Snell’s n₁sinθ₁=n₂sinθ₂ sets direction; n=c/v is dimensionless.
+fc2b: Oblique air-to-water rays bend toward the normal; water-to-air rays bend away below critical. Normal incidence does not bend. Snell’s law n₁ sin θ₁ = n₂ sin θ₂ sets the direction; n = c/v is dimensionless.
 fc3t: Virtual images: the eye looks back wrongly
 fc3b: The outgoing ray is extended backward to the fish’s vertical line to compare apparent depth. This reference-line illustration is not a full virtual-image solution.
 opticsAtlas: See the atlas: unit circle → Snell and total reflection →
@@ -154,5 +187,64 @@ fbRight: Correct.
 fbWrong: Not quite — think again; you can go back and test it in the earlier steps.
 score: Quiz progress: {k}/3 correct, {f} of them on the first try.
 scoreIdle: Quiz progress: not started yet.
-s3zero: Incidence0°, refraction0°: no directional bend, including water to air. Ordinary reflection may still occur; that is not total internal reflection.
+s3zero: Incidence 0°, refraction 0°: no directional bend, including water to air. Ordinary reflection may still occur; that is not total internal reflection.
 :::
+
+## Worked examples: find the angle, the depth and the speed {#step5 h2=s5t}
+
+::: strings
+nav5: 5 Examples
+:::
+
+Step 5 {#s5k .step-kicker i18n=text}
+
+Light enters water at 40° {#s5h1 .sub tag=h3 i18n=text}
+
+::: html step5-1
+ex1: "Snell’s law gives sin θ₂ = sin 40°/1.33 = 0.643/1.33 = 0.483, so θ₂ ≈ <b>28.9°</b>."
+ex2: "The refracted ray has turned 40° − 28.9° = 11.1° towards the normal. The reflected ray leaves at 40° on the other side of the normal."
+ex3: "Set the slider in step 2 to 40° and compare."
+:::
+
+When are two of the rays at right angles? {#s5h2 .sub tag=h3 i18n=text}
+
+::: html step5-2
+ex4: "Incident and reflected rays: the angle between them is twice the angle of incidence, so they are perpendicular when the angle of incidence is <b>45°</b>."
+ex5: "Reflected and refracted rays: they are perpendicular when tan θ₁ = n₂/n₁. For air to water, θ₁ = arctan 1.33 ≈ <b>53.1°</b> and θ₂ ≈ 36.9°. This is Brewster’s angle, at which the reflected light is completely polarised."
+:::
+
+A pool, a block of glass and the speed of light {#s5h3 .sub tag=h3 i18n=text}
+
+::: html step5-3
+ex6: "Seen from straight above, a pool 1.2 m deep looks about 1.2/1.33 ≈ <b>0.90 m</b> deep."
+ex7: "Light inside glass with n = 1.5 is totally reflected at an air surface beyond arcsin(1/1.5) ≈ <b>41.8°</b>. For water the limit is 48.8°."
+ex8: "In water, light travels at c/n ≈ 300,000/1.33 ≈ <b>225,000 km/s</b>."
+:::
+
+## Common questions about reflection and refraction {#step6 h2=s6t}
+
+::: strings
+nav6: 6 Q&A
+:::
+
+Step 6 {#s6k .step-kicker i18n=text}
+
+What is the angle of reflection? {#fq1 .sub tag=h3 i18n=text}
+
+It is the angle between the reflected ray and the normal, the line at right angles to the surface where the light lands. It always equals the angle of incidence. A ray that meets a mirror at 30° to the glass itself has an angle of incidence of 60°, so its angle of reflection is 60° too. {#fa1 .explain}
+
+Can light be reflected and refracted at the same time? {#fq2 .sub tag=h3 i18n=text}
+
+Yes. When light meets water head-on, about 2% is reflected and the rest goes in. The reflected share grows as the light arrives at a more grazing angle. Beyond the critical angle, light inside the water is reflected completely, as step 3 shows. {#fa2 .explain}
+
+Why does a straw look broken in a glass of water? {#fq3 .sub tag=h3 i18n=text}
+
+Light from the part under water bends as it leaves the surface. Your eye assumes light travels straight, so it places that part higher than it really is. Step 4 traces the same effect for a fish. {#fa3 .explain}
+
+Is a rainbow made by reflection or refraction? {#fq4 .sub tag=h3 i18n=text}
+
+Both. Sunlight refracts as it enters a raindrop, reflects off the back, and refracts again on the way out. The index of water differs slightly from colour to colour, so each colour leaves in its own direction. The model on this page uses one index for all colours. {#fa4 .explain}
+
+Do other waves reflect and refract too? {#fq5 .sub tag=h3 i18n=text}
+
+Yes. Sound gives echoes, and [[seismic-waves#step2|seismic waves]] bend as their speed changes with depth inside the Earth. Lenses put refraction to work: a [[lens#step0|lens]] bends parallel rays towards one point. {#fa5 .explain}

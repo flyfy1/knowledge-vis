@@ -5240,7 +5240,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 定积分与有符号累加 / Definite integral & signed accumulation | `math/calculus/integral/#step2` |
 
-### 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
+### 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
 `physics/optics/reflection-refraction/` · lesson
 
@@ -5957,7 +5957,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 找规律 · 不画也能报出第 100 个 / Patterns · Name the 100th Without Drawing It | `math/algebra/patterns-sequences/#step2` |
 
-### 元素周期律 · 周期表上的渐变 / Periodic Trends · Gradients Across the Periodic Table
+### 元素周期律：原子半径、电离能、电负性的变化规律 / Periodic Trends: Atomic Radius, Ionization, Electronegativity
 
 `chemistry/matter/periodic-trends/` · lesson
 
@@ -6462,7 +6462,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 欧姆定律 / Ohm’s Law | `physics/circuits/ohms-law/#step0` |
 
-### 泊松过程 · 随机到达的规律 / The Poisson Process · The Pattern in Random Arrivals
+### 泊松过程：定义、公式和算例 / Poisson Process: Definition, Formulas and Worked Examples
 
 `probability/stochastic/poisson-process/` · lesson
 
