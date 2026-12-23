@@ -91,7 +91,7 @@ const who = 'ann' + Date.now() + '@example.test';
     for (const [p, w, text] of [[page, 1280, '我的阅读'], [phone, 390, 'My reading'], [phone, 320, 'My reading']]) {
       await p.setViewportSize({width: w, height: 800});
       await p.goto(SITE + (w === 1280 ? '' : '/en') + '/my-reading/', {waitUntil: 'load'}); await ready(p);
-      await p.waitForFunction(() => document.querySelectorAll('#content section').length >= 4);
+      await p.waitForFunction(() => document.querySelectorAll('#content section').length >= 5); // both essays have arrived
       assert.equal(await p.locator('h1').innerText(), text);
       assert.ok((await overflow(p)) <= 0, 'overflow at ' + w);
       await shot(p, 'p-mine-' + w);

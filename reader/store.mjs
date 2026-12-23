@@ -151,6 +151,7 @@ export class ReaderStore extends EventTarget {
       if (sendN.some(n => !n.sent)) await this.tx(['notes'], 'readwrite', async s => { for (const n of sendN) { const cur = await done(s.get(n.id)); if (cur && !cur.sent) await done(s.put({...cur, sent: 1})); } });
       let out;
       try {
+        await this.sendProfile();
         out = await api('POST', '/v1/sync', {reader: this.uid, device: this.device, epoch: epoch || '', since: since || 0,
           progress: sendP.map(p => ({page: p.page, read: p.read, all: p.all, pos: p.pos})),
           notes: sendN.map(n => ({op: n.dirty, id: n.id, base: n.base || 0, parent: n.parent || '', page: n.page, lang: n.lang, sel: n.sel, body: n.body || '', visibility: n.visibility, created: n.created, edited: n.edited}))});
@@ -162,6 +163,7 @@ export class ReaderStore extends EventTarget {
         this.timer = setTimeout(() => this.sync(), 60000);
         return;
       }
+      Object.assign(out.reader, await this.kv('profile')); // a name chosen meanwhile is newer than the answer
       changed = (await this.absorb(out, sendP, sendN)) || changed;
       if (!out.more && sendP.length < 100 && sendN.length < 100) break;
     }
@@ -217,6 +219,27 @@ export class ReaderStore extends EventTarget {
   }
   async retryStuck(code) {
     for (const n of await this.notes()) if (n.stuck === code) await this.write(n.id, old => old && ({...old}));
+  }
+
+  // Name and default visibility chosen while writing, possibly without a network: sent before the notes.
+  async profile(patch) {
+    this.reader = {...this.reader, ...patch};
+    await this.setKv('profile', {...((await this.kv('profile')) || {}), ...patch});
+    await this.setKv('reader', this.reader);
+    setHint({id: this.reader.id, name: this.reader.name});
+    if (patch.name) await this.retryStuck('name_required');
+    this.emit('change');
+    this.soon(300);
+  }
+  async sendProfile() {
+    const patch = await this.kv('profile');
+    if (!patch) return;
+    try { await api('PATCH', '/v1/me', patch); } catch (e) {
+      if (e.status !== 400) throw e;
+      this.reader = {...this.reader, name: ''};
+      this.emit('badname');
+    }
+    if (JSON.stringify(await this.kv('profile')) === JSON.stringify(patch)) await this.setKv('profile', null);
   }
 
   async updateReader(patch) {
