@@ -146,7 +146,7 @@ e1905: 1905: abolished
 
 **Tang (618–907).** The examination was small, and connections were in the open. Around 2,000 men a year were sent up. Candidates showed their writing around beforehand, and seats in the state schools went by the father's rank. Even so it had an effect. A 2024 study of 3,640 Tang epitaphs finds that coming from one of the great old clans stopped helping a man's career after the late seventh century, while passing an examination began to help. His father's own rank went on mattering, above all for men who had not passed; among those who had, the study finds no such effect.
 
-**Song (960–1279).** The state scaled it up and made it impersonal. In 973, after complaints of favouritism, the emperor examined the finalists himself, and the palace examination became regular. He later told his courtiers why: degrees had once "mostly been taken by powerful families", and testing the men in person had ended the abuse. The test that year was in verse and rhymed prose. How the rhymes in the books drifted away from the way people spoke is told in this site's essay on how languages change. That is one answer to why an empire would want such a thing. Officials chosen by paper owe their place to the throne and not to a clan, and they can be replaced. Wang and Yang build their account of the system on this. It was still not the only door. In 1213, by John Chaffee's count (quoted here from Wang and Yang), 41% of the middle and lower administrative officials held the jinshi degree, while 53% had come in through a privilege for officials' relatives.
+**Song (960–1279).** The state scaled it up and made it impersonal. In 973, after complaints of favouritism, the emperor examined the finalists himself, and the palace examination became regular. He later told his courtiers why: degrees had once "mostly been taken by powerful families", and testing the men in person had ended the abuse. The test that year was in verse and rhymed prose. How the rhymes in the books drifted away from the way people spoke is told in this site's [[how-languages-change|essay on how languages change]]. That is one answer to why an empire would want such a thing. Officials chosen by paper owe their place to the throne and not to a clan, and they can be replaced. Wang and Yang build their account of the system on this. It was still not the only door. In 1213, by John Chaffee's count (quoted here from Wang and Yang), 41% of the middle and lower administrative officials held the jinshi degree, while 53% had come in through a privilege for officials' relatives.
 
 **Yuan (1271–1368).** The Mongol rulers did without it for decades and brought it back by an edict of 1313, with one list of passes for Mongols and other non-Chinese groups and another for the northern and southern Chinese.
 
@@ -428,7 +428,7 @@ If office was strongly concentrated in certain families (0.9), checking ten rela
 
 **Later data.** Carol Shiue followed seven clans in Tongcheng county between 1300 and 1900, using their genealogies. About 7% of jinshi's sons became jinshi too, some 35 times the share of jinshi in that population. But the sample has only 19 jinshi. Split by birth date, the figure is 18% before 1780 and zero after, so the multiple is very rough. Yet almost two in three sons of jinshi fell out of the top 2%. On the whole, a father's advantage in rank was cut in about half in one generation. And even among men who had passed, from the Song to the Qing, Wang and Yang find that those whose fathers held office finished in the top three more often: 2.14% against 1.38%.
 
-The word *mobility* hides two questions: did new people get in, and did everyone have a similar chance? The evidence says yes to the first and no to the second. How income passes between generations today is the subject of this site's essay on why the rich get richer. {.take}
+The word *mobility* hides two questions: did new people get in, and did everyone have a similar chance? The evidence says yes to the first and no to the second. How income passes between generations today is the subject of this site's [[why-the-rich-get-richer|essay on why the rich get richer]]. {.take}
 
 ## Why Was the Exam Abolished in 1905, and Did Britain Copy It? {#ch10}
 
@@ -479,7 +479,7 @@ The rules are well known. How many sat, how good the winners were and what the s
 
 - **How closed the elite was.** Recent work uses genealogies and epitaphs and not only degree lists, but each source covers certain regions and certain families. {#d1}
 - **Whether mobility fell from the Ming to the Qing.** Ho's figures say so. Shiue finds it rising from the seventeenth century in one county. The measures differ, and one county is not China. {#d2}
-- **How much 1905 contributed to the fall of the Qing in 1911–12.** Bai and Jia find a link; the dynasty also had other troubles, which this site's essay on why dynasties rise and fall goes through. {#d3}
+- **How much 1905 contributed to the fall of the Qing in 1911–12.** Bai and Jia find a link; the dynasty also had other troubles, which this site's [[why-dynasties-cycle|essay on why dynasties rise and fall]] goes through. {#d3}
 
 ### Claimed, with too little evidence {#h.claim .sub3}
 

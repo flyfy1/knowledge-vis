@@ -1,6 +1,18 @@
 {
   "slug": "how-the-keju-selected-officials",
   "kind": "essay",
+  "created": "2026-12-23",
+  "category": "history",
+  "subtopic": "states",
+  "stage": "senior",
+  "status": "live",
+  "path": "history/states/how-the-keju-selected-officials/",
+  "tags": [
+    { "zh": "中国历史", "en": "Chinese History" },
+    { "zh": "科举", "en": "Imperial Examination" },
+    { "zh": "社会流动", "en": "Social Mobility" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": [
     "models.js",

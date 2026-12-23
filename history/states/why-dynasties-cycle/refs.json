@@ -33,6 +33,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch4.p3",
+   "to": "how-the-keju-selected-officials",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch4.p6",
    "to": "how-small-choices-become-big-patterns",
    "anchor": "ch2"
@@ -105,6 +110,15 @@
     {
      "from": "ch1",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-the-keju-selected-officials",
+   "links": [
+    {
+     "from": "ch11",
+     "to": null
     }
    ]
   },

@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1687,
-    "edges": 2958,
+    "nodes": 1693,
+    "edges": 2968,
     "trails": 14,
     "questions": 124,
-    "fragments": 344
+    "fragments": 345
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -8043,6 +8043,69 @@
         "cyp-drug-interactions",
         "antibiotics-vs-viruses-trials",
         "pharmacology-frontier"
+      ]
+    },
+    {
+      "concept": "imperial-examination-system",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "eight-legged-essay",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "eight-legged-essay",
+      "page": "when-buyers-cant-see-quality",
+      "taughtBy": [
+        "certainty-equivalent-insurance",
+        "lemons-market",
+        "insurance-death-spiral",
+        "deductible-screening",
+        "signaling",
+        "moral-hazard",
+        "credit-rationing",
+        "credit-score",
+        "information-pricing-frontier"
+      ]
+    },
+    {
+      "concept": "keju-social-mobility",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
       ]
     },
     {
@@ -19912,10 +19975,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3678564,
+  "sizeBytes": 3690262,
   "questionsBytes": 173006,
-  "combinedBytes": 3851570,
-  "indexBytes": 67770,
+  "combinedBytes": 3863268,
+  "indexBytes": 67996,
   "chunkBytes": {
     "math.nodes": 67070,
     "math.edges": 206869,
@@ -19930,7 +19993,7 @@
     "systems.edges": 130665,
     "systems.questions": 21577,
     "measurement.nodes": 61837,
-    "measurement.edges": 217146,
+    "measurement.edges": 218675,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 98094,
@@ -19944,8 +20007,8 @@
     "computing.nodes": 510579,
     "computing.edges": 480610,
     "computing.questions": 2766,
-    "society.nodes": 338410,
-    "society.edges": 492113,
+    "society.nodes": 343575,
+    "society.edges": 497103,
     "society.questions": 3743,
     "tech.nodes": 64372,
     "tech.edges": 118222,
@@ -19960,7 +20023,7 @@
     "titles.zh.life": 7023,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24616,
-    "titles.zh.society": 14562,
+    "titles.zh.society": 14701,
     "titles.zh.tech": 3134,
     "titles.en.math": 3191,
     "titles.en.waves": 3826,
@@ -19971,7 +20034,7 @@
     "titles.en.life": 8497,
     "titles.en.earth": 3498,
     "titles.en.computing": 27221,
-    "titles.en.society": 17072,
+    "titles.en.society": 17260,
     "titles.en.tech": 3710
   },
   "titleBytes": {
@@ -19984,7 +20047,7 @@
     "titles.zh.life": 7023,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24616,
-    "titles.zh.society": 14562,
+    "titles.zh.society": 14701,
     "titles.zh.tech": 3134,
     "titles.en.math": 3191,
     "titles.en.waves": 3826,
@@ -19995,12 +20058,12 @@
     "titles.en.life": 8497,
     "titles.en.earth": 3498,
     "titles.en.computing": 27221,
-    "titles.en.society": 17072,
+    "titles.en.society": 17260,
     "titles.en.tech": 3710
   },
   "largestTitles": [
     "titles.en.computing",
     27221
   ],
-  "upfrontBytes": 94991
+  "upfrontBytes": 95217
 }

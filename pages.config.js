@@ -372,6 +372,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-ocean-currents-work",
   "how-rockets-reach-orbit",
   "why-strangers-cooperate",
+  "how-the-keju-selected-officials",
   "scarcity-moves"
 ];
 
@@ -2900,6 +2901,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一千多年里，多出来的粮食几乎都变成了更多的人，普通人的收入原地不动；1760 年以后的英国第一次走出了这个循环。为什么是英国，为什么是那时？这篇文章从马尔萨斯陷阱和大分流的数据讲起，依次摆出几种主要解释：Allen 的高工资与廉价煤，North、Weingast 以及 Acemoglu、Robinson 的制度，Mokyr 的工业启蒙，Pomeranz 的煤与殖民地，Clark 的《告别施舍》，再拿江南做对照；然后看蒸汽机的效率怎样一点点磨出来、起步为什么那么慢、工人的日子是变好还是变坏，以及每种解释各自解释不了什么。四个可以动手的模型，七张示意图。", en: "For more than a thousand years, extra food mostly turned into extra people and ordinary incomes stayed where they were; after 1760 Britain became the first place to break out of that loop. Why Britain, and why then? Starting from the Malthusian trap and the data on the Great Divergence, this essay sets out the main explanations in turn: Allen's high wages and cheap coal, the institutions of North and Weingast and of Acemoglu and Robinson, Mokyr's Industrial Enlightenment, Pomeranz's coal and colonies, and Clark's A Farewell to Alms, with the Yangzi delta as the comparison. Then it looks at how the steam engine's efficiency was ground out step by step, why the take-off was so slow, whether workers' lives got better or worse, and what each explanation cannot explain. Four hands-on models and seven diagrams." },
     tags: [{ zh: "工业革命", en: "Industrial Revolution" }, { zh: "经济史", en: "Economic History" }, { zh: "大分流", en: "Great Divergence" }, { zh: "蒸汽机", en: "Steam Engine" }, { zh: "长文", en: "Long-form Essay" }],
     category: "history", subtopic: "economy", stage: "senior", status: "live", path: "history/economy/why-the-industrial-revolution-started-in-britain/", created: "2026-12-10"
+  },
+  {
+    slug: "how-the-keju-selected-officials",
+    title: { zh: "科举制度：考试流程、录取率和谁考得上", en: "The Chinese Imperial Examination (Keju): How It Worked and Who Passed" },
+    desc: { zh: "科举一共要考几级？秀才、举人、贡士、进士各是什么？录取率到底是百分之几？讲清每个数字的分母，再看糊名誊录、分省名额、八股文、作弊、花费，以及寒门究竟上去了多少。五个可以动手的模型，十张示意图。", en: "How China's imperial examination worked, stage by stage: who could sit it, real pass rates and what they count, cheating, the eight-legged essay, and who rose." },
+    tags: [{ zh: "中国历史", en: "Chinese History" }, { zh: "科举", en: "Imperial Examination" }, { zh: "社会流动", en: "Social Mobility" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "history", subtopic: "states", stage: "senior", status: "live", path: "history/states/how-the-keju-selected-officials/", created: "2026-12-23"
   },
   {
     slug: "why-dynasties-cycle",

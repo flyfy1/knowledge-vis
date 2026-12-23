@@ -1327,6 +1327,14 @@ chapters.push(
   ['公共品博弈', 'public goods game', COOP + '#ch6'],
   ['利他惩罚', 'altruistic punishment', COOP + '#ch7'],
 );
+// how-the-keju-selected-officials (2026-12-23, history/states).
+const KEJU = 'history/states/how-the-keju-selected-officials/';
+chapters.push(
+  ['科举', 'imperial examination', KEJU + '#ch1'],
+  ['糊名', 'anonymous marking', KEJU + '#ch4'],
+  ['南北卷', 'regional exam quotas', KEJU + '#ch6'],
+  ['八股文', 'eight-legged essay', KEJU + '#ch7'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
