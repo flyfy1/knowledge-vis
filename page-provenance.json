@@ -424,7 +424,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-vowel-space-20261108",
       "kind": "original",
-      "sourceRevision": "d58c2b87c925f0a7c132593f4f03915220f1616e",
+      "sourceRevision": "981b43c5901c00d955246a2ebe20bcff866c6758",
       "scope": {
         "zh": "整课从零编写：基频与共振峰、F1–F2 元音平面、三组说话人与说话人归一化",
         "en": "Whole lesson written from scratch: F0 and formants, the F1–F2 vowel plane, three speaker groups and speaker normalisation"
@@ -432,7 +432,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); independently reviewed 2026-11-09 by a separate Claude Code session (same model), see specs/reviews/claude-pages-review-20261109.md; cross-model review pending",
       "path": "language/phonology/vowel-space/index.html",
       "originalSourceRevision": "0b10e5531f5804abfccf9a7e52904693c7ee0e81",
-      "previousSourceRevision": "3e819da0362a4b5c232d1ba53b7a514ae03132b7"
+      "previousSourceRevision": "d58c2b87c925f0a7c132593f4f03915220f1616e"
     },
     "population-ecology": {
       "developer": "Codex",
@@ -3209,8 +3209,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-some-countries-got-rich-20261202",
       "kind": "original",
-      "sourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074",
-      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "5aa906ce07e5672c176c6e996b8d238ec82b41d7",
+      "previousSourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074",
       "scope": {
         "zh": "整篇长文从零编写：增长率的复利、生产函数与边际回报递减、索洛模型与稳态、条件收敛、增长核算与 TFP、想法的非竞争性与内生增长、学习曲线与光伏、东亚和中国的追赶与中等收入陷阱、AI 的任务模型与哈尔滕定理、J 曲线与最早的证据、2026 年 11 月的前沿、读到“生产率要起飞了”时问的五个问题",
         "en": "Whole essay written from scratch: compounding growth rates, the production function and diminishing returns, the Solow model and the steady state, conditional convergence, growth accounting and TFP, non-rival ideas and endogenous growth, learning curves and solar power, East Asian and Chinese catch-up and the middle-income trap, the AI task model and Hulten's theorem, the J-curve and the earliest evidence, the frontier in November 2026, five questions to ask when productivity is said to be about to take off"
@@ -3344,8 +3344,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-a-few-firms-win-20261202",
       "kind": "original",
-      "sourceRevision": "8e0a110d6d1d316589d2a007f8834b34dfc97866",
-      "previousSourceRevision": "bc22e841454c67292b6ee389f29b2b87b3e0308a",
+      "sourceRevision": "5aa906ce07e5672c176c6e996b8d238ec82b41d7",
+      "previousSourceRevision": "8e0a110d6d1d316589d2a007f8834b34dfc97866",
       "scope": {
         "zh": "整篇长文从零编写：定价权：卖家为什么故意少卖；成本结构决定市场能容下几家；几家之间：数量竞争、价格竞争和差异化；进入：一个市场能养活几家；网络效应：用的人越多越值钱；两个标准的赛跑：小事件决定大结果；双边平台：为什么一边免费；数据与学习：越用越好，就会越来越大吗；捆绑、纵向一体化与自我优待；赢家通吃不是必然；怎么测量市场势力；前沿在哪：AI 这一摞生意；读懂一条反垄断新闻",
         "en": "Whole essay written from scratch: Pricing Power: Why a Seller Holds Back Output; Cost Structure Sets How Many Firms Fit; Among a Few Firms: Quantity, Price, and Differentiation; Entry: How Many Firms a Market Can Support; Network Effects: More Valuable as More People Use It; Two Standards Racing: Small Events Decide Big Outcomes; Two-Sided Platforms: Why One Side Is Free; Data and Learning: Does Getting Better Always Make You Bigger?; Tying, Vertical Integration, and Self-Preferencing; Winner-Take-All Is Not Inevitable; How Market Power Is Measured; Where the Frontier Is: The AI Stack; How to Read an Antitrust Headline"
@@ -3494,8 +3494,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-we-forget-20261202",
       "kind": "original",
-      "sourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0",
-      "previousSourceRevision": "d999547106b14e69fd0b2d1847661837d80ff7dc",
+      "sourceRevision": "981b43c5901c00d955246a2ebe20bcff866c6758",
+      "previousSourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0",
       "scope": {
         "zh": "整篇长文从零编写：遗忘的形状；一条条都是指数，平均起来却不是；同样复习四次，分开比挤在一起好；隔多久最好，看你要记多久；越复习，间隔越长；记得越牢，复习越多；考自己，比再读一遍有用；觉得会了，不等于记住了；这些结论各有多可靠；下次要记住什么，先问三个问题",
         "en": "Whole essay written from scratch: The Shape of Forgetting; Each Memory Decays Exponentially, but the Average Does Not; Four Reviews Spaced Out Beat Four Crammed Together; How Long to Wait Depends on How Long You Need to Remember; Reviews Get Spaced Further Apart; The More You Remember, the More You Review; Testing Yourself Works Better Than Rereading; Feeling That You Know It Is Not the Same as Remembering It; How Reliable Each Conclusion Is; Before You Study Next Time, Ask Three Questions"
@@ -3599,8 +3599,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-housing-costs-so-much-20261202",
       "kind": "original",
-      "sourceRevision": "04844b96a869659a0a68f9056e6d6f829ba29c72",
-      "previousSourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
+      "sourceRevision": "b1304fb8379129e2ebf9773e9430708f2beb1be0",
+      "previousSourceRevision": "04844b96a869659a0a68f9056e6d6f829ba29c72",
       "scope": {
         "zh": "整篇长文从零编写：房价是地价加造价；供给能不能跟上；买和租怎么比：使用成本与租售比；利率和信贷怎样推房价；人口与结构：需求从哪来；房子同时是住处和资产；前沿在哪（2026 年 12 月）；读一条房价新闻时问的五件事",
         "en": "Whole essay written from scratch: House price = land + construction; Can supply keep up?; Buying vs renting: user cost and the price-to-rent ratio; How interest rates and credit push house prices; Population and structure: where demand comes from; A house is both a home and an asset; Where the frontier lies (December 2026); Five questions to ask when reading a house-price story"
@@ -3614,8 +3614,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-small-choices-become-big-patterns-20261202",
       "kind": "original",
-      "sourceRevision": "73e95831e709ac6f479cef73f025c2661e769478",
-      "previousSourceRevision": "d96ce39544674d6f8fe38fd792aa07e1b666dd85",
+      "sourceRevision": "5aa906ce07e5672c176c6e996b8d238ec82b41d7",
+      "previousSourceRevision": "73e95831e709ac6f479cef73f025c2661e769478",
       "scope": {
         "zh": "整篇长文从零编写：稍微偏好一点，就分成两片；多少人先做我才跟：阈值与雪崩；六个人就能连到任何人；少数节点连着大多数：枢纽从哪来；你的朋友比你朋友多；东西在网络上怎么传；前沿在哪（2026 年 12 月）：在几千万人身上做实验；收尾：看到“爆红”和“突然”，问三件事",
         "en": "Whole essay written from scratch: A slight preference is enough to split the city in two; How many must go first before I follow: thresholds and cascades; Six people to anyone; A few nodes link to most: where hubs come from; Your friends have more friends than you; How things spread on a network; Where the frontier is (December 2026): experiments on tens of millions of people; Wrap-up: when something goes viral or suddenly tips, ask three questions"
@@ -3644,8 +3644,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-a-few-words-do-most-of-the-work-20261202",
       "kind": "original",
-      "sourceRevision": "81cf137c6e5097c55c010dd24d99d2ed9767b4dc",
-      "previousSourceRevision": "2450f3665cc94a2b4657c226cb43c649b2a72d01",
+      "sourceRevision": "981b43c5901c00d955246a2ebe20bcff866c6758",
+      "previousSourceRevision": "81cf137c6e5097c55c010dd24d99d2ed9767b4dc",
       "scope": {
         "zh": "整篇长文从零编写：第二名是第一名的一半；读得越多，新词来得越慢；常用的词为什么短；一句话里有多少是多余的；猴子打字也有齐夫律：什么解释才算解释；从词到词元：模型怎么切；前沿在哪（2026 年 12 月）：每秒多少比特，每字多少比特；收尾：看到一条直线，问三件事",
         "en": "Whole essay written from scratch: The second word is half the first; The more you read, the slower new words come; Why common words are short; How much of a sentence is redundant; Monkey typing also gives Zipf's law: what counts as an explanation; From words to tokens: how models cut text; Where the frontier is (December 2026): bits per second, bits per character; Closing: when you see a straight line, ask three questions"
@@ -3674,8 +3674,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-weather-is-forecast-20261202",
       "kind": "original",
-      "sourceRevision": "b44f18b59e51f52ae5a0f364c034febebff53ca4",
-      "previousSourceRevision": "73a5e1219b22ecde35940f49e4d17e308bd56bbf",
+      "sourceRevision": "201d6edad19053cd1e5bf51820e02138a3de941f",
+      "previousSourceRevision": "b44f18b59e51f52ae5a0f364c034febebff53ca4",
       "scope": {
         "zh": "整篇长文从零编写：风为什么绕着低压转；冷暖空气相遇的地方；把大气切成格子往前算；今天的天气到底是什么样：把观测揉进模型；差之毫厘：可预报的期限；算五十遍：集合预报与「降水概率 70%」；台风的能量从哪来；前沿在哪（2026 年 12 月）：机器学习预报模型和传统模型",
         "en": "Whole essay written from scratch: Why wind circles a low; Where warm and cold air meet; Cutting the atmosphere into grid cells and stepping it forward; What the weather is right now: blending observations into the model; Small errors, large differences: the predictability limit; Running fifty times: ensemble forecasts and “70% chance of rain”; Where a typhoon gets its energy; Where the frontier is (December 2026): machine-learning weather models and traditional ones"
@@ -3809,8 +3809,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-children-learn-to-talk-20261210",
       "kind": "original",
-      "sourceRevision": "638ccdf55f221d468bc686b0c0aeb95a692bf52e",
-      "previousSourceRevision": "26c0eb14f89c7478475e19105fc0851055373eed",
+      "sourceRevision": "981b43c5901c00d955246a2ebe20bcff866c6758",
+      "previousSourceRevision": "638ccdf55f221d468bc686b0c0aeb95a692bf52e",
       "scope": {
         "zh": "整篇长文从零编写：一串没有空格的声音；先收窄，再精通；第一个词到词汇爆发；差别有多大才算正常；听到多少话，重要吗；两种语言一起学；学汉语的孩子；窗口什么时候关；哪些说法站住了；前沿在哪；在家里这意味着什么",
         "en": "Whole essay written from scratch: A Stream of Sound with No Spaces; Narrowing First, Then Mastery; From First Word to Word Spurt; How Much Variation Is Normal?; Does the Amount of Talk Matter?; Learning Two Languages at Once; Children Learning Chinese; When Does the Window Close?; Which Claims Held Up; Where Is the Frontier?; What This Means at Home"
@@ -4263,8 +4263,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-planes-fly-20261222",
       "kind": "original",
-      "sourceRevision": "5d00cfe7d79dfbdd250c813d0d53072661453e8c",
-      "previousSourceRevision": "2b9024342e30924334ce588a2adc1a09818a0087",
+      "sourceRevision": "201d6edad19053cd1e5bf51820e02138a3de941f",
+      "previousSourceRevision": "5d00cfe7d79dfbdd250c813d0d53072661453e8c",
       "scope": {
         "zh": "整篇长文从零编写：机翼上面的空气为什么更快？常见解释错在哪；升力是怎么产生的：压强差，还是把空气往下推？；是什么让上表面的空气更快？；飞机为什么会失速？；飞机的阻力从哪来？；机翼为什么要做得又细又长？；发动机全停了，飞机还能飞多远？；喷气发动机的推力从哪来？；飞机能飞多远？；未来的飞机会是什么样？（2026）；坐在窗边能看到什么？",
         "en": "Whole essay written from scratch: Why does air move faster over a wing? The usual answer is wrong; How do wings generate lift: pressure difference, or pushing air down?; What makes the air above a wing faster?; Why do planes stall?; What causes drag on an airplane?; Why are airplane wings long and thin?; How far can a plane glide without engines?; How do jet engines produce thrust?; How far can a plane fly on its fuel?; What will planes look like in the future? (2026); What can you see from a window seat?"
@@ -4698,7 +4698,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-water-cycle-20261223",
       "kind": "original",
-      "sourceRevision": "8e0a110d6d1d316589d2a007f8834b34dfc97866",
+      "sourceRevision": "9a99367e389f41dda96d2fa8f055b815be2f025e",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；“温度怎样影响水循环”一节取自原版（Claude Sonnet）的题目，重新编写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the section on temperature takes up a question of the earlier lesson (Claude Sonnet) and was rewritten"
@@ -4707,7 +4707,7 @@
       "path": "earth/climate/water-cycle/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "784ce65863c6d9ccd485fc031c749457b2543f6e"
+      "previousSourceRevision": "8e0a110d6d1d316589d2a007f8834b34dfc97866"
     },
     "seasons-orbit": {
       "developer": "Claude Code",
@@ -4743,8 +4743,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-farming-began-20261223",
       "kind": "original",
-      "sourceRevision": "73e95831e709ac6f479cef73f025c2661e769478",
-      "previousSourceRevision": "2da1a2e1736d3261ef66be929f926874166662fa",
+      "sourceRevision": "5aa906ce07e5672c176c6e996b8d238ec82b41d7",
+      "previousSourceRevision": "73e95831e709ac6f479cef73f025c2661e769478",
       "scope": {
         "zh": "整篇长文从零编写：人类什么时候开始种地，我们又怎么知道？；种地比采集更轻松吗？；是气候变化让人开始种地的吗？；野草是怎么变成庄稼的？；为什么只有少数动植物被驯化？；水稻起源于哪里，农业又在哪些地方独立出现？；农业是不是一个错误：它让人更不健康了吗？；既然不一定更好，为什么不回头？；农业是怎么传开的：人走过去，还是主意传过去？；新石器革命的原因：五种解释，各差哪一块？；还有什么没有答案？",
         "en": "Whole essay written from scratch: When Did Humans Start Farming, and How Do We Know?; Was Farming Easier Than Hunting and Gathering?; Did Climate Change Cause Farming?; How Did Wild Plants Become Crops?; Why Were So Few Plants and Animals Domesticated?; Where Did Farming Begin, and Where Does Rice Come From?; Was Agriculture a Mistake? Did Farming Make People Less Healthy?; Why Didn't People Go Back to Foraging?; How Did Farming Spread: Did Farmers Move, or Ideas?; What Caused the Neolithic Revolution? Five Explanations; What Do We Still Not Know About the Origins of Agriculture?"
@@ -4818,8 +4818,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-ocean-currents-work-20261223",
       "kind": "original",
-      "sourceRevision": "b44f18b59e51f52ae5a0f364c034febebff53ca4",
-      "previousSourceRevision": "fa5193b26c135abe7e0aa97437ccb605bf94ec22",
+      "sourceRevision": "201d6edad19053cd1e5bf51820e02138a3de941f",
+      "previousSourceRevision": "b44f18b59e51f52ae5a0f364c034febebff53ca4",
       "scope": {
         "zh": "整篇长文从零编写：洋流是怎么形成的？风往前推，水却往旁边走；大洋里为什么有五个大圈？；黑潮和湾流为什么又窄又急？；冷而咸的水为什么会往下沉？；海水走一圈要多久？湾流让欧洲变暖了吗？；上升流为什么能养出大渔场？；正常年份的太平洋是什么样？；厄尔尼诺是什么意思，和拉尼娜有什么区别？；北大西洋的环流会不会突然停下？；前沿：洋流和厄尔尼诺，还有哪些没弄清？；怎么看懂“今年有厄尔尼诺”的新闻？",
         "en": "Whole essay written from scratch: What causes ocean currents? The wind pushes, and the water goes sideways; Why does the ocean have five great circles?; Why are the Gulf Stream and the Kuroshio so narrow and fast?; Why does cold, salty water sink?; How long does the ocean conveyor take, and does the Gulf Stream warm Europe?; Why does upwelling make great fishing grounds?; What does the Pacific look like in a normal year?; What is El Niño, and how is it different from La Niña?; Could the Atlantic circulation suddenly stop?; The frontier: what is still unknown about currents and El Niño?; How do you read a headline that says “El Niño is here”?"
@@ -4968,8 +4968,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-projects-run-late-20261223",
       "kind": "original",
-      "sourceRevision": "0ebb193467fa840faf13184c90ba46642b2839e7",
-      "previousSourceRevision": "731d53ceeea461614611faf37b48357710209eb5",
+      "sourceRevision": "b1304fb8379129e2ebf9773e9430708f2beb1be0",
+      "previousSourceRevision": "0ebb193467fa840faf13184c90ba46642b2839e7",
       "scope": {
         "zh": "整篇长文从零编写：估计都很公道，为什么加起来还是晚？；为什么一个团队晚了，所有人都要等？；什么是关键路径？它为什么会变？；什么是规划谬误？人估时间到底偏多少？；一天的活，为什么要等一星期？；项目超期超支有多常见？多少项目会失败？；是估错了，还是故意报低？；给延期的项目加人，会更晚吗？；哪些办法真的有用？参考类预测和小步交付；还有哪些事情没有弄清楚？；下一次做计划，可以怎么做？",
         "en": "Whole essay written from scratch: Why do projects take longer than planned, even with fair estimates?; Why does one late team hold up everyone?; What is the critical path, and why does it move?; What is the planning fallacy, and how far off are people?; Why does a one-day job take a week when another team does it?; How often do projects overrun, and what share of projects fail?; Are the estimates mistakes, or lies?; Does adding people to a late project make it later?; What actually helps? Reference class forecasting and smaller steps; What is still not known about project delays?; What can you do with your next plan?"
@@ -5103,7 +5103,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-logistic-growth-20261223",
       "kind": "original",
-      "sourceRevision": "0b8ccf0b52ffd7420282d3076d19fdc65528d587",
+      "sourceRevision": "5aa906ce07e5672c176c6e996b8d238ec82b41d7",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；S 形与 J 形对照表、算例、阶段表和问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the comparison of S-curve and J-curve, the worked example, the table of phases and the questions are new, by claude-opus-5-6"
@@ -5112,7 +5112,7 @@
       "path": "biology/ecology/logistic-growth/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "e0135caff3c5e4b9c9693358370bbe743ce1b8bb"
+      "previousSourceRevision": "0b8ccf0b52ffd7420282d3076d19fdc65528d587"
     },
     "auction-basics": {
       "developer": "Claude Code",
@@ -5190,8 +5190,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-home-language-gets-lost-20261223",
       "kind": "original",
-      "sourceRevision": "0b8ccf0b52ffd7420282d3076d19fdc65528d587",
-      "previousSourceRevision": "2bb16349837d69c7024f016f2ed52ab62660057a",
+      "sourceRevision": "981b43c5901c00d955246a2ebe20bcff866c6758",
+      "previousSourceRevision": "0b8ccf0b52ffd7420282d3076d19fdc65528d587",
       "scope": {
         "zh": "整篇长文从零编写：母语真的会忘光吗？；为什么孩子听得懂，却不肯用它回答？；为什么一上学就变了？；几岁离开最容易丢？大人也会忘吗？；要听多少才够？“30%”有根据吗？；兄弟姐妹和朋友，为什么比父母更有影响？；三代人之间，一门语言会丢掉多少？；汉语方言、威尔士语、爱尔兰语：别处怎么样？；两种语言放在一起，一定有一种会赢吗？；什么做法被证明有用？；一个家可以做什么？",
         "en": "Whole essay written from scratch: Can you really forget your native language completely?; Why does my child understand but answer in the other language?; Why do children stop speaking it once school starts?; At what age is a first language easiest to lose? Do adults forget too?; How much exposure does a bilingual child need? Is \"30%\" real?; Why do siblings and friends matter so much?; How much of a heritage language is lost in three generations?; Why do languages die out? Chinese dialects, Welsh, Irish and Māori; When two languages compete, must one of them win?; What has been shown to help children keep a home language?; How can a family keep a home language?"
@@ -5310,8 +5310,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-tap-water-reaches-you-20261224",
       "kind": "original",
-      "sourceRevision": "8e0a110d6d1d316589d2a007f8834b34dfc97866",
-      "previousSourceRevision": "fdc11c3c44821406a518db3baee3dda13b62ac53",
+      "sourceRevision": "9a99367e389f41dda96d2fa8f055b815be2f025e",
+      "previousSourceRevision": "8e0a110d6d1d316589d2a007f8834b34dfc97866",
       "scope": {
         "zh": "整篇长文从零编写：自来水从哪里来？；浑水放着，为什么不会自己变清？；砂粒之间的缝那么大，怎么拦得住细菌？；自来水怎么消毒？要加多少氯？；自来水为什么有氯味？；水塔有什么用？高楼怎么供水？；水管为什么会漏，为什么会“砰”地响？；从水厂到水龙头，还会出什么问题？；自来水能直接喝吗？；供水的前沿在哪里？；水发白、发黄、有味，怎么办？",
         "en": "Whole essay written from scratch: Where does tap water come from?; Why doesn’t muddy water clear by itself?; How can sand catch things smaller than its gaps?; How is drinking water disinfected, and how much chlorine is needed?; Why does tap water smell like chlorine?; How do water towers work, and how does water reach tall buildings?; Why do water pipes leak, and why do they bang?; What can go wrong between the plant and the tap?; Is tap water safe to drink?; What is new in water supply?; Why is my tap water cloudy, brown or smelly, and what should I do?"
@@ -5480,7 +5480,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-food-web-20261224",
       "kind": "original",
-      "sourceRevision": "318de8f16a58487c27c680b8f42c4b53e65c2d3f",
+      "sourceRevision": "9a99367e389f41dda96d2fa8f055b815be2f025e",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；食物链与食物网的区别、营养级表、能量算例、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the comparison of chain and web, the table of trophic levels, the energy example and the questions are new, by claude-opus-5-6"
@@ -5488,7 +5488,8 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (5be143ece157f0560b0f4a2ef5c98e4ce3bfc8ab, variants/claude-code/food-web/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a comparison of food chain and food web, a table of trophic levels, an energy example and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
       "path": "biology/ecology/food-web/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)",
+      "previousSourceRevision": "318de8f16a58487c27c680b8f42c4b53e65c2d3f"
     },
     "isomers": {
       "developer": "Claude Code",
@@ -5653,7 +5654,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-fluids-flow-20261223",
       "kind": "original",
-      "sourceRevision": "f05358f7c3fa30eae991ff6726e1eb33cc90e85e",
+      "sourceRevision": "201d6edad19053cd1e5bf51820e02138a3de941f",
       "previousSourceRevision": "f05358f7c3fa30eae991ff6726e1eb33cc90e85e",
       "scope": {
         "zh": "整篇长文从零编写：黏度是什么？蜂蜜为什么流得慢；为什么捏住水管，水就喷得更快；伯努利原理怎么理解？为什么流得快的地方压强低；伯努利原理的三个常见误用；管子细一半，流量为什么只剩十六分之一；层流和湍流的区别：雷诺数是什么；卡门涡街：障碍物后面为什么会甩出漩涡；阻力是怎么来的？雨滴为什么砸不伤人；边界层是什么？高尔夫球为什么有小坑；湍流：哪些已经知道，哪些还不知道（2026）；回家就能看的几件事",
@@ -5668,7 +5669,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-cities-grow-20261224",
       "kind": "original",
-      "sourceRevision": "fe1b8ded853f754198b0bd886d14f6785ba85984",
+      "sourceRevision": "b1304fb8379129e2ebf9773e9430708f2beb1be0",
       "previousSourceRevision": "fe1b8ded853f754198b0bd886d14f6785ba85984",
       "scope": {
         "zh": "整篇长文从零编写：多大才算城市？；人为什么要挤在一起？；大城市的人为什么挣得多？；城市大一倍，产出多不止一倍？；为什么总有一座最大、许多很小？；好处这么多，为什么不都搬进一座城？；多修路，为什么还是堵？；收拥堵费有用吗？；为什么会莫名其妙地堵车？；城市会缩小吗？在家上班以后呢？（2026）；读一条关于城市的新闻：六个问题",
@@ -5683,7 +5684,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-where-wastewater-goes-20261224",
       "kind": "original",
-      "sourceRevision": "0c521eedd5545f31d7066c792dd330afbac8481a",
+      "sourceRevision": "9a99367e389f41dda96d2fa8f055b815be2f025e",
       "previousSourceRevision": "0c521eedd5545f31d7066c792dd330afbac8481a",
       "scope": {
         "zh": "整篇长文从零编写：马桶冲下去的水去哪了？；下水道为什么不臭，又为什么不堵？；下大雨时，污水为什么会溢出来？；污水进了处理厂，先做什么？；活性污泥是什么？；为什么要一直吹气，又为什么要除氮除磷？；污水直接排进河里会怎样？；污泥去哪了，处理过的水能再用吗？；化粪池是什么原理？没有下水道的地方怎么办？；从污水里怎么看出疫情？；湿巾能冲马桶吗？哪些东西不能冲？",
@@ -5698,7 +5699,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-learning-a-language-is-hard-20261224",
       "kind": "original",
-      "sourceRevision": "c863958cd8fe938e13542232cbac453781c97f74",
+      "sourceRevision": "981b43c5901c00d955246a2ebe20bcff866c6758",
       "previousSourceRevision": "c863958cd8fe938e13542232cbac453781c97f74",
       "scope": {
         "zh": "整篇长文从零编写：学会一门外语要多少小时？；为什么有些音我就是听不出来？；口音改得掉吗？成年人还能把耳朵练回来吗？；几岁学外语最好？过了年龄就学不会吗？；多少词汇量才能看懂英文？；怎么背单词才不会忘？；语法要专门学，还是多听就会？；为什么看得懂，却说不出口？；为什么学到中级就不进步了？；用 App 或和 AI 聊天能学会外语吗？；给自己排一年的计划",
@@ -5713,7 +5714,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-inventions-spread-slowly-20261224",
       "kind": "original",
-      "sourceRevision": "138431ad06de13b253809505fdc368c8833d7a75",
+      "sourceRevision": "5aa906ce07e5672c176c6e996b8d238ec82b41d7",
       "previousSourceRevision": "138431ad06de13b253809505fdc368c8833d7a75",
       "scope": {
         "zh": "整篇长文从零编写：一样发明要多久才普及？；大家都听说了，为什么还不用？；对谁划算？；中国有活字，为什么还刻木板？；为什么要等它便宜？；它还缺什么才能用？；装上电动机，工厂为什么没有变快？；非得大家一起用才行吗？；S 形曲线能预测未来吗？；新技术普及得越来越快吗？；电脑和 AI 也会这样吗？",
