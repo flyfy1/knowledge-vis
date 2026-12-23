@@ -841,11 +841,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "sound-waves",
-  "original": "sound-waves",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "taylor-series",
   "original": "taylor-series",
   "model": "claude-opus-5-5"

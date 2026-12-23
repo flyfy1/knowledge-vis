@@ -5,17 +5,42 @@
   {
    "from": "s0e",
    "to": "sound-vibration",
+   "anchor": "step0"
+  },
+  {
+   "from": "s1e",
+   "to": "sound-vibration",
+   "anchor": "step2"
+  },
+  {
+   "from": "bdp",
+   "to": "how-we-see-inside-the-body",
+   "anchor": null
+  },
+  {
+   "from": "wlp",
+   "to": "doppler-effect",
    "anchor": "step1"
   },
   {
-   "from": "s2e",
+   "from": "s3e",
+   "to": "sound-vibration",
+   "anchor": "step1"
+  },
+  {
+   "from": "s8e",
    "to": "standing-wave",
    "anchor": "step0"
   },
   {
-   "from": "s2e",
+   "from": "s8e",
    "to": "interference",
    "anchor": "step1"
+  },
+  {
+   "from": "fa2",
+   "to": "seismic-waves",
+   "anchor": null
   }
  ],
  "backlinks": [

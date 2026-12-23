@@ -1,5 +1,5 @@
 'use strict';
-// Sound-waves lesson model (Claude Code edition). Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Sound-waves lesson model Author: Claude Code (claude-opus-5-5), 2026-11-09; beats added 2026-12-23 (claude-opus-5-6).
 // Every curve, marker and readout on the page is computed here; tests/core.cjs pins the claims.
 // Model: one-dimensional, lossless, linear sound wave in a uniform medium with constant speed.
 (function (root) {
@@ -76,7 +76,12 @@
   function pulseDistance(t, d, Tc) { const v = vAir(Tc), tw = d / v; if (t <= 0) return 0; if (t <= tw) return v * t; if (t <= 2 * tw) return 2 * d - v * t; return 0; }
   const QUIZ = { Tc: 15, dt: 0.6 };
 
-  const API = { P0, RHO_AIR, SLOW, DRAW_AMP, ECHO_GAP, vAir, MEDIA, wavelength, period, displacement, pressure, compressions, pressureFrom, realDisplacement,
+  // Beats: two unit tones added; the envelope is 2|cos(π(f1 − f2)t)|, so the loudness peaks |f1 − f2| times a second.
+  const beatSum = (a, b, t) => Math.sin(2 * Math.PI * a * t) + Math.sin(2 * Math.PI * b * t);
+  const beatEnv = (a, b, t) => 2 * Math.abs(Math.cos(Math.PI * (a - b) * t));
+  const beatFreq = (a, b) => Math.abs(a - b);
+
+  const API = { beatSum, beatEnv, beatFreq, P0, RHO_AIR, SLOW, DRAW_AMP, ECHO_GAP, vAir, MEDIA, wavelength, period, displacement, pressure, compressions, pressureFrom, realDisplacement,
     micPressure, crestTimes, nearestNote, prms, levelOf, levelAt, harmonicWave, repeatPeriod, peakOf, PRESETS, gcd,
     echoDelay, distanceFromDelay, minEchoDistance, pulseDistance, QUIZ };
   if (typeof module !== 'undefined' && module.exports) module.exports = API;

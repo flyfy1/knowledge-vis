@@ -1,10 +1,10 @@
 'use strict';
-// Sound-waves (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Sound-waves core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const zh = STRINGS.zh, en = STRINGS.en, both = k => zh[k] + ' || ' + en[k];
@@ -123,6 +123,13 @@ for (let Tc = -10; Tc <= 40; Tc++) {
 ok(M.vAir(40) / M.vAir(-10) < 1.1, 'speed changes by less than 10% over the slider');
 const qd = M.distanceFromDelay(0.6, 15);
 near(qd, 102.1, 0.05, 'quiz answer'); ok(new Set([fmt(2 * qd, 0), fmt(qd / 2, 0), fmt(qd, 0)]).size === 3, 'quiz options distinct');
+// ---- added at this address: worked numbers, wavelength table, thunder, beats ----
+ok(both('wc2').includes('0.78 m') && fmt(343 / 440, 2) === '0.78' && fmt(1480 / 440, 1) === '3.4' && both('wc3').includes('3.4 m'), '440 Hz worked example');
+{ const v = [343, 1480, 5900], unit = s => (s.endsWith('cm') ? parseFloat(s) / 100 : parseFloat(s));
+  [20, 100, 440, 1000, 20000].forEach((f, r) => v.forEach((c, i) => { const cell = en['wl' + (r + 1) + 'bcd'[i]]; ok(Math.abs(unit(cell) / (c / f) - 1) < 0.02, `table ${f} Hz ${c} m/s: ${cell}`); })); }
+near(343 * 6, 2058, 1e-9, 'thunder 6 s'); near(1000 / 343, 3, 0.1, '3 s per km'); near(1609 / 343, 5, 0.35, '5 s per mile'); ok(2000 / 3e8 < 1e-5, 'light: under a hundred-thousandth of a second');
+for (let a = 400; a <= 480; a += 8) for (let b = 400; b <= 480; b += 7) for (let q = 0; q < 200; q++) { const tt = q * 0.0015; assert.ok(Math.abs(M.beatSum(a, b, tt)) <= M.beatEnv(a, b, tt) + 1e-9, 'the envelope bounds the sum'); if (a !== b) near(M.beatEnv(a, b, tt + 1 / M.beatFreq(a, b)), M.beatEnv(a, b, tt), 1e-9, 'envelope repeats |f1 − f2| times a second'); }
+ok(M.beatFreq(440, 447) === 7 && zh.s8hint.includes('7 次') && en.s8hint.includes('7 times'), 'default beat frequency');
 ok(M.QUIZ.Tc === 15 && M.QUIZ.dt === 0.6 && zh.quizPrompt.includes('15 ℃') && zh.quizPrompt.includes('0.6 s') && en.quizPrompt.includes('15 °C'), 'quiz prompt matches model');
 
 // ---- bilingual parity ----
@@ -131,7 +138,7 @@ assert.deepEqual(zk, ek, 'zh/en key sets match'); checks++;
 const ph = s => (s.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();
 for (const k of zk) { assert.equal(ph(zh[k]), ph(en[k]), 'placeholders for ' + k); checks++; }
 const NEUTRAL = new Set(['stripTitle', 's2line']);
-for (const k of zk) ok(NEUTRAL.has(k) || zh[k] !== en[k], 'zh text differs from en for ' + k);
+for (const k of zk) ok(NEUTRAL.has(k) || /^[a-z]{2}\d+[a-g]$/.test(k) || zh[k] !== en[k], 'zh text differs from en for ' + k);
 for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer names the model');
 ok(!/左图|右图/.test(Object.values(zh).join('')) && !/left plot|right plot|left panel|right panel/i.test(Object.values(en).join('')), 'no left/right picture references');
 
@@ -140,7 +147,7 @@ const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8'), app = fs.rea
 for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(zh[m[1]] !== undefined, 'missing key ' + m[1]);
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'/g)) ok(zh[m[1]] !== undefined, 'app key ' + m[1]);
 for (const id of ['f0', 'play0', 'quarter0', 'clear0', 'f1', 'f2', 'run2', 'r3s', 'L3', 'clear3', 'pPure', 'pOdd', 'pAll', 'pBright', 'd5', 'T5', 'clap5', 'checkQuiz']) ok(html.includes(`id="${id}"`), 'control ' + id);
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'provenance placeholder');
+ok(/<details class="page-provenance"/.test(html) && html.includes('../../../page-provenance.css'), 'authorship label + css');
 ok(!html.includes('canvas-label-guard'), 'no label guard');
 
 // ---- deep links land on existing step anchors ----
@@ -152,7 +159,6 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../physics/waves/sound-waves/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 8; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
 
 console.log(`PASS sound-waves core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);
