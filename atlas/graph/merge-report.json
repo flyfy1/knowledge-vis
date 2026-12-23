@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1603,
-    "edges": 2816,
+    "nodes": 1624,
+    "edges": 2849,
     "trails": 14,
     "questions": 124,
-    "fragments": 332
+    "fragments": 335
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -2717,6 +2717,147 @@
         "nested-paging",
         "vm-frontier",
         "vm-checklist"
+      ]
+    },
+    {
+      "concept": "valid-vs-sound-argument",
+      "page": "switches-that-compute",
+      "taughtBy": [
+        "relay-logic-gates",
+        "nand-universality",
+        "binary-numbers",
+        "ripple-carry-adder",
+        "twos-complement-overflow",
+        "latch-metastability",
+        "clock-counter",
+        "mux-alu",
+        "stored-program-machine",
+        "floating-point-rounding",
+        "real-processor-scale"
+      ]
+    },
+    {
+      "concept": "conditional-reasoning-forms",
+      "page": "switches-that-compute",
+      "taughtBy": [
+        "relay-logic-gates",
+        "nand-universality",
+        "binary-numbers",
+        "ripple-carry-adder",
+        "twos-complement-overflow",
+        "latch-metastability",
+        "clock-counter",
+        "mux-alu",
+        "stored-program-machine",
+        "floating-point-rounding",
+        "real-processor-scale"
+      ]
+    },
+    {
+      "concept": "conditional-reasoning-forms",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "syllogism-venn-check",
+      "page": "switches-that-compute",
+      "taughtBy": [
+        "relay-logic-gates",
+        "nand-universality",
+        "binary-numbers",
+        "ripple-carry-adder",
+        "twos-complement-overflow",
+        "latch-metastability",
+        "clock-counter",
+        "mux-alu",
+        "stored-program-machine",
+        "floating-point-rounding",
+        "real-processor-scale"
+      ]
+    },
+    {
+      "concept": "informal-fallacies",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "informal-fallacies",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "informal-fallacies",
+      "page": "why-we-go-along",
+      "taughtBy": [
+        "asch-conformity",
+        "informational-normative-influence",
+        "obedience-authority-milgram",
+        "bystander-diffusion-responsibility",
+        "pluralistic-ignorance",
+        "social-influence-frontier"
+      ]
+    },
+    {
+      "concept": "steelman-straw-man",
+      "page": "why-we-go-along",
+      "taughtBy": [
+        "asch-conformity",
+        "informational-normative-influence",
+        "obedience-authority-milgram",
+        "bystander-diffusion-responsibility",
+        "pluralistic-ignorance",
+        "social-influence-frontier"
+      ]
+    },
+    {
+      "concept": "slippery-slope-probability",
+      "page": "ethics-decisions",
+      "taughtBy": [
+        "ethical-frameworks"
+      ]
+    },
+    {
+      "concept": "slippery-slope-probability",
+      "page": "probability-frequency",
+      "taughtBy": [
+        "probability-vs-frequency"
+      ]
+    },
+    {
+      "concept": "argumentation-frontier",
+      "page": "how-a-chatbot-writes",
+      "taughtBy": [
+        "tokens-bpe",
+        "next-token-bigram",
+        "ngram-sparsity",
+        "word-vectors",
+        "attention-head",
+        "temperature-top-p",
+        "training-cross-entropy",
+        "generation-loop-scale",
+        "using-chatbots-wisely"
       ]
     },
     {
@@ -12460,6 +12601,149 @@
       ]
     },
     {
+      "concept": "sleep-stages-cycle",
+      "page": "markov-chains",
+      "taughtBy": [
+        "markov-chains"
+      ]
+    },
+    {
+      "concept": "sleep-stages-cycle",
+      "page": "action-potential",
+      "taughtBy": [
+        "action-potential"
+      ]
+    },
+    {
+      "concept": "rem-vs-deep-sleep",
+      "page": "neuroscience-basics",
+      "taughtBy": [
+        "action-potential",
+        "resting-potential"
+      ]
+    },
+    {
+      "concept": "rem-vs-deep-sleep",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "sleep-memory-consolidation",
+      "page": "why-we-forget",
+      "taughtBy": [
+        "forgetting-curve",
+        "mixture-of-exponentials",
+        "spacing-effect",
+        "optimal-review-gap",
+        "spaced-repetition-schedule",
+        "review-workload",
+        "testing-effect",
+        "illusion-of-learning"
+      ]
+    },
+    {
+      "concept": "sleep-memory-consolidation",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "sleep-duration-need",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "sleep-duration-need",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "sleep-duration-need",
+      "page": "bayes-diagnostics",
+      "taughtBy": [
+        "positive-predictive-value"
+      ]
+    },
+    {
+      "concept": "sleep-duration-need",
+      "page": "what-stress-does",
+      "taughtBy": [
+        "hpa-axis-cortisol-feedback",
+        "arousal-performance-inverted-u",
+        "allostatic-load",
+        "controllability-learned-helplessness",
+        "challenge-threat-appraisal",
+        "social-gradient-health",
+        "stress-research-frontier"
+      ]
+    },
+    {
+      "concept": "sleep-duration-need",
+      "page": "how-the-immune-system-decides",
+      "taughtBy": [
+        "innate-vs-adaptive-immunity",
+        "vdj-recombination",
+        "clonal-selection",
+        "affinity-maturation",
+        "allergy-ige-mast-cells",
+        "self-tolerance-autoimmunity",
+        "immunology-frontier"
+      ]
+    },
+    {
+      "concept": "insomnia-cbt-evidence",
+      "page": "how-habits-form",
+      "taughtBy": [
+        "habit-vs-goal-directed",
+        "striatum-dopamine-prediction-error",
+        "habit-formation-time",
+        "reinforcement-schedules-variable-reward",
+        "habit-context-discontinuity",
+        "habit-change-friction-if-then",
+        "habit-research-frontier"
+      ]
+    },
+    {
+      "concept": "sleep-function-frontier",
+      "page": "neuroscience-basics",
+      "taughtBy": [
+        "action-potential",
+        "resting-potential"
+      ]
+    },
+    {
       "concept": "hpa-axis-cortisol-feedback",
       "page": "body-in-balance",
       "taughtBy": [
@@ -17154,6 +17438,121 @@
       ]
     },
     {
+      "concept": "monty-hall-problem",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "monty-hall-problem",
+      "page": "probability-frequency",
+      "taughtBy": [
+        "probability-vs-frequency"
+      ]
+    },
+    {
+      "concept": "information-protocol",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "information-protocol",
+      "page": "bayes-diagnostics",
+      "taughtBy": [
+        "positive-predictive-value"
+      ]
+    },
+    {
+      "concept": "bertrands-box-paradox",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "boy-or-girl-paradox",
+      "page": "genetics-probability",
+      "taughtBy": [
+        "mendelian-inheritance"
+      ]
+    },
+    {
+      "concept": "boy-or-girl-paradox",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "birthday-problem",
+      "page": "counting-permutations",
+      "taughtBy": [
+        "counting-permutations"
+      ]
+    },
+    {
+      "concept": "birthday-problem",
+      "page": "hashing",
+      "taughtBy": [
+        "hashing"
+      ]
+    },
+    {
+      "concept": "law-of-truly-large-numbers",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "law-of-truly-large-numbers",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "probability-intuition-frontier",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "probability-intuition-frontier",
+      "page": "bayes-diagnostics",
+      "taughtBy": [
+        "positive-predictive-value"
+      ]
+    },
+    {
       "concept": "paradox-of-thrift",
       "page": "scarcity-moves",
       "taughtBy": [
@@ -18498,13 +18897,13 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3529866,
+  "sizeBytes": 3566602,
   "questionsBytes": 173006,
-  "combinedBytes": 3702872,
-  "indexBytes": 64125,
+  "combinedBytes": 3739608,
+  "indexBytes": 64860,
   "chunkBytes": {
     "math.nodes": 67039,
-    "math.edges": 205519,
+    "math.edges": 205946,
     "math.questions": 36438,
     "waves.nodes": 80345,
     "waves.edges": 166648,
@@ -18515,34 +18914,34 @@
     "systems.nodes": 36301,
     "systems.edges": 120968,
     "systems.questions": 21577,
-    "measurement.nodes": 46300,
-    "measurement.edges": 194021,
+    "measurement.nodes": 56751,
+    "measurement.edges": 207232,
     "measurement.questions": 30126,
     "matter.nodes": 78839,
     "matter.edges": 94514,
     "matter.questions": 7898,
-    "life.nodes": 128267,
-    "life.edges": 112493,
+    "life.nodes": 133327,
+    "life.edges": 116713,
     "life.questions": 2806,
     "earth.nodes": 53182,
     "earth.edges": 90490,
     "earth.questions": 6822,
     "computing.nodes": 510579,
-    "computing.edges": 479109,
+    "computing.edges": 480606,
     "computing.questions": 2766,
     "society.nodes": 328582,
-    "society.edges": 482187,
+    "society.edges": 482637,
     "society.questions": 3743,
     "tech.nodes": 59292,
     "tech.edges": 111080,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 60463,
-    "titles.en": 70932
+    "titles.zh": 61246,
+    "titles.en": 71817
   },
   "titleBytes": {
-    "zh": 60463,
-    "en": 70932
+    "zh": 61246,
+    "en": 71817
   },
-  "upfrontBytes": 135057
+  "upfrontBytes": 136677
 }

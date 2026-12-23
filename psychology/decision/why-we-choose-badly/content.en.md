@@ -375,7 +375,7 @@ The simplest case is 4 flips and looking at the flip after each heads. Of the 16
 
 The story illustrates two things. First, "people see patterns in randomness" is real, but the judgement "in this case the person was mistaken" can also be wrong. Second, every conclusion must be read in light of how it was calculated: the same data, with a hidden bias in the statistical method, can reverse the conclusion. That is the topic of the next chapter.
 
-The model uses only fair coins and fixed-length sequences; it does not simulate real shots of varying difficulty or defensive adjustments. How large the "hot hand" really is remains under debate. {.take}
+The model uses only fair coins and fixed-length sequences; it does not simulate real shots of varying difficulty or defensive adjustments. How large the "hot hand" really is remains under debate. For what later studies found, see [[why-probability-fools-us#ch10|Monty Hall Problem and Birthday Paradox, chapter 10]]. {.take}
 
 ## Which findings survived: after the replications {#ch7}
 

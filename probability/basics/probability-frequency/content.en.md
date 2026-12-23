@@ -125,7 +125,7 @@ s4step: "STEP 4 · "
 s4k: AFTER A STREAK
 :::
 
-This step answers: does the past change the next result? Use a coin instead of the spinner (heads 50%). Choose “heads in a row” and press “Simulate”: the page makes 20 000 sequences of tosses, keeps only those that began with exactly that many heads, and counts how often the next toss is heads. If “tails is due” were true, this fraction would be well below 50%. {#s4e .explain}
+This step answers: does the past change the next result? Use a coin instead of the spinner (heads 50%). Choose “heads in a row” and press “Simulate”: the page makes 20 000 sequences of tosses, keeps only those that began with exactly that many heads, and counts how often the next toss is heads. If “tails is due” were true, this fraction would be well below 50%. For why real randomness looks streaky, see [[why-probability-fools-us#ch9|Monty Hall Problem and Birthday Paradox, chapter 9]]. {#s4e .explain}
 
 ::: html step4-2
 s4cv: The frequency of heads right after a streak of heads

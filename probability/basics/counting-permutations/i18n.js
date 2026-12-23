@@ -63,7 +63,7 @@ const STR = {
     nav5: "5 生日问题",
     s5step: "第 5 步 · ",
     s5k: "终章 · 用计数算概率",
-    s5e: "<b>这一步回答：怎样用排列数求一个概率？</b>设一年 365 天，每天等可能。n 个人生日都不同的排法有 365Pn 种，总共 365ⁿ 种等可能的生日组合，所以“没有重复”的概率是 365Pn/365ⁿ，“至少两人同一天”是 1 减去它。拖动人数：23 人时就超过 50%，因为两两配对的数量增长得很快（n(n−1)/2）。",
+    s5e: "<b>这一步回答：怎样用排列数求一个概率？</b>设一年 365 天，每天等可能。n 个人生日都不同的排法有 365Pn 种，总共 365ⁿ 种等可能的生日组合，所以“没有重复”的概率是 365Pn/365ⁿ，“至少两人同一天”是 1 减去它。拖动人数：23 人时就超过 50%，因为两两配对的数量增长得很快（n(n−1)/2）。为什么 23 个人让人觉得太少，见<a href=\"../why-probability-fools-us/#ch6\">《三门问题和生日悖论》第 6 章</a>；真实的生日并不均匀，见<a href=\"../why-probability-fools-us/#ch7\">《三门问题和生日悖论》第 7 章</a>。",
     s5cv: "至少两人同一天生日的概率随人数上升的曲线",
     lblPeople: "人数 n",
     recapTitle: "回顾",
@@ -99,7 +99,8 @@ const STR = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.2": "<a href=\"../../../health/body/how-the-immune-system-decides/\">免疫系统怎么分清敌我</a>：<a href=\"../../../health/body/how-the-immune-system-decides/#ch3\">该文第 3 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.3": "<a href=\"../genetics-probability/\">遗传与概率 · 从配子到表型</a>：→ <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.3": "<a href=\"../genetics-probability/\">遗传与概率 · 从配子到表型</a>：→ <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.4": "<a href=\"../why-probability-fools-us/\">三门问题和生日悖论：概率为什么总骗人</a>：<a href=\"../why-probability-fools-us/#ch6\">该文第 6 章</a> → <a href=\"#step5\">本页第 5 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -163,7 +164,7 @@ const STR = {
     nav5: "5 Birthday problem",
     s5step: "Step 5 · ",
     s5k: "Finale · probability by counting",
-    s5e: "<b>This step answers: how do you turn a permutation count into a probability?</b> Take a 365-day year with equally likely birthdays. The number of ways for n people to all have different birthdays is 365Pn out of 365ⁿ equally likely combinations, so P(no match) = 365Pn/365ⁿ and P(at least one match) is 1 minus that. Drag the number of people: at 23 the chance already exceeds 50%, because the number of pairs, n(n−1)/2, grows fast.",
+    s5e: "<b>This step answers: how do you turn a permutation count into a probability?</b> Take a 365-day year with equally likely birthdays. The number of ways for n people to all have different birthdays is 365Pn out of 365ⁿ equally likely combinations, so P(no match) = 365Pn/365ⁿ and P(at least one match) is 1 minus that. Drag the number of people: at 23 the chance already exceeds 50%, because the number of pairs, n(n−1)/2, grows fast. For why 23 feels like too few, see <a href=\"../why-probability-fools-us/#ch6\">Monty Hall Problem and Birthday Paradox, chapter 6</a>; for real birthdays, which are not evenly spread, see <a href=\"../why-probability-fools-us/#ch7\">Monty Hall Problem and Birthday Paradox, chapter 7</a>.",
     s5cv: "Probability that at least two share a birthday rising with the number of people",
     lblPeople: "People n",
     recapTitle: "Recap",
@@ -199,7 +200,8 @@ const STR = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.2": "<a href=\"../../../health/body/how-the-immune-system-decides/\">How the Immune System Works: Telling Friend from Foe</a>: <a href=\"../../../health/body/how-the-immune-system-decides/#ch3\">its chapter 3</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.3": "<a href=\"../genetics-probability/\">Genetics & Probability · From Gametes to Phenotypes</a>: → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.3": "<a href=\"../genetics-probability/\">Genetics & Probability · From Gametes to Phenotypes</a>: → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.4": "<a href=\"../why-probability-fools-us/\">Monty Hall Problem and Birthday Paradox: Why Probability Fools Us</a>: <a href=\"../why-probability-fools-us/#ch6\">its chapter 6</a> → <a href=\"#step5\">this page step 5</a>"
   }
 };
 let currentLang = 'en';

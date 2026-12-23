@@ -1,0 +1,160 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-probability-fools-us",
+ "refs": [
+  {
+   "from": "ch1.p7",
+   "to": "probability-frequency",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "bayes-updating",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "counting-permutations",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "hashing",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch8.p8",
+   "to": "numbers-lie",
+   "anchor": "c4"
+  },
+  {
+   "from": "ch9.p7",
+   "to": "probability-frequency",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch9.p7",
+   "to": "random-walks",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "why-we-choose-badly",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch10.r1",
+   "to": "bayes-diagnostics",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch11.q5",
+   "to": "monte-carlo",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch11.limit",
+   "to": "expected-value",
+   "anchor": "step1"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "hashing",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "counting-permutations",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch6"
+    },
+    {
+     "from": "step5",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "probability-frequency",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "numbers-lie",
+   "links": [
+    {
+     "from": null,
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "bayes-updating",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-we-choose-badly",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch10"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "bayes-diagnostics",
+  "genetics-probability",
+  "random-walks"
+ ],
+ "bindings": [
+  "ch1.ten",
+  "ch1.twenty",
+  "ch6.p22",
+  "ch6.p23",
+  "ch6.p30",
+  "ch6.p57",
+  "ch6.mine23",
+  "ch6.mine253",
+  "ch6.mine254",
+  "ch6.exact",
+  "ch7.all",
+  "ch7.one",
+  "ch7.one22",
+  "ch7.sep",
+  "ch7.jan",
+  "ch7.xmas",
+  "ch8.day",
+  "ch8.life",
+  "ch8.year",
+  "ch8.near",
+  "ch8.either",
+  "ch9.best6",
+  "ch9.best7",
+  "ch9.best5",
+  "ch9.hand",
+  "ch9.alt",
+  "ch9.p3",
+  "ch9.p6",
+  "ch9.r6",
+  "ch9.palt",
+  "ch10.hhhh",
+  "ch10.hhht"
+ ]
+}

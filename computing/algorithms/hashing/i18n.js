@@ -55,7 +55,7 @@ const STR = {
     s3t: "为什么冲突比想象中来得早？",
     nav3: "3 生日悖论",
     s3k: "第 3 步 · 生日悖论",
-    s3e: "这一步要回答：往 m 个格子里随机放 n 个东西，n 多大就几乎必然有两个撞在一起？经典例子是生日：m = 365，只要 n = 23 个人，就有约 50% 的概率两人同生日，因为要比较的不是「每人 vs 365 天」，而是 n(n−1)/2 对人。<strong>精确概率</strong>：P(至少一次冲突) = 1 − (1 − 1/m)(1 − 2/m)…(1 − (n−1)/m)。选一个 m，拖动 n，再按「做 1 / 100 / 1000 次实验」：每次实验随机放 n 个，看有没有撞；橙线是已做实验里「撞过」的比例，绿色虚线是精确概率，实验越多越贴近。n 约为 1.18·√m 时概率约 50%。拖动 n 或换 m 会清空已做的实验。",
+    s3e: "这一步要回答：往 m 个格子里随机放 n 个东西，n 多大就几乎必然有两个撞在一起？经典例子是生日：m = 365，只要 n = 23 个人，就有约 50% 的概率两人同生日，因为要比较的不是「每人 vs 365 天」，而是 n(n−1)/2 对人。<strong>精确概率</strong>：P(至少一次冲突) = 1 − (1 − 1/m)(1 − 2/m)…(1 − (n−1)/m)。选一个 m，拖动 n，再按「做 1 / 100 / 1000 次实验」：每次实验随机放 n 个，看有没有撞；橙线是已做实验里「撞过」的比例，绿色虚线是精确概率，实验越多越贴近。n 约为 1.18·√m 时概率约 50%。拖动 n 或换 m 会清空已做的实验。为什么直觉总会低估它，见<a href=\"../../../probability/basics/why-probability-fools-us/#ch6\">《三门问题和生日悖论》第 6 章</a>。",
     s3nL: "放入的个数 n",
     s3m0: "m = 365（生日）",
     s3m1: "m = 65536 = 2¹⁶",
@@ -116,7 +116,8 @@ const STR = {
     "site.bl.7": "<a href=\"../../systems/rsa-encryption/\">RSA 公钥加密 · 乘起来容易，拆开来难</a>：<a href=\"../../systems/rsa-encryption/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.8": "<a href=\"../../systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>：<a href=\"../../systems/switches-that-compute/#ch11\">该文第 11 章</a>",
     "site.bl.9": "<a href=\"../../../economics/money/what-makes-a-stablecoin-stable/\">稳定币、数字人民币和“新钱”</a>：<a href=\"../../../economics/money/what-makes-a-stablecoin-stable/#ch3\">该文第 3 章</a>",
-    "site.bl.10": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch2\">该文第 2 章</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.10": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch2\">该文第 2 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.11": "<a href=\"../../../probability/basics/why-probability-fools-us/\">三门问题和生日悖论：概率为什么总骗人</a>：<a href=\"../../../probability/basics/why-probability-fools-us/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     docTitle: "Hashing · Squeezing Any Input Into a Fixed Fingerprint",
@@ -173,7 +174,7 @@ const STR = {
     s3t: "Why do collisions arrive earlier than you expect?",
     nav3: "3 Birthday paradox",
     s3k: "Step 3 · The birthday paradox",
-    s3e: "This step answers: if n things are dropped at random into m slots, how big must n be before two almost surely collide? The classic example is birthdays: with m = 365, just n = 23 people give about a 50% chance that two share a birthday, because what is compared is not “each person against 365 days” but n(n−1)/2 pairs of people. <strong>Exact probability</strong>: P(at least one collision) = 1 − (1 − 1/m)(1 − 2/m)…(1 − (n−1)/m). Choose an m, drag n, then press “1 / 100 / 1000 experiments”: each experiment drops n items at random and checks for a collision; the orange line is the fraction of experiments so far that had a collision and the green dashed line is the exact probability, which the orange line approaches as experiments accumulate. The probability is about 50% when n ≈ 1.18·√m. Dragging n or changing m clears the experiments done so far.",
+    s3e: "This step answers: if n things are dropped at random into m slots, how big must n be before two almost surely collide? The classic example is birthdays: with m = 365, just n = 23 people give about a 50% chance that two share a birthday, because what is compared is not “each person against 365 days” but n(n−1)/2 pairs of people. <strong>Exact probability</strong>: P(at least one collision) = 1 − (1 − 1/m)(1 − 2/m)…(1 − (n−1)/m). Choose an m, drag n, then press “1 / 100 / 1000 experiments”: each experiment drops n items at random and checks for a collision; the orange line is the fraction of experiments so far that had a collision and the green dashed line is the exact probability, which the orange line approaches as experiments accumulate. The probability is about 50% when n ≈ 1.18·√m. Dragging n or changing m clears the experiments done so far. For why intuition underestimates it, see <a href=\"../../../probability/basics/why-probability-fools-us/#ch6\">Monty Hall Problem and Birthday Paradox, chapter 6</a>.",
     s3nL: "Number dropped n",
     s3m0: "m = 365 (birthdays)",
     s3m1: "m = 65536 = 2¹⁶",
@@ -234,7 +235,8 @@ const STR = {
     "site.bl.7": "<a href=\"../../systems/rsa-encryption/\">RSA Public-Key Encryption · Easy to Multiply, Hard to Split</a>: <a href=\"../../systems/rsa-encryption/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.8": "<a href=\"../../systems/switches-that-compute/\">How a Pile of Switches Learned to Do Arithmetic</a>: <a href=\"../../systems/switches-that-compute/#ch11\">its chapter 11</a>",
     "site.bl.9": "<a href=\"../../../economics/money/what-makes-a-stablecoin-stable/\">Stablecoins, CBDCs and New Kinds of Money</a>: <a href=\"../../../economics/money/what-makes-a-stablecoin-stable/#ch3\">its chapter 3</a>",
-    "site.bl.10": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch2\">its chapter 2</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.10": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch2\">its chapter 2</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.11": "<a href=\"../../../probability/basics/why-probability-fools-us/\">Monty Hall Problem and Birthday Paradox: Why Probability Fools Us</a>: <a href=\"../../../probability/basics/why-probability-fools-us/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = 'en';

@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "bayes-diagnostics",
- "refs": [],
+ "refs": [
+  {
+   "from": "s3e",
+   "to": "what-sleep-does",
+   "anchor": "ch4"
+  }
+ ],
  "backlinks": [
   {
    "from": "how-vaccines-work",
@@ -44,6 +50,24 @@
    "links": [
     {
      "from": "ch8",
+     "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "what-sleep-does",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "why-probability-fools-us",
+   "links": [
+    {
+     "from": "ch10",
      "to": "step3"
     }
    ]

@@ -6,6 +6,11 @@
    "from": "s2e",
    "to": "how-data-is-found-on-disk",
    "anchor": "ch6"
+  },
+  {
+   "from": "s3e",
+   "to": "why-probability-fools-us",
+   "anchor": "ch6"
   }
  ],
  "backlinks": [
@@ -108,6 +113,15 @@
     {
      "from": "ch2",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "why-probability-fools-us",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step3"
     }
    ]
   }

@@ -48,6 +48,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-arguments-work",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch2.p5",
    "to": "numbers-lie",
    "anchor": "c2"
@@ -230,6 +235,19 @@
    ]
   },
   {
+   "from": "what-sleep-does",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch6"
+    },
+    {
+     "from": "ch9",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "why-we-age",
    "links": [
     {
@@ -308,6 +326,15 @@
    "links": [
     {
      "from": "ch7",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-arguments-work",
+   "links": [
+    {
+     "from": "ch3",
      "to": "ch1"
     }
    ]

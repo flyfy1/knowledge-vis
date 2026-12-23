@@ -28,7 +28,7 @@ const FAMILY = {
   physics: 'green', chemistry: 'green', earth: 'green', biology: 'green', food: 'green', health: 'green',
   computing: 'violet', tech: 'violet', engineering: 'violet', leetcode: 'violet',
   economics: 'amber', investment: 'amber', society: 'amber', psychology: 'amber', language: 'amber', arts: 'amber',
-  childhood: 'amber', history: 'amber',
+  childhood: 'amber', history: 'amber', philosophy: 'amber',
 };
 const COLOR = { cyan: '#67d7f9', green: '#4ade80', violet: '#b29cff', amber: '#f5b04c', dim: '#93a5bd' };
 // Hubs (the atlases, the LeetCode hub) have no figure of their own: never a cover, never in Latest.

@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2197 linked page pairs · 1369 covered by an atlas edge · 14 with no concept on one side · **814 to do**.
+2246 linked page pairs · 1405 covered by an atlas edge · 14 with no concept on one side · **827 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -1576,6 +1576,10 @@ anchor; a link to the page top has no anchor).
 
 - `from-truth-tables-to-an-alu` → `how-everything-becomes-bits`
 
+## 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
+
+- `from-truth-tables-to-an-alu#ch2` → `how-arguments-work#ch3`: sum-of-products → conditional-reasoning-forms
+
 ## 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit → CPU 是怎么运行一个程序的 / How a CPU Runs a Program
 
 - `from-truth-tables-to-an-alu#ch5` → `how-a-cpu-runs-a-program#ch5`: carry-lookahead → clock-set-by-slowest
@@ -2663,6 +2667,26 @@ anchor; a link to the page top has no anchor).
 
 - `what-exercise-changes#ch11` → `inverted-pendulum#step2`: ? → feedback
 
+## 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do → 频率响应与滤波 · 按频率挑食的盒子 / Frequency Response & Filters · A Box That Eats by Frequency
+
+- `what-sleep-does#ch4` → `frequency-response#step5`: ? → resonance
+
+## 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do → 疫苗是怎么保护人的 / How Vaccines Protect You and the People Around You
+
+- `what-sleep-does#ch9` → `how-vaccines-work#ch1`: ? → primary-immune-response
+
+## 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do → 免疫系统怎么分清敌我 / How the Immune System Works: Telling Friend from Foe
+
+- `what-sleep-does#ch9` → `how-the-immune-system-decides`
+
+## 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
+
+- `what-sleep-does#ch9` → `what-stress-does`
+
+## 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do → 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes
+
+- `what-sleep-does#ch11` → `how-habits-form#ch8`: insomnia-cbt-evidence → ?
+
 ## 人为什么会变老 / Why We Age → 身体是怎么稳住的 / How the Body Keeps Things Steady
 
 - `why-we-age` → `body-in-balance#ch1`: ? → steady-state-set-point
@@ -2684,6 +2708,10 @@ anchor; a link to the page top has no anchor).
 ## 人为什么会变老 / Why We Age → 进化是怎么发生的 / How Evolution Works
 
 - `why-we-age#ch3` → `how-evolution-works#ch3`: antagonistic-pleiotropy → selection-coefficient-fixation
+
+## 人为什么会变老 / Why We Age → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
+
+- `why-we-age#ch11` → `what-sleep-does#ch9`
 
 ## 体重为什么难减 / Why Weight Is Hard to Lose → 身体是怎么稳住的 / How the Body Keeps Things Steady
 
@@ -3122,6 +3150,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-much-is-in-a-table#ch6` → `diversification#step1`: random-matrix-noise-floor → diversification
 
+## 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself → 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit
+
+- `how-arguments-work#ch3` → `from-truth-tables-to-an-alu`: conditional-reasoning-forms → ?
+
 ## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 磁铁 · 铁屑显出看不见的线 / Magnets · Iron Filings Reveal Unseen Lines
 
 - `what-travels-through-empty-space` → `magnets`
@@ -3190,6 +3222,18 @@ anchor; a link to the page top has no anchor).
 ## 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away” → 活化能 · 反应要翻过的那座山 / Activation Energy · The Hill a Reaction Has to Climb
 
 - `why-fusion-is-hard#ch11` → `activation-energy`: fusion-thirty-years → ?
+
+## 三门问题和生日悖论：概率为什么总骗人 / Monty Hall Problem and Birthday Paradox: Why Probability Fools Us → 随机游走与布朗运动 / Random Walks and Brownian Motion
+
+- `why-probability-fools-us#ch9` → `random-walks#ch1`
+
+## 三门问题和生日悖论：概率为什么总骗人 / Monty Hall Problem and Birthday Paradox: Why Probability Fools Us → 蒙特卡洛 · 撒豆子算 π / Monte Carlo · Counting π with Scattered Beans
+
+- `why-probability-fools-us#ch11` → `monte-carlo#step1`
+
+## 三门问题和生日悖论：概率为什么总骗人 / Monty Hall Problem and Birthday Paradox: Why Probability Fools Us → 期望 · 彩票、骰子、保险放在同一台秤上 / Expected Value · Lotteries, Dice and Insurance on One Scale
+
+- `why-probability-fools-us#ch11` → `expected-value#step1`: ? → expected-value
 
 ## 怎么知道是 A 导致了 B / How Do We Know What Causes What? → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
 
@@ -3264,6 +3308,10 @@ anchor; a link to the page top has no anchor).
 - `how-habits-form#ch4` → `discipline-that-works#ch4`: reinforcement-schedules-variable-reward → partial-reinforcement-extinction-burst
 - `how-habits-form#ch8` → `discipline-that-works`
 - `how-habits-form#ch8` → `discipline-that-works#ch4`: ? → partial-reinforcement-extinction-burst
+
+## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
+
+- `how-habits-form#ch8` → `what-sleep-does#ch11`: ? → insomnia-cbt-evidence
 
 ## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do
 
@@ -3350,6 +3398,10 @@ anchor; a link to the page top has no anchor).
 ## 钱能买到多少快乐 / How Much Happiness Money Buys → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
 
 - `what-makes-people-happy#ch6` → `what-stress-does#ch4`: ? → allostatic-load
+
+## 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
+
+- `what-stress-does#ch4` → `what-sleep-does#ch9`: allostatic-load → ?
 
 ## 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain → 运动到底改变了身体什么 / What Exercise Changes in the Body
 

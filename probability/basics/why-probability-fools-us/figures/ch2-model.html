@@ -1,0 +1,23 @@
+<figure class="lab" id="lab2">
+  <h3 data-i18n="ch2.model.title"></h3>
+  <p class="how" data-i18n="ch2.model.how"></p>
+  <div class="ctl">
+    <div class="seg" role="radiogroup" data-i18n-aria="ch2.ctl.host">
+      <label><input type="radio" name="c2h" value="knows"><span data-i18n="ch2.h.knows"></span></label>
+      <label><input type="radio" name="c2h" value="forgets" checked><span data-i18n="ch2.h.forgets"></span></label>
+      <label><input type="radio" name="c2h" value="trap"><span data-i18n="ch2.h.trap"></span></label>
+      <label><input type="radio" name="c2h" value="kind"><span data-i18n="ch2.h.kind"></span></label>
+    </div>
+    <label class="rng"><span data-i18n="ch2.ctl.q"></span><input type="range" id="c2Q" min="0" max="100" step="10" value="50"><output id="c2Qo" for="c2Q"></output></label>
+    <label class="chk"><input type="checkbox" id="c2D3"><span data-i18n="ch2.ctl.d3"></span></label>
+  </div>
+  <div class="cases" id="c2Cases"></div>
+  <div class="btns"><button type="button" class="btn" id="c2Run" data-i18n="ch2.btn.run"></button></div>
+  <div class="read">
+    <div><span data-i18n="ch2.read.off"></span><b id="c2Off" class="n"></b></div>
+    <div><span data-i18n="ch2.read.stay"></span><b id="c2Stay" class="g"></b></div>
+    <div><span data-i18n="ch2.read.swap"></span><b id="c2Swap" class="c"></b></div>
+    <div><span data-i18n="ch2.read.sim"></span><b id="c2Sim" class="v"></b></div>
+  </div>
+  <p class="say" id="c2Say" aria-live="polite"></p>
+</figure>

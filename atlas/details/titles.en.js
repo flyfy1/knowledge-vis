@@ -240,17 +240,31 @@ Confidence intervals & standard error
 Estimation & uncertainty
 Meiosis and gamete diversity
 Mendelian inheritance as probability · the Punnett square
+The Monty Hall problem: switching wins 2/3
 Natural selection
 Positive predictive value · what a positive test means
 Probability Distributions · Randomness Has a Shape
 Regression & Correlation
 Regression to the mean
 Titration curves and indicators
+Valid vs sound arguments: truth is about statements, validity about the link
+Four conditional inferences: two valid, two invalid
+How the news reached you: does the host know?
 Small samples swing more
+Bertrand’s box paradox
 Survivorship bias
+Testing a syllogism with a Venn diagram
+The boy or girl paradox
+Common logical fallacies, and when they are not mistakes
 Many comparisons
+The birthday paradox: 23 people are enough
 Simpson's paradox and confounding
+Straw man and steelman
 Base-rate neglect
+The law of truly large numbers: why coincidences are common
+Slippery slope: the probability of a chain
+Machines and arguments: the frontier (December 2026)
+Are people bad at probability? (2026)
 Relative versus absolute risk
 Mean versus median in a long tail
 Goodhart's law
@@ -394,6 +408,7 @@ Membrane transport · diffusion, osmosis and pumps
 Predators & prey · oscillations from delay
 Primary immune response: the race against the virus
 The resting potential · an ion-gradient ledger
+Sleep stages and the sleep cycle
 Where genetic variation comes from
 Statistical learning and word segmentation: finding words in speech without spaces
 Inflow, outflow and the set point
@@ -413,6 +428,7 @@ Averaging exponentials gives a power law
 Number needed to treat: how many must be treated for one to benefit
 Perceptual narrowing: ears tuned to the home language
 Present bias and hyperbolic discounting: inconsistent patience
+Deep sleep and REM sleep
 Secondary response and memory cells
 The selection coefficient and the chance of fixation
 Striatum and dopamine: how prediction errors stamp in an action
@@ -435,11 +451,13 @@ How long a habit takes: the asymptotic curve and where "21 days" came from
 Protection against infection vs severe disease
 Milgram's obedience studies and their rereading
 Partial reinforcement, extinction and the extinction burst
+Sleep and memory consolidation
 The spacing effect
 Surrogate endpoints: a better number is not a healthier person
 The vocabulary spurt: acceleration without a switch
 Affinity maturation: how antibodies improve
 The bystander effect and diffusion of responsibility
+The cost of chronic short sleep
 Co-regulation: the still face, mismatch and repair
 Controllability and learned helplessness: a conclusion rewritten
 Liver enzyme interactions, grapefruit juice, and prodrugs
@@ -473,6 +491,7 @@ Overconfidence and calibration: 90% intervals that are too narrow
 The peak–end rule and duration neglect: memory is not experience
 The evidence on spanking: a small, consistent link, a disputed cause
 Pluralistic ignorance: everyone thinks everyone else agrees
+How much sleep and deep sleep you need
 Spaced repetition and expanding intervals
 Temperament and goodness of fit: inborn differences
 The vaccinated share of cases
@@ -486,6 +505,7 @@ How adults respond to children's emotions: the evidence on emotion coaching
 The frontier of exercise science (2026)
 Changing a habit: friction, substitution and if-then plans
 The frontier of happiness research (2026)
+Insomnia: what guidelines say and when to see a doctor
 The frontier of medical evidence (2026)
 Pharmacology frontier: beyond small-molecule keys (2026)
 Review workload and target retention
@@ -504,6 +524,7 @@ The frontier of evolutionary biology (2026)
 The frontier of habit research (2026)
 The frontier of immunology (2026)
 The frontier of child language research (2026)
+Why we sleep: known, disputed and open (2026)
 Stress research: what held up, what fell, and the frontier (2026)
 The testing effect (retrieval practice)
 Waning protection and boosters

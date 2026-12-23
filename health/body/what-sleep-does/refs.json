@@ -1,0 +1,197 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-sleep-does",
+ "refs": [
+  {
+   "from": "ch1.p1",
+   "to": "action-potential",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "markov-chains",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "body-in-balance",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "frequency-response",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "bayes-diagnostics",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "neuroscience-basics",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "why-we-forget",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "how-to-read-a-medical-study",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch9.e3",
+   "to": "how-vaccines-work",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch9.e3",
+   "to": "how-the-immune-system-decides",
+   "anchor": null
+  },
+  {
+   "from": "ch9.p6",
+   "to": "what-stress-does",
+   "anchor": null
+  },
+  {
+   "from": "ch11.p1",
+   "to": "how-habits-form",
+   "anchor": "ch8"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "why-we-age",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-to-read-a-medical-study",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "bayes-diagnostics",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "markov-chains",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-habits-form",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "why-we-forget",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "what-stress-does",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch9"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "action-potential",
+  "neuroscience-basics",
+  "body-in-balance",
+  "how-we-know-what-causes-what",
+  "how-the-immune-system-decides"
+ ],
+ "bindings": [
+  "ch1.n",
+  "ch1.ppl",
+  "ch1.a",
+  "ch1.b",
+  "ch1.c",
+  "ch1.r",
+  "ch1.d1",
+  "ch1.r1",
+  "ch1.chain",
+  "ch1.cn",
+  "ch1.cs",
+  "ch1.cd",
+  "ch1.cr",
+  "ch2.n",
+  "ch2.med",
+  "ch2.lo",
+  "ch2.hi",
+  "ch2.near",
+  "ch2.six",
+  "ch2.sl",
+  "ch2.sr",
+  "ch2.sd",
+  "ch4.avg",
+  "ch4.lo",
+  "ch4.hi",
+  "ch4.prec",
+  "ch5.pow",
+  "ch5.n80",
+  "ch7.s6",
+  "ch7.t6",
+  "ch7.l6",
+  "ch7.l4",
+  "ch7.l8",
+  "ch8.med",
+  "ch8.min",
+  "ch8.max",
+  "ch8.p10",
+  "ch8.p90",
+  "ch8.out",
+  "ch9.a5",
+  "ch9.a9",
+  "ch9.y5",
+  "ch9.y9",
+  "ch9.i7",
+  "ch9.i9",
+  "ch9.b5",
+  "ch9.t5"
+ ]
+}

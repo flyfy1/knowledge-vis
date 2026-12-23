@@ -59,7 +59,7 @@ const STR = {
     nav4: "4 连红之后",
     s4step: "第 4 步 · ",
     s4k: "连红之后",
-    s4e: "这一步要回答：过去的结果会影响下一次吗？用硬币代替转盘（正面概率 50%）。选“连续几次正面之后”，按“模拟”：页面生成 2 万组连续抛币，只挑出前面刚好连续出现这么多次正面的那些，数其中下一次还是正面的比例。若“该轮到反面了”，这个比例应该远低于 50%。",
+    s4e: "这一步要回答：过去的结果会影响下一次吗？用硬币代替转盘（正面概率 50%）。选“连续几次正面之后”，按“模拟”：页面生成 2 万组连续抛币，只挑出前面刚好连续出现这么多次正面的那些，数其中下一次还是正面的比例。若“该轮到反面了”，这个比例应该远低于 50%。为什么真的随机看起来总像有规律，见<a href=\"../why-probability-fools-us/#ch9\">《三门问题和生日悖论》第 9 章</a>。",
     s4cv: "连续正面之后，下一次正面的频率",
     kk: "连续几次正面之后",
     sim4: "模拟 2 万组",
@@ -102,9 +102,10 @@ const STR = {
     "site.bl.2": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.3": "<a href=\"../binomial-normal/\">二项分布到正态 · 钉板上长出的钟形</a>：<a href=\"../binomial-normal/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.4": "<a href=\"../counting-permutations/\">排列与组合 · 数清楚有多少种</a>：<a href=\"../counting-permutations/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.5": "<a href=\"../../everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.6": "<a href=\"../../inference/bayes-diagnostics/\">贝叶斯诊断 · 阳性结果说明什么？</a>：<a href=\"../../inference/bayes-diagnostics/#step1\">该课第 1 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../inference/bayes-diagnostics/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.7": "<a href=\"../../stochastic/markov-chains/\">马尔可夫链 · 下一步只看现在</a>：<a href=\"../../stochastic/markov-chains/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.5": "<a href=\"../why-probability-fools-us/\">三门问题和生日悖论：概率为什么总骗人</a>：<a href=\"../why-probability-fools-us/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../why-probability-fools-us/#ch9\">该文第 9 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.6": "<a href=\"../../everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.7": "<a href=\"../../inference/bayes-diagnostics/\">贝叶斯诊断 · 阳性结果说明什么？</a>：<a href=\"../../inference/bayes-diagnostics/#step1\">该课第 1 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../inference/bayes-diagnostics/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.8": "<a href=\"../../stochastic/markov-chains/\">马尔可夫链 · 下一步只看现在</a>：<a href=\"../../stochastic/markov-chains/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -164,7 +165,7 @@ const STR = {
     nav4: "4 After a streak",
     s4step: "STEP 4 · ",
     s4k: "AFTER A STREAK",
-    s4e: "This step answers: does the past change the next result? Use a coin instead of the spinner (heads 50%). Choose “heads in a row” and press “Simulate”: the page makes 20 000 sequences of tosses, keeps only those that began with exactly that many heads, and counts how often the next toss is heads. If “tails is due” were true, this fraction would be well below 50%.",
+    s4e: "This step answers: does the past change the next result? Use a coin instead of the spinner (heads 50%). Choose “heads in a row” and press “Simulate”: the page makes 20 000 sequences of tosses, keeps only those that began with exactly that many heads, and counts how often the next toss is heads. If “tails is due” were true, this fraction would be well below 50%. For why real randomness looks streaky, see <a href=\"../why-probability-fools-us/#ch9\">Monty Hall Problem and Birthday Paradox, chapter 9</a>.",
     s4cv: "The frequency of heads right after a streak of heads",
     kk: "Heads in a row",
     sim4: "Simulate 20 000 sequences",
@@ -207,9 +208,10 @@ const STR = {
     "site.bl.2": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../../earth/climate/how-weather-is-forecast/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.3": "<a href=\"../binomial-normal/\">Binomial to Normal · The Bell Curve Growing on a Pegboard</a>: <a href=\"../binomial-normal/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.4": "<a href=\"../counting-permutations/\">Permutations & Combinations · Counting How Many Ways</a>: <a href=\"../counting-permutations/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.5": "<a href=\"../../everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.6": "<a href=\"../../inference/bayes-diagnostics/\">Bayes Diagnostics · What Does a Positive Mean?</a>: <a href=\"../../inference/bayes-diagnostics/#step1\">its step 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../inference/bayes-diagnostics/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.7": "<a href=\"../../stochastic/markov-chains/\">Markov Chains · The Next Step Depends Only on Now</a>: <a href=\"../../stochastic/markov-chains/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.5": "<a href=\"../why-probability-fools-us/\">Monty Hall Problem and Birthday Paradox: Why Probability Fools Us</a>: <a href=\"../why-probability-fools-us/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../why-probability-fools-us/#ch9\">its chapter 9</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.6": "<a href=\"../../everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.7": "<a href=\"../../inference/bayes-diagnostics/\">Bayes Diagnostics · What Does a Positive Mean?</a>: <a href=\"../../inference/bayes-diagnostics/#step1\">its step 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../inference/bayes-diagnostics/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.8": "<a href=\"../../stochastic/markov-chains/\">Markov Chains · The Next Step Depends Only on Now</a>: <a href=\"../../stochastic/markov-chains/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let currentLang = 'en';

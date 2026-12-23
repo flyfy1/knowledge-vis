@@ -1,0 +1,238 @@
+{
+  "slug": "why-probability-fools-us",
+  "path": "probability/basics/why-probability-fools-us/",
+  "category": "probability",
+  "subtopic": "basics",
+  "stage": "senior",
+  "title": {
+    "zh": "三门问题和生日悖论：概率为什么总骗人",
+    "en": "Monty Hall Problem and Birthday Paradox: Why Probability Fools Us"
+  },
+  "desc": {
+    "zh": "三门问题为什么换门能赢 2/3？生日悖论为什么 23 个人就过半？亲手玩一遍，把主持人的规则改一改，再学一个五步法，拆开下一道概率题。",
+    "en": "The Monty Hall problem and birthday paradox explained with fractions: why switching wins 2/3, why 23 people are enough, and how to solve the next puzzle."
+  },
+  "tags": [
+    {
+      "zh": "概率谜题",
+      "en": "Probability Puzzles"
+    },
+    {
+      "zh": "条件概率",
+      "en": "Conditional Probability"
+    },
+    {
+      "zh": "直觉与偏差",
+      "en": "Intuition and Bias"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "monty-hall-problem",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "三门问题：换门赢 2/3",
+        "en": "The Monty Hall problem: switching wins 2/3"
+      },
+      "desc": {
+        "zh": "主持人知道车在哪、一定打开一扇有羊的门并请你换：不换赢 1/3，换门赢 2/3。",
+        "en": "The host knows where the car is, always opens a door with a goat and always offers a switch: staying wins 1/3, switching wins 2/3."
+      },
+      "aliases": {
+        "zh": [
+          "三门问题",
+          "蒙提霍尔问题",
+          "蒙提霍尔悖论",
+          "三门问题为什么要换",
+          "三门问题模拟"
+        ],
+        "en": [
+          "Monty Hall problem",
+          "Monty Hall problem explained",
+          "Monty Hall simulator",
+          "three door problem",
+          "should you switch doors"
+        ]
+      },
+      "relatedPages": [
+        "bayes-updating",
+        "probability-frequency"
+      ]
+    },
+    {
+      "id": "information-protocol",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "消息是怎么来的：主持人知不知道",
+        "en": "How the news reached you: does the host know?"
+      },
+      "desc": {
+        "zh": "同样看见一只羊，主持人知情则换门赢 2/3，碰巧开出则是 1/2。条件概率取决于产生消息的过程。",
+        "en": "Seeing the same goat, switching wins 2/3 if the host knew and 1/2 if he was lucky. A conditional probability depends on the process behind the news."
+      },
+      "aliases": {
+        "zh": [
+          "主持人不知道车在哪",
+          "条件概率为什么反直觉",
+          "三门问题主持人不知道"
+        ],
+        "en": [
+          "Monty Hall host does not know",
+          "Monty Fall problem",
+          "ignorant Monty",
+          "how information was obtained"
+        ]
+      },
+      "relatedPages": [
+        "bayes-updating",
+        "bayes-diagnostics"
+      ]
+    },
+    {
+      "id": "bertrands-box-paradox",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "伯特兰箱子悖论",
+        "en": "Bertrand’s box paradox"
+      },
+      "desc": {
+        "zh": "看见一枚金币，同箱另一枚也是金币的机会是 2/3，因为要数的是抽屉，不是箱子。",
+        "en": "After seeing one gold coin, the chance that the other coin in the box is gold is 2/3, because drawers and not boxes are equally likely."
+      },
+      "aliases": {
+        "zh": [
+          "伯特兰箱子悖论",
+          "伯特兰箱子",
+          "三个箱子金币银币"
+        ],
+        "en": [
+          "Bertrand’s box paradox",
+          "Bertrand box",
+          "three boxes gold and silver coins"
+        ]
+      },
+      "relatedPages": [
+        "bayes-updating"
+      ]
+    },
+    {
+      "id": "boy-or-girl-paradox",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "男孩女孩悖论",
+        "en": "The boy or girl paradox"
+      },
+      "desc": {
+        "zh": "“至少一个是男孩”：问出来的是 1/3，随便遇见的是 1/2，问“星期二出生的男孩”是 13/27。",
+        "en": "“At least one is a boy”: 1/3 if you asked, 1/2 if you happened to meet him, 13/27 if you asked for a boy born on a Tuesday."
+      },
+      "aliases": {
+        "zh": [
+          "男孩女孩悖论",
+          "两个孩子问题",
+          "星期二出生的男孩"
+        ],
+        "en": [
+          "boy or girl paradox",
+          "two child problem",
+          "Tuesday boy problem"
+        ]
+      },
+      "relatedPages": [
+        "genetics-probability",
+        "bayes-updating"
+      ]
+    },
+    {
+      "id": "birthday-problem",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "生日悖论：23 个人就过半",
+        "en": "The birthday paradox: 23 people are enough"
+      },
+      "desc": {
+        "zh": "23 个人有 253 对，至少两人同一天生日的机会约 50.7%；真实出生数据下仍然是 23 人。",
+        "en": "Twenty-three people make 253 pairs, and the chance that two share a birthday is about 50.7%. With real birth data the number is still 23."
+      },
+      "aliases": {
+        "zh": [
+          "生日悖论",
+          "生日问题",
+          "23个人生日相同的概率",
+          "生日悖论计算器"
+        ],
+        "en": [
+          "birthday paradox",
+          "birthday problem",
+          "birthday paradox calculator",
+          "birthday paradox explained",
+          "why 23 people"
+        ]
+      },
+      "relatedPages": [
+        "counting-permutations",
+        "hashing"
+      ]
+    },
+    {
+      "id": "law-of-truly-large-numbers",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "极大数定律：巧合为什么常见",
+        "en": "The law of truly large numbers: why coincidences are common"
+      },
+      "desc": {
+        "zh": "每人每天百万分之一的事，在一百万人里一天至少发生一次的机会是 63%。",
+        "en": "Something with a one-in-a-million chance per person per day happens to at least one of a million people on 63% of days."
+      },
+      "aliases": {
+        "zh": [
+          "极大数定律",
+          "巧合为什么这么多",
+          "百万分之一的概率"
+        ],
+        "en": [
+          "law of truly large numbers",
+          "why coincidences happen",
+          "one in a million chance"
+        ]
+      },
+      "relatedPages": [
+        "numbers-lie",
+        "random-walks"
+      ]
+    },
+    {
+      "id": "probability-intuition-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "人真的不擅长概率吗（2026）",
+        "en": "Are people bad at probability? (2026)"
+      },
+      "desc": {
+        "zh": "人数格式的帮助有限，随机感是否算偏差、手感有多大、大脑是否抽样仍有争议；语言模型会背谜题答案。",
+        "en": "Counts of people help only so far. Whether our sense of randomness is a bias, how large the hot hand is and whether the brain samples are disputed. Language models recite puzzle answers."
+      },
+      "aliases": {
+        "zh": [
+          "人为什么不擅长概率",
+          "概率直觉",
+          "贝叶斯大脑 抽样"
+        ],
+        "en": [
+          "why are people bad at probability",
+          "probability intuition",
+          "Bayesian sampler"
+        ]
+      },
+      "relatedPages": [
+        "why-we-choose-badly",
+        "bayes-diagnostics"
+      ]
+    }
+  ]
+}

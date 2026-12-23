@@ -37,6 +37,7 @@ window.KNOWLEDGE_CATEGORIES = [
   { id: "psychology",  name: { zh: "心理与认知", en: "Psychology & Cognition" } },
   { id: "childhood",   name: { zh: "儿童成长与养育", en: "Childhood & Parenting" } },
   { id: "history",     name: { zh: "历史", en: "History" } },
+  { id: "philosophy",  name: { zh: "哲学与思辨", en: "Philosophy & Reasoning" } },
   { id: "society",     name: { zh: "社会与公共选择", en: "Society & Collective Choice" } },
   { id: "language",    name: { zh: "语言与语言学", en: "Language & Linguistics" } },
   { id: "arts",        name: { zh: "艺术", en: "Arts" } },
@@ -173,6 +174,9 @@ window.KNOWLEDGE_SUBTOPICS = {
   "history": [
     { id: "economy", name: { zh: "经济史", en: "Economic History" } },
     { id: "states", name: { zh: "国家与王朝", en: "States and Dynasties" } }
+  ],
+  "philosophy": [
+    { id: "reasoning", name: { zh: "推理与论证", en: "Reasoning" } }
   ],
   "childhood": [
     { id: "mind", name: { zh: "孩子的心智", en: "How Children Think and Feel" } },
@@ -355,6 +359,9 @@ window.KNOWLEDGE_ESSAYS = [
   "why-the-rich-get-richer",
   "what-causes-tides",
   "how-bread-rises",
+  "how-arguments-work",
+  "why-probability-fools-us",
+  "what-sleep-does",
   "scarcity-moves"
 ];
 
@@ -2802,6 +2809,13 @@ window.KNOWLEDGE_PAGES = [
     category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/what-exercise-changes/", created: "2026-12-10"
   },
   {
+    slug: "what-sleep-does",
+    title: { zh: "睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么", en: "Stages of Sleep: What Deep Sleep and REM Do" },
+    desc: { zh: "睡眠分哪几个阶段，深度睡眠和快速眼动睡眠各在做什么？用真实的整夜记录看周期是不是 90 分钟、手表准不准、少睡两周会怎样，以及哪些说法还在争论。", en: "Stages of sleep explained with real overnight recordings: what deep sleep and REM do, how long a cycle lasts, how accurate trackers are, what short nights cost." },
+    tags: [{ zh: "睡眠", en: "Sleep" }, { zh: "健康", en: "Health" }, { zh: "脑电波", en: "Brain Waves" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/what-sleep-does/", created: "2026-12-23"
+  },
+  {
     slug: "why-we-age",
     title: { zh: "人为什么会变老", en: "Why We Age" },
     desc: { zh: "身体每天都在修自己，为什么修着修着就修不动了？从成年后死亡率每八年翻一倍的冈珀茨曲线讲起，沿着演化上的“选择阴影”和拮抗多效性、把生物当成冗余机器的可靠性理论、端粒与细胞衰老、少吃能不能延寿、预期寿命和最长寿命为什么分开走，直到健康寿命与衰老前沿。", en: "The body repairs itself every day—so why does the repair eventually fall behind? Starting from the Gompertz curve where adult mortality doubles every eight years, through the evolutionary selection shadow and antagonistic pleiotropy, reliability theory of redundant machines, telomeres and cellular senescence, caloric restriction across species, why life expectancy rose while maximum lifespan barely moved, healthspan vs lifespan, and the frontier of ageing research." },
@@ -2977,6 +2991,13 @@ window.KNOWLEDGE_PAGES = [
     category: "math", subtopic: "linear-algebra", stage: "university", status: "live", path: "math/linear-algebra/how-much-is-in-a-table/", created: "2026-12-02"
   },
   {
+    slug: "how-arguments-work",
+    title: { zh: "逻辑谬误有哪些：一个论证怎样才算成立", en: "Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself" },
+    desc: { zh: "结论是真的，论证也可能是错的。用真值表和三个圆圈亲手检查一个论证，分清有效与可靠、演绎与归纳，看懂稻草人、滑坡、诉诸权威等常见逻辑谬误，以及它们什么时候其实不算错。", en: "What makes an argument valid or sound? Test one with a truth table and circles, then see common logical fallacies and when they are not mistakes." },
+    tags: [{ zh: "逻辑", en: "Logic" }, { zh: "哲学", en: "Philosophy" }, { zh: "谬误", en: "Fallacies" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/how-arguments-work/", created: "2026-12-23"
+  },
+  {
     slug: "what-travels-through-empty-space",
     title: { zh: "信号穿过真空的时候，到底是什么在传", en: "What Is Actually Travelling When a Signal Crosses Empty Space" },
     desc: { zh: "旅行者 1 号离我们一光日，中间什么都没有，信号还是到了。这篇从电场和磁场讲起：麦克斯韦的四条定律怎么让波自己跑起来，光速从哪两个常数里算出来，波怎么被甩出来、带着什么、遇到物质和大气会怎样，再到调制、链路预算、光纤、衍射极限和相控阵，最后是 2026 年的前沿。十四个可以动手的模型，每个都是真方程的缩小版。", en: "Voyager 1 is one light-day away with nothing in between, and its signal still arrives. This essay starts from electric and magnetic fields: how Maxwell's four laws make a wave that carries itself, how the speed of light falls out of two bench-top constants, how waves are radiated, what they carry, and what matter and the atmosphere do to them; then modulation, link budgets, optical fibre, the diffraction limit and phased arrays, and the frontier as of 2026. Fourteen hands-on models, each the real equation at small scale." },
@@ -2996,6 +3017,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "从原子质量、库仑势垒、隧穿和劳森判据，一路走到托卡马克、惯性约束、氚与中子，再到截至 2026 年的实验记录和 1976 年的经费规划：聚变为什么这么难，又为什么总是“还要三十年”。", en: "From atomic masses, the Coulomb barrier, tunnelling and the Lawson criterion, through tokamaks, inertial confinement, tritium and neutrons, to the experimental record as of 2026 and the 1976 funding plans: why fusion is so hard, and why it is always “thirty years away”." },
     tags: [{ zh: "核聚变", en: "Nuclear Fusion" }, { zh: "等离子体", en: "Plasma" }, { zh: "劳森判据", en: "Lawson Criterion" }, { zh: "长文", en: "Long-form Essay" }],
     category: "physics", subtopic: "modern", stage: "university", status: "live", path: "physics/modern/why-fusion-is-hard/", created: "2026-11-18"
+  },
+  {
+    slug: "why-probability-fools-us",
+    title: { zh: "三门问题和生日悖论：概率为什么总骗人", en: "Monty Hall Problem and Birthday Paradox: Why Probability Fools Us" },
+    desc: { zh: "三门问题为什么换门能赢 2/3？生日悖论为什么 23 个人就过半？亲手玩一遍，把主持人的规则改一改，再学一个五步法，拆开下一道概率题。", en: "The Monty Hall problem and birthday paradox explained with fractions: why switching wins 2/3, why 23 people are enough, and how to solve the next puzzle." },
+    tags: [{ zh: "概率谜题", en: "Probability Puzzles" }, { zh: "条件概率", en: "Conditional Probability" }, { zh: "直觉与偏差", en: "Intuition and Bias" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "probability", subtopic: "basics", stage: "senior", status: "live", path: "probability/basics/why-probability-fools-us/", created: "2026-12-23"
   },
   {
     slug: "how-we-know-what-causes-what",
