@@ -106,7 +106,7 @@ ok('every bound number is finite', Object.values(B).every(v => /^-?[\d.,]+$/.tes
   const used = [...app.matchAll(/t\('([a-z0-9.]+)'[,)]/gi)].map(m => m[1]).filter(k => k.includes('.') && !k.endsWith('.')), missing = [...new Set(used)].filter(k => Z[k] == null);
   ok('every literal key app.js uses exists', missing.length === 0, missing.join());
   for (const [pre, keys] of Object.entries(PJ.dynamicKeys)) for (const k of keys) ok(`dynamic key ${pre}.${k} exists`, Z[pre + '.' + k] != null);
-  ok('page.json layout is essay, no status while a draft', PJ.layout === 'essay' && PJ.status == null);
+  ok('page.json layout is essay, live', PJ.layout === 'essay' && PJ.status === 'live');
   ok('data licence is stated on the page', /CC BY|知识共享署名 4.0/.test(JSON.stringify(Z) + raw) && /Creative Commons Attribution 4.0/.test(JSON.stringify(E)));
   const REG = JSON.parse(fs.readFileSync(path.join(DIR, 'REGISTRY.json'), 'utf8'));
   for (const [l, T] of [['zh', Z], ['en', E]]) ok(`REGISTRY ${l} title and description match the page`, T['doc.title'].startsWith(REG.title[l]) && T['doc.desc'] === REG.desc[l], T['doc.title']);

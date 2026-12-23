@@ -495,7 +495,7 @@ They fall into three groups below. For the wider replication record of famous ps
 - **Is inflammation the link in the middle?** Chronic stress, low-grade inflammation and depression often occur together. Anti-inflammatory drugs may help some people with depression, but it is not clear which ones. {#c3}
 - **Does early stress leave lasting molecular marks?** The work on rat pups is elegant; the human results are mostly correlations in small samples. {#c4}
 
-The third group changes quickly, and this is the general picture as the author knows it, not a literature review. "Fallen" refers to that specific claim, not to everything around it. {.take}
+The third group changes quickly, and this is the general picture as the author knows it, not a literature review. "Fallen" refers to that specific claim, not to everything around it. For what a watch’s “stress score” is worked out from, see [[what-a-smartwatch-can-measure#ch7|How Accurate Are Smartwatches?, chapter 7]]. {.take}
 
 ## Which Stress Should You Cut, and Which Can You Keep? {#ch11}
 

@@ -61,6 +61,11 @@
    "from": "ch10.p1",
    "to": "why-we-choose-badly",
    "anchor": "ch7"
+  },
+  {
+   "from": "ch10.limit",
+   "to": "what-a-smartwatch-can-measure",
+   "anchor": "ch7"
   }
  ],
  "backlinks": [
@@ -137,6 +142,15 @@
     {
      "from": "ch8",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "what-a-smartwatch-can-measure",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch10"
     }
    ]
   }

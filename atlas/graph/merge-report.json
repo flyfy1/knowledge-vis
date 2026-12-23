@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1727,
-    "edges": 3021,
+    "nodes": 1734,
+    "edges": 3031,
     "trails": 14,
     "questions": 124,
-    "fragments": 350
+    "fragments": 351
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -11519,6 +11519,154 @@
       ]
     },
     {
+      "concept": "photoplethysmography",
+      "page": "fourier",
+      "taughtBy": [
+        "fourier",
+        "spectrum",
+        "superposition"
+      ]
+    },
+    {
+      "concept": "photoplethysmography",
+      "page": "sampling",
+      "taughtBy": [
+        "sampling"
+      ]
+    },
+    {
+      "concept": "photoplethysmography",
+      "page": "what-sleep-does",
+      "taughtBy": [
+        "sleep-stages-cycle",
+        "rem-vs-deep-sleep",
+        "sleep-memory-consolidation",
+        "chronic-sleep-restriction",
+        "sleep-duration-need",
+        "insomnia-cbt-evidence",
+        "sleep-function-frontier"
+      ]
+    },
+    {
+      "concept": "motion-artefact-cadence-lock",
+      "page": "fourier",
+      "taughtBy": [
+        "fourier",
+        "spectrum",
+        "superposition"
+      ]
+    },
+    {
+      "concept": "motion-artefact-cadence-lock",
+      "page": "convolution",
+      "taughtBy": [
+        "convolution"
+      ]
+    },
+    {
+      "concept": "heart-rate-variability-rmssd",
+      "page": "what-exercise-changes",
+      "taughtBy": [
+        "energy-systems-critical-power",
+        "vo2max-oxygen-chain",
+        "fitness-fatigue-model",
+        "strength-neural-hypertrophy",
+        "exercise-dose-response",
+        "exercise-frontier"
+      ]
+    },
+    {
+      "concept": "pulse-oximetry-two-colours",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "energy-expenditure-estimate-error",
+      "page": "what-exercise-changes",
+      "taughtBy": [
+        "energy-systems-critical-power",
+        "vo2max-oxygen-chain",
+        "fitness-fatigue-model",
+        "strength-neural-hypertrophy",
+        "exercise-dose-response",
+        "exercise-frontier"
+      ]
+    },
+    {
+      "concept": "energy-expenditure-estimate-error",
+      "page": "why-weight-is-hard-to-lose",
+      "taughtBy": [
+        "body-weight-energy-dynamics",
+        "metabolic-adaptation",
+        "appetite-feedback-leptin",
+        "diet-trials-low-carb-low-fat",
+        "glp1-weight-loss-drugs",
+        "weight-loss-frontier"
+      ]
+    },
+    {
+      "concept": "wearable-alert-predictive-value",
+      "page": "bayes-diagnostics",
+      "taughtBy": [
+        "positive-predictive-value"
+      ]
+    },
+    {
+      "concept": "wearable-alert-predictive-value",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "wearable-alert-predictive-value",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "wearable-frontier",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "wearable-frontier",
+      "page": "what-stress-does",
+      "taughtBy": [
+        "hpa-axis-cortisol-feedback",
+        "arousal-performance-inverted-u",
+        "allostatic-load",
+        "controllability-learned-helplessness",
+        "challenge-threat-appraisal",
+        "social-gradient-health",
+        "stress-research-frontier"
+      ]
+    },
+    {
       "concept": "dcf-valuation",
       "page": "compound-interest",
       "taughtBy": [
@@ -20623,16 +20771,16 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3751520,
+  "sizeBytes": 3763410,
   "questionsBytes": 173006,
-  "combinedBytes": 3924526,
-  "indexBytes": 69274,
+  "combinedBytes": 3936416,
+  "indexBytes": 69557,
   "chunkBytes": {
     "math.nodes": 72088,
     "math.edges": 212443,
     "math.questions": 36438,
     "waves.nodes": 80533,
-    "waves.edges": 171874,
+    "waves.edges": 172773,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
     "circuits.edges": 90862,
@@ -20641,13 +20789,13 @@
     "systems.edges": 130665,
     "systems.questions": 21577,
     "measurement.nodes": 61837,
-    "measurement.edges": 222827,
+    "measurement.edges": 224207,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 98094,
     "matter.questions": 7898,
     "life.nodes": 154619,
-    "life.edges": 139122,
+    "life.edges": 140063,
     "life.questions": 2806,
     "earth.nodes": 64364,
     "earth.edges": 102971,
@@ -20658,8 +20806,8 @@
     "society.nodes": 343575,
     "society.edges": 500408,
     "society.questions": 3743,
-    "tech.nodes": 64372,
-    "tech.edges": 118222,
+    "tech.nodes": 69799,
+    "tech.edges": 122808,
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3036,
@@ -20672,7 +20820,7 @@
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
     "titles.zh.society": 14701,
-    "titles.zh.tech": 3134,
+    "titles.zh.tech": 3408,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
     "titles.en.circuits": 1871,
@@ -20683,7 +20831,7 @@
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
     "titles.en.society": 17260,
-    "titles.en.tech": 3710
+    "titles.en.tech": 4035
   },
   "titleBytes": {
     "titles.zh.math": 3036,
@@ -20696,7 +20844,7 @@
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
     "titles.zh.society": 14701,
-    "titles.zh.tech": 3134,
+    "titles.zh.tech": 3408,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
     "titles.en.circuits": 1871,
@@ -20707,11 +20855,11 @@
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
     "titles.en.society": 17260,
-    "titles.en.tech": 3710
+    "titles.en.tech": 4035
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 96729
+  "upfrontBytes": 97012
 }

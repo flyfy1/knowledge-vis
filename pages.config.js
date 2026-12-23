@@ -379,6 +379,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-children-draw-that-way",
   "can-children-wait",
   "what-keeps-us-going",
+  "what-a-smartwatch-can-measure",
   "scarcity-moves"
 ];
 
@@ -3215,6 +3216,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "生育率今天降下来，为什么人口要几十年后才开始减，而且很难再升回去？从人口金字塔和总和生育率讲起：2.1 为什么是更替水平，推迟生育怎样让数字暂时偏低，人口惯性怎样让已经出生的人决定未来三十年，人口转变的几个阶段和生育率下降的原因，东亚为什么低到 1 以下，鼓励生育的政策效果有多大，老龄化怎样改变养老金的账，联合国和 IHME 的预测为什么不同。六个可以动手的模型，最后是 2026 年的前沿和读人口新闻的五个问题。", en: "If fertility falls today, why does a population take decades to start shrinking, and why is it so hard to turn back? Starting from the population pyramid and the total fertility rate: why 2.1 is the replacement level, how postponing births pushes the numbers down for a while, how population momentum lets the people already born set the next thirty years, the stages of the demographic transition and why fertility falls, why East Asia has fallen to around one child per woman or below, how much pro-natal policies achieve, how ageing changes the arithmetic of pensions, and why the UN and IHME projections differ. Six hands-on models, ending with the 2026 frontier and five questions for reading population news." },
     tags: [{ zh: "人口学", en: "Demography" }, { zh: "生育率", en: "Fertility" }, { zh: "老龄化", en: "Population Ageing" }, { zh: "人口预测", en: "Population Projections" }, { zh: "长文", en: "Long-form Essay" }],
     category: "society", subtopic: "population", stage: "senior", status: "live", path: "society/population/why-fewer-babies/", created: "2026-12-10"
+  },
+  {
+    slug: "what-a-smartwatch-can-measure",
+    title: { zh: "智能手表准吗：心率、血压、睡眠和卡路里是怎么测的", en: "How Accurate Are Smartwatches? What They Measure and What They Guess" },
+    desc: { zh: "手表上的数字，哪些是量出来的，哪些是猜出来的？从一束绿光讲起，看心率、心率变异性、血氧、卡路里、睡眠和血压各有多少证据，以及房颤提醒响了有几成是真的。", en: "How accurate are smartwatches for heart rate, HRV, blood oxygen, calories, sleep and blood pressure? What is measured, what is guessed, and what alerts mean." },
+    tags: [{ zh: "智能手表", en: "Smartwatches" }, { zh: "心率", en: "Heart Rate" }, { zh: "心率变异性", en: "Heart Rate Variability" }, { zh: "测量误差", en: "Measurement Error" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "tech", subtopic: "devices", stage: "senior", status: "live", path: "tech/devices/what-a-smartwatch-can-measure/", created: "2026-12-23"
   },
   {
     slug: "how-a-solar-cell-works",

@@ -210,7 +210,7 @@ nav6: 6 Squint first
 
 Step 6 · Finale {#s6k .step-kicker i18n=text}
 
-Anti-aliasing suppresses high frequencies before decimation. Both sides use the same source and decimator; the right side first applies a **finite box convolution twice**. Compare how much moiré weakens and how much detail is lost. A box filter has sidelobes and cannot guarantee zero aliasing; results depend on the pattern and stride. This image example is not an ideal brick-wall low-pass. {#s6e .explain}
+Anti-aliasing suppresses high frequencies before decimation. Both sides use the same source and decimator; the right side first applies a **finite box convolution twice**. Compare how much moiré weakens and how much detail is lost. A box filter has sidelobes and cannot guarantee zero aliasing; results depend on the pattern and stride. This image example is not an ideal brick-wall low-pass. A watch samples light to count heartbeats, and a swinging arm can make it lock on to the wrong rhythm; see [[what-a-smartwatch-can-measure#ch3|How Accurate Are Smartwatches?, chapter 3]]. {#s6e .explain}
 
 ::: html step6-1
 s6direct: Direct decimation

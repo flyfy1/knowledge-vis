@@ -18,6 +18,16 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch7.p2",
+   "to": "what-sleep-does",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "what-stress-does",
+   "anchor": "ch10"
+  },
+  {
    "from": "ch7.p4",
    "to": "what-exercise-changes",
    "anchor": "ch2"
@@ -43,15 +53,58 @@
    "anchor": "step2"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-exercise-changes",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "what-sleep-does",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "bayes-diagnostics",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "what-stress-does",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "sampling",
+   "links": [
+    {
+     "from": "step6",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
  "related": [
   "fourier",
-  "sampling",
   "convolution",
-  "what-exercise-changes",
   "how-to-read-a-medical-study",
   "why-weight-is-hard-to-lose",
-  "bayes-diagnostics",
   "numbers-lie",
   "signal-detection"
  ],

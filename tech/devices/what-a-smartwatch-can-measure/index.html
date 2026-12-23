@@ -144,7 +144,7 @@
   }
 </style>
 <link rel="stylesheet" href="../../../page-provenance.css">
-<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261121a">
+<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261223d">
 </head>
 <body>
 <div class="topbar">
@@ -160,6 +160,7 @@
     <p class="sub" data-i18n-html="hero.sub">手表上的数字，<br>哪些是量出来的，哪些是猜出来的？</p>
     <p class="lead" data-i18n-html="hero.lead">先说结论。手表真正量到的只有几样：反射回来的光、手腕的晃动，有的还有皮肤上的微弱电压。<strong>安静时的心率离测量最近，平均误差多在每分钟几次，也有到 10 次的；一动起来更容易出错。卡路里、睡眠分期、压力分数、最大摄氧量，都是软件根据这几样信号推算的，误差大得多。</strong>没有袖带的血压，目前欧美的专业学会都不建议拿来诊断或调药。心律提醒能发现一些真的问题，可是对一个年轻、健康的人，响一次并不等于有病。下面一项一项看：它量了什么，猜了什么，在谁身上、用哪一款设备验证过。</p>
     <p class="note" data-i18n-html="hero.note">这篇文章由 AI 写成，写的时候查了来源，文末列出哪些读了全文、哪些只读了摘要。研究里的设备大多已经是旧款，软件也一直在更新，所以每个数字都注明型号和年份，它们不能直接套到你手上那一块，也不能用来给品牌排名。标明“我的设定”的参数是我选的，你可以拖动。这里讲原理和证据，不判断你的身体状况，也不是医疗建议。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-what-a-smartwatch-can-measure-20261223" data-source-revision="766b098138384f5bddee0a8edb09d64c0d72c001" data-model="claude-opus-5-6" data-thinking="thinking unavailable"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Claude Code（claude-opus-5-6）编写，中英文两版由同一个模型写成；写作时查阅了论文摘要、部分全文和官方页面，文末列出来源；真实信号来自公开数据集 PPG-DaLiA（CC BY 4.0），模型数字由页面代码算出并有测试钉住。</span><span class="provenance-en" lang="en">This essay was written with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; it consulted paper abstracts, some full texts and official pages while writing, listed at the end; the real signals come from the public data set PPG-DaLiA (CC BY 4.0), and model numbers come from the page's own code and are pinned by tests.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-6 · 思考深度：thinking unavailable</span><span class="provenance-en" lang="en">Model: claude-opus-5-6 · Thinking: thinking unavailable</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：手表里到底有哪些传感器？；手表背面的绿光是怎么数心跳的？；运动时手表测的心率准吗？；心率变异性是什么，为什么少一拍就全乱了？；手表怎么测血氧？肤色会影响准确度吗？；手表算的卡路里准吗？；手表怎么知道我的压力、睡眠和最大摄氧量？；手表测血压准吗？；手表提醒房颤或高血压，有几成是真的？；还有哪些问题没有答案？；手表的数据该怎么看，什么时候该看医生？。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: What sensors does a smartwatch have?; How does the green light on a watch count heartbeats?; Are smartwatch heart rates accurate during exercise?; What is heart rate variability, and why does one missed beat ruin it?; How does a watch measure blood oxygen, and does skin tone matter?; How accurate are smartwatches for calories burned?; How does a smartwatch measure stress, sleep and VO₂ max?; How does a smartwatch measure blood pressure, and is it accurate?; If a watch warns of AFib or high blood pressure, how often is it right?; What do we still not know about smartwatch data?; How should you read smartwatch data, and when should you see a doctor?.</span></p><p>claude-code-what-a-smartwatch-can-measure-20261223 · <a href="https://github.com/flyfy1/knowledge-vis/commit/766b098138384f5bddee0a8edb09d64c0d72c001"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 766b0981</a></p></details>
   </div>
 </header>
 
@@ -481,17 +482,22 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../../health/body/what-exercise-changes/">运动到底改变了身体什么</a>：<a href="../../../health/body/what-exercise-changes/#ch2">该文第 2 章</a> → <a href="#ch7">本页第 7 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../../health/body/what-sleep-does/">睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么</a>：<a href="../../../health/body/what-sleep-does/#ch4">该文第 4 章</a> → <a href="#ch3">本页第 3 章</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../../probability/inference/bayes-diagnostics/">贝叶斯诊断 · 阳性结果说明什么？</a>：<a href="../../../probability/inference/bayes-diagnostics/#step3">该课第 3 步</a> → <a href="#ch9">本页第 9 章</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../../psychology/emotion/what-stress-does/">压力对身体和脑做了什么</a>：<a href="../../../psychology/emotion/what-stress-does/#ch10">该文第 10 章</a> → <a href="#ch7">本页第 7 章</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../../signal/sampling/sampling/">采样与混叠 · 偷看得太懒，就会看错</a>：<a href="../../../signal/sampling/sampling/#step6">该课第 6 步</a> → <a href="#ch3">本页第 3 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/fourier/">傅里叶变换 · 一步一交互</a></li>
-      <li data-i18n-html="site.rel.2"><a href="../../../variants/claude-code/sampling/">采样与混叠 · 偷看得太懒，就会看错</a></li>
-      <li data-i18n-html="site.rel.3"><a href="../../../variants/claude-code/convolution/">卷积 · 一步一交互</a></li>
-      <li data-i18n-html="site.rel.4"><a href="../../../health/body/what-exercise-changes/">运动到底改变了身体什么</a></li>
-      <li data-i18n-html="site.rel.5"><a href="../../../health/evidence/how-to-read-a-medical-study/">一条健康新闻该信几分</a></li>
-      <li data-i18n-html="site.rel.6"><a href="../../../health/body/why-weight-is-hard-to-lose/">体重为什么难减</a></li>
-      <li data-i18n-html="site.rel.7"><a href="../../../probability/inference/bayes-diagnostics/">贝叶斯诊断 · 阳性结果说明什么？</a></li>
-      <li data-i18n-html="site.rel.8"><a href="../../../probability/everyday/numbers-lie/">数字没有说谎，结论却错了</a></li>
-      <li data-i18n-html="site.rel.9"><a href="../../../psychology/cognition/signal-detection/">信号检测论 · 分得清，和愿意说“有”，是两回事</a></li>
+      <li data-i18n-html="site.rel.2"><a href="../../../variants/claude-code/convolution/">卷积 · 一步一交互</a></li>
+      <li data-i18n-html="site.rel.3"><a href="../../../health/evidence/how-to-read-a-medical-study/">一条健康新闻该信几分</a></li>
+      <li data-i18n-html="site.rel.4"><a href="../../../health/body/why-weight-is-hard-to-lose/">体重为什么难减</a></li>
+      <li data-i18n-html="site.rel.5"><a href="../../../probability/everyday/numbers-lie/">数字没有说谎，结论却错了</a></li>
+      <li data-i18n-html="site.rel.6"><a href="../../../psychology/cognition/signal-detection/">信号检测论 · 分得清，和愿意说“有”，是两回事</a></li>
     </ul>
   </div>
 </section>
@@ -499,11 +505,11 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>数据。</strong>第 3、4 章的真实信号来自 PPG-DaLiA（Reiss、Indlekofer、Schmidt，2019，UCI 机器学习库，<a href="https://doi.org/10.24432/C53890">doi.org/10.24432/C53890</a>，<a href="https://creativecommons.org/licenses/by/4.0/">知识共享署名 4.0 许可</a>），论文为 Reiss 等 2019，Sensors 19(14):3079。只用了一位参与者（S10）。改动：光信号从每秒 64 点平均成 32 点，加速度只留大小，去掉平均值并取整；心跳间隔取自坐着时的心电图。设备是研究用腕带 Empatica E4，不是消费手表。</p><p><strong>来源（读了全文、部分全文或官方页面）。</strong>Reiss 等 2019；Shcherbina 等 2017（J. Pers. Med.）；Bent 等 2020（npj Digital Medicine）；Koerber 等 2023；Fuller 等 2020（JMIR mHealth）；Shaffer 与 Ginsberg 2017；Miller 等 2026（四款消费级血氧设备）；Moon 等 2026（血氧仪原理）；Cisnal 等 2026（无袖带血压综述）；Walzel 等 2026（Galaxy Watch 5）；美国食品药品监督管理局文件 K250507、K212516，2026 年 1 月 6 日的一般健康产品指南，及其关于血氧仪、未经许可的血压设备、手表测血糖的页面；三星的血压功能支持页面（28 天校准）和 2020 年、2026 年的公告；华为 Watch D2 产品页；美国心脏协会 2025 年 12 月 11 日新闻稿；美国预防服务工作组 2022；英国国民保健署“房颤”“心慌”“血压测量”；苹果支持页面。</p><p><strong>来源（只读了摘要）。</strong>Fine 等 2021；Natarajan 等 2020；Sheridan 等 2020；Dial 等 2025；Shi 等 2022；Fawzy 等 2022；Kasiak 等 2023（最大心率公式）；Tanaka 等 2001；Lambe 等 2026（Pixel Watch 3；Apple Watch Series 10）；Molina-Garcia 等 2022；Chinoy 等 2020；Robbins 等 2024；Siepe 等 2025；欧洲高血压学会 2023；欧洲心脏病学会 2026；Perez 等 2019（苹果心脏研究）；Lubitz 等 2022；Lowres 等 2019；2026 年房颤筛查荟萃分析。</p><p><strong>二手来源。</strong>《美国医学会杂志》2026 年关于高血压提醒的研究短文（Cohen 等）没有摘要，原文也没能打开；数字来自犹他大学新闻稿和美国家庭医师学会网站上的介绍，两处一致。</p><p><strong>模型。</strong>各章模型都是简化，由本页代码计算，并有测试核对。它们说明误差从哪里来，不代表任何一款手表的实际算法。本文由 Claude Code（claude-opus-5-6）编写，2026 年 12 月。这里是一般信息，不是医疗建议。</p></div></footer>
 
-<script src="data.js?v=20261223a"></script>
-<script src="models.js?v=20261223a"></script>
-<script src="copy.zh.js?v=20261223a"></script>
-<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
-<script src="app.js?v=20261223a"></script>
-<script defer src="../../../site-nav.js?v=sn-20261121a"></script>
+<script src="data.js?v=20261223b"></script>
+<script src="models.js?v=20261223b"></script>
+<script src="copy.zh.js?v=20261223b"></script>
+<script src="copy.en.js?v=20261223b" onerror="void 0"></script>
+<script src="app.js?v=20261223b"></script>
+<script defer src="../../../site-nav.js?v=sn-20261223d"></script>
 </body>
 </html>

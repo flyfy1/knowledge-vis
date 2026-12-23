@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "sampling",
- "refs": [],
+ "refs": [
+  {
+   "from": "s6e",
+   "to": "what-a-smartwatch-can-measure",
+   "anchor": "ch3"
+  }
+ ],
  "backlinks": [
   {
    "from": "why-notes-sound-good-together",
@@ -93,6 +99,15 @@
     {
      "from": "step6",
      "to": "step4"
+    }
+   ]
+  },
+  {
+   "from": "what-a-smartwatch-can-measure",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step3"
     }
    ]
   },

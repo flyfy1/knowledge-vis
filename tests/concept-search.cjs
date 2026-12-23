@@ -1379,6 +1379,15 @@ chapters.push(
   ['过度理由效应', 'overjustification effect', MOTIV + '#ch6'],
   ['目标设定理论', 'goal setting theory', MOTIV + '#ch7'],
 );
+// what-a-smartwatch-can-measure (2026-12-23, tech/devices).
+const WATCH = 'tech/devices/what-a-smartwatch-can-measure/';
+chapters.push(
+  ['智能手表', 'how accurate are smartwatches', WATCH + '#ch2'],
+  ['运动伪影', 'cadence lock', WATCH + '#ch3'],
+  ['心率变异性', 'heart rate variability', WATCH + '#ch4'],
+  ['血氧仪原理', 'pulse oximeter', WATCH + '#ch5'],
+  ['手表房颤提醒', 'smartwatch AFib alert', WATCH + '#ch9'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

@@ -65,7 +65,7 @@ const STRINGS = {
     s2readout: "患病率 {p}（第 1 步设定）· 灵敏度 {se} · 特异度 {sp}：{ill} 个病人 → 阳性 {tp}、漏诊 {fn}；{healthy} 个健康人 → 误报 {fp}、阴性 {tn}。误报率 = 1 − 特异度 = {fpr}。",
     s3t: "拿到阳性报告，该在哪一群人里数病人？",
     s3k: "第 3 步 · 拿到结果之后",
-    s3e: "这一步要回答：已知结果是阳性，这个人患病的概率 P(病 | 阳性) 是多少？关键是<strong>换分母</strong>：拿到阳性报告，说明你落在「所有阳性的人」这一群里，阴性的人已经与你无关。所以 P(病 | 阳性) = 真阳性 ÷ 全部阳性 = 真阳性 ÷ (真阳性 + 误报)。这个数叫<strong>阳性预测值</strong>，也就是看到阳性之后的<strong>后验概率</strong>（「后」指看到结果之后）。拿到阴性时同理，分母换成全部阴性：P(病 | 阴性) = 漏诊 ÷ (漏诊 + 真阴性)。「按结果重排」图把 1000 人按检测结果重新排列，选中的一组用橙框框出，其余变暗；「横轴：患病率」那张曲线图画出这两个后验概率怎样随患病率变化（灵敏度、特异度用第 2 步的值）。睡眠手表说“这是深度睡眠”时有多少是真的，算法一样，见<a href=\"../../../health/body/what-sleep-does/#ch4\">《睡眠的几个阶段》第 4 章</a>。",
+    s3e: "这一步要回答：已知结果是阳性，这个人患病的概率 P(病 | 阳性) 是多少？关键是<strong>换分母</strong>：拿到阳性报告，说明你落在「所有阳性的人」这一群里，阴性的人已经与你无关。所以 P(病 | 阳性) = 真阳性 ÷ 全部阳性 = 真阳性 ÷ (真阳性 + 误报)。这个数叫<strong>阳性预测值</strong>，也就是看到阳性之后的<strong>后验概率</strong>（「后」指看到结果之后）。拿到阴性时同理，分母换成全部阴性：P(病 | 阴性) = 漏诊 ÷ (漏诊 + 真阴性)。「按结果重排」图把 1000 人按检测结果重新排列，选中的一组用橙框框出，其余变暗；「横轴：患病率」那张曲线图画出这两个后验概率怎样随患病率变化（灵敏度、特异度用第 2 步的值）。睡眠手表说“这是深度睡眠”时有多少是真的，算法一样，见<a href=\"../../../health/body/what-sleep-does/#ch4\">《睡眠的几个阶段》第 4 章</a>。手表的房颤和高血压提醒有几成是真的，也这样算，见<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch9\">《智能手表准吗》第 9 章</a>。",
     seePos: "看阳性的人",
     seeNeg: "看阴性的人",
     c3aria: "1000 人按检测结果重排，选中一组被框出",
@@ -138,7 +138,8 @@ const STRINGS = {
     "site.bl.7": "<a href=\"../../basics/why-probability-fools-us/\">三门问题和生日悖论：概率为什么总骗人</a>：<a href=\"../../basics/why-probability-fools-us/#ch10\">该文第 10 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.8": "<a href=\"../../everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.9": "<a href=\"../how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：<a href=\"../how-we-know-what-causes-what/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.10": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">大脑是怎么分工的</a>：<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch11\">该文第 11 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.10": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">大脑是怎么分工的</a>：<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch11\">该文第 11 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.11": "<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/\">智能手表准吗：心率、血压、睡眠和卡路里是怎么测的</a>：<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch9\">该文第 9 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     pageTitle: "Bayes Diagnostics · What a Positive Result Really Tells You",
@@ -201,7 +202,7 @@ const STRINGS = {
     s2readout: "Prevalence {p} (set in step 1) · sensitivity {se} · specificity {sp}: {ill} ill people → {tp} positive, {fn} missed; {healthy} healthy people → {fp} false alarms, {tn} negative. False-positive rate = 1 − specificity = {fpr}.",
     s3t: "With a positive report in hand, which group do you count the ill in?",
     s3k: "Step 3 · After the result",
-    s3e: "This step asks: given a positive result, what is P(ill | positive)? The key is a <strong>new denominator</strong>. A positive report tells you that you belong to the group of everyone who tested positive; the negatives no longer concern you. So P(ill | positive) = true positives ÷ all positives = true positives ÷ (true positives + false alarms). This number is the <strong>positive predictive value</strong>: the <strong>posterior probability</strong> after seeing a positive (\"posterior\" as in after the result). A negative works the same way with all negatives as the denominator: P(ill | negative) = missed ÷ (missed + true negatives). The \"Grouped by result\" picture regroups the 1,000 people by test result, boxes the chosen group in orange and dims the rest; the \"x: prevalence\" curve chart shows how both posteriors change with prevalence (using the sensitivity and specificity from step 2). How often a sleep tracker is right when it says \"deep sleep\" is the same sum; see <a href=\"../../../health/body/what-sleep-does/#ch4\">Stages of Sleep, chapter 4</a>.",
+    s3e: "This step asks: given a positive result, what is P(ill | positive)? The key is a <strong>new denominator</strong>. A positive report tells you that you belong to the group of everyone who tested positive; the negatives no longer concern you. So P(ill | positive) = true positives ÷ all positives = true positives ÷ (true positives + false alarms). This number is the <strong>positive predictive value</strong>: the <strong>posterior probability</strong> after seeing a positive (\"posterior\" as in after the result). A negative works the same way with all negatives as the denominator: P(ill | negative) = missed ÷ (missed + true negatives). The \"Grouped by result\" picture regroups the 1,000 people by test result, boxes the chosen group in orange and dims the rest; the \"x: prevalence\" curve chart shows how both posteriors change with prevalence (using the sensitivity and specificity from step 2). How often a sleep tracker is right when it says \"deep sleep\" is the same sum; see <a href=\"../../../health/body/what-sleep-does/#ch4\">Stages of Sleep, chapter 4</a>. How many atrial fibrillation or high blood pressure alerts on a watch are real is worked out the same way; see <a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch9\">How Accurate Are Smartwatches?, chapter 9</a>.",
     seePos: "Look at the positives",
     seeNeg: "Look at the negatives",
     c3aria: "1,000 people regrouped by test result, with the chosen group boxed",
@@ -274,7 +275,8 @@ const STRINGS = {
     "site.bl.7": "<a href=\"../../basics/why-probability-fools-us/\">Monty Hall Problem and Birthday Paradox: Why Probability Fools Us</a>: <a href=\"../../basics/why-probability-fools-us/#ch10\">its chapter 10</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.8": "<a href=\"../../everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#step1\">this page step 1</a>",
     "site.bl.9": "<a href=\"../how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>: <a href=\"../how-we-know-what-causes-what/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.10": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">Parts of the Brain and What They Do</a>: <a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch11\">its chapter 11</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.10": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">Parts of the Brain and What They Do</a>: <a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch11\">its chapter 11</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.11": "<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/\">How Accurate Are Smartwatches? What They Measure and What They Guess</a>: <a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch9\">its chapter 9</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 
