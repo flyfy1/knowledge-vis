@@ -3640,7 +3640,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-batteries-hold-so-little-20261118",
       "kind": "original",
-      "sourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7",
+      "sourceRevision": "ca7197ff999a1d4336ea992a8f8375d9fc2c58bf",
       "scope": {
         "zh": "整篇长文从零编写：半反应与电池电压、为什么是锂与电芯里不干活的质量、电压曲线、固相扩散、快充为什么最后 20% 慢、热失控、衰老、成本学习曲线、截至 2026 年 11 月的前沿、读电池新闻的问题",
         "en": "Whole essay written from scratch: half-reactions and cell voltage, why lithium and the mass in a cell that does no work, voltage curves, solid-state diffusion, why the last 20% of a fast charge is slow, thermal runaway, ageing, the cost learning curve, the frontier as of November 2026, questions for battery news"
@@ -3648,7 +3648,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) and finished on 2026-11-18 by a Claude Code sub-agent (model not recorded); the English copy was translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-11-18 by a separate Claude Code session (claude-fable-5-2), with the review completed and its fixes applied by a third session. See the page BRIEF.md and specs/reviews/why-batteries-hold-so-little-review-20261118.md.",
       "path": "chemistry/reactions/why-batteries-hold-so-little/index.html",
       "originalSourceRevision": "b60bb4cd9adf165d65fff2e0fc616b4a2d0a2b59",
-      "previousSourceRevision": "b60bb4cd9adf165d65fff2e0fc616b4a2d0a2b59"
+      "previousSourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7"
     },
     "why-one-rate-moves-everything": {
       "developer": "Claude Code",
@@ -4243,8 +4243,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-electricity-reaches-you-20261202",
       "kind": "original",
-      "sourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
-      "previousSourceRevision": "d999850479f584353edcef8595547c7e99afee54",
+      "sourceRevision": "ca7197ff999a1d4336ea992a8f8375d9fc2c58bf",
+      "previousSourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
       "scope": {
         "zh": "整篇长文从零编写：电线里没有仓库；调速器：几秒钟内把汽门开大；你来当一天调度员；为什么要升到几十万伏；变压器，和交流电为什么赢了；三根线为什么够用；谁来发电：一条排好的队；太阳落山的那三个小时；把中午的电搬到晚上；大停电是怎么发生的；下次再按开关",
         "en": "Whole essay written from scratch: There is no warehouse in the wires; Governors: opening the valves within seconds; You play grid operator for a day; Why go up to hundreds of kilovolts; The transformer, and why AC won; Why three wires are enough; Who generates: a queue already set; The three hours after sunset; Moving midday power to the evening; How a blackout happens; Next time you flip the switch"
@@ -5216,7 +5216,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-an-engine-moves-a-car-20261223",
       "kind": "original",
-      "sourceRevision": "2687108e7e794d0b0a170a3a93b4f2b465b98cbe",
+      "sourceRevision": "ca7197ff999a1d4336ea992a8f8375d9fc2c58bf",
       "previousSourceRevision": "2687108e7e794d0b0a170a3a93b4f2b465b98cbe",
       "scope": {
         "zh": "整篇长文从零编写：四冲程发动机是怎么把汽油变成转动的？；发动机的效率为什么上不去？；扭矩和马力有什么区别？扭矩曲线为什么中间鼓？；油车为什么需要变速箱？；电动机是怎么转起来的？为什么一起步就有最大扭矩？；一百公里的能量去哪了？；城里输给刹车，高速输给风：动能回收能省多少？；电是烧煤发的，电车还更干净吗？；快充为什么充到 80% 以后变慢？；发动机和电机的前沿在哪里？（2026）；怎么看懂一张汽车参数表？",
