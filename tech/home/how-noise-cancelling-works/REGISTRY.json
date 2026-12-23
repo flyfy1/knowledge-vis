@@ -1,0 +1,259 @@
+{
+  "slug": "how-noise-cancelling-works",
+  "path": "tech/home/how-noise-cancelling-works/",
+  "category": "tech",
+  "subtopic": "home",
+  "stage": "senior",
+  "title": {
+    "zh": "降噪耳机原理：声音是怎么被抵消的",
+    "en": "How Does Noise Cancelling Work? Headphones That Subtract Sound"
+  },
+  "desc": {
+    "zh": "降噪耳机为什么能让声音变小？从一列波加上它的反相讲起：为什么低沉稳定的声音最好消，人声和突然的响声难消，能量去了哪里，耳压感和通透模式是怎么回事，以及它能不能保护听力。五个可以动手的模型，数字对照公开的实测。",
+    "en": "How noise-cancelling headphones subtract sound, why low hums vanish but voices get through, where the energy goes, and what causes ear pressure."
+  },
+  "tags": [
+    {
+      "zh": "主动降噪",
+      "en": "Noise Cancelling"
+    },
+    {
+      "zh": "声学",
+      "en": "Acoustics"
+    },
+    {
+      "zh": "反馈控制",
+      "en": "Feedback Control"
+    },
+    {
+      "zh": "信号处理",
+      "en": "Signal Processing"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "active-noise-cancellation",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "主动降噪：用反相声抵消噪声",
+        "en": "Active noise cancellation: subtracting sound with its opposite"
+      },
+      "desc": {
+        "zh": "喇叭放出与噪声大小相同、方向相反的气压起伏，两者在耳边相加接近零；耳罩里的振膜让开一点点，外面的声音就几乎送不进能量。",
+        "en": "A speaker makes pressure changes equal and opposite to the noise, so the two add to nearly zero at the ear; the cone gives way slightly, and the outside sound can deliver hardly any energy."
+      },
+      "aliases": {
+        "zh": [
+          "主动降噪",
+          "降噪耳机",
+          "降噪耳机原理",
+          "反相声",
+          "ANC",
+          "噪声抵消"
+        ],
+        "en": [
+          "noise cancelling",
+          "noise cancellation",
+          "active noise cancellation",
+          "active noise control",
+          "ANC",
+          "noise-cancelling headphones",
+          "anti-noise"
+        ]
+      },
+      "relatedPages": [
+        "interference",
+        "sound-waves"
+      ]
+    },
+    {
+      "id": "cancellation-delay-limit",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "延迟决定能消到多高的频率",
+        "en": "Delay sets the highest frequency that can be cancelled"
+      },
+      "desc": {
+        "zh": "反相声晚 τ 秒，剩下的比例是 2·sin(π f τ)；晚 100 微秒时，减 20 dB 只到约 160 Hz，约 1,670 Hz 以上反而变响。",
+        "en": "With anti-sound late by τ, the fraction left is 2·sin(π f τ); at 100 microseconds, a 20 dB cut reaches only about 160 Hz, and above about 1,670 Hz the result is louder."
+      },
+      "aliases": {
+        "zh": [
+          "为什么降噪只对低频有效",
+          "降噪延迟",
+          "抵消深度"
+        ],
+        "en": [
+          "why noise cancelling works on low frequencies",
+          "cancellation depth",
+          "anti-noise delay"
+        ]
+      },
+      "relatedPages": [
+        "interference",
+        "frequency-response"
+      ]
+    },
+    {
+      "id": "feedback-waterbed",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "反馈降噪、啸叫与水床效应",
+        "en": "Feedback cancelling, howling and the waterbed effect"
+      },
+      "desc": {
+        "zh": "耳边的麦克风听剩下的声音并反着推；环路延迟限制了放大倍数，环路有延迟时，低频压下去多少，别处就鼓起来多少。",
+        "en": "A microphone at the ear pushes against whatever is left; loop delay limits the gain, and in a loop with delay, what is pushed down at low frequencies comes up elsewhere."
+      },
+      "aliases": {
+        "zh": [
+          "反馈降噪",
+          "啸叫",
+          "水床效应",
+          "增益裕度"
+        ],
+        "en": [
+          "feedback ANC",
+          "howling",
+          "audio feedback squeal",
+          "waterbed effect",
+          "Bode sensitivity integral",
+          "gain margin"
+        ]
+      },
+      "relatedPages": [
+        "pid-control",
+        "inverted-pendulum",
+        "frequency-response"
+      ]
+    },
+    {
+      "id": "adaptive-filter-lms",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "自适应滤波与 LMS",
+        "en": "Adaptive filters and LMS"
+      },
+      "desc": {
+        "zh": "一排权重每听一次就往误差变小的方向挪一点，自己学出耳罩的样子；声音有规律时还能预测下一刻，补上延迟。",
+        "en": "A row of weights moves a little after every sample toward a smaller error and learns the shape of the ear cup; when a sound is regular it can also predict, making up for delay."
+      },
+      "aliases": {
+        "zh": [
+          "自适应滤波",
+          "LMS 算法",
+          "最小均方",
+          "FxLMS"
+        ],
+        "en": [
+          "adaptive filter",
+          "LMS algorithm",
+          "least mean squares",
+          "FxLMS"
+        ]
+      },
+      "relatedPages": [
+        "gradient-descent",
+        "convolution"
+      ]
+    },
+    {
+      "id": "passive-isolation-voices",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "被动隔音，以及为什么还听得见人声",
+        "en": "Passive isolation, and why voices still get through"
+      },
+      "desc": {
+        "zh": "低音靠电子抵消，高音靠耳罩耳塞挡；人声落在交界处，盖住它的轰鸣退下去后更显眼。",
+        "en": "Electronics handle low sounds and the ear cup or tip blocks high ones; voices sit at the border and stand out once the rumble that covered them is gone."
+      },
+      "aliases": {
+        "zh": [
+          "被动隔音",
+          "为什么降噪耳机还能听到人声"
+        ],
+        "en": [
+          "passive noise isolation",
+          "why can I still hear voices with noise cancelling"
+        ]
+      },
+      "relatedPages": [
+        "sound-waves"
+      ]
+    },
+    {
+      "id": "transparency-mode",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "通透模式",
+        "en": "Transparency mode"
+      },
+      "desc": {
+        "zh": "外面的麦克风把被耳罩挡掉的声音正着补回来；补得晚了，会和漏进来的声音互相抵消，听起来像套了个桶。",
+        "en": "The outside microphones add back, the right way up, what the ear cup blocked; if the copy is late it partly cancels the leaked sound and voices turn hollow."
+      },
+      "aliases": {
+        "zh": [
+          "通透模式",
+          "环境声模式",
+          "通话降噪"
+        ],
+        "en": [
+          "transparency mode",
+          "ambient mode",
+          "ambient sound mode"
+        ]
+      },
+      "relatedPages": [
+        "interference"
+      ]
+    },
+    {
+      "id": "noise-cancelling-frontier",
+      "anchor": "#ch11",
+      "title": {
+        "zh": "降噪的前沿：更早听到、适应每个人、挑着消",
+        "en": "The noise-cancelling frontier: hear earlier, fit each wearer, choose what to remove"
+      },
+      "desc": {
+        "zh": "用无线电把声音抢先送到耳边的原型、更贴合个人差异的稳定设计，以及只去掉不想听的声音。",
+        "en": "A prototype that radios the sound ahead to the ear, stable designs that follow differences between wearers, and removing only the sounds you do not want."
+      },
+      "aliases": {
+        "zh": [
+          "选择性降噪",
+          "怎么看降噪曲线"
+        ],
+        "en": [
+          "selective noise cancelling",
+          "how to read a noise cancelling graph"
+        ]
+      },
+      "relatedPages": []
+    }
+  ],
+  "edges": [
+    "interference>active-noise-cancellation:foundation",
+    "sound-waves>active-noise-cancellation:foundation",
+    "superposition>active-noise-cancellation:foundation",
+    "active-noise-cancellation>cancellation-delay-limit:foundation",
+    "sampling>cancellation-delay-limit:connection",
+    "feedback>feedback-waterbed:foundation",
+    "pid-controller>feedback-waterbed:connection",
+    "freqresp>feedback-waterbed:foundation",
+    "resonance>feedback-waterbed:connection",
+    "convolution>adaptive-filter-lms:foundation",
+    "gradient-descent>adaptive-filter-lms:foundation",
+    "impulse>adaptive-filter-lms:connection",
+    "cancellation-delay-limit>adaptive-filter-lms:connection",
+    "cancellation-delay-limit>passive-isolation-voices:foundation",
+    "cancellation-delay-limit>transparency-mode:foundation",
+    "cancellation-delay-limit>noise-cancelling-frontier:application",
+    "feedback-waterbed>noise-cancelling-frontier:application"
+  ]
+}
