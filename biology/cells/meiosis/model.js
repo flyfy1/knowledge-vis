@@ -14,9 +14,9 @@
   const zygoteCount = (twoN, g, halve) => (halve ? twoN : twoN * Math.pow(2, g));
 
   // ---- step 1: the stages, counted per cell ----
-  // Meiosis: G1, after S, prophase I, metaphase I, anaphase I, after division I, metaphase II, gametes.
+  // Meiosis: G1, after S, prophase I, metaphase I, anaphase I, after division I, metaphase II, anaphase II, gametes.
   // Mitosis: G1, after S, prophase, metaphase, anaphase, two daughter cells.
-  const STAGES = { meiosis: 8, mitosis: 6 };
+  const STAGES = { meiosis: 9, mitosis: 6 };
   // chr = chromosomes per cell (count centromeres), dna = DNA molecules (chromatids) per cell.
   function counts(mode, stage, n) {
     const two = 2 * n;
@@ -29,7 +29,7 @@
     return [
       { cells: 1, chr: two, dna: two }, { cells: 1, chr: two, dna: 2 * two }, { cells: 1, chr: two, dna: 2 * two },
       { cells: 1, chr: two, dna: 2 * two }, { cells: 1, chr: two, dna: 2 * two }, { cells: 2, chr: n, dna: two },
-      { cells: 2, chr: n, dna: two }, { cells: 4, chr: n, dna: n }
+      { cells: 2, chr: n, dna: two }, { cells: 2, chr: two, dna: two }, { cells: 4, chr: n, dna: n }
     ][stage];
   }
   const LENGTHS = [1, 0.74, 0.5];
@@ -52,6 +52,8 @@
     return { pairs, cells: [cellA, cellB], gametes };
   }
   const isRecombinant = ch => ch.segs.length > 1;
+  // How many of the four gametes of one meiosis differ from one another.
+  const kindsOf = gametes => new Set(gametes.map(g => JSON.stringify(g.map(ch => ch.segs)))).size;
 
   // ---- step 2: independent assortment ----
   // Gamete type as a bit mask: bit i set = pair i came from the father. Without crossing over one meiosis
@@ -117,7 +119,7 @@
     return { afterI, afterIChr: afterI.map(c => n - 1 + c), copies, gametes: gam, zygotes: gam.map(g => g + n), normal: gam.filter(g => g === n).length };
   }
 
-  const api = { rng, SPECIES, zygoteCount, STAGES, counts, LENGTHS, meiosis, isRecombinant, assortTypes, simulateAssort, nTypes, twoGeneGametes, expectedRF, simulateRF, siblingPair, simulateSiblings, pIdentical, sharedSD, nondisjunction };
+  const api = { rng, SPECIES, zygoteCount, STAGES, counts, LENGTHS, meiosis, isRecombinant, kindsOf, assortTypes, simulateAssort, nTypes, twoGeneGametes, expectedRF, simulateRF, siblingPair, simulateSiblings, pIdentical, sharedSD, nondisjunction };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.MEIOSIS_MODEL = api;
 })(typeof window !== 'undefined' ? window : globalThis);

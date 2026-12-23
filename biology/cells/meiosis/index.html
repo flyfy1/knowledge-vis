@@ -22,8 +22,8 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="k0">定义与意义</p>
     <h2 data-i18n="h0t">什么是减数分裂？为什么要减半？</h2>
-    <p class="explain" data-i18n-html="x0p1"><strong>减数分裂</strong>是产生精子和卵细胞的细胞分裂：DNA 复制一次，细胞接连分裂两次，一个 2n 的细胞变成<strong>四个 n 的细胞</strong>，染色体数目减半（<a class="xlink" href="https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis" rel="noopener">OpenStax</a>）。受精时两个 n 合成 2n，数目才能代代不变。</p>
-    <p class="explain" data-i18n-html="x0p2"><strong>算例：</strong> 人的体细胞有 46 条染色体，配子有 46 ÷ 2 = <strong>23 条</strong>，受精卵有 23 + 23 = 46 条。配子要是不减半，下一代就会有 92 条，再下一代 184 条。</p>
+    <p class="explain" data-i18n-html="x0p1"><strong>减数分裂</strong>是产生精子和卵细胞的细胞分裂：DNA 复制一次，细胞接连分裂两次，一个染色体成对的细胞（记作 2n）变成<strong>四个每对只留一条的细胞</strong>（记作 n），染色体数目减半（<a class="xlink" href="https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis" rel="noopener">OpenStax</a>）。精子和卵细胞结合成受精卵时，两个 n 合成 2n，数目才能代代不变。</p>
+    <p class="explain" data-i18n-html="x0p2"><strong>算例：</strong> 人的体细胞有 46 条染色体，配子（精子或卵细胞）有 46 ÷ 2 = <strong>23 条</strong>，受精卵有 23 + 23 = 46 条。配子要是不减半，下一代就会有 92 条，再下一代 184 条。</p>
     <h3 class="sub" data-i18n="x0h3">不减半，几代以后会怎样？</h3>
     <p class="explain" data-i18n-html="s0e">造<strong>配子</strong>（精子和卵细胞）时，染色体数目必须减半。<strong>染色体</strong>是细胞核里装着 DNA 的「长条」，人的体细胞里有 46 条，排成 23 对；每一对里的两条形状、大小相同，携带同一批基因（男性的 X 和 Y 例外），叫<strong>同源染色体</strong>，一条来自母亲、一条来自父亲。成对的这套记作 <strong>2n</strong>（二倍体，人 2n = 46），配子里每对只留一条，记作 <strong>n</strong>（单倍体，n = 23）。精子和卵细胞结合叫<strong>受精</strong>，得到的<strong>受精卵</strong>的染色体数 = 两个配子之和。拖动「代数」，比较配子减半和不减半两种情况。</p>
     <div class="btn-row"><button class="btn toggle" id="spHuman" type="button" data-step="0" data-i18n="spHuman">人（2n = 46）</button><button class="btn toggle" id="spPea" type="button" data-step="0" data-i18n="spPea">豌豆（2n = 14）</button><button class="btn toggle" id="spFly" type="button" data-step="0" data-i18n="spFly">果蝇（2n = 8）</button></div>
@@ -39,7 +39,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="k1">各时期</p>
     <h2 data-i18n="h1t">减数分裂的过程：各时期发生了什么？</h2>
-    <p class="explain" data-i18n-html="x1p1"><strong>第一次分裂分开同源染色体，第二次分裂分开姐妹染色单体。</strong>下表以人的细胞为例，数的是每个细胞里的数目。</p>
+    <p class="explain" data-i18n-html="x1p1"><strong>第一次分裂分开同源染色体，第二次分裂分开姐妹染色单体。</strong>同源染色体是成对的两条，一条来自母亲、一条来自父亲；姐妹染色单体是一条染色体复制后连在一起的两根。下表以人的细胞为例，数的是每个细胞里的数目。I 和 II 指第一次和第二次分裂；前期、中期、后期、末期是每次分裂里先后的四个阶段。后期 II 单体一分开就各算一条，所以每个细胞暂时数出 46 条；细胞一分为二后又是 23 条。</p>
     <div class="tbl"><table><thead><tr><th data-i18n="x1t2r0a">时期</th><th data-i18n="x1t2r0b">发生什么</th><th data-i18n="x1t2r0c">细胞数</th><th data-i18n="x1t2r0d">染色体</th><th data-i18n="x1t2r0e">DNA 分子</th></tr></thead><tbody>
 <tr><td data-i18n="x1t2r1a">间期（S 期）后</td><td data-i18n="x1t2r1b">DNA 复制，每条染色体有两根单体</td><td>1</td><td>46</td><td>92</td></tr>
 <tr><td data-i18n="x1t2r2a">前期 I</td><td data-i18n="x1t2r2b">同源染色体配对，交叉互换</td><td>1</td><td>46</td><td>92</td></tr>
@@ -54,10 +54,10 @@
     <div class="btn-row"><button class="btn toggle" id="modeMeiosis" type="button" data-step="1" data-i18n="modeMeiosis">减数分裂</button><button class="btn toggle" id="modeMitosis" type="button" data-step="1" data-i18n="modeMitosis">对照：有丝分裂</button></div>
 <div class="stage stack"><canvas id="c1" height="330" role="img" data-i18n-aria="s1t" aria-label="减数分裂分两次：第一次分开什么，第二次又分开什么？"></canvas><canvas id="c1b" height="200" role="img" data-i18n-aria="c1btitle" aria-label="每个细胞里的数目（横轴：阶段）"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-pink"></span><span data-i18n="s1lgM">粉：来自母亲</span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s1lgP">青：来自父亲</span></span><span class="lg"><span class="sw sw-green"></span><span data-i18n="s1lgChr">绿线：染色体数（数着丝粒）</span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="s1lgDna">橙线：DNA 分子数（数单体）</span></span></p>
-<div class="controls"><label><span data-i18n="stageSlider">阶段</span><output id="st1v"></output><input id="st1" data-step="1" type="range" min="0" max="7" step="1" value="0"></label></div>
-<div class="btn-row"><button class="btn primary" id="play1" type="button" data-step="1" data-i18n="playStages">从头播放</button><button class="btn" id="reroll1" type="button" data-step="1" data-i18n="reroll1">换一种排列和交换位置</button></div>
+<div class="controls"><label><span data-i18n="stageSlider">阶段</span><output id="st1v"></output><input id="st1" data-step="1" type="range" min="0" max="8" step="1" value="0"></label></div>
+<div class="btn-row"><button class="btn primary" id="play1" type="button" data-step="1" data-i18n="playStages">从头播放</button><button class="btn" id="reroll1" type="button" data-step="1" data-i18n="reroll1">换一种排列和交换位置</button><button class="btn toggle" id="swap1" type="button" data-step="1" data-i18n="swap1">交叉互换</button></div>
 <p class="readout" id="r1" aria-live="polite"></p>
-    <p class="hint" data-i18n="s1hint">观察顺序：在「减数分裂」下把阶段从 0 拖到 7，盯住绿线：它只在阶段 5（第一次分裂结束）掉一半；橙线则在阶段 1 翻倍、阶段 5 和 7 各减半。再切到「有丝分裂」，绿线在后期先翻倍再回到 6。</p>
+    <p class="hint" data-i18n="s1hint">观察顺序：在「减数分裂」下把阶段从 0 拖到 8，盯住绿线：它在阶段 5（第一次分裂结束）掉一半，阶段 7 单体分开时短暂翻倍，细胞分成两个后又回到 3；橙线在阶段 1 翻倍、阶段 5 和 8 各减半。然后关掉「交叉互换」，看最后四个配子有几种。再切到「有丝分裂」，绿线在后期先翻倍再回到 6。</p>
   </div>
 </section>
 
@@ -71,7 +71,7 @@
 <tr><td data-i18n="x4t1r3a">分裂次数</td><td data-i18n="x4t1r3b">2 次</td><td data-i18n="x4t1r3c">1 次</td></tr>
 <tr><td data-i18n="x4t1r4a">子细胞</td><td data-i18n="x4t1r4b">4 个，染色体减半（n）</td><td data-i18n="x4t1r4c">2 个，染色体不变（2n）</td></tr>
 <tr><td data-i18n="x4t1r5a">同源染色体配对</td><td data-i18n="x4t1r5b">会，并发生交叉互换</td><td data-i18n="x4t1r5c">一般不会</td></tr>
-<tr><td data-i18n="x4t1r6a">子细胞之间</td><td data-i18n="x4t1r6b">各不相同</td><td data-i18n="x4t1r6c">彼此相同，也和原来的细胞相同</td></tr>
+<tr><td data-i18n="x4t1r6a">子细胞之间</td><td data-i18n="x4t1r6b">一般各不相同（没有交换时两两相同）</td><td data-i18n="x4t1r6c">彼此相同，也和原来的细胞相同</td></tr>
 </tbody></table></div>
     <p class="explain" data-i18n-html="x4p2">对比来自<a class="xlink" href="https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis" rel="noopener">OpenStax</a>。在上面的动画里切到「有丝分裂」，可以看到它的染色体数最后又回到 6 条。细胞里还有哪些结构，见<a href="../../../variants/claude-code/cell-structure/">细胞结构</a>。</p>
   </div>
@@ -97,7 +97,7 @@
     <p class="step-kicker" data-i18n="k3">交叉互换</p>
     <h2 data-i18n="h3t">交叉互换是什么？它怎样产生新组合？</h2>
     <p class="explain" data-i18n-html="x3p1">前期 I 配对时，一根母源单体和一根父源单体互换一段，同一条染色体上就有了父母双方的基因。人的每对染色体通常至少交换一次；没有交换，同源染色体在第一次分裂时容易分错（<a class="xlink" href="https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis" rel="noopener">OpenStax</a>）。</p>
-    <p class="explain" data-i18n-html="s3e"><strong>基因</strong>是染色体上的一段 DNA，同一位置的不同版本叫<strong>等位基因</strong>，这里用 A/a、B/b 表示：母源染色体上是 A 和 B，父源上是 a 和 b。如果没有交换，配子只会是 AB 或 ab（与亲代相同的「亲本型」），这种「绑在一起遗传」叫<strong>连锁</strong>。配对时，一根母源单体和一根父源单体会在某处断开、互换后半段，这就是<strong>交叉互换</strong>。本页假设每次分裂恰好在随机位置交换一次。只有交换点落在 A 与 B 之间，才会产生 Ab、aB 这种「重组型」配子，而且 4 根单体里只有 2 根参与交换。重组型配子占全部配子的比例叫<strong>重组率</strong>。上半图是四根单体，下半图记录每个距离下测到的重组率。</p>
+    <p class="explain" data-i18n-html="s3e"><strong>基因</strong>是染色体上的一段 DNA，同一位置的不同版本叫<strong>等位基因</strong>，这里用 A/a、B/b 表示：母源染色体上是 A 和 B，父源上是 a 和 b。如果没有交换，配子只会是 AB 或 ab（与亲代相同的「亲本型」），这种「绑在一起遗传」叫<strong>连锁</strong>。配对时，一根母源单体和一根父源单体会在某处断开、互换后半段，这就是<strong>交叉互换</strong>。本页假设每次分裂恰好在随机位置交换一次。只有交换点落在 A 与 B 之间，才会产生 Ab、aB 这种「重组型」配子，而且 4 根单体里只有 2 根参与交换。重组型配子占全部配子的比例叫<strong>重组率</strong>。重组率到 50% 时，四种配子各占四分之一，和两个基因在不同染色体上一样。上半图是四根单体，下半图记录每个距离下测到的重组率。</p>
     <div class="stage"><canvas id="c3" height="440" role="img" data-i18n-aria="s3t" aria-label="同一条染色体上的两个基因，会不会被拆开？"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-pink"></span><span data-i18n="s1lgM">粉：来自母亲</span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s1lgP">青：来自父亲</span></span><span class="lg"><span class="sw sw-white-line"></span><span data-i18n="s3lgCross">白色竖线：交换点</span></span><span class="lg"><span class="sw sw-dot"></span><span data-i18n="s3lgDot">圆点：在该距离下实测的重组率（越大越可信）</span></span></p>
 <div class="controls"><label><span data-i18n="distSlider">B 与 A 的距离（占染色体全长）</span><output id="d3v"></output><input id="d3" data-step="3" type="range" min="0.05" max="0.9" step="0.05" value="0.4"></label></div>
@@ -145,7 +145,7 @@
     <h3 class="sub" data-i18n="x8h3">一次减数分裂会产生四个卵细胞吗？</h3>
     <p class="explain" data-i18n-html="x8p4">不会。形成卵细胞时细胞质分得很不均匀，只得到一个大的卵细胞，其余是很小的极体，会退化；形成精子时才得到四个。</p>
     <h3 class="sub" data-i18n="x8h5">染色体数目是在哪一步减半的？</h3>
-    <p class="explain" data-i18n-html="x8p6">第一次分裂结束时。那时每个细胞只有每对中的一条，不过每条还带着两根姐妹单体；第二次分裂再把单体分开，染色体数不再减少。</p>
+    <p class="explain" data-i18n-html="x8p6">第一次分裂结束时。那时每个细胞只有每对中的一条，不过每条还带着两根姐妹单体；第二次分裂把单体分开，分完以后每个细胞的染色体数和第一次分裂结束时一样。</p>
     <h3 class="sub" data-i18n="x8h7">为什么高龄孕妇更容易怀上染色体异常的胎儿？</h3>
     <p class="explain" data-i18n-html="x8p8">卵母细胞在前期 I 停留几十年，年龄越大，染色体分错的机会越高，过了 35 岁上升得更快（<a class="xlink" href="https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders" rel="noopener">OpenStax</a>）。具体风险和产前筛查请咨询医生。</p>
     <h3 class="sub" data-i18n="x8h9">减数分裂会产生新的基因吗？</h3>
@@ -175,6 +175,7 @@
     <ul class="xref-list">
       <li data-i18n-html="site.bl.1"><a href="../how-genes-become-traits/">基因是怎么决定性状的</a>：<a href="../how-genes-become-traits/#ch5">该文第 5 章</a> → <a href="#step2">本页第 2 步</a></li>
       <li data-i18n-html="site.bl.2"><a href="../../ecology/how-evolution-works/">进化是怎么发生的</a>：<a href="../../ecology/how-evolution-works/#ch2">该文第 2 章</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../../probability/basics/genetics-probability/">孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率）</a>：<a href="../../../probability/basics/genetics-probability/#step0">该课第 0 步</a> → <a href="#step1">本页第 1 步</a>；<a href="../../../probability/basics/genetics-probability/#step2">该课第 2 步</a> → <a href="#step2">本页第 2 步</a>；<a href="../../../probability/basics/genetics-probability/#step7">该课第 7 步</a> → <a href="#step3">本页第 3 步</a>；<a href="../../../probability/basics/genetics-probability/#step4">该课第 4 步</a> → <a href="#step2">本页第 2 步</a>、<a href="#step3">本页第 3 步</a></li>
     </ul>
   </div>
 </section><footer class="site-foot" data-i18n="foot">减数分裂 · 由 Claude Code 构建（claude-opus-5-5 编写，claude-opus-5-6 合并修订）</footer><script src="model.js?v=20261223za"></script><script src="app.js?v=20261223za"></script><script defer src="../../../site-nav.js?v=sn-20261224a"></script>
