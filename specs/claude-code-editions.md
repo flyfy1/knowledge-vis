@@ -403,17 +403,19 @@ Yangyu 2026-11-19：「请你做一个配置，让 Claude Code 开发的版本�
 一课退役时一起做：
 
 1. 通读两版，挑原版缺而且讲得更清楚的部分并进原版的 `content.zh.md` / `content.en.md`；借了什么、没借什么写进该页 `BRIEF.md`。
-2. `variants/claude-code/<slug>/` 只留一个 `index.html` 跳转页（meta refresh + `location.replace`，相对地址 `../../../<原版 path>`），
+2. 在 `scripts/lib/retired-editions.cjs` 加上这一课和它的「旧步骤 → 新步骤」表，再跑 `node scripts/retire-edition.cjs <slug>` 生成跳转页；不要手写。
+   `variants/claude-code/<slug>/` 只留这个 `index.html`（meta refresh + `location.replace`，相对地址 `../../../<原版 path>`），
    旧文件从仓库删掉，内容在 git 历史里。
    - 服务器是 Pi 上的 `python3 -m http.server`，发不了 301（见 [site-meta](site-meta.md)），所以用仓库已有的跳转页写法。
    - 一个文件管两种语言：目标是相对地址，`/en/variants/claude-code/<slug>/` 下的同一文件跳到 `/en/<原版 path>`。
-   - 保留查询串，丢掉 `#stepN`：两版的步骤编号对不上，带过去会停在错的步骤。
+   - 保留查询串和 `#锚点`（2026-12-23 起，之前的做法是丢掉锚点）。两版的步骤编号常常对不上，所以 `#stepN` 按上面的表换成讲同一件事的那一步；
+     表里没有的旧步骤打开页面顶部。没有脚本的读者走 meta refresh，带不了锚点。浏览器检查：`tests/retired-editions-browser.cjs`。
    - 目录必须留着：线上 `rsync` 不带 `--delete`，`build-lang-pages.cjs` 因此在 `/en/` 下给跳转页留真目录（见 site-meta）。
 3. 删掉原版的「对照 Claude Code 版 →」、`page.json` 的 `defaultEdition`（没有第二版可选，不需要钉住）、`page-provenance.json` 的 `cc-<slug>`、
    `variants/claude-code/editions.js` 的那一行（同时换 `index.html` 里它的 `?v=`）。
 4. 重新生成注册表、site-nav、页面、搜索索引、首页、pagefind。`scripts/lib/editions.cjs` 的 `detect()` 不把跳转页算作一个版本，
    所以各处默认链接自动回到原版。
-5. `tests/default-edition.cjs` 的退役名单加上这一课：检查目录里只剩跳转页、目标正确、没有钉住、原版不再链接它、汇总页与实际存在的版本一致。
+5. `tests/default-edition.cjs` 从 `scripts/lib/retired-editions.cjs` 读退役名单：检查跳转页与生成脚本的输出一致、映射到的步骤都存在、目录里只剩跳转页、目标正确、没有钉住、原版不再链接它、汇总页与实际存在的版本一致。
 
 | 课 | 并进原版的内容 |
 | --- | --- |

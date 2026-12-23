@@ -190,7 +190,9 @@ try {
   eq(withEd.map(e => e.row.slug).sort(), variants.filter(d => !stub(d)).sort(), 'every variant directory that holds a lesson is the edition of a registered page, and only those pages have editions');
   // Retired editions (specs/claude-code-editions.md「退役」): only a redirect page is left, to the page of the same slug.
   const retired = variants.filter(stub).sort();
-  eq(retired, ['atmospheric-circulation', 'buffer-capacity', 'carbon-cycle', 'carnot-cycle', 'chemical-equilibrium', 'circle-angles', 'clock-angles', 'combustion-triangle', 'compound-interest', 'contour-lines', 'enzymes', 'frequency-response', 'frozen-bubble', 'genetics-probability', 'gravitational-lensing', 'interest-rates-bonds', 'interference', 'inverse-proportion', 'latitude-longitude', 'linear-transform', 'markov-chains', 'molecules-atoms', 'periodic-trends', 'photoelectric-effect', 'plate-tectonics', 'poisson-process', 'reflection-refraction', 'seasons-orbit', 'seismic-waves', 'solid-geometry', 'sound-waves', 'standing-wave', 'water-cycle'], 'the retired editions');
+  const { RETIRED } = require(path.join(repo, 'scripts', 'lib', 'retired-editions.cjs')), FWD = require(path.join(repo, 'scripts', 'retire-edition.cjs'));
+  eq(retired, Object.keys(RETIRED).sort(), 'the retired editions are those with a step map in scripts/lib/retired-editions.cjs');
+  eq(retired.flatMap(d => FWD.problems(d, FWD.livePages())), [], 'every forwarding page is what scripts/retire-edition.cjs writes, and every mapped step exists');
   for (const d of retired) {
     const e = entries.find(x => x.row.slug === d);
     eq(fs.readdirSync(path.join(dir, d)), ['index.html'], d + ': nothing but the redirect page is left');
