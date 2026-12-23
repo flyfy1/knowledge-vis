@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1949,
-    "edges": 3388,
+    "nodes": 1956,
+    "edges": 3400,
     "trails": 14,
     "questions": 124,
-    "fragments": 382
+    "fragments": 383
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -15954,6 +15954,122 @@
       ]
     },
     {
+      "concept": "polymerisation-chain-growth",
+      "page": "molecules-atoms",
+      "taughtBy": [
+        "molecules-atoms"
+      ]
+    },
+    {
+      "concept": "polymerisation-chain-growth",
+      "page": "why-atoms-stick-together",
+      "taughtBy": [
+        "confinement-kinetic-energy",
+        "h2-plus-lcao",
+        "bond-order-mo-filling",
+        "huckel-aromaticity",
+        "polar-to-ionic-bond",
+        "madelung-lattice-energy",
+        "energy-bands-band-gap",
+        "vsepr-hybridisation",
+        "intermolecular-forces",
+        "lennard-jones-md",
+        "structure-determines-properties",
+        "polymer-entropic-spring",
+        "protein-folding-hp",
+        "electronic-structure-frontier",
+        "four-questions-for-a-material"
+      ]
+    },
+    {
+      "concept": "glass-transition-crystallinity",
+      "page": "why-3d-prints-fail",
+      "taughtBy": [
+        "slicing-toolpath",
+        "layer-weld-interdiffusion",
+        "printed-part-anisotropy",
+        "thermal-shrinkage-warping",
+        "melt-flow-limit",
+        "resin-and-powder-printing",
+        "additive-manufacturing-frontier"
+      ]
+    },
+    {
+      "concept": "glass-transition-crystallinity",
+      "page": "materials-science",
+      "taughtBy": [
+        "stress-strain"
+      ]
+    },
+    {
+      "concept": "resin-identification-code",
+      "page": "externalities",
+      "taughtBy": [
+        "externalities"
+      ]
+    },
+    {
+      "concept": "plastic-persistence",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "plastic-persistence",
+      "page": "activation-energy",
+      "taughtBy": [
+        "activation-energy"
+      ]
+    },
+    {
+      "concept": "plastic-persistence",
+      "page": "carbon-cycle",
+      "taughtBy": [
+        "carbon-cycle"
+      ]
+    },
+    {
+      "concept": "microplastics-measurement-health",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "microplastics-measurement-health",
+      "page": "externalities",
+      "taughtBy": [
+        "externalities"
+      ]
+    },
+    {
+      "concept": "recycling-yield-downcycling",
+      "page": "externalities",
+      "taughtBy": [
+        "externalities"
+      ]
+    },
+    {
+      "concept": "plastics-frontier",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "plastics-frontier",
+      "page": "carbon-cycle",
+      "taughtBy": [
+        "carbon-cycle"
+      ]
+    },
+    {
       "concept": "qubit-born-rule",
       "page": "quantum-basics",
       "taughtBy": [
@@ -24527,31 +24643,31 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4148855,
+  "sizeBytes": 4161233,
   "questionsBytes": 173006,
-  "combinedBytes": 4321861,
-  "indexBytes": 77514,
+  "combinedBytes": 4334239,
+  "indexBytes": 77785,
   "chunkBytes": {
     "math.nodes": 72088,
-    "math.edges": 217923,
+    "math.edges": 218334,
     "math.questions": 36438,
     "waves.nodes": 95925,
-    "waves.edges": 190970,
+    "waves.edges": 191437,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
     "circuits.edges": 92254,
     "circuits.questions": 12351,
     "systems.nodes": 45956,
-    "systems.edges": 143494,
+    "systems.edges": 144784,
     "systems.questions": 21577,
     "measurement.nodes": 66743,
     "measurement.edges": 262739,
     "measurement.questions": 30126,
-    "matter.nodes": 88583,
-    "matter.edges": 105693,
+    "matter.nodes": 93680,
+    "matter.edges": 110870,
     "matter.questions": 7898,
     "life.nodes": 186635,
-    "life.edges": 185941,
+    "life.edges": 186346,
     "life.questions": 2806,
     "earth.nodes": 75375,
     "earth.edges": 114484,
@@ -24571,7 +24687,7 @@
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 3299,
-    "titles.zh.matter": 4190,
+    "titles.zh.matter": 4475,
     "titles.zh.life": 9515,
     "titles.zh.earth": 3294,
     "titles.zh.computing": 24823,
@@ -24582,7 +24698,7 @@
     "titles.en.circuits": 1871,
     "titles.en.systems": 2479,
     "titles.en.measurement": 3773,
-    "titles.en.matter": 5040,
+    "titles.en.matter": 5410,
     "titles.en.life": 11506,
     "titles.en.earth": 4001,
     "titles.en.computing": 27455,
@@ -24595,7 +24711,7 @@
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 3299,
-    "titles.zh.matter": 4190,
+    "titles.zh.matter": 4475,
     "titles.zh.life": 9515,
     "titles.zh.earth": 3294,
     "titles.zh.computing": 24823,
@@ -24606,7 +24722,7 @@
     "titles.en.circuits": 1871,
     "titles.en.systems": 2479,
     "titles.en.measurement": 3773,
-    "titles.en.matter": 5040,
+    "titles.en.matter": 5410,
     "titles.en.life": 11506,
     "titles.en.earth": 4001,
     "titles.en.computing": 27455,
@@ -24617,5 +24733,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 104969
+  "upfrontBytes": 105240
 }

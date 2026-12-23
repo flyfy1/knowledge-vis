@@ -3,6 +3,11 @@
  "page": "why-atoms-stick-together",
  "refs": [
   {
+   "from": "hero.lead",
+   "to": "what-plastic-is",
+   "anchor": "ch7"
+  },
+  {
    "from": "hero.note",
    "to": "atomic-structure",
    "anchor": null
@@ -55,6 +60,11 @@
   {
    "from": "ch8.limit",
    "to": "how-rocks-form",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "what-plastic-is",
    "anchor": "ch3"
   },
   {
@@ -141,6 +151,23 @@
     {
      "from": "step7",
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "what-plastic-is",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch7"
+    },
+    {
+     "from": "ch3",
+     "to": "ch8"
+    },
+    {
+     "from": "ch5",
+     "to": "ch8"
     }
    ]
   },

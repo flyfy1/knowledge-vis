@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3072 linked page pairs · 1961 covered by an atlas edge · 14 with no concept on one side · **1097 to do**.
+3091 linked page pairs · 1975 covered by an atlas edge · 14 with no concept on one side · **1102 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -1770,6 +1770,26 @@ anchor; a link to the page top has no anchor).
 ## 进化是怎么发生的 / How Evolution Works → 人为什么会变老 / Why We Age
 
 - `how-evolution-works#ch9` → `why-we-age#ch3`: ? → antagonistic-pleiotropy
+
+## 塑料是什么做的，瓶底的数字是什么意思 / What Is Plastic Made Of, and What Do the Recycling Numbers Mean? → VSEPR 模型与分子的空间构型：形状表、键角与判断方法 / Molecular Geometry: VSEPR Chart, Shapes and Bond Angles
+
+- `what-plastic-is#ch1` → `molecular-shapes#step0`: ? → molecular-shapes
+
+## 塑料是什么做的，瓶底的数字是什么意思 / What Is Plastic Made Of, and What Do the Recycling Numbers Mean? → 随机游走与布朗运动 / Random Walks and Brownian Motion
+
+- `what-plastic-is#ch3` → `random-walks#ch2`: ? → random-walk-sqrt-t
+
+## 塑料是什么做的，瓶底的数字是什么意思 / What Is Plastic Made Of, and What Do the Recycling Numbers Mean? → 材料科学 · 应力如何变成断裂 / Materials Science · When Stress Becomes Fracture
+
+- `what-plastic-is#ch3` → `materials-science#step1`: ? → stress-strain
+
+## 塑料是什么做的，瓶底的数字是什么意思 / What Is Plastic Made Of, and What Do the Recycling Numbers Mean? → 同分异构体：定义、类型、判断方法与数目（附例题） / Isomers: Definition, Types, Examples and How to Count
+
+- `what-plastic-is#ch4` → `isomers#step1`: glass-transition-crystallinity → isomers
+
+## 塑料是什么做的，瓶底的数字是什么意思 / What Is Plastic Made Of, and What Do the Recycling Numbers Mean? → 碳循环 · 大气里的碳去了哪里 / The Carbon Cycle · Where the Atmosphere’s Carbon Goes
+
+- `what-plastic-is#ch11` → `carbon-cycle#step2`: plastics-frontier → carbon-cycle
 
 ## 原子为什么会粘在一起 / Why Atoms Stick Together → 同分异构体：定义、类型、判断方法与数目（附例题） / Isomers: Definition, Types, Examples and How to Count
 

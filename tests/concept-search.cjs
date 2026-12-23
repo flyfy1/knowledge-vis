@@ -1713,6 +1713,17 @@ chapters.push(
   ['计算摄影', 'portrait mode', CAMERA + '#ch9'],
   ['内容凭证', 'content credentials', CAMERA + '#ch10'],
 );
+// what-plastic-is (2026-12-24, chemistry/matter).
+const PLASTIC = 'chemistry/matter/what-plastic-is/';
+chapters.push(
+  ['聚合反应', 'how is plastic made', PLASTIC + '#ch2'],
+  ['玻璃化转变温度', 'glass transition temperature', PLASTIC + '#ch4'],
+  ['塑料瓶底的数字是什么意思', 'resin identification code', PLASTIC + '#ch6'],
+  ['塑料多久能降解', 'how long does plastic take to break down', PLASTIC + '#ch7'],
+  ['微塑料对人体有害吗', 'are microplastics harmful', PLASTIC + '#ch9'],
+  ['塑料能回收几次', 'downcycling', PLASTIC + '#ch10'],
+  ['可堆肥塑料', 'biodegradable vs compostable', PLASTIC + '#ch11'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

@@ -51,6 +51,15 @@
    ]
   },
   {
+   "from": "what-plastic-is",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "why-atoms-stick-together",
    "links": [
     {

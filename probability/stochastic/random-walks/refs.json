@@ -159,6 +159,15 @@
    ]
   },
   {
+   "from": "what-plastic-is",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "noise-into-pictures",
    "links": [
     {

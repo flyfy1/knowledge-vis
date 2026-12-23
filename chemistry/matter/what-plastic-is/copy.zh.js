@@ -363,14 +363,15 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "化学",
   "site.crumb.sub": "物质构成",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../biology/cells/enzymes/\">酶：怎样起作用，受什么影响，酶活力单位怎么算</a>：<a href=\"../../../biology/cells/enzymes/#step2\">该课第 2 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.2": "<a href=\"../why-atoms-stick-together/\">原子为什么会粘在一起</a>：→ <a href=\"#ch7\">本页第 7 章</a>；<a href=\"../why-atoms-stick-together/#ch8\">该文第 8 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.3": "<a href=\"../../../engineering/making/why-3d-prints-fail/\">3D 打印是怎么打出来的，又为什么会失败</a>：<a href=\"../../../engineering/making/why-3d-prints-fail/#ch2\">该文第 2 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.4": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">一条健康新闻该信几分</a>：<a href=\"../../../health/evidence/how-to-read-a-medical-study/#ch1\">该文第 1 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.5": "<a href=\"../../../math/applied/externalities/\">外部性与庇古税 · 账记在谁头上</a>：<a href=\"../../../math/applied/externalities/#step3\">该课第 3 步</a> → <a href=\"#ch12\">本页第 12 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../molecules-atoms/\">分子与原子</a>",
-  "site.rel.2": "<a href=\"../why-atoms-stick-together/\">原子为什么会粘在一起</a>",
-  "site.rel.3": "<a href=\"../../../engineering/making/why-3d-prints-fail/\">3D 打印是怎么打出来的，又为什么会失败</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/externalities/\">外部性与庇古税 · 账记在谁头上</a>",
-  "site.rel.6": "<a href=\"../../../biology/cells/enzymes/\">酶：怎样起作用，受什么影响，酶活力单位怎么算</a>",
-  "site.rel.7": "<a href=\"../../../variants/claude-code/activation-energy/\">活化能 · 反应要翻过的那座山</a>",
-  "site.rel.8": "<a href=\"../../../earth/climate/carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>",
-  "site.rel.9": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">一条健康新闻该信几分</a>"
+  "site.rel.2": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>",
+  "site.rel.3": "<a href=\"../../../variants/claude-code/activation-energy/\">活化能 · 反应要翻过的那座山</a>",
+  "site.rel.4": "<a href=\"../../../earth/climate/carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>"
 };

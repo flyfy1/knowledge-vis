@@ -78,17 +78,62 @@
    "anchor": "step3"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "enzymes",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-atoms-stick-together",
+   "links": [
+    {
+     "from": null,
+     "to": "ch7"
+    },
+    {
+     "from": "ch8",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-3d-prints-fail",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-to-read-a-medical-study",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "externalities",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch12"
+    }
+   ]
+  }
+ ],
  "related": [
   "molecules-atoms",
-  "why-atoms-stick-together",
-  "why-3d-prints-fail",
   "materials-science",
-  "externalities",
-  "enzymes",
   "activation-energy",
-  "carbon-cycle",
-  "how-to-read-a-medical-study"
+  "carbon-cycle"
  ],
  "bindings": [
   "ch2.c98",

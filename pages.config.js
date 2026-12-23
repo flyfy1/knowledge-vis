@@ -422,6 +422,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-rhythm-moves-us",
   "how-coffee-and-tea-extract",
   "how-a-camera-makes-a-picture",
+  "what-plastic-is",
   "scarcity-moves"
 ];
 
@@ -2389,6 +2390,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "没有设计者也没有目标，新物种是怎么冒出来的？人是猴子变的吗？从变异、选择、遗传漂变讲到物种形成、生命树、眼睛的来历和证据，配六个可以动手的模型。", en: "How does evolution work with no designer and no goal? Mutation, natural selection, genetic drift, new species, and whether humans evolved from monkeys." },
     tags: [{ zh: "生物", en: "Biology" }, { zh: "进化", en: "Evolution" }, { zh: "物种形成", en: "Speciation" }, { zh: "长文", en: "Long-form Essay" }],
     category: "biology", subtopic: "ecology", stage: "senior", status: "live", path: "biology/ecology/how-evolution-works/", created: "2026-12-23"
+  },
+  {
+    slug: "what-plastic-is",
+    title: { zh: "塑料是什么做的，瓶底的数字是什么意思", en: "What Is Plastic Made Of, and What Do the Recycling Numbers Mean?" },
+    desc: { zh: "塑料是什么做的？为什么有的一热就软、有的不会？瓶底三角里的数字是什么意思？“450 年才降解”从哪来？微塑料、回收和可降解塑料说到什么程度算可靠？", en: "What is plastic made of, why doesn't it decompose, and what do the recycling numbers mean? Long chains, the 450-year claim, microplastics and recycling." },
+    tags: [{ zh: "化学", en: "Chemistry" }, { zh: "塑料", en: "Plastic" }, { zh: "回收", en: "Recycling" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "chemistry", subtopic: "matter", stage: "senior", status: "live", path: "chemistry/matter/what-plastic-is/", created: "2026-12-24"
   },
   {
     slug: "why-atoms-stick-together",

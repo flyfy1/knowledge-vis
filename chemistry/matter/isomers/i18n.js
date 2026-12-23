@@ -224,7 +224,8 @@ const STR = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../molecular-shapes/\">VSEPR 模型与分子的空间构型：形状表、键角与判断方法</a>：<a href=\"../molecular-shapes/#step8\">该课第 8 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../molecular-shapes/#step5\">该课第 5 步</a> → <a href=\"#step6\">本页第 6 步</a>",
     "site.bl.2": "<a href=\"../molecules-atoms/\">分子与原子</a>：<a href=\"../molecules-atoms/#step6\">该课第 6 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.3": "<a href=\"../why-atoms-stick-together/\">原子为什么会粘在一起</a>：<a href=\"../why-atoms-stick-together/#ch8\">该文第 8 章</a>；<a href=\"../why-atoms-stick-together/#ch11\">该文第 11 章</a>"
+    "site.bl.3": "<a href=\"../what-plastic-is/\">塑料是什么做的，瓶底的数字是什么意思</a>：<a href=\"../what-plastic-is/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.4": "<a href=\"../why-atoms-stick-together/\">原子为什么会粘在一起</a>：<a href=\"../why-atoms-stick-together/#ch8\">该文第 8 章</a>；<a href=\"../why-atoms-stick-together/#ch11\">该文第 11 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -449,7 +450,8 @@ const STR = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../molecular-shapes/\">Molecular Geometry: VSEPR Chart, Shapes and Bond Angles</a>: <a href=\"../molecular-shapes/#step8\">its step 8</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../molecular-shapes/#step5\">its step 5</a> → <a href=\"#step6\">this page step 6</a>",
     "site.bl.2": "<a href=\"../molecules-atoms/\">Atoms and Molecules</a>: <a href=\"../molecules-atoms/#step6\">its step 6</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.3": "<a href=\"../why-atoms-stick-together/\">Why Atoms Stick Together</a>: <a href=\"../why-atoms-stick-together/#ch8\">its chapter 8</a>; <a href=\"../why-atoms-stick-together/#ch11\">its chapter 11</a>"
+    "site.bl.3": "<a href=\"../what-plastic-is/\">What Is Plastic Made Of, and What Do the Recycling Numbers Mean?</a>: <a href=\"../what-plastic-is/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.4": "<a href=\"../why-atoms-stick-together/\">Why Atoms Stick Together</a>: <a href=\"../why-atoms-stick-together/#ch8\">its chapter 8</a>; <a href=\"../why-atoms-stick-together/#ch11\">its chapter 11</a>"
   }
 };
 let currentLang = 'en';

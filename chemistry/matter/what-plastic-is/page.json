@@ -1,9 +1,21 @@
 {
   "slug": "what-plastic-is",
   "kind": "essay",
+  "created": "2026-12-24",
+  "category": "chemistry",
+  "subtopic": "matter",
+  "stage": "senior",
+  "status": "live",
+  "path": "chemistry/matter/what-plastic-is/",
+  "tags": [
+    { "zh": "化学", "en": "Chemistry" },
+    { "zh": "塑料", "en": "Plastic" },
+    { "zh": "回收", "en": "Recycling" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261224d",
+  "version": "20261224b",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；数字、年份和各国说法逐条查过来源（不少只读到摘要，见 BRIEF.md），模型数字有测试钉住。关于微塑料和健康的部分只报告测量和争论，不是医疗建议。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; numbers, years and national advice were checked against sources (many only in abstract, see BRIEF.md) and the model numbers are pinned by tests. The part on microplastics and health reports measurements and disputes; it is not medical advice."

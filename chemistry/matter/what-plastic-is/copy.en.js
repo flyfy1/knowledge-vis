@@ -363,14 +363,15 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Chemistry",
   "site.crumb.sub": "Structure of Matter",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../biology/cells/enzymes/\">Enzymes: How They Work, What Affects Them, Enzyme Units</a>: <a href=\"../../../biology/cells/enzymes/#step2\">its step 2</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.2": "<a href=\"../why-atoms-stick-together/\">Why Atoms Stick Together</a>: → <a href=\"#ch7\">this page chapter 7</a>; <a href=\"../why-atoms-stick-together/#ch8\">its chapter 8</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.3": "<a href=\"../../../engineering/making/why-3d-prints-fail/\">How 3D Printing Works, and Why Prints Fail</a>: <a href=\"../../../engineering/making/why-3d-prints-fail/#ch2\">its chapter 2</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.4": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">How to Read a Medical Study</a>: <a href=\"../../../health/evidence/how-to-read-a-medical-study/#ch1\">its chapter 1</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.5": "<a href=\"../../../math/applied/externalities/\">Externalities and Pigouvian Taxes · Who Pays the Bill</a>: <a href=\"../../../math/applied/externalities/#step3\">its step 3</a> → <a href=\"#ch12\">this page chapter 12</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../molecules-atoms/\">Atoms and Molecules</a>",
-  "site.rel.2": "<a href=\"../why-atoms-stick-together/\">Why Atoms Stick Together</a>",
-  "site.rel.3": "<a href=\"../../../engineering/making/why-3d-prints-fail/\">How 3D Printing Works, and Why Prints Fail</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/materials-science/\">Materials Science · When Stress Becomes Fracture</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/externalities/\">Externalities and Pigouvian Taxes · Who Pays the Bill</a>",
-  "site.rel.6": "<a href=\"../../../biology/cells/enzymes/\">Enzymes: How They Work, What Affects Them, Enzyme Units</a>",
-  "site.rel.7": "<a href=\"../../../variants/claude-code/activation-energy/\">Activation Energy · The Hill a Reaction Has to Climb</a>",
-  "site.rel.8": "<a href=\"../../../earth/climate/carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>",
-  "site.rel.9": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">How to Read a Medical Study</a>"
+  "site.rel.2": "<a href=\"../../../variants/claude-code/materials-science/\">Materials Science · When Stress Becomes Fracture</a>",
+  "site.rel.3": "<a href=\"../../../variants/claude-code/activation-energy/\">Activation Energy · The Hill a Reaction Has to Climb</a>",
+  "site.rel.4": "<a href=\"../../../earth/climate/carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>"
 };

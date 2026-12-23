@@ -72,7 +72,7 @@ The ladder is not a rigid rule. Almost all the evidence that smoking causes lung
 
 One more source sits below the ladder: mice, cells and test tubes. “Study finds compound inhibits cancer cells” often means a Petri dish with a concentration far above anything a person could eat. Such work matters for understanding mechanisms, but it is not about people; a headline that drops the words “in mice” is one of the exaggerations chapter 8 covers.
 
-The ladder ranks designs by how hard it is to rule out bias, not by how well a particular study was done: a randomised trial of a few dozen people, half of whom dropped out, may be worth less than a careful cohort of several hundred thousand. When you read a study, ask first which rung it is on, then how well it was done on that rung. "People who often eat spicy food die less" is a claim that rests on observational studies alone; see [[why-spicy-is-not-a-taste#ch9|Why Spicy Is Not a Taste, chapter 9]]. {.take}
+The ladder ranks designs by how hard it is to rule out bias, not by how well a particular study was done: a randomised trial of a few dozen people, half of whom dropped out, may be worth less than a careful cohort of several hundred thousand. When you read a study, ask first which rung it is on, then how well it was done on that rung. "People who often eat spicy food die less" is a claim that rests on observational studies alone; see [[why-spicy-is-not-a-taste#ch9|Why Spicy Is Not a Taste, chapter 9]]. For which rung the evidence on microplastics and health has reached, see [[what-plastic-is#ch9|What Is Plastic Made Of?, chapter 9]]. {.take}
 
 ## Adjusted, and still wrong: healthy users and reverse causation {#ch2}
 

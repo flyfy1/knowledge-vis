@@ -18,12 +18,14 @@ Twice as thick, four times as long: the diffusion time L²/α
 Chemical equilibrium · dynamic balance and Le Chatelier
 Gluten: the net that holds the gas
 Maillard vs caramelisation: two browning routes
+Polymerisation: small molecules joined into chains of uneven length
 Protein has to be cut into amino acids before you taste it
 Soy sauce in three stages: koji, moromi, heating
 Weak-acid equilibrium · Ka
 Dough hydration and baker's percentage
 Fast rinse, slow diffusion: how coffee dissolves
 Endopeptidases and exopeptidases working together
+Glass transition and crystals in plastics
 Koji: growing a batch of enzymes
 Eggs and meat: the temperatures at which proteins set
 The tingle of Sichuan pepper
@@ -31,6 +33,7 @@ The 100 °C water wall: dry first, brown second
 pH and baking soda: freeing reactive amines
 Collagen into gelatin: why a braise takes hours
 Channelling in espresso
+The recycling numbers on plastic
 The Scoville scale
 Why soy sauce uses wheat
 Umami and umami synergy
@@ -39,10 +42,12 @@ The aroma window: why too much heat burns aroma
 Burn grows with the log of the dose
 Still cooking off the heat: carry-over and resting
 The relay in brine: lactic bacteria then yeast
+How long plastic lasts, and where 450 years comes from
 Salt, water activity and what can grow
 The six types of tea, by deciding step
 Sourdough: the balance of yeast and lactic bacteria
 Building tolerance to spicy food
+Microplastics: how they are measured and whether they do harm
 Odour activity value: what you smell is not what is most abundant
 Oven spring
 Searing does not seal in juices; reverse searing
@@ -53,6 +58,7 @@ The frontier of browning science: asparaginase, PEF and vision control
 Caffeine: how much is in a cup and how long it stays
 Century egg: alkali soaking into an egg
 The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers
+Recycling losses and downcycling
 Where soy sauce aroma comes from
 Spicy food and health: what the evidence shows
 Starch gelatinisation, crumb setting and staling
@@ -60,6 +66,7 @@ Amino-acid nitrogen: the number on the bottle
 Open questions in bread science
 Open questions about coffee and tea
 Do fermented foods work by the same principle?
+The frontier of plastics: biodegradable plastics and enzyme recycling (2026)
 Spiciness: open questions
 Six months or a few days: brewed, low-salt solid-state and acid-hydrolysed
 Why some people find it stinky

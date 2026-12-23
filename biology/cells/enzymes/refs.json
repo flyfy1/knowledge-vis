@@ -11,6 +11,11 @@
    "from": "s2e",
    "to": "how-bread-rises",
    "anchor": "ch4"
+  },
+  {
+   "from": "s2e",
+   "to": "what-plastic-is",
+   "anchor": "ch7"
   }
  ],
  "backlinks": [
@@ -23,6 +28,15 @@
     },
     {
      "from": "ch10",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "what-plastic-is",
+   "links": [
+    {
+     "from": "ch7",
      "to": "step1"
     }
    ]
