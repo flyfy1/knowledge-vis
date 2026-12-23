@@ -183,7 +183,8 @@ window.KNOWLEDGE_SUBTOPICS = {
   ],
   "arts": [
     { id: "music", name: { zh: "音乐", en: "Music" } },
-    { id: "colour", name: { zh: "色彩", en: "Colour" } }
+    { id: "colour", name: { zh: "色彩", en: "Colour" } },
+    { id: "visual", name: { zh: "绘画与图像", en: "Pictures & Drawing" } }
   ]
 };
 
@@ -338,6 +339,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-stress-does",
   "why-concurrent-programs-break",
   "how-data-is-found-on-disk",
+  "how-perspective-works",
   "scarcity-moves"
 ];
 
@@ -2325,6 +2327,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一个音其实是一叠泛音；两个音的泛音撞在一起会拍、会发糙。把粗糙加起来，简单的频率比自己冒出来；再把五度一个个叠上去，就明白钢琴为什么一个八度是十二个键。八个可以听、可以拖动的模型。", en: "A note is really a stack of harmonics, and when two notes' harmonics collide they beat and turn rough. Add up the roughness and the simple frequency ratios appear on their own; stack fifths one by one and you see why a piano has twelve keys to the octave. Eight models you can hear and drag." },
     tags: [{ zh: "泛音", en: "Harmonics" }, { zh: "协和与不协和", en: "Consonance & Dissonance" }, { zh: "律制", en: "Tuning Systems" }, { zh: "十二平均律", en: "Equal Temperament" }, { zh: "长文", en: "Long-form Essay" }],
     category: "arts", subtopic: "music", stage: "senior", status: "live", path: "arts/music/why-notes-sound-good-together/", created: "2026-11-18"
+  },
+  {
+    slug: "how-perspective-works",
+    title: { zh: "一张平的画，为什么看着有远近？", en: "How Does Perspective Work?" },
+    desc: { zh: "画面是平的，远近靠一条规则：离眼睛远一倍，画出来就小一半。这篇讲清消失点从哪来、一点两点三点透视有什么区别、长卷为什么不用一个视点、焦距改不改透视。", en: "Perspective works by one rule: twice as far from the eye, half the size. Where vanishing points come from, 1-, 2- and 3-point perspective, and focal length." },
+    tags: [{ zh: "透视", en: "Perspective" }, { zh: "绘画", en: "Drawing" }, { zh: "摄影", en: "Photography" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "visual", stage: "senior", status: "live", path: "arts/visual/how-perspective-works/", created: "2026-12-23"
   },
   {
     slug: "why-atoms-stick-together",

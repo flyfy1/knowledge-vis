@@ -24,7 +24,7 @@ inf: infinitely far
 # How Does Perspective Work? {#hero}
 
 ::: strings
-kicker: Arts · Pictures · A hands-on essay
+kicker: Arts · Pictures & Drawing · A hands-on essay
 :::
 
 The canvas is flat.<br>How does the distance get into it? {.sub}

@@ -138,12 +138,13 @@ const STR = {
     "site.crumb.cat": "物理与电路",
     "site.crumb.sub": "光学",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../earth/astronomy/gravitational-lensing/\">引力透镜 · 宇宙里的凸透镜</a>：<a href=\"../../../earth/astronomy/gravitational-lensing/#step7\">该课第 7 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../earth/astronomy/gravitational-lensing/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../../modern/photoelectric-effect/\">光电效应 · 光是一份一份的</a>：<a href=\"../../modern/photoelectric-effect/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.3": "<a href=\"../eye-vision/\">眼睛与眼镜 · 为什么近视要戴凹透镜</a>：<a href=\"../eye-vision/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../pinhole-camera/\">小孔成像 · 一个孔的相机</a>：<a href=\"../pinhole-camera/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.5": "<a href=\"../reflection-refraction/\">光的反射与折射 · 拐弯的规矩</a>：<a href=\"../reflection-refraction/#step4\">该课第 4 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.6": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">芯片为什么越来越难做</a>：<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch12\">该文第 12 章</a>"
+    "site.bl.1": "<a href=\"../../../arts/visual/how-perspective-works/\">一张平的画，为什么看着有远近？</a>：<a href=\"../../../arts/visual/how-perspective-works/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.2": "<a href=\"../../../earth/astronomy/gravitational-lensing/\">引力透镜 · 宇宙里的凸透镜</a>：<a href=\"../../../earth/astronomy/gravitational-lensing/#step7\">该课第 7 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../earth/astronomy/gravitational-lensing/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.3": "<a href=\"../../modern/photoelectric-effect/\">光电效应 · 光是一份一份的</a>：<a href=\"../../modern/photoelectric-effect/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.4": "<a href=\"../eye-vision/\">眼睛与眼镜 · 为什么近视要戴凹透镜</a>：<a href=\"../eye-vision/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../pinhole-camera/\">小孔成像 · 一个孔的相机</a>：<a href=\"../pinhole-camera/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.6": "<a href=\"../reflection-refraction/\">光的反射与折射 · 拐弯的规矩</a>：<a href=\"../reflection-refraction/#step4\">该课第 4 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.7": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">芯片为什么越来越难做</a>：<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch12\">该文第 12 章</a>"
   },
   en: {
     docTitle: "Convex Lens Imaging · Move the Candle, Change the Image — One Interaction per Step",
@@ -275,12 +276,13 @@ const STR = {
     "site.crumb.cat": "Physics & Circuits",
     "site.crumb.sub": "Optics",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../earth/astronomy/gravitational-lensing/\">Gravitational Lensing · A Cosmic Convex Lens</a>: <a href=\"../../../earth/astronomy/gravitational-lensing/#step7\">its step 7</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../earth/astronomy/gravitational-lensing/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../../modern/photoelectric-effect/\">The Photoelectric Effect · Light Comes in Packets</a>: <a href=\"../../modern/photoelectric-effect/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.3": "<a href=\"../eye-vision/\">The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens</a>: <a href=\"../eye-vision/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../pinhole-camera/\">Pinhole Camera · A Camera With One Tiny Hole</a>: <a href=\"../pinhole-camera/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.5": "<a href=\"../reflection-refraction/\">Reflection & Refraction · How Light Bends</a>: <a href=\"../reflection-refraction/#step4\">its step 4</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.6": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">Why Chips Are Getting Harder to Make</a>: <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch12\">its chapter 12</a>"
+    "site.bl.1": "<a href=\"../../../arts/visual/how-perspective-works/\">How Does Perspective Work?</a>: <a href=\"../../../arts/visual/how-perspective-works/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.2": "<a href=\"../../../earth/astronomy/gravitational-lensing/\">Gravitational Lensing · A Cosmic Convex Lens</a>: <a href=\"../../../earth/astronomy/gravitational-lensing/#step7\">its step 7</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../earth/astronomy/gravitational-lensing/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.3": "<a href=\"../../modern/photoelectric-effect/\">The Photoelectric Effect · Light Comes in Packets</a>: <a href=\"../../modern/photoelectric-effect/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.4": "<a href=\"../eye-vision/\">The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens</a>: <a href=\"../eye-vision/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../pinhole-camera/\">Pinhole Camera · A Camera With One Tiny Hole</a>: <a href=\"../pinhole-camera/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.6": "<a href=\"../reflection-refraction/\">Reflection & Refraction · How Light Bends</a>: <a href=\"../reflection-refraction/#step4\">its step 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.7": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">Why Chips Are Getting Harder to Make</a>: <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch12\">its chapter 12</a>"
   }
 };
 

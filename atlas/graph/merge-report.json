@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1521,
-    "edges": 2693,
+    "nodes": 1528,
+    "edges": 2703,
     "trails": 14,
     "questions": 124,
-    "fragments": 320
+    "fragments": 321
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -5366,6 +5366,148 @@
         "sas4-fec",
         "sas-frontier",
         "reading-sas-specs"
+      ]
+    },
+    {
+      "concept": "picture-plane-projection",
+      "page": "pinhole-camera",
+      "taughtBy": [
+        "pinhole-ratio"
+      ]
+    },
+    {
+      "concept": "picture-plane-projection",
+      "page": "similarity-scaling",
+      "taughtBy": [
+        "similarity-scaling"
+      ]
+    },
+    {
+      "concept": "picture-plane-projection",
+      "page": "eye-vision",
+      "taughtBy": [
+        "eye-vision"
+      ]
+    },
+    {
+      "concept": "vanishing-point-horizon",
+      "page": "linear-transform",
+      "taughtBy": [
+        "determinant",
+        "matrix-transform"
+      ]
+    },
+    {
+      "concept": "vanishing-point-horizon",
+      "page": "how-threejs-draws-a-scene",
+      "taughtBy": [
+        "threejs-render-call",
+        "scene-graph-world-matrix",
+        "buffer-geometry",
+        "projection-depth-precision",
+        "frustum-culling-render-order",
+        "shader-program-cache",
+        "standard-material-brdf",
+        "rasterization-depth-test",
+        "mipmap-texture-filtering",
+        "shadow-mapping",
+        "draw-call-cost",
+        "raycaster-picking",
+        "quaternion-slerp",
+        "webgpu-frontier"
+      ]
+    },
+    {
+      "concept": "one-two-three-point-perspective",
+      "page": "linear-transform",
+      "taughtBy": [
+        "determinant",
+        "matrix-transform"
+      ]
+    },
+    {
+      "concept": "one-two-three-point-perspective",
+      "page": "three-views",
+      "taughtBy": [
+        "three-views"
+      ]
+    },
+    {
+      "concept": "parallel-projection-scroll",
+      "page": "three-views",
+      "taughtBy": [
+        "three-views"
+      ]
+    },
+    {
+      "concept": "camera-distance-perspective",
+      "page": "lens",
+      "taughtBy": [
+        "convex-lens"
+      ]
+    },
+    {
+      "concept": "camera-distance-perspective",
+      "page": "pinhole-camera",
+      "taughtBy": [
+        "pinhole-ratio"
+      ]
+    },
+    {
+      "concept": "size-constancy-anamorphosis",
+      "page": "eye-vision",
+      "taughtBy": [
+        "eye-vision"
+      ]
+    },
+    {
+      "concept": "size-constancy-anamorphosis",
+      "page": "what-colour-is",
+      "taughtBy": [
+        "cone-response-trichromacy",
+        "chromaticity-diagram-colour-space",
+        "additive-subtractive-mixing",
+        "device-gamut-colour-management",
+        "gamma-perceptual-lightness",
+        "colour-constancy",
+        "pigment-structural-colour",
+        "colour-frontier"
+      ]
+    },
+    {
+      "concept": "picture-to-3d-frontier",
+      "page": "how-threejs-draws-a-scene",
+      "taughtBy": [
+        "threejs-render-call",
+        "scene-graph-world-matrix",
+        "buffer-geometry",
+        "projection-depth-precision",
+        "frustum-culling-render-order",
+        "shader-program-cache",
+        "standard-material-brdf",
+        "rasterization-depth-test",
+        "mipmap-texture-filtering",
+        "shadow-mapping",
+        "draw-call-cost",
+        "raycaster-picking",
+        "quaternion-slerp",
+        "webgpu-frontier"
+      ]
+    },
+    {
+      "concept": "picture-to-3d-frontier",
+      "page": "noise-into-pictures",
+      "taughtBy": [
+        "generation-as-sampling",
+        "forward-diffusion-process",
+        "score-and-langevin",
+        "denoising-objective-tweedie",
+        "ddpm-vs-ddim",
+        "probability-flow-and-flow-matching",
+        "classifier-free-guidance",
+        "diffusion-memorisation",
+        "latent-diffusion-cross-attention",
+        "generative-model-frontier-2026"
       ]
     },
     {
@@ -16934,16 +17076,16 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3380945,
+  "sizeBytes": 3393936,
   "questionsBytes": 173006,
-  "combinedBytes": 3553951,
-  "indexBytes": 61093,
+  "combinedBytes": 3566942,
+  "indexBytes": 61366,
   "chunkBytes": {
     "math.nodes": 67019,
-    "math.edges": 204039,
+    "math.edges": 205061,
     "math.questions": 36438,
-    "waves.nodes": 74385,
-    "waves.edges": 158983,
+    "waves.nodes": 80345,
+    "waves.edges": 163994,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
     "circuits.edges": 83865,
@@ -16973,12 +17115,12 @@
     "tech.edges": 103872,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 57527,
-    "titles.en": 67353
+    "titles.zh": 57853,
+    "titles.en": 67752
   },
   "titleBytes": {
-    "zh": 57527,
-    "en": 67353
+    "zh": 57853,
+    "en": 67752
   },
-  "upfrontBytes": 128446
+  "upfrontBytes": 129118
 }

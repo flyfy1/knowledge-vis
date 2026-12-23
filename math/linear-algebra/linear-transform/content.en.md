@@ -47,7 +47,7 @@ mt6b: "0"
 
 Four numbers move the whole plane {#s0h .sub tag=h3 i18n=text}
 
-A matrix **A** does not need a rule for every point: once we know where the basis vectors **e₁=(1,0)** and **e₂=(0,1)** go, every grid point is determined. Drag the four entries and watch the grid, the two basis arrows, and the unit square move together. {#s0e .explain}
+A matrix **A** does not need a rule for every point: once we know where the basis vectors **e₁=(1,0)** and **e₂=(0,1)** go, every grid point is determined. Drag the four entries and watch the grid, the two basis arrows, and the unit square move together. The grid lines stay parallel and evenly spaced, so a matrix alone cannot draw far things smaller; see [[how-perspective-works#ch4|How Does Perspective Work?, chapter 4]]. {#s0e .explain}
 
 ::: html step0-1
 gridAria: A 2D grid and transformed basis vectors

@@ -55,7 +55,7 @@ const STR = {
     s2peq: "物距 = 像距（u = v = 120，像与物等大）",
     s2pu2: "物距是像距两倍（u = 160，v = 80，像半高）",
     s2pv2: "像距是物距两倍（u = 80，v = 160，像双倍高）",
-    s2hint: "结论：<strong>孔心光线的理想尺寸比 h/H=v/u</strong>；像的正尺寸来自对应边成比例。有限孔径会使一个物点摊成光斑，其外沿不是这里定义的孔心像高，下一步另看。可展开下方数学连接，把斜率、相似三角形与倒像的符号联系起来。",
+    s2hint: "结论：<strong>孔心光线的理想尺寸比 h/H=v/u</strong>；像的正尺寸来自对应边成比例。有限孔径会使一个物点摊成光斑，其外沿不是这里定义的孔心像高，下一步另看。可展开下方数学连接，把斜率、相似三角形与倒像的符号联系起来。把屏换成眼前的一块玻璃，同样的比例就是透视画法，见<a href=\"../../../arts/visual/how-perspective-works/#ch1\">《一张平的画，为什么看着有远近？》第 1 章</a>。",
     geoSummary: "数学连接 · 斜率怎样得到倒像比例？（可展开）",
     geoQuestion: "同一条光线，为什么对应边成比例？",
     geoCoordinates: "以孔心 O 为原点，X 向右、Y 向上，坐标与长度单位均为 cm。A 是物体顶端，B 是底端；本图把孔心保持在物高中点，调 H 时也维持这个对齐。于是 A=(−u,H/2)，B=(−u,−H/2)。屏在 X=v；A′、B′分别是它们的孔心光线落点。",
@@ -139,10 +139,11 @@ const STR = {
     "site.crumb.cat": "物理与电路",
     "site.crumb.sub": "光学",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../earth/astronomy/moon-phases/\">月相 · 从地球看被照亮的那一半</a>：<a href=\"../../../earth/astronomy/moon-phases/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.2": "<a href=\"../../../math/algebra/linear-functions/\">一次函数 · 斜率是陡缓，截距是起点</a>：<a href=\"../../../math/algebra/linear-functions/#step2\">该课第 2 步</a> → <a href=\"#geometry-bridge\">本页#geometry-bridge</a>",
-    "site.bl.3": "<a href=\"../../../math/geometry/similarity-scaling/\">相似与缩放 · 长度、面积、体积各变几倍</a>：<a href=\"../../../math/geometry/similarity-scaling/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.4": "<a href=\"../eye-vision/\">眼睛与眼镜 · 为什么近视要戴凹透镜</a>：<a href=\"../eye-vision/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.1": "<a href=\"../../../arts/visual/how-perspective-works/\">一张平的画，为什么看着有远近？</a>：<a href=\"../../../arts/visual/how-perspective-works/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.2": "<a href=\"../../../earth/astronomy/moon-phases/\">月相 · 从地球看被照亮的那一半</a>：<a href=\"../../../earth/astronomy/moon-phases/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.3": "<a href=\"../../../math/algebra/linear-functions/\">一次函数 · 斜率是陡缓，截距是起点</a>：<a href=\"../../../math/algebra/linear-functions/#step2\">该课第 2 步</a> → <a href=\"#geometry-bridge\">本页#geometry-bridge</a>",
+    "site.bl.4": "<a href=\"../../../math/geometry/similarity-scaling/\">相似与缩放 · 长度、面积、体积各变几倍</a>：<a href=\"../../../math/geometry/similarity-scaling/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.5": "<a href=\"../eye-vision/\">眼睛与眼镜 · 为什么近视要戴凹透镜</a>：<a href=\"../eye-vision/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -198,7 +199,7 @@ const STR = {
     s2peq: "Object distance = image distance (u = v = 120, image same size)",
     s2pu2: "Object distance twice image distance (u = 160, v = 80, image half height)",
     s2pv2: "Image distance twice object distance (u = 80, v = 160, image double height)",
-    s2hint: "Conclusion: <strong>the ideal central-ray size ratio is h/H=v/u</strong>, from proportional corresponding sides. A finite aperture spreads an object point into a spot; its outer extent is distinct from this central-ray image size and is studied next. Expand the mathematical connection to relate slopes, similar triangles and inversion.",
+    s2hint: "Conclusion: <strong>the ideal central-ray size ratio is h/H=v/u</strong>, from proportional corresponding sides. A finite aperture spreads an object point into a spot; its outer extent is distinct from this central-ray image size and is studied next. Expand the mathematical connection to relate slopes, similar triangles and inversion. Put a pane of glass in front of the eye instead of the screen, and the same ratio gives perspective drawing; see <a href=\"../../../arts/visual/how-perspective-works/#ch1\">How Does Perspective Work?, chapter 1</a>.",
     geoSummary: "Mathematical connection · how does slope give the inverted-image ratio?",
     geoQuestion: "Why do corresponding sides stay proportional along one ray?",
     geoCoordinates: "Put the origin O at the hole, X rightward and Y upward; coordinates and lengths use cm. A is the object’s top and B its bottom. This drawing keeps the hole aligned with the object midpoint, including when H changes. Thus A=(−u,H/2), B=(−u,−H/2). The screen is at X=v; A′ and B′ are their central-ray landing points.",
@@ -282,10 +283,11 @@ const STR = {
     "site.crumb.cat": "Physics & Circuits",
     "site.crumb.sub": "Optics",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../earth/astronomy/moon-phases/\">Moon Phases · The Lit Half, Seen from Earth</a>: <a href=\"../../../earth/astronomy/moon-phases/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.2": "<a href=\"../../../math/algebra/linear-functions/\">Linear Functions · Slope Is Steepness, Intercept Is the Start</a>: <a href=\"../../../math/algebra/linear-functions/#step2\">its step 2</a> → <a href=\"#geometry-bridge\">this page #geometry-bridge</a>",
-    "site.bl.3": "<a href=\"../../../math/geometry/similarity-scaling/\">Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently</a>: <a href=\"../../../math/geometry/similarity-scaling/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.4": "<a href=\"../eye-vision/\">The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens</a>: <a href=\"../eye-vision/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.1": "<a href=\"../../../arts/visual/how-perspective-works/\">How Does Perspective Work?</a>: <a href=\"../../../arts/visual/how-perspective-works/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.2": "<a href=\"../../../earth/astronomy/moon-phases/\">Moon Phases · The Lit Half, Seen from Earth</a>: <a href=\"../../../earth/astronomy/moon-phases/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.3": "<a href=\"../../../math/algebra/linear-functions/\">Linear Functions · Slope Is Steepness, Intercept Is the Start</a>: <a href=\"../../../math/algebra/linear-functions/#step2\">its step 2</a> → <a href=\"#geometry-bridge\">this page #geometry-bridge</a>",
+    "site.bl.4": "<a href=\"../../../math/geometry/similarity-scaling/\">Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently</a>: <a href=\"../../../math/geometry/similarity-scaling/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.5": "<a href=\"../eye-vision/\">The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens</a>: <a href=\"../eye-vision/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let _lang = null;

@@ -129,3 +129,10 @@ Not verified: Dodgson 2004 itself (63 mm comes from papers quoting it); the Qing
 unsettles (marked as the writer's explanation); full texts of the ch10 papers other than part of Farid's.
 
 Verified-By: Claude Code (claude-opus-5-6, thinking: on, effort unavailable); independent review of facts, models, both languages and phone states
+
+## Status 2026-12-23 (registrar)
+
+Registered as arts/visual (new subtopic 绘画与图像 / Pictures & Drawing), stage senior; the English kicker now uses that name. All 10 proposed
+edges added after checking each against its chapter (contrast becomes the atlas type connection). Back-links added on pinhole-camera (step 2),
+similarity-scaling (step 3, where the similar triangles are, not step 2), linear-transform (step 0), how-threejs-draws-a-scene (ch4), three-views (step 2)
+and why-the-sky-is-blue (ch6).

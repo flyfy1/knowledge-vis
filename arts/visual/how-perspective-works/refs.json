@@ -48,14 +48,64 @@
    "anchor": "ch6"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-threejs-draws-a-scene",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "similarity-scaling",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "three-views",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "linear-transform",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "pinhole-camera",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-the-sky-is-blue",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
  "related": [
-  "pinhole-camera",
-  "similarity-scaling",
   "eye-vision",
-  "linear-transform",
-  "how-threejs-draws-a-scene",
-  "three-views",
   "lens",
   "what-colour-is",
   "noise-into-pictures"

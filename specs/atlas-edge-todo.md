@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1991 linked page pairs · 1214 covered by an atlas edge · 14 with no concept on one side · **763 to do**.
+2005 linked page pairs · 1221 covered by an atlas edge · 14 with no concept on one side · **770 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -52,6 +52,10 @@ anchor; a link to the page top has no anchor).
 ## 一点点二氧化碳 · 地球为什么会变暖 / A Little CO₂ · Why the Planet Warms → 地球公转与四季 / Earth’s Orbit & the Seasons
 
 - `why-the-planet-warms#ch1` → `seasons-orbit#step0`: planetary-energy-balance → ?
+
+## 天为什么是蓝的 / Why Is the Sky Blue? → 一张平的画，为什么看着有远近？ / How Does Perspective Work?
+
+- `why-the-sky-is-blue#ch6` → `how-perspective-works#ch8`: sky-gradient-horizon-white → ?
 
 ## 天为什么是蓝的 / Why Is the Sky Blue? → 眼睛与眼镜 · 为什么近视要戴凹透镜 / The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens
 
@@ -618,6 +622,10 @@ anchor; a link to the page top has no anchor).
 ## 轨道运动 · 椭圆、速度与凌日 / Orbital Motion · Ellipses, Speed & Transits → 黑体辐射 · 热的物体为什么发光 / Blackbody Radiation · Why Hot Things Glow
 
 - `kepler-orbits#step6` → `blackbody-radiation#step2`
+
+## 二维线性变换 · 矩阵如何挪动平面 / 2D Linear Transformations · How Matrices Move the Plane → 一张平的画，为什么看着有远近？ / How Does Perspective Work?
+
+- `linear-transform#step0` → `how-perspective-works#ch4`: matrix-transform → ?
 
 ## 缓冲溶液 · 把 pH 稳住 / Buffer Capacity · Holding pH Steady → 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance
 
@@ -1386,6 +1394,22 @@ anchor; a link to the page top has no anchor).
 
 - `why-notes-sound-good-together#ch10` → `resonance`
 
+## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 眼睛与眼镜 · 为什么近视要戴凹透镜 / The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens
+
+- `how-perspective-works#ch1` → `eye-vision#step2`: picture-plane-projection → eye-vision
+
+## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 二维线性变换 · 矩阵如何挪动平面 / 2D Linear Transformations · How Matrices Move the Plane
+
+- `how-perspective-works#ch4` → `linear-transform#step0`: ? → matrix-transform
+
+## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → Three.js 是怎么把一个场景画出来的 / How Three.js Draws a Scene
+
+- `how-perspective-works#ch4` → `how-threejs-draws-a-scene#ch4`: ? → projection-depth-precision
+
+## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 天为什么是蓝的 / Why Is the Sky Blue?
+
+- `how-perspective-works#ch8` → `why-the-sky-is-blue#ch6`: ? → sky-gradient-horizon-white
+
 ## 原子为什么会粘在一起 / Why Atoms Stick Together → 同分异构体 · 同一组原子，不同的拼法 / Isomers · The Same Atoms, Put Together Differently
 
 - `why-atoms-stick-together#ch8` → `isomers`: structure-determines-properties, polymer-entropic-spring → ?
@@ -1962,6 +1986,10 @@ anchor; a link to the page top has no anchor).
 ## SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File → Redis 如何在微秒级响应 / How Redis Answers in Microseconds
 
 - `how-sqlite-fits-a-database-in-one-file#ch11` → `how-redis-answers-in-microseconds#ch7`: ? → redis-bgsave-cow-aof
+
+## Three.js 是怎么把一个场景画出来的 / How Three.js Draws a Scene → 一张平的画，为什么看着有远近？ / How Does Perspective Work?
+
+- `how-threejs-draws-a-scene#ch4` → `how-perspective-works#ch2`: projection-depth-precision → vanishing-point-horizon
 
 ## Three.js 是怎么把一个场景画出来的 / How Three.js Draws a Scene → 高阶机器人学 · 从角度到末端 / Advanced Robotics · From Angles to the End Effector
 

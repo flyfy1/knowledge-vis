@@ -91,6 +91,7 @@ Superposition & interference
 Net force & Newton’s second law
 Newton’s Laws of Motion
 Harmonic motion
+Projection onto a picture plane: one window, one eye
 Projectiles & Circular Motion
 Seismic Waves Probing the Earth’s Core
 Skylight is sunlight scattered by air
@@ -99,19 +100,25 @@ Work & energy changes
 The chromaticity diagram and colour spaces: why magenta is not in the rainbow
 Rayleigh's 1/λ⁴ law
 Simple ratios share harmonics
+Vanishing points and the horizon: why parallel lines meet
 Additive and subtractive mixing: lights add up, inks multiply down
 Beats and roughness
+One-, two- and three-point perspective: one projection
 The skylight spectrum peaks in the ultraviolet
 Device gamuts: sRGB, P3, Rec. 2020 and the RGB-to-XYZ matrix
 The dissonance curve
+Handscrolls and parallel projection: no single viewpoint
 Why the sky isn't violet: the eye's three cones
+Distance, not focal length, sets perspective: the dolly zoom
 Gamma and perceived lightness: why mid-grey reflects only 18 percent
 Why sunsets are red: air mass
 Timbre decides which intervals are smooth
 Colour temperature and colour constancy: why one dress has two colours
 Pythagorean tuning and the comma
+Size constancy, perspective illusions and anamorphosis
 Deepest blue overhead, white at the horizon
 Mie scattering: why clouds are white
+From pictures back to three dimensions: the frontier (2026)
 Pigment and structural colour: absorption or interference
 Why twelve notes to the octave
 The colour frontier: quantum dots, gene therapy for colour vision and a new colour

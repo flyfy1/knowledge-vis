@@ -23,6 +23,11 @@
    "anchor": null
   },
   {
+   "from": "ch4.limit",
+   "to": "how-perspective-works",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch8.limit",
    "to": "how-a-gpu-computes",
    "anchor": "ch9"
@@ -84,6 +89,15 @@
     {
      "from": "ch6",
      "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-perspective-works",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch4"
     }
    ]
   },

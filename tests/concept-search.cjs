@@ -1168,6 +1168,16 @@ for (const [q, href] of [['RAG', 'computing/ml/what-a-frontier-model-takes/#ch10
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
 }
+// how-perspective-works (2026-12-23, arts/visual).
+const PV = 'arts/visual/how-perspective-works/';
+chapters.push(
+  ['线性透视', 'linear perspective', PV + '#ch1'],
+  ['消失点', 'vanishing point', PV + '#ch2'],
+  ['两点透视', 'two-point perspective', PV + '#ch3'],
+  ['散点透视', 'parallel projection', PV + '#ch5'],
+  ['滑动变焦', 'dolly zoom', PV + '#ch6'],
+  ['蓬佐错觉', 'Ponzo illusion', PV + '#ch9'],
+);
 // how-data-is-found-on-disk (2026-12-23, computing/systems).
 const DI = 'computing/systems/how-data-is-found-on-disk/';
 chapters.push(
