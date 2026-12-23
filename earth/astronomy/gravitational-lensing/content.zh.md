@@ -100,6 +100,7 @@ axAmp: 总放大倍率 A
 s3ro: u₀ = {u0}：峰值放大 A = {peak}；此刻 t = {t} tE：u = {u}，A = {A}。
 lblSourceExt: 光源
 kRingLike: 连成一圈的环（光源盖住了中心连线）
+kTouch: 两个尖端相接的月牙（光源的边缘正好在中心连线上）
 kArc: 拉长的弧
 kTwo: 两个分开的像
 s4ro: β = {b}，光源半径 ρ = {r}：{kind}。
