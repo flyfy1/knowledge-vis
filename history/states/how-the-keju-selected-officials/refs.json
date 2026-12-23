@@ -1,0 +1,61 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-the-keju-selected-officials",
+ "refs": [
+  {
+   "from": "ch5.p4",
+   "to": "numbers-lie",
+   "anchor": "c1"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "numbers-lie",
+   "anchor": "c2"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "numbers-lie",
+   "anchor": "c9"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "when-buyers-cant-see-quality",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch8.p6",
+   "to": "where-wages-come-from",
+   "anchor": "ch4"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "numbers-lie",
+  "when-buyers-cant-see-quality"
+ ],
+ "bindings": [
+  "ch2.ent",
+  "ch2.m91",
+  "ch2.m50",
+  "ch2.ever",
+  "ch2.sit",
+  "ch2.ten",
+  "ch5.one",
+  "ch5.many",
+  "ch5.lone",
+  "ch5.lmany",
+  "ch6.ps",
+  "ch6.pn",
+  "ch6.fs",
+  "ch6.fn",
+  "ch6.mv",
+  "ch6.fs50",
+  "ch6.fn50",
+  "ch9.mx",
+  "ch9.qx",
+  "ch9.mx10",
+  "ch9.qx10",
+  "ch9.khi",
+  "ch9.klo"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "how-the-keju-selected-officials",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261223b",
+  "provenanceNote": {
+    "zh": "由 Claude 于 2026-12-23 写成。史实与数字对照来源写作：正史原文、论文和讲义多数读了全文或相关部分，少数只读了摘要；何炳棣、艾尔曼、贾志扬、韩明士等人的专著没有打开，经他人论文转引，逐条见 BRIEF.md。同日由另一个 Claude 会话独立复核并改正。",
+    "en": "Written by Claude on 2026-12-23. Facts and figures were written against sources: dynastic histories and papers mostly read in full or in the relevant parts, a few only as abstracts. The books of Ho Ping-ti, Elman, Chaffee and Hymes were not opened and are cited through other papers, itemised in BRIEF.md. Independently reviewed and corrected by a second Claude session the same day."
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "dynamicKeys": {
+    "u": [
+      "tries",
+      "x"
+    ],
+    "ch2.say": [
+      "gap",
+      "same"
+    ],
+    "ch5.say": [
+      "one",
+      "many"
+    ],
+    "ch6.say": [
+      "pooled",
+      "fixed",
+      "prop"
+    ],
+    "ch6.cv": [
+      "south",
+      "north",
+      "west"
+    ],
+    "ch9.k.say": [
+      "three",
+      "more"
+    ]
+  }
+}
