@@ -448,7 +448,7 @@
       "developer": "Alberto (Muse)",
       "edition": "muse-linear-transform-20261029",
       "kind": "original",
-      "sourceRevision": "8700a9b5488eb8e8127b2d11de92c2e29b8763ee",
+      "sourceRevision": "80f2b49e6bc049da3f5103ea866fc83c8aa91f29",
       "scope": {
         "zh": "从零写出二维线性变换课：网格变形、基向量记账、行列式读面积、可逆与坍缩、组合顺序",
         "en": "Wrote the 2D linear-map lesson from scratch: grid deformation, basis bookkeeping, determinant as area, invertible vs collapsed maps, composition order"
@@ -456,7 +456,7 @@
       "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md",
       "path": "math/linear-algebra/linear-transform/index.html",
       "originalSourceRevision": "fec9407f4127c63c9c5ec4753537cbc277e9852c",
-      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "previousSourceRevision": "8700a9b5488eb8e8127b2d11de92c2e29b8763ee",
       "model": "model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6",
       "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"
     },
