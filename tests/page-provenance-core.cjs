@@ -11,7 +11,8 @@ function labeledHtmlFiles(dir){
   if(entry.name==='.git'||entry.name==='node_modules'||entry.name==='.claude')continue;
   const filename=path.join(dir,entry.name);
   if(entry.isDirectory())files.push(...labeledHtmlFiles(filename));
-  else if(entry.name.endsWith('.html')&&fs.readFileSync(filename,'utf8').includes('<details class="page-provenance"'))files.push(path.relative(root,filename));
+  // layout.html is a source of a template page (specs/site-template.md §3d), not a page: its index.html is checked.
+  else if(entry.name.endsWith('.html')&&entry.name!=='layout.html'&&fs.readFileSync(filename,'utf8').includes('<details class="page-provenance"'))files.push(path.relative(root,filename));
  }
  return files;
 }
