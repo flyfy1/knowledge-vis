@@ -326,11 +326,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "plate-tectonics",
-  "original": "plate-tectonics",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "climate-energy",
   "original": "climate-energy",
   "model": "claude-opus-5-5"
