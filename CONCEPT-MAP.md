@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1617 个概念 · 2841 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1624 个概念 · 2849 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3149,6 +3149,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 捕食者与猎物 · 延迟带来的起伏 / Predators & prey · oscillations from delay | ../biology/ecology/population-ecology/#step2 | population-ecology#step2 |
 | 初次免疫应答：和病毒赛跑 / Primary immune response: the race against the virus | ../biology/body/how-vaccines-work/#ch1 | how-vaccines-work |
 | 静息电位 · 离子梯度的账本 / The resting potential · an ion-gradient ledger | ../biology/body/neuroscience-basics/#step0 | neuroscience-basics#step0 |
+| 睡眠阶段与睡眠周期 / Sleep stages and the sleep cycle | ../health/body/what-sleep-does/#ch1 | what-sleep-does |
 | 遗传变异从哪里来 / Where genetic variation comes from | ../biology/ecology/how-evolution-works/#ch2 | how-evolution-works |
 | 统计学习与切词：在没有空格的语音里找出词 / Statistical learning and word segmentation: finding words in speech without spaces | ../childhood/learning/how-children-learn-to-talk/#ch1 | how-children-learn-to-talk |
 | 进出平衡与设定点 / Inflow, outflow and the set point | ../biology/body/body-in-balance/#ch1 | body-in-balance |
@@ -3168,6 +3169,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 需治人数：要治多少人才帮到一个 / Number needed to treat: how many must be treated for one to benefit | ../health/evidence/how-to-read-a-medical-study/#ch3 | how-to-read-a-medical-study |
 | 知觉窄化：耳朵被调成母语的形状 / Perceptual narrowing: ears tuned to the home language | ../childhood/learning/how-children-learn-to-talk/#ch2 | how-children-learn-to-talk |
 | 现时偏好与双曲贴现：不一致的耐心 / Present bias and hyperbolic discounting: inconsistent patience | ../psychology/decision/why-we-choose-badly/#ch2 | why-we-choose-badly |
+| 深度睡眠与快速眼动睡眠 / Deep sleep and REM sleep | ../health/body/what-sleep-does/#ch3 | what-sleep-does |
 | 二次免疫应答与记忆细胞 / Secondary response and memory cells | ../biology/body/how-vaccines-work/#ch2 | how-vaccines-work |
 | 选择系数与固定概率 / The selection coefficient and the chance of fixation | ../biology/ecology/how-evolution-works/#ch3 | how-evolution-works |
 | 纹状体与多巴胺：预测误差怎样把动作刻进去 / Striatum and dopamine: how prediction errors stamp in an action | ../psychology/behaviour/how-habits-form/#ch2 | how-habits-form |
@@ -3190,11 +3192,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 防感染与防重症 / Protection against infection vs severe disease | ../biology/body/how-vaccines-work/#ch3 | how-vaccines-work |
 | 米尔格拉姆服从实验，和后来的重读 / Milgram's obedience studies and their rereading | ../psychology/social/why-we-go-along/#ch3 | why-we-go-along |
 | 部分强化、消退与消退爆发：偶尔让步最难改 / Partial reinforcement, extinction and the extinction burst | ../childhood/parenting/discipline-that-works/#ch4 | discipline-that-works |
+| 睡眠与记忆巩固 / Sleep and memory consolidation | ../health/body/what-sleep-does/#ch5 | what-sleep-does |
 | 间隔效应 / The spacing effect | ../psychology/cognition/why-we-forget/#ch3 | why-we-forget |
 | 替代终点：指标好了，人未必好 / Surrogate endpoints: a better number is not a healthier person | ../health/evidence/how-to-read-a-medical-study/#ch4 | how-to-read-a-medical-study |
 | 词汇爆发：不需要开关的加速 / The vocabulary spurt: acceleration without a switch | ../childhood/learning/how-children-learn-to-talk/#ch3 | how-children-learn-to-talk |
 | 亲和力成熟：抗体越打越准 / Affinity maturation: how antibodies improve | ../health/body/how-the-immune-system-decides/#ch6 | how-the-immune-system-decides |
 | 旁观者效应与责任分散 / The bystander effect and diffusion of responsibility | ../psychology/social/why-we-go-along/#ch5 | why-we-go-along |
+| 连续少睡的代价 / The cost of chronic short sleep | ../health/body/what-sleep-does/#ch7 | what-sleep-does |
 | 共同调节：静止脸、失配与修复 / Co-regulation: the still face, mismatch and repair | ../childhood/mind/why-children-melt-down/#ch4 | why-children-melt-down |
 | 可控性与习得性无助：后来被改写的结论 / Controllability and learned helplessness: a conclusion rewritten | ../psychology/emotion/what-stress-does/#ch6 | what-stress-does |
 | 肝酶相互作用、西柚汁与前药 / Liver enzyme interactions, grapefruit juice, and prodrugs | ../health/medicine/how-drugs-work/#ch6 | how-drugs-work |
@@ -3228,6 +3232,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 峰终规律与时长忽略：回忆和经历不一样 / The peak–end rule and duration neglect: memory is not experience | ../psychology/emotion/what-makes-people-happy/#ch8 | what-makes-people-happy |
 | 打屁股的证据：小而一致的关联，因果有争议 / The evidence on spanking: a small, consistent link, a disputed cause | ../childhood/parenting/discipline-that-works/#ch6 | discipline-that-works |
 | 多数无知：人人都以为别人赞成 / Pluralistic ignorance: everyone thinks everyone else agrees | ../psychology/social/why-we-go-along/#ch6 | why-we-go-along |
+| 该睡多久，深度睡眠要多久 / How much sleep and deep sleep you need | ../health/body/what-sleep-does/#ch8 | what-sleep-does |
 | 间隔重复与扩展间隔 / Spaced repetition and expanding intervals | ../psychology/cognition/why-we-forget/#ch5 | why-we-forget |
 | 气质与契合度：天生的差别 / Temperament and goodness of fit: inborn differences | ../childhood/mind/why-children-melt-down/#ch6 | why-children-melt-down |
 | 病例里打过疫苗的比例 / The vaccinated share of cases | ../biology/body/how-vaccines-work/#ch5 | how-vaccines-work |
@@ -3241,6 +3246,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 运动科学的前沿（2026） / The frontier of exercise science (2026) | ../health/body/what-exercise-changes/#ch10 | what-exercise-changes |
 | 改习惯：摩擦、替代和“如果—那么”计划 / Changing a habit: friction, substitution and if-then plans | ../psychology/behaviour/how-habits-form/#ch6 | how-habits-form |
 | 幸福研究的前沿（2026） / The frontier of happiness research (2026) | ../psychology/emotion/what-makes-people-happy/#ch10 | what-makes-people-happy |
+| 失眠：指南怎么说，何时看医生 / Insomnia: what guidelines say and when to see a doctor | ../health/body/what-sleep-does/#ch11 | what-sleep-does |
 | 医学证据的前沿（2026） / The frontier of medical evidence (2026) | ../health/evidence/how-to-read-a-medical-study/#ch10 | how-to-read-a-medical-study |
 | 药理学前沿：超越小分子钥匙（2026） / Pharmacology frontier: beyond small-molecule keys (2026) | ../health/medicine/how-drugs-work/#ch10 | how-drugs-work |
 | 复习工作量与目标保持率 / Review workload and target retention | ../psychology/cognition/why-we-forget/#ch6 | why-we-forget |
@@ -3259,6 +3265,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 习惯研究的前沿（2026） / The frontier of habit research (2026) | ../psychology/behaviour/how-habits-form/#ch9 | how-habits-form |
 | 免疫学的前沿（2026） / The frontier of immunology (2026) | ../health/body/how-the-immune-system-decides/#ch10 | how-the-immune-system-decides |
 | 儿童语言研究的前沿（2026） / The frontier of child language research (2026) | ../childhood/learning/how-children-learn-to-talk/#ch10 | how-children-learn-to-talk |
+| 人为什么要睡觉：已知、争议和未知（2026） / Why we sleep: known, disputed and open (2026) | ../health/body/what-sleep-does/#ch10 | what-sleep-does |
 | 压力研究：站住的、没站住的和前沿（2026） / Stress research: what held up, what fell, and the frontier (2026) | ../psychology/emotion/what-stress-does/#ch10 | what-stress-does |
 | 测试效应（提取练习） / The testing effect (retrieval practice) | ../psychology/cognition/why-we-forget/#ch7 | why-we-forget |
 | 保护消退与加强针 / Waning protection and boosters | ../biology/body/how-vaccines-work/#ch7 | how-vaccines-work |
@@ -4384,7 +4391,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-363 个页面拥有 1614 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+364 个页面拥有 1621 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -7834,6 +7841,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 力量训练：先是神经，后是肌肉 / Strength training: nerves first, muscle later | `health/body/what-exercise-changes/#ch5` |
 | 运动量和寿命的剂量曲线 / The dose curve of exercise and lifespan | `health/body/what-exercise-changes/#ch8` |
 | 运动科学的前沿（2026） / The frontier of exercise science (2026) | `health/body/what-exercise-changes/#ch10` |
+
+### 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
+
+`health/body/what-sleep-does/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 睡眠阶段与睡眠周期 / Sleep stages and the sleep cycle | `health/body/what-sleep-does/#ch1` |
+| 深度睡眠与快速眼动睡眠 / Deep sleep and REM sleep | `health/body/what-sleep-does/#ch3` |
+| 睡眠与记忆巩固 / Sleep and memory consolidation | `health/body/what-sleep-does/#ch5` |
+| 连续少睡的代价 / The cost of chronic short sleep | `health/body/what-sleep-does/#ch7` |
+| 该睡多久，深度睡眠要多久 / How much sleep and deep sleep you need | `health/body/what-sleep-does/#ch8` |
+| 失眠：指南怎么说，何时看医生 / Insomnia: what guidelines say and when to see a doctor | `health/body/what-sleep-does/#ch11` |
+| 人为什么要睡觉：已知、争议和未知（2026） / Why we sleep: known, disputed and open (2026) | `health/body/what-sleep-does/#ch10` |
 
 ### 人为什么会变老 / Why We Age
 

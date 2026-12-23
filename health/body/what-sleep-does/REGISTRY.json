@@ -15,7 +15,7 @@
   "tags": [
     { "zh": "睡眠", "en": "Sleep" },
     { "zh": "健康", "en": "Health" },
-    { "zh": "脑", "en": "Brain" },
+    { "zh": "脑电波", "en": "Brain Waves" },
     { "zh": "长文", "en": "Long-form Essay" }
   ],
   "concepts": [
@@ -42,8 +42,8 @@
         "en": "Deep sleep has large slow waves and comes early in the night; in REM the brain is active, the muscles are limp, and it comes late."
       },
       "aliases": {
-        "zh": ["深度睡眠", "慢波睡眠", "快速眼动睡眠", "快速眼动睡眠是什么", "REM睡眠", "做梦"],
-        "en": ["deep sleep", "slow wave sleep", "REM sleep", "deep sleep vs REM", "what is REM sleep", "why do we dream"]
+        "zh": ["深度睡眠", "慢波睡眠", "快速眼动睡眠", "快速眼动睡眠是什么", "REM睡眠", "做梦", "梦"],
+        "en": ["deep sleep", "slow wave sleep", "REM sleep", "deep sleep vs REM", "what is REM sleep", "why do we dream", "dream", "dreams"]
       },
       "relatedPages": ["neuroscience-basics", "body-in-balance"]
     },
@@ -87,7 +87,7 @@
         "zh": ["一天睡几个小时最好", "成年人睡多久", "深度睡眠多久才够", "必须睡够8小时吗"],
         "en": ["how much sleep do you need", "how much deep sleep do you need", "do you need 8 hours of sleep"]
       },
-      "relatedPages": ["how-we-know-what-causes-what", "how-to-read-a-medical-study", "bayes-diagnostics"]
+      "relatedPages": ["how-we-know-what-causes-what", "how-to-read-a-medical-study", "bayes-diagnostics", "what-stress-does", "how-the-immune-system-decides"]
     },
     {
       "id": "insomnia-cbt-evidence",

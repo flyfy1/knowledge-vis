@@ -58,22 +58,92 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch9.e3",
+   "to": "how-the-immune-system-decides",
+   "anchor": null
+  },
+  {
+   "from": "ch9.p6",
+   "to": "what-stress-does",
+   "anchor": null
+  },
+  {
    "from": "ch11.p1",
    "to": "how-habits-form",
    "anchor": "ch8"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-we-age",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-to-read-a-medical-study",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "bayes-diagnostics",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "markov-chains",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-habits-form",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "why-we-forget",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "what-stress-does",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch9"
+    }
+   ]
+  }
+ ],
  "related": [
-  "markov-chains",
   "action-potential",
   "neuroscience-basics",
   "body-in-balance",
-  "why-we-forget",
   "how-we-know-what-causes-what",
-  "how-to-read-a-medical-study",
-  "bayes-diagnostics",
-  "how-habits-form"
+  "how-the-immune-system-decides"
  ],
  "bindings": [
   "ch1.n",

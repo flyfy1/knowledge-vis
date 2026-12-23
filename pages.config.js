@@ -361,6 +361,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-bread-rises",
   "how-arguments-work",
   "why-probability-fools-us",
+  "what-sleep-does",
   "scarcity-moves"
 ];
 
@@ -2831,6 +2832,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "同样是累，为什么有的练法让人变强，有的只是累？从肌肉补充能量的三条路、最大摄氧量那条供氧链、训练后先来的疲劳和后到的适应讲起，再看耐力和力量各自改了身体的哪一部分、强度分区从哪来、停练后掉得多快、运动量和寿命的剂量曲线为什么要打折看、运动为什么减不了多少体重。六个可以动手的模型，一份哪些说法站住了的账本，最后是前沿和怎样读自己的训练计划。", en: "Why do some kinds of tiring training make you stronger while others only make you tired? Starting from the three ways muscle refuels, the oxygen chain behind VO2max, and the fatigue that comes first and the adaptation that comes later, then what endurance and strength training each change, where intensity zones come from, how fast fitness fades, why the dose curve of exercise and lifespan has to be discounted, and why exercise takes off so little weight. Six hands-on models, a ledger of which claims held up, then the frontier and how to read your own training plan." },
     tags: [{ zh: "运动生理", en: "Exercise Physiology" }, { zh: "训练", en: "Training" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
     category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/what-exercise-changes/", created: "2026-12-10"
+  },
+  {
+    slug: "what-sleep-does",
+    title: { zh: "睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么", en: "Stages of Sleep: What Deep Sleep and REM Do" },
+    desc: { zh: "睡眠分哪几个阶段，深度睡眠和快速眼动睡眠各在做什么？用真实的整夜记录看周期是不是 90 分钟、手表准不准、少睡两周会怎样，以及哪些说法还在争论。", en: "Stages of sleep explained with real overnight recordings: what deep sleep and REM do, how long a cycle lasts, how accurate trackers are, what short nights cost." },
+    tags: [{ zh: "睡眠", en: "Sleep" }, { zh: "健康", en: "Health" }, { zh: "脑电波", en: "Brain Waves" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/what-sleep-does/", created: "2026-12-23"
   },
   {
     slug: "why-we-age",

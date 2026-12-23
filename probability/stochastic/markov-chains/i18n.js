@@ -61,7 +61,7 @@ const STR = {
     nav3: "3 稳态",
     s3step: "第 3 步 · ",
     s3k: "稳态分布",
-    s3e: "<b>这一步回答：稳态是什么、怎么找？</b>稳态分布 π 满足 πP = π：按转移概率走一步后分布不变。这里换成三种天气（晴、阴、雨）的链，只留一个旋钮：“雨天保持雨”的概率 r（剩下的平分给晴和阴）。条形是用反复乘以 P 求出的 π，读数里的“残差”是 πP − π 的最大值，应接近 0。r 越大，雨天在长期里占的比例越高。",
+    s3e: "<b>这一步回答：稳态是什么、怎么找？</b>稳态分布 π 满足 πP = π：按转移概率走一步后分布不变。这里换成三种天气（晴、阴、雨）的链，只留一个旋钮：“雨天保持雨”的概率 r（剩下的平分给晴和阴）。条形是用反复乘以 P 求出的 π，读数里的“残差”是 πP − π 的最大值，应接近 0。r 越大，雨天在长期里占的比例越高。真实的事不一定这么“健忘”：用一张转移表去模拟一夜的睡眠阶段，会在哪里失败，见<a href=\"../../../health/body/what-sleep-does/#ch1\">《睡眠的几个阶段》第 1 章</a>。",
     s3cv: "三状态转移矩阵（颜色深浅=概率）与稳态分布柱",
     lblStayRain: "雨天保持雨的概率 r（%）",
     s4t: "需要等几天，才能认为天气分布“稳”了？",
@@ -104,11 +104,12 @@ const STR = {
     "site.bl.3": "<a href=\"../../../computing/ml/how-a-chatbot-writes/\">聊天 AI 是怎么“写”出一句话的</a>：<a href=\"../../../computing/ml/how-a-chatbot-writes/#ch9\">该文第 9 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.4": "<a href=\"../../../computing/ml/noise-into-pictures/\">AI 是怎么把一团噪声变成一张图的</a>：<a href=\"../../../computing/ml/noise-into-pictures/#ch3\">该文第 3 章</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../computing/ml/noise-into-pictures/#ch11\">该文第 11 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.5": "<a href=\"../../../computing/systems/why-concurrent-programs-break/\">两个线程为什么会把程序弄坏：竞态、锁与死锁</a>：<a href=\"../../../computing/systems/why-concurrent-programs-break/#ch4\">该文第 4 章</a>",
-    "site.bl.6": "<a href=\"../../../investment/rates/what-the-yield-curve-says/\">收益率曲线在说什么</a>：<a href=\"../../../investment/rates/what-the-yield-curve-says/#ch11\">该文第 11 章</a>",
-    "site.bl.7": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch4\">该文第 4 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.8": "<a href=\"../random-walks/\">随机游走与布朗运动</a>：<a href=\"../random-walks/#ch6\">该文第 6 章</a> → <a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.9": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">基尼系数是什么意思：贫富差距是怎么拉开的</a>：<a href=\"../../../society/inequality/why-the-rich-get-richer/#ch8\">该文第 8 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.10": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch4\">该文第 4 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.6": "<a href=\"../../../health/body/what-sleep-does/\">睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么</a>：<a href=\"../../../health/body/what-sleep-does/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.7": "<a href=\"../../../investment/rates/what-the-yield-curve-says/\">收益率曲线在说什么</a>：<a href=\"../../../investment/rates/what-the-yield-curve-says/#ch11\">该文第 11 章</a>",
+    "site.bl.8": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch4\">该文第 4 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.9": "<a href=\"../random-walks/\">随机游走与布朗运动</a>：<a href=\"../random-walks/#ch6\">该文第 6 章</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.10": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">基尼系数是什么意思：贫富差距是怎么拉开的</a>：<a href=\"../../../society/inequality/why-the-rich-get-richer/#ch8\">该文第 8 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.11": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch4\">该文第 4 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -170,7 +171,7 @@ const STR = {
     nav3: "3 Steady state",
     s3step: "Step 3 · ",
     s3k: "The stationary distribution",
-    s3e: "<b>This step answers: what is a stationary distribution and how do we find it?</b> The stationary distribution π satisfies πP = π: after one step of the chain it is unchanged. This step switches to a three-weather chain (sunny, cloudy, rainy) with one knob: the probability r that rain stays rain (the rest is split equally between sunny and cloudy). The bars are π found by multiplying by P over and over, and the “residual” in the readout is the largest entry of πP − π, which should be near 0. The larger r is, the larger the long-run share of rainy days.",
+    s3e: "<b>This step answers: what is a stationary distribution and how do we find it?</b> The stationary distribution π satisfies πP = π: after one step of the chain it is unchanged. This step switches to a three-weather chain (sunny, cloudy, rainy) with one knob: the probability r that rain stays rain (the rest is split equally between sunny and cloudy). The bars are π found by multiplying by P over and over, and the “residual” in the readout is the largest entry of πP − π, which should be near 0. The larger r is, the larger the long-run share of rainy days. Real processes are not always this forgetful: for where a transition table fails to imitate a night of sleep stages, see <a href=\"../../../health/body/what-sleep-does/#ch1\">Stages of Sleep, chapter 1</a>.",
     s3cv: "The three-state transition matrix (shade = probability) and the stationary-distribution bars",
     lblStayRain: "Probability rain stays rain r (%)",
     s4t: "How many days must we wait before the weather distribution counts as steady?",
@@ -213,11 +214,12 @@ const STR = {
     "site.bl.3": "<a href=\"../../../computing/ml/how-a-chatbot-writes/\">How a Chatbot Writes a Sentence</a>: <a href=\"../../../computing/ml/how-a-chatbot-writes/#ch9\">its chapter 9</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.4": "<a href=\"../../../computing/ml/noise-into-pictures/\">How a Machine Turns Noise into a Picture</a>: <a href=\"../../../computing/ml/noise-into-pictures/#ch3\">its chapter 3</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../computing/ml/noise-into-pictures/#ch11\">its chapter 11</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.5": "<a href=\"../../../computing/systems/why-concurrent-programs-break/\">Why Concurrent Programs Break: Race Conditions, Locks and Deadlock</a>: <a href=\"../../../computing/systems/why-concurrent-programs-break/#ch4\">its chapter 4</a>",
-    "site.bl.6": "<a href=\"../../../investment/rates/what-the-yield-curve-says/\">What the Yield Curve Says</a>: <a href=\"../../../investment/rates/what-the-yield-curve-says/#ch11\">its chapter 11</a>",
-    "site.bl.7": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch4\">its chapter 4</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.8": "<a href=\"../random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../random-walks/#ch6\">its chapter 6</a> → <a href=\"#step5\">this page step 5</a>",
-    "site.bl.9": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer</a>: <a href=\"../../../society/inequality/why-the-rich-get-richer/#ch8\">its chapter 8</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.10": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch4\">its chapter 4</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.6": "<a href=\"../../../health/body/what-sleep-does/\">Stages of Sleep: What Deep Sleep and REM Do</a>: <a href=\"../../../health/body/what-sleep-does/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.7": "<a href=\"../../../investment/rates/what-the-yield-curve-says/\">What the Yield Curve Says</a>: <a href=\"../../../investment/rates/what-the-yield-curve-says/#ch11\">its chapter 11</a>",
+    "site.bl.8": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch4\">its chapter 4</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.9": "<a href=\"../random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../random-walks/#ch6\">its chapter 6</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.10": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer</a>: <a href=\"../../../society/inequality/why-the-rich-get-richer/#ch8\">its chapter 8</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.11": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch4\">its chapter 4</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = 'en';

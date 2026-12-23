@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "markov-chains",
- "refs": [],
+ "refs": [
+  {
+   "from": "s3e",
+   "to": "what-sleep-does",
+   "anchor": "ch1"
+  }
+ ],
  "backlinks": [
   {
    "from": "how-children-learn-to-talk",
@@ -49,6 +55,15 @@
     {
      "from": "ch4",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "what-sleep-does",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step3"
     }
    ]
   },

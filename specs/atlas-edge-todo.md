@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2197 linked page pairs · 1375 covered by an atlas edge · 14 with no concept on one side · **808 to do**.
+2217 linked page pairs · 1387 covered by an atlas edge · 14 with no concept on one side · **816 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -2631,6 +2631,26 @@ anchor; a link to the page top has no anchor).
 
 - `what-exercise-changes#ch11` → `inverted-pendulum#step2`: ? → feedback
 
+## 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do → 频率响应与滤波 · 按频率挑食的盒子 / Frequency Response & Filters · A Box That Eats by Frequency
+
+- `what-sleep-does#ch4` → `frequency-response#step5`: ? → resonance
+
+## 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do → 疫苗是怎么保护人的 / How Vaccines Protect You and the People Around You
+
+- `what-sleep-does#ch9` → `how-vaccines-work#ch1`: ? → primary-immune-response
+
+## 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do → 免疫系统怎么分清敌我 / How the Immune System Works: Telling Friend from Foe
+
+- `what-sleep-does#ch9` → `how-the-immune-system-decides`
+
+## 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
+
+- `what-sleep-does#ch9` → `what-stress-does`
+
+## 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do → 习惯是怎么养成的，又为什么那么难改 / How Habits Form, and Why They're Hard to Break
+
+- `what-sleep-does#ch11` → `how-habits-form#ch8`: insomnia-cbt-evidence → ?
+
 ## 人为什么会变老 / Why We Age → 身体是怎么稳住的 / How the Body Keeps Things Steady
 
 - `why-we-age` → `body-in-balance#ch1`: ? → steady-state-set-point
@@ -2652,6 +2672,10 @@ anchor; a link to the page top has no anchor).
 ## 人为什么会变老 / Why We Age → 进化是怎么发生的 / How Evolution Works
 
 - `why-we-age#ch3` → `how-evolution-works#ch3`: antagonistic-pleiotropy → selection-coefficient-fixation
+
+## 人为什么会变老 / Why We Age → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
+
+- `why-we-age#ch11` → `what-sleep-does#ch9`
 
 ## 体重为什么难减 / Why Weight Is Hard to Lose → 身体是怎么稳住的 / How the Body Keeps Things Steady
 
@@ -3243,6 +3267,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-habits-form#ch3` → `why-we-forget`: habit-formation-time → ?
 
+## 习惯是怎么养成的，又为什么那么难改 / How Habits Form, and Why They're Hard to Break → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
+
+- `how-habits-form#ch8` → `what-sleep-does#ch11`: ? → insomnia-cbt-evidence
+
 ## 大脑是怎么分工的 / Parts of the Brain and What They Do → 眼睛与眼镜 · 为什么近视要戴凹透镜 / The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens
 
 - `how-the-brain-divides-its-work#ch1` → `eye-vision#step2`: brain-regions-overview → eye-vision
@@ -3324,6 +3352,10 @@ anchor; a link to the page top has no anchor).
 ## 钱能买到多少快乐 / How Much Happiness Money Buys → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
 
 - `what-makes-people-happy#ch6` → `what-stress-does#ch4`: ? → allostatic-load
+
+## 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
+
+- `what-stress-does#ch4` → `what-sleep-does#ch9`: allostatic-load → ?
 
 ## 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain → 运动到底改变了身体什么 / What Exercise Changes in the Body
 

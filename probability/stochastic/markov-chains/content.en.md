@@ -107,7 +107,7 @@ s3step: "Step 3 · "
 s3k: The stationary distribution
 :::
 
-<b>This step answers: what is a stationary distribution and how do we find it?</b> The stationary distribution π satisfies πP = π: after one step of the chain it is unchanged. This step switches to a three-weather chain (sunny, cloudy, rainy) with one knob: the probability r that rain stays rain (the rest is split equally between sunny and cloudy). The bars are π found by multiplying by P over and over, and the “residual” in the readout is the largest entry of πP − π, which should be near 0. The larger r is, the larger the long-run share of rainy days. {#s3e .explain}
+<b>This step answers: what is a stationary distribution and how do we find it?</b> The stationary distribution π satisfies πP = π: after one step of the chain it is unchanged. This step switches to a three-weather chain (sunny, cloudy, rainy) with one knob: the probability r that rain stays rain (the rest is split equally between sunny and cloudy). The bars are π found by multiplying by P over and over, and the “residual” in the readout is the largest entry of πP − π, which should be near 0. The larger r is, the larger the long-run share of rainy days. Real processes are not always this forgetful: for where a transition table fails to imitate a night of sleep stages, see [[what-sleep-does#ch1|Stages of Sleep, chapter 1]]. {#s3e .explain}
 
 ::: html step3-2
 s3cv: The three-state transition matrix (shade = probability) and the stationary-distribution bars

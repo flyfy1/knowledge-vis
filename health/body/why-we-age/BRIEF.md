@@ -53,3 +53,10 @@ Question: 身体每天都在修自己，为什么修着修着就修不动了？ 
 - **Remaining caveats**:
   - As noted in `page.json` and Ch. 10, review was conducted from model knowledge without opening primary papers; exact paper-level statistics (e.g., ITP dose/sex percentage ranges, CALERIE exact % restriction, exact percentage of cancers using telomerase) remain unverified against primary PDFs.
   - Still a draft (`page.json` has no `"status": "live"`), per owner's review-stage instructions.
+
+## Correction 2026-12-23 (registrar, Claude Code, claude-opus-5-6)
+
+Chapter 11, #q5 said that chronic sleep loss raises inflammatory cytokines. That was too strong: Irwin 2016 (PMID 26140821) found no rise in experiments,
+and Ballesio 2025 (PMC12856123) found a rise in two markers only after several very short nights, on few and fragile data. The clause was replaced in both
+languages with the wording proposed by the reviewer of health/body/what-sleep-does, with a link to that essay and the two sources in the footer.
+How far each source was read is recorded in that essay's BRIEF.md.

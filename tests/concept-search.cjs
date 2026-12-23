@@ -1227,6 +1227,16 @@ chapters.push(
   ['生日悖论', 'birthday paradox', FOOLS + '#ch6'],
   ['极大数定律', 'law of truly large numbers', FOOLS + '#ch8'],
 );
+// what-sleep-does (2026-12-23, health/body).
+const SLEEP = 'health/body/what-sleep-does/';
+chapters.push(
+  ['睡眠周期', 'sleep cycle', SLEEP + '#ch1'],
+  ['快速眼动睡眠', 'REM sleep', SLEEP + '#ch3'],
+  ['睡眠和记忆', 'sleep and memory', SLEEP + '#ch5'],
+  ['长期睡眠不足', 'chronic sleep restriction', SLEEP + '#ch7'],
+  ['人为什么要睡觉', 'why do we sleep', SLEEP + '#ch10'],
+  ['失眠', 'insomnia', SLEEP + '#ch11'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

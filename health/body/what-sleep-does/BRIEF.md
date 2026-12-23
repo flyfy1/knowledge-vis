@@ -124,3 +124,11 @@ range, genetic study and long sleep, 6 h against nights awake, inflammation, the
 to ch. 11 and the Chinese official wording. All 39 nights matched the original PhysioNet hypnogram files; ch. 7 points spot-checked on the figure.
 Figure 1 had an unusual N2 stretch, larger than its N3; both were replaced by clearer stretches of the same recording (epochs 0 and 6 in data.js, first 6 s).
 Verified-By: Claude Code (claude-opus-5-6), independent review of the zh and en text, sources, models, recordings and browser checks
+
+## Status 2026-12-23 (registrar)
+
+Registered as health/body, stage senior. All 8 proposed edges added after checking each against its chapter. The two raw links in ch. 9 are now
+[[what-stress-does]] and [[how-the-immune-system-decides]], and both are in relatedPages of sleep-duration-need. The tag Brain became Brain Waves, so
+that "brain" / 脑 still open how-the-brain-divides-its-work; "dream" / 梦 became search names of rem-vs-deep-sleep. Back-links added on why-we-forget
+(ch1), how-to-read-a-medical-study (ch2), bayes-diagnostics (step 3), what-stress-does (ch4), how-habits-form (ch8) and markov-chains (step 3).
+health/body/why-we-age #q5 was corrected with the wording above, a link to #ch9 and the two sources; see the note in its BRIEF.md.

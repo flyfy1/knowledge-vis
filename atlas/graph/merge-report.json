@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1617,
-    "edges": 2841,
+    "nodes": 1624,
+    "edges": 2849,
     "trails": 14,
     "questions": 124,
-    "fragments": 334
+    "fragments": 335
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -12601,6 +12601,149 @@
       ]
     },
     {
+      "concept": "sleep-stages-cycle",
+      "page": "markov-chains",
+      "taughtBy": [
+        "markov-chains"
+      ]
+    },
+    {
+      "concept": "sleep-stages-cycle",
+      "page": "action-potential",
+      "taughtBy": [
+        "action-potential"
+      ]
+    },
+    {
+      "concept": "rem-vs-deep-sleep",
+      "page": "neuroscience-basics",
+      "taughtBy": [
+        "action-potential",
+        "resting-potential"
+      ]
+    },
+    {
+      "concept": "rem-vs-deep-sleep",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "sleep-memory-consolidation",
+      "page": "why-we-forget",
+      "taughtBy": [
+        "forgetting-curve",
+        "mixture-of-exponentials",
+        "spacing-effect",
+        "optimal-review-gap",
+        "spaced-repetition-schedule",
+        "review-workload",
+        "testing-effect",
+        "illusion-of-learning"
+      ]
+    },
+    {
+      "concept": "sleep-memory-consolidation",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "sleep-duration-need",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "sleep-duration-need",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "sleep-duration-need",
+      "page": "bayes-diagnostics",
+      "taughtBy": [
+        "positive-predictive-value"
+      ]
+    },
+    {
+      "concept": "sleep-duration-need",
+      "page": "what-stress-does",
+      "taughtBy": [
+        "hpa-axis-cortisol-feedback",
+        "arousal-performance-inverted-u",
+        "allostatic-load",
+        "controllability-learned-helplessness",
+        "challenge-threat-appraisal",
+        "social-gradient-health",
+        "stress-research-frontier"
+      ]
+    },
+    {
+      "concept": "sleep-duration-need",
+      "page": "how-the-immune-system-decides",
+      "taughtBy": [
+        "innate-vs-adaptive-immunity",
+        "vdj-recombination",
+        "clonal-selection",
+        "affinity-maturation",
+        "allergy-ige-mast-cells",
+        "self-tolerance-autoimmunity",
+        "immunology-frontier"
+      ]
+    },
+    {
+      "concept": "insomnia-cbt-evidence",
+      "page": "how-habits-form",
+      "taughtBy": [
+        "habit-vs-goal-directed",
+        "striatum-dopamine-prediction-error",
+        "habit-formation-time",
+        "reinforcement-schedules-variable-reward",
+        "habit-context-discontinuity",
+        "habit-change-friction-if-then",
+        "habit-research-frontier"
+      ]
+    },
+    {
+      "concept": "sleep-function-frontier",
+      "page": "neuroscience-basics",
+      "taughtBy": [
+        "action-potential",
+        "resting-potential"
+      ]
+    },
+    {
       "concept": "hpa-axis-cortisol-feedback",
       "page": "body-in-balance",
       "taughtBy": [
@@ -18754,10 +18897,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3556180,
+  "sizeBytes": 3566582,
   "questionsBytes": 173006,
-  "combinedBytes": 3729186,
-  "indexBytes": 64633,
+  "combinedBytes": 3739588,
+  "indexBytes": 64860,
   "chunkBytes": {
     "math.nodes": 67019,
     "math.edges": 205946,
@@ -18772,13 +18915,13 @@
     "systems.edges": 120968,
     "systems.questions": 21577,
     "measurement.nodes": 56751,
-    "measurement.edges": 205801,
+    "measurement.edges": 207232,
     "measurement.questions": 30126,
     "matter.nodes": 78839,
     "matter.edges": 94514,
     "matter.questions": 7898,
-    "life.nodes": 128267,
-    "life.edges": 112982,
+    "life.nodes": 133327,
+    "life.edges": 116713,
     "life.questions": 2806,
     "earth.nodes": 53182,
     "earth.edges": 90490,
@@ -18793,12 +18936,12 @@
     "tech.edges": 111080,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 61001,
-    "titles.en": 71556
+    "titles.zh": 61246,
+    "titles.en": 71817
   },
   "titleBytes": {
-    "zh": 61001,
-    "en": 71556
+    "zh": 61246,
+    "en": 71817
   },
-  "upfrontBytes": 136189
+  "upfrontBytes": 136677
 }
