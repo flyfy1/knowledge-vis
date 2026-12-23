@@ -1,0 +1,27 @@
+{
+  "slug": "how-an-engine-moves-a-car",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": [
+    "cycles.js",
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "version": "20261223b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；油耗、效率、排放等数据在 2026-12-23 打开来源核对，模型数字由页面代码算出并有测试钉住。2026-12-23 由另一个 Claude Code（claude-opus-5-6）会话独立评审（重开主要来源、核对数据单位、用清单里的其他车检验能耗模型）。",
+    "en": "Written by Claude Code (claude-opus-5-6). Fuel, efficiency and emission figures were checked against opened sources on 2026-12-23; model numbers come from the page's own code and are pinned by tests. Independently reviewed on 2026-12-23 by a separate Claude Code (claude-opus-5-6) session, which reopened the main sources, checked the data's units and tested the energy model on other cars in the list."
+  },
+  "dynamicKeys": {
+    "u": ["pct", "kjkg", "k", "bar", "rpm", "nm", "kw", "kmh", "kg", "kn", "s", "kwh", "kwhb", "l", "gkwh", "gkm", "min", "km"],
+    "ch2.say": ["low", "mid", "high"],
+    "ch4.mode": ["eight", "first", "top", "motor"],
+    "ch4.say": ["eight", "first", "top", "motor"],
+    "ch6.pt": ["petrol", "hybrid", "ev"],
+    "ch6.say": ["petrol", "hybrid", "ev"],
+    "ch8.say": ["low", "mid", "high"]
+  }
+}
