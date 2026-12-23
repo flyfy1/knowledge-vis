@@ -3,6 +3,11 @@
  "page": "atmospheric-circulation",
  "refs": [
   {
+   "from": "s2e",
+   "to": "day-night-rotation",
+   "anchor": "step4"
+  },
+  {
    "from": "s3e",
    "to": "how-ocean-currents-work",
    "anchor": "ch2"
@@ -11,6 +16,11 @@
    "from": "s3b",
    "to": "how-ocean-currents-work",
    "anchor": "ch8"
+  },
+  {
+   "from": "s5e",
+   "to": "water-cycle",
+   "anchor": "step1"
   },
   {
    "from": "a2",
