@@ -93,6 +93,11 @@
    "anchor": "ch10"
   },
   {
+   "from": "ch2.limit",
+   "to": "will-anyone-want-it",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch3.p3",
    "to": "where-wages-come-from",
    "anchor": "ch2"
@@ -301,6 +306,19 @@
     },
     {
      "from": "ch11",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "will-anyone-want-it",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch6"
+    },
+    {
+     "from": "ch9",
      "to": "ch2"
     }
    ]

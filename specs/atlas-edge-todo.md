@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2725 linked page pairs · 1742 covered by an atlas edge · 14 with no concept on one side · **969 to do**.
+2747 linked page pairs · 1754 covered by an atlas edge · 14 with no concept on one side · **979 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -2677,6 +2677,38 @@ anchor; a link to the page top has no anchor).
 
 - `why-housing-costs-so-much#ch6` → `why-the-rich-get-richer#ch10`: housing-wealth-collateral → inequality-measurement-frontier
 
+## 最小可行产品：做出来之前，怎么知道有没有人要 / Minimum Viable Products and A/B Tests: How to Tell If Anyone Wants Your Idea → 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things
+
+- `will-anyone-want-it#ch2` → `why-we-believe-wrong-things#ch1`: ? → confirmation-bias
+
+## 最小可行产品：做出来之前，怎么知道有没有人要 / Minimum Viable Products and A/B Tests: How to Tell If Anyone Wants Your Idea → 搜索引擎怎样给网页排名：好文章为什么没人来 / How Search Engines Rank Pages, and Why a Good Page Gets No Visitors
+
+- `will-anyone-want-it#ch4` → `how-search-engines-rank-pages#ch1`: fake-door-demand-test → search-visibility-chain
+
+## 最小可行产品：做出来之前，怎么知道有没有人要 / Minimum Viable Products and A/B Tests: How to Tell If Anyone Wants Your Idea → 网站广告是怎么赚钱的：一次展示背后的竞价 / How Ad Auctions Work, and How Much AdSense Pays a Web Page
+
+- `will-anyone-want-it#ch4` → `how-online-ads-pay-a-page#ch5`: fake-door-demand-test → position-auction-gsp
+
+## 最小可行产品：做出来之前，怎么知道有没有人要 / Minimum Viable Products and A/B Tests: How to Tell If Anyone Wants Your Idea → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
+
+- `will-anyone-want-it#ch5` → `bayes-updating#step1`: ? → bayes
+
+## 最小可行产品：做出来之前，怎么知道有没有人要 / Minimum Viable Products and A/B Tests: How to Tell If Anyone Wants Your Idea → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
+
+- `will-anyone-want-it#ch5` → `why-we-choose-badly#ch5`: ? → overconfidence-calibration
+
+## 最小可行产品：做出来之前，怎么知道有没有人要 / Minimum Viable Products and A/B Tests: How to Tell If Anyone Wants Your Idea → 项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律 / Why Projects Run Late: The Planning Fallacy, Critical Path and Brooks's Law
+
+- `will-anyone-want-it#ch5` → `why-projects-run-late#ch9`: ? → reference-class-forecasting
+
+## 最小可行产品：做出来之前，怎么知道有没有人要 / Minimum Viable Products and A/B Tests: How to Tell If Anyone Wants Your Idea → 三门问题和生日悖论：概率为什么总骗人 / Monty Hall Problem and Birthday Paradox: Why Probability Fools Us
+
+- `will-anyone-want-it#ch6` → `why-probability-fools-us#ch8`: optional-stopping-peeking → law-of-truly-large-numbers
+
+## 最小可行产品：做出来之前，怎么知道有没有人要 / Minimum Viable Products and A/B Tests: How to Tell If Anyone Wants Your Idea → 为什么有的东西会火，大多数不会 / Why Do Some Things Go Viral? Reproduction Numbers, Luck and Big Accounts
+
+- `will-anyone-want-it#ch8` → `why-some-things-go-viral#ch11`
+
 ## 一家出事，为什么全市场一起缺钱 / Why the Whole Market Runs Short of Cash When One Firm Fails → 对未来的一个赌注，怎么可能有“公道价” / How Can a Bet on the Future Have a Fair Price?
 
 - `how-a-crisis-spreads#ch6` → `a-fair-price-for-a-bet#ch9`: ? → heston-stochastic-volatility, margin-leverage-central-clearing
@@ -3817,6 +3849,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-we-choose-badly` → `expected-value#step1`: ? → expected-value
 
+## 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably → 最小可行产品：做出来之前，怎么知道有没有人要 / Minimum Viable Products and A/B Tests: How to Tell If Anyone Wants Your Idea
+
+- `why-we-choose-badly#ch5` → `will-anyone-want-it#ch5`: overconfidence-calibration → ?
+
 ## 钱能买到多少快乐 / How Much Happiness Money Buys → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
 
 - `what-makes-people-happy` → `exponents-logarithms#step2`: ? → exp-log
@@ -4006,6 +4042,10 @@ anchor; a link to the page top has no anchor).
 - `why-some-things-go-viral#ch1` → `numbers-lie#c8`: ? → mean-vs-median-long-tail
 - `why-some-things-go-viral#ch11` → `numbers-lie#c3`: ? → survivorship-bias
 - `why-some-things-go-viral#ch11` → `numbers-lie#c1`: ? → regression-to-the-mean
+
+## 为什么有的东西会火，大多数不会 / Why Do Some Things Go Viral? Reproduction Numbers, Luck and Big Accounts → 最小可行产品：做出来之前，怎么知道有没有人要 / Minimum Viable Products and A/B Tests: How to Tell If Anyone Wants Your Idea
+
+- `why-some-things-go-viral#ch11` → `will-anyone-want-it#ch4`: ? → fake-door-demand-test
 
 ## 人口为什么会变少、变老 / Why Populations Shrink and Age → 存的钱够花多少年 / How Long Will the Money Last?
 

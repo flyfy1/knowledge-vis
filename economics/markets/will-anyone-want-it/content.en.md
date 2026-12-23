@@ -94,7 +94,7 @@ say.none: The survey recommends {at}, a price at which <em>nobody at all would b
 
 When everyone overstates by the same 21%, the survey recommends ${=ch1.at} and the best price is really ${=ch1.best}. Following the survey costs only {=ch1.lost}% of the profit, yet the profit it promises is {=ch1.over}% more than you would earn. Inflated answers can still point to roughly the right price while badly overstating sales. Miller and colleagues raised the same possibility in 2011 after comparing several ways of asking: biased answers may still lead to the right pricing decision.<span class="ev s">Single study</span> Now press “A few exaggerate wildly”, and that comfort disappears.
 
-The model assumes everyone overstates in the same general way. Real people don't. Some go high, some go low, and some are just haggling. The only solid comparison is to have some of them actually pay. {.take}
+The model assumes everyone overstates in the same general way. Real people don't. Some go high, some go low, and some are just haggling. The only solid comparison is to have some of them actually pay. Once you know the most people would pay, choosing the price is the subject of [[how-prices-are-chosen#ch1|How Do Companies Set Prices?, chapter 1]]. {.take}
 
 ## What should you ask in a customer interview, and can you trust your friends? {#ch2}
 
@@ -121,7 +121,7 @@ n: 53 did not
 o: Of 905 that said no, 9 bought (1%)
 :::
 
-Of those who said yes, 44% bought. Of those who said no, 1% did. So a stated plan carries real information about who is more likely to buy. It makes a poor sales forecast, though: 95 households said yes, but even counting the 9 who bought without planning to, only 51 bought. The forecast is nearly double.<span class="ev s">Single study</span> And everyone already knows what a car is. Morwitz and colleagues compared many sets of data and found that intentions predict better for existing products, for durable goods and for purchases coming soon, and less well for new products. (I have seen only the abstract of this one.)<span class="ev l">Review</span> Your new idea is on the wrong side of that list. There is another catch: being asked makes people more likely to act on their answer, so how well a survey predicts for the people it questioned overstates how well it predicts for everyone else.<span class="ev s">Single study</span>
+Of those who said yes, 44% bought. Of those who said no, 1% did. So a stated plan carries real information about who is more likely to buy. It makes a poor sales forecast, though: 95 households said yes, but even counting the 9 who bought without planning to, only 51 bought. The forecast is nearly double.<span class="ev s">Single study</span> And everyone already knows what a car is. Morwitz and colleagues compared many sets of data and found that intentions predict better for existing products, for durable goods and for purchases coming soon, and less well for new products. (I opened neither this paper nor its abstract and know it only from a search summary.)<span class="ev l">Review</span> Your new idea is on the wrong side of that list. There is another catch: being asked makes people more likely to act on their answer, so how well a survey predicts for the people it questioned overstates how well it predicts for everyone else.<span class="ev s">Single study</span>
 
 ::: diagram dg-ladder keys=dg.ladder
 cap: Figure 3. Four ways to ask about the same thing. Each step down costs the person more, and is harder to answer out of kindness. The order comes from reasoning, not measurement.
@@ -138,7 +138,7 @@ ld: needs money
 
 Instead of “Would you buy a vegetable box?”, our neighbour could ask: “Where did you buy last week's vegetables? Have you ever gone out of your way for fresher ones? Have you tried something like this before, and why did you stop?” If nobody has ever gone to any trouble over it, that is a clue. The problem may not be big enough to pay to solve.
 
-“Ask about the past, not the future” is standard advice in books on interviewing. The reasoning is sound, but I found no experiment that compared the two kinds of question and checked which predicted sales better. People also misremember. It's a good habit, not a proven law. {.take}
+“Ask about the past, not the future” is standard advice in books on interviewing. The reasoning is sound, but I found no experiment that compared the two kinds of question and checked which predicted sales better. People also misremember. It's a good habit, not a proven law. Asking only the people who will say yes is another way to fool yourself; see [[why-we-believe-wrong-things#ch1|Confirmation Bias and the Dunning–Kruger Effect, chapter 1]]. {.take}
 
 ## Twenty people looked and nobody bought. What does that tell you? {#ch3}
 
@@ -236,7 +236,7 @@ There's one more thing that shouldn't be skipped: a fake door lets people believ
 
 These rules are this essay's own position, not a statement of the law. Taking payments and collecting personal data are regulated in most places, and you would need to look that up separately.
 
-Fake doors are used widely, yet I found no published controlled study showing how well click rates predict later sales. Nor could I find a source for the “anything over x% is worth building” figures that circulate online, so none of them appear here. {.take}
+Fake doors are used widely, yet I found no published controlled study showing how well click rates predict later sales. Nor could I find a source for the “anything over x% is worth building” figures that circulate online, so none of them appear here. Where the visitors come from changes the result too: for search see [[how-search-engines-rank-pages#ch1|How Search Engines Rank Pages, chapter 1]], and for adverts [[how-online-ads-pay-a-page#ch5|How Ad Auctions Work, chapter 5]]. {.take}
 
 ## If the test says yes, how likely is it to be right? {#ch5}
 
@@ -292,7 +292,7 @@ What do founders themselves expect? A survey published in 1988 asked 2,994 peopl
 
 Can experts guess better? McKenzie and Sansone followed 2,506 firms from a large business plan competition in Nigeria. The judges' scores had no clear relation to survival, jobs, sales or profits three years later, and machine learning did little better.<span class="ev s">Single study</span> These applicants had already reached the final stages. So the study doesn't show that judges can't tell good from bad, only that it is hard to rank people who have already passed several rounds.
 
-The model has only “wanted” and “not wanted”, while real ideas come in degrees. It also assumes that the people in the test resemble your future customers, and Chapter 4 showed how often that fails. {.take}
+The model has only “wanted” and “not wanted”, while real ideas come in degrees. It also assumes that the people in the test resemble your future customers, and Chapter 4 showed how often that fails. Starting from how similar cases turned out also works for guessing how long a project takes; see [[why-projects-run-late#ch9|Why Projects Run Late, chapter 9]]. {.take}
 
 ## How many people does an A/B test need, and can you stop early? {#ch6}
 
@@ -345,7 +345,7 @@ Stopping early does a second kind of damage. Even when the difference is real, s
 
 There are three remedies, and all must be agreed beforehand. The simplest is to fix the number of people and look once you reach it. If you must look along the way, raise the bar each time: with ten looks, testing each at about 1.07% instead of 5% brings the overall false alarm rate back to 5%. The third is to use methods designed for continuous watching, which some testing platforms already do; Johari and colleagues explained the idea in 2017, describing the method used by one such platform, Optimizely.<span class="ev s">Single study</span> If a page is broken or someone is being harmed, stop at once, of course. That isn't deciding a winner.
 
-The 5% and 80% here are conventions, not laws of nature. If mistakes are cheap and easy to undo, you can loosen them, as long as you accept that you will be wrong more often. {.take}
+The 5% and 80% here are conventions, not laws of nature. If mistakes are cheap and easy to undo, you can loosen them, as long as you accept that you will be wrong more often. Give chance enough tries and something striking will turn up; see [[why-probability-fools-us#ch8|Why Probability Fools Us, chapter 8]]. {.take}
 
 ## With few visitors, should you test many ideas or one idea well? {#ch7}
 
@@ -445,7 +445,7 @@ Another country, counting another way, gets another number. The UK Office for Na
 
 Companies backed by venture capital are a small group with a very different pattern. Hall and Woodward found that almost three quarters of their founders received nothing when the company was sold or closed, while a very few received more than a billion dollars.<span class="ev s">Single study</span>
 
-So “how many fail” has no single answer. It depends on whether you mean companies, branches, products or investments, where, after how many years, and whether closing counts as failing. {.take}
+So “how many fail” has no single answer. It depends on whether you mean companies, branches, products or investments, where, after how many years, and whether closing counts as failing. Looking for what a few viral hits have in common goes wrong in the same way; see [[why-some-things-go-viral#ch11|Why Do Some Things Go Viral?, chapter 11]]. {.take}
 
 ## Does the lean startup method work? What randomised trials found {#ch9}
 
@@ -566,7 +566,7 @@ You can do all this and still be wrong. Something nobody wanted may only have be
 In a sentence: don't go by whether people say they'll buy, look at what they will give up; when numbers are small, admit you can't see clearly; decide what counts as losing before you start; and on whatever remains unknown, risk only what you can afford to lose. {#sum .sum}
 
 ::: footer
-**Saying and doing.** Schmidt and Bijmolt 2019; Murphy et al. 2005 (read as a working paper); Miller et al. 2011; Sun and Morwitz 2010 (the car figures are from its Table 5, a survey of late 1989); Morwitz, Steckel and Gupta 2007 (abstract only); Chandon, Morwitz and Reinartz 2005; Dell et al. 2012; de Quidt, Haushofer and Roth 2018; Guest, Bunce and Johnson 2006; Nielsen 2000. {#say}
+**Saying and doing.** Schmidt and Bijmolt 2019; Murphy et al. 2005 (read as a working paper); Miller et al. 2011; Sun and Morwitz 2010 (the car figures are from its Table 5, a survey of late 1989); Morwitz, Steckel and Gupta 2007 (search summary only); Chandon, Morwitz and Reinartz 2005; Dell et al. 2012; de Quidt, Haushofer and Roth 2018; Guest, Bunce and Johnson 2006; Nielsen 2000. {#say}
 
 **Testing and statistics.** Hanley and Lippman-Hand 1983; McPherson 1974 (as described by the James Lind Library); Johari et al. 2017; Berman and Van den Bulte 2022; Kohavi et al. 2013; Azevedo et al. 2020. {#stat}
 

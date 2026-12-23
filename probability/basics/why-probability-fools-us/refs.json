@@ -69,6 +69,15 @@
    ]
   },
   {
+   "from": "will-anyone-want-it",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "counting-permutations",
    "links": [
     {

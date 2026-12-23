@@ -10,7 +10,7 @@
   <title>贝叶斯诊断 · 阳性结果到底说明什么</title>
   <link rel="stylesheet" href="style.css?v=20261117">
   <script src="model.js?v=20261117"></script>
-  <script src="i18n.js?v=20261223d"></script>
+  <script src="i18n.js?v=20261224a"></script>
   <link rel="stylesheet" href="../../../page-provenance.css">
   <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261223d">
 </head>
@@ -64,7 +64,7 @@
     </div></section>
 
     <section class="step" id="step3" data-step="3"><div class="step-inner">
-      <p class="step-kicker" data-i18n="s3k">第 3 步 · 拿到结果之后</p><h2 data-i18n="s3t">拿到阳性报告，该在哪一群人里数病人？</h2><p class="explain" data-i18n-html="s3e">这一步要回答：已知结果是阳性，这个人患病的概率 P(病 | 阳性) 是多少？关键是<strong>换分母</strong>：拿到阳性报告，说明你落在「所有阳性的人」这一群里，阴性的人已经与你无关。所以 P(病 | 阳性) = 真阳性 ÷ 全部阳性 = 真阳性 ÷ (真阳性 + 误报)。这个数叫<strong>阳性预测值</strong>，也就是看到阳性之后的<strong>后验概率</strong>（「后」指看到结果之后）。拿到阴性时同理，分母换成全部阴性：P(病 | 阴性) = 漏诊 ÷ (漏诊 + 真阴性)。「按结果重排」图把 1000 人按检测结果重新排列，选中的一组用橙框框出，其余变暗；「横轴：患病率」那张曲线图画出这两个后验概率怎样随患病率变化（灵敏度、特异度用第 2 步的值）。睡眠手表说“这是深度睡眠”时有多少是真的，算法一样，见<a href="../../../health/body/what-sleep-does/#ch4">《睡眠的几个阶段》第 4 章</a>。手表的房颤和高血压提醒有几成是真的，也这样算，见<a href="../../../tech/devices/what-a-smartwatch-can-measure/#ch9">《智能手表准吗》第 9 章</a>。</p>
+      <p class="step-kicker" data-i18n="s3k">第 3 步 · 拿到结果之后</p><h2 data-i18n="s3t">拿到阳性报告，该在哪一群人里数病人？</h2><p class="explain" data-i18n-html="s3e">这一步要回答：已知结果是阳性，这个人患病的概率 P(病 | 阳性) 是多少？关键是<strong>换分母</strong>：拿到阳性报告，说明你落在「所有阳性的人」这一群里，阴性的人已经与你无关。所以 P(病 | 阳性) = 真阳性 ÷ 全部阳性 = 真阳性 ÷ (真阳性 + 误报)。这个数叫<strong>阳性预测值</strong>，也就是看到阳性之后的<strong>后验概率</strong>（「后」指看到结果之后）。拿到阴性时同理，分母换成全部阴性：P(病 | 阴性) = 漏诊 ÷ (漏诊 + 真阴性)。「按结果重排」图把 1000 人按检测结果重新排列，选中的一组用橙框框出，其余变暗；「横轴：患病率」那张曲线图画出这两个后验概率怎样随患病率变化（灵敏度、特异度用第 2 步的值）。睡眠手表说“这是深度睡眠”时有多少是真的，算法一样，见<a href="../../../health/body/what-sleep-does/#ch4">《睡眠的几个阶段》第 4 章</a>。手表的房颤和高血压提醒有几成是真的，也这样算，见<a href="../../../tech/devices/what-a-smartwatch-can-measure/#ch9">《智能手表准吗》第 9 章</a>。一个点子“通过了测试”，真有人要的机会有多大，也这样算，见<a href="../../../economics/markets/will-anyone-want-it/#ch5">《最小可行产品》第 5 章</a>。</p>
       <div class="btn-row"><button class="btn toggle" id="pos3" type="button" data-step="3" data-i18n="seePos">看阳性的人</button><button class="btn toggle" id="neg3" type="button" data-step="3" data-i18n="seeNeg">看阴性的人</button></div>
       <div class="stage"><canvas id="c3" role="img" data-i18n-aria="c3aria" aria-label="1000 人按检测结果重排，选中一组被框出"></canvas></div>
       <p class="legend" id="lg3"></p>
@@ -113,14 +113,15 @@
       <li data-i18n-html="site.bl.2"><a href="../../../earth/climate/how-weather-is-forecast/">天气预报是怎么算出来的</a>：<a href="../../../earth/climate/how-weather-is-forecast/#ch6">该文第 6 章</a> → <a href="#step3">本页第 3 步</a></li>
       <li data-i18n-html="site.bl.3"><a href="../../../earth/geo/what-magnitude-means/">“7 级”到底是什么意思</a>：<a href="../../../earth/geo/what-magnitude-means/#ch8">该文第 8 章</a> → <a href="#step3">本页第 3 步</a></li>
       <li data-i18n-html="site.bl.4"><a href="../../../economics/markets/when-buyers-cant-see-quality/">看不清质量的时候：柠檬市场与保险</a>：<a href="../../../economics/markets/when-buyers-cant-see-quality/#ch9">该文第 9 章</a></li>
-      <li data-i18n-html="site.bl.5"><a href="../../../health/body/how-the-immune-system-decides/">免疫系统怎么分清敌我</a>：<a href="../../../health/body/how-the-immune-system-decides/#ch8">该文第 8 章</a> → <a href="#step3">本页第 3 步</a></li>
-      <li data-i18n-html="site.bl.6"><a href="../../../health/body/what-sleep-does/">睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么</a>：<a href="../../../health/body/what-sleep-does/#ch4">该文第 4 章</a> → <a href="#step3">本页第 3 步</a></li>
-      <li data-i18n-html="site.bl.7"><a href="../../basics/why-probability-fools-us/">三门问题和生日悖论：概率为什么总骗人</a>：<a href="../../basics/why-probability-fools-us/#ch10">该文第 10 章</a> → <a href="#step3">本页第 3 步</a></li>
-      <li data-i18n-html="site.bl.8"><a href="../../everyday/numbers-lie/">数字没有说谎，结论却错了</a>：→ <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.9"><a href="../how-we-know-what-causes-what/">怎么知道是 A 导致了 B</a>：<a href="../how-we-know-what-causes-what/#ch6">该文第 6 章</a> → <a href="#step3">本页第 3 步</a></li>
-      <li data-i18n-html="site.bl.10"><a href="../../../psychology/cognition/how-the-brain-divides-its-work/">大脑是怎么分工的</a>：<a href="../../../psychology/cognition/how-the-brain-divides-its-work/#ch11">该文第 11 章</a> → <a href="#step3">本页第 3 步</a></li>
-      <li data-i18n-html="site.bl.11"><a href="../../../psychology/social/what-couples-arguments-predict/">夫妻吵架能预测离婚吗：研究到底发现了什么</a>：<a href="../../../psychology/social/what-couples-arguments-predict/#ch4">该文第 4 章</a> → <a href="#step3">本页第 3 步</a></li>
-      <li data-i18n-html="site.bl.12"><a href="../../../tech/devices/what-a-smartwatch-can-measure/">智能手表准吗：心率、血压、睡眠和卡路里是怎么测的</a>：<a href="../../../tech/devices/what-a-smartwatch-can-measure/#ch9">该文第 9 章</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../../economics/markets/will-anyone-want-it/">最小可行产品：做出来之前，怎么知道有没有人要</a>：<a href="../../../economics/markets/will-anyone-want-it/#ch5">该文第 5 章</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../../../health/body/how-the-immune-system-decides/">免疫系统怎么分清敌我</a>：<a href="../../../health/body/how-the-immune-system-decides/#ch8">该文第 8 章</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.7"><a href="../../../health/body/what-sleep-does/">睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么</a>：<a href="../../../health/body/what-sleep-does/#ch4">该文第 4 章</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.8"><a href="../../basics/why-probability-fools-us/">三门问题和生日悖论：概率为什么总骗人</a>：<a href="../../basics/why-probability-fools-us/#ch10">该文第 10 章</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.9"><a href="../../everyday/numbers-lie/">数字没有说谎，结论却错了</a>：→ <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.10"><a href="../how-we-know-what-causes-what/">怎么知道是 A 导致了 B</a>：<a href="../how-we-know-what-causes-what/#ch6">该文第 6 章</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.11"><a href="../../../psychology/cognition/how-the-brain-divides-its-work/">大脑是怎么分工的</a>：<a href="../../../psychology/cognition/how-the-brain-divides-its-work/#ch11">该文第 11 章</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.12"><a href="../../../psychology/social/what-couples-arguments-predict/">夫妻吵架能预测离婚吗：研究到底发现了什么</a>：<a href="../../../psychology/social/what-couples-arguments-predict/#ch4">该文第 4 章</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.13"><a href="../../../tech/devices/what-a-smartwatch-can-measure/">智能手表准吗：心率、血压、睡眠和卡路里是怎么测的</a>：<a href="../../../tech/devices/what-a-smartwatch-can-measure/#ch9">该文第 9 章</a> → <a href="#step3">本页第 3 步</a></li>
     </ul>
   </div>
 </section>

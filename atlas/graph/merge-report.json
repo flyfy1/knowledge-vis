@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1824,
-    "edges": 3185,
+    "nodes": 1830,
+    "edges": 3195,
     "trails": 14,
     "questions": 124,
-    "fragments": 364
+    "fragments": 365
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -22293,13 +22293,130 @@
         "statistical-power-replication",
         "causal-inference-frontier"
       ]
+    },
+    {
+      "concept": "hypothetical-bias",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "hypothetical-bias",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "rule-of-three-zero-events",
+      "page": "statistical-inference",
+      "taughtBy": [
+        "confidence-interval",
+        "hypothesis-testing"
+      ]
+    },
+    {
+      "concept": "rule-of-three-zero-events",
+      "page": "binomial-normal",
+      "taughtBy": [
+        "binomial-normal"
+      ]
+    },
+    {
+      "concept": "fake-door-demand-test",
+      "page": "when-buyers-cant-see-quality",
+      "taughtBy": [
+        "certainty-equivalent-insurance",
+        "lemons-market",
+        "insurance-death-spiral",
+        "deductible-screening",
+        "signaling",
+        "moral-hazard",
+        "credit-rationing",
+        "credit-score",
+        "information-pricing-frontier"
+      ]
+    },
+    {
+      "concept": "fake-door-demand-test",
+      "page": "bayes-diagnostics",
+      "taughtBy": [
+        "positive-predictive-value"
+      ]
+    },
+    {
+      "concept": "optional-stopping-peeking",
+      "page": "hypothesis-testing",
+      "taughtBy": [
+        "hypothesis-testing"
+      ]
+    },
+    {
+      "concept": "optional-stopping-peeking",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "experiment-portfolio-fat-tails",
+      "page": "bandit-arms",
+      "taughtBy": [
+        "bandit-arms"
+      ]
+    },
+    {
+      "concept": "experiment-portfolio-fat-tails",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "demand-testing-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3933152,
+  "sizeBytes": 3943501,
   "questionsBytes": 173006,
-  "combinedBytes": 4106158,
-  "indexBytes": 72990,
+  "combinedBytes": 4116507,
+  "indexBytes": 73217,
   "chunkBytes": {
     "math.nodes": 72088,
     "math.edges": 214894,
@@ -22314,7 +22431,7 @@
     "systems.edges": 138299,
     "systems.questions": 21577,
     "measurement.nodes": 66743,
-    "measurement.edges": 248096,
+    "measurement.edges": 251370,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 99092,
@@ -22328,8 +22445,8 @@
     "computing.nodes": 515751,
     "computing.edges": 490228,
     "computing.questions": 2766,
-    "society.nodes": 381423,
-    "society.edges": 540944,
+    "society.nodes": 385428,
+    "society.edges": 545600,
     "society.questions": 3743,
     "tech.nodes": 74880,
     "tech.edges": 129067,
@@ -22344,7 +22461,7 @@
     "titles.zh.life": 8795,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 16685,
+    "titles.zh.society": 16914,
     "titles.zh.tech": 3602,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
@@ -22355,7 +22472,7 @@
     "titles.en.life": 10624,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
-    "titles.en.society": 19508,
+    "titles.en.society": 19741,
     "titles.en.tech": 4306
   },
   "titleBytes": {
@@ -22368,7 +22485,7 @@
     "titles.zh.life": 8795,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 16685,
+    "titles.zh.society": 16914,
     "titles.zh.tech": 3602,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
@@ -22379,12 +22496,12 @@
     "titles.en.life": 10624,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
-    "titles.en.society": 19508,
+    "titles.en.society": 19741,
     "titles.en.tech": 4306
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 100445
+  "upfrontBytes": 100672
 }

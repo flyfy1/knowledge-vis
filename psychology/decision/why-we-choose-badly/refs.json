@@ -158,6 +158,11 @@
    "anchor": "ch4"
   },
   {
+   "from": "ch5.limit",
+   "to": "will-anyone-want-it",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch6.p1",
    "to": "memory-attention",
    "anchor": "step0"
@@ -293,6 +298,15 @@
     {
      "from": "ch9",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "will-anyone-want-it",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
     }
    ]
   },

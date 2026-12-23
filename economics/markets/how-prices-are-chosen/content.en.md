@@ -70,7 +70,7 @@ You will meet these labels as you read: {#tagp}
 - <span class="ev c">estimated</span> Worked out from real sales with a model, so it leans on the model. {#t3}
 - <span class="ev d">field experiment</span> Different people were shown different prices or pages at random, and their purchases were counted. {#t4}
 
-Cost still matters. Selling below it makes no sense, so it is a floor. Nor do surveys prove that companies get it wrong: a margin picked from long experience may already reflect how many customers would leave. For prices that are bargained over, see [[how-negotiation-works#ch2|How Negotiation Works, chapter 2]]. {.take}
+Cost still matters. Selling below it makes no sense, so it is a floor. Nor do surveys prove that companies get it wrong: a margin picked from long experience may already reflect how many customers would leave. For prices that are bargained over, see [[how-negotiation-works#ch2|How Negotiation Works, chapter 2]]. What people say in a survey usually runs high; for how high, see [[will-anyone-want-it#ch1|Minimum Viable Products and A/B Tests, chapter 1]]. {.take}
 
 ## How many customers can you lose if you raise the price 10%? {#ch2}
 

@@ -550,7 +550,7 @@ say.none: 这次没有一个特点是全都有的。换一批，或者多比几�
 
 一句话：火起来通常需要三样东西，一点吸引力、一次大的广播、很多运气。前一样可以慢慢改进，后两样大多不由发的人决定。没有火，并不能说明东西不好。 {#sum .sum}
 
-如果你想知道的是“有没有人需要它”，传播量回答不了，那是另一种证据。这里也没有说努力没有用：改好内容能把 R 抬高，只是一次的结果看不出来。 {.take}
+如果你想知道的是“有没有人需要它”，传播量回答不了，那是另一种证据。这里也没有说努力没有用：改好内容能把 R 抬高，只是一次的结果看不出来。是哪一种证据，见[[will-anyone-want-it#ch4|《最小可行产品》第 4 章]]。 {.take}
 
 ::: footer
 **来源。**级联的大小和形状：Goel、Watts 与 Goldstein（EC 2012）；Goel、Anderson、Hofman 与 Watts（Management Science 2016）；DeVerna 等（arXiv 2410.21554，2026 年修订）。随机抽样的 YouTube：McGrady 等（2023），数字取自 Zuckerman 的说明。账号的影响：Bakshy 等（WSDM 2011）；Cheng 等（WWW 2014）。话题再生数：Cinelli 等（Scientific Reports 2020）。音乐实验：Salganik、Dodds 与 Watts（Science 2006）；Salganik 与 Watts（2008）；van de Rijt（AJS 2019）；Muchnik 等（Science 2013）。情绪：Berger 与 Milkman（JMR 2012）；Berger（2011）；Prowten 等（2024）；Heimbach 与 Hinz（2016）；Brady 等（PNAS 2017）；Burton 等（2021）；Brady 等（PNAS Nexus 2025）；Robertson 等（2023）；Mukherjee 等（2022）。假消息：Vosoughi、Roy 与 Aral（Science 2018）；Juul 与 Ugander（PNAS 2021）；Altay 等（2023、2026）。多次接触：Romero 等（WWW 2011）；State 与 Adamic（CSCW 2015）；Ugander 等（PNAS 2012）；Eckles 等（2024）。预测：Martin 等（WWW 2016）。推荐：TikTok（2020）、推特（2023）、X（2026）、Instagram（2025）、Meta（2026 年第一季度）的说明；《福布斯》（2023 年 1 月 20 日，读的是澳大利亚版的转载）；推特停止免费数据接口：Tech Policy Press（2023 年 2 月 6 日）；Huszár 等（PNAS 2021）；Milli 等（PNAS Nexus 2025）。爆红之后：Sangiorgio 等（Scientific Reports 2025）。有些论文只读了摘要，包括尤尔与乌甘德、范德赖特、布雷迪等，逐条记录和网址见 BRIEF.md。

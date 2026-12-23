@@ -5507,6 +5507,21 @@
       "path": "society/networks/why-some-things-go-viral/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "will-anyone-want-it": {
+      "developer": "Claude Code",
+      "edition": "claude-code-will-anyone-want-it-20261223",
+      "kind": "original",
+      "sourceRevision": "f1cfcd35eabb98d8ff6a67b0831f307a46782b52",
+      "previousSourceRevision": "f1cfcd35eabb98d8ff6a67b0831f307a46782b52",
+      "scope": {
+        "zh": "整篇长文从零编写：为什么人们说会买，最后却不买；用户访谈该问什么，朋友的意见能信几分；二十个人里没有一个买，说明什么；落地页、假门和预售，各测到了什么；测试说“有人要”，是真的有几成；A/B 测试要多少人，可以提早停吗；人很少时，该试很多想法，还是试准一个；“九成创业会失败”是真的吗，成功故事少了谁；精益创业的方法有用吗：随机实验怎么说；做出来之前，有什么是没法知道的；怎么验证一个想法：先写好什么结果算“没人要”",
+        "en": "Whole essay written from scratch: Why do people say they'll buy and then not buy?; What should you ask in a customer interview, and can you trust your friends?; Twenty people looked and nobody bought. What does that tell you?; What do landing pages, fake doors and pre-orders really measure?; If the test says yes, how likely is it to be right?; How many people does an A/B test need, and can you stop early?; With few visitors, should you test many ideas or one idea well?; Do nine in ten start-ups fail, and who is missing from the success stories?; Does the lean startup method work? What randomised trials found; What can't you know before you build it?; How do you validate an idea? Decide first what would count as “nobody wants it”"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "economics/markets/will-anyone-want-it/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

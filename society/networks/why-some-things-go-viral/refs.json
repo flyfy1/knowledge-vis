@@ -86,6 +86,11 @@
    "from": "ch11.p5",
    "to": "numbers-lie",
    "anchor": "c1"
+  },
+  {
+   "from": "ch11.limit",
+   "to": "will-anyone-want-it",
+   "anchor": "ch4"
   }
  ],
  "backlinks": [
@@ -95,6 +100,15 @@
     {
      "from": "ch10",
      "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "will-anyone-want-it",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch11"
     }
    ]
   },

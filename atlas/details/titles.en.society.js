@@ -15,6 +15,7 @@ First language attrition: can you forget your native language?
 Foraging Return Rates
 The Gini coefficient: meaning and calculation
 Explanations of the Great Depression
+Hypothetical bias: stated price and paid price
 The rater effect: part of the rating is the rater
 The imperial examination system (keju)
 Interest rates & bond prices · rates up, prices down
@@ -50,6 +51,7 @@ The planning fallacy: planning for the best case again
 Versioning: basic, standard and pro
 Receptive bilingualism: understands but does not speak
 Forgiving mistakes: generous tit for tat
+The rule of three: when nobody buys
 The six categories and the three: how characters are classified
 The spoiler effect and independence of irrelevant alternatives
 Structural virality: broadcast or relay
@@ -61,6 +63,7 @@ Bank runs and deposit insurance
 Why bundling can earn more
 Luck in hits: the parallel-worlds music experiment
 Duverger's tendency
+Fake doors and minimum viable products
 Heritage language loss after school starts
 Independent Origins of Agriculture
 Indirect reciprocity: how reputation supports cooperation
@@ -94,6 +97,7 @@ The gold standard between the wars
 Redundancy and entropy rate of language
 The median voter theorem
 The Health Cost of Early Farming
+Peeking: stopping at the first win
 Employee performance: bell curve or long tail
 Preferential attachment and hubs: scale-free networks
 The public goods game: why contributions decline
@@ -109,6 +113,7 @@ The Condorcet paradox (majority cycles)
 Costly punishment and cooperation
 Dialect continuum: language or dialect
 Diminishing returns on complexity (Tainter)
+Many rough tests or one good one
 Does false news spread faster?
 Forced ranking and rank and yank
 The friendship paradox: your friends have more friends
@@ -130,6 +135,7 @@ Hidden limits: why good deals break down
 Can you predict what will go viral?
 Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting
 The tragedy of the commons and how commons are governed
+Open questions about testing demand (2026)
 Epidemics and Scapegoats
 How Farming Spread
 Floating rates: what a rate change does to the payment

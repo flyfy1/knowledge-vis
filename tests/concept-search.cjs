@@ -1520,6 +1520,16 @@ chapters.push(
   ['爆款能预测吗', 'can you predict what will go viral', VIRAL + '#ch9'],
   ['推荐页', 'how social media algorithms decide what you see', VIRAL + '#ch10'],
 );
+// will-anyone-want-it (2026-12-24, economics/markets).
+const WANT = 'economics/markets/will-anyone-want-it/';
+chapters.push(
+  ['假想偏差', 'hypothetical bias', WANT + '#ch1'],
+  ['三分法则', 'how many user interviews are enough', WANT + '#ch3'],
+  ['假门测试', 'fake door test', WANT + '#ch4'],
+  ['提前停止实验', 'when to stop an A/B test', WANT + '#ch6'],
+  ['厚尾创新', 'how many ideas to test', WANT + '#ch7'],
+  ['精益创业有用吗', 'does lean startup work', WANT + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

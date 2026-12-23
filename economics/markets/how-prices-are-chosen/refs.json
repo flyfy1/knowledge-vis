@@ -8,6 +8,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch1.limit",
+   "to": "will-anyone-want-it",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch2.p3",
    "to": "who-pays-a-tariff",
    "anchor": "elasticity"
@@ -126,6 +131,15 @@
     {
      "from": "ch9",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "will-anyone-want-it",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
     }
    ]
   },

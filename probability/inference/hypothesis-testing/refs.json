@@ -11,6 +11,11 @@
    "from": "s0e",
    "to": "how-science-decides",
    "anchor": "ch1"
+  },
+  {
+   "from": "s2e",
+   "to": "will-anyone-want-it",
+   "anchor": "ch6"
   }
  ],
  "backlinks": [
@@ -20,6 +25,15 @@
     {
      "from": "ch3",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "will-anyone-want-it",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step4"
     }
    ]
   },

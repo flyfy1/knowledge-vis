@@ -396,6 +396,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-consciousness-is",
   "how-prices-are-chosen",
   "why-some-things-go-viral",
+  "will-anyone-want-it",
   "scarcity-moves"
 ];
 
@@ -2769,6 +2770,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "盖一套房的成本在哪儿都差不多，为什么有的城市房价是收入的四倍，有的是二十倍？从“房价是地价加造价”讲起：单中心城市里离市中心越近地越贵，供给弹性决定同样的需求冲击变成房子还是变成价格，使用成本把房价和房租连起来，利率与首付给买家能出的价封顶，人口与城镇化决定每年要盖多少，房子作为抵押品让价格和信贷互相推，六个可以动手的模型，最后是放松管制、租金管制的新证据和 2020 年以来各国房价的走势。", en: "Building a home costs about the same everywhere, so why do homes cost four times income in some cities and twenty times in others? Starting from \"house price = land + construction\": in a monocentric city, land is dearer the closer it is to the centre; supply elasticity decides whether the same demand shock becomes more homes or higher prices; the user cost of housing ties prices to rents; interest rates and down payments cap what buyers can bid; population and urbanisation decide how much must be built each year; and housing as collateral lets prices and credit push each other. Six hands-on models, ending with the new evidence on zoning, rent control and house-price paths since 2020." },
     tags: [{ zh: "住房经济学", en: "Housing Economics" }, { zh: "城市经济学", en: "Urban Economics" }, { zh: "房贷与信贷", en: "Mortgages & Credit" }, { zh: "长文", en: "Long-form Essay" }],
     category: "economics", subtopic: "markets", stage: "university", status: "live", path: "economics/markets/why-housing-costs-so-much/", created: "2026-12-02"
+  },
+  {
+    slug: "will-anyone-want-it",
+    title: { zh: "最小可行产品：做出来之前，怎么知道有没有人要", en: "Minimum Viable Products and A/B Tests: How to Tell If Anyone Wants Your Idea" },
+    desc: { zh: "大家都说“好啊我会买”，为什么做出来没人买？说和做差多少，几个人的意见能说明什么，假门和预售测到了什么，要多少人、看几次才算数，创业训练的随机实验又说了什么。", en: "Everyone says they'd buy it, so why does nobody pay? What interviews, landing pages, pre-orders and A/B tests can tell you, and how many people you need." },
+    tags: [{ zh: "创业", en: "Start-ups" }, { zh: "统计", en: "Statistics" }, { zh: "实验", en: "Experiments" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "economics", subtopic: "markets", stage: "senior", status: "live", path: "economics/markets/will-anyone-want-it/", created: "2026-12-23"
   },
   {
     slug: "how-a-crisis-spreads",

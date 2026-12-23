@@ -3,6 +3,16 @@
  "page": "will-anyone-want-it",
  "refs": [
   {
+   "from": "ch1.limit",
+   "to": "how-prices-are-chosen",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "why-we-believe-wrong-things",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch3.p3",
    "to": "numbers-lie",
    "anchor": "c2"
@@ -11,6 +21,16 @@
    "from": "ch3.p3",
    "to": "statistical-inference",
    "anchor": "step1"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "how-search-engines-rank-pages",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "how-online-ads-pay-a-page",
+   "anchor": "ch5"
   },
   {
    "from": "ch5.p2",
@@ -33,9 +53,19 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch5.limit",
+   "to": "why-projects-run-late",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch6.p2",
    "to": "hypothesis-testing",
    "anchor": "step4"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "why-probability-fools-us",
+   "anchor": "ch8"
   },
   {
    "from": "ch7.p5",
@@ -53,23 +83,95 @@
    "anchor": "c3"
   },
   {
+   "from": "ch8.limit",
+   "to": "why-some-things-go-viral",
+   "anchor": "ch11"
+  },
+  {
    "from": "ch9.p2",
    "to": "how-we-know-what-causes-what",
    "anchor": "ch2"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-prices-are-chosen",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "numbers-lie",
+   "links": [
+    {
+     "from": null,
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "bayes-diagnostics",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-we-know-what-causes-what",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "hypothesis-testing",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "bandit-arms",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-we-choose-badly",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-some-things-go-viral",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
  "related": [
-  "why-we-choose-badly",
-  "numbers-lie",
   "statistical-inference",
   "binomial-normal",
   "when-buyers-cant-see-quality",
-  "bayes-diagnostics",
-  "hypothesis-testing",
-  "bandit-arms",
-  "expected-value",
-  "how-we-know-what-causes-what"
+  "expected-value"
  ],
  "bindings": [
   "ch1.at",

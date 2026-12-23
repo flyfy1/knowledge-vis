@@ -90,7 +90,7 @@ s2step: "Step 2 · "
 s2k: The significance level α
 :::
 
-<b>This step answers: what does α control?</b> Fix α in advance and reject H₀ when p ≤ α. Then a fair coin is wrongly convicted (a type I error) with probability at most α: the orange bars form the “rejection region” and their probabilities add up to the actual type I error rate. Because head counts are whole numbers, the actual value is often a little below α. α is the budget of wrongful convictions you accept; shrinking it narrows the rejection region. Drag α and the number of flips. {#s2e .explain}
+<b>This step answers: what does α control?</b> Fix α in advance and reject H₀ when p ≤ α. Then a fair coin is wrongly convicted (a type I error) with probability at most α: the orange bars form the “rejection region” and their probabilities add up to the actual type I error rate. Because head counts are whole numbers, the actual value is often a little below α. α is the budget of wrongful convictions you accept; shrinking it narrows the rejection region. Drag α and the number of flips. But if you keep looking as the data come in and stop at the first significant result, false alarms multiply; see [[will-anyone-want-it#ch6|Minimum Viable Products and A/B Tests, chapter 6]]. {#s2e .explain}
 
 ::: html step2-2
 s2cv: The distribution for a fair coin with the rejection region as orange bars
