@@ -140,7 +140,7 @@ function wire(ids, S, sync) { const go = () => { sync(); S.dirty = true; }; onIn
     putHTML('#c3Say', t('ch3.say.' + (R.total > R.q.cells ? 'over' : 'under'), { n: R.q.n, total }));
   }
   const S = reg($('#c3Cv'), { draw() {
-    const { c, w, h } = fit(this.cvs[0]), R = read(), f = frame(w, h, [48, 18, 42, 50], 0, 12, 2, 16);
+    const { c, w, h } = fit(this.cvs[0]), R = read(), f = frame(w, h, [w < 300 ? 64 : 48, 18, 42, 50], 0, 12, 2, 16);
     grid(c, f, range(2, 16, 2), ten, range(0, 12, 2), v => String(v));
     axes(c, f, t('ch3.cv.x'), '');
     curve(c, f, [0, 12].map(n => [n, Math.log10(R.q.cells)]), C.red, [6, 4], 1.8);
@@ -162,7 +162,7 @@ function wire(ids, S, sync) { const go = () => { sync(); S.dirty = true; }; onIn
     putHTML('#c4Say', t('ch4.say.' + k, { cover: pct(R.cover).replace('<', '&lt;').replace('>', '&gt;'), die: pct(1 - R.pass, 0), esc: pct(R.escape), left: fmt(R.left) }));
   }
   const S = reg($('#c4Cv'), { draw() {
-    const { c, w, h } = fit(this.cvs[0]), R = read(), f = frame(w, h, [66, 18, 42, 50], -6.5, -4, 0, 1), xs = range(-6.5, -4, 0.02);
+    const { c, w, h } = fit(this.cvs[0]), R = read(), f = frame(w, h, [w < 300 ? 82 : 66, 18, 42, 50], -6.5, -4, 0, 1), xs = range(-6.5, -4, 0.02);
     const Z = xs.map(x => [x, M.thy({ p: Math.pow(10, x), f: R.q.f })]);
     grid(c, f, [0, 0.25, 0.5, 0.75, 1], pc0, [-6, -5, -4], ten);
     axes(c, f, t('ch4.cv.x'), '');

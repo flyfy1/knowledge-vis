@@ -145,7 +145,7 @@ cv.aria: Log plot of possible receptors rising exponentially with random letters
 cv.x: Random letters added at the seams
 cv.y: Possible receptors (log)
 cv.tot: possible receptors
-cv.cells: B cells in one person (rough)
+cv.cells: one person’s B cells
 read.pieces: Gene segments used
 read.heavy: Heavy-chain combinations
 read.pairs: Heavy × light
