@@ -29,5 +29,9 @@
   "status": "live",
   "path": "biology/body/action-potential/",
   "created": "2026-10-29",
-  "order": 1080
+  "order": 1080,
+  "layout": "framed",
+  "table": {
+    "type": "i18n"
+  }
 }
