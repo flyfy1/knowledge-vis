@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2049 linked page pairs · 1258 covered by an atlas edge · 14 with no concept on one side · **777 to do**.
+2063 linked page pairs · 1270 covered by an atlas edge · 14 with no concept on one side · **779 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -3141,6 +3141,14 @@ anchor; a link to the page top has no anchor).
 ## 习惯是怎么养成的，又为什么那么难改 / How Habits Form, and Why They're Hard to Break → 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick
 
 - `how-habits-form#ch3` → `why-we-forget`: habit-formation-time → ?
+
+## 大脑是怎么分工的 / Parts of the Brain and What They Do → 眼睛与眼镜 · 为什么近视要戴凹透镜 / The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens
+
+- `how-the-brain-divides-its-work#ch1` → `eye-vision#step2`: brain-regions-overview → eye-vision
+
+## 大脑是怎么分工的 / Parts of the Brain and What They Do → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `how-the-brain-divides-its-work#ch4` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
 
 ## 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick → 过拟合 / Overfitting
 

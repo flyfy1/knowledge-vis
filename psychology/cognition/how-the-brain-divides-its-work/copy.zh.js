@@ -360,14 +360,16 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "心理与认知",
   "site.crumb.sub": "认知",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.2": "<a href=\"../../behaviour/how-habits-form/\">习惯是怎么养成的，又为什么那么难改</a>：<a href=\"../../behaviour/how-habits-form/#ch2\">该文第 2 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.3": "<a href=\"../../../signal/systems/convolution/\">卷积 · 一步一交互</a>：<a href=\"../../../signal/systems/convolution/#step5\">该课第 5 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.4": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch5\">该文第 5 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/neuroscience-basics/\">神经科学基础 · 从静息到脉冲</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/eye-vision/\">眼睛与眼镜 · 为什么近视要戴凹透镜</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/memory-attention/\">心理与认知 · 注意、记忆与干扰</a>",
   "site.rel.4": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>",
   "site.rel.5": "<a href=\"../../../childhood/learning/how-children-learn-to-talk/\">孩子是怎么学会说话的</a>",
-  "site.rel.6": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>",
-  "site.rel.7": "<a href=\"../../../variants/claude-code/convolution/\">卷积 · 一步一交互</a>",
-  "site.rel.8": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>",
-  "site.rel.9": "<a href=\"../../../probability/inference/bayes-diagnostics/\">贝叶斯诊断 · 阳性结果说明什么？</a>"
+  "site.rel.6": "<a href=\"../../../probability/inference/bayes-diagnostics/\">贝叶斯诊断 · 阳性结果说明什么？</a>"
 };

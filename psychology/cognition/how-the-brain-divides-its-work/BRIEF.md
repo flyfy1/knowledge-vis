@@ -131,3 +131,10 @@ Draft complete in both languages: 11 chapters, 6 labs, 9 static diagrams and one
 READY. Cold read in both languages, then sources and models. Main corrections: stroke paragraph (health authority sources; one sign is enough; call at once), ch5 human evidence given from both sides, ch7 rewritten with Pinto 2017's own figures and the published objections, ch10 implants from the trial registry instead of a trade report. Self-organising map, noise scan and blood response recomputed in a separate Python program: all bound numbers reproduced. Still abstract only: the papers listed as such in the footer. Eklund 2016 full text could not be reopened (403).
 
 Verified-By: Claude Code (claude-opus-5-6), independent reviewer session, not the writer; scope: prose in both languages, sources, models, registry aliases, browser and canvas checks
+
+## Status 2026-12-23 (registrar)
+
+Registered as psychology/cognition, stage senior. The reviewer had not assessed the edges; the registrar read each one against its chapter and added 10
+of 11. Left out: randomised-controlled-trial > cortical-maps-plasticity, because ch4 compares stimulation with observation and nothing there is
+randomised (the text link to how-we-know-what-causes-what stays). Back-links added on neuroscience-basics (step 3), memory-attention (step 0),
+how-habits-form (ch2), how-we-see-inside-the-body (ch5), numbers-lie (c4) and convolution (step 5).

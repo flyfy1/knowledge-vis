@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1548 个概念 · 2736 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1555 个概念 · 2746 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3112,6 +3112,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 锚定与调整：第一个数字会拖住估计 / Anchoring and adjustment: the first number drags the estimate | ../psychology/decision/why-we-choose-badly/#ch1 | why-we-choose-badly |
 | 阿希从众实验：一致比人数更要紧 / Asch's conformity experiment: unanimity matters more than numbers | ../psychology/social/why-we-go-along/#ch1 | why-we-go-along |
 | 体重的动态能量平衡：靠近新平衡，而不是直线下降 / Dynamic energy balance: weight approaches a new level instead of falling in a line | ../health/body/why-weight-is-hard-to-lose/#ch2 | why-weight-is-hard-to-lose |
+| 大脑各个区域的功能：四个叶、小脑和脑干 / Parts of the brain and their functions: lobes, cerebellum, brainstem | ../psychology/cognition/how-the-brain-divides-its-work/#ch1 | how-the-brain-divides-its-work |
 | 药物靶点与受体占位曲线 / Drug targets and receptor occupancy | ../health/medicine/how-drugs-work/#ch2 | how-drugs-work |
 | 三条供能路与临界速度 / The three energy systems and critical speed | ../health/body/what-exercise-changes/#ch1 | what-exercise-changes |
 | 基本再生数 R₀ · 传播曲线 / The basic reproduction number R₀ · epidemic curves | ../biology/body/public-health/#step0 | public-health#step0 |
@@ -3139,6 +3140,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 选择阴影：自然选择为什么不管老年 / The selection shadow: why natural selection fades with age | ../health/body/why-we-age/#ch2 | why-we-age |
 | 收入与幸福感：对数曲线和封顶之争 / Income and well-being: the log curve and the plateau dispute | ../psychology/emotion/what-makes-people-happy/#ch2 | what-makes-people-happy |
 | 信息性影响与规范性影响：两种从众 / Informational and normative influence: two kinds of conformity | ../psychology/social/why-we-go-along/#ch2 | why-we-go-along |
+| 脑损伤与双重分离：为什么要两个病人 / Brain lesions and double dissociation: why it takes two patients | ../psychology/cognition/how-the-brain-divides-its-work/#ch3 | how-the-brain-divides-its-work |
 | 代谢适应：减重后消耗下降得比组织更多 / Metabolic adaptation: expenditure falls more than the lost tissue explains | ../health/body/why-weight-is-hard-to-lose/#ch3 | why-weight-is-hard-to-lose |
 | 很多条指数的平均是幂函数 / Averaging exponentials gives a power law | ../psychology/cognition/why-we-forget/#ch2 | why-we-forget |
 | 需治人数：要治多少人才帮到一个 / Number needed to treat: how many must be treated for one to benefit | ../health/evidence/how-to-read-a-medical-study/#ch3 | how-to-read-a-medical-study |
@@ -3154,6 +3156,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 拮抗多效性：年轻时的好处，年老时的代价 / Antagonistic pleiotropy: early gain, late cost | ../health/body/why-we-age/#ch3 | why-we-age |
 | 食欲反馈：瘦素、饥饿素和守住下限的身体 / Appetite feedback: leptin, ghrelin and a body that defends its lower limit | ../health/body/why-weight-is-hard-to-lose/#ch4 | why-weight-is-hard-to-lose |
 | 克隆选择：病毒挑出认得它的细胞 / Clonal selection: the virus picks the cells that fit | ../health/body/how-the-immune-system-decides/#ch5 | how-the-immune-system-decides |
+| 皮层地图与可塑性：地盘移动不等于重新布线 / Cortical maps and plasticity: a moved border is not new wiring | ../psychology/cognition/how-the-brain-divides-its-work/#ch5 | how-the-brain-divides-its-work |
 | 默认选项与选择架构：不选也是一种选 / Defaults and choice architecture: not choosing is a choice | ../psychology/decision/why-we-choose-badly/#ch3 | why-we-choose-badly |
 | 伊斯特林悖论与相对收入：和别人比 / The Easterlin paradox and relative income: comparing with others | ../psychology/emotion/what-makes-people-happy/#ch4 | what-makes-people-happy |
 | 情绪调节的发展：从靠大人到靠自己 / How emotion regulation develops: from the adult to the child | ../childhood/mind/why-children-melt-down/#ch3 | why-children-melt-down |
@@ -3175,6 +3178,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 效应量：两条分布重叠多少 / Effect size: how much two distributions overlap | ../childhood/parenting/discipline-that-works/#ch5 | discipline-that-works |
 | 血糖的负反馈 / Blood glucose as negative feedback | ../biology/body/body-in-balance/#ch4 | body-in-balance |
 | 享乐适应：中奖、受伤和适应不了的事 / Hedonic adaptation: lottery wins, injuries and what we never get used to | ../psychology/emotion/what-makes-people-happy/#ch5 | what-makes-people-happy |
+| 左脑右脑：功能会偏向一侧，人不会 / Left brain vs right brain: functions lean, people do not | ../psychology/cognition/how-the-brain-divides-its-work/#ch6 | how-the-brain-divides-its-work |
 | 领先时间与过度诊断：筛查的错觉 / Lead time and overdiagnosis: the illusions of screening | ../health/evidence/how-to-read-a-medical-study/#ch5 | how-to-read-a-medical-study |
 | 心理账户：钱在心里分了账 / Mental accounting: money in separate mental jars | ../psychology/decision/why-we-choose-badly/#ch4 | why-we-choose-badly |
 | 最优复习间隔 / The optimal gap between study sessions | ../psychology/cognition/why-we-forget/#ch4 | why-we-forget |
@@ -3188,6 +3192,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 评估：挑战还是威胁 / Appraisal: challenge or threat | ../psychology/emotion/what-stress-does/#ch7 | what-stress-does |
 | 运动量和寿命的剂量曲线 / The dose curve of exercise and lifespan | ../health/body/what-exercise-changes/#ch8 | what-exercise-changes |
 | 发烧是设定点上调 / Fever as a raised set point | ../biology/body/body-in-balance/#ch5 | body-in-balance |
+| 功能核磁共振量的是什么：血流信号与统计门槛 / What fMRI measures: blood flow and a statistical threshold | ../psychology/cognition/how-the-brain-divides-its-work/#ch8 | how-the-brain-divides-its-work |
 | GLP-1 类减重药：改的是食欲回路，停药会回升 / GLP-1 weight-loss drugs: they change the appetite loop, and weight returns when they stop | ../health/body/why-weight-is-hard-to-lose/#ch8 | why-weight-is-hard-to-lose |
 | 情境与习惯中断：换个地方，习惯就松了 / Context and habit discontinuity: change the setting and the habit loosens | ../psychology/behaviour/how-habits-form/#ch5 | how-habits-form |
 | 语言输入：对孩子说的话、对话轮次与三千万词差距 / Language input: child-directed speech, conversational turns and the word gap | ../childhood/learning/how-children-learn-to-talk/#ch5 | how-children-learn-to-talk |
@@ -3204,6 +3209,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 权威型教养与文化：又暖又有规矩，和“管” / Authoritative parenting across cultures: warm, firm, and guan | ../childhood/parenting/discipline-that-works/#ch7 | discipline-that-works |
 | 可得性与代表性：容易想到的就觉得常见 / Availability and representativeness: what comes to mind seems common | ../psychology/decision/why-we-choose-badly/#ch6 | why-we-choose-badly |
 | 双语孩子：每种语言跟着输入份额走，总词汇不少 / Bilingual children: each language follows its share of input, total vocabulary keeps pace | ../childhood/learning/how-children-learn-to-talk/#ch6 | how-children-learn-to-talk |
+| 脑网络与反向推断：亮了不等于就在做这件事 / Brain networks and reverse inference: a lit area is not a label | ../psychology/cognition/how-the-brain-divides-its-work/#ch9 | how-the-brain-divides-its-work |
 | 大人怎么回应孩子的情绪：情绪引导的证据 / How adults respond to children's emotions: the evidence on emotion coaching | ../childhood/mind/why-children-melt-down/#ch7 | why-children-melt-down |
 | 运动科学的前沿（2026） / The frontier of exercise science (2026) | ../health/body/what-exercise-changes/#ch10 | what-exercise-changes |
 | 改习惯：摩擦、替代和“如果—那么”计划 / Changing a habit: friction, substitution and if-then plans | ../psychology/behaviour/how-habits-form/#ch6 | how-habits-form |
@@ -3218,6 +3224,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 需要的接种率：阈值 ÷ 效力 / Coverage needed: threshold ÷ efficacy | ../biology/body/how-vaccines-work/#ch6 | how-vaccines-work |
 | 减重研究的前沿（2026） / The frontier of weight-loss research (2026) | ../health/body/why-weight-is-hard-to-lose/#ch10 | why-weight-is-hard-to-lose |
 | 行为科学的重复记录：哪些结论站住了 / The replication record of behavioural science: what held up | ../psychology/decision/why-we-choose-badly/#ch7 | why-we-choose-badly |
+| 脑图谱与脑机接口的前沿（2026） / The frontier of brain mapping and brain–computer interfaces (2026) | ../psychology/cognition/how-the-brain-divides-its-work/#ch10 | how-the-brain-divides-its-work |
 | 心输出量 = 心率 × 每搏量 / Cardiac output = heart rate × stroke volume | ../biology/body/body-in-balance/#ch7 | body-in-balance |
 | 管教研究的前沿（2026） / The frontier of discipline research (2026) | ../childhood/parenting/discipline-that-works/#ch10 | discipline-that-works |
 | 幼儿情绪研究的前沿（2026） / The frontier of research on young children's emotions (2026) | ../childhood/mind/why-children-melt-down/#ch10 | why-children-melt-down |
@@ -4315,7 +4322,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-353 个页面拥有 1545 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+354 个页面拥有 1552 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -8142,6 +8149,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 情境与习惯中断：换个地方，习惯就松了 / Context and habit discontinuity: change the setting and the habit loosens | `psychology/behaviour/how-habits-form/#ch5` |
 | 改习惯：摩擦、替代和“如果—那么”计划 / Changing a habit: friction, substitution and if-then plans | `psychology/behaviour/how-habits-form/#ch6` |
 | 习惯研究的前沿（2026） / The frontier of habit research (2026) | `psychology/behaviour/how-habits-form/#ch9` |
+
+### 大脑是怎么分工的 / Parts of the Brain and What They Do
+
+`psychology/cognition/how-the-brain-divides-its-work/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 大脑各个区域的功能：四个叶、小脑和脑干 / Parts of the brain and their functions: lobes, cerebellum, brainstem | `psychology/cognition/how-the-brain-divides-its-work/#ch1` |
+| 脑损伤与双重分离：为什么要两个病人 / Brain lesions and double dissociation: why it takes two patients | `psychology/cognition/how-the-brain-divides-its-work/#ch3` |
+| 皮层地图与可塑性：地盘移动不等于重新布线 / Cortical maps and plasticity: a moved border is not new wiring | `psychology/cognition/how-the-brain-divides-its-work/#ch5` |
+| 左脑右脑：功能会偏向一侧，人不会 / Left brain vs right brain: functions lean, people do not | `psychology/cognition/how-the-brain-divides-its-work/#ch6` |
+| 功能核磁共振量的是什么：血流信号与统计门槛 / What fMRI measures: blood flow and a statistical threshold | `psychology/cognition/how-the-brain-divides-its-work/#ch8` |
+| 脑网络与反向推断：亮了不等于就在做这件事 / Brain networks and reverse inference: a lit area is not a label | `psychology/cognition/how-the-brain-divides-its-work/#ch9` |
+| 脑图谱与脑机接口的前沿（2026） / The frontier of brain mapping and brain–computer interfaces (2026) | `psychology/cognition/how-the-brain-divides-its-work/#ch10` |
 
 ### 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick
 

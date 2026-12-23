@@ -345,6 +345,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-dynasties-cycle",
   "how-languages-change",
   "how-stars-live-and-die",
+  "how-the-brain-divides-its-work",
   "scarcity-moves"
 ];
 
@@ -2997,6 +2998,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一进门就摸手机，一坐下就想吃零食，下定决心的事过两周又回到老样子。这篇从心理学对习惯的定义讲起：习惯是情境触发的自动反应，和“想要什么”是两套系统；再看大脑里纹状体和多巴胺做了什么，养成一个习惯到底要多少天，不确定的奖励为什么最黏人，换个环境为什么最容易改，摩擦和“如果—那么”计划有多大用；然后看哪些流行说法站不住，健康和孩子的作息里习惯怎样起作用，以及研究的前沿。六个可以动手的模型。", en: "You walk in and reach for your phone, sit down and reach for a snack, and two weeks after a resolution you are back where you started. This essay starts from how psychology defines a habit: an automatic response triggered by a setting, run by a different system from \"what I want\". Then what the striatum and dopamine do, how many days a habit really takes, why unpredictable rewards stick hardest, why a change of setting is the easiest time to change, and how much friction and if-then plans help; then which popular claims fail, how habits work in health and in children's routines, and the research frontier. Six hands-on models." },
     tags: [{ zh: "习惯", en: "Habits" }, { zh: "行为改变", en: "Behaviour Change" }, { zh: "学习心理学", en: "Psychology of Learning" }, { zh: "长文", en: "Long-form Essay" }],
     category: "psychology", subtopic: "behaviour", stage: "senior", status: "live", path: "psychology/behaviour/how-habits-form/", created: "2026-12-10"
+  },
+  {
+    slug: "how-the-brain-divides-its-work",
+    title: { zh: "大脑是怎么分工的", en: "Parts of the Brain and What They Do" },
+    desc: { zh: "大脑各个区域管什么，又是怎么查出来的？从额叶、顶叶、颞叶、枕叶讲起，说清脑损伤病例、身体地图、左脑右脑、裂脑实验和彩色脑图，再教你读“某区管某事”的新闻。", en: "What does each part of the brain do, and how do we know? The four lobes, left brain vs right brain, split-brain patients and what fMRI really measures." },
+    tags: [{ zh: "脑科学", en: "Neuroscience" }, { zh: "左脑右脑", en: "Left & Right Brain" }, { zh: "脑成像", en: "Brain Imaging" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "psychology", subtopic: "cognition", stage: "senior", status: "live", path: "psychology/cognition/how-the-brain-divides-its-work/", created: "2026-12-23"
   },
   {
     slug: "why-we-forget",

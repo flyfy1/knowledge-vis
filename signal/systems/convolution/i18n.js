@@ -101,7 +101,7 @@ const STR = {
     s5t: "同一个运算，三个马甲",
     nav5: "5 三个马甲",
     s5k: "第 5 步 · 换个场景",
-    s5e: "认出骨架之后，你会发现卷积到处都是：声音的回声、照片的虚化、数据的平滑——全都是「输出的每一点 = 输入邻域的加权和，权重来自核」。逐个点开看看。",
+    s5e: "认出骨架之后，你会发现卷积到处都是：声音的回声、照片的虚化、数据的平滑——全都是「输出的每一点 = 输入邻域的加权和，权重来自核」。逐个点开看看。大脑扫描里的血流信号也是这样一次次叠加出来的，见<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch8\">《大脑是怎么分工的》第 8 章</a>。",
     tabAudio: "① 音频回声",
     tabPhoto: "② 照片虚化",
     tabData: "③ 平滑数据",
@@ -148,12 +148,13 @@ const STR = {
     "site.bl.2": "<a href=\"../../../computing/ml/cnn-feature-maps/\">卷积神经网络的特征图 · 小窗口怎样“看”图</a>：<a href=\"../../../computing/ml/cnn-feature-maps/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.3": "<a href=\"../../../probability/statistics/central-limit-theorem/\">中心极限定理 · 平均值总会变成钟形</a>：<a href=\"../../../probability/statistics/central-limit-theorem/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../probability/statistics/central-limit-theorem/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.4": "<a href=\"../../../probability/stochastic/monte-carlo/\">蒙特卡洛 · 撒豆子算 π</a>：<a href=\"../../../probability/stochastic/monte-carlo/#step3\">该课第 3 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.5": "<a href=\"../../sampling/sampling/\">采样与混叠 · 偷看得太懒，就会看错</a>：<a href=\"../../sampling/sampling/#step6\">该课第 6 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.6": "<a href=\"../frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>：<a href=\"../frequency-response/#step8\">该课第 8 步</a> → <a href=\"#step6\">本页第 6 步</a>",
-    "site.bl.7": "<a href=\"../lti-systems/\">冲激与 LTI · 给系统一巴掌</a>：<a href=\"../lti-systems/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../lti-systems/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.8": "<a href=\"../../transforms/fourier/\">傅里叶变换 · 一步一交互</a>：<a href=\"../../transforms/fourier/#step6\">该课第 6 步</a> → <a href=\"#step6\">本页第 6 步</a>",
-    "site.bl.9": "<a href=\"../../transforms/wavelets/\">小波 · 让窗口随频率伸缩</a>：<a href=\"../../transforms/wavelets/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.10": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.5": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">大脑是怎么分工的</a>：<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch8\">该文第 8 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.6": "<a href=\"../../sampling/sampling/\">采样与混叠 · 偷看得太懒，就会看错</a>：<a href=\"../../sampling/sampling/#step6\">该课第 6 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.7": "<a href=\"../frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>：<a href=\"../frequency-response/#step8\">该课第 8 步</a> → <a href=\"#step6\">本页第 6 步</a>",
+    "site.bl.8": "<a href=\"../lti-systems/\">冲激与 LTI · 给系统一巴掌</a>：<a href=\"../lti-systems/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../lti-systems/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.9": "<a href=\"../../transforms/fourier/\">傅里叶变换 · 一步一交互</a>：<a href=\"../../transforms/fourier/#step6\">该课第 6 步</a> → <a href=\"#step6\">本页第 6 步</a>",
+    "site.bl.10": "<a href=\"../../transforms/wavelets/\">小波 · 让窗口随频率伸缩</a>：<a href=\"../../transforms/wavelets/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.11": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     docTitle: "Convolution · One Interaction at a Time",
@@ -248,7 +249,7 @@ const STR = {
     s5t: "One operation, three disguises",
     nav5: "5 Three disguises",
     s5k: "Step 5 · Same skeleton, new scene",
-    s5e: "Once you can see the skeleton, convolution turns up everywhere: echoes in audio, blur in photos, smoothing in data — always “each output point is a weighted sum of a neighbourhood of the input, with weights from a kernel”. Open each disguise in turn.",
+    s5e: "Once you can see the skeleton, convolution turns up everywhere: echoes in audio, blur in photos, smoothing in data — always “each output point is a weighted sum of a neighbourhood of the input, with weights from a kernel”. Open each disguise in turn. The blood signal in a brain scan adds up in the same way; see <a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch8\">Parts of the Brain and What They Do, chapter 8</a>.",
     tabAudio: "① Audio echo",
     tabPhoto: "② Photo blur",
     tabData: "③ Smoothing data",
@@ -295,12 +296,13 @@ const STR = {
     "site.bl.2": "<a href=\"../../../computing/ml/cnn-feature-maps/\">CNN Feature Maps · How a Small Window “Sees” an Image</a>: <a href=\"../../../computing/ml/cnn-feature-maps/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.3": "<a href=\"../../../probability/statistics/central-limit-theorem/\">Central Limit Theorem · Averages Always Turn Bell-Shaped</a>: <a href=\"../../../probability/statistics/central-limit-theorem/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../probability/statistics/central-limit-theorem/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.4": "<a href=\"../../../probability/stochastic/monte-carlo/\">Monte Carlo · Counting π with Scattered Beans</a>: <a href=\"../../../probability/stochastic/monte-carlo/#step3\">its step 3</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.5": "<a href=\"../../sampling/sampling/\">Sampling & Aliasing · Peek Too Lazily and You'll See It Wrong</a>: <a href=\"../../sampling/sampling/#step6\">its step 6</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.6": "<a href=\"../frequency-response/\">Frequency Response & Filters · A Box That Eats by Frequency</a>: <a href=\"../frequency-response/#step8\">its step 8</a> → <a href=\"#step6\">this page step 6</a>",
-    "site.bl.7": "<a href=\"../lti-systems/\">Impulse & LTI · Slap the System</a>: <a href=\"../lti-systems/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../lti-systems/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.8": "<a href=\"../../transforms/fourier/\">The Fourier Transform · One Interaction at a Time</a>: <a href=\"../../transforms/fourier/#step6\">its step 6</a> → <a href=\"#step6\">this page step 6</a>",
-    "site.bl.9": "<a href=\"../../transforms/wavelets/\">Wavelets · Windows That Stretch With Frequency</a>: <a href=\"../../transforms/wavelets/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.10": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.5": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">Parts of the Brain and What They Do</a>: <a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch8\">its chapter 8</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.6": "<a href=\"../../sampling/sampling/\">Sampling & Aliasing · Peek Too Lazily and You'll See It Wrong</a>: <a href=\"../../sampling/sampling/#step6\">its step 6</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.7": "<a href=\"../frequency-response/\">Frequency Response & Filters · A Box That Eats by Frequency</a>: <a href=\"../frequency-response/#step8\">its step 8</a> → <a href=\"#step6\">this page step 6</a>",
+    "site.bl.8": "<a href=\"../lti-systems/\">Impulse & LTI · Slap the System</a>: <a href=\"../lti-systems/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../lti-systems/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.9": "<a href=\"../../transforms/fourier/\">The Fourier Transform · One Interaction at a Time</a>: <a href=\"../../transforms/fourier/#step6\">its step 6</a> → <a href=\"#step6\">this page step 6</a>",
+    "site.bl.10": "<a href=\"../../transforms/wavelets/\">Wavelets · Windows That Stretch With Frequency</a>: <a href=\"../../transforms/wavelets/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.11": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 

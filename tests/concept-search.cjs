@@ -1168,6 +1168,16 @@ for (const [q, href] of [['RAG', 'computing/ml/what-a-frontier-model-takes/#ch10
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
 }
+// how-the-brain-divides-its-work (2026-12-23, psychology/cognition).
+const BRAIN = 'psychology/cognition/how-the-brain-divides-its-work/';
+chapters.push(
+  ['小脑的作用', 'lobes of the brain', BRAIN + '#ch1'],
+  ['双重分离', 'double dissociation', BRAIN + '#ch3'],
+  ['神经可塑性', 'neuroplasticity', BRAIN + '#ch5'],
+  ['左脑右脑', 'left brain vs right brain', BRAIN + '#ch6'],
+  ['功能核磁共振', 'fMRI', BRAIN + '#ch8'],
+  ['默认模式网络', 'default mode network', BRAIN + '#ch9'],
+);
 // how-stars-live-and-die (2026-12-23, earth/astronomy).
 const STARS = 'earth/astronomy/how-stars-live-and-die/';
 chapters.push(

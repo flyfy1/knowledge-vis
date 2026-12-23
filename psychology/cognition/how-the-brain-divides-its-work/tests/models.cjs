@@ -106,8 +106,7 @@ const cjk = Object.entries(E).filter(([k, v]) => !k.startsWith('site.') && /[\u4
 const R = json('REGISTRY.json'), html = fs.readFileSync(path.join(DIR, 'index.html'), 'utf8');
 ok('description length', R.desc.en.length <= 165, R.desc.en.length);
 ok('6 concepts plus the frontier, anchors exist', R.concepts.length === 7 && R.concepts.every(c => html.includes(`id="${c.anchor.slice(1)}"`)));
-// Holds for a draft; the registrar flips it when "status": "live" is added.
-ok('draft has no status', !('status' in json('page.json')));
+ok('page is live since registration', json('page.json').status === 'live');
 
 console.log(`${n - fails}/${n} model checks passed`);
 process.exit(fails ? 1 : 0);

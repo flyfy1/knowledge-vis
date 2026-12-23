@@ -53,16 +53,50 @@
    "anchor": "step3"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "numbers-lie",
+   "links": [
+    {
+     "from": null,
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-habits-form",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "convolution",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-we-see-inside-the-body",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
  "related": [
   "neuroscience-basics",
   "eye-vision",
   "memory-attention",
   "how-we-know-what-causes-what",
   "how-children-learn-to-talk",
-  "how-we-see-inside-the-body",
-  "convolution",
-  "numbers-lie",
   "bayes-diagnostics"
  ],
  "bindings": [

@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1548,
-    "edges": 2736,
+    "nodes": 1555,
+    "edges": 2746,
     "trails": 14,
     "questions": 124,
-    "fragments": 324
+    "fragments": 325
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -6903,6 +6903,104 @@
         "sgr-a-star-s2",
         "gravitational-wave-chirp",
         "hawking-radiation-limits"
+      ]
+    },
+    {
+      "concept": "brain-regions-overview",
+      "page": "neuroscience-basics",
+      "taughtBy": [
+        "action-potential",
+        "resting-potential"
+      ]
+    },
+    {
+      "concept": "brain-regions-overview",
+      "page": "eye-vision",
+      "taughtBy": [
+        "eye-vision"
+      ]
+    },
+    {
+      "concept": "lesion-double-dissociation",
+      "page": "memory-attention",
+      "taughtBy": [
+        "working-memory-attention"
+      ]
+    },
+    {
+      "concept": "lesion-double-dissociation",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "cortical-maps-plasticity",
+      "page": "neuroscience-basics",
+      "taughtBy": [
+        "action-potential",
+        "resting-potential"
+      ]
+    },
+    {
+      "concept": "hemisphere-lateralisation",
+      "page": "how-children-learn-to-talk",
+      "taughtBy": [
+        "statistical-word-segmentation",
+        "perceptual-narrowing-speech",
+        "vocabulary-explosion-model",
+        "vocabulary-norms-variability",
+        "language-input-quantity-quality",
+        "bilingual-first-language-acquisition",
+        "language-acquisition-frontier"
+      ]
+    },
+    {
+      "concept": "fmri-bold-signal",
+      "page": "how-we-see-inside-the-body",
+      "taughtBy": [
+        "xray-attenuation",
+        "ct-filtered-back-projection",
+        "ultrasound-echo-doppler",
+        "mri-spin-k-space",
+        "radiation-dose-sievert",
+        "medical-imaging-frontier"
+      ]
+    },
+    {
+      "concept": "fmri-bold-signal",
+      "page": "convolution",
+      "taughtBy": [
+        "convolution"
+      ]
+    },
+    {
+      "concept": "fmri-bold-signal",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "distributed-brain-networks",
+      "page": "bayes-diagnostics",
+      "taughtBy": [
+        "positive-predictive-value"
       ]
     },
     {
@@ -17511,10 +17609,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3431793,
+  "sizeBytes": 3444288,
   "questionsBytes": 173006,
-  "combinedBytes": 3604799,
-  "indexBytes": 62080,
+  "combinedBytes": 3617294,
+  "indexBytes": 62342,
   "chunkBytes": {
     "math.nodes": 67019,
     "math.edges": 205061,
@@ -17526,16 +17624,16 @@
     "circuits.edges": 87424,
     "circuits.questions": 12351,
     "systems.nodes": 36301,
-    "systems.edges": 119068,
+    "systems.edges": 119517,
     "systems.questions": 21577,
     "measurement.nodes": 46144,
-    "measurement.edges": 187854,
+    "measurement.edges": 188854,
     "measurement.questions": 30126,
     "matter.nodes": 74163,
     "matter.edges": 90605,
     "matter.questions": 7898,
-    "life.nodes": 117028,
-    "life.edges": 101404,
+    "life.nodes": 122512,
+    "life.edges": 106315,
     "life.questions": 2806,
     "earth.nodes": 47491,
     "earth.edges": 84216,
@@ -17547,15 +17645,15 @@
     "society.edges": 467855,
     "society.questions": 3743,
     "tech.nodes": 53177,
-    "tech.edges": 103872,
+    "tech.edges": 104336,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 58551,
-    "titles.en": 68612
+    "titles.zh": 58940,
+    "titles.en": 69058
   },
   "titleBytes": {
-    "zh": 58551,
-    "en": 68612
+    "zh": 58940,
+    "en": 69058
   },
-  "upfrontBytes": 130692
+  "upfrontBytes": 131400
 }

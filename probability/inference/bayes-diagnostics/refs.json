@@ -69,6 +69,15 @@
      "to": "step3"
     }
    ]
+  },
+  {
+   "from": "how-the-brain-divides-its-work",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "step3"
+    }
+   ]
   }
  ],
  "related": [],

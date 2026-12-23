@@ -372,7 +372,7 @@
   <div class="wrap">
     <p data-i18n-html="ch5.p5">默认的 TR 500 毫秒、TE 15 毫秒是一组典型的 T1 加权参数。脂肪的亮度是 0.64，白质 0.31，灰质 0.28，脑脊液只有 0.12：脑脊液的 T1 很长，500 毫秒里还没回正多少，再推倒时没剩多少可推，所以是黑的。把 TR 拉到 4000 毫秒、TE 拉到 100 毫秒，就成了 T2 加权：每种组织都差不多回正了，再等 100 毫秒才听，T2 短的已经衰减掉，脑脊液 0.60 最亮，灰质 0.28，白质 0.18。</p>
     <p data-i18n-html="ch5.p6">信号强弱大致和多出来的质子数成正比，再乘上进动频率（线圈里感应出的电压和磁通变化的快慢成正比），所以场强越高，信号越强，图可以更细或者扫得更快。这就是为什么医院愿意花大钱买 3 特斯拉的机器。产生这么强、这么均匀的磁场，靠的是泡在零下 269 摄氏度液氦里的超导线圈：电流一旦建立就在线圈里一直流，不需要再供电，所以核磁的磁场一直开着，下班也不关。</p>
-    <p class="take" data-i18n-html="ch5.limit">换磁场强度，变的是拉莫尔频率和多出来的那几个质子：0.064 特斯拉的便携机只有 2.7 MHz，多出来的质子也少得多，信号就弱，要更长的时间去平均掉噪声。模型里的 T1 和 T2 是 1.5 特斯拉下的典型值，凭记忆写入，不同文献、不同测法能差三成，而且 T1 会随磁场变长，切换磁场强度时模型没有改它们。</p>
+    <p class="take" data-i18n-html="ch5.limit">换磁场强度，变的是拉莫尔频率和多出来的那几个质子：0.064 特斯拉的便携机只有 2.7 MHz，多出来的质子也少得多，信号就弱，要更长的时间去平均掉噪声。模型里的 T1 和 T2 是 1.5 特斯拉下的典型值，凭记忆写入，不同文献、不同测法能差三成，而且 T1 会随磁场变长，切换磁场强度时模型没有改它们。同一台机器怎样看出大脑哪里在忙，见<a href="../../../psychology/cognition/how-the-brain-divides-its-work/#ch8">《大脑是怎么分工的》第 8 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch6">
@@ -554,6 +554,10 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../../psychology/cognition/how-the-brain-divides-its-work/">大脑是怎么分工的</a>：<a href="../../../psychology/cognition/how-the-brain-divides-its-work/#ch8">该文第 8 章</a> → <a href="#ch5">本页第 5 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../../physics/electromagnetism/what-travels-through-empty-space/">信号穿过真空的时候，到底是什么在传</a></li>
@@ -576,10 +580,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源（凭记忆列出，按“先出稿”的要求未逐条重新查证）。</strong>J. T. Bushberg、J. A. Seibert、E. M. Leidholdt、J. M. Boone，The Essential Physics of Medical Imaging（第 3 版，2012）：X 光衰减、CT、超声、核磁、PET 和剂量的总论。A. C. Kak、M. Slaney，Principles of Computerized Tomographic Imaging（IEEE Press，1988）：拉东变换、滤波反投影和斜坡滤波核。L. A. Shepp、B. F. Logan，The Fourier reconstruction of a head section（IEEE Trans. Nucl. Sci.，1974）：假头模型。NIST X-Ray Mass Attenuation Coefficients（J. H. Hubbell、S. M. Seltzer）：质量衰减系数。R. W. Brown 等，Magnetic Resonance Imaging: Physical Principles and Sequence Design（第 2 版，2014）：拉莫尔频率、弛豫、k 空间。ICRP 第 103 号出版物（2007）：有效剂量与名义风险系数；ICRP 第 128 号出版物：放射性药物的剂量系数。UNSCEAR 2008 年报告：天然本底。各检查的典型剂量参考了美国放射学会和北美放射学会面向公众的网站 RadiologyInfo 这一类表格。历史部分：伦琴（1895）、拉东（1917）、科马克（1963–64）、豪斯菲尔德（1971–73）、唐纳德等（《柳叶刀》，1958）、布洛赫和珀塞尔（1946）、达马迪安（《科学》，1971）、劳特伯（《自然》，1973）。前沿各条的出处是相应的 FDA 公告、厂商和研究机构的新闻稿。逐条的说明和不确定的地方见本页目录里的 BRIEF.md。</p><p><strong>模型。</strong>第 1 章：单一能量的 X 光穿过几层均匀材料，I = I₀e^(−Σμd)，质量衰减系数在 20–150 keV 之间取八个点做对数插值，软组织密度 1.05、骨 1.92、肺 0.26 g/cm³。第 2 章：改进的 Shepp–Logan 假头，投影是椭圆的精确线积分，平行射线，96×96 像素，Ram–Lak 斜坡核在空间域卷积，线性插值反投影；直接反投影的误差先按最小二乘缩放再算。第 3 章：平面界面、垂直入射，反射率 ((Z₂−Z₁)/(Z₂+Z₁))²，吸收按 dB/(cm·MHz) 线性随频率增加，机器按 1540 m/s 换算深度。第 4 章：Δf = 2f₀v cosθ/c，脉冲重复频率由最深的回声时间决定。第 5 章：自旋回波信号 PD(1−e^(−TR/T1))e^(−TE/T2)，1.5 特斯拉下的典型 T1、T2。第 6 章：128 点的一维物体，离散傅里叶变换和它的逆。第 7 章：扫描时间 = TR × 行数 ÷ 回波链长。第 8 章：指数衰减，氟-18 半衰期 109.8 分钟，飞行时间 Δx = cΔt/2。第 9 章：剂量相加、本底和飞行按剂量率乘时间。所有参数都是为模型挑的典型值。这篇文章由 Claude（Anthropic 的 AI）写成。</p></div></footer>
 
-<script src="models.js?v=20261210b"></script>
-<script src="copy.zh.js?v=20261210b"></script>
-<script src="copy.en.js?v=20261210b" onerror="void 0"></script>
-<script src="app.js?v=20261210b"></script>
+<script src="models.js?v=20261223a"></script>
+<script src="copy.zh.js?v=20261223a"></script>
+<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
+<script src="app.js?v=20261223a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

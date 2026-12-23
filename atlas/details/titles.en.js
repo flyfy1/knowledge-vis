@@ -371,6 +371,7 @@ The action potential · an all-or-none nerve pulse
 Anchoring and adjustment: the first number drags the estimate
 Asch's conformity experiment: unanimity matters more than numbers
 Dynamic energy balance: weight approaches a new level instead of falling in a line
+Parts of the brain and their functions: lobes, cerebellum, brainstem
 Drug targets and receptor occupancy
 The three energy systems and critical speed
 The basic reproduction number R₀ · epidemic curves
@@ -398,6 +399,7 @@ Half-life and the dosing plateau
 The selection shadow: why natural selection fades with age
 Income and well-being: the log curve and the plateau dispute
 Informational and normative influence: two kinds of conformity
+Brain lesions and double dissociation: why it takes two patients
 Metabolic adaptation: expenditure falls more than the lost tissue explains
 Averaging exponentials gives a power law
 Number needed to treat: how many must be treated for one to benefit
@@ -413,6 +415,7 @@ Allostatic load: the wear of chronic stress
 Antagonistic pleiotropy: early gain, late cost
 Appetite feedback: leptin, ghrelin and a body that defends its lower limit
 Clonal selection: the virus picks the cells that fit
+Cortical maps and plasticity: a moved border is not new wiring
 Defaults and choice architecture: not choosing is a choice
 The Easterlin paradox and relative income: comparing with others
 How emotion regulation develops: from the adult to the child
@@ -434,6 +437,7 @@ Low-fat versus low-carb: what the diet trials found
 Effect size: how much two distributions overlap
 Blood glucose as negative feedback
 Hedonic adaptation: lottery wins, injuries and what we never get used to
+Left brain vs right brain: functions lean, people do not
 Lead time and overdiagnosis: the illusions of screening
 Mental accounting: money in separate mental jars
 The optimal gap between study sessions
@@ -447,6 +451,7 @@ Why antibiotics do not work on viruses
 Appraisal: challenge or threat
 The dose curve of exercise and lifespan
 Fever as a raised set point
+What fMRI measures: blood flow and a statistical threshold
 GLP-1 weight-loss drugs: they change the appetite loop, and weight returns when they stop
 Context and habit discontinuity: change the setting and the habit loosens
 Language input: child-directed speech, conversational turns and the word gap
@@ -463,6 +468,7 @@ The frontier of ageing research (2026)
 Authoritative parenting across cultures: warm, firm, and guan
 Availability and representativeness: what comes to mind seems common
 Bilingual children: each language follows its share of input, total vocabulary keeps pace
+Brain networks and reverse inference: a lit area is not a label
 How adults respond to children's emotions: the evidence on emotion coaching
 The frontier of exercise science (2026)
 Changing a habit: friction, substitution and if-then plans
@@ -477,6 +483,7 @@ Dose–response and the therapeutic window
 Coverage needed: threshold ÷ efficacy
 The frontier of weight-loss research (2026)
 The replication record of behavioural science: what held up
+The frontier of brain mapping and brain–computer interfaces (2026)
 Cardiac output = heart rate × stroke volume
 The frontier of discipline research (2026)
 The frontier of research on young children's emotions (2026)
