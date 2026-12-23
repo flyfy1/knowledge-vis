@@ -16,7 +16,7 @@ const STRINGS = {
 
     s0k: '第 0 步 · 焦点',
     s0t: '一束平行光穿过凸透镜，会变成什么样？',
-    s0e: '这一步要回答：凸透镜对光做了什么？凸透镜是中间厚、边缘薄的透明镜片；光在它的前后两个表面各折射一次（<a class="xlink" href="../reflection-refraction/#step2">→ 反射与折射第 2 步：光进入玻璃时怎样拐弯</a>），越靠近边缘的光拐得越多。穿过透镜中心、垂直于镜片的那条线叫<strong>主光轴</strong>，透镜的中心点叫<strong>光心</strong>。平行于主光轴射来的光，穿过透镜后都会聚到主光轴上的同一点，这一点叫<strong>焦点</strong> F；焦点到光心的距离叫<strong>焦距</strong> f。透镜两侧各有一个焦点，离光心一样远。本页把透镜当作很薄的理想透镜，光线离主光轴不远（近轴光线）。',
+    s0e: '这一步要回答：凸透镜对光做了什么？凸透镜是中间厚、边缘薄的透明镜片；光在它的前后两个表面各折射一次（<a class="xlink" href="../../../physics/optics/reflection-refraction/#step2">→ 反射与折射第 2 步：光进入玻璃时怎样拐弯</a>），越靠近边缘的光拐得越多。穿过透镜中心、垂直于镜片的那条线叫<strong>主光轴</strong>，透镜的中心点叫<strong>光心</strong>。平行于主光轴射来的光，穿过透镜后都会聚到主光轴上的同一点，这一点叫<strong>焦点</strong> F；焦点到光心的距离叫<strong>焦距</strong> f。透镜两侧各有一个焦点，离光心一样远。本页把透镜当作很薄的理想透镜，光线离主光轴不远（近轴光线）。',
     fSlider: '焦距 f', mBeam: '平行光从左边射入', mPoint: '点光源放在左焦点',
     c0title: '侧视：凸透镜与一束光', s0lgIn: '射向透镜的光', s0lgOut: '穿过透镜后的光', s0lgHist: '之前焦距的焦点位置',
     s0beam: '7 条平行光穿过透镜后都交于主光轴上 x = {x} cm 处，正好是焦距 f = {f} cm。焦距越短，光收拢得越急。',
@@ -106,7 +106,7 @@ const STRINGS = {
 
     s0k: 'Step 0 · The focus',
     s0t: 'A parallel beam passes through a convex lens. What becomes of it?',
-    s0e: 'The question here: what does a convex lens do to light? A convex lens is a clear piece of glass, thicker in the middle than at the edge. Light refracts once at its front surface and once at its back (<a class="xlink" href="../reflection-refraction/#step2">→ Reflection & refraction, step 2: how light turns entering glass</a>), and rays nearer the edge turn more. The line through the lens centre, perpendicular to the lens, is the <strong>principal axis</strong>; the centre point is the <strong>optical centre</strong>. Rays arriving parallel to the axis all meet at one point on the axis after the lens: the <strong>focus</strong> F. Its distance from the optical centre is the <strong>focal length</strong> f. There is a focus on each side, equally far away. This page treats the lens as ideally thin, with rays close to the axis (paraxial rays).',
+    s0e: 'The question here: what does a convex lens do to light? A convex lens is a clear piece of glass, thicker in the middle than at the edge. Light refracts once at its front surface and once at its back (<a class="xlink" href="../../../physics/optics/reflection-refraction/#step2">→ Reflection & refraction, step 2: how light turns entering glass</a>), and rays nearer the edge turn more. The line through the lens centre, perpendicular to the lens, is the <strong>principal axis</strong>; the centre point is the <strong>optical centre</strong>. Rays arriving parallel to the axis all meet at one point on the axis after the lens: the <strong>focus</strong> F. Its distance from the optical centre is the <strong>focal length</strong> f. There is a focus on each side, equally far away. This page treats the lens as ideally thin, with rays close to the axis (paraxial rays).',
     fSlider: 'Focal length f', mBeam: 'Parallel beam from the left', mPoint: 'Point source at the left focus',
     c0title: 'Side view: a convex lens and a beam', s0lgIn: 'Light heading for the lens', s0lgOut: 'Light after the lens', s0lgHist: 'Focus positions for earlier f',
     s0beam: 'All seven parallel rays cross the axis at x = {x} cm after the lens — exactly the focal length f = {f} cm. The shorter the focal length, the more sharply the beam is gathered.',
