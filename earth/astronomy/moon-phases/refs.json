@@ -1,8 +1,33 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "moon-phases",
- "refs": [],
- "backlinks": [],
+ "refs": [
+  {
+   "from": "s2e",
+   "to": "what-causes-tides",
+   "anchor": "ch4"
+  },
+  {
+   "from": "s4e",
+   "to": "what-causes-tides",
+   "anchor": "ch9"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "what-causes-tides",
+   "links": [
+    {
+     "from": null,
+     "to": "step2"
+    },
+    {
+     "from": "ch9",
+     "to": "step4"
+    }
+   ]
+  }
+ ],
  "related": [],
  "bindings": []
 }

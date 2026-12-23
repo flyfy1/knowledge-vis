@@ -2934,7 +2934,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-is-a-black-hole-20261111",
       "kind": "original",
-      "sourceRevision": "3f2b4bb692309b247ef5fe296ddcf9579947c7be",
+      "sourceRevision": "329170ff91d7d9b299a4e660d44022c26843910f",
       "scope": {
         "zh": "整篇长文从零编写：逃逸速度与史瓦西半径、黑洞的大小与密度、黑洞不会“吸”、相对论轨道、潮汐、引力时间膨胀、黑洞的影子、恒星 S2 与引力波",
         "en": "Whole essay written from scratch: escape speed and the Schwarzschild radius, size and density, why black holes don’t suck, relativistic orbits, tides, gravitational time dilation, the shadow, the star S2 and gravitational waves"
@@ -2942,7 +2942,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-11 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "earth/astronomy/what-is-a-black-hole/index.html",
       "originalSourceRevision": "6a6fe6c16a3fa04ada5ed612182206f61da32a18",
-      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b"
+      "previousSourceRevision": "3f2b4bb692309b247ef5fe296ddcf9579947c7be"
     },
     "how-vaccines-work": {
       "developer": "Claude Code",
@@ -3018,7 +3018,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-soy-sauce-gets-its-flavor-20261112",
       "kind": "original",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "49cb613b85826475ec329958bb6b86b85c07cd67",
       "scope": {
         "zh": "整篇长文从零编写：曲床的发热与散热、黄豆与小麦的物料衡算、盐水里乳酸菌与酵母的接力、颜色与温度、香气来源、氨基酸态氮与等级、酿造与酸水解、钠",
         "en": "Whole essay written from scratch: heat balance of a koji bed, the soybean and wheat mass balance, the hand-over from lactic bacteria to yeast in brine, colour against temperature, sources of aroma, amino-acid nitrogen and grades, brewed versus acid-hydrolysed, sodium"
@@ -3026,7 +3026,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-12 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "food/flavor/how-soy-sauce-gets-its-flavor/index.html",
       "originalSourceRevision": "e08f81bbda26e3e33d91f1f7fe8a04b3f4f3f6e7",
-      "previousSourceRevision": "e08f81bbda26e3e33d91f1f7fe8a04b3f4f3f6e7"
+      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b"
     },
     "how-hybrid-attention-remembers": {
       "developer": "Antigravity",
@@ -3916,7 +3916,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-where-taxes-fall-20261202",
       "kind": "original",
-      "sourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074",
+      "sourceRevision": "04844b96a869659a0a68f9056e6d6f829ba29c72",
       "scope": {
         "zh": "整篇长文从零编写：楔子：税插在买家和卖家之间；谁写在税单上不重要；损失随税率的平方增长；税收的驼峰；边际税率、平均税率与断崖；增值税：同一道楔子放在不同位置；补贴是反方向的楔子；限价：短缺、排队、质量；十年以后；对走不了的东西征税：土地；前沿在哪（2026 年 12 月）；读到税和限价的新闻时，问四件事",
         "en": "Whole essay written from scratch: The wedge: a tax sits between buyer and seller; Who is named on the tax bill does not matter; Loss grows with the square of the rate; The revenue hump; Marginal and average tax rates, and the cliff; VAT: the same wedge in different places; A subsidy is a wedge in reverse; Price caps: shortages, queues, quality; Ten years later; Taxing what cannot move: land; Where the frontier is (December 2026); Four questions for any story about tax or price caps"
@@ -3925,13 +3925,13 @@
       "path": "economics/public-finance/where-taxes-fall/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking default",
-      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c"
+      "previousSourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074"
     },
     "where-wages-come-from": {
       "developer": "Claude Code",
       "edition": "claude-code-where-wages-come-from-20261202",
       "kind": "original",
-      "sourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074",
+      "sourceRevision": "04844b96a869659a0a68f9056e6d6f829ba29c72",
       "scope": {
         "zh": "整篇长文从零编写：工资是对“多你一个人多出多少”的出价；雇主只有一家的时候：买方垄断；最低工资：同一条规定，在两种市场里效果相反；技能溢价：教育和技术的赛跑；机器替代的是任务，不是职业；替代、生产率和新任务：工资是涨是跌；瓶颈：最慢的那一环决定整体；鲍莫尔成本病：没进步的行业为什么越来越贵；劳动份额：蛋糕变大，和分到多少，是两件事；前沿在哪（2026 年 11 月）；收尾：读到“AI 将取代 X% 的工作”时，问五件事",
         "en": "Whole essay written from scratch: A wage is a bid for what one more person adds; When there is only one employer: monopsony; The minimum wage: one rule, opposite effects in two kinds of market; The skill premium: the race between education and technology; Machines replace tasks, not jobs; Displacement, productivity and new tasks: do wages rise or fall?; Bottlenecks: the slowest link sets the pace; Baumol's cost disease: why stagnant sectors get more expensive; The labour share: a bigger pie and a slice of it are different things; The frontier (November 2026); Wrap-up: when you read \"AI will replace X% of jobs\", ask five things"
@@ -3940,7 +3940,7 @@
       "path": "economics/labour/where-wages-come-from/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking default",
-      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c"
+      "previousSourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074"
     },
     "why-banks-run": {
       "developer": "Claude Code",
@@ -4231,8 +4231,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-housing-costs-so-much-20261202",
       "kind": "original",
-      "sourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
-      "previousSourceRevision": "3ed45c6799f57f82fdf5e4ec1680ca30812c272c",
+      "sourceRevision": "04844b96a869659a0a68f9056e6d6f829ba29c72",
+      "previousSourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
       "scope": {
         "zh": "整篇长文从零编写：房价是地价加造价；供给能不能跟上；买和租怎么比：使用成本与租售比；利率和信贷怎样推房价；人口与结构：需求从哪来；房子同时是住处和资产；前沿在哪（2026 年 12 月）；读一条房价新闻时问的五件事",
         "en": "Whole essay written from scratch: House price = land + construction; Can supply keep up?; Buying vs renting: user cost and the price-to-rent ratio; How interest rates and credit push house prices; Population and structure: where demand comes from; A house is both a home and an asset; Where the frontier lies (December 2026); Five questions to ask when reading a house-price story"
@@ -4246,8 +4246,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-small-choices-become-big-patterns-20261202",
       "kind": "original",
-      "sourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074",
-      "previousSourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2",
+      "sourceRevision": "04844b96a869659a0a68f9056e6d6f829ba29c72",
+      "previousSourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074",
       "scope": {
         "zh": "整篇长文从零编写：稍微偏好一点，就分成两片；多少人先做我才跟：阈值与雪崩；六个人就能连到任何人；少数节点连着大多数：枢纽从哪来；你的朋友比你朋友多；东西在网络上怎么传；前沿在哪（2026 年 12 月）：在几千万人身上做实验；收尾：看到“爆红”和“突然”，问三件事",
         "en": "Whole essay written from scratch: A slight preference is enough to split the city in two; How many must go first before I follow: thresholds and cascades; Six people to anyone; A few nodes link to most: where hubs come from; Your friends have more friends than you; How things spread on a network; Where the frontier is (December 2026): experiments on tens of millions of people; Wrap-up: when something goes viral or suddenly tips, ask three questions"
@@ -4762,7 +4762,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-cooking-times-vary-20261210",
       "kind": "original",
-      "sourceRevision": "8ba027b4abe1d93f3080127affbf7320fe6c63d9",
+      "sourceRevision": "49cb613b85826475ec329958bb6b86b85c07cd67",
       "scope": {
         "zh": "整篇长文从零编写：一块肉要煮多久",
         "en": "Whole essay written from scratch: How Long Food Takes to Cook"
@@ -4770,7 +4770,8 @@
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "food/cooking/why-cooking-times-vary/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "8ba027b4abe1d93f3080127affbf7320fe6c63d9"
     },
     "how-machines-agree": {
       "developer": "Claude Code",
@@ -5137,6 +5138,51 @@
       },
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
       "path": "history/economy/what-caused-the-great-depression/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "why-the-rich-get-richer": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-the-rich-get-richer-20261223",
+      "kind": "original",
+      "sourceRevision": "04844b96a869659a0a68f9056e6d6f829ba29c72",
+      "previousSourceRevision": "bba04e450f7cc1a4b80ae3e96a35298b671db793",
+      "scope": {
+        "zh": "整篇长文从零编写：基尼系数是什么意思？；基尼系数怎么计算？；各国的基尼系数是多少？；收入差距和财富差距是一回事吗？；光靠运气，钱也会集中吗？；资本回报：“r 大于 g”说的是什么？；工资差距和“找相似的人结婚”，各有多大作用？；父母的位置会传给孩子多少？；税和转移支付能缩小多少差距？；差距到底在不在扩大？专家还在争什么（2026）；“最富的 1% 拥有 35%”该怎么读？六个问题",
+        "en": "Whole essay written from scratch: What Does the Gini Coefficient Mean?; How Do You Calculate the Gini Coefficient?; What Is the Gini Coefficient by Country?; Is Wealth Inequality the Same as Income Inequality?; Can Luck Alone Make the Rich Richer?; Returns on Capital: What Does \"r > g\" Mean?; How Much Do Pay and Marrying Someone Similar Matter?; How Much of Their Position Do Parents Pass On?; How Much Do Taxes and Transfers Reduce Inequality?; Is Inequality Rising? What Experts Still Dispute (2026); \"The Top 1% Own 35%\": Six Questions to Ask"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "society/inequality/why-the-rich-get-richer/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "what-causes-tides": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-causes-tides-20261223",
+      "kind": "original",
+      "sourceRevision": "329170ff91d7d9b299a4e660d44022c26843910f",
+      "previousSourceRevision": "642e5392bccea91ed589f7fdd433255067c39c38",
+      "scope": {
+        "zh": "整篇长文从零编写：潮汐是什么力引起的？不是拉力，是拉力的差；背着月亮的那一面，为什么也涨潮？；为什么一天有两次涨潮，每天还晚五十分钟？；大潮和小潮有什么区别？；海里真的有两个水包吗？；为什么有的地方一天只涨一次潮？；为什么芬迪湾潮差那么大，钱塘江会有涌潮？；潮汐表是怎么算出来的？；月亮正在远离地球吗，一天会变长吗？；前沿：潮汐能，还有哪些没弄清楚？；去海边之前，怎么读潮汐表？",
+        "en": "Whole essay written from scratch: What force causes tides? Not the pull, but the difference in pull; Why is there a high tide on the side facing away from the Moon?; Why are there two high tides a day, and why 50 minutes later each day?; Spring tide vs neap tide: what is the difference?; Are there really two tidal bulges in the ocean?; Why do some places have only one high tide a day?; Why are the Bay of Fundy tides so high, and what makes a tidal bore?; How do tide tables work?; Is the Moon moving away, and are days getting longer?; Tidal energy and open questions: what is still being worked out?; How do you read a tide table before going to the beach?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "earth/astronomy/what-causes-tides/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-bread-rises": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-bread-rises-20261223",
+      "kind": "original",
+      "sourceRevision": "49cb613b85826475ec329958bb6b86b85c07cd67",
+      "previousSourceRevision": "1f466eb471b902ea6fec4b5db2183a9b153f1d9f",
+      "scope": {
+        "zh": "整篇长文从零编写：一团面从和面到出锅，经过了什么？；面筋是什么，非揉不可吗？；含水量是什么意思，该加多少水？；酵母是怎么让面团发起来的？；为什么我的面团发不起来？；酸面种和老面靠什么发？；进炉以后，面团为什么还会再胀一截？；面团是在几度变成面包的？；蒸和烤差在哪，馒头为什么没有脆皮？；还有什么没弄清，什么其实有争议？；这次失败了，怎么查原因？",
+        "en": "Whole essay written from scratch: What happens to dough on its way to the table?; What is gluten, and do you have to knead?; What does dough hydration mean, and how much water do you need?; How does yeast make bread rise?; Why is my dough not rising?; How does sourdough rise without added yeast?; What is oven spring? Why does bread jump up in the oven?; At what temperature does dough turn into bread?; Steaming or baking: why do steamed buns have no crust?; What is still unknown, and what do bakers argue about?; Why did my bread fail?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "food/cooking/how-bread-rises/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
     }

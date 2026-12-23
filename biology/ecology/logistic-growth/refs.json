@@ -3,6 +3,11 @@
  "page": "logistic-growth",
  "refs": [
   {
+   "from": "s0e",
+   "to": "how-bread-rises",
+   "anchor": "ch4"
+  },
+  {
    "from": "s2e",
    "to": "how-languages-change",
    "anchor": "ch4"
@@ -28,6 +33,15 @@
    "links": [
     {
      "from": "ch3",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-bread-rises",
+   "links": [
+    {
+     "from": "ch4",
      "to": "step2"
     }
    ]

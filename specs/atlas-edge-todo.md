@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2148 linked page pairs · 1329 covered by an atlas edge · 14 with no concept on one side · **805 to do**.
+2190 linked page pairs · 1364 covered by an atlas edge · 14 with no concept on one side · **812 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -2331,6 +2331,10 @@ anchor; a link to the page top has no anchor).
 - `why-some-countries-got-rich` → `compound-interest`
 - `why-some-countries-got-rich#ch1` → `compound-interest`
 
+## 工资是怎么定出来的，AI 会改什么 / Where Wages Come From, and What AI Changes → 基尼系数是什么意思：贫富差距是怎么拉开的 / Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer
+
+- `where-wages-come-from#ch4` → `why-the-rich-get-richer#ch7`: skill-premium-education-race → ?
+
 ## 工资是怎么定出来的，AI 会改什么 / Where Wages Come From, and What AI Changes → 聊天 AI 是怎么“写”出一句话的 / How a Chatbot Writes a Sentence
 
 - `where-wages-come-from#ch10` → `how-a-chatbot-writes#ch1`: ai-labour-evidence-frontier → tokens-bpe
@@ -2423,6 +2427,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-a-few-firms-win#ch13` → `auction-basics`
 
+## 房价为什么这么贵 / Why Housing Costs So Much → 基尼系数是什么意思：贫富差距是怎么拉开的 / Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer
+
+- `why-housing-costs-so-much#ch6` → `why-the-rich-get-richer#ch10`: housing-wealth-collateral → inequality-measurement-frontier
+
 ## 一家出事，为什么全市场一起缺钱 / Why the Whole Market Runs Short of Cash When One Firm Fails → 对未来的一个赌注，怎么可能有“公道价” / How Can a Bet on the Future Have a Fair Price?
 
 - `how-a-crisis-spreads#ch6` → `a-fair-price-for-a-bet#ch9`: ? → heston-stochastic-volatility, margin-leverage-central-clearing
@@ -2502,6 +2510,10 @@ anchor; a link to the page top has no anchor).
 ## 税和限价：写在谁头上，落在谁头上 / Where Taxes and Price Caps Really Fall → 同一批选票，不同的赢家 · 投票规则与公平 / Same Ballots, Different Winner · Voting Rules and Fairness
 
 - `where-taxes-fall#ch3` → `same-votes-different-winner#ch3`: ? → median-voter
+
+## 税和限价：写在谁头上，落在谁头上 / Where Taxes and Price Caps Really Fall → 基尼系数是什么意思：贫富差距是怎么拉开的 / Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer
+
+- `where-taxes-fall#ch5` → `why-the-rich-get-richer#ch9`: marginal-average-tax-rate → ?
 
 ## 税和限价：写在谁头上，落在谁头上 / Where Taxes and Price Caps Really Fall → 外部性与公地悲剧 · 账记在谁头上 / Externalities & the Tragedy of the Commons · Who Pays the Bill
 
@@ -3368,6 +3380,23 @@ anchor; a link to the page top has no anchor).
 ## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 
 - `why-we-go-along#ch9` → `how-we-know-what-causes-what#ch6`: ? → statistical-power-replication
+
+## 基尼系数是什么意思：贫富差距是怎么拉开的 / Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer → 房价为什么这么贵 / Why Housing Costs So Much
+
+- `why-the-rich-get-richer#ch6` → `why-housing-costs-so-much#ch2`: r-minus-g-wealth-tail → housing-supply-elasticity
+
+## 基尼系数是什么意思：贫富差距是怎么拉开的 / Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer → 工资是怎么定出来的，AI 会改什么 / Where Wages Come From, and What AI Changes
+
+- `why-the-rich-get-richer#ch7` → `where-wages-come-from#ch4`: ? → skill-premium-education-race
+
+## 基尼系数是什么意思：贫富差距是怎么拉开的 / Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer → 税和限价：写在谁头上，落在谁头上 / Where Taxes and Price Caps Really Fall
+
+- `why-the-rich-get-richer#ch9` → `where-taxes-fall#ch4`: ? → deadweight-loss-revenue-hump
+- `why-the-rich-get-richer#ch9` → `where-taxes-fall#ch5`: ? → marginal-average-tax-rate
+
+## 基尼系数是什么意思：贫富差距是怎么拉开的 / Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer → 无知之幕 · 不知道自己会是谁时，你选哪种社会 / The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be
+
+- `why-the-rich-get-richer#ch9` → `veil-of-ignorance#step1`
 
 ## 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns → 马尔可夫链 · 下一步只看现在 / Markov Chains · The Next Step Depends Only on Now
 

@@ -142,6 +142,7 @@ window.KNOWLEDGE_SUBTOPICS = {
   "society": [
     { id: "civics", name: { zh: "投票与规则", en: "Voting & Rules" } },
     { id: "networks", name: { zh: "网络与集体行为", en: "Networks & Collective Behaviour" } },
+    { id: "inequality", name: { zh: "贫富与机会", en: "Inequality and Opportunity" } },
     { id: "population", name: { zh: "人口与家庭", en: "Population & Family" } }
   ],
   "earth": [
@@ -351,6 +352,9 @@ window.KNOWLEDGE_ESSAYS = [
   "what-the-black-death-changed",
   "how-evolution-works",
   "what-caused-the-great-depression",
+  "why-the-rich-get-richer",
+  "what-causes-tides",
+  "how-bread-rises",
   "scarcity-moves"
 ];
 
@@ -2623,6 +2627,13 @@ window.KNOWLEDGE_PAGES = [
     category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/how-stars-live-and-die/", created: "2026-12-23"
   },
   {
+    slug: "what-causes-tides",
+    title: { zh: "潮汐是怎么形成的，为什么一天涨两次", en: "What Causes Tides, and Why Are There Two High Tides a Day?" },
+    desc: { zh: "月亮只在一边，海水为什么一天涨两次？从两头的引力差讲到大潮小潮、旋转的潮波、芬迪湾、钱塘江和潮汐表，配六个能动手的模型。", en: "Tides come from the difference in the Moon’s pull across the Earth. See why there are two high tides a day, spring vs neap tides, and how tide tables work." },
+    tags: [{ zh: "潮汐", en: "Tides" }, { zh: "月球", en: "The Moon" }, { zh: "海洋", en: "Oceans" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/what-causes-tides/", created: "2026-12-23"
+  },
+  {
     slug: "how-weather-is-forecast",
     title: { zh: "天气预报是怎么算出来的", en: "How Weather Is Forecast" },
     desc: { zh: "三天后的雨能报准，三十天后的为什么永远报不准？这篇从风为什么绕着低压转讲起：冷暖空气相遇怎样长出温带气旋，怎样把大气切成格子一步步往前算，怎样把上千万个观测揉进模型得到“现在”，为什么初始误差两天翻一倍、预报推不过两周，五十个成员的集合预报怎样给出“降水概率 70%”，以及台风这台热机的能量从哪来。七个可以动手的模型，最后是机器学习预报模型和传统模型的成绩对比。", en: "Rain three days out can be forecast well, so why will rain thirty days out never be? This essay starts with why wind circles a low: how cyclones grow where warm and cold air meet, how the atmosphere is cut into grid cells and stepped forward, how tens of millions of observations are blended into the model to find out what 'now' is, why initial errors double in about two days so that forecasts cannot reach past two weeks, how a fifty-member ensemble produces '70% chance of rain', and where a typhoon's heat engine gets its energy. Seven hands-on models, ending with how machine-learning forecast models score against traditional ones." },
@@ -2768,6 +2779,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一根钢梁自己都会弯，几万吨的桥怎么把重量送到地上？这篇从节点上的力平衡讲起：桁架里每根杆是拉还是压，梁为什么做成工字形，细长的柱子为什么是被压弯而不是被压碎，拱和悬索怎样让材料只受压或只受拉，桥为什么不能简单放大一倍，人群和风怎样让桥晃起来，以及安全系数和金属疲劳。九个可以动手的模型，最后是最长跨度、健康监测和近年垮塌调查的前沿。", en: "A steel beam sags under its own weight, so how does a bridge of tens of thousands of tonnes carry its load down to the ground? This essay starts from the balance of forces at a single joint: which truss members pull and which push, why beams are I-shaped, why slender columns fail by bending rather than crushing, how arches and cables keep their material only in compression or only in tension, why a bridge cannot simply be scaled up, how crowds and wind set bridges swaying, and what safety factors and metal fatigue mean. Nine hands-on models, ending with the frontier: record spans, health monitoring and recent collapse investigations." },
     tags: [{ zh: "结构力学", en: "Structural Mechanics" }, { zh: "桥梁", en: "Bridges" }, { zh: "材料与强度", en: "Strength of Materials" }, { zh: "工程安全", en: "Engineering Safety" }, { zh: "长文", en: "Long-form Essay" }],
     category: "engineering", subtopic: "structures", stage: "senior", status: "live", path: "engineering/structures/why-bridges-stand/", created: "2026-12-02"
+  },
+  {
+    slug: "how-bread-rises",
+    title: { zh: "面团是怎么变成面包和馒头的", en: "How Dough Becomes Bread" },
+    desc: { zh: "面团为什么会发起来，又为什么有时发不起来？从面筋、含水量、酵母和温度讲到老面、进炉膨胀、蒸和烤的差别，最后给出一套查失败原因的办法。", en: "Yeast makes gas and gluten holds it. How bread rises, why dough sometimes won't, what hydration and sourdough do, and how to find out why a loaf failed." },
+    tags: [{ zh: "烘焙", en: "Baking" }, { zh: "食品科学", en: "Food Science" }, { zh: "面包", en: "Bread" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/how-bread-rises/", created: "2026-12-23"
   },
   {
     slug: "why-browning-tastes-good",
@@ -3055,6 +3073,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "阿希的线段实验里三分之一的回答跟了明显错的多数；米尔格拉姆的电击实验和斯坦福监狱实验后来被翻出档案重读；旁观的人越多，每个人越不伸手；人人私下反对、又都以为别人赞成。这篇从从众的两种理由讲起，五个可以动手的模型，再看哪些经典实验站住了，最后是线上从众的前沿和让一屋子人敢说不同意见的办法。", en: "In Asch's line experiment a third of the answers followed an obviously wrong majority; Milgram's shock studies and the Stanford Prison Experiment were later reread from their archives; the more people stand by, the less each one acts; everyone privately disagrees and assumes everyone else agrees. Starting from the two reasons people conform, with five hands-on models; then which classic experiments held up, the frontier of conformity online, and how to get a room to voice disagreement." },
     tags: [{ zh: "社会心理学", en: "Social Psychology" }, { zh: "从众与服从", en: "Conformity and Obedience" }, { zh: "重复危机", en: "Replication Crisis" }, { zh: "长文", en: "Long-form Essay" }],
     category: "psychology", subtopic: "social", stage: "senior", status: "live", path: "psychology/social/why-we-go-along/", created: "2026-12-10"
+  },
+  {
+    slug: "why-the-rich-get-richer",
+    title: { zh: "基尼系数是什么意思：贫富差距是怎么拉开的", en: "Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer" },
+    desc: { zh: "基尼系数是什么意思、怎么计算、各国是多少？先用五个人的收入手算一遍，再看贫富差距怎样被运气、资本回报、工资、婚姻、遗产和税收拉开或收窄。", en: "What the Gini coefficient means, how to calculate it and its value by country, then how luck, returns, pay, marriage, inheritance and tax move inequality." },
+    tags: [{ zh: "基尼系数", en: "Gini Coefficient" }, { zh: "贫富差距", en: "Inequality" }, { zh: "财富分配", en: "Wealth Distribution" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "society", subtopic: "inequality", stage: "senior", status: "live", path: "society/inequality/why-the-rich-get-richer/", created: "2026-12-23"
   },
   {
     slug: "how-small-choices-become-big-patterns",

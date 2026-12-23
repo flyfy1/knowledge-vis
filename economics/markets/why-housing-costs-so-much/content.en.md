@@ -354,7 +354,7 @@ This is the essence of a [[how-a-crisis-spreads#ch8|credit cycle]]: in booms, co
 
 The same loop can operate on government balance sheets. This essay describes only the mechanism and does not estimate its size: as chapter 1 noted, China's local governments depend on land sales for revenue, and land can also serve as collateral for borrowing by local government financing platforms. In this mechanism, when land values are high, land-sale revenue is large, collateral is valuable and borrowing capacity is large; when land values fall, land-sale revenue shrinks, collateral loses value, and debt-service pressure rises. Chapter 7 gives the official data on the land-sale revenue side.
 
-The model is linear, with constant loop strength, and has no defaults, no bank tightening and no policy response. Real loops are often stronger on the way down: when prices fall, banks tighten loan-to-value limits and more owners rush to sell, so declines outpace rises. Regulators tighten loan-to-value caps in booms precisely to keep loop strength down. {.take}
+The model is linear, with constant loop strength, and has no defaults, no bank tightening and no policy response. Real loops are often stronger on the way down: when prices fall, banks tighten loan-to-value limits and more owners rush to sell, so declines outpace rises. Regulators tighten loan-to-value caps in booms precisely to keep loop strength down. For how house prices move the wealth gap, see [[why-the-rich-get-richer#ch10|Wealth Inequality and the Gini Coefficient, chapter 10]]. {.take}
 
 ## Where the frontier lies (December 2026) {#ch7}
 

@@ -19,7 +19,7 @@ nav0: 0 Doubling
 
 Step 0 · The Doubling Sprint {#s0k .step-kicker i18n=text}
 
-One question only: **how fast is “times two every generation”?** Start from 1 bacterium, doubling each generation. Place a mental bet: how many at generation 10? — then click “Next generation” and let the number grow itself. {#s0e .explain}
+One question only: **how fast is “times two every generation”?** Start from 1 bacterium, doubling each generation. Place a mental bet: how many at generation 10? — then click “Next generation” and let the number grow itself. Yeast in dough has no time for many doublings; see [[how-bread-rises#ch4|How Dough Becomes Bread, chapter 4]]. {#s0e .explain}
 
 ::: html step0-1
 s0next: Next generation →

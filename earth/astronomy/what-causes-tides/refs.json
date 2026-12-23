@@ -1,0 +1,157 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-causes-tides",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "gravity-orbits",
+   "anchor": "step0"
+  },
+  {
+   "from": "hero.note",
+   "to": "moon-phases",
+   "anchor": "step2"
+  },
+  {
+   "from": "hero.note",
+   "to": "day-night-rotation",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch1.p5",
+   "to": "what-is-a-black-hole",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "fourier",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "resonance",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch5.p6",
+   "to": "how-weather-is-forecast",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "resonance",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch9.p7",
+   "to": "moon-phases",
+   "anchor": "step4"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "day-night-rotation",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "gravity-orbits",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "moon-phases",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch4"
+    },
+    {
+     "from": "step4",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "what-is-a-black-hole",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "resonance",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "fourier",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "newton-laws",
+  "how-weather-is-forecast",
+  "interference",
+  "how-electricity-reaches-you"
+ ],
+ "bindings": [
+  "ch1.near",
+  "ch1.far",
+  "ch1.mg",
+  "ch1.sunpull",
+  "ch1.suntide",
+  "ch2.n10",
+  "ch2.f10",
+  "ch2.on10",
+  "ch2.of10",
+  "ch2.range",
+  "ch4.spring",
+  "ch4.neap",
+  "ch4.ratio",
+  "ch4.beat",
+  "ch4.peri",
+  "ch4.lag",
+  "ch5.need",
+  "ch5.have",
+  "ch5.depth",
+  "ch5.wh",
+  "ch6.fb",
+  "ch6.fs",
+  "ch6.fp",
+  "ch6.pm",
+  "ch6.pk",
+  "ch6.trop",
+  "ch7.quarter",
+  "ch7.green",
+  "ch7.v3",
+  "ch7.v6",
+  "ch8.b1",
+  "ch8.b5",
+  "ch8.b10",
+  "ch8.s5",
+  "ch8.p10",
+  "ch9.lod",
+  "ch9.clock",
+  "ch9.back"
+ ]
+}

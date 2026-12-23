@@ -47,6 +47,15 @@
      "to": "step0"
     }
    ]
+  },
+  {
+   "from": "why-the-rich-get-richer",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "step1"
+    }
+   ]
   }
  ],
  "related": [],
