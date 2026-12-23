@@ -1142,6 +1142,7 @@ Diversification · correlation sets the wobble
 Risk & return · the risk premium
 Stocks & bonds · ownership vs lending
 Auctions: bidding and telling the truth
+The dynastic cycle: a contested idea
 Ethical frameworks · consequences, rights, fairness and consent
 Fees & compounding · what 1% really costs
 Interest rates & bond prices · rates up, prices down
@@ -1157,6 +1158,7 @@ Five counting rules
 Vowel space · formants F1 and F2
 Zipf's law: the second is half the first
 The level-payment (annuity) formula
+The demographic-fiscal model (Turchin)
 The tempo effect: postponement lowers period fertility
 Heaps' law: the more you read, the slower new words come
 High Wages, Cheap Energy and Induced Innovation (Allen)
@@ -1171,9 +1173,11 @@ The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr)
 Phono-semantic compounds: a meaning class and a worn sound hint
 Population momentum: the people already born set the next decades
 Small-world networks and six degrees
+The shrinking tax base: heavier loads, more flight
 Why common words are short: Zipf's law of abbreviation and efficient coding
 Character frequency and coverage: a few thousand characters cover a book
 The demographic transition and why fertility falls
+Elite overproduction
 Equal-principal versus equal-payment repayment
 The Great Divergence: Britain and the Yangzi Delta
 Redundancy and entropy rate of language
@@ -1182,6 +1186,7 @@ Preferential attachment and hubs: scale-free networks
 Money growth and inflation
 Pinyin input and Unicode: guessing characters, numbering them once
 The Condorcet paradox (majority cycles)
+Diminishing returns on complexity (Tainter)
 The friendship paradox: your friends have more friends
 Who wins and loses from inflation
 Prepaying: shorten the term or lower the payment
@@ -1195,6 +1200,7 @@ Interest as the price of time
 Frontier: bits per second, bits per character
 Spreading on networks: thresholds, hubs and complex contagion
 The population frontier (December 2026)
+The frontier of research on state collapse (2026)
 Strategic voting and the Gibbard–Satterthwaite theorem
 The true annual rate: IRR and flat-fee instalments
 Arrow's impossibility theorem

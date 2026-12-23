@@ -169,7 +169,8 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "medicine", name: { zh: "药物", en: "Medicine" } }
   ],
   "history": [
-    { id: "economy", name: { zh: "经济史", en: "Economic History" } }
+    { id: "economy", name: { zh: "经济史", en: "Economic History" } },
+    { id: "states", name: { zh: "国家与王朝", en: "States and Dynasties" } }
   ],
   "childhood": [
     { id: "mind", name: { zh: "孩子的心智", en: "How Children Think and Feel" } },
@@ -340,6 +341,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-concurrent-programs-break",
   "how-data-is-found-on-disk",
   "how-perspective-works",
+  "why-dynasties-cycle",
   "scarcity-moves"
 ];
 
@@ -2817,6 +2819,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一千多年里，多出来的粮食几乎都变成了更多的人，普通人的收入原地不动；1760 年以后的英国第一次走出了这个循环。为什么是英国，为什么是那时？这篇文章从马尔萨斯陷阱和大分流的数据讲起，依次摆出几种主要解释：Allen 的高工资与廉价煤，North、Weingast 以及 Acemoglu、Robinson 的制度，Mokyr 的工业启蒙，Pomeranz 的煤与殖民地，Clark 的《告别施舍》，再拿江南做对照；然后看蒸汽机的效率怎样一点点磨出来、起步为什么那么慢、工人的日子是变好还是变坏，以及每种解释各自解释不了什么。四个可以动手的模型，七张示意图。", en: "For more than a thousand years, extra food mostly turned into extra people and ordinary incomes stayed where they were; after 1760 Britain became the first place to break out of that loop. Why Britain, and why then? Starting from the Malthusian trap and the data on the Great Divergence, this essay sets out the main explanations in turn: Allen's high wages and cheap coal, the institutions of North and Weingast and of Acemoglu and Robinson, Mokyr's Industrial Enlightenment, Pomeranz's coal and colonies, and Clark's A Farewell to Alms, with the Yangzi delta as the comparison. Then it looks at how the steam engine's efficiency was ground out step by step, why the take-off was so slow, whether workers' lives got better or worse, and what each explanation cannot explain. Four hands-on models and seven diagrams." },
     tags: [{ zh: "工业革命", en: "Industrial Revolution" }, { zh: "经济史", en: "Economic History" }, { zh: "大分流", en: "Great Divergence" }, { zh: "蒸汽机", en: "Steam Engine" }, { zh: "长文", en: "Long-form Essay" }],
     category: "history", subtopic: "economy", stage: "senior", status: "live", path: "history/economy/why-the-industrial-revolution-started-in-britain/", created: "2026-12-10"
+  },
+  {
+    slug: "why-dynasties-cycle",
+    title: { zh: "王朝为什么兴衰：“周期”是真的吗", en: "Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle" },
+    desc: { zh: "一个运转了两百年的国家，是被外面打垮的，还是自己先空了？从 64 个政权的寿命讲起，逐个检验人口与财政、土地逃税、精英过剩、复杂性、团结消退、气候瘟疫和外敌这几种解释，再认真看一遍对“王朝周期”本身的反驳。六个可以动手的模型，九张示意图。", en: "Was a two-hundred-year-old state broken from outside, or already hollow? The dynastic cycle tested against 64 regimes, money, elites, climate and war." },
+    tags: [{ zh: "中国历史", en: "Chinese History" }, { zh: "国家兴衰", en: "Rise and Fall of States" }, { zh: "王朝周期", en: "Dynastic Cycle" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "history", subtopic: "states", stage: "senior", status: "live", path: "history/states/why-dynasties-cycle/", created: "2026-12-23"
   },
   {
     slug: "how-to-read-financial-statements",

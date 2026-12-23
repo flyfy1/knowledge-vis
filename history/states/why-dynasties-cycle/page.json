@@ -1,6 +1,18 @@
 {
   "slug": "why-dynasties-cycle",
   "kind": "essay",
+  "created": "2026-12-23",
+  "category": "history",
+  "subtopic": "states",
+  "stage": "senior",
+  "status": "live",
+  "path": "history/states/why-dynasties-cycle/",
+  "tags": [
+    { "zh": "中国历史", "en": "Chinese History" },
+    { "zh": "国家兴衰", "en": "Rise and Fall of States" },
+    { "zh": "王朝周期", "en": "Dynastic Cycle" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": [
     "models.js",
@@ -8,7 +20,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261223a",
+  "version": "20261223b",
   "provenanceNote": {
     "zh": "由 Claude 于 2026-12-23 写成。史实与数字对照来源写作：部分论文读了全文或相关章节，部分只读了摘要，朝代年表等经维基百科转引，逐条见 BRIEF.md。2026-12-23 由另一个 Claude（claude-opus-5-6）独立复核并改正。",
     "en": "Written by Claude on 2026-12-23. Facts and figures were written against sources: some papers read in full or in part, some only as abstracts, and dynasty dates and similar facts by way of Wikipedia, itemised in BRIEF.md. Reviewed and corrected on 2026-12-23 by a second Claude agent (claude-opus-5-6)."

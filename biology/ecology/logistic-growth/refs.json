@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "logistic-growth",
- "refs": [],
+ "refs": [
+  {
+   "from": "s3e",
+   "to": "why-dynasties-cycle",
+   "anchor": "ch2"
+  }
+ ],
  "backlinks": [
   {
    "from": "food-web",
@@ -26,6 +32,15 @@
    "links": [
     {
      "from": "ch1",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-dynasties-cycle",
+   "links": [
+    {
+     "from": "ch2",
      "to": null
     }
    ]

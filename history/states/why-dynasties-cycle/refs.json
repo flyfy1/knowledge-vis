@@ -48,14 +48,64 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "logistic-growth",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "overfitting",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "can-a-country-go-bankrupt",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-the-industrial-revolution-started-in-britain",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "numbers-lie",
+   "links": [
+    {
+     "from": null,
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-small-choices-become-big-patterns",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
  "related": [
-  "numbers-lie",
-  "overfitting",
-  "logistic-growth",
-  "can-a-country-go-bankrupt",
   "where-taxes-fall",
-  "how-small-choices-become-big-patterns",
   "scarcity-moves",
   "how-we-know-what-causes-what"
  ],

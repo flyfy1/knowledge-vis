@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2005 linked page pairs · 1221 covered by an atlas edge · 14 with no concept on one side · **770 to do**.
+2019 linked page pairs · 1233 covered by an atlas edge · 14 with no concept on one side · **772 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -2701,6 +2701,14 @@ anchor; a link to the page top has no anchor).
 ## 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain → 热力学 · 一口气追踪能量 / Thermodynamics · Track Energy Through a Gas
 
 - `why-the-industrial-revolution-started-in-britain#ch7` → `thermodynamics#step3`: steam-engine-duty-efficiency → ?
+
+## 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle → 稀缺会搬家 / Scarcity Moves
+
+- `why-dynasties-cycle#ch6` → `scarcity-moves#c10`: ? → institutions-trust
+
+## 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `why-dynasties-cycle#ch7` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
 
 ## 指数基金还是主动基金：什么都不挑的基金为什么长期排在前面 / Index Funds vs. Active Management: Why Choosing Nothing Beats Most Managers → 一只股票值多少钱 / What a Stock Is Worth
 

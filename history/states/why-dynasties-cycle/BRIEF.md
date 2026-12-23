@@ -76,3 +76,11 @@ Verdict: READY. Verified-By: independent review by Claude Code (claude-opus-5-6)
 Corrected: ch1, which end of life is riskiest depends on the list, now shown with two more lists; ch2, the default parameters are the 2024 paper's, not the writer's, and Ming population now has named estimates; ch3, register evidence; ch4, 1691 pass rate 6.2% (154 of 2,500; the paper's text says 6.4%, its table 6.2), index peak 1840–50, and the queue result depends on its starting point; ch7, Beijing 1643 now from Ch'iu, and the Orlandi regression stated correctly; ch8, Chen's own reading and a note on the "Chinese" and "nomadic" categories; ch9 and ch10, overclaims softened. Each lab now says what is the page's own.
 
 Open: Wikipedia is still the only route for the dynasty dates, two-tax system, Hong Xiuquan, Huang Chao, Ming–Qing events, Tainter, Fairbank and Reischauer, and Rossabi. The page says so.
+
+## Status 2026-12-23 (registrar)
+
+Registered as history/states (new subtopic 国家与王朝 / States and Dynasties), stage senior. Seven edges added: logistic-growth and malthusian-trap >
+demographic-fiscal-model, demographic-fiscal-model <> deficit-primary-balance and sovereign-default-restructuring, survivorship-bias and overfitting >
+dynastic-cycle, threshold-cascade <> elite-overproduction. Left out: scarcity-moves > ch6 and how-we-know-what-causes-what > ch7, because neither chapter
+has a concept of this page to connect to; both links stay in the text. Back-links added on why-the-industrial-revolution-started-in-britain (ch1),
+logistic-growth (step 3), numbers-lie (c3), can-a-country-go-bankrupt (ch2), how-small-choices-become-big-patterns (ch2) and overfitting (step 3).

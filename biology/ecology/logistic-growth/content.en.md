@@ -90,7 +90,7 @@ nav3: 3 K the Attractor
 
 Step 3 · K the Attractor {#s3k .step-kicker i18n=text}
 
-What if the population starts overloaded (N₀ &gt; K)? Drag N₀ above K and step generations: the count falls back toward K on its own. Both directions aim at K — **K is an attractor, not a wall you crash into**. Note this is a discrete model that jumps a whole generation at a time: if N₀ is far above K, one step brakes too hard and lands below K, then N climbs back from below; start even more overloaded and that single step would compute a negative number, so N₀ is capped here. {#s3e .explain}
+What if the population starts overloaded (N₀ &gt; K)? Drag N₀ above K and step generations: the count falls back toward K on its own. Both directions aim at K — **K is an attractor, not a wall you crash into**. Note this is a discrete model that jumps a whole generation at a time: if N₀ is far above K, one step brakes too hard and lands below K, then N climbs back from below; start even more overloaded and that single step would compute a negative number, so N₀ is capped here. If the carrying capacity itself moves, say with the state of a treasury, the curve rises and then falls; see [[why-dynasties-cycle#ch2|Why Did Chinese Dynasties Rise and Fall?, chapter 2]]. {#s3e .explain}
 
 ::: html step3-1
 s3n0Lab: Starting count N₀

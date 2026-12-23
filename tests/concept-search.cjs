@@ -1168,6 +1168,15 @@ for (const [q, href] of [['RAG', 'computing/ml/what-a-frontier-model-takes/#ch10
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
 }
+// why-dynasties-cycle (2026-12-23, history/states).
+const DY = 'history/states/why-dynasties-cycle/';
+chapters.push(
+  ['王朝周期', 'dynastic cycle', DY + '#ch9'],
+  ['结构人口理论', 'structural-demographic theory', DY + '#ch2'],
+  ['土地兼并', 'tax base erosion', DY + '#ch3'],
+  ['精英过剩', 'elite overproduction', DY + '#ch4'],
+  ['泰恩特', 'tainter', DY + '#ch5'],
+);
 // how-perspective-works (2026-12-23, arts/visual).
 const PV = 'arts/visual/how-perspective-works/';
 chapters.push(

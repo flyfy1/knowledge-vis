@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1528,
-    "edges": 2703,
+    "nodes": 1534,
+    "edges": 2710,
     "trails": 14,
     "questions": 124,
-    "fragments": 321
+    "fragments": 322
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -15026,6 +15026,122 @@
       ]
     },
     {
+      "concept": "dynastic-cycle",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "dynastic-cycle",
+      "page": "overfitting",
+      "taughtBy": [
+        "overfitting"
+      ]
+    },
+    {
+      "concept": "demographic-fiscal-model",
+      "page": "logistic-growth",
+      "taughtBy": [
+        "logistic-growth"
+      ]
+    },
+    {
+      "concept": "demographic-fiscal-model",
+      "page": "can-a-country-go-bankrupt",
+      "taughtBy": [
+        "deficit-primary-balance",
+        "public-debt-holders-currency",
+        "sovereign-default-restructuring",
+        "pension-paygo-dependency",
+        "retirement-age-levers",
+        "fiscal-multiplier",
+        "public-debt-2026-frontier"
+      ]
+    },
+    {
+      "concept": "tax-base-erosion-spiral",
+      "page": "where-taxes-fall",
+      "taughtBy": [
+        "tax-incidence-elasticity-shares",
+        "deadweight-loss-revenue-hump",
+        "marginal-average-tax-rate",
+        "vat-value-added-chain",
+        "price-controls-shortage",
+        "land-tax-inelastic-base",
+        "tax-frontier-2026"
+      ]
+    },
+    {
+      "concept": "tax-base-erosion-spiral",
+      "page": "can-a-country-go-bankrupt",
+      "taughtBy": [
+        "deficit-primary-balance",
+        "public-debt-holders-currency",
+        "sovereign-default-restructuring",
+        "pension-paygo-dependency",
+        "retirement-age-levers",
+        "fiscal-multiplier",
+        "public-debt-2026-frontier"
+      ]
+    },
+    {
+      "concept": "elite-overproduction",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "diminishing-returns-complexity",
+      "page": "scarcity-moves",
+      "taughtBy": [
+        "opportunity-cost",
+        "marginal-thinking",
+        "sunk-cost",
+        "comparative-advantage",
+        "price-signal",
+        "incentives",
+        "market-failure",
+        "growth-from-ideas",
+        "spending-is-income",
+        "income-to-the-scarce",
+        "institutions-trust",
+        "ai-cheap-thinking",
+        "ai-tasks-wages",
+        "relative-prices-after-ai",
+        "ai-forecast"
+      ]
+    },
+    {
+      "concept": "state-collapse-frontier-2026",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
       "concept": "protein-hydrolysis-taste",
       "page": "enzymes",
       "taughtBy": [
@@ -17076,10 +17192,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3393936,
+  "sizeBytes": 3403860,
   "questionsBytes": 173006,
-  "combinedBytes": 3566942,
-  "indexBytes": 61366,
+  "combinedBytes": 3576866,
+  "indexBytes": 61579,
   "chunkBytes": {
     "math.nodes": 67019,
     "math.edges": 205061,
@@ -17094,13 +17210,13 @@
     "systems.edges": 118178,
     "systems.questions": 21577,
     "measurement.nodes": 46144,
-    "measurement.edges": 186417,
+    "measurement.edges": 187383,
     "measurement.questions": 30126,
     "matter.nodes": 74163,
     "matter.edges": 89624,
     "matter.questions": 7898,
     "life.nodes": 117028,
-    "life.edges": 100442,
+    "life.edges": 100881,
     "life.questions": 2806,
     "earth.nodes": 41408,
     "earth.edges": 75386,
@@ -17108,19 +17224,19 @@
     "computing.nodes": 510579,
     "computing.edges": 479109,
     "computing.questions": 2766,
-    "society.nodes": 302462,
-    "society.edges": 460612,
+    "society.nodes": 307586,
+    "society.edges": 463997,
     "society.questions": 3743,
     "tech.nodes": 53177,
     "tech.edges": 103872,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 57853,
-    "titles.en": 67752
+    "titles.zh": 58064,
+    "titles.en": 67994
   },
   "titleBytes": {
-    "zh": 57853,
-    "en": 67752
+    "zh": 58064,
+    "en": 67994
   },
-  "upfrontBytes": 129118
+  "upfrontBytes": 129573
 }
