@@ -390,6 +390,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-switching-tasks-costs",
   "how-genes-become-traits",
   "how-negotiation-works",
+  "how-gps-finds-you",
   "scarcity-moves"
 ];
 
@@ -3316,6 +3317,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "不切开身体，四种机器各靠什么得到一张里面的图？这篇从一张 X 光片讲起：骨头为什么是白的，CT 怎样从几百张“影子”算回一个断面，B 超怎样靠回声的时间量深度、靠音高的变化看血流，核磁怎样让身体里的氢核一起转动再听它们的回音、又为什么要用一次傅里叶变换才能成像，PET 怎样让病灶自己发光，以及这些检查的辐射剂量怎么用本底和坐飞机来比。六个可以动手的模型，最后是光子计数 CT、全身 PET 和便携核磁这些前沿，和读一张检查单的几个词。", en: "Without cutting the body open, what does each of these machines rely on to get a picture of the inside? Starting from a single X-ray: why bone shows up white, how CT works a cross-section back out of hundreds of shadows, how ultrasound measures depth by the timing of echoes and sees blood flow by the change in pitch, how MRI sets the body's hydrogen nuclei spinning together and listens to them, and why it takes a Fourier transform to make the picture, how PET makes a lesion light itself up, and how the radiation doses of these scans compare with natural background and with flying; six hands-on models, ending at the frontier of photon-counting CT, total-body PET and portable MRI, and a few words for reading a scan request." },
     tags: [{ zh: "医学影像", en: "Medical Imaging" }, { zh: "X 光与 CT", en: "X-ray and CT" }, { zh: "超声", en: "Ultrasound" }, { zh: "核磁共振", en: "MRI" }, { zh: "辐射剂量", en: "Radiation Dose" }, { zh: "长文", en: "Long-form Essay" }],
     category: "tech", subtopic: "medical", stage: "senior", status: "live", path: "tech/medical/how-we-see-inside-the-body/", created: "2026-12-10"
+  },
+  {
+    slug: "how-gps-finds-you",
+    title: { zh: "北斗和 GPS 的定位原理，为什么在高楼间会漂移", en: "How Does GPS Work, and Why Does It Fail Between Tall Buildings?" },
+    desc: { zh: "手机只收不发，靠信号走了多久算出自己到几颗卫星的距离。这篇讲清为什么要四颗星、误差有多大、高楼间为什么漂移、相对论到底影响多少，以及室内和隧道靠什么定位。", en: "Your phone only listens. How GPS turns signal delays into a position, why it needs 4 satellites, how accurate it is, and why it drifts between tall buildings." },
+    tags: [{ zh: "卫星导航", en: "Satellite Navigation" }, { zh: "北斗", en: "BeiDou" }, { zh: "定位", en: "Positioning" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "tech", subtopic: "networks", stage: "senior", status: "live", path: "tech/networks/how-gps-finds-you/", created: "2026-12-23"
   },
   {
     slug: "how-much-a-wire-can-carry",

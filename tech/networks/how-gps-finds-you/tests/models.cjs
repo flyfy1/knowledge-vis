@@ -88,8 +88,8 @@ const C = 299792458;
 const want = { 'ch1.alt': '20,200', 'ch1.ms0': '67', 'ch1.ms1': '86', 'ch1.v': '3.9', 'ch2.us': '6.7', 'ch3.w': '92', 'ch3.chip': '293', 'ch3.db': '20', 'ch4.h0': '1.1', 'ch4.h1': '10', 'ch4.h2': '8.4', 'ch5.r50': '2.9', 'ch5.r95': '6.0', 'ch5.d95': '7.0', 'ch5.s95': '17', 'ch5.flip': '1.2', 'ch5.flipT': '30', 'ch5.q95d': '2.9', 'ch5.q95m': '5.5', 'ch5.st95': '50', 'ch6.x': '21', 'ch6.extra': '25', 'ch7.g': '45.7', 'ch7.v': '7.2', 'ch7.net': '38.6', 'ch7.km': '11.6', 'ch7.err': '3', 'ch7.one': '8.6', 'ch7.hr': '360', 'ch7.ecc': '20', 'ch7.times': '1,300', 'ch7.lo': '4', 'ch7.hi': '10', 'ch7.move': '12', 'ch7.fill': '25', 'ch7.room': '8', 'ch8.a0': '282', 'ch8.a1': '44', 'ch8.a3': '19', 'ch10.wl': '19', 'ch10.gal': '23,200' };
 for (const k of Object.keys(want)) ok(B[k] === want[k], `prose ${k}: ${B[k]}, want ${want[k]}`);
 
-/* 10. The page never asks where the reader is, and page.json carries no status */
-{ const app = fs.readFileSync(path.join(D, 'app.js'), 'utf8'); ok(!/geolocation|fetch\(|XMLHttpRequest|sendBeacon/.test(app), 'app.js neither locates the reader nor sends anything'); ok(!('status' in JSON.parse(fs.readFileSync(path.join(D, 'page.json'), 'utf8'))), 'page.json: no status before registration'); }
+/* 10. The page never asks where the reader is, and page.json says live */
+{ const app = fs.readFileSync(path.join(D, 'app.js'), 'utf8'); ok(!/geolocation|fetch\(|XMLHttpRequest|sendBeacon/.test(app), 'app.js neither locates the reader nor sends anything'); ok(JSON.parse(fs.readFileSync(path.join(D, 'page.json'), 'utf8')).status === 'live', 'page.json: live'); }
 
 if (bad.length) { console.error(bad.map(b => 'FAIL ' + b).join('\n')); console.log(`${n - bad.length}/${n} model checks passed`); process.exit(1); }
 console.log(`${n}/${n} model checks passed`);

@@ -5428,6 +5428,21 @@
       "path": "signal/control/kalman/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+    },
+    "how-gps-finds-you": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-gps-finds-you-20261223",
+      "kind": "original",
+      "sourceRevision": "0ba2030d48577a89ff30c6eb7436537c9e824847",
+      "previousSourceRevision": "0ba2030d48577a89ff30c6eb7436537c9e824847",
+      "scope": {
+        "zh": "整篇长文从零编写：GPS 是怎么定位的？；GPS 为什么需要四颗卫星？；信号比噪声还弱，手机怎么收到？；卫星挤在一边，误差为什么会放大？；GPS 的精度到底是多少米？；高楼之间，定位为什么会漂移？；GPS 真的需要相对论吗？每天错 11 公里是怎么回事？；室内和隧道里，手机靠什么定位？；卫星知道我在哪吗？信号能被干扰或伪造吗？；北斗和 GPS 有什么不同？还能更准吗？（2026 年 12 月）；手机定位漂移怎么办？",
+        "en": "Whole essay written from scratch: How does GPS work?; Why does GPS need 4 satellites?; How does a phone hear a signal weaker than the noise?; Why do bunched satellites make the error bigger?; How accurate is GPS?; Why is GPS wrong between tall buildings?; Does GPS really need relativity? Where does \"11 km a day\" come from?; How does your phone find you indoors and in tunnels?; Can GPS satellites track you? Can GPS be jammed or faked?; How do BeiDou, Galileo and GLONASS differ from GPS, and can they get better? (December 2026); What should you do when your location is wrong?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "tech/networks/how-gps-finds-you/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

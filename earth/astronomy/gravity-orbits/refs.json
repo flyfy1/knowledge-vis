@@ -115,6 +115,15 @@
      "to": "step4"
     }
    ]
+  },
+  {
+   "from": "how-gps-finds-you",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step4"
+    }
+   ]
   }
  ],
  "related": [],

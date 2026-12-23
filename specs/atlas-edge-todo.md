@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2646 linked page pairs · 1686 covered by an atlas edge · 14 with no concept on one side · **946 to do**.
+2665 linked page pairs · 1696 covered by an atlas edge · 14 with no concept on one side · **955 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -48,6 +48,10 @@ anchor; a link to the page top has no anchor).
 ## 一堆开关是怎么学会算数的 / How a Pile of Switches Learned to Do Arithmetic → 哈希 · 把任意输入压成固定指纹 / Hashing · Squeezing Any Input Into a Fixed Fingerprint
 
 - `switches-that-compute#ch11` → `hashing`: real-processor-scale → ?
+
+## 黑洞到底是什么 / What Is a Black Hole, Really? → 北斗和 GPS 的定位原理，为什么在高楼间会漂移 / How Does GPS Work, and Why Does It Fail Between Tall Buildings?
+
+- `what-is-a-black-hole#ch6` → `how-gps-finds-you#ch7`: gravitational-time-dilation → ?
 
 ## 疫苗是怎么保护人的 / How Vaccines Protect You and the People Around You → 贝叶斯诊断 · 阳性结果说明什么？ / Bayes Diagnostics · What Does a Positive Mean?
 
@@ -794,6 +798,10 @@ anchor; a link to the page top has no anchor).
 
 - `isomers#step5` → `particles-states#step4`
 
+## 经度和纬度：怎么读、怎么写，一度有多少千米 / Latitude and Longitude: How to Read and Write Coordinates → 北斗和 GPS 的定位原理，为什么在高楼间会漂移 / How Does GPS Work, and Why Does It Fail Between Tall Buildings?
+
+- `latitude-longitude#step0` → `how-gps-finds-you#ch11`
+
 ## 磁场与洛伦兹力 · 力总是垂直于速度 / Magnetic Force · The Force Is Always Sideways to the Velocity → 动量与碰撞 · 速度不是全部 / Momentum & Collisions · Speed Is Not the Whole Story
 
 - `magnetic-force#step5` → `momentum-collision#step1`
@@ -1352,6 +1360,10 @@ anchor; a link to the page top has no anchor).
 ## 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually → 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens
 
 - `relativity#step9` → `gravitational-lensing`
+
+## 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually → 北斗和 GPS 的定位原理，为什么在高楼间会漂移 / How Does GPS Work, and Why Does It Fail Between Tall Buildings?
+
+- `relativity#step7` → `how-gps-finds-you#ch7`
 
 ## 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually → 抛体与圆周 · 一直在掉，但总掉不到地上 / Projectiles & Circular Motion · Always Falling, Never Landing
 
@@ -4113,6 +4125,30 @@ anchor; a link to the page top has no anchor).
 ## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 核反应堆怎么做到既不灭也不炸 / How a Reactor Stays Critical
 
 - `how-we-see-inside-the-body#ch8` → `how-a-reactor-stays-critical#ch1`: ? → radioactive-decay-half-life
+
+## 北斗和 GPS 的定位原理，为什么在高楼间会漂移 / How Does GPS Work, and Why Does It Fail Between Tall Buildings? → 万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走 / Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape
+
+- `how-gps-finds-you#ch1` → `gravity-orbits#step4`: ? → gravity-orbits
+
+## 北斗和 GPS 的定位原理，为什么在高楼间会漂移 / How Does GPS Work, and Why Does It Fail Between Tall Buildings? → 开普勒三定律：椭圆轨道、面积、周期公式与算例 / Kepler Orbits: Kepler’s Three Laws with Worked Examples
+
+- `how-gps-finds-you#ch1` → `kepler-orbits`
+
+## 北斗和 GPS 的定位原理，为什么在高楼间会漂移 / How Does GPS Work, and Why Does It Fail Between Tall Buildings? → 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit
+
+- `how-gps-finds-you#ch1` → `how-rockets-reach-orbit#ch7`
+
+## 北斗和 GPS 的定位原理，为什么在高楼间会漂移 / How Does GPS Work, and Why Does It Fail Between Tall Buildings? → 经度和纬度：怎么读、怎么写，一度有多少千米 / Latitude and Longitude: How to Read and Write Coordinates
+
+- `how-gps-finds-you#ch1` → `latitude-longitude#step0`
+
+## 北斗和 GPS 的定位原理，为什么在高楼间会漂移 / How Does GPS Work, and Why Does It Fail Between Tall Buildings? → 黑洞到底是什么 / What Is a Black Hole, Really?
+
+- `how-gps-finds-you#ch7` → `what-is-a-black-hole#ch6`: ? → gravitational-time-dilation
+
+## 北斗和 GPS 的定位原理，为什么在高楼间会漂移 / How Does GPS Work, and Why Does It Fail Between Tall Buildings? → 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually
+
+- `how-gps-finds-you#ch7` → `relativity`
 
 ## 一根线到底能传多少信息 / How Much a Wire Can Carry → Git 如何存下全部历史 / How Git Stores All History
 

@@ -24,7 +24,7 @@
       "id": "gps-pseudorange-clock-bias",
       "title": { "zh": "GPS 怎样定位：伪距与钟差", "en": "How GPS finds you: pseudoranges and clock bias" },
       "desc": { "zh": "手机量信号走了多久，把自己的钟差当成未知数，多用一颗卫星把它解出来。", "en": "The phone times the signals and treats its own clock error as one more unknown, solved with one extra satellite." },
-      "aliases": { "zh": ["GPS 原理", "为什么要四颗卫星", "手机怎么知道自己在哪", "伪距", "钟差", "精度因子", "DOP", "GPS 相对论修正"], "en": ["how does GPS work", "why four satellites", "pseudorange", "receiver clock bias", "dilution of precision", "GPS relativity correction", "how does my phone know where I am"] },
+      "aliases": { "zh": ["GPS 原理", "GPS 怎么定位", "为什么要四颗卫星", "手机怎么知道自己在哪", "伪距", "钟差", "精度因子", "DOP", "GPS 相对论修正"], "en": ["how does GPS work", "why four satellites", "pseudorange", "receiver clock bias", "dilution of precision", "GPS relativity correction", "how does my phone know where I am"] },
       "anchor": "#gps",
       "relatedPages": ["relativity", "gravity-orbits"]
     },

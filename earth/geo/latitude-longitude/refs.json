@@ -8,6 +8,11 @@
    "anchor": "step2"
   },
   {
+   "from": "s0e",
+   "to": "how-gps-finds-you",
+   "anchor": "ch11"
+  },
+  {
    "from": "kyp",
    "to": "seasons-orbit",
    "anchor": "step1"
@@ -57,6 +62,15 @@
     {
      "from": "ch5",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-gps-finds-you",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step0"
     }
    ]
   }

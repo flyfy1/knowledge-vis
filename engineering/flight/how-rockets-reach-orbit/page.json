@@ -21,7 +21,7 @@
     "app.js"
   ],
   "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
-  "version": "20261223b",
+  "version": "20261224a",
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成；飞行数据、发动机参数和近期事件在 2026-12-23 打开来源核对，厂家自称的数字在正文注明。模型数字由页面代码算出并有测试钉住，上升段用阿波罗 11 号飞行评估报告检验。",
     "en": "Written by Claude Code (claude-opus-5-6). Flight data, engine figures and recent events were checked against opened sources on 2026-12-23; the text says which figures are a maker's own claims. Model numbers come from the page's own code and are pinned by tests, and the ascent is checked against Apollo 11's flight evaluation report."

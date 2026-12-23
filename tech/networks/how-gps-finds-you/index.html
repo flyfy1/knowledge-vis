@@ -149,7 +149,7 @@
   @media (max-width:640px) { .pair { grid-template-columns:minmax(0,1fr); } .pair .cv { height:290px; } .cv.bar3 { height:196px; } }
 </style>
 <link rel="stylesheet" href="../../../page-provenance.css">
-<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261121a">
+<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261223d">
 </head>
 <body>
 <div class="topbar">
@@ -165,6 +165,7 @@
     <p class="sub" data-i18n-html="hero.sub">两万公里外的卫星，信号到你手里比噪声还弱，<br>手机凭什么知道你站在哪？又为什么一进高楼间就跑到马路对面？</p>
     <p class="lead" data-i18n-html="hero.lead"><strong>导航卫星不停地广播“我在哪、现在几点”。手机收到以后，看信号走了多久，乘上光速，就得到自己到这颗卫星的距离；有了四颗卫星的距离，就能同时解出三个坐标和自己那只不准的钟差了多少。</strong>整个过程手机只听不说，卫星不知道你的存在。高楼间会漂移，是因为一部分卫星被楼挡住了，另一部分信号是撞墙以后才到的，多走了几十米，手机却当成直线来算。第 1、2 章从走时推出位置，第 3 章讲怎么从噪声里捞出信号，第 4、5 章讲误差从哪来、有多大，第 6 章进城，第 7 章算清相对论那笔账，第 8 章讲室内和隧道，第 9 章讲谁能知道你在哪、信号怎样被干扰和伪造，第 10 章看北斗和前沿，第 11 章告诉你定位漂了怎么办。</p>
     <p class="note" data-i18n-html="hero.note">这篇文章是 AI 写的。GPS、北斗、伽利略和格洛纳斯的原理相同，合称卫星导航；下面多数数字取自 GPS，因为它的公开文件最细。模型里的数字由页面上的代码现场算出，哪些是我自己设的，会在用到的地方写明。页面不会读取你的位置。想先看一个更短的版本，可以读<a href="../../devices/inside-a-phone/#gps">《一部手机里的十个道理》的定位一章</a>。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-how-gps-finds-you-20261223" data-source-revision="0ba2030d48577a89ff30c6eb7436537c9e824847" data-model="claude-opus-5-6" data-thinking="thinking unavailable"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">由 Claude Code（claude-opus-5-6）写成；系统参数、精度承诺、实测数据和近期事件在 2026-12-23 打开来源核对，厂家自称的数字在正文注明。模型数字由页面代码算出并有测试钉住，解算程序用公开讲义里的七星例题检验。</span><span class="provenance-en" lang="en">Written by Claude Code (claude-opus-5-6). System parameters, promised accuracy, field measurements and recent events were checked against opened sources on 2026-12-23; the text says which figures are a maker's own claims. Model numbers come from the page's own code and are pinned by tests, and the solver is checked against a published seven-satellite example.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-6 · 思考深度：thinking unavailable</span><span class="provenance-en" lang="en">Model: claude-opus-5-6 · Thinking: thinking unavailable</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：GPS 是怎么定位的？；GPS 为什么需要四颗卫星？；信号比噪声还弱，手机怎么收到？；卫星挤在一边，误差为什么会放大？；GPS 的精度到底是多少米？；高楼之间，定位为什么会漂移？；GPS 真的需要相对论吗？每天错 11 公里是怎么回事？；室内和隧道里，手机靠什么定位？；卫星知道我在哪吗？信号能被干扰或伪造吗？；北斗和 GPS 有什么不同？还能更准吗？（2026 年 12 月）；手机定位漂移怎么办？。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: How does GPS work?; Why does GPS need 4 satellites?; How does a phone hear a signal weaker than the noise?; Why do bunched satellites make the error bigger?; How accurate is GPS?; Why is GPS wrong between tall buildings?; Does GPS really need relativity? Where does "11 km a day" come from?; How does your phone find you indoors and in tunnels?; Can GPS satellites track you? Can GPS be jammed or faked?; How do BeiDou, Galileo and GLONASS differ from GPS, and can they get better? (December 2026); What should you do when your location is wrong?.</span></p><p>claude-code-how-gps-finds-you-20261223 · <a href="https://github.com/flyfy1/knowledge-vis/commit/0ba2030d48577a89ff30c6eb7436537c9e824847"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 0ba2030d</a></p></details>
   </div>
 </header>
 
@@ -192,7 +193,7 @@
     <h2 data-i18n="ch1.title">GPS 是怎么定位的？</h2>
     <p class="law" data-i18n-html="ch1.law">卫星在信号里写明“这一刻是几点发出的”。你看收到时是几点，两者一减，乘上光速，就是距离。</p>
     <p data-i18n-html="ch1.p1">打雷时，有人会数闪电和雷声之间隔了几秒，再估算雷有多远：声音每秒约走 340 米，隔 3 秒就是一公里左右。这个办法能用，是因为你知道声音什么时候出发，闪电告诉了你。</p>
-    <p data-i18n-html="ch1.p2">导航卫星做的是同一件事，只是把“出发时刻”直接写进了信号。每颗卫星带着原子钟，不停地广播两样东西：现在几点，以及一组能算出它此刻在哪里的轨道参数。GPS 卫星离地约 20,200 公里，每秒飞约 3.9 公里（为什么是这个速度，见<a href="../../../earth/astronomy/gravity-orbits/#step4">引力与轨道</a>和<a href="../../../earth/astronomy/kepler-orbits/">轨道运动 · 椭圆、速度与凌日</a>；它们怎么上去的，见<a href="../../../engineering/flight/how-rockets-reach-orbit/#ch7">火箭原理第 7 章</a>）。卫星在头顶时，信号要走约 67 毫秒；在地平线附近时，约 86 毫秒。</p>
+    <p data-i18n-html="ch1.p2">导航卫星做的是同一件事，只是把“出发时刻”直接写进了信号。每颗卫星带着原子钟，不停地广播两样东西：现在几点，以及一组能算出它此刻在哪里的轨道参数。GPS 卫星离地约 20,200 公里，每秒飞约 3.9 公里（为什么是这个速度，见<a href="../../../earth/astronomy/gravity-orbits/#step4">引力与轨道</a>和<a href="../../../earth/astronomy/kepler-orbits/">开普勒三定律：椭圆轨道、面积、周期公式与算例</a>；它们怎么上去的，见<a href="../../../engineering/flight/how-rockets-reach-orbit/#ch7">火箭原理第 7 章</a>）。卫星在头顶时，信号要走约 67 毫秒；在地平线附近时，约 86 毫秒。</p>
     <p data-i18n-html="ch1.p3">光一微秒走 300 米，一纳秒走 30 厘米。所以想把位置定到几米，时间就得量准到一亿分之一秒左右。这是整件事最难的地方，后面几乎每一章都在和纳秒打交道。</p>
     <figure class="dia" id="dg-oneway" data-dg="oneway"><svg viewBox="0 0 360 270" role="img" data-i18n-aria="dg.oneway.aria" aria-label="上方三颗卫星，每颗有一支箭头指向下方的手机。箭头旁写着“几点发的、我在哪”。手机旁写着“自己算”，没有从手机指向卫星的箭头。"><text x="180.0" y="20.0" font-size="14" text-anchor="middle" class="c" data-i18n="dg.oneway.sat">卫星：几点了，我在哪</text><rect x="45.0" y="39.0" width="14.0" height="14.0" fill="#63c7e6" rx="2"/><rect x="27.0" y="41.0" width="15.0" height="10.0" fill="#3a4254" stroke="#63c7e6"/><rect x="62.0" y="41.0" width="15.0" height="10.0" fill="#3a4254" stroke="#63c7e6"/><rect x="173.0" y="39.0" width="14.0" height="14.0" fill="#63c7e6" rx="2"/><rect x="155.0" y="41.0" width="15.0" height="10.0" fill="#3a4254" stroke="#63c7e6"/><rect x="190.0" y="41.0" width="15.0" height="10.0" fill="#3a4254" stroke="#63c7e6"/><rect x="301.0" y="39.0" width="14.0" height="14.0" fill="#63c7e6" rx="2"/><rect x="283.0" y="41.0" width="15.0" height="10.0" fill="#3a4254" stroke="#63c7e6"/><rect x="318.0" y="41.0" width="15.0" height="10.0" fill="#3a4254" stroke="#63c7e6"/><line x1="66.0" y1="64.0" x2="155.2" y2="158.9" stroke="#63c7e6" stroke-width="2.5"/><polygon points="160.0,164.0 156.7,154.6 150.8,160.1" fill="#63c7e6"/><line x1="180.0" y1="64.0" x2="180.0" y2="153.0" stroke="#63c7e6" stroke-width="2.5"/><polygon points="180.0,160.0 184.1,150.9 175.9,150.9" fill="#63c7e6"/><line x1="294.0" y1="64.0" x2="204.8" y2="158.9" stroke="#63c7e6" stroke-width="2.5"/><polygon points="200.0,164.0 209.2,160.1 203.3,154.6" fill="#63c7e6"/><rect x="167.0" y="169.0" width="26.0" height="46.0" fill="#1a1f2b" rx="5" stroke="#e9b949" stroke-width="2.5"/><line x1="176.0" y1="209.0" x2="184.0" y2="209.0" stroke="#e9b949" stroke-width="2" /><text x="262.0" y="128.0" font-size="14" class="m" data-i18n="dg.oneway.time">约 67 毫秒</text><text x="180.0" y="238.0" font-size="14" text-anchor="middle" class="g" data-i18n="dg.oneway.phone">手机：只听，自己算</text><text x="180.0" y="260.0" font-size="14" text-anchor="middle" class="m" data-i18n="dg.oneway.none">没有往回发的信号</text><line x1="20.0" y1="218.0" x2="150.0" y2="218.0" stroke="#3a4254" stroke-width="2" /><line x1="210.0" y1="218.0" x2="340.0" y2="218.0" stroke="#3a4254" stroke-width="2" /></svg><figcaption data-i18n-html="dg.oneway.cap">图 1　信号只往一个方向走。卫星像灯塔一样广播，手机自己算位置，什么也不往回发。示意，不按比例。</figcaption></figure>
     <p data-i18n-html="ch1.p4">一颗卫星只给一个距离，也就是说，你在以它为中心的一个大球面上。两颗卫星，两个球面相交成一个圈。三颗，圈和球面交于两点，一个在地面附近，另一个远在太空，可以丢掉。看起来三颗就够了。下一章讲为什么不够。</p>
@@ -396,7 +397,7 @@
     <p data-i18n-html="ch7.p1">两件事同时在改变卫星上的钟。</p>
     <ul>
       <li data-i18n-html="ch7.k1"><strong>引力更弱，钟走得更快。</strong>在 GPS 的高度，比地面每天快约 45.7 微秒（见<a href="../../../earth/astronomy/what-is-a-black-hole/#ch6">引力时间膨胀</a>）。</li>
-      <li data-i18n-html="ch7.k2"><strong>飞得快，钟走得更慢。</strong>每秒 3.9 公里，每天慢约 7.2 微秒（见<a href="../../../variants/claude-code/relativity/">狭义相对论 · 同时性的线倾斜了</a>）。</li>
+      <li data-i18n-html="ch7.k2"><strong>飞得快，钟走得更慢。</strong>每秒 3.9 公里，每天慢约 7.2 微秒（见<a href="../../../physics/modern/relativity/">狭义相对论：时间膨胀、同时性与双生子悖论</a>）。</li>
       <li data-i18n-html="ch7.k3"><strong>地面的钟自己也在随地球转，</strong>每天慢约 0.1 微秒。</li>
     </ul>
     <p data-i18n-html="ch7.p2">45.7 − 7.2 + 0.1 = 38.6 微秒，卫星钟净快。（有的文章写 38.5 或 38，通常是没有算第三项，或者取了整。）GPS 的做法是：发射前就把钟调慢一点点。接口规范写得很明白，卫星上的基准频率不是 10.23 MHz，而是 10.2299999954326 MHz，到了轨道上，从地面看正好是 10.23。</p>
@@ -447,7 +448,7 @@
       <li data-i18n-html="ch8.s3"><strong>运动传感器。</strong>加速度计、陀螺仪和气压计知道你怎么动、上了几层楼，不靠外界信号。缺点是误差会越积越大，因为每个微小的偏差都要加上两遍，见<a href="../../devices/inside-a-phone/#accel">惯性导航为什么会漂</a>。</li>
       <li data-i18n-html="ch8.s4"><strong>地图。</strong>车在路上，不在河里。把点拉回最近的路，叫<strong>地图匹配</strong>。</li>
     </ul>
-    <p data-i18n-html="ch8.p3">把它们按各自的可信程度加权合起来，常用的办法是<a href="../../../variants/claude-code/kalman/">卡尔曼滤波</a>。下面开车进一条隧道，隧道里还堵了一下。</p>
+    <p data-i18n-html="ch8.p3">把它们按各自的可信程度加权合起来，常用的办法是<a href="../../../signal/control/kalman/">卡尔曼滤波</a>。下面开车进一条隧道，隧道里还堵了一下。</p>
   </div>
   <div class="wide"><figure class="lab" id="lab8">
   <h3 data-i18n="ch8.model.title">开进隧道</h3>
@@ -545,16 +546,21 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../../earth/astronomy/what-is-a-black-hole/">黑洞到底是什么</a>：<a href="../../../earth/astronomy/what-is-a-black-hole/#ch6">该文第 6 章</a> → <a href="#ch7">本页第 7 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../../earth/geo/latitude-longitude/">经度和纬度：怎么读、怎么写，一度有多少千米</a>：<a href="../../../earth/geo/latitude-longitude/#step0">该课第 0 步</a> → <a href="#ch11">本页第 11 章</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../../physics/electromagnetism/what-travels-through-empty-space/">信号穿过真空的时候，到底是什么在传</a>：<a href="../../../physics/electromagnetism/what-travels-through-empty-space/#ch9">该文第 9 章</a> → <a href="#ch3">本页第 3 章</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../../physics/modern/relativity/">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href="../../../physics/modern/relativity/#step7">该课第 7 步</a> → <a href="#ch7">本页第 7 章</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../../signal/control/kalman/">卡尔曼滤波原理：预测、更新与算例，一步步看懂</a>：<a href="../../../signal/control/kalman/#step0">该课第 0 步</a> → <a href="#ch8">本页第 8 章</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../../../signal/systems/convolution/">卷积 · 一步一交互</a>：<a href="../../../signal/systems/convolution/#step3">该课第 3 步</a> → <a href="#ch3">本页第 3 章</a></li>
+      <li data-i18n-html="site.bl.7"><a href="../../devices/inside-a-phone/">一部手机里的十个道理</a>：→ <a href="#ch4">本页第 4 章</a>、<a href="#ch6">本页第 6 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/convolution/">卷积 · 一步一交互</a></li>
-      <li data-i18n-html="site.rel.2"><a href="../../../physics/electromagnetism/what-travels-through-empty-space/">信号穿过真空的时候，到底是什么在传</a></li>
-      <li data-i18n-html="site.rel.3"><a href="../../../variants/claude-code/doppler-effect/">多普勒效应 · 驶近变尖，驶远变沉</a></li>
-      <li data-i18n-html="site.rel.4"><a href="../../../math/linear-algebra/how-much-is-in-a-table/">一张大表里到底有多少信息</a></li>
-      <li data-i18n-html="site.rel.5"><a href="../../../variants/claude-code/latitude-longitude/">经纬网</a></li>
-      <li data-i18n-html="site.rel.6"><a href="../../../variants/claude-code/binomial-normal/">二项分布到正态 · 钉板上长出的钟形</a></li>
-      <li data-i18n-html="site.rel.7"><a href="../../devices/inside-a-phone/">一部手机里的十个道理</a></li>
-      <li data-i18n-html="site.rel.8"><a href="../../../variants/claude-code/kalman/">卡尔曼滤波 · 在预测与测量之间称重</a></li>
+      <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/doppler-effect/">多普勒效应 · 驶近变尖，驶远变沉</a></li>
+      <li data-i18n-html="site.rel.2"><a href="../../../math/linear-algebra/how-much-is-in-a-table/">一张大表里到底有多少信息</a></li>
+      <li data-i18n-html="site.rel.3"><a href="../../../variants/claude-code/binomial-normal/">二项分布到正态 · 钉板上长出的钟形</a></li>
     </ul>
   </div>
 </section>
@@ -562,10 +568,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源</strong>（除注明外，均于 2026-12-23 打开核对）。<strong>GPS：</strong>接口规范 <em>IS-GPS-200N</em>（2022，码、功率、频率偏置、椭圆轨道修正、数据速率）；<em>GPS SPS Performance Standard</em> 第 5 版（2020，参考星座、精度承诺、PDOP、电离层模型）；gps.gov 的 <em>GPS Accuracy</em>、<em>FAQ</em> 和 <em>Timing</em> 页；美国海岸警卫队导航中心的历书（第 2450 周）。手机 4.9 米：F. van Diggelen、P. Enge，斯坦福 PNT 研讨会幻灯片（2015-11）；gps.gov 引用的是两人同年的会议论文，那篇没有打开。<strong>北斗：</strong>中国卫星导航系统管理办公室《北斗卫星导航系统公开服务性能规范》3.0 版（2021，含区域短报文）；中国新闻网（2026-07-31，在轨数量）。<strong>伽利略：</strong>《开放服务定义文件》1.3 版（2023）、《高精度服务定义文件》1.0 版（2023）；EUSPA 和欧洲 GNSS 服务中心关于电文认证的说明（2025、2026），以及后者的星座状态页。<strong>格洛纳斯：</strong>《开放服务性能标准》2.2 版（2020）。电离层公式、载波相位的精度和第二频率的码速：欧洲航天局 Navipedia。</p><p><strong>相对论：</strong>N. Ashby 与 R. A. Nelson，<em>The Global Positioning System, Relativity, and Extraterrestrial Navigation</em>（2009）；N. Ashby 在 <em>Matters of Gravity</em> 第 9 期（1997）中关于 1977 年试验卫星的叙述，以及 <em>Relativity and the Global Positioning System</em>（<em>Physics Today</em>，2002），“11 公里”出自后者。</p><p><strong>城市：</strong>L. Wang、P. D. Groves、M. K. Ziebart（<em>Journal of Navigation</em>，2015，手机阴影匹配；摘要写 54.50%，正文写 54.39%）；M. Adjrad、P. D. Groves（同刊，2018，在线发表于 2017，手机与 u-blox 接收机的均方根误差）；H.-F. Ng、G. Zhang、L.-T. Hsu（<em>NAVIGATION</em>，2021，香港手机双频）；谷歌安卓开发者博客（2020-12，厂家自己的数字）。<strong>手机：</strong>安卓开发文档 <em>Location</em>（68% 半径）、位置权限和 <em>Wi-Fi RTT</em>；苹果《关于隐私与定位服务》和照片位置信息的说明；谷歌关于 IP 地址与位置的说明；欧洲紧急号码协会关于自动发送位置的说明；Waze 关于隧道信标的说明。</p><p><strong>干扰和欺骗：</strong>美国联邦通信委员会 FCC 13-106（2013）；D. Goward，<em>The Maritime Executive</em>（2017-07-11）；欧洲航空安全局与国际航协新闻稿（2025-06-18）；欧洲航空安全局与 EUROCONTROL 新闻稿（2026-03）。<strong>低轨导航：</strong>欧洲航天局 <em>Celeste</em> 新闻（2026-04）。<strong>坐标系：</strong>高德开放平台《坐标转换》文档；GB 20263 修订征求意见稿及编制说明（2025，第三方网站上的副本）；《测绘地理信息管理工作国家秘密目录》（自然资发〔2020〕95 号）。2006 年版原文没有打开，也没有查到修订版已经发布。</p><p><strong>模型。</strong>第 2 章：两个圆方程相减，再逐个试钟差。第 3 章：按接口规范生成的真实 GPS 民用码，加高斯噪声做循环相关。第 4、5 章：线性化最小二乘的协方差；圆形正态分布的百分位。第 6 章：平行光线加镜面反射，再解四元最小二乘。第 7 章：SPS 标准的 24 星参考排布，完整的非线性解算。第 8 章：每个方向两个状态的卡尔曼滤波。解算程序用 J. Raquet 2012 年讲义里一组七颗卫星的真实例题核对过，三次迭代的结果都对得上。</p><p>由 Claude Code（claude-opus-5-6）撰写。只为理解原理，不能用于航行、飞行、测绘或救援。</p></div></footer>
 
-<script src="models.js?v=20261223a"></script>
-<script src="copy.zh.js?v=20261223a"></script>
-<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
-<script src="app.js?v=20261223a"></script>
-<script defer src="../../../site-nav.js?v=sn-20261121a"></script>
+<script src="models.js?v=20261223b"></script>
+<script src="copy.zh.js?v=20261223b"></script>
+<script src="copy.en.js?v=20261223b" onerror="void 0"></script>
+<script src="app.js?v=20261223b"></script>
+<script defer src="../../../site-nav.js?v=sn-20261223d"></script>
 </body>
 </html>

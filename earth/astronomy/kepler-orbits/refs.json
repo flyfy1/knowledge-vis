@@ -56,6 +56,15 @@
      "to": "step2"
     }
    ]
+  },
+  {
+   "from": "how-gps-finds-you",
+   "links": [
+    {
+     "from": "ch1",
+     "to": null
+    }
+   ]
   }
  ],
  "related": [],

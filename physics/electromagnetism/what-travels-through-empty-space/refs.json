@@ -143,6 +143,11 @@
    "anchor": "radio"
   },
   {
+   "from": "ch9.limit",
+   "to": "how-gps-finds-you",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch10.p2",
    "to": "reflection-refraction",
    "anchor": null
@@ -288,6 +293,15 @@
     {
      "from": "ch1",
      "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-gps-finds-you",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch9"
     }
    ]
   },

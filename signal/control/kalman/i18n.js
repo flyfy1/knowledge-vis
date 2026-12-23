@@ -30,7 +30,7 @@ const STR = {
     x0p1: "<strong>卡尔曼滤波</strong>是一种边测边算的估计方法。每一步做两件事：先用运动模型<strong>预测</strong>下一刻的状态，再用新测量值<strong>更新</strong>它。两者各占多少，由各自的误差大小决定，这个比例叫<strong>卡尔曼增益 K</strong>。",
     x0p2: "<strong>算例：</strong> 预测 10.0 米（误差 σₚ = 1.0 米），激光测得 11.2 米（误差 σᵣ = 0.6 米）。K = 1.0² ÷ (1.0² + 0.6²) = 1 ÷ 1.36 ≈ <strong>0.735</strong>，估计 = 10.0 + 0.735 × (11.2 − 10.0) ≈ <strong>10.88 米</strong>，误差降到 √(0.265 × 1.0²) ≈ <strong>0.51 米</strong>，比两份报告都小。",
     x0h3: "为什么 K 是最好的权重",
-    s0e: "两份互相独立、各有误差的位置消息，按什么比例混合，合成的估计误差最小？用<strong>标准差 σ</strong>描述误差的典型大小（单位 m）：预测的 σ 记 σₚ，测量的 σ 记 σᵣ；它们的平方叫<strong>方差</strong>，预测方差记 P = σₚ²，测量方差记 R = σᵣ²。混合规则是 估计 = (1 − w)·预测 + w·测量，w 是给测量的权重。两份误差独立时，估计的方差是 <strong>(1 − w)²P + w²R</strong>。它在 <strong>w = K = P / (P + R)</strong> 处最小——这就是<strong>卡尔曼增益</strong> K：谁的方差小，谁拿到的权重就大。",
+    s0e: "两份互相独立、各有误差的位置消息，按什么比例混合，合成的估计误差最小？用<strong>标准差 σ</strong>描述误差的典型大小（单位 m）：预测的 σ 记 σₚ，测量的 σ 记 σᵣ；它们的平方叫<strong>方差</strong>，预测方差记 P = σₚ²，测量方差记 R = σᵣ²。混合规则是 估计 = (1 − w)·预测 + w·测量，w 是给测量的权重。两份误差独立时，估计的方差是 <strong>(1 − w)²P + w²R</strong>。它在 <strong>w = K = P / (P + R)</strong> 处最小——这就是<strong>卡尔曼增益</strong> K：谁的方差小，谁拿到的权重就大。进了隧道、收不到卫星时怎么办，见<a href=\"../../../tech/networks/how-gps-finds-you/#ch8\">《北斗和 GPS 的定位原理》第 8 章</a>。",
     s0t: "预测说 10.0 m，测量说 11.2 m，该取哪个数？",
     s0lgP: "预测 10.0 m ± σₚ",
     s0lgZ: "测量 11.2 m ± σᵣ",
@@ -182,7 +182,8 @@ const STR = {
     "site.bl.3": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.4": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>：<a href=\"../../../probability/inference/bayes-updating/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.5": "<a href=\"../inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>：<a href=\"../inverted-pendulum/#step6\">该课第 6 步</a> → <a href=\"#step6\">本页第 6 步</a>",
-    "site.bl.6": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.6": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.7": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch8\">该文第 8 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -213,7 +214,7 @@ const STR = {
     x0p1: "A <strong>Kalman filter</strong> estimates something as the readings come in. Each step does two things: <strong>predict</strong> the next state with a model of the motion, then <strong>update</strong> it with the new measurement. How much each counts depends on how uncertain it is, and that share is the <strong>Kalman gain K</strong>.",
     x0p2: "<strong>Worked example:</strong> the prediction is 10.0 m (error σₚ = 1.0 m) and the laser reads 11.2 m (error σᵣ = 0.6 m). K = 1.0² ÷ (1.0² + 0.6²) = 1 ÷ 1.36 ≈ <strong>0.735</strong>, so the estimate is 10.0 + 0.735 × (11.2 − 10.0) ≈ <strong>10.88 m</strong>. Its error falls to √(0.265 × 1.0²) ≈ <strong>0.51 m</strong>, smaller than either report’s.",
     x0h3: "Why K is the best weight",
-    s0e: "Two independent position reports, each with its own error. In what proportion should you mix them so that the blend is as accurate as possible? Describe the typical size of an error by its <strong>standard deviation σ</strong> (in metres): σₚ for the prediction, σᵣ for the measurement. Their squares are <strong>variances</strong>: P = σₚ² for the prediction, R = σᵣ² for the measurement. The blend is estimate = (1 − w)·prediction + w·measurement, where w is the weight on the measurement. With independent errors, the blend has variance <strong>(1 − w)²P + w²R</strong>. That is smallest at <strong>w = K = P / (P + R)</strong>, and this K is the <strong>Kalman gain</strong>: whichever report has the smaller variance gets the bigger say.",
+    s0e: "Two independent position reports, each with its own error. In what proportion should you mix them so that the blend is as accurate as possible? Describe the typical size of an error by its <strong>standard deviation σ</strong> (in metres): σₚ for the prediction, σᵣ for the measurement. Their squares are <strong>variances</strong>: P = σₚ² for the prediction, R = σᵣ² for the measurement. The blend is estimate = (1 − w)·prediction + w·measurement, where w is the weight on the measurement. With independent errors, the blend has variance <strong>(1 − w)²P + w²R</strong>. That is smallest at <strong>w = K = P / (P + R)</strong>, and this K is the <strong>Kalman gain</strong>: whichever report has the smaller variance gets the bigger say. For what happens in a tunnel, with no satellites in reach, see <a href=\"../../../tech/networks/how-gps-finds-you/#ch8\">How Does GPS Work, chapter 8</a>.",
     s0t: "The prediction says 10.0 m, the laser says 11.2 m. Which number do you use?",
     s0lgP: "Prediction 10.0 m ± σₚ",
     s0lgZ: "Measurement 11.2 m ± σᵣ",
@@ -365,7 +366,8 @@ const STR = {
     "site.bl.3": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">How Much Is Really in a Big Table?</a>: <a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.4": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>: <a href=\"../../../probability/inference/bayes-updating/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.5": "<a href=\"../inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>: <a href=\"../inverted-pendulum/#step6\">its step 6</a> → <a href=\"#step6\">this page step 6</a>",
-    "site.bl.6": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.6": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.7": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch8\">its chapter 8</a>"
   }
 };
 let currentLang = 'en';

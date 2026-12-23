@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1790,
-    "edges": 3124,
+    "nodes": 1797,
+    "edges": 3137,
     "trails": 14,
     "questions": 124,
-    "fragments": 359
+    "fragments": 360
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -4639,6 +4639,157 @@
         "storage-interface-layer-map",
         "ssd-vs-hdd-latency-bandwidth",
         "storage-frontier-2026"
+      ]
+    },
+    {
+      "concept": "spread-spectrum-correlation",
+      "page": "convolution",
+      "taughtBy": [
+        "convolution"
+      ]
+    },
+    {
+      "concept": "spread-spectrum-correlation",
+      "page": "what-travels-through-empty-space",
+      "taughtBy": [
+        "em-field-as-real-thing",
+        "maxwell-equations-integral",
+        "em-wave-equation",
+        "refractive-index-fresnel",
+        "radiation-accelerating-charge",
+        "poynting-inverse-square-pressure",
+        "em-spectrum-photon-energy",
+        "atmospheric-windows",
+        "friis-link-budget",
+        "optical-fibre-loss-1550",
+        "diffraction-limit-rayleigh",
+        "em-frontier-2026"
+      ]
+    },
+    {
+      "concept": "spread-spectrum-correlation",
+      "page": "doppler-effect",
+      "taughtBy": [
+        "doppler-effect"
+      ]
+    },
+    {
+      "concept": "satellite-geometry-dilution",
+      "page": "how-much-is-in-a-table",
+      "taughtBy": [
+        "svd-geometry",
+        "low-rank-approximation",
+        "pca-principal-components",
+        "least-squares-pseudoinverse",
+        "matrix-factorisation-completion",
+        "random-matrix-noise-floor",
+        "low-rank-frontier"
+      ]
+    },
+    {
+      "concept": "satellite-geometry-dilution",
+      "page": "latitude-longitude",
+      "taughtBy": [
+        "latitude-longitude"
+      ]
+    },
+    {
+      "concept": "ionospheric-delay-correction",
+      "page": "what-travels-through-empty-space",
+      "taughtBy": [
+        "em-field-as-real-thing",
+        "maxwell-equations-integral",
+        "em-wave-equation",
+        "refractive-index-fresnel",
+        "radiation-accelerating-charge",
+        "poynting-inverse-square-pressure",
+        "em-spectrum-photon-energy",
+        "atmospheric-windows",
+        "friis-link-budget",
+        "optical-fibre-loss-1550",
+        "diffraction-limit-rayleigh",
+        "em-frontier-2026"
+      ]
+    },
+    {
+      "concept": "ionospheric-delay-correction",
+      "page": "binomial-normal",
+      "taughtBy": [
+        "binomial-normal"
+      ]
+    },
+    {
+      "concept": "multipath-urban-canyon",
+      "page": "inside-a-phone",
+      "taughtBy": [
+        "gps-pseudorange-clock-bias",
+        "accelerometer-proof-mass",
+        "dead-reckoning-drift",
+        "capacitive-touch-interpolation",
+        "shot-noise-frame-stacking",
+        "metamerism-rgb-subpixels",
+        "predictive-compression-entropy",
+        "path-loss-shannon-capacity",
+        "hamming-code",
+        "handover-hysteresis",
+        "battery-internal-resistance",
+        "measurement-signal-noise-method"
+      ]
+    },
+    {
+      "concept": "carrier-phase-rtk",
+      "page": "how-much-is-in-a-table",
+      "taughtBy": [
+        "svd-geometry",
+        "low-rank-approximation",
+        "pca-principal-components",
+        "least-squares-pseudoinverse",
+        "matrix-factorisation-completion",
+        "random-matrix-noise-floor",
+        "low-rank-frontier"
+      ]
+    },
+    {
+      "concept": "indoor-positioning-fusion",
+      "page": "kalman",
+      "taughtBy": [
+        "kalman"
+      ]
+    },
+    {
+      "concept": "indoor-positioning-fusion",
+      "page": "inside-a-phone",
+      "taughtBy": [
+        "gps-pseudorange-clock-bias",
+        "accelerometer-proof-mass",
+        "dead-reckoning-drift",
+        "capacitive-touch-interpolation",
+        "shot-noise-frame-stacking",
+        "metamerism-rgb-subpixels",
+        "predictive-compression-entropy",
+        "path-loss-shannon-capacity",
+        "hamming-code",
+        "handover-hysteresis",
+        "battery-internal-resistance",
+        "measurement-signal-noise-method"
+      ]
+    },
+    {
+      "concept": "satellite-navigation-frontier",
+      "page": "what-travels-through-empty-space",
+      "taughtBy": [
+        "em-field-as-real-thing",
+        "maxwell-equations-integral",
+        "em-wave-equation",
+        "refractive-index-fresnel",
+        "radiation-accelerating-charge",
+        "poynting-inverse-square-pressure",
+        "em-spectrum-photon-energy",
+        "atmospheric-windows",
+        "friis-link-budget",
+        "optical-fibre-loss-1550",
+        "diffraction-limit-rayleigh",
+        "em-frontier-2026"
       ]
     },
     {
@@ -21710,25 +21861,25 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3868635,
+  "sizeBytes": 3881970,
   "questionsBytes": 173006,
-  "combinedBytes": 4041641,
-  "indexBytes": 71660,
+  "combinedBytes": 4054976,
+  "indexBytes": 71935,
   "chunkBytes": {
     "math.nodes": 72088,
-    "math.edges": 213918,
+    "math.edges": 214436,
     "math.questions": 36438,
     "waves.nodes": 80533,
-    "waves.edges": 173713,
+    "waves.edges": 174640,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
     "circuits.edges": 90862,
     "circuits.questions": 12351,
     "systems.nodes": 45956,
-    "systems.edges": 137816,
+    "systems.edges": 138299,
     "systems.questions": 21577,
     "measurement.nodes": 61837,
-    "measurement.edges": 238880,
+    "measurement.edges": 239339,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 99092,
@@ -21737,7 +21888,7 @@
     "life.edges": 158466,
     "life.questions": 2806,
     "earth.nodes": 64364,
-    "earth.edges": 102971,
+    "earth.edges": 103501,
     "earth.questions": 6822,
     "computing.nodes": 515751,
     "computing.edges": 489252,
@@ -21745,8 +21896,8 @@
     "society.nodes": 366779,
     "society.edges": 523034,
     "society.questions": 3743,
-    "tech.nodes": 69799,
-    "tech.edges": 122808,
+    "tech.nodes": 74880,
+    "tech.edges": 129067,
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3036,
@@ -21759,7 +21910,7 @@
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
     "titles.zh.society": 15929,
-    "titles.zh.tech": 3408,
+    "titles.zh.tech": 3602,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
     "titles.en.circuits": 1871,
@@ -21770,7 +21921,7 @@
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
     "titles.en.society": 18632,
-    "titles.en.tech": 4035
+    "titles.en.tech": 4306
   },
   "titleBytes": {
     "titles.zh.math": 3036,
@@ -21783,7 +21934,7 @@
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
     "titles.zh.society": 15929,
-    "titles.zh.tech": 3408,
+    "titles.zh.tech": 3602,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
     "titles.en.circuits": 1871,
@@ -21794,11 +21945,11 @@
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
     "titles.en.society": 18632,
-    "titles.en.tech": 4035
+    "titles.en.tech": 4306
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 99115
+  "upfrontBytes": 99390
 }

@@ -1467,6 +1467,16 @@ chapters.push(
   ['双赢谈判', 'integrative negotiation', DEAL + '#ch6'],
   ['谈判破裂原因', 'why negotiations fail', DEAL + '#ch7'],
 );
+// how-gps-finds-you (2026-12-23, tech/networks).
+const GPS = 'tech/networks/how-gps-finds-you/';
+chapters.push(
+  ['扩频通信', 'how GPS signals are received below noise', GPS + '#ch3'],
+  ['手机海拔为什么不准', 'why is GPS altitude inaccurate', GPS + '#ch4'],
+  ['GPS 精度', 'how accurate is GPS', GPS + '#ch5'],
+  ['城市峡谷', 'urban canyon', GPS + '#ch6'],
+  ['室内定位', 'indoor positioning', GPS + '#ch8'],
+  ['载波相位', 'carrier phase', GPS + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

@@ -90,6 +90,15 @@
      "to": "step0"
     }
    ]
+  },
+  {
+   "from": "how-gps-finds-you",
+   "links": [
+    {
+     "from": "ch7",
+     "to": null
+    }
+   ]
   }
  ],
  "related": [],

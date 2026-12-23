@@ -70,7 +70,7 @@ const STR = {
     s3t: "滑动着求重叠面积",
     nav3: "3 重叠面积",
     s3k: "第 3 步 · 连续版",
-    s3e: "把序列换成连续的脉冲，同一套动作变成：让一个脉冲滑过另一个，<strong>重叠部分的面积</strong>就是该位移下的输出。拖动位移 τ，看下方输出曲线如何被逐点「长」出来。矩形 × 矩形会卷出一个<strong>三角形</strong>：底宽 = 两个脉冲宽度之和，峰值 = 完全重合时的重叠面积。",
+    s3e: "把序列换成连续的脉冲，同一套动作变成：让一个脉冲滑过另一个，<strong>重叠部分的面积</strong>就是该位移下的输出。拖动位移 τ，看下方输出曲线如何被逐点「长」出来。矩形 × 矩形会卷出一个<strong>三角形</strong>：底宽 = 两个脉冲宽度之和，峰值 = 完全重合时的重叠面积。手机找卫星信号，也是这样一边滑动一边相乘再累加，见<a href=\"../../../tech/networks/how-gps-finds-you/#ch3\">《北斗和 GPS 的定位原理》第 3 章</a>。",
     s3shift: "位移 τ",
     s3rr: "矩形 × 矩形",
     s3rt: "矩形 × 三角",
@@ -156,7 +156,8 @@ const STR = {
     "site.bl.10": "<a href=\"../../transforms/wavelets/\">小波 · 让窗口随频率伸缩</a>：<a href=\"../../transforms/wavelets/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.11": "<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/\">智能手表准吗：心率、血压、睡眠和卡路里是怎么测的</a>：<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch11\">该文第 11 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.12": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.13": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.13": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.14": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch3\">该文第 3 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     docTitle: "Convolution · One Interaction at a Time",
@@ -220,7 +221,7 @@ const STR = {
     s3t: "Slide, and measure the overlap",
     nav3: "3 Overlap area",
     s3k: "Step 3 · The continuous version",
-    s3e: "Swap the sequences for continuous pulses and the same moves become: slide one pulse across the other — <strong>the area of overlap</strong> is the output at that shift. Drag the shift τ and watch the output curve below grow point by point. Rectangle × rectangle convolves into a <strong>triangle</strong>: its base is the sum of the two widths, its peak the overlap area at perfect alignment.",
+    s3e: "Swap the sequences for continuous pulses and the same moves become: slide one pulse across the other — <strong>the area of overlap</strong> is the output at that shift. Drag the shift τ and watch the output curve below grow point by point. Rectangle × rectangle convolves into a <strong>triangle</strong>: its base is the sum of the two widths, its peak the overlap area at perfect alignment. A phone finds a satellite signal in much the same way, by sliding, multiplying and adding up; see <a href=\"../../../tech/networks/how-gps-finds-you/#ch3\">How Does GPS Work, chapter 3</a>.",
     s3shift: "Shift τ",
     s3rr: "Rect × Rect",
     s3rt: "Rect × Triangle",
@@ -306,7 +307,8 @@ const STR = {
     "site.bl.10": "<a href=\"../../transforms/wavelets/\">Wavelets · Windows That Stretch With Frequency</a>: <a href=\"../../transforms/wavelets/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.11": "<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/\">How Accurate Are Smartwatches? What They Measure and What They Guess</a>: <a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch11\">its chapter 11</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.12": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: <a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.13": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.13": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.14": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch3\">its chapter 3</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 
