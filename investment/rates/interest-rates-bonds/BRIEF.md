@@ -27,3 +27,14 @@ Not borrowed: the present-value bars and strip (step 2 and the worked example), 
 
 Corrected: yield to maturity was described as the average yearly return from holding to the end. That is only true if every coupon is reinvested at the same rate, so it is now defined as the rate that makes the payments worth the price. The comparison bond is now said to be equally safe and of the same length, without which there is no single market price.
 Recomputed with a separate bisection: yields along the asking-price curve, 73.60 down against 81.11 up.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+| Loss or fault | Now |
+|---|---|
+| Duration as a balance point; what duration is | restored at the end of step 4, with the straight-line estimate beside the exact change |
+| Setting your own bond, a bar for each payment's present value | the same lab: coupon rate, years, rate; outline for the amount, filled for its value today |
+| New rates below the coupon in step 3 | restored: 1 to 10%, asking price up to 1,240 |
+| Where the discount comes from | restored in the readout of step 3 |
+| Bond, principal, coupon and maturity not explained | explained in step 0 |
+| Quiz on whether prices rise as much as they fall | restored under the duration lab |

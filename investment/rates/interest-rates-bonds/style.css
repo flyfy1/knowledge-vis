@@ -26,3 +26,4 @@ button.active{border-color:var(--selected);background:#4c3423}
 .calc{color:#c9d4e2;font-size:16px;margin:10px 0 18px;padding-left:1.4em}
 .calc li{margin:4px 0}
 @media(max-width:520px){.cmp{font-size:13px;table-layout:fixed;overflow-wrap:break-word}.cmp th,.cmp td{padding:6px 5px}}
+.quiz{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:18px 0}.quiz-prompt{margin:0 0 10px}.quiz-options{display:grid;gap:8px}.quiz-options label{display:flex;gap:10px;align-items:baseline;cursor:pointer}.quiz-feedback{margin:10px 0 0;min-height:1.5em}
