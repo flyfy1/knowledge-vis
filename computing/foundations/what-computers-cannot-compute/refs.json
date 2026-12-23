@@ -38,7 +38,17 @@
    "anchor": "ch8"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "from-truth-tables-to-an-alu",
+   "links": [
+    {
+     "from": "ch10",
+     "to": null
+    }
+   ]
+  }
+ ],
  "related": [
   "switches-that-compute",
   "recursion-divide"

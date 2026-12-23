@@ -27,3 +27,10 @@ Links in: photosynthesis#step5, climate-energy#step2.
 
 ## 2026-12-23 independent review (Claude Code, claude-opus-5-6; a different session from the rewrite)
 All worked numbers recomputed with app.js and confirmed; no wrong claim found. Fixed on the canvases: dark text on the dark sea, deep-ocean and fossil boxes was close to unreadable; the deep-ocean arrows ran over its label; steps 4 and 5 quote ppm but their axes had no numbers.
+
+## 2026-12-23 Claude edition merged and retired (Claude Code, claude-opus-5-6; self-check only)
+- Owner decision of 2026-12-23: this page is the main edition; `variants/claude-code/carbon-cycle/` is now a redirect here (specs/claude-code-editions.md).
+- Borrowed: the "marked atoms against extra carbon" chart (step 4), rebuilt on this page's own model; why the ocean's uptake is limited, with the buffer factor (step 3); what holding CO2 at a level demands of emissions (a new question).
+- `tests/core.cjs` recomputes every number quoted: 17% of marked atoms and 66% of the excess after 10 years, 6% and 33% after 100; 450 ppm reached in year 72, then 6.2, 3.2 and 2.4 GtC a year.
+- Editions differed on residence times: air 2.8 years here and 3.4 there, deep ocean about 617 and nearly 400. Both divide the same stocks by rounded flows; the old edition used 113 for photosynthesis, 60 for sea-surface exchange and 100 for surface–deep mixing where this page uses 120, 90 and 60, all within the spread of published estimates. The figures here are kept, since they follow from the flows shown on the page, and the text says only "a few years" and "centuries".
+- Not borrowed: the old edition's sliders for the buffer factor and the fertilisation coefficient; they test the model more than they explain the cycle.

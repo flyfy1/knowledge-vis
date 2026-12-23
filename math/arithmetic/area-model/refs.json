@@ -1,8 +1,23 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "area-model",
- "refs": [],
+ "refs": [
+  {
+   "from": "s3e",
+   "to": "from-truth-tables-to-an-alu",
+   "anchor": "ch6"
+  }
+ ],
  "backlinks": [
+  {
+   "from": "from-truth-tables-to-an-alu",
+   "links": [
+    {
+     "from": "ch6",
+     "to": null
+    }
+   ]
+  },
   {
    "from": "inverse-proportion",
    "links": [

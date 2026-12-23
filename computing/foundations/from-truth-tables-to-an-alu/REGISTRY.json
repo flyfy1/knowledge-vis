@@ -1,0 +1,232 @@
+{
+  "slug": "from-truth-tables-to-an-alu",
+  "path": "computing/foundations/from-truth-tables-to-an-alu/",
+  "category": "computing",
+  "subtopic": "foundations",
+  "stage": "senior",
+  "title": {
+    "zh": "从一张真值表到一台运算器",
+    "en": "How an ALU Works: From a Truth Table to an Arithmetic Unit"
+  },
+  "desc": {
+    "zh": "ALU 是怎么搭出来的？从布尔代数和德摩根律开始，把任意一张真值表变成电路，用卡诺图化简，用超前进位让加法变快，最后拼出一台 8 位运算器。五个可以动手的模型，每个门数都由页面算出。",
+    "en": "How does an ALU work? Turn any truth table into logic gates, shrink it with a Karnaugh map, speed up the carry, and build an 8-bit ALU you can test."
+  },
+  "tags": [
+    {
+      "zh": "ALU",
+      "en": "ALU"
+    },
+    {
+      "zh": "数字电路",
+      "en": "Digital Logic"
+    },
+    {
+      "zh": "计算的基本原理",
+      "en": "Computing from First Principles"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "boolean-identities-de-morgan",
+      "title": {
+        "zh": "布尔恒等式与德摩根律",
+        "en": "Boolean identities and De Morgan's laws"
+      },
+      "desc": {
+        "zh": "只有 0 和 1 的算术里，任何规律都能把所有情况试一遍来证明。德摩根律：把“与”整个取反，等于每一项取反再“或”；反过来也一样。",
+        "en": "With only 0 and 1, any identity can be proved by trying every case. De Morgan: negating an AND is the same as negating each part and ORing them, and the other way round."
+      },
+      "anchor": "#ch1",
+      "aliases": {
+        "zh": [
+          "德摩根律",
+          "德摩根定律",
+          "布尔恒等式",
+          "否定并且变或者",
+          "吸收律"
+        ],
+        "en": [
+          "De Morgan",
+          "De Morgan's laws",
+          "De Morgan's theorem",
+          "Boolean identities",
+          "negate an AND",
+          "absorption law"
+        ]
+      }
+    },
+    {
+      "id": "sum-of-products",
+      "title": {
+        "zh": "积之和：任何真值表都能变成电路",
+        "en": "Sum of products: any truth table becomes a circuit"
+      },
+      "desc": {
+        "zh": "输出为 1 的每一行写一个只认这一行的“与”，再全部“或”起来。这个配方对任何一张真值表都成立，所以与、或、非足以做出一切没有记忆的电路。",
+        "en": "Write one AND for each row whose output is 1, then OR them all. The recipe works for every truth table, so AND, OR and NOT are enough for any circuit without memory."
+      },
+      "anchor": "#ch2",
+      "aliases": {
+        "zh": [
+          "积之和",
+          "组合逻辑",
+          "组合电路",
+          "真值表怎么变成电路",
+          "最小项"
+        ],
+        "en": [
+          "sum of products",
+          "combinational logic",
+          "truth table to circuit",
+          "minterm",
+          "SOP form"
+        ]
+      }
+    },
+    {
+      "id": "karnaugh-map-minimisation",
+      "title": {
+        "zh": "卡诺图：把相邻的 1 圈在一起",
+        "en": "Karnaugh maps: circling neighbouring 1s"
+      },
+      "desc": {
+        "zh": "把真值表折成行列按 00、01、11、10 排列的方格，相邻两格只差一个输入，圈在一起就能省掉它。用最少、最大的圈盖住所有的 1，得到最省的两层电路；不会出现的情况可以当作无关项。",
+        "en": "Fold the truth table into a grid ordered 00, 01, 11, 10, so that neighbours differ in one input and a group drops it. The cheapest cover of all the 1s is the best two-layer circuit; cases that never occur are don't-cares."
+      },
+      "anchor": "#ch3",
+      "aliases": {
+        "zh": [
+          "卡诺图",
+          "逻辑化简",
+          "无关项",
+          "奎因-麦克拉斯基",
+          "格雷码排列"
+        ],
+        "en": [
+          "Karnaugh map",
+          "K-map",
+          "logic minimisation",
+          "logic minimization",
+          "don't care",
+          "Quine-McCluskey"
+        ]
+      }
+    },
+    {
+      "id": "decoder-and-lookup",
+      "title": {
+        "zh": "译码器与查找表：改数据就改了电路",
+        "en": "Decoders and lookup tables: change the data, change the circuit"
+      },
+      "desc": {
+        "zh": "译码器把一个编号变成“只有第几根线亮”。后面接一排存好的 0 和 1，就是查找表：改格子里的数，同一块电路就变成另一种门。FPGA 就是由大量小查找表组成的。",
+        "en": "A decoder turns a number into one lit line. Follow it with a row of stored bits and it is a lookup table: rewrite the bits and the same circuit becomes a different gate. FPGAs are made of many small ones."
+      },
+      "anchor": "#ch4",
+      "aliases": {
+        "zh": [
+          "译码器",
+          "查找表",
+          "FPGA",
+          "查表代替计算"
+        ],
+        "en": [
+          "decoder",
+          "lookup table",
+          "LUT",
+          "FPGA",
+          "binary decoder"
+        ]
+      }
+    },
+    {
+      "id": "carry-lookahead",
+      "title": {
+        "zh": "超前进位：让进位提前算出来",
+        "en": "Carry-lookahead: working out the carry early"
+      },
+      "desc": {
+        "zh": "每一列先说自己会不会产生进位（G）、会不会放行（P），再两段两段地合并。合并的结果还是一对 G、P，所以能排成一棵树，延迟从随位数增长变成随位数的对数增长。",
+        "en": "Each column first says whether it generates a carry (G) and whether it propagates one (P); stretches are then merged in pairs. A merged pair is again a G and a P, so the work forms a tree and delay grows with log n instead of n."
+      },
+      "anchor": "#ch5",
+      "aliases": {
+        "zh": [
+          "超前进位",
+          "先行进位",
+          "超前进位加法器",
+          "前缀加法器",
+          "进位生成与传播"
+        ],
+        "en": [
+          "carry-lookahead",
+          "carry-lookahead adder",
+          "carry lookahead adder",
+          "parallel prefix adder",
+          "Kogge-Stone adder",
+          "generate and propagate"
+        ]
+      }
+    },
+    {
+      "id": "shift-and-add-multiplier",
+      "title": {
+        "zh": "移位相加：电路怎么做乘法",
+        "en": "Shift and add: how circuits multiply"
+      },
+      "desc": {
+        "zh": "二进制竖式里，乘数的一位是 1 就把错开的被乘数加进去，是 0 就跳过。可以用一个加法器分几步做，也可以把所有部分积同时摊开，用面积换时间。",
+        "en": "In binary long multiplication, a 1 in the multiplier adds a shifted copy and a 0 adds nothing. One adder can do it over several steps, or all partial products can be laid out at once, trading area for time."
+      },
+      "anchor": "#ch6",
+      "aliases": {
+        "zh": [
+          "乘法器",
+          "移位相加",
+          "部分积",
+          "计算机怎么做乘法",
+          "华莱士树"
+        ],
+        "en": [
+          "multiplier",
+          "binary multiplier",
+          "shift and add",
+          "partial products",
+          "how computers multiply",
+          "Wallace tree"
+        ]
+      }
+    },
+    {
+      "id": "logic-synthesis-frontier-2026",
+      "title": {
+        "zh": "逻辑综合与 AI 设计电路的前沿（2026 年 12 月）",
+        "en": "The frontier of logic synthesis and AI-designed circuits (December 2026)"
+      },
+      "desc": {
+        "zh": "综合工具已用了几十年；近年强化学习设计的前缀树、从真值表学出的电路和语言模型的改写都有演示结果。共同点是机器提出，严格的等价证明来验收。",
+        "en": "Synthesis tools are decades old; recently there are demonstrated results from prefix trees found by reinforcement learning, circuits learned from truth tables and rewrites by language models. The machine proposes; a strict proof of equivalence accepts."
+      },
+      "anchor": "#ch9",
+      "aliases": {
+        "zh": [
+          "逻辑综合",
+          "AI 设计电路",
+          "PrefixRL",
+          "电路神经网络"
+        ],
+        "en": [
+          "logic synthesis",
+          "AI circuit design",
+          "PrefixRL",
+          "circuit neural networks"
+        ]
+      }
+    }
+  ]
+}

@@ -343,6 +343,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Mathematical Foundations",
   "site.crumb.sub": "Calculus & Analysis",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../computing/foundations/from-truth-tables-to-an-alu/\">How an ALU Works: From a Truth Table to an Arithmetic Unit</a>: <a href=\"../../../computing/foundations/from-truth-tables-to-an-alu/#ch3\">its chapter 3</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/gradient-descent/\">Gradient Descent · Feeling Your Way Downhill</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/taylor-series/\">Taylor Series · Patch the Curve Term by Term</a>",

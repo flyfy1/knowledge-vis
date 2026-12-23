@@ -406,6 +406,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Computing & AI",
   "site.crumb.sub": "Foundations of Computing",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../from-truth-tables-to-an-alu/\">How an ALU Works: From a Truth Table to an Arithmetic Unit</a>: <a href=\"../from-truth-tables-to-an-alu/#ch10\">its chapter 10</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../systems/switches-that-compute/\">How a Pile of Switches Learned to Do Arithmetic</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/recursion-divide/\">Recursion and Divide-and-Conquer · Splitting a Big Problem Into Small Ones</a>"

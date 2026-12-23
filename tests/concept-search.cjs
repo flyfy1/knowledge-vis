@@ -1168,6 +1168,17 @@ for (const [q, href] of [['RAG', 'computing/ml/what-a-frontier-model-takes/#ch10
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
 }
+// from-truth-tables-to-an-alu (2026-12-23, computing/foundations).
+const TT = 'computing/foundations/from-truth-tables-to-an-alu/';
+chapters.push(
+  ['德摩根律', "De Morgan's laws", TT + '#ch1'],
+  ['真值表怎么变成电路', 'sum of products', TT + '#ch2'],
+  ['卡诺图', 'Karnaugh map', TT + '#ch3'],
+  ['查找表', 'FPGA', TT + '#ch4'],
+  ['超前进位加法器', 'carry-lookahead adder', TT + '#ch5'],
+  ['乘法器', 'binary multiplier', TT + '#ch6'],
+  ['逻辑综合', 'logic synthesis', TT + '#ch9'],
+);
 // what-a-neural-network-is (2026-12-23, computing/ml).
 const NN = 'computing/ml/what-a-neural-network-is/';
 chapters.push(

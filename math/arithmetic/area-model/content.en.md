@@ -89,7 +89,7 @@ nav3: 3 Four Plots
 
 Step 3 {#s3k .step-kicker i18n=text}
 
-Question: why does the vertical algorithm for 12 × 13 give the right answer? Split 12 into 10 + 2 and 13 into 10 + 3 (a round ten plus a remainder), cut once vertically and once horizontally, and the land falls into four plots. The cuts sit at 10 because the round-ten part is the easiest to compute. Press “Light up the plots one by one” and read each area; then compare with the vertical ledger — **vertical multiplication** is just the written, step-by-step algorithm, and every step of it computes one or a few of these plots. {#s3e .explain}
+Question: why does the vertical algorithm for 12 × 13 give the right answer? Split 12 into 10 + 2 and 13 into 10 + 3 (a round ten plus a remainder), cut once vertically and once horizontally, and the land falls into four plots. The cuts sit at 10 because the round-ten part is the easiest to compute. Press “Light up the plots one by one” and read each area; then compare with the vertical ledger — **vertical multiplication** is just the written, step-by-step algorithm, and every step of it computes one or a few of these plots. Multipliers inside computers split and add in the same way, only in binary; see [[from-truth-tables-to-an-alu#ch6|How an ALU Works, chapter 6]]. {#s3e .explain}
 
 Read the four blocks first — 10×10, 10×3, 2×10, 2×3 — then add them; each written row is part of that area ledger. {#s3bridge .hint i18n=text}
 

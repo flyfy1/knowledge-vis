@@ -172,7 +172,7 @@ nav4: 4 The Constant Duel
 
 Step 4 · The Constant Duel {#s4k .step-kicker i18n=text}
 
-Big O throws the constants away, but constants still exist. Let A do “heavy operations” at cost **100·n·log₂n**, and B do “light operations” at cost **n²**. A has the better shape but a 100× unit price; B has the worse shape and is dirt cheap. For small n, B wins — do not laugh yet; as n grows, the two curves must cross somewhere. The crossing is not guessed: below, one integer n on each side of it has both costs computed in front of you. {#s4e .explain}
+Big O throws the constants away, but constants still exist. Let A do “heavy operations” at cost **100·n·log₂n**, and B do “light operations” at cost **n²**. A has the better shape but a 100× unit price; B has the worse shape and is dirt cheap. For small n, B wins — do not laugh yet; as n grows, the two curves must cross somewhere. The crossing is not guessed: below, one integer n on each side of it has both costs computed in front of you. The same gap shows up in hardware: a carry passed column by column takes O(n) time, and one worked out in a tree takes O(log n); see [[from-truth-tables-to-an-alu#ch5|How an ALU Works, chapter 5]]. {#s4e .explain}
 
 A(n) = 100 · n · log₂n (heavy ops) vs B(n) = n² (light ops) {#s4formula .formula i18n=text}
 

@@ -569,7 +569,7 @@ toc: 收尾：功耗、频率与电压
 
 一句话：一个逻辑门就是一张由开关组成的网，上面一张拉向 1，下面一张拉向 0，总是一张通一张断。它的输出比输入更干净，所以能一级接一级地连下去不走样；它每翻一次都要把一个电容充满或放空，所以要等，也会发热。 {#sum .sum}
 
-下一层（《从一张真值表到一台运算器》）要用这一层交上去的东西，几种总能给出干净 0 和 1 的门，加上“每级有一点延迟”，去回答：给任意一张真值表，怎样用门把它搭出来，搭出来的加法器能不能更快。相关的文章：[[switches-that-compute]]（这一层到第 6 层的短版本），[[why-chips-are-hard]]（晶体管的物理和制造），[[how-power-reaches-the-cpu]]（电压怎么送进芯片、V/f 曲线），[[how-a-cpu-runs-a-program]]（门搭出来的处理器）。 {#links}
+下一层（[[from-truth-tables-to-an-alu]]）要用这一层交上去的东西，几种总能给出干净 0 和 1 的门，加上“每级有一点延迟”，去回答：给任意一张真值表，怎样用门把它搭出来，搭出来的加法器能不能更快。相关的文章：[[switches-that-compute]]（这一层到第 6 层的短版本），[[why-chips-are-hard]]（晶体管的物理和制造），[[how-power-reaches-the-cpu]]（电压怎么送进芯片、V/f 曲线），[[how-a-cpu-runs-a-program]]（门搭出来的处理器）。 {#links}
 
 ::: footer
 **来源（凭作者和评审者的知识写成，未逐条打开核对）。**J. M. Rabaey、A. Chandrakasan、B. Nikolić，Digital Integrated Circuits: A Design Perspective，第 2 版，Prentice Hall 2003（反相器、噪声容限、对偶网络、动态功耗）。N. Weste、D. Harris，CMOS VLSI Design: A Circuits and Systems Perspective，第 4 版，Addison-Wesley 2010（开关级模型、逻辑努力、标准单元、FO4）。T. Sakurai、A. R. Newton，Alpha-power law MOSFET model，IEEE JSSC 25(2)，1990。R. Landauer，Irreversibility and heat generation in the computing process，IBM J. Res. Dev. 5(3)，1961。F. Wanlass、C. T. Sah，Nanowatt logic using field-effect metal-oxide semiconductor triodes，ISSCC 1963。R. H. Dennard 等，Design of ion-implanted MOSFET's with very small physical dimensions，IEEE JSSC 9(5)，1974。

@@ -316,8 +316,11 @@ const f = (x, d) => x.toFixed(d);
   for (const h of hrefs) { n++; if (!/^\.\.\/(why-compute-waits-for-memory|switches-that-compute|how-cpu-caches-work|how-a-cpu-guesses-ahead)\/(#ch\d+)?$/.test(h)) { fails++; console.error('FAIL unexpected link ' + h); } }
   // [[refs]] render with double quotes; scan them outside the generated site.* rows. The SIMD/float essay is linked since it
   // went live (SIMD registrar, 2026-11-16): ch11.e2 -> #ch9 (vector and matrix instructions), ch12.links -> page top.
+  // ch4 links the essay that builds an ALU from gates (live since 2026-12-23): this one address only, and its chapter must exist.
+  const ALU = '../../foundations/from-truth-tables-to-an-alu/#ch7';
+  check('ALU essay has #ch7', fs.readFileSync(path.join(DIR, '..', '..', 'foundations', 'from-truth-tables-to-an-alu', 'index.html'), 'utf8').includes('id="ch7"'), true);
   const allC = Object.entries(Z).filter(([k]) => !k.startsWith('site.')).map(([, v]) => v).join('');
-  for (const m of allC.matchAll(/href="([^"]+)"/g)) { n++; if (!/^\.\.\/(why-compute-waits-for-memory|switches-that-compute|how-cpu-caches-work|how-a-cpu-guesses-ahead|how-a-cpu-does-math)\/(#ch\d+)?$/.test(m[1])) { fails++; console.error('FAIL unexpected [[ref]] link ' + m[1]); } }
+  for (const m of allC.matchAll(/href="([^"]+)"/g)) { n++; if (!/^\.\.\/(why-compute-waits-for-memory|switches-that-compute|how-cpu-caches-work|how-a-cpu-guesses-ahead|how-a-cpu-does-math)\/(#ch\d+)?$/.test(m[1]) && m[1] !== ALU) { fails++; console.error('FAIL unexpected [[ref]] link ' + m[1]); } }
   { const sm = fs.readFileSync(path.join(DIR, '..', 'how-a-cpu-does-math', 'index.html'), 'utf8'); check('SIMD/float essay anchor #ch9', sm.includes('id="ch9"'), true);
     const cz = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(DIR, '..', 'how-a-cpu-does-math', 'copy.zh.js'), 'utf8'), cz); const ts = '《' + cz.window.ESSAY_COPY.zh['hero.title'] + '》';
     check('ch11.e2 links the SIMD/float essay #ch9 and quotes its title', Z['ch11.e2'].includes('href="../how-a-cpu-does-math/#ch9"') && Z['ch11.e2'].includes(ts), true);

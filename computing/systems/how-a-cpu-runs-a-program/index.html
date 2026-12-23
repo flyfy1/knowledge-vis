@@ -218,7 +218,7 @@
     <p class="sub" data-i18n-html="hero.sub">你写的一行代码，最后怎么变成 CPU 里一拍一拍的动作？<br>为什么同一个程序，换一种写法、换一颗 CPU，速度能差好几倍？</p>
     <p class="lead" data-i18n-html="hero.lead"></p>
     <p class="note" data-i18n-html="hero.note">这一页由一个 AI 写成。指令编码取自 RISC-V 官方的非特权指令集手册，并用一个独立的反汇编器逐条核对过；x86 的字节由汇编器实际汇编得到。数据通路和流水线是 Patterson 与 Hennessy 教科书里的经典教学模型，<strong>真实的 CPU 比它复杂得多</strong>，每章末尾写明模型省掉了什么。各元件的延迟用的是教科书的示例数，不是哪颗芯片的实测。这里只讲机制，<strong>不评价哪家的芯片或指令集更好</strong>。</p>
-    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-how-a-cpu-runs-a-program-20261115" data-source-revision="1ef6c3b980a6448434e5028248838f33efc7f1f9"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Claude Code（claude-opus-5-5）从零编写；英文稿由 Claude Code（claude-haiku-5-5）起草；2026-11-15 经另一个 Claude Code 会话独立评审并按评审修订（同一模型；跨模型评审待做）。</span><span class="provenance-en" lang="en">This essay was written from scratch with Claude Code (claude-opus-5-5); the English copy was drafted with Claude Code (claude-haiku-5-5); independently reviewed on 2026-11-15 by a separate Claude Code session and revised accordingly (same model; cross-model review pending).</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：指令集是软件和硬件之间的合同、RISC-V 的寄存器和六种指令格式、把一个循环手工翻译成机器码、单周期数据通路与控制信号、最慢的指令定时钟、五级流水线、数据冒险与转发、控制冒险与分支代价、性能铁律、CISC 与 RISC 和 x86 的微操作、指令集前沿。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: the ISA as a contract between software and hardware, RISC-V registers and its six instruction formats, hand-compiling a loop to machine code, the single-cycle datapath and control signals, the slowest instruction setting the clock, the five-stage pipeline, data hazards and forwarding, control hazards and the cost of branches, the iron law of performance, CISC vs RISC and x86 micro-ops, the ISA frontier.</span></p><p>claude-code-how-a-cpu-runs-a-program-20261115 · <a href="https://github.com/flyfy1/knowledge-vis/commit/1ef6c3b980a6448434e5028248838f33efc7f1f9"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 1ef6c3b9</a></p></details>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-how-a-cpu-runs-a-program-20261115" data-source-revision="554ec3ee107c1fdeed6db4cbd152d10773409f64"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Claude Code（claude-opus-5-5）从零编写；英文稿由 Claude Code（claude-haiku-5-5）起草；2026-11-15 经另一个 Claude Code 会话独立评审并按评审修订（同一模型；跨模型评审待做）。</span><span class="provenance-en" lang="en">This essay was written from scratch with Claude Code (claude-opus-5-5); the English copy was drafted with Claude Code (claude-haiku-5-5); independently reviewed on 2026-11-15 by a separate Claude Code session and revised accordingly (same model; cross-model review pending).</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：指令集是软件和硬件之间的合同、RISC-V 的寄存器和六种指令格式、把一个循环手工翻译成机器码、单周期数据通路与控制信号、最慢的指令定时钟、五级流水线、数据冒险与转发、控制冒险与分支代价、性能铁律、CISC 与 RISC 和 x86 的微操作、指令集前沿。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: the ISA as a contract between software and hardware, RISC-V registers and its six instruction formats, hand-compiling a loop to machine code, the single-cycle datapath and control signals, the slowest instruction setting the clock, the five-stage pipeline, data hazards and forwarding, control hazards and the cost of branches, the iron law of performance, CISC vs RISC and x86 micro-ops, the ISA frontier.</span></p><p>claude-code-how-a-cpu-runs-a-program-20261115 · <a href="https://github.com/flyfy1/knowledge-vis/commit/554ec3ee107c1fdeed6db4cbd152d10773409f64"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 554ec3ee</a></p></details>
   </div>
 </header>
 
@@ -586,15 +586,16 @@ for (int i = 0; i &lt; n; i++)
   <div class="wrap">
     <h2 data-i18n="site.bl.title">被这些页面引用</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.bl.1"><a href="../../foundations/how-a-transistor-becomes-a-gate/">晶体管是怎么变成逻辑门的</a>：<a href="../../foundations/how-a-transistor-becomes-a-gate/#ch10">该文第 10 章</a></li>
-      <li data-i18n-html="site.bl.2"><a href="../../software/how-llvm-compiles-your-code/">LLVM 如何把源码编译成机器码</a>：→ <a href="#ch1">本页第 1 章</a>；<a href="../../software/how-llvm-compiles-your-code/#ch7">该文第 7 章</a> → <a href="#ch3">本页第 3 章</a>；<a href="../../software/how-llvm-compiles-your-code/#ch11">该文第 11 章</a></li>
-      <li data-i18n-html="site.bl.3"><a href="../../software/how-v8-runs-javascript/">V8 是怎么跑起一段 JavaScript 的</a>：<a href="../../software/how-v8-runs-javascript/#ch11">该文第 11 章</a></li>
-      <li data-i18n-html="site.bl.4"><a href="../how-a-computer-boots/">电脑是怎么开机的</a>：<a href="../how-a-computer-boots/#ch2">该文第 2 章</a>；<a href="../how-a-computer-boots/#ch14">该文第 14 章</a></li>
-      <li data-i18n-html="site.bl.5"><a href="../how-a-cpu-does-math/">CPU 是怎么算小数的，又怎么一次算一排</a>：<a href="../how-a-cpu-does-math/#ch14">该文第 14 章</a></li>
-      <li data-i18n-html="site.bl.6"><a href="../how-a-cpu-guesses-ahead/">CPU 是怎么猜着往前跑的</a>：<a href="../how-a-cpu-guesses-ahead/#ch1">该文第 1 章</a> → <a href="#ch8">本页第 8 章</a>、<a href="#ch9">本页第 9 章</a>；<a href="../how-a-cpu-guesses-ahead/#ch12">该文第 12 章</a></li>
-      <li data-i18n-html="site.bl.7"><a href="../how-an-os-shares-a-cpu/">一颗 CPU 怎么同时跑一百个程序</a></li>
-      <li data-i18n-html="site.bl.8"><a href="../how-the-os-talks-to-hardware/">操作系统是怎么和硬件说话的</a>：<a href="../how-the-os-talks-to-hardware/#ch14">该文第 14 章</a> → <a href="#ch8">本页第 8 章</a></li>
-      <li data-i18n-html="site.bl.9"><a href="../how-to-crack-an-encrypted-image/">一张加密图片是怎么被解开的</a>：<a href="../how-to-crack-an-encrypted-image/#ch8">该文第 8 章</a></li>
+      <li data-i18n-html="site.bl.1"><a href="../../foundations/from-truth-tables-to-an-alu/">从一张真值表到一台运算器</a>：<a href="../../foundations/from-truth-tables-to-an-alu/#ch5">该文第 5 章</a> → <a href="#ch5">本页第 5 章</a>；<a href="../../foundations/from-truth-tables-to-an-alu/#ch8">该文第 8 章</a> → <a href="#ch4">本页第 4 章</a>；<a href="../../foundations/from-truth-tables-to-an-alu/#ch10">该文第 10 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../foundations/how-a-transistor-becomes-a-gate/">晶体管是怎么变成逻辑门的</a>：<a href="../../foundations/how-a-transistor-becomes-a-gate/#ch10">该文第 10 章</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../software/how-llvm-compiles-your-code/">LLVM 如何把源码编译成机器码</a>：→ <a href="#ch1">本页第 1 章</a>；<a href="../../software/how-llvm-compiles-your-code/#ch7">该文第 7 章</a> → <a href="#ch3">本页第 3 章</a>；<a href="../../software/how-llvm-compiles-your-code/#ch11">该文第 11 章</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../software/how-v8-runs-javascript/">V8 是怎么跑起一段 JavaScript 的</a>：<a href="../../software/how-v8-runs-javascript/#ch11">该文第 11 章</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../how-a-computer-boots/">电脑是怎么开机的</a>：<a href="../how-a-computer-boots/#ch2">该文第 2 章</a>；<a href="../how-a-computer-boots/#ch14">该文第 14 章</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../how-a-cpu-does-math/">CPU 是怎么算小数的，又怎么一次算一排</a>：<a href="../how-a-cpu-does-math/#ch14">该文第 14 章</a></li>
+      <li data-i18n-html="site.bl.7"><a href="../how-a-cpu-guesses-ahead/">CPU 是怎么猜着往前跑的</a>：<a href="../how-a-cpu-guesses-ahead/#ch1">该文第 1 章</a> → <a href="#ch8">本页第 8 章</a>、<a href="#ch9">本页第 9 章</a>；<a href="../how-a-cpu-guesses-ahead/#ch12">该文第 12 章</a></li>
+      <li data-i18n-html="site.bl.8"><a href="../how-an-os-shares-a-cpu/">一颗 CPU 怎么同时跑一百个程序</a></li>
+      <li data-i18n-html="site.bl.9"><a href="../how-the-os-talks-to-hardware/">操作系统是怎么和硬件说话的</a>：<a href="../how-the-os-talks-to-hardware/#ch14">该文第 14 章</a> → <a href="#ch8">本页第 8 章</a></li>
+      <li data-i18n-html="site.bl.10"><a href="../how-to-crack-an-encrypted-image/">一张加密图片是怎么被解开的</a>：<a href="../how-to-crack-an-encrypted-image/#ch8">该文第 8 章</a></li>
     </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
@@ -608,10 +609,10 @@ for (int i = 0; i &lt; n; i++)
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>指令格式、操作码与编码：RISC-V International，《The RISC-V Instruction Set Manual, Volume I: Unprivileged Architecture》，docs.riscv.org，版本 v20260120（RV32I 2.1 版）；寄存器的 ABI 名字：RISC-V ELF psABI 的调用约定。编码用 Capstone 反汇编器逐条核对，x86-64 字节用 clang 汇编得到。数据通路、控制表、流水线、转发与冒险检测、性能铁律：Patterson 与 Hennessy，《Computer Organization and Design: The Hardware/Software Interface, RISC-V Edition》第 1、4 章。前沿事实的来源与打开日期见 BRIEF.md。</p><p><strong>模型说明。</strong>汇编器和解释器按规范实现了 RV32I 的一部分；流水线是顺序、单发射、缓存永远命中的教学模型；部件延迟是教科书示例，不是实测。页面由 AI 撰写，模型代码与测试在本页目录下。</p></div></footer>
 
-<script src="models.js?v=20261121a"></script>
-<script src="copy.zh.js?v=20261121a"></script>
-<script src="copy.en.js?v=20261121a" onerror="void 0"></script>
-<script src="app.js?v=20261121a"></script>
+<script src="models.js?v=20261223a"></script>
+<script src="copy.zh.js?v=20261223a"></script>
+<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
+<script src="app.js?v=20261223a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

@@ -102,7 +102,7 @@ const STR = {
     s4t: "大 O 是形状，不是速度",
     nav4: "4 常数对决",
     s4k: "第 4 步 · 常数对决",
-    s4e: "大 O 把系数扔了，但系数不是不存在。设 A 做的是「重操作」：成本 <strong>100·n·log₂n</strong>；B 做的是「轻操作」：成本 <strong>n²</strong>。A 形状好但单价贵 100 倍，B 形状差但单价便宜。n 小的时候 B 反赢——别急着笑它没出息；n 一路涨上去，两条线必然在某个点换位。交叉点不靠猜：下面两侧各取一个整数 n，把两边成本当场算给你看。",
+    s4e: "大 O 把系数扔了，但系数不是不存在。设 A 做的是「重操作」：成本 <strong>100·n·log₂n</strong>；B 做的是「轻操作」：成本 <strong>n²</strong>。A 形状好但单价贵 100 倍，B 形状差但单价便宜。n 小的时候 B 反赢——别急着笑它没出息；n 一路涨上去，两条线必然在某个点换位。交叉点不靠猜：下面两侧各取一个整数 n，把两边成本当场算给你看。同样的差别也出现在硬件里：加法器的进位一列一列传，要等 O(n)；排成树，只要 O(log n)，见<a href=\"../../foundations/from-truth-tables-to-an-alu/#ch5\">《从一张真值表到一台运算器》第 5 章</a>。",
     s4formula: "A(n) = 100 · n · log₂n（重操作） vs B(n) = n²（轻操作）",
     s4nLab: "n（对数滑杆）",
     s4termT: "主导项：低阶项会被涨没",
@@ -147,8 +147,9 @@ const STR = {
     "site.crumb.sub": "算法",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../recursion-divide/\">递归与分治 · 把大问题劈成小问题</a>：<a href=\"../recursion-divide/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../../foundations/what-computers-cannot-compute/\">什么是“计算”，有什么是永远算不出来的</a>：→ <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.3": "<a href=\"../../../math/calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../../../math/calculus/the-best-under-constraints/#ch7\">该文第 7 章</a> → <a href=\"#step4\">本页第 4 步</a>"
+    "site.bl.2": "<a href=\"../../foundations/from-truth-tables-to-an-alu/\">从一张真值表到一台运算器</a>：<a href=\"../../foundations/from-truth-tables-to-an-alu/#ch5\">该文第 5 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.3": "<a href=\"../../foundations/what-computers-cannot-compute/\">什么是“计算”，有什么是永远算不出来的</a>：→ <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.4": "<a href=\"../../../math/calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../../../math/calculus/the-best-under-constraints/#ch7\">该文第 7 章</a> → <a href=\"#step4\">本页第 4 步</a>"
   },
   en: {
     docTitle: "Sorting & Big O · The Shape of Growth · One Interaction per Step",
@@ -244,7 +245,7 @@ const STR = {
     s4t: "Big O is a shape, not a speed",
     nav4: "4 The Constant Duel",
     s4k: "Step 4 · The Constant Duel",
-    s4e: "Big O throws the constants away, but constants still exist. Let A do “heavy operations” at cost <strong>100·n·log₂n</strong>, and B do “light operations” at cost <strong>n²</strong>. A has the better shape but a 100× unit price; B has the worse shape and is dirt cheap. For small n, B wins — do not laugh yet; as n grows, the two curves must cross somewhere. The crossing is not guessed: below, one integer n on each side of it has both costs computed in front of you.",
+    s4e: "Big O throws the constants away, but constants still exist. Let A do “heavy operations” at cost <strong>100·n·log₂n</strong>, and B do “light operations” at cost <strong>n²</strong>. A has the better shape but a 100× unit price; B has the worse shape and is dirt cheap. For small n, B wins — do not laugh yet; as n grows, the two curves must cross somewhere. The crossing is not guessed: below, one integer n on each side of it has both costs computed in front of you. The same gap shows up in hardware: a carry passed column by column takes O(n) time, and one worked out in a tree takes O(log n); see <a href=\"../../foundations/from-truth-tables-to-an-alu/#ch5\">How an ALU Works, chapter 5</a>.",
     s4formula: "A(n) = 100 · n · log₂n (heavy ops) vs B(n) = n² (light ops)",
     s4nLab: "n (log slider)",
     s4termT: "The dominant term: lower terms get outgrown",
@@ -289,8 +290,9 @@ const STR = {
     "site.crumb.sub": "Algorithms",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../recursion-divide/\">Recursion and Divide-and-Conquer · Splitting a Big Problem Into Small Ones</a>: <a href=\"../recursion-divide/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../../foundations/what-computers-cannot-compute/\">What Computing Is, and What Can Never Be Computed</a>: → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.3": "<a href=\"../../../math/calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../../../math/calculus/the-best-under-constraints/#ch7\">its chapter 7</a> → <a href=\"#step4\">this page step 4</a>"
+    "site.bl.2": "<a href=\"../../foundations/from-truth-tables-to-an-alu/\">How an ALU Works: From a Truth Table to an Arithmetic Unit</a>: <a href=\"../../foundations/from-truth-tables-to-an-alu/#ch5\">its chapter 5</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.3": "<a href=\"../../foundations/what-computers-cannot-compute/\">What Computing Is, and What Can Never Be Computed</a>: → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.4": "<a href=\"../../../math/calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../../../math/calculus/the-best-under-constraints/#ch7\">its chapter 7</a> → <a href=\"#step4\">this page step 4</a>"
   }
 };
 
