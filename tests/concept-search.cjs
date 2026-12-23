@@ -1747,6 +1747,17 @@ chapters.push(
   ['卡林顿事件', 'geomagnetic storm', AURORA + '#ch8'],
   ['木星极光', 'do other planets have auroras', AURORA + '#ch10'],
 );
+// how-film-editing-works (2026-12-24, arts/film).
+const FILMCUT = 'arts/film/how-film-editing-works/';
+chapters.push(
+  ['似动现象', 'why is film 24 fps', FILMCUT + '#ch1'],
+  ['剪辑的种类', 'types of cuts in film', FILMCUT + '#ch3'],
+  ['180度规则', '180 degree rule', FILMCUT + '#ch4'],
+  ['变化盲', 'change blindness', FILMCUT + '#ch7'],
+  ['库里肖夫效应', 'kuleshov effect', FILMCUT + '#ch8'],
+  ['平均镜头长度', 'average shot length', FILMCUT + '#ch9'],
+  ['竖屏短视频的镜头长度', 'short video shot length', FILMCUT + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -1928,6 +1939,11 @@ for (const [q, href] of [['标准差', STDEV], ['standard deviation', STDEV], ['
 for (const q of ['极光', 'aurora', '极光是怎么形成的', 'what causes the northern lights']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === AURORA, `"${q}" opens the page ${AURORA} itself (got ${hit && hit.href})`);
+}
+// how-film-editing-works: the question of the whole page opens the page itself.
+for (const q of ['蒙太奇是什么', 'film editing']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === FILMCUT, `"${q}" opens the page ${FILMCUT} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

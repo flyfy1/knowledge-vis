@@ -80,7 +80,7 @@ say.over: Your screen redraws only about {r} times a second, so the extra pictur
 
 Your screen limits this model. One that redraws 60 times a second cannot share 24 pictures out evenly, so they stay for {=ch1.min} and {=ch1.max} redraws in turn, and some last longer than others. A screen that redraws 120 times gives every picture exactly {=ch1.k120}. Wertheimer's times come from two lines, so for a travelling dot they are only a guide.
 
-The smear buttons imitate the time a camera's shutter stays open. How a shutter leaves a smear in one picture is the subject of chapter 4 of "How Does a Camera Make a Picture?" (not online yet). For the blur added by the screen itself, see [[how-pixels-reach-a-screen#ch9|chapter 9 of "How Pixels Reach a Screen"]]. When pictures come too slowly, wheels can seem to turn backwards; that is a [[sampling#step7|sampling]] problem.
+The smear buttons imitate the time a camera's shutter stays open. How a shutter leaves a smear in one picture is the subject of [[how-a-camera-makes-a-picture#ch4|chapter 4 of "How Does a Camera Make a Picture?"]]. For the blur added by the screen itself, see [[how-pixels-reach-a-screen#ch9|chapter 9 of "How Pixels Reach a Screen"]]. When pictures come too slowly, wheels can seem to turn backwards; that is a [[sampling#step7|sampling]] problem.
 
 So you already fill in the middle every time one picture replaces another. A cut asks for the same thing on a bigger scale: what changes is not one small step but the whole picture. {.take}
 

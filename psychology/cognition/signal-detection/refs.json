@@ -44,6 +44,15 @@
    ]
   },
   {
+   "from": "how-film-editing-works",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "why-notes-sound-good-together",
    "links": [
     {

@@ -12,6 +12,7 @@ Pressure
 Snell relation & total internal reflection
 Sound Is a Wave
 Velocity–time graphs
+Apparent motion and flicker fusion
 Three cones, three numbers: trichromacy and colour blindness
 The Doppler effect
 The exposure triangle: trading aperture, shutter and ISO in stops
@@ -31,11 +32,13 @@ Work & energy changes
 Depth of field: how small a disc counts as sharp
 Bernoulli's principle and its conditions
 The chromaticity diagram and colour spaces: why magenta is not in the rainbow
+Continuity editing and types of cuts
 Rayleigh's 1/λ⁴ law
 Simple ratios share harmonics
 Syncopation and groove
 Vanishing points and the horizon: why parallel lines meet
 Additive and subtractive mixing: lights add up, inks multiply down
+The 180-degree rule
 Beats and roughness
 Poiseuille's law: flow and the fourth power of radius
 One-, two- and three-point perspective: one projection
@@ -44,6 +47,7 @@ Shutter speed and motion blur
 The skylight spectrum peaks in the ultraviolet
 Device gamuts: sRGB, P3, Rec. 2020 and the RGB-to-XYZ matrix
 The dissonance curve
+Edit blindness and change blindness
 ISO is gain, not sensitivity
 Handscrolls and parallel projection: no single viewpoint
 Reynolds number: laminar or turbulent
@@ -52,10 +56,12 @@ Why the sky isn't violet: the eye's three cones
 Bayer filter, demosaicing and white balance
 Distance, not focal length, sets perspective: the dolly zoom
 Gamma and perceived lightness: why mid-grey reflects only 18 percent
+Montage and the Kuleshov effect
 Tapping in time: prediction and error correction
 Why sunsets are red: air mass
 Timbre decides which intervals are smooth
 Kármán vortex street and Strouhal number
+Average shot length
 Boundary layer and drag
 Colour temperature and colour constancy: why one dress has two colours
 Computational photography: merged bursts and synthetic blur
@@ -63,6 +69,7 @@ How traditions count beats
 Pythagorean tuning and the comma
 Size constancy, perspective illusions and anamorphosis
 Deepest blue overhead, white at the horizon
+Open questions about film editing
 Mie scattering: why clouds are white
 When is a photo still a record: rules and the frontier (2026)
 From pictures back to three dimensions: the frontier (2026)

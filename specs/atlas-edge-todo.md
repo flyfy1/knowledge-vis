@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3130 linked page pairs · 2002 covered by an atlas edge · 14 with no concept on one side · **1114 to do**.
+3142 linked page pairs · 2007 covered by an atlas edge · 14 with no concept on one side · **1121 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -1629,6 +1629,26 @@ anchor; a link to the page top has no anchor).
 
 - `what-colour-is#ch7` → `reflection-refraction#step2`: pigment-structural-colour → ?
 
+## 蒙太奇是什么：剪辑为什么看着不跳 / Types of Cuts and the Kuleshov Effect: How Film Editing Works → 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture?
+
+- `how-film-editing-works#ch1` → `how-a-camera-makes-a-picture#ch4`: apparent-motion-flicker → shutter-motion-blur
+
+## 蒙太奇是什么：剪辑为什么看着不跳 / Types of Cuts and the Kuleshov Effect: How Film Editing Works → 一张平的画，为什么看着有远近？ / How Does Perspective Work?
+
+- `how-film-editing-works#ch4` → `how-perspective-works#ch6`: axis-of-action → camera-distance-perspective
+
+## 蒙太奇是什么：剪辑为什么看着不跳 / Types of Cuts and the Kuleshov Effect: How Film Editing Works → 信号检测论 · 分得清，和愿意说“有”，是两回事 / Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”
+
+- `how-film-editing-works#ch7` → `signal-detection#step3`: edit-change-blindness → signal-detection-theory
+
+## 蒙太奇是什么：剪辑为什么看着不跳 / Types of Cuts and the Kuleshov Effect: How Film Editing Works → 为什么有的东西会火，大多数不会 / Why Do Some Things Go Viral? Reproduction Numbers, Luck and Big Accounts
+
+- `how-film-editing-works#ch10` → `why-some-things-go-viral#ch10`: film-editing-frontier → virality-frontier
+
+## 蒙太奇是什么：剪辑为什么看着不跳 / Types of Cuts and the Kuleshov Effect: How Film Editing Works → 一心多用真的行吗：切换任务要付多少代价 / Is Multitasking a Myth? What Context Switching Costs Your Attention
+
+- `how-film-editing-works#ch10` → `what-switching-tasks-costs#ch8`: film-editing-frontier → media-multitasking-evidence
+
 ## 为什么有些音放在一起好听 / Why Some Notes Sound Good Together → 采样定理与混叠：奈奎斯特频率、算例与频谱图解 / Nyquist Sampling Theorem and Aliasing, with Examples
 
 - `why-notes-sound-good-together` → `sampling#step3`: ? → sampling
@@ -1705,6 +1725,10 @@ anchor; a link to the page top has no anchor).
 ## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → Three.js 是怎么把一个场景画出来的 / How Three.js Draws a Scene
 
 - `how-perspective-works#ch4` → `how-threejs-draws-a-scene#ch4`: ? → projection-depth-precision
+
+## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 蒙太奇是什么：剪辑为什么看着不跳 / Types of Cuts and the Kuleshov Effect: How Film Editing Works
+
+- `how-perspective-works#ch6` → `how-film-editing-works#ch4`: camera-distance-perspective → axis-of-action
 
 ## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 天为什么是蓝的 / Why Is the Sky Blue?
 
@@ -4227,6 +4251,10 @@ anchor; a link to the page top has no anchor).
 ## 大脑是怎么分工的 / Parts of the Brain and What They Do → 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move
 
 - `how-the-brain-divides-its-work#ch11` → `why-rhythm-moves-us#ch8`
+
+## 一心多用真的行吗：切换任务要付多少代价 / Is Multitasking a Myth? What Context Switching Costs Your Attention → 蒙太奇是什么：剪辑为什么看着不跳 / Types of Cuts and the Kuleshov Effect: How Film Editing Works
+
+- `what-switching-tasks-costs#ch8` → `how-film-editing-works#ch7`: media-multitasking-evidence → edit-change-blindness
 
 ## 一心多用真的行吗：切换任务要付多少代价 / Is Multitasking a Myth? What Context Switching Costs Your Attention → 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From
 

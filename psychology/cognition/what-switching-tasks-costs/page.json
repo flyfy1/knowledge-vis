@@ -15,7 +15,7 @@
   ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261223b",
+  "version": "20261224a",
   "provenanceNote": {
     "zh": "由 Claude 于 2026-12-23 写成，写作时对照过论文全文、摘要或官方页面，页脚分开列出；2026 年 12 月 23 日由另一个 AI 会话独立复核并修改，没有心理学家看过。逐条来源见 BRIEF.md。",
     "en": "Written by Claude on 2026-12-23 and checked while writing against full papers, abstracts or official pages, listed separately in the footer. Independently reviewed and corrected by a separate AI session on 23 December 2026; no psychologist has read it. Sources are itemised in BRIEF.md."

@@ -203,6 +203,7 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "learning", name: { zh: "语言学习", en: "Learning a Language" } }
   ],
   "arts": [
+    { id: "film", name: { zh: "电影", en: "Film" } },
     { id: "music", name: { zh: "音乐", en: "Music" } },
     { id: "colour", name: { zh: "色彩", en: "Colour" } },
     { id: "visual", name: { zh: "绘画与图像", en: "Pictures & Drawing" } }
@@ -425,6 +426,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-plastic-is",
   "what-standard-deviation-means",
   "what-causes-the-northern-lights",
+  "how-film-editing-works",
   "scarcity-moves"
 ];
 
@@ -2343,6 +2345,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "光只有波长，可“品红”没有对应的波长，那它是什么？这篇从眼睛里的三种视锥讲起：一整条光谱怎样被压成三个数，所有颜色怎样画进一张图，光为什么越加越亮、颜料为什么越混越暗，屏幕和打印机各能显示多少，亮度为什么不是线性的，同一条裙子为什么有人看成白金、有人看成蓝黑，以及颜料和肥皂泡的颜色从哪来。七个可以动手的模型，最后是广色域显示、色觉矫正和量子点的前沿。", en: "Light has only wavelengths, yet magenta has no wavelength of its own, so what is it? This essay starts from the three kinds of cone cell in the eye: how a whole spectrum is squeezed into three numbers, how every colour fits on one chart, why lights get brighter as you add them while paints get darker, how much a screen or a printer can show, why brightness is not linear, why the same dress looks white and gold to some people and blue and black to others, and where the colours of pigments and soap bubbles come from. Seven hands-on models, ending with the frontier: wide-gamut displays, correcting colour blindness and quantum dots." },
     tags: [{ zh: "色彩", en: "Colour" }, { zh: "色觉", en: "Colour Vision" }, { zh: "色度学", en: "Colorimetry" }, { zh: "显示与印刷", en: "Displays & Print" }, { zh: "长文", en: "Long-form Essay" }],
     category: "arts", subtopic: "colour", stage: "senior", status: "live", path: "arts/colour/what-colour-is/", created: "2026-12-02"
+  },
+  {
+    slug: "how-film-editing-works",
+    title: { zh: "蒙太奇是什么：剪辑为什么看着不跳", en: "Types of Cuts and the Kuleshov Effect: How Film Editing Works" },
+    desc: { zh: "电影几秒就换一次画面，观众却常常没注意到。从一秒 24 张静止的画讲到剪辑的种类、180 度轴线、动作中剪、库里肖夫效应和蒙太奇，再看镜头百年来怎样先变长、再变短。七个可以动手的模型。", en: "Films change picture every few seconds, yet we rarely notice. Try the types of cuts, the 180-degree rule, match on action, montage and the Kuleshov effect." },
+    tags: [{ zh: "电影", en: "Film" }, { zh: "电影剪辑", en: "Film Editing" }, { zh: "蒙太奇", en: "Montage" }, { zh: "注意力", en: "Attention" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "film", stage: "senior", status: "live", path: "arts/film/how-film-editing-works/", created: "2026-12-24"
   },
   {
     slug: "why-notes-sound-good-together",

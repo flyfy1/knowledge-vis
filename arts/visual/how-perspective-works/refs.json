@@ -48,6 +48,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch6.limit",
+   "to": "how-film-editing-works",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch7.p3",
    "to": "how-perspective-works",
    "anchor": "ch6"
@@ -59,6 +64,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-film-editing-works",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch6"
+    }
+   ]
+  },
   {
    "from": "how-a-camera-makes-a-picture",
    "links": [

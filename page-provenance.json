@@ -5815,6 +5815,21 @@
       "path": "earth/astronomy/what-causes-the-northern-lights/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-film-editing-works": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-film-editing-works-20261224",
+      "kind": "original",
+      "sourceRevision": "3260192c3572ea05ed7933d85954097696ca37e2",
+      "previousSourceRevision": "3260192c3572ea05ed7933d85954097696ca37e2",
+      "scope": {
+        "zh": "整篇长文从零编写：静止的画为什么会动？；放电影的灯一亮一灭，为什么不觉得闪？；剪辑有哪几种？；180 度轴线是什么？越了轴会怎样？；为什么要在动作中间剪？；看电影时，大家的眼睛在看哪？；专门去数，还会漏掉多少剪辑？；蒙太奇是什么？库里肖夫效应是真的吗？；一百年来，镜头真的越来越短吗？；前沿：短视频和头戴设备改变了什么？；怎样看懂一场戏的剪辑？",
+        "en": "Whole essay written from scratch: How do still pictures seem to move?; Why doesn't a film flicker?; What are the main types of cuts?; What is the 180-degree rule, and what happens if you break it?; What is a match on action, and why cut in the middle of a movement?; Where do people look when they watch a film?; How many cuts do you miss, even when you are counting?; What is montage, and is the Kuleshov effect real?; Have shots really been getting shorter for a hundred years?; What are short videos and headsets changing?; How do you analyse the editing of a scene?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "arts/film/how-film-editing-works/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

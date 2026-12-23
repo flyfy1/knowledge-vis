@@ -79,6 +79,15 @@
    ]
   },
   {
+   "from": "how-film-editing-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "how-perspective-works",
    "links": [
     {

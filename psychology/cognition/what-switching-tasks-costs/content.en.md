@@ -428,7 +428,7 @@ In other words, it accounts for {=ch8.r2}% of the differences between people. An
 
 Two other studies are worth knowing (I read only the abstracts). In one, how good people thought they were at multitasking did not match how they did, and those who multitasked most tended not to be the most able. In the other, 200 people did a memory task while driving a simulator. Nearly everyone got worse, and only 2.5% showed no loss. So if you feel you are an exception, the odds are against it, and the feeling itself is not evidence.
 
-"Media multitasking" is mostly measured by asking people to recall their habits, which matches real use only loosely. Rough measurement makes a real relation look weaker. So "very small" is not the last word either. {.take}
+"Media multitasking" is mostly measured by asking people to recall their habits, which matches real use only loosely. Rough measurement makes a real relation look weaker. So "very small" is not the last word either. For why most cuts in a film go unnoticed, see [[how-film-editing-works#ch7|How Film Editing Works, chapter 7]]. {.take}
 
 ## Does the Pomodoro Technique work? And turning off notifications, or time blocking? {#ch9}
 

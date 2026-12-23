@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "how-pixels-reach-a-screen",
- "refs": [],
+ "refs": [
+  {
+   "from": "ch9.limit",
+   "to": "how-film-editing-works",
+   "anchor": "ch1"
+  }
+ ],
  "backlinks": [
   {
    "from": "what-colour-is",
@@ -25,6 +31,15 @@
     {
      "from": "ch5",
      "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "how-film-editing-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch9"
     }
    ]
   },

@@ -149,6 +149,7 @@
     <p class="sub" data-i18n-html="hero.sub">画面突然整个换掉，<br>你为什么常常没注意到？</p>
     <p class="lead" data-i18n-html="hero.lead"><strong>剪辑</strong>就是决定一个镜头在哪一刻停、下一个从哪里开始。画面整个换掉却不觉得跳，主要因为你跟着看的是<strong>人和事</strong>，不是画面本身：谁在哪、他要做什么。只要新画面接得上这几件事，换掉的背景和角度就很少有人在意。有一项小实验让人专门数剪辑，每六处还是漏掉了将近一处。<strong>蒙太奇</strong>来自法语，本义是组装，电影里泛指剪辑；上世纪二十年代的苏联导演还用它指另一件事：两个画面接在一起，生出单独哪个都没有的意思。</p>
     <p class="note" data-i18n-html="hero.note">这篇文章由 AI 写成。外部数字逐条对照过来源；有些论文我只读到摘要，文中会说明。模型都做了简化，我自己定的数会标出来。文中所有画面都是网页自己画的简笔画，没有用任何电影的画面、台词或声音。动画按了才会动；第二章有一小块很淡的闪烁，要先看提示、再按开关才会闪。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-how-film-editing-works-20261224" data-source-revision="3260192c3572ea05ed7933d85954097696ca37e2" data-model="claude-opus-5-6" data-thinking="thinking unavailable"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Claude Code（claude-opus-5-6）从零编写；外部数字逐条对照来源核对（几篇论文只读到摘要，文中注明），模型数字由页面代码算出并有测试钉住；所有画面都是页面自己画的，没有使用任何电影的画面、台词或声音。</span><span class="provenance-en" lang="en">This essay was written from scratch with Claude Code (claude-opus-5-6); outside figures were checked against their sources (for some papers only the abstract, as noted in the text), model numbers come from the page's own code and are pinned by tests, and every picture is drawn by the page: no stills, lines or sound from any film.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-6 · 思考深度：thinking unavailable</span><span class="provenance-en" lang="en">Model: claude-opus-5-6 · Thinking: thinking unavailable</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：静止的画为什么会动？；放电影的灯一亮一灭，为什么不觉得闪？；剪辑有哪几种？；180 度轴线是什么？越了轴会怎样？；为什么要在动作中间剪？；看电影时，大家的眼睛在看哪？；专门去数，还会漏掉多少剪辑？；蒙太奇是什么？库里肖夫效应是真的吗？；一百年来，镜头真的越来越短吗？；前沿：短视频和头戴设备改变了什么？；怎样看懂一场戏的剪辑？。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: How do still pictures seem to move?; Why doesn't a film flicker?; What are the main types of cuts?; What is the 180-degree rule, and what happens if you break it?; What is a match on action, and why cut in the middle of a movement?; Where do people look when they watch a film?; How many cuts do you miss, even when you are counting?; What is montage, and is the Kuleshov effect real?; Have shots really been getting shorter for a hundred years?; What are short videos and headsets changing?; How do you analyse the editing of a scene?.</span></p><p>claude-code-how-film-editing-works-20261224 · <a href="https://github.com/flyfy1/knowledge-vis/commit/3260192c3572ea05ed7933d85954097696ca37e2"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 3260192c</a></p></details>
   </div>
 </header>
 
@@ -190,7 +191,7 @@
   </figure></div>
   <div class="wrap">
     <p data-i18n-html="ch1.p4">有一点得老实说：这个模型受你屏幕的限制。每秒刷新 60 次的屏幕放不匀 24 张画，只能让它们轮流占 2 次和 3 次刷新，所以有的画停得久一点。每秒 120 次的屏幕正好每张 5 次。韦特海默的毫秒数是两条线的实验结果，套在走动的点上只能当参考。</p>
-    <p data-i18n-html="ch1.p5">拖影那一排按钮，模仿的是拍摄时快门开着的那段时间。快门怎样在一张画里留下拖影，《相机是怎么拍出一张照片的？》第四章会细讲（那篇还没上线）；屏幕本身造成的模糊，看<a href="../../../computing/systems/how-pixels-reach-a-screen/#ch9">《像素是怎么到屏幕上的》第九章</a>。画换得不够快，轮子会像在倒转，那是<a href="../../../signal/sampling/sampling/#step7">采样</a>的问题。</p>
+    <p data-i18n-html="ch1.p5">拖影那一排按钮，模仿的是拍摄时快门开着的那段时间。快门怎样在一张画里留下拖影，看<a href="../../visual/how-a-camera-makes-a-picture/#ch4">《相机是怎么拍出一张照片的？》第四章</a>；屏幕本身造成的模糊，看<a href="../../../computing/systems/how-pixels-reach-a-screen/#ch9">《像素是怎么到屏幕上的》第九章</a>。画换得不够快，轮子会像在倒转，那是<a href="../../../signal/sampling/sampling/#step7">采样</a>的问题。</p>
     <p class="take" data-i18n-html="ch1.limit">所以每一次换画，你本来就在替它补上中间的部分。剪辑只是把这件事做得更大：换掉的不是一小步，是整个画面。</p>
   </div>
 </section>
@@ -411,15 +412,18 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../visual/how-perspective-works/">一张平的画，为什么看着有远近？</a>：<a href="../../visual/how-perspective-works/#ch6">该文第 6 章</a> → <a href="#ch4">本页第 4 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../../computing/systems/how-pixels-reach-a-screen/">像素是怎么到屏幕上的</a>：<a href="../../../computing/systems/how-pixels-reach-a-screen/#ch9">该文第 9 章</a> → <a href="#ch1">本页第 1 章</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../../psychology/cognition/what-switching-tasks-costs/">一心多用真的行吗：切换任务要付多少代价</a>：<a href="../../../psychology/cognition/what-switching-tasks-costs/#ch8">该文第 8 章</a> → <a href="#ch7">本页第 7 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.rel.1"><a href="../../../computing/systems/how-pixels-reach-a-screen/">像素是怎么到屏幕上的</a></li>
-      <li data-i18n-html="site.rel.2"><a href="../../../signal/sampling/sampling/">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a></li>
-      <li data-i18n-html="site.rel.3"><a href="../../../psychology/cognition/what-switching-tasks-costs/">一心多用真的行吗：切换任务要付多少代价</a></li>
-      <li data-i18n-html="site.rel.4"><a href="../../visual/how-perspective-works/">一张平的画，为什么看着有远近？</a></li>
-      <li data-i18n-html="site.rel.5"><a href="../../../variants/claude-code/memory-attention/">心理与认知 · 注意、记忆与干扰</a></li>
-      <li data-i18n-html="site.rel.6"><a href="../../../psychology/cognition/signal-detection/">信号检测论 · 分得清，和愿意说“有”，是两回事</a></li>
-      <li data-i18n-html="site.rel.7"><a href="../../../society/networks/why-some-things-go-viral/">为什么有的东西会火，大多数不会</a></li>
+      <li data-i18n-html="site.rel.1"><a href="../../../signal/sampling/sampling/">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a></li>
+      <li data-i18n-html="site.rel.2"><a href="../../../variants/claude-code/memory-attention/">心理与认知 · 注意、记忆与干扰</a></li>
+      <li data-i18n-html="site.rel.3"><a href="../../../psychology/cognition/signal-detection/">信号检测论 · 分得清，和愿意说“有”，是两回事</a></li>
+      <li data-i18n-html="site.rel.4"><a href="../../../society/networks/why-some-things-go-viral/">为什么有的东西会火，大多数不会</a></li>
     </ul>
   </div>
 </section>
@@ -427,10 +431,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>主要来源</strong>（“摘要”表示只读到摘要；全部对照表见本页的写作说明）</p><p><strong>运动与闪烁</strong>：Galifret，<a href="https://doi.org/10.1016/j.crvi.2006.03.008" rel="noopener">2006</a>（韦特海默、波特和放映机亮的次数都引自这篇）；Davis 等，<a href="https://www.nature.com/articles/srep07861" rel="noopener">2015</a>（摘要）；闪光安全的界限，<a href="https://www.w3.org/TR/WCAG22/#dfn-general-flash-and-red-flash-thresholds" rel="noopener">WCAG 2.2</a>。</p><p><strong>剪辑的种类与历史</strong>：<a href="https://filmanalysis.yale.edu/editing/" rel="noopener">耶鲁大学电影分析指南</a>；Bordwell，<a href="https://www.davidbordwell.net/blog/2007/05/27/intensified-continuity-revisited/" rel="noopener">2007</a>（连贯剪辑，《街角的商店》）、<a href="https://www.davidbordwell.net/blog/2008/12/28/a-glance-at-blows/" rel="noopener">2008</a>、<a href="https://www.davidbordwell.net/blog/2011/01/14/planet-hong-kong-the-dragon-dances/" rel="noopener">2011</a>（香港动作片）和<a href="https://www.davidbordwell.net/blog/category/directors-ozu-yasujiro/page/3/" rel="noopener">谈小津</a>；<a href="https://www.bfi.org.uk/sight-and-sound/ozu-yasujiro-master-time" rel="noopener">英国电影协会谈小津</a>；爱森斯坦，<a href="https://doi.org/10.5040/9781838711023.ch-011" rel="noopener">《电影中的第四维》1929</a>（英译）。</p><p><strong>观众怎样看</strong>：Smith 与 Henderson，<a href="https://doi.org/10.16910/jemr.2.2.6" rel="noopener">2008</a>；Mital 等，<a href="https://homepages.inf.ed.ac.uk/rhill2/pubs/Mital_(2011)_Clustering_of_gaze_during_dynamic_scene_viewing.pdf" rel="noopener">2011</a>；Smith，<a href="https://www.davidbordwell.net/blog/2011/02/14/watching-you-watch-there-will-be-blood/" rel="noopener">2011</a>；Smith 与 Mital，<a href="https://doi.org/10.1167/13.8.16" rel="noopener">2013</a>（摘要）；Simons 与 Levin，<a href="https://gwern.net/doc/psychology/cognitive-bias/illusion-of-depth/1998-simons.pdf" rel="noopener">1998</a>（也转述了 1997 年换演员的实验）；Kachkovski 等，<a href="https://pure.hud.ac.uk/ws/files/16045791/Kachkovski_17_180Rule_OA.pdf" rel="noopener">2019</a>；Zhu 等，<a href="https://doi.org/10.1037/aca0000753" rel="noopener">2025</a>（摘要）；Schwan 与 Ildirar，<a href="https://doi.org/10.1177/0956797610372632" rel="noopener">2010</a>（摘要）。</p><p><strong>库里肖夫</strong>：Barratt 等，<a href="https://doi.org/10.1177/0301006616638595" rel="noopener">2016</a>（摘要）；Ildirar 与 Ewing，<a href="https://ueaeprints.uea.ac.uk/62291/" rel="noopener">2018</a>；Calbi 等，<a href="https://doi.org/10.3389/fpsyg.2017.01684" rel="noopener">2017</a>（对 1992 年那次重做的批评）。</p><p><strong>镜头长度</strong>：Cutting，<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5256470/" rel="noopener">2016</a>（《流行电影节奏的演变》）；Cutting 等，<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3485803/" rel="noopener">2011</a>；Salt，<a href="https://cinemetrics.uchicago.edu/article/616e7ecc-7915-4768-b84d-7dec79aa77c2" rel="noopener">Cinemetrics 上的统计</a>；O’Brien，<a href="https://cinemetrics.uchicago.edu/article/27adf18a-21ad-442b-b186-0c7f3b8cb2d1" rel="noopener">2005</a>（有声片初期）；短视频，Zhu 等，<a href="https://arxiv.org/abs/2304.06116" rel="noopener">AutoShot 2023</a>；头显，Serrano 等，<a href="https://doi.org/10.1145/3072959.3073668" rel="noopener">2017</a>。</p></div></footer>
 
-<script src="models.js?v=20261224a"></script>
-<script src="copy.zh.js?v=20261224a"></script>
-<script src="copy.en.js?v=20261224a" onerror="void 0"></script>
-<script src="app.js?v=20261224a"></script>
+<script src="models.js?v=20261224b"></script>
+<script src="copy.zh.js?v=20261224b"></script>
+<script src="copy.en.js?v=20261224b" onerror="void 0"></script>
+<script src="app.js?v=20261224b"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224a"></script>
 </body>
 </html>

@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1969,
-    "edges": 3425,
+    "nodes": 1976,
+    "edges": 3434,
     "trails": 14,
     "questions": 124,
-    "fragments": 385
+    "fragments": 386
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -5128,6 +5128,85 @@
         "reliability-theory-ageing",
         "life-expectancy-vs-lifespan",
         "ageing-frontier"
+      ]
+    },
+    {
+      "concept": "apparent-motion-flicker",
+      "page": "how-pixels-reach-a-screen",
+      "taughtBy": [
+        "framebuffer",
+        "pixel-clock",
+        "tearing-vsync",
+        "variable-refresh",
+        "display-engine",
+        "display-link",
+        "dsc-chroma",
+        "panel-rows",
+        "motion-blur",
+        "hdr-pq",
+        "display-latency",
+        "display-frontier",
+        "display-troubleshoot"
+      ]
+    },
+    {
+      "concept": "apparent-motion-flicker",
+      "page": "sampling",
+      "taughtBy": [
+        "sampling"
+      ]
+    },
+    {
+      "concept": "continuity-editing",
+      "page": "what-switching-tasks-costs",
+      "taughtBy": [
+        "task-switch-cost",
+        "dual-task-interference",
+        "interruption-sequence-errors",
+        "interruption-return-time",
+        "work-in-progress-juggling",
+        "media-multitasking-evidence",
+        "attention-frontier-at-work"
+      ]
+    },
+    {
+      "concept": "axis-of-action",
+      "page": "how-perspective-works",
+      "taughtBy": [
+        "picture-plane-projection",
+        "vanishing-point-horizon",
+        "one-two-three-point-perspective",
+        "parallel-projection-scroll",
+        "camera-distance-perspective",
+        "size-constancy-anamorphosis",
+        "picture-to-3d-frontier"
+      ]
+    },
+    {
+      "concept": "edit-change-blindness",
+      "page": "memory-attention",
+      "taughtBy": [
+        "working-memory-attention"
+      ]
+    },
+    {
+      "concept": "edit-change-blindness",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "film-editing-frontier",
+      "page": "why-some-things-go-viral",
+      "taughtBy": [
+        "branching-process-extinction",
+        "structural-virality",
+        "cultural-market-luck",
+        "emotion-and-sharing",
+        "false-news-spread",
+        "cascade-predictability-limit",
+        "virality-frontier"
       ]
     },
     {
@@ -24929,16 +25008,16 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4187354,
+  "sizeBytes": 4197429,
   "questionsBytes": 173006,
-  "combinedBytes": 4360360,
-  "indexBytes": 78278,
+  "combinedBytes": 4370435,
+  "indexBytes": 78499,
   "chunkBytes": {
     "math.nodes": 72088,
     "math.edges": 218334,
     "math.questions": 36438,
-    "waves.nodes": 95925,
-    "waves.edges": 191437,
+    "waves.nodes": 100743,
+    "waves.edges": 195181,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
     "circuits.edges": 94126,
@@ -24953,13 +25032,13 @@
     "matter.edges": 111308,
     "matter.questions": 7898,
     "life.nodes": 186635,
-    "life.edges": 186346,
+    "life.edges": 186784,
     "life.questions": 2806,
     "earth.nodes": 81153,
     "earth.edges": 120037,
     "earth.questions": 6822,
     "computing.nodes": 515757,
-    "computing.edges": 491106,
+    "computing.edges": 491548,
     "computing.questions": 2766,
     "society.nodes": 416402,
     "society.edges": 575530,
@@ -24969,7 +25048,7 @@
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3036,
-    "titles.zh.waves": 3864,
+    "titles.zh.waves": 4016,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 3536,
@@ -24980,7 +25059,7 @@
     "titles.zh.society": 18376,
     "titles.zh.tech": 4093,
     "titles.en.math": 3582,
-    "titles.en.waves": 4677,
+    "titles.en.waves": 4891,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2479,
     "titles.en.measurement": 4034,
@@ -24993,7 +25072,7 @@
   },
   "titleBytes": {
     "titles.zh.math": 3036,
-    "titles.zh.waves": 3864,
+    "titles.zh.waves": 4016,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 3536,
@@ -25004,7 +25083,7 @@
     "titles.zh.society": 18376,
     "titles.zh.tech": 4093,
     "titles.en.math": 3582,
-    "titles.en.waves": 4677,
+    "titles.en.waves": 4891,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2479,
     "titles.en.measurement": 4034,
@@ -25019,5 +25098,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 105733
+  "upfrontBytes": 105954
 }
