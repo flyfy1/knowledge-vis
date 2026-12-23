@@ -398,7 +398,7 @@ Yangyu 2026-11-19：「请你做一个配置，让 Claude Code 开发的版本�
 ## 2026-12-23：退役（并回原版）
 
 站点负责人 2026-12-23 决定（大意）：以最近两天修订过的原版为主版本，把早先的 Claude 版并进去；没有值得借的就直接用新原版；旧的 Claude 版下线。
-范围只有下表的课（先 8 课，同日再加 solid-geometry、frequency-response、linear-transform，之后又加 buffer-capacity、interference、poisson-process、reflection-refraction、periodic-trends），其余平行版不动，仍按「默认版本」一节的开关走。
+范围只有下表的课（2026-12-23 当天分几批加进来，以下表为准），其余平行版不动，仍按「默认版本」一节的开关走。
 
 一课退役时一起做：
 
