@@ -43,3 +43,8 @@ The reworked model was checked against a separately written charge-balance solve
 Owner's decision: one edition per topic. Borrowed, in new words and with this page's own numbers: the comparison with pure water, where the formula comes from and when it fails, capacity ≈ 0.41 × C with the 1/2 → 1/11 argument, the useful range pKa ± 1 with three pairs, why an off-centre ratio resists only one direction, and the blood example.
 Not borrowed: the buffer-index chart, the two-beaker drawing and the pair picker; the four interactions here already cover their ideas.
 Also new: worked examples, a Q&A step, and a title that says what the page answers. All numbers were computed with app.js or a separate charge-balance solver.
+
+## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
+
+Corrected: the dilution answer said that capacity shrinks by the same factor as the concentration, right after an example at 0.0001 mol/L. A charge-balance solver gives acid capacity / C = 0.41 at 0.1, 0.43 at 0.01, 0.57 at 0.001 and 1.47 at 0.0001 mol/L, so the rule now states its limit. The Chinese wrap-up now says, like the English, that buffering is strongest near pKa.
+Recomputed and unchanged: 4.62, 5.06, 5.00, 4.79, 4.96, 3.05, 0.41 C, 0.08 C, 7.40, ratio 1.5.

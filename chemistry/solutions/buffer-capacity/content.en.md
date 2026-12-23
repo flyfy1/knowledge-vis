@@ -183,7 +183,7 @@ STEP 6 · QUESTIONS {#s6k .step-kicker i18n=text}
 
 Does adding water change the pH of a buffer? {#fq1 .sub tag=h3 i18n=text}
 
-Hardly, because the ratio stays the same. Dilute a 1:1 acetate buffer from 0.1 to 0.001 mol/L and the pH only goes from 4.76 to about 4.79; at 0.0001 mol/L it is about 4.96. The capacity, however, shrinks by the same factor as the concentration. {#fa1 .explain}
+Hardly, because the ratio stays the same. Dilute a 1:1 acetate buffer from 0.1 to 0.001 mol/L and the pH only goes from 4.76 to about 4.79; at 0.0001 mol/L it is about 4.96. The capacity, however, falls with the concentration: at one tenth of the concentration, about one tenth of the acid or base is enough to shift the pH by 1. (Below about 0.001 mol/L this simple rule fails, because the free H⁺ itself is no longer negligible.) {#fa1 .explain}
 
 When is the Henderson–Hasselbalch equation inaccurate? {#fq2 .sub tag=h3 i18n=text}
 
