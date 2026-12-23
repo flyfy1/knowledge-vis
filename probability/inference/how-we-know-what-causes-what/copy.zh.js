@@ -327,6 +327,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.16": "<a href=\"../../../psychology/emotion/what-makes-people-happy/\">钱能买到多少快乐</a>：→ <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.17": "<a href=\"../../../psychology/emotion/what-stress-does/\">压力对身体和脑做了什么</a>：<a href=\"../../../psychology/emotion/what-stress-does/#ch3\">该文第 3 章</a> → <a href=\"#ch6\">本页第 6 章</a>；<a href=\"../../../psychology/emotion/what-stress-does/#ch8\">该文第 8 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.18": "<a href=\"../../../psychology/social/why-we-go-along/\">明明看得出别人错了，为什么还是跟着说</a>：<a href=\"../../../psychology/social/why-we-go-along/#ch9\">该文第 9 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.19": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">基尼系数是什么意思：贫富差距是怎么拉开的</a>：<a href=\"../../../society/inequality/why-the-rich-get-richer/#ch8\">该文第 8 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../everyday/numbers-lie/\">数字没有说谎，结论却错了</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/regression-correlation/\">回归与相关 · 散点云里拉一条最贴的线</a>",

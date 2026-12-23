@@ -168,6 +168,15 @@
      "to": null
     }
    ]
+  },
+  {
+   "from": "why-the-rich-get-richer",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step0"
+    }
+   ]
   }
  ],
  "related": [],

@@ -107,7 +107,8 @@ const STR = {
     "site.bl.6": "<a href=\"../../../investment/rates/what-the-yield-curve-says/\">收益率曲线在说什么</a>：<a href=\"../../../investment/rates/what-the-yield-curve-says/#ch11\">该文第 11 章</a>",
     "site.bl.7": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch4\">该文第 4 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.8": "<a href=\"../random-walks/\">随机游走与布朗运动</a>：<a href=\"../random-walks/#ch6\">该文第 6 章</a> → <a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.9": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch4\">该文第 4 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.9": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">基尼系数是什么意思：贫富差距是怎么拉开的</a>：<a href=\"../../../society/inequality/why-the-rich-get-richer/#ch8\">该文第 8 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.10": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch4\">该文第 4 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -215,7 +216,8 @@ const STR = {
     "site.bl.6": "<a href=\"../../../investment/rates/what-the-yield-curve-says/\">What the Yield Curve Says</a>: <a href=\"../../../investment/rates/what-the-yield-curve-says/#ch11\">its chapter 11</a>",
     "site.bl.7": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch4\">its chapter 4</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.8": "<a href=\"../random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../random-walks/#ch6\">its chapter 6</a> → <a href=\"#step5\">this page step 5</a>",
-    "site.bl.9": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch4\">its chapter 4</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.9": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer</a>: <a href=\"../../../society/inequality/why-the-rich-get-richer/#ch8\">its chapter 8</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.10": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch4\">its chapter 4</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = 'en';

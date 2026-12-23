@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1583 个概念 · 2788 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1589 个概念 · 2796 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3922,6 +3922,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 王朝周期：一种有争议的说法 / The dynastic cycle: a contested idea | ../history/states/why-dynasties-cycle/#ch9 | why-dynasties-cycle |
 | 伦理框架 · 后果、权利、公平与同意 / Ethical frameworks · consequences, rights, fairness and consent | ../psychology/ethics/ethics-decisions/#step0 | ethics-decisions#step0 |
 | 费率与复利 · 1% 吃掉多少 / Fees & compounding · what 1% really costs | ../investment/rates/fees-compounding/#step1 | fees-compounding#step1 |
+| 基尼系数：意思和算法 / The Gini coefficient: meaning and calculation | ../society/inequality/why-the-rich-get-richer/#ch1 | why-the-rich-get-richer |
 | 大萧条的几种解释 / Explanations of the Great Depression | ../history/economy/what-caused-the-great-depression/#ch11 | what-caused-the-great-depression |
 | 利率与债券价格 · 利率升，债价跌 / Interest rates & bond prices · rates up, prices down | ../investment/rates/interest-rates-bonds/#step3 | interest-rates-bonds#step3 |
 | 马尔萨斯陷阱：技术进步变成了更多的人 / The Malthusian Trap: Progress Turned into More People | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch1 | why-the-industrial-revolution-started-in-britain |
@@ -3941,6 +3942,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 比较法：倒推祖先语言 / The comparative method: reconstructing an ancestor | ../language/change/how-languages-change/#ch3 | how-languages-change |
 | 人口—财政模型（图尔钦） / The demographic-fiscal model (Turchin) | ../history/states/why-dynasties-cycle/#ch2 | why-dynasties-cycle |
 | 进度效应：推迟生育让时期生育率偏低 / The tempo effect: postponement lowers period fertility | ../society/population/why-fewer-babies/#ch3 | why-fewer-babies |
+| 各国基尼系数能不能直接比 / Comparing Gini coefficients by country | ../society/inequality/why-the-rich-get-richer/#ch3 | why-the-rich-get-richer |
 | 希普斯定律：读得越多，新词来得越慢 / Heaps' law: the more you read, the slower new words come | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch2 | why-a-few-words-do-most-of-the-work |
 | 高工资、廉价能源与诱致性创新（Allen） / High Wages, Cheap Energy and Induced Innovation (Allen) | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch3 | why-the-industrial-revolution-started-in-britain |
 | 贷款创造存款 / Loans create deposits | ../economics/money/where-money-comes-from/#ch2 | where-money-comes-from |
@@ -3961,6 +3963,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 税基流失：越重越逃，越逃越重 / The shrinking tax base: heavier loads, more flight | ../history/states/why-dynasties-cycle/#ch3 | why-dynasties-cycle |
 | 1930 年代的银行恐慌与货币收缩 / The banking panics of the 1930s and the shrinking of money | ../history/economy/what-caused-the-great-depression/#ch3 | what-caused-the-great-depression |
 | 常用词为什么短：齐夫简略律与高效编码 / Why common words are short: Zipf's law of abbreviation and efficient coding | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch3 | why-a-few-words-do-most-of-the-work |
+| 庭院旧货模型：公平交易也会集中 / The yard-sale model: fair trades that concentrate wealth | ../society/inequality/why-the-rich-get-richer/#ch5 | why-the-rich-get-richer |
 | 字频与覆盖率：几千个字覆盖一本书 / Character frequency and coverage: a few thousand characters cover a book | ../language/writing/how-chinese-characters-work/#ch7 | how-chinese-characters-work |
 | 人口转变与生育率为什么下降 / The demographic transition and why fertility falls | ../society/population/why-fewer-babies/#ch5 | why-fewer-babies |
 | 精英过剩 / Elite overproduction | ../history/states/why-dynasties-cycle/#ch4 | why-dynasties-cycle |
@@ -3971,6 +3974,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 中位选民定理 / The median voter theorem | ../society/civics/same-votes-different-winner/#ch3 | same-votes-different-winner |
 | 优先连接与枢纽：无标度网络 / Preferential attachment and hubs: scale-free networks | ../society/networks/how-small-choices-become-big-patterns/#ch4 | how-small-choices-become-big-patterns |
 | 货币数量与通胀 / Money growth and inflation | ../economics/money/where-money-comes-from/#ch4 | where-money-comes-from |
+| r 大于 g 与财富的长尾 / r > g and the tail of the wealth distribution | ../society/inequality/why-the-rich-get-richer/#ch6 | why-the-rich-get-richer |
 | 《劳工法》：用法律压工资 / The Statute of Labourers: Capping Wages by Law | ../history/economy/what-the-black-death-changed/#ch7 | what-the-black-death-changed |
 | 声调的产生 / Tonogenesis: where tones come from | ../language/change/how-languages-change/#ch7 | how-languages-change |
 | 中国的银本位与 1930 年代 / China's silver standard in the 1930s | ../history/economy/what-caused-the-great-depression/#ch8 | what-caused-the-great-depression |
@@ -3980,6 +3984,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 复杂性的回报递减（泰恩特） / Diminishing returns on complexity (Tainter) | ../history/states/why-dynasties-cycle/#ch5 | why-dynasties-cycle |
 | 友谊悖论：你的朋友比你朋友多 / The friendship paradox: your friends have more friends | ../society/networks/how-small-choices-become-big-patterns/#ch5 | how-small-choices-become-big-patterns |
 | 通胀的赢家和输家 / Who wins and loses from inflation | ../economics/money/where-money-comes-from/#ch5 | where-money-comes-from |
+| 代际收入流动 / Intergenerational income mobility | ../society/inequality/why-the-rich-get-richer/#ch8 | why-the-rich-get-richer |
 | 提前还款：缩短年限还是减少月供 / Prepaying: shorten the term or lower the payment | ../economics/money/where-a-mortgage-payment-goes/#ch5 | where-a-mortgage-payment-goes |
 | 鼓励生育的政策效果有多大 / How much pro-natal policies achieve | ../society/population/why-fewer-babies/#ch7 | why-fewer-babies |
 | 黑死病与农奴制：西欧瓦解，东欧加强 / The Black Death and Serfdom: Two Paths | ../history/economy/what-the-black-death-changed/#ch8 | what-the-black-death-changed |
@@ -3990,6 +3995,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 浮动利率：利率变了月供怎么变 / Floating rates: what a rate change does to the payment | ../economics/money/where-a-mortgage-payment-goes/#ch6 | where-a-mortgage-payment-goes |
 | 语言年代学：词汇时钟为什么不准 / Glottochronology: why the word clock fails | ../language/change/how-languages-change/#ch9 | how-languages-change |
 | 工业革命的几种解释：一张账与前沿 / Explaining the Industrial Revolution: A Ledger and the Frontier | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch10 | why-the-industrial-revolution-started-in-britain |
+| 不平等测量的争论（2026） / The dispute over measuring inequality (2026) | ../society/inequality/why-the-rich-get-richer/#ch10 | why-the-rich-get-richer |
 | 利息是时间的价格 / Interest as the price of time | ../economics/money/where-money-comes-from/#ch6 | where-money-comes-from |
 | 前沿：每秒多少比特，每字多少比特 / Frontier: bits per second, bits per character | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch7 | why-a-few-words-do-most-of-the-work |
 | 网络上的传播：门槛、枢纽和复杂传染 / Spreading on networks: thresholds, hubs and complex contagion | ../society/networks/how-small-choices-become-big-patterns/#ch6 | how-small-choices-become-big-patterns |
@@ -4350,7 +4356,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-358 个页面拥有 1580 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+359 个页面拥有 1586 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -8303,6 +8309,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 旁观者效应与责任分散 / The bystander effect and diffusion of responsibility | `psychology/social/why-we-go-along/#ch5` |
 | 多数无知：人人都以为别人赞成 / Pluralistic ignorance: everyone thinks everyone else agrees | `psychology/social/why-we-go-along/#ch6` |
 | 从众研究的前沿：线上的从众（2026） / The frontier of conformity research: conformity online (2026) | `psychology/social/why-we-go-along/#ch10` |
+
+### 基尼系数是什么意思：贫富差距是怎么拉开的 / Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer
+
+`society/inequality/why-the-rich-get-richer/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 基尼系数：意思和算法 / The Gini coefficient: meaning and calculation | `society/inequality/why-the-rich-get-richer/#ch1` |
+| 各国基尼系数能不能直接比 / Comparing Gini coefficients by country | `society/inequality/why-the-rich-get-richer/#ch3` |
+| 庭院旧货模型：公平交易也会集中 / The yard-sale model: fair trades that concentrate wealth | `society/inequality/why-the-rich-get-richer/#ch5` |
+| r 大于 g 与财富的长尾 / r > g and the tail of the wealth distribution | `society/inequality/why-the-rich-get-richer/#ch6` |
+| 代际收入流动 / Intergenerational income mobility | `society/inequality/why-the-rich-get-richer/#ch8` |
+| 不平等测量的争论（2026） / The dispute over measuring inequality (2026) | `society/inequality/why-the-rich-get-richer/#ch10` |
 
 ### 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns
 

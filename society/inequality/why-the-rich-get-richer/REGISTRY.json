@@ -17,7 +17,7 @@
     { "id": "gini-calculation", "anchor": "#ch1",
       "title": { "zh": "基尼系数：意思和算法", "en": "The Gini coefficient: meaning and calculation" },
       "desc": { "zh": "两条等价的路：任意两人差距的平均值除以平均数的两倍；或洛伦兹曲线与对角线之间的面积占整个三角形的比例。n 个人时最大值是 1 − 1/n。", "en": "Two equal routes: the average gap between any two people over twice the mean, or the area between the Lorenz curve and the diagonal as a share of the triangle. With n people the maximum is 1 − 1/n." },
-      "aliases": { "zh": ["基尼系数怎么计算", "基尼系数计算公式", "基尼系数是什么意思", "平均差"], "en": ["how to calculate the gini coefficient", "gini coefficient formula", "gini coefficient meaning", "gini coefficient calculator", "mean absolute difference"] },
+      "aliases": { "zh": ["基尼系数", "洛伦兹曲线", "基尼系数怎么计算", "基尼系数计算公式", "基尼系数是什么意思", "平均差"], "en": ["gini coefficient", "lorenz curve", "how to calculate the gini coefficient", "gini coefficient formula", "gini coefficient meaning", "gini coefficient calculator", "mean absolute difference"] },
       "relatedPages": ["how-an-economy-is-measured", "integral", "numbers-lie"] },
     { "id": "gini-by-country-comparability", "anchor": "#ch3",
       "title": { "zh": "各国基尼系数能不能直接比", "en": "Comparing Gini coefficients by country" },

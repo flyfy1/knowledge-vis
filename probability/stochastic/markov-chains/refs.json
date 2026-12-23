@@ -80,6 +80,15 @@
    ]
   },
   {
+   "from": "why-the-rich-get-richer",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "how-small-choices-become-big-patterns",
    "links": [
     {

@@ -58,6 +58,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch4.limit",
+   "to": "why-the-rich-get-richer",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch5.p1",
    "to": "scarcity-moves",
    "anchor": "c12"
@@ -165,6 +170,15 @@
     {
      "from": "ch7",
      "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "why-the-rich-get-richer",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch4"
     }
    ]
   }

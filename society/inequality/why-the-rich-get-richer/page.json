@@ -1,6 +1,18 @@
 {
   "slug": "why-the-rich-get-richer",
   "kind": "essay",
+  "created": "2026-12-23",
+  "category": "society",
+  "subtopic": "inequality",
+  "stage": "senior",
+  "status": "live",
+  "path": "society/inequality/why-the-rich-get-richer/",
+  "tags": [
+    { "zh": "基尼系数", "en": "Gini Coefficient" },
+    { "zh": "贫富差距", "en": "Inequality" },
+    { "zh": "财富分配", "en": "Wealth Distribution" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
   "version": "20261223b",

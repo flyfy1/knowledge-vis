@@ -142,6 +142,7 @@ window.KNOWLEDGE_SUBTOPICS = {
   "society": [
     { id: "civics", name: { zh: "投票与规则", en: "Voting & Rules" } },
     { id: "networks", name: { zh: "网络与集体行为", en: "Networks & Collective Behaviour" } },
+    { id: "inequality", name: { zh: "贫富与机会", en: "Inequality and Opportunity" } },
     { id: "population", name: { zh: "人口与家庭", en: "Population & Family" } }
   ],
   "earth": [
@@ -351,6 +352,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-the-black-death-changed",
   "how-evolution-works",
   "what-caused-the-great-depression",
+  "why-the-rich-get-richer",
   "scarcity-moves"
 ];
 
@@ -3066,6 +3068,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "阿希的线段实验里三分之一的回答跟了明显错的多数；米尔格拉姆的电击实验和斯坦福监狱实验后来被翻出档案重读；旁观的人越多，每个人越不伸手；人人私下反对、又都以为别人赞成。这篇从从众的两种理由讲起，五个可以动手的模型，再看哪些经典实验站住了，最后是线上从众的前沿和让一屋子人敢说不同意见的办法。", en: "In Asch's line experiment a third of the answers followed an obviously wrong majority; Milgram's shock studies and the Stanford Prison Experiment were later reread from their archives; the more people stand by, the less each one acts; everyone privately disagrees and assumes everyone else agrees. Starting from the two reasons people conform, with five hands-on models; then which classic experiments held up, the frontier of conformity online, and how to get a room to voice disagreement." },
     tags: [{ zh: "社会心理学", en: "Social Psychology" }, { zh: "从众与服从", en: "Conformity and Obedience" }, { zh: "重复危机", en: "Replication Crisis" }, { zh: "长文", en: "Long-form Essay" }],
     category: "psychology", subtopic: "social", stage: "senior", status: "live", path: "psychology/social/why-we-go-along/", created: "2026-12-10"
+  },
+  {
+    slug: "why-the-rich-get-richer",
+    title: { zh: "基尼系数是什么意思：贫富差距是怎么拉开的", en: "Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer" },
+    desc: { zh: "基尼系数是什么意思、怎么计算、各国是多少？先用五个人的收入手算一遍，再看贫富差距怎样被运气、资本回报、工资、婚姻、遗产和税收拉开或收窄。", en: "What the Gini coefficient means, how to calculate it and its value by country, then how luck, returns, pay, marriage, inheritance and tax move inequality." },
+    tags: [{ zh: "基尼系数", en: "Gini Coefficient" }, { zh: "贫富差距", en: "Inequality" }, { zh: "财富分配", en: "Wealth Distribution" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "society", subtopic: "inequality", stage: "senior", status: "live", path: "society/inequality/why-the-rich-get-richer/", created: "2026-12-23"
   },
   {
     slug: "how-small-choices-become-big-patterns",

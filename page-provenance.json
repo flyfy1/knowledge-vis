@@ -5271,6 +5271,21 @@
       "path": "history/economy/what-caused-the-great-depression/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-the-rich-get-richer": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-the-rich-get-richer-20261223",
+      "kind": "original",
+      "sourceRevision": "bba04e450f7cc1a4b80ae3e96a35298b671db793",
+      "previousSourceRevision": "bba04e450f7cc1a4b80ae3e96a35298b671db793",
+      "scope": {
+        "zh": "整篇长文从零编写：基尼系数是什么意思？；基尼系数怎么计算？；各国的基尼系数是多少？；收入差距和财富差距是一回事吗？；光靠运气，钱也会集中吗？；资本回报：“r 大于 g”说的是什么？；工资差距和“找相似的人结婚”，各有多大作用？；父母的位置会传给孩子多少？；税和转移支付能缩小多少差距？；差距到底在不在扩大？专家还在争什么（2026）；“最富的 1% 拥有 35%”该怎么读？六个问题",
+        "en": "Whole essay written from scratch: What Does the Gini Coefficient Mean?; How Do You Calculate the Gini Coefficient?; What Is the Gini Coefficient by Country?; Is Wealth Inequality the Same as Income Inequality?; Can Luck Alone Make the Rich Richer?; Returns on Capital: What Does \"r > g\" Mean?; How Much Do Pay and Marrying Someone Similar Matter?; How Much of Their Position Do Parents Pass On?; How Much Do Taxes and Transfers Reduce Inequality?; Is Inequality Rising? What Experts Still Dispute (2026); \"The Top 1% Own 35%\": Six Questions to Ask"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "society/inequality/why-the-rich-get-richer/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

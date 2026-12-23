@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1583,
-    "edges": 2788,
+    "nodes": 1589,
+    "edges": 2796,
     "trails": 14,
     "questions": 124,
-    "fragments": 329
+    "fragments": 330
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -17371,6 +17371,188 @@
       ]
     },
     {
+      "concept": "gini-calculation",
+      "page": "how-an-economy-is-measured",
+      "taughtBy": [
+        "gdp-three-ways",
+        "price-indexes-chain-fisher",
+        "cpi-oer-hedonic-core",
+        "growth-traps-saar-revisions",
+        "ppp-balassa-samuelson-gini",
+        "labour-u3-u6-beveridge-okun",
+        "business-cycle-sahm-potential",
+        "solow-growth-accounting-tfp",
+        "beyond-gdp-boundaries",
+        "frontier-gdpb-2025sna-nowcasting"
+      ]
+    },
+    {
+      "concept": "gini-calculation",
+      "page": "integral",
+      "taughtBy": [
+        "integral"
+      ]
+    },
+    {
+      "concept": "gini-calculation",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "gini-by-country-comparability",
+      "page": "how-an-economy-is-measured",
+      "taughtBy": [
+        "gdp-three-ways",
+        "price-indexes-chain-fisher",
+        "cpi-oer-hedonic-core",
+        "growth-traps-saar-revisions",
+        "ppp-balassa-samuelson-gini",
+        "labour-u3-u6-beveridge-okun",
+        "business-cycle-sahm-potential",
+        "solow-growth-accounting-tfp",
+        "beyond-gdp-boundaries",
+        "frontier-gdpb-2025sna-nowcasting"
+      ]
+    },
+    {
+      "concept": "gini-by-country-comparability",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "yard-sale-wealth-condensation",
+      "page": "scarcity-moves",
+      "taughtBy": [
+        "opportunity-cost",
+        "marginal-thinking",
+        "sunk-cost",
+        "comparative-advantage",
+        "price-signal",
+        "incentives",
+        "market-failure",
+        "growth-from-ideas",
+        "spending-is-income",
+        "income-to-the-scarce",
+        "institutions-trust",
+        "ai-cheap-thinking",
+        "ai-tasks-wages",
+        "relative-prices-after-ai",
+        "ai-forecast"
+      ]
+    },
+    {
+      "concept": "yard-sale-wealth-condensation",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "r-minus-g-wealth-tail",
+      "page": "compound-interest",
+      "taughtBy": [
+        "compound-interest"
+      ]
+    },
+    {
+      "concept": "r-minus-g-wealth-tail",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "r-minus-g-wealth-tail",
+      "page": "why-housing-costs-so-much",
+      "taughtBy": [
+        "land-value-location-rent",
+        "housing-supply-elasticity",
+        "user-cost-price-to-rent",
+        "mortgage-credit-house-prices",
+        "housing-demand-demographics",
+        "housing-wealth-collateral",
+        "housing-frontier"
+      ]
+    },
+    {
+      "concept": "intergenerational-income-mobility",
+      "page": "markov-chains",
+      "taughtBy": [
+        "markov-chains"
+      ]
+    },
+    {
+      "concept": "intergenerational-income-mobility",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "inequality-measurement-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "inequality-measurement-frontier",
+      "page": "where-taxes-fall",
+      "taughtBy": [
+        "tax-incidence-elasticity-shares",
+        "deadweight-loss-revenue-hump",
+        "marginal-average-tax-rate",
+        "vat-value-added-chain",
+        "price-controls-shortage",
+        "land-tax-inelastic-base",
+        "tax-frontier-2026"
+      ]
+    },
+    {
       "concept": "skylight-is-scattered-sunlight",
       "page": "climate-energy",
       "taughtBy": [
@@ -18104,13 +18286,13 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3495644,
+  "sizeBytes": 3506408,
   "questionsBytes": 173006,
-  "combinedBytes": 3668650,
-  "indexBytes": 63418,
+  "combinedBytes": 3679414,
+  "indexBytes": 63659,
   "chunkBytes": {
     "math.nodes": 67019,
-    "math.edges": 205061,
+    "math.edges": 205519,
     "math.questions": 36438,
     "waves.nodes": 80345,
     "waves.edges": 164842,
@@ -18122,7 +18304,7 @@
     "systems.edges": 119960,
     "systems.questions": 21577,
     "measurement.nodes": 46300,
-    "measurement.edges": 192459,
+    "measurement.edges": 194021,
     "measurement.questions": 30126,
     "matter.nodes": 74163,
     "matter.edges": 91105,
@@ -18136,19 +18318,19 @@
     "computing.nodes": 510579,
     "computing.edges": 479109,
     "computing.questions": 2766,
-    "society.nodes": 323491,
-    "society.edges": 478065,
+    "society.nodes": 328582,
+    "society.edges": 482187,
     "society.questions": 3743,
     "tech.nodes": 59292,
     "tech.edges": 111080,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 59857,
-    "titles.en": 70167
+    "titles.zh": 60055,
+    "titles.en": 70434
   },
   "titleBytes": {
-    "zh": 59857,
-    "en": 70167
+    "zh": 60055,
+    "en": 70434
   },
-  "upfrontBytes": 133585
+  "upfrontBytes": 134093
 }

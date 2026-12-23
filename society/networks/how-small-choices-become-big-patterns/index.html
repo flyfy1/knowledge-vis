@@ -279,7 +279,7 @@
     <p data-i18n-html="ch4.p2">两张网的平均连接数都是 4.0（每个新节点带来 2 条线，每条线算在两端）。纯优先连接长出来的网，最大的节点有 140 条线，前 1% 的节点占了全部连线的 11%；随机挑的网，最大的节点只有 19 条，前 1% 占 3.7%。优先连接的网里，中位数只有 2，比平均数小得多，和收入分布一样，平均数被少数巨富拉高，见<a href="../../../probability/everyday/numbers-lie/#c8">《数字没有说谎，结论却错了》里长尾的平均数与中位数</a>。理论上，纯优先连接的度分布在大网络里是 P(k) = 2m(m+1) / k(k+1)(k+2)，尾巴按 k 的负三次方下降，是幂律；只有 2 个连接的节点应占一半，这张网里是 51%。幂律尾巴意味着方差可以大得离谱，金融回报里的肥尾是同一种数学，见<a href="../../../probability/stochastic/random-walks/#ch5">《随机游走与布朗运动》第 5 章</a>。</p>
     <p data-i18n-html="ch4.p3">枢纽的位置很重要，搜索引擎就利用了这一点：一个网页重要，是因为有很多重要的网页链接它。<a href="../../../computing/algorithms/pagerank/#step2">PageRank</a>把这个循环定义变成一个随机冲浪者的<a href="../../../probability/stochastic/markov-chains/#step3">马尔可夫链</a>，它在链接网络上的长期停留比例就是网页的排名；枢纽会吸走大部分的停留时间。</p>
     <p data-i18n-html="ch4.p4">“无标度网络”这个名字说的就是这种幂律尾巴：没有一个典型的规模。它曾被认为几乎无处不在，但这一点后来受到严格检验：2019 年，安娜·布罗伊多和亚伦·克劳塞特用统一的统计方法检查了近一千个真实网络，发现严格意义上的幂律其实少见；社交网络最多只是“弱无标度”，很多网络用对数正态分布拟合得一样好甚至更好。巴拉巴西等人回应说，判断标准太严。双方都同意的是：真实网络普遍有重尾和枢纽，争议在于尾巴是不是严格的幂律、机制是不是只有优先连接。</p>
-    <p class="take" data-i18n-html="ch4.limit">模型里节点永不离开，连线永不断开，老节点永远占优；真实网络里，新来的明星可以后来居上（模型的改进版给每个节点一个“适应度”），连线也有成本和上限，一个人不可能有一百万个真朋友。</p>
+    <p class="take" data-i18n-html="ch4.limit">模型里节点永不离开，连线永不断开，老节点永远占优；真实网络里，新来的明星可以后来居上（模型的改进版给每个节点一个“适应度”），连线也有成本和上限，一个人不可能有一百万个真朋友。财富的顶端也有这样的长尾，来历却不同，见<a href="../../inequality/why-the-rich-get-richer/#ch6">《基尼系数是什么意思》第 6 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch5">
@@ -432,6 +432,7 @@
       <li data-i18n-html="site.bl.3"><a href="../../../language/change/how-languages-change/">语言为什么会变</a>：<a href="../../../language/change/how-languages-change/#ch4">该文第 4 章</a> → <a href="#ch2">本页第 2 章</a></li>
       <li data-i18n-html="site.bl.4"><a href="../../../language/statistics/why-a-few-words-do-most-of-the-work/">为什么一百个词就占了一半的话</a>：<a href="../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch5">该文第 5 章</a> → <a href="#ch4">本页第 4 章</a></li>
       <li data-i18n-html="site.bl.5"><a href="../../../psychology/social/why-we-go-along/">明明看得出别人错了，为什么还是跟着说</a>：→ <a href="#ch2">本页第 2 章</a>；<a href="../../../psychology/social/why-we-go-along/#ch6">该文第 6 章</a> → <a href="#ch2">本页第 2 章</a>；<a href="../../../psychology/social/why-we-go-along/#ch10">该文第 10 章</a> → <a href="#ch7">本页第 7 章</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../../inequality/why-the-rich-get-richer/">基尼系数是什么意思：贫富差距是怎么拉开的</a>：<a href="../../inequality/why-the-rich-get-richer/#ch6">该文第 6 章</a> → <a href="#ch4">本页第 4 章</a></li>
     </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">

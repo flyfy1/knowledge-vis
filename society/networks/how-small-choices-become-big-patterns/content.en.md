@@ -221,7 +221,7 @@ The position of hubs matters, and search engines exploit this. A page is importa
 
 The name "scale-free network" refers to this power-law tail: there is no typical size. The idea was once thought to hold almost everywhere, but it was later tested rigorously. In 2019, Anna Broido and Aaron Clauset used a unified statistical method to examine nearly a thousand real networks and found that strict power laws are rare. Social networks are at most "weakly scale-free", and many networks fit a log-normal distribution just as well or better. Barabási and colleagues responded that the criteria were too strict. Both sides agree that real networks commonly have heavy tails and hubs. The dispute is over whether the tails are strictly power laws and whether preferential attachment is the only mechanism.
 
-In the model, nodes never leave, links never break, and old nodes always keep the advantage. In real networks, new stars can overtake the old (an improved version of the model gives each node a "fitness" value). Links also have costs and limits: no one can have a million real friends. {.take}
+In the model, nodes never leave, links never break, and old nodes always keep the advantage. In real networks, new stars can overtake the old (an improved version of the model gives each node a "fitness" value). Links also have costs and limits: no one can have a million real friends. Wealth has a long tail like this at the top, from a different cause; see [[why-the-rich-get-richer#ch6|Wealth Inequality and the Gini Coefficient, chapter 6]]. {.take}
 
 ## Your friends have more friends than you {#ch5}
 

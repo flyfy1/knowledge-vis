@@ -1178,6 +1178,16 @@ chapters.push(
   ['斯穆特霍利关税法', 'smoot-hawley', SLUMP + '#ch9'],
   ['新政有没有结束大萧条', 'what ended the great depression', SLUMP + '#ch10'],
 );
+// why-the-rich-get-richer (2026-12-23, society/inequality). It owns the Gini names since registration; "inequality" stays with the older pages.
+const RICH = 'society/inequality/why-the-rich-get-richer/';
+chapters.push(
+  ['基尼系数', 'gini coefficient', RICH + '#ch1'],
+  ['洛伦兹曲线', 'lorenz curve', RICH + '#ch1'],
+  ['各国基尼系数', 'gini coefficient by country', RICH + '#ch3'],
+  ['庭院旧货模型', 'yard-sale model', RICH + '#ch5'],
+  ['皮凯蒂', 'piketty', RICH + '#ch6'],
+  ['代际收入流动', 'intergenerational income mobility', RICH + '#ch8'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

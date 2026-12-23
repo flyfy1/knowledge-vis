@@ -87,3 +87,11 @@ Final build: 709/709 model checks, 401/401 browser checks, canvas sweep PASS ove
 Still read only as an abstract or summary: the papers listed above under that heading. Lorenz 1905 and Rosen 1981: reference checked, paper not opened.
 
 Verified-By: Claude Code (claude-opus-5-6, thinking unavailable), independent review: facts and sources, models recomputed, zh against en, browser and canvas runs on the final build
+
+## Status 2026-12-23 (registrar)
+
+Registered in the new subtopic society/inequality (贫富与机会 / Inequality and Opportunity), stage senior. 8 of the 9 proposed edges added after checking
+each against its chapter; inequality-measurement-frontier > where-taxes-fall was left out, because no concept of that page covers what ch10 discusses.
+"gini coefficient", "lorenz curve", 基尼系数 and 洛伦兹曲线 moved from ppp-balassa-samuelson-gini to gini-calculation; "inequality" and 贫富差距 stay.
+Back-links added on how-an-economy-is-measured (ch5), where-taxes-fall, where-wages-come-from, why-housing-costs-so-much,
+how-small-choices-become-big-patterns and scarcity-moves (ch9).

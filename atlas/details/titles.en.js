@@ -1166,6 +1166,7 @@ Auctions: bidding and telling the truth
 The dynastic cycle: a contested idea
 Ethical frameworks · consequences, rights, fairness and consent
 Fees & compounding · what 1% really costs
+The Gini coefficient: meaning and calculation
 Explanations of the Great Depression
 Interest rates & bond prices · rates up, prices down
 The Malthusian Trap: Progress Turned into More People
@@ -1185,6 +1186,7 @@ The level-payment (annuity) formula
 The comparative method: reconstructing an ancestor
 The demographic-fiscal model (Turchin)
 The tempo effect: postponement lowers period fertility
+Comparing Gini coefficients by country
 Heaps' law: the more you read, the slower new words come
 High Wages, Cheap Energy and Induced Innovation (Allen)
 Loans create deposits
@@ -1205,6 +1207,7 @@ How new forms spread: preference and drift
 The shrinking tax base: heavier loads, more flight
 The banking panics of the 1930s and the shrinking of money
 Why common words are short: Zipf's law of abbreviation and efficient coding
+The yard-sale model: fair trades that concentrate wealth
 Character frequency and coverage: a few thousand characters cover a book
 The demographic transition and why fertility falls
 Elite overproduction
@@ -1215,6 +1218,7 @@ Redundancy and entropy rate of language
 The median voter theorem
 Preferential attachment and hubs: scale-free networks
 Money growth and inflation
+r > g and the tail of the wealth distribution
 The Statute of Labourers: Capping Wages by Law
 Tonogenesis: where tones come from
 China's silver standard in the 1930s
@@ -1224,6 +1228,7 @@ Dialect continuum: language or dialect
 Diminishing returns on complexity (Tainter)
 The friendship paradox: your friends have more friends
 Who wins and loses from inflation
+Intergenerational income mobility
 Prepaying: shorten the term or lower the payment
 How much pro-natal policies achieve
 The Black Death and Serfdom: Two Paths
@@ -1234,6 +1239,7 @@ Epidemics and Scapegoats
 Floating rates: what a rate change does to the payment
 Glottochronology: why the word clock fails
 Explaining the Industrial Revolution: A Ledger and the Frontier
+The dispute over measuring inequality (2026)
 Interest as the price of time
 Frontier: bits per second, bits per character
 Spreading on networks: thresholds, hubs and complex contagion
