@@ -6,11 +6,12 @@ same layout." knowledge.integ.life is product `knowledge` in the @integ-life/ui 
 
 ## Layout
 
-`[logo ▾ | 知识图谱 / Knowledge Graph] ……… [language]`
+`[logo ▾ | 知识图谱 / Knowledge Graph] ……… [language] [Log in]`, or the account menu once logged in
 
 - Logo ▾ opens the product switcher; the wordmark links home (`/`, or `/en/` in the English tree). The package
   hides the wordmark at 400 px or less.
-- Language: one select, 中文 / English. No Sign in (the site has no accounts) and no appearance control (each page
+- Language: one select, 中文 / English (inside the account menu once logged in). Log in and the account menu are
+  described in specs/reader-accounts.md. No appearance control (each page
   has one fixed look).
 - The page's own 中 | EN buttons (`#langToggle`, `.lang-toggle`, `.lang` or a bare pair) are hidden once the bar is
   up (`html.kg-family-bar`); they stay in the markup, and come back if the bar's module fails to load.
