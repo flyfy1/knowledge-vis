@@ -2,8 +2,8 @@
   "slug": "linear-transform",
   "kind": "lesson",
   "title": {
-    "zh": "二维线性变换 · 矩阵如何挪动平面",
-    "en": "2D Linear Transformations · How Matrices Move the Plane"
+    "zh": "线性变换（线性映射）：矩阵、行列式与算例",
+    "en": "Linear Map (Linear Transformation): Matrix and Examples"
   },
   "desc": {
     "zh": "线性变换保持向量的加法和数乘，在平面上等于乘一个 2 × 2 矩阵。拖动矩阵看网格变形，并用算例学会求像、行列式、逆矩阵和复合。",
