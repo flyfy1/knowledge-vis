@@ -3494,8 +3494,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-when-buyers-cant-see-quality-20261125",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
-      "previousSourceRevision": "07a21b1bc9d36fb46f425c2f9a865d4e913fffb0",
+      "sourceRevision": "76138855a6c098816d24cea983a3504b2cb0a685",
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：风险厌恶与确定性等价、风险池化、柠檬市场与逆向选择、保险的死亡螺旋与强制参保、免赔额菜单与筛选、信号、道德风险与自付比例、信贷配给、信用分、大数据定价与参保规则的前沿",
         "en": "Whole essay written from scratch: risk aversion and the certainty equivalent, risk pooling, the market for lemons and adverse selection, the insurance death spiral and mandates, deductible menus and screening, signalling, moral hazard and co-pays, credit rationing, credit scores, the frontier of data-driven pricing and enrolment rules"
@@ -3704,8 +3704,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-a-few-firms-win-20261202",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
-      "previousSourceRevision": "07e86f37c2368ac834f9e7381a771947d06b548b",
+      "sourceRevision": "76138855a6c098816d24cea983a3504b2cb0a685",
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：定价权：卖家为什么故意少卖；成本结构决定市场能容下几家；几家之间：数量竞争、价格竞争和差异化；进入：一个市场能养活几家；网络效应：用的人越多越值钱；两个标准的赛跑：小事件决定大结果；双边平台：为什么一边免费；数据与学习：越用越好，就会越来越大吗；捆绑、纵向一体化与自我优待；赢家通吃不是必然；怎么测量市场势力；前沿在哪：AI 这一摞生意；读懂一条反垄断新闻",
         "en": "Whole essay written from scratch: Pricing Power: Why a Seller Holds Back Output; Cost Structure Sets How Many Firms Fit; Among a Few Firms: Quantity, Price, and Differentiation; Entry: How Many Firms a Market Can Support; Network Effects: More Valuable as More People Use It; Two Standards Racing: Small Events Decide Big Outcomes; Two-Sided Platforms: Why One Side Is Free; Data and Learning: Does Getting Better Always Make You Bigger?; Tying, Vertical Integration, and Self-Preferencing; Winner-Take-All Is Not Inevitable; How Market Power Is Measured; Where the Frontier Is: The AI Stack; How to Read an Antitrust Headline"
@@ -4019,8 +4019,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-blockchain-agrees-20261202",
       "kind": "original",
-      "sourceRevision": "73a5e1219b22ecde35940f49e4d17e308bd56bbf",
-      "previousSourceRevision": "932b131bc231ddfda50761cbe814c5c7f575aa1c",
+      "sourceRevision": "76138855a6c098816d24cea983a3504b2cb0a685",
+      "previousSourceRevision": "73a5e1219b22ecde35940f49e4d17e308bd56bbf",
       "scope": {
         "zh": "整篇长文从零编写：把每一页的指纹写进下一页；用一条路径证明一笔交易在账里；花电来投票：工作量证明与难度；等几个确认才算数：追上来的概率；押钱来投票：权益证明与拜占庭容错；矿工为什么守规矩：激励与攻击成本；账本上的程序；前沿在哪（2026 年 12 月）：吞吐量、最终性和能耗",
         "en": "Whole essay written from scratch: Writing Each Page's Fingerprint Into the Next; Proving a Transaction Is in the Ledger With One Path; Voting With Electricity: Proof of Work and Difficulty; Wait for Confirmations: The Odds of Catching Up; Voting With Staked Money: Proof of Stake and Byzantine Fault Tolerance; Why Miners Follow the Rules: Incentives and the Cost of Attack; Programs on the Ledger; Where the Frontier Is (December 2026): Throughput, Finality and Energy"
@@ -4402,7 +4402,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-we-go-along-20261210",
       "kind": "original",
-      "sourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0",
+      "sourceRevision": "76138855a6c098816d24cea983a3504b2cb0a685",
       "scope": {
         "zh": "整篇长文从零编写：明明看得出别人错了，为什么还是跟着说",
         "en": "Whole essay written from scratch: Why We Go Along with Others"
@@ -4411,7 +4411,7 @@
       "path": "psychology/social/why-we-go-along/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "91049c6c6858a7226f584d838e50d8ece881e219"
+      "previousSourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0"
     },
     "why-the-industrial-revolution-started-in-britain": {
       "developer": "Claude Code",
@@ -5198,7 +5198,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-strangers-cooperate-20261223",
       "kind": "original",
-      "sourceRevision": "784846eaa0621c9da3ec7f26a9d83085d02611c3",
+      "sourceRevision": "76138855a6c098816d24cea983a3504b2cb0a685",
       "previousSourceRevision": "784846eaa0621c9da3ec7f26a9d83085d02611c3",
       "scope": {
         "zh": "整篇长文从零编写：占便宜更划算，为什么还有人合作？；还会再见面，结果会有什么不同？；以牙还牙是什么策略？它为什么赢了？；一次误会之后，以牙还牙会怎样？；你没见过我，为什么肯帮我？；大家凑钱，为什么越凑越少？；允许罚人，合作就能保住吗？；公地悲剧是什么意思？公地一定会毁掉吗？；哪些实验站住了，哪些没有？；现在还在争什么？；怎样设计一个让人愿意合作的规则？",
