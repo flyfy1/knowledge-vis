@@ -8,7 +8,6 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const EXCEPTIONS = {
   'demos/scarcity-moves/': 'a demo',
-  'probability/basics/genetics-probability/': 'not converted yet: waiting for a fix from another branch',
   'probability/everyday/numbers-lie/': 'not converted yet: waiting for release 11, which edits its strings'
 };
 
