@@ -49,7 +49,7 @@ Heights are printed on some lines, and every fifth line is usually drawn thicker
 
 Paper is flat, a hill is 3D — where do the rings come from? {#s0h2 .sub tag=h3 i18n=text}
 
-This step asks: how are contour lines made? Imagine slicing the hill with a horizontal plane at height H: where the plane meets the surface, every point has altitude exactly H, and that curve is a **contour line**. Slice at equal height steps, look straight down, and you get rings. Drag “slice height”: the top picture is a side view of the hill, the bottom is the map seen from above, and the contours already cut stay on it. {#s0e .explain}
+This step asks: how are contour lines made? Imagine slicing the hill with a horizontal plane at height H: where the plane meets the surface, every point has altitude exactly H, and that curve is a **contour line**. Slice at equal height steps, look straight down, and you get rings. Drag “slice height”: the top picture is a side view of the hill, the bottom is the map seen from above, and the contours already cut stay on it. The side view runs through the middle of the main peak, so the small knoll at lower right shows only on the map. {#s0e .explain}
 
 ::: html step0-1
 s0stage: Top: a side cross-section of the hill and the horizontal slicing plane; bottom: the map from directly above, one contour every 10 m; the bright line is the current slice
@@ -99,7 +99,7 @@ nav2: 2 Interval & detail
 
 Step 2 · Interval & detail {#s2k .step-kicker i18n=text}
 
-This step asks: the larger the interval, what does the map lose? The **contour interval** is the height difference between neighbouring contours. Pick a terrain and drag the interval: a small interval gives many lines and lots of detail but a crowded map; a large one is clean but any bump smaller than one interval (like a knoll) cannot be drawn. {#s2e .explain}
+This step asks: the larger the interval, what does the map lose? The **contour interval** is the height difference between neighbouring contours. Pick a terrain and drag the interval: a small interval gives many lines and lots of detail but a crowded map; a large one is clean but a bump smaller than one interval (like a knoll) can vanish, unless a line happens to cross it. {#s2e .explain}
 
 ::: html step2-1
 s2stage: The same terrain drawn with different intervals: numbers are the line’s altitude in metres, every 5th line labelled
@@ -108,7 +108,7 @@ s2ter: Terrain
 s2iv: Contour interval
 :::
 
-Takeaway: the interval sets the smallest relief a map can show: larger = more generalised, smaller = more detailed. Holds for this made-up terrain, drawn from a regular grid, so lines are slightly jagged. {#s2result .readout i18n=text}
+Takeaway: a bump taller than one interval always shows; a lower one shows only if a line happens to cross it. A larger interval gives a more generalised map, a smaller one more detail. Holds for this made-up terrain, drawn from a regular grid, so lines are slightly jagged. {#s2result .readout i18n=text}
 
 ::: strings
 s2ro: {ter}: highest point about {top} m, interval {iv} m, {n} contour lines drawn. {note}
