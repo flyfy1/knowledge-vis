@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex">
 <title>离线阅读 · 知识图谱</title>
-<meta name="description" content="打开过的页面没网也能看；联网时会在空闲时渐进下载相关页面，也可以按分类或一次保存全部。">
+<meta name="description" content="一次把全部文章、交互和搜索存到这台设备，没网也能看。">
 <style>
   :root{--bg:#0a0e14;--panel:#111826;--line:#1f2c42;--text:#e6edf6;--dim:#93a5bd;--cyan:#67d7f9;--amber:#f5b04c;--green:#4ade80}
   *{box-sizing:border-box}
@@ -19,26 +19,16 @@
   p{margin:0 0 12px}
   .dim{color:var(--dim)}
   a{color:var(--cyan)}
-  a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+  a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
   .panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
   .missing{border-color:var(--amber)}
   button{appearance:none;font:inherit;min-height:44px;padding:8px 16px;border-radius:12px;border:1px solid var(--cyan);background:transparent;color:var(--text);cursor:pointer}
   button.primary{background:var(--cyan);color:#08131a;font-weight:700}
-  button.small{min-height:36px;padding:4px 12px;font-size:14px;border-radius:10px}
   button:disabled{opacity:.5;cursor:not-allowed}
-  select{font:inherit;min-height:40px;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:4px 10px}
   .lang button{min-width:48px;min-height:40px;padding:6px 12px;border-color:var(--line);color:var(--dim)}
   .lang button.on{background:var(--cyan);color:#08131a;font-weight:700}
   .buttons{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
   progress{width:100%;height:12px;margin-top:12px;accent-color:var(--cyan)}
-  .summary{font-size:18px;margin:0 0 4px}
-  table.cats{width:100%;border-collapse:collapse;font-size:15px}
-  table.cats td{border-top:1px solid var(--line);padding:6px 4px;vertical-align:middle}
-  table.cats td.num{text-align:right;white-space:nowrap;color:var(--dim);font-variant-numeric:tabular-nums}
-  table.cats td.act{text-align:right;width:1%;white-space:nowrap}
-  .bar{display:block;height:4px;border-radius:2px;background:var(--line);margin-top:4px;overflow:hidden}
-  .bar i{display:block;height:100%;background:var(--green)}
-  .done{color:var(--green)}
   details summary{cursor:pointer;color:var(--dim);min-height:40px;display:flex;align-items:center}
   ul.saved{list-style:none;padding:0;margin:8px 0 0}
   ul.saved li{border-top:1px solid var(--line)}
@@ -61,6 +51,7 @@
     <div class="lang" role="group" aria-label="Language / 语言"><button type="button" data-lang="zh">中</button> <button type="button" data-lang="en">EN</button></div>
   </div>
   <h1 data-t="h1"></h1>
+  <p data-t="free"></p>
   <p id="net" class="dim" role="status" aria-live="polite"></p>
 
   <div id="missing" class="panel missing" hidden>
@@ -77,49 +68,15 @@
     <div class="buttons"><button id="packGo" class="primary" type="button" hidden></button> <button id="packPause" type="button" hidden></button> <button id="packCheck" type="button" hidden></button></div>
   </section>
 
-  <div class="panel">
-    <p data-t="how1"></p>
-    <p data-t="how2" class="dim"></p>
-    <p data-t="how3" class="dim"></p>
-  </div>
-
-  <h2 data-t="storedH"></h2>
-  <div class="panel" id="storedPanel">
-    <p class="summary" id="summary"></p>
-    <p class="dim" id="storage"></p>
-    <table class="cats" id="cats"></table>
-  </div>
-
-  <h2 data-t="dlH" class="notPack"></h2>
-  <div class="panel notPack">
-    <div class="buttons">
-      <button id="dlRead" class="primary" type="button" disabled></button>
-    </div>
-    <div class="buttons">
-      <button id="pause" type="button" hidden></button>
-      <button id="cancelAll" type="button" hidden data-t="cancel"></button>
-    </div>
-    <progress id="allProgress" max="1" value="0" hidden></progress>
-    <p id="allStatus" class="dim" role="status" aria-live="polite"></p>
-  </div>
-
-  <h2 data-t="autoH" class="notPack"></h2>
-  <div class="panel notPack">
-    <p data-t="autoInfo" class="dim"></p>
-    <label><span data-t="autoLabel"></span>
-      <select id="limit">
-        <option value="0"></option><option value="50">50 MB</option><option value="200">200 MB</option><option value="500">500 MB</option>
-      </select>
-    </label>
-    <p id="autoState" class="dim" style="margin-top:8px"></p>
-  </div>
-
+  <p class="dim" id="storage"></p>
+  <p class="dim" data-t="quiet"></p>
   <details id="savedBox">
     <summary id="savedSummary"></summary>
     <ul id="saved" class="saved"></ul>
   </details>
   <div class="buttons" style="margin-top:20px"><button id="clear" type="button" data-t="clear"></button></div>
-  <p class="dim" style="margin-top:28px"><a href="/" data-t="home"></a></p>
+  <p id="cleared" class="dim" role="status"></p>
+  <p class="dim" style="margin-top:28px"><a id="home" href="/" data-t="home"></a></p>
 </div>
 <script>window.KGOfflinePage = true;</script>
 <script src="/offline-sync.mjs"></script>
@@ -132,16 +89,9 @@
       title: '离线阅读 · 知识图谱', h1: '离线阅读',
       online: '在线', offline: '现在没有网络：已保存的页面可以照常打开。',
       missing: '这一页还没有保存，没网时打不开。联网后打开一次，它就会存下来。',
-      how1: '打开过的页面会连同它的图、模型和交互一起保存在这个浏览器里，没网也能看。',
-      how2: '联网、没开省流量时，浏览器会在空闲时慢慢下载和你读过的内容相邻的页面，读得越多，存得越多（不超过下面的上限）。',
-      how3: '手机上可以「添加到主屏幕」/「安装应用」，像 App 一样打开；装好以后会自动保存全部内容。',
-      storedH: '已经存了什么', dlH: '下载', autoH: '自动下载',
-      summary: function (n, total) { return '已保存 ' + n + ' / ' + total + ' 页'; },
+      free: '不用登录，也不用安装应用，点一下「保存全部」就行。登录只用来记阅读进度和笔记。',
+      quiet: '另外，你打开过的页面会自动留一份，联网空闲时也会顺带存下几篇相关的，没网时能直接打开。',
       storage: function (used, quota, persisted) { return '本站离线数据约 ' + used + ' MB' + (quota ? '，浏览器给的空间约 ' + quota + ' MB' : '') + '。' + (persisted ? '已设为持久保存，浏览器不会自动清掉。' : '浏览器空间紧张时可能清掉它。'); },
-      catPages: function (s, t) { return s + ' / ' + t + ' 页'; },
-      catBtn: '下载这一类', catDone: '已全部存好',
-      dlRead: function (n, mb) { return '下载读过的和相邻的（' + n + ' 页，约 ' + mb + ' MB）'; },
-      dlReadNone: '下载读过的和相邻的（还没读过页面）',
       pack: {
         idle: '把全部内容存到这台设备', ask: '现在用的是移动数据', list: '正在准备…', load: '正在保存全部内容', wait: '等待网络', check: '正在逐个核对文件', done: '全部存好了，可以离线使用',
         missing: function (n) { return '还缺 ' + n + ' 个文件'; }, space: '空间不够，没有存完', paused: '已暂停', old: '再刷新一次本页就可以开始', elsewhere: '另一个标签页正在保存',
@@ -154,34 +104,19 @@
         newer: '网站有新内容，存好之前继续用现在这一版。', spaceText: function (need, free) { return '还需要约 ' + need + ' MB，浏览器只给了 ' + free + ' MB。清理手机空间后再试。'; },
         notKept: '浏览器没有保证长期保存。空间紧张时系统可能清掉它，出发前请再打开这一页看一眼。', go: '保存全部', resume: '继续', fetch: '补上缺的文件', update: '更新到最新', pause: '暂停', check: '再核对一遍'
       },
-      cancel: '停止', pause: '暂停', resume: '继续',
       unavailable: '页面清单要联网才能读取（或离线功能还没启用：刷新一次本页）。',
       needSW: '这个浏览器还没启用离线功能。刷新一次本页再试。',
-      quota: function (mb) { return '浏览器可用空间只剩约 ' + mb + ' MB，可能存不下。'; },
-      progress: function (done, total, mb) { return '已处理 ' + done + ' / ' + total + ' 项，新下载约 ' + mb + ' MB'; },
-      paused: '已暂停。', finished: function (n, failed) { return '完成：' + n + ' 项可以离线阅读。' + (failed ? failed + ' 个文件没下载成功，再点一次会补上。' : ''); },
-      stopped: '已停止。已经存下的页面仍可离线阅读，再点一次会接着存。',
-      autoInfo: '只在联网、没开省流量、不是 2G 或蜂窝网络（浏览器能分辨时）、你没在滚动或点击的空闲时间下载；同一时间只有一个标签页在下载；不会超过浏览器空间的一半。',
-      autoLabel: '自动下载上限：', autoOff: '关闭',
-      autoState: { idle: '', skipped: '这次没有自动下载（离线、省流量、蜂窝网络或已关闭）。', running: '正在空闲时下载…', complete: '相关页面都已存好。', 'stopped:budget': '已到上限，停止自动下载。', 'stopped:connection': '网络条件不合适，暂停自动下载。', 'stopped:cap': '这次浏览已经存了一批，下次打开页面时接着存。' },
       savedH: function (n) { return '已保存的页面（' + n + '）'; },
       clear: '清除离线数据', cleared: '已清除。', confirmClear: '清除所有离线保存的页面和阅读记录？',
-      home: '← 回到首页', version: '离线版本', other: '其他'
+      home: '← 回到首页', version: '离线版本'
     },
     en: {
       title: 'Offline reading · Knowledge Graph', h1: 'Offline reading',
       online: 'Online', offline: 'You are offline: saved pages still open as usual.',
       missing: 'This page has not been saved yet, so it cannot open offline. Open it once while online and it will be kept.',
-      how1: 'Every page you open is kept in this browser with its figures, models and interactive parts, and works without a network.',
-      how2: 'While you are online and not saving data, the browser slowly downloads pages next to what you have read in idle moments: the more you read, the more is kept (up to the limit below).',
-      how3: 'On a phone, “Add to Home screen” / “Install app” opens the site like an app; once installed, it saves everything by itself.',
-      storedH: 'What is stored', dlH: 'Download', autoH: 'Automatic download',
-      summary: function (n, total) { return n + ' of ' + total + ' pages saved'; },
+      free: 'No login and no app needed: just press “Save everything”. Logging in is only for reading progress and notes.',
+      quiet: 'Besides that, every page you open is kept by itself, and in idle moments online a few related ones too, so they open without a network.',
       storage: function (used, quota, persisted) { return 'Offline data about ' + used + ' MB' + (quota ? ' of about ' + quota + ' MB the browser allows' : '') + '. ' + (persisted ? 'Storage is persistent: the browser will not clear it on its own.' : 'The browser may clear it when space runs low.'); },
-      catPages: function (s, t) { return s + ' / ' + t + ' pages'; },
-      catBtn: 'Download', catDone: 'All saved',
-      dlRead: function (n, mb) { return 'Download what I have read + neighbours (' + n + ' pages, about ' + mb + ' MB)'; },
-      dlReadNone: 'Download what I have read + neighbours (nothing read yet)',
       pack: {
         idle: 'Save everything on this device', ask: 'You are on mobile data', list: 'Preparing…', load: 'Saving everything', wait: 'Waiting for a connection', check: 'Checking every file', done: 'Everything is saved, ready to use offline',
         missing: function (n) { return n + (n === 1 ? ' file is' : ' files are') + ' still missing'; }, space: 'Not enough space to save everything', paused: 'Paused', old: 'Reload this page once more to start', elsewhere: 'Another tab is saving',
@@ -194,35 +129,28 @@
         newer: 'The site has something new. Until it is saved, you keep using the present version.', spaceText: function (need, free) { return 'About ' + need + ' MB more is needed and the browser allows ' + free + ' MB. Free some space on the device and try again.'; },
         notKept: 'The browser does not promise to keep this. It may clear it when space runs low, so look at this page again before you leave.', go: 'Save everything', resume: 'Continue', fetch: 'Fetch what is missing', update: 'Update now', pause: 'Pause', check: 'Check again'
       },
-      cancel: 'Stop', pause: 'Pause', resume: 'Resume',
       unavailable: 'The page list needs a network connection (or offline support is not active yet: reload this page).',
       needSW: 'Offline support is not active in this tab yet. Reload this page and try again.',
-      quota: function (mb) { return 'The browser has only about ' + mb + ' MB of storage left; it may not all fit.'; },
-      progress: function (done, total, mb) { return done + ' / ' + total + ' items done, about ' + mb + ' MB newly downloaded'; },
-      paused: 'Paused.', finished: function (n, failed) { return 'Done: ' + n + ' items available offline.' + (failed ? ' ' + failed + ' files failed; press again to retry them.' : ''); },
-      stopped: 'Stopped. Pages already saved still work offline; press again to continue.',
-      autoInfo: 'Only while online, without Save-Data, not on 2G or cellular (where the browser can tell), in idle moments when you are not scrolling or tapping; one tab at a time; never more than half of the browser’s storage.',
-      autoLabel: 'Automatic download limit: ', autoOff: 'Off',
-      autoState: { idle: '', skipped: 'No automatic download this time (offline, Save-Data, cellular or switched off).', running: 'Downloading in idle time…', complete: 'Related pages are all saved.', 'stopped:budget': 'Limit reached; automatic download stopped.', 'stopped:connection': 'Network not suitable; automatic download paused.', 'stopped:cap': 'A batch was saved during this visit; more follows on the next page you open.' },
       savedH: function (n) { return 'Saved pages (' + n + ')'; },
       clear: 'Clear offline data', cleared: 'Cleared.', confirmClear: 'Remove every page saved for offline reading, and the reading history?',
-      home: '← Back to the index', version: 'offline release', other: 'Other'
+      home: '← Back to the index', version: 'offline release'
     }
   };
   var lang = 'zh';
   try { lang = localStorage.getItem('knowledge-lang') || (/^zh/i.test(navigator.language || '') ? 'zh' : 'en'); } catch (e) {}
+  if (/^\/en\//.test(location.pathname)) lang = 'en';
   if (!STR[lang]) lang = 'zh';
   function t(k) { return STR[lang][k]; }
   function mb(bytes) { return (bytes / 1048576).toFixed(bytes < 10485760 ? 1 : 0); }
   var $ = function (id) { return document.getElementById(id); };
-  var K = window.KGOffline, release = '', last = null, job = null;
+  var K = window.KGOffline, release = '';
 
   function render() {
     document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
     document.title = t('title');
     document.querySelectorAll('[data-t]').forEach(function (el) { el.textContent = t(el.getAttribute('data-t')); });
     document.querySelectorAll('.lang button').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-lang') === lang); });
-    $('limit').options[0].textContent = t('autoOff');
+    $('home').href = lang === 'zh' ? '/' : '/en/';
     renderNet(); refresh(); if (typeof drawPack === 'function') drawPack();
   }
   function renderNet() {
@@ -233,53 +161,20 @@
   }
 
   // The current URL is not /offline/: the worker answered an unsaved page with this fallback.
-  if (!/^\/offline\/(index\.html)?$/.test(location.pathname)) {
+  if (!/^\/(en\/)?offline\/(index\.html)?$/.test(location.pathname)) {
     $('missing').hidden = false;
     $('missingPath').textContent = decodeURIComponent(location.pathname);
   }
 
-  function catName(id, cats) { var c = cats && cats[id]; return c ? (c[lang] || c.zh || id) : (id || t('other')); }
   function refresh() {
-    if (!K || !('caches' in window)) { $('summary').textContent = t('needSW'); return Promise.resolve(); }
+    if (!K || !('caches' in window)) return Promise.resolve();
     return K.stats().then(function (s) {
-      last = s;
-      if (!s.release && !s.allPages) { $('summary').textContent = s.pages ? '' : t('unavailable'); }
-      else $('summary').textContent = t('summary')(s.pages, s.allPages);
       $('storage').textContent = t('storage')(mb(s.usage), s.quota ? mb(s.quota) : '', s.persisted);
-      var table = $('cats'); table.textContent = '';
-      Object.keys(s.byCat).filter(function (c) { return c; }).sort(function (a, b) {
-        return (s.byCat[b].stored - s.byCat[a].stored) || catName(a, s.cats).localeCompare(catName(b, s.cats), lang === 'zh' ? 'zh' : 'en');
-      }).forEach(function (c) {
-        var row = s.byCat[c], tr = document.createElement('tr');
-        tr.setAttribute('data-cat', c);
-        var name = document.createElement('td');
-        name.textContent = catName(c, s.cats);
-        var bar = document.createElement('span'); bar.className = 'bar';
-        var fill = document.createElement('i'); fill.style.width = Math.round(100 * row.stored / Math.max(1, row.total)) + '%';
-        bar.appendChild(fill); name.appendChild(bar);
-        var num = document.createElement('td'); num.className = 'num';
-        num.textContent = t('catPages')(row.stored, row.total) + ' · ' + mb(row.bytes) + ' / ' + mb(row.totalBytes) + ' MB';
-        var act = document.createElement('td'); act.className = 'act';
-        if (row.stored >= row.total) { var d = document.createElement('span'); d.className = 'done'; d.textContent = t('catDone'); act.appendChild(d); }
-        else {
-          var b = document.createElement('button'); b.type = 'button'; b.className = 'small'; b.textContent = t('catBtn');
-          b.disabled = !!(job && !job.finished);
-          b.addEventListener('click', function () { start('category', c); });
-          act.appendChild(b);
-        }
-        tr.appendChild(name); tr.appendChild(num); tr.appendChild(act); table.appendChild(tr);
-      });
-      var busy = !!(job && !job.finished);
-      $('dlRead').textContent = s.readSet ? t('dlRead')(s.readSet, mb(s.readSetBytes + s.searchBytes)) : t('dlReadNone');
-      $('dlRead').disabled = busy || !s.readSet;
-      document.querySelectorAll('.notPack').forEach(function (el) { el.hidden = !!s.pack; });
-      $('limit').value = String(s.limit);
-      $('autoState').textContent = (t('autoState')[s.auto] || '');
-      listSaved(s);
-    }).catch(function () { $('summary').textContent = t('unavailable'); });
+      listSaved();
+    }).catch(function () {});
   }
 
-  function listSaved(s) {
+  function listSaved() {
     caches.keys().then(function (names) {
       var pageCaches = names.filter(function (n) { return n === 'visual-pages-v1' || n.indexOf('visual-shell-') === 0; });
       return Promise.all(pageCaches.map(function (n) { return caches.open(n).then(function (c) { return c.keys(); }); }));
@@ -293,7 +188,7 @@
         var seen = {}, items = [];
         lists.forEach(function (l) { l.forEach(function (r) {
           var p = new URL(r.url).pathname;
-          if (!/\/$/.test(p) || p === '/offline/' || seen[p]) return;
+          if (!/\/$/.test(p) || /^\/(en\/)?offline\/$/.test(p) || seen[p]) return;
           seen[p] = 1;
           var base = p.replace(/^\/en\//, '/'), pg = m && m.byPath[base];
           items.push({path: p, title: pg ? pg.t : p});
@@ -307,29 +202,6 @@
         $('savedSummary').textContent = t('savedH')(items.length);
       });
     }).catch(function () {});
-  }
-
-  function start(kind, arg) {
-    if (!navigator.serviceWorker || !navigator.serviceWorker.controller) { $('allStatus').textContent = t('needSW'); return; }
-    var need = kind === 'all' && last ? last.allBytes : kind === 'read' && last ? last.readSetBytes + last.searchBytes : 0;
-    if (last && last.quota && need && last.quota - last.usage < need) $('allStatus').textContent = t('quota')(mb(last.quota - last.usage));
-    K.download(kind, arg, {en: lang === 'en', onProgress: progress}).then(function (j) {
-      job = j;
-      $('pause').hidden = false; $('cancelAll').hidden = false; $('allProgress').hidden = false;
-      $('pause').textContent = t('pause');
-      refresh();
-      return j.promise;
-    }).then(function (j) {
-      $('pause').hidden = true; $('cancelAll').hidden = true;
-      $('allStatus').textContent = j.stopped ? t('stopped') : t('finished')(j.done, j.failed);
-      refresh();
-    }).catch(function () { $('allStatus').textContent = t('unavailable'); });
-  }
-  var lastRefresh = 0;
-  function progress(j) {
-    $('allProgress').value = j.total ? j.done / j.total : 0;
-    $('allStatus').textContent = j.paused ? t('paused') : t('progress')(j.done, j.total, mb(j.bytes));
-    if (Date.now() - lastRefresh > 3000) { lastRefresh = Date.now(); refresh(); }
   }
 
   // ---------- everything (offline-pack.mjs) ----------
@@ -373,16 +245,9 @@
   document.querySelectorAll('.lang button').forEach(function (b) {
     b.addEventListener('click', function () { lang = b.getAttribute('data-lang'); try { localStorage.setItem('knowledge-lang', lang); } catch (e) {} render(); });
   });
-  $('dlRead').addEventListener('click', function () { start('read'); });
-  $('pause').addEventListener('click', function () {
-    if (!job) return;
-    if (job.paused) { job.resume(); $('pause').textContent = t('pause'); } else { job.pause(); $('pause').textContent = t('resume'); }
-  });
-  $('cancelAll').addEventListener('click', function () { if (job) job.stop('user'); });
-  $('limit').addEventListener('change', function () { K.setLimit(+$('limit').value); refresh(); });
   $('clear').addEventListener('click', function () {
     if (!window.confirm(t('confirmClear'))) return;
-    K.clear().then(function () { $('allStatus').textContent = t('cleared'); refresh(); });
+    K.clear().then(function () { $('cleared').textContent = t('cleared'); refresh(); });
   });
   window.addEventListener('online', renderNet);
   window.addEventListener('offline', renderNet);

@@ -43,7 +43,7 @@ async function signOut() {
 
 function paintBar() {
   if (!bar || !store) return;
-  const n = waiting.progress + waiting.notes, items = [{label: t('myReading'), href: pageHref('/my-reading/', lang())}];
+  const n = waiting.progress + waiting.notes, items = [{label: t('myReading'), href: pageHref('/my-reading/', lang())}, {label: t('offline'), href: pageHref('/offline/', lang())}];
   if (store.state === 'expired' || store.state === 'other') items.push({label: t(store.state), onSelect: login});
   else if (n && store.state === 'offline') items.push({label: t('waiting', n), onSelect: () => store.sync()});
   items.push({label: t('manage'), href: 'https://auth.integ.life/account'});

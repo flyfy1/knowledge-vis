@@ -208,8 +208,8 @@ const shot = async name => { if (SHOTS) await page.screenshot({path: SHOTS + '/'
     await page.evaluate(async () => { localStorage.setItem('test-installed', '1'); await window.KGOffline.clear(); localStorage.removeItem('kg-pack'); });
     await page.goto(SITE + '/', {waitUntil: 'load'});
     await until('starts by itself', async () => (await phase()) === 'load', 30000); await page.waitForTimeout(400); await shot('o-home-390');
-    assert.match(await page.locator('integ-family-bar + aside').innerText(), /正在把全部内容存到这台设备/);
-    await at('done'); await shot('o-home-done-390'); assert.match(await page.locator('integ-family-bar + aside').innerText(), /全部存好了，可以离线使用/);
+    assert.match(await page.locator('#offlineEntry').innerText(), /正在存到本机：\d+%/);
+    await at('done'); await shot('o-home-done-390'); assert.match(await page.locator('#offlineEntry').innerText(), /已全部存好 ✓/);
     out.storage = await page.evaluate(() => navigator.storage.estimate()); out.files = listA.files.length; out.megabytes = +(listA.bytes / 1048576).toFixed(1);
     assert.deepEqual(ctx.errors.filter(e => !/AbortError|Failed to fetch|NetworkError|Load failed/.test(e)), []);
     console.log(JSON.stringify(out)); console.log('Save everything: passed.');

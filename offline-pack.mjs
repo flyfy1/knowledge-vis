@@ -241,38 +241,23 @@
   dispatchEvent(new Event('kg-pack'));
 
   /* ---------- the line on the home page ---------- */
+  // The link to /offline/ under the search box (index.html) says how things stand. Its height is fixed and the words are
+  // short, so nothing on the page moves.
+  const entry = document.querySelector('#offlineEntry span');
+  if (!entry) return;
   const STR = {
-    zh: {load: p => '正在把全部内容存到这台设备：' + p + '%', list: '正在准备离线内容…', wait: p => '等待网络，已存 ' + p + '%。有网时自动继续', check: p => '正在逐个核对文件：' + p + '%',
-      done: '全部存好了，可以离线使用', missing: n => '离线内容缺 ' + n + ' 个文件', space: '空间不够，没有存完', paused: p => '离线下载已暂停，存了 ' + p + '%', ask: '把全部内容存到这台设备，离线也能看', open: '查看', close: '关闭'},
-    en: {load: p => 'Saving everything on this device: ' + p + '%', list: 'Preparing the offline copy…', wait: p => 'Waiting for a connection, ' + p + '% saved. It continues by itself', check: p => 'Checking every file: ' + p + '%',
-      done: 'Everything is saved, ready to use offline', missing: n => n + (n === 1 ? ' file is' : ' files are') + ' missing from the offline copy', space: 'Not enough space to save everything', paused: p => 'Offline download paused at ' + p + '%', ask: 'Save everything on this device to read offline', open: 'Open', close: 'Close'}
+    zh: {load: p => '正在存到本机：' + p + '%', list: '正在准备离线内容…', wait: p => '等待网络，已存 ' + p + '%', check: p => '正在核对文件：' + p + '%',
+      done: '已全部存好 ✓', missing: n => '离线内容缺 ' + n + ' 个文件', space: '空间不够，没有存完', paused: p => '已暂停，存了 ' + p + '%'},
+    en: {load: p => 'Saving for offline: ' + p + '%', list: 'Preparing the offline copy…', wait: p => 'Waiting for a connection, ' + p + '% saved', check: p => 'Checking every file: ' + p + '%',
+      done: 'Everything is saved ✓', missing: n => n + (n === 1 ? ' offline file is' : ' offline files are') + ' missing', space: 'Not enough space to save it all', paused: p => 'Paused, ' + p + '% saved'}
   };
-  if (global.KGOfflinePage || !/^\/(en\/)?$/.test(location.pathname)) return;
-  let line = null, announced = '';
-  const DONE_SEEN = 'done';
+  const plain = entry.textContent;
   global.KGPack.on(s => {
     const t = STR[/^zh/i.test(document.documentElement.lang) ? 'zh' : 'en'];
     const part = s.phase === 'check' ? s.files / s.total : s.bytes / s.totalBytes, pct = Math.min(100, Math.floor(100 * (part || 0)));
-    const update = s.active && s.phase !== 'missing' && s.phase !== 'space'; // an update runs quietly: the saved version works
-    const seen = s.active && prefs()[DONE_SEEN] === 1;
-    const text = s.phase === 'idle' || s.phase === 'old' || (update && seen) ? '' : update ? t.done : typeof t[s.phase] === 'function' ? t[s.phase](s.phase === 'missing' ? s.missing.length : pct) : t[s.phase];
-    if (!text) { if (line) { line.remove(); line = null; } return; }
-    if (!line) {
-      line = document.createElement('aside');
-      line.style.cssText = 'display:flex;align-items:center;gap:4px 12px;flex-wrap:wrap;margin:0;padding:6px 16px;background:#111826;color:#e6edf6;border-bottom:1px solid #1f2c42;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif';
-      const label = document.createElement('span'), open = document.createElement('a'), close = document.createElement('button');
-      label.style.cssText = 'flex:1 1 200px'; open.href = '/offline/';
-      open.style.cssText = 'color:#67d7f9;min-height:44px;display:inline-flex;align-items:center';
-      close.type = 'button'; close.textContent = '×'; close.style.cssText = 'min-width:44px;min-height:44px;border:0;background:none;color:inherit;font:inherit;cursor:pointer';
-      close.onclick = () => { setPrefs({[DONE_SEEN]: 1}); line.remove(); line = null; };
-      line.append(label, open, close);
-      const bar = document.querySelector('integ-family-bar');
-      if (bar) bar.after(line); else document.body.prepend(line);
-    }
-    const [label, open, close] = line.children, done = update;
-    label.textContent = (done ? '✓ ' : '') + text; label.style.color = done ? '#4ade80' : ''; label.style.fontWeight = done ? '650' : '';
-    open.textContent = t.open; close.setAttribute('aria-label', t.close); close.hidden = !done; close.style.display = done ? '' : 'none';
-    // Screen readers hear the changes of phase, not every percent.
-    if (announced !== s.phase) { announced = s.phase; line.setAttribute('role', 'status'); } else line.removeAttribute('role');
+    const saved = !!s.active && s.phase !== 'missing' && s.phase !== 'space'; // an update runs quietly: the saved version works
+    const word = saved ? t.done : t[s.phase];
+    entry.textContent = !word ? plain : typeof word === 'function' ? word(s.phase === 'missing' ? s.missing.length : pct) : word;
+    entry.parentElement.dataset.state = saved ? 'done' : s.phase;
   });
 })(window);

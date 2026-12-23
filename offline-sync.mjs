@@ -4,14 +4,14 @@
    - Tier 1: the page being read is stored with its whole file list from /offline-pages.json.
    - Tier 2: in idle time, online, without Save-Data / 2g / cellular and under the storage budget, the neighbours
      of read pages, the search pack, then the rest of the categories read.
-   - window.KGOffline: stats, manual downloads and test hooks for /offline/ and tests/offline-browser.cjs.
+   - window.KGOffline: stats, clearing and test hooks for /offline/ and tests/offline-browser.cjs.
    Everything is fetched through the service worker, which stores what passes (one storage path, one layout). */
 (function (global) {
   'use strict';
   if (global.KGOffline || !global.caches || !global.fetch) return;
   var SCHEMA = 2, LS = 'kg-offline', PAGES = 'visual-pages-v1', ASSETS = 'visual-assets-v1';
   var DEFAULT_LIMIT_MB = 200, QUOTA_SHARE = 0.5, ENGAGED = 3, CATEGORY_READS = 2, MAX_READS = 60, ITEMS_PER_VIEW = 40;
-  var AUTO_CONC = 2, VISIT_CONC = 3, MANUAL_CONC = 4, PAUSE_MS = 4000, AUTO_DELAY_MS = 3000;
+  var AUTO_CONC = 2, VISIT_CONC = 3, PAUSE_MS = 4000, AUTO_DELAY_MS = 3000;
   var doc = global.document, nav = global.navigator || {}, loc = global.location;
 
   // ---------- pure helpers (also unit-tested in tests/offline.cjs) ----------
@@ -342,72 +342,13 @@
     return auto.promise;
   }
 
-  // ---------- manual downloads and stats (/offline/) ----------
-  var manual = null;
-  function download(kind, arg, opts) {
-    opts = opts || {};
-    if (manual && !manual.finished) return Promise.resolve(manual);
-    if (auto.job && !auto.job.finished) auto.job.stop('manual');
-    return manifest().then(function (m) {
-      if (!m) throw new Error('manifest');
-      var s = readState(), en = !!opts.en, items = [];
-      askPersist(s);
-      if (kind === 'category') m.pages.forEach(function (pg) { if (pg.c === arg) items.push({pg: pg, en: en}); });
-      else if (kind === 'read') {
-        var seen = {};
-        var add = function (pg, e) { if (pg && !seen[(e ? 'en:' : '') + pg.p]) { seen[(e ? 'en:' : '') + pg.p] = 1; items.push({pg: pg, en: !!e}); } };
-        s.reads.forEach(function (r) { add(m.byPath[r[0]], r[1]); });
-        s.reads.forEach(function (r) { var pg = m.byPath[r[0]]; if (pg) (pg.n || []).forEach(function (j) { add(m.pages[j], r[1]); }); });
-        if (m.search) items.push({search: true});
-      } else if (kind === 'all') {
-        m.pages.forEach(function (pg) { items.push({pg: pg, en: en}); });
-        if (m.search) items.push({search: true});
-      }
-      manual = new Job(m, items, {conc: MANUAL_CONC, onProgress: opts.onProgress});
-      return manual;
-    });
-  }
-  function itemsBytes(m, items) {
-    var seen = {}, b = 0;
-    items.forEach(function (it) {
-      (it.search ? searchFiles(m) : fileList(it.pg, it.en)).forEach(function (f) { var k = pathKey(f.u); if (!seen[k]) { seen[k] = 1; b += f.b; } });
-    });
-    return b;
-  }
-  function readSet(m) {
-    var s = readState(), items = [], seen = {};
-    var add = function (pg, e) { if (pg && !seen[pg.p]) { seen[pg.p] = 1; items.push({pg: pg, en: !!e}); } };
-    s.reads.forEach(function (r) { add(m.byPath[r[0]], r[1]); });
-    s.reads.forEach(function (r) { var pg = m.byPath[r[0]]; if (pg) (pg.n || []).forEach(function (j) { add(m.pages[j], r[1]); }); });
-    return items;
-  }
+  // ---------- /offline/: how much is stored, and clearing it ----------
   function stats() {
-    return Promise.all([manifest(), caches.keys(), estimate(), nav.storage && nav.storage.persisted ? nav.storage.persisted().catch(function () { return false; }) : Promise.resolve(false), packActive()])
-      .then(function (r) {
-        var m = r[0], names = r[1].filter(function (n) { return n === PAGES || n.indexOf('visual-shell-') === 0; });
-        return Promise.all(names.map(function (n) { return caches.open(n).then(function (c) { return c.keys(); }); })).then(function (lists) {
-          var have = {};
-          lists.forEach(function (l) { l.forEach(function (q) { have[new URL(q.url).pathname] = 1; }); });
-          if (r[4]) Object.keys(r[4].files).forEach(function (p) { have[p] = 1; });
-          var out = {pack: !!r[4], release: m ? m.release : '', pages: 0, bytes: 0, byCat: {}, cats: m ? m.cats : {}, usage: r[2].usage || 0,
-            quota: r[2].quota || 0, persisted: !!r[3], reads: readState().reads.length, limit: readState().limit, auto: auto.state};
-          if (!m) return out;
-          m.pages.forEach(function (pg) {
-            var c = pg.c || '';
-            var row = out.byCat[c] || (out.byCat[c] = {stored: 0, total: 0, bytes: 0, totalBytes: 0});
-            row.total++; row.totalBytes += pageBytes(pg);
-            if (have[pg.p] || have['/en' + pg.p]) { row.stored++; row.bytes += pageBytes(pg); out.pages++; out.bytes += pageBytes(pg); }
-          });
-          out.readSet = readSet(m).length; out.readSetBytes = itemsBytes(m, readSet(m));
-          out.allPages = m.pages.length; out.allBytes = itemsBytes(m, m.pages.map(function (pg) { return {pg: pg}; }).concat(m.search ? [{search: true}] : []));
-          out.searchBytes = itemsBytes(m, m.search ? [{search: true}] : []);
-          return out;
-        });
-      });
+    return Promise.all([estimate(), nav.storage && nav.storage.persisted ? nav.storage.persisted().catch(function () { return false; }) : false])
+      .then(function (r) { return {usage: r[0].usage || 0, quota: r[0].quota || 0, persisted: !!r[1]}; });
   }
   function clear() {
     if (auto.job) auto.job.stop('clear');
-    if (manual) manual.stop('clear');
     var s = readState();
     writeState({limit: s.limit, reads: [], done: {}});
     if (global.KGPack) global.KGPack.forget();
@@ -415,10 +356,9 @@
       if (nav.serviceWorker && nav.serviceWorker.controller) nav.serviceWorker.controller.postMessage({type: 'pack-changed'});
     });
   }
-  function setLimit(mb) { var s = readState(); s.limit = Math.max(0, +mb || 0); writeState(s); }
 
   global.KGOffline = {
-    manifest: manifest, packActive: packActive, stats: stats, download: download, clear: clear, setLimit: setLimit,
+    manifest: manifest, packActive: packActive, stats: stats, clear: clear,
     state: readState, auto: function () { return auto; },
     // Resolves when this page's tier 1 and tier 2 work has finished (tests).
     idle: function () { return Promise.resolve(visitP).then(function () { return auto.promise; }).then(function () { return auto; }); },
