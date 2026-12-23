@@ -31,3 +31,7 @@ Corrected: ionisation energy dips after groups 2 and 15 in periods 2 to 4, not i
 
 Owner's decision: one edition per topic. Borrowed as text: Zeff barely changes from Na to K to Rb while the shell moves out (so distance, not pull, lowers the ionisation energy), Zeff gains about 0.65 per step along a period, and Zeff jumps from Al 3.5 to Ga 5.0.
 Not borrowed: the orbital-box animation (step 6 explains both dips in words), the second set of prediction questions, and the period-5 columns beyond rubidium's one number.
+
+## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
+
+Corrected: step 3 said that the pull on the outer electron hardly changes from sodium down. It is the net charge (Zeff) that hardly changes; the pull weakens because the electron is farther away. Recomputed and unchanged: Zeff 2.2 (Na, K, Rb), 3.5 (Al), 5.0 (Ga), also from this page's own zeff(); 496, 419 and 403 kJ/mol.
