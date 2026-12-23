@@ -20,7 +20,7 @@
     let [c, w, h] = fit('w7'); const o = off.getContext('2d'), im = o.createImageData(NX, NY), a = [13, 22, 33], b = [110, 231, 255];
     for (let j = 0; j < NY; j++) for (let i = 0; i < NX; i++) { const v = swing((i + 0.5) / NX * 16 - 8, 4.5 - (j + 0.5) / NY * 9, S.t, d, q) / 2, u = v * v * 0.8, p = (j * NX + i) * 4; for (let n = 0; n < 3; n++) im.data[p + n] = a[n] + (b[n] - a[n]) * u; im.data[p + 3] = 255; }
     o.putImageData(im, 0, 0); const mw = h * 16 / 9, ox = (w - mw) / 2, X = x => ox + (x + 8) / 16 * mw, Y = y => (4.5 - y) / 9 * h; c.imageSmoothingEnabled = true; c.drawImage(off, ox, 0, mw, h);
-    dot(c, X(-d / 2), Y(0), 6, '#ffb454'); dot(c, X(d / 2), Y(0), 6, '#ffb454'); dot(c, X(P[0]), Y(P[1]), 6, '#ff7a93'); label(c, 'S₁', X(-d / 2) - 7, Y(0) + 23); label(c, 'S₂', X(d / 2) - 7, Y(0) + 23); label(c, 'P', X(P[0]) + 10, Y(P[1]) + 5);
+    dot(c, X(-d / 2), Y(0), 6, '#ffb454'); dot(c, X(d / 2), Y(0), 6, '#ffb454'); dot(c, X(P[0]), Y(P[1]), 6, '#ff7a93'); label(c, 'S₁', X(-d / 2) - 7, Y(0) + 23); label(c, 'S₂', X(d / 2) - 7, Y(0) + 23); label(c, 'Q', X(P[0]) + 10, Y(P[1]) + 5);
     [c, w, h] = fit('w7t'); const L = 34, U = s => L + s / 40 * (w - L - 10), V = y => 72 - y * 27; c.font = '11px system-ui,sans-serif'; c.lineWidth = 1;
     [-2, 0, 2].forEach(v => { c.strokeStyle = '#2b3547'; c.beginPath(); c.moveTo(L, V(v)); c.lineTo(w - 10, V(v)); c.stroke(); c.fillStyle = '#9aa7b8'; c.textAlign = 'right'; c.fillText(v ? (v < 0 ? '−2A' : '2A') : '0', L - 5, V(v) + 4); });
     [0, 10, 20, 30, 40].forEach(s => { c.textAlign = s === 40 ? 'right' : 'center'; c.fillStyle = '#9aa7b8'; c.fillText(s + ' s', U(s), h - 6); });

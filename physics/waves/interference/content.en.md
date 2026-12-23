@@ -59,8 +59,8 @@ s0hint: What to watch, in order: first P itself (it only moves up and down), the
 play: ▶ Play
 s0ro: λ = {lam}; P is at distance r = {r} from the source; P's displacement right now is y = {y} (swinging between −1 and 1, A = 1).
 srcLab: Source
-profTitle: Side profile (distance → displacement)
-traceTitle: P's displacement vs time
+profTitle: Side view of the wave
+traceTitle: P's height over time
 :::
 
 ## Two sources: reinforcement or cancellation — only the path difference decides {#step1 h2=s1t h2part=1}
@@ -103,24 +103,24 @@ s2ro: P: Δr = {dr} = {n}λ (λ = {lam}); combined amplitude = {amp}A.
 
 Try to break the pattern {#s2h2 .sub tag=h3 i18n=text}
 
-Bright places on this map swing the most, and dark places hardly move. The wavelength of S₁ is fixed at 2 units. Change how far apart the sources are, then let S₂ run slightly faster than S₁ and press Play. {#s2b .explain}
+Bright places on this map swing the most, and dark places hardly move. The wavelength of S₁ is fixed at 2 units. Change how far apart the sources are, then let S₂ run slightly faster than S₁ and press Play. The curve below the map shows the water at the fixed point Q. {#s2b .explain}
 
 ::: html step2-2
 w7a: "Map of the swing size around the two sources"
-w7b: "Water height at P over 40 s"
+w7b: "Water height at Q over 40 s"
 d7L: "Distance between the sources d"
 q7L: "Frequency of S₂ ÷ frequency of S₁"
 p7: "Play / pause"
 z7: "Back to t = 0"
 :::
 
-What to try: keep the ratio at 1 and pull the sources apart. More and more bright bands fan out, because the path difference can reach more multiples of λ. Then set the ratio to 1.1 and press Play. The bands now sweep across the water, and the motion at P swells and fades. With unequal frequencies the pattern exists only for a moment. {#s2bh .hint i18n=text}
+What to try: keep the ratio at 1 and pull the sources apart. More and more bright bands fan out, because the path difference can reach more multiples of λ. Then set the ratio to 1.1 and press Play. The bands now sweep across the water, and the motion at Q swells and fades. With unequal frequencies the pattern exists only for a moment. {#s2bh .hint i18n=text}
 
 ::: strings
 r7d: "d = {d} = {n}λ."
 r7a: "Lines crossing between the sources: {l} of strongest swing, {s} still."
-r7s: "Same frequency: this map does not change with time. At P the swing stays at {b}A."
-r7b: "S₂ is {p}% faster, so it gains one full wave on S₁ every {t} s. That is how long one swell and fade takes at P. At t = {now} s the swing at P is {b}A."
+r7s: "Same frequency: this map does not change with time. At Q the swing stays at {b}A."
+r7b: "S₂ is {p}% faster, so it gains one full wave on S₁ every {t} s. That is how long one swell and fade takes at Q. At t = {now} s the swing at Q is {b}A."
 :::
 
 ## Keep the same point and time; change only relative phase {#step3 h2=s3t h2part=1}
