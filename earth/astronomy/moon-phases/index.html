@@ -38,7 +38,7 @@
     <p class="step-kicker" data-i18n="k1">从地球看</p>
     <h2 data-i18n="h1t">为什么月亮有时圆、有时弯？</h2>
     <p class="explain" data-i18n-html="x1p1">看月亮和太阳的方向差多少。<strong>月亮在太阳那一侧时亮面背对我们（新月），在太阳对面时亮面正对我们（满月）</strong>，中间就看到半圆或弯月。拖动滑杆，两张图一起变。</p>
-    <p class="explain" data-i18n-html="s1e">我们站在地球上，只能看到月亮<strong>朝着地球的那一半</strong>。这一半里有多少是亮的，取决于月亮转到了哪里。我们看到的亮的形状就叫<strong>月相</strong>。俯视图里虚线框住的是朝着地球的那一半；另一张图是站在北半球抬头看到的月亮。下面的「亮的部分」是指圆面上亮的面积占整个圆面的百分之几。</p>
+    <p class="explain" data-i18n-html="s1e">我们站在地球上，只能看到月亮<strong>朝着地球的那一半</strong>。这一半里有多少是亮的，取决于月亮转到了哪里。我们看到的亮的形状就叫<strong>月相</strong>。俯视图里虚线框住的是朝着地球的那一半；另一张图是站在北半球抬头看到的月亮。下面的「亮的部分」是指圆面上亮的面积占整个圆面的百分之几。如果月亮从新月起转过的角度是 θ，亮的部分就是 <strong>(1 − cos θ) ÷ 2</strong>：90° 时是一半，180° 时是整个圆面。（cos 可以用计算器算，看不懂可以先跳过。）</p>
     <div class="stage twin wide3"><canvas id="c1" role="img" data-i18n-aria="c1a" aria-label="俯视：虚线是朝着地球的那一半"></canvas><canvas id="c1b" role="img" data-i18n-aria="c1b" aria-label="在北半球抬头看到的月亮"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-dashF"></span><span data-i18n="s1lgFace">朝着地球的那一半</span></span><span class="lg"><span class="sw sw-lit"></span><span data-i18n="s1lgLit">被照亮的一半</span></span></p>
 <div class="controls"><label><span data-i18n="pos">月亮在轨道上的位置（从「在太阳和地球之间」算起，逆时针转过的角度）</span><output id="a1v"></output><input id="a1" class="pos-slider" data-step="1" type="range" min="0" max="360" step="1" value="45"></label></div>
@@ -71,7 +71,7 @@
     <p class="step-kicker" data-i18n="k2">一个月</p>
     <h2 data-i18n="h2t">月相多少天一个周期？顺序是什么？</h2>
     <p class="explain" data-i18n-html="x2p1"><strong>平均 29.53 天一个周期</strong>，叫朔望月。顺序是：新月、蛾眉月、上弦月、盈凸月、满月、亏凸月、下弦月、残月，再回到新月。农历的一个月就照这个周期排，所以是 29 天或 30 天，见<a href="../how-calendars-keep-time/#ch2">历法怎样跟上时间</a>。</p>
-    <p class="explain" data-i18n-html="s2e">从一次新月到下一次新月，平均要 <strong>29.53 天</strong>，这段时间叫一个<strong>朔望月</strong>。从新月那天算起过了几天，就叫<strong>月龄</strong>几天。按「播放一个月」，月历里的格子会一天天填上当天的月亮；下面的八种月相，看到一种就打一个勾。</p>
+    <p class="explain" data-i18n-html="s2e">从新月那天算起过了几天，就叫<strong>月龄</strong>几天。按「播放一个月」，月历里的格子会一天天填上当天的月亮；下面的八种月相，看到一种就打一个勾。</p>
     <div class="stage twin narrow1"><canvas id="c2" role="img" data-i18n-aria="c2a" aria-label="这一天的月亮（北半球看）"></canvas><canvas id="c2b" role="img" data-i18n-aria="c2b" aria-label="月历：每格是一天（月龄 0–29）"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-moon"></span><span data-i18n="s2lgCell">已经看过的那天</span></span><span class="lg"><span class="sw sw-sel"></span><span data-i18n="s2lgNow">今天</span></span></p>
 <div class="controls"><label><span data-i18n="age">月龄（新月后的第几天）</span><output id="age2v"></output><input id="age2" data-step="2" type="range" min="0" max="29.5" step="0.1" value="0"></label></div>
@@ -103,13 +103,13 @@
     <p class="step-kicker" data-i18n="k3">月食</p>
     <h2 data-i18n="h3t">为什么不是每次满月都有月食？</h2>
     <p class="explain" data-i18n-html="x3p1">因为月亮的轨道相对地球的轨道<strong>斜了约 5°</strong>，满月时它多半从地球影子的上方或下方经过。新月时也一样，月亮的影子多半落不到地球上，所以也不是每月都有日食。日食和月食加起来，一年有 4 到 7 次（<a class="xlink" href="https://science.nasa.gov/moon/eclipses/" rel="noopener">NASA</a>）。</p>
-    <p class="explain" data-i18n-html="s4e">月亮绕地球的轨道和地球绕太阳的轨道不在同一个平面上，两者斜着相交，夹角约 5°。满月时月亮常常从地球影子的上方或下方经过。地球背后完全照不到太阳光的那块影子叫<strong>本影</strong>；在月亮那么远的地方，本影的半径大约是 4600 千米，而月亮的半径是 1737 千米。月亮碰到本影，就是<strong>月食</strong>：整个月亮进去叫月全食，进去一部分叫月偏食。</p>
+    <p class="explain" data-i18n-html="s4e">地球背后完全照不到太阳光的那块影子叫<strong>本影</strong>；在月亮那么远的地方，本影的半径大约是 4600 千米，而月亮的半径是 1737 千米。月亮碰到本影，就是<strong>月食</strong>：整个月亮进去叫月全食，进去一部分叫月偏食。</p>
     <div class="stage"><canvas id="c4" role="img" data-i18n-aria="c4" aria-label="在月亮那么远的地方：每次满月，月亮离地球影子有多远"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-shadow"></span><span data-i18n="s4lgShadow">地球的本影</span></span><span class="lg"><span class="sw sw-moon"></span><span data-i18n="s4lgMoon">满月（没进影子）</span></span><span class="lg"><span class="sw sw-ecl"></span><span data-i18n="s4lgEcl">满月（碰到影子：月食）</span></span><span class="lg"><span class="sw sw-sel"></span><span data-i18n="s4lgSel">选中的这次满月</span></span></p>
-<div class="controls"><label><span data-i18n="fullIdx">这一年的第几次满月</span><output id="k4v"></output><input id="k4" data-step="4" type="range" min="1" max="13" step="1" value="3"></label></div>
+<div class="controls"><label><span data-i18n="fullIdx">这一年的第几次满月</span><output id="k4v"></output><input id="k4" data-step="4" type="range" min="1" max="13" step="1" value="3"></label><label><span data-i18n="tilt4">月亮轨道的倾角（真实值 5.1°）</span><output id="i4v"></output><input id="i4" data-step="4" type="range" min="0" max="5.1" step="0.1" value="5.1"></label></div>
 <div class="btn-row"><button class="btn" id="prev4" type="button" data-step="4" data-i18n="prevYear">上一年</button><button class="btn" id="next4" type="button" data-step="4" data-i18n="nextYear">下一年</button></div>
 <p class="readout" id="r4" aria-live="polite"></p><p class="history" id="y4"></p>
-    <p class="hint" data-i18n="s4hint">观察顺序：先看这一年：大多数满月离影子很远，最多只有一两次掠过或穿过影子。再按「下一年」：离影子近的满月总是落在相隔约半年的两段日子里，而且这两段日子每年提前约 19 天；有些年份这两段日子里的满月也刚好都错过了影子（试试第 6 年），那一年就没有月全食和月偏食（只有很淡的半影月食）。注意纵向距离画得比横向夸张。</p>
+    <p class="hint" data-i18n="s4hint">观察顺序：先看这一年：大多数满月离影子很远，最多只有一两次掠过或穿过影子。再按「下一年」：离影子近的满月总是落在相隔约半年的两段日子里，而且这两段日子每年提前约 19 天；有些年份这两段日子里的满月也刚好都错过了影子（试试第 6 年），那一年就没有月全食和月偏食（只有很淡的半影月食：月亮只经过本影外面那圈较淡的影子）。注意纵向距离画得比横向夸张。最后把倾角拖到 0：每次满月都从影子正中穿过，月月都是月全食。可见不是每月都有月食，全因为轨道斜着。</p>
   </div>
 </section>
 
@@ -148,7 +148,7 @@
     <h3 class="sub" data-i18n="x8h1">月相是地球的影子造成的吗？</h3>
     <p class="explain" data-i18n-html="x8p2">不是。地球的影子只在月食时才落到月亮上，几个小时就过去了。平时看到的暗面，是月亮自己背着太阳的那一半。</p>
     <h3 class="sub" data-i18n="x8h3">为什么白天也能看到月亮？</h3>
-    <p class="explain" data-i18n-html="x8p4">因为它升落的时间每天都在变。上弦月中午就升起，下弦月要到中午才落下，天空够暗、月亮够亮，白天就看得见。</p>
+    <p class="explain" data-i18n-html="x8p4">因为它升落的时间每天都在变。上弦月中午就升起，下弦月要到中午才落下；月亮又够亮，在蓝天里也看得见。</p>
     <h3 class="sub" data-i18n="x8h5">在南半球看到的月相一样吗？</h3>
     <p class="explain" data-i18n-html="x8p6">同一天是同一种月相，只是方向上下颠倒，所以亮的一边左右相反：上弦月在南半球是左半边亮。在赤道附近，弯月常常像一只躺着的小船。</p>
     <h3 class="sub" data-i18n="x8h7">月亮绕地球一圈是 27.3 天，为什么月相要 29.5 天？</h3>
@@ -164,7 +164,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="k9">小结</p>
     <h2 data-i18n="h9t">小结</h2>
-    <div class="finale"><p data-i18n-html="s6fin">月亮自己不发光，<strong>永远有一半被太阳照亮</strong>；我们在地球上只能看到朝着地球的那一半，其中亮的部分有多少，取决于月亮在轨道上转到了哪里——这就是<strong>月相</strong>。从新月到下一次新月平均 29.53 天，月相按「新月 → 蛾眉月 → 上弦月 → 盈凸月 → 满月 → 亏凸月 → 下弦月 → 残月」变化。地球的影子只在月亮正好穿过它时才遮住月亮，所以月食不是每个月都有。</p><p class="formula" data-i18n="formula">看到的亮的部分 = (1 − cos θ) ÷ 2
+    <div class="finale"><p data-i18n-html="s6fin">月亮自己不发光，<strong>永远有一半被太阳照亮</strong>；我们在地球上只能看到朝着地球的那一半，其中亮的部分有多少，取决于月亮在轨道上转到了哪里——这就是<strong>月相</strong>。从新月到下一次新月平均 29.53 天，月相按「新月 → 蛾眉月 → 上弦月 → 盈凸月 → 满月 → 亏凸月 → 下弦月 → 残月」变化。地球的影子只在月亮正好穿过它时才遮住月亮，所以月食不是每个月都有。</p><p class="formula" data-i18n="formula">看到的亮的部分 = (1 − cos θ) ÷ 2，θ 是从新月起转过的角度
 一个朔望月 ≈ 29.53 天</p><p data-i18n="boundary">图中的大小和距离都没有按比例（真实的月地距离约是地球直径的 30 倍）；月亮的轨道画成正圆，其实略扁；月相形状按北半球看的方向画，在南半球看左右相反；升落时间的图假设人站在赤道附近、不考虑月亮轨道的倾斜和大气折射，升落时刻只是粗略的；月食的图只算本影，不算更淡的半影，而且只按平均距离计算，每年的满月排列只是示意，不对应真实的年份。月亮绕地球一圈（相对星星）只要约 27.32 天，比朔望月短，是因为这段时间里地球也绕太阳走了一段，月亮要多走两天多才回到和太阳相同的相对位置。</p>
 <p class="links-title" data-i18n="linksTitle">接着看</p>
 <a class="xlink" href="../../../earth/astronomy/day-night-rotation/#step1" data-i18n="lk1">昼夜交替：被照亮的一半与晨昏线（地球也一样）→</a>

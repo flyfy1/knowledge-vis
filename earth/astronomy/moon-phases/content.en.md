@@ -29,6 +29,8 @@ east: "E"
 west: "W"
 sunUp: "up"
 sunDown: "below the horizon (night)"
+sunEdge: "on the horizon"
+moonEdge: "on the horizon"
 moonUp: "up"
 moonDown: "below the horizon"
 kindTotal: "The whole Moon is inside the umbra — a total lunar eclipse."
@@ -82,7 +84,7 @@ k1: "View from Earth"
 
 It depends on the angle between the Moon and the Sun. **When the Moon is on the Sun’s side, its lit half faces away from us (new moon); opposite the Sun, it faces us (full moon).** In between we see a half or a crescent. Drag the slider and both pictures change together. {#x1p1 .explain}
 
-From Earth we can only see **the half of the Moon that faces Earth**. How much of that half is lit depends on where the Moon is on its orbit. The lit shape we see is called the Moon's **phase**. In the view from above, the dashed outline marks the half facing Earth; the other picture is the Moon as you see it looking up from the northern hemisphere. "Lit part" below means the bright area as a percentage of the whole disc. {#s1e .explain}
+From Earth we can only see **the half of the Moon that faces Earth**. How much of that half is lit depends on where the Moon is on its orbit. The lit shape we see is called the Moon's **phase**. In the view from above, the dashed outline marks the half facing Earth; the other picture is the Moon as you see it looking up from the northern hemisphere. "Lit part" below means the bright area as a percentage of the whole disc. If the Moon has turned through an angle θ since new moon, the lit part is **(1 − cos θ) ÷ 2**: at 90° that is a half, at 180° the whole disc. (cos is a button on a calculator; you can skip this line.) {#s1e .explain}
 
 ::: html step1-2
 c1a: "From above: the dashed half faces Earth"
@@ -159,7 +161,7 @@ k2: "One month"
 
 **One cycle takes 29.53 days on average** and is called a synodic (lunar) month. The order is new, waxing crescent, first quarter, waxing gibbous, full, waning gibbous, last quarter, waning crescent, and back to new. Lunar calendars follow it, so their months have 29 or 30 days; see [[how-calendars-keep-time#ch2|how calendars keep time]]. {#x2p1 .explain}
 
-From one new moon to the next takes **29.53 days** on average; this is a **lunar month** (synodic month). The number of days since the last new moon is the Moon's **age**. Press "Play one month" and the calendar fills in day by day with that day's Moon; below, each of the eight phases gets a tick once you have seen it. {#s2e .explain}
+The number of days since the last new moon is the Moon's **age**. Press "Play one month" and the calendar fills in day by day with that day's Moon; below, each of the eight phases gets a tick once you have seen it. {#s2e .explain}
 
 ::: html step2-2
 c2a: "The Moon on this day (seen from the north)"
@@ -226,7 +228,7 @@ k3: "Eclipses"
 
 Because the Moon’s orbit is **tilted by about 5°** to Earth’s, a full moon usually passes above or below Earth’s shadow. New moon is the same: the Moon’s shadow usually misses Earth, so there is no solar eclipse every month either. Solar and lunar eclipses together come to 4 to 7 a year (<a class="xlink" href="https://science.nasa.gov/moon/eclipses/" rel="noopener">NASA</a>). {#x3p1 .explain}
 
-The Moon's orbit round Earth and Earth's orbit round the Sun are not in the same flat plane; they cross at an angle of about 5°. At most full moons the Moon passes above or below Earth's shadow. The part of the shadow that gets no direct sunlight at all is the **umbra**; at the Moon's distance its radius is about 4600 km, while the Moon's radius is 1737 km. When the Moon touches the umbra we get a **lunar eclipse**: total if the whole Moon goes in, partial if only part of it does. {#s4e .explain}
+The part of Earth's shadow that gets no direct sunlight at all is the **umbra**; at the Moon's distance its radius is about 4600 km, while the Moon's radius is 1737 km. When the Moon touches the umbra we get a **lunar eclipse**: total if the whole Moon goes in, partial if only part of it does. {#s4e .explain}
 
 ::: html step3-2
 c4: "Each full moon's distance from Earth's shadow"
@@ -235,14 +237,16 @@ s4lgMoon: "full moon (misses the shadow)"
 s4lgEcl: "full moon (touches it: eclipse)"
 s4lgSel: "the selected full moon"
 fullIdx: "Which full moon of this year"
+tilt4: "Tilt of the Moon's orbit (real value: 5.1°)"
 prevYear: "Previous year"
 nextYear: "Next year"
 :::
 
-What to watch: look at this year first — most full moons pass far from the shadow; at most one or two graze or cross it. Then press "Next year": the full moons that come close to the shadow always fall in two stretches about half a year apart, and those stretches come about 19 days earlier each year. In some years the full moons in both stretches just miss the shadow (try year 6), and that year has no total or partial lunar eclipse (only faint penumbral ones). Note that vertical distances are drawn exaggerated compared with horizontal ones. {#s4hint .hint i18n=text}
+What to watch: look at this year first — most full moons pass far from the shadow; at most one or two graze or cross it. Then press "Next year": the full moons that come close to the shadow always fall in two stretches about half a year apart, and those stretches come about 19 days earlier each year. In some years the full moons in both stretches just miss the shadow (try year 6), and that year has no total or partial lunar eclipse (only faint ones, when the Moon crosses the pale outer shadow, the penumbra). Note that vertical distances are drawn exaggerated compared with horizontal ones. Then drag the tilt to 0: every full moon now goes through the middle of the shadow, and there would be a total eclipse every month. The tilt is the whole reason. {#s4hint .hint i18n=text}
 
 ::: strings
 s4readout: "Simulated year {y}, full moon {i}: the Moon's centre passes {h} km {dir} the centre of Earth's shadow. {kind}"
+s4flat: "Simulated year {y}, full moon {i}, with no tilt: the Moon goes straight through the centre of Earth's shadow. {kind}"
 s4above: "above"
 s4below: "below"
 s4year: "This year has {n} full moons; eclipsed: {k} ({t} total, {p} partial)."
@@ -357,7 +361,7 @@ k9: "Summary"
 
 ::: html step9-2
 s6fin: "The Moon makes no light and <strong>always has one half lit by the Sun</strong>; from Earth we see only the half facing us, and how much of it is lit depends on where the Moon is on its orbit — that is the <strong>phase</strong>. From one new moon to the next takes 29.53 days on average, and the phases run new → waxing crescent → first quarter → waxing gibbous → full → waning gibbous → last quarter → waning crescent. Earth's shadow covers the Moon only when the Moon passes right through it, so eclipses do not happen every month."
-formula: "lit part we see = (1 − cos θ) ÷ 2\none lunar month ≈ 29.53 days"
+formula: "lit part we see = (1 − cos θ) ÷ 2, θ = angle turned since new moon\none lunar month ≈ 29.53 days"
 boundary: "Sizes and distances in the pictures are not to scale (the real Earth–Moon distance is about 30 Earth diameters); the Moon's orbit is drawn as a perfect circle, though it is slightly oval; phase shapes are drawn as seen from the northern hemisphere — from the southern hemisphere left and right swap; the moonrise figure assumes you stand near the equator and ignores the tilt of the Moon's orbit and the air's bending of light, so rise and set times are rough; the eclipse figure counts only the umbra, not the fainter penumbra, uses average distances, and its sequence of full moons is only an illustration, not a real calendar year. The Moon goes round Earth relative to the stars in only about 27.32 days, shorter than the lunar month, because meanwhile Earth has moved along its own orbit and the Moon needs a little over two more days to line up with the Sun the same way again."
 linksTitle: "Keep going"
 lk1: "Day and night: the lit half and the day–night line (Earth has one too) →"
