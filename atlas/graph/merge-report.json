@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1645,
-    "edges": 2878,
+    "nodes": 1652,
+    "edges": 2890,
     "trails": 14,
     "questions": 124,
-    "fragments": 338
+    "fragments": 339
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -6667,6 +6667,82 @@
         "ssd-write-amplification-trim",
         "nvme-polling-vs-interrupts",
         "nvme-pcie6-zns-gpudirect"
+      ]
+    },
+    {
+      "concept": "falsifiability",
+      "page": "hypothesis-testing",
+      "taughtBy": [
+        "hypothesis-testing"
+      ]
+    },
+    {
+      "concept": "problem-of-induction",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "auxiliary-hypotheses-duhem",
+      "page": "kepler-orbits",
+      "taughtBy": [
+        "kepler-orbits"
+      ]
+    },
+    {
+      "concept": "simplicity-model-choice",
+      "page": "overfitting",
+      "taughtBy": [
+        "overfitting"
+      ]
+    },
+    {
+      "concept": "paradigm-shift",
+      "page": "plate-tectonics",
+      "taughtBy": [
+        "plate-tectonics"
+      ]
+    },
+    {
+      "concept": "demarcation-problem",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "philosophy-of-science-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "philosophy-of-science-frontier",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
       ]
     },
     {
@@ -19258,10 +19334,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3598777,
+  "sizeBytes": 3611305,
   "questionsBytes": 173006,
-  "combinedBytes": 3771783,
-  "indexBytes": 65563,
+  "combinedBytes": 3784311,
+  "indexBytes": 65807,
   "chunkBytes": {
     "math.nodes": 67019,
     "math.edges": 205946,
@@ -19275,17 +19351,17 @@
     "systems.nodes": 36301,
     "systems.edges": 120968,
     "systems.questions": 21577,
-    "measurement.nodes": 56751,
-    "measurement.edges": 211340,
+    "measurement.nodes": 61837,
+    "measurement.edges": 216687,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 98094,
     "matter.questions": 7898,
     "life.nodes": 138524,
-    "life.edges": 123357,
+    "life.edges": 123794,
     "life.questions": 2806,
     "earth.nodes": 53182,
-    "earth.edges": 90490,
+    "earth.edges": 91389,
     "earth.questions": 6822,
     "computing.nodes": 510579,
     "computing.edges": 480606,
@@ -19297,12 +19373,12 @@
     "tech.edges": 111080,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 61895,
-    "titles.en": 72599
+    "titles.zh": 62202,
+    "titles.en": 72952
   },
   "titleBytes": {
-    "zh": 61895,
-    "en": 72599
+    "zh": 62202,
+    "en": 72952
   },
-  "upfrontBytes": 138162
+  "upfrontBytes": 138759
 }

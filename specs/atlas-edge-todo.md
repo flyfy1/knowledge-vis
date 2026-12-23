@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2268 linked page pairs · 1415 covered by an atlas edge · 14 with no concept on one side · **839 to do**.
+2284 linked page pairs · 1426 covered by an atlas edge · 14 with no concept on one side · **844 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -1166,6 +1166,10 @@ anchor; a link to the page top has no anchor).
 ## 外部性与公地悲剧 · 账记在谁头上 / Externalities & the Tragedy of the Commons · Who Pays the Bill → 气候反馈 · 一笔一笔对上能量账 / Climate Feedback · Balance the Energy Ledger
 
 - `externalities#step5` → `climate-feedback#step0`
+
+## 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens → 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience
+
+- `gravitational-lensing#step0` → `how-science-decides#ch4`
 
 ## 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens → 凸透镜成像 · 远近变像 / The Convex Lens · Near or Far, the Image Transforms
 
@@ -3185,6 +3189,23 @@ anchor; a link to the page top has no anchor).
 ## 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself → 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things
 
 - `how-arguments-work#ch3` → `why-we-believe-wrong-things#ch2`: conditional-reasoning-forms → ?
+
+## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
+
+- `how-science-decides#ch2` → `how-arguments-work#ch5`: problem-of-induction → ?
+- `how-science-decides#ch11` → `how-arguments-work#ch6`: ? → informal-fallacies
+
+## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens
+
+- `how-science-decides#ch4` → `gravitational-lensing#step0`
+
+## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things
+
+- `how-science-decides#ch7` → `why-we-believe-wrong-things#ch1`: demarcation-problem → confirmation-bias
+
+## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 价格可以离谱多久 / How Long Can a Price Stay Wrong?
+
+- `how-science-decides#ch8` → `why-markets-go-mad#ch5`: ? → information-cascade-herding
 
 ## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 磁铁 · 铁屑显出看不见的线 / Magnets · Iron Filings Reveal Unseen Lines
 

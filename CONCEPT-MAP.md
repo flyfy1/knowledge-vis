@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1645 个概念 · 2878 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1652 个概念 · 2890 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2969,6 +2969,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 二项分布到正态 / Binomial to normal | ../probability/basics/binomial-normal/#step3 | binomial-normal#step3 |
 | 置信区间与标准误 / Confidence intervals & standard error | ../probability/inference/statistical-inference/#step1 | statistical-inference#step1 |
 | 估计与不确定度 / Estimation & uncertainty | ../chemistry/solutions/titration-curves/#step4 | titration-curves#step4 |
+| 可证伪性：说清什么会证明它错 / Falsifiability: say what would prove it wrong | ../philosophy/reasoning/how-science-decides/#ch1 | how-science-decides |
 | 减数分裂与配子多样性 / Meiosis and gamete diversity | ../biology/cells/meiosis/#step2 | meiosis#step2 |
 | 孟德尔遗传的概率 · Punnett 方格 / Mendelian inheritance as probability · the Punnett square | ../probability/basics/genetics-probability/#step1 | genetics-probability#step1 |
 | 三门问题：换门赢 2/3 / The Monty Hall problem: switching wins 2/3 | ../probability/basics/why-probability-fools-us/#ch1 | why-probability-fools-us |
@@ -2981,20 +2982,26 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 有效与可靠：真的是句子，有效的是关系 / Valid vs sound arguments: truth is about statements, validity about the link | ../philosophy/reasoning/how-arguments-work/#ch2 | how-arguments-work |
 | “如果……那么”的四种推理：两种有效，两种无效 / Four conditional inferences: two valid, two invalid | ../philosophy/reasoning/how-arguments-work/#ch3 | how-arguments-work |
 | 消息是怎么来的：主持人知不知道 / How the news reached you: does the host know? | ../probability/basics/why-probability-fools-us/#ch2 | why-probability-fools-us |
+| 归纳问题：理论为什么不能被证明 / The problem of induction: why theories cannot be proved | ../philosophy/reasoning/how-science-decides/#ch2 | how-science-decides |
 | 小样本波动更大 / Small samples swing more | ../probability/everyday/numbers-lie/#c2 | numbers-lie |
+| 辅助假设：预测错了，错在哪一环 / Auxiliary hypotheses: when a prediction fails, what is wrong? | ../philosophy/reasoning/how-science-decides/#ch3 | how-science-decides |
 | 伯特兰箱子悖论 / Bertrand’s box paradox | ../probability/basics/why-probability-fools-us/#ch4 | why-probability-fools-us |
 | 幸存者偏差 / Survivorship bias | ../probability/everyday/numbers-lie/#c3 | numbers-lie |
 | 用三个圆圈检查三段论 / Testing a syllogism with a Venn diagram | ../philosophy/reasoning/how-arguments-work/#ch4 | how-arguments-work |
 | 男孩女孩悖论 / The boy or girl paradox | ../probability/basics/why-probability-fools-us/#ch5 | why-probability-fools-us |
 | 常见逻辑谬误，以及什么时候不算错 / Common logical fallacies, and when they are not mistakes | ../philosophy/reasoning/how-arguments-work/#ch6 | how-arguments-work |
 | 多重比较 / Many comparisons | ../probability/everyday/numbers-lie/#c4 | numbers-lie |
+| 简单性：贴合过去不等于猜中将来 / Simplicity: fitting the past is not predicting the future | ../philosophy/reasoning/how-science-decides/#ch5 | how-science-decides |
 | 生日悖论：23 个人就过半 / The birthday paradox: 23 people are enough | ../probability/basics/why-probability-fools-us/#ch6 | why-probability-fools-us |
+| 范式转移：库恩和拉卡托斯 / Paradigm shift: Kuhn and Lakatos | ../philosophy/reasoning/how-science-decides/#ch6 | how-science-decides |
 | 辛普森悖论与混杂因素 / Simpson's paradox and confounding | ../probability/everyday/numbers-lie/#c5 | numbers-lie |
 | 稻草人与把对方说强 / Straw man and steelman | ../philosophy/reasoning/how-arguments-work/#ch7 | how-arguments-work |
 | 忽视基础比率 / Base-rate neglect | ../probability/everyday/numbers-lie/#c6 | numbers-lie |
+| 划界问题：科学和伪科学怎么区分 / The demarcation problem: science vs pseudoscience | ../philosophy/reasoning/how-science-decides/#ch7 | how-science-decides |
 | 极大数定律：巧合为什么常见 / The law of truly large numbers: why coincidences are common | ../probability/basics/why-probability-fools-us/#ch8 | why-probability-fools-us |
 | 滑坡：一条链的可能性 / Slippery slope: the probability of a chain | ../philosophy/reasoning/how-arguments-work/#ch8 | how-arguments-work |
 | 机器与论证的前沿（2026 年 12 月） / Machines and arguments: the frontier (December 2026) | ../philosophy/reasoning/how-arguments-work/#ch10 | how-arguments-work |
+| 科学方法的前沿（2026 年 12 月） / How science works: the frontier (December 2026) | ../philosophy/reasoning/how-science-decides/#ch10 | how-science-decides |
 | 人真的不擅长概率吗（2026） / Are people bad at probability? (2026) | ../probability/basics/why-probability-fools-us/#ch10 | why-probability-fools-us |
 | 相对风险与绝对风险 / Relative versus absolute risk | ../probability/everyday/numbers-lie/#c7 | numbers-lie |
 | 长尾里的平均数与中位数 / Mean versus median in a long tail | ../probability/everyday/numbers-lie/#c8 | numbers-lie |
@@ -4412,7 +4419,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-367 个页面拥有 1642 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+368 个页面拥有 1649 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -8273,6 +8280,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 稻草人与把对方说强 / Straw man and steelman | `philosophy/reasoning/how-arguments-work/#ch7` |
 | 滑坡：一条链的可能性 / Slippery slope: the probability of a chain | `philosophy/reasoning/how-arguments-work/#ch8` |
 | 机器与论证的前沿（2026 年 12 月） / Machines and arguments: the frontier (December 2026) | `philosophy/reasoning/how-arguments-work/#ch10` |
+
+### 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience
+
+`philosophy/reasoning/how-science-decides/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 可证伪性：说清什么会证明它错 / Falsifiability: say what would prove it wrong | `philosophy/reasoning/how-science-decides/#ch1` |
+| 归纳问题：理论为什么不能被证明 / The problem of induction: why theories cannot be proved | `philosophy/reasoning/how-science-decides/#ch2` |
+| 辅助假设：预测错了，错在哪一环 / Auxiliary hypotheses: when a prediction fails, what is wrong? | `philosophy/reasoning/how-science-decides/#ch3` |
+| 简单性：贴合过去不等于猜中将来 / Simplicity: fitting the past is not predicting the future | `philosophy/reasoning/how-science-decides/#ch5` |
+| 范式转移：库恩和拉卡托斯 / Paradigm shift: Kuhn and Lakatos | `philosophy/reasoning/how-science-decides/#ch6` |
+| 划界问题：科学和伪科学怎么区分 / The demarcation problem: science vs pseudoscience | `philosophy/reasoning/how-science-decides/#ch7` |
+| 科学方法的前沿（2026 年 12 月） / How science works: the frontier (December 2026) | `philosophy/reasoning/how-science-decides/#ch10` |
 
 ### 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space
 

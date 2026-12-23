@@ -166,12 +166,13 @@
 
 <header class="hero">
   <div class="wrap">
-    <nav class="site-nav" data-no-autolink data-i18n-aria="site.crumb.aria" aria-label="页面位置"><ol><li><a href="../../../" data-crumb="home" data-i18n="site.crumb.home">首页</a></li></ol></nav>
+    <nav class="site-nav" data-no-autolink data-i18n-aria="site.crumb.aria" aria-label="页面位置"><ol><li><a href="../../../" data-crumb="home" data-i18n="site.crumb.home">首页</a></li><li><a href="../../../?category=philosophy" data-crumb="cat" data-i18n="site.crumb.cat">哲学与思辨</a></li><li><a href="../../../?category=philosophy&amp;subtopic=reasoning" data-crumb="sub" data-i18n="site.crumb.sub">推理与论证</a></li></ol></nav>
     <div class="kicker" data-i18n="hero.kicker">哲学与思辨 · 推理与论证 · 一篇可以动手的长文</div>
     <h1 data-i18n="hero.title">可证伪性是什么意思：科学和伪科学怎么区分</h1>
     <p class="sub" data-i18n-html="hero.sub">理论永远不能被证明，<br>科学凭什么在两个理论之间做选择？</p>
     <p class="lead" data-i18n-html="hero.lead"><strong>可证伪性是说：一个说法必须排除掉某些可能看到的结果，万一看到了，就说明它错了。</strong>“明天这里会下雨”可证伪，明天是晴天就错了。“明天下雨或者不下雨”不可证伪，什么天气都难不倒它。哲学家卡尔·波普尔用这一条区分科学和非科学。它是个好问题，但不是全部答案。一次失败的预测，往往说不清错在理论还是错在别处；而占星术能检验，也没通过检验，光看这一条，它反倒“合格”；波普尔的回答是，还要看拥护者认不认这个结果。所以科学家选理论时还看别的：谁敢提前说出冒险的预测，预测能不能被别人重做出来，几条互不相干的证据是否指向同一处。第 1、2 章讲可证伪性，第 3 到 6 章讲它的难处和补救，第 7 章回到伪科学，第 8、9 章看科学家怎样达成一致、又为什么会错很久，第 10 章是前沿，第 11 章留给你五个问题。</p>
     <p class="note" data-i18n-html="hero.note">这篇文章由 AI 写成，不要求你学过哲学或统计。历史故事在流传中常常被讲得太整齐，我尽量对照了科学史的研究，和流行说法不同的地方会指出来。哲学家至今没有商定一条公认的划界标准，有分歧的地方我照实写。每章末尾说明这一章没讲到什么。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-how-science-decides-20261223" data-source-revision="b96a03db2dc2191846d8f48cdb777b5cfc40a51d" data-model="claude-opus-5-6" data-thinking="thinking unavailable"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">由 Claude Code（claude-opus-5-6）写成；哲学观点、科学史和数字在写作时对照过公开来源，清单见 BRIEF.md；模型由页面代码计算，并在测试里用另外的算法重算、与已发表的数值对照。没有经过真人专家审阅。</span><span class="provenance-en" lang="en">Written by Claude Code (claude-opus-5-6). Philosophical views, history and figures were checked against published sources while writing, listed in BRIEF.md. The models are computed by the page’s own code, recomputed in tests with different algorithms and compared with published values. No human expert has reviewed it.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-6 · 思考深度：thinking unavailable</span><span class="provenance-en" lang="en">Model: claude-opus-5-6 · Thinking: thinking unavailable</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：可证伪性是什么意思？；理论为什么永远不能被证明？；预测错了，理论就该扔掉吗？；为什么冒险的预测说对了更有分量？；简单的理论更可能是对的吗？；什么是范式转移？；科学和伪科学怎么区分？；科学共识算不算证据？；科学家为什么会错很久？；重复危机之后，科学在怎么改？；听到一个新说法，该问哪五个问题？。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: What does falsifiability mean?; Why can a theory never be proved?; If a prediction fails, is the theory wrong?; Why is a risky prediction worth more?; Is a simpler theory more likely to be true?; What is a paradigm shift?; Science vs pseudoscience: where is the line?; Does scientific consensus count as evidence?; Why can scientists be wrong for so long?; What has changed since the replication crisis?; What five questions should you ask about a new claim?.</span></p><p>claude-code-how-science-decides-20261223 · <a href="https://github.com/flyfy1/knowledge-vis/commit/b96a03db2dc2191846d8f48cdb777b5cfc40a51d"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · b96a03db</a></p></details>
   </div>
 </header>
 
@@ -247,7 +248,7 @@
     <p data-i18n-html="ch2.p1">你见过一千只白天鹅，能不能断定所有天鹅都是白的？不能，没见过的那只可能是黑的。反过来，只要确认了一只黑天鹅，“所有天鹅都是白的”就错了。</p>
     <figure class="dia" id="dg-asym" data-dg="asym"><svg viewBox="0 0 360 214" role="img" data-i18n-aria="dg.asym.aria" aria-label="上面一排白点和一个问号，写着看过的都是白的，下一只还不知道。下面一排白点里有一个黑点，写着一只就够了。"><text x="8" y="22" font-size="15" class="g" data-i18n="dg.asym.t1">看过的都是白的</text><circle cx="22" cy="52" r="11" fill="#ebe8e0"/><circle cx="56" cy="52" r="11" fill="#ebe8e0"/><circle cx="90" cy="52" r="11" fill="#ebe8e0"/><circle cx="124" cy="52" r="11" fill="#ebe8e0"/><circle cx="158" cy="52" r="11" fill="#ebe8e0"/><circle cx="192" cy="52" r="11" fill="#ebe8e0"/><circle cx="226" cy="52" r="11" fill="#ebe8e0"/><circle cx="260" cy="52" r="11" fill="#ebe8e0"/><circle cx="294" cy="52" r="11" fill="#ebe8e0"/><circle cx="338" cy="52" r="12" fill="none" stroke="#a3aab8" stroke-width="2"/><text x="338" y="57" font-size="14" text-anchor="middle" class="m">?</text><text x="8" y="90" font-size="14" class="m" data-i18n="dg.asym.n1">下一只呢？仍然不知道</text><line x1="8" y1="108" x2="352" y2="108" stroke="#2b3242" stroke-width="1"/><text x="8" y="134" font-size="15" class="g" data-i18n="dg.asym.t2">其中一只是黑的</text><circle cx="22" cy="164" r="11" fill="#ebe8e0"/><circle cx="56" cy="164" r="11" fill="#ebe8e0"/><circle cx="90" cy="164" r="11" fill="#ebe8e0"/><circle cx="124" cy="164" r="11" fill="#ebe8e0"/><circle cx="158" cy="164" r="11" fill="#ebe8e0"/><circle cx="192" cy="164" r="11" fill="#ebe8e0"/><circle cx="226" cy="164" r="12" fill="#05060a" stroke="#f07a6d" stroke-width="2"/><circle cx="260" cy="164" r="11" fill="#ebe8e0"/><circle cx="294" cy="164" r="11" fill="#ebe8e0"/><circle cx="328" cy="164" r="11" fill="#ebe8e0"/><text x="8" y="202" font-size="14" class="r" data-i18n="dg.asym.n2">“所有天鹅都是白的”错了</text></svg><figcaption data-i18n-html="dg.asym.cap">图 2　支持的例子再多也凑不成证明，一个确认无误的反例就够了。示意图。</figcaption></figure>
     <p data-i18n-html="ch2.p2">这个例子有真实的来历。古罗马诗人尤维纳利斯用“黑天鹅”比喻几乎不存在的东西。通常的说法是，1697 年荷兰人德弗拉明到了澳大利亚，欧洲人才第一次见到黑天鹅；也有记载说，1636 年已经有荷兰航海者在澳大利亚西海岸外看见过。至于澳大利亚的原住民，当然一直认识它们。</p>
-    <p data-i18n-html="ch2.p3">从“一直如此”推出“以后也如此”，叫<strong>归纳</strong>。18 世纪的休谟指出了麻烦：凭什么相信以后会像以前？“因为一向如此”本身就是一次归纳，等于拿要证明的东西当理由。这就是<strong>归纳问题</strong>，到今天也没有公认的解法。</p>
+    <p data-i18n-html="ch2.p3">从“一直如此”推出“以后也如此”，叫<strong>归纳</strong>（它和演绎的区别，见<a href="../how-arguments-work/#ch5">《逻辑谬误有哪些》第 5 章</a>）。18 世纪的休谟指出了麻烦：凭什么相信以后会像以前？“因为一向如此”本身就是一次归纳，等于拿要证明的东西当理由。这就是<strong>归纳问题</strong>，到今天也没有公认的解法。</p>
     <p data-i18n-html="ch2.p4">波普尔的回答很干脆：科学不需要归纳。提出大胆的猜想，想办法推翻它，推不翻就暂时留着。经受住严格检验的理论，他说得到了“佐证”，但佐证不等于证明，也不等于很可能是真的。</p>
     <p data-i18n-html="ch2.p5">批评者抓住了一点。假设两个理论都没被推翻，一个久经考验，一个是我刚编的。造桥时你用哪一个？当然用前一个。可如果过去的成绩完全不能说明将来，这个选择就没有道理。多数哲学家因此认为，成功的检验总得算作某种支持。支持怎么算，第 4 章用数字来讲。</p>
     <p class="take" data-i18n-html="ch2.limit">这里说的证明，是数学那种不留余地的证明。日常说“已经证明了”，意思往往是“证据多到再怀疑就不合理”，那样说没有错。地球绕着太阳转，就属于这一类。</p>
@@ -423,7 +424,7 @@
       <li data-i18n-html="ch7.s5">几十年过去，说法和方法都没有因为证据变过。</li>
     </ul>
     <p data-i18n-html="ch7.p10">单独一条说明不了问题，正经的研究偶尔也会犯其中一条。几条一起出现，就该当心。</p>
-    <p class="take" data-i18n-html="ch7.limit">不是科学，不等于没有价值。伦理、数学、文学都不靠实验检验，也没有冒充科学。这张清单只用来看那些声称自己有科学证据的说法。人为什么会相信站不住脚的事，这里没有讲，另一篇《确认偏误和达克效应：聪明人为什么也会信错》专门讲它。</p>
+    <p class="take" data-i18n-html="ch7.limit">不是科学，不等于没有价值。伦理、数学、文学都不靠实验检验，也没有冒充科学。这张清单只用来看那些声称自己有科学证据的说法。人为什么会相信站不住脚的事，这里没有讲，另一篇<a href="../../../psychology/cognition/why-we-believe-wrong-things/#ch1">《确认偏误和达克效应：聪明人为什么也会信错》</a>专门讲它。</p>
   </div>
 </section>
 <section class="ch" id="ch8">
@@ -526,32 +527,36 @@
     </ul>
     <p data-i18n-html="ch11.p2">如果五个问题都没有答案，不必断定它是假的，说一句“现在还不知道”就好。要是喝一杯没坏处，试试也无妨；要是它劝你停药，就得等到证据够强再说。<strong>该要多强的证据，要看信错了代价有多大。</strong></p>
     <p class="sum" data-i18n-html="ch11.p.sum">回到开头的问题。理论不能被证明，科学凭什么选？凭的是一整套办法：让理论说清什么会难倒它，看它敢不敢提前说，看别人能不能重做，看不相干的证据是否走到一起，然后暂时相信最好的那一个，留着门，等更好的来。没有哪一步万无一失。它比别的办法可靠，是因为错误有地方被发现。</p>
-    <p class="take" data-i18n-html="ch11.limit">这五问检查的是关于事实的说法。“该不该”的问题还牵涉你看重什么，一个论证的骨架站不站得住，则是同一系列里《逻辑谬误有哪些》那篇的内容。</p>
+    <p class="take" data-i18n-html="ch11.limit">这五问检查的是关于事实的说法。“该不该”的问题还牵涉你看重什么，一个论证的骨架站不站得住，则是同一系列里<a href="../how-arguments-work/#ch6">《逻辑谬误有哪些》</a>那篇的内容。</p>
   </div>
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../../computing/ml/overfitting/">过拟合</a>：<a href="../../../computing/ml/overfitting/#step1">该课第 1 步</a> → <a href="#ch5">本页第 5 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../../earth/astronomy/gravitational-lensing/">引力透镜 · 宇宙里的凸透镜</a>：<a href="../../../earth/astronomy/gravitational-lensing/#step0">该课第 0 步</a> → <a href="#ch4">本页第 4 章</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../../earth/geo/plate-tectonics/">板块构造 · 三种边界与证据</a>：<a href="../../../earth/geo/plate-tectonics/#step5">该课第 5 步</a> → <a href="#ch9">本页第 9 章</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../../probability/inference/bayes-updating/">贝叶斯 · 先查底子，再看证据</a>：<a href="../../../probability/inference/bayes-updating/#step2">该课第 2 步</a> → <a href="#ch4">本页第 4 章</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../../probability/inference/how-we-know-what-causes-what/">怎么知道是 A 导致了 B</a>：<a href="../../../probability/inference/how-we-know-what-causes-what/#ch6">该文第 6 章</a> → <a href="#ch10">本页第 10 章</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../../../probability/inference/hypothesis-testing/">假设检验与 p 值 · 法庭模型判硬币冤不冤</a>：<a href="../../../probability/inference/hypothesis-testing/#step0">该课第 0 步</a> → <a href="#ch1">本页第 1 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/hypothesis-testing/">假设检验与 p 值 · 法庭模型判硬币冤不冤</a></li>
-      <li data-i18n-html="site.rel.2"><a href="../../../variants/claude-code/bayes-updating/">贝叶斯 · 先查底子，再看证据</a></li>
-      <li data-i18n-html="site.rel.3"><a href="../../../earth/astronomy/kepler-orbits/">轨道运动 · 椭圆、速度与凌日</a></li>
-      <li data-i18n-html="site.rel.4"><a href="../../../variants/claude-code/overfitting/">过拟合</a></li>
-      <li data-i18n-html="site.rel.5"><a href="../../../variants/claude-code/plate-tectonics/">板块构造 · 边界如何留下证据</a></li>
-      <li data-i18n-html="site.rel.6"><a href="../../../probability/inference/how-we-know-what-causes-what/">怎么知道是 A 导致了 B</a></li>
-      <li data-i18n-html="site.rel.7"><a href="../../../psychology/decision/why-we-choose-badly/">明知道不划算，为什么还是这么选</a></li>
+      <li data-i18n-html="site.rel.1"><a href="../../../earth/astronomy/kepler-orbits/">轨道运动 · 椭圆、速度与凌日</a></li>
+      <li data-i18n-html="site.rel.2"><a href="../../../psychology/decision/why-we-choose-badly/">明知道不划算，为什么还是这么选</a></li>
     </ul>
   </div>
 </section>
 </main>
 
-<footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>波普尔、伪科学与划界、库恩、拉卡托斯、归纳问题、证据对理论的不充分决定、简单性、科学结果的可重复性、哥白尼：《斯坦福哲学百科》相应条目。黑天鹅：维基百科“Willem de Vlamingh”和“Black swan theory”。海王星：D. Krajnović（2016，arXiv 1610.06424）；《Physics Today》2011 年 12 月号；维基百科“Discovery of Neptune”。水星与火神星：W. Sheehan 与 A. Misch（2016），《The Antiquarian Astronomer》第 10 期。实验 2 的观测值：R. L. Duncombe（1956），《Astronomical Journal》第 61 卷第 174 页，转引自 J. D. Wells（2011，arXiv 1106.1568）表 2；雷达测量的精度：C. Will（arXiv gr-qc/0510072）。相对论之外的剩余进动：E. V. Pitjeva 与 N. P. Pitjev（2013，arXiv 1306.3043），表 4；轨道数据：美国喷气推进实验室的行星近似根数（公开数据）。1919 年日食：F. Dyson、A. Eddington 与 C. Davidson（1920），《皇家学会哲学汇刊》A 辑第 220 卷；D. Kennefick（《Physics Today》2009 年 3 月号；arXiv 0709.0685）；G. Gilmore 与 G. Tausch-Pebody（2020，arXiv 2010.13744），其中引述并反驳了 Earman 与 Glymour（1980）。波普尔谈零星的反例：《科学发现的逻辑》英文版第 66 页，转引自维基百科该书条目。提丢斯—波得定则：维基百科。占星实验：S. Carlson（1985），《自然》第 318 卷第 419 页；S. Ertel（2009），《Journal of Scientific Exploration》第 23 卷。顺势疗法：澳大利亚国家健康与医学研究理事会声明（2015 年 3 月）。青蒿素：诺贝尔奖委员会新闻稿（2015）；SEAQUAMAT 试验（《柳叶刀》2005 年第 366 卷第 717 页，读的是摘要）；AQUAMAT 试验（2010）。科学家网络：K. Zollman（2007），《Philosophy of Science》第 74 卷；S. Rosenstock、J. Bruner 与 C. O’Connor（2017），同刊第 84 卷；《斯坦福哲学百科》“科学哲学中的主体建模”。大陆漂移：N. Oreskes（2002）；《Polar Record》（1939）；欧洲地球科学联合会博客；W. Pitman 与 J. Heirtzler，《科学》（1966，摘要）；《Eos》；琳达·霍尔图书馆。前沿：《自然》第 651 卷（2026）及 Sakana AI 的说明；G. Ellis 与 J. Silk，《自然》（2014）；《Quanta》（2015）。重复研究的数字与本站《怎么知道是 A 导致了 B》一致。带链接的清单在本页源文件夹的 BRIEF.md。</p><p><strong>模型。</strong>实验 1：数 36 种结果。实验 2：广义相对论的进动公式；指数略大于 2 的引力；一颗圆轨道上的小行星对其他行星的长期平均拉力。实验 3：正态误差下的似然比。实验 4：对距离的对数做最小二乘多项式拟合。实验 5：按佐尔曼和罗森斯托克等人的设定模拟，每格 10,000 个群体。测试用另外的算法重算，并和已发表的数值对照。</p><p>由 Claude Code（claude-opus-5-6）写成，写作时对照过上面的来源。没有经过真人专家审阅。</p></div></footer>
+<footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>波普尔、伪科学与划界、库恩、拉卡托斯、归纳问题、证据对理论的不充分决定、简单性、科学结果的可重复性、哥白尼：《斯坦福哲学百科》相应条目。黑天鹅：维基百科“Willem de Vlamingh”和“Black swan theory”。海王星：D. Krajnović（2016，arXiv 1610.06424）；《Physics Today》2011 年 12 月号；维基百科“Discovery of Neptune”。水星与火神星：W. Sheehan 与 A. Misch（2016），《The Antiquarian Astronomer》第 10 期。实验 2 的观测值：R. L. Duncombe（1956），《Astronomical Journal》第 61 卷第 174 页，转引自 J. D. Wells（2011，arXiv 1106.1568）表 2；雷达测量的精度：C. Will（arXiv gr-qc/0510072）。相对论之外的剩余进动：E. V. Pitjeva 与 N. P. Pitjev（2013，arXiv 1306.3043），表 4；轨道数据：美国喷气推进实验室的行星近似根数（公开数据）。1919 年日食：F. Dyson、A. Eddington 与 C. Davidson（1920），《皇家学会哲学汇刊》A 辑第 220 卷；D. Kennefick（《Physics Today》2009 年 3 月号；arXiv 0709.0685）；G. Gilmore 与 G. Tausch-Pebody（2020，arXiv 2010.13744），其中引述并反驳了 Earman 与 Glymour（1980）。波普尔谈零星的反例：《科学发现的逻辑》英文版第 66 页，转引自维基百科该书条目。提丢斯—波得定则：维基百科。占星实验：S. Carlson（1985），《自然》第 318 卷第 419 页；S. Ertel（2009），《Journal of Scientific Exploration》第 23 卷。顺势疗法：澳大利亚国家健康与医学研究理事会声明（2015 年 3 月）。青蒿素：诺贝尔奖委员会新闻稿（2015）；SEAQUAMAT 试验（《柳叶刀》2005 年第 366 卷第 717 页，读的是摘要）；AQUAMAT 试验（2010）。科学家网络：K. Zollman（2007），《Philosophy of Science》第 74 卷；S. Rosenstock、J. Bruner 与 C. O’Connor（2017），同刊第 84 卷；《斯坦福哲学百科》“科学哲学中的主体建模”。大陆漂移：N. Oreskes（2002）；《Polar Record》（1939）；欧洲地球科学联合会博客；W. Pitman 与 J. Heirtzler，《科学》（1966，摘要）；《Eos》；琳达·霍尔图书馆。前沿：《自然》第 651 卷（2026）及 Sakana AI 的说明；G. Ellis 与 J. Silk，《自然》（2014）；《Quanta》（2015）。重复研究的数字与本站<a href="../../../probability/inference/how-we-know-what-causes-what/">《怎么知道是 A 导致了 B》</a>一致。带链接的清单在本页源文件夹的 BRIEF.md。</p><p><strong>模型。</strong>实验 1：数 36 种结果。实验 2：广义相对论的进动公式；指数略大于 2 的引力；一颗圆轨道上的小行星对其他行星的长期平均拉力。实验 3：正态误差下的似然比。实验 4：对距离的对数做最小二乘多项式拟合。实验 5：按佐尔曼和罗森斯托克等人的设定模拟，每格 10,000 个群体。测试用另外的算法重算，并和已发表的数值对照。</p><p>由 Claude Code（claude-opus-5-6）写成，写作时对照过上面的来源。没有经过真人专家审阅。</p></div></footer>
 
-<script src="networks.js?v=20261223a"></script>
-<script src="models.js?v=20261223a"></script>
-<script src="copy.zh.js?v=20261223a"></script>
-<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
-<script src="app.js?v=20261223a"></script>
+<script src="networks.js?v=20261223b"></script>
+<script src="models.js?v=20261223b"></script>
+<script src="copy.zh.js?v=20261223b"></script>
+<script src="copy.en.js?v=20261223b" onerror="void 0"></script>
+<script src="app.js?v=20261223b"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

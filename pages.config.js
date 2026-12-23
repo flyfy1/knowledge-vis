@@ -365,6 +365,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-spicy-is-not-a-taste",
   "why-farming-began",
   "why-we-believe-wrong-things",
+  "how-science-decides",
   "scarcity-moves"
 ];
 
@@ -3038,6 +3039,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "结论是真的，论证也可能是错的。用真值表和三个圆圈亲手检查一个论证，分清有效与可靠、演绎与归纳，看懂稻草人、滑坡、诉诸权威等常见逻辑谬误，以及它们什么时候其实不算错。", en: "What makes an argument valid or sound? Test one with a truth table and circles, then see common logical fallacies and when they are not mistakes." },
     tags: [{ zh: "逻辑", en: "Logic" }, { zh: "哲学", en: "Philosophy" }, { zh: "谬误", en: "Fallacies" }, { zh: "长文", en: "Long-form Essay" }],
     category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/how-arguments-work/", created: "2026-12-23"
+  },
+  {
+    slug: "how-science-decides",
+    title: { zh: "可证伪性是什么意思：科学和伪科学怎么区分", en: "What Is Falsifiability? Science vs Pseudoscience" },
+    desc: { zh: "可证伪性是说，一个说法得讲清什么结果会证明它错了。从波普尔讲到库恩和拉卡托斯，用水星、1919 年日食、大陆漂移的真实历史，看科学怎样在理论之间做选择，又怎样和伪科学分开。", en: "Falsifiability means a claim must say what would prove it wrong. From Popper to Kuhn, with real cases, see how science picks theories and how it differs from pseudoscience." },
+    tags: [{ zh: "科学哲学", en: "Philosophy of Science" }, { zh: "科学史", en: "History of Science" }, { zh: "证据", en: "Evidence" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/how-science-decides/", created: "2026-12-23"
   },
   {
     slug: "what-travels-through-empty-space",

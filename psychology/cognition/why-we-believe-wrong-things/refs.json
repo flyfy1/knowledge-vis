@@ -99,6 +99,15 @@
    ]
   },
   {
+   "from": "how-science-decides",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "numbers-lie",
    "links": [
     {

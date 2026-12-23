@@ -238,6 +238,7 @@ Probability & frequency · the law of large numbers
 Binomial to normal
 Confidence intervals & standard error
 Estimation & uncertainty
+Falsifiability: say what would prove it wrong
 Meiosis and gamete diversity
 Mendelian inheritance as probability · the Punnett square
 The Monty Hall problem: switching wins 2/3
@@ -250,20 +251,26 @@ Titration curves and indicators
 Valid vs sound arguments: truth is about statements, validity about the link
 Four conditional inferences: two valid, two invalid
 How the news reached you: does the host know?
+The problem of induction: why theories cannot be proved
 Small samples swing more
+Auxiliary hypotheses: when a prediction fails, what is wrong?
 Bertrand’s box paradox
 Survivorship bias
 Testing a syllogism with a Venn diagram
 The boy or girl paradox
 Common logical fallacies, and when they are not mistakes
 Many comparisons
+Simplicity: fitting the past is not predicting the future
 The birthday paradox: 23 people are enough
+Paradigm shift: Kuhn and Lakatos
 Simpson's paradox and confounding
 Straw man and steelman
 Base-rate neglect
+The demarcation problem: science vs pseudoscience
 The law of truly large numbers: why coincidences are common
 Slippery slope: the probability of a chain
 Machines and arguments: the frontier (December 2026)
+How science works: the frontier (December 2026)
 Are people bad at probability? (2026)
 Relative versus absolute risk
 Mean versus median in a long tail

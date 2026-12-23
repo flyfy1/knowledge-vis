@@ -6,6 +6,11 @@
    "from": "s0e",
    "to": "why-we-believe-wrong-things",
    "anchor": "ch1"
+  },
+  {
+   "from": "s0e",
+   "to": "how-science-decides",
+   "anchor": "ch1"
   }
  ],
  "backlinks": [
@@ -55,6 +60,15 @@
     {
      "from": "ch4",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-science-decides",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "step2"
     }
    ]
   },

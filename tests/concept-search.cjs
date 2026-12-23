@@ -1266,6 +1266,16 @@ chapters.push(
   ['愚昧之山', 'is the Dunning-Kruger effect real', WRONG + '#ch7'],
   ['逆火效应', 'backfire effect', WRONG + '#ch9'],
 );
+// how-science-decides (2026-12-23, philosophy/reasoning).
+const SCI = 'philosophy/reasoning/how-science-decides/';
+chapters.push(
+  ['波普尔 证伪', 'what is falsifiability', SCI + '#ch1'],
+  ['休谟问题', 'problem of induction', SCI + '#ch2'],
+  ['火神星', 'Duhem-Quine thesis', SCI + '#ch3'],
+  ['奥卡姆剃刀', "Occam's razor", SCI + '#ch5'],
+  ['范式转移', 'paradigm shift', SCI + '#ch6'],
+  ['什么是伪科学', 'pseudoscience examples', SCI + '#ch7'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

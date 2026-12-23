@@ -90,7 +90,7 @@
     nav5: "问答",
     s5k: "常见问题与常见错误",
     q1: "大陆漂移说和板块构造有什么区别？",
-    a1: "大陆漂移说更早，由魏格纳在 1912 年提出：各大陆曾经连在一起，后来分开了。但他没能令人信服地说明是什么推动了大陆。板块构造理论成形于 20 世纪 60 年代，它认为移动的是整个板块，海底也包括在内，并指出了地壳在哪里新生、在哪里消亡。",
+    a1: "大陆漂移说更早，由魏格纳在 1912 年提出：各大陆曾经连在一起，后来分开了。但他没能令人信服地说明是什么推动了大陆。板块构造理论成形于 20 世纪 60 年代，它认为移动的是整个板块，海底也包括在内，并指出了地壳在哪里新生、在哪里消亡。大陆漂移等了大约五十年才被接受。常有人说这是因为讲不出动力，实际上没这么简单，见<a href=\"../../../philosophy/reasoning/how-science-decides/#ch9\">《可证伪性是什么意思》第 9 章</a>。",
     q2: "板块是漂在液态岩浆上的吗？",
     a2: "不是。板块下面的地幔几乎全是固体，只有在极长的时间里才显出流动。证据是 S 波：它不能穿过液体，却能穿过地幔，到了<a href=\"../seismic-waves/#step3\">液态的外核</a>才停下。岩浆只在少数地方形成，主要是洋脊下方、俯冲带上方和热点。",
     q3: "板块就是大陆吗？",
@@ -107,7 +107,8 @@
     "site.crumb.sub": "地理与地质",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../seismic-waves/\">地震波探地心 · 地核是被波“照”出来的</a>：<a href=\"../seismic-waves/#step1\">该课第 1 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../seismic-waves/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.2": "<a href=\"../what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../what-magnitude-means/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../what-magnitude-means/#ch9\">该文第 9 章</a>"
+    "site.bl.2": "<a href=\"../what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../what-magnitude-means/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../what-magnitude-means/#ch9\">该文第 9 章</a>",
+    "site.bl.3": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>：<a href=\"../../../philosophy/reasoning/how-science-decides/#ch9\">该文第 9 章</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     back: "← Knowledge index",
@@ -199,7 +200,7 @@
     nav5: "Q&A",
     s5k: "Questions and common mistakes",
     q1: "What is the difference between continental drift and plate tectonics?",
-    a1: "Continental drift is the older idea, put forward by Alfred Wegener in 1912: the continents were once joined and have moved apart. He could not say convincingly what moved them. Plate tectonics, worked out in the 1960s, says that whole plates move, sea floor included, and shows where crust is made and where it is destroyed.",
+    a1: "Continental drift is the older idea, put forward by Alfred Wegener in 1912: the continents were once joined and have moved apart. He could not say convincingly what moved them. Plate tectonics, worked out in the 1960s, says that whole plates move, sea floor included, and shows where crust is made and where it is destroyed. Continental drift waited some fifty years to be accepted. The missing driving force is often given as the reason, but the story is not that simple; see <a href=\"../../../philosophy/reasoning/how-science-decides/#ch9\">What Is Falsifiability?, chapter 9</a>.",
     q2: "Do the plates float on liquid magma?",
     a2: "No. The mantle under the plates is almost entirely solid and flows only over very long times. We know because S waves, which cannot cross a liquid, travel through it; they stop only at the <a href=\"../seismic-waves/#step3\">liquid outer core</a>. Magma forms in limited places, mainly under ridges, above subduction zones and at hotspots.",
     q3: "Is a plate the same as a continent?",
@@ -216,6 +217,7 @@
     "site.crumb.sub": "Geography & Geology",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../seismic-waves/\">Seismic Waves · The Core Was “Lit Up” by Waves</a>: <a href=\"../seismic-waves/#step1\">its step 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../seismic-waves/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.2": "<a href=\"../what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../what-magnitude-means/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../what-magnitude-means/#ch9\">its chapter 9</a>"
+    "site.bl.2": "<a href=\"../what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../what-magnitude-means/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../what-magnitude-means/#ch9\">its chapter 9</a>",
+    "site.bl.3": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>: <a href=\"../../../philosophy/reasoning/how-science-decides/#ch9\">its chapter 9</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };let lang=localStorage.getItem('knowledge-lang')||((navigator.language||'').startsWith('zh')?'zh':'en');window.t=k=>D[lang][k]||D.zh[k]||k;window.tr=window.t;window.setLang=l=>{lang=l;localStorage.setItem('knowledge-lang',l);document.documentElement.lang=l==='zh'?'zh-CN':'en';document.querySelectorAll('[data-i18n]').forEach(e=>e.textContent=t(e.dataset.i18n));document.querySelectorAll('[data-i18n-html]').forEach(e=>e.innerHTML=t(e.dataset.i18nHtml));document.querySelectorAll('[data-lang]').forEach(e=>e.classList.toggle('on',e.dataset.lang===lang));window.dispatchEvent(new Event('langchange'))};document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>setLang(b.dataset.lang));setLang(lang)});})();

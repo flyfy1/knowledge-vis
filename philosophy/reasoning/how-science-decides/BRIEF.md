@@ -142,3 +142,12 @@ Not verified: Duncombe 1956 itself and what kind of error it quotes (the hidden 
 except as quoted; Popper's books except as quoted; the 1636 swan sighting beyond Wikipedia; the NHMRC statement except in the copy listed above (57 reviews and 176 studies confirmed there); whether NHMRC's 2024 update changes anything.
 
 Verified-By: Claude Code (claude-opus-5-6), separate review session: prose, sources, models, browser tests and canvas sweep; no human expert
+
+## Status 2026-12-23 (registrar)
+
+Registered as philosophy/reasoning, stage senior. All 12 proposed edges added. Mentions made links in both languages: why-we-believe-wrong-things#ch1
+(end of ch7), how-arguments-work#ch6 (end of ch11) and #ch5 ("induction" in ch2), how-we-know-what-causes-what (sources). Search names added:
+归纳, 归纳法, "induction", "inductive reasoning" on problem-of-induction; 科学方法 and "scientific method" on demarcation-problem.
+Back-links added on hypothesis-testing (step 0), bayes-updating (step 2), how-we-know-what-causes-what (ch6), overfitting (step 1),
+gravitational-lensing (step 0) and plate-tectonics (question 1, which mentions Wegener, instead of step 0). The last one says that the missing driving force
+is often given as the reason why drift had to wait, and that the story is not that simple.

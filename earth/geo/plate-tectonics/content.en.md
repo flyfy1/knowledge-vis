@@ -165,7 +165,7 @@ Questions and common mistakes {#s5k .step-kicker i18n=text}
 
 What is the difference between continental drift and plate tectonics? {#q1 .sub tag=h3 i18n=text}
 
-Continental drift is the older idea, put forward by Alfred Wegener in 1912: the continents were once joined and have moved apart. He could not say convincingly what moved them. Plate tectonics, worked out in the 1960s, says that whole plates move, sea floor included, and shows where crust is made and where it is destroyed. {#a1 .explain}
+Continental drift is the older idea, put forward by Alfred Wegener in 1912: the continents were once joined and have moved apart. He could not say convincingly what moved them. Plate tectonics, worked out in the 1960s, says that whole plates move, sea floor included, and shows where crust is made and where it is destroyed. Continental drift waited some fifty years to be accepted. The missing driving force is often given as the reason, but the story is not that simple; see [[how-science-decides#ch9|What Is Falsifiability?, chapter 9]]. {#a1 .explain}
 
 Do the plates float on liquid magma? {#q2 .sub tag=h3 i18n=text}
 
