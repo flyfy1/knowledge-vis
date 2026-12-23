@@ -126,9 +126,10 @@ const STR = {
     "site.bl.5": "<a href=\"../../../economics/markets/why-a-few-firms-win/\">为什么总是少数几家公司拿走整个市场</a>：<a href=\"../../../economics/markets/why-a-few-firms-win/#ch3\">该文第 3 章</a>；<a href=\"../../../economics/markets/why-a-few-firms-win/#ch13\">该文第 13 章</a>",
     "site.bl.6": "<a href=\"../../../economics/money/why-banks-run/\">银行为什么会挤兑</a>：<a href=\"../../../economics/money/why-banks-run/#ch4\">该文第 4 章</a>",
     "site.bl.7": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.8": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch10\">该文第 10 章</a>",
-    "site.bl.9": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">陌生人为什么能合作</a>：<a href=\"../../../society/cooperation/why-strangers-cooperate/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../society/cooperation/why-strangers-cooperate/#ch4\">该文第 4 章</a> → <a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.10": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.8": "<a href=\"../../../psychology/social/what-couples-arguments-predict/\">夫妻吵架能预测离婚吗：研究到底发现了什么</a>：<a href=\"../../../psychology/social/what-couples-arguments-predict/#ch10\">该文第 10 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.9": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch10\">该文第 10 章</a>",
+    "site.bl.10": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">陌生人为什么能合作</a>：<a href=\"../../../society/cooperation/why-strangers-cooperate/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../society/cooperation/why-strangers-cooperate/#ch4\">该文第 4 章</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.11": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -255,9 +256,10 @@ const STR = {
     "site.bl.5": "<a href=\"../../../economics/markets/why-a-few-firms-win/\">Why Do a Few Companies End Up Owning Whole Markets?</a>: <a href=\"../../../economics/markets/why-a-few-firms-win/#ch3\">its chapter 3</a>; <a href=\"../../../economics/markets/why-a-few-firms-win/#ch13\">its chapter 13</a>",
     "site.bl.6": "<a href=\"../../../economics/money/why-banks-run/\">Why Banks Run</a>: <a href=\"../../../economics/money/why-banks-run/#ch4\">its chapter 4</a>",
     "site.bl.7": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">What a Tonne of Carbon Should Cost</a>: <a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.8": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch10\">its chapter 10</a>",
-    "site.bl.9": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">Why Strangers Cooperate</a>: <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch4\">its chapter 4</a> → <a href=\"#step5\">this page step 5</a>",
-    "site.bl.10": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.8": "<a href=\"../../../psychology/social/what-couples-arguments-predict/\">Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen</a>: <a href=\"../../../psychology/social/what-couples-arguments-predict/#ch10\">its chapter 10</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.9": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch10\">its chapter 10</a>",
+    "site.bl.10": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">Why Strangers Cooperate</a>: <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch4\">its chapter 4</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.11": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = 'en';

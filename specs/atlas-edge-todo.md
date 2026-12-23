@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2526 linked page pairs · 1602 covered by an atlas edge · 14 with no concept on one side · **910 to do**.
+2540 linked page pairs · 1611 covered by an atlas edge · 14 with no concept on one side · **915 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -3603,6 +3603,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-we-believe-wrong-things#ch6` → `why-we-forget#ch8`: hindsight-bias → illusion-of-learning
 
+## 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things → 夫妻吵架能预测离婚吗：研究到底发现了什么 / Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen
+
+- `why-we-believe-wrong-things#ch6` → `what-couples-arguments-predict#ch1`: hindsight-bias → ?
+
 ## 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things → 疫苗是怎么保护人的 / How Vaccines Protect You and the People Around You
 
 - `why-we-believe-wrong-things#ch9` → `how-vaccines-work`: backfire-effect → ?
@@ -3697,6 +3701,10 @@ anchor; a link to the page top has no anchor).
 
 - `what-stress-does#ch4` → `what-sleep-does#ch9`: allostatic-load → ?
 
+## 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain → 夫妻吵架能预测离婚吗：研究到底发现了什么 / Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen
+
+- `what-stress-does#ch5` → `what-couples-arguments-predict#ch8`
+
 ## 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain → 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From
 
 - `what-stress-does#ch6` → `what-keeps-us-going#ch5`: controllability-learned-helplessness → ?
@@ -3734,6 +3742,16 @@ anchor; a link to the page top has no anchor).
 
 - `what-keeps-us-going#ch10` → `how-we-know-what-causes-what#ch6`: motivation-research-frontier → statistical-power-replication
 
+## 夫妻吵架能预测离婚吗：研究到底发现了什么 / Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
+
+- `what-couples-arguments-predict#ch8` → `what-stress-does#ch5`
+- `what-couples-arguments-predict#ch9` → `what-stress-does#ch7`: ? → challenge-threat-appraisal
+
+## 夫妻吵架能预测离婚吗：研究到底发现了什么 / Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen → 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things
+
+- `what-couples-arguments-predict#ch11` → `why-we-believe-wrong-things#ch6`: couples-research-frontier → hindsight-bias
+- `what-couples-arguments-predict#ch11` → `why-we-believe-wrong-things#ch1`: couples-research-frontier → confirmation-bias
+
 ## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
 
 - `why-we-go-along` → `bayes-updating`
@@ -3765,6 +3783,10 @@ anchor; a link to the page top has no anchor).
 ## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 
 - `why-we-go-along#ch9` → `how-we-know-what-causes-what#ch6`: ? → statistical-power-replication
+
+## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 夫妻吵架能预测离婚吗：研究到底发现了什么 / Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen
+
+- `why-we-go-along#ch9` → `what-couples-arguments-predict#ch3`: ? → divorce-prediction-crossvalidation
 
 ## 陌生人为什么能合作 / Why Strangers Cooperate → 博弈论 · 先看对手会怎么选 / Game Theory · Look at the Other Choice First
 

@@ -139,7 +139,8 @@ const STRINGS = {
     "site.bl.8": "<a href=\"../../everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.9": "<a href=\"../how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：<a href=\"../how-we-know-what-causes-what/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.10": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">大脑是怎么分工的</a>：<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch11\">该文第 11 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.11": "<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/\">智能手表准吗：心率、血压、睡眠和卡路里是怎么测的</a>：<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch9\">该文第 9 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.11": "<a href=\"../../../psychology/social/what-couples-arguments-predict/\">夫妻吵架能预测离婚吗：研究到底发现了什么</a>：<a href=\"../../../psychology/social/what-couples-arguments-predict/#ch4\">该文第 4 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.12": "<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/\">智能手表准吗：心率、血压、睡眠和卡路里是怎么测的</a>：<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch9\">该文第 9 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     pageTitle: "Bayes Diagnostics · What a Positive Result Really Tells You",
@@ -276,7 +277,8 @@ const STRINGS = {
     "site.bl.8": "<a href=\"../../everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#step1\">this page step 1</a>",
     "site.bl.9": "<a href=\"../how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>: <a href=\"../how-we-know-what-causes-what/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.10": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">Parts of the Brain and What They Do</a>: <a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch11\">its chapter 11</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.11": "<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/\">How Accurate Are Smartwatches? What They Measure and What They Guess</a>: <a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch9\">its chapter 9</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.11": "<a href=\"../../../psychology/social/what-couples-arguments-predict/\">Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen</a>: <a href=\"../../../psychology/social/what-couples-arguments-predict/#ch4\">its chapter 4</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.12": "<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/\">How Accurate Are Smartwatches? What They Measure and What They Guess</a>: <a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch9\">its chapter 9</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 

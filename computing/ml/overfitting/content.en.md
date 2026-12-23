@@ -77,7 +77,7 @@ nav2: 2 More data
 
 Step 2 · More data, more stability {#s2k .step-kicker i18n=text}
 
-This step answers: keep a very flexible curve (d = 9) and increase the number of samples n; what happens? Drag “training points n”: the upper picture is the curve fitted to n points and the lower one is the **learning curve**: n across, training RMSE in cyan, test RMSE in orange. With very small n the orange line shoots off the chart (the curve swings between the points); as n grows the two lines move together toward the noise line, showing that enough data can hold a flexible model in check. Note: the points for each n are regenerated from a fixed seed, so the numbers for a given n depend on that seed. {#s2e .explain}
+This step answers: keep a very flexible curve (d = 9) and increase the number of samples n; what happens? Drag “training points n”: the upper picture is the curve fitted to n points and the lower one is the **learning curve**: n across, training RMSE in cyan, test RMSE in orange. With very small n the orange line shoots off the chart (the curve swings between the points); as n grows the two lines move together toward the noise line, showing that enough data can hold a flexible model in check. Note: the points for each n are regenerated from a fixed seed, so the numbers for a given n depend on that seed. The claim that arguments predict divorce with 90% accuracy fails here too; see [[what-couples-arguments-predict#ch3|Can Arguments Predict Divorce?, chapter 3]]. {#s2e .explain}
 
 ::: html step2-1
 cv2: Fitted curve and learning curve

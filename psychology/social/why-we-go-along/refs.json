@@ -58,6 +58,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch9.limit",
+   "to": "what-couples-arguments-predict",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch10.p1",
    "to": "how-small-choices-become-big-patterns",
    "anchor": "ch7"

@@ -11,6 +11,7 @@ Dynamic energy balance: weight approaches a new level instead of falling in a li
 Parts of the brain and their functions: lobes, cerebellum, brainstem
 Confirmation bias: testing only what will say yes
 The marshmallow test: how delay of gratification is measured
+Divorce prediction on new couples: why the 90% falls
 Drug targets and receptor occupancy
 The three energy systems and critical speed
 The basic reproduction number R₀ · epidemic curves
@@ -40,6 +41,7 @@ The inverted U: stress and performance, and how weak the evidence is
 The coercion cycle: parent and child train each other
 Half-life and the dosing plateau
 Response vigour and the opportunity cost of time
+The four horsemen and the 5 to 1 ratio: averages, not rules
 The selection shadow: why natural selection fades with age
 Income and well-being: the log curve and the plateau dispute
 Informational and normative influence: two kinds of conformity
@@ -65,6 +67,7 @@ Antagonistic pleiotropy: early gain, late cost
 Appetite feedback: leptin, ghrelin and a body that defends its lower limit
 Clonal selection: the virus picks the cells that fit
 Cortical maps and plasticity: a moved border is not new wiring
+Do arguments cause unhappiness, or the reverse?
 Defaults and choice architecture: not choosing is a choice
 The Easterlin paradox and relative income: comparing with others
 How emotion regulation develops: from the adult to the child
@@ -89,6 +92,7 @@ The cost of chronic short sleep
 Co-regulation: the still face, mismatch and repair
 Controllability and learned helplessness: a conclusion rewritten
 Liver enzyme interactions, grapefruit juice, and prodrugs
+One chases, one retreats: the demand–withdraw pattern
 Low-fat versus low-carb: what the diet trials found
 Dual representation: being one thing and standing for another
 Effect size: how much two distributions overlap
@@ -130,6 +134,7 @@ What a culture teaches children to wait for
 How much sleep and deep sleep you need
 Spaced repetition and expanding intervals
 Temperament and goodness of fit: inborn differences
+Repairing trust: promises are quick, deception lingers
 The vaccinated share of cases
 The frontier of ageing research (2026)
 Authoritative parenting across cultures: warm, firm, and guan
@@ -137,6 +142,7 @@ Availability and representativeness: what comes to mind seems common
 The backfire effect: do corrections make it worse?
 Bilingual children: each language follows its share of input, total vocabulary keeps pace
 How complex organs evolve step by step: the eye
+The frontier of couples research: what is not known
 Brain networks and reverse inference: a lit area is not a label
 Drawings as tests: weak for intelligence, no use for spotting abuse
 How adults respond to children's emotions: the evidence on emotion coaching

@@ -38,18 +38,82 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch8.p3",
+   "to": "what-stress-does",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch9.p7",
+   "to": "what-stress-does",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch10.p4",
    "to": "prisoners-dilemma",
    "anchor": "step3"
+  },
+  {
+   "from": "ch11.q2",
+   "to": "why-we-believe-wrong-things",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch11.q2",
+   "to": "why-we-believe-wrong-things",
+   "anchor": "ch1"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "overfitting",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-we-know-what-causes-what",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-we-believe-wrong-things",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "what-stress-does",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "why-we-go-along",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
  "related": [
-  "overfitting",
   "bayes-diagnostics",
   "numbers-lie",
   "regression-correlation",
-  "how-we-know-what-causes-what",
   "prisoners-dilemma"
  ],
  "bindings": [

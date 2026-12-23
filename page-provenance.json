@@ -5343,6 +5343,21 @@
       "path": "economics/markets/how-online-ads-pay-a-page/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "what-couples-arguments-predict": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-couples-arguments-predict-20261223",
+      "kind": "original",
+      "sourceRevision": "3ccc8d9f2c14f0febf5df460dc08794129dddfb1",
+      "previousSourceRevision": "3ccc8d9f2c14f0febf5df460dc08794129dddfb1",
+      "scope": {
+        "zh": "整篇长文从零编写：吵架能预测离婚吗？“九成准确”是怎么来的；什么是“四骑士”？“五比一”是一条规则吗？；为什么公式在老数据上那么准，换一批人就不灵？；离婚率不高的时候，“九成准确”值多少？；把四十三份研究放在一起，能看出感情会变好还是变坏吗？；是吵架伤了感情，还是感情不好才吵架？；为什么总是一个追、一个躲？；为什么会为小事吵架？又为什么总为钱吵？；伴侣咨询有用吗？关系课程呢？；吵完架怎么和好？道歉有用吗？；还有什么不知道？你能带走什么？",
+        "en": "Whole essay written from scratch: Can arguments predict divorce? Where does \"90% accurate\" come from?; What are the four horsemen? Is the 5 to 1 ratio a rule?; Why does a formula look so good on old couples and fail on new ones?; If most couples stay together, what is \"90% accurate\" worth?; Can 43 studies put together tell which relationships will get better or worse?; Do arguments make couples unhappy, or do unhappy couples argue more?; Why does one partner chase while the other shuts down?; Why do couples fight over small things, and why about money?; Does couples therapy work? What about relationship courses?; How do you repair after a fight? Do apologies work?; What is still unknown, and what can you take away?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "psychology/social/what-couples-arguments-predict/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

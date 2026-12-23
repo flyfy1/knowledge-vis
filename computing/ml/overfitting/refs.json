@@ -13,6 +13,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "s2e",
+   "to": "what-couples-arguments-predict",
+   "anchor": "ch3"
+  },
+  {
    "from": "s3e",
    "to": "why-dynasties-cycle",
    "anchor": "ch9"
@@ -104,6 +109,15 @@
     },
     {
      "from": "ch10",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "what-couples-arguments-predict",
+   "links": [
+    {
+     "from": "ch3",
      "to": null
     }
    ]

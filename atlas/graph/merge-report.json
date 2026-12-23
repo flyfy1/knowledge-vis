@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1748,
-    "edges": 3054,
+    "nodes": 1754,
+    "edges": 3064,
     "trails": 14,
     "questions": 124,
-    "fragments": 353
+    "fragments": 354
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -12829,6 +12829,89 @@
       ]
     },
     {
+      "concept": "divorce-prediction-crossvalidation",
+      "page": "overfitting",
+      "taughtBy": [
+        "overfitting"
+      ]
+    },
+    {
+      "concept": "divorce-prediction-crossvalidation",
+      "page": "bayes-diagnostics",
+      "taughtBy": [
+        "positive-predictive-value"
+      ]
+    },
+    {
+      "concept": "divorce-prediction-crossvalidation",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "gottman-four-horsemen-ratio",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "couple-communication-direction",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "demand-withdraw-pattern",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "trust-repair-deception",
+      "page": "prisoners-dilemma",
+      "taughtBy": [
+        "prisoners-dilemma"
+      ]
+    },
+    {
+      "concept": "couples-research-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
       "concept": "energy-systems-critical-power",
       "page": "body-in-balance",
       "taughtBy": [
@@ -21039,10 +21122,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3788902,
+  "sizeBytes": 3800724,
   "questionsBytes": 173006,
-  "combinedBytes": 3961908,
-  "indexBytes": 70034,
+  "combinedBytes": 3973730,
+  "indexBytes": 70292,
   "chunkBytes": {
     "math.nodes": 72088,
     "math.edges": 212920,
@@ -21054,16 +21137,16 @@
     "circuits.edges": 90862,
     "circuits.questions": 12351,
     "systems.nodes": 41495,
-    "systems.edges": 130665,
+    "systems.edges": 131174,
     "systems.questions": 21577,
     "measurement.nodes": 61837,
-    "measurement.edges": 228306,
+    "measurement.edges": 231110,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 98094,
     "matter.questions": 7898,
-    "life.nodes": 154619,
-    "life.edges": 140511,
+    "life.nodes": 159747,
+    "life.edges": 145303,
     "life.questions": 2806,
     "earth.nodes": 64364,
     "earth.edges": 102971,
@@ -21084,7 +21167,7 @@
     "titles.zh.systems": 1843,
     "titles.zh.measurement": 2917,
     "titles.zh.matter": 3943,
-    "titles.zh.life": 7887,
+    "titles.zh.life": 8181,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
     "titles.zh.society": 15329,
@@ -21095,7 +21178,7 @@
     "titles.en.systems": 2272,
     "titles.en.measurement": 3372,
     "titles.en.matter": 4761,
-    "titles.en.life": 9601,
+    "titles.en.life": 9925,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
     "titles.en.society": 17951,
@@ -21108,7 +21191,7 @@
     "titles.zh.systems": 1843,
     "titles.zh.measurement": 2917,
     "titles.zh.matter": 3943,
-    "titles.zh.life": 7887,
+    "titles.zh.life": 8181,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
     "titles.zh.society": 15329,
@@ -21119,7 +21202,7 @@
     "titles.en.systems": 2272,
     "titles.en.measurement": 3372,
     "titles.en.matter": 4761,
-    "titles.en.life": 9601,
+    "titles.en.life": 9925,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
     "titles.en.society": 17951,
@@ -21129,5 +21212,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 97489
+  "upfrontBytes": 97747
 }

@@ -1407,6 +1407,15 @@ chapters.push(
   ['网站广告收入', 'how does AdSense work', ADS + '#ch7'],
   ['第三方 Cookie', 'third-party cookies', ADS + '#ch9'],
 );
+// what-couples-arguments-predict (2026-12-23, psychology/social).
+const COUPLE = 'psychology/social/what-couples-arguments-predict/';
+chapters.push(
+  ['四骑士', 'Gottman four horsemen', COUPLE + '#ch2'],
+  ['离婚预测', 'divorce prediction', COUPLE + '#ch3'],
+  ['夫妻吵架原因', 'why do couples fight', COUPLE + '#ch6'],
+  ['要求退缩模式', 'demand withdraw pattern', COUPLE + '#ch7'],
+  ['重建信任', 'how to rebuild trust', COUPLE + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

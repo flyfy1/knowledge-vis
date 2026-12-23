@@ -383,6 +383,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-a-smartwatch-can-measure",
   "why-projects-run-late",
   "how-online-ads-pay-a-page",
+  "what-couples-arguments-predict",
   "scarcity-moves"
 ];
 
@@ -3191,6 +3192,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "内在动机和外在动机有什么区别？为什么开头最难、中段最没劲，奖励会不会毁掉兴趣，目标和意志力到底管不管用：看证据有多大，再动手试模型。", en: "Intrinsic vs extrinsic motivation explained: why starting is hard, why effort sags midway, whether rewards kill interest, and what goals and willpower do." },
     tags: [{ zh: "动机", en: "Motivation" }, { zh: "拖延", en: "Procrastination" }, { zh: "工作与激励", en: "Work and Incentives" }, { zh: "长文", en: "Long-form Essay" }],
     category: "psychology", subtopic: "motivation", stage: "senior", status: "live", path: "psychology/motivation/what-keeps-us-going/", created: "2026-12-23"
+  },
+  {
+    slug: "what-couples-arguments-predict",
+    title: { zh: "夫妻吵架能预测离婚吗：研究到底发现了什么", en: "Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen" },
+    desc: { zh: "看伴侣吵一刻钟，真能九成准确地预测离婚？拆开这个数字，再看四骑士、五比一、一个追一个躲、伴侣咨询的效果，以及研究说不了什么。", en: "Can 15 minutes of arguing predict divorce with 90% accuracy? A look at that claim, the four horsemen, the 5:1 ratio, and whether couples therapy works." },
+    tags: [{ zh: "亲密关系", en: "Relationships" }, { zh: "心理学", en: "Psychology" }, { zh: "统计", en: "Statistics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "psychology", subtopic: "social", stage: "senior", status: "live", path: "psychology/social/what-couples-arguments-predict/", created: "2026-12-23"
   },
   {
     slug: "why-we-go-along",

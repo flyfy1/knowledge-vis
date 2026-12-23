@@ -260,7 +260,7 @@ big: larger
 
 If combat stress had shrunk the hippocampus, the twin who stayed home should have a normal one. The twin's was small too. So at least part of the difference **was there beforehand**: a smaller hippocampus may be a cause or marker of vulnerability rather than a scar left by stress. The study had only about forty pairs of twins, and the difference showed only in the more severe cases; some later work supports further change after stress as well. A fair summary is that both play a part.
 
-Animal experiments can assign stress at random, so cause is clear, but the doses and settings are a long way from human life. Human brain-imaging studies are mostly small, cannot assign stress, and often contradict each other. When a headline says "stress changes the brain", ask first: the same people before and after, or two different groups? {.take}
+Animal experiments can assign stress at random, so cause is clear, but the doses and settings are a long way from human life. Human brain-imaging studies are mostly small, cannot assign stress, and often contradict each other. When a headline says "stress changes the brain", ask first: the same people before and after, or two different groups? For how tiredness and outside stress get into arguments at home, see [[what-couples-arguments-predict#ch8|Can Arguments Predict Divorce?, chapter 8]]. {.take}
 
 ## Why Is Stress Easier to Bear When You Have Control? {#ch6}
 
