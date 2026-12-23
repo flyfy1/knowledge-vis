@@ -395,6 +395,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-a-home-language-gets-lost",
   "what-consciousness-is",
   "how-prices-are-chosen",
+  "why-some-things-go-viral",
   "scarcity-moves"
 ];
 
@@ -3272,6 +3273,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "没有人想要隔离、踩踏或一夜爆红，它们为什么还是发生？这篇从“每个人只看身边几个人”讲起：谢林隔离模型、格兰诺维特的阈值与雪崩、六度分隔的小世界、富者愈富长出的枢纽、你的朋友为什么比你朋友多、东西在网络上怎么传，八个可以动手的模型，最后是在几千万人身上做的社交网络实验。", en: "Nobody wants segregation, a stampede or an overnight hit, so why do they happen anyway? Starting from people who only look at the few people around them: Schelling's segregation model, Granovetter's thresholds and avalanches, the small world of six degrees, hubs grown by the rich getting richer, why your friends have more friends than you, and how things spread on a network, with eight hands-on models, ending with social-network experiments run on tens of millions of people." },
     tags: [{ zh: "社会网络", en: "Social Networks" }, { zh: "集体行为", en: "Collective Behaviour" }, { zh: "传播与扩散", en: "Contagion & Diffusion" }, { zh: "长文", en: "Long-form Essay" }],
     category: "society", subtopic: "networks", stage: "senior", status: "live", path: "society/networks/how-small-choices-become-big-patterns/", created: "2026-12-02"
+  },
+  {
+    slug: "why-some-things-go-viral",
+    title: { zh: "为什么有的东西会火，大多数不会", en: "Why Do Some Things Go Viral? Reproduction Numbers, Luck and Big Accounts" },
+    desc: { zh: "火起来的东西有什么共同点，能不能提前看出来？从转发的再生数、大号和接力、音乐实验里的运气，讲到情绪、假消息、推荐系统和幸存者偏差，附六个可以动手的模型。", en: "Why do some things go viral and others don't? What studies of a billion posts show about sharing, luck, emotion, big accounts and algorithms, with six models." },
+    tags: [{ zh: "传播", en: "Diffusion" }, { zh: "社交媒体", en: "Social Media" }, { zh: "社会网络", en: "Social Networks" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "society", subtopic: "networks", stage: "senior", status: "live", path: "society/networks/why-some-things-go-viral/", created: "2026-12-23"
   },
   {
     slug: "why-fewer-babies",

@@ -5488,6 +5488,21 @@
       "path": "economics/markets/how-prices-are-chosen/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-some-things-go-viral": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-some-things-go-viral-20261223",
+      "kind": "original",
+      "sourceRevision": "33ddc566de1cb60538c738dc5628bebb42c45b09",
+      "previousSourceRevision": "33ddc566de1cb60538c738dc5628bebb42c45b09",
+      "scope": {
+        "zh": "整篇长文从零编写：发出去的东西，多少有人转？；一次转发平均带来几次转发？；平均传不开，为什么偶尔也会爆？；火起来的，是接力还是大号推的？；同样的歌，换一个世界还会红吗？；什么样的内容让人想转？；假消息真的传得更快吗？；为什么有的事看一次不够？；能不能提前看出什么会火？；现在是谁决定你看到什么？；从爆款里能学到什么？",
+        "en": "Whole essay written from scratch: How many posts ever get shared?; How many new shares does one share bring?; Why does something explode if it fizzles on average?; Do things go viral person to person, or through big accounts?; Would the same song be a hit in another world?; What kind of content gets shared more?; Does false news really spread faster than the truth?; Why is seeing it once sometimes not enough?; Can you predict what will go viral?; Who decides what you see now?; What can you learn from viral hits?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "society/networks/why-some-things-go-viral/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

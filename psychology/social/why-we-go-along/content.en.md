@@ -169,7 +169,7 @@ Use the same model on Asch's room. If you and everyone else are right 99% of the
 
 The model also explains how following the crowd goes wrong. When the people later in line see that the first few all chose the same side, following them may well be the rational thing to do; but then their choice no longer contains their own information, and the people after them see a growing headcount with no growth in information. This is an **information cascade**. Its exact model, and why a single piece of news can turn the whole line around, has a hands-on version in [[why-markets-go-mad#ch5|Chapter 5 of How Long Can a Price Stay Wrong?]], which this essay doesn't rebuild.
 
-The model has only two answers and equally accurate independent judges, and you know how many of them are independent; in real life you usually don't. Kelman in 1958 also split conformity into three levels: compliance (for rewards and punishments), identification (wanting to be like a group) and internalisation (actually believing it). The two routes here are only the coarsest division. {.take}
+The model has only two answers and equally accurate independent judges, and you know how many of them are independent; in real life you usually don't. Kelman in 1958 also split conformity into three levels: compliance (for rewards and punishments), identification (wanting to be like a group) and internalisation (actually believing it). The two routes here are only the coarsest division. For how much luck decides which song becomes a hit once people see what others chose, see [[why-some-things-go-viral#ch5|Why Do Some Things Go Viral?, chapter 5]]. {.take}
 
 ## Milgram's shock experiments, and the rereading {#ch3}
 

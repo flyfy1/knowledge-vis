@@ -395,6 +395,15 @@
    ]
   },
   {
+   "from": "why-some-things-go-viral",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "why-projects-run-late",
    "links": [
     {

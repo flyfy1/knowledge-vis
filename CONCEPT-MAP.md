@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1817 个概念 · 3170 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1824 个概念 · 3184 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -4066,6 +4066,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 股票与债券 · 所有权与债权 / Stocks & bonds · ownership vs lending | ../investment/basics/stocks-bonds/#step5 | stocks-bonds#step5 |
 | 拍卖：报价与真话 / Auctions: bidding and telling the truth | ../math/applied/auction-basics/#step2 | auction-basics#step2 |
 | BATNA 和底线：谈不成时的退路 / BATNA and reservation price: your fallback and your limit | ../society/work/how-negotiation-works/#ch1 | how-negotiation-works |
+| 分支过程：平均传不开，偶尔也会爆 / Branching processes: fizzling on average, exploding now and then | ../society/networks/why-some-things-go-viral/#ch3 | why-some-things-go-viral |
 | 关键路径法与汇合偏差：最长的线会换人 / The critical path method and merge bias: why the path moves | ../society/work/why-projects-run-late/#ch3 | why-projects-run-late |
 | 以牙还牙与直接回报 / Tit for tat and direct reciprocity | ../society/cooperation/why-strangers-cooperate/#ch3 | why-strangers-cooperate |
 | 王朝周期：一种有争议的说法 / The dynastic cycle: a contested idea | ../history/states/why-dynasties-cycle/#ch9 | why-dynasties-cycle |
@@ -4112,12 +4113,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 有失误时要宽容：宽容版以牙还牙 / Forgiving mistakes: generous tit for tat | ../society/cooperation/why-strangers-cooperate/#ch4 | why-strangers-cooperate |
 | 六书与三书：汉字怎样分类 / The six categories and the three: how characters are classified | ../language/writing/how-chinese-characters-work/#ch2 | how-chinese-characters-work |
 | 搅局者与无关选项独立 / The spoiler effect and independence of irrelevant alternatives | ../society/civics/same-votes-different-winner/#ch2 | same-votes-different-winner |
+| 结构性传播度：广播还是接力 / Structural virality: broadcast or relay | ../society/networks/why-some-things-go-viral/#ch4 | why-some-things-go-viral |
 | 阈值模型：多少人先动我才跟 / Threshold models: how many must go first | ../society/networks/how-small-choices-become-big-patterns/#ch2 | how-small-choices-become-big-patterns |
 | 1929 年股市崩盘 / The Wall Street crash of 1929 | ../history/economy/what-caused-the-great-depression/#ch2 | what-caused-the-great-depression |
 | 可能成交的区间（ZOPA） / Zone of possible agreement (ZOPA) | ../society/work/how-negotiation-works/#ch2 | how-negotiation-works |
 | 还款表：为什么前几年主要还利息 / The amortisation schedule: why early payments are mostly interest | ../economics/money/where-a-mortgage-payment-goes/#ch3 | where-a-mortgage-payment-goes |
 | 银行挤兑与存款保险 / Bank runs and deposit insurance | ../economics/money/where-money-comes-from/#ch3 | where-money-comes-from |
 | 打包为什么能多赚 / Why bundling can earn more | ../economics/markets/how-prices-are-chosen/#ch5 | how-prices-are-chosen |
+| 走红里的运气：平行世界的音乐实验 / Luck in hits: the parallel-worlds music experiment | ../society/networks/why-some-things-go-viral/#ch5 | why-some-things-go-viral |
 | 迪韦尔热倾向 / Duverger's tendency | ../society/civics/same-votes-different-winner/#ch2 | same-votes-different-winner |
 | 一上学，家里的语言为什么变少 / Heritage language loss after school starts | ../language/change/how-a-home-language-gets-lost/#ch3 | how-a-home-language-gets-lost |
 | 农业的几个起点 / Independent Origins of Agriculture | ../history/economy/why-farming-began/#ch6 | why-farming-began |
@@ -4143,6 +4146,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 人口转变与生育率为什么下降 / The demographic transition and why fertility falls | ../society/population/why-fewer-babies/#ch5 | why-fewer-babies |
 | 八股文 / The eight-legged essay | ../history/states/how-the-keju-selected-officials/#ch7 | how-the-keju-selected-officials |
 | 精英过剩 / Elite overproduction | ../history/states/why-dynasties-cycle/#ch4 | why-dynasties-cycle |
+| 情绪与转发 / Emotion and sharing | ../society/networks/why-some-things-go-viral/#ch6 | why-some-things-go-viral |
 | 等额本金与等额本息 / Equal-principal versus equal-payment repayment | ../economics/money/where-a-mortgage-payment-goes/#ch4 | where-a-mortgage-payment-goes |
 | 先开价效应：谁先开口，开多高 / First-offer effect: who opens, and how high | ../society/work/how-negotiation-works/#ch5 | how-negotiation-works |
 | 大分流：英国与江南 / The Great Divergence: Britain and the Yangzi Delta | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch6 | why-the-industrial-revolution-started-in-britain |
@@ -4166,6 +4170,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 花钱罚人：惩罚能不能保住合作 / Costly punishment and cooperation | ../society/cooperation/why-strangers-cooperate/#ch7 | why-strangers-cooperate |
 | 方言连续体：语言和方言的界线 / Dialect continuum: language or dialect | ../language/change/how-languages-change/#ch8 | how-languages-change |
 | 复杂性的回报递减（泰恩特） / Diminishing returns on complexity (Tainter) | ../history/states/why-dynasties-cycle/#ch5 | why-dynasties-cycle |
+| 假消息传得更快吗 / Does false news spread faster? | ../society/networks/why-some-things-go-viral/#ch7 | why-some-things-go-viral |
 | 强制分布和末位淘汰 / Forced ranking and rank and yank | ../society/work/why-performance-ratings-go-wrong/#ch6 | why-performance-ratings-go-wrong |
 | 友谊悖论：你的朋友比你朋友多 / The friendship paradox: your friends have more friends | ../society/networks/how-small-choices-become-big-patterns/#ch5 | how-small-choices-become-big-patterns |
 | 通胀的赢家和输家 / Who wins and loses from inflation | ../economics/money/where-money-comes-from/#ch5 | where-money-comes-from |
@@ -4183,6 +4188,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 猴子打字也有齐夫律：什么解释才算解释 / Monkeys typing obey Zipf too: what counts as an explanation | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch5 | why-a-few-words-do-most-of-the-work |
 | 跟踪值多少钱，谁付代价 / What ad tracking is worth, and who pays | ../economics/markets/how-online-ads-pay-a-page/#ch9 | how-online-ads-pay-a-page |
 | 藏着的底线：有得谈为什么还会谈崩 / Hidden limits: why good deals break down | ../society/work/how-negotiation-works/#ch7 | how-negotiation-works |
+| 爆款能预测吗 / Can you predict what will go viral? | ../society/networks/why-some-things-go-viral/#ch9 | why-some-things-go-viral |
 | 前沿：释读甲骨文、收齐罕用字、书写在变 / Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting | ../language/writing/how-chinese-characters-work/#ch10 | how-chinese-characters-work |
 | 公地悲剧与公地治理 / The tragedy of the commons and how commons are governed | ../society/cooperation/why-strangers-cooperate/#ch8 | why-strangers-cooperate |
 | 瘟疫与替罪羊 / Epidemics and Scapegoats | ../history/economy/what-the-black-death-changed/#ch9 | what-the-black-death-changed |
@@ -4217,6 +4223,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 古 DNA 与黑死病：前沿与争论（2026） / Ancient DNA and the Black Death: Open Questions (2026) | ../history/economy/what-the-black-death-changed/#ch11 | what-the-black-death-changed |
 | 个人定价：量到了什么（2026） / Personalized pricing: what has been measured (2026) | ../economics/markets/how-prices-are-chosen/#ch10 | how-prices-are-chosen |
 | 项目预测的前沿：还不知道什么 / The frontier of project forecasting: what is not known | ../society/work/why-projects-run-late/#ch10 | why-projects-run-late |
+| 推荐系统与传播：公开了什么（2026） / Recommendation systems and spread: what is public (2026) | ../society/networks/why-some-things-go-viral/#ch10 | why-some-things-go-viral |
 | 席位分配与阿拉巴马悖论 / Apportionment and the Alabama paradox | ../society/civics/same-votes-different-winner/#ch7 | same-votes-different-winner |
 | 通胀、实际利率与提前还贷的机会成本 / Inflation, the real rate and the opportunity cost of prepaying | ../economics/money/where-a-mortgage-payment-goes/#ch8 | where-a-mortgage-payment-goes |
 | 利率传导与时滞 / Monetary transmission and its lags | ../economics/money/where-money-comes-from/#ch8 | where-money-comes-from |
@@ -4584,7 +4591,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-392 个页面拥有 1814 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+393 个页面拥有 1821 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -8939,6 +8946,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 友谊悖论：你的朋友比你朋友多 / The friendship paradox: your friends have more friends | `society/networks/how-small-choices-become-big-patterns/#ch5` |
 | 网络上的传播：门槛、枢纽和复杂传染 / Spreading on networks: thresholds, hubs and complex contagion | `society/networks/how-small-choices-become-big-patterns/#ch6` |
 | 前沿：真实社交网络上的大规模实验 / Frontier: large-scale experiments on real social networks | `society/networks/how-small-choices-become-big-patterns/#ch7` |
+
+### 为什么有的东西会火，大多数不会 / Why Do Some Things Go Viral? Reproduction Numbers, Luck and Big Accounts
+
+`society/networks/why-some-things-go-viral/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 分支过程：平均传不开，偶尔也会爆 / Branching processes: fizzling on average, exploding now and then | `society/networks/why-some-things-go-viral/#ch3` |
+| 结构性传播度：广播还是接力 / Structural virality: broadcast or relay | `society/networks/why-some-things-go-viral/#ch4` |
+| 走红里的运气：平行世界的音乐实验 / Luck in hits: the parallel-worlds music experiment | `society/networks/why-some-things-go-viral/#ch5` |
+| 情绪与转发 / Emotion and sharing | `society/networks/why-some-things-go-viral/#ch6` |
+| 假消息传得更快吗 / Does false news spread faster? | `society/networks/why-some-things-go-viral/#ch7` |
+| 爆款能预测吗 / Can you predict what will go viral? | `society/networks/why-some-things-go-viral/#ch9` |
+| 推荐系统与传播：公开了什么（2026） / Recommendation systems and spread: what is public (2026) | `society/networks/why-some-things-go-viral/#ch10` |
 
 ### 人口为什么会变少、变老 / Why Populations Shrink and Age
 

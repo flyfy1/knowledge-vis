@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2709 linked page pairs · 1726 covered by an atlas edge · 14 with no concept on one side · **969 to do**.
+2724 linked page pairs · 1739 covered by an atlas edge · 14 with no concept on one side · **971 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -20,6 +20,10 @@ anchor; a link to the page top has no anchor).
 ## 升压与降压 · 能量去哪了？ / Buck & Boost · Follow the Energy → 傅里叶变换 · 一步一交互 / The Fourier Transform · One Interaction at a Time
 
 - `power-converters#step3` → `fourier#step5`: pwm, switch-diode → fourier, spectrum
+
+## 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong → 为什么有的东西会火，大多数不会 / Why Do Some Things Go Viral? Reproduction Numbers, Luck and Big Accounts
+
+- `numbers-lie` → `why-some-things-go-viral#ch11`
 
 ## 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong → 一心多用真的行吗：切换任务要付多少代价 / Is Multitasking a Myth? What Context Switching Costs Your Attention
 
@@ -4000,6 +4004,12 @@ anchor; a link to the page top has no anchor).
 ## 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns → 马尔可夫链：转移矩阵、稳态分布和例子 / Markov Chains Explained: Transition Matrix, Steady State, Examples
 
 - `how-small-choices-become-big-patterns#ch4` → `markov-chains#step3`: preferential-attachment-hubs → markov-chains
+
+## 为什么有的东西会火，大多数不会 / Why Do Some Things Go Viral? Reproduction Numbers, Luck and Big Accounts → 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong
+
+- `why-some-things-go-viral#ch1` → `numbers-lie#c8`: ? → mean-vs-median-long-tail
+- `why-some-things-go-viral#ch11` → `numbers-lie#c3`: ? → survivorship-bias
+- `why-some-things-go-viral#ch11` → `numbers-lie#c1`: ? → regression-to-the-mean
 
 ## 人口为什么会变少、变老 / Why Populations Shrink and Age → 存的钱够花多少年 / How Long Will the Money Last?
 

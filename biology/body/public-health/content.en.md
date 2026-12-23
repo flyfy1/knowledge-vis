@@ -30,7 +30,7 @@ STEP 0 · CURVE {#s0k .step-kicker i18n=text}
 ## R₀ drives growth; intervention bends the curve down {#s0t}
 
 ::: prose step0-2
-Treat **R₀** as average new cases from one case. The curve counts people ill at the same time: it starts rising exponentially at the effective R, but recovered people cannot be infected again, so **the pool of susceptibles shrinks** and the curve turns down by itself (a medieval case: <a href="../../../history/economy/what-the-black-death-changed/#ch5">how the Black Death ended</a>). Intervention lowers effective transmission; tune it and watch peak size and timing move. {#s0e .explain}
+Treat **R₀** as average new cases from one case. The curve counts people ill at the same time: it starts rising exponentially at the effective R, but recovered people cannot be infected again, so **the pool of susceptibles shrinks** and the curve turns down by itself (a medieval case: <a href="../../../history/economy/what-the-black-death-changed/#ch5">how the Black Death ended</a>). Intervention lowers effective transmission; tune it and watch peak size and timing move. Shares online have a number like this too, usually far below 1; see [[why-some-things-go-viral#ch2|Why Do Some Things Go Viral?, chapter 2]]. {#s0e .explain}
 :::
 
 ::: strings

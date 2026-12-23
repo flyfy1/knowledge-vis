@@ -1509,6 +1509,17 @@ chapters.push(
   ['自动续费', 'subscription trap', PRICES + '#ch9'],
   ['千人千价', 'surveillance pricing', PRICES + '#ch10'],
 );
+// why-some-things-go-viral (2026-12-23, society/networks).
+const VIRAL = 'society/networks/why-some-things-go-viral/';
+chapters.push(
+  ['分支过程', 'viral coefficient', VIRAL + '#ch3'],
+  ['病毒式传播', 'structural virality', VIRAL + '#ch4'],
+  ['走红靠运气吗', 'is going viral luck', VIRAL + '#ch5'],
+  ['标题党', 'clickbait', VIRAL + '#ch6'],
+  ['谣言为什么传得快', 'does false news spread faster than truth', VIRAL + '#ch7'],
+  ['爆款能预测吗', 'can you predict what will go viral', VIRAL + '#ch9'],
+  ['推荐页', 'how social media algorithms decide what you see', VIRAL + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

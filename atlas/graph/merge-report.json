@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1817,
-    "edges": 3170,
+    "nodes": 1824,
+    "edges": 3184,
     "trails": 14,
     "questions": 124,
-    "fragments": 363
+    "fragments": 364
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -20641,6 +20641,161 @@
       ]
     },
     {
+      "concept": "branching-process-extinction",
+      "page": "public-health",
+      "taughtBy": [
+        "positive-predictive-value",
+        "epidemic-r0"
+      ]
+    },
+    {
+      "concept": "branching-process-extinction",
+      "page": "how-a-reactor-stays-critical",
+      "taughtBy": [
+        "radioactive-decay-half-life",
+        "fission-chain-reaction-k",
+        "neutron-moderation-cross-section",
+        "delayed-neutrons-reactor-control",
+        "negative-temperature-coefficient",
+        "decay-heat",
+        "spent-fuel-waste",
+        "fission-frontier"
+      ]
+    },
+    {
+      "concept": "branching-process-extinction",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "structural-virality",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "cultural-market-luck",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "cultural-market-luck",
+      "page": "why-we-go-along",
+      "taughtBy": [
+        "asch-conformity",
+        "informational-normative-influence",
+        "obedience-authority-milgram",
+        "bystander-diffusion-responsibility",
+        "pluralistic-ignorance",
+        "social-influence-frontier"
+      ]
+    },
+    {
+      "concept": "cultural-market-luck",
+      "page": "why-markets-go-mad",
+      "taughtBy": [
+        "bubbles-limits-to-arbitrage",
+        "limits-to-arbitrage",
+        "short-selling-squeeze",
+        "information-cascade-herding",
+        "prospect-theory-loss-aversion",
+        "disposition-effect-overtrading",
+        "reflexivity-price-feedback",
+        "behavioural-finance-frontier-2026"
+      ]
+    },
+    {
+      "concept": "emotion-and-sharing",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "false-news-spread",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "cascade-predictability-limit",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "cascade-predictability-limit",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "virality-frontier",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
       "concept": "capsaicin-trpv1",
       "page": "action-potential",
       "taughtBy": [
@@ -22141,10 +22296,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3918989,
+  "sizeBytes": 3932527,
   "questionsBytes": 173006,
-  "combinedBytes": 4091995,
-  "indexBytes": 72727,
+  "combinedBytes": 4105533,
+  "indexBytes": 72986,
   "chunkBytes": {
     "math.nodes": 72088,
     "math.edges": 214894,
@@ -22153,28 +22308,28 @@
     "waves.edges": 174640,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
-    "circuits.edges": 90862,
+    "circuits.edges": 91331,
     "circuits.questions": 12351,
     "systems.nodes": 45956,
     "systems.edges": 138299,
     "systems.questions": 21577,
     "measurement.nodes": 66743,
-    "measurement.edges": 246682,
+    "measurement.edges": 248096,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 99092,
     "matter.questions": 7898,
     "life.nodes": 171584,
-    "life.edges": 161450,
+    "life.edges": 162893,
     "life.questions": 2806,
     "earth.nodes": 64364,
     "earth.edges": 103501,
     "earth.questions": 6822,
     "computing.nodes": 515751,
-    "computing.edges": 489744,
+    "computing.edges": 490228,
     "computing.questions": 2766,
-    "society.nodes": 376681,
-    "society.edges": 533770,
+    "society.nodes": 381423,
+    "society.edges": 540388,
     "society.questions": 3743,
     "tech.nodes": 74880,
     "tech.edges": 129067,
@@ -22189,7 +22344,7 @@
     "titles.zh.life": 8795,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 16437,
+    "titles.zh.society": 16685,
     "titles.zh.tech": 3602,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
@@ -22200,7 +22355,7 @@
     "titles.en.life": 10624,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
-    "titles.en.society": 19208,
+    "titles.en.society": 19508,
     "titles.en.tech": 4306
   },
   "titleBytes": {
@@ -22213,7 +22368,7 @@
     "titles.zh.life": 8795,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 16437,
+    "titles.zh.society": 16685,
     "titles.zh.tech": 3602,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
@@ -22224,12 +22379,12 @@
     "titles.en.life": 10624,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
-    "titles.en.society": 19208,
+    "titles.en.society": 19508,
     "titles.en.tech": 4306
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 100182
+  "upfrontBytes": 100441
 }

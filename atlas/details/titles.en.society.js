@@ -5,6 +5,7 @@ Risk & return · the risk premium
 Stocks & bonds · ownership vs lending
 Auctions: bidding and telling the truth
 BATNA and reservation price: your fallback and your limit
+Branching processes: fizzling on average, exploding now and then
 The critical path method and merge bias: why the path moves
 Tit for tat and direct reciprocity
 The dynastic cycle: a contested idea
@@ -51,12 +52,14 @@ Receptive bilingualism: understands but does not speak
 Forgiving mistakes: generous tit for tat
 The six categories and the three: how characters are classified
 The spoiler effect and independence of irrelevant alternatives
+Structural virality: broadcast or relay
 Threshold models: how many must go first
 The Wall Street crash of 1929
 Zone of possible agreement (ZOPA)
 The amortisation schedule: why early payments are mostly interest
 Bank runs and deposit insurance
 Why bundling can earn more
+Luck in hits: the parallel-worlds music experiment
 Duverger's tendency
 Heritage language loss after school starts
 Independent Origins of Agriculture
@@ -82,6 +85,7 @@ The long tail of overruns: the middle project is on budget, the average is not
 The demographic transition and why fertility falls
 The eight-legged essay
 Elite overproduction
+Emotion and sharing
 Equal-principal versus equal-payment repayment
 First-offer effect: who opens, and how high
 The Great Divergence: Britain and the Yangzi Delta
@@ -105,6 +109,7 @@ The Condorcet paradox (majority cycles)
 Costly punishment and cooperation
 Dialect continuum: language or dialect
 Diminishing returns on complexity (Tainter)
+Does false news spread faster?
 Forced ranking and rank and yank
 The friendship paradox: your friends have more friends
 Who wins and loses from inflation
@@ -122,6 +127,7 @@ Steam Engine Efficiency: From Newcomen to Cornwall
 Monkeys typing obey Zipf too: what counts as an explanation
 What ad tracking is worth, and who pays
 Hidden limits: why good deals break down
+Can you predict what will go viral?
 Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting
 The tragedy of the commons and how commons are governed
 Epidemics and Scapegoats
@@ -156,6 +162,7 @@ The frontier of performance appraisal: what is not known
 Ancient DNA and the Black Death: Open Questions (2026)
 Personalized pricing: what has been measured (2026)
 The frontier of project forecasting: what is not known
+Recommendation systems and spread: what is public (2026)
 Apportionment and the Alabama paradox
 Inflation, the real rate and the opportunity cost of prepaying
 Monetary transmission and its lags

@@ -66,6 +66,11 @@
    "from": "ch10.limit",
    "to": "how-online-ads-pay-a-page",
    "anchor": "ch7"
+  },
+  {
+   "from": "ch10.limit",
+   "to": "why-some-things-go-viral",
+   "anchor": "ch10"
   }
  ],
  "backlinks": [
@@ -124,6 +129,15 @@
     {
      "from": "ch1",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-some-things-go-viral",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch1"
     }
    ]
   }

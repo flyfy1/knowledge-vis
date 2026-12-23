@@ -369,7 +369,7 @@ same: similar shape; size is what differs
 
 Experts have not settled it either. In three yearly surveys from 2023 to 2025, about 60% of them agreed that falsehoods spread faster than the truth.
 
-My own reading, which follows the 2023 paper and is an interpretation, not a settled result: among **claims disputed enough to be checked**, there is decent evidence that false ones grew larger on average. The evidence does not stretch to all news. Whether people believed what they saw is a different question again. "Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things", another essay on this site, covers repetition, belief and correction.
+My own reading, which follows the 2023 paper and is an interpretation, not a settled result: among **claims disputed enough to be checked**, there is decent evidence that false ones grew larger on average. The evidence does not stretch to all news. Whether people believed what they saw is a different question again. For repetition and belief see [[why-we-believe-wrong-things#ch5|chapter 5 of "Confirmation Bias and the Dunning–Kruger Effect"]], and for correction [[why-we-believe-wrong-things#ch9|chapter 9]].
 
 Since 2018 Twitter has changed its owner and its recommendations. On 2 February 2023 it announced the end of free access to its data interface, which much research had relied on. I found no public study of the same scale for today. {.take}
 
@@ -494,7 +494,7 @@ There have been measurements as well.
 
 What does this do to the earlier chapters? A recommendation system resembles a big account that could turn up at any moment: it looks at early reactions and decides whether to push. **Does that make early accidents matter more, or does it help good things to be found?** Both arguments make sense. I found no study that answers it in public for today's platforms.
 
-Search is another route. Those readers already know what they want, and a page can gather them slowly for years. "How Search Engines Rank Pages, and Why a Good Page Gets No Visitors", another essay on this site, follows that one.
+Search is another route. Those readers already know what they want, and a page can gather them slowly for years. [[how-search-engines-rank-pages#ch1|"How Search Engines Rank Pages"]] follows that one.
 
 All of this is as read on 23 and 24 December 2026. Companies' accounts may be incomplete or already out of date. When someone tells you what "the algorithm likes now", ask for the date and the source. {.take}
 

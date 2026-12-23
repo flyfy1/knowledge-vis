@@ -143,6 +143,16 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch6.limit",
+   "to": "why-some-things-go-viral",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "why-some-things-go-viral",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch7.c3",
    "to": "same-votes-different-winner",
    "anchor": "ch3"
@@ -248,6 +258,31 @@
     {
      "from": "ch6",
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-some-things-go-viral",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch4"
+    },
+    {
+     "from": "ch3",
+     "to": "ch6"
+    },
+    {
+     "from": "ch5",
+     "to": "ch7"
+    },
+    {
+     "from": "ch8",
+     "to": "ch6"
+    },
+    {
+     "from": "ch8",
+     "to": "ch2"
     }
    ]
   }

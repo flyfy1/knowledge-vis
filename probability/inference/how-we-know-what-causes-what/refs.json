@@ -591,6 +591,15 @@
    ]
   },
   {
+   "from": "why-some-things-go-viral",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "how-negotiation-works",
    "links": [
     {

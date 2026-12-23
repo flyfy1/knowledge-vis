@@ -105,7 +105,7 @@ const simpson = (f, a, b, m = 400) => { const h = (b - a) / m; let s = f(a) + f(
   const vars = s => [...new Set(String(s).match(/\{\w+\}/g) || [])].sort().join(); ok('same variables', Object.keys(Z).every(k => vars(Z[k]) === vars(E[k])), Object.keys(Z).filter(k => vars(Z[k]) !== vars(E[k])).join());
   const used = [...read('app.js').matchAll(/'((?:ch\d+|u)\.[a-z0-9.]+)'/gi)].map(m => m[1]).filter(k => !k.endsWith('.')); ok('keys used by app.js exist', used.length > 25 && used.every(k => Z[k] != null), used.filter(k => Z[k] == null).join());
   for (const [p, ks] of Object.entries(PJ.dynamicKeys)) for (const k of ks) ok(`dynamic key ${p}.${k}`, Z[p + '.' + k] != null);
-  ok('draft has no status', PJ.status == null || PJ.status === 'live'); ok('en description under 160', E['doc.desc'].length <= 160, E['doc.desc'].length);
+  ok('page is live', PJ.status === 'live'); ok('en description under 160', E['doc.desc'].length <= 160, E['doc.desc'].length);
   const REG = JSON.parse(read('REGISTRY.json')), SR = JSON.parse(fs.readFileSync(path.join(ROOT, 'site-registry.json'), 'utf8')), html = read('index.html'), mine = new Set(REG.concepts.map(c => c.id));
   ok('at most 6 concepts and a frontier', REG.concepts.length <= 7);
   const taken = new Map(); for (const [id, c] of Object.entries(SR.concepts)) if (!mine.has(id)) for (const a of [...((c.aliases || {}).zh || []), ...((c.aliases || {}).en || [])]) taken.set(a.toLowerCase(), id);
