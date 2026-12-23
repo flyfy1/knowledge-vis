@@ -1,0 +1,79 @@
+{
+  "slug": "why-3d-prints-fail",
+  "path": "engineering/making/why-3d-prints-fail/",
+  "category": "engineering",
+  "subtopic": "making",
+  "stage": "senior",
+  "title": {
+    "zh": "3D 打印是怎么打出来的，又为什么会失败",
+    "en": "How 3D Printing Works, and Why Prints Fail"
+  },
+  "desc": {
+    "zh": "3D 打印件为什么会翘边、拉丝、从平台上脱落、沿着层断开？从塑料受热、冷却和收缩讲起，分清哪些有测量、哪些是经验，最后给出每种毛病该先改的一件事。",
+    "en": "Why do 3D prints warp, string, come loose or split between layers? The physics of heat, shrinkage and flow, and the one thing to change first for each fault."
+  },
+  "tags": [
+    { "zh": "3D 打印", "en": "3D Printing" },
+    { "zh": "制造", "en": "Making" },
+    { "zh": "材料", "en": "Materials" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "slicing-toolpath",
+      "anchor": "#ch1",
+      "title": { "zh": "切片与走线", "en": "Slicing and the toolpath" },
+      "desc": { "zh": "把物体切成薄层，再把每一层排成喷头要画的线；斜面因此有台阶，挤出的体积必须对得上。", "en": "An object is cut into thin layers and each layer becomes lines for the nozzle to draw; slopes get steps, and the extruded volume has to match." },
+      "aliases": { "zh": ["3D 打印切片", "切片软件是什么", "3D 打印原理"], "en": ["3D printing slicer", "how does 3D printing work", "fused filament fabrication"] },
+      "relatedPages": []
+    },
+    {
+      "id": "layer-weld-interdiffusion",
+      "anchor": "#ch2",
+      "title": { "zh": "层间粘合：分子链钻过界面", "en": "Layer bonding: chains cross the boundary" },
+      "desc": { "zh": "新的一层只有一两秒高于变软温度，两边的分子链在这段时间里钻进对方，决定粘得多牢。", "en": "A new layer stays above its softening point for a second or two; how far chains cross in that time sets the bond." },
+      "aliases": { "zh": ["层间附着力", "3D 打印层间粘合", "层间结合强度"], "en": ["layer adhesion", "3D print layer bonding", "polymer weld interdiffusion"] },
+      "relatedPages": ["why-atoms-stick-together", "random-walks"]
+    },
+    {
+      "id": "printed-part-anisotropy",
+      "anchor": "#ch3",
+      "title": { "zh": "打印件各方向强度不同", "en": "Printed parts are weaker across layers" },
+      "desc": { "zh": "拉力顺着线走时较强，去拉开层时较弱；PLA 试验里弱 23% 到 55%，原因还有争论。", "en": "A part is stronger along its lines than across its layers; PLA tests found 23% to 55% less, and the reason is still debated." },
+      "aliases": { "zh": ["3D 打印各向异性", "打印件沿层断裂", "3D 打印件强度"], "en": ["3D print anisotropy", "3D prints breaking along layers", "3D print strength direction"] },
+      "relatedPages": ["materials-science"]
+    },
+    {
+      "id": "thermal-shrinkage-warping",
+      "anchor": "#ch4",
+      "title": { "zh": "冷却收缩与翘边", "en": "Cooling shrinkage and warping" },
+      "desc": { "zh": "上面的层后冷后缩，被已经变硬的下层拉住，拉力积累起来就把边角掀离平台。", "en": "Upper layers cool and shrink last, held back by hardened layers below, until the stored pull lifts the corners." },
+      "aliases": { "zh": ["3D 打印翘边", "3D 打印翘曲", "打印件脱落"], "en": ["3D print warping", "why do 3D prints warp", "prints coming off the bed"] },
+      "relatedPages": ["taylor-series", "why-bridges-stand"]
+    },
+    {
+      "id": "melt-flow-limit",
+      "anchor": "#ch7",
+      "title": { "zh": "熔化流量上限", "en": "Melt flow limit" },
+      "desc": { "zh": "线宽、层高、速度相乘就是每秒要熔化的体积；超过喷头的上限，再提高速度也没有用。", "en": "Line width times layer height times speed is the volume to melt each second; beyond the hot end's limit, a higher speed setting does nothing." },
+      "aliases": { "zh": ["体积流量上限", "3D 打印为什么慢", "最大挤出流量"], "en": ["volumetric flow rate limit", "why does 3D printing take so long", "maximum volumetric speed"] },
+      "relatedPages": ["velocity-vt"]
+    },
+    {
+      "id": "resin-and-powder-printing",
+      "anchor": "#ch9",
+      "title": { "zh": "光固化与粉末打印", "en": "Resin and powder printing" },
+      "desc": { "zh": "树脂靠光照反应变硬，粉末靠激光熔化；两者都不拉丝，但都要对付变硬时的收缩。", "en": "Resin hardens under light and powder is melted by a laser; neither leaves strings, but both have to cope with shrinkage." },
+      "aliases": { "zh": ["光固化打印", "SLA 和 FDM 的区别", "激光烧结打印"], "en": ["resin 3D printing", "SLA vs FDM", "selective laser sintering"] },
+      "relatedPages": []
+    },
+    {
+      "id": "additive-manufacturing-frontier",
+      "anchor": "#ch11",
+      "title": { "zh": "3D 打印的前沿", "en": "Open questions in 3D printing" },
+      "desc": { "zh": "让机器边打边纠错、不分层一次成形、弄清层间为什么弱，以及事先算准翘曲。", "en": "Correcting faults during the print, forming parts without layers, explaining weak joints, and predicting warping." },
+      "aliases": { "zh": ["增材制造前沿", "体积 3D 打印"], "en": ["additive manufacturing research", "volumetric 3D printing"] },
+      "relatedPages": []
+    }
+  ]
+}

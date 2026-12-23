@@ -1,0 +1,103 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-3d-prints-fail",
+ "refs": [
+  {
+   "from": "ch2.p1",
+   "to": "why-atoms-stick-together",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "kinetic-theory",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "random-walks",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch2.p8",
+   "to": "why-cooking-times-vary",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch2.p9",
+   "to": "pid-control",
+   "anchor": null
+  },
+  {
+   "from": "ch3.p2",
+   "to": "materials-science",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch4.p8",
+   "to": "taylor-series",
+   "anchor": null
+  },
+  {
+   "from": "ch4.p8",
+   "to": "why-bridges-stand",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "velocity-vt",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "resonance",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "resonance",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "step-response",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "why-atoms-stick-together",
+  "random-walks",
+  "materials-science",
+  "taylor-series",
+  "why-bridges-stand",
+  "velocity-vt"
+ ],
+ "bindings": [
+  "ch1.line",
+  "ch2.start",
+  "ch2.above",
+  "ch2.peak",
+  "ch2.thin",
+  "ch2.e210",
+  "ch2.a210",
+  "ch2.e250",
+  "ch2.a250",
+  "ch2.e270",
+  "ch2.a270",
+  "ch4.abs",
+  "ch4.pla",
+  "ch4.m20",
+  "ch4.d60",
+  "ch4.d100",
+  "ch4.d140",
+  "ch4.m60",
+  "ch4.m100",
+  "ch4.m140",
+  "ch4.thin",
+  "ch4.thick",
+  "ch5.need",
+  "ch6.on",
+  "ch7.need",
+  "ch7.mit"
+ ]
+}
