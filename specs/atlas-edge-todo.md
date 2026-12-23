@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2724 linked page pairs · 1739 covered by an atlas edge · 14 with no concept on one side · **971 to do**.
+2725 linked page pairs · 1742 covered by an atlas edge · 14 with no concept on one side · **969 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -3976,10 +3976,6 @@ anchor; a link to the page top has no anchor).
 
 - `why-strangers-cooperate#ch9` → `how-to-read-a-medical-study`
 
-## 陌生人为什么能合作 / Why Strangers Cooperate → 谈判技巧背后的道理：底线、BATNA 和先开价 / How Negotiation Works: BATNA, First Offers and Fair Splits
-
-- `why-strangers-cooperate#ch9` → `how-negotiation-works#ch4`
-
 ## 陌生人为什么能合作 / Why Strangers Cooperate → 机制设计与拍卖 · 报价如何改变结果 / Mechanism Design & Auctions · How Bids Change Outcomes
 
 - `why-strangers-cooperate#ch11` → `mechanism-design`
@@ -4041,10 +4037,6 @@ anchor; a link to the page top has no anchor).
 ## 谈判技巧背后的道理：底线、BATNA 和先开价 / How Negotiation Works: BATNA, First Offers and Fair Splits → 供需与市场均衡 · 价格线如何相交 / Supply & Demand · Where the Market Clears
 
 - `how-negotiation-works#ch2` → `supply-demand`: zone-of-possible-agreement → ?
-
-## 谈判技巧背后的道理：底线、BATNA 和先开价 / How Negotiation Works: BATNA, First Offers and Fair Splits → 陌生人为什么能合作 / Why Strangers Cooperate
-
-- `how-negotiation-works#ch4` → `why-strangers-cooperate#ch9`
 
 ## 谈判技巧背后的道理：底线、BATNA 和先开价 / How Negotiation Works: BATNA, First Offers and Fair Splits → 期望 · 彩票、骰子、保险放在同一台秤上 / Expected Value · Lotteries, Dice and Insurance on One Scale
 

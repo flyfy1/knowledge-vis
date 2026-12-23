@@ -353,11 +353,11 @@ window.ESSAY_COPY.zh = {
   "site.bl.4": "<a href=\"../../../childhood/mind/why-children-melt-down/\">孩子为什么会崩溃大哭，大人能做什么</a>：<a href=\"../../../childhood/mind/why-children-melt-down/#ch6\">该文第 6 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.5": "<a href=\"../../../health/body/why-weight-is-hard-to-lose/\">体重为什么难减</a>：<a href=\"../../../health/body/why-weight-is-hard-to-lose/#ch5\">该文第 5 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.6": "<a href=\"../../../probability/basics/binomial-normal/\">二项分布到正态 · 钉板上长出的钟形</a>：<a href=\"../../../probability/basics/binomial-normal/#step3\">该课第 3 步</a> → <a href=\"#ch5\">本页第 5 章</a>",
-  "site.bl.7": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#ch6\">本页第 6 章</a>",
-  "site.bl.8": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：<a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch1\">该文第 1 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
-  "site.bl.9": "<a href=\"../../../psychology/emotion/what-makes-people-happy/\">钱能买到多少快乐</a>：<a href=\"../../../psychology/emotion/what-makes-people-happy/#ch9\">该文第 9 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.7": "<a href=\"../../../probability/basics/genetics-probability/\">遗传与概率 · 从配子到表型</a>：→ <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.8": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.9": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：<a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch1\">该文第 1 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.10": "<a href=\"../../../psychology/emotion/what-makes-people-happy/\">钱能买到多少快乐</a>：<a href=\"../../../psychology/emotion/what-makes-people-happy/#ch9\">该文第 9 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/cell-structure/\">细胞 · 生命的最小单位间</a>",
-  "site.rel.2": "<a href=\"../../../probability/basics/genetics-probability/\">遗传与概率 · 从配子到表型</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/regression-correlation/\">回归与相关 · 散点云里拉一条最贴的线</a>"
+  "site.rel.2": "<a href=\"../../../variants/claude-code/regression-correlation/\">回归与相关 · 散点云里拉一条最贴的线</a>"
 };

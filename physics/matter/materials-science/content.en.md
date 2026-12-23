@@ -82,7 +82,7 @@ Step 3 · Design choice {#s3k .step-kicker i18n=text}
 ## Choose a material by the failure you fear {#s3t}
 
 ::: prose step3-2
-High strength is not the same as high toughness. A brittle material can snap at high stress; a ductile one yields first and gives visible warning. {#s3e .explain}
+High strength is not the same as high toughness. A brittle material can snap at high stress; a ductile one yields first and gives visible warning. The same plastic, printed layer by layer, breaks more easily when pulled apart between the layers; see [[why-3d-prints-fail#ch3|How 3D Printing Works, and Why Prints Fail, chapter 3]]. {#s3e .explain}
 :::
 
 ::: strings

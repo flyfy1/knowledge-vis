@@ -353,11 +353,11 @@ window.ESSAY_COPY.en = {
   "site.bl.4": "<a href=\"../../../childhood/mind/why-children-melt-down/\">Why Small Children Melt Down, and What an Adult Can Do</a>: <a href=\"../../../childhood/mind/why-children-melt-down/#ch6\">its chapter 6</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.5": "<a href=\"../../../health/body/why-weight-is-hard-to-lose/\">Why Weight Is Hard to Lose</a>: <a href=\"../../../health/body/why-weight-is-hard-to-lose/#ch5\">its chapter 5</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.6": "<a href=\"../../../probability/basics/binomial-normal/\">Binomial to Normal · The Bell Curve Growing on a Pegboard</a>: <a href=\"../../../probability/basics/binomial-normal/#step3\">its step 3</a> → <a href=\"#ch5\">this page chapter 5</a>",
-  "site.bl.7": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#ch6\">this page chapter 6</a>",
-  "site.bl.8": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>: <a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch1\">its chapter 1</a> → <a href=\"#ch6\">this page chapter 6</a>",
-  "site.bl.9": "<a href=\"../../../psychology/emotion/what-makes-people-happy/\">How Much Happiness Money Buys</a>: <a href=\"../../../psychology/emotion/what-makes-people-happy/#ch9\">its chapter 9</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.7": "<a href=\"../../../probability/basics/genetics-probability/\">Genetics & Probability · From Gametes to Phenotypes</a>: → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.8": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.9": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>: <a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch1\">its chapter 1</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.10": "<a href=\"../../../psychology/emotion/what-makes-people-happy/\">How Much Happiness Money Buys</a>: <a href=\"../../../psychology/emotion/what-makes-people-happy/#ch9\">its chapter 9</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/cell-structure/\">The Cell · Life's Smallest Workshop</a>",
-  "site.rel.2": "<a href=\"../../../probability/basics/genetics-probability/\">Genetics & Probability · From Gametes to Phenotypes</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/regression-correlation/\">Regression & Correlation · The Best Line Through a Cloud</a>"
+  "site.rel.2": "<a href=\"../../../variants/claude-code/regression-correlation/\">Regression & Correlation · The Best Line Through a Cloud</a>"
 };

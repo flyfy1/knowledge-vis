@@ -88,7 +88,7 @@ next: 继续：把配子排成方格 →
 squareTitle: 单性状 Punnett 方格
 dominantLegend: A = 显性
 phenotypeTitle: 表型账本
-s1hint: <strong>显性表型</strong>会把 AA 和 Aa 合在一起，所以 1:2:1 的基因型比例看起来像 3:1 的表型比例。
+s1hint: <strong>显性表型</strong>会把 AA 和 Aa 合在一起，所以 1:2:1 的基因型比例看起来像 3:1 的表型比例。身高这样的性状，很多基因都在起作用，也就没有 3:1，见<a href="../../../biology/cells/how-genes-become-traits/#ch5">《基因是怎么决定性状的》第 5 章</a>。
 :::
 
 ::: prose step1-3

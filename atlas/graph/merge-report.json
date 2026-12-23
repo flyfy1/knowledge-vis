@@ -2,7 +2,7 @@
   "counts": {
     "groups": 11,
     "nodes": 1824,
-    "edges": 3184,
+    "edges": 3185,
     "trails": 14,
     "questions": 124,
     "fragments": 364
@@ -22296,10 +22296,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3932527,
+  "sizeBytes": 3933152,
   "questionsBytes": 173006,
-  "combinedBytes": 4105533,
-  "indexBytes": 72986,
+  "combinedBytes": 4106158,
+  "indexBytes": 72990,
   "chunkBytes": {
     "math.nodes": 72088,
     "math.edges": 214894,
@@ -22329,7 +22329,7 @@
     "computing.edges": 490228,
     "computing.questions": 2766,
     "society.nodes": 381423,
-    "society.edges": 540388,
+    "society.edges": 540944,
     "society.questions": 3743,
     "tech.nodes": 74880,
     "tech.edges": 129067,
@@ -22386,5 +22386,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 100441
+  "upfrontBytes": 100445
 }

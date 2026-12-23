@@ -113,6 +113,15 @@
    ]
   },
   {
+   "from": "genetics-probability",
+   "links": [
+    {
+     "from": null,
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "numbers-lie",
    "links": [
     {
@@ -142,7 +151,6 @@
  ],
  "related": [
   "cell-structure",
-  "genetics-probability",
   "regression-correlation"
  ],
  "bindings": [
