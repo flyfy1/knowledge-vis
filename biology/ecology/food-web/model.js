@@ -1,5 +1,5 @@
 'use strict';
-// Food-web lesson model (Claude Code edition). Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Food-web lesson model, first written as a parallel edition and moved here on 2026-12-23 by claude-opus-5-6. Author: Claude Code (claude-opus-5-5), 2026-11-09.
 // Pure functions shared by the page (window.FOODWEB_MODEL) and node tests (module.exports).
 (function (root) {
   // A made-up pond web. `eats` lists each consumer's foods; the order matters only for the

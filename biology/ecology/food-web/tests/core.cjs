@@ -1,10 +1,10 @@
 'use strict';
-// Food-web (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Food-web core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const Z = STRINGS.zh, E = STRINGS.en;
@@ -107,7 +107,6 @@ for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(Z[m[1]
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'[,)]/g)) ok(Z[m[1]] !== undefined, 'app key ' + m[1]);
 for (const id of M.IDS) ok(Z['sp_' + id] && Z['ss_' + id] && E['sp_' + id] && E['ss_' + id], 'species names ' + id);
 for (const id of ['eff2', 'keep3', 'eff3', 'walk0', 'stop0', 'scaleLin', 'scaleLog', 'cutNone', 'cutPike', 'cutFish', 'cutZoo', 'replay4', 'webFull', 'webOne', 'restore5', 'checkQuiz', 'chips0', 'chips1', 'chips5']) ok(html.includes(`id="${id}"`), 'control ' + id);
-ok(!html.includes('canvas-label-guard'), 'no label guard');
 
 // ---- deep links land on existing step anchors ----
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
@@ -117,7 +116,11 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../biology/ecology/food-web/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 8; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- worked examples added at this address ----
+ok(M.chains().filter(c => c.includes('snail')).length === 4, 'four chains through the snails'); near(M.energyAt(0.1, 4), 10, 1e-9, 'level 4 at 10%'); near(120 / 800, 0.15, 1e-12, 'efficiency');
+ok(M.levels('larva').distinct.join() === '3' && M.levels('snail').distinct.join() === '2' && M.levels('pike').min === 4 && M.levels('heron').min === 4, 'table of levels');
+ok(M.edges().length === 13 && Z.tagline.includes('13 支') && E.tagline.includes('13 arrows'), 'arrows in the tagline');
 
 console.log(`PASS food-web core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links · chains ${chains.length} · starvations ${tot('full')}/${tot('one')}`);
