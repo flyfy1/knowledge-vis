@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>特征值与特征向量 · 矩阵不转的那些方向</title>
 <link rel="stylesheet" href="style.css?v=9cb812198f89">
-<script src="i18n.js?v=20261209bn"></script>
+<script src="i18n.js?v=20261224a"></script>
 <link rel="stylesheet" href="../../../lesson-shell.css?v=20261116">
 <link rel="stylesheet" href="../../../page-provenance.css?v=a0991b31aabc">
   <link rel="stylesheet" href="../../../edition-compare.css">
@@ -216,7 +216,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="s5k">第 5 步 · 数据的主成分</p>
     <h2 data-i18n="s5t">方差最大的方向，就是最大特征向量</h2>
-    <p class="explain" data-i18n-html="s5e">一团拉长的数据点（60 个，固定随机种子生成，已减去均值中心化）。拖动那根过原点的轴，读数是数据沿这根轴投影的<strong>样本方差</strong>（协方差口径：除以 n − 1，本步全文统一）——转到不同方向，方差随之涨落，涨到最大的那个方向，恰好是协方差矩阵的<strong>最大特征向量</strong>。点「显示主成分」让它自己对齐：第一主成分捕获的方差占比 = λ₁/(λ₁ + λ₂)，第二主成分与它垂直、由 λ₂ 管。把数据换到这对新轴上、再把小轴扔掉，数据就被压缩了——这就是 PCA（主成分分析）的全部本体。 <a class="fourier-link" href="../../../signal/control/kalman/#step5">这条主方向在卡尔曼里怎么用：只测位置估速度 →</a></p>
+    <p class="explain" data-i18n-html="s5e">一团拉长的数据点（60 个，固定随机种子生成，已减去均值中心化）。拖动那根过原点的轴，读数是数据沿这根轴投影的<strong>样本方差</strong>（协方差口径：除以 n − 1，本步全文统一）——转到不同方向，方差随之涨落，涨到最大的那个方向，恰好是协方差矩阵的<strong>最大特征向量</strong>。点「显示主成分」让它自己对齐：第一主成分捕获的方差占比 = λ₁/(λ₁ + λ₂)，第二主成分与它垂直、由 λ₂ 管。把数据换到这对新轴上、再把小轴扔掉，数据就被压缩了——这就是 PCA（主成分分析）的全部本体。 <a class="fourier-link" href="../../../signal/control/kalman/#step5">这条主方向在卡尔曼里怎么用：只测位置估速度 →</a>各种智力测验的分数一起高低，也可以这样找出一个最主要的方向，它代表什么却还有争论，见<a href="../../../psychology/individual/what-tests-measure/#ch4">《智商测试和 MBTI 准吗》第 4 章</a>。</p>
     <p class="formula" data-i18n="s5formula">C = (1/(n−1)) Σ pᵢpᵢᵀ</p>
     <div class="stage">
       <canvas id="s5-canvas" class="drag" height="430" tabindex="0" style="height:430px"></canvas>
@@ -293,8 +293,9 @@
       <li data-i18n-html="site.bl.14"><a href="../how-much-is-in-a-table/">一张大表里到底有多少信息</a>：→ <a href="#step1">本页第 1 步</a>；<a href="../how-much-is-in-a-table/#ch1">该文第 1 章</a> → <a href="#step1">本页第 1 步</a>；<a href="../how-much-is-in-a-table/#ch3">该文第 3 章</a> → <a href="#step5">本页第 5 步</a>；<a href="../how-much-is-in-a-table/#ch7">该文第 7 章</a> → <a href="#step3">本页第 3 步</a></li>
       <li data-i18n-html="site.bl.15"><a href="../linear-transform/">二维线性变换 · 矩阵如何挪动平面</a>：<a href="../linear-transform/#step4">该课第 4 步</a> → <a href="#step1">本页第 1 步</a></li>
       <li data-i18n-html="site.bl.16"><a href="../../../probability/stochastic/markov-chains/">马尔可夫链：转移矩阵、稳态分布和例子</a>：<a href="../../../probability/stochastic/markov-chains/#step2">该课第 2 步</a> → <a href="#step3">本页第 3 步</a>；<a href="../../../probability/stochastic/markov-chains/#step4">该课第 4 步</a> → <a href="#step6">本页第 6 步</a>；<a href="../../../probability/stochastic/markov-chains/#step8">该课第 8 步</a> → <a href="#step6">本页第 6 步</a>、<a href="#step3">本页第 3 步</a></li>
-      <li data-i18n-html="site.bl.17"><a href="../../../signal/control/kalman/">卡尔曼滤波原理：预测、更新与算例，一步步看懂</a>：<a href="../../../signal/control/kalman/#step5">该课第 5 步</a> → <a href="#step5">本页第 5 步</a>；<a href="../../../signal/control/kalman/#step6">该课第 6 步</a> → <a href="#step5">本页第 5 步</a></li>
-      <li data-i18n-html="site.bl.18"><a href="../../../tech/networks/how-much-a-wire-can-carry/">一根线到底能传多少信息</a>：<a href="../../../tech/networks/how-much-a-wire-can-carry/#ch12">该文第 12 章</a> → <a href="#step1">本页第 1 步</a>；<a href="../../../tech/networks/how-much-a-wire-can-carry/#ch14">该文第 14 章</a></li>
+      <li data-i18n-html="site.bl.17"><a href="../../../psychology/individual/what-tests-measure/">智商测试和 MBTI 准吗：它们量的到底是什么</a>：<a href="../../../psychology/individual/what-tests-measure/#ch4">该文第 4 章</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.18"><a href="../../../signal/control/kalman/">卡尔曼滤波原理：预测、更新与算例，一步步看懂</a>：<a href="../../../signal/control/kalman/#step5">该课第 5 步</a> → <a href="#step5">本页第 5 步</a>；<a href="../../../signal/control/kalman/#step6">该课第 6 步</a> → <a href="#step5">本页第 5 步</a></li>
+      <li data-i18n-html="site.bl.19"><a href="../../../tech/networks/how-much-a-wire-can-carry/">一根线到底能传多少信息</a>：<a href="../../../tech/networks/how-much-a-wire-can-carry/#ch12">该文第 12 章</a> → <a href="#step1">本页第 1 步</a>；<a href="../../../tech/networks/how-much-a-wire-can-carry/#ch14">该文第 14 章</a></li>
     </ul>
   </div>
 </section>

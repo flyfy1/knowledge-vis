@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1837,
-    "edges": 3207,
+    "nodes": 1844,
+    "edges": 3217,
     "trails": 14,
     "questions": 124,
-    "fragments": 366
+    "fragments": 367
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -15307,6 +15307,142 @@
       ]
     },
     {
+      "concept": "iq-score-norms",
+      "page": "binomial-normal",
+      "taughtBy": [
+        "binomial-normal"
+      ]
+    },
+    {
+      "concept": "iq-score-norms",
+      "page": "how-children-learn-to-talk",
+      "taughtBy": [
+        "statistical-word-segmentation",
+        "perceptual-narrowing-speech",
+        "vocabulary-explosion-model",
+        "vocabulary-norms-variability",
+        "language-input-quantity-quality",
+        "bilingual-first-language-acquisition",
+        "language-acquisition-frontier"
+      ]
+    },
+    {
+      "concept": "test-reliability-validity",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "test-reliability-validity",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "test-reliability-validity",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "g-factor",
+      "page": "eigenvectors",
+      "taughtBy": [
+        "eigen",
+        "vectors"
+      ]
+    },
+    {
+      "concept": "g-factor",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "flynn-effect",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "big-five-personality",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "big-five-personality",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "mbti-type-cutoffs",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "mbti-type-cutoffs",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "psychological-testing-frontier",
+      "page": "what-a-frontier-model-takes",
+      "taughtBy": [
+        "transformer-block",
+        "induction-head",
+        "residual-layernorm",
+        "parameters-flops",
+        "training-loss-curve",
+        "scaling-laws-chinchilla",
+        "training-cost",
+        "lora-finetuning",
+        "benchmark-noise",
+        "kv-cache",
+        "inference-roofline",
+        "quantization",
+        "mixture-of-experts",
+        "speculative-decoding",
+        "interpretability-ablation",
+        "frontier-2026",
+        "reading-ai-news"
+      ]
+    },
+    {
       "concept": "plague-transmission-routes",
       "page": "public-health",
       "taughtBy": [
@@ -22531,13 +22667,13 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3956232,
+  "sizeBytes": 3967541,
   "questionsBytes": 173006,
-  "combinedBytes": 4129238,
-  "indexBytes": 73503,
+  "combinedBytes": 4140547,
+  "indexBytes": 73718,
   "chunkBytes": {
     "math.nodes": 72088,
-    "math.edges": 214894,
+    "math.edges": 215339,
     "math.questions": 36438,
     "waves.nodes": 80533,
     "waves.edges": 174640,
@@ -22549,13 +22685,13 @@
     "systems.edges": 138737,
     "systems.questions": 21577,
     "measurement.nodes": 66743,
-    "measurement.edges": 253776,
+    "measurement.edges": 255667,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 99092,
     "matter.questions": 7898,
-    "life.nodes": 176538,
-    "life.edges": 168618,
+    "life.nodes": 181483,
+    "life.edges": 173258,
     "life.questions": 2806,
     "earth.nodes": 64364,
     "earth.edges": 103501,
@@ -22576,7 +22712,7 @@
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 3299,
     "titles.zh.matter": 3943,
-    "titles.zh.life": 9043,
+    "titles.zh.life": 9291,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
     "titles.zh.society": 16914,
@@ -22587,7 +22723,7 @@
     "titles.en.systems": 2479,
     "titles.en.measurement": 3773,
     "titles.en.matter": 4761,
-    "titles.en.life": 10934,
+    "titles.en.life": 11207,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
     "titles.en.society": 19741,
@@ -22600,7 +22736,7 @@
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 3299,
     "titles.zh.matter": 3943,
-    "titles.zh.life": 9043,
+    "titles.zh.life": 9291,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
     "titles.zh.society": 16914,
@@ -22611,7 +22747,7 @@
     "titles.en.systems": 2479,
     "titles.en.measurement": 3773,
     "titles.en.matter": 4761,
-    "titles.en.life": 10934,
+    "titles.en.life": 11207,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
     "titles.en.society": 19741,
@@ -22621,5 +22757,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 100958
+  "upfrontBytes": 101173
 }

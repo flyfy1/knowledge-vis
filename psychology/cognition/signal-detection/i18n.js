@@ -35,7 +35,7 @@ const STRINGS = {
     predSaved: "已记下你的猜测：{p}。到第 4 步看答案。",
     s1t: "每次判断背后，都有一个看不见的「证据强度」",
     s1k: "第 1 步 · 模型",
-    s1e: "这一步要回答：同一张片子，为什么有时判对、有时判错？信号检测论假设：每看一次，脑中（或机器里）产生一个<strong>证据强度 x</strong>，它每次都有随机起伏。没有信号时，x 来自<strong>噪声分布</strong>（灰色，平均 0）；有信号时，x 来自<strong>信号分布</strong>（青色，平均更高）。两者是同样宽的正态分布（<a class=\"xlink\" href=\"../../../probability/basics/binomial-normal/#step3\">→ 二项与正态第 3 步：正态曲线长什么样</a>）。观察者只定一条线叫<strong>判据</strong>：x 超过它就说「有」。",
+    s1e: "这一步要回答：同一张片子，为什么有时判对、有时判错？信号检测论假设：每看一次，脑中（或机器里）产生一个<strong>证据强度 x</strong>，它每次都有随机起伏。没有信号时，x 来自<strong>噪声分布</strong>（灰色，平均 0）；有信号时，x 来自<strong>信号分布</strong>（青色，平均更高）。两者是同样宽的正态分布（<a class=\"xlink\" href=\"../../../probability/basics/binomial-normal/#step3\">→ 二项与正态第 3 步：正态曲线长什么样</a>）。观察者只定一条线叫<strong>判据</strong>：x 超过它就说「有」。性格测验在连续的刻度上划一条线、把人分成两类，离线近的人再测一次就容易换边，见<a href=\"../../individual/what-tests-measure/#ch9\">《智商测试和 MBTI 准吗》第 9 章</a>。",
     runTrials: "再做 20 次试验",
     resetTrials: "清空",
     s1hint: "本步固定两分布相距 1.5 个标准差、判据在正中间。<strong>命中率 H</strong> = 有信号时说「有」的比例；<strong>虚报率 F</strong> = 无信号时说「有」的比例。多做几轮，看实测比例怎样靠近模型给的面积（图中涂色部分）。",
@@ -109,9 +109,10 @@ const STRINGS = {
     "site.bl.10": "<a href=\"../why-we-believe-wrong-things/\">确认偏误和达克效应：聪明人为什么也会信错</a>：<a href=\"../why-we-believe-wrong-things/#ch10\">该文第 10 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.11": "<a href=\"../why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../why-we-forget/#ch8\">该文第 8 章</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../why-we-forget/#ch10\">该文第 10 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.12": "<a href=\"../../decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：<a href=\"../../decision/why-we-choose-badly/#ch5\">该文第 5 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.13": "<a href=\"../../../society/work/why-performance-ratings-go-wrong/\">绩效考核为什么常常不准：评分者、强制分布和彼得原理</a>：<a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.14": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.15": "<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/\">智能手表准吗：心率、血压、睡眠和卡路里是怎么测的</a>：<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch9\">该文第 9 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.13": "<a href=\"../../individual/what-tests-measure/\">智商测试和 MBTI 准吗：它们量的到底是什么</a>：<a href=\"../../individual/what-tests-measure/#ch2\">该文第 2 章</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.14": "<a href=\"../../../society/work/why-performance-ratings-go-wrong/\">绩效考核为什么常常不准：评分者、强制分布和彼得原理</a>：<a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.15": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.16": "<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/\">智能手表准吗：心率、血压、睡眠和卡路里是怎么测的</a>：<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch9\">该文第 9 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     pageTitle: "Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”",
@@ -145,7 +146,7 @@ const STRINGS = {
     predSaved: "Your guess is recorded: {p}. See step 4 for the answer.",
     s1t: "Behind every judgement is an invisible “evidence strength”",
     s1k: "Step 1 · The model",
-    s1e: "This step asks: why is the same kind of plate sometimes judged right and sometimes wrong? Signal detection theory assumes that each look produces an <strong>evidence strength x</strong> (in a brain or a machine) that fluctuates randomly. Without a signal, x comes from the <strong>noise distribution</strong> (grey, mean 0); with a signal, from the <strong>signal distribution</strong> (cyan, higher mean). Both are normal curves of the same width (<a class=\"xlink\" href=\"../../../probability/basics/binomial-normal/#step3\">→ Binomial & normal, step 3: what the normal curve looks like</a>). The observer sets one line, the <strong>criterion</strong>: if x is beyond it, say “yes”.",
+    s1e: "This step asks: why is the same kind of plate sometimes judged right and sometimes wrong? Signal detection theory assumes that each look produces an <strong>evidence strength x</strong> (in a brain or a machine) that fluctuates randomly. Without a signal, x comes from the <strong>noise distribution</strong> (grey, mean 0); with a signal, from the <strong>signal distribution</strong> (cyan, higher mean). Both are normal curves of the same width (<a class=\"xlink\" href=\"../../../probability/basics/binomial-normal/#step3\">→ Binomial & normal, step 3: what the normal curve looks like</a>). The observer sets one line, the <strong>criterion</strong>: if x is beyond it, say “yes”. A personality test that draws a line on a continuous scale has the same trouble: people near the line easily switch sides when tested again; see <a href=\"../../individual/what-tests-measure/#ch9\">What Do IQ, Big Five and MBTI Tests Actually Measure?, chapter 9</a>.",
     runTrials: "Run 20 more trials",
     resetTrials: "Clear",
     s1hint: "This step fixes the distributions 1.5 standard deviations apart, with the criterion exactly in the middle. <strong>Hit rate H</strong> = share of signal trials answered “yes”; <strong>false-alarm rate F</strong> = share of noise trials answered “yes”. Run a few rounds and watch the measured shares approach the model’s areas (shaded).",
@@ -219,9 +220,10 @@ const STRINGS = {
     "site.bl.10": "<a href=\"../why-we-believe-wrong-things/\">Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things</a>: <a href=\"../why-we-believe-wrong-things/#ch10\">its chapter 10</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.11": "<a href=\"../why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../why-we-forget/#ch8\">its chapter 8</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../why-we-forget/#ch10\">its chapter 10</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.12": "<a href=\"../../decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>: <a href=\"../../decision/why-we-choose-badly/#ch5\">its chapter 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.13": "<a href=\"../../../society/work/why-performance-ratings-go-wrong/\">Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle</a>: <a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.14": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.15": "<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/\">How Accurate Are Smartwatches? What They Measure and What They Guess</a>: <a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch9\">its chapter 9</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.13": "<a href=\"../../individual/what-tests-measure/\">What Do IQ, Big Five and MBTI Tests Actually Measure?</a>: <a href=\"../../individual/what-tests-measure/#ch2\">its chapter 2</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.14": "<a href=\"../../../society/work/why-performance-ratings-go-wrong/\">Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle</a>: <a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.15": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.16": "<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/\">How Accurate Are Smartwatches? What They Measure and What They Guess</a>: <a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch9\">its chapter 9</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 

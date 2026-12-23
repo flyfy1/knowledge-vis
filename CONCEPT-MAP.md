@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1837 个概念 · 3207 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1844 个概念 · 3217 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3189,6 +3189,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | HPA 轴：皮质醇怎样关掉自己 / The HPA axis: how cortisol switches itself off | ../psychology/emotion/what-stress-does/#ch2 | what-stress-does |
 | 先天免疫和适应性免疫 / Innate and adaptive immunity | ../health/body/how-the-immune-system-decides/#ch1 | how-the-immune-system-decides |
 | 内在动机与外在动机 / Intrinsic and extrinsic motivation | ../psychology/motivation/what-keeps-us-going/#ch1 | what-keeps-us-going |
+| 智商分数：换算成钟形的名次 / IQ scores: a rank put on a bell curve | ../psychology/individual/what-tests-measure/#ch1 | what-tests-measure |
 | 生活评价与体验幸福感：快乐的两种量法 / Life evaluation and experienced well-being: two ways to measure happiness | ../psychology/emotion/what-makes-people-happy/#ch1 | what-makes-people-happy |
 | 逻辑斯蒂增长 · S 形曲线 / Logistic growth · the S-shaped curve | ../biology/ecology/logistic-growth/#step2 | logistic-growth#step2, population-ecology#step1 |
 | 强化、惩罚与匹配律：行为跟着后果走 / Reinforcement, punishment and the matching law: behaviour follows its consequences | ../childhood/parenting/discipline-that-works/#ch2 | discipline-that-works |
@@ -3231,6 +3232,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 纹状体与多巴胺：预测误差怎样把动作刻进去 / Striatum and dopamine: how prediction errors stamp in an action | ../psychology/behaviour/how-habits-form/#ch2 | how-habits-form |
 | 蝌蚪人：一个头直接长出腿 / The tadpole figure: a head with legs | ../childhood/learning/why-children-draw-that-way/#ch2 | why-children-draw-that-way |
 | 发脾气多长、多频繁算常见 / How long and how often tantrums usually are | ../childhood/mind/why-children-melt-down/#ch2 | why-children-melt-down |
+| 信度、效度和单个分数的误差 / Reliability, validity and the error on one score | ../psychology/individual/what-tests-measure/#ch2 | what-tests-measure |
 | V(D)J 重组：一百多段基因拼出上亿种受体 / V(D)J recombination: billions of receptors from a few parts | ../health/body/how-the-immune-system-decides/#ch3 | how-the-immune-system-decides |
 | 最大摄氧量：一条供氧链的乘积 / VO2max: the product of an oxygen chain | ../health/body/what-exercise-changes/#ch2 | what-exercise-changes |
 | 酒精的零级消除 / Zero-order elimination of alcohol | ../biology/body/body-in-balance/#ch3 | body-in-balance |
@@ -3246,6 +3248,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 上位效应与“一个基因一个性状”的错例 / Epistasis, and traits wrongly blamed on one gene | ../biology/cells/how-genes-become-traits/#ch4 | how-genes-become-traits |
 | 口服吸收、首过效应与生物利用度 / Oral absorption, first-pass effect, and bioavailability | ../health/medicine/how-drugs-work/#ch5 | how-drugs-work |
 | 体能—疲劳模型：训练效果为什么滞后 / The fitness–fatigue model: why training pays off late | ../health/body/what-exercise-changes/#ch3 | what-exercise-changes |
+| g 因素：一起高低的事实与争论 / The g factor: a fact and a debate | ../psychology/individual/what-tests-measure/#ch4 | what-tests-measure |
 | 遗传漂变：没有选择的进化 / Genetic drift: evolution without selection | ../biology/ecology/how-evolution-works/#ch4 | how-evolution-works |
 | 养成习惯要多久：渐近曲线与 21 天的来历 / How long a habit takes: the asymptotic curve and where "21 days" came from | ../psychology/behaviour/how-habits-form/#ch3 | how-habits-form |
 | 真相错觉效应：听多了就觉得是真的 / The illusory truth effect: repetition feels like truth | ../psychology/cognition/why-we-believe-wrong-things/#ch5 | why-we-believe-wrong-things |
@@ -3272,6 +3275,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 双重表征：既是一样东西，又代表另一样 / Dual representation: being one thing and standing for another | ../childhood/learning/why-children-draw-that-way/#ch4 | why-children-draw-that-way |
 | 效应量：两条分布重叠多少 / Effect size: how much two distributions overlap | ../childhood/parenting/discipline-that-works/#ch5 | discipline-that-works |
 | 执行功能：抑制、工作记忆、灵活转换 / Executive function: inhibition, working memory, flexibility | ../childhood/mind/can-children-wait/#ch6 | can-children-wait |
+| 弗林效应和它的反转 / The Flynn effect and its reversal | ../psychology/individual/what-tests-measure/#ch5 | what-tests-measure |
 | 血糖的负反馈 / Blood glucose as negative feedback | ../biology/body/body-in-balance/#ch4 | body-in-balance |
 | 目标梯度与中段低谷 / The goal gradient and the slump in the middle | ../psychology/motivation/what-keeps-us-going/#ch4 | what-keeps-us-going |
 | 享乐适应：中奖、受伤和适应不了的事 / Hedonic adaptation: lottery wins, injuries and what we never get used to | ../psychology/emotion/what-makes-people-happy/#ch5 | what-makes-people-happy |
@@ -3292,6 +3296,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 为什么会过敏：IgE 和肥大细胞 / What causes allergies: IgE and mast cells | ../health/body/how-the-immune-system-decides/#ch8 | how-the-immune-system-decides |
 | 抗生素为什么对病毒没用 / Why antibiotics do not work on viruses | ../health/medicine/how-drugs-work/#ch7 | how-drugs-work |
 | 依恋能预测多少 / How much attachment predicts | ../childhood/mind/how-attachment-works/#ch6 | how-attachment-works |
+| 大五人格：五个连续的刻度 / The Big Five: five continuous scales | ../psychology/individual/what-tests-measure/#ch8 | what-tests-measure |
 | 评估：挑战还是威胁 / Appraisal: challenge or threat | ../psychology/emotion/what-stress-does/#ch7 | what-stress-does |
 | 生命树：人是猴子变的吗 / The tree of life: did humans evolve from monkeys? | ../biology/ecology/how-evolution-works/#ch6 | how-evolution-works |
 | 达克效应：那张图有多少是统计 / The Dunning–Kruger effect: how much of the chart is statistics | ../psychology/cognition/why-we-believe-wrong-things/#ch7 | why-we-believe-wrong-things |
@@ -3335,6 +3340,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 幸福研究的前沿（2026） / The frontier of happiness research (2026) | ../psychology/emotion/what-makes-people-happy/#ch10 | what-makes-people-happy |
 | 遗传率：说什么，不说什么 / Heritability: what it does and does not say | ../biology/cells/how-genes-become-traits/#ch7 | how-genes-become-traits |
 | 失眠：指南怎么说，何时看医生 / Insomnia: what guidelines say and when to see a doctor | ../health/body/what-sleep-does/#ch11 | what-sleep-does |
+| MBTI：把刻度切成类型 / The MBTI: cutting scales into types | ../psychology/individual/what-tests-measure/#ch9 | what-tests-measure |
 | 媒体多任务与注意力：差别很小，因果不明 / Media multitasking and attention: a small link, cause unknown | ../psychology/cognition/what-switching-tasks-costs/#ch8 | what-switching-tasks-costs |
 | 医学证据的前沿（2026） / The frontier of medical evidence (2026) | ../health/evidence/how-to-read-a-medical-study/#ch10 | how-to-read-a-medical-study |
 | 药理学前沿：超越小分子钥匙（2026） / Pharmacology frontier: beyond small-molecule keys (2026) | ../health/medicine/how-drugs-work/#ch10 | how-drugs-work |
@@ -3360,6 +3366,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 预防针、眼力与 AI（2026） / Prebunking, discernment and AI (2026) | ../psychology/cognition/why-we-believe-wrong-things/#ch10 | why-we-believe-wrong-things |
 | 动机研究的前沿（2026） / The frontier of motivation research (2026) | ../psychology/motivation/what-keeps-us-going/#ch10 | what-keeps-us-going |
 | 多基因风险分能说多少 / What a polygenic risk score can and cannot say | ../biology/cells/how-genes-become-traits/#ch9 | how-genes-become-traits |
+| 心理测验的前沿（2026） / The frontier of psychological testing (2026) | ../psychology/individual/what-tests-measure/#ch11 | what-tests-measure |
 | 儿童自控力研究的前沿（2026） / The frontier of research on children's self-control (2026) | ../childhood/mind/can-children-wait/#ch10 | can-children-wait |
 | 人为什么要睡觉：已知、争议和未知（2026） / Why we sleep: known, disputed and open (2026) | ../health/body/what-sleep-does/#ch10 | what-sleep-does |
 | 压力研究：站住的、没站住的和前沿（2026） / Stress research: what held up, what fell, and the frontier (2026) | ../psychology/emotion/what-stress-does/#ch10 | what-stress-does |
@@ -4604,7 +4611,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-395 个页面拥有 1834 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+396 个页面拥有 1841 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -8905,6 +8912,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 评估：挑战还是威胁 / Appraisal: challenge or threat | `psychology/emotion/what-stress-does/#ch7` |
 | 白厅研究：职位与健康的梯度 / The Whitehall studies: the gradient between rank and health | `psychology/emotion/what-stress-does/#ch8` |
 | 压力研究：站住的、没站住的和前沿（2026） / Stress research: what held up, what fell, and the frontier (2026) | `psychology/emotion/what-stress-does/#ch10` |
+
+### 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure?
+
+`psychology/individual/what-tests-measure/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 智商分数：换算成钟形的名次 / IQ scores: a rank put on a bell curve | `psychology/individual/what-tests-measure/#ch1` |
+| 信度、效度和单个分数的误差 / Reliability, validity and the error on one score | `psychology/individual/what-tests-measure/#ch2` |
+| g 因素：一起高低的事实与争论 / The g factor: a fact and a debate | `psychology/individual/what-tests-measure/#ch4` |
+| 弗林效应和它的反转 / The Flynn effect and its reversal | `psychology/individual/what-tests-measure/#ch5` |
+| 大五人格：五个连续的刻度 / The Big Five: five continuous scales | `psychology/individual/what-tests-measure/#ch8` |
+| MBTI：把刻度切成类型 / The MBTI: cutting scales into types | `psychology/individual/what-tests-measure/#ch9` |
+| 心理测验的前沿（2026） / The frontier of psychological testing (2026) | `psychology/individual/what-tests-measure/#ch11` |
 
 ### 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From
 

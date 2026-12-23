@@ -428,6 +428,15 @@
    ]
   },
   {
+   "from": "what-tests-measure",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
    "from": "what-keeps-us-going",
    "links": [
     {

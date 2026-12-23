@@ -38,6 +38,11 @@
    "anchor": null
   },
   {
+   "from": "ch7.p3",
+   "to": "why-performance-ratings-go-wrong",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch7.p8",
    "to": "how-we-know-what-causes-what",
    "anchor": "ch1"
@@ -53,19 +58,74 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch10.p7",
+   "to": "how-genes-become-traits",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch11.f1",
    "to": "what-a-frontier-model-takes",
    "anchor": "ch7"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-children-learn-to-talk",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "eigenvectors",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "binomial-normal",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "regression-correlation",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "signal-detection",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-performance-ratings-go-wrong",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
-  "binomial-normal",
-  "how-children-learn-to-talk",
-  "regression-correlation",
-  "signal-detection",
   "numbers-lie",
-  "eigenvectors",
   "how-we-know-what-causes-what",
   "why-we-choose-badly",
   "what-a-frontier-model-takes"

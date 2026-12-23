@@ -358,7 +358,7 @@ key: dots: as actually observed
 
 Job performance appears twice because the figure has been revised. For years textbooks gave 0.51. In 2022 Paul Sackett and colleagues argued that earlier work had over-corrected and brought it down to 0.31. **Structured interviews**, with the same questions and the same marking scheme for everyone, came out ahead at 0.42. In 2023 they looked only at studies from this century and got 0.22, with just 0.16 actually observed.
 
-Not everyone accepts the revision. In 2023 Deniz Ones and Chockalingam Viswesvaran replied that the old corrections were right and that the new figures underrate intelligence tests. The quarrel is over how to correct. The corrected figure also depends on how reliable managers' ratings are assumed to be, and those ratings are not very reliable themselves; that is the subject of Chapter 3 of this site's essay Why Performance Reviews Go Wrong.
+Not everyone accepts the revision. In 2023 Deniz Ones and Chockalingam Viswesvaran replied that the old corrections were right and that the new figures underrate intelligence tests. The quarrel is over how to correct. The corrected figure also depends on how reliable managers' ratings are assumed to be, and those ratings are not very reliable themselves; that is the subject of [[why-performance-ratings-go-wrong#ch3|Why Performance Reviews Go Wrong, chapter 3]].
 
 What does a correlation feel like? Drag it and see.
 
@@ -548,7 +548,7 @@ To call a test fair today, at least three questions have to be asked:
 - **Does it predict equally well?** Does the same score point to the same outcome for people of different backgrounds? {#n2}
 - **Is the use justified?** Passing the first two does not mean that a test should decide who gets an opportunity. That is a question of values, and data cannot answer it. {#n3}
 
-One more piece of logic. People often quote “the heritability of IQ”. Heritability is about differences inside one group in one environment. It cannot explain why two groups differ, nor does it mean that scores cannot be changed. Its definition and the usual misreadings are the subject of Chapter 7 of this site's essay How Genes Become Traits. For the same reason, this essay does not compare the average scores of any groups.
+One more piece of logic. People often quote “the heritability of IQ”. Heritability is about differences inside one group in one environment. It cannot explain why two groups differ, nor does it mean that scores cannot be changed. Its definition and the usual misreadings are the subject of [[how-genes-become-traits#ch7|How Genes Become Traits, chapter 7]]. For the same reason, this essay does not compare the average scores of any groups.
 
 **The limit of this chapter.** The examples are all American because those records are the easiest to consult; other countries have histories of their own. Some definitions of fairness conflict and cannot all be met at once, which this essay does not go into. {.take}
 

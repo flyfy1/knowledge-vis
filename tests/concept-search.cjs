@@ -1539,6 +1539,17 @@ chapters.push(
   ['依恋类型测试', 'attachment style quiz', ATTACH + '#ch7'],
   ['依恋研究前沿', 'attachment research frontier', ATTACH + '#ch10'],
 );
+// what-tests-measure (2026-12-24, psychology/individual).
+const TESTS = 'psychology/individual/what-tests-measure/';
+chapters.push(
+  ['智商测试准吗', 'what does IQ measure', TESTS + '#ch1'],
+  ['重测信度', 'test-retest reliability', TESTS + '#ch2'],
+  ['一般智力', 'positive manifold', TESTS + '#ch4'],
+  ['弗林效应', 'reverse Flynn effect', TESTS + '#ch5'],
+  ['大五人格', 'Big Five personality traits', TESTS + '#ch8'],
+  ['MBTI 准吗', 'is the MBTI accurate', TESTS + '#ch9'],
+  ['AI 智商测试', 'can AI take an IQ test', TESTS + '#ch11'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

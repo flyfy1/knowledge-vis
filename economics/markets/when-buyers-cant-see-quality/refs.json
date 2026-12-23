@@ -265,6 +265,15 @@
    ]
   },
   {
+   "from": "what-tests-measure",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "why-strangers-cooperate",
    "links": [
     {

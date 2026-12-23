@@ -357,6 +357,7 @@ window.ESSAY_COPY.en = {
   "site.bl.8": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#ch6\">this page chapter 6</a>",
   "site.bl.9": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>: <a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch1\">its chapter 1</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.bl.10": "<a href=\"../../../psychology/emotion/what-makes-people-happy/\">How Much Happiness Money Buys</a>: <a href=\"../../../psychology/emotion/what-makes-people-happy/#ch9\">its chapter 9</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.11": "<a href=\"../../../psychology/individual/what-tests-measure/\">What Do IQ, Big Five and MBTI Tests Actually Measure?</a>: <a href=\"../../../psychology/individual/what-tests-measure/#ch10\">its chapter 10</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/cell-structure/\">The Cell · Life's Smallest Workshop</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/regression-correlation/\">Regression & Correlation · The Best Line Through a Cloud</a>"

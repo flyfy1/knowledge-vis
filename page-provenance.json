@@ -5537,6 +5537,21 @@
       "path": "childhood/mind/how-attachment-works/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "what-tests-measure": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-tests-measure-20261224",
+      "kind": "original",
+      "sourceRevision": "251bd7abda9a64720f7653832440dfe8dc6b0bb6",
+      "previousSourceRevision": "251bd7abda9a64720f7653832440dfe8dc6b0bb6",
+      "scope": {
+        "zh": "整篇长文从零编写：智商 100 是什么意思？；同一个人再测一次，会差多少？；“准”是什么意思？信度和效度；真有一个总的“聪明”吗？g 因素的争论；为什么人类的智商分数一代比一代高，最近又停了？；智商能提高吗？上学、刷题和补习的作用有多大；智商能预测成绩、工作和收入吗？；大五人格是什么，怎么数出来的？；MBTI 准吗？16 型人格为什么测两次不一样；测验被怎样误用过？公平是什么意思？；前沿：AI 做智商测验说明什么，手机能看出性格吗？（2026）；怎么读一份测评报告？",
+        "en": "Whole essay written from scratch: What does an IQ score of 100 mean?; How accurate is one IQ score? Taking the test twice; What makes a test accurate? Reliability and validity; Is there one general intelligence? The g factor debate; Why did IQ scores rise for a century, and why have some stopped? The Flynn effect; Can you raise your IQ? What schooling, practice and coaching do; Does IQ predict grades, job performance and income?; What are the Big Five personality traits, and where do they come from?; How accurate is the MBTI, and why does your type change?; How have intelligence tests been misused, and what is a fair test?; What happens when AI takes an IQ test? The frontier in 2026; How do you read a test report?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "psychology/individual/what-tests-measure/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

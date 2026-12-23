@@ -48,7 +48,7 @@ predSaved: Your guess is recorded: {p}. See step 4 for the answer.
 
 Step 1 · The model {#s1k .step-kicker i18n=text}
 
-This step asks: why is the same kind of plate sometimes judged right and sometimes wrong? Signal detection theory assumes that each look produces an **evidence strength x** (in a brain or a machine) that fluctuates randomly. Without a signal, x comes from the **noise distribution** (grey, mean 0); with a signal, from the **signal distribution** (cyan, higher mean). Both are normal curves of the same width (<a class="xlink" href="../../../probability/basics/binomial-normal/#step3">→ Binomial & normal, step 3: what the normal curve looks like</a>). The observer sets one line, the **criterion**: if x is beyond it, say “yes”. {#s1e .explain}
+This step asks: why is the same kind of plate sometimes judged right and sometimes wrong? Signal detection theory assumes that each look produces an **evidence strength x** (in a brain or a machine) that fluctuates randomly. Without a signal, x comes from the **noise distribution** (grey, mean 0); with a signal, from the **signal distribution** (cyan, higher mean). Both are normal curves of the same width (<a class="xlink" href="../../../probability/basics/binomial-normal/#step3">→ Binomial & normal, step 3: what the normal curve looks like</a>). The observer sets one line, the **criterion**: if x is beyond it, say “yes”. A personality test that draws a line on a continuous scale has the same trouble: people near the line easily switch sides when tested again; see [[what-tests-measure#ch9|What Do IQ, Big Five and MBTI Tests Actually Measure?, chapter 9]]. {#s1e .explain}
 
 ::: html step1-1
 runTrials: Run 20 more trials

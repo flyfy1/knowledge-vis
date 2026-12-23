@@ -23,6 +23,7 @@ Habits and goal-directed action: do you still act once the outcome is devalued?
 The HPA axis: how cortisol switches itself off
 Innate and adaptive immunity
 Intrinsic and extrinsic motivation
+IQ scores: a rank put on a bell curve
 Life evaluation and experienced well-being: two ways to measure happiness
 Logistic growth · the S-shaped curve
 Reinforcement, punishment and the matching law: behaviour follows its consequences
@@ -65,6 +66,7 @@ The selection coefficient and the chance of fixation
 Striatum and dopamine: how prediction errors stamp in an action
 The tadpole figure: a head with legs
 How long and how often tantrums usually are
+Reliability, validity and the error on one score
 V(D)J recombination: billions of receptors from a few parts
 VO2max: the product of an oxygen chain
 Zero-order elimination of alcohol
@@ -80,6 +82,7 @@ How emotion regulation develops: from the adult to the child
 Epistasis, and traits wrongly blamed on one gene
 Oral absorption, first-pass effect, and bioavailability
 The fitness–fatigue model: why training pays off late
+The g factor: a fact and a debate
 Genetic drift: evolution without selection
 How long a habit takes: the asymptotic curve and where "21 days" came from
 The illusory truth effect: repetition feels like truth
@@ -106,6 +109,7 @@ Low-fat versus low-carb: what the diet trials found
 Dual representation: being one thing and standing for another
 Effect size: how much two distributions overlap
 Executive function: inhibition, working memory, flexibility
+The Flynn effect and its reversal
 Blood glucose as negative feedback
 The goal gradient and the slump in the middle
 Hedonic adaptation: lottery wins, injuries and what we never get used to
@@ -126,6 +130,7 @@ Vocabulary norms, variability and late talkers
 What causes allergies: IgE and mast cells
 Why antibiotics do not work on viruses
 How much attachment predicts
+The Big Five: five continuous scales
 Appraisal: challenge or threat
 The tree of life: did humans evolve from monkeys?
 The Dunning–Kruger effect: how much of the chart is statistics
@@ -169,6 +174,7 @@ Changing a habit: friction, substitution and if-then plans
 The frontier of happiness research (2026)
 Heritability: what it does and does not say
 Insomnia: what guidelines say and when to see a doctor
+The MBTI: cutting scales into types
 Media multitasking and attention: a small link, cause unknown
 The frontier of medical evidence (2026)
 Pharmacology frontier: beyond small-molecule keys (2026)
@@ -194,6 +200,7 @@ The frontier of child language research (2026)
 Prebunking, discernment and AI (2026)
 The frontier of motivation research (2026)
 What a polygenic risk score can and cannot say
+The frontier of psychological testing (2026)
 The frontier of research on children's self-control (2026)
 Why we sleep: known, disputed and open (2026)
 Stress research: what held up, what fell, and the frontier (2026)

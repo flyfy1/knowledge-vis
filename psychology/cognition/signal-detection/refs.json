@@ -3,6 +3,11 @@
  "page": "signal-detection",
  "refs": [
   {
+   "from": "s1e",
+   "to": "what-tests-measure",
+   "anchor": "ch9"
+  },
+  {
    "from": "s2e",
    "to": "why-performance-ratings-go-wrong",
    "anchor": "ch1"
@@ -137,6 +142,15 @@
     {
      "from": "ch5",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "what-tests-measure",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step5"
     }
    ]
   },

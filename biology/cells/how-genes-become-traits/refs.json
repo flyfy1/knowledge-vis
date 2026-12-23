@@ -147,6 +147,15 @@
      "to": "ch7"
     }
    ]
+  },
+  {
+   "from": "what-tests-measure",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch7"
+    }
+   ]
   }
  ],
  "related": [

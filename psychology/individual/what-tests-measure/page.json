@@ -1,6 +1,18 @@
 {
   "slug": "what-tests-measure",
   "kind": "essay",
+  "created": "2026-12-24",
+  "category": "psychology",
+  "subtopic": "individual",
+  "stage": "senior",
+  "status": "live",
+  "path": "psychology/individual/what-tests-measure/",
+  "tags": [
+    { "zh": "心理测量", "en": "Psychometrics" },
+    { "zh": "智力", "en": "Intelligence" },
+    { "zh": "人格", "en": "Personality" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
   "version": "20261224b",

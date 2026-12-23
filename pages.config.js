@@ -168,7 +168,8 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "behaviour", name: { zh: "行为", en: "Behaviour" } },
     { id: "emotion", name: { zh: "情绪与幸福", en: "Emotion & Well-being" } },
     { id: "social", name: { zh: "社会心理", en: "Social Psychology" } },
-    { id: "motivation", name: { zh: "动力", en: "Motivation" } }
+    { id: "motivation", name: { zh: "动力", en: "Motivation" } },
+    { id: "individual", name: { zh: "个体差异", en: "Individual Differences" } }
   ],
   "health": [
     { id: "body", name: { zh: "身体", en: "The Body" } },
@@ -398,6 +399,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-some-things-go-viral",
   "will-anyone-want-it",
   "how-attachment-works",
+  "what-tests-measure",
   "scarcity-moves"
 ];
 
@@ -3247,6 +3249,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "压力对身体和脑有什么影响？肾上腺素几秒就到，皮质醇半小时才到顶；长期压力会改变什么，为什么能控制的压力没那么伤人，哪些著名说法没站住。", en: "What stress does to your body and brain: adrenaline in seconds, cortisol in half an hour, what chronic stress may change, and which famous claims failed." },
     tags: [{ zh: "压力", en: "Stress" }, { zh: "情绪", en: "Emotion" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
     category: "psychology", subtopic: "emotion", stage: "senior", status: "live", path: "psychology/emotion/what-stress-does/", created: "2026-12-22"
+  },
+  {
+    slug: "what-tests-measure",
+    title: { zh: "智商测试和 MBTI 准吗：它们量的到底是什么", en: "What Do IQ, Big Five and MBTI Tests Actually Measure?" },
+    desc: { zh: "智商 100 是什么意思？同一个人重测会差多少？MBTI 准吗，和大五人格有什么区别？从分数怎么来讲起，看测验能预测什么、预测得多弱，以及怎么读一份测评报告。", en: "What an IQ of 100 means, how far a score moves on a retest, how accurate the MBTI is next to the Big Five, what tests predict, and how to read a report." },
+    tags: [{ zh: "心理测量", en: "Psychometrics" }, { zh: "智力", en: "Intelligence" }, { zh: "人格", en: "Personality" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "psychology", subtopic: "individual", stage: "senior", status: "live", path: "psychology/individual/what-tests-measure/", created: "2026-12-24"
   },
   {
     slug: "what-keeps-us-going",

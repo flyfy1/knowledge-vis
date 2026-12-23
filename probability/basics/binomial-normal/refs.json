@@ -8,6 +8,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "s3e",
+   "to": "what-tests-measure",
+   "anchor": "ch1"
+  },
+  {
    "from": "s4e",
    "to": "poisson-process",
    "anchor": "step2"
@@ -144,6 +149,15 @@
    "links": [
     {
      "from": "step1",
+     "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "what-tests-measure",
+   "links": [
+    {
+     "from": "ch1",
      "to": "step3"
     }
    ]

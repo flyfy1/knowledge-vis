@@ -18,6 +18,11 @@
    "anchor": "step0"
   },
   {
+   "from": "ch3.limit",
+   "to": "what-tests-measure",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch4.p2",
    "to": "numbers-lie",
    "anchor": "c1"
@@ -120,6 +125,15 @@
     {
      "from": "ch1",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "what-tests-measure",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch3"
     }
    ]
   },

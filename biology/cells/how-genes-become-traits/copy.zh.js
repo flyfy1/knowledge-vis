@@ -357,6 +357,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.8": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.9": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：<a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch1\">该文第 1 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.10": "<a href=\"../../../psychology/emotion/what-makes-people-happy/\">钱能买到多少快乐</a>：<a href=\"../../../psychology/emotion/what-makes-people-happy/#ch9\">该文第 9 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.11": "<a href=\"../../../psychology/individual/what-tests-measure/\">智商测试和 MBTI 准吗：它们量的到底是什么</a>：<a href=\"../../../psychology/individual/what-tests-measure/#ch10\">该文第 10 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/cell-structure/\">细胞 · 生命的最小单位间</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/regression-correlation/\">回归与相关 · 散点云里拉一条最贴的线</a>"

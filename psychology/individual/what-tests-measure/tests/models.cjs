@@ -94,7 +94,7 @@ ok('every bound number is pinned', Object.keys(B).every(k => want[k] != null));
   const miss = [...app.matchAll(/'((?:ch\d+|u|dg)\.[a-z0-9.]+)'/gi)].map(m => m[1]).filter(k => !k.endsWith('.') && !/^dg\.spear\.c$/.test(k) && Z[k] == null); ok('every literal key exists', miss.length === 0, miss.join());
   for (const [pre, keys] of Object.entries(PJ.dynamicKeys)) for (const k of keys) ok(`dynamic key ${pre}.${k}`, Z[pre + '.' + k] != null);
   const holes = s => (String(s).match(/\{\w+\}/g) || []).sort().join(); const h = zk.filter(k => [...new Set(holes(Z[k]).split(','))].join() !== [...new Set(holes(E[k]).split(','))].join()); ok('same placeholders in both languages', !h.length, h.join());
-  ok('page.json: essay layout, no status while a draft (flip at registration)', PJ.layout === 'essay' && PJ.status == null);
+  ok('page.json: essay layout, page is live', PJ.layout === 'essay' && PJ.status === 'live');
   const REG = JSON.parse(fs.readFileSync(path.join(DIR, 'REGISTRY.json'), 'utf8')), SR = JSON.parse(fs.readFileSync(path.join(ROOT, 'site-registry.json'), 'utf8')), ME = 'what-tests-measure';
   ok('at most 6 concepts plus the frontier', REG.concepts.length <= 7);
   const sq = s => s.normalize('NFKC').toLowerCase().replace(/[\s\-·’'–—]/g, ''), taken = new Map();

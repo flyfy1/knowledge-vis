@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2766 linked page pairs · 1766 covered by an atlas edge · 14 with no concept on one side · **986 to do**.
+2785 linked page pairs · 1774 covered by an atlas edge · 14 with no concept on one side · **997 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -690,6 +690,10 @@ anchor; a link to the page top has no anchor).
 ## 信号检测论 · 分得清，和愿意说“有”，是两回事 / Signal Detection Theory · Telling Apart vs. Willing to Say “Yes” → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
 
 - `signal-detection#step1` → `binomial-normal#step3`: ? → binomial-normal
+
+## 信号检测论 · 分得清，和愿意说“有”，是两回事 / Signal Detection Theory · Telling Apart vs. Willing to Say “Yes” → 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure?
+
+- `signal-detection#step1` → `what-tests-measure#ch9`: ? → mbti-type-cutoffs
 
 ## 信号检测论 · 分得清，和愿意说“有”，是两回事 / Signal Detection Theory · Telling Apart vs. Willing to Say “Yes” → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
 
@@ -1672,6 +1676,10 @@ anchor; a link to the page top has no anchor).
 ## 孩子是怎么学会说话的 / How Children Learn to Talk → 孩子的画为什么是那个样子？ / Why Do Children Draw That Way?
 
 - `how-children-learn-to-talk#ch4` → `why-children-draw-that-way#ch4`: vocabulary-norms-variability → dual-representation-symbols
+
+## 孩子是怎么学会说话的 / How Children Learn to Talk → 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure?
+
+- `how-children-learn-to-talk#ch4` → `what-tests-measure#ch1`: vocabulary-norms-variability → iq-score-norms
 
 ## 孩子是怎么学会说话的 / How Children Learn to Talk → 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides
 
@@ -3953,6 +3961,38 @@ anchor; a link to the page top has no anchor).
 
 - `what-stress-does#ch10` → `what-a-smartwatch-can-measure#ch7`: stress-research-frontier → ?
 
+## 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure? → 信号检测论 · 分得清，和愿意说“有”，是两回事 / Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”
+
+- `what-tests-measure#ch2` → `signal-detection#step5`: test-reliability-validity → ?
+
+## 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure? → 心理与认知 · 注意、记忆与干扰 / Psychology & Cognition · Attention, Memory & Interference
+
+- `what-tests-measure#ch6` → `memory-attention#step0`: ? → working-memory-attention
+
+## 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure? → 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick
+
+- `what-tests-measure#ch6` → `why-we-forget`
+
+## 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure? → 绩效考核为什么常常不准：评分者、强制分布和彼得原理 / Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle
+
+- `what-tests-measure#ch7` → `why-performance-ratings-go-wrong#ch3`: ? → interrater-reliability-ratings
+
+## 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure? → 看不清质量的时候：柠檬市场与保险 / When Buyers Can't See Quality: Lemons and Insurance
+
+- `what-tests-measure#ch7` → `when-buyers-cant-see-quality#ch6`: ? → signaling
+
+## 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure? → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
+
+- `what-tests-measure#ch8` → `why-we-choose-badly#ch7`: big-five-personality → behavioural-replication-record
+
+## 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure? → 基因是怎么决定性状的 / How Genes Become Traits
+
+- `what-tests-measure#ch10` → `how-genes-become-traits#ch7`: ? → heritability
+
+## 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure? → 造出并运行一个最前沿的大语言模型，需要什么 / What It Takes to Build and Run a Frontier Large Language Model
+
+- `what-tests-measure#ch11` → `what-a-frontier-model-takes#ch7`: psychological-testing-frontier → lora-finetuning, benchmark-noise
+
 ## 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From → 钱能买到多少快乐 / How Much Happiness Money Buys
 
 - `what-keeps-us-going#ch5` → `what-makes-people-happy#ch5`: ? → hedonic-adaptation
@@ -4113,6 +4153,10 @@ anchor; a link to the page top has no anchor).
 ## 谈判技巧背后的道理：底线、BATNA 和先开价 / How Negotiation Works: BATNA, First Offers and Fair Splits → 绩效考核为什么常常不准：评分者、强制分布和彼得原理 / Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle
 
 - `how-negotiation-works#ch8` → `why-performance-ratings-go-wrong#ch8`
+
+## 绩效考核为什么常常不准：评分者、强制分布和彼得原理 / Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle → 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure?
+
+- `why-performance-ratings-go-wrong#ch3` → `what-tests-measure#ch7`: interrater-reliability-ratings → ?
 
 ## 绩效考核为什么常常不准：评分者、强制分布和彼得原理 / Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 

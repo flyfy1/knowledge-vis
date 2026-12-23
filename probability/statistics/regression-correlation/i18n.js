@@ -14,7 +14,7 @@ const STR = {
     nav0: "0 相关系数 r",
     s0step: "第 0 步 · ",
     s0k: "一个数描述“多贴”",
-    s0e: "这一步要回答：怎样用一个数说明两个量一起变化得有多整齐？画面里 80 个点，横纵坐标已标准化（以各自平均为中心）。把每个点到平均点的水平偏离与竖直偏离相乘：同向（右上或左下，绿点）乘积为正，反向（红点）为负。<strong>相关系数 r</strong> 就是这些乘积按两个量的波动幅度归一化后的平均，范围 −1 到 +1：+1 是完美正比直线，0 是看不出线性关系，−1 是完美反比。<strong>观察：</strong>拖动设定的相关度 ρ，点云从圆变成斜长条，绿点占多数时 r 为正；样本的 r 与设定的 ρ 不完全相等，点「换一批点」看抽样的波动。这是模拟数据。很弱的相关放到一个人身上能说明多少，见<a href=\"../../../childhood/learning/why-children-draw-that-way/#ch7\">《孩子的画为什么是那个样子？》第 7 章</a>。",
+    s0e: "这一步要回答：怎样用一个数说明两个量一起变化得有多整齐？画面里 80 个点，横纵坐标已标准化（以各自平均为中心）。把每个点到平均点的水平偏离与竖直偏离相乘：同向（右上或左下，绿点）乘积为正，反向（红点）为负。<strong>相关系数 r</strong> 就是这些乘积按两个量的波动幅度归一化后的平均，范围 −1 到 +1：+1 是完美正比直线，0 是看不出线性关系，−1 是完美反比。<strong>观察：</strong>拖动设定的相关度 ρ，点云从圆变成斜长条，绿点占多数时 r 为正；样本的 r 与设定的 ρ 不完全相等，点「换一批点」看抽样的波动。这是模拟数据。很弱的相关放到一个人身上能说明多少，见<a href=\"../../../childhood/learning/why-children-draw-that-way/#ch7\">《孩子的画为什么是那个样子？》第 7 章</a>。同一批人把一份测验做两次，名次有多一致，也用 r 来量，见<a href=\"../../../psychology/individual/what-tests-measure/#ch2\">《智商测试和 MBTI 准吗》第 2 章</a>。",
     s0cv: "散点图：绿点是偏离同向的点，红点是反向的点；虚线是平均位置",
     newPts: "换一批随机点",
     rhoL: "设定的相关度 ρ",
@@ -112,8 +112,9 @@ const STR = {
     "site.bl.12": "<a href=\"../../everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#step5\">本页第 5 步</a>、<a href=\"#step3\">本页第 3 步</a>",
     "site.bl.13": "<a href=\"../../inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：→ <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.14": "<a href=\"../../../psychology/emotion/what-makes-people-happy/\">钱能买到多少快乐</a>：<a href=\"../../../psychology/emotion/what-makes-people-happy/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.15": "<a href=\"../../../psychology/social/what-couples-arguments-predict/\">夫妻吵架能预测离婚吗：研究到底发现了什么</a>：<a href=\"../../../psychology/social/what-couples-arguments-predict/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.16": "<a href=\"../../../society/work/why-performance-ratings-go-wrong/\">绩效考核为什么常常不准：评分者、强制分布和彼得原理</a>：<a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch3\">该文第 3 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch4\">该文第 4 章</a> → <a href=\"#step5\">本页第 5 步</a>"
+    "site.bl.15": "<a href=\"../../../psychology/individual/what-tests-measure/\">智商测试和 MBTI 准吗：它们量的到底是什么</a>：<a href=\"../../../psychology/individual/what-tests-measure/#ch2\">该文第 2 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.16": "<a href=\"../../../psychology/social/what-couples-arguments-predict/\">夫妻吵架能预测离婚吗：研究到底发现了什么</a>：<a href=\"../../../psychology/social/what-couples-arguments-predict/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.17": "<a href=\"../../../society/work/why-performance-ratings-go-wrong/\">绩效考核为什么常常不准：评分者、强制分布和彼得原理</a>：<a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch3\">该文第 3 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch4\">该文第 4 章</a> → <a href=\"#step5\">本页第 5 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -128,7 +129,7 @@ const STR = {
     nav0: "0 Correlation r",
     s0step: "STEP 0 · ",
     s0k: "One number for “how tight”",
-    s0e: "This step asks: how can one number say how neatly two quantities move together? The picture shows 80 points whose coordinates are standardised (centred on their own means). For each point multiply its horizontal deviation by its vertical deviation from the mean point: same direction (upper right or lower left, green) gives a positive product, opposite direction (red) a negative one. The <strong>correlation coefficient r</strong> is the average of these products scaled by how much each quantity varies, from −1 to +1: +1 is a perfect rising line, 0 shows no linear relation, −1 a perfect falling line. <strong>What to do:</strong> drag the set correlation ρ: the cloud turns from a round blob into a slanted streak, and green dots dominate when r is positive; the sample r never equals the set ρ exactly — press “New random points” to see sampling wobble. The data are simulated. For how little a weak correlation says about one person, see <a href=\"../../../childhood/learning/why-children-draw-that-way/#ch7\">Why Do Children Draw That Way?, chapter 7</a>.",
+    s0e: "This step asks: how can one number say how neatly two quantities move together? The picture shows 80 points whose coordinates are standardised (centred on their own means). For each point multiply its horizontal deviation by its vertical deviation from the mean point: same direction (upper right or lower left, green) gives a positive product, opposite direction (red) a negative one. The <strong>correlation coefficient r</strong> is the average of these products scaled by how much each quantity varies, from −1 to +1: +1 is a perfect rising line, 0 shows no linear relation, −1 a perfect falling line. <strong>What to do:</strong> drag the set correlation ρ: the cloud turns from a round blob into a slanted streak, and green dots dominate when r is positive; the sample r never equals the set ρ exactly — press “New random points” to see sampling wobble. The data are simulated. For how little a weak correlation says about one person, see <a href=\"../../../childhood/learning/why-children-draw-that-way/#ch7\">Why Do Children Draw That Way?, chapter 7</a>. When the same people take a test twice, r also measures how well the two rankings agree; see <a href=\"../../../psychology/individual/what-tests-measure/#ch2\">What Do IQ, Big Five and MBTI Tests Actually Measure?, chapter 2</a>.",
     s0cv: "Scatter plot: green points deviate in the same direction, red in opposite ones; dashed lines mark the means",
     newPts: "New random points",
     rhoL: "Set correlation ρ",
@@ -226,8 +227,9 @@ const STR = {
     "site.bl.12": "<a href=\"../../everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#step5\">this page step 5</a>, <a href=\"#step3\">this page step 3</a>",
     "site.bl.13": "<a href=\"../../inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>: → <a href=\"#step1\">this page step 1</a>",
     "site.bl.14": "<a href=\"../../../psychology/emotion/what-makes-people-happy/\">How Much Happiness Money Buys</a>: <a href=\"../../../psychology/emotion/what-makes-people-happy/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.15": "<a href=\"../../../psychology/social/what-couples-arguments-predict/\">Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen</a>: <a href=\"../../../psychology/social/what-couples-arguments-predict/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.16": "<a href=\"../../../society/work/why-performance-ratings-go-wrong/\">Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle</a>: <a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch3\">its chapter 3</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch4\">its chapter 4</a> → <a href=\"#step5\">this page step 5</a>"
+    "site.bl.15": "<a href=\"../../../psychology/individual/what-tests-measure/\">What Do IQ, Big Five and MBTI Tests Actually Measure?</a>: <a href=\"../../../psychology/individual/what-tests-measure/#ch2\">its chapter 2</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.16": "<a href=\"../../../psychology/social/what-couples-arguments-predict/\">Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen</a>: <a href=\"../../../psychology/social/what-couples-arguments-predict/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.17": "<a href=\"../../../society/work/why-performance-ratings-go-wrong/\">Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle</a>: <a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch3\">its chapter 3</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch4\">its chapter 4</a> → <a href=\"#step5\">this page step 5</a>"
   }
 };
 let currentLang = 'en';
