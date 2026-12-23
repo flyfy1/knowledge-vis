@@ -22,7 +22,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="k6">成像规律表</p>
     <h2 data-i18n="h6t">凸透镜成像规律是什么？</h2>
-    <p class="explain" data-i18n-html="x6p1">看物距 u（物体到透镜中心的距离）落在哪一段：<strong>一倍焦距分虚实，二倍焦距分大小</strong>。物体在焦点以外，成倒立的实像；在焦点以内，成正立放大的虚像。物距大于 2f 时像缩小，在 f 和 2f 之间时像放大。</p>
+    <p class="explain" data-i18n-html="x6p1">看物距 u（物体到透镜中心的距离）落在哪一段：<strong>一倍焦距分虚实，二倍焦距分大小</strong>。（焦距 f：平行光穿过透镜后聚成一点，这个焦点到透镜中心的距离。实像：光真的会聚成的像，光屏接得到。虚像：光屏接不到，只有眼睛看得到。）物体在焦点以外，成倒立的实像；在焦点以内，成正立放大的虚像。物距大于 2f 时像缩小，在 f 和 2f 之间时像放大。</p>
     <div class="tbl"><table><thead><tr><th data-i18n="x6t2r0a">物距 u</th><th data-i18n="x6t2r0b">像距 v</th><th data-i18n="x6t2r0c">正倒</th><th data-i18n="x6t2r0d">大小</th><th data-i18n="x6t2r0e">虚实</th><th data-i18n="x6t2r0f">用在哪里</th></tr></thead><tbody>
 <tr><td>u > 2f</td><td>f < v < 2f</td><td data-i18n="x6t2r1c">倒立</td><td data-i18n="x6t2r1d">缩小</td><td data-i18n="x6t2r1e">实像</td><td data-i18n="x6t2r1f">照相机、眼睛</td></tr>
 <tr><td>u = 2f</td><td>v = 2f</td><td data-i18n="x6t2r2c">倒立</td><td data-i18n="x6t2r2d">等大</td><td data-i18n="x6t2r2e">实像</td><td data-i18n="x6t2r2f">测焦距</td></tr>
@@ -31,6 +31,7 @@
 <tr><td>u < f</td><td data-i18n="x6t2r5b">与物同侧</td><td data-i18n="x6t2r5c">正立</td><td data-i18n="x6t2r5d">放大</td><td data-i18n="x6t2r5e">虚像</td><td data-i18n="x6t2r5f">放大镜</td></tr>
 </tbody></table></div>
     <p class="explain" data-i18n-html="x6p3"><strong>例子：</strong>焦距 10 cm 的凸透镜，蜡烛在 30 cm 处。30 > 2 × 10，所以像在另一侧，倒立、缩小，光屏能接住。再把蜡烛移到 15 cm，它落在 10 和 20 之间，像就变成倒立、放大。</p>
+    <p class="explain" data-i18n-html="x6p4"><strong>怎样测焦距：</strong>移动蜡烛和光屏，直到屏上的像和蜡烛一样大。这时蜡烛到透镜的距离就是 2f，除以 2 就是焦距。</p>
   </div>
 </section>
 
@@ -39,7 +40,7 @@
     <p class="step-kicker" data-i18n="k0">焦点</p>
     <h2 data-i18n="h0t">凸透镜的焦点和焦距是什么？</h2>
     <p class="explain" data-i18n-html="x0p1">平行于主光轴的光穿过凸透镜后会聚的那一点叫<strong>焦点</strong>，它到透镜中心的距离叫<strong>焦距 f</strong>（<a class="xlink" href="https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses" rel="noopener">OpenStax</a>）。在晴天让太阳光穿过放大镜，地上最小最亮的光斑到镜片的距离就约等于焦距。别对着眼睛、皮肤和易燃物，光斑会灼伤和点火。</p>
-    <p class="explain" data-i18n-html="s0e">凸透镜是中间厚、边缘薄的透明镜片；光在它的前后两个表面各折射一次（<a href="../reflection-refraction/#step2">反射与折射：光斜着进入水里时怎样拐弯</a>），越靠近边缘的光拐得越多。穿过透镜中心、垂直于镜片的那条线叫<strong>主光轴</strong>，透镜的中心点叫<strong>光心</strong>。平行于主光轴射来的光，穿过透镜后都会聚到主光轴上的同一点，这一点叫<strong>焦点</strong> F；焦点到光心的距离叫<strong>焦距</strong> f。透镜两侧各有一个焦点，离光心一样远。这里把透镜当作很薄的理想透镜，光线离主光轴不远（近轴光线）。</p>
+    <p class="explain" data-i18n-html="s0e">凸透镜是中间厚、边缘薄的透明镜片；光在它的前后两个表面各折射一次（<a href="../reflection-refraction/#step2">反射与折射：光斜着进入水里时怎样拐弯</a>），越靠近边缘的光拐得越多。穿过透镜中心、垂直于镜片的那条线叫<strong>主光轴</strong>，透镜的中心点叫<strong>光心</strong>。焦点记作 F，在主光轴上。透镜两侧各有一个焦点，离光心一样远。这里把透镜当作很薄的理想透镜，光线离主光轴不远（近轴光线）。</p>
     <div class="stage"><canvas id="c0" height="300" role="img" data-i18n-aria="s0t" aria-label="一束平行光穿过凸透镜，会变成什么样？"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-orange"></span><span data-i18n="s0lgIn">射向透镜的光</span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s0lgOut">穿过透镜后的光</span></span><span class="lg"><span class="sw sw-dot"></span><span data-i18n="s0lgHist">之前焦距的焦点位置</span></span></p>
 <div class="controls"><label><span data-i18n="fSlider">焦距 f</span><output id="f0v"></output><input id="f0" data-step="0" type="range" min="6" max="14" step="0.5" value="10"></label></div>
@@ -53,17 +54,17 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="k1">光路图</p>
     <h2 data-i18n="h1t">凸透镜的光路图怎么画？三条特殊光线</h2>
-    <p class="explain" data-i18n-html="x1p1">从物体顶端画出两条特殊光线，它们的交点就是像的顶端；第三条用来检查。平行光过焦点，过光心的光不拐弯，过焦点的光变平行。</p>
-    <p class="explain" data-i18n-html="s1e">物体上一点发出的光穿过透镜后，如果又会聚到一点，那一点就是它的<strong>像</strong>。无数条光里有三条的去向不用算就知道：① <strong>平行于主光轴</strong>的光，穿过后经过<a href="#step0">右焦点 F</a>；② <strong>经过光心</strong>的光，方向不变（透镜中心两面近似平行，相当于薄玻璃片）；③ <strong>经过左焦点</strong>的光，穿过后平行于主光轴（光路倒过来走）。任意两条的交点就是像点；第三条用来验证。图里的数都由透镜公式 1/f = 1/u + 1/v 算出，其中 u 是蜡烛到光心的距离（<strong>物距</strong>），v 是像到光心的距离（<strong>像距</strong>）。</p>
+    <p class="explain" data-i18n-html="x1p1">从物体顶端画出两条特殊光线，它们的交点就是像的顶端；第三条用来检查。</p>
+    <p class="explain" data-i18n-html="s1e">物体上一点发出的光穿过透镜后，如果又会聚到一点，那一点就是它的<strong>像</strong>。无数条光里有三条的去向不用算就知道：① <strong>平行于主光轴</strong>的光，穿过后经过<a href="#step0">右焦点 F</a>；② <strong>经过光心</strong>的光，方向不变（透镜中心两面近似平行，相当于薄玻璃片）；③ <strong>经过左焦点</strong>的光，穿过后平行于主光轴（光路倒过来走）。蜡烛在焦点以内时，穿过透镜的光会散开：把它们往回延长（画虚线），虚线的交点就是虚像的顶端；这时画 ③，要从左焦点向蜡烛顶端连线，延长到透镜，再画成平行。图里的数都由透镜公式 1/f = 1/u + 1/v 算出，其中 u 是蜡烛到光心的距离（<strong>物距</strong>），v 是像到光心的距离（<strong>像距</strong>）。</p>
     <div class="stage"><canvas id="c1" height="320" role="img" data-i18n-aria="s1t" aria-label="蜡烛火焰的一点发出无数条光，怎样只用三条就找到它的像？"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-orange"></span><span data-i18n="s1lg1">① 平行 → 过 F</span></span><span class="lg"><span class="sw sw-green"></span><span data-i18n="s1lg2">② 过光心不拐</span></span><span class="lg"><span class="sw sw-pink"></span><span data-i18n="s1lg3">③ 过左 F → 平行</span></span></p>
 <div class="controls">
-<label><span data-i18n="uSlider">物距 u（蜡烛到光心）</span><output id="u1v"></output><input id="u1" data-step="1" type="range" min="15" max="40" step="0.5" value="25"></label>
+<label><span data-i18n="uSlider">物距 u（蜡烛到光心）</span><output id="u1v"></output><input id="u1" data-step="1" type="range" min="4" max="40" step="0.5" value="25"></label>
 <label><span data-i18n="hSlider">蜡烛高度</span><output id="h1v"></output><input id="h1" data-step="1" type="range" min="1" max="5" step="0.5" value="3"></label>
 </div>
 <div class="checks"><label><input type="checkbox" id="ray1" data-step="1" checked><span data-i18n="ray1">① 平行于主光轴</span></label><label><input type="checkbox" id="ray2" data-step="1" checked><span data-i18n="ray2">② 经过光心</span></label><label><input type="checkbox" id="ray3" data-step="1"><span data-i18n="ray3">③ 经过左焦点</span></label></div>
 <p class="readout" id="r1" aria-live="polite"></p>
-    <p class="hint" data-i18n="s1hint">观察顺序：先只打开 ① 和 ②，看它们在右边交于一点；再打开 ③，它也正好穿过这一点。然后拖物距或蜡烛高度：三条光线一起移动，交点始终是同一个，和读数里公式算出的 (v, 像高) 一致。</p>
+    <p class="hint" data-i18n="s1hint">观察顺序：先只打开 ① 和 ②，看它们在右边交于一点；再打开 ③，它也正好穿过这一点。然后拖物距或蜡烛高度：三条光线一起移动，交点始终是同一个，和读数里公式算出的 (v, 像高) 一致。最后把物距拖到 10 cm 以内：右边的光线散开，虚线在左边相交。</p>
   </div>
 </section>
 
@@ -72,7 +73,7 @@
     <p class="step-kicker" data-i18n="k2">远近变像</p>
     <h2 data-i18n="h2t">蜡烛由远移近，像怎样变化？</h2>
     <p class="explain" data-i18n-html="x2p1">在焦点以外，<strong>物体越近，像越远、越大</strong>；到焦点时像消失在无穷远；进入焦点以内，像跳到同一侧，变成正立的虚像。</p>
-    <p class="explain" data-i18n-html="s2e">像有两种：<strong>实像</strong>是光线真的会聚出来的，在透镜另一侧，倒立；<strong>虚像</strong>是光线穿过后散开，只有把它们反向延长（虚线）才交于一点，在蜡烛同一侧，正立。像高 ÷ 物高叫<strong>放大率</strong> M = −v ÷ u（负号表示倒立）。主光轴上有两个分界点：焦点 F（离光心 f）和二倍焦点 2F（离光心 2f），它们把物距分成三段，图中用不同颜色标出。光路图里淡色的像是你移动蜡烛时留下的，曲线图画出像距 v 随物距 u 的变化。</p>
+    <p class="explain" data-i18n-html="s2e">实像在透镜另一侧，倒立；虚像在蜡烛同一侧，正立。像高 ÷ 物高叫<strong>放大率</strong> M = −v ÷ u（负号表示倒立）。主光轴上有两个分界点：焦点 F（离光心 f）和二倍焦点 2F（离光心 2f），它们把物距分成三段，图中用不同颜色标出。光路图里淡色的像是你移动蜡烛时留下的，曲线图画出像距 v 随物距 u 的变化。</p>
     <div class="stage"><canvas id="c2" height="300" role="img" data-i18n-aria="c2title" aria-label="蜡烛与它的像"></canvas><canvas id="c2b" height="220" role="img" data-i18n-aria="c2btitle" aria-label="像距 v（纵）与物距 u（横），单位 cm" class="gap"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s2lgReal">实像（光线真的会聚）</span></span><span class="lg"><span class="sw sw-dashc"></span><span data-i18n="s2lgVirt">虚像（反向延长线的交点）</span></span><span class="lg"><span class="sw sw-faint"></span><span data-i18n="s2lgGhost">之前留下的像</span></span><span class="lg"><span class="sw sw-white thin"></span><span data-i18n="s2lgCurve">v 随 u 的曲线</span></span></p>
 <div class="controls"><label><span data-i18n="u2Slider">物距 u（f = 10 cm）</span><output id="u2v"></output><input id="u2" data-step="2" type="range" min="2" max="40" step="0.1" value="30"></label></div>
@@ -97,7 +98,7 @@
     <p class="step-kicker" data-i18n="k3">实像与虚像</p>
     <h2 data-i18n="h3t">实像和虚像有什么区别？</h2>
     <p class="explain" data-i18n-html="x3p1"><strong>实像</strong>是光线真的会聚成的，能用光屏接住；<strong>虚像</strong>处没有光会聚，只有眼睛顺着光线往回看才看得到。凸透镜成的实像总是倒立，虚像总是正立。</p>
-    <p class="explain" data-i18n-html="s3e"></p>
+    <p class="explain" data-i18n-html="s3e">在透镜右边放一块白色<strong>光屏</strong>，从蜡烛火焰尖端出发、穿过整个镜面（直径 4 cm）的光会在屏上照出一块光斑。成实像时，屏放在像距处，光斑缩成一个点，屏上出现清晰的倒立烛焰；离得越远，光斑越大，像越糊。虚像处没有光会聚：透镜右边的光一直在散开，屏放在哪里光斑都不会小于镜面，所以接不到像；但眼睛在右边往透镜里看，会把散开的光反向延长，看到一个正立放大的虚像。</p>
     <div class="stage twin"><canvas id="c3" height="300" role="img" data-i18n-aria="c3title" aria-label="光屏截住的光"></canvas><canvas id="c3b" height="300" role="img" data-i18n-aria="c3btitle" aria-label="屏上看到的"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-orange"></span><span data-i18n="s3lgCone">火焰尖端发出、穿过镜面的光</span></span><span class="lg"><span class="sw sw-dashc"></span><span data-i18n="s3lgBack">反向延长线</span></span><span class="lg"><span class="sw sw-white"></span><span data-i18n="s3lgSpot">屏上的光斑</span></span></p>
 <div class="controls"><label><span data-i18n="pSlider">光屏到光心的距离</span><output id="p3v"></output><input id="p3" data-step="3" type="range" min="2" max="60" step="0.5" value="20"></label></div>
@@ -112,7 +113,7 @@
     <p class="step-kicker" data-i18n="k4">三种用法</p>
     <h2 data-i18n="h4t">照相机、投影仪、放大镜用的是哪一段？</h2>
     <p class="explain" data-i18n-html="x4p1">照相机：u > 2f，倒立缩小的实像。投影仪：f < u < 2f，倒立放大的实像。放大镜：u < f，正立放大的虚像。</p>
-    <p class="explain" data-i18n-html="s4e">三种工具的区别只在物体放在哪一段。<strong>照相机</strong>要把大景物缩小成倒立实像落在底片或感光元件上，物体在 2f 以外；<strong>投影仪</strong>要把小小的画片放大成倒立实像投在幕布上，画片在 f 和 2f 之间（所以画片要倒着插）；<strong>放大镜</strong>要让眼睛看到正立放大的像，物体在 f 以内，看到的是虚像。每种工具的焦距和尺寸都是示意数值。</p>
+    <p class="explain" data-i18n-html="s4e">三种工具的区别只在物体放在哪一段。照相机把大景物缩小，落在底片或感光元件上；投影仪把小小的画片放大，投在幕布上，像是倒的，所以画片要倒着插；放大镜的像接不到屏上，要用眼睛看。每种工具的焦距和尺寸都是示意数值。</p>
     <div class="stage"><canvas id="c4" height="300" role="img" data-i18n-aria="s4t" aria-label="照相机、投影仪、放大镜，分别把物体放在哪一段？"></canvas></div>
 <div class="btn-row"><button class="btn toggle" id="dCamera" type="button" data-step="4" data-i18n="dCamera">照相机 f = 5 cm</button><button class="btn toggle" id="dProjector" type="button" data-step="4" data-i18n="dProjector">投影仪 f = 10 cm</button><button class="btn toggle" id="dMagnifier" type="button" data-step="4" data-i18n="dMagnifier">放大镜 f = 10 cm</button></div>
 <div class="controls"><label><span data-i18n="u4Slider">物距 u</span><output id="u4v"></output><input id="u4" data-step="4" type="range" min="12" max="60" step="0.5" value="40"></label></div>
@@ -143,9 +144,9 @@
     <p class="step-kicker" data-i18n="k5">测验与小结</p>
     <h2 data-i18n="h5t">小测验与小结</h2>
     <div class="quiz">
-<p class="quiz-prompt" data-i18n="q1">① 焦距 10 cm 的凸透镜，蜡烛放在 30 cm 处，成什么像？</p><div class="quiz-options"><label><input type="radio" name="q1" value="a"><span data-i18n="q1a">倒立、缩小的实像</span></label><label><input type="radio" name="q1" value="b"><span data-i18n="q1b">倒立、放大的实像</span></label><label><input type="radio" name="q1" value="c"><span data-i18n="q1c">正立、放大的虚像</span></label></div>
-<p class="quiz-prompt" data-i18n="q2">② 同一透镜，把蜡烛从 30 cm 移到 15 cm，像怎样变？</p><div class="quiz-options"><label><input type="radio" name="q2" value="a"><span data-i18n="q2a">变大，并离透镜更远</span></label><label><input type="radio" name="q2" value="b"><span data-i18n="q2b">变小，并离透镜更近</span></label><label><input type="radio" name="q2" value="c"><span data-i18n="q2c">从实像变成虚像</span></label></div>
-<p class="quiz-prompt" data-i18n="q3">③ 用这块透镜当放大镜看 6 cm 处的字，字应该在哪一段？</p><div class="quiz-options"><label><input type="radio" name="q3" value="a"><span data-i18n="q3a">u &gt; 2f</span></label><label><input type="radio" name="q3" value="b"><span data-i18n="q3b">f &lt; u &lt; 2f</span></label><label><input type="radio" name="q3" value="c"><span data-i18n="q3c">u &lt; f</span></label></div>
+<p class="quiz-prompt" data-i18n="q1">① 焦距 8 cm 的凸透镜，蜡烛放在 20 cm 处，成什么像？</p><div class="quiz-options"><label><input type="radio" name="q1" value="a"><span data-i18n="q1a">倒立、缩小的实像</span></label><label><input type="radio" name="q1" value="b"><span data-i18n="q1b">倒立、放大的实像</span></label><label><input type="radio" name="q1" value="c"><span data-i18n="q1c">正立、放大的虚像</span></label></div>
+<p class="quiz-prompt" data-i18n="q2">② 同一透镜，把蜡烛从 20 cm 移到 12 cm，像怎样变？</p><div class="quiz-options"><label><input type="radio" name="q2" value="a"><span data-i18n="q2a">变大，并离透镜更远</span></label><label><input type="radio" name="q2" value="b"><span data-i18n="q2b">变小，并离透镜更近</span></label><label><input type="radio" name="q2" value="c"><span data-i18n="q2c">从实像变成虚像</span></label></div>
+<p class="quiz-prompt" data-i18n="q3">③ 用这块透镜把倒立、放大的像投到墙上，物体应放在哪一段？</p><div class="quiz-options"><label><input type="radio" name="q3" value="a"><span data-i18n="q3a">u &gt; 2f</span></label><label><input type="radio" name="q3" value="b"><span data-i18n="q3b">f &lt; u &lt; 2f</span></label><label><input type="radio" name="q3" value="c"><span data-i18n="q3c">u &lt; f</span></label></div>
 <button class="btn" id="checkQuiz" type="button" data-step="5" data-i18n="check">检查答案</button>
 <div class="quiz-feedback" id="quizFeedback" aria-live="polite"></div>
 </div>
@@ -167,9 +168,9 @@ u &gt; 2f 缩小实像 · f &lt; u &lt; 2f 放大实像 · u &lt; f 放大虚像
       <li data-i18n-html="site.bl.1"><a href="../../../arts/visual/how-perspective-works/">一张平的画，为什么看着有远近？</a>：<a href="../../../arts/visual/how-perspective-works/#ch6">该文第 6 章</a> → <a href="#step2">本页第 2 步</a></li>
       <li data-i18n-html="site.bl.2"><a href="../../../earth/astronomy/gravitational-lensing/">引力透镜 · 宇宙里的凸透镜</a>：<a href="../../../earth/astronomy/gravitational-lensing/#step7">该课第 7 步</a> → <a href="#step0">本页第 0 步</a>；<a href="../../../earth/astronomy/gravitational-lensing/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
       <li data-i18n-html="site.bl.3"><a href="../../modern/photoelectric-effect/">光电效应 · 光是一份一份的</a>：<a href="../../modern/photoelectric-effect/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
-      <li data-i18n-html="site.bl.4"><a href="../eye-vision/">眼睛与眼镜 · 为什么近视要戴凹透镜</a>：<a href="../eye-vision/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../eye-vision/">近视为什么戴凹透镜？近视、远视、老花的原理与度数</a>：<a href="../eye-vision/#step0">该课第 0 步</a> → <a href="#step0">本页第 0 步</a>；<a href="../eye-vision/#step1">该课第 1 步</a> → <a href="#step2">本页第 2 步</a>；<a href="../eye-vision/#step8">该课第 8 步</a> → <a href="#step3">本页第 3 步</a>；<a href="../eye-vision/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a>、<a href="#step2">本页第 2 步</a></li>
       <li data-i18n-html="site.bl.5"><a href="../pinhole-camera/">小孔成像 · 一个孔的相机</a>：<a href="../pinhole-camera/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.6"><a href="../reflection-refraction/">光的反射与折射：区别、定律和算例</a>：<a href="../reflection-refraction/#step6">该课第 6 步</a> → <a href="#step0">本页第 0 步</a>；<a href="../reflection-refraction/#step4">该课第 4 步</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../reflection-refraction/">光的反射与折射：区别、定律和算例</a>：<a href="../reflection-refraction/#step6">该课第 6 步</a> → <a href="#step0">本页第 0 步</a>、<a href="#step2">本页第 2 步</a></li>
       <li data-i18n-html="site.bl.7"><a href="../../../tech/semiconductors/why-chips-are-hard/">芯片为什么越来越难做</a>：<a href="../../../tech/semiconductors/why-chips-are-hard/#ch12">该文第 12 章</a></li>
     </ul>
   </div>

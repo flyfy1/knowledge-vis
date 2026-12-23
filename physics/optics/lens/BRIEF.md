@@ -44,3 +44,15 @@ Owner's decision: one edition per topic. The edition written in November by clau
 New: a direct answer with a table of the five cases (each checked against the model), three worked examples and dioptres, questions.
 Anchors 0 to 5 unchanged; 6 table, 7 questions, 8 formula. Shown in the order 6, 0, 1, 2, 8, 3, 4, 7, 5.
 Sources opened: OpenStax University Physics 3, 2.4; Wikipedia: Thin lens.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with the earlier lesson at this address (0c43b0a30) and the retired edition.
+
+| Loss or fault | Now |
+|---|---|
+| Virtual image in the ray diagram | restored: the candle can come inside the focus; dashed extensions cross at the virtual image |
+| Measuring the focal length | restored after the table |
+| Quiz used the numbers of the figures | another lens (f = 8 cm) |
+| Lens diameter was missing in step 3 | filled in: 4 cm |
+| f, real and virtual used before their explanation; repeated definitions | explained in the opening; repeats cut |

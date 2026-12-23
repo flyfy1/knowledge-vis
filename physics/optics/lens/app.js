@@ -13,7 +13,6 @@ const reduceMotion = () => window.matchMedia && window.matchMedia('(prefers-redu
 const num = id => Number($(id).value);
 
 // Static placeholders inside explanatory text (computed, never typed in).
-window.PAGE_PARAMS = { D: M.APERTURE };
 
 // heightFor (optional): CSS height as a function of CSS width, so narrow screens keep the scene large and
 // do not waste space. Otherwise the authored height attribute is used once.
@@ -233,23 +232,25 @@ function draw1() {
     if (!on[i] || !r) return;
     const tip = [V.X(-u), V.Y(h)], hit = [V.X(0), V.Y(r.y0)];
     line(ctx, tip, hit, RAYC[i], 2); L.seg(tip, hit);
-    const [a, b] = afterLens(ctx, V, r, RAYC[i]); L.seg(a, b);
+    const [a, b] = afterLens(ctx, V, r, RAYC[i], { back: im.type === 'virtual' }); L.seg(a, b);
+    if (i === 2 && u < f) line(ctx, [V.X(-f), V.Y(0)], tip, RAYC[i], 1.2, [3, 4]); // the line ③ is drawn along starts at the near focus
   });
   ctx.restore();
-  const imgBox = candle(ctx, V, im.v, im.M * h, C.cyan);
-  L.block(...objBox); L.block(...imgBox);
-  const ix = V.X(im.v), iy = V.Y(im.M * h);
-  ctx.save(); ctx.strokeStyle = C.text; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(ix, iy, 7, 0, 7); ctx.stroke(); ctx.restore();
-  L.block(ix - 8, iy - 8, ix + 8, iy + 8);
+  L.block(...objBox);
+  const seen = im.v !== null && im.v > V.x0 && im.v < V.x1 && Math.abs(im.M * h) < 11, imgBox = seen ? candle(ctx, V, im.v, im.M * h, C.cyan, { dashed: im.type === 'virtual' }) : null, ix = seen ? V.X(im.v) : 0, iy = seen ? V.Y(im.M * h) : 0;
+  if (seen) L.block(...imgBox);
+  if (seen) { ctx.save(); ctx.strokeStyle = C.text; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(ix, iy, 7, 0, 7); ctx.stroke(); ctx.restore();
+  L.block(ix - 8, iy - 8, ix + 8, iy + 8); }
   lensLabels(L, V, f);
   L.put(t('lbObj'), [[objBox[0] - 18, V.Y(h / 2)], [objBox[2] + 20, V.Y(h / 2)], [V.X(-u), objBox[1] - 10]], C.orange);
-  L.put(t('lbImg'), [[imgBox[2] + 18, V.Y(im.M * h / 2)], [imgBox[0] - 18, V.Y(im.M * h / 2)], [ix, iy + 18], [ix + 26, iy]], C.cyan);
-  const names = ['①', '②', '③'], act = [0, 1, 2].filter(i => on[i] && R3[i]), meets = [];
+  if (seen) L.put(t(im.type === 'virtual' ? 'lbVirt' : 'lbImg'), [[imgBox[2] + 18, V.Y(im.M * h / 2)], [imgBox[0] - (im.type === 'virtual' ? 34 : 18), V.Y(im.M * h / 2)], [ix, iy + (im.type === 'virtual' ? -18 : 18)], [ix + 26, iy]], C.cyan);
+  else if (im.type === 'virtual') L.put(t('offPic'), [[V.P.l + 130, V.P.t + 8], [V.P.l + 130, V.P.t + 26]], C.cyan);
+  const names = ['①', '②', '③'], gone = im.type === 'infinity', act = [0, 1, 2].filter(i => on[i] && R3[i]), meets = [];
   for (let a = 0; a < act.length; a++) for (let b = a + 1; b < act.length; b++) {
-    const p = M.meet(R3[act[a]], R3[act[b]]); meets.push(t('s1meet', { a: names[act[a]], b: names[act[b]], x: fmt(p.x, 2), y: fmt(p.y, 2) }));
+    const p = gone ? null : M.meet(R3[act[a]], R3[act[b]]); if (p) meets.push(t(im.type === 'virtual' ? 's1meetV' : 's1meet', { a: names[act[a]], b: names[act[b]], x: fmt(p.x, 2), y: fmt(p.y, 2) }));
   }
   const ms = act.length === 0 ? t('s1none') : act.length === 1 ? t('s1one') : meets.join(lang() === 'zh' ? '；' : '; ');
-  $('r1').textContent = t('s1readout', { v: fmt(im.v, 2), hi: fmt(im.M * h, 2), meets: ms });
+  $('r1').textContent = gone ? t('s1inf') : t('s1readout', { v: fmt(im.v, 2), hi: fmt(im.M * h, 2), meets: ms });
 }
 
 /* ---------- step 2: near and far ---------- */
