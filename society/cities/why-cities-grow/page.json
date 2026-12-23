@@ -1,0 +1,23 @@
+{
+  "slug": "why-cities-grow",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224a",
+  "provenanceNote": {
+    "zh": "由 Claude 于 2026-12-24 写成。数字对照联合国、各国统计机构和论文写作；部分论文只读了摘要，逐条见 BRIEF.md。",
+    "en": "Written by Claude on 2026-12-24. Figures were written against the United Nations, national statistical offices and the papers themselves; some papers were read only as abstracts, itemised in BRIEF.md."
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "dynamicKeys": {
+    "u": ["people", "all", "none", "nolimit", "min", "cars", "nojam", "g10", "g100", "g1000"],
+    "ch2.say": ["thin", "mid", "thick"],
+    "ch2.cv": ["you", "best", "tol"],
+    "ch4.say": ["total", "person"],
+    "ch5.say": ["start", "early", "floor", "free"],
+    "ch7.say": ["off", "worse", "better", "idle"],
+    "ch8.say": ["base", "lanes", "toll", "both"],
+    "ch9.say": ["jam", "slowly", "calm"],
+    "ch9.btn": ["pause", "play"]
+  }
+}

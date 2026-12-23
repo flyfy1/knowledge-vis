@@ -1,0 +1,168 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-cities-grow",
+ "refs": [
+  {
+   "from": "ch2.p1",
+   "to": "why-farming-began",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "why-a-few-firms-win",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch5.p1",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch5.p6",
+   "to": "how-small-choices-become-big-patterns",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch5.p6",
+   "to": "why-the-rich-get-richer",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "why-housing-costs-so-much",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "how-small-choices-become-big-patterns",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "why-housing-costs-so-much",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch7.p6",
+   "to": "prisoners-dilemma",
+   "anchor": null
+  },
+  {
+   "from": "ch8.p1",
+   "to": "externalities",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "supply-demand",
+   "anchor": null
+  },
+  {
+   "from": "ch9.p8",
+   "to": "why-projects-run-late",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch10.p1",
+   "to": "why-fewer-babies",
+   "anchor": null
+  },
+  {
+   "from": "ch10.p2",
+   "to": "what-the-black-death-changed",
+   "anchor": "ch6"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "why-a-few-firms-win",
+  "how-we-know-what-causes-what",
+  "why-farming-began",
+  "numbers-lie",
+  "why-a-few-words-do-most-of-the-work",
+  "how-small-choices-become-big-patterns",
+  "random-walks",
+  "prisoners-dilemma",
+  "supply-demand",
+  "externalities",
+  "where-taxes-fall",
+  "why-projects-run-late",
+  "why-housing-costs-so-much",
+  "why-fewer-babies"
+ ],
+ "bindings": [
+  "ch2.p10",
+  "ch2.p100",
+  "ch3.lo",
+  "ch3.hi",
+  "ch3.fix",
+  "ch3.sp",
+  "ch3.sp7",
+  "ch3.ten",
+  "ch3.ten7",
+  "ch4.b",
+  "ch4.pc",
+  "ch4.r2",
+  "ch4.r2pc",
+  "ch4.lo",
+  "ch4.hi",
+  "ch4.b500",
+  "ch4.b3m",
+  "ch4.cilo",
+  "ch4.cihi",
+  "ch4.b3lo",
+  "ch4.b3hi",
+  "ch5.ny",
+  "ch5.half",
+  "ch5.third",
+  "ch5.la",
+  "ch5.chi",
+  "ch5.z50",
+  "ch5.z387",
+  "ch5.raw135",
+  "ch5.z135",
+  "ch5.e50",
+  "ch5.e135",
+  "ch5.e387",
+  "ch5.step",
+  "ch5.lim",
+  "ch5.lo",
+  "ch5.hi",
+  "ch5.mean",
+  "ch6.day",
+  "ch7.a",
+  "ch7.b",
+  "ch7.lo",
+  "ch7.hi",
+  "ch8.b",
+  "ch8.p",
+  "ch8.t3",
+  "ch8.lost",
+  "ch8.dv",
+  "ch8.t2",
+  "ch9.w",
+  "ch9.fast",
+  "ch9.n",
+  "ch9.at",
+  "ch9.even",
+  "ch9.f20",
+  "ch9.f22",
+  "ch9.v25",
+  "ch9.v28",
+  "ch9.v34",
+  "ch8.g1",
+  "ch8.g2",
+  "ch10.metro",
+  "ch10.drop"
+ ]
+}
