@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1700,
-    "edges": 2980,
+    "nodes": 1706,
+    "edges": 2990,
     "trails": 14,
     "questions": 124,
-    "fragments": 346
+    "fragments": 347
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -10067,6 +10067,111 @@
       "page": "electrochemistry",
       "taughtBy": [
         "electrochemistry"
+      ]
+    },
+    {
+      "concept": "golden-ratio",
+      "page": "real-number-line",
+      "taughtBy": [
+        "real-number-line"
+      ]
+    },
+    {
+      "concept": "golden-ratio",
+      "page": "parabola",
+      "taughtBy": [
+        "parabola"
+      ]
+    },
+    {
+      "concept": "golden-ratio",
+      "page": "polygon-angles",
+      "taughtBy": [
+        "polygon-angles"
+      ]
+    },
+    {
+      "concept": "fibonacci-ratio-limit",
+      "page": "sequences-series",
+      "taughtBy": [
+        "sequences-series"
+      ]
+    },
+    {
+      "concept": "fibonacci-ratio-limit",
+      "page": "patterns-sequences",
+      "taughtBy": [
+        "patterns-sequences"
+      ]
+    },
+    {
+      "concept": "phyllotaxis-golden-angle",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "phyllotaxis-golden-angle",
+      "page": "symmetry-rotation",
+      "taughtBy": [
+        "symmetry"
+      ]
+    },
+    {
+      "concept": "logarithmic-spiral-nautilus",
+      "page": "similarity-scaling",
+      "taughtBy": [
+        "similarity-scaling"
+      ]
+    },
+    {
+      "concept": "golden-ratio-myths",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "golden-ratio-myths",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "phyllotaxis-open-questions",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
       ]
     },
     {
@@ -20138,16 +20243,16 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3702823,
+  "sizeBytes": 3714495,
   "questionsBytes": 173006,
-  "combinedBytes": 3875829,
-  "indexBytes": 68241,
+  "combinedBytes": 3887501,
+  "indexBytes": 68455,
   "chunkBytes": {
-    "math.nodes": 66945,
-    "math.edges": 207781,
+    "math.nodes": 72088,
+    "math.edges": 212443,
     "math.questions": 36438,
     "waves.nodes": 80533,
-    "waves.edges": 170385,
+    "waves.edges": 170884,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
     "circuits.edges": 90862,
@@ -20156,7 +20261,7 @@
     "systems.edges": 130665,
     "systems.questions": 21577,
     "measurement.nodes": 61837,
-    "measurement.edges": 218675,
+    "measurement.edges": 219129,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 98094,
@@ -20171,13 +20276,13 @@
     "computing.edges": 486342,
     "computing.questions": 2766,
     "society.nodes": 343575,
-    "society.edges": 498539,
+    "society.edges": 499026,
     "society.questions": 3743,
     "tech.nodes": 64372,
     "tech.edges": 118222,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh.math": 2684,
+    "titles.zh.math": 3036,
     "titles.zh.waves": 3150,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 1843,
@@ -20188,7 +20293,7 @@
     "titles.zh.computing": 24823,
     "titles.zh.society": 14701,
     "titles.zh.tech": 3134,
-    "titles.en.math": 3191,
+    "titles.en.math": 3582,
     "titles.en.waves": 3826,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2272,
@@ -20201,7 +20306,7 @@
     "titles.en.tech": 3710
   },
   "titleBytes": {
-    "titles.zh.math": 2684,
+    "titles.zh.math": 3036,
     "titles.zh.waves": 3150,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 1843,
@@ -20212,7 +20317,7 @@
     "titles.zh.computing": 24823,
     "titles.zh.society": 14701,
     "titles.zh.tech": 3134,
-    "titles.en.math": 3191,
+    "titles.en.math": 3582,
     "titles.en.waves": 3826,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2272,
@@ -20228,5 +20333,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 95696
+  "upfrontBytes": 95910
 }

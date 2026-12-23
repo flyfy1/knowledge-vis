@@ -43,6 +43,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch8.p2",
+   "to": "how-perspective-works",
+   "anchor": null
+  },
+  {
    "from": "ch8.p9",
    "to": "numbers-lie",
    "anchor": "c4"
@@ -53,17 +58,67 @@
    "anchor": "ch7"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-notes-sound-good-together",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "sequences-series",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "real-number-line",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "polygon-angles",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "numbers-lie",
+   "links": [
+    {
+     "from": null,
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-small-choices-become-big-patterns",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
  "related": [
-  "real-number-line",
   "parabola",
-  "polygon-angles",
-  "sequences-series",
   "patterns-sequences",
-  "how-small-choices-become-big-patterns",
   "symmetry-rotation",
   "similarity-scaling",
-  "numbers-lie",
   "why-we-choose-badly"
  ],
  "bindings": [

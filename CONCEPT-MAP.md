@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1700 个概念 · 2980 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1706 个概念 · 2990 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2746,6 +2746,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 导数与瞬时变化率 / Derivatives & instantaneous rates | ../math/calculus/derivative/#step2 | derivative#step2 |
 | 指数与对数 / Exponents & logarithms | ../math/algebra/exponents-logarithms/#step2 | exponents-logarithms#step2 |
 | 期望 / Expected value | ../probability/basics/expected-value/#step1 | expected-value#step1 |
+| 黄金分割比：全长比长截等于长截比短截 / The golden ratio: whole to longer as longer to shorter | ../math/arithmetic/is-the-golden-ratio-real/#ch1 | is-the-golden-ratio-real |
 | 和弦功能与终止式 / Chord function & cadences | ../math/applied/music-theory/#step2 | music-theory#step2 |
 | 定积分与有符号累加 / Definite integral & signed accumulation | ../math/calculus/integral/#step2 | integral#step2 |
 | 同分异构体 / Isomers | ../chemistry/matter/isomers/#step1 | isomers#step1 |
@@ -2753,6 +2754,11 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 音程与频率比 / Musical intervals & frequency ratios | ../math/applied/music-theory/#step0 | music-theory#step0 |
 | 元素周期律 / Periodic trends | ../chemistry/matter/periodic-trends/#step2 | periodic-trends#step2 |
 | 数列与求和 / Sequences & Series | ../math/algebra/sequences-series/#step1 | sequences-series#step1 |
+| 斐波那契数列：相邻两项的比走向黄金分割 / Fibonacci sequence: ratios of neighbours approach the golden ratio | ../math/arithmetic/is-the-golden-ratio-real/#ch3 | is-the-golden-ratio-real |
+| 叶序与黄金角：向日葵的螺旋为什么是 34 和 55 / Phyllotaxis and the golden angle: why sunflowers show 34 and 55 spirals | ../math/arithmetic/is-the-golden-ratio-real/#ch5 | is-the-golden-ratio-real |
+| 对数螺旋与鹦鹉螺：不是黄金螺旋 / The logarithmic spiral and the nautilus: not a golden spiral | ../math/arithmetic/is-the-golden-ratio-real/#ch7 | is-the-golden-ratio-real |
+| 黄金分割的传说：帕特农、金字塔、脸和审美 / Golden ratio myths: Parthenon, pyramids, faces and beauty | ../math/arithmetic/is-the-golden-ratio-real/#ch8 | is-the-golden-ratio-real |
+| 前沿：花盘怎样长出斐波那契数，这种排列有多古老 / Frontier: how flower heads make Fibonacci numbers, and how old the pattern is | ../math/arithmetic/is-the-golden-ratio-real/#ch10 | is-the-golden-ratio-real |
 | 凸函数：局部最低就是全局最低 / Convex functions: a local minimum is the global one | ../math/calculus/the-best-under-constraints/#ch1 | the-best-under-constraints |
 | 行列式 · 有符号的面积倍率 / The determinant · a signed area scale factor | ../math/linear-algebra/linear-transform/#step2 | linear-transform#step2 |
 | 特征向量 / Eigenvectors | ../math/linear-algebra/eigenvectors/#step1 | eigenvectors#step1 |
@@ -4467,7 +4473,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-375 个页面拥有 1697 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+376 个页面拥有 1703 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -8354,6 +8360,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 字频与覆盖率：几千个字覆盖一本书 / Character frequency and coverage: a few thousand characters cover a book | `language/writing/how-chinese-characters-work/#ch7` |
 | 拼音输入法与 Unicode：猜字和统一编号 / Pinyin input and Unicode: guessing characters, numbering them once | `language/writing/how-chinese-characters-work/#ch9` |
 | 前沿：释读甲骨文、收齐罕用字、书写在变 / Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting | `language/writing/how-chinese-characters-work/#ch10` |
+
+### 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth
+
+`math/arithmetic/is-the-golden-ratio-real/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 黄金分割比：全长比长截等于长截比短截 / The golden ratio: whole to longer as longer to shorter | `math/arithmetic/is-the-golden-ratio-real/#ch1` |
+| 斐波那契数列：相邻两项的比走向黄金分割 / Fibonacci sequence: ratios of neighbours approach the golden ratio | `math/arithmetic/is-the-golden-ratio-real/#ch3` |
+| 叶序与黄金角：向日葵的螺旋为什么是 34 和 55 / Phyllotaxis and the golden angle: why sunflowers show 34 and 55 spirals | `math/arithmetic/is-the-golden-ratio-real/#ch5` |
+| 对数螺旋与鹦鹉螺：不是黄金螺旋 / The logarithmic spiral and the nautilus: not a golden spiral | `math/arithmetic/is-the-golden-ratio-real/#ch7` |
+| 黄金分割的传说：帕特农、金字塔、脸和审美 / Golden ratio myths: Parthenon, pyramids, faces and beauty | `math/arithmetic/is-the-golden-ratio-real/#ch8` |
+| 前沿：花盘怎样长出斐波那契数，这种排列有多古老 / Frontier: how flower heads make Fibonacci numbers, and how old the pattern is | `math/arithmetic/is-the-golden-ratio-real/#ch10` |
 
 ### 有限制的时候，怎么找到最好的 / The Best You Can Do Under Constraints
 

@@ -145,7 +145,7 @@ s5step: "STEP 5 · "
 s5k: WRAP-UP
 :::
 
-This step answers: how do we tell what kind of number √n is? If n is a perfect square (1, 4, 9, 16 …), √n is a whole number; otherwise √n is always irrational (not a fraction). Enter n: the page computes the decimal expansion of √n and places it on the number line. {#s5e .explain}
+This step answers: how do we tell what kind of number √n is? If n is a perfect square (1, 4, 9, 16 …), √n is a whole number; otherwise √n is always irrational (not a fraction). Enter n: the page computes the decimal expansion of √n and places it on the number line. The golden ratio is irrational too, and the hardest number to approximate with fractions; see [[is-the-golden-ratio-real#ch2|Golden Ratio and Fibonacci Sequence in Nature, chapter 2]]. {#s5e .explain}
 
 ::: html step5-2
 s5cv: Where √n sits on the number line

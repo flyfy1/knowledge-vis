@@ -1,8 +1,24 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "polygon-angles",
- "refs": [],
- "backlinks": [],
+ "refs": [
+  {
+   "from": "s5e",
+   "to": "is-the-golden-ratio-real",
+   "anchor": "ch4"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "is-the-golden-ratio-real",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step2"
+    }
+   ]
+  }
+ ],
  "related": [],
  "bindings": []
 }

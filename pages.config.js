@@ -374,6 +374,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-strangers-cooperate",
   "how-the-keju-selected-officials",
   "how-search-engines-rank-pages",
+  "is-the-golden-ratio-real",
   "scarcity-moves"
 ];
 
@@ -3028,6 +3029,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "汉字不是图画，也不是直接表达意思的“表意文字”：它一个字记一个音节、通常也是一个语素，大多数字是“形旁加声旁”的形声字。这篇从世界上的三类文字讲起：六书和它的毛病、声旁还有多准、部首管什么、甲骨文到楷书的隶变、1950–60 年代的简化、几千个字怎样覆盖一本书、一个字带多少比特、拼音输入法怎样猜字、Unicode 怎样给汉字编号，六个可以动手的模型，最后核对流行说法，再教你认一个没见过的字。", en: "Chinese characters are not pictures, and they are not an \"ideographic\" script that writes ideas directly: each character writes one syllable, usually one morpheme, and most characters pair a meaning component with a sound component. Starting from the three kinds of writing in the world, this essay covers the six categories and their flaws, how well the sound component still works, what radicals do, the change from oracle bones to standard script, the simplification of the 1950s and 60s, how a few thousand characters cover a book, how many bits a character carries, how pinyin input guesses characters and how Unicode numbers them, with six hands-on models, ending with a check of popular claims and a method for reading a character you have never seen." },
     tags: [{ zh: "汉字", en: "Chinese Characters" }, { zh: "文字系统", en: "Writing Systems" }, { zh: "语言统计", en: "Language Statistics" }, { zh: "长文", en: "Long-form Essay" }],
     category: "language", subtopic: "writing", stage: "senior", status: "live", path: "language/writing/how-chinese-characters-work/", created: "2026-12-10"
+  },
+  {
+    slug: "is-the-golden-ratio-real",
+    title: { zh: "黄金分割和斐波那契数列：哪些是真的，哪些是传说", en: "Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth" },
+    desc: { zh: "黄金分割比例约 1.618，怎么算出来的？它和斐波那契数列是什么关系？向日葵里真有它，鹦鹉螺、帕特农神庙和“完美脸型”多半没有。逐条看证据，自己动手量。", en: "The golden ratio, about 1.618: how to calculate it, how the Fibonacci sequence leads to it, and what holds up in sunflowers, shells, temples and faces." },
+    tags: [{ zh: "黄金分割", en: "Golden Ratio" }, { zh: "斐波那契数列", en: "Fibonacci Sequence" }, { zh: "自然中的数学", en: "Mathematics in Nature" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "math", subtopic: "arithmetic", stage: "senior", status: "live", path: "math/arithmetic/is-the-golden-ratio-real/", created: "2026-12-23"
   },
   {
     slug: "the-best-under-constraints",

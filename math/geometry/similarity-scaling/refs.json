@@ -56,6 +56,15 @@
    ]
   },
   {
+   "from": "is-the-golden-ratio-real",
+   "links": [
+    {
+     "from": null,
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "solid-geometry",
    "links": [
     {

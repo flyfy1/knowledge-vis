@@ -5238,6 +5238,21 @@
       "path": "computing/software/how-search-engines-rank-pages/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "is-the-golden-ratio-real": {
+      "developer": "Claude Code",
+      "edition": "claude-code-is-the-golden-ratio-real-20261223",
+      "kind": "original",
+      "sourceRevision": "f38afd322becfff6664812586074b6ce11d94e42",
+      "previousSourceRevision": "f38afd322becfff6664812586074b6ce11d94e42",
+      "scope": {
+        "zh": "整篇长文从零编写：黄金分割比例是多少，怎么算出来的？；黄金分割为什么是无理数？它有多“无理”？；斐波那契数列的规律，为什么会通向黄金分割？；五边形里为什么也有黄金分割？；斐波那契数列在自然界里真的存在吗？先数向日葵；植物不会算数，怎么找到 137.5°？；鹦鹉螺壳是黄金螺旋吗？；帕特农神庙和金字塔里有黄金分割吗？；黄金矩形真的更好看吗？脸也有黄金比例吗？；设计里谁真的用了黄金分割？还有什么没弄清楚？；看到“黄金比例”的说法，怎么自己检验？",
+        "en": "Whole essay written from scratch: What is the golden ratio, and how do you calculate it?; Why is the golden ratio irrational, and how irrational is it?; Fibonacci sequence and golden ratio: why does one lead to the other?; Why is there a golden ratio in the pentagon?; Is the Fibonacci sequence really in nature? Start by counting sunflowers; How does a plant find 137.5° without doing arithmetic?; Is the nautilus shell a golden spiral?; Is the golden ratio in the Parthenon and the pyramids?; Are golden rectangles really more beautiful? And golden ratio faces?; Who really uses the golden ratio in design, and what is still unknown?; How can you check a golden ratio claim yourself?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "math/arithmetic/is-the-golden-ratio-real/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

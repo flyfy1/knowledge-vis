@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "sequences-series",
- "refs": [],
+ "refs": [
+  {
+   "from": "s5e",
+   "to": "is-the-golden-ratio-real",
+   "anchor": "ch3"
+  }
+ ],
  "backlinks": [
   {
    "from": "compound-interest",
@@ -13,6 +19,15 @@
     {
      "from": "step6",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "is-the-golden-ratio-real",
+   "links": [
+    {
+     "from": "ch3",
+     "to": null
     }
    ]
   }

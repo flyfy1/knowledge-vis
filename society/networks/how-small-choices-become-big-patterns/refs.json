@@ -18,6 +18,11 @@
    "anchor": "step0"
   },
   {
+   "from": "ch1.limit",
+   "to": "is-the-golden-ratio-real",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch2.p5",
    "to": "logistic-growth",
    "anchor": "step2"
@@ -190,6 +195,15 @@
     {
      "from": "ch5",
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "is-the-golden-ratio-real",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch1"
     }
    ]
   },

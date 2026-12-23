@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2423 linked page pairs · 1530 covered by an atlas edge · 14 with no concept on one side · **879 to do**.
+2440 linked page pairs · 1543 covered by an atlas edge · 14 with no concept on one side · **883 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -3287,6 +3287,22 @@ anchor; a link to the page top has no anchor).
 ## 汉字是怎么造出来、又怎么被认出来的 / How Chinese Characters Are Built and Read → 聊天 AI 是怎么“写”出一句话的 / How a Chatbot Writes a Sentence
 
 - `how-chinese-characters-work#ch8` → `how-a-chatbot-writes#ch2`: ? → next-token-bigram
+
+## 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth → 抛物线 · 投篮的弧线 / Parabolas · The Arc of a Shot
+
+- `is-the-golden-ratio-real#ch1` → `parabola#step2`: golden-ratio → parabola
+
+## 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth → 找规律 · 不画也能报出第 100 个 / Patterns · Name the 100th Without Drawing It
+
+- `is-the-golden-ratio-real#ch3` → `patterns-sequences#step4`: fibonacci-ratio-limit → ?
+
+## 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth → 一张平的画，为什么看着有远近？ / How Does Perspective Work?
+
+- `is-the-golden-ratio-real#ch8` → `how-perspective-works`: golden-ratio-myths → ?
+
+## 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
+
+- `is-the-golden-ratio-real#ch9` → `why-we-choose-badly#ch7`: ? → behavioural-replication-record
 
 ## 有限制的时候，怎么找到最好的 / The Best You Can Do Under Constraints → 回归与相关 · 散点云里拉一条最贴的线 / Regression & Correlation · The Best Line Through a Cloud
 

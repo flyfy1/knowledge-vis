@@ -394,5 +394,9 @@
   "chaos-threebody": {
     "zh": ["蝴蝶效应"],
     "en": ["butterfly effect"]
+  },
+  "real-number-line": {
+    "zh": ["无理数", "实数"],
+    "en": ["irrational number", "irrational numbers", "real numbers"]
   }
 }

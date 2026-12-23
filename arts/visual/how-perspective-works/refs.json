@@ -59,6 +59,15 @@
    ]
   },
   {
+   "from": "is-the-golden-ratio-real",
+   "links": [
+    {
+     "from": "ch8",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "similarity-scaling",
    "links": [
     {

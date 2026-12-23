@@ -1345,6 +1345,15 @@ chapters.push(
   ['语义搜索', 'semantic search', SEEK + '#ch6'],
   ['零点击搜索', 'AI Overviews', SEEK + '#ch10'],
 );
+// is-the-golden-ratio-real (2026-12-23, math/arithmetic).
+const PHI = 'math/arithmetic/is-the-golden-ratio-real/';
+chapters.push(
+  ['黄金分割', 'golden section', PHI + '#ch1'],
+  ['斐波那契数列', 'Fibonacci sequence', PHI + '#ch3'],
+  ['黄金角', 'golden angle', PHI + '#ch5'],
+  ['鹦鹉螺', 'golden spiral', PHI + '#ch7'],
+  ['帕特农神庙黄金分割', 'golden ratio in architecture', PHI + '#ch8'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
