@@ -1,0 +1,266 @@
+{
+  "slug": "how-rocks-form",
+  "path": "earth/geo/how-rocks-form/",
+  "category": "earth",
+  "subtopic": "geo",
+  "stage": "senior",
+  "title": {
+    "zh": "三大类岩石是怎么形成的，又怎么知道它几岁",
+    "en": "The Rock Cycle: Three Types of Rock and How We Know Their Age"
+  },
+  "desc": {
+    "zh": "岩浆岩、沉积岩、变质岩各是怎么来的，花岗岩和玄武岩有什么区别，岩石循环为什么不是一个圈，又怎么用铀和铅算出石头的年龄。配六个能动手的模型。",
+    "en": "How igneous, sedimentary and metamorphic rocks form, why the rock cycle is not a circle, and how uranium and lead tell us how old a rock is."
+  },
+  "tags": [
+    {
+      "zh": "岩石",
+      "en": "Rocks"
+    },
+    {
+      "zh": "地质年代",
+      "en": "Geological time"
+    },
+    {
+      "zh": "同位素测年",
+      "en": "Radiometric dating"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "three-rock-types",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "三大类岩石",
+        "en": "The three types of rock"
+      },
+      "desc": {
+        "zh": "岩石按来历分三类：岩浆冷却成的岩浆岩，碎屑堆积粘结成的沉积岩，已有岩石受热受压重新结晶成的变质岩。",
+        "en": "Rocks are sorted by origin: igneous from cooled melt, sedimentary from packed and cemented fragments, metamorphic from older rock changed by heat and pressure."
+      },
+      "aliases": {
+        "zh": [
+          "岩浆岩",
+          "火成岩",
+          "沉积岩",
+          "变质岩",
+          "三大岩类",
+          "岩石是怎么形成的",
+          "石头是怎么形成的",
+          "岩石的分类"
+        ],
+        "en": [
+          "types of rocks",
+          "igneous rock",
+          "sedimentary rock",
+          "metamorphic rock",
+          "how do rocks form",
+          "three types of rocks"
+        ]
+      },
+      "relatedPages": [
+        "why-atoms-stick-together",
+        "plate-tectonics"
+      ]
+    },
+    {
+      "id": "cooling-rate-crystal-size",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "冷却快慢与晶体大小",
+        "en": "Cooling rate and crystal size"
+      },
+      "desc": {
+        "zh": "岩浆凉得慢，晶体少而大；凉得快，晶体多而小；太快就成玻璃。凝固时间随厚度的平方增长。",
+        "en": "Slow cooling gives few large crystals, fast cooling many small ones, very fast cooling glass. The time to freeze grows with the square of the thickness."
+      },
+      "aliases": {
+        "zh": [
+          "花岗岩和玄武岩的区别",
+          "花岗岩",
+          "玄武岩",
+          "黑曜岩",
+          "岩浆冷却",
+          "晶体为什么有大有小"
+        ],
+        "en": [
+          "granite vs basalt",
+          "granite",
+          "basalt",
+          "how are igneous rocks formed",
+          "obsidian",
+          "grain size of igneous rock",
+          "gabbro"
+        ]
+      },
+      "relatedPages": [
+        "why-atoms-stick-together",
+        "density"
+      ]
+    },
+    {
+      "id": "rock-cycle-paths",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "岩石循环的多条路径",
+        "en": "Paths through the rock cycle"
+      },
+      "desc": {
+        "zh": "岩石循环不是固定顺序的圆圈：每种岩石都有几个去向，可以抄近路、走回头路或停留几十亿年。",
+        "en": "The rock cycle has no fixed order. Each kind of rock has several ways out and can take short cuts, turn back or stay put for billions of years."
+      },
+      "aliases": {
+        "zh": [
+          "岩石循环",
+          "岩石圈物质循环",
+          "岩石循环示意图",
+          "地壳物质循环"
+        ],
+        "en": [
+          "rock cycle",
+          "rock cycle diagram",
+          "rock cycle steps",
+          "how does the rock cycle work"
+        ]
+      },
+      "relatedPages": [
+        "plate-tectonics",
+        "carbon-cycle",
+        "water-cycle"
+      ]
+    },
+    {
+      "id": "stratigraphy-relative-age",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "地层与相对年龄",
+        "en": "Rock layers and relative age"
+      },
+      "desc": {
+        "zh": "上面的层更新，切过别人的更新，被包住的更老。这几条规矩能排出先后，但给不出年数。",
+        "en": "Higher layers are younger, what cuts is younger, what is enclosed is older. These rules give an order but no number of years."
+      },
+      "aliases": {
+        "zh": [
+          "地层",
+          "地层层序律",
+          "叠覆律",
+          "不整合面",
+          "怎么看哪层岩石更老",
+          "相对年代"
+        ],
+        "en": [
+          "relative dating",
+          "law of superposition",
+          "unconformity",
+          "cross-cutting relationships",
+          "which rock layer is oldest",
+          "stratigraphy"
+        ]
+      },
+      "relatedPages": [
+        "contour-lines",
+        "plate-tectonics"
+      ]
+    },
+    {
+      "id": "radiometric-dating-uranium-lead",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "铀铅法测年",
+        "en": "Uranium–lead dating"
+      },
+      "desc": {
+        "zh": "锆石生长时收铀不收铅，由铅与铀的比值算年龄；两条衰变链互相核对，漏铅也能从偏差里看出来。",
+        "en": "Zircon takes in uranium but not lead as it grows, so their ratio gives its age. Two decay chains check each other and reveal lost lead."
+      },
+      "aliases": {
+        "zh": [
+          "怎么知道岩石的年龄",
+          "同位素测年",
+          "铀铅法",
+          "锆石",
+          "放射性测年",
+          "岩石的年龄怎么测"
+        ],
+        "en": [
+          "radiometric dating",
+          "uranium-lead dating",
+          "zircon",
+          "how do we know the age of rocks",
+          "how are rocks dated",
+          "concordia diagram",
+          "isotope dating"
+        ]
+      },
+      "relatedPages": [
+        "how-a-reactor-stays-critical",
+        "exponents-logarithms"
+      ]
+    },
+    {
+      "id": "geological-time-scale",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "地质年代表",
+        "en": "The geological time scale"
+      },
+      "desc": {
+        "zh": "化石把各地同一时期的层对起来，火山灰里的锆石给出年数，合起来就是地质年代表。",
+        "en": "Fossils match layers of the same time from place to place, and zircon in volcanic ash supplies the years. Together they make the time scale."
+      },
+      "aliases": {
+        "zh": [
+          "地质年代",
+          "地质年代表",
+          "恐龙灭绝是怎么测出来的",
+          "二叠纪大灭绝",
+          "化石的年龄怎么知道"
+        ],
+        "en": [
+          "geologic time scale",
+          "geological time",
+          "how do we know when dinosaurs died out",
+          "how are fossils dated",
+          "end-Permian extinction",
+          "index fossils"
+        ]
+      },
+      "relatedPages": [
+        "natural-selection"
+      ]
+    },
+    {
+      "id": "geochronology-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "测年前沿（2026）",
+        "en": "The frontier of dating rocks (2026)"
+      },
+      "desc": {
+        "zh": "最老岩石之争、铅的扩散、两种钟的校准、火星样品和二氧化碳成石。",
+        "en": "The dispute over the oldest rock, diffusion of lead, matching different clocks, samples from Mars, and turning carbon dioxide into stone."
+      },
+      "aliases": {
+        "zh": [
+          "地球上最老的石头",
+          "最古老的岩石",
+          "火星岩石的年龄"
+        ],
+        "en": [
+          "oldest rock on Earth",
+          "oldest rocks",
+          "age of Mars rocks",
+          "carbon mineralization in basalt"
+        ]
+      },
+      "relatedPages": [
+        "carbon-cycle"
+      ]
+    }
+  ]
+}

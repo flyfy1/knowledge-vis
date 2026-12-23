@@ -1,0 +1,114 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-rocks-form",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "plate-tectonics",
+   "anchor": "step0"
+  },
+  {
+   "from": "hero.note",
+   "to": "exponents-logarithms",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch1.p1",
+   "to": "why-atoms-stick-together",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "density",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "water-cycle",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "carbon-cycle",
+   "anchor": null
+  },
+  {
+   "from": "ch5.limit",
+   "to": "plate-tectonics",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch6.p5",
+   "to": "seismic-waves",
+   "anchor": null
+  },
+  {
+   "from": "ch7.p4",
+   "to": "contour-lines",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch8.p1",
+   "to": "how-a-reactor-stays-critical",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch9.p5",
+   "to": "natural-selection",
+   "anchor": "step2"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "why-atoms-stick-together",
+  "plate-tectonics",
+  "density",
+  "carbon-cycle",
+  "water-cycle",
+  "contour-lines",
+  "how-a-reactor-stays-critical",
+  "exponents-logarithms",
+  "natural-selection"
+ ],
+ "bindings": [
+  "ch2.d130",
+  "ch2.alae",
+  "ch2.iki",
+  "ch2.i67",
+  "ch2.i75",
+  "ch2.i79",
+  "ch2.iki110",
+  "ch2.iki135",
+  "ch2.alset",
+  "ch2.w79",
+  "ch2.wet",
+  "ch3.s1",
+  "ch3.s100",
+  "ch3.s10",
+  "ch3.n10",
+  "ch3.x",
+  "ch3.y1",
+  "ch3.y2",
+  "ch4.strip",
+  "ch5.t10",
+  "ch5.p10",
+  "ch5.atm",
+  "ch5.t15",
+  "ch5.back",
+  "ch6.book",
+  "ch6.half",
+  "ch6.dbl",
+  "ch7.hard",
+  "ch7.all",
+  "ch8.ex",
+  "ch8.r235",
+  "ch8.a238",
+  "ch8.a235",
+  "ch8.up",
+  "ch9.b25",
+  "ch9.b28",
+  "ch9.gap",
+  "ch9.cam",
+  "ch9.kpg"
+ ]
+}
