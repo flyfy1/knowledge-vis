@@ -1,0 +1,74 @@
+{
+  "slug": "why-probability-fools-us",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "births.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261223a",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；历史和心理学的说法在写作时对照过公开来源，清单见 BRIEF.md，其中几篇只读到摘要；概率由页面代码精确算出，并在测试里用枚举和另写的模拟重算过。2026-12-23 由另一个 Claude Code（claude-opus-5-6）会话独立评审并修改；评审者也是 AI。",
+    "en": "Written by Claude Code (claude-opus-5-6). Historical and psychological claims were checked against published sources while writing, listed in BRIEF.md; for several only the abstract was read. Probabilities are computed exactly by the page’s code and recomputed in tests by enumeration and separately written simulations. Independently reviewed and revised on 2026-12-23 by a separate Claude Code (claude-opus-5-6) session; the reviewer is also an AI."
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "dynamicKeys": {
+    "u": [
+      "pct",
+      "ppl"
+    ],
+    "ch1.say": [
+      "pick",
+      "offer",
+      "won",
+      "lost"
+    ],
+    "ch2.c": [
+      "car",
+      "open",
+      "none"
+    ],
+    "ch2.f": [
+      "stay",
+      "swap",
+      "shown",
+      "nooffer",
+      "other"
+    ],
+    "ch2.say": [
+      "knows",
+      "door",
+      "forgets",
+      "trap",
+      "kind",
+      "void"
+    ],
+    "ch5.say": [
+      "ask",
+      "askk",
+      "meet",
+      "elder"
+    ],
+    "ch8.say": [
+      "rare",
+      "some",
+      "daily"
+    ],
+    "ch9.say": [
+      "few",
+      "smooth",
+      "usual",
+      "long"
+    ]
+  }
+}

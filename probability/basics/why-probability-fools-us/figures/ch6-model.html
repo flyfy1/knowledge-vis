@@ -1,0 +1,22 @@
+<figure class="lab" id="lab4">
+  <h3 data-i18n="ch6.model.title"></h3>
+  <p class="how" data-i18n="ch6.model.how"></p>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch6.ctl.n"></span><input type="range" id="c6N" min="2" max="80" step="1" value="23"><output id="c6No" for="c6N"></output></label>
+    <div class="seg" role="radiogroup" data-i18n-aria="ch6.ctl.days">
+      <label><input type="radio" name="c6d" value="equal" checked><span data-i18n="ch6.d.equal"></span></label>
+      <label><input type="radio" name="c6d" value="all"><span data-i18n="ch6.d.all"></span></label>
+      <label><input type="radio" name="c6d" value="y2014"><span data-i18n="ch6.d.y2014"></span></label>
+    </div>
+  </div>
+  <canvas class="cv" id="c6Cv" role="img" data-i18n-aria="ch6.cv.aria"></canvas>
+  <canvas class="cv strip" id="c6Room" role="img" data-i18n-aria="ch6.cv.room"></canvas>
+  <div class="btns"><button type="button" class="btn" id="c6Draw" data-i18n="ch6.btn.draw"></button><button type="button" class="btn" id="c6Run" data-i18n="ch6.btn.run"></button></div>
+  <div class="read">
+    <div><span data-i18n="ch6.read.pairs"></span><b id="c6Pairs" class="n"></b></div>
+    <div><span data-i18n="ch6.read.same"></span><b id="c6Same" class="g"></b></div>
+    <div><span data-i18n="ch6.read.mine"></span><b id="c6Mine" class="c"></b></div>
+    <div><span data-i18n="ch6.read.sim"></span><b id="c6Sim" class="v"></b></div>
+  </div>
+  <p class="say" id="c6Say" aria-live="polite"></p>
+</figure>
