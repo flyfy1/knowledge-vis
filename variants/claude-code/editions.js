@@ -161,11 +161,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "circle-angles",
-  "original": "circle-angles",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "complex-numbers",
   "original": "complex-numbers",
   "model": "claude-opus-5-5"
