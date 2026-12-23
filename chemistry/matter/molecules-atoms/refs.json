@@ -13,6 +13,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "s4result",
+   "to": "mass-conservation",
+   "anchor": "step0"
+  },
+  {
    "from": "s6b",
    "to": "isomers",
    "anchor": "step0"
@@ -45,6 +50,15 @@
     {
      "from": "step6",
      "to": "step4"
+    }
+   ]
+  },
+  {
+   "from": "isomers",
+   "links": [
+    {
+     "from": "step0",
+     "to": "step0"
     }
    ]
   },
