@@ -1,0 +1,237 @@
+{
+  "slug": "what-killed-the-dinosaurs",
+  "path": "biology/ecology/what-killed-the-dinosaurs/",
+  "category": "biology",
+  "subtopic": "ecology",
+  "stage": "senior",
+  "title": {
+    "zh": "恐龙是怎么灭绝的：小行星、火山和五次大灭绝",
+    "en": "What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions"
+  },
+  "desc": {
+    "zh": "6600 万年前一颗小行星撞上墨西哥，天黑了几个月到两年，食物网从底层垮掉。证据是怎么找到的，火山占多大份，谁活了下来，五次大灭绝怎么比，今天算不算第六次。配六个能动手的模型。",
+    "en": "An asteroid hit Mexico 66 million years ago, the sky went dark and food webs failed. How we know, what volcanoes did, and whether a sixth extinction has begun."
+  },
+  "tags": [
+    {
+      "zh": "恐龙",
+      "en": "Dinosaurs"
+    },
+    {
+      "zh": "大灭绝",
+      "en": "Mass extinction"
+    },
+    {
+      "zh": "小行星",
+      "en": "Asteroids"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "signor-lipps-effect",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "西格诺尔–利普斯效应",
+        "en": "The Signor–Lipps effect"
+      },
+      "desc": {
+        "zh": "化石越少，最后一块化石离真正的灭绝越远，所以突然的灭绝在岩石里看起来像是慢慢发生的。",
+        "en": "The rarer the fossils, the further the last one lies from the real end, so a sudden extinction looks gradual in the rock."
+      },
+      "aliases": {
+        "zh": [
+          "Signor-Lipps 效应",
+          "化石记录不完整",
+          "最后的化石"
+        ],
+        "en": [
+          "Signor-Lipps effect explained",
+          "incomplete fossil record",
+          "last appearance of a fossil"
+        ]
+      },
+      "relatedPages": [
+        "poisson-process",
+        "how-rocks-form"
+      ]
+    },
+    {
+      "id": "iridium-layer",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "铱层与小行星撞击说",
+        "en": "The iridium layer and the impact hypothesis"
+      },
+      "desc": {
+        "zh": "全球同一层黏土里铱多得反常，1980 年由此推出一颗约 10 公里的小行星。",
+        "en": "One clay layer holds far too much iridium worldwide; in 1980 that led to the idea of an asteroid about 10 km wide."
+      },
+      "aliases": {
+        "zh": [
+          "铱层",
+          "铱异常",
+          "小行星撞击说",
+          "恐龙灭绝的证据"
+        ],
+        "en": [
+          "iridium layer",
+          "iridium anomaly",
+          "Alvarez hypothesis",
+          "K-Pg boundary clay"
+        ]
+      },
+      "relatedPages": [
+        "how-rocks-form",
+        "how-the-solar-system-formed"
+      ]
+    },
+    {
+      "id": "chicxulub-impact",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "希克苏鲁伯陨石坑",
+        "en": "The Chicxulub crater"
+      },
+      "desc": {
+        "zh": "墨西哥尤卡坦地下一个约 180 到 200 公里宽的坑，6600 万年前由一颗十几公里大的小行星砸出。",
+        "en": "A crater some 180 to 200 km wide under Yucatán, Mexico, dug 66 million years ago by an asteroid ten-odd kilometres across."
+      },
+      "aliases": {
+        "zh": [
+          "希克苏鲁伯",
+          "恐龙灭绝的陨石坑",
+          "恐龙是怎么灭绝的",
+          "小行星撞地球"
+        ],
+        "en": [
+          "Chicxulub",
+          "what killed the dinosaurs",
+          "asteroid that killed the dinosaurs",
+          "dinosaur extinction asteroid"
+        ]
+      },
+      "relatedPages": [
+        "mechanical-energy",
+        "how-the-solar-system-formed"
+      ]
+    },
+    {
+      "id": "impact-winter",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "撞击冬天",
+        "en": "Impact winter"
+      },
+      "desc": {
+        "zh": "烟灰、硫和细尘在高空挡住阳光，天黑几个月到两年，气温骤降，食物网从底层断掉。",
+        "en": "Soot, sulphur and dust high in the air block the Sun; months or years of dark and cold cut the food web off at its base."
+      },
+      "aliases": {
+        "zh": [
+          "撞击之后的冬天",
+          "撞击冬季",
+          "恐龙灭绝后的黑暗"
+        ],
+        "en": [
+          "asteroid winter",
+          "impact winter darkness",
+          "sunlight blocked by dust"
+        ]
+      },
+      "relatedPages": [
+        "why-the-planet-warms",
+        "food-web"
+      ]
+    },
+    {
+      "id": "five-mass-extinctions",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "五次生物大灭绝",
+        "en": "The five mass extinctions"
+      },
+      "desc": {
+        "zh": "奥陶纪末、泥盆纪后期、二叠纪末、三叠纪末、白垩纪末；种的损失是从属的损失倒推的。",
+        "en": "End-Ordovician, late Devonian, end-Permian, end-Triassic and end-Cretaceous; losses of species are worked out from losses of genera."
+      },
+      "aliases": {
+        "zh": [
+          "五次大灭绝",
+          "生物大灭绝",
+          "大灭绝",
+          "集群灭绝"
+        ],
+        "en": [
+          "mass extinctions",
+          "big five mass extinctions",
+          "mass extinction events",
+          "worst mass extinction"
+        ]
+      },
+      "relatedPages": [
+        "carbon-cycle",
+        "how-rocks-form"
+      ]
+    },
+    {
+      "id": "background-extinction-rate",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "背景灭绝率与第六次大灭绝",
+        "en": "Background extinction rate and the sixth extinction"
+      },
+      "desc": {
+        "zh": "平时每百万种每年约灭绝 0.1 到 2 种；今天的速度高出几十倍以上，总量还远不到四分之三。",
+        "en": "In ordinary times about 0.1 to 2 species per million go each year; today is tens of times faster or more, but the total is far from three quarters."
+      },
+      "aliases": {
+        "zh": [
+          "第六次大灭绝",
+          "背景灭绝率",
+          "物种灭绝速度"
+        ],
+        "en": [
+          "sixth mass extinction",
+          "background extinction rate",
+          "extinctions per million species-years"
+        ]
+      },
+      "relatedPages": [
+        "food-web",
+        "how-evolution-works"
+      ]
+    },
+    {
+      "id": "dinosaur-extinction-frontier",
+      "anchor": "#ch11",
+      "title": {
+        "zh": "恐龙灭绝：还没有答案的（2026）",
+        "en": "Dinosaur extinction: open questions (2026)"
+      },
+      "desc": {
+        "zh": "硫、烟灰、细尘谁为主，天黑了多久，德干火山占几分，恐龙是否早已衰落。",
+        "en": "Whether sulphur, soot or dust did most, how long the dark lasted, what the Deccan volcanoes added, and whether dinosaurs were already in decline."
+      },
+      "aliases": {
+        "zh": [
+          "德干火山",
+          "恐龙灭绝前在衰落吗",
+          "恐龙灭绝的未解之谜"
+        ],
+        "en": [
+          "Deccan Traps",
+          "were dinosaurs in decline",
+          "volcanoes or asteroid dinosaurs"
+        ]
+      },
+      "relatedPages": [
+        "how-rocks-form",
+        "why-the-planet-warms"
+      ]
+    }
+  ]
+}

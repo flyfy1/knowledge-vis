@@ -1,0 +1,102 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-killed-the-dinosaurs",
+ "refs": [
+  {
+   "from": "ch1.p1",
+   "to": "how-evolution-works",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "how-rocks-form",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "poisson-process",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "how-rocks-form",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "how-the-solar-system-formed",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "mechanical-energy",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch6.p5",
+   "to": "why-the-planet-warms",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "energy-pyramid",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "food-web",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch11.p3",
+   "to": "momentum-collision",
+   "anchor": "step2"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "poisson-process",
+  "how-rocks-form",
+  "how-the-solar-system-formed",
+  "mechanical-energy",
+  "why-the-planet-warms",
+  "food-web",
+  "carbon-cycle",
+  "how-evolution-works"
+ ],
+ "bindings": [
+  "ch2.miss",
+  "ch2.gap",
+  "ch3.mass",
+  "ch3.d",
+  "ch4.d180",
+  "ch4.d200",
+  "ch4.ir55",
+  "ch4.irall",
+  "ch4.slow1",
+  "ch4.slow2",
+  "ch4.fast1",
+  "ch4.fast2",
+  "ch4.c17",
+  "ch4.sun",
+  "ch5.quake",
+  "ch6.land",
+  "ch6.sea",
+  "ch6.d5",
+  "ch6.d10",
+  "ch7.k",
+  "ch7.h",
+  "ch7.w",
+  "ch9.g",
+  "ch9.s4",
+  "ch9.s8",
+  "ch9.fam",
+  "ch10.exp",
+  "ch10.ratio",
+  "ch10.ratio2",
+  "ch10.t",
+  "ch11.bare",
+  "ch11.bare2",
+  "ch11.need"
+ ]
+}
