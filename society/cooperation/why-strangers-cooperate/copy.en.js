@@ -351,7 +351,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.cat": "Society & Collective Choice",
   "site.crumb.sub": "Cooperation and Rules",
   "site.bl.title": "Linked from",
-  "site.bl.1": "<a href=\"../../../demos/scarcity-moves/\">Scarcity Moves</a>: <a href=\"../../../demos/scarcity-moves/#ch6\">its chapter 6</a> → <a href=\"#ch6\">this page chapter 6</a>, <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.1": "<a href=\"../../../demos/scarcity-moves/\">Scarcity Moves</a>: <a href=\"../../../demos/scarcity-moves/#c6\">its chapter 6</a> → <a href=\"#ch6\">this page chapter 6</a>, <a href=\"#ch8\">this page chapter 8</a>",
   "site.bl.2": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">When Buyers Can't See Quality: Lemons and Insurance</a>: <a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch6\">its chapter 6</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.3": "<a href=\"../../../math/applied/externalities/\">Externalities and Pigouvian Taxes · Who Pays the Bill</a>: <a href=\"../../../math/applied/externalities/#step4\">its step 4</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.bl.4": "<a href=\"../../../math/applied/prisoners-dilemma/\">The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives</a>: <a href=\"../../../math/applied/prisoners-dilemma/#step5\">its step 5</a> → <a href=\"#ch3\">this page chapter 3</a>, <a href=\"#ch4\">this page chapter 4</a>",

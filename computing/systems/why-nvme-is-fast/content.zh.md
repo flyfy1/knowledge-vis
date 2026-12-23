@@ -7,7 +7,7 @@ lang: zh
 ::: strings
 doc.title: NVMe 为什么这么快 · 一篇可以动手的长文
 doc.desc: 同样是闪存颗粒，为什么换上 NVMe 协议和 PCIe 通道就能快出好几倍？八个交互模型带你从延迟拆解、总线宽度、64K 并行队列、环形门铃、NAND 多通道、写放大与 Trim、轮询与中断，一路走到 PCIe 6.0 与 GPUDirect 前沿。
-nav.back: ← 知识索引
+nav.back: ← 知识图谱
 :::
 
 ::: prose hero
@@ -390,7 +390,7 @@ ch8.say: 加载 {size} GB 模型权重：采用 <em>{path}</em> 时有效带宽�
 ::: prose footer
 **模型与数据来源：**各章模型由本页独立实现并经节点测试逐数校验。总线编码与协议参考 NVM Express Base Specification 2.0 / 2.1、PCI-SIG PCIe 4.0/5.0/6.0 规范；队列竞争与中断/轮询模型参考 Linux blk-mq / io_uring (IOPOLL) 与 SPDK 架构原理；NAND 延迟与写放大参考标准 FTL/GC 稳态模型；前沿量产数据来自 Micron (2026-02) 与 Samsung (2026-07) 公开产品规格。 {#footer.sources}
 
-**站内延伸阅读：** <a href="../why-compute-waits-for-memory/#ch4">为什么计算一直在等内存 · 利特尔法则与内存墙</a> · <a href="../switches-that-compute/#ch7">一堆开关是怎么学会算数的 · 时钟与流水线节拍</a> · <a href="../../../">返回知识索引</a> {#footer.related}
+**站内延伸阅读：** <a href="../why-compute-waits-for-memory/#ch4">为什么计算一直在等内存 · 利特尔法则与内存墙</a> · <a href="../switches-that-compute/#ch7">一堆开关是怎么学会算数的 · 时钟与流水线节拍</a> · <a href="../../../">返回知识图谱</a> {#footer.related}
 :::
 
 ::: strings
