@@ -1,0 +1,100 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-couples-arguments-predict",
+ "refs": [
+  {
+   "from": "ch2.p2",
+   "to": "regression-correlation",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "overfitting",
+   "anchor": null
+  },
+  {
+   "from": "ch4.p4",
+   "to": "bayes-diagnostics",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "numbers-lie",
+   "anchor": "c6"
+  },
+  {
+   "from": "ch6.p5",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "why-we-choose-badly",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch10.p4",
+   "to": "prisoners-dilemma",
+   "anchor": "step3"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "overfitting",
+  "bayes-diagnostics",
+  "numbers-lie",
+  "regression-correlation",
+  "how-we-know-what-causes-what",
+  "prisoners-dilemma"
+ ],
+ "bindings": [
+  "hs.a",
+  "hs.b",
+  "hs.none",
+  "hs.pa",
+  "hs.pb",
+  "hs.flag",
+  "ch3.r2",
+  "ch3.old",
+  "ch3.new",
+  "ch3.old40",
+  "ch3.new40",
+  "ch3.old300",
+  "ch3.sa",
+  "ch3.sb",
+  "ch3.spa",
+  "ch3.spb",
+  "ch4.ppv",
+  "ch4.tp",
+  "ch4.fp",
+  "ch4.none",
+  "ch4.ppv8",
+  "ch4.ppvN",
+  "ch3.s5a",
+  "ch3.s5b",
+  "ch5.new",
+  "ch5.ppv",
+  "ch5.aware",
+  "ch6.lh",
+  "ch6.ls",
+  "ch6.ph",
+  "ch6.ps",
+  "ch6.miss",
+  "ch6.th",
+  "ch6.ts",
+  "ch7.a",
+  "ch7.b",
+  "ch7.all",
+  "ch7.pure",
+  "ch7.none",
+  "ch7.other",
+  "ch7.both",
+  "ch9.beats",
+  "ch9.beats7"
+ ]
+}
