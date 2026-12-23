@@ -9,8 +9,8 @@ stage: University
 langLabel: Language
 navLabel: Step navigation
 foot: Built with Claude Sonnet via Mini Claude Code · 由 Claude Sonnet（Mini Claude Code）构建
-pageTitle: Gravitational Lensing · A Cosmic Convex Lens
-tagline: A massive object bends spacetime and passing light follows: a distant source is magnified, split into two images, even smeared into a ring.
+pageTitle: Gravitational Lensing · When Gravity Bends Light
+tagline: A massive object bends the light that passes it. Move the source, the lens and the mass, and read off what we would see.
 docTitle: "Gravitational Lens: How Gravity Bends and Magnifies Light"
 :::
 
@@ -29,7 +29,7 @@ A **gravitational lens** is a massive object, such as a star, a galaxy or a clus
 
 How much does light grazing the Sun’s edge bend? {#s0h .sub tag=h3 i18n=text}
 
-<b>This step answers: how does mass bend light and by how much?</b> General relativity gives the deflection α = 4GM/(c²b), where b is the closest distance of the ray from the mass. For the Sun (M = 1 M☉) at the limb (b = R☉) α ≈ 1.75 arcseconds, twice what you get from Newtonian gravity alone. The angle is proportional to mass and inversely proportional to distance. The drawing exaggerates the angle so it is visible; the readout gives the true angle in arcseconds. The eclipse expeditions of 1919 put these two values to the test; see [[how-science-decides#ch4|What Is Falsifiability?, chapter 4]]. {#s0e .explain}
+<b>This step answers: how does mass bend light and by how much?</b> General relativity gives the deflection α = 4GM/(c²b), where b is the closest distance of the ray from the mass. For the Sun (M = 1 M☉) at the limb (b = R☉) α ≈ 1.75 arcseconds, twice what you get from Newtonian gravity alone. The angle is proportional to mass and inversely proportional to distance. The drawing exaggerates the angle so it is visible; the readout gives the true angle in arcseconds. {#s0e .explain}
 
 ::: html step0-2
 s0cv: A light ray passing a mass and being deflected (angle exaggerated)
@@ -48,11 +48,24 @@ s1step: "Step 1 · "
 s1k: The lens equation and two images
 :::
 
-<b>This step answers: why do we see two images?</b> In units of the Einstein radius θ<sub>E</sub>, the source position β and an image position θ satisfy β = θ − 1/θ, which gives two images θ<sub>±</sub> = (β ± √(β² + 4))/2: one on the same side as the source and farther out, one on the opposite side and closer to the lens. When the source is exactly on the line (β = 0) the two images merge into a ring, the Einstein ring. Drag β. {#s1e .explain}
+<b>This step answers: why do we see two images?</b> At the lens the light turns by the angle α of step 0. For small angles the geometry gives β = θ − (D<sub>ls</sub>/D<sub>s</sub>)·α, where β is the true direction of the source, θ the direction of an image, D<sub>ls</sub> the distance from lens to source and D<sub>s</sub> from us to the source. For a point mass α is proportional to 1/θ, so in units of the Einstein radius θ<sub>E</sub> this becomes β = θ − 1/θ, which gives two images θ<sub>±</sub> = (β ± √(β² + 4))/2: one on the same side as the source and farther out, one on the opposite side and closer to the lens. When the source is exactly on the line (β = 0) the two images merge into a ring, the Einstein ring. The formula then gives a point source infinite magnification; real sources have a size, so theirs is large but finite. Drag β. {#s1e .explain}
 
 ::: html step1-2
 s1cv: Sky-plane view: the lens at the centre, the source in green, the two images in orange and the dashed circle as the Einstein ring
 lblBeta: Source offset β (θE)
+:::
+
+::: html step1-3
+q1p: "Guess first, then drag: as β goes from 0.2 to 2.5, what happens to the image inside the circle?"
+q1a: "It moves out to the circle and gets brighter"
+q1b: "It moves in towards the lens and keeps fading"
+q1c: "It stays where it is"
+q1check: "Check"
+:::
+
+::: strings
+q1ok: "Right. At β = 0.2 it sits at 0.90 θE; at β = 2.5 it is only 0.35 θE from the lens and very faint. That is why a source far off the line seems to have one image."
+q1no: "Drag β slowly from 0.2 to 2.5 and follow the orange image on the side away from the source."
 :::
 
 ## How big is the ring, and can we see it? {#step2 h2=s2t pre=1}
@@ -66,14 +79,14 @@ s2step: "Step 2 · "
 s2k: The Einstein radius
 :::
 
-<b>This step answers: what decides the angular radius of the Einstein ring?</b> θ<sub>E</sub> = √(4GM/c² · D<sub>ls</sub>/(D<sub>l</sub>D<sub>s</sub>)) grows with the square root of the mass and depends on how the lens sits between us and the source. A single star in the Milky Way gives θ<sub>E</sub> of about a milliarcsecond, too small for an ordinary telescope to separate the images, so what we usually see is one star brightening; a galaxy or cluster gives arcseconds, so the images can be resolved and stretched into rings and arcs. Pick a scenario and drag the mass and the lens position. {#s2e .explain}
+<b>This step answers: what decides the angular radius of the Einstein ring?</b> θ<sub>E</sub> = √(4GM/c² · D<sub>ls</sub>/(D<sub>l</sub>D<sub>s</sub>)) grows with the square root of the mass and depends on how the lens sits between us and the source (D<sub>l</sub> is the distance from us to the lens). The two images are about 2θ<sub>E</sub> apart. A single star in the Milky Way gives θ<sub>E</sub> of about a milliarcsecond, too small for an ordinary telescope to separate the images, so what we usually see is one star brightening; a galaxy or cluster gives arcseconds, so the images can be resolved and stretched into rings and arcs. Pick a scenario and drag the mass and the lens position. Distances are in parsecs: 1 kpc = 3,260 light-years, 1 Mpc = 1,000 kpc. {#s2e .explain}
 
 ::: html step2-2
 s2cv: The Einstein angular radius on a logarithmic angular scale compared with telescope resolution
 sStar: A star in the Milky Way
 sGalaxy: A large galaxy
 sCluster: A galaxy cluster
-lblDlFrac: Lens position D_l/D_s (%)
+lblDlFrac: Lens position (% of the way to the source)
 :::
 
 ::: strings
@@ -94,7 +107,7 @@ lblEin: θE = {v}
 axAng: angular scale (log, about 0.3 mas to 300 arcsec)
 vResolved: the images can be resolved
 vUnresolved: the images cannot be resolved; only a brightening is seen
-s2ro: "Distances as for “{sc}”: M = {M}, D_l = {Dl}, D_s = {Ds}: θE = {th}; {res}."
+s2ro: "Distances as for “{sc}”: M = {M}, lens at {Dl}, source at {Ds}: θE = {th}; {res}."
 axTimeE: time (tE)
 axAmp: total magnification A
 s3ro: u₀ = {u0}: peak magnification A = {peak}; at t = {t} tE: u = {u}, A = {A}.
@@ -103,13 +116,14 @@ kRingLike: "a closed ring (the source covers the axis)"
 kTouch: "two crescents that meet at their tips (the edge of the source is exactly on the axis)"
 kArc: a stretched arc
 kTwo: two separate images
+s4deg: Each arc spans {deg}°.
 s4ro: β = {b}, source radius ρ = {r}: {kind}.
 lblObs: observer
 lblLensG: lens galaxy
 lblSrc: background source
-lblDlDs: D_l = {dl} Mpc, D_s = {ds} Mpc
+lblDlDs: lens at {dl} Mpc, source at {ds} Mpc
 lblInferred: mass inside the ring ≈ {m}
-s5ro: θE = {th}″, D_l = {Dl} Mpc, D_s = {Ds} Mpc: M = c²θE²D_lD_s/(4G·D_ls) ≈ {m}.
+s5ro: θE = {th}″, lens at {Dl} Mpc, source at {Ds} Mpc: the ring formula gives M ≈ {m}.
 :::
 
 ## When one star passes in front of another, how does the brightness change? {#step3 h2=s3t pre=1}
@@ -123,7 +137,7 @@ s3step: "Step 3 · "
 s3k: The microlensing light curve
 :::
 
-<b>This step answers: how do we detect a lens when the two images cannot be seen?</b> The total magnification of the two images together is A(u) = (u² + 2)/(u√(u² + 4)), where u is the source–lens separation in units of θ<sub>E</sub>. As the source moves past, u(t) = √(u₀² + (t/t<sub>E</sub>)²), the brightness rises and falls, peaking at about 1/u₀ for small u₀. The smaller the closest approach, the higher the peak. At u = 1 the source is 1.34 times as bright as usual, a common threshold for counting an event. Drag u₀ and the time. {#s3e .explain}
+<b>This step answers: how do we detect a lens when the two images cannot be seen?</b> The total magnification of the two images together is A(u) = (u² + 2)/(u√(u² + 4)), where u is the source–lens separation in units of θ<sub>E</sub>, and t<sub>E</sub> is the time the source takes to cross one θ<sub>E</sub>. As the source moves past, u(t) = √(u₀² + (t/t<sub>E</sub>)²), the brightness rises and falls, peaking at about 1/u₀ for small u₀. The smaller the closest approach, the higher the peak. At u = 1 the source is 1.34 times as bright as usual, a common threshold for counting an event. Two signs tell lensing from a star that varies by itself: the curve is symmetric in time, and all colours brighten by the same factor. Drag u₀ and the time. {#s3e .explain}
 
 ::: html step3-2
 s3cv: Top: the source path and the two images; bottom: the total magnification against time
@@ -142,7 +156,7 @@ s4step: "Step 4 · "
 s4k: Arcs and rings
 :::
 
-<b>This step answers: what shape do the images of a real, extended galaxy take?</b> The dashed green circle is the source, its upper half painted cyan and its lower half violet. Every point in it maps through the lens equation into two images: the outer one stretched into an arc, the inner one small and faint. Look at the colours: the outer image keeps cyan on top, while the inner one is upside down, because it is a mirror image. The closer the source is to the axis (small β) the longer the arc. Once the source covers the axis (β < ρ) the two images join into a closed ring, which is even all the way round at β = 0. The larger the source, the thicker the arc. Drag the position and the size. {#s4e .explain}
+<b>This step answers: what shape do the images of a real, extended galaxy take?</b> The dashed green circle is the source, its upper half painted cyan and its lower half violet. Every point in it maps through the lens equation into two images: the outer one stretched into an arc, the inner one small and faint. Look at the colours: the outer image keeps cyan on top, while the inner one is upside down, because it is a mirror image. The closer the source is to the axis (small β) the longer the arc: each arc spans the angle that the disc covers as seen from the lens, 2·arcsin(ρ/β). Once the source covers the axis (β < ρ) the two images join into a closed ring, which is even all the way round at β = 0. The larger the source, the thicker the arc. Drag the position and the size. {#s4e .explain}
 
 ::: html step4-2
 s4cv: The dashed green circle is the source, cyan above and violet below; its two images are arcs or a ring, and the inner image is upside down
@@ -182,11 +196,11 @@ ex2: "α = 4GM/(c²b) = 4 × 1.477 / 695,700 ≈ 8.49×10⁻⁶ radian"
 ex3: "One radian is 206,265 arcseconds, so α ≈ 1.75″"
 :::
 
-Eclipse expeditions in 1919 set out to test this value against the Newtonian half of it, by photographing stars next to the darkened Sun. Their results favoured general relativity, and radio measurements have since confirmed it far more precisely. {#s6b .explain}
+Eclipse expeditions in 1919 set out to test this value against the Newtonian half of it, by photographing stars next to the darkened Sun. Their results favoured general relativity, and radio measurements have since confirmed it far more precisely. See [[how-science-decides#ch4|What Is Falsifiability?, chapter 4]]. {#s6b .explain}
 
 Example 2: weighing a galaxy from its ring {#s6h2 .sub tag=h3 i18n=text}
 
-Use the starting settings of step 5: θ<sub>E</sub> = 1.5″, D<sub>l</sub> = 1000 Mpc and D<sub>s</sub> = 2000 Mpc. {#s6c .explain}
+Turn the ring formula of step 2 round to get the mass: M = c²/(4G) · θ<sub>E</sub>² · D<sub>l</sub>D<sub>s</sub>/D<sub>ls</sub>. Step 5 lets you try other values. Take θ<sub>E</sub> = 1.5″, D<sub>l</sub> = 1000 Mpc and D<sub>s</sub> = 2000 Mpc. {#s6c .explain}
 
 ::: html step6-2
 ex4: "In radians, θ<sub>E</sub> = 1.5 / 206,265 ≈ 7.27×10⁻⁶"
@@ -216,7 +230,7 @@ s5k: Finale · weighing with a lens
 ::: html step5-2
 s5cv: A sketch of the observer, the lensing galaxy and the background source with bent rays (angles exaggerated)
 lblTheta: Ring angular radius θE (″)
-lblDl: Lens distance D_l (Mpc)
+lblDl: Lens distance (Mpc)
 lblFac: Source distance / lens distance
 recapTitle: Recap
 recap1: Light bends near a mass by α = 4GM/(c²b); the lens equation β = θ − 1/θ gives two images, and a source on the axis forms a ring.
