@@ -53,15 +53,57 @@
    "anchor": "ch1"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "numbers-lie",
+   "links": [
+    {
+     "from": null,
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "monte-carlo",
+   "links": [
+    {
+     "from": "step6",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "poisson-process",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "random-walks",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-we-choose-badly",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
  "related": [
-  "probability-distribution",
-  "monte-carlo",
   "graph-algorithms",
   "switches-that-compute",
-  "why-we-choose-badly",
-  "random-walks",
-  "numbers-lie",
+  "probability-distribution",
   "how-we-know-what-causes-what"
  ],
  "bindings": [

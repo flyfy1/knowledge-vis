@@ -337,6 +337,7 @@ window.ESSAY_COPY.en = {
   "site.bl.26": "<a href=\"../../../psychology/motivation/what-keeps-us-going/\">Intrinsic vs Extrinsic Motivation: Where Motivation Comes From</a>: <a href=\"../../../psychology/motivation/what-keeps-us-going/#ch10\">its chapter 10</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.bl.27": "<a href=\"../../../psychology/social/why-we-go-along/\">Why We Go Along with Others</a>: <a href=\"../../../psychology/social/why-we-go-along/#ch9\">its chapter 9</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.bl.28": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer</a>: <a href=\"../../../society/inequality/why-the-rich-get-richer/#ch8\">its chapter 8</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.29": "<a href=\"../../../society/work/why-projects-run-late/\">Why Projects Run Late: The Planning Fallacy, Critical Path and Brooks's Law</a>: <a href=\"../../../society/work/why-projects-run-late/#ch8\">its chapter 8</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/regression-correlation/\">Regression & Correlation · The Best Line Through a Cloud</a>",

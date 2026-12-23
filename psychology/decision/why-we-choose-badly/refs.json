@@ -138,6 +138,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch5.limit",
+   "to": "why-projects-run-late",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch6.p1",
    "to": "memory-attention",
    "anchor": "step0"
@@ -399,6 +404,15 @@
     {
      "from": "ch9",
      "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-projects-run-late",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch5"
     }
    ]
   }

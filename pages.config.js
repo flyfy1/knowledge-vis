@@ -145,6 +145,7 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "networks", name: { zh: "网络与集体行为", en: "Networks & Collective Behaviour" } },
     { id: "inequality", name: { zh: "贫富与机会", en: "Inequality and Opportunity" } },
     { id: "cooperation", name: { zh: "合作与规则", en: "Cooperation and Rules" } },
+    { id: "work", name: { zh: "工作", en: "Work" } },
     { id: "population", name: { zh: "人口与家庭", en: "Population & Family" } }
   ],
   "earth": [
@@ -380,6 +381,7 @@ window.KNOWLEDGE_ESSAYS = [
   "can-children-wait",
   "what-keeps-us-going",
   "what-a-smartwatch-can-measure",
+  "why-projects-run-late",
   "scarcity-moves"
 ];
 
@@ -3216,6 +3218,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "生育率今天降下来，为什么人口要几十年后才开始减，而且很难再升回去？从人口金字塔和总和生育率讲起：2.1 为什么是更替水平，推迟生育怎样让数字暂时偏低，人口惯性怎样让已经出生的人决定未来三十年，人口转变的几个阶段和生育率下降的原因，东亚为什么低到 1 以下，鼓励生育的政策效果有多大，老龄化怎样改变养老金的账，联合国和 IHME 的预测为什么不同。六个可以动手的模型，最后是 2026 年的前沿和读人口新闻的五个问题。", en: "If fertility falls today, why does a population take decades to start shrinking, and why is it so hard to turn back? Starting from the population pyramid and the total fertility rate: why 2.1 is the replacement level, how postponing births pushes the numbers down for a while, how population momentum lets the people already born set the next thirty years, the stages of the demographic transition and why fertility falls, why East Asia has fallen to around one child per woman or below, how much pro-natal policies achieve, how ageing changes the arithmetic of pensions, and why the UN and IHME projections differ. Six hands-on models, ending with the 2026 frontier and five questions for reading population news." },
     tags: [{ zh: "人口学", en: "Demography" }, { zh: "生育率", en: "Fertility" }, { zh: "老龄化", en: "Population Ageing" }, { zh: "人口预测", en: "Population Projections" }, { zh: "长文", en: "Long-form Essay" }],
     category: "society", subtopic: "population", stage: "senior", status: "live", path: "society/population/why-fewer-babies/", created: "2026-12-10"
+  },
+  {
+    slug: "why-projects-run-late",
+    title: { zh: "项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律", en: "Why Projects Run Late: The Planning Fallacy, Critical Path and Brooks's Law" },
+    desc: { zh: "每一步的估计都不离谱，项目为什么还是晚？从偏斜的工期、互相等待和排队讲到规划谬误、关键路径、布鲁克斯定律，以及哪些办法真有证据。", en: "Why do projects run late even when every estimate is fair? Skewed tasks, waiting on other teams, the planning fallacy, Brooks's law, and what helps." },
+    tags: [{ zh: "项目管理", en: "Project Management" }, { zh: "估时", en: "Estimation" }, { zh: "概率", en: "Probability" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "society", subtopic: "work", stage: "senior", status: "live", path: "society/work/why-projects-run-late/", created: "2026-12-23"
   },
   {
     slug: "what-a-smartwatch-can-measure",

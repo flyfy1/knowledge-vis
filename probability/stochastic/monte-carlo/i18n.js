@@ -127,7 +127,7 @@ const STR = {
     s6t: "随机数从哪来——以及一场挑战",
     nav6: "6 终章 · 挑战",
     s6k: "第 6 步 · 终章",
-    s6e: "本页所有的「随机」都是<strong>带种子的伪随机</strong>（mulberry32 算法）：种子一给定，整条点列就被定死，同一颗种子必然逐点重现。这不是作弊，恰恰是科学实验要的品质——<strong>结果可复查</strong>。下面亲自验：记下某个种子撒出的前 10 个点，再点「用同一种子重演」，它们会一个不差地重新落一遍。",
+    s6e: "本页所有的「随机」都是<strong>带种子的伪随机</strong>（mulberry32 算法）：种子一给定，整条点列就被定死，同一颗种子必然逐点重现。这不是作弊，恰恰是科学实验要的品质——<strong>结果可复查</strong>。下面亲自验：记下某个种子撒出的前 10 个点，再点「用同一种子重演」，它们会一个不差地重新落一遍。项目什么时候能做完，也常这样反复抽样来估，见<a href=\"../../../society/work/why-projects-run-late/#ch3\">《项目为什么总是延期》第 3 章</a>。",
     s6seedLab: "种子",
     s6first: "撒前 10 点并记下",
     s6replay: "用同一种子重演",
@@ -177,7 +177,8 @@ const STR = {
     "site.bl.19": "<a href=\"../poisson-process/\">泊松过程：定义、公式和算例</a>：<a href=\"../poisson-process/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.20": "<a href=\"../random-walks/\">随机游走与布朗运动</a>：<a href=\"../random-walks/#ch2\">该文第 2 章</a>",
     "site.bl.21": "<a href=\"../risk-pooling/\">风险池化与保险 · 一万人各摊一点</a>：<a href=\"../risk-pooling/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.22": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch9\">该文第 9 章</a>；<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch14\">该文第 14 章</a>"
+    "site.bl.22": "<a href=\"../../../society/work/why-projects-run-late/\">项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律</a>：<a href=\"../../../society/work/why-projects-run-late/#ch3\">该文第 3 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.23": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch9\">该文第 9 章</a>；<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch14\">该文第 14 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -298,7 +299,7 @@ const STR = {
     s6t: "Where randomness comes from — and a challenge",
     nav6: "6 Finale · Challenge",
     s6k: "Step 6 · Finale",
-    s6e: "Every “random” number on this page is <strong>seeded pseudorandomness</strong> (the mulberry32 algorithm): fix the seed and the entire point sequence is determined — the same seed replays it point for point. That is not cheating; it is exactly what a scientific experiment wants: <strong>results you can re-check</strong>. Verify it yourself below: record the first 10 points of a seed, then press “replay with the same seed” and watch them land again, one for one.",
+    s6e: "Every “random” number on this page is <strong>seeded pseudorandomness</strong> (the mulberry32 algorithm): fix the seed and the entire point sequence is determined — the same seed replays it point for point. That is not cheating; it is exactly what a scientific experiment wants: <strong>results you can re-check</strong>. Verify it yourself below: record the first 10 points of a seed, then press “replay with the same seed” and watch them land again, one for one. Finish dates of projects are often estimated by repeated sampling too; see <a href=\"../../../society/work/why-projects-run-late/#ch3\">Why Projects Run Late, chapter 3</a>.",
     s6seedLab: "Seed",
     s6first: "Drop & record the first 10",
     s6replay: "Replay with the same seed",
@@ -348,7 +349,8 @@ const STR = {
     "site.bl.19": "<a href=\"../poisson-process/\">Poisson Process: Definition, Formulas and Worked Examples</a>: <a href=\"../poisson-process/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.20": "<a href=\"../random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../random-walks/#ch2\">its chapter 2</a>",
     "site.bl.21": "<a href=\"../risk-pooling/\">Risk Pooling & Insurance · Ten Thousand People Each Chip In</a>: <a href=\"../risk-pooling/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.22": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch9\">its chapter 9</a>; <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch14\">its chapter 14</a>"
+    "site.bl.22": "<a href=\"../../../society/work/why-projects-run-late/\">Why Projects Run Late: The Planning Fallacy, Critical Path and Brooks's Law</a>: <a href=\"../../../society/work/why-projects-run-late/#ch3\">its chapter 3</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.23": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch9\">its chapter 9</a>; <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch14\">its chapter 14</a>"
   }
 };
 

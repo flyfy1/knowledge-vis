@@ -5313,6 +5313,21 @@
       "path": "tech/devices/what-a-smartwatch-can-measure/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-projects-run-late": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-projects-run-late-20261223",
+      "kind": "original",
+      "sourceRevision": "2019ab07fddc912d405dc9d8b8d4dc5687cf5c17",
+      "previousSourceRevision": "2019ab07fddc912d405dc9d8b8d4dc5687cf5c17",
+      "scope": {
+        "zh": "整篇长文从零编写：估计都很公道，为什么加起来还是晚？；为什么一个团队晚了，所有人都要等？；什么是关键路径？它为什么会变？；什么是规划谬误？人估时间到底偏多少？；一天的活，为什么要等一星期？；项目超期超支有多常见？多少项目会失败？；是估错了，还是故意报低？；给延期的项目加人，会更晚吗？；哪些办法真的有用？参考类预测和小步交付；还有哪些事情没有弄清楚？；下一次做计划，可以怎么做？",
+        "en": "Whole essay written from scratch: Why do projects take longer than planned, even with fair estimates?; Why does one late team hold up everyone?; What is the critical path, and why does it move?; What is the planning fallacy, and how far off are people?; Why does a one-day job take a week when another team does it?; How often do projects overrun, and what share of projects fail?; Are the estimates mistakes, or lies?; Does adding people to a late project make it later?; What actually helps? Reference class forecasting and smaller steps; What is still not known about project delays?; What can you do with your next plan?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "society/work/why-projects-run-late/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

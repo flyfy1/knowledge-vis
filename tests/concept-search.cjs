@@ -387,7 +387,7 @@ chapters.push(
 );
 // Architecture series A1 and A3 (2026-11-15). 指令集 / ISA / instruction set, CPU 怎么执行程序 / how a CPU runs a program, 机器码 /
 // machine code moved from switches-that-compute #ch9 to A1 #ch1 / #ch3, 流水线 / pipelining from switches #ch11 to A1 #ch6; switches
-// #ch9 keeps the program counter, fetch-decode-execute and von Neumann words, #ch4 keeps 关键路径 / critical path. The exact English
+// #ch9 keeps the program counter, fetch-decode-execute and von Neumann words, #ch4 keeps 电路关键路径 / critical path in digital circuits (the bare name went to why-projects-run-late, 2026-12-23). The exact English
 // title "how a CPU runs a program" opens the A1 page top. A3 owns Belady 异常 / Belady's anomaly; A2 #ch4 keeps Belady 最优替换 / LRU.
 const A1 = 'computing/systems/how-a-cpu-runs-a-program/', A3 = 'computing/systems/how-virtual-memory-works/', SW = 'computing/systems/switches-that-compute/';
 chapters.push(
@@ -412,7 +412,7 @@ chapters.push(
   ['比较 CPU 性能看什么', 'how to compare CPU performance', A1 + '#ch12'],
   ['程序计数器', 'fetch decode execute', SW + '#ch9'],
   ['冯·诺依曼结构', 'von Neumann architecture', SW + '#ch9'],
-  ['关键路径', 'critical path', SW + '#ch4'],
+  ['电路关键路径', 'critical path in digital circuits', SW + '#ch4'],
   ['虚拟内存是什么', 'what is virtual memory', A3 + '#ch1'],
   ['为什么需要虚拟内存', 'virtual memory', A3 + '#ch1'],
   ['页表', 'page table', A3 + '#ch2'],
@@ -1387,6 +1387,16 @@ chapters.push(
   ['心率变异性', 'heart rate variability', WATCH + '#ch4'],
   ['血氧仪原理', 'pulse oximeter', WATCH + '#ch5'],
   ['手表房颤提醒', 'smartwatch AFib alert', WATCH + '#ch9'],
+);
+// why-projects-run-late (2026-12-23, society/work).
+const LATE = 'society/work/why-projects-run-late/';
+chapters.push(
+  ['关键路径', 'critical path', LATE + '#ch3'],
+  ['规划谬误', 'planning fallacy', LATE + '#ch4'],
+  ['等待其他团队', 'waiting for other teams', LATE + '#ch5'],
+  ['项目失败率', 'project failure rate', LATE + '#ch6'],
+  ['布鲁克斯定律', 'Brooks\'s law', LATE + '#ch8'],
+  ['参考类预测', 'reference class forecasting', LATE + '#ch9'],
 );
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';

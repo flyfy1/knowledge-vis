@@ -131,7 +131,7 @@
   figure.lab .say { margin-top:12px; }
 </style>
 <link rel="stylesheet" href="../../../page-provenance.css">
-<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261121a">
+<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261223d">
 </head>
 <body>
 <div class="topbar">
@@ -141,12 +141,13 @@
 
 <header class="hero">
   <div class="wrap">
-    <nav class="site-nav" data-no-autolink data-i18n-aria="site.crumb.aria" aria-label="页面位置"><ol><li><a href="../../../" data-crumb="home" data-i18n="site.crumb.home">首页</a></li><li><a href="../../../?category=society" data-crumb="cat" data-i18n="site.crumb.cat">社会与公共选择</a></li></ol></nav>
+    <nav class="site-nav" data-no-autolink data-i18n-aria="site.crumb.aria" aria-label="页面位置"><ol><li><a href="../../../" data-crumb="home" data-i18n="site.crumb.home">首页</a></li><li><a href="../../../?category=society" data-crumb="cat" data-i18n="site.crumb.cat">社会与公共选择</a></li><li><a href="../../../?category=society&amp;subtopic=work" data-crumb="sub" data-i18n="site.crumb.sub">工作</a></li></ol></nav>
     <div class="kicker" data-i18n="hero.kicker">社会 · 工作 · 可以动手的长文</div>
     <h1 data-i18n="hero.title">项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律</h1>
     <p class="sub" data-i18n-html="hero.sub">每一步的估计都不算离谱，<br>为什么合起来总是晚？</p>
     <p class="lead" data-i18n-html="hero.lead"><strong>项目延期，常常不需要谁犯错。单个任务的时间是偏斜的：顺利时只早一点，不顺时会晚很多。把一串“大概这么久”加起来，得到的日子本来就偏早；几条线还要互相等，事情在团队之间还要排队，于是更晚。</strong>在这之上，才轮到人的毛病：估自己的事偏乐观，有时还有人故意报低。这篇文章先用算术说明，十个互不影响、各有一半机会按时的任务，连起来只有 22% 的机会按时；再看研究实际量到了什么，包括常被引用却靠不住的数字；最后看哪些办法有证据。如果你的工作要等别的团队，第 5 章是为你写的。</p>
     <p class="note" data-i18n-html="hero.note">读这篇文章不需要统计学基础。文章由 AI 写成。模型里的天数和比例都是我自己设的，会当场说明；研究里的数字来自文末列出的论文，有几篇我只读到摘要，也会标出来。平均数说的是一群项目，不是你手上这一个。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-why-projects-run-late-20261223" data-source-revision="2019ab07fddc912d405dc9d8b8d4dc5687cf5c17" data-model="claude-opus-5-6" data-thinking="thinking unavailable"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">由 Claude 于 2026-12-23 写成，同日由另一个 Claude 会话独立审校（模型另行重算，研究数字对照原文）。有几篇只读了摘要，逐条见 BRIEF.md。</span><span class="provenance-en" lang="en">Written by Claude on 2026-12-23 and independently reviewed the same day in a separate Claude session (models recomputed, research figures checked against the papers). A few papers were read only as abstracts, itemised in BRIEF.md.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-6 · 思考深度：thinking unavailable</span><span class="provenance-en" lang="en">Model: claude-opus-5-6 · Thinking: thinking unavailable</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：估计都很公道，为什么加起来还是晚？；为什么一个团队晚了，所有人都要等？；什么是关键路径？它为什么会变？；什么是规划谬误？人估时间到底偏多少？；一天的活，为什么要等一星期？；项目超期超支有多常见？多少项目会失败？；是估错了，还是故意报低？；给延期的项目加人，会更晚吗？；哪些办法真的有用？参考类预测和小步交付；还有哪些事情没有弄清楚？；下一次做计划，可以怎么做？。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: Why do projects take longer than planned, even with fair estimates?; Why does one late team hold up everyone?; What is the critical path, and why does it move?; What is the planning fallacy, and how far off are people?; Why does a one-day job take a week when another team does it?; How often do projects overrun, and what share of projects fail?; Are the estimates mistakes, or lies?; Does adding people to a late project make it later?; What actually helps? Reference class forecasting and smaller steps; What is still not known about project delays?; What can you do with your next plan?.</span></p><p>claude-code-why-projects-run-late-20261223 · <a href="https://github.com/flyfy1/knowledge-vis/commit/2019ab07fddc912d405dc9d8b8d4dc5687cf5c17"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 2019ab07</a></p></details>
   </div>
 </header>
 
@@ -470,16 +471,20 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../../probability/everyday/numbers-lie/">数字没有说谎，结论却错了</a>：→ <a href="#ch6">本页第 6 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../../probability/stochastic/monte-carlo/">蒙特卡洛 · 撒豆子算 π</a>：<a href="../../../probability/stochastic/monte-carlo/#step6">该课第 6 步</a> → <a href="#ch3">本页第 3 章</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../../probability/stochastic/poisson-process/">泊松过程：定义、公式和算例</a>：<a href="../../../probability/stochastic/poisson-process/#step5">该课第 5 步</a> → <a href="#ch5">本页第 5 章</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../../probability/stochastic/random-walks/">随机游走与布朗运动</a>：<a href="../../../probability/stochastic/random-walks/#ch5">该文第 5 章</a> → <a href="#ch6">本页第 6 章</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../../psychology/decision/why-we-choose-badly/">明知道不划算，为什么还是这么选</a>：<a href="../../../psychology/decision/why-we-choose-badly/#ch5">该文第 5 章</a> → <a href="#ch4">本页第 4 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/probability-distribution/">概率分布 · 随机性也有形状</a></li>
-      <li data-i18n-html="site.rel.2"><a href="../../../variants/claude-code/monte-carlo/">蒙特卡洛 · 撒豆子算 π</a></li>
-      <li data-i18n-html="site.rel.3"><a href="../../../variants/claude-code/graph-algorithms/">图算法 · 让边带你走</a></li>
-      <li data-i18n-html="site.rel.4"><a href="../../../computing/systems/switches-that-compute/">一堆开关是怎么学会算数的</a></li>
-      <li data-i18n-html="site.rel.5"><a href="../../../psychology/decision/why-we-choose-badly/">明知道不划算，为什么还是这么选</a></li>
-      <li data-i18n-html="site.rel.6"><a href="../../../probability/stochastic/random-walks/">随机游走与布朗运动</a></li>
-      <li data-i18n-html="site.rel.7"><a href="../../../probability/everyday/numbers-lie/">数字没有说谎，结论却错了</a></li>
-      <li data-i18n-html="site.rel.8"><a href="../../../probability/inference/how-we-know-what-causes-what/">怎么知道是 A 导致了 B</a></li>
+      <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/graph-algorithms/">图算法 · 让边带你走</a></li>
+      <li data-i18n-html="site.rel.2"><a href="../../../computing/systems/switches-that-compute/">一堆开关是怎么学会算数的</a></li>
+      <li data-i18n-html="site.rel.3"><a href="../../../variants/claude-code/probability-distribution/">概率分布 · 随机性也有形状</a></li>
+      <li data-i18n-html="site.rel.4"><a href="../../../probability/inference/how-we-know-what-causes-what/">怎么知道是 A 导致了 B</a></li>
     </ul>
   </div>
 </section>
@@ -491,6 +496,6 @@
 <script src="copy.zh.js?v=20261223b"></script>
 <script src="copy.en.js?v=20261223b" onerror="void 0"></script>
 <script src="app.js?v=20261223b"></script>
-<script defer src="../../../site-nav.js?v=sn-20261121a"></script>
+<script defer src="../../../site-nav.js?v=sn-20261223d"></script>
 </body>
 </html>

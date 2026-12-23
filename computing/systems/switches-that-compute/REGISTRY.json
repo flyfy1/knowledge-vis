@@ -32,7 +32,7 @@
       "anchor": "#ch3", "relatedPages": ["place-value", "binary-search", "entropy"] },
     { "id": "ripple-carry-adder", "title": { "zh": "加法器与进位链", "en": "Adders and the Carry Chain" },
       "desc": { "zh": "半加器、全加器排成行波进位加法器；进位每多走一列多等约 4 个门延迟，最坏 32 个。", "en": "Half and full adders chained into a ripple-carry adder; each column of carry adds about 4 gate delays, 32 at worst." },
-      "aliases": { "zh": ["加法器", "半加器", "全加器", "进位", "计算机怎么做加法", "关键路径", "门延迟"], "en": ["adder", "half adder", "full adder", "carry propagation", "how computers add", "critical path", "gate delay", "how a computer adds numbers"] },
+      "aliases": { "zh": ["加法器", "半加器", "全加器", "进位", "计算机怎么做加法", "电路关键路径", "门延迟"], "en": ["adder", "half adder", "full adder", "carry propagation", "how computers add", "critical path in digital circuits", "gate delay", "how a computer adds numbers"] },
       "anchor": "#ch4", "relatedPages": [] },
     { "id": "twos-complement-overflow", "title": { "zh": "补码与溢出", "en": "Two's Complement and Overflow" },
       "desc": { "zh": "减法 = 加上取反再加 1，同一个加法器多一根线就会减；越过 127 与 −128 的缝就是溢出。", "en": "Subtracting is adding the inverted number plus one; crossing the 127/−128 seam is overflow." },

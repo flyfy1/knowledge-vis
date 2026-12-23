@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1734,
-    "edges": 3031,
+    "nodes": 1741,
+    "edges": 3043,
     "trails": 14,
     "questions": 124,
-    "fragments": 351
+    "fragments": 352
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -19000,6 +19000,140 @@
       ]
     },
     {
+      "concept": "critical-path-method",
+      "page": "graph-algorithms",
+      "taughtBy": [
+        "graph-algorithms"
+      ]
+    },
+    {
+      "concept": "critical-path-method",
+      "page": "monte-carlo",
+      "taughtBy": [
+        "montecarlo"
+      ]
+    },
+    {
+      "concept": "critical-path-method",
+      "page": "switches-that-compute",
+      "taughtBy": [
+        "relay-logic-gates",
+        "nand-universality",
+        "binary-numbers",
+        "ripple-carry-adder",
+        "twos-complement-overflow",
+        "latch-metastability",
+        "clock-counter",
+        "mux-alu",
+        "stored-program-machine",
+        "floating-point-rounding",
+        "real-processor-scale"
+      ]
+    },
+    {
+      "concept": "critical-path-method",
+      "page": "probability-distribution",
+      "taughtBy": [
+        "probability-distribution"
+      ]
+    },
+    {
+      "concept": "planning-fallacy",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "work-handoff-queues",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "cost-overrun-long-tail",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "cost-overrun-long-tail",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "brooks-law",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "reference-class-forecasting",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "reference-class-forecasting",
+      "page": "monte-carlo",
+      "taughtBy": [
+        "montecarlo"
+      ]
+    },
+    {
+      "concept": "project-forecasting-frontier",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
       "concept": "paradox-of-thrift",
       "page": "scarcity-moves",
       "taughtBy": [
@@ -20771,10 +20905,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3763410,
+  "sizeBytes": 3777180,
   "questionsBytes": 173006,
-  "combinedBytes": 3936416,
-  "indexBytes": 69557,
+  "combinedBytes": 3950186,
+  "indexBytes": 69799,
   "chunkBytes": {
     "math.nodes": 72088,
     "math.edges": 212443,
@@ -20789,22 +20923,22 @@
     "systems.edges": 130665,
     "systems.questions": 21577,
     "measurement.nodes": 61837,
-    "measurement.edges": 224207,
+    "measurement.edges": 227347,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 98094,
     "matter.questions": 7898,
     "life.nodes": 154619,
-    "life.edges": 140063,
+    "life.edges": 140511,
     "life.questions": 2806,
     "earth.nodes": 64364,
     "earth.edges": 102971,
     "earth.questions": 6822,
-    "computing.nodes": 515725,
-    "computing.edges": 486342,
+    "computing.nodes": 515751,
+    "computing.edges": 487233,
     "computing.questions": 2766,
-    "society.nodes": 343575,
-    "society.edges": 500408,
+    "society.nodes": 349706,
+    "society.edges": 505850,
     "society.questions": 3743,
     "tech.nodes": 69799,
     "tech.edges": 122808,
@@ -20819,7 +20953,7 @@
     "titles.zh.life": 7887,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 14701,
+    "titles.zh.society": 15072,
     "titles.zh.tech": 3408,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
@@ -20830,7 +20964,7 @@
     "titles.en.life": 9601,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
-    "titles.en.society": 17260,
+    "titles.en.society": 17663,
     "titles.en.tech": 4035
   },
   "titleBytes": {
@@ -20843,7 +20977,7 @@
     "titles.zh.life": 7887,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 14701,
+    "titles.zh.society": 15072,
     "titles.zh.tech": 3408,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
@@ -20854,12 +20988,12 @@
     "titles.en.life": 9601,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
-    "titles.en.society": 17260,
+    "titles.en.society": 17663,
     "titles.en.tech": 4035
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 97012
+  "upfrontBytes": 97254
 }

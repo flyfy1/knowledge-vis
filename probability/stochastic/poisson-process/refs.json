@@ -8,6 +8,11 @@
    "anchor": "step2"
   },
   {
+   "from": "s5e",
+   "to": "why-projects-run-late",
+   "anchor": "ch5"
+  },
+  {
    "from": "fa5",
    "to": "binomial-normal",
    "anchor": "step2"
@@ -83,6 +88,15 @@
     {
      "from": "step4",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "why-projects-run-late",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step1"
     }
    ]
   },

@@ -189,7 +189,7 @@ s5step: "STEP 5 · "
 s5k: Use it to judge
 :::
 
-This step asks: given a list of arrival times, how can you tell whether it is a Poisson process? Three arrival patterns share an average rate of 2 per second: **random** (Poisson), **regular** (nearly equal gaps), and **clumped** (small bursts at a time). Split 200 s into 200 windows of 1 s, count each, and compute the **dispersion ratio** = variance ÷ mean. Poisson gives about 1; regular gives below 1 (very even counts); clumped gives above 1 (some windows empty, some crowded). **What to do:** see whether the histogram hugs the orange dots and how far the ratio is from 1, pick a kind and press Check; “Next data” clears your pick. {#s5e .explain}
+This step asks: given a list of arrival times, how can you tell whether it is a Poisson process? Three arrival patterns share an average rate of 2 per second: **random** (Poisson), **regular** (nearly equal gaps), and **clumped** (small bursts at a time). Split 200 s into 200 windows of 1 s, count each, and compute the **dispersion ratio** = variance ÷ mean. Poisson gives about 1; regular gives below 1 (very even counts); clumped gives above 1 (some windows empty, some crowded). **What to do:** see whether the histogram hugs the orange dots and how far the ratio is from 1, pick a kind and press Check; “Next data” clears your pick. For why work that arrives at random can make a one-day job wait a week, see [[why-projects-run-late#ch5|Why Projects Run Late, chapter 5]]. {#s5e .explain}
 
 ::: html step5-2
 s5cv: Top: arrivals in the first 30 s; bottom: share of 1 s windows by count, with a Poisson of the same mean

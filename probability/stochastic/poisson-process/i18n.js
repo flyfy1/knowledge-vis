@@ -101,7 +101,7 @@ const STR = {
     nav5: "5 这是泊松吗？",
     s5step: "第 5 步 · ",
     s5k: "用它来判断",
-    s5e: "这一步要回答：拿到一串到达时刻，怎样判断它是不是泊松过程？有三种平均速率都是 2 次/秒的到达模式：<strong>随机</strong>（泊松）、<strong>规则</strong>（间隔大致相等）、<strong>成团</strong>（一次来一小簇）。把 200 秒分成 200 个 1 秒窗口，数每个窗口的个数，算<strong>散度比</strong> = 方差 ÷ 平均。泊松约为 1；规则的小于 1（个数很整齐）；成团的大于 1（有的窗口空、有的窗口很多）。<strong>观察：</strong>看直方图是否贴着橙点、散度比偏离 1 多少，再选一类并点「检查」；「换一组数据」会清空你的选择。",
+    s5e: "这一步要回答：拿到一串到达时刻，怎样判断它是不是泊松过程？有三种平均速率都是 2 次/秒的到达模式：<strong>随机</strong>（泊松）、<strong>规则</strong>（间隔大致相等）、<strong>成团</strong>（一次来一小簇）。把 200 秒分成 200 个 1 秒窗口，数每个窗口的个数，算<strong>散度比</strong> = 方差 ÷ 平均。泊松约为 1；规则的小于 1（个数很整齐）；成团的大于 1（有的窗口空、有的窗口很多）。<strong>观察：</strong>看直方图是否贴着橙点、散度比偏离 1 多少，再选一类并点「检查」；「换一组数据」会清空你的选择。随机到来的活为什么会让一天的事等上一周，见<a href=\"../../../society/work/why-projects-run-late/#ch5\">《项目为什么总是延期》第 5 章</a>。",
     s5cv: "上：前 30 秒的到达；下：1 秒窗口个数的占比与同平均值的泊松分布",
     kind_poisson: "随机（泊松）",
     kind_regular: "规则（间隔均匀）",
@@ -164,8 +164,9 @@ const STR = {
     "site.bl.6": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.7": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.8": "<a href=\"../../basics/binomial-normal/\">二项分布到正态 · 钉板上长出的钟形</a>：<a href=\"../../basics/binomial-normal/#step4\">该课第 4 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.9": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.10": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">芯片为什么越来越难做</a>：<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch6\">该文第 6 章</a>；<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch10\">该文第 10 章</a>"
+    "site.bl.9": "<a href=\"../../../society/work/why-projects-run-late/\">项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律</a>：<a href=\"../../../society/work/why-projects-run-late/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.10": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.11": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">芯片为什么越来越难做</a>：<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch6\">该文第 6 章</a>；<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch10\">该文第 10 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -267,7 +268,7 @@ const STR = {
     nav5: "5 Is it Poisson?",
     s5step: "STEP 5 · ",
     s5k: "Use it to judge",
-    s5e: "This step asks: given a list of arrival times, how can you tell whether it is a Poisson process? Three arrival patterns share an average rate of 2 per second: <strong>random</strong> (Poisson), <strong>regular</strong> (nearly equal gaps), and <strong>clumped</strong> (small bursts at a time). Split 200 s into 200 windows of 1 s, count each, and compute the <strong>dispersion ratio</strong> = variance ÷ mean. Poisson gives about 1; regular gives below 1 (very even counts); clumped gives above 1 (some windows empty, some crowded). <strong>What to do:</strong> see whether the histogram hugs the orange dots and how far the ratio is from 1, pick a kind and press Check; “Next data” clears your pick.",
+    s5e: "This step asks: given a list of arrival times, how can you tell whether it is a Poisson process? Three arrival patterns share an average rate of 2 per second: <strong>random</strong> (Poisson), <strong>regular</strong> (nearly equal gaps), and <strong>clumped</strong> (small bursts at a time). Split 200 s into 200 windows of 1 s, count each, and compute the <strong>dispersion ratio</strong> = variance ÷ mean. Poisson gives about 1; regular gives below 1 (very even counts); clumped gives above 1 (some windows empty, some crowded). <strong>What to do:</strong> see whether the histogram hugs the orange dots and how far the ratio is from 1, pick a kind and press Check; “Next data” clears your pick. For why work that arrives at random can make a one-day job wait a week, see <a href=\"../../../society/work/why-projects-run-late/#ch5\">Why Projects Run Late, chapter 5</a>.",
     s5cv: "Top: arrivals in the first 30 s; bottom: share of 1 s windows by count, with a Poisson of the same mean",
     kind_poisson: "Random (Poisson)",
     kind_regular: "Regular (even gaps)",
@@ -330,8 +331,9 @@ const STR = {
     "site.bl.6": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.7": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.8": "<a href=\"../../basics/binomial-normal/\">Binomial to Normal · The Bell Curve Growing on a Pegboard</a>: <a href=\"../../basics/binomial-normal/#step4\">its step 4</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.9": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.10": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">Why Chips Are Getting Harder to Make</a>: <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch6\">its chapter 6</a>; <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch10\">its chapter 10</a>"
+    "site.bl.9": "<a href=\"../../../society/work/why-projects-run-late/\">Why Projects Run Late: The Planning Fallacy, Critical Path and Brooks's Law</a>: <a href=\"../../../society/work/why-projects-run-late/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.10": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.11": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">Why Chips Are Getting Harder to Make</a>: <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch6\">its chapter 6</a>; <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch10\">its chapter 10</a>"
   }
 };
 let currentLang = 'en';

@@ -1,6 +1,18 @@
 {
   "slug": "why-projects-run-late",
   "kind": "essay",
+  "created": "2026-12-23",
+  "category": "society",
+  "subtopic": "work",
+  "stage": "senior",
+  "status": "live",
+  "path": "society/work/why-projects-run-late/",
+  "tags": [
+    { "zh": "项目管理", "en": "Project Management" },
+    { "zh": "估时", "en": "Estimation" },
+    { "zh": "概率", "en": "Probability" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
   "version": "20261223b",

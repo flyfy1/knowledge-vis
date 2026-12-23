@@ -4,6 +4,7 @@
 Risk & return · the risk premium
 Stocks & bonds · ownership vs lending
 Auctions: bidding and telling the truth
+The critical path method and merge bias: why the path moves
 Tit for tat and direct reciprocity
 The dynastic cycle: a contested idea
 Ethical frameworks · consequences, rights, fairness and consent
@@ -37,6 +38,7 @@ Heaps' law: the more you read, the slower new words come
 High Wages, Cheap Energy and Induced Innovation (Allen)
 Loans create deposits
 How Many People Died in the Black Death
+The planning fallacy: planning for the best case again
 Forgiving mistakes: generous tit for tat
 The six categories and the three: how characters are classified
 The spoiler effect and independence of irrelevant alternatives
@@ -57,8 +59,10 @@ How new forms spread: preference and drift
 The shrinking tax base: heavier loads, more flight
 The banking panics of the 1930s and the shrinking of money
 Why common words are short: Zipf's law of abbreviation and efficient coding
+Hand-offs queue up: a day of work takes a week
 The yard-sale model: fair trades that concentrate wealth
 Character frequency and coverage: a few thousand characters cover a book
+The long tail of overruns: the middle project is on budget, the average is not
 The demographic transition and why fertility falls
 The eight-legged essay
 Elite overproduction
@@ -74,6 +78,7 @@ Money growth and inflation
 r > g and the tail of the wealth distribution
 The Statute of Labourers: Capping Wages by Law
 Tonogenesis: where tones come from
+Brooks's law: adding people to a late project
 China's silver standard in the 1930s
 Pinyin input and Unicode: guessing characters, numbering them once
 The Condorcet paradox (majority cycles)
@@ -103,6 +108,7 @@ The frontier of research on the keju (2026)
 Frontier: bits per second, bits per character
 Spreading on networks: thresholds, hubs and complex contagion
 The population frontier (December 2026)
+Reference class forecasting: how similar projects turned out
 The Smoot-Hawley tariff
 The frontier of research on state collapse (2026)
 Strategic voting and the Gibbard–Satterthwaite theorem
@@ -115,6 +121,7 @@ What ended the Great Depression: open debates (2026)
 The frontier of language change (2026)
 Loan amortisation and extra payments
 Ancient DNA and the Black Death: Open Questions (2026)
+The frontier of project forecasting: what is not known
 Apportionment and the Alabama paradox
 Inflation, the real rate and the opportunity cost of prepaying
 Monetary transmission and its lags

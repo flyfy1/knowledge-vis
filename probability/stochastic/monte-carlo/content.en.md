@@ -216,7 +216,7 @@ nav6: 6 Finale · Challenge
 
 Step 6 · Finale {#s6k .step-kicker i18n=text}
 
-Every “random” number on this page is **seeded pseudorandomness** (the mulberry32 algorithm): fix the seed and the entire point sequence is determined — the same seed replays it point for point. That is not cheating; it is exactly what a scientific experiment wants: **results you can re-check**. Verify it yourself below: record the first 10 points of a seed, then press “replay with the same seed” and watch them land again, one for one. {#s6e .explain}
+Every “random” number on this page is **seeded pseudorandomness** (the mulberry32 algorithm): fix the seed and the entire point sequence is determined — the same seed replays it point for point. That is not cheating; it is exactly what a scientific experiment wants: **results you can re-check**. Verify it yourself below: record the first 10 points of a seed, then press “replay with the same seed” and watch them land again, one for one. Finish dates of projects are often estimated by repeated sampling too; see [[why-projects-run-late#ch3|Why Projects Run Late, chapter 3]]. {#s6e .explain}
 
 ::: html step6-1
 s6seedLab: Seed
