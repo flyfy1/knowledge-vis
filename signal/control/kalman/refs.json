@@ -1,7 +1,48 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "kalman",
- "refs": [],
+ "refs": [
+  {
+   "from": "s1e",
+   "to": "central-limit-theorem",
+   "anchor": "step3"
+  },
+  {
+   "from": "s1e",
+   "to": "bayes-updating",
+   "anchor": "step5"
+  },
+  {
+   "from": "s4e",
+   "to": "eigenvectors",
+   "anchor": "step5"
+  },
+  {
+   "from": "x8p2",
+   "to": "inside-a-phone",
+   "anchor": null
+  },
+  {
+   "from": "x8p2",
+   "to": "how-weather-is-forecast",
+   "anchor": "ch4"
+  },
+  {
+   "from": "x8p4",
+   "to": "bayes-updating",
+   "anchor": null
+  },
+  {
+   "from": "x8p8",
+   "to": "inverted-pendulum",
+   "anchor": null
+  },
+  {
+   "from": "x8p8",
+   "to": "pid-control",
+   "anchor": null
+  }
+ ],
  "backlinks": [
   {
    "from": "how-weather-is-forecast",

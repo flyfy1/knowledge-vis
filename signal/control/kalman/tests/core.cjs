@@ -1,10 +1,10 @@
 'use strict';
-// Kalman filter (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Kalman filter core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const grid = (a, b, s) => { const out = []; for (let v = a; v <= b + 1e-9; v += s) out.push(Math.round(v * 1000) / 1000); return out; };
@@ -127,8 +127,6 @@ const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8'), app = fs.rea
 for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRINGS.zh[m[1]] !== undefined, 'missing key ' + m[1]);
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
 for (const id of ['sp0', 'sr0', 'w0', 'snap0', 's01', 'next1', 'play1', 'reset1', 'reroll1', 'sq2', 'sr2', 'play2', 'all2', 'q3', 'reroll3', 'k4', 'play4', 'reroll4', 'zoom4', 'g5a', 'g5b']) ok(html.includes(`id="${id}"`), 'control ' + id);
-ok(!/canvas-label-guard/.test(html), 'no label guard');
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'provenance placeholder');
 
 // ---- deep links land on existing step anchors ----
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
@@ -139,7 +137,14 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../signal/control/kalman/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 8; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- worked examples and tables added at this address ----
+{ const figs = n => fs.readdirSync(path.join(dir, 'figures')).filter(x => x.startsWith('step' + n + '-')).map(x => fs.readFileSync(path.join(dir, 'figures', x), 'utf8')).join('');
+  const b = M.blend(0.5, 1, 0.6); near(b.K, 0.735, 5e-4, 'example K'); near(b.bestX, 10.88, 5e-3, 'example x'); near(b.bestSd, 0.51, 5e-3, 'example sd');
+  const r2 = [...figs(2).matchAll(/<tr><td>(\d)<\/td><td>([\d.]+)<\/td><td>([\d.]+)<\/td><td>([\d.]+)<\/td><td>([\d.]+)<\/td><td>([\d.]+)<\/td>/g)]; ok(r2.length === 4, 'four rows by hand');
+  let x = 10, P = 1; for (const r of r2) { const Pm = P + 0.09, f = M.fuse(x, Pm, +r[2], 1); x = f.x; P = f.P; near(+r[3], Pm, 6e-4, 'P-'); near(+r[4], f.K, 6e-4, 'K'); near(+r[5], x, 6e-3, 'x'); near(+r[6], P, 6e-4, 'P'); }
+  const r4 = [...figs(4).matchAll(/<tr><td>([\d.]+)<\/td><td>([\d.]+)<\/td><td>([\d.]+)<\/td><td data-i18n="([^"]+)">/g)]; ok(r4.length === 5, 'five ratios');
+  for (const r of r4) { const s = M.steady(+r[1], 1); near(+r[2], s.K, 6e-4, 'settled K'); near(+r[3], s.sdPost, 6e-3, 'settled sd'); near(parseFloat(STRINGS.en[r[4]]), 2 / s.K - 1, 0.06, 'window'); } }
 
 console.log(`PASS kalman core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);

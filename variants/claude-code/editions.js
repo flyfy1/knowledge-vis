@@ -81,11 +81,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "kalman",
-  "original": "kalman",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "sorting",
   "original": "sorting",
   "model": "claude-opus-5-5"
