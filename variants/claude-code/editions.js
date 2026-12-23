@@ -890,9 +890,4 @@ window.CLAUDE_EDITIONS = [
   "original": "fees-compounding",
   "model": "claude-opus-5-5"
  },
- {
-  "slug": "interest-rates-bonds",
-  "original": "interest-rates-bonds",
-  "model": "claude-opus-5-5"
- }
 ];
