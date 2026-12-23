@@ -255,7 +255,7 @@
     <h2 data-i18n="ch3.title">B 超：听回声的时间</h2>
     <p class="law" data-i18n-html="ch3.law">探头发出一个极短的超声脉冲，它在两种组织的交界处反射回一小部分；声音在软组织里走得差不多一样快，所以从发出到听到回声的时间，就直接告诉你交界面有多深。反射多少由两边的声阻抗差决定。</p>
     <p data-i18n-html="ch3.p1">蝙蝠在黑夜里抓虫子，靠的是自己发出的叫声和回声。第一次世界大战期间，法国物理学家朗之万用压电晶体在水下发声、听回声，找潜艇，这就是声呐。压电晶体通电会变形、受压会出电，同一块晶体既能当喇叭又能当麦克风。1950 年代，苏格兰格拉斯哥的妇产科医生唐纳德借来工业上探测金属裂缝的超声探伤仪，先拿切下来的肿瘤和牛排试，再用在病人身上，1958 年在《柳叶刀》上发表了腹部肿块的超声图像。不久，超声就成了看胎儿的标准办法。</p>
-    <p data-i18n-html="ch3.p2">声音是介质里压缩和稀疏的波（见<a href="../../../physics/waves/sound-waves/#step1">《声音是波》第 1 步</a>）。人耳听得见的最高大约 2 万赫兹；B 超用的是 2 到 15 兆赫兹，比耳朵的上限高上百倍，所以叫超声。在软组织里，声速大约 1540 米每秒，肝、肾、肌肉之间只差几个百分点；机器就按 1540 来换算：<strong>深度 = 声速 × 时间 ÷ 2</strong>，除以 2 是因为声音走了一个来回。</p>
+    <p data-i18n-html="ch3.p2">声音是介质里压缩和稀疏的波（见<a href="../../../physics/waves/sound-waves/#step1">《声波是什么？》第 1 步</a>）。人耳听得见的最高大约 2 万赫兹；B 超用的是 2 到 15 兆赫兹，比耳朵的上限高上百倍，所以叫超声。在软组织里，声速大约 1540 米每秒，肝、肾、肌肉之间只差几个百分点；机器就按 1540 来换算：<strong>深度 = 声速 × 时间 ÷ 2</strong>，除以 2 是因为声音走了一个来回。</p>
     <figure class="dia" id="dg-echo" data-dg="echo"><svg viewBox="0 0 360 340" role="img" data-i18n-aria="dg.echo.aria" aria-label="示意图：左侧是从上到下的脂肪、肝和骨三层，一个向下的箭头和两个向上的回声箭头；右侧一条向下的时间轴上标出两个回声"><defs><marker id="ah-ec" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a3aab8"/></marker></defs>
 <rect x="40" y="14" width="80" height="26" rx="6" fill="#1a1f2b" stroke="#e9b949" stroke-width="1.6"/>
 <text x="130" y="32" font-size="14" class="g" data-i18n="dg.echo.probe">探头</text>
@@ -580,10 +580,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源（凭记忆列出，按“先出稿”的要求未逐条重新查证）。</strong>J. T. Bushberg、J. A. Seibert、E. M. Leidholdt、J. M. Boone，The Essential Physics of Medical Imaging（第 3 版，2012）：X 光衰减、CT、超声、核磁、PET 和剂量的总论。A. C. Kak、M. Slaney，Principles of Computerized Tomographic Imaging（IEEE Press，1988）：拉东变换、滤波反投影和斜坡滤波核。L. A. Shepp、B. F. Logan，The Fourier reconstruction of a head section（IEEE Trans. Nucl. Sci.，1974）：假头模型。NIST X-Ray Mass Attenuation Coefficients（J. H. Hubbell、S. M. Seltzer）：质量衰减系数。R. W. Brown 等，Magnetic Resonance Imaging: Physical Principles and Sequence Design（第 2 版，2014）：拉莫尔频率、弛豫、k 空间。ICRP 第 103 号出版物（2007）：有效剂量与名义风险系数；ICRP 第 128 号出版物：放射性药物的剂量系数。UNSCEAR 2008 年报告：天然本底。各检查的典型剂量参考了美国放射学会和北美放射学会面向公众的网站 RadiologyInfo 这一类表格。历史部分：伦琴（1895）、拉东（1917）、科马克（1963–64）、豪斯菲尔德（1971–73）、唐纳德等（《柳叶刀》，1958）、布洛赫和珀塞尔（1946）、达马迪安（《科学》，1971）、劳特伯（《自然》，1973）。前沿各条的出处是相应的 FDA 公告、厂商和研究机构的新闻稿。逐条的说明和不确定的地方见本页目录里的 BRIEF.md。</p><p><strong>模型。</strong>第 1 章：单一能量的 X 光穿过几层均匀材料，I = I₀e^(−Σμd)，质量衰减系数在 20–150 keV 之间取八个点做对数插值，软组织密度 1.05、骨 1.92、肺 0.26 g/cm³。第 2 章：改进的 Shepp–Logan 假头，投影是椭圆的精确线积分，平行射线，96×96 像素，Ram–Lak 斜坡核在空间域卷积，线性插值反投影；直接反投影的误差先按最小二乘缩放再算。第 3 章：平面界面、垂直入射，反射率 ((Z₂−Z₁)/(Z₂+Z₁))²，吸收按 dB/(cm·MHz) 线性随频率增加，机器按 1540 m/s 换算深度。第 4 章：Δf = 2f₀v cosθ/c，脉冲重复频率由最深的回声时间决定。第 5 章：自旋回波信号 PD(1−e^(−TR/T1))e^(−TE/T2)，1.5 特斯拉下的典型 T1、T2。第 6 章：128 点的一维物体，离散傅里叶变换和它的逆。第 7 章：扫描时间 = TR × 行数 ÷ 回波链长。第 8 章：指数衰减，氟-18 半衰期 109.8 分钟，飞行时间 Δx = cΔt/2。第 9 章：剂量相加、本底和飞行按剂量率乘时间。所有参数都是为模型挑的典型值。这篇文章由 Claude（Anthropic 的 AI）写成。</p></div></footer>
 
-<script src="models.js?v=20261223cm"></script>
-<script src="copy.zh.js?v=20261223cm"></script>
-<script src="copy.en.js?v=20261223cm" onerror="void 0"></script>
-<script src="app.js?v=20261223cm"></script>
+<script src="models.js?v=20261223co"></script>
+<script src="copy.zh.js?v=20261223co"></script>
+<script src="copy.en.js?v=20261223co" onerror="void 0"></script>
+<script src="app.js?v=20261223co"></script>
 <script defer src="../../../site-nav.js?v=sn-20261223c"></script>
 </body>
 </html>
