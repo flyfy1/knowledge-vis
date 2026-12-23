@@ -29,5 +29,9 @@
   "status": "live",
   "path": "math/applied/game-theory/",
   "created": "2026-10-29",
-  "order": 1240
+  "order": 1240,
+  "layout": "framed",
+  "table": {
+    "type": "i18n"
+  }
 }

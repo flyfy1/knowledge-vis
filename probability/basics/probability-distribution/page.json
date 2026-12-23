@@ -29,5 +29,9 @@
   "status": "live",
   "path": "probability/basics/probability-distribution/",
   "created": "2026-10-29",
-  "order": 1180
+  "order": 1180,
+  "layout": "framed",
+  "table": {
+    "type": "i18n"
+  }
 }

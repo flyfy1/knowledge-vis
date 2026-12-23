@@ -79,6 +79,8 @@ HOME_TEST_URL=http://127.0.0.1:18871/ node tests/home-redesign.cjs   # 浏览器
 # 站点模板（改了 scripts/build-pages.cjs、scripts/lib/template.cjs、scripts/convert-essay.cjs、templates/ 或任何带 "layout" 的 page.json 的页面时跑）
 node scripts/build-pages.cjs --all --check        # 已迁移页面的生成物与源文件一致 + 双语对齐 + [[引用]] + 数字绑定
 node tests/site-template.cjs                      # 夹具构建、失败模式、转换器 round trip
+node tests/framed.cjs                             # "layout": "framed" 页面的内容格式
+node tests/markdown-sources.cjs                   # 登记的课和文章都要有 content.zh.md / content.en.md（例外按名字列出）
 # 站点登记表（page.json → pages.config.js KNOWLEDGE_PAGES、site-registry.json、CONCEPT-MAP 页面概念表、specs/atlas-edge-todo.md）
 node scripts/build-registry.cjs --check
 node tests/build-registry.cjs
@@ -93,7 +95,7 @@ node tests/offline.cjs
 OFFLINE_BASE_URL=http://127.0.0.1:18871/ OFFLINE_PKG_DIR=<发布包目录> node tests/offline-browser.cjs   # 浏览器，要先建发布包
 ```
 
-- **已迁移到站点模板的页面**（目录里的 `page.json` 有 `"layout"`；只有登记字段、没有 `layout` 的 `page.json` 是手写页面的登记行）：改 `content.zh.md` / `content.en.md` / `figures/` / `page.json`，再跑 `node scripts/build-pages.cjs <页面目录>`；不要手改生成的 `index.html`、`copy.*.js`、`refs.json`。细则见 [specs/site-template.md](specs/site-template.md)。
+- **已迁移到站点模板的页面**（目录里的 `page.json` 有 `"layout"`；只有登记字段、没有 `layout` 的 `page.json` 是手写页面的登记行）：改 `content.zh.md` / `content.en.md` / `figures/` / `page.json`，再跑 `node scripts/build-pages.cjs <页面目录>`；不要手改生成的 `index.html`、`copy.*.js`、`i18n.js`、`refs.json`（`"framed"` 页面的 HTML 外框在 `layout.html`）。合并时若对方在生成文件里加了改动（页面转换前开的分支），先搬进 `content.*.md` 再构建，否则会丢。细则见 [specs/site-template.md](specs/site-template.md)。
   - 已迁移页面的「被这些页面引用」是生成的：任何页面（迁移与否）新加、删掉或改了指向已迁移页面的链接，被指向的页面就会漂移，`--all --check` 和 Pages 工作流会失败，直到跑一次 `node scripts/build-pages.cjs --all` 并把重建的页面一起提交。
   - 页面测试读 `index.html` 时用 `scripts/lib/prefill.cjs` 的 `unprefill(html, Z)` 去掉预填的中文（只去掉预填的，手写的仍会被查出来）；按 copy 表数链接时跳过生成的 `site.*` 键。
 - 新增长文（一篇讲透一个领域）：标准、文件布局与登记步骤见 [specs/essays.md](specs/essays.md)。

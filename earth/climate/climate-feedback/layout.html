@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>气候反馈 · 能量账本</title>
+  <link rel="stylesheet" href="style.css"><script src="../../../canvas-label-guard.js"></script>
+<script src="i18n.js?v=20261223md" defer></script>
+<script src="app.js?v=20261223md" defer></script>
+  <link rel="stylesheet" href="../../../edition-compare.css">
+{{siteNavCss}}
+</head>
+<body>
+<header class="site-head">
+  <div class="head-top"><a class="back-link" href="/" data-i18n="back">{{zh:back}}</a><div class="lang-toggle"><button data-lang="zh">中</button><button data-lang="en">EN</button></div></div>
+  <p class="eyebrow" data-i18n="eyebrow">EARTH &amp; SPACE · CAUSAL VISUAL</p>
+  <h1 data-i18n="title">{{zh:title}}</h1>
+  {{prose:page}}
+</header>
+<p class="edition-compare"><a href="../../../variants/claude-code/climate-feedback/"><span class="ec-zh" lang="zh-CN">对照 Claude Code 版 →</span><span class="ec-en" lang="en">Compare with the Claude Code edition →</span></a></p>
+<nav class="step-nav"><a href="#step0" data-i18n="nav0">{{zh:nav0}}</a><a href="#step1" data-i18n="nav1">{{zh:nav1}}</a><a href="#step2" data-i18n="nav2">{{zh:nav2}}</a><a href="#step3" data-i18n="nav3">{{zh:nav3}}</a></nav>
+<main>
+<section class="step" id="step0">
+  <div class="step-inner">
+    {{prose:step0}}
+    <h2 data-i18n="s0t">{{zh:s0t}}</h2>
+    {{prose:step0-2}}
+    <div class="stage"><canvas id="energyCanvas" height="300" aria-label="energy balance visualization"></canvas></div>
+    <div class="controls three">
+      <label class="control"><span data-i18n="co2">{{zh:co2}}</span><b id="co2Val">420 ppm</b><input id="co2" type="range" min="280" max="800" step="5" value="420"></label>
+      <label class="control"><span data-i18n="albedo">{{zh:albedo}}</span><b id="albedoVal">0.30</b><input id="albedo" type="range" min="0.20" max="0.40" step="0.01" value="0.30"></label>
+      <label class="control"><span data-i18n="water">{{zh:water}}</span><b id="waterVal">50%</b><input id="water" type="range" min="0" max="100" value="50"></label>
+    </div>
+    <div class="metrics"><div><span data-i18n="forcing">{{zh:forcing}}</span><strong id="forcingVal">2.1</strong><small>W/m²</small></div><div><span data-i18n="temp">{{zh:temp}}</span><strong id="tempVal">15.0</strong><small>°C</small></div><div><span data-i18n="absorbed">{{zh:absorbed}}</span><strong id="absorbedVal">238</strong><small>W/m²</small></div></div>
+    <p class="readout" id="energyReadout" aria-live="polite"></p>
+    {{prose:step0-3}}
+  </div>
+</section>
+<section class="step" id="step1">
+  <div class="step-inner">
+    {{prose:step1}}
+    <h2 data-i18n="s1t">{{zh:s1t}}</h2>
+    {{prose:step1-2}}
+    <div class="stage"><canvas id="carbonCanvas" height="280" aria-label="carbon budget visualization"></canvas></div>
+    <div class="controls two"><label class="control"><span data-i18n="emissions">{{zh:emissions}}</span><b id="emissionsVal">40 GtC/yr</b><input id="emissions" type="range" min="0" max="60" step="1" value="40"></label><label class="control"><span data-i18n="uptake">{{zh:uptake}}</span><b id="uptakeVal">55%</b><input id="uptake" type="range" min="0" max="90" value="55"></label></div>
+    <p class="readout" id="carbonReadout" aria-live="polite"></p>
+    <div class="misconception"><span class="badge" data-i18n="common">{{zh:common}}</span><span data-i18n="misCarbon">{{zh:misCarbon}}</span><strong data-i18n="correctCarbon">{{zh:correctCarbon}}</strong></div>
+  </div>
+</section>
+<section class="step" id="step2">
+  <div class="step-inner">
+    {{prose:step2}}
+    <h2 data-i18n="s2t">{{zh:s2t}}</h2>
+    {{prose:step2-2}}
+    <div class="stage"><canvas id="loopCanvas" height="330" aria-label="climate feedback loop visualization"></canvas></div>
+    <div class="feedback-grid"><button class="feedback-card active" data-feedback="ice"><span>❄️</span><strong data-i18n="ice">{{zh:ice}}</strong><small data-i18n="iceDesc">{{zh:iceDesc}}</small></button><button class="feedback-card active" data-feedback="water"><span>💧</span><strong data-i18n="waterVapor">{{zh:waterVapor}}</strong><small data-i18n="waterDesc">{{zh:waterDesc}}</small></button><button class="feedback-card" data-feedback="cloud"><span>☁️</span><strong data-i18n="cloud">{{zh:cloud}}</strong><small data-i18n="cloudDesc">{{zh:cloudDesc}}</small></button></div>
+    <p class="readout" id="loopReadout" aria-live="polite"></p>
+    {{prose:step2-3}}
+  </div>
+</section>
+<section class="step" id="step3">
+  <div class="step-inner">
+    {{prose:step3}}
+    <h2 data-i18n="s3t">{{zh:s3t}}</h2>
+    {{prose:step3-2}}
+    <div class="quiz" id="quiz"><button data-answer="a" data-i18n="qA">{{zh:qA}}</button><button data-answer="b" data-i18n="qB">{{zh:qB}}</button><button data-answer="c" data-i18n="qC">{{zh:qC}}</button></div>
+    <div class="btn-row"><button class="btn primary" id="checkQuiz" data-i18n="check">{{zh:check}}</button><button class="btn" id="resetQuiz" data-i18n="reset">{{zh:reset}}</button></div>
+    <p class="quiz-result" id="quizResult" aria-live="polite"></p>
+    {{prose:step3-3}}
+  </div>
+</section>
+</main>
+<footer data-i18n="foot">{{zh:foot}}</footer>
+{{siteNavJs}}
+</body>
+</html>

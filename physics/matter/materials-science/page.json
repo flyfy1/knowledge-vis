@@ -29,5 +29,9 @@
   "status": "live",
   "path": "physics/matter/materials-science/",
   "created": "2026-10-29",
-  "order": 1230
+  "order": 1230,
+  "layout": "framed",
+  "table": {
+    "type": "i18n"
+  }
 }
