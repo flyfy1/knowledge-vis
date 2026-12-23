@@ -331,5 +331,12 @@ window.ESSAY_COPY.en = {
   "site.crumb.aria": "Breadcrumb",
   "site.crumb.home": "Home",
   "site.crumb.cat": "Computing & AI",
-  "site.crumb.sub": "Foundations of Computing"
+  "site.crumb.sub": "Foundations of Computing",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../algorithms/sorting/\">Sorting & Big O · The Shape of Growth</a>: <a href=\"../../algorithms/sorting/#step4\">its step 4</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.2": "<a href=\"../how-a-transistor-becomes-a-gate/\">How a Transistor Becomes a Logic Gate</a>: <a href=\"../how-a-transistor-becomes-a-gate/#ch10\">its chapter 10</a>",
+  "site.bl.3": "<a href=\"../../systems/how-a-cpu-does-math/\">How a CPU Does Math: Real Numbers, and Many at Once</a>: <a href=\"../../systems/how-a-cpu-does-math/#ch14\">its chapter 14</a>",
+  "site.bl.4": "<a href=\"../../systems/how-a-cpu-runs-a-program/\">How a CPU Runs a Program</a>: <a href=\"../../systems/how-a-cpu-runs-a-program/#ch4\">its chapter 4</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.5": "<a href=\"../../systems/switches-that-compute/\">How a Pile of Switches Learned to Do Arithmetic</a>: <a href=\"../../systems/switches-that-compute/#ch2\">its chapter 2</a> → <a href=\"#ch2\">this page chapter 2</a>; <a href=\"../../systems/switches-that-compute/#ch4\">its chapter 4</a> → <a href=\"#ch5\">this page chapter 5</a>; <a href=\"../../systems/switches-that-compute/#ch8\">its chapter 8</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.6": "<a href=\"../../../math/arithmetic/area-model/\">Multiplication Is Area · Arrays Become a Tiled Floor</a>: <a href=\"../../../math/arithmetic/area-model/#step3\">its step 3</a> → <a href=\"#ch6\">this page chapter 6</a>"
 };

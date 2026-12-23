@@ -123,7 +123,70 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "sorting",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-a-transistor-becomes-a-gate",
+   "links": [
+    {
+     "from": "ch10",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-a-cpu-does-math",
+   "links": [
+    {
+     "from": "ch14",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-a-cpu-runs-a-program",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "switches-that-compute",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    },
+    {
+     "from": "ch4",
+     "to": "ch5"
+    },
+    {
+     "from": "ch8",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "area-model",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
  "related": [],
  "bindings": [
   "c2.f3",

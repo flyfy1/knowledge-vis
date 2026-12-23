@@ -343,6 +343,8 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "数学基础",
   "site.crumb.sub": "微积分与分析",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../computing/foundations/from-truth-tables-to-an-alu/\">从一张真值表到一台运算器</a>：<a href=\"../../../computing/foundations/from-truth-tables-to-an-alu/#ch3\">该文第 3 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/gradient-descent/\">梯度下降 · 摸黑下山</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/taylor-series/\">泰勒级数 · 把曲线一项项贴上去</a>",

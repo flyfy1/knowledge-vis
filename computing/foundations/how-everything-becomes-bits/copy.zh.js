@@ -356,6 +356,8 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "计算与智能",
   "site.crumb.sub": "计算基础",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../from-truth-tables-to-an-alu/\">从一张真值表到一台运算器</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/entropy/\">熵 · 惊讶的平均值</a>",
   "site.rel.2": "<a href=\"../../systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>",

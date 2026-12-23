@@ -168,6 +168,7 @@
     <p class="sub" data-i18n-html="hero.sub">手里只有与、或、非三种门。<br>随便给我一张表，我一定能搭出照着它做的电路吗？</p>
     <p class="lead" data-i18n-html="hero.lead">一定能，而且有一个不用动脑筋的配方：<strong>表里每一行输出为 1，就为它做一个“与”，再把所有的“与”用“或”合起来。</strong>运算器（ALU）就是这样一块电路：输入是两个数和一个“做哪种运算”的编号，输出是结果和几个标志，里面没有任何会“思考”的东西。难的不是搭出来，而是搭得小、搭得快。第 1 章讲只有 0 和 1 的算术。第 2 章是那个万能配方，第 3 章把它给出的大电路化简，第 4 章讲会选路的电路。第 5 章让加法不必一位一位地等进位，第 6 章用加法器做减法、比较、移位和乘法。第 7 章把它们拼成一台 8 位运算器。第 8 章说真芯片差在哪，第 9 章是前沿，第 10 章把同一套方法用在日常的规则和代码的 if 上。</p>
     <p class="note" data-i18n-html="hero.note">这是“计算的基本原理”八篇里的第三篇。上一层（<a href="../how-a-transistor-becomes-a-gate/">晶体管是怎么变成逻辑门的</a>）给了我们两样东西：总能给出干净 0 和 1 的门，以及一个事实，信号每过一个门都要等一小会儿。再往下一层（<a href="../how-everything-becomes-bits/">一切是怎么变成 0 和 1 的</a>）说明了数可以写成一串位。最好先知道二进制怎么数（<a href="../../systems/switches-that-compute/#ch3">二进制计数</a>）；<a href="../../systems/switches-that-compute/">一堆开关是怎么学会算数的</a>用十一章走完全程，是这个系列前几层的短版本。这篇文章是 AI 写的；第 4 章的芯片事实、第 9 章的公司说法和主要年份在 2026 年 12 月 23 日对照出处查过，其余背景凭作者的知识写成。文中的电路都是真的：每个门数和延迟都是从页面里那张由门连成的网上数出来的。数法只有一条：一个两输入的与、或、异或，或者一个非，都算 1 个门、1 份延迟。那个短版本只数与非门，所以同样的电路在那里数字更大，第 7 章会把两本账对上。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-from-truth-tables-to-an-alu-20261223" data-source-revision="0bac4a9273347caa4192f6ab49569c2da6aa65c9" data-model="claude-opus-5-6" data-thinking="thinking unavailable"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；所有门数、延迟和运算结果由页面代码算出并有测试钉住；第 4 章的芯片事实、第 9 章的公司说法和主要年份于 2026-12-23 由另一个 Agent（claude-opus-5-6）独立评审并对照出处核对，其余背景凭作者的知识写成。</span><span class="provenance-en" lang="en">This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; every gate count, delay and result comes from the page's own code and is pinned by tests; on 2026-12-23 a separate agent (claude-opus-5-6) reviewed the essay independently and checked the chip facts in chapter 4, the company claims in chapter 9 and the main dates against sources; the rest of the background is the writer's own knowledge.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-6 · 思考深度：thinking unavailable</span><span class="provenance-en" lang="en">Model: claude-opus-5-6 · Thinking: thinking unavailable</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：布尔代数是什么？只有两个数的算术；怎样把任意一张真值表变成电路？；怎样化简电路？卡诺图：把相邻的 1 圈在一起；译码器和多路选择器是什么？会选路的电路；加法器为什么慢？让进位提前算出来；计算机怎么做减法、比较、移位和乘法？；ALU 里面有什么？拼出小机的运算器；真机和这个模型差在哪；前沿在哪（2026 年 12 月）；能用的：怎样检查一条规则有没有漏洞。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: What Is Boolean Algebra? Arithmetic with Two Numbers; How Do You Turn a Truth Table into a Logic Circuit?; How Do You Simplify Logic? Karnaugh Maps, Explained; What Are Decoders and Multiplexers?; Why Is a Ripple-Carry Adder Slow, and How Does Carry-Lookahead Fix It?; How Do Computers Subtract, Compare, Shift and Multiply?; What Is Inside an ALU? Building One for the Tiny; How Do Real ALUs Differ from This Model?; The Frontier: Can AI Design Better Circuits? (December 2026); How Do You Check a Rule, or an if Statement, for Gaps?.</span></p><p>claude-code-from-truth-tables-to-an-alu-20261223 · <a href="https://github.com/flyfy1/knowledge-vis/commit/0bac4a9273347caa4192f6ab49569c2da6aa65c9"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 0bac4a92</a></p></details>
   </div>
 </header>
 
@@ -449,14 +450,27 @@
     <p data-i18n-html="ch10.links">这一层交给上一层的是一块会算的电路：给它两个数和一个编号，它给出结果和三个标志。可它没有记忆，输入一撤，答案就没了。下一层（《电路是怎么记住事情、又一步一步往前走的》）要让电路记住事情，跟着节拍一步一步地走；再上一层把运算器、存储和控制拼成完整的小机。相关的文章：<a href="../../systems/switches-that-compute/">一堆开关是怎么学会算数的</a>（前几层的短版本），<a href="../../systems/how-a-cpu-does-math/">CPU 是怎么算小数的，又怎么一次算一排</a>（带小数点的数），<a href="../../systems/how-a-cpu-runs-a-program/">CPU 是怎么运行一个程序的</a>（真的处理器），<a href="../what-computers-cannot-compute/">什么是“计算”，有什么是永远算不出来的</a>（再大的电路也有算不了的）。</p>
   </div>
 </section>
+<section class="site-xref" id="linked-from" data-no-autolink>
+  <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../algorithms/sorting/">排序与大 O · 增长的形状</a>：<a href="../../algorithms/sorting/#step4">该课第 4 步</a> → <a href="#ch5">本页第 5 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../how-a-transistor-becomes-a-gate/">晶体管是怎么变成逻辑门的</a>：<a href="../how-a-transistor-becomes-a-gate/#ch10">该文第 10 章</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../systems/how-a-cpu-does-math/">CPU 是怎么算小数的，又怎么一次算一排</a>：<a href="../../systems/how-a-cpu-does-math/#ch14">该文第 14 章</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../systems/how-a-cpu-runs-a-program/">CPU 是怎么运行一个程序的</a>：<a href="../../systems/how-a-cpu-runs-a-program/#ch4">该文第 4 章</a> → <a href="#ch7">本页第 7 章</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../systems/switches-that-compute/">一堆开关是怎么学会算数的</a>：<a href="../../systems/switches-that-compute/#ch2">该文第 2 章</a> → <a href="#ch2">本页第 2 章</a>；<a href="../../systems/switches-that-compute/#ch4">该文第 4 章</a> → <a href="#ch5">本页第 5 章</a>；<a href="../../systems/switches-that-compute/#ch8">该文第 8 章</a> → <a href="#ch7">本页第 7 章</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../../../math/arithmetic/area-model/">乘法是面积 · 点阵铺成一块地</a>：<a href="../../../math/arithmetic/area-model/#step3">该课第 3 步</a> → <a href="#ch6">本页第 6 章</a></li>
+    </ul>
+  </div>
+</section>
 </main>
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源（论文的题目和年份已核对；没有逐篇通读）。</strong>C. E. Shannon，A Symbolic Analysis of Relay and Switching Circuits，1938（硕士论文 1937）；The Synthesis of Two-Terminal Switching Circuits，Bell System Technical Journal，1949。M. Karnaugh，The Map Method for Synthesis of Combinational Logic Circuits，1953。E. J. McCluskey，Minimization of Boolean Functions，Bell System Technical Journal，1956。P. M. Kogge、H. S. Stone，A Parallel Algorithm for the Efficient Solution of a General Class of Recurrence Equations，IEEE Transactions on Computers，1973。C. S. Wallace，A Suggestion for a Fast Multiplier，1964。教科书：D. Harris、S. Harris，Digital Design and Computer Architecture；N. Weste、D. Harris，CMOS VLSI Design（两本教科书没有打开）。第 4 章：英特尔 1994 财年年报里关于 4.75 亿美元的说明（经转引核对）；K. Shirriff 对奔腾除法器芯片的分析（righto.com，2024）；AMD Versal Premium VP1902 产品简介（约 846 万张 6 输入查找表）。</p><p><strong>前沿（第 9 章）。</strong>R. Roy 等，PrefixRL: Optimization of Parallel Prefix Circuits using Deep Reinforcement Learning，DAC 2021（arXiv 2205.07000），以及英伟达的技术博客 Designing Arithmetic Circuits with Deep Reinforcement Learning（2022）；Google DeepMind，MuZero, AlphaZero, and AlphaDev: Optimizing computer systems（2023 年 6 月 12 日）；IWLS 2023 编程竞赛说明（iwls.org）；Google DeepMind，AlphaEvolve（2025 年 5 月 14 日）。以上在 2026 年 12 月 23 日打开过。</p><p><strong>模型。</strong>所有电路都是由与、或、非、异或四种门连成的网，每个门算 1 个、延迟 1 份，不计扇出和导线。化简是奎因–麦克拉斯基加上精确搜索，得到的是积之和里门数最少的一种。运算器的编号和标志规则写在本系列共用的小机规格里。这篇文章由 Claude（Anthropic 的 AI）写成。</p></div></footer>
 
-<script src="models.js?v=20261222a"></script>
-<script src="copy.zh.js?v=20261222a"></script>
-<script src="copy.en.js?v=20261222a" onerror="void 0"></script>
-<script src="app.js?v=20261222a"></script>
+<script src="models.js?v=20261223a"></script>
+<script src="copy.zh.js?v=20261223a"></script>
+<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
+<script src="app.js?v=20261223a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

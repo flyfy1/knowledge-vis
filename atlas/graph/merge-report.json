@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1480,
-    "edges": 2619,
+    "nodes": 1487,
+    "edges": 2631,
     "trails": 14,
     "questions": 124,
-    "fragments": 314
+    "fragments": 315
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -16342,13 +16342,13 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3298368,
+  "sizeBytes": 3312753,
   "questionsBytes": 173006,
-  "combinedBytes": 3471374,
-  "indexBytes": 59559,
+  "combinedBytes": 3485759,
+  "indexBytes": 59819,
   "chunkBytes": {
     "math.nodes": 67019,
-    "math.edges": 202484,
+    "math.edges": 203042,
     "math.questions": 36438,
     "waves.nodes": 74385,
     "waves.edges": 158983,
@@ -16371,8 +16371,8 @@
     "earth.nodes": 41408,
     "earth.edges": 75386,
     "earth.questions": 6822,
-    "computing.nodes": 493912,
-    "computing.edges": 455688,
+    "computing.nodes": 500055,
+    "computing.edges": 461881,
     "computing.questions": 2766,
     "society.nodes": 296574,
     "society.edges": 455856,
@@ -16381,12 +16381,12 @@
     "tech.edges": 103872,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 55820,
-    "titles.en": 65349
+    "titles.zh": 56125,
+    "titles.en": 65699
   },
   "titleBytes": {
-    "zh": 55820,
-    "en": 65349
+    "zh": 56125,
+    "en": 65699
   },
-  "upfrontBytes": 124908
+  "upfrontBytes": 125518
 }

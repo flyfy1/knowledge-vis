@@ -331,5 +331,12 @@ window.ESSAY_COPY.zh = {
   "site.crumb.aria": "页面位置",
   "site.crumb.home": "首页",
   "site.crumb.cat": "计算与智能",
-  "site.crumb.sub": "计算基础"
+  "site.crumb.sub": "计算基础",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../algorithms/sorting/\">排序与大 O · 增长的形状</a>：<a href=\"../../algorithms/sorting/#step4\">该课第 4 步</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.2": "<a href=\"../how-a-transistor-becomes-a-gate/\">晶体管是怎么变成逻辑门的</a>：<a href=\"../how-a-transistor-becomes-a-gate/#ch10\">该文第 10 章</a>",
+  "site.bl.3": "<a href=\"../../systems/how-a-cpu-does-math/\">CPU 是怎么算小数的，又怎么一次算一排</a>：<a href=\"../../systems/how-a-cpu-does-math/#ch14\">该文第 14 章</a>",
+  "site.bl.4": "<a href=\"../../systems/how-a-cpu-runs-a-program/\">CPU 是怎么运行一个程序的</a>：<a href=\"../../systems/how-a-cpu-runs-a-program/#ch4\">该文第 4 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.5": "<a href=\"../../systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>：<a href=\"../../systems/switches-that-compute/#ch2\">该文第 2 章</a> → <a href=\"#ch2\">本页第 2 章</a>；<a href=\"../../systems/switches-that-compute/#ch4\">该文第 4 章</a> → <a href=\"#ch5\">本页第 5 章</a>；<a href=\"../../systems/switches-that-compute/#ch8\">该文第 8 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.6": "<a href=\"../../../math/arithmetic/area-model/\">乘法是面积 · 点阵铺成一块地</a>：<a href=\"../../../math/arithmetic/area-model/#step3\">该课第 3 步</a> → <a href=\"#ch6\">本页第 6 章</a>"
 };

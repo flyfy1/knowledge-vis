@@ -9,7 +9,7 @@
 <title>乘法是面积</title>
 <link rel="stylesheet" href="style.css">
 <script src="../../../pages.config.js?v=20261108-cc47171e"></script>
-<script src="i18n.js?v=20261116a"></script>
+<script src="i18n.js?v=20261223a"></script>
   <link rel="stylesheet" href="../../../edition-compare.css">
 <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261121a">
 </head>
@@ -130,7 +130,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="s3k">第 3 步</p>
     <h2 data-i18n="s3t">两位数 × 两位数：一块地切成四块</h2>
-    <p class="explain" data-i18n-html="s3e">这一步要回答：12 × 13 的竖式，为什么算出来是对的？把 12 拆成 10 + 2、13 拆成 10 + 3（整十加零头），横竖各切一刀，地就被切成四块。切线停在 10，是因为整十那部分最好算。点「逐块点亮算一遍」，一块一块看面积；最后对照竖式账——<strong>竖式</strong>就是把乘法列成一列、分步写下来的算法，它的每一步其实都在算其中一块或几块地。</p>
+    <p class="explain" data-i18n-html="s3e">这一步要回答：12 × 13 的竖式，为什么算出来是对的？把 12 拆成 10 + 2、13 拆成 10 + 3（整十加零头），横竖各切一刀，地就被切成四块。切线停在 10，是因为整十那部分最好算。点「逐块点亮算一遍」，一块一块看面积；最后对照竖式账——<strong>竖式</strong>就是把乘法列成一列、分步写下来的算法，它的每一步其实都在算其中一块或几块地。计算机里的乘法器也这样拆开再相加，只是用二进制，见<a href="../../../computing/foundations/from-truth-tables-to-an-alu/#ch6">《从一张真值表到一台运算器》第 6 章</a>。</p>
     <p class="hint" data-i18n="s3bridge">先逐块看 10×10、10×3、2×10、2×3，再把四块相加；竖式的每一行就是这些面积的账。</p>
     <div class="stage">
       <canvas id="s3-canvas" height="380" data-i18n-aria="canvasLabel" aria-label="本步交互图；操作方法见上方说明" role="img"></canvas>
@@ -201,15 +201,16 @@
   <div class="step-inner">
     <h2 data-i18n="site.bl.title">被这些页面引用</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.bl.1"><a href="../../algebra/inverse-proportion/">反比例函数 · 此消彼长</a>：<a href="../../algebra/inverse-proportion/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.2"><a href="../../algebra/patterns-sequences/">找规律 · 不画也能报出第 100 个</a>：<a href="../../algebra/patterns-sequences/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
-      <li data-i18n-html="site.bl.3"><a href="../division-remainder/">除法与余数 · 分不完的那一点</a>：<a href="../division-remainder/#step2">该课第 2 步</a> → <a href="#step1">本页第 1 步</a>；<a href="../division-remainder/#step4">该课第 4 步</a> → <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.4"><a href="../place-value/">位值与计数器 · 满十进一</a>：<a href="../place-value/#step5">该课第 5 步</a> → <a href="#step3">本页第 3 步</a></li>
-      <li data-i18n-html="site.bl.5"><a href="../../geometry/circle-intro/">圆的认识 · 圆规、半径与 π</a>：<a href="../../geometry/circle-intro/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.6"><a href="../../geometry/perimeter-area/">周长 vs 面积 · 一根绳子两种账</a>：<a href="../../geometry/perimeter-area/#step4">该课第 4 步</a> → <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.7"><a href="../../geometry/similarity-scaling/">相似与缩放 · 长度、面积、体积各变几倍</a>：<a href="../../geometry/similarity-scaling/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
-      <li data-i18n-html="site.bl.8"><a href="../../geometry/symmetry-rotation/">对称与旋转 · 对折与转圈</a>：<a href="../../geometry/symmetry-rotation/#step4">该课第 4 步</a> → <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.9"><a href="../../../physics/mechanics/velocity-vt/">速度与 v-t 图 · 面积就是路</a>：<a href="../../../physics/mechanics/velocity-vt/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.1"><a href="../../../computing/foundations/from-truth-tables-to-an-alu/">从一张真值表到一台运算器</a>：<a href="../../../computing/foundations/from-truth-tables-to-an-alu/#ch6">该文第 6 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../algebra/inverse-proportion/">反比例函数 · 此消彼长</a>：<a href="../../algebra/inverse-proportion/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../algebra/patterns-sequences/">找规律 · 不画也能报出第 100 个</a>：<a href="../../algebra/patterns-sequences/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../division-remainder/">除法与余数 · 分不完的那一点</a>：<a href="../division-remainder/#step2">该课第 2 步</a> → <a href="#step1">本页第 1 步</a>；<a href="../division-remainder/#step4">该课第 4 步</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../place-value/">位值与计数器 · 满十进一</a>：<a href="../place-value/#step5">该课第 5 步</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../../geometry/circle-intro/">圆的认识 · 圆规、半径与 π</a>：<a href="../../geometry/circle-intro/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.7"><a href="../../geometry/perimeter-area/">周长 vs 面积 · 一根绳子两种账</a>：<a href="../../geometry/perimeter-area/#step4">该课第 4 步</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.8"><a href="../../geometry/similarity-scaling/">相似与缩放 · 长度、面积、体积各变几倍</a>：<a href="../../geometry/similarity-scaling/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
+      <li data-i18n-html="site.bl.9"><a href="../../geometry/symmetry-rotation/">对称与旋转 · 对折与转圈</a>：<a href="../../geometry/symmetry-rotation/#step4">该课第 4 步</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.10"><a href="../../../physics/mechanics/velocity-vt/">速度与 v-t 图 · 面积就是路</a>：<a href="../../../physics/mechanics/velocity-vt/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
     </ul>
   </div>
 </section>

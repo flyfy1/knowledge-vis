@@ -5033,6 +5033,21 @@
       "path": "computing/ml/what-a-neural-network-is/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "from-truth-tables-to-an-alu": {
+      "developer": "Claude Code",
+      "edition": "claude-code-from-truth-tables-to-an-alu-20261223",
+      "kind": "original",
+      "sourceRevision": "0bac4a9273347caa4192f6ab49569c2da6aa65c9",
+      "previousSourceRevision": "0bac4a9273347caa4192f6ab49569c2da6aa65c9",
+      "scope": {
+        "zh": "整篇长文从零编写：布尔代数是什么？只有两个数的算术；怎样把任意一张真值表变成电路？；怎样化简电路？卡诺图：把相邻的 1 圈在一起；译码器和多路选择器是什么？会选路的电路；加法器为什么慢？让进位提前算出来；计算机怎么做减法、比较、移位和乘法？；ALU 里面有什么？拼出小机的运算器；真机和这个模型差在哪；前沿在哪（2026 年 12 月）；能用的：怎样检查一条规则有没有漏洞",
+        "en": "Whole essay written from scratch: What Is Boolean Algebra? Arithmetic with Two Numbers; How Do You Turn a Truth Table into a Logic Circuit?; How Do You Simplify Logic? Karnaugh Maps, Explained; What Are Decoders and Multiplexers?; Why Is a Ripple-Carry Adder Slow, and How Does Carry-Lookahead Fix It?; How Do Computers Subtract, Compare, Shift and Multiply?; What Is Inside an ALU? Building One for the Tiny; How Do Real ALUs Differ from This Model?; The Frontier: Can AI Design Better Circuits? (December 2026); How Do You Check a Rule, or an if Statement, for Gaps?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-22 from model knowledge; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions and opened the sources listed in the page BRIEF.md",
+      "path": "computing/foundations/from-truth-tables-to-an-alu/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

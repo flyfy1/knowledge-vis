@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1904 linked page pairs · 1152 covered by an atlas edge · 14 with no concept on one side · **738 to do**.
+1919 linked page pairs · 1159 covered by an atlas edge · 14 with no concept on one side · **746 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -219,6 +219,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-a-computer-is-wired#ch10` → `what-a-drive-is-made-of#ch7`: reading-a-system → storage-interface-layer-map
 
+## CPU 是怎么运行一个程序的 / How a CPU Runs a Program → 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit
+
+- `how-a-cpu-runs-a-program#ch4` → `from-truth-tables-to-an-alu#ch7`: single-cycle-datapath → ?
+
 ## CPU 是怎么运行一个程序的 / How a CPU Runs a Program → CPU 的三级缓存是怎么工作的 / How a CPU's Three Levels of Cache Work
 
 - `how-a-cpu-runs-a-program#ch7` → `how-cpu-caches-work`: data-hazard-forwarding → ?
@@ -251,6 +255,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-a-cpu-does-math` → `how-a-cpu-runs-a-program`
 - `how-a-cpu-does-math#ch14` → `how-a-cpu-runs-a-program`
+
+## CPU 是怎么算小数的，又怎么一次算一排 / How a CPU Does Math: Real Numbers, and Many at Once → 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit
+
+- `how-a-cpu-does-math#ch14` → `from-truth-tables-to-an-alu`
 
 ## 内存是怎么和 CPU 说话的 / How Memory Talks to the CPU → 一堆开关是怎么学会算数的 / How a Pile of Switches Learned to Do Arithmetic
 
@@ -446,6 +454,10 @@ anchor; a link to the page top has no anchor).
 ## 勾股定理 · 一步一交互 / The Pythagorean Theorem · One Interaction at a Time → 特征值与特征向量 · 矩阵不转的那些方向 / Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn
 
 - `pythagoras#step6` → `eigenvectors#step1`: ? → eigen, vectors
+
+## 乘法是面积 · 点阵铺成一块地 / Multiplication Is Area · Arrays Become a Tiled Floor → 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit
+
+- `area-model#step3` → `from-truth-tables-to-an-alu#ch6`: ? → shift-and-add-multiplier
 
 ## 乘法是面积 · 点阵铺成一块地 / Multiplication Is Area · Arrays Become a Tiled Floor → 分数 · 把整体切开来数 / Fractions · Cutting the Whole to Count
 
@@ -1462,6 +1474,30 @@ anchor; a link to the page top has no anchor).
 ## 管教：什么真的管用 / Discipline: What Actually Works → 遗传与概率 · 从配子到表型 / Genetics & Probability · From Gametes to Phenotypes
 
 - `discipline-that-works#ch6` → `genetics-probability#step1`: physical-punishment-evidence → mendelian-inheritance
+
+## 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit → 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones
+
+- `from-truth-tables-to-an-alu` → `how-everything-becomes-bits`
+
+## 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit → CPU 是怎么运行一个程序的 / How a CPU Runs a Program
+
+- `from-truth-tables-to-an-alu#ch5` → `how-a-cpu-runs-a-program#ch5`: carry-lookahead → clock-set-by-slowest
+- `from-truth-tables-to-an-alu#ch8` → `how-a-cpu-runs-a-program#ch4`: ? → single-cycle-datapath
+- `from-truth-tables-to-an-alu#ch10` → `how-a-cpu-runs-a-program`
+
+## 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit → 乘法是面积 · 点阵铺成一块地 / Multiplication Is Area · Arrays Become a Tiled Floor
+
+- `from-truth-tables-to-an-alu#ch6` → `area-model`: shift-and-add-multiplier → ?
+
+## 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit → CPU 是怎么算小数的，又怎么一次算一排 / How a CPU Does Math: Real Numbers, and Many at Once
+
+- `from-truth-tables-to-an-alu#ch6` → `how-a-cpu-does-math#ch1`: shift-and-add-multiplier → ieee754-bit-layout
+- `from-truth-tables-to-an-alu#ch8` → `how-a-cpu-does-math`
+- `from-truth-tables-to-an-alu#ch10` → `how-a-cpu-does-math`
+
+## 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit → 什么是“计算”，有什么是永远算不出来的 / What Computing Is, and What Can Never Be Computed
+
+- `from-truth-tables-to-an-alu#ch10` → `what-computers-cannot-compute`
 
 ## 晶体管是怎么变成逻辑门的 / How a Transistor Becomes a Logic Gate → 升压与降压 · 能量去哪了？ / Buck & Boost · Follow the Energy
 

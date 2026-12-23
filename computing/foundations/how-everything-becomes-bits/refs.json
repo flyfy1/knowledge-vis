@@ -103,7 +103,17 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "from-truth-tables-to-an-alu",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    }
+   ]
+  }
+ ],
  "related": [
   "entropy",
   "switches-that-compute",

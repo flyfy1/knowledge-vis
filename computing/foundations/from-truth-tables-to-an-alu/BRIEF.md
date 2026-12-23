@@ -120,3 +120,9 @@ lives, the match with switches-that-compute, and room in the 4-bit opcode for F5
 Not verified: Booth encoding's "about half", statements about current industry practice in ch8 and ch9, the two textbooks.
 
 Verified-By: Claude Code (claude-opus-5-6), independent review of both editions, facts, models, TINY.md and browser tests
+
+## Status 2026-12-23 (registrar)
+
+Registered as computing/foundations, stage senior. All 12 proposed edges added. Back-links added on switches-that-compute (ch2, ch4, ch8),
+how-a-transistor-becomes-a-gate (ch10), how-a-cpu-runs-a-program (ch4), how-a-cpu-does-math (related essays), sorting (step 4) and
+area-model (step 3). F4 and F5 stay plain text until they are live.
