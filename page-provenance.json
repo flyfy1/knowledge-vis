@@ -3050,14 +3050,14 @@
       "developer": "Claude Code",
       "edition": "claude-code-switches-that-compute-20261111",
       "kind": "original",
-      "sourceRevision": "1ef6c3b980a6448434e5028248838f33efc7f1f9",
+      "sourceRevision": "249637eaecf3e01b3b8acb7333386a7845df66a9",
       "scope": {
         "zh": "整篇长文从零编写：继电器与逻辑门、与非门的完备性、二进制、加法器、补码与溢出、锁存器与存储程序计算机、浮点舍入",
         "en": "Whole essay written from scratch: relays and logic gates, NAND universality, binary, adders, two’s complement and overflow, latches and the stored-program machine, floating-point rounding"
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-11 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "computing/systems/switches-that-compute/index.html",
-      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "previousSourceRevision": "1ef6c3b980a6448434e5028248838f33efc7f1f9",
       "originalSourceRevision": "9451df5d55d135ce5b9fa1c2f823bc787f7e4670"
     },
     "what-is-a-black-hole": {
@@ -3569,7 +3569,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-chatbot-writes-20261118",
       "kind": "original",
-      "sourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7",
+      "sourceRevision": "249637eaecf3e01b3b8acb7333386a7845df66a9",
       "scope": {
         "zh": "整篇长文从零编写：把字切成 token、只看前一个 token 的计数、多看几个 token、词向量、注意力、温度与截断采样、用梯度下降训练、把各部分串成生成循环并对比真实模型的规模、用聊天 AI 时的三个问题",
         "en": "Whole essay written from scratch: cutting text into tokens, counting with one previous token, looking at more tokens, word vectors, attention, temperature and truncated sampling, training by gradient descent, the generation loop and the scale of real models, three questions for using a chat AI"
@@ -3577,7 +3577,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) and finished on 2026-11-18; the English copy was translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-11-18 by a separate Claude Code session (claude-opus-5-5) and revised accordingly, with the review completed by a third session (same model; cross-model review pending). See the page BRIEF.md and specs/reviews/how-a-chatbot-writes-review-20261118.md.",
       "path": "computing/ml/how-a-chatbot-writes/index.html",
       "originalSourceRevision": "5f65e9f30759267d9ea380bf8d4beb56fdee3d6a",
-      "previousSourceRevision": "5f65e9f30759267d9ea380bf8d4beb56fdee3d6a"
+      "previousSourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7"
     },
     "what-a-frontier-model-takes": {
       "developer": "Claude Code",
@@ -5021,7 +5021,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-a-neural-network-is-20261223",
       "kind": "original",
-      "sourceRevision": "54fa9766d5ba4082eff33c012f768172ff0ad26f",
+      "sourceRevision": "249637eaecf3e01b3b8acb7333386a7845df66a9",
       "previousSourceRevision": "54fa9766d5ba4082eff33c012f768172ff0ad26f",
       "scope": {
         "zh": "整篇长文从零编写：机器学习是什么：不写规则，给例子；一个人工神经元在算什么；神经网络为什么需要隐藏层；神经网络什么都能学会吗；神经网络怎么说出“九成是猫”；神经网络是怎么训练的；隐藏层里学到了什么；神经网络像大脑吗；神经网络为什么要用 GPU，又有哪些种类；从感知机到大模型：前沿在哪里（2026 年）；看到“AI 学会了……”，先问四件事",
