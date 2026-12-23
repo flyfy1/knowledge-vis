@@ -174,18 +174,18 @@
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
     },
     "velocity-vt": {
-      "developer": "Codex",
-      "edition": "codex-20261026",
-      "kind": "revised",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "developer": "Claude Code",
+      "edition": "claude-code-velocity-vt-20261224",
+      "kind": "original",
+      "sourceRevision": "718e0752edf0454a33fff81c7fe2bfd3198a13db",
       "scope": {
-        "zh": "有向速度、速率与图形读法",
-        "en": "Signed velocity, speed and interpreting the graph"
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；定义与例题、图线形状对照表、公交车例题表（加速度与路程）、各节直接答案、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct answer and example, the table of line shapes, the table of the bus trip with its accelerations, the direct answers and the questions are new, by claude-opus-5-6"
       },
-      "originalAuthorship": "not asserted; prior contributions retained",
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (519134fa2064e29e6d6420100281be26effb7975, variants/claude-code/velocity-vt/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a direct answer, a worked example, slope as acceleration, a table of line shapes, a table for the bus trip and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
       "path": "physics/mechanics/velocity-vt/index.html",
-      "previousSourceRevision": "f60206b085b573f39957895900b60e7f92ba1a73",
-      "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
     },
     "z-transform": {
       "developer": "Codex",
@@ -1064,20 +1064,6 @@
       "path": "variants/claude-code/vectors/index.html",
       "originalSourceRevision": "303209d17c00aa7ca2061396a294d9c633acdbe8",
       "previousSourceRevision": "303209d17c00aa7ca2061396a294d9c633acdbe8"
-    },
-    "cc-velocity-vt": {
-      "developer": "Claude Code",
-      "edition": "claude-code-velocity-vt-20261109",
-      "kind": "original",
-      "sourceRevision": "8e5f9286db9edadb54b1ebc5afb859699b5befd7",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《速度与 v-t 图 · 面积就是路》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Speed and the v–t Graph · Area Is Distance"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/velocity-vt/index.html",
-      "originalSourceRevision": "519134fa2064e29e6d6420100281be26effb7975",
-      "previousSourceRevision": "519134fa2064e29e6d6420100281be26effb7975"
     },
     "cc-power-converters": {
       "developer": "Claude Code",

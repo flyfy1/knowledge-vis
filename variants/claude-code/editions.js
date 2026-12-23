@@ -126,11 +126,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "velocity-vt",
-  "original": "velocity-vt",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "integral",
   "original": "integral",
   "model": "claude-opus-5-5"

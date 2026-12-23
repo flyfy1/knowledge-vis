@@ -1,7 +1,23 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "velocity-vt",
- "refs": [],
+ "refs": [
+  {
+   "from": "s4e",
+   "to": "integral",
+   "anchor": "step2"
+  },
+  {
+   "from": "s1e",
+   "to": "linear-functions",
+   "anchor": "step0"
+  },
+  {
+   "from": "x9p10",
+   "to": "newton-laws",
+   "anchor": null
+  }
+ ],
  "backlinks": [
   {
    "from": "atlas",

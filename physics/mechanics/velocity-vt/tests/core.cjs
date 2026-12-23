@@ -1,10 +1,10 @@
 'use strict';
-// Velocity–time (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Velocity–time core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const nearC = (a, b, tol, msg) => { near(a, b, tol, msg); checks++; };
@@ -93,10 +93,7 @@ const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8'), app = fs.rea
 for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRINGS.zh[m[1]] !== undefined, 'missing key ' + m[1]);
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
 for (const id of ['v0', 't0', 'vA', 'vB', 't1', 'play1', 't2', 'play2', 'check2', 'v3', 't3', 'count3', 'n4', 'refine4', 't5', 'play5', 'avg5', 'check6', 'reveal6']) ok(html.includes(`id="${id}"`), 'control ' + id);
-ok(!html.includes('canvas-label-guard'), 'no label guard');
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'provenance placeholder');
 
-// ---- deep links land on existing step anchors; comparison link exists ----
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
 for (const l of ['zh', 'en']) for (const v of Object.values(STRINGS[l])) for (const m of v.matchAll(/href="([^"]+#step\d+)"/g)) hrefs.push(m[1]);
 for (const h of new Set(hrefs)) {
@@ -104,7 +101,13 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../physics/mechanics/velocity-vt/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 7; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 9; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- examples and tables added at this address ----
+{ const s = M.tripSummary(M.TRIP).segs, slope = q => (q.v1 - q.v0) / (q.t1 - q.t0);
+  nearC(slope(s[0]), 2.5, 1e-12, 'bus speeds up'); nearC(slope(s[1]), 0, 0, 'cruise'); nearC(slope(s[2]), -3.3, 0.04, 'bus brakes');
+  const f = fs.readdirSync(path.join(dir, 'figures')).map(x => fs.readFileSync(path.join(dir, 'figures', x), 'utf8')).find(x => x.includes('2.5 m/s²')); s.forEach(q => ok(f.includes('= ' + q.area + ' m<') && f.includes(q.t0 + '–' + q.t1 + ' s'), 'table row ' + q.area)); }
+nearC(M.distanceAt([[0, 0], [4, 10]], 4), 20, 1e-12, 'worked example'); nearC(M.distanceAt(M.constant(3), 5), 15, 1e-12, '3 m/s for 5 s');
+for (const l of ['zh', 'en']) for (const [k, v] of Object.entries(STRINGS[l])) ok(k === 'c0a' || !/左图|右图|[Oo]n the (left|right)\b|The (left|right) graph/.test(v), 'no left/right figures (stacked on phones): ' + k);
 
 console.log(`PASS velocity-vt core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);
