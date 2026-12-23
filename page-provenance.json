@@ -1829,18 +1829,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/electrochemistry/index.html"
     },
-    "cc-isomers": {
-      "developer": "Claude Code",
-      "edition": "claude-code-isomers-20261109",
-      "kind": "original",
-      "sourceRevision": "ccac836c4c51383da3fc972d07307bcc6f7e2d5c",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《同分异构体 · 同一组原子，不同的拼法》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Isomers · The Same Atoms, Put Together Differently"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/isomers/index.html"
-    },
     "cc-rsa-encryption": {
       "developer": "Claude Code",
       "edition": "claude-code-rsa-encryption-20261109",
@@ -5255,6 +5243,20 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (5be143ece157f0560b0f4a2ef5c98e4ce3bfc8ab, variants/claude-code/food-web/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a comparison of food chain and food web, a table of trophic levels, an energy example and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
       "path": "biology/ecology/food-web/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "isomers": {
+      "developer": "Claude Code",
+      "edition": "claude-code-isomers-20261224",
+      "kind": "original",
+      "sourceRevision": "318de8f16a58487c27c680b8f42c4b53e65c2d3f",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；类型表、逐个写出异构体的例题、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the table of types, the worked examples that list every isomer and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (ccac836c4c51383da3fc972d07307bcc6f7e2d5c, variants/claude-code/isomers/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a table of types, worked examples that list every isomer, and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
+      "path": "chemistry/matter/isomers/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
     }

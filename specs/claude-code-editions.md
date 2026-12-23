@@ -477,3 +477,4 @@ Yangyu 2026-11-19：「请你做一个配置，让 Claude Code 开发的版本�
 | conic-sections | 整页换成 Claude 版；新增四种曲线对照表、例题、问答；看方程认曲线为原版主题，新图与新模型；锚点按原版主题：#step1 离心率、#step3 反射、#step4 方程、#step5 小结，丹德林双球移到 #step6，新增 #step7 例题、#step8 问答 |
 | eye-vision | 整页换成 Claude 版；新增近视、远视、老花对照表、度数算例与验光单、问答；瞳孔大小为原版主题，新图与新模型；锚点按原版主题：#step4 瞳孔、#step5 小结，老花移到 #step6，新增 #step7 度数、#step8 问答 |
 | food-web | 整页换成 Claude 版；新增食物链与食物网区别、营养级表、能量算例、问答；锚点按原版主题，新增 #step6、#step7 算例、#step8 问答 |
+| isomers | 整页换成 Claude 版；新增类型表、书写异构体例题、问答；锚点按原版主题，沸点移到 #step6，新增 #step7 类型、#step8 例题、#step9 问答 |

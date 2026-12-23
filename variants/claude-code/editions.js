@@ -381,11 +381,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "isomers",
-  "original": "isomers",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "kinetic-theory",
   "original": "kinetic-theory",
   "model": "claude-opus-5-5"

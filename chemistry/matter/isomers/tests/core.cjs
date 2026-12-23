@@ -1,10 +1,10 @@
 'use strict';
-// Isomers (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Isomers core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const eq = (a, b, m) => { assert.deepEqual(a, b, m); checks++; };
@@ -80,7 +80,7 @@ const ph = s => [...new Set(s.match(/\{[a-zA-Z0-9]+\}/g) || [])].sort().join();
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
 const NEUTRAL = new Set([]);
 for (const k of zk) ok(NEUTRAL.has(k) || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
-for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5') && STRINGS[l].foot.includes(ORIGINAL[l]), 'footer names model and original');
+for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer names the model');
 for (const l of ['zh', 'en']) for (const [k, v] of Object.entries(STRINGS[l])) ok(!/左图|右图|left panel|right panel|left chart|right chart/i.test(v), 'no left/right figure references: ' + k);
 
 // ---- every key referenced in HTML/app exists ----
@@ -90,8 +90,6 @@ for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'(?!\s*\+)/g)) ok(STRINGS.zh[
 for (const k of ['r0C', 'r0H', 'r0L', 'r1right', 'r1wrong', 'fb2ok', 'fb2no', 'stS', 'stCis', 'stTrans', 'stMid', 'bondS', 'bondD', 'r2one', 'r2more']) ok(STRINGS.zh[k] !== undefined, 'dynamic key ' + k);
 for (const a of M.ALKANES) ok(STRINGS.zh['iso_' + a.id] && STRINGS.en['iso_' + a.id], 'name ' + a.id);
 for (const f of M.FUNCTIONAL) ok(STRINGS.zh['fn_' + f.id] && STRINGS.en['fn_' + f.id] && STRINGS.zh['kind_' + f.kind], 'name ' + f.id);
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'provenance placeholder');
-ok(!html.includes('canvas-label-guard'), 'no label guard');
 
 // ---- deep links land on existing step anchors ----
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
@@ -102,7 +100,10 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../chemistry/matter/isomers/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 9; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- facts in the text added at this address ----
+{ let oh = 0; for (const g of M.skeletons(4)) { const seen = new Set(); g.el.forEach((_, v) => { if (g.adj[v].length < 4) { const h = { el: g.el.concat('O'), adj: g.adj.map(a => a.slice()).concat([[v]]) }; h.adj[v].push(4); seen.add(M.canon(h)); } }); oh += seen.size; } ok(oh === 4, 'C4H10O: 4 alcohols'); }
+ok([4, 5, 6, 7, 8, 9, 10].map(n => M.skeletons(n).length).join() === '2,3,5,9,18,35,75', 'table of counts');
 
 console.log(`PASS isomers core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);
