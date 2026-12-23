@@ -111,6 +111,15 @@
    ]
   },
   {
+   "from": "why-inventions-spread-slowly",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "carnot-cycle",
    "links": [
     {

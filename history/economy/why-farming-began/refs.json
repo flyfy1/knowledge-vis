@@ -73,6 +73,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch9.limit",
+   "to": "why-inventions-spread-slowly",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch10.p2",
    "to": "why-some-countries-got-rich",
    "anchor": "ch8"
@@ -112,6 +117,15 @@
     {
      "from": "ch2",
      "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "why-inventions-spread-slowly",
+   "links": [
+    {
+     "from": "ch11",
+     "to": null
     }
    ]
   },

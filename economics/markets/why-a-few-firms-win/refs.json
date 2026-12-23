@@ -33,6 +33,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch6.limit",
+   "to": "why-inventions-spread-slowly",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch7.limit",
    "to": "how-search-engines-rank-pages",
    "anchor": "ch10"
@@ -161,6 +166,19 @@
     {
      "from": "ch2",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-inventions-spread-slowly",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch5"
+    },
+    {
+     "from": "ch8",
+     "to": "ch6"
     }
    ]
   },

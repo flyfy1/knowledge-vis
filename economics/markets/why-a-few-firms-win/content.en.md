@@ -330,7 +330,7 @@ Why do users never switch after lock-in? The model bans switching; in real marke
 
 Chapter 10 reuses this exact model with interoperability, multi-homing, and stronger taste differences to test when lock-in breaks.
 
-Adopters choose once on arrival and never switch; both preference types split 50/50; r and g are illustrative values. Arthur's paper also examined diminishing and constant returns; only increasing returns are shown here. {.take}
+Adopters choose once on arrival and never switch; both preference types split 50/50; r and g are illustrative values. Arthur's paper also examined diminishing and constant returns; only increasing returns are shown here. The evidence that QWERTY is really the worse keyboard is weak; see [[why-inventions-spread-slowly#ch8|The Technology Adoption Curve, chapter 8]]. {.take}
 
 ## Two-Sided Platforms: Why One Side Is Free {#ch7}
 

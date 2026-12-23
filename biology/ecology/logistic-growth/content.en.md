@@ -215,7 +215,7 @@ nav3: "Above K"
 k3: "Above K"
 :::
 
-Suppose the population starts above K, say a herd of deer moved onto a smaller range. When N > K, 1 − N/K is negative, so the per-capita growth rate is negative and the population shrinks. So K is not a wall that blocks growth but an **equilibrium** (a value where dN/dt = 0), and one that pulls the population back from either side: a **stable equilibrium**, or attractor. N = 0 is also an equilibrium, but an **unstable** one: a single individual is enough for the population to move away from 0. The chart titled "Direction" plots dN/dt against N: where the curve is above the axis N increases (arrows point right); where it is below, N decreases (arrows point left). The charts below keep r = 0.5 and K = 600. {#s4e .explain}
+Suppose the population starts above K, say a herd of deer moved onto a smaller range. When N > K, 1 − N/K is negative, so the per-capita growth rate is negative and the population shrinks. So K is not a wall that blocks growth but an **equilibrium** (a value where dN/dt = 0), and one that pulls the population back from either side: a **stable equilibrium**, or attractor. N = 0 is also an equilibrium, but an **unstable** one: a single individual is enough for the population to move away from 0. The chart titled "Direction" plots dN/dt against N: where the curve is above the axis N increases (arrows point right); where it is below, N decreases (arrows point left). The charts below keep r = 0.5 and K = 600. The spread of a new technology is often drawn as an S-curve too, but its ceiling is hard to guess in advance; see [[why-inventions-spread-slowly#ch9|The Technology Adoption Curve, chapter 9]]. {#s4e .explain}
 
 ::: html step3-2
 c4a: "Growth paths from different starting sizes"

@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3012 linked page pairs · 1920 covered by an atlas edge · 14 with no concept on one side · **1078 to do**.
+3025 linked page pairs · 1929 covered by an atlas edge · 14 with no concept on one side · **1082 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -3452,6 +3452,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-farming-began#ch8` → `what-the-black-death-changed#ch6`: population-ratchet-farming → labour-scarcity-real-wages
 
+## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 创新扩散曲线：好发明为什么要几十年才普及 / The Technology Adoption Curve: Why Good Inventions Spread Slowly
+
+- `why-farming-began#ch9` → `why-inventions-spread-slowly#ch1`: farming-spread-wave → ?
+
 ## 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain → 为什么有的国家富 / Why Some Countries Got Rich
 
 - `why-the-industrial-revolution-started-in-britain` → `why-some-countries-got-rich#ch1`
@@ -3490,6 +3494,18 @@ anchor; a link to the page top has no anchor).
 ## 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 
 - `why-dynasties-cycle#ch7` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
+
+## 创新扩散曲线：好发明为什么要几十年才普及 / The Technology Adoption Curve: Why Good Inventions Spread Slowly → 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain
+
+- `why-inventions-spread-slowly#ch3` → `why-the-industrial-revolution-started-in-britain#ch3`: adoption-depends-on-payoff → high-wage-induced-innovation
+
+## 创新扩散曲线：好发明为什么要几十年才普及 / The Technology Adoption Curve: Why Good Inventions Spread Slowly → 电池为什么就是装不下更多电 / Why Batteries Just Can't Hold More Charge
+
+- `why-inventions-spread-slowly#ch5` → `why-batteries-hold-so-little#ch8`: ? → battery-learning-curve
+
+## 创新扩散曲线：好发明为什么要几十年才普及 / The Technology Adoption Curve: Why Good Inventions Spread Slowly → 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming?
+
+- `why-inventions-spread-slowly#ch11` → `why-farming-began`: adoption-without-results → ?
 
 ## 指数基金还是主动基金：什么都不挑的基金为什么长期排在前面 / Index Funds vs. Active Management: Why Choosing Nothing Beats Most Managers → 一只股票值多少钱 / What a Stock Is Worth
 

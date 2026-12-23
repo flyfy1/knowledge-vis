@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1921,
-    "edges": 3346,
+    "nodes": 1928,
+    "edges": 3354,
     "trails": 14,
     "questions": 124,
-    "fragments": 378
+    "fragments": 379
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -21108,6 +21108,135 @@
       ]
     },
     {
+      "concept": "bass-diffusion-model",
+      "page": "logistic-growth",
+      "taughtBy": [
+        "logistic-growth"
+      ]
+    },
+    {
+      "concept": "bass-diffusion-model",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "bass-diffusion-model",
+      "page": "why-some-things-go-viral",
+      "taughtBy": [
+        "branching-process-extinction",
+        "structural-virality",
+        "cultural-market-luck",
+        "emotion-and-sharing",
+        "false-news-spread",
+        "cascade-predictability-limit",
+        "virality-frontier"
+      ]
+    },
+    {
+      "concept": "adoption-depends-on-payoff",
+      "page": "why-the-industrial-revolution-started-in-britain",
+      "taughtBy": [
+        "malthusian-trap",
+        "high-wage-induced-innovation",
+        "industrial-enlightenment",
+        "great-divergence-britain-china",
+        "steam-engine-duty-efficiency",
+        "industrial-revolution-explanations"
+      ]
+    },
+    {
+      "concept": "adoption-depends-on-payoff",
+      "page": "how-an-engine-moves-a-car",
+      "taughtBy": [
+        "otto-cycle-compression-ratio",
+        "gearbox-torque-wheel-force",
+        "motor-torque-speed-curve",
+        "car-energy-ledger",
+        "regenerative-braking",
+        "well-to-wheel-emissions",
+        "car-powertrain-frontier-2026"
+      ]
+    },
+    {
+      "concept": "adoption-depends-on-payoff",
+      "page": "will-anyone-want-it",
+      "taughtBy": [
+        "hypothetical-bias",
+        "rule-of-three-zero-events",
+        "fake-door-demand-test",
+        "optional-stopping-peeking",
+        "experiment-portfolio-fat-tails",
+        "demand-testing-frontier"
+      ]
+    },
+    {
+      "concept": "woodblock-versus-movable-type",
+      "page": "why-the-industrial-revolution-started-in-britain",
+      "taughtBy": [
+        "malthusian-trap",
+        "high-wage-induced-innovation",
+        "industrial-enlightenment",
+        "great-divergence-britain-china",
+        "steam-engine-duty-efficiency",
+        "industrial-revolution-explanations"
+      ]
+    },
+    {
+      "concept": "factory-electrification-j-curve",
+      "page": "why-some-countries-got-rich",
+      "taughtBy": [
+        "solow-steady-state-convergence",
+        "ideas-nonrival-increasing-returns",
+        "wrights-law-cost-curve",
+        "demographics-dependency-growth",
+        "institutions-growth-evidence",
+        "ai-productivity-frontier"
+      ]
+    },
+    {
+      "concept": "s-curve-ceiling-problem",
+      "page": "logistic-growth",
+      "taughtBy": [
+        "logistic-growth"
+      ]
+    },
+    {
+      "concept": "adoption-speed-right-censoring",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "adoption-without-results",
+      "page": "why-some-countries-got-rich",
+      "taughtBy": [
+        "solow-steady-state-convergence",
+        "ideas-nonrival-increasing-returns",
+        "wrights-law-cost-curve",
+        "demographics-dependency-growth",
+        "institutions-growth-evidence",
+        "ai-productivity-frontier"
+      ]
+    },
+    {
       "concept": "language-distance-hours",
       "page": "how-children-learn-to-talk",
       "taughtBy": [
@@ -24119,10 +24248,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4103602,
+  "sizeBytes": 4113957,
   "questionsBytes": 173006,
-  "combinedBytes": 4276608,
-  "indexBytes": 76527,
+  "combinedBytes": 4286963,
+  "indexBytes": 76801,
   "chunkBytes": {
     "math.nodes": 72088,
     "math.edges": 217481,
@@ -24137,13 +24266,13 @@
     "systems.edges": 143035,
     "systems.questions": 21577,
     "measurement.nodes": 66743,
-    "measurement.edges": 261442,
+    "measurement.edges": 261857,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 101291,
     "matter.questions": 7898,
     "life.nodes": 186635,
-    "life.edges": 184697,
+    "life.edges": 185124,
     "life.questions": 2806,
     "earth.nodes": 75375,
     "earth.edges": 114484,
@@ -24151,8 +24280,8 @@
     "computing.nodes": 515757,
     "computing.edges": 490228,
     "computing.questions": 2766,
-    "society.nodes": 411302,
-    "society.edges": 571565,
+    "society.nodes": 416402,
+    "society.edges": 575061,
     "society.questions": 3743,
     "tech.nodes": 85387,
     "tech.edges": 140398,
@@ -24167,7 +24296,7 @@
     "titles.zh.life": 9515,
     "titles.zh.earth": 3294,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 18106,
+    "titles.zh.society": 18376,
     "titles.zh.tech": 4093,
     "titles.en.math": 3582,
     "titles.en.waves": 4106,
@@ -24178,7 +24307,7 @@
     "titles.en.life": 11506,
     "titles.en.earth": 4001,
     "titles.en.computing": 27455,
-    "titles.en.society": 21097,
+    "titles.en.society": 21410,
     "titles.en.tech": 4894
   },
   "titleBytes": {
@@ -24191,7 +24320,7 @@
     "titles.zh.life": 9515,
     "titles.zh.earth": 3294,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 18106,
+    "titles.zh.society": 18376,
     "titles.zh.tech": 4093,
     "titles.en.math": 3582,
     "titles.en.waves": 4106,
@@ -24202,12 +24331,12 @@
     "titles.en.life": 11506,
     "titles.en.earth": 4001,
     "titles.en.computing": 27455,
-    "titles.en.society": 21097,
+    "titles.en.society": 21410,
     "titles.en.tech": 4894
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 103982
+  "upfrontBytes": 104256
 }

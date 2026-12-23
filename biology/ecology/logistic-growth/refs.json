@@ -23,6 +23,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "s4e",
+   "to": "why-inventions-spread-slowly",
+   "anchor": "ch9"
+  },
+  {
    "from": "x3p1",
    "to": "why-dynasties-cycle",
    "anchor": "ch2"
@@ -118,6 +123,15 @@
     {
      "from": "ch2",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-inventions-spread-slowly",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
     }
    ]
   },

@@ -41,14 +41,65 @@
    "from": "ch11.a4",
    "to": "why-some-countries-got-rich",
    "anchor": "ch9"
+  },
+  {
+   "from": "ch11.limit",
+   "to": "why-farming-began",
+   "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "logistic-growth",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-some-countries-got-rich",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-firms-win",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "why-farming-began",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-small-choices-become-big-patterns",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    }
+   ]
+  }
+ ],
  "related": [
-  "logistic-growth",
-  "how-small-choices-become-big-patterns",
+  "why-some-things-go-viral",
   "why-the-industrial-revolution-started-in-britain",
-  "why-some-countries-got-rich",
+  "how-an-engine-moves-a-car",
+  "will-anyone-want-it",
   "numbers-lie"
  ],
  "bindings": [

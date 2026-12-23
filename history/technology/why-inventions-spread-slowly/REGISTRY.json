@@ -22,7 +22,7 @@
       "title": { "zh": "巴斯扩散模型：自己来的和被带来的", "en": "The Bass diffusion model: arriving alone or brought along" },
       "desc": { "zh": "每年一部分人被外面的消息打动（p），一部分被已经在用的人带动（q）。q 大于 p 时，累计曲线是 S 形；但 S 形不能证明有人互相带动。", "en": "Each year some people are moved by outside news (p) and some by those who already have it (q). When q exceeds p the curve is an S, though an S does not prove imitation." },
       "aliases": { "zh": ["巴斯模型", "巴斯扩散模型", "创新扩散曲线", "技术采用曲线"], "en": ["Bass model", "Bass diffusion model", "technology adoption curve", "diffusion of innovations"] },
-      "relatedPages": ["logistic-growth", "how-small-choices-become-big-patterns"]
+      "relatedPages": ["logistic-growth", "how-small-choices-become-big-patterns", "why-some-things-go-viral"]
     },
     {
       "id": "adoption-depends-on-payoff",
@@ -30,7 +30,7 @@
       "title": { "zh": "对谁划算：杂交玉米和拖拉机", "en": "Who it pays for: hybrid corn and the tractor" },
       "desc": { "zh": "同一项发明，对高产农场合算，对普通农场可能亏本。1930 年代初的杂交玉米种子多收 9.3%，按当时的玉米价抵不上种子钱。", "en": "The same invention can pay on one farm and lose money on another. In the early 1930s hybrid corn's extra 9.3% did not cover the cost of its seed." },
       "aliases": { "zh": ["杂交玉米的扩散", "拖拉机的普及"], "en": ["hybrid corn diffusion", "tractor adoption"] },
-      "relatedPages": ["why-the-industrial-revolution-started-in-britain"]
+      "relatedPages": ["why-the-industrial-revolution-started-in-britain", "how-an-engine-moves-a-car", "will-anyone-want-it"]
     },
     {
       "id": "woodblock-versus-movable-type",

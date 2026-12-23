@@ -548,7 +548,7 @@ c: 在用 AI 的企业里上班的人
 
 最慢的那一条，常常就决定了总的快慢。X 射线七条都过了，用了三个月；工厂里的电动机卡在第五条，等了四十年。 {#sum .sum}
 
-这张单子是从成功的发明里整理出来的。七条都满足，也可能失败；历史上没留下名字的发明多得多。它帮你问问题，不替你下结论。农业的传播更慢，按千米和百年来算，另一篇长文 <a href="../../../history/economy/why-farming-began/" data-xref="why-farming-began">《新石器革命》</a> 讲了。 {.take}
+这张单子是从成功的发明里整理出来的。七条都满足，也可能失败；历史上没留下名字的发明多得多。它帮你问问题，不替你下结论。农业的传播更慢，按千米和百年来算，另一篇长文 [[why-farming-began|《新石器革命》]] 讲了。 {.take}
 
 ::: footer
 **来源。** 电气化：David（American Economic Review 1990）；Devine（Journal of Economic History 1983）；Ristuccia 和 Solomou（European Review of Economic History 2014，读的是剑桥工作论文 1404）。采用滞后：Fink、Menéndez 和 Raffo，WIPO 第 91 号工作论文（2026）。杂交玉米：Ryan 和 Gross，艾奥瓦农业试验站第 372 号公报（1950）；Sutch（2008，工作论文）；Meyers 和 Rhode（2019，会议论文），其中介绍了 Griliches（Econometrica 1957，原文只读了摘要）和 Dixon（Econometrica 1980，原文没有读到）。拖拉机：Manuelli 和 Seshadri（AER 2014，读的是 2013 年工作论文）。扩散模型：Bass（Management Science 1969）；Van den Bulte 和 Stremersch（Marketing Science 2004，读的是工作论文）；Van den Bulte（2000，只读摘要）。坏血病：Tröhler（2003），洗手：Loudon（2013），都在詹姆斯·林德图书馆；林德试验的做法见 The Conversation（2016）。印刷：沈括《梦溪笔谈》卷十八；Lin（Crossroads 第 10 期）；McDermott 和 Burke 编（2015）；Angeles（Economic History Review 2017，只读摘要）；Dittmar（工作论文）。集装箱：Bernhofen、El-Sahli 和 Kneller（2013 年工作论文）。X 射线：诺贝尔奖网站；美国物理学会（2001）。手机支付：Jack 和 Suri（工作论文）；中国互联网络信息中心第 55 次报告。键盘：David（AER 1985）；Liebowitz 和 Margolis（Journal of Law and Economics 1990）。人造黄油：美国众议院历史办公室（2014）；1902 年的税率见美国最高法院 Moxley 诉 Hertz 案（1910）。家庭采用和太阳能价格：Our World in Data。AI：Bick、Blandin 和 Deming（2025 年 10 月版）；美国人口普查局（2026 年 5 月）；美联储说明（2026 年 4 月 3 日）和工作论文 2026-074；Humlum 和 Vestergaard（2025 年 4 月的工作论文）。逐条网址见 BRIEF.md。

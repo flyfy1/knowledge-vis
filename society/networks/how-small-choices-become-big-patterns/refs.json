@@ -68,6 +68,11 @@
    "anchor": "ch4"
   },
   {
+   "from": "ch2.limit",
+   "to": "why-inventions-spread-slowly",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch3.p3",
    "to": "shortest-path",
    "anchor": "step1"
@@ -191,6 +196,15 @@
    "links": [
     {
      "from": "ch4",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-inventions-spread-slowly",
+   "links": [
+    {
+     "from": "ch5",
      "to": "ch2"
     }
    ]

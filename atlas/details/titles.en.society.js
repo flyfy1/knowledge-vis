@@ -5,6 +5,7 @@ Risk & return · the risk premium
 Stocks & bonds · ownership vs lending
 Agglomeration economies: how much crowding together pays
 Auctions: bidding and telling the truth
+The Bass diffusion model: arriving alone or brought along
 BATNA and reservation price: your fallback and your limit
 Branching processes: fizzling on average, exploding now and then
 Burden of proof and the presumption of innocence
@@ -39,6 +40,7 @@ Five counting rules
 Vowel space · formants F1 and F2
 Willingness to pay
 Zipf's law: the second is half the first
+Who it pays for: hybrid corn and the tractor
 The level-payment (annuity) formula
 Anonymous marking
 The comparative method: reconstructing an ancestor
@@ -94,6 +96,7 @@ How new forms spread: preference and drift
 The shrinking tax base: heavier loads, more flight
 Belief Along Trade Routes
 The banking panics of the 1930s and the shrinking of money
+Woodblocks and movable type: two different sums
 Why common words are short: Zipf's law of abbreviation and efficient coding
 Hand-offs queue up: a day of work takes a week
 The yard-sale model: fair trades that concentrate wealth
@@ -107,6 +110,7 @@ The eight-legged essay
 Elite overproduction
 Emotion and sharing
 Equal-principal versus equal-payment repayment
+Factory electrification and the J-curve
 First-offer effect: who opens, and how high
 The Great Divergence: Britain and the Yangzi Delta
 Gresham's Law
@@ -150,12 +154,14 @@ Prepaying: shorten the term or lower the payment
 The Farming Ratchet
 How much pro-natal policies achieve
 From advertiser spend to page income
+An S-curve cannot tell you its ceiling
 The Black Death and Serfdom: Two Paths
 Plea bargains and settlements: how most cases end
 States and Conversion
 Steam Engine Efficiency: From Newcomen to Cornwall
 Monkeys typing obey Zipf too: what counts as an explanation
 What ad tracking is worth, and who pays
+The illusion in 'adoption is getting faster'
 Hidden limits: why good deals break down
 Can you predict what will go viral?
 Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting
@@ -184,6 +190,7 @@ The Smoot-Hawley tariff
 The frontier of research on state collapse (2026)
 Strategic voting and the Gibbard–Satterthwaite theorem
 Auto-renewal and hard-to-cancel subscriptions
+Open: many users, few visible results
 Open Questions on the Origins of Agriculture
 The true annual rate: IRR and flat-fee instalments
 Arrow's impossibility theorem

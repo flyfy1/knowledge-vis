@@ -1669,6 +1669,17 @@ chapters.push(
   ['可理解输入', 'comprehensible input', L2 + '#ch8'],
   ['用App学外语有用吗', 'can you learn a language with an app', L2 + '#ch10'],
 );
+// why-inventions-spread-slowly (2026-12-24, history/technology).
+const SPREAD = 'history/technology/why-inventions-spread-slowly/';
+chapters.push(
+  ['巴斯模型', 'technology adoption curve', SPREAD + '#ch2'],
+  ['杂交玉米的扩散', 'hybrid corn diffusion', SPREAD + '#ch3'],
+  ['活字印刷', 'movable type in China', SPREAD + '#ch4'],
+  ['工厂电气化', 'factory electrification', SPREAD + '#ch7'],
+  ['S 曲线预测', 'S-curve forecasting', SPREAD + '#ch9'],
+  ['技术普及越来越快吗', 'adoption lag', SPREAD + '#ch10'],
+  ['生产率悖论', 'productivity paradox', SPREAD + '#ch11'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

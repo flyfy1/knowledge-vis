@@ -182,7 +182,8 @@ window.KNOWLEDGE_SUBTOPICS = {
   ],
   "history": [
     { id: "economy", name: { zh: "经济史", en: "Economic History" } },
-    { id: "states", name: { zh: "国家与王朝", en: "States and Dynasties" } }
+    { id: "states", name: { zh: "国家与王朝", en: "States and Dynasties" } },
+    { id: "technology", name: { zh: "技术史", en: "Technology" } }
   ],
   "philosophy": [
     { id: "reasoning", name: { zh: "推理与论证", en: "Reasoning" } },
@@ -416,6 +417,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-cities-grow",
   "where-wastewater-goes",
   "why-learning-a-language-is-hard",
+  "why-inventions-spread-slowly",
   "scarcity-moves"
 ];
 
@@ -3020,6 +3022,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一个运转了两百年的国家，是被外面打垮的，还是自己先空了？从 64 个政权的寿命讲起，逐个检验人口与财政、土地逃税、精英过剩、复杂性、团结消退、气候瘟疫和外敌这几种解释，再认真看一遍对“王朝周期”本身的反驳。六个可以动手的模型，九张示意图。", en: "Was a two-hundred-year-old state broken from outside, or already hollow? The dynastic cycle tested against 64 regimes, money, elites, climate and war." },
     tags: [{ zh: "中国历史", en: "Chinese History" }, { zh: "国家兴衰", en: "Rise and Fall of States" }, { zh: "王朝周期", en: "Dynastic Cycle" }, { zh: "长文", en: "Long-form Essay" }],
     category: "history", subtopic: "states", stage: "senior", status: "live", path: "history/states/why-dynasties-cycle/", created: "2026-12-23"
+  },
+  {
+    slug: "why-inventions-spread-slowly",
+    title: { zh: "创新扩散曲线：好发明为什么要几十年才普及", en: "The Technology Adoption Curve: Why Good Inventions Spread Slowly" },
+    desc: { zh: "好发明为什么普及得这么慢？从杂交玉米、工厂电动机、集装箱到活字印刷和手机支付，一条一条讲清原因，再看 S 形扩散曲线能说明什么、不能预测什么，附六个可以动手的模型。", en: "Why do good inventions spread so slowly? Hybrid corn, factory motors, containers and mobile money, and what the technology adoption S-curve cannot predict." },
+    tags: [{ zh: "技术史", en: "History of Technology" }, { zh: "创新", en: "Innovation" }, { zh: "扩散", en: "Diffusion" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "history", subtopic: "technology", stage: "senior", status: "live", path: "history/technology/why-inventions-spread-slowly/", created: "2026-12-24"
   },
   {
     slug: "how-to-read-financial-statements",

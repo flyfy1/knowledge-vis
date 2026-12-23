@@ -5708,6 +5708,21 @@
       "path": "language/learning/why-learning-a-language-is-hard/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-inventions-spread-slowly": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-inventions-spread-slowly-20261224",
+      "kind": "original",
+      "sourceRevision": "138431ad06de13b253809505fdc368c8833d7a75",
+      "previousSourceRevision": "138431ad06de13b253809505fdc368c8833d7a75",
+      "scope": {
+        "zh": "整篇长文从零编写：一样发明要多久才普及？；大家都听说了，为什么还不用？；对谁划算？；中国有活字，为什么还刻木板？；为什么要等它便宜？；它还缺什么才能用？；装上电动机，工厂为什么没有变快？；非得大家一起用才行吗？；S 形曲线能预测未来吗？；新技术普及得越来越快吗？；电脑和 AI 也会这样吗？",
+        "en": "Whole essay written from scratch: How long does an invention take to spread?; Everyone has heard of it, so why does no one use it?; Better for whom?; China had movable type, so why did it keep carving blocks?; Why wait until it gets cheaper?; What else does it need before it works?; They put in electric motors, so why were factories no faster?; Does everyone have to switch together?; Can an S-curve predict the future?; Is new technology spreading faster and faster?; Is it the same with computers and AI?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "history/technology/why-inventions-spread-slowly/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {
