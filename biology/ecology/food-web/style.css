@@ -23,6 +23,7 @@
 .pick-label{color:var(--muted);font-size:14px;margin-top:6px}
 .sw-prod{background:#1d3a2b;border:1.5px solid #7ee2a8}.sw-cons{background:#1b2838;border:1.5px solid #9fb4cc}.sw-pink{background:#ff7a93}.sw-red-dash{background:transparent;border-top:2px dashed #ff7a93;height:0;width:16px}.sw-grey{background:transparent;border:1.5px dashed #6b7a8c}.sw-violet{background:#b79cff}.sw-water{background:linear-gradient(90deg,#2a5d7a,#4f8f3a)}
 canvas.clickable{cursor:pointer}
+.sw-up{background:#173a4a;border:1.5px solid #67d7f9}.sw-down{background:#43331c;border:1.5px solid #ffb454}.sw-same{background:#1b2838;border:1.5px solid #9fb4cc}
 
 /* parts of the site template and additions at this address (claude-opus-5-6, 2026-12-23) */
 .badges{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}.badge{font-size:.78rem;color:var(--cyan);border:1px solid var(--line);border-radius:999px;padding:2px 9px}

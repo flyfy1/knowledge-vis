@@ -68,11 +68,11 @@ function finishAll() { Object.keys(anims).forEach(k => { const a = anims[k]; can
 
 /* ---------- the web picture (steps 0 and 5) ---------- */
 // Lays out the pills so no two in a row touch and none leaves the canvas; returns node boxes for hit tests.
-function layoutWeb(ctx, W, H) {
+function layoutWeb(ctx, W, H, label = name) {
   for (let fs = 13; fs >= 9; fs -= 0.5) {
     ctx.font = `600 ${fs}px system-ui,sans-serif`;
     const ph = Math.round(fs * 2.1), padX = Math.round(fs * 0.8);
-    const wOf = s => ctx.measureText(name(s.id)).width + 2 * padX;
+    const wOf = s => ctx.measureText(label(s.id)).width + 2 * padX;
     const L = Math.max(...M.SPECIES.filter(s => s.x < 0.5).map(wOf)) / 2 + 6;
     const R = Math.max(...M.SPECIES.filter(s => s.x > 0.5).map(wOf)) / 2 + 6;
     const T = ph / 2 + 8, B = ph / 2 + 8;
@@ -99,10 +99,11 @@ function arrow(ctx, from, to, color, lw, dash) {
   ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x1 - hl * Math.cos(ang - 0.42), y1 - hl * Math.sin(ang - 0.42)); ctx.lineTo(x1 - hl * Math.cos(ang + 0.42), y1 - hl * Math.sin(ang + 0.42)); ctx.closePath(); ctx.fill();
   ctx.restore();
 }
-// opts: selected, chain (array of ids), visited (Set of "a>b"), removed (Set), starved (Set), web ('full' | 'one')
+// opts: selected, chain (array of ids), visited (Set of "a>b"), removed (Set), starved (Set), web ('full' | 'one'),
+// label (id → text in the box), tint (id → { fill, line } or null)
 function drawWeb(canvas, o) {
   const { ctx, W, H } = fitCanvas(canvas);
-  const boxes = layoutWeb(ctx, W, H), B = Object.fromEntries(boxes.map(b => [b.id, b]));
+  const label = o.label || name, boxes = layoutWeb(ctx, W, H, label), B = Object.fromEntries(boxes.map(b => [b.id, b]));
   const web = o.web || 'full', live = new Set(M.edges(web).map(e => e.join('>')));
   const chainEdges = new Set((o.chain || []).slice(1).map((id, i) => o.chain[i] + '>' + id));
   const gone = id => (o.removed && o.removed.has(id)) || (o.starved && o.starved.has(id));
@@ -121,16 +122,16 @@ function drawWeb(canvas, o) {
   all.forEach(e => arrow(ctx, B[e.a], B[e.b], e.color, e.lw, e.dash));
   boxes.forEach(b => {
     const removed = o.removed && o.removed.has(b.id), starved = o.starved && o.starved.has(b.id);
-    const sel = o.selected === b.id, inChain = o.chain && o.chain.includes(b.id);
+    const tint = o.tint && !removed && !starved ? o.tint(b.id) : null, sel = o.selected === b.id, inChain = o.chain && o.chain.includes(b.id);
     ctx.save();
     roundRect(ctx, b.x, b.y, b.w, b.h, b.h / 2);
-    ctx.fillStyle = starved ? C.bg : removed ? '#3a1d27' : b.s.producer ? C.prodFill : C.consFill; ctx.fill();
+    ctx.fillStyle = starved ? C.bg : removed ? '#3a1d27' : tint ? tint.fill : b.s.producer ? C.prodFill : C.consFill; ctx.fill();
     ctx.lineWidth = sel || inChain ? 3 : 1.5;
-    ctx.strokeStyle = removed ? C.pink : starved ? '#6b7a8c' : sel ? C.cyan : inChain ? C.green : b.s.producer ? C.green : C.consLine;
+    ctx.strokeStyle = removed ? C.pink : starved ? '#6b7a8c' : sel ? C.cyan : inChain ? C.green : tint ? tint.line : b.s.producer ? C.green : C.consLine;
     if (starved) ctx.setLineDash([4, 3]);
     ctx.stroke(); ctx.setLineDash([]);
     ctx.font = `600 ${b.fs}px system-ui,sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-    ctx.fillStyle = starved || removed ? C.muted : C.text; ctx.fillText(name(b.id), b.cx, b.cy + 0.5);
+    ctx.fillStyle = starved || removed ? C.muted : C.text; ctx.fillText(label(b.id), b.cx, b.cy + 0.5);
     if (removed) {
       ctx.strokeStyle = C.pink; ctx.lineWidth = 2.5; ctx.beginPath();
       ctx.moveTo(b.x + 6, b.y + 3); ctx.lineTo(b.x + b.w - 6, b.y + b.h - 3); ctx.moveTo(b.x + b.w - 6, b.y + 3); ctx.lineTo(b.x + 6, b.y + b.h - 3); ctx.stroke();
@@ -261,19 +262,20 @@ function draw2() {
   E.forEach((v, i) => {
     const X = A.x(i) - bw / 2;
     if (i > 0) { ctx.save(); ctx.strokeStyle = C.ghost; ctx.setLineDash([4, 3]); ctx.lineWidth = 1.3; ctx.strokeRect(X, A.y(E[i - 1]), bw, base - A.y(E[i - 1])); ctx.restore(); }
-    const Y = A.y(v); ctx.fillStyle = i === 0 ? C.green : C.cyan; ctx.globalAlpha = 0.9; ctx.fillRect(X, Y, bw, Math.max(1.5, base - Y)); ctx.globalAlpha = 1;
+    const Y = A.y(v); ctx.fillStyle = i >= M.supported(eff, n) ? '#55657a' : i === 0 ? C.green : C.cyan; ctx.globalAlpha = 0.9; ctx.fillRect(X, Y, bw, Math.max(1.5, base - Y)); ctx.globalAlpha = 1;
     ctx.save(); fitText(ctx, fmtSig(v), A.x(i), Math.min(Y, base - 1.5) - 5, A.colW - 2, { size: 11, color: C.text, align: 'center' }); ctx.restore();
   });
   colLabels(ctx, A, H, LONG);
   const top = n, eTop = E[n - 1];
-  $('r2').textContent = t('s2readout', { eff: num('eff2'), lost: 100 - num('eff2'), top, eTop: fmtSig(eTop), pct: fmtSig(100 * eTop / M.E1), need: fmtSig(M.algaePerTop(eff, top)) });
+  $('r2').textContent = t('s2readout', { eff: num('eff2'), lost: 100 - num('eff2'), top, eTop: fmtSig(eTop), pct: fmtSig(100 * eTop / M.E1), need: fmtSig(M.algaePerTop(eff, top)), min: M.NEED, n: M.supported(eff, n) });
 }
 
 /* ---------- step 3: poison concentration up a chain ---------- */
 function draw3() {
   const keep = num('keep3') / 100, eff = num('eff3') / 100, ch = M.TOX_CHAIN, n = ch.length;
   $('keep3v').textContent = num('keep3') + '%'; $('eff3v').textContent = num('eff3') + '%';
-  const c = ch.map((_, i) => M.toxAt(keep, eff, i + 1));
+  const c1 = M.C1_CHOICES[num('c1in3')], c = ch.map((_, i) => M.toxAt(keep, eff, i + 1, c1));
+  $('c1in3v').textContent = fmtSig(c1) + ' mg/kg';
   const { ctx, W, H } = fitCanvas($('c3'));
   title(ctx, t('c3title'), 8, 18, W - 16);
   const lo = Math.floor(Math.log10(Math.min(...c, M.LIMIT))) , hi = Math.max(lo + 4, Math.ceil(Math.log10(Math.max(...c, M.LIMIT)) + 0.35));
@@ -350,6 +352,56 @@ function run4(cut) {
   animate('run4', 6500, p => { s4.shown = Math.max(1, Math.round(p * N)); draw4(); });
 }
 
+/* ---------- the whole web over time (added by claude-opus-5-6, 2026-12-24) ---------- */
+const NCOL = { algae: '#7ee2a8', weed: '#c8e06a', zoo: '#67d7f9', snail: '#d9a679', larva: '#5b8def', fish: '#ffb454', frog: '#ff7a93', pike: '#b79cff', heron: '#e8edf4' };
+const TINT = { up: { fill: '#173a4a', line: C.cyan }, down: { fill: '#43331c', line: C.orange }, same: { fill: '#1b2838', line: C.consLine } };
+const s7 = { cut: 'pike', sim: null, shown: 0 };
+const pctOf = v => String(Math.max(v > 0 ? 1 : 0, Math.round(v)));
+const fate = v => (v === 0 ? 'gone' : v > 102 ? 'up' : v < 98 ? 'down' : 'same');
+function draw7() {
+  labelChips($('chips7'), id => id === s7.cut, b => b.classList.add('removed'));
+  $('back7').disabled = !s7.cut; $('replay7').disabled = !s7.cut;
+  if (!s7.sim) { s7.sim = M.simulateWeb(s7.cut); s7.shown = s7.sim.length; }
+  const S = s7.sim, shown = S.slice(0, Math.max(1, s7.shown)), last = shown[shown.length - 1], end = S[S.length - 1], T = M.NET.T, cutDone = s7.cut && last.t >= M.NET.T_CUT;
+  const val = Object.fromEntries(M.IDS.map((id, i) => [id, last.pct[i]])), fates = Object.fromEntries(M.IDS.map(id => [id, fate(val[id])]));
+  const isCut = id => cutDone && id === s7.cut, mark = { up: ' ↑', down: ' ↓', same: ' ', gone: ' ' };
+  drawWeb($('c7'), {
+    removed: new Set(cutDone ? [s7.cut] : []), starved: new Set(M.IDS.filter(id => fates[id] === 'gone' && !isCut(id))),
+    label: id => (isCut(id) ? name(id) : name(id) + mark[fates[id]] + pctOf(val[id]) + '%'), tint: id => TINT[fates[id]]
+  });
+  const { ctx, W, H } = fitCanvas($('c7b'));
+  title(ctx, t('c7title'), 8, 18, W - 16);
+  const P = { l: 44, r: W - (W < 340 ? 64 : 76), t: 34, b: H - 40 }, ymax = 200;
+  const x = v => P.l + v / T * (P.r - P.l), y = v => P.b - v / ymax * (P.b - P.t);
+  ctx.save(); ctx.font = '11px system-ui,sans-serif'; ctx.lineWidth = 1;
+  for (let v = 0; v <= ymax; v += 50) { ctx.strokeStyle = v === 100 ? '#3d5068' : v === 0 ? C.axis : C.grid; ctx.beginPath(); ctx.moveTo(P.l, y(v)); ctx.lineTo(P.r, y(v)); ctx.stroke(); ctx.fillStyle = C.muted; ctx.textAlign = 'right'; ctx.fillText(v + '%', P.l - 5, y(v) + 4); }
+  ctx.textAlign = 'center';
+  for (let v = 0; v <= T; v += 50) { ctx.strokeStyle = C.grid; ctx.beginPath(); ctx.moveTo(x(v), P.b); ctx.lineTo(x(v), P.b + 4); ctx.stroke(); ctx.fillStyle = C.muted; ctx.fillText(String(v), x(v), P.b + 16); }
+  fitText(ctx, t('c4x'), (P.l + P.r) / 2, H - 6, P.r - P.l, { size: 11, color: C.muted, align: 'center' });
+  if (s7.cut) { ctx.strokeStyle = C.ghost; ctx.setLineDash([5, 4]); ctx.beginPath(); ctx.moveTo(x(M.NET.T_CUT), P.t); ctx.lineTo(x(M.NET.T_CUT), P.b); ctx.stroke(); ctx.setLineDash([]); }
+  M.IDS.forEach((id, k) => {
+    ctx.strokeStyle = NCOL[id]; ctx.lineWidth = id === s7.cut ? 1.4 : 2.1; ctx.beginPath();
+    shown.forEach((q, i) => { const Y = y(q.pct[k]); if (!i) ctx.moveTo(x(q.t), Y); else ctx.lineTo(x(q.t), Y); }); ctx.stroke();
+  });
+  // names beside the end of the curves, kept 14 px apart, in the order in which the curves end
+  const gap = 14, names = M.IDS.map((id, k) => ({ id, y0: y(end.pct[k]), Y: 0 })).sort((a, b) => a.y0 - b.y0 || M.IDS.indexOf(b.id) - M.IDS.indexOf(a.id));
+  names.forEach((q, i) => { q.Y = Math.max(q.y0, i ? names[i - 1].Y + gap : P.t); });
+  for (let i = names.length - 1, max = P.b + 4; i >= 0; i--) { names[i].Y = Math.min(names[i].Y, max); max = names[i].Y - gap; }
+  names.forEach(q => {
+    ctx.strokeStyle = NCOL[q.id]; ctx.globalAlpha = 0.6; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(P.r, q.y0); ctx.lineTo(P.r + 12, q.Y); ctx.stroke(); ctx.globalAlpha = 1;
+    fitText(ctx, t('ss_' + q.id), P.r + 15, q.Y + 4, W - P.r - 18, { size: 11, color: NCOL[q.id] });
+  });
+  ctx.restore();
+  const items = f => { const a = M.IDS.filter(id => id !== s7.cut && fates[id] === f); return a.length ? t({ up: 'w7up', down: 'w7down', same: 'w7same', gone: 'w7gone' }[f], { list: a.map(id => (f === 'gone' ? listName(id) : listName(id) + ' ' + pctOf(val[id]) + '%')).join(t('listSep')) }) : ''; };
+  $('r7').textContent = s7.cut ? t('w7readout', { name: name(s7.cut), t: Math.round(last.t), rest: ['up', 'down', 'same', 'gone'].map(items).join('').trim() }) : t('w7intact');
+}
+function run7(cut) {
+  stopAnim('run7'); s7.cut = cut; s7.sim = M.simulateWeb(cut); const N = s7.sim.length;
+  if (!cut) { s7.shown = N; draw7(); return; }
+  s7.shown = 1;
+  animate('run7', 6500, p => { s7.shown = Math.max(1, Math.round(p * N)); draw7(); });
+}
+
 /* ---------- step 5: who starves ---------- */
 const s5 = { web: 'full', removed: new Set() };
 const TABLE = { full: M.singleRemovalTable('full'), one: M.singleRemovalTable('one') };
@@ -387,12 +439,15 @@ function toggle5(id) {
   draw5();
 }
 
-function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); draw5(); }
+function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); draw7(); draw5(); }
 
 function setup() {
   buildChips($('chips0'), id => { stopAnim('walk0'); s0.walk = -1; s0.sel = id; draw0(); });
   buildChips($('chips1'), id => { s1.sel = id; draw1(); });
   buildChips($('chips5'), toggle5);
+  buildChips($('chips7'), run7);
+  $('c7').addEventListener('click', ev => { const id = hit($('c7'), ev); if (id) run7(id); });
+  $('back7').addEventListener('click', () => run7(null)); $('replay7').addEventListener('click', () => run7(s7.cut));
   $('c0').addEventListener('click', ev => { const id = hit($('c0'), ev); if (id) { stopAnim('walk0'); s0.walk = -1; s0.sel = id; draw0(); } });
   $('c5').addEventListener('click', ev => { const id = hit($('c5'), ev); if (id) toggle5(id); });
   $('walk0').addEventListener('click', walk0);
@@ -401,7 +456,7 @@ function setup() {
   $('eff2').addEventListener('input', draw2);
   $('scaleLin').addEventListener('click', () => { s2.log = false; draw2(); });
   $('scaleLog').addEventListener('click', () => { s2.log = true; draw2(); });
-  ['keep3', 'eff3'].forEach(id => $(id).addEventListener('input', draw3));
+  ['keep3', 'eff3', 'c1in3'].forEach(id => $(id).addEventListener('input', draw3));
 
   Object.keys(CUTS).forEach(id => $(id).addEventListener('click', () => run4(CUTS[id])));
   $('replay4').addEventListener('click', () => run4(s4.cut));

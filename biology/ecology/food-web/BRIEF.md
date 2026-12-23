@@ -39,3 +39,22 @@ Owner's decision: one edition per topic. The edition written in November by clau
 New: a direct answer on chain and web, arrows, a table of trophic levels, energy examples, questions.
 Anchors 0 to 5 keep the subjects of the earlier lesson; 6 from the old edition, 7 examples, 8 questions.
 Sources opened: OpenStax Biology 2e, 46.1 and 46.2; Wikipedia: Trophic cascade. Ids in app.js keep the numbers of the old edition.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with the earlier lesson at this address (0c43b0a30) and the retired edition.
+
+| Loss or fault | Now |
+|---|---|
+| Removing any species from the whole web, with numbers over time | restored as a lab in step 2, on this pond web (9 species, 13 arrows) with a new model: `NET`, `simulateWeb` and `netBalance` in model.js. Teaching parameters; feeding rates are worked out so that the complete web is in balance; under 1 % counts as gone |
+| Removing algae in the chain and in the web | the chain keeps its three removals; the new lab can take out any of the 9 |
+| Suggested sentence "without snails the zooplankton may even increase" | left out because the model shows the opposite (89 %): frogs decline, so nymphs are eaten less and take more zooplankton. The hint tells what the model shows |
+| How many levels the energy can support | restored in the readout of step 1, with grey bars under 5 kJ |
+| Starting concentration of the poison | restored as a third slider in step 3 |
+| Mercury as an example | restored in step 3; source opened: US EPA, How People are Exposed to Mercury |
+| Quiz answered in the paragraph above it | a new question that needs the web: all snails removed |
+| zh: cascade "skips a level"; "上一级" for the level below | reworded: the change flips at every level; "下面那一级" |
+| "Trophic level" used before it is explained | explained in the table of step 0 |
+| Step 0 gave the arrow rule and both definitions twice | the second time cut |
+| Small fish and frogs missing from the table of levels | added: level 3 in some chains, 4 in others |
+| Average trophic level, readout of the other structure, multiplier slider, meadow species | left out because steps 6, 4 and 3 cover them and the pond has the same content |
