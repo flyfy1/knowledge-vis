@@ -3,7 +3,7 @@ lang: en
 ---
 
 ::: strings
-docTitle: "Linear Transformations in 2D: Matrices and Worked Examples"
+docTitle: "Linear Map (Linear Transformation): Matrix and Examples"
 back: ← Knowledge Index
 pageTitle: 2D Linear Maps · How Basis Vectors Carry a Plane
 tagline: Treat every point as a combination of two basis vectors. Drag the matrix and watch the grid stretch, shear, or flip; the determinant reports the area change and shows when a whole plane collapses to a line.
@@ -11,7 +11,7 @@ provenance: A self-contained lesson on 2D real matrices, basis vectors, determin
 foot: knowledge.integ.life · 2D Linear Maps 二维线性变换
 :::
 
-## What is a linear transformation? {#step0 h2=s0t}
+## What is a linear map, or linear transformation? {#step0 h2=s0t}
 
 ::: strings
 nav0: 0 Warp the Grid
@@ -19,7 +19,7 @@ nav0: 0 Warp the Grid
 
 Step 0 · Hook {#s0k .step-kicker i18n=text}
 
-A **linear transformation**, or **linear map**, is a rule T that moves vectors and keeps two things intact: T(u + v) = T(u) + T(v), and T(cu) = cT(u) for any number c. In the plane, every such rule is multiplication by a 2 × 2 matrix. Its first column is where (1, 0) lands and its second column is where (0, 1) lands. {#s0a .explain}
+A **linear map**, or **linear transformation**, is a rule T that moves vectors and keeps two things intact: T(u + v) = T(u) + T(v), and T(cu) = cT(u) for any number c. In the plane, every such rule is multiplication by a 2 × 2 matrix. Its first column is where (1, 0) lands and its second column is where (0, 1) lands. {#s0a .explain}
 
 ::: html step0-3
 mtH1: "Map"
