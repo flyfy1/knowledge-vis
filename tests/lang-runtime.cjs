@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 'use strict';
 /* Opens every address in a sitemap in a browser and compares the language the page declares after its scripts
- * have run with the language of its address. The static checks cannot see a page script that ignores the address
+ * have run, and on English addresses the text it shows, with the language of its address. The static checks cannot see a page script that ignores the address
  * (11 English pages showed Chinese this way until 2026-12-23).
  * Needs playwright (NODE_PATH). Usage: node tests/lang-runtime.cjs [base, default https://knowledge.integ.life]
  * A page that exists in one language only is listed in SINGLE. */
@@ -23,8 +23,12 @@ const SINGLE = ['/biology/cells/membrane-transport/'];
         const page = await context.newPage();
         await page.goto(base + p, { waitUntil: 'load', timeout: 30000 });
         await page.waitForTimeout(200);
-        const lang = await page.evaluate(() => document.documentElement.lang);
+        const [lang, share] = await page.evaluate(() => {
+          const text = (document.querySelector('main') || document.body).innerText;
+          return [document.documentElement.lang, (text.match(/[\u4e00-\u9fff]/g) || []).length / Math.max(1, text.length)];
+        });
         if (!lang.toLowerCase().startsWith(want)) bad.push(p + ' declares ' + lang);
+        else if (want === 'en' ? share > 0.1 : share < 0.1) bad.push(p + ' shows ' + Math.round(share * 100) + '% Chinese characters');
       } catch (e) { bad.push(p + ' ' + String(e).slice(0, 80)); }
       await context.close();
     }
