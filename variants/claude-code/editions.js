@@ -181,11 +181,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "day-night-rotation",
-  "original": "day-night-rotation",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "cell-structure",
   "original": "cell-structure",
   "model": "claude-opus-5-5"

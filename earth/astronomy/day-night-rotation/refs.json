@@ -3,14 +3,24 @@
  "page": "day-night-rotation",
  "refs": [
   {
-   "from": "s2e",
+   "from": "x0p3",
+   "to": "seasons-orbit",
+   "anchor": null
+  },
+  {
+   "from": "x2p1",
    "to": "what-causes-tides",
    "anchor": "ch3"
   },
   {
-   "from": "s4e",
+   "from": "x4p3",
    "to": "how-calendars-keep-time",
    "anchor": "ch1"
+  },
+  {
+   "from": "x8p4",
+   "to": "seasons-orbit",
+   "anchor": "step3"
   }
  ],
  "backlinks": [

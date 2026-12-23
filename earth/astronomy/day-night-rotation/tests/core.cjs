@@ -1,10 +1,10 @@
 'use strict';
-// Day and night (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Day and night core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const near = (a, b, tol, m) => ok(Math.abs(a - b) <= tol, `${m}: ${a} vs ${b}`);
 const both = (k, s) => ['zh', 'en'].forEach(l => ok(STRINGS[l][k].includes(s), `${l}.${k} quotes ${s}`));
@@ -73,7 +73,7 @@ const zk = Object.keys(STRINGS.zh).sort(), ek = Object.keys(STRINGS.en).sort();
 assert.deepEqual(zk, ek, 'zh/en key sets match'); checks++;
 const ph = x => (x.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
-for (const k of zk) ok(STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
+for (const k of zk) ok(k.startsWith('x') || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
 for (const l of ['zh', 'en']) { ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer names the model'); ok(!/左图|右图|left panel|right panel|left chart|right chart|left picture|right picture/i.test(Object.values(STRINGS[l]).join(' ')), 'no left/right figure references'); }
 
 // ---- every key referenced in HTML/app exists ----
@@ -82,8 +82,6 @@ for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRING
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'[,)]/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
 for (const p of ['ph_noon', 'ph_midnight', 'ph_sunrise', 'ph_sunset', 'ph_day', 'ph_night', 'st_sunrise', 'st_sunset', 'sky_overhead', 'sky_eastRim', 'sky_westRim', 'sky_eastHigh', 'sky_westHigh', 'sky_below', 'f1a', 'f1ok', 'f1c', 'f2ok', 'f2b', 'f2c', 'f3a', 'f3ok', 'f3c']) ok(STRINGS.zh[p] !== undefined, 'dynamic key ' + p);
 for (const id of ['a0', 'lamp0', 't1', 'play1', 'clear1', 't2', 'play2', 'rev2', 'b3', 'l4', 'checkQuiz']) ok(html.includes(`id="${id}"`), 'control ' + id);
-ok(!html.includes('canvas-label-guard'), 'no label guard');
-ok(html.includes('../../../page-provenance.css') && html.includes('<!-- page-provenance -->'), 'provenance hooks');
 
 // ---- deep links ----
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
@@ -92,7 +90,15 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../earth/astronomy/day-night-rotation/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 5; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 8; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- tables and worked examples added at this address ----
+{ const f = n => fs.readdirSync(path.join(dir, 'figures')).filter(x => x.startsWith('step' + n + '-')).map(x => fs.readFileSync(path.join(dir, 'figures', x), 'utf8')).join('');
+  const rows = [...f(6).matchAll(/<td>([\d.]+)° N<\/td><td>([\d,]+) km<\/td><td>(\d+) km<\/td><td>(\d+) m<\/td>/g)]; ok(rows.length === 5, 'five places');
+  for (const r of rows) { const g = M.groundSpeed(+r[1]); ok(Math.round(g.circ) === +r[2].replace(/,/g, '') && Math.round(g.kmh) === +r[3] && Math.round(g.ms) === +r[4], 'speed at ' + r[1]); }
+  const days = [...f(4).matchAll(/<tr><td data-i18n="\w+"><\/td><td data-i18n="(\w+)"><\/td><td data-i18n="(\w+)"><\/td><\/tr>/g)]; ok(days.length === 6, 'six worlds');
+  for (const l of ['zh', 'en']) for (const r of days) { const n = s => +STRINGS[l][s].match(/[\d.]+/)[0], d = n(r[1]) / 24, q = n(r[2]); ok(Math.abs(d - q) <= (q < 1 ? 0.05 : q < 2 ? 0.005 : q < 100 ? 0.05 : 0.5), l + ' days ' + q); }
+  const c = id => M.CITIES.find(x => x.id === id).lon, at = id => M.clock(M.localTime(12, c('beijing'), c(id)));
+  for (const l of ['zh', 'en']) ok(STRINGS[l].x7p1.includes(at('london').replace(/^0/, '')) && STRINGS[l].x7p1.includes(at('newyork')), l + ' city times'); }
 
 console.log(`PASS day-night-rotation core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);

@@ -470,3 +470,4 @@ Yangyu 2026-11-19：「请你做一个配置，让 Claude Code 开发的版本�
 | velocity-vt | 整页换成 Claude 版（匀速、x-t 图、v-t 图、面积、切条、公交车、自测）；新增斜率即加速度、例题、图线形状对照表、公交车例题表、问答；锚点按原版主题：#step0 x-t 图、#step1 v-t 图、#step2 切条、#step3 公交车、#step4 自测、#step5 小结，面积 #step6、匀速 #step7，新增 #step8 图线形状、#step9 问答 |
 | mass-conservation | 整页换成 Claude 版；新增定律内容、计算题与数据表、问答；锚点 0–5 不变，新增 #step6 计算、#step7 问答 |
 | sampling | 整页换成 Claude 版；重新制作原版的听混叠、看摩尔纹演示；新增采样率选择与数值表、问答；锚点 0–6 沿用，新增 #step7 听与看、#step8 选采样率、#step9 问答 |
+| day-night-rotation | 整页换成 Claude 版；新增直接答案、自转方向与两种「一天」、其他行星昼夜长度表、问答；原版的三维地球不再保留；锚点按原版主题重排，见 BRIEF |
