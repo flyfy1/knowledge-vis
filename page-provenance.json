@@ -3031,8 +3031,8 @@
       "kind": "original",
       "sourceRevision": "ced3fff1cb9d3b955141a09b23680c9a92fb7ced",
       "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写（2026-11-09 写在 variants/claude-code/kepler-orbits/），2026-11-17 起取代本地址上的原版；2026-12-23 由 claude-opus-5-6 修订：新增三定律总述、火星算例、八大行星数据表和问答，标题和小标题重写",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 (in variants/claude-code/kepler-orbits/ on 2026-11-09); since 2026-11-17 it replaces the earlier lesson at this address; revised on 2026-12-23 by claude-opus-5-6: the statement of the three laws, the example for Mars, the table of eight planets and the questions are new, title and headings rewritten"
+        "zh": "整课由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-11-17 起取代本地址上的原版；2026-12-23 由 claude-opus-5-6 修订：新增三定律总述、火星算例、八大行星数据表和问答，标题和小标题重写",
+        "en": "Whole lesson written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-11-17 it replaces the earlier lesson at this address; revised on 2026-12-23 by claude-opus-5-6: the statement of the three laws, the example for Mars, the table of eight planets and the questions are new, title and headings rewritten"
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition in 51e9f8bf8f92b58cc94540bfc552913d3b6d9192 (variants/claude-code/kepler-orbits/); promoted to this address in 408201ac6ddbe3007df7b669cbeaf4cbb4a3601c after the comparison in specs/reviews/lesson-version-choice-20261117.md; self-checked, then independently reviewed 2026-11-17 by a separate Claude Code session (same model), specs/reviews/site-template-phase3c-review-20261117.md; no human or cross-model review yet; revised 2026-12-23 by Claude Code (claude-opus-5-6), self-checked, that revision has had no independent review yet",
       "path": "earth/astronomy/kepler-orbits/index.html",

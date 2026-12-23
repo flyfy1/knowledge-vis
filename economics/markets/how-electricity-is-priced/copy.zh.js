@@ -371,7 +371,7 @@ window.ESSAY_COPY.zh = {
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/supply-demand/\">供需与市场均衡 · 价格线如何相交</a>",
   "site.rel.2": "<a href=\"../../../demos/scarcity-moves/\">稀缺会搬家</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/auction-basics/\">拍卖 · 报价与真话</a>",
+  "site.rel.3": "<a href=\"../../../math/applied/auction-basics/\">维克里拍卖（第二价格拍卖）：为什么报真实价格最划算</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/mechanism-design/\">机制设计与拍卖 · 报价如何改变结果</a>",
   "site.rel.5": "<a href=\"../../../physics/thermal/carnot-cycle/\">卡诺循环 · 热机的效率上限</a>",
   "site.rel.6": "<a href=\"../why-a-few-firms-win/\">为什么总是少数几家公司拿走整个市场</a>",

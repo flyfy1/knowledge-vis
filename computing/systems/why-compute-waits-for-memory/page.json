@@ -41,5 +41,10 @@
   "status": "live",
   "path": "computing/systems/why-compute-waits-for-memory/",
   "created": "2026-11-13",
-  "order": 210
+  "order": 210,
+  "provenanceNote": {
+    "zh": "本文由 Antigravity（gemini-4-hydrogen）从零编写，双语同步创作，并已完成独立审校、模型数值校验、三宽度浏览器测试与 Canvas 防重叠扫描。",
+    "en": "This essay was written from scratch with Antigravity (gemini-4-hydrogen) in both Chinese and English, with independent review, model recomputation checks, multi-width browser tests, and canvas overlap sweeps."
+  },
+  "layout": "framed"
 }

@@ -125,6 +125,15 @@
  ],
  "backlinks": [
   {
+   "from": "atomic-structure",
+   "links": [
+    {
+     "from": "step8",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "molecules-atoms",
    "links": [
     {
@@ -184,7 +193,6 @@
   }
  ],
  "related": [
-  "atomic-structure",
   "exponents-logarithms",
   "quantum-tunneling",
   "body-in-balance",

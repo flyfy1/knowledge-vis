@@ -23,8 +23,12 @@
    "from": "atomic-structure",
    "links": [
     {
-     "from": "step3",
-     "to": "step0"
+     "from": "step7",
+     "to": "step1"
+    },
+    {
+     "from": "step6",
+     "to": "step1"
     }
    ]
   },

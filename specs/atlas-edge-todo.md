@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2407 linked page pairs · 1514 covered by an atlas edge · 14 with no concept on one side · **879 to do**.
+2416 linked page pairs · 1521 covered by an atlas edge · 14 with no concept on one side · **881 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -415,7 +415,7 @@ anchor; a link to the page top has no anchor).
 - `eigenvectors#step4` → `gradient-descent#step2`
 - `eigenvectors#step6` → `gradient-descent#step2`
 
-## 特征值与特征向量 · 矩阵不转的那些方向 / Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn → 卡尔曼滤波 · 在预测与测量之间称重 / Kalman Filter · Weighing Prediction Against Measurement
+## 特征值与特征向量 · 矩阵不转的那些方向 / Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn → 卡尔曼滤波原理：预测、更新与算例，一步步看懂 / Kalman Filter Explained: Predict, Update and an Example
 
 - `eigenvectors#step5` → `kalman#step5`
 - `eigenvectors#step6` → `kalman#step5`
@@ -450,14 +450,15 @@ anchor; a link to the page top has no anchor).
 - `modulation#step3` → `frequency-response#step2`
 - `modulation#step6` → `frequency-response#step5`: ? → resonance
 
-## 卡尔曼滤波 · 在预测与测量之间称重 / Kalman Filter · Weighing Prediction Against Measurement → 特征值与特征向量 · 矩阵不转的那些方向 / Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn
+## 卡尔曼滤波原理：预测、更新与算例，一步步看懂 / Kalman Filter Explained: Predict, Update and an Example → 特征值与特征向量 · 矩阵不转的那些方向 / Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn
 
 - `kalman#step5` → `eigenvectors#step5`
 - `kalman#step6` → `eigenvectors#step5`
 
-## 卡尔曼滤波 · 在预测与测量之间称重 / Kalman Filter · Weighing Prediction Against Measurement → 冲激与 LTI · 给系统一巴掌 / Impulse & LTI · Slap the System
+## 卡尔曼滤波原理：预测、更新与算例，一步步看懂 / Kalman Filter Explained: Predict, Update and an Example → 反馈控制 · 先看差多少，再决定推多少 / Feedback Control · See the Error, Then Act
 
-- `kalman#step6` → `lti-systems#step3`: ? → lti
+- `kalman#step8` → `pid-control`
+- `kalman#step6` → `pid-control#step0`
 
 ## 排序与大 O · 增长的形状 / Sorting & Big O · The Shape of Growth → 梯度下降 · 摸黑下山 / Gradient Descent · Feeling Your Way Downhill
 
@@ -573,6 +574,10 @@ anchor; a link to the page top has no anchor).
 
 - `pinhole-camera#step5` → `reflection-refraction#step0`
 
+## 原子结构：质子、中子、电子和电子层排布 / Atomic Structure: Protons, Neutrons, Electrons, Shells → 分子与原子 / Atoms and Molecules
+
+- `atomic-structure#step6` → `molecules-atoms#step4`
+
 ## 方程天平 · 两边同做一件事 / Equations on a Balance · Do the Same to Both Sides → 负数 · 0 以下的世界 / Negative Numbers · The World Below Zero
 
 - `equation-scale#step4` → `negative-numbers#step3`
@@ -645,12 +650,12 @@ anchor; a link to the page top has no anchor).
 
 - `pid-control#step5` → `laplace#step4`: ? → poles
 
-## 轨道运动 · 椭圆、速度与凌日 / Orbital Motion · Ellipses, Speed & Transits → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
+## 开普勒三定律：椭圆轨道、面积、周期公式与算例 / Kepler Orbits: Kepler’s Three Laws with Worked Examples → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
 
 - `kepler-orbits#step0` → `seasons-orbit#step0`: kepler-orbits → ?
 - `kepler-orbits#step6` → `seasons-orbit#step0`
 
-## 轨道运动 · 椭圆、速度与凌日 / Orbital Motion · Ellipses, Speed & Transits → 黑体辐射 · 热的物体为什么发光 / Blackbody Radiation · Why Hot Things Glow
+## 开普勒三定律：椭圆轨道、面积、周期公式与算例 / Kepler Orbits: Kepler’s Three Laws with Worked Examples → 黑体辐射 · 热的物体为什么发光 / Blackbody Radiation · Why Hot Things Glow
 
 - `kepler-orbits#step6` → `blackbody-radiation#step2`
 
@@ -757,9 +762,13 @@ anchor; a link to the page top has no anchor).
 
 - `enzymes#step5` → `acid-base-equilibrium#step0`
 
-## 化学方程式配平 / Balancing Chemical Equations → 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance
+## 化学方程式配平：方法、步骤与例题 / How to Balance Chemical Equations: Steps and Examples → 活化能 · 反应要翻过的那座山 / Activation Energy · The Hill a Reaction Has to Climb
 
-- `equation-balancing#step5` → `chemical-equilibrium#step0`
+- `equation-balancing#step7` → `activation-energy`
+
+## 化学方程式配平：方法、步骤与例题 / How to Balance Chemical Equations: Steps and Examples → 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance
+
+- `equation-balancing#step7` → `chemical-equilibrium#step0`
 
 ## 食物网 / Food Webs → 光合作用 · 用光开工的糖厂 / Photosynthesis · A Sugar Factory Run by Light
 
@@ -789,11 +798,11 @@ anchor; a link to the page top has no anchor).
 
 - `meiosis#step5` → `cell-structure#step1`: ? → cell-structure
 
-## 分子构型 · 电子对互相躲开 / Molecular Shapes · Electron Pairs Keeping Out of Each Other's Way → 原子结构 · 质子数定它是谁 / Atomic Structure · The Proton Count Decides What It Is
+## 分子构型 · 电子对互相躲开 / Molecular Shapes · Electron Pairs Keeping Out of Each Other's Way → 原子结构：质子、中子、电子和电子层排布 / Atomic Structure: Protons, Neutrons, Electrons, Shells
 
 - `molecular-shapes#step5` → `atomic-structure#step3`: ? → electron-shells
 
-## 分子与原子 / Atoms and Molecules → 原子结构 · 质子数定它是谁 / Atomic Structure · The Proton Count Decides What It Is
+## 分子与原子 / Atoms and Molecules → 原子结构：质子、中子、电子和电子层排布 / Atomic Structure: Protons, Neutrons, Electrons, Shells
 
 - `molecules-atoms#step0` → `atomic-structure#step0`
 - `molecules-atoms#step5` → `atomic-structure#step1`: ? → atomic-structure
@@ -839,7 +848,7 @@ anchor; a link to the page top has no anchor).
 
 - `photoelectric-effect#step7` → `double-slit#step2`: ? → double-slit
 
-## 光电效应 · 光是一份一份的 / The Photoelectric Effect · Light Comes in Packets → 原子结构 · 质子数定它是谁 / Atomic Structure · The Proton Count Decides What It Is
+## 光电效应 · 光是一份一份的 / The Photoelectric Effect · Light Comes in Packets → 原子结构：质子、中子、电子和电子层排布 / Atomic Structure: Protons, Neutrons, Electrons, Shells
 
 - `photoelectric-effect#step5` → `atomic-structure#step2`
 
@@ -1065,7 +1074,7 @@ anchor; a link to the page top has no anchor).
 
 - `similarity-scaling#step5` → `area-model#step0`
 
-## 简单电路 · 电流要走一圈 / Simple Circuits · Current Must Go Round → 原子结构 · 质子数定它是谁 / Atomic Structure · The Proton Count Decides What It Is
+## 简单电路 · 电流要走一圈 / Simple Circuits · Current Must Go Round → 原子结构：质子、中子、电子和电子层排布 / Atomic Structure: Protons, Neutrons, Electrons, Shells
 
 - `simple-circuits#step5` → `atomic-structure#step4`
 
@@ -1135,9 +1144,10 @@ anchor; a link to the page top has no anchor).
 
 - `atmospheric-circulation#step5` → `latitude-longitude#step0`
 
-## 拍卖 · 报价与真话 / Auctions · Bidding and Telling the Truth → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
+## 维克里拍卖（第二价格拍卖）：为什么报真实价格最划算 / Vickrey Auction Explained: Second-Price vs First-Price Bids → 期望 · 彩票、骰子、保险放在同一台秤上 / Expected Value · Lotteries, Dice and Insurance on One Scale
 
-- `auction-basics#step5` → `probability-distribution#step1`
+- `auction-basics#step0` → `expected-value#step0`
+- `auction-basics#step6` → `expected-value#step0`
 
 ## 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard → 泊松过程：定义、公式和算例 / Poisson Process: Definition, Formulas and Worked Examples
 
@@ -2470,7 +2480,7 @@ anchor; a link to the page top has no anchor).
 
 - `how-electricity-is-priced#ch9` → `simple-circuits#step3`: ? → simple-circuits
 
-## 看不清质量的时候：柠檬市场与保险 / When Buyers Can't See Quality: Lemons and Insurance → 拍卖 · 报价与真话 / Auctions · Bidding and Telling the Truth
+## 看不清质量的时候：柠檬市场与保险 / When Buyers Can't See Quality: Lemons and Insurance → 维克里拍卖（第二价格拍卖）：为什么报真实价格最划算 / Vickrey Auction Explained: Second-Price vs First-Price Bids
 
 - `when-buyers-cant-see-quality#ch5` → `auction-basics#step2`: deductible-screening → auctions
 
@@ -2495,7 +2505,7 @@ anchor; a link to the page top has no anchor).
 
 - `why-a-few-firms-win#ch13` → `externalities`
 
-## 为什么总是少数几家公司拿走整个市场 / Why Do a Few Companies End Up Owning Whole Markets? → 拍卖 · 报价与真话 / Auctions · Bidding and Telling the Truth
+## 为什么总是少数几家公司拿走整个市场 / Why Do a Few Companies End Up Owning Whole Markets? → 维克里拍卖（第二价格拍卖）：为什么报真实价格最划算 / Vickrey Auction Explained: Second-Price vs First-Price Bids
 
 - `why-a-few-firms-win#ch13` → `auction-basics`
 
@@ -2606,7 +2616,7 @@ anchor; a link to the page top has no anchor).
 
 - `how-rockets-reach-orbit#ch1` → `combustion-triangle#step3`: ? → combustion-triangle
 
-## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 轨道运动 · 椭圆、速度与凌日 / Orbital Motion · Ellipses, Speed & Transits
+## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 开普勒三定律：椭圆轨道、面积、周期公式与算例 / Kepler Orbits: Kepler’s Three Laws with Worked Examples
 
 - `how-rockets-reach-orbit#ch7` → `kepler-orbits#step2`
 

@@ -80,15 +80,6 @@
  ],
  "backlinks": [
   {
-   "from": "atomic-structure",
-   "links": [
-    {
-     "from": "step2",
-     "to": "ch6"
-    }
-   ]
-  },
-  {
    "from": "what-is-a-black-hole",
    "links": [
     {
@@ -132,6 +123,7 @@
  "related": [
   "gravity-orbits",
   "kinetic-theory",
+  "atomic-structure",
   "why-atoms-stick-together",
   "cosmology-expansion"
  ],

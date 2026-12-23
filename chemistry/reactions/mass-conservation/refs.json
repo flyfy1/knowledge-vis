@@ -13,6 +13,15 @@
    ]
   },
   {
+   "from": "atomic-structure",
+   "links": [
+    {
+     "from": "step6",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "molecules-atoms",
    "links": [
     {
@@ -42,6 +51,14 @@
   {
    "from": "equation-balancing",
    "links": [
+    {
+     "from": "step0",
+     "to": "step1"
+    },
+    {
+     "from": "step7",
+     "to": "step2"
+    },
     {
      "from": "step5",
      "to": "step2"

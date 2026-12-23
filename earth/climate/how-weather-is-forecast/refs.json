@@ -213,6 +213,15 @@
      "to": "ch6"
     }
    ]
+  },
+  {
+   "from": "kalman",
+   "links": [
+    {
+     "from": "step8",
+     "to": "ch4"
+    }
+   ]
   }
  ],
  "related": [
@@ -226,7 +235,6 @@
   "ode-phase-portraits",
   "thermodynamics",
   "sampling",
-  "kalman",
   "bayes-updating",
   "doppler-effect",
   "chaos-threebody",

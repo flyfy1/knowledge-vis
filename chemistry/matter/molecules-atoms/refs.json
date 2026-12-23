@@ -40,6 +40,15 @@
  ],
  "backlinks": [
   {
+   "from": "atomic-structure",
+   "links": [
+    {
+     "from": "step6",
+     "to": "step4"
+    }
+   ]
+  },
+  {
    "from": "isomers",
    "links": [
     {
@@ -60,10 +69,6 @@
   {
    "from": "equation-balancing",
    "links": [
-    {
-     "from": "step0",
-     "to": "step0"
-    },
     {
      "from": "step5",
      "to": "step4"

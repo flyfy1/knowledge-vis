@@ -82,12 +82,12 @@ function parseFramed(text, file) {
       list = null;
       if ((b = body.match(/^(#{3,4}) (.*)$/))) {
         const html = a.i18n === 'html';
-        slot.push({ type: 'h' + b[1].length, key: a.key, cls: a.classes, text: !html });
+        slot.push({ type: 'h' + b[1].length, key: a.key, cls: a.classes, text: !html, ...(a.fill ? { fill: true } : {}) });
         add(a.key, b[2], html ? 'html' : 'text');
       } else {
         body = body.replace(ESCAPED, '');
         const text = a.i18n === 'text';
-        slot.push({ type: 'p', tag: a.tag || 'p', key: a.key, cls: a.classes, style: a.style || null, text });
+        slot.push({ type: 'p', tag: a.tag || 'p', key: a.key, cls: a.classes, style: a.style || null, text, ...(a.fill ? { fill: true } : {}) });
         add(a.key, body, text ? 'text' : 'html');
       }
     }
@@ -99,13 +99,15 @@ function parseFramed(text, file) {
 /* ───────── prose elements ───────── */
 const attrI18n = (key, text) => ` data-i18n${text ? '' : '-html'}="${key}"`;
 const classAttr = cls => (cls.length ? ` class="${cls.join(' ')}"` : '');
-function renderBlock(b, ind) {
-  if (b.type === 'p') return `<${b.tag}${classAttr(b.cls)}${b.style ? ` style="${b.style}"` : ''}${attrI18n(b.key, b.text)}></${b.tag}>`;
+// fill: the hand-written page had the Chinese string inside the element too
+function renderBlock(b, ind, zh) {
+  const inner = b.fill ? zh[b.key] : '';
+  if (b.type === 'p') return `<${b.tag}${classAttr(b.cls)}${b.style ? ` style="${b.style}"` : ''}${attrI18n(b.key, b.text)}>${inner}</${b.tag}>`;
   if (b.type === 'list') {
     const tag = b.ordered ? 'ol' : 'ul', lead = b.compact ? '' : '\n' + ind + '  ';
     return `<${tag}${classAttr(b.cls)}>` + b.items.map(it => `${lead}<li${attrI18n(it.key, it.text)}></li>`).join('') + (b.compact ? '' : '\n' + ind) + `</${tag}>`;
   }
-  return `<${b.type}${classAttr(b.cls)}${attrI18n(b.key, b.text)}></${b.type}>`;
+  return `<${b.type}${classAttr(b.cls)}${attrI18n(b.key, b.text)}>${inner}</${b.type}>`;
 }
 // the whitespace that precedes position i on its own line, or null when something else is on the line before it
 function indentAt(s, i) {
@@ -198,13 +200,19 @@ function buildFramed(dir, opts = {}) {
     used.add(name);
     const ind = indentAt(layout, at);
     if (!joined && ind === null) errors.push(`layout.html: slot ${name} must start its own line (or be {{prose:${name}:joined}})`);
-    return blocks.map(b => renderBlock(b, ind || '')).join(joined ? '' : '\n' + (ind || ''));
+    return blocks.map(b => renderBlock(b, ind || '', copy.zh)).join(joined ? '' : '\n' + (ind || ''));
+  });
+  // {{zh:key}} / {{en:key}}: a string the page holds in its HTML as well as in its table
+  html = html.replace(/\{\{(zh|en):([\w.-]+)\}\}/g, (m, l, k) => {
+    if (typeof copy[l][k] !== 'string') { errors.push(`layout.html names ${m}, which content.${l}.md does not define`); return m; }
+    return copy[l][k];
   });
   for (const name of Object.keys(parsed.zh.slots)) if (!used.has(name)) errors.push(`::: prose ${name} has no {{prose:${name}}} slot in layout.html`);
   const nav = T.siteNavIncludes(page.path);
   html = html.split('{{siteNavCss}}').join(nav.link).split('{{siteNavJs}}').join(nav.script);
   if (html.includes('{{provenance}}')) html = html.split('{{provenance}}').join(T.provenanceLabel(site, page, meta));
-  for (const k of T.i18nKeysIn(html)) if (!(k in copy.zh)) errors.push(`the page names key ${k}, which content.zh.md does not define`);
+  // page.json.missingKeys: keys the hand-written page already named without defining them (the reader sees the key)
+  for (const k of T.i18nKeysIn(html)) if (!(k in copy.zh) && !(meta.missingKeys || []).includes(k)) errors.push(`the page names key ${k}, which content.zh.md does not define`);
   html = /^<!doctype html>\n/i.test(html) ? html.replace('\n', '\n' + GENERATED) : GENERATED + html;
   if (errors.length) return fail();
 
@@ -272,10 +280,10 @@ function toInline(v, ctx) {
 }
 
 const ELEMENT = [
-  { re: /<(p|div)(?: class="([\w .-]+)")?(?: style="([^"{}]*)")? data-i18n(-html)?="([\w.-]+)"><\/\1>/y,
-    block: m => ({ type: 'p', tag: m[1], cls: m[2] ? m[2].split(' ') : [], style: m[3] || null, text: !m[4], key: m[5] }) },
-  { re: /<(h3|h4)(?: class="([\w .-]+)")? data-i18n(-html)?="([\w.-]+)"><\/\1>/y,
-    block: m => ({ type: m[1], cls: m[2] ? m[2].split(' ') : [], text: !m[3], key: m[4] }) },
+  { re: /<(p|div)(?: class="([\w .-]+)")?(?: style="([^"{}]*)")? data-i18n(-html)?="([\w.-]+)">((?:(?!<(?:p|div|ul|ol|h\d)\b)[^\n])*?)<\/\1>/y,
+    block: m => ({ type: 'p', tag: m[1], cls: m[2] ? m[2].split(' ') : [], style: m[3] || null, text: !m[4], key: m[5], ...(m[6] ? { fill: true } : {}) }) },
+  { re: /<(h3|h4)(?: class="([\w .-]+)")? data-i18n(-html)?="([\w.-]+)">([^\n]*?)<\/\1>/y,
+    block: m => ({ type: m[1], cls: m[2] ? m[2].split(' ') : [], text: !m[3], key: m[4], ...(m[5] ? { fill: true } : {}) }) },
   { re: /<(ul|ol)(?: class="([\w .-]+)")?>((?:\s*<li data-i18n(?:-html)?="[\w.-]+"><\/li>)+)\s*<\/\1>/y,
     block: m => ({ type: 'list', ordered: m[1] === 'ol', cls: m[2] ? m[2].split(' ') : [], compact: !/\s/.test(m[3].replace(/<li [^>]*><\/li>/g, '')),
       items: [...m[3].matchAll(/<li data-i18n(-html)?="([\w.-]+)"/g)].map(x => ({ key: x[2], text: !x[1] })) }) },
@@ -306,7 +314,7 @@ function cutProse(html, flat, ctxFor) {
         return true;
       }));
       const ind = indentAt(html, at);
-      if (!ok || renderBlock(block, ind || '') !== x[0]) break;
+      if (!ok || renderBlock(block, ind || '', flat.zh) !== x[0]) break;
       keysOf(block).forEach(k => taken.add(k.key));
       found.push({ at, end: at + x[0].length, block, lines, ind });
       break;
@@ -392,8 +400,8 @@ function emit(lang, flat, tokens, note) {
         } else if (b.type === 'p') {
           let line = lines[b.key][lang];
           if (/^(:::|#{1,3}\s|- |\d+\. |\{[#.]|<!--|---\s*$)/.test(line)) line = '\\' + line;
-          out.push(line + trail(b.key, [...cls, ...(b.tag !== 'p' ? ['tag=' + b.tag] : []), ...(b.style ? [`style="${b.style}"`] : []), ...(b.text ? ['i18n=text'] : [])]));
-        } else out.push(`${'#'.repeat(+b.type[1])} ${lines[b.key][lang]}` + trail(b.key, [...cls, ...(b.text ? [] : ['i18n=html'])]));
+          out.push(line + trail(b.key, [...cls, ...(b.tag !== 'p' ? ['tag=' + b.tag] : []), ...(b.style ? [`style="${b.style}"`] : []), ...(b.text ? ['i18n=text'] : []), ...(b.fill ? ['fill=1'] : [])]));
+        } else out.push(`${'#'.repeat(+b.type[1])} ${lines[b.key][lang]}` + trail(b.key, [...cls, ...(b.text ? [] : ['i18n=html']), ...(b.fill ? ['fill=1'] : [])]));
         out.push('');
       }
       if (out[out.length - 1] === '') out.pop();
@@ -439,6 +447,9 @@ function convertFramed(dir, { root = T.REPO_ROOT } = {}) {
   const nav = T.siteNavIncludes(page.path);
   if (!layout.includes(nav.link) || !layout.includes(nav.script)) throw new Error('index.html lacks the current site-nav include lines (run scripts/build-site-nav.cjs)');
   layout = layout.replace(nav.link, () => '{{siteNavCss}}').replace(nav.script, () => '{{siteNavJs}}');
+  // the Chinese strings the hand-written HTML repeats inside keyed elements come from the content as well
+  layout = layout.replace(/(<([a-zA-Z][\w-]*)\b[^<>]*?\sdata-i18n(?:-html)?="([\w.-]+)"[^<>]*>)([^\n]*?)(<\/\2>)/g,
+    (m, open, tag, key, inner, close) => (inner && inner === flat.zh[key] ? `${open}{{zh:${key}}}${close}` : m));
   const tokens = frameKeys(layout, cut.runs);
 
   const written = [];
@@ -452,7 +463,8 @@ function convertFramed(dir, { root = T.REPO_ROOT } = {}) {
     write(`content.${l}.md`, emit(l, flat, tokens, note));
   }
   if (tables.shell) write('i18n.shell.js', tables.shell);
-  const next = { ...meta, layout: 'framed', ...(tables.spec ? { table: tables.spec } : {}) };
+  const undefinedKeys = [...T.i18nKeysIn(html)].filter(k => !(k in flat.zh) && !(k in flat.en));
+  const next = { ...meta, layout: 'framed', ...(tables.spec ? { table: tables.spec } : {}), ...(undefinedKeys.length ? { missingKeys: undefinedKeys } : {}) };
   fs.writeFileSync(pjFile, JSON.stringify(next, null, 2) + '\n');
 
   /* the equivalence proof: the build gives back the page byte for byte (plus the GENERATED line) and the same tables */
