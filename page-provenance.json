@@ -3224,7 +3224,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-a-drive-is-made-of-20261114",
       "kind": "original",
-      "sourceRevision": "144500ef093832f77c48a0612075bee8c3048f39",
+      "sourceRevision": "4d545b64c76695423b98591df2daa6e9246d78d9",
       "scope": {
         "zh": "整篇长文从零编写：编了号的扇区与 512e、寻道与转动、叠瓦记录、闪存单元的电压层、纠错码与寿命、闪存翻译层、接口分层地图、一次读取的时间、存储前沿",
         "en": "Whole essay written from scratch: numbered sectors and 512e, seek and rotation, shingled recording, voltage levels in a flash cell, error correction and lifetime, the flash translation layer, the layered interface map, where the time of one read goes, the storage frontier"
@@ -3232,7 +3232,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-14 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "computing/systems/what-a-drive-is-made-of/index.html",
       "originalSourceRevision": "745f535e962557f640b39422e4b9d9db7afe2f6f",
-      "previousSourceRevision": "9fcb9facbe7e6251b7e88154eec830a1f98f5ed1"
+      "previousSourceRevision": "144500ef093832f77c48a0612075bee8c3048f39"
     },
     "how-sata-works": {
       "developer": "Claude Code",
@@ -4658,7 +4658,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-sqlite-fits-a-database-in-one-file-20261210",
       "kind": "original",
-      "sourceRevision": "c1b5295e7914e0ff4be22ddde359fad17d7af124",
+      "sourceRevision": "4d545b64c76695423b98591df2daa6e9246d78d9",
       "scope": {
         "zh": "整篇长文从零编写：SQLite 怎么把一整个数据库装进一个文件",
         "en": "Whole essay written from scratch: How SQLite Fits a Whole Database in One File"
@@ -4666,13 +4666,14 @@
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "computing/software/how-sqlite-fits-a-database-in-one-file/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "c1b5295e7914e0ff4be22ddde359fad17d7af124"
     },
     "how-kafka-stores-a-stream": {
       "developer": "Claude Code",
       "edition": "claude-code-how-kafka-stores-a-stream-20261210",
       "kind": "original",
-      "sourceRevision": "c20a5a640a5b21222c5e20572c6b3f9405e3be6e",
+      "sourceRevision": "4d545b64c76695423b98591df2daa6e9246d78d9",
       "scope": {
         "zh": "整篇长文从零编写：Kafka 怎么把消息流存成一本日志",
         "en": "Whole essay written from scratch: How Kafka Turns a Stream into a Log"
@@ -4680,7 +4681,8 @@
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "computing/software/how-kafka-stores-a-stream/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "c20a5a640a5b21222c5e20572c6b3f9405e3be6e"
     },
     "how-kubernetes-keeps-a-cluster-running": {
       "developer": "Claude Code",
@@ -5119,7 +5121,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-data-is-found-on-disk-20261223",
       "kind": "original",
-      "sourceRevision": "ed63383b72524f6692e5fc26d40d82b9605f0061",
+      "sourceRevision": "4d545b64c76695423b98591df2daa6e9246d78d9",
       "previousSourceRevision": "ed63383b72524f6692e5fc26d40d82b9605f0061",
       "scope": {
         "zh": "整篇长文从零编写：二分查找已经很快了，在磁盘上为什么还慢？；B 树是什么？为什么一亿行只有三四层？；一页写满了怎么办？页分裂与填充率；有了索引为什么还是慢？联合索引与覆盖索引；写入太多怎么办？LSM 树：先攒着，再成批写；布隆过滤器是什么？怎样不读盘就知道\"这里没有\"；写放大、读放大、空间放大：为什么不能三样都要？；缓冲池：哪些页值得留在内存里？；这些结论在哪里会失效？固态硬盘、哈希索引与列式存储；前沿在哪？学习型索引、向量索引与对象存储（2026 年 12 月）；怎么选引擎？该不该加索引？",
