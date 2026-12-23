@@ -29,5 +29,9 @@
   "status": "live",
   "path": "math/applied/supply-demand/",
   "created": "2026-10-29",
-  "order": 1040
+  "order": 1040,
+  "layout": "framed",
+  "table": {
+    "type": "i18n"
+  }
 }
