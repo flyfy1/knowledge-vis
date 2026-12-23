@@ -163,7 +163,7 @@ meta: Average of 37 papers
 small: 15 small-scale societies, each one's average
 :::
 
-Most of these experiments used university students. Henrich and colleagues went to 15 small-scale societies of hunters, herders and farmers, where average offers ran from 26% to 58%; <a href="../../cooperation/why-strangers-cooperate/#ch9">chapter 9 of "Why Do Strangers Cooperate?"</a> tells that story too. Nowhere did people care only about themselves. Offers were higher where people traded more in markets and depended more on cooperation in daily life. A person's sex, age or wealth explained little (abstract only). This is a pattern across groups and can't be used to guess at an individual.
+Most of these experiments used university students. Henrich and colleagues went to 15 small-scale societies of hunters, herders and farmers, where average offers ran from 26% to 58%; [[why-strangers-cooperate#ch9|chapter 9 of "Why Do Strangers Cooperate?"]] tells that story too. Nowhere did people care only about themselves. Offers were higher where people traded more in markets and depended more on cooperation in daily life. A person's sex, age or wealth explained little (abstract only). This is a pattern across groups and can't be used to guess at an individual.
 
 ::: lab ch4-model
 model.title: You split 100, and the other side can refuse
@@ -427,7 +427,7 @@ Two more studies, both abstract only, show how much the setting matters. In trai
 
 Biasi and Sarsons looked at the system instead. After a 2011 law let school districts in Wisconsin set teachers' pay individually, a gap of about 1% opened within five years between men and women with the same credentials. It was smaller under a female principal or superintendent; in the 2020 working paper, which I read, it could not be told from zero there. This was not an experiment, but it suggests that who runs the negotiation, and by what rules, can matter as well as who speaks up. For why pay can fall below what a person's work brings in, see [[where-wages-come-from#ch2|chapter 2 of "Where Do Wages Come From?"]].
 
-None of these averages can say what will happen to any one person. The research comes mostly from the United States and a few other countries, and nearly all of it compares only two groups, men and women. If you suspect discrimination, the right help is a union, a labour authority or a lawyer, not a negotiation tactic. {.take}
+None of these averages can say what will happen to any one person. The research comes mostly from the United States and a few other countries, and nearly all of it compares only two groups, men and women. If you suspect discrimination, the right help is a union, a labour authority or a lawyer, not a negotiation tactic. For gender gaps in ratings and promotion, see [[why-performance-ratings-go-wrong#ch8|Why Performance Reviews Go Wrong, chapter 8]]. {.take}
 
 ## Which negotiation tactics actually work? Is lying one of them? {#ch9}
 

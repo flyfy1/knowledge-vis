@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2608 linked page pairs · 1660 covered by an atlas edge · 14 with no concept on one side · **934 to do**.
+2627 linked page pairs · 1673 covered by an atlas edge · 14 with no concept on one side · **940 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -3873,6 +3873,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-strangers-cooperate#ch9` → `how-to-read-a-medical-study`
 
+## 陌生人为什么能合作 / Why Strangers Cooperate → 谈判技巧背后的道理：底线、BATNA 和先开价 / How Negotiation Works: BATNA, First Offers and Fair Splits
+
+- `why-strangers-cooperate#ch9` → `how-negotiation-works#ch4`
+
 ## 陌生人为什么能合作 / Why Strangers Cooperate → 机制设计与拍卖 · 报价如何改变结果 / Mechanism Design & Auctions · How Bids Change Outcomes
 
 - `why-strangers-cooperate#ch11` → `mechanism-design`
@@ -3925,6 +3929,22 @@ anchor; a link to the page top has no anchor).
 - `why-fewer-babies#ch8` → `why-some-countries-got-rich#ch8`: ? → demographics-dependency-growth, institutions-growth-evidence
 - `why-fewer-babies#ch10` → `why-some-countries-got-rich#ch8`: population-frontier-2026 → demographics-dependency-growth, institutions-growth-evidence
 
+## 谈判技巧背后的道理：底线、BATNA 和先开价 / How Negotiation Works: BATNA, First Offers and Fair Splits → 供需与市场均衡 · 价格线如何相交 / Supply & Demand · Where the Market Clears
+
+- `how-negotiation-works#ch2` → `supply-demand`: zone-of-possible-agreement → ?
+
+## 谈判技巧背后的道理：底线、BATNA 和先开价 / How Negotiation Works: BATNA, First Offers and Fair Splits → 陌生人为什么能合作 / Why Strangers Cooperate
+
+- `how-negotiation-works#ch4` → `why-strangers-cooperate#ch9`
+
+## 谈判技巧背后的道理：底线、BATNA 和先开价 / How Negotiation Works: BATNA, First Offers and Fair Splits → 期望 · 彩票、骰子、保险放在同一台秤上 / Expected Value · Lotteries, Dice and Insurance on One Scale
+
+- `how-negotiation-works#ch4` → `expected-value`
+
+## 谈判技巧背后的道理：底线、BATNA 和先开价 / How Negotiation Works: BATNA, First Offers and Fair Splits → 绩效考核为什么常常不准：评分者、强制分布和彼得原理 / Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle
+
+- `how-negotiation-works#ch8` → `why-performance-ratings-go-wrong#ch8`
+
 ## 绩效考核为什么常常不准：评分者、强制分布和彼得原理 / Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 
 - `why-performance-ratings-go-wrong#ch4` → `how-we-know-what-causes-what#ch3`: ? → difference-in-differences
@@ -3932,6 +3952,10 @@ anchor; a link to the page top has no anchor).
 ## 绩效考核为什么常常不准：评分者、强制分布和彼得原理 / Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle → 项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律 / Why Projects Run Late: The Planning Fallacy, Critical Path and Brooks's Law
 
 - `why-performance-ratings-go-wrong#ch4` → `why-projects-run-late#ch5`: ? → work-handoff-queues
+
+## 绩效考核为什么常常不准：评分者、强制分布和彼得原理 / Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle → 谈判技巧背后的道理：底线、BATNA 和先开价 / How Negotiation Works: BATNA, First Offers and Fair Splits
+
+- `why-performance-ratings-go-wrong#ch8` → `how-negotiation-works#ch8`
 
 ## 项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律 / Why Projects Run Late: The Planning Fallacy, Critical Path and Brooks's Law → 绩效考核为什么常常不准：评分者、强制分布和彼得原理 / Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle
 

@@ -83,6 +83,15 @@
      "to": "step1"
     }
    ]
+  },
+  {
+   "from": "how-negotiation-works",
+   "links": [
+    {
+     "from": "ch7",
+     "to": null
+    }
+   ]
   }
  ],
  "related": [],

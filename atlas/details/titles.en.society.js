@@ -4,6 +4,7 @@
 Risk & return · the risk premium
 Stocks & bonds · ownership vs lending
 Auctions: bidding and telling the truth
+BATNA and reservation price: your fallback and your limit
 The critical path method and merge bias: why the path moves
 Tit for tat and direct reciprocity
 The dynastic cycle: a contested idea
@@ -48,6 +49,7 @@ The six categories and the three: how characters are classified
 The spoiler effect and independence of irrelevant alternatives
 Threshold models: how many must go first
 The Wall Street crash of 1929
+Zone of possible agreement (ZOPA)
 The amortisation schedule: why early payments are mostly interest
 Bank runs and deposit insurance
 Duverger's tendency
@@ -56,6 +58,7 @@ Indirect reciprocity: how reputation supports cooperation
 The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr)
 Inter-rater reliability: how far two managers agree
 Labour Scarcity and Real Wages
+Nash bargaining solution: how to split the extra
 Phono-semantic compounds: a meaning class and a worn sound hint
 Population momentum: the people already born set the next decades
 Search ad slots: the generalized second-price auction
@@ -74,6 +77,7 @@ The demographic transition and why fertility falls
 The eight-legged essay
 Elite overproduction
 Equal-principal versus equal-payment repayment
+First-offer effect: who opens, and how high
 The Great Divergence: Britain and the Yangzi Delta
 The gold standard between the wars
 Redundancy and entropy rate of language
@@ -96,6 +100,7 @@ Diminishing returns on complexity (Tainter)
 Forced ranking and rank and yank
 The friendship paradox: your friends have more friends
 Who wins and loses from inflation
+Trading across issues: how both sides gain
 Intergenerational income mobility
 The keju and social mobility debate
 Prepaying: shorten the term or lower the payment
@@ -106,6 +111,7 @@ The Black Death and Serfdom: Two Paths
 Steam Engine Efficiency: From Newcomen to Cornwall
 Monkeys typing obey Zipf too: what counts as an explanation
 What ad tracking is worth, and who pays
+Hidden limits: why good deals break down
 Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting
 The tragedy of the commons and how commons are governed
 Epidemics and Scapegoats
@@ -132,6 +138,7 @@ The frontier of cooperation research (2026)
 What ended the Great Depression: open debates (2026)
 The frontier of language change (2026)
 Loan amortisation and extra payments
+The frontier of negotiation research: what is not known
 Open questions about online ads (2026)
 The frontier of performance appraisal: what is not known
 Ancient DNA and the Black Death: Open Questions (2026)

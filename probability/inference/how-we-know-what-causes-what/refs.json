@@ -564,6 +564,15 @@
    ]
   },
   {
+   "from": "how-negotiation-works",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "why-performance-ratings-go-wrong",
    "links": [
     {

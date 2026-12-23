@@ -18,6 +18,11 @@
    "anchor": null
   },
   {
+   "from": "ch4.p4",
+   "to": "why-strangers-cooperate",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch4.p5",
    "to": "expected-value",
    "anchor": null
@@ -61,19 +66,67 @@
    "from": "ch8.p13",
    "to": "where-wages-come-from",
    "anchor": "ch2"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "why-performance-ratings-go-wrong",
+   "anchor": "ch8"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "where-wages-come-from",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "when-buyers-cant-see-quality",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-we-choose-badly",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-strangers-cooperate",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-performance-ratings-go-wrong",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
  "related": [
   "game-theory",
-  "where-wages-come-from",
   "scarcity-moves",
   "the-best-under-constraints",
-  "why-we-choose-badly",
   "how-we-know-what-causes-what",
   "mechanism-design",
-  "auction-basics",
-  "when-buyers-cant-see-quality"
+  "auction-basics"
  ],
  "bindings": [
   "ch3.nash",

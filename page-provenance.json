@@ -5420,6 +5420,21 @@
       "path": "biology/cells/how-genes-become-traits/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-negotiation-works": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-negotiation-works-20261223",
+      "kind": "original",
+      "sourceRevision": "96f0a434a73791978bdc2ca5d4c5b20a39a9c027",
+      "previousSourceRevision": "96f0a434a73791978bdc2ca5d4c5b20a39a9c027",
+      "scope": {
+        "zh": "整篇长文从零编写：BATNA 是什么？谈不成的时候你会怎样？；什么是可能成交的区间（ZOPA）？；中间的空当怎么分？纳什讨价还价解说了什么？；最后通牒博弈：人为什么会拒绝白给的钱？；谈判要不要先开价？；几件事一起谈，为什么两边都能多得？；明明有得谈，为什么还会谈崩？；谈工资时，女性真的更少开口吗？；哪些谈判技巧真的有用？说谎算技巧吗？；不同文化的人，谈判方式不同吗？；还有什么不知道？谈之前可以写下什么？",
+        "en": "Whole essay written from scratch: What is a BATNA, and what happens if you don't agree?; What is the zone of possible agreement (ZOPA)?; How should the gap be split? What does the Nash bargaining solution say?; The ultimatum game: why do people turn down free money?; Should you make the first offer in a negotiation?; Why can negotiating several issues at once help both sides?; Why do negotiations fail when a deal was possible?; Do women really negotiate their pay less?; Which negotiation tactics actually work? Is lying one of them?; Do people from different cultures negotiate differently?; What is still unknown, and what can you write down beforehand?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "society/work/how-negotiation-works/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

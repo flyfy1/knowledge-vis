@@ -346,6 +346,7 @@ window.ESSAY_COPY.en = {
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../../../computing/foundations/from-truth-tables-to-an-alu/\">How an ALU Works: From a Truth Table to an Arithmetic Unit</a>: <a href=\"../../../computing/foundations/from-truth-tables-to-an-alu/#ch3\">its chapter 3</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.2": "<a href=\"../../../earth/geo/contour-lines/\">Contour Lines: What They Are and How to Read Them</a>: <a href=\"../../../earth/geo/contour-lines/#step7\">its step 7</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.3": "<a href=\"../../../society/work/how-negotiation-works/\">How Negotiation Works: BATNA, First Offers and Fair Splits</a>: <a href=\"../../../society/work/how-negotiation-works/#ch6\">its chapter 6</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/gradient-descent/\">Gradient Descent · Feeling Your Way Downhill</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/taylor-series/\">Taylor Series · Patch the Curve Term by Term</a>",

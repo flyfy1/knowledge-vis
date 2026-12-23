@@ -117,7 +117,8 @@ const STR = {
     "site.bl.11": "<a href=\"../why-probability-fools-us/\">三门问题和生日悖论：概率为什么总骗人</a>：<a href=\"../why-probability-fools-us/#ch11\">该文第 11 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.12": "<a href=\"../../stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../stochastic/random-walks/#ch6\">该文第 6 章</a>",
     "site.bl.13": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：→ <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.14": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">无知之幕 · 不知道自己会是谁时，你选哪种社会</a>：<a href=\"../../../psychology/ethics/veil-of-ignorance/#step1\">该课第 1 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../psychology/ethics/veil-of-ignorance/#step3\">该课第 3 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>"
+    "site.bl.14": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">无知之幕 · 不知道自己会是谁时，你选哪种社会</a>：<a href=\"../../../psychology/ethics/veil-of-ignorance/#step1\">该课第 1 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../psychology/ethics/veil-of-ignorance/#step3\">该课第 3 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.15": "<a href=\"../../../society/work/how-negotiation-works/\">谈判技巧背后的道理：底线、BATNA 和先开价</a>：<a href=\"../../../society/work/how-negotiation-works/#ch4\">该文第 4 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -235,7 +236,8 @@ const STR = {
     "site.bl.11": "<a href=\"../why-probability-fools-us/\">Monty Hall Problem and Birthday Paradox: Why Probability Fools Us</a>: <a href=\"../why-probability-fools-us/#ch11\">its chapter 11</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.12": "<a href=\"../../stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../stochastic/random-walks/#ch6\">its chapter 6</a>",
     "site.bl.13": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>: → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.14": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be</a>: <a href=\"../../../psychology/ethics/veil-of-ignorance/#step1\">its step 1</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../psychology/ethics/veil-of-ignorance/#step3\">its step 3</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>"
+    "site.bl.14": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be</a>: <a href=\"../../../psychology/ethics/veil-of-ignorance/#step1\">its step 1</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../psychology/ethics/veil-of-ignorance/#step3\">its step 3</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.15": "<a href=\"../../../society/work/how-negotiation-works/\">How Negotiation Works: BATNA, First Offers and Fair Splits</a>: <a href=\"../../../society/work/how-negotiation-works/#ch4\">its chapter 4</a>"
   }
 };
 let currentLang = 'en';

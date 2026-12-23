@@ -251,7 +251,7 @@ window.ESSAY_COPY.zh = {
   "ch8.p5": "中间的一环可能是“潜力”。本森、李和舒研究了北美一家大型零售连锁企业 2011 到 2015 年的 29,809 名员工。女性的绩效分更高，潜力分却低 8.3%；潜力分的差别能解释晋升差距的大约一半；而女性后来的表现，反而超过潜力分相同的男性。这是一家企业。2026 年发表的另一项研究看了一家跨国批发企业在欧亚 30 国的 20,199 人。那里两种分都是男性略高，也是潜力分的差距更大，但两项差距都小，考虑到各子公司不同之后就不显著了，绩效和潜力对晋升的作用，男女也差不多。<strong>两家公司，两种图景。</strong>",
   "ch8.p6": "种族方面，麦凯和麦克丹尼尔 2006 年汇总了 572 组数据、约 11 万人，其中很大一部分来自美国就业服务局。白人和黑人员工的平均差距是 0.27 个标准差，白人较高（同样的比法是 58%）。各项研究差得很远：主观评分平均 0.28，客观指标 0.22，军队的五组数据里几乎没有差距，还略微反向。作者列出了几种可能的原因，包括评分偏见和得到的机会不同，并且说明，机会这一项他们的数据没法检验。所以<strong>这个数字不能说成“偏见有 0.27”，也不能说成“能力差 0.27”。</strong>",
   "ch8.p7": "为什么拆不开？要证明偏见，需要两个表现完全相同、只有身份不同的人。现实中很难找到，实验里可以做到。里韦拉和蒂尔奇克给参加者看同一份讲课记录，只换老师的性别；他们还利用一所大学的教学评分从 10 分制改成 6 分制的机会。结论是，在男性最多的学科里，<strong>分制的不同会改变性别差距的大小</strong>（只读到摘要）。那是学生给老师打分，不是主管打分，但它说明，表格的设计不是小事。",
-  "ch8.limit": "平均数会藏住东西：有的组织里差距大，有的反过来，合在一起就接近零。想知道自己所在的地方怎样，得看那里自己的数据。",
+  "ch8.limit": "平均数会藏住东西：有的组织里差距大，有的反过来，合在一起就接近零。想知道自己所在的地方怎样，得看那里自己的数据。报酬的差距有多少来自谈工资，见<a href=\"../how-negotiation-works/#ch8\">《谈判技巧背后的道理》第 8 章</a>。",
   "ch9.title": "彼得原理是真的吗？最好的员工会是好经理吗？",
   "toc.ch9": "彼得原理：最好的销售，不一定是好经理",
   "ch9.law": "彼得原理说，人会一直升到自己不能胜任的位置。一项大型的销售数据支持它温和的版本：企业提拔时太看重现在的业绩。至于“随机提拔更好”，只在一个很强的假设下成立。",
@@ -331,7 +331,8 @@ window.ESSAY_COPY.zh = {
   "site.bl.5": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>：<a href=\"../../../psychology/cognition/signal-detection/#step2\">该课第 2 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.6": "<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/\">确认偏误和达克效应：聪明人为什么也会信错</a>：<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/#ch1\">该文第 1 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.7": "<a href=\"../../../psychology/motivation/what-keeps-us-going/\">内在动机和外在动机：干劲是从哪来的</a>：<a href=\"../../../psychology/motivation/what-keeps-us-going/#ch6\">该文第 6 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
-  "site.bl.8": "<a href=\"../why-projects-run-late/\">项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律</a>：<a href=\"../why-projects-run-late/#ch5\">该文第 5 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.8": "<a href=\"../how-negotiation-works/\">谈判技巧背后的道理：底线、BATNA 和先开价</a>：<a href=\"../how-negotiation-works/#ch8\">该文第 8 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.9": "<a href=\"../why-projects-run-late/\">项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律</a>：<a href=\"../why-projects-run-late/#ch5\">该文第 5 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>",
   "site.rel.2": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>"

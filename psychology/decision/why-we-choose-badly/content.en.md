@@ -91,7 +91,7 @@ Why do people fall short? There are two explanations, each with experimental sup
 
 Anchors are not just a laboratory matter. The "original price" crossed out on a price tag, the first offer in a negotiation, the salary from your last job in a pay negotiation: each plays the role of the wheel. In [[why-markets-go-mad|How Long Can a Price Stay Wrong?]], investors treat the price they paid as a reference point ([[why-markets-go-mad#ch6|the prospect theory chapter]]). This chapter is about an earlier step: even the estimate of "what this is worth" can be pulled away by a number that showed up first.
 
-The model assumes that everyone is pulled by the same share, and that the size of the anchor does not change w. In real experiments, absurd anchors (such as "is it higher or lower than 10,000?") have a weaker effect, and experts are not necessarily less affected. The anchoring index varies a lot with the question, the group of people and the size of the anchor; 0.36 and 0.5 are only examples. {.take}
+The model assumes that everyone is pulled by the same share, and that the size of the anchor does not change w. In real experiments, absurd anchors (such as "is it higher or lower than 10,000?") have a weaker effect, and experts are not necessarily less affected. The anchoring index varies a lot with the question, the group of people and the size of the anchor; 0.36 and 0.5 are only examples. For whether to name the first number in a negotiation, see [[how-negotiation-works#ch5|How Negotiation Works, chapter 5]]. {.take}
 
 ## Today's money and tomorrow's money: inconsistent patience {#ch2}
 

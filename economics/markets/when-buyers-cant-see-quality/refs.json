@@ -38,6 +38,11 @@
    "anchor": "step3"
   },
   {
+   "from": "ch3.limit",
+   "to": "how-negotiation-works",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch4.p5",
    "to": "veil-of-ignorance",
    "anchor": "step0"
@@ -242,6 +247,15 @@
     {
      "from": "ch5",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-negotiation-works",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch3"
     }
    ]
   }

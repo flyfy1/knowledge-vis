@@ -1457,6 +1457,16 @@ chapters.push(
   ['遗传率', 'heritability', GENES + '#ch7'],
   ['基因检测准不准', 'are genetic tests accurate', GENES + '#ch9'],
 );
+// how-negotiation-works (2026-12-23, society/work).
+const DEAL = 'society/work/how-negotiation-works/';
+chapters.push(
+  ['谈判底线', 'BATNA meaning', DEAL + '#ch1'],
+  ['可能成交区间', 'ZOPA negotiation', DEAL + '#ch2'],
+  ['纳什讨价还价解', 'Nash bargaining', DEAL + '#ch3'],
+  ['要不要先报价', 'should you make the first offer', DEAL + '#ch5'],
+  ['双赢谈判', 'integrative negotiation', DEAL + '#ch6'],
+  ['谈判破裂原因', 'why negotiations fail', DEAL + '#ch7'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

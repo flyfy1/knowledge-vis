@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1783,
-    "edges": 3112,
+    "nodes": 1790,
+    "edges": 3124,
     "trails": 14,
     "questions": 124,
-    "fragments": 358
+    "fragments": 359
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -5927,6 +5927,171 @@
       "page": "exponents-logarithms",
       "taughtBy": [
         "exp-log"
+      ]
+    },
+    {
+      "concept": "batna-reservation-price",
+      "page": "game-theory",
+      "taughtBy": [
+        "game-theory"
+      ]
+    },
+    {
+      "concept": "batna-reservation-price",
+      "page": "where-wages-come-from",
+      "taughtBy": [
+        "wage-marginal-product",
+        "monopsony-minimum-wage",
+        "skill-premium-education-race",
+        "task-displacement-reinstatement",
+        "baumol-cost-disease",
+        "ai-labour-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "zone-of-possible-agreement",
+      "page": "scarcity-moves",
+      "taughtBy": [
+        "opportunity-cost",
+        "marginal-thinking",
+        "sunk-cost",
+        "comparative-advantage",
+        "price-signal",
+        "incentives",
+        "market-failure",
+        "growth-from-ideas",
+        "spending-is-income",
+        "income-to-the-scarce",
+        "institutions-trust",
+        "ai-cheap-thinking",
+        "ai-tasks-wages",
+        "relative-prices-after-ai",
+        "ai-forecast"
+      ]
+    },
+    {
+      "concept": "nash-bargaining-solution",
+      "page": "game-theory",
+      "taughtBy": [
+        "game-theory"
+      ]
+    },
+    {
+      "concept": "nash-bargaining-solution",
+      "page": "the-best-under-constraints",
+      "taughtBy": [
+        "convexity-local-global",
+        "lagrange-multiplier-shadow-price",
+        "kkt-active-constraints",
+        "linear-programming-vertices",
+        "lp-duality",
+        "stochastic-gradient-noise",
+        "integer-programming-hardness",
+        "optimisation-frontier"
+      ]
+    },
+    {
+      "concept": "first-offer-effect",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "first-offer-effect",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "integrative-logrolling",
+      "page": "scarcity-moves",
+      "taughtBy": [
+        "opportunity-cost",
+        "marginal-thinking",
+        "sunk-cost",
+        "comparative-advantage",
+        "price-signal",
+        "incentives",
+        "market-failure",
+        "growth-from-ideas",
+        "spending-is-income",
+        "income-to-the-scarce",
+        "institutions-trust",
+        "ai-cheap-thinking",
+        "ai-tasks-wages",
+        "relative-prices-after-ai",
+        "ai-forecast"
+      ]
+    },
+    {
+      "concept": "integrative-logrolling",
+      "page": "the-best-under-constraints",
+      "taughtBy": [
+        "convexity-local-global",
+        "lagrange-multiplier-shadow-price",
+        "kkt-active-constraints",
+        "linear-programming-vertices",
+        "lp-duality",
+        "stochastic-gradient-noise",
+        "integer-programming-hardness",
+        "optimisation-frontier"
+      ]
+    },
+    {
+      "concept": "bargaining-private-information",
+      "page": "mechanism-design",
+      "taughtBy": [
+        "mechanism-auction"
+      ]
+    },
+    {
+      "concept": "bargaining-private-information",
+      "page": "auction-basics",
+      "taughtBy": [
+        "auctions"
+      ]
+    },
+    {
+      "concept": "bargaining-private-information",
+      "page": "when-buyers-cant-see-quality",
+      "taughtBy": [
+        "certainty-equivalent-insurance",
+        "lemons-market",
+        "insurance-death-spiral",
+        "deductible-screening",
+        "signaling",
+        "moral-hazard",
+        "credit-rationing",
+        "credit-score",
+        "information-pricing-frontier"
+      ]
+    },
+    {
+      "concept": "negotiation-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
       ]
     },
     {
@@ -21545,13 +21710,13 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3855191,
+  "sizeBytes": 3868635,
   "questionsBytes": 173006,
-  "combinedBytes": 4028197,
-  "indexBytes": 71397,
+  "combinedBytes": 4041641,
+  "indexBytes": 71660,
   "chunkBytes": {
     "math.nodes": 72088,
-    "math.edges": 213393,
+    "math.edges": 213918,
     "math.questions": 36438,
     "waves.nodes": 80533,
     "waves.edges": 173713,
@@ -21560,16 +21725,16 @@
     "circuits.edges": 90862,
     "circuits.questions": 12351,
     "systems.nodes": 45956,
-    "systems.edges": 137347,
+    "systems.edges": 137816,
     "systems.questions": 21577,
     "measurement.nodes": 61837,
-    "measurement.edges": 238414,
+    "measurement.edges": 238880,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 99092,
     "matter.questions": 7898,
     "life.nodes": 171584,
-    "life.edges": 157992,
+    "life.edges": 158466,
     "life.questions": 2806,
     "earth.nodes": 64364,
     "earth.edges": 102971,
@@ -21577,8 +21742,8 @@
     "computing.nodes": 515751,
     "computing.edges": 489252,
     "computing.questions": 2766,
-    "society.nodes": 360961,
-    "society.edges": 517496,
+    "society.nodes": 366779,
+    "society.edges": 523034,
     "society.questions": 3743,
     "tech.nodes": 69799,
     "tech.edges": 122808,
@@ -21593,7 +21758,7 @@
     "titles.zh.life": 8795,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 15621,
+    "titles.zh.society": 15929,
     "titles.zh.tech": 3408,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
@@ -21604,7 +21769,7 @@
     "titles.en.life": 10624,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
-    "titles.en.society": 18307,
+    "titles.en.society": 18632,
     "titles.en.tech": 4035
   },
   "titleBytes": {
@@ -21617,7 +21782,7 @@
     "titles.zh.life": 8795,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 15621,
+    "titles.zh.society": 15929,
     "titles.zh.tech": 3408,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
@@ -21628,12 +21793,12 @@
     "titles.en.life": 10624,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
-    "titles.en.society": 18307,
+    "titles.en.society": 18632,
     "titles.en.tech": 4035
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 98852
+  "upfrontBytes": 99115
 }

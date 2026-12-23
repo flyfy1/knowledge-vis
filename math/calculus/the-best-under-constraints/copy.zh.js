@@ -346,6 +346,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../computing/foundations/from-truth-tables-to-an-alu/\">从一张真值表到一台运算器</a>：<a href=\"../../../computing/foundations/from-truth-tables-to-an-alu/#ch3\">该文第 3 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.2": "<a href=\"../../../earth/geo/contour-lines/\">等高线：怎么看懂，怎么判断坡陡坡缓</a>：<a href=\"../../../earth/geo/contour-lines/#step7\">该课第 7 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.3": "<a href=\"../../../society/work/how-negotiation-works/\">谈判技巧背后的道理：底线、BATNA 和先开价</a>：<a href=\"../../../society/work/how-negotiation-works/#ch6\">该文第 6 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/gradient-descent/\">梯度下降 · 摸黑下山</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/taylor-series/\">泰勒级数 · 把曲线一项项贴上去</a>",

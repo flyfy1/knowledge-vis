@@ -399,7 +399,7 @@ On race, McKay and McDaniel pooled 572 sets of data in 2006, on about 110,000 pe
 
 Why is it so hard to separate them? To prove bias you need two people whose performance is identical and only their identity differs. That is rare in life but possible in an experiment. Rivera and Tilcsik showed people the same lecture transcript and changed only the instructor's gender. They also used a university's switch in teaching evaluations between a 10-point and a 6-point scale. In the most male-dominated fields, **the number of points on the scale changed the size of the gender gap** (abstract only). These were students rating teachers, not managers rating staff, but it shows that the design of a form is no small matter.
 
-Averages can hide things. If the gap is large in some organisations and reversed in others, together they come out near zero. To know about your own workplace, you need its own data. {.take}
+Averages can hide things. If the gap is large in some organisations and reversed in others, together they come out near zero. To know about your own workplace, you need its own data. For how much of the pay gap comes from negotiating, see [[how-negotiation-works#ch8|How Negotiation Works, chapter 8]]. {.take}
 
 ## Is the Peter principle true? Do the best workers make good managers? {#ch9}
 

@@ -1,6 +1,18 @@
 {
   "slug": "how-negotiation-works",
   "kind": "essay",
+  "created": "2026-12-23",
+  "category": "society",
+  "subtopic": "work",
+  "stage": "senior",
+  "status": "live",
+  "path": "society/work/how-negotiation-works/",
+  "tags": [
+    { "zh": "谈判", "en": "Negotiation" },
+    { "zh": "博弈", "en": "Game Theory" },
+    { "zh": "公平", "en": "Fairness" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
   "version": "20261223b",
