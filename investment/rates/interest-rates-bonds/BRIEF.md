@@ -13,3 +13,7 @@
 
 Search Console, 2026-12-10 to 12-22: 134 impressions over 53 bond queries, average position 39.9. The title already asks the question and stays.
 New step 6: a full price calculation at 8% (880.22), a table of prices by rate and maturity, and four questions. Prices recomputed from the discounting formula with annual coupons.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6)
+
+All twelve prices in the table, the 880.22 example and the 5.7% current yield recomputed, all right. Link target what-the-yield-curve-says#ch3 fits. Corrected: the step 4 readout said "the long bond falls further" at every rate, although below 5% both prices rise. The step 4 chart cut off the 10-year curve below about 2.5% (1,379 at 1%); its scale now reaches 1,400.

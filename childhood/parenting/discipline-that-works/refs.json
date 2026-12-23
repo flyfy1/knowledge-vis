@@ -116,6 +116,23 @@
      "to": "ch4"
     }
    ]
+  },
+  {
+   "from": "how-habits-form",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch4"
+    },
+    {
+     "from": "ch8",
+     "to": null
+    },
+    {
+     "from": "ch8",
+     "to": "ch4"
+    }
+   ]
   }
  ],
  "related": [

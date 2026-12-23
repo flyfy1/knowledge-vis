@@ -368,6 +368,6 @@ window.ESSAY_COPY.en = {
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/newton-laws/\">Newton’s Laws of Motion · F = ma, Tuned by Hand</a>",
   "site.rel.2": "<a href=\"../../climate/how-weather-is-forecast/\">How Weather Is Forecast</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/interference/\">Wave Interference: Constructive vs Destructive, with Examples</a>",
+  "site.rel.3": "<a href=\"../../../physics/waves/interference/\">Wave Interference: Constructive vs Destructive, with Examples</a>",
   "site.rel.4": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>"
 };

@@ -253,10 +253,11 @@ if (args.has('--bump-versions')) {
   home = home.replace(/search\/manifest\.js\?v=[^'"]*/g, `search/manifest.js?v=${vManifest}`)
     .replace(/search\/concept-search\.js\?v=[^'"]*/g, `search/concept-search.js?v=${vMatcher}`);
   fs.writeFileSync(homeFile, home);
-  const atlasHtml = path.join(root, 'atlas', 'index.html');
-  let atlas = fs.readFileSync(atlasHtml, 'utf8');
-  atlas = atlas.replace(/src="\.\.\/search\/concept-search\.js\?v=[^"]*"/g, `src="../search/concept-search.js?v=${vMatcher}"`);
-  fs.writeFileSync(atlasHtml, atlas);
+  for (const f of ['atlas/index.html', 'investment/atlas/index.html']) {
+    const file = path.join(root, f);
+    const html = fs.readFileSync(file, 'utf8');
+    fs.writeFileSync(file, html.replace(/(src="[./]*search\/concept-search\.js)\?v=[^"]*"/g, `$1?v=${vMatcher}"`));
+  }
   console.log(`BUMPED search cache keys: manifest=${vManifest} matcher=${vMatcher}`);
 }
 

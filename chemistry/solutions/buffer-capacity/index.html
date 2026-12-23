@@ -6,11 +6,10 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="category" content="chemistry">
   <meta name="stage" content="senior">
-  <title>缓冲溶液 · 抵抗酸碱扰动</title>
-  <link rel="stylesheet" href="style.css?v=20261029-runtime-fix">
+  <title>缓冲溶液：原理、pH 计算公式和算例</title>
+  <link rel="stylesheet" href="style.css?v=20261223s">
   <script src="../../../canvas-label-guard.js"></script>
-<script src="i18n.js?v=20261223t"></script>
-  <link rel="stylesheet" href="../../../edition-compare.css">
+<script src="i18n.js?v=20261223s"></script>
 <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261223c">
 </head>
 <body>
@@ -18,25 +17,28 @@
     <div class="head-main">
       <p class="backline"><a href="../../../" data-i18n="back">← 知识索引</a></p>
       <nav class="site-nav" data-no-autolink data-i18n-aria="site.crumb.aria" aria-label="页面位置"><ol><li><a href="../../../" data-crumb="home" data-i18n="site.crumb.home">首页</a></li><li><a href="../../../?category=chemistry" data-crumb="cat" data-i18n="site.crumb.cat">化学</a></li><li><a href="../../../?category=chemistry&amp;subtopic=solutions" data-crumb="sub" data-i18n="site.crumb.sub">溶液与酸碱</a></li></ol></nav>
-      <h1 data-i18n="pageTitle">缓冲溶液 · 抵抗酸碱扰动</h1>
+      <h1 data-i18n="pageTitle">缓冲溶液</h1>
       <p class="tagline" data-i18n="tagline">弱酸和共轭碱一起工作：先中和外来酸碱，再让 pH 小幅改变。</p>
     </div>
     <div class="lang-toggle" id="langToggle" role="group" aria-label="Language">
       <button type="button" data-lang="zh">中</button><button type="button" data-lang="en">EN</button>
     </div>
   </header>
-<p class="edition-compare"><a href="../../../variants/claude-code/buffer-capacity/"><span class="ec-zh" lang="zh-CN">对照 Claude Code 版 →</span><span class="ec-en" lang="en">Compare with the Claude Code edition →</span></a></p>
   <nav class="step-nav" id="stepNav" data-i18n-aria="navLabel" aria-label="步骤导航">
     <a class="nav-step" href="#step0" data-i18n="nav0">0 看见抵抗</a>
     <a class="nav-step" href="#step1" data-i18n="nav1">1 比值决定 pH</a>
     <a class="nav-step" href="#step2" data-i18n="nav2">2 加酸或碱</a>
     <a class="nav-step" href="#step3" data-i18n="nav3">3 容量看储备</a>
     <a class="nav-step" href="#step4" data-i18n="nav4">4 收束</a>
+    <a class="nav-step" href="#step5" data-i18n="nav5">5 算例</a>
+    <a class="nav-step" href="#step6" data-i18n="nav6">6 问答</a>
   </nav>
   <main>
     <section class="step" id="step0" data-step="0">
       <div class="step-inner">
-        <p class="step-kicker" data-i18n="s0k">第 0 步 · 动态缓冲</p><h2 data-i18n="s0t">先看谁接住了外来的 H⁺ / OH⁻</h2>
+        <p class="step-kicker" data-i18n="s0k">第 0 步 · 动态缓冲</p><h2 data-i18n="s0t">什么是缓冲溶液？谁接住了外来的酸碱？</h2>
+        <p class="explain" data-i18n-html="s0a"><strong>缓冲溶液</strong>是加入少量酸或碱之后 pH 仍然变化很小的溶液。它同时含有一种弱酸和它的共轭碱，两样都要有足够的量，例如醋酸和醋酸钠。</p>
+        <p class="explain" data-i18n-html="s0b">和纯水比一比：往 1 L 纯水里加 0.01 mol 强酸，pH 从 7 掉到 2；同样的酸加进下面这杯缓冲液（HA 和 A⁻ 各 0.05 mol/L），pH 只从 4.80 变到 4.62。</p>
         <p class="explain" data-i18n-html="s0e">缓冲液含有 <strong>HA ⇌ H⁺ + A⁻</strong>。加入少量酸时，A⁻ 先接住 H⁺ 变回 HA；加入少量碱时，HA 先把 H⁺ 给出去。按钮每次加入 0.01 mol/L，观察 pH 与两种形态的变化。同一个按钮连按五次，缓冲就用完了。</p>
         <div class="stage"><canvas id="s0-canvas" height="270" role="img" data-i18n-aria="canvasLabel" aria-label="缓冲溶液粒子和 pH 可视化"></canvas></div>
         <div class="btn-row">
@@ -52,6 +54,7 @@
       <div class="step-inner">
         <p class="step-kicker" data-i18n="s1k">第 1 步 · Henderson–Hasselbalch</p><h2 data-i18n="s1t">pH 看的是比值，不是“酸有多强”</h2>
         <p class="explain" data-i18n-html="s1e">在固定温度下，<strong>pH = pKa + log([A⁻]/[HA])</strong>。pKa 是酸的身份；比值决定当前 pH。拖动两个旋钮，观察同一个 pKa 下只改比值会怎样。</p>
+        <p class="explain" data-i18n-html="s1d">公式来自弱酸的电离平衡 Ka = [H⁺][A⁻]/[HA]。两边取 −log，再移项，就得到它。比值为 1 时 pH = pKa；比值每变为 10 倍，pH 加 1。它要求 HA 和 A⁻ 都远多于溶液里的 H⁺ 和 OH⁻。</p>
         <div class="stage"><canvas id="s1-canvas" height="270" role="img" data-i18n-aria="canvasLabel" aria-label="缓冲溶液粒子和 pH 可视化"></canvas></div>
         <div class="controls">
           <label><span data-i18n="pKaLab">pKa</span><output id="s1-pka-val"></output><input id="s1-pka" type="range" min="2" max="9" step="0.1" value="4.8"></label>
@@ -79,6 +82,7 @@
       <div class="step-inner">
         <p class="step-kicker" data-i18n="s3k">第 3 步 · 缓冲容量</p><h2 data-i18n="s3t">同样的比值，浓度越高越能“扛”</h2>
         <p class="explain" data-i18n-html="s3e">把总浓度 C 从稀拖到浓。每个点是一杯缓冲液，pKa 和初始比值都相同，因此初始 pH 相同；橙色的是你选的那杯。越浓的缓冲液有越多 HA / A⁻ 储备，面对同一扰动，pH 改变越小。</p>
+        <p class="explain" data-i18n-html="s3c"><strong>缓冲容量</strong>可以这样量：让 pH 改变 1，每升要加多少摩尔强酸或强碱。比值从 1:1 开始时，A⁻ 占总量的 1/2；pH 降低 1，比值变成 1:10，A⁻ 只剩 1/11。所以需要的强酸约为 0.41 × C，总浓度加倍，容量也加倍。</p>
         <div class="stage"><canvas id="s3-canvas" height="300" role="img" data-i18n-aria="capacityLabel" aria-label="缓冲容量对比"></canvas></div>
         <div class="controls">
           <label><span data-i18n="concLab">总缓冲浓度 C（mol/L）</span><output id="s3-conc-val"></output><input id="s3-conc" type="range" min="0.02" max="0.5" step="0.01" value="0.1"></label>
@@ -95,6 +99,36 @@
         <div class="finale"><h3 data-i18n="modelTitle">模型假设</h3><p data-i18n="modelBody">本页用理想浓度和固定温度（25 °C）。第 1 步用 Henderson–Hasselbalch 公式；加入酸或碱之后，pH 由完整的电荷平衡算出，包含水的自解离。没有考虑活度和体积变化，真实滴定中两者都要修正。</p><a href="../acid-base-equilibrium/#step1" data-i18n="linkAcid">→ 回到酸碱平衡：看 Ka、稀释与共同离子</a><a href="../../reactions/chemical-equilibrium/#step2" data-i18n="linkEq">→ 去化学平衡：看扰动后的新平衡</a></div>
       </div>
     </section>
+    <section class="step" id="step5" data-step="5">
+      <div class="step-inner">
+        <p class="step-kicker" data-i18n="s5k">第 5 步 · 算例</p>
+        <h2 data-i18n="s5t">算例：配一杯缓冲液，再加酸</h2>
+        <h3 class="sub" data-i18n="s5h1">醋酸 0.10 mol/L，醋酸钠 0.20 mol/L</h3>
+        <ol class="calc"><li data-i18n-html="ex1">醋酸的 pKa 是 4.76，所以 pH = 4.76 + log(0.20/0.10) = 4.76 + 0.30 = <b>5.06</b>。</li><li data-i18n-html="ex2">往 1 L 里加 0.01 mol 强酸：A⁻ 变成 0.19 mol，HA 变成 0.11 mol。</li><li data-i18n-html="ex3">新的 pH = 4.76 + log(0.19/0.11) ≈ <b>5.00</b>，只降了 0.06。</li></ol>
+        <h3 class="sub" data-i18n="s5h2">选哪一对酸碱？看 pKa</h3>
+        <p class="explain" data-i18n-html="s5r">缓冲对的有效范围大约是 <strong>pKa ± 1</strong>，也就是比值在 0.1 到 10 之间。目标 pH 要落在这个范围里，越靠近 pKa 越好。</p>
+        <table class="cmp"><thead><tr><th scope="col" data-i18n="pbH1">缓冲对</th><th scope="col" data-i18n="pbH2">pKa（25 °C）</th><th scope="col" data-i18n="pbH3">有效范围</th></tr></thead><tbody><tr><th scope="row" data-i18n="pb1">醋酸 / 醋酸根</th><td>4.76</td><td>3.8 – 5.8</td></tr><tr><th scope="row" data-i18n="pb2">磷酸二氢根 / 磷酸氢根</th><td>7.21</td><td>6.2 – 8.2</td></tr><tr><th scope="row" data-i18n="pb3">铵根 / 氨</th><td>9.25</td><td>8.3 – 10.3</td></tr></tbody></table>
+        <p class="explain" data-i18n-html="s5p">例如用磷酸盐配 pH 7.40 的缓冲液：比值 = 10^(7.40 − 7.21) ≈ <strong>1.5</strong>，即 HPO₄²⁻ 约为 H₂PO₄⁻ 的 1.5 倍。这是理想稀溶液的结果；实际的磷酸盐缓冲液含盐较多，有效 pKa 更低，约 6.8，所以配好后要用 pH 计校准。</p>
+        <h3 class="sub" data-i18n="s5h3">血液的 pH 为什么是 7.4？</h3>
+        <ol class="calc"><li data-i18n-html="ex4">血液靠溶解的 CO₂（碳酸）和碳酸氢根 HCO₃⁻ 缓冲，在体温下表观 pKa 约 6.1。</li><li data-i18n-html="ex5">正常动脉血里两者约为 1.2 和 24 mmol/L，比值是 20。</li><li data-i18n-html="ex6">pH = 6.1 + log 20 ≈ <b>7.40</b>。比值离 1 很远，它却很有效，因为肺会呼出多余的 CO₂，肾会调节 HCO₃⁻；本页的烧杯没有这种补给。</li></ol>
+      </div>
+    </section>
+    <section class="step" id="step6" data-step="6">
+      <div class="step-inner">
+        <p class="step-kicker" data-i18n="s6k">第 6 步 · 问答</p>
+        <h2 data-i18n="s6t">关于缓冲溶液的常见问题</h2>
+        <h3 class="sub" data-i18n="fq1">加水稀释，缓冲液的 pH 会变吗？</h3>
+        <p class="explain" data-i18n-html="fa1">几乎不变，因为比值没变。1:1 的醋酸缓冲液从 0.1 mol/L 稀释到 0.001 mol/L，pH 只从 4.76 变到约 4.79；再稀释到 0.0001 mol/L，约 4.96。但容量会按同样的倍数变小。</p>
+        <h3 class="sub" data-i18n="fq2">亨德森–哈塞尔巴尔赫公式什么时候不准？</h3>
+        <p class="explain" data-i18n-html="fa2">当 HA 或 A⁻ 少到与溶液里的 H⁺ 或 OH⁻ 差不多时。总浓度 0.1 mol/L、比值 0.01 的醋酸缓冲液，公式给出 2.76，完整的电荷平衡算出约 3.05。</p>
+        <h3 class="sub" data-i18n="fq3">缓冲液抵抗酸和抵抗碱的本领一样吗？</h3>
+        <p class="explain" data-i18n-html="fa3">只有比值为 1:1 时才大致一样。比值为 10 时，A⁻ 多、HA 少：让 pH 降低 1 仍需约 0.41 × C 的强酸，让 pH 升高 1 却只需约 0.08 × C 的强碱。</p>
+        <h3 class="sub" data-i18n="fq4">盐酸加氯化钠能作缓冲液吗？</h3>
+        <p class="explain" data-i18n-html="fa4">不能。盐酸是强酸，在水里完全电离，氯离子几乎不会再接住 H⁺。缓冲需要弱酸和它的共轭碱，或者弱碱和它的共轭酸。</p>
+        <h3 class="sub" data-i18n="fq5">它和滴定曲线有什么关系？</h3>
+        <p class="explain" data-i18n-html="fa5">用强碱滴定弱酸时，中间会有一段平缓的曲线，那就是缓冲区；正中间 HA 和 A⁻ 相等，pH = pKa。<a href="../titration-curves/#step2">《滴定曲线》第 2 步</a>可以看到这一点。</p>
+      </div>
+    </section>
   </main>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="step-inner">
@@ -109,7 +143,7 @@
   </div>
 </section>
   <footer class="site-foot" data-i18n="foot">缓冲溶液 · 抵抗酸碱扰动</footer>
-  <script src="app.js?v=20261223t"></script>
+  <script src="app.js?v=20261223s"></script>
 <script defer src="../../../site-nav.js?v=sn-20261223c"></script>
 </body>
 </html>

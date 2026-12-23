@@ -409,6 +409,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../learning/how-children-learn-to-talk/\">孩子是怎么学会说话的</a>：<a href=\"../../learning/how-children-learn-to-talk/#ch9\">该文第 9 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.2": "<a href=\"../../mind/why-children-melt-down/\">孩子为什么会崩溃大哭，大人能做什么</a>：<a href=\"../../mind/why-children-melt-down/#ch4\">该文第 4 章</a> → <a href=\"#ch5\">本页第 5 章</a>；<a href=\"../../mind/why-children-melt-down/#ch7\">该文第 7 章</a> → <a href=\"#ch4\">本页第 4 章</a>；<a href=\"../../mind/why-children-melt-down/#ch9\">该文第 9 章</a> → <a href=\"#ch4\">本页第 4 章</a>；<a href=\"../../mind/why-children-melt-down/#ch11\">该文第 11 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.3": "<a href=\"../../../psychology/behaviour/how-habits-form/\">习惯养成：习惯是怎么形成的，要多少天，为什么难改</a>：<a href=\"../../../psychology/behaviour/how-habits-form/#ch4\">该文第 4 章</a> → <a href=\"#ch4\">本页第 4 章</a>；<a href=\"../../../psychology/behaviour/how-habits-form/#ch8\">该文第 8 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/game-theory/\">博弈论 · 先看对手会怎么选</a>",

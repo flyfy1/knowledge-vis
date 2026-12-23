@@ -221,6 +221,14 @@ ex7: "Light inside glass with n = 1.5 is totally reflected at an air surface bey
 ex8: "In water, light travels at c/n ≈ 299,800/1.33 ≈ <b>225,000 km/s</b>."
 :::
 
+How does an optical fibre keep light inside? {#s5h4 .sub tag=h3 i18n=text}
+
+::: html step5-4
+ex9: "Light enters the flat end of a straight glass rod (n = 1.5) from air. However slanted the light is, it bends to less than 41.8° from the rod’s axis, so it meets the side wall at more than 48.2° from the normal."
+ex10: "That is beyond the critical angle of glass in air, 41.8°. Every bounce is a total reflection, and the light zigzags to the far end."
+ex11: "A real fibre has a coat of slightly lower index, for example 1.46. The critical angle becomes arcsin(1.46/1.5) ≈ 76.7°, and only light entering within about <b>20°</b> of the axis stays trapped: sin θ = √(1.5² − 1.46²) ≈ 0.344. The coat stops dirt or a neighbouring fibre from touching the core and letting light out."
+:::
+
 ## Common questions about reflection and refraction {#step6 h2=s6t}
 
 ::: strings
@@ -239,7 +247,7 @@ Yes. When light meets water head-on, about 2% is reflected and the rest goes in.
 
 Why does a straw look broken in a glass of water? {#fq3 .sub tag=h3 i18n=text}
 
-Light from the part under water bends as it leaves the surface. Your eye assumes light travels straight, so it places that part higher than it really is. Step 4 traces the same effect for a fish. {#fa3 .explain}
+Light from the part under water bends as it leaves the surface. Your eye assumes light travels straight, so it places that part higher than it really is. The more slanted your view, the shallower things look. Step 4 traces the same effect for a fish. {#fa3 .explain}
 
 Is a rainbow made by reflection or refraction? {#fq4 .sub tag=h3 i18n=text}
 

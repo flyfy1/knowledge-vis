@@ -53,3 +53,8 @@ Numbers recomputed: 40° gives 28.90°; Brewster 53.06° and 36.94°; 1.2/1.33 =
 ## 2026-12-23 independent review (Claude Code, claude-opus-5-6; reviewer did not write the page)
 
 Corrected: 300,000/1.33 is 225,600, not the 225,000 km/s printed; the example now starts from 299,800. Recomputed and unchanged: 28.9°, Brewster 53.1°, 41.8°, 48.8°, 0.90 m, 2% at normal incidence.
+
+## 2026-12-23 merged with the Claude Code edition (Claude Code, claude-opus-5-6)
+
+Owner's decision: one edition per topic. Borrowed as text: light trapped in a glass rod and in a clad fibre, as a worked example (limits recomputed: 41.8°, 48.2°, 76.7°, 20.1°), and that a more slanted view makes things look shallower (step 4's model agrees).
+Not borrowed: the rod, the roughness slider and the sine-segment drawing; steps 1 to 3 here already show the same laws.

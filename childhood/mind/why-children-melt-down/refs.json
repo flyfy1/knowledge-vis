@@ -103,6 +103,15 @@
    ]
   },
   {
+   "from": "how-habits-form",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
    "from": "what-stress-does",
    "links": [
     {

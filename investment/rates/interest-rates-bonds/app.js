@@ -116,7 +116,7 @@ function render4() {
   const { ctx, w, h } = setup($('cv4'));
   const L = { x: 52, y: 20, w: w - 68, h: h - 56 };
   axes(ctx, L);
-  const X = r => L.x + (r - 1) / 9 * L.w, Y = v => L.y + L.h - (v - 500) / 700 * L.h;
+  const X = r => L.x + (r - 1) / 9 * L.w, Y = v => L.y + L.h - (v - 500) / 900 * L.h;
   const p2 = [], p10 = [];
   for (let r = 1; r <= 10; r += 0.25) { p2.push([X(r), Y(bondPV(50, 2, 1000, r / 100))]); p10.push([X(r), Y(bondPV(50, 10, 1000, r / 100))]); }
   curve(ctx, p2, COL.cyan, 2.5); curve(ctx, p10, COL.orange, 2.5);

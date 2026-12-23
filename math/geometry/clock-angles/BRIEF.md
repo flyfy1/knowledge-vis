@@ -21,3 +21,7 @@
 ## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
 
 People searching for the astronomical hour angle see this page; step 1 now points them to day-night-rotation.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6)
+
+The added passage on hour angle is right (15 degrees an hour), and its link target fits. Corrected in the older text: a second hand was said to change the position of the minute hand, and overlaps were said never to fall on the hour although 12:00 is one.

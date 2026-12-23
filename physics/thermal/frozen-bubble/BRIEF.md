@@ -60,3 +60,7 @@ Integration cold-reader correction: English storyboard directions must use the e
 
 Search Console, 2026-12-10 to 12-22: "how to make frozen soap bubbles" 53 impressions, average position 5.6; the page did not say how.
 New step 3 with five steps and two questions. The mixture (79% water, 20% glycerol, 1% dish soap; melting near -6.5 C) and the -18 C setting are those of the study already cited in step 2. The page says the steps were not tried by this site. 160+40+2 mL gives 79.2%, 19.8% and 1.0%.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6)
+
+Checked against the paper itself (Europe PMC full text, PMC6582157): 79% distilled water, 20% glycerol, about 1% dish soap by volume; melting near -6.5 C; -18 +/- 2 C for the all-cold case; the shell froze in about 10 s. The paper does not chill the mixture (it only let it stand overnight), so the text no longer credits that tip to the study; it comes from Science Notes. The page had no safety advice: added dish, cold, children and mouth/eye notes, with the American Academy of Pediatrics limit (-15 F). The warning about glass is general thermal-shock advice; none of the recipe pages mentions it. Added the freezer method and the soap-rich recipe of the Ontario Science Centre. The script replaced the search title with the short heading after loading; it now keeps docTitle.

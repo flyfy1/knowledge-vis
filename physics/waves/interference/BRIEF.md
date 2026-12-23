@@ -42,3 +42,8 @@ Numbers recomputed: λ = 0.50 m, 1.25 m = 2.5λ; P (1.5, 1.5) gives Δr 2.622 an
 ## 2026-12-23 independent review (Claude Code, claude-opus-5-6; reviewer did not write the page)
 
 Corrected: the example said λ = 2 “at first” although step 1 has no wavelength control; step 0 now says that real water also sways back and forth. Recomputed and unchanged: summary table, 680 Hz example, 1.12A, 6 still and 5 strong points, step 7 answers, link targets. The wavelength label ran through its own ruler and now sits beside it; the text names the two pictures by position (“upper”, “lower”) as they stand on the page.
+
+## 2026-12-23 merged with the Claude Code edition (Claude Code, claude-opus-5-6)
+
+Owner's decision: one edition per topic. Borrowed as text: measuring λ from the band spacing (with a loudspeaker example solved exactly: x₁ = 2.594 m), and why real still points only nearly stop.
+Not borrowed: the amplitude map, the detector line and the unequal-frequency animation. This page already covers the same ideas with its envelope view, the phase step and the beats question.

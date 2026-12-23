@@ -35,3 +35,7 @@
 Search Console, 2026-12-10 to 12-22: 151 impressions on the English page, average position 14.6, no clicks; 107 for "contour line", 20 for "contour lines".
 Title, description and first heading use the search term (titleKey is docTitle). Step 0 opens with a definition and a table of patterns; steps 6 (worked examples) and 7 (Q&A) are new.
 Numbers: 50/5 = 10 m; 2 cm at 1:25,000 is 500 m, 50/500 = 10% = 5.7 degrees; the step 1 opening probe reads 83.5 m, gap 39.9 m, 14.07 degrees in app.js. Link out: the-best-under-constraints#ch2, which already links here.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6)
+
+Recomputed: 500 m and 10% = 5.7 degrees, 134 m, 84 m / 40 m / 14 degrees at step 1. Corrected: step 2 said that a bump lower than one interval cannot be drawn, but in the lab the 22 m knoll (top about 36 m) still shows at 25, 30 and 35 m because a line crosses it. Added: the side view of step 0 misses the knoll. Link target the-best-under-constraints#ch2 is about contours and tangency, as promised.

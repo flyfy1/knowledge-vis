@@ -5719,7 +5719,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 热力学第一定律 · 状态与路径 / First law of thermodynamics · state and path | `physics/thermal/thermodynamics/#step1` |
 
-### 缓冲溶液 · 把 pH 稳住 / Buffer Capacity · Holding pH Steady
+### 缓冲溶液：原理、pH 计算公式和算例 / Buffer Solutions: How They Work, pH Formula and Examples
 
 `chemistry/solutions/buffer-capacity/` · lesson
 

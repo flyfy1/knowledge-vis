@@ -249,7 +249,7 @@ f: Variable ratio: fastest, steadiest, slowest to stop
 
 Animals behave very differently under different schedules. On a fixed ratio, pigeons often pause after a reward and then peck straight through the next run; on a fixed interval they barely move just after a reward and speed up as the time comes round; on a variable ratio they peck at a high, steady rate with no obvious pauses, because the next reward could come at any moment.
 
-What matters more is what happens after the rewards stop. As early as 1939, Lloyd Humphreys found in people that a response reinforced only part of the time dies out more slowly than one reinforced every time. This is the **partial reinforcement extinction effect**, since repeated in many species and tasks, and one of the most robust findings in the psychology of learning (the essay on discipline in the series on child development covers how it looks in a child's crying, so it is not developed here). An intuitive explanation: if a reward used to come every time, a few misses in a row are a clear signal that "the rule has changed"; if misses were common all along, a few in a row are nothing strange, and it takes many to tell the difference.
+What matters more is what happens after the rewards stop. As early as 1939, Lloyd Humphreys found in people that a response reinforced only part of the time dies out more slowly than one reinforced every time. This is the **partial reinforcement extinction effect**, since repeated in many species and tasks, and one of the most robust findings in the psychology of learning ([[discipline-that-works#ch4|the essay on discipline, chapter 4]], shows how it looks in a child's crying). An intuitive explanation: if a reward used to come every time, a few misses in a row are a clear signal that "the rule has changed"; if misses were common all along, a few in a row are nothing strange, and it takes many to tell the difference.
 
 The model below is an exact version of that intuition. After the rewards stop, the learner keeps pressing while asking: "under the rule I was trained on, how likely is a run of misses this long?" When that probability falls below a threshold, it decides the rule has changed and stops. On a variable ratio (each press pays with probability 1/n), the chance of k misses in a row is (1 − 1/n) to the power k, so long runs of misses are not rare. On a fixed ratio, every reward comes after exactly n − 1 misses, and the learner remembers this number with a little error (an error that grows in proportion to the number, a common pattern in animal timing and counting); a run only slightly longer is already suspicious.
 
@@ -260,7 +260,7 @@ ctl.n: One reward per n presses
 ctl.a: How unlikely before giving up
 cv.aria: Line chart: misses in a row after rewards stop on the horizontal axis, and on the vertical (log scale) how likely such a run is under the training rule; the cyan curve drops steeply near n, the gold curve falls slowly; a horizontal dashed line is the give-up threshold
 cv.x: misses in a row after rewards stop
-cv.y: how common such a run is under the training rule
+cv.y: chance of such a run in training
 cv.fr: fixed ratio
 cv.vr: variable ratio
 cv.th: give-up threshold
@@ -469,7 +469,7 @@ In health behaviour, what can become a habit is often the "starting", not the wh
 
 Put Chapters 3 and 5 side by side and routines have two easily overlooked features. First, they do not need to be "automatic" from the start: in the first weeks adults still have to prompt, which is just what the curve predicts, since even the median person in the Chapter 3 model is only at {=ch3.s21}% on day 21. Second, the strength of a routine lies mainly in its **stability**, not in any particular order being "most scientific": whether teeth come before the story or after makes little difference; doing roughly the same every day makes a lot. Weekends, holidays, moving house and a change of carer all interrupt the cues, and a routine loosening at such times is normal; the Chapter 5 model says that what is repeated during the window grows back.
 
-This is also what the essays in the series on child development will go on to cover: what an adult can do when a child melts down, and how rewards and punishments change a child's behaviour, including why giving in now and then makes crying hardest to extinguish (the partial reinforcement of Chapter 4). They will be linked from here once they are live. For how much sleep a child needs and when to see a doctor, ask a paediatrician; this chapter covers only the habit side of routines.
+The series on child development takes this further: [[why-children-melt-down#ch7|what an adult can do when a child melts down]], [[discipline-that-works|how rewards and punishments change a child's behaviour]], and [[discipline-that-works#ch4|why giving in now and then makes crying hardest to extinguish]] (the partial reinforcement of Chapter 4). For how much sleep a child needs and when to see a doctor, ask a paediatrician; this chapter covers only the habit side of routines.
 
 Most of the research in this chapter comes from European and North American samples. In many Chinese families, grandparents sharing the care, two generations keeping different hours and tight study schedules change "who sets the setting, and how stable it is", and there is little direct research on this. {.take}
 

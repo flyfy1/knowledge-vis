@@ -20,3 +20,7 @@ No induced fit, allostery, cofactors or multi-substrate kinetics; temperature an
 
 Search Console, 2026-12-10 to 12-22: "enzyme unit" 76 impressions, average position 8.7; the page did not define the unit.
 New step 6 defines the unit and the katal and works out U, U/mL and U/mg. Title and description name enzyme units.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6)
+
+Unit examples recomputed, all right. Corrected: step 2 asked why enzymes are most active near body temperature, but the model peaks at 46 degrees and still rises between 37 and 45; the question and the text now say where 46 comes from. "An enzyme is a protein" and "irreversibly" were too absolute. The quiz answer told readers to push the slider past its maximum; it now gives a pair that can be tried. The script replaced the search title with the short heading after loading; it now keeps docTitle.

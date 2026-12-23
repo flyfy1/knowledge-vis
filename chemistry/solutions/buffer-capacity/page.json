@@ -2,12 +2,12 @@
   "slug": "buffer-capacity",
   "kind": "lesson",
   "title": {
-    "zh": "缓冲溶液 · 把 pH 稳住",
-    "en": "Buffer Capacity · Holding pH Steady"
+    "zh": "缓冲溶液：原理、pH 计算公式和算例",
+    "en": "Buffer Solutions: How They Work, pH Formula and Examples"
   },
   "desc": {
-    "zh": "调节酸碱加入量、浓度与 pKa，观察共轭对如何吸收扰动，以及缓冲容量何时耗尽。",
-    "en": "Tune acid/base additions, concentration and pKa to see a conjugate pair absorb disturbance and reveal when capacity runs out."
+    "zh": "缓冲溶液怎样稳住 pH：弱酸和共轭碱如何接住外来的酸碱，亨德森–哈塞尔巴尔赫公式怎样算 pH，缓冲容量和有效范围，附血液和磷酸盐算例。",
+    "en": "How a buffer solution holds its pH: what absorbs added acid or base, the Henderson–Hasselbalch formula, buffer capacity and range, with worked examples."
   },
   "tags": [
     {
@@ -31,7 +31,7 @@
   "created": "2026-10-29",
   "order": 1200,
   "layout": "lesson",
-  "version": "20261223t",
+  "version": "20261223s",
   "titleKey": "docTitle",
   "legacyLayout": {
     "_note": "Whitespace and markup of the hand-written lesson this page was converted from, so the conversion could be checked byte for byte (specs/site-template.md §3c).",
@@ -48,6 +48,8 @@
       "h2:step4": ""
     },
     "mainGaps": [
+      "\n    ",
+      "\n    ",
       "\n    ",
       "\n    ",
       "\n    ",
