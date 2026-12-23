@@ -139,8 +139,8 @@ function draw0() {
   [[V.X(0), V.Y(0), 8], [V.X(-2 * S.c), V.Y(0), 6], [V.X(fd.x), V.Y(fd.y), 7], [V.X(S.rp), V.Y(0), 5], [V.X(-S.ra), V.Y(0), 5]].forEach(([X, Y, r]) => L.block(X - r, Y - r, X + r, Y + r));
   L.put('P', V.X(fd.x), V.Y(fd.y), { cands: AROUND(11), weight: 700 });
   L.put(t('lbStar'), V.X(0), V.Y(0), { cands: [[0, 22], [0, -14], [12, 18, 'left'], [-12, 18, 'right']], color: C.star });
-  L.put(t('lbPeri'), V.X(S.rp), V.Y(0), { cands: [[0, -12], [0, 22], [-6, -12, 'right'], [-6, 22, 'right']], color: C.cyan });
-  L.put(t('lbApo'), V.X(-S.ra), V.Y(0), { cands: [[0, -12], [0, 22], [6, -12, 'left'], [6, 22, 'left']], color: C.cyan });
+  L.put(t('lbPeri'), V.X(S.rp), V.Y(0), { cands: [[0, -12], [0, 22], [-6, -12, 'right'], [-6, 22, 'right']], color: C.cyan, bg: true });
+  L.put(t('lbApo'), V.X(-S.ra), V.Y(0), { cands: [[0, -12], [0, 22], [6, -12, 'left'], [6, 22, 'left']], color: C.cyan, bg: true });
   if (S.c > 0.04) L.put(t('lbEmpty'), V.X(-2 * S.c), V.Y(0), { cands: [[0, 22], [0, -12], [0, 36], [0, -26]], color: C.green });
   const mid = (x0, y0, x1, y1) => [V.X((x0 + x1) / 2), V.Y((y0 + y1) / 2)];
   const [m1x, m1y] = mid(fd.x, fd.y, 0, 0), [m2x, m2y] = mid(fd.x, fd.y, -2 * S.c, 0);
@@ -195,8 +195,8 @@ function draw2() {
   arrow(ctx, V.X(st.x), V.Y(st.y), V.X(st.x) + st.ux * len, V.Y(st.y) - st.uy * len, C.cyan);
   dot(ctx, V.X(st.x), V.Y(st.y), 6, C.cyan);
   L.block(V.X(0) - 8, V.Y(0) - 8, V.X(0) + 8, V.Y(0) + 8); L.block(V.X(st.x) - 7, V.Y(st.y) - 7, V.X(st.x) + 7, V.Y(st.y) + 7);
-  L.put(t('lbPeri'), V.X(S.rp), V.Y(0), { cands: [[0, 22], [0, -12], [-4, 22, 'right']], color: C.muted });
-  L.put(t('lbApo'), V.X(-S.ra), V.Y(0), { cands: [[0, 22], [0, -12], [4, 22, 'left']], color: C.muted });
+  L.put(t('lbPeri'), V.X(S.rp), V.Y(0), { cands: [[0, 22], [0, -12], [-4, 22, 'right']], color: C.muted, bg: true });
+  L.put(t('lbApo'), V.X(-S.ra), V.Y(0), { cands: [[0, 22], [0, -12], [4, 22, 'left']], color: C.muted, bg: true });
   L.put(fmt(st.v, 1) + ' km/s', V.X(st.x) + st.ux * len, V.Y(st.y) - st.uy * len, { cands: AROUND(10), color: C.cyan, weight: 700, bg: true });
 
   ({ ctx, W, H, L } = fitCanvas($('c2b')));
@@ -258,7 +258,7 @@ const xi = v => Math.round((v - X4.min) / X4.d);
 function mark4(v) { const i = xi(v), j = s4.last === undefined ? i : s4.last; for (let k = Math.min(i, j); k <= Math.max(i, j); k++) s4.seen.add(k); s4.last = i; }
 function draw4() {
   const rp = num('rp4'), a = Math.pow(10, num('a4')), x = num('x4'), tr = M.transit(rp, a, 90), k = tr.k;
-  $('rp4v').textContent = rp.toFixed(1) + ' R⊕'; $('a4v').textContent = sig(a) + ' AU'; $('x4v').textContent = x.toFixed(2);
+  $('rp4v').textContent = rp.toFixed(1) + ' R⊕'; $('a4v').textContent = sig(a) + ' AU'; $('x4v').textContent = x.toFixed(2).replace('-', '−');
   const { ctx, W, H, L } = fitCanvas($('c4'));
   title(L, W, t('c4a'));
   // disc view: ±1.75 star radii across, centred

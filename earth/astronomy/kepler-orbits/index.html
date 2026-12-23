@@ -25,7 +25,7 @@
     <h2 data-i18n="h7t">开普勒三定律是什么？</h2>
     <p class="explain" data-i18n-html="x7p1">开普勒三定律描述行星怎样绕太阳运动。前两条发表于 1609 年，第三条发表于 1619 年（<a class="xlink" href="https://science.nasa.gov/solar-system/orbits-and-keplers-laws/" rel="noopener">NASA</a>）。只受一个中心天体引力作用的轨道，就叫<strong>开普勒轨道</strong>。</p>
     <ol class="calc"><li data-i18n-html="x7l2i0"><strong>第一定律（椭圆）</strong>：行星轨道是椭圆，太阳在椭圆的一个焦点上。</li><li data-i18n-html="x7l2i1"><strong>第二定律（面积）</strong>：行星和太阳的连线在相等时间里扫过相等面积，所以离太阳近时走得快。</li><li data-i18n-html="x7l2i2"><strong>第三定律（周期）</strong>：周期的平方与半长轴的立方成正比。绕太阳时，T 用年、a 用天文单位（AU），就是 T² = a³。</li></ol>
-    <p class="explain" data-i18n-html="x7p3"><strong>算例（火星）：</strong> a = 1.524 AU，e = 0.093。周期 T = √(1.524³) = √3.540 ≈ <strong>1.881 年，约 687 天</strong>。最近距离 1.524 × (1 − 0.093) ≈ 1.382 AU，最远 1.524 × (1 + 0.093) ≈ 1.666 AU，所以近日点速度是远日点的 1.093 ÷ 0.907 ≈ 1.21 倍。</p>
+    <p class="explain" data-i18n-html="x7p3"><strong>算例（火星）：</strong> a = 1.524 AU（椭圆长轴的一半），e = 0.093（偏心率：椭圆离正圆有多远）。周期 T = √(1.524³) = √3.540 ≈ <strong>1.881 年，约 687 天</strong>。最近距离 1.524 × (1 − 0.093) ≈ 1.382 AU，最远 1.524 × (1 + 0.093) ≈ 1.666 AU。这两点的速度与距离成反比，所以最近处的速度是最远处的 1.093 ÷ 0.907 ≈ 1.21 倍。</p>
   </div>
 </section>
 
@@ -53,7 +53,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="k1">面积</p>
     <h2 data-i18n="h1t">第二定律：为什么相等时间扫过相等面积？</h2>
-    <p class="explain" data-i18n-html="s1e">把一圈的时间平均切成 12 段，看每段里行星走了多远、连线扫过多大面积。开普勒第二定律说：这条连线在相等时间里扫过<strong>相等面积</strong>。原因是引力始终指向恒星，不会让行星绕恒星的转动变快或变慢，物理上叫<strong>角动量守恒</strong>；而单位时间扫过的面积正好等于角动量的一半除以行星质量，所以它是常数。本页按<strong>开普勒方程</strong> M = E − e·sin E 由时间求位置（它就是第二定律写成的式子）：M 是平均近点角 = 2π × 已过时间 ÷ 周期，E 是<a href="#step0">椭圆图</a>里点 P 的参数角。阴影面积则另外用多边形逐块实测。</p>
+    <p class="explain" data-i18n-html="s1e">把一圈的时间平均切成 12 段，看每段里行星走了多远、连线扫过多大面积。开普勒第二定律说：这条连线在相等时间里扫过<strong>相等面积</strong>。原因是引力始终指向恒星，没有横向的拉力，改变不了行星的角动量（质量 × 距离 × 横向速度），这叫<strong>角动量守恒</strong>：距离变小，横向速度就相应变大。单位时间扫过的面积正好等于角动量的一半除以行星质量，所以它是常数。本页按<strong>开普勒方程</strong> M = E − e·sin E 由时间求位置（它就是第二定律写成的式子）：M 是平均近点角 = 2π × 已过时间 ÷ 周期，E 是<a href="#step0">椭圆图</a>里点 P 的参数角。阴影面积则另外用多边形逐块实测。</p>
     <div class="stage"><canvas id="c1" height="360" role="img" data-i18n-aria="c1" aria-label="每段时间相同：1/12 周期"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-slice"></span><span data-i18n="s1lgSlice">扫过的扇形（两色交替）</span></span><span class="lg"><span class="sw sw-dot"></span><span data-i18n="s1lgDot">每 1/12 周期的位置</span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s1lgPlanet">行星</span></span></p>
 <div class="controls"><label><span data-i18n="eSlider">偏心率 e</span><output id="e1v"></output><input id="e1" data-step="1" type="range" min="0" max="0.9" step="0.01" value="0.6"></label></div>
@@ -76,7 +76,7 @@
 </div>
 <div class="btn-row"><button class="btn primary" id="play2" type="button" data-step="2" data-i18n="playOrbit">播放一圈</button></div>
 <p class="readout" id="r2" aria-live="polite"></p>
-    <p class="hint" data-i18n="s2hint">观察顺序：保持 e = 0.5，从 0 起拖「时刻 t/T」，看「轨道上的速度箭头」图里箭头在近日点最长、远日点最短，「速度 v」图把走过的 v(t) 描成实线。注意 v(t) 不是左右对称的平缓起伏：近日点附近的高峰窄而陡（快的时间短），远日点附近的低谷宽而平（慢的时间长）。再改 e：e = 0 时 v 恒为 29.78 km/s，即地球的平均轨道速度。</p>
+    <p class="hint" data-i18n="s2hint">观察顺序：保持 e = 0.5，从 0 起拖「时刻 t/T」，看「轨道上的速度箭头」图里箭头在近日点最长、远日点最短，「速度 v」图把走过的 v(t) 描成实线。注意高峰和低谷的形状不一样：近日点附近的高峰窄而陡（快的时间短），远日点附近的低谷宽而平（慢的时间长）。再改 e：e = 0 时 v 恒为 29.78 km/s，即地球的平均轨道速度。</p>
   </div>
 </section>
 
@@ -119,7 +119,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="k4">凌日</p>
     <h2 data-i18n="h4t">行星凌日：挡住多少星光，持续多久？</h2>
-    <p class="explain" data-i18n-html="s4e">我们看不见遥远的行星本身，但当它从恒星和我们之间穿过（<strong>凌日</strong>），会挡住一小块星面。被挡的比例就是亮度下降的比例，叫<strong>凌日深度</strong>：把恒星看成亮度均匀的圆盘（忽略边缘较暗的「临边昏暗」），完全进入后深度 = (行星半径 Rp ÷ 恒星半径 R★)²。持续时间取决于行星在轨道上跑多快：轨道越近，周期越短（见<a href="#step3">周期</a>），穿过星面越快。这里设恒星是太阳、轨道为圆、行星正好穿过星面中心。Rp 用<strong>地球半径 R⊕</strong>（约 6371 km）计；木星约 11.2 R⊕。下图是<strong>光变曲线</strong>：横轴是离凌日中点的小时数，纵轴是亮度比未遮挡时下降了多少（0 = 没挡住）。</p>
+    <p class="explain" data-i18n-html="s4e">我们看不见遥远的行星本身，但当它从恒星和我们之间穿过（<strong>凌日</strong>），会挡住一小块星面。被挡的比例就是亮度下降的比例，叫<strong>凌日深度</strong>：把恒星看成亮度均匀的圆盘（忽略边缘较暗的「临边昏暗」），完全进入后深度 = (行星半径 Rp ÷ 恒星半径 R★)²。持续时间取决于行星在轨道上跑多快：轨道越近，周期越短（见<a href="#step3">周期</a>），穿过星面越快。这里设恒星是太阳、轨道为圆、行星正好穿过星面中心。Rp 用<strong>地球半径 R⊕</strong>（约 6371 km）计；木星约 11.2 R⊕。下图是<strong>光变曲线</strong>：横轴是离凌日中点的小时数，纵轴是亮度相对未遮挡时的变化（0 = 没挡住，越往下越暗）。</p>
     <div class="stage"><canvas id="c4" height="430" role="img" data-i18n-aria="c4b" aria-label="光变曲线：亮度下降多少，对时间（小时）"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-star"></span><span data-i18n="s4lgStar">恒星盘</span></span><span class="lg"><span class="sw sw-ring"></span><span data-i18n="s4lgPlanet">行星</span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s4lgCurve">已扫过的光变曲线</span></span><span class="lg"><span class="sw sw-raw"></span><span data-i18n="s4lgFull">完整曲线</span></span></p>
 <div class="controls">
@@ -163,7 +163,7 @@
     <h3 class="sub" data-i18n="x9h7">开普勒定律什么时候不够准？</h3>
     <p class="explain" data-i18n-html="x9p8">有别的天体拉扯，或者离大质量天体很近的时候。行星互相牵引，会让轨道慢慢变化；水星近日点的进动里，有一小部分要用广义相对论解释。在<a href="../what-is-a-black-hole/">黑洞</a>附近，差别就很大。</p>
     <h3 class="sub" data-i18n="x9h9">开普勒望远镜和开普勒定律有什么关系？</h3>
-    <p class="explain" data-i18n-html="x9p10">它以开普勒命名，2009 到 2018 年盯着约 15 万颗恒星，找行星凌日造成的微小变暗。知道两次变暗的间隔（周期）和恒星质量，就能用第三定律算出轨道大小（<a class="xlink" href="https://science.nasa.gov/exoplanets/how-we-find-and-characterize/" rel="noopener">NASA</a>）。</p>
+    <p class="explain" data-i18n-html="x9p10">它以开普勒命名，2009 到 2018 年工作，头四年一直盯着同一片天区里的约 15 万颗恒星，找行星凌日造成的微小变暗。知道两次变暗的间隔（周期）和恒星质量，就能用第三定律算出轨道大小（<a class="xlink" href="https://science.nasa.gov/exoplanets/how-we-find-and-characterize/" rel="noopener">NASA</a>）。</p>
   </div>
 </section>
 
@@ -174,7 +174,7 @@
     <div class="finale"><p data-i18n-html="s6fin"><strong>椭圆</strong>：恒星在焦点上，近、远日点距离为 a(1 ∓ e)。<strong>面积</strong>：相等时间扫过相等面积（角动量守恒），所以近处走得快。<strong>速度</strong>：由活力公式给出，只取决于 r 和 a；近、远日点速度之比 = (1 + e)/(1 − e)。<strong>周期</strong>：只看 a，T² ∝ a³。<strong>凌日</strong>：深度 ≈ (Rp/R★)²，时长由轨道速度决定。<strong>对齐</strong>：只有轨道几乎侧对我们才会凌日，随机朝向下概率约 (R★ + Rp)/a，所以一颗 1 AU 处的行星只有约 0.5% 的机会被这样发现。</p><p class="formula" data-i18n="formula">r = a(1 − e·cos E)　M = E − e·sin E
 v² = GM (2/r − 1/a)
 T = 2π √(a³/GM)
-深度 ≈ (Rp/R★)²　P ≈ (R★ + Rp)/a</p><p data-i18n="boundary">适用范围：两体问题，行星质量相对恒星可忽略，不考虑其他行星的扰动和相对论修正（如水星近日点进动）。行星实测周期取常用参考值。凌日部分假设圆轨道、亮度均匀的恒星盘（真实恒星边缘较暗，光变曲线底部会呈弧形）、恒星为太阳；偏心轨道的凌日时长还要看凌日发生在轨道哪一段。「放 500 条随机轨道」的实验是模拟，不是观测数据。</p>
+深度 ≈ (Rp/R★)²　P ≈ (R★ + Rp)/a</p><p data-i18n="boundary">适用范围：两体问题，行星质量相对恒星可忽略，不考虑其他行星的扰动和相对论修正（如水星近日点进动）。行星实测周期取常用参考值。凌日部分假设圆轨道、亮度均匀的恒星盘（真实恒星边缘较暗，光变曲线底部会呈弧形）、恒星为太阳；偏心轨道的凌日时长还要看凌日发生在轨道哪一段。「随机摆 500 个轨道」的实验是模拟，不是观测数据。</p>
 <p class="links-title" data-i18n="linksTitle">接着去哪儿</p>
 <a class="xlink" href="../../../earth/astronomy/gravity-orbits/#step2" data-i18n="lk1">→ 万有引力与轨道：轨道为什么只在两个半径之间来回</a>
 <a class="xlink" href="../../../math/geometry/conic-sections/#step1" data-i18n="lk2">→ 圆锥曲线：用一个数（偏心率）区分圆、椭圆、抛物线、双曲线</a>
