@@ -486,11 +486,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "moon-phases",
-  "original": "moon-phases",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "overfitting",
   "original": "overfitting",
   "model": "claude-opus-5-5"

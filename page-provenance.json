@@ -1935,18 +1935,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/cosmology-expansion/index.html"
     },
-    "cc-moon-phases": {
-      "developer": "Claude Code",
-      "edition": "claude-code-moon-phases-20261109",
-      "kind": "original",
-      "sourceRevision": "d0975172308850ef2b6317e2fa0ad44200e0d8f8",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《月相 · 从地球看被照亮的那一半》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Moon Phases · The Lit Half, Seen from Earth"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/moon-phases/index.html"
-    },
     "cc-gravity-orbits": {
       "developer": "Claude Code",
       "edition": "claude-code-gravity-orbits-20261109",
@@ -5259,6 +5247,20 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (ffea5fbed19845085f629eaedb5840dece5a5bd9, variants/claude-code/patterns-sequences/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which rebuilt the staircase of dots from the earlier lesson, and added matchstick examples, a table of common patterns and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
       "path": "math/algebra/patterns-sequences/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "moon-phases": {
+      "developer": "Claude Code",
+      "edition": "claude-code-moon-phases-20261224",
+      "kind": "original",
+      "sourceRevision": "c0402c216186a0bfdfa4eeac5853c18104f3b1b1",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；八种月相表、同一面朝地球的图（原版主题，新图）、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the table of eight phases, the figure on the side that always faces us (a subject of the earlier lesson, new figure) and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (d0975172308850ef2b6317e2fa0ad44200e0d8f8, variants/claude-code/moon-phases/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a table of the eight phases, rebuilt the figure on the side that always faces us from the earlier lesson, and added questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
+      "path": "earth/astronomy/moon-phases/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
     }

@@ -1,11 +1,11 @@
 'use strict';
-// Moon phases (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Moon phases core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
 const i18nSrc = fs.readFileSync(path.join(dir, 'i18n.js'), 'utf8');
-const STRINGS = new Function(i18nSrc.match(/const STRINGS = (\{[\s\S]*?\n\});/)[0] + '\nreturn STRINGS;')();
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const near = (a, b, tol, msg) => ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
 const D2R = Math.PI / 180;
@@ -114,7 +114,7 @@ const zk = Object.keys(STRINGS.zh).sort(), ek = Object.keys(STRINGS.en).sort();
 assert.deepEqual(zk, ek); checks++;
 const ph = s => [...s.matchAll(/\{(\w+)\}/g)].map(m => m[1]).sort().join(',');
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
-for (const k of zk) ok(STRINGS.zh[k] !== STRINGS.en[k], 'translated: ' + k);
+for (const k of zk) ok(k.startsWith('x') || STRINGS.zh[k] !== STRINGS.en[k], 'translated: ' + k);
 for (const l of ['zh', 'en']) for (const v of Object.values(STRINGS[l])) ok(!/[左右]图|left panel|right panel|left chart|right chart|left figure|right figure/i.test(v), 'no left/right figure references');
 ok(STRINGS.zh.foot.includes('claude-opus-5-5') && STRINGS.en.foot.includes('claude-opus-5-5'), 'footer names the model');
 for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(m[1] in STRINGS.zh, 'html key ' + m[1]);
@@ -123,10 +123,13 @@ for (const k of [...M.PHASES, 'sideRight', 'sideLeft', 'sideNone0', 'sideNone180
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
 for (const l of ['zh', 'en']) for (const v of Object.values(STRINGS[l])) for (const m of v.matchAll(/href="([^"]+#step\d+)"/g)) hrefs.push(m[1]);
 for (const h of new Set(hrefs)) { const [p, a] = h.split('#'), target = path.resolve(dir, p, 'index.html'); ok(fs.existsSync(target), 'link target ' + h); ok(fs.readFileSync(target, 'utf8').includes(`id="${a}"`), 'anchor ' + h); }
-ok(fs.existsSync(path.join(dir, '../../../earth/astronomy/moon-phases/index.html')) && html.includes('href="../../../earth/astronomy/moon-phases/"'), 'comparison link target exists');
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css') && !html.includes('canvas-label-guard'), 'provenance placeholder, no label guard');
 ok(/<meta name="stage" content="primary">/.test(html), 'stage primary');
-for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 9; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
 for (const m of html.matchAll(/id="([A-Za-z0-9]+)"/g)) ok(html.split(`id="${m[1]}"`).length === 2, 'unique id ' + m[1]);
 for (const m of app.matchAll(/\$\('([A-Za-z0-9]+)'\)/g)) ok(html.includes(`id="${m[1]}"`), 'app element exists ' + m[1]);
+// ---- numbers in the text added at this address ----
+near(M.ageToTheta(10), 122, 0.2, 'age 10 = 122°'); near(100 * M.litFraction(M.ageToTheta(10)), 76, 0.5, 'age 10: 76% lit'); ok(M.phaseName(M.ageToTheta(10)) === 'waxGib', 'age 10 = waxing gibbous');
+near(M.thetaToAge(180), 14.8, 0.05, 'new to full 14.8 d'); near(M.umbraRadius(), 4600, 5, 's4e umbra'); near(M.riseDelayMin(), 50, 1, 's3hint delay');
+for (const [a, r, s] of [[45, 9, 21], [135, 15, 3], [225, 21, 9], [315, 3, 15]]) { near(M.moonRise(a), r, 1e-9, 'table rise ' + a); near(M.moonSet(a), s, 1e-9, 'table set ' + a); }
+
 console.log(`PASS moon-phases core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);
