@@ -131,11 +131,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "lens",
-  "original": "lens",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "exponents-logarithms",
   "original": "exponents-logarithms",
   "model": "claude-opus-5-5"

@@ -1,10 +1,10 @@
 'use strict';
-// Convex lens (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Convex lens core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const near = (a, b, tol, msg) => ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
 const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8'), app = fs.readFileSync(path.join(dir, 'app.js'), 'utf8');
@@ -93,8 +93,6 @@ for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRING
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'[,)]/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
 for (const k of ['zone_beyond2f', 'zone_at2f', 'zone_between', 'zone_atf', 'zone_inside', 'c4title_camera', 'c4title_projector', 'c4title_magnifier', 'note_camera', 'note_projector', 'note_magnifier', 'fb1ok', 'fb1no', 'fb2ok', 'fb2no', 'fb3ok', 'fb3no', 'larger', 'smaller', 'same']) ok(STRINGS.zh[k] !== undefined, 'dynamic key ' + k);
 for (const id of ['f0', 'mBeam', 'mPoint', 'u1', 'h1', 'ray1', 'ray2', 'ray3', 'u2', 'at2F', 'atF', 'sweep2', 'clear2', 'p3', 'sceneReal', 'sceneMag', 'eyeBtn', 'dCamera', 'dProjector', 'dMagnifier', 'u4', 'checkQuiz']) ok(html.includes(`id="${id}"`), 'control ' + id);
-ok(!html.includes('canvas-label-guard'), 'no label guard');
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'provenance placeholder');
 
 // ---- deep links land on existing step anchors ----
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
@@ -105,7 +103,10 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../physics/optics/lens/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 5; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 8; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- worked examples added at this address ----
+{ const e = (u, f, v) => ok(Math.abs(M.image(u, f).v - v) < 1e-9, 'example v ' + v); e(30, 10, 15); e(6, 10, -15); e(24, 8, 12); ok(Math.abs(M.image(6, 10).M - 2.5) < 1e-9 && Math.abs(M.image(30, 10).M + 0.5) < 1e-9, 'example M');
+  for (const f of [5, 10]) for (let u = 0.5; u < 60; u += 0.5) { const i = M.image(u, f); if (u > 2 * f) ok(i.v > f && i.v < 2 * f && Math.abs(i.M) < 1, 'table: beyond 2f'); else if (u === 2 * f) ok(Math.abs(i.v - 2 * f) < 1e-9, 'table: 2f'); else if (u > f) ok(i.v > 2 * f && i.M < -1, 'table: between'); else if (u < f) ok(i.v < 0 && i.M > 1, 'table: inside'); } }
 
 console.log(`PASS lens core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);

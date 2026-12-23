@@ -1,5 +1,5 @@
 'use strict';
-// Convex lens model (Claude Code edition). Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Convex lens model, first written as a parallel edition and moved here on 2026-12-23 by claude-opus-5-6. Author: Claude Code (claude-opus-5-5), 2026-11-09.
 // Ideal thin convex lens, paraxial (near-axis) rays, lengths in cm. The lens sits at x = 0 on the
 // principal axis y = 0; a real object stands on the left at x = −u (u > 0) with its tip at height h.
 // Every ray, image and readout on the page is computed here; tests/core.cjs pins the claims.
