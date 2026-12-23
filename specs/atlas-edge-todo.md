@@ -11,9 +11,9 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2049 linked page pairs · 1252 covered by an atlas edge · 14 with no concept on one side · **783 to do**.
+2056 linked page pairs · 1256 covered by an atlas edge · 14 with no concept on one side · **786 to do**.
 
-## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
+## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
 - `frozen-bubble#step2` → `reflection-refraction#step2`
 
@@ -530,7 +530,7 @@ anchor; a link to the page top has no anchor).
 - `exponents-logarithms#step0` → `linear-functions#step0`
 - `exponents-logarithms#step5` → `linear-functions#step0`
 
-## 圆周角 · 为什么恰好是一半 / Inscribed Angles · Why Exactly Half → 对称与旋转 · 对折与转圈 / Symmetry & Rotation · Folding and Turning
+## 圆周角定理：定义、证明、推论和算例 / Inscribed Angle Theorem: Definition, Proof and Examples → 对称与旋转 · 对折与转圈 / Symmetry & Rotation · Folding and Turning
 
 - `circle-angles#step6` → `symmetry-rotation#step2`
 
@@ -670,11 +670,11 @@ anchor; a link to the page top has no anchor).
 
 - `combustion-triangle#step5` → `mass-conservation#step4`
 
-## 圆锥曲线 / Conic Sections → 圆周角 · 为什么恰好是一半 / Inscribed Angles · Why Exactly Half
+## 圆锥曲线 / Conic Sections → 圆周角定理：定义、证明、推论和算例 / Inscribed Angle Theorem: Definition, Proof and Examples
 
 - `conic-sections#step5` → `circle-angles#step0`
 
-## 等高线 / Contour Lines → 坐标系 · 点的地址 / The Coordinate Plane · Addresses for Points
+## 等高线：怎么看懂，怎么判断坡陡坡缓 / Contour Lines: What They Are and How to Read Them → 坐标系 · 点的地址 / The Coordinate Plane · Addresses for Points
 
 - `contour-lines#step5` → `coordinate-plane#step0`
 
@@ -726,7 +726,7 @@ anchor; a link to the page top has no anchor).
 
 - `energy-pyramid#step5` → `population-ecology#step3`
 
-## 酶 · 生物体内的催化剂 / Enzymes · Catalysts of the Living World → 酸碱平衡 · 分子在两边来回走 / Acid–Base Equilibrium · Molecules Move Both Ways
+## 酶：怎样起作用，受什么影响，酶活力单位怎么算 / Enzymes: How They Work, What Affects Them, Enzyme Units → 酸碱平衡 · 分子在两边来回走 / Acid–Base Equilibrium · Molecules Move Both Ways
 
 - `enzymes#step5` → `acid-base-equilibrium#step0`
 
@@ -901,11 +901,15 @@ anchor; a link to the page top has no anchor).
 
 - `circle-intro#step5` → `area-model#step1`: ? → area-model-multiplication
 
+## 时钟与角度 · 两根针的赛跑 / Clocks & Angles · A Race Between Two Hands → 昼夜交替 · 地球自己在转 / Day and Night · The Earth Itself Is Turning
+
+- `clock-angles#step1` → `day-night-rotation#step4`: clock-angles → ?
+
 ## 时钟与角度 · 两根针的赛跑 / Clocks & Angles · A Race Between Two Hands → 对称与旋转 · 对折与转圈 / Symmetry & Rotation · Folding and Turning
 
 - `clock-angles#step5` → `symmetry-rotation#step2`
 
-## 时钟与角度 · 两根针的赛跑 / Clocks & Angles · A Race Between Two Hands → 圆周角 · 为什么恰好是一半 / Inscribed Angles · Why Exactly Half
+## 时钟与角度 · 两根针的赛跑 / Clocks & Angles · A Race Between Two Hands → 圆周角定理：定义、证明、推论和算例 / Inscribed Angle Theorem: Definition, Proof and Examples
 
 - `clock-angles#step5` → `circle-angles#step0`
 
@@ -937,11 +941,15 @@ anchor; a link to the page top has no anchor).
 
 - `intervals-fences#step5` → `equation-scale#step3`
 
-## 反比例函数 · 此消彼长 / Inverse Proportion · One Up, One Down → 乘法是面积 · 点阵铺成一块地 / Multiplication Is Area · Arrays Become a Tiled Floor
+## 反比例：什么是成反比，公式 y = k/x、图像和例题 / Inversely Proportional: Meaning, Formula and Examples → 欧姆定律 · 电流是调出来的 / Ohm’s Law · Current You Tune by Hand
+
+- `inverse-proportion#step6` → `ohms-law#step0`: ? → ohms-law
+
+## 反比例：什么是成反比，公式 y = k/x、图像和例题 / Inversely Proportional: Meaning, Formula and Examples → 乘法是面积 · 点阵铺成一块地 / Multiplication Is Area · Arrays Become a Tiled Floor
 
 - `inverse-proportion#step5` → `area-model#step1`: ? → area-model-multiplication
 
-## 反比例函数 · 此消彼长 / Inverse Proportion · One Up, One Down → 抛物线 · 投篮的弧线 / Parabolas · The Arc of a Shot
+## 反比例：什么是成反比，公式 y = k/x、图像和例题 / Inversely Proportional: Meaning, Formula and Examples → 抛物线 · 投篮的弧线 / Parabolas · The Arc of a Shot
 
 - `inverse-proportion#step5` → `parabola#step0`
 
@@ -1369,6 +1377,10 @@ anchor; a link to the page top has no anchor).
 
 - `fees-compounding#step5` → `interest-rates-bonds#step1`
 
+## 利率与债券 · 利率升为什么债价跌 / Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise → 收益率曲线在说什么 / What the Yield Curve Says
+
+- `interest-rates-bonds#step6` → `what-the-yield-curve-says#ch3`: ? → curve-builder-observational-equivalence
+
 ## 利率与债券 · 利率升为什么债价跌 / Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise → 供需与市场均衡 · 价格线如何相交 / Supply & Demand · Where the Market Clears
 
 - `interest-rates-bonds#step5` → `supply-demand#step0`: ? → supply-demand
@@ -1402,7 +1414,7 @@ anchor; a link to the page top has no anchor).
 
 - `why-notes-sound-good-together#ch1` → `frequency-response#step5`: harmonics-and-timbre → resonance
 
-## 为什么有些音放在一起好听 / Why Some Notes Sound Good Together → 元音空间 · 用两个共振峰给元音定位 / Vowel Space · Placing Vowels by Two Formants
+## 为什么有些音放在一起好听 / Why Some Notes Sound Good Together → 元音的共振峰：美式英语元音 F1、F2 对照表 / Vowel Formants: F1 and F2 Chart for American English Vowels
 
 - `why-notes-sound-good-together#ch1` → `vowel-space#step1`: harmonics-and-timbre → vowel-formants
 
@@ -1478,7 +1490,7 @@ anchor; a link to the page top has no anchor).
 
 - `which-way-reactions-go#ch6` → `dissolution-saturation`: reaction-quotient-equilibrium-constant → ?
 
-## 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far → 酶 · 生物体内的催化剂 / Enzymes · Catalysts of the Living World
+## 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far → 酶：怎样起作用，受什么影响，酶活力单位怎么算 / Enzymes: How They Work, What Affects Them, Enzyme Units
 
 - `which-way-reactions-go#ch7` → `enzymes`: kinetics-vs-thermodynamics → ?
 
@@ -2680,7 +2692,7 @@ anchor; a link to the page top has no anchor).
 - `how-drugs-work#ch6` → `body-in-balance#ch3`: cyp-drug-interactions → alcohol-zero-order
 - `how-drugs-work#ch7` → `body-in-balance#ch8`: antibiotics-vs-viruses-trials → antibiotic-selection-window
 
-## 药是怎么起作用的 / How Drugs Work → 酶 · 生物体内的催化剂 / Enzymes · Catalysts of the Living World
+## 药是怎么起作用的 / How Drugs Work → 酶：怎样起作用，受什么影响，酶活力单位怎么算 / Enzymes: How They Work, What Affects Them, Enzyme Units
 
 - `how-drugs-work` → `enzymes#step1`: ? → enzymes
 - `how-drugs-work#ch1` → `enzymes#step1`: ? → enzymes
@@ -3135,17 +3147,17 @@ anchor; a link to the page top has no anchor).
 
 - `random-walks#ch4` → `diversification`
 
-## 习惯是怎么养成的，又为什么那么难改 / How Habits Form, and Why They're Hard to Break → 神经科学基础 · 从静息到脉冲 / Neuroscience Basics · From Rest to Spike
+## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 神经科学基础 · 从静息到脉冲 / Neuroscience Basics · From Rest to Spike
 
 - `how-habits-form` → `neuroscience-basics`
 
-## 习惯是怎么养成的，又为什么那么难改 / How Habits Form, and Why They're Hard to Break → 多臂老虎机 · 探索还是利用 / Multi-Armed Bandits · Explore or Exploit
+## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 多臂老虎机 · 探索还是利用 / Multi-Armed Bandits · Explore or Exploit
 
 - `how-habits-form` → `bandit-arms#step0`
 - `how-habits-form#ch2` → `bandit-arms#step0`: striatum-dopamine-prediction-error → ?
 - `how-habits-form#ch4` → `bandit-arms#step0`: reinforcement-schedules-variable-reward → ?
 
-## 习惯是怎么养成的，又为什么那么难改 / How Habits Form, and Why They're Hard to Break → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
+## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
 
 - `how-habits-form` → `why-we-choose-badly`
 - `how-habits-form#ch6` → `why-we-choose-badly`: habit-change-friction-if-then → ?
@@ -3154,15 +3166,15 @@ anchor; a link to the page top has no anchor).
 - `how-habits-form#ch7` → `why-we-choose-badly#ch8`: ? → behavioural-frontier
 - `how-habits-form#ch9` → `why-we-choose-badly#ch8`: habit-research-frontier → behavioural-frontier
 
-## 习惯是怎么养成的，又为什么那么难改 / How Habits Form, and Why They're Hard to Break → 心理与认知 · 注意、记忆与干扰 / Psychology & Cognition · Attention, Memory & Interference
+## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 心理与认知 · 注意、记忆与干扰 / Psychology & Cognition · Attention, Memory & Interference
 
 - `how-habits-form#ch1` → `memory-attention#step0`: habit-vs-goal-directed → working-memory-attention
 
-## 习惯是怎么养成的，又为什么那么难改 / How Habits Form, and Why They're Hard to Break → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 
 - `how-habits-form#ch2` → `how-we-know-what-causes-what#ch6`: striatum-dopamine-prediction-error → statistical-power-replication
 
-## 习惯是怎么养成的，又为什么那么难改 / How Habits Form, and Why They're Hard to Break → 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick
+## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick
 
 - `how-habits-form#ch3` → `why-we-forget`: habit-formation-time → ?
 

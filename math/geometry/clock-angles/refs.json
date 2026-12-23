@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "clock-angles",
- "refs": [],
+ "refs": [
+  {
+   "from": "s1x",
+   "to": "day-night-rotation",
+   "anchor": "step4"
+  }
+ ],
  "backlinks": [],
  "related": [],
  "bindings": []

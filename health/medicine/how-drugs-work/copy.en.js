@@ -360,7 +360,7 @@ window.ESSAY_COPY.en = {
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../../body/how-the-immune-system-decides/\">How the Immune System Works: Telling Friend from Foe</a>: <a href=\"../../body/how-the-immune-system-decides/#ch7\">its chapter 7</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/enzymes/\">Enzymes · Catalysts of the Living World</a>",
+  "site.rel.1": "<a href=\"../../../variants/claude-code/enzymes/\">Enzymes: How They Work, What Affects Them, Enzyme Units</a>",
   "site.rel.2": "<a href=\"../../../biology/body/body-in-balance/\">How the Body Keeps Things Steady</a>",
   "site.rel.3": "<a href=\"../../../biology/body/how-vaccines-work/\">How Vaccines Protect You and the People Around You</a>",
   "site.rel.4": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>"

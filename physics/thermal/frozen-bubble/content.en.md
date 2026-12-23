@@ -3,6 +3,7 @@ lang: en
 ---
 
 ::: strings
+docTitle: "How to Make Frozen Soap Bubbles, and Why They Freeze"
 back: ← Physics & Circuits · Knowledge Index
 eyebrow: ONE THIN FILM, MANY CRYSTALS
 title: Frozen Soap Bubbles
@@ -160,3 +161,27 @@ linkStates: Phase changes: how particle arrangement changes →
 linkInterference: Interference: how path difference reinforces or cancels →
 linkRefraction: Reflection & refraction: light at an interface →
 :::
+
+## How do you make frozen soap bubbles? {#step3 h2=s3title}
+
+::: strings
+nav3: 04 Make your own
+:::
+
+You need air well below freezing, no wind, and something icy for the bubble to rest on. Freezing starts where the film touches ice and spreads from there. The recipe and temperatures below come from the study described in step 2; this site has not tried the steps itself. {#s3a .explain}
+
+::: html step3-1
+mk1: "<b>Mix.</b> By volume, about 79% water, 20% glycerol and 1% dish soap: for example 160 mL water, 40 mL glycerol and 2 mL dish soap. Stir gently, so that it does not foam."
+mk2: "<b>Chill it.</b> Leave the mixture in the fridge, so the bubble starts out cold."
+mk3: "<b>Wait for the cold.</b> This mixture freezes at about −6.5 °C, so the air has to be colder than that. The study used about −18 °C, which is also a usual setting for a home freezer."
+mk4: "<b>Blow slowly through a straw</b> onto packed snow or an icy plate, so that the bubble sits on the ice and stays there."
+mk5: "<b>Watch the base.</b> Ice grows up from the contact point, and loose crystals may drift over the film. A light behind the bubble makes the branches easier to see."
+:::
+
+Why did my bubble burst before it froze? {#fq1 .sub tag=h3 i18n=text}
+
+The film drains and evaporates while it cools, and wind or a dry surface can break it. Try a colder, calmer moment, a smaller bubble and a surface that is already icy. {#fa1 .explain}
+
+Can it freeze only halfway? {#fq2 .sub tag=h3 i18n=text}
+
+Yes. That is case B in step 2: with warm air around a cold base, the freezing front slows down and can stop partway up. {#fa2 .explain}

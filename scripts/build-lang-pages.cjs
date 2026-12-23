@@ -294,6 +294,9 @@ function finish(html, lang, route, canonicalPair) {
   });
   // The GA tag was injected before this step with the page's root path: the English page reports its own URL.
   if (lang === 'en') html = html.replace(/(<script\b[^>]*\bsrc="\/google-analytics\.js[^"]*"[^>]*\bdata-page=")(\/[^"]*")/g, (m, a, b) => a + '/' + EN_DIR + b);
+  // Root-absolute links to the home page ("back to the index" on some lessons) would drop an English reader on the
+  // Chinese home. A link that names its language (hreflang) is a language switch and stays as it is.
+  if (lang === 'en') html = html.replace(/<a\b[^>]*>/gi, tag => /\bhreflang=/i.test(tag) ? tag : tag.replace(/(\shref=(["']))\/(?=[#?"'])/i, '$1/' + EN_DIR + '/'));
   const head = html.match(/<head\b[^>]*>/i);
   if (!head) throw new Error('No <head>: ' + route);
   html = html.replace(head[0], () => head[0] + '\n' + headBlock(lang, route, canonicalPair));

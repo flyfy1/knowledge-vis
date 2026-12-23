@@ -1,7 +1,18 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "circle-angles",
- "refs": [],
+ "refs": [
+  {
+   "from": "fa1",
+   "to": "circle-intro",
+   "anchor": "step1"
+  },
+  {
+   "from": "fa4",
+   "to": "pythagoras",
+   "anchor": "step4"
+  }
+ ],
  "backlinks": [
   {
    "from": "circle-intro",

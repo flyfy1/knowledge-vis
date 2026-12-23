@@ -172,6 +172,27 @@ s4reset: Back to before
 
 Takeaway: molecules change, the atom ledger does not. Holds in this ideal case: start with 4 methane molecules, enough oxygen, no incomplete burning. {#s4result .readout i18n=text}
 
+How do you read atoms and molecules in a chemical equation? {#s4h .sub tag=h3 i18n=text}
+
+In a **chemical equation**, the large number in front of a formula counts molecules, and the small number inside it counts atoms in one molecule. With no number, the count is 1. So 2 O₂ means two molecules of two oxygen atoms each, 4 oxygen atoms in all. Count both sides of CH₄ + 2 O₂ → CO₂ + 2 H₂O: {#s4a .explain}
+
+::: html step4-2
+ceH1: "Element"
+ceH2: "Left: CH₄ + 2 O₂"
+ceH3: "Right: CO₂ + 2 H₂O"
+ce1: "Carbon"
+ce1a: "1"
+ce1b: "1"
+ce2: "Hydrogen"
+ce2a: "4"
+ce2b: "2 × 2 = 4"
+ce3: "Oxygen"
+ce3a: "2 × 2 = 4"
+ce3b: "2 + 2 × 1 = 4"
+:::
+
+Three molecules go in and three come out here, but that is a coincidence: in 2 H₂ + O₂ → 2 H₂O, three become two. Only the atoms have to match. {#s4b .explain}
+
 ::: strings
 s4e2: Reactions done
 s4ro: After {e} reactions: CH₄ {a}, O₂ {b}, CO₂ {c}, H₂O {d}; atom totals C {tc}, H {th}, O {to} (before: C {c0}, H {h0}, O {o0}).

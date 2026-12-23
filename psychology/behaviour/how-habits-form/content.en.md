@@ -1,7 +1,7 @@
 ---
 lang: en
-title: How Habits Form, and Why They're Hard to Break · A Hands-on Essay
-desc: You walk in and reach for your phone, sit down and reach for a snack, and two weeks after a resolution you are back where you started. This essay starts from how psychology defines a habit: an automatic response triggered by a setting, run by a different system from "what I want". Then what the striatum and dopamine do, how many days a habit really takes, why unpredictable rewards stick hardest, why a change of setting is the easiest time to change, and how much friction and if-then plans help; then which popular claims fail, how habits work in health and in children's routines, and the research frontier. Six hands-on models.
+title: Habit Formation: How Habits Form, and How Long It Takes
+desc: Habit formation means repeating an action in one setting until the setting triggers it. How many days it takes, what the brain does, and how to break a habit.
 ---
 
 ::: strings
@@ -17,7 +17,7 @@ u.x: {v} times
 na: —
 :::
 
-# How Habits Form, and Why They're Hard to Break {#hero}
+# Habit Formation: How Habits Form, and How Long It Takes {#hero}
 
 ::: strings
 kicker: Psychology & Cognition · Behaviour · A long essay you can play with
@@ -25,11 +25,13 @@ kicker: Psychology & Cognition · Behaviour · A long essay you can play with
 
 You meant to change it, so why did your hand move first?<br>How does a habit grow, and how do you take one apart? {.sub}
 
+**Habit formation** is what happens when you repeat an action in the same setting until the setting itself sets the action off. There is no fixed number of days. In the best-known study the median was 66 days, and people ranged from 18 to an estimated 254. Changing a habit works the same way in reverse: remove or change the cue, make the action harder, or tie a new action to the same cue. {#hero.def .lead}
+
 You come home from work and, before your shoes are off, your hand is already in your pocket for the phone. You sit on the sofa and your hand finds the snacks on the coffee table. The New Year's plan is, within a few weeks, mostly back where it started. **If behaviour were simply "doing what you want", then when your mind changed, your behaviour would change with it. Very often the mind changes and the behaviour does not. And on the other side, some things you have done for a few months you now do without thinking. What happens in between?** Chapter 1 explains what psychologists mean by a habit, and how it differs from acting for a goal. Chapter 2 looks at the brain's side of it: the striatum and dopamine, and the things they are often said to do but do not. Chapter 3 works out how many days a habit takes. Chapter 4 explains why unpredictable rewards stick hardest. Chapter 5 is about context: why a change of setting is when a habit loosens most. Chapter 6 is about change: friction, substitution and if-then plans. Chapter 7 asks which popular claims hold up. Chapter 8 covers exercise, eating, sleep and children's routines. Chapter 9 is the frontier, and Chapter 10 wraps up. {.lead}
 
 This essay was written by AI, from its own knowledge, under an "output first" brief: the sources were not re-opened one by one; they are listed at the end, and for exact figures the original papers are the authority. Each model is a scaled-down toy: the numbers come from code on the page, and each chapter's last paragraph says what the model leaves out. It helps to know a little probability. How neurons fire is in [[neuroscience-basics]]; the basic idea of reinforcement learning is in [[bandit-arms#step0|the bandit lesson]]; defaults, present bias and the failed replications of "ego depletion" are covered in [[why-we-choose-badly]] and are only linked here, not re-taught. This is not medical advice. {.note}
 
-## A habit is not "wanting to", it is "being triggered" {#ch1}
+## What is a habit? Not "wanting to", but "being triggered" {#ch1}
 
 ::: strings
 toc: What a habit is
@@ -106,7 +108,7 @@ This also explains why habits are mostly a good thing. A practised driver does n
 
 The model's "training presses", "weight" and "press rate" are toy units, and its parameters were chosen, not fitted to any experiment. It has one action and one reward, and no reward at all during the test. When real animals choose between several actions and several rewards, habits form more slowly, and sometimes not at all; and in people, "overtraining makes a habit" has proved hard to reproduce in the lab (Chapter 7). {.take}
 
-## What happens in the brain {#ch2}
+## What happens in the brain when a habit forms? {#ch2}
 
 ::: strings
 toc: What happens in the brain
@@ -165,7 +167,7 @@ Several popular claims need unpacking. **"Dopamine is the pleasure chemical."** 
 
 The model is the textbook "tapped delay line" version of temporal-difference learning: each slot of time after the light is a separate state, and timing is exact. That makes the error creep forward through the middle slots, one at a time, while real dopamine recordings generally do not show such a creeping bump; this is a known flaw of this version, which more elaborate versions (with fuzzy time representations) remove. The model has no distinction between "wanting" and "liking", and no choice of action: it learns only "what this moment is worth". {.take}
 
-## How many days does a habit take? {#ch3}
+## How long does it take to form a habit? {#ch3}
 
 ::: strings
 toc: How many days
@@ -335,7 +337,7 @@ One practical meaning for changing habits, then: the first few weeks after a big
 
 The model squeezes "setting" into a single number m and treats habit and intention as two routes that do not affect each other; real settings have many parts (place, time, people, mood), and changing some of them may loosen a habit only partly. In the model the new place gains cue strength only by "doing it there", the old link does not fade, and the habit strength h stays the same before and after the move. The parameters were chosen, and the curve's speed is borrowed from the median in Chapter 3. {.take}
 
-## How to change: friction, substitution and if-then plans {#ch6}
+## How do you break a habit? Friction, substitution and if-then plans {#ch6}
 
 ::: strings
 toc: Friction, substitution, if-then

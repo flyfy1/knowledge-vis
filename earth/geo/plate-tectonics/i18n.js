@@ -178,7 +178,7 @@
     volcano: "Volcanic activity",
     relUnit: "relative value",
     s2h: "These are relative teaching quantities: the model puts “speed × time” and “heat → deformability” on one ledger to expose causal direction, not make a real forecast.",
-    s4t: "What makes the plates move, and how far do they get?",
+    s4t: "What causes the movement of tectonic plates, and how far do they get?",
     nav4: "Causes & speed",
     s4k: "Causes and a worked example",
     s4a: "The energy comes from heat inside the Earth, some left over from its formation and some released by radioactive decay. The mantle loses that heat by slow convection of solid rock, and the plates are the cold top layer of that circulation.",

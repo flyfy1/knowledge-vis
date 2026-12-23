@@ -37,3 +37,7 @@ Canvas drawings are schematic. Values in step 2 are relative teaching quantities
 - Deepest earthquakes: 700 km is right. The USGS says earthquakes occur from the surface to about 700 km (usgs.gov FAQ "At what depth do earthquakes occur?"), and its catalogue lists M 5.5 to 6.1 events at 688 to 700 km near Fiji (1985, 2002, 2007). 670 km is too shallow.
 - Fixed: the arc-to-trench distances were stated as facts; they are a straight-line estimate, and real slabs steepen with depth. The last question repeated two rows of the step 1 table. The Chinese stripe readout mixed "Myr" into a Chinese sentence.
 - Recomputed: 39 km and 16 km stripe distances, 100 and 173 km, 100 years.
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Search Console, 2026-12-10 to 12-22: "tectonic plates movement" 57 impressions, average position 8.8. The heading of the causes section now names the movement of tectonic plates; nothing else changed.

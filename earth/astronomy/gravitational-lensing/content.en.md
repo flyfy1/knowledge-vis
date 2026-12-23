@@ -100,6 +100,7 @@ axAmp: total magnification A
 s3ro: u₀ = {u0}: peak magnification A = {peak}; at t = {t} tE: u = {u}, A = {A}.
 lblSourceExt: source
 kRingLike: "a closed ring (the source covers the axis)"
+kTouch: "two crescents that meet at their tips (the edge of the source is exactly on the axis)"
 kArc: a stretched arc
 kTwo: two separate images
 s4ro: β = {b}, source radius ρ = {r}: {kind}.

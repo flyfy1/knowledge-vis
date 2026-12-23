@@ -52,7 +52,7 @@ function pushResponse(sim,control,window=C.pushWindow){
 }
 function windowedRates(sim,n=C.rateWindow){const out=[];let sf=0,sr=0;sim.rates.forEach((x,i)=>{sf+=x.f;sr+=x.r;if(i>=n){sf-=sim.rates[i-n].f;sr-=sim.rates[i-n].r;}const k=Math.min(n,i+1);out.push({f:sf/k,r:sr/k});});return out;}
 function formatPct(x){return (x*100).toFixed(1)+'%';}
-function fitCanvas(canvas){const dpr=Math.min(3,window.devicePixelRatio||1),w=Math.max(1,canvas.clientWidth),h=Number(canvas.getAttribute('height')||300);canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);const ctx=canvas.getContext('2d');ctx.setTransform(dpr,0,0,dpr,0,0);return {ctx,w,h};}
+function fitCanvas(canvas){const dpr=Math.min(3,window.devicePixelRatio||1),w=Math.max(1,canvas.clientWidth),h=Number((canvas.dataset.cssH || (canvas.dataset.cssH = canvas.getAttribute('height') || ''))||300);canvas.style.height=h+'px';canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);const ctx=canvas.getContext('2d');ctx.setTransform(dpr,0,0,dpr,0,0);return {ctx,w,h};}
 // Legend laid out by measured text width (works for both languages).
 function legend(ctx,items,x,y){ctx.font='12px system-ui';items.forEach(it=>{ctx.fillStyle=it.color;ctx.fillRect(x,y-8,8,8);ctx.fillStyle='#9cabbc';ctx.fillText(it.label,x+12,y);x+=12+ctx.measureText(it.label).width+16;});}
 // Line chart. series: [{values,color,dash}], upto: last frame drawn (growing curve), marks: vertical frame markers.
@@ -75,7 +75,7 @@ function drawCounts(sim,canvas,opts={}){
 function drawParticles(sim,canvas,frame){
   const {ctx,w,h}=fitCanvas(canvas);ctx.clearRect(0,0,w,h);ctx.fillStyle='#111a25';ctx.fillRect(0,0,w,h);
   const fi=Math.min(frame,sim.counts.length-1),c=sim.counts[fi],state=sim.states[fi],flipped=new Set(sim.flips[fi]),total=state.length;
-  const cols=Math.max(8,Math.floor(Math.sqrt(total*w/Math.max(h,1)))),rows=Math.ceil(total/cols),gap=Math.min(28,(w-30)/cols),gy=Math.min(28,(h-36)/rows),radius=Math.max(4,Math.min(8,gap*.28));
+  const cols=Math.max(8,Math.floor(Math.sqrt(total*w/Math.max(h,1)))),rows=Math.ceil(total/cols),gap=Math.min(28,(w-30)/cols),gy=Math.min(28,(h-(w<380?76:58))/Math.max(1,rows-1)),radius=Math.max(4,Math.min(8,gap*.28));
   for(let i=0;i<total;i++){const x=15+(i%cols)*gap,y=24+Math.floor(i/cols)*gy;ctx.fillStyle=state[i]?'#ffb454':'#67d7f9';ctx.beginPath();ctx.arc(x,y,radius,0,Math.PI*2);ctx.fill();if(flipped.has(i)){ctx.strokeStyle='#fff';ctx.lineWidth=2;ctx.beginPath();ctx.arc(x,y,radius+3,0,Math.PI*2);ctx.stroke();}}
   ctx.fillStyle='#9cabbc';ctx.font='12px system-ui';ctx.fillText(`${t('countA')}: ${c.a}   ${t('countB')}: ${c.b}   ${t('convertedNow')}: ${flipped.size}   ${t('currentFrame')}: ${fi}`,12,h-10);return c;
 }

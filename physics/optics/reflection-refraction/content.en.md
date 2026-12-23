@@ -218,7 +218,7 @@ A pool, a block of glass and the speed of light {#s5h3 .sub tag=h3 i18n=text}
 ::: html step5-3
 ex6: "Seen from straight above, a pool 1.2 m deep looks about 1.2/1.33 ≈ <b>0.90 m</b> deep."
 ex7: "Light inside glass with n = 1.5 is totally reflected at an air surface beyond arcsin(1/1.5) ≈ <b>41.8°</b>. For water the limit is 48.8°."
-ex8: "In water, light travels at c/n ≈ 300,000/1.33 ≈ <b>225,000 km/s</b>."
+ex8: "In water, light travels at c/n ≈ 299,800/1.33 ≈ <b>225,000 km/s</b>."
 :::
 
 ## Common questions about reflection and refraction {#step6 h2=s6t}

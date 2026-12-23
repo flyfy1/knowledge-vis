@@ -357,6 +357,7 @@ function buildLesson(dir, opts = {}) {
     return open + parts.slice(0, pre).join('') + h2 + parts.slice(pre).join('') + close;
   }
   const steps = C.zh.skel.steps;
+  for (const k of ['open', 'close']) if (Array.isArray((legacy.section || {})[k]) && legacy.section[k].length !== steps.length) errors.push(`page.json legacyLayout.section.${k} has ${legacy.section[k].length} entries for ${steps.length} steps`);
   const gaps = legacy.mainGaps || ['\n', ...steps.slice(1).map(() => '\n\n'), '\n'];
   if (gaps.length !== steps.length + 1) errors.push(`page.json legacyLayout.mainGaps has ${gaps.length} entries for ${steps.length} steps (one before each step and one after the last)`);
   const stepsHtml = steps.map((st, i) => (gaps[i] || '') + stepHtml(st, i)).join('') + (gaps[steps.length] || '');

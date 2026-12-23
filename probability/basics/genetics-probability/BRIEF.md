@@ -27,3 +27,7 @@
 - `node tests/core.cjs`
 - `node --check app.js`
 - 手工重点：`Aa × Aa` 得到 1:2:1 / 3:1；`r=50%` 得到 9:3:3:1；显性证据 + Aa 得到 2/3；三题可完成。
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Search Console, 2026-12-10 to 12-22: 78 impressions over the "gamete" queries, average position 40.6. Step 0 now says how to list the gametes of a genotype, with four examples (2, 4, 4 and 8 kinds).

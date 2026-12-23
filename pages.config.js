@@ -376,8 +376,8 @@ window.knowledgeEditionPath = function (page, edition) {
 window.KNOWLEDGE_PAGES = [
   {
     slug: "frozen-bubble",
-    title: { zh: "冰冻肥皂泡 · 水膜里的结晶", en: "Frozen Soap Bubbles · Ice in a Thin Film" },
-    desc: { zh: "亲手放入冰核，对比枝状生长、潜热驱动的流动与两种环境的冻结趋势，分清薄膜和冰晶的颜色。", en: "Seed a crystal, compare branching growth and heat-driven transport in two environments, and separate film color from ice optics." },
+    title: { zh: "冰冻泡泡怎么做，为什么会结出冰花", en: "How to Make Frozen Soap Bubbles, and Why They Freeze" },
+    desc: { zh: "做冰冻泡泡，要远低于 −6.5°C 的静止空气、结冰的接触面，以及水、甘油和洗洁精的配方。照步骤动手，再看冰晶为什么会沿着膜漂动。", en: "Frozen soap bubbles need still air well below −6.5 °C, an icy surface and a water, glycerol and soap mix. Follow the steps, then see why the crystals drift." },
     tags: [{ zh: "相变", en: "Phase Change" }, { zh: "表面张力", en: "Surface Tension" }],
     category: "physics", subtopic: "thermal", stage: "junior", status: "live", path: "physics/thermal/frozen-bubble/", created: "2026-10-26",
     editions: { "claude-code": "variants/claude-code/frozen-bubble/" }
@@ -964,8 +964,8 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "circle-angles",
-    title: { zh: "圆周角 · 为什么恰好是一半", en: "Inscribed Angles · Why Exactly Half" },
-    desc: { zh: "圆上一点看一条弧，张角永远是圆心看它的恰好一半——拖着点满圆跑都变不了。连一条半径，两个等腰三角形把这一半算得明明白白；弧过半圈，张角正好是直角。", en: "From any point on the circle, an arc subtends exactly half the angle it subtends at the centre — drag the point all the way round and it never changes. One extra radius splits the proof into two isosceles triangles; and once the arc passes a semicircle, the angle is exactly a right angle." },
+    title: { zh: "圆周角定理：定义、证明、推论和算例", en: "Inscribed Angle Theorem: Definition, Proof and Examples" },
+    desc: { zh: "圆周角的顶点在圆上，等于同弧所对圆心角的一半。一张表看清四种情形，拖动图形跟着证明走一遍，再做三道算例，看清直径、内接四边形和弦切角。", en: "An inscribed angle has its vertex on the circle and is half the central angle on the same arc. Drag the points, follow the proof, work through three examples." },
     tags: [{ zh: "圆周角", en: "Inscribed Angle" }, { zh: "圆心角", en: "Central Angle" }, { zh: "等腰三角形证明", en: "Isosceles Proof" }],
     category: "math", subtopic: "geometry", stage: "junior", status: "live", path: "math/geometry/circle-angles/", created: "2026-10-20",
     editions: { "claude-code": "variants/claude-code/circle-angles/" }
@@ -1241,8 +1241,8 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "vowel-space",
-    title: { zh: "元音空间 · 用两个共振峰给元音定位", en: "Vowel Space · Placing Vowels by Two Formants" },
-    desc: { zh: "用 Peterson 与 Barney 1952 年的元音测量，看基频和共振峰的分工、10 个元音在 F1–F2 平面上的位置，以及为什么要先按说话人整体缩放才能认对。", en: "Using Peterson and Barney's 1952 vowel measurements, separate pitch from formants, place ten vowels on the F1–F2 plane, and see why rescaling by speaker comes before recognition." },
+    title: { zh: "元音的共振峰：美式英语元音 F1、F2 对照表", en: "Vowel Formants: F1 and F2 Chart for American English Vowels" },
+    desc: { zh: "共振峰是声道放大的频率，F1 和 F2 基本决定听到的是哪个元音。查男声、女声、童声十个美式英语元音的 F1、F2 对照表，再在图上看它们怎样分布。", en: "Formants are the frequencies the vocal tract boosts. See F1 and F2 for ten American English vowels, for men, women and children, on a chart you can explore." },
     tags: [{ zh: "共振峰", en: "Formants" }, { zh: "元音", en: "Vowels" }, { zh: "说话人归一化", en: "Speaker Normalisation" }],
     category: "language", subtopic: "phonology", stage: "senior", status: "live", path: "language/phonology/vowel-space/", created: "2026-11-08"
   },
@@ -1461,8 +1461,8 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "contour-lines",
-    title: { zh: "等高线", en: "Contour Lines" },
-    desc: { zh: "地图上那些一圈圈的曲线，是把山体按相同高度一层层切开、再从正上方看下去的样子——圈越密的地方越陡。", en: "The rings on a map come from slicing a hill at equal heights and looking straight down: where the rings crowd together, the ground is steep." },
+    title: { zh: "等高线：怎么看懂，怎么判断坡陡坡缓", en: "Contour Lines: What They Are and How to Read Them" },
+    desc: { zh: "等高线把海拔相同的点连起来。用一张表学会看坡陡坡缓、山谷、山脊、鞍部和陡崖，再算等高距、坡度和海拔，并在虚构的山上动手检验。", en: "A contour line joins points of equal height on a map. Learn to read steep slopes, hills, valleys and ridges, with a table, worked examples and a model." },
     tags: [{ zh: "地球与太空", en: "Earth & Space" }],
     category: "earth", subtopic: "geo", stage: "junior", status: "live", path: "earth/geo/contour-lines/", created: "2026-10-30",
     editions: { "claude-code": "variants/claude-code/contour-lines/" }
@@ -1533,8 +1533,8 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "enzymes",
-    title: { zh: "酶 · 生物体内的催化剂", en: "Enzymes · Catalysts of the Living World" },
-    desc: { zh: "酶用一个形状合适的“口袋”把底物拉到一起，让反应在体温下就能飞快进行：从锁钥配合，到饱和、温度、pH 和抑制剂。", en: "An enzyme pulls substrates together in a pocket of the right shape so reactions run fast at body temperature: from lock-and-key fit to saturation, temperature, pH and inhibitors." },
+    title: { zh: "酶：怎样起作用，受什么影响，酶活力单位怎么算", en: "Enzymes: How They Work, What Affects Them, Enzyme Units" },
+    desc: { zh: "酶怎样起作用，底物浓度、温度、pH 和抑制剂怎样改变它的速率；再讲酶活力单位 U 的定义，并用一道算例算出 U/mL 和比活力 U/mg。", en: "How enzymes work and what changes their speed: substrate, temperature, pH and inhibitors. Also what an enzyme unit (U) is, with a worked U/mL and U/mg example." },
     tags: [{ zh: "生物", en: "Biology" }],
     category: "biology", subtopic: "cells", stage: "senior", status: "live", path: "biology/cells/enzymes/", created: "2026-10-30",
     editions: { "claude-code": "variants/claude-code/enzymes/" }
@@ -1787,8 +1787,8 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "inverse-proportion",
-    title: { zh: "反比例函数 · 此消彼长", en: "Inverse Proportion · One Up, One Down" },
-    desc: { zh: "长方形面积不变，长越长宽越矮；乘积不变的两个量，图像是一条永远碰不到坐标轴的双曲线。", en: "A rectangle of fixed area gets shorter as it gets longer; two quantities with a constant product graph as a hyperbola that never touches the axes." },
+    title: { zh: "反比例：什么是成反比，公式 y = k/x、图像和例题", en: "Inversely Proportional: Meaning, Formula and Examples" },
+    desc: { zh: "两个量的乘积不变就是成反比例：y = k/x，x 变成 2 倍，y 就变成一半。用一张表和正比例对照，再拖动图像、做两道例题，学会判断什么是反比例，什么不是。", en: "Inversely proportional means the product stays constant: y = k/x, so when x doubles, y halves. Compare it with direct proportion and work through examples." },
     tags: [{ zh: "数学基础", en: "Mathematical Foundations" }],
     category: "math", subtopic: "algebra", stage: "junior", status: "live", path: "math/algebra/inverse-proportion/", created: "2026-10-30",
     editions: { "claude-code": "variants/claude-code/inverse-proportion/" }
@@ -2974,8 +2974,8 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "how-habits-form",
-    title: { zh: "习惯是怎么养成的，又为什么那么难改", en: "How Habits Form, and Why They're Hard to Break" },
-    desc: { zh: "一进门就摸手机，一坐下就想吃零食，下定决心的事过两周又回到老样子。这篇从心理学对习惯的定义讲起：习惯是情境触发的自动反应，和“想要什么”是两套系统；再看大脑里纹状体和多巴胺做了什么，养成一个习惯到底要多少天，不确定的奖励为什么最黏人，换个环境为什么最容易改，摩擦和“如果—那么”计划有多大用；然后看哪些流行说法站不住，健康和孩子的作息里习惯怎样起作用，以及研究的前沿。六个可以动手的模型。", en: "You walk in and reach for your phone, sit down and reach for a snack, and two weeks after a resolution you are back where you started. This essay starts from how psychology defines a habit: an automatic response triggered by a setting, run by a different system from \"what I want\". Then what the striatum and dopamine do, how many days a habit really takes, why unpredictable rewards stick hardest, why a change of setting is the easiest time to change, and how much friction and if-then plans help; then which popular claims fail, how habits work in health and in children's routines, and the research frontier. Six hands-on models." },
+    title: { zh: "习惯养成：习惯是怎么形成的，要多少天，为什么难改", en: "Habit Formation: How Habits Form, and How Long It Takes" },
+    desc: { zh: "习惯养成（habit formation）是在同一情境里反复做一件事，直到情境本身就能引出动作。本文讲清要多少天、大脑里发生了什么、为什么难改，以及怎样改掉一个习惯，附六个可以动手的模型。", en: "Habit formation means repeating an action in one setting until the setting triggers it. How many days it takes, what the brain does, and how to break a habit." },
     tags: [{ zh: "习惯", en: "Habits" }, { zh: "行为改变", en: "Behaviour Change" }, { zh: "学习心理学", en: "Psychology of Learning" }, { zh: "长文", en: "Long-form Essay" }],
     category: "psychology", subtopic: "behaviour", stage: "senior", status: "live", path: "psychology/behaviour/how-habits-form/", created: "2026-12-10"
   },

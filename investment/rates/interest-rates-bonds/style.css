@@ -16,3 +16,13 @@ button.active{border-color:var(--selected);background:#4c3423}
 .ctl input[type=text]{background:#101d2a;color:var(--ink);border:1px solid #36536a;border-radius:8px;min-height:44px;padding:6px 10px;width:100%}
 
 .disclaimer{margin:16px 0 0;padding:13px 15px;border-left:3px solid var(--selected);background:#2a1c10;color:#f3d9b8}
+
+/* ---------- table, worked examples, Q&A ---------- */
+.sub{font-size:18px;line-height:1.4;margin:24px 0 8px}
+.cmp{width:100%;border-collapse:collapse;margin:14px 0 18px;font-size:15px}
+.cmp th,.cmp td{border:1px solid var(--border);padding:7px 10px;text-align:left;vertical-align:top}
+.cmp thead th{color:var(--primary)}
+.cmp tbody th{font-weight:600;color:var(--ink)}
+.calc{color:#c9d4e2;font-size:16px;margin:10px 0 18px;padding-left:1.4em}
+.calc li{margin:4px 0}
+@media(max-width:520px){.cmp{font-size:13px;table-layout:fixed;overflow-wrap:break-word}.cmp th,.cmp td{padding:6px 5px}}

@@ -38,3 +38,7 @@ Accepted Codex implementation source: 595ee8e6dc5b07855ce1cba8799eead33b1dd760. 
 Search Console, 2026-12-10 to 12-22: 817 impressions, average position 8.7, no clicks; 711 of them for “wave interference”.
 Title and description use the search term (titleKey is docTitle). Step 0 opens with a definition and a table; steps 6 (worked examples) and 7 (Q&A) are new.
 Numbers recomputed: λ = 0.50 m, 1.25 m = 2.5λ; P (1.5, 1.5) gives Δr 2.622 and 1.119A; six still and five strong points between the sources. Links in: sound-waves#step2.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6; reviewer did not write the page)
+
+Corrected: the example said λ = 2 “at first” although step 1 has no wavelength control; step 0 now says that real water also sways back and forth. Recomputed and unchanged: summary table, 680 Hz example, 1.12A, 6 still and 5 strong points, step 7 answers, link targets. The wavelength label ran through its own ruler and now sits beside it; the text names the two pictures by position (“upper”, “lower”) as they stand on the page.

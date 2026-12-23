@@ -435,6 +435,10 @@ html[data-template="lesson"]:not(:has(link[href*="lesson-shell.css"])) section.s
   .site-search-fab-kbd {
     display: none;
   }
+  /* leave room for the search button at the right edge */
+  .site-chapter-fab {
+    max-width: min(260px, calc(100vw - 136px));
+  }
 }
 
 .site-search-modal {

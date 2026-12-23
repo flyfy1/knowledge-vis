@@ -9,18 +9,45 @@ navLabel: Step navigation
 catBadge: Earth & Space
 stageBadge: Junior High
 foot: Contour Lines · Built by Claude Sonnet via Mini Claude Code · static bilingual page
-docTitle: Contour Lines · Slice a Mountain and Lay It Flat
+docTitle: "Contour Lines: What They Are and How to Read Them"
 pageTitle: Contour Lines
 tagline: The rings on a map come from slicing a hill at equal heights and looking straight down: where the rings crowd together, the ground is steep.
 :::
 
-## Paper is flat, a hill is 3D — where do the rings come from? {#step0 h2=s0t}
+## What is a contour line? {#step0 h2=s0t}
 
 ::: strings
 nav0: 0 Sliced hill
 :::
 
 Step 0 · Sliced hill {#s0k .step-kicker i18n=text}
+
+A **contour line** is a line on a map that joins points of equal height. Walk along one and you go neither up nor down; cross from one to the next and you climb or drop by a fixed step, the **contour interval**. Reading a contour map comes down to two questions: how close together are the lines, and which way do the heights rise? {#s0a .explain}
+
+::: html step0-2
+foH1: "What you see on the map"
+foH2: "What the ground does"
+fo1: "Lines close together"
+fo1a: "Steep slope"
+fo2: "Lines far apart"
+fo2a: "Gentle slope"
+fo3: "Closed rings, heights rising inwards"
+fo3a: "A hill; the summit is inside the last ring"
+fo4: "Closed rings, heights falling inwards (often with small ticks pointing in)"
+fo4a: "A hollow or a crater"
+fo5: "V or U shapes pointing uphill"
+fo5a: "A valley; a stream may run down it"
+fo6: "V or U shapes pointing downhill"
+fo6a: "A ridge or a spur"
+fo7: "Two sets of rings with a gap between them"
+fo7a: "Two summits with a saddle between"
+fo8: "Several lines running into one"
+fo8a: "A cliff"
+:::
+
+Heights are printed on some lines, and every fifth line is usually drawn thicker. Steps 1 to 4 let you test these rules on made-up hills. {#s0b .explain}
+
+Paper is flat, a hill is 3D — where do the rings come from? {#s0h2 .sub tag=h3 i18n=text}
 
 This step asks: how are contour lines made? Imagine slicing the hill with a horizontal plane at height H: where the plane meets the surface, every point has altitude exactly H, and that curve is a **contour line**. Slice at equal height steps, look straight down, and you get rings. Drag “slice height”: the top picture is a side view of the hill, the bottom is the map seen from above, and the contours already cut stay on it. {#s0e .explain}
 
@@ -165,6 +192,66 @@ l1: Derivatives · step 0: slope is just a rate of change — the denser the con
 l2: Gradient Descent · step 0: water runs steepest downhill, the same as the algorithm’s “follow the gradient down”
 l3: Coordinate Plane · step 0: a map locates things by (x, y); add altitude and you have a 3D position
 :::
+
+## Worked examples: interval, slope and height {#step6 h2=s6t}
+
+::: strings
+nav6: 6 Examples
+:::
+
+Step 6 · Do the sums {#s6k .step-kicker i18n=text}
+
+What is the contour interval? {#s6h1 .sub tag=h3 i18n=text}
+
+::: html step6-1
+ex1: "Two thick lines are marked 100 m and 150 m, with four thin lines between them."
+ex2: "Four thin lines split the 50 m into five equal steps."
+ex3: "50 ÷ 5 = <b>10 m</b>. The thin lines are at 110, 120, 130 and 140 m."
+:::
+
+How steep is the path? {#s6h2 .sub tag=h3 i18n=text}
+
+::: html step6-2
+ex4: "On a 1:25,000 map a path runs straight from the 120 m line to the 170 m line, and the two points are 2 cm apart."
+ex5: "On the ground, 2 cm is 2 × 25,000 = 50,000 cm = 500 m. The path climbs 170 − 120 = 50 m."
+ex6: "The gradient is 50/500 = <b>10%</b>. As an angle, that is arctan 0.1 ≈ 5.7°."
+:::
+
+How high is a point between two lines? {#s6h3 .sub tag=h3 i18n=text}
+
+::: html step6-3
+ex7: "A point lies two fifths of the way from the 130 m line to the 140 m line. If the slope is even, its height is about 130 + 0.4 × 10 = <b>134 m</b>."
+ex8: "The highest ring on a hill is 150 m and the interval is 10 m, so the summit is between <b>150 m and 160 m</b>. The rings alone cannot say more."
+ex9: "On this page: step 1 opens with the probe at about 84 m, where the lines are 40 m apart. The slope is arctan(10/40) ≈ <b>14°</b>."
+:::
+
+## Common questions about contour lines {#step7 h2=s7t}
+
+::: strings
+nav7: 7 Q&A
+:::
+
+Step 7 · Questions {#s7k .step-kicker i18n=text}
+
+Can contour lines cross? {#fq1 .sub tag=h3 i18n=text}
+
+No, not on ordinary ground, because one point cannot have two heights. At a vertical cliff several lines run together, and only an overhang could make them cross. {#fa1 .explain}
+
+How do you tell a valley from a ridge? {#fq2 .sub tag=h3 i18n=text}
+
+Look at the bend and the heights together. In a valley the lines bend towards higher ground; on a ridge they bend towards lower ground. In step 3, water runs away from the ridge and collects in the low ground. {#fa2 .explain}
+
+What do concave and convex slopes look like? {#fq3 .sub tag=h3 i18n=text}
+
+On a **concave** slope the lines are close together near the top and spread out near the bottom, so it starts steep and flattens out. On a **convex** slope it is the other way round, and from the top you may not see the foot. An **escarpment** has crowded lines on one side and widely spaced lines on the other. {#fa3 .explain}
+
+Do neighbouring lines always differ by one interval? {#fq4 .sub tag=h3 i18n=text}
+
+On a single slope, yes. Across a ridge, a valley or a saddle, two neighbouring lines can have the same height, so read the printed numbers before you count. {#fa4 .explain}
+
+Do contour lines appear anywhere except on height maps? {#fq5 .sub tag=h3 i18n=text}
+
+Yes. Weather maps join points of equal pressure (isobars) or equal temperature (isotherms), and the same rule holds: crowded lines mean rapid change. In mathematics, contour lines show where a function takes the same value; [[the-best-under-constraints#ch2|optimisation under constraints]] uses them to find the best point. {#fa5 .explain}
 
 ::: strings
 terHill: Hill (with a knoll)

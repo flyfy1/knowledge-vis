@@ -29,3 +29,9 @@
 
 ## 模拟与现实、模型失配
 地形为虚构光滑函数；等高线由栅格插值画出略有锯齿；水流为固定步长梯度下降；无悬崖等不连续。
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Search Console, 2026-12-10 to 12-22: 151 impressions on the English page, average position 14.6, no clicks; 107 for "contour line", 20 for "contour lines".
+Title, description and first heading use the search term (titleKey is docTitle). Step 0 opens with a definition and a table of patterns; steps 6 (worked examples) and 7 (Q&A) are new.
+Numbers: 50/5 = 10 m; 2 cm at 1:25,000 is 500 m, 50/500 = 10% = 5.7 degrees; the step 1 opening probe reads 83.5 m, gap 39.9 m, 14.07 degrees in app.js. Link out: the-best-under-constraints#ch2, which already links here.

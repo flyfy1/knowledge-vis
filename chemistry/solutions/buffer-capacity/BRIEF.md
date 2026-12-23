@@ -33,3 +33,7 @@
 Corrected in the model: after excess acid, added base rebuilt A⁻ instead of first neutralising the excess, so the state depended on the order of additions; `bufferState` now uses the net amount. The step 0 gauge was upside down. The message no longer says pH moves a little once A⁻ or HA is used up. The step 3 chart follows the dose chosen on the page and marks the current C.
 Pinned in tests/core.cjs.
 After a dose larger than the buffer, the next opposite dose is said to neutralize the leftover strong acid or base. The percentage no longer runs into the pH gauge on phones.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6; reviewer did not write the page)
+
+The reworked model was checked against a separately written charge-balance solver over all 360 step-2 slider positions: largest pH difference 5e-13, inventories exact in either order of addition. No error found.

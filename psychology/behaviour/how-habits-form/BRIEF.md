@@ -155,3 +155,9 @@ replacements was applied with a small Python script (exact-match, count-checked)
 
 Checks after edits: `build-pages` built 339 keys/lang, `--check` OK (outputs match the sources); `tests/models.cjs`
 227/227 (one more than before: the added alias); `tests/browser.cjs` on port 18926 58/58. No test was changed.
+
+## 2026-12-23 search-intent change (Claude Code, claude-opus-5-6; self-check only)
+
+Search Console, 2026-12-10 to 12-22: "habit formation" had 313 impressions, all on the Chinese page: 302 from Hong Kong and 11 from Taiwan, all desktop. The English page had none. Both URLs are indexed, each is its own canonical, and hreflang and the sitemap agree, so Google showed the Chinese edition to readers in Chinese-language markets. No tag was wrong.
+The English page never used the phrase outside its source list. Title, description, an opening definition and three headings now do. The Chinese page gives the English term once for readers who search with it.
+Titles before: "How Habits Form, and Why They're Hard to Break · A Hands-on Essay" / 习惯是怎么养成的，又为什么那么难改 · 一篇可以动手的长文.

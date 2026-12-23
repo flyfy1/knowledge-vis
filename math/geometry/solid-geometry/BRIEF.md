@@ -75,3 +75,7 @@ On 320 px screens the four side-count boxes now fit the drawing, and the pyramid
 - Borrowed: the cube split into three identical pyramids, as a lab in step 4 (it shows the third without a sum); why the tip may slide sideways and the height may differ (text, step 4); Euler's formula with a corner cut off (still 2) and for a frame with a hole (0) (text, step 0).
 - Not borrowed: the painted cube (a counting puzzle, not needed here), cuts at any angle (steps 2 and 3 have them), the slab stack (step 4 has it), a second net quiz (step 5 has seven nets).
 - `tests/core.cjs` (new) checks the three volumes, that the pieces are congruent and fill the cube, and both Euler counts.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6; reviewer did not write the page)
+
+The 2026-12-23 corrections were recounted: 28,611 slider positions give 10,248 triangles, 10,483 quadrilaterals, 5,480 pentagons and 2,400 hexagons; x = ±1, y = ±1 gives the widest hexagon range (positions 34 to 66). No error found.

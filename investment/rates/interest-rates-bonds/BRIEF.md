@@ -8,3 +8,8 @@
 - 许可：定义本站原创；Investor.gov 仅术语对照（译文标注译自 Investor.gov，不代表 SEC 认可）；OpenStax / Saylor / Khan 原文零引用；Wikidata 仅结构化数据。
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：共用的 `text()` 加了标注避让和限界（同一次绘制中重叠的标注错开一行，文字不伸出画布），见 specs/reviews/canvas-text-survey-20261109.md。修后 `tests/canvas-text-overlap.cjs --sweep` 通过。
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Search Console, 2026-12-10 to 12-22: 134 impressions over 53 bond queries, average position 39.9. The title already asks the question and stays.
+New step 6: a full price calculation at 8% (880.22), a table of prices by rate and maturity, and four questions. Prices recomputed from the discounting formula with annual coupons.

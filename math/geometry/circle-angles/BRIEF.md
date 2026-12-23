@@ -50,3 +50,9 @@ Step 3 now frames the 90° result as the 180° central-angle case, then invites 
 semicircles so the Thales result follows from the existing half-angle rule.
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：页面加载 [`canvas-label-guard.js`](../../../canvas-label-guard.js)（说明见 specs/canvas-label-guard.md），重叠的画布标注会错开、文字不伸出画布。修后 `tests/canvas-text-overlap.cjs --sweep` 结果见 specs/reviews/canvas-text-survey-20261109.md。
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Search Console, 2026-12-10 to 12-22: 138 impressions on the English page, no clicks; 134 for "inscribed angle".
+Title, description and first heading use the search term (titleKey is docTitle). Step 0 opens with a definition and a table of the four cases; steps 7 (worked examples) and 8 (Q&A) are new.
+Numbers: 70/360 x 2 pi x 6 = 7.33; 2 x 5 x sin 30 = 5; 80 and 280 degrees give 40 and 140, as the step 4 readout shows.

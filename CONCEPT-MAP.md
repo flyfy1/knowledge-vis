@@ -4310,7 +4310,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 
 352 个页面拥有 1538 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
-### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
+### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
 `physics/thermal/frozen-bubble/` · lesson
 
@@ -5334,7 +5334,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 指数与对数 / Exponents & logarithms | `math/algebra/exponents-logarithms/#step2` |
 
-### 圆周角 · 为什么恰好是一半 / Inscribed Angles · Why Exactly Half
+### 圆周角定理：定义、证明、推论和算例 / Inscribed Angle Theorem: Definition, Proof and Examples
 
 `math/geometry/circle-angles/` · lesson
 
@@ -5616,7 +5616,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 音位与最小对立 / Phonemes & minimal pairs | `language/phonology/phonemes/#step1` |
 
-### 元音空间 · 用两个共振峰给元音定位 / Vowel Space · Placing Vowels by Two Formants
+### 元音的共振峰：美式英语元音 F1、F2 对照表 / Vowel Formants: F1 and F2 Chart for American English Vowels
 
 `language/phonology/vowel-space/` · lesson
 
@@ -5843,7 +5843,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 圆锥曲线 / Conic sections | `math/geometry/conic-sections/#step1` |
 
-### 等高线 / Contour Lines
+### 等高线：怎么看懂，怎么判断坡陡坡缓 / Contour Lines: What They Are and How to Read Them
 
 `earth/geo/contour-lines/` · lesson
 
@@ -5915,7 +5915,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 能量金字塔与营养级 / The energy pyramid and trophic levels | `biology/ecology/energy-pyramid/#step1` |
 
-### 酶 · 生物体内的催化剂 / Enzymes · Catalysts of the Living World
+### 酶：怎样起作用，受什么影响，酶活力单位怎么算 / Enzymes: How They Work, What Affects Them, Enzyme Units
 
 `biology/cells/enzymes/` · lesson
 
@@ -6164,7 +6164,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 间隔与植树 · 段数和点数差一 / Intervals & Fences · Gaps and Posts Differ by One | `math/arithmetic/intervals-fences/#step2` |
 
-### 反比例函数 · 此消彼长 / Inverse Proportion · One Up, One Down
+### 反比例：什么是成反比，公式 y = k/x、图像和例题 / Inversely Proportional: Meaning, Formula and Examples
 
 `math/algebra/inverse-proportion/` · lesson
 
@@ -8108,7 +8108,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 赌徒破产与首次到达 / Gambler's Ruin and First Passage | `probability/stochastic/random-walks/#ch6` |
 | AI 扩散模型的加噪过程 / The Noising Process of AI Diffusion Models | `probability/stochastic/random-walks/#ch7` |
 
-### 习惯是怎么养成的，又为什么那么难改 / How Habits Form, and Why They're Hard to Break
+### 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes
 
 `psychology/behaviour/how-habits-form/` · essay
 

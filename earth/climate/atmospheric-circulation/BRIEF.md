@@ -39,3 +39,7 @@ Example 1 and 2 recomputed and confirmed. Fixed: step 2 asks about wind blowing 
 ## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
 - Fixed: the Held–Hou width used a gap of 115 °C that the page never shows (step 1 gives 121) and did not say how deep the air layer is. It now uses 120 °C and 10 km, both stated: 32°, and 16° for a 12-hour day.
 - Recomputed: gap 121 and 45 °C, transport 5.2 PW at D = 0.6, 20 m per °C.
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Step 2 drew a definite wind at 30 and 60 degrees, where step 3 speaks of a boundary. It now draws no arrows there and says why.

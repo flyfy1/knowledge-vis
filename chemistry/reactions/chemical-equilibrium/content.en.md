@@ -317,6 +317,35 @@ nav7: Q&A
 
 QUESTIONS AND COMMON MISTAKES {#step7k .step-kicker i18n=text}
 
+What are ten examples of chemical equilibrium? {#egh .sub tag=h3 i18n=text}
+
+Each of these reactions runs both ways. The right-hand column says which change moves the balance. {#ega .explain}
+
+::: html step7-1
+egH1: "Reversible reaction"
+egH2: "Where it matters, and what shifts it"
+eg1: "N₂ + 3 H₂ ⇌ 2 NH₃"
+eg1a: "Making ammonia for fertiliser. High pressure favours ammonia; heat favours the starting gases."
+eg2: "2 SO₂ + O₂ ⇌ 2 SO₃"
+eg2a: "Making sulfuric acid. Extra oxygen pushes it to the right."
+eg3: "CO + H₂O ⇌ CO₂ + H₂"
+eg3a: "Making hydrogen. It gives out heat, so a cooler reactor leaves less CO."
+eg4: "CaCO₃ ⇌ CaO + CO₂"
+eg4a: "Lime kilns. Heat and a draught that carries CO₂ away drive it to the right."
+eg5: "CO₂(g) ⇌ CO₂(aq)"
+eg5a: "Fizzy drinks. Opening the bottle lowers the pressure, and gas comes out."
+eg6: "CO₂ + H₂O ⇌ H⁺ + HCO₃⁻"
+eg6a: "Blood. Breathing out CO₂ pulls it to the left and makes blood less acidic."
+eg7: "Hb + O₂ ⇌ HbO₂"
+eg7a: "Haemoglobin (simplified). Oxygen loads in the lungs, where there is plenty, and unloads in working muscle."
+eg8: "CaCO₃ + CO₂ + H₂O ⇌ Ca²⁺ + 2 HCO₃⁻"
+eg8a: "Caves and kettles. Water rich in CO₂ dissolves limestone; when CO₂ escapes, limescale forms."
+eg9: "N₂O₄ ⇌ 2 NO₂"
+eg9a: "A sealed tube in class. Heat turns the pale gas brown; ice water reverses it."
+eg10: "acid + alcohol ⇌ ester + water"
+eg10a: "Fruity-smelling esters. Removing the water gives more ester."
+:::
+
 Are the concentrations of reactants and products equal at equilibrium? {#q1 .sub tag=h3 i18n=text}
 
 Usually not. The rates are equal; the amounts are whatever K requires. In example 1 the balance is 144 A to 96 B, and in example 2 there is about seven times as much HI as H₂. {#a1 .explain}

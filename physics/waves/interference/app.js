@@ -197,7 +197,7 @@ function render0() {
     const x1 = 26 + c1 * 37.8, x2 = 26 + (c1 + st.lam) * 37.8;
     line(ctx, [x1, 34], [x2, 34], orange, 1.6);
     line(ctx, [x1, 29], [x1, 39], orange, 1.6); line(ctx, [x2, 29], [x2, 39], orange, 1.6);
-    textC(ctx, 'λ = ' + fmtNum(st.lam), (x1 + x2) / 2, 22, orange, 13);
+    textL(ctx, 'λ = ' + fmtNum(st.lam), x2 + 8, 34, orange, 13);
   }
   if (rP <= 10) {
     const x = 26 + rP * 37.8;

@@ -129,6 +129,64 @@ lblShort: 2-year
 lblLong: 10-year
 :::
 
+## Worked example: what is the bond worth at 8%? {#step6 h2=s6t}
+
+::: strings
+nav6: Price example, Q&A
+:::
+
+WORKED PRICE EXAMPLE {#s6k .step-kicker i18n=text}
+
+Take the bond from step 0: principal 1,000, coupon 5%, five years to run. Market rates have risen from 5% to 8%. {#s6a .explain}
+
+::: html step6-1
+ex1: "Divide each coupon by 1.08 once for every year of waiting: 50/1.08 = 46.30, then 42.87, 39.69 and 36.75."
+ex2: "The last payment is 1,050 after five years: 1,050/1.08⁵ = 714.61."
+ex3: "Add them: 46.30 + 42.87 + 39.69 + 36.75 + 714.61 ≈ <b>880.22</b>."
+ex4: "So the price falls by about 12%, although every payment stays the same."
+:::
+
+The same bond with other rates and maturities {#s6h .sub tag=h3 i18n=text}
+
+::: html step6-2
+prH1: "Market rate"
+prH2: "2 years left"
+prH3: "5 years left"
+prH4: "10 years left"
+pr1: "3%"
+pr1a: "1,038.27"
+pr1b: "1,091.59"
+pr1c: "1,170.60"
+pr2: "5%"
+pr2a: "1,000.00"
+pr2b: "1,000.00"
+pr2c: "1,000.00"
+pr3: "6%"
+pr3a: "981.67"
+pr3b: "957.88"
+pr3c: "926.40"
+pr4: "8%"
+pr4a: "946.50"
+pr4b: "880.22"
+pr4c: "798.70"
+:::
+
+Do I lose money if I hold the bond to maturity? {#fq1 .sub tag=h3 i18n=text}
+
+If the issuer pays in full, you still receive every coupon and the 1,000. The fall in price matters if you sell early. What you give up by holding is the higher rate that new bonds now pay. {#fa1 .explain}
+
+What is the difference between coupon rate, current yield and yield to maturity? {#fq2 .sub tag=h3 i18n=text}
+
+The coupon rate is fixed at 5% of the principal. Current yield is the coupon divided by today’s price: 50/880.22 ≈ 5.7%. Yield to maturity also counts the gain from 880.22 back to 1,000; here it is 8%. {#fa2 .explain}
+
+What does it mean when a bond trades at a premium or a discount? {#fq3 .sub tag=h3 i18n=text}
+
+At a premium the price is above the principal, because the coupon is higher than the market rate. At a discount it is below. In the table, the 3% row is at a premium and the 6% and 8% rows are at a discount. {#fa3 .explain}
+
+Why do bonds with different maturities pay different rates? {#fq4 .sub tag=h3 i18n=text}
+
+Because rates are set for each length of loan. [[what-the-yield-curve-says#ch3|What the yield curve says]] shows how to read them side by side. {#fa4 .explain}
+
 ## Rates and bonds in three sentences {#step5 h2=s5t pre=1}
 
 ::: strings

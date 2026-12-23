@@ -36,3 +36,7 @@ Examples 1 to 3 and the solar focal distance recomputed and confirmed. Fixed: st
 
 ## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
 - No error found. Traced the default source of step 4 independently: above the axis the outer image is all cyan and the inner one all violet, as the text says; A(1) = 1.342; 5% in radius is 10% in mass.
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Step 4 at beta = rho joined the two crescents with a straight line through the lens. The outline is now sampled more densely near the axis, lifts the pen at the point on the axis and draws the Einstein ring there; the readout names the case.

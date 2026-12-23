@@ -61,6 +61,10 @@
    "from": "circle-angles",
    "links": [
     {
+     "from": "step8",
+     "to": "step4"
+    },
+    {
      "from": "step6",
      "to": "step4"
     }

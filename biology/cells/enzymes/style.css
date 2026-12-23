@@ -43,3 +43,13 @@ main{max-width:var(--max);margin:auto}
 .site-foot{text-align:center;color:var(--muted);padding:28px 16px 40px;font-size:13px}
 @media(max-width:520px){.site-head{padding-top:20px;flex-direction:column}.lang-toggle{order:-1;align-self:flex-end}.step{padding-block:34px}.btn-row button{flex:1 1 130px}.step-nav{padding-inline:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* ---------- table, worked examples, Q&A ---------- */
+.sub{font-size:18px;line-height:1.4;margin:24px 0 8px}
+.cmp{width:100%;border-collapse:collapse;margin:14px 0 18px;font-size:15px}
+.cmp th,.cmp td{border:1px solid var(--border);padding:7px 10px;text-align:left;vertical-align:top}
+.cmp thead th{color:var(--primary)}
+.cmp tbody th{font-weight:600;color:var(--ink)}
+.calc{color:#c9d4e2;font-size:16px;margin:10px 0 18px;padding-left:1.4em}
+.calc li{margin:4px 0}
+@media(max-width:520px){.cmp{font-size:13px;table-layout:fixed;overflow-wrap:break-word}.cmp th,.cmp td{padding:6px 5px}}

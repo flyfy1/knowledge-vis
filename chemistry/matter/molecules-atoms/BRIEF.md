@@ -48,3 +48,7 @@
 ## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
 - Fixed: the model notes in step 5 still said salts and metals need a criterion not given here, but the merged text in step 3 gives it.
 - Recomputed: steam at 100 °C takes about 1,600 times the volume of the water, 11.7 times the spacing. Ozone picture, table and the seventh change agree with the text in both languages.
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Search Console, 2026-12-10 to 12-22: 183 impressions over the "chemical equation" queries, average position 7.8. Step 4 now says how to read coefficients and subscripts and counts both sides of the methane equation.

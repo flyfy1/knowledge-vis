@@ -12,3 +12,13 @@ button.active{border-color:var(--selected);background:#4c3423}
 .recap{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px 18px;margin-top:14px}.recap h3{margin:0 0 6px}.recap p,.recap ul{margin:6px 0}
 .link-row a{display:block;padding:10px 12px;border:1px solid var(--border);border-radius:10px;text-decoration:none;background:#101d2a}
 @media(max-width:520px){.ctl{grid-template-columns:1fr 4rem}.ctl label{grid-column:1/-1}.stage{padding:4px}}
+
+/* ---------- table, worked examples, Q&A ---------- */
+.sub{font-size:18px;line-height:1.4;margin:24px 0 8px}
+.cmp{width:100%;border-collapse:collapse;margin:14px 0 18px;font-size:15px}
+.cmp th,.cmp td{border:1px solid var(--border);padding:7px 10px;text-align:left;vertical-align:top}
+.cmp thead th{color:var(--primary)}
+.cmp tbody th{font-weight:600;color:var(--ink)}
+.calc{color:#c9d4e2;font-size:16px;margin:10px 0 18px;padding-left:1.4em}
+.calc li{margin:4px 0}
+@media(max-width:520px){.cmp{font-size:13px;table-layout:fixed;overflow-wrap:break-word}.cmp th,.cmp td{padding:6px 5px}}

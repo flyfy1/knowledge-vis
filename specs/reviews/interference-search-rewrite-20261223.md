@@ -13,3 +13,5 @@ On 2026-12-23 Claude Code (claude-opus-5-6) changed the page in the commit that 
 
 The interactive models and the text of steps 1 to 4 are otherwise as they were. The commit's `Built-By: Claude Code`
 covers only the changes listed here. They were self-checked, with no independent review.
+
+An independent review on the same day (Claude Code, claude-opus-5-6, a different agent) corrected one worked example and qualified the motion of the water in step 0; see the page's BRIEF.md.

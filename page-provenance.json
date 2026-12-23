@@ -131,14 +131,14 @@
       "developer": "Codex",
       "edition": "codex-20261026",
       "kind": "revised",
-      "sourceRevision": "2ef999fa28366108b8abbf202d73ef62375f3d78",
+      "sourceRevision": "2ca424700f51240611c7edc049056b3de818850d",
       "scope": {
         "zh": "法线角度、折射和全反射边界",
         "en": "Angles to the normal, refraction and total-reflection boundaries"
       },
       "originalAuthorship": "not asserted; prior contributions retained",
       "path": "physics/optics/reflection-refraction/index.html",
-      "previousSourceRevision": "cee87945439930aeacbefeb819c3ac079eb6e77c",
+      "previousSourceRevision": "2ef999fa28366108b8abbf202d73ef62375f3d78",
       "provenanceEvidence": "specs/reviews/reflection-refraction-search-rewrite-20261223.md",
       "model": "model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6",
       "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"
@@ -218,15 +218,15 @@
       "developer": "Codex",
       "edition": "codex-teaching-20261026",
       "kind": "revised",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "1a63ece9e401d5fbf33c4d6652ce3f5268cc014d",
       "scope": {
         "zh": "从观察到结冰机制的教学顺序、研究背景与手机对比",
         "en": "Observation-first teaching sequence, research context and mobile comparison"
       },
       "originalAuthorship": "Codex implementation in1d90150c retained; this source records the teaching revision",
-      "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md",
+      "provenanceEvidence": "specs/reviews/frozen-bubble-search-rewrite-20261223.md",
       "path": "physics/thermal/frozen-bubble/index.html",
-      "previousSourceRevision": "4bf835291778b33a14d89968c3267a2307b0cdcf"
+      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b"
     },
     "power-converters": {
       "developer": "Codex",
@@ -333,7 +333,7 @@
       "developer": "Codex",
       "edition": "codex-interference-phase-20261026",
       "kind": "revised",
-      "sourceRevision": "ffc070ea0631beca310d14810f511543f9de61ce",
+      "sourceRevision": "8bd9d5a2613ac00e1b771faf74ca9760384e30a7",
       "originalSourceRevision": "29b73a166cf152cd680ec488c3e228449d17ea75",
       "scope": {
         "zh": "连续相位、近抵消判定及图谱连接",
@@ -341,7 +341,7 @@
       },
       "retainedContributions": "Original844643ca commit credits Alberto/Muse; original course, yAt/ySum and other contributors retained; no original Codex authorship asserted",
       "path": "physics/waves/interference/index.html",
-      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "previousSourceRevision": "ffc070ea0631beca310d14810f511543f9de61ce",
       "provenanceEvidence": "specs/reviews/interference-search-rewrite-20261223.md",
       "model": "model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6",
       "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"
@@ -424,7 +424,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-vowel-space-20261108",
       "kind": "original",
-      "sourceRevision": "2450f3665cc94a2b4657c226cb43c649b2a72d01",
+      "sourceRevision": "3e819da0362a4b5c232d1ba53b7a514ae03132b7",
       "scope": {
         "zh": "整课从零编写：基频与共振峰、F1–F2 元音平面、三组说话人与说话人归一化",
         "en": "Whole lesson written from scratch: F0 and formants, the F1–F2 vowel plane, three speaker groups and speaker normalisation"
@@ -3413,14 +3413,14 @@
       "developer": "Claude Code",
       "edition": "claude-code-acid-base-equilibrium-20261117",
       "kind": "original",
-      "sourceRevision": "06000bd8296064e342d234cd746bf59cda244058",
+      "sourceRevision": "ffb64e6c5fe3168af99a9eef438e8a71235002fb",
       "scope": {
         "zh": "整课由 claude-opus-5-5 从零编写（2026-11-09 写在 variants/claude-code/acid-base-equilibrium/），2026-11-17 起取代本地址上的原版",
         "en": "Whole lesson written from scratch by claude-opus-5-5 (in variants/claude-code/acid-base-equilibrium/ on 2026-11-09); since 2026-11-17 it replaces the earlier lesson at this address"
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition in 1cb86a75716c542eb10ddd05ce0d29c4721808a3 (variants/claude-code/acid-base-equilibrium/); promoted to this address in b383c6dc1122210c5530cd128b23f92a00240389 after the comparison in specs/reviews/lesson-version-choice-20261117.md; self-checked, then independently reviewed 2026-11-17 by a separate Claude Code session (same model), specs/reviews/site-template-phase3c-review-20261117.md; no human or cross-model review yet",
       "path": "chemistry/solutions/acid-base-equilibrium/index.html",
-      "previousSourceRevision": "2afe5d0c47eda14c131a09b974e93b58bd2e058b"
+      "previousSourceRevision": "06000bd8296064e342d234cd746bf59cda244058"
     },
     "bayes-diagnostics": {
       "developer": "Claude Code",
@@ -4643,7 +4643,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-habits-form-20261210",
       "kind": "original",
-      "sourceRevision": "9efb3018aac2967f97eec0bb421bf16496077cec",
+      "sourceRevision": "dd44a95f3cfcfe33df351134304c5913f8a03735",
       "scope": {
         "zh": "整篇长文从零编写：习惯是怎么养成的，又为什么那么难改",
         "en": "Whole essay written from scratch: How Habits Form, and Why They're Hard to Break"
@@ -4651,7 +4651,8 @@
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "psychology/behaviour/how-habits-form/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "9efb3018aac2967f97eec0bb421bf16496077cec"
     },
     "what-makes-people-happy": {
       "developer": "Claude Code",
