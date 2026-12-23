@@ -1,0 +1,108 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-dynasties-cycle",
+ "refs": [
+  {
+   "from": "ch1.p4",
+   "to": "numbers-lie",
+   "anchor": "c3"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "why-the-industrial-revolution-started-in-britain",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "logistic-growth",
+   "anchor": null
+  },
+  {
+   "from": "ch2.limit",
+   "to": "can-a-country-go-bankrupt",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "can-a-country-go-bankrupt",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch4.p6",
+   "to": "how-small-choices-become-big-patterns",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "scarcity-moves",
+   "anchor": "c10"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch9.p7",
+   "to": "overfitting",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "numbers-lie",
+  "overfitting",
+  "logistic-growth",
+  "can-a-country-go-bankrupt",
+  "where-taxes-fall",
+  "how-small-choices-become-big-patterns",
+  "scarcity-moves",
+  "how-we-know-what-causes-what"
+ ],
+ "bindings": [
+  "ch1.nA",
+  "ch1.mA",
+  "ch1.medA",
+  "ch1.over",
+  "ch1.a0",
+  "ch1.early",
+  "ch1.mF",
+  "ch1.nC",
+  "ch1.mC",
+  "ch1.c0",
+  "ch1.c2",
+  "ch1.nJ",
+  "ch1.mJ",
+  "ch1.j0",
+  "ch1.j2",
+  "ch2.st",
+  "ch2.nt",
+  "ch2.lag",
+  "ch2.ratio",
+  "ch2.short",
+  "ch2.long",
+  "ch3.dbl",
+  "ch3.gap",
+  "ch3.b0",
+  "ch3.rev",
+  "ch4.pop",
+  "ch4.wait",
+  "ch4.o0",
+  "ch4.o1",
+  "ch4.waitP",
+  "ch4.o1P",
+  "ch5.c11",
+  "ch5.n",
+  "ch5.n2",
+  "ch5.more",
+  "ch7.per",
+  "ch7.hit",
+  "ch7.exp",
+  "ch8.mid",
+  "ch8.cut",
+  "ch8.s40",
+  "ch8.s160",
+  "ch8.s230",
+  "ch11.p50"
+ ]
+}
