@@ -26,3 +26,8 @@ All values come from MODEL.EL; Slater Zeff for Na and Cl recomputed as 2.2 and 6
 ## 2026-12-23 independent review (Claude Code, claude-opus-5-6; reviewer did not write the page)
 
 Corrected: ionisation energy dips after groups 2 and 15 in periods 2 to 4, not in every period (In is not below Sr, nor Te below Sb); helium has two outer electrons, unlike the rest of its group. The link from atomic-structure goes to step 0, where the values are. Recomputed and unchanged: Slater values, radii order, electronegativity differences.
+
+## 2026-12-23 merged with the Claude Code edition (Claude Code, claude-opus-5-6)
+
+Owner's decision: one edition per topic. Borrowed as text: Zeff barely changes from Na to K to Rb while the shell moves out (so distance, not pull, lowers the ionisation energy), Zeff gains about 0.65 per step along a period, and Zeff jumps from Al 3.5 to Ga 5.0.
+Not borrowed: the orbital-box animation (step 6 explains both dips in words), the second set of prediction questions, and the period-5 columns beyond rubidium's one number.

@@ -135,6 +135,8 @@ nav3: 3 Down a group
 
 This step answers: how does a property change from top to bottom of a group? Elements in a group have the same number of outer electrons (helium, with two instead of eight, is the exception), but each period down adds a shell, so the outer electron sits farther from the nucleus and is screened more by the inner electrons. Choose a group and a property; the bars below run from top to bottom through periods 2, 3 and 4 (the noble gases also include He from period 1). The overall trend: radius grows, ionisation energy falls and electronegativity falls. {#s3e .explain}
 
+The pull on the outer electron hardly changes from sodium down. By Slater’s rules, sodium has Zeff = 2.2 (worked out in step 6). Potassium (Z = 19) has S = 8 × 0.85 + 10 × 1 = 16.8, so its Zeff is also 2.2: the 8 extra protons are cancelled by 8 extra inner electrons. What changes is the distance. Potassium’s outer electron is in shell 4 and sodium’s in shell 3, so the ionisation energy falls from 496 to 419 kJ/mol. Rubidium, the next one down, again has Zeff = 2.2, and its value is 403 kJ/mol. {#s3d .explain}
+
 ::: html step3-2
 s3o: Choose alkali metals with IE₁: the bars get shorter period by period, matching "easier to lose an electron the lower you go"; switch to halogens with χ: electronegativity falls from F downward; for noble gases with χ there are no values.
 gAlk: Alkali metals Li·Na·K
@@ -249,7 +251,7 @@ STEP 7 {#s7k .step-kicker i18n=text}
 
 Why do atoms get smaller when they gain electrons along a period? {#fq1 .sub tag=h3 i18n=text}
 
-Each step to the right adds one proton and one electron. The new electron joins the same outer shell and screens the others only weakly, so every outer electron feels a stronger pull and the shell shrinks. [[atomic-structure#step2|Atomic structure, step 2]] shows how the shells fill. {#fa1 .explain}
+Each step to the right adds one proton and one electron. The new electron joins the same outer shell and screens the others only weakly (0.35 by Slater’s rules, so Zeff gains about 0.65 per step), so every outer electron feels a stronger pull and the shell shrinks. [[atomic-structure#step2|Atomic structure, step 2]] shows how the shells fill. {#fa1 .explain}
 
 Which elements are at the extremes? {#fq2 .sub tag=h3 i18n=text}
 
@@ -257,7 +259,7 @@ Fluorine has the highest electronegativity, 3.98 on the Pauling scale. Helium ha
 
 What are the main exceptions? {#fq3 .sub tag=h3 i18n=text}
 
-In periods 2, 3 and 4, ionisation energy dips just after groups 2 and 15, as in the oxygen example. Gallium barely differs from aluminium, 122 against 121 pm, and has the higher electronegativity. Ten 3d electrons come before gallium and screen the nucleus poorly, which offsets the extra shell. {#fa3 .explain}
+In periods 2, 3 and 4, ionisation energy dips just after groups 2 and 15, as in the oxygen example. Gallium barely differs from aluminium, 122 against 121 pm, and has the higher electronegativity. Ten 3d electrons come before gallium and screen the nucleus poorly, which offsets the extra shell: by Slater’s rules, Zeff jumps from 3.5 in aluminium to 5.0 in gallium. {#fa3 .explain}
 
 Are ions larger or smaller than their atoms? {#fq4 .sub tag=h3 i18n=text}
 
