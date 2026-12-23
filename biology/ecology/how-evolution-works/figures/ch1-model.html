@@ -1,0 +1,20 @@
+<figure class="lab" id="lab1">
+  <h3 data-i18n="ch1.model.title"></h3>
+  <p class="how" data-i18n="ch1.model.how"></p>
+  <div class="ctl">
+    <label class="chk"><input type="checkbox" id="c1V" checked><span data-i18n="ch1.ctl.v"></span></label>
+    <label class="chk"><input type="checkbox" id="c1H" checked><span data-i18n="ch1.ctl.h"></span></label>
+    <label class="chk"><input type="checkbox" id="c1S" checked><span data-i18n="ch1.ctl.s"></span></label>
+    <label class="rng"><span data-i18n="ch1.ctl.i"></span><input type="range" id="c1I" min="0" max="1" step="0.05" value="0.6"><output id="c1Io" for="c1I"></output></label>
+    <label class="rng"><span data-i18n="ch1.ctl.a"></span><input type="range" id="c1A" min="0" max="1" step="0.01" value="0.79"><output id="c1Ao" for="c1A"></output></label>
+  </div>
+  <div class="btns"><button type="button" class="btn" id="c1Next" data-i18n="ch1.btn.next"></button><button type="button" class="btn" id="c1Ten" data-i18n="ch1.btn.ten"></button><button type="button" class="btn" id="c1Reset" data-i18n="ch1.btn.reset"></button></div>
+  <canvas class="cv " id="c1Cv" role="img" data-i18n-aria="ch1.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch1.read.gen"></span><b id="c1Gen" class="n"></b></div>
+    <div><span data-i18n="ch1.read.mean"></span><b id="c1Mean" class="g"></b></div>
+    <div><span data-i18n="ch1.read.kept"></span><b id="c1Kept" class="c"></b></div>
+    <div><span data-i18n="ch1.read.line"></span><b id="c1Line" class="v"></b></div>
+  </div>
+  <p class="say" id="c1Say" aria-live="polite"></p>
+</figure>

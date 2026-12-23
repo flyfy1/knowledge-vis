@@ -1,0 +1,107 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-evolution-works",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "genetics-probability",
+   "anchor": "step1"
+  },
+  {
+   "from": "hero.note",
+   "to": "dna-replication",
+   "anchor": "step1"
+  },
+  {
+   "from": "hero.note",
+   "to": "natural-selection",
+   "anchor": null
+  },
+  {
+   "from": "ch2.p1",
+   "to": "dna-replication",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "meiosis",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "body-in-balance",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "natural-selection",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "logistic-growth",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "binomial-normal",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "random-walks",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "natural-selection",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch9.m3",
+   "to": "why-we-age",
+   "anchor": "ch3"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "dna-replication",
+  "meiosis",
+  "natural-selection",
+  "logistic-growth",
+  "random-walks",
+  "binomial-normal",
+  "eye-vision",
+  "why-we-age"
+ ],
+ "bindings": [
+  "ch1.R",
+  "ch2.cover",
+  "ch3.u",
+  "ch3.lost",
+  "ch3.n",
+  "ch3.sweep",
+  "ch3.bad20",
+  "ch4.het",
+  "ch4.h32",
+  "ch4.M",
+  "ch4.coin",
+  "ch4.pool",
+  "ch5.p10",
+  "ch5.p20",
+  "ch5.p40",
+  "ch5.K01",
+  "ch5.K1",
+  "ch6.l50",
+  "ch6.l200",
+  "ch6.upfast",
+  "ch6.njfast",
+  "ch6.fastmu",
+  "ch7.a0",
+  "ch7.a1",
+  "ch7.a2",
+  "ch7.light",
+  "ch7.per",
+  "ch7.gens"
+ ]
+}

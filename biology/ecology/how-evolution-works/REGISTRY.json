@@ -1,0 +1,267 @@
+{
+  "slug": "how-evolution-works",
+  "path": "biology/ecology/how-evolution-works/",
+  "category": "biology",
+  "subtopic": "ecology",
+  "stage": "senior",
+  "title": {
+    "zh": "进化是怎么发生的",
+    "en": "How Evolution Works"
+  },
+  "desc": {
+    "zh": "没有设计者也没有目标，新物种是怎么冒出来的？人是猴子变的吗？从变异、选择、遗传漂变讲到物种形成、生命树、眼睛的来历和证据，配六个可以动手的模型。",
+    "en": "How does evolution work with no designer and no goal? Mutation, natural selection, genetic drift, new species, and whether humans evolved from monkeys."
+  },
+  "tags": [
+    {
+      "zh": "生物",
+      "en": "Biology"
+    },
+    {
+      "zh": "进化",
+      "en": "Evolution"
+    },
+    {
+      "zh": "遗传",
+      "en": "Genetics"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "sources-of-genetic-variation",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "遗传变异从哪里来",
+        "en": "Where genetic variation comes from"
+      },
+      "desc": {
+        "zh": "新变异来自抄写错误，有性繁殖把旧变异重新组合；突变的发生与是否有用无关。",
+        "en": "New variants come from copying errors and sexual reproduction recombines old ones; a mutation happens regardless of whether it would be useful."
+      },
+      "aliases": {
+        "zh": [
+          "基因突变",
+          "新突变",
+          "突变是随机的吗",
+          "变异的来源",
+          "影印平板实验"
+        ],
+        "en": [
+          "genetic mutation",
+          "de novo mutation",
+          "are mutations random",
+          "sources of variation",
+          "replica plating"
+        ]
+      },
+      "relatedPages": [
+        "dna-replication",
+        "meiosis"
+      ]
+    },
+    {
+      "id": "selection-coefficient-fixation",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "选择系数与固定概率",
+        "en": "The selection coefficient and the chance of fixation"
+      },
+      "desc": {
+        "zh": "一个优势为 s 的新变异，占满大群体的机会约为 2s；N × s 远大于 1 时选择说了算，小于 1 时运气说了算。",
+        "en": "A new variant with advantage s takes over a large population with chance about 2s; selection rules when N × s is well above 1, luck when it is below 1."
+      },
+      "aliases": {
+        "zh": [
+          "选择系数",
+          "固定概率",
+          "莱特费希尔模型",
+          "有利突变会不会丢失",
+          "中性突变"
+        ],
+        "en": [
+          "selection coefficient",
+          "fixation probability",
+          "Wright-Fisher model",
+          "probability a beneficial mutation spreads",
+          "nearly neutral"
+        ]
+      },
+      "relatedPages": [
+        "natural-selection",
+        "logistic-growth"
+      ]
+    },
+    {
+      "id": "genetic-drift",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "遗传漂变：没有选择的进化",
+        "en": "Genetic drift: evolution without selection"
+      },
+      "desc": {
+        "zh": "每一代都是上一代的随机样本，误差累积，变异会丢失或占满，小群体更快；布里 1956 年的果蝇实验直接量到了它。",
+        "en": "Each generation is a random sample of the last, so variants are lost or fixed by accumulated chance, faster in small populations; Buri measured it in fruit flies in 1956."
+      },
+      "aliases": {
+        "zh": [
+          "遗传漂变",
+          "基因漂变",
+          "有效种群大小",
+          "瓶颈效应",
+          "奠基者效应",
+          "中性理论",
+          "布里果蝇实验"
+        ],
+        "en": [
+          "genetic drift",
+          "genetic drift vs natural selection",
+          "effective population size",
+          "bottleneck effect",
+          "founder effect",
+          "neutral theory",
+          "Buri experiment"
+        ]
+      },
+      "relatedPages": [
+        "natural-selection",
+        "random-walks",
+        "binomial-normal"
+      ]
+    },
+    {
+      "id": "speciation-reproductive-isolation",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "新物种是怎么产生的：生殖隔离",
+        "en": "How new species form: reproductive isolation"
+      },
+      "desc": {
+        "zh": "两群停止交换基因后各自积累变化，从未一起试过的组合会在杂种身上冲突；很少的迁移就能阻止分化。",
+        "en": "Once two groups stop exchanging genes, each collects changes, and combinations never tested together clash in hybrids; very little migration is enough to hold them together."
+      },
+      "aliases": {
+        "zh": [
+          "新物种是怎么产生的",
+          "物种形成",
+          "生殖隔离",
+          "杂种不育",
+          "什么是物种",
+          "多倍体物种形成"
+        ],
+        "en": [
+          "what is speciation",
+          "speciation",
+          "reproductive isolation",
+          "hybrid incompatibility",
+          "Dobzhansky-Muller incompatibility",
+          "what is a species"
+        ]
+      },
+      "relatedPages": [
+        "natural-selection",
+        "meiosis"
+      ]
+    },
+    {
+      "id": "common-ancestry-phylogeny",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "生命树：人是猴子变的吗",
+        "en": "The tree of life: did humans evolve from monkeys?"
+      },
+      "desc": {
+        "zh": "今天的物种是亲戚而不是彼此的祖先；比较序列里的差异可以重建分叉的次序，但错误的假设不会因数据多而消失。",
+        "en": "Living species are relatives, not one another's ancestors; differences between sequences recover the order of splits, though more data does not cure a wrong assumption."
+      },
+      "aliases": {
+        "zh": [
+          "人是猴子变的吗",
+          "人是从猴子进化来的吗",
+          "为什么现在的猴子没有变成人",
+          "生命树",
+          "系统发育树",
+          "分子钟",
+          "最近共同祖先"
+        ],
+        "en": [
+          "did humans evolve from monkeys",
+          "why are there still monkeys",
+          "tree of life",
+          "phylogenetic tree",
+          "molecular clock",
+          "last common ancestor",
+          "common descent"
+        ]
+      },
+      "relatedPages": [
+        "natural-selection",
+        "dna-replication"
+      ]
+    },
+    {
+      "id": "complex-trait-stepwise-evolution",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "复杂器官怎么一步步进化：眼睛",
+        "en": "How complex organs evolve step by step: the eye"
+      },
+      "desc": {
+        "zh": "从感光皮肤到杯状、小孔再到对焦的晶状体，每一小步都看得更细；按故意偏慢的假设约需三十多万代。",
+        "en": "From a light-sensitive patch to a cup, a pinhole and a focused lens, every small step sees finer detail; on deliberately slow assumptions it takes some 360,000 generations."
+      },
+      "aliases": {
+        "zh": [
+          "眼睛是怎么进化来的",
+          "复杂器官的进化",
+          "半只眼睛有什么用",
+          "旧物改用 进化"
+        ],
+        "en": [
+          "how did the eye evolve",
+          "evolution of the eye",
+          "what use is half an eye",
+          "irreducible complexity",
+          "exaptation"
+        ]
+      },
+      "relatedPages": [
+        "eye-vision",
+        "natural-selection"
+      ]
+    },
+    {
+      "id": "evolution-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "进化生物学的前沿（2026）",
+        "en": "The frontier of evolutionary biology (2026)"
+      },
+      "desc": {
+        "zh": "共同祖先已无争议；仍在争中性变化的比重、同地物种形成和理论是否需要扩展，未知的有复杂细胞的起源与进化能否预测。",
+        "en": "Common descent is settled; the share of neutral change, splitting without separation and an extended synthesis are argued over; the origin of complex cells and predictability are open."
+      },
+      "aliases": {
+        "zh": [
+          "进化论的争议",
+          "阿斯加德古菌",
+          "扩展的进化综论",
+          "进化可以预测吗"
+        ],
+        "en": [
+          "open questions in evolution",
+          "Asgard archaea",
+          "extended evolutionary synthesis",
+          "is evolution predictable"
+        ]
+      },
+      "relatedPages": [
+        "natural-selection",
+        "why-we-age"
+      ]
+    }
+  ]
+}
