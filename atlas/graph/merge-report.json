@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1907,
-    "edges": 3322,
+    "nodes": 1914,
+    "edges": 3335,
     "trails": 14,
     "questions": 124,
-    "fragments": 376
+    "fragments": 377
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -18113,6 +18113,120 @@
       ]
     },
     {
+      "concept": "sewer-trap-gravity-flow",
+      "page": "pressure",
+      "taughtBy": [
+        "pressure"
+      ]
+    },
+    {
+      "concept": "activated-sludge",
+      "page": "logistic-growth",
+      "taughtBy": [
+        "logistic-growth"
+      ]
+    },
+    {
+      "concept": "activated-sludge",
+      "page": "food-web",
+      "taughtBy": [
+        "food-web"
+      ]
+    },
+    {
+      "concept": "activated-sludge",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "activated-sludge",
+      "page": "carbon-cycle",
+      "taughtBy": [
+        "carbon-cycle"
+      ]
+    },
+    {
+      "concept": "activated-sludge",
+      "page": "dissolution-saturation",
+      "taughtBy": [
+        "dissolution-saturation"
+      ]
+    },
+    {
+      "concept": "nutrient-removal-eutrophication",
+      "page": "food-web",
+      "taughtBy": [
+        "food-web"
+      ]
+    },
+    {
+      "concept": "nutrient-removal-eutrophication",
+      "page": "dissolution-saturation",
+      "taughtBy": [
+        "dissolution-saturation"
+      ]
+    },
+    {
+      "concept": "river-oxygen-sag",
+      "page": "dissolution-saturation",
+      "taughtBy": [
+        "dissolution-saturation"
+      ]
+    },
+    {
+      "concept": "river-oxygen-sag",
+      "page": "externalities",
+      "taughtBy": [
+        "externalities"
+      ]
+    },
+    {
+      "concept": "river-oxygen-sag",
+      "page": "food-web",
+      "taughtBy": [
+        "food-web"
+      ]
+    },
+    {
+      "concept": "septic-tank-sanitation",
+      "page": "density",
+      "taughtBy": [
+        "density"
+      ]
+    },
+    {
+      "concept": "septic-tank-sanitation",
+      "page": "public-health",
+      "taughtBy": [
+        "positive-predictive-value",
+        "epidemic-r0"
+      ]
+    },
+    {
+      "concept": "wastewater-frontier",
+      "page": "public-health",
+      "taughtBy": [
+        "positive-predictive-value",
+        "epidemic-r0"
+      ]
+    },
+    {
+      "concept": "wastewater-frontier",
+      "page": "membrane-transport",
+      "taughtBy": [
+        "membrane-transport"
+      ]
+    },
+    {
+      "concept": "wastewater-frontier",
+      "page": "water-cycle",
+      "taughtBy": [
+        "water-cycle"
+      ]
+    },
+    {
       "concept": "spontaneity-total-entropy",
       "page": "thermodynamics",
       "taughtBy": [
@@ -23893,31 +24007,31 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4078318,
+  "sizeBytes": 4090705,
   "questionsBytes": 173006,
-  "combinedBytes": 4251324,
-  "indexBytes": 75985,
+  "combinedBytes": 4263711,
+  "indexBytes": 76233,
   "chunkBytes": {
     "math.nodes": 72088,
-    "math.edges": 217082,
+    "math.edges": 217481,
     "math.questions": 36438,
     "waves.nodes": 86427,
-    "waves.edges": 180343,
+    "waves.edges": 180777,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
     "circuits.edges": 92254,
     "circuits.questions": 12351,
     "systems.nodes": 45956,
-    "systems.edges": 142637,
+    "systems.edges": 143035,
     "systems.questions": 21577,
     "measurement.nodes": 66743,
-    "measurement.edges": 260598,
+    "measurement.edges": 260982,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
-    "matter.edges": 100838,
+    "matter.edges": 101291,
     "matter.questions": 7898,
     "life.nodes": 186635,
-    "life.edges": 180008,
+    "life.edges": 181991,
     "life.questions": 2806,
     "earth.nodes": 75375,
     "earth.edges": 114484,
@@ -23928,8 +24042,8 @@
     "society.nodes": 405460,
     "society.edges": 566564,
     "society.questions": 3743,
-    "tech.nodes": 80221,
-    "tech.edges": 135066,
+    "tech.nodes": 85387,
+    "tech.edges": 140398,
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3036,
@@ -23942,7 +24056,7 @@
     "titles.zh.earth": 3294,
     "titles.zh.computing": 24823,
     "titles.zh.society": 17838,
-    "titles.zh.tech": 3851,
+    "titles.zh.tech": 4093,
     "titles.en.math": 3582,
     "titles.en.waves": 4106,
     "titles.en.circuits": 1871,
@@ -23953,7 +24067,7 @@
     "titles.en.earth": 4001,
     "titles.en.computing": 27455,
     "titles.en.society": 20741,
-    "titles.en.tech": 4616
+    "titles.en.tech": 4894
   },
   "titleBytes": {
     "titles.zh.math": 3036,
@@ -23966,7 +24080,7 @@
     "titles.zh.earth": 3294,
     "titles.zh.computing": 24823,
     "titles.zh.society": 17838,
-    "titles.zh.tech": 3851,
+    "titles.zh.tech": 4093,
     "titles.en.math": 3582,
     "titles.en.waves": 4106,
     "titles.en.circuits": 1871,
@@ -23977,11 +24091,11 @@
     "titles.en.earth": 4001,
     "titles.en.computing": 27455,
     "titles.en.society": 20741,
-    "titles.en.tech": 4616
+    "titles.en.tech": 4894
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 103440
+  "upfrontBytes": 103688
 }

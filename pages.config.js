@@ -413,6 +413,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-rocks-form",
   "how-fluids-flow",
   "why-cities-grow",
+  "where-wastewater-goes",
   "scarcity-moves"
 ];
 
@@ -3458,6 +3459,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "自来水是怎么来的？从河水到水龙头：混凝、沉淀、过滤、消毒，再靠水塔和水泵送上楼。水塔有什么用、为什么有氯味、能不能直接喝，配六个能动手的模型。", en: "How is drinking water treated, how do water towers work, and is tap water safe to drink? Follow it from river to tap, with six models you can try." },
     tags: [{ zh: "自来水", en: "Tap Water" }, { zh: "水处理", en: "Water Treatment" }, { zh: "水塔", en: "Water Towers" }, { zh: "长文", en: "Long-form Essay" }],
     category: "tech", subtopic: "water", stage: "senior", status: "live", path: "tech/water/how-tap-water-reaches-you/", created: "2026-12-24"
+  },
+  {
+    slug: "where-wastewater-goes",
+    title: { zh: "污水处理的流程和化粪池原理：马桶冲下去的水去哪了", en: "How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush" },
+    desc: { zh: "马桶冲下去的水去哪了？跟着它走一遍：存水弯、下水道、格栅、活性污泥、除氮除磷、再生水，再看化粪池原理和湿巾能不能冲马桶，配五个能动手的模型。", en: "Where does toilet water go? Follow it through the sewer, the bacteria of a sewage treatment plant or a septic tank, and back to the river, with five models." },
+    tags: [{ zh: "污水处理", en: "Sewage Treatment" }, { zh: "化粪池", en: "Septic Tanks" }, { zh: "活性污泥", en: "Activated Sludge" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "tech", subtopic: "water", stage: "senior", status: "live", path: "tech/water/where-wastewater-goes/", created: "2026-12-24"
   }
 ];
 /* ===== END GENERATED: KNOWLEDGE_PAGES ===== */

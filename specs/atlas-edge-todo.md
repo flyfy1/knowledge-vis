@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2977 linked page pairs · 1895 covered by an atlas edge · 14 with no concept on one side · **1068 to do**.
+2996 linked page pairs · 1910 covered by an atlas edge · 14 with no concept on one side · **1072 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -1256,6 +1256,10 @@ anchor; a link to the page top has no anchor).
 
 - `water-cycle#step1` → `pressure#step3`
 - `water-cycle#step8` → `pressure#step3`
+
+## 水循环：蒸发、凝结、降水、径流的过程和顺序 / The Water Cycle: Steps in Order, From Evaporation to Runoff → 污水处理的流程和化粪池原理：马桶冲下去的水去哪了 / How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush
+
+- `water-cycle#step4` → `where-wastewater-goes#ch8`: water-cycle → ?
 
 ## 水循环：蒸发、凝结、降水、径流的过程和顺序 / The Water Cycle: Steps in Order, From Evaporation to Runoff → 气候反馈 · 一笔一笔对上能量账 / Climate Feedback · Balance the Energy Ledger
 
@@ -4693,3 +4697,15 @@ anchor; a link to the page top has no anchor).
 ## 自来水是怎么来的，能直接喝吗 / How Water Treatment and Water Towers Work: From River to Tap → 疫苗是怎么保护人的 / How Vaccines Protect You and the People Around You
 
 - `how-tap-water-reaches-you#ch4` → `how-vaccines-work`: disinfection-ct-value → ?
+
+## 污水处理的流程和化粪池原理：马桶冲下去的水去哪了 / How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
+
+- `where-wastewater-goes#ch2` → `how-fluids-flow#ch6`: sewer-trap-gravity-flow → reynolds-number
+
+## 污水处理的流程和化粪池原理：马桶冲下去的水去哪了 / How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush → 碳循环 · 大气里的碳去了哪里 / The Carbon Cycle · Where the Atmosphere’s Carbon Goes
+
+- `where-wastewater-goes#ch5` → `carbon-cycle`: activated-sludge → ?
+
+## 污水处理的流程和化粪池原理：马桶冲下去的水去哪了 / How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush → 水循环：蒸发、凝结、降水、径流的过程和顺序 / The Water Cycle: Steps in Order, From Evaporation to Runoff
+
+- `where-wastewater-goes#ch8` → `water-cycle`

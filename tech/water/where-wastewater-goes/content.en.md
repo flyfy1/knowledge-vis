@@ -37,7 +37,7 @@ A city washes tonnes of waste away every day.<br>Who eats it? {.sub}
 
 **In a town with sewers, water from toilets, sinks and showers runs downhill through sloping pipes to a treatment plant. The plant screens out rubbish and lets heavy matter sink. Then it blows air through a large tank of bacteria, which eat what is dissolved in the water. The bacteria clump together and settle, leaving clear water, which is disinfected where needed and released to a river or cleaned further for reuse. Where there are no sewers, a septic tank often does the job: solids settle in the tank, the clearer water soaks into the soil, and the sludge is pumped out every few years.** Chapters 1 to 3 follow the water out of the house. Chapters 4 to 6 go through the treatment plant, and chapter 7 shows what happens if you skip it. Chapter 8 covers sludge, biogas and reuse. Chapter 9 explains septic tanks and asks how many people have safe sanitation. Chapter 10 visits the frontier, including how sewage reveals an epidemic, and chapter 11 lists what should never go down the drain. {.lead}
 
-This essay was written by an AI. Numbers from the models are computed on the page; limits and statistics were checked against the sources listed at the end. It explains principles. It does not replace notices from your utility, and it is not a guide for designing pipes or septic tanks. How the water reached your home is the first half of the story: <a href="../how-tap-water-reaches-you/">How Water Treatment and Water Towers Work</a>. {.note}
+This essay was written by an AI. Numbers from the models are computed on the page; limits and statistics were checked against the sources listed at the end. It explains principles. It does not replace notices from your utility, and it is not a guide for designing pipes or septic tanks. How the water reached your home is the first half of the story: [[how-tap-water-reaches-you|How Water Treatment and Water Towers Work]]. {.note}
 
 ## Where does toilet water go? {#ch1}
 
@@ -143,7 +143,7 @@ No. Two litres a second in a 0.2 m pipe run at {=ch2.lowv} m/s. In a 0.5 m pipe 
 
 Where the land is flat, the sewer gets deeper and deeper, until a pumping station lifts the water so that it can flow downhill again.
 
-The model assumes steady flow in a clean, straight pipe. Real pipes have grease, roots and cracks. Manning’s equation is for turbulent flow; slow, smooth flow in narrow tubes follows another rule, see <a href="../../../physics/mechanics/how-fluids-flow/#ch6">how fluids flow</a>. The standard is written for a full pipe, and a nearly empty one runs slower, so small sewers still need flushing from time to time. {.take}
+The model assumes steady flow in a clean, straight pipe. Real pipes have grease, roots and cracks. Manning’s equation is for turbulent flow; slow, smooth flow in narrow tubes follows another rule, see [[how-fluids-flow#ch6|how fluids flow]]. The standard is written for a full pipe, and a nearly empty one runs slower, so small sewers still need flushing from time to time. {.take}
 
 ## Why do sewers overflow when it rains? {#ch3}
 
@@ -215,7 +215,7 @@ Start with what is cheap: catch what can be caught, and let sink what will sink.
 
 First come the **screens**, rows of upright bars. The EPA’s primer describes some with gaps of about half an inch, or 13 mm. Rags, plastic and sticks catch on them and are raked off by machine. Next is the **grit chamber**, where sand and small stones sink before they can wear out the equipment. All of this goes to landfill or is burned.
 
-Then comes the **primary settling tank**. Water drifts slowly through a wide tank, heavy matter sinks, and grease floats up and is skimmed off. The rule is the same as in a drinking-water plant: area counts, not depth. See <a href="../how-tap-water-reaches-you/#ch2">chapter 2 of the first essay</a>. The difference is that there, chemicals first make fine grains clump; here the solids are larger and more plentiful, and often settle without help.
+Then comes the **primary settling tank**. Water drifts slowly through a wide tank, heavy matter sinks, and grease floats up and is skimmed off. The rule is the same as in a drinking-water plant: area counts, not depth. See [[how-tap-water-reaches-you#ch2|chapter 2 of the first essay]]. The difference is that there, chemicals first make fine grains clump; here the solids are larger and more plentiful, and often settle without help.
 
 **Try it once.** An open-access textbook says this step removes 25 to 35% of the BOD₅. At 30%, {=ch4.kept} of our town’s {=ch1.food} kg settles and {=ch4.left} kg stays in the water, {=ch4.mgl} mg in every litre. The same book counts 60 g of suspended solids per person per day; if 60% of that settles, it comes to {=ch4.sludge} kg. Sludge is about 98% water, so those solids fill {=ch4.wet} m³. Chapter 8 follows them.
 
@@ -330,7 +330,7 @@ Phosphorus does not turn into a gas. It can only be removed as a solid. One way 
 
 ### Is treated sewage disinfected? {#h.disinfect .sub3}
 
-The earlier steps remove many germs but not all. Before release the water may be treated with chlorine or ultraviolet light; how they work is in <a href="../how-tap-water-reaches-you/#ch4">chapter 4 of the first essay</a>. The aim is different here. Tap water should keep a little chlorine to protect it on the way. Water going to a river should not, because chlorine harms river life, so it is often removed again. China’s 2025 amendment sets the limit for faecal coliforms at 10,000 per litre for water released and 1,000 for water reused. One stated reason is to avoid over-chlorinating and harming rivers.
+The earlier steps remove many germs but not all. Before release the water may be treated with chlorine or ultraviolet light; how they work is in [[how-tap-water-reaches-you#ch4|chapter 4 of the first essay]]. The aim is different here. Tap water should keep a little chlorine to protect it on the way. Water going to a river should not, because chlorine harms river life, so it is often removed again. China’s 2025 amendment sets the limit for faecal coliforms at 10,000 per litre for water released and 1,000 for water reused. One stated reason is to avoid over-chlorinating and harming rivers.
 
 The oxygen gained per kilowatt-hour depends on equipment, temperature and depth, and our 100 kg of nitrogen is a round assumption. Real plants measure as they go and turn the blowers down when there is enough oxygen. {.take}
 

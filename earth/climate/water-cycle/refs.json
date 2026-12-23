@@ -18,6 +18,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "s5e",
+   "to": "where-wastewater-goes",
+   "anchor": "ch8"
+  },
+  {
    "from": "s7p",
    "to": "climate-feedback",
    "anchor": "step0"
@@ -47,6 +52,15 @@
    "links": [
     {
      "from": "ch1",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "where-wastewater-goes",
+   "links": [
+    {
+     "from": "ch8",
      "to": null
     }
    ]

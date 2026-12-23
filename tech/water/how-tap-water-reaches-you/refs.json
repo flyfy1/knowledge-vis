@@ -3,6 +3,11 @@
  "page": "how-tap-water-reaches-you",
  "refs": [
   {
+   "from": "hero.note",
+   "to": "where-wastewater-goes",
+   "anchor": null
+  },
+  {
    "from": "ch1.p1",
    "to": "water-cycle",
    "anchor": null
@@ -115,6 +120,23 @@
     {
      "from": "step2",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "where-wastewater-goes",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch4",
+     "to": "ch2"
+    },
+    {
+     "from": "ch6",
+     "to": "ch4"
     }
    ]
   }

@@ -18,6 +18,11 @@
    "anchor": "ch9"
   },
   {
+   "from": "s3e",
+   "to": "where-wastewater-goes",
+   "anchor": "ch5"
+  },
+  {
    "from": "x3p1",
    "to": "why-dynasties-cycle",
    "anchor": "ch2"
@@ -203,6 +208,15 @@
     {
      "from": "ch5",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "where-wastewater-goes",
+   "links": [
+    {
+     "from": "ch5",
+     "to": null
     }
    ]
   }

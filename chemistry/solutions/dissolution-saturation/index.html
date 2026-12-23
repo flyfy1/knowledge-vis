@@ -8,7 +8,7 @@
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="style.css">
 <script src="../../../canvas-label-guard.js"></script>
-<script src="i18n.js?v=20261202a"></script>
+<script src="i18n.js?v=20261224a"></script>
   <link rel="stylesheet" href="../../../edition-compare.css">
 <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261224a">
 </head>
@@ -42,7 +42,7 @@
 <p class="readout" id="s2-ro" aria-live="polite"></p><p class="readout" data-i18n="s2result">结论：饱和 = 溶解与结晶速率相等（动态平衡），不是静止。条件：一阶速率模型，kc = 0.08 /s 取教学值；动画 1 s 对应模型 4 s。</p>
 </div></section>
 <section class="step" id="step3" data-step="3"><div class="step-inner">
-<p class="step-kicker" data-i18n="s3k">第 3 步 · 多浓才算饱</p><h2 data-i18n="s3t">怎么用一个数说清溶液有多浓，什么时候饱和？</h2><p class="explain" data-i18n-html="s3e">这一步要回答：溶液有多浓，怎么判断饱和没饱和？<strong>溶质质量分数</strong> = 已溶解的溶质质量 ÷ 溶液总质量（溶质 + 水）。拖溶质质量和水量，选物质和温度：溶质多于「溶解度 × 水量 ÷ 100」时，多的部分沉底，溶液浓度停在饱和值。</p>
+<p class="step-kicker" data-i18n="s3k">第 3 步 · 多浓才算饱</p><h2 data-i18n="s3t">怎么用一个数说清溶液有多浓，什么时候饱和？</h2><p class="explain" data-i18n-html="s3e">这一步要回答：溶液有多浓，怎么判断饱和没饱和？<strong>溶质质量分数</strong> = 已溶解的溶质质量 ÷ 溶液总质量（溶质 + 水）。拖溶质质量和水量，选物质和温度：溶质多于「溶解度 × 水量 ÷ 100」时，多的部分沉底，溶液浓度停在饱和值。氧气也能溶在水里，河里的氧够不够鱼用，见<a href="../../../tech/water/where-wastewater-goes/#ch7">《污水处理的流程和化粪池原理》第 7 章</a>。</p>
 <div class="stage"><p class="stage-title" data-i18n="s3stage">左：烧杯颜色越深越浓；右：竖条是浓度，横线是该温度下的饱和浓度</p><canvas id="s3-cv" height="320" tabindex="0" role="img" data-i18n-aria="s3canvas" aria-label="烧杯和浓度竖条：浓度随溶质增加上升，到饱和线后不再上升"></canvas></div>
 <div class="controls"><label for="s3-sol"><span data-i18n="s3sol">溶质</span><select id="s3-sol" data-step="3"></select></label><label for="s3-T"><span><span data-i18n="s3T">温度</span> <output id="s3-T-o" for="s3-T"></output></span><input id="s3-T" data-step="3" type="range" min="0" max="80" step="10" value="20"></label><label for="s3-m"><span><span data-i18n="s3m">溶质质量</span> <output id="s3-m-o" for="s3-m"></output></span><input id="s3-m" data-step="3" type="range" min="0" max="80" step="1" value="30"></label><label for="s3-w"><span><span data-i18n="s3w">水的质量</span> <output id="s3-w-o" for="s3-w"></output></span><input id="s3-w" data-step="3" type="range" min="50" max="300" step="10" value="100"></label></div>
 <p class="readout" id="s3-ro" aria-live="polite"></p><p class="readout" data-i18n="s3result">结论：饱和溶液的质量分数 = S ÷ (100 + S)，只由溶解度（温度和物质）决定，与水量多少无关。条件：S 为本页近似数据；本页不讨论过饱和。</p>
@@ -69,6 +69,7 @@
       <li data-i18n-html="site.bl.1"><a href="../../reactions/which-way-reactions-go/">一个反应往哪边走，能走多远</a>：<a href="../../reactions/which-way-reactions-go/#ch6">该文第 6 章</a></li>
       <li data-i18n-html="site.bl.2"><a href="../../../food/flavor/how-soy-sauce-gets-its-flavor/">酱油是怎么酿出来的</a>：<a href="../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10">该文第 10 章</a></li>
       <li data-i18n-html="site.bl.3"><a href="../../../food/flavor/why-fermented-tofu-tastes-good/">酱豆腐为什么好吃</a>：<a href="../../../food/flavor/why-fermented-tofu-tastes-good/#ch4">该文第 4 章</a>；<a href="../../../food/flavor/why-fermented-tofu-tastes-good/#ch9">该文第 9 章</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../../tech/water/where-wastewater-goes/">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href="../../../tech/water/where-wastewater-goes/#ch6">该文第 6 章</a></li>
     </ul>
   </div>
 </section><footer class="site-foot" data-i18n="foot">溶解与饱和 · 由 Claude Sonnet 经 Mini Claude Code 构建 · 纯静态双语页</footer>

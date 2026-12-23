@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1907 个概念 · 3322 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1914 个概念 · 3335 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -4577,9 +4577,11 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 蒸发吸热、凝结放热：制冷剂与沸点 / Evaporation absorbs heat, condensation releases it: refrigerants and boiling point | ../tech/home/how-a-heat-pump-moves-heat/#ch1 | how-a-heat-pump-moves-heat |
 | 奥托循环与压缩比 / The Otto cycle and compression ratio | ../tech/vehicles/how-an-engine-moves-a-car/#ch2 | how-an-engine-moves-a-car |
 | 光电容积脉搏波：用光数心跳 / Photoplethysmography: counting heartbeats with light | ../tech/devices/what-a-smartwatch-can-measure/#ch2 | what-a-smartwatch-can-measure |
+| 存水弯与下水道坡度 / Traps and sewer slopes | ../tech/water/where-wastewater-goes/#ch2 | where-wastewater-goes |
 | 扩频码与相关接收 / Spreading codes and correlation | ../tech/networks/how-gps-finds-you/#ch3 | how-gps-finds-you |
 | X 光衰减：骨头为什么是白的 / X-ray attenuation: why bone shows up white | ../tech/medical/how-we-see-inside-the-body/#ch1 | how-we-see-inside-the-body |
 | 加速度计：弹簧上的检测质量 / Accelerometer: a proof mass on a spring | ../tech/devices/inside-a-phone/#accel | inside-a-phone |
+| 活性污泥：养一池细菌吃污水 / Activated sludge: bacteria that eat sewage | ../tech/water/where-wastewater-goes/#ch5 | where-wastewater-goes |
 | 延迟决定能消到多高的频率 / Delay sets the highest frequency that can be cancelled | ../tech/home/how-noise-cancelling-works/#ch3 | how-noise-cancelling-works |
 | CT：从投影重建断面（拉东变换与滤波反投影） / CT: rebuilding a slice from projections (Radon transform and filtered back-projection) | ../tech/medical/how-we-see-inside-the-body/#ch2 | how-we-see-inside-the-body |
 | 扭矩、功率与变速箱 / Torque, power and the gearbox | ../tech/vehicles/how-an-engine-moves-a-car/#ch4 | how-an-engine-moves-a-car |
@@ -4596,6 +4598,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 电离层延迟与双频改正 / Ionospheric delay and dual-frequency correction | ../tech/networks/how-gps-finds-you/#ch5 | how-gps-finds-you |
 | 跟着负荷曲线调度 / Following the load curve | ../tech/energy/how-electricity-reaches-you/#ch3 | how-electricity-reaches-you |
 | 电动机怎么产生扭矩 / How an electric motor makes torque | ../tech/vehicles/how-an-engine-moves-a-car/#ch5 | how-an-engine-moves-a-car |
+| 除氮除磷与富营养化 / Removing nitrogen and phosphorus: eutrophication | ../tech/water/where-wastewater-goes/#ch6 | where-wastewater-goes |
 | B 超：回声时间、声阻抗和多普勒 / Ultrasound: echo timing, acoustic impedance and Doppler | ../tech/medical/how-we-see-inside-the-body/#ch3 | how-we-see-inside-the-body |
 | 自适应滤波与 LMS / Adaptive filters and LMS | ../tech/home/how-noise-cancelling-works/#ch7 | how-noise-cancelling-works |
 | 电容触摸屏与插值定位 / Capacitive touch and interpolation | ../tech/devices/inside-a-phone/#touch | inside-a-phone |
@@ -4606,12 +4609,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 多径与城市峡谷 / Multipath and urban canyons | ../tech/networks/how-gps-finds-you/#ch6 | how-gps-finds-you |
 | 血氧仪：两种颜色的光与肤色证据 / Pulse oximetry: two colours of light, and the evidence on skin tone | ../tech/devices/what-a-smartwatch-can-measure/#ch5 | what-a-smartwatch-can-measure |
 | 余氯：自来水为什么有氯味 / Chlorine residual: why tap water smells | ../tech/water/how-tap-water-reaches-you/#ch5 | how-tap-water-reaches-you |
+| 河流的氧垂曲线与生化需氧量 / The oxygen sag and biochemical oxygen demand | ../tech/water/where-wastewater-goes/#ch7 | where-wastewater-goes |
 | 房子漏多少热：UA、度日数和采暖费 / How much heat a house loses: UA, degree days and the heating bill | ../tech/home/how-a-heat-pump-moves-heat/#ch5 | how-a-heat-pump-moves-heat |
 | 载波相位与厘米级定位 / Carrier phase and centimetre positioning | ../tech/networks/how-gps-finds-you/#ch10 | how-gps-finds-you |
 | 手表卡路里为什么误差大 / Why calories on a watch are far off | ../tech/devices/what-a-smartwatch-can-measure/#ch6 | what-a-smartwatch-can-measure |
 | 被动隔音，以及为什么还听得见人声 / Passive isolation, and why voices still get through | ../tech/home/how-noise-cancelling-works/#ch8 | how-noise-cancelling-works |
 | 辐射剂量：毫希沃特、本底和各种检查 / Radiation dose: millisieverts, background and common scans | ../tech/medical/how-we-see-inside-the-body/#ch9 | how-we-see-inside-the-body |
 | 动能回收与高速风阻 / Regenerative braking and motorway drag | ../tech/vehicles/how-an-engine-moves-a-car/#ch7 | how-an-engine-moves-a-car |
+| 化粪池原理与安全的厕所 / Septic tanks and safe sanitation | ../tech/water/where-wastewater-goes/#ch9 | where-wastewater-goes |
 | 散粒噪声与多帧叠加 / Shot noise and frame stacking | ../tech/devices/inside-a-phone/#camera | inside-a-phone |
 | 变压器与交直流之争 / The transformer and AC vs DC | ../tech/energy/how-electricity-reaches-you/#ch5 | how-electricity-reaches-you |
 | 水塔与水头：水面多高，压力多大 / Water towers and head: height sets the pressure | ../tech/water/how-tap-water-reaches-you/#ch6 | how-tap-water-reaches-you |
@@ -4624,6 +4629,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 通透模式 / Transparency mode | ../tech/home/how-noise-cancelling-works/#ch9 | how-noise-cancelling-works |
 | 手表的健康提醒有几成是真的 / How many smartwatch alerts are real | ../tech/devices/what-a-smartwatch-can-measure/#ch9 | what-a-smartwatch-can-measure |
 | 从油井到车轮：电车和电网 / Well-to-wheel emissions and the grid | ../tech/vehicles/how-an-engine-moves-a-car/#ch8 | how-an-engine-moves-a-car |
+| 湿巾能冲马桶吗：哪些东西不能冲 / What not to flush: wet wipes, grease and medicines | ../tech/water/where-wastewater-goes/#ch11 | where-wastewater-goes |
 | 汽车动力的前沿（2026） / The frontier of car powertrains (2026) | ../tech/vehicles/how-an-engine-moves-a-car/#ch10 | how-an-engine-moves-a-car |
 | 饮用水的前沿（2026） / The frontier of drinking water (2026) | ../tech/water/how-tap-water-reaches-you/#ch10 | how-tap-water-reaches-you |
 | 鸭子曲线与净负荷 / The duck curve and net load | ../tech/energy/how-electricity-reaches-you/#ch8 | how-electricity-reaches-you |
@@ -4631,6 +4637,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 降噪的前沿：更早听到、适应每个人、挑着消 / The noise-cancelling frontier: hear earlier, fit each wearer, choose what to remove | ../tech/home/how-noise-cancelling-works/#ch11 | how-noise-cancelling-works |
 | 压缩：只存猜不中的部分 / Compression: store only the surprise | ../tech/devices/inside-a-phone/#compress | inside-a-phone |
 | 卫星导航前沿（2026） / The satellite navigation frontier (2026) | ../tech/networks/how-gps-finds-you/#ch10 | how-gps-finds-you |
+| 污水的前沿（2026） / The frontier of wastewater (2026) | ../tech/water/where-wastewater-goes/#ch10 | where-wastewater-goes |
 | 可穿戴健康监测：未解的问题（2026） / Wearable health monitoring: open questions (2026) | ../tech/devices/what-a-smartwatch-can-measure/#ch10 | what-a-smartwatch-can-measure |
 | 储能与往返效率 / Grid storage and round-trip efficiency | ../tech/energy/how-electricity-reaches-you/#ch9 | how-electricity-reaches-you |
 | 路径损耗与香农容量 / Path loss and Shannon capacity | ../tech/devices/inside-a-phone/#radio | inside-a-phone |
@@ -4674,7 +4681,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-405 个页面拥有 1904 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+406 个页面拥有 1911 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -9414,6 +9421,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 水塔与水头：水面多高，压力多大 / Water towers and head: height sets the pressure | `tech/water/how-tap-water-reaches-you/#ch6` |
 | 管网漏损与水锤 / Leaking mains and water hammer | `tech/water/how-tap-water-reaches-you/#ch7` |
 | 饮用水的前沿（2026） / The frontier of drinking water (2026) | `tech/water/how-tap-water-reaches-you/#ch10` |
+
+### 污水处理的流程和化粪池原理：马桶冲下去的水去哪了 / How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush
+
+`tech/water/where-wastewater-goes/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 存水弯与下水道坡度 / Traps and sewer slopes | `tech/water/where-wastewater-goes/#ch2` |
+| 活性污泥：养一池细菌吃污水 / Activated sludge: bacteria that eat sewage | `tech/water/where-wastewater-goes/#ch5` |
+| 除氮除磷与富营养化 / Removing nitrogen and phosphorus: eutrophication | `tech/water/where-wastewater-goes/#ch6` |
+| 河流的氧垂曲线与生化需氧量 / The oxygen sag and biochemical oxygen demand | `tech/water/where-wastewater-goes/#ch7` |
+| 化粪池原理与安全的厕所 / Septic tanks and safe sanitation | `tech/water/where-wastewater-goes/#ch9` |
+| 湿巾能冲马桶吗：哪些东西不能冲 / What not to flush: wet wipes, grease and medicines | `tech/water/where-wastewater-goes/#ch11` |
+| 污水的前沿（2026） / The frontier of wastewater (2026) | `tech/water/where-wastewater-goes/#ch10` |
 
 <!-- /GENERATED:registry-concepts -->
 

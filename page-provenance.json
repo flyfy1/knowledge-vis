@@ -5678,6 +5678,21 @@
       "path": "society/cities/why-cities-grow/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "where-wastewater-goes": {
+      "developer": "Claude Code",
+      "edition": "claude-code-where-wastewater-goes-20261224",
+      "kind": "original",
+      "sourceRevision": "0c521eedd5545f31d7066c792dd330afbac8481a",
+      "previousSourceRevision": "0c521eedd5545f31d7066c792dd330afbac8481a",
+      "scope": {
+        "zh": "整篇长文从零编写：马桶冲下去的水去哪了？；下水道为什么不臭，又为什么不堵？；下大雨时，污水为什么会溢出来？；污水进了处理厂，先做什么？；活性污泥是什么？；为什么要一直吹气，又为什么要除氮除磷？；污水直接排进河里会怎样？；污泥去哪了，处理过的水能再用吗？；化粪池是什么原理？没有下水道的地方怎么办？；从污水里怎么看出疫情？；湿巾能冲马桶吗？哪些东西不能冲？",
+        "en": "Whole essay written from scratch: Where does toilet water go?; Why don’t drains smell, and why don’t sewers clog?; Why do sewers overflow when it rains?; What happens first at a sewage treatment plant?; What is activated sludge?; Why do plants blow air, and why remove nitrogen and phosphorus?; What happens if sewage goes straight into a river?; Where does the sludge go, and can treated water be reused?; How does a septic tank work, and what if there is no sewer?; How can sewage reveal an epidemic?; Can you flush wet wipes? What should never go down the drain?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "tech/water/where-wastewater-goes/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

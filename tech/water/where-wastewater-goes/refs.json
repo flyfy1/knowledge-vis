@@ -3,9 +3,24 @@
  "page": "where-wastewater-goes",
  "refs": [
   {
+   "from": "hero.note",
+   "to": "how-tap-water-reaches-you",
+   "anchor": null
+  },
+  {
    "from": "ch2.p3",
    "to": "pressure",
    "anchor": null
+  },
+  {
+   "from": "ch2.limit",
+   "to": "how-fluids-flow",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "how-tap-water-reaches-you",
+   "anchor": "ch2"
   },
   {
    "from": "ch5.p2",
@@ -38,6 +53,11 @@
    "anchor": null
   },
   {
+   "from": "ch6.p7",
+   "to": "how-tap-water-reaches-you",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch7.p6",
    "to": "externalities",
    "anchor": null
@@ -58,19 +78,69 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "food-web",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "logistic-growth",
+   "links": [
+    {
+     "from": "step6",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "dissolution-saturation",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "water-cycle",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "externalities",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-tap-water-reaches-you",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    }
+   ]
+  }
+ ],
  "related": [
   "pressure",
-  "logistic-growth",
-  "food-web",
   "enzymes",
   "carbon-cycle",
-  "dissolution-saturation",
-  "externalities",
   "density",
   "public-health",
-  "membrane-transport",
-  "water-cycle"
+  "membrane-transport"
  ],
  "bindings": [
   "ch1.food",

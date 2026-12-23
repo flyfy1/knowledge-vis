@@ -383,6 +383,7 @@ window.ESSAY_COPY.en = {
   "site.bl.5": "<a href=\"../../../math/geometry/similarity-scaling/\">Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently</a>: <a href=\"../../../math/geometry/similarity-scaling/#step2\">its step 2</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.bl.6": "<a href=\"../../matter/pressure/\">Pressure</a>: <a href=\"../../matter/pressure/#step3\">its step 3</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.bl.7": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch2\">its chapter 2</a> → <a href=\"#ch8\">this page chapter 8</a>; <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch6\">its chapter 6</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.8": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch2\">its chapter 2</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/kinetic-theory/\">The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/newton-laws/\">Newton’s Laws of Motion · F = ma, Tuned by Hand</a>",

@@ -189,7 +189,7 @@ nav6: "Fastest at K/2"
 k6: "Fastest at K/2"
 :::
 
-Keep two quantities apart. The per-capita rate r(1 − N/K) is largest at the start, but the whole population's gain per hour, dN/dt = rN(1 − N/K), multiplies it by N. When N is small each individual adds a lot but there are few of them; near K there are many, but each adds almost nothing. Both ends are slow. As a function of N, dN/dt is a downward parabola with its peak at **N = K/2** and maximum rK/4; that is where the S-curve is steepest, a point called the **inflection point**. The charts below fix r = 0.5 per hour, K = 600, N₀ = 10. {#s3e .explain}
+Keep two quantities apart. The per-capita rate r(1 − N/K) is largest at the start, but the whole population's gain per hour, dN/dt = rN(1 − N/K), multiplies it by N. When N is small each individual adds a lot but there are few of them; near K there are many, but each adds almost nothing. Both ends are slow. As a function of N, dN/dt is a downward parabola with its peak at **N = K/2** and maximum rK/4; that is where the S-curve is steepest, a point called the **inflection point**. The charts below fix r = 0.5 per hour, K = 600, N₀ = 10. Sewage plants keep a tankful of bacteria growing to eat the waste; see [[where-wastewater-goes#ch5|How Sewage Treatment and Septic Tanks Work, chapter 5]]. {#s3e .explain}
 
 ::: html step6-2
 c3a: "S-curve with its tangent"

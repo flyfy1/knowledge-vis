@@ -13,6 +13,11 @@
    "anchor": "step1"
   },
   {
+   "from": "s2e",
+   "to": "where-wastewater-goes",
+   "anchor": "ch6"
+  },
+  {
    "from": "s4e",
    "to": "population-ecology",
    "anchor": "step2"
@@ -33,7 +38,17 @@
    "anchor": "step2"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "where-wastewater-goes",
+   "links": [
+    {
+     "from": "ch5",
+     "to": null
+    }
+   ]
+  }
+ ],
  "related": [],
  "bindings": []
 }

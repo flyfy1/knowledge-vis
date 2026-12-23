@@ -30,7 +30,7 @@ const STR = {
     nav2: "2 无谓损失",
     s2step: "第 2 步 · ",
     s2k: "无谓损失",
-    s2e: "<b>这一步回答：多生产的部分为什么不值得？</b>在最优产量 Q* 与市场产量 Q<sub>m</sub> 之间，每多一件的社会成本（红线）都高于买者愿付的价格（青线），红色三角就是无谓损失 = ½·e·(Q<sub>m</sub> − Q*)。其中 Q<sub>m</sub> − Q* = e/(b + d)：供给线越陡，多生产的越少。拖动 e 与供给斜率 d。",
+    s2e: "<b>这一步回答：多生产的部分为什么不值得？</b>在最优产量 Q* 与市场产量 Q<sub>m</sub> 之间，每多一件的社会成本（红线）都高于买者愿付的价格（青线），红色三角就是无谓损失 = ½·e·(Q<sub>m</sub> − Q*)。其中 Q<sub>m</sub> − Q* = e/(b + d)：供给线越陡，多生产的越少。拖动 e 与供给斜率 d。上游把污水排进河里，下游的人来承担，就是一个例子，见<a href=\"../../../tech/water/where-wastewater-goes/#ch7\">《污水处理的流程和化粪池原理》第 7 章</a>。",
     s2cv: "市场产量与最优产量之间的红色无谓损失三角形",
     lblSlope: "供给斜率 d（×0.1）",
     s3t: "每件产品征多少税，才能让市场自己停在最优产量？",
@@ -122,7 +122,8 @@ const STR = {
     "site.bl.8": "<a href=\"../../../economics/public-finance/where-taxes-fall/\">税和限价：写在谁头上，落在谁头上</a>：<a href=\"../../../economics/public-finance/where-taxes-fall/#ch7\">该文第 7 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.9": "<a href=\"../../../society/cities/why-cities-grow/\">城市为什么越来越大，为什么会莫名堵车</a>：<a href=\"../../../society/cities/why-cities-grow/#ch8\">该文第 8 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.10": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">陌生人为什么能合作</a>：<a href=\"../../../society/cooperation/why-strangers-cooperate/#ch8\">该文第 8 章</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.11": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.11": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.12": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch7\">该文第 7 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -153,7 +154,7 @@ const STR = {
     nav2: "2 Deadweight loss",
     s2step: "Step 2 · ",
     s2k: "The deadweight loss",
-    s2e: "<b>This step answers: why are the extra units not worth producing?</b> Between the optimal quantity Q* and the market quantity Q<sub>m</sub>, each extra unit costs society more (red line) than buyers are willing to pay (cyan line); the red triangle is the deadweight loss = ½·e·(Q<sub>m</sub> − Q*). Here Q<sub>m</sub> − Q* = e/(b + d): the steeper the supply line, the smaller the over-production. Drag e and the supply slope d.",
+    s2e: "<b>This step answers: why are the extra units not worth producing?</b> Between the optimal quantity Q* and the market quantity Q<sub>m</sub>, each extra unit costs society more (red line) than buyers are willing to pay (cyan line); the red triangle is the deadweight loss = ½·e·(Q<sub>m</sub> − Q*). Here Q<sub>m</sub> − Q* = e/(b + d): the steeper the supply line, the smaller the over-production. Drag e and the supply slope d. Sewage put into a river upstream, at the cost of people downstream, is one example; see <a href=\"../../../tech/water/where-wastewater-goes/#ch7\">How Sewage Treatment and Septic Tanks Work, chapter 7</a>.",
     s2cv: "The red deadweight-loss triangle between the market quantity and the optimal quantity",
     lblSlope: "Supply slope d (×0.1)",
     s3t: "How large a per-unit tax makes the market stop at the optimal quantity by itself?",
@@ -245,7 +246,8 @@ const STR = {
     "site.bl.8": "<a href=\"../../../economics/public-finance/where-taxes-fall/\">Where Taxes and Price Caps Really Fall</a>: <a href=\"../../../economics/public-finance/where-taxes-fall/#ch7\">its chapter 7</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.9": "<a href=\"../../../society/cities/why-cities-grow/\">Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason?</a>: <a href=\"../../../society/cities/why-cities-grow/#ch8\">its chapter 8</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.10": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">Why Strangers Cooperate</a>: <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch8\">its chapter 8</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.11": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.11": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.12": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch7\">its chapter 7</a>"
   }
 };
 let currentLang = 'en';

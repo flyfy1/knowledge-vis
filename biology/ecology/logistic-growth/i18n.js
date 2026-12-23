@@ -116,7 +116,7 @@ const STR = {
     h6t: "为什么在 K/2 时增长最快？",
     nav6: "K/2 最快",
     k6: "K/2 最快",
-    s3e: "注意区分两个量：个体平均增长率 r(1 − N/K) 一开始最大；但整个种群每小时的新增数 dN/dt = rN(1 − N/K) 还要乘上 N。N 小时每个个体贡献多但个体少，N 接近 K 时个体多但每个几乎不贡献，两头都慢。dN/dt 关于 N 是一条开口向下的抛物线，最高点在 <strong>N = K/2</strong>，最大值为 rK/4；这时 S 形曲线最陡，这个点叫<strong>拐点</strong>。下图固定 r = 0.5/小时、K = 600、N₀ = 10。",
+    s3e: "注意区分两个量：个体平均增长率 r(1 − N/K) 一开始最大；但整个种群每小时的新增数 dN/dt = rN(1 − N/K) 还要乘上 N。N 小时每个个体贡献多但个体少，N 接近 K 时个体多但每个几乎不贡献，两头都慢。dN/dt 关于 N 是一条开口向下的抛物线，最高点在 <strong>N = K/2</strong>，最大值为 rK/4；这时 S 形曲线最陡，这个点叫<strong>拐点</strong>。下图固定 r = 0.5/小时、K = 600、N₀ = 10。污水厂靠养一池细菌来吃掉脏东西，见<a href=\"../../../tech/water/where-wastewater-goes/#ch5\">《污水处理的流程和化粪池原理》第 5 章</a>。",
     c3a: "S 形曲线及其切线",
     c3b: "增长速度 dN/dt 与 N 的关系（抛物线）",
     lgTangent: "此刻的切线（斜率 = dN/dt）",
@@ -226,7 +226,8 @@ const STR = {
     "site.bl.15": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.16": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">陌生人为什么能合作</a>：<a href=\"../../../society/cooperation/why-strangers-cooperate/#ch8\">该文第 8 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.17": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.18": "<a href=\"../../../society/population/why-fewer-babies/\">人口为什么会变少、变老</a>：<a href=\"../../../society/population/why-fewer-babies/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.18": "<a href=\"../../../society/population/why-fewer-babies/\">人口为什么会变少、变老</a>：<a href=\"../../../society/population/why-fewer-babies/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.19": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch5\">该文第 5 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -343,7 +344,7 @@ const STR = {
     h6t: "Why is growth fastest at K/2?",
     nav6: "Fastest at K/2",
     k6: "Fastest at K/2",
-    s3e: "Keep two quantities apart. The per-capita rate r(1 − N/K) is largest at the start, but the whole population's gain per hour, dN/dt = rN(1 − N/K), multiplies it by N. When N is small each individual adds a lot but there are few of them; near K there are many, but each adds almost nothing. Both ends are slow. As a function of N, dN/dt is a downward parabola with its peak at <strong>N = K/2</strong> and maximum rK/4; that is where the S-curve is steepest, a point called the <strong>inflection point</strong>. The charts below fix r = 0.5 per hour, K = 600, N₀ = 10.",
+    s3e: "Keep two quantities apart. The per-capita rate r(1 − N/K) is largest at the start, but the whole population's gain per hour, dN/dt = rN(1 − N/K), multiplies it by N. When N is small each individual adds a lot but there are few of them; near K there are many, but each adds almost nothing. Both ends are slow. As a function of N, dN/dt is a downward parabola with its peak at <strong>N = K/2</strong> and maximum rK/4; that is where the S-curve is steepest, a point called the <strong>inflection point</strong>. The charts below fix r = 0.5 per hour, K = 600, N₀ = 10. Sewage plants keep a tankful of bacteria growing to eat the waste; see <a href=\"../../../tech/water/where-wastewater-goes/#ch5\">How Sewage Treatment and Septic Tanks Work, chapter 5</a>.",
     c3a: "S-curve with its tangent",
     c3b: "Growth speed dN/dt against N (a parabola)",
     lgTangent: "tangent now (slope = dN/dt)",
@@ -453,7 +454,8 @@ const STR = {
     "site.bl.15": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.16": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">Why Strangers Cooperate</a>: <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch8\">its chapter 8</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.17": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.18": "<a href=\"../../../society/population/why-fewer-babies/\">Why Populations Shrink and Age</a>: <a href=\"../../../society/population/why-fewer-babies/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.18": "<a href=\"../../../society/population/why-fewer-babies/\">Why Populations Shrink and Age</a>: <a href=\"../../../society/population/why-fewer-babies/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.19": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch5\">its chapter 5</a>"
   }
 };
 let currentLang = 'en';

@@ -3,6 +3,11 @@
  "page": "externalities",
  "refs": [
   {
+   "from": "s2e",
+   "to": "where-wastewater-goes",
+   "anchor": "ch7"
+  },
+  {
    "from": "s3e",
    "to": "why-cities-grow",
    "anchor": "ch8"
@@ -110,6 +115,15 @@
     {
      "from": "ch1",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "where-wastewater-goes",
+   "links": [
+    {
+     "from": "ch7",
+     "to": null
     }
    ]
   }

@@ -7,9 +7,11 @@ Inertia and grid frequency
 Evaporation absorbs heat, condensation releases it: refrigerants and boiling point
 The Otto cycle and compression ratio
 Photoplethysmography: counting heartbeats with light
+Traps and sewer slopes
 Spreading codes and correlation
 X-ray attenuation: why bone shows up white
 Accelerometer: a proof mass on a spring
+Activated sludge: bacteria that eat sewage
 Delay sets the highest frequency that can be cancelled
 CT: rebuilding a slice from projections (Radon transform and filtered back-projection)
 Torque, power and the gearbox
@@ -26,6 +28,7 @@ Heart rate variability (RMSSD) and missed beats
 Ionospheric delay and dual-frequency correction
 Following the load curve
 How an electric motor makes torque
+Removing nitrogen and phosphorus: eutrophication
 Ultrasound: echo timing, acoustic impedance and Doppler
 Adaptive filters and LMS
 Capacitive touch and interpolation
@@ -36,12 +39,14 @@ MRI: precession, T1/T2 and k-space
 Multipath and urban canyons
 Pulse oximetry: two colours of light, and the evidence on skin tone
 Chlorine residual: why tap water smells
+The oxygen sag and biochemical oxygen demand
 How much heat a house loses: UA, degree days and the heating bill
 Carrier phase and centimetre positioning
 Why calories on a watch are far off
 Passive isolation, and why voices still get through
 Radiation dose: millisieverts, background and common scans
 Regenerative braking and motorway drag
+Septic tanks and safe sanitation
 Shot noise and frame stacking
 The transformer and AC vs DC
 Water towers and head: height sets the pressure
@@ -54,6 +59,7 @@ Three-phase power
 Transparency mode
 How many smartwatch alerts are real
 Well-to-wheel emissions and the grid
+What not to flush: wet wipes, grease and medicines
 The frontier of car powertrains (2026)
 The frontier of drinking water (2026)
 The duck curve and net load
@@ -61,6 +67,7 @@ The heat pump frontier: houses as batteries, cold-climate field data, industrial
 The noise-cancelling frontier: hear earlier, fit each wearer, choose what to remove
 Compression: store only the surprise
 The satellite navigation frontier (2026)
+The frontier of wastewater (2026)
 Wearable health monitoring: open questions (2026)
 Grid storage and round-trip efficiency
 Path loss and Shannon capacity

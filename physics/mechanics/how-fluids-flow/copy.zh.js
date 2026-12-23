@@ -383,6 +383,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.5": "<a href=\"../../../math/geometry/similarity-scaling/\">相似与缩放 · 长度、面积、体积各变几倍</a>：<a href=\"../../../math/geometry/similarity-scaling/#step2\">该课第 2 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.6": "<a href=\"../../matter/pressure/\">压强</a>：<a href=\"../../matter/pressure/#step3\">该课第 3 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.7": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>：<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch2\">该文第 2 章</a> → <a href=\"#ch8\">本页第 8 章</a>；<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch6\">该文第 6 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.8": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch2\">该文第 2 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/kinetic-theory/\">气体压强的微观图景 · 撞墙的账本</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/newton-laws/\">牛顿运动定律 · F = ma 是调出来的</a>",

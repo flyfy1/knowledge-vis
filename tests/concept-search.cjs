@@ -1647,6 +1647,17 @@ chapters.push(
   ['幽灵堵车', 'phantom traffic jam', CITIES + '#ch9'],
   ['甜甜圈效应', 'donut effect', CITIES + '#ch10'],
 );
+// where-wastewater-goes (2026-12-24, tech/water).
+const SEWAGE = 'tech/water/where-wastewater-goes/';
+chapters.push(
+  ['存水弯', 'why do drains smell', SEWAGE + '#ch2'],
+  ['活性污泥法', 'sewage treatment process', SEWAGE + '#ch5'],
+  ['富营养化', 'eutrophication', SEWAGE + '#ch6'],
+  ['氧垂曲线', 'biochemical oxygen demand', SEWAGE + '#ch7'],
+  ['化粪池原理', 'how does a septic tank work', SEWAGE + '#ch9'],
+  ['湿巾能冲马桶吗', 'can you flush wet wipes', SEWAGE + '#ch11'],
+  ['污水监测疫情', 'wastewater surveillance', SEWAGE + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

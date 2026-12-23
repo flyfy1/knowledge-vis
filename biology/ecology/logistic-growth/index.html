@@ -96,7 +96,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="k6">K/2 最快</p>
     <h2 data-i18n="h6t">为什么在 K/2 时增长最快？</h2>
-    <p class="explain" data-i18n-html="s3e">注意区分两个量：个体平均增长率 r(1 − N/K) 一开始最大；但整个种群每小时的新增数 dN/dt = rN(1 − N/K) 还要乘上 N。N 小时每个个体贡献多但个体少，N 接近 K 时个体多但每个几乎不贡献，两头都慢。dN/dt 关于 N 是一条开口向下的抛物线，最高点在 <strong>N = K/2</strong>，最大值为 rK/4；这时 S 形曲线最陡，这个点叫<strong>拐点</strong>。下图固定 r = 0.5/小时、K = 600、N₀ = 10。</p>
+    <p class="explain" data-i18n-html="s3e">注意区分两个量：个体平均增长率 r(1 − N/K) 一开始最大；但整个种群每小时的新增数 dN/dt = rN(1 − N/K) 还要乘上 N。N 小时每个个体贡献多但个体少，N 接近 K 时个体多但每个几乎不贡献，两头都慢。dN/dt 关于 N 是一条开口向下的抛物线，最高点在 <strong>N = K/2</strong>，最大值为 rK/4；这时 S 形曲线最陡，这个点叫<strong>拐点</strong>。下图固定 r = 0.5/小时、K = 600、N₀ = 10。污水厂靠养一池细菌来吃掉脏东西，见<a href="../../../tech/water/where-wastewater-goes/#ch5">《污水处理的流程和化粪池原理》第 5 章</a>。</p>
     <div class="stage twin"><canvas id="c3" height="320" role="img" data-i18n-aria="c3a" aria-label="S 形曲线及其切线"></canvas><canvas id="c3b" height="320" role="img" data-i18n-aria="c3b" aria-label="增长速度 dN/dt 与 N 的关系（抛物线）"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="lgLog">逻辑斯蒂增长</span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="lgTangent">此刻的切线（斜率 = dN/dt）</span></span><span class="lg"><span class="sw sw-green"></span><span data-i18n="lgParab">dN/dt = rN(1 − N/K)</span></span></p>
 <div class="controls"><label><span data-i18n="tSlider">时刻 t（小时）</span><output id="t3v"></output><input id="t3" data-step="3" type="range" min="0" max="24" step="0.2" value="3"></label></div>
@@ -204,6 +204,7 @@ N(t) = K / (1 + ((K − N₀)/N₀)·e^(−rt))</p><p data-i18n="boundary">模�
       <li data-i18n-html="site.bl.16"><a href="../../../society/cooperation/why-strangers-cooperate/">陌生人为什么能合作</a>：<a href="../../../society/cooperation/why-strangers-cooperate/#ch8">该文第 8 章</a> → <a href="#step2">本页第 2 步</a></li>
       <li data-i18n-html="site.bl.17"><a href="../../../society/networks/how-small-choices-become-big-patterns/">每个人只动一小步，为什么结果这么极端</a>：<a href="../../../society/networks/how-small-choices-become-big-patterns/#ch2">该文第 2 章</a> → <a href="#step2">本页第 2 步</a></li>
       <li data-i18n-html="site.bl.18"><a href="../../../society/population/why-fewer-babies/">人口为什么会变少、变老</a>：<a href="../../../society/population/why-fewer-babies/#ch5">该文第 5 章</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.19"><a href="../../../tech/water/where-wastewater-goes/">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href="../../../tech/water/where-wastewater-goes/#ch5">该文第 5 章</a></li>
     </ul>
   </div>
 </section><footer class="site-foot" data-i18n="foot">种群增长：S 形曲线与 J 形曲线 · 由 Claude Code 构建（claude-opus-5-5 编写，claude-opus-5-6 合并修订）</footer><script src="model.js?v=20261223v"></script><script src="app.js?v=20261223v"></script><script defer src="../../../site-nav.js?v=sn-20261224a"></script>
