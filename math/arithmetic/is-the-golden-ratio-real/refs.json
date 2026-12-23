@@ -1,0 +1,147 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "is-the-golden-ratio-real",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "similarity-scaling",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "parabola",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "real-number-line",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "why-notes-sound-good-together",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch3.p8",
+   "to": "patterns-sequences",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch3.p8",
+   "to": "sequences-series",
+   "anchor": null
+  },
+  {
+   "from": "ch4.p2",
+   "to": "polygon-angles",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch6.p8",
+   "to": "how-small-choices-become-big-patterns",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch8.p9",
+   "to": "numbers-lie",
+   "anchor": "c4"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "why-we-choose-badly",
+   "anchor": "ch7"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "real-number-line",
+  "parabola",
+  "polygon-angles",
+  "sequences-series",
+  "patterns-sequences",
+  "how-small-choices-become-big-patterns",
+  "symmetry-rotation",
+  "similarity-scaling",
+  "numbers-lie",
+  "why-we-choose-badly"
+ ],
+ "bindings": [
+  "phi",
+  "phi6",
+  "inv",
+  "ch1.root5",
+  "ch1.long",
+  "ch1.short",
+  "ch1.c1",
+  "ch1.c2",
+  "ch1.other",
+  "ch1.lo",
+  "ch1.hi",
+  "ch2.piErr",
+  "ch2.phiErr",
+  "ch3.r12",
+  "ch3.e12",
+  "ch3.odd2",
+  "ch3.odd10",
+  "ch3.phi2",
+  "ch4.cos",
+  "ch5.golden3",
+  "ch5.pct",
+  "ch5.any",
+  "ch5.none",
+  "ch5.off1",
+  "ch5.gap",
+  "ch5.g137",
+  "ch5.g120",
+  "ch5.g995",
+  "ch5.hex",
+  "ch6.a1",
+  "ch6.a7",
+  "ch6.a01",
+  "ch6.a001",
+  "ch6.luc",
+  "ch6.bare",
+  "ch6.hold",
+  "ch6.luc3",
+  "ch6.gerb",
+  "ch7.turn",
+  "ch7.gturn",
+  "ch7.half",
+  "ch7.quarter",
+  "ch7.err",
+  "ch7.err2",
+  "ch7.crust",
+  "ch8.plan",
+  "ch8.front",
+  "ch8.need",
+  "ch8.apex",
+  "ch8.apr",
+  "ch8.slant",
+  "ch8.pr",
+  "ch8.phi4",
+  "ch8.pi",
+  "ch8.pi0",
+  "ch8.perr",
+  "ch8.pierr",
+  "ch8.boxes",
+  "ch8.any",
+  "ch8.mean",
+  "ch8.thin",
+  "ch8.few",
+  "ch8.m2",
+  "ch8.m3",
+  "ch8.mtwo",
+  "ch9.mun",
+  "ch9.cal",
+  "ch9.munA",
+  "ch9.calA",
+  "ch10.card",
+  "ch10.cardErr",
+  "ch10.dali",
+  "ch10.mri",
+  "ch10.steps",
+  "ch10.x1",
+  "ch10.x2"
+ ]
+}

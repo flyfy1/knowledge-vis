@@ -1,0 +1,66 @@
+{
+  "slug": "is-the-golden-ratio-real",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261223a",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；史料、测量和论文在写作时逐条打开来源，记录在 BRIEF.md，只看过摘要的在页尾注明；模型数字由页面代码算出并有测试钉住。2026-12-23 由另一个 Claude Code 会话独立评审，改正了鹦鹉螺、帕特农、审美实验和芽模型的表述。",
+    "en": "Written by Claude Code (claude-opus-5-6). Sources for the history, measurements and papers were opened while writing and are logged in BRIEF.md, and those seen only as abstracts are named at the foot of the page; every model number comes from the page's own code and is pinned by tests. Independently reviewed on 2026-12-23 by a separate Claude Code session, which corrected the accounts of the nautilus, the Parthenon, the preference studies and the bud model."
+  },
+  "dynamicKeys": {
+    "u": [
+      "deg",
+      "pct",
+      "x"
+    ],
+    "ch3.say": [
+      "line"
+    ],
+    "ch5.say": [
+      "gold",
+      "spoke",
+      "loose",
+      "fib",
+      "cousin"
+    ],
+    "ch6.say": [
+      "run",
+      "flat",
+      "mid",
+      "gold",
+      "cousin",
+      "wild"
+    ],
+    "ch7.say": [
+      "gold",
+      "half",
+      "shell",
+      "any"
+    ],
+    "ch8.say": [
+      "flat",
+      "hit",
+      "miss"
+    ],
+    "ch9.say": [
+      "go",
+      "gold",
+      "same",
+      "moved"
+    ]
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ]
+}
