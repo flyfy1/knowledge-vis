@@ -386,7 +386,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.cat": "Society & Collective Choice",
   "site.crumb.sub": "Inequality and Opportunity",
   "site.bl.title": "Linked from",
-  "site.bl.1": "<a href=\"../../../demos/scarcity-moves/\">Scarcity Moves</a>: <a href=\"../../../demos/scarcity-moves/#ch9\">its chapter 9</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.1": "<a href=\"../../../demos/scarcity-moves/\">Scarcity Moves</a>: <a href=\"../../../demos/scarcity-moves/#c9\">its chapter 9</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.2": "<a href=\"../../../economics/labour/where-wages-come-from/\">Where Wages Come From, and What AI Changes</a>: <a href=\"../../../economics/labour/where-wages-come-from/#ch4\">its chapter 4</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.3": "<a href=\"../../../economics/macro/how-an-economy-is-measured/\">How an Economy Is Measured</a>: <a href=\"../../../economics/macro/how-an-economy-is-measured/#ch5\">its chapter 5</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.4": "<a href=\"../../../economics/markets/why-housing-costs-so-much/\">Why Housing Costs So Much</a>: <a href=\"../../../economics/markets/why-housing-costs-so-much/#ch6\">its chapter 6</a> → <a href=\"#ch10\">this page chapter 10</a>",

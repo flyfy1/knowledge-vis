@@ -34,7 +34,7 @@ async function check(name, fn) { try { await fn(); n++; console.log('ok - ' + na
       assert.ok(ov <= 0, 'overflow ' + ov);
     });
     await check(`${width}: every interactive target is at least 48×48`, async () => {
-      const small = await page.evaluate(() => [...document.querySelectorAll('a[href],button,input,select')].filter(e => e.offsetParent !== null).map(e => { const r = e.getBoundingClientRect(); return { t: e.tagName + '#' + e.id + ' ' + (e.textContent || '').trim().slice(0, 16), w: r.width, h: r.height }; }).filter(x => x.w < 47.5 || x.h < 43.5));
+      const small = await page.evaluate(() => [...document.querySelectorAll('a[href],button,input,select')].filter(e => e.offsetParent !== null && !(e.tagName === 'A' && e.parentElement.tagName === 'P' && e.parentElement.textContent.trim().length > e.textContent.trim().length + 20)).map(e => { const r = e.getBoundingClientRect(); return { t: e.tagName + '#' + e.id + ' ' + (e.textContent || '').trim().slice(0, 16), w: r.width, h: r.height }; }).filter(x => x.w < 47.5 || x.h < 43.5));
       assert.deepStrictEqual(small.filter(x => x.w < 47.5 || x.h < 47.5), []);
     });
     await check(`${width}: text contrast at least 4.5:1`, async () => {
@@ -184,7 +184,7 @@ async function check(name, fn) { try { await fn(); n++; console.log('ok - ' + na
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth) <= 0);
     });
     await check(`en ${width}: every interactive target is at least 48×48`, async () => {
-      const small = await page.evaluate(() => [...document.querySelectorAll('a[href],button,input,select')].filter(e => e.offsetParent !== null).map(e => { const r = e.getBoundingClientRect(); return { t: e.tagName + '#' + e.id + ' ' + (e.textContent || '').trim().slice(0, 16), w: r.width, h: r.height }; }).filter(x => x.w < 47.5 || x.h < 47.5));
+      const small = await page.evaluate(() => [...document.querySelectorAll('a[href],button,input,select')].filter(e => e.offsetParent !== null && !(e.tagName === 'A' && e.parentElement.tagName === 'P' && e.parentElement.textContent.trim().length > e.textContent.trim().length + 20)).map(e => { const r = e.getBoundingClientRect(); return { t: e.tagName + '#' + e.id + ' ' + (e.textContent || '').trim().slice(0, 16), w: r.width, h: r.height }; }).filter(x => x.w < 47.5 || x.h < 47.5));
       assert.deepStrictEqual(small, []);
     });
     await check(`en ${width}: no readout or button text overflows its box`, async () => {

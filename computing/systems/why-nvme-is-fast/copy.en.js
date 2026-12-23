@@ -3,7 +3,7 @@ window.ESSAY_COPY = window.ESSAY_COPY || {};
 window.ESSAY_COPY.en = {
   "doc.title": "Why NVMe Is So Fast · An Interactive Essay",
   "doc.desc": "Why does switching from SATA/AHCI to NVMe over PCIe multiply storage speed? Eight interactive models trace the shift from latency breakdown, bus lanes, and 64K parallel queues to ring buffers, NAND channels, write amplification, polling, and PCIe 6.0 GPUDirect.",
-  "nav.back": "← Knowledge Index",
+  "nav.back": "← Knowledge Graph",
   "hero.kicker": "Systems Architecture · Interactive Essay",
   "hero.title": "Why NVMe Is So Fast",
   "hero.sub": "What actually changed from HDD and SATA/AHCI?",
@@ -187,7 +187,7 @@ window.ESSAY_COPY.en = {
   "ch8.take": "<strong>Four things to take away:</strong> Whenever someone asks why NVMe is fast, it comes down to: <strong>1.</strong> PCIe lanes wired straight to the CPU instead of narrow SATA; <strong>2.</strong> 64K per-core lock-free queues instead of AHCI's 1×32 spinlock; <strong>3.</strong> Host-RAM ring buffers + posted doorbells + DMA instead of uncached MMIO reads; <strong>4.</strong> High queue depth to feed parallel NAND dies, plus Trim and headroom to keep write amplification low.",
   "ch8.say": "Loading {size} GB of weights via <em>{path}</em> achieves <em>{bw}</em> in <em>{time}</em> with <em>{copies}</em> CPU memory copies.",
   "footer.sources": "<strong>Models & Sources:</strong> Each model is implemented locally and pinned by node tests. Bus and protocol figures reference NVM Express Base Specification 2.0 / 2.1 and PCI-SIG PCIe 4.0/5.0/6.0; queuing and polling models follow Linux blk-mq, io_uring (IOPOLL), and SPDK architectures; NAND latency and WAF follow standard steady-state FTL/GC models; 2026 enterprise SSD specs reference Micron (Feb 2026) and Samsung (Jul 2026) announcements.",
-  "footer.related": "<strong>Related on this site:</strong> <a href=\"../why-compute-waits-for-memory/#ch4\">Why Compute Waits for Memory · Little's Law & Memory Wall</a> · <a href=\"../switches-that-compute/#ch7\">Switches That Compute · Clocks & Pipeline Beats</a> · <a href=\"../../../\">Back to Knowledge Index</a>",
+  "footer.related": "<strong>Related on this site:</strong> <a href=\"../why-compute-waits-for-memory/#ch4\">Why Compute Waits for Memory · Little's Law & Memory Wall</a> · <a href=\"../switches-that-compute/#ch7\">Switches That Compute · Clocks & Pipeline Beats</a> · <a href=\"../../../\">Back to Knowledge Graph</a>",
   "cv.ch1.current": "Selected setup",
   "cv.ch1.ref": "Baseline (NVMe 75 us)",
   "cv.ch1.hddNote": "HDD 8500 us off-scale (share shown)",

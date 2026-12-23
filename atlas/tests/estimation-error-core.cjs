@@ -1,6 +1,7 @@
 'use strict';
+// Byte pins: the commit they first named (3c576204) is no longer in the repository; they now name dfe9f1e3a, which added this test.
 const fs=require('fs'),vm=require('vm'),cp=require('node:child_process'),assert=require('node:assert/strict'),{load,validate}=require('./data-quality.cjs');
-const source=fs.readFileSync('probability/stochastic/monte-carlo/app.js','utf8'),old=cp.execFileSync('git',['show','3c576204:montecarlo/app.js'],{encoding:'utf8'});
+const source=fs.readFileSync('probability/stochastic/monte-carlo/app.js','utf8'),old=cp.execFileSync('git',['show','dfe9f1e3a5c8d5868012f58487b52c12f02d004b:montecarlo/app.js'],{encoding:'utf8'});
 const sampler=s=>s.slice(s.indexOf('function mulberry32'),s.indexOf('/* 第 1 步：半径'));assert.equal(sampler(source),sampler(old),'PRNG and point-in-circle sampler untouched');
 const ctx={};vm.runInNewContext(sampler(source)+source.slice(source.indexOf('function piErrorStats'),source.indexOf('function s2StepSingle'))+';this.api={stats:piErrorStats,variance:mcSampleVariance,sample:makePiSampler};',ctx);const{stats,variance,sample}=ctx.api;
 const d=load(),route=d.trails.find(t=>t.id==='uncertainty');assert.ok(d.nodes.length>=39);assert.ok(d.edges.length>=51);assert.ok(d.trails.length>=14);assert.deepEqual(route.nodes,['variance','montecarlo']);assert.deepEqual(route.stationTasks.map(t=>t.href),['../probability/statistics/central-limit-theorem/#step3','../probability/stochastic/monte-carlo/#step2']);assert.deepEqual(validate(d).errors,[]);

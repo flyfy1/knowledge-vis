@@ -338,7 +338,7 @@ const CHROME_TEXT = {
   en: { aria: 'Breadcrumb', home: 'Home', bl: 'Linked from', rel: 'Related pages', ch: n => `chapter ${n}`, src: n => `its chapter ${n}`, here: 'this page', step: n => `step ${n}`, srcStep: n => `its step ${n}` },
 };
 // The source side of a backlink row: an essay chapter (chN, 该文第 N 章) or a lesson step (stepN, 该课第 N 步; Phase 3).
-const srcLabel = (t, from) => (/^step\d+$/.test(from) ? t.srcStep(from.slice(4)) : /^ch\d+$/.test(from) ? t.src(from.slice(2)) : '#' + from);
+const srcLabel = (t, from) => (/^step\d+$/.test(from) ? t.srcStep(from.slice(4)) : /^ch?\d+$/.test(from) ? t.src(from.replace(/^ch?/, '')) : '#' + from);
 const RUNTIME = /\{[a-zA-Z_][\w]*\}/g, HAS_RUNTIME = /\{[a-zA-Z_][\w]*\}/;
 
 function readJson(f) { return JSON.parse(fs.readFileSync(f, 'utf8')); }
@@ -468,6 +468,15 @@ function loadBindings(dir, errors) {
 // Every link between live pages, scanned once per site: [{ src, dst, from, to }] (src, dst: registry rows; from: the source
 // chapter "chN" or null; to: the target anchor or null). Self-links are left out. Used for backlinks (below) and by
 // scripts/build-registry.cjs for the registry's ref edges, so both see the same links.
+// The anchor of the section whose strings are keyed `chN.*`: normally #chN. Some hand-written pages keep those keys
+// with sections named #cN; a back-link there must name the anchor that exists.
+function sectionId(dir, prefix) {
+  const file = path.join(dir, 'index.html');
+  const html = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
+  const short = prefix.replace(/^ch(?=\d)/, 'c');
+  return short !== prefix && !html.includes(`id="${prefix}"`) && html.includes(`id="${short}"`) ? short : prefix;
+}
+
 function scanLinks(site) {
   if (site._links) return site._links;
   const all = [];
@@ -507,7 +516,7 @@ function scanLinks(site) {
       for (const [k, v] of entries) for (const m of String(v).matchAll(/href=\\?["']([^"'\\]+)\\?["']/g)) {
         const r = resolveHref(site, p.path, m[1]);
         if (!r || r[0] === p) continue;
-        all.push({ src: p, dst: r[0], from: k && /^(ch|step)\d+\./.test(k) ? k.split('.')[0] : null, to: r[1] });
+        all.push({ src: p, dst: r[0], from: k && /^(ch|step)\d+\./.test(k) ? sectionId(d, k.split('.')[0]) : null, to: r[1] });
       }
     }
   }

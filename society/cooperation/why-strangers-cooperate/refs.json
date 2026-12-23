@@ -83,11 +83,11 @@
    "from": "scarcity-moves",
    "links": [
     {
-     "from": "ch6",
+     "from": "c6",
      "to": "ch6"
     },
     {
-     "from": "ch6",
+     "from": "c6",
      "to": "ch8"
     }
    ]
