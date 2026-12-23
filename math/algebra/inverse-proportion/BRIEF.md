@@ -26,3 +26,8 @@ The title, description and first heading now say "inversely proportional" with t
 ## 2026-12-23 independent review (Claude Code, claude-opus-5-6)
 
 Examples recomputed, all right. Corrected: in step 4 the worker slider went down to 5 while the drawing and the readout stopped at 10; the slider now starts at 10. One garbled Chinese sentence in step 2.
+
+## 2026-12-23 merged with the Claude Code edition (Claude Code, claude-opus-5-6)
+
+Owner's decision: one edition per topic. Moved: the graph of y = k/x for any sign of k and x, with its quadrants and the gap at x = 0, now the second half of step 2 (this page only drew k > 0, x > 0). As text: why the curve never reaches the axis, and a graph made of separate points (steps 3 and 5 there), in the Q&A.
+Not borrowed: the pinned rectangle and the stretching step (steps 0 and 1 here), the four-situation sorter (step 3 here plus the first question of the Q&A).

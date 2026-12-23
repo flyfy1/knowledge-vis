@@ -3,6 +3,11 @@
  "page": "inverse-proportion",
  "refs": [
   {
+   "from": "s2br",
+   "to": "coordinate-plane",
+   "anchor": "step4"
+  },
+  {
    "from": "fa3",
    "to": "ohms-law",
    "anchor": "step0"

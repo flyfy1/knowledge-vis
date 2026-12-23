@@ -616,11 +616,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "inverse-proportion",
-  "original": "inverse-proportion",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "llm-sampling",
   "original": "llm-sampling",
   "model": "claude-opus-5-5"
