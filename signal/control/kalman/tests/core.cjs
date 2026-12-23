@@ -147,4 +147,15 @@ for (let i = 0; i <= 8; i++) ok(html.includes(`id="step${i}"`) && html.includes(
   const r4 = [...figs(4).matchAll(/<tr><td>([\d.]+)<\/td><td>([\d.]+)<\/td><td>([\d.]+)<\/td><td data-i18n="([^"]+)">/g)]; ok(r4.length === 5, 'five ratios');
   for (const r of r4) { const s = M.steady(+r[1], 1); near(+r[2], s.K, 6e-4, 'settled K'); near(+r[3], s.sdPost, 6e-3, 'settled sd'); near(parseFloat(STRINGS.en[r[4]]), 2 / s.K - 1, 0.06, 'window'); } }
 
+// ---- moving average against Kalman through a sudden change ----
+for (const s of M.SEEDS) {
+  const J = (w, q) => M.cmpRun('jump', w, q, s), U = (w, q) => M.cmpRun('turn', w, q, s);
+  ok(J(20, 1).sMa.before < J(2, 1).sMa.before && J(20, 1).sMa.after > J(2, 1).sMa.after, 'a wider window is calmer before and later after');
+  ok(J(5, 0.03).sKf.before < J(5, 1).sKf.before && J(5, 0.03).sKf.after > J(5, 1).sKf.after, 'so is a small expected change');
+  ok(U(10, 0.1).sMa.before > 4 && U(10, 0.1).sKf.before < 0.7, 'the average trails the cart, the filter does not');
+  ok(U(10, 0.01).sKf.after > 6 && U(10, 0.3).sKf.after < 1, 'too firm a belief in a steady speed fails after the turn');
+}
+ok(M.catchUp(10, 0.3).ma === 9 && M.catchUp(10, 0.3).kf === 8 && M.catchUp(10, 0.01).kf === null, 'readings to cover 90 % of the jump');
+{ const Q = 0.09, r = M.steady(0.3, 1), P = r.Pp; near(P, (P + Q) / (P + Q + 1), 1e-12, 'the Riccati equation holds'); }
+
 console.log(`PASS kalman core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);

@@ -215,6 +215,27 @@ function draw3() {
   $('r3').textContent = t('s3readout', { q: fq(q), rmse: run.rmse.toFixed(3), cl: run.claimed.toFixed(3), verdict, mr: run.measRmse.toFixed(3), bq: fq(cv.best.q), br: cv.best.rmse.toFixed(3) });
 }
 
+/* ---------- step 4: moving average against Kalman through a sudden change ---------- */
+const s6 = { kind: 'jump' };
+function draw6() {
+  const W6 = num('w6'), q = M.QGRID[num('q6')], o = M.cmpRun(s6.kind, W6, q, 11), jump = s6.kind === 'jump', N = M.S6.N;
+  $('w6v').textContent = W6; $('q6v').textContent = q.toFixed(q < 0.1 ? 3 : 2) + (jump ? ' m' : ' m/s');
+  document.querySelectorAll('[data-change]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.change === s6.kind)));
+  let { ctx, W, H } = fitCanvas($('c6'));
+  const A = panel(ctx, W, { top: 26, bottom: H - 26, xMin: 0, xMax: N, yMin: jump ? -4 : -4, yMax: jump ? 8 : 56, xTicks: true, xSteps: [20, 25, 50], minPx: 34, title: t('c6a') });
+  clip(ctx, A); vline(ctx, A.x(M.S6.at), A.P.t, A.P.b, C.ghost, [3, 4], 0.7);
+  o.z.forEach((v, k) => dot(ctx, A.x(k), A.y(v), C.raw, 1.8));
+  poly(ctx, o.truth.map((v, k) => [A.x(k), A.y(v)]), C.orange, 1.6, [5, 3]);
+  poly(ctx, o.ma.map((v, k) => [A.x(k), A.y(v)]), C.text, 1.8); poly(ctx, o.kf.map((v, k) => [A.x(k), A.y(v)]), C.cyan, 2.2); ctx.restore();
+  ({ ctx, W, H } = fitCanvas($('c6b')));
+  const er = est => est.map((v, k) => v - o.truth[k]), eM = er(o.ma), eK = er(o.kf), top = Math.max(4.5, ...eM.map(Math.abs), ...eK.map(Math.abs)) * 1.05;
+  const B = panel(ctx, W, { top: 26, bottom: H - 26, xMin: 0, xMax: N, yMin: -top, yMax: top, xTicks: true, xSteps: [20, 25, 50], minPx: 34, title: t('c6b') });
+  clip(ctx, B); vline(ctx, B.x(M.S6.at), B.P.t, B.P.b, C.ghost, [3, 4], 0.7);
+  poly(ctx, eM.map((v, k) => [B.x(k), B.y(v)]), C.text, 1.8); poly(ctx, eK.map((v, k) => [B.x(k), B.y(v)]), C.cyan, 2.2); ctx.restore();
+  const f = v => v.toFixed(2), c = jump ? M.catchUp(W6, q) : null, n = v => (v === null ? t('r6never') : v === 1 ? t('r6n1') : t('r6n', { n: v }));
+  $('r6').textContent = t('r6', { mb: f(o.sMa.before), kb: f(o.sKf.before), rb: f(o.sRaw.before), ma: f(o.sMa.after), ka: f(o.sKf.after), ra: f(o.sRaw.after), x: jump ? t('r6x', { cm: n(c.ma), ck: n(c.kf) }) : '' }).trim();
+}
+
 /* ---------- step 4: position and velocity ---------- */
 const s4 = { seed: 0, zoom: false };
 function draw4() {
@@ -288,7 +309,7 @@ function draw5() {
   $('r5').textContent = t('s5readout', { before: g.before.toFixed(2), sv: g.svBefore.toFixed(3), peak: g.peak.toFixed(2), ratio: g.ratio.toFixed(2), rec, maxerr: g.maxerr.toFixed(2) });
 }
 
-function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); draw5(); }
+function refresh() { draw0(); draw1(); draw2(); draw3(); draw6(); draw4(); draw5(); }
 
 function setup() {
   ['sp0', 'sr0', 'w0'].forEach(id => $(id).addEventListener('input', draw0));
@@ -309,6 +330,8 @@ function setup() {
   $('all2').addEventListener('click', () => { stopAnim('s2'); s2.half = 2 * N2; draw2(); });
 
   $('q3').addEventListener('input', draw3);
+  ['w6', 'q6'].forEach(id => $(id).addEventListener('input', draw6));
+  document.querySelectorAll('[data-change]').forEach(b => b.addEventListener('click', () => { s6.kind = b.dataset.change; draw6(); }));
   $('reroll3').addEventListener('click', () => { s3.seed = (s3.seed + 1) % M.SEEDS.length; draw3(); });
 
   $('k4').addEventListener('input', () => { stopAnim('s4'); draw4(); });
