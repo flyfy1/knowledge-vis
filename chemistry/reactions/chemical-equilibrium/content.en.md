@@ -55,6 +55,19 @@ reveal: Reveal
 reset: Reset this step
 :::
 
+Follow one particle {#s0h2 .sub tag=h3 i18n=text}
+
+A steady total does not mean steady particles. Place your bet first, then look at the strip below. It records a single particle, showing whether it was A or B in every frame so far. {#s0f .explain}
+
+::: html step0-3
+trackAria: The history of one particle, left to right in time; cyan while it is A, orange while it is B
+:::
+
+::: strings
+trackWait: Place a bet or press Reveal above first.
+trackRo: Up to frame {f} this particle has switched {k} times and is now {s}. Over the same frames the number of B stayed between {lo} and {hi}.
+:::
+
 ::: strings
 guessPrompt: Place your bet: did the reaction stop at balance?
 events: conversion events
@@ -159,6 +172,8 @@ warm: Warm
 
 Temperature is qualitative here: both probabilities change with different amplitudes; this is not a quantitative Arrhenius calculation. {#step3hint .hint i18n=text}
 
+**Why does warming not speed both directions up by the same factor?** Every conversion has to clear an energy barrier, and the hotter it is, the better the odds. The direction with the higher barrier is the more sensitive to temperature. That is the endothermic direction, so warming speeds it up more and K grows. [[activation-energy#step2|Activation energy]] covers this exponential law, and example 3 in the worked examples puts numbers to it. {#s3a .explain}
+
 ::: strings
 heatSensitive: this page treats forward as endothermic
 equilibriumB: B share at balance
@@ -188,6 +203,8 @@ Both runs are drawn together: compare their frames to balance and check whether 
 :::
 
 A catalyst changes the time to balance, not the thermodynamic balance position. {#step4hint .hint i18n=text}
+
+The reason is again the barrier. A catalyst opens a route with a lower one, and lowers it by the same amount in both directions, so both rates are multiplied by the same factor and their ratio, K, stays the same. {#s4a .explain}
 
 Le Chatelier’s principle: what shifts an equilibrium {#s4h .sub tag=h3 i18n=text}
 
@@ -245,6 +262,18 @@ ex6: "Take the square root: 2x / (1.00 − x) = 7.07"
 ex7: "Solve: x = 7.07 / 9.07 ≈ 0.78"
 ex8: "[H₂] = [I₂] ≈ 0.22 mol/L and [HI] ≈ 1.56 mol/L. Check: 1.56² / 0.22² ≈ 50"
 :::
+
+Example 3: how far does 40 K of warming move the balance? {#s6h4 .sub tag=h3 i18n=text}
+
+Suppose A ⇌ B has a barrier of 30 kJ/mol forward and 20 kJ/mol in reverse. The difference, 10 kJ/mol, is the heat the forward reaction absorbs. At 300 K, K = 0.67. Rates change with temperature as e<sup>−E/RT</sup>. {#s6e .explain}
+
+::: html step6-4
+ex9: "From 300 K to 340 K the forward rate becomes 4.1 times as fast and the reverse rate 2.6 times"
+ex10: "K becomes 0.67 × 4.12 / 2.57 ≈ 1.07"
+ex11: "The share of B, K/(1 + K), rises from 40% to about 52%"
+:::
+
+Both directions are faster, so balance is also reached sooner; it moves only because they do not speed up equally. The barriers are chosen for illustration and do not belong to a real reaction. {#s6f .explain}
 
 Which way will a reaction go? Compare Q with K {#s6h3 .sub tag=h3 i18n=text}
 

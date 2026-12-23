@@ -82,7 +82,18 @@ function drawParticles(sim,canvas,frame){
 const TEMPS={cool:-1,normal:0,warm:1};
 let s0,s0Frame=0,s0Reveal=false,s0Bet=null,s1,s1Playing=true,s1Rates=false,s1Initial='pure',s1Frame=0,s2,s2Control,s2Injected=false,s3Temp='normal',s3Runs,s4No,s4Yes;
 function s1Sim(){return simulate({seed:C.seed1,initialA:s1Initial==='pure'?C.chartParticles:Math.round(C.chartParticles/4)});}
+// One particle's history (step 0): its state in every frame so far. Shown only after the bet, so it does not give the answer away.
+const TRACK=17;
+function trackStats(sim,id,upto){let k=0;for(let i=1;i<=upto;i++)if(sim.states[i][id]!==sim.states[i-1][id])k++;const b=sim.counts.slice(0,upto+1).map(x=>x.b);return {switches:k,state:sim.states[upto][id],lo:Math.min(...b),hi:Math.max(...b)};}
+function renderTrack(){
+  const {ctx,w,h}=fitCanvas(document.getElementById('s0-track')),el=document.getElementById('s0-track-ro'),n=s0.counts.length,pad=12,bw=(w-pad*2)/n;
+  ctx.fillStyle='#111a25';ctx.fillRect(0,0,w,h);ctx.fillStyle='#1c2939';ctx.fillRect(pad,14,w-pad*2,h-28);
+  if(!s0Reveal){el.textContent=t('trackWait');return;}
+  for(let i=0;i<=s0Frame;i++){ctx.fillStyle=s0.states[i][TRACK]?'#ffb454':'#67d7f9';ctx.fillRect(pad+i*bw,14,bw+.6,h-28);}
+  const q=trackStats(s0,TRACK,s0Frame);el.textContent=t('trackRo',{f:s0Frame,k:q.switches,s:q.state?'B':'A',lo:q.lo,hi:q.hi});
+}
 function render0(){
+  renderTrack();
   drawParticles(s0,document.getElementById('s0-canvas'),s0Frame);const el=document.getElementById('s0-ro');
   if(!s0Reveal){el.innerHTML=`<b>${t('guessPrompt')}</b>`;return;}
   const ev=summarize(s0,s0Frame).events,verdict=s0Bet==='moving'?t('trueGuess'):s0Bet==='stopped'?t('falseGuess'):t('dynamic');
@@ -139,5 +150,5 @@ document.addEventListener('DOMContentLoaded',()=>{
   add.value='16';document.getElementById('s2-add-val').textContent='16';
   reset();applyLang(getLang());setInterval(tick,160);window.addEventListener('resize',renderAll);
 });
-window.CHEMICAL_EQUILIBRIUM={C,clamp,uniform,probabilities,simulate,movingAverage,summarize,firstFlatFrame,balanceFrame,pushResponse,windowedRates};
+window.CHEMICAL_EQUILIBRIUM={C,clamp,uniform,probabilities,simulate,movingAverage,summarize,firstFlatFrame,balanceFrame,pushResponse,windowedRates,trackStats,TRACK};
 })();
