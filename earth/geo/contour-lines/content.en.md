@@ -22,7 +22,7 @@ nav0: 0 Sliced hill
 
 Step 0 · Sliced hill {#s0k .step-kicker i18n=text}
 
-A **contour line** is a line on a map that joins points of equal height. Walk along one and you go neither up nor down; cross from one to the next and you climb or drop by a fixed step, the **contour interval**. Reading a contour map comes down to two questions: how close together are the lines, and which way do the heights rise? {#s0a .explain}
+A **contour line** is a line on a map that joins points of equal **elevation**, the height above sea level in metres. Walk along one and you go neither up nor down; cross from one to the next and you climb or drop by a fixed step, the **contour interval**. Reading a contour map comes down to two questions: how close together are the lines, and which way do the heights rise? {#s0a .explain}
 
 ::: html step0-2
 foH1: "What you see on the map"
@@ -38,9 +38,9 @@ fo4a: "A hollow or a crater"
 fo5: "V or U shapes pointing uphill"
 fo5a: "A valley; a stream may run down it"
 fo6: "V or U shapes pointing downhill"
-fo6a: "A ridge or a spur"
+fo6a: "A ridge: high ground running out from a summit"
 fo7: "Two sets of rings with a gap between them"
-fo7a: "Two summits with a saddle between"
+fo7a: "Two summits with a lower pass (a saddle) between"
 fo8: "Several lines running into one"
 fo8a: "A cliff"
 :::
@@ -49,7 +49,7 @@ Heights are printed on some lines, and every fifth line is usually drawn thicker
 
 Paper is flat, a hill is 3D — where do the rings come from? {#s0h2 .sub tag=h3 i18n=text}
 
-This step asks: how are contour lines made? Imagine slicing the hill with a horizontal plane at height H: where the plane meets the surface, every point has altitude exactly H, and that curve is a **contour line**. Slice at equal height steps, look straight down, and you get rings. Drag “slice height”: the top picture is a side view of the hill, the bottom is the map seen from above, and the contours already cut stay on it. The side view runs through the middle of the main peak, so the small knoll at lower right shows only on the map. {#s0e .explain}
+Imagine slicing the hill with a horizontal plane at height H. Every point where the plane meets the surface is at height H, so that curve is one contour line. Slice at equal height steps, look straight down, and you get rings. Drag “slice height”: the top picture is a side view of the hill, the bottom is the map seen from above, and the contours already cut stay on it. The side view runs through the middle of the main peak, so the small knoll at lower right shows only on the map. {#s0e .explain}
 
 ::: html step0-1
 s0stage: Top: a side cross-section of the hill and the horizontal slicing plane; bottom: the map from directly above, one contour every 10 m; the bright line is the current slice
@@ -58,10 +58,11 @@ s0h: Slice height
 s0reset: Put the plane back on the ground
 :::
 
-Takeaway: every point on one contour has the same altitude, and neighbouring lines differ by a fixed “contour interval” (10 m here). Holds for this made-up terrain; real maps choose the interval to suit scale and terrain (such as 5, 10 or 20 m). {#s0result .readout i18n=text}
+Takeaway: each cut gives one line, and here the cuts are 10 m apart. The terrain is made up; real maps choose the interval to suit scale and terrain (such as 5, 10 or 20 m). {#s0result .readout i18n=text}
 
 ::: strings
 s0ro: Slice height {h} m: {n} contour lines cut so far (one every {iv} m); the highest is at {top} m.
+s0roNone: Slice height {h} m: no contour line cut yet (there is one every {iv} m).
 :::
 
 ## Why does crowded contour spacing mean a steep slope? {#step1 h2=s1t}
@@ -99,7 +100,7 @@ nav2: 2 Interval & detail
 
 Step 2 · Interval & detail {#s2k .step-kicker i18n=text}
 
-This step asks: the larger the interval, what does the map lose? The **contour interval** is the height difference between neighbouring contours. Pick a terrain and drag the interval: a small interval gives many lines and lots of detail but a crowded map; a large one is clean but a bump smaller than one interval (like a knoll) can vanish, unless a line happens to cross it. {#s2e .explain}
+This step asks: the larger the interval, what does the map lose? Pick a terrain and drag the interval: a small interval gives many lines and lots of detail but a crowded map; a large one is clean but a bump smaller than one interval (like a knoll) can vanish, unless a line happens to cross it. {#s2e .explain}
 
 ::: html step2-1
 s2stage: The same terrain drawn with different intervals: numbers are the line’s altitude in metres, every 5th line labelled
@@ -118,7 +119,7 @@ s2ok: Note: at this interval the main landforms are all drawn.
 
 What do a summit, a ridge, a valley, a saddle and a basin look like? {#s2h2 .sub tag=h3 i18n=text}
 
-Here is a different made-up upland, with a line every 20 m. Press a button: the map circles the landform and draws a cut through it, the 3-D view marks the same place with a pin, and the profile shows the ground along the cut. Look at the shape first, then go back to the map and check three things: do the lines close, which way do they bend, and do the numbers rise or fall inwards? {#s2lf .explain}
+A **ridge** is a raised spine running out from a summit. A **valley** is a trough with higher ground on both sides. A **saddle** is the low point between two summits, shaped like a horse’s saddle. A **basin** is a hollow with higher ground all around. Here they all are on a different made-up upland, with a line every 20 m. Press a button: the map circles the landform and draws a cut through it, the 3-D view marks the same place with a pin, and the profile shows the ground along the cut. Look at the shape first, then go back to the map and check three things: do the lines close, which way do they bend, and do the numbers rise or fall inwards? The 3-D view doubles the heights so that the relief shows. {#s2lf .explain}
 
 ::: html step2-2
 lfMap: "Contour map (interval 20 m)"
@@ -169,7 +170,37 @@ Takeaway: water follows the steepest downhill direction, perpendicular to the co
 ::: strings
 s3ro0: Set the position, then press “Release water”.
 s3roEdge: The water ran from {z0} m down to {z1} m and left the map edge; the path is about {len} m long.
+s3roFlat: The water ran from {z0} m down to {z1} m and stopped where the ground is almost level; the path is about {len} m long.
 s3roPit: The water ran from {z0} m down to {z1} m and stopped in a hollow (higher all around); the path is about {len} m long.
+:::
+
+Rain on a whole landscape: where do the drops meet? {#s3h2 .sub tag=h3 i18n=text}
+
+This is the upland from step 2 again. Drop rain on it with the buttons, or tap anywhere on the map, and follow the blue paths. {#s3rn .explain}
+
+::: html step3-2
+lfRain: "Raindrops on the upland (a line every 20 m)"
+dSlope: "Slopes around the valley"
+dRidge: "Both sides of the ridge"
+dBasin: "Rim of the basin"
+dClear: "Clear"
+q3p: "On a map, the 40, 60 and 80 m lines each bend into a V. The tip of every V points toward the 80 m side. What is there?"
+q3a: "A ridge"
+q3b: "A valley"
+q3c: "A saddle"
+q3k: "Check"
+:::
+
+::: strings
+lr0: "No rain yet. Press a button or tap the map."
+lrSlope: "Four drops start on different slopes. They cross the contours, turn into the valley and leave the map at the same place in the south. Land that drains to one valley like this is its drainage basin."
+lrRidge: "Two drops start 40 m apart, one on each side of the ridge line. One runs off to the west, the other to the south. The ridge is a divide."
+lrBasin: "Both drops run inwards and stop on the floor of the basin at about {h} m. There is no way out, so water would collect here as a pond or lake."
+lrTap: "This drop starts at {z0} m, runs {len} m and {end}"
+lrEdge: "leaves the map at {z1} m."
+lrStop: "stops at {z1} m, where the ground is level or higher all around."
+q3ok: "Right. The lines bend toward higher ground, so along any one line the middle of the V is lower than the ground beside it: a valley. On a ridge the tips point downhill."
+q3no: "Try the rain again: in the valley, which way do the tips of the lines point, uphill or downhill?"
 :::
 
 ## Walking a straight route, how much climbing is there in total? {#step4 h2=s4t}
