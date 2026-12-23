@@ -94,7 +94,9 @@ const STR = {
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "数学基础",
-    "site.crumb.sub": "代数与函数"
+    "site.crumb.sub": "代数与函数",
+    "site.bl.title": "被这些页面引用",
+    "site.bl.1": "<a href=\"../../../investment/rates/compound-interest/\">复利与贴现 · 时间是钱的形状</a>：<a href=\"../../../investment/rates/compound-interest/#step4\">该课第 4 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../investment/rates/compound-interest/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -189,7 +191,9 @@ const STR = {
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Mathematical Foundations",
-    "site.crumb.sub": "Algebra & Functions"
+    "site.crumb.sub": "Algebra & Functions",
+    "site.bl.title": "Linked from",
+    "site.bl.1": "<a href=\"../../../investment/rates/compound-interest/\">Compound Interest & Discounting · Time Is the Shape of Money</a>: <a href=\"../../../investment/rates/compound-interest/#step4\">its step 4</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../investment/rates/compound-interest/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = 'en';

@@ -1744,8 +1744,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "时钟与角度 · 两根针的赛跑", en: "Clocks & Angles · A Race Between Two Hands" },
     desc: { zh: "时针慢、分针快：知道它们各转多快，就能算出任意时刻两针的夹角，也能找到它们重合的时刻。", en: "The hour hand is slow and the minute hand is fast: know how fast each turns and you can find the angle between them at any time, and when they overlap." },
     tags: [{ zh: "数学基础", en: "Mathematical Foundations" }],
-    category: "math", subtopic: "geometry", stage: "primary", status: "live", path: "math/geometry/clock-angles/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/clock-angles/" }
+    category: "math", subtopic: "geometry", stage: "primary", status: "live", path: "math/geometry/clock-angles/", created: "2026-10-30"
   },
   {
     slug: "decision-trees",
@@ -2020,8 +2019,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "复利与贴现 · 时间是钱的形状", en: "Compound Interest & Discounting · Time Is the Shape of Money" },
     desc: { zh: "利息也生利息，钱就按倍数生长；反过来，未来的钱折成今天的价值，就是贴现。", en: "When interest earns interest, money grows by multiples; run it backwards and a future amount is worth less today, which is discounting." },
     tags: [{ zh: "数学基础", en: "Mathematical Foundations" }],
-    category: "investment", subtopic: "rates", stage: "senior", status: "live", path: "investment/rates/compound-interest/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/compound-interest/" }
+    category: "investment", subtopic: "rates", stage: "senior", status: "live", path: "investment/rates/compound-interest/", created: "2026-10-30"
   },
   {
     slug: "counting-permutations",
