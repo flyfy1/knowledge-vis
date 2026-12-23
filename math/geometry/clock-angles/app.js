@@ -43,6 +43,7 @@ const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 
 const hourAngle = t => (0.5 * t) % 360, minuteAngle = t => (6 * t) % 360;
 const angleBetween = t => { const d = Math.abs(hourAngle(t) - minuteAngle(t)); return Math.min(d, 360 - d); };
+const angleBetween0 = (a, b) => { const d = Math.abs(a - b); return Math.min(d, 360 - d); };
 /* Times in [0,720) minutes at which the smaller angle equals theta (0..180). */
 function crossings(theta) { const out = []; for (let k = 0; k <= 11; k++) [theta, 360 - theta].forEach(a => { const t = (a + 360 * k) / 5.5; if (t >= 0 && t < 720 - 1e-9 && out.every(o => Math.abs(o - t) > 1e-9)) out.push(t); }); return out.sort((a, b) => a - b); }
 function fmtTime(t) { const sec = Math.round(t * 60), h = Math.floor(sec / 3600) % 12 || 12, m = Math.floor(sec / 60) % 60, s = sec % 60; return h + ':' + String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0'); }
@@ -65,35 +66,39 @@ function render0() { const { ctx, w, h } = setup($('cv0')), tm = +$('t0').value;
   $('ro0').textContent = t('s0ro', { time: fmtTime(tm), t: tm, mb: r1(minuteAngle(tm)), hb: r1(hourAngle(tm)) }); }
 function render1() { const { ctx, w, h, wide } = setup($('cv1')), hr = +$('h1').value, m = +$('m1').value; $('h1v').textContent = hr; $('m1v').textContent = m; const tm = (hr % 12) * 60 + m;
   drawClock(ctx, w / 2, h / 2, Math.min(w, h) / 2 - 8, tm, { arc: true }); const raw = Math.abs(hourAngle(tm) - minuteAngle(tm));
-  $('ro1').textContent = t('s1ro', { time: hr + ':' + String(m).padStart(2, '0'), hb: r1(hourAngle(tm)), mb: r1(minuteAngle(tm)), raw: r1(raw), ang: r1(angleBetween(tm)) }); }
+  const hh = hr % 12, slip = angleBetween0(30 * hh, minuteAngle(tm)), off = Math.abs(slip - angleBetween(tm));
+  $('ro1').textContent = t('s1ro', { time: hr + ':' + String(m).padStart(2, '0'), hb: r1(hourAngle(tm)), mb: r1(minuteAngle(tm)), raw: r1(raw), ang: r1(angleBetween(tm)) }) + (m ? ' ' + t('s1slip', { h: hr, x: r1(0.5 * m), wrong: r1(slip), e: r1(off) }) : ''); }
 function plot2(ctx, box, t, target, marks) { const L = { x: box.x + 34, y: box.y + 14, w: box.w - 46, h: box.h - 40 }, X = v => L.x + v / 720 * L.w, Y = a => L.y + L.h - a / 180 * L.h;
   line(ctx, L.x, L.y, L.x, L.y + L.h, COL.grid, 1); line(ctx, L.x, L.y + L.h, L.x + L.w, L.y + L.h, COL.grid, 1); [0, 90, 180].forEach(a => text(ctx, String(a), L.x - 5, Y(a) + 4, { align: 'right', size: 11 })); for (let k = 0; k <= 12; k += 3) text(ctx, String(k), X(k * 60), L.y + L.h + 14, { align: 'center', size: 11 });
-  line(ctx, L.x, Y(target), L.x + L.w, Y(target), COL.orange, 1.2, [5, 4]); ctx.strokeStyle = COL.cyan; ctx.lineWidth = 2; ctx.beginPath(); for (let i = 0; i <= 720; i += 2) { const px = X(i), py = Y(angleBetween(i)); i ? ctx.lineTo(px, py) : ctx.moveTo(px, py); } ctx.stroke();
+  line(ctx, L.x, Y(target), L.x + L.w, Y(target), COL.orange, 1.2, [5, 4]); ctx.strokeStyle = COL.cyan; ctx.lineWidth = 2; ctx.beginPath(); for (let k = 0; k <= 22; k++) { const px = X(360 * k / 11), py = Y(k % 2 ? 180 : 0); k ? ctx.lineTo(px, py) : ctx.moveTo(px, py); } /* turning points every 360/11 minutes */ ctx.stroke();
   marks.forEach(m => dot(ctx, X(m.t), Y(m.a), m.r || 3, m.c)); dot(ctx, X(t), Y(angleBetween(t)), 6, COL.ink); }
 function render2() { const { ctx, w, h, wide } = setup($('cv2')), tm = +$('t2').value; $('t2v').textContent = tm; const [a, b] = split(w, h, wide); drawClock(ctx, a.x + a.w / 2, a.y + a.h / 2, Math.min(a.w, a.h) / 2 - 8, tm, { arc: true });
-  const cr = crossings(90); plot2(ctx, b, tm, 90, cr.map(x => ({ t: x, a: 90, c: x <= tm ? COL.green : COL.orange, r: 4 })));
-  const nx = cr.find(x => x > tm + 1e-9); $('ro2').textContent = t('s2ro', { time: fmtTime(tm), ang: r1(angleBetween(tm)), n: cr.length, next: nx === undefined ? fmtTime(cr[0]) : fmtTime(nx) }); }
+  const th = +$('th2').value, cr = crossings(th), seen = cr.filter(x => x <= tm + 1e-9).length; $('th2v').textContent = th; plot2(ctx, b, tm, th, cr.filter(x => x <= tm + 1e-9).map(x => ({ t: x, a: th, c: COL.green, r: 4 })));
+  const nx = cr.find(x => x > tm + 1e-9); $('ro2').textContent = t(tm === 720 ? 's2end' : 's2ro', { time: fmtTime(tm), ang: r1(angleBetween(tm)), th, n: seen, next: nx === undefined ? fmtTime(cr[0]) : fmtTime(nx) }); }
 const overlaps = () => crossings(0);
 function render3() { const { ctx, w, h, wide } = setup($('cv3')), tm = S.t3, [a, b] = split(w, h, wide), ov = overlaps(); drawClock(ctx, a.x + a.w / 2, a.y + a.h / 2, Math.min(a.w, a.h) / 2 - 8, tm, {});
-  const L = { x: b.x + 14, y: b.y + b.h * 0.45, w: b.w - 28 }, X = v => L.x + v / 720 * L.w; line(ctx, L.x, L.y, L.x + L.w, L.y, COL.grid, 3); line(ctx, X(tm), L.y - 16, X(tm), L.y + 16, COL.ink, 2);
-  ov.forEach(x => { const on = x <= tm + 1e-9; dot(ctx, X(x), L.y, on ? 8 : 5, on ? COL.green : COL.dim); }); for (let k = 0; k <= 12; k += 3) text(ctx, String(k), X(k * 60), L.y + 34, { align: 'center', size: 11 });
+  /* turns the minute hand has gained: a straight line, 11 in 12 hours */
+  const L = { x: b.x + 30, y: b.y + 26, w: b.w - 42, h: b.h - 52 }, X = v => L.x + v / 720 * L.w, Y = g => L.y + L.h - g / 11 * L.h;
+  text(ctx, t('s3ax'), b.x + 6, b.y + 14, { size: 12 }); for (let k = 0; k <= 11; k++) { line(ctx, L.x, Y(k), L.x + L.w, Y(k), COL.grid, 1); if (k % 5 === 0 || k === 11) text(ctx, String(k), L.x - 6, Y(k) + 4, { align: 'right', size: 11 }); }
+  line(ctx, X(0), Y(0), X(720), Y(11), COL.muted, 1.5, [4, 4]); line(ctx, X(0), Y(0), X(tm), Y(5.5 * tm / 360), COL.cyan, 3);
+  ov.forEach(x => { const on = x <= tm + 1e-9; dot(ctx, X(x), Y(5.5 * x / 360), on ? 6 : 4, on ? COL.green : COL.muted); }); dot(ctx, X(tm), Y(5.5 * tm / 360), 4, COL.ink); for (let k = 0; k <= 12; k += 3) text(ctx, String(k), X(k * 60), L.y + L.h + 16, { align: 'center', size: 11 });
   const c = ov.filter(x => x <= tm + 1e-9).length; $('ro3').textContent = t('s3ro', { time: fmtTime(tm), ang: r1(angleBetween(tm)), c, tot: ov.length });
-  $('play3').textContent = S.playing ? t('pause') : t('play'); $('k3v').textContent = $('k3').value; }
+  $('play3').textContent = S.playing ? t('pause') : t('play'); $('k3').value = c - 1; $('k3v').textContent = c - 1; }
 function tick3(ts) { if (!S.playing) return; const dt = Math.min(0.1, (ts - S.last) / 1000); S.last = ts; S.t3 += dt * 60; if (S.t3 >= 719.99) { S.t3 = 719.99; S.playing = false; } render3(); if (S.playing) S.raf = requestAnimationFrame(tick3); }
 function stop3() { S.playing = false; cancelAnimationFrame(S.raf); }
 function onHide() { stop3(); render3(); }
 function render4() { const { ctx, w, h, wide } = setup($('cv4')), hr = +$('h4').value, th = +$('th4').value; $('h4v').textContent = hr; $('th4v').textContent = th; const sol = solveInHour(hr, th), base = (hr % 12) * 60;
   drawClock(ctx, w / 2, h / 2, Math.min(w, h) / 2 - 8, base + (sol.length ? sol[0] : 0), { arc: sol.length > 0 });
-  $('ro4').textContent = sol.length ? t('s4ro', { h: hr, th, list: sol.map(m => hr + ':' + (m < 10 ? '0' : '') + r2(m)).join(' , ') }) : t('s4roNone', { h: hr, th }); }
+  $('ro4').textContent = sol.length ? t('s4ro', { h: hr, th, list: sol.map(m => fmtTime(base + m)).join(document.documentElement.lang === 'en' ? ', ' : '、') }) : t('s4roNone', { h: hr, th }); }
 function render5() { const { ctx, w, h } = setup($('cv5')), tm = CHALLENGES[S.c5 % CHALLENGES.length]; drawClock(ctx, w / 2, h / 2, Math.min(w, h) / 2 - 8, tm, {});
   const g = parseFloat($('g5').value); if (!S.checked) { $('ro5').textContent = t('s5roAsk', { time: fmtHM(tm) }); return; }
-  $('ro5').textContent = Math.abs(g - angleBetween(tm)) < 0.51 ? t('s5roOk', { time: fmtHM(tm), ang: r1(angleBetween(tm)) }) : t('s5roNo', { time: fmtHM(tm), hb: r1(hourAngle(tm)), mb: r1(minuteAngle(tm)), g: isNaN(g) ? '?' : g }); }
+  $('ro5').textContent = Math.abs(g - angleBetween(tm)) < 0.51 ? t('s5roOk', { time: fmtHM(tm), ang: r1(angleBetween(tm)) }) : t('s5roNo', { time: fmtHM(tm), hb: r1(hourAngle(tm)), mb: r1(minuteAngle(tm)), g }); }
 function wire() {
-  slider('t0', render0); slider('h1', render1); slider('m1', render1); slider('t2', render2); slider('h4', render4); slider('th4', render4);
+  slider('t0', render0); slider('h1', render1); slider('m1', render1); slider('t2', render2); slider('th2', render2); slider('h4', render4); slider('th4', render4);
   $('play3').addEventListener('click', () => { if (S.playing) { stop3(); render3(); return; } if (S.t3 >= 719) S.t3 = 0; if (reduceMotion()) { S.t3 = 719.99; render3(); return; } S.playing = true; S.last = performance.now(); S.raf = requestAnimationFrame(tick3); render3(); });
   $('reset3').addEventListener('click', () => { stop3(); S.t3 = 0; render3(); });
   slider('k3', k => { stop3(); S.t3 = overlaps()[k]; render3(); });
-  $('chk5').addEventListener('click', () => { S.checked = true; render5(); });
+  $('chk5').addEventListener('click', () => { S.checked = !isNaN(parseFloat($('g5').value)); render5(); if (!S.checked) $('ro5').textContent = t('s5roNone'); });
   $('nx5').addEventListener('click', () => { S.c5++; S.checked = false; $('g5').value = ''; render5(); }); $('g5').addEventListener('input', () => { S.checked = false; render5(); });
 }
 
