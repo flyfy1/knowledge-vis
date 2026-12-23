@@ -921,11 +921,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "solid-geometry",
-  "original": "solid-geometry",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "sound-waves",
   "original": "sound-waves",
   "model": "claude-opus-5-5"

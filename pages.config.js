@@ -2225,8 +2225,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "立体几何 · 转一转，再切一刀", en: "Solid Geometry · Turn It, Then Cut It" },
     desc: { zh: "立体几何研究三维图形。本页给出七种常见立体的体积和表面积公式，附逐步算例，再让你亲手转动、切开和展开一个立方体。", en: "Solid geometry studies 3D shapes. Get the volume and surface area formulas for seven solids, follow worked examples, then turn, slice and unfold a cube." },
     tags: [{ zh: "数学基础", en: "Mathematical Foundations" }],
-    category: "math", subtopic: "geometry", stage: "junior", status: "live", path: "math/geometry/solid-geometry/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/solid-geometry/" }
+    category: "math", subtopic: "geometry", stage: "junior", status: "live", path: "math/geometry/solid-geometry/", created: "2026-10-30"
   },
   {
     slug: "sound-waves",

@@ -1150,20 +1150,6 @@
       "originalSourceRevision": "303209d17c00aa7ca2061396a294d9c633acdbe8",
       "previousSourceRevision": "303209d17c00aa7ca2061396a294d9c633acdbe8"
     },
-    "cc-solid-geometry": {
-      "developer": "Claude Code",
-      "edition": "claude-code-solid-geometry-20261109",
-      "kind": "original",
-      "sourceRevision": "8e5f9286db9edadb54b1ebc5afb859699b5befd7",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《立体几何 · 转一转，再切一刀》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Solid Geometry · Turn It, Then Cut It"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/solid-geometry/index.html",
-      "originalSourceRevision": "303209d17c00aa7ca2061396a294d9c633acdbe8",
-      "previousSourceRevision": "303209d17c00aa7ca2061396a294d9c633acdbe8"
-    },
     "cc-velocity-vt": {
       "developer": "Claude Code",
       "edition": "claude-code-velocity-vt-20261109",
