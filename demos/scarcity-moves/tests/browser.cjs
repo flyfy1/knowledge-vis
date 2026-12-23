@@ -39,7 +39,7 @@ async function open(browser, width, opts = {}) {
   page.on('response', r => { if (r.status() >= 400) errors.push(r.status() + ' ' + r.url()); });
   if (opts.stored !== null) await page.addInitScript(l => { try { if (!sessionStorage.getItem('__seeded')) { localStorage.setItem('knowledge-lang', l); sessionStorage.setItem('__seeded', '1'); } } catch (e) {} }, opts.stored || 'zh');
   if (opts.reduced) await page.emulateMedia({ reducedMotion: 'reduce' });
-  if (opts.pseudo) await page.route('**/copy.en.js', r => r.fulfill({ status: 200, contentType: 'application/javascript', body: pseudoEn }));
+  if (opts.pseudo) await page.route('**/copy.en.js*', r => r.fulfill({ status: 200, contentType: 'application/javascript', body: pseudoEn }));
   await page.addInitScript(() => { const f = CanvasRenderingContext2D.prototype.fillText; window.__cv = {};
     CanvasRenderingContext2D.prototype.fillText = function (s, ...a) { (window.__cv[this.canvas.id] = window.__cv[this.canvas.id] || new Set()).add(String(s)); return f.call(this, s, ...a); }; });
   await page.goto(url);

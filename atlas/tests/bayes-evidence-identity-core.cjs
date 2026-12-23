@@ -1,6 +1,7 @@
 'use strict';
+// Byte pins: the commit they first named (9173da78) is no longer in the repository; they now name 1048a0e49, which added this test.
 const fs=require('fs'),vm=require('vm'),assert=require('node:assert/strict'),cp=require('child_process');
-const s=fs.readFileSync('probability/inference/bayes-updating/app.js','utf8'),old=cp.execFileSync('git',['show','9173da78:bayes/app.js'],{encoding:'utf8'});
+const s=fs.readFileSync('probability/inference/bayes-updating/app.js','utf8'),old=cp.execFileSync('git',['show','1048a0e49a6b697c45abb2322be5d13dbfa05a08:bayes/app.js'],{encoding:'utf8'});
 const slice=(x,a,b)=>x.slice(x.indexOf(a),x.indexOf(b));
 assert.equal(slice(s,'const CASE =','/* ---------- Beta 分布'),slice(old,'const CASE =','/* ---------- Beta 分布'));
 assert.equal(slice(s,'const s2 = {','const s3 = {'),slice(old,'const s2 = {','const s3 = {'));

@@ -21,7 +21,7 @@ assert.equal(api.clampInt(8), 6);
 const stub = new Proxy(function () {}, { get: (o, k) => k === 'measureText' ? () => ({ width: 0 }) : stub, apply: () => stub, set: () => true });
 const els = {}, ready = [];
 const el = id => els[id] || (els[id] = { id, textContent: '', innerHTML: '', value: 0, style: {}, clientWidth: 720, width: 0, height: 0,
-  classList: { add() {}, toggle() {} }, addEventListener() {}, setPointerCapture() {}, getAttribute: () => '420', getContext: () => stub, getBoundingClientRect: () => ({ left: 0, top: 0 }) });
+  classList: { add() {}, toggle() {} }, dataset: {}, addEventListener() {}, setPointerCapture() {}, getAttribute: () => '420', getContext: () => stub, getBoundingClientRect: () => ({ left: 0, top: 0 }) });
 vm.runInNewContext(code, { window: { devicePixelRatio: 1 }, document: { getElementById: el, addEventListener: (type, fn) => ready.push(fn) }, Math, JSON, Number,
   t: (key, params) => key + ' ' + JSON.stringify(params || {}) });
 ready.forEach(fn => fn());

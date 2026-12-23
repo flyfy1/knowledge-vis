@@ -228,7 +228,9 @@ const M = (page, fn, arg) => page.evaluate(([src, arg]) => new Function('M', 'a'
     await show(page, '#ocCv');
     const DEPTHS = [10, 25, 50, 100, 200, 500, 1000, 2000];
     for (const scen of ['ramp', 'step']) {
-      await page.click(`input[name=ocScen][value=${scen}]`, { force: true });
+      // the radio itself is a 1 px invisible box: click its label, as a reader does, and require the choice to take
+      await page.click(`label:has(input[name=ocScen][value=${scen}])`);
+      ok(await page.$eval(`input[name=ocScen][value=${scen}]`, e => e.checked), `${tag} ch7 ${scen}: the label selects the scenario`);
       for (const [hi, ecs] of [[0, 1.5], [7, 6], [3, 3.4]]) {
         await setRange(page, 'ocH', hi); await setRange(page, 'ocE', ecs); await page.waitForTimeout(120);
         const r = await M(page, (M, a) => ({ T70: M.ocean.at({ h: a[0], ecs: a[1], scen: a[2] }, 70), T300: M.ocean.at({ h: a[0], ecs: a[1], scen: a[2] }, 300), tau: M.ocean.tau(a[0], a[1]) }), [DEPTHS[hi], ecs, scen]);
