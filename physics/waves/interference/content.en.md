@@ -117,7 +117,8 @@ z7: "Back to t = 0"
 What to try: keep the ratio at 1 and pull the sources apart. More and more bright bands fan out, because the path difference can reach more multiples of λ. Then set the ratio to 1.1 and press Play. The bands now sweep across the water, and the motion at P swells and fades. With unequal frequencies the pattern exists only for a moment. {#s2bh .hint i18n=text}
 
 ::: strings
-r7a: "d = {d} = {n}λ. Lines crossing between the sources: {l} of strongest swing, {s} still."
+r7d: "d = {d} = {n}λ."
+r7a: "Lines crossing between the sources: {l} of strongest swing, {s} still."
 r7s: "Same frequency: this map does not change with time. At P the swing stays at {b}A."
 r7b: "S₂ is {p}% faster, so it gains one full wave on S₁ every {t} s. That is how long one swell and fade takes at P. At t = {now} s the swing at P is {b}A."
 :::

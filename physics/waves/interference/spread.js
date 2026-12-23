@@ -27,7 +27,7 @@
     c.strokeStyle = '#ff7a93'; c.lineWidth = 1.8; c.beginPath(); for (let i = 0; i <= 400; i++) c[i ? 'lineTo' : 'moveTo'](U(i / 10), V(height(P[0], P[1], i / 10, d, q))); c.stroke();
     c.strokeStyle = '#ffb454'; c.setLineDash([4, 4]); c.beginPath(); c.moveTo(U(S.t), 14); c.lineTo(U(S.t), 130); c.stroke(); c.setLineDash([]);
     const n = lines(d), B = swing(P[0], P[1], S.t, d, q).toFixed(2); $('p7').setAttribute('aria-pressed', String(S.on));
-    $('r7').textContent = t('r7a', { d, n: +(d / LAM).toFixed(2), l: n.l, s: n.s }) + ' ' + (q === 1 ? t('r7s', { b: B }) : t('r7b', { p: Math.round((q - 1) * 100), t: Math.round(beat(q)), now: S.t.toFixed(0), b: B }));
+    $('r7').textContent = t('r7d', { d, n: +(d / LAM).toFixed(2) }) + ' ' + (q === 1 ? t('r7a', { l: n.l, s: n.s }) + ' ' :  '') + (q === 1 ? t('r7s', { b: B }) : t('r7b', { p: Math.round((q - 1) * 100), t: Math.round(beat(q)), now: S.t.toFixed(0), b: B }));
   }
   function tick(ts) { if (!S.on) return; if (S.last) S.t = (S.t + Math.min(0.1, (ts - S.last) / 1000) * 2) % 40; S.last = ts; draw(); requestAnimationFrame(tick); }
   ['d7', 'q7'].forEach(id => $(id).addEventListener('input', draw));
