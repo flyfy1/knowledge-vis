@@ -558,7 +558,7 @@ window.ESSAY_COPY.en = {
   "ch13.q5": "<strong>Is an incumbent using power in one market to hobble rivals in another?</strong> Check whether the tied product has standalone buyers and whether rivals need scale to survive (Ch 9).",
   "ch13.p2": "Almost every clash in an earnings transcript or court opinion reduces to estimating one of these six quantities:",
   "ch13.sum": "When a market leaves only a few winners, the commonest driver is <em>cost</em>: high fixed costs and low marginal costs only fit a few firms. Next comes <em>demand-side scale</em>: network effects and data loops make a lead self-reinforcing, provided users single-home and returns fade slowly. Few firms do not automatically mean high prices: prices depend on <em>how firms compete</em> and <em>how easy entry is</em>. Real buyer harms are concrete—prices held far above cost, better rivals excluded via tying or ranking, users trapped by switching costs—and each has a quantity to measure, even when the measurements themselves are contested.",
-  "ch13.links": "Related pages: <a href=\"../../../demos/scarcity-moves/\">Scarcity Moves</a> · <a href=\"../../../math/applied/supply-demand/\">Supply & Demand</a> · <a href=\"../../../math/applied/game-theory/\">Game Theory</a> · <a href=\"../../../math/applied/prisoners-dilemma/\">The Prisoner's Dilemma & Evolutionary Games</a> · <a href=\"../../../math/applied/externalities/\">Externalities & the Tragedy of the Commons</a> · <a href=\"../../../math/applied/auction-basics/\">Auctions</a>",
+  "ch13.links": "Related pages: <a href=\"../../../demos/scarcity-moves/\">Scarcity Moves</a> · <a href=\"../../../math/applied/supply-demand/\">Supply & Demand</a> · <a href=\"../../../math/applied/game-theory/\">Game Theory</a> · <a href=\"../../../math/applied/prisoners-dilemma/\">The Prisoner's Dilemma & Evolutionary Games</a> · <a href=\"../../../math/applied/externalities/\">Externalities and Pigouvian Taxes</a> · <a href=\"../../../math/applied/auction-basics/\">Auctions</a>",
   "ch13.merit.h1": "Quantity",
   "ch13.merit.h2": "What it captures",
   "ch13.merit.h3": "Where in this essay",
@@ -600,5 +600,5 @@ window.ESSAY_COPY.en = {
   "site.rel.2": "<a href=\"../../../demos/scarcity-moves/\">Scarcity Moves</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/game-theory/\">Game Theory · Look at the Other Choice First</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/prisoners-dilemma/\">The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/externalities/\">Externalities & the Tragedy of the Commons · Who Pays the Bill</a>"
+  "site.rel.5": "<a href=\"../../../variants/claude-code/externalities/\">Externalities and Pigouvian Taxes · Who Pays the Bill</a>"
 };

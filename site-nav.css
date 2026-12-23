@@ -435,9 +435,24 @@ html[data-template="lesson"]:not(:has(link[href*="lesson-shell.css"])) section.s
   .site-search-fab-kbd {
     display: none;
   }
-  /* leave room for the search button at the right edge */
+  /* Leave room for the search button at the right edge. In %, not vw: vw counts a scrollbar as room. */
   .site-chapter-fab {
-    max-width: min(260px, calc(100vw - 136px));
+    max-width: min(260px, calc(100% - 160px));
+  }
+}
+/* Phones: the search button is its icon (48 px, whatever the language or text size; its aria-label names it), and the
+   chapter name gets the rest. */
+@media (max-width: 440px) {
+  .site-search-fab {
+    justify-content: center;
+    width: 48px;
+    padding: 0;
+  }
+  .site-search-fab-label {
+    display: none;
+  }
+  .site-chapter-fab {
+    max-width: min(260px, calc(100% - 84px));
   }
 }
 

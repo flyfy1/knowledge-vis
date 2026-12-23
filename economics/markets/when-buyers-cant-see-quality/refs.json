@@ -69,6 +69,11 @@
   },
   {
    "from": "ch6.p6",
+   "to": "why-strangers-cooperate",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch6.p6",
    "to": "why-a-few-firms-win",
    "anchor": "ch7"
   },
@@ -214,6 +219,15 @@
     {
      "from": "ch4",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-strangers-cooperate",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch6"
     }
    ]
   }

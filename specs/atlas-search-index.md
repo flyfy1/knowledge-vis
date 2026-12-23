@@ -25,7 +25,7 @@ selected concept: the map and list need titles; the question list needs question
 | File | Loaded by | Contents | Size now (gzip) |
 | --- | --- | --- | --- |
 | `atlas/atlas-index.js` | atlas page, up front | regions, types, trails, every concept's id/region/stage/lesson slugs, edges as index pairs (question titles moved out 2026-12-02, concept titles 2026-12-10) | 55,980 (23,228) then; 120,505 (60,958) on 2026-12-02; 52,078 on 2026-12-10 |
-| `atlas/details/titles.<zh\|en>.js` | atlas page: the reader's language up front (inline loader in `atlas/index.html`), the other on a language switch, a search, `loadDetails()` or in idle time | one language's concept titles, a line per concept in node order (since 2026-12-10) | 45,231 (zh), 52,806 (en) on 2026-12-10 |
+| `atlas/details/titles.<zh\|en>.<region>.js` | atlas page: the default region up front (inline loader in `atlas/index.html`), other regions when they are on screen, all for a search or `loadDetails()` | one region's concept titles in one language, a line per concept in node order (since 2026-12-23) | 1,533 to 27,221 on 2026-12-23 |
 | `atlas/details/question-list.js` | atlas page, requested by the first render (since 2026-12-02) | every question's id, title (zh/en), stage, chain, region | 28,915 on 2026-12-02 |
 | `atlas/details/<region>.nodes.js` | atlas page, on demand | descriptions, aliases, formula, source, note, help, full lessons | 128,889 in 10 files |
 | `atlas/details/<region>.edges.js` | atlas page, on demand | every relation touching the region (type, label, reason, source, reading) | 189,906 in 10 files |
@@ -44,6 +44,33 @@ exactly one `nodes` + one `edges` file.
 `.lessons[].slug/.primary`, `ATLAS.edges[i].from/.to/.id`; `ATLAS.questions[i]` arrives with
 `details/question-list.js` since 2026-12-02) when it runs, so app.js
 code reads the same shapes as before; details are merged into those objects by `ATLAS.addDetails`.
+
+### Index format v5 (2026-12-23): titles by language and region
+
+With 1,680 concepts the page loaded 140,855 of the 160,000 bytes up front, and half of that was titles of concepts
+nobody had asked for yet. The owner wants the map to open in steps: big groups first, contents on a click. v5 keeps
+the structure in the index and splits the titles once more:
+
+- `details/titles.<zh|en>.<region>.js`: one region's titles in one language, a line per concept in node order. Each
+  file fills `node.title[lang]` for its region, adds its chunk id to `ATLAS.titleParts` and calls `ATLAS.addDetails`
+  when app.js is already there. The whole-language files of v4 are gone.
+- `atlas/index.html`: the inline loader takes the default concept's region in the reader's language. With `?node=`,
+  `?lesson=` or `?trail=` it loads nothing, and app.js asks for the regions that link shows. The build writes
+  `{region, zh, en}` into `/*atlas-title-hashes*/{…}`; `--check` fails when it is stale.
+- app.js: `neededTitles(lang)` lists the title files of what is on screen: the selected concept, its relations, the
+  active route or question, and the list or the open columns. A search loads all titles in both languages. A language
+  switch waits for the titles on screen. The choice is stored at once and the last click wins. When everything shown has
+  arrived, the other language's titles are fetched for the regions on screen only, so a switch is instant. A title that has not arrived
+  shows "…" and is replaced in place.
+- Map columns start closed. A closed column shows its heading, a button with its number of concepts, and only the
+  concepts in play (selected, related, on the active route), so every drawn connection has both ends. Choosing a
+  region in the filter opens that column. The investment atlas has no chunks: all its columns stay open, without buttons.
+- Offline: a visit saves the published file list of the page (offline.md), which names every title file, so a saved atlas
+  is complete whatever was on screen.
+- The limit stays 160,000 bytes and now counts `atlas-index.js` + the largest region title file, the most that a first
+  visit to one concept can need before its neighbours' titles.
+
+Measured 2026-12-23 with 1,680 concepts: worst case (computing, English) 94,748 bytes; the default page 71,353.
 
 ### Index format v4 (2026-12-10): titles by language
 
@@ -115,7 +142,9 @@ arrival; `ATLAS.loadDetails()` (all regions) also loads `trails`.
 
 ## Limits (enforced: the build exits 1, also under `--check`)
 
-- **Since 2026-12-10 (format v4) the limit applies to what a first visit loads: `atlas-index.js` + the larger of
+- **Since 2026-12-23 (format v5) the limit applies to `atlas-index.js` + the largest region title file ≤ 160,000 bytes:** 67,527 +
+  27,221 = 94,748 at 1,680 concepts / 2,947 edges. The figures in the next item are those of v4.
+- **From 2026-12-10 to 2026-12-23 (format v4) the limit applied to what a first visit loads: `atlas-index.js` + the larger of
   `details/titles.zh.js` / `titles.en.js` ≤ 160,000 bytes.** At 1,256 concepts / 2,531 edges: 52,078 + 52,806 =
   104,884 (zh visit 97,309; v3 index was 148,953). Per new concept ≈ 80 bytes on the en path (id + lesson ≈ 25,
   its edges ≈ 8–12, English title ≈ 41 + newline), so the 55,116 bytes free hold ≈ 650–700 more concepts at

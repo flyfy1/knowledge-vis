@@ -22,7 +22,7 @@ const STR = {
     nav1: "1 横着扔",
     s1step: "第 1 步 · ",
     s1k: "横向发射",
-    s1e: "<b>这一步回答：初速度怎样决定轨道？</b>单位取 GM = 1，在 r = 1 处沿切线发射。速度小于圆轨道速度 1：椭圆（太小就撞上中心天体）；等于 1：正圆；介于 1 与 √2 ≈ 1.414 之间：更扁的椭圆；达到逃逸速度 √2：抛物线，不再回来；更大：双曲线。轨迹是用逐步积分（速度 Verlet）算出来的。点“播放”或“一次画完”。",
+    s1e: "<b>这一步回答：初速度怎样决定轨道？</b>单位取 GM = 1，在 r = 1 处沿切线发射。速度小于圆轨道速度 1：椭圆（太小就撞上中心天体）；等于 1：正圆；介于 1 与 √2 ≈ 1.414 之间：更扁的椭圆；达到逃逸速度 √2：抛物线，不再回来；更大：双曲线。轨迹是用逐步积分（速度 Verlet）算出来的。点“播放”或“一次画完”。为什么入轨靠的是横着飞的速度，不是高度，见<a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch3\">《火箭原理》第 3 章</a>。",
     s1cv: "中心天体与从右侧发射点出发的轨道",
     lblSpeed: "发射速度 v（圆轨道速度的倍数）",
     play: "播放",
@@ -89,7 +89,7 @@ const STR = {
     nav5: "5 卫星高度",
     s5step: "第 5 步 · ",
     s5k: "终章 · 真实卫星",
-    s5e: "<b>这一步回答：把定律用到真实卫星上。</b>圆轨道周期 T = 2π√(a³/GM)，a = R⊕ + 高度，地球 GM = 3.986×10¹⁴ m³/s²。国际空间站约 400 km，周期约 92 分钟；GPS 约 20,200 km，约 12 小时；高度约 35,786 km 时周期等于地球自转周期，卫星看起来悬在赤道上空不动——同步轨道。月球更远，约 27 天。拖动高度（对数刻度）找到绿线。",
+    s5e: "<b>这一步回答：把定律用到真实卫星上。</b>圆轨道周期 T = 2π√(a³/GM)，a = R⊕ + 高度，地球 GM = 3.986×10¹⁴ m³/s²。国际空间站约 400 km，周期约 92 分钟；GPS 约 20,200 km，约 12 小时；高度约 35,786 km 时周期等于地球自转周期，卫星看起来悬在赤道上空不动——同步轨道。月球更远，约 27 天。拖动高度（对数刻度）找到绿线。从低轨道怎样换到同步轨道和月球，见<a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch7\">《火箭原理》第 7 章</a>。",
     s5cv: "周期随轨道高度（对数刻度）变化的曲线与几个真实参考点",
     lblAlt: "轨道高度（对数滑杆）",
     recapTitle: "回顾",
@@ -112,7 +112,8 @@ const STR = {
     "site.bl.3": "<a href=\"../kepler-orbits/\">轨道运动 · 椭圆、速度与凌日</a>：<a href=\"../kepler-orbits/#step2\">该课第 2 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../kepler-orbits/#step3\">该课第 3 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../kepler-orbits/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.4": "<a href=\"../what-causes-tides/\">潮汐是怎么形成的，为什么一天涨两次</a>：→ <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.5": "<a href=\"../what-is-a-black-hole/\">黑洞到底是什么</a>：<a href=\"../what-is-a-black-hole/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../what-is-a-black-hole/#ch10\">该文第 10 章</a>",
-    "site.bl.6": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step4\">本页第 4 步</a>"
+    "site.bl.6": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">火箭原理：在太空怎么加速，为什么要分级</a>：→ <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>、<a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.7": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step4\">本页第 4 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -135,7 +136,7 @@ const STR = {
     nav1: "1 Throw sideways",
     s1step: "Step 1 · ",
     s1k: "Launching sideways",
-    s1e: "<b>This step answers: how does the launch speed decide the orbit?</b> Take units with GM = 1 and launch tangentially at r = 1. Below the circular speed 1: an ellipse (or a crash into the central body if too slow); exactly 1: a circle; between 1 and √2 ≈ 1.414: a more elongated ellipse; at the escape speed √2: a parabola that never returns; faster: a hyperbola. The path is computed by step-by-step integration (velocity Verlet). Press Play or Draw all.",
+    s1e: "<b>This step answers: how does the launch speed decide the orbit?</b> Take units with GM = 1 and launch tangentially at r = 1. Below the circular speed 1: an ellipse (or a crash into the central body if too slow); exactly 1: a circle; between 1 and √2 ≈ 1.414: a more elongated ellipse; at the escape speed √2: a parabola that never returns; faster: a hyperbola. The path is computed by step-by-step integration (velocity Verlet). Press Play or Draw all. For why reaching orbit takes sideways speed and not height, see <a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch3\">How Do Rockets Work in Space?, chapter 3</a>.",
     s1cv: "The central body and the orbit starting from the launch point on the right",
     lblSpeed: "Launch speed v (multiples of the circular speed)",
     play: "Play",
@@ -202,7 +203,7 @@ const STR = {
     nav5: "5 Satellites",
     s5step: "Step 5 · ",
     s5k: "Finale · real satellites",
-    s5e: "<b>This step answers: using the laws on real satellites.</b> For a circular orbit T = 2π√(a³/GM) with a = R⊕ + altitude and the Earth’s GM = 3.986×10¹⁴ m³/s². The International Space Station at about 400 km takes about 92 minutes; GPS at about 20,200 km takes about 12 hours; at about 35,786 km the period equals the Earth’s rotation period and a satellite seems to hang motionless over the equator: a geostationary orbit. The Moon, much farther, takes about 27 days. Drag the altitude (log scale) to find the green line.",
+    s5e: "<b>This step answers: using the laws on real satellites.</b> For a circular orbit T = 2π√(a³/GM) with a = R⊕ + altitude and the Earth’s GM = 3.986×10¹⁴ m³/s². The International Space Station at about 400 km takes about 92 minutes; GPS at about 20,200 km takes about 12 hours; at about 35,786 km the period equals the Earth’s rotation period and a satellite seems to hang motionless over the equator: a geostationary orbit. The Moon, much farther, takes about 27 days. Drag the altitude (log scale) to find the green line. For how a craft moves from a low orbit to a geostationary one or to the Moon, see <a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch7\">How Do Rockets Work in Space?, chapter 7</a>.",
     s5cv: "Period against orbital altitude (log scale) with a few real reference points",
     lblAlt: "Orbit altitude (log slider)",
     recapTitle: "Recap",
@@ -225,7 +226,8 @@ const STR = {
     "site.bl.3": "<a href=\"../kepler-orbits/\">Orbital Motion · Ellipses, Speed & Transits</a>: <a href=\"../kepler-orbits/#step2\">its step 2</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../kepler-orbits/#step3\">its step 3</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../kepler-orbits/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.4": "<a href=\"../what-causes-tides/\">What Causes Tides, and Why Are There Two High Tides a Day?</a>: → <a href=\"#step0\">this page step 0</a>",
     "site.bl.5": "<a href=\"../what-is-a-black-hole/\">What Is a Black Hole, Really?</a>: <a href=\"../what-is-a-black-hole/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../what-is-a-black-hole/#ch10\">its chapter 10</a>",
-    "site.bl.6": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step4\">this page step 4</a>"
+    "site.bl.6": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit</a>: → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>, <a href=\"#step2\">this page step 2</a>",
+    "site.bl.7": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step4\">this page step 4</a>"
   }
 };
 let currentLang = 'en';

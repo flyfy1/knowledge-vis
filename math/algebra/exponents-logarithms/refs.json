@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "exponents-logarithms",
- "refs": [],
+ "refs": [
+  {
+   "from": "s5fin",
+   "to": "how-rockets-reach-orbit",
+   "anchor": "ch2"
+  }
+ ],
  "backlinks": [
   {
    "from": "what-colour-is",
@@ -30,11 +36,11 @@
    "links": [
     {
      "from": "step1",
-     "to": "step0"
+     "to": "step2"
     },
     {
      "from": "step5",
-     "to": "step0"
+     "to": "step2"
     }
    ]
   },
@@ -129,6 +135,19 @@
     {
      "from": "ch9",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-rockets-reach-orbit",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step3"
+    },
+    {
+     "from": "ch2",
+     "to": "step5"
     }
    ]
   },

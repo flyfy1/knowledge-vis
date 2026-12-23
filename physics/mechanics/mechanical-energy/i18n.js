@@ -106,10 +106,12 @@ const STR = {
     "site.crumb.cat": "物理与电路",
     "site.crumb.sub": "力学",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../engineering/flight/why-planes-fly/\">飞机为什么能飞</a>：<a href=\"../../../engineering/flight/why-planes-fly/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">该文第 6 章</a>",
-    "site.bl.3": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.4": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">发动机和电动机的工作原理：油车和电车差在哪</a>：→ <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch7\">该文第 7 章</a> → <a href=\"#step5\">本页第 5 步</a>"
+    "site.bl.1": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">火箭原理：在太空怎么加速，为什么要分级</a>：<a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch8\">该文第 8 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.2": "<a href=\"../../../engineering/flight/why-planes-fly/\">飞机为什么能飞</a>：<a href=\"../../../engineering/flight/why-planes-fly/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">该文第 6 章</a>",
+    "site.bl.4": "<a href=\"../../modern/relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../../modern/relativity/#step5\">该课第 5 步</a> → <a href=\"#step5\">本页第 5 步</a>；<a href=\"../../modern/relativity/#step7\">该课第 7 步</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.5": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.6": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">发动机和电动机的工作原理：油车和电车差在哪</a>：→ <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch7\">该文第 7 章</a> → <a href=\"#step5\">本页第 5 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -216,10 +218,12 @@ const STR = {
     "site.crumb.cat": "Physics & Circuits",
     "site.crumb.sub": "Mechanics",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../engineering/flight/why-planes-fly/\">How Do Planes Fly?</a>: <a href=\"../../../engineering/flight/why-planes-fly/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">its chapter 6</a>",
-    "site.bl.3": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.4": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">How Car Engines and Electric Motors Work: Gas vs Electric</a>: → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch7\">its chapter 7</a> → <a href=\"#step5\">this page step 5</a>"
+    "site.bl.1": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit</a>: <a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch8\">its chapter 8</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.2": "<a href=\"../../../engineering/flight/why-planes-fly/\">How Do Planes Fly?</a>: <a href=\"../../../engineering/flight/why-planes-fly/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">its chapter 6</a>",
+    "site.bl.4": "<a href=\"../../modern/relativity/\">Special Relativity and Time Dilation, Explained Visually</a>: <a href=\"../../modern/relativity/#step5\">its step 5</a> → <a href=\"#step5\">this page step 5</a>; <a href=\"../../modern/relativity/#step7\">its step 7</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.5": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.6": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">How Car Engines and Electric Motors Work: Gas vs Electric</a>: → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch7\">its chapter 7</a> → <a href=\"#step5\">this page step 5</a>"
   }
 };
 let currentLang = 'en';

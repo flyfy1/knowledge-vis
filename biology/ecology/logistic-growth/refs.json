@@ -157,6 +157,15 @@
    ]
   },
   {
+   "from": "why-strangers-cooperate",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "how-small-choices-become-big-patterns",
    "links": [
     {

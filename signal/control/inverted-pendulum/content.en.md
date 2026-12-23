@@ -209,7 +209,7 @@ nav6: 6 The real world
 
 Step 6 · Finale {#s6k .step-kicker i18n=text}
 
-The parameters from step 5 are nicely tuned now. Time to open the three traps of the real world, one at a time — each of them specialises in humiliating “lab-tuned” parameters. {#s6e .explain}
+The parameters from step 5 are nicely tuned now. Time to open the three traps of the real world, one at a time — each of them specialises in humiliating “lab-tuned” parameters. A rocket that lands upright has to be kept steady by control too; see [[how-rockets-reach-orbit#ch9|How Do Rockets Work in Space?, chapter 9]]. {#s6e .explain}
 
 Parameters in use: the Balanced preset {30, 6, 6}, on flat ground {#s6base .readout i18n=text}
 

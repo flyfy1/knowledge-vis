@@ -346,7 +346,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.cat": "Language & Linguistics",
   "site.crumb.sub": "Language Change",
   "site.bl.title": "Linked from",
-  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">Population Growth · Where the S-Curve Comes From</a>: <a href=\"../../../biology/ecology/logistic-growth/#step2\">its step 2</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)</a>: <a href=\"../../../biology/ecology/logistic-growth/#step9\">its step 9</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.2": "<a href=\"../../../biology/ecology/natural-selection/\">Natural Selection · Why the Peppered Moth Flipped Colour</a>: <a href=\"../../../biology/ecology/natural-selection/#step1\">its step 1</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.3": "<a href=\"../../phonology/phonemes/\">Speech Sounds & Phonemes · From Mouth to Contrast</a>: <a href=\"../../phonology/phonemes/#step3\">its step 3</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.4": "<a href=\"../../phonology/vowel-space/\">Vowel Formants: F1 and F2 Chart for American English Vowels</a>: <a href=\"../../phonology/vowel-space/#step1\">its step 1</a> → <a href=\"#ch1\">this page chapter 1</a>",

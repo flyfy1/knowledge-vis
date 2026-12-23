@@ -75,7 +75,7 @@ const STR = {
     nav3: "3 三圈环流",
     s3step: "第 3 步 · ",
     s3k: "三圈环流",
-    s3e: "<b>这一步回答：真实的风带怎样由“圈”加“偏转”拼出来？</b>自转使单圈裂成三圈：0–30° 哈得来圈、30–60° 费雷尔圈、60–90° 极地圈。每圈地面的南北向气流（青箭头）经偏转得到东西向分量（橙箭头）：信风、西风带、极地东风。拖动纬度，竖线所在的带会在读数里列出风向和上升/下沉。",
+    s3e: "<b>这一步回答：真实的风带怎样由“圈”加“偏转”拼出来？</b>自转使单圈裂成三圈：0–30° 哈得来圈、30–60° 费雷尔圈、60–90° 极地圈。每圈地面的南北向气流（青箭头）经偏转得到东西向分量（橙箭头）：信风、西风带、极地东风。拖动纬度，竖线所在的带会在读数里列出风向和上升/下沉。信风和西风还推着海水转成大圈，见<a href=\"../how-ocean-currents-work/#ch2\">《洋流是怎么形成的》第 2 章</a>。",
     s3cv: "三个环流圈、地面风向箭头和上升下沉标记的纬度带图",
     legend3a: "青：地面南北向气流 · 橙：偏转后的东西向风",
     legend3b: "↑ 上升气流 · ↓ 下沉气流",
@@ -92,7 +92,7 @@ const STR = {
     c3: "极地圈<br>60–90°",
     c3a: "极地东风：北半球东北风，南半球东南风",
     c3b: "60° 附近上升，极地下沉",
-    s3b: "风按它<strong>来自</strong>的方向命名：东北信风是从东北吹向西南的风。30° 和 60° 只是平均位置，会随季节移动；具体到某一天，风暴和陆地会把这幅整齐的图打乱。",
+    s3b: "风按它<strong>来自</strong>的方向命名：东北信风是从东北吹向西南的风。30° 和 60° 只是平均位置，会随季节移动；具体到某一天，风暴和陆地会把这幅整齐的图打乱。厄尔尼诺期间信风会变弱，拉尼娜期间会变强，见<a href=\"../how-ocean-currents-work/#ch8\">《洋流是怎么形成的》第 8 章</a>。",
     belt_trade: "信风带（哈得来圈）",
     belt_westerlies: "西风带（费雷尔圈）",
     belt_polar: "极地东风带（极地圈）",
@@ -187,8 +187,9 @@ const STR = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../astronomy/seasons-orbit/\">地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度</a>：<a href=\"../../astronomy/seasons-orbit/#step6\">该课第 6 步</a> → <a href=\"#step5\">本页第 5 步</a>",
     "site.bl.2": "<a href=\"../climate-energy/\">气候能量账本 · 太阳光如何变成温度</a>：<a href=\"../climate-energy/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.3": "<a href=\"../how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../../../engineering/flight/why-planes-fly/\">飞机为什么能飞</a>：<a href=\"../../../engineering/flight/why-planes-fly/#ch9\">该文第 9 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.3": "<a href=\"../how-ocean-currents-work/\">洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别</a>：<a href=\"../how-ocean-currents-work/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../how-ocean-currents-work/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.4": "<a href=\"../how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../../../engineering/flight/why-planes-fly/\">飞机为什么能飞</a>：<a href=\"../../../engineering/flight/why-planes-fly/#ch9\">该文第 9 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -264,7 +265,7 @@ const STR = {
     nav3: "3 Three cells",
     s3step: "Step 3 · ",
     s3k: "Three cells",
-    s3e: "<b>This step answers: how do the real wind belts come from loops plus deflection?</b> Spin breaks the single loop into three cells: Hadley (0–30°), Ferrel (30–60°) and polar (60–90°). In each, the surface north–south flow (cyan) is deflected into an east–west part (orange): trade winds, westerlies, polar easterlies. Drag the latitude; the readout lists the belt, wind direction and rising or sinking air at the line.",
+    s3e: "<b>This step answers: how do the real wind belts come from loops plus deflection?</b> Spin breaks the single loop into three cells: Hadley (0–30°), Ferrel (30–60°) and polar (60–90°). In each, the surface north–south flow (cyan) is deflected into an east–west part (orange): trade winds, westerlies, polar easterlies. Drag the latitude; the readout lists the belt, wind direction and rising or sinking air at the line. The trades and the westerlies also drive the great circles of the oceans; see <a href=\"../how-ocean-currents-work/#ch2\">What Causes Ocean Currents?, chapter 2</a>.",
     s3cv: "Latitude bands with three cells, surface wind arrows and rising and sinking markers",
     legend3a: "cyan: surface north–south flow · orange: deflected east–west wind",
     legend3b: "↑ rising air · ↓ sinking air",
@@ -281,7 +282,7 @@ const STR = {
     c3: "Polar cell<br>60–90°",
     c3a: "Polar easterlies: from the northeast in the north, from the southeast in the south",
     c3b: "Rises near 60°, sinks at the pole",
-    s3b: "Winds are named after where they come <strong>from</strong>: a northeast trade wind blows toward the southwest. The boundaries at 30° and 60° are averages that shift with the season, and on any given day storms and land hide the neat pattern.",
+    s3b: "Winds are named after where they come <strong>from</strong>: a northeast trade wind blows toward the southwest. The boundaries at 30° and 60° are averages that shift with the season, and on any given day storms and land hide the neat pattern. During El Niño the trade winds weaken, and during La Niña they strengthen; see <a href=\"../how-ocean-currents-work/#ch8\">What Causes Ocean Currents?, chapter 8</a>.",
     belt_trade: "trade-wind belt (Hadley cell)",
     belt_westerlies: "westerlies (Ferrel cell)",
     belt_polar: "polar easterlies (polar cell)",
@@ -376,8 +377,9 @@ const STR = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../astronomy/seasons-orbit/\">Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons</a>: <a href=\"../../astronomy/seasons-orbit/#step6\">its step 6</a> → <a href=\"#step5\">this page step 5</a>",
     "site.bl.2": "<a href=\"../climate-energy/\">Climate Energy Ledger · How Sunlight Becomes Temperature</a>: <a href=\"../climate-energy/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.3": "<a href=\"../how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../how-weather-is-forecast/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../../../engineering/flight/why-planes-fly/\">How Do Planes Fly?</a>: <a href=\"../../../engineering/flight/why-planes-fly/#ch9\">its chapter 9</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.3": "<a href=\"../how-ocean-currents-work/\">What Causes Ocean Currents? And How El Niño and La Niña Differ</a>: <a href=\"../how-ocean-currents-work/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../how-ocean-currents-work/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.4": "<a href=\"../how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../how-weather-is-forecast/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../../../engineering/flight/why-planes-fly/\">How Do Planes Fly?</a>: <a href=\"../../../engineering/flight/why-planes-fly/#ch9\">its chapter 9</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = 'en';

@@ -144,6 +144,7 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "civics", name: { zh: "投票与规则", en: "Voting & Rules" } },
     { id: "networks", name: { zh: "网络与集体行为", en: "Networks & Collective Behaviour" } },
     { id: "inequality", name: { zh: "贫富与机会", en: "Inequality and Opportunity" } },
+    { id: "cooperation", name: { zh: "合作与规则", en: "Cooperation and Rules" } },
     { id: "population", name: { zh: "人口与家庭", en: "Population & Family" } }
   ],
   "earth": [
@@ -368,6 +369,9 @@ window.KNOWLEDGE_ESSAYS = [
   "how-science-decides",
   "how-noise-cancelling-works",
   "how-calendars-keep-time",
+  "how-ocean-currents-work",
+  "how-rockets-reach-orbit",
+  "why-strangers-cooperate",
   "scarcity-moves"
 ];
 
@@ -756,11 +760,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "trigonometry",
-    title: { zh: "三角函数 · 单位圆", en: "Trigonometric Functions · The Unit Circle" },
-    desc: { zh: "sin 是身高、cos 是站位、tan 是斜率——三个函数是同一个圆的三个投影。拖着点绕一圈，看正弦波从圆的侧影里长出来；这一页是傅里叶变换的前传。", en: "Sine is a height, cosine a position, tangent a slope — three functions that are three projections of one circle. Drag the point around and watch the sine wave grow out of the circle's silhouette; this page is the prequel to the Fourier transform." },
-    tags: [{ zh: "单位圆", en: "Unit Circle" }, { zh: "正弦与余弦", en: "Sine & Cosine" }, { zh: "弧度", en: "Radians" }],
-    category: "math", subtopic: "geometry", stage: "university", status: "live", path: "math/geometry/trigonometry/", created: "2026-10-16",
-    editions: { "claude-code": "variants/claude-code/trigonometry/" }
+    title: { zh: "单位圆：sin、cos、tan 的定义、数值表与图像", en: "Unit Circle Explained: Sin, Cos, Tan Chart and Graphs" },
+    desc: { zh: "单位圆上，角 θ 对应的点坐标就是 (cos θ, sin θ)。附 0° 到 360° 的弧度与 sin、cos、tan 精确值表，可拖动的单位圆，以及正弦波、参考角和象限符号的讲解。", en: "On the unit circle, the point at angle θ is (cos θ, sin θ). Drag the point, read the full chart of radians and exact sin, cos and tan values, and see how the circle draws a sine wave." },
+    tags: [{ zh: "单位圆", en: "Unit Circle" }, { zh: "三角函数", en: "Trigonometry" }, { zh: "弧度", en: "Radians" }],
+    category: "math", subtopic: "geometry", stage: "university", status: "live", path: "math/geometry/trigonometry/", created: "2026-10-16"
   },
   {
     slug: "monte-carlo",
@@ -1103,11 +1106,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "logistic-growth",
-    title: { zh: "种群增长 · S 形曲线从哪来", en: "Population Growth · Where the S-Curve Comes From" },
-    desc: { zh: "没有天花板时种群按倍数狂奔，有了容纳量 K 就被压成 S 形：每一代的实际增长率由 r(1−N/K) 当场实算；把 r 推过安全区，还能亲眼看到离散模型振荡失效。", en: "With no ceiling a population multiplies wildly; with carrying capacity K it bends into an S. The effective rate r(1−N/K) is computed generation by generation — and if you push r past the safe zone, you can watch the discrete model oscillate and break." },
-    tags: [{ zh: "指数增长", en: "Exponential Growth" }, { zh: "逻辑斯蒂", en: "Logistic" }, { zh: "容纳量 K", en: "Carrying Capacity" }],
-    category: "biology", subtopic: "ecology", stage: "senior", status: "live", path: "biology/ecology/logistic-growth/", created: "2026-10-21",
-    editions: { "claude-code": "variants/claude-code/logistic-growth/" }
+    title: { zh: "种群增长曲线：S 形曲线和 J 形曲线的区别", en: "S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)" },
+    desc: { zh: "资源不限时种群按 J 形曲线指数增长；资源有限时增长变慢，停在环境容纳量 K 附近，形成 S 形曲线。附对比表、公式算例、K/2 增长最快的原因和酵母实测数据。", en: "With no limits a population follows a J-shaped curve; with limited resources growth slows and levels off at the carrying capacity K, giving an S-curve. Formula, example and real yeast data." },
+    tags: [{ zh: "S 形曲线", en: "S-Curve" }, { zh: "逻辑斯蒂增长", en: "Logistic Growth" }, { zh: "环境容纳量", en: "Carrying Capacity" }],
+    category: "biology", subtopic: "ecology", stage: "senior", status: "live", path: "biology/ecology/logistic-growth/", created: "2026-10-21"
   },
   {
     slug: "chemical-equilibrium",
@@ -2055,8 +2057,8 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "externalities",
-    title: { zh: "外部性与公地悲剧 · 账记在谁头上", en: "Externalities & the Tragedy of the Commons · Who Pays the Bill" },
-    desc: { zh: "工厂排污的代价落在别人身上，市场就会多生产；庇古税、产权与协商是把这笔账拉回价格里的几种办法。", en: "When a factory’s pollution costs fall on others, the market produces too much; a Pigouvian tax, property rights and bargaining are ways to pull that bill back into the price." },
+    title: { zh: "外部性与庇古税 · 账记在谁头上", en: "Externalities and Pigouvian Taxes · Who Pays the Bill" },
+    desc: { zh: "工厂排污的代价落在别人身上，这叫外部成本，市场因此会多生产；庇古税、产权与协商是把这笔账拉回价格里的几种办法。", en: "When a factory’s pollution falls on others, that external cost makes the market produce too much; a Pigouvian tax, property rights and bargaining are ways to pull that bill back into the price." },
     tags: [{ zh: "数学基础", en: "Mathematical Foundations" }],
     category: "math", subtopic: "applied", stage: "university", status: "live", path: "math/applied/externalities/", created: "2026-10-30",
     editions: { "claude-code": "variants/claude-code/externalities/" }
@@ -2180,11 +2182,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "relativity",
-    title: { zh: "狭义相对论 · 同时性的线倾斜了", en: "Special Relativity · The Lines of “Now” Tilt" },
-    desc: { zh: "光速对谁都一样，于是时间会变慢、长度会缩短、“同时”变得因人而异——时空图把这些画给你看。", en: "The speed of light is the same for everyone, so clocks run slow, lengths shrink and “at the same time” depends on who is looking — a spacetime diagram draws it all." },
-    tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
-    category: "physics", subtopic: "modern", stage: "university", status: "live", path: "physics/modern/relativity/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/relativity/" }
+    title: { zh: "狭义相对论：时间膨胀、同时性与双生子悖论", en: "Special Relativity and Time Dilation, Explained Visually" },
+    desc: { zh: "狭义相对论说：光速对谁都一样，所以运动的钟走慢 γ 倍。用光钟、时空图、缪子和双生子看懂时间膨胀，附 γ 数值表、算例，以及 GPS 为什么要校正时钟。", en: "Special relativity: light has the same speed for everyone, so moving clocks run slow. See time dilation with a light clock, muons and the twin paradox, with a table of γ and worked examples." },
+    tags: [{ zh: "狭义相对论", en: "Special Relativity" }, { zh: "时间膨胀", en: "Time Dilation" }, { zh: "双生子悖论", en: "Twin Paradox" }],
+    category: "physics", subtopic: "modern", stage: "university", status: "live", path: "physics/modern/relativity/", created: "2026-10-30"
   },
   {
     slug: "risk-pooling",
@@ -2632,6 +2633,13 @@ window.KNOWLEDGE_PAGES = [
     category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/what-causes-tides/", created: "2026-12-23"
   },
   {
+    slug: "how-ocean-currents-work",
+    title: { zh: "洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别", en: "What Causes Ocean Currents? And How El Niño and La Niña Differ" },
+    desc: { zh: "风拖着海面走，地球自转让水偏到一旁，冷而咸的水沉进深海。从黑潮、温盐环流讲到厄尔尼诺和拉尼娜的区别，配六个能动手的模型。", en: "What causes ocean currents? Wind, the Earth’s spin, and cold salty water that sinks. Then how El Niño and La Niña differ, with six models you can try." },
+    tags: [{ zh: "洋流", en: "Ocean Currents" }, { zh: "厄尔尼诺", en: "El Niño" }, { zh: "海洋", en: "Oceans" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "climate", stage: "senior", status: "live", path: "earth/climate/how-ocean-currents-work/", created: "2026-12-23"
+  },
+  {
     slug: "how-weather-is-forecast",
     title: { zh: "天气预报是怎么算出来的", en: "How Weather Is Forecast" },
     desc: { zh: "三天后的雨能报准，三十天后的为什么永远报不准？这篇从风为什么绕着低压转讲起：冷暖空气相遇怎样长出温带气旋，怎样把大气切成格子一步步往前算，怎样把上千万个观测揉进模型得到“现在”，为什么初始误差两天翻一倍、预报推不过两周，五十个成员的集合预报怎样给出“降水概率 70%”，以及台风这台热机的能量从哪来。七个可以动手的模型，最后是机器学习预报模型和传统模型的成绩对比。", en: "Rain three days out can be forecast well, so why will rain thirty days out never be? This essay starts with why wind circles a low: how cyclones grow where warm and cold air meet, how the atmosphere is cut into grid cells and stepped forward, how tens of millions of observations are blended into the model to find out what 'now' is, why initial errors double in about two days so that forecasts cannot reach past two weeks, how a fifty-member ensemble produces '70% chance of rain', and where a typhoon's heat engine gets its energy. Seven hands-on models, ending with how machine-learning forecast models score against traditional ones." },
@@ -2763,6 +2771,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "关税的钱由进口商交给海关，最后却不一定是他出。这篇从需求弹性讲起，用可以拖动的模型讲关税负担怎么在买卖双方之间分、国家的账本上谁得谁失、比较优势为什么让双方都得利、贸易逆差为什么等于储蓄减投资，再讲汇率抵消、报复、贸易改道和出口管制，最后整理 2018 年以来关于“谁付了关税”的实证研究，截至 2026 年 11 月。九个可以动手的模型，只讲模型和证据，不替任何一方表态。", en: "A tariff is paid to customs by the importer, but that is not who ends up bearing it. Nine hands-on models, from elasticity and tariff incidence to comparative advantage, S − I = CA, exchange-rate offsets, retaliation, trade diversion and export controls, ending with the evidence on who paid the 2018–19 and 2025 US tariffs, as of November 2026. Models and evidence only; no position on any policy." },
     tags: [{ zh: "国际贸易", en: "International Trade" }, { zh: "关税", en: "Tariffs" }, { zh: "弹性", en: "Elasticity" }, { zh: "比较优势", en: "Comparative Advantage" }, { zh: "出口管制", en: "Export Controls" }, { zh: "长文", en: "Long-form Essay" }],
     category: "economics", subtopic: "trade", stage: "university", status: "live", path: "economics/trade/who-pays-a-tariff/", created: "2026-11-25"
+  },
+  {
+    slug: "how-rockets-reach-orbit",
+    title: { zh: "火箭原理：在太空怎么加速，为什么要分级", en: "How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit" },
+    desc: { zh: "火箭在太空没有空气可推，靠的是把自己带的东西往后扔。这篇从动量推出火箭方程，讲清为什么要分级、第一宇宙速度是什么、怎么回收，并用阿波罗 11 号的飞行数据检验模型。", en: "Rockets need no air to push on: they throw their own gas backwards. The rocket equation step by step, why rockets have stages, and how they reach orbit." },
+    tags: [{ zh: "火箭", en: "Rockets" }, { zh: "航天", en: "Spaceflight" }, { zh: "入轨", en: "Reaching Orbit" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "engineering", subtopic: "flight", stage: "senior", status: "live", path: "engineering/flight/how-rockets-reach-orbit/", created: "2026-12-23"
   },
   {
     slug: "why-planes-fly",
@@ -3120,6 +3135,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "阿希的线段实验里三分之一的回答跟了明显错的多数；米尔格拉姆的电击实验和斯坦福监狱实验后来被翻出档案重读；旁观的人越多，每个人越不伸手；人人私下反对、又都以为别人赞成。这篇从从众的两种理由讲起，五个可以动手的模型，再看哪些经典实验站住了，最后是线上从众的前沿和让一屋子人敢说不同意见的办法。", en: "In Asch's line experiment a third of the answers followed an obviously wrong majority; Milgram's shock studies and the Stanford Prison Experiment were later reread from their archives; the more people stand by, the less each one acts; everyone privately disagrees and assumes everyone else agrees. Starting from the two reasons people conform, with five hands-on models; then which classic experiments held up, the frontier of conformity online, and how to get a room to voice disagreement." },
     tags: [{ zh: "社会心理学", en: "Social Psychology" }, { zh: "从众与服从", en: "Conformity and Obedience" }, { zh: "重复危机", en: "Replication Crisis" }, { zh: "长文", en: "Long-form Essay" }],
     category: "psychology", subtopic: "social", stage: "senior", status: "live", path: "psychology/social/why-we-go-along/", created: "2026-12-10"
+  },
+  {
+    slug: "why-strangers-cooperate",
+    title: { zh: "陌生人为什么能合作", en: "Why Strangers Cooperate" },
+    desc: { zh: "占便宜明明更划算，为什么多数人多数时候不这么做？从囚徒困境、以牙还牙讲到名声、公共品实验、惩罚和公地悲剧，配六个可以动手的模型，也说清哪些实验没能重复出来。", en: "Why do strangers cooperate when cheating pays? Tit for tat, reputation, public goods games, punishment and the tragedy of the commons, with six models to try." },
+    tags: [{ zh: "社会", en: "Society" }, { zh: "合作", en: "Cooperation" }, { zh: "博弈论", en: "Game Theory" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "society", subtopic: "cooperation", stage: "senior", status: "live", path: "society/cooperation/why-strangers-cooperate/", created: "2026-12-23"
   },
   {
     slug: "why-the-rich-get-richer",

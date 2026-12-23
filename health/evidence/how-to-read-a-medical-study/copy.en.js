@@ -353,6 +353,7 @@ window.ESSAY_COPY.en = {
   "site.bl.1": "<a href=\"../../../food/flavor/why-spicy-is-not-a-taste/\">Why Spicy Is Not a Taste</a>: <a href=\"../../../food/flavor/why-spicy-is-not-a-taste/#ch9\">its chapter 9</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.2": "<a href=\"../../body/what-sleep-does/\">Stages of Sleep: What Deep Sleep and REM Do</a>: <a href=\"../../body/what-sleep-does/#ch9\">its chapter 9</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.3": "<a href=\"../../../psychology/emotion/what-stress-does/\">What Stress Does to Your Body and Brain</a>: <a href=\"../../../psychology/emotion/what-stress-does/#ch9\">its chapter 9</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.4": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">Why Strangers Cooperate</a>: <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch9\">its chapter 9</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>",
   "site.rel.2": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>",

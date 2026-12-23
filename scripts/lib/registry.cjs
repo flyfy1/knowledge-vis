@@ -77,7 +77,7 @@ function readConfig(root) {
 /* ───────── content of a template page: title and desc ───────── */
 // Essay template pages hold title and desc in their content. A lesson ("layout": "lesson") keeps them in page.json:
 // its card title differs from the <h1> and the <title> on every lesson (specs/site-template.md §3c).
-const titleInContent = meta => !!(meta && meta.layout) && meta.layout !== 'lesson';
+const titleInContent = meta => !!(meta && meta.layout) && !['lesson', 'framed'].includes(meta.layout);
 function frontMatter(text) {
   const lines = text.split('\n'), front = {};
   if (lines[0] !== '---') return front;
