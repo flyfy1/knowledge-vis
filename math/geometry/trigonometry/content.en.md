@@ -176,7 +176,7 @@ play2: "Go once round and trace the curve"
 showCos: "Also draw cos θ"
 :::
 
-What to try: press "Go once round and trace the curve" and watch the dashed line. When P is at the top of the circle the curve is at its highest, at the bottom it is at its lowest, and as P passes the far left or right the curve crosses 0. Then switch on "Also draw cos θ" and go round again; compare the peaks: cos peaks at θ = 0, sin at θ = π/2, a gap of π/2. {#s2hint .hint i18n=text}
+What to try: press "Go once round and trace the curve" and watch the orange dots. When P is at the top of the circle the curve is at its highest, at the bottom it is at its lowest, and as P passes the far left or right the curve crosses 0. Then switch on "Also draw cos θ" and go round again; compare the peaks: cos peaks at θ = 0, sin at θ = π/2, a gap of π/2. {#s2hint .hint i18n=text}
 
 ::: strings
 s2progress: "Turned {c}°/{N}°. "
@@ -290,7 +290,7 @@ psRo: "Piston at {p}, cos θ = {c}, gap {d}. The gap is largest at 90° and 270�
 :::
 
 ::: strings
-s5readout: "A = {A}, ω = {w}, φ = {phi}: period T = 2π ÷ ω = {T} ({Tpi}), highest point {A}; the first peak is at t = {pk}, and there are {n} peaks between 0 and 4π."
+s5readout: "A = {A}, ω = {w}, φ = {phi}: period T = 2π ÷ ω = {T} ({Tpi}), highest point {A}; the first peak is at t = {pk}; number of peaks from 0 to 4π: {n}."
 :::
 
 ## What do you get when you add two waves? {#step6 h2=h6t pre=1}
@@ -317,7 +317,7 @@ tSlider: "Time t (radians)"
 play6: "Turn the arrows once round"
 :::
 
-What to try: by default a = b = 1, so R = √2 ≈ 1.414 and φ = 45°. The sum peaks higher than either part but below 2, because the two parts peak at different times. Press "Turn the arrows once round" and watch the height of the white arrow tip trace the white curve along the dashed line. Then drag a to 0: only sin is left and φ = 0. Finally set a = 1 and b = −1. Now φ = 135°. tan φ = a ÷ b = −1, but φ has to be read from the quadrant the point (b, a) actually lies in (the second), so it is not −45°. {#s6hint .hint i18n=text}
+What to try: by default a = b = 1, so R = √2 ≈ 1.414 and φ = 45°. The sum peaks higher than either part but below 2, because the two parts peak at different times. Press "Turn the arrows once round" and watch the height of the white arrow tip trace the white curve. Then drag a to 0: only sin is left and φ = 0. Finally set a = 1 and b = −1. Now φ = 135°. tan φ = a ÷ b = −1, but φ has to be read from the quadrant the point (b, a) actually lies in (the second), so it is not −45°. {#s6hint .hint i18n=text}
 
 ::: strings
 s6readout: "a = {a}, b = {b}: R = √(a² + b²) = {R}, φ = {phi}°. Numerically the sum is largest, {mx} (= R), near t = {at}. At the current t = {t}: a·cos t + b·sin t = {y}, R·sin(t + φ) = {yr}."

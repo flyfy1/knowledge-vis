@@ -248,7 +248,7 @@ function draw4() {
 const T5 = 4 * Math.PI, s5 = { t: T5 };
 function draw5() {
   const A = num('A5'), w = num('w5'), pd = num('p5'), phi = pd * M.DEG, wv = M.wave(A, w, phi);
-  $('A5v').textContent = A.toFixed(2); $('w5v').textContent = w.toFixed(2); $('p5v').textContent = deg(pd);
+  $('A5v').textContent = A.toFixed(2); $('w5v').textContent = w.toFixed(2); $('p5v').textContent = deg(pd).replace('-', '−');
   const { ctx, W, H } = fitCanvas($('c5'));
   title(ctx, t('c5title'), 8, 17, W - 16);
   const { R, cx, cy, P, link } = cgLayout(W, H, 1.7);
