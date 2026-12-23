@@ -75,7 +75,7 @@ k1: "The difference"
 
 4, 6, 8, 10… Neighbours always differ by 2, so 12 comes next. Seeing it in the numbers is not enough: you also need to say **why it is 2 each time**, so you know it will not change later on. {#x1p1 .explain}
 
-We call “the next number minus the one before” the **step**: how many more there are this time than last time. Press “Add a table” and a new table slides in from the right: green seats are the ones it brings, red ones are the seats on either side of the join that nobody can use any more. The bars below show the total each time; the “+” above them is the step. {#s1e .explain}
+We call “the next number minus the one before” the **step**, also called the **difference**: how many more there are this time than last time. Press “Add a table” and a new table slides in from the right: green seats are the ones it brings, red ones are the seats on either side of the join that nobody can use any more. The bars below show the total each time; the “+” above them is the step. {#s1e .explain}
 
 ::: html step1-2
 s1t: "Each extra table adds how many seats — and why?"
@@ -137,6 +137,24 @@ k7: "Matchsticks"
 :::
 
 A row of squares, with neighbours sharing one stick. Shape 1 takes 4 sticks, shape 2 takes 7, shape 3 takes 10: 3 more each time. {#x7p1 .explain}
+
+::: html step7-4
+c7: "A row of shapes made of matchsticks"
+lgFirst: "the first stick on the far left"
+lgEach: "same colour = the sticks one shape brings"
+n7l: "Number of shapes n"
+tot7l: "Backwards: how many sticks do I have?"
+:::
+
+::: strings
+r7: "n = {n}: 1 stick on the far left, and each of the {n} shapes brings {per}: 1 + {per} × {n} = {s} sticks."
+r7ask: "Type a number of sticks to see how many shapes it makes."
+r7fit: "{t} sticks: ({t} − 1) ÷ {per} = {n}. That makes exactly {n} in a row, with none left over."
+r7left: "{t} sticks: at most {n} in a row, using {u}, with {l} left over."
+r7few: "{t} sticks are not enough: the first shape alone takes {f}."
+:::
+
+What to try: drag n up from 1. Each new square needs only 3 sticks, because it shares one side with its neighbour. There is always just one white stick: it is the “+ 1” in the rule. Now switch to triangles and hexagons: the number added each time changes, the “+ 1” does not. Last, type a number of sticks and work backwards. {#x7p5 .hint i18n=text}
 
 ::: html step7-2
 x7l2i0: "<strong>Write the rule:</strong> 3 more each time; 3 × 1 = 3, which is 1 less than 4, so shape n takes <strong>3 × n + 1</strong> sticks. The 1 is the stick on the far left."
@@ -248,7 +266,7 @@ What to try: drag k slowly from 1 to 6 and compare the steps above the two sets 
 
 ::: strings
 c9: "A staircase of {n} rows and an upside-down copy"
-r9: "Rows: {n}. Dots: {sum}. With an upside-down copy (grey rings) you get a rectangle of {n} × {m} = {p} dots; half of that is {s}."
+r9: "Row {n} adds {n} to the dots, so the total goes from {a} to {s}. Rows: {n}. Dots: {sum}. With an upside-down copy (grey rings) you get a rectangle of {n} × {m} = {p} dots; half of that is {s}."
 s5readout: "{k} × {k}: {T} small tables, {S} people round the edge. Tables: {tl}, steps {td} — bigger every time. Seats: {sl}, steps {sd} — the same every time."
 :::
 
@@ -279,7 +297,7 @@ x8t1r5a: "1, 3, 6, 10"
 x8t1r5b: "triangular numbers"
 x8t1r6a: "1, 2, 4, 8"
 x8t1r6b: "doubling"
-x8t1r6d: "2 to the power n − 1"
+x8t1r6d: "n − 1 twos multiplied together (the 1st is 1)"
 x8t1r7a: "1, 1, 2, 3, 5, 8"
 x8t1r7b: "Fibonacci numbers"
 x8t1r7c: "add the last two"
@@ -300,7 +318,7 @@ k9: "Questions"
 
 If it goes up by 3, is the rule 3 × n? {#x9h1 .sub tag=h3 i18n=text}
 
-Not always; check the first number. 2, 5, 8, 11 goes up by 3, but 3 × 1 = 3 is 1 more than 2, so the rule is 3 × n − 1. The number to add is the first number minus the difference: 2 − 3 = −1, so take away 1. {#x9p2 .explain}
+Not always; check the first number. 2, 5, 8, 11 goes up by 3, but 3 × 1 = 3 is 1 more than 2, so the rule is 3 × n − 1. The number to add is the first number minus the difference. Here 2 is 1 less than 3, so you take 1 away instead of adding; as a negative number, 2 − 3 = −1. {#x9p2 .explain}
 
 Can you trust a pattern seen in the first few numbers? {#x9h3 .sub tag=h3 i18n=text}
 
