@@ -1,0 +1,69 @@
+{
+  "slug": "how-the-brain-divides-its-work",
+  "kind": "essay",
+  "created": "2026-12-23",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261223a",
+  "provenanceNote": {
+    "zh": "由 Claude Code（Claude Opus 5.6）写成，主要数字、病例和实验在写作时对照过论文全文、摘要或官方页面，页脚分开列出；2026 年 12 月 23 日由另一个 AI 会话独立复核并修改，没有神经科学家或医生审阅。",
+    "en": "Written by Claude Code (Claude Opus 5.6). The main numbers, cases and experiments were checked while writing against full papers, abstracts or official pages, listed separately in the footer. Independently reviewed and corrected by a separate AI session on 23 December 2026; no neuroscientist or doctor has read it."
+  },
+  "dynamicKeys": {
+    "u": [
+      "pct",
+      "sec",
+      "x"
+    ],
+    "ch3.say": [
+      "ok",
+      "one",
+      "two",
+      "even"
+    ],
+    "ch5.say": [
+      "start",
+      "map",
+      "mid",
+      "cut",
+      "post"
+    ],
+    "ch5.cv": [
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "f5"
+    ],
+    "ch7.say": [
+      "whole",
+      "left",
+      "right",
+      "leak"
+    ],
+    "ch8.say": [
+      "one",
+      "two"
+    ],
+    "ch8n.say": [
+      "noise",
+      "clean",
+      "spot"
+    ],
+    "ch11.say": [
+      "weak",
+      "strong",
+      "none"
+    ],
+    "ch11.cv": [
+      "a",
+      "b",
+      "c"
+    ]
+  }
+}
