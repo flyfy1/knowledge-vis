@@ -108,7 +108,7 @@ lblNewBond: New bond price
 
 Now you are the seller: what price will a buyer accept? {#s3h2 .sub tag=h3 i18n=text}
 
-A buyer compares your old bond with a new one by its **yield to maturity**: the yearly return from paying your price and collecting every payment to the end. Move your asking price along the curve. Above the market price the buyer earns less than a new bond pays, so nobody buys; below it, buyers compete and bid the price up. Only one price leaves neither side a reason to move. {#s3ask .explain}
+A buyer compares your old bond with a new one, equally safe and with the same five years to run, by its **yield to maturity**: the one yearly rate at which all the payments still to come are worth exactly the price paid. Move your asking price along the curve. Above the market price the buyer earns less than a new bond pays, so nobody buys; below it, buyers compete and bid the price up. Only one price leaves neither side a reason to move. {#s3ask .explain}
 
 ::: html step3-3
 askCv: "Buyer’s yield to maturity against your asking price, with the new rate as a dashed line"
