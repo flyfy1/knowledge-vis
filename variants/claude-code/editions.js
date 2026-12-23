@@ -826,11 +826,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "gravitational-lensing",
-  "original": "gravitational-lensing",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "gravity-orbits",
   "original": "gravity-orbits",
   "model": "claude-opus-5-5"

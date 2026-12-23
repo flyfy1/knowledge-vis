@@ -2057,8 +2057,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "引力透镜 · 宇宙里的凸透镜", en: "Gravitational Lensing · A Cosmic Convex Lens" },
     desc: { zh: "引力透镜是把背后天体的光弯折过来的大质量天体。本页用可拖动的图看双像、弧和爱因斯坦环怎样形成，并用算例求偏折角、环的大小和透镜质量。", en: "A gravitational lens is a mass that bends light from something behind it. Watch double images, arcs and rings form, then calculate ring size and lens mass." },
     tags: [{ zh: "地球与太空", en: "Earth & Space" }],
-    category: "earth", subtopic: "astronomy", stage: "university", status: "live", path: "earth/astronomy/gravitational-lensing/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/gravitational-lensing/" }, defaultEdition: "original"
+    category: "earth", subtopic: "astronomy", stage: "university", status: "live", path: "earth/astronomy/gravitational-lensing/", created: "2026-10-30"
   },
   {
     slug: "gravity-orbits",

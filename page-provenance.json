@@ -2534,18 +2534,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/carbon-cycle/index.html"
     },
-    "cc-gravitational-lensing": {
-      "developer": "Claude Code",
-      "edition": "claude-code-gravitational-lensing-20261109",
-      "kind": "original",
-      "sourceRevision": "b671cf3df6062cd1c087e9497080adf9119b484e",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《引力透镜 · 宇宙里的凸透镜》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Gravitational Lensing · A Cosmic Convex Lens"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/gravitational-lensing/index.html"
-    },
     "cc-gravity-orbits": {
       "developer": "Claude Code",
       "edition": "claude-code-gravity-orbits-20261109",
