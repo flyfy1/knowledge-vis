@@ -5648,6 +5648,21 @@
       "path": "earth/geo/how-rocks-form/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-fluids-flow": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-fluids-flow-20261223",
+      "kind": "original",
+      "sourceRevision": "f05358f7c3fa30eae991ff6726e1eb33cc90e85e",
+      "previousSourceRevision": "f05358f7c3fa30eae991ff6726e1eb33cc90e85e",
+      "scope": {
+        "zh": "整篇长文从零编写：黏度是什么？蜂蜜为什么流得慢；为什么捏住水管，水就喷得更快；伯努利原理怎么理解？为什么流得快的地方压强低；伯努利原理的三个常见误用；管子细一半，流量为什么只剩十六分之一；层流和湍流的区别：雷诺数是什么；卡门涡街：障碍物后面为什么会甩出漩涡；阻力是怎么来的？雨滴为什么砸不伤人；边界层是什么？高尔夫球为什么有小坑；湍流：哪些已经知道，哪些还不知道（2026）；回家就能看的几件事",
+        "en": "Whole essay written from scratch: What is viscosity, and why does honey pour so slowly?; Why does water speed up when you pinch a hose?; Bernoulli's principle explained: why is pressure lower where fluid moves faster?; Three common Bernoulli misconceptions; Halve a pipe's width: why does only a sixteenth of the flow get through?; Laminar vs turbulent flow: what is the Reynolds number?; The Kármán vortex street: why do obstacles shed vortices?; What causes drag, and why don't raindrops hurt?; What is a boundary layer, and why do golf balls have dimples?; Turbulence: what is known and what is not (2026); Fluid dynamics you can see at home"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "physics/mechanics/how-fluids-flow/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

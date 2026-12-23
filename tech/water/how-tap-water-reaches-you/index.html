@@ -233,7 +233,7 @@
     <p data-i18n-html="ch2.p9"><code>v₀ = Q ÷ A</code></p>
     <p data-i18n-html="ch2.p10"><strong>算一次。</strong> 一个长 45 米、宽 20 米的池子，每秒进 0.5 立方米。0.5 ÷ 900 等于每秒 0.56 毫米，合每小时 2.0 米。沉得比它快的都留下。沉得慢的，留下的比例是 v ÷ v₀。</p>
     <figure class="dia" id="dg-tank" data-dg="tank"><svg viewBox="0 0 360 230" role="img" data-i18n-aria="dg.tank.aria" aria-label="长方形水池的侧面图：水从左流到右，一条陡的路线碰到池底，一条缓的路线从右端流出。"><rect x="30" y="44" width="300" height="116" fill="rgba(70,130,205,0.42)"/><path d="M30 36L30 160L330 160L330 60" fill="none" stroke="#a3aab8" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M30 160L30 142C90 148 180 154 330 156L330 160Z" fill="#4a3c28"/><line x1="4" y1="54" x2="20" y2="54" stroke="#63c7e6" stroke-width="3"/><polygon points="28,54 20,58.4 20,49.6" fill="#63c7e6"/><line x1="332" y1="54" x2="348" y2="54" stroke="#63c7e6" stroke-width="3"/><polygon points="356,54 348,58.4 348,49.6" fill="#63c7e6"/><text x="14" y="28" font-size="14" class="c" data-i18n="dg.tank.in">进水</text><text x="346" y="28" font-size="14" text-anchor="end" class="c" data-i18n="dg.tank.out">去砂滤</text><path d="M36 56L186 146" fill="none" stroke="#e9b949" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="186" cy="146" r="9" fill="#e9b949"/><circle cx="111" cy="101" r="9" fill="#e9b949"/><path d="M36 56L324 92" fill="none" stroke="#f07a6d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="324" cy="92" r="4" fill="#f07a6d"/><circle cx="180" cy="74" r="4" fill="#f07a6d"/><text x="322" y="120" font-size="14" text-anchor="end" class="r" data-i18n="dg.tank.slow">小颗粒：来不及</text><text x="180" y="196" font-size="14" text-anchor="middle" class="g" data-i18n="dg.tank.fast">大絮体：到底了</text><line x1="186" y1="157" x2="186" y2="182" stroke="#e9b949" stroke-width="1.2"/><text x="180" y="220" font-size="14" text-anchor="middle" class="m" data-i18n="dg.tank.mud">沉下的泥，定期清走</text></svg><figcaption data-i18n-html="dg.tank.cap">图 3　从侧面看沉淀池。同一处进来的两个颗粒，沉得快的到了底，沉得慢的跟着水出去了。示意，不按比例。</figcaption></figure>
-    <p class="take" data-i18n-html="ch2.limit">模型假设池水平稳、颗粒是球、絮体的疏密只跟大小有关。真实的池子里有乱流和短路，絮体在下沉时还会继续变大，也会被搅碎。所以水厂靠取样做“烧杯试验”来定混凝剂的用量，不靠公式。用太多也不好：世界卫生组织提到，铝残留多了会让水发浑、颜色变深。</p>
+    <p class="take" data-i18n-html="ch2.limit">模型假设池水平稳、颗粒是球、絮体的疏密只跟大小有关。真实的池子里有乱流和短路，絮体在下沉时还会继续变大，也会被搅碎。所以水厂靠取样做“烧杯试验”来定混凝剂的用量，不靠公式。用太多也不好：世界卫生组织提到，铝残留多了会让水发浑、颜色变深。斯托克斯公式什么时候管用，颗粒大了为什么就不准，见<a href="../../../physics/mechanics/how-fluids-flow/#ch8">《伯努利原理、层流和湍流》第 8 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch3">
@@ -394,7 +394,7 @@
     <h3 class="sub3" data-i18n="ch6.h.high">高楼怎么办？</h3>
     <p data-i18n-html="ch6.p11">30 楼需要的水头约 98 米。要是把整个城市的管网都加压到这么高，低处的管子会爆，漏水也会更厉害。所以高楼自己加压：楼下设水箱和水泵，把水送到楼上，或者分成几段接力。这叫<strong>二次供水</strong>。</p>
     <p data-i18n-html="ch6.p12"><strong>算一次。</strong> 把 1 立方米水举高 100 米，需要的能量是 ρ·g·h = 981,000 焦，合 0.27 度电；水泵效率按七成算，约 0.4 度。</p>
-    <p class="take" data-i18n-html="ch6.limit">模型只有一座塔、一根主管和一条我画的用水曲线，没有消防用水。小镇的人数、曲线和管壁也是我定的，“够供到 6 楼”只多出约 2 米：人口多三成，最低水头降到 24 米；管壁更粗糙（C 取 90），降到 24 米，都只够供到 5 楼。水不够时，真实的管网不会一下子全停，而是高处和远处先没水。各地的压力标准也不同：美国多数州规定的下限约 14 米（20 psi），为的是消防车能取到水。</p>
+    <p class="take" data-i18n-html="ch6.limit">模型只有一座塔、一根主管和一条我画的用水曲线，没有消防用水。小镇的人数、曲线和管壁也是我定的，“够供到 6 楼”只多出约 2 米：人口多三成，最低水头降到 24 米；管壁更粗糙（C 取 90），降到 24 米，都只够供到 5 楼。水不够时，真实的管网不会一下子全停，而是高处和远处先没水。各地的压力标准也不同：美国多数州规定的下限约 14 米（20 psi），为的是消防车能取到水。水在管子里是平稳地流还是乱着流，见<a href="../../../physics/mechanics/how-fluids-flow/#ch6">《伯努利原理、层流和湍流》第 6 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch7">
@@ -562,10 +562,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong> 标准与准则：世界卫生组织《饮用水水质准则》第四版及增补（加氯、浊度、硬度、铅、旅行者饮水、表 7.7）；中国 GB 5749-2022（限值和日期取自标准原文）；北京市自来水集团 2026 年第二季度水质报告；美国环保署《消毒效果与基准》（EPA 815-R-20-003）、《浊度条款指导手册》（2020）、压力管理说明（2021）、铅的说明页、铅与铜规则修订的说明（2024）、PFAS 提案（2026）、硝酸盐说明；《上海市供水服务规范》DB31 SW/Z 057-2026。水源：美国地质调查局第 1441 号通报（2015 年数据）；水利部《中国水资源公报》（2024 年，据地方政府网站和人民网转载）。沉淀与过滤：代尔夫特理工大学公开课讲义；絮体结构：R. Moruzzi 等（2020）；砂滤公式：K.-M. Yao 等（1971），转引自 F. Messina 等（2015）。余氯：EPANET 2 用户手册（2000）；英格兰与威尔士饮用水监察局（DWI）；荷兰做法：P. Smeets 等（2009）。漏损：英国政府水资源分析（2025–26）、新华社（2022 年 2 月 4 日，中国目标）、《城市道桥与防洪》论文（2026，中国 2024 年的数字，转引统计年鉴）、东京都水道局（2024）。事故：美国疾控中心 MMWR（1996，密尔沃基）；沃克顿调查报告第一部分摘要（D. O’Connor，2002）；美国环保署监察长报告 18-P-0221（2018，弗林特）。烧开、净水器、瓶装水：世界卫生组织、美国疾控中心、美国食品药品监督管理局；水垢：北京市疾控中心（2024）。安全饮水人口：世界卫生组织与联合国儿童基金会（2025）。带链接的清单，以及哪些只读到摘要，见本页源文件夹里的 BRIEF.md。</p><p><strong>模型。</strong> 第 2 章：斯托克斯沉降，较大颗粒加阻力修正，絮体按分形变疏。第 3 章：姚等人的干净滤床公式。第 4 章：美国环保署印出的贾第鞭毛虫公式和病毒表格。第 5 章：一级衰减，管壁项取自 EPANET。第 6 章：逐分钟计算的水塔和海曾-威廉损失。第 7 章：特征线法的水锤，无摩擦。</p><p>由 Claude Code（claude-opus-5-6）写成，数值在写作时对照过上述来源；同日由另一个没有参与写作的 Claude 会话独立评审并改正，评审者也是 AI。本页解释原理，不能代替当地供水单位的检测和通知，也不是医疗建议。</p></div></footer>
 
-<script src="models.js?v=20261224b"></script>
-<script src="copy.zh.js?v=20261224b"></script>
-<script src="copy.en.js?v=20261224b" onerror="void 0"></script>
-<script src="app.js?v=20261224b"></script>
+<script src="models.js?v=20261224c"></script>
+<script src="copy.zh.js?v=20261224c"></script>
+<script src="copy.en.js?v=20261224c" onerror="void 0"></script>
+<script src="app.js?v=20261224c"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224a"></script>
 </body>
 </html>

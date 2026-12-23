@@ -42,6 +42,19 @@
    ]
   },
   {
+   "from": "how-fluids-flow",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step1"
+    },
+    {
+     "from": "ch10",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "relativity",
    "links": [
     {

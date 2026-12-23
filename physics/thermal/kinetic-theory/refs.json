@@ -71,6 +71,15 @@
    ]
   },
   {
+   "from": "how-fluids-flow",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "blackbody-radiation",
    "links": [
     {

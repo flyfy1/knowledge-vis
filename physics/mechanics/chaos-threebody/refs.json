@@ -46,6 +46,15 @@
      "to": "step3"
     }
    ]
+  },
+  {
+   "from": "how-fluids-flow",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "step3"
+    }
+   ]
   }
  ],
  "related": [],

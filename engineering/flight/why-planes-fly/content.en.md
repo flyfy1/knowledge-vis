@@ -86,7 +86,7 @@ At the default settings the upper parcel takes {=ch1.up} time units to reach the
 
 So the question has to be turned round. Forget why they should arrive together; ask what makes the upper air so much faster. Chapter 3 answers that. First, the total bill for lift.
 
-The air in this model has no viscosity and cannot be compressed, and the wing is infinitely long. A real wing also carries a very thin layer of air slowed by the surface, so parcels right against the skin lag. At ordinary angles, though, smoke lines in wind tunnels show the same thing: the top gets there first. {.take}
+The air in this model has no viscosity and cannot be compressed, and the wing is infinitely long. A real wing also carries a very thin layer of air slowed by the surface, so parcels right against the skin lag. At ordinary angles, though, smoke lines in wind tunnels show the same thing: the top gets there first. For what Bernoulli’s principle does say, and how it is often misread, see [[how-fluids-flow#ch4|Bernoulli's Principle, and Laminar vs Turbulent Flow, chapter 4]]. {.take}
 
 ## How do wings generate lift: pressure difference, or pushing air down? {#ch2}
 
@@ -239,7 +239,7 @@ The cure sounds backwards: **push the nose down, reduce the angle**, and let the
 
 Why do big planes have to fly faster? Double every dimension of a plane and its weight goes up 8 times while its wing area goes up only 4 (this is [[similarity-scaling#step2|the lesson on similarity and scaling]]). Every square metre has twice as much to carry, so the speed must rise by about 1.4 times. Sparrows, swans and airliners all sit roughly along that rule.
 
-The model has a single lift curve that does not change with altitude or speed, and no flaps. Some real stalls are gentle and some abrupt, and they depend on the wing’s shape, on ice and on dirt. This chapter explains a principle; it is not flying instruction. {.take}
+The model has a single lift curve that does not change with altitude or speed, and no flaps. Some real stalls are gentle and some abrupt, and they depend on the wing’s shape, on ice and on dirt. This chapter explains a principle; it is not flying instruction. For why the flow comes away from the surface, see [[how-fluids-flow#ch9|Bernoulli's Principle, and Laminar vs Turbulent Flow, chapter 9]]. {.take}
 
 ## What causes drag on an airplane? {#ch5}
 

@@ -156,7 +156,7 @@ slow: small grain: too late
 mud: settled mud, cleared away regularly
 :::
 
-The model assumes calm water, round particles, and floc whose looseness depends only on its size. Real tanks have eddies and short cuts, and floc goes on growing or breaking up as it falls. So plants choose the dose of coagulant by testing samples in jars, not from a formula. Too much is bad as well: WHO notes that leftover aluminium can make the water cloudy and discoloured. {.take}
+The model assumes calm water, round particles, and floc whose looseness depends only on its size. Real tanks have eddies and short cuts, and floc goes on growing or breaking up as it falls. So plants choose the dose of coagulant by testing samples in jars, not from a formula. Too much is bad as well: WHO notes that leftover aluminium can make the water cloudy and discoloured. For when Stokes’ law holds, and why it fails for larger grains, see [[how-fluids-flow#ch8|Bernoulli's Principle, and Laminar vs Turbulent Flow, chapter 8]]. {.take}
 
 ## How can sand catch things smaller than its gaps? {#ch3}
 
@@ -403,7 +403,7 @@ The 30th floor needs a head of about {=ch6.thirty} m. If the whole city ran at t
 
 **Try it once.** Lifting 1 m³ of water by 100 m takes ρ·g·h = 981,000 J, or {=ch6.lift} kWh. With pumps that are 70% efficient it is about {=ch6.liftr} kWh.
 
-The model has one tower, one main and a demand curve that I drew, with no fire hoses. The size of the town and the roughness of the pipe are my choices too, and the sixth floor is reached with only about 2 m to spare. With 30% more people the lowest head drops to {=ch6.more} m, and with a rougher pipe (C = 90) to {=ch6.rough} m. Either way, only the fifth floor is served. When water runs short, a real network does not stop all at once; high and distant places lose it first. Pressure rules also differ from place to place. Most US states set a floor of about 14 m (20 psi), so that fire engines can draw water. {.take}
+The model has one tower, one main and a demand curve that I drew, with no fire hoses. The size of the town and the roughness of the pipe are my choices too, and the sixth floor is reached with only about 2 m to spare. With 30% more people the lowest head drops to {=ch6.more} m, and with a rougher pipe (C = 90) to {=ch6.rough} m. Either way, only the fifth floor is served. When water runs short, a real network does not stop all at once; high and distant places lose it first. Pressure rules also differ from place to place. Most US states set a floor of about 14 m (20 psi), so that fire engines can draw water. For whether water in a pipe flows smoothly or in a tumble, see [[how-fluids-flow#ch6|Bernoulli's Principle, and Laminar vs Turbulent Flow, chapter 6]]. {.take}
 
 ## Why do water pipes leak, and why do they bang? {#ch7}
 

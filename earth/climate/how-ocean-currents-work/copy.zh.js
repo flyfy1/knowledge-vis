@@ -85,7 +85,7 @@ window.ESSAY_COPY.zh = {
   "dg.map.cap": "图 3　五个副热带大圈。1 北太平洋，2 南太平洋，3 北大西洋，4 南大西洋，5 印度洋。红色从赤道带来暖水，蓝色从高纬带来冷水，灰色大致沿纬线走。K 是黑潮，G 是湾流。箭头是示意，海岸线来自 Natural Earth。",
   "dg.map.aria": "世界海岸线图，五个大圈的箭头：北半球两个顺时针，南半球三个逆时针，每个大圈西侧是红色暖流，东侧是蓝色寒流。",
   "ch2.p5": "看图 3 的颜色，就能记住一条实用的规律：副热带大圈的<strong>西侧</strong>是从赤道来的暖流，<strong>东侧</strong>是从高纬来的寒流。在亚热带的同一纬度上，大洋东岸的海水往往比西岸冷，加利福尼亚的海水比日本南部的冷，就是这个原因。再往北会反过来：西欧外海比同纬度的加拿大东岸外海暖。",
-  "ch2.limit": "大圈里的水转得并不整齐。真实的海里满是直径几十到几百公里的涡，图上的箭头是很多年的平均。环绕南极洲的那股水没有大陆挡着，能一直绕下去，不属于这五个圈。",
+  "ch2.limit": "大圈里的水转得并不整齐。真实的海里满是直径几十到几百公里的涡，图上的箭头是很多年的平均。环绕南极洲的那股水没有大陆挡着，能一直绕下去，不属于这五个圈。一般的湍流是什么样子，见<a href=\"../../../physics/mechanics/how-fluids-flow/#ch10\">《伯努利原理、层流和湍流》第 10 章</a>。",
   "ch3.title": "黑潮和湾流为什么又窄又急？",
   "toc.ch3": "黑潮和湾流为什么又窄又急？",
   "ch3.law": "大圈并不对称。越往北，偏向力越强，这一点点变化就把圈心挤到大洋西边，回程的水只能从西岸一条窄缝里冲过去。",
@@ -385,6 +385,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.4": "<a href=\"../climate-feedback/\">气候反馈 · 一笔一笔对上能量账</a>：→ <a href=\"#ch8\">本页第 8 章</a>、<a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.5": "<a href=\"../how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#ch1\">本页第 1 章</a>；<a href=\"../how-weather-is-forecast/#ch5\">该文第 5 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.6": "<a href=\"../why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>：<a href=\"../why-the-planet-warms/#ch7\">该文第 7 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.7": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：<a href=\"../../../physics/mechanics/how-fluids-flow/#ch10\">该文第 10 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../physics/matter/density/\">密度是什么？公式、单位换算与常见物质密度表</a>"
 };

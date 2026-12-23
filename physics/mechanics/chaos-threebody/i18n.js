@@ -98,7 +98,8 @@ const STR = {
     "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">种群增长曲线：S 形曲线和 J 形曲线的区别</a>：<a href=\"../../../biology/ecology/logistic-growth/#step4\">该课第 4 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../biology/ecology/logistic-growth/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.2": "<a href=\"../../../earth/astronomy/how-the-solar-system-formed/\">太阳系是怎么形成的：从一团气体到八颗行星</a>：<a href=\"../../../earth/astronomy/how-the-solar-system-formed/#ch5\">该文第 5 章</a> → <a href=\"#step5\">本页第 5 步</a>",
     "site.bl.3": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch5\">该文第 5 章</a> → <a href=\"#step3\">本页第 3 步</a>、<a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.4": "<a href=\"../../../earth/geo/what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../../../earth/geo/what-magnitude-means/#ch8\">该文第 8 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.4": "<a href=\"../../../earth/geo/what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../../../earth/geo/what-magnitude-means/#ch8\">该文第 8 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.5": "<a href=\"../how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：<a href=\"../how-fluids-flow/#ch10\">该文第 10 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -197,7 +198,8 @@ const STR = {
     "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)</a>: <a href=\"../../../biology/ecology/logistic-growth/#step4\">its step 4</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../biology/ecology/logistic-growth/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.2": "<a href=\"../../../earth/astronomy/how-the-solar-system-formed/\">How Did the Solar System Form? From Gas Cloud to Planets</a>: <a href=\"../../../earth/astronomy/how-the-solar-system-formed/#ch5\">its chapter 5</a> → <a href=\"#step5\">this page step 5</a>",
     "site.bl.3": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../../earth/climate/how-weather-is-forecast/#ch5\">its chapter 5</a> → <a href=\"#step3\">this page step 3</a>, <a href=\"#step4\">this page step 4</a>",
-    "site.bl.4": "<a href=\"../../../earth/geo/what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../../../earth/geo/what-magnitude-means/#ch8\">its chapter 8</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.4": "<a href=\"../../../earth/geo/what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../../../earth/geo/what-magnitude-means/#ch8\">its chapter 8</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.5": "<a href=\"../how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>: <a href=\"../how-fluids-flow/#ch10\">its chapter 10</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = 'en';

@@ -79,7 +79,7 @@ nav2: 2 Three vessels
 
 Step 2 · Three vessels {#s2k .step-kicker i18n=text}
 
-This step asks: for the same stream of blood, how does speed change from vessel to vessel? The flow Q (blood per minute) is the same all around the circuit, and the more **total cross-section** A the vessels add up to, the lower the speed v = Q ÷ A. From aorta to capillaries the vessels branch so much that the total area grows more than a thousand times, so capillary flow is slowest — leaving time to exchange material. Pick a vessel segment, drag the cardiac output, and watch the speeds. {#s2e .explain}
+This step asks: for the same stream of blood, how does speed change from vessel to vessel? The flow Q (blood per minute) is the same all around the circuit, and the more **total cross-section** A the vessels add up to, the lower the speed v = Q ÷ A. From aorta to capillaries the vessels branch so much that the total area grows more than a thousand times, so capillary flow is slowest — leaving time to exchange material. Pick a vessel segment, drag the cardiac output, and watch the speeds. Water speeds up in a pinched hose for the same reason; see [[how-fluids-flow#ch2|Bernoulli's Principle, and Laminar vs Turbulent Flow, chapter 2]]. {#s2e .explain}
 
 ::: html step2-1
 s2stage: Top: total cross-sectional area of each segment (log scale); bottom: blood speed in each (log scale); the orange highlight is the chosen segment
@@ -102,7 +102,7 @@ nav3: 3 Where pressure comes from
 
 Step 3 · Where pressure comes from {#s3k .step-kicker i18n=text}
 
-This step asks: what decides how high blood pressure is? **Blood pressure** is the pressure of blood on vessel walls (in mmHg). The more blood the heart pumps per minute (cardiac output, CO) and the more the small vessels resist flow (resistance R), the higher the average pressure: mean arterial pressure ≈ CO × R. With each beat the pressure rises to the **systolic** value and falls to the **diastolic** one. Change the heart rate, stroke volume and resistance to see the waveform and the numbers move. {#s3e .explain}
+This step asks: what decides how high blood pressure is? **Blood pressure** is the pressure of blood on vessel walls (in mmHg). The more blood the heart pumps per minute (cardiac output, CO) and the more the small vessels resist flow (resistance R), the higher the average pressure: mean arterial pressure ≈ CO × R. With each beat the pressure rises to the **systolic** value and falls to the **diastolic** one. Change the heart rate, stroke volume and resistance to see the waveform and the numbers move. For why a slightly narrower tube resists so much more, see [[how-fluids-flow#ch5|Bernoulli's Principle, and Laminar vs Turbulent Flow, chapter 5]]. {#s3e .explain}
 
 ::: html step3-1
 s3stage: Blood pressure waveform (teaching sketch): x time (2 s), y pressure (mmHg); the top is systolic, the bottom diastolic, the dashed line is mean arterial pressure

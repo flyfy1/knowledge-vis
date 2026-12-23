@@ -24,23 +24,29 @@ Projectiles & Circular Motion
 Seismic Waves Probing the Earth’s Core
 Skylight is sunlight scattered by air
 Standing waves · nodes and antinodes
+Viscosity and shear stress
 Work & energy changes
+Bernoulli's principle and its conditions
 The chromaticity diagram and colour spaces: why magenta is not in the rainbow
 Rayleigh's 1/λ⁴ law
 Simple ratios share harmonics
 Vanishing points and the horizon: why parallel lines meet
 Additive and subtractive mixing: lights add up, inks multiply down
 Beats and roughness
+Poiseuille's law: flow and the fourth power of radius
 One-, two- and three-point perspective: one projection
 The skylight spectrum peaks in the ultraviolet
 Device gamuts: sRGB, P3, Rec. 2020 and the RGB-to-XYZ matrix
 The dissonance curve
 Handscrolls and parallel projection: no single viewpoint
+Reynolds number: laminar or turbulent
 Why the sky isn't violet: the eye's three cones
 Distance, not focal length, sets perspective: the dolly zoom
 Gamma and perceived lightness: why mid-grey reflects only 18 percent
 Why sunsets are red: air mass
 Timbre decides which intervals are smooth
+Kármán vortex street and Strouhal number
+Boundary layer and drag
 Colour temperature and colour constancy: why one dress has two colours
 Pythagorean tuning and the comma
 Size constancy, perspective illusions and anamorphosis
@@ -48,6 +54,7 @@ Deepest blue overhead, white at the horizon
 Mie scattering: why clouds are white
 From pictures back to three dimensions: the frontier (2026)
 Pigment and structural colour: absorption or interference
+Frontier: turbulence and the Navier–Stokes problem
 Why twelve notes to the octave
 The colour frontier: quantum dots, gene therapy for colour vision and a new colour
 Equal temperament and just intonation

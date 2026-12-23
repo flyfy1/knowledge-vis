@@ -23,6 +23,11 @@
    "anchor": "step3"
   },
   {
+   "from": "ch2.limit",
+   "to": "how-fluids-flow",
+   "anchor": "ch10"
+  },
+  {
    "from": "ch4.p2",
    "to": "density",
    "anchor": null
@@ -127,6 +132,15 @@
     {
      "from": "ch7",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-fluids-flow",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch2"
     }
    ]
   }

@@ -1625,6 +1625,17 @@ chapters.push(
   ['地质年代表', 'geologic time scale', ROCKS + '#ch9'],
   ['最古老的岩石', 'oldest rock on Earth', ROCKS + '#ch10'],
 );
+// how-fluids-flow (2026-12-24, physics/mechanics).
+const FLUIDS = 'physics/mechanics/how-fluids-flow/';
+chapters.push(
+  ['蜂蜜为什么流得慢', 'why is honey so thick', FLUIDS + '#ch1'],
+  ['伯努利方程', 'Bernoulli equation', FLUIDS + '#ch3'],
+  ['泊肃叶定律', 'Poiseuille\'s law', FLUIDS + '#ch5'],
+  ['雷诺数', 'laminar vs turbulent flow', FLUIDS + '#ch6'],
+  ['卡门涡街', 'vortex shedding', FLUIDS + '#ch7'],
+  ['高尔夫球为什么有小坑', 'what is a boundary layer', FLUIDS + '#ch9'],
+  ['纳维斯托克斯方程', 'Navier-Stokes Millennium Prize', FLUIDS + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

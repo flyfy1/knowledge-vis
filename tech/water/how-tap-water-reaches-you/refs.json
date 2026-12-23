@@ -23,6 +23,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch2.limit",
+   "to": "how-fluids-flow",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch4.p1",
    "to": "why-cooking-times-vary",
    "anchor": "ch9"
@@ -46,6 +51,11 @@
    "from": "ch6.p1",
    "to": "pressure",
    "anchor": null
+  },
+  {
+   "from": "ch6.limit",
+   "to": "how-fluids-flow",
+   "anchor": "ch6"
   },
   {
    "from": "ch9.p5",

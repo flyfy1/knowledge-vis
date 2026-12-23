@@ -216,7 +216,7 @@ Bernoulli's principle may be the most misused idea in school physics. In each of
 
 The story goes: the path over the top of a wing is longer, the air has to reach the back edge at the same time as the air below, so it moves faster and its pressure is lower.
 
-Bernoulli is not the problem here. The air on top really is faster, and its pressure really is lower. The problem is "at the same time". No law makes separated air meet again, and in fact the upper air gets there first, by a wide margin. <a href="../../../engineering/flight/why-planes-fly/#ch1">Chapter 1 of "How Do Planes Fly?"</a> shows this as a race, and the chapters after it explain why the top is faster and where lift comes from. In short, the wing pushes air down and the air pushes the wing up; the pressure difference over the wing's surface is that force.
+Bernoulli is not the problem here. The air on top really is faster, and its pressure really is lower. The problem is "at the same time". No law makes separated air meet again, and in fact the upper air gets there first, by a wide margin. [[why-planes-fly#ch1|Chapter 1 of "How Do Planes Fly?"]] shows this as a race, and the chapters after it explain why the top is faster and where lift comes from. In short, the wing pushes air down and the air pushes the wing up; the pressure difference over the wing's surface is that force.
 
 ### Misuse 2: blow over a strip of paper and it rises {#h2 .sub3}
 
@@ -500,7 +500,7 @@ say.turb: Only about the first <em>{x}</em> can be expected to stay laminar. Ove
 
 Press "A 300-metre ship". Its Reynolds number is about 2 billion, nearly all of its boundary layer is turbulent, and friction is {=ch9.ship} times the laminar value. For slow ships such as bulk carriers and tankers, friction is often 70 to 90% of all resistance. That is why weed and barnacles on the hull noticeably raise the fuel bill.
 
-On a curved surface the boundary layer does something that matters even more: it can **leave**. Round the back half of a ball the flow outside is slowing and its pressure rising, so for the boundary layer it is like cycling uphill. Friction has already worn it down. Part of the way up it stops, the flow comes away from the surface, and a wide churning region of low pressure is left behind. That is where the pressure drag of chapter 8 comes from, and also <a href="../../../engineering/flight/why-planes-fly/#ch4">the stall of a wing</a>.
+On a curved surface the boundary layer does something that matters even more: it can **leave**. Round the back half of a ball the flow outside is slowing and its pressure rising, so for the boundary layer it is like cycling uphill. Friction has already worn it down. Part of the way up it stops, the flow comes away from the surface, and a wide churning region of low pressure is left behind. That is where the pressure drag of chapter 8 comes from, and also [[why-planes-fly#ch4|the stall of a wing]].
 
 ::: diagram dg-sep keys=dg.sep
 cap: Fig. 8  Top: a smooth ball. Its laminar boundary layer comes away early and the wake is wide. Bottom: a dimpled ball. The layer has turned turbulent, clings on for longer, and the wake is narrower. Schematic, not to scale.
@@ -551,7 +551,7 @@ heat: viscosity makes heat
 - **How violent the most violent bursts can be.** In February 2026 Oak Ridge National Laboratory described a simulation on its Frontier supercomputer with more than 35 trillion grid points. The researchers said that rare, intense local bursts remain a central problem, and that the corrections they require are stronger than is commonly assumed. {#q2}
 - **Whether solutions can "blow up".** This is a question in mathematics, and the subject of the prize below. {#q3}
 
-Weather forecasts run into the same limit. The smallest eddies in the atmosphere are far smaller than a forecast model's grid cells, so small-scale turbulence has to be replaced by approximate formulas. [[how-weather-is-forecast#ch3|Chapter 3 of "How Weather Is Forecast"]] covers the grid, and [[how-weather-is-forecast#ch5|chapter 5]] how small errors grow; chaos itself is in [[chaos-threebody#step3|the lesson on chaos and the three-body problem]]. The ocean eddies tens to hundreds of kilometres across in <a href="../../../earth/climate/how-ocean-currents-work/#ch2">"What Causes Ocean Currents?"</a> are a different case. They are wide, flat and governed by the turning of the Earth, and the picture above does not carry over directly.
+Weather forecasts run into the same limit. The smallest eddies in the atmosphere are far smaller than a forecast model's grid cells, so small-scale turbulence has to be replaced by approximate formulas. [[how-weather-is-forecast#ch3|Chapter 3 of "How Weather Is Forecast"]] covers the grid, and [[how-weather-is-forecast#ch5|chapter 5]] how small errors grow; chaos itself is in [[chaos-threebody#step3|the lesson on chaos and the three-body problem]]. The ocean eddies tens to hundreds of kilometres across in [[how-ocean-currents-work#ch2|"What Causes Ocean Currents?"]] are a different case. They are wide, flat and governed by the turning of the Earth, and the picture above does not carry over directly.
 
 ### What the million-dollar problem really asks {#h3 .sub3}
 

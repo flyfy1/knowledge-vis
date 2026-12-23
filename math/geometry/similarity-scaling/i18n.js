@@ -30,7 +30,7 @@ const STR = {
     nav2: "2 体积 k³",
     s2step: "第 2 步 · ",
     s2k: "体积 k³",
-    s2e: "这一步要回答：体积的倍数是多少？棱长为 1 的小方块体积记为 1。棱长放大到 k 的大方块，要 k 层、每层 k × k 块，共 k³ 块。表面要贴 6 个面，每面 k² 块，共 6k² 块，仍是面积的 k² 倍。<a href=\"../solid-geometry/#step1\">立体几何</a>把同样的倍数用在长方体上，并列出其他立体的公式。",
+    s2e: "这一步要回答：体积的倍数是多少？棱长为 1 的小方块体积记为 1。棱长放大到 k 的大方块，要 k 层、每层 k × k 块，共 k³ 块。表面要贴 6 个面，每面 k² 块，共 6k² 块，仍是面积的 k² 倍。<a href=\"../solid-geometry/#step1\">立体几何</a>把同样的倍数用在长方体上，并列出其他立体的公式。水滴越大落得越快，也和这两个倍数有关，见<a href=\"../../../physics/mechanics/how-fluids-flow/#ch8\">《伯努利原理、层流和湍流》第 8 章</a>。",
     s2cv: "棱长 k 的大方块由单位方块堆成",
     kCube: "棱长 k（整数）",
     s2ro: "棱长 {k}：体积 {v} = {k}³ 个单位方块（原来的 {v} 倍）；表面积 {s} = 6 × {k}² 个单位方块面。",
@@ -83,7 +83,8 @@ const STR = {
     "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.4": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../../../food/cooking/why-cooking-times-vary/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.5": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">黄金分割和斐波那契数列：哪些是真的，哪些是传说</a>：→ <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.6": "<a href=\"../solid-geometry/\">立体几何 · 转一转，再切一刀</a>：<a href=\"../solid-geometry/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.6": "<a href=\"../solid-geometry/\">立体几何 · 转一转，再切一刀</a>：<a href=\"../solid-geometry/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.7": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：<a href=\"../../../physics/mechanics/how-fluids-flow/#ch8\">该文第 8 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -114,7 +115,7 @@ const STR = {
     nav2: "2 Volume k³",
     s2step: "STEP 2 · ",
     s2k: "VOLUME k³",
-    s2e: "This step answers: by what factor does volume grow? A small cube of edge 1 has volume 1. A big cube of edge k needs k layers of k × k blocks, k³ blocks. Covering its surface takes 6 faces of k² squares each, 6k² squares in all, still k² times the area. <a href=\"../solid-geometry/#step1\">Solid geometry</a> applies the same factors to boxes and lists the formulas for other solids.",
+    s2e: "This step answers: by what factor does volume grow? A small cube of edge 1 has volume 1. A big cube of edge k needs k layers of k × k blocks, k³ blocks. Covering its surface takes 6 faces of k² squares each, 6k² squares in all, still k² times the area. <a href=\"../solid-geometry/#step1\">Solid geometry</a> applies the same factors to boxes and lists the formulas for other solids. These two factors are also part of why bigger drops fall faster; see <a href=\"../../../physics/mechanics/how-fluids-flow/#ch8\">Bernoulli's Principle, and Laminar vs Turbulent Flow, chapter 8</a>.",
     s2cv: "A big cube of edge k made from unit cubes",
     kCube: "Edge k (whole number)",
     s2ro: "Edge {k}: volume {v} = {k}³ unit cubes ({v} times the original); surface {s} = 6 × {k}² unit faces.",
@@ -167,7 +168,8 @@ const STR = {
     "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.4": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../../../food/cooking/why-cooking-times-vary/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.5": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth</a>: → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.6": "<a href=\"../solid-geometry/\">Solid Geometry · Turn It, Then Cut It</a>: <a href=\"../solid-geometry/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.6": "<a href=\"../solid-geometry/\">Solid Geometry · Turn It, Then Cut It</a>: <a href=\"../solid-geometry/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.7": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>: <a href=\"../../../physics/mechanics/how-fluids-flow/#ch8\">its chapter 8</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

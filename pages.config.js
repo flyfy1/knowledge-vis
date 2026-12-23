@@ -410,6 +410,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-bacteria-beat-antibiotics",
   "how-the-solar-system-formed",
   "how-rocks-form",
+  "how-fluids-flow",
   "scarcity-moves"
 ];
 
@@ -3175,6 +3176,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "旅行者 1 号离我们一光日，中间什么都没有，信号还是到了。这篇从电场和磁场讲起：麦克斯韦的四条定律怎么让波自己跑起来，光速从哪两个常数里算出来，波怎么被甩出来、带着什么、遇到物质和大气会怎样，再到调制、链路预算、光纤、衍射极限和相控阵，最后是 2026 年的前沿。十四个可以动手的模型，每个都是真方程的缩小版。", en: "Voyager 1 is one light-day away with nothing in between, and its signal still arrives. This essay starts from electric and magnetic fields: how Maxwell's four laws make a wave that carries itself, how the speed of light falls out of two bench-top constants, how waves are radiated, what they carry, and what matter and the atmosphere do to them; then modulation, link budgets, optical fibre, the diffraction limit and phased arrays, and the frontier as of 2026. Fourteen hands-on models, each the real equation at small scale." },
     tags: [{ zh: "电磁波", en: "Electromagnetic Waves" }, { zh: "麦克斯韦方程组", en: "Maxwell's Equations" }, { zh: "电磁波谱", en: "Electromagnetic Spectrum" }, { zh: "无线通信", en: "Wireless Communication" }, { zh: "长文", en: "Long-form Essay" }],
     category: "physics", subtopic: "electromagnetism", stage: "university", status: "live", path: "physics/electromagnetism/what-travels-through-empty-space/", created: "2026-11-18"
+  },
+  {
+    slug: "how-fluids-flow",
+    title: { zh: "伯努利原理、层流和湍流：水和空气是怎么流的", en: "Bernoulli's Principle, and Laminar vs Turbulent Flow" },
+    desc: { zh: "从蜂蜜、水龙头和烟讲到黏度、连续性、伯努利原理的适用条件、雷诺数、层流和湍流、阻力与边界层。带六个可以拖动的模型，并讲清三个常见的伯努利误用。", en: "Bernoulli's principle and when it fails, laminar vs turbulent flow, the Reynolds number, viscosity, drag and the boundary layer, with six models to try." },
+    tags: [{ zh: "流体", en: "Fluids" }, { zh: "伯努利原理", en: "Bernoulli's principle" }, { zh: "湍流", en: "Turbulence" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "physics", subtopic: "mechanics", stage: "senior", status: "live", path: "physics/mechanics/how-fluids-flow/", created: "2026-12-23"
   },
   {
     slug: "how-a-reactor-stays-critical",

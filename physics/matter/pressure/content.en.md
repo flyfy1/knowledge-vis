@@ -91,7 +91,7 @@ nav3: 3 Weight of air
 
 Step 3 · Weight of air {#s3k .step-kicker i18n=text}
 
-This step asks: air has weight, so does it press? **Atmospheric pressure** is the weight of the whole air column above, per unit area; at sea level it is about 101.3 kPa. A **barometer** holds a liquid column up with it: column height h = p ÷ (ρg). Drag the altitude and watch the column fall. That is a lot of pressure: if the air below a wing presses harder than the air above by about 5% of it, on average, that holds up an airliner (see [[why-planes-fly#ch2|How Do Planes Fly?, chapter 2]]). {#s3e .explain}
+This step asks: air has weight, so does it press? **Atmospheric pressure** is the weight of the whole air column above, per unit area; at sea level it is about 101.3 kPa. A **barometer** holds a liquid column up with it: column height h = p ÷ (ρg). Drag the altitude and watch the column fall. That is a lot of pressure: if the air below a wing presses harder than the air above by about 5% of it, on average, that holds up an airliner (see [[why-planes-fly#ch2|How Do Planes Fly?, chapter 2]]). For why pressure can be lower where air moves faster, see [[how-fluids-flow#ch3|Bernoulli's Principle, and Laminar vs Turbulent Flow, chapter 3]]. {#s3e .explain}
 
 ::: html step3-1
 s3stage: Barometer: air pressure holds up the liquid column; the dashed line marks the sea-level height

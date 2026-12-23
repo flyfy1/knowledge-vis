@@ -44,7 +44,7 @@ const STR = {
     s3t: "我们头顶的空气有多大压强，高处为什么变小？",
     nav3: "3 大气的重量",
     s3k: "第 3 步 · 大气的重量",
-    s3e: "这一步要回答：空气也有重量，所以也有压强。<strong>大气压</strong>就是头顶整个空气柱压在单位面积上的力，海平面约 101.3 kPa。用<strong>气压计</strong>：管里的液柱被大气压托住，液柱高 h = p ÷ (ρg)。拖海拔，看液柱怎么落。大气压其实很大：机翼下表面的压强只要比上表面平均高出约 5% 个大气压，就托得住一架客机（见<a href=\"../../../engineering/flight/why-planes-fly/#ch2\">《飞机为什么能飞》第 2 章</a>）。",
+    s3e: "这一步要回答：空气也有重量，所以也有压强。<strong>大气压</strong>就是头顶整个空气柱压在单位面积上的力，海平面约 101.3 kPa。用<strong>气压计</strong>：管里的液柱被大气压托住，液柱高 h = p ÷ (ρg)。拖海拔，看液柱怎么落。大气压其实很大：机翼下表面的压强只要比上表面平均高出约 5% 个大气压，就托得住一架客机（见<a href=\"../../../engineering/flight/why-planes-fly/#ch2\">《飞机为什么能飞》第 2 章</a>）。空气流得快的地方压强为什么会低一些，见<a href=\"../../mechanics/how-fluids-flow/#ch3\">《伯努利原理、层流和湍流》第 3 章</a>。",
     s3stage: "气压计：管里的液柱高度由大气压托起；虚线是海平面处的高度",
     s3canvas: "气压计示意图：海拔越高液柱越矮",
     s3liq: "管里的液体",
@@ -109,8 +109,9 @@ const STR = {
     "site.bl.4": "<a href=\"../../../engineering/flight/why-planes-fly/\">飞机为什么能飞</a>：→ <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.5": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.6": "<a href=\"../buoyancy-archimedes/\">浮力与阿基米德原理：公式、算例与浮沉条件</a>：<a href=\"../buoyancy-archimedes/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../buoyancy-archimedes/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.7": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.8": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>：<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch6\">该文第 6 章</a>"
+    "site.bl.7": "<a href=\"../../mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：→ <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.8": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.9": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>：<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch6\">该文第 6 章</a>"
   },
   en: {
     languageLabel: "Language",
@@ -155,7 +156,7 @@ const STR = {
     s3t: "How much pressure does the air above us exert, and why does it fall with height?",
     nav3: "3 Weight of air",
     s3k: "Step 3 · Weight of air",
-    s3e: "This step asks: air has weight, so does it press? <strong>Atmospheric pressure</strong> is the weight of the whole air column above, per unit area; at sea level it is about 101.3 kPa. A <strong>barometer</strong> holds a liquid column up with it: column height h = p ÷ (ρg). Drag the altitude and watch the column fall. That is a lot of pressure: if the air below a wing presses harder than the air above by about 5% of it, on average, that holds up an airliner (see <a href=\"../../../engineering/flight/why-planes-fly/#ch2\">How Do Planes Fly?, chapter 2</a>).",
+    s3e: "This step asks: air has weight, so does it press? <strong>Atmospheric pressure</strong> is the weight of the whole air column above, per unit area; at sea level it is about 101.3 kPa. A <strong>barometer</strong> holds a liquid column up with it: column height h = p ÷ (ρg). Drag the altitude and watch the column fall. That is a lot of pressure: if the air below a wing presses harder than the air above by about 5% of it, on average, that holds up an airliner (see <a href=\"../../../engineering/flight/why-planes-fly/#ch2\">How Do Planes Fly?, chapter 2</a>). For why pressure can be lower where air moves faster, see <a href=\"../../mechanics/how-fluids-flow/#ch3\">Bernoulli's Principle, and Laminar vs Turbulent Flow, chapter 3</a>.",
     s3stage: "Barometer: air pressure holds up the liquid column; the dashed line marks the sea-level height",
     s3canvas: "Barometer diagram: the higher the altitude, the shorter the column",
     s3liq: "Liquid in the tube",
@@ -220,8 +221,9 @@ const STR = {
     "site.bl.4": "<a href=\"../../../engineering/flight/why-planes-fly/\">How Do Planes Fly?</a>: → <a href=\"#step3\">this page step 3</a>",
     "site.bl.5": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.6": "<a href=\"../buoyancy-archimedes/\">Buoyancy and Archimedes’ Principle: Formula and Examples</a>: <a href=\"../buoyancy-archimedes/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../buoyancy-archimedes/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.7": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.8": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch6\">its chapter 6</a>"
+    "site.bl.7": "<a href=\"../../mechanics/how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>: → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.8": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.9": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch6\">its chapter 6</a>"
   }
 };
 let currentLang = null;

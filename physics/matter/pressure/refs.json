@@ -16,6 +16,11 @@
    "from": "s3e",
    "to": "why-planes-fly",
    "anchor": "ch2"
+  },
+  {
+   "from": "s3e",
+   "to": "how-fluids-flow",
+   "anchor": "ch3"
   }
  ],
  "backlinks": [
@@ -82,6 +87,15 @@
     {
      "from": "step5",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-fluids-flow",
+   "links": [
+    {
+     "from": null,
+     "to": "step0"
     }
    ]
   },

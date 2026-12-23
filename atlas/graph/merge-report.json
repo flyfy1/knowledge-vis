@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1893,
-    "edges": 3300,
+    "nodes": 1900,
+    "edges": 3310,
     "trails": 14,
     "questions": 124,
-    "fragments": 374
+    "fragments": 375
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -4908,6 +4908,109 @@
         "reliability-theory-ageing",
         "life-expectancy-vs-lifespan",
         "ageing-frontier"
+      ]
+    },
+    {
+      "concept": "viscosity-shear-stress",
+      "page": "kinetic-theory",
+      "taughtBy": [
+        "kinetic-theory"
+      ]
+    },
+    {
+      "concept": "viscosity-shear-stress",
+      "page": "newton-laws",
+      "taughtBy": [
+        "newton-laws"
+      ]
+    },
+    {
+      "concept": "bernoulli-principle",
+      "page": "mechanical-energy",
+      "taughtBy": [
+        "mechanical-energy"
+      ]
+    },
+    {
+      "concept": "bernoulli-principle",
+      "page": "pressure",
+      "taughtBy": [
+        "pressure"
+      ]
+    },
+    {
+      "concept": "bernoulli-principle",
+      "page": "why-planes-fly",
+      "taughtBy": [
+        "lift-momentum-pressure",
+        "circulation-kutta-condition",
+        "stall-angle-of-attack",
+        "lift-to-drag-glide-ratio",
+        "induced-drag-wingspan",
+        "breguet-range",
+        "flight-frontier"
+      ]
+    },
+    {
+      "concept": "hagen-poiseuille-law",
+      "page": "ohms-law",
+      "taughtBy": [
+        "ohms-law"
+      ]
+    },
+    {
+      "concept": "hagen-poiseuille-law",
+      "page": "blood-circulation",
+      "taughtBy": [
+        "blood-circulation"
+      ]
+    },
+    {
+      "concept": "reynolds-number",
+      "page": "similarity-scaling",
+      "taughtBy": [
+        "similarity-scaling"
+      ]
+    },
+    {
+      "concept": "vortex-shedding",
+      "page": "atmospheric-circulation",
+      "taughtBy": [
+        "atmospheric-circulation"
+      ]
+    },
+    {
+      "concept": "boundary-layer-drag",
+      "page": "why-planes-fly",
+      "taughtBy": [
+        "lift-momentum-pressure",
+        "circulation-kutta-condition",
+        "stall-angle-of-attack",
+        "lift-to-drag-glide-ratio",
+        "induced-drag-wingspan",
+        "breguet-range",
+        "flight-frontier"
+      ]
+    },
+    {
+      "concept": "turbulence-navier-stokes-frontier",
+      "page": "how-weather-is-forecast",
+      "taughtBy": [
+        "coriolis-geostrophic-wind",
+        "fronts-midlatitude-cyclones",
+        "numerical-weather-prediction",
+        "data-assimilation",
+        "predictability-limit-lorenz",
+        "ensemble-probability-forecast",
+        "tropical-cyclone-heat-engine",
+        "weather-forecast-frontier"
+      ]
+    },
+    {
+      "concept": "turbulence-navier-stokes-frontier",
+      "page": "chaos-threebody",
+      "taughtBy": [
+        "chaos-threebody"
       ]
     },
     {
@@ -23602,22 +23705,22 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4053654,
+  "sizeBytes": 4065781,
   "questionsBytes": 173006,
-  "combinedBytes": 4226660,
-  "indexBytes": 75509,
+  "combinedBytes": 4238787,
+  "indexBytes": 75738,
   "chunkBytes": {
     "math.nodes": 72088,
     "math.edges": 216655,
     "math.questions": 36438,
-    "waves.nodes": 80533,
-    "waves.edges": 175861,
+    "waves.nodes": 86427,
+    "waves.edges": 180343,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
     "circuits.edges": 92254,
     "circuits.questions": 12351,
     "systems.nodes": 45956,
-    "systems.edges": 140904,
+    "systems.edges": 142208,
     "systems.questions": 21577,
     "measurement.nodes": 66743,
     "measurement.edges": 260124,
@@ -23642,7 +23745,7 @@
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3036,
-    "titles.zh.waves": 3150,
+    "titles.zh.waves": 3379,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 3299,
@@ -23653,7 +23756,7 @@
     "titles.zh.society": 17623,
     "titles.zh.tech": 3851,
     "titles.en.math": 3582,
-    "titles.en.waves": 3826,
+    "titles.en.waves": 4106,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2479,
     "titles.en.measurement": 3773,
@@ -23666,7 +23769,7 @@
   },
   "titleBytes": {
     "titles.zh.math": 3036,
-    "titles.zh.waves": 3150,
+    "titles.zh.waves": 3379,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 3299,
@@ -23677,7 +23780,7 @@
     "titles.zh.society": 17623,
     "titles.zh.tech": 3851,
     "titles.en.math": 3582,
-    "titles.en.waves": 3826,
+    "titles.en.waves": 4106,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2479,
     "titles.en.measurement": 3773,
@@ -23692,5 +23795,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 102964
+  "upfrontBytes": 103193
 }

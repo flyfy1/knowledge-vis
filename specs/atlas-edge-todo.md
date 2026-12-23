@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2939 linked page pairs · 1877 covered by an atlas edge · 14 with no concept on one side · **1048 to do**.
+2958 linked page pairs · 1880 covered by an atlas edge · 14 with no concept on one side · **1064 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -724,6 +724,11 @@ anchor; a link to the page top has no anchor).
 
 - `veil-of-ignorance#step5` → `risk-pooling#step1`: ? → risk-pooling
 
+## 血液循环 / Blood Circulation → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
+
+- `blood-circulation#step2` → `how-fluids-flow#ch2`
+- `blood-circulation#step3` → `how-fluids-flow#ch5`: ? → hagen-poiseuille-law
+
 ## 血液循环 / Blood Circulation → 细胞 · 生命的最小单位间 / The Cell · Life's Smallest Workshop
 
 - `blood-circulation#step5` → `cell-structure#step0`
@@ -971,6 +976,10 @@ anchor; a link to the page top has no anchor).
 - `pressure#step2` → `density#step0`
 - `pressure#step5` → `density#step3`
 
+## 压强 / Pressure → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
+
+- `pressure#step3` → `how-fluids-flow#ch3`: ? → bernoulli-principle
+
 ## 压强 / Pressure → 杠杆与滑轮 · 支点挪一挪，省力见分晓 / Levers & Pulleys · Move the Fulcrum, Feel the Trade
 
 - `pressure#step5` → `lever-pulley#step2`
@@ -1198,6 +1207,10 @@ anchor; a link to the page top has no anchor).
 ## 相似与缩放 · 长度、面积、体积各变几倍 / Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently → 立体几何 · 转一转，再切一刀 / Solid Geometry · Turn It, Then Cut It
 
 - `similarity-scaling#step2` → `solid-geometry#step1`: similarity-scaling → ?
+
+## 相似与缩放 · 长度、面积、体积各变几倍 / Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
+
+- `similarity-scaling#step2` → `how-fluids-flow#ch8`: similarity-scaling → ?
 
 ## 相似与缩放 · 长度、面积、体积各变几倍 / Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently → 乘法是面积 · 点阵铺成一块地 / Multiplication Is Area · Arrays Become a Tiled Floor
 
@@ -2700,6 +2713,14 @@ anchor; a link to the page top has no anchor).
 - `how-ocean-currents-work` → `what-causes-tides`
 - `how-ocean-currents-work#ch8` → `what-causes-tides#ch5`: el-nino-bjerknes-feedback → amphidromic-rotating-tides
 
+## 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
+
+- `how-ocean-currents-work#ch2` → `how-fluids-flow#ch10`: ? → turbulence-navier-stokes-frontier
+
+## 天气预报是怎么算出来的 / How Weather Is Forecast → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
+
+- `how-weather-is-forecast#ch3` → `how-fluids-flow#ch10`: numerical-weather-prediction → turbulence-navier-stokes-frontier
+
 ## 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age → 密度是什么？公式、单位换算与常见物质密度表 / Density: Formula, Units, Table and How to Calculate It
 
 - `how-rocks-form#ch3` → `density#step2`: cooling-rate-crystal-size → density
@@ -3874,6 +3895,49 @@ anchor; a link to the page top has no anchor).
 
 - `what-travels-through-empty-space#ch11` → `what-is-a-black-hole`: diffraction-limit-rayleigh → ?
 
+## 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow → 压强 / Pressure
+
+- `how-fluids-flow` → `pressure#step0`: ? → pressure
+
+## 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow → 牛顿运动定律 · F = ma 是调出来的 / Newton’s Laws of Motion · F = ma, Tuned by Hand
+
+- `how-fluids-flow` → `newton-laws#step0`
+
+## 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow → 气体压强的微观图景 · 撞墙的账本 / The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits
+
+- `how-fluids-flow#ch1` → `kinetic-theory#step0`: viscosity-shear-stress → kinetic-theory
+
+## 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow → 血液循环 / Blood Circulation
+
+- `how-fluids-flow#ch2` → `blood-circulation#step2`
+- `how-fluids-flow#ch5` → `blood-circulation#step3`: hagen-poiseuille-law → ?
+
+## 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow → 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger
+
+- `how-fluids-flow#ch3` → `mechanical-energy#step1`: bernoulli-principle → mechanical-energy
+- `how-fluids-flow#ch10` → `mechanical-energy#step2`: turbulence-navier-stokes-frontier → ?
+
+## 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow → 欧姆定律 · 电流是调出来的 / Ohm’s Law · Current You Tune by Hand
+
+- `how-fluids-flow#ch5` → `ohms-law#step1`: hagen-poiseuille-law → ?
+
+## 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow → 大气环流与季风 · 风从哪里来 / Atmospheric Circulation & Monsoons · Where Winds Come From
+
+- `how-fluids-flow#ch7` → `atmospheric-circulation#step3`: vortex-shedding → ?
+
+## 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow → 相似与缩放 · 长度、面积、体积各变几倍 / Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently
+
+- `how-fluids-flow#ch8` → `similarity-scaling#step2`: ? → similarity-scaling
+
+## 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow → 天气预报是怎么算出来的 / How Weather Is Forecast
+
+- `how-fluids-flow#ch10` → `how-weather-is-forecast#ch3`: turbulence-navier-stokes-frontier → numerical-weather-prediction
+- `how-fluids-flow#ch10` → `how-weather-is-forecast#ch5`: turbulence-navier-stokes-frontier → predictability-limit-lorenz
+
+## 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow → 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ
+
+- `how-fluids-flow#ch10` → `how-ocean-currents-work#ch2`: turbulence-navier-stokes-frontier → ?
+
 ## 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away” → 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency
 
 - `why-fusion-is-hard#ch8` → `carnot-cycle`: fusion-gain-definitions → ?
@@ -4604,6 +4668,11 @@ anchor; a link to the page top has no anchor).
 ## 芯片为什么越来越难做 / Why Chips Are Getting Harder to Make → 一部手机里的十个道理 / Ten Ideas Inside One Phone
 
 - `why-chips-are-hard#ch12` → `inside-a-phone`
+
+## 自来水是怎么来的，能直接喝吗 / How Water Treatment and Water Towers Work: From River to Tap → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
+
+- `how-tap-water-reaches-you#ch2` → `how-fluids-flow#ch8`: coagulation-flocculation, settling-velocity-stokes → ?
+- `how-tap-water-reaches-you#ch6` → `how-fluids-flow#ch6`: water-tower-pressure-head → reynolds-number
 
 ## 自来水是怎么来的，能直接喝吗 / How Water Treatment and Water Towers Work: From River to Tap → 疫苗是怎么保护人的 / How Vaccines Protect You and the People Around You
 
