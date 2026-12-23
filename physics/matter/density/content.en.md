@@ -113,7 +113,7 @@ nav3: 3 Float or sink
 
 Step 3 · Float or sink {#s3k .step-kicker i18n=text}
 
-This step asks: what decides whether an object floats or sinks? Compare the object’s density ρ_obj with the liquid’s ρ_liq: lower floats, higher sinks. Pick a liquid, drag the object’s density, press “Let go”. A floating object sits submerged by the fraction ρ_obj ÷ ρ_liq (the reason is on the buoyancy page). {#s3e .explain}
+This step asks: what decides whether an object floats or sinks? Compare the object’s density ρ_obj with the liquid’s ρ_liq: lower floats, higher sinks. Pick a liquid, drag the object’s density, press “Let go”. A floating object sits submerged by the fraction ρ_obj ÷ ρ_liq (the reason is on the buoyancy page). When grains are very fine, even those denser than water sink extremely slowly; see [[how-tap-water-reaches-you#ch2|How Water Treatment and Water Towers Work, chapter 2]]. {#s3e .explain}
 
 ::: html step3-1
 s3stage: Tank: the grey block is the object; the dashed line is the liquid surface

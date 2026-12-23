@@ -23,6 +23,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch2.limit",
+   "to": "how-tap-water-reaches-you",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch3.p2",
    "to": "game-theory",
    "anchor": "step2"
@@ -187,6 +192,15 @@
     {
      "from": "ch2",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-tap-water-reaches-you",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
     }
    ]
   }

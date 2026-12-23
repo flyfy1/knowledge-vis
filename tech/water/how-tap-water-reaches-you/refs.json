@@ -53,18 +53,67 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "ph-scale",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "water-cycle",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-firms-win",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-cooking-times-vary",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "density",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "pressure",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
  "related": [
-  "density",
-  "water-cycle",
   "random-walks",
   "float-sink",
-  "why-cooking-times-vary",
-  "ph-scale",
   "how-vaccines-work",
-  "body-in-balance",
-  "pressure",
-  "why-a-few-firms-win"
+  "body-in-balance"
  ],
  "bindings": [
   "ch2.days",

@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1851,
-    "edges": 3230,
+    "nodes": 1858,
+    "edges": 3243,
     "trails": 14,
     "questions": 124,
-    "fragments": 368
+    "fragments": 369
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -9220,6 +9220,132 @@
         "sgr-a-star-s2",
         "gravitational-wave-chirp",
         "hawking-radiation-limits"
+      ]
+    },
+    {
+      "concept": "coagulation-flocculation",
+      "page": "density",
+      "taughtBy": [
+        "density"
+      ]
+    },
+    {
+      "concept": "coagulation-flocculation",
+      "page": "water-cycle",
+      "taughtBy": [
+        "water-cycle"
+      ]
+    },
+    {
+      "concept": "coagulation-flocculation",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "settling-velocity-stokes",
+      "page": "density",
+      "taughtBy": [
+        "density"
+      ]
+    },
+    {
+      "concept": "settling-velocity-stokes",
+      "page": "float-sink",
+      "taughtBy": [
+        "float-sink"
+      ]
+    },
+    {
+      "concept": "disinfection-ct-value",
+      "page": "why-cooking-times-vary",
+      "taughtBy": [
+        "cooking-time-thickness",
+        "protein-set-temperatures",
+        "collagen-gelatin-time",
+        "carry-over-cooking",
+        "time-temperature-pasteurisation",
+        "cooking-frontier"
+      ]
+    },
+    {
+      "concept": "disinfection-ct-value",
+      "page": "ph-scale",
+      "taughtBy": [
+        "ph-scale"
+      ]
+    },
+    {
+      "concept": "disinfection-ct-value",
+      "page": "how-vaccines-work",
+      "taughtBy": [
+        "primary-immune-response",
+        "secondary-response-memory-cells",
+        "infection-vs-severe-disease",
+        "vaccine-efficacy-relative-risk",
+        "vaccinated-share-of-cases",
+        "vaccination-coverage-needed",
+        "waning-immunity-boosters",
+        "reading-vaccine-numbers"
+      ]
+    },
+    {
+      "concept": "residual-chlorine",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "water-tower-pressure-head",
+      "page": "pressure",
+      "taughtBy": [
+        "pressure"
+      ]
+    },
+    {
+      "concept": "pipe-network-leakage",
+      "page": "pressure",
+      "taughtBy": [
+        "pressure"
+      ]
+    },
+    {
+      "concept": "pipe-network-leakage",
+      "page": "why-a-few-firms-win",
+      "taughtBy": [
+        "monopoly-pricing-lerner",
+        "minimum-efficient-scale-natural-monopoly",
+        "cournot-bertrand-hhi",
+        "free-entry-contestability",
+        "network-effects-critical-mass",
+        "lock-in-switching-costs",
+        "two-sided-platforms",
+        "data-feedback-loops",
+        "tying-self-preferencing",
+        "interoperability-multihoming",
+        "measuring-market-power",
+        "ai-stack-antitrust"
+      ]
+    },
+    {
+      "concept": "drinking-water-frontier",
+      "page": "water-cycle",
+      "taughtBy": [
+        "water-cycle"
       ]
     },
     {
@@ -22837,31 +22963,31 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3980155,
+  "sizeBytes": 3993517,
   "questionsBytes": 173006,
-  "combinedBytes": 4153161,
-  "indexBytes": 73943,
+  "combinedBytes": 4166523,
+  "indexBytes": 74205,
   "chunkBytes": {
     "math.nodes": 72088,
     "math.edges": 215339,
     "math.questions": 36438,
     "waves.nodes": 80533,
-    "waves.edges": 174640,
+    "waves.edges": 175080,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
     "circuits.edges": 91331,
     "circuits.questions": 12351,
     "systems.nodes": 45956,
-    "systems.edges": 138737,
+    "systems.edges": 139213,
     "systems.questions": 21577,
     "measurement.nodes": 66743,
-    "measurement.edges": 255667,
+    "measurement.edges": 256521,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
-    "matter.edges": 99092,
+    "matter.edges": 100004,
     "matter.questions": 7898,
     "life.nodes": 181483,
-    "life.edges": 173258,
+    "life.edges": 174143,
     "life.questions": 2806,
     "earth.nodes": 64364,
     "earth.edges": 103501,
@@ -22870,10 +22996,10 @@
     "computing.edges": 490228,
     "computing.questions": 2766,
     "society.nodes": 390230,
-    "society.edges": 551497,
+    "society.edges": 552037,
     "society.questions": 3743,
-    "tech.nodes": 74880,
-    "tech.edges": 129067,
+    "tech.nodes": 80221,
+    "tech.edges": 135066,
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3036,
@@ -22886,7 +23012,7 @@
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
     "titles.zh.society": 17159,
-    "titles.zh.tech": 3602,
+    "titles.zh.tech": 3851,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
     "titles.en.circuits": 1871,
@@ -22897,7 +23023,7 @@
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
     "titles.en.society": 19991,
-    "titles.en.tech": 4306
+    "titles.en.tech": 4616
   },
   "titleBytes": {
     "titles.zh.math": 3036,
@@ -22910,7 +23036,7 @@
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
     "titles.zh.society": 17159,
-    "titles.zh.tech": 3602,
+    "titles.zh.tech": 3851,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
     "titles.en.circuits": 1871,
@@ -22921,11 +23047,11 @@
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
     "titles.en.society": 19991,
-    "titles.en.tech": 4306
+    "titles.en.tech": 4616
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 101398
+  "upfrontBytes": 101660
 }

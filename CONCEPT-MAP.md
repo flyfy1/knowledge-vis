@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1851 个概念 · 3230 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1858 个概念 · 3243 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -4522,6 +4522,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 概念 | 来源 | 课程 |
 | --- | --- | --- |
 | 主动降噪：用反相声抵消噪声 / Active noise cancellation: subtracting sound with its opposite | ../tech/home/how-noise-cancelling-works/#ch1 | how-noise-cancelling-works |
+| 混凝与絮凝：让细粒抱成团 / Coagulation and flocculation: making fine grains clump | ../tech/water/how-tap-water-reaches-you/#ch2 | how-tap-water-reaches-you |
 | GPS 怎样定位：伪距与钟差 / How GPS finds you: pseudoranges and clock bias | ../tech/devices/inside-a-phone/#gps | inside-a-phone |
 | 转动惯量与电网频率 / Inertia and grid frequency | ../tech/energy/how-electricity-reaches-you/#ch1 | how-electricity-reaches-you |
 | 蒸发吸热、凝结放热：制冷剂与沸点 / Evaporation absorbs heat, condensation releases it: refrigerants and boiling point | ../tech/home/how-a-heat-pump-moves-heat/#ch1 | how-a-heat-pump-moves-heat |
@@ -4536,9 +4537,11 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 调速器下垂与自动发电控制 / Governor droop and automatic generation control | ../tech/energy/how-electricity-reaches-you/#ch2 | how-electricity-reaches-you |
 | 运动伪影与节奏锁定 / Motion artefacts and cadence lock | ../tech/devices/what-a-smartwatch-can-measure/#ch3 | what-a-smartwatch-can-measure |
 | 卫星几何与误差放大 / Satellite geometry and error magnification | ../tech/networks/how-gps-finds-you/#ch4 | how-gps-finds-you |
+| 斯托克斯沉降：越小沉得越慢 / Stokes settling: smaller sinks far more slowly | ../tech/water/how-tap-water-reaches-you/#ch2 | how-tap-water-reaches-you |
 | 蒸气压缩循环：压缩、冷凝、节流、蒸发 / The vapour-compression cycle: compress, condense, throttle, evaporate | ../tech/home/how-a-heat-pump-moves-heat/#ch2 | how-a-heat-pump-moves-heat |
 | 能效比 COP 和它的卡诺上限 / The coefficient of performance and its Carnot ceiling | ../tech/home/how-a-heat-pump-moves-heat/#ch3 | how-a-heat-pump-moves-heat |
 | 惯性导航为什么会漂 / Why dead reckoning drifts | ../tech/devices/inside-a-phone/#accel | inside-a-phone |
+| 消毒的 CT 值：浓度乘以时间 / CT value: disinfection is concentration times time | ../tech/water/how-tap-water-reaches-you/#ch4 | how-tap-water-reaches-you |
 | 反馈降噪、啸叫与水床效应 / Feedback cancelling, howling and the waterbed effect | ../tech/home/how-noise-cancelling-works/#ch6 | how-noise-cancelling-works |
 | 心率变异性（RMSSD）与漏拍 / Heart rate variability (RMSSD) and missed beats | ../tech/devices/what-a-smartwatch-can-measure/#ch4 | what-a-smartwatch-can-measure |
 | 电离层延迟与双频改正 / Ionospheric delay and dual-frequency correction | ../tech/networks/how-gps-finds-you/#ch5 | how-gps-finds-you |
@@ -4553,6 +4556,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 核磁共振成像：进动、T1/T2 和 k 空间 / MRI: precession, T1/T2 and k-space | ../tech/medical/how-we-see-inside-the-body/#ch5 | how-we-see-inside-the-body |
 | 多径与城市峡谷 / Multipath and urban canyons | ../tech/networks/how-gps-finds-you/#ch6 | how-gps-finds-you |
 | 血氧仪：两种颜色的光与肤色证据 / Pulse oximetry: two colours of light, and the evidence on skin tone | ../tech/devices/what-a-smartwatch-can-measure/#ch5 | what-a-smartwatch-can-measure |
+| 余氯：自来水为什么有氯味 / Chlorine residual: why tap water smells | ../tech/water/how-tap-water-reaches-you/#ch5 | how-tap-water-reaches-you |
 | 房子漏多少热：UA、度日数和采暖费 / How much heat a house loses: UA, degree days and the heating bill | ../tech/home/how-a-heat-pump-moves-heat/#ch5 | how-a-heat-pump-moves-heat |
 | 载波相位与厘米级定位 / Carrier phase and centimetre positioning | ../tech/networks/how-gps-finds-you/#ch10 | how-gps-finds-you |
 | 手表卡路里为什么误差大 / Why calories on a watch are far off | ../tech/devices/what-a-smartwatch-can-measure/#ch6 | what-a-smartwatch-can-measure |
@@ -4561,15 +4565,18 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 动能回收与高速风阻 / Regenerative braking and motorway drag | ../tech/vehicles/how-an-engine-moves-a-car/#ch7 | how-an-engine-moves-a-car |
 | 散粒噪声与多帧叠加 / Shot noise and frame stacking | ../tech/devices/inside-a-phone/#camera | inside-a-phone |
 | 变压器与交直流之争 / The transformer and AC vs DC | ../tech/energy/how-electricity-reaches-you/#ch5 | how-electricity-reaches-you |
+| 水塔与水头：水面多高，压力多大 / Water towers and head: height sets the pressure | ../tech/water/how-tap-water-reaches-you/#ch6 | how-tap-water-reaches-you |
 | 室内定位与多源融合 / Indoor positioning and combined clues | ../tech/networks/how-gps-finds-you/#ch8 | how-gps-finds-you |
 | 医学影像的前沿：光子计数 CT、全身 PET、便携和超高场核磁 / The medical imaging frontier: photon-counting CT, total-body PET, portable and ultra-high-field MRI | ../tech/medical/how-we-see-inside-the-body/#ch10 | how-we-see-inside-the-body |
 | 同色异谱：屏幕怎样骗过眼睛 / Metamerism: how a screen fools the eye | ../tech/devices/inside-a-phone/#screen | inside-a-phone |
+| 管网漏损与水锤 / Leaking mains and water hammer | ../tech/water/how-tap-water-reaches-you/#ch7 | how-tap-water-reaches-you |
 | 制冷剂的账：臭氧层和全球变暖潜能值 / The refrigerant bill: ozone and global warming potential | ../tech/home/how-a-heat-pump-moves-heat/#ch6 | how-a-heat-pump-moves-heat |
 | 三相电 / Three-phase power | ../tech/energy/how-electricity-reaches-you/#ch6 | how-electricity-reaches-you |
 | 通透模式 / Transparency mode | ../tech/home/how-noise-cancelling-works/#ch9 | how-noise-cancelling-works |
 | 手表的健康提醒有几成是真的 / How many smartwatch alerts are real | ../tech/devices/what-a-smartwatch-can-measure/#ch9 | what-a-smartwatch-can-measure |
 | 从油井到车轮：电车和电网 / Well-to-wheel emissions and the grid | ../tech/vehicles/how-an-engine-moves-a-car/#ch8 | how-an-engine-moves-a-car |
 | 汽车动力的前沿（2026） / The frontier of car powertrains (2026) | ../tech/vehicles/how-an-engine-moves-a-car/#ch10 | how-an-engine-moves-a-car |
+| 饮用水的前沿（2026） / The frontier of drinking water (2026) | ../tech/water/how-tap-water-reaches-you/#ch10 | how-tap-water-reaches-you |
 | 鸭子曲线与净负荷 / The duck curve and net load | ../tech/energy/how-electricity-reaches-you/#ch8 | how-electricity-reaches-you |
 | 热泵的前沿：房子当电池、严寒实测、工业高温热泵 / The heat pump frontier: houses as batteries, cold-climate field data, industrial high-temperature heat pumps | ../tech/home/how-a-heat-pump-moves-heat/#ch7 | how-a-heat-pump-moves-heat |
 | 降噪的前沿：更早听到、适应每个人、挑着消 / The noise-cancelling frontier: hear earlier, fit each wearer, choose what to remove | ../tech/home/how-noise-cancelling-works/#ch11 | how-noise-cancelling-works |
@@ -4618,7 +4625,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-397 个页面拥有 1848 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+398 个页面拥有 1855 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -9246,6 +9253,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 动能回收与高速风阻 / Regenerative braking and motorway drag | `tech/vehicles/how-an-engine-moves-a-car/#ch7` |
 | 从油井到车轮：电车和电网 / Well-to-wheel emissions and the grid | `tech/vehicles/how-an-engine-moves-a-car/#ch8` |
 | 汽车动力的前沿（2026） / The frontier of car powertrains (2026) | `tech/vehicles/how-an-engine-moves-a-car/#ch10` |
+
+### 自来水是怎么来的，能直接喝吗 / How Water Treatment and Water Towers Work: From River to Tap
+
+`tech/water/how-tap-water-reaches-you/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 混凝与絮凝：让细粒抱成团 / Coagulation and flocculation: making fine grains clump | `tech/water/how-tap-water-reaches-you/#ch2` |
+| 斯托克斯沉降：越小沉得越慢 / Stokes settling: smaller sinks far more slowly | `tech/water/how-tap-water-reaches-you/#ch2` |
+| 消毒的 CT 值：浓度乘以时间 / CT value: disinfection is concentration times time | `tech/water/how-tap-water-reaches-you/#ch4` |
+| 余氯：自来水为什么有氯味 / Chlorine residual: why tap water smells | `tech/water/how-tap-water-reaches-you/#ch5` |
+| 水塔与水头：水面多高，压力多大 / Water towers and head: height sets the pressure | `tech/water/how-tap-water-reaches-you/#ch6` |
+| 管网漏损与水锤 / Leaking mains and water hammer | `tech/water/how-tap-water-reaches-you/#ch7` |
+| 饮用水的前沿（2026） / The frontier of drinking water (2026) | `tech/water/how-tap-water-reaches-you/#ch10` |
 
 <!-- /GENERATED:registry-concepts -->
 

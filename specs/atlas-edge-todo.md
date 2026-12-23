@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2797 linked page pairs · 1784 covered by an atlas edge · 14 with no concept on one side · **999 to do**.
+2814 linked page pairs · 1800 covered by an atlas edge · 14 with no concept on one side · **1000 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -4393,3 +4393,7 @@ anchor; a link to the page top has no anchor).
 ## 芯片为什么越来越难做 / Why Chips Are Getting Harder to Make → 一部手机里的十个道理 / Ten Ideas Inside One Phone
 
 - `why-chips-are-hard#ch12` → `inside-a-phone`
+
+## 自来水是怎么来的，能直接喝吗 / How Water Treatment and Water Towers Work: From River to Tap → 疫苗是怎么保护人的 / How Vaccines Protect You and the People Around You
+
+- `how-tap-water-reaches-you#ch4` → `how-vaccines-work`: disinfection-ct-value → ?

@@ -126,7 +126,8 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "networks", name: { zh: "网络与通信", en: "Networks & Communication" } },
     { id: "home", name: { zh: "家里的机器", en: "Machines at Home" } },
     { id: "medical", name: { zh: "医学影像与设备", en: "Medical Imaging & Devices" } },
-    { id: "vehicles", name: { zh: "汽车", en: "Vehicles" } }
+    { id: "vehicles", name: { zh: "汽车", en: "Vehicles" } },
+    { id: "water", name: { zh: "水", en: "Water" } }
   ],
   "economics": [
     { id: "money", name: { zh: "货币与银行", en: "Money & Banking" } },
@@ -401,6 +402,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-attachment-works",
   "what-tests-measure",
   "how-money-changed-shape",
+  "how-tap-water-reaches-you",
   "scarcity-moves"
 ];
 
@@ -3411,6 +3413,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "发动机先把汽油烧成热，电动机直接用磁场拧动轮子。这篇讲清两者怎么工作，油车为什么要变速箱，一百公里的能量去了哪，以及用煤电的电车还干不干净。", en: "How a gas (petrol) engine and an electric motor make torque, why only one needs a gearbox, where the energy goes over 100 km, and which is cleaner." },
     tags: [{ zh: "汽车", en: "Cars" }, { zh: "发动机", en: "Engines" }, { zh: "电动车", en: "Electric Vehicles" }, { zh: "长文", en: "Long-form Essay" }],
     category: "tech", subtopic: "vehicles", stage: "senior", status: "live", path: "tech/vehicles/how-an-engine-moves-a-car/", created: "2026-12-23"
+  },
+  {
+    slug: "how-tap-water-reaches-you",
+    title: { zh: "自来水是怎么来的，能直接喝吗", en: "How Water Treatment and Water Towers Work: From River to Tap" },
+    desc: { zh: "自来水是怎么来的？从河水到水龙头：混凝、沉淀、过滤、消毒，再靠水塔和水泵送上楼。水塔有什么用、为什么有氯味、能不能直接喝，配六个能动手的模型。", en: "How is drinking water treated, how do water towers work, and is tap water safe to drink? Follow it from river to tap, with six models you can try." },
+    tags: [{ zh: "自来水", en: "Tap Water" }, { zh: "水处理", en: "Water Treatment" }, { zh: "水塔", en: "Water Towers" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "tech", subtopic: "water", stage: "senior", status: "live", path: "tech/water/how-tap-water-reaches-you/", created: "2026-12-24"
   }
 ];
 /* ===== END GENERATED: KNOWLEDGE_PAGES ===== */

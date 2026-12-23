@@ -34,7 +34,7 @@ const STR = {
     s2t: "液体里某一点的压强，由什么决定？",
     nav2: "2 水越深压越大",
     s2k: "第 2 步 · 水越深压越大",
-    s2e: "这一步要回答：容器侧壁越靠下的小孔，水为什么喷得越用力？液体内部 <strong>深度 h</strong>（该点到液面的竖直距离）处的压强 p = ρgh，ρ 是液体密度（<a href=\"../density/#step0\">密度页</a>讲了它），g = 9.8 N/kg。拖水位，选液体，看每个孔的压强箭头和水柱。",
+    s2e: "这一步要回答：容器侧壁越靠下的小孔，水为什么喷得越用力？液体内部 <strong>深度 h</strong>（该点到液面的竖直距离）处的压强 p = ρgh，ρ 是液体密度（<a href=\"../density/#step0\">密度页</a>讲了它），g = 9.8 N/kg。拖水位，选液体，看每个孔的压强箭头和水柱。水塔为什么要建得高，也是这个道理，见<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch6\">《自来水是怎么来的，能直接喝吗》第 6 章</a>。",
     s2stage: "水槽：四个小孔，箭头长度 = 孔处压强；水柱走势按理想小孔出流画",
     s2canvas: "侧壁开孔的水槽：越靠下的孔压强箭头越长、水喷得越远",
     s2liq: "液体",
@@ -109,7 +109,8 @@ const STR = {
     "site.bl.4": "<a href=\"../../../engineering/flight/why-planes-fly/\">飞机为什么能飞</a>：→ <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.5": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.6": "<a href=\"../buoyancy-archimedes/\">浮力与阿基米德</a>：<a href=\"../buoyancy-archimedes/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.7": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.7": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.8": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>：<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch6\">该文第 6 章</a>"
   },
   en: {
     languageLabel: "Language",
@@ -144,7 +145,7 @@ const STR = {
     s2t: "What sets the pressure at a point inside a liquid?",
     nav2: "2 Deeper, harder",
     s2k: "Step 2 · Deeper, harder",
-    s2e: "This step asks: why does a hole lower on a tank wall spray harder? In a liquid at <strong>depth h</strong> (vertical distance below the surface) the pressure is p = ρgh, where ρ is the liquid’s density (see the <a href=\"../density/#step0\">density page</a>) and g = 9.8 N/kg. Drag the water level, pick a liquid, and watch each hole’s pressure arrow and jet.",
+    s2e: "This step asks: why does a hole lower on a tank wall spray harder? In a liquid at <strong>depth h</strong> (vertical distance below the surface) the pressure is p = ρgh, where ρ is the liquid’s density (see the <a href=\"../density/#step0\">density page</a>) and g = 9.8 N/kg. Drag the water level, pick a liquid, and watch each hole’s pressure arrow and jet. This is also why water towers are built high; see <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch6\">How Water Treatment and Water Towers Work, chapter 6</a>.",
     s2stage: "Tank: four small holes; arrow length = pressure at the hole; jet paths are drawn for ideal outflow",
     s2canvas: "Tank with holes in its wall: lower holes have longer pressure arrows and the jets reach farther",
     s2liq: "Liquid",
@@ -219,7 +220,8 @@ const STR = {
     "site.bl.4": "<a href=\"../../../engineering/flight/why-planes-fly/\">How Do Planes Fly?</a>: → <a href=\"#step3\">this page step 3</a>",
     "site.bl.5": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.6": "<a href=\"../buoyancy-archimedes/\">Buoyancy & Archimedes</a>: <a href=\"../buoyancy-archimedes/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.7": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.7": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.8": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch6\">its chapter 6</a>"
   }
 };
 let currentLang = null;

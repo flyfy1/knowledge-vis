@@ -5567,6 +5567,21 @@
       "path": "history/economy/how-money-changed-shape/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-tap-water-reaches-you": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-tap-water-reaches-you-20261224",
+      "kind": "original",
+      "sourceRevision": "fdc11c3c44821406a518db3baee3dda13b62ac53",
+      "previousSourceRevision": "fdc11c3c44821406a518db3baee3dda13b62ac53",
+      "scope": {
+        "zh": "整篇长文从零编写：自来水从哪里来？；浑水放着，为什么不会自己变清？；砂粒之间的缝那么大，怎么拦得住细菌？；自来水怎么消毒？要加多少氯？；自来水为什么有氯味？；水塔有什么用？高楼怎么供水？；水管为什么会漏，为什么会“砰”地响？；从水厂到水龙头，还会出什么问题？；自来水能直接喝吗？；供水的前沿在哪里？；水发白、发黄、有味，怎么办？",
+        "en": "Whole essay written from scratch: Where does tap water come from?; Why doesn’t muddy water clear by itself?; How can sand catch things smaller than its gaps?; How is drinking water disinfected, and how much chlorine is needed?; Why does tap water smell like chlorine?; How do water towers work, and how does water reach tall buildings?; Why do water pipes leak, and why do they bang?; What can go wrong between the plant and the tap?; Is tap water safe to drink?; What is new in water supply?; Why is my tap water cloudy, brown or smelly, and what should I do?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "tech/water/how-tap-water-reaches-you/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

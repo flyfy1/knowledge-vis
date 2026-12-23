@@ -13,6 +13,11 @@
    "anchor": "step3"
   },
   {
+   "from": "s4e",
+   "to": "how-tap-water-reaches-you",
+   "anchor": "ch1"
+  },
+  {
    "from": "s7p",
    "to": "climate-feedback",
    "anchor": "step0"
@@ -25,6 +30,15 @@
     {
      "from": "ch7",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-tap-water-reaches-you",
+   "links": [
+    {
+     "from": "ch1",
+     "to": null
     }
    ]
   }

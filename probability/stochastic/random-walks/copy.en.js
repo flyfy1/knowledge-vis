@@ -306,6 +306,7 @@ window.ESSAY_COPY.en = {
   "site.bl.22": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch4\">its chapter 4</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.23": "<a href=\"../../../society/networks/why-some-things-go-viral/\">Why Do Some Things Go Viral? Reproduction Numbers, Luck and Big Accounts</a>: <a href=\"../../../society/networks/why-some-things-go-viral/#ch3\">its chapter 3</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.24": "<a href=\"../../../society/work/why-projects-run-late/\">Why Projects Run Late: The Planning Fallacy, Critical Path and Brooks's Law</a>: <a href=\"../../../society/work/why-projects-run-late/#ch6\">its chapter 6</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.25": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch2\">its chapter 2</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/binomial-normal/\">Binomial to Normal · The Bell Curve Growing on a Pegboard</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/central-limit-theorem/\">Central Limit Theorem · Averages Always Turn Bell-Shaped</a>",

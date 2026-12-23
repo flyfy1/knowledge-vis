@@ -8,6 +8,11 @@
    "anchor": "step0"
   },
   {
+   "from": "s2e",
+   "to": "how-tap-water-reaches-you",
+   "anchor": "ch6"
+  },
+  {
    "from": "s3e",
    "to": "why-planes-fly",
    "anchor": "ch2"
@@ -82,6 +87,15 @@
     {
      "from": "ch1",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-tap-water-reaches-you",
+   "links": [
+    {
+     "from": "ch6",
+     "to": null
     }
    ]
   }

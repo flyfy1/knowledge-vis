@@ -1561,6 +1561,15 @@ chapters.push(
   ['古典金本位', 'how did the gold standard work', MONEYHIST + '#ch9'],
   ['现金会消失吗', 'what backs money today', MONEYHIST + '#ch10'],
 );
+// how-tap-water-reaches-you (2026-12-24, tech/water).
+const WATER = 'tech/water/how-tap-water-reaches-you/';
+chapters.push(
+  ['絮凝', 'water treatment process', WATER + '#ch2'],
+  ['余氯', 'why does tap water smell like chlorine', WATER + '#ch5'],
+  ['水塔原理', 'how do water towers work', WATER + '#ch6'],
+  ['水锤', 'water hammer', WATER + '#ch7'],
+  ['铅水管', 'PFAS in drinking water', WATER + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

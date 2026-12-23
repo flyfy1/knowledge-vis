@@ -65,7 +65,7 @@ const STR = {
     s3t: "把物体放进液体，凭什么判断它浮还是沉？",
     nav3: "3 浮还是沉",
     s3k: "第 3 步 · 浮还是沉",
-    s3e: "这一步要回答：物体放进液体后，浮或沉由什么决定？比较物体的密度 ρ物 与液体的密度 ρ液：ρ物 小于 ρ液 就浮，大于就沉。选液体，拖物体密度，按「松手」看它停在哪。浮着时浸入液面下的比例 = ρ物 ÷ ρ液（原理见浮力页）。",
+    s3e: "这一步要回答：物体放进液体后，浮或沉由什么决定？比较物体的密度 ρ物 与液体的密度 ρ液：ρ物 小于 ρ液 就浮，大于就沉。选液体，拖物体密度，按「松手」看它停在哪。浮着时浸入液面下的比例 = ρ物 ÷ ρ液（原理见浮力页）。颗粒很细的时候，比水重也会沉得极慢，见<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch2\">《自来水是怎么来的，能直接喝吗》第 2 章</a>。",
     s3stage: "水槽：灰色方块是物体；虚线是液面",
     s3canvas: "水槽示意图：物体在液体里浮起或沉底，浸入深度随密度比变化",
     s3liq: "液体",
@@ -119,7 +119,8 @@ const STR = {
     "site.bl.1": "<a href=\"../../../earth/climate/how-ocean-currents-work/\">洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别</a>：<a href=\"../../../earth/climate/how-ocean-currents-work/#ch4\">该文第 4 章</a>",
     "site.bl.2": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.3": "<a href=\"../buoyancy-archimedes/\">浮力与阿基米德</a>：<a href=\"../buoyancy-archimedes/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>、<a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.4": "<a href=\"../pressure/\">压强</a>：<a href=\"../pressure/#step2\">该课第 2 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../pressure/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.4": "<a href=\"../pressure/\">压强</a>：<a href=\"../pressure/#step2\">该课第 2 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../pressure/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.5": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>：<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch2\">该文第 2 章</a>"
   },
   en: {
     docTitle: "Density · Same Size, Different Stuff",
@@ -185,7 +186,7 @@ const STR = {
     s3t: "Put an object in a liquid: what decides float or sink?",
     nav3: "3 Float or sink",
     s3k: "Step 3 · Float or sink",
-    s3e: "This step asks: what decides whether an object floats or sinks? Compare the object’s density ρ_obj with the liquid’s ρ_liq: lower floats, higher sinks. Pick a liquid, drag the object’s density, press “Let go”. A floating object sits submerged by the fraction ρ_obj ÷ ρ_liq (the reason is on the buoyancy page).",
+    s3e: "This step asks: what decides whether an object floats or sinks? Compare the object’s density ρ_obj with the liquid’s ρ_liq: lower floats, higher sinks. Pick a liquid, drag the object’s density, press “Let go”. A floating object sits submerged by the fraction ρ_obj ÷ ρ_liq (the reason is on the buoyancy page). When grains are very fine, even those denser than water sink extremely slowly; see <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch2\">How Water Treatment and Water Towers Work, chapter 2</a>.",
     s3stage: "Tank: the grey block is the object; the dashed line is the liquid surface",
     s3canvas: "Tank diagram: object floating or resting on the bottom, with immersion depth following the density ratio",
     s3liq: "Liquid",
@@ -239,7 +240,8 @@ const STR = {
     "site.bl.1": "<a href=\"../../../earth/climate/how-ocean-currents-work/\">What Causes Ocean Currents? And How El Niño and La Niña Differ</a>: <a href=\"../../../earth/climate/how-ocean-currents-work/#ch4\">its chapter 4</a>",
     "site.bl.2": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.3": "<a href=\"../buoyancy-archimedes/\">Buoyancy & Archimedes</a>: <a href=\"../buoyancy-archimedes/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>, <a href=\"#step4\">this page step 4</a>",
-    "site.bl.4": "<a href=\"../pressure/\">Pressure</a>: <a href=\"../pressure/#step2\">its step 2</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../pressure/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.4": "<a href=\"../pressure/\">Pressure</a>: <a href=\"../pressure/#step2\">its step 2</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../pressure/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.5": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch2\">its chapter 2</a>"
   }
 };
 let currentLang = null;

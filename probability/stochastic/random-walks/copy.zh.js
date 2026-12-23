@@ -306,6 +306,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.22": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch4\">该文第 4 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.23": "<a href=\"../../../society/networks/why-some-things-go-viral/\">为什么有的东西会火，大多数不会</a>：<a href=\"../../../society/networks/why-some-things-go-viral/#ch3\">该文第 3 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.24": "<a href=\"../../../society/work/why-projects-run-late/\">项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律</a>：<a href=\"../../../society/work/why-projects-run-late/#ch6\">该文第 6 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.25": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>：<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch2\">该文第 2 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/binomial-normal/\">二项分布到正态 · 钉板上长出的钟形</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/central-limit-theorem/\">中心极限定理 · 平均值总会变成钟形</a>",

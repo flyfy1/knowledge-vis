@@ -110,7 +110,7 @@ const STR = {
     s4t: "径流和下渗：雨落到地上以后去了哪里？",
     nav3: "落地以后",
     s4k: "落地以后",
-    s4e: "雨落到地上以后，有多少直接流走，有多少钻进地下，又多快回到河里？雨水先往土里钻，叫<strong>下渗</strong>；每种地面每小时最多能渗进去的水量不同，森林的松软土壤渗得快，水泥路面几乎不渗。渗不进去的水在地面上流进小沟、再汇进河，叫<strong>地表径流</strong>。渗进去的水先把表层土壤润湿，这部分以后会被植物吸走、再蒸发回空气；多余的继续往下，填满土壤和岩石的缝隙，成为<strong>地下水</strong>，地下水再慢慢渗进河里。下面一场雨下 2 小时。上图把这场雨的去向画成一条横条；下图画河里的流量：横轴是从开始下雨算起的小时数，纵轴是「整片地每小时流进河的水有多少毫米深」。",
+    s4e: "雨落到地上以后，有多少直接流走，有多少钻进地下，又多快回到河里？雨水先往土里钻，叫<strong>下渗</strong>；每种地面每小时最多能渗进去的水量不同，森林的松软土壤渗得快，水泥路面几乎不渗。渗不进去的水在地面上流进小沟、再汇进河，叫<strong>地表径流</strong>。渗进去的水先把表层土壤润湿，这部分以后会被植物吸走、再蒸发回空气；多余的继续往下，填满土壤和岩石的缝隙，成为<strong>地下水</strong>，地下水再慢慢渗进河里。下面一场雨下 2 小时。上图把这场雨的去向画成一条横条；下图画河里的流量：横轴是从开始下雨算起的小时数，纵轴是「整片地每小时流进河的水有多少毫米深」。河水和地下水也是自来水的来源，见<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch1\">《自来水是怎么来的，能直接喝吗》第 1 章</a>。",
     s4lgRun: "地表径流（很快进河）",
     s4lgSoil: "留在表层土壤（以后回到空气）",
     s4lgGround: "变成地下水（慢慢进河）",
@@ -240,7 +240,8 @@ const STR = {
     "site.crumb.cat": "地球与太空",
     "site.crumb.sub": "大气与气候",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../how-weather-is-forecast/#ch7\">该文第 7 章</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.1": "<a href=\"../how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../how-weather-is-forecast/#ch7\">该文第 7 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.2": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>：<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch1\">该文第 1 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -351,7 +352,7 @@ const STR = {
     s4t: "Runoff and infiltration: where does rain go after it lands?",
     nav3: "After landing",
     s4k: "After landing",
-    s4e: "Once rain hits the ground, how much runs straight off, how much sinks in, and how quickly does it reach the river? Rain first tries to soak into the soil; this is <strong>infiltration</strong>. Each kind of ground can only soak up so much per hour: loose forest soil takes water quickly, concrete hardly at all. Whatever cannot soak in flows over the surface into ditches and then rivers; this is <strong>surface runoff</strong>. The water that soaks in first wets the topsoil, and plants later pull that back out and it evaporates into the air. Any extra keeps sinking until it fills the gaps in soil and rock, becoming <strong>groundwater</strong>, which seeps slowly into rivers. The storm below lasts 2 hours. The top chart shows where its rain went as one bar; the bottom chart shows the river flow, with hours since the rain began across and, up the side, how many millimetres of water drain from the whole area into the river each hour.",
+    s4e: "Once rain hits the ground, how much runs straight off, how much sinks in, and how quickly does it reach the river? Rain first tries to soak into the soil; this is <strong>infiltration</strong>. Each kind of ground can only soak up so much per hour: loose forest soil takes water quickly, concrete hardly at all. Whatever cannot soak in flows over the surface into ditches and then rivers; this is <strong>surface runoff</strong>. The water that soaks in first wets the topsoil, and plants later pull that back out and it evaporates into the air. Any extra keeps sinking until it fills the gaps in soil and rock, becoming <strong>groundwater</strong>, which seeps slowly into rivers. The storm below lasts 2 hours. The top chart shows where its rain went as one bar; the bottom chart shows the river flow, with hours since the rain began across and, up the side, how many millimetres of water drain from the whole area into the river each hour. Rivers and groundwater are also where tap water comes from; see <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch1\">How Water Treatment and Water Towers Work, chapter 1</a>.",
     s4lgRun: "Surface runoff (reaches the river fast)",
     s4lgSoil: "Kept in topsoil (later back to the air)",
     s4lgGround: "Becomes groundwater (reaches the river slowly)",
@@ -481,7 +482,8 @@ const STR = {
     "site.crumb.cat": "Earth & Space",
     "site.crumb.sub": "Atmosphere & Climate",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../how-weather-is-forecast/#ch7\">its chapter 7</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.1": "<a href=\"../how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../how-weather-is-forecast/#ch7\">its chapter 7</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.2": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch1\">its chapter 1</a>"
   }
 };
 let currentLang = 'en';

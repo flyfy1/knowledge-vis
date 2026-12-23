@@ -138,7 +138,7 @@ When average cost falls across the entire range of demand so one firm produces c
 
 Cost alone, however, only states how many firms are cheapest—not how many actually survive or what prices they charge. Costs define the stage; how firms compete decides the play. The next two chapters model that.
 
-The cost curve C(q) = F + 10q + d·q² (with d = 0.0001) is chosen to illustrate the U-shape rather than measured from a specific industry, and all firms share the same technology. In practice, fixed costs can also be amortised globally, expanding effective market size through exports. {.take}
+The cost curve C(q) = F + 10q + d·q² (with d = 0.0001) is chosen to illustrate the U-shape rather than measured from a specific industry, and all firms share the same technology. In practice, fixed costs can also be amortised globally, expanding effective market size through exports. Water mains are another huge fixed cost, and they leak once they are laid; see [[how-tap-water-reaches-you#ch7|How Water Treatment and Water Towers Work, chapter 7]]. {.take}
 
 ## Among a Few Firms: Quantity, Price, and Differentiation {#ch3}
 
