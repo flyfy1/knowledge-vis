@@ -2982,8 +2982,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-numbers-lie-20261111",
       "kind": "original",
-      "sourceRevision": "cbb7f3e5b80396c78ce3e483b7ce94895d3c36bc",
-      "previousSourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
+      "sourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2",
+      "previousSourceRevision": "cbb7f3e5b80396c78ce3e483b7ce94895d3c36bc",
       "scope": {
         "zh": "整篇长文从零编写：辛普森悖论、平均数与中位数、幸存者偏差、均值回归、基础比率、多重比较、相对风险与古德哈特定律",
         "en": "Whole essay written from scratch: Simpson’s paradox, mean versus median, survivorship bias, regression to the mean, base rates, multiple comparisons, relative risk and Goodhart’s law"
@@ -3927,8 +3927,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-can-a-country-go-bankrupt-20261202",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
-      "previousSourceRevision": "8a88cabf524726fb8f2355a518fb8e5d61d55168",
+      "sourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2",
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：家庭账与国家账、赤字与债务、r − g 债务方程与稳住比例的基本盈余、本币债与外币债、希腊阿根廷斯里兰卡的违约与重组、现收现付养老金与抚养比、延迟退休、财政乘数、2026 年 11 月美国日本中国的债务读数、看到“某国要破产”时问的五个问题",
         "en": "Whole essay written from scratch: a household's books and a state's books, deficits and debt, the r − g debt equation and the debt-stabilising primary balance, domestic- and foreign-currency debt, the defaults and restructurings of Greece, Argentina and Sri Lanka, pay-as-you-go pensions and the dependency ratio, raising the retirement age, fiscal multipliers, US, Japanese and Chinese debt readings in November 2026, five questions to ask when a country is said to be going bankrupt"
@@ -4377,8 +4377,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-small-choices-become-big-patterns-20261202",
       "kind": "original",
-      "sourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
-      "previousSourceRevision": "5dda07a49c65c29da4d0644ead57cd0b3d2779ea",
+      "sourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2",
+      "previousSourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
       "scope": {
         "zh": "整篇长文从零编写：稍微偏好一点，就分成两片；多少人先做我才跟：阈值与雪崩；六个人就能连到任何人；少数节点连着大多数：枢纽从哪来；你的朋友比你朋友多；东西在网络上怎么传；前沿在哪（2026 年 12 月）：在几千万人身上做实验；收尾：看到“爆红”和“突然”，问三件事",
         "en": "Whole essay written from scratch: A slight preference is enough to split the city in two; How many must go first before I follow: thresholds and cascades; Six people to anyone; A few nodes link to most: where hubs come from; Your friends have more friends than you; How things spread on a network; Where the frontier is (December 2026): experiments on tens of millions of people; Wrap-up: when something goes viral or suddenly tips, ask three questions"
@@ -4818,7 +4818,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-the-industrial-revolution-started-in-britain-20261210",
       "kind": "original",
-      "sourceRevision": "28b09c97074c5f7eaf0268c7b6376ba84f49efff",
+      "sourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2",
       "scope": {
         "zh": "整篇长文从零编写：工业革命为什么先在英国发生",
         "en": "Whole essay written from scratch: Why the Industrial Revolution Began in Britain"
@@ -4826,7 +4826,8 @@
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "history/economy/why-the-industrial-revolution-started-in-britain/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "28b09c97074c5f7eaf0268c7b6376ba84f49efff"
     },
     "how-chinese-characters-work": {
       "developer": "Claude Code",
@@ -5151,7 +5152,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-dynasties-cycle-20261223",
       "kind": "original",
-      "sourceRevision": "adf89497c5914cee2282e70e8fd9e86e5b7cfcc8",
+      "sourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2",
       "previousSourceRevision": "adf89497c5914cee2282e70e8fd9e86e5b7cfcc8",
       "scope": {
         "zh": "整篇长文从零编写：中国的王朝到底能活多久；人口增长会拖垮王朝吗；国家的税基是怎么流失的；什么是“精英过剩”；国家越复杂，越难维持吗；团结会一代一代消退吗；气候和瘟疫会让王朝灭亡吗；外敌是原因，还是最后一根稻草；“王朝周期”这个说法本身对吗；国家兴亡研究的前沿（2026）；读到“某国要衰落了”，该问什么",
