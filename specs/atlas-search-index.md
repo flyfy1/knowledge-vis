@@ -611,6 +611,11 @@ In addition to the concept and page-title matcher (`search/`), the site ships a 
    - Every content page that includes `site-nav.js` renders a floating search button (`.site-search-fab`, bottom-right,
      48×48 px minimum tap target) and supports the `⌘K` / `Ctrl+K` shortcut to open a full-text search dialog
      (`.site-search-modal`).
+4. **Whole query first, for Chinese (2026-12-23)**: Pagefind cuts a Chinese query into word pieces and scores pages that
+   contain any of them. `范·海尔蒙特` therefore put how-weather-is-forecast (which only has 蒙特, from 蒙特卡洛) at 26.2
+   above photosynthesis, the only page with the name, at 19.0. The homepage and the search window now move results whose
+   title or text contains the whole query to the front and otherwise keep Pagefind's order. The search window looks at
+   20 results for a Chinese query, 40 offline, 10 otherwise. `tests/pagefind-search-browser.cjs` covers both places.
 
 ## Tests
 
