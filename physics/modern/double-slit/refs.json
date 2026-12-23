@@ -41,6 +41,15 @@
    ]
   },
   {
+   "from": "interference",
+   "links": [
+    {
+     "from": "step7",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "why-chips-are-hard",
    "links": [
     {

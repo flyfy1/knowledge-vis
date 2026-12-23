@@ -45,14 +45,14 @@
       "developer": "Codex",
       "edition": "codex-20261026",
       "kind": "revised",
-      "sourceRevision": "88654398b17a6b4710849eac790c5da77d34a89c",
+      "sourceRevision": "fb580dc3de868b48a73a6dc1d2333c8e6bea5103",
       "scope": {
         "zh": "共振、频率响应与稳态边界说明",
         "en": "Resonance, frequency response and steady-state boundaries"
       },
       "originalAuthorship": "not asserted; prior contributions retained",
       "path": "signal/systems/frequency-response/index.html",
-      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "previousSourceRevision": "88654398b17a6b4710849eac790c5da77d34a89c",
       "provenanceEvidence": "specs/reviews/frequency-response-search-rewrite-20261223.md",
       "model": "model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6",
       "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"
@@ -331,7 +331,7 @@
       "developer": "Codex",
       "edition": "codex-interference-phase-20261026",
       "kind": "revised",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "ffc070ea0631beca310d14810f511543f9de61ce",
       "originalSourceRevision": "29b73a166cf152cd680ec488c3e228449d17ea75",
       "scope": {
         "zh": "连续相位、近抵消判定及图谱连接",
@@ -339,8 +339,10 @@
       },
       "retainedContributions": "Original844643ca commit credits Alberto/Muse; original course, yAt/ySum and other contributors retained; no original Codex authorship asserted",
       "path": "physics/waves/interference/index.html",
-      "previousSourceRevision": "342d2474f6d7f2adc6d0817d90f95192a8bf3f65",
-      "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
+      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "provenanceEvidence": "specs/reviews/interference-search-rewrite-20261223.md",
+      "model": "model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6",
+      "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"
     },
     "standing-wave": {
       "developer": "Codex",
@@ -2522,18 +2524,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/water-cycle/index.html"
     },
-    "cc-carbon-cycle": {
-      "developer": "Claude Code",
-      "edition": "claude-code-carbon-cycle-20261109",
-      "kind": "original",
-      "sourceRevision": "9adce07a6094aa2469473ea0fc77a4727b8dc23b",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《碳循环 · 大气里的碳去了哪里》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson The Carbon Cycle · Where the Atmosphere’s Carbon Goes"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/carbon-cycle/index.html"
-    },
     "cc-gravity-orbits": {
       "developer": "Claude Code",
       "edition": "claude-code-gravity-orbits-20261109",
@@ -2968,14 +2958,14 @@
       "developer": "Claude Code",
       "edition": "claude-code-switches-that-compute-20261111",
       "kind": "original",
-      "sourceRevision": "249637eaecf3e01b3b8acb7333386a7845df66a9",
+      "sourceRevision": "554ec3ee107c1fdeed6db4cbd152d10773409f64",
       "scope": {
         "zh": "整篇长文从零编写：继电器与逻辑门、与非门的完备性、二进制、加法器、补码与溢出、锁存器与存储程序计算机、浮点舍入",
         "en": "Whole essay written from scratch: relays and logic gates, NAND universality, binary, adders, two’s complement and overflow, latches and the stored-program machine, floating-point rounding"
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-11 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "computing/systems/switches-that-compute/index.html",
-      "previousSourceRevision": "1ef6c3b980a6448434e5028248838f33efc7f1f9",
+      "previousSourceRevision": "249637eaecf3e01b3b8acb7333386a7845df66a9",
       "originalSourceRevision": "9451df5d55d135ce5b9fa1c2f823bc787f7e4670"
     },
     "what-is-a-black-hole": {
@@ -3266,7 +3256,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-cpu-runs-a-program-20261115",
       "kind": "original",
-      "sourceRevision": "1ef6c3b980a6448434e5028248838f33efc7f1f9",
+      "sourceRevision": "554ec3ee107c1fdeed6db4cbd152d10773409f64",
       "scope": {
         "zh": "整篇长文从零编写：指令集是软件和硬件之间的合同、RISC-V 的寄存器和六种指令格式、把一个循环手工翻译成机器码、单周期数据通路与控制信号、最慢的指令定时钟、五级流水线、数据冒险与转发、控制冒险与分支代价、性能铁律、CISC 与 RISC 和 x86 的微操作、指令集前沿",
         "en": "Whole essay written from scratch: the ISA as a contract between software and hardware, RISC-V registers and its six instruction formats, hand-compiling a loop to machine code, the single-cycle datapath and control signals, the slowest instruction setting the clock, the five-stage pipeline, data hazards and forwarding, control hazards and the cost of branches, the iron law of performance, CISC vs RISC and x86 micro-ops, the ISA frontier"
@@ -3274,7 +3264,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-15 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "computing/systems/how-a-cpu-runs-a-program/index.html",
       "originalSourceRevision": "0daab2e9a661c5fbfcca42643a2f772b0e6e27f8",
-      "previousSourceRevision": "144500ef093832f77c48a0612075bee8c3048f39"
+      "previousSourceRevision": "1ef6c3b980a6448434e5028248838f33efc7f1f9"
     },
     "how-virtual-memory-works": {
       "developer": "Claude Code",
@@ -3434,7 +3424,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-cpu-does-math-20261116",
       "kind": "original",
-      "sourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7",
+      "sourceRevision": "554ec3ee107c1fdeed6db4cbd152d10773409f64",
       "scope": {
         "zh": "整篇长文从零编写：binary32 的三段位、ulp、舍入模式、次正规数与 NaN、抵消与求和、FMA、FP16 与 BF16 与 8 位浮点、INT8 与块缩放格式、SIMD 与掩码、自动向量化、乘加的延迟吞吐与宽向量降频、SVE 与 SME 与 AMX、CPU 数值计算前沿",
         "en": "Whole essay written from scratch: the three fields of binary32, ulps, rounding modes, subnormals and NaN, cancellation and summation, FMA, FP16, BF16 and 8-bit floats, INT8 and block-scaled formats, SIMD and masks, auto-vectorisation, FMA latency, throughput and wide-vector downclocking, SVE, SME and AMX, the CPU numerics frontier"
@@ -3442,7 +3432,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as the first essay in the Markdown site template; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-16 by a separate Claude Code session (same model), see the page BRIEF.md and specs/reviews/how-a-cpu-does-math-review-20261116.md; cross-model review pending",
       "path": "computing/systems/how-a-cpu-does-math/index.html",
       "originalSourceRevision": "b6dcadc4caafebb54d52f0f70e5ffe1fe6c9677a",
-      "previousSourceRevision": "79d42caa0acf917abc9041c803bd0512214b8b95"
+      "previousSourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7"
     },
     "kepler-orbits": {
       "developer": "Claude Code",
@@ -4658,7 +4648,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-transistor-becomes-a-gate-20261210",
       "kind": "original",
-      "sourceRevision": "3a48aff7aac080c1d3fdb480e8d969e48463fd97",
+      "sourceRevision": "554ec3ee107c1fdeed6db4cbd152d10773409f64",
       "scope": {
         "zh": "整篇长文从零编写：晶体管是怎么变成逻辑门的",
         "en": "Whole essay written from scratch: How a Transistor Becomes a Logic Gate"
@@ -4666,7 +4656,8 @@
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "computing/foundations/how-a-transistor-becomes-a-gate/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "3a48aff7aac080c1d3fdb480e8d969e48463fd97"
     },
     "what-computers-cannot-compute": {
       "developer": "Claude Code",
@@ -4947,6 +4938,21 @@
       },
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-22 from model knowledge; reviewed on 2026-12-22 by a separate Claude Code session (claude-opus-5-6), which corrected both editions and opened the sources listed in the page BRIEF.md",
       "path": "computing/ml/what-a-neural-network-is/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "from-truth-tables-to-an-alu": {
+      "developer": "Claude Code",
+      "edition": "claude-code-from-truth-tables-to-an-alu-20261223",
+      "kind": "original",
+      "sourceRevision": "554ec3ee107c1fdeed6db4cbd152d10773409f64",
+      "previousSourceRevision": "0bac4a9273347caa4192f6ab49569c2da6aa65c9",
+      "scope": {
+        "zh": "整篇长文从零编写：布尔代数是什么？只有两个数的算术；怎样把任意一张真值表变成电路？；怎样化简电路？卡诺图：把相邻的 1 圈在一起；译码器和多路选择器是什么？会选路的电路；加法器为什么慢？让进位提前算出来；计算机怎么做减法、比较、移位和乘法？；ALU 里面有什么？拼出小机的运算器；真机和这个模型差在哪；前沿在哪（2026 年 12 月）；能用的：怎样检查一条规则有没有漏洞",
+        "en": "Whole essay written from scratch: What Is Boolean Algebra? Arithmetic with Two Numbers; How Do You Turn a Truth Table into a Logic Circuit?; How Do You Simplify Logic? Karnaugh Maps, Explained; What Are Decoders and Multiplexers?; Why Is a Ripple-Carry Adder Slow, and How Does Carry-Lookahead Fix It?; How Do Computers Subtract, Compare, Shift and Multiply?; What Is Inside an ALU? Building One for the Tiny; How Do Real ALUs Differ from This Model?; The Frontier: Can AI Design Better Circuits? (December 2026); How Do You Check a Rule, or an if Statement, for Gaps?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-22 from model knowledge; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions and opened the sources listed in the page BRIEF.md",
+      "path": "computing/foundations/from-truth-tables-to-an-alu/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
     }

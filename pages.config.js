@@ -332,6 +332,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-fewer-babies",
   "why-planes-fly",
   "what-a-neural-network-is",
+  "from-truth-tables-to-an-alu",
   "scarcity-moves"
 ];
 
@@ -937,8 +938,8 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "interference",
-    title: { zh: "波的干涉 · 闹与静的图样", en: "Interference · A Pattern of Loud and Still" },
-    desc: { zh: "两列波相遇，每一点的振动就是两者相加：步调一致的地方更闹，步调相反的地方反而安静——而且静点永远静、响点永远响。决定加强还是抵消的，是到两个波源的路程差：整数倍波长加强，半整数倍抵消，图样由几何定死。", en: "When two waves meet, every point's motion is the sum of both: where they arrive in step, the motion doubles; where they arrive out of step, it cancels — and the still points stay still forever. The decider is the path difference to the two sources: whole wavelengths reinforce, half wavelengths cancel, and the pattern is fixed by geometry." },
+    title: { zh: "波的干涉：加强与抵消的条件、公式和算例", en: "Wave Interference: Constructive vs Destructive, with Examples" },
+    desc: { zh: "波的干涉是几列波相遇时位移相加的结果。本页用一张表说清加强和抵消的条件，再用路程差算三道例题，并在动画里亲手验证。", en: "Wave interference is what happens when waves meet and add up. See when they reinforce or cancel, use the path difference rule, and work through three examples." },
     tags: [{ zh: "叠加原理", en: "Superposition" }, { zh: "路程差", en: "Path Difference" }, { zh: "干涉图样", en: "Interference Pattern" }],
     category: "physics", subtopic: "waves", stage: "senior", status: "live", path: "physics/waves/interference/", created: "2026-10-20",
     editions: { "claude-code": "variants/claude-code/interference/" }
@@ -1979,8 +1980,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "碳循环 · 大气里的碳去了哪里", en: "The Carbon Cycle · Where the Atmosphere’s Carbon Goes" },
     desc: { zh: "碳循环是碳在大气、陆地、海洋和岩石之间的流动。本页用可操作的账本看每个碳库有多大、流量有多少，并用算例说明排放的二氧化碳去了哪里、为什么降得慢。", en: "The carbon cycle moves carbon among air, land, ocean and rock. See how big each store is, work out where emitted CO₂ ends up, and why its level falls so slowly." },
     tags: [{ zh: "地球与太空", en: "Earth & Space" }],
-    category: "earth", subtopic: "climate", stage: "senior", status: "live", path: "earth/climate/carbon-cycle/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/carbon-cycle/" }, defaultEdition: "original"
+    category: "earth", subtopic: "climate", stage: "senior", status: "live", path: "earth/climate/carbon-cycle/", created: "2026-10-30"
   },
   {
     slug: "carnot-cycle",
@@ -2354,6 +2354,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "孩子打人、不听话的时候，罚、讲道理、奖励、冷处理，哪一种有证据，证据有多强？这篇从均值回归、匹配律、强制循环和消退讲起，再读懂“效应量”这把尺子，用它量打屁股和权威型教养的证据，看父母课程里哪些成分起作用，最后是体罚禁令之后发生了什么的前沿。", en: "When a small child hits or won't listen, which works: punishment, reasoning, rewards or ignoring, and how strong is the evidence? This essay starts from regression to the mean, the matching law, the coercion cycle and extinction, builds a ruler for reading effect sizes, uses it to weigh the evidence on spanking and on authoritative parenting, asks which parts of parenting programmes do the work, and ends at the frontier: what happened after countries banned corporal punishment." },
     tags: [{ zh: "儿童成长", en: "Child Development" }, { zh: "养育与管教", en: "Parenting and Discipline" }, { zh: "行为与学习", en: "Behaviour and Learning" }, { zh: "长文", en: "Long-form Essay" }],
     category: "childhood", subtopic: "parenting", stage: "senior", status: "live", path: "childhood/parenting/discipline-that-works/", created: "2026-12-10"
+  },
+  {
+    slug: "from-truth-tables-to-an-alu",
+    title: { zh: "从一张真值表到一台运算器", en: "How an ALU Works: From a Truth Table to an Arithmetic Unit" },
+    desc: { zh: "ALU 是怎么搭出来的？从布尔代数和德摩根律开始，把任意一张真值表变成电路，用卡诺图化简，用超前进位让加法变快，最后拼出一台 8 位运算器。五个可以动手的模型，每个门数都由页面算出。", en: "How does an ALU work? Turn any truth table into logic gates, shrink it with a Karnaugh map, speed up the carry, and build an 8-bit ALU you can test." },
+    tags: [{ zh: "ALU", en: "ALU" }, { zh: "数字电路", en: "Digital Logic" }, { zh: "计算的基本原理", en: "Computing from First Principles" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "computing", subtopic: "foundations", stage: "senior", status: "live", path: "computing/foundations/from-truth-tables-to-an-alu/", created: "2026-12-22"
   },
   {
     slug: "how-a-transistor-becomes-a-gate",

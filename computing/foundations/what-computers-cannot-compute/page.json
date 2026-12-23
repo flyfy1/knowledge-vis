@@ -8,7 +8,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261210b",
+  "version": "20261223a",
   "created": "2026-12-10",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，中英文两版由同一个模型写成；模型数字由页面代码算出并有测试钉住。真实世界的年份和记录由 Antigravity（Gemini 4 Hydrogen）于 2026-12-10 结合自身知识独立评审并核对中英文一致性（尚未逐条打开网页出处核对，尚未经过人工评审）。",

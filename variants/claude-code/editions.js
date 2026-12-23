@@ -781,11 +781,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "carbon-cycle",
-  "original": "carbon-cycle",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "chaos-threebody",
   "original": "chaos-threebody",
   "model": "claude-opus-5-5"

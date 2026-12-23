@@ -15,3 +15,7 @@ Natural angular frequency ω₀ (0); damping ratio ζ, underdamped / critical / 
 
 ## Simulation vs reality
 Linear single-degree-of-freedom model; real structures have many modes and nonlinearity; peak location moves for large ζ (formula ω₀√(1−2ζ²) used); slow-motion animation (3× in step 2, 2× in step 0).
+
+## 2026-12-23 second review (Claude Code, claude-opus-5-6; reviewer did not write the page)
+
+Corrected: ω₀/Q is the full width of the peak at 1/√2 of its height; the page called it the half-width.

@@ -189,7 +189,7 @@ s3wLab: Input digital frequency ω (rad/sample)
 s3pZero: Feed the zero 2π/M
 s3pSide: Feed the first sidelobe peak
 s3pPass: Feed a passband tone, 0.20
-s3hint: Range: 0.05 to π rad/sample. Slider arrows step 0.005; Shift+arrow steps 0.05; Home selects 0.05 and End exact π. Presets keep exact frequencies rather than rounding to displayed decimals. With M=2 the first zero isπ; then change M to 3, predict amplitude 1/3 and compare analytic and measured values. A zero output cannot measure phase or delay. Sidelobes are not zeros: a moving average smooths but is no ideal stopband filter. <a class="fourier-link" href="https://www.analog.com/media/en/technical-documentation/dsp-book/dsp_book_ch15.pdf">Basis: Smith · moving-average response →</a>
+s3hint: Range: 0.05 to π rad/sample. Slider arrows step 0.005; Shift+arrow steps 0.05; Home selects 0.05 and End exact π. Presets keep exact frequencies rather than rounding to displayed decimals. With M=2 the first zero is π; then change M to 3, predict amplitude 1/3 and compare analytic and measured values. A zero output cannot measure phase or delay. Sidelobes are not zeros: a moving average smooths but is no ideal stopband filter. <a class="fourier-link" href="https://www.analog.com/media/en/technical-documentation/dsp-book/dsp_book_ch15.pdf">Basis: Smith · moving-average response →</a>
 :::
 
 ::: strings
@@ -292,7 +292,7 @@ Two conventions, stated plainly. First, the second-order option is an **ideal ca
 
 ::: html step6-2
 s6card1T: The equalizer
-s6card1: The bass / mid / treble knobs on a stereo are a row of band-passes (step 5) with staggered peak frequencies wired in parallel: each governs one slice of the spectrum — a whole equalizer is a frequency-response curve cut into strips.
+s6card1: A graphic equalizer is a row of band-passes (step 5) with staggered peak frequencies: each slider turns one slice of the spectrum up or down. Set them all and you have shaped a frequency-response curve by hand, strip by strip.
 s6card2T: Image blur
 s6card2: In a photo, high frequencies are edges and detail, low frequencies are broad color fields. A two-dimensional low-pass over the image (average each pixel with its neighbors) is the naive form of Gaussian blur — the same act as step 3’s moving average, with a sheet of pixels instead of a row of samples.
 s6card3T: Radio tuning

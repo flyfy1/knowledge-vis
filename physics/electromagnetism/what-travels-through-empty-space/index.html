@@ -281,7 +281,7 @@
     <p class="say" id="c4Say" aria-live="polite"></p>
   </figure></div>
   <div class="wrap">
-    <p data-i18n-html="ch4.p4">玻璃（n = 1.5）反射 ((1 − 1.5)/(1 + 1.5))² = 4%，模拟给出 3.99%；水是 2.0%，钻石（n = 2.42）是 17%，所以钻石闪。反过来，从玻璃出到空气也是 4%：公式里 n₁ 和 n₂ 对调，平方之后一样，只是反射波不再倒过来。眼镜和镜头上的增透膜利用的就是这个正负号：加一层厚度为四分之一波长的薄膜，让膜的前后两个面弹回来的两列波正好反相，互相抵消（<a href="../../../variants/claude-code/interference/">波的干涉 · 闹与静的图样</a>）。</p>
+    <p data-i18n-html="ch4.p4">玻璃（n = 1.5）反射 ((1 − 1.5)/(1 + 1.5))² = 4%，模拟给出 3.99%；水是 2.0%，钻石（n = 2.42）是 17%，所以钻石闪。反过来，从玻璃出到空气也是 4%：公式里 n₁ 和 n₂ 对调，平方之后一样，只是反射波不再倒过来。眼镜和镜头上的增透膜利用的就是这个正负号：加一层厚度为四分之一波长的薄膜，让膜的前后两个面弹回来的两列波正好反相，互相抵消（<a href="../../../variants/claude-code/interference/">波的干涉：加强与抵消的条件、公式和算例</a>）。</p>
     <p data-i18n-html="ch4.p5">光斜着射向界面时，透过去的光会拐弯，这是折射，<a href="../../../variants/claude-code/reflection-refraction/">光的反射与折射 · 拐弯的规矩</a>讲了拐多少。那一页的折射率是量出来的一个数；这一章说的是它从哪来：n 就是光在这种材料里慢了多少倍。</p>
     <p class="take" data-i18n-html="ch4.limit">模型的边界：这里只算了垂直入射；斜入射时反射比例还和偏振有关（第 6 章）。真实材料的 n 随频率变（玻璃对蓝光的 n 比红光大，所以棱镜能分光），还会吸收，第 7 章会遇到；模型里 n 是一个固定的实数。</p>
   </div>
@@ -484,7 +484,7 @@
     <h2 data-i18n="ch11.title">口径决定清晰度：衍射和天线阵</h2>
     <p class="law" data-i18n-html="ch11.law">波从一个有限大的口子出来，一定会散开，散开的角度约为 λ/D。所以一面镜子、一口锅、一个镜头能分辨的最小角度是 1.22 λ/D：要看得更细，只有加大口径或者缩短波长。把许多小天线排成阵，调它们的相位，等于造了一个可以电控指向的大口径。</p>
     <p data-i18n-html="ch11.p1">车灯远看是一个光点，开近了才分成两个。不是眼睛不够“亮”，是瞳孔太小：两个光点的像各自糊成一个小圆斑，离得太近，圆斑叠在一起。</p>
-    <p data-i18n-html="ch11.p2">波穿过一个口子（瞳孔、镜头、天线的口面），口子上每一点都可以看成新的波源（<a href="../../../variants/claude-code/interference/">波的干涉 · 闹与静的图样</a>、<a href="../../../variants/claude-code/double-slit/">双缝实验 · 一颗一颗的粒子，也走出干涉条纹</a>）。正前方，所有这些小波同相，相加最强；偏开一个角度 θ，口子两边到远处的路程差是 D·sinθ，差到一个波长左右时，各部分互相抵消。所以一束光不可能比 λ/D 更“直”，一个点的像不可能比这个角度更小。对圆形口径，精确的图样叫<strong>艾里斑</strong>，第一圈暗环在 <strong>θ = 1.22 λ/D</strong>。</p>
+    <p data-i18n-html="ch11.p2">波穿过一个口子（瞳孔、镜头、天线的口面），口子上每一点都可以看成新的波源（<a href="../../../variants/claude-code/interference/">波的干涉：加强与抵消的条件、公式和算例</a>、<a href="../../../variants/claude-code/double-slit/">双缝实验 · 一颗一颗的粒子，也走出干涉条纹</a>）。正前方，所有这些小波同相，相加最强；偏开一个角度 θ，口子两边到远处的路程差是 D·sinθ，差到一个波长左右时，各部分互相抵消。所以一束光不可能比 λ/D 更“直”，一个点的像不可能比这个角度更小。对圆形口径，精确的图样叫<strong>艾里斑</strong>，第一圈暗环在 <strong>θ = 1.22 λ/D</strong>。</p>
     <p data-i18n-html="ch11.p3">两个点源相距正好这么远时，一个的峰落在另一个的第一暗环上，合起来的亮度在中间有一个浅浅的凹陷，刚好看得出是两个。这叫<strong>瑞利判据</strong>。</p>
   </div>
   <div class="wide"><figure class="lab" id="lab11">
@@ -565,7 +565,7 @@
       <li data-i18n-html="ch13.q4"><strong>口径是波长的多少倍？</strong>这决定波束多窄、像多清楚（第 11 章）。同样的口径，频率越高波束越窄；口径不够，就用阵列来凑。</li>
     </ul>
     <p class="sum" data-i18n-html="ch13.sum">一句话：电磁波的物理在 1865 年就写完了，此后的一百六十年，是在频率、带宽、功率和口径这四个量上做文章。</p>
-    <p data-i18n-html="ch13.links">相关的文章：<a href="../../../variants/claude-code/electric-fields/">电场 · 看不见的力画成图</a>、<a href="../../../variants/claude-code/magnets/">磁铁 · 铁屑显出看不见的线</a>、<a href="../../../variants/claude-code/magnetic-force/">磁场与洛伦兹力 · 力总是垂直于速度</a>和<a href="../../../variants/claude-code/electromagnetic-induction/">电磁感应 · 磁通量一变，电压就来</a>（场和四条定律的中学版本），<a href="../../../variants/claude-code/reflection-refraction/">光的反射与折射 · 拐弯的规矩</a>和<a href="../../../variants/claude-code/interference/">波的干涉 · 闹与静的图样</a>（折射和干涉），<a href="../../modern/photoelectric-effect/">光电效应 · 光是一份一份的</a>和<a href="../../../variants/claude-code/blackbody-radiation/">黑体辐射 · 热的物体为什么发光</a>（光子和热辐射），<a href="../../optics/why-the-sky-is-blue/">天为什么是蓝的</a>（散射），<a href="../../../earth/climate/why-the-planet-warms/">一点点二氧化碳 · 地球为什么会变暖</a>（红外和温室气体），<a href="../../../tech/devices/inside-a-phone/">一部手机里的十个道理</a>（定位、路径损耗和香农容量），<a href="../../../variants/claude-code/relativity/">狭义相对论 · 同时性的线倾斜了</a>（光速不变之后的事），<a href="../../../variants/claude-code/modulation/">调制与频移 · 把信号搬上高频运走</a>和<a href="../../../variants/claude-code/sampling/">采样与混叠 · 偷看得太懒，就会看错</a>（调制和采样），<a href="../../../tech/semiconductors/why-chips-are-hard/">芯片为什么越来越难做</a>（光刻），<a href="../../../tech/networks/how-much-a-wire-can-carry/">一根线到底能传多少信息</a>（香农定理和编码）。</p>
+    <p data-i18n-html="ch13.links">相关的文章：<a href="../../../variants/claude-code/electric-fields/">电场 · 看不见的力画成图</a>、<a href="../../../variants/claude-code/magnets/">磁铁 · 铁屑显出看不见的线</a>、<a href="../../../variants/claude-code/magnetic-force/">磁场与洛伦兹力 · 力总是垂直于速度</a>和<a href="../../../variants/claude-code/electromagnetic-induction/">电磁感应 · 磁通量一变，电压就来</a>（场和四条定律的中学版本），<a href="../../../variants/claude-code/reflection-refraction/">光的反射与折射 · 拐弯的规矩</a>和<a href="../../../variants/claude-code/interference/">波的干涉：加强与抵消的条件、公式和算例</a>（折射和干涉），<a href="../../modern/photoelectric-effect/">光电效应 · 光是一份一份的</a>和<a href="../../../variants/claude-code/blackbody-radiation/">黑体辐射 · 热的物体为什么发光</a>（光子和热辐射），<a href="../../optics/why-the-sky-is-blue/">天为什么是蓝的</a>（散射），<a href="../../../earth/climate/why-the-planet-warms/">一点点二氧化碳 · 地球为什么会变暖</a>（红外和温室气体），<a href="../../../tech/devices/inside-a-phone/">一部手机里的十个道理</a>（定位、路径损耗和香农容量），<a href="../../../variants/claude-code/relativity/">狭义相对论 · 同时性的线倾斜了</a>（光速不变之后的事），<a href="../../../variants/claude-code/modulation/">调制与频移 · 把信号搬上高频运走</a>和<a href="../../../variants/claude-code/sampling/">采样与混叠 · 偷看得太懒，就会看错</a>（调制和采样），<a href="../../../tech/semiconductors/why-chips-are-hard/">芯片为什么越来越难做</a>（光刻），<a href="../../../tech/networks/how-much-a-wire-can-carry/">一根线到底能传多少信息</a>（香农定理和编码）。</p>
   </div>
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
@@ -587,7 +587,7 @@
       <li data-i18n-html="site.rel.6"><a href="../../../variants/claude-code/relativity/">狭义相对论 · 同时性的线倾斜了</a></li>
       <li data-i18n-html="site.rel.7"><a href="../../../variants/claude-code/sound-waves/">声音是波 · 看见自己的声音</a></li>
       <li data-i18n-html="site.rel.8"><a href="../../../variants/claude-code/reflection-refraction/">光的反射与折射 · 拐弯的规矩</a></li>
-      <li data-i18n-html="site.rel.9"><a href="../../../variants/claude-code/interference/">波的干涉 · 闹与静的图样</a></li>
+      <li data-i18n-html="site.rel.9"><a href="../../../variants/claude-code/interference/">波的干涉：加强与抵消的条件、公式和算例</a></li>
       <li data-i18n-html="site.rel.10"><a href="../../optics/why-the-sky-is-blue/">天为什么是蓝的</a></li>
       <li data-i18n-html="site.rel.11"><a href="../../../variants/claude-code/quantum-basics/">量子基础 · 可能性先于结果</a></li>
       <li data-i18n-html="site.rel.12"><a href="../../../variants/claude-code/standing-wave/">驻波 · 原地起伏的波</a></li>

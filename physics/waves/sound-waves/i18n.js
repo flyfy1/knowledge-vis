@@ -40,7 +40,7 @@ const STR = {
     nav2: "2 拍",
     s2step: "第 2 步 · ",
     s2k: "两个声音叠在一起",
-    s2e: "这一步要回答：两列声波叠加会怎样？同一点的压强等于两列波分别产生的压强相加（叠加原理，见<a href=\"../standing-wave/#step0\">驻波</a>里的叠加）。当两个频率 f₁、f₂ 很接近时，它们一会儿同相（相加变强）、一会儿反相（相互抵消变弱），合成波的幅度按 |f₁ − f₂| 的频率忽强忽弱，这叫<strong>拍</strong>，<strong>拍频</strong> = |f₁ − f₂|。青色是合成波，橙色是它的包络（强弱的轮廓）。<strong>观察：</strong>把 f₂ 慢慢移向 f₁：忽强忽弱越来越慢，相等时消失；差大于约 15 Hz 时听起来变成粗糙的“颤音”而不是一下一下的拍（这是人耳的特性，不是公式）。调音师就是用拍来对准两根弦。这里没有播放声音，只画波形。",
+    s2e: "这一步要回答：两列声波叠加会怎样？同一点的压强等于两列波分别产生的压强相加（叠加原理，见<a href=\"../standing-wave/#step0\">驻波</a>和<a href=\"../interference/#step1\">两个波源的干涉</a>里的叠加）。当两个频率 f₁、f₂ 很接近时，它们一会儿同相（相加变强）、一会儿反相（相互抵消变弱），合成波的幅度按 |f₁ − f₂| 的频率忽强忽弱，这叫<strong>拍</strong>，<strong>拍频</strong> = |f₁ − f₂|。青色是合成波，橙色是它的包络（强弱的轮廓）。<strong>观察：</strong>把 f₂ 慢慢移向 f₁：忽强忽弱越来越慢，相等时消失；差大于约 15 Hz 时听起来变成粗糙的“颤音”而不是一下一下的拍（这是人耳的特性，不是公式）。调音师就是用拍来对准两根弦。这里没有播放声音，只画波形。",
     s2cv: "两列波的叠加：青色为合成，橙色为包络；绿线为一个拍的时长",
     faL: "声音 1 的频率 f₁（Hz）",
     fbL: "声音 2 的频率 f₂（Hz）",
@@ -117,7 +117,8 @@ const STR = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：<a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../arts/music/why-notes-sound-good-together/#ch10\">该文第 10 章</a>",
     "site.bl.2": "<a href=\"../../../earth/geo/what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../../../earth/geo/what-magnitude-means/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../earth/geo/what-magnitude-means/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.3": "<a href=\"../interference/\">波的干涉：加强与抵消的条件、公式和算例</a>：<a href=\"../interference/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -158,7 +159,7 @@ const STR = {
     nav2: "2 Beats",
     s2step: "STEP 2 · ",
     s2k: "Two sounds together",
-    s2e: "This step asks: what happens when two sound waves add? The pressure at a point is the sum of what each wave would produce (the principle of superposition, as in <a href=\"../standing-wave/#step0\">standing waves</a>). When two frequencies f₁ and f₂ are close, they are sometimes in step (adding up, louder) and sometimes out of step (cancelling, quieter), so the amplitude of the sum swells and fades at the frequency |f₁ − f₂|: this is a <strong>beat</strong>, and the <strong>beat frequency</strong> is |f₁ − f₂|. Cyan is the sum and orange its envelope (the outline of the swelling). <strong>What to do:</strong> slide f₂ toward f₁: the swelling slows down and disappears when they are equal; above a difference of about 15 Hz it sounds like a rough flutter rather than separate beats (a property of the ear, not of the formula). Piano tuners use beats to line up two strings. No sound is played here, only the waveform is drawn.",
+    s2e: "This step asks: what happens when two sound waves add? The pressure at a point is the sum of what each wave would produce (the principle of superposition, as in <a href=\"../standing-wave/#step0\">standing waves</a> and in the <a href=\"../interference/#step1\">interference of two sources</a>). When two frequencies f₁ and f₂ are close, they are sometimes in step (adding up, louder) and sometimes out of step (cancelling, quieter), so the amplitude of the sum swells and fades at the frequency |f₁ − f₂|: this is a <strong>beat</strong>, and the <strong>beat frequency</strong> is |f₁ − f₂|. Cyan is the sum and orange its envelope (the outline of the swelling). <strong>What to do:</strong> slide f₂ toward f₁: the swelling slows down and disappears when they are equal; above a difference of about 15 Hz it sounds like a rough flutter rather than separate beats (a property of the ear, not of the formula). Piano tuners use beats to line up two strings. No sound is played here, only the waveform is drawn.",
     s2cv: "Two waves added: cyan is the sum, orange the envelope; the green line is the length of one beat",
     faL: "Frequency of sound 1, f₁ (Hz)",
     fbL: "Frequency of sound 2, f₂ (Hz)",
@@ -235,7 +236,8 @@ const STR = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>: <a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../arts/music/why-notes-sound-good-together/#ch10\">its chapter 10</a>",
     "site.bl.2": "<a href=\"../../../earth/geo/what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../../../earth/geo/what-magnitude-means/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../earth/geo/what-magnitude-means/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.3": "<a href=\"../interference/\">Wave Interference: Constructive vs Destructive, with Examples</a>: <a href=\"../interference/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';

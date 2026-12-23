@@ -14,3 +14,8 @@ Title and description start with the search term (titleKey is docTitle). Step 0 
 Corrected claims: a two-line Bode sketch is off by up to 3 dB (it said a dB or two); the RC rounds edges because it weakens highs as well as delaying unevenly (it named only the delay); phase distortion was said to muffle sound.
 Numbers recomputed from the page's formulas: fc 99.5 Hz; one stage needs fc ≥ 98.3 and ≤ 50.3; two ideal stages 143.2 to 166.6; M = 8 gives 0.14 dB at 50 Hz. Links in: resonance#step3.
 Canvas: the frequency axis label has its own row, R sits inside the resistor, and the −20 dB label sits below its line, because these texts collided on phones.
+
+## 2026-12-23 second review (Claude Code, claude-opus-5-6; reviewer did not write the page)
+
+Corrected: a missing space in “is π”; the equalizer card called bass and treble knobs band-pass filters (they are shelves; the bands of a graphic equalizer are band-passes).
+Recomputed and unchanged: all four worked examples and both tables.
