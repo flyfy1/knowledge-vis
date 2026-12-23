@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>速度与 v-t 图 · 线下面的面积就是走过的路 —— 一步一交互</title>
 <link rel="stylesheet" href="style.css?v=vt1">
-<script src="i18n.js?v=20261116a"></script>
+<script src="i18n.js?v=20261223a"></script>
 <link rel="stylesheet" href="../../../page-provenance.css?v=a0991b31aabc">
   <link rel="stylesheet" href="../../../edition-compare.css">
 <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261223d">
@@ -110,7 +110,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="s2k">第 2 步 · 面积就是路</p>
     <h2 data-i18n="s2t">图下面的面积，凭什么是路程？</h2>
-    <p class="explain" data-i18n-html="s2e">这一步要回答：<strong>v-t 图下面的那块面积，凭什么等于走过的路？</strong>先看最老实的情况：速度一直不变，面积是整块长方形，一乘就对上账。再看速度均匀变大的情况：图下是个三角形，整块算得出；把它切成一条条窄长方形加起来，也能逼近同一个数——条越细，越准。</p>
+    <p class="explain" data-i18n-html="s2e">这一步要回答：<strong>v-t 图下面的那块面积，凭什么等于走过的路？</strong>先看最老实的情况：速度一直不变，面积是整块长方形，一乘就对上账。再看速度均匀变大的情况：图下是个三角形，整块算得出；把它切成一条条窄长方形加起来，也能逼近同一个数——条越细，越准。3D 打印机画短线时，速度图就只剩一个小三角，所以快不起来，见<a href="../../../engineering/making/why-3d-prints-fail/#ch7">《3D 打印是怎么打出来的，又为什么会失败》第 7 章</a>。</p>
     <div class="stage">
       <p class="stage-title" data-i18n="s2aT">先看匀速：速度一直 4 m/s，走 3 s</p>
       <canvas id="s2a-canvas" height="320"></canvas>
@@ -269,11 +269,12 @@
     <h2 data-i18n="site.bl.title">被这些页面引用</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.bl.1"><a href="../../../atlas/">知识地图 · 概念与联系</a>：→ <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.2"><a href="../../../math/calculus/derivative/">导数 · 把平均压成此刻</a>：<a href="../../../math/calculus/derivative/#step3">该课第 3 步</a> → <a href="#step1">本页第 1 步</a>；<a href="../../../math/calculus/derivative/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.3"><a href="../../../math/calculus/integral/">定积分 · 把小条加回整体</a>：<a href="../../../math/calculus/integral/#step2">该课第 2 步</a> → <a href="#step2">本页第 2 步</a>；<a href="../../../math/calculus/integral/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
-      <li data-i18n-html="site.bl.4"><a href="../mechanical-energy/">机械能守恒 · 过山车的能量账本</a>：<a href="../mechanical-energy/#step5">该课第 5 步</a> → <a href="#step3">本页第 3 步</a></li>
-      <li data-i18n-html="site.bl.5"><a href="../newton-laws/">牛顿运动定律 · F = ma 是调出来的</a>：<a href="../newton-laws/#step0">该课第 0 步</a> → <a href="#step1">本页第 1 步</a>；<a href="../newton-laws/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.6"><a href="../projectile-circular/">抛体与圆周 · 一直在掉，但总掉不到地上</a>：<a href="../projectile-circular/#step0">该课第 0 步</a> → <a href="#step3">本页第 3 步</a>；<a href="../projectile-circular/#step5">该课第 5 步</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../../engineering/making/why-3d-prints-fail/">3D 打印是怎么打出来的，又为什么会失败</a>：<a href="../../../engineering/making/why-3d-prints-fail/#ch7">该文第 7 章</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../../math/calculus/derivative/">导数 · 把平均压成此刻</a>：<a href="../../../math/calculus/derivative/#step3">该课第 3 步</a> → <a href="#step1">本页第 1 步</a>；<a href="../../../math/calculus/derivative/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../../math/calculus/integral/">定积分 · 把小条加回整体</a>：<a href="../../../math/calculus/integral/#step2">该课第 2 步</a> → <a href="#step2">本页第 2 步</a>；<a href="../../../math/calculus/integral/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../mechanical-energy/">机械能守恒 · 过山车的能量账本</a>：<a href="../mechanical-energy/#step5">该课第 5 步</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../newton-laws/">牛顿运动定律 · F = ma 是调出来的</a>：<a href="../newton-laws/#step0">该课第 0 步</a> → <a href="#step1">本页第 1 步</a>；<a href="../newton-laws/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.7"><a href="../projectile-circular/">抛体与圆周 · 一直在掉，但总掉不到地上</a>：<a href="../projectile-circular/#step0">该课第 0 步</a> → <a href="#step3">本页第 3 步</a>；<a href="../projectile-circular/#step5">该课第 5 步</a> → <a href="#step3">本页第 3 步</a></li>
     </ul>
   </div>
 </section>

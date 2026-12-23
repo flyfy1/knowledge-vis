@@ -44,6 +44,15 @@
    ]
   },
   {
+   "from": "why-3d-prints-fail",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "how-bread-rises",
    "links": [
     {

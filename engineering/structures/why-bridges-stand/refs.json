@@ -53,6 +53,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch2.limit",
+   "to": "why-3d-prints-fail",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch4.p2",
    "to": "parabola",
    "anchor": "step2"
@@ -145,6 +150,15 @@
     {
      "from": "ch6",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-3d-prints-fail",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch2"
     }
    ]
   }

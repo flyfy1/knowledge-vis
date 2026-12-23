@@ -347,11 +347,17 @@ window.ESSAY_COPY.zh = {
   "site.crumb.aria": "页面位置",
   "site.crumb.home": "首页",
   "site.crumb.cat": "工程与控制",
+  "site.crumb.sub": "动手制造",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../control/pid-control/\">反馈控制 · 先看差多少，再决定推多少</a>：<a href=\"../../control/pid-control/#step2\">该课第 2 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.2": "<a href=\"../../control/step-response/\">阶跃响应 · 阻尼比决定冲多远，固有频率决定多快</a>：<a href=\"../../control/step-response/#step3\">该课第 3 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.3": "<a href=\"../../structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../structures/why-bridges-stand/#ch2\">该文第 2 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.4": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../../../food/cooking/why-cooking-times-vary/#ch2\">该文第 2 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.5": "<a href=\"../../../physics/mechanics/velocity-vt/\">速度与 v-t 图 · 面积就是路</a>：<a href=\"../../../physics/mechanics/velocity-vt/#step2\">该课第 2 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.6": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../../../physics/waves/resonance/#step1\">该课第 1 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.7": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../../probability/stochastic/random-walks/#ch3\">该文第 3 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">原子为什么会粘在一起</a>",
-  "site.rel.2": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/taylor-series/\">泰勒级数 · 把曲线一项项贴上去</a>",
-  "site.rel.5": "<a href=\"../../structures/why-bridges-stand/\">桥为什么不塌</a>",
-  "site.rel.6": "<a href=\"../../../variants/claude-code/velocity-vt/\">速度与 v-t 图 · 面积就是路</a>"
+  "site.rel.2": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>",
+  "site.rel.3": "<a href=\"../../../variants/claude-code/taylor-series/\">泰勒级数 · 把曲线一项项贴上去</a>"
 };

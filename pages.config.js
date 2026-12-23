@@ -90,7 +90,8 @@ window.KNOWLEDGE_SUBTOPICS = {
   "engineering": [
     { id: "control", name: { zh: "控制工程", en: "Control Engineering" } },
     { id: "structures", name: { zh: "结构工程", en: "Structural Engineering" } },
-    { id: "flight", name: { zh: "飞行", en: "Flight" } }
+    { id: "flight", name: { zh: "飞行", en: "Flight" } },
+    { id: "making", name: { zh: "动手制造", en: "Making Things" } }
   ],
   "probability": [
     { id: "basics", name: { zh: "概率基础", en: "Probability Basics" } },
@@ -384,6 +385,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-projects-run-late",
   "how-online-ads-pay-a-page",
   "what-couples-arguments-predict",
+  "why-3d-prints-fail",
   "scarcity-moves"
 ];
 
@@ -2828,6 +2830,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "飞机能飞，是因为机翼不停地把空气往下推，空气也以同样大的力往上托机翼。这篇讲清“等时说”错在哪、升力从哪来、为什么会失速、没有动力能滑多远、航程由什么决定。", en: "Planes fly because their wings keep pushing air down, and the air pushes back up. What makes lift, why the equal-time story is wrong, and why planes stall." },
     tags: [{ zh: "空气动力学", en: "Aerodynamics" }, { zh: "飞行", en: "Flight" }, { zh: "流体", en: "Fluids" }, { zh: "长文", en: "Long-form Essay" }],
     category: "engineering", subtopic: "flight", stage: "senior", status: "live", path: "engineering/flight/why-planes-fly/", created: "2026-12-22"
+  },
+  {
+    slug: "why-3d-prints-fail",
+    title: { zh: "3D 打印是怎么打出来的，又为什么会失败", en: "How 3D Printing Works, and Why Prints Fail" },
+    desc: { zh: "3D 打印件为什么会翘边、拉丝、从平台上脱落、沿着层断开？从塑料受热、冷却和收缩讲起，分清哪些有测量、哪些是经验，最后给出每种毛病该先改的一件事。", en: "Why do 3D prints warp, string, come loose or split between layers? The physics of heat, shrinkage and flow, and the one thing to change first for each fault." },
+    tags: [{ zh: "3D 打印", en: "3D Printing" }, { zh: "制造", en: "Making" }, { zh: "材料", en: "Materials" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "engineering", subtopic: "making", stage: "senior", status: "live", path: "engineering/making/why-3d-prints-fail/", created: "2026-12-23"
   },
   {
     slug: "why-bridges-stand",

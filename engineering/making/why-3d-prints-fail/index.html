@@ -143,7 +143,7 @@
   @media (max-width:640px) { .cv.pair { height:560px; } .cv.strip { height:180px; } }
 </style>
 <link rel="stylesheet" href="../../../page-provenance.css">
-<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261121a">
+<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261223d">
 </head>
 <body>
 <div class="topbar">
@@ -153,12 +153,13 @@
 
 <header class="hero">
   <div class="wrap">
-    <nav class="site-nav" data-no-autolink data-i18n-aria="site.crumb.aria" aria-label="页面位置"><ol><li><a href="../../../" data-crumb="home" data-i18n="site.crumb.home">首页</a></li><li><a href="../../../?category=engineering" data-crumb="cat" data-i18n="site.crumb.cat">工程与控制</a></li></ol></nav>
+    <nav class="site-nav" data-no-autolink data-i18n-aria="site.crumb.aria" aria-label="页面位置"><ol><li><a href="../../../" data-crumb="home" data-i18n="site.crumb.home">首页</a></li><li><a href="../../../?category=engineering" data-crumb="cat" data-i18n="site.crumb.cat">工程与控制</a></li><li><a href="../../../?category=engineering&amp;subtopic=making" data-crumb="sub" data-i18n="site.crumb.sub">动手制造</a></li></ol></nav>
     <div class="kicker" data-i18n="hero.kicker">工程 · 制造 · 一篇可以动手的长文</div>
     <h1 data-i18n="hero.title">3D 打印是怎么打出来的，又为什么会失败</h1>
     <p class="sub" data-i18n-html="hero.sub">喷头把塑料一层层铺上去。<br>为什么有时翘起来，有时一掰就断，有时变成一团面条？</p>
     <p class="lead" data-i18n-html="hero.lead">常见的 3D 打印机把塑料丝熔化，画成一条条细线，再一层层叠起来。<strong>多数失败来自同一件事：塑料要够热才能粘住，可它一冷就缩。</strong>热的时间太短，层与层粘不牢；冷下来收缩，边角就翘；喷头里压着的料停不下来，就拉出丝；机器转弯太猛，表面就留下波纹。认出是哪一种，就知道先改哪一个设置。</p>
     <p class="note" data-i18n-html="hero.note">没用过打印机也能读。前十章讲原因，第 11 章讲还没解决的问题，最后一章是一张从毛病查到原因的图。文中标着<strong>有测量</strong>的，来自做过实验的论文；标着<strong>经验</strong>的，是使用者之间流传的做法，我没有找到可靠的对照实验。这篇文章是 AI 写的；模型都做了简化，我自己设定的数会在旁边说明。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-why-3d-prints-fail-20261223" data-source-revision="2bdfa0809dc640cc6e1aace1f6c94edaaf507bba" data-model="claude-opus-5-6" data-thinking="thinking unavailable"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Claude Code（claude-opus-5-6）于 2026-12-23 从零编写，中英文两版由同一个模型写成；数字逐条对照来源（部分只读到摘要，见 BRIEF.md），模型拿已发表的测量检验过。另一个没有参与写作的 Claude Code 会话（claude-opus-5-6）于同日独立审校并修改；审校者也是 AI。</span><span class="provenance-en" lang="en">Written from scratch with Claude Code (claude-opus-5-6) on 2026-12-23; the same model wrote the Chinese and English editions. Figures were checked against sources (some only as abstracts, see BRIEF.md) and the models against published measurements. Independently reviewed and corrected the same day by a separate Claude Code (claude-opus-5-6) session that took no part in the writing; the reviewer is also an AI.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-6 · 思考深度：thinking unavailable</span><span class="provenance-en" lang="en">Model: claude-opus-5-6 · Thinking: thinking unavailable</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：3D 打印机怎么把一个形状变成实物？；两层塑料是怎么粘在一起的？；3D 打印件为什么总是沿着层断？；为什么会翘边、从平台上脱落？；3D 打印为什么会拉丝？；3D 打印为什么需要支撑？；3D 打印为什么这么慢？；表面的波纹和尺寸不准从哪里来？；光固化和粉末打印有什么不同？；在家里 3D 打印安全吗？；3D 打印还有哪些没解决的问题？；打印失败，先改哪一样？。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: How does a 3D printer turn a shape into an object?; How do 3D printed layers stick together?; Why do 3D prints break along the layers?; Why do 3D prints warp or come off the bed?; What causes stringing in 3D prints?; Why do 3D prints need supports?; Why does 3D printing take so long?; What causes ringing and wrong dimensions?; How are resin and powder 3D printing different?; Is 3D printing safe at home?; What can't 3D printing do well yet?; Why did my 3D print fail, and what should I change first?.</span></p><p>claude-code-why-3d-prints-fail-20261223 · <a href="https://github.com/flyfy1/knowledge-vis/commit/2bdfa0809dc640cc6e1aace1f6c94edaaf507bba"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 2bdfa080</a></p></details>
   </div>
 </header>
 
@@ -515,14 +516,21 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../control/pid-control/">反馈控制 · 先看差多少，再决定推多少</a>：<a href="../../control/pid-control/#step2">该课第 2 步</a> → <a href="#ch2">本页第 2 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../control/step-response/">阶跃响应 · 阻尼比决定冲多远，固有频率决定多快</a>：<a href="../../control/step-response/#step3">该课第 3 步</a> → <a href="#ch8">本页第 8 章</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../structures/why-bridges-stand/">桥为什么不塌</a>：<a href="../../structures/why-bridges-stand/#ch2">该文第 2 章</a> → <a href="#ch4">本页第 4 章</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../../food/cooking/why-cooking-times-vary/">一块肉要煮多久</a>：<a href="../../../food/cooking/why-cooking-times-vary/#ch2">该文第 2 章</a> → <a href="#ch2">本页第 2 章</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../../physics/mechanics/velocity-vt/">速度与 v-t 图 · 面积就是路</a>：<a href="../../../physics/mechanics/velocity-vt/#step2">该课第 2 步</a> → <a href="#ch7">本页第 7 章</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../../../physics/waves/resonance/">共振 · 踩中节拍，小推也能荡高</a>：<a href="../../../physics/waves/resonance/#step1">该课第 1 步</a> → <a href="#ch8">本页第 8 章</a></li>
+      <li data-i18n-html="site.bl.7"><a href="../../../probability/stochastic/random-walks/">随机游走与布朗运动</a>：<a href="../../../probability/stochastic/random-walks/#ch3">该文第 3 章</a> → <a href="#ch2">本页第 2 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../../chemistry/matter/why-atoms-stick-together/">原子为什么会粘在一起</a></li>
-      <li data-i18n-html="site.rel.2"><a href="../../../probability/stochastic/random-walks/">随机游走与布朗运动</a></li>
-      <li data-i18n-html="site.rel.3"><a href="../../../variants/claude-code/materials-science/">材料科学 · 应力如何变成断裂</a></li>
-      <li data-i18n-html="site.rel.4"><a href="../../../variants/claude-code/taylor-series/">泰勒级数 · 把曲线一项项贴上去</a></li>
-      <li data-i18n-html="site.rel.5"><a href="../../structures/why-bridges-stand/">桥为什么不塌</a></li>
-      <li data-i18n-html="site.rel.6"><a href="../../../variants/claude-code/velocity-vt/">速度与 v-t 图 · 面积就是路</a></li>
+      <li data-i18n-html="site.rel.2"><a href="../../../variants/claude-code/materials-science/">材料科学 · 应力如何变成断裂</a></li>
+      <li data-i18n-html="site.rel.3"><a href="../../../variants/claude-code/taylor-series/">泰勒级数 · 把曲线一项项贴上去</a></li>
     </ul>
   </div>
 </section>
@@ -530,10 +538,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>资料（读过全文或相关部分）。</strong>层间温度与粘合：Seppala 和 Migler 2016（Additive Manufacturing 12:71）；Seppala 等 2017（Soft Matter 13:6761）；Moetazedian 等 2021（3D Printing and Additive Manufacturing，10.1089/3dp.2021.0112）。强度：Eryıldız 2021（European Mechanical Science 5(3):116）；von Windheim 等（杜克大学，PLA）；Hernandez 等 2016（ABS）。膨胀与变软温度：Matsika-Klossa 等 2024（Materials 17:4668）。翘边：Armillotta、Bellotti 和 Cavallaro 2018（Robotics and Computer-Integrated Manufacturing 50:140）；ABS 长方体的翘边测量 2021（Materials，PMC8620654）。速度与振动：Go 和 Hart 2017（arXiv 1709.05918）；Yoon、Duan 和 Okwudire 2017；Klipper 固件说明书的「压力提前量」和「共振补偿」两页。粉末：一篇尼龙粉末打印翘曲模型（arXiv 2512.19188）；综述 PMC9003333。光固化：综述 PMC7922356。安全：NIOSH 2024-103；CPSC 2020 年报告和 2024 年召回公告；美国肺脏协会；普渡大学；多伦多都会大学；Bowers 等 2022（39 种树脂，PMC9351547）。</p><p><strong>资料（只读到摘要）。</strong>平台温度与附着：Spoerk 等 2018；受潮：Lendvai 等 2024；架桥：Pricci 等 2025、He 等 2026；颗粒：Stephens 等 2013、Azimi 等 2016；问卷：Chan 等 2018；Brion 和 Pattinson 2022；Kelly 等 2019。网址和每篇读到什么程度见 BRIEF.md。</p><p><strong>模型。</strong>第 2 章：沿高度方向的一维导热，加上墙两侧散热；230 °C 下的折合时间用 Seppala 等人的 WLF 参数；检验用的是同一篇论文图 2 和图 5 上读出的数，读数误差约一成。第 4 章：弹性薄片，每次只有最上面一层收缩。第 5 章：一个时间常数的指数衰减。第 7 章：匀加速、匀速、匀减速。第 8 章：带阻尼的弹簧。没有注明来源的设定都是本文自己取的。</p><p>由 Claude Code（claude-opus-5-6）写成，中英文两版出自同一个模型。文中不推荐任何品牌。</p></div></footer>
 
-<script src="models.js?v=20261223a"></script>
-<script src="copy.zh.js?v=20261223a"></script>
-<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
-<script src="app.js?v=20261223a"></script>
-<script defer src="../../../site-nav.js?v=sn-20261121a"></script>
+<script src="models.js?v=20261223b"></script>
+<script src="copy.zh.js?v=20261223b"></script>
+<script src="copy.en.js?v=20261223b" onerror="void 0"></script>
+<script src="app.js?v=20261223b"></script>
+<script defer src="../../../site-nav.js?v=sn-20261223d"></script>
 </body>
 </html>

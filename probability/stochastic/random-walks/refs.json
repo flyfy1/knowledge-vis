@@ -58,6 +58,11 @@
    "anchor": "ch9"
   },
   {
+   "from": "ch3.limit",
+   "to": "why-3d-prints-fail",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch4.p2",
    "to": "exponents-logarithms",
    "anchor": "step2"
@@ -193,6 +198,15 @@
     {
      "from": "ch5",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-3d-prints-fail",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch3"
     }
    ]
   },

@@ -80,7 +80,7 @@ nav2: 2 Area Is Distance
 
 Step 2 · Area Is Distance {#s2k .step-kicker i18n=text}
 
-This step answers: **why does the area under a v–t graph equal the distance travelled?** Start with the honest case: speed never changes, the region is one whole rectangle, and one multiplication balances the books. Then a speed that grows steadily: the region is a triangle — computable whole, but also reachable by slicing it into thin rectangles and adding them up. The finer the slices, the closer the sum. {#s2e .explain}
+This step answers: **why does the area under a v–t graph equal the distance travelled?** Start with the honest case: speed never changes, the region is one whole rectangle, and one multiplication balances the books. Then a speed that grows steadily: the region is a triangle — computable whole, but also reachable by slicing it into thin rectangles and adding them up. The finer the slices, the closer the sum. When a 3D printer draws a short line, its speed graph is just a small triangle, which is why it cannot go fast; see [[why-3d-prints-fail#ch7|How 3D Printing Works, and Why Prints Fail, chapter 7]]. {#s2e .explain}
 
 ::: html step2-1
 s2aT: First, uniform: a steady 4 m/s for 3 s

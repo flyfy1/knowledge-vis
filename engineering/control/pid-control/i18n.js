@@ -39,7 +39,7 @@ const STRINGS = {
     s1metrics: "Kp={kp} · 稳态误差 {error} · 超调 {overshoot}% · 收敛 {settling}",
     s2t: "I：把残留误差一笔一笔记账",
     s2k: "第 2 步 · 把过去加进来",
-    s2e: "积分项不只看现在，还把过去的误差累加：<strong>u = Kp·e + Ki·∫e dt</strong>。坡度、摩擦或负载会让系统长期偏离目标；I 项会持续累积这笔账，直到误差被吃掉。账记太快会带来积分饱和：系统越过目标后，积累的“旧账”还没花完，于是慢慢摆回来。",
+    s2e: "积分项不只看现在，还把过去的误差累加：<strong>u = Kp·e + Ki·∫e dt</strong>。坡度、摩擦或负载会让系统长期偏离目标；I 项会持续累积这笔账，直到误差被吃掉。账记太快会带来积分饱和：系统越过目标后，积累的“旧账”还没花完，于是慢慢摆回来。3D 打印机稳住喷头温度，用的多半也是 PID，见<a href=\"../../making/why-3d-prints-fail/#ch2\">《3D 打印是怎么打出来的，又为什么会失败》第 2 章</a>。",
     ki: "积分增益 Ki",
     disturbanceOff: "扰动：关",
     s2hint: "先把 Ki 设为 0，再逐步增加；比较末段误差，不要只看第一秒。",
@@ -84,10 +84,11 @@ const STRINGS = {
     "site.bl.2": "<a href=\"../../../computing/software/how-kubernetes-keeps-a-cluster-running/\">Kubernetes 怎么让集群自己保持想要的样子</a>：<a href=\"../../../computing/software/how-kubernetes-keeps-a-cluster-running/#ch9\">该文第 9 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.3": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">电价是怎么定出来的</a>：<a href=\"../../../economics/markets/how-electricity-is-priced/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.4": "<a href=\"../step-response/\">阶跃响应 · 阻尼比决定冲多远，固有频率决定多快</a>：<a href=\"../step-response/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.5": "<a href=\"../../../psychology/emotion/what-stress-does/\">压力对身体和脑做了什么</a>：<a href=\"../../../psychology/emotion/what-stress-does/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.6": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.7": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.8": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.5": "<a href=\"../../making/why-3d-prints-fail/\">3D 打印是怎么打出来的，又为什么会失败</a>：<a href=\"../../making/why-3d-prints-fail/#ch2\">该文第 2 章</a>",
+    "site.bl.6": "<a href=\"../../../psychology/emotion/what-stress-does/\">压力对身体和脑做了什么</a>：<a href=\"../../../psychology/emotion/what-stress-does/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.7": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.8": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.9": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     pageTitle: "Feedback Control · Measure the gap, then choose the push",
@@ -126,7 +127,7 @@ const STRINGS = {
     s1metrics: "Kp={kp} · steady error {error} · overshoot {overshoot}% · settle {settling}",
     s2t: "I: keep an account of leftover error",
     s2k: "Step 2 · Add the past",
-    s2e: "The integral term adds past error: <strong>u = Kp·e + Ki·∫e dt</strong>. A slope, friction or load can hold the output away from target; I keeps adding that account until the error is paid off. If it records too aggressively, integral windup leaves a backlog after the output crosses the target, so it swings back slowly.",
+    s2e: "The integral term adds past error: <strong>u = Kp·e + Ki·∫e dt</strong>. A slope, friction or load can hold the output away from target; I keeps adding that account until the error is paid off. If it records too aggressively, integral windup leaves a backlog after the output crosses the target, so it swings back slowly. A 3D printer usually holds its nozzle temperature with PID too; see <a href=\"../../making/why-3d-prints-fail/#ch2\">How 3D Printing Works, and Why Prints Fail, chapter 2</a>.",
     ki: "Integral gain Ki",
     disturbanceOff: "Disturbance: off",
     s2hint: "Set Ki to 0 first, then raise it step by step. Compare the final error, not just the first second.",
@@ -171,10 +172,11 @@ const STRINGS = {
     "site.bl.2": "<a href=\"../../../computing/software/how-kubernetes-keeps-a-cluster-running/\">How Kubernetes Keeps a Cluster the Way You Declared It</a>: <a href=\"../../../computing/software/how-kubernetes-keeps-a-cluster-running/#ch9\">its chapter 9</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.3": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">How Electricity Is Priced</a>: <a href=\"../../../economics/markets/how-electricity-is-priced/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.4": "<a href=\"../step-response/\">Step Response · Damping Sets the Overshoot, Natural Frequency Sets the Speed</a>: <a href=\"../step-response/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.5": "<a href=\"../../../psychology/emotion/what-stress-does/\">What Stress Does to Your Body and Brain</a>: <a href=\"../../../psychology/emotion/what-stress-does/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.6": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.7": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.8": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: <a href=\"../../../tech/home/how-noise-cancelling-works/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.5": "<a href=\"../../making/why-3d-prints-fail/\">How 3D Printing Works, and Why Prints Fail</a>: <a href=\"../../making/why-3d-prints-fail/#ch2\">its chapter 2</a>",
+    "site.bl.6": "<a href=\"../../../psychology/emotion/what-stress-does/\">What Stress Does to Your Body and Brain</a>: <a href=\"../../../psychology/emotion/what-stress-does/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.7": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.8": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.9": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: <a href=\"../../../tech/home/how-noise-cancelling-works/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 

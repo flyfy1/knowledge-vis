@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1754 个概念 · 3064 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1761 个概念 · 3076 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2932,23 +2932,30 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 升力的两本账：压强差与向下的动量 / Two accounts of lift: pressure difference and downward momentum | ../engineering/flight/why-planes-fly/#ch2 | why-planes-fly |
 | PID 控制 · 现在、过去与趋势 / PID control · present, past and trend | ../engineering/control/pid-control/#step1 | pid-control#step1 |
 | 火箭方程与速度增量 / The rocket equation and delta-v | ../engineering/flight/how-rockets-reach-orbit/#ch2 | how-rockets-reach-orbit |
+| 切片与走线 / Slicing and the toolpath | ../engineering/making/why-3d-prints-fail/#ch1 | why-3d-prints-fail |
 | 节点平衡与桁架：每根杆是拉还是压 / Equilibrium at the joints: which truss members pull and which push | ../engineering/structures/why-bridges-stand/#ch1 | why-bridges-stand |
 | 二阶阶跃响应 · 阻尼比与固有频率 / Second-order step response · damping ratio and natural frequency | ../engineering/control/step-response/#step2 | step-response#step2 |
 | 弯矩、惯性矩与工字梁 / Bending moment, second moment of area and the I-beam | ../engineering/structures/why-bridges-stand/#ch2 | why-bridges-stand |
 | 环量与库塔条件：上表面为什么更快 / Circulation and the Kutta condition: why the top is faster | ../engineering/flight/why-planes-fly/#ch3 | why-planes-fly |
+| 层间粘合：分子链钻过界面 / Layer bonding: chains cross the boundary | ../engineering/making/why-3d-prints-fail/#ch2 | why-3d-prints-fail |
 | 火箭分级 / Rocket staging | ../engineering/flight/how-rockets-reach-orbit/#ch4 | how-rockets-reach-orbit |
 | 欧拉屈曲：细长的杆是被压弯的 / Euler buckling: slender struts bend before they crush | ../engineering/structures/why-bridges-stand/#ch3 | why-bridges-stand |
 | 重力转弯与上升损失 / Gravity turn and ascent losses | ../engineering/flight/how-rockets-reach-orbit/#ch5 | how-rockets-reach-orbit |
+| 打印件各方向强度不同 / Printed parts are weaker across layers | ../engineering/making/why-3d-prints-fail/#ch3 | why-3d-prints-fail |
 | 迎角与失速 / Angle of attack and stall | ../engineering/flight/why-planes-fly/#ch4 | why-planes-fly |
 | 拱、悬索与斜拉：只受压或只受拉的形状 / Arches, cables and cable-stays: shapes in pure compression or pure tension | ../engineering/structures/why-bridges-stand/#ch4 | why-bridges-stand |
 | 升阻比、两种阻力与滑翔比 / Lift-to-drag ratio, two kinds of drag and glide ratio | ../engineering/flight/why-planes-fly/#ch5 | why-planes-fly |
 | 喷管与比冲 / Nozzles and specific impulse | ../engineering/flight/how-rockets-reach-orbit/#ch6 | how-rockets-reach-orbit |
+| 冷却收缩与翘边 / Cooling shrinkage and warping | ../engineering/making/why-3d-prints-fail/#ch4 | why-3d-prints-fail |
 | 诱导阻力、翼尖涡与展弦比 / Induced drag, wingtip vortices and aspect ratio | ../engineering/flight/why-planes-fly/#ch6 | why-planes-fly |
+| 熔化流量上限 / Melt flow limit | ../engineering/making/why-3d-prints-fail/#ch7 | why-3d-prints-fail |
 | 再入加热与钝头 / Re-entry heating and blunt bodies | ../engineering/flight/how-rockets-reach-orbit/#ch8 | how-rockets-reach-orbit |
 | 自重与跨度极限：平方立方用在桥上 / Self-weight and the limit on span: the square–cube law applied to bridges | ../engineering/structures/why-bridges-stand/#ch5 | why-bridges-stand |
 | 火箭回收的经济账 / The economics of reusable rockets | ../engineering/flight/how-rockets-reach-orbit/#ch9 | how-rockets-reach-orbit |
 | 布雷盖航程公式 / The Breguet range equation | ../engineering/flight/why-planes-fly/#ch9 | why-planes-fly |
+| 光固化与粉末打印 / Resin and powder printing | ../engineering/making/why-3d-prints-fail/#ch9 | why-3d-prints-fail |
 | 桥的振动：阻尼、调谐质量阻尼器与负阻尼 / Bridge vibration: damping, tuned mass dampers and negative damping | ../engineering/structures/why-bridges-stand/#ch6 | why-bridges-stand |
+| 3D 打印的前沿 / Open questions in 3D printing | ../engineering/making/why-3d-prints-fail/#ch11 | why-3d-prints-fail |
 | 未来的飞机（2026） / The future of aircraft (2026) | ../engineering/flight/why-planes-fly/#ch10 | why-planes-fly |
 | 安全系数、失效概率与金属疲劳 / Safety factors, probability of failure and metal fatigue | ../engineering/structures/why-bridges-stand/#ch7 | why-bridges-stand |
 | 航天前沿（2026） / The spaceflight frontier (2026) | ../engineering/flight/how-rockets-reach-orbit/#ch10 | how-rockets-reach-orbit |
@@ -4521,7 +4528,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-383 个页面拥有 1751 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+384 个页面拥有 1758 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -7987,6 +7994,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 诱导阻力、翼尖涡与展弦比 / Induced drag, wingtip vortices and aspect ratio | `engineering/flight/why-planes-fly/#ch6` |
 | 布雷盖航程公式 / The Breguet range equation | `engineering/flight/why-planes-fly/#ch9` |
 | 未来的飞机（2026） / The future of aircraft (2026) | `engineering/flight/why-planes-fly/#ch10` |
+
+### 3D 打印是怎么打出来的，又为什么会失败 / How 3D Printing Works, and Why Prints Fail
+
+`engineering/making/why-3d-prints-fail/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 切片与走线 / Slicing and the toolpath | `engineering/making/why-3d-prints-fail/#ch1` |
+| 层间粘合：分子链钻过界面 / Layer bonding: chains cross the boundary | `engineering/making/why-3d-prints-fail/#ch2` |
+| 打印件各方向强度不同 / Printed parts are weaker across layers | `engineering/making/why-3d-prints-fail/#ch3` |
+| 冷却收缩与翘边 / Cooling shrinkage and warping | `engineering/making/why-3d-prints-fail/#ch4` |
+| 熔化流量上限 / Melt flow limit | `engineering/making/why-3d-prints-fail/#ch7` |
+| 光固化与粉末打印 / Resin and powder printing | `engineering/making/why-3d-prints-fail/#ch9` |
+| 3D 打印的前沿 / Open questions in 3D printing | `engineering/making/why-3d-prints-fail/#ch11` |
 
 ### 桥为什么不塌 / Why Bridges Stand
 

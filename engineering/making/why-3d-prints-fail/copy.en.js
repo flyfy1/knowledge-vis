@@ -347,11 +347,17 @@ window.ESSAY_COPY.en = {
   "site.crumb.aria": "Breadcrumb",
   "site.crumb.home": "Home",
   "site.crumb.cat": "Engineering & Control",
+  "site.crumb.sub": "Making Things",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../control/pid-control/\">Feedback Control · See the Error, Then Act</a>: <a href=\"../../control/pid-control/#step2\">its step 2</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.2": "<a href=\"../../control/step-response/\">Step Response · Damping Sets the Overshoot, Natural Frequency Sets the Speed</a>: <a href=\"../../control/step-response/#step3\">its step 3</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.3": "<a href=\"../../structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../structures/why-bridges-stand/#ch2\">its chapter 2</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.4": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../../../food/cooking/why-cooking-times-vary/#ch2\">its chapter 2</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.5": "<a href=\"../../../physics/mechanics/velocity-vt/\">Speed and the v–t Graph · Area Is Distance</a>: <a href=\"../../../physics/mechanics/velocity-vt/#step2\">its step 2</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.6": "<a href=\"../../../physics/waves/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>: <a href=\"../../../physics/waves/resonance/#step1\">its step 1</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.7": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../../probability/stochastic/random-walks/#ch3\">its chapter 3</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">Why Atoms Stick Together</a>",
-  "site.rel.2": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/materials-science/\">Materials Science · When Stress Becomes Fracture</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/taylor-series/\">Taylor Series · Patch the Curve Term by Term</a>",
-  "site.rel.5": "<a href=\"../../structures/why-bridges-stand/\">Why Bridges Stand</a>",
-  "site.rel.6": "<a href=\"../../../variants/claude-code/velocity-vt/\">Speed and the v–t Graph · Area Is Distance</a>"
+  "site.rel.2": "<a href=\"../../../variants/claude-code/materials-science/\">Materials Science · When Stress Becomes Fracture</a>",
+  "site.rel.3": "<a href=\"../../../variants/claude-code/taylor-series/\">Taylor Series · Patch the Curve Term by Term</a>"
 };

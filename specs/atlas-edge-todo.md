@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2540 linked page pairs · 1611 covered by an atlas edge · 14 with no concept on one side · **915 to do**.
+2558 linked page pairs · 1624 covered by an atlas edge · 14 with no concept on one side · **920 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -636,6 +636,10 @@ anchor; a link to the page top has no anchor).
 
 - `pid-control#step5` → `laplace#step4`: ? → poles
 
+## 阶跃响应 · 阻尼比决定冲多远，固有频率决定多快 / Step Response · Damping Sets the Overshoot, Natural Frequency Sets the Speed → 3D 打印是怎么打出来的，又为什么会失败 / How 3D Printing Works, and Why Prints Fail
+
+- `step-response#step3` → `why-3d-prints-fail#ch8`
+
 ## 轨道运动 · 椭圆、速度与凌日 / Orbital Motion · Ellipses, Speed & Transits → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
 
 - `kepler-orbits#step0` → `seasons-orbit#step0`: kepler-orbits → ?
@@ -850,6 +854,10 @@ anchor; a link to the page top has no anchor).
 ## 压强 / Pressure → 粒子与物态 · 热闹程度即温度 / Particles & States · Temperature Is How Wildly They Move
 
 - `pressure#step5` → `particles-states#step1`: ? → particles-states
+
+## 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way → 3D 打印是怎么打出来的，又为什么会失败 / How 3D Printing Works, and Why Prints Fail
+
+- `resonance#step1` → `why-3d-prints-fail#ch8`
 
 ## 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
 
@@ -2701,6 +2709,19 @@ anchor; a link to the page top has no anchor).
 ## 飞机为什么能飞 / How Do Planes Fly? → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
 
 - `why-planes-fly#ch11` → `why-we-choose-badly#ch6`: ? → availability-representativeness
+
+## 3D 打印是怎么打出来的，又为什么会失败 / How 3D Printing Works, and Why Prints Fail → 气体压强的微观图景 · 撞墙的账本 / The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits
+
+- `why-3d-prints-fail#ch2` → `kinetic-theory#step3`: layer-weld-interdiffusion → ?
+
+## 3D 打印是怎么打出来的，又为什么会失败 / How 3D Printing Works, and Why Prints Fail → 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way
+
+- `why-3d-prints-fail#ch8` → `resonance#step0`
+- `why-3d-prints-fail#ch8` → `resonance#step1`
+
+## 3D 打印是怎么打出来的，又为什么会失败 / How 3D Printing Works, and Why Prints Fail → 阶跃响应 · 阻尼比决定冲多远，固有频率决定多快 / Step Response · Damping Sets the Overshoot, Natural Frequency Sets the Speed
+
+- `why-3d-prints-fail#ch8` → `step-response`
 
 ## 桥为什么不塌 / Why Bridges Stand → 牛顿运动定律 · F = ma 是调出来的 / Newton’s Laws of Motion · F = ma, Tuned by Hand
 

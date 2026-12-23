@@ -3,6 +3,11 @@
  "page": "resonance",
  "refs": [
   {
+   "from": "s1e",
+   "to": "why-3d-prints-fail",
+   "anchor": "ch8"
+  },
+  {
    "from": "s3e",
    "to": "frequency-response",
    "anchor": "step5"
@@ -54,6 +59,19 @@
     },
     {
      "from": "step6",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "why-3d-prints-fail",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step0"
+    },
+    {
+     "from": "ch8",
      "to": "step1"
     }
    ]

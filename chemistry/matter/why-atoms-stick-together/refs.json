@@ -166,6 +166,15 @@
    ]
   },
   {
+   "from": "why-3d-prints-fail",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "why-bridges-stand",
    "links": [
     {

@@ -50,7 +50,7 @@ const STRINGS = {
     zetaAxis: "ζ",
     s3t: "固有频率 ωn：同一个形状，压缩或拉长时间",
     s3k: "第 3 步 · 第二个旋钮",
-    s3e: "这一步要回答：怎样让系统更快，又不改变它冲过头的比例？<strong>固有频率 ωn</strong> 是没有阻尼时系统自己来回摆的角频率（单位 rad/s），弹簧越硬、质量越小，ωn 越大。<strong>2% 调节时间 ts</strong> = 输出进入并<em>一直留在</em> 1 ± 0.02 这条带里所需的时间，越小越快。ζ 不变时，把 ωn 加倍，整条曲线沿时间轴压缩一半：超调（最高点高出稳态值的百分比）不变，峰值时间和调节时间都减半。常用估算 ts ≈ 4/(ζωn)，它来自包络 e^(−ζωn·t) 降到约 2%（e^(−4) ≈ 1.8%）的时间。",
+    s3e: "这一步要回答：怎样让系统更快，又不改变它冲过头的比例？<strong>固有频率 ωn</strong> 是没有阻尼时系统自己来回摆的角频率（单位 rad/s），弹簧越硬、质量越小，ωn 越大。<strong>2% 调节时间 ts</strong> = 输出进入并<em>一直留在</em> 1 ± 0.02 这条带里所需的时间，越小越快。ζ 不变时，把 ωn 加倍，整条曲线沿时间轴压缩一半：超调（最高点高出稳态值的百分比）不变，峰值时间和调节时间都减半。常用估算 ts ≈ 4/(ζωn)，它来自包络 e^(−ζωn·t) 降到约 2%（e^(−4) ≈ 1.8%）的时间。3D 打印机的喷头急停以后也会这样抖几下，在表面留下波纹，见<a href=\"../../making/why-3d-prints-fail/#ch8\">《3D 打印是怎么打出来的，又为什么会失败》第 8 章</a>。",
     s3hint: "观察顺序：保持 ζ 不变，把 ωn 从 1 拖到 4，旧曲线留在图上。浅绿色带是 1 ± 2%；竖线标出每条曲线进入并留在带里的时刻。估算只看包络衰减（忽略包络前的系数，也不管振荡何时恰好落进带内），所以实测可能比它短也可能比它长：在 0.1 ≤ ζ ≤ 0.95 范围内，实测约为估算的 0.70–1.25 倍（ζ ≈ 0.78 时最短）。",
     s3readout: "ωn = {w} rad/s · 2% 调节时间：实测 {ts} · 估算 4/(ζωn) = {tsF} · 超调 {po}%",
     s4t: "两个旋钮，其实是复平面上的一个点",
@@ -90,9 +90,10 @@ const STRINGS = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../economics/macro/why-recessions-happen/\">经济为什么会突然少生产一截</a>：<a href=\"../../../economics/macro/why-recessions-happen/#ch3\">该文第 3 章</a>",
     "site.bl.2": "<a href=\"../pid-control/\">反馈控制 · 先看差多少，再决定推多少</a>：<a href=\"../pid-control/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../../structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../structures/why-bridges-stand/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.5": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.3": "<a href=\"../../making/why-3d-prints-fail/\">3D 打印是怎么打出来的，又为什么会失败</a>：<a href=\"../../making/why-3d-prints-fail/#ch8\">该文第 8 章</a>",
+    "site.bl.4": "<a href=\"../../structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../structures/why-bridges-stand/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.6": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     pageTitle: "Step Response · Damping Sets the Overshoot, Natural Frequency Sets the Speed",
@@ -141,7 +142,7 @@ const STRINGS = {
     zetaAxis: "ζ",
     s3t: "Natural frequency ωn: the same shape, squeezed or stretched in time",
     s3k: "Step 3 · The second knob",
-    s3e: "This step asks: how do you make the system faster without changing how far it overshoots? The <strong>natural frequency ωn</strong> is the angular frequency at which the system would swing on its own with no damping (rad/s); a stiffer spring or a lighter mass raises it. The <strong>2% settling time ts</strong> is the time it takes the output to enter the band 1 ± 0.02 and <em>stay</em> there; smaller is faster. With ζ fixed, doubling ωn squeezes the whole curve to half its length in time: the same overshoot (how far the peak rises above the steady-state value), half the peak time and settling time. A common estimate is ts ≈ 4/(ζωn): the time for the envelope e^(−ζωn·t) to shrink to about 2% (e^(−4) ≈ 1.8%).",
+    s3e: "This step asks: how do you make the system faster without changing how far it overshoots? The <strong>natural frequency ωn</strong> is the angular frequency at which the system would swing on its own with no damping (rad/s); a stiffer spring or a lighter mass raises it. The <strong>2% settling time ts</strong> is the time it takes the output to enter the band 1 ± 0.02 and <em>stay</em> there; smaller is faster. With ζ fixed, doubling ωn squeezes the whole curve to half its length in time: the same overshoot (how far the peak rises above the steady-state value), half the peak time and settling time. A common estimate is ts ≈ 4/(ζωn): the time for the envelope e^(−ζωn·t) to shrink to about 2% (e^(−4) ≈ 1.8%). A 3D printer’s head shakes in the same way after a sharp stop and leaves ripples on the surface; see <a href=\"../../making/why-3d-prints-fail/#ch8\">How 3D Printing Works, and Why Prints Fail, chapter 8</a>.",
     s3hint: "What to do: keep ζ fixed and drag ωn from 1 to 4; previous curves stay on the chart. The pale green band is 1 ± 2%; each vertical tick marks when that curve enters the band for good. The estimate only tracks how fast the envelope decays (it drops the envelope’s leading factor and ignores exactly when the swing falls inside the band), so the measured time can be shorter or longer: for 0.1 ≤ ζ ≤ 0.95 the measured time is about 0.70–1.25 times the estimate (shortest near ζ ≈ 0.78).",
     s3readout: "ωn = {w} rad/s · 2% settling time: measured {ts} · estimate 4/(ζωn) = {tsF} · overshoot {po}%",
     s4t: "Two knobs are really one point in the complex plane",
@@ -181,9 +182,10 @@ const STRINGS = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../economics/macro/why-recessions-happen/\">Why the Economy Suddenly Produces Less</a>: <a href=\"../../../economics/macro/why-recessions-happen/#ch3\">its chapter 3</a>",
     "site.bl.2": "<a href=\"../pid-control/\">Feedback Control · See the Error, Then Act</a>: <a href=\"../pid-control/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../../structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../structures/why-bridges-stand/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.5": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.3": "<a href=\"../../making/why-3d-prints-fail/\">How 3D Printing Works, and Why Prints Fail</a>: <a href=\"../../making/why-3d-prints-fail/#ch8\">its chapter 8</a>",
+    "site.bl.4": "<a href=\"../../structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../structures/why-bridges-stand/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.6": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 

@@ -41,7 +41,7 @@ nav1: 1 Damping
 ::: html step1-1
 :::
 
-This step answers: how does the motion change once friction (damping) is added? The **damping ratio** ζ measures the damping: ζ = 0 none; ζ < 1 underdamped, the amplitude decays inside an envelope e^(−ζω₀t) (dashed); ζ = 1 critical damping, the fastest return to rest without overshooting; ζ > 1 overdamped, a slow creep back. This page uses ω₀ = 2 (same in later steps). "Successive peak ratio" in the readout is the ratio of two neighbouring peak heights on the curve. {#s1e .explain}
+This step answers: how does the motion change once friction (damping) is added? The **damping ratio** ζ measures the damping: ζ = 0 none; ζ < 1 underdamped, the amplitude decays inside an envelope e^(−ζω₀t) (dashed); ζ = 1 critical damping, the fastest return to rest without overshooting; ζ > 1 overdamped, a slow creep back. This page uses ω₀ = 2 (same in later steps). "Successive peak ratio" in the readout is the ratio of two neighbouring peak heights on the curve. The ripples beside a corner of a 3D print are a dying vibration of this kind; see [[why-3d-prints-fail#ch8|How 3D Printing Works, and Why Prints Fail, chapter 8]]. {#s1e .explain}
 
 ::: html step1-2
 s1o: Slowly raise ζ from 0 to 1.6: the envelope goes from no decay, to faster and faster decay, to no oscillation at all; compare the measured peak ratio with e^(−2πζ/√(1−ζ²)).

@@ -15,6 +15,15 @@
  ],
  "backlinks": [
   {
+   "from": "why-3d-prints-fail",
+   "links": [
+    {
+     "from": "ch4",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "the-best-under-constraints",
    "links": [
     {

@@ -1416,6 +1416,16 @@ chapters.push(
   ['要求退缩模式', 'demand withdraw pattern', COUPLE + '#ch7'],
   ['重建信任', 'how to rebuild trust', COUPLE + '#ch10'],
 );
+// why-3d-prints-fail (2026-12-23, engineering/making).
+const PRINT3D = 'engineering/making/why-3d-prints-fail/';
+chapters.push(
+  ['3D 打印切片', 'how does 3D printing work', PRINT3D + '#ch1'],
+  ['层间附着力', 'layer adhesion', PRINT3D + '#ch2'],
+  ['3D 打印各向异性', '3D prints breaking along layers', PRINT3D + '#ch3'],
+  ['3D 打印翘边', 'why do 3D prints warp', PRINT3D + '#ch4'],
+  ['最大挤出流量', 'why does 3D printing take so long', PRINT3D + '#ch7'],
+  ['光固化打印', 'resin 3D printing', PRINT3D + '#ch9'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

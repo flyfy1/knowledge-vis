@@ -50,7 +50,7 @@ const STR = {
     s2t: "图下面的面积，凭什么是路程？",
     nav2: "2 面积就是路",
     s2k: "第 2 步 · 面积就是路",
-    s2e: "这一步要回答：<strong>v-t 图下面的那块面积，凭什么等于走过的路？</strong>先看最老实的情况：速度一直不变，面积是整块长方形，一乘就对上账。再看速度均匀变大的情况：图下是个三角形，整块算得出；把它切成一条条窄长方形加起来，也能逼近同一个数——条越细，越准。",
+    s2e: "这一步要回答：<strong>v-t 图下面的那块面积，凭什么等于走过的路？</strong>先看最老实的情况：速度一直不变，面积是整块长方形，一乘就对上账。再看速度均匀变大的情况：图下是个三角形，整块算得出；把它切成一条条窄长方形加起来，也能逼近同一个数——条越细，越准。3D 打印机画短线时，速度图就只剩一个小三角，所以快不起来，见<a href=\"../../../engineering/making/why-3d-prints-fail/#ch7\">《3D 打印是怎么打出来的，又为什么会失败》第 7 章</a>。",
     s2aT: "先看匀速：速度一直 4 m/s，走 3 s",
     s2aBtn: "把这块面积算出来",
     s2bT: "再看变速：速度从 0 均匀涨到 4 m/s（用时 2 s）",
@@ -130,11 +130,12 @@ const STR = {
     "site.crumb.sub": "力学",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../atlas/\">知识地图 · 概念与联系</a>：→ <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.2": "<a href=\"../../../math/calculus/derivative/\">导数 · 把平均压成此刻</a>：<a href=\"../../../math/calculus/derivative/#step3\">该课第 3 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../math/calculus/derivative/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../../../math/calculus/integral/\">定积分 · 把小条加回整体</a>：<a href=\"../../../math/calculus/integral/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../math/calculus/integral/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../mechanical-energy/\">机械能守恒 · 过山车的能量账本</a>：<a href=\"../mechanical-energy/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.5": "<a href=\"../newton-laws/\">牛顿运动定律 · F = ma 是调出来的</a>：<a href=\"../newton-laws/#step0\">该课第 0 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../newton-laws/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.6": "<a href=\"../projectile-circular/\">抛体与圆周 · 一直在掉，但总掉不到地上</a>：<a href=\"../projectile-circular/#step0\">该课第 0 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../projectile-circular/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.2": "<a href=\"../../../engineering/making/why-3d-prints-fail/\">3D 打印是怎么打出来的，又为什么会失败</a>：<a href=\"../../../engineering/making/why-3d-prints-fail/#ch7\">该文第 7 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.3": "<a href=\"../../../math/calculus/derivative/\">导数 · 把平均压成此刻</a>：<a href=\"../../../math/calculus/derivative/#step3\">该课第 3 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../math/calculus/derivative/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.4": "<a href=\"../../../math/calculus/integral/\">定积分 · 把小条加回整体</a>：<a href=\"../../../math/calculus/integral/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../math/calculus/integral/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../mechanical-energy/\">机械能守恒 · 过山车的能量账本</a>：<a href=\"../mechanical-energy/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.6": "<a href=\"../newton-laws/\">牛顿运动定律 · F = ma 是调出来的</a>：<a href=\"../newton-laws/#step0\">该课第 0 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../newton-laws/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.7": "<a href=\"../projectile-circular/\">抛体与圆周 · 一直在掉，但总掉不到地上</a>：<a href=\"../projectile-circular/#step0\">该课第 0 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../projectile-circular/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     docTitle: "Velocity & v–t Graphs · The Area Under the Line Is the Distance — One Interaction at a Time",
@@ -178,7 +179,7 @@ const STR = {
     s2t: "Why Should the Area Under the Graph Be the Distance?",
     nav2: "2 Area Is Distance",
     s2k: "Step 2 · Area Is Distance",
-    s2e: "This step answers: <strong>why does the area under a v–t graph equal the distance travelled?</strong> Start with the honest case: speed never changes, the region is one whole rectangle, and one multiplication balances the books. Then a speed that grows steadily: the region is a triangle — computable whole, but also reachable by slicing it into thin rectangles and adding them up. The finer the slices, the closer the sum.",
+    s2e: "This step answers: <strong>why does the area under a v–t graph equal the distance travelled?</strong> Start with the honest case: speed never changes, the region is one whole rectangle, and one multiplication balances the books. Then a speed that grows steadily: the region is a triangle — computable whole, but also reachable by slicing it into thin rectangles and adding them up. The finer the slices, the closer the sum. When a 3D printer draws a short line, its speed graph is just a small triangle, which is why it cannot go fast; see <a href=\"../../../engineering/making/why-3d-prints-fail/#ch7\">How 3D Printing Works, and Why Prints Fail, chapter 7</a>.",
     s2aT: "First, uniform: a steady 4 m/s for 3 s",
     s2aBtn: "Work out this area",
     s2bT: "Then, changing speed: v grows steadily from 0 to 4 m/s (over 2 s)",
@@ -258,11 +259,12 @@ const STR = {
     "site.crumb.sub": "Mechanics",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../atlas/\">Knowledge Atlas · Concepts & Connections</a>: → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.2": "<a href=\"../../../math/calculus/derivative/\">The Derivative · Squeezing the Average into the Instant</a>: <a href=\"../../../math/calculus/derivative/#step3\">its step 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../math/calculus/derivative/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../../../math/calculus/integral/\">The Definite Integral · Adding the Strips Back Up</a>: <a href=\"../../../math/calculus/integral/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../math/calculus/integral/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../mechanical-energy/\">Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger</a>: <a href=\"../mechanical-energy/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.5": "<a href=\"../newton-laws/\">Newton’s Laws of Motion · F = ma, Tuned by Hand</a>: <a href=\"../newton-laws/#step0\">its step 0</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../newton-laws/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.6": "<a href=\"../projectile-circular/\">Projectiles & Circular Motion · Always Falling, Never Landing</a>: <a href=\"../projectile-circular/#step0\">its step 0</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../projectile-circular/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.2": "<a href=\"../../../engineering/making/why-3d-prints-fail/\">How 3D Printing Works, and Why Prints Fail</a>: <a href=\"../../../engineering/making/why-3d-prints-fail/#ch7\">its chapter 7</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.3": "<a href=\"../../../math/calculus/derivative/\">The Derivative · Squeezing the Average into the Instant</a>: <a href=\"../../../math/calculus/derivative/#step3\">its step 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../math/calculus/derivative/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.4": "<a href=\"../../../math/calculus/integral/\">The Definite Integral · Adding the Strips Back Up</a>: <a href=\"../../../math/calculus/integral/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../math/calculus/integral/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../mechanical-energy/\">Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger</a>: <a href=\"../mechanical-energy/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.6": "<a href=\"../newton-laws/\">Newton’s Laws of Motion · F = ma, Tuned by Hand</a>: <a href=\"../newton-laws/#step0\">its step 0</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../newton-laws/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.7": "<a href=\"../projectile-circular/\">Projectiles & Circular Motion · Always Falling, Never Landing</a>: <a href=\"../projectile-circular/#step0\">its step 0</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../projectile-circular/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 

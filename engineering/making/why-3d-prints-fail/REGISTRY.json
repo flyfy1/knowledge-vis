@@ -63,7 +63,7 @@
       "id": "resin-and-powder-printing",
       "anchor": "#ch9",
       "title": { "zh": "光固化与粉末打印", "en": "Resin and powder printing" },
-      "desc": { "zh": "树脂靠光照反应变硬，粉末靠激光熔化；两者都不拉丝，但都要对付变硬时的收缩。", "en": "Resin hardens under light and powder is melted by a laser; neither leaves strings, but both have to cope with shrinkage." },
+      "desc": { "zh": "树脂靠光照反应变硬，粉末靠激光熔化；两者都不用喷头，但都要对付变硬时的收缩。", "en": "Resin hardens under light and powder is melted by a laser; neither leaves strings, but both have to cope with shrinkage." },
       "aliases": { "zh": ["光固化打印", "SLA 和 FDM 的区别", "激光烧结打印"], "en": ["resin 3D printing", "SLA vs FDM", "selective laser sintering"] },
       "relatedPages": []
     },
