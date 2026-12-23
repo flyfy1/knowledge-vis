@@ -22,7 +22,7 @@ for(const [a,b,n]of O.links)assert.equal(files[a].out[O.subjects[b].id].length,n
 O.subjects.forEach((s,i)=>assert.deepEqual([s.id,s.n,s.e,s.pages],[files[i].id,files[i].nodes.length,files[i].edges.length,files[i].pages.length]));checks++;
 // Pages: live pages only; every concept with an own page points at it.
 box.window.location={};vm.runInNewContext(fs.readFileSync(path.join(atlas,'../pages.config.js'),'utf8'),box);const live=new Set(box.window.KNOWLEDGE_PAGES.map(p=>p.path));
-for(const f of files){for(const [p,zh,en,n]of f.pages){assert.ok(live.has(p)&&zh&&en,p);assert.equal(f.nodes.filter(x=>x[6]>=0&&f.pages[x[6]][0]===p).length,n,p);}for(const x of f.nodes){const src=G.nodes.find(n=>n.id===x[0]).source;if(x[6]>=0)assert.ok(src.startsWith('../'+f.pages[x[6]][0]),x[0]);else assert.ok(/^https:/.test(src),x[0]+' has no page: '+src);}}checks++;
+for(const f of files){for(const [p,zh,en,n]of f.pages){assert.ok(live.has(p)&&zh&&en,p);assert.equal(f.nodes.filter(x=>x[6]>=0&&f.pages[x[6]][0]===p).length,n,p);}for(const x of f.nodes){const src=G.nodes.find(n=>n.id===x[0]).source;assert.equal(x[6]>=0?'../'+f.pages[x[6]][0]+x[7]:x[7],src,x[0]);if(x[6]<0)assert.ok(/^https:/.test(src),x[0]+' has no page: '+src);}}checks++;
 // Direct links, paths and search cover everything.
 const M=read('map'),ids=M.ids.flatMap(r=>r.split(' '));same(ids,G.nodes.map(n=>n.id),'map ids');same(M.edges.split(' ').map(x=>ids[parseInt(x,36)]).join(),G.edges.flatMap(e=>[e.from,e.to]).join(),'map relations');
 same(read('search').map(rows=>rows.map(r=>r[0]).join(' ')),M.ids,'search ids');

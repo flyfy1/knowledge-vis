@@ -11,6 +11,7 @@ const palette=['#a9adff','#8ee5e1','#6fb0ff','#f4a85e','#e48fd0','#6fd08a','#c9e
 const edgeColors={foundation:'#9cc9ff',representation:'#d0b7ff',application:'#ffc27d',connection:'#8be4d2'};
 let lang;try{lang=localStorage.getItem('knowledge-lang');}catch{}
 if(!['zh','en'].includes(lang))lang=navigator.language.startsWith('zh')?'zh':'en';
+{const asked=new URLSearchParams(location.search).get('lang');if(['zh','en'].includes(asked))lang=asked;document.documentElement.lang=lang==='zh'?'zh-CN':'en';}
 const t=(key,values={})=>Object.entries(values).reduce((s,[k,v])=>s.replace('{'+k+'}',v),STR[lang][key]||key);
 const make=(tag,className,text)=>{const el=document.createElement(tag);if(className)el.className=className;if(text!==undefined)el.textContent=text;return el;};
 const button=(text,fn,cls)=>{const e=make('button',cls,text);e.type='button';e.addEventListener('click',fn);return e;};
@@ -29,7 +30,7 @@ async function json(url){const r=await fetch(url);if(!r.ok)throw new Error(r.sta
 const dataFile=name=>json(new URL(name+'.json?v='+O.files[name],overviewURL));
 const know=(id,zh,en,group)=>{if(!concepts.has(id))concepts.set(id,{id,title:{zh,en},group});return concepts.get(id);};
 const loadCluster=id=>once('cluster.'+id,async()=>{
-  const d=await dataFile(id),types=Object.keys(O.types),list=d.nodes.map(([key,zh,en,x,y,z,page])=>Object.assign(know(key,zh,en,id),{p:[x,y,z],page,relations:[]}));
+  const d=await dataFile(id),types=Object.keys(O.types),list=d.nodes.map(([key,zh,en,x,y,z,page,place])=>Object.assign(know(key,zh,en,id),{p:[x,y,z],page,source:page<0?place:'../'+d.pages[page][0]+place,relations:[]}));
   for(const [a,b,type]of d.edges){const e={id:list[a].id+':'+list[b].id,from:list[a].id,to:list[b].id,type:types[type]};list[a].relations.push(e);if(a!==b)list[b].relations.push(e);}
   for(const [group,rows]of Object.entries(d.out))for(const [i,other,type,starts,zh,en]of rows){know(other,zh,en,group);const from=starts?list[i].id:other,to=starts?other:list[i].id;list[i].relations.push({id:from+':'+to,from,to,type:types[type],out:group});}
   const cluster={id,list,d,color:colors[id],pages:d.pages.map(([path,zh,en,n])=>({path,title:{zh,en},n}))};clusters.set(id,cluster);return cluster;});
@@ -52,7 +53,7 @@ function shortest(from,to){
 let colors={},state=null,view=null,flat=null,labels=null,shown=null,scene=null,busy=null,failed=null,route=[],routeKey='';
 let loading3d=false,mounted=false,failure=false,rotating=false,touch=false,generation=0,turn=0,destroyed=false;
 function read(){const p=new URLSearchParams(location.search);if(['zh','en'].includes(p.get('lang')))lang=p.get('lang');return {node:p.get('node'),origin:p.get('from'),q:(p.get('q')||'').slice(0,160),group:subjects.has(p.get('group'))?p.get('group'):null,low:p.has('low')?p.get('low')==='1':lowByDevice};}
-function save(push=false,includeLang=false){const u=new URL(location.href),keepLang=includeLang||['zh','en'].includes(u.searchParams.get('lang'));u.search='';for(const [k,v]of Object.entries({lang:keepLang?lang:null,node:state.node,from:state.origin,q:state.q,group:state.group,low:state.low?'1':lowByDevice?'0':null}))if(v)u.searchParams.set(k,v);try{history[push?'pushState':'replaceState']({...history.state,galaxyScene:shown,galaxyCamera:view?.snapshot()||(history.state?.galaxyScene===shown?history.state.galaxyCamera:undefined)},'',u);}catch{}}
+function save(push=false,includeLang=false){const u=new URL(location.href),keepLang=includeLang||['zh','en'].includes(u.searchParams.get('lang')),named=!state.node||u.searchParams.has('group');u.search='';for(const [k,v]of Object.entries({lang:keepLang?lang:null,node:state.node,from:state.origin,q:state.q,group:named?state.group:null,low:state.low?'1':lowByDevice?'0':null}))if(v)u.searchParams.set(k,v);try{history[push?'pushState':'replaceState']({...history.state,galaxyScene:shown,galaxyCamera:view?.snapshot()||(history.state?.galaxyScene===shown?history.state.galaxyCamera:undefined)},'',u);}catch{}}
 function cameraSave(camera){try{history.replaceState({...history.state,galaxyScene:shown,galaxyCamera:camera},'');}catch{}}
 const name=id=>subjects.get(id)?.label[lang]||id,savedCamera=()=>history.state?.galaxyScene===shown?history.state.galaxyCamera:null;
 
@@ -99,8 +100,9 @@ function select3d(){const s=selection();labels.select(s.id);flat.setSelection(s)
 async function go(next,{push=true,focus=false,scroll=false}={}){
   const ticket=++turn;Object.assign(state,next);
   if(state.node&&!concepts.has(state.node)){ // a direct link: find the one subject that holds the concept
-    busy='';status();try{await loadMap();}catch{}if(ticket!==turn)return;
-    if(graph&&!graph.groupOf.has(state.node))state.node=null;else if(graph)state.group=graph.groupOf.get(state.node);
+    busy='';status();if(state.group)try{await loadCluster(state.group);}catch{} // the address usually names it
+    if(!concepts.has(state.node))try{await loadMap();}catch{}if(ticket!==turn)return;
+    if(concepts.has(state.node))state.group=concepts.get(state.node).group;else if(graph&&!graph.groupOf.has(state.node))state.node=null;else if(graph)state.group=graph.groupOf.get(state.node);
   }else if(state.node)state.group=concepts.get(state.node).group;
   const target=state.group;failed=null;
   if(target&&!clusters.has(target)){
@@ -158,12 +160,12 @@ function subjectDetail(target,heading){
   if(c.pages.length){const d=make('details','pages');d.dataset.key='pages';d.append(make('summary','',t('pages',{n:c.pages.length})));const list=make('ul');for(const p of [...c.pages].sort((a,b)=>a.title[lang].localeCompare(b.title[lang],lang))){const li=make('li'),a=make('a','',p.title[lang]);a.href='../'+p.path;li.append(a);list.append(li);}d.append(list);target.append(d);}
 }
 function conceptDetail(target,heading){
-  const n=concepts.get(state.node),c=clusters.get(shown),text=texts.get(n.id);$('detail-tag').textContent=t('conceptTag');
+  const n=concepts.get(state.node),text=texts.get(n.id);$('detail-tag').textContent=t('conceptTag');
   const tag=make('p','group-tag',name(n.group));tag.style.setProperty('--color',colors[n.group]);target.append(tag,heading(n.title[lang]));
   if(text)target.append(make('p','definition',text.description[lang]));
   else if(jobs.has(n.group+'.nodes'))target.append(make('p','definition notice',t('textLoading')));
   else target.append(make('p','definition notice',t('textFailed')),button(t('retry'),()=>{explain(n.id);renderDetail();}));
-  const href=text?.source||(c.pages[n.page]?'../'+c.pages[n.page].path:null);
+  const href=n.source;
   if(href){const lesson=make('a','lesson-link',t(href.startsWith('https:')?'external':'lesson'));lesson.href=href;lesson.id='lesson-link';target.append(lesson);}
   if(O.signal?.nodes.includes(n.id)){
    const entry=make('div','route-entry'),link=make('a','route-link',t('routeLink',{concept:n.title[lang]}));
@@ -191,7 +193,7 @@ function conceptDetail(target,heading){
 function reading(id,r){
   const section=make('section','relation-reading'),start=concepts.get(r.startNode);section.dataset.readingEdge=id;
   section.append(make('h4','',r.title[lang]),make('p','',r.meaning[lang]),make('p','',r.startHint[lang]));
-  if(start){const first=make('a','reading-link',t('readingStart',{concept:start.title[lang]})),source=texts.get(start.id)?.source;first.href=source||'?node='+encodeURIComponent(start.id);section.append(first);if(!source)loadText(start.group,'nodes').then(()=>{first.href=texts.get(start.id)?.source||first.href;},()=>{});}
+  if(start){const first=make('a','reading-link',t('readingStart',{concept:start.title[lang]})),source=start.source||texts.get(start.id)?.source;first.href=source||'?node='+encodeURIComponent(start.id);section.append(first);if(!source)loadText(start.group,'nodes').then(()=>{first.href=texts.get(start.id)?.source||first.href;},()=>{});}
   const experiment=make('a','reading-link',t('readingTry'));experiment.href='./?'+new URLSearchParams({trail:r.trail,node:r.tryNode,view:'list',lang}).toString()+'#motion-title';experiment.addEventListener('click',()=>save(false,true));
   const citation=make('a','reading-link',t('readingSource'));citation.href=r.source;section.append(experiment,make('p','',r.bounds[lang]),citation);return section;
 }

@@ -39,6 +39,16 @@ function stressLayout(ids, edges) {
     }
     for (let i = 0; i < n * 3; i++) p[i] += Math.max(-1, Math.min(1, f[i] - p[i] * .002));
   }
+  // No two bodies (radius 1.25) may touch, however large the subject grows.
+  for (let round = 0, moved = true; round < 300 && moved; round++) { moved = false;
+    for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) {
+      let x = p[j * 3] - p[i * 3]; const y = p[j * 3 + 1] - p[i * 3 + 1], z = p[j * 3 + 2] - p[i * 3 + 2];
+      if (x * x + y * y + z * z >= 9) continue;
+      if (x === 0 && y === 0 && z === 0) x = .01;
+      const len = Math.sqrt(x * x + y * y + z * z), s = (3.02 - len) / len / 2; moved = true;
+      p[i * 3] -= x * s; p[i * 3 + 1] -= y * s; p[i * 3 + 2] -= z * s; p[j * 3] += x * s; p[j * 3 + 1] += y * s; p[j * 3 + 2] += z * s;
+    }
+  }
   const centre = [0, 1, 2].map(k => { let s = 0; for (let i = 0; i < n; i++) s += p[i * 3 + k]; return s / (n || 1); });
   return new Map(order.map((id, i) => [id, [0, 1, 2].map(k => p[i * 3 + k] - centre[k])]));
 }
@@ -97,9 +107,10 @@ function buildGalaxy({ groups, types, nodes, edges, trails, detailHashes, pageOf
       const other = byId.get(from ? e.to : e.from);
       (out[other.group] = out[other.group] || []).push([local.get(from ? e.from : e.to), other.id, typeIndex.get(e.type), from ? 1 : 0, other.title.zh, other.title.en]);
     }
+    // nodes: [id, zh title, en title, x, y, z, page index or -1, place on that page (or the whole source link)]
     put(g.id, {
       id: g.id,
-      nodes: own.map(n => [n.id, n.title.zh, n.title.en, ...place.get(n.id).map(round), pageAt.has(pagePath(n)) ? pageAt.get(pagePath(n)) : -1]),
+      nodes: own.map(n => [n.id, n.title.zh, n.title.en, ...place.get(n.id).map(round), ...(pageAt.has(pagePath(n)) ? [pageAt.get(pagePath(n)), n.source.slice(3 + pagePath(n).length)] : [-1, n.source])]),
       edges: inside.map(e => [local.get(e.from), local.get(e.to), typeIndex.get(e.type)]),
       out,
       pages: pageList.map(([path, count]) => [path, pageOf(path).zh, pageOf(path).en, count]),
