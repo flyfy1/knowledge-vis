@@ -168,13 +168,13 @@ linkRefraction: Reflection & refraction: light at an interface →
 nav3: 04 Make your own
 :::
 
-You need air well below freezing, no wind, and something icy for the bubble to rest on. Freezing starts where the film touches ice and spreads from there. The recipe and temperatures below come from the study described in step 2; this site has not tried the steps itself. {#s3a .explain}
+You need air well below freezing, no wind, and something icy for the bubble to rest on. Freezing starts where the film touches ice and spreads from there. The recipe and temperatures below come from the study described in step 2, and the tip to chill the mixture from <a class="xlink" href="https://sciencenotes.org/make-frozen-bubbles-frost-patterns/" rel="noopener">a home guide by Science Notes</a>. This site has not tried the steps itself. {#s3a .explain}
 
 ::: html step3-1
 mk1: "<b>Mix.</b> By volume, about 79% water, 20% glycerol and 1% dish soap: for example 160 mL water, 40 mL glycerol and 2 mL dish soap. Stir gently, so that it does not foam."
 mk2: "<b>Chill it.</b> Leave the mixture in the fridge, so the bubble starts out cold."
 mk3: "<b>Wait for the cold.</b> This mixture freezes at about −6.5 °C, so the air has to be colder than that. The study used about −18 °C, which is also a usual setting for a home freezer."
-mk4: "<b>Blow slowly through a straw</b> onto packed snow or an icy plate, so that the bubble sits on the ice and stays there."
+mk4: "<b>Blow slowly through a straw</b> onto packed snow or an icy metal or plastic plate, so that the bubble sits on the ice and stays there. Blow, never suck: the mixture must not get into your mouth."
 mk5: "<b>Watch the base.</b> Ice grows up from the contact point, and loose crystals may drift over the film. A light behind the bubble makes the branches easier to see."
 :::
 
@@ -185,3 +185,11 @@ The film drains and evaporates while it cools, and wind or a dry surface can bre
 Can it freeze only halfway? {#fq2 .sub tag=h3 i18n=text}
 
 Yes. That is case B in step 2: with warm air around a cold base, the freezing front slows down and can stop partway up. {#fa2 .explain}
+
+How do I do this safely? {#fq3 .sub tag=h3 i18n=text}
+
+Do not take a warm glass or ceramic dish straight into severe cold, because sudden cooling can crack it; use metal, plastic or snow. Do not touch very cold metal with wet hands. Children need an adult with them, several layers, gloves and a hat, and regular breaks indoors. The American Academy of Pediatrics advises against playing outside when the temperature or wind chill is below −15 °F (−26 °C), when bare skin can begin to freeze within minutes (<a class="xlink" href="https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Winter-Safety.aspx" rel="noopener">winter safety tips</a>). If the mixture gets into an eye, rinse it with clean water. {#fa3 .explain}
+
+Can I make one at home if it is not that cold? {#fq4 .sub tag=h3 i18n=text}
+
+You can try the freezer. The Ontario Science Centre blows the bubble onto a small plate, puts it in the freezer and checks it every 10 to 20 minutes (<a class="xlink" href="https://www.ontariosciencecentre.ca/science-at-home/diy-science-fun/make-ice-orbs/" rel="noopener">instructions</a>). Its recipe is different too: 4 cups of water, 1 cup of dish soap and 1/3 cup of glycerin, so far more soap than in the study above. {#fa4 .explain}
