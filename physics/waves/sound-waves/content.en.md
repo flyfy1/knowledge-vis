@@ -6,7 +6,7 @@ lang: en
 back: "← Knowledge Index"
 navLabel: "Sound-wave steps"
 pageTitle: "Sound Waves"
-tagline: "The air only moves back and forth in place; what reaches you is a pattern of squeezes and stretches. How often, how far apart, how strong and what shape they are gives pitch, wavelength, loudness and timbre. This page draws the waves and plays no sound."
+tagline: "What reaches your ear is a pattern of squeezes and stretches in the air. How often, how far apart, how strong and what shape they are gives pitch, wavelength, loudness and timbre. This page draws the waves and plays no sound."
 foot: "Sound Waves · Built with Claude Code (written by claude-opus-5-5, merged and revised by claude-opus-5-6)"
 docTitle: "What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness"
 category: "Physics & Circuits"
@@ -81,29 +81,6 @@ fLabel1: "Frequency f"
 
 What to watch: drag the frequency and the cyan curve bunches up while the orange bracket marking T shrinks. When you let go, the curve you just had stays behind as a grey dashed line for comparison. Try 440 Hz — the A an orchestra tunes to (A4 on a piano), with T about 2.27 ms. {#s1hint .hint i18n=text}
 
-Which frequencies can people hear? {#bdh .sub tag=h3 i18n=text}
-
-::: html step5-3
-bd0a: "Band"
-bd0b: "Frequency"
-bd0c: "Wavelength in air"
-bd0d: "Examples"
-bd1a: "Infrasound"
-bd1b: "below 20 Hz"
-bd1c: "over 17 m"
-bd1d: "Elephant rumbles, earthquakes"
-bd2a: "Audible sound"
-bd2b: "about 20 Hz – 20,000 Hz"
-bd2c: "17 m – 1.7 cm"
-bd2d: "Speech, music"
-bd3a: "Ultrasound"
-bd3b: "above 20,000 Hz"
-bd3c: "under 1.7 cm"
-bd3d: "Bat calls, medical scans"
-:::
-
-The limits of 20 and 20,000 Hz are round figures. High notes fade with age, and most adults cannot hear up to 20,000 Hz. Medical scanners use millions of hertz; see [[how-we-see-inside-the-body|how we see inside the body]]. {#bdp .explain}
-
 ::: strings
 s1readout: "f = {f} Hz → period T = 1 ÷ {f} Hz = {T} ms; the 20 ms shown hold {n} full periods (20 ms × f). Nearest piano key: {note} ({nf} Hz)."
 :::
@@ -161,7 +138,7 @@ wl4a: "1000 Hz"
 wl4b: "34 cm"
 wl4c: "1.5 m"
 wl4d: "5.9 m"
-wl5a: "20 000 Hz"
+wl5a: "20,000 Hz"
 wl5b: "1.7 cm"
 wl5c: "7.4 cm"
 wl5d: "29.5 cm"
@@ -174,8 +151,56 @@ s2line: "{name} {lam} m"
 s2readout: "f = {f} Hz, T = {T} ms. Wavelength λ = v ÷ f: {lines}. Periods run so far: {p}. The three orange dots have moved {da}, {dw} and {ds} m. {out}"
 s2out: "In water and steel the wavelength is longer than the strip, so the orange dot runs off the edge."
 s2outSteel: "In steel the wavelength is longer than the strip, so the orange dot runs off the edge."
-s2range: "People hear roughly 20 Hz to 20,000 Hz (it varies, and high notes fade with age). In air at 20 °C that means wavelengths from {l1} m down to {l2} cm: one squeeze-and-stretch of the deepest note is as tall as a five-storey building, and of the highest less than two centimetres."
+s2range: "In air at 20 °C, 20 Hz has a wavelength of {l1} m, as tall as a five-storey building, and 20,000 Hz one of {l2} cm."
 :::
+
+Which frequencies can people hear? {#bdh .sub tag=h3 i18n=text}
+
+Find out who hears what. The scale runs from 1 Hz to 1,000,000 Hz, and each step to the right is ten times higher. The bars show the notes of a piano and what three animals hear (<a class="xlink" href="https://www.lsu.edu/vetmed/deafness/hearingrange.php" rel="noopener">Louisiana State University’s table</a>). Drag the frequency. {#bde .explain}
+
+::: html step5-4
+c9: "Frequency scale with infrasound, audible sound, ultrasound and the hearing of some animals"
+f9L: "Frequency"
+q9p: "A dog whistle sounds at 30,000 Hz. Use the figure: who can hear it?"
+q9a: "People and dogs"
+q9b: "Dogs and bats, but not people"
+q9c: "Nobody: it is ultrasound"
+q9k: "Check"
+:::
+
+::: strings
+q9ok: "Right. 30,000 Hz is above our limit of about 20,000 Hz, so for us it is ultrasound, but it lies inside the ranges of dogs and bats."
+q9no: "Set the frequency to 30,000 Hz and see which bars the line crosses."
+k9i: "infrasound"
+k9u: "audible"
+k9s: "ultrasound"
+m9p: "piano notes"
+m9e: "elephants hear"
+m9d: "dogs hear"
+m9b: "bats hear"
+r9ro: "{f} Hz: {k} for people. Wavelength in air 343 ÷ {f} = {l}."
+:::
+
+::: html step5-3
+bd0a: "Band"
+bd0b: "Frequency"
+bd0c: "Wavelength in air"
+bd0d: "Examples"
+bd1a: "Infrasound"
+bd1b: "below 20 Hz"
+bd1c: "over 17 m"
+bd1d: "Elephant rumbles, earthquakes"
+bd2a: "Audible sound"
+bd2b: "about 20 Hz – 20,000 Hz"
+bd2c: "17 m – 1.7 cm"
+bd2d: "Speech, music"
+bd3a: "Ultrasound"
+bd3b: "above 20,000 Hz"
+bd3c: "under 1.7 cm"
+bd3d: "Bat calls, medical scans"
+:::
+
+The limits of 20 and 20,000 Hz are round figures. High notes fade with age, and most adults cannot hear up to 20,000 Hz. Medical scanners use millions of hertz; see [[how-we-see-inside-the-body|how we see inside the body]]. {#bdp .explain}
 
 ## How much quieter is sound at twice the distance? {#step7 h2=s3t pre=1}
 
@@ -232,7 +257,7 @@ pAll: "All harmonics 1/n"
 pBright: "Strong upper harmonics (made-up recipe)"
 :::
 
-What to watch: click “Pure tone”, “Odd harmonics” and “All harmonics” in turn. The shape goes from smooth to nearly square to sawtooth, yet the spacing of the orange ticks never changes — it repeats just as often, so the pitch stays put and only the shape changes. Then drag harmonic 1 alone to 0: as long as harmonics 2 and 3 are still there, the repeat time is unchanged. Keep only 2, 4 and 6 and the period halves — the pitch jumps up an octave. {#s4hint .hint i18n=text}
+What to watch: click “Pure tone”, “Odd harmonics” and “All harmonics” in turn. The shape goes from smooth to nearly square to sawtooth (a clarinet’s low notes are mostly odd harmonics; a bowed violin has them all), yet the spacing of the orange ticks never changes — it repeats just as often, so the pitch stays put and only the shape changes. Then drag harmonic 1 alone to 0: as long as harmonics 2 and 3 are still there, the repeat time is unchanged. Keep only 2, 4 and 6 and the period halves — the pitch jumps up an octave. {#s4hint .hint i18n=text}
 
 ::: strings
 c4a: "Summed waveform (across: time in ms)"
@@ -250,7 +275,7 @@ nav2: "Beats"
 
 Beats {#s8k .step-kicker i18n=text}
 
-When two sound waves reach the same point, the pressure there is their sum (the principle of superposition, also at work in [[standing-wave#step0|standing waves]] and [[interference#step1|two-source interference]]). If the frequencies f₁ and f₂ are close, the waves are in step for a moment and reinforce each other, then out of step and cancel. The sound swells and fades; these are **beats**. The number of swells per second is the **beat frequency**, |f₁ − f₂|. {#s8e .explain}
+When two sound waves reach the same point, the pressure there is their sum (the principle of superposition, also at work in [[standing-wave#step0|standing waves]] and [[interference#step1|two-source interference]]). If the frequencies f₁ and f₂ are close, the waves are in step for a moment and reinforce each other, then out of step and cancel. The sound swells and fades; these are **beats**. The number of swells per second is the **beat frequency**, |f₁ − f₂|. Headphones cancel noise with the same rule: a copy that comes a little late still cancels low sounds, but not high ones; see [[how-noise-cancelling-works#ch3|How Does Noise Cancelling Work?, chapter 3]]. {#s8e .explain}
 
 ::: html step2-2
 c8t: "Pressure of the two sounds together (across: time in ms)"
@@ -260,7 +285,7 @@ faL: "First sound f₁ (Hz)"
 fbL: "Second sound f₂ (Hz)"
 :::
 
-What to watch: at 440 and 447 Hz the sound swells 7 times a second. Drag f₂ slowly toward 440: the swelling slows down and vanishes when the two are equal. Piano tuners match strings this way. More than about 15 Hz apart, the ear hears a rough flutter instead of separate swells; that is a property of the ear, and the formula still holds. {#s8hint .hint i18n=text}
+What to watch: at 440 and 447 Hz the sound swells 7 times a second. Drag f₂ slowly toward 440: the swelling slows down and vanishes when the two are equal (below about 4 Hz apart, one swell is longer than the plot). Piano tuners match strings this way. More than about 15 Hz apart, the ear hears a rough flutter instead of separate swells; that is a property of the ear, and the formula still holds. {#s8hint .hint i18n=text}
 
 ::: strings
 s8ro: "f₁ = {a} Hz, f₂ = {b} Hz: beat frequency |f₁ − f₂| = {d} Hz, one swell every {p} ms; the combined tone is at about {m} Hz."
@@ -277,7 +302,7 @@ nav4: "Echo and thunder"
 s5k: "Echo and thunder"
 :::
 
-The clap travels to the wall at the speed of sound v, bounces, and travels back — 2d in all, where d is your distance to the wall. So the echo arrives after Δt = 2d ÷ v, and turning that around, **d = v·Δt ÷ 2**. The speed of sound in air shifts a little with temperature: v ≈ 331.3 + 0.606·T (T in °C, v in m/s). The first picture shows you and the wall. In the second, across is time since the clap and up is how far the front of the sound is from you: up on the way out, down on the way back, drawing a peak. To hear the clap and its echo as two separate sounds, they usually need to be at least about 0.1 s apart (inside the grey band they blur into one). Low sounds can still be cancelled by a copy that comes a little late, and high ones cannot; see [[how-noise-cancelling-works#ch3|How Does Noise Cancelling Work?, chapter 3]]. {#s5e .explain}
+The clap travels to the wall at the speed of sound v, bounces, and travels back — 2d in all, where d is your distance to the wall. So the echo arrives after Δt = 2d ÷ v, and turning that around, **d = v·Δt ÷ 2**. The speed of sound in air shifts a little with temperature: v ≈ 331.3 + 0.606·T (T in °C, v in m/s). The first picture shows you and the wall. In the second, across is time since the clap and up is how far the front of the sound is from you: up on the way out, down on the way back, drawing a peak. To hear the clap and its echo as two separate sounds, they usually need to be at least about 0.1 s apart (inside the grey band they blur into one). {#s5e .explain}
 
 ::: html step4-2
 lg5You: "Cyan line: you"
@@ -289,7 +314,7 @@ TLabel: "Air temperature T (°C)"
 clap: "Clap once"
 :::
 
-What to watch: press “Clap once”. In the first picture the orange line runs to the wall and back while the second picture draws the peak; the peak’s right foot is the moment you hear the echo. Pull the wall in closer than about 17 m and that foot lands inside the grey band. Then change only the temperature: the speed moves by less than 10%, so the peak only gets slightly wider or narrower. The animation runs at half speed. {#s5hint .hint i18n=text}
+What to watch: press “Clap once”. In the first picture the orange line runs to the wall and back while the second picture draws the peak; the peak’s right foot is the moment you hear the echo. Pull the wall in closer than about 17 m and that foot lands inside the grey band. Then change only the temperature: the speed moves by less than 10%, so the peak only gets slightly wider or narrower. The animation runs at half speed; for a wall nearer than about 50 m it is slower still, so that you can see it. {#s5hint .hint i18n=text}
 
 ::: html step4-3
 quizPrompt: "Work it out: at 15 °C you hear the echo 0.6 s after clapping. Roughly how far away is the wall?"

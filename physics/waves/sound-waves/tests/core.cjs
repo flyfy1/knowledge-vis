@@ -161,4 +161,7 @@ for (const h of new Set(hrefs)) {
 }
 for (let i = 0; i <= 8; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
 
+for (const [f, k] of [[19, 'k9i'], [20, 'k9u'], [20000, 'k9u'], [21000, 'k9s']]) ok(M.band(f) === k, 'band ' + f);
+ok(M.HEARING.filter(([, a, b]) => 30000 >= a && 30000 <= b).map(h => h[0]).join() === 'm9d,m9b', 'only dogs and bats hear 30 kHz');
+ok(M.roundFreq(2.64) === 440, 'starts at 440 Hz');
 console.log(`PASS sound-waves core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);
