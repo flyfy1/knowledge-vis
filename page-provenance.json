@@ -2814,7 +2814,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-the-planet-warms-20261111",
       "kind": "original",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "b44f18b59e51f52ae5a0f364c034febebff53ca4",
       "scope": {
         "zh": "整篇长文从零编写：能量平衡、单层与多层大气、排放高度、二氧化碳“饱和”与对数强迫、气候反馈、敏感度区间与海洋的拖延",
         "en": "Whole essay written from scratch: energy balance, one and many atmospheric layers, emission height, CO₂ “saturation” and logarithmic forcing, climate feedbacks, the sensitivity range and the ocean’s lag"
@@ -2822,7 +2822,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-11 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "earth/climate/why-the-planet-warms/index.html",
       "originalSourceRevision": "73e5581b508fe435a27caee5bbffdcabcc0d88fb",
-      "previousSourceRevision": "73e5581b508fe435a27caee5bbffdcabcc0d88fb"
+      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b"
     },
     "why-the-sky-is-blue": {
       "developer": "Claude Code",
@@ -4158,8 +4158,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-weather-is-forecast-20261202",
       "kind": "original",
-      "sourceRevision": "73a5e1219b22ecde35940f49e4d17e308bd56bbf",
-      "previousSourceRevision": "b9db69fc76156df509e689cea43011392fc09447",
+      "sourceRevision": "b44f18b59e51f52ae5a0f364c034febebff53ca4",
+      "previousSourceRevision": "73a5e1219b22ecde35940f49e4d17e308bd56bbf",
       "scope": {
         "zh": "整篇长文从零编写：风为什么绕着低压转；冷暖空气相遇的地方；把大气切成格子往前算；今天的天气到底是什么样：把观测揉进模型；差之毫厘：可预报的期限；算五十遍：集合预报与「降水概率 70%」；台风的能量从哪来；前沿在哪（2026 年 12 月）：机器学习预报模型和传统模型",
         "en": "Whole essay written from scratch: Why wind circles a low; Where warm and cold air meet; Cutting the atmosphere into grid cells and stepping it forward; What the weather is right now: blending observations into the model; Small errors, large differences: the predictability limit; Running fifty times: ensemble forecasts and “70% chance of rain”; Where a typhoon gets its energy; Where the frontier is (December 2026): machine-learning weather models and traditional ones"
@@ -5014,8 +5014,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-causes-tides-20261223",
       "kind": "original",
-      "sourceRevision": "994212df1d755dca419970ad2cf67548d7c1d30d",
-      "previousSourceRevision": "329170ff91d7d9b299a4e660d44022c26843910f",
+      "sourceRevision": "b44f18b59e51f52ae5a0f364c034febebff53ca4",
+      "previousSourceRevision": "994212df1d755dca419970ad2cf67548d7c1d30d",
       "scope": {
         "zh": "整篇长文从零编写：潮汐是什么力引起的？不是拉力，是拉力的差；背着月亮的那一面，为什么也涨潮？；为什么一天有两次涨潮，每天还晚五十分钟？；大潮和小潮有什么区别？；海里真的有两个水包吗？；为什么有的地方一天只涨一次潮？；为什么芬迪湾潮差那么大，钱塘江会有涌潮？；潮汐表是怎么算出来的？；月亮正在远离地球吗，一天会变长吗？；前沿：潮汐能，还有哪些没弄清楚？；去海边之前，怎么读潮汐表？",
         "en": "Whole essay written from scratch: What force causes tides? Not the pull, but the difference in pull; Why is there a high tide on the side facing away from the Moon?; Why are there two high tides a day, and why 50 minutes later each day?; Spring tide vs neap tide: what is the difference?; Are there really two tidal bulges in the ocean?; Why do some places have only one high tide a day?; Why are the Bay of Fundy tides so high, and what makes a tidal bore?; How do tide tables work?; Is the Moon moving away, and are days getting longer?; Tidal energy and open questions: what is still being worked out?; How do you read a tide table before going to the beach?"
@@ -5179,7 +5179,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-ocean-currents-work-20261223",
       "kind": "original",
-      "sourceRevision": "fa5193b26c135abe7e0aa97437ccb605bf94ec22",
+      "sourceRevision": "b44f18b59e51f52ae5a0f364c034febebff53ca4",
       "previousSourceRevision": "fa5193b26c135abe7e0aa97437ccb605bf94ec22",
       "scope": {
         "zh": "整篇长文从零编写：洋流是怎么形成的？风往前推，水却往旁边走；大洋里为什么有五个大圈？；黑潮和湾流为什么又窄又急？；冷而咸的水为什么会往下沉？；海水走一圈要多久？湾流让欧洲变暖了吗？；上升流为什么能养出大渔场？；正常年份的太平洋是什么样？；厄尔尼诺是什么意思，和拉尼娜有什么区别？；北大西洋的环流会不会突然停下？；前沿：洋流和厄尔尼诺，还有哪些没弄清？；怎么看懂“今年有厄尔尼诺”的新闻？",
