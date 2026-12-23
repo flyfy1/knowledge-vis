@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1673,
-    "edges": 2933,
+    "nodes": 1680,
+    "edges": 2947,
     "trails": 14,
     "questions": 124,
-    "fragments": 342
+    "fragments": 343
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -6895,6 +6895,129 @@
         "nested-paging",
         "vm-frontier",
         "vm-checklist"
+      ]
+    },
+    {
+      "concept": "rocket-equation-delta-v",
+      "page": "momentum-collision",
+      "taughtBy": [
+        "momentum-collision"
+      ]
+    },
+    {
+      "concept": "rocket-equation-delta-v",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "rocket-equation-delta-v",
+      "page": "newton-laws",
+      "taughtBy": [
+        "newton-laws"
+      ]
+    },
+    {
+      "concept": "rocket-equation-delta-v",
+      "page": "why-planes-fly",
+      "taughtBy": [
+        "lift-momentum-pressure",
+        "circulation-kutta-condition",
+        "stall-angle-of-attack",
+        "lift-to-drag-glide-ratio",
+        "induced-drag-wingspan",
+        "breguet-range",
+        "flight-frontier"
+      ]
+    },
+    {
+      "concept": "staging-mass-ratio",
+      "page": "momentum-collision",
+      "taughtBy": [
+        "momentum-collision"
+      ]
+    },
+    {
+      "concept": "staging-mass-ratio",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "gravity-turn-ascent-losses",
+      "page": "gravity-orbits",
+      "taughtBy": [
+        "gravity-orbits"
+      ]
+    },
+    {
+      "concept": "gravity-turn-ascent-losses",
+      "page": "newton-laws",
+      "taughtBy": [
+        "newton-laws"
+      ]
+    },
+    {
+      "concept": "specific-impulse-nozzle",
+      "page": "thermodynamics",
+      "taughtBy": [
+        "first-law-thermodynamics"
+      ]
+    },
+    {
+      "concept": "specific-impulse-nozzle",
+      "page": "kinetic-theory",
+      "taughtBy": [
+        "kinetic-theory"
+      ]
+    },
+    {
+      "concept": "reentry-heating",
+      "page": "thermodynamics",
+      "taughtBy": [
+        "first-law-thermodynamics"
+      ]
+    },
+    {
+      "concept": "reentry-heating",
+      "page": "mechanical-energy",
+      "taughtBy": [
+        "mechanical-energy"
+      ]
+    },
+    {
+      "concept": "reentry-heating",
+      "page": "blackbody-radiation",
+      "taughtBy": [
+        "blackbody-radiation"
+      ]
+    },
+    {
+      "concept": "booster-reuse-economics",
+      "page": "why-some-countries-got-rich",
+      "taughtBy": [
+        "solow-steady-state-convergence",
+        "ideas-nonrival-increasing-returns",
+        "wrights-law-cost-curve",
+        "demographics-dependency-growth",
+        "institutions-growth-evidence",
+        "ai-productivity-frontier"
+      ]
+    },
+    {
+      "concept": "booster-reuse-economics",
+      "page": "inverted-pendulum",
+      "taughtBy": [
+        "feedback"
+      ]
+    },
+    {
+      "concept": "spaceflight-frontier",
+      "page": "gravity-orbits",
+      "taughtBy": [
+        "gravity-orbits"
       ]
     },
     {
@@ -19621,22 +19744,22 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3652522,
+  "sizeBytes": 3665893,
   "questionsBytes": 173006,
-  "combinedBytes": 3825528,
-  "indexBytes": 66588,
+  "combinedBytes": 3838899,
+  "indexBytes": 66846,
   "chunkBytes": {
     "math.nodes": 67039,
-    "math.edges": 205946,
+    "math.edges": 206383,
     "math.questions": 36438,
-    "waves.nodes": 80480,
-    "waves.edges": 169151,
+    "waves.nodes": 80533,
+    "waves.edges": 170385,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
-    "circuits.edges": 89941,
+    "circuits.edges": 90862,
     "circuits.questions": 12351,
-    "systems.nodes": 36301,
-    "systems.edges": 123941,
+    "systems.nodes": 41540,
+    "systems.edges": 130131,
     "systems.questions": 21577,
     "measurement.nodes": 61837,
     "measurement.edges": 217146,
@@ -19654,18 +19777,18 @@
     "computing.edges": 480606,
     "computing.questions": 2766,
     "society.nodes": 332938,
-    "society.edges": 486330,
+    "society.edges": 486790,
     "society.questions": 3743,
     "tech.nodes": 64372,
     "tech.edges": 118222,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 62934,
-    "titles.en": 73802
+    "titles.zh": 63089,
+    "titles.en": 74009
   },
   "titleBytes": {
-    "zh": 62934,
-    "en": 73802
+    "zh": 63089,
+    "en": 74009
   },
-  "upfrontBytes": 140390
+  "upfrontBytes": 140855
 }

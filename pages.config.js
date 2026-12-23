@@ -369,6 +369,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-noise-cancelling-works",
   "how-calendars-keep-time",
   "how-ocean-currents-work",
+  "how-rockets-reach-orbit",
   "scarcity-moves"
 ];
 
@@ -2781,6 +2782,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "关税的钱由进口商交给海关，最后却不一定是他出。这篇从需求弹性讲起，用可以拖动的模型讲关税负担怎么在买卖双方之间分、国家的账本上谁得谁失、比较优势为什么让双方都得利、贸易逆差为什么等于储蓄减投资，再讲汇率抵消、报复、贸易改道和出口管制，最后整理 2018 年以来关于“谁付了关税”的实证研究，截至 2026 年 11 月。九个可以动手的模型，只讲模型和证据，不替任何一方表态。", en: "A tariff is paid to customs by the importer, but that is not who ends up bearing it. Nine hands-on models, from elasticity and tariff incidence to comparative advantage, S − I = CA, exchange-rate offsets, retaliation, trade diversion and export controls, ending with the evidence on who paid the 2018–19 and 2025 US tariffs, as of November 2026. Models and evidence only; no position on any policy." },
     tags: [{ zh: "国际贸易", en: "International Trade" }, { zh: "关税", en: "Tariffs" }, { zh: "弹性", en: "Elasticity" }, { zh: "比较优势", en: "Comparative Advantage" }, { zh: "出口管制", en: "Export Controls" }, { zh: "长文", en: "Long-form Essay" }],
     category: "economics", subtopic: "trade", stage: "university", status: "live", path: "economics/trade/who-pays-a-tariff/", created: "2026-11-25"
+  },
+  {
+    slug: "how-rockets-reach-orbit",
+    title: { zh: "火箭原理：在太空怎么加速，为什么要分级", en: "How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit" },
+    desc: { zh: "火箭在太空没有空气可推，靠的是把自己带的东西往后扔。这篇从动量推出火箭方程，讲清为什么要分级、第一宇宙速度是什么、怎么回收，并用阿波罗 11 号的飞行数据检验模型。", en: "Rockets need no air to push on: they throw their own gas backwards. The rocket equation step by step, why rockets have stages, and how they reach orbit." },
+    tags: [{ zh: "火箭", en: "Rockets" }, { zh: "航天", en: "Spaceflight" }, { zh: "入轨", en: "Reaching Orbit" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "engineering", subtopic: "flight", stage: "senior", status: "live", path: "engineering/flight/how-rockets-reach-orbit/", created: "2026-12-23"
   },
   {
     slug: "why-planes-fly",

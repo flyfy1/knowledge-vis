@@ -18,6 +18,11 @@
    "anchor": "step4"
   },
   {
+   "from": "ch1.p3",
+   "to": "why-planes-fly",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch1.p4",
    "to": "combustion-triangle",
    "anchor": "step3"
@@ -31,6 +36,11 @@
    "from": "ch2.p2",
    "to": "exponents-logarithms",
    "anchor": "step5"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "why-planes-fly",
+   "anchor": "ch9"
   },
   {
    "from": "ch3.p1",
@@ -93,18 +103,68 @@
    "anchor": "ch7"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "gravity-orbits",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch3"
+    },
+    {
+     "from": "step5",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-planes-fly",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch1"
+    },
+    {
+     "from": "ch9",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "exponents-logarithms",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "newton-laws",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "inverted-pendulum",
+   "links": [
+    {
+     "from": "step6",
+     "to": "ch9"
+    }
+   ]
+  }
+ ],
  "related": [
   "momentum-collision",
-  "exponents-logarithms",
-  "newton-laws",
-  "gravity-orbits",
   "thermodynamics",
   "kinetic-theory",
   "mechanical-energy",
   "blackbody-radiation",
-  "why-some-countries-got-rich",
-  "inverted-pendulum"
+  "why-some-countries-got-rich"
  ],
  "bindings": [
   "ch1.v1",

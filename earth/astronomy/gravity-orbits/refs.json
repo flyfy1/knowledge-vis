@@ -13,9 +13,19 @@
    "anchor": "ch1"
   },
   {
+   "from": "s1e",
+   "to": "how-rockets-reach-orbit",
+   "anchor": "ch3"
+  },
+  {
    "from": "s3e",
    "to": "how-calendars-keep-time",
    "anchor": "ch8"
+  },
+  {
+   "from": "s5e",
+   "to": "how-rockets-reach-orbit",
+   "anchor": "ch7"
   }
  ],
  "backlinks": [
@@ -73,6 +83,23 @@
     {
      "from": "ch10",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-rockets-reach-orbit",
+   "links": [
+    {
+     "from": null,
+     "to": "step0"
+    },
+    {
+     "from": "ch3",
+     "to": "step1"
+    },
+    {
+     "from": "ch3",
+     "to": "step2"
     }
    ]
   },

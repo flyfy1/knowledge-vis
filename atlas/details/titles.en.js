@@ -199,20 +199,27 @@ Enzymes: biological catalysts
 Gravity and orbits
 Two accounts of lift: pressure difference and downward momentum
 PID control · present, past and trend
+The rocket equation and delta-v
 Equilibrium at the joints: which truss members pull and which push
 Second-order step response · damping ratio and natural frequency
 Bending moment, second moment of area and the I-beam
 Circulation and the Kutta condition: why the top is faster
+Rocket staging
 Euler buckling: slender struts bend before they crush
+Gravity turn and ascent losses
 Angle of attack and stall
 Arches, cables and cable-stays: shapes in pure compression or pure tension
 Lift-to-drag ratio, two kinds of drag and glide ratio
+Nozzles and specific impulse
 Induced drag, wingtip vortices and aspect ratio
+Re-entry heating and blunt bodies
 Self-weight and the limit on span: the square–cube law applied to bridges
+The economics of reusable rockets
 The Breguet range equation
 Bridge vibration: damping, tuned mass dampers and negative damping
 The future of aircraft (2026)
 Safety factors, probability of failure and metal fatigue
+The spaceflight frontier (2026)
 The bridge frontier (December 2026): record spans, health monitoring and collapse investigations
 Attention mechanism
 Backpropagation

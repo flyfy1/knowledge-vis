@@ -140,7 +140,7 @@
   .cv.bar { height:116px; } .cv.bar2 { height:172px; }
 </style>
 <link rel="stylesheet" href="../../../page-provenance.css">
-<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261121a">
+<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261223c">
 </head>
 <body>
 <div class="topbar">
@@ -150,12 +150,13 @@
 
 <header class="hero">
   <div class="wrap">
-    <nav class="site-nav" data-no-autolink data-i18n-aria="site.crumb.aria" aria-label="页面位置"><ol><li><a href="../../../" data-crumb="home" data-i18n="site.crumb.home">首页</a></li><li><a href="../../../?category=engineering" data-crumb="cat" data-i18n="site.crumb.cat">工程与控制</a></li></ol></nav>
+    <nav class="site-nav" data-no-autolink data-i18n-aria="site.crumb.aria" aria-label="页面位置"><ol><li><a href="../../../" data-crumb="home" data-i18n="site.crumb.home">首页</a></li><li><a href="../../../?category=engineering" data-crumb="cat" data-i18n="site.crumb.cat">工程与控制</a></li><li><a href="../../../?category=engineering&amp;subtopic=flight" data-crumb="sub" data-i18n="site.crumb.sub">飞行</a></li></ol></nav>
     <div class="kicker" data-i18n="hero.kicker">工程 · 飞行 · 一篇可以动手的长文</div>
     <h1 data-i18n="hero.title">火箭原理：在太空怎么加速，为什么要分级</h1>
     <p class="sub" data-i18n-html="hero.sub">太空里没有空气可推，火箭靠什么加速？<br>为什么它起飞时九成是燃料，还要一节一节扔掉自己？</p>
     <p class="lead" data-i18n-html="hero.lead"><strong>火箭靠把自己带的东西高速往后扔来加速，不需要推任何外面的东西。</strong>往后扔的气体带走一份动量，火箭就得到同样大小、方向相反的一份。麻烦在于，还没烧的燃料也得一路带着加速，所以速度每多要一点，起飞重量就要翻着倍地长。进入轨道需要大约每秒 7.8 公里的横向速度，这个数字大到一节火箭几乎做不成，于是要分级。第 1、2 章从扔东西推出火箭方程，第 3 章讲轨道为什么是速度的事而不是高度的事，第 4 章讲分级，第 5 章让你驾驶一枚按阿波罗 11 号数据搭的火箭入轨，第 6 章讲喷管和燃料，第 7 章讲怎么换到更高的轨道和去月球，第 8、9 章讲回来和重复使用，第 10 章看前沿，第 11 章教你看懂一场发射直播。</p>
     <p class="note" data-i18n-html="hero.note">这篇文章是 AI 写的，讲的是大学入门课程程度的物理，不涉及怎样制造发动机。模型里的数字由页面上的代码现场算出；哪些来自飞行报告，哪些是我自己设的，会在用到的地方写明。读之前最好知道动量守恒（<a href="../../../physics/mechanics/momentum-collision/#step2">动量与碰撞第 2 步</a>）和引力随距离减弱（<a href="../../../earth/astronomy/gravity-orbits/#step0">引力与轨道第 0 步</a>）。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-how-rockets-reach-orbit-20261223" data-source-revision="348f0038893400b64a316c7ce151b8cdcbb84c1a" data-model="claude-opus-5-6" data-thinking="thinking unavailable"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">由 Claude Code（claude-opus-5-6）写成；飞行数据、发动机参数和近期事件在 2026-12-23 打开来源核对，厂家自称的数字在正文注明。模型数字由页面代码算出并有测试钉住，上升段用阿波罗 11 号飞行评估报告检验。</span><span class="provenance-en" lang="en">Written by Claude Code (claude-opus-5-6). Flight data, engine figures and recent events were checked against opened sources on 2026-12-23; the text says which figures are a maker's own claims. Model numbers come from the page's own code and are pinned by tests, and the ascent is checked against Apollo 11's flight evaluation report.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-6 · 思考深度：thinking unavailable</span><span class="provenance-en" lang="en">Model: claude-opus-5-6 · Thinking: thinking unavailable</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：太空里没有空气，火箭推的是什么？；火箭方程是怎么推出来的？；轨道是高度的事，还是速度的事？；火箭为什么要分级？；入轨途中，速度都损失在哪里？；火箭喷管为什么是钟形的？；怎么换到更高的轨道，怎么去月球？；返回地球时，为什么会那么热？；火箭回收为什么能省钱？；现在走到哪一步了？（2026 年 12 月）；怎么看懂一场火箭发射直播？。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: How do rockets work in space with no air to push on?; What is the rocket equation, and where does it come from?; Is getting to orbit about height or speed?; Why do rockets have stages?; How does a rocket get to orbit, and what slows it down?; Why are rocket nozzles bell-shaped?; How do rockets reach higher orbits and the Moon?; Why do spacecraft get so hot on re-entry?; How do reusable rockets land, and do they save money?; Where are rockets now? (December 2026); What should you watch for in a rocket launch?.</span></p><p>claude-code-how-rockets-reach-orbit-20261223 · <a href="https://github.com/flyfy1/knowledge-vis/commit/348f0038893400b64a316c7ce151b8cdcbb84c1a"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 348f0038</a></p></details>
   </div>
 </header>
 
@@ -504,18 +505,22 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../../earth/astronomy/gravity-orbits/">万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走</a>：<a href="../../../earth/astronomy/gravity-orbits/#step1">该课第 1 步</a> → <a href="#ch3">本页第 3 章</a>；<a href="../../../earth/astronomy/gravity-orbits/#step5">该课第 5 步</a> → <a href="#ch7">本页第 7 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../why-planes-fly/">飞机为什么能飞</a>：<a href="../why-planes-fly/#ch8">该文第 8 章</a> → <a href="#ch1">本页第 1 章</a>；<a href="../why-planes-fly/#ch9">该文第 9 章</a> → <a href="#ch2">本页第 2 章</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../../math/algebra/exponents-logarithms/">指数与对数 · 翻倍与逆问</a>：<a href="../../../math/algebra/exponents-logarithms/#step5">该课第 5 步</a> → <a href="#ch2">本页第 2 章</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../../physics/mechanics/newton-laws/">牛顿运动定律 · F = ma 是调出来的</a>：<a href="../../../physics/mechanics/newton-laws/#step5">该课第 5 步</a> → <a href="#ch3">本页第 3 章</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../../signal/control/inverted-pendulum/">反馈与控制 · 双轮车为什么倒不下去</a>：<a href="../../../signal/control/inverted-pendulum/#step6">该课第 6 步</a> → <a href="#ch9">本页第 9 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/momentum-collision/">动量与碰撞 · 速度不是全部</a></li>
-      <li data-i18n-html="site.rel.2"><a href="../../../variants/claude-code/exponents-logarithms/">指数与对数 · 翻倍与逆问</a></li>
-      <li data-i18n-html="site.rel.3"><a href="../../../variants/claude-code/newton-laws/">牛顿运动定律 · F = ma 是调出来的</a></li>
-      <li data-i18n-html="site.rel.4"><a href="../../../variants/claude-code/gravity-orbits/">万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走</a></li>
-      <li data-i18n-html="site.rel.5"><a href="../../../variants/claude-code/thermodynamics/">热力学 · 一口气追踪能量</a></li>
-      <li data-i18n-html="site.rel.6"><a href="../../../variants/claude-code/kinetic-theory/">气体压强的微观图景 · 撞墙的账本</a></li>
-      <li data-i18n-html="site.rel.7"><a href="../../../variants/claude-code/mechanical-energy/">机械能守恒 · 过山车的能量账本</a></li>
-      <li data-i18n-html="site.rel.8"><a href="../../../variants/claude-code/blackbody-radiation/">黑体辐射 · 热的物体为什么发光</a></li>
-      <li data-i18n-html="site.rel.9"><a href="../../../economics/growth/why-some-countries-got-rich/">为什么有的国家富</a></li>
-      <li data-i18n-html="site.rel.10"><a href="../../../variants/claude-code/inverted-pendulum/">反馈与控制 · 双轮车为什么倒不下去</a></li>
+      <li data-i18n-html="site.rel.2"><a href="../../../variants/claude-code/thermodynamics/">热力学 · 一口气追踪能量</a></li>
+      <li data-i18n-html="site.rel.3"><a href="../../../variants/claude-code/kinetic-theory/">气体压强的微观图景 · 撞墙的账本</a></li>
+      <li data-i18n-html="site.rel.4"><a href="../../../variants/claude-code/mechanical-energy/">机械能守恒 · 过山车的能量账本</a></li>
+      <li data-i18n-html="site.rel.5"><a href="../../../variants/claude-code/blackbody-radiation/">黑体辐射 · 热的物体为什么发光</a></li>
+      <li data-i18n-html="site.rel.6"><a href="../../../economics/growth/why-some-countries-got-rich/">为什么有的国家富</a></li>
     </ul>
   </div>
 </section>
@@ -523,10 +528,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源</strong>（除注明外，均于 2026-12-23 打开核对）。阿波罗 11 号的重量、推力、流量、时间和轨迹：美国航天局马歇尔航天飞行中心《土星五号 AS-506 飞行评估报告》MPR-SAT-FE-69-9（1969），以及 SP-4029 <em>Apollo by the Numbers</em> 的上升段和返回段表格。上升损失、结构占比和比冲的一般范围：安柏瑞德航空大学开放教材 <em>Introduction to Aerospace Flight Vehicles</em>。推力、比冲和火箭方程：美国航天局格伦研究中心 <em>Beginner’s Guide to Aeronautics</em>。失重：美国航天局 <em>What Is Microgravity?</em>。F-1 和固体发动机：普渡大学推进资料页；RS-25：L3Harris 参数表（厂家数据）。钝头和激波加热：美国航天局艾姆斯研究中心 <em>There and Back Again</em>；90% 这个数：美国航天局 SP-4209 <em>The Partnership</em>（1978）第 3 章。到达月球轨道的时间：NSSDCA 1969-059A。</p><p>长征五号：中国新闻网，2019-12-27。猎鹰 9 号回收时的载荷：Spaceflight Now，2023-01-26；不回收时：SpaceX 的猎鹰 9 号页面（2024-01-01 存档）和 <em>Capabilities & Services</em> 参数表，后者注明是完全不回收的数字（厂家数据）。成本说法：Inverse 2020 年的报道，引述马斯克 2018、2020 年的言论和 ULA 的估计；朱雀三号：新华网，2026-08-19（都是厂家自称）。返回步骤：Inverse，2017。猎鹰 9 号第 37 次：Space.com，2026-08。新格伦：SatNews，2026-04-19；香港电台，2026-04-20。发射次数：Jonathan’s Space Report。长征十号乙：Scientific American，2026-07。朱雀三号：Spaceflight Now 和新华网，2026-08-19；关于倒下的报道：Venture Atlas，2026-08-24。星舰：AIAA Aerospace America 和 Aerospace Global News，2026-11；Spaceflight Now，2026-12-22。电推进：美国航天局关于离子和霍尔推力器的论文，只看到检索摘录。阿耳忒弥斯二号、三号：美国航天局。中国载人登月计划：CGTN，2026-11-01；2030 年目标：2025-10-30 神舟二十一号任务新闻发布会，澎湃新闻报道。</p><p><strong>模型。</strong>第 1 章：逐次动量守恒。第 4 章：各级相同的火箭方程。第 5 章：平面内的质点，随地球转动的 1976 年标准大气，四阶龙格—库塔积分；阻力系数、三个仰角和倾斜的起止时刻是我设的。第 6 章：一维等熵喷管，比热比 1.2，燃烧室压力 7 MPa（我设的）。第 7 章：圆轨道之间的两次瞬时点火。第 9 章：成本和载荷的代数式。</p><p>由 Claude Code（claude-opus-5-6）撰写。只为理解原理，不是工程、投资或安全建议。</p></div></footer>
 
-<script src="models.js?v=20261223a"></script>
-<script src="copy.zh.js?v=20261223a"></script>
-<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
-<script src="app.js?v=20261223a"></script>
-<script defer src="../../../site-nav.js?v=sn-20261121a"></script>
+<script src="models.js?v=20261223b"></script>
+<script src="copy.zh.js?v=20261223b"></script>
+<script src="copy.en.js?v=20261223b" onerror="void 0"></script>
+<script src="app.js?v=20261223b"></script>
+<script defer src="../../../site-nav.js?v=sn-20261223c"></script>
 </body>
 </html>

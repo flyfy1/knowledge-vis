@@ -58,7 +58,7 @@ gas: gas leaves
 go: rocket goes
 :::
 
-A common mistake is to think that the exhaust pushes against the air. If that were so, a rocket would be useless in space. In fact air only gets in the way. The pressure outside the nozzle cancels part of the thrust, so the same engine pushes harder in a vacuum (Chapter 6). It is a plane’s jet engine that needs air, because it takes in outside air and speeds it up backwards (<a href="../why-planes-fly/#ch8">Why planes fly, Chapter 8</a>).
+A common mistake is to think that the exhaust pushes against the air. If that were so, a rocket would be useless in space. In fact air only gets in the way. The pressure outside the nozzle cancels part of the thrust, so the same engine pushes harder in a vacuum (Chapter 6). It is a plane’s jet engine that needs air, because it takes in outside air and speeds it up backwards ([[why-planes-fly#ch8|Why planes fly, Chapter 8]]).
 
 How, then, does a rocket burn anything without oxygen? It brings its own. The [[combustion-triangle#step3|oxidiser that burning needs]] rides in a second tank, often as liquid oxygen. That is one reason rockets are so heavy.
 
@@ -124,7 +124,7 @@ v3: +6.24 km/s
 
 Used backwards, the equation shows its teeth. Borrow a result from later chapters: getting from the ground to low orbit takes about 9.3 km/s of delta-v. With an exhaust speed of 3.3 km/s, the mass ratio must be e to the power 9.3 ÷ 3.3, about {=ch2.r}. That makes {=ch2.p}% of the launch weight propellant. With a faster exhaust, 4.3 km/s, the ratio drops to {=ch2.rh}, and it is still {=ch2.ph}% propellant. Exhaust speed sits in the exponent, which is why raising it is worth so much.
 
-The same logarithm governs how far a plane can fly (<a href="../why-planes-fly/#ch9">Why planes fly, Chapter 9</a>), and for the same reason: it gets lighter as it burns fuel.
+The same logarithm governs how far a plane can fly ([[why-planes-fly#ch9|Why planes fly, Chapter 9]]), and for the same reason: it gets lighter as it burns fuel.
 
 The equation gives the speed gained when no outside force acts. It does not depend on how strong the thrust is or how quickly the propellant burns. Nor does it tell you whether the rocket can leave the ground. For that, thrust has to beat weight. {.take}
 

@@ -88,8 +88,8 @@
     "en": ["random assignment"]
   },
   "newton-laws": {
-    "zh": ["牛顿定律", "牛顿三大定律", "牛顿第一定律", "牛顿第三定律", "惯性定律", "作用力与反作用力"],
-    "en": ["newton's laws", "newtons laws", "laws of motion", "newton's first law", "newton's third law", "action and reaction"]
+    "zh": ["牛顿定律", "牛顿三大定律", "牛顿第一定律", "牛顿第三定律", "惯性定律", "作用力与反作用力", "失重", "超重"],
+    "en": ["newton's laws", "newtons laws", "laws of motion", "newton's first law", "newton's third law", "action and reaction", "weightlessness", "apparent weight"]
   },
   "quantum-amplitude": {
     "zh": ["量子力学", "量子力学是什么", "叠加态", "量子物理"],
@@ -104,8 +104,8 @@
     "en": ["quantum tunneling", "tunneling", "tunnelling"]
   },
   "gravity-orbits": {
-    "zh": ["重力", "引力", "卫星为什么不会掉下来", "卫星轨道"],
-    "en": ["gravity", "why don't satellites fall", "satellite orbit"]
+    "zh": ["重力", "引力", "卫星为什么不会掉下来", "卫星轨道", "轨道", "环绕速度"],
+    "en": ["gravity", "why don't satellites fall", "satellite orbit", "orbital velocity", "orbital speed"]
   },
   "sound-waves": {
     "zh": ["声音传播", "声音是怎么传播的"],

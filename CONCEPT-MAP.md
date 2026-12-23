@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1673 个概念 · 2933 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1680 个概念 · 2947 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2925,20 +2925,27 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 万有引力与轨道 / Gravity and orbits | ../earth/astronomy/gravity-orbits/#step4 | gravity-orbits#step4 |
 | 升力的两本账：压强差与向下的动量 / Two accounts of lift: pressure difference and downward momentum | ../engineering/flight/why-planes-fly/#ch2 | why-planes-fly |
 | PID 控制 · 现在、过去与趋势 / PID control · present, past and trend | ../engineering/control/pid-control/#step1 | pid-control#step1 |
+| 火箭方程与速度增量 / The rocket equation and delta-v | ../engineering/flight/how-rockets-reach-orbit/#ch2 | how-rockets-reach-orbit |
 | 节点平衡与桁架：每根杆是拉还是压 / Equilibrium at the joints: which truss members pull and which push | ../engineering/structures/why-bridges-stand/#ch1 | why-bridges-stand |
 | 二阶阶跃响应 · 阻尼比与固有频率 / Second-order step response · damping ratio and natural frequency | ../engineering/control/step-response/#step2 | step-response#step2 |
 | 弯矩、惯性矩与工字梁 / Bending moment, second moment of area and the I-beam | ../engineering/structures/why-bridges-stand/#ch2 | why-bridges-stand |
 | 环量与库塔条件：上表面为什么更快 / Circulation and the Kutta condition: why the top is faster | ../engineering/flight/why-planes-fly/#ch3 | why-planes-fly |
+| 火箭分级 / Rocket staging | ../engineering/flight/how-rockets-reach-orbit/#ch4 | how-rockets-reach-orbit |
 | 欧拉屈曲：细长的杆是被压弯的 / Euler buckling: slender struts bend before they crush | ../engineering/structures/why-bridges-stand/#ch3 | why-bridges-stand |
+| 重力转弯与上升损失 / Gravity turn and ascent losses | ../engineering/flight/how-rockets-reach-orbit/#ch5 | how-rockets-reach-orbit |
 | 迎角与失速 / Angle of attack and stall | ../engineering/flight/why-planes-fly/#ch4 | why-planes-fly |
 | 拱、悬索与斜拉：只受压或只受拉的形状 / Arches, cables and cable-stays: shapes in pure compression or pure tension | ../engineering/structures/why-bridges-stand/#ch4 | why-bridges-stand |
 | 升阻比、两种阻力与滑翔比 / Lift-to-drag ratio, two kinds of drag and glide ratio | ../engineering/flight/why-planes-fly/#ch5 | why-planes-fly |
+| 喷管与比冲 / Nozzles and specific impulse | ../engineering/flight/how-rockets-reach-orbit/#ch6 | how-rockets-reach-orbit |
 | 诱导阻力、翼尖涡与展弦比 / Induced drag, wingtip vortices and aspect ratio | ../engineering/flight/why-planes-fly/#ch6 | why-planes-fly |
+| 再入加热与钝头 / Re-entry heating and blunt bodies | ../engineering/flight/how-rockets-reach-orbit/#ch8 | how-rockets-reach-orbit |
 | 自重与跨度极限：平方立方用在桥上 / Self-weight and the limit on span: the square–cube law applied to bridges | ../engineering/structures/why-bridges-stand/#ch5 | why-bridges-stand |
+| 火箭回收的经济账 / The economics of reusable rockets | ../engineering/flight/how-rockets-reach-orbit/#ch9 | how-rockets-reach-orbit |
 | 布雷盖航程公式 / The Breguet range equation | ../engineering/flight/why-planes-fly/#ch9 | why-planes-fly |
 | 桥的振动：阻尼、调谐质量阻尼器与负阻尼 / Bridge vibration: damping, tuned mass dampers and negative damping | ../engineering/structures/why-bridges-stand/#ch6 | why-bridges-stand |
 | 未来的飞机（2026） / The future of aircraft (2026) | ../engineering/flight/why-planes-fly/#ch10 | why-planes-fly |
 | 安全系数、失效概率与金属疲劳 / Safety factors, probability of failure and metal fatigue | ../engineering/structures/why-bridges-stand/#ch7 | why-bridges-stand |
+| 航天前沿（2026） / The spaceflight frontier (2026) | ../engineering/flight/how-rockets-reach-orbit/#ch10 | how-rockets-reach-orbit |
 | 桥梁的前沿（2026 年 12 月）：最长跨度、健康监测与垮塌调查 / The bridge frontier (December 2026): record spans, health monitoring and collapse investigations | ../engineering/structures/why-bridges-stand/#ch8 | why-bridges-stand |
 | 注意力机制 / Attention mechanism | ../computing/ml/attention-mechanism/#step2 | attention-mechanism#step2 |
 | 反向传播 / Backpropagation | ../computing/ml/backpropagation/#step2 | backpropagation#step2 |
@@ -4440,7 +4447,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-371 个页面拥有 1670 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+372 个页面拥有 1677 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -7822,6 +7829,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 出口管制与卡脖子点 / Export controls and chokepoints | `economics/trade/who-pays-a-tariff/#ch7` |
 | 转嫁率与双重差分 / Measuring pass-through | `economics/trade/who-pays-a-tariff/#ch8` |
 | 关税实证前沿（2026） / Tariff evidence frontier (2026) | `economics/trade/who-pays-a-tariff/#ch9` |
+
+### 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit
+
+`engineering/flight/how-rockets-reach-orbit/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 火箭方程与速度增量 / The rocket equation and delta-v | `engineering/flight/how-rockets-reach-orbit/#ch2` |
+| 火箭分级 / Rocket staging | `engineering/flight/how-rockets-reach-orbit/#ch4` |
+| 重力转弯与上升损失 / Gravity turn and ascent losses | `engineering/flight/how-rockets-reach-orbit/#ch5` |
+| 喷管与比冲 / Nozzles and specific impulse | `engineering/flight/how-rockets-reach-orbit/#ch6` |
+| 再入加热与钝头 / Re-entry heating and blunt bodies | `engineering/flight/how-rockets-reach-orbit/#ch8` |
+| 火箭回收的经济账 / The economics of reusable rockets | `engineering/flight/how-rockets-reach-orbit/#ch9` |
+| 航天前沿（2026） / The spaceflight frontier (2026) | `engineering/flight/how-rockets-reach-orbit/#ch10` |
 
 ### 飞机为什么能飞 / How Do Planes Fly?
 

@@ -5189,6 +5189,21 @@
       "path": "earth/climate/how-ocean-currents-work/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-rockets-reach-orbit": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-rockets-reach-orbit-20261223",
+      "kind": "original",
+      "sourceRevision": "348f0038893400b64a316c7ce151b8cdcbb84c1a",
+      "previousSourceRevision": "348f0038893400b64a316c7ce151b8cdcbb84c1a",
+      "scope": {
+        "zh": "整篇长文从零编写：太空里没有空气，火箭推的是什么？；火箭方程是怎么推出来的？；轨道是高度的事，还是速度的事？；火箭为什么要分级？；入轨途中，速度都损失在哪里？；火箭喷管为什么是钟形的？；怎么换到更高的轨道，怎么去月球？；返回地球时，为什么会那么热？；火箭回收为什么能省钱？；现在走到哪一步了？（2026 年 12 月）；怎么看懂一场火箭发射直播？",
+        "en": "Whole essay written from scratch: How do rockets work in space with no air to push on?; What is the rocket equation, and where does it come from?; Is getting to orbit about height or speed?; Why do rockets have stages?; How does a rocket get to orbit, and what slows it down?; Why are rocket nozzles bell-shaped?; How do rockets reach higher orbits and the Moon?; Why do spacecraft get so hot on re-entry?; How do reusable rockets land, and do they save money?; Where are rockets now? (December 2026); What should you watch for in a rocket launch?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "engineering/flight/how-rockets-reach-orbit/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

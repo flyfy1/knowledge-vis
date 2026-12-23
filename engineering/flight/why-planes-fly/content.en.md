@@ -366,7 +366,7 @@ An engine does what a wing does, in another direction: it pushes air back and is
 
 Stand on a skateboard and throw things backwards, and you roll forwards. A slow heave of a heavy ball and a furious throw of a small stone can give the same push, but the stone tires you out far more.
 
-A jet engine takes in air, compresses it, burns fuel in it, lets the hot gas expand through a turbine and sends it out of the back. The turbine drives the compressor and the fan at the front. Thrust is the mass of air passing through each second times the speed added to it. The jet does not need anything behind it to push against; it works in very thin air too.
+A jet engine takes in air, compresses it, burns fuel in it, lets the hot gas expand through a turbine and sends it out of the back. The turbine drives the compressor and the fan at the front. Thrust is the mass of air passing through each second times the speed added to it. The jet does not need anything behind it to push against; it works in very thin air too. A rocket takes in no air at all: everything it throws back it has carried with it; see [[how-rockets-reach-orbit#ch1|How Do Rockets Work in Space?, chapter 1]].
 
 The airliner of Chapter 5 needs about {=ch5.d} kilonewtons. Using just 80 kilograms of air a second, each bit must be sped up by {=ch8.dv1} metres per second. With 400 kilograms, {=ch8.dv2} is enough. The thrust is the same, but the kinetic energy left behind in the air differs by {=ch8.waste} times. The share of the work that goes into moving the plane is the **propulsive efficiency**: {=ch8.eff1}% in the first case, {=ch8.eff2}% in the second.
 
@@ -399,7 +399,7 @@ Range is three things multiplied together: how well the engine turns fuel into w
 
 Go hiking with a pack full of water, drinking as you walk, and the pack is lighter in the afternoon. Planes work like that too. Fuel can be three- or four-tenths of a long-haul airliner’s weight at take-off, and most of it is gone at landing.
 
-The energy needed for each metre is the drag, which is weight divided by the lift-to-drag ratio. Since the weight keeps falling, adding up the whole trip gives a logarithm ([[exponents-logarithms|what a logarithm is]]). This is the **Breguet range equation**:
+The energy needed for each metre is the drag, which is weight divided by the lift-to-drag ratio. Since the weight keeps falling, adding up the whole trip gives a logarithm ([[exponents-logarithms|what a logarithm is]]; the rocket equation has the same one, see [[how-rockets-reach-orbit#ch2|How Do Rockets Work in Space?, chapter 2]]). This is the **Breguet range equation**:
 
 **Range = energy per kilogram of fuel × overall efficiency × lift-to-drag ratio ÷ g × ln(take-off weight ÷ landing weight)**
 

@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2353 linked page pairs · 1479 covered by an atlas edge · 14 with no concept on one side · **860 to do**.
+2371 linked page pairs · 1490 covered by an atlas edge · 14 with no concept on one side · **867 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -359,6 +359,10 @@ anchor; a link to the page top has no anchor).
 
 - `inverted-pendulum#step2` → `lti-systems#step2`: feedback → impulse
 - `inverted-pendulum#step6` → `lti-systems#step3`: ? → lti
+
+## 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls → 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit
+
+- `inverted-pendulum#step6` → `how-rockets-reach-orbit#ch9`: ? → booster-reuse-economics
 
 ## 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls → 拉普拉斯与 ROC · 给频率配一个寿命 / Laplace Transform & ROC · Giving Frequencies a Lifespan
 
@@ -2561,6 +2565,32 @@ anchor; a link to the page top has no anchor).
 - `who-pays-a-tariff` → `scarcity-moves#c3`: ? → comparative-advantage
 - `who-pays-a-tariff#ch4` → `scarcity-moves#c3`: ? → comparative-advantage
 - `who-pays-a-tariff#ch4` → `scarcity-moves#c1`: ? → opportunity-cost
+
+## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 飞机为什么能飞 / How Do Planes Fly?
+
+- `how-rockets-reach-orbit#ch1` → `why-planes-fly#ch8`
+- `how-rockets-reach-orbit#ch2` → `why-planes-fly#ch9`: rocket-equation-delta-v → breguet-range
+
+## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 燃烧三要素 / The Fire Triangle
+
+- `how-rockets-reach-orbit#ch1` → `combustion-triangle#step3`: ? → combustion-triangle
+
+## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 轨道运动 · 椭圆、速度与凌日 / Orbital Motion · Ellipses, Speed & Transits
+
+- `how-rockets-reach-orbit#ch7` → `kepler-orbits#step2`
+
+## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 黑体辐射 · 热的物体为什么发光 / Blackbody Radiation · Why Hot Things Glow
+
+- `how-rockets-reach-orbit#ch8` → `blackbody-radiation#step0`: reentry-heating → ?
+
+## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls
+
+- `how-rockets-reach-orbit#ch9` → `inverted-pendulum#step6`: booster-reuse-economics → ?
+
+## 飞机为什么能飞 / How Do Planes Fly? → 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit
+
+- `why-planes-fly#ch8` → `how-rockets-reach-orbit#ch1`
+- `why-planes-fly#ch9` → `how-rockets-reach-orbit#ch2`: breguet-range → rocket-equation-delta-v
 
 ## 飞机为什么能飞 / How Do Planes Fly? → 大气环流与季风 · 风从哪里来 / Atmospheric Circulation & Monsoons · Where Winds Come From
 

@@ -1308,6 +1308,16 @@ chapters.push(
   ['厄尔尼诺和拉尼娜的区别', 'El Niño vs La Niña', SEA + '#ch8'],
   ['大西洋环流崩溃', 'AMOC collapse', SEA + '#ch9'],
 );
+// how-rockets-reach-orbit (2026-12-23, engineering/flight).
+const ROCKET = 'engineering/flight/how-rockets-reach-orbit/';
+chapters.push(
+  ['火箭方程', 'rocket equation', ROCKET + '#ch2'],
+  ['火箭为什么要分级', 'why do rockets have stages', ROCKET + '#ch4'],
+  ['重力转弯', 'gravity turn', ROCKET + '#ch5'],
+  ['比冲', 'specific impulse', ROCKET + '#ch6'],
+  ['再入大气层', 'heat shield', ROCKET + '#ch8'],
+  ['火箭回收原理', 'reusable rockets', ROCKET + '#ch9'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

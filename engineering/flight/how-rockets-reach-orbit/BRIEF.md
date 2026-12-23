@@ -97,3 +97,12 @@ Changed: ch5's second stage burned 3.5 t too much, now corrected, with the start
 Not opened in review (refused automated fetches): Space.com on the 37th flight (search extracts from AIAA and Spaceflight Now agree), the ERAU textbook, NASA papers on electric thrusters (extracts only). The peak air load of 35.2 kPa was garbled in the OCR but follows from the report's nominal 724.7 plus its difference 10.5 lbf/ft².
 Ch10 needs a fresh look if registration slips past January 2027: reflights of Long March 10B, Zhuque-3 and Starship were all planned soon.
 Verified-By: Claude Code (claude-opus-5-6), independent reviewer; facts, models, zh/en text, browser at 1280/390/320, canvas sweep
+
+## Status 2026-12-23 (registrar)
+
+Registered as engineering/flight, stage senior. All 14 proposed edges added after checking each against its chapter; `wrights-law-cost-curve` is a connection, because
+ch9 names volume as a second, separate saving. The plain links in ch1 and ch2 are [[why-planes-fly#ch8]] and [[why-planes-fly#ch9]] now, and why-planes-fly is a related page.
+page.json status is live and the matching model check changed with it. The tag 轨道 / Orbits is 入轨 / Reaching Orbit, so that a search for 轨道 reaches the orbit lessons.
+Search names added: 火箭, "rocket", "how do rockets work"; 失重 and "weightlessness" on newton-laws; "orbital velocity" on gravity-orbits.
+Back-links added on gravity-orbits (steps 1 and 5), momentum-collision (step 1), exponents-logarithms (step 5), why-planes-fly (ch8, ch9), inverted-pendulum (step 6)
+and newton-laws (step 5).
