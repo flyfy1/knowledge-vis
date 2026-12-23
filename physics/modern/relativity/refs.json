@@ -48,6 +48,15 @@
    ]
   },
   {
+   "from": "magnetic-force",
+   "links": [
+    {
+     "from": "step5",
+     "to": "step5"
+    }
+   ]
+  },
+  {
    "from": "what-travels-through-empty-space",
    "links": [
     {
@@ -83,11 +92,29 @@
    ]
   },
   {
+   "from": "doppler-effect",
+   "links": [
+    {
+     "from": "step9",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "inside-a-phone",
    "links": [
     {
      "from": null,
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-gps-finds-you",
+   "links": [
+    {
+     "from": "ch7",
+     "to": null
     }
    ]
   }

@@ -112,7 +112,7 @@ The smaller the sample, the more its average swings around. So the top and botto
 
 In the late 1990s the United States saw a movement to break large schools into smaller ones, and organisations including the Gates Foundation put large sums into it. One reason often cited was that small schools were especially common among the best-performing schools. {#c2.p1}
 
-The statistician Howard Wainer and colleagues examined fifth-grade test scores from 1,662 schools in Pennsylvania. Of the top 50 schools, 6 belonged to the smallest 3%, four times what chance would predict. They also looked at the bottom 50: 9 of them were among the state’s 50 smallest schools. Small schools were over-represented at both ends. {#c2.p2}
+The statistician Howard Wainer and colleagues examined fifth-grade test scores from 1,662 schools in Pennsylvania. Of the top 50 schools, 6 belonged to the smallest 3%, four times what chance would predict. They also looked at the bottom 50: 9 of them were among the state’s 50 smallest schools. Small schools were over-represented at both ends. Naming the “bottom tenth” of a team of ten goes wrong for the same reason; see <a href="../../../society/work/why-performance-ratings-go-wrong/#ch6">Why Performance Reviews Go Wrong, chapter 6</a>. {#c2.p2}
 :::
 
 ::: prose c2-2
@@ -190,7 +190,7 @@ In the first run you see when you open the page, the threshold is set at 80% of 
 
 This is called **survivorship bias**. Drag the threshold to 0, and no fund is closed, so the brochure figure equals the true average. The higher the threshold, the more failures get deleted and the better the brochure looks. {#c3.a2}
 
-How can you tell? Ask: how many started? Stories of successful start-ups, the secrets of long-lived people and “our most successful alumni” are all told by survivors, and so is a list of only the famous dynasties (see <a href="../../../history/states/why-dynasties-cycle/#ch1">Why Did Chinese Dynasties Rise and Fall?, chapter 1</a>). You need to see the ones that did not come back to know what the ones that did actually show. Ancient cemeteries set the same trap; see <a href="../../../history/economy/why-farming-began/#ch7">The Neolithic Revolution, chapter 7</a>. {#c3.a3}
+How can you tell? Ask: how many started? Stories of successful start-ups, the secrets of long-lived people and “our most successful alumni” are all told by survivors, and so is a list of only the famous dynasties (see <a href="../../../history/states/why-dynasties-cycle/#ch1">Why Did Chinese Dynasties Rise and Fall?, chapter 1</a>). You need to see the ones that did not come back to know what the ones that did actually show. Ancient cemeteries set the same trap; see <a href="../../../history/economy/why-farming-began/#ch7">The Neolithic Revolution, chapter 7</a>. Lists of what viral hits have in common fall into it too; see [[why-some-things-go-viral#ch11|Why Do Some Things Go Viral?, chapter 11]]. {#c3.a3}
 
 The funds in the model have no skill at all, whereas real fund managers vary in ability. Survivorship bias does not deny that difference; it makes you see the difference as bigger than it is. This chapter is about where numbers come from, not investment advice. {#c3.limit .limit}
 :::
@@ -215,7 +215,7 @@ Run enough tests and a “significant” result that is pure coincidence will tu
 
 xkcd comic No. 882: someone claims that jelly beans cause acne. Scientists test it and find no link. What about one particular colour? They test twenty colours one by one, and the green group comes out at p < 0.05. Next day’s headline: “Green jelly beans linked to acne!” {#c4.p1}
 
-p < 0.05 means: if the thing had no effect at all, the chance of getting a result this extreme by coincidence is under 5%. For one test, 5% seems small. For twenty independent tests, the chance that at least one comes out “significant” is 1 − 0.95²⁰, about 64%. Measuring many lines on a temple until a “golden ratio” turns up works the same way; see <a href="../../../math/arithmetic/is-the-golden-ratio-real/#ch8">Golden Ratio and Fibonacci Sequence in Nature, chapter 8</a>. {#c4.p2}
+p < 0.05 means: if the thing had no effect at all, the chance of getting a result this extreme by coincidence is under 5%. For one test, 5% seems small. For twenty independent tests, the chance that at least one comes out “significant” is 1 − 0.95²⁰, about 64%. Measuring many lines on a temple until a “golden ratio” turns up works the same way; see <a href="../../../math/arithmetic/is-the-golden-ratio-real/#ch8">Golden Ratio and Fibonacci Sequence in Nature, chapter 8</a>. Searching a million places in the DNA for links with a trait has to deal with this first; see <a href="../../../biology/cells/how-genes-become-traits/#ch6">How Genes Become Traits, chapter 6</a>. {#c4.p2}
 :::
 
 ::: prose c4-2
@@ -537,7 +537,7 @@ c9.say.drift: Tickets closed are at <em>{m}</em> their starting level, true qual
 First ask how the number reached you, then ask what it shows. {#c10.law .law i18n=text}
 
 {.qs}
-1. **How were these people picked?** Extremes picked by score regress (<a href="#c1">Chapter 1</a>), small samples crowd the top and bottom of league tables (<a href="#c2">Chapter 2</a>), survivors are all that is left (<a href="#c3">Chapter 3</a>), and one significant result was picked out of many tests (<a href="#c4">Chapter 4</a>). These four share one switch: **look again on new data**. The “Retest”, “Next year”, “Five more years” and “Redo the significant ones” controls in the four models all do exactly this. {#c10.q1}
+1. **How were these people picked?** Extremes picked by score regress (<a href="#c1">Chapter 1</a>), small samples crowd the top and bottom of league tables (<a href="#c2">Chapter 2</a>), survivors are all that is left (<a href="#c3">Chapter 3</a>), and one significant result was picked out of many tests (<a href="#c4">Chapter 4</a>). These four share one switch: **look again on new data**. The “Retest”, “Next year”, “Five more years” and “Redo the significant ones” controls in the four models all do exactly this. You can also trace where a number came from, as with “23 minutes to refocus after an interruption”; see <a href="../../../psychology/cognition/what-switching-tasks-costs/#ch5">Is Multitasking a Myth?, chapter 5</a>. {#c10.q1}
 2. **Is there a group that was not treated?** Without a control, “they got better afterwards” cannot tell you whose doing it (<a href="#c1">Chapter 1</a>). {#c10.q2}
 3. **Who went into which group, and does the comparison still hold after the split?** When the groups differ in makeup, the combined comparison can be the reverse of each group’s comparison (<a href="#c5">Chapter 5</a>). {#c10.q3}
 4. **What is the denominator?** How common was the condition before testing (<a href="#c6">Chapter 6</a>), and how big was the number before it doubled (<a href="#c7">Chapter 7</a>)? {#c10.q4}

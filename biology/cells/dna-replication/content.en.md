@@ -64,7 +64,7 @@ nav2: 2 Transcription
 ::: html step2-1
 :::
 
-This step answers: how is the information in a gene copied out? In the nucleus RNA polymerase moves along the DNA **template strand** and builds an **mRNA** by the pairing rules: A pairs with U (RNA uses uracil, U, in place of T), T with A, G with C, C with G. The mRNA's sequence matches the other (coding) strand with T replaced by U. The slider is the number of bases copied so far; every 3 bases of mRNA form a **codon** (used in the next step). {#s2e .explain}
+This step answers: how is the information in a gene copied out? In the nucleus RNA polymerase moves along the DNA **template strand** and builds an **mRNA** by the pairing rules: A pairs with U (RNA uses uracil, U, in place of T), T with A, G with C, C with G. The mRNA's sequence matches the other (coding) strand with T replaced by U. The slider is the number of bases copied so far; every 3 bases of mRNA form a **codon** (used in the next step). Cells have nearly the same DNA but copy different genes, in different amounts; that is gene expression, see [[how-genes-become-traits#ch2|How Genes Become Traits, chapter 2]]. {#s2e .explain}
 
 ::: html step2-2
 s2o: Move the slider from 0 to 18: watch the mRNA grow one letter at a time, each paired with the template letter above it; compare genes 2 and 3; check the relationship between "coding strand" and mRNA in the readout.
@@ -109,7 +109,7 @@ nav4: 4 Mutations
 ::: html step4-1
 :::
 
-This step answers: what do small changes in DNA do to the protein? Pick a position on the mRNA and **substitute** a base, or **delete** or **insert** one. The outcomes fall in classes: **silent** (the codon changes but the amino acid does not), **missense** (a different amino acid), **nonsense** (a stop codon appears and the chain ends early) and **frameshift** (inserting or deleting 1–2 bases shifts the grouping of every codon after it). The page re-translates the changed mRNA and compares it with the original protein to name the class. The gene is the one picked in step 3 (you can switch it here). For how many new mutations each of us carries, and whether they come when needed, see [[how-evolution-works#ch2|How Evolution Works, chapter 2]]. {#s4e .explain}
+This step answers: what do small changes in DNA do to the protein? Pick a position on the mRNA and **substitute** a base, or **delete** or **insert** one. The outcomes fall in classes: **silent** (the codon changes but the amino acid does not), **missense** (a different amino acid), **nonsense** (a stop codon appears and the chain ends early) and **frameshift** (inserting or deleting 1–2 bases shifts the grouping of every codon after it). The page re-translates the changed mRNA and compares it with the original protein to name the class. The gene is the one picked in step 3 (you can switch it here). For how many new mutations each of us carries, and whether they come when needed, see [[how-evolution-works#ch2|How Evolution Works, chapter 2]]. For how one changed base leads to sickle cell disease, see [[how-genes-become-traits#ch1|How Genes Become Traits, chapter 1]]. {#s4e .explain}
 
 ::: html step4-2
 s4o: With gene 1, try: change position 6 to any base (GCU→GCx is always alanine, Ala: silent); change position 4 to C (GCU→CCU, Ala becomes Pro: missense); change position 9 to A (UAC→UAA, a stop codon appears: nonsense); delete a base (frameshift). Press reset to restore.

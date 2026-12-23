@@ -171,7 +171,7 @@ The default is a bead of radius 0.5 µm in water at 20 °C: D = {=ch3.Db} µm²/
 
 Drag the radius to its minimum (0.5 nm, about the size of a sugar molecule) and D is roughly {=ch3.Dm} µm²/s: 10 µm takes only {=ch3.m10} seconds, but 1 cm takes {=ch3.m1cm} days. That is the other face of the square-root law: **ten times the distance takes a hundred times as long**. Diffusion moves things quickly across a cell (see [[membrane-transport]]), sugar in unstirred tea takes ages, and any animal bigger than a speck needs a circulation.
 
-The Stokes–Einstein relation treats a molecule as a small sphere in water, so for small molecules it is only an order-of-magnitude estimate. Einstein's ⟨x²⟩ = 2Dt also fails over very short times, where the particle still carries its inertia; chapter 8 describes the 2010 measurement. The spread of farming into Europe has been worked out as diffusion of something that also multiplies; see [[why-farming-began#ch9|The Neolithic Revolution, chapter 9]]. {.take}
+The Stokes–Einstein relation treats a molecule as a small sphere in water, so for small molecules it is only an order-of-magnitude estimate. Einstein's ⟨x²⟩ = 2Dt also fails over very short times, where the particle still carries its inertia; chapter 8 describes the 2010 measurement. The spread of farming into Europe has been worked out as diffusion of something that also multiplies; see [[why-farming-began#ch9|The Neolithic Revolution, chapter 9]]. Two layers of a 3D print also bond by chains wandering across the boundary in this way; see [[why-3d-prints-fail#ch2|How 3D Printing Works, and Why Prints Fail, chapter 2]]. {.take}
 
 ## Drift plus noise: geometric Brownian motion {#ch4}
 
@@ -310,7 +310,7 @@ A fair random walk sooner or later hits any wall; caught between two walls each 
 
 A gambler walks into a casino with ¥50, bets ¥1 a round, and plans to leave on reaching ¥100 or when broke. Their bankroll is a random walk with a wall at each end. Questions about "the first time a line is touched" are called **first passage** problems. A knock-out option, a company defaulting and an insurer's reserves being wiped out by claims (see [[risk-pooling]]) and an arbitrage fund forced out by losses before a mispricing corrects (see [[why-markets-go-mad#ch3|How Long Can a Price Stay Wrong?, chapter 3]]) are all problems of this kind.
 
-[[markov-chains#step5|Step 5 of "Markov Chains"]] derived the gambler's-ruin formula with a transition matrix. Here is another angle: play the same game in two ways, "¥1 a round" and "bold play" (each time stake exactly enough to reach the target, or everything you have, whichever is less), and compare the chance of success and the number of rounds.
+[[markov-chains#step5|"Markov Chains"]] derived the gambler's-ruin formula with a transition matrix. Here is another angle: play the same game in two ways, "¥1 a round" and "bold play" (each time stake exactly enough to reach the target, or everything you have, whichever is less), and compare the chance of success and the number of rounds.
 
 ::: diagram dg-ruin keys=dg.ruin
 cap: Figure 6. The gambler's bankroll does a random walk between 0 and the target N and stops on touching either end (the "absorbing barriers"). Starting from i, the chance of touching the top first is the chance of success (schematic).

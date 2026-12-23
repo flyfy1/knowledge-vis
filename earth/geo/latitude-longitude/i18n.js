@@ -37,7 +37,7 @@ const STR = {
     nav0: "两个角度",
     s0k: "地址怎么写",
     s0a: "<strong>纬度</strong>说的是南北：一个点在赤道以北或以南多少度，从 0° 到 90°。<strong>经度</strong>说的是东西：在本初子午线以东或以西多少度，从 0° 到 180°。写坐标时先纬度、后经度，例如北京是 39.9°N, 116.4°E。纬线是横的，经线是竖的。",
-    s0e: "给你地球表面上任意一个点，能不能只用两个数把它说清楚，而且别人照着这两个数能找回同一个点？办法是量两个<strong>角度</strong>，都从地球中心看过去。<strong>纬度</strong>：从赤道往北（或往南）转过多少度，0° 到 90°，北边叫北纬（N），南边叫南纬（S）。纬度相同的点连起来是一个和赤道平行的圈，叫<strong>纬线</strong>。<strong>经度</strong>：从一条起点经线往东（或往西）转过多少度，0° 到 180°，往东叫东经（E），往西叫西经（W）。连接南北极的半个圆叫<strong>经线</strong>；起点那条经线经过英国伦敦的格林尼治，叫<strong>本初子午线</strong>（0° 经线），这是国际约定，不是大自然规定的。把纬度当「上下」、经度当「左右」，就得到一张和平面直角坐标系相似的网（<a href=\"../../../math/algebra/coordinate-plane/#step2\">坐标平面：两个数怎样定位平面上的点</a>）。",
+    s0e: "给你地球表面上任意一个点，能不能只用两个数把它说清楚，而且别人照着这两个数能找回同一个点？办法是量两个<strong>角度</strong>，都从地球中心看过去。<strong>纬度</strong>：从赤道往北（或往南）转过多少度，0° 到 90°，北边叫北纬（N），南边叫南纬（S）。纬度相同的点连起来是一个和赤道平行的圈，叫<strong>纬线</strong>。<strong>经度</strong>：从一条起点经线往东（或往西）转过多少度，0° 到 180°，往东叫东经（E），往西叫西经（W）。连接南北极的半个圆叫<strong>经线</strong>；起点那条经线经过英国伦敦的格林尼治，叫<strong>本初子午线</strong>（0° 经线），这是国际约定，不是大自然规定的。把纬度当「上下」、经度当「左右」，就得到一张和平面直角坐标系相似的网（<a href=\"../../../math/algebra/coordinate-plane/#step2\">坐标平面：两个数怎样定位平面上的点</a>）。同一个地点，为什么国内地图上的经纬度和 GPS 的对不上，见<a href=\"../../../tech/networks/how-gps-finds-you/#ch11\">《北斗和 GPS 的定位原理》第 11 章</a>。",
     c0a: "地球仪：两个角度都从地心量",
     c0b: "同一个点画在经纬方格上",
     s0lgPar: "这个点所在的纬线",
@@ -282,10 +282,12 @@ const STR = {
     "site.crumb.cat": "地球与太空",
     "site.crumb.sub": "地理与地质",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../climate/atmospheric-circulation/\">大气环流与季风 · 风从哪里来</a>：<a href=\"../../climate/atmospheric-circulation/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.2": "<a href=\"../../climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../climate/how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../../../math/geometry/trigonometry/\">单位圆：sin、cos、tan 的定义、数值表与图像</a>：<a href=\"../../../math/geometry/trigonometry/#step3\">该课第 3 步</a>",
-    "site.bl.4": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">一块硅片怎么把阳光变成电</a>：<a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.1": "<a href=\"../../astronomy/day-night-rotation/\">为什么有白天和黑夜？地球自转与昼夜交替的原因</a>：<a href=\"../../astronomy/day-night-rotation/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.2": "<a href=\"../../climate/atmospheric-circulation/\">大气环流与季风 · 风从哪里来</a>：<a href=\"../../climate/atmospheric-circulation/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.3": "<a href=\"../../climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../climate/how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.4": "<a href=\"../../../math/geometry/trigonometry/\">单位圆：sin、cos、tan 的定义、数值表与图像</a>：<a href=\"../../../math/geometry/trigonometry/#step3\">该课第 3 步</a>",
+    "site.bl.5": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">一块硅片怎么把阳光变成电</a>：<a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.6": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -323,7 +325,7 @@ const STR = {
     nav0: "Two angles",
     s0k: "Writing an address",
     s0a: "<strong>Latitude</strong> tells you north–south: how many degrees a point is from the equator, 0° to 90°. <strong>Longitude</strong> tells you east–west: how many degrees it is from the prime meridian, 0° to 180°. Latitude is written first, so New York is 40.7° N, 74.0° W. Lines of latitude run across the map; lines of longitude run up and down.",
-    s0e: "Given any point on Earth's surface, can two numbers describe it so precisely that someone else can find the very same point? The trick is to measure two <strong>angles</strong>, both seen from Earth's centre. <strong>Latitude</strong>: how many degrees north (or south) of the equator, from 0° to 90°, written N or S. All points with the same latitude form a circle parallel to the equator, called a <strong>parallel</strong>. <strong>Longitude</strong>: how many degrees east (or west) of a starting meridian, from 0° to 180°, written E or W. A <strong>meridian</strong> is a half-circle from pole to pole; the starting one runs through Greenwich in London and is called the <strong>prime meridian</strong> (0° longitude) — an international agreement, not something nature chose. Treat latitude as \"up–down\" and longitude as \"left–right\" and you get a net much like a coordinate grid (<a href=\"../../../math/algebra/coordinate-plane/#step2\">Coordinate plane: two numbers locate a point on a plane</a>).",
+    s0e: "Given any point on Earth's surface, can two numbers describe it so precisely that someone else can find the very same point? The trick is to measure two <strong>angles</strong>, both seen from Earth's centre. <strong>Latitude</strong>: how many degrees north (or south) of the equator, from 0° to 90°, written N or S. All points with the same latitude form a circle parallel to the equator, called a <strong>parallel</strong>. <strong>Longitude</strong>: how many degrees east (or west) of a starting meridian, from 0° to 180°, written E or W. A <strong>meridian</strong> is a half-circle from pole to pole; the starting one runs through Greenwich in London and is called the <strong>prime meridian</strong> (0° longitude) — an international agreement, not something nature chose. Treat latitude as \"up–down\" and longitude as \"left–right\" and you get a net much like a coordinate grid (<a href=\"../../../math/algebra/coordinate-plane/#step2\">Coordinate plane: two numbers locate a point on a plane</a>). For why maps in mainland China give coordinates that differ from GPS for the same place, see <a href=\"../../../tech/networks/how-gps-finds-you/#ch11\">How Does GPS Work, chapter 11</a>.",
     c0a: "Globe: both angles measured from the centre",
     c0b: "The same point on a latitude–longitude grid",
     s0lgPar: "the point's parallel",
@@ -568,10 +570,12 @@ const STR = {
     "site.crumb.cat": "Earth & Space",
     "site.crumb.sub": "Geography & Geology",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../climate/atmospheric-circulation/\">Atmospheric Circulation & Monsoons · Where Winds Come From</a>: <a href=\"../../climate/atmospheric-circulation/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.2": "<a href=\"../../climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../climate/how-weather-is-forecast/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../../../math/geometry/trigonometry/\">Unit Circle Explained: Sin, Cos, Tan Chart and Graphs</a>: <a href=\"../../../math/geometry/trigonometry/#step3\">its step 3</a>",
-    "site.bl.4": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">How a Solar Cell Turns Light into Current</a>: <a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.1": "<a href=\"../../astronomy/day-night-rotation/\">What Causes Day and Night? The Earth’s Rotation Explained</a>: <a href=\"../../astronomy/day-night-rotation/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.2": "<a href=\"../../climate/atmospheric-circulation/\">Atmospheric Circulation & Monsoons · Where Winds Come From</a>: <a href=\"../../climate/atmospheric-circulation/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.3": "<a href=\"../../climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../climate/how-weather-is-forecast/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.4": "<a href=\"../../../math/geometry/trigonometry/\">Unit Circle Explained: Sin, Cos, Tan Chart and Graphs</a>: <a href=\"../../../math/geometry/trigonometry/#step3\">its step 3</a>",
+    "site.bl.5": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">How a Solar Cell Turns Light into Current</a>: <a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.6": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let currentLang = 'en';

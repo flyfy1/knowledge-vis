@@ -66,7 +66,7 @@ s1empty: Press the button to run trials: each dot is one trial’s evidence x �
 
 Step 2 · The first measure {#s2k .step-kicker i18n=text}
 
-This step asks: what happens when the criterion line slides? The **criterion c** measures how far the line sits from the midpoint between the two distributions, in standard deviations: c &lt; 0 is **lax** (more “yes”), c &gt; 0 is **strict**, c = 0 is **unbiased**. Slide left and the **hit rate H** (share of signal trials answered “yes”) and the **false-alarm rate F** (share of noise trials answered “yes”) rise *together*: fewer misses cost more false alarms. The distance between the distributions does not change. {#s2e .explain}
+This step asks: what happens when the criterion line slides? The **criterion c** measures how far the line sits from the midpoint between the two distributions, in standard deviations: c &lt; 0 is **lax** (more “yes”), c &gt; 0 is **strict**, c = 0 is **unbiased**. Slide left and the **hit rate H** (share of signal trials answered “yes”) and the **false-alarm rate F** (share of noise trials answered “yes”) rise *together*: fewer misses cost more false alarms. The distance between the distributions does not change. A lenient or strict manager is like a shifted criterion; see [[why-performance-ratings-go-wrong#ch1|Why Performance Reviews Go Wrong, chapter 1]]. Saying “I didn’t see it” can also come from a strict criterion; you can try it on yourself in [[what-consciousness-is#ch4|What Is Consciousness?, chapter 4]]. {#s2e .explain}
 
 ::: html step2-1
 cLabel: Criterion c (negative = lax, positive = strict)

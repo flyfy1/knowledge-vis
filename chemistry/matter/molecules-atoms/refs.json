@@ -49,15 +49,6 @@
    ]
   },
   {
-   "from": "isomers",
-   "links": [
-    {
-     "from": "step0",
-     "to": "step0"
-    }
-   ]
-  },
-  {
    "from": "particles-states",
    "links": [
     {
@@ -72,6 +63,28 @@
     {
      "from": "step5",
      "to": "step4"
+    }
+   ]
+  },
+  {
+   "from": "mass-conservation",
+   "links": [
+    {
+     "from": "step1",
+     "to": "step0"
+    },
+    {
+     "from": "step5",
+     "to": "step4"
+    }
+   ]
+  },
+  {
+   "from": "density",
+   "links": [
+    {
+     "from": "step8",
+     "to": null
     }
    ]
   }

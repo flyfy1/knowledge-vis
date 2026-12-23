@@ -299,7 +299,7 @@ With two bidders, the best floor lifts income from ${=ch6.n0} to ${=ch6.n1}, a g
 
 The effect in a real experiment was much smaller. On Yahoo's search ads, Ostrovsky and Schwarz moved the floors of about 440,000 keywords from a uniform 10 cents roughly halfway to the values worked out from theory. After adjusting for search volume, income rose by 2.7%. For rare keywords, searched fewer than ten times a day, it fell by 2.2%. <span class="ev s">study</span>
 
-In a first-price auction the floor plays a different part. The winner already pays its own bid, so, as Google's guide points out, the floor no longer closes the gap between first and second. It still blocks low bids, and may lead buyers to shade a little less. {.take}
+In a first-price auction the floor plays a different part. The winner already pays its own bid, so, as Google's guide points out, the floor no longer closes the gap between first and second. It still blocks low bids, and may lead buyers to shade a little less. A shop setting a price tag also has to guess the most each person would pay; see [[how-prices-are-chosen#ch1|How Do Companies Set Prices?, chapter 1]]. {.take}
 
 ## How much of an advertiser's dollar reaches the publisher? {#ch7}
 

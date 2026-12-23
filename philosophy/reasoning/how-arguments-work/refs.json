@@ -3,6 +3,11 @@
  "page": "how-arguments-work",
  "refs": [
   {
+   "from": "ch2.limit",
+   "to": "what-consciousness-is",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch3.p3",
    "to": "switches-that-compute",
    "anchor": "ch1"
@@ -78,6 +83,15 @@
     {
      "from": "ch1",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "what-consciousness-is",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
     }
    ]
   },

@@ -11,7 +11,7 @@ const C = { cyan: '#67d7f9', orange: '#ffb454', green: '#7ee2a8', pink: '#ff7a93
 const reduceMotion = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const num = id => Number($(id).value);
 const D2R = Math.PI / 180;
-const fmt = (v, d = 1) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; let s = v.toFixed(d); if (s.includes('.')) s = s.replace(/0+$/, '').replace(/\.$/, ''); return s; };
+const fmt = (v, d = 1) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; let s = v.toFixed(d); if (s.includes('.')) s = s.replace(/0+$/, '').replace(/\.$/, ''); return s.replace('-', '−'); };
 const dateText = n => { const { m, d } = M.monthDay(n); return t('dateFmt', { m: m + 1, d, mon: t('m' + m) }); };
 const latText = v => (v === 0 ? t('fEq') : t(v > 0 ? 'fN' : 'fS', { v: fmt(Math.abs(v), 2) }));
 const hm = hours => { let h = Math.floor(hours), m = Math.round((hours - h) * 60); if (m === 60) { h++; m = 0; } return t('hm', { h, m }); };

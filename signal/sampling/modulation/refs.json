@@ -17,6 +17,15 @@
    ]
   },
   {
+   "from": "sampling",
+   "links": [
+    {
+     "from": "step6",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "fourier",
    "links": [
     {

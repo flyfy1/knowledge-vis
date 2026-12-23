@@ -11,8 +11,8 @@
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="../../../page-provenance.css">
   <script src="sim-core.js"></script>
-  <script src="i18n.js?v=20261223c"></script>
-<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261223d">
+  <script src="i18n.js?v=20261224b"></script>
+<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261224a">
 </head>
 <body>
   <header class="site-head">
@@ -21,7 +21,7 @@
       <nav class="site-nav" data-no-autolink data-i18n-aria="site.crumb.aria" aria-label="页面位置"><ol><li><a href="../../../" data-crumb="home" data-i18n="site.crumb.home">首页</a></li><li><a href="../../../?category=psychology" data-crumb="cat" data-i18n="site.crumb.cat">心理与认知</a></li><li><a href="../../../?category=psychology&amp;subtopic=cognition" data-crumb="sub" data-i18n="site.crumb.sub">认知</a></li></ol></nav>
       <h1 data-i18n="pageTitle">信号检测论 · 分得清，和愿意说“有”，是两回事</h1>
       <p class="tagline" data-i18n="tagline">判断「有没有」时，正确率混在一起的其实是两件事：你分辨信号和噪声的能力，以及你多愿意说「有」。信号检测论用 d' 和判据 c 把它们拆开。</p>
-      <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-signal-detection-20261108" data-source-revision="1c4a523cec3422c61d0e7e65ea6f4356befe78e9"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本页由 Claude Code（claude-opus-5-5）从零编写；2026-11-09 经另一个 Claude Code 会话独立评审并按评审修订（同一模型；跨模型评审待做）。</span><span class="provenance-en" lang="en">This page was written from scratch with Claude Code (claude-opus-5-5); independently reviewed on 2026-11-09 by a separate Claude Code session and revised accordingly (same model; cross-model review pending).</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整课从零编写：证据分布、判断标准、敏感度 d'、ROC 曲线与代价最优。</span><span class="provenance-en" lang="en">Scope: Whole lesson written from scratch: evidence distributions, criterion, sensitivity d', ROC curve and cost-optimal criterion.</span></p><p>claude-code-signal-detection-20261108 · <a href="https://github.com/flyfy1/knowledge-vis/commit/1c4a523cec3422c61d0e7e65ea6f4356befe78e9"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 1c4a523c</a></p></details>
+      <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-signal-detection-20261108" data-source-revision="66c25a10ce61ee84e93c83d3d897eb05db8eb531"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本页由 Claude Code（claude-opus-5-5）从零编写；2026-11-09 经另一个 Claude Code 会话独立评审并按评审修订（同一模型；跨模型评审待做）。</span><span class="provenance-en" lang="en">This page was written from scratch with Claude Code (claude-opus-5-5); independently reviewed on 2026-11-09 by a separate Claude Code session and revised accordingly (same model; cross-model review pending).</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整课从零编写：证据分布、判断标准、敏感度 d'、ROC 曲线与代价最优。</span><span class="provenance-en" lang="en">Scope: Whole lesson written from scratch: evidence distributions, criterion, sensitivity d', ROC curve and cost-optimal criterion.</span></p><p>claude-code-signal-detection-20261108 · <a href="https://github.com/flyfy1/knowledge-vis/commit/66c25a10ce61ee84e93c83d3d897eb05db8eb531"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 66c25a10</a></p></details>
     </div>
     <div class="lang-toggle" role="group" aria-label="Language">
       <button type="button" data-lang="zh">中</button><button type="button" data-lang="en">EN</button>
@@ -53,7 +53,7 @@
     </div></section>
 
     <section class="step" id="step2" data-step="2"><div class="step-inner">
-      <p class="step-kicker" data-i18n="s2k">第 2 步 · 第一个量</p><h2 data-i18n="s2t">判据 c：只改「多愿意说有」，不改分辨能力</h2><p class="explain" data-i18n-html="s2e">这一步要回答：把判据线左右移，会发生什么？<strong>判据 c</strong> 衡量判据线离两个分布正中间有多远，单位是标准差：c &lt; 0 叫<strong>宽松</strong>（更爱说「有」），c &gt; 0 叫<strong>严格</strong>，c = 0 叫<strong>无偏</strong>。往左移，<strong>命中率 H</strong>（有信号时说「有」的比例）和<strong>虚报率 F</strong>（无信号时说「有」的比例）<em>一起</em>上升：少漏报，就得多虚报。两条分布的距离没变。</p>
+      <p class="step-kicker" data-i18n="s2k">第 2 步 · 第一个量</p><h2 data-i18n="s2t">判据 c：只改「多愿意说有」，不改分辨能力</h2><p class="explain" data-i18n-html="s2e">这一步要回答：把判据线左右移，会发生什么？<strong>判据 c</strong> 衡量判据线离两个分布正中间有多远，单位是标准差：c &lt; 0 叫<strong>宽松</strong>（更爱说「有」），c &gt; 0 叫<strong>严格</strong>，c = 0 叫<strong>无偏</strong>。往左移，<strong>命中率 H</strong>（有信号时说「有」的比例）和<strong>虚报率 F</strong>（无信号时说「有」的比例）<em>一起</em>上升：少漏报，就得多虚报。两条分布的距离没变。主管打分手松手紧，也像判据的移动，见<a href="../../../society/work/why-performance-ratings-go-wrong/#ch1">《绩效考核为什么常常不准》第 1 章</a>。说“没看见”，有时也只是判据严，可以在自己身上试，见<a href="../../../philosophy/mind/what-consciousness-is/#ch4">《意识是什么》第 4 章</a>。</p>
       <div class="stage"><canvas id="c2" height="300" role="img" data-i18n-aria="s2t" aria-label="判据 c：只改「多愿意说有」，不改分辨能力"></canvas></div>
       <div class="controls"><label><span data-i18n="cLabel">判据 c（负=宽松，正=严格）</span><output id="c2v"></output><input id="c2s" type="range" min="-1.5" max="1.5" step="0.05" value="0.5"></label></div>
       <p class="readout" id="r2" aria-live="polite"></p><p class="hint" data-i18n="s2hint">观察顺序：从 c = 1 拖到 c = −1，看两块涂色面积一起变大；松手后旧判据线变淡留在图上。反算的 c 用的是 z(·)：把一个比例换成「标准正态里左边占这么多面积的位置」，单位是标准差。</p>
@@ -102,16 +102,19 @@
       <li data-i18n-html="site.bl.5"><a href="../../../economics/markets/when-buyers-cant-see-quality/">看不清质量的时候：柠檬市场与保险</a>：<a href="../../../economics/markets/when-buyers-cant-see-quality/#ch9">该文第 9 章</a> → <a href="#step3">本页第 3 步</a></li>
       <li data-i18n-html="site.bl.6"><a href="../../../food/flavor/why-spicy-is-not-a-taste/">辣为什么不是一种味道</a>：<a href="../../../food/flavor/why-spicy-is-not-a-taste/#ch4">该文第 4 章</a> → <a href="#step2">本页第 2 步</a></li>
       <li data-i18n-html="site.bl.7"><a href="../../../investment/basics/why-markets-go-mad/">价格可以离谱多久</a>：<a href="../../../investment/basics/why-markets-go-mad/#ch10">该文第 10 章</a> → <a href="#step5">本页第 5 步</a></li>
-      <li data-i18n-html="site.bl.8"><a href="../why-we-believe-wrong-things/">确认偏误和达克效应：聪明人为什么也会信错</a>：<a href="../why-we-believe-wrong-things/#ch10">该文第 10 章</a> → <a href="#step3">本页第 3 步</a></li>
-      <li data-i18n-html="site.bl.9"><a href="../why-we-forget/">背过的东西为什么会忘，怎样才记得住</a>：<a href="../why-we-forget/#ch8">该文第 8 章</a> → <a href="#step3">本页第 3 步</a>；<a href="../why-we-forget/#ch10">该文第 10 章</a> → <a href="#step3">本页第 3 步</a></li>
-      <li data-i18n-html="site.bl.10"><a href="../../decision/why-we-choose-badly/">明知道不划算，为什么还是这么选</a>：<a href="../../decision/why-we-choose-badly/#ch5">该文第 5 章</a> → <a href="#step3">本页第 3 步</a></li>
-      <li data-i18n-html="site.bl.11"><a href="../../../tech/devices/inside-a-phone/">一部手机里的十个道理</a>：→ <a href="#step2">本页第 2 步</a></li>
-      <li data-i18n-html="site.bl.12"><a href="../../../tech/devices/what-a-smartwatch-can-measure/">智能手表准吗：心率、血压、睡眠和卡路里是怎么测的</a>：<a href="../../../tech/devices/what-a-smartwatch-can-measure/#ch9">该文第 9 章</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.8"><a href="../../../philosophy/mind/what-consciousness-is/">意识是什么：几种理论，以及人工智能会不会有意识</a>：<a href="../../../philosophy/mind/what-consciousness-is/#ch4">该文第 4 章</a> → <a href="#step3">本页第 3 步</a>、<a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.9"><a href="../what-switching-tasks-costs/">一心多用真的行吗：切换任务要付多少代价</a>：<a href="../what-switching-tasks-costs/#ch1">该文第 1 章</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.10"><a href="../why-we-believe-wrong-things/">确认偏误和达克效应：聪明人为什么也会信错</a>：<a href="../why-we-believe-wrong-things/#ch10">该文第 10 章</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.11"><a href="../why-we-forget/">背过的东西为什么会忘，怎样才记得住</a>：<a href="../why-we-forget/#ch8">该文第 8 章</a> → <a href="#step3">本页第 3 步</a>；<a href="../why-we-forget/#ch10">该文第 10 章</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.12"><a href="../../decision/why-we-choose-badly/">明知道不划算，为什么还是这么选</a>：<a href="../../decision/why-we-choose-badly/#ch5">该文第 5 章</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.13"><a href="../../../society/work/why-performance-ratings-go-wrong/">绩效考核为什么常常不准：评分者、强制分布和彼得原理</a>：<a href="../../../society/work/why-performance-ratings-go-wrong/#ch1">该文第 1 章</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.14"><a href="../../../tech/devices/inside-a-phone/">一部手机里的十个道理</a>：→ <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.15"><a href="../../../tech/devices/what-a-smartwatch-can-measure/">智能手表准吗：心率、血压、睡眠和卡路里是怎么测的</a>：<a href="../../../tech/devices/what-a-smartwatch-can-measure/#ch9">该文第 9 章</a> → <a href="#step3">本页第 3 步</a></li>
     </ul>
   </div>
 </section>
   <footer class="site-foot" data-i18n="foot">knowledge.integ.life · 信号检测论 Signal Detection Theory</footer>
   <script src="app.js"></script>
-<script defer src="../../../site-nav.js?v=sn-20261223d"></script>
+<script defer src="../../../site-nav.js?v=sn-20261224a"></script>
 </body>
 </html>

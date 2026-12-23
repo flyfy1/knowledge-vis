@@ -49,7 +49,7 @@ STEP 1 · ATTENTION {#s1k .step-kicker i18n=text}
 ## More targets and more distractors make hits harder {#s1t}
 
 ::: prose step1-2
-Attention is a limited-bandwidth channel: targets are the signal you seek; distractors are other stimuli arriving at the same time. The model expresses one direction: accuracy falls as distractors rise. {#s1e .explain}
+Attention is a limited-bandwidth channel: targets are the signal you seek; distractors are other stimuli arriving at the same time. The model expresses one direction: accuracy falls as distractors rise. For whether two things can be done at once, see <a href="../what-switching-tasks-costs/#ch3">Is Multitasking a Myth?, chapter 3</a>. {#s1e .explain}
 :::
 
 ::: strings

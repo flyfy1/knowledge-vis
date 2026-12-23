@@ -1,0 +1,19 @@
+<figure class="lab" id="lab5">
+  <h3 data-i18n="ch5.model.title"></h3>
+  <p class="how" data-i18n="ch5.model.how"></p>
+  <div class="seg" role="radiogroup" data-i18n-aria="ch5.ctl.rx"><span class="lbl" data-i18n="ch5.ctl.rx"></span><label><input type="radio" name="c5r" value="none"><span data-i18n="ch5.rx.none"></span></label><label><input type="radio" name="c5r" value="model" checked><span data-i18n="ch5.rx.model"></span></label><label><input type="radio" name="c5r" value="dual"><span data-i18n="ch5.rx.dual"></span></label></div>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch5.ctl.tec"></span><input type="range" id="c5T" min="0" max="120" step="1" value="25"><output id="c5To" for="c5T"></output></label>
+    <label class="rng"><span data-i18n="ch5.ctl.noise"></span><input type="range" id="c5N" min="0.2" max="10" step="0.1" value="1.5"><output id="c5No" for="c5N"></output></label>
+    <label class="rng"><span data-i18n="ch5.ctl.hdop"></span><input type="range" id="c5H" min="0.7" max="10" step="0.1" value="1"><output id="c5Ho" for="c5H"></output></label>
+  </div>
+  <canvas class="cv bar3" id="c5Bar" role="img" data-i18n-aria="ch5.bar.aria"></canvas>
+  <canvas class="cv" id="c5Cv" role="img" data-i18n-aria="ch5.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch5.read.r50"></span><b id="c5A" class="n"></b></div>
+    <div><span data-i18n="ch5.read.r68"></span><b id="c5B" class="c"></b></div>
+    <div><span data-i18n="ch5.read.r95"></span><b id="c5C" class="g"></b></div>
+    <div><span data-i18n="ch5.read.one"></span><b id="c5O" class="v"></b></div>
+  </div>
+  <p class="say" id="c5Say" aria-live="polite"></p>
+</figure>

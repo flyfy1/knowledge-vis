@@ -236,8 +236,7 @@ const STR = {
     "site.bl.6": "<a href=\"../why-batteries-hold-so-little/\">电池为什么就是装不下更多电</a>：<a href=\"../why-batteries-hold-so-little/#ch10\">该文第 10 章</a>",
     "site.bl.7": "<a href=\"../../solutions/acid-base-equilibrium/\">酸碱平衡 · 分子在两边来回走</a>：<a href=\"../../solutions/acid-base-equilibrium/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../solutions/acid-base-equilibrium/#step3\">该课第 3 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../solutions/acid-base-equilibrium/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.8": "<a href=\"../../solutions/buffer-capacity/\">缓冲溶液：原理、pH 计算公式和算例</a>：<a href=\"../../solutions/buffer-capacity/#step4\">该课第 4 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.9": "<a href=\"../../solutions/dissolution-saturation/\">溶解与饱和</a>：<a href=\"../../solutions/dissolution-saturation/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.10": "<a href=\"../../solutions/titration-curves/\">滴定曲线 · 终点附近 pH 的“悬崖”</a>：<a href=\"../../solutions/titration-curves/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.9": "<a href=\"../../solutions/dissolution-saturation/\">溶解与饱和</a>：<a href=\"../../solutions/dissolution-saturation/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     docTitle: "Chemical Equilibrium: K, Le Chatelier and Worked Examples",
@@ -475,8 +474,7 @@ const STR = {
     "site.bl.6": "<a href=\"../why-batteries-hold-so-little/\">Why Batteries Just Can't Hold More Charge</a>: <a href=\"../why-batteries-hold-so-little/#ch10\">its chapter 10</a>",
     "site.bl.7": "<a href=\"../../solutions/acid-base-equilibrium/\">Acid–Base Equilibrium · Molecules Move Both Ways</a>: <a href=\"../../solutions/acid-base-equilibrium/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../solutions/acid-base-equilibrium/#step3\">its step 3</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../solutions/acid-base-equilibrium/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.8": "<a href=\"../../solutions/buffer-capacity/\">Buffer Solutions: How They Work, pH Formula and Examples</a>: <a href=\"../../solutions/buffer-capacity/#step4\">its step 4</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.9": "<a href=\"../../solutions/dissolution-saturation/\">Dissolution & Saturation</a>: <a href=\"../../solutions/dissolution-saturation/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.10": "<a href=\"../../solutions/titration-curves/\">Titration Curves · The pH Cliff Near the End Point</a>: <a href=\"../../solutions/titration-curves/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.9": "<a href=\"../../solutions/dissolution-saturation/\">Dissolution & Saturation</a>: <a href=\"../../solutions/dissolution-saturation/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let _lang = null;

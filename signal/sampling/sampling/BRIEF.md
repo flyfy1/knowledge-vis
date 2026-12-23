@@ -13,3 +13,11 @@ New terms at repaired steps: t seconds vs n integer index; fHz vs physical angul
 [Scoped contract](../specs/sampling-pair.md), following independent gate. Existing model/figure and fs/f controls already showaliases; add only selectedintegern and pairedreadout/markers atsample n/fs versus nonsample(n+.25)/fs. Show signedg=f−kfs in[−fs/2,fs/2], then |g|; correct oldsignedintervalnote. Samepoint values sharealiasSigned and originalsin. Sample equality follows2πkn, not interpolation; nonsample mayalsocoincide, neverunique-reconstructionclaim. Knownbandlimit/fullsequence/equalitylimits from acceptedS3 retained. PassivecommitonlyS2f/fs/n history and reset, no newclock/audio/controller/graph. P0/P1/token/source/prevention details inlinkedcontract.
 
 Accepted sampling-pair implementation source 752217ab5f3090fb306f9c7d06de4d978896728e; priorCodex1d90150 andMuse/Alberto0cdb1700/27eb5c4b contributionsretained. Publicationisaseparateverificationboundary.
+
+## 2026-12-24 one edition (Claude Code, claude-opus-5-6; facts checked by a separate Claude agent, corrections applied)
+
+Owner's decision: one edition per topic. The edition written in November by claude-opus-5-5 covers the subject of the earlier lesson, so its text, figures and model are now the page. Everything above this section describes the earlier lesson.
+
+New: a direct answer, a table of where a 5 kHz tone lands at five sampling rates, questions. The sound and moiré demonstrations were subjects of the earlier lesson; their code and model are new and tested.
+Anchors: 0 to 5 as in the old edition, 6 summary, 7 hear it and see it, 8 choosing a rate, 9 questions. Shown in the order 0, 1, 2, 3, 8, 4, 5, 7, 9, 6. Ids in app.js keep the numbers of the old edition.
+Sources opened: Wikipedia: Nyquist–Shannon sampling theorem, Sampling (signal processing), 44,100 Hz, Anti-aliasing filter, Moiré pattern, Wagon-wheel effect.

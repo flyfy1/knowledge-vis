@@ -68,8 +68,9 @@ const STR={
     "site.crumb.sub": "生态与进化",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../cells/photosynthesis/\">光合作用 · 用光开工的糖厂</a>：<a href=\"../../cells/photosynthesis/#step6\">该课第 6 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.2": "<a href=\"../../../earth/climate/carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>：<a href=\"../../../earth/climate/carbon-cycle/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.3": "<a href=\"../../../history/economy/why-farming-began/\">新石器革命：人类为什么开始种地</a>：<a href=\"../../../history/economy/why-farming-began/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.2": "<a href=\"../food-web/\">食物链和食物网：区别、箭头方向、营养级与能量传递</a>：<a href=\"../food-web/#step1\">该课第 1 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../food-web/#step8\">该课第 8 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../food-web/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.3": "<a href=\"../../../earth/climate/carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>：<a href=\"../../../earth/climate/carbon-cycle/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.4": "<a href=\"../../../history/economy/why-farming-began/\">新石器革命：人类为什么开始种地</a>：<a href=\"../../../history/economy/why-farming-began/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     pageTitle: "The Energy Pyramid · Why Top Predators Are Rare",
@@ -139,8 +140,9 @@ const STR={
     "site.crumb.sub": "Ecology & Evolution",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../cells/photosynthesis/\">Photosynthesis · A Sugar Factory Run by Light</a>: <a href=\"../../cells/photosynthesis/#step6\">its step 6</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.2": "<a href=\"../../../earth/climate/carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>: <a href=\"../../../earth/climate/carbon-cycle/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.3": "<a href=\"../../../history/economy/why-farming-began/\">The Neolithic Revolution: Why Did Humans Start Farming?</a>: <a href=\"../../../history/economy/why-farming-began/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.2": "<a href=\"../food-web/\">Food Chain vs Food Web: Arrows, Trophic Levels, Energy</a>: <a href=\"../food-web/#step1\">its step 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../food-web/#step8\">its step 8</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../food-web/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.3": "<a href=\"../../../earth/climate/carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>: <a href=\"../../../earth/climate/carbon-cycle/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.4": "<a href=\"../../../history/economy/why-farming-began/\">The Neolithic Revolution: Why Did Humans Start Farming?</a>: <a href=\"../../../history/economy/why-farming-began/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 

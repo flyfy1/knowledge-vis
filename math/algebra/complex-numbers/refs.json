@@ -23,6 +23,15 @@
    ]
   },
   {
+   "from": "taylor-series",
+   "links": [
+    {
+     "from": "step2",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "trigonometry",
    "links": [
     {

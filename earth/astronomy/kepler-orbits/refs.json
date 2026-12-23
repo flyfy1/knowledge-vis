@@ -56,6 +56,24 @@
      "to": "step2"
     }
    ]
+  },
+  {
+   "from": "conic-sections",
+   "links": [
+    {
+     "from": "step8",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-gps-finds-you",
+   "links": [
+    {
+     "from": "ch1",
+     "to": null
+    }
+   ]
   }
  ],
  "related": [],

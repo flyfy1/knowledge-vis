@@ -3,6 +3,11 @@
  "page": "convolution",
  "refs": [
   {
+   "from": "s3e",
+   "to": "how-gps-finds-you",
+   "anchor": "ch3"
+  },
+  {
    "from": "s5e",
    "to": "how-the-brain-divides-its-work",
    "anchor": "ch8"
@@ -136,6 +141,15 @@
     {
      "from": "ch2",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-gps-finds-you",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step3"
     }
    ]
   }

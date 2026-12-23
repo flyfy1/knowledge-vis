@@ -3,6 +3,11 @@
  "page": "phonemes",
  "refs": [
   {
+   "from": "s1e",
+   "to": "how-a-home-language-gets-lost",
+   "anchor": "ch1"
+  },
+  {
    "from": "s3e",
    "to": "how-languages-change",
    "anchor": "ch2"
@@ -18,6 +23,15 @@
     },
     {
      "from": "ch2",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-a-home-language-gets-lost",
+   "links": [
+    {
+     "from": "ch1",
      "to": null
     }
    ]

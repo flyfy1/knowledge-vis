@@ -91,7 +91,7 @@ const STR = {
     s1t: "怎样算出 n 步之后的分布？",
     nav2: "一整个车队",
     s1k: "一整个车队",
-    s1e: "不追踪每一辆车，能不能直接算出车队的分布？记第 t 天在各站的车所占的份额为一行数 π<sub>t</sub>。明天某站的份额 = 各站今天的份额 × 从那里来这个站的概率，再加起来：<strong>π<sub>t+1</sub> = π<sub>t</sub> P</strong>。反复乘 P，就得到任意一天的分布（<a href=\"../../../math/linear-algebra/eigenvectors/#step3\">特征向量：反复乘同一个矩阵，主方向会自己浮出来</a>）。上图是选中那天三个站各有多少车（白色竖线是后面要讲的稳态份额），下图是份额逐日的变化，虚线是稳态份额。车数是 300 × 份额四舍五入，代表平均情况，不是一次模拟。",
+    s1e: "不追踪每一辆车，能不能直接算出车队的分布？记第 t 天在各站的车所占的份额为一行数 π<sub>t</sub>。明天某站的份额 = 各站今天的份额 × 从那里来这个站的概率，再加起来：<strong>π<sub>t+1</sub> = π<sub>t</sub> P</strong>。反复乘 P，就得到任意一天的分布（<a href=\"../../../math/linear-algebra/eigenvectors/#step3\">特征向量：反复乘同一个矩阵，主方向会自己浮出来</a>）。上图是选中那天三个站各有多少车（白色竖线是后面要讲的稳态份额），下图是份额逐日的变化，虚线是稳态份额。车数是 300 × 份额四舍五入，代表平均情况，不是一次模拟。一门语言在三代人之间怎样变少，也可以这样一代一代地乘下去，见<a href=\"../../../language/change/how-a-home-language-gets-lost/#ch7\">《母语会忘吗》第 7 章</a>。",
     st1_m: "全在地铁出发",
     st1_u: "全在大学出发",
     st1_p: "全在公园出发",
@@ -222,10 +222,11 @@ const STR = {
     "site.bl.5": "<a href=\"../../../computing/systems/why-concurrent-programs-break/\">两个线程为什么会把程序弄坏：竞态、锁与死锁</a>：<a href=\"../../../computing/systems/why-concurrent-programs-break/#ch4\">该文第 4 章</a>",
     "site.bl.6": "<a href=\"../../../health/body/what-sleep-does/\">睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么</a>：<a href=\"../../../health/body/what-sleep-does/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.7": "<a href=\"../../../investment/rates/what-the-yield-curve-says/\">收益率曲线在说什么</a>：<a href=\"../../../investment/rates/what-the-yield-curve-says/#ch11\">该文第 11 章</a>",
-    "site.bl.8": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch4\">该文第 4 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.9": "<a href=\"../random-walks/\">随机游走与布朗运动</a>：<a href=\"../random-walks/#ch6\">该文第 6 章</a> → <a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.10": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">基尼系数是什么意思：贫富差距是怎么拉开的</a>：<a href=\"../../../society/inequality/why-the-rich-get-richer/#ch8\">该文第 8 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.11": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch4\">该文第 4 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.8": "<a href=\"../../../language/change/how-a-home-language-gets-lost/\">母语会忘吗：孩子为什么慢慢不说家里的语言了</a>：<a href=\"../../../language/change/how-a-home-language-gets-lost/#ch7\">该文第 7 章</a>",
+    "site.bl.9": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch4\">该文第 4 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.10": "<a href=\"../random-walks/\">随机游走与布朗运动</a>：<a href=\"../random-walks/#ch6\">该文第 6 章</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.11": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">基尼系数是什么意思：贫富差距是怎么拉开的</a>：<a href=\"../../../society/inequality/why-the-rich-get-richer/#ch8\">该文第 8 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.12": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch4\">该文第 4 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -317,7 +318,7 @@ const STR = {
     s1t: "How do you find the distribution after n steps?",
     nav2: "The fleet",
     s1k: "The whole fleet",
-    s1e: "Can you compute the fleet’s distribution without tracking every bike? Write the shares of bikes at each station on day t as a row of numbers π<sub>t</sub>. Tomorrow’s share at a station is each station’s share today times the chance of moving from there to here, summed: <strong>π<sub>t+1</sub> = π<sub>t</sub> P</strong>. Multiply by P again and again and you get the distribution on any day (<a href=\"../../../math/linear-algebra/eigenvectors/#step3\">Eigenvectors: multiply by the same matrix many times and the dominant direction emerges</a>). The top chart shows how many bikes each station has on the chosen day (white ticks mark the steady-state shares explained next); the bottom chart shows the shares day by day, with the steady-state shares dashed. Bike counts are 300 × share, rounded: they describe the average, not one simulation.",
+    s1e: "Can you compute the fleet’s distribution without tracking every bike? Write the shares of bikes at each station on day t as a row of numbers π<sub>t</sub>. Tomorrow’s share at a station is each station’s share today times the chance of moving from there to here, summed: <strong>π<sub>t+1</sub> = π<sub>t</sub> P</strong>. Multiply by P again and again and you get the distribution on any day (<a href=\"../../../math/linear-algebra/eigenvectors/#step3\">Eigenvectors: multiply by the same matrix many times and the dominant direction emerges</a>). The top chart shows how many bikes each station has on the chosen day (white ticks mark the steady-state shares explained next); the bottom chart shows the shares day by day, with the steady-state shares dashed. Bike counts are 300 × share, rounded: they describe the average, not one simulation. You can follow a language through three generations by multiplying in the same way; see <a href=\"../../../language/change/how-a-home-language-gets-lost/#ch7\">Can You Forget Your Native Language?, chapter 7</a>.",
     st1_m: "All start at Metro",
     st1_u: "All start at Campus",
     st1_p: "All start at Park",
@@ -448,10 +449,11 @@ const STR = {
     "site.bl.5": "<a href=\"../../../computing/systems/why-concurrent-programs-break/\">Why Concurrent Programs Break: Race Conditions, Locks and Deadlock</a>: <a href=\"../../../computing/systems/why-concurrent-programs-break/#ch4\">its chapter 4</a>",
     "site.bl.6": "<a href=\"../../../health/body/what-sleep-does/\">Stages of Sleep: What Deep Sleep and REM Do</a>: <a href=\"../../../health/body/what-sleep-does/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.7": "<a href=\"../../../investment/rates/what-the-yield-curve-says/\">What the Yield Curve Says</a>: <a href=\"../../../investment/rates/what-the-yield-curve-says/#ch11\">its chapter 11</a>",
-    "site.bl.8": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch4\">its chapter 4</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.9": "<a href=\"../random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../random-walks/#ch6\">its chapter 6</a> → <a href=\"#step5\">this page step 5</a>",
-    "site.bl.10": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer</a>: <a href=\"../../../society/inequality/why-the-rich-get-richer/#ch8\">its chapter 8</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.11": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch4\">its chapter 4</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.8": "<a href=\"../../../language/change/how-a-home-language-gets-lost/\">Can You Forget Your Native Language? How Families Lose or Keep a Home Language</a>: <a href=\"../../../language/change/how-a-home-language-gets-lost/#ch7\">its chapter 7</a>",
+    "site.bl.9": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch4\">its chapter 4</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.10": "<a href=\"../random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../random-walks/#ch6\">its chapter 6</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.11": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer</a>: <a href=\"../../../society/inequality/why-the-rich-get-richer/#ch8\">its chapter 8</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.12": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch4\">its chapter 4</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = 'en';

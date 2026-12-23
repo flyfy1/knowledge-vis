@@ -1,0 +1,36 @@
+{
+  "slug": "what-consciousness-is",
+  "path": "philosophy/mind/what-consciousness-is/",
+  "category": "philosophy",
+  "subtopic": "mind",
+  "stage": "senior",
+  "title": { "zh": "意识是什么：几种理论，以及人工智能会不会有意识", "en": "What Is Consciousness? The Hard Problem, the Main Theories, and AI" },
+  "desc": {
+    "zh": "意识是什么，目前没有公认的答案。从难问题讲到全局工作空间和整合信息，看盲视、里贝特实验和对没有反应的病人的研究查明了什么，再看动物和人工智能该用什么标准判断。",
+    "en": "What is consciousness? Nobody has an agreed answer. Try the experiments, compare the main views fairly, and see how people judge patients, animals and AI."
+  },
+  "tags": [ { "zh": "心灵哲学", "en": "Philosophy of Mind" }, { "zh": "神经科学", "en": "Neuroscience" }, { "zh": "人工智能", "en": "Artificial Intelligence" }, { "zh": "长文", "en": "Long-form Essay" } ],
+  "concepts": [
+    { "id": "hard-problem-of-consciousness", "anchor": "#ch2", "title": { "zh": "意识的难问题：为什么会有感受", "en": "The hard problem of consciousness: why is anything felt?" },
+      "desc": { "zh": "解释大脑怎样完成工作，和解释为什么完成时会有感受，看起来是两类问题。它们是否真的不同，本身有争议。", "en": "Explaining how the brain does its work looks different from explaining why the work is felt. Whether it really is different is disputed." },
+      "aliases": { "zh": ["意识的难问题", "意识是什么", "现象意识", "取用意识", "感受质", "哲学僵尸"], "en": ["hard problem of consciousness", "what is consciousness", "phenomenal consciousness", "access consciousness", "qualia", "philosophical zombie"] }, "relatedPages": [] },
+    { "id": "neural-correlates-of-consciousness", "anchor": "#ch3", "title": { "zh": "意识的神经相关物：双眼竞争、掩蔽和盲视", "en": "Neural correlates of consciousness: rivalry, masking and blindsight" },
+      "desc": { "zh": "让画面不变而看见的内容改变，再找跟着变的大脑活动。报告本身也会带来活动，要分开。", "en": "Keep the picture fixed while the experience changes, then look for brain activity that follows it. Reporting adds activity of its own." },
+      "aliases": { "zh": ["意识的神经相关物", "双眼竞争", "后向掩蔽", "盲视"], "en": ["neural correlates of consciousness", "binocular rivalry", "backward masking", "blindsight"] }, "relatedPages": ["signal-detection"] },
+    { "id": "global-workspace-ignition", "anchor": "#ch6", "title": { "zh": "全局工作空间与点燃，以及和它竞争的理论", "en": "Global workspace, ignition and its rivals" },
+      "desc": { "zh": "一份内容被突然放大并广播给全脑，就能被报告。循环加工、高阶理论和预测加工把关键的一步放在别处。", "en": "Content that is suddenly amplified and broadcast can be reported. Recurrent, higher-order and predictive accounts put the decisive step elsewhere." },
+      "aliases": { "zh": ["全局工作空间理论", "意识的理论", "高阶理论", "循环加工理论", "预测加工"], "en": ["global workspace theory", "theories of consciousness", "higher-order theory", "recurrent processing theory", "predictive processing"] }, "relatedPages": ["how-small-choices-become-big-patterns"] },
+    { "id": "integrated-information", "anchor": "#ch7", "title": { "zh": "整合信息理论与 Φ", "en": "Integrated information theory and Φ" },
+      "desc": { "zh": "把系统切开，看它对自己的影响损失多少。三个单元可以精确算出 φ，人脑算不了。", "en": "Cut a system and ask how much of its effect on itself is lost. For three units φ can be computed exactly. For a brain it cannot." },
+      "aliases": { "zh": ["整合信息理论", "整合信息论", "IIT 意识"], "en": ["integrated information theory", "IIT consciousness", "phi consciousness"] }, "relatedPages": [] },
+    { "id": "mind-body-positions", "anchor": "#ch9", "title": { "zh": "身心问题：物理主义、二元论、泛心论和错觉论", "en": "The mind–body problem: physicalism, dualism, panpsychism, illusionism" },
+      "desc": { "zh": "四种立场都能接受同样的实验数据，各自要付不同的代价。", "en": "Four positions can accept the same experimental data, and each pays a different price." },
+      "aliases": { "zh": ["身心问题", "二元论", "泛心论", "错觉论", "物理主义"], "en": ["mind-body problem", "dualism", "panpsychism", "illusionism", "physicalism"] }, "relatedPages": ["how-arguments-work"] },
+    { "id": "machine-consciousness-question", "anchor": "#ch11", "title": { "zh": "动物和人工智能有没有意识：用什么标准判断", "en": "Are animals or AI conscious? The criteria and why they disagree" },
+      "desc": { "zh": "看行为、看功能、看因果结构、看生命，标准不同，答案就不同。机器说自己有或没有感受，都不是证据。", "en": "Behaviour, function, causal structure and life give different yardsticks and different answers. A machine’s own statement either way is not evidence." },
+      "aliases": { "zh": ["人工智能会有意识吗", "AI 有意识吗", "动物有意识吗", "机器意识"], "en": ["can AI be conscious", "is AI conscious", "are animals conscious", "machine consciousness"] }, "relatedPages": ["how-a-chatbot-writes"] },
+    { "id": "consciousness-frontier", "anchor": "#ch8", "title": { "zh": "意识研究的前沿：对手一起设计的实验（2026 年 12 月）", "en": "The frontier: rival theories tested together (December 2026)" },
+      "desc": { "zh": "2025 年的对抗式合作里，全局工作空间和整合信息都有预测没有通过。整合信息与预测加工的比较还在进行。", "en": "In the 2025 adversarial collaboration both global workspace and integrated information failed some predictions. A test against predictive processing is under way." },
+      "aliases": { "zh": ["对抗式合作", "意识研究的前沿"], "en": ["adversarial collaboration consciousness", "Cogitate consortium"] }, "relatedPages": ["how-science-decides"] }
+  ]
+}

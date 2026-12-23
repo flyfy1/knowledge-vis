@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1754,
-    "edges": 3064,
+    "nodes": 1824,
+    "edges": 3185,
     "trails": 14,
     "questions": 124,
-    "fragments": 354
+    "fragments": 364
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -2029,6 +2029,79 @@
         "missing-money-capacity-payment",
         "lcoe-capture-price",
         "electricity-markets-frontier-2026"
+      ]
+    },
+    {
+      "concept": "first-language-attrition",
+      "page": "how-children-learn-to-talk",
+      "taughtBy": [
+        "statistical-word-segmentation",
+        "perceptual-narrowing-speech",
+        "vocabulary-explosion-model",
+        "vocabulary-norms-variability",
+        "language-input-quantity-quality",
+        "bilingual-first-language-acquisition",
+        "language-acquisition-frontier"
+      ]
+    },
+    {
+      "concept": "first-language-attrition",
+      "page": "phonemes",
+      "taughtBy": [
+        "phonemes"
+      ]
+    },
+    {
+      "concept": "receptive-bilingualism",
+      "page": "how-children-learn-to-talk",
+      "taughtBy": [
+        "statistical-word-segmentation",
+        "perceptual-narrowing-speech",
+        "vocabulary-explosion-model",
+        "vocabulary-norms-variability",
+        "language-input-quantity-quality",
+        "bilingual-first-language-acquisition",
+        "language-acquisition-frontier"
+      ]
+    },
+    {
+      "concept": "heritage-language-school-age",
+      "page": "how-children-learn-to-talk",
+      "taughtBy": [
+        "statistical-word-segmentation",
+        "perceptual-narrowing-speech",
+        "vocabulary-explosion-model",
+        "vocabulary-norms-variability",
+        "language-input-quantity-quality",
+        "bilingual-first-language-acquisition",
+        "language-acquisition-frontier"
+      ]
+    },
+    {
+      "concept": "intergenerational-language-shift",
+      "page": "markov-chains",
+      "taughtBy": [
+        "markov-chains"
+      ]
+    },
+    {
+      "concept": "language-competition-model",
+      "page": "logistic-growth",
+      "taughtBy": [
+        "logistic-growth"
+      ]
+    },
+    {
+      "concept": "language-maintenance-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
       ]
     },
     {
@@ -4432,6 +4505,135 @@
       ]
     },
     {
+      "concept": "cell-differentiation-same-genome",
+      "page": "dna-replication",
+      "taughtBy": [
+        "dna-replication"
+      ]
+    },
+    {
+      "concept": "cell-differentiation-same-genome",
+      "page": "cell-structure",
+      "taughtBy": [
+        "cell-structure"
+      ]
+    },
+    {
+      "concept": "gene-regulation-switch",
+      "page": "dna-replication",
+      "taughtBy": [
+        "dna-replication"
+      ]
+    },
+    {
+      "concept": "epistasis-gene-interaction",
+      "page": "genetics-probability",
+      "taughtBy": [
+        "mendelian-inheritance"
+      ]
+    },
+    {
+      "concept": "polygenic-trait-bell-curve",
+      "page": "binomial-normal",
+      "taughtBy": [
+        "binomial-normal"
+      ]
+    },
+    {
+      "concept": "polygenic-trait-bell-curve",
+      "page": "genetics-probability",
+      "taughtBy": [
+        "mendelian-inheritance"
+      ]
+    },
+    {
+      "concept": "polygenic-trait-bell-curve",
+      "page": "meiosis",
+      "taughtBy": [
+        "meiosis"
+      ]
+    },
+    {
+      "concept": "genome-wide-association",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "genome-wide-association",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "genome-wide-association",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "heritability",
+      "page": "genetics-probability",
+      "taughtBy": [
+        "mendelian-inheritance"
+      ]
+    },
+    {
+      "concept": "heritability",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "polygenic-score-limits",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "polygenic-score-limits",
+      "page": "genetics-probability",
+      "taughtBy": [
+        "mendelian-inheritance"
+      ]
+    },
+    {
+      "concept": "genotype-phenotype-frontier",
+      "page": "dna-replication",
+      "taughtBy": [
+        "dna-replication"
+      ]
+    },
+    {
       "concept": "git-repository-regions",
       "page": "how-threejs-draws-a-scene",
       "taughtBy": [
@@ -4510,6 +4712,157 @@
         "storage-interface-layer-map",
         "ssd-vs-hdd-latency-bandwidth",
         "storage-frontier-2026"
+      ]
+    },
+    {
+      "concept": "spread-spectrum-correlation",
+      "page": "convolution",
+      "taughtBy": [
+        "convolution"
+      ]
+    },
+    {
+      "concept": "spread-spectrum-correlation",
+      "page": "what-travels-through-empty-space",
+      "taughtBy": [
+        "em-field-as-real-thing",
+        "maxwell-equations-integral",
+        "em-wave-equation",
+        "refractive-index-fresnel",
+        "radiation-accelerating-charge",
+        "poynting-inverse-square-pressure",
+        "em-spectrum-photon-energy",
+        "atmospheric-windows",
+        "friis-link-budget",
+        "optical-fibre-loss-1550",
+        "diffraction-limit-rayleigh",
+        "em-frontier-2026"
+      ]
+    },
+    {
+      "concept": "spread-spectrum-correlation",
+      "page": "doppler-effect",
+      "taughtBy": [
+        "doppler-effect"
+      ]
+    },
+    {
+      "concept": "satellite-geometry-dilution",
+      "page": "how-much-is-in-a-table",
+      "taughtBy": [
+        "svd-geometry",
+        "low-rank-approximation",
+        "pca-principal-components",
+        "least-squares-pseudoinverse",
+        "matrix-factorisation-completion",
+        "random-matrix-noise-floor",
+        "low-rank-frontier"
+      ]
+    },
+    {
+      "concept": "satellite-geometry-dilution",
+      "page": "latitude-longitude",
+      "taughtBy": [
+        "latitude-longitude"
+      ]
+    },
+    {
+      "concept": "ionospheric-delay-correction",
+      "page": "what-travels-through-empty-space",
+      "taughtBy": [
+        "em-field-as-real-thing",
+        "maxwell-equations-integral",
+        "em-wave-equation",
+        "refractive-index-fresnel",
+        "radiation-accelerating-charge",
+        "poynting-inverse-square-pressure",
+        "em-spectrum-photon-energy",
+        "atmospheric-windows",
+        "friis-link-budget",
+        "optical-fibre-loss-1550",
+        "diffraction-limit-rayleigh",
+        "em-frontier-2026"
+      ]
+    },
+    {
+      "concept": "ionospheric-delay-correction",
+      "page": "binomial-normal",
+      "taughtBy": [
+        "binomial-normal"
+      ]
+    },
+    {
+      "concept": "multipath-urban-canyon",
+      "page": "inside-a-phone",
+      "taughtBy": [
+        "gps-pseudorange-clock-bias",
+        "accelerometer-proof-mass",
+        "dead-reckoning-drift",
+        "capacitive-touch-interpolation",
+        "shot-noise-frame-stacking",
+        "metamerism-rgb-subpixels",
+        "predictive-compression-entropy",
+        "path-loss-shannon-capacity",
+        "hamming-code",
+        "handover-hysteresis",
+        "battery-internal-resistance",
+        "measurement-signal-noise-method"
+      ]
+    },
+    {
+      "concept": "carrier-phase-rtk",
+      "page": "how-much-is-in-a-table",
+      "taughtBy": [
+        "svd-geometry",
+        "low-rank-approximation",
+        "pca-principal-components",
+        "least-squares-pseudoinverse",
+        "matrix-factorisation-completion",
+        "random-matrix-noise-floor",
+        "low-rank-frontier"
+      ]
+    },
+    {
+      "concept": "indoor-positioning-fusion",
+      "page": "kalman",
+      "taughtBy": [
+        "kalman"
+      ]
+    },
+    {
+      "concept": "indoor-positioning-fusion",
+      "page": "inside-a-phone",
+      "taughtBy": [
+        "gps-pseudorange-clock-bias",
+        "accelerometer-proof-mass",
+        "dead-reckoning-drift",
+        "capacitive-touch-interpolation",
+        "shot-noise-frame-stacking",
+        "metamerism-rgb-subpixels",
+        "predictive-compression-entropy",
+        "path-loss-shannon-capacity",
+        "hamming-code",
+        "handover-hysteresis",
+        "battery-internal-resistance",
+        "measurement-signal-noise-method"
+      ]
+    },
+    {
+      "concept": "satellite-navigation-frontier",
+      "page": "what-travels-through-empty-space",
+      "taughtBy": [
+        "em-field-as-real-thing",
+        "maxwell-equations-integral",
+        "em-wave-equation",
+        "refractive-index-fresnel",
+        "radiation-accelerating-charge",
+        "poynting-inverse-square-pressure",
+        "em-spectrum-photon-energy",
+        "atmospheric-windows",
+        "friis-link-budget",
+        "optical-fibre-loss-1550",
+        "diffraction-limit-rayleigh",
+        "em-frontier-2026"
       ]
     },
     {
@@ -5801,6 +6154,171 @@
       ]
     },
     {
+      "concept": "batna-reservation-price",
+      "page": "game-theory",
+      "taughtBy": [
+        "game-theory"
+      ]
+    },
+    {
+      "concept": "batna-reservation-price",
+      "page": "where-wages-come-from",
+      "taughtBy": [
+        "wage-marginal-product",
+        "monopsony-minimum-wage",
+        "skill-premium-education-race",
+        "task-displacement-reinstatement",
+        "baumol-cost-disease",
+        "ai-labour-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "zone-of-possible-agreement",
+      "page": "scarcity-moves",
+      "taughtBy": [
+        "opportunity-cost",
+        "marginal-thinking",
+        "sunk-cost",
+        "comparative-advantage",
+        "price-signal",
+        "incentives",
+        "market-failure",
+        "growth-from-ideas",
+        "spending-is-income",
+        "income-to-the-scarce",
+        "institutions-trust",
+        "ai-cheap-thinking",
+        "ai-tasks-wages",
+        "relative-prices-after-ai",
+        "ai-forecast"
+      ]
+    },
+    {
+      "concept": "nash-bargaining-solution",
+      "page": "game-theory",
+      "taughtBy": [
+        "game-theory"
+      ]
+    },
+    {
+      "concept": "nash-bargaining-solution",
+      "page": "the-best-under-constraints",
+      "taughtBy": [
+        "convexity-local-global",
+        "lagrange-multiplier-shadow-price",
+        "kkt-active-constraints",
+        "linear-programming-vertices",
+        "lp-duality",
+        "stochastic-gradient-noise",
+        "integer-programming-hardness",
+        "optimisation-frontier"
+      ]
+    },
+    {
+      "concept": "first-offer-effect",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "first-offer-effect",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "integrative-logrolling",
+      "page": "scarcity-moves",
+      "taughtBy": [
+        "opportunity-cost",
+        "marginal-thinking",
+        "sunk-cost",
+        "comparative-advantage",
+        "price-signal",
+        "incentives",
+        "market-failure",
+        "growth-from-ideas",
+        "spending-is-income",
+        "income-to-the-scarce",
+        "institutions-trust",
+        "ai-cheap-thinking",
+        "ai-tasks-wages",
+        "relative-prices-after-ai",
+        "ai-forecast"
+      ]
+    },
+    {
+      "concept": "integrative-logrolling",
+      "page": "the-best-under-constraints",
+      "taughtBy": [
+        "convexity-local-global",
+        "lagrange-multiplier-shadow-price",
+        "kkt-active-constraints",
+        "linear-programming-vertices",
+        "lp-duality",
+        "stochastic-gradient-noise",
+        "integer-programming-hardness",
+        "optimisation-frontier"
+      ]
+    },
+    {
+      "concept": "bargaining-private-information",
+      "page": "mechanism-design",
+      "taughtBy": [
+        "mechanism-auction"
+      ]
+    },
+    {
+      "concept": "bargaining-private-information",
+      "page": "auction-basics",
+      "taughtBy": [
+        "auctions"
+      ]
+    },
+    {
+      "concept": "bargaining-private-information",
+      "page": "when-buyers-cant-see-quality",
+      "taughtBy": [
+        "certainty-equivalent-insurance",
+        "lemons-market",
+        "insurance-death-spiral",
+        "deductible-screening",
+        "signaling",
+        "moral-hazard",
+        "credit-rationing",
+        "credit-score",
+        "information-pricing-frontier"
+      ]
+    },
+    {
+      "concept": "negotiation-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
       "concept": "nginx-c10k-architecture",
       "page": "how-virtual-memory-works",
       "taughtBy": [
@@ -6959,6 +7477,152 @@
         "interpretability-ablation",
         "frontier-2026",
         "reading-ai-news"
+      ]
+    },
+    {
+      "concept": "willingness-to-pay-distribution",
+      "page": "supply-demand",
+      "taughtBy": [
+        "supply-demand"
+      ]
+    },
+    {
+      "concept": "willingness-to-pay-distribution",
+      "page": "why-a-few-firms-win",
+      "taughtBy": [
+        "monopoly-pricing-lerner",
+        "minimum-efficient-scale-natural-monopoly",
+        "cournot-bertrand-hhi",
+        "free-entry-contestability",
+        "network-effects-critical-mass",
+        "lock-in-switching-costs",
+        "two-sided-platforms",
+        "data-feedback-loops",
+        "tying-self-preferencing",
+        "interoperability-multihoming",
+        "measuring-market-power",
+        "ai-stack-antitrust"
+      ]
+    },
+    {
+      "concept": "product-versioning-menu",
+      "page": "when-buyers-cant-see-quality",
+      "taughtBy": [
+        "certainty-equivalent-insurance",
+        "lemons-market",
+        "insurance-death-spiral",
+        "deductible-screening",
+        "signaling",
+        "moral-hazard",
+        "credit-rationing",
+        "credit-score",
+        "information-pricing-frontier"
+      ]
+    },
+    {
+      "concept": "product-versioning-menu",
+      "page": "why-a-few-firms-win",
+      "taughtBy": [
+        "monopoly-pricing-lerner",
+        "minimum-efficient-scale-natural-monopoly",
+        "cournot-bertrand-hhi",
+        "free-entry-contestability",
+        "network-effects-critical-mass",
+        "lock-in-switching-costs",
+        "two-sided-platforms",
+        "data-feedback-loops",
+        "tying-self-preferencing",
+        "interoperability-multihoming",
+        "measuring-market-power",
+        "ai-stack-antitrust"
+      ]
+    },
+    {
+      "concept": "bundling-taste-correlation",
+      "page": "why-a-few-firms-win",
+      "taughtBy": [
+        "monopoly-pricing-lerner",
+        "minimum-efficient-scale-natural-monopoly",
+        "cournot-bertrand-hhi",
+        "free-entry-contestability",
+        "network-effects-critical-mass",
+        "lock-in-switching-costs",
+        "two-sided-platforms",
+        "data-feedback-loops",
+        "tying-self-preferencing",
+        "interoperability-multihoming",
+        "measuring-market-power",
+        "ai-stack-antitrust"
+      ]
+    },
+    {
+      "concept": "revenue-management-seats",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "revenue-management-seats",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "just-below-pricing",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "subscription-inertia",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "pricing-frontier",
+      "page": "when-buyers-cant-see-quality",
+      "taughtBy": [
+        "certainty-equivalent-insurance",
+        "lemons-market",
+        "insurance-death-spiral",
+        "deductible-screening",
+        "signaling",
+        "moral-hazard",
+        "credit-rationing",
+        "credit-score",
+        "information-pricing-frontier"
+      ]
+    },
+    {
+      "concept": "pricing-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
       ]
     },
     {
@@ -12829,6 +13493,67 @@
       ]
     },
     {
+      "concept": "neural-correlates-of-consciousness",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "global-workspace-ignition",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "mind-body-positions",
+      "page": "how-arguments-work",
+      "taughtBy": [
+        "valid-vs-sound-argument",
+        "conditional-reasoning-forms",
+        "syllogism-venn-check",
+        "informal-fallacies",
+        "steelman-straw-man",
+        "slippery-slope-probability",
+        "argumentation-frontier"
+      ]
+    },
+    {
+      "concept": "machine-consciousness-question",
+      "page": "how-a-chatbot-writes",
+      "taughtBy": [
+        "tokens-bpe",
+        "next-token-bigram",
+        "ngram-sparsity",
+        "word-vectors",
+        "attention-head",
+        "temperature-top-p",
+        "training-cross-entropy",
+        "generation-loop-scale",
+        "using-chatbots-wisely"
+      ]
+    },
+    {
+      "concept": "consciousness-frontier",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
       "concept": "divorce-prediction-crossvalidation",
       "page": "overfitting",
       "taughtBy": [
@@ -14362,6 +15087,105 @@
         "availability-representativeness",
         "behavioural-replication-record",
         "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "task-switch-cost",
+      "page": "memory-attention",
+      "taughtBy": [
+        "working-memory-attention"
+      ]
+    },
+    {
+      "concept": "task-switch-cost",
+      "page": "how-an-os-shares-a-cpu",
+      "taughtBy": [
+        "process-thread-model",
+        "scheduling-turnaround-response",
+        "multilevel-feedback-queue",
+        "proportional-share-scheduling",
+        "priority-inversion",
+        "scheduling-frontier"
+      ]
+    },
+    {
+      "concept": "dual-task-interference",
+      "page": "memory-attention",
+      "taughtBy": [
+        "working-memory-attention"
+      ]
+    },
+    {
+      "concept": "interruption-sequence-errors",
+      "page": "memory-attention",
+      "taughtBy": [
+        "working-memory-attention"
+      ]
+    },
+    {
+      "concept": "interruption-return-time",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "work-in-progress-juggling",
+      "page": "how-an-os-shares-a-cpu",
+      "taughtBy": [
+        "process-thread-model",
+        "scheduling-turnaround-response",
+        "multilevel-feedback-queue",
+        "proportional-share-scheduling",
+        "priority-inversion",
+        "scheduling-frontier"
+      ]
+    },
+    {
+      "concept": "media-multitasking-evidence",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "media-multitasking-evidence",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "attention-frontier-at-work",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
       ]
     },
     {
@@ -16254,6 +17078,73 @@
         "interconnect-rc-delay",
         "die-yield-cost",
         "semiconductor-frontier"
+      ]
+    },
+    {
+      "concept": "layer-weld-interdiffusion",
+      "page": "why-atoms-stick-together",
+      "taughtBy": [
+        "confinement-kinetic-energy",
+        "h2-plus-lcao",
+        "bond-order-mo-filling",
+        "huckel-aromaticity",
+        "polar-to-ionic-bond",
+        "madelung-lattice-energy",
+        "energy-bands-band-gap",
+        "vsepr-hybridisation",
+        "intermolecular-forces",
+        "lennard-jones-md",
+        "structure-determines-properties",
+        "polymer-entropic-spring",
+        "protein-folding-hp",
+        "electronic-structure-frontier",
+        "four-questions-for-a-material"
+      ]
+    },
+    {
+      "concept": "layer-weld-interdiffusion",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "printed-part-anisotropy",
+      "page": "materials-science",
+      "taughtBy": [
+        "stress-strain"
+      ]
+    },
+    {
+      "concept": "thermal-shrinkage-warping",
+      "page": "taylor-series",
+      "taughtBy": [
+        "taylor-series"
+      ]
+    },
+    {
+      "concept": "thermal-shrinkage-warping",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "melt-flow-limit",
+      "page": "velocity-vt",
+      "taughtBy": [
+        "velocity-vt"
       ]
     },
     {
@@ -19004,6 +19895,134 @@
       ]
     },
     {
+      "concept": "idiosyncratic-rater-effect",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "idiosyncratic-rater-effect",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "halo-effect",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "interrater-reliability-ratings",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "interrater-reliability-ratings",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "performance-bell-or-long-tail",
+      "page": "central-limit-theorem",
+      "taughtBy": [
+        "gaussian",
+        "variance"
+      ]
+    },
+    {
+      "concept": "performance-bell-or-long-tail",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "forced-distribution-ranking",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "peter-principle",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "peter-principle",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "performance-appraisal-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
       "concept": "lift-momentum-pressure",
       "page": "newton-laws",
       "taughtBy": [
@@ -19619,6 +20638,161 @@
         "ai-tasks-wages",
         "relative-prices-after-ai",
         "ai-forecast"
+      ]
+    },
+    {
+      "concept": "branching-process-extinction",
+      "page": "public-health",
+      "taughtBy": [
+        "positive-predictive-value",
+        "epidemic-r0"
+      ]
+    },
+    {
+      "concept": "branching-process-extinction",
+      "page": "how-a-reactor-stays-critical",
+      "taughtBy": [
+        "radioactive-decay-half-life",
+        "fission-chain-reaction-k",
+        "neutron-moderation-cross-section",
+        "delayed-neutrons-reactor-control",
+        "negative-temperature-coefficient",
+        "decay-heat",
+        "spent-fuel-waste",
+        "fission-frontier"
+      ]
+    },
+    {
+      "concept": "branching-process-extinction",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "structural-virality",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "cultural-market-luck",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "cultural-market-luck",
+      "page": "why-we-go-along",
+      "taughtBy": [
+        "asch-conformity",
+        "informational-normative-influence",
+        "obedience-authority-milgram",
+        "bystander-diffusion-responsibility",
+        "pluralistic-ignorance",
+        "social-influence-frontier"
+      ]
+    },
+    {
+      "concept": "cultural-market-luck",
+      "page": "why-markets-go-mad",
+      "taughtBy": [
+        "bubbles-limits-to-arbitrage",
+        "limits-to-arbitrage",
+        "short-selling-squeeze",
+        "information-cascade-herding",
+        "prospect-theory-loss-aversion",
+        "disposition-effect-overtrading",
+        "reflexivity-price-feedback",
+        "behavioural-finance-frontier-2026"
+      ]
+    },
+    {
+      "concept": "emotion-and-sharing",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "false-news-spread",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "cascade-predictability-limit",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "cascade-predictability-limit",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "virality-frontier",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
       ]
     },
     {
@@ -21122,95 +22296,95 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3800724,
+  "sizeBytes": 3933158,
   "questionsBytes": 173006,
-  "combinedBytes": 3973730,
-  "indexBytes": 70292,
+  "combinedBytes": 4106164,
+  "indexBytes": 72990,
   "chunkBytes": {
     "math.nodes": 72088,
-    "math.edges": 212920,
+    "math.edges": 214894,
     "math.questions": 36438,
     "waves.nodes": 80533,
-    "waves.edges": 172773,
+    "waves.edges": 174640,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
-    "circuits.edges": 90862,
+    "circuits.edges": 91331,
     "circuits.questions": 12351,
-    "systems.nodes": 41495,
-    "systems.edges": 131174,
+    "systems.nodes": 45956,
+    "systems.edges": 138299,
     "systems.questions": 21577,
-    "measurement.nodes": 61837,
-    "measurement.edges": 231110,
+    "measurement.nodes": 66743,
+    "measurement.edges": 248096,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
-    "matter.edges": 98094,
+    "matter.edges": 99092,
     "matter.questions": 7898,
-    "life.nodes": 159747,
-    "life.edges": 145303,
+    "life.nodes": 171584,
+    "life.edges": 162893,
     "life.questions": 2806,
     "earth.nodes": 64364,
-    "earth.edges": 102971,
+    "earth.edges": 103501,
     "earth.questions": 6822,
-    "computing.nodes": 515751,
-    "computing.edges": 488197,
+    "computing.nodes": 515757,
+    "computing.edges": 490228,
     "computing.questions": 2766,
-    "society.nodes": 354422,
-    "society.edges": 510991,
+    "society.nodes": 381423,
+    "society.edges": 540944,
     "society.questions": 3743,
-    "tech.nodes": 69799,
-    "tech.edges": 122808,
+    "tech.nodes": 74880,
+    "tech.edges": 129067,
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3036,
     "titles.zh.waves": 3150,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 1843,
-    "titles.zh.measurement": 2917,
+    "titles.zh.systems": 2012,
+    "titles.zh.measurement": 3299,
     "titles.zh.matter": 3943,
-    "titles.zh.life": 8181,
+    "titles.zh.life": 8795,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 15329,
-    "titles.zh.tech": 3408,
+    "titles.zh.society": 16685,
+    "titles.zh.tech": 3602,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 2272,
-    "titles.en.measurement": 3372,
+    "titles.en.systems": 2479,
+    "titles.en.measurement": 3773,
     "titles.en.matter": 4761,
-    "titles.en.life": 9925,
+    "titles.en.life": 10624,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
-    "titles.en.society": 17951,
-    "titles.en.tech": 4035
+    "titles.en.society": 19508,
+    "titles.en.tech": 4306
   },
   "titleBytes": {
     "titles.zh.math": 3036,
     "titles.zh.waves": 3150,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 1843,
-    "titles.zh.measurement": 2917,
+    "titles.zh.systems": 2012,
+    "titles.zh.measurement": 3299,
     "titles.zh.matter": 3943,
-    "titles.zh.life": 8181,
+    "titles.zh.life": 8795,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 15329,
-    "titles.zh.tech": 3408,
+    "titles.zh.society": 16685,
+    "titles.zh.tech": 3602,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 2272,
-    "titles.en.measurement": 3372,
+    "titles.en.systems": 2479,
+    "titles.en.measurement": 3773,
     "titles.en.matter": 4761,
-    "titles.en.life": 9925,
+    "titles.en.life": 10624,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
-    "titles.en.society": 17951,
-    "titles.en.tech": 4035
+    "titles.en.society": 19508,
+    "titles.en.tech": 4306
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 97747
+  "upfrontBytes": 100445
 }

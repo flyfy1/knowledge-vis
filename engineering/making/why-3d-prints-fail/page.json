@@ -1,0 +1,33 @@
+{
+  "slug": "why-3d-prints-fail",
+  "kind": "essay",
+  "created": "2026-12-23",
+  "category": "engineering",
+  "subtopic": "making",
+  "stage": "senior",
+  "status": "live",
+  "path": "engineering/making/why-3d-prints-fail/",
+  "tags": [
+    { "zh": "3D 打印", "en": "3D Printing" },
+    { "zh": "制造", "en": "Making" },
+    { "zh": "材料", "en": "Materials" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261223c",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）于 2026-12-23 从零编写，中英文两版由同一个模型写成；数字逐条对照来源（部分只读到摘要，见 BRIEF.md），模型拿已发表的测量检验过。另一个没有参与写作的 Claude Code 会话（claude-opus-5-6）于同日独立审校并修改；审校者也是 AI。",
+    "en": "Written from scratch with Claude Code (claude-opus-5-6) on 2026-12-23; the same model wrote the Chinese and English editions. Figures were checked against sources (some only as abstracts, see BRIEF.md) and the models against published measurements. Independently reviewed and corrected the same day by a separate Claude Code (claude-opus-5-6) session that took no part in the writing; the reviewer is also an AI."
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "dynamicKeys": {
+    "u": ["c", "mm", "mms", "acc", "s", "ms", "flow", "vol", "hz", "um", "pct", "min", "hm", "wm"],
+    "ch2.say": ["long", "mid", "short"],
+    "ch4.say": ["off", "none", "low", "high"],
+    "ch5.say": ["clean", "leak"],
+    "ch7.cv": ["flow", "acc", "speed", "layer"],
+    "ch7.say": ["flow", "acc", "speed", "layer"],
+    "ch8.say": ["see", "faint", "cancel"]
+  }
+}

@@ -19,6 +19,19 @@
    ]
   },
   {
+   "from": "magnetic-force",
+   "links": [
+    {
+     "from": "step1",
+     "to": "step3"
+    },
+    {
+     "from": "step5",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "relativity",
    "links": [
     {

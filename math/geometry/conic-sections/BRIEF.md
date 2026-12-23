@@ -30,3 +30,11 @@
 
 ## 模拟与现实、模型失配
 截口形状按 e=cosφ/cosα 画，大小不模拟；反射用理想二维镜面；步骤 4 为一般二次方程的特例；退化情形只提示。
+
+## 2026-12-24 one edition (Claude Code, claude-opus-5-6; facts checked by a separate Claude agent, corrections applied)
+
+Owner's decision: one edition per topic. The edition written in November by claude-opus-5-5 covers the subject of the earlier lesson, so its text, figures and model are now the page. Everything above this section describes the earlier lesson.
+
+New: a direct answer with a table, four worked examples, questions. Naming a curve from its equation was a subject of the earlier lesson; its figure and model are new. The earlier one called every equation with a negative discriminant an ellipse, even when no point satisfies it, and every one with a positive discriminant a hyperbola, even when it is two crossing lines; the new one tells these cases apart.
+Anchors: 0 cutting a cone, 1 eccentricity, 2 two foci, 3 reflection, 4 equation, 5 summary, 6 Dandelin spheres, 7 examples, 8 questions. Shown in the order 0, 6, 2, 1, 3, 4, 7, 8, 5. Ids in app.js keep the numbers of the old edition.
+Sources opened: OpenStax Calculus 2, 7.5; Wikipedia: Conic section, Dandelin spheres; NASA planetary fact sheet.

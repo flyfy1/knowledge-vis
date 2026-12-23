@@ -15,3 +15,11 @@ Diploid/haploid, homologous chromosomes, gamete (0); sister chromatid (0); cross
 
 ## Simulation vs reality
 Single crossover per pair, no interference, nondisjunction, sex chromosomes, asymmetric oogenesis or checkpoints; bars not to scale; random draws fluctuate for small counts.
+
+## 2026-12-24 one edition (Claude Code, claude-opus-5-6; facts checked by a separate Claude agent, corrections applied)
+
+Owner's decision: one edition per topic. The edition written in November by claude-opus-5-5 covers the subject of the earlier lesson, so its text, figures and model are now the page. Everything above this section describes the earlier lesson.
+
+New: a direct answer, a table of cells, chromosomes and DNA molecules at eight stages of a human cell (checked against the model), a comparison with mitosis after the earlier lesson, direct answers, questions.
+Anchors: 0 what and why, 1 stages, 2 independent assortment, 3 crossing over, 4 against mitosis, 5 summary, 6 siblings, 7 nondisjunction, 8 questions. Ids in app.js keep the numbers of the old edition.
+Sources opened: OpenStax Biology 2e, 11.1 and 13.2; Wikipedia: Meiosis.

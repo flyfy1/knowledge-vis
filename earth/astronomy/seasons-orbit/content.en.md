@@ -191,7 +191,7 @@ nav3: "3 Day length"
 s3k: "Step 3 · Length of the day"
 :::
 
-For how many hours is the Sun above the horizon? At any moment only half of Earth is lit; the boundary is the **day–night line** ([[day-night-rotation#step1|→ Day and night, step 1: the lit half and its boundary]]). As Earth spins, your circle of latitude is cut by that line into a lit and a dark part; the lit share is the **day length** (hours of daylight). With a tilted axis the line no longer passes through the poles, so in northern summer the lit part of a northern circle is more than half. In the model: day length = 2 × arccos(−tan φ · tan δ) ÷ 15° (hours). When |φ| is large enough that the bracket leaves −1…1, the Sun never sets (**polar day**) or never rises (**polar night**). Sunrise and sunset are given in local solar time (Sun highest at 12:00). {#s3e .explain}
+For how many hours is the Sun above the horizon? At any moment only half of Earth is lit; the boundary is the **day–night line** ([[day-night-rotation#step1|→ Day and night: the lit half and its boundary]]). As Earth spins, your circle of latitude is cut by that line into a lit and a dark part; the lit share is the **day length** (hours of daylight). With a tilted axis the line no longer passes through the poles, so in northern summer the lit part of a northern circle is more than half. In the model: day length = 2 × arccos(−tan φ · tan δ) ÷ 15° (hours). When |φ| is large enough that the bracket leaves −1…1, the Sun never sets (**polar day**) or never rises (**polar night**). Sunrise and sunset are given in local solar time (Sun highest at 12:00). {#s3e .explain}
 
 ::: html step3-2
 c3a: "24-hour dial: yellow is daylight"

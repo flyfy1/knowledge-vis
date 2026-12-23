@@ -99,7 +99,7 @@ The crossed-out box is the useful one, and it works in both directions:
 
 A valid argument whose premises are all true is **sound**, and a sound argument always has a true conclusion. So “that’s valid, but I disagree” makes sense. It means: your reasoning is fine, and I think a premise is wrong.
 
-In ordinary speech “a valid point” means something much looser, roughly “a fair point”. Logic can check only the step. To find out whether goldfish climb trees, you have to look at goldfish. {.take}
+In ordinary speech “a valid point” means something much looser, roughly “a fair point”. Logic can check only the step. To find out whether goldfish climb trees, you have to look at goldfish. For an argument whose form is fine and whose premise is the whole dispute, see [[what-consciousness-is#ch2|What Is Consciousness?, chapter 2]]. {.take}
 
 ## Which “if … then” arguments are valid? {#ch3}
 

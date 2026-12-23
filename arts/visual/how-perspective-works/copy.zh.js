@@ -309,7 +309,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.8": "<a href=\"../../../physics/optics/why-the-sky-is-blue/\">天为什么是蓝的</a>：<a href=\"../../../physics/optics/why-the-sky-is-blue/#ch6\">该文第 6 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/eye-vision/\">眼睛与眼镜 · 为什么近视要戴凹透镜</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/lens/\">凸透镜成像 · 远近变像</a>",
+  "site.rel.2": "<a href=\"../../../physics/optics/lens/\">凸透镜成像规律：表格、光路图、公式与例题</a>",
   "site.rel.3": "<a href=\"../../colour/what-colour-is/\">颜色到底是什么</a>",
   "site.rel.4": "<a href=\"../../../computing/ml/noise-into-pictures/\">AI 是怎么把一团噪声变成一张图的</a>"
 };

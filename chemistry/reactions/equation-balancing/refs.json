@@ -32,6 +32,23 @@
      "to": "step0"
     }
    ]
+  },
+  {
+   "from": "mass-conservation",
+   "links": [
+    {
+     "from": "step2",
+     "to": "step1"
+    },
+    {
+     "from": "step6",
+     "to": "step1"
+    },
+    {
+     "from": "step5",
+     "to": "step0"
+    }
+   ]
   }
  ],
  "related": [],

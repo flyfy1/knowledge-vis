@@ -3,140 +3,322 @@ lang: en
 ---
 
 ::: strings
-pageTitle: Magnetic Force · The Force Is Always Sideways to the Velocity
-tagline: Start with a charged particle bending in a magnetic field, derive its radius and period, then use them to weigh ions and pick out a speed.
+back: "← Knowledge Index"
+navLabel: "Lorentz force steps"
+pageTitle: "Magnetic Force on a Moving Charge"
+tagline: "A charged particle flies into a magnetic field. The field pushes on it, yet its speed does not change; it just keeps turning. Three formulas tell you which way the force points, how big the circle is and how long a lap takes, and they are enough to weigh atoms and build accelerators."
+foot: "Magnetic Force · Built with Claude Code (written by claude-opus-5-5, merged and revised by claude-opus-5-6)"
+docTitle: "Magnetic Force on a Moving Charge: F = qvB and r = mv/qB"
+category: "Physics & Circuits"
+stage: "Senior High"
+langLabel: "Language"
+c0a: "The particle, its velocity v and the Lorentz force F"
+c1a: "Path (equal-scale axes)"
+c1b: "Kinetic energy ½mv² over time"
+c3a: "Paths of the three particles (equal-scale axes)"
+c3b: "Laps the velocity has turned through, over time"
+c4a: "Ion source → acceleration → slit → half circle in the field → plate (cm)"
+c4b: "Landing spots magnified (mm, centred on the ²¹Ne spot)"
+st_extracted: "Extracted: reached R after {n} crossings and {t} μs, with {e} MeV."
+st_stalled: "Out of step: the phase slips a little each time, so the proton is sped up, then slowed down, and is brought to rest at crossing {n}; the highest energy on the way was {peak} MeV."
+st_limit: "Still short of R after {n} crossings; highest energy {peak} MeV."
 :::
 
-## The force in a magnetic field is always sideways to the velocity {#step0 h2=s0t pre=1}
+## What is the magnetic force on a moving charge, and which way does it point? {#step0 h2=h0t pre=1}
 
 ::: strings
-nav0: 0 Sideways force
+nav0: "Direction"
 :::
 
 ::: html step0-1
+k0: "Direction"
 :::
 
-This step answers: which way does a magnetic field push a moving charge? The **Lorentz force** is F = q v × B. Here B points straight out of the screen (the small dots) and the particle moves in the screen plane, so |F| = q v B and F is perpendicular to the velocity v. The dot is a positive charge, the cyan arrow is v, the orange arrow is F, and the dashed arc shows where the force starts to carry it. The same force on the current in a wire is what turns an electric motor; see [[how-an-engine-moves-a-car#ch5|How Car Engines and Electric Motors Work, chapter 5]]. {#s0e .explain}
+A magnetic field pushes a moving charge with the force **F = qvB·sinθ**, where θ is the angle between the velocity and the field; when they are perpendicular, F = qvB (<a class="xlink" href="https://openstax.org/books/university-physics-volume-2/pages/11-2-magnetic-fields-and-lines" rel="noopener">OpenStax</a>). The right-hand rule gives the direction, which is always perpendicular to both the velocity and the field. A charge at rest, or one moving along the field, feels no magnetic force. {#x0p1 .explain}
+
+**Worked example:** a proton enters a 0.50 T field at right angles at 1.0 × 10⁶ m/s: F = 1.60 × 10⁻¹⁹ × 1.0 × 10⁶ × 0.50 = **8.0 × 10⁻¹⁴ N**. {#x0p2 .explain}
+
+Turn the velocity and watch the force {#x0h3 .sub tag=h3 i18n=text}
+
+A **magnetic field** is described by its strength B (in tesla, T). In every diagram on this page B points straight through the screen: × means into the screen, · means out of it ([[magnets#step2|Magnets: iron filings make the field visible]]). The push of a magnetic field on a moving charge is the **Lorentz force**, F = q v × B. When the velocity v is perpendicular to B its size is F = qvB, where q is the charge. For the direction, use the **right-hand rule**: point your fingers along v, curl them toward B, and your thumb gives F for a positive charge; for a negative charge the force is reversed. Teaching units here: |q| = 1, v = 1, B = 1, so F = 1. {#s0e .explain}
 
 ::: html step0-2
-s0o: Drag the velocity angle and watch the orange arrow stay at 90° to the cyan one; make q negative and the force reverses; set q to 0 and it disappears.
-lAng: Velocity angle
-lQ: Charge q
-lB: Magnetic field B
+s0t: "A charge moves through a magnetic field. Which way does the field push it?"
+lgV: "velocity v"
+lgF: "Lorentz force F"
+lgB: "field B (× into the screen, · out)"
+ang0: "Velocity direction (degrees, counter-clockwise from right)"
+qPos: "Positive charge +q"
+qNeg: "Negative charge −q"
+bIn: "B into the screen ×"
+bOut: "B out of the screen ·"
 :::
 
+What to try: first drag only the velocity direction. The orange force arrow turns with it and stays at a right angle to the cyan velocity arrow. Then switch only to “Negative charge”: the force flips. Switch back to positive and flip B instead: the force flips again. Flip both the charge and B and the force points the original way. {#s0hint .hint i18n=text}
+
 ::: strings
-r0: v = ({vx}, {vy}), F = qv×B = ({fx}, {fy}), |F| = {f}; F·v = {dot}, so the magnetic force does no work and the speed does not change.
+cw: "clockwise"
+ccw: "counter-clockwise"
+s0readout: "v points at {va}°, F at {fa}°: F is v turned 90° {dir}, and the angle between them is {ang}° (F·v = {dot}). Size F = |q|vB = {F}."
 :::
 
-## A sideways force bends a straight path into a circle {#step1 h2=s1t pre=1}
+## Why does the magnetic force do no work? {#step6 h2=h6t pre=1}
 
 ::: strings
-nav1: 1 Circles
+nav6: "No work"
+:::
+
+::: html step6-1
+k6: "No work"
+:::
+
+Because it is always perpendicular to the velocity. It has no part along the motion, so it can change the direction of travel but not the speed. {#x6p1 .explain}
+
+A force raises an object’s kinetic energy by doing **work**: in a short time Δt the work is F·v·cosθ·Δt, where θ is the angle between force and velocity. The Lorentz force is always at 90° to the velocity, and cos 90° = 0, so it does no work at all. Kinetic energy ½mv² stays fixed, and so does the speed; only the direction changes. For contrast, switch to an **electric force** qE of fixed direction ([[electric-fields#step4|Electric fields: release a charge and the field accelerates it]]). It does not turn with the velocity, its angle to the velocity is below 90°, it keeps doing positive work, and the particle goes faster and faster. Both runs start at the same point with the same velocity (to the right, speed 1). Teaching units: m = 1, q = +1, B = 1 (into the screen), E = 0.2 (upward). The work is a numerical integral of F·v over time, not a formula. {#s1e .explain}
+
+::: html step6-2
+s1t: "The Lorentz force never lets go. Does the particle keep speeding up?"
+s1lgB: "path and kinetic energy in the magnetic field"
+s1lgE: "path and kinetic energy in the electric field (contrast)"
+t1: "Elapsed time t"
+fieldB: "Magnetic field B"
+fieldE: "Electric field E (contrast)"
+play1: "Play from t = 0"
+:::
+
+What to try: choose “Magnetic field” and play. The particle draws a circle and the cyan kinetic-energy line below stays flat. Then choose “Electric field” and play: the path bends into a parabola and the pink energy line climbs. Watch the angle in the readout: always 90° in the magnetic field, starting at 90° and shrinking in the electric field. Both traces stay on the chart for comparison. {#s1hint .hint i18n=text}
+
+::: strings
+s1readout: "{field}, t = {t}: speed {v}, kinetic energy {ke}; angle between force and velocity {ang}°; work done by the force so far {w} (change in kinetic energy {dke})."
+s1nameB: "Magnetic field"
+s1nameE: "Electric field"
+:::
+
+## How do you find the radius of a charged particle’s circle? {#step1 h2=h1t pre=1}
+
+::: strings
+nav1: "Radius"
 :::
 
 ::: html step1-1
+k1: "Radius"
 :::
 
-This step answers: what path does the particle follow, and how big is it? The force is always perpendicular to the velocity, so it changes direction but not speed: uniform circular motion with the Lorentz force as the centripetal force, q v B = m v²/r, hence **r = m v / (q B)** (this page uses m = 1, |q| = 1). Press play and the path builds up over time; "measured radius" is the circumradius of three points on the trail, to compare with the formula. {#s1e .explain}
+Use **r = mv/(qB)** (<a class="xlink" href="https://openstax.org/books/university-physics-volume-2/pages/11-3-motion-of-a-charged-particle-in-a-magnetic-field" rel="noopener">OpenStax</a>). **Worked example:** for the proton above, r = 1.673 × 10⁻²⁷ × 1.0 × 10⁶ ÷ (1.602 × 10⁻¹⁹ × 0.50) ≈ 0.021 m = **2.1 cm**. {#x1p1 .explain}
 
 ::: html step1-2
-s1o: Play one lap; then double the speed v and replay: by what factor does the radius change? Then double B: what happens now? Compare the formula radius with the measured one.
-lV: Speed v
-bPlay: Play / Pause
-bReset: Reset: clear the trail and go back to the start
+x1t2r0a: "Particle"
+x1t2r0b: "Charge"
+x1t2r0c: "Force F"
+x1t2r0d: "Radius r"
+x1t2r0e: "Period T"
+x1t2r1a: "Electron"
+x1t2r2a: "Proton"
+x1t2r3a: "Deuteron"
+x1t2r4a: "Alpha particle"
 :::
 
-::: strings
-r1: Formula r = mv/(qB) = {r}; radius measured from three trail points = {rm}; t = {t}, {turns} turns so far.
-rNone: trail too short yet
+Every particle here enters a 0.50 T field at right angles at 1.0 × 10⁶ m/s. What sets the radius and the period is the ratio of mass to charge, m/q: a deuteron and an alpha particle have almost the same ratio, so their circles are nearly equal. The electron is negative and circles the other way. {#x1p3 .explain}
+
+With constant speed and a force always perpendicular to the velocity, the particle is in **uniform circular motion**, which needs a force of size mv²/r pointing at the centre (the **centripetal force**; [[projectile-circular#step3|Projectiles and circular motion: how large the centripetal acceleration is]]). Here the Lorentz force qvB supplies it. Set the two equal: qvB = mv²/r, so **r = mv/(qB)**. Faster means a bigger circle, because the force needed to turn grows as v² while the Lorentz force only grows as v; a stronger B or a larger charge means a smaller circle; more mass means harder to turn. The page does not draw the formula’s circle. It pushes the particle around a full lap by numerical integration (RK4, step 0.002), takes the largest distance from the start point (a diameter) and halves it: that is the **measured radius**, compared with the formula. Teaching units, q = +1, B into the screen. {#s2e .explain}
+
+::: html step1-3
+c2a: "Path (equal-scale axes, start at the origin)"
+c2b: "Measured radius against mv/(qB)"
+s2lgNow: "current path"
+s2lgOld: "paths tried before"
+s2lgLine: "r = mv/(qB)"
+s2lgPts: "measured radius"
+v2: "Speed v"
+B2: "Field B"
+m2: "Mass m"
+play2: "Go once around"
+clearRec: "Clear record"
 :::
 
-## How long does one lap take? It does not depend on speed {#step2 h2=s2t pre=1}
+What to try: move one slider at a time. Drag only v from 1 to 2: the diameter doubles, with the old circle left in grey. Drag only B from 1 to 2: the circle shrinks to half. Drag only m from 1 to 2: the circle doubles. Each setting adds a white dot to the “measured radius against mv/(qB)” chart, and every dot lands on the same line of slope 1: the measured radius is mv/(qB). {#s2hint .hint i18n=text}
 
 ::: strings
-nav2: 2 Period vs speed
+s2readout: "v = {v}, B = {B}, m = {m}: formula r = mv/(qB) = {rf}; measured by numerical integration r = {rm} (difference {dev}). Settings recorded: {n}."
+:::
+
+## How long does one lap take? Does it depend on speed? {#step2 h2=h2t pre=1}
+
+::: strings
+nav2: "Period"
 :::
 
 ::: html step2-1
+k2: "Period"
 :::
 
-This step answers: does a faster particle go round faster? The period is T = 2πr/v; substituting r = mv/(qB) gives **T = 2πm/(qB)**: v cancels. Three particles with speeds 0.6, 1.2 and 1.8 (different radii) start together at the top; press play and see whether they get back to the top at the same time. {#s2e .explain}
+**T = 2πm/(qB)**, whatever the speed. The proton above takes about **131 nanoseconds** per lap, and at twice the speed it still takes 131 nanoseconds, on a circle twice as big. {#x2p1 .explain}
+
+The **period** T is the time for one full lap. Intuition says the fast particle has a bigger circle and a longer road, so it might come back later. Work it out: T = circumference ÷ speed = 2πr/v = 2π·(mv/qB)/v = **2πm/(qB)**. The speed cancels: the circumference grows in step with the speed. The page launches three particles (q = +1, speeds 0.5, 1 and 1.5) at the same moment from the origin in the same direction, so their circles touch at the start and differ in size. The bottom chart shows how many laps each particle’s velocity direction has turned through (angle turned ÷ 360°) over time, measured by numerical integration. T depends only on m, q and B; this stops being true only near the speed of light (see <a href="#step7">the cyclotron</a>). {#s3e .explain}
 
 ::: html step2-2
-s2o: Play and watch whether the three dots return to the top together; then change B or the mass m: the period changes, yet the three still return together.
-lM: Mass m
+s3t: "A faster particle runs a bigger circle. Does its lap take longer?"
+s3lg1: "v = 0.5"
+s3lg2: "v = 1"
+s3lg3: "v = 1.5"
+s3lgT: "whole multiples of the formula period T"
+B3: "Field B"
+m3: "Mass m (same for all three)"
+t3: "Elapsed time t"
+play3: "Play two laps from t = 0"
 :::
+
+What to try: press play and watch the three velocity arrows. At every moment they are parallel, so all three have turned through the same angle, and at each whole period all three are back at the origin together. The three lines below lie exactly on top of one another. Double B: the lines steepen together and the period halves. Double m: the period doubles. {#s3hint .hint i18n=text}
 
 ::: strings
-r2: Radii r = {r1} / {r2} / {r3}; period T = 2πm/(qB) = {tp}; t = {t}, {laps} laps done, phase spread between the three = {dphi}°.
+s3readout: "B = {B}, m = {m}: radii {r1}, {r2}, {r3}; formula T = 2πm/(qB) = {T}.\nMeasured by numerical integration, the three take {T1}, {T2}, {T3} to turn a full lap. At t = {t} all three have turned through {laps} laps."
 :::
 
-## Weigh an ion with a half circle: the landing spot gives the mass {#step3 h2=s3t pre=1}
+## Velocity selector: why does only v = E/B go straight? {#step4 h2=h4t pre=1}
 
 ::: strings
-nav3: 3 Weigh an ion
-:::
-
-::: html step3-1
-:::
-
-This step answers: how can a magnetic field measure an unknown ion's mass? In a mass spectrometer, ions enter a slit at the same speed v = 1, turn through half a circle and land 2r from the slit, with r = mv/(qB). Farther landing means heavier. The three grey paths are known masses 1, 2, 3; orange is the unknown ion, whose mass is recovered from its landing spot: m = qB·x / (2v). {#s3e .explain}
-
-::: html step3-2
-s3o: Drag the unknown mass and watch the orange landing point slide along the baseline; change B: every landing point rescales, but the recovered mass does not change.
-lMu: Unknown ion mass m
-:::
-
-::: strings
-r3: Landing x = 2r = {x}; recovered m = qB·x/(2v) = {m} (set value {ms}).
-:::
-
-## Add an electric field: only one speed goes straight {#step4 h2=s4t pre=1}
-
-::: strings
-nav4: 4 Add an E field
+nav4: "Selector"
 :::
 
 ::: html step4-1
+k4: "Selector"
 :::
 
-This step answers: how can you select particles of one speed? Besides B, add a vertical upward electric field E, so the electric force qE opposes the magnetic force qvB. When they balance the particle goes straight: **v = E / B** (independent of the sign of the charge and of the mass); otherwise it follows a drifting cycloid that curves to one side. Here B = 1 and the particle enters from the left, moving right. {#s4e .explain}
+Add an electric field so that the electric force opposes the magnetic one. When they balance, qE = qvB and the particle goes straight, so **v = E/B** (<a class="xlink" href="https://openstax.org/books/university-physics-volume-2/pages/11-7-applications-of-magnetic-forces-and-fields" rel="noopener">OpenStax</a>), whatever its charge and mass. Too fast and the magnetic force wins; too slow and the electric force wins. Either way the particle bends to one side and is stopped by a barrier. {#x4p1 .explain}
+
+**Worked example:** with E = 2.0 × 10⁴ V/m and B = 0.050 T, the speed that passes is 2.0 × 10⁴ ÷ 0.050 = **4.0 × 10⁵ m/s**. {#x4p2 .explain}
 
 ::: html step4-2
-s4o: Set the speed v to the E/B shown in the readout and the path straightens; go above or below it and see which way it bends; then change E and watch the selected speed move.
-lE: Electric field E
+s6sel: "Path in crossed fields (entering from the left)"
+s6lgPath: "path of the particle"
+s6lgB: "magnetic force qvB at the start"
+s6lgE: "electric force qE at the start"
+v6: "Speed v"
+E6: "Electric field E"
 :::
 
+Set v to the E/B in the readout and the path becomes straight. Go above and below it to see which way the particle bends, then change E and watch the passing speed move. In the figure q = 1, m = 1, B = 1 (into the screen) and the electric field points down. {#x4p3 .explain}
+
 ::: strings
-r4: Selected speed E/B = {vs}; current v = {v}, {case}; after {len} units of horizontal travel the vertical offset is y = {dy}.
-caseOk: forces balance, straight line
-caseHigh: magnetic force wins, bends down
-caseLow: electric force wins, bends up
+selOk: "the forces balance and it goes straight"
+selHigh: "too fast, the magnetic force is larger and it first bends up"
+selLow: "too slow, the electric force is larger and it first bends down"
+selRead: "The speed that passes straight is E/B = {vs}. Now v = {v}: {kind}. After 8 units sideways it is {y} off the straight line."
 :::
 
-## Recap and self-check {#step5 h2=s5t pre=1}
+## How does a mass spectrometer weigh atoms? {#step3 h2=h3t pre=1}
 
 ::: strings
-nav5: 5 Recap & check
+nav3: "Mass spectrometer"
+:::
+
+::: html step3-1
+k3: "Mass spectrometer"
+:::
+
+Ions with the same energy travel half a circle in a magnetic field. Heavier ones land farther away, so the landing point gives the mass. {#x3p1 .explain}
+
+**Isotopes** of one element have the same number of protons and different numbers of neutrons, so their masses differ ([[atomic-structure#step1|Atomic structure: the proton count fixes the element; neutrons only change the mass]]). A **mass spectrometer** first accelerates positive ions carrying one elementary charge e = 1.602 × 10⁻¹⁹ C from rest through a voltage U. The electric work eU all becomes kinetic energy, eU = ½mv², so v = √(2eU/m). Each ion then passes a slit into a uniform field B at right angles, follows half a circle and strikes a detector plate level with the slit, a distance **x = 2r = (2/B)·√(2mU/e)** from the slit. Heavier ions land farther out, with x proportional to √m; turned around, the landing point gives the mass: m = eB²x²/(8U). The ions here are the three isotopes of neon, ²⁰Ne, ²¹Ne and ²²Ne (real masses, SI units, ignoring the missing electron’s mass). The top drawing is the apparatus at a fixed scale, ruled in centimetres; the bottom strip magnifies the landing spots, ruled in millimetres. {#s4e .explain}
+
+::: html step3-2
+s4t: "Isotopes behave almost alike in chemistry. How do you separate and weigh them?"
+iso20: "²⁰Ne (19.992 u)"
+iso21: "²¹Ne (20.994 u)"
+iso22: "²²Ne (21.991 u)"
+U4: "Accelerating voltage U (V)"
+B4: "Field B (T)"
+:::
+
+What to try: first change only U. All the half circles grow together, and so do the gaps between the three spots below (everything scales as √U). Then change only B: all the half circles shrink together (as 1/B). Whatever you do, the gap between the two isotopes stays about 4.9% of the landing distance: the ratio is fixed by the mass ratio through √(21.991/19.992), and U and B only zoom the whole picture in or out. {#s4hint .hint i18n=text}
+
+::: strings
+s4readout: "Landing distance x: ²⁰Ne {x0} cm, ²¹Ne {x1} cm, ²²Ne {x2} cm; ²⁰Ne and ²²Ne land {dx} mm apart ({rel} of x).\n²⁰Ne enters the field at {v0} km/s. Working back from the ²²Ne spot: m = eB²x²/(8U) = {mr} u."
+:::
+
+## How does a cyclotron turn tens of kilovolts into over ten million eV? {#step7 h2=h7t pre=1}
+
+::: strings
+nav7: "Cyclotron"
+:::
+
+::: html step7-1
+k7: "Cyclotron"
+:::
+
+It sends the proton through the same voltage again and again. The magnetic field brings it back every half turn, and half a turn takes the same time at any speed, so a voltage of fixed frequency is always in step. Machines of this kind reach about 30 MeV; beyond that relativity puts them out of step (<a class="xlink" href="https://openstax.org/books/university-physics-volume-2/pages/11-7-applications-of-magnetic-forces-and-fields" rel="noopener">OpenStax</a>). {#x7p1 .explain}
+
+This is where “<a href="#step2">the period does not depend on speed</a>” pays off. A **cyclotron** puts two hollow D-shaped metal boxes (“dees”) in a uniform magnetic field, with a narrow gap between them and an alternating voltage U across the gap. Each time a proton crosses the gap the electric field gives it energy eU; inside a dee the magnetic field carries it half a turn back to the gap. Half a turn takes T/2 = πm/(eB), independent of speed, so if the voltage alternates at the **cyclotron frequency** f_c = eB/(2πm), the voltage has just reversed every time the proton returns, and every crossing speeds it up. As the energy grows the radius r = √(2mE_k)/(eB) grows with it; at the dee edge R the proton is extracted with the maximum kinetic energy **E_max = e²B²R²/(2m)**, which does not depend on U: U only decides how many crossings it takes. One **electronvolt** (eV) is the energy an elementary charge gains through 1 V; 1 MeV = 1.602 × 10⁻¹³ J. The page keeps the books crossing by crossing: R = 0.5 m, protons, a very thin gap with no transit time, no relativity. δ is how far, in percent, the voltage frequency sits above the cyclotron frequency: with δ ≠ 0 each arrival at the gap is a little off the voltage peak, and the offset builds up crossing after crossing. {#s5e .explain}
+
+::: html step7-2
+c5a: "The dees and the proton’s path (equal scale)"
+c5b: "Kinetic energy (MeV) over time (μs)"
+s5lgPath: "this run’s path and energy"
+s5lgPrev: "energy curve of the previous setting"
+s5lgMax: "extraction energy E_max"
+B5: "Field B (T)"
+U5: "Gap voltage U (kV)"
+d5: "Frequency offset δ (%)"
+play5: "Play the acceleration"
+end5: "Jump to the result"
+:::
+
+What to try: play with δ = 0 first. The path spirals outward lap by lap and the energy in the “kinetic energy over time” chart climbs in a straight line, stopping at E_max. Double U: half the crossings, the same E_max. Raise B: E_max grows as B². Then drag δ to 0.5%: the energy rises and falls again, and the proton stops before reaching the edge (the grey line is the previous run, kept for comparison). The last sentence of the readout gives the size of the relativistic correction: at the default settings the period has stretched by about 1.3% by extraction, nearly 10 times the allowed offset (about 0.13%). That is the main reason a plain cyclotron struggles to push protons higher (later isochronous cyclotrons compensate by letting B rise slightly with radius). {#s5hint .hint i18n=text}
+
+::: strings
+correct: "Right. T = 2πm/(qB): double the mass, double the period, half the cyclotron frequency. Keeping the books with the cyclotron’s default settings above, a deuteron is sped up at one crossing and slowed down at the next, and never gets past {peak} MeV (one crossing’s worth, eU). To accelerate deuterons, halve the frequency or double B."
+wrong: "Look again: which quantity ignores speed but depends on mass? With twice the mass, which way does the voltage point when the deuteron gets back to the gap?"
+s5progress: "Playing: crossing {k}/{n}, {e} MeV."
+s5readout: "f_c = {fc} MHz, gap voltage at {frf} MHz (δ = {d}%). {status}\nE_max = e²B²R²/(2m) = {emax} MeV; in step it takes {need} crossings. With these settings |δ| must stay within about {tol}% for extraction. By relativity a {emax} MeV proton is {g}% heavier, and its cyclotron period is {g}% longer."
+:::
+
+## Common questions about the magnetic force {#step8 h2=h8t pre=1}
+
+::: strings
+nav8: "Q&A"
+:::
+
+::: html step8-1
+k8: "Questions"
+:::
+
+Left hand or right hand? {#x8h1 .sub tag=h3 i18n=text}
+
+English-language textbooks mostly use the right hand for a moving charge: fingers along v, curl toward B, thumb along F. Fleming’s left-hand rule, taught for motors, and the left-hand rule in Chinese textbooks give the same direction. Whichever you use, reverse the answer for a negative charge. {#x8p2 .explain}
+
+Is the force on a wire the same thing? {#x8h3 .sub tag=h3 i18n=text}
+
+Yes. The forces on all the moving charges in the wire add up to F = BIL·sinθ, which is what turns an electric motor; see [[how-an-engine-moves-a-car#ch5|how engines and electric motors work]]. The reverse, a wire moving through a field and producing a voltage, is [[electromagnetic-induction#step1|electromagnetic induction]]. {#x8p4 .explain}
+
+What if the velocity is not perpendicular to the field? {#x8h5 .sub tag=h3 i18n=text}
+
+It follows a helix: the part of the velocity across the field makes it circle, and the part along the field carries it steadily forward. Charged particles spiral along the Earth’s field lines into the upper atmosphere this way and cause auroras (<a class="xlink" href="https://openstax.org/books/university-physics-volume-2/pages/11-3-motion-of-a-charged-particle-in-a-magnetic-field" rel="noopener">OpenStax</a>). {#x8p6 .explain}
+
+How does the magnetic force differ from the electric force? {#x8h7 .sub tag=h3 i18n=text}
+
+The electric force qE also acts on a charge at rest, points along the field and can speed a particle up. The magnetic force acts only on moving charges, points across the velocity and leaves the speed alone. Many books use “Lorentz force” for the sum of the two, q(E + v × B). See [[electric-fields#step4|electric fields]]. {#x8p8 .explain}
+
+## Summary, formulas and a self-check {#step5 h2=h5t pre=1}
+
+::: strings
+nav5: "Summary"
 :::
 
 ::: html step5-1
+k5: "Summary"
 :::
-
-**Recap**: (1) F = qv×B is perpendicular to v and does no work; (2) so r = mv/(qB); (3) T = 2πm/(qB), independent of v; (4) the landing point 2r reads out the mass; (5) with an added E field, particles with v = E/B go straight. {#s5e .explain}
 
 ::: html step5-2
-qq: A proton (charge +e, mass m) and an alpha particle (charge +2e, mass about 4m) enter the same magnetic field at the same speed, perpendicular to it. Which circle is bigger?
-qo0: The alpha particle, about twice the proton's radius
-qo1: They are the same
-qo2: The proton's
-s5m: This page models a single charged particle in a uniform, constant magnetic field using classical mechanics, ignoring radiation losses and relativity. m = 1 and |q| = 1 are teaching units (kept in steps 3 and 4); in step 4 E and B are uniform; particles do not interact; the animation is a teaching slow-motion, not a real particle speed.
-lk0: Electric fields: compare how the electric force qE does work and the magnetic force does not
-lk1: Momentum & collisions: force × time = change in momentum, to contrast with a force that only turns the velocity
-:::
-
-::: strings
-slit: slit
-qwhy: r = mv/(qB): the alpha particle's m/q is 4/2 = 2 times the proton's, so its radius is twice as large (check in step 1).
+s6fin: "<strong>Direction</strong>: the force F = qvB, with its direction from the right-hand rule, is always perpendicular to the velocity. <strong>No work</strong>: being perpendicular, it leaves the speed alone and changes only the direction. <strong>Radius</strong>: it serves as the centripetal force, qvB = mv²/r, so r = mv/(qB). <strong>Period</strong>: T = 2πm/(qB) does not depend on speed. <strong>Velocity selector</strong>: add an electric field and only particles with v = E/B go straight. <strong>Mass spectrometer</strong>: ions given the same energy have radii proportional to √m, so the landing point gives the mass. <strong>Cyclotron</strong>: because the period ignores speed, a fixed-frequency voltage can boost a proton over and over; the top energy is set by B and the dee radius."
+formula: "F = qvB (v ⊥ B)\nr = mv/(qB)\nT = 2πm/(qB)\nv = E/B (velocity selector)"
+boundary: "Scope: this page follows a single charged particle in a uniform magnetic field with its velocity perpendicular to B. If the velocity has a part along B, the force only cares about the perpendicular part, F = qvB·sinθ, and the particle drifts steadily along B while it circles: a helix. Gravity, radiation and interactions between particles are ignored. The figures on direction, work, radius, period and the velocity selector use teaching units; the mass spectrometer and the cyclotron use SI units. The cyclotron is treated non-relativistically, with the size of the relativistic correction shown only for comparison; real machines also deal with gap transit time, field edges and beam focusing."
+quizPrompt: "Think: a cyclotron is tuned for protons (B and the frequency stay as they are). Put deuterons in instead (same charge as a proton, about twice the mass). What happens?"
+quizA: "They still reach the dee edge, just with half the final energy"
+quizB: "Their period doubles, they fall out of step with the voltage and barely get going"
+quizC: "Deuterons are heavier, so they accelerate faster"
+check: "Check"
+linksTitle: "Where to go next"
+lk1: "→ Projectiles and circular motion: how large the centripetal acceleration is"
+lk2: "→ Electric fields: how an electric force accelerates a charge"
+lk3: "→ Electromagnetic induction: changing magnetic flux makes a voltage"
+lk4: "→ Special relativity: energy and the speed of light, why fast things are hard to speed up"
 :::

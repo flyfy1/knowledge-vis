@@ -27,7 +27,7 @@ const STR = {
     hour: "时",
     minute: "分",
     s1ro: "{time}：时针 {hb}°，分针 {mb}°，差 {raw}°，所以较小夹角 = {ang}°。",
-    s1x: "天文学里的“时角”是另一回事：它表示一颗星越过最高点以后转了多少度，大约每小时 15°，因为地球约 24 小时转 360°。见<a href=\"../../../earth/astronomy/day-night-rotation/#step4\">昼夜与自转第 4 步</a>。",
+    s1x: "天文学里的“时角”是另一回事：它表示一颗星越过最高点以后转了多少度，大约每小时 15°，因为地球约 24 小时转 360°。见<a href=\"../../../earth/astronomy/day-night-rotation/#step4\">昼夜交替：地球自转一圈要多久</a>。",
     s1h2: "最容易忘的一步：时针也走了",
     s1trap: "3:30 时两针并不是 90°。时针已经过了 3，又走了 0.5° × 30 = 15°，在 105°；分针在 180°，夹角是 75°。9:45 时，时针过了 9 又走了 22.5°，在 292.5°；分针在 270°，夹角是 22.5°，不是 0°。",
     s2t: "12 小时里，两针夹成直角几次？",
@@ -89,7 +89,9 @@ const STR = {
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "数学基础",
-    "site.crumb.sub": "几何"
+    "site.crumb.sub": "几何",
+    "site.bl.title": "被这些页面引用",
+    "site.bl.1": "<a href=\"../polygon-angles/\">多边形内角和公式：(n − 2) × 180°，推导、例题与角度表</a>：<a href=\"../polygon-angles/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../polygon-angles/#step9\">该课第 9 步</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -117,7 +119,7 @@ const STR = {
     hour: "Hour",
     minute: "Minute",
     s1ro: "{time}: hour hand {hb}°, minute hand {mb}°, difference {raw}°, so the smaller angle = {ang}°.",
-    s1x: "In astronomy, “hour angle” means something else: how far a star has turned past its highest point, at about 15° per hour, because Earth turns 360° in about 24 hours. <a href=\"../../../earth/astronomy/day-night-rotation/#step4\">Day, Night and Rotation, step 4</a> covers that turn.",
+    s1x: "In astronomy, “hour angle” means something else: how far a star has turned past its highest point, at about 15° per hour, because Earth turns 360° in about 24 hours. <a href=\"../../../earth/astronomy/day-night-rotation/#step4\">Day and night: how long one turn of the Earth takes</a> covers that turn.",
     s1h2: "The part people forget: the hour hand has moved too",
     s1trap: "At 3:30 the hands are not at 90°. The hour hand has gone on 0.5° × 30 = 15° past the 3, so it stands at 105°; the minute hand is at 180°, and the angle is 75°. At 9:45 the hour hand has moved 22.5° past the 9 and stands at 292.5°; the minute hand is at 270°, and the angle is 22.5°, not 0°.",
     s2t: "In 12 hours, how many times do the hands form a right angle?",
@@ -179,7 +181,9 @@ const STR = {
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Mathematical Foundations",
-    "site.crumb.sub": "Geometry"
+    "site.crumb.sub": "Geometry",
+    "site.bl.title": "Linked from",
+    "site.bl.1": "<a href=\"../polygon-angles/\">Interior Angles of a Polygon: Sum Formula, Table, Examples</a>: <a href=\"../polygon-angles/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../polygon-angles/#step9\">its step 9</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';

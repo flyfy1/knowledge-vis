@@ -158,7 +158,7 @@ model2: The hydraulic press here has no friction or leaks; real machines deliver
 model3: Jet paths use ideal outflow, whose reach does not depend on ρ, while the pressure at a hole grows in proportion to ρ — keep the two apart.
 nextT: Keep going (on this site)
 l1: Levers & Pulleys · step 2: why gaining force always costs distance (the work ledger)
-l2: Density · step 3: the ρ inside p = ρgh, and how floating is decided
+l2: Density: the ρ inside p = ρgh, and how floating is decided
 l3: Particles & States · step 1: the particle motion behind gas pressure
 :::
 

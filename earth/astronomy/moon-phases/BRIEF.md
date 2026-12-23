@@ -17,3 +17,11 @@
 轨道为圆、光平行、大小距离不按比例（步 3 距离按比例）；北半球视角；日月食判据为粗略几何阈值（真实还含本影半径与距离变化）；交点概念只给判据不推导。
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：共用的 `text()` 加了标注避让和限界（同一次绘制中重叠的标注错开一行，文字不伸出画布），见 specs/reviews/canvas-text-survey-20261109.md。修后 `tests/canvas-text-overlap.cjs --sweep` 通过。
+
+## 2026-12-24 one edition (Claude Code, claude-opus-5-6; facts checked by a separate Claude agent, corrections applied)
+
+Owner's decision: one edition per topic. The edition written in November by claude-opus-5-5 covers the subject of the earlier lesson, so its text, figures and model are now the page. Everything above this section describes the earlier lesson.
+
+New: a direct answer, a table of the eight phases with dates and rise and set times, questions. The side that always faces us was a subject of the earlier lesson; its figure is new.
+Anchors 0 to 5 keep the subjects of the earlier lesson; 6 moonrise, 7 table, 8 questions, 9 summary.
+Sources opened: NASA: Moon phases, Tidal locking, Eclipses; Wikipedia: Lunar phase. Opened by the fact-check agent: NASA: Top Moon questions; Wikipedia: Libration, Lunar eclipse. Ids in app.js keep the numbers of the old edition.

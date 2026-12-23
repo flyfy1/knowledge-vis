@@ -62,7 +62,7 @@ const STR = {
     nav2: "2 窗口里的个数",
     s2step: "第 2 步 · ",
     s2k: "数一数窗口里有几个",
-    s2e: "这一步要回答：把时间切成等长的窗口，每个窗口里到了几个？每个窗口的平均个数是 m = λ·w，个数的分布是<strong>泊松分布</strong> P(k) = e<sup>−m</sup>·m<sup>k</sup>/k!（橙点）；青柱是 300 个窗口的实际占比（<a href=\"../../basics/probability-distribution/#step2\">方差</a>是个数偏离平均的程度）。泊松分布有个标志性特点：<strong>方差 = 平均值</strong>，比值（称为“散度比”）约为 1。<strong>观察：</strong>改 λ 或窗口长度，看柱形是否始终贴着橙点；平均值变大时，分布变得更像对称的钟形。",
+    s2e: "这一步要回答：把时间切成等长的窗口，每个窗口里到了几个？每个窗口的平均个数是 m = λ·w，个数的分布是<strong>泊松分布</strong> P(k) = e<sup>−m</sup>·m<sup>k</sup>/k!（橙点）；青柱是 300 个窗口的实际占比（<a href=\"../../basics/probability-distribution/#step2\">方差</a>是个数偏离平均的程度）。泊松分布有个标志性特点：<strong>方差 = 平均值</strong>，比值（称为“散度比”）约为 1。<strong>观察：</strong>改 λ 或窗口长度，看柱形是否始终贴着橙点；平均值变大时，分布变得更像对称的钟形。机票的最后几个座位怎么定价，也要先算会来多少人，见<a href=\"../../../economics/markets/how-prices-are-chosen/#ch7\">《商家是怎么定价的》第 7 章</a>。",
     s2cv: "窗口内到达个数的占比（青柱）与泊松分布（橙点）",
     winL: "窗口长度 w（秒）",
     kAxis: "窗口内到达个数 k",
@@ -161,12 +161,13 @@ const STR = {
     "site.bl.3": "<a href=\"../../../computing/systems/how-sas-works/\">服务器硬盘为什么用 SAS</a>：<a href=\"../../../computing/systems/how-sas-works/#ch5\">该文第 5 章</a>",
     "site.bl.4": "<a href=\"../../../computing/systems/how-the-os-talks-to-hardware/\">操作系统是怎么和硬件说话的</a>：<a href=\"../../../computing/systems/how-the-os-talks-to-hardware/#ch7\">该文第 7 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.5": "<a href=\"../../../earth/geo/what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../../../earth/geo/what-magnitude-means/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.6": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.7": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.8": "<a href=\"../../basics/binomial-normal/\">二项分布到正态 · 钉板上长出的钟形</a>：<a href=\"../../basics/binomial-normal/#step4\">该课第 4 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.9": "<a href=\"../../../society/work/why-projects-run-late/\">项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律</a>：<a href=\"../../../society/work/why-projects-run-late/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.10": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.11": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">芯片为什么越来越难做</a>：<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch6\">该文第 6 章</a>；<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch10\">该文第 10 章</a>"
+    "site.bl.6": "<a href=\"../../../economics/markets/how-prices-are-chosen/\">商家是怎么定价的：分档、捆绑、浮动价和 9.9 元</a>：<a href=\"../../../economics/markets/how-prices-are-chosen/#ch7\">该文第 7 章</a>",
+    "site.bl.7": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.8": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.9": "<a href=\"../../basics/binomial-normal/\">二项分布到正态 · 钉板上长出的钟形</a>：<a href=\"../../basics/binomial-normal/#step4\">该课第 4 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.10": "<a href=\"../../../society/work/why-projects-run-late/\">项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律</a>：<a href=\"../../../society/work/why-projects-run-late/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.11": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.12": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">芯片为什么越来越难做</a>：<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch6\">该文第 6 章</a>；<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch10\">该文第 10 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -229,7 +230,7 @@ const STR = {
     nav2: "2 Counts per window",
     s2step: "STEP 2 · ",
     s2k: "Count what lands in a window",
-    s2e: "This step asks: cut time into equal windows and count the arrivals in each; how are the counts distributed? Each window holds m = λ·w arrivals on average, and the counts follow the <strong>Poisson distribution</strong> P(k) = e<sup>−m</sup>·m<sup>k</sup>/k! (orange dots); the cyan bars are the actual shares over 300 windows (<a href=\"../../basics/probability-distribution/#step2\">variance</a> measures how far counts stray from the mean). The Poisson distribution has a signature: <strong>variance = mean</strong>, so their ratio (the “dispersion ratio”) is about 1. <strong>What to do:</strong> change λ or the window length and check that the bars keep hugging the dots; as the mean grows the shape turns into a symmetric bell.",
+    s2e: "This step asks: cut time into equal windows and count the arrivals in each; how are the counts distributed? Each window holds m = λ·w arrivals on average, and the counts follow the <strong>Poisson distribution</strong> P(k) = e<sup>−m</sup>·m<sup>k</sup>/k! (orange dots); the cyan bars are the actual shares over 300 windows (<a href=\"../../basics/probability-distribution/#step2\">variance</a> measures how far counts stray from the mean). The Poisson distribution has a signature: <strong>variance = mean</strong>, so their ratio (the “dispersion ratio”) is about 1. <strong>What to do:</strong> change λ or the window length and check that the bars keep hugging the dots; as the mean grows the shape turns into a symmetric bell. Pricing the last few seats on a plane also starts from how many people will turn up; see <a href=\"../../../economics/markets/how-prices-are-chosen/#ch7\">How Do Companies Set Prices?, chapter 7</a>.",
     s2cv: "Share of windows with k arrivals (cyan bars) against the Poisson distribution (orange dots)",
     winL: "Window length w (s)",
     kAxis: "arrivals in a window k",
@@ -328,12 +329,13 @@ const STR = {
     "site.bl.3": "<a href=\"../../../computing/systems/how-sas-works/\">Why Server Drives Use SAS</a>: <a href=\"../../../computing/systems/how-sas-works/#ch5\">its chapter 5</a>",
     "site.bl.4": "<a href=\"../../../computing/systems/how-the-os-talks-to-hardware/\">How the OS Talks to Hardware</a>: <a href=\"../../../computing/systems/how-the-os-talks-to-hardware/#ch7\">its chapter 7</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.5": "<a href=\"../../../earth/geo/what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../../../earth/geo/what-magnitude-means/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.6": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.7": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.8": "<a href=\"../../basics/binomial-normal/\">Binomial to Normal · The Bell Curve Growing on a Pegboard</a>: <a href=\"../../basics/binomial-normal/#step4\">its step 4</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.9": "<a href=\"../../../society/work/why-projects-run-late/\">Why Projects Run Late: The Planning Fallacy, Critical Path and Brooks's Law</a>: <a href=\"../../../society/work/why-projects-run-late/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.10": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.11": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">Why Chips Are Getting Harder to Make</a>: <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch6\">its chapter 6</a>; <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch10\">its chapter 10</a>"
+    "site.bl.6": "<a href=\"../../../economics/markets/how-prices-are-chosen/\">How Do Companies Set Prices? Dynamic Pricing, Versions, Bundles and $9.99</a>: <a href=\"../../../economics/markets/how-prices-are-chosen/#ch7\">its chapter 7</a>",
+    "site.bl.7": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.8": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.9": "<a href=\"../../basics/binomial-normal/\">Binomial to Normal · The Bell Curve Growing on a Pegboard</a>: <a href=\"../../basics/binomial-normal/#step4\">its step 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.10": "<a href=\"../../../society/work/why-projects-run-late/\">Why Projects Run Late: The Planning Fallacy, Critical Path and Brooks's Law</a>: <a href=\"../../../society/work/why-projects-run-late/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.11": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.12": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">Why Chips Are Getting Harder to Make</a>: <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch6\">its chapter 6</a>; <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch10\">its chapter 10</a>"
   }
 };
 let currentLang = 'en';

@@ -38,6 +38,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch5.limit",
+   "to": "why-performance-ratings-go-wrong",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch6.p3",
    "to": "random-walks",
    "anchor": "ch5"
@@ -51,6 +56,11 @@
    "from": "ch8.e2",
    "to": "how-we-know-what-causes-what",
    "anchor": "ch1"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "what-switching-tasks-costs",
+   "anchor": "ch7"
   }
  ],
  "backlinks": [
@@ -91,11 +101,29 @@
    ]
   },
   {
+   "from": "what-switching-tasks-costs",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "why-we-choose-badly",
    "links": [
     {
      "from": "ch5",
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-performance-ratings-go-wrong",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch5"
     }
    ]
   }

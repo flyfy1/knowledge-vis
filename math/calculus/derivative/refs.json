@@ -127,12 +127,12 @@
    "from": "taylor-series",
    "links": [
     {
-     "from": "step3",
-     "to": "step3"
+     "from": "step7",
+     "to": "step2"
     },
     {
-     "from": "step5",
-     "to": "step3"
+     "from": "step9",
+     "to": "step2"
     }
    ]
   },
@@ -160,6 +160,15 @@
     {
      "from": "step5",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "velocity-vt",
+   "links": [
+    {
+     "from": "step5",
+     "to": "step0"
     }
    ]
   }

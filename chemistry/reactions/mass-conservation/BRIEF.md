@@ -56,3 +56,11 @@ balance warn together, then both recover when the equation is balanced.
 
 The final step now gives one boundary question for explaining apparent mass changes: what gas left,
 or what entered from air?
+
+## 2026-12-24 one edition (Claude Code, claude-opus-5-6; facts checked by a separate Claude agent, corrections applied)
+
+Owner's decision: one edition per topic. The edition written in November by claude-opus-5-5 covers the subject of the earlier lesson, so its text, figures and model are now the page. Everything above this section describes the earlier lesson.
+
+New: the law stated first, missing masses calculated for several reactions with a table, questions with a safety note on sealed flasks.
+Anchors 0 to 5 unchanged; 6 calculations, 7 questions. Shown in the order 0, 1, 2, 6, 3, 4, 7, 5.
+Sources opened: OpenStax Chemistry 2e, 1.2 and 2.1; Wikipedia: Conservation of mass.

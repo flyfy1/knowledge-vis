@@ -16,6 +16,10 @@
    "from": "patterns-sequences",
    "links": [
     {
+     "from": "step9",
+     "to": "step3"
+    },
+    {
      "from": "step5",
      "to": "step3"
     }

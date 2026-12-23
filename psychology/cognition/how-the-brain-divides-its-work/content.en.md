@@ -349,7 +349,7 @@ The two sides read them differently. Pinto’s group thinks that perception was 
 
 How many fibres are enough? A 2025 study scanned six adults who had had this kind of surgery. In the four who were completely split, activity on the two sides largely went separate ways. The other two had been cut only in part. In one of them just a centimetre or so was left at the back, and still the two sides worked as one and tests found no sign of disconnection.
 
-Whether a split brain holds two minds has no agreed answer. Completely split patients are rare, and since about the turn of the century the operation has become much less common, though it has not disappeared. Every one of them had lived with epilepsy for years, so their brains may have been unusual to begin with. {.take}
+Whether a split brain holds two minds has no agreed answer. Completely split patients are rare, and since about the turn of the century the operation has become much less common, though it has not disappeared. Every one of them had lived with epilepsy for years, so their brains may have been unusual to begin with. Split brains and blindsight show that reporting and performing can come apart, which is still one step short of saying what is felt; see [[what-consciousness-is#ch4|What Is Consciousness?, chapter 4]]. {.take}
 
 ## How does fMRI work, and what do the coloured spots measure? {#ch8}
 
@@ -421,7 +421,7 @@ A threshold of p = 0.001 sounds strict. But with 8,064 independent voxels it sti
 
 A check published in 2016 found that corrections made voxel by voxel are sound, if anything cautious. Another common approach, which judges how large a connected blob is, could give false positives up to 70% of the time in some settings, when it should have been 5%. So the trouble lay in methods of analysis; it does not make every brain map worthless. The analysis adds uncertainty of its own too. In 2020, 70 teams were given the same scans and the same 9 hypotheses to test. No two teams used identical steps, and their conclusions differed noticeably, even though their intermediate maps were often very similar.
 
-The salmon’s 16 voxels cannot be set directly beside the model’s {=ch8.exp}. In a real scan, neighbouring voxels are correlated, and that analysis also required at least three voxels in a cluster. The blood signal may also reflect how much input an area receives more than how many pulses it sends out. {.take}
+The salmon’s 16 voxels cannot be set directly beside the model’s {=ch8.exp}. In a real scan, neighbouring voxels are correlated, and that analysis also required at least three voxels in a cluster. The blood signal may also reflect how much input an area receives more than how many pulses it sends out. For why it is hard to do two things truly at once, see [[what-switching-tasks-costs#ch3|Is Multitasking a Myth?, chapter 3]]. {.take}
 
 ## How many parts of the brain does it take to pick up a glass of water? {#ch9}
 

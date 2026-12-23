@@ -183,6 +183,15 @@
    ]
   },
   {
+   "from": "why-some-things-go-viral",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "how-we-see-inside-the-body",
    "links": [
     {

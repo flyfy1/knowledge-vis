@@ -179,7 +179,7 @@
   }
 </style>
 <link rel="stylesheet" href="../../../page-provenance.css">
-<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261223d">
+<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261224a">
 </head>
 <body>
 <div class="topbar">
@@ -195,7 +195,7 @@
     <p class="sub" data-i18n-html="hero.sub">机器只有几颗核，却有几百个程序都觉得自己在独占 CPU。<br>谁决定下一个轮到谁，凭什么？</p>
     <p class="lead" data-i18n-html="hero.lead">打开任务管理器或者 <code>top</code>，一台普通笔记本上常常列着三四百个进程，线程更是上千个，而 CPU 只有八颗或十几颗核。每颗核在任何一个瞬间只能执行一条指令流。剩下的程序在哪？答案是：它们在排队，只是队伍换得太快，你看不出来。操作系统里有一段叫<strong>调度器</strong>的代码，每秒做几百到几千次同一件事：决定接下来让谁上 CPU，让多久。这篇文章拆开这个决定。第 1 章讲被调度的东西是什么（进程和线程），以及内核怎么把 CPU 从一个不肯让出的程序手里拿回来；第 2 到 4 章是三代排队规则：先来先服务、最短作业优先和时间片轮转，以及不知道作业多长时的多级反馈队列；第 5 章换一个目标，不求最快，只求按份额分；第 6 章是让火星车反复重启的优先级反转；第 7 章把一颗核换成很多颗；第 8、9 章是代价和前沿；第 10 章是一张判断机器为什么卡的清单。</p>
     <p class="note" data-i18n-html="hero.note">这篇文章是 AI 写的。六个实验都是<strong>缩小的玩具调度器</strong>：几个作业、一颗 CPU、按毫秒走的时钟，规则照教科书和原始论文实现，文中的每个数都由页面上的代码算出；作业长度、切换开销这类参数是<strong>调出来的</strong>，不是测出来的。读之前最好知道系统调用和中断是什么（<a href="../how-the-os-talks-to-hardware/#ch2">系统调用</a>、<a href="../how-the-os-talks-to-hardware/#ch5">中断</a>），以及每个进程有自己的一套虚拟地址（<a href="../how-virtual-memory-works/#ch1">为什么要虚拟地址</a>）；CPU 怎样一条条执行指令，见<a href="../how-a-cpu-runs-a-program/">CPU 是怎么运行一个程序的</a>。这两件事在那两篇里讲透了，这里只用结论。<strong>这里不讲某一个操作系统的调度器怎么实现</strong>，Linux 只作为例子出现；本站计划中的另一篇会专门拆 Linux 的调度器。前沿一章的每条事实都标了日期和类别：<span class="g g1">已确立</span>是已经合入主线或写进标准的，<span class="g g2">已演示</span>是有人做出来、在用、但还在变动的，<span class="g g3">某方声称</span>是某个团队对自己系统的说法。</p>
-    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-how-an-os-shares-a-cpu-20261210" data-source-revision="bc96a74120b07ea5c755a1b9b8c4dc928d69f106" data-model="claude-opus-5-5" data-thinking="thinking default"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Claude Code（claude-opus-5-5）从零编写，中英文两版由同一个模型写成；六个模型都是页面上能运行的玩具调度器，文中的数字由它们算出并有测试钉住。</span><span class="provenance-en" lang="en">This essay was written from scratch with Claude Code (claude-opus-5-5), which wrote both the Chinese and the English edition; the six models are toy schedulers that run on the page, and every number in the text comes from them and is pinned by tests.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-5 · 思考深度：thinking default</span><span class="provenance-en" lang="en">Model: claude-opus-5-5 · Thinking: thinking default</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：一颗 CPU 怎么同时跑一百个程序。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: How One CPU Runs a Hundred Programs at Once.</span></p><p>claude-code-how-an-os-shares-a-cpu-20261210 · <a href="https://github.com/flyfy1/knowledge-vis/commit/bc96a74120b07ea5c755a1b9b8c4dc928d69f106"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · bc96a741</a></p></details>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-how-an-os-shares-a-cpu-20261210" data-source-revision="0ebb193467fa840faf13184c90ba46642b2839e7" data-model="claude-opus-5-5" data-thinking="thinking default"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Claude Code（claude-opus-5-5）从零编写，中英文两版由同一个模型写成；六个模型都是页面上能运行的玩具调度器，文中的数字由它们算出并有测试钉住。</span><span class="provenance-en" lang="en">This essay was written from scratch with Claude Code (claude-opus-5-5), which wrote both the Chinese and the English edition; the six models are toy schedulers that run on the page, and every number in the text comes from them and is pinned by tests.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-5 · 思考深度：thinking default</span><span class="provenance-en" lang="en">Model: claude-opus-5-5 · Thinking: thinking default</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：一颗 CPU 怎么同时跑一百个程序。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: How One CPU Runs a Hundred Programs at Once.</span></p><p>claude-code-how-an-os-shares-a-cpu-20261210 · <a href="https://github.com/flyfy1/knowledge-vis/commit/0ebb193467fa840faf13184c90ba46642b2839e7"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 0ebb1934</a></p></details>
   </div>
 </header>
 
@@ -298,7 +298,7 @@
     <p data-i18n-html="ch3.p4">默认的参数下，每次换人一共损失大约 105 微秒（5 微秒直接代价，加上热身期少干的活）。时间片 1 毫秒时，CPU 有 10.6% 浪费在切换上；10 毫秒时只有 1.2%，可交互作业的平均响应从 10 毫秒涨到 46 毫秒；100 毫秒时是 440 毫秒，已经能明显感觉到卡。反方向走到 0.1 毫秒，浪费升到 52%，而响应时间 11 毫秒，并没有更快：交互作业要的那 1 毫秒活被切成很多小段，每一段都从冷缓存开始。在这组参数下，响应最快的是 0.5 毫秒的时间片（平均 8 毫秒），可那时 21% 的 CPU 浪费掉了。所以“越短越好”只在切换免费时成立。</p>
     <p data-i18n-html="ch3.p5">这就是为什么时间片通常定在几毫秒到几十毫秒：它要比一次切换的总代价大两三个数量级，才能让浪费的比例降到百分之一以下；又要比人能感觉到的延迟（大约几十到一百毫秒）小，才能让交互作业不觉得卡。具体数字因系统而异，Linux 的时钟中断频率在编译内核时选，常见 250 或 1000 次每秒；它 2007 年到 2023 年间用的调度器 CFS 也不用固定的时间片，而是按队列里有几个人来算每人能跑多久（第 5 章）。</p>
     <p data-i18n-html="ch3.p6">RR 还有一个好处要和第 2 章的 I/O 例子连起来看：交互作业大部分时间在阻塞，它们醒来时排进队尾，最多等一圈。可如果队里排着很多批处理作业，“一圈”就很长。第 2 章的结论是“让等 I/O 的优先”，RR 却一视同仁。下一章要解决的就是这个矛盾。</p>
-    <p class="take" data-i18n-html="ch3.limit">模型里的热身是一个台阶：头一段半速，之后全速。真实的缓存损失取决于程序的工作集和别的程序把缓存冲掉了多少，可能更大，也可能几乎没有。模型也没有把时钟中断本身的开销算进去。</p>
+    <p class="take" data-i18n-html="ch3.limit">模型里的热身是一个台阶：头一段半速，之后全速。真实的缓存损失取决于程序的工作集和别的程序把缓存冲掉了多少，可能更大，也可能几乎没有。模型也没有把时钟中断本身的开销算进去。人换任务也有代价，但道理不一样，见<a href="../../../psychology/cognition/what-switching-tasks-costs/#ch2">《一心多用真的行吗》第 2 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch4">
@@ -472,6 +472,7 @@
     <h2 data-i18n="site.bl.title">被这些页面引用</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.bl.1"><a href="../why-concurrent-programs-break/">两个线程为什么会把程序弄坏：竞态、锁与死锁</a>：→ <a href="#ch1">本页第 1 章</a>；<a href="../why-concurrent-programs-break/#ch2">该文第 2 章</a> → <a href="#ch6">本页第 6 章</a>；<a href="../why-concurrent-programs-break/#ch10">该文第 10 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../../psychology/cognition/what-switching-tasks-costs/">一心多用真的行吗：切换任务要付多少代价</a>：<a href="../../../psychology/cognition/what-switching-tasks-costs/#ch2">该文第 2 章</a> → <a href="#ch1">本页第 1 章</a>；<a href="../../../psychology/cognition/what-switching-tasks-costs/#ch7">该文第 7 章</a> → <a href="#ch4">本页第 4 章</a></li>
     </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
@@ -484,10 +485,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>R. H. Arpaci-Dusseau、A. C. Arpaci-Dusseau，《操作系统导论》（Operating Systems: Three Easy Pieces），第 4 章（进程）、第 6 章（受限直接执行：时钟中断和上下文切换）、第 7 章（调度入门：FIFO、SJF、STCF、RR 和本文第 2、3 章的例子）、第 8 章（多级反馈队列和它的五条规则）、第 9 章（比例份额：彩票、步长、CFS）、第 10 章（多处理器调度）、第 26 章（线程）。F. J. Corbató 等，CTSS，1962 年。C. A. Waldspurger、W. E. Weihl，彩票调度，OSDI 1994；步长调度，1995 年麻省理工学院技术报告。I. Stoica 等，EEVDF，1990 年代中期。L. Sha、R. Rajkumar、J. P. Lehoczky，《优先级继承协议》，IEEE Transactions on Computers，1990 年。G. Reeves 关于火星探路者重启的说明（1997 年 12 月）。R. D. Blumofe、C. E. Leiserson，工作窃取调度，1990 年代。J. Dean、L. A. Barroso，《大规模下的尾巴》，Communications of the ACM，2013 年。Linux 的版本号、年份和默认值凭记忆写成，未逐条核对。</p><p><strong>模型。</strong>第 1 章：一颗 CPU、毫秒为单位的时钟，协作式下程序自己阻塞才换人，时钟中断下每个间隔检查一次是否有人在等。第 2 章：FIFO、SJF、STCF、RR 和一个三级 MLFQ，复现 OSTEP 第 7 章的例子；SJF 最优性用穷举所有排法验证。第 3 章：时间片轮转加上每次切换的固定开销和换人后的半速热身，两者都是调出来的参数。第 4 章：OSTEP 第 8 章的规则，三级、时间片 10、20、40 毫秒，作业节奏是调出来的。第 5 章：彩票（固定种子的伪随机数）和步长调度，票数 3 : 2 : 1。第 6 章：固定优先级、一把锁，有无优先级继承。第 8 章：单服务台排队的公式 ρ/(1 − ρ)。这篇文章由 Claude（Anthropic 的 AI）写成，尚未经过人工评审。</p></div></footer>
 
-<script src="models.js?v=20261223a"></script>
-<script src="copy.zh.js?v=20261223a"></script>
-<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
-<script src="app.js?v=20261223a"></script>
-<script defer src="../../../site-nav.js?v=sn-20261223d"></script>
+<script src="models.js?v=20261223b"></script>
+<script src="copy.zh.js?v=20261223b"></script>
+<script src="copy.en.js?v=20261223b" onerror="void 0"></script>
+<script src="app.js?v=20261223b"></script>
+<script defer src="../../../site-nav.js?v=sn-20261224a"></script>
 </body>
 </html>

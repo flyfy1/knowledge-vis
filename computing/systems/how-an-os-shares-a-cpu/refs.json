@@ -63,6 +63,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch3.limit",
+   "to": "what-switching-tasks-costs",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch5.p1",
    "to": "how-containers-isolate-a-process",
    "anchor": "ch6"
@@ -143,6 +148,19 @@
     {
      "from": "ch10",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "what-switching-tasks-costs",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    },
+    {
+     "from": "ch7",
+     "to": "ch4"
     }
    ]
   }

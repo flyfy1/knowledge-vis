@@ -201,7 +201,8 @@ const STR = {
     "site.bl.4": "<a href=\"../../../economics/markets/why-a-few-firms-win/\">为什么总是少数几家公司拿走整个市场</a>：<a href=\"../../../economics/markets/why-a-few-firms-win/#ch13\">该文第 13 章</a>",
     "site.bl.5": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.6": "<a href=\"../../calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../../calculus/the-best-under-constraints/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.7": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../society/civics/same-votes-different-winner/#ch10\">该文第 10 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.7": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../society/civics/same-votes-different-winner/#ch10\">该文第 10 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.8": "<a href=\"../../../society/work/how-negotiation-works/\">谈判技巧背后的道理：底线、BATNA 和先开价</a>：<a href=\"../../../society/work/how-negotiation-works/#ch7\">该文第 7 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -403,7 +404,8 @@ const STR = {
     "site.bl.4": "<a href=\"../../../economics/markets/why-a-few-firms-win/\">Why Do a Few Companies End Up Owning Whole Markets?</a>: <a href=\"../../../economics/markets/why-a-few-firms-win/#ch13\">its chapter 13</a>",
     "site.bl.5": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">What a Tonne of Carbon Should Cost</a>: <a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.6": "<a href=\"../../calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../../calculus/the-best-under-constraints/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.7": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../society/civics/same-votes-different-winner/#ch10\">its chapter 10</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.7": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../society/civics/same-votes-different-winner/#ch10\">its chapter 10</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.8": "<a href=\"../../../society/work/how-negotiation-works/\">How Negotiation Works: BATNA, First Offers and Fair Splits</a>: <a href=\"../../../society/work/how-negotiation-works/#ch7\">its chapter 7</a>"
   }
 };
 let currentLang = 'en';

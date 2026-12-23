@@ -43,7 +43,7 @@ A **Kalman filter** estimates something as the readings come in. Each step does 
 
 Why K is the best weight {#x0h3 .sub tag=h3 i18n=text}
 
-Two independent position reports, each with its own error. In what proportion should you mix them so that the blend is as accurate as possible? Describe the typical size of an error by its **standard deviation σ** (in metres): σₚ for the prediction, σᵣ for the measurement. Their squares are **variances**: P = σₚ² for the prediction, R = σᵣ² for the measurement. The blend is estimate = (1 − w)·prediction + w·measurement, where w is the weight on the measurement. With independent errors, the blend has variance **(1 − w)²P + w²R**. That is smallest at **w = K = P / (P + R)**, and this K is the **Kalman gain**: whichever report has the smaller variance gets the bigger say. {#s0e .explain}
+Two independent position reports, each with its own error. In what proportion should you mix them so that the blend is as accurate as possible? Describe the typical size of an error by its **standard deviation σ** (in metres): σₚ for the prediction, σᵣ for the measurement. Their squares are **variances**: P = σₚ² for the prediction, R = σᵣ² for the measurement. The blend is estimate = (1 − w)·prediction + w·measurement, where w is the weight on the measurement. With independent errors, the blend has variance **(1 − w)²P + w²R**. That is smallest at **w = K = P / (P + R)**, and this K is the **Kalman gain**: whichever report has the smaller variance gets the bigger say. For what happens in a tunnel, with no satellites in reach, see [[how-gps-finds-you#ch8|How Does GPS Work, chapter 8]]. {#s0e .explain}
 
 ::: html step0-2
 s0t: "The prediction says 10.0 m, the laser says 11.2 m. Which number do you use?"

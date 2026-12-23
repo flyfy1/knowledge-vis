@@ -61,15 +61,6 @@
    ]
   },
   {
-   "from": "doppler-effect",
-   "links": [
-    {
-     "from": "step5",
-     "to": "step0"
-    }
-   ]
-  },
-  {
    "from": "interference",
    "links": [
     {

@@ -756,7 +756,8 @@ chapters.push(
   ['固态电池', 'solid-state battery', BAT + '#ch9'],
   ['收益率曲线', 'yield curve', RATE + '#ch3'],
   ['泰勒规则', 'Taylor rule', RATE + '#ch6'],
-  ['VSEPR', 'VSEPR', BOND + '#ch6'],
+  // Since 2026-12-24 the lesson on molecular shapes carries VSEPR in its title, so it answers the bare word.
+  ['VSEPR', 'VSEPR', 'chemistry/matter/molecular-shapes/'],
   ['光刻机', 'EUV lithography', CHIP + '#ch6'],
   ['暗硅', 'dark silicon', CHIP + '#ch4'],
   ['pn 结', 'pn junction', CHIP + '#ch2'],
@@ -1415,6 +1416,110 @@ chapters.push(
   ['夫妻吵架原因', 'why do couples fight', COUPLE + '#ch6'],
   ['要求退缩模式', 'demand withdraw pattern', COUPLE + '#ch7'],
   ['重建信任', 'how to rebuild trust', COUPLE + '#ch10'],
+);
+// why-3d-prints-fail (2026-12-23, engineering/making).
+const PRINT3D = 'engineering/making/why-3d-prints-fail/';
+chapters.push(
+  ['3D 打印切片', 'how does 3D printing work', PRINT3D + '#ch1'],
+  ['层间附着力', 'layer adhesion', PRINT3D + '#ch2'],
+  ['3D 打印各向异性', '3D prints breaking along layers', PRINT3D + '#ch3'],
+  ['3D 打印翘边', 'why do 3D prints warp', PRINT3D + '#ch4'],
+  ['最大挤出流量', 'why does 3D printing take so long', PRINT3D + '#ch7'],
+  ['光固化打印', 'resin 3D printing', PRINT3D + '#ch9'],
+);
+// why-performance-ratings-go-wrong (2026-12-23, society/work).
+const RATING = 'society/work/why-performance-ratings-go-wrong/';
+chapters.push(
+  ['绩效评分不公平', 'performance review bias', RATING + '#ch1'],
+  ['光环效应', 'halo effect', RATING + '#ch2'],
+  ['评分者间信度', 'inter-rater reliability', RATING + '#ch3'],
+  ['绩效正态分布', 'performance review bell curve', RATING + '#ch5'],
+  ['末位淘汰', 'stack ranking', RATING + '#ch6'],
+  ['彼得原理', 'Peter principle', RATING + '#ch9'],
+);
+// what-switching-tasks-costs (2026-12-23, psychology/cognition).
+const SWITCHING = 'psychology/cognition/what-switching-tasks-costs/';
+chapters.push(
+  ['切换成本', 'is multitasking a myth', SWITCHING + '#ch2'],
+  ['一心二用', 'can you do two things at once', SWITCHING + '#ch3'],
+  ['工作被打断', 'interruptions cause errors', SWITCHING + '#ch4'],
+  ['注意力残留', 'attention residue', SWITCHING + '#ch5'],
+  ['在制品限制', 'WIP limit', SWITCHING + '#ch7'],
+  ['媒体多任务', 'media multitasking', SWITCHING + '#ch8'],
+);
+// how-genes-become-traits (2026-12-23, biology/cells).
+const GENES = 'biology/cells/how-genes-become-traits/';
+chapters.push(
+  ['基因表达', 'gene expression', GENES + '#ch2'],
+  ['乳糖操纵子', 'how are genes turned on and off', GENES + '#ch3'],
+  ['上位效应', 'is eye color controlled by one gene', GENES + '#ch4'],
+  ['多基因遗传', 'polygenic inheritance', GENES + '#ch5'],
+  ['GWAS 是什么', 'genome-wide association study', GENES + '#ch6'],
+  ['遗传率', 'heritability', GENES + '#ch7'],
+  ['基因检测准不准', 'are genetic tests accurate', GENES + '#ch9'],
+);
+// how-negotiation-works (2026-12-23, society/work).
+const DEAL = 'society/work/how-negotiation-works/';
+chapters.push(
+  ['谈判底线', 'BATNA meaning', DEAL + '#ch1'],
+  ['可能成交区间', 'ZOPA negotiation', DEAL + '#ch2'],
+  ['纳什讨价还价解', 'Nash bargaining', DEAL + '#ch3'],
+  ['要不要先报价', 'should you make the first offer', DEAL + '#ch5'],
+  ['双赢谈判', 'integrative negotiation', DEAL + '#ch6'],
+  ['谈判破裂原因', 'why negotiations fail', DEAL + '#ch7'],
+);
+// how-gps-finds-you (2026-12-23, tech/networks).
+const GPS = 'tech/networks/how-gps-finds-you/';
+chapters.push(
+  ['扩频通信', 'how GPS signals are received below noise', GPS + '#ch3'],
+  ['手机海拔为什么不准', 'why is GPS altitude inaccurate', GPS + '#ch4'],
+  ['GPS 精度', 'how accurate is GPS', GPS + '#ch5'],
+  ['城市峡谷', 'urban canyon', GPS + '#ch6'],
+  ['室内定位', 'indoor positioning', GPS + '#ch8'],
+  ['载波相位', 'carrier phase', GPS + '#ch10'],
+);
+// how-a-home-language-gets-lost (2026-12-23, language/change).
+const HOMELANG = 'language/change/how-a-home-language-gets-lost/';
+chapters.push(
+  ['母语会忘吗', 'can you forget your native language', HOMELANG + '#ch1'],
+  ['听得懂不会说', 'receptive bilingual', HOMELANG + '#ch2'],
+  ['传承语', 'heritage language loss', HOMELANG + '#ch3'],
+  ['语言转用', 'language shift', HOMELANG + '#ch7'],
+  ['语言竞争模型', 'why do languages die', HOMELANG + '#ch9'],
+  ['怎样让孩子保住母语', 'heritage language maintenance', HOMELANG + '#ch10'],
+);
+// what-consciousness-is (2026-12-23, philosophy/mind).
+const CONSCIOUS = 'philosophy/mind/what-consciousness-is/';
+chapters.push(
+  ['意识的难问题', 'hard problem of consciousness', CONSCIOUS + '#ch2'],
+  ['盲视', 'blindsight', CONSCIOUS + '#ch3'],
+  ['全局工作空间理论', 'global workspace theory', CONSCIOUS + '#ch6'],
+  ['整合信息理论', 'integrated information theory', CONSCIOUS + '#ch7'],
+  ['对抗式合作', 'Cogitate consortium', CONSCIOUS + '#ch8'],
+  ['身心问题', 'mind-body problem', CONSCIOUS + '#ch9'],
+  ['AI 有意识吗', 'can AI be conscious', CONSCIOUS + '#ch11'],
+);
+// how-prices-are-chosen (2026-12-23, economics/markets).
+const PRICES = 'economics/markets/how-prices-are-chosen/';
+chapters.push(
+  ['支付意愿', 'willingness to pay', PRICES + '#ch1'],
+  ['三档套餐', 'three-tier pricing', PRICES + '#ch3'],
+  ['打包定价', 'bundle pricing', PRICES + '#ch5'],
+  ['动态定价', 'dynamic pricing', PRICES + '#ch7'],
+  ['9.9 元定价', 'charm pricing', PRICES + '#ch8'],
+  ['自动续费', 'subscription trap', PRICES + '#ch9'],
+  ['千人千价', 'surveillance pricing', PRICES + '#ch10'],
+);
+// why-some-things-go-viral (2026-12-23, society/networks).
+const VIRAL = 'society/networks/why-some-things-go-viral/';
+chapters.push(
+  ['分支过程', 'viral coefficient', VIRAL + '#ch3'],
+  ['病毒式传播', 'structural virality', VIRAL + '#ch4'],
+  ['走红靠运气吗', 'is going viral luck', VIRAL + '#ch5'],
+  ['标题党', 'clickbait', VIRAL + '#ch6'],
+  ['谣言为什么传得快', 'does false news spread faster than truth', VIRAL + '#ch7'],
+  ['爆款能预测吗', 'can you predict what will go viral', VIRAL + '#ch9'],
+  ['推荐页', 'how social media algorithms decide what you see', VIRAL + '#ch10'],
 );
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';

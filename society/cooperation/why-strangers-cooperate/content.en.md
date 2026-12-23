@@ -469,7 +469,7 @@ In 2016 and 2018 two teams repeated a number of well-known experiments. Of 18 in
 ### Fairly solid {#h.ok .sub3}
 
 - **Giving falls over time in the token game, and is higher with punishment.** Both have been seen in many laboratories. In 2023 seven laboratories together repeated a study in which people chose between a group with punishment and one without. About a thousand people took part, and the standard set in advance was met in five of the seven. {#a1}
-- **People do not look only at their own share.** In 2001 anthropologists and economists took a sharing game to 15 small-scale societies. One person proposes a split, and the other can refuse, in which case neither gets anything. Nowhere did people act purely on their own gain. Average offers ranged from 26% to 58%, a very wide spread. {#a2}
+- **People do not look only at their own share.** In 2001 anthropologists and economists took a sharing game to 15 small-scale societies. One person proposes a split, and the other can refuse, in which case neither gets anything. Nowhere did people act purely on their own gain. Average offers ranged from 26% to 58%, a very wide spread. For why people would rather get nothing than accept, see [[how-negotiation-works#ch4|How Negotiation Works, chapter 4]]. {#a2}
 - **Talking helps.** When people may discuss what to do, cooperation usually rises, even if nothing they say is binding. {#a3}
 
 ### Not repeated {#h.no .sub3}

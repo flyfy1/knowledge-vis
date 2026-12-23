@@ -1,91 +1,328 @@
-/* shared runtime: canvas fit, nav, loop, quiz. Page model + drawing follow. */
-const $=function(id){return document.getElementById(id)};
-const C={bg:'#0a0e14',panel:'#161b22',line:'#2b3547',text:'#e8edf4',muted:'#9aa7b8',acc:'#6ee7ff',acc2:'#ffb454',acc3:'#ff7a93',good:'#7ee2a8',vio:'#b49cff'};
-const DRAW={},TICK={},VIS={};
-const REDUCE=typeof matchMedia!=='undefined'&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-function fit(cv){const w=Math.max(160,Math.floor(cv.clientWidth)),h=+cv.dataset.h||300,d=Math.min(window.devicePixelRatio||1,3);cv.style.height=h+'px';const bw=Math.round(w*d),bh=Math.round(h*d);if(cv.width!==bw)cv.width=bw;if(cv.height!==bh)cv.height=bh;const x=cv.getContext('2d');x.setTransform(d,0,0,d,0,0);return{x:x,w:w,h:h}}
-function redraw(i){const cv=$('s'+i+'-canvas');if(!cv||!DRAW[i])return;const f=fit(cv);f.x.clearRect(0,0,f.w,f.h);DRAW[i](f.x,f.w,f.h)}
-function redrawAll(){for(const i in DRAW)redraw(i)}
-function txt(x,s,px,py,col,size,al){x.fillStyle=col||C.text;x.font=(size||13)+'px system-ui,sans-serif';x.textAlign=al||'left';x.fillText(s,px,py)}
-function line(x,x1,y1,x2,y2,col,lw){x.strokeStyle=col;x.lineWidth=lw||1;x.beginPath();x.moveTo(x1,y1);x.lineTo(x2,y2);x.stroke()}
-function dot(x,px,py,r,col){x.fillStyle=col;x.beginPath();x.arc(px,py,r,0,6.2832);x.fill()}
-function arrow(x,x1,y1,x2,y2,col,lw){line(x,x1,y1,x2,y2,col,lw||2);const a=Math.atan2(y2-y1,x2-x1),s=7;x.fillStyle=col;x.beginPath();x.moveTo(x2,y2);x.lineTo(x2-s*Math.cos(a-0.45),y2-s*Math.sin(a-0.45));x.lineTo(x2-s*Math.cos(a+0.45),y2-s*Math.sin(a+0.45));x.closePath();x.fill()}
-function ro(id,html){const e=$(id);if(e)e.innerHTML=html}
-function fx(v,n){return (+v).toFixed(n===undefined?2:n)}
-const FMT={};
-function slider(id,fmt,cb){const e=$(id);FMT[id]=function(){$(id+'-v').textContent=fmt(+e.value)};FMT[id]();e.addEventListener('input',function(){FMT[id]();cb(+e.value)})}
-function btn(id,cb){$(id).addEventListener('click',cb)}
-let _raf=0,_last=0;
-function loop(ts){_raf=0;const dt=Math.min(0.05,(ts-_last)/1000||0);_last=ts;let any=false;for(const i in TICK){if(VIS[i]&&TICK[i](dt))any=true}if(any&&!document.hidden)_raf=requestAnimationFrame(loop)}
-function kick(){if(!_raf&&!document.hidden){_last=performance.now();_raf=requestAnimationFrame(loop)}}
-let QUIZ={ans:-1,pick:-1,step:0};
-function renderQuiz(){const e=$('q-ro');if(!e)return;if(QUIZ.pick<0){e.textContent='';return}const ok=QUIZ.pick===QUIZ.ans;e.className='readout'+(ok?' ok':'');e.textContent=(ok?t('qRight')+' '+t('qwhy'):t('qWrong',{n:QUIZ.step}))}
-function bootCommon(page){
-  applyLang(getLang());
-  document.querySelectorAll('#langToggle button').forEach(function(b){b.addEventListener('click',function(){applyLang(b.dataset.lang);FMT_ALL();renderQuiz();page.render()})});
-  const secs=[].slice.call(document.querySelectorAll('.step')),links=[].slice.call(document.querySelectorAll('.step-nav a'));
-  function onScroll(){let cur=0;for(let i=0;i<secs.length;i++){if(secs[i].getBoundingClientRect().top<innerHeight*0.4)cur=i}links.forEach(function(a,i){a.classList.toggle('active',i===cur);if(i===cur)a.setAttribute('aria-current','step');else a.removeAttribute('aria-current')})}
-  addEventListener('scroll',onScroll,{passive:true});onScroll();
-  if(typeof IntersectionObserver!=='undefined'){const io=new IntersectionObserver(function(es){es.forEach(function(e){VIS[e.target.dataset.step]=e.isIntersecting;if(e.isIntersecting)kick()})},{threshold:0.05});secs.forEach(function(s){io.observe(s)})}else secs.forEach(function(s){VIS[s.dataset.step]=true});
-  document.addEventListener('visibilitychange',function(){if(!document.hidden)kick()});
-  let rt=0;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(redrawAll,60)});
-  document.querySelectorAll('[data-q-opt]').forEach(function(b){b.addEventListener('click',function(){QUIZ.pick=+b.dataset.qOpt;renderQuiz()})});
-  page.init();page.render();
+'use strict';
+// Titration-curve lesson, first written as a parallel edition and moved here on 2026-12-23 by claude-opus-5-6. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Every curve, marker and readout comes from window.TITR_MODEL (model.js). Canvas text is limited to
+// panel titles and axis ticks laid out in fixed rows; legends and numbers live in the DOM.
+(function () {
+
+const $ = id => document.getElementById(id);
+const M = window.TITR_MODEL;
+const t = (...a) => window.t(...a);
+const C = { cyan: '#67d7f9', orange: '#ffb454', green: '#7ee2a8', pink: '#ff7a93', violet: '#b79cff', muted: '#9aaabd', grid: '#22303f', axis: '#4a5f78', text: '#e8edf4', bg: '#0d1621', ghost: '#8696aa', raw: '#55657a', track: '#1b2836' };
+const reduceMotion = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const num = id => Number($(id).value);
+// Trim trailing zeros only when there is a decimal point (so toFixed(0) values such as 90 stay 90).
+const fmtRaw = (v, d = 2) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; let s = v.toFixed(d); if (s.indexOf('.') >= 0) s = s.replace(/0+$/, '').replace(/\.$/, ''); return s; };
+const fmt = (...a) => fmtRaw(...a).replace(/^-/, '−');
+const signedPct = r => (r < 0 ? '−' : '+') + Math.abs(r * 100).toFixed(2) + '%';
+const cText = c => c === 0.1 ? '0.100' : c === 0.01 ? '0.0100' : '0.00100';
+const kindName = k => t(k === 'strong' ? 'kindStrong' : 'kindWeak');
+
+function fitCanvas(canvas) {
+  const dpr = Math.min(3, window.devicePixelRatio || 1);
+  const width = Math.max(240, canvas.clientWidth || 600);
+  if (!canvas.dataset.h) { canvas.dataset.h = canvas.getAttribute('height') || 300; canvas.style.height = canvas.dataset.h + 'px'; }
+  const height = Number(canvas.dataset.h);
+  if (canvas.width !== Math.round(width * dpr) || canvas.height !== Math.round(height * dpr)) { canvas.width = Math.round(width * dpr); canvas.height = Math.round(height * dpr); }
+  const ctx = canvas.getContext('2d');
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, width, height);
+  ctx.fillStyle = C.bg; ctx.fillRect(0, 0, width, height);
+  return { ctx, W: width, H: height };
 }
-function FMT_ALL(){for(const k in FMT)FMT[k]()}
+function fitText(ctx, text, X, Y, maxW, { size = 12, weight = 600, color = C.text, align = 'left' } = {}) {
+  ctx.save(); ctx.fillStyle = color; ctx.textAlign = align;
+  do { ctx.font = `${weight} ${size}px system-ui,sans-serif`; if (ctx.measureText(text).width <= maxW) break; size -= 0.5; } while (size > 8);
+  ctx.fillText(text, X, Y); ctx.restore();
+}
+// A plot panel with its title in its own row above; tick labels left of / below the plot.
+function plot(ctx, W, o) {
+  const P = { l: o.left || 34, r: W - 14, t: o.top, b: o.bottom };
+  const x = v => P.l + (v - o.xMin) / (o.xMax - o.xMin) * (P.r - P.l);
+  const y = v => P.b - (v - o.yMin) / (o.yMax - o.yMin) * (P.b - P.t);
+  ctx.save(); ctx.lineWidth = 1; ctx.font = '11px system-ui,sans-serif'; ctx.fillStyle = C.muted;
+  o.yTicks.forEach(v => { ctx.strokeStyle = C.grid; ctx.beginPath(); ctx.moveTo(P.l, y(v)); ctx.lineTo(P.r, y(v)); ctx.stroke(); ctx.textAlign = 'right'; ctx.fillText(fmt(v, 1), P.l - 6, y(v) + 4); });
+  ctx.textAlign = 'center';
+  const xt = (P.r - P.l) / o.xTicks.length < 30 && o.xTicksNarrow ? o.xTicksNarrow : o.xTicks;
+  xt.forEach(v => { ctx.strokeStyle = C.axis; ctx.beginPath(); ctx.moveTo(x(v), P.b); ctx.lineTo(x(v), P.b + 4); ctx.stroke(); ctx.fillText(fmt(v, 2), x(v), P.b + 16); });
+  ctx.strokeStyle = C.axis; ctx.beginPath(); ctx.moveTo(P.l, P.b); ctx.lineTo(P.r, P.b); ctx.stroke();
+  ctx.restore();
+  if (o.title) fitText(ctx, o.title, 8, P.t - 12, W - 16);
+  return { x, y, P };
+}
+function clipTo(ctx, m) { ctx.save(); ctx.beginPath(); ctx.rect(m.P.l, m.P.t - 2, m.P.r - m.P.l, m.P.b - m.P.t + 4); ctx.clip(); }
+function line(ctx, m, pts, color, lw = 2, dash = null) {
+  clipTo(ctx, m); ctx.strokeStyle = color; ctx.lineWidth = lw; if (dash) ctx.setLineDash(dash);
+  ctx.beginPath(); pts.forEach(([a, b], i) => { if (!i) ctx.moveTo(m.x(a), m.y(b)); else ctx.lineTo(m.x(a), m.y(b)); }); ctx.stroke(); ctx.restore();
+}
+function vdash(ctx, m, v, color = C.pink) {
+  ctx.save(); ctx.strokeStyle = color; ctx.globalAlpha = 0.8; ctx.setLineDash([4, 4]); ctx.lineWidth = 1.4;
+  ctx.beginPath(); ctx.moveTo(m.x(v), m.P.t); ctx.lineTo(m.x(v), m.P.b); ctx.stroke(); ctx.restore();
+}
+function dot(ctx, X, Y, color, r = 5.5, ring = false) {
+  ctx.save(); ctx.beginPath(); ctx.arc(X, Y, r, 0, 7);
+  if (ring) { ctx.fillStyle = C.bg; ctx.fill(); ctx.strokeStyle = color; ctx.lineWidth = 2.5; ctx.stroke(); } else { ctx.fillStyle = color; ctx.fill(); ctx.strokeStyle = C.bg; ctx.lineWidth = 1.5; ctx.stroke(); }
+  ctx.restore();
+}
+// Curve sampled densely near the equivalence point so the cliff is drawn sharply.
+function dense(kind, pKa, c, v0, v1) {
+  const pts = [], add = V => pts.push([V, M.pH(kind, pKa, c, V)]);
+  const n = 240; for (let i = 0; i <= n; i++) add(v0 + (v1 - v0) * i / n);
+  for (let V = Math.max(v0, 24); V <= Math.min(v1, 26); V += 0.005) add(V);
+  return pts.sort((a, b) => a[0] - b[0]);
+}
 
-/* Titration: V0 = 25 mL acid titrated with base of the same concentration c (default 0.1 M). pH from charge balance. */
-const MODEL={
-  V0:25,KW:1e-14,KA:1.8e-5,
-  pH(kind,ca,cb,V,ka){const V0=MODEL.V0,vt=V0+V,na=cb*V/vt,ct=ca*V0/vt;if(kind==='s'){const e=na-ct;if(Math.abs(e)<1e-18)return 7;if(e<0){const h=(-e+Math.sqrt(e*e+4*MODEL.KW))/2;return-Math.log10(h)}const oh=(e+Math.sqrt(e*e+4*MODEL.KW))/2;return 14+Math.log10(oh)}
-    const f=lh=>{const h=Math.pow(10,lh);return h+na-ct*ka/(ka+h)-MODEL.KW/h};let lo=-14,hi=0;for(let i=0;i<80;i++){const m=(lo+hi)/2;if(f(m)>0)hi=m;else lo=m}return-(lo+hi)/2},
-  veq(ca,cb){return ca*MODEL.V0/cb},
-  slope(kind,ca,cb,V,ka){const d=0.01,a=Math.max(0,V-d),b=V+d;return(MODEL.pH(kind,ca,cb,b,ka)-MODEL.pH(kind,ca,cb,a,ka))/(b-a)},
-  steepest(kind,ca,cb,ka){let best=0,bv=0;for(let i=0;i<=1000;i++){const V=i*0.05,s=MODEL.slope(kind,ca,cb,V,ka);if(s>best){best=s;bv=V}}return bv},
-  frac(pH,pk){return 1/(1+Math.pow(10,pk-pH))},
-  endV(kind,ca,cb,ka,pk){let lo=0,hi=100;if(MODEL.pH(kind,ca,cb,0,ka)>=pk)return 0;for(let i=0;i<60;i++){const m=(lo+hi)/2;if(MODEL.pH(kind,ca,cb,m,ka)<pk)lo=m;else hi=m}return(lo+hi)/2},
-  IND:{mo:{pk:3.7,a:[231,76,60],b:[240,220,70],lo:3.1,hi:4.4,name:'iMoN'},btb:{pk:7.0,a:[240,220,70],b:[60,110,220],lo:6.0,hi:7.6,name:'iBtbN'},pp:{pk:9.3,a:[235,240,245],b:[232,60,160],lo:8.2,hi:10,name:'iPpN'}},
-  unknown(seed){const s=Math.sin(seed*12.9898)*43758.5453;return 0.05+0.1*(s-Math.floor(s))}
-};
-const S={k0:'s',v0:0,k1:'s',v1:20,pka:4.75,v2:12.5,c3:-1,ind:'pp',k3:'s',v4:0,seed:3,done:null};
-const kaOf=kind=>kind==='w'?MODEL.KA:null;
-function frame(w,h){const narrow=w<520;return narrow?{fl:{x:0,y:0,w:w,h:90},p:{x:44,y:100,w:w-60,h:h-130}}:{fl:{x:0,y:0,w:Math.floor(w*0.24),h:h},p:{x:Math.floor(w*0.24)+34,y:14,w:w-Math.floor(w*0.24)-50,h:h-44}}}
-function flask(x,r,fill,rgb){const cx=r.x+r.w/2,cy=r.y+r.h/2,hh=Math.min(r.h-20,110),ww=Math.min(r.w-20,70);x.strokeStyle=C.muted;x.lineWidth=2;x.strokeRect(cx-ww/2,cy-hh/2,ww,hh);const lv=hh*Math.min(1,fill);x.fillStyle='rgba('+rgb.join(',')+',.75)';x.fillRect(cx-ww/2+1,cy+hh/2-lv,ww-2,lv-1)}
-function axes(x,p,xl,yl){x.strokeStyle=C.line;x.lineWidth=1;x.strokeRect(p.x,p.y,p.w,p.h);txt(x,yl,p.x+4,p.y+13,C.muted,12);txt(x,xl,p.x+p.w-4,p.y+p.h+14,C.muted,12,'right')}
-function curve(x,p,f,v1,col,lw,dash){x.setLineDash(dash?[5,4]:[]);x.strokeStyle=col;x.lineWidth=lw;x.beginPath();const n=200;for(let i=0;i<=n;i++){const V=Math.min(50,v1)*i/n,px=p.x+p.w*V/50,py=p.y+p.h*(1-f(V)/14);i?x.lineTo(px,py):x.moveTo(px,py)}x.stroke();x.setLineDash([])}
-const PH=(kind,ca,cb,ka)=>V=>MODEL.pH(kind,ca,cb,V,ka);
-function note(V,veq){return Math.abs(V-veq)<0.26?t('nAt'):(V<veq?t('nBefore'):t('nAfter'))}
-DRAW[0]=function(x,w,h){const F=frame(w,h),p=F.p,kind=S.k0,f=PH(kind,0.1,0.1,kaOf(kind));flask(x,F.fl,(25+S.v0)/80,[110,170,230]);axes(x,p,'V (mL)','pH');curve(x,p,f,50,'rgba(160,170,185,.25)',1,true);curve(x,p,f,S.v0,C.acc2,3);dot(x,p.x+p.w*S.v0/50,p.y+p.h*(1-f(S.v0)/14),6,C.acc);line(x,p.x+p.w*0.5,p.y,p.x+p.w*0.5,p.y+p.h,'rgba(126,226,168,.4)',1)};
-function kindName(k){return k==='s'?t('aStrong'):t('aWeak')}
-function r0(){const f=PH(S.k0,0.1,0.1,kaOf(S.k0));ro('s0-ro',t('r0',{kind:kindName(S.k0),v:fx(S.v0,1),ph:fx(f(S.v0),2),veq:fx(MODEL.veq(0.1,0.1),1),note:note(S.v0,25)}))}
-DRAW[1]=function(x,w,h){const F=frame(w,h),p=F.p,kind=S.k1,ka=kaOf(kind),f=PH(kind,0.1,0.1,ka);flask(x,F.fl,(25+S.v1)/80,[110,170,230]);axes(x,p,'V (mL)','pH');curve(x,p,f,50,C.acc2,2.5);dot(x,p.x+p.w*S.v1/50,p.y+p.h*(1-f(S.v1)/14),6,C.acc);
-  const sl=MODEL.slope(kind,0.1,0.1,S.v1,ka),bh=Math.min(1,sl/4)*p.h*0.8;x.fillStyle='rgba(255,180,84,.6)';x.fillRect(p.x+p.w*S.v1/50-6,p.y+p.h-bh,12,bh)};
-function r1(){const ka=kaOf(S.k1),sl=MODEL.slope(S.k1,0.1,0.1,S.v1,ka);ro('s1-ro',t('r1',{kind:kindName(S.k1),v:fx(S.v1,1),ph:fx(MODEL.pH(S.k1,0.1,0.1,S.v1,ka),2),slope:fx(sl,2),vmax:fx(MODEL.steepest(S.k1,0.1,0.1,ka),2),veq:'25.0'}))}
-DRAW[2]=function(x,w,h){const F=frame(w,h),p=F.p,ka=Math.pow(10,-S.pka),f=PH('w',0.1,0.1,ka),g=PH('s',0.1,0.1,null);flask(x,F.fl,(25+S.v2)/80,[110,170,230]);axes(x,p,'V (mL)','pH');curve(x,p,g,50,'rgba(160,170,185,.6)',1.5,true);curve(x,p,f,50,C.acc2,3);
-  line(x,p.x+p.w*0.25,p.y,p.x+p.w*0.25,p.y+p.h,C.good,1);const yk=p.y+p.h*(1-S.pka/14);x.setLineDash([3,4]);line(x,p.x,yk,p.x+p.w,yk,C.acc,1);x.setLineDash([]);txt(x,'pKₐ',p.x+p.w-4,yk-4,C.acc,12,'right');dot(x,p.x+p.w*S.v2/50,p.y+p.h*(1-f(S.v2)/14),6,C.acc)};
-function r2(){const ka=Math.pow(10,-S.pka),f=PH('w',0.1,0.1,ka);ro('s2-ro',t('r2',{pka:fx(S.pka,2),vh:'12.5',phh:fx(f(12.5),2),phe:fx(f(25),2),v:fx(S.v2,1),ph:fx(f(S.v2),2)}))}
-function c3(){return Math.pow(10,S.c3)}
-function fills(pH,ind){const q=MODEL.frac(pH,ind.pk);return ind.a.map((a,i)=>Math.round(a+(ind.b[i]-a)*q))}
-DRAW[3]=function(x,w,h){const F=frame(w,h),p=F.p,c=c3(),ka=kaOf(S.k3),f=PH(S.k3,c,c,ka),ind=MODEL.IND[S.ind],ve=MODEL.endV(S.k3,c,c,ka,ind.pk);flask(x,F.fl,0.7,fills(f(ve),ind));axes(x,p,'V (mL)','pH');
-  const y1=p.y+p.h*(1-ind.hi/14),y2=p.y+p.h*(1-ind.lo/14);x.fillStyle='rgba('+ind.b.join(',')+',.25)';x.fillRect(p.x,y1,p.w,y2-y1);x.fillStyle='rgba('+ind.a.join(',')+',.12)';curve(x,p,f,50,C.acc2,3);
-  line(x,p.x+p.w*0.5,p.y,p.x+p.w*0.5,p.y+p.h,'rgba(126,226,168,.5)',1);dot(x,p.x+p.w*ve/50,p.y+p.h*(1-f(ve)/14),7,C.acc);line(x,p.x+p.w*ve/50,p.y+p.h,p.x+p.w*ve/50,p.y+p.h-8,C.acc,3)};
-function r3(){const c=c3(),ka=kaOf(S.k3),f=PH(S.k3,c,c,ka),ind=MODEL.IND[S.ind],ve=MODEL.endV(S.k3,c,c,ka,ind.pk),veq=25,v1=MODEL.endV(S.k3,c,c,ka,f(veq)-1.5>0?f(veq)-1.5:0.1),lowPh=f(24.9*1),hiPh=f(25.1);
-  /* leap defined as the pH range between V = 24.9 and 25.1 mL (0.1 mL either side of equivalence) */
-  const pLo=Math.min(f(24.9),f(25.1)),pHi=Math.max(f(24.9),f(25.1));ro('s3-ro',t('r3',{acid:kindName(S.k3),ind:t(ind.name),lo:fx(pLo,1),hi:fx(pHi,1),v1:'24.9',v2:'25.1',pk:fx(ind.pk,1),ve:fx(ve,2),veq:'25.0',err:fx(ve-veq,2),rel:fx(Math.abs(ve-veq)/veq*100,1)}))}
-function ctrue(){return MODEL.unknown(S.seed)}
-DRAW[4]=function(x,w,h){const F=frame(w,h),p=F.p,ct=ctrue(),veq=ct*25/0.1,f=PH('s',ct,0.1,null),ind=MODEL.IND.pp;flask(x,F.fl,(25+S.v4)/80,fills(f(S.v4),ind));axes(x,p,'V (mL)','pH');
-  x.strokeStyle='rgba(160,170,185,.4)';x.lineWidth=1;const y1=p.y+p.h*(1-ind.lo/14);x.setLineDash([3,4]);line(x,p.x,y1,p.x+p.w,y1,C.acc,1);x.setLineDash([]);
-  curve(x,p,f,S.v4,C.acc2,3);dot(x,p.x+p.w*S.v4/50,p.y+p.h*(1-f(S.v4)/14),6,C.acc);if(S.done!==null)line(x,p.x+p.w*S.done/50,p.y,p.x+p.w*S.done/50,p.y+p.h,C.good,2)};
-function r4(){if(S.done!==null){const c=0.1*S.done/25,ct=ctrue();ro('s4-ro',t('r4done',{v:fx(S.done,1),c:fx(c,4),ct:fx(ct,4),err:fx(Math.abs(c-ct)/ct*100,2)}));return}const f=PH('s',ctrue(),0.1,null),ph=f(S.v4);ro('s4-ro',t('r4',{v:fx(S.v4,1),col:ph>=8.2?t('colPink',{ph:fx(ph,1)}):t('colNone',{ph:fx(ph,1)})}))}
-function setActive(ids,on){ids.forEach(id=>$(id).classList.toggle('active',id===on))}
-function init(){
-  slider('s0-v',v=>fx(v,1),v=>{S.v0=v;redraw(0);r0()});btn('s0-strong',()=>{S.k0='s';setActive(['s0-strong','s0-weak'],'s0-strong');redraw(0);r0()});btn('s0-weak',()=>{S.k0='w';setActive(['s0-strong','s0-weak'],'s0-weak');redraw(0);r0()});
-  slider('s1-v',v=>fx(v,1),v=>{S.v1=v;redraw(1);r1()});btn('s1-strong',()=>{S.k1='s';setActive(['s1-strong','s1-weak'],'s1-strong');redraw(1);r1()});btn('s1-weak',()=>{S.k1='w';setActive(['s1-strong','s1-weak'],'s1-weak');redraw(1);r1()});
-  slider('s2-pka',v=>fx(v,2),v=>{S.pka=v;redraw(2);r2()});slider('s2-v',v=>fx(v,1),v=>{S.v2=v;redraw(2);r2()});
-  slider('s3-c',v=>'10^'+fx(v,1),v=>{S.c3=v;redraw(3);r3()});[['mo','s3-mo'],['btb','s3-btb'],['pp','s3-pp']].forEach(([k,id])=>btn(id,()=>{S.ind=k;setActive(['s3-mo','s3-btb','s3-pp'],id);redraw(3);r3()}));btn('s3-strong',()=>{S.k3='s';setActive(['s3-strong','s3-weak'],'s3-strong');redraw(3);r3()});btn('s3-weak',()=>{S.k3='w';setActive(['s3-strong','s3-weak'],'s3-weak');redraw(3);r3()});
-  slider('s4-v',v=>fx(v,1),v=>{S.v4=v;S.done=null;redraw(4);r4()});btn('s4-read',()=>{S.done=S.v4;redraw(4);r4()});btn('s4-new',()=>{S.seed+=1;S.v4=0;S.done=null;$('s4-v').value=0;FMT['s4-v']();redraw(4);r4()});
-  setActive(['s0-strong','s0-weak'],'s0-strong');setActive(['s1-strong','s1-weak'],'s1-strong');setActive(['s3-mo','s3-btb','s3-pp'],'s3-pp');setActive(['s3-strong','s3-weak'],'s3-strong')}
-function render(){redrawAll();r0();r1();r2();r3();r4()}
+/* ---------- shared animation runner (respects reduced motion and hidden pages) ---------- */
+const anims = {};
+function animate(name, ms, frame, done) {
+  stopAnim(name);
+  if (reduceMotion()) { frame(1); if (done) done(); return; }
+  const start = performance.now();
+  const tick = now => {
+    const p = Math.min(1, (now - start) / ms);
+    frame(p);
+    if (p < 1) anims[name] = { id: requestAnimationFrame(tick), frame, done }; else { delete anims[name]; if (done) done(); }
+  };
+  anims[name] = { id: requestAnimationFrame(tick), frame, done };
+}
+function stopAnim(name) { if (anims[name]) { cancelAnimationFrame(anims[name].id); delete anims[name]; } }
+function finishAll() { Object.keys(anims).forEach(k => { const a = anims[k]; cancelAnimationFrame(a.id); delete anims[k]; a.frame(1); if (a.done) a.done(); }); }
 
-QUIZ.ans=2;QUIZ.step=2;
-if(typeof document!=='undefined'&&document.getElementById('langToggle'))bootCommon({init:init,render:render});
+/* ---------- step 0: draw the curve ---------- */
+const s0 = { kind: 'strong', visited: new Uint8Array(501), last: 0, auto: false };
+s0.visited[0] = 1;
+const idx0 = V => Math.round(V * 10);
+function mark0(V) { const i = idx0(V), j = s0.last; for (let q = Math.min(i, j); q <= Math.max(i, j); q++) s0.visited[q] = 1; s0.last = i; }
+function clear0() { s0.visited.fill(0); s0.last = idx0(num('v0')); s0.visited[s0.last] = 1; }
+function draw0() {
+  const V = num('v0'), pk = s0.kind === 'weak' ? M.ACETIC : 0, p = M.pH(s0.kind, pk, 0.1, V);
+  $('v0v').textContent = V.toFixed(1);
+  $('k0s').setAttribute('aria-pressed', s0.kind === 'strong'); $('k0w').setAttribute('aria-pressed', s0.kind === 'weak');
+  const { ctx, W } = fitCanvas($('c0'));
+  const A = plot(ctx, W, { top: 30, bottom: 236, xMin: 0, xMax: 50, yMin: 0, yMax: 14, yTicks: [0, 2, 4, 6, 8, 10, 12, 14], xTicks: [0, 10, 20, 25, 30, 40, 50], xTicksNarrow: [0, 10, 20, 30, 40, 50], title: t('c0a') });
+  vdash(ctx, A, M.VEQ);
+  // visited stretches of the curve (dense near the cliff)
+  clipTo(ctx, A); ctx.strokeStyle = C.text; ctx.lineWidth = 2.4; ctx.beginPath(); let pen = false;
+  const pt = v => { const X = A.x(v), Y = A.y(M.pH(s0.kind, pk, 0.1, v)); if (!pen) { ctx.moveTo(X, Y); pen = true; } else ctx.lineTo(X, Y); };
+  for (let i = 0; i <= 500; i++) {
+    if (!s0.visited[i]) { pen = false; continue; }
+    pt(i / 10);
+    if (i >= 240 && i < 260 && s0.visited[i + 1]) for (let k = 1; k < 20; k++) pt(i / 10 + k * 0.005); // resolve the cliff
+  }
+  ctx.stroke(); ctx.restore();
+  dot(ctx, A.x(V), A.y(p), C.text, 6);
+  // amounts panel on the same horizontal scale: OH⁻ added = 0.100 × V mmol, so x(V) is also x(mmol × 10)
+  fitText(ctx, t('c0b'), 8, 274, W - 16);
+  const r1 = 286, r2 = 314, bh = 20;
+  ctx.fillStyle = 'rgba(232,237,244,0.10)'; ctx.fillRect(A.x(0), r1, A.x(25) - A.x(0), bh);
+  ctx.strokeStyle = C.text; ctx.lineWidth = 1.5; ctx.strokeRect(A.x(0), r1, A.x(25) - A.x(0), bh);
+  ctx.fillStyle = C.track; ctx.fillRect(A.x(0), r2, A.x(50) - A.x(0), bh);
+  ctx.fillStyle = C.cyan; ctx.fillRect(A.x(0), r2, A.x(V) - A.x(0), bh);
+  vdash(ctx, { x: A.x, P: { t: r1 - 4, b: r2 + bh + 4 } }, M.VEQ);
+  ctx.save(); ctx.font = '11px system-ui,sans-serif'; ctx.fillStyle = C.muted; ctx.textAlign = 'center';
+  [0, 1, 2, 3, 4, 5].forEach(m => { const X = A.x(m * 10); ctx.strokeStyle = C.axis; ctx.beginPath(); ctx.moveTo(X, r2 + bh); ctx.lineTo(X, r2 + bh + 4); ctx.stroke(); ctx.fillText(String(m), X, r2 + bh + 16); });
+  ctx.restore();
+  const inv = M.inventory(0.1, V);
+  const state = Math.abs(V - M.VEQ) < 1e-9 ? t('s0eq') : V < M.VEQ ? t('s0before', { left: inv.left.toFixed(2) }) : t('s0after', { sur: inv.surplus.toFixed(2) });
+  $('r0').textContent = t('s0readout', { prog: s0.auto ? t('s0progress', { v: V.toFixed(1) }) : '', v: V.toFixed(1), nb: inv.nB.toFixed(2), state, pH: p.toFixed(2) });
+}
+
+/* ---------- step 1: drop by drop near the end ---------- */
+const s1 = { visited: new Uint8Array(200), auto: false };
+const idx1 = V => Math.round((V - 20) / M.DROP);
+for (let q = 0; q <= idx1(24); q++) s1.visited[q] = 1; // start with 20–24 mL already walked
+function draw1() {
+  const V = num('v1'), i = idx1(V);
+  $('v1v').textContent = V.toFixed(2);
+  const { ctx, W } = fitCanvas($('c1'));
+  const A = plot(ctx, W, { top: 30, bottom: 190, xMin: 20, xMax: 30, yMin: 0, yMax: 14, yTicks: [0, 7, 14], xTicks: [20, 22, 24, 25, 26, 28, 30], xTicksNarrow: [20, 22, 24, 26, 28, 30], title: t('c1a') });
+  vdash(ctx, A, M.VEQ);
+  clipTo(ctx, A); ctx.strokeStyle = C.text; ctx.lineWidth = 2.2;
+  for (let q = 0; q < 200; q++) if (s1.visited[q]) {
+    const v = 20 + q * M.DROP; ctx.beginPath();
+    for (let k = 0; k <= 10; k++) { const u = v + M.DROP * k / 10, X = A.x(u), Y = A.y(M.pH('strong', 0, 0.1, u)); if (!k) ctx.moveTo(X, Y); else ctx.lineTo(X, Y); }
+    ctx.stroke();
+  }
+  ctx.restore();
+  dot(ctx, A.x(V), A.y(M.pH('strong', 0, 0.1, V)), C.cyan, 5.5);
+  const B = plot(ctx, W, { top: 236, bottom: 370, xMin: 20, xMax: 30, yMin: 0, yMax: 3.2, yTicks: [0, 1, 2, 3], xTicks: [20, 22, 24, 25, 26, 28, 30], xTicksNarrow: [20, 22, 24, 26, 28, 30], title: t('c1b') });
+  vdash(ctx, B, M.VEQ);
+  const bw = Math.max(1.2, (B.x(20 + M.DROP) - B.x(20)) * 0.7);
+  for (let q = 0; q < 200; q++) if (s1.visited[q] || q === i) {
+    const v = 20 + q * M.DROP, d = M.dropJump('strong', 0, 0.1, v);
+    ctx.fillStyle = q === i ? C.cyan : C.orange; const X = B.x(v + M.DROP / 2), Y = B.y(Math.min(3.2, d));
+    ctx.fillRect(X - bw / 2, Y, bw, B.y(0) - Y);
+  }
+  const p0 = M.pH('strong', 0, 0.1, V), p1 = M.pH('strong', 0, 0.1, V + M.DROP), inv = M.inventory(0.1, V);
+  const total = s1.visited.reduce((s, v) => s + v, 0);
+  const prog = s1.auto ? t('s1progress', { k: total }) : '';
+  const base = { prog, v: V.toFixed(2), p0: p0.toFixed(2), p1: p1.toFixed(2), d: (p1 - p0).toFixed(2) };
+  let text;
+  if (Math.abs(V - M.VEQ) < 1e-9) text = t('s1eq', base);
+  else if (V < M.VEQ) {
+    const pct = inv.drop / inv.left * 100;
+    text = Math.abs(pct - 100) < 1e-6 ? t('s1last', { ...base, left: inv.left.toFixed(3) }) : t('s1before', { ...base, left: inv.left.toFixed(3), pct: fmt(pct, 1) });
+  } else text = t('s1after', { ...base, sur: inv.surplus.toFixed(3), pct: fmt(inv.drop / inv.surplus * 100, 1) });
+  $('r1').textContent = text;
+}
+
+/* ---------- step 2: weak acid and pKa ---------- */
+function draw2() {
+  const pk = num('pk2');
+  $('pk2v').textContent = pk.toFixed(2);
+  const { ctx, W } = fitCanvas($('c2'));
+  const A = plot(ctx, W, { top: 30, bottom: 300, xMin: 0, xMax: 50, yMin: 0, yMax: 14, yTicks: [0, 2, 4, 6, 7, 8, 10, 12, 14].filter(v => v !== 7), xTicks: [0, 12.5, 20, 25, 30, 40, 50], xTicksNarrow: [0, 10, 20, 30, 40, 50], title: t('c2title') });
+  line(ctx, A, dense('strong', 0, 0.1, 0, 50), C.ghost, 1.6, [5, 4]);
+  line(ctx, A, dense('weak', pk, 0.1, 0, 50), C.cyan, 2.6);
+  const ph = M.pH('weak', pk, 0.1, 12.5), pe = M.pH('weak', pk, 0.1, 25);
+  ctx.save(); ctx.strokeStyle = C.orange; ctx.setLineDash([4, 4]); ctx.lineWidth = 1.3; ctx.globalAlpha = 0.85;
+  ctx.beginPath(); ctx.moveTo(A.P.l, A.y(pk)); ctx.lineTo(A.x(12.5), A.y(pk)); ctx.moveTo(A.x(12.5), A.y(pk)); ctx.lineTo(A.x(12.5), A.P.b); ctx.stroke(); ctx.restore();
+  ctx.save(); ctx.strokeStyle = C.green; ctx.globalAlpha = 0.6; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(A.P.l, A.y(7)); ctx.lineTo(A.P.r, A.y(7)); ctx.stroke(); ctx.restore();
+  vdash(ctx, A, M.VEQ);
+  dot(ctx, A.x(12.5), A.y(ph), C.orange, 6, true);
+  dot(ctx, A.x(25), A.y(pe), C.text, 6);
+  $('r2').textContent = t('s2readout', { pKa: pk.toFixed(2), p0: M.pH('weak', pk, 0.1, 0).toFixed(2), ph: ph.toFixed(2), dh: Math.abs(ph - pk).toFixed(3), pe: pe.toFixed(2) });
+}
+
+/* ---------- step 3: concentration ---------- */
+const s3 = { kind: 'strong', ci: 0 };
+function draw3() {
+  const pk = s3.kind === 'weak' ? M.ACETIC : 0, c = M.CONCS[s3.ci];
+  $('k3s').setAttribute('aria-pressed', s3.kind === 'strong'); $('k3w').setAttribute('aria-pressed', s3.kind === 'weak');
+  M.CONCS.forEach((_, i) => $('c3_' + i).setAttribute('aria-pressed', i === s3.ci));
+  const { ctx, W } = fitCanvas($('c3'));
+  const A = plot(ctx, W, { top: 30, bottom: 300, xMin: 0, xMax: 50, yMin: 0, yMax: 14, yTicks: [0, 2, 4, 6, 8, 10, 12, 14], xTicks: [0, 10, 20, 25, 30, 40, 50], xTicksNarrow: [0, 10, 20, 30, 40, 50], title: t('c3title') });
+  const j = M.jump(s3.kind, pk, c);
+  ctx.save(); ctx.fillStyle = 'rgba(255,180,84,0.16)'; ctx.fillRect(A.P.l, A.y(j.b), A.P.r - A.P.l, A.y(j.a) - A.y(j.b));
+  ctx.strokeStyle = C.orange; ctx.globalAlpha = 0.7; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(A.P.l, A.y(j.a)); ctx.lineTo(A.P.r, A.y(j.a)); ctx.moveTo(A.P.l, A.y(j.b)); ctx.lineTo(A.P.r, A.y(j.b)); ctx.stroke(); ctx.restore();
+  vdash(ctx, A, M.VEQ);
+  M.CONCS.forEach((cc, i) => { if (i !== s3.ci) line(ctx, A, dense(s3.kind, pk, cc, 0, 50), C.raw, 1.6); });
+  line(ctx, A, dense(s3.kind, pk, c, 0, 50), C.cyan, 2.8);
+  $('r3').textContent = t('s3readout', { kind: kindName(s3.kind), c: cText(c), a: j.a.toFixed(2), b: j.b.toFixed(2), h: j.height.toFixed(2) });
+}
+
+/* ---------- step 4: choosing an indicator ---------- */
+const s4 = { kind: 'strong', ci: 0, ind: 'pp' };
+const rgb = c => `rgb(${c[0]},${c[1]},${c[2]})`;
+function layers4(ctx, m, pk, c, ind, j, e) {
+  ctx.save(); clipTo(ctx, m);
+  ctx.fillStyle = 'rgba(255,180,84,0.16)'; ctx.fillRect(m.P.l, m.y(j.b), m.P.r - m.P.l, m.y(j.a) - m.y(j.b));
+  // indicator transition range: a colour strip along the right edge of the plot, centre line across
+  const g = ctx.createLinearGradient(0, m.y(ind.lo), 0, m.y(ind.hi)); g.addColorStop(0, rgb(ind.c[0])); g.addColorStop(1, rgb(ind.c[1]));
+  ctx.fillStyle = g; ctx.fillRect(m.P.r - 14, m.y(ind.hi), 14, m.y(ind.lo) - m.y(ind.hi));
+  ctx.strokeStyle = C.text; ctx.lineWidth = 1; ctx.strokeRect(m.P.r - 14, m.y(ind.hi), 14, m.y(ind.lo) - m.y(ind.hi));
+  ctx.globalAlpha = 0.9; ctx.strokeStyle = rgb(M.indColor(ind, M.midOf(ind))); ctx.setLineDash([6, 3]); ctx.lineWidth = 1.4;
+  ctx.beginPath(); ctx.moveTo(m.P.l, m.y(M.midOf(ind))); ctx.lineTo(m.P.r, m.y(M.midOf(ind))); ctx.stroke();
+  ctx.restore();
+  vdash(ctx, m, M.VEQ);
+}
+function draw4() {
+  const pk = s4.kind === 'weak' ? M.ACETIC : 0, c = M.CONCS[s4.ci], ind = M.indicator(s4.ind);
+  $('k4s').setAttribute('aria-pressed', s4.kind === 'strong'); $('k4w').setAttribute('aria-pressed', s4.kind === 'weak');
+  M.CONCS.forEach((_, i) => $('c4_' + i).setAttribute('aria-pressed', i === s4.ci));
+  M.INDICATORS.forEach(d => $('i4_' + d.id).setAttribute('aria-pressed', d.id === s4.ind));
+  const j = M.jump(s4.kind, pk, c), e = M.endPoint(s4.kind, pk, c, ind), mid = M.midOf(ind);
+  const { ctx, W } = fitCanvas($('c4'));
+  const A = plot(ctx, W, { top: 30, bottom: 240, xMin: 0, xMax: 50, yMin: 0, yMax: 14, yTicks: [0, 2, 4, 6, 8, 10, 12, 14], xTicks: [0, 10, 20, 25, 30, 40, 50], xTicksNarrow: [0, 10, 20, 30, 40, 50], title: t('c4a') });
+  layers4(ctx, A, pk, c, ind, j, e);
+  line(ctx, A, dense(s4.kind, pk, c, 0, 50), C.text, 2.4);
+  if (e) dot(ctx, A.x(e.V), A.y(mid), C.cyan, 6.5, true);
+  const B = plot(ctx, W, { top: 292, bottom: 440, xMin: 23, xMax: 27, yMin: 0, yMax: 14, yTicks: [0, 7, 14], xTicks: [23, 24, 25, 26, 27], title: t('c4b') });
+  layers4(ctx, B, pk, c, ind, j, e);
+  line(ctx, B, dense(s4.kind, pk, c, 23, 27), C.text, 2.4);
+  if (e && e.V >= 23 && e.V <= 27) dot(ctx, B.x(e.V), B.y(mid), C.cyan, 6.5, true);
+  else if (e) { // off the zoom window: an arrow at the left edge points to it
+    const Y = B.y(mid), X = B.P.l + 2; ctx.save(); ctx.fillStyle = C.cyan; ctx.beginPath(); ctx.moveTo(X, Y); ctx.lineTo(X + 11, Y - 7); ctx.lineTo(X + 11, Y + 7); ctx.closePath(); ctx.fill(); ctx.restore();
+  }
+  const base = { kind: kindName(s4.kind), c: cText(c), ind: t('ind_' + ind.id), m: mid.toFixed(2) };
+  if (!e || e.V === 0) { $('r4').textContent = t('s4start', { ...base, p0: M.pH(s4.kind, pk, c, 0).toFixed(2) }); return; }
+  const inside = M.inJump(s4.kind, pk, c, ind);
+  $('r4').textContent = t('s4readout', { ...base, v: e.V.toFixed(3), dir: t(e.err < 0 ? 'dirEarly' : 'dirLate'), dv: Math.abs(e.err).toFixed(3), rel: signedPct(e.rel) }) + ' ' + t(inside ? 's4ok' : 's4bad', { a: j.a.toFixed(2), b: j.b.toFixed(2) });
+}
+
+function quizText(ok) {
+  const j = M.jump('weak', M.ACETIC, 0.1), pp = M.endPoint('weak', M.ACETIC, 0.1, M.indicator('pp')), btb = M.endPoint('weak', M.ACETIC, 0.1, M.indicator('btb'));
+  return ok ? t('correct', { a: j.a.toFixed(2), b: j.b.toFixed(2), m: M.midOf(M.indicator('pp')).toFixed(2), e: signedPct(pp.rel) })
+    : t('wrong', { pe: M.pH('weak', M.ACETIC, 0.1, 25).toFixed(2), a: j.a.toFixed(2), b: j.b.toFixed(2), d: Math.abs(btb.err).toFixed(2) });
+}
+
+/* ---------- unknown concentration (rebuilt from the original page by claude-opus-5-6, 2026-12-24) ---------- */
+const s9 = { seed: 1, read: false };
+function drawUnknown() {
+  const V = num('v9'), ca = M.unknownAcid(s9.seed), p = M.pHUnknown(ca, V), pp = M.indicator('pp'), f = Math.max(0, Math.min(1, (p - pp.lo) / (pp.hi - pp.lo)));
+  $('v9v').textContent = V.toFixed(2) + ' mL';
+  const { ctx, W, H } = fitCanvas($('c9'));
+  fitText(ctx, t('c9'), 8, 18, W - 16);
+  const cx = W / 2, top = 34, bot = 168, bw = 16, y = v => top + (bot - top) * v / 50;
+  ctx.save(); ctx.fillStyle = C.cyan; ctx.globalAlpha = 0.75; ctx.fillRect(cx - bw / 2, y(V), bw, bot - y(V)); ctx.globalAlpha = 1;
+  ctx.strokeStyle = C.ghost; ctx.lineWidth = 1.5; ctx.strokeRect(cx - bw / 2, top, bw, bot - top);
+  ctx.beginPath(); ctx.moveTo(cx, bot); ctx.lineTo(cx, bot + 14); ctx.stroke();
+  ctx.font = '11px system-ui,sans-serif'; ctx.fillStyle = C.muted; ctx.textAlign = 'left';
+  for (let v = 0; v <= 50; v += 10) { ctx.beginPath(); ctx.moveTo(cx + bw / 2, y(v)); ctx.lineTo(cx + bw / 2 + 6, y(v)); ctx.stroke(); ctx.fillText(v + ' mL', cx + bw / 2 + 10, y(v) + 4); }
+  // conical flask: neck, shoulders, base; the liquid rises with the volume added
+  const nt = 178, sh = 206, fb = H - 12, nw = 13, w = 66, half = q => nw + (w - nw) * (q - sh) / (fb - sh), lv = fb - 38 - 22 * V / 50;
+  ctx.fillStyle = 'rgb(' + [214, 226, 236].map((c, i) => Math.round(c + ([222, 40, 140][i] - c) * (p >= pp.lo ? 0.25 + 0.75 * f : 0))).join() + ')'; ctx.globalAlpha = p >= pp.lo ? 0.9 : 0.35;
+  ctx.beginPath(); ctx.moveTo(cx - half(lv), lv); ctx.lineTo(cx - w, fb); ctx.lineTo(cx + w, fb); ctx.lineTo(cx + half(lv), lv); ctx.closePath(); ctx.fill(); ctx.globalAlpha = 1;
+  ctx.beginPath(); ctx.moveTo(cx - nw, nt); ctx.lineTo(cx - nw, sh); ctx.lineTo(cx - w, fb); ctx.lineTo(cx + w, fb); ctx.lineTo(cx + nw, sh); ctx.lineTo(cx + nw, nt); ctx.stroke(); ctx.restore();
+  if (s9.read) {
+    const c = 0.1 * V / M.VA, e = (c - ca) / ca;
+    $('r9').textContent = t('r9done', { v: V.toFixed(2), c: c.toFixed(4), ct: ca.toFixed(4), err: signedPct(e), note: t(Math.abs(e) <= 0.01 ? 'n9good' : 'n9bad') }); return;
+  }
+  const faint = V - M.unknownEnd(ca) < 0.1;
+  $('r9').textContent = t('r9', { v: V.toFixed(2), col: t(p < pp.lo ? 'colNone' : faint ? 'colFaint' : 'colPink'), note: t(p < pp.lo ? 'n9go' : faint ? 'n9near' : 'n9over') });
+}
+function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); drawUnknown(); }
+
+function setup() {
+  $('k0s').addEventListener('click', () => { stopAnim('s0'); s0.auto = false; s0.kind = 'strong'; clear0(); draw0(); });
+  $('k0w').addEventListener('click', () => { stopAnim('s0'); s0.auto = false; s0.kind = 'weak'; clear0(); draw0(); });
+  $('v0').addEventListener('input', () => { stopAnim('s0'); s0.auto = false; mark0(num('v0')); draw0(); });
+  $('clear0').addEventListener('click', () => { stopAnim('s0'); s0.auto = false; clear0(); draw0(); });
+  $('auto0').addEventListener('click', () => {
+    s0.visited.fill(0); s0.last = 0; s0.auto = true;
+    animate('s0', 7000, p => { const V = Math.round(p * 500) / 10; $('v0').value = V; mark0(V); draw0(); }, () => { s0.auto = false; draw0(); });
+  });
+
+  $('v1').addEventListener('input', () => { stopAnim('s1'); s1.auto = false; s1.visited[idx1(num('v1'))] = 1; draw1(); });
+  $('clear1').addEventListener('click', () => { stopAnim('s1'); s1.auto = false; s1.visited.fill(0); s1.visited[idx1(num('v1'))] = 1; draw1(); });
+  $('walk1').addEventListener('click', () => {
+    s1.visited.fill(0); s1.auto = true;
+    animate('s1', 7000, p => { const k = Math.min(199, Math.floor(p * 200)); for (let q = 0; q <= k; q++) s1.visited[q] = 1; $('v1').value = (20 + k * M.DROP).toFixed(2); draw1(); }, () => { s1.auto = false; draw1(); });
+  });
+
+  $('pk2').addEventListener('input', draw2);
+
+  $('k3s').addEventListener('click', () => { s3.kind = 'strong'; draw3(); });
+  $('k3w').addEventListener('click', () => { s3.kind = 'weak'; draw3(); });
+  M.CONCS.forEach((_, i) => $('c3_' + i).addEventListener('click', () => { s3.ci = i; draw3(); }));
+  $('k4s').addEventListener('click', () => { s4.kind = 'strong'; draw4(); });
+  $('k4w').addEventListener('click', () => { s4.kind = 'weak'; draw4(); });
+  M.CONCS.forEach((_, i) => $('c4_' + i).addEventListener('click', () => { s4.ci = i; draw4(); }));
+  M.INDICATORS.forEach(d => $('i4_' + d.id).addEventListener('click', () => { s4.ind = d.id; draw4(); }));
+
+  $('v9').addEventListener('input', () => { s9.read = false; drawUnknown(); }); $('b9read').addEventListener('click', () => { s9.read = true; drawUnknown(); });
+  $('b9new').addEventListener('click', () => { s9.seed++; s9.read = false; $('v9').value = 0; drawUnknown(); });
+
+  $('checkQuiz').addEventListener('click', () => {
+    const choice = document.querySelector('input[name="quiz"]:checked');
+    const ok = !!choice && choice.value === 'b';
+    $('quizFeedback').textContent = quizText(ok);
+    $('quizFeedback').style.color = ok ? C.green : C.orange;
+    $('quizFeedback').dataset.state = ok ? 'correct' : 'wrong';
+  });
+
+  const links = [...document.querySelectorAll('.nav-step')], steps = [...document.querySelectorAll('.step')];
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach((l, i) => l.classList.toggle('active', i === steps.indexOf(e.target))); }), { rootMargin: '-25% 0px -60% 0px' });
+    steps.forEach(s => io.observe(s));
+  }
+  let rz = null;
+  window.addEventListener('resize', () => { cancelAnimationFrame(rz); rz = requestAnimationFrame(refresh); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) finishAll(); });
+  const refreshTitration = () => { refresh(); const fb = $('quizFeedback'); if (fb.dataset.state) fb.textContent = quizText(fb.dataset.state === 'correct'); };
+  initLang();
+  document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+  window.addEventListener('langchange', refreshTitration);
+  refreshTitration();
+}
+
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup); else setup();
+})();

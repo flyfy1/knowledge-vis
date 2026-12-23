@@ -13,6 +13,11 @@
    "anchor": "step2"
   },
   {
+   "from": "s2e",
+   "to": "how-a-home-language-gets-lost",
+   "anchor": "ch9"
+  },
+  {
    "from": "x3p1",
    "to": "why-dynasties-cycle",
    "anchor": "ch2"
@@ -43,8 +48,8 @@
    "from": "food-web",
    "links": [
     {
-     "from": "step5",
-     "to": "step3"
+     "from": "step8",
+     "to": "step2"
     }
    ]
   },
@@ -108,6 +113,15 @@
     {
      "from": "step6",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-a-home-language-gets-lost",
+   "links": [
+    {
+     "from": "ch9",
+     "to": null
     }
    ]
   },

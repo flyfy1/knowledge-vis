@@ -37,7 +37,11 @@
    "links": [
     {
      "from": "step5",
-     "to": "step0"
+     "to": "step1"
+    },
+    {
+     "from": "step6",
+     "to": "step1"
     }
    ]
   },

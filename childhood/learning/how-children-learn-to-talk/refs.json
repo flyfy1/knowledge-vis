@@ -93,6 +93,16 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch6.limit",
+   "to": "how-a-home-language-gets-lost",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "how-a-home-language-gets-lost",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch9.p1",
    "to": "why-we-choose-badly",
    "anchor": "ch7"
@@ -122,6 +132,19 @@
     {
      "from": "ch10",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-a-home-language-gets-lost",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    },
+    {
+     "from": "ch2",
+     "to": "ch6"
     }
    ]
   },

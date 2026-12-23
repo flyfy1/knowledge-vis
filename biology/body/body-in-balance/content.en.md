@@ -147,7 +147,7 @@ ch2.say.doublelow: At the double dose, the peak reaches <em>{dp}</em> doses, sti
 ::: prose ch3
 When the enzymes that clear alcohol are saturated, the body can only handle a fixed amount per hour. There is no plateau then: drink faster than that and the concentration keeps rising. {#ch3.law .law}
 
-Most alcohol is broken down in the liver by an enzyme, alcohol dehydrogenase. There is only so much of this enzyme, so even a little alcohol in the blood keeps it close to fully busy. A forensic toxicology review puts its half-saturation at a blood alcohol concentration of about 2–10 mg/100 mL, so after a drink or two it is close to saturated. For most people, then, the amount cleared per hour is roughly constant: typically about 15 mg/100 mL, with a normal range of about 10–35, and faster in long-term heavy drinkers. Why enzymes saturate can be explored on <a href="../../cells/enzymes/#step1">step 1 of the Enzymes page</a>. {#ch3.p1}
+Most alcohol is broken down in the liver by an enzyme, alcohol dehydrogenase. There is only so much of this enzyme, so even a little alcohol in the blood keeps it close to fully busy. A forensic toxicology review puts its half-saturation at a blood alcohol concentration of about 2–10 mg/100 mL, so after a drink or two it is close to saturated. For most people, then, the amount cleared per hour is roughly constant: typically about 15 mg/100 mL, with a normal range of about 10–35, and faster in long-term heavy drinkers. Why enzymes saturate can be explored on <a href="../../cells/enzymes/#step1">the Enzymes page</a>. {#ch3.p1}
 
 Back to the bucket from chapter 1: the outflow of the hole no longer increases with the water level; instead it has a ceiling. What changes as a result? {#ch3.p2}
 :::
@@ -475,7 +475,7 @@ ch8.say.mixed: When dosing stops, both types are still alive, and they regrow to
 ::: prose ch9
 When each case passes the infection on to fewer than one person on average, the outbreak dies out on its own. If enough people are immune, that number can be pushed below 1. {#ch9.law .law}
 
-Pull the camera back from one person to a group. The bucket from chapter 1 still applies here: a case recovering is “outflow,” and new cases they infect are “inflow.” The average number of people one case infects, when everyone is susceptible, is called **R₀**. It depends on how much contact there is and how likely each contact is to transmit the infection; <a href="../public-health/#step0">step 0 of the Public Health page</a> covered this, and it is not repeated here. {#ch9.p1}
+Pull the camera back from one person to a group. The bucket from chapter 1 still applies here: a case recovering is “outflow,” and new cases they infect are “inflow.” The average number of people one case infects, when everyone is susceptible, is called **R₀**. It depends on how much contact there is and how likely each contact is to transmit the infection; <a href="../public-health/#step0">the Public Health page</a> covered this, and it is not repeated here. {#ch9.p1}
 
 If some people are already immune, the virus that reaches them cannot pass on, and the number of people each case can actually infect becomes R₀ × (1 − the immune fraction). When this number falls below 1, each generation of cases is smaller than the last, and the outbreak dies out on its own. So an immune fraction above 1 − 1/R₀ is enough. {#ch9.p2}
 :::

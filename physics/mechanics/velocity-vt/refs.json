@@ -1,7 +1,28 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "velocity-vt",
- "refs": [],
+ "refs": [
+  {
+   "from": "x2p1",
+   "to": "why-3d-prints-fail",
+   "anchor": "ch7"
+  },
+  {
+   "from": "s4e",
+   "to": "integral",
+   "anchor": "step2"
+  },
+  {
+   "from": "s1e",
+   "to": "linear-functions",
+   "anchor": "step0"
+  },
+  {
+   "from": "x9p10",
+   "to": "newton-laws",
+   "anchor": null
+  }
+ ],
  "backlinks": [
   {
    "from": "atlas",
@@ -9,6 +30,15 @@
     {
      "from": null,
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "why-3d-prints-fail",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step6"
     }
    ]
   },

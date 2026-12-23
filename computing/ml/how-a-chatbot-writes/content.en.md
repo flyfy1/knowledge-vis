@@ -458,7 +458,7 @@ Next time you use a chat AI, you can bring three questions: {#ch9.p1}
 With the models of the previous chapters, you can now explain for yourself: {#ch9.p2}
 
 - Why the same sentence can come out as a different number of tokens in Chinese and in English: it depends on how many fragments of each language are in the tokenizer’s list (chapter 1). {#ch9.c1}
-- Why it can say something wrong with a straight face: at each step it draws the token that “looks right”, not a fact that has been checked (chapters 2 and 6). {#ch9.c2}
+- Why it can say something wrong with a straight face: at each step it draws the token that “looks right”, not a fact that has been checked (chapters 2 and 6). When it says that it has feelings, or that it has none, the words are drawn in the same way; see <a href="../../../philosophy/mind/what-consciousness-is/#ch11">What Is Consciousness?, chapter 11</a>. {#ch9.c2}
 - Why raising the temperature makes answers more varied and more likely to wander off topic (chapter 6). {#ch9.c3}
 - Why training needs so much text: the combinations of earlier tokens are too many to count. Only by putting similar words in nearby places (chapter 4), and then training on huge amounts of text (chapter 7), can the model give a sensible probability to a sentence it has never seen. {#ch9.c4}
 

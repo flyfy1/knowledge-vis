@@ -2,25 +2,25 @@
   "slug": "velocity-vt",
   "kind": "lesson",
   "title": {
-    "zh": "速度与 v-t 图 · 面积就是路",
-    "en": "Speed and the v–t Graph · Area Is Distance"
+    "zh": "v-t 图像怎么看？斜率是加速度，面积是位移",
+    "en": "Velocity–Time Graph: Slope, Area, Distance and Examples"
   },
   "desc": {
-    "zh": "先看一场赛跑：位置—时间图像的陡缓就是快慢；换上速度—时间图像，看的是高低、不是陡缓；图像下方的面积，数出来正是走过的路——把加速段切成 4 条、8 条、16 条窄条，台阶和会一步步贴近真路程。",
-    "en": "Start with a race: on a position–time graph, steepness is speed. Switch to a velocity–time graph and you read height, not steepness — and the area under the graph counts out exactly the distance travelled. Slice the speeding-up stretch into 4, 8, 16 thin strips and watch the step sums close in on the true distance."
+    "zh": "v-t 图像三步看懂：高度是速度，斜率是加速度，线下面积是位移。用公交车的例题算出加速度和路程，对比 x-t 图和 v-t 图，附各种图线形状的含义和自测题。",
+    "en": "Read a velocity–time graph: height is velocity, slope is acceleration and the area under the line is displacement. Includes a worked bus example, a table of line shapes and a short quiz."
   },
   "tags": [
     {
-      "zh": "位置—时间图",
-      "en": "Position–Time Graph"
-    },
-    {
-      "zh": "速度—时间图",
+      "zh": "v-t 图像",
       "en": "Velocity–Time Graph"
     },
     {
-      "zh": "图像下面积",
-      "en": "Area Under Graph"
+      "zh": "位移与路程",
+      "en": "Distance"
+    },
+    {
+      "zh": "加速度",
+      "en": "Acceleration"
     }
   ],
   "category": "physics",
@@ -31,88 +31,6 @@
   "created": "2026-10-20",
   "order": 730,
   "layout": "lesson",
-  "version": "20261116b",
-  "titleKey": "docTitle",
-  "legacyLayout": {
-    "_note": "Whitespace and markup of the hand-written lesson this page was converted from, so the conversion could be checked byte for byte (specs/site-template.md §3c).",
-    "mainGaps": [
-      "\n\n<!-- ============ 第 0 步：赛跑（实景 + x-t 图同屏同步） ============ -->\n",
-      "\n\n<!-- ============ 第 1 步：v-t 图登场（同一场比赛，x-t / v-t 对照） ============ -->\n",
-      "\n\n<!-- ============ 第 2 步：面积就是路 ============ -->\n",
-      "\n\n<!-- ============ 第 3 步：读图实战 ============ -->\n",
-      "\n\n<!-- ============ 第 4 步：自测 ============ -->\n",
-      "\n\n<!-- ============ 第 5 步：终章 ============ -->\n",
-      "\n\n"
-    ],
-    "stepNav": {
-      "item": "\n  <a href=\"#{id}\" class=\"nav-step\" data-nav=\"{n}\" data-i18n=\"{key}\"></a>",
-      "end": "\n"
-    },
-    "filled": [
-      "back",
-      "pageTitle",
-      "tagline",
-      "nav0",
-      "nav1",
-      "nav2",
-      "nav3",
-      "nav4",
-      "nav5",
-      "s0k",
-      "s0t",
-      "play",
-      "restart",
-      "s0probeLab",
-      "start",
-      "s1k",
-      "s1t",
-      "s1mXt",
-      "s1mVt",
-      "play#2",
-      "restart#2",
-      "s1probeLab",
-      "s2k",
-      "s2t",
-      "s2aT",
-      "s2aBtn",
-      "s2bT",
-      "s2bTri",
-      "s2b4",
-      "s2b8",
-      "s2b16",
-      "s3k",
-      "s3t",
-      "s3probeLab",
-      "s3segLab",
-      "s3seg1",
-      "s3seg2",
-      "s3seg3",
-      "s3qLab",
-      "s3qSeg1",
-      "optAcc",
-      "optUni",
-      "optDec",
-      "s3qSeg2",
-      "optAcc#2",
-      "optUni#2",
-      "optDec#2",
-      "s3qSeg3",
-      "optAcc#3",
-      "optUni#3",
-      "optDec#3",
-      "s4k",
-      "s4t",
-      "s4probeLab",
-      "s4q1Btn",
-      "judgeT",
-      "judgeF",
-      "s5k",
-      "s5t",
-      "c1h",
-      "c2h",
-      "c3h",
-      "foot"
-    ],
-    "label": "<details class=\"page-provenance\" data-developer=\"{{developer}}\" data-edition=\"{{edition}}\" data-source-revision=\"{{sourceRevision}}\">\n      <summary><span class=\"provenance-zh\" lang=\"zh-CN\">{{developer}} 开发 · {{kind.zh}}</span><span class=\"provenance-en\" lang=\"en\">Developed with {{developer}} · {{kind.en}}</span></summary>\n      <p><span class=\"provenance-zh\" lang=\"zh-CN\">原页面的贡献保留；本版本的改进由 {{developer}} 完成。</span><span class=\"provenance-en\" lang=\"en\">This edition includes {{developer}} improvements and retains the original contributors’ work.</span></p>\n      <p><span class=\"provenance-zh\" lang=\"zh-CN\">改进范围：{{scope.zh}}。</span><span class=\"provenance-en\" lang=\"en\">Scope: {{scope.en}}.</span></p>\n      <p><span class=\"provenance-zh\" lang=\"zh-CN\">版本：</span><span class=\"provenance-en\" lang=\"en\">Edition: </span><code>{{edition}}</code> · <a href=\"https://github.com/flyfy1/knowledge-vis/commit/{{sourceRevision}}\"><span class=\"provenance-zh\" lang=\"zh-CN\">源码修订</span><span class=\"provenance-en\" lang=\"en\">Source revision</span>&nbsp;{{short}}</a></p>\n    </details>"
-  }
+  "version": "20261224b",
+  "titleKey": "docTitle"
 }

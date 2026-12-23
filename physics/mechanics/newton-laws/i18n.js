@@ -103,7 +103,8 @@ const STR = {
     "site.bl.4": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.5": "<a href=\"../../../math/linear-algebra/vectors/\">向量 · 有方向的量</a>：<a href=\"../../../math/linear-algebra/vectors/#step1\">该课第 1 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../math/linear-algebra/vectors/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.6": "<a href=\"../projectile-circular/\">抛体与圆周 · 一直在掉，但总掉不到地上</a>：<a href=\"../projectile-circular/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.7": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step5\">本页第 5 步</a>"
+    "site.bl.7": "<a href=\"../velocity-vt/\">v-t 图像怎么看？斜率是加速度，面积是位移</a>：<a href=\"../velocity-vt/#step9\">该课第 9 步</a>；<a href=\"../velocity-vt/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.8": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step5\">本页第 5 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -207,7 +208,8 @@ const STR = {
     "site.bl.4": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.5": "<a href=\"../../../math/linear-algebra/vectors/\">Vectors · Quantities With a Direction</a>: <a href=\"../../../math/linear-algebra/vectors/#step1\">its step 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../math/linear-algebra/vectors/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.6": "<a href=\"../projectile-circular/\">Projectiles & Circular Motion · Always Falling, Never Landing</a>: <a href=\"../projectile-circular/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.7": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step5\">this page step 5</a>"
+    "site.bl.7": "<a href=\"../velocity-vt/\">Velocity–Time Graph: Slope, Area, Distance and Examples</a>: <a href=\"../velocity-vt/#step9\">its step 9</a>; <a href=\"../velocity-vt/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.8": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step5\">this page step 5</a>"
   }
 };
 let currentLang = 'en';

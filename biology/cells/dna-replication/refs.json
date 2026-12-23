@@ -3,12 +3,44 @@
  "page": "dna-replication",
  "refs": [
   {
+   "from": "s2e",
+   "to": "how-genes-become-traits",
+   "anchor": "ch2"
+  },
+  {
    "from": "s4e",
    "to": "how-evolution-works",
    "anchor": "ch2"
+  },
+  {
+   "from": "s4e",
+   "to": "how-genes-become-traits",
+   "anchor": "ch1"
   }
  ],
  "backlinks": [
+  {
+   "from": "how-genes-become-traits",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "meiosis",
+   "links": [
+    {
+     "from": "step1",
+     "to": "step1"
+    },
+    {
+     "from": "step5",
+     "to": "step1"
+    }
+   ]
+  },
   {
    "from": "how-evolution-works",
    "links": [

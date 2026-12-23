@@ -127,7 +127,7 @@ At the default ε = 2, a competitive market would hire {=ch2.cL} people at ¥{=c
 
 Real places rarely have a single employer, so is monopsony still relevant? Yes. Modern labour economics (the search model of Burdett and Mortensen, 1998; Manning's *Monopsony in Motion*, 2003) points out that as long as finding a job takes time, switching has costs, and people care about commuting and colleagues, the supply curve each employer faces is not flat. A small rise in its wage does not pull in the whole city, and a small cut does not drive everyone away at once. The lower the elasticity, the more room there is to cut. Economists have estimated this elasticity in many ways, and the results vary widely (a summary is at the end of chapter 3). If it really is in the single digits, even ordinary employers in a city have considerable room to cut.
 
-The model assumes the employer pays everyone the same wage and cannot bargain person by person. If it could bargain fully with each worker, it would hire at the competitive level but pay each person the lowest they would accept. The model also has no unions: a union is a monopoly on the other side, and the two sides bargain, with the result landing between the two monopoly prices. How a wage is split in bargaining depends on how good each side's fallback option is. {.take}
+The model assumes the employer pays everyone the same wage and cannot bargain person by person. If it could bargain fully with each worker, it would hire at the competitive level but pay each person the lowest they would accept. The model also has no unions: a union is a monopoly on the other side, and the two sides bargain, with the result landing between the two monopoly prices. How a wage is split in bargaining depends on how good each side's fallback option is. For how a fallback shapes a negotiation, see [[how-negotiation-works#ch1|How Negotiation Works, chapter 1]]. {.take}
 
 ## The minimum wage: one rule, opposite effects in two kinds of market {#ch3}
 
@@ -137,7 +137,7 @@ toc: Two results for the minimum wage
 
 In a competitive market, a minimum wage above the market wage makes employers hire fewer people. In a monopsony market, a moderate minimum wage can make employers hire more. "Does the minimum wage cause unemployment?" has no answer that holds everywhere. It depends on which kind of market you are in and where the minimum wage is set. {.law}
 
-A minimum wage is a price floor. In a competitive market, the effect of a price floor can be read straight off the [[supply-demand#step0|crossing diagram in Supply & Demand]]: set above the equilibrium price, sellers want to sell more than buyers want to buy, and the surplus is unemployment. In the labour market, the surplus "labour" is people willing to work at that wage who cannot find jobs. The mutually beneficial trades that disappear are a deadweight loss, the same kind of loss as the tax wedge in [[supply-demand#step1|step 1]] of that lesson.
+A minimum wage is a price floor. In a competitive market, the effect of a price floor can be read straight off the [[supply-demand#step0|crossing diagram in Supply & Demand]]: set above the equilibrium price, sellers want to sell more than buyers want to buy, and the surplus is unemployment. In the labour market, the surplus "labour" is people willing to work at that wage who cannot find jobs. The mutually beneficial trades that disappear are a deadweight loss, the same kind of loss as the tax wedge in [[supply-demand#step1|the supply and demand lesson]].
 
 But in a monopsony market, things are different. A minimum wage removes the need to raise everyone's pay when you hire one more person. Below the minimum wage, the employer pays the same rate however many people it hires, so the cost of one more hire is just the minimum wage itself. As long as that is below marginal product, the employer wants to hire more, until the supply runs out.
 
@@ -262,7 +262,7 @@ cut: Cut-off: machine cost = labour cost
 f: Cheaper machines push the cut-off right
 :::
 
-In the model, a job's tasks run from 0 to 1, and the further right, the harder for a machine. A person does each task at cost 1; a machine doing task i costs c·e<sup>5i</sup>. Tasks where the machine is cheaper than a person go to the machine. The cost of the whole service falls, and its price falls with it. When the price falls, people buy more, and how much more depends on the **demand elasticity** η (for what elasticity means, see [[supply-demand#step2|Supply & Demand · Where the Market Clears, step 2]]). Employment in this job = share of tasks left to people × quantity sold.
+In the model, a job's tasks run from 0 to 1, and the further right, the harder for a machine. A person does each task at cost 1; a machine doing task i costs c·e<sup>5i</sup>. Tasks where the machine is cheaper than a person go to the machine. The cost of the whole service falls, and its price falls with it. When the price falls, people buy more, and how much more depends on the **demand elasticity** η (for what elasticity means, see [[supply-demand#step2|Supply & Demand · Where the Market Clears]]). Employment in this job = share of tasks left to people × quantity sold.
 
 ::: lab ch5-model
 model.title: A bundle of tasks, part taken by machines

@@ -74,8 +74,8 @@
    "from": "polygon-angles",
    "links": [
     {
-     "from": "step5",
-     "to": "step0"
+     "from": "step9",
+     "to": "step2"
     }
    ]
   },

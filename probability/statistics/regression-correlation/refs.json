@@ -6,6 +6,11 @@
    "from": "s0e",
    "to": "why-children-draw-that-way",
    "anchor": "ch7"
+  },
+  {
+   "from": "s5e",
+   "to": "why-performance-ratings-go-wrong",
+   "anchor": "ch4"
   }
  ],
  "backlinks": [
@@ -136,6 +141,19 @@
     {
      "from": "ch2",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "why-performance-ratings-go-wrong",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step0"
+    },
+    {
+     "from": "ch4",
+     "to": "step5"
     }
    ]
   }

@@ -57,3 +57,12 @@
 纯静态零依赖；读数全部由 app.js 中的纯函数按当前参数实时计算（探针独立手算核对）；中英文字典键集一致；canvas 文字经 t()；DPR/resize 幂等；播放类控件可重放、减弱动态时直接显示终态、页面隐藏时停止。
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：共用的 `text()` 加了标注避让和限界（同一次绘制中重叠的标注错开一行，文字不伸出画布），见 specs/reviews/canvas-text-survey-20261109.md。修后 `tests/canvas-text-overlap.cjs --sweep` 通过。
+
+## 2026-12-24 one edition (Claude Code, claude-opus-5-6; facts checked by a separate Claude agent, corrections applied)
+
+Owner's decision: one edition per topic. The edition written in November by claude-opus-5-5 covers the subject of the earlier lesson, so its text, figures and model are now the page. Everything above this section describes the earlier lesson.
+
+New: a direct answer, sin 0.5 worked out with its error bound, a table of seven common series with their intervals, a comparison with Fourier series after the earlier lesson, questions.
+Changed: the text no longer says "left" and "right" plot, because the plots stand one above the other on phones; degrees in the readouts are real superscripts and subscripts.
+Anchors: 0 term by term, 1 common series, 2 radius of convergence, 3 coefficients, 4 computing, 5 against Fourier, 6 error bound, 7 order of the error, 8 questions, 9 summary. Ids in app.js keep the numbers of the old edition.
+Sources opened: OpenStax Calculus 2, 6.3 and 6.4.

@@ -159,6 +159,28 @@
    ]
   },
   {
+   "from": "what-consciousness-is",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "blackbody-radiation",
+   "links": [
+    {
+     "from": "step7",
+     "to": "ch6"
+    },
+    {
+     "from": "step8",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "interference",
    "links": [
     {
@@ -180,7 +202,6 @@
   "how-pixels-reach-a-screen",
   "how-threejs-draws-a-scene",
   "signal-detection",
-  "blackbody-radiation",
   "why-atoms-stick-together",
   "frozen-bubble"
  ],

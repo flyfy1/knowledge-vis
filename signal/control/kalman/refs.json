@@ -3,6 +3,11 @@
  "page": "kalman",
  "refs": [
   {
+   "from": "s0e",
+   "to": "how-gps-finds-you",
+   "anchor": "ch8"
+  },
+  {
    "from": "s1e",
    "to": "central-limit-theorem",
    "anchor": "step3"
@@ -107,6 +112,15 @@
     {
      "from": null,
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-gps-finds-you",
+   "links": [
+    {
+     "from": "ch8",
+     "to": null
     }
    ]
   }

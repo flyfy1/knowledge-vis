@@ -18,6 +18,11 @@
    "anchor": null
   },
   {
+   "from": "ch1.limit",
+   "to": "how-genes-become-traits",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch2.p1",
    "to": "dna-replication",
    "anchor": "step4"
@@ -79,10 +84,19 @@
    ]
   },
   {
+   "from": "how-genes-become-traits",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "meiosis",
    "links": [
     {
-     "from": "step2",
+     "from": "step8",
      "to": "ch2"
     }
    ]

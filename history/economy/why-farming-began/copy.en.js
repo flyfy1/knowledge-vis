@@ -366,7 +366,7 @@ window.ESSAY_COPY.en = {
   "site.bl.6": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../../probability/stochastic/random-walks/#ch3\">its chapter 3</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../demos/scarcity-moves/\">Scarcity Moves</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/food-web/\">Food Webs</a>",
+  "site.rel.2": "<a href=\"../../../biology/ecology/food-web/\">Food Chain vs Food Web: Arrows, Trophic Levels, Energy</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/public-health/\">Public Health · From Curves to Interventions</a>",
   "site.rel.4": "<a href=\"../../../biology/ecology/logistic-growth/\">S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)</a>",
   "site.rel.5": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>"

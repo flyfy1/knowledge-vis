@@ -358,7 +358,7 @@ Many readers concluded that science is just one group’s beliefs replacing anot
 
 Imre Lakatos tried to join the two pictures. What we should judge, he said, is not a single theory but a **research programme**. It has a hard core that its followers will not give up, and a protective belt of assumptions that can be changed. Changing the belt after a failed prediction is no sin. What matters is what happens next. If the changes lead to new predictions and some are confirmed, the programme is **progressing**. If they only deal with trouble that has already appeared, it is **degenerating**. Neptune is the first kind. Vulcan, sought for decades and never found, slid towards the second.
 
-Lakatos has a difficulty too. A degenerating programme may recover later. So his standard works well for looking back, but it cannot tell you on which day to give up. And most science is not revolution. It is measuring something to one more decimal place. {.take}
+Lakatos has a difficulty too. A degenerating programme may recover later. So his standard works well for looking back, but it cannot tell you on which day to give up. And most science is not revolution. It is measuring something to one more decimal place. For two rival theories that agreed beforehand what would count against them and then ran the test together, see [[what-consciousness-is#ch8|What Is Consciousness?, chapter 8]]. {.take}
 
 ## Science vs pseudoscience: where is the line? {#ch7}
 
@@ -409,7 +409,7 @@ When a claim makes you suspicious, look for these signs:
 
 One sign alone settles nothing, and serious research is sometimes guilty of one. Several together are a warning.
 
-Not being science does not make something worthless. Ethics, mathematics and literature do not rest on experiments, and they do not pretend to. The list is only for claims that say they have scientific evidence. Why people come to believe things that do not hold up is not covered here. [[why-we-believe-wrong-things#ch1|Another essay, on confirmation bias and the Dunning–Kruger effect]], is about that. {.take}
+Not being science does not make something worthless. Ethics, mathematics and literature do not rest on experiments, and they do not pretend to. The list is only for claims that say they have scientific evidence. Why people come to believe things that do not hold up is not covered here. [[why-we-believe-wrong-things#ch1|Another essay, on confirmation bias and the Dunning–Kruger effect]], is about that. For what is at stake when more than a hundred researchers call a theory of consciousness pseudoscience, see [[what-consciousness-is#ch7|What Is Consciousness?, chapter 7]]. {.take}
 
 ## Does scientific consensus count as evidence? {#ch8}
 

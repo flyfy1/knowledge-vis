@@ -32,7 +32,7 @@ toc: Pricing Power: Why a Seller Holds Back Output
 
 A seller with power to set its own price sells up to the point where the extra revenue from one more unit equals the cost of making it—leaving price above cost. {.law}
 
-With ten pancake stalls down a street, anyone who raises prices loses every customer, keeping price pinned near cost. If one stall owns the whole street, the owner has to ask: raise the price by one dollar and lose a few sales—does the lost profit on those forgone sales outweigh the extra dollar on every pancake still sold? This entire chapter is that arithmetic. For what "the margin" means, see [[scarcity-moves#c2|"Scarcity Moves" Chapter 2 ("The Margin")]]. What **demand elasticity** is, why some goods have more of it than others and how it is estimated from data is taught in Chapter 1 ("Elasticity") of the site's essay [[who-pays-a-tariff#elasticity|on who pays a tariff]] (a short version is [[supply-demand#step2|Supply & Demand, Step 2 ("Elasticity")]]); here we only use its definition and its results.
+With ten pancake stalls down a street, anyone who raises prices loses every customer, keeping price pinned near cost. If one stall owns the whole street, the owner has to ask: raise the price by one dollar and lose a few sales—does the lost profit on those forgone sales outweigh the extra dollar on every pancake still sold? This entire chapter is that arithmetic. For what "the margin" means, see [[scarcity-moves#c2|"Scarcity Moves" Chapter 2 ("The Margin")]]. What **demand elasticity** is, why some goods have more of it than others and how it is estimated from data is taught in Chapter 1 ("Elasticity") of the site's essay [[who-pays-a-tariff#elasticity|on who pays a tariff]] (a short version is [[supply-demand#step2|Supply & Demand ("Elasticity")]]); here we only use its definition and its results.
 
 The key number is demand elasticity ε: by what percent quantity drops when price rises 1%. The extra revenue from selling one more unit is **marginal revenue**, MR. To sell an extra unit, the seller must cut the price on all units already sold, so MR sits below price. Three equations form the backbone of the chapter:
 
@@ -71,7 +71,7 @@ The ratio (P − MC)/P = 1/ε is the **Lerner index** (Lerner 1934), industrial 
 
 "Individual pricing" is **price discrimination**. What Chinese internet users call "big-data swindling of regulars" (dà shùjù shā shú: a platform quoting a higher price for the same thing to loyal customers or to people who rarely compare prices, based on their profile) is one form of it. The model yields a counter-intuitive result: perfect price discrimination beats uniform pricing on pure efficiency (output returns to 100), while its harm is distributional, capturing all buyer surplus. Real-world price discrimination is always partial, landing somewhere in between depending on the setting. The law does not treat it as a pure efficiency question: Article 24 of China's Personal Information Protection Law (in force 1 Nov 2021) forbids automated decision-making on personal data from applying unreasonable differential treatment in transaction prices and other terms, and the platform compliance guidelines of Feb 2026 mentioned in Chapter 12 list price discrimination as a risk. Which differences are "unreasonable" is decided case by case.
 
-This model has a single seller, one good, a fixed demand curve, and constant marginal cost. It does not explain **why** this seller lacks rivals—that comes in the chapters ahead. {.take}
+This model has a single seller, one good, a fixed demand curve, and constant marginal cost. It does not explain **why** this seller lacks rivals—that comes in the chapters ahead. For how selling several versions gets people who would pay more to show themselves, see [[how-prices-are-chosen#ch3|How Do Companies Set Prices?, chapter 3]]. {.take}
 
 ## Cost Structure Sets How Many Firms Fit {#ch2}
 
@@ -150,7 +150,7 @@ With the exact same two firms, prices can stay near monopoly or collapse all the
 
 Two petrol stations sit across the street selling identical fuel. A one-cent cut sends every car to the cheaper pump, so they slash prices straight down to cost. Two cement plants, by contrast, commit capacity first and let the market clear, keeping margins alive. Two bubble-tea shops sell different recipes—if loyal fans stick to one shop, price never drops to cost either.
 
-Those three cases are three classic models: **Cournot** (1838, quantity competition), **Bertrand** (1883, identical-goods price competition), and **differentiated Bertrand** (shown here with logit demand, the workhorse of modern empirical merger analysis). Every equilibrium below is a Nash equilibrium—no firm wants to deviate given rivals' choices; see [[game-theory#step2|Game Theory, Step 2 ("Nash Equilibrium")]].
+Those three cases are three classic models: **Cournot** (1838, quantity competition), **Bertrand** (1883, identical-goods price competition), and **differentiated Bertrand** (shown here with logit demand, the workhorse of modern empirical merger analysis). Every equilibrium below is a Nash equilibrium—no firm wants to deviate given rivals' choices; see [[game-theory#step2|Game Theory ("Nash Equilibrium")]].
 
 ::: lab ch3-model
 model.title: Headcount and price: three ways to compete
@@ -511,7 +511,7 @@ Vertical integration also has an unambiguous efficiency side. When separate upst
 
 Pure bundling can also raise welfare in another setting: when consumers' valuations for two goods are negatively correlated, a bundle lets more people buy both (Adams & Yellen 1976)—left aside here.
 
-All marginal costs are zero, competition in B is Bertrand, the rival's edge Δ is identical for all buyers, and V = 10, w = 2 are illustrative. The model clarifies when foreclosure is possible, not how any real case should be decided. {.take}
+All marginal costs are zero, competition in B is Bertrand, the rival's edge Δ is identical for all buyers, and V = 10, w = 2 are illustrative. The model clarifies when foreclosure is possible, not how any real case should be decided. For why bundling can earn more even with no rival to push out, see [[how-prices-are-chosen#ch5|How Do Companies Set Prices?, chapter 5]]. {.take}
 
 ## Winner-Take-All Is Not Inevitable {#ch10}
 

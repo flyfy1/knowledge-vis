@@ -36,6 +36,15 @@
    ]
   },
   {
+   "from": "how-prices-are-chosen",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "when-buyers-cant-see-quality",
    "links": [
     {
@@ -169,6 +178,15 @@
     {
      "from": "step5",
      "to": "step4"
+    }
+   ]
+  },
+  {
+   "from": "how-negotiation-works",
+   "links": [
+    {
+     "from": "ch4",
+     "to": null
     }
    ]
   }

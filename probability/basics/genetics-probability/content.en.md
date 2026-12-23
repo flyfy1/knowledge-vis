@@ -88,7 +88,7 @@ Put Parent A gametes across the top and Parent B gametes down the side. Each int
 squareTitle: Single-trait Punnett square
 dominantLegend: A = dominant
 phenotypeTitle: Phenotype ledger
-s1hint: The <strong>dominant phenotype</strong> combines AA and Aa, so a 1:2:1 genotype ratio looks like a 3:1 phenotype ratio.
+s1hint: The <strong>dominant phenotype</strong> combines AA and Aa, so a 1:2:1 genotype ratio looks like a 3:1 phenotype ratio. Many genes act on a trait such as height, so there is no 3:1 there: see <a href="../../../biology/cells/how-genes-become-traits/#ch5">How Genes Become Traits, chapter 5</a>.
 :::
 
 ::: prose step1-3

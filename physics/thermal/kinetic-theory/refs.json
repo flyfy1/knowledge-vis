@@ -44,6 +44,15 @@
    ]
   },
   {
+   "from": "why-3d-prints-fail",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "how-bread-rises",
    "links": [
     {
@@ -65,7 +74,11 @@
    "from": "blackbody-radiation",
    "links": [
     {
-     "from": "step5",
+     "from": "step4",
+     "to": "step1"
+    },
+    {
+     "from": "step6",
      "to": "step1"
     }
    ]

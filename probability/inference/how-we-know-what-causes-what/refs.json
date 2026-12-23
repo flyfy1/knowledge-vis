@@ -58,6 +58,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-genes-become-traits",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch2.p5",
    "to": "numbers-lie",
    "anchor": "c2"
@@ -83,6 +88,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch2.limit",
+   "to": "how-a-home-language-gets-lost",
+   "anchor": "ch10"
+  },
+  {
    "from": "ch3.p3",
    "to": "where-wages-come-from",
    "anchor": "ch2"
@@ -96,6 +106,11 @@
    "from": "ch3.limit",
    "to": "who-pays-a-tariff",
    "anchor": "ch8"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "why-performance-ratings-go-wrong",
+   "anchor": "ch4"
   },
   {
    "from": "ch4.p8",
@@ -148,6 +163,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch6.limit",
+   "to": "what-switching-tasks-costs",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch7.c2",
    "to": "where-wages-come-from",
    "anchor": "ch2"
@@ -164,6 +184,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-genes-become-traits",
+   "links": [
+    {
+     "from": "ch6",
+     "to": null
+    }
+   ]
+  },
   {
    "from": "how-children-learn-to-talk",
    "links": [
@@ -260,6 +289,19 @@
     {
      "from": "ch2",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-prices-are-chosen",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch6"
+    },
+    {
+     "from": "ch11",
+     "to": "ch2"
     }
    ]
   },
@@ -395,6 +437,15 @@
    ]
   },
   {
+   "from": "how-a-home-language-gets-lost",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "how-arguments-work",
    "links": [
     {
@@ -439,6 +490,15 @@
     {
      "from": "ch4",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "what-switching-tasks-costs",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch6"
     }
    ]
   },
@@ -527,6 +587,33 @@
     {
      "from": "ch8",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-some-things-go-viral",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-negotiation-works",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-performance-ratings-go-wrong",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch3"
     }
    ]
   },

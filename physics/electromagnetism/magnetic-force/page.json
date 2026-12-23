@@ -2,17 +2,25 @@
   "slug": "magnetic-force",
   "kind": "lesson",
   "title": {
-    "zh": "磁场与洛伦兹力 · 力总是垂直于速度",
-    "en": "Magnetic Force · The Force Is Always Sideways to the Velocity"
+    "zh": "洛伦兹力：公式、左手定则、圆周运动半径与周期",
+    "en": "Magnetic Force on a Moving Charge: F = qvB and r = mv/qB"
   },
   "desc": {
-    "zh": "从一个带电粒子在磁场里“拐弯”出发，推出圆半径、周期，再用它称离子质量、挑选速度。",
-    "en": "Start with a charged particle bending in a magnetic field, derive its radius and period, then use them to weigh ions and pick out a speed."
+    "zh": "洛伦兹力 F = qvB，方向用左手定则判断，始终垂直于速度，不做功。由它推出圆周运动半径 r = mv/(qB) 和周期 T = 2πm/(qB)，附质子、电子算例、速度选择器和质谱仪。",
+    "en": "The magnetic force on a moving charge is F = qvB, always at right angles to the velocity. See the right-hand rule, the circle r = mv/qB and its period, with worked examples and applications."
   },
   "tags": [
     {
-      "zh": "物理与电路",
-      "en": "Physics & Circuits"
+      "zh": "洛伦兹力",
+      "en": "Lorentz Force"
+    },
+    {
+      "zh": "左手定则",
+      "en": "Right-Hand Rule"
+    },
+    {
+      "zh": "质谱仪",
+      "en": "Mass Spectrometer"
     }
   ],
   "category": "physics",
@@ -23,39 +31,6 @@
   "created": "2026-10-30",
   "order": 1580,
   "layout": "lesson",
-  "runtimeKeys": [
-    "stepWord",
-    "obsLab",
-    "quizT",
-    "modelT",
-    "linksT",
-    "back",
-    "cat_physics",
-    "stage_senior",
-    "langLabel",
-    "navLabel",
-    "foot"
-  ],
-  "legacyLayout": {
-    "_note": "Whitespace and markup of the hand-written lesson this page was converted from, so the conversion could be checked byte for byte (specs/site-template.md §3c).",
-    "section": {
-      "open": "<section class=\"step\" id=\"{id}\" data-step=\"{n}\"><div class=\"step-inner\">",
-      "close": "</div></section>"
-    },
-    "indent": "",
-    "mainGaps": [
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n"
-    ],
-    "stepNav": {
-      "item": "<a href=\"#{id}\" data-i18n=\"{key}\"></a>",
-      "end": ""
-    }
-  },
-  "version": "20261223a"
+  "version": "20261224b",
+  "titleKey": "docTitle"
 }

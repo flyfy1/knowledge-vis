@@ -17,3 +17,11 @@ Isomer / structural (constitutional) isomer (0); skeleton, tree (0); canonical f
 No rings, stereocentres/chirality, C=C structural isomers or conformer populations; torsion energies are idealised cosines; boiling points rounded handbook values; tree drawings are automatic and may overlap.
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：页面加载 [`canvas-label-guard.js`](../../../canvas-label-guard.js)（说明见 specs/canvas-label-guard.md），重叠的画布标注会错开、文字不伸出画布。修后 `tests/canvas-text-overlap.cjs --sweep` 结果见 specs/reviews/canvas-text-survey-20261109.md。
+
+## 2026-12-24 one edition (Claude Code, claude-opus-5-6; facts checked by a separate Claude agent, corrections applied)
+
+Owner's decision: one edition per topic. The edition written in November by claude-opus-5-5 covers the subject of the earlier lesson, so its text, figures and model are now the page. Everything above this section describes the earlier lesson.
+
+New: a direct definition, a table of types, worked examples, questions.
+Anchors 0 to 5 keep the subjects of the earlier lesson; 6 boiling points, 7 types, 8 examples, 9 questions.
+Sources opened: Wikipedia: Isomer, 2-Butene; LibreTexts: Structural isomerism; OEIS A000602. Ids in app.js keep the numbers of the old edition.

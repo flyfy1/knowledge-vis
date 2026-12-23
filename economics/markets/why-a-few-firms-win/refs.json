@@ -18,6 +18,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-prices-are-chosen",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch3.p2",
    "to": "game-theory",
    "anchor": "step2"
@@ -31,6 +36,11 @@
    "from": "ch8.p5",
    "to": "why-some-countries-got-rich",
    "anchor": "ch7"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "how-prices-are-chosen",
+   "anchor": "ch5"
   },
   {
    "from": "ch12.money",
@@ -93,6 +103,23 @@
    "links": [
     {
      "from": "ch6",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-prices-are-chosen",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    },
+    {
+     "from": "ch5",
+     "to": "ch9"
+    },
+    {
+     "from": "ch10",
      "to": "ch1"
     }
    ]

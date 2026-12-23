@@ -1,0 +1,97 @@
+{
+  "slug": "how-gps-finds-you",
+  "path": "tech/networks/how-gps-finds-you/",
+  "category": "tech",
+  "subtopic": "networks",
+  "stage": "senior",
+  "title": { "zh": "北斗和 GPS 的定位原理，为什么在高楼间会漂移", "en": "How Does GPS Work, and Why Does It Fail Between Tall Buildings?" },
+  "desc": {
+    "zh": "手机只收不发，靠信号走了多久算出自己到几颗卫星的距离。这篇讲清为什么要四颗星、误差有多大、高楼间为什么漂移、相对论到底影响多少，以及室内和隧道靠什么定位。",
+    "en": "Your phone only listens. How GPS turns signal delays into a position, why it needs 4 satellites, how accurate it is, and why it drifts between tall buildings."
+  },
+  "tags": [
+    { "zh": "卫星导航", "en": "Satellite Navigation" },
+    { "zh": "北斗", "en": "BeiDou" },
+    { "zh": "定位", "en": "Positioning" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "spread-spectrum-correlation",
+      "anchor": "#ch3",
+      "title": { "zh": "扩频码与相关接收", "en": "Spreading codes and correlation" },
+      "desc": { "zh": "接收机拿已知的码逐位对齐再累加，信号越加越大，噪声互相抵消，于是比噪声还弱的信号也能找到。", "en": "A receiver lines up a known code with what it hears and adds up the products. The signal builds while the noise cancels, so a signal weaker than the noise can still be found." },
+      "aliases": {
+        "zh": ["扩频通信", "伪随机码", "相关接收", "码分多址", "信号比噪声弱怎么接收"],
+        "en": ["spread spectrum", "Gold code", "C/A code", "code correlation", "how GPS signals are received below noise"]
+      },
+      "relatedPages": ["convolution", "what-travels-through-empty-space", "doppler-effect"]
+    },
+    {
+      "id": "satellite-geometry-dilution",
+      "anchor": "#ch4",
+      "title": { "zh": "卫星几何与误差放大", "en": "Satellite geometry and error magnification" },
+      "desc": { "zh": "同样的测距误差，卫星散开时位置只差一点，挤在一起时会放大好几倍；垂直方向总比水平差。", "en": "The same range error moves a position a little when satellites are spread out and several times more when they are bunched. Height is nearly always worse than horizontal position." },
+      "aliases": {
+        "zh": ["卫星几何分布", "HDOP", "定位误差放大", "手机海拔为什么不准"],
+        "en": ["satellite geometry", "HDOP", "PDOP", "why is GPS altitude inaccurate"]
+      },
+      "relatedPages": ["how-much-is-in-a-table", "latitude-longitude"]
+    },
+    {
+      "id": "ionospheric-delay-correction",
+      "anchor": "#ch5",
+      "title": { "zh": "电离层延迟与双频改正", "en": "Ionospheric delay and dual-frequency correction" },
+      "desc": { "zh": "电离层让低频信号晚得更多，比较两个频率就能消掉延迟，代价是把噪声放大约 2.6 倍。", "en": "The ionosphere delays lower frequencies more, so comparing two frequencies removes the delay, at the price of about 2.6 times the noise." },
+      "aliases": {
+        "zh": ["电离层延迟", "双频定位", "GPS 误差来源", "GPS 精度"],
+        "en": ["ionospheric delay", "dual-frequency GPS", "GPS error sources", "how accurate is GPS", "L1 and L5"]
+      },
+      "relatedPages": ["what-travels-through-empty-space", "binomial-normal"]
+    },
+    {
+      "id": "multipath-urban-canyon",
+      "anchor": "#ch6",
+      "title": { "zh": "多径与城市峡谷", "en": "Multipath and urban canyons" },
+      "desc": { "zh": "高楼挡住一些卫星，又把另一些的信号反射过来；多走的路被当成直线，位置就被推到街道的另一边。", "en": "Tall buildings block some satellites and bounce the signals of others. The extra path is taken for a straight one, and the position is pushed across the street." },
+      "aliases": {
+        "zh": ["城市峡谷", "多径效应", "手机定位漂移", "高楼间定位不准", "非视距"],
+        "en": ["urban canyon", "GPS multipath", "why is GPS inaccurate in cities", "GPS drift", "non-line-of-sight"]
+      },
+      "relatedPages": ["inside-a-phone"]
+    },
+    {
+      "id": "carrier-phase-rtk",
+      "anchor": "#ch10",
+      "title": { "zh": "载波相位与厘米级定位", "en": "Carrier phase and centimetre positioning" },
+      "desc": { "zh": "载波一个波长约 19 厘米，量它的相位比量码精细得多；解出整波数，再用基准站或改正数，就能到厘米级。", "en": "One carrier wave is about 19 cm long, so its phase is a far finer ruler than the code. Find the whole number of waves, apply corrections, and positions reach centimetres." },
+      "aliases": {
+        "zh": ["载波相位", "RTK", "厘米级定位", "精密单点定位", "整周模糊度"],
+        "en": ["carrier phase", "RTK", "centimetre GPS", "centimeter GPS", "precise point positioning", "integer ambiguity"]
+      },
+      "relatedPages": ["how-much-is-in-a-table"]
+    },
+    {
+      "id": "indoor-positioning-fusion",
+      "anchor": "#ch8",
+      "title": { "zh": "室内定位与多源融合", "en": "Indoor positioning and combined clues" },
+      "desc": { "zh": "没有卫星时，手机把 Wi-Fi、基站、运动传感器和地图按可信程度合起来；每一种都有短处。", "en": "Without satellites a phone combines Wi-Fi, phone masts, motion sensors and maps, each weighted by how far it can be trusted." },
+      "aliases": {
+        "zh": ["室内定位", "室内定位为什么不准", "地图匹配", "辅助定位", "Wi-Fi 定位"],
+        "en": ["indoor positioning", "assisted GPS", "A-GNSS", "map matching", "Wi-Fi positioning", "GPS in tunnels"]
+      },
+      "relatedPages": ["kalman", "inside-a-phone"]
+    },
+    {
+      "id": "satellite-navigation-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "卫星导航前沿（2026）", "en": "The satellite navigation frontier (2026)" },
+      "desc": { "zh": "截至 2026 年 12 月，伽利略已给导航电文签名，低轨导航试验星开始发信号；城里的瓶颈在楼和墙，不在天上。", "en": "As of December 2026, Galileo signs its navigation messages and the first low-orbit test satellites are transmitting. In cities the limit is walls, not the sky." },
+      "aliases": {
+        "zh": ["低轨导航", "导航电文认证", "卫星导航欺骗", "北斗和 GPS 的区别"],
+        "en": ["LEO navigation", "OSNMA", "GPS spoofing", "BeiDou vs GPS", "navigation message authentication"]
+      },
+      "relatedPages": ["what-travels-through-empty-space"]
+    }
+  ]
+}

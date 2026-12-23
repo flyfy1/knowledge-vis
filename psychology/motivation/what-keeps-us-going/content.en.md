@@ -344,7 +344,7 @@ The big fear is that money drives out motivation. For adults and jobs, the evide
 
 Taken together, for adults at work, "pay kills motivation" and "pay buys motivation" both claim too much. If you do use money, the risk is lowest where work is **easy to count and not very interesting anyway**. When the most important part cannot be counted, people drift towards the part that can; that is the subject of [[scarcity-moves#c5|the chapter on incentives in "Scarcity Moves"]].
 
-The three points come from three different sets of studies, not from the same children followed over time. Recovery at a steady rate is my assumption, and the data stop at about two weeks. What people do extra while a reward lasts is usually measured as performance, and what they do less of afterwards as free time. One cannot be subtracted from the other, so nothing here says whether a reward pays off overall. {.take}
+The three points come from three different sets of studies, not from the same children followed over time. Recovery at a steady rate is my assumption, and the data stop at about two weeks. What people do extra while a reward lasts is usually measured as performance, and what they do less of afterwards as free time. One cannot be subtracted from the other, so nothing here says whether a reward pays off overall. Bonuses tied to a ranking sometimes make people work harder and sometimes make them sabotage each other; see [[why-performance-ratings-go-wrong#ch7|Why Performance Reviews Go Wrong, chapter 7]]. {.take}
 
 ## Do Goals Work, and When Do They Backfire? {#ch7}
 
@@ -431,7 +431,7 @@ And flow and performance? Across 22 studies of sport and video games the correla
 
 What you can use here are old friends from Chapters 2 to 4: make the task a little hard but doable, make each step show a result at once, and move interruptions away. That won't guarantee flow, but it removes reasons to drift off. For the balance between the new and the familiar, try the lesson on [[bandit-arms|multi-armed bandits]].
 
-Flow is mostly measured by recall or by questionnaires that pop up at random. It is an experience, not a switch, and you can do good work without it. {.take}
+Flow is mostly measured by recall or by questionnaires that pop up at random. It is an experience, not a switch, and you can do good work without it. For how long it takes to get back to work after an interruption, see [[what-switching-tasks-costs#ch5|Is Multitasking a Myth?, chapter 5]]. {.take}
 
 ## Does Willpower Run Out? {#ch9}
 

@@ -1,7 +1,18 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "titration-curves",
- "refs": [],
+ "refs": [
+  {
+   "from": "x2p2",
+   "to": "buffer-capacity",
+   "anchor": "step2"
+  },
+  {
+   "from": "x7p2",
+   "to": "acid-base-equilibrium",
+   "anchor": "step1"
+  }
+ ],
  "backlinks": [
   {
    "from": "acid-base-equilibrium",

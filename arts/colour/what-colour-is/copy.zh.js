@@ -30,7 +30,7 @@ window.ESSAY_COPY.zh = {
   "toc.ch1": "三种视锥与三色视觉",
   "ch1.law": "眼睛不测量光谱。视网膜上管颜色的是三种视锥细胞，一束光进来，每种视锥只报告一个数：它总共被激发了多少。颜色就是这三个数；两束光谱完全不同的光，只要三个数一样，看起来就是同一种颜色。",
   "ch1.p1": "光是电磁波，可见光只是电磁波谱里很窄的一段，波长大约 380 到 730 纳米（见<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/#ch7\">《信号穿过真空的时候，到底是什么在传》第 7 章</a>）。一束光里每种波长各有多少能量，画出来就是它的<strong>光谱</strong>，和一段声音的频谱是同一种东西（见<a href=\"../../../signal/transforms/fourier/#step5\">《傅里叶变换》第 5 步</a>）。耳朵听一个音，会把一整叠泛音听成一种音色（见<a href=\"../../music/why-notes-sound-good-together/#ch1\">《为什么有些音放在一起好听》第 1 章</a>）；眼睛压得更狠：一整条光谱，最后只剩三个数。",
-  "ch1.p2": "光穿过角膜和晶状体，落在视网膜上（见<a href=\"../../../physics/optics/eye-vision/#step2\">《眼睛与眼镜》第 2 步</a>）。视网膜上有两类感光细胞：视杆细胞在暗处工作，只有一种，所以月光下的世界没有颜色；视锥细胞在亮处工作，分三种，分别对长波、中波和短波更敏感，记作 L、M、S。每种视锥吸收一个光子以后的反应都一样，它不知道这个光子是什么波长，只知道被激发了多少次。所以一种视锥对一束光的全部“报告”，是把光谱乘上自己的灵敏度曲线，再全部加起来：",
+  "ch1.p2": "光穿过角膜和晶状体，落在视网膜上（见<a href=\"../../../physics/optics/eye-vision/#step2\">《眼睛与眼镜》</a>）。视网膜上有两类感光细胞：视杆细胞在暗处工作，只有一种，所以月光下的世界没有颜色；视锥细胞在亮处工作，分三种，分别对长波、中波和短波更敏感，记作 L、M、S。每种视锥吸收一个光子以后的反应都一样，它不知道这个光子是什么波长，只知道被激发了多少次。所以一种视锥对一束光的全部“报告”，是把光谱乘上自己的灵敏度曲线，再全部加起来：",
   "ch1.p3": "L = ∫ 光谱(λ) · l(λ) dλ，M、S 同理。",
   "ch1.p4": "这是一个积分（求和），三条曲线就是三套权重。一条光谱有几百个数，乘三套权重再加起来，剩下三个数。中间丢掉的信息再也找不回来。",
   "ch1.model.title": "在三种视锥面前画一条光谱",
@@ -225,7 +225,7 @@ window.ESSAY_COPY.zh = {
   "toc.ch6": "色温与色彩恒常",
   "ch6.law": "进入眼睛的光，是光源的光谱乘上物体的反射率。大脑想知道的是物体本身的颜色，所以它会估计光源，再把光源的影响“除掉”。估计对了，一张白纸在烛光下和阳光下都是白的；照片里看不清光源时，不同的人会做出不同的估计，同一组像素就被看成不同的颜色。",
   "ch6.p1": "一张白纸，在室内暖色灯下反射的光偏黄，在阴天户外偏蓝，测量仪器读到的颜色差得很远；可是你看它始终是白的。这种能力叫<strong>色彩恒常性</strong>。眼睛和大脑做的事，最简单的模型是冯·克里斯在 1902 年提出的：每种视锥的信号各自除以“光源在这种视锥上的信号”，相当于给三种视锥各调一个增益。相机里的“自动白平衡”做的也是这件事。",
-  "ch6.p2": "光源的颜色常用<strong>色温</strong>来描述：一个温度为 T 的黑体发出的光是什么颜色（见<a href=\"../../../physics/modern/blackbody-radiation/#step5\">《黑体辐射》第 5 步</a>）。温度低，光谱偏向长波，光是暖黄的；温度高，偏向短波，是冷蓝的。白炽灯大约 2,700 K。日光的标准 D65 不是黑体，但很接近 6,500 K 的黑体：6,504 K 黑体的色度是 (0.3135, 0.3236)，D65 是 (0.3127, 0.3290)，两者在图上只差一点。按一条常用的近似公式（McCamy 1992）从色度反推，D65 的“相关色温”是 6,505 K。阴影里只有天空光照着，没有直射的阳光，色温可以高到一万多 K，这就是为什么阴影是蓝的：天空光是被空气分子散射的阳光，短波散射得多得多（见<a href=\"../../../physics/optics/why-the-sky-is-blue/#ch2\">《天为什么是蓝的》第 2 章</a>），它的光谱峰甚至落在紫外（<a href=\"../../../physics/optics/why-the-sky-is-blue/#ch3\">同一篇第 3 章</a>）。",
+  "ch6.p2": "光源的颜色常用<strong>色温</strong>来描述：一个温度为 T 的黑体发出的光是什么颜色（见<a href=\"../../../physics/modern/blackbody-radiation/#step5\">《黑体辐射》</a>）。温度低，光谱偏向长波，光是暖黄的；温度高，偏向短波，是冷蓝的。白炽灯大约 2,700 K。日光的标准 D65 不是黑体，但很接近 6,500 K 的黑体：6,504 K 黑体的色度是 (0.3135, 0.3236)，D65 是 (0.3127, 0.3290)，两者在图上只差一点。按一条常用的近似公式（McCamy 1992）从色度反推，D65 的“相关色温”是 6,505 K。阴影里只有天空光照着，没有直射的阳光，色温可以高到一万多 K，这就是为什么阴影是蓝的：天空光是被空气分子散射的阳光，短波散射得多得多（见<a href=\"../../../physics/optics/why-the-sky-is-blue/#ch2\">《天为什么是蓝的》第 2 章</a>），它的光谱峰甚至落在紫外（<a href=\"../../../physics/optics/why-the-sky-is-blue/#ch3\">同一篇第 3 章</a>）。",
   "dg.constancy.cap": "图 6　色彩恒常。眼睛收到的光 = 光源 × 物体的反射率。大脑只看得到乘积，它要先猜光源，再用乘积除以猜的光源，得到它认为的物体颜色。同一个乘积，除以不同的猜测，答案就不同。示意。",
   "dg.constancy.aria": "示意图：光源的光谱乘以物体的反射率，得到进入眼睛的光；大脑把它除以猜测的光源，得到物体颜色",
   "dg.constancy.ill": "光源",
@@ -317,7 +317,9 @@ window.ESSAY_COPY.zh = {
   "site.crumb.sub": "色彩",
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../childhood/learning/why-children-draw-that-way/\">孩子的画为什么是那个样子？</a>：<a href=\"../../../childhood/learning/why-children-draw-that-way/#ch8\">该文第 8 章</a>",
-  "site.bl.2": "<a href=\"../../../physics/waves/interference/\">波的干涉：加强与抵消的条件、公式和算例</a>：<a href=\"../../../physics/waves/interference/#step7\">该课第 7 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.2": "<a href=\"../../../philosophy/mind/what-consciousness-is/\">意识是什么：几种理论，以及人工智能会不会有意识</a>：<a href=\"../../../philosophy/mind/what-consciousness-is/#ch3\">该文第 3 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.3": "<a href=\"../../../physics/modern/blackbody-radiation/\">黑体辐射：普朗克定律、维恩位移定律与辐射曲线</a>：<a href=\"../../../physics/modern/blackbody-radiation/#step7\">该课第 7 步</a> → <a href=\"#ch6\">本页第 6 章</a>；<a href=\"../../../physics/modern/blackbody-radiation/#step8\">该课第 8 步</a>",
+  "site.bl.4": "<a href=\"../../../physics/waves/interference/\">波的干涉：加强与抵消的条件、公式和算例</a>：<a href=\"../../../physics/waves/interference/#step7\">该课第 7 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/eye-vision/\">眼睛与眼镜 · 为什么近视要戴凹透镜</a>",
   "site.rel.2": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>",
@@ -330,7 +332,6 @@ window.ESSAY_COPY.zh = {
   "site.rel.9": "<a href=\"../../../computing/systems/how-pixels-reach-a-screen/\">像素是怎么到屏幕上的</a>",
   "site.rel.10": "<a href=\"../../../computing/software/how-threejs-draws-a-scene/\">Three.js 是怎么把一个场景画出来的</a>",
   "site.rel.11": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>",
-  "site.rel.12": "<a href=\"../../../variants/claude-code/blackbody-radiation/\">黑体辐射 · 热的物体为什么发光</a>",
-  "site.rel.13": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">原子为什么会粘在一起</a>",
-  "site.rel.14": "<a href=\"../../../physics/thermal/frozen-bubble/\">冰冻泡泡怎么做，为什么会结出冰花</a>"
+  "site.rel.12": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">原子为什么会粘在一起</a>",
+  "site.rel.13": "<a href=\"../../../physics/thermal/frozen-bubble/\">冰冻泡泡怎么做，为什么会结出冰花</a>"
 };

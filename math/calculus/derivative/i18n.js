@@ -78,7 +78,7 @@ var STR = {
     s3roIncNeg: "读法一：x = <span>{x}</span> 处 f′(x) = <b>{d}</b>，小于 0——曲线在这里<b>下降</b>（图上粉色段）。导数为负，函数往下走。",
     s3roIncZero: "读法一：x = <span>{x}</span> 处 f′(x) = <b>{d}</b>，正好等于 0——顶点：不升不降。这正是<a class=\"fourier-link\" href=\"../../algebra/parabola/#step2\">抛物线第 2 步「顶点搬家」</a>里那个顶点，在这一页它多了一个名字：导数等于 0 的点。",
     s3roSteep: "读法二：x = <span>{x}</span> 处 |f′(x)| = <b>{abs}</b>。看虚线三角：横着走 1，竖着要爬 {abs}——|导数| 越大，切线越陡、曲线爬得越急；到 x = 0 附近 |f′| 接近 0，曲线几乎躺平。",
-    s3roVel: "读法三：把坐标轴换回物理：横轴是时间 t、纵轴是位移 s，曲线还是 s = t²。t = <span>{t}</span> s 这一刻，瞬时速度 v = s′(t) = 2t = <b>{v} m/s</b>。这正是<a class=\"fourier-link\" href=\"../../../physics/mechanics/velocity-vt/#step1\">velocity-vt 第 1 步</a>里「每一刻的速度」——那一页用 v-t 图认它，这一页给了它一个算得出来的定义：把区间缩成一点。",
+    s3roVel: "读法三：把坐标轴换回物理：横轴是时间 t、纵轴是位移 s，曲线还是 s = t²。t = <span>{t}</span> s 这一刻，瞬时速度 v = s′(t) = 2t = <b>{v} m/s</b>。这正是<a class=\"fourier-link\" href=\"../../../physics/mechanics/velocity-vt/#step1\">v-t 图像</a>一课里「每一刻的速度」——那一页用 v-t 图认它，这一页给了它一个算得出来的定义：把区间缩成一点。",
     s4t: "自测：在 x = 3 处逼近、试一试 x³、一个判断",
     nav4: "4 自测",
     s4k: "第 4 步 · 自测",
@@ -113,7 +113,7 @@ var STR = {
     c3h: "导函数收集每点的斜率",
     c3: "对每个 x 都做一次同样的逼近，得到的新函数就是导函数 f′。本页亲手做完 x² → 2x，并在 x = 1 处验证了 x³ → 3x²。",
     s5fin: "两个留给后面的话：① <b>光滑是默认条件</b>：如果曲线在某点有个尖角（比如 |x| 在 0 处），左右两侧的割线斜率靠不到同一个数，那一点就没有导数——本页的一切，都建立在「两侧能靠到一起」上。② <b>反过来想</b>：如果只知道每一刻的变化率，能不能把原来的量累加回来？把变化率反过来累加回去，就是下一页的定积分（尚未上线，先在这里埋一句）。",
-    s5lkVel: "物理那一面：velocity-vt 第 1 步——「每一刻的速度」与 v-t 图 →",
+    s5lkVel: "物理那一面：v-t 图像：「每一刻的速度」与 v-t 图 →",
     s5lkPar: "几何那一面：抛物线第 2 步——顶点是导数等于 0 的点 →",
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
@@ -132,10 +132,11 @@ var STR = {
     "site.bl.10": "<a href=\"../limits-epsilon/\">极限与 ε–δ · 你说多近，我就能多近</a>：<a href=\"../limits-epsilon/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>、<a href=\"#step2\">本页第 2 步</a>",
     "site.bl.11": "<a href=\"../newton-method/\">牛顿法求根 · 沿切线一刀跳向零点</a>：<a href=\"../newton-method/#step0\">该课第 0 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../newton-method/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.12": "<a href=\"../ode-phase-portraits/\">微分方程相图 · 捕食者与猎物的回路</a>：<a href=\"../ode-phase-portraits/#step0\">该课第 0 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../ode-phase-portraits/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.13": "<a href=\"../taylor-series/\">泰勒级数 · 把曲线一项项贴上去</a>：<a href=\"../taylor-series/#step3\">该课第 3 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../taylor-series/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.13": "<a href=\"../taylor-series/\">泰勒级数（泰勒展开）：公式、常用展开式与误差</a>：<a href=\"../taylor-series/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../taylor-series/#step9\">该课第 9 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.14": "<a href=\"../the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：→ <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.15": "<a href=\"../../../physics/electromagnetism/electromagnetic-induction/\">电磁感应 · 磁通量一变，电压就来</a>：<a href=\"../../../physics/electromagnetism/electromagnetic-induction/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.16": "<a href=\"../../../physics/mechanics/newton-laws/\">牛顿运动定律 · F = ma 是调出来的</a>：<a href=\"../../../physics/mechanics/newton-laws/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.16": "<a href=\"../../../physics/mechanics/newton-laws/\">牛顿运动定律 · F = ma 是调出来的</a>：<a href=\"../../../physics/mechanics/newton-laws/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.17": "<a href=\"../../../physics/mechanics/velocity-vt/\">v-t 图像怎么看？斜率是加速度，面积是位移</a>：<a href=\"../../../physics/mechanics/velocity-vt/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     docTitle: "The Derivative · Squeezing an Interval into a Point — One Interaction per Step",
@@ -205,7 +206,7 @@ var STR = {
     s3roIncNeg: "Reading 1: at x = <span>{x}</span>, f′(x) = <b>{d}</b>, which is negative — the curve is <b>falling</b> here (the pink stretch). A negative derivative means the function descends.",
     s3roIncZero: "Reading 1: at x = <span>{x}</span>, f′(x) = <b>{d}</b>, exactly 0 — the vertex: neither rising nor falling. This is the very vertex of the <a class=\"fourier-link\" href=\"../../algebra/parabola/#step2\">parabola page, step 2 “moving the vertex”</a>; on this page it gains a new name: a point where the derivative is 0.",
     s3roSteep: "Reading 2: at x = <span>{x}</span>, |f′(x)| = <b>{abs}</b>. Look at the dashed triangle: run 1 horizontally and you must climb {abs} — the larger |derivative|, the steeper the tangent and the harder the curve climbs; near x = 0, |f′| is close to 0 and the curve almost lies flat.",
-    s3roVel: "Reading 3: put the physics clothes back on — the horizontal axis is time t, the vertical axis displacement s, and the curve is still s = t². At the instant t = <span>{t}</span> s the instantaneous velocity is v = s′(t) = 2t = <b>{v} m/s</b>. This is exactly “the velocity at each moment” of <a class=\"fourier-link\" href=\"../../../physics/mechanics/velocity-vt/#step1\">velocity-vt, step 1</a> — that page recognises it on a v–t graph; this page gives it a definition you can compute: shrink the interval to a point.",
+    s3roVel: "Reading 3: put the physics clothes back on — the horizontal axis is time t, the vertical axis displacement s, and the curve is still s = t². At the instant t = <span>{t}</span> s the instantaneous velocity is v = s′(t) = 2t = <b>{v} m/s</b>. This is exactly “the velocity at each moment” of <a class=\"fourier-link\" href=\"../../../physics/mechanics/velocity-vt/#step1\">velocity–time graphs</a> — that page recognises it on a v–t graph; this page gives it a definition you can compute: shrink the interval to a point.",
     s4t: "Check yourself: squeeze at x = 3, try x³, one judgement call",
     nav4: "4 Check yourself",
     s4k: "Step 4 · Check yourself",
@@ -240,7 +241,7 @@ var STR = {
     c3h: "The derivative function collects every point’s slope",
     c3: "Do the same squeeze at every x and the resulting new function is the derivative function f′. On this page you did x² → 2x by hand, and verified x³ → 3x² at x = 1.",
     s5fin: "Two parting notes: ① <b>Smoothness is the standing assumption</b>: if the curve has a sharp corner at some point (like |x| at 0), the secant slopes from the two sides cannot be forced to the same number, and there is no derivative at that point — everything on this page rests on “the two sides can meet”. ② <b>Run it backwards</b>: if you know the rate of change at every instant, can you accumulate the original quantity back? Accumulating a rate of change back is the definite integral — the next page (not yet published; planted here in one sentence).",
-    s5lkVel: "The physics face: velocity-vt step 1 — “the velocity at each moment” and the v–t graph →",
+    s5lkVel: "The physics face: velocity–time graphs: “the velocity at each moment” and the v–t graph →",
     s5lkPar: "The geometry face: parabola step 2 — the vertex is a point where the derivative is 0 →",
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
@@ -259,10 +260,11 @@ var STR = {
     "site.bl.10": "<a href=\"../limits-epsilon/\">Limits and ε–δ · Name How Close, and I Can Get That Close</a>: <a href=\"../limits-epsilon/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>, <a href=\"#step2\">this page step 2</a>",
     "site.bl.11": "<a href=\"../newton-method/\">Newton’s Method · Leap to the Root Along a Tangent</a>: <a href=\"../newton-method/#step0\">its step 0</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../newton-method/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.12": "<a href=\"../ode-phase-portraits/\">ODE Phase Portraits · Predators and Prey in a Loop</a>: <a href=\"../ode-phase-portraits/#step0\">its step 0</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../ode-phase-portraits/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.13": "<a href=\"../taylor-series/\">Taylor Series · Patch the Curve Term by Term</a>: <a href=\"../taylor-series/#step3\">its step 3</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../taylor-series/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.13": "<a href=\"../taylor-series/\">Taylor Series Formula: Examples, Common Series and Error</a>: <a href=\"../taylor-series/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../taylor-series/#step9\">its step 9</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.14": "<a href=\"../the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: → <a href=\"#step2\">this page step 2</a>",
     "site.bl.15": "<a href=\"../../../physics/electromagnetism/electromagnetic-induction/\">Electromagnetic Induction · Change the Flux, Get a Voltage</a>: <a href=\"../../../physics/electromagnetism/electromagnetic-induction/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.16": "<a href=\"../../../physics/mechanics/newton-laws/\">Newton’s Laws of Motion · F = ma, Tuned by Hand</a>: <a href=\"../../../physics/mechanics/newton-laws/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.16": "<a href=\"../../../physics/mechanics/newton-laws/\">Newton’s Laws of Motion · F = ma, Tuned by Hand</a>: <a href=\"../../../physics/mechanics/newton-laws/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.17": "<a href=\"../../../physics/mechanics/velocity-vt/\">Velocity–Time Graph: Slope, Area, Distance and Examples</a>: <a href=\"../../../physics/mechanics/velocity-vt/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 function t(key, params){

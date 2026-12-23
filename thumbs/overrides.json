@@ -1,3 +1,4 @@
-{ "why-planes-fly": { "selector": "#dg-forces svg" },
+{ "how-a-home-language-gets-lost": { "selector": "#dg-alba svg" },
+  "why-planes-fly": { "selector": "#dg-forces svg" },
   "how-rockets-reach-orbit": { "selector": "#dg-stage svg" }
 }

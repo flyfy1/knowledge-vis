@@ -56,7 +56,7 @@ STEP 2 · ELASTICITY {#s2k .step-kicker i18n=text}
 ## The same price change can trigger very different quantity responses {#s2t}
 
 ::: prose step2-2
-Elasticity is percentage quantity change divided by percentage price change. Drag slope and intercept to inspect **point elasticity** at the crossing: slope alone is not elasticity; price and quantity also matter. {#s2e .explain}
+Elasticity is percentage quantity change divided by percentage price change. Drag slope and intercept to inspect **point elasticity** at the crossing: slope alone is not elasticity; price and quantity also matter. For how many customers a shop can lose after a 10% rise, see [[how-prices-are-chosen#ch2|How Do Companies Set Prices?, chapter 2]]. {#s2e .explain}
 :::
 
 ::: strings

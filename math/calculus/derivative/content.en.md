@@ -128,7 +128,7 @@ s3roIncPos: Reading 1: at x = <span>{x}</span>, f′(x) = <b>{d}</b>, which is p
 s3roIncNeg: Reading 1: at x = <span>{x}</span>, f′(x) = <b>{d}</b>, which is negative — the curve is <b>falling</b> here (the pink stretch). A negative derivative means the function descends.
 s3roIncZero: Reading 1: at x = <span>{x}</span>, f′(x) = <b>{d}</b>, exactly 0 — the vertex: neither rising nor falling. This is the very vertex of the <a class="fourier-link" href="../../algebra/parabola/#step2">parabola page, step 2 “moving the vertex”</a>; on this page it gains a new name: a point where the derivative is 0.
 s3roSteep: Reading 2: at x = <span>{x}</span>, |f′(x)| = <b>{abs}</b>. Look at the dashed triangle: run 1 horizontally and you must climb {abs} — the larger |derivative|, the steeper the tangent and the harder the curve climbs; near x = 0, |f′| is close to 0 and the curve almost lies flat.
-s3roVel: Reading 3: put the physics clothes back on — the horizontal axis is time t, the vertical axis displacement s, and the curve is still s = t². At the instant t = <span>{t}</span> s the instantaneous velocity is v = s′(t) = 2t = <b>{v} m/s</b>. This is exactly “the velocity at each moment” of <a class="fourier-link" href="../../../physics/mechanics/velocity-vt/#step1">velocity-vt, step 1</a> — that page recognises it on a v–t graph; this page gives it a definition you can compute: shrink the interval to a point.
+s3roVel: Reading 3: put the physics clothes back on — the horizontal axis is time t, the vertical axis displacement s, and the curve is still s = t². At the instant t = <span>{t}</span> s the instantaneous velocity is v = s′(t) = 2t = <b>{v} m/s</b>. This is exactly “the velocity at each moment” of <a class="fourier-link" href="../../../physics/mechanics/velocity-vt/#step1">velocity–time graphs</a> — that page recognises it on a v–t graph; this page gives it a definition you can compute: shrink the interval to a point.
 :::
 
 ## Check yourself: squeeze at x = 3, try x³, one judgement call {#step4 h2=s4t}
@@ -196,6 +196,6 @@ c2: Geometrically, f′(x) is the slope of the tangent to the curve at that poin
 c3h: The derivative function collects every point’s slope
 c3: Do the same squeeze at every x and the resulting new function is the derivative function f′. On this page you did x² → 2x by hand, and verified x³ → 3x² at x = 1.
 s5fin: Two parting notes: ① <b>Smoothness is the standing assumption</b>: if the curve has a sharp corner at some point (like |x| at 0), the secant slopes from the two sides cannot be forced to the same number, and there is no derivative at that point — everything on this page rests on “the two sides can meet”. ② <b>Run it backwards</b>: if you know the rate of change at every instant, can you accumulate the original quantity back? Accumulating a rate of change back is the definite integral — the next page (not yet published; planted here in one sentence).
-s5lkVel: The physics face: velocity-vt step 1 — “the velocity at each moment” and the v–t graph →
+s5lkVel: The physics face: velocity–time graphs: “the velocity at each moment” and the v–t graph →
 s5lkPar: The geometry face: parabola step 2 — the vertex is a point where the derivative is 0 →
 :::

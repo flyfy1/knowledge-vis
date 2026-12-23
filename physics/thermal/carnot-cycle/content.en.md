@@ -272,7 +272,7 @@ No. The Carnot cycle already has no friction and no leaks, and it still rejects 
 
 Does “adiabatic” mean the temperature stays the same? {#q5 .sub tag=h3 i18n=text}
 
-No, that is “isothermal”. In an adiabatic expansion no heat enters, so the gas pays for the work out of its own internal energy and cools. [[thermodynamics#step2|Thermodynamics, step 2]] draws the two curves from the same starting point. {#a5 .explain}
+No, that is “isothermal”. In an adiabatic expansion no heat enters, so the gas pays for the work out of its own internal energy and cools. [[thermodynamics#step2|Thermodynamics]] draws the two curves from the same starting point. {#a5 .explain}
 
 Is it better to raise T<sub>h</sub> or to lower T<sub>c</sub>? {#q6 .sub tag=h3}
 

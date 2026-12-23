@@ -106,7 +106,7 @@ s2step: "STEP 2 · "
 s2k: Count what lands in a window
 :::
 
-This step asks: cut time into equal windows and count the arrivals in each; how are the counts distributed? Each window holds m = λ·w arrivals on average, and the counts follow the **Poisson distribution** P(k) = e<sup>−m</sup>·m<sup>k</sup>/k! (orange dots); the cyan bars are the actual shares over 300 windows ([[probability-distribution#step2|variance]] measures how far counts stray from the mean). The Poisson distribution has a signature: **variance = mean**, so their ratio (the “dispersion ratio”) is about 1. **What to do:** change λ or the window length and check that the bars keep hugging the dots; as the mean grows the shape turns into a symmetric bell. {#s2e .explain}
+This step asks: cut time into equal windows and count the arrivals in each; how are the counts distributed? Each window holds m = λ·w arrivals on average, and the counts follow the **Poisson distribution** P(k) = e<sup>−m</sup>·m<sup>k</sup>/k! (orange dots); the cyan bars are the actual shares over 300 windows ([[probability-distribution#step2|variance]] measures how far counts stray from the mean). The Poisson distribution has a signature: **variance = mean**, so their ratio (the “dispersion ratio”) is about 1. **What to do:** change λ or the window length and check that the bars keep hugging the dots; as the mean grows the shape turns into a symmetric bell. Pricing the last few seats on a plane also starts from how many people will turn up; see [[how-prices-are-chosen#ch7|How Do Companies Set Prices?, chapter 7]]. {#s2e .explain}
 
 ::: html step2-2
 s2cv: Share of windows with k arrivals (cyan bars) against the Poisson distribution (orange dots)

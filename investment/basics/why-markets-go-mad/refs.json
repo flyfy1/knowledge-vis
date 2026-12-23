@@ -282,6 +282,15 @@
      "to": "ch9"
     }
    ]
+  },
+  {
+   "from": "why-some-things-go-viral",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
+    }
+   ]
   }
  ],
  "related": [

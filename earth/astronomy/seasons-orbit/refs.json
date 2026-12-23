@@ -25,6 +25,27 @@
  ],
  "backlinks": [
   {
+   "from": "day-night-rotation",
+   "links": [
+    {
+     "from": "step0",
+     "to": null
+    },
+    {
+     "from": "step8",
+     "to": "step3"
+    },
+    {
+     "from": "step5",
+     "to": null
+    },
+    {
+     "from": "step5",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "gravity-orbits",
    "links": [
     {
@@ -55,6 +76,15 @@
     },
     {
      "from": "step6",
+     "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "moon-phases",
+   "links": [
+    {
+     "from": "step9",
      "to": "step0"
     }
    ]

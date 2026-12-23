@@ -31,6 +31,19 @@
    ]
   },
   {
+   "from": "lens",
+   "links": [
+    {
+     "from": "step7",
+     "to": "step3"
+    },
+    {
+     "from": "step5",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "why-the-sky-is-blue",
    "links": [
     {

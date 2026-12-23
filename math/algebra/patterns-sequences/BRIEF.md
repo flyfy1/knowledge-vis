@@ -17,3 +17,11 @@
 火柴数全部由线段几何去重后计数得到，公式值与之交叉核对。失配：真实火柴有粗细、不会完美共用；规律从前几项推出，未验证到更大 n 之前只是猜想；换排法即换规律。
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：共用的 `text()` 加了标注避让和限界（同一次绘制中重叠的标注错开一行，文字不伸出画布），见 specs/reviews/canvas-text-survey-20261109.md。修后 `tests/canvas-text-overlap.cjs --sweep` 通过。
+
+## 2026-12-24 one edition (Claude Code, claude-opus-5-6; facts checked by a separate Claude agent, corrections applied)
+
+Owner's decision: one edition per topic. The edition written in November by claude-opus-5-5 covers the subject of the earlier lesson, so its text, figures and model are now the page. Everything above this section describes the earlier lesson.
+
+New: steps for finding a rule, matchstick examples, a table of common patterns, questions. The staircase of dots was a subject of the earlier lesson; its figure is new.
+Anchors 0 to 5 keep the subjects of the earlier lesson; 6 working backwards, 7 examples, 8 table, 9 questions.
+Source opened: Wikipedia: Dividing a circle into areas. Ids in app.js keep the numbers of the old edition.

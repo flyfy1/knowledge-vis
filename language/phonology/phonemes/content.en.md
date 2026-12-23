@@ -39,7 +39,7 @@ nav1: 1 Contrast
 
 Step 1 · Phonemic Contrast {#s1k .step-kicker i18n=text}
 
-Two words that differ by one sound yet have different meanings form a **minimal pair**. Switch pairs and identify the changing feature; the line below maps a sound difference to a meaning difference. {#s1e .explain}
+Two words that differ by one sound yet have different meanings form a **minimal pair**. Switch pairs and identify the changing feature; the line below maps a sound difference to a meaning difference. Can you still tell apart sounds you heard only as a small child? See [[how-a-home-language-gets-lost#ch1|Can You Forget Your Native Language?, chapter 1]]. {#s1e .explain}
 
 ::: html step1-1
 :::

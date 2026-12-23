@@ -3,12 +3,26 @@
  "page": "binomial-normal",
  "refs": [
   {
+   "from": "s3e",
+   "to": "how-genes-become-traits",
+   "anchor": "ch5"
+  },
+  {
    "from": "s4e",
    "to": "poisson-process",
    "anchor": "step2"
   }
  ],
  "backlinks": [
+  {
+   "from": "how-genes-become-traits",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step3"
+    }
+   ]
+  },
   {
    "from": "how-evolution-works",
    "links": [

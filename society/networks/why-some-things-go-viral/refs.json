@@ -1,0 +1,172 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-some-things-go-viral",
+ "refs": [
+  {
+   "from": "ch1.p4",
+   "to": "numbers-lie",
+   "anchor": "c8"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "public-health",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "how-a-reactor-stays-critical",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch3.p8",
+   "to": "how-small-choices-become-big-patterns",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch3.p8",
+   "to": "how-small-choices-become-big-patterns",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch3.p8",
+   "to": "random-walks",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "how-small-choices-become-big-patterns",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch5.p7",
+   "to": "why-we-go-along",
+   "anchor": null
+  },
+  {
+   "from": "ch5.p7",
+   "to": "why-markets-go-mad",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch7.p7",
+   "to": "why-we-believe-wrong-things",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch7.p7",
+   "to": "why-we-believe-wrong-things",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "how-small-choices-become-big-patterns",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "how-small-choices-become-big-patterns",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch10.p4",
+   "to": "how-search-engines-rank-pages",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch11.p4",
+   "to": "numbers-lie",
+   "anchor": "c3"
+  },
+  {
+   "from": "ch11.p4",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch11.p5",
+   "to": "numbers-lie",
+   "anchor": "c1"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "how-search-engines-rank-pages",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "numbers-lie",
+   "links": [
+    {
+     "from": null,
+     "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "why-we-believe-wrong-things",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-we-go-along",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-small-choices-become-big-patterns",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch4"
+    },
+    {
+     "from": "ch7",
+     "to": "ch5"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "public-health",
+  "how-a-reactor-stays-critical",
+  "why-markets-go-mad",
+  "how-we-know-what-causes-what"
+ ],
+ "bindings": [
+  "ch2.m8",
+  "ch2.m9",
+  "ch2.m95",
+  "ch2.back",
+  "ch2.back2",
+  "ch3.c23",
+  "ch3.none",
+  "ch3.one",
+  "ch3.alt",
+  "ch3.altk",
+  "ch3.altnone",
+  "ch3.d11",
+  "ch4.v80",
+  "ch4.v0",
+  "ch5.win",
+  "ch6.p",
+  "ch9.acc",
+  "ch9.con",
+  "ch9.both",
+  "ch9.bothk",
+  "ch11.any",
+  "ch11.three"
+ ]
+}

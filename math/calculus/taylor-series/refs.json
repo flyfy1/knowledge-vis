@@ -3,17 +3,31 @@
  "page": "taylor-series",
  "refs": [
   {
-   "from": "s3e",
+   "from": "s0e",
    "to": "derivative",
-   "anchor": "step3"
+   "anchor": "step2"
   },
   {
-   "from": "s5e",
+   "from": "s4e",
+   "to": "complex-numbers",
+   "anchor": "step1"
+  },
+  {
+   "from": "x5p2",
    "to": "fourier",
-   "anchor": "step0"
+   "anchor": null
   }
  ],
  "backlinks": [
+  {
+   "from": "why-3d-prints-fail",
+   "links": [
+    {
+     "from": "ch4",
+     "to": null
+    }
+   ]
+  },
   {
    "from": "the-best-under-constraints",
    "links": [

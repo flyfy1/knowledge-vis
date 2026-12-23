@@ -1,0 +1,22 @@
+<figure class="lab" id="lab4">
+  <h3 data-i18n="ch4.model.title"></h3>
+  <p class="how" data-i18n="ch4.model.how"></p>
+  <div class="btns" role="group" data-i18n-aria="ch4.ctl.pre"><button type="button" class="btn" data-pre="open" data-i18n="ch4.pre.open"></button><button type="button" class="btn" data-pre="bunch" data-i18n="ch4.pre.bunch"></button><button type="button" class="btn" data-pre="half" data-i18n="ch4.pre.half"></button><button type="button" class="btn" data-pre="street" data-i18n="ch4.pre.street"></button></div>
+  <div class="pair">
+  <canvas class="cv" id="c4Sky" role="img" data-i18n-aria="ch4.sky.aria"></canvas>
+  <canvas class="cv" id="c4Cv" role="img" data-i18n-aria="ch4.cv.aria"></canvas>
+  </div>
+  <div class="seg" role="radiogroup" data-i18n-aria="ch4.ctl.pick"><span class="lbl" data-i18n="ch4.ctl.pick"></span><label><input type="radio" name="c4p" value="0" checked><span>1</span></label><label><input type="radio" name="c4p" value="1"><span>2</span></label><label><input type="radio" name="c4p" value="2"><span>3</span></label><label><input type="radio" name="c4p" value="3"><span>4</span></label><label><input type="radio" name="c4p" value="4"><span>5</span></label></div>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch4.ctl.az"></span><input type="range" id="c4A" min="0" max="359" step="1" value="20"><output id="c4Ao" for="c4A"></output></label>
+    <label class="rng"><span data-i18n="ch4.ctl.el"></span><input type="range" id="c4E" min="5" max="90" step="1" value="68"><output id="c4Eo" for="c4E"></output></label>
+    <label class="rng"><span data-i18n="ch4.ctl.sig"></span><input type="range" id="c4S" min="0.5" max="10" step="0.5" value="2"><output id="c4So" for="c4S"></output></label>
+  </div>
+  <div class="read">
+    <div><span data-i18n="ch4.read.h"></span><b id="c4H" class="g"></b></div>
+    <div><span data-i18n="ch4.read.v"></span><b id="c4V" class="v"></b></div>
+    <div><span data-i18n="ch4.read.len"></span><b id="c4L" class="r"></b></div>
+    <div><span data-i18n="ch4.read.dir"></span><b id="c4D" class="c"></b></div>
+  </div>
+  <p class="say" id="c4Say" aria-live="polite"></p>
+</figure>

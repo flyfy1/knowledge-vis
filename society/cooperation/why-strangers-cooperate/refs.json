@@ -68,6 +68,11 @@
    "anchor": null
   },
   {
+   "from": "ch9.a2",
+   "to": "how-negotiation-works",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch11.p2",
    "to": "mechanism-design",
    "anchor": null
@@ -124,6 +129,15 @@
     {
      "from": "ch6",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-negotiation-works",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch9"
     }
    ]
   }

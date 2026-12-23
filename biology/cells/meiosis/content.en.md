@@ -3,162 +3,362 @@ lang: en
 ---
 
 ::: strings
-pageTitle: Meiosis · Shuffle, Halve, Make Gametes
-tagline: Chromosomes pair up, swap pieces, first separate the homologs and then the sister chromatids: one diploid cell becomes four haploid gametes that are not all alike.
+back: "← Knowledge Index"
+navLabel: "Meiosis steps"
+pageTitle: "Meiosis"
+tagline: "Body cells hold 46 chromosomes; a sperm or an egg holds only 23. The division that makes them is meiosis: it halves the number and, along the way, reshuffles the chromosomes that came from the grandparents. Go through it stage by stage, and see what a single mistake does."
+foot: "Meiosis · Built with Claude Code (written by claude-opus-5-5, merged and revised by claude-opus-5-6)"
+docTitle: "Meiosis: Stages, Diagram and How It Differs from Mitosis"
+category: "Life Sciences"
+stage: "Senior High"
+langLabel: "Language"
+listSepNum: ", "
+gen: "Gen {g}"
+st_meiosis_0: "Before division: not yet copied"
+st_meiosis_1: "Copied: two chromatids each"
+st_meiosis_2: "Homologs pair up, may cross over"
+st_meiosis_3: "Metaphase I: pairs line up in the middle"
+st_meiosis_4: "Anaphase I: homologs pulled apart"
+st_meiosis_5: "End of division I: two cells"
+st_meiosis_6: "Metaphase II"
+st_meiosis_7: "End of division II: four gametes"
+st_mitosis_0: "Before division: not yet copied"
+st_mitosis_1: "Copied: two chromatids each"
+st_mitosis_2: "Prophase: chromosomes condense, unpaired"
+st_mitosis_3: "Metaphase: one single line"
+st_mitosis_4: "Anaphase: sisters pulled apart"
+st_mitosis_5: "Done: two cells"
+c2top: "Latest line-up (above dashes → one cell, below → other)"
+c2bot: "Gamete types (dashes: expected count per type)"
+c3top: "Four chromatids and the latest crossover point"
+c3bot: "Recombination % vs distance (line: distance ÷ 2)"
+c4kid1: "Child 1"
+c4kid2: "Child 2"
+c4bot: "Share of chromosomes in common (dashes: mean)"
+c5rowP: "Parent cell (copied; only the faulty pair drawn)"
+c5row0: "After division I"
+c5row1: "Gametes"
+c5row2: "After fertilising a normal egg (23)"
+cnt: "{c}"
+correct: "Right: after meiosis each pair keeps one, n = 23; joining a 23-chromosome egg brings it back to 46."
+wrong: "Go back to the two divisions and drag to stage 7: each gamete keeps only one chromosome from every pair."
 :::
 
-## A diploid cell has its chromosomes in pairs {#step0 h2=s0t pre=1}
+## What is meiosis, and why does it halve the chromosomes? {#step0 h2=h0t pre=1}
 
 ::: strings
-nav0: 0 Paired chromosomes
+nav0: "Definition"
 :::
 
 ::: html step0-1
+k0: "Definition"
 :::
 
-This step answers: why is it called "meiosis", which means reduction? Most body cells are **diploid** (written 2n): the chromosomes come in pairs, one of each pair from the mother (red) and one from the father (blue), and these two are **homologous chromosomes**. On this page n is the number of homologous pairs, so the cell has 2n chromosomes. To make sperm or eggs (**gametes**) the cell must halve its chromosome number, so each gamete carries one chromosome of each pair and fertilisation restores 2n. Press "replicate": in S phase each chromosome is copied into two identical **sister chromatids** (an X shape); the chromosome count is still 2n but the DNA has doubled. {#s0e .explain}
+**Meiosis** is the cell division that makes sperm and eggs. DNA is copied once and the cell divides twice, so one 2n cell becomes **four n cells** with half as many chromosomes (<a class="xlink" href="https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis" rel="noopener">OpenStax</a>). At fertilisation two n sets make 2n again, which keeps the number the same from one generation to the next. {#x0p1 .explain}
+
+**Worked example:** a human body cell has 46 chromosomes, a gamete has 46 ÷ 2 = **23**, and a fertilised egg 23 + 23 = 46. Without the halving, the next generation would have 92 and the one after that 184. {#x0p2 .explain}
+
+What would happen without halving? {#x0h3 .sub tag=h3 i18n=text}
+
+When **gametes** (sperm and eggs) are made, the chromosome number has to be halved. A **chromosome** is one of the long DNA-carrying strands in the nucleus; a human body cell has 46, in 23 pairs. The two in a pair match in shape and size and carry the same set of genes (X and Y in males are the exception); they are **homologous chromosomes**, one from the mother and one from the father. The paired set is written **2n** (diploid; 2n = 46 in humans); a gamete keeps one of each pair, written **n** (haploid; n = 23). Sperm meeting egg is **fertilisation**, and the chromosome count of the resulting **zygote** (fertilised egg) is the sum of the two gametes. Drag “generations” to compare gametes that halve with gametes that do not. {#s0e .explain}
 
 ::: html step0-2
-s0o: Change the number of pairs n: count the red and blue chromosomes; press replicate: each becomes an X (two sister chromatids) while the chromosome count stays the same; the readout gives chromosomes and chromatids in the cell and how many a gamete should get.
-lPairs: Number of homologous pairs n
-bRep: Replicate the chromosomes (S phase)
-bUnrep: Reset: back to before replication
+spHuman: "Human (2n = 46)"
+spPea: "Pea (2n = 14)"
+spFly: "Fruit fly (2n = 8)"
+c0title: "Chromosomes in the zygote, generation by generation"
+s0lgHalf: "Zygote when gametes are halved (n)"
+s0lgFull: "Zygote when gametes are not halved (2n)"
+genSlider: "Generation g (0 = today’s zygote)"
 :::
 
+What to watch: choose “Human” and drag the generation from 0 to 6. The grey bar doubles every generation while the cyan bar stays put. Switch to “Fruit fly”: a different start, the same doubling. {#s0hint .hint i18n=text}
+
 ::: strings
-r0: n = {n} pairs: body-cell chromosomes 2n = {c2}; {state}a gamete should have n = {c1} (one of each pair).
-stUnrep: "not replicated yet: chromatids = {c2}; "
-stRep: "replicated: each chromosome has 2 sister chromatids, {ch} chromatids in all; "
+s0readout: "{sp}: in generation {g} a zygote has {half} chromosomes if gametes are halved. If gametes carried the full {twoN}, it would have {twoN} × 2{gs} = {full}, {ratio} × the start. Only “halve in the gametes, double at fertilisation” keeps the number fixed from one generation to the next."
 :::
 
-## Two divisions: homologs first, then sister chromatids {#step1 h2=s1t pre=1}
+## The stages of meiosis: what happens in each? {#step1 h2=h1t pre=1}
 
 ::: strings
-nav1: 1 Two divisions
+nav1: "Stages"
 :::
 
 ::: html step1-1
+k1: "Stages"
 :::
 
-This step answers: how is the chromosome number halved and how do new combinations arise? Meiosis is two divisions in a row. In **meiosis I** homologous chromosomes first pair up (prophase I), may **cross over** and swap pieces between non-sister chromatids, then line up on the equator in metaphase I and are pulled to opposite poles in anaphase I; this is the step that halves the number. In **meiosis II**, like mitosis, sister chromatids separate, giving four haploid cells. The figure uses n = 2 pairs, red and blue showing maternal and paternal origin, and a chromatid whose upper and lower parts differ in colour has crossed over. Drag the slider through the stages. {#s1e .explain}
+**Division I separates the homologous chromosomes; division II separates the sister chromatids.** The table counts what is in each cell, for a human cell. {#x1p1 .explain}
 
 ::: html step1-2
-s1o: Drag the stage from 0 to 7: notice at which step the chromosome number drops from 4 (2n) to 2 (n) and which step finally separates sister chromatids; press "re-roll alignment" to see how red and blue recombine in the four final gametes; switch crossing over on to see two colours on one chromatid.
-lStage: Division stage
-bFlip: Re-roll how the chromosomes line up
-bCross: Toggle: crossing over happens
+x1t2r0a: "Stage"
+x1t2r0b: "What happens"
+x1t2r0c: "Cells"
+x1t2r0d: "Chromosomes"
+x1t2r0e: "DNA molecules"
+x1t2r1a: "After S phase"
+x1t2r1b: "DNA is copied: two chromatids each"
+x1t2r2a: "Prophase I"
+x1t2r2b: "homologs pair and cross over"
+x1t2r3a: "Metaphase I"
+x1t2r3b: "pairs line up in the middle"
+x1t2r4a: "Anaphase I"
+x1t2r4b: "homologs move apart"
+x1t2r5a: "After telophase I"
+x1t2r5b: "the number is halved"
+x1t2r6a: "Metaphase II"
+x1t2r6b: "chromosomes line up singly"
+x1t2r7a: "Anaphase II"
+x1t2r7b: "sister chromatids part and count separately"
+x1t2r8a: "After telophase II"
+x1t2r8b: "four gametes"
 :::
+
+To keep it readable, only 3 homologous pairs are drawn (n = 3): pink from the mother, cyan from the father. Before dividing, each chromosome copies its DNA ([[dna-replication#step1|DNA Replication: how old and new strands are shared]]) and becomes two **sister chromatids** joined at the **centromere**, an X shape. Then the two homologs of each pair line up side by side (**synapsis**), and neighbouring chromatids may swap a stretch (**crossing over**, <a href="#step3">shown in detail below</a>). **Division I** separates the homologs: one of each pair goes each way, so each daughter cell has only n chromosomes (each still two chromatids). **Division II** finally pulls the sister chromatids apart. “Compare: mitosis” is how ordinary body cells divide: once, sisters split, and both daughters are 2n. The chart records, at each stage, how many chromosomes (count centromeres) and how many DNA molecules (count chromatids) sit **in each cell**. {#s1e .explain}
+
+::: html step1-3
+modeMeiosis: "Meiosis"
+modeMitosis: "Compare: mitosis"
+s1t: "Meiosis divides twice: what does the first division separate, and what does the second?"
+c1btitle: "Counts in each cell (across: stage)"
+s1lgM: "Pink: from the mother"
+s1lgP: "Cyan: from the father"
+s1lgChr: "Green line: chromosomes (count centromeres)"
+s1lgDna: "Orange line: DNA molecules (count chromatids)"
+stageSlider: "Stage"
+playStages: "Play from the start"
+reroll1: "New line-up and crossover points"
+:::
+
+What to watch: under “Meiosis”, drag the stage from 0 to 7 and follow the green line: it halves only at stage 5 (end of division I). The orange line doubles at stage 1 and halves at stages 5 and 7. Switch to “Mitosis”: the green line doubles at anaphase, then returns to 6. {#s1hint .hint i18n=text}
 
 ::: strings
-stg0: After replication (end of S phase): each chromosome has two sister chromatids
-stg1: Prophase I: homologs pair up and may cross over
-stg2: Metaphase I: homologous pairs line up on the equator, with random orientation
-stg3: Anaphase I: homologs are pulled to opposite poles
-stg4: Telophase I: 2 cells, each with n chromosomes (still double)
-stg5: Metaphase II: the chromosomes in each cell line up on the equator
-stg6: Anaphase II: sister chromatids separate and move to the poles
-stg7: Telophase II: 4 haploid gametes, each with n single chromatids
-r1: Stage {s}/7: {name}. Alignment: {ori}; crossing over: {cr}. {cnt}
-oriTxt: pair {p}: maternal (red) goes to the {side}
-sideL: left pole
-sideR: right pole
-crOn: occurred (once per pair)
-crOff: not occurring
-cnt1: Chromosomes per cell now: {c}; chromatids per cell: {ch}.
+s1readout: "{mode} · stage {s} “{name}”: cells: {cells}; in each cell: {chr} chromosomes, {dna} DNA molecules."
+s1tailMeiosis: "At the end: 4 cells with {n} each, exactly half the starting {two}; {rec} of the chromatids carry a swapped stretch."
+s1tailMitosis: "At the end: 2 cells with {two} each, as many as at the start, and the two cells hold identical chromosomes."
 :::
 
-## Random assortment: n pairs can make 2ⁿ kinds of gamete {#step2 h2=s2t pre=1}
+## Meiosis vs mitosis: what is the difference? {#step4 h2=h4t pre=1}
 
 ::: strings
-nav2: 2 Random assortment
-:::
-
-::: html step2-1
-:::
-
-This step answers: why do children of the same parents differ from one another? In metaphase I, which pole each homologous pair goes to is **independent and random**, so n pairs combine in 2ⁿ ways (ignoring crossing over). Humans have n = 23 and 2²³ = 8,388,608, which is already a lot. Press "do 10 meioses": each one picks orientations at random and produces 4 gametes; the bars below tally how often each combination occurs. The more draws, the closer the bars are to equal. In the code under each bar, R means the pair's maternal (red) chromosome and B the paternal (blue) one. Recombining only shuffles; for where new variants come from, see [[how-evolution-works#ch2|How Evolution Works, chapter 2]]. {#s2e .explain}
-
-::: html step2-2
-s2o: Set n to 3 (8 combinations) and press several times: first the bars are uneven, then after a few hundred gametes see whether they level out; the readout's "highest / expected" should approach 1.
-bMake10: Do 10 meioses (gives 40 gametes)
-bReset2: Reset: clear the tally
-:::
-
-::: strings
-r2: n = {n}: {k} possible gamete types; {m} meioses done giving {g} gametes; types seen {seen}/{k}; tallest bar / expected = {ratio}. For humans (n = 23) there are {human} types.
-:::
-
-## Crossing over: linked genes can be reshuffled too {#step3 h2=s3t pre=1}
-
-::: strings
-nav3: 3 Crossing over
-:::
-
-::: html step3-1
-:::
-
-This step answers: must two genes on the same chromosome travel together? Not necessarily. Suppose the maternal chromosome carries A B and the paternal one a b (A and B on the same chromosome are **linked**). With no crossing over, the gametes are only AB and ab (parental types); after a crossover swaps a piece between non-sister chromatids, Ab and aB appear (**recombinant** types). The fraction of recombinant gametes is the **recombination frequency** RF; the farther apart two genes are, the larger RF, up to about 0.5 (equivalent to being unlinked). Press "do 25 meioses" to tally 100 gametes at a time and see whether the recombinant share approaches the RF you set. {#s3e .explain}
-
-::: html step3-2
-s3o: Set RF to 0: only parental types; to 0.2: about 20% recombinant (Ab and aB about 10% each); to 0.5: all four types about 25% each; tally more and watch the measured RF approach the setting.
-lRf: Recombination frequency RF (between two genes)
-bMake100: Do 25 meioses (gives 100 gametes)
-bReset3: Reset: clear the tally
-:::
-
-::: strings
-r3: Set RF = {rf}; {m} meioses done, {g} gametes in all: AB {ab}, ab {ab2}, Ab {r1}, aB {r2}; measured RF = {meas}.
-noData: no data yet
-:::
-
-## Versus mitosis: number of cells, chromosomes and genetic sameness {#step4 h2=s4t pre=1}
-
-::: strings
-nav4: 4 Versus mitosis
+nav4: "vs Mitosis"
 :::
 
 ::: html step4-1
+k4: "vs Mitosis"
 :::
-
-This step answers: how exactly do meiosis and mitosis differ? Run each once on a cell with n = 3 pairs: **mitosis** replicates and then separates the sister chromatids directly, giving 2 diploid daughter cells (2n = 6) identical to the parent; **meiosis** makes 4 gametes through two divisions, each with only n = 3 chromosomes, and not necessarily alike (alignment is random and each pair crosses over with probability one half). The readout counts the cells, the chromosomes per cell and how many different kinds of cell there are. {#s4e .explain}
 
 ::: html step4-2
-s4o: Press "mitosis" then "run it again": always 2 identical cells with 6 chromosomes each; then press "meiosis" and run it several times: 4 cells with 3 chromosomes each; sometimes only 2 kinds and sometimes 4 different — why?
-bMito: Mitosis
-bMeio: Meiosis
-bAgain: Run it again at random
+x4t1r0b: "Meiosis"
+x4t1r0c: "Mitosis"
+x4t1r1a: "Purpose"
+x4t1r1b: "making sperm and eggs"
+x4t1r1c: "growth, repair, replacing cells"
+x4t1r2a: "DNA copied"
+x4t1r2b: "once"
+x4t1r2c: "once"
+x4t1r3a: "Divisions"
+x4t1r3b: "two"
+x4t1r3c: "one"
+x4t1r4a: "Daughter cells"
+x4t1r4b: "4, with half the chromosomes (n)"
+x4t1r4c: "2, with the full number (2n)"
+x4t1r5a: "Homologs pair up"
+x4t1r5b: "yes, with crossing over"
+x4t1r5c: "normally not"
+x4t1r6a: "Genetically"
+x4t1r6b: "different from one another"
+x4t1r6c: "identical to each other and to the parent cell"
+:::
+
+The comparison follows <a class="xlink" href="https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis" rel="noopener">OpenStax</a>. Switch the animation above to “Mitosis” to see its chromosome number end where it began, at 6. For the cell around it all, see [[cell-structure|cell structure]]. {#x4p2 .explain}
+
+## Independent assortment: how many kinds of gamete? {#step2 h2=h2t pre=1}
+
+::: strings
+nav2: "Assortment"
+:::
+
+::: html step2-1
+k2: "Assortment"
+:::
+
+From the random orientation of the pairs alone, n pairs give 2ⁿ kinds, so a human can make 2²³ = **8,388,608**. With one gamete from each parent, a child has about 70 trillion possible combinations, before counting crossing over. {#x2p1 .explain}
+
+Leave crossing over aside for now. At metaphase I each homologous pair sits in the middle of the cell, and whether the maternal copy faces up or down is random and **independent of every other pair**. This is **independent assortment**. Each pair has 2 ways to face, so n pairs give 2 × 2 × … × 2 = 2ⁿ combinations (the multiplication rule is in [[genetics-probability#step2|Genetics & Probability: how probabilities of two traits multiply]]). The top panel is the latest line-up: chromosomes above the dashed middle line go into one cell, those below into the other. The bottom panel tallies every gamete by type: the little squares under each bar are that gamete’s “recipe”, pair 1, 2, … from top to bottom, coloured by whether that pair came from the mother or the father. {#s2e .explain}
+
+::: html step2-2
+s2t: "Each pair faces one way or the other — how many kinds of gamete does that make?"
+s2lgLast: "Orange bars: the two kinds made by the latest division"
+s2lgExp: "Dashes: expected count per kind"
+nSlider: "Homologous pairs n"
+once2: "Run 1 meiosis"
+many2: "Run 50 more"
+clear2: "Clear"
+:::
+
+What to watch: with n = 3, press “Run 1 meiosis” a few times; each time only two bars grow, by 2 each. Then press “Run 50 more” and all 8 bars climb to near the dashed line. Set n to 4: the kinds double to 16 and each gets half as many gametes. {#s2hint .hint i18n=text}
+
+::: strings
+s2readout: "n = {n}: there are 2{ns} = {types} kinds of gamete. Meioses so far: {runs}, making {gam} gametes and covering {seen} of the kinds; each kind should average {exp}. {note}"
+s2note1: "Note: one meiosis makes only 2 kinds of gamete (two of each, complementary to each other); it takes many divisions to fill in every combination."
+s2human: "Humans have 23 pairs, so independent assortment alone gives 2²³ = {human} kinds of gamete."
+s2empty: "n = {n}: there are 2{ns} = {types} kinds of gamete. Press “Run 1 meiosis” to see what a single division makes."
+:::
+
+## What is crossing over, and how does it make new combinations? {#step3 h2=h3t pre=1}
+
+::: strings
+nav3: "Crossing over"
+:::
+
+::: html step3-1
+k3: "Crossing over"
+:::
+
+While the homologs are paired in prophase I, a maternal and a paternal chromatid swap a stretch, so one chromosome ends up with genes from both. Each human pair normally crosses over at least once; without that, the homologs easily separate wrongly in division I (<a class="xlink" href="https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis" rel="noopener">OpenStax</a>). {#x3p1 .explain}
+
+A **gene** is a stretch of DNA on a chromosome; different versions at the same spot are **alleles**, written here A/a and B/b. The maternal chromosome carries A and B, the paternal one a and b. Without any swapping, gametes could only be AB or ab (the “parental” types), and genes inherited together like this are said to be **linked**. During pairing, one maternal and one paternal chromatid can break at the same point and swap their far ends: **crossing over**. This page assumes exactly one swap per meiosis at a random point. Only a swap that lands between A and B gives the “recombinant” gametes Ab and aB, and only 2 of the 4 chromatids take part. The share of recombinant gametes among all gametes is the **recombination frequency**. The top panel shows the four chromatids; the bottom panel logs the recombination frequency measured at each distance. {#s3e .explain}
+
+::: html step3-2
+s3t: "Two genes on the same chromosome — can they be split up?"
+s3lgCross: "White line: crossover point"
+s3lgDot: "Dots: frequency measured at that distance (bigger = more gametes)"
+distSlider: "Distance from A to B (share of chromosome length)"
+once3: "Run 1 meiosis"
+many3: "Run 100 more"
+clear3: "Clear"
+:::
+
+::: html step3-3
 :::
 
 ::: strings
-r4: {kind}: {cells} cells, each with {c} chromosomes; {types} different kinds among them.
-kMito: Mitosis
-kMeio: Meiosis
+s3readout: "Distance {d}: meioses: {runs}; gametes: {total}, of which AB {AB}, ab {ab}, Ab {Ab}, aB {aB}. Measured recombination frequency {rf}%, theory {exp}%."
+s3empty: "Distance {d}: theory says recombination frequency = distance ÷ 2 = {exp}%. Press “Run 1 meiosis” to see where a swap lands."
+s3last: "Latest crossover at {c}: {where}"
+s3between: "between A and B, so 2 recombinant gametes."
+s3outside: "not between A and B, so all 4 gametes are parental."
+s3hint: "What to watch: at the default distance press “Run 100 more” and see the dot land near the line. Then measure a short and a long distance. Even at the largest distance the frequency only gets close to {max}%, because each swap involves just half of the chromatids."
 :::
 
-## Recap and self-check {#step5 h2=s5t pre=1}
+## Why are siblings different, and how much do they share? {#step6 h2=h6t pre=1}
 
 ::: strings
-nav5: 5 Recap & check
+nav6: "Siblings"
+:::
+
+::: html step6-1
+k6: "Siblings"
+:::
+
+Each child gets a random gamete from each parent, so siblings share half on average and are practically never identical. Identical twins are the exception: they come from one fertilised egg. For how much this shuffling makes brothers and sisters differ in height, see [[how-genes-become-traits#ch5|how genes shape height]]. {#x6p1 .explain}
+
+In each of the father’s pairs, one chromosome came from his father and one from his mother; he passes one of the two at random. The same goes for the mother and her parents. At any one position, two children get the same grandparent’s copy with probability 1/2, independently of every other position. Crossing over is ignored here; only whole chromosomes are counted. The top panel is the latest pair of siblings: each chromosome pair is two cells, the left one from the father and the right one from the mother, coloured by the grandparent it first came from; a green dot marks positions where both children match. The bottom panel is the spread of the “shared share” over many sibling pairs. {#s4e .explain}
+
+::: html step6-2
+s4t: "Two children of the same parents — how many chromosomes do they share on average?"
+s4lgGF: "Paternal grandfather"
+s4lgGM: "Paternal grandmother"
+s4lgMGF: "Maternal grandfather"
+s4lgMGM: "Maternal grandmother"
+s4lgSame: "Green dot: both children match here"
+pairsSlider: "Chromosome pairs n"
+once4: "One pair of siblings"
+many4: "200 more pairs"
+clear4: "Clear"
+:::
+
+What to watch: with n = 23 press “200 more pairs” a few times; the spread piles up around 50%. Drag n down to 2: the spread is wide, and siblings matching on all 4 is no longer rare. The more pairs, the more reliably the share sits near one half. {#s4hint .hint i18n=text}
+
+::: strings
+s4readout: "The latest pair shares {k}/{two} chromosomes ({pct}%). Pairs so far: {runs}; their mean is {mean}% with a standard deviation of {sd} points (theory: 50% and {sdT} points). The chance that all {two} match is 1/2{ts} = 1/{inv}."
+s4empty: "n = {n}: on average siblings share 50%, standard deviation {sdT} points; the chance that all {two} match is 1/{inv}. Press “One pair of siblings”."
+:::
+
+## What if chromosomes fail to separate? How Down syndrome arises {#step7 h2=h7t pre=1}
+
+::: strings
+nav7: "Nondisjunction"
+:::
+
+::: html step7-1
+k7: "Nondisjunction"
+:::
+
+A mistake in division I makes all four gametes abnormal; in division II, half are still normal (<a class="xlink" href="https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders" rel="noopener">OpenStax</a>). One extra chromosome 21 causes Down syndrome. {#x7p1 .explain}
+
+**Nondisjunction** means chromosomes that should separate do not, and both go into the same cell. Only the faulty pair is drawn (say human chromosome 21); the other 22 pairs divide normally and are just counted. Nondisjunction in division I: both homologs go the same way and the other cell gets none. In division II: the two sister chromatids in one cell fail to part. The last row joins each gamete with a normal egg (23 chromosomes) and counts the zygote: one extra is a **trisomy** (trisomy 21 is Down syndrome), one missing is a **monosomy**. {#s5e .explain}
+
+::: html step7-2
+ndNone: "Normal division"
+ndI: "Nondisjunction in division I"
+ndII: "Nondisjunction in division II"
+s5t: "One pair fails to separate — what happens to the gametes and the zygote?"
+s5lgEgg: "Light grey: the copy brought by the egg"
+s5lgBad: "Orange outline: abnormal chromosome count"
+:::
+
+What to watch: press the three buttons in turn and count the normal gametes: 4, 0, 2. Then read the bottom row: 47 is a trisomy, 45 a monosomy. {#s5hint .hint i18n=text}
+
+::: strings
+s5readout: "{mode}: the 4 gametes have {gam} chromosomes; {normal} of them are normal. The zygotes have {zyg}. {tail}"
+s5tailNone: "All normal."
+s5tailI: "A division I mistake: all 4 gametes are abnormal, two with one extra and two with one missing."
+s5tailII: "A division II mistake: only the 2 gametes from the faulty cell are abnormal; the other 2 are normal."
+:::
+
+## Common questions about meiosis {#step8 h2=h8t pre=1}
+
+::: strings
+nav8: "Q&A"
+:::
+
+::: html step8-1
+k8: "Questions"
+:::
+
+Where and when does meiosis happen? {#x8h1 .sub tag=h3 i18n=text}
+
+In humans, in the testes and the ovaries. In males it runs continually from puberty. In females the egg cells begin before birth, pause in prophase I for years, go on shortly before ovulation and finish the second division only if a sperm arrives (<a class="xlink" href="https://en.wikipedia.org/wiki/Meiosis" rel="noopener">Wikipedia</a>). {#x8p2 .explain}
+
+Does one meiosis make four eggs? {#x8h3 .sub tag=h3 i18n=text}
+
+No. When an egg forms, the cytoplasm is shared very unevenly: one large egg results, and the rest are tiny polar bodies that break down. It is sperm formation that gives four working cells. {#x8p4 .explain}
+
+At which step is the number halved? {#x8h5 .sub tag=h3 i18n=text}
+
+At the end of division I. Each cell then has one of every pair, though each still consists of two sister chromatids. Division II parts the chromatids without lowering the number of chromosomes again. {#x8p6 .explain}
+
+Why does the risk of trisomy rise with the mother’s age? {#x8h7 .sub tag=h3 i18n=text}
+
+Egg cells wait in prophase I for decades, and the older they are, the more often chromosomes separate wrongly; the risk climbs faster after 35 (<a class="xlink" href="https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders" rel="noopener">OpenStax</a>). For personal risk and prenatal tests, ask a doctor. {#x8p8 .explain}
+
+Does meiosis create new genes? {#x8h9 .sub tag=h3 i18n=text}
+
+Mostly it recombines versions that already exist. New versions come from mutation; see [[how-evolution-works#ch2|how evolution works]]. {#x8p10 .explain}
+
+## Summary and self-check {#step5 h2=h5t pre=1}
+
+::: strings
+nav5: "Summary"
 :::
 
 ::: html step5-1
+k5: "Summary"
 :::
-
-**Recap**: (1) body cells are diploid (2n) and gametes are haploid (n); (2) meiosis I separates homologs (halving the number) and II separates sister chromatids; (3) random alignment in metaphase I gives 2ⁿ combinations from n pairs; (4) crossing over reshuffles linked genes, and the recombination frequency RF reflects the distance between genes; (5) mitosis gives 2 identical diploid cells while meiosis gives 4 haploid gametes that are not all alike. {#s5e .explain}
 
 ::: html step5-2
-qq: A human body cell has 46 chromosomes. How many does a normal sperm have?
-qo0: 23
-qo1: 46
-qo2: 92
-s5m: This page is a teaching simplification: each homologous pair crosses over at most once (swapping only the lower part between non-sister chromatids), and it leaves out multiple crossovers, interference, nondisjunction, the special segregation of sex chromosomes, asymmetric divisions in egg formation and meiotic checkpoints; chromosomes are drawn as equal bars and do not reflect real sizes; n goes up to 4 (humans have 23, used only in calculation); random numbers are generated by the page and fluctuate when the counts are small.
-lk0: Genetics & probability: how a gamete carries one allele, where the 3:1 in the Punnett square comes from
-lk1: Cell structure: the nucleus holds the genetic material
-:::
-
-::: strings
-lgM: red: maternal
-lgP: blue: paternal
-lgDash: dashed: expected share for the RF you set
-qwhy: A gamete carries one chromosome of each homologous pair, so n = 23 (step 0).
+s6fin: "<strong>Halving:</strong> copy once, divide twice, and 2n becomes n; fertilisation restores 2n, so the count holds steady across generations. <strong>Division I separates homologs, division II separates sisters</strong>: the count halves at the end of division I. <strong>Shuffling:</strong> pairs face independently, so n pairs give 2ⁿ kinds of gamete; crossing over recombines genes on the same chromosome, more often the farther apart they are, but never above 50%. <strong>Consequences:</strong> full siblings share about half their chromosomes and are almost never identical; and one pair dividing wrongly can give a zygote with 47 or 45."
+quizPrompt: "Quick check: how many chromosomes are in one normal human sperm cell?"
+quizA: "46, the same as a body cell"
+quizB: "23, one from each homologous pair"
+quizC: "92, because the DNA was copied"
+check: "Check"
+boundary: "Where the model stops: the divisions are drawn with 3 pairs, not to scale; the animation and the two-gene model assume exactly one evenly random swap per pair, while real cells vary in the number of swaps, nearby swaps interfere, and frequency is not strictly a straight line in distance; the sibling model ignores crossing over (which makes identical siblings even less likely); sex chromosomes are not drawn, nor is the uneven “one big, three small” division in egg formation."
+linksTitle: "Where to next"
+lk1: "→ Genetics & Probability: how probabilities of two traits multiply"
+lk2: "→ DNA Replication: how copied strands are shared"
+lk3: "→ Genetics & Probability: where a child’s alleles come from"
+lk4: "→ Natural Selection: how differences between individuals add up over generations"
 :::

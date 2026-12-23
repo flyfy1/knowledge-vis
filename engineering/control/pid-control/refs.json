@@ -3,6 +3,11 @@
  "page": "pid-control",
  "refs": [
   {
+   "from": "s2e",
+   "to": "why-3d-prints-fail",
+   "anchor": "ch2"
+  },
+  {
    "from": "s4e",
    "to": "how-noise-cancelling-works",
    "anchor": "ch6"
@@ -46,6 +51,15 @@
     {
      "from": "step6",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "why-3d-prints-fail",
+   "links": [
+    {
+     "from": "ch2",
+     "to": null
     }
    ]
   },

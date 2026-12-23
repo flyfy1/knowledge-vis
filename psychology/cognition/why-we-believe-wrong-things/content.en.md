@@ -113,7 +113,7 @@ Now turn it round. If the real rule were “going up by 2” and you guessed “
 
 So testing examples that fit your guess is not foolish. In 1987 Joshua Klayman and Young-Won Ha pointed out that much of what is called confirmation bias is really a **positive test strategy**: look first where your idea predicts something will happen. In many realistic situations that works very well. It goes wrong systematically when the guess is too narrow. Since you cannot tell beforehand whether yours is too narrow or too broad, try both kinds.
 
-**Where this chapter stops.** “Confirmation bias” is a big bag holding at least three things: being partial when we search, when we read, and when we remember. The game shows only the first, and the players had no feelings about the answer. Nor will they in the next chapter; feelings arrive in Chapter 3. For how to design a proper test that is able to say no, see [[hypothesis-testing#step0|“Hypothesis Testing & p-Values”]]. {.take}
+**Where this chapter stops.** “Confirmation bias” is a big bag holding at least three things: being partial when we search, when we read, and when we remember. The game shows only the first, and the players had no feelings about the answer. Nor will they in the next chapter; feelings arrive in Chapter 3. For how to design a proper test that is able to say no, see [[hypothesis-testing#step0|“Hypothesis Testing & p-Values”]]. A manager’s overall impression goes looking for examples in the same way; see [[why-performance-ratings-go-wrong#ch2|Why Performance Reviews Go Wrong, chapter 2]]. {.take}
 
 ## The Wason card task: why don’t we turn the card that could prove us wrong? {#ch2}
 
@@ -201,7 +201,7 @@ But the original is better known for another claim: that after reading, **each s
 
 ### What would a perfectly fair reader do? {#h.fair .sub3}
 
-Let us work out an ideal reader first, for comparison. Write belief as **odds**: 80% sure is 4 to 1, and 20% sure is 1 to 4. Suppose each supporting study is 1.5 times as likely to turn up if the claim is true as if it is false. Then reading one multiplies the odds by 1.5. Odds of 4 to 1 become 6 to 1, or 86%. Odds of 1 to 4 become 1.5 to 4, or 27%. An opposing study divides the odds by 1.5. That is Bayesian updating, explained from scratch in [[bayes-updating#step1|step 1 of “Bayes”]]. It also assumes that nobody picked the studies out beforehand. How news reaches you changes how much it counts; see [[why-probability-fools-us#ch2|Chapter 2 of “Monty Hall Problem and Birthday Paradox”]].
+Let us work out an ideal reader first, for comparison. Write belief as **odds**: 80% sure is 4 to 1, and 20% sure is 1 to 4. Suppose each supporting study is 1.5 times as likely to turn up if the claim is true as if it is false. Then reading one multiplies the odds by 1.5. Odds of 4 to 1 become 6 to 1, or 86%. Odds of 1 to 4 become 1.5 to 4, or 27%. An opposing study divides the odds by 1.5. That is Bayesian updating, explained from scratch in [[bayes-updating#step1|“Bayes”]]. It also assumes that nobody picked the studies out beforehand. How news reaches you changes how much it counts; see [[why-probability-fools-us#ch2|Chapter 2 of “Monty Hall Problem and Birthday Paradox”]].
 
 Now add a partial reader, who gives a study only part of its weight when it goes against the side they started on.
 
@@ -294,7 +294,7 @@ A meta-analysis published in 2026 combined 182 studies with 31,184 people. After
 
 Knowledge is not a complete shield. In 2015 Lisa Fazio and colleagues found that repeated falsehoods seemed a little truer even to people who knew the right answer. What failed was not their knowledge. They did not go and use it.
 
-**Where this chapter stops.** Results differ a good deal from study to study. And all of this concerns factual statements: for social and political opinions, a 2026 study reports that the effect of repetition is negligible. So “repeat a lie often enough and it becomes the truth” is not right. Repetition gives a statement a few extra points, not a free pass. If ten people forward the same source, it looks like ten pieces of evidence and is only one; see [[bayes-updating#step3|step 3 of “Bayes”]]. Judging something to be common because we hear of it often is a different bias, covered in [[why-we-choose-badly#ch6|Chapter 6 of “Why We Choose Badly, Predictably”]]. {.take}
+**Where this chapter stops.** Results differ a good deal from study to study. And all of this concerns factual statements: for social and political opinions, a 2026 study reports that the effect of repetition is negligible. So “repeat a lie often enough and it becomes the truth” is not right. Repetition gives a statement a few extra points, not a free pass. If ten people forward the same source, it looks like ten pieces of evidence and is only one; see [[bayes-updating#step3|step 3 of “Bayes”]]. Judging something to be common because we hear of it often is a different bias, covered in [[why-we-choose-badly#ch6|Chapter 6 of “Why We Choose Badly, Predictably”]]. For whether false news really spreads faster, see [[why-some-things-go-viral#ch7|Why Do Some Things Go Viral?, chapter 7]]. {.take}
 
 ## Hindsight bias: why does it feel as if we knew it all along? {#ch6}
 

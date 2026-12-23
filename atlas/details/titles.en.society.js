@@ -4,14 +4,18 @@
 Risk & return · the risk premium
 Stocks & bonds · ownership vs lending
 Auctions: bidding and telling the truth
+BATNA and reservation price: your fallback and your limit
+Branching processes: fizzling on average, exploding now and then
 The critical path method and merge bias: why the path moves
 Tit for tat and direct reciprocity
 The dynastic cycle: a contested idea
 Ethical frameworks · consequences, rights, fairness and consent
 Fees & compounding · what 1% really costs
+First language attrition: can you forget your native language?
 Foraging Return Rates
 The Gini coefficient: meaning and calculation
 Explanations of the Great Depression
+The rater effect: part of the rating is the rater
 The imperial examination system (keju)
 Interest rates & bond prices · rates up, prices down
 The Malthusian Trap: Progress Turned into More People
@@ -27,6 +31,7 @@ Total fertility rate and the replacement level of 2.1
 The veil of ignorance · average rule vs maximin
 Five counting rules
 Vowel space · formants F1 and F2
+Willingness to pay
 Zipf's law: the second is half the first
 The level-payment (annuity) formula
 Anonymous marking
@@ -36,23 +41,33 @@ The Domestication Syndrome
 The tempo effect: postponement lowers period fertility
 Bid shading: from second price to first price
 Comparing Gini coefficients by country
+The halo effect: one impression colours every rating
 Heaps' law: the more you read, the slower new words come
 High Wages, Cheap Energy and Induced Innovation (Allen)
 Loans create deposits
 How Many People Died in the Black Death
 The planning fallacy: planning for the best case again
+Versioning: basic, standard and pro
+Receptive bilingualism: understands but does not speak
 Forgiving mistakes: generous tit for tat
 The six categories and the three: how characters are classified
 The spoiler effect and independence of irrelevant alternatives
+Structural virality: broadcast or relay
 Threshold models: how many must go first
 The Wall Street crash of 1929
+Zone of possible agreement (ZOPA)
 The amortisation schedule: why early payments are mostly interest
 Bank runs and deposit insurance
+Why bundling can earn more
+Luck in hits: the parallel-worlds music experiment
 Duverger's tendency
+Heritage language loss after school starts
 Independent Origins of Agriculture
 Indirect reciprocity: how reputation supports cooperation
 The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr)
+Inter-rater reliability: how far two managers agree
 Labour Scarcity and Real Wages
+Nash bargaining solution: how to split the extra
 Phono-semantic compounds: a meaning class and a worn sound hint
 Population momentum: the people already born set the next decades
 Search ad slots: the generalized second-price auction
@@ -70,16 +85,21 @@ The long tail of overruns: the middle project is on budget, the average is not
 The demographic transition and why fertility falls
 The eight-legged essay
 Elite overproduction
+Emotion and sharing
 Equal-principal versus equal-payment repayment
+First-offer effect: who opens, and how high
 The Great Divergence: Britain and the Yangzi Delta
+Language shift across three generations
 The gold standard between the wars
 Redundancy and entropy rate of language
 The median voter theorem
 The Health Cost of Early Farming
+Employee performance: bell curve or long tail
 Preferential attachment and hubs: scale-free networks
 The public goods game: why contributions decline
 Money growth and inflation
 r > g and the tail of the wealth distribution
+Dynamic pricing and the last seats
 The Statute of Labourers: Capping Wages by Law
 Tonogenesis: where tones come from
 Brooks's law: adding people to a late project
@@ -89,10 +109,15 @@ The Condorcet paradox (majority cycles)
 Costly punishment and cooperation
 Dialect continuum: language or dialect
 Diminishing returns on complexity (Tainter)
+Does false news spread faster?
+Forced ranking and rank and yank
 The friendship paradox: your friends have more friends
 Who wins and loses from inflation
+Trading across issues: how both sides gain
 Intergenerational income mobility
+Charm pricing: the weight of the first digit
 The keju and social mobility debate
+Language competition model: must one language win?
 Prepaying: shorten the term or lower the payment
 The Farming Ratchet
 How much pro-natal policies achieve
@@ -101,6 +126,8 @@ The Black Death and Serfdom: Two Paths
 Steam Engine Efficiency: From Newcomen to Cornwall
 Monkeys typing obey Zipf too: what counts as an explanation
 What ad tracking is worth, and who pays
+Hidden limits: why good deals break down
+Can you predict what will go viral?
 Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting
 The tragedy of the commons and how commons are governed
 Epidemics and Scapegoats
@@ -111,13 +138,16 @@ Explaining the Industrial Revolution: A Ledger and the Frontier
 The dispute over measuring inequality (2026)
 Interest as the price of time
 The frontier of research on the keju (2026)
+Keeping a home language: what has evidence, and what is unknown
 Frontier: bits per second, bits per character
 Spreading on networks: thresholds, hubs and complex contagion
+The Peter principle: the best worker may not be the best manager
 The population frontier (December 2026)
 Reference class forecasting: how similar projects turned out
 The Smoot-Hawley tariff
 The frontier of research on state collapse (2026)
 Strategic voting and the Gibbard–Satterthwaite theorem
+Auto-renewal and hard-to-cancel subscriptions
 Open Questions on the Origins of Agriculture
 The true annual rate: IRR and flat-fee instalments
 Arrow's impossibility theorem
@@ -126,9 +156,13 @@ The frontier of cooperation research (2026)
 What ended the Great Depression: open debates (2026)
 The frontier of language change (2026)
 Loan amortisation and extra payments
+The frontier of negotiation research: what is not known
 Open questions about online ads (2026)
+The frontier of performance appraisal: what is not known
 Ancient DNA and the Black Death: Open Questions (2026)
+Personalized pricing: what has been measured (2026)
 The frontier of project forecasting: what is not known
+Recommendation systems and spread: what is public (2026)
 Apportionment and the Alabama paradox
 Inflation, the real rate and the opportunity cost of prepaying
 Monetary transmission and its lags

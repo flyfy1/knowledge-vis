@@ -18,6 +18,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch3.limit",
+   "to": "what-consciousness-is",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch4.p2",
    "to": "frequency-response",
    "anchor": "step5"
@@ -103,6 +108,15 @@
     {
      "from": "ch2",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "what-consciousness-is",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch3"
     }
    ]
   },

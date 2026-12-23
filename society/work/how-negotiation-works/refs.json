@@ -1,0 +1,168 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-negotiation-works",
+ "refs": [
+  {
+   "from": "ch2.p2",
+   "to": "scarcity-moves",
+   "anchor": "c3"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "supply-demand",
+   "anchor": null
+  },
+  {
+   "from": "ch3.p2",
+   "to": "game-theory",
+   "anchor": null
+  },
+  {
+   "from": "ch4.p4",
+   "to": "why-strangers-cooperate",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "expected-value",
+   "anchor": null
+  },
+  {
+   "from": "ch5.p1",
+   "to": "why-we-choose-badly",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch5.f1",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "the-best-under-constraints",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "prisoners-dilemma",
+   "anchor": null
+  },
+  {
+   "from": "ch7.p4",
+   "to": "mechanism-design",
+   "anchor": null
+  },
+  {
+   "from": "ch7.p4",
+   "to": "auction-basics",
+   "anchor": null
+  },
+  {
+   "from": "ch7.p4",
+   "to": "when-buyers-cant-see-quality",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch8.p13",
+   "to": "where-wages-come-from",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "why-performance-ratings-go-wrong",
+   "anchor": "ch8"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "where-wages-come-from",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-prices-are-chosen",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "when-buyers-cant-see-quality",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-we-choose-badly",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-strangers-cooperate",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-performance-ratings-go-wrong",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "game-theory",
+  "scarcity-moves",
+  "the-best-under-constraints",
+  "how-we-know-what-causes-what",
+  "mechanism-design",
+  "auction-basics"
+ ],
+ "bindings": [
+  "ch3.nash",
+  "ch3.turns",
+  "ch3.nash60",
+  "ch3.turns60",
+  "ch3.risk",
+  "ch4.no",
+  "ch4.no20",
+  "ch4.best",
+  "ch4.take",
+  "ch4.take10",
+  "ch4.best15",
+  "ch5.mine",
+  "ch5.theirs",
+  "ch5.deal",
+  "ch5.ask",
+  "ch5.deal170",
+  "ch5.lose",
+  "ch5.wait",
+  "ch6.count",
+  "ch6.edge",
+  "ch6.up",
+  "ch7.done",
+  "ch7.cut",
+  "ch7.kept",
+  "ch7.more",
+  "ch7.done1"
+ ]
+}

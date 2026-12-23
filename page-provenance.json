@@ -86,18 +86,18 @@
       "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
     },
     "lens": {
-      "developer": "Codex",
-      "edition": "codex-20261026",
-      "kind": "revised",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "developer": "Claude Code",
+      "edition": "claude-code-lens-20261224",
+      "kind": "original",
+      "sourceRevision": "9224e2b6fd39ee3afa0b16999fa6649694a84e13",
       "scope": {
-        "zh": "薄透镜近焦边界、虚实像与交互",
-        "en": "Thin-lens focus boundaries, real/virtual images and interaction"
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；成像规律表、透镜公式例题、各节直接答案、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the table of image cases, the lens-formula examples, the direct answers and the questions are new, by claude-opus-5-6"
       },
-      "originalAuthorship": "not asserted; prior contributions retained",
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (a68a6d1c11cc009842281a22d936d82e9ef2c1ed, variants/claude-code/lens/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a table of image cases, worked examples of the lens formula, direct answers and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
       "path": "physics/optics/lens/index.html",
-      "previousSourceRevision": "f60206b085b573f39957895900b60e7f92ba1a73",
-      "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
     },
     "linear-functions": {
       "developer": "Codex",
@@ -144,20 +144,18 @@
       "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"
     },
     "sampling": {
-      "developer": "Codex",
-      "edition": "codex-sampling-pair-20261026",
-      "kind": "revised",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "developer": "Claude Code",
+      "edition": "claude-code-sampling-20261224",
+      "kind": "original",
+      "sourceRevision": "221f735042d3d42f52c5ed62cc6ef747a25f4d22",
       "scope": {
-        "zh": "第2步带符号别名、共享时刻样点与非样点对账；保留已有带限与插值解释",
-        "en": "Step2 signed alias and shared-time sample/nonsample comparison; prior bandlimit and interpolation explanations retained"
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；采样定理的直接答案、听混叠与看摩尔纹的演示（原版主题，重新制作）、采样率选择表、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct answer, the demonstrations of an audible alias and of moiré stripes (subjects of the earlier lesson, rebuilt), the table of sampling rates and the questions are new, by claude-opus-5-6"
       },
-      "originalAuthorship": "not asserted; prior contributions retained; one sentence that links to what-a-smartwatch-can-measure added by a Claude Code registrar session on 2026-12-23 (commit 255e939b3)",
-      "previousRevision": "1d90150cf9c1db194769dff92dc4178ce7779fb0",
-      "retainedContributions": "Prior Codex1d90150 and original Muse/Alberto maintenance0cdb1700/clarity27eb5c4b retained; no original whole-course Codex authorship asserted",
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (ddca6c23bd02aca24455b2e35098bffb6e17318a, variants/claude-code/sampling/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a direct answer, rebuilt the sound and moiré demonstrations of the earlier lesson, and added a table of sampling rates and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
       "path": "signal/sampling/sampling/index.html",
-      "previousSourceRevision": "8256f398281c32faca0befa2b7e8eb31339eee81",
-      "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
     },
     "trigonometry": {
       "developer": "Claude Code",
@@ -174,18 +172,18 @@
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
     },
     "velocity-vt": {
-      "developer": "Codex",
-      "edition": "codex-20261026",
-      "kind": "revised",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "developer": "Claude Code",
+      "edition": "claude-code-velocity-vt-20261224",
+      "kind": "original",
+      "sourceRevision": "8c1e55fd637be693531eb1112da38e99b5a5dabd",
       "scope": {
-        "zh": "有向速度、速率与图形读法",
-        "en": "Signed velocity, speed and interpreting the graph"
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；定义与例题、图线形状对照表、公交车例题表（加速度与路程）、各节直接答案、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct answer and example, the table of line shapes, the table of the bus trip with its accelerations, the direct answers and the questions are new, by claude-opus-5-6"
       },
-      "originalAuthorship": "not asserted; prior contributions retained",
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (519134fa2064e29e6d6420100281be26effb7975, variants/claude-code/velocity-vt/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a direct answer, a worked example, slope as acceleration, a table of line shapes, a table for the bus trip and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
       "path": "physics/mechanics/velocity-vt/index.html",
-      "previousSourceRevision": "f60206b085b573f39957895900b60e7f92ba1a73",
-      "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
     },
     "z-transform": {
       "developer": "Codex",
@@ -351,7 +349,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-standing-wave-20261223",
       "kind": "original",
-      "sourceRevision": "6a9019f46a9aad4a22f526312a53700cbec59011",
+      "sourceRevision": "7a3479a7cca743d5e9ee1557648d66a229cc1692",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；问答中「同为零不等于同相」取自原版（Codex 修订）",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the question about two points both at zero follows the earlier lesson (as revised by Codex)"
@@ -360,7 +358,7 @@
       "path": "physics/waves/standing-wave/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "151521aa44d8e63684b596dfe892db8b4c24d900"
+      "previousSourceRevision": "6a9019f46a9aad4a22f526312a53700cbec59011"
     },
     "convolution": {
       "developer": "Codex",
@@ -376,13 +374,14 @@
       "retainedContributions": "Original185078dd andmaintenance0cdb1700 Muse contributors retained; no original whole-course Codex authorship asserted",
       "path": "signal/systems/convolution/index.html",
       "previousSourceRevision": "4b18ed1b7cb52ddd606ca91d8cb8785becb0140d",
-      "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
+      "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md",
+      "originalAuthorship": "one sentence that links to how-gps-finds-you added by a Claude Code registrar session on 2026-12-24 (commit ca9db42ac)"
     },
     "step-response": {
       "developer": "Claude Code",
       "edition": "claude-code-step-response-20261108",
       "kind": "original",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "0836bf565f0c032a1b68cdf077decba81cccaeb4",
       "scope": {
         "zh": "整课从零编写：阶跃响应、阻尼比、超调、调节时间、s 平面极点与设计挑战",
         "en": "Whole lesson written from scratch: step response, damping ratio, overshoot, settling time, s-plane poles and a design challenge"
@@ -390,13 +389,13 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); independently reviewed 2026-11-09 by a separate Claude Code session (same model), see specs/reviews/claude-pages-review-20261109.md; cross-model review pending",
       "path": "engineering/control/step-response/index.html",
       "originalSourceRevision": "7bda08bd982cbf2e40ac93be0d5507d39830af68",
-      "previousSourceRevision": "3b05effd3eeeb5aad07d522ab407772daa6e57fc"
+      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b"
     },
     "signal-detection": {
       "developer": "Claude Code",
       "edition": "claude-code-signal-detection-20261108",
       "kind": "original",
-      "sourceRevision": "1c4a523cec3422c61d0e7e65ea6f4356befe78e9",
+      "sourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
       "scope": {
         "zh": "整课从零编写：证据分布、判断标准、敏感度 d'、ROC 曲线与代价最优",
         "en": "Whole lesson written from scratch: evidence distributions, criterion, sensitivity d', ROC curve and cost-optimal criterion"
@@ -404,7 +403,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); independently reviewed 2026-11-09 by a separate Claude Code session (same model), see specs/reviews/claude-pages-review-20261109.md; cross-model review pending",
       "path": "psychology/cognition/signal-detection/index.html",
       "originalSourceRevision": "f04007b5c827cbb15cf7fd6f16bff0e0e747902e",
-      "previousSourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0"
+      "previousSourceRevision": "5aeb2fe75e4a20d19104aac0a977b250b4d22f43"
     },
     "veil-of-ignorance": {
       "developer": "Claude Code",
@@ -660,34 +659,6 @@
       "originalSourceRevision": "ffea5fbed19845085f629eaedb5840dece5a5bd9",
       "previousSourceRevision": "ffea5fbed19845085f629eaedb5840dece5a5bd9"
     },
-    "cc-conic-sections": {
-      "developer": "Claude Code",
-      "edition": "claude-code-conic-sections-20261109",
-      "kind": "original",
-      "sourceRevision": "8e5f9286db9edadb54b1ebc5afb859699b5befd7",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《圆锥曲线》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Conic Sections"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/conic-sections/index.html",
-      "originalSourceRevision": "ffea5fbed19845085f629eaedb5840dece5a5bd9",
-      "previousSourceRevision": "ffea5fbed19845085f629eaedb5840dece5a5bd9"
-    },
-    "cc-patterns-sequences": {
-      "developer": "Claude Code",
-      "edition": "claude-code-patterns-sequences-20261109",
-      "kind": "original",
-      "sourceRevision": "8e5f9286db9edadb54b1ebc5afb859699b5befd7",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《找规律 · 不画也能报出第 100 个》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Patterns · Name the 100th Without Drawing It"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/patterns-sequences/index.html",
-      "originalSourceRevision": "ffea5fbed19845085f629eaedb5840dece5a5bd9",
-      "previousSourceRevision": "ffea5fbed19845085f629eaedb5840dece5a5bd9"
-    },
     "cc-number-combinatorics": {
       "developer": "Claude Code",
       "edition": "claude-code-number-combinatorics-20261109",
@@ -898,20 +869,6 @@
       "originalSourceRevision": "924e4f24d00486af343bd965bcd7790393515c78",
       "previousSourceRevision": "924e4f24d00486af343bd965bcd7790393515c78"
     },
-    "cc-polygon-angles": {
-      "developer": "Claude Code",
-      "edition": "claude-code-polygon-angles-20261109",
-      "kind": "original",
-      "sourceRevision": "8e5f9286db9edadb54b1ebc5afb859699b5befd7",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《多边形内角和 · 撕下来拼一拼》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Polygon Angle Sums · Tear and Rearrange"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/polygon-angles/index.html",
-      "originalSourceRevision": "6596778d136cbf25058bc1fcb223f4110fe65b95",
-      "previousSourceRevision": "6596778d136cbf25058bc1fcb223f4110fe65b95"
-    },
     "cc-real-number-line": {
       "developer": "Claude Code",
       "edition": "claude-code-real-number-line-20261109",
@@ -1052,20 +1009,6 @@
       "originalSourceRevision": "2e03726da1c7878ba3fc4a6e1914e6df0f8e4309",
       "previousSourceRevision": "2e03726da1c7878ba3fc4a6e1914e6df0f8e4309"
     },
-    "cc-taylor-series": {
-      "developer": "Claude Code",
-      "edition": "claude-code-taylor-series-20261109",
-      "kind": "original",
-      "sourceRevision": "8e5f9286db9edadb54b1ebc5afb859699b5befd7",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《泰勒级数 · 把曲线一项项贴上去》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Taylor Series · Patch the Curve Term by Term"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/taylor-series/index.html",
-      "originalSourceRevision": "303209d17c00aa7ca2061396a294d9c633acdbe8",
-      "previousSourceRevision": "303209d17c00aa7ca2061396a294d9c633acdbe8"
-    },
     "cc-vectors": {
       "developer": "Claude Code",
       "edition": "claude-code-vectors-20261109",
@@ -1080,20 +1023,6 @@
       "originalSourceRevision": "303209d17c00aa7ca2061396a294d9c633acdbe8",
       "previousSourceRevision": "303209d17c00aa7ca2061396a294d9c633acdbe8"
     },
-    "cc-velocity-vt": {
-      "developer": "Claude Code",
-      "edition": "claude-code-velocity-vt-20261109",
-      "kind": "original",
-      "sourceRevision": "8e5f9286db9edadb54b1ebc5afb859699b5befd7",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《速度与 v-t 图 · 面积就是路》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Speed and the v–t Graph · Area Is Distance"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/velocity-vt/index.html",
-      "originalSourceRevision": "519134fa2064e29e6d6420100281be26effb7975",
-      "previousSourceRevision": "519134fa2064e29e6d6420100281be26effb7975"
-    },
     "cc-power-converters": {
       "developer": "Claude Code",
       "edition": "claude-code-power-converters-20261109",
@@ -1107,18 +1036,6 @@
       "path": "variants/claude-code/power-converters/index.html",
       "originalSourceRevision": "519134fa2064e29e6d6420100281be26effb7975",
       "previousSourceRevision": "519134fa2064e29e6d6420100281be26effb7975"
-    },
-    "cc-lens": {
-      "developer": "Claude Code",
-      "edition": "claude-code-lens-20261109",
-      "kind": "original",
-      "sourceRevision": "a68a6d1c11cc009842281a22d936d82e9ef2c1ed",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《凸透镜成像 · 远近变像》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson The Convex Lens · Near or Far, the Image Transforms"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/lens/index.html"
     },
     "cc-momentum-collision": {
       "developer": "Claude Code",
@@ -1168,30 +1085,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/materials-science/index.html"
     },
-    "cc-density": {
-      "developer": "Claude Code",
-      "edition": "claude-code-density-20261109",
-      "kind": "original",
-      "sourceRevision": "9f4ee340a1050ef6b1b8e608f6e7a13bbb592f6e",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《密度》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Density"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/density/index.html"
-    },
-    "cc-blackbody-radiation": {
-      "developer": "Claude Code",
-      "edition": "claude-code-blackbody-radiation-20261109",
-      "kind": "original",
-      "sourceRevision": "c498ba083dc71a84a0561246d41423eecbf9d828",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《黑体辐射 · 热的物体为什么发光》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Blackbody Radiation · Why Hot Things Glow"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/blackbody-radiation/index.html"
-    },
     "cc-complex-numbers": {
       "developer": "Claude Code",
       "edition": "claude-code-complex-numbers-20261109",
@@ -1228,18 +1121,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/pinhole-camera/index.html"
     },
-    "cc-buoyancy-archimedes": {
-      "developer": "Claude Code",
-      "edition": "claude-code-buoyancy-archimedes-20261109",
-      "kind": "original",
-      "sourceRevision": "504ab72e432052d55b1b6e0d590c3d9db4335476",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《浮力与阿基米德》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Buoyancy & Archimedes"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/buoyancy-archimedes/index.html"
-    },
     "cc-lever-pulley": {
       "developer": "Claude Code",
       "edition": "claude-code-lever-pulley-20261109",
@@ -1251,18 +1132,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/lever-pulley/index.html"
-    },
-    "cc-doppler-effect": {
-      "developer": "Claude Code",
-      "edition": "claude-code-doppler-effect-20261109",
-      "kind": "original",
-      "sourceRevision": "12c2becad8e15d9b7748f9cc3b5673cf34adbc24",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《多普勒效应 · 驶近变尖，驶远变沉》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson The Doppler Effect · Higher as It Approaches, Lower as It Leaves"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/doppler-effect/index.html"
     },
     "cc-electric-fields": {
       "developer": "Claude Code",
@@ -1299,18 +1168,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/kinetic-theory/index.html"
-    },
-    "cc-magnetic-force": {
-      "developer": "Claude Code",
-      "edition": "claude-code-magnetic-force-20261109",
-      "kind": "original",
-      "sourceRevision": "51bac1b0780ff1099ed00b038ea2a0cf7e4c86e8",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《磁场与洛伦兹力 · 力总是垂直于速度》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Magnetic Force · The Force Is Always Sideways to the Velocity"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/magnetic-force/index.html"
     },
     "cc-pressure": {
       "developer": "Claude Code",
@@ -1443,18 +1300,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/projectile-circular/index.html"
-    },
-    "cc-sampling": {
-      "developer": "Claude Code",
-      "edition": "claude-code-sampling-20261109",
-      "kind": "original",
-      "sourceRevision": "ddca6c23bd02aca24455b2e35098bffb6e17318a",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《采样与混叠 · 偷看得太懒，就会看错》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Sampling & Aliasing · Peek Too Lazily and You'll See It Wrong"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/sampling/index.html"
     },
     "cc-laplace": {
       "developer": "Claude Code",
@@ -1864,18 +1709,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/backpropagation/index.html"
     },
-    "cc-decision-trees": {
-      "developer": "Claude Code",
-      "edition": "claude-code-decision-trees-20261109",
-      "kind": "original",
-      "sourceRevision": "76fb3a46cb03e6e0cd1ba09abad1224ff94f428e",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《决策树与信息增益》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Decision Trees and Information Gain"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/decision-trees/index.html"
-    },
     "cc-embeddings": {
       "developer": "Claude Code",
       "edition": "claude-code-embeddings-20261109",
@@ -1923,18 +1756,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/pagerank/index.html"
-    },
-    "cc-mass-conservation": {
-      "developer": "Claude Code",
-      "edition": "claude-code-mass-conservation-20261109",
-      "kind": "original",
-      "sourceRevision": "8ad591fc900164db571776b7e1112108512c538b",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《质量守恒 · 原子一个都不丢》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Mass Conservation · Not a Single Atom Lost"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/mass-conservation/index.html"
     },
     "cc-recursion-divide": {
       "developer": "Claude Code",
@@ -2008,18 +1829,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/electrochemistry/index.html"
     },
-    "cc-isomers": {
-      "developer": "Claude Code",
-      "edition": "claude-code-isomers-20261109",
-      "kind": "original",
-      "sourceRevision": "ccac836c4c51383da3fc972d07307bcc6f7e2d5c",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《同分异构体 · 同一组原子，不同的拼法》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Isomers · The Same Atoms, Put Together Differently"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/isomers/index.html"
-    },
     "cc-rsa-encryption": {
       "developer": "Claude Code",
       "edition": "claude-code-rsa-encryption-20261109",
@@ -2055,18 +1864,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/particles-states/index.html"
-    },
-    "cc-molecular-shapes": {
-      "developer": "Claude Code",
-      "edition": "claude-code-molecular-shapes-20261109",
-      "kind": "original",
-      "sourceRevision": "fb22e334b44c8217197772242fa7e5149c59c50f",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《分子构型 · 电子对互相躲开》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Molecular Shapes · Electron Pairs Keeping Out of Each Other\\"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/molecular-shapes/index.html"
     },
     "cc-acid-base-equilibrium": {
       "developer": "Claude Code",
@@ -2104,30 +1901,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/ph-scale/index.html"
     },
-    "cc-titration-curves": {
-      "developer": "Claude Code",
-      "edition": "claude-code-titration-curves-20261109",
-      "kind": "original",
-      "sourceRevision": "23505f32f34511da514306275a7a00b2e5e390fe",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《滴定曲线 · 终点附近 pH 的“悬崖”》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Titration Curves · The pH Cliff Near the End Point"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/titration-curves/index.html"
-    },
-    "cc-day-night-rotation": {
-      "developer": "Claude Code",
-      "edition": "claude-code-day-night-rotation-20261109",
-      "kind": "original",
-      "sourceRevision": "23505f32f34511da514306275a7a00b2e5e390fe",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《昼夜交替 · 地球自己在转》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Day and Night · The Earth Itself Is Turning"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/day-night-rotation/index.html"
-    },
     "cc-climate-energy": {
       "developer": "Claude Code",
       "edition": "claude-code-climate-energy-20261109",
@@ -2163,18 +1936,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/cosmology-expansion/index.html"
-    },
-    "cc-moon-phases": {
-      "developer": "Claude Code",
-      "edition": "claude-code-moon-phases-20261109",
-      "kind": "original",
-      "sourceRevision": "d0975172308850ef2b6317e2fa0ad44200e0d8f8",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《月相 · 从地球看被照亮的那一半》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Moon Phases · The Lit Half, Seen from Earth"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/moon-phases/index.html"
     },
     "cc-gravity-orbits": {
       "developer": "Claude Code",
@@ -2307,30 +2068,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/blood-circulation/index.html"
-    },
-    "cc-food-web": {
-      "developer": "Claude Code",
-      "edition": "claude-code-food-web-20261109",
-      "kind": "original",
-      "sourceRevision": "5be143ece157f0560b0f4a2ef5c98e4ce3bfc8ab",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《食物网》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Food Webs"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/food-web/index.html"
-    },
-    "cc-meiosis": {
-      "developer": "Claude Code",
-      "edition": "claude-code-meiosis-20261109",
-      "kind": "original",
-      "sourceRevision": "5be143ece157f0560b0f4a2ef5c98e4ce3bfc8ab",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《减数分裂 · 洗牌、切半，造配子》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Meiosis · Shuffle, Halve, Make Gametes"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/meiosis/index.html"
     },
     "cc-natural-selection": {
       "developer": "Claude Code",
@@ -2480,8 +2217,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-numbers-lie-20261111",
       "kind": "original",
-      "sourceRevision": "731d53ceeea461614611faf37b48357710209eb5",
-      "previousSourceRevision": "1c4a523cec3422c61d0e7e65ea6f4356befe78e9",
+      "sourceRevision": "d96ce39544674d6f8fe38fd792aa07e1b666dd85",
+      "previousSourceRevision": "6b981988f33e3d77365e9677fd61e112d34d19f0",
       "scope": {
         "zh": "整篇长文从零编写：辛普森悖论、平均数与中位数、幸存者偏差、均值回归、基础比率、多重比较、相对风险与古德哈特定律",
         "en": "Whole essay written from scratch: Simpson’s paradox, mean versus median, survivorship bias, regression to the mean, base rates, multiple comparisons, relative risk and Goodhart’s law"
@@ -2508,8 +2245,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-inside-a-phone-20261111",
       "kind": "original",
-      "sourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
-      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "ca9db42acbc9d0582e8711f1b23a3d899e5870dc",
+      "previousSourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
       "scope": {
         "zh": "整篇长文从零编写：GPS 与钟差、电池内阻、三原色与子像素、加速度计、电容触摸、散粒噪声、纠错码与基站切换",
         "en": "Whole essay written from scratch: GPS and clock bias, battery internal resistance, RGB subpixels, the accelerometer, capacitive touch, shot noise, error-correcting codes and cell handover"
@@ -2564,7 +2301,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-is-a-black-hole-20261111",
       "kind": "original",
-      "sourceRevision": "329170ff91d7d9b299a4e660d44022c26843910f",
+      "sourceRevision": "ca9db42acbc9d0582e8711f1b23a3d899e5870dc",
       "scope": {
         "zh": "整篇长文从零编写：逃逸速度与史瓦西半径、黑洞的大小与密度、黑洞不会“吸”、相对论轨道、潮汐、引力时间膨胀、黑洞的影子、恒星 S2 与引力波",
         "en": "Whole essay written from scratch: escape speed and the Schwarzschild radius, size and density, why black holes don’t suck, relativistic orbits, tides, gravitational time dilation, the shadow, the star S2 and gravitational waves"
@@ -2572,7 +2309,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-11 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "earth/astronomy/what-is-a-black-hole/index.html",
       "originalSourceRevision": "6a6fe6c16a3fa04ada5ed612182206f61da32a18",
-      "previousSourceRevision": "3f2b4bb692309b247ef5fe296ddcf9579947c7be"
+      "previousSourceRevision": "329170ff91d7d9b299a4e660d44022c26843910f"
     },
     "how-vaccines-work": {
       "developer": "Claude Code",
@@ -3069,7 +2806,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-chatbot-writes-20261118",
       "kind": "original",
-      "sourceRevision": "dd0d1ac5f472ef22d8af13e4e9ffca1a20fff786",
+      "sourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
       "scope": {
         "zh": "整篇长文从零编写：把字切成 token、只看前一个 token 的计数、多看几个 token、词向量、注意力、温度与截断采样、用梯度下降训练、把各部分串成生成循环并对比真实模型的规模、用聊天 AI 时的三个问题",
         "en": "Whole essay written from scratch: cutting text into tokens, counting with one previous token, looking at more tokens, word vectors, attention, temperature and truncated sampling, training by gradient descent, the generation loop and the scale of real models, three questions for using a chat AI"
@@ -3077,7 +2814,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) and finished on 2026-11-18; the English copy was translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-11-18 by a separate Claude Code session (claude-opus-5-5) and revised accordingly, with the review completed by a third session (same model; cross-model review pending). See the page BRIEF.md and specs/reviews/how-a-chatbot-writes-review-20261118.md.",
       "path": "computing/ml/how-a-chatbot-writes/index.html",
       "originalSourceRevision": "5f65e9f30759267d9ea380bf8d4beb56fdee3d6a",
-      "previousSourceRevision": "249637eaecf3e01b3b8acb7333386a7845df66a9"
+      "previousSourceRevision": "dd0d1ac5f472ef22d8af13e4e9ffca1a20fff786"
     },
     "what-a-frontier-model-takes": {
       "developer": "Claude Code",
@@ -3396,8 +3133,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-when-buyers-cant-see-quality-20261125",
       "kind": "original",
-      "sourceRevision": "eb3e3c3446db7c4256a43279ef7d2dc1ffad199e",
-      "previousSourceRevision": "76138855a6c098816d24cea983a3504b2cb0a685",
+      "sourceRevision": "bc22e841454c67292b6ee389f29b2b87b3e0308a",
+      "previousSourceRevision": "06aed3d795378ad45f8fe3517666f13dd664ab9a",
       "scope": {
         "zh": "整篇长文从零编写：风险厌恶与确定性等价、风险池化、柠檬市场与逆向选择、保险的死亡螺旋与强制参保、免赔额菜单与筛选、信号、道德风险与自付比例、信贷配给、信用分、大数据定价与参保规则的前沿",
         "en": "Whole essay written from scratch: risk aversion and the certainty equivalent, risk pooling, the market for lemons and adverse selection, the insurance death spiral and mandates, deductible menus and screening, signalling, moral hazard and co-pays, credit rationing, credit scores, the frontier of data-driven pricing and enrolment rules"
@@ -3411,8 +3148,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-random-walks-20261202",
       "kind": "original",
-      "sourceRevision": "731d53ceeea461614611faf37b48357710209eb5",
-      "previousSourceRevision": "2da1a2e1736d3261ef66be929f926874166662fa",
+      "sourceRevision": "0836bf565f0c032a1b68cdf077decba81cccaeb4",
+      "previousSourceRevision": "731d53ceeea461614611faf37b48357710209eb5",
       "scope": {
         "zh": "整篇长文从零编写：醉汉走路与平方根距离、方差相加与 √t 定律、布朗运动与扩散（爱因斯坦、佩兰、巴舍利耶）、几何布朗运动与年化波动率、真实指数的肥尾与波动率聚集、赌徒破产与首次到达、期权与 AI 扩散模型、2026 年 11 月的前沿",
         "en": "Whole essay written from scratch: the drunkard's walk and square-root distance, variances adding and the √t law, Brownian motion and diffusion (Einstein, Perrin, Bachelier), geometric Brownian motion and annualised volatility, fat tails and volatility clustering in a real index, gambler's ruin and first passage, options and AI diffusion models, the frontier in November 2026"
@@ -3561,7 +3298,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-where-wages-come-from-20261202",
       "kind": "original",
-      "sourceRevision": "eb3e3c3446db7c4256a43279ef7d2dc1ffad199e",
+      "sourceRevision": "06aed3d795378ad45f8fe3517666f13dd664ab9a",
       "scope": {
         "zh": "整篇长文从零编写：工资是对“多你一个人多出多少”的出价；雇主只有一家的时候：买方垄断；最低工资：同一条规定，在两种市场里效果相反；技能溢价：教育和技术的赛跑；机器替代的是任务，不是职业；替代、生产率和新任务：工资是涨是跌；瓶颈：最慢的那一环决定整体；鲍莫尔成本病：没进步的行业为什么越来越贵；劳动份额：蛋糕变大，和分到多少，是两件事；前沿在哪（2026 年 11 月）；收尾：读到“AI 将取代 X% 的工作”时，问五件事",
         "en": "Whole essay written from scratch: A wage is a bid for what one more person adds; When there is only one employer: monopsony; The minimum wage: one rule, opposite effects in two kinds of market; The skill premium: the race between education and technology; Machines replace tasks, not jobs; Displacement, productivity and new tasks: do wages rise or fall?; Bottlenecks: the slowest link sets the pace; Baumol's cost disease: why stagnant sectors get more expensive; The labour share: a bigger pie and a slice of it are different things; The frontier (November 2026); Wrap-up: when you read \"AI will replace X% of jobs\", ask five things"
@@ -3570,7 +3307,7 @@
       "path": "economics/labour/where-wages-come-from/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking default",
-      "previousSourceRevision": "04844b96a869659a0a68f9056e6d6f829ba29c72"
+      "previousSourceRevision": "eb3e3c3446db7c4256a43279ef7d2dc1ffad199e"
     },
     "why-banks-run": {
       "developer": "Claude Code",
@@ -3606,8 +3343,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-a-few-firms-win-20261202",
       "kind": "original",
-      "sourceRevision": "c5df553be69e6d15268dd47c342fe5ba81aa37ca",
-      "previousSourceRevision": "81cf137c6e5097c55c010dd24d99d2ed9767b4dc",
+      "sourceRevision": "bc22e841454c67292b6ee389f29b2b87b3e0308a",
+      "previousSourceRevision": "c5df553be69e6d15268dd47c342fe5ba81aa37ca",
       "scope": {
         "zh": "整篇长文从零编写：定价权：卖家为什么故意少卖；成本结构决定市场能容下几家；几家之间：数量竞争、价格竞争和差异化；进入：一个市场能养活几家；网络效应：用的人越多越值钱；两个标准的赛跑：小事件决定大结果；双边平台：为什么一边免费；数据与学习：越用越好，就会越来越大吗；捆绑、纵向一体化与自我优待；赢家通吃不是必然；怎么测量市场势力；前沿在哪：AI 这一摞生意；读懂一条反垄断新闻",
         "en": "Whole essay written from scratch: Pricing Power: Why a Seller Holds Back Output; Cost Structure Sets How Many Firms Fit; Among a Few Firms: Quantity, Price, and Differentiation; Entry: How Many Firms a Market Can Support; Network Effects: More Valuable as More People Use It; Two Standards Racing: Small Events Decide Big Outcomes; Two-Sided Platforms: Why One Side Is Free; Data and Learning: Does Getting Better Always Make You Bigger?; Tying, Vertical Integration, and Self-Preferencing; Winner-Take-All Is Not Inevitable; How Market Power Is Measured; Where the Frontier Is: The AI Stack; How to Read an Antitrust Headline"
@@ -3681,8 +3418,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-travels-through-empty-space-20261202",
       "kind": "original",
-      "sourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
-      "previousSourceRevision": "355eeab40801c8129fee0cbc5e6141c28dae5b6b",
+      "sourceRevision": "ca9db42acbc9d0582e8711f1b23a3d899e5870dc",
+      "previousSourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
       "scope": {
         "zh": "整篇长文从零编写：真空里有东西：场；四条定律，和麦克斯韦补上的一项；波自己掉了出来；进了介质：慢下来，弹回去一部分；波是怎么被甩出来的：加速的电荷；波带着什么：能量、动量和方向；一条频谱，从无线电到伽马射线；大气只开了几扇窗；把信息放上去，再算它能传多远；把光关在玻璃丝里；口径决定清晰度：衍射和天线阵；前沿在哪（2026 年 11 月）；收尾：看任何一条无线或光链路，先问四件事",
         "en": "Whole essay written from scratch: Something Is in the Vacuum: Fields; Four Laws, and the Term Maxwell Added; The Wave Falls Out by Itself; Into a Material: Slower, and Partly Bounced Back; How a Wave Is Shaken Off: Accelerating Charges; What a Wave Carries: Energy, Momentum and Direction; One Spectrum, from Radio to Gamma Rays; The Atmosphere Opens Only a Few Windows; Putting Information On, and Working Out How Far It Goes; Holding Light Inside a Glass Thread; Aperture Decides Sharpness: Diffraction and Antenna Arrays; Where the Frontier Is (November 2026); Wrap-up: Four Questions to Ask First"
@@ -3801,8 +3538,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-we-know-what-causes-what-20261202",
       "kind": "original",
-      "sourceRevision": "2bc4d61d344469e75051a04d64ce29dd320177a3",
-      "previousSourceRevision": "e1c9a89fcfab0f3af801e62821648f86525c4299",
+      "sourceRevision": "0b8ccf0b52ffd7420282d3076d19fdc65528d587",
+      "previousSourceRevision": "6b981988f33e3d77365e9677fd61e112d34d19f0",
       "scope": {
         "zh": "整篇长文从零编写：相关从哪里来；随机分组为什么管用；不能做实验时：前后对比加对照组；借一个只影响原因的变量；门槛两边的人；实验多大才够，结论能重复吗；前沿在哪；收尾：读一条“研究发现”，问三件事",
         "en": "Whole essay written from scratch: Where Correlation Comes From; Why Random Assignment Works; When You Cannot Experiment: Before-and-After Plus a Control Group; Borrowing a Variable That Moves Only the Cause; People on Either Side of a Cut-Off; How Big a Study Must Be, and Do Results Replicate?; Where the Frontier Is; Wrap-up: Reading a \"Study Finds\" Headline, Three Questions"
@@ -3876,8 +3613,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-small-choices-become-big-patterns-20261202",
       "kind": "original",
-      "sourceRevision": "fbf2fea3ebd71e4330fa4e65161678110adada0f",
-      "previousSourceRevision": "04844b96a869659a0a68f9056e6d6f829ba29c72",
+      "sourceRevision": "d96ce39544674d6f8fe38fd792aa07e1b666dd85",
+      "previousSourceRevision": "fbf2fea3ebd71e4330fa4e65161678110adada0f",
       "scope": {
         "zh": "整篇长文从零编写：稍微偏好一点，就分成两片；多少人先做我才跟：阈值与雪崩；六个人就能连到任何人；少数节点连着大多数：枢纽从哪来；你的朋友比你朋友多；东西在网络上怎么传；前沿在哪（2026 年 12 月）：在几千万人身上做实验；收尾：看到“爆红”和“突然”，问三件事",
         "en": "Whole essay written from scratch: A slight preference is enough to split the city in two; How many must go first before I follow: thresholds and cascades; Six people to anyone; A few nodes link to most: where hubs come from; Your friends have more friends than you; How things spread on a network; Where the frontier is (December 2026): experiments on tens of millions of people; Wrap-up: when something goes viral or suddenly tips, ask three questions"
@@ -3981,8 +3718,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-we-choose-badly-20261202",
       "kind": "original",
-      "sourceRevision": "731d53ceeea461614611faf37b48357710209eb5",
-      "previousSourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0",
+      "sourceRevision": "bc22e841454c67292b6ee389f29b2b87b3e0308a",
+      "previousSourceRevision": "06aed3d795378ad45f8fe3517666f13dd664ab9a",
       "scope": {
         "zh": "整篇长文从零编写：第一个数字会拖住后面的估计；今天的一块钱和明天的一块钱：不一致的耐心；不选也是一种选；钱在心里分了账户；觉得自己有九成把握的时候；容易想到的就觉得常见；哪些结论站住了：重复实验之后；前沿在哪；收尾：下次做选择之前",
         "en": "Whole essay written from scratch: The first number drags the estimate; Today's money and tomorrow's money: inconsistent patience; Not choosing is also a choice; Money gets split into mental accounts; Feeling 90% sure; What comes to mind easily feels common; Which findings survived: after the replications; Where the frontier is; Wrap-up: before your next choice"
@@ -4011,8 +3748,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-bridges-stand-20261202",
       "kind": "original",
-      "sourceRevision": "2b9024342e30924334ce588a2adc1a09818a0087",
-      "previousSourceRevision": "585b481a33eec406b10f05e80a2866226632b0ae",
+      "sourceRevision": "0836bf565f0c032a1b68cdf077decba81cccaeb4",
+      "previousSourceRevision": "2b9024342e30924334ce588a2adc1a09818a0087",
       "scope": {
         "zh": "整篇长文从零编写：每个节点上，力都要抵消；梁怎么弯：弯矩和截面形状；细长的柱子不是被压碎的，是被压弯的；拱、悬索和斜拉：让材料只受拉或只受压；放大一倍为什么不行；风、人群和共振；留多少余量：安全系数与疲劳；前沿在哪（2026 年 12 月）：最长跨度、健康监测、垮塌调查",
         "en": "Whole essay written from scratch: Force balance at every joint; How a beam bends: bending moment and section shape; Slender columns are not crushed, they buckle; Arches, cables and cable-stays: keeping material in tension or compression; Why you cannot simply scale a bridge up; Wind, crowds and resonance; How much margin to leave: safety factors and fatigue; Where the frontier is (December 2026): record spans, health monitoring, collapse investigations"
@@ -4041,8 +3778,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-children-melt-down-20261210",
       "kind": "original",
-      "sourceRevision": "e1c9a89fcfab0f3af801e62821648f86525c4299",
-      "previousSourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16",
+      "sourceRevision": "6b981988f33e3d77365e9677fd61e112d34d19f0",
+      "previousSourceRevision": "e1c9a89fcfab0f3af801e62821648f86525c4299",
       "scope": {
         "zh": "整篇长文从零编写：一次崩溃的解剖；多久算常见：一条长尾巴；情绪来得快，刹车长得慢；先靠大人：静止脸实验；不同步是常态，要紧的是修回来；天生的差别：气质；大人怎么回应，证据说了什么；饿了、困了、要换场了：触发条件；哪些说法站住了；前沿在哪；在家里这意味着什么",
         "en": "Whole essay written from scratch: The anatomy of a meltdown; How long is usual: a long tail; Feelings come fast, the brakes grow slowly; Leaning on the adult: the still-face experiment; Out of step is normal; what matters is getting back; Born different: temperament; How adults respond, and what the evidence says; Hungry, tired, time to go: triggers; Which claims held up; Where the frontier is; What this means at home"
@@ -4071,8 +3808,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-children-learn-to-talk-20261210",
       "kind": "original",
-      "sourceRevision": "1c4a523cec3422c61d0e7e65ea6f4356befe78e9",
-      "previousSourceRevision": "7bcfe9d3146e25b2698cf73ba19a18a5899a83b6",
+      "sourceRevision": "0b8ccf0b52ffd7420282d3076d19fdc65528d587",
+      "previousSourceRevision": "1c4a523cec3422c61d0e7e65ea6f4356befe78e9",
       "scope": {
         "zh": "整篇长文从零编写：一串没有空格的声音；先收窄，再精通；第一个词到词汇爆发；差别有多大才算正常；听到多少话，重要吗；两种语言一起学；学汉语的孩子；窗口什么时候关；哪些说法站住了；前沿在哪；在家里这意味着什么",
         "en": "Whole essay written from scratch: A Stream of Sound with No Spaces; Narrowing First, Then Mastery; From First Word to Word Spurt; How Much Variation Is Normal?; Does the Amount of Talk Matter?; Learning Two Languages at Once; Children Learning Chinese; When Does the Window Close?; Which Claims Held Up; Where Is the Frontier?; What This Means at Home"
@@ -4202,7 +3939,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-an-os-shares-a-cpu-20261210",
       "kind": "original",
-      "sourceRevision": "bc96a74120b07ea5c755a1b9b8c4dc928d69f106",
+      "sourceRevision": "0ebb193467fa840faf13184c90ba46642b2839e7",
       "scope": {
         "zh": "整篇长文从零编写：一颗 CPU 怎么同时跑一百个程序",
         "en": "Whole essay written from scratch: How One CPU Runs a Hundred Programs at Once"
@@ -4211,7 +3948,7 @@
       "path": "computing/systems/how-an-os-shares-a-cpu/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "b09e5cb2d0541f876d16d386dcb11e3533f75ec8"
+      "previousSourceRevision": "bc96a74120b07ea5c755a1b9b8c4dc928d69f106"
     },
     "how-a-database-keeps-its-promises": {
       "developer": "Claude Code",
@@ -4275,7 +4012,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-habits-form-20261210",
       "kind": "original",
-      "sourceRevision": "5b65da322361d2e14c7ad470037f5bd71a748b8b",
+      "sourceRevision": "0ebb193467fa840faf13184c90ba46642b2839e7",
       "scope": {
         "zh": "整篇长文从零编写：习惯是怎么养成的，又为什么那么难改",
         "en": "Whole essay written from scratch: How Habits Form, and Why They're Hard to Break"
@@ -4284,13 +4021,13 @@
       "path": "psychology/behaviour/how-habits-form/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "e1c9a89fcfab0f3af801e62821648f86525c4299"
+      "previousSourceRevision": "5b65da322361d2e14c7ad470037f5bd71a748b8b"
     },
     "what-makes-people-happy": {
       "developer": "Claude Code",
       "edition": "claude-code-what-makes-people-happy-20261210",
       "kind": "original",
-      "sourceRevision": "5b65da322361d2e14c7ad470037f5bd71a748b8b",
+      "sourceRevision": "6b981988f33e3d77365e9677fd61e112d34d19f0",
       "scope": {
         "zh": "整篇长文从零编写：钱能买到多少快乐",
         "en": "Whole essay written from scratch: How Much Happiness Money Buys"
@@ -4299,13 +4036,13 @@
       "path": "psychology/emotion/what-makes-people-happy/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16"
+      "previousSourceRevision": "5b65da322361d2e14c7ad470037f5bd71a748b8b"
     },
     "why-we-go-along": {
       "developer": "Claude Code",
       "edition": "claude-code-why-we-go-along-20261210",
       "kind": "original",
-      "sourceRevision": "2bc4d61d344469e75051a04d64ce29dd320177a3",
+      "sourceRevision": "d96ce39544674d6f8fe38fd792aa07e1b666dd85",
       "scope": {
         "zh": "整篇长文从零编写：明明看得出别人错了，为什么还是跟着说",
         "en": "Whole essay written from scratch: Why We Go Along with Others"
@@ -4314,7 +4051,7 @@
       "path": "psychology/social/why-we-go-along/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "76138855a6c098816d24cea983a3504b2cb0a685"
+      "previousSourceRevision": "2bc4d61d344469e75051a04d64ce29dd320177a3"
     },
     "why-the-industrial-revolution-started-in-britain": {
       "developer": "Claude Code",
@@ -4380,7 +4117,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-we-see-inside-the-body-20261210",
       "kind": "original",
-      "sourceRevision": "56fc915d494c9e6d2e21cfadaf2a39551062af77",
+      "sourceRevision": "b9f2607e2bb261ac24daaef1792776c5ec21f6a9",
       "scope": {
         "zh": "整篇长文从零编写：X 光、CT、B 超和核磁是怎么看见身体里面的",
         "en": "Whole essay written from scratch: How X-rays, CT, Ultrasound and MRI See Inside the Body"
@@ -4389,13 +4126,13 @@
       "path": "tech/medical/how-we-see-inside-the-body/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "d42ccffa2270c2ef560241676c878a011d3038ff"
+      "previousSourceRevision": "56fc915d494c9e6d2e21cfadaf2a39551062af77"
     },
     "why-cooking-times-vary": {
       "developer": "Claude Code",
       "edition": "claude-code-why-cooking-times-vary-20261210",
       "kind": "original",
-      "sourceRevision": "49cb613b85826475ec329958bb6b86b85c07cd67",
+      "sourceRevision": "0836bf565f0c032a1b68cdf077decba81cccaeb4",
       "scope": {
         "zh": "整篇长文从零编写：一块肉要煮多久",
         "en": "Whole essay written from scratch: How Long Food Takes to Cook"
@@ -4404,7 +4141,7 @@
       "path": "food/cooking/why-cooking-times-vary/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "8ba027b4abe1d93f3080127affbf7320fe6c63d9"
+      "previousSourceRevision": "49cb613b85826475ec329958bb6b86b85c07cd67"
     },
     "how-machines-agree": {
       "developer": "Claude Code",
@@ -4439,7 +4176,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-weight-is-hard-to-lose-20261210",
       "kind": "original",
-      "sourceRevision": "2dffd2ad7bd43c431bc4178fce708f5f1824ca91",
+      "sourceRevision": "6b981988f33e3d77365e9677fd61e112d34d19f0",
       "scope": {
         "zh": "整篇长文从零编写：体重为什么难减",
         "en": "Whole essay written from scratch: Why Weight Is Hard to Lose"
@@ -4447,7 +4184,8 @@
       "originalAuthorship": "written in zh and en (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "health/body/why-weight-is-hard-to-lose/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "2dffd2ad7bd43c431bc4178fce708f5f1824ca91"
     },
     "why-we-age": {
       "developer": "Antigravity",
@@ -4673,8 +4411,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-languages-change-20261223",
       "kind": "original",
-      "sourceRevision": "2450f3665cc94a2b4657c226cb43c649b2a72d01",
-      "previousSourceRevision": "c22656029301291d80839a45a2d9ff4ad4e05d97",
+      "sourceRevision": "0b8ccf0b52ffd7420282d3076d19fdc65528d587",
+      "previousSourceRevision": "2450f3665cc94a2b4657c226cb43c649b2a72d01",
       "scope": {
         "zh": "整篇长文从零编写：唐诗用今天的音为什么不押韵？；发音变化是乱变的吗？；没有录音，怎么知道古人怎么说话？；一个新说法是怎么传开的？；新说法赢了，是因为更好，还是因为运气？；语法词是从哪里来的？；声调是怎么长出来的？；方言和语言的界线在哪里？；能用词汇算出两种语言哪年分家吗？；网络和 AI 会让语言变得更快吗？（2026 年 12 月）；怎样听出两种话之间的对应规律？",
         "en": "Whole essay written from scratch: Why don't old poems rhyme any more?; Is sound change random?; How do we know how people spoke before recordings?; How does a new word or pronunciation spread?; Do new forms win because they are better, or by luck?; Where do grammar words come from?; How do languages get tones?; What is the difference between a language and a dialect?; Can words tell us when two languages split?; Are the internet and AI changing language faster? (December 2026); How can you hear the patterns between two languages?"
@@ -4703,8 +4441,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-the-brain-divides-its-work-20261223",
       "kind": "original",
-      "sourceRevision": "d42ccffa2270c2ef560241676c878a011d3038ff",
-      "previousSourceRevision": "be7b8ae8e29fdd043cb85a5d41345497b09a3e74",
+      "sourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
+      "previousSourceRevision": "0ebb193467fa840faf13184c90ba46642b2839e7",
       "scope": {
         "zh": "整篇长文从零编写：大脑各个区域分别管什么？；大脑受伤，为什么会丢掉某一样本事？；怎样才能证明两件事归两处管？；大脑里真的有一张身体地图吗？；大脑地图会改吗？失去一根手指以后；左脑管逻辑，右脑管创意，是真的吗？；切断左右脑的连接，会变成两个人吗？；彩色脑图上的亮点，量的到底是什么？；拿起一杯水，要动用大脑的多少地方？；前沿：连接图谱和脑机接口（2026）；看到“科学家发现大脑某区管某事”，该怎么读？",
         "en": "Whole essay written from scratch: What are the main parts of the brain and their functions?; Why does brain damage take away one particular ability?; How can you prove that two abilities depend on different parts of the brain?; Is there really a map of the body in the brain?; Can the brain rewire itself? What happens after losing a finger; Left brain vs right brain: is the difference real?; What happens if you cut the connection between left and right brain?; How does fMRI work, and what do the coloured spots measure?; How many parts of the brain does it take to pick up a glass of water?; The frontier: connectomes and brain–computer interfaces (2026); “Scientists find the brain area for X”: how should you read that?"
@@ -4748,8 +4486,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-evolution-works-20261223",
       "kind": "original",
-      "sourceRevision": "2da1a2e1736d3261ef66be929f926874166662fa",
-      "previousSourceRevision": "7796112daa12cb3e4f2354e26f8d60464e69b772",
+      "sourceRevision": "6b981988f33e3d77365e9677fd61e112d34d19f0",
+      "previousSourceRevision": "2da1a2e1736d3261ef66be929f926874166662fa",
       "scope": {
         "zh": "整篇长文从零编写：进化需要什么才会发生？；变异从哪里来？；一点点优势要多少代才能传开？；没有选择，也会进化吗？；一个物种怎么变成两个？；人是猴子变的吗？；眼睛这么复杂，怎么一步步来？；有什么证据证明进化？；关于进化，最常见的五个误解；生物学家还在争什么？；听到“为了……而进化”，怎么改写？",
         "en": "Whole essay written from scratch: What does evolution need in order to happen?; Where do new genetic differences come from?; How long does a small advantage take to spread?; Genetic drift vs natural selection: can evolution happen without selection?; What is speciation? How one species becomes two; Did humans evolve from monkeys?; How could something as complex as the eye evolve?; What is the evidence for evolution?; Five common misconceptions about evolution; What do biologists still disagree about?; How to rewrite “it evolved in order to…”"
@@ -4823,8 +4561,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-arguments-work-20261223",
       "kind": "original",
-      "sourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0",
-      "previousSourceRevision": "dd0d1ac5f472ef22d8af13e4e9ffca1a20fff786",
+      "sourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
+      "previousSourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0",
       "scope": {
         "zh": "整篇长文从零编写：什么是论证？前提、结论，和中间那一步；有效、真、可靠，有什么区别？；“如果……那么……”的四种用法，哪两种靠不住？；所有、有些、没有：怎么用三个圆圈检查？；演绎和归纳有什么区别？大多数论证是在加分；常见的逻辑谬误有哪些？什么时候它们不算错？；稻草人谬误是什么？先把对方的话说强；滑坡谬误是什么？什么时候真的会滑下去？；偷换概念和循环论证错在哪里？；机器会检查论证吗？2026 年的前沿；怎样分析一篇文章的论证？拆一份倡议书",
         "en": "Whole essay written from scratch: What is an argument? Premises, a conclusion, and the step between; Valid vs sound: what is the difference?; Which “if … then” arguments are valid?; All, some, none: how do you test a syllogism with a Venn diagram?; Deductive vs inductive: what if an argument only makes things likely?; What are the most common logical fallacies, and when are they not mistakes?; What is a straw man argument, and what is steelmanning?; Slippery slope fallacy: when does the slope really slip?; What is equivocation, and what is wrong with circular reasoning?; Can AI check an argument? The frontier in 2026; How do you analyse an argument in a text? Take a letter apart"
@@ -4853,8 +4591,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-sleep-does-20261223",
       "kind": "original",
-      "sourceRevision": "255e939b32ed3782c4296280a727d4ef0d46a044",
-      "previousSourceRevision": "d999547106b14e69fd0b2d1847661837d80ff7dc",
+      "sourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
+      "previousSourceRevision": "255e939b32ed3782c4296280a727d4ef0d46a044",
       "scope": {
         "zh": "整篇长文从零编写：睡眠分哪几个阶段？；一个睡眠周期是 90 分钟吗？；深度睡眠和快速眼动睡眠有什么区别？；手表测的深度睡眠准吗？；睡觉真的能帮助记忆吗？；睡觉时大脑真的在“洗澡”吗？；每晚只睡六小时，两周后会怎样？；一天睡几个小时最好？深度睡眠要多久才够？；睡得少真的会让人生病、短命吗？；人为什么要睡觉？；睡不好怎么办，什么时候该看医生？",
         "en": "Whole essay written from scratch: What Are the Stages of Sleep?; How Long Is a Sleep Cycle? Is It 90 Minutes?; Deep Sleep vs REM Sleep: What Is the Difference?; How Accurate Are Sleep Trackers?; Does Sleep Help You Remember?; Does Your Brain Really Wash Itself While You Sleep?; What Happens If You Sleep Six Hours a Night for Two Weeks?; How Much Sleep Do You Need, and How Much Deep Sleep?; Does Too Little Sleep Make You Ill or Shorten Your Life?; Why Do We Sleep?; What to Do If You Sleep Badly, and When to See a Doctor"
@@ -4913,7 +4651,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-seismic-waves-20261223",
       "kind": "original",
-      "sourceRevision": "cc105f71de5e0f1c85fb3edc9c58dafe17e89e19",
+      "sourceRevision": "8659cc9c70b9ef85cfdbf86604612cc252314c72",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；震级一节和读地震图练习取自原版（Claude Sonnet）的内容，重新编写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the magnitude section and the seismogram exercise follow the earlier lesson (Claude Sonnet) and were rewritten"
@@ -4922,13 +4660,13 @@
       "path": "earth/geo/seismic-waves/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "c11bcb651eade93033ad009c7d5ab7c3c1f26d6e"
+      "previousSourceRevision": "cc105f71de5e0f1c85fb3edc9c58dafe17e89e19"
     },
     "latitude-longitude": {
       "developer": "Claude Code",
       "edition": "claude-code-latitude-longitude-20261223",
       "kind": "original",
-      "sourceRevision": "c9961ccdcc2c8dc21eee845ceb5a24ab692a70ba",
+      "sourceRevision": "ca9db42acbc9d0582e8711f1b23a3d899e5870dc",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；城市间大圆距离与地图直线的对比取自原版（Claude Sonnet）的内容，重新计算",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the comparison of real and flat-map distances between cities follows the earlier lesson (Claude Sonnet) and was recomputed"
@@ -4937,13 +4675,13 @@
       "path": "earth/geo/latitude-longitude/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "521eee65202a6c8a1bd38d161462206bbfd337a9"
+      "previousSourceRevision": "c9961ccdcc2c8dc21eee845ceb5a24ab692a70ba"
     },
     "markov-chains": {
       "developer": "Claude Code",
       "edition": "claude-code-markov-chains-20261223",
       "kind": "original",
-      "sourceRevision": "a33e2920145da52c0a093853b38f874c6a31a8a1",
+      "sourceRevision": "0b8ccf0b52ffd7420282d3076d19fdc65528d587",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；天气算例和赌徒破产两节取自原版（Claude Sonnet）的内容，重新编写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the weather example and the gambler’s ruin follow the earlier lesson (Claude Sonnet) and were rewritten"
@@ -4952,13 +4690,13 @@
       "path": "probability/stochastic/markov-chains/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "a2ee14b1cb8b4acbb7570f525cccbcabadbe4202"
+      "previousSourceRevision": "a33e2920145da52c0a093853b38f874c6a31a8a1"
     },
     "water-cycle": {
       "developer": "Claude Code",
       "edition": "claude-code-water-cycle-20261223",
       "kind": "original",
-      "sourceRevision": "d02d258434690a62697c59d398ea7edd59b7417e",
+      "sourceRevision": "784ce65863c6d9ccd485fc031c749457b2543f6e",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；“温度怎样影响水循环”一节取自原版（Claude Sonnet）的题目，重新编写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the section on temperature takes up a question of the earlier lesson (Claude Sonnet) and was rewritten"
@@ -4967,13 +4705,13 @@
       "path": "earth/climate/water-cycle/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "3f4491b21ebdfe4ad3890f6c080f9da52aa3cf68"
+      "previousSourceRevision": "d02d258434690a62697c59d398ea7edd59b7417e"
     },
     "seasons-orbit": {
       "developer": "Claude Code",
       "edition": "claude-code-seasons-orbit-20261223",
       "kind": "original",
-      "sourceRevision": "ee9fbae1cd08533ab74092bcb407632b7db7997f",
+      "sourceRevision": "b9f2607e2bb261ac24daaef1792776c5ec21f6a9",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；这个地址上原来的一课由 Claude Sonnet 编写，步骤相同",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the earlier lesson at this address, by Claude Sonnet, had the same steps"
@@ -4982,7 +4720,7 @@
       "path": "earth/astronomy/seasons-orbit/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "0b868fb41124857635000dd9f90cbab15d675925"
+      "previousSourceRevision": "ee9fbae1cd08533ab74092bcb407632b7db7997f"
     },
     "why-spicy-is-not-a-taste": {
       "developer": "Claude Code",
@@ -5018,8 +4756,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-we-believe-wrong-things-20261223",
       "kind": "original",
-      "sourceRevision": "2bc4d61d344469e75051a04d64ce29dd320177a3",
-      "previousSourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0",
+      "sourceRevision": "d96ce39544674d6f8fe38fd792aa07e1b666dd85",
+      "previousSourceRevision": "5aeb2fe75e4a20d19104aac0a977b250b4d22f43",
       "scope": {
         "zh": "整篇长文从零编写：确认偏误是什么？先玩一局 2-4-6；四张卡片：为什么想不到去翻那张能推翻的？；面对同一份证据，两边为什么还是谈不拢？；聪明人是不是更会骗自己？；为什么听多了就觉得是真的？；为什么事后总觉得“我早就知道”？；达克效应是什么？原论文里没有那座“愚昧之山”；达克效应是真的吗，还是统计造成的？；纠正错误信息，会适得其反吗？；能不能提前打预防针？AI 又带来了什么？；怎样克服确认偏误？什么办法有用，有多大用？",
         "en": "Whole essay written from scratch: What is confirmation bias? Start with a round of 2-4-6; The Wason card task: why don’t we turn the card that could prove us wrong?; Why do two sides read the same evidence and still disagree?; Are smart people better at fooling themselves?; Why does hearing something often make it feel true?; Hindsight bias: why does it feel as if we knew it all along?; What is the Dunning–Kruger effect? There is no “Mount Stupid” in the paper; Is the Dunning–Kruger effect real, or a statistical artifact?; Does correcting misinformation backfire?; Can prebunking protect us, and which side is AI on?; How to overcome confirmation bias: what works, and by how much?"
@@ -5033,8 +4771,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-science-decides-20261223",
       "kind": "original",
-      "sourceRevision": "dd9491aeddb14b8d1b7448f542f7615450553161",
-      "previousSourceRevision": "b96a03db2dc2191846d8f48cdb777b5cfc40a51d",
+      "sourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
+      "previousSourceRevision": "dd9491aeddb14b8d1b7448f542f7615450553161",
       "scope": {
         "zh": "整篇长文从零编写：可证伪性是什么意思？；理论为什么永远不能被证明？；预测错了，理论就该扔掉吗？；为什么冒险的预测说对了更有分量？；简单的理论更可能是对的吗？；什么是范式转移？；科学和伪科学怎么区分？；科学共识算不算证据？；科学家为什么会错很久？；重复危机之后，科学在怎么改？；听到一个新说法，该问哪五个问题？",
         "en": "Whole essay written from scratch: What does falsifiability mean?; Why can a theory never be proved?; If a prediction fails, is the theory wrong?; Why is a risky prediction worth more?; Is a simpler theory more likely to be true?; What is a paradigm shift?; Science vs pseudoscience: where is the line?; Does scientific consensus count as evidence?; Why can scientists be wrong for so long?; What has changed since the replication crisis?; What five questions should you ask about a new claim?"
@@ -5108,8 +4846,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-strangers-cooperate-20261223",
       "kind": "original",
-      "sourceRevision": "76138855a6c098816d24cea983a3504b2cb0a685",
-      "previousSourceRevision": "784846eaa0621c9da3ec7f26a9d83085d02611c3",
+      "sourceRevision": "06aed3d795378ad45f8fe3517666f13dd664ab9a",
+      "previousSourceRevision": "76138855a6c098816d24cea983a3504b2cb0a685",
       "scope": {
         "zh": "整篇长文从零编写：占便宜更划算，为什么还有人合作？；还会再见面，结果会有什么不同？；以牙还牙是什么策略？它为什么赢了？；一次误会之后，以牙还牙会怎样？；你没见过我，为什么肯帮我？；大家凑钱，为什么越凑越少？；允许罚人，合作就能保住吗？；公地悲剧是什么意思？公地一定会毁掉吗？；哪些实验站住了，哪些没有？；现在还在争什么？；怎样设计一个让人愿意合作的规则？",
         "en": "Whole essay written from scratch: Why do people cooperate when cheating pays better?; What changes if you will meet again?; What is the tit for tat strategy, and why did it win?; What happens to tit for tat when someone makes a mistake?; Why would someone who has never met me help me?; Why does giving fade in public goods games?; Does punishment keep cooperation going?; What is the tragedy of the commons, and is it inevitable?; Which cooperation experiments held up?; What are researchers still arguing about?; How do you design rules people want to follow?"
@@ -5138,8 +4876,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-search-engines-rank-pages-20261223",
       "kind": "original",
-      "sourceRevision": "c5df553be69e6d15268dd47c342fe5ba81aa37ca",
-      "previousSourceRevision": "81cf137c6e5097c55c010dd24d99d2ed9767b4dc",
+      "sourceRevision": "d96ce39544674d6f8fe38fd792aa07e1b666dd85",
+      "previousSourceRevision": "c5df553be69e6d15268dd47c342fe5ba81aa37ca",
       "scope": {
         "zh": "整篇长文从零编写：文章发布以后会发生什么；搜索引擎怎样发现新网页；网页抓取了，为什么没被收录；搜索引擎怎样找到含有这些词的网页；关键词怎样变成分数：手算一次 BM25；没有写那个词，为什么也能被搜到；对上了的网页，怎样排出先后；哪些排名因素有证据，哪些只是传说；排名第一能拿到多少点击，标题有多大作用；AI 答案放在搜索结果上面，改变了什么；我的网页卡在哪一步：一张自查清单",
         "en": "Whole essay written from scratch: What happens after you publish a page?; How do search engines find a new page?; Why is my page crawled but not indexed?; How does a search engine find pages with your words?; How is a page scored? BM25 worked out by hand; Why can a page be found without the exact words?; How are matching pages put in order?; Which ranking factors have evidence, and which are myths?; How many clicks does the first result get, and does the title matter?; What do AI answers above the search results change?; Where is my page stuck? A checklist"
@@ -5198,8 +4936,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-keeps-us-going-20261223",
       "kind": "original",
-      "sourceRevision": "5b65da322361d2e14c7ad470037f5bd71a748b8b",
-      "previousSourceRevision": "fa7a60335fbd1edb878024034ac11098ee73e395",
+      "sourceRevision": "0ebb193467fa840faf13184c90ba46642b2839e7",
+      "previousSourceRevision": "5b65da322361d2e14c7ad470037f5bd71a748b8b",
       "scope": {
         "zh": "整篇长文从零编写：内在动机和外在动机有什么区别？；多巴胺会给你动力吗？；为什么开头最难？；为什么一个长项目做到中段就没劲了？；自主、胜任和归属，在工作里真的有用吗？；奖励会毁掉兴趣吗？给钱什么时候管用？；目标有用吗？什么时候会坏事？；什么能让人进入心流？；意志力会用完吗？；还有哪些没搞清楚？；一件拖着的事，可以改哪里？",
         "en": "Whole essay written from scratch: What Is the Difference Between Intrinsic and Extrinsic Motivation?; Does Dopamine Give You Motivation?; Why Is Starting the Hardest Part?; Why Do We Lose Motivation in the Middle of a Long Project?; Do Autonomy, Competence and Relatedness Really Matter at Work?; Do Rewards Kill Motivation, and When Does Pay Work?; Do Goals Work, and When Do They Backfire?; What Puts You in a Flow State?; Does Willpower Run Out?; What Do We Still Not Know About Motivation?; What Can You Change About a Task You Keep Putting Off?"
@@ -5228,8 +4966,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-projects-run-late-20261223",
       "kind": "original",
-      "sourceRevision": "731d53ceeea461614611faf37b48357710209eb5",
-      "previousSourceRevision": "2019ab07fddc912d405dc9d8b8d4dc5687cf5c17",
+      "sourceRevision": "0ebb193467fa840faf13184c90ba46642b2839e7",
+      "previousSourceRevision": "731d53ceeea461614611faf37b48357710209eb5",
       "scope": {
         "zh": "整篇长文从零编写：估计都很公道，为什么加起来还是晚？；为什么一个团队晚了，所有人都要等？；什么是关键路径？它为什么会变？；什么是规划谬误？人估时间到底偏多少？；一天的活，为什么要等一星期？；项目超期超支有多常见？多少项目会失败？；是估错了，还是故意报低？；给延期的项目加人，会更晚吗？；哪些办法真的有用？参考类预测和小步交付；还有哪些事情没有弄清楚？；下一次做计划，可以怎么做？",
         "en": "Whole essay written from scratch: Why do projects take longer than planned, even with fair estimates?; Why does one late team hold up everyone?; What is the critical path, and why does it move?; What is the planning fallacy, and how far off are people?; Why does a one-day job take a week when another team does it?; How often do projects overrun, and what share of projects fail?; Are the estimates mistakes, or lies?; Does adding people to a late project make it later?; What actually helps? Reference class forecasting and smaller steps; What is still not known about project delays?; What can you do with your next plan?"
@@ -5243,8 +4981,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-online-ads-pay-a-page-20261223",
       "kind": "original",
-      "sourceRevision": "c5df553be69e6d15268dd47c342fe5ba81aa37ca",
-      "previousSourceRevision": "4754a9d8fe9ea9c55d3e3759ae6b8503decae58a",
+      "sourceRevision": "bc22e841454c67292b6ee389f29b2b87b3e0308a",
+      "previousSourceRevision": "c5df553be69e6d15268dd47c342fe5ba81aa37ca",
       "scope": {
         "zh": "整篇长文从零编写：打开网页的一瞬间，广告位是怎么卖掉的；谁在出价，凭什么出这个价；按点击付钱和按展示付钱，怎么放在一起比；赢了的人付自己的出价，还是付第二名的价；搜索结果页上的几个广告位怎么排；底价定多高才合适；广告主花一块钱，网站拿到几毛；同样一千次浏览，收入为什么差这么多；跟踪、拦截和作弊，各让谁付出代价；还没有答案的问题；怎样估一张页面能赚多少：给范围，不给数字",
         "en": "Whole essay written from scratch: How is an ad slot sold while the page loads?; Who bids for an ad slot, and how do they choose a price?; How do you compare paying per click with paying per view?; First-price or second-price: what does the winner pay?; How do Google's search ad auctions sell several slots at once?; How high should a floor price be?; How much of an advertiser's dollar reaches the publisher?; How much do 1,000 page views earn, and why does it vary so much?; What do tracking, ad blocking and invalid clicks cost, and whom?; What is still unknown about online ads?; How do you estimate what a page could earn? A range, not a number"
@@ -5269,11 +5007,86 @@
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
     },
+    "why-3d-prints-fail": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-3d-prints-fail-20261223",
+      "kind": "original",
+      "sourceRevision": "0836bf565f0c032a1b68cdf077decba81cccaeb4",
+      "previousSourceRevision": "2bdfa0809dc640cc6e1aace1f6c94edaaf507bba",
+      "scope": {
+        "zh": "整篇长文从零编写：3D 打印机怎么把一个形状变成实物？；两层塑料是怎么粘在一起的？；3D 打印件为什么总是沿着层断？；为什么会翘边、从平台上脱落？；3D 打印为什么会拉丝？；3D 打印为什么需要支撑？；3D 打印为什么这么慢？；表面的波纹和尺寸不准从哪里来？；光固化和粉末打印有什么不同？；在家里 3D 打印安全吗？；3D 打印还有哪些没解决的问题？；打印失败，先改哪一样？",
+        "en": "Whole essay written from scratch: How does a 3D printer turn a shape into an object?; How do 3D printed layers stick together?; Why do 3D prints break along the layers?; Why do 3D prints warp or come off the bed?; What causes stringing in 3D prints?; Why do 3D prints need supports?; Why does 3D printing take so long?; What causes ringing and wrong dimensions?; How are resin and powder 3D printing different?; Is 3D printing safe at home?; What can't 3D printing do well yet?; Why did my 3D print fail, and what should I change first?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "engineering/making/why-3d-prints-fail/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "why-performance-ratings-go-wrong": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-performance-ratings-go-wrong-20261223",
+      "kind": "original",
+      "sourceRevision": "5aeb2fe75e4a20d19104aac0a977b250b4d22f43",
+      "previousSourceRevision": "9fc65da64cb786709b56258f42183dd4f75300af",
+      "scope": {
+        "zh": "整篇长文从零编写：为什么换个主管，分数就不一样？；什么是光环效应？一个优点会照亮全部吗？；两个主管给同一个人打分，有多一致？；今年第一，明年为什么掉下来？；员工的表现，是钟形还是少数人包办？；强制分布公平吗？每组真的必须有人垫底？；末位淘汰能让队伍变强吗？；评分里有性别和群体的偏见吗？；彼得原理是真的吗？最好的员工会是好经理吗？；什么办法真能让评分更准？能准多少？；还不知道什么？可以做什么？",
+        "en": "Whole essay written from scratch: Why do different managers rate the same person differently?; What is the halo effect in performance reviews?; How much do two managers agree? Inter-rater reliability; Why does this year's top performer slip next year?; Does employee performance follow a bell curve?; Is forced ranking fair? Must every team have a worst performer?; Does rank and yank work? Evidence on firing the bottom 10%; Are performance reviews biased by gender or race?; Is the Peter principle true? Do the best workers make good managers?; What makes performance ratings more accurate, and by how much?; What is still unknown, and what can you do about your review?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "society/work/why-performance-ratings-go-wrong/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "what-switching-tasks-costs": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-switching-tasks-costs-20261223",
+      "kind": "original",
+      "sourceRevision": "0ebb193467fa840faf13184c90ba46642b2839e7",
+      "previousSourceRevision": "43f96b0053e4ca481867eee462f630661e5e68a4",
+      "scope": {
+        "zh": "整篇长文从零编写：切换任务会慢多少？先测一次自己；切换一次要多久？“浪费 40% 的时间”从哪来？；能同时做两件事吗？走路、听歌、开车看手机；只被打断几秒，为什么会做错步骤？；被打断后要 23 分钟才能重新专心吗？；注意力残留是什么？打断一定是坏事吗？；几件事轮着做，为什么件件都晚？；经常开很多窗口的人，注意力更差吗？；番茄钟、关通知、留整块时间，有用吗？；前沿：关于切换，还有什么不知道？；什么时候值得切换？",
+        "en": "Whole essay written from scratch: How much does switching tasks slow you down? Test yourself; How long does task switching take, and does it waste 40% of your time?; Can you really do two things at once? Walking, music, phones at the wheel; Why do a few seconds of interruption cause mistakes?; Does it take 23 minutes to refocus after an interruption?; What is attention residue, and are interruptions always bad?; Why does working on everything at once make everything late?; Do heavy media multitaskers have worse attention?; Does the Pomodoro Technique work? And turning off notifications, or time blocking?; The frontier: what is still unknown about switching?; When is it worth switching tasks?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "psychology/cognition/what-switching-tasks-costs/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-genes-become-traits": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-genes-become-traits-20261223",
+      "kind": "original",
+      "sourceRevision": "6b981988f33e3d77365e9677fd61e112d34d19f0",
+      "previousSourceRevision": "d0b0e1f6388f8de606562dc9a761ae54f5c69051",
+      "scope": {
+        "zh": "整篇长文从零编写：从 DNA 到性状，中间经过什么？；每个细胞的 DNA 都一样，为什么长得不同？；基因是怎么打开和关上的？；眼睛颜色、卷舌头，是一个基因决定的吗？；为什么身高是一条钟形曲线，而不是几个档次？；全基因组关联分析找到了什么，找不到什么？；遗传率 80% 是什么意思？身高有多少由遗传决定？；环境能改变基因吗？表观遗传会传给孩子吗？；基因检测准吗？风险分说明什么？；还有哪些不知道？；“科学家发现了某某基因”，这种新闻怎么读？",
+        "en": "Whole essay written from scratch: How do genes determine traits? From DNA to RNA to protein; What is gene expression, and why do cells with the same DNA look different?; How are genes turned on and off?; Is eye colour controlled by one gene? What about tongue rolling?; What is a polygenic trait, and why is height a bell curve?; What is a GWAS, and what can it find?; What does heritability mean, and how much of height is genetic?; Can your environment change your genes? Is epigenetics inherited?; Are genetic tests accurate? What a polygenic risk score means; What do we still not know?; How to read a headline that says “scientists find the gene for…”"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "biology/cells/how-genes-become-traits/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-negotiation-works": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-negotiation-works-20261223",
+      "kind": "original",
+      "sourceRevision": "06aed3d795378ad45f8fe3517666f13dd664ab9a",
+      "previousSourceRevision": "96f0a434a73791978bdc2ca5d4c5b20a39a9c027",
+      "scope": {
+        "zh": "整篇长文从零编写：BATNA 是什么？谈不成的时候你会怎样？；什么是可能成交的区间（ZOPA）？；中间的空当怎么分？纳什讨价还价解说了什么？；最后通牒博弈：人为什么会拒绝白给的钱？；谈判要不要先开价？；几件事一起谈，为什么两边都能多得？；明明有得谈，为什么还会谈崩？；谈工资时，女性真的更少开口吗？；哪些谈判技巧真的有用？说谎算技巧吗？；不同文化的人，谈判方式不同吗？；还有什么不知道？谈之前可以写下什么？",
+        "en": "Whole essay written from scratch: What is a BATNA, and what happens if you don't agree?; What is the zone of possible agreement (ZOPA)?; How should the gap be split? What does the Nash bargaining solution say?; The ultimatum game: why do people turn down free money?; Should you make the first offer in a negotiation?; Why can negotiating several issues at once help both sides?; Why do negotiations fail when a deal was possible?; Do women really negotiate their pay less?; Which negotiation tactics actually work? Is lying one of them?; Do people from different cultures negotiate differently?; What is still unknown, and what can you write down beforehand?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "society/work/how-negotiation-works/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
     "relativity": {
       "developer": "Claude Code",
       "edition": "claude-code-relativity-20261223",
       "kind": "original",
-      "sourceRevision": "d0dfa96caa21dcabbe3f0cde164ce54c25d31b8e",
+      "sourceRevision": "ca9db42acbc9d0582e8711f1b23a3d899e5870dc",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；两条公设、飞船算例、γ 数值表、双生子和速度相加的直接答案、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the two postulates, the spaceship example, the table of γ, the direct answers on the twins and on adding speeds and the questions are new, by claude-opus-5-6"
@@ -5281,13 +5094,14 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (8d16569c70fa08dc1f47c90fa8ea38f265f32346, variants/claude-code/relativity/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which added the two postulates, a worked example, a table of the Lorentz factor, direct answers and questions; self-checked, no independent review yet",
       "path": "physics/modern/relativity/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
+      "previousSourceRevision": "d0dfa96caa21dcabbe3f0cde164ce54c25d31b8e"
     },
     "logistic-growth": {
       "developer": "Claude Code",
       "edition": "claude-code-logistic-growth-20261223",
       "kind": "original",
-      "sourceRevision": "e0135caff3c5e4b9c9693358370bbe743ce1b8bb",
+      "sourceRevision": "0b8ccf0b52ffd7420282d3076d19fdc65528d587",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；S 形与 J 形对照表、算例、阶段表和问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the comparison of S-curve and J-curve, the worked example, the table of phases and the questions are new, by claude-opus-5-6"
@@ -5295,7 +5109,8 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (95a55055eef9d8e068707f4bf168f877296f74e6, variants/claude-code/logistic-growth/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which added a comparison of the S-curve and the J-curve, a worked example, a table of phases and questions; self-checked, no independent review yet",
       "path": "biology/ecology/logistic-growth/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
+      "previousSourceRevision": "e0135caff3c5e4b9c9693358370bbe743ce1b8bb"
     },
     "auction-basics": {
       "developer": "Claude Code",
@@ -5343,7 +5158,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-kalman-20261223",
       "kind": "original",
-      "sourceRevision": "f4f27045b4fdc58426098faee1db35ef332d7ef5",
+      "sourceRevision": "ca9db42acbc9d0582e8711f1b23a3d899e5870dc",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；定义、数值算例、四步手算表、与移动平均和指数平滑的对比（取自原版的内容，重新计算）、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the definition, the worked example, the four steps by hand, the comparison with averaging (a subject of the earlier lesson, computed again) and the questions are new, by claude-opus-5-6"
@@ -5351,7 +5166,335 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (4d8b26a5aed677171b6b623ccc1aa3c68bfa89cc, variants/claude-code/kalman/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which added a definition, a worked example, four steps by hand, a comparison with moving averages and exponential smoothing after the earlier lesson, and questions; self-checked, no independent review yet",
       "path": "signal/control/kalman/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
+      "previousSourceRevision": "f4f27045b4fdc58426098faee1db35ef332d7ef5"
+    },
+    "how-gps-finds-you": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-gps-finds-you-20261223",
+      "kind": "original",
+      "sourceRevision": "ca9db42acbc9d0582e8711f1b23a3d899e5870dc",
+      "previousSourceRevision": "0ba2030d48577a89ff30c6eb7436537c9e824847",
+      "scope": {
+        "zh": "整篇长文从零编写：GPS 是怎么定位的？；GPS 为什么需要四颗卫星？；信号比噪声还弱，手机怎么收到？；卫星挤在一边，误差为什么会放大？；GPS 的精度到底是多少米？；高楼之间，定位为什么会漂移？；GPS 真的需要相对论吗？每天错 11 公里是怎么回事？；室内和隧道里，手机靠什么定位？；卫星知道我在哪吗？信号能被干扰或伪造吗？；北斗和 GPS 有什么不同？还能更准吗？（2026 年 12 月）；手机定位漂移怎么办？",
+        "en": "Whole essay written from scratch: How does GPS work?; Why does GPS need 4 satellites?; How does a phone hear a signal weaker than the noise?; Why do bunched satellites make the error bigger?; How accurate is GPS?; Why is GPS wrong between tall buildings?; Does GPS really need relativity? Where does \"11 km a day\" come from?; How does your phone find you indoors and in tunnels?; Can GPS satellites track you? Can GPS be jammed or faked?; How do BeiDou, Galileo and GLONASS differ from GPS, and can they get better? (December 2026); What should you do when your location is wrong?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "tech/networks/how-gps-finds-you/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-a-home-language-gets-lost": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-a-home-language-gets-lost-20261223",
+      "kind": "original",
+      "sourceRevision": "0b8ccf0b52ffd7420282d3076d19fdc65528d587",
+      "previousSourceRevision": "2bb16349837d69c7024f016f2ed52ab62660057a",
+      "scope": {
+        "zh": "整篇长文从零编写：母语真的会忘光吗？；为什么孩子听得懂，却不肯用它回答？；为什么一上学就变了？；几岁离开最容易丢？大人也会忘吗？；要听多少才够？“30%”有根据吗？；兄弟姐妹和朋友，为什么比父母更有影响？；三代人之间，一门语言会丢掉多少？；汉语方言、威尔士语、爱尔兰语：别处怎么样？；两种语言放在一起，一定有一种会赢吗？；什么做法被证明有用？；一个家可以做什么？",
+        "en": "Whole essay written from scratch: Can you really forget your native language completely?; Why does my child understand but answer in the other language?; Why do children stop speaking it once school starts?; At what age is a first language easiest to lose? Do adults forget too?; How much exposure does a bilingual child need? Is \"30%\" real?; Why do siblings and friends matter so much?; How much of a heritage language is lost in three generations?; Why do languages die out? Chinese dialects, Welsh, Irish and Māori; When two languages compete, must one of them win?; What has been shown to help children keep a home language?; How can a family keep a home language?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "language/change/how-a-home-language-gets-lost/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "what-consciousness-is": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-consciousness-is-20261223",
+      "kind": "original",
+      "sourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
+      "previousSourceRevision": "4a43bf9bc1e304be64f88fd22eaf80c67c62188f",
+      "scope": {
+        "zh": "整篇长文从零编写：“意识”这个词是什么意思？；什么是意识的难问题？；怎么用实验研究意识？；没看见的东西，也会影响你吗？盲视和掩蔽；大脑比你先做决定吗？里贝特实验；意识的主要理论有哪些？；整合信息理论是什么？Φ 怎么算；两个对手理论面对面检验，结果怎样？；意识只是大脑活动吗？二元论、泛心论和错觉论；没有反应的病人，会不会还有意识？；动物有意识吗？人工智能会有意识吗？；看到“科学家解开意识之谜”，该问哪五个问题？",
+        "en": "Whole essay written from scratch: What does “consciousness” mean?; What is the hard problem of consciousness?; How can you study consciousness in an experiment?; Can you respond to something you never saw? Blindsight and masking; Does your brain decide before you do? The Libet experiment; What are the main theories of consciousness?; What is integrated information theory? Computing Φ; Two rival theories, one experiment: who won?; Is consciousness just brain activity? Dualism, panpsychism, illusionism; Can an unresponsive patient be aware?; Are animals conscious? Can AI be conscious?; “Scientists solve the mystery of consciousness”: five questions to ask"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "philosophy/mind/what-consciousness-is/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-prices-are-chosen": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-prices-are-chosen-20261223",
+      "kind": "original",
+      "sourceRevision": "bc22e841454c67292b6ee389f29b2b87b3e0308a",
+      "previousSourceRevision": "5588cc7f0039299c5fd5200e2dac7449e5a416b1",
+      "scope": {
+        "zh": "整篇长文从零编写：公司到底怎么定价？；涨价一成，能走掉多少客人？；为什么总有基础版、标准版和专业版？；三个套餐的页面，中间那个真的最好卖吗？；打包卖为什么反而能多赚？；机票和酒店为什么一天一个价？；最后几个座位该卖多少钱？；标价 9.99 真的有用吗？；免费试用和自动续费，怎么会一直扣钱？；网站会给我看一个比别人贵的价吗？；没有数据的小店，怎么知道别人肯付多少？",
+        "en": "Whole essay written from scratch: How do companies really set prices?; How many customers can you lose if you raise the price 10%?; Why do so many products come in three versions?; Do three-tier pricing pages and the decoy effect work?; Why does bundling make more money?; Why are plane tickets so expensive one day and cheap the next?; How should the last few seats be priced?; Does charm pricing like $9.99 actually work?; Why do free trials and subscriptions keep charging you?; Do websites show different prices to different people?; How can a small seller find the right price?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "economics/markets/how-prices-are-chosen/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "why-some-things-go-viral": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-some-things-go-viral-20261223",
+      "kind": "original",
+      "sourceRevision": "d96ce39544674d6f8fe38fd792aa07e1b666dd85",
+      "previousSourceRevision": "33ddc566de1cb60538c738dc5628bebb42c45b09",
+      "scope": {
+        "zh": "整篇长文从零编写：发出去的东西，多少有人转？；一次转发平均带来几次转发？；平均传不开，为什么偶尔也会爆？；火起来的，是接力还是大号推的？；同样的歌，换一个世界还会红吗？；什么样的内容让人想转？；假消息真的传得更快吗？；为什么有的事看一次不够？；能不能提前看出什么会火？；现在是谁决定你看到什么？；从爆款里能学到什么？",
+        "en": "Whole essay written from scratch: How many posts ever get shared?; How many new shares does one share bring?; Why does something explode if it fizzles on average?; Do things go viral person to person, or through big accounts?; Would the same song be a hit in another world?; What kind of content gets shared more?; Does false news really spread faster than the truth?; Why is seeing it once sometimes not enough?; Can you predict what will go viral?; Who decides what you see now?; What can you learn from viral hits?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "society/networks/why-some-things-go-viral/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "blackbody-radiation": {
+      "developer": "Claude Code",
+      "edition": "claude-code-blackbody-radiation-20261224",
+      "kind": "original",
+      "sourceRevision": "6f713e1cb41f1c4bf56ef1c84f8a3e8b93f18821",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；定义与太阳算例、六种物体的数值表、净散热算例、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the definition, the Sun as a worked example, the table of six objects, the net heat loss and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (c498ba083dc71a84a0561246d41423eecbf9d828, variants/claude-code/blackbody-radiation/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a definition, worked examples, a table of six objects and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
+      "path": "physics/modern/blackbody-radiation/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "magnetic-force": {
+      "developer": "Claude Code",
+      "edition": "claude-code-magnetic-force-20261224",
+      "kind": "original",
+      "sourceRevision": "dbc486c5e1061265fac877551d104c215b819822",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；左手定则、质子算例、四种粒子的数值表、速度选择器（含图）、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the hand rule, the proton worked out, the table of four particles, the velocity selector with its figure and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (51bac1b0780ff1099ed00b038ea2a0cf7e4c86e8, variants/claude-code/magnetic-force/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added the hand rule, a worked example, a table of four particles, the velocity selector of the earlier lesson with a new figure, and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
+      "path": "physics/electromagnetism/magnetic-force/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "density": {
+      "developer": "Claude Code",
+      "edition": "claude-code-density-20261224",
+      "kind": "original",
+      "sourceRevision": "c1a21d7f0bf73095c24d7dbb832575434852f62d",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；定义与算例、17 种物质的密度表、公式变形与单位换算表、各节直接答案、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the definition and example, the table of 17 materials, the table of formulas and conversions, the direct answers and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (9f4ee340a1050ef6b1b8e608f6e7a13bbb592f6e, variants/claude-code/density/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a definition, a worked example, a table of 17 materials, a table of formulas and unit conversions, direct answers and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
+      "path": "physics/matter/density/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "buoyancy-archimedes": {
+      "developer": "Claude Code",
+      "edition": "claude-code-buoyancy-archimedes-20261224",
+      "kind": "original",
+      "sourceRevision": "0d9a46abf05b8374707fd81fa8da1c1402260a63",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；定义与算例、浸没比例表、各节直接答案、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the definition and example, the table of floating fractions, the direct answers and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (504ab72e432052d55b1b6e0d590c3d9db4335476, variants/claude-code/buoyancy-archimedes/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a definition, a worked example, a table of floating fractions, direct answers and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
+      "path": "physics/matter/buoyancy-archimedes/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "taylor-series": {
+      "developer": "Claude Code",
+      "edition": "claude-code-taylor-series-20261224",
+      "kind": "original",
+      "sourceRevision": "016bba887beed23fad362a7020c6951be9844400",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；定义、sin 0.5 与误差算例、常用展开式表、与傅里叶级数的对比、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the definition, the examples for sin 0.5 and its error, the table of common series, the comparison with Fourier series and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (303209d17c00aa7ca2061396a294d9c633acdbe8, variants/claude-code/taylor-series/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a definition, worked examples, a table of common series, a comparison with Fourier series (a subject of the earlier lesson) and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
+      "path": "math/calculus/taylor-series/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "meiosis": {
+      "developer": "Claude Code",
+      "edition": "claude-code-meiosis-20261224",
+      "kind": "original",
+      "sourceRevision": "718e0752edf0454a33fff81c7fe2bfd3198a13db",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；定义与算例、人的细胞各时期数目表、与有丝分裂的对比表、各节直接答案、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the definition and example, the table of counts for a human cell, the comparison with mitosis, the direct answers and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (5be143ece157f0560b0f4a2ef5c98e4ce3bfc8ab, variants/claude-code/meiosis/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a definition, a table of counts at each stage of a human cell, a comparison table with mitosis, direct answers and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
+      "path": "biology/cells/meiosis/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "mass-conservation": {
+      "developer": "Claude Code",
+      "edition": "claude-code-mass-conservation-20261224",
+      "kind": "original",
+      "sourceRevision": "aad3034ae33d26a78307bb833f29b3f2e201524c",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；定律的直接答案、按质量守恒的计算题与数据表、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct statement of the law, the calculations with their table and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (8ad591fc900164db571776b7e1112108512c538b, variants/claude-code/mass-conservation/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a direct statement of the law, calculations with a table, and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
+      "path": "chemistry/reactions/mass-conservation/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "day-night-rotation": {
+      "developer": "Claude Code",
+      "edition": "claude-code-day-night-rotation-20261224",
+      "kind": "original",
+      "sourceRevision": "112352d431d5c3fc9747e1e4fb22ab11237eae69",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；直接答案、自转方向与 24 小时和 23 小时 56 分的区别、其他行星的昼夜长度表、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct answer, the section on direction and on 24 h against 23 h 56 min, the table of day lengths on other worlds and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (23505f32f34511da514306275a7a00b2e5e390fe, variants/claude-code/day-night-rotation/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a direct answer, the direction of rotation and the two lengths of a day, a table of other worlds, and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
+      "path": "earth/astronomy/day-night-rotation/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "polygon-angles": {
+      "developer": "Claude Code",
+      "edition": "claude-code-polygon-angles-20261224",
+      "kind": "original",
+      "sourceRevision": "4f2e95fa4293b034529771d224964eb6047f4197",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；公式的直接答案、四边形、正多边形角度表与反求边数、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct answer with the formula, the quadrilateral, the table of regular polygons with finding the number of sides, and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (6596778d136cbf25058bc1fcb223f4110fe65b95, variants/claude-code/polygon-angles/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added the formula as a direct answer, the quadrilateral, a table of regular polygons with finding the number of sides, and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
+      "path": "math/geometry/polygon-angles/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "doppler-effect": {
+      "developer": "Claude Code",
+      "edition": "claude-code-doppler-effect-20261224",
+      "kind": "original",
+      "sourceRevision": "188120125952ec3b02b377d42dd48034d4b78081",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；直接答案、斜向运动与血流测速算例、公式表与例题、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct answer, motion at an angle with the blood-flow example, the table of formulas with examples, and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (12c2becad8e15d9b7748f9cc3b5673cf34adbc24, variants/claude-code/doppler-effect/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a direct answer, motion at an angle with a blood-flow example, a table of formulas with worked examples, and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
+      "path": "physics/waves/doppler-effect/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "conic-sections": {
+      "developer": "Claude Code",
+      "edition": "claude-code-conic-sections-20261224",
+      "kind": "original",
+      "sourceRevision": "929988bd900d699f5d20957941312d769036fdd8",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；四种曲线对照表、看方程认曲线（原版主题，新图与新模型）、例题、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the table of the four curves, naming a curve from its equation (a subject of the earlier lesson, with a new figure and model), the examples and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (ffea5fbed19845085f629eaedb5840dece5a5bd9, variants/claude-code/conic-sections/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a table of the four curves, rebuilt the equation figure of the earlier lesson, and added worked examples and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
+      "path": "math/geometry/conic-sections/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "food-web": {
+      "developer": "Claude Code",
+      "edition": "claude-code-food-web-20261224",
+      "kind": "original",
+      "sourceRevision": "318de8f16a58487c27c680b8f42c4b53e65c2d3f",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；食物链与食物网的区别、营养级表、能量算例、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the comparison of chain and web, the table of trophic levels, the energy example and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (5be143ece157f0560b0f4a2ef5c98e4ce3bfc8ab, variants/claude-code/food-web/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a comparison of food chain and food web, a table of trophic levels, an energy example and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
+      "path": "biology/ecology/food-web/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "isomers": {
+      "developer": "Claude Code",
+      "edition": "claude-code-isomers-20261224",
+      "kind": "original",
+      "sourceRevision": "dd1db159f086afcf9536b1ea6d18ceac91697d37",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；类型表、逐个写出异构体的例题、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the table of types, the worked examples that list every isomer and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (ccac836c4c51383da3fc972d07307bcc6f7e2d5c, variants/claude-code/isomers/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a table of types, worked examples that list every isomer, and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
+      "path": "chemistry/matter/isomers/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "decision-trees": {
+      "developer": "Claude Code",
+      "edition": "claude-code-decision-trees-20261224",
+      "kind": "original",
+      "sourceRevision": "8f7e6a730c3934a211f524017b0a9f8b247a1281",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；熵的直接答案、给新学生分类的图（原版主题，新图）、打网球数据集的完整算例、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct answer on entropy, the figure that classifies a new student (a subject of the earlier lesson, new figure), the full play-tennis example and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (76fb3a46cb03e6e0cd1ba09abad1224ff94f428e, variants/claude-code/decision-trees/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which rebuilt the figure that classifies a new student from the earlier lesson, and added the full play-tennis example and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
+      "path": "computing/ml/decision-trees/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "patterns-sequences": {
+      "developer": "Claude Code",
+      "edition": "claude-code-patterns-sequences-20261224",
+      "kind": "original",
+      "sourceRevision": "c0402c216186a0bfdfa4eeac5853c18104f3b1b1",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；找规律的步骤、点阵台阶图（原版主题，新图）、火柴棒例题、常见规律表、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the steps for finding a rule, the staircase of dots (a subject of the earlier lesson, new figure), the matchstick examples, the table of common patterns and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (ffea5fbed19845085f629eaedb5840dece5a5bd9, variants/claude-code/patterns-sequences/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which rebuilt the staircase of dots from the earlier lesson, and added matchstick examples, a table of common patterns and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
+      "path": "math/algebra/patterns-sequences/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "moon-phases": {
+      "developer": "Claude Code",
+      "edition": "claude-code-moon-phases-20261224",
+      "kind": "original",
+      "sourceRevision": "bdfb4f8e7e54db7389b9a0fe8f704bb171535f47",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；八种月相表、同一面朝地球的图（原版主题，新图）、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the table of eight phases, the figure on the side that always faces us (a subject of the earlier lesson, new figure) and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (d0975172308850ef2b6317e2fa0ad44200e0d8f8, variants/claude-code/moon-phases/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a table of the eight phases, rebuilt the figure on the side that always faces us from the earlier lesson, and added questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
+      "path": "earth/astronomy/moon-phases/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "titration-curves": {
+      "developer": "Claude Code",
+      "edition": "claude-code-titration-curves-20261224",
+      "kind": "original",
+      "sourceRevision": "6b011b3a1425eab260f8401bc8c526bf8ef157d4",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；pH 数据表、指示剂表、未知浓度练习（原版主题，新图）与例题、四种滴定对比、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the pH table, the indicator table, the unknown-concentration practice (a subject of the earlier lesson, new figure) with its example, the four types of titration and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (23505f32f34511da514306275a7a00b2e5e390fe, variants/claude-code/titration-curves/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which rebuilt the unknown-concentration practice of the earlier lesson, and added a pH table, an indicator table, a comparison of four titrations and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
+      "path": "chemistry/solutions/titration-curves/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "molecular-shapes": {
+      "developer": "Claude Code",
+      "edition": "claude-code-molecular-shapes-20261224",
+      "kind": "original",
+      "sourceRevision": "7de18ae241a92210dd67af7bc33a69206630a23e",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；构型与键角表、判断步骤与例题、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the chart of shapes and bond angles, the method with its examples and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (fb22e334b44c8217197772242fa7e5149c59c50f, variants/claude-code/molecular-shapes/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a chart of shapes and bond angles, a method with worked examples, and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
+      "path": "chemistry/matter/molecular-shapes/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
     }
   },
   "exceptions": {

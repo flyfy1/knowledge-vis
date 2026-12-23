@@ -38,6 +38,10 @@
     {
      "from": "step4",
      "to": "step0"
+    },
+    {
+     "from": "step5",
+     "to": "step0"
     }
    ]
   },

@@ -101,7 +101,7 @@ s3step: "Step 3 · "
 s3k: Overlaying the normal curve
 :::
 
-<b>This step answers: how well does a normal curve stand in for the binomial bars?</b> The orange curve is the normal density (1/(σ√2π))·exp(−(x−μ)²/(2σ²)) built from the same μ and σ. The readout gives the largest gap between bar height and curve. With large n and p near 0.5 the fit is tight; with small n or a very lopsided p you see skew and visible gaps. {#s3e .explain}
+<b>This step answers: how well does a normal curve stand in for the binomial bars?</b> The orange curve is the normal density (1/(σ√2π))·exp(−(x−μ)²/(2σ²)) built from the same μ and σ. The readout gives the largest gap between bar height and curve. With large n and p near 0.5 the fit is tight; with small n or a very lopsided p you see skew and visible gaps. Many genes, each adding a little, give height its bell shape in the same way; see [[how-genes-become-traits#ch5|How Genes Become Traits, chapter 5]]. {#s3e .explain}
 
 ::: html step3-2
 s3cv: Binomial bars overlaid with a normal density of the same mean and standard deviation

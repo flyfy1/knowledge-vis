@@ -49,7 +49,7 @@ const STR = {
     s1pC: "3i（纯虚数）",
     s1pD: "单位圆上 · 50°",
     s1conc: "结论：钉住一个点有两套办法——坐标 (a, b)，或者（模，辐角）。它们是<strong>同一根箭头的两种读法</strong>：前者说「向右走几、向上走几」，后者说「多长、朝哪个方向」。下一步加法用第一套读法最顺，乘法则要靠第二套——先都认熟。",
-    s1hint: "边界逐个验：把点拖到负实轴上，辐角读作 +180° 而不是 −180°——主值区间的右端是闭的。拖到单位圆上（虚线圈）时模恒为 1，只剩角度在变；这时箭头尖的坐标正是 (cos θ, sin θ)，这个读法的出处在<a href=\"../../geometry/trigonometry/#step1\">三角函数页第 1 步</a>。",
+    s1hint: "边界逐个验：把点拖到负实轴上，辐角读作 +180° 而不是 −180°——主值区间的右端是闭的。拖到单位圆上（虚线圈）时模恒为 1，只剩角度在变；这时箭头尖的坐标正是 (cos θ, sin θ)，这个读法的出处在<a href=\"../../geometry/trigonometry/#step1\">《单位圆》</a>。",
     s1ro: "z ≈ <b>{z}</b>：实部 a ≈ <span>{a}</span>，虚部 b ≈ <span>{b}</span>；模 |z| = √(a² + b²) ≈ <b>{m}</b>（斜边由勾股实算）；辐角 θ ≈ <b>{ang}</b>（从实轴正半轴逆时针量）。数字由未舍入坐标计算后显示为近似值。",
     s1roOrigin: "z = <b>0</b>：实部 a = 0，虚部 b = 0；模 |z| = <b>0</b>；辐角 <b>—（原点没有辐角）</b>——箭头缩成一个点，没有方向可量。任何页面位置只要模为 0，都按这个口径读。",
     cUnit: "单位圆",
@@ -149,9 +149,10 @@ const STR = {
     "site.crumb.sub": "代数与函数",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../computing/quantum/what-quantum-computers-do/\">量子计算机到底能做什么</a>：<a href=\"../../../computing/quantum/what-quantum-computers-do/#ch1\">该文第 1 章</a>；<a href=\"../../../computing/quantum/what-quantum-computers-do/#ch12\">该文第 12 章</a>",
-    "site.bl.2": "<a href=\"../../geometry/trigonometry/\">单位圆：sin、cos、tan 的定义、数值表与图像</a>：<a href=\"../../geometry/trigonometry/#step7\">该课第 7 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.3": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch6\">该文第 6 章</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.4": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch11\">该文第 11 章</a>"
+    "site.bl.2": "<a href=\"../../calculus/taylor-series/\">泰勒级数（泰勒展开）：公式、常用展开式与误差</a>：<a href=\"../../calculus/taylor-series/#step2\">该课第 2 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.3": "<a href=\"../../geometry/trigonometry/\">单位圆：sin、cos、tan 的定义、数值表与图像</a>：<a href=\"../../geometry/trigonometry/#step7\">该课第 7 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.4": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch6\">该文第 6 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.5": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch11\">该文第 11 章</a>"
   },
   en: {
     docTitle: "Complex Numbers · Multiplying by i Is a 90° Turn — One Interaction at a Time",
@@ -194,7 +195,7 @@ const STR = {
     s1pC: "3i (pure imaginary)",
     s1pD: "On the unit circle · 50°",
     s1conc: "Conclusion: there are two ways to pin the point — coordinates (a, b), or (modulus, argument). They are <strong>two readings of the same arrow</strong>: one says “how far right, how far up”, the other says “how long, pointing which way”. Addition next door reads most naturally in the first; multiplication will need the second — get fluent in both.",
-    s1hint: "Check the boundaries one by one: drag the point onto the negative real axis and the argument reads +180°, not −180° — the right end of the principal interval is closed. On the unit circle (the dashed ring) the modulus stays 1 and only the angle moves; there the arrow tip’s coordinates are exactly (cos θ, sin θ) — that reading is established in <a href=\"../../geometry/trigonometry/#step1\">Step 1 of the trigonometry page</a>.",
+    s1hint: "Check the boundaries one by one: drag the point onto the negative real axis and the argument reads +180°, not −180° — the right end of the principal interval is closed. On the unit circle (the dashed ring) the modulus stays 1 and only the angle moves; there the arrow tip’s coordinates are exactly (cos θ, sin θ) — that reading is established in <a href=\"../../geometry/trigonometry/#step1\">the unit circle page</a>.",
     s1ro: "z ≈ <b>{z}</b>: real part a ≈ <span>{a}</span>, imaginary part b ≈ <span>{b}</span>; modulus |z| = √(a² + b²) ≈ <b>{m}</b> (computed by Pythagoras); argument θ ≈ <b>{ang}</b> (counter-clockwise from the positive real axis). Displayed numbers are rounded after calculation from unrounded coordinates.",
     s1roOrigin: "z = <b>0</b>: real part a = 0, imaginary part b = 0; modulus |z| = <b>0</b>; argument <b>— (the origin has no argument)</b> — the arrow has shrunk to a point and there is no direction to measure. Anywhere on this page, a point of modulus 0 is read this way.",
     cUnit: "unit circle",
@@ -294,9 +295,10 @@ const STR = {
     "site.crumb.sub": "Algebra & Functions",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../computing/quantum/what-quantum-computers-do/\">What Quantum Computers Can Actually Do</a>: <a href=\"../../../computing/quantum/what-quantum-computers-do/#ch1\">its chapter 1</a>; <a href=\"../../../computing/quantum/what-quantum-computers-do/#ch12\">its chapter 12</a>",
-    "site.bl.2": "<a href=\"../../geometry/trigonometry/\">Unit Circle Explained: Sin, Cos, Tan Chart and Graphs</a>: <a href=\"../../geometry/trigonometry/#step7\">its step 7</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.3": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch6\">its chapter 6</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.4": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch11\">its chapter 11</a>"
+    "site.bl.2": "<a href=\"../../calculus/taylor-series/\">Taylor Series Formula: Examples, Common Series and Error</a>: <a href=\"../../calculus/taylor-series/#step2\">its step 2</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.3": "<a href=\"../../geometry/trigonometry/\">Unit Circle Explained: Sin, Cos, Tan Chart and Graphs</a>: <a href=\"../../geometry/trigonometry/#step7\">its step 7</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.4": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch6\">its chapter 6</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.5": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch11\">its chapter 11</a>"
   }
 };
 

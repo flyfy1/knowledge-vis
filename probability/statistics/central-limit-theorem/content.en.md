@@ -142,7 +142,7 @@ nav4: 4 Slow & Broken
 
 Step 4 · Slow & Broken {#s4k .step-kicker i18n=text}
 
-Left: the **exponential distribution**, n = 2 / 5 / 10 / 30 — skewness being ground away, live. The more skewed the parent, the larger the n needed; "n ≥ 30 suffices" is a rule of thumb, not a law. Right: **Pareto α = 1.5** — infinite variance, so the classical central limit theorem **does not apply**: at n = 100 the mean histogram is still wild, and one extreme draw can drag the whole group's average with it. It does not head for the normal — it converges to a different stable distribution (named, not unfolded). {#s4e .explain}
+Left: the **exponential distribution**, n = 2 / 5 / 10 / 30 — skewness being ground away, live. The more skewed the parent, the larger the n needed; "n ≥ 30 suffices" is a rule of thumb, not a law. Right: **Pareto α = 1.5** — infinite variance, so the classical central limit theorem **does not apply**: at n = 100 the mean histogram is still wild, and one extreme draw can drag the whole group's average with it. It does not head for the normal — it converges to a different stable distribution (named, not unfolded). Whether employees’ output looks like a bell or has a long tail turns on the same question; see [[why-performance-ratings-go-wrong#ch5|Why Performance Reviews Go Wrong, chapter 5]]. {#s4e .explain}
 
 ::: html step4-1
 s4lt: Slow: exponential — skewness ground away

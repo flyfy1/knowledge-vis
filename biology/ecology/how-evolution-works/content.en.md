@@ -29,7 +29,7 @@ No designer and no goal.<br>So where do new species come from? {.sub}
 
 Evolution is something you can count: **the genetic make-up of a population changes from one generation to the next.** It runs on four things. Individuals differ, the differences are inherited, some individuals leave more offspring than others, and the cycle repeats. The differences come from copying errors and reshuffling. Who leaves more offspring depends partly on how well a body suits its surroundings and partly on luck. When two groups stay apart long enough, the changes each has collected no longer work together, and there are two species where there was one. Nobody steers this, and it is not heading anywhere. Did humans evolve from monkeys, then? Not from any monkey alive today. Today's monkeys and chimpanzees are our relatives, not our ancestors, and chapter 6 draws the family tree. {.lead}
 
-An AI wrote this essay. Every model here is a small toy whose numbers are computed by code on the page, and wherever a setting is my own choice, made so the idea is easier to see, the page says so on the spot. It helps to know how genes pass from parents to children ([[genetics-probability#step1|step 1 of Genetics & Probability]]) and how DNA is copied ([[dna-replication#step1|step 1 of DNA Replication and Translation]]). The peppered moth that turned dark has [[natural-selection|its own lesson]], so I do not retell it. {.note}
+An AI wrote this essay. Every model here is a small toy whose numbers are computed by code on the page, and wherever a setting is my own choice, made so the idea is easier to see, the page says so on the spot. It helps to know how genes pass from parents to children ([[genetics-probability#step1|Genetics & Probability]]) and how DNA is copied ([[dna-replication#step1|DNA Replication and Translation]]). The peppered moth that turned dark has [[natural-selection|its own lesson]], so I do not retell it. {.note}
 
 ## What does evolution need in order to happen? {#ch1}
 
@@ -86,7 +86,7 @@ say.noselect: Differences exist and are inherited, but they have nothing to do w
 
 So “individuals don't evolve, populations do” is more than a quibble. A bird keeps essentially the same genes all its life. Evolution is the difference between two lists of names, some generations apart. People often ask how an animal knows what to turn into. Nobody has to know.
 
-This model assumes the supply of differences never runs out, so the trait can grow for ever. Real populations use up the differences they have, and an oversized beak has costs. On this same island, selection reversed in 1984–85 and favoured smaller birds. {.take}
+This model assumes the supply of differences never runs out, so the trait can grow for ever. Real populations use up the differences they have, and an oversized beak has costs. On this same island, selection reversed in 1984–85 and favoured smaller birds. For how heritability is measured, and why it is not how genetic you are, see [[how-genes-become-traits#ch7|How Genes Become Traits, chapter 7]]. {.take}
 
 ## Where do new genetic differences come from? {#ch2}
 

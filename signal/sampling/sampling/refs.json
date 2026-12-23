@@ -3,7 +3,27 @@
  "page": "sampling",
  "refs": [
   {
-   "from": "s6e",
+   "from": "x8p3",
+   "to": "how-everything-becomes-bits",
+   "anchor": null
+  },
+  {
+   "from": "x8p3",
+   "to": "how-much-a-wire-can-carry",
+   "anchor": null
+  },
+  {
+   "from": "s4e",
+   "to": "fourier",
+   "anchor": "step5"
+  },
+  {
+   "from": "s5e",
+   "to": "frequency-response",
+   "anchor": "step2"
+  },
+  {
+   "from": "x7p5",
    "to": "what-a-smartwatch-can-measure",
    "anchor": "ch3"
   }

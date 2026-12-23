@@ -3,6 +3,16 @@
  "page": "signal-detection",
  "refs": [
   {
+   "from": "s2e",
+   "to": "why-performance-ratings-go-wrong",
+   "anchor": "ch1"
+  },
+  {
+   "from": "s2e",
+   "to": "what-consciousness-is",
+   "anchor": "ch4"
+  },
+  {
    "from": "s3e",
    "to": "why-we-believe-wrong-things",
    "anchor": "ch10"
@@ -78,6 +88,28 @@
    ]
   },
   {
+   "from": "what-consciousness-is",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step3"
+    },
+    {
+     "from": "ch4",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "what-switching-tasks-costs",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "why-we-believe-wrong-things",
    "links": [
     {
@@ -105,6 +137,15 @@
     {
      "from": "ch5",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "why-performance-ratings-go-wrong",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
     }
    ]
   },

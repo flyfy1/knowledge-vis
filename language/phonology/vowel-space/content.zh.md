@@ -21,7 +21,7 @@ foot: knowledge.integ.life · 元音空间 Vowel Space
 
 第 0 步 · 一个元音里有什么 {#s0k .step-kicker i18n=text}
 
-这一步要回答：一个元音的声音里，哪些数字决定它是哪个元音？浊音的声音每秒重复 F0 次，**基频 F0** 听起来就是音高；它同时含有频率为 F0、2F0、3F0…… 的**谐波**（竖线，<a class="xlink" href="../../../signal/transforms/fourier/#step5">→ 傅里叶第 5 步：从波形到频谱</a>）。从喉到唇的声道像一组共鸣腔，会把某些频率附近的谐波放大：这些放大的峰叫**共振峰**（formant），从低到高记作 F1、F2、F3（<a class="xlink" href="../../../physics/waves/resonance/#step3">→ 共振第 3 步：共振曲线</a>）。选一个词和一组说话人，看谐波和峰的位置。 {#s0e .explain}
+这一步要回答：一个元音的声音里，哪些数字决定它是哪个元音？浊音的声音每秒重复 F0 次，**基频 F0** 听起来就是音高；它同时含有频率为 F0、2F0、3F0…… 的**谐波**（竖线，<a class="xlink" href="../../../signal/transforms/fourier/#step5">→ 傅里叶第 5 步：从波形到频谱</a>）。从喉到唇的声道像一组共鸣腔，会把某些频率附近的谐波放大：这些放大的峰叫**共振峰**（formant），从低到高记作 F1、F2、F3（<a class="xlink" href="../../../physics/waves/resonance/#step3">→ 共振：共振曲线</a>）。选一个词和一组说话人，看谐波和峰的位置。 {#s0e .explain}
 
 ::: html step0-1
 :::

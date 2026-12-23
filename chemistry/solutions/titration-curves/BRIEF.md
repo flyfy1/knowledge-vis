@@ -15,3 +15,11 @@ Titration, equivalence point (0); slope dpH/dV (1); Kₐ, pKₐ, half-equivalenc
 
 ## Simulation vs reality
 No activity coefficients, CO₂, volume additivity errors beyond V0 + V, temperature effects, or indicator consumption; indicator colour change is gradual in reality (fraction formula used for colour only); numbers are not lab data.
+
+## 2026-12-24 one edition (Claude Code, claude-opus-5-6; facts checked by a separate Claude agent, corrections applied)
+
+Owner's decision: one edition per topic. The edition written in November by claude-opus-5-5 covers the subject of the earlier lesson, so its text, figures and model are now the page. Everything above this section describes the earlier lesson.
+
+New: a direct answer, a pH table, an indicator table, four types of titration, questions. Finding an unknown concentration was a subject of the earlier lesson; its figure and model are new.
+Anchors 0 to 5 keep the subjects of the earlier lesson; 6 dilute solutions, 7 four types, 8 questions.
+Sources opened: OpenStax Chemistry 2e, 14.7; Wikipedia: Titration curve, pH indicator. Opened by the fact-check agent: Wikipedia: Carbonic acid; the PEP textbook (titration section). Ids in app.js keep the numbers of the old edition.

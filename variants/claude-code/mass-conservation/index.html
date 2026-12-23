@@ -1,96 +1,12 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="category" content="chemistry">
-  <meta name="stage" content="junior">
-  <meta name="author" content="Claude Code (claude-opus-5-5)">
-  <title>质量守恒 · 原子一个都不丢</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="model.js"></script>
-  <script src="i18n.js"></script>
-  <link rel="stylesheet" href="../../../page-provenance.css">
+<meta charset="UTF-8">
+<script>location.replace("../../../chemistry/reactions/mass-conservation/" + location.search + location.hash);</script>
+<meta http-equiv="refresh" content="0; url=../../../chemistry/reactions/mass-conservation/">
+<title>质量守恒定律：内容、原因、计算与敞口实验 · Law of Conservation of Mass: Definition, Examples and Math</title>
 </head>
-<body>
-  <header class="site-head">
-    <div class="head-main">
-      <p class="backline"><a href="../../../" data-i18n="back"></a></p>
-      <h1 data-i18n="pageTitle"></h1>
-      <p class="tagline" data-i18n="tagline"></p>
-      <p class="compare"><a href="../../../chemistry/reactions/mass-conservation/" data-i18n="compare"></a></p>
-      <!-- page-provenance --><details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-mass-conservation-20261109" data-source-revision="8ad591fc900164db571776b7e1112108512c538b"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本页由 Claude Code（claude-opus-5-5）独立编写，由 lead 会话（claude-opus-5-5）自查验收；尚无人工或跨模型评审。</span><span class="provenance-en" lang="en">This page was written independently with Claude Code (claude-opus-5-5) and self-checked by the lead session (claude-opus-5-5); no human or cross-model review yet.</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整课由 claude-opus-5-5 从零编写，是原版《质量守恒 · 原子一个都不丢》的平行版本。</span><span class="provenance-en" lang="en">Scope: Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Mass Conservation · Not a Single Atom Lost.</span></p><p>claude-code-mass-conservation-20261109 · <a href="https://github.com/flyfy1/knowledge-vis/commit/8ad591fc900164db571776b7e1112108512c538b"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 8ad591fc</a></p></details>
-    </div>
-    <div class="lang-toggle" id="langToggle" role="group" aria-label="Language">
-      <button type="button" data-lang="zh">中</button><button type="button" data-lang="en">EN</button>
-    </div>
-  </header>
-  <nav class="step-nav" id="stepNav" data-i18n-aria="navLabel">
-    <a class="nav-step" href="#step0" data-i18n="nav0"></a><a class="nav-step" href="#step1" data-i18n="nav1"></a>
-    <a class="nav-step" href="#step2" data-i18n="nav2"></a><a class="nav-step" href="#step3" data-i18n="nav3"></a>
-    <a class="nav-step" href="#step4" data-i18n="nav4"></a><a class="nav-step" href="#step5" data-i18n="nav5"></a>
-  </nav>
-  <main>
-    <section class="step" id="step0" data-step="0"><div class="step-inner">
-      <p class="step-kicker" data-i18n="s0k"></p><h2 data-i18n="s0t"></h2><p class="explain" data-i18n-html="s0e"></p>
-      <div class="quiz bet"><p class="quiz-prompt" data-i18n="betPrompt"></p><div class="quiz-options inline"><label><input type="radio" name="bet" value="up"><span data-i18n="betUp"></span></label><label><input type="radio" name="bet" value="down"><span data-i18n="betDown"></span></label><label><input type="radio" name="bet" value="same"><span data-i18n="betSame"></span></label></div><button class="btn" id="betBtn" type="button" data-step="0" data-i18n="betBtn"></button><p class="quiz-feedback" id="betFeedback" aria-live="polite"></p></div>
-      <div class="stage"><canvas id="c0" height="340" role="img" data-i18n-aria="s0t"></canvas></div>
-      <p class="legend"><span class="lg"><span class="sw sw-caco3"></span><span data-i18n="lgCaCO3"></span></span><span class="lg"><span class="sw sw-hcl"></span><span data-i18n="lgHCl"></span></span><span class="lg"><span class="sw sw-water"></span><span data-i18n="lgWater"></span></span><span class="lg"><span class="sw sw-cacl2"></span><span data-i18n="lgCaCl2"></span></span><span class="lg"><span class="sw sw-co2"></span><span data-i18n="lgCO2"></span></span></p>
-      <div class="controls"><label><span data-i18n="progress"></span><output id="p0v"></output><input id="p0" data-step="0" type="range" min="0" max="100" step="1" value="0"></label></div>
-      <div class="btn-row"><button class="btn primary" id="run0" type="button" data-step="0" data-i18n="run"></button><button class="btn" id="reset0" type="button" data-step="0" data-i18n="reset"></button></div>
-      <p class="readout" id="r0" aria-live="polite"></p><p class="readout verdict" id="v0"></p><p class="hint" data-i18n="s0hint"></p>
-    </div></section>
-
-    <section class="step" id="step1" data-step="1"><div class="step-inner">
-      <p class="step-kicker" data-i18n="s1k"></p><h2 data-i18n="s1t"></h2><p class="explain" data-i18n-html="s1e"></p>
-      <div class="btn-row" role="group"><button class="btn toggle" id="rx1hydrogen" type="button" data-step="1" data-rx="hydrogen" data-i18n="rxHydrogen"></button><button class="btn toggle" id="rx1carbon" type="button" data-step="1" data-rx="carbon" data-i18n="rxCarbon"></button><button class="btn toggle" id="rx1methane" type="button" data-step="1" data-rx="methane" data-i18n="rxMethane"></button><button class="btn toggle" id="rx1marble" type="button" data-step="1" data-rx="marble" data-i18n="rxMarble"></button></div>
-      <div class="stage"><canvas id="c1" height="300" role="img" data-i18n-aria="s1t"></canvas></div>
-      <p class="legend" id="lg1"></p>
-      <div class="controls"><label><span data-i18n="regroup"></span><output id="g1v"></output><input id="g1" data-step="1" type="range" min="0" max="100" step="1" value="0"></label></div>
-      <div class="btn-row"><button class="btn primary" id="play1" type="button" data-step="1" data-i18n="play1"></button></div>
-      <p class="readout" id="r1" aria-live="polite"></p><p class="hint" data-i18n="s1hint"></p>
-    </div></section>
-
-    <section class="step" id="step2" data-step="2"><div class="step-inner">
-      <p class="step-kicker" data-i18n="s2k"></p><h2 data-i18n="s2t"></h2><p class="explain" data-i18n-html="s2e"></p>
-      <div class="btn-row" role="group"><button class="btn toggle" id="rx2hydrogen" type="button" data-step="2" data-rx="hydrogen" data-i18n="rxHydrogen"></button><button class="btn toggle" id="rx2methane" type="button" data-step="2" data-rx="methane" data-i18n="rxMethane"></button></div>
-      <div class="stage"><canvas id="c2" height="380" role="img" data-i18n-aria="s2t"></canvas></div>
-      <p class="legend"><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="lgBefore"></span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="lgAfter"></span></span></p>
-      <div class="controls coefs" id="coefs"></div>
-      <p class="readout" id="r2" aria-live="polite"></p><p class="hint" data-i18n="s2hint"></p>
-    </div></section>
-
-    <section class="step" id="step3" data-step="3"><div class="step-inner">
-      <p class="step-kicker" data-i18n="s3k"></p><h2 data-i18n="s3t"></h2><p class="explain" data-i18n-html="s3e"></p>
-      <div class="btn-row" role="group"><button class="btn toggle" id="mode3sealed" type="button" data-step="3" data-i18n="sealed"></button><button class="btn toggle" id="mode3open" type="button" data-step="3" data-i18n="open"></button></div>
-      <div class="stage"><canvas id="c3" height="340" role="img" data-i18n-aria="s3t"></canvas></div>
-      <p class="legend"><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="lgSealed"></span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="lgOpen"></span></span></p>
-      <div class="controls"><label><span data-i18n="progress"></span><output id="p3v"></output><input id="p3" data-step="3" type="range" min="0" max="100" step="1" value="0"></label></div>
-      <div class="btn-row"><button class="btn primary" id="run3" type="button" data-step="3" data-i18n="run"></button><button class="btn" id="reset3" type="button" data-step="3" data-i18n="reset"></button></div>
-      <p class="readout" id="r3" aria-live="polite"></p><p class="hint" id="s3hint"></p>
-    </div></section>
-
-    <section class="step" id="step4" data-step="4"><div class="step-inner">
-      <p class="step-kicker" data-i18n="s4k"></p><h2 data-i18n="s4t"></h2><p class="explain" data-i18n-html="s4e"></p>
-      <div class="stage"><canvas id="c4" height="340" role="img" data-i18n-aria="s4t"></canvas></div>
-      <p class="legend"><span class="lg"><span class="sw sw-orange"></span><span data-i18n="lgSolid"></span></span><span class="lg"><span class="sw sw-ghost"></span><span data-i18n="lgLedger"></span></span><span class="lg"><span class="sw sw-o2"></span><span data-i18n="lgOxygen"></span></span></p>
-      <div class="controls"><label><span data-i18n="progress"></span><output id="p4v"></output><input id="p4" data-step="4" type="range" min="0" max="100" step="1" value="0"></label></div>
-      <div class="btn-row"><button class="btn primary" id="run4" type="button" data-step="4" data-i18n="burn"></button><button class="btn" id="reset4" type="button" data-step="4" data-i18n="reset"></button></div>
-      <p class="readout" id="r4" aria-live="polite"></p><p class="readout verdict" id="v4"></p><p class="hint" id="s4hint"></p>
-    </div></section>
-
-    <section class="step" id="step5" data-step="5"><div class="step-inner">
-      <p class="step-kicker" data-i18n="s5k"></p><h2 data-i18n="s5t"></h2>
-      <div class="finale"><p data-i18n-html="s5fin"></p><p class="formula" data-i18n="formula"></p><p data-i18n="boundary"></p>
-        <p class="links-title" data-i18n="linksTitle"></p>
-        <a class="xlink" href="../../../chemistry/matter/molecules-atoms/#step4" data-i18n="lk1"></a>
-        <a class="xlink" href="../../../chemistry/reactions/equation-balancing/#step0" data-i18n="lk2"></a>
-        <a class="xlink" href="../../../chemistry/matter/atomic-structure/#step1" data-i18n="lk3"></a>
-        <a class="xlink" href="../../../chemistry/reactions/combustion-triangle/#step1" data-i18n="lk4"></a>
-      </div>
-    </div></section>
-  </main>
-  <footer class="site-foot" data-i18n="foot"></footer>
-  <script src="app.js"></script>
+<body style="background:#0a0e14;color:#e6edf6;font-family:sans-serif;text-align:center;padding-top:20vh;">
+<p><a style="color:#67d7f9" href="../../../chemistry/reactions/mass-conservation/">质量守恒定律：内容、原因、计算与敞口实验 / Law of Conservation of Mass: Definition, Examples and Math</a></p>
 </body>
 </html>

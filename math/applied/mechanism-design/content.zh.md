@@ -90,7 +90,7 @@ revenue: 卖方收入
 ## 把机制读成一句可迁移规则 {#s3t}
 
 ::: prose s3-2
-先写价值，再看规则如何决定支付；最后问：改变报价会改变赢家、价格还是自己的效用？机制设计不是替参与者选价值，而是设计规则与诱因。合租厨房、公用渔场的规矩怎么定，见<a href="../../../society/cooperation/why-strangers-cooperate/#ch11">《陌生人为什么能合作》第 11 章</a>。几个广告位一起拍卖时规则怎么定，见<a href="../../../economics/markets/how-online-ads-pay-a-page/#ch5">《网站广告是怎么赚钱的》第 5 章</a>。 {#s3e .explain}
+先写价值，再看规则如何决定支付；最后问：改变报价会改变赢家、价格还是自己的效用？机制设计不是替参与者选价值，而是设计规则与诱因。合租厨房、公用渔场的规矩怎么定，见<a href="../../../society/cooperation/why-strangers-cooperate/#ch11">《陌生人为什么能合作》第 11 章</a>。几个广告位一起拍卖时规则怎么定，见<a href="../../../economics/markets/how-online-ads-pay-a-page/#ch5">《网站广告是怎么赚钱的》第 5 章</a>。买卖双方都藏着底线时，为什么没有完美的规则，见<a href="../../../society/work/how-negotiation-works/#ch7">《谈判技巧背后的道理》第 7 章</a>。 {#s3e .explain}
 :::
 
 ::: strings

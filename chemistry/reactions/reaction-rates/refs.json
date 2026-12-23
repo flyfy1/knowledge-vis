@@ -58,15 +58,6 @@
    ]
   },
   {
-   "from": "mass-conservation",
-   "links": [
-    {
-     "from": "step5",
-     "to": "step0"
-    }
-   ]
-  },
-  {
    "from": "which-way-reactions-go",
    "links": [
     {

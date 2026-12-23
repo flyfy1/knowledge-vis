@@ -256,7 +256,7 @@ Look at the reading for one time in five. The average is {=ch5.mean} days, but o
 
 Are there real data? In 2003 Herbsleb and Mockus studied the change records of two software departments in one company. Changes made by people at a single site took 5 and 7 days on average from first edit to last. Changes that needed more than one site took 12.7 and 18 days, about 2.5 times as long in both. Their analysis pointed to one reason: changes across sites involved more people, and the more people, the longer it took. This is a pattern in records, not a randomised experiment, and it is one company more than twenty years ago. But it points the same way as the arithmetic of one more wait per party.
 
-The model treats each team as one person working in order, and that matters a great deal. If every team had two people who could stand in for each other, still 80% busy, the four teams would take {=ch5.two} days on average, not {=ch5.mean}. If jobs varied more in size, waits would be longer. If your job jumps the queue, you gain and others lose. If all jobs were the same size, and each team's queue were mostly other people's work, the waiting would halve ({=ch5.same} days for the same four teams, not {=ch5.mean}). The full theory of queues is planned as a separate essay, Why Lines Are Slow. {.take}
+The model treats each team as one person working in order, and that matters a great deal. If every team had two people who could stand in for each other, still 80% busy, the four teams would take {=ch5.two} days on average, not {=ch5.mean}. If jobs varied more in size, waits would be longer. If your job jumps the queue, you gain and others lose. If all jobs were the same size, and each team's queue were mostly other people's work, the waiting would halve ({=ch5.same} days for the same four teams, not {=ch5.mean}). The full theory of queues is planned as a separate essay, Why Lines Are Slow. How much of a delay should count against one person? For telling luck from ability in a rating, see [[why-performance-ratings-go-wrong#ch4|Why Performance Reviews Go Wrong, chapter 4]]. {.take}
 
 ## How often do projects overrun, and what share of projects fail? {#ch6}
 
@@ -391,7 +391,7 @@ Is there evidence? Some, but none of it tests that sentence directly.
 
 I found no study that decided at random whether to add people. Brooks's sentence is best read as a well-argued warning, not a measured rule. {#lim}
 
-The model assumes that work can be split freely. If what is left must be done by one person from start to finish, adding people does not help even when there is a lot of it. {.take}
+The model assumes that work can be split freely. If what is left must be done by one person from start to finish, adding people does not help even when there is a lot of it. For why everything finishes late when one person juggles several jobs, see [[what-switching-tasks-costs#ch7|Is Multitasking a Myth?, chapter 7]]. {.take}
 
 ## What actually helps? Reference class forecasting and smaller steps {#ch9}
 

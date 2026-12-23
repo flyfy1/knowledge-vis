@@ -8,6 +8,11 @@
    "anchor": "step0"
   },
   {
+   "from": "ch1.limit",
+   "to": "why-performance-ratings-go-wrong",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch2.limit",
    "to": "how-arguments-work",
    "anchor": "ch3"
@@ -51,6 +56,11 @@
    "from": "ch5.limit",
    "to": "why-we-choose-badly",
    "anchor": "ch6"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "why-some-things-go-viral",
+   "anchor": "ch7"
   },
   {
    "from": "ch6.limit",
@@ -180,6 +190,28 @@
     {
      "from": "ch7",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-some-things-go-viral",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch5"
+    },
+    {
+     "from": "ch7",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-performance-ratings-go-wrong",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
     }
    ]
   }

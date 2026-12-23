@@ -18,7 +18,7 @@ const I18N = {
     s1t: "只改一个特征，词义就能换轨",
     nav1: "1 音位对立",
     s1k: "第 1 步 · 音位对立",
-    s1e: "两个词只差一个音、意义却不同，这组词叫<strong>最小对立</strong>（minimal pair）。切换词对，找出哪一个特征变了；下方连线把“声音差异”对应到“意义差异”。",
+    s1e: "两个词只差一个音、意义却不同，这组词叫<strong>最小对立</strong>（minimal pair）。切换词对，找出哪一个特征变了；下方连线把“声音差异”对应到“意义差异”。小时候听过的音，长大后还分得出来吗？见<a href=\"../../change/how-a-home-language-gets-lost/#ch1\">《母语会忘吗》第 1 章</a>。",
     s1hint: "音位不是某一次录音的“声音颗粒”，而是能在这门语言里<strong>区分意义的抽象类别</strong>。/p/ 与 /b/ 的清浊差异，在 pat/bat 中有区分作用。",
     next2: "继续：拆开一个音节 ↓",
     s2t: "音节不是一团声音：它有可见的槽位",
@@ -133,10 +133,11 @@ const I18N = {
     "site.crumb.sub": "语音与音系",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../childhood/learning/how-children-learn-to-talk/\">孩子是怎么学会说话的</a>：<a href=\"../../../childhood/learning/how-children-learn-to-talk/#ch2\">该文第 2 章</a>",
-    "site.bl.2": "<a href=\"../../change/how-languages-change/\">语言为什么会变</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../change/how-languages-change/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.3": "<a href=\"../vowel-space/\">元音的共振峰：美式英语元音 F1、F2 对照表</a>：<a href=\"../vowel-space/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>、<a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.4": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.5": "<a href=\"../../writing/how-chinese-characters-work/\">汉字是怎么造出来、又怎么被认出来的</a>：<a href=\"../../writing/how-chinese-characters-work/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.2": "<a href=\"../../change/how-a-home-language-gets-lost/\">母语会忘吗：孩子为什么慢慢不说家里的语言了</a>：<a href=\"../../change/how-a-home-language-gets-lost/#ch1\">该文第 1 章</a>",
+    "site.bl.3": "<a href=\"../../change/how-languages-change/\">语言为什么会变</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../change/how-languages-change/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.4": "<a href=\"../vowel-space/\">元音的共振峰：美式英语元音 F1、F2 对照表</a>：<a href=\"../vowel-space/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>、<a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.5": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.6": "<a href=\"../../writing/how-chinese-characters-work/\">汉字是怎么造出来、又怎么被认出来的</a>：<a href=\"../../writing/how-chinese-characters-work/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     docTitle: "Speech Sounds & Phonemes · From Mouth to Contrast",
@@ -155,7 +156,7 @@ const I18N = {
     s1t: "Change one feature and meaning changes track",
     nav1: "1 Contrast",
     s1k: "Step 1 · Phonemic Contrast",
-    s1e: "Two words that differ by one sound yet have different meanings form a <strong>minimal pair</strong>. Switch pairs and identify the changing feature; the line below maps a sound difference to a meaning difference.",
+    s1e: "Two words that differ by one sound yet have different meanings form a <strong>minimal pair</strong>. Switch pairs and identify the changing feature; the line below maps a sound difference to a meaning difference. Can you still tell apart sounds you heard only as a small child? See <a href=\"../../change/how-a-home-language-gets-lost/#ch1\">Can You Forget Your Native Language?, chapter 1</a>.",
     s1hint: "A phoneme is not one recording’s “sound particle”; it is an <strong>abstract category that can distinguish meaning</strong> in a language. The voicing contrast /p/–/b/ does that in pat/bat.",
     next2: "Continue: split a syllable ↓",
     s2t: "A syllable is not a blur: it has slots",
@@ -270,10 +271,11 @@ const I18N = {
     "site.crumb.sub": "Phonetics & Phonology",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../childhood/learning/how-children-learn-to-talk/\">How Children Learn to Talk</a>: <a href=\"../../../childhood/learning/how-children-learn-to-talk/#ch2\">its chapter 2</a>",
-    "site.bl.2": "<a href=\"../../change/how-languages-change/\">Why Languages Change</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../../change/how-languages-change/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.3": "<a href=\"../vowel-space/\">Vowel Formants: F1 and F2 Chart for American English Vowels</a>: <a href=\"../vowel-space/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>, <a href=\"#step1\">this page step 1</a>",
-    "site.bl.4": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.5": "<a href=\"../../writing/how-chinese-characters-work/\">How Chinese Characters Are Built and Read</a>: <a href=\"../../writing/how-chinese-characters-work/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.2": "<a href=\"../../change/how-a-home-language-gets-lost/\">Can You Forget Your Native Language? How Families Lose or Keep a Home Language</a>: <a href=\"../../change/how-a-home-language-gets-lost/#ch1\">its chapter 1</a>",
+    "site.bl.3": "<a href=\"../../change/how-languages-change/\">Why Languages Change</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../../change/how-languages-change/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.4": "<a href=\"../vowel-space/\">Vowel Formants: F1 and F2 Chart for American English Vowels</a>: <a href=\"../vowel-space/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>, <a href=\"#step1\">this page step 1</a>",
+    "site.bl.5": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.6": "<a href=\"../../writing/how-chinese-characters-work/\">How Chinese Characters Are Built and Read</a>: <a href=\"../../writing/how-chinese-characters-work/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let lang=localStorage.getItem('knowledge-lang')||'zh';

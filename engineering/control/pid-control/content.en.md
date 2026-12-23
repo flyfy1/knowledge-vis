@@ -63,7 +63,7 @@ s1metrics: Kp={kp} · steady error {error} · overshoot {overshoot}% · settle {
 
 Step 2 · Add the past {#s2k .step-kicker i18n=text}
 
-The integral term adds past error: **u = Kp·e + Ki·∫e dt**. A slope, friction or load can hold the output away from target; I keeps adding that account until the error is paid off. If it records too aggressively, integral windup leaves a backlog after the output crosses the target, so it swings back slowly. {#s2e .explain}
+The integral term adds past error: **u = Kp·e + Ki·∫e dt**. A slope, friction or load can hold the output away from target; I keeps adding that account until the error is paid off. If it records too aggressively, integral windup leaves a backlog after the output crosses the target, so it swings back slowly. A 3D printer usually holds its nozzle temperature with PID too; see [[why-3d-prints-fail#ch2|How 3D Printing Works, and Why Prints Fail, chapter 2]]. {#s2e .explain}
 
 ::: html step2-1
 ki: Integral gain Ki
