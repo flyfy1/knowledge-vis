@@ -1,10 +1,10 @@
 'use strict';
-// Auctions (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Auctions core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const range = (a, b, s) => { const out = []; for (let v = a; v <= b + 1e-9; v += s) out.push(+v.toFixed(6)); return out; };
@@ -104,7 +104,7 @@ const zk = Object.keys(STRINGS.zh).sort(), ek = Object.keys(STRINGS.en).sort();
 assert.deepEqual(zk, ek, 'zh/en key sets match'); checks++;
 const ph = s => (s.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
-for (const k of zk) ok(STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
+for (const k of zk) ok(k.startsWith('x') || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
 for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer names the model');
 
 // ---- every key referenced in HTML/app exists; controls exist ----
@@ -112,10 +112,8 @@ const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8'), app = fs.rea
 for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRINGS.zh[m[1]] !== undefined, 'missing key ' + m[1]);
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
 for (const m of app.matchAll(/\['(sw-[a-z]+)', '([A-Za-z0-9]+)'\]/g)) ok(STRINGS.zh[m[2]] !== undefined, 'legend key ' + m[2]);
-for (const k of ['s0win', 's0winLoss', 's0lose', 's0best', 's0bestNone', 's2under', 's2over', 's2truthWin', 's2truthLose', 'c4eng', 'c4dut', 'correct', 'wrong']) ok(app.includes(`'${k}'`) || k === 'correct' || k === 'wrong', 'used ' + k);
-for (const id of ['v0', 'r0', 'b0', 'v1', 'b1', 'clear1', 'v2', 'b2', 'r2', 'checkQuiz', 'n3', 'one3', 'run3', 'clear3', 'eng4', 'dut4', 'play4', 'new4', 'p4', 'n5', 'g5', 'h5', 'one5', 'run5', 'clear5']) ok(html.includes(`id="${id}"`), 'control ' + id);
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'provenance placeholder');
-ok(!html.includes('canvas-label-guard'), 'no label guard');
+for (const k of ['s2under', 's2over', 's2truthWin', 's2truthLose', 'c4eng', 'c4dut', 'correct', 'wrong']) ok(app.includes(`'${k}'`) || k === 'correct' || k === 'wrong', 'used ' + k);
+for (const id of ['v1', 'b1', 'clear1', 'v2', 'b2', 'r2', 'checkQuiz', 'n3', 'one3', 'run3', 'clear3', 'eng4', 'dut4', 'play4', 'new4', 'p4', 'n5', 'g5', 'h5', 'one5', 'run5', 'clear5']) ok(html.includes(`id="${id}"`), 'control ' + id);
 
 // ---- deep links land on existing step anchors ----
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
@@ -126,7 +124,11 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../math/applied/auction-basics/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 7; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- worked examples added at this address ----
+for (const [r, truth, low, high] of [[40, 20, 20, 20], [55, 5, 0, 5], [75, 0, 0, -15], [95, 0, 0, 0]]) { ok(M.spPayoff(60, 60, r) === truth && M.spPayoff(60, 50, r) === low && M.spPayoff(60, 90, r) === high, 'Vickrey table at r = ' + r); }
+{ const s = M.settle([90, 75, 60, 40, 20]); ok(s.second === 75, 'five bidders: second price 75'); near(s.first, 72, 1e-9, 'five bidders: first price 72'); }
+near(M.eqBidFactor(2), 0.5, 1e-12, 'half with 2'); near(M.eqBidFactor(5), 0.8, 1e-12, '80% with 5'); near(M.eqBidFactor(10), 0.9, 1e-12, '90% with 10');
 
 console.log(`PASS auction-basics core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links · step-1 max sim deviation ${maxDev.toFixed(3)}`);

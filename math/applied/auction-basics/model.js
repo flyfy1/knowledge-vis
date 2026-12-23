@@ -1,5 +1,5 @@
 'use strict';
-// Auction model (Claude Code edition). Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Auction model. Author: Claude Code (claude-opus-5-5), 2026-11-09.
 // Pure functions shared by the page (window.AUCTION_MODEL) and node tests (module.exports).
 // Values and bids are in "yuan" on a 0–100 scale. Ties always go to the rival / the lower index.
 (function (root) {

@@ -666,11 +666,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "auction-basics",
-  "original": "auction-basics",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "binomial-normal",
   "original": "binomial-normal",
   "model": "claude-opus-5-5"

@@ -1022,20 +1022,6 @@
       "originalSourceRevision": "832b461c389b0439895fccb6064fb4dabd9e1e39",
       "previousSourceRevision": "832b461c389b0439895fccb6064fb4dabd9e1e39"
     },
-    "cc-auction-basics": {
-      "developer": "Claude Code",
-      "edition": "claude-code-auction-basics-20261109",
-      "kind": "original",
-      "sourceRevision": "8e5f9286db9edadb54b1ebc5afb859699b5befd7",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《拍卖 · 报价与真话》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Auctions · Bidding and Telling the Truth"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/auction-basics/index.html",
-      "originalSourceRevision": "2e03726da1c7878ba3fc4a6e1914e6df0f8e4309",
-      "previousSourceRevision": "2e03726da1c7878ba3fc4a6e1914e6df0f8e4309"
-    },
     "cc-externalities": {
       "developer": "Claude Code",
       "edition": "claude-code-externalities-20261109",
@@ -5151,6 +5137,20 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (95a55055eef9d8e068707f4bf168f877296f74e6, variants/claude-code/logistic-growth/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which added a comparison of the S-curve and the J-curve, a worked example, a table of phases and questions; self-checked, no independent review yet",
       "path": "biology/ecology/logistic-growth/index.html",
+      "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+    },
+    "auction-basics": {
+      "developer": "Claude Code",
+      "edition": "claude-code-auction-basics-20261223",
+      "kind": "original",
+      "sourceRevision": "e0135caff3c5e4b9c9693358370bbe743ce1b8bb",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；四种拍卖对照表、五人算例、现实例子和问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the table of four auction types, the five-bidder example, the real cases and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (2e03726da1c7878ba3fc4a6e1914e6df0f8e4309, variants/claude-code/auction-basics/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which put second price first, dropped its opening step with a known rival bid, and added a payoff table, a table of the four types, real cases and questions; self-checked, no independent review yet",
+      "path": "math/applied/auction-basics/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
     }
