@@ -1791,7 +1791,7 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "inverse-proportion",
-    title: { zh: "反比例：什么是成反比，公式 y = k/x、图像和例题", en: "Inversely Proportional: Meaning, Formula and Examples" },
+    title: { zh: "反比例函数：什么是成反比，公式 y = k/x、图像和例题", en: "Inversely Proportional: Meaning, Formula and Examples" },
     desc: { zh: "两个量的乘积不变就是成反比例：y = k/x，x 变成 2 倍，y 就变成一半。用一张表和正比例对照，再拖动图像、做两道例题，学会判断什么是反比例，什么不是。", en: "Inversely proportional means the product stays constant: y = k/x, so when x doubles, y halves. Compare it with direct proportion and work through examples." },
     tags: [{ zh: "数学基础", en: "Mathematical Foundations" }],
     category: "math", subtopic: "algebra", stage: "junior", status: "live", path: "math/algebra/inverse-proportion/", created: "2026-10-30",

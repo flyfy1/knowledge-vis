@@ -2,7 +2,7 @@
   "slug": "inverse-proportion",
   "kind": "lesson",
   "title": {
-    "zh": "反比例：什么是成反比，公式 y = k/x、图像和例题",
+    "zh": "反比例函数：什么是成反比，公式 y = k/x、图像和例题",
     "en": "Inversely Proportional: Meaning, Formula and Examples"
   },
   "desc": {
@@ -56,6 +56,6 @@
       "end": ""
     }
   },
-  "version": "20261223a",
+  "version": "20261223b",
   "titleKey": "docTitle"
 }

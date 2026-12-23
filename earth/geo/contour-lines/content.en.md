@@ -243,7 +243,7 @@ Look at the bend and the heights together. In a valley the lines bend towards hi
 
 What do concave and convex slopes look like? {#fq3 .sub tag=h3 i18n=text}
 
-On a **concave** slope the lines are close together near the top and spread out near the bottom, so it starts steep and flattens out. On a **convex** slope it is the other way round, and from the top you may not see the foot. An **escarpment** has crowded lines on one side and widely spaced lines on the other. {#fa3 .explain}
+On a **concave** slope the lines are close together near the top and spread out near the bottom, so it starts steep and flattens out. On a **convex** slope it is the other way round, and from the top you may not see the foot. An **escarpment** is a long steep slope between two gentler areas, so it shows as a band of crowded lines with widely spaced lines on both sides. {#fa3 .explain}
 
 Do neighbouring lines always differ by one interval? {#fq4 .sub tag=h3 i18n=text}
 
