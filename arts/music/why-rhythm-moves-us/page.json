@@ -1,0 +1,34 @@
+{
+  "slug": "why-rhythm-moves-us",
+  "kind": "essay",
+  "created": "2026-12-24",
+  "tags": [
+    { "zh": "节奏", "en": "Rhythm" },
+    { "zh": "节拍与拍号", "en": "Metre and Time Signatures" },
+    { "zh": "切分音", "en": "Syncopation" },
+    { "zh": "音乐心理学", "en": "Music Psychology" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "category": "arts",
+  "subtopic": "music",
+  "stage": "senior",
+  "path": "arts/music/why-rhythm-moves-us/",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224a",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写；外部数字逐条对照来源核对（不少论文只读到摘要，文中或文末注明），模型数字由页面代码算出并有测试钉住；所有声音都由浏览器合成。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6); outside figures were checked against their sources (for many papers only the abstract, as noted in the text or at the end), model numbers come from the page's own code and are pinned by tests, and every sound is synthesised in the browser."
+  },
+  "dynamicKeys": {
+    "ch10.cv": ["ban0", "ban1", "ban2", "ban3"],
+    "ch3.say": ["none", "plain", "two", "three", "slow", "fast"],
+    "ch4.say": ["empty", "none", "some", "lots"],
+    "ch5.say": ["poly", "nest", "share", "same"],
+    "ch6.say": ["even", "floor", "tight", "wide"],
+    "ch7.say": ["cal", "wait", "done", "flash", "loose"],
+    "ch7x.say": ["same", "lag", "learn", "wobble", "drift", "slip"],
+    "ch8.say": ["wait", "mid", "low", "high", "tie", "flat"],
+    "ch10.say": ["ban", "teen", "rupak", "paid", "ruch", "kop", "ewe", "jembe"]
+  }
+}

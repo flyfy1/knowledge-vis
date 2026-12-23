@@ -1,0 +1,136 @@
+{
+  "slug": "why-rhythm-moves-us",
+  "path": "arts/music/why-rhythm-moves-us/",
+  "category": "arts",
+  "subtopic": "music",
+  "stage": "senior",
+  "title": {
+    "zh": "节奏和节拍有什么区别：为什么听了想动",
+    "en": "Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move"
+  },
+  "desc": {
+    "zh": "节拍是你心里均匀的脉搏，节奏是声音实际落下的位置，两者错开一点，人就想动。从一下一下的拍子讲到拍号、切分、复节奏和摇摆，再看跟拍误差、想动的实验、会打拍子的动物和各地的数拍法。八个可以听、也可以静音看的模型。",
+    "en": "The beat is the even pulse you feel; the rhythm is where sounds fall. Hear time signatures, syncopation, polyrhythm and swing, and why music moves us."
+  },
+  "tags": [
+    { "zh": "节奏", "en": "Rhythm" },
+    { "zh": "节拍与拍号", "en": "Metre and Time Signatures" },
+    { "zh": "切分音", "en": "Syncopation" },
+    { "zh": "音乐心理学", "en": "Music Psychology" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "rhythm-beat-metre",
+      "anchor": "#ch3",
+      "title": { "zh": "节奏、节拍与拍号", "en": "Rhythm, beat, metre and time signatures" },
+      "desc": {
+        "zh": "节奏是声音落下的时刻，节拍是听的人心里均匀的脉搏；拍子编组成小节，再切成两份或三份，拍号写的就是这两件事。",
+        "en": "Rhythm is when sounds fall; the beat is the even pulse a listener feels. Beats are grouped into bars and split in two or three, and a time signature writes down both choices."
+      },
+      "aliases": {
+        "zh": ["节奏和节拍的区别", "拍号", "3/4 和 6/8 的区别", "复拍子", "强拍弱拍"],
+        "en": ["difference between rhythm and beat", "time signature", "3/4 vs 6/8", "compound metre", "musical meter", "tempo and bpm"]
+      },
+      "relatedPages": ["why-notes-sound-good-together"]
+    },
+    {
+      "id": "syncopation-groove",
+      "anchor": "#ch4",
+      "title": { "zh": "切分音与想动的感觉", "en": "Syncopation and groove" },
+      "desc": {
+        "zh": "重拍空着、声音抢在前面，就是切分；多项实验里，切分中等的节奏最让人想动，太少太多都差一些。",
+        "en": "A strong place is left empty while a sound lands just before it; in several experiments medium syncopation makes people want to move more than very little or very much."
+      },
+      "aliases": {
+        "zh": ["切分音", "切分节奏", "律动", "为什么听音乐想动"],
+        "en": ["syncopation", "groove", "syncopated rhythm", "why music makes us move", "inverted U groove"]
+      },
+      "relatedPages": ["how-habits-form"]
+    },
+    {
+      "id": "polyrhythm-lcm",
+      "anchor": "#ch5",
+      "title": { "zh": "复节奏", "en": "Polyrhythm" },
+      "desc": {
+        "zh": "两层均匀的脉搏叠在一起：共同的格子数是最小公倍数，碰头的次数是最大公约数。",
+        "en": "Two even pulses laid over each other: the shared grid is their least common multiple, and they meet as often as their greatest common divisor."
+      },
+      "aliases": {
+        "zh": ["复节奏", "三对二", "四对三"],
+        "en": ["polyrhythm", "three against two", "4 against 3", "cross-rhythm"]
+      },
+      "relatedPages": ["number-combinatorics", "why-notes-sound-good-together"]
+    },
+    {
+      "id": "swing-microtiming",
+      "anchor": "#ch6",
+      "title": { "zh": "摇摆比与微小时间差", "en": "Swing ratio and microtiming" },
+      "desc": {
+        "zh": "一拍切成一长一短；比例随速度变化，慢时可接近 3.5:1，快时接近 1:1。",
+        "en": "A beat cut into long and short; the ratio changes with tempo, from almost 3.5:1 when slow to 1:1 when fast."
+      },
+      "aliases": {
+        "zh": ["摇摆节奏", "摇摆比", "量化对齐"],
+        "en": ["swing ratio", "swung eighth notes", "microtiming", "quantized drums"]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "sensorimotor-synchronisation",
+      "anchor": "#ch7",
+      "title": { "zh": "跟拍子：预测与误差修正", "en": "Tapping in time: prediction and error correction" },
+      "desc": {
+        "zh": "人跟拍时提前动手，平均早几十毫秒；每一下都修正上一次的偏差，只改位置不改长短就会一直落后。",
+        "en": "People tap ahead of the click, tens of milliseconds early on average, and correct each error; correcting position without correcting the beat length leaves a constant lag."
+      },
+      "aliases": {
+        "zh": ["跟拍子", "负平均异步", "节奏感"],
+        "en": ["sensorimotor synchronization", "negative mean asynchrony", "tapping to a beat", "keeping time"]
+      },
+      "relatedPages": ["resonance"]
+    },
+    {
+      "id": "metre-across-cultures",
+      "anchor": "#ch10",
+      "title": { "zh": "各地怎么数拍子", "en": "How traditions count beats" },
+      "desc": {
+        "zh": "戏曲的板眼与锣鼓经、印度的 tāla、保加利亚长短不等的拍子、埃维人的铃声和马里的金贝鼓。",
+        "en": "Ban, yan and luogu jing in Chinese opera, Indian tāla, Bulgarian beats of two lengths, the Ewe bell and the jembe of Mali."
+      },
+      "aliases": {
+        "zh": ["板眼", "锣鼓经", "塔拉", "奇数拍", "一板三眼"],
+        "en": ["tala", "teental", "aksak", "odd time signatures", "African bell pattern", "luogu jing"]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "rhythm-frontier",
+      "anchor": "#ch11",
+      "title": { "zh": "节奏的前沿，和怎么给一首歌数拍子", "en": "Open questions about rhythm, and how to count a song" },
+      "desc": {
+        "zh": "脑子里的拍子从何而来、为什么有人更准、节奏能不能帮病人；以及给歌找拍子的四步。",
+        "en": "Where the beat in the brain comes from, why some people are more accurate, whether rhythm can help patients, and four steps for counting a song."
+      },
+      "aliases": {
+        "zh": ["怎么数拍子", "节奏基因"],
+        "en": ["how to count beats in a song", "how to find the beat"]
+      },
+      "relatedPages": []
+    }
+  ],
+  "edges": [
+    "rhythm-beat-metre>syncopation-groove:foundation",
+    "rhythm-beat-metre>polyrhythm-lcm:foundation",
+    "euclidean-algorithm>polyrhythm-lcm:foundation",
+    "simple-ratios-shared-harmonics>polyrhythm-lcm:connection",
+    "rhythm-beat-metre>swing-microtiming:foundation",
+    "rhythm-beat-metre>sensorimotor-synchronisation:foundation",
+    "resonance>sensorimotor-synchronisation:connection",
+    "sensorimotor-synchronisation>syncopation-groove:connection",
+    "rhythm-beat-metre>metre-across-cultures:foundation",
+    "consonance-culture>metre-across-cultures:connection",
+    "syncopation-groove>rhythm-frontier:application",
+    "sensorimotor-synchronisation>rhythm-frontier:application"
+  ]
+}

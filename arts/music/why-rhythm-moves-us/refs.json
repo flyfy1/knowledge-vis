@@ -1,0 +1,84 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-rhythm-moves-us",
+ "refs": [
+  {
+   "from": "ch1.p2",
+   "to": "fourier",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "number-combinatorics",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch5.p6",
+   "to": "sound-waves",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch5.p6",
+   "to": "why-notes-sound-good-together",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "how-noise-cancelling-works",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch7.p8",
+   "to": "resonance",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "how-the-brain-divides-its-work",
+   "anchor": "ch11"
+  },
+  {
+   "from": "ch8.p6",
+   "to": "how-habits-form",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "how-to-read-a-medical-study",
+   "anchor": null
+  },
+  {
+   "from": "ch10.p9",
+   "to": "why-notes-sound-good-together",
+   "anchor": "ch9"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "why-notes-sound-good-together",
+  "how-habits-form",
+  "number-combinatorics",
+  "resonance"
+ ],
+ "bindings": [
+  "ch2.b120",
+  "ch2.t550",
+  "ch4.d",
+  "ch4.dEvery",
+  "ch5.n32",
+  "ch5.l43",
+  "ch5.n43",
+  "ch5.l54",
+  "ch5.n54",
+  "ch6.l120",
+  "ch6.s120",
+  "ch6.r200",
+  "ch6.r300",
+  "ch7.nma",
+  "ch7.lag",
+  "ch7.lose",
+  "ch8.r2",
+  "ch8.sty",
+  "ch10.ewe"
+ ]
+}
