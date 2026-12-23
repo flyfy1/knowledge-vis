@@ -1,0 +1,76 @@
+{
+  "slug": "how-prices-are-chosen",
+  "path": "economics/markets/how-prices-are-chosen/",
+  "category": "economics",
+  "subtopic": "markets",
+  "stage": "senior",
+  "title": { "zh": "商家是怎么定价的：分档、捆绑、浮动价和 9.9 元", "en": "How Do Companies Set Prices? Dynamic Pricing, Versions, Bundles and $9.99" },
+  "desc": {
+    "zh": "同一件东西，为什么是这个价，为什么你和别人付的不一样？分三档、打包卖、机票浮动价、9.9 元、自动续费和个人定价，各有多少证据，附五个可以动手的模型。",
+    "en": "How do companies set prices? What tests show about three-tier plans, bundles, plane tickets, $9.99, free trials and personal prices, with five models to try."
+  },
+  "tags": [
+    { "zh": "定价", "en": "Pricing" },
+    { "zh": "消费", "en": "Shopping" },
+    { "zh": "市场", "en": "Markets" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "willingness-to-pay-distribution",
+      "anchor": "#ch1",
+      "title": { "zh": "支付意愿：每个人心里的最高价", "en": "Willingness to pay" },
+      "desc": { "zh": "每个人肯付的最高价不同；只标一个价，总有人省下钱，也有人走开。问出来的数通常偏高。", "en": "Each person's highest price differs; with one price some keep money and others walk away. Stated figures usually run high." },
+      "aliases": { "zh": ["支付意愿", "愿意付多少钱", "心理价位"], "en": ["willingness to pay", "WTP", "how to find out what customers will pay"] },
+      "relatedPages": ["supply-demand", "why-a-few-firms-win"]
+    },
+    {
+      "id": "product-versioning-menu",
+      "anchor": "#ch3",
+      "title": { "zh": "分档卖：基础版、标准版、专业版", "en": "Versioning: basic, standard and pro" },
+      "desc": { "zh": "卖家看不出谁肯多付，就让人自己挑版本；贵的版本必须让出一点好处，便宜的有时会故意做差。", "en": "Sellers let buyers sort themselves by version; the dear one must leave a gain, and the cheap one is sometimes made worse on purpose." },
+      "aliases": { "zh": ["产品分档定价", "三档套餐", "损坏的商品"], "en": ["product versioning", "three-tier pricing", "good better best pricing", "damaged goods pricing"] },
+      "relatedPages": ["when-buyers-cant-see-quality", "why-a-few-firms-win"]
+    },
+    {
+      "id": "bundling-taste-correlation",
+      "anchor": "#ch5",
+      "title": { "zh": "打包为什么能多赚", "en": "Why bundling can earn more" },
+      "desc": { "zh": "口味不同的人对两件东西的总出价更接近，一个包价就能卖给更多人；成本高时会反过来。", "en": "People with different tastes have closer totals, so one bundle price reaches more of them; with high costs it reverses." },
+      "aliases": { "zh": ["打包定价", "套餐为什么便宜"], "en": ["bundle pricing", "why do companies bundle products", "mixed bundling"] },
+      "relatedPages": ["why-a-few-firms-win"]
+    },
+    {
+      "id": "revenue-management-seats",
+      "anchor": "#ch7",
+      "title": { "zh": "浮动价与最后几个座位", "en": "Dynamic pricing and the last seats" },
+      "desc": { "zh": "好的标价等于顾客的平均出价加上留住座位的价值；单为应付运气，浮动价只比一个好价格多收几个百分点。", "en": "A good price is the average customer's maximum plus the worth of keeping the seat; against luck alone, moving prices add only a few percent." },
+      "aliases": { "zh": ["动态定价", "机票为什么一天一个价", "收益管理", "酒店浮动价"], "en": ["dynamic pricing", "revenue management", "yield management", "why do airline prices change", "why are plane tickets so expensive"] },
+      "relatedPages": ["poisson-process", "expected-value"]
+    },
+    {
+      "id": "just-below-pricing",
+      "anchor": "#ch8",
+      "title": { "zh": "9.99 元：第一个数字的重量", "en": "Charm pricing: the weight of the first digit" },
+      "desc": { "zh": "大型销售数据里，越过整数的那一分钱格外重；汇总所有实验，平均效果却很小。", "en": "In large sales data the cent that crosses a whole number weighs heavily; pooled over all experiments the average effect is small." },
+      "aliases": { "zh": ["尾数定价", "9.9 元定价", "左位数效应"], "en": ["charm pricing", "psychological pricing", "left-digit bias", "why do prices end in 99"] },
+      "relatedPages": ["why-we-choose-badly"]
+    },
+    {
+      "id": "subscription-inertia",
+      "anchor": "#ch9",
+      "title": { "zh": "自动续费与难取消", "en": "Auto-renewal and hard-to-cancel subscriptions" },
+      "desc": { "zh": "订阅的一部分收入来自忘了取消的人；但也有很多人预先防着，自动续费的合同会少来不少人。", "en": "Part of subscription income comes from people who forgot to cancel; many others see it coming and never sign up." },
+      "aliases": { "zh": ["自动续费", "免费试用陷阱", "取消订阅"], "en": ["subscription trap", "auto-renewal", "free trial", "click to cancel rule", "dark patterns"] },
+      "relatedPages": ["why-we-choose-badly"]
+    },
+    {
+      "id": "pricing-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "个人定价：量到了什么（2026）", "en": "Personalized pricing: what has been measured (2026)" },
+      "desc": { "zh": "技术上做得到，公开量到的很少，而且多是旧数据；价格不同不等于因人而异。规则正在变。", "en": "It can be done, but little has been measured in public and much of it is old; different prices need not mean personal ones. Rules are changing." },
+      "aliases": { "zh": ["个性化定价", "千人千价"], "en": ["personalized pricing", "surveillance pricing", "do websites show different prices to different people"] },
+      "relatedPages": ["when-buyers-cant-see-quality", "how-we-know-what-causes-what"]
+    }
+  ]
+}

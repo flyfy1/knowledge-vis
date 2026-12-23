@@ -1,0 +1,23 @@
+<figure class="lab" id="lab5">
+  <h3 data-i18n="ch5.model.title"></h3>
+  <p class="how" data-i18n="ch5.model.how"></p>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch5.ctl.r"></span><input type="range" id="c5R" min="-1" max="1" step="0.1" value="0"><output id="c5Ro" for="c5R"></output></label>
+    <label class="rng"><span data-i18n="ch5.ctl.c"></span><input type="range" id="c5C" min="0" max="8" step="0.5" value="0"><output id="c5Co" for="c5C"></output></label>
+    <div class="seg" role="radiogroup" aria-labelledby="c5ViewL"><span class="lbl" id="c5ViewL" data-i18n="ch5.view.lbl"></span>
+      <label><input type="radio" name="c5view" value="sep"><span data-i18n="ch5.view.sep"></span></label>
+      <label><input type="radio" name="c5view" value="bun" checked><span data-i18n="ch5.view.bun"></span></label>
+      <label><input type="radio" name="c5view" value="mix"><span data-i18n="ch5.view.mix"></span></label>
+    </div>
+  </div>
+  <canvas class="cv" id="c5Cv" role="img" data-i18n-aria="ch5.cv.aria"></canvas>
+  <p class="legend"><span><i class="sq" style="background:var(--gold)"></i><span data-i18n="ch5.leg.both"></span></span><span><i class="sq" style="background:var(--cyan)"></i><span data-i18n="ch5.leg.one"></span></span><span><i class="sq" style="background:var(--dimfill)"></i><span data-i18n="ch5.leg.none"></span></span></p>
+  <div class="read">
+    <div><span data-i18n="ch5.read.sep"></span><b id="c5Sep" class="c"></b></div>
+    <div><span data-i18n="ch5.read.bun"></span><b id="c5Bun" class="g"></b></div>
+    <div><span data-i18n="ch5.read.mix"></span><b id="c5Mix" class="n"></b></div>
+    <div><span data-i18n="ch5.read.price"></span><b id="c5Pr" class=""></b></div>
+  </div>
+  <p class="say" id="c5Say" aria-live="polite"></p>
+  <p class="how" data-i18n="ch5.fixed"></p>
+</figure>

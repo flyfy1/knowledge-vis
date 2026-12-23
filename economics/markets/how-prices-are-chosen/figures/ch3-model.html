@@ -1,0 +1,24 @@
+<figure class="lab" id="lab3">
+  <h3 data-i18n="ch3.model.title"></h3>
+  <p class="how" data-i18n="ch3.model.how"></p>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch3.ctl.p0"></span><input type="range" id="c3P0" min="1" max="60" step="1" value="10"><output id="c3P0o" for="c3P0"></output></label>
+    <label class="rng"><span data-i18n="ch3.ctl.p1"></span><input type="range" id="c3P1" min="1" max="60" step="1" value="24"><output id="c3P1o" for="c3P1"></output></label>
+    <label class="rng"><span data-i18n="ch3.ctl.p2"></span><input type="range" id="c3P2" min="1" max="60" step="1" value="60"><output id="c3P2o" for="c3P2"></output></label>
+    <label class="rng"><span data-i18n="ch3.ctl.worse"></span><input type="range" id="c3W" min="0" max="10" step="1" value="0"><output id="c3Wo" for="c3W"></output></label>
+    <label class="rng"><span data-i18n="ch3.ctl.fee"></span><input type="range" id="c3F" min="0" max="500" step="10" value="0"><output id="c3Fo" for="c3F"></output></label>
+    <div class="seg" role="radiogroup" aria-labelledby="c3TasteL"><span class="lbl" id="c3TasteL" data-i18n="ch3.taste.lbl"></span>
+      <label><input type="radio" name="c3taste" value="mixed" checked><span data-i18n="ch3.taste.mixed"></span></label>
+      <label><input type="radio" name="c3taste" value="scaled"><span data-i18n="ch3.taste.scaled"></span></label>
+    </div>
+  </div>
+  <div class="rows" id="c3Rows"></div>
+  <div class="read">
+    <div><span data-i18n="ch3.read.income"></span><b id="c3Inc" class="g"></b></div>
+    <div><span data-i18n="ch3.read.one"></span><b id="c3B1" class="c"></b></div>
+    <div><span data-i18n="ch3.read.two"></span><b id="c3B2" class="v"></b></div>
+    <div><span data-i18n="ch3.read.three"></span><b id="c3B3" class="n"></b></div>
+  </div>
+  <p class="say" id="c3Say" aria-live="polite"></p>
+  <p class="how" data-i18n="ch3.fixed"></p>
+</figure>

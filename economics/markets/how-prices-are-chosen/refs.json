@@ -1,0 +1,140 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-prices-are-chosen",
+ "refs": [
+  {
+   "from": "ch2.p3",
+   "to": "who-pays-a-tariff",
+   "anchor": "elasticity"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "supply-demand",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "why-a-few-firms-win",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p7",
+   "to": "when-buyers-cant-see-quality",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch4.p6",
+   "to": "why-we-choose-badly",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "why-a-few-firms-win",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "poisson-process",
+   "anchor": null
+  },
+  {
+   "from": "ch7.p3",
+   "to": "expected-value",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch9.p1",
+   "to": "why-we-choose-badly",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch9.p1",
+   "to": "why-we-choose-badly",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch10.p4",
+   "to": "why-a-few-firms-win",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch10.p4",
+   "to": "when-buyers-cant-see-quality",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch11.p5",
+   "to": "bandit-arms",
+   "anchor": null
+  },
+  {
+   "from": "ch11.p5",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch2"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "supply-demand",
+  "why-a-few-firms-win",
+  "when-buyers-cant-see-quality",
+  "poisson-process",
+  "expected-value",
+  "why-we-choose-badly",
+  "how-we-know-what-causes-what"
+ ],
+ "bindings": [
+  "ch1.p",
+  "ch1.n",
+  "ch1.best",
+  "ch1.near",
+  "ch1.s0",
+  "ch1.s1",
+  "ch1.s2",
+  "ch2.lost",
+  "ch2.m",
+  "ch3.naive",
+  "ch3.best",
+  "ch3.one",
+  "ch3.worse",
+  "ch3.f1",
+  "ch3.f2",
+  "ch3.s1",
+  "ch3.s2",
+  "ch3.s3",
+  "ch3.c1",
+  "ch3.c2",
+  "ch5.sep",
+  "ch5.bun",
+  "ch5.s0",
+  "ch5.b0",
+  "ch5.b1",
+  "ch5.sc",
+  "ch5.bc",
+  "ch7.dyn",
+  "ch7.fix",
+  "ch7.fp",
+  "ch7.gain",
+  "ch7.g0",
+  "ch7.g1",
+  "ch7.a20",
+  "ch7.b20",
+  "ch8.g",
+  "ch8.cent",
+  "ch8.best",
+  "ch8.plain",
+  "ch11.w200",
+  "ch11.w1000",
+  "ch11.need"
+ ]
+}
