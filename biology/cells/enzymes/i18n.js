@@ -6,7 +6,7 @@ const STR={
     tagline: "酶用一个形状合适的“口袋”把底物拉到一起，让反应在体温下就能飞快进行：从锁钥配合，到饱和、温度、pH 和抑制剂。",
     s0t: "酶只认形状合适的底物",
     nav0: "0 锁钥配合",
-    s0e: "这一步要回答：酶怎样“挑选”它要催化的反应？酶是一种蛋白质，表面有一个形状固定的<strong>活性中心</strong>（口袋）。只有形状吻合的分子（<strong>底物</strong>）才能嵌进去，在口袋里被转化成<strong>产物</strong>并释放，酶本身不变，可以立即再用。这叫锁钥模型（本页做了简化）。图中三个灰色的是酶，凹口是活性中心；漂浮的小图形是底物。点播放：底物随机运动，碰到空闲的酶并且形状合适就被转化。在接触的每个时间步里，形状吻合的底物结合的相对几率为 100%，形状接近的为 15%，形状不合的为 0（接触期间可以多次尝试，所以实测速率之比不一定正好等于几率之比）。",
+    s0e: "这一步要回答：酶怎样“挑选”它要催化的反应？酶几乎都是蛋白质（少数是 RNA），表面有一个形状固定的<strong>活性中心</strong>（口袋）。只有形状吻合的分子（<strong>底物</strong>）才能嵌进去，在口袋里被转化成<strong>产物</strong>并释放，酶本身不变，可以立即再用。这叫锁钥模型（本页做了简化）。图中三个灰色的是酶，凹口是活性中心；漂浮的小图形是底物。点播放：底物随机运动，碰到空闲的酶并且形状合适就被转化。在接触的每个时间步里，形状吻合的底物结合的相对几率为 100%，形状接近的为 15%，形状不合的为 0（接触期间可以多次尝试，所以实测速率之比不一定正好等于几率之比）。",
     s0o: "依次选三种底物，各点播放运行一段时间再对比读数里的“产物数”和“速率”：形状吻合的产物最多，形状不合的为零；每次切换底物会清空计数以便公平比较。",
     sMatch: "底物：形状吻合（三角形）",
     sNear: "底物：形状接近（梯形）",
@@ -27,7 +27,7 @@ const STR={
     r1: "[S] = {s} mM，Kₘ = {km} mM，Vmax = {vmax}：v = {v}（是 Vmax 的 {pct}%）；约 {occ}/10 的酶被底物占据。",
     s2t: "温度：先加快，再因变性而崩溃",
     nav2: "2 温度",
-    s2e: "这一步要回答：为什么酶在体温附近最活跃，太热就失效？温度升高，分子碰撞更剧烈，反应本身加快（温度每升高 10 °C 约快 2 倍，见活化能页）；但酶是蛋白质，温度过高会<strong>变性</strong>（立体结构被破坏，活性中心变形，不可逆）。两条曲线乘在一起：灰色虚线是“只考虑加快”，青色是仍保持折叠状态的酶比例（我们取一半变性发生在 50 °C），橙色是它们的乘积——活性曲线，峰值处是<strong>最适温度</strong>。",
+    s2e: "这一步要回答：为什么升温先让酶变快，太热又让它失效？温度升高，分子碰撞更剧烈，反应本身加快（温度每升高 10 °C，速率约为原来的 2 倍，见活化能页）；但酶是蛋白质，温度过高会<strong>变性</strong>（立体结构被破坏，活性中心变形，通常不可逆）。两条曲线乘在一起：灰色虚线是“只考虑加快”，青色是仍保持折叠状态的酶比例（我们取一半变性发生在 50 °C），橙色是它们的乘积——活性曲线，峰值处是<strong>最适温度</strong>。本页的峰值约在 46 °C，是由“50 °C 时一半变性”这个假设算出来的。真实的酶各不相同，而且测的时间越长，高温下变性的酶越多，测出的最适温度就越低。",
     s2o: "把温度从 0 拉到 80 °C：活性先上升、过了最适温度后突然下降；对照读数里的最适温度；注意在 37 °C 与 45 °C 之间，活性随温度怎样变化。",
     lT: "温度 T（°C）",
     r2: "T = {t} °C：加快因子 {rate}（相对 37 °C），保持折叠的比例 {fold}%，活性 {act}（相对最大值 {pct}%）；最适温度约 {topt} °C。",
@@ -75,7 +75,7 @@ const STR={
     lk0: "活化能页：催化剂降低能垒，酶是生物版的催化剂",
     lk1: "反应速率页：从粒子碰撞角度看催化剂和浓度",
     lk2: "酸碱平衡页：pH 改变基团的电离状态",
-    qwhy: "酶几乎全被占满，速率已接近 Vmax，再加底物也没有多余的酶可用（第 1 步：[S] 拉到最大后继续加）。",
+    qwhy: "酶几乎全被占满，速率已接近 Vmax，再加底物也没有多余的酶可用（第 1 步取 Kₘ = 1：[S] 从 5 加倍到 10，速率只从 Vmax 的 83% 升到 91%）。",
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "生物",
@@ -93,7 +93,7 @@ const STR={
     tagline: "An enzyme pulls substrates together in a pocket of the right shape so reactions run fast at body temperature: from lock-and-key fit to saturation, temperature, pH and inhibitors.",
     s0t: "An enzyme accepts only a substrate of the right shape",
     nav0: "0 Lock and key",
-    s0e: "This step answers: how does an enzyme \"choose\" which reaction to catalyse? An enzyme is a protein with a fixed-shape pocket, the <strong>active site</strong>. Only a molecule of matching shape (the <strong>substrate</strong>) fits in, is turned into a <strong>product</strong> inside the pocket and released, and the enzyme is unchanged and can be used again at once. This is the lock-and-key model (simplified here). The three grey shapes are enzymes and the notch is the active site; the floating shapes are substrates. Press play: substrates move at random, and one that meets a free enzyme and has the right shape is converted. During contact, in every time step the relative chance of binding is 100% for a matching substrate, 15% for a similar one and 0 for a wrong shape (several tries are possible during one contact, so the measured rate ratio need not equal the chance ratio).",
+    s0e: "This step answers: how does an enzyme \"choose\" which reaction to catalyse? Nearly all enzymes are proteins (a few are RNA), and each has a fixed-shape pocket, the <strong>active site</strong>. Only a molecule of matching shape (the <strong>substrate</strong>) fits in, is turned into a <strong>product</strong> inside the pocket and released, and the enzyme is unchanged and can be used again at once. This is the lock-and-key model (simplified here). The three grey shapes are enzymes and the notch is the active site; the floating shapes are substrates. Press play: substrates move at random, and one that meets a free enzyme and has the right shape is converted. During contact, in every time step the relative chance of binding is 100% for a matching substrate, 15% for a similar one and 0 for a wrong shape (several tries are possible during one contact, so the measured rate ratio need not equal the chance ratio).",
     s0o: "Pick each of the three substrates in turn, play for a while, and compare \"products\" and \"rate\" in the readout: the matching shape gives the most products and the wrong shape none; switching substrate clears the count so the comparison is fair.",
     sMatch: "Substrate: matching shape (triangle)",
     sNear: "Substrate: similar shape (trapezoid)",
@@ -114,7 +114,7 @@ const STR={
     r1: "[S] = {s} mM, Kₘ = {km} mM, Vmax = {vmax}: v = {v} ({pct}% of Vmax); about {occ}/10 of the enzymes are occupied.",
     s2t: "Temperature: faster at first, then a collapse from denaturation",
     nav2: "2 Temperature",
-    s2e: "This step answers: why are enzymes most active near body temperature and useless when too hot? Warming makes molecules collide harder, so the reaction itself speeds up (about 2× per 10 °C, see the activation-energy lesson); but an enzyme is a protein, and at high temperature it <strong>denatures</strong> (its three-dimensional structure is destroyed, the active site is deformed, irreversibly). The two curves are multiplied: the grey dashed line is \"speed-up only\", the cyan line is the fraction of enzyme still folded (half denatured at 50 °C here), and the orange line is their product, the activity curve, whose peak is the <strong>optimum temperature</strong>.",
+    s2e: "This step answers: why does warming first speed an enzyme up and then stop it? Warming makes molecules collide harder, so the reaction itself speeds up (about 2× per 10 °C, see the activation-energy lesson); but an enzyme is a protein, and at high temperature it <strong>denatures</strong> (its three-dimensional structure is destroyed, the active site is deformed, usually for good). The two curves are multiplied: the grey dashed line is \"speed-up only\", the cyan line is the fraction of enzyme still folded (half denatured at 50 °C here), and the orange line is their product, the activity curve, whose peak is the <strong>optimum temperature</strong>. Here it falls at about 46 °C, which follows from the assumed 50 °C midpoint. Real enzymes differ, and a longer test gives a lower optimum, because more of the enzyme denatures while you measure.",
     s2o: "Drag the temperature from 0 to 80 °C: activity rises, then falls abruptly past the optimum; compare with the optimum in the readout; between 37 °C and 45 °C notice how activity changes with temperature.",
     lT: "Temperature T (°C)",
     r2: "T = {t} °C: speed-up factor {rate} (relative to 37 °C), folded fraction {fold}%, activity {act} ({pct}% of the maximum); optimum temperature about {topt} °C.",
@@ -162,7 +162,7 @@ const STR={
     lk0: "Activation energy: a catalyst lowers the barrier, and an enzyme is the biological catalyst",
     lk1: "Reaction rates: catalysts and concentration seen as particle collisions",
     lk2: "Acid–base equilibrium: pH changes the ionisation of groups",
-    qwhy: "Nearly all enzymes are already occupied, so the rate is close to Vmax and extra substrate has no free enzyme to use (step 1: keep raising [S] at the maximum).",
+    qwhy: "Nearly all enzymes are already occupied, so the rate is close to Vmax and extra substrate has no free enzyme to use (step 1 with Kₘ = 1: doubling [S] from 5 to 10 only takes the rate from 83% to 91% of Vmax).",
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Biology",
@@ -193,6 +193,6 @@ function applyLang(l){
   document.querySelectorAll('[data-i18n-html]').forEach(function(e){e.innerHTML=t(e.dataset.i18nHtml)});
   document.querySelectorAll('[data-i18n-aria]').forEach(function(e){e.setAttribute('aria-label',t(e.dataset.i18nAria))});
   document.querySelectorAll('#langToggle button').forEach(function(b){const on=b.dataset.lang===LANG;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on?'true':'false')});
-  document.title=t('pageTitle');
+  document.title=t('docTitle');
 }
 if(typeof module!=='undefined')module.exports={STR:STR};

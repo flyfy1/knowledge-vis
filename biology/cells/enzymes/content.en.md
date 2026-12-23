@@ -17,7 +17,7 @@ nav0: 0 Lock and key
 ::: html step0-1
 :::
 
-This step answers: how does an enzyme "choose" which reaction to catalyse? An enzyme is a protein with a fixed-shape pocket, the **active site**. Only a molecule of matching shape (the **substrate**) fits in, is turned into a **product** inside the pocket and released, and the enzyme is unchanged and can be used again at once. This is the lock-and-key model (simplified here). The three grey shapes are enzymes and the notch is the active site; the floating shapes are substrates. Press play: substrates move at random, and one that meets a free enzyme and has the right shape is converted. During contact, in every time step the relative chance of binding is 100% for a matching substrate, 15% for a similar one and 0 for a wrong shape (several tries are possible during one contact, so the measured rate ratio need not equal the chance ratio). {#s0e .explain}
+This step answers: how does an enzyme "choose" which reaction to catalyse? Nearly all enzymes are proteins (a few are RNA), and each has a fixed-shape pocket, the **active site**. Only a molecule of matching shape (the **substrate**) fits in, is turned into a **product** inside the pocket and released, and the enzyme is unchanged and can be used again at once. This is the lock-and-key model (simplified here). The three grey shapes are enzymes and the notch is the active site; the floating shapes are substrates. Press play: substrates move at random, and one that meets a free enzyme and has the right shape is converted. During contact, in every time step the relative chance of binding is 100% for a matching substrate, 15% for a similar one and 0 for a wrong shape (several tries are possible during one contact, so the measured rate ratio need not equal the chance ratio). {#s0e .explain}
 
 ::: html step0-2
 s0o: Pick each of the three substrates in turn, play for a while, and compare "products" and "rate" in the readout: the matching shape gives the most products and the wrong shape none; switching substrate clears the count so the comparison is fair.
@@ -66,7 +66,7 @@ nav2: 2 Temperature
 ::: html step2-1
 :::
 
-This step answers: why are enzymes most active near body temperature and useless when too hot? Warming makes molecules collide harder, so the reaction itself speeds up (about 2× per 10 °C, see the activation-energy lesson); but an enzyme is a protein, and at high temperature it **denatures** (its three-dimensional structure is destroyed, the active site is deformed, irreversibly). The two curves are multiplied: the grey dashed line is "speed-up only", the cyan line is the fraction of enzyme still folded (half denatured at 50 °C here), and the orange line is their product, the activity curve, whose peak is the **optimum temperature**. {#s2e .explain}
+This step answers: why does warming first speed an enzyme up and then stop it? Warming makes molecules collide harder, so the reaction itself speeds up (about 2× per 10 °C, see the activation-energy lesson); but an enzyme is a protein, and at high temperature it **denatures** (its three-dimensional structure is destroyed, the active site is deformed, usually for good). The two curves are multiplied: the grey dashed line is "speed-up only", the cyan line is the fraction of enzyme still folded (half denatured at 50 °C here), and the orange line is their product, the activity curve, whose peak is the **optimum temperature**. Here it falls at about 46 °C, which follows from the assumed 50 °C midpoint. Real enzymes differ, and a longer test gives a lower optimum, because more of the enzyme denatures while you measure. {#s2e .explain}
 
 ::: html step2-2
 s2o: Drag the temperature from 0 to 80 °C: activity rises, then falls abruptly past the optimum; compare with the optimum in the readout; between 37 °C and 45 °C notice how activity changes with temperature.
@@ -175,5 +175,5 @@ lk2: Acid–base equilibrium: pH changes the ionisation of groups
 :::
 
 ::: strings
-qwhy: Nearly all enzymes are already occupied, so the rate is close to Vmax and extra substrate has no free enzyme to use (step 1: keep raising [S] at the maximum).
+qwhy: Nearly all enzymes are already occupied, so the rate is close to Vmax and extra substrate has no free enzyme to use (step 1 with Kₘ = 1: doubling [S] from 5 to 10 only takes the rate from 83% to 91% of Vmax).
 :::
