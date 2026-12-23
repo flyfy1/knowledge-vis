@@ -58,3 +58,7 @@ Corrected: 300,000/1.33 is 225,600, not the 225,000 km/s printed; the example no
 
 Owner's decision: one edition per topic. Borrowed as text: light trapped in a glass rod and in a clad fibre, as a worked example (limits recomputed: 41.8°, 48.2°, 76.7°, 20.1°), and that a more slanted view makes things look shallower (step 4's model agrees).
 Not borrowed: the rod, the roughness slider and the sine-segment drawing; steps 1 to 3 here already show the same laws.
+
+## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
+
+No error found. Recomputed: 41.81°, 48.19°, 76.74°, 20.13°; apparent depth / real depth 0.75 straight down, 0.70 at 30° and 0.50 at 60° in air, so a more slanted view does look shallower, as step 4 draws it.

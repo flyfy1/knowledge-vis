@@ -60,3 +60,8 @@ Numbers: 70/360 x 2 pi x 6 = 7.33; 2 x 5 x sin 30 = 5; 80 and 280 degrees give 4
 ## 2026-12-23 independent review (Claude Code, claude-opus-5-6)
 
 Recomputed: 70 degrees, 7.3 cm, 62 degrees, chord 5. Corrected a wrong statement in steps 2 and 4: they said the subtraction form of the proof applies when P is on the minor arc. There the centre always lies inside the angle and the parts still add (to the reflex angle). Subtraction is needed when P is on the major arc close to A or B. The Q&A already had this right. Step 3 told readers to set the central angle to 180 degrees with a slider that does not exist; it now names d = 0.
+
+## 2026-12-23 merged with the Claude Code edition (Claude Code, claude-opus-5-6)
+
+Owner's decision: one edition per topic. Moved: finding the centre of a round board with a set square, now the last example in step 7. The Q&A only described it.
+Not borrowed: the chart of angle against position (the ledger in step 1 does the same), the staged proof (step 2 has one) and the cyclic quadrilateral with two free points (step 4's shadow point shows it).

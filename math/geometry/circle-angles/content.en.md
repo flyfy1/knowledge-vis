@@ -198,6 +198,26 @@ ex8: "The central angle is 60°, and OA = OB = 5. Triangle OAB therefore has thr
 ex9: "For any inscribed angle θ on the chord, AB = 2r sin θ. Here that is 2 × 5 × 0.5 = 5."
 :::
 
+Find the centre of a round board with a set square {#s7h4 .sub tag=h3 i18n=text}
+
+A round board has no centre marked, and all you have is a set square. Put its right-angled corner V on the rim; its two edges cross the rim again at X and Y. Step 3 also works backwards: ∠XVY is 90°, so the central angle on that arc is 180° and XY is a diameter. Draw it, move the corner somewhere else, and draw a second one. {#s7sq .explain}
+
+::: html step7-4
+sqAria: "A set square with its corner on a circle; two drawn diameters reveal the centre"
+sqPos: "Position of the corner V (degrees)"
+sqTilt: "Tilt of the set square"
+sqDraw: "Draw the line XY"
+sqClear: "Erase the lines"
+:::
+
+::: strings
+sqRo: "∠XVY = {corner}°; XY = {len} × the radius, so it is a diameter."
+sqNone: "Press “Draw the line XY” to keep it."
+sqOne: "One line drawn. Move V elsewhere and draw another."
+sqSame: "The lines nearly coincide, so their crossing is unreliable. Move V further and draw again."
+sqFound: "The lines cross at the centre: V, X and Y are {d1}, {d2} and {d3} radii away from it."
+:::
+
 ## Common questions about inscribed angles {#step8 h2=s8t}
 
 ::: strings
@@ -220,7 +240,7 @@ Because the vertex has moved to the other arc. The angle now stands on the longe
 
 Is a 90° angle on the circle always on a diameter? {#fq4 .sub tag=h3 i18n=text}
 
-Yes. If ∠APB = 90° and A, B and P are on a circle, the central angle on that arc is 180°, so AB passes through the centre. ([[pythagoras#step4|Pythagoras, step 4]] tests for a right angle from the sides alone.) That gives a way to find the centre of a plate: put the corner of a sheet of paper on the rim, mark where its two edges cross the rim, and join the marks. Do it twice; the two diameters cross at the centre. {#fa4 .explain}
+Yes. If ∠APB = 90° and A, B and P are on a circle, the central angle on that arc is 180°, so AB passes through the centre. ([[pythagoras#step4|Pythagoras, step 4]] tests for a right angle from the sides alone.) That gives a way to find the centre of a plate: put the corner of a sheet of paper on the rim, mark where its two edges cross the rim, and join the marks. Do it twice; the two diameters cross at the centre. You can try it at the end of step 7. {#fa4 .explain}
 
 What about the angle between a tangent and a chord? {#fq5 .sub tag=h3 i18n=text}
 

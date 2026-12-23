@@ -69,3 +69,9 @@ select{max-width:100%;width:100%}.controls label{min-width:0}
 .calc{color:#c9d4e2;font-size:16px;margin:10px 0 18px;padding-left:1.4em}
 .calc li{margin:4px 0}
 @media(max-width:520px){.cmp{font-size:13px;table-layout:fixed;overflow-wrap:break-word}.cmp th,.cmp td{padding:6px 5px}}
+/* landforms (moved from the Claude edition, 2026-12-23) */
+.stage.twin{display:grid;grid-template-columns:1fr 1fr;gap:10px}.stage.twin canvas{min-width:0}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;color:var(--muted);font-size:13px;margin:-4px 0 10px}.legend>span{display:inline-flex;align-items:center;gap:6px}
+.sw{display:inline-block;width:16px;height:3px;flex:none;background:#e8edf4}.sw-cut{background:#ffb454}.sw-ring{height:13px;width:13px;background:transparent;border:2px dashed #ffb454;border-radius:50%}
+.feature-row .btn[aria-pressed="true"]{border-color:var(--accent2);color:var(--accent2);font-weight:700}
+@media(max-width:640px){.stage.twin{grid-template-columns:1fr}}

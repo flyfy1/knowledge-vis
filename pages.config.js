@@ -390,8 +390,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "冰冻泡泡怎么做，为什么会结出冰花", en: "How to Make Frozen Soap Bubbles, and Why They Freeze" },
     desc: { zh: "做冰冻泡泡，要远低于 −6.5°C 的静止空气、结冰的接触面，以及水、甘油和洗洁精的配方。照步骤动手，再看冰晶为什么会沿着膜漂动。", en: "Frozen soap bubbles need still air well below −6.5 °C, an icy surface and a water, glycerol and soap mix. Follow the steps, then see why the crystals drift." },
     tags: [{ zh: "相变", en: "Phase Change" }, { zh: "表面张力", en: "Surface Tension" }],
-    category: "physics", subtopic: "thermal", stage: "junior", status: "live", path: "physics/thermal/frozen-bubble/", created: "2026-10-26",
-    editions: { "claude-code": "variants/claude-code/frozen-bubble/" }
+    category: "physics", subtopic: "thermal", stage: "junior", status: "live", path: "physics/thermal/frozen-bubble/", created: "2026-10-26"
   },
   {
     slug: "power-converters",
@@ -976,8 +975,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "圆周角定理：定义、证明、推论和算例", en: "Inscribed Angle Theorem: Definition, Proof and Examples" },
     desc: { zh: "圆周角的顶点在圆上，等于同弧所对圆心角的一半。一张表看清四种情形，拖动图形跟着证明走一遍，再做三道算例，看清直径、内接四边形和弦切角。", en: "An inscribed angle has its vertex on the circle and is half the central angle on the same arc. Drag the points, follow the proof, work through three examples." },
     tags: [{ zh: "圆周角", en: "Inscribed Angle" }, { zh: "圆心角", en: "Central Angle" }, { zh: "等腰三角形证明", en: "Isosceles Proof" }],
-    category: "math", subtopic: "geometry", stage: "junior", status: "live", path: "math/geometry/circle-angles/", created: "2026-10-20",
-    editions: { "claude-code": "variants/claude-code/circle-angles/" }
+    category: "math", subtopic: "geometry", stage: "junior", status: "live", path: "math/geometry/circle-angles/", created: "2026-10-20"
   },
   {
     slug: "complex-numbers",
@@ -1472,8 +1470,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "等高线：怎么看懂，怎么判断坡陡坡缓", en: "Contour Lines: What They Are and How to Read Them" },
     desc: { zh: "等高线把海拔相同的点连起来。用一张表学会看坡陡坡缓、山谷、山脊、鞍部和陡崖，再算等高距、坡度和海拔，并在虚构的山上动手检验。", en: "A contour line joins points of equal height on a map. Learn to read steep slopes, hills, valleys and ridges, with a table, worked examples and a model." },
     tags: [{ zh: "地球与太空", en: "Earth & Space" }],
-    category: "earth", subtopic: "geo", stage: "junior", status: "live", path: "earth/geo/contour-lines/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/contour-lines/" }
+    category: "earth", subtopic: "geo", stage: "junior", status: "live", path: "earth/geo/contour-lines/", created: "2026-10-30"
   },
   {
     slug: "density",

@@ -74,3 +74,7 @@ The question on Poisson sampling now defines it, contrasts it with simple random
 
 Owner's decision: one edition per topic. Borrowed as text, with new examples: why gaps are exponential (no event in t), evenly spread gaps as a contrast to memorylessness, why merging and thinning keep the process Poisson (tiny slices), why random bus gaps lengthen the wait (alternating 5 and 15 minutes), and why pooling busy and quiet hours raises the dispersion ratio.
 Not borrowed: the call-log, bus-stop and changing-rate simulations. They would double the length of the page, and each now has a worked number instead.
+
+## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
+
+One wording: 37% is “a little over a third”. Recomputed and unchanged: 6.25 minutes, 20 minutes, variance 14 and ratio 2.8, remaining wait 0.5 minute for evenly spread gaps.

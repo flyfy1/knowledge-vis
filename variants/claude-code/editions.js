@@ -1,11 +1,6 @@
 /* Generated from page-provenance.json (cc-* entries). Lists every Claude Code parallel edition. */
 window.CLAUDE_EDITIONS = [
  {
-  "slug": "frozen-bubble",
-  "original": "frozen-bubble",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "power-converters",
   "original": "power-converters",
   "model": "claude-opus-5-5"
@@ -163,11 +158,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "exponents-logarithms",
   "original": "exponents-logarithms",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "circle-angles",
-  "original": "circle-angles",
   "model": "claude-opus-5-5"
  },
  {
@@ -438,11 +428,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "conic-sections",
   "original": "conic-sections",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "contour-lines",
-  "original": "contour-lines",
   "model": "claude-opus-5-5"
  },
  {

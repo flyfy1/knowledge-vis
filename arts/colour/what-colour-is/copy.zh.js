@@ -331,5 +331,5 @@ window.ESSAY_COPY.zh = {
   "site.rel.11": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>",
   "site.rel.12": "<a href=\"../../../variants/claude-code/blackbody-radiation/\">黑体辐射 · 热的物体为什么发光</a>",
   "site.rel.13": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">原子为什么会粘在一起</a>",
-  "site.rel.14": "<a href=\"../../../variants/claude-code/frozen-bubble/\">冰冻泡泡怎么做，为什么会结出冰花</a>"
+  "site.rel.14": "<a href=\"../../../physics/thermal/frozen-bubble/\">冰冻泡泡怎么做，为什么会结出冰花</a>"
 };

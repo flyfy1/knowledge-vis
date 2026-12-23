@@ -24,3 +24,7 @@
 .calc{color:#c9d4e2;font-size:16px;margin:10px 0 18px;padding-left:1.4em}
 .calc li{margin:4px 0}
 @media(max-width:520px){.cmp{font-size:13px;table-layout:fixed;overflow-wrap:break-word}.cmp th,.cmp td{padding:6px 5px}}
+
+/* where the ice stops (moved from the Claude edition, 2026-12-23) */
+.stop-lab{margin:16px 0 24px}.stop-lab canvas{aspect-ratio:2.1/1}.stop-lab button[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
+@media(max-width:640px){.stop-lab canvas{aspect-ratio:.68/1}}
