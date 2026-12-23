@@ -1,0 +1,112 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-the-immune-system-decides",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "how-vaccines-work",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "counting-permutations",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "natural-selection",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "how-vaccines-work",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "how-vaccines-work",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "natural-selection",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "body-in-balance",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "public-health",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch7.p7",
+   "to": "how-drugs-work",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "bayes-diagnostics",
+   "anchor": "step3"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "how-vaccines-work",
+  "counting-permutations",
+  "natural-selection",
+  "bayes-diagnostics",
+  "why-we-age",
+  "how-drugs-work"
+ ],
+ "bindings": [
+  "ch2.fits",
+  "ch2.miss6",
+  "ch2.fits5",
+  "ch2.miss5",
+  "ch3.pieces",
+  "ch3.heavy",
+  "ch3.light",
+  "ch3.pairs",
+  "ch3.total",
+  "ch3.cross",
+  "ch3.two",
+  "ch4.pass",
+  "ch4.cover",
+  "ch4.escape",
+  "ch4.passL",
+  "ch4.coverL",
+  "ch4.leftH",
+  "ch4.coverH",
+  "ch5.grown",
+  "ch5.top",
+  "ch5.tpk",
+  "ch5.clr",
+  "ch5.clrS",
+  "ch5.pkRatio",
+  "ch6.fold",
+  "ch6.fold0",
+  "ch6.lossN",
+  "ch7.r0",
+  "ch7.tpk",
+  "ch7.low",
+  "ch7.savedH",
+  "ch7.saved1",
+  "ch7.saved2",
+  "ch7.re1",
+  "ch7.saved60",
+  "ch7.saved85",
+  "ch9.esc",
+  "ch9.esc99",
+  "ch11.totA",
+  "ch11.totB",
+  "ch11.lymA",
+  "ch11.lymB",
+  "ch11.neuA",
+  "ch11.neuB",
+  "ch11.out"
+ ]
+}
