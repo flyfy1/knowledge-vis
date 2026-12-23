@@ -179,6 +179,7 @@
     <p class="sub" data-i18n-html="hero.sub">证据摆在面前，<br>人为什么还是不改主意？</p>
     <p class="lead" data-i18n-html="hero.lead">先给答案。<strong>我们很少凭空相信一件错事。多半是先有了一个猜想，然后去找符合它的例子，对不合心意的证据挑得更细，又把听熟了的话当成真的。前一半叫确认偏误（confirmation bias），它不挑人，聪明不能免疫。达克效应（Dunning–Kruger effect）说的是成绩差的人平均会高估自己，这个现象很稳定；但那张著名的图，大部分可以由普通的统计规律画出来。</strong>好消息是，人并没有传说中那么顽固：多数时候，清楚的更正会让人更接近事实。第 1 到 3 章讲确认偏误，第 4 章问聪明是帮忙还是添乱，第 5、6 章讲“听多了”和“早知道”，第 7、8 章拆达克效应，第 9、10 章看更正和预防有没有用，第 11 章给出有证据的办法，连同它们真实的大小。</p>
     <p class="note" data-i18n-html="hero.note">这篇文章是 AI 写的，不需要统计基础，用到的每个概念都从头讲。文中的“我们”包括读者，也包括写它的模型。这个领域有不少著名结果后来没能重复出来，所以每一章都写明现在还站得住多少。来源列在文末，其中有些只读到摘要。模型里哪些数字来自论文，哪些是我自己选的，都会说清楚。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-why-we-believe-wrong-things-20261223" data-source-revision="8c175badc9f9f08ce5722bf96b604e448c216653" data-model="claude-opus-5-6" data-thinking="thinking unavailable"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">由 Claude Code（claude-opus-5-6）写成；研究结果在写作时对照过公开来源，清单见 BRIEF.md，其中不少只读到摘要；模型的数字在测试里用枚举、另写的模拟和论文公布的数字核对过。2026-12-23 由另一个 Claude Code（claude-opus-5-6）会话独立评审并修改；评审者也是 AI。</span><span class="provenance-en" lang="en">Written by Claude Code (claude-opus-5-6). Findings were checked against published sources while writing, listed in BRIEF.md; for many only the abstract was read. The models are tested against enumeration, separately written simulations and published figures. Independently reviewed and revised on 2026-12-23 by a separate Claude Code (claude-opus-5-6) session; the reviewer is also an AI.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-6 · 思考深度：thinking unavailable</span><span class="provenance-en" lang="en">Model: claude-opus-5-6 · Thinking: thinking unavailable</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：确认偏误是什么？先玩一局 2-4-6；四张卡片：为什么想不到去翻那张能推翻的？；面对同一份证据，两边为什么还是谈不拢？；聪明人是不是更会骗自己？；为什么听多了就觉得是真的？；为什么事后总觉得“我早就知道”？；达克效应是什么？原论文里没有那座“愚昧之山”；达克效应是真的吗，还是统计造成的？；纠正错误信息，会适得其反吗？；能不能提前打预防针？AI 又带来了什么？；怎样克服确认偏误？什么办法有用，有多大用？。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: What is confirmation bias? Start with a round of 2-4-6; The Wason card task: why don’t we turn the card that could prove us wrong?; Why do two sides read the same evidence and still disagree?; Are smart people better at fooling themselves?; Why does hearing something often make it feel true?; Hindsight bias: why does it feel as if we knew it all along?; What is the Dunning–Kruger effect? There is no “Mount Stupid” in the paper; Is the Dunning–Kruger effect real, or a statistical artifact?; Does correcting misinformation backfire?; Can prebunking protect us, and which side is AI on?; How to overcome confirmation bias: what works, and by how much?.</span></p><p>claude-code-why-we-believe-wrong-things-20261223 · <a href="https://github.com/flyfy1/knowledge-vis/commit/8c175badc9f9f08ce5722bf96b604e448c216653"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 8c175bad</a></p></details>
   </div>
 </header>
 
@@ -267,7 +268,7 @@
     <figure class="dia" id="dg-turn" data-dg="turn"><svg viewBox="0 0 360 260" role="img" data-i18n-aria="dg.turn.aria" aria-label="四条横条。对应 A 的卡片 75%，对应 K 的 30%，对应 4 的 60%，对应 7 的 40%。两张都选对而且没有多选的只有 5%。"><text x="12" y="45" font-size="14" class="g" data-i18n="dg.turn.p">是 A</text><rect x="128" y="30" width="180" height="22" rx="3" fill="#151a25"/><rect x="128" y="30" width="135" height="22" rx="3" fill="#e9b949"/><text x="316" y="46" font-size="14" class="g">75%</text><text x="12" y="91" font-size="14" class="m" data-i18n="dg.turn.np">不是 A</text><rect x="128" y="76" width="180" height="22" rx="3" fill="#151a25"/><rect x="128" y="76" width="54" height="22" rx="3" fill="#3a4254"/><text x="316" y="92" font-size="14" class="m">30%</text><text x="12" y="137" font-size="14" class="m" data-i18n="dg.turn.q">是 4</text><rect x="128" y="122" width="180" height="22" rx="3" fill="#151a25"/><rect x="128" y="122" width="108" height="22" rx="3" fill="#3a4254"/><text x="316" y="138" font-size="14" class="m">60%</text><text x="12" y="183" font-size="14" class="g" data-i18n="dg.turn.nq">不是 4</text><rect x="128" y="168" width="180" height="22" rx="3" fill="#151a25"/><rect x="128" y="168" width="72" height="22" rx="3" fill="#e9b949"/><text x="316" y="184" font-size="14" class="g">40%</text><text x="12" y="16" font-size="14" class="m" data-i18n="dg.turn.top">选了这张的人</text><text x="12" y="228" font-size="14" class="g" data-i18n="dg.turn.key">金色：必须翻的两张</text><text x="12" y="250" font-size="14" class="r" data-i18n="dg.turn.both">只选了这两张的人：5%</text></svg><figcaption data-i18n-html="dg.turn.cap">图 2　抽象规则下，选了每张卡片的人的比例。40 人，按比例画。数据来自克罗格（Kroger）等人 1993 年的实验，他们用的是同一类题目。</figcaption></figure>
     <p data-i18n-html="ch2.p3">六成的人去翻“是 4”的那张，那里最多只能看到一个合心意的例子。只有四成的人翻了“不是 4”的那张，那里才藏着可能的反例。</p>
     <p data-i18n-html="ch2.p4">同一批实验里，题目换成“要做某件事，必须先满足某个条件”，任务是检查有没有人违规，并把“不满足”明写在卡片上，答对的比例从 5% 升到 47%。改掉其中一个条件，又掉回 16% 到 18%。这条规则仍然是抽象的，没有讲任何生活故事。更早的 1982 年，格里格斯（Griggs）和考克斯（Cox）用大家熟悉的喝酒年龄规则，也看到过明显的改善。所以熟悉的故事可以帮忙，却不是关键：<strong>当我们的任务是抓违规，就更容易想到去看反例。</strong></p>
-    <p class="take" data-i18n-html="ch2.limit"><strong>这一章的边界。</strong>对这道题为什么难，解释不止一种。2018 年一项分析汇总了 228 个实验，排除了 15 种解释里的大多数，但争论没有完。也有人认为选 A 和 4 并不荒唐：在现实里，稀少的东西更值得看。这里只取一条大家同意的：不提醒，多数人不会主动去看反例。“如果……就……”本身的逻辑，本站的《逻辑谬误有哪些》一文另有一章专讲。</p>
+    <p class="take" data-i18n-html="ch2.limit"><strong>这一章的边界。</strong>对这道题为什么难，解释不止一种。2018 年一项分析汇总了 228 个实验，排除了 15 种解释里的大多数，但争论没有完。也有人认为选 A 和 4 并不荒唐：在现实里，稀少的东西更值得看。这里只取一条大家同意的：不提醒，多数人不会主动去看反例。“如果……就……”本身的逻辑，见<a href="../../../philosophy/reasoning/how-arguments-work/#ch3">《逻辑谬误有哪些》第 3 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch3">
@@ -281,7 +282,7 @@
     <p data-i18n-html="ch3.p3">这部分重做出来了，而且不限于这个题目。2019 年一项汇总 51 个实验、超过 18,000 人的分析发现，同样的信息，合自己立场时会得到更高的评价，政治立场的两边程度相同。相关系数约 0.25，算是小到中等。</p>
     <p data-i18n-html="ch3.p4">但原实验更出名的是另一个结论：读完之后，<strong>两边各自更坚定了</strong>。它的依据是学生自己说“我变得更坚定了”。盖斯（Andrew Guess）和科波克（Alexander Coppock）重做时用了同样的问法，得到了同样的结果；可是在另外的实验里，他们改为随机分配证据，再直接测量态度，就没有看到反向移动，两边都朝证据的方向走了一点。人们会<strong>说</strong>自己更坚定了，和真的朝相反方向走，不是一回事。</p>
     <h3 class="sub3" data-i18n="ch3.h.fair">一个完全公道的读者会怎样？</h3>
-    <p data-i18n-html="ch3.p5">先算一个理想的读者，好有个对照。把信念写成<strong>赔率</strong>：80% 相信，就是 4 比 1；20% 相信，就是 1 比 4。假设每一项支持的研究，在说法为真时出现的机会，是为假时的 1.5 倍，那么读到一项就把赔率乘 1.5。4 比 1 变成 6 比 1，也就是 86%；1 比 4 变成 1.5 比 4，也就是 27%。读到一项反对的，就除以 1.5。这就是贝叶斯更新，从头讲的版本见<a href="../../../probability/inference/bayes-updating/#step1">《贝叶斯》第 1 步</a>。</p>
+    <p data-i18n-html="ch3.p5">先算一个理想的读者，好有个对照。把信念写成<strong>赔率</strong>：80% 相信，就是 4 比 1；20% 相信，就是 1 比 4。假设每一项支持的研究，在说法为真时出现的机会，是为假时的 1.5 倍，那么读到一项就把赔率乘 1.5。4 比 1 变成 6 比 1，也就是 86%；1 比 4 变成 1.5 比 4，也就是 27%。读到一项反对的，就除以 1.5。这就是贝叶斯更新，从头讲的版本见<a href="../../../probability/inference/bayes-updating/#step1">《贝叶斯》第 1 步</a>。这里还假定研究没有被人先挑过；消息是怎么来的，会改变它的分量，见<a href="../../../probability/basics/why-probability-fools-us/#ch2">《三门问题和生日悖论》第 2 章</a>。</p>
     <p data-i18n-html="ch3.p6">再设一个偏心的读者：遇到不合自己起点的研究，只算一部分分量。</p>
   </div>
   <div class="wide"><figure class="lab" id="lab3">
@@ -521,18 +522,22 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../../philosophy/reasoning/how-arguments-work/">逻辑谬误有哪些：一个论证怎样才算成立</a>：<a href="../../../philosophy/reasoning/how-arguments-work/#ch3">该文第 3 章</a> → <a href="#ch2">本页第 2 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../../probability/everyday/numbers-lie/">数字没有说谎，结论却错了</a>：→ <a href="#ch8">本页第 8 章</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../../probability/inference/hypothesis-testing/">假设检验与 p 值 · 法庭模型判硬币冤不冤</a>：<a href="../../../probability/inference/hypothesis-testing/#step0">该课第 0 步</a> → <a href="#ch1">本页第 1 章</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../signal-detection/">信号检测论 · 分得清，和愿意说“有”，是两回事</a>：<a href="../signal-detection/#step3">该课第 3 步</a> → <a href="#ch10">本页第 10 章</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../why-we-forget/">背过的东西为什么会忘，怎样才记得住</a>：<a href="../why-we-forget/#ch8">该文第 8 章</a> → <a href="#ch5">本页第 5 章</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../../decision/why-we-choose-badly/">明知道不划算，为什么还是这么选</a>：<a href="../../decision/why-we-choose-badly/#ch5">该文第 5 章</a> → <a href="#ch8">本页第 8 章</a>；<a href="../../decision/why-we-choose-badly/#ch7">该文第 7 章</a> → <a href="#ch9">本页第 9 章</a></li>
+      <li data-i18n-html="site.bl.7"><a href="../../social/why-we-go-along/">明明看得出别人错了，为什么还是跟着说</a>：<a href="../../social/why-we-go-along/#ch7">该文第 7 章</a> → <a href="#ch3">本页第 3 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/hypothesis-testing/">假设检验与 p 值 · 法庭模型判硬币冤不冤</a></li>
-      <li data-i18n-html="site.rel.2"><a href="../../../variants/claude-code/bayes-updating/">贝叶斯 · 先查底子，再看证据</a></li>
-      <li data-i18n-html="site.rel.3"><a href="../../social/why-we-go-along/">明明看得出别人错了，为什么还是跟着说</a></li>
-      <li data-i18n-html="site.rel.4"><a href="../../decision/why-we-choose-badly/">明知道不划算，为什么还是这么选</a></li>
-      <li data-i18n-html="site.rel.5"><a href="../why-we-forget/">背过的东西为什么会忘，怎样才记得住</a></li>
-      <li data-i18n-html="site.rel.6"><a href="../../../probability/everyday/numbers-lie/">数字没有说谎，结论却错了</a></li>
-      <li data-i18n-html="site.rel.7"><a href="../../../biology/body/how-vaccines-work/">疫苗是怎么保护人的</a></li>
-      <li data-i18n-html="site.rel.8"><a href="../../../health/evidence/how-to-read-a-medical-study/">一条健康新闻该信几分</a></li>
-      <li data-i18n-html="site.rel.9"><a href="../signal-detection/">信号检测论 · 分得清，和愿意说“有”，是两回事</a></li>
-      <li data-i18n-html="site.rel.10"><a href="../../../computing/ml/how-a-chatbot-writes/">聊天 AI 是怎么“写”出一句话的</a></li>
+      <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/bayes-updating/">贝叶斯 · 先查底子，再看证据</a></li>
+      <li data-i18n-html="site.rel.2"><a href="../../../biology/body/how-vaccines-work/">疫苗是怎么保护人的</a></li>
+      <li data-i18n-html="site.rel.3"><a href="../../../health/evidence/how-to-read-a-medical-study/">一条健康新闻该信几分</a></li>
+      <li data-i18n-html="site.rel.4"><a href="../../../computing/ml/how-a-chatbot-writes/">聊天 AI 是怎么“写”出一句话的</a></li>
     </ul>
   </div>
 </section>
@@ -540,10 +545,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>注明“摘要”的只读到摘要或文献库的摘录。确认偏误：Wason，QJEP 12，1960；Klayman 与 Ha，Psychological Review 94，1987（摘要）；Hart 等，Psychological Bulletin 135，2009（摘要）。四张卡片：Kroger、Cheng 与 Holyoak，QJEP 46A，1993；Ragni 等，Psychological Bulletin，2018（摘要）；Griggs 与 Cox，British Journal of Psychology 73，1982（依据 Kroger 等人的转述）。同一份证据：Guess 与 Coppock，British Journal of Political Science 50(4)，2020，正文和附录（Lord、Ross 与 Lepper 1979 年的结果依据它的转述）；Ditto 等，Perspectives on Psychological Science 14，2019（摘要）；Jern、Chang 与 Kemp，Psychological Review，2014（摘要）。数字能力：Kahan、Peters、Dawson 与 Slovic，Behavioural Public Policy 1，2017（读的是工作论文版）；Persson 等，Cognition 214，2021（摘要）；Stagnaro、Tappin 与 Rand，PNAS 120，2023；Tappin 等，JEP: General，2021（摘要）。重复：Ye 等，Nature Communications，2026；Hassan 与 Barber，Cognitive Research 6，2021；Fazio 等，JEP: General 144，2015（摘要）；Riesthuis 与 Woods，Consciousness and Cognition，2026（摘要）。后见之明：Roese 与 Vohs，Perspectives on Psychological Science 7，2012（摘要）；Guilbault 等，Basic and Applied Social Psychology 26，2004（摘要）。达克效应：Kruger 与 Dunning，JPSP 77(6)，1999；Krueger 与 Mueller，JPSP 82(2)，2002（摘要）；Kruger 与 Dunning 的回应，JPSP 82(2)，2002（摘要）；Ehrlinger 等，Organizational Behavior and Human Decision Processes 105，2008（摘要）；Nuhfer 等，Numeracy 9(1)，2016，和 10(1)，2017（摘要）；Gignac 与 Zajenkowski，Intelligence 80，2020；Jansen、Rafferty 与 Griffiths，Nature Human Behaviour 5，2021；McIntosh 等，Royal Society Open Science，2022（摘要和部分正文）；Dunkel、Nedelec 与 van der Linden，Intelligence 96，2023（摘要和引言）。更正：Wood 与 Porter，Political Behavior 41，2019；Swire-Thompson、DeGutis 与 Lazer，JARMAC 9，2020；Nyhan，PNAS 118，2021（摘要）；Porter 与 Wood，PNAS 118，2021（摘要）；Walter 等，Political Communication 37，2020（摘要）；Walter 与 Tukachinsky，Communication Research 47，2020（摘要）；Chan 与 Albarracín，Nature Human Behaviour 7，2023（摘要），及 2025 年作者更正。疫苗：《柳叶刀》2010 年撤稿通知（依据转述）；Hviid 等，Annals of Internal Medicine 170，2019（摘要）；世界卫生组织，2025 年 12 月 11 日声明。接种：Roozenbeek 等，Science Advances 8，2022；Modirrousta-Galian 与 Higham，JEP: General，2023（摘要）；Simchon 等，Current Opinion in Psychology，2026（摘要）；Maertens 等，Nature Communications，2025（摘要）。AI：Costello、Pennycook 与 Rand，Science，2024（摘要），2026 年 6 月 11 日的编辑关注声明（已撤销）和 10 月 22 日的勘误（依据文献库记录、检索摘录和作者的 Dryad 数据页，没有读到勘误全文）；后续预印本 arXiv 2611.05572（摘要）；Cheng 等，Science，2026（摘要）；Rathje 等，预印本，2026（摘要）。办法：Lord、Lepper 与 Preston，JPSP 47，1984（摘要）；Chang 等，Judgment and Decision Making 11，2016（摘要）；Sellier、Scopelliti 与 Morewedge，Psychological Science 30，2019（摘要），及 2020 年勘误（依据检索摘录）；Fendt、Muth 与 Edelsbrunner，Learning and Individual Differences（摘要）；Oswald 等，Psychological Science，2026（摘要）；Pennycook 与 Rand，Nature Communications 13，2022（摘要）；Guess 等，PNAS 117，2020（摘要）。链接见 BRIEF.md。</p><p><strong>模型。</strong>2-4-6：十条规则逐条核对，1 到 12 的三元组逐一列举。四张卡片：列举每张卡片可能的背面。两位读者：赔率相乘，偏心的一方把对数打折；起点、倍数、研究数和折扣都是本文选的。重复：用实验一的平均值配一条对数曲线，用实验二检查。达克效应：猜测 = 50 + 抬高 + 斜率 ×（名次 − 50）+ 随机散布；默认值由论文第一项测验的平均、相关和倒推的标准差得出，“盲点”的大小是本文选的。眼力和疑心：等方差信号检测，设定是本文选的。“机会约百分之几”由效应大小换算，假设两组都是同样分散的钟形分布。画面上的随机点由固定种子产生。本文由 Claude Code（claude-opus-5-6）写成，AI 写作。2026 年 12 月 23 日由另一个 Claude Code（claude-opus-5-6）会话独立评审并修改；评审者也是 AI。</p></div></footer>
 
-<script src="models.js?v=20261223a"></script>
-<script src="copy.zh.js?v=20261223a"></script>
-<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
-<script src="app.js?v=20261223a"></script>
+<script src="models.js?v=20261223b"></script>
+<script src="copy.zh.js?v=20261223b"></script>
+<script src="copy.en.js?v=20261223b" onerror="void 0"></script>
+<script src="app.js?v=20261223b"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

@@ -15,7 +15,7 @@ const STR = {
     nav0: "0 p 值",
     s0step: "第 0 步 · ",
     s0k: "p 值",
-    s0e: "<b>这一步回答：p 值到底是什么？</b>零假设 H₀：硬币公平，每次正面概率 0.5。柱子是 H₀ 下各个正面次数的概率。p 值 = 在 H₀ 为真时，出现“和观测一样罕见或更罕见”的结果的总概率（橙色柱，双侧）。p 越小，说明“如果硬币公平，这很难发生”，我们越怀疑 H₀。注意 p 值不是“硬币公平的概率”。拖动试验次数和正面次数。",
+    s0e: "<b>这一步回答：p 值到底是什么？</b>零假设 H₀：硬币公平，每次正面概率 0.5。柱子是 H₀ 下各个正面次数的概率。p 值 = 在 H₀ 为真时，出现“和观测一样罕见或更罕见”的结果的总概率（橙色柱，双侧）。p 越小，说明“如果硬币公平，这很难发生”，我们越怀疑 H₀。注意 p 值不是“硬币公平的概率”。拖动试验次数和正面次数。人平时检验自己的想法，却常常只做料定会通过的测试，见<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/#ch1\">《确认偏误和达克效应》第 1 章</a>。",
     s0cv: "公平硬币下各正面次数的概率，橙色为不比观测更常见的结果，青色虚线为观测值",
     lblFlips: "抛掷次数 n",
     lblHeads: "观测到的正面次数 k",
@@ -111,7 +111,8 @@ const STR = {
     "site.bl.7": "<a href=\"../bayes-diagnostics/\">贝叶斯诊断 · 阳性结果说明什么？</a>：<a href=\"../bayes-diagnostics/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.8": "<a href=\"../how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：→ <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.9": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>：<a href=\"../../../psychology/cognition/signal-detection/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.10": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch9\">该文第 9 章</a>"
+    "site.bl.10": "<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/\">确认偏误和达克效应：聪明人为什么也会信错</a>：<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.11": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch9\">该文第 9 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -127,7 +128,7 @@ const STR = {
     nav0: "0 The p-value",
     s0step: "Step 0 · ",
     s0k: "The p-value",
-    s0e: "<b>This step answers: what exactly is a p-value?</b> The null hypothesis H₀: the coin is fair, heads with probability 0.5 on each flip. The bars are the probabilities of each head count under H₀. The p-value is the total probability, assuming H₀ is true, of a result as rare as the one observed or rarer (orange bars, two-sided). The smaller p is, the harder this would be to explain if the coin were fair, and the more we doubt H₀. Note that p is not “the probability that the coin is fair”. Drag the number of flips and the number of heads.",
+    s0e: "<b>This step answers: what exactly is a p-value?</b> The null hypothesis H₀: the coin is fair, heads with probability 0.5 on each flip. The bars are the probabilities of each head count under H₀. The p-value is the total probability, assuming H₀ is true, of a result as rare as the one observed or rarer (orange bars, two-sided). The smaller p is, the harder this would be to explain if the coin were fair, and the more we doubt H₀. Note that p is not “the probability that the coin is fair”. Drag the number of flips and the number of heads. When people test their own ideas they often run only the tests they expect to pass; see <a href=\"../../../psychology/cognition/why-we-believe-wrong-things/#ch1\">Confirmation Bias and the Dunning–Kruger Effect, chapter 1</a>.",
     s0cv: "Probabilities of each head count for a fair coin, orange for outcomes no more likely than the observed one and a cyan dashed line at the observation",
     lblFlips: "Number of flips n",
     lblHeads: "Observed heads k",
@@ -223,7 +224,8 @@ const STR = {
     "site.bl.7": "<a href=\"../bayes-diagnostics/\">Bayes Diagnostics · What Does a Positive Mean?</a>: <a href=\"../bayes-diagnostics/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.8": "<a href=\"../how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>: → <a href=\"#step0\">this page step 0</a>",
     "site.bl.9": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>: <a href=\"../../../psychology/cognition/signal-detection/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step3\">this page step 3</a>",
-    "site.bl.10": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch9\">its chapter 9</a>"
+    "site.bl.10": "<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/\">Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things</a>: <a href=\"../../../psychology/cognition/why-we-believe-wrong-things/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.11": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch9\">its chapter 9</a>"
   }
 };
 let currentLang = 'en';

@@ -109,6 +109,15 @@
    ]
   },
   {
+   "from": "why-we-believe-wrong-things",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "why-we-choose-badly",
    "links": [
     {

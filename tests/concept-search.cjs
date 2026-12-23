@@ -1256,6 +1256,16 @@ chapters.push(
   ['农业陷阱', 'neolithic demographic transition', FARM + '#ch8'],
   ['农业的传播', 'demic diffusion', FARM + '#ch9'],
 );
+// why-we-believe-wrong-things (2026-12-23, psychology/cognition).
+const WRONG = 'psychology/cognition/why-we-believe-wrong-things/';
+chapters.push(
+  ['证实偏差', 'confirmation bias examples', WRONG + '#ch1'],
+  ['动机性推理', 'motivated reasoning', WRONG + '#ch3'],
+  ['真相错觉效应', 'illusory truth effect', WRONG + '#ch5'],
+  ['事后诸葛亮', 'hindsight bias', WRONG + '#ch6'],
+  ['愚昧之山', 'is the Dunning-Kruger effect real', WRONG + '#ch7'],
+  ['逆火效应', 'backfire effect', WRONG + '#ch9'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

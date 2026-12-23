@@ -364,6 +364,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-sleep-does",
   "why-spicy-is-not-a-taste",
   "why-farming-began",
+  "why-we-believe-wrong-things",
   "scarcity-moves"
 ];
 
@@ -3093,6 +3094,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "大脑各个区域管什么，又是怎么查出来的？从额叶、顶叶、颞叶、枕叶讲起，说清脑损伤病例、身体地图、左脑右脑、裂脑实验和彩色脑图，再教你读“某区管某事”的新闻。", en: "What does each part of the brain do, and how do we know? The four lobes, left brain vs right brain, split-brain patients and what fMRI really measures." },
     tags: [{ zh: "脑科学", en: "Neuroscience" }, { zh: "左脑右脑", en: "Left & Right Brain" }, { zh: "脑成像", en: "Brain Imaging" }, { zh: "长文", en: "Long-form Essay" }],
     category: "psychology", subtopic: "cognition", stage: "senior", status: "live", path: "psychology/cognition/how-the-brain-divides-its-work/", created: "2026-12-23"
+  },
+  {
+    slug: "why-we-believe-wrong-things",
+    title: { zh: "确认偏误和达克效应：聪明人为什么也会信错", en: "Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things" },
+    desc: { zh: "确认偏误是什么？达克效应是真的吗，还是统计造成的？纠正错误信息会适得其反吗？亲手玩 2-4-6 游戏，拆开那张著名的图，再看什么办法有用、有多大用。", en: "What confirmation bias is, whether the Dunning–Kruger effect is real or a statistical artifact, if corrections backfire, and what helps, by how much." },
+    tags: [{ zh: "认知偏差", en: "Cognitive Bias" }, { zh: "信念与证据", en: "Beliefs and Evidence" }, { zh: "错误信息", en: "Misinformation" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "psychology", subtopic: "cognition", stage: "senior", status: "live", path: "psychology/cognition/why-we-believe-wrong-things/", created: "2026-12-23"
   },
   {
     slug: "why-we-forget",

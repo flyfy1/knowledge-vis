@@ -18,6 +18,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch3.limit",
+   "to": "why-we-believe-wrong-things",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch5.p3",
    "to": "bayes-updating",
    "anchor": "step1"
@@ -100,6 +105,15 @@
     {
      "from": "ch1",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-we-believe-wrong-things",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch3"
     }
    ]
   }

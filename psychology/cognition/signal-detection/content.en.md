@@ -82,7 +82,7 @@ s2readout: c = {c} · H = {H} · F = {F} · per 100 signal trials {miss} misses;
 
 Step 3 · The second measure {#s3k .step-kicker i18n=text}
 
-This step asks: what is real “discrimination ability”? **Sensitivity d'** (“d-prime”) is the distance between the means of the signal and noise distributions, measured in their common standard deviation. At d' = 0 the curves coincide and every judgement is a guess; the larger d', the less they overlap. Experiments never show the distributions, only H (hit rate: share of signal trials answered “yes”) and F (false-alarm rate: share of noise trials answered “yes”), so d' is recovered as **d' = z(H) − z(F)**, where z(p) converts a proportion p to its position on a standard normal (in standard deviations). {#s3e .explain}
+This step asks: what is real “discrimination ability”? **Sensitivity d'** (“d-prime”) is the distance between the means of the signal and noise distributions, measured in their common standard deviation. At d' = 0 the curves coincide and every judgement is a guess; the larger d', the less they overlap. Experiments never show the distributions, only H (hit rate: share of signal trials answered “yes”) and F (false-alarm rate: share of noise trials answered “yes”), so d' is recovered as **d' = z(H) − z(F)**, where z(p) converts a proportion p to its position on a standard normal (in standard deviations). Spotting false news needs the same split, between a better eye and mere suspicion; see [[why-we-believe-wrong-things#ch10|Confirmation Bias and the Dunning–Kruger Effect, chapter 10]]. {#s3e .explain}
 
 ::: html step3-1
 dLabel: Sensitivity d'

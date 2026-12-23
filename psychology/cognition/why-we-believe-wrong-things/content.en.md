@@ -170,7 +170,7 @@ Six in ten turned the “is 4” card, where the best they could find was one pl
 
 In the same set of experiments, the rule was changed to “to do one thing you must first meet a condition”, the task became checking whether anyone had broken it, and “has not met the condition” was written plainly on the card. Correct answers rose from 5% to 47%. Change one of those features and they fell back to between 16% and 18%. The rule was still an abstract one, with no everyday story attached. Earlier, in 1982, Griggs and Cox had used the familiar drinking-age rule and had also seen a clear improvement. So a familiar story can help, but it is not the key: **when our job is to catch a violation, we are more likely to think of looking for the counterexample.**
 
-**Where this chapter stops.** There is more than one explanation of why the task is hard. A 2018 analysis covering 228 experiments ruled out most of 15 rival explanations, but the argument is not over. Some argue that choosing A and 4 is not absurd, because in real life rare things are more worth checking. I take only the part that is widely agreed: without a nudge, most people do not go looking for the counterexample. The logic of “if … then …” has its own chapter in this site’s essay on logical fallacies and valid arguments. {.take}
+**Where this chapter stops.** There is more than one explanation of why the task is hard. A 2018 analysis covering 228 experiments ruled out most of 15 rival explanations, but the argument is not over. Some argue that choosing A and 4 is not absurd, because in real life rare things are more worth checking. I take only the part that is widely agreed: without a nudge, most people do not go looking for the counterexample. The logic of “if … then …” has a chapter of its own, [[how-arguments-work#ch3|Chapter 3 of the essay on logical fallacies and valid arguments]]. {.take}
 
 ## Why do two sides read the same evidence and still disagree? {#ch3}
 
@@ -201,7 +201,7 @@ But the original is better known for another claim: that after reading, **each s
 
 ### What would a perfectly fair reader do? {#h.fair .sub3}
 
-Let us work out an ideal reader first, for comparison. Write belief as **odds**: 80% sure is 4 to 1, and 20% sure is 1 to 4. Suppose each supporting study is 1.5 times as likely to turn up if the claim is true as if it is false. Then reading one multiplies the odds by 1.5. Odds of 4 to 1 become 6 to 1, or 86%. Odds of 1 to 4 become 1.5 to 4, or 27%. An opposing study divides the odds by 1.5. That is Bayesian updating, explained from scratch in [[bayes-updating#step1|step 1 of “Bayes”]].
+Let us work out an ideal reader first, for comparison. Write belief as **odds**: 80% sure is 4 to 1, and 20% sure is 1 to 4. Suppose each supporting study is 1.5 times as likely to turn up if the claim is true as if it is false. Then reading one multiplies the odds by 1.5. Odds of 4 to 1 become 6 to 1, or 86%. Odds of 1 to 4 become 1.5 to 4, or 27%. An opposing study divides the odds by 1.5. That is Bayesian updating, explained from scratch in [[bayes-updating#step1|step 1 of “Bayes”]]. It also assumes that nobody picked the studies out beforehand. How news reaches you changes how much it counts; see [[why-probability-fools-us#ch2|Chapter 2 of “Monty Hall Problem and Birthday Paradox”]].
 
 Now add a partial reader, who gives a study only part of its weight when it goes against the side they started on.
 

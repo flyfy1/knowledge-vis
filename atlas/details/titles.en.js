@@ -400,6 +400,7 @@ Anchoring and adjustment: the first number drags the estimate
 Asch's conformity experiment: unanimity matters more than numbers
 Dynamic energy balance: weight approaches a new level instead of falling in a line
 Parts of the brain and their functions: lobes, cerebellum, brainstem
+Confirmation bias: testing only what will say yes
 Drug targets and receptor occupancy
 The three energy systems and critical speed
 The basic reproduction number R₀ · epidemic curves
@@ -432,6 +433,7 @@ Informational and normative influence: two kinds of conformity
 Brain lesions and double dissociation: why it takes two patients
 Metabolic adaptation: expenditure falls more than the lost tissue explains
 Averaging exponentials gives a power law
+Motivated reasoning: welcome evidence gets better marks
 Number needed to treat: how many must be treated for one to benefit
 Perceptual narrowing: ears tuned to the home language
 Present bias and hyperbolic discounting: inconsistent patience
@@ -455,6 +457,7 @@ Oral absorption, first-pass effect, and bioavailability
 The fitness–fatigue model: why training pays off late
 Genetic drift: evolution without selection
 How long a habit takes: the asymptotic curve and where "21 days" came from
+The illusory truth effect: repetition feels like truth
 Protection against infection vs severe disease
 Milgram's obedience studies and their rereading
 Partial reinforcement, extinction and the extinction burst
@@ -473,6 +476,7 @@ Effect size: how much two distributions overlap
 Blood glucose as negative feedback
 Hedonic adaptation: lottery wins, injuries and what we never get used to
 Left brain vs right brain: functions lean, people do not
+Hindsight bias: I knew it all along
 Lead time and overdiagnosis: the illusions of screening
 Mental accounting: money in separate mental jars
 The optimal gap between study sessions
@@ -486,6 +490,7 @@ What causes allergies: IgE and mast cells
 Why antibiotics do not work on viruses
 Appraisal: challenge or threat
 The tree of life: did humans evolve from monkeys?
+The Dunning–Kruger effect: how much of the chart is statistics
 The dose curve of exercise and lifespan
 Fever as a raised set point
 What fMRI measures: blood flow and a statistical threshold
@@ -505,6 +510,7 @@ The vaccinated share of cases
 The frontier of ageing research (2026)
 Authoritative parenting across cultures: warm, firm, and guan
 Availability and representativeness: what comes to mind seems common
+The backfire effect: do corrections make it worse?
 Bilingual children: each language follows its share of input, total vocabulary keeps pace
 How complex organs evolve step by step: the eye
 Brain networks and reverse inference: a lit area is not a label
@@ -531,6 +537,7 @@ The frontier of evolutionary biology (2026)
 The frontier of habit research (2026)
 The frontier of immunology (2026)
 The frontier of child language research (2026)
+Prebunking, discernment and AI (2026)
 Why we sleep: known, disputed and open (2026)
 Stress research: what held up, what fell, and the frontier (2026)
 The testing effect (retrieval practice)

@@ -421,7 +421,7 @@ Make the arguments for and against equal and discussion no longer moves the aver
 
 "Groupthink" is another idea often mentioned alongside. The psychologist Irving Janis analysed policy failures such as the Bay of Pigs in 1972 and argued that tight-knit decision groups whose leader declares a position early and who are cut off from outside views suppress dissent. The idea has been very influential, but later empirical tests have supported only parts of it; it is better used as a checklist of warning signs than as a proven law.
 
-The model weighs every argument equally, members share everything and hide nothing, and there's no social comparison; in real discussions the arguments of those who speak first or have higher status are heard more, and some arguments known to only one person never get said at all (group decision research calls this "hidden profiles"). {.take}
+The model weighs every argument equally, members share everything and hide nothing, and there's no social comparison; in real discussions the arguments of those who speak first or have higher status are heard more, and some arguments known to only one person never get said at all (group decision research calls this "hidden profiles"). For whether people also move apart when each reads the evidence alone, see [[why-we-believe-wrong-things#ch3|Confirmation Bias and the Dunning–Kruger Effect, chapter 3]]. {.take}
 
 ## How a minority changes a majority {#ch8}
 

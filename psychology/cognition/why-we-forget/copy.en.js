@@ -274,7 +274,7 @@ window.ESSAY_COPY.en = {
   /* ───── 08 ───── */
   "ch8.title": "Feeling That You Know It Is Not the Same as Remembering It",
   "ch8.law": "Study methods that feel smooth in the moment (rereading, massed practice) often lead people to overestimate what they will remember a week later. Methods that feel harder can produce better long-term retention.",
-  "ch8.p1": "If spacing and self-testing are this useful, why do most people still reread their notes several times the night before an exam? One reason is that <strong>the feeling of “I've got it” comes from how easily the material reads right now, not from how much will still be there a week later</strong>. On the fourth reread, every sentence looks familiar, so you naturally feel you know it.",
+  "ch8.p1": "If spacing and self-testing are this useful, why do most people still reread their notes several times the night before an exam? One reason is that <strong>the feeling of “I've got it” comes from how easily the material reads right now, not from how much will still be there a week later</strong>. On the fourth reread, every sentence looks familiar, so you naturally feel you know it. Statements you have heard before seem truer for a similar reason; see <a href=\"../why-we-believe-wrong-things/#ch5\">Confirmation Bias and the Dunning–Kruger Effect, chapter 5</a>.",
   "ch8.model.title": "Predictions and results (measured data)",
   "ch8.model.how": "Switch between two studies to compare which method learners thought was better with which one actually was. All the numbers are reported in the papers.",
   "ch8.model.aria": "Learners' self-judgments compared with actual performance (measured)",

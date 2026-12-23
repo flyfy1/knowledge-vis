@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2249 linked page pairs · 1403 covered by an atlas edge · 14 with no concept on one side · **832 to do**.
+2268 linked page pairs · 1415 covered by an atlas edge · 14 with no concept on one side · **839 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -3182,6 +3182,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-arguments-work#ch3` → `from-truth-tables-to-an-alu`: conditional-reasoning-forms → ?
 
+## 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself → 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things
+
+- `how-arguments-work#ch3` → `why-we-believe-wrong-things#ch2`: conditional-reasoning-forms → ?
+
 ## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 磁铁 · 铁屑显出看不见的线 / Magnets · Iron Filings Reveal Unseen Lines
 
 - `what-travels-through-empty-space` → `magnets`
@@ -3343,6 +3347,26 @@ anchor; a link to the page top has no anchor).
 
 - `how-the-brain-divides-its-work#ch4` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
 
+## 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
+
+- `why-we-believe-wrong-things#ch2` → `how-arguments-work#ch3`: ? → conditional-reasoning-forms
+
+## 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things → 三门问题和生日悖论：概率为什么总骗人 / Monty Hall Problem and Birthday Paradox: Why Probability Fools Us
+
+- `why-we-believe-wrong-things#ch3` → `why-probability-fools-us#ch2`: motivated-reasoning → information-protocol
+
+## 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things → 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick
+
+- `why-we-believe-wrong-things#ch6` → `why-we-forget#ch8`: hindsight-bias → illusion-of-learning
+
+## 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things → 疫苗是怎么保护人的 / How Vaccines Protect You and the People Around You
+
+- `why-we-believe-wrong-things#ch9` → `how-vaccines-work`: backfire-effect → ?
+
+## 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things → 聊天 AI 是怎么“写”出一句话的 / How a Chatbot Writes a Sentence
+
+- `why-we-believe-wrong-things#ch10` → `how-a-chatbot-writes#ch9`: misinformation-frontier → using-chatbots-wisely
+
 ## 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick → 过拟合 / Overfitting
 
 - `why-we-forget#ch1` → `overfitting`: forgetting-curve → ?
@@ -3368,6 +3392,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-we-forget#ch2` → `how-hybrid-attention-remembers#ch3`: mixture-of-exponentials → fast-weight-capacity
 - `why-we-forget#ch2` → `how-hybrid-attention-remembers#ch5`: mixture-of-exponentials → gated-deltanet-forgetting
+
+## 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick → 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things
+
+- `why-we-forget#ch8` → `why-we-believe-wrong-things#ch5`: illusion-of-learning → illusory-truth-effect
 
 ## 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick → 假设检验与 p 值 · 法庭模型判硬币冤不冤 / Hypothesis Testing & p-Values · A Courtroom for a Coin
 

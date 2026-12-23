@@ -142,3 +142,12 @@ Not verified: the full text of the Science erratum and the Sellier corrigendum. 
 For the registrar: link `how-arguments-work#ch3` at the end of ch2 when live; `why-probability-fools-us` is still not mentioned.
 
 Verified-By: Claude Code (claude-opus-5-6), separate review session: prose, sources, models, browser tests and canvas sweep; no human expert
+
+## Status 2026-12-23 (registrar)
+
+Registered as psychology/cognition, stage senior. 12 of the 13 proposed edges added, plus signal-detection-theory > misinformation-frontier (the method of
+the chapter 10 lab). Left out: base-rate-neglect > motivated-reasoning, because chapter 4 compares shares instead of counts, which is not base-rate neglect;
+its text link stays. backfire-effect > misinformation-frontier is a connection, not a foundation. The end of ch2 links to how-arguments-work#ch3; ch3, at
+the fair reader, links to why-probability-fools-us#ch2 with one added sentence on whether the studies were picked beforehand.
+Back-links added on numbers-lie (c1), why-we-choose-badly (ch5, ch7), why-we-go-along (ch7), why-we-forget (ch8, to ch5 here instead of ch6: that
+paragraph is about familiarity), signal-detection (step 3), hypothesis-testing (step 0) and how-arguments-work (ch3).

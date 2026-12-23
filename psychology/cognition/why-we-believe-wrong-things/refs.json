@@ -8,9 +8,19 @@
    "anchor": "step0"
   },
   {
+   "from": "ch2.limit",
+   "to": "how-arguments-work",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch3.p5",
    "to": "bayes-updating",
    "anchor": "step1"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "why-probability-fools-us",
+   "anchor": "ch2"
   },
   {
    "from": "ch3.limit",
@@ -78,17 +88,79 @@
    "anchor": "ch10"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-arguments-work",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "numbers-lie",
+   "links": [
+    {
+     "from": null,
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "hypothesis-testing",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "signal-detection",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "why-we-forget",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-we-choose-badly",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch8"
+    },
+    {
+     "from": "ch7",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-we-go-along",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
  "related": [
-  "hypothesis-testing",
   "bayes-updating",
-  "why-we-go-along",
-  "why-we-choose-badly",
-  "why-we-forget",
-  "numbers-lie",
   "how-vaccines-work",
   "how-to-read-a-medical-study",
-  "signal-detection",
   "how-a-chatbot-writes"
  ],
  "bindings": [
