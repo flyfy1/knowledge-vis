@@ -372,6 +372,13 @@ ch3.data:= [1, 2]                              ← := a JSON value that is not a
   `data-i18n-html`, with `**bold**`, `*em*`, `` `code` `` and `[[refs]]`). Headings default to `data-i18n`
   (`i18n=html` for the other). A `{.class}` line before a list sets the list's class.
 - `{{provenance}}`, `{{siteNavCss}}` and `{{siteNavJs}}` render as on template pages.
+- Where the page's HTML also holds a string from the table, it is filled from the content too: `fill=1` on a prose
+  line (the element carries the Chinese string), or `{{zh:key}}` / `{{en:key}}` in `layout.html`.
+- `page.json.missingKeys` lists keys the hand-written page already named without defining (the reader sees the key).
+- A lesson that kept its table inside `app.js` first has it moved to `i18n.js` by
+  `node scripts/move-strings.cjs <page-dir>`; sentences built from live values stay in `app.js`.
+- Never put an edit in the generated `index.html`, `copy.*.js` or `i18n.js`: the next build drops it. When a merge
+  brings such an edit (a branch made before the page was converted), move it into `content.*.md` before building.
 - No chrome, pre-fill or `data-template` is added, so `site-nav.js` treats the page as hand-written and link scans
   read the generated copy tables, as before conversion.
 - Checks: the same prose structure and key set in both languages, every slot filled and every block placed, every
