@@ -232,7 +232,7 @@ function draw3() {
   [...s3.dots].forEach(q => { if (q === r) return; ctx.fillStyle = C.text; ctx.beginPath(); ctx.arc(B.x(q), B.y(M.levelAt(L1, q)), 3.4, 0, 7); ctx.fill(); });
   ctx.fillStyle = C.cyan; ctx.beginPath(); ctx.arc(B.x(r), B.y(L), 6, 0, 7); ctx.fill(); ctx.restore();
   vline(ctx, B.x(r), B.P.t, B.P.b, C.cyan, 1.2, [4, 4], 0.6);
-  $('r3').textContent = t('s3readout', { L1, r: fmt(r, 1), L: fmt(L, 1), pk: sig(pk, 2), risk: L >= 85 ? t('s3risk') : '' });
+  $('r3').textContent = t(r === 1 ? 's3readout1' : 's3readout', { L1, r: fmt(r, 1), L: fmt(L, 1), pk: sig(pk, 2), risk: L >= 85 ? t('s3risk') : '' });
 }
 
 /* ---------- step 4: timbre is the mix of harmonics ---------- */

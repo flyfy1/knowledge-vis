@@ -44,6 +44,7 @@ When you speak, the air at your lips does not end up inside your friend’s ear.
 ::: html step0-2
 lg0Red: "Red dot: the parcel we follow"
 lg0Comp: "Orange line: centre of a compression"
+lg0Home: "Dashed line: the red parcel’s home position"
 lg0Trace: "Red and orange lines in the film: where they have been"
 fLabel0: "Source frequency f (vibrations per second)"
 stepQ: "Advance 1/4 period"
@@ -82,7 +83,7 @@ fLabel1: "Frequency f"
 What to watch: drag the frequency and the cyan curve bunches up while the orange bracket marking T shrinks. When you let go, the curve you just had stays behind as a grey dashed line for comparison. Try 440 Hz — the A an orchestra tunes to (A4 on a piano), with T about 2.27 ms. {#s1hint .hint i18n=text}
 
 ::: strings
-s1readout: "f = {f} Hz → period T = 1 ÷ {f} Hz = {T} ms; the 20 ms shown hold {n} full periods (20 ms × f). Nearest piano key: {note} ({nf} Hz)."
+s1readout: "f = {f} Hz → period T = 1 ÷ {f} Hz = {T} ms; the 20 ms shown hold {n} periods (20 ms × f). Nearest piano key: {note} ({nf} Hz)."
 :::
 
 ## How long is a sound wave? Wavelength, speed and v = f·λ {#step1 h2=s2t pre=1}
@@ -156,7 +157,7 @@ s2range: "In air at 20 °C, 20 Hz has a wavelength of {l1} m, as tall as a five-
 
 Which frequencies can people hear? {#bdh .sub tag=h3 i18n=text}
 
-Find out who hears what. The scale runs from 1 Hz to 1,000,000 Hz, and each step to the right is ten times higher. The bars show the notes of a piano and what three animals hear (<a class="xlink" href="https://www.lsu.edu/vetmed/deafness/hearingrange.php" rel="noopener">Louisiana State University’s table</a>). Drag the frequency. {#bde .explain}
+Find out who hears what. The scale runs from 1 Hz to 1,000,000 Hz, and each step to the right is ten times higher. The bars show the notes of a piano and what three animals hear (<a class="xlink" href="https://www.lsu.edu/vetmed/deafness/hearingrange.php" rel="noopener">Louisiana State University’s table</a>). Drag the frequency: bars that contain it are cyan, the others grey. {#bde .explain}
 
 ::: html step5-4
 c9: "Frequency scale with infrasound, audible sound, ultrasound and the hearing of some animals"
@@ -230,6 +231,7 @@ What to watch: keep “Loudness at 1 m” fixed and drag the distance to 2, 4, 8
 ::: strings
 c3a: "Pressure swing at your ear (250 Hz example; up: Pa)"
 c3b: "Loudness L against distance r (across: m, up: dB)"
+s3readout1: "{L1} dB at 1 m: this is the starting point, with a pressure amplitude of {pk} Pa. {risk}"
 s3readout: "{L1} dB at 1 m; at r = {r} m, p is 1/{r} of its 1 m value, so L = {L1} − 20·log₁₀ {r} = {L} dB, with a pressure amplitude of {pk} Pa. {risk}"
 s3risk: "That is above 85 dB: around 8 hours a day somewhere this loud damages hearing over time."
 :::

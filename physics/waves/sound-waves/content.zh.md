@@ -44,6 +44,7 @@ s0k: "传的是什么"
 ::: html step0-2
 lg0Red: "红点：盯住的一团空气"
 lg0Comp: "橙线：密部的中心"
+lg0Home: "虚线：红点原来的位置"
 lg0Trace: "胶片里的红线和橙线：它们走过的位置"
 fLabel0: "声源频率 f（每秒振动次数）"
 stepQ: "前进 1/4 个周期"
@@ -82,7 +83,7 @@ fLabel1: "频率 f"
 观察顺序：拖「频率」，看青色曲线变密、橙色括号标出的 T 变短；松手后，刚才那条曲线会留成灰色虚线，方便对比。试一试 440 Hz：这是乐队调音用的 A 音（钢琴上的 A4），T 约 2.27 ms。 {#s1hint .hint i18n=text}
 
 ::: strings
-s1readout: "f = {f} Hz → 周期 T = 1 ÷ {f} Hz = {T} ms；图里 20 ms 内有 {n} 个完整周期（20 ms × f）。最接近钢琴上的 {note} 键（{nf} Hz）。"
+s1readout: "f = {f} Hz → 周期 T = 1 ÷ {f} Hz = {T} ms；图里 20 ms 内有 {n} 个周期（20 ms × f）。最接近钢琴上的 {note} 键（{nf} Hz）。"
 :::
 
 ## 声音的波长有多长？v = f·λ {#step1 h2=s2t pre=1}
@@ -156,7 +157,7 @@ s2range: "在 20 ℃ 空气里，20 Hz 的波长是 {l1} m，有五六层楼那�
 
 人能听到哪些频率？ {#bdh .sub tag=h3 i18n=text}
 
-看看谁能听到什么。刻度从 1 Hz 到 1 000 000 Hz，每向右一大格就是 10 倍。横条是钢琴的音和三种动物能听到的范围（<a class="xlink" href="https://www.lsu.edu/vetmed/deafness/hearingrange.php" rel="noopener">路易斯安那州立大学的数据表</a>）。拖动频率。 {#bde .explain}
+看看谁能听到什么。刻度从 1 Hz 到 1 000 000 Hz，每向右一大格就是 10 倍。横条是钢琴的音和三种动物能听到的范围（<a class="xlink" href="https://www.lsu.edu/vetmed/deafness/hearingrange.php" rel="noopener">路易斯安那州立大学的数据表</a>）。拖动频率：包含这个频率的横条是青色，其余是灰色。 {#bde .explain}
 
 ::: html step5-4
 c9: "频率刻度：次声、可听声、超声，以及几种动物的听觉范围"
@@ -230,6 +231,7 @@ clearDots: "清空白点"
 ::: strings
 c3a: "你耳边的压强起伏（以 250 Hz 的声音为例；纵轴：Pa）"
 c3b: "响度 L 随距离 r 的变化（横轴：m，纵轴：dB）"
+s3readout1: "1 m 处 {L1} dB：这就是起点，压强振幅 {pk} Pa。{risk}"
 s3readout: "1 m 处 {L1} dB；在 r = {r} m 处，p 变成 1 m 处的 1/{r}，L = {L1} − 20·lg {r} = {L} dB，压强振幅 {pk} Pa。{risk}"
 s3risk: "已在 85 dB 以上：每天约 8 小时待在这样响的地方，日久会损伤听力。"
 :::
