@@ -4303,8 +4303,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-we-know-what-causes-what-20261202",
       "kind": "original",
-      "sourceRevision": "dd0d1ac5f472ef22d8af13e4e9ffca1a20fff786",
-      "previousSourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16",
+      "sourceRevision": "dd9491aeddb14b8d1b7448f542f7615450553161",
+      "previousSourceRevision": "dd0d1ac5f472ef22d8af13e4e9ffca1a20fff786",
       "scope": {
         "zh": "整篇长文从零编写：相关从哪里来；随机分组为什么管用；不能做实验时：前后对比加对照组；借一个只影响原因的变量；门槛两边的人；实验多大才够，结论能重复吗；前沿在哪；收尾：读一条“研究发现”，问三件事",
         "en": "Whole essay written from scratch: Where Correlation Comes From; Why Random Assignment Works; When You Cannot Experiment: Before-and-After Plus a Control Group; Borrowing a Variable That Moves Only the Cause; People on Either Side of a Cut-Off; How Big a Study Must Be, and Do Results Replicate?; Where the Frontier Is; Wrap-up: Reading a \"Study Finds\" Headline, Three Questions"
@@ -5414,7 +5414,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-science-decides-20261223",
       "kind": "original",
-      "sourceRevision": "b96a03db2dc2191846d8f48cdb777b5cfc40a51d",
+      "sourceRevision": "dd9491aeddb14b8d1b7448f542f7615450553161",
       "previousSourceRevision": "b96a03db2dc2191846d8f48cdb777b5cfc40a51d",
       "scope": {
         "zh": "整篇长文从零编写：可证伪性是什么意思？；理论为什么永远不能被证明？；预测错了，理论就该扔掉吗？；为什么冒险的预测说对了更有分量？；简单的理论更可能是对的吗？；什么是范式转移？；科学和伪科学怎么区分？；科学共识算不算证据？；科学家为什么会错很久？；重复危机之后，科学在怎么改？；听到一个新说法，该问哪五个问题？",
