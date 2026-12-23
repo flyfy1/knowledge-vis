@@ -205,7 +205,7 @@ window.ESSAY_COPY.zh = {
   "ch7.title": "一期和很多期：波动拖累",
   "toc.ch7": "波动拖累",
   "ch7.law": "涨 50% 再跌 50%，不是回到原点，是剩 75%。平均每年回报 μ、波动 σ 的资产，长期复利的增长率约为 μ − σ²/2：同样的平均回报，波动越大，长期越少。每天再平衡的 L 倍杠杆产品，增长率是 r + L(μ − r) − L²σ²/2，杠杆越高，扣得越多。",
-  "ch7.p1": "前六章都是“一期”的：一年后的平均回报和波动。可钱是一期接一期滚的（<a href=\"../../../variants/claude-code/compound-interest/\">复利</a>），每一期的回报要乘起来，不是加起来。乘法里，跌的伤害比涨的帮助大：100 元涨 50% 是 150，再跌 50% 是 75。两期的算术平均回报是 0，实际却亏了 25%。",
+  "ch7.p1": "前六章都是“一期”的：一年后的平均回报和波动。可钱是一期接一期滚的（<a href=\"../../rates/compound-interest/\">复利</a>），每一期的回报要乘起来，不是加起来。乘法里，跌的伤害比涨的帮助大：100 元涨 50% 是 150，再跌 50% 是 75。两期的算术平均回报是 0，实际却亏了 25%。",
   "dg.halves.cap": "图 6　同样一涨一跌 50%，顺序无所谓，结果都是 75：(1 + 0.5)(1 − 0.5) = 0.75。算术平均回报是 0，几何平均是每期 −13.4%。按比例画。",
   "dg.halves.aria": "示意图：从 100 出发，一条路先涨到 150 再跌到 75，另一条路先跌到 50 再涨到 75",
   "dg.halves.start": "起点 100",
@@ -370,7 +370,7 @@ window.ESSAY_COPY.zh = {
   "site.rel.3": "<a href=\"../../../variants/claude-code/vectors/\">向量 · 有方向的量</a>",
   "site.rel.4": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>",
   "site.rel.5": "<a href=\"../../../variants/claude-code/monte-carlo/\">蒙特卡洛 · 撒豆子算 π</a>",
-  "site.rel.6": "<a href=\"../../../variants/claude-code/compound-interest/\">复利与贴现 · 时间是钱的形状</a>",
+  "site.rel.6": "<a href=\"../../rates/compound-interest/\">复利与贴现 · 时间是钱的形状</a>",
   "site.rel.7": "<a href=\"../../../variants/claude-code/expected-value/\">期望 · 彩票、骰子、保险放在同一台秤上</a>",
   "site.rel.8": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>"
 };

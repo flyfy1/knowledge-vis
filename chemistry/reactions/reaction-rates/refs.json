@@ -48,12 +48,12 @@
    "from": "combustion-triangle",
    "links": [
     {
-     "from": "step5",
+     "from": "step4",
      "to": "step3"
     },
     {
      "from": "step5",
-     "to": "step2"
+     "to": "step3"
     }
    ]
   },

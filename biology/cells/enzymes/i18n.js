@@ -30,14 +30,16 @@ const STR={
     s2t: "温度：先加快，再因变性而崩溃",
     nav2: "2 温度",
     s2e: "这一步要回答：为什么升温先让酶变快，太热又让它失效？温度升高，分子碰撞更剧烈，反应本身加快（温度每升高 10 °C，速率约为原来的 2 倍，见活化能页）；但酶是蛋白质，温度过高会<strong>变性</strong>（立体结构被破坏，活性中心变形，通常不可逆）。两条曲线乘在一起：灰色虚线是“只考虑加快”，青色是仍保持折叠状态的酶比例（我们取一半变性发生在 50 °C），橙色是它们的乘积——活性曲线，峰值处是<strong>最适温度</strong>。本页的峰值约在 46 °C，是由“50 °C 时一半变性”这个假设算出来的。真实的酶各不相同，而且测的时间越长，高温下变性的酶越多，测出的最适温度就越低。面粉里的酶怎样给酵母准备糖，见<a href=\"../../../food/cooking/how-bread-rises/#ch4\">《面团是怎么变成面包和馒头的》第 4 章</a>。",
-    s2cool: "煮过的酶冷却后能恢复吗？把温度拉到 60 °C，按「加热，冷却到 37 °C，再测」。绿点是回到 37 °C 后测到的活性，画在曾经加热到的温度上方。本页的模型假设展开的酶不会再折回去，所以被高温毁掉的活性就回不来了。低温不同：它只让酶变慢，升温后速度就回来。",
-    bHeat: "加热，冷却到 37 °C，再测",
+    s2cool: "煮过的酶冷却后能恢复吗？把温度拉到 60 °C，按「在 T 下放置，回到 37 °C，再测」。绿点是回到 37 °C 后测到的活性，画在这管酶到过的最高温度上方。本页的模型假设展开的酶不会再折回去，所以被高温毁掉的活性就回不来了。低温不同：它只让酶变慢，升温后速度就回来。换一管新的，用 5 °C 试试。",
+    s2real: "真实的试管有三点不同。时间也算数：60 °C 下放十分钟，比放十秒毁掉更多的酶，再加热一次又会毁掉一些；本页的模型只看到过的最高温度。有些小的酶，例如核糖核酸酶 A，冷却后能折回去。温泉微生物的酶，例如 PCR 用的 Taq 聚合酶，到 70 °C 以上仍能工作。",
+    bHeat: "在 T 下放置，回到 37 °C，再测",
     bFresh: "换一管新的",
     s2o: "把温度从 0 拉到 80 °C：活性先上升、过了最适温度后突然下降；对照读数里的最适温度；注意在 37 °C 与 45 °C 之间，活性随温度怎样变化。",
     lT: "温度 T（°C）",
     r2: "T = {t} °C：加快因子 {rate}（相对 37 °C），保持折叠的比例 {fold}%，活性 {act}（相对最大值 {pct}%）；最适温度约 {topt} °C。",
-    cool0: "新的一管：还没有加热过。",
+    cool0: "新的一管：还没有处理过。",
     cool1: "最高加热到 {t} °C，再冷却：在 37 °C 时的速度是新鲜酶的 {p}%。",
+    cool2: "最高只到过 {t} °C，再回到 37 °C：和新鲜的酶一样快。低温让它变慢，但没有毁掉它。",
     s3t: "pH：每种酶有自己的最适 pH",
     nav3: "3 pH",
     s3e: "这一步要回答：为什么胃里的酶到了小肠就不工作了？酶的活性依赖几个关键基团带电的状态，pH 改变会改变它们的电荷，进而改变活性中心的形状。本页用简单的两个电离步骤：活性 = 1/(1 + 10^(pK₁ − pH) + 10^(pH − pK₂))，在 pK₁ 与 pK₂ 的中间最高。三种酶的最适 pH 不同：胃蛋白酶约 2，唾液淀粉酶约 7，胰蛋白酶约 8。",
@@ -93,7 +95,7 @@ const STR={
     "site.bl.3": "<a href=\"../../../food/cooking/how-bread-rises/\">面团是怎么变成面包和馒头的</a>：<a href=\"../../../food/cooking/how-bread-rises/#ch4\">该文第 4 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.4": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
     "site.bl.5": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch2\">该文第 2 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
-    "site.bl.6": "<a href=\"../../../health/medicine/how-drugs-work/\">药是怎么起作用的</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../health/medicine/how-drugs-work/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.6": "<a href=\"../../../health/medicine/how-drugs-work/\">药是怎么起作用的</a>：→ <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../health/medicine/how-drugs-work/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     docTitle: "Enzymes: How They Work, What Affects Them, Enzyme Units",
@@ -125,14 +127,16 @@ const STR={
     s2t: "Temperature: faster at first, then a collapse from denaturation",
     nav2: "2 Temperature",
     s2e: "This step answers: why does warming first speed an enzyme up and then stop it? Warming makes molecules collide harder, so the reaction itself speeds up (about 2× per 10 °C, see the activation-energy lesson); but an enzyme is a protein, and at high temperature it <strong>denatures</strong> (its three-dimensional structure is destroyed, the active site is deformed, usually for good). The two curves are multiplied: the grey dashed line is \"speed-up only\", the cyan line is the fraction of enzyme still folded (half denatured at 50 °C here), and the orange line is their product, the activity curve, whose peak is the <strong>optimum temperature</strong>. Here it falls at about 46 °C, which follows from the assumed 50 °C midpoint. Real enzymes differ, and a longer test gives a lower optimum, because more of the enzyme denatures while you measure. For how enzymes in flour make sugar for yeast, see <a href=\"../../../food/cooking/how-bread-rises/#ch4\">How Dough Becomes Bread, chapter 4</a>.",
-    s2cool: "Does cooling bring a cooked enzyme back? Set the temperature to 60 °C and press “Heat, cool to 37 °C, measure”. The green dot is the activity measured back at 37 °C, drawn above the temperature the tube was heated to. In this model unfolded enzyme never refolds, so what heat has taken away stays lost. Cold is different: it only slows the enzyme, and warming brings the speed back.",
-    bHeat: "Heat, cool to 37 °C, measure",
+    s2cool: "Does cooling bring a cooked enzyme back? Set the temperature to 60 °C and press “Hold at T, return to 37 °C, measure”. The green dot is the activity measured back at 37 °C, drawn above the highest temperature the tube has seen. In this model unfolded enzyme never refolds, so what heat has taken away stays lost. Cold is different: it only slows the enzyme, and warming brings the speed back. Try 5 °C with a fresh tube.",
+    s2real: "Real tubes differ in three ways. Time counts: ten minutes at 60 °C destroy more enzyme than ten seconds, and a second heating destroys more again, while this model looks only at the highest temperature. Some small enzymes, such as ribonuclease A, can fold back when they cool. And enzymes from hot-spring microbes, such as the Taq polymerase used in PCR, still work above 70 °C.",
+    bHeat: "Hold at T, return to 37 °C, measure",
     bFresh: "Fresh tube",
     s2o: "Drag the temperature from 0 to 80 °C: activity rises, then falls abruptly past the optimum; compare with the optimum in the readout; between 37 °C and 45 °C notice how activity changes with temperature.",
     lT: "Temperature T (°C)",
     r2: "T = {t} °C: speed-up factor {rate} (relative to 37 °C), folded fraction {fold}%, activity {act} ({pct}% of the maximum); optimum temperature about {topt} °C.",
-    cool0: "Fresh tube: not heated yet.",
+    cool0: "Fresh tube: not treated yet.",
     cool1: "Heated to {t} °C at most, then cooled: at 37 °C it works at {p}% of the speed of a fresh tube.",
+    cool2: "Never above {t} °C, then brought to 37 °C: it works as fast as a fresh tube. Cold slowed it but destroyed nothing.",
     s3t: "pH: each enzyme has its own optimum",
     nav3: "3 pH",
     s3e: "This step answers: why does a stomach enzyme stop working in the small intestine? An enzyme's activity depends on the charge state of a few key groups, and pH changes their charge and thereby the shape of the active site. This page uses a simple two-step ionisation: activity = 1/(1 + 10^(pK₁ − pH) + 10^(pH − pK₂)), highest midway between pK₁ and pK₂. The three enzymes have different optima: pepsin about 2, salivary amylase about 7 and trypsin about 8.",
@@ -188,7 +192,7 @@ const STR={
     "site.bl.3": "<a href=\"../../../food/cooking/how-bread-rises/\">How Dough Becomes Bread</a>: <a href=\"../../../food/cooking/how-bread-rises/#ch4\">its chapter 4</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.4": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
     "site.bl.5": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch2\">its chapter 2</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
-    "site.bl.6": "<a href=\"../../../health/medicine/how-drugs-work/\">How Drugs Work</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../health/medicine/how-drugs-work/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.6": "<a href=\"../../../health/medicine/how-drugs-work/\">How Drugs Work</a>: → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../health/medicine/how-drugs-work/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 

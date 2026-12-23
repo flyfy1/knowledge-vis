@@ -369,14 +369,14 @@ window.ESSAY_COPY.en = {
   "site.bl.1": "<a href=\"../why-we-age/\">Why We Age</a>: <a href=\"../why-we-age/#ch11\">its chapter 11</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.2": "<a href=\"../../evidence/how-to-read-a-medical-study/\">How to Read a Medical Study</a>: <a href=\"../../evidence/how-to-read-a-medical-study/#ch2\">its chapter 2</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.3": "<a href=\"../../../probability/inference/bayes-diagnostics/\">Bayes Diagnostics · What Does a Positive Mean?</a>: <a href=\"../../../probability/inference/bayes-diagnostics/#step3\">its step 3</a> → <a href=\"#ch4\">this page chapter 4</a>",
-  "site.bl.4": "<a href=\"../../../probability/stochastic/markov-chains/\">Markov Chains · The Next Step Depends Only on Now</a>: <a href=\"../../../probability/stochastic/markov-chains/#step3\">its step 3</a> → <a href=\"#ch1\">this page chapter 1</a>",
-  "site.bl.5": "<a href=\"../../../psychology/behaviour/how-habits-form/\">Habit Formation: How Habits Form, and How Long It Takes</a>: <a href=\"../../../psychology/behaviour/how-habits-form/#ch8\">its chapter 8</a> → <a href=\"#ch11\">this page chapter 11</a>",
-  "site.bl.6": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch1\">its chapter 1</a> → <a href=\"#ch5\">this page chapter 5</a>",
-  "site.bl.7": "<a href=\"../../../psychology/emotion/what-stress-does/\">What Stress Does to Your Body and Brain</a>: <a href=\"../../../psychology/emotion/what-stress-does/#ch4\">its chapter 4</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.4": "<a href=\"../../../psychology/behaviour/how-habits-form/\">Habit Formation: How Habits Form, and How Long It Takes</a>: <a href=\"../../../psychology/behaviour/how-habits-form/#ch8\">its chapter 8</a> → <a href=\"#ch11\">this page chapter 11</a>",
+  "site.bl.5": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch1\">its chapter 1</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.6": "<a href=\"../../../psychology/emotion/what-stress-does/\">What Stress Does to Your Body and Brain</a>: <a href=\"../../../psychology/emotion/what-stress-does/#ch4\">its chapter 4</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/action-potential/\">Action Potentials · How One Pulse Travels</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/neuroscience-basics/\">Neuroscience Basics · From Rest to Spike</a>",
-  "site.rel.3": "<a href=\"../../../biology/body/body-in-balance/\">How the Body Keeps Things Steady</a>",
-  "site.rel.4": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>",
-  "site.rel.5": "<a href=\"../how-the-immune-system-decides/\">How the Immune System Works: Telling Friend from Foe</a>"
+  "site.rel.1": "<a href=\"../../../probability/stochastic/markov-chains/\">Markov Chains Explained: Transition Matrix, Steady State, Examples</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/action-potential/\">Action Potentials · How One Pulse Travels</a>",
+  "site.rel.3": "<a href=\"../../../variants/claude-code/neuroscience-basics/\">Neuroscience Basics · From Rest to Spike</a>",
+  "site.rel.4": "<a href=\"../../../biology/body/body-in-balance/\">How the Body Keeps Things Steady</a>",
+  "site.rel.5": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>",
+  "site.rel.6": "<a href=\"../how-the-immune-system-decides/\">How the Immune System Works: Telling Friend from Foe</a>"
 };

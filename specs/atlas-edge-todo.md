@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2371 linked page pairs · 1490 covered by an atlas edge · 14 with no concept on one side · **867 to do**.
+2382 linked page pairs · 1500 covered by an atlas edge · 14 with no concept on one side · **868 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -49,7 +49,7 @@ anchor; a link to the page top has no anchor).
 
 - `how-vaccines-work#ch8` → `bayes-diagnostics`: reading-vaccine-numbers → ?
 
-## 一点点二氧化碳 · 地球为什么会变暖 / A Little CO₂ · Why the Planet Warms → 地球公转与四季 / Earth’s Orbit & the Seasons
+## 一点点二氧化碳 · 地球为什么会变暖 / A Little CO₂ · Why the Planet Warms → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
 
 - `why-the-planet-warms#ch1` → `seasons-orbit#step0`: planetary-energy-balance → ?
 
@@ -529,7 +529,7 @@ anchor; a link to the page top has no anchor).
 
 - `lens#step5` → `gravitational-lensing#step0`
 
-## 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples → 声音是波 · 看见自己的声音 / Sound Is a Wave · Seeing Your Own Voice
+## 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
 
 - `interference#step7` → `sound-waves#step2`
 
@@ -546,10 +546,16 @@ anchor; a link to the page top has no anchor).
 
 - `complex-numbers#step6` → `eigenvectors#step2`
 
-## 驻波 · 原地起伏的波 / Standing Waves · The Wave That Stays in Place → 三角函数 · 单位圆 / Trigonometric Functions · The Unit Circle
+## 驻波：形成、波节与波腹、公式和常见例子 / Standing Waves: Nodes, Antinodes, Equations and Examples → 三角函数 · 单位圆 / Trigonometric Functions · The Unit Circle
 
 - `standing-wave#step0` → `trigonometry#step2`
 - `standing-wave#step6` → `trigonometry#step2`
+
+## 驻波：形成、波节与波腹、公式和常见例子 / Standing Waves: Nodes, Antinodes, Equations and Examples → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
+
+- `standing-wave#step3` → `sound-waves#step1`: ? → sound-waves
+- `standing-wave#step3` → `sound-waves#step3`
+- `standing-wave#step6` → `sound-waves#step3`
 
 ## 负数 · 0 以下的世界 / Negative Numbers · The World Below Zero → 分数 · 把整体切开来数 / Fractions · Cutting the Whole to Count
 
@@ -630,7 +636,7 @@ anchor; a link to the page top has no anchor).
 
 - `pid-control#step5` → `laplace#step4`: ? → poles
 
-## 轨道运动 · 椭圆、速度与凌日 / Orbital Motion · Ellipses, Speed & Transits → 地球公转与四季 / Earth’s Orbit & the Seasons
+## 轨道运动 · 椭圆、速度与凌日 / Orbital Motion · Ellipses, Speed & Transits → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
 
 - `kepler-orbits#step0` → `seasons-orbit#step0`: kepler-orbits → ?
 - `kepler-orbits#step6` → `seasons-orbit#step0`
@@ -669,12 +675,12 @@ anchor; a link to the page top has no anchor).
 - `buoyancy-archimedes#step5` → `density#step3`
 - `buoyancy-archimedes#step5` → `density#step4`
 
-## 燃烧三要素 / The Fire Triangle → 反应速率 · 数一数成功碰撞 / Reaction Rates · Counting Successful Collisions
+## 燃烧三要素（火三角）：可燃物、氧气、温度与灭火原理 / The Fire Triangle: Fuel, Oxygen, Heat, and How to Break It → 反应速率 · 数一数成功碰撞 / Reaction Rates · Counting Successful Collisions
 
+- `combustion-triangle#step4` → `reaction-rates#step3`
 - `combustion-triangle#step5` → `reaction-rates#step3`
-- `combustion-triangle#step5` → `reaction-rates#step2`
 
-## 燃烧三要素 / The Fire Triangle → 质量守恒 · 原子一个都不丢 / Mass Conservation · Not a Single Atom Lost
+## 燃烧三要素（火三角）：可燃物、氧气、温度与灭火原理 / The Fire Triangle: Fuel, Oxygen, Heat, and How to Break It → 质量守恒 · 原子一个都不丢 / Mass Conservation · Not a Single Atom Lost
 
 - `combustion-triangle#step5` → `mass-conservation#step4`
 
@@ -706,7 +712,7 @@ anchor; a link to the page top has no anchor).
 
 - `dna-replication#step5` → `genetics-probability#step0`
 
-## 多普勒效应 · 驶近变尖，驶远变沉 / The Doppler Effect · Higher as It Approaches, Lower as It Leaves → 驻波 · 原地起伏的波 / Standing Waves · The Wave That Stays in Place
+## 多普勒效应 · 驶近变尖，驶远变沉 / The Doppler Effect · Higher as It Approaches, Lower as It Leaves → 驻波：形成、波节与波腹、公式和常见例子 / Standing Waves: Nodes, Antinodes, Equations and Examples
 
 - `doppler-effect#step5` → `standing-wave#step0`
 
@@ -849,8 +855,9 @@ anchor; a link to the page top has no anchor).
 
 - `resonance#step5` → `interference#step3`
 
-## 地球公转与四季 / Earth’s Orbit & the Seasons → 气候能量账本 · 太阳光如何变成温度 / Climate Energy Ledger · How Sunlight Becomes Temperature
+## 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons → 气候能量账本 · 太阳光如何变成温度 / Climate Energy Ledger · How Sunlight Becomes Temperature
 
+- `seasons-orbit#step2` → `climate-energy#step0`: seasons-orbit → ?
 - `seasons-orbit#step5` → `climate-energy#step0`
 
 ## 滴定曲线 · 终点附近 pH 的“悬崖” / Titration Curves · The pH Cliff Near the End Point → 酸碱平衡 · 分子在两边来回走 / Acid–Base Equilibrium · Molecules Move Both Ways
@@ -1065,7 +1072,7 @@ anchor; a link to the page top has no anchor).
 
 - `sound-vibration#step5` → `music-theory#step0`: ? → musical-intervals
 
-## 声音从振动来 · 米粒会跳的鼓 / Sound from Vibration · A Drum with Jumping Rice → 驻波 · 原地起伏的波 / Standing Waves · The Wave That Stays in Place
+## 声音从振动来 · 米粒会跳的鼓 / Sound from Vibration · A Drum with Jumping Rice → 驻波：形成、波节与波腹、公式和常见例子 / Standing Waves: Nodes, Antinodes, Equations and Examples
 
 - `sound-vibration#step5` → `standing-wave#step0`
 
@@ -1085,13 +1092,19 @@ anchor; a link to the page top has no anchor).
 
 - `three-views#step5` → `coordinate-plane#step1`
 
-## 水的循环 · 一滴水的旅行 / The Water Cycle · One Drop’s Journey → 气候能量账本 · 太阳光如何变成温度 / Climate Energy Ledger · How Sunlight Becomes Temperature
+## 水循环：蒸发、凝结、降水、径流的过程和顺序 / The Water Cycle: Steps in Order, From Evaporation to Runoff → 压强 / Pressure
 
-- `water-cycle#step5` → `climate-energy#step0`
+- `water-cycle#step1` → `pressure#step3`
+- `water-cycle#step8` → `pressure#step3`
 
-## 水的循环 · 一滴水的旅行 / The Water Cycle · One Drop’s Journey → 气候反馈 · 一笔一笔对上能量账 / Climate Feedback · Balance the Energy Ledger
+## 水循环：蒸发、凝结、降水、径流的过程和顺序 / The Water Cycle: Steps in Order, From Evaporation to Runoff → 气候反馈 · 一笔一笔对上能量账 / Climate Feedback · Balance the Energy Ledger
 
 - `water-cycle#step5` → `climate-feedback#step0`
+- `water-cycle#step8` → `climate-feedback#step0`
+
+## 水循环：蒸发、凝结、降水、径流的过程和顺序 / The Water Cycle: Steps in Order, From Evaporation to Runoff → 气候能量账本 · 太阳光如何变成温度 / Climate Energy Ledger · How Sunlight Becomes Temperature
+
+- `water-cycle#step8` → `climate-energy#step0`
 
 ## 小波 · 让窗口随频率伸缩 / Wavelets · Windows That Stretch With Frequency → 采样与混叠 · 偷看得太懒，就会看错 / Sampling & Aliasing · Peek Too Lazily and You'll See It Wrong
 
@@ -1109,7 +1122,7 @@ anchor; a link to the page top has no anchor).
 
 - `hashing#step5` → `monte-carlo#step1`
 
-## 大气环流与季风 · 风从哪里来 / Atmospheric Circulation & Monsoons · Where Winds Come From → 经纬网 / Latitude & Longitude
+## 大气环流与季风 · 风从哪里来 / Atmospheric Circulation & Monsoons · Where Winds Come From → 经度和纬度：怎么读、怎么写，一度有多少千米 / Latitude and Longitude: How to Read and Write Coordinates
 
 - `atmospheric-circulation#step5` → `latitude-longitude#step0`
 
@@ -1164,11 +1177,7 @@ anchor; a link to the page top has no anchor).
 
 ## 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money → 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From
 
-- `compound-interest#step5` → `logistic-growth#step0`
-
-## 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
-
-- `compound-interest#step5` → `probability-distribution#step1`
+- `compound-interest#step6` → `logistic-growth#step0`
 
 ## 排列与组合 · 数清楚有多少种 / Permutations & Combinations · Counting How Many Ways → 数论与组合 · 把结构算出来 / Number Theory & Counting · Compute the Structure
 
@@ -1213,7 +1222,7 @@ anchor; a link to the page top has no anchor).
 - `gravity-orbits#step0` → `gravitational-lensing#step0`
 - `gravity-orbits#step5` → `gravitational-lensing#step0`
 
-## 万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走 / Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape → 地球公转与四季 / Earth’s Orbit & the Seasons
+## 万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走 / Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
 
 - `gravity-orbits#step5` → `seasons-orbit#step1`
 
@@ -1225,13 +1234,9 @@ anchor; a link to the page top has no anchor).
 
 - `hypothesis-testing#step5` → `binomial-normal#step0`
 
-## 马尔可夫链 · 下一步只看现在 / Markov Chains · The Next Step Depends Only on Now → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
+## 马尔可夫链：转移矩阵、稳态分布和例子 / Markov Chains Explained: Transition Matrix, Steady State, Examples → 概率与频率 · 转得越多，越贴近概率 / Probability & Frequency · The More Spins, the Closer to the Probability
 
-- `markov-chains#step5` → `binomial-normal#step0`
-
-## 马尔可夫链 · 下一步只看现在 / Markov Chains · The Next Step Depends Only on Now → 概率与频率 · 转得越多，越贴近概率 / Probability & Frequency · The More Spins, the Closer to the Probability
-
-- `markov-chains#step5` → `probability-frequency#step0`
+- `markov-chains#step8` → `probability-frequency#step4`
 
 ## 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger → 杠杆与滑轮 · 支点挪一挪，省力见分晓 / Levers & Pulleys · Move the Fulcrum, Feel the Trade
 
@@ -1274,7 +1279,7 @@ anchor; a link to the page top has no anchor).
 
 - `prisoners-dilemma#step5` → `logistic-growth#step2`: ? → logistic-growth
 
-## 抛体与圆周 · 一直在掉，但总掉不到地上 / Projectiles & Circular Motion · Always Falling, Never Landing → 地球公转与四季 / Earth’s Orbit & the Seasons
+## 抛体与圆周 · 一直在掉，但总掉不到地上 / Projectiles & Circular Motion · Always Falling, Never Landing → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
 
 - `projectile-circular#step5` → `seasons-orbit#step0`
 
@@ -1322,10 +1327,6 @@ anchor; a link to the page top has no anchor).
 
 - `rsa-encryption#step5` → `division-remainder#step3`
 
-## 地震波探地心 · 地核是被波“照”出来的 / Seismic Waves · The Core Was “Lit Up” by Waves → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
-
-- `seismic-waves#step5` → `interference#step0`
-
 ## 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains → 找规律 · 不画也能报出第 100 个 / Patterns · Name the 100th Without Drawing It
 
 - `sequences-series#step5` → `patterns-sequences#step0`
@@ -1350,23 +1351,33 @@ anchor; a link to the page top has no anchor).
 
 - `solid-geometry#step5` → `perimeter-area#step0`
 
-## 声音是波 · 看见自己的声音 / Sound Is a Wave · Seeing Your Own Voice → 声音从振动来 · 米粒会跳的鼓 / Sound from Vibration · A Drum with Jumping Rice
+## 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness → 声音从振动来 · 米粒会跳的鼓 / Sound from Vibration · A Drum with Jumping Rice
 
-- `sound-waves#step0` → `sound-vibration#step1`
+- `sound-waves#step0` → `sound-vibration#step0`
 - `sound-waves#step5` → `sound-vibration#step2`: ? → sound-vibration
+- `sound-waves#step7` → `sound-vibration#step1`
 
-## 声音是波 · 看见自己的声音 / Sound Is a Wave · Seeing Your Own Voice → 驻波 · 原地起伏的波 / Standing Waves · The Wave That Stays in Place
+## 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness → X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body
+
+- `sound-waves#step5` → `how-we-see-inside-the-body`
+
+## 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness → 多普勒效应 · 驶近变尖，驶远变沉 / The Doppler Effect · Higher as It Approaches, Lower as It Leaves
+
+- `sound-waves#step1` → `doppler-effect#step1`: sound-waves → ?
+- `sound-waves#step6` → `doppler-effect#step1`
+
+## 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness → 驻波：形成、波节与波腹、公式和常见例子 / Standing Waves: Nodes, Antinodes, Equations and Examples
 
 - `sound-waves#step2` → `standing-wave#step0`
-- `sound-waves#step5` → `standing-wave#step0`
+- `sound-waves#step6` → `standing-wave#step3`
 
-## 声音是波 · 看见自己的声音 / Sound Is a Wave · Seeing Your Own Voice → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
+## 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
 
 - `sound-waves#step2` → `interference#step1`: ? → interference
 
-## 声音是波 · 看见自己的声音 / Sound Is a Wave · Seeing Your Own Voice → 多普勒效应 · 驶近变尖，驶远变沉 / The Doppler Effect · Higher as It Approaches, Lower as It Leaves
+## 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness → 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way
 
-- `sound-waves#step5` → `doppler-effect#step0`
+- `sound-waves#step6` → `resonance#step3`: ? → resonance
 
 ## 泰勒级数 · 把曲线一项项贴上去 / Taylor Series · Patch the Curve Term by Term → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
 
@@ -1429,7 +1440,7 @@ anchor; a link to the page top has no anchor).
 
 - `why-notes-sound-good-together#ch1` → `sound-vibration#step2`: harmonics-and-timbre → sound-vibration
 
-## 为什么有些音放在一起好听 / Why Some Notes Sound Good Together → 声音是波 · 看见自己的声音 / Sound Is a Wave · Seeing Your Own Voice
+## 为什么有些音放在一起好听 / Why Some Notes Sound Good Together → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
 
 - `why-notes-sound-good-together#ch1` → `sound-waves#step1`: harmonics-and-timbre → sound-waves
 - `why-notes-sound-good-together#ch10` → `sound-waves`
@@ -1758,7 +1769,7 @@ anchor; a link to the page top has no anchor).
 
 - `noise-into-pictures#ch3` → `why-atoms-stick-together#ch7`: score-and-langevin → intermolecular-forces, lennard-jones-md
 
-## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 马尔可夫链 · 下一步只看现在 / Markov Chains · The Next Step Depends Only on Now
+## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 马尔可夫链：转移矩阵、稳态分布和例子 / Markov Chains Explained: Transition Matrix, Steady State, Examples
 
 - `noise-into-pictures#ch3` → `markov-chains#step3`: score-and-langevin → markov-chains
 - `noise-into-pictures#ch11` → `markov-chains#step3`: ? → markov-chains
@@ -2338,7 +2349,7 @@ anchor; a link to the page top has no anchor).
 - `how-ocean-currents-work` → `what-causes-tides`
 - `how-ocean-currents-work#ch8` → `what-causes-tides#ch5`: el-nino-bjerknes-feedback → amphidromic-rotating-tides
 
-## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 声音是波 · 看见自己的声音 / Sound Is a Wave · Seeing Your Own Voice
+## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
 
 - `what-magnitude-means#ch3` → `sound-waves#step1`: intensity-attenuation → sound-waves
 - `what-magnitude-means#ch4` → `sound-waves#step1`: sp-location-early-warning → sound-waves
@@ -2571,7 +2582,7 @@ anchor; a link to the page top has no anchor).
 - `how-rockets-reach-orbit#ch1` → `why-planes-fly#ch8`
 - `how-rockets-reach-orbit#ch2` → `why-planes-fly#ch9`: rocket-equation-delta-v → breguet-range
 
-## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 燃烧三要素 / The Fire Triangle
+## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 燃烧三要素（火三角）：可燃物、氧气、温度与灭火原理 / The Fire Triangle: Fuel, Oxygen, Heat, and How to Break It
 
 - `how-rockets-reach-orbit#ch1` → `combustion-triangle#step3`: ? → combustion-triangle
 
@@ -2862,8 +2873,8 @@ anchor; a link to the page top has no anchor).
 
 ## 药是怎么起作用的 / How Drugs Work → 酶：怎样起作用，受什么影响，酶活力单位怎么算 / Enzymes: How They Work, What Affects Them, Enzyme Units
 
-- `how-drugs-work` → `enzymes#step1`: ? → enzymes
-- `how-drugs-work#ch1` → `enzymes#step1`: ? → enzymes
+- `how-drugs-work` → `enzymes#step0`
+- `how-drugs-work#ch1` → `enzymes#step0`
 
 ## 药是怎么起作用的 / How Drugs Work → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 
@@ -3315,7 +3326,7 @@ anchor; a link to the page top has no anchor).
 
 - `what-travels-through-empty-space#ch5` → `why-atoms-stick-together#ch1`: radiation-accelerating-charge → confinement-kinetic-energy
 
-## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 驻波 · 原地起伏的波 / Standing Waves · The Wave That Stays in Place
+## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 驻波：形成、波节与波腹、公式和常见例子 / Standing Waves: Nodes, Antinodes, Equations and Examples
 
 - `what-travels-through-empty-space#ch5` → `standing-wave`: radiation-accelerating-charge → ?
 
@@ -3624,7 +3635,7 @@ anchor; a link to the page top has no anchor).
 
 - `why-the-rich-get-richer#ch9` → `veil-of-ignorance#step1`
 
-## 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns → 马尔可夫链 · 下一步只看现在 / Markov Chains · The Next Step Depends Only on Now
+## 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns → 马尔可夫链：转移矩阵、稳态分布和例子 / Markov Chains Explained: Transition Matrix, Steady State, Examples
 
 - `how-small-choices-become-big-patterns#ch4` → `markov-chains#step3`: preferential-attachment-hubs → markov-chains
 
@@ -3734,7 +3745,7 @@ anchor; a link to the page top has no anchor).
 
 - `how-we-see-inside-the-body#ch2` → `convolution#step2`: ct-filtered-back-projection → convolution
 
-## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 声音是波 · 看见自己的声音 / Sound Is a Wave · Seeing Your Own Voice
+## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
 
 - `how-we-see-inside-the-body#ch3` → `sound-waves#step1`: ultrasound-echo-doppler → sound-waves
 

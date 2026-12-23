@@ -2,7 +2,21 @@
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "sequences-series",
  "refs": [],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "compound-interest",
+   "links": [
+    {
+     "from": "step4",
+     "to": "step3"
+    },
+    {
+     "from": "step6",
+     "to": "step3"
+    }
+   ]
+  }
+ ],
  "related": [],
  "bindings": []
 }

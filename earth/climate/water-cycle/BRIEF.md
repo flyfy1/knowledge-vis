@@ -17,3 +17,12 @@
 三水库箱式模型，速率常数（ke20=0.004/天、kp=0.11/天、φ=0.3、kr=0.05/天）为教学示意，非观测；忽略冰雪、蒸腾、深层地下水；云底公式只对上升的未饱和空气。
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：共用的 `text()` 加了标注避让和限界（同一次绘制中重叠的标注错开一行，文字不伸出画布），见 specs/reviews/canvas-text-survey-20261109.md。修后 `tests/canvas-text-overlap.cjs --sweep` 通过。
+
+## 2026-12-23 one edition (Claude Code, claude-opus-5-6; self-check only)
+
+Owner's decision: one edition per topic. The edition written on 2026-11-09 is the better lesson (a drying puddle, a parcel pushed up a mountain, a droplet growing until it falls, four kinds of ground, one drop among five stores with real flows), so its text, figures and model are now the page. Everything above this section describes the earlier lesson, by Claude Sonnet.
+
+Kept from the earlier lesson: the question of what warming does (now a table from this page's own formulas, and 7% per °C from NASA). Dropped: the three-store model with invented rates; the five stores use published flows.
+New: a direct answer, the steps in order (people search 'what comes after evaporation', 'advection water cycle', 'surface flow'), the air's residence time worked out, yearly flows that balance, questions.
+Anchors: 0 what it is and evaporation, 1 cloud, 2 rain, 3 after landing, 4 one drop and the whole cycle, 5 temperature, 6 where the water is, 7 questions, 8 summary. Shown in the order 0, 1, 2, 3, 4, 6, 5, 7, 8 without step numbers.
+Sources opened: NOAA (steps; average precipitation 980 mm), NASA (7% per °C, nine days), a Penn State course page (413, 373, 113, 73, 40 and 12.7 thousand km³). Trenberth et al. 2007 itself could not be opened.

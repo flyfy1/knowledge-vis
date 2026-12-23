@@ -59,6 +59,7 @@ function render2() { const { ctx, w, h } = setup($('cv2')), k = +$('k2').value, 
   text(ctx, 'k = ' + k, g.X(0) + 8, g.Y(0) - 8, { size: 12, color: COL.orange, bold: true }); $('ro2').textContent = t('s2ro', { k, x, y: fmt(y), A: fmt(x * y) }) + (y > 10 ? ' ' + t('s2roOff') : ''); }
 /* Both branches of y = k/x for any sign of k (moved from the Claude Code edition, 2026-12-23). Axes run from −8 to 8. */
 const quadrant = (x, y) => x > 0 ? (y > 0 ? 1 : 4) : (y > 0 ? 2 : 3), QUAD = ['', 'I', 'II', 'III', 'IV'];
+const minus = v => String(v).replace('-', '−');
 function branchCase(k, x) { return k === 0 ? 'zero' : x === 0 ? 'x0' : 'point'; }
 function renderBranches() {
   const N = 8, { ctx, w, h } = setup($('cv2b')), k = +$('kb').value, x = +$('xb').value, side = Math.min(w, h) - 24, ox = (w - side) / 2, oy = (h - side) / 2;
@@ -73,7 +74,7 @@ function renderBranches() {
   else [-1, 1].forEach(s => { const a = Math.abs(k) / N; ctx.beginPath(); for (let i = 0; i <= 160; i++) { const v = s * a * Math.pow(N / a, i / 160); if (i) ctx.lineTo(X(v), Y(k / v)); else ctx.moveTo(X(v), Y(k / v)); } ctx.stroke(); });
   if (what === 'x0') line(ctx, X(0), Y(-N), X(0), Y(N), COL.red, 2, [5, 5]);
   if (what === 'point' && Math.abs(y) <= N) dot(ctx, X(x), Y(y), 7, COL.orange);
-  $('ro2b').textContent = what === 'zero' ? t('brZero') : what === 'x0' ? t('brX0', { k }) : t('brRo', { k, x, d: x < 0 ? `(${x})` : x, y: fmt(y), q: QUAD[quadrant(x, y)], a: Math.abs(k) }) + (Math.abs(y) > N ? ' ' + t('brOff') : '');
+  $('ro2b').textContent = what === 'zero' ? t('brZero') : what === 'x0' ? t('brX0', { k: minus(k) }) : t('brRo', { k: minus(k), x: minus(x), d: x < 0 ? `(${minus(x)})` : x, eq: Math.abs(+fmt(y) - y) < 1e-9 ? '=' : '≈', y: minus(fmt(y)), q: QUAD[quadrant(x, y)], a: Math.abs(k) }) + (Math.abs(y) > N ? ' ' + t('brOff') : '');
 }
 function bars(ctx, box, fn, col, title, hl, ymax) { const n = 6, bw = box.w / n; text(ctx, title, box.x, box.y - 4, { size: 11, color: COL.ink }); line(ctx, box.x, box.y + box.h, box.x + box.w, box.y + box.h, COL.grid, 1); for (let x = 1; x <= n; x++) { const v = fn(x), hh = Math.min(box.h, v / ymax * box.h); ctx.fillStyle = x === hl ? COL.orange : col; ctx.fillRect(box.x + (x - 1) * bw + 3, box.y + box.h - hh, bw - 6, hh); text(ctx, fmt(v), box.x + (x - 0.5) * bw, box.y + box.h - hh - 3, { align: 'center', size: 9, color: COL.ink }); text(ctx, String(x), box.x + (x - 0.5) * bw, box.y + box.h + 11, { align: 'center', size: 9 }); } }
 function render3() { const { ctx, w, h, wide } = setup($('cv3')), x = +$('x3').value; $('x3v').textContent = x; const cw = wide ? w / 2 - 20 : w - 20, ch = wide ? h / 2 - 34 : h / 4 - 30, pos = (i, j) => wide ? { x: 10 + j * (w / 2), y: 22 + i * (h / 2), w: cw, h: ch } : { x: 10, y: 22 + (i * 2 + j) * (h / 4), w: cw, h: ch };

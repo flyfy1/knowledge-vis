@@ -8,30 +8,36 @@ category: Mathematical Foundations
 stage: Senior High
 langLabel: Language
 navLabel: Step navigation
-foot: Built with Claude Sonnet via Mini Claude Code · 由 Claude Sonnet（Mini Claude Code）构建
 pageTitle: Compound Interest & Discounting · Time Is the Shape of Money
 tagline: When interest earns interest, money grows by multiples; run it backwards and a future amount is worth less today, which is discounting.
 docTitle: Compound Interest & Discounting · Time Is the Shape of Money
+foot: "Written by Claude Code (claude-opus-5-5); the sections on regular saving and flat-rate loans come from the earlier lesson at this address, by Claude Sonnet."
 :::
 
-## Interest on the principal only, or on interest as well: how big is the difference? {#step0 h2=s0t pre=1}
+## At the same rate, where does compound interest’s extra money come from? {#step0 h2=s0t pre=1}
 
 ::: strings
-nav0: 0 Simple vs compound
+nav0: "0 Interest on interest"
 :::
 
 ::: html step0-1
-s0step: "Step 0 · "
-s0k: Simple versus compound
+s0k: "Step 0 · Where compound beats simple"
 :::
 
-<b>This step answers: how much extra does compounding give compared with simple interest?</b> Principal 1000, yearly rate r. Simple interest adds only 1000·r a year, a straight line: A = P(1 + r·t). Compound interest folds interest into the principal and earns on it: A = P(1 + r)ᵗ, a rising curve. The two lines nearly coincide at first and drift apart as time passes. Drag the rate and the years. {#s0e .explain}
+The question for this step: with the same annual rate, why does **compound** interest end up so far ahead of **simple** interest, and where does the extra come from? Deposit $1,000 for n years at an annual rate r (each year’s interest as a share of the money). **Simple interest** pays on the original deposit only: after n years you have 1000 × (1 + r × n). **Compound interest** adds each year’s interest to the balance, so next year the interest earns interest too: after n years you have 1000 × (1 + r)ⁿ. Each bar is the balance at the end of a year, split into three layers: grey is the deposit, cyan is interest earned by the deposit (exactly the simple interest), and orange is interest earned by earlier interest. Everything compound has over simple sits in that orange layer. The white line is the simple-interest balance for comparison. Across is the year; up is the balance in dollars. {#s0e .explain}
 
 ::: html step0-2
-s0cv: Simple-interest line and compound-interest curve against years
-lblRate: Yearly rate r (%)
-lblYears: Years t
+c0a: "Bar chart of a compound balance year by year, split into deposit, interest on the deposit and interest on interest"
+lgPrin: "Deposit"
+lgOnP: "Interest on the deposit (= simple interest)"
+lgOnI: "Interest on interest"
+lgSimple: "Simple-interest balance"
+rSlider: "Annual rate r"
+nSlider: "Years left on deposit, n"
+play0: "Play year by year"
 :::
+
+What to try: keep r = 7% and n = 30 and press “Play year by year”; watch the orange layer grow from barely visible to the thickest one. Then drag n back to about 5: the orange is still thin and compound and simple are nearly the same. The difference needs time. Finally drag r from 7% to 14%: the rate only doubles, yet the orange layer after 30 years becomes about ten times as big. {#s0hint .hint i18n=text}
 
 What is a flat rate, and why does it look cheap? {#s0h2 .sub tag=h3 i18n=text}
 
@@ -45,130 +51,211 @@ fl3: "To arrive at 319.44 a month, the rate on what you still owe would have to 
 
 So compare loans by the annual percentage rate or the total repaid, not by the flat rate. The other side of the same sum, what a fixed stream of payments is worth, is on [[interest-rates-bonds#step2|Interest Rates & Bonds]]. {#s0fb .explain}
 
-## Compounding yearly, daily or continuously: does the result grow without bound? {#step1 h2=s1t pre=1}
+::: strings
+c0title: "Balance at the end of each year ($)"
+s0readout: "End of year {n} (r = {r}): compound balance {total}, simple balance {simple}. Interest totals {int}: {onP} earned by the deposit and {onI} earned by interest, which is {share} of all the interest. {prog}"
+s0prog: "(playing: year {k}/{N})"
+money: "${v}"
+:::
+
+## “8% a year, compounded monthly”: how much does the money really grow in a year? {#step1 h2=s1t pre=1}
 
 ::: strings
-nav1: 1 Compounding frequency
+nav1: "1 How often"
 :::
 
 ::: html step1-1
-s1step: "Step 1 · "
-s1k: Compounding frequency
+s1k: "Step 1 · How often interest is paid"
 :::
 
-<b>This step answers: is there a ceiling when compounding is split ever finer?</b> Compound m times a year at r/m each time: A = P(1 + r/m)^{m·t}. Larger m gives more, but with shrinking gains, approaching a ceiling P·e^{r·t} (continuous compounding). Yearly, half-yearly, quarterly, monthly and daily differ only slightly, and daily is almost the same as continuous. Pick a frequency and watch the bar and the readout. {#s1e .explain}
+The question for this step: with the same quoted annual rate r, does paying interest more often give you more money, and is there any limit? The **compounding frequency** m is how many times a year interest is added to the balance. Each time it pays r ÷ m, and it does so m times, so after a year you have (1 + r/m)ᵐ times the money. The **effective annual rate** is that multiple minus 1: what the money actually grows by in a year. A bigger m gives a bigger multiple, but the gains shrink, and the multiple approaches eʳ (e ≈ 2.718). Pushing m to infinity is called **continuous compounding**. In the top panel, across is the month within the year and up is the balance (deposit = 1): the cyan staircase steps up at each payment, and the white dashed curve is continuous compounding, eʳᵗ. In the bottom panel, across is the number of payments a year, m (log scale; the rightmost dot stands for continuous), and up is the effective annual rate; the orange dots are seven frequencies and the white dashed line is the ceiling eʳ − 1. {#s1e .explain}
 
 ::: html step1-2
-s1cv: Bars of the final amount for different compounding frequencies, approaching the continuous limit
-freq0: yearly
-freq1: half-year
-freq2: quarterly
-freq3: monthly
-freq4: daily
-freq5: continuous
+c1a: "Top: balance stepping up through one year. Bottom: effective annual rate against payments per year, approaching a ceiling"
+lgPath: "Balance at the chosen frequency"
+lgCont: "Continuous compounding (curve on top, ceiling below)"
+lgFactor: "Effective rate at seven frequencies"
 :::
 
+What to try: keep r = 8% and click from “Yearly” through to “Continuous”. On top, the steps get finer and hug the white dashed curve; below, the orange dots keep rising but flatten out, so going from monthly to daily adds only a few hundredths of a percentage point. Then drag r to 20%: frequency now matters more, but there is still the same kind of ceiling, eʳ − 1. {#s1hint .hint i18n=text}
+
 ::: strings
-lblBarBase: bars start at {v}
-s1ro: {m} compounding, r = {r}%, {t} years: final {v}, which is {gain} more than yearly compounding; the continuous limit is {limit}.
-lblExact: exact ln2/ln(1+r)
-lblRule: 72 ÷ r
-axRate: yearly rate
-axDouble: years to double
-s2ro: r = {r}%: exact doubling {e} years, the rule of 72 gives {a} (off by {err}%); 1000 compounded for {e} years is {g}.
-s3ro: {fv} received in {t} years at r = {r}% has a present value of {pv}; compounding {pv} forward for {t} years gives {back}.
-lblDeposits: cumulative deposits
-lblInterest: interest
-s4ro: Depositing {C} at each year-end at r = {r}% for {n} years: total {fv}, of which deposits {dep} and interest {int} ({share}%).
-lblHalfTime: still {b}% left at half of the term
-s5ro: Borrow {P} at {r}% for {y} years: monthly payment {pay}, total repaid {tot}, of which interest {int}; at half of the term {half}% of the principal remains.
+c1top: "Balance over one year (multiple) by month"
+c1bot: "Effective annual rate against payments per year, m"
+s1readout: "r = {r}, {freq}: after a year the money is {f} times as much, an effective annual rate of {ear}, {gain} percentage points more than paying once a year and {gap} points short of the continuous ceiling of {cap}."
+f1: "Yearly"
+f2: "Half-yearly"
+f4: "Quarterly"
+f12: "Monthly"
+f52: "Weekly"
+f365: "Daily"
+fInf: "Continuous"
 :::
 
-## How long does it take for money to double, and can you do it in your head? {#step2 h2=s2t pre=1}
+## How many years until money doubles, and how good is the rule of 72? {#step2 h2=s2t pre=1}
 
 ::: strings
-nav2: 2 Rule of 72
+nav2: "2 Rule of 72"
 :::
 
 ::: html step2-1
-s2step: "Step 2 · "
-s2k: Doubling and the rule of 72
+s2k: "Step 2 · Doubling time"
 :::
 
-<b>This step answers: how can you estimate the doubling time?</b> The exact doubling time is t = ln2 / ln(1 + r). The rule of thumb: divide 72 by the rate in percent, e.g. 6% → 12 years. It is accurate for rates around 4%–12% and drifts at very high or very low rates. The orange line is exact, the cyan line is 72/r, and the vertical line is your chosen rate. {#s2e .explain}
+The question for this step: compounding at rate r, how many years until the balance doubles? Compounding multiplies the balance by the same number, (1 + r), every year, so it doubles again after every equal stretch of years. That stretch is the **doubling time** T. It satisfies (1 + r)ᵀ = 2, and taking logarithms gives T = ln 2 ÷ ln(1 + r) (ln is the logarithm to base e; it brings the exponent down, [[exponents-logarithms#step2|Exponents & logarithms, step 2: why a logarithm solves for an exponent]]). The **rule of 72** is a mental shortcut: T ≈ 72 ÷ the rate in percent, so 8% doubles in about 9 years. In the top panel, across is years and up is the balance as a multiple of the deposit. By default the vertical axis is **logarithmic**: each grid line up doubles the value, so compound growth becomes a straight line, and the orange dots mark each doubling. In the bottom panel, across is the rate and up is the rule’s **relative error** = estimate ÷ exact − 1; positive means the rule overstates the wait. The green band is ±2%. {#s2e .explain}
 
 ::: html step2-2
-s2cv: Exact doubling time and the 72/r approximation against the rate
+c2a: "Top: balance growing over the years with each doubling marked. Bottom: the rule of 72’s relative error against the rate"
+lgGrowth: "Balance (multiple)"
+lgDoubles: "Each doubling"
+lgErr: "Rule of 72 relative error (green band = ±2%)"
+axLog: "Vertical: log (×2 per line)"
+axLin: "Vertical: ordinary"
 :::
 
-## What is ten thousand received in twenty years worth today? {#step3 h2=s3t pre=1}
+What to try: on the log axis, drag r. The line gets steeper and the orange dots crowd together, but the gaps between neighbouring dots stay equal. Switch to the ordinary axis: the same curve bends upward ever more steeply, the first few doublings hug the floor, yet they are still equally spaced in time. Then look at the bottom panel: the rule of 72 is most accurate at middling rates. At very low rates it overstates the wait (positive error); at very high rates it understates it (negative error). {#s2hint .hint i18n=text}
+
+::: html step2-3
+quizPrompt: "Quick check: compounding at 9% a year, roughly how long until money becomes 4 times as much?"
+quizA: "About 8 years"
+quizB: "About 16 years"
+quizC: "About 32 years"
+check: "Check"
+:::
 
 ::: strings
-nav3: 3 Discounting
+c2top: "Balance (multiple) over the years"
+c2bot: "Rule of 72: relative error against the rate"
+s2readout: "r = {r}: the exact doubling time is {T} years; the rule of 72 says {R} years, a relative error of {e}. Over 40 years the money doubles {k} times and ends at {g} times the deposit. For rates from {lo} to {hi} the rule is within ±2%."
+correct: "Right. Four times is two doublings; 72 ÷ 9 = 8 years per doubling, so about 16 years. The exact answer is ln 4 ÷ ln 1.09 = {T4} years."
+wrong: "Hint: four times is two doublings. Use the rule of 72 for one doubling, then double it."
+:::
+
+## What is $10,000 that arrives in 20 years worth today? {#step3 h2=s3t pre=1}
+
+::: strings
+nav3: "3 Discounting"
 :::
 
 ::: html step3-1
-s3step: "Step 3 · "
-s3k: Discounting · what is future money worth
+s3k: "Step 3 · Discounting"
 :::
 
-<b>This step answers: how do you turn future money into today’s value?</b> Run compounding backwards: present value PV = FV / (1 + r)ᵗ. The higher the rate and the longer the wait, the less it is worth today. The “compound it forward again” line of the readout puts the present value to work for t years at the same rate and lands exactly back on the future amount, showing the two directions are one formula. {#s3e .explain}
+The question for this step: what is money you will only receive later worth today? Run compounding backwards. If PV dollars deposited today at rate r for t years grow to exactly $10,000, then PV = 10000 ÷ (1 + r)ᵗ. That PV is the **present value**; converting future money into today’s money is **discounting**; and r here is the **discount rate**: the return you could reliably earn each year if you had the money now. 1 ÷ (1 + r)ᵗ is the **discount factor**: what $1 arriving in t years is worth today. Across is how many years you wait for the money; up is the present value of the $10,000. The grey dashed line is the $10,000 face amount, cyan is the present value at the current discount rate, and pink is the curve with the rate one percentage point higher. {#s3e .explain}
 
 ::: html step3-2
-s3cv: The present value of 10,000 falling with the years of waiting
+c3a: "Present value of $10,000 against years of waiting, at two discount rates"
+lgPV: "Present value at discount rate r"
+lgPV1: "Present value at one point higher"
+lgF: "Face amount $10,000"
+drSlider: "Discount rate r"
+tSlider: "Years until you receive it, t"
+:::
+
+What to try: fix r and drag t from 0 to 40. The present value keeps falling, but by less each year (every extra year applies the same percentage discount to an ever smaller number). Then watch the “drop” percentage in the readout while you drag t from 5 to 40: it keeps growing. The same one-point rise takes a bigger share off distant money, which is why longer bonds are more sensitive to interest rates. {#s3hint .hint i18n=text}
+
+::: strings
+c3title: "Present value of $10,000 ($) against years of waiting"
+s3readout: "r = {r}, t = {t} years: present value {pv} (discount factor {df}). Check: deposit {pv} at {r} for {t} years and it grows back to exactly {F}. If the discount rate rises to {r1}, the present value falls to {pv1}, a drop of {drop}."
 :::
 
 ## If you save the same amount every year, what share of the total is interest? {#step4 h2=s4t pre=1}
 
 ::: strings
-nav4: 4 Regular saving
+nav4: "4 Every year"
 :::
 
 ::: html step4-1
-s4step: "Step 4 · "
-s4k: Regular deposits
+s4k: "Step 4 · The same amount every year"
 :::
 
-<b>This step answers: in long-run saving, does the money come mostly from deposits or from interest?</b> Deposit C at the end of each year; after n years FV = C·((1 + r)ⁿ − 1)/r. In each bar cyan is the cumulative deposits and orange is the interest. Interest is small in the early years and the orange grows taller later: the snowball effect. Drag the deposit, the rate and the number of years. {#s4e .explain}
+The question for this step: in long-run saving, does the money come mostly from what you put in or from interest? Deposit C at the end of every year at rate r. Each deposit grows for the years it has left, and after n years they add up to FV = C × [(1 + r)ⁿ − 1] ÷ r ([[sequences-series#step3|Sequences & series, step 3]] shows how such a sum is worked out). In each bar, cyan is everything paid in so far and orange is the interest. {#s4e .explain}
 
 ::: html step4-2
-s4cv: Yearly stacked bars: cumulative deposits in cyan and interest in orange
-lblDeposit: Yearly deposit C
+svAria: "Yearly bars: deposits so far in cyan, interest in orange"
+svDep: "Paid in so far"
+svInt: "Interest"
+svC: "Deposit each year, C"
+svN: "Number of years, n"
 :::
 
-## Under the same interest rule, why does a loan barely reduce the principal early on? {#step5 h2=s5t pre=1}
+What to try: at 5%, drag the years from 2 to 40. The orange part is thin for the first ten years and passes the cyan part in year 27. Then raise the rate to 8%: it now happens in year 18. The size of the yearly deposit changes the height of the bars but not that year. {#svhint .hint i18n=text}
+
+Three prizes: is the biggest face value worth the most? {#pzt .sub tag=h3 i18n=text}
+
+You may take one of three prizes, **$10,000 today**, **$1,000 at the end of each of the next 15 years**, or **$25,000 in 20 years**. Which is worth most? Their face values add up to $10,000, $15,000 and $25,000, but they arrive at different times, so you cannot compare them directly. Instead, discount every payment to today as in step 3 and add them up. Equal payments at the end of every year are called an **annuity**; its present value is the sum of a geometric sequence, with a ready-made formula: C × [1 − (1 + r)⁻ⁿ] ÷ r ([[sequences-series#step3|Sequences & series, step 3: summing a geometric sequence]]). The top panel shows each prize’s cash flows: across is the year, the hollow box is the face amount and the filled part is its present value. In the bottom panel, across is the discount rate r and up is each prize’s present value in dollars. {#pze .explain}
+
+::: html step4-3
+c4a: "Top: face amounts and present values of the three prizes by year. Bottom: each prize’s present value against the discount rate"
+offerNow: "$10,000 today"
+offerStream: "$1,000 a year for 15 years"
+offerLater: "$25,000 in 20 years"
+lgNominal: "Face amount"
+:::
+
+What to try: start at r = 0. With no discount, the biggest face value, $25,000 in 20 years, wins. Raise r slowly: on top, the rightmost filled block shrinks fastest; below, the orange line falls fastest and is overtaken first by green, then by cyan. Which prize is best depends on the discount rate. If money in hand today could reliably earn 6%, the $10,000 now beats both of the others. {#pzhint .hint i18n=text}
 
 ::: strings
-nav5: 5 Loans
+svTitle: "Savings at the end of each year ($)"
+svReadout: "Deposit {c} at each year-end at r = {r} for {n} years: {fv} in all, of which {dep} was paid in and {int} is interest ({share})."
+svCross: "At this rate the interest overtakes everything paid in during year {y}."
+c4top: "Cash flows: face (hollow) and present value (filled), $"
+c4bot: "Present value of each prize ($) against the discount rate"
+pzreadout: "r = {r}: present values are {a} for $10,000 today, {b} for $1,000 a year and {c} for $25,000 in 20 years, so “{best}” is worth most now. Between 0 and 12%, the lead passes from “{f1}” to “{t1}” at r = {x1}, and from “{f2}” to “{t2}” at r = {x2}."
+:::
+
+## If every monthly payment is the same, why is the early money mostly interest? {#step5 h2=s5t pre=1}
+
+::: strings
+nav5: "5 A mortgage"
 :::
 
 ::: html step5-1
-s5step: "Step 5 · "
-s5k: Finale · a loan is compounding the other way
+s5k: "Step 5 · Reading a mortgage"
 :::
 
-<b>This step answers: how slowly does the principal fall in an equal-payment loan?</b> With monthly rate i = r/12 the monthly payment is M = P·i/(1 − (1 + i)^{−n}). Interest each month is charged on the remaining balance, so early payments are mostly interest and the balance curve is flat at first and steep later. The cyan dot marks the remaining balance at half of the term. Time works for you when saving and for the lender when borrowing. {#s5e .explain}
+The question for this step: with equal monthly payments, why does the loan barely shrink in the early years? Borrow L dollars at annual rate r, repaid monthly over n years with equal payments (the **monthly payment** M). Each month the payment first covers that month’s interest = balance still owed × r/12, and only what is left pays down the loan. At the start you owe the most, so interest is largest and little goes to the principal. As the balance falls, so does the interest, and more of each payment goes to principal. M is exactly the payment whose stream of present values adds up to L: M = L × i ÷ [1 − (1 + i)⁻ᴺ], with i = r/12 and N = 12n. It is step 4’s annuity formula used backwards. In the top panel each bar is one year of 12 payments: orange is interest paid, cyan is principal repaid. The bottom panel shows the balance still owed at the end of each year (white), with a dashed straight line for repaying the same amount of principal every year, for comparison. {#s5e .explain}
 
 ::: html step5-2
-s5cv: Remaining balance of an equal-payment loan falling over time, flat first and steep later
-lblLoan: Loan amount (thousands)
-lblTerm: Term (years)
-recapTitle: Recap
-recap1: Compound interest: A = P(1 + r)ᵗ, interest earns interest; simple interest is a line and compound interest curves upward.
-recap2: Finer compounding has a ceiling P·e^{rt}; doubling takes about 72/r years; discounting is compounding reversed: PV = FV/(1 + r)ᵗ.
-recap3: A regular-saving snowball grows with time; a loan is the same rule in reverse, with early payments mostly interest.
-modelTitle: Scope and limits of the model
-modelText: Model: a fixed yearly rate and a fixed compounding rule; no inflation, tax, fees, changing rates or default risk. The numbers are for understanding the mechanism and are not investment, loan or tax advice.
-link0: → Exponent & Log: compounding is exponential growth and the doubling time comes from a logarithm
-link1: → Population Growth: the same “multiply by a factor each period”
-link2: → Distributions & Expectation: the mean as a weighted balance point
+c5a: "Top: each year’s payments split into interest and principal. Bottom: year-end balance compared with a straight-line paydown"
+lgInt: "Interest paid"
+lgPrinPaid: "Principal repaid"
+lgBal: "Year-end balance"
+lgStraight: "Equal principal each year (comparison)"
+LSlider: "Amount borrowed, L"
+rLoanSlider: "Annual rate r"
+ySlider: "Years to repay, n"
 :::
 
-Page complete. {#done .readout .success i18n=text}
+What to try: at the default 30 years and 5%, the first year’s bar is mostly orange and the white line starts out almost flat, staying above the dashed line all the way. Cut the term to 10 years: the monthly payment goes up, but total interest falls sharply and the white line gets closer to straight. Then set the rate to 1%: the orange nearly vanishes and the white line almost sits on the dashed one. The slow paydown is entirely the work of interest. {#s5hint .hint i18n=text}
 
 ::: strings
-lblSimple: simple
-lblCompound: compound
-axYears: years
-s0ro: Principal 1000, r = {r}%, {t} years: simple {a}, compound {b}, a difference of {d} (compound is {x}× simple).
+c5top: "Paid each year ($): interest + principal"
+c5bot: "Balance still owed at year end ($)"
+s5readout: "Borrow {L} at {r} over {n} years: the monthly payment is {M}, you repay {total} in all, of which {int} is interest ({ratio} of the amount borrowed). Halfway through (end of year {half}) you still owe {hb}, {hs} of the loan. {cross}"
+s5cross: "Only from month {k} on does more of each payment go to principal than to interest."
+s5crossFirst: "From the very first month, more of each payment goes to principal than to interest."
+:::
+
+## One rule: read forwards it is growth, read backwards it is discounting {#step6 h2=s6t pre=1}
+
+::: strings
+nav6: "6 Wrap-up"
+:::
+
+::: html step6-1
+s6k: "Step 6 · Wrap-up"
+:::
+
+::: html step6-2
+s6fin: "The thread. <strong>Step 0</strong>: everything compound has over simple is interest on interest, and it needs time to grow. <strong>Step 1</strong>: paying interest more often raises the effective rate, but only up to eʳ − 1. <strong>Step 2</strong>: compounding doubles money every fixed number of years, T = ln 2 ÷ ln(1 + r), and the rule of 72 is good enough at middling rates. <strong>Step 3</strong>: discounting is compounding run backwards, and distant money is the most sensitive to the rate. <strong>Step 4</strong>: a yearly deposit turns into mostly interest only after many years; money at different dates must be turned into present values before you compare, and the winner depends on the discount rate. <strong>Step 5</strong>: a monthly payment is the annuity whose present value equals the loan; interest takes most of it early on, so principal falls slowly at first."
+formula: "Compound: A = P(1 + r)ⁿ; Doubling: T = ln 2 ÷ ln(1 + r) ≈ 72 ÷ rate in %\nFrequency: (1 + r/m)ᵐ → eʳ\nDiscounting: PV = F ÷ (1 + r)ᵗ; Annuity: PV = C[1 − (1 + r)⁻ⁿ] ÷ r\nMonthly payment: M = L·i ÷ [1 − (1 + i)⁻ᴺ]"
+boundary: "Scope: rates on this page never change, and there is no tax, no fees and no inflation; all amounts are examples. The discount rate is treated as a known number; in reality it depends on the return you can get and the risk you are willing to take. Loans assume equal monthly payments, with no early repayment, no variable rates and no fees. Nothing here is investment or borrowing advice."
+linksTitle: "Where to go next"
+lk1: "→ Exponents & logarithms, step 2: how a logarithm brings an exponent down"
+lk2: "→ Sequences & series, step 3: geometric sums and their limits"
+lk3: "→ Interest rates & bonds, step 3: why bond prices fall when rates rise"
+lk4: "→ Fees & compounding, step 2: how time widens a small fee gap"
+lk5: "→ Population growth: the same “multiply by a factor each period”"
+lk6: "→ Where a mortgage payment goes: the loan of step 5 in detail"
 :::

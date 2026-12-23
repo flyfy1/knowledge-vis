@@ -19,16 +19,17 @@
     const y = 0.84 - Math.min(1.48, age * 0.105);
     return { x, y, age, active: time >= birth, size: Math.min(0.23, age * 0.017) };
   }
-  // Where can the film stay below its melting point? The film temperature goes from the base value to the air value,
-  // T(z) = air + (base - air) e^(-z/LAMBDA), z = height / bubble height. LAMBDA is chosen, not measured: it makes the
-  // warm case (+25 °C) stop at the height where front(t, 'warm') levels off.
-  const TM = -6.5, BASE = -20, STOP = 0.46, LAMBDA = STOP / Math.log((BASE - 25) / (TM - 25));
-  const filmTemp = (z, air) => air + (BASE - air) * Math.exp(-z / LAMBDA);
+  // Where can the film stay below its melting point? The film temperature goes from the base value at the bottom to the air
+  // value at the top, T(z) = base + (air - base) z^SHAPE, z = height / bubble height. SHAPE is chosen, not measured: it makes
+  // the warm case (+25 °C) stop at the height where front(t, 'warm') levels off. The top always has the air's temperature, so
+  // the whole bubble freezes only in air colder than the melting point.
+  const TM = -6.5, BASE = -20, STOP = 0.46, SHAPE = Math.log((TM - BASE) / (25 - BASE)) / Math.log(STOP);
+  const filmTemp = (z, air) => BASE + (air - BASE) * Math.pow(z, SHAPE);
   function stopHeight(air) {
     if (air <= TM) return 1;
-    return clamp(LAMBDA * Math.log((BASE - air) / (TM - air)), 0, 1);
+    return clamp(Math.pow((TM - BASE) / (air - BASE), 1 / SHAPE), 0, 1);
   }
-  const api = { END, clamp, radius, front, crystal, TM, BASE, LAMBDA, filmTemp, stopHeight };
+  const api = { END, clamp, radius, front, crystal, TM, BASE, SHAPE, filmTemp, stopHeight };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.FrozenBubbleModel = api;
 })(typeof window === 'undefined' ? globalThis : window);

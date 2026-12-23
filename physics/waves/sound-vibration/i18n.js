@@ -84,7 +84,7 @@ const STR = {
     "site.crumb.sub": "波与声",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：<a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../sound-waves/\">声音是波 · 看见自己的声音</a>：<a href=\"../sound-waves/#step0\">该课第 0 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../sound-waves/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.2": "<a href=\"../sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../sound-waves/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../sound-waves/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../sound-waves/#step7\">该课第 7 步</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -169,7 +169,7 @@ const STR = {
     "site.crumb.sub": "Waves & Sound",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>: <a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../sound-waves/\">Sound Is a Wave · Seeing Your Own Voice</a>: <a href=\"../sound-waves/#step0\">its step 0</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../sound-waves/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.2": "<a href=\"../sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../sound-waves/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../sound-waves/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../sound-waves/#step7\">its step 7</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';

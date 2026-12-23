@@ -396,7 +396,7 @@ window.ESSAY_COPY.en = {
   "site.rel.1": "<a href=\"../../../variants/claude-code/integral/\">The Definite Integral · Adding the Strips Back Up</a>",
   "site.rel.2": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>",
   "site.rel.3": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/compound-interest/\">Compound Interest & Discounting · Time Is the Shape of Money</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/markov-chains/\">Markov Chains · The Next Step Depends Only on Now</a>",
+  "site.rel.4": "<a href=\"../../../investment/rates/compound-interest/\">Compound Interest & Discounting · Time Is the Shape of Money</a>",
+  "site.rel.5": "<a href=\"../../../probability/stochastic/markov-chains/\">Markov Chains Explained: Transition Matrix, Steady State, Examples</a>",
   "site.rel.6": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>"
 };

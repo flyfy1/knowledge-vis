@@ -3,12 +3,22 @@
  "page": "seasons-orbit",
  "refs": [
   {
-   "from": "s0e",
+   "from": "dtp",
    "to": "how-calendars-keep-time",
    "anchor": "ch1"
   },
   {
    "from": "s2e",
+   "to": "climate-energy",
+   "anchor": "step0"
+  },
+  {
+   "from": "s3e",
+   "to": "day-night-rotation",
+   "anchor": "step1"
+  },
+  {
+   "from": "fa5",
    "to": "atmospheric-circulation",
    "anchor": "step5"
   }
@@ -83,6 +93,10 @@
   {
    "from": "latitude-longitude",
    "links": [
+    {
+     "from": "step0",
+     "to": "step1"
+    },
     {
      "from": "step5",
      "to": "step1"

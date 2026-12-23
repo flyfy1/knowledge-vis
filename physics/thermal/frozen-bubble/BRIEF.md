@@ -69,3 +69,8 @@ Checked against the paper itself (Europe PMC full text, PMC6582157): 79% distill
 
 Owner's decision: one edition per topic. Moved: the interaction "where does the ice stop" (air temperature, bubble and temperature curve), because the comparison above it can only show that the front stops, not why. Its fade length was retuned from 0.35 to 1.29 of the bubble height so that +25 C stops at 0.46, the height already drawn in the comparison. Borrowed as text: how little liquid the film holds, and the heat budget (about 14% freezes before the film is back at its melting point).
 Not borrowed: the seed patch and the two-patch comparison (step 1 here has both), the surface-tension strip and the latent-heat chart (one worked number each).
+
+## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
+
+Corrected: with the retuned fade length the experiment said that the whole bubble freezes in air up to +5 °C, while step 3 says that the air must be colder than −6.5 °C (and the film's top stayed at about +4 °C in +25 °C air). The film temperature now runs from the base value to the air value at the top, T = base + (air − base) z^1.55; the exponent still makes +25 °C stop at 0.46. Test added.
+Recomputed and unchanged: 0.04 g of film, 0.08 g of air, 14%, 0.2% per °C. The paper (PMC6582157) supports a front that halts partway up in room-temperature air; it gives no curve for the height against air temperature, and the page says that this one is a sketch.

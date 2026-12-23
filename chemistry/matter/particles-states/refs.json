@@ -93,8 +93,12 @@
    "from": "water-cycle",
    "links": [
     {
-     "from": "step5",
-     "to": "step0"
+     "from": "step0",
+     "to": "step3"
+    },
+    {
+     "from": "step8",
+     "to": "step3"
     }
    ]
   },

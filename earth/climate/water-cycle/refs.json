@@ -1,7 +1,23 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "water-cycle",
- "refs": [],
+ "refs": [
+  {
+   "from": "s1e",
+   "to": "particles-states",
+   "anchor": "step3"
+  },
+  {
+   "from": "s2e",
+   "to": "pressure",
+   "anchor": "step3"
+  },
+  {
+   "from": "s7p",
+   "to": "climate-feedback",
+   "anchor": "step0"
+  }
+ ],
  "backlinks": [
   {
    "from": "how-weather-is-forecast",

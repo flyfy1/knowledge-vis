@@ -1,3 +1,8 @@
-<div class="stage"><canvas class="cv" id="cv2" data-ratio="0.6" data-wide="0.4" role="img" data-i18n-aria="s2cv"></canvas></div>
-<div class="btn-row"><button id="v1" data-step="2" data-i18n="vapor1"></button><button id="v5" data-step="2" data-i18n="vapor5"></button><button id="reset2" data-step="2" data-i18n="reset2"></button></div>
-<p class="readout" id="ro2" aria-live="polite"></p>
+<div class="stage twin"><canvas id="c3" height="330" role="img" data-i18n-aria="c3a"></canvas><canvas id="c3b" height="330" role="img" data-i18n-aria="c3b"></canvas></div>
+<p class="legend"><span class="lg"><span class="sw sw-line" style="background:#67d7f9"></span><span data-i18n="s3lgCurve"></span></span><span class="lg"><span class="sw sw-dash" style="border-color:#ffd166"></span><span data-i18n="s3lgUp"></span></span><span class="lg"><span class="sw sw-dot" style="background:#9aaabd"></span><span data-i18n="s3lgTrail"></span></span></p>
+<div class="controls">
+  <label><span data-i18n="radius"></span><output id="R3v"></output><input id="R3" data-step="2" type="range" min="-2.3" max="0.3" step="0.01" value="-2"></label>
+  <label><span data-i18n="updraft"></span><output id="W3v"></output><input id="W3" data-step="2" type="range" min="0" max="5" step="0.1" value="0.5"></label>
+</div>
+<div class="btn-row"><button class="btn primary" id="grow3" type="button" data-step="2" data-i18n="growBtn"></button></div>
+<p class="readout" id="r3" aria-live="polite"></p>

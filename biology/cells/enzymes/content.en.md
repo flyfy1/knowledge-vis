@@ -72,10 +72,12 @@ nav2: 2 Temperature
 
 This step answers: why does warming first speed an enzyme up and then stop it? Warming makes molecules collide harder, so the reaction itself speeds up (about 2× per 10 °C, see the activation-energy lesson); but an enzyme is a protein, and at high temperature it **denatures** (its three-dimensional structure is destroyed, the active site is deformed, usually for good). The two curves are multiplied: the grey dashed line is "speed-up only", the cyan line is the fraction of enzyme still folded (half denatured at 50 °C here), and the orange line is their product, the activity curve, whose peak is the **optimum temperature**. Here it falls at about 46 °C, which follows from the assumed 50 °C midpoint. Real enzymes differ, and a longer test gives a lower optimum, because more of the enzyme denatures while you measure. For how enzymes in flour make sugar for yeast, see [[how-bread-rises#ch4|How Dough Becomes Bread, chapter 4]]. {#s2e .explain}
 
-Does cooling bring a cooked enzyme back? Set the temperature to 60 °C and press “Heat, cool to 37 °C, measure”. The green dot is the activity measured back at 37 °C, drawn above the temperature the tube was heated to. In this model unfolded enzyme never refolds, so what heat has taken away stays lost. Cold is different: it only slows the enzyme, and warming brings the speed back. {#s2cool .explain}
+Does cooling bring a cooked enzyme back? Set the temperature to 60 °C and press “Hold at T, return to 37 °C, measure”. The green dot is the activity measured back at 37 °C, drawn above the highest temperature the tube has seen. In this model unfolded enzyme never refolds, so what heat has taken away stays lost. Cold is different: it only slows the enzyme, and warming brings the speed back. Try 5 °C with a fresh tube. {#s2cool .explain}
+
+Real tubes differ in three ways. Time counts: ten minutes at 60 °C destroy more enzyme than ten seconds, and a second heating destroys more again, while this model looks only at the highest temperature. Some small enzymes, such as ribonuclease A, can fold back when they cool. And enzymes from hot-spring microbes, such as the Taq polymerase used in PCR, still work above 70 °C. {#s2real .explain}
 
 ::: html step2-2
-bHeat: "Heat, cool to 37 °C, measure"
+bHeat: "Hold at T, return to 37 °C, measure"
 bFresh: "Fresh tube"
 s2o: Drag the temperature from 0 to 80 °C: activity rises, then falls abruptly past the optimum; compare with the optimum in the readout; between 37 °C and 45 °C notice how activity changes with temperature.
 lT: Temperature T (°C)
@@ -86,8 +88,9 @@ r2: T = {t} °C: speed-up factor {rate} (relative to 37 °C), folded fraction {f
 :::
 
 ::: strings
-cool0: "Fresh tube: not heated yet."
+cool0: "Fresh tube: not treated yet."
 cool1: "Heated to {t} °C at most, then cooled: at 37 °C it works at {p}% of the speed of a fresh tube."
+cool2: "Never above {t} °C, then brought to 37 °C: it works as fast as a fresh tube. Cold slowed it but destroyed nothing."
 :::
 
 ## pH: each enzyme has its own optimum {#step3 h2=s3t pre=1}

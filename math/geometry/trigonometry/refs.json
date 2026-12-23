@@ -13,6 +13,19 @@
    ]
   },
   {
+   "from": "latitude-longitude",
+   "links": [
+    {
+     "from": "step1",
+     "to": "step3"
+    },
+    {
+     "from": "step5",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "why-bridges-stand",
    "links": [
     {

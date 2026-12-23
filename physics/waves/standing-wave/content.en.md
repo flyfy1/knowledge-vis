@@ -3,205 +3,353 @@ lang: en
 ---
 
 ::: strings
-docTitle: Standing Waves · One Interaction per Step
-back: ← Knowledge Index
-pageTitle: Standing Waves
-tagline: Two identical waves collide head-on, yet the waveform stops running and instead rises and falls in place — each point's amplitude locked by a motionless envelope, some points never moving at all. Starting from two counter-propagating waves, verify nodes, antinodes and the string's integer steps for yourself.
-foot: Standing Waves · One Interaction per Step
-navLabel: Step navigation
-nav0: 0 Head-on superposition
-nav1: 1 Nodes & antinodes
-nav2: 2 The string's steps
-nav3: 3 Harmonic family
-nav4: 4 Resonance
-nav5: 5 Self-check
-nav6: 6 Wrap-up
+back: "← Knowledge Index"
+navLabel: "Standing wave steps"
+pageTitle: "Standing Waves"
+tagline: "Two identical waves run into each other and the shape stops travelling. It rises and falls in place: some points never move, others swing the most. Fix the ends and only a ladder of whole-number patterns remains, which is where the notes of strings and pipes come from."
+foot: "Standing Waves · Built with Claude Code (written by claude-opus-5-5, merged and revised by claude-opus-5-6)"
+docTitle: "Standing Waves: Nodes, Antinodes, Equations and Examples"
+category: "Physics & Circuits"
+stage: "High School"
+langLabel: "Language"
+play: "▶ Play"
+pause: "❚❚ Pause"
+kindNode: "P is on a node: right now y₁ = {y1} cm and y₂ = {y2} cm, equal and opposite — at every instant — so the sum stays 0. "
+kindAnti: "P is on an antinode: its amplitude is the maximum, 2A = 2 cm. "
+kindBetween: "P is between a node and an antinode. "
+phSame: "It moves in step with the antinode at x = 0: top together, bottom together (an even number of nodes lies between them)."
+phOpp: "It moves opposite to the antinode at x = 0: one is at the top while the other is at the bottom (an odd number of nodes lies between them)."
+phNone: "A node does not vibrate, so it has no rhythm to compare."
+modeN: "n = {n}"
 :::
 
-## Two waves run at each other: why does the waveform stop? {#step0 h2=s0t h2part=1}
+## What is a standing wave? {#step0 h2=s0t pre=1}
+
+::: strings
+nav0: "0 Head-on"
+:::
 
 ::: html step0-1
-s0k: Step 0
-s0e: This step answers: given a right-going harmonic wave y₁ = A·sin(ωt − kx) and an identical wave coming the other way, y₂ = A·sin(ωt + kx), what does every point do when they add up? (Where a sine wave comes from — <a class="fourier-link" href="../../../math/geometry/trigonometry/#step2">the trigonometry page is all about this: unroll the height, and you get the sine wave →</a>) Each point's displacement is the sum of the two waves. Here A = 1, period T = 4 s; cyan is the right-going wave, orange the left-going one, white the sum. Watch the summed waveform: crests no longer migrate left or right — they only rise and fall in place. The orange dashed line is a crest marker: it stays near the same x, unlike a travelling wave. Drag P and watch P's displacement-vs-time curve below: P still vibrates sinusoidally, but its amplitude depends on where it stands — some points rise high, some never move.
-canvasLabel: Interactive diagram for this step; see the text above for how to operate it
-lamLab: Wavelength λ (length units)
-pxLab: P's x position (arrow keys work)
-viewLab: Show:
-viewSum: Sum
-viewRight: Right-going only
-viewLeft: Left-going only
-pause: ⏸ Pause
-s0hint: A pattern where two counter-propagating waves add up so the waveform stops migrating and each point vibrates in place is called a **standing wave**. The sum is y = y₁ + y₂ = 2A·cos(kx)·sin(ωt): a spatial envelope times a temporal vibration — cos(kx) decides how high each point rises, sin(ωt) decides when the whole wave peaks together.
+s0k: "STEP 0 · TWO WAVES MEET"
 :::
+
+A **standing wave** is a wave whose shape stays in place and only rises and falls. It forms when two waves of the same amplitude and frequency travel in opposite directions and add up. Points that never move are called **nodes**; points that swing the most are **antinodes**. Neighbouring nodes are half a wavelength apart. A plucked guitar string is the most familiar example. {#s0a .explain}
+
+Two waves with the same amplitude, wavelength and timing run in from opposite ends. Once they overlap, how does each point of the rope move? First, one wave. Every point of the rope bobs up and down along a sine curve; its largest displacement is the **amplitude** A (here A = 1 cm). At one instant, the distance from one crest to the next is the **wavelength** λ (here λ = 2 m). The time a point takes for one full up-and-down is the **period** T (slowed down to 2 s here; real rope waves are much faster). The right-moving wave is y₁ = A·sin(ωt − kx) and the left-moving one is y₂ = A·sin(ωt + kx), with k = 2π/λ and ω = 2π/T (where a sine wave comes from: [[trigonometry#step2|→ Trigonometry, step 2: unroll the height on a circle and you get a sine wave]]). Where the two waves meet, their displacements simply add: y = y₁ + y₂ (**superposition**, valid for small, linear vibrations). This is not the interference page’s setup — there two sources meet on a plane and the path difference decides ([[interference#step1|→ Interference, step 1]]); here there is one line and two opposite directions. {#s0e .explain}
+
+::: html step0-2
+s0lgR: "Right-moving y₁"
+s0lgL: "Left-moving y₂"
+s0lgS: "Sum y = y₁ + y₂"
+s0lgTri: "Small triangles = each wave’s crest"
+s0lgStrip: "Lower plot colour: cyan = above the rest line, orange = below, dark = on it (brighter = further)"
+viewRight: "Right-moving only"
+viewLeft: "Left-moving only"
+viewBoth: "Both, added"
+tSlider: "Time t (s)"
+:::
+
+What to watch: press “Right-moving only” and play — the cyan triangle runs right and the stripes below lean one way. Switch to “Left-moving only” and they lean the other way. Then “Both, added”: the white peaks stop drifting and just grow, shrink and flip below the line. A pattern whose shape does not travel, with every point vibrating in place, is a **standing wave**. Pause and drag “Time t” to step through frame by frame. {#s0hint .hint}
+
+Examples of standing waves {#exh .sub tag=h3 i18n=text}
+
+::: html step0-3
+ex0a: "Example"
+ex0b: "What vibrates"
+ex0c: "Where the opposite waves come from"
+ex1a: "Guitar, violin and piano strings"
+ex1b: "The string"
+ex1c: "Reflection back and forth between the fixed ends"
+ex2a: "Flute, clarinet, organ pipe"
+ex2b: "Air in the pipe"
+ex2c: "Sound reflects at the ends of the pipe"
+ex3a: "Hot and cold spots in a microwave oven"
+ex3b: "The electric field"
+ex3c: "Microwaves reflect between metal walls; the turntable carries food through the spots"
+ex4a: "Shaking a rope tied to a wall"
+ex4b: "The rope"
+ex4c: "The wave reflects at the wall and returns upside down"
+ex5a: "Water sloshing in a bathtub or lake"
+ex5b: "The water surface"
+ex5c: "Reflection between the sides; in a lake it is called a seiche"
+:::
+
+A microwave oven usually runs at 2.45 GHz, so its wavelength is about 3 × 10⁸ ÷ 2.45 × 10⁹ ≈ 12.2 cm and the hot spots are roughly 6 cm apart. Take out the turntable, warm a plate of chocolate, measure between the melted spots, and you get a rough value for the speed of light (method in <a class="xlink" href="https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo49/demo49.html" rel="noopener">a TU Delft demonstration</a>). Waves in the oven bounce in every direction, so real spacings vary. {#exp .explain}
 
 ::: strings
-play: ▶ Play
-s0ro: P at x = {x}: right-going y₁ = {y1}, left-going y₂ = {y2}, sum y = {ys} (the two waves added, computed).
+c0a: "The rope now (cm up, m across)"
+c0b: "Last 4 s: one column per point, older lower (s)"
+s0right: "Right-moving wave: crest at x = {xs} m, travelling right at v = λ/T = {v} m/s. The stripes below slant: the same crest drifts right as time passes."
+s0left: "Left-moving wave: crest at x = {xs} m, travelling left at v = {v} m/s. The stripes slant the other way."
+s0both: "Added: y₁ + y₂ = 2A·cos(kx)·sin(ωt). Position x appears only in cos(kx) and time t only in sin(ωt): the rope keeps the fixed shape 2A·cos(kx), and right now that whole shape is multiplied by sin(ωt) = {s}. The two small triangles (each wave’s own crest) are still running, yet the white curve’s peaks only rise and fall in place. Below, the stripes turn into vertical columns, with dark lines at x = {nodes} m: those points never move."
 :::
 
-## Nodes and antinodes: each point's amplitude is locked by the envelope {#step1 h2=s1t h2part=1}
+## Where are the nodes and antinodes? The standing wave equation {#step1 h2=s1t pre=1}
+
+::: strings
+nav1: "1 Nodes & antinodes"
+:::
 
 ::: html step1-1
-s1k: Step 1
-s1e: First ask how far each point can move. The largest displacement magnitude is its **amplitude**; their outline is the **envelope**. Here y(x,t)=C(x)·sin(ωt), C(x)=2A·cos(kx): amplitude is |C|, not signed C. C=0 marks a stationary **node**, x=(2m+1)λ/4; |C|=2A marks an **antinode**, x=mλ/2 (integer m). Adjacent nodes are λ/2 apart; a node and its nearest antinode are λ/4 apart. Now ask whether two points rise together. Reference Q stays at x=0. Drag P or choose a preset, then play: both traces share one clock and scale.
-phaseCanvas: P solid and Q dashed predictions share time and displacement axes; the comparison is explained below.
+s1k: "STEP 1 · THE ENVELOPE"
 :::
 
-P: orange solid trace and filled dot. Q: cyan dashed trace and open dot, fixed at x=0. Both use the same ±2A vertical axis. The last two cycles are an analytic prediction for CURRENT parameters, not measured history; edits recompute it. {#phaseLegend .hint i18n=text}
+For the standing wave y = 2A·cos(kx)·sin(ωt), how far can the point at position x get from the rest line, and which points do not move at all? sin(ωt) swings between −1 and 1, so the point at x reaches at most 2A·|cos(kx)|. That is its **amplitude** A(x), and it does not depend on time. Join every point’s amplitude and you get a fixed outline, the **envelope** (dashed). Where the envelope is 0 we have a **node**: cos(kx) = 0, so x = λ/4, 3λ/4, 5λ/4, …; there the two waves are equal and opposite at every instant and cancel. Where the envelope reaches 2A we have an **antinode**: x = 0, λ/2, λ, …. So neighbouring nodes are λ/2 apart, and a node sits λ/4 from the nearest antinode. {#s1e .explain}
 
 ::: html step1-2
-phaseControls: Edits pause and hold time; P and Q stay fixed while playing. P keyboard: arrows ±0.05, Page ±0.5, Home/End to bounds. x and λ share a length unit; A=1 is the displacement unit. T=4 s is a slow demonstration setting; changing λ is not a fixed-wave-speed frequency sweep.
-envLab: Overlay envelope (±2A·cos(kx))
-phaseSameBtn: Same interval P=λ/8
-phaseOppBtn: Across one node P=λ/2
-phaseReset: Reset and pause
-btnNode: Move P to a node (x = λ/4)
-btnAnti: Move P to an antinode (x = 0)
-s1hint: Points within the same interval between adjacent nodes are in phase (rise together). Crossing one node reverses C and changes phase by π (half a cycle); crossing two restores the phase. A node has zero amplitude and no comparable oscillation phase. Both displacements being zero at one instant does not prove equal phase.
+s1lgS: "Rope now"
+s1lgE: "Envelope ±A(x)"
+s1lgN: "Hollow circles = nodes"
+s1lgA: "Filled diamonds = antinodes"
+s1lgP: "Point P"
+s1lgO: "Antinode at x = 0 (reference)"
+lamSlider: "Wavelength λ (m)"
+pSlider: "Probe point P at x (m)"
+toNode: "Move P to the nearest node"
+toAnti: "Move P to the nearest antinode"
+envToggle: "Show envelope"
 :::
 
-Predict: reset, then choose Across one node. At t=0 both P and Q are zero. Does that prove equal phase? Play: no, they then move in opposite directions. Choose Node: P never moves, so calling it in or out of phase with Q is inappropriate. {#phaseQuestion .hint i18n=text}
+What to watch: keep λ fixed and drag P slowly. The height of the cyan curve below follows the envelope’s height at P. Put P on a node and the curve flattens to a line; every time P crosses a node, cyan and grey switch from together to opposite. Then drag λ: all nodes and antinodes slide in proportion, and neighbouring nodes stay exactly λ/2 apart. Apart from the nodes, every point reaches its top at the same moment — they just reach different heights. {#s1hint .hint i18n=text}
+
+Standing wave equations {#eqh .sub tag=h3 i18n=text}
 
 ::: html step1-3
-phaseSourceTitle: Source and model limits
-phaseSource: Ideal linear superposition of equal-frequency, equal-amplitude sinusoidal waves travelling in opposite directions. OpenStax 16.6 derives a spatial factor times a time factor. With this page’s shifted space/time origins, direct addition gives 2Acos(kx)sin(ωt). Spatial-sign reversal yields the phase result; at zero amplitude every phase represents the same zero function, so phase is undefined. This is not Step 2’s fixed-end string, a damped/transient solver, or measured data.
+eq0a: "Quantity"
+eq0b: "Equation"
+eq1a: "Standing wave (antinode at x = 0)"
+eq1b: "y = 2A·cos(kx)·sin(ωt)"
+eq2a: "Standing wave (node at x = 0, as at a fixed end)"
+eq2b: "y = 2A·sin(kx)·cos(ωt)"
+eq3a: "Amplitude at x"
+eq3b: "2A·|cos(kx)| or 2A·|sin(kx)|"
+eq4a: "Node to next node (or antinode to antinode)"
+eq4b: "λ/2"
+eq5a: "Node to nearest antinode"
+eq5b: "λ/4"
+eq6a: "Wave number, angular frequency"
+eq6b: "k = 2π/λ, ω = 2πf"
 :::
+
+Both forms describe the same kind of wave; the only difference is whether the origin sits at an antinode or a node. Textbooks use either (<a class="xlink" href="https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance" rel="noopener">OpenStax University Physics, section 16.6</a> uses the second). {#eqp .explain}
 
 ::: strings
-s1ro: P at x = {x} (x/λ = {xr}); amplitude |C| = 2A·|cos(kx)| = {amp} A; sampled extremum of the CURRENT-parameter analytic prediction ≈ {meas} A (not measured; includes floating-point roundoff).
-clsNode: Node: amplitude stays 0, the time trace is squeezed into a straight line — it never moves.
-clsAnti: Antinode: amplitude 2A, where the vibration is largest.
-clsGen: Ordinary point: amplitude {amp}A, always between 0 and 2A.
-phaseSame: C(P) = {c} A > 0: in phase with Q (0); amplitudes may differ.
-phaseOpposite: C(P) = {c} A < 0: opposite phase to Q (π); one rises as the other falls.
-phaseNode: C(P) = 0: P is a zero-amplitude node; its oscillation phase relative to Q is undefined.
-phaseValues: At the SAME time t ≈ {time} s: y(P) ≈ {p} A, y(Q) ≈ {q} A.
-phaseSpacing: P is ≈ {node} from the nearest node and ≈ {antinode} from the nearest antinode; node-to-node (or antinode-to-antinode) spacing stays fixed at λ/2 = {period}.
+c1a: "Rope and envelope (cm up, m across)"
+c1b: "P’s displacement vs time (formula, last 4 s)"
+s1readout: "P at x = {x} m (= {xl} λ) · amplitude A(x) = 2A·|cos(kx)| = {a} cm (largest value of the curve below: {sw} cm) · nearest node x = {xn} m ({dn} m away) · nearest antinode x = {xa} m ({da} m away). {kind}{phase}"
+q1ok: "Right. A(1) = 2A·|cos(2π × 1 / 4)| = {a} cm. Zero amplitude: a node, at λ/4."
+q1no: "Try the numbers: put x = 1 and λ = 4 into A(x) = 2A·|cos(2πx/λ)| and see what amplitude comes out (step 1)."
 :::
 
-## Does almost matching satisfy fixed ends? {#step2 h2=s2t h2part=1}
+## Which wavelengths fit on a string fixed at both ends? {#step2 h2=s2t pre=1}
+
+::: strings
+nav2: "2 Pinned ends"
+:::
 
 ::: html step2-1
-s2k: Step 2
-s2e: Fixed ends require y(0,t)=y(L,t)=0 at **every time**, not merely a zero crossing now. A is each component’s amplitude (normalized to1 here), and k=2π/λ. The original trial y=A sin(ωt−kx)−A sin(ωt+kx)=−2A cos(ωt)sin(kx) automatically fixes only x=0. The right end additionally needs sin(kL)=0, or **q=2L/λ=n, n=1,2,…**. Only then is this single free-vibration shape a normal mode, with λₙ=2L/n. An incompatible trial can be drawn for inspection, but is not actual motion of a fixed-end string.
+s2k: "STEP 2 · BOUNDARY CONDITIONS"
 :::
 
-White pins/walls: required zero displacement. Cyan dashed line: incompatible trial shape; red ring: its demanded endpoint now; red dashed marker: its nonzero full-cycle endpoint envelope. Only a boundary match receives a green solid curve and nodes. Numerical tolerance handles floating-point error, not a “within 2% counts” rule. {#boundaryLegend .hint i18n=text}
+A guitar string is fixed at both ends, so the ends never move. Which wavelengths can form a standing wave on it? A wave that reaches a fixed end bounces back **flipped** (a crest returns as a trough): the end is held still, so incoming and reflected waves must add to 0 there at every instant. The two waves running back and forth then make y = 2A·sin(kx)·cos(ωt), whose envelope (the outline of every point’s amplitude) is 2A·|sin(kx)|, with nodes at x = 0, λ/2, λ, … — the left end is a node for free. The right end x = L is pinned too, so we also need sin(kL) = 0: the string must hold a whole number of half-wavelengths, **L = n · λ/2** (n = 1, 2, 3, …). Each standing-wave shape that can live on the string this way is called a **mode**. {#s2e .explain}
 
 ::: html step2-2
-lenLab: String length L (length units)
-boundaryNear: Try near mode: L=6, λ=6.05
-boundaryReset: Reset Step2 & pause
-btnSnap: Snap: nearest reachable wavelength mode
+s2lgE: "Envelope for this λ"
+s2lgS: "Shape now (dashed = a shape that cannot fit)"
+s2lgBad: "Red bar = swing demanded at the right end"
+s2lgDot: "Wavelengths tried"
+LSlider: "String length L (m)"
+lam2Slider: "Trial wavelength λ (m)"
+snap: "Snap to the nearest mode λ = 2L/n"
+clearHist: "Clear history"
 :::
 
-Predict: select “Try near mode”. Does q≈1.98347 count as mode 2? Inspect the endpoint envelope, then Snap: λ becomes 6 and q becomes 2; only then does the endpoint stay zero. Dragging λ is continuous. Arrow keys change it by 0.05, PageUp/Down by 0.5, Home/End go to bounds. Snap keeps the full 2L/n value, without 0.05-grid quantization. {#boundaryTask .hint i18n=text}
-
-::: html step2-3
-:::
-
-The fixed demonstration T=4s shows candidate spatial shapes. Changing λ also changes the illustrative λ/T speed; this is not a frequency sweep of one unchanged physical string. Step 3 specifies wave speed before calculating frequency. Failure rules out this single free-mode trial, not every possible forced motion; no forced or off-resonance response is solved here. Edits pause at the same time for a hypothetical comparison. {#boundaryScope .hint i18n=text}
-
-::: html step2-4
-boundarySource: OpenStax16.6 · fixed ends select allowed modes ↗
-boundaryPhase: Revisit same-point phase and superposition →
-:::
+What to watch: keep L fixed and drag λ slowly from left to right. The red bar at the right end grows and shrinks, and only at certain wavelengths does it vanish and the whole string turn green. The plot below keeps every λ you try; its zeros sit exactly at λ = 2L, L, 2L/3, …. The zeros are narrow and the slider moves 0.05 m per notch, so it is easy to skip past one — “Snap” jumps straight to the nearest 2L/n. Change L and every zero moves. The test is exact equality, not “close enough”. {#s2hint .hint i18n=text}
 
 ::: strings
-boundaryEndpoint: Demonstration time t≈{time}s: trial right-end displacement≈{instant}A; its whole-cycle endpoint amplitude≈{end}A. A zero now does not mean always zero.
-s2ro: L={L}, λ≈{lam}; q=2L/λ≈{q}. Nearest reachable candidate by wavelength distance: n={n}, λₙ≈{lamn}; its |q−n|≈{dev}.
-modeOk: Mode n={n}: fixed-end conditions hold within floating-point precision. λₙ=2L/n≈{lamn}; the endpoint envelope vanishes for the whole cycle. Rounded display does not replace the exact ratio.
-modeNo: Incompatible trial: it demands a right-end amplitude of about {end}A, but the pin requires zero throughout the cycle. This is not an established normal mode.
+c2a: "String pinned at both ends (cm up, m across)"
+c2b: "Swing demanded at the right end (cm) vs λ (m)"
+s2readout: "L = {L} m, λ = {lam} m → q = L ÷ (λ/2) = {q}; nearest whole number n = {n}, off by {dev} · swing demanded at the right end {end} cm. {verdict}"
+s2ok: "Mode n = {n} fits: both ends are nodes, and the string has {nn} nodes counting both ends."
+s2bad: "Does not fit: this wavelength’s envelope asks the right end to swing {end} cm, but that end is pinned. The red bar is only the demand — a real string never settles into this shape."
+q2ok: "Right. The longest wavelength is n = 1: λ₁ = 2L/1 = {lam} m — the string holds just half a wavelength."
+q2no: "Back to step 2: L must equal n half-wavelengths, and the smallest n is 1, so the longest λ has L = λ/2."
 :::
 
-## The harmonic family: integer steps on one string {#step3 h2=s3t h2part=1}
+## Fundamental and harmonics: why whole-number multiples? {#step3 h2=s3t pre=1}
+
+::: strings
+nav3: "3 Harmonic ladder"
+:::
 
 ::: html step3-1
-s3k: Step 3
-s3e: This step answers: on a string of length L = 6, what does this row of modes look like, and how are their frequencies related? The wave speed v is set by the string's tension and thickness — this page fixes v = 3 (length units/s; a modelling choice). The n-th mode has wavelength λ_n = 2L/n and frequency f_n = v/λ_n. Names: the n = 1 mode is the **fundamental**, n ≥ 2 are **harmonics** (the n-th harmonic). Instrument timbre comes from the mix of harmonics — that is the instruments line's story; not here. Switch n = 1…5 and watch shape and frequency climb the steps together.
-modeLab: Mode n:
-cmpLab: Overlay fundamental (n = 1) for comparison
+s3k: "STEP 3 · HARMONICS"
 :::
+
+The boundaries allow only λₙ = 2L/n. What frequencies do these modes have, and how do they compare? Take a string with a vibrating length L = 0.65 m (about a guitar string) and wave speed v = 143 m/s along it (set by how tight and how thick the string is; a fixed simulation setting here). **Frequency** f is vibrations per second, and f = v/λ ([[sound-waves#step1|→ Sound waves: where v = fλ comes from]]). Put in λₙ = 2L/n and you get **fₙ = n · v/(2L) = n · f₁**. The n = 1 mode is the **fundamental**; n ≥ 2 is the n-th **harmonic**. An instrument’s tone colour depends on how strongly each harmonic is mixed in ([[sound-waves#step3|timbre]]). {#s3e .explain}
+
+::: html step3-2
+s3lgS: "Shape of mode n"
+s3lgG: "n = 1 (reference)"
+s3lgN: "Hollow circles = nodes"
+s3lgF: "Bars = f₁ to f₆ (height n), the bright one is the current n"
+L3Slider: "String length L (m; pressing a fret shortens it)"
+ghost: "Overlay n = 1 for comparison"
+:::
+
+What to watch: keep L fixed and press n = 1 to 6 in turn. Each step adds one node and one more loop to the string, and the bright bar below moves right by the same gap f₁ every time. Shape and frequency are counted by the same whole number n. Then drag L: the whole ladder stretches or shrinks together; halve L to 0.325 m and f₁ doubles to exactly 220 Hz. A real string vibrates hundreds of times a second, so the picture is slowed down — but n = 2 still runs twice as fast as n = 1. {#s3hint .hint i18n=text}
+
+Worked example: the A string of a guitar {#wsh .sub tag=h3 i18n=text}
+
+::: html step3-3
+ws1: "Length L = 0.65 m, wave speed v = 143 m/s. For n = 1 the string holds half a wavelength: λ₁ = 2L = 1.30 m."
+ws2: "Fundamental: f₁ = v ÷ λ₁ = 143 ÷ 1.30 = <b>110 Hz</b>, the A of a guitar’s fifth string."
+ws3: "For n = 3: λ₃ = 2 × 0.65 ÷ 3 ≈ 0.433 m and f₃ = 3 × 110 = <b>330 Hz</b>, with 4 nodes at 0, 0.217, 0.433 and 0.65 m."
+:::
+
+Pipes: standing waves in a column of air {#pih .sub tag=h3 i18n=text}
+
+::: html step3-4
+pi0a: "System"
+pi0b: "Ends"
+pi0c: "Wavelengths that fit"
+pi0d: "Frequencies"
+pi1a: "String fixed at both ends"
+pi1b: "node, node"
+pi1c: "λ = 2L/n"
+pi1d: "f₁, 2f₁, 3f₁ … (f₁ = v/2L)"
+pi2a: "Pipe open at both ends (flute)"
+pi2b: "antinode, antinode"
+pi2c: "λ = 2L/n"
+pi2d: "f₁, 2f₁, 3f₁ … (f₁ = v/2L)"
+pi3a: "Pipe closed at one end (roughly a clarinet)"
+pi3b: "node, antinode"
+pi3c: "λ = 4L/n, n odd"
+pi3d: "f₁, 3f₁, 5f₁ … (f₁ = v/4L)"
+:::
+
+For the pipes, nodes and antinodes refer to the displacement of the air. Closing one end halves the fundamental of a pipe of the same length and removes the even harmonics, which changes the tone (<a class="xlink" href="https://openstax.org/books/university-physics-volume-1/pages/17-4-normal-modes-of-a-standing-sound-wave" rel="noopener">section 17.4</a> of the same book). For a 0.5 m pipe with sound at 343 m/s, f₁ is 343 ÷ 1 = 343 Hz open at both ends and 343 ÷ 2 ≈ 172 Hz with one end closed. {#pip .explain}
 
 ::: strings
-crestMark: Crest marker
-nodeMark: node
-antiMark: antinode
-traceTitle: P's displacement vs time
-respTitle: Steady-state amplitude vs drive frequency (illustrative model)
-s3ro: Mode n = {n}: λ_n = 2L/n = {lamn}; f_n = v/λ_n = {fn} Hz; f_n/f₁ = {ratio}; nodes {nodes} (including both ends), antinodes {anti}.
+c3a: "Mode n shape (slowed; true speed ratios)"
+c3b: "Frequency ladder: bar at fₙ (Hz), height n"
+s3readout: "n = {n}: λₙ = 2L/n = {lam} m · fₙ = v/λₙ = {f} Hz = {r} × f₁ (f₁ = v/2L = {f1} Hz) · nodes: {nn} (counting both ends), antinodes: {na}"
+q3ok: "Right — the statement is false. Both waves do reach a node; at every instant y₁ = −y₂, so they cancel (see the step-1 readout)."
+q3no: "Look again at step 1: put P on a node and the readout shows y₁ and y₂ are not zero — they are just equal and opposite."
 :::
 
-## Resonance: the drive lands on a step {#step4 h2=s4t h2part=1}
+## Resonance: which push frequency makes the string swing hard? {#step4 h2=s4t pre=1}
+
+::: strings
+nav4: "4 Resonance"
+:::
 
 ::: html step4-1
-s4k: Step 4
-s4e: This step answers: drive one end of the string gently but continuously at frequency f — when does the amplitude grow large? First, the definition: **natural frequencies** are the frequencies at which the system can vibrate stably on its own — exactly the f_n = n·f₁ family from the last step. Sweep the drive frequency f from 0.05 to 1.40 Hz with the slider: only when f lands on some f_n does the whole string light up in that mode's shape and the amplitude readout shoot up; step off and it collapses. Conclusion: **resonance** = a large amplitude when the drive frequency equals a natural frequency. Resonance selects a mode; it is not “more force = more sound”. The response curve in this step is an **illustrative model, not measured data**: peak positions are computed from the f_n, while peak heights and widths are illustrative parameters.
-freqLab: Drive frequency f (Hz)
-s4hint: Like pushing a swing: every push lands on its own rhythm and the energy piles up; push off-rhythm and the efforts cancel. Conditions: small drive, light damping, and the drive point must not sit exactly on that mode's node (nothing moves there). Heavier damping makes the peaks shorter and wider — this page fixes light damping; peak heights and widths are illustrative parameters, not measured data.
+s4k: "STEP 4 · RESONANCE"
 :::
+
+Push the string back and forth at one spot with a tiny force, and sweep the push frequency f from low to high. When does the vibration get large? The fₙ from the last step are the frequencies the string can sustain on its own: its **natural frequencies** (110, 220, 330, 440, … Hz for L = 0.65 m and v = 143 m/s). The push acts 0.1L from the left end; we wait for the motion to settle, then measure it. The vertical axis is the **amplification**: the largest swing on the string ÷ the largest bend when pushed very slowly (f near 0). Bigger means the same tiny push buys a bigger vibration. Where the peaks sit is set by fₙ; how tall and wide they are depends on **damping** (how quickly friction and air carry energy away), given here by the damping ratio ζ. ζ is a chosen illustrative value, so peak heights and widths are a schematic model, not measured data ([[resonance#step3|→ Resonance, step 3: one oscillator’s resonance curve]]). {#s4e .explain}
+
+::: html step4-2
+s4lgS: "Settled string shape"
+s4lgArrow: "Arrow = where the push acts"
+s4lgCurve: "Schematic model curve"
+s4lgDot: "Frequencies tried"
+s4lgF: "Dashed lines = natural frequencies fₙ"
+fSlider: "Push frequency f (Hz)"
+zSlider: "Damping ratio ζ (illustrative)"
+sweep: "Sweep 20 Hz → 500 Hz"
+clear4: "Clear history"
+:::
+
+What to watch: press the sweep button and watch the dots pile up below — they shoot up only near 110, 220, 330 and 440 Hz and stay low elsewhere, while the string above takes the shape of mode 1, 2, 3, 4 at exactly those points. Then raise the damping and sweep again: the peaks get lower and wider but barely move (less than 0.5% from fₙ for ζ ≤ 0.05). It is like pushing a swing: each push lands on the swing’s own beat, so the effort adds up. Resonance picks a mode; it is not “push harder, get louder”. Condition: the push must not sit on a node of that mode — pushing at a node cannot drive it. {#s4hint .hint i18n=text}
 
 ::: strings
-s4ro: Drive frequency f = {f} Hz; nearest natural frequency f_{n} = {fn} Hz; steady-state amplitude (**illustrative model**, not measured) = {amp}.
-resLit: Landed: the drive hits f_{n}, and the string is vibrating in the n = {n} mode's shape.
-resOff: Missed: the drive sits between two steps, the amplitude collapses and the shape falls apart.
+c4a: "Settled string (slowed; amplification up)"
+c4b: "Amplification vs push frequency (Hz, log, schematic)"
+s4readout: "{prog}f = {f} Hz · amplification {g} (schematic model) · nearest natural frequency f{n} = {fn} Hz, {df} Hz away · the shape now matches mode {m} with similarity {like} (1 = identical). {note}"
+s4hit: "Landed on rung {n} (f is within this peak’s half-width ζ·fₙ = {hw} Hz): resonance — the string swings hard in the shape of mode {n}."
+s4miss: "Between rungs (further than the half-width ζ·fₙ = {hw} Hz from the nearest peak): the further from a peak, the smaller the vibration."
+s4prog: "Sweeping {c}/{N} · "
+q4ok: "Right. f₁ = v/(2L); halving L multiplies f₁ by {r}: {f0} Hz → {f1} Hz, one octave higher."
+q4no: "Back to step 3: f₁ = v/(2L) has L in the denominator. Does a shorter L make f₁ bigger or smaller?"
 :::
 
-## Self-check: four questions, one set of pure functions {#step5 h2=s5t h2part=1}
+## Check yourself: four questions {#step5 h2=s5t pre=1}
+
+::: strings
+nav5: "5 Check"
+:::
 
 ::: html step5-1
-s5k: Step 5
-s5e: Every verdict is computed by the page's pure functions — nothing is hard-coded. Work each one out yourself first, then pick. A correct answer locks; a wrong one lets you think and retry.
-q1q: Q1 · A standing wave with λ = 4 (length units, this page's Step-1 rope with envelope 2A·|cos(kx)|): at x = 1, node or antinode?
-q1o0: Node
-q1o1: Antinode
-q1o2: Neither
-q2q: Q2 · A string fixed at both ends, L = 6. What is the longest wavelength that can exist?
-q2o0: 12
-q2o1: 6
-q2o2: 3
-q3q: Q3 · True or false: “A node is still because no wave ever reaches it.”
-q3o0: True
-q3o1: False
-q4q: Q4 · Pressing a guitar string at its midpoint halves the sounding length. How many times the old value is the fundamental now?
-q4o0: Twice
-q4o1: Unchanged
-q4o2: Half
-resetQuiz: Reset the self-check (clear score)
+s5k: "STEP 5 · CHECK YOURSELF"
 :::
+
+::: html step5-2
+q1: "1. A standing wave with λ = 4 m has an antinode at x = 0. What is at x = 1 m?"
+q1a: "A node"
+q1b: "An antinode"
+q1c: "Somewhere in between"
+check: "Check"
+q2: "2. A string of length L = 6 m is pinned at both ends. What is the longest wavelength that can form a standing wave on it?"
+q2a: "6 m"
+q2b: "12 m"
+q2c: "3 m"
+q3: "3. True or false: “Nodes stay still because no wave reaches them.”"
+q3a: "True"
+q3b: "False"
+q4: "4. Press a guitar string at its midpoint so the vibrating part is half as long. By what factor does the fundamental change?"
+q4a: "½ ×"
+q4b: "2 ×"
+q4c: "4 ×"
+:::
+
+## Common questions about standing waves {#step7 h2=s7t}
 
 ::: strings
-q1ok: Correct. A(1) = 2A·|cos(2π/4·1)| = 2A·|cos(π/2)| = 0 — zero amplitude forever: a node.
-q1no: Go back to Step 1: at x = 1, λ = 4, what does A(x) = 2A·|cos(kx)| compute to? Zero → node, 2A → antinode.
-q2ok: Correct. The mode condition is L = n·(λ/2); n = 1 gives the longest wavelength: λ₁ = 2L = 12.
-q2no: Use Step 2's rule: q = L/(λ/2) must be an integer. Which option makes n = 1 hold?
-q3ok: Correct — the statement is false. Both waves do reach the node: in Step 0 you can see each wave still moving at a node; their displacements are simply exact opposites at every instant and sum to 0. The still points on the interference page work the same way.
-q3no: Go back to Step 0: park P on a node and look at each wave's displacement at P — are they zero?
-q4ok: Correct. f₁ = v/2L; halving the length halves the denominator, so the fundamental doubles — exactly what Step 3's formula says.
-q4no: Use Step 3's formula: f₁ = v/2L. If L becomes L/2, what happens to f₁?
-score: Self-check: {k}/4 answered correctly.
-s5hintAll: All four verdicts come from the same pure functions — ① amplitude A(x) = 2A·|cos(kx)| is forever zero at x = 1, λ = 4; ② the mode quotient q = L/(λ/2), with L = 6 and n = 1 giving λ₁ = 12; ③ at a node the two waves' displacements are exact opposites at every instant; ④ f₁ = v/2L, so halving the string doubles the fundamental.
+nav7: "7 Q&A"
 :::
 
-## Wrap-up: standing waves in three sentences {#step6 h2=s6t h2part=1}
+Questions {#s7k .step-kicker i18n=text}
+
+How does a standing wave differ from a travelling wave? {#fq1 .sub tag=h3 i18n=text}
+
+In a travelling wave the crests move along, every point has the same amplitude, the points peak one after another, and energy is carried along. In a standing wave the crests stay put, amplitudes differ from point to point, all points except the nodes peak together, and the energy carried by the two opposite waves cancels, so there is no net flow. {#fa1 .explain}
+
+Do nodes stay still because no wave reaches them? {#fq2 .sub tag=h3 i18n=text}
+
+No. Both waves pass through a node. At every instant their displacements there are equal and opposite, so they add up to zero. {#fa2 .explain}
+
+If two points are both at zero at one instant, are they in phase? {#fq3 .sub tag=h3 i18n=text}
+
+Not necessarily. Twice in every period the whole string is momentarily flat. Look at which way they move next: with an even number of nodes between them (including none) they move together, with an odd number they move oppositely. {#fa3 .explain}
+
+Can a string hold several standing waves at once? {#fq4 .sub tag=h3 i18n=text}
+
+Yes, and a plucked string usually does. The fundamental and the harmonics sound together, and their proportions give the tone colour. {#fa4 .explain}
+
+Does a standing wave need a reflection? {#fq5 .sub tag=h3 i18n=text}
+
+No, only two matching waves going opposite ways, for example two people shaking both ends of a rope. In strings and pipes the second wave usually comes from reflection. {#fa5 .explain}
+
+## Summary {#step6 h2=s6t pre=1}
+
+::: strings
+nav6: "6 Wrap-up"
+:::
 
 ::: html step6-1
-s6k: Wrap-up
-s6e: This page started from two head-on waves: crests stop migrating and only rise and fall in place; the envelope locks each point's amplitude; the boundary sieves wavelengths into integer steps, and a drive that lands on a step is resonance.
-card1t: 1 · Head-on superposition grows an envelope
-card1: y = y₁ + y₂ = 2A·cos(kx)·sin(ωt): a spatial envelope times a temporal vibration. The waveform does not migrate — everything peaks together and returns together.
-card2t: 2 · The envelope locks nodes and antinodes
-card2: A(x) = 2A·|cos(kx)|: zeros are nodes (x = (2m+1)λ/4), maxima 2A are antinodes (x = mλ/2). A node is still not because no wave arrives, but because the two waves are exact opposites at every instant.
-card3t: 3 · The boundary sieves integer steps
-card3: Fixed ends → L = n·(λ/2), frequencies line up as f_n = n·f₁. Only a drive frequency that lands on some f_n grows large — resonance selects a mode.
-windNote: Wind instruments are standing waves in an air column: with one end closed, the steps become odd multiples of λ/4 — that is the sound line's story; it is not expanded here.
-linkInt1: Interference: two sources, path difference deciding reinforcement and cancellation — that is a pattern of loud and quiet in space; this page is one wave colliding head-on with its own reversed companion: vibration in place, in time →
-linkInt2: Interference's steady pattern: the hyperbola family — compare it with this page's one-dimensional standing-wave envelope →
-linkTrig: Where a sine wave comes from: a circle's profile, unrolled into a wave — both of this page's head-on waves are one →
+s6k: "STEP 6 · WRAP-UP"
 :::
 
-::: strings
-phaseTrace: P solid / Q dashed · displacement y (units of A)
-phasePast: t − 2T (T=4 s)
-phaseNow: Current t
+::: html step6-2
+card1: "<strong>Superposition makes an envelope.</strong> Two identical waves running opposite ways add to y = 2A·cos(kx)·sin(ωt): the shape does not travel; it just stretches and flips in place with sin(ωt)."
+card2: "<strong>Position fixes the amplitude.</strong> A(x) = 2A·|cos(kx)|: nodes are λ/2 apart and never move, antinodes swing 2A, and crossing a node flips the phase."
+card3: "<strong>Boundaries pick a ladder.</strong> Pinned ends allow only λₙ = 2L/n, so fₙ = n·f₁; push at one of those fₙ and you get resonance."
+boundary: "Where this holds: an ideal string (uniform, small linear vibrations, perfectly fixed ends, constant wave speed). Real strings have stiffness and damping, so high harmonics drift slightly off whole multiples; the peak heights and widths in step 4 are schematic."
+linksTitle: "Where to go next"
+lk1: "Interference, step 1: two sources meet on a plane and the path difference decides boost or cancel — a pattern in space; here one wave meets its own reversed partner and vibrates in place on a line →"
+lk2: "Trigonometry, step 2: where a sine wave comes from — unroll the height on a circle →"
+lk3: "Resonance, step 3: a single oscillator’s resonance curve, and how damping sets peak height and width →"
+lk4: "Sound waves: why a piano and a violin sound different on the same note — the mix of harmonics →"
 :::

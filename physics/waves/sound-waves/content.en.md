@@ -3,197 +3,362 @@ lang: en
 ---
 
 ::: strings
-back: ← Knowledge Index
-category: Physics & Circuits
-stage: Junior High
-langLabel: Language
-navLabel: Step navigation
-foot: Built with Claude Sonnet via Mini Claude Code · 由 Claude Sonnet（Mini Claude Code）构建
-pageTitle: Sound Is a Wave · Seeing Your Own Voice
-tagline: Sound is a pattern of squeezing and loosening carried through air: frequency sets how close the pattern is, amplitude the loudness, and the wave’s shape the timbre; v = fλ ties speed, wavelength and frequency together. This page plays no sound, it only draws the waves.
+back: "← Knowledge Index"
+navLabel: "Sound-wave steps"
+pageTitle: "Sound Waves"
+tagline: "The air only moves back and forth in place; what reaches you is a pattern of squeezes and stretches. How often, how far apart, how strong and what shape they are gives pitch, wavelength, loudness and timbre. This page draws the waves and plays no sound."
+foot: "Sound Waves · Built with Claude Code (written by claude-opus-5-5, merged and revised by claude-opus-5-6)"
+docTitle: "What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness"
+category: "Physics & Circuits"
+stage: "Junior High"
+langLabel: "Language"
+play: "Play"
+pause: "Pause"
+now: "now"
+mAir: "Air (20 °C)"
+mWater: "Water"
+mSteel: "Steel"
+stripTitle: "{name} · v = {v} m/s · λ = {lam} m"
+harm: "Harmonic {n} ({f} Hz)"
+quizA: "About {a} m"
+quizB: "About {b} m"
+quizC: "About {c} m"
+correct: "Right. At 15 °C, v = {v} m/s, so in 0.6 s the sound covers {tot} m there and back; the wall is halfway, about {d} m."
+wrong: "Think again: 0.6 s is the time for the sound to go out and come back, so the wall is only half of the total distance."
 :::
 
-## When sound travels through air, what is moving? {#step0 h2=s0t pre=1}
+## What is a sound wave, and does the air travel with it? {#step0 h2=s0t pre=1}
 
 ::: strings
-nav0: 0 Squeeze and stretch
+nav0: "What travels"
 :::
 
 ::: html step0-1
-s0step: "STEP 0 · "
-s0k: A wave in air
+s0k: "What travels"
 :::
 
-This step asks: what is it that travels when sound goes through air? The row of cyan dots above stands for a row of air molecules (a sketch); the source squeezes and loosens them, and the tight places (bright dots) and loose places (dim dots) travel forward — but each dot only shuffles a little around its own spot and does not run along with the wave (the displacement is hugely exaggerated here; the real one is micrometres). The orange curve below is the **pressure** change at each place: peaks are the tightest, troughs the loosest. The length of one squeeze-and-loosen pattern is the **wavelength λ** (green segment), and how many patterns pass in a second is the **frequency f**. Sound travels in air at about 343 m/s. **What to do:** drag the frequency: the pattern gets denser and λ = v/f shorter; drag the amplitude: the contrast grows (louder, see [[sound-vibration#step1|loudness]] on the previous page) but the spacing stays. The animation is slowed 250 times and can be paused. {#s0e .explain}
+A **sound wave** is a pattern of squeezed and stretched matter that spreads out from something vibrating. It is a **mechanical wave**: it needs a material such as air, water or steel, and cannot cross a vacuum. In air and water it is also a **longitudinal wave**: each bit of air moves back and forth along the direction the wave travels, without going along with it. (In solids, sound can be transverse too; see <a class="xlink" href="https://openstax.org/books/university-physics-volume-1/pages/17-1-sound-waves" rel="noopener">OpenStax University Physics</a>.) {#s0a .explain}
+
+When you speak, the air at your lips does not end up inside your friend’s ear. The pictures show why. Sound starts with something vibrating ([[sound-vibration#step0|Sound from vibration: what a ringing drumhead is doing]]). The vibrating object shoves the air next to it, so some places get squeezed — a **compression**, where the pressure is a little above normal — and others get stretched — a **rarefaction**, a little below. In the first picture each dot is a small parcel of air, and the red one is the parcel we keep our eye on. The second picture shows how far the pressure is above normal at each place (up = squeezed). The third is like a roll of film running downward: at every instant it marks where the red parcel and each compression are, older moments lower down. {#s0e .explain}
 
 ::: html step0-2
-s0cv: Top: a row of air dots squeezed or stretched by a sound wave; bottom: the pressure along the row (orange)
-pause: Pause
-freqL: Frequency f (Hz)
-ampL: Amplitude (relative)
+lg0Red: "Red dot: the parcel we follow"
+lg0Comp: "Orange line: centre of a compression"
+lg0Trace: "Red and orange lines in the film: where they have been"
+fLabel0: "Source frequency f (vibrations per second)"
+stepQ: "Advance 1/4 period"
+clearTrace: "Clear the traces"
 :::
+
+What to watch: press Play and give it a few seconds, eyes on the third picture. The red parcel leaves a vertical line that wiggles in place; the compressions leave slanted lines that sit further right the higher (later) you look — the pattern keeps moving forward. Then drag the source frequency: the slanted lines crowd together and the red line wiggles faster, but the red parcel still never leaves home. The animation runs 400 times slower than reality and the motion of the air is enlarged millions of times; with reduced motion it does not play by itself, so use “Advance 1/4 period” to step through. {#s0hint .hint i18n=text}
 
 ::: strings
-resume: Resume
-particles: a row of air dots (displacement exaggerated)
-pressure: pressure
-slowNote: slowed {s} times
-s0ro: f = {f} Hz: period T = 1/f = {T} ms; in air v = {v} m/s, so λ = v/f = {lam} m; the 4 m shown holds {cyc} wavelengths.
+c0a: "A row of air (across: position in m)"
+c0b: "Pressure above normal (up = squeezed)"
+c0c: "Trace film: lower = earlier (down: real time)"
+s0readout: "Recorded {t} ms of real time (1 ms = a thousandth of a second): every compression has moved {d} m to the right — the speed of sound, {v} m/s — while the red parcel stays near home, never more than {a} m away (that is the enlarged on-screen value). In reality, in a {f} Hz sound about as loud as normal conversation, a parcel of air moves back and forth by only about {nm} nanometres (a nanometre is a millionth of a millimetre)."
 :::
 
-## For one sound wave, how is a period on an oscilloscope related to a wavelength on the ground? {#step1 h2=s1t pre=1}
+## What is the frequency of a sound wave? {#step5 h2=s1t pre=1}
 
 ::: strings
-nav1: 1 v = fλ
-:::
-
-::: html step1-1
-s1step: "STEP 1 · "
-s1k: Seen in time, seen in space
-:::
-
-This step asks: how do frequency and wavelength connect? The top plot records the pressure at **one fixed place** against **time** (like an oscilloscope screen): the time for one full ripple is the **period T**, T = 1/f. The bottom plot is a photograph at **one instant** of the pressure against **position**: the length of one full ripple is the **wavelength λ**. The wave advances one wavelength per period, so the speed is **v = fλ** (λ = v/f). **What to do:** choose a medium (air 343, water 1480, steel 5000 m/s) and drag the frequency: at the same frequency the period is unchanged (top plot the same) while the wavelength grows with the medium’s speed (bottom plot stretches); in one medium a higher frequency means a shorter wavelength. {#s1e .explain}
-
-::: html step1-2
-s1cv: Top: pressure–time at a fixed place (period T); bottom: pressure–position at one instant (wavelength λ)
-med_air: Air 343 m/s
-med_water: Water 1480 m/s
-med_steel: Steel 5000 m/s
-:::
-
-::: strings
-timeTrace: time trace
-spaceSnap: position snapshot
-s1ro: {med} (v = {v} m/s), f = {f} Hz: period T = {T} ms, wavelength λ = v/f = {lam} m; check f×λ = {chk} m/s (should equal v).
-:::
-
-## Why do two almost-equal pitches played together swell and fade, “wah — wah —”? {#step2 h2=s2t pre=1}
-
-::: strings
-nav2: 2 Beats
-:::
-
-::: html step2-1
-s2step: "STEP 2 · "
-s2k: Two sounds together
-:::
-
-This step asks: what happens when two sound waves add? The pressure at a point is the sum of what each wave would produce (the principle of superposition, as in [[standing-wave#step0|standing waves]] and in the [[interference#step1|interference of two sources]]). When two frequencies f₁ and f₂ are close, they are sometimes in step (adding up, louder) and sometimes out of step (cancelling, quieter), so the amplitude of the sum swells and fades at the frequency |f₁ − f₂|: this is a **beat**, and the **beat frequency** is |f₁ − f₂|. Cyan is the sum and orange its envelope (the outline of the swelling). **What to do:** slide f₂ toward f₁: the swelling slows down and disappears when they are equal; above a difference of about 15 Hz it sounds like a rough flutter rather than separate beats (a property of the ear, not of the formula). Piano tuners use beats to line up two strings. No sound is played here, only the waveform is drawn. {#s2e .explain}
-
-::: html step2-2
-s2cv: Two waves added: cyan is the sum, orange the envelope; the green line is the length of one beat
-faL: Frequency of sound 1, f₁ (Hz)
-fbL: Frequency of sound 2, f₂ (Hz)
-:::
-
-::: strings
-legSum: the sum
-legEnv: envelope (outline of the swelling)
-beatPeriod: one beat {p} ms
-steady: same frequency, no beats
-slowBeats: slow beats: you hear swell and fade one at a time
-rough: a larger gap, heard more like a rough flutter
-s2ro: f₁ = {a} Hz, f₂ = {b} Hz: beat frequency |f₁ − f₂| = {df} Hz; the sum’s mean frequency is about {avg} Hz ({kind}).
-:::
-
-## Why does the same note sound different on a piano and a violin? {#step3 h2=s3t pre=1}
-
-::: strings
-nav3: 3 Timbre
-:::
-
-::: html step3-1
-s3step: "STEP 3 · "
-s3k: Same pitch, different timbre
-:::
-
-This step asks: what decides timbre? Besides the sine wave at the fundamental frequency f (the 1st harmonic), an instrument sounds sine waves at 2f, 3f, 4f… at the same time (the **harmonics**) with different strengths; added together the whole still repeats every 1/f (the pitch is unchanged) but the waveform’s shape differs, and that is the **timbre**. The bars on the right show each harmonic’s strength (the spectrum). Three modes: a pure sine with only the fundamental; only odd harmonics (clarinet-like, squarer waveform); all harmonics (violin-like, sawtooth-like). The slider b sets how fast higher harmonics fade: strength ∝ n⁻ᵇ. **What to do:** switch modes and drag b: the green segment (one period) is always the same length while the curve’s shape (how pointed or square) changes. {#s3e .explain}
-
-::: html step3-2
-s3cv: Left: the waveform at one fundamental frequency (220 Hz); right: strength of each harmonic (the spectrum)
-mode_sine: Pure sine (fundamental only)
-mode_odd: Odd harmonics only
-mode_all: All harmonics
-rollL: Roll-off exponent b of higher harmonics (larger = mellower)
-:::
-
-::: strings
-samePeriod: one period {T} ms, pitch unchanged
-spectrum: harmonic strength
-s3ro: {mode}, b = {b}, fundamental {f} Hz: {n} clear harmonics; 2nd harmonic strength {a2}, 3rd {a3}; waveform peak (before normalising) {pk}.
-:::
-
-## You count some seconds from the flash to the thunder: how do you get the distance? {#step4 h2=s4t pre=1}
-
-::: strings
-nav4: 4 How far is the thunder
-:::
-
-::: html step4-1
-s4step: "STEP 4 · "
-s4k: How far is the thunder
-:::
-
-This step asks: how can the speed of sound estimate how far lightning is? Light arrives almost instantly (3×10⁸ m/s) while sound in air travels about 343 m each second (331.3 m/s at 0 °C and about 0.6 m/s more per degree: v ≈ 331.3 + 0.606T), so the gap between flash and thunder is the time the sound needs for that distance: d = v·Δt. About 3 seconds per kilometre. **What to do:** drag the temperature and the gap: a longer gap means farther away; warmer air carries sound slightly faster so the same gap means a slightly larger distance; the readout also gives the time light takes, too small to matter. This is uniform-air approximation; real speed also depends on wind, humidity and height. {#s4e .explain}
-
-::: html step4-2
-s4cv: Top: distance from the lightning (orange) to you (green); bottom: the speed of sound against temperature
-tempL: Air temperature (°C)
-delayL: Gap from seeing the flash to hearing the thunder (s)
-:::
-
-::: strings
-lightning: lightning
-you: you
-tempAxis: temperature (°C)
-speedAxis: speed of sound (m/s)
-s4ro: Temperature {T} °C: speed of sound {v} m/s; gap {dt} s → distance {d} m ({km} km); about {perKm} s per kilometre; the light needs only {light} microseconds.
-:::
-
-## Is every sound something a human ear can hear? {#step5 h2=s5t pre=1}
-
-::: strings
-nav5: 5 What we can hear
+nav5: "Frequency"
 :::
 
 ::: html step5-1
-s5step: "STEP 5 · "
-s5k: What we can hear
+s1k: "Frequency and period"
 :::
 
-This step asks: how wide is the range of sound-wave frequencies and which part can we hear? The horizontal axis is frequency (log scale, 1 Hz to 1 MHz). The human ear hears roughly 20 Hz to 20,000 Hz; below that is **infrasound** (violet, such as elephant rumbles and earthquakes) and above it **ultrasound** (orange, such as bats and medical imaging). The cyan bars are rough ranges for some sources. Drag the slider to read the wavelength in air, λ = 343/f: about 17 m at 20 Hz and only about 1.7 cm at 20 kHz. There is also a classification question: choose which band the frequency belongs to and press Check; “Next” gives another frequency and “Start over” zeroes the score. Low sounds can still be cancelled by a copy that comes a little late, and high ones cannot; see [[how-noise-cancelling-works#ch3|How Does Noise Cancelling Work?, chapter 3]]. {#s5e .explain}
+Compressions pass a microphone one after another. The microphone only measures the pressure at its own spot. In the plot, across is time (in ms, milliseconds) and up is how far the pressure there is above normal (relative units, up = squeezed). The number of compressions passing per second is the **frequency f**, measured in hertz (Hz); the time between two neighbouring compressions is the **period T**, so T = 1 ÷ f. The higher the frequency, the higher the **pitch** we hear ([[sound-vibration#step2|Sound from vibration: faster vibration, higher pitch]]). {#s1e .explain}
 
 ::: html step5-2
-s5cv: The frequency axis (log): infrasound, audible and ultrasound, and the rough ranges of some sources
-logFreqL: Frequency (log slider)
-infra: Infrasound
-audible: Audible
-ultra: Ultrasound
-chk5: Check
-nx5: Next
-rs5: Start over
-recapTitle: Recap
-recap1: Sound is a squeeze-and-loosen pattern travelling through a medium: frequency f sets how dense the pattern is and the wavelength is λ = v/f; v = fλ joins the period in time to the wavelength in space.
-recap2: Two close frequencies added make beats at |f₁ − f₂|; the strengths of the harmonics set the waveform, i.e. the timbre, while the pitch is set only by the fundamental.
-recap3: The speed of sound depends on the medium and temperature (air about 343 m/s, water 1480, steel 5000); humans hear roughly 20 Hz–20 kHz, beyond which are infrasound and ultrasound.
-modelTitle: Scope and limits of this model
-modelText: Scope: one-dimensional, linear, lossless sound waves; speed v is constant (air 343 m/s, with a temperature formula as approximation); displacements are exaggerated for the picture and the animation is slowed 250 times; beats and timbre are computed from ideal sine sums without the ear’s complex hearing; the “range we can hear” gives typical values and individuals vary a lot; this page plays no sound at all — everything is drawn from computed waveforms.
-link1: → Sound from vibration: loudness and pitch first
-link2: → Doppler effect: why frequency changes when the source moves
-link3: → Standing waves: two waves adding up can also leave fixed nodes
+c1a: "Pressure at the microphone (across: time in ms)"
+lg1Now: "Recording at the current frequency"
+lg1Prev: "The frequency where you last let go (for comparison)"
+lg1T: "Orange bracket: time T between two compressions"
+fLabel1: "Frequency f"
 :::
 
-Page complete. {#done .readout .success i18n=text}
+What to watch: drag the frequency and the cyan curve bunches up while the orange bracket marking T shrinks. When you let go, the curve you just had stays behind as a grey dashed line for comparison. Try 440 Hz — the A an orchestra tunes to (A4 on a piano), with T about 2.27 ms. {#s1hint .hint i18n=text}
+
+Which frequencies can people hear? {#bdh .sub tag=h3 i18n=text}
+
+::: html step5-3
+bd0a: "Band"
+bd0b: "Frequency"
+bd0c: "Wavelength in air"
+bd0d: "Examples"
+bd1a: "Infrasound"
+bd1b: "below 20 Hz"
+bd1c: "over 17 m"
+bd1d: "Elephant rumbles, earthquakes"
+bd2a: "Audible sound"
+bd2b: "about 20 Hz – 20,000 Hz"
+bd2c: "17 m – 1.7 cm"
+bd2d: "Speech, music"
+bd3a: "Ultrasound"
+bd3b: "above 20,000 Hz"
+bd3c: "under 1.7 cm"
+bd3d: "Bat calls, medical scans"
+:::
+
+The limits of 20 and 20,000 Hz are round figures. High notes fade with age, and most adults cannot hear up to 20,000 Hz. Medical scanners use millions of hertz; see [[how-we-see-inside-the-body|how we see inside the body]]. {#bdp .explain}
 
 ::: strings
-mk_elephant: elephant calls
-mk_voice: human voice
-mk_piano: piano
-mk_dog: dog hearing
-mk_bat: bat echolocation
-s5ro: Frequency {f}: wavelength in air {lam}, which is {kind}.
-quizAsk: Question {n}: which band is {q}? Choose one and check. Score {score}/{tot}.
-quizOk: Correct: {q} is {kind}. Score {score}/{tot}.
-quizNo: Not quite: {q} is {kind}. Score {score}/{tot}.
-docTitle: Sound Is a Wave · Seeing Your Own Voice
+s1readout: "f = {f} Hz → period T = 1 ÷ {f} Hz = {T} ms; the 20 ms shown hold {n} full periods (20 ms × f). Nearest piano key: {note} ({nf} Hz)."
+:::
+
+## How long is a sound wave? Wavelength, speed and v = f·λ {#step1 h2=s2t pre=1}
+
+::: strings
+nav1: "Wavelength"
+:::
+
+::: html step1-1
+s2k: "Wavelength and speed"
+:::
+
+Freeze time and look along the direction of travel: the distance between neighbouring compressions is the **wavelength λ** (in m). How far a compression advances each second is the **speed of sound v**. In one period T each compression moves up to where the one ahead of it used to be — exactly one wavelength — so v = λ ÷ T, that is, **v = f·λ**. The three strips below share one ruler (0–10 m) and one frequency, and show the pressure in three materials at the same instant (up = squeezed). The source sets the frequency, and it stays the same in another material; the material sets the speed — so it is the wavelength that changes. {#s2e .explain}
+
+::: html step1-2
+lg2Curve: "Pressure (up = squeezed)"
+lg2Crest: "Orange dot: one compression we follow"
+lg2Start: "Dashed line: where the orange dot started"
+fLabel2: "Frequency f (shared by all three strips)"
+runPeriod: "Run one period T"
+:::
+
+What to watch: press “Run one period T” and follow the orange dot in each strip. It leaves the dashed line and, one period later, stops where the next compression used to be — it has travelled exactly one wavelength, shortest in air and longest in steel. Then drag the frequency: compressions bunch up in all three strips, but the ratio of their wavelengths always equals the ratio of their speeds. {#s2hint .hint i18n=text}
+
+Worked example: the note A at 440 Hz {#wch .sub tag=h3 i18n=text}
+
+::: html step1-4
+wc1: "Period: T = 1 ÷ 440 ≈ 0.00227 s = 2.27 ms."
+wc2: "Wavelength in air: λ = v ÷ f = 343 ÷ 440 ≈ <b>0.78 m</b>."
+wc3: "The same note in water keeps its 440 Hz, but the wavelength becomes 1480 ÷ 440 ≈ <b>3.4 m</b>."
+:::
+
+Wavelengths of sound at common frequencies {#wlh .sub tag=h3 i18n=text}
+
+::: html step1-3
+wl0a: "Frequency"
+wl0b: "Air (343 m/s)"
+wl0c: "Water (1480 m/s)"
+wl0d: "Steel (5900 m/s)"
+wl1a: "20 Hz"
+wl1b: "17 m"
+wl1c: "74 m"
+wl1d: "295 m"
+wl2a: "100 Hz"
+wl2b: "3.4 m"
+wl2c: "14.8 m"
+wl2d: "59 m"
+wl3a: "440 Hz"
+wl3b: "0.78 m"
+wl3c: "3.4 m"
+wl3d: "13.4 m"
+wl4a: "1000 Hz"
+wl4b: "34 cm"
+wl4c: "1.5 m"
+wl4d: "5.9 m"
+wl5a: "20 000 Hz"
+wl5b: "1.7 cm"
+wl5c: "7.4 cm"
+wl5d: "29.5 cm"
+:::
+
+Air carries sound about 0.6 m/s faster for each extra 1 °C, so wavelengths grow slightly too. The 5900 m/s for steel is for longitudinal waves in a large block; in a thin rod it is about 5000 m/s. When the source itself moves, the wavelengths ahead of it and behind it differ: see the [[doppler-effect#step1|Doppler effect]]. {#wlp .explain}
+
+::: strings
+s2line: "{name} {lam} m"
+s2readout: "f = {f} Hz, T = {T} ms. Wavelength λ = v ÷ f: {lines}. {p} of a period run so far: the three orange dots have moved {da}, {dw} and {ds} m. {out}"
+s2out: "In water and steel the wavelength is longer than the strip, so the orange dot runs off the edge."
+s2outSteel: "In steel the wavelength is longer than the strip, so the orange dot runs off the edge."
+s2range: "People hear roughly 20 Hz to 20,000 Hz (it varies, and high notes fade with age). In air at 20 °C that means wavelengths from {l1} m down to {l2} cm: one squeeze-and-stretch of a deep note is taller than a storey of a house, of a high one less than two centimetres."
+:::
+
+## How much quieter is sound at twice the distance? {#step7 h2=s3t pre=1}
+
+::: strings
+nav7: "Loudness"
+:::
+
+::: html step7-1
+s3k: "Loudness and decibels"
+:::
+
+**Loudness** depends on how big the pressure swings are — the **amplitude** of the wave ([[sound-vibration#step1|Sound from vibration: hit harder, bigger amplitude]]). Ears handle pressure swings from about 0.00002 Pa up to tens of Pa, a range of millions, so we use **decibels (dB)**: L = 20·log₁₀(p ÷ 0.00002 Pa). Here p is the “effective” (RMS) size of the swing — for a sine wave, amplitude ÷ √2. Two facts about the logarithm are enough here: multiply p by 10 and L goes up 20 dB; multiply p by 2 and L goes up about 6 dB. Out in the open, the pressure swing from a small source falls in proportion to distance: double the distance, halve p. {#s3e .explain}
+
+::: html step7-2
+lg3Here: "Cyan: the wave where you stand"
+lg3Near: "Grey dashed: the wave at 1 m"
+lg3Curve: "Orange curve: L = L₁ − 20·log₁₀ r"
+lg3Dot: "White dots: distances you tried"
+lg3Risk: "Red dashed: 85 dB"
+rLabel: "Distance from the source r (m)"
+L1Label: "Loudness at 1 m (dB)"
+clearDots: "Clear the white dots"
+:::
+
+What to watch: keep “Loudness at 1 m” fixed and drag the distance to 2, 4, 8, 16 and 32 m in turn. The white dots left in the lower plot drop by the same 6 dB or so at each doubling, while the cyan wave above halves its amplitude each time. Then change “Loudness at 1 m”: the whole curve slides up or down without changing shape. The rule only holds in the open, with no walls bouncing sound back; indoors, reflections keep distant spots louder than the formula says. {#s3hint .hint i18n=text}
+
+::: strings
+c3a: "Pressure swing at your ear (250 Hz example; up: Pa)"
+c3b: "Loudness L against distance r (across: m, up: dB)"
+s3readout: "{L1} dB at 1 m; at r = {r} m, p is 1/{r} of its 1 m value, so L = {L1} − 20·log₁₀ {r} = {L} dB, with a pressure amplitude of {pk} Pa. {risk}"
+s3risk: "That is above 85 dB: around 8 hours a day somewhere this loud damages hearing over time."
+:::
+
+## Why do a piano and a violin sound different on the same note? {#step3 h2=s4t pre=1}
+
+::: strings
+nav3: "Timbre"
+:::
+
+::: html step3-1
+s4k: "Timbre"
+:::
+
+What gives a sound its particular character at a given pitch is its **timbre**. Instruments and voices rarely produce a pure sine wave. They produce a sum of sine waves: a **fundamental** at frequency f₀ plus **harmonics** at 2f₀, 3f₀, … (the nth harmonic is n times the fundamental frequency). Below, f₀ = 220 Hz and the sliders set the amplitude of each harmonic. The first plot is the summed waveform (across: time in ms; the grey dashed line is the fundamental alone, a pure tone). The second is the **spectrum**: one bar per component, placed at its frequency, as tall as its amplitude. Point an oscilloscope-style phone app at yourself and say “aah” and you will see the same kind of repeating, angular waveform. {#s4e .explain}
+
+::: html step3-2
+lg4Wave: "Cyan: all components added up"
+lg4Pure: "Grey dashed: the fundamental alone at amplitude 1"
+lg4Rep: "Orange ticks: where the waveform repeats"
+lg4Bars: "Bars: amplitude of each component"
+pPure: "Pure tone (fundamental only)"
+pOdd: "Odd harmonics 1, 1/3, 1/5"
+pAll: "All harmonics 1/n"
+pBright: "Strong upper harmonics (made-up recipe)"
+:::
+
+What to watch: click “Pure tone”, “Odd harmonics” and “All harmonics” in turn. The shape goes from smooth to nearly square to sawtooth, yet the spacing of the orange ticks never changes — it repeats just as often, so the pitch stays put and only the shape changes. Then drag harmonic 1 alone to 0: as long as harmonics 2 and 3 are still there, the repeat time is unchanged. Keep only 2, 4 and 6 and the period halves — the pitch jumps up an octave. {#s4hint .hint i18n=text}
+
+::: strings
+c4a: "Summed waveform (across: time in ms)"
+c4b: "Spectrum (across: frequency in Hz; up: amplitude)"
+s4readout: "{k} components; the waveform repeats every {T} ms, a repetition rate of {fr} Hz — that is the pitch you hear. {missing}"
+s4missing: "The fundamental is switched off: the remaining harmonics share a greatest common factor of {g} × 220 Hz, and the waveform repeats at that rate."
+s4silent: "Every component is switched off: silence."
+:::
+
+## Why do two nearly equal notes throb? {#step2 h2=s8t}
+
+::: strings
+nav2: "Beats"
+:::
+
+Beats {#s8k .step-kicker i18n=text}
+
+When two sound waves reach the same point, the pressure there is their sum (the principle of superposition, also at work in [[standing-wave#step0|standing waves]] and [[interference#step1|two-source interference]]). If the frequencies f₁ and f₂ are close, the waves are in step for a moment and reinforce each other, then out of step and cancel. The sound swells and fades; these are **beats**. The number of swells per second is the **beat frequency**, |f₁ − f₂|. {#s8e .explain}
+
+::: html step2-2
+c8t: "Pressure of the two sounds together (across: time in ms)"
+lgSum: "Cyan: the sum of the two waves"
+lgEnv: "Orange: the envelope, the outline of the swelling"
+faL: "First sound f₁ (Hz)"
+fbL: "Second sound f₂ (Hz)"
+:::
+
+What to watch: at 440 and 447 Hz the sound swells 7 times a second. Drag f₂ slowly toward 440: the swelling slows down and vanishes when the two are equal. Piano tuners match strings this way. More than about 15 Hz apart, the ear hears a rough flutter instead of separate swells; that is a property of the ear, and the formula still holds. {#s8hint .hint i18n=text}
+
+::: strings
+s8ro: "f₁ = {a} Hz, f₂ = {b} Hz: beat frequency |f₁ − f₂| = {d} Hz, one swell every {p} ms; the combined tone is at about {m} Hz."
+s8same: "The two frequencies are equal: no beats."
+:::
+
+## How do you measure distance with an echo or thunder? {#step4 h2=s5t pre=1}
+
+::: strings
+nav4: "Echo and thunder"
+:::
+
+::: html step4-1
+s5k: "Echo and thunder"
+:::
+
+The clap travels to the wall at the speed of sound v, bounces, and travels back — 2d in all, where d is your distance to the wall. So the echo arrives after Δt = 2d ÷ v, and turning that around, **d = v·Δt ÷ 2**. The speed of sound in air shifts a little with temperature: v ≈ 331.3 + 0.606·T (T in °C, v in m/s). The first picture shows you and the wall. In the second, across is time since the clap and up is how far the front of the sound is from you: up on the way out, down on the way back, drawing a peak. To hear the clap and its echo as two separate sounds, they usually need to be at least about 0.1 s apart (inside the grey band they blur into one). Low sounds can still be cancelled by a copy that comes a little late, and high ones cannot; see [[how-noise-cancelling-works#ch3|How Does Noise Cancelling Work?, chapter 3]]. {#s5e .explain}
+
+::: html step4-2
+lg5You: "Cyan line: you"
+lg5Wall: "Grey block: the wall"
+lg5Pulse: "Orange: the front of the sound"
+lg5Zone: "Grey band: within 0.1 s"
+dLabel: "Distance to the wall d (m)"
+TLabel: "Air temperature T (°C)"
+clap: "Clap once"
+:::
+
+What to watch: press “Clap once”. In the first picture the orange line runs to the wall and back while the second picture draws the peak; the peak’s right foot is the moment you hear the echo. Pull the wall in closer than about 17 m and that foot lands inside the grey band. Then change only the temperature: the speed moves by less than 10%, so the peak only gets slightly wider or narrower. The animation runs at half speed. {#s5hint .hint i18n=text}
+
+::: html step4-3
+quizPrompt: "Work it out: at 15 °C you hear the echo 0.6 s after clapping. Roughly how far away is the wall?"
+check: "Check"
+:::
+
+How far away is the lightning? Count to the thunder {#thh .sub tag=h3 i18n=text}
+
+::: html step4-4
+th1: "Light covers 2 km in under a hundred-thousandth of a second, so it arrives at once; sound covers about 343 m each second."
+th2: "This is a one-way trip, so there is no halving: d = v × Δt. Thunder 6 seconds after the flash: 343 × 6 ≈ 2060 m, about <b>2 km</b>."
+th3: "Quick rule: divide the seconds by 3 for kilometres, or by 5 for miles."
+:::
+
+The <a class="xlink" href="https://www.weather.gov/safety/lightning-science-thunder" rel="noopener">US National Weather Service</a> gives the mile version, and adds a warning: if you can hear thunder, you are close enough to be struck. Get indoors first, then count. {#thp .explain}
+
+::: strings
+c5a: "You and the wall (across: distance in m)"
+c5b: "How far the sound’s front is from you (across: time in s; up: m)"
+s5readout: "At {T} °C: v = 331.3 + 0.606 × {T} = {v} m/s; wall at {d} m → Δt = 2 × {d} ÷ {v} = {dt} s. {sep}"
+s5sep: "More than 0.1 s, so you hear a separate echo."
+s5merge: "Under 0.1 s: the echo blends into the clap and you cannot pick it out (at this temperature the wall must be at least {dmin} m away)."
+:::
+
+## Common questions about sound waves {#step8 h2=s9t}
+
+::: strings
+nav8: "Q&A"
+:::
+
+Questions {#s9k .step-kicker i18n=text}
+
+What are sound waves caused by? {#fq1 .sub tag=h3 i18n=text}
+
+Something vibrating: vocal cords, a string, a drumhead, the cone of a loudspeaker. Each push squeezes the air next to it and each retreat lets that air spread out. The squeezed air pushes the next layer, and so the pattern travels. {#fa1 .explain}
+
+What kind of wave is sound, transverse or longitudinal? {#fq2 .sub tag=h3 i18n=text}
+
+In air and water it is longitudinal: the motion is parallel to the direction of travel. The familiar up-and-down curve is a graph of pressure, not a picture of air moving up and down. Solids resist sideways shearing, so they can carry transverse waves too; the [[seismic-waves|S waves of an earthquake]] are an example. {#fa2 .explain}
+
+Can sound travel through a vacuum? {#fq3 .sub tag=h3 i18n=text}
+
+No. With nothing to squeeze and stretch there is no sound wave. Radio signals cross space because they are electromagnetic waves, which need no material. {#fa3 .explain}
+
+Does a higher frequency travel faster? {#fq4 .sub tag=h3 i18n=text}
+
+No. In a given material, all audible frequencies travel at practically the same speed; otherwise the high notes of a distant band would arrive first. A higher frequency means a shorter wavelength. {#fa4 .explain}
+
+What do amplitude, frequency and wavelength each tell you? {#fq5 .sub tag=h3 i18n=text}
+
+A larger amplitude sounds louder and a higher frequency sounds higher in pitch. The wavelength follows from the frequency and the speed in the material: λ = v ÷ f. {#fa5 .explain}
+
+## Summary {#step6 h2=s6t pre=1}
+
+::: strings
+nav6: "Summary"
+:::
+
+::: html step6-1
+s6k: "Summary"
+:::
+
+::: html step6-2
+s6fin: "The air only jiggles in place; what travels forward is a pattern of squeezes and stretches. The number of compressions passing per second is the frequency f, which sets the pitch, with period T = 1/f. The length of one squeeze-and-stretch is the wavelength λ, with v = f·λ and the speed set by the material. The size of the pressure swing sets the loudness, measured in decibels, and in the open each doubling of distance costs about 6 dB. The shape of the waveform comes from the mix of harmonics — that is timbre. An echo makes a round trip, so d = v·Δt/2. Two notes close in frequency beat at |f₁ − f₂|."
+formula: "T = 1/f\nv = f·λ\nL = 20·log₁₀(p / p₀)\nd = v·Δt / 2 (echo)\nf_beat = |f₁ − f₂|"
+boundary: "Where this holds: the page treats sound as a one-dimensional, lossless, linear wave with a constant speed; the decibel-versus-distance rule needs open space with no reflections; 0.1 s and 85 dB are common typical values and vary a lot between people. The page plays no sound — every picture is computed from the model, not recorded."
+linksTitle: "Where to go next"
+lk1: "→ Doppler effect: a moving source crowds the waves ahead and stretches those behind"
+lk2: "→ Standing waves: why a string sounds only its fundamental and whole-number harmonics"
+lk3: "→ Resonance: only near the natural frequency does the swing get large"
+lk4: "→ The Fourier transform: splitting any waveform into a spectrum (university level)"
 :::

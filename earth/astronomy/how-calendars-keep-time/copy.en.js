@@ -461,7 +461,7 @@ window.ESSAY_COPY.en = {
   "site.bl.1": "<a href=\"../day-night-rotation/\">Day and Night · The Earth Itself Is Turning</a>: <a href=\"../day-night-rotation/#step4\">its step 4</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.2": "<a href=\"../gravity-orbits/\">Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape</a>: <a href=\"../gravity-orbits/#step3\">its step 3</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.bl.3": "<a href=\"../moon-phases/\">Moon Phases · The Lit Half, Seen from Earth</a>: <a href=\"../moon-phases/#step2\">its step 2</a> → <a href=\"#ch2\">this page chapter 2</a>",
-  "site.bl.4": "<a href=\"../seasons-orbit/\">Earth’s Orbit & the Seasons</a>: <a href=\"../seasons-orbit/#step0\">its step 0</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.4": "<a href=\"../seasons-orbit/\">Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons</a>: <a href=\"../seasons-orbit/#step1\">its step 1</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.5": "<a href=\"../what-causes-tides/\">What Causes Tides, and Why Are There Two High Tides a Day?</a>: <a href=\"../what-causes-tides/#ch4\">its chapter 4</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../kepler-orbits/\">Orbital Motion · Ellipses, Speed & Transits</a>"

@@ -75,6 +75,15 @@
  ],
  "backlinks": [
   {
+   "from": "sound-waves",
+   "links": [
+    {
+     "from": "step5",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "how-the-brain-divides-its-work",
    "links": [
     {
@@ -90,7 +99,6 @@
   "why-the-sky-is-blue",
   "convolution",
   "fourier",
-  "sound-waves",
   "doppler-effect",
   "sampling",
   "interference",

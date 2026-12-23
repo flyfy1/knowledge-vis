@@ -32,3 +32,12 @@
 球形地球；不画海岸线；城市近似坐标；等距矩形与橘子皮仅是两种投影；昼夜分界用春秋分简化；「按度数量」是教学反例而非真实做法。
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：页面加载 [`canvas-label-guard.js`](../../../canvas-label-guard.js)（说明见 specs/canvas-label-guard.md），重叠的画布标注会错开、文字不伸出画布。修后 `tests/canvas-text-overlap.cjs --sweep` 结果见 specs/reviews/canvas-text-survey-20261109.md。
+
+## 2026-12-23 one edition (Claude Code, claude-opus-5-6; self-check only)
+
+Owner's decision: one edition per topic. The edition written on 2026-11-09 is the better lesson (both angles drawn from the Earth's centre, an exercise in reading coordinates, equal ground circles on two projections, a day played across the time line), so its text, figures and model are now the page. Everything above this section describes the earlier lesson, by Claude Sonnet.
+
+Kept from the earlier lesson: great-circle distance against a straight line on the flat map, now a table for four city pairs. Dropped: the orange-peel (sinusoidal) slider; the two projections show the same stretch.
+New: a direct answer (latitude first), examples with signs, special latitudes, degrees-minutes-seconds worked out, length of a degree at seven latitudes, questions (people search 'negative latitude', 'which way is latitude', 'angle of latitude').
+Anchors: 0 two angles, 1 length of a degree, 2 flattening, 3 shortest route, 4 time, 5 summary, 6 reading coordinates, 7 questions. Shown in the order 0, 6, 1, 2, 3, 4, 7, 5 without step numbers.
+Sources opened: NOAA facts on latitude and longitude, Google Maps help (order and format).

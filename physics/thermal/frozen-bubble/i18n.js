@@ -86,7 +86,7 @@ const STR = {
     stopAir: "气温",
     stopCold: "A · 冷空气 −18°C",
     stopWarm: "B · 暖空气 +25°C",
-    stopNote: "这是示意，不是预测：膜温按指数规律从底座的温度过渡到气温，过渡的长度取成让 B 停在上面对比图里的同一高度。真实的前沿还取决于膜厚、冰层导热和空气流动。",
+    stopNote: "这是示意，不是预测：膜温沿一条平滑曲线，从底部的底座温度过渡到顶部的气温，曲线的形状取成让 B 停在上面对比图里的同一高度。真实的前沿还取决于膜厚、冰层导热和空气流动。",
     stopRead: "气温 {T}°C：膜温在泡高的 {z}% 处回到 −6.5°C，冰停在那里。",
     stopFull: "气温 {T}°C：连顶部的膜也低于 −6.5°C，整只泡都能冻住。",
     stopTm: "熔点 −6.5°C",
@@ -144,8 +144,8 @@ const STR = {
     "site.crumb.cat": "物理与电路",
     "site.crumb.sub": "热学",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">颜色到底是什么</a>：<a href=\"../../../arts/colour/what-colour-is/#ch7\">该文第 7 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.2": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">颜色到底是什么</a>：<a href=\"../../../arts/colour/what-colour-is/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.2": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     docTitle: "How to Make Frozen Soap Bubbles, and Why They Freeze",
@@ -233,7 +233,7 @@ const STR = {
     stopAir: "Air temperature",
     stopCold: "A · Cold air, −18°C",
     stopWarm: "B · Warm air, +25°C",
-    stopNote: "A sketch, not a prediction: film temperature moves from the base value towards the air value by an exponential rule. Its length is chosen so that B stops at the same height as in the comparison above. A real front also depends on film thickness, heat flow through the ice and air currents.",
+    stopNote: "A sketch, not a prediction: film temperature goes from the base value at the bottom to the air value at the top along a smooth curve. Its shape is chosen so that B stops at the same height as in the comparison above. A real front also depends on film thickness, heat flow through the ice and air currents.",
     stopRead: "Air {T}°C: the film warms to −6.5°C at {z}% of the bubble’s height, and the ice stops there.",
     stopFull: "Air {T}°C: even the film at the top stays below −6.5°C, so the whole bubble can freeze.",
     stopTm: "melting point −6.5°C",
@@ -291,7 +291,7 @@ const STR = {
     "site.crumb.cat": "Physics & Circuits",
     "site.crumb.sub": "Heat",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">What Colour Is</a>: <a href=\"../../../arts/colour/what-colour-is/#ch7\">its chapter 7</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.2": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">What Colour Is</a>: <a href=\"../../../arts/colour/what-colour-is/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.2": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };

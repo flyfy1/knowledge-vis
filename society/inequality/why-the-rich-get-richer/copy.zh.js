@@ -396,7 +396,7 @@ window.ESSAY_COPY.zh = {
   "site.rel.1": "<a href=\"../../../variants/claude-code/integral/\">定积分 · 把小条加回整体</a>",
   "site.rel.2": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>",
   "site.rel.3": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/compound-interest/\">复利与贴现 · 时间是钱的形状</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/markov-chains/\">马尔可夫链 · 下一步只看现在</a>",
+  "site.rel.4": "<a href=\"../../../investment/rates/compound-interest/\">复利与贴现 · 时间是钱的形状</a>",
+  "site.rel.5": "<a href=\"../../../probability/stochastic/markov-chains/\">马尔可夫链：转移矩阵、稳态分布和例子</a>",
   "site.rel.6": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>"
 };

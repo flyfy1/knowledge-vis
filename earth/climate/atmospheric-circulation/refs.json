@@ -28,7 +28,7 @@
    "from": "seasons-orbit",
    "links": [
     {
-     "from": "step2",
+     "from": "step6",
      "to": "step5"
     }
    ]

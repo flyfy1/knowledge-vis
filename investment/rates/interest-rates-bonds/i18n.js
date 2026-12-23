@@ -48,7 +48,7 @@ const STR = {
     lblOldBond: "旧债券价格",
     lblNewBond: "新债券价格",
     s3h2: "现在你是卖家：什么价买家肯接？",
-    s3ask: "买家用<strong>到期收益率</strong>来比较你的旧债券和新债券：按你的要价买下，把每笔钱收到最后，平均每年赚多少。沿着曲线移动要价：高于市场价时，买家赚得比新债券少，没人买；低于市场价时，买家抢着要，把价格抬上去。只有一个价格让双方都没有理由再动。",
+    s3ask: "买家拿你的旧债券和一张同样安全、同样还剩五年的新债券比，比的是<strong>到期收益率</strong>：用这个年利率折现，剩下的每笔钱加起来正好等于买价。沿着曲线移动要价：高于市场价时，买家赚得比新债券少，没人买；低于市场价时，买家抢着要，把价格抬上去。只有一个价格让双方都没有理由再动。",
     askCv: "买家的到期收益率随你的要价变化，虚线是新利率",
     askLbl: "你的要价",
     askBtn: "跳到市场价",
@@ -149,7 +149,7 @@ const STR = {
     "site.bl.6": "<a href=\"../../atlas/\">投资知识地图</a>：→ <a href=\"#step5\">本页第 5 步</a>",
     "site.bl.7": "<a href=\"../../basics/what-a-stock-is-worth/\">一只股票值多少钱</a>：<a href=\"../../basics/what-a-stock-is-worth/#ch12\">该文第 12 章</a>",
     "site.bl.8": "<a href=\"../../derivatives/a-fair-price-for-a-bet/\">对未来的一个赌注，怎么可能有“公道价”</a>：<a href=\"../../derivatives/a-fair-price-for-a-bet/#ch8\">该文第 8 章</a>；<a href=\"../../derivatives/a-fair-price-for-a-bet/#ch12\">该文第 12 章</a>",
-    "site.bl.9": "<a href=\"../compound-interest/\">复利与贴现 · 时间是钱的形状</a>：<a href=\"../compound-interest/#step0\">该课第 0 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.9": "<a href=\"../compound-interest/\">复利与贴现 · 时间是钱的形状</a>：<a href=\"../compound-interest/#step0\">该课第 0 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../compound-interest/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.10": "<a href=\"../fees-compounding/\">费率与复利 · 1% 的费率怎么吃掉回报</a>：<a href=\"../fees-compounding/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.11": "<a href=\"../what-the-yield-curve-says/\">收益率曲线在说什么</a>：<a href=\"../what-the-yield-curve-says/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
@@ -200,7 +200,7 @@ const STR = {
     lblOldBond: "Old bond price",
     lblNewBond: "New bond price",
     s3h2: "Now you are the seller: what price will a buyer accept?",
-    s3ask: "A buyer compares your old bond with a new one by its <strong>yield to maturity</strong>: the yearly return from paying your price and collecting every payment to the end. Move your asking price along the curve. Above the market price the buyer earns less than a new bond pays, so nobody buys; below it, buyers compete and bid the price up. Only one price leaves neither side a reason to move.",
+    s3ask: "A buyer compares your old bond with a new one, equally safe and with the same five years to run, by its <strong>yield to maturity</strong>: the one yearly rate at which all the payments still to come are worth exactly the price paid. Move your asking price along the curve. Above the market price the buyer earns less than a new bond pays, so nobody buys; below it, buyers compete and bid the price up. Only one price leaves neither side a reason to move.",
     askCv: "Buyer’s yield to maturity against your asking price, with the new rate as a dashed line",
     askLbl: "Your asking price",
     askBtn: "Go to the market price",
@@ -301,7 +301,7 @@ const STR = {
     "site.bl.6": "<a href=\"../../atlas/\">Investment Atlas</a>: → <a href=\"#step5\">this page step 5</a>",
     "site.bl.7": "<a href=\"../../basics/what-a-stock-is-worth/\">What a Stock Is Worth</a>: <a href=\"../../basics/what-a-stock-is-worth/#ch12\">its chapter 12</a>",
     "site.bl.8": "<a href=\"../../derivatives/a-fair-price-for-a-bet/\">How Can a Bet on the Future Have a Fair Price?</a>: <a href=\"../../derivatives/a-fair-price-for-a-bet/#ch8\">its chapter 8</a>; <a href=\"../../derivatives/a-fair-price-for-a-bet/#ch12\">its chapter 12</a>",
-    "site.bl.9": "<a href=\"../compound-interest/\">Compound Interest & Discounting · Time Is the Shape of Money</a>: <a href=\"../compound-interest/#step0\">its step 0</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.9": "<a href=\"../compound-interest/\">Compound Interest & Discounting · Time Is the Shape of Money</a>: <a href=\"../compound-interest/#step0\">its step 0</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../compound-interest/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.10": "<a href=\"../fees-compounding/\">Fees & Compounding · How Does a 1% Fee Eat Returns</a>: <a href=\"../fees-compounding/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.11": "<a href=\"../what-the-yield-curve-says/\">What the Yield Curve Says</a>: <a href=\"../what-the-yield-curve-says/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>"
   }

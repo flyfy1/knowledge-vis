@@ -1,3 +1,9 @@
-<div class="stage"><canvas class="cv" id="cv0" data-ratio="0.6" data-wide="0.4" role="img" data-i18n-aria="s0cv"></canvas></div>
-<div class="ctl"><label for="T0" data-i18n="temp"></label><input type="range" id="T0" data-step="0" min="0" max="40" value="20"><output id="T0v">20</output></div>
-<p class="readout" id="ro0" aria-live="polite"></p>
+<div class="stage"><canvas id="c1" height="400" role="img" data-i18n-aria="s1t"></canvas></div>
+<p class="legend"><span class="lg"><span class="sw sw-line" style="background:#67d7f9"></span><span data-i18n="s1lgNow"></span></span><span class="lg"><span class="sw sw-line" style="background:#55657a"></span><span data-i18n="s1lgOld"></span></span></p>
+<div class="controls">
+  <label><span data-i18n="temp"></span><output id="T1v"></output><input id="T1" data-step="0" type="range" min="0" max="40" step="1" value="25"></label>
+  <label><span data-i18n="humid"></span><output id="H1v"></output><input id="H1" data-step="0" type="range" min="20" max="100" step="5" value="50"></label>
+  <label><span data-i18n="wind"></span><output id="U1v"></output><input id="U1" data-step="0" type="range" min="0" max="5" step="0.5" value="0"></label>
+</div>
+<div class="btn-row"><button class="btn primary" id="sun1" type="button" data-step="0" data-i18n="sunBtn"></button><button class="btn" id="clear1" type="button" data-step="0" data-i18n="s1clear"></button></div>
+<p class="readout" id="r1" aria-live="polite"></p>

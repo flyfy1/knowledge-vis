@@ -205,7 +205,7 @@ window.ESSAY_COPY.en = {
   "ch7.title": "One period and many: volatility drag",
   "toc.ch7": "Volatility drag",
   "ch7.law": "Rise 50% and then fall 50%, and you do not return to the start: you are left with 75%. For an asset with average annual return μ and volatility σ, the long-run compound growth rate is about μ − σ²/2: at the same average return, more volatility means less in the long run. For an L-times leveraged product rebalanced daily, the growth rate is r + L(μ − r) − L²σ²/2, and the higher the leverage, the more is deducted.",
-  "ch7.p1": "The first six chapters were about one period: the average return and volatility a year from now. But money compounds period after period (<a href=\"../../../variants/claude-code/compound-interest/\">compounding</a>), so each period's return multiplies rather than adds. In multiplication, a fall hurts more than a rise helps: 100 rises 50% to 150, then falls 50% to 75. Over two periods the arithmetic average return is zero, yet you have lost 25%.",
+  "ch7.p1": "The first six chapters were about one period: the average return and volatility a year from now. But money compounds period after period (<a href=\"../../rates/compound-interest/\">compounding</a>), so each period's return multiplies rather than adds. In multiplication, a fall hurts more than a rise helps: 100 rises 50% to 150, then falls 50% to 75. Over two periods the arithmetic average return is zero, yet you have lost 25%.",
   "dg.halves.cap": "Figure 6. A 50% rise and a 50% fall give 75 whichever comes first: (1 + 0.5)(1 − 0.5) = 0.75. The arithmetic average return is 0, and the geometric average is −13.4% per period. Drawn to scale.",
   "dg.halves.aria": "Diagram: starting from 100, one path rises to 150 and then falls to 75; the other falls to 50 and then rises to 75",
   "dg.halves.start": "Start 100",
@@ -370,7 +370,7 @@ window.ESSAY_COPY.en = {
   "site.rel.3": "<a href=\"../../../variants/claude-code/vectors/\">Vectors · Quantities With a Direction</a>",
   "site.rel.4": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>",
   "site.rel.5": "<a href=\"../../../variants/claude-code/monte-carlo/\">Monte Carlo · Counting π with Scattered Beans</a>",
-  "site.rel.6": "<a href=\"../../../variants/claude-code/compound-interest/\">Compound Interest & Discounting · Time Is the Shape of Money</a>",
+  "site.rel.6": "<a href=\"../../rates/compound-interest/\">Compound Interest & Discounting · Time Is the Shape of Money</a>",
   "site.rel.7": "<a href=\"../../../variants/claude-code/expected-value/\">Expected Value · Lotteries, Dice and Insurance on One Scale</a>",
   "site.rel.8": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>"
 };

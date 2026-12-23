@@ -409,7 +409,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.1": "<a href=\"../../../language/change/how-languages-change/\">语言为什么会变</a>：<a href=\"../../../language/change/how-languages-change/#ch10\">该文第 10 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.2": "<a href=\"../../../language/writing/how-chinese-characters-work/\">汉字是怎么造出来、又怎么被认出来的</a>：→ <a href=\"#ch1\">本页第 1 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/markov-chains/\">马尔可夫链 · 下一步只看现在</a>",
+  "site.rel.1": "<a href=\"../../../probability/stochastic/markov-chains/\">马尔可夫链：转移矩阵、稳态分布和例子</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/entropy/\">熵 · 惊讶的平均值</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/phonemes/\">语音与音位 · 从口腔到对立</a>",
   "site.rel.4": "<a href=\"../../../language/phonology/vowel-space/\">元音的共振峰：美式英语元音 F1、F2 对照表</a>",

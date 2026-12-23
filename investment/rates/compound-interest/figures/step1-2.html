@@ -1,3 +1,5 @@
-<div class="stage"><canvas class="cv" id="cv1" data-ratio="0.6" data-wide="0.4" role="img" data-i18n-aria="s1cv"></canvas></div>
-<div class="ctl"><label for="r1" data-i18n="lblRate"></label><input type="range" id="r1" data-step="1" min="1" max="20" step="1" value="8"><output id="r1v">8</output></div><div class="ctl"><label for="t1" data-i18n="lblYears"></label><input type="range" id="t1" data-step="1" min="1" max="40" step="1" value="10"><output id="t1v">10</output></div><div class="btn-row" role="group"><button id="fq0" data-step="1" data-i18n="freq0"></button><button id="fq1" data-step="1" data-i18n="freq1"></button><button id="fq2" data-step="1" data-i18n="freq2"></button><button id="fq3" data-step="1" data-i18n="freq3"></button><button id="fq4" data-step="1" data-i18n="freq4"></button><button id="fq5" data-step="1" data-i18n="freq5"></button></div>
-<p class="readout" id="ro1" aria-live="polite"></p>
+<div class="stage"><canvas id="c1" height="420" role="img" data-i18n-aria="c1a"></canvas></div>
+<p class="legend"><span class="lg"><span class="sw sw-line sw-cyan"></span><span data-i18n="lgPath"></span></span><span class="lg"><span class="sw sw-dash"></span><span data-i18n="lgCont"></span></span><span class="lg"><span class="sw sw-dot sw-orange"></span><span data-i18n="lgFactor"></span></span></p>
+<div class="controls"><label><span data-i18n="rSlider"></span><output id="r1v"></output><input id="r1" data-step="1" type="range" min="0.01" max="0.20" step="0.005" value="0.08"></label></div>
+<div class="btn-row freq-row" id="freqRow"></div>
+<p class="readout" id="rd1" aria-live="polite"></p>

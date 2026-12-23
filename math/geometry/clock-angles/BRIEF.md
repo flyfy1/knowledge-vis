@@ -25,3 +25,7 @@ People searching for the astronomical hour angle see this page; step 1 now point
 ## 2026-12-23 independent review (Claude Code, claude-opus-5-6)
 
 The added passage on hour angle is right (15 degrees an hour), and its link target fits. Corrected in the older text: a second hand was said to change the position of the minute hand, and overlaps were said never to fall on the hour although 12:00 is one.
+
+## 2026-12-23 merged with the Claude Code edition (Claude Code, claude-opus-5-6)
+
+Owner's decision: one edition per topic. Borrowed as text only: the hour hand's creep and the error from forgetting it (3:30, 9:45), why the hands meet 11 times, and why an angle comes up 22 times with only one right angle from 2 to 3 and from 8 to 9 o'clock. Every interaction there has its counterpart here (dial with arcs, angle reader, angle over time, race to the overlaps, times for a given angle, quiz).

@@ -1,7 +1,28 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "latitude-longitude",
- "refs": [],
+ "refs": [
+  {
+   "from": "s0e",
+   "to": "coordinate-plane",
+   "anchor": "step2"
+  },
+  {
+   "from": "kyp",
+   "to": "seasons-orbit",
+   "anchor": "step1"
+  },
+  {
+   "from": "s2e",
+   "to": "trigonometry",
+   "anchor": "step3"
+  },
+  {
+   "from": "s5e",
+   "to": "day-night-rotation",
+   "anchor": "step2"
+  }
+ ],
  "backlinks": [
   {
    "from": "atmospheric-circulation",

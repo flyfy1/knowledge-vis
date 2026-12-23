@@ -36,8 +36,12 @@
    "from": "seasons-orbit",
    "links": [
     {
+     "from": "step3",
+     "to": "step1"
+    },
+    {
      "from": "step5",
-     "to": "step4"
+     "to": "step1"
     },
     {
      "from": "step5",
@@ -66,6 +70,10 @@
   {
    "from": "latitude-longitude",
    "links": [
+    {
+     "from": "step4",
+     "to": "step2"
+    },
     {
      "from": "step5",
      "to": "step2"

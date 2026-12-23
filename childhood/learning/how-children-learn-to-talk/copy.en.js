@@ -409,7 +409,7 @@ window.ESSAY_COPY.en = {
   "site.bl.1": "<a href=\"../../../language/change/how-languages-change/\">Why Languages Change</a>: <a href=\"../../../language/change/how-languages-change/#ch10\">its chapter 10</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.2": "<a href=\"../../../language/writing/how-chinese-characters-work/\">How Chinese Characters Are Built and Read</a>: → <a href=\"#ch1\">this page chapter 1</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/markov-chains/\">Markov Chains · The Next Step Depends Only on Now</a>",
+  "site.rel.1": "<a href=\"../../../probability/stochastic/markov-chains/\">Markov Chains Explained: Transition Matrix, Steady State, Examples</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/entropy/\">Entropy · The Average of Surprise</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/phonemes/\">Speech Sounds & Phonemes · From Mouth to Contrast</a>",
   "site.rel.4": "<a href=\"../../../language/phonology/vowel-space/\">Vowel Formants: F1 and F2 Chart for American English Vowels</a>",

@@ -3,164 +3,383 @@ lang: en
 ---
 
 ::: strings
-back: ← Knowledge Index
-category: Earth & Space
-stage: Primary
-langLabel: Language
-navLabel: Step navigation
-foot: Built with Claude Sonnet via Mini Claude Code · 由 Claude Sonnet（Mini Claude Code）构建
-pageTitle: The Water Cycle · One Drop’s Journey
-tagline: The Sun warms the sea, vapour rises into cloud, rain falls on the hills and rivers run to the sea: water moves between ocean, air and land, but the total stays the same.
+back: "← Knowledge Index"
+navLabel: "Water cycle steps"
+pageTitle: "The Water Cycle"
+tagline: "The Sun turns sea water into vapour, vapour becomes cloud, cloud drops rain and snow, and the water runs back to the sea, over and over. See the steps in order, then dry out a puddle, push air up a mountain until it clouds over, grow a raindrop, watch where rain goes, and follow one drop around."
+foot: "The Water Cycle · Built with Claude Code (written by claude-opus-5-5, merged and revised by claude-opus-5-6)"
+docTitle: "The Water Cycle: Steps in Order, From Evaporation to Runoff"
+category: "Earth & Space"
+stage: "Primary"
+langLabel: "Language"
+ml: "{v} mL"
+litre: "{v} L"
+hours: "{v} hours"
+days: "{v} days"
+minutes: "{v} min"
+mm: "{v} mm"
+boxOcean: "Ocean"
+boxAir: "Air"
+boxLand: "Land surface"
+boxGround: "Groundwater"
+boxIce: "Ice"
+year: "{v} yr"
+day: "{v} d"
+correct: "Right. The air holds only 12.7 thousand km³ but loses 486 thousand km³ a year, so 12.7 ÷ 486 years ≈ {d} days."
+wrong: "Think again: the air holds very little water, but a lot of rain and snow leaves it every year. Use “water ÷ outflow per year”."
 :::
 
-## Does warmer air make the sea evaporate faster? {#step0 h2=s0t pre=1}
+## What is the water cycle? {#step0 h2=s1t pre=1}
 
 ::: strings
-nav0: 0 Sun warms the sea
+nav0: "Evaporation"
 :::
 
 ::: html step0-1
-s0step: "STEP 0 · "
-s0k: SUN WARMS THE SEA
+s1k: "Evaporation"
 :::
 
-This step answers: how does water get into the air? The Sun warms the sea surface and liquid water turns into gaseous water vapour, a process called **evaporation**. The most vapour the air can hold (the saturation vapour pressure) rises steeply with temperature. Drag the temperature and watch the dot on the curve and the strength of evaporation (20 °C is the reference, 1). {#s0e .explain}
+The **water cycle** is the constant movement of water between the ocean, the air and the land. The Sun turns water into vapour (**evaporation**). The vapour rises, cools and becomes cloud (**condensation**). The cloud’s water falls as rain or snow (**precipitation**). On the ground it runs into rivers and soaks underground, and in the end returns to the sea (**runoff**). It is a loop with no true first step, but people usually start with evaporation. {#s0a .explain}
+
+The steps of the water cycle in order {#sth .sub tag=h3 i18n=text}
+
+::: html step0-3
+st0a: "Step"
+st0b: "What happens"
+st0c: "Water moves"
+st1a: "1. Evaporation"
+st1b: "The Sun warms water and it turns into invisible vapour"
+st1c: "sea, lakes, soil → air"
+st2a: "1b. Transpiration"
+st2b: "Plants take water in through roots and give off vapour from leaves"
+st2c: "plants → air"
+st3a: "2. Advection"
+st3b: "Wind carries vapour and cloud elsewhere, often from sea to land"
+st3c: "air → air"
+st4a: "3. Condensation"
+st4b: "Rising air cools and vapour turns into tiny drops: a cloud"
+st4c: "stays in the air"
+st5a: "4. Precipitation"
+st5b: "Drops or ice crystals grow and fall as rain, snow or hail"
+st5c: "air → sea and land"
+st6a: "5. Runoff (surface flow)"
+st6b: "Water that cannot soak in flows over the ground into streams and rivers"
+st6c: "land → rivers → sea"
+st7a: "6. Infiltration"
+st7b: "Water soaks into soil, becomes groundwater and seeps slowly back"
+st7c: "land → underground → rivers, sea"
+:::
+
+Steps 5 and 6 happen side by side. <a class="xlink" href="https://www.noaa.gov/education/resource-collections/freshwater/water-cycle" rel="noopener">NOAA</a> describes most of the same steps. Snow and ice can also turn straight into vapour without melting, which is called sublimation. {#stn .explain}
+
+Try it: what makes water evaporate faster? {#evh .sub tag=h3 i18n=text}
+
+For the same puddle, how much faster do heat, dry air and wind make it disappear? At the surface some water molecules are always moving especially fast; they break out into the air and become invisible **water vapour** (water as a gas). That is **evaporation** ([[particles-states#step3|States of matter: why the fastest particles escape first]]). The air already holds some vapour, and some of those molecules land back in the water. **Relative humidity** says how full the air is: the vapour it holds ÷ the most it could hold at that temperature. At 100% as many molecules land as leave, so the puddle stops shrinking. Wind sweeps away the damp air sitting just above the water and brings in drier air. The top picture shows the puddle; the bottom one shows its depth falling over time, with hours across and depth in millimetres up the side. {#s1e .explain}
 
 ::: html step0-2
-s0cv: Left: Sun and sea-surface evaporation; right: saturation vapour pressure against temperature
-temp: Air temperature (°C)
+s1lgNow: "This weather"
+s1lgOld: "Weather you tried before (up to 5 lines)"
+temp: "Air temperature"
+humid: "Relative humidity"
+wind: "Wind speed"
+sunBtn: "Run 3 days of sunshine"
+s1clear: "Clear old lines"
 :::
 
+What to try: keep wind at 0 and humidity at 50% and drag only the temperature; the line in the bottom chart gets steeper. Then fix the temperature and push humidity to 100%; the line goes flat. Finally add wind. Each change leaves the previous line behind for comparison. Note: the formula only counts the air carrying vapour away, not sunshine heating the water directly, so a real sunny day dries a puddle faster. {#s1hint .hint i18n=text}
+
 ::: strings
-s0ro: {T} °C: saturation vapour pressure {es} hPa; evaporation is {rel} times that at 20 °C.
+c1top: "The puddle (each dot is vapour that has left)"
+c1bot: "Depth / mm   (across: hours)"
+s1readout: "{T} °C, relative humidity {rh}%, wind {u} m/s: {rate} mm evaporates per day, so this 10 mm puddle is dry after about {time}."
+s1never: "{T} °C and 100% relative humidity: the air is full, as much water lands as leaves, and the puddle does not shrink."
 :::
 
-## Why does rising vapour turn into cloud? {#step1 h2=s1t pre=1}
+## Condensation: how do clouds form? {#step1 h2=s2t pre=1}
 
 ::: strings
-nav1: 1 Cloud forms
+nav1: "Clouds"
 :::
 
 ::: html step1-1
-s1step: "STEP 1 · "
-s1k: CLOUD FORMS
+s2k: "Clouds"
 :::
 
-This step answers: at what height does cloud begin? As moist air rises it cools by about 9.8 °C per kilometre, while the dew point of its vapour (the temperature where vapour starts to condense) falls by only about 1.8 °C. When the air temperature drops to the dew point, vapour condenses into tiny droplets: that is the **cloud base**. Drag the surface temperature and dew point and watch where the two lines cross. {#s1e .explain}
+At what height, and why, does invisible vapour turn into a visible cloud? Air can only hold so much water vapour; holding the most it can is called being **saturated**, and that limit shrinks as the air gets colder. Here we measure it as the most grams of vapour one kilogram of air can hold. When wind pushes air up a slope, or warm air rises on its own, the pressure higher up is lower ([[pressure#step3|Pressure: why the air pressure drops with height]]), so the air expands and cools; before any cloud forms it cools about 9.8 °C for every kilometre it rises. The vapour it carries stays the same while the limit keeps shrinking. The height where they meet is the **cloud base**. Above it the extra vapour **condenses** into tiny droplets, and that is a cloud. Condensing releases heat, so rising air cools more slowly inside a cloud. In the “Vapour per kg of air” chart height runs up the side and grams of vapour per kilogram of air run across. {#s2e .explain}
 
 ::: html step1-2
-s1cv: Rising air’s temperature line and dew-point line, crossing at the cloud base
-t0: Surface temperature (°C)
-td0: Surface dew point (°C)
+c2a: "A parcel of air on the slope"
+c2b: "Vapour per kg of air / g   (up: height, km)"
+s2lgCap: "Most it can hold (saturation)"
+s2lgVap: "Vapour actually carried (equals the limit above the base)"
+s2lgCloud: "Water condensed into droplets"
+s2lgBase: "Cloud base (dashed in both pictures)"
+t0: "Temperature at the foot"
+rh0: "Relative humidity at the foot"
+zh: "Height the air is pushed to"
+climbBtn: "Push the air up the mountain"
 :::
 
+What to try: press “Push the air up the mountain” and watch the parcel cool as it climbs; in the “Vapour per kg of air” chart the cyan limit line shrinks to the left, and when it touches the orange vapour line a cloud appears around the parcel. Then raise the humidity at the foot and the cloud base drops; lower it and the base rises, or no cloud forms at all. Pressure follows a simplified rule that it falls to about 1/2.7 every 8.4 km. {#s2hint .hint i18n=text}
+
 ::: strings
-s1ro: Surface {T0} °C, dew point {Td} °C: they differ by {d} °C, so the cloud base is about {z} m up (where they cross, after rising about {zk} km).
-s1roDry: Temperature equals dew point: the air is already saturated, so fog forms at the ground and the cloud base is at 0 m.
+s2readout: "At {z} m: {T} °C, it can hold at most {ws} g/kg, it carries {vap} g/kg of vapour, and {cloud} g/kg has condensed into droplets. {base}"
+s2base: "The cloud base is at about {b} m (dew point at the foot {td} °C)."
+s2nobase: "Still not saturated at 4000 m, so no cloud forms (dew point at the foot {td} °C)."
 :::
 
-## When do the droplets in a cloud fall? {#step2 h2=s2t pre=1}
+## Precipitation: why do clouds float while rain falls? {#step2 h2=s3t pre=1}
 
 ::: strings
-nav2: 2 Rain
+nav2: "Rain"
 :::
 
 ::: html step2-1
-s2step: "STEP 2 · "
-s2k: RAIN
+s3k: "Rain"
 :::
 
-This step answers: why does a cloud rain? Tiny cloud droplets are so light they hang in the air; as more vapour condenses in, droplets merge and grow, and once big enough they fall as rain. Press “Add a unit of vapour”: the water in the cloud grows one step at a time, and at 8 units it rains (the threshold is illustrative). {#s2e .explain}
+How big must a drop grow before it can reach the ground? Any drop falling through air is held back by the air and soon stops speeding up; that steady speed is its **fall speed**. The smaller the drop, the slower it falls. Clouds also contain air blowing upwards, called an **updraught**. A drop only moves down if its fall speed beats the updraught. A typical **cloud droplet** has a radius of just 0.01 mm (10 micrometres). Droplets bump into each other and merge, and only once they become **raindrops** of 0.1 mm radius or more can they fall out. In the “Fall speed” chart the drop radius (mm) runs across and the fall speed (m/s) runs up; both axes multiply by 10 at each grid line. {#s3e .explain}
 
 ::: html step2-2
-s2cv: Water gathering in a cloud until it rains
-vapor1: Add a unit of vapour
-vapor5: Add five units
-reset2: Reset
+c3a: "Sizes on one scale (grid = {g})"
+c3b: "Fall speed / m/s   (across: radius, mm)"
+s3lgCurve: "Fall speed"
+s3lgUp: "Updraught"
+s3lgTrail: "Points passed while growing"
+radius: "Drop radius"
+updraft: "Updraught"
+growBtn: "Grow one cloud droplet slowly"
 :::
 
+What to try: set the updraught to 0.5 m/s and press “Grow one cloud droplet slowly”. The bright dot climbs the curve, and once it crosses the yellow updraught line the drop starts to fall. Then make the updraught stronger (storm clouds reach several metres per second) and see how big a drop must grow to escape. The radius stops at 2 mm because bigger drops get torn apart as they fall. Fall speeds use the piecewise approximation from a cloud-physics textbook (Rogers and Yau). {#s3hint .hint i18n=text}
+
 ::: strings
-s2ro: {c} / {th} units of water in the cloud; it has rained {n} times, {tot} units in all.
-s2roRain: It just reached {th} units and rained! The cloud now holds {c}.
+s3readout: "Radius {r}: falls at {v} m/s against a {w} m/s updraught → {verdict}. In still air it would take {time} to fall 1 km. Building it takes about {n} cloud droplets of 10 µm."
+s3down: "it moves down at {d} m/s"
+s3up: "it is carried up at {d} m/s"
+s3hover: "it barely moves"
+s3cloud: "10 µm cloud droplet"
+s3drop: "this drop"
 :::
 
-## Once rain lands on the ground, how long until it is back in the sea? {#step3 h2=s3t pre=1}
+## Runoff and infiltration: where does rain go after it lands? {#step3 h2=s4t pre=1}
 
 ::: strings
-nav3: 3 Back to the sea
+nav3: "After landing"
 :::
 
 ::: html step3-1
-s3step: "STEP 3 · "
-s3k: BACK TO THE SEA
+s4k: "After landing"
 :::
 
-This step answers: where does the water that lands go? Some quickly runs off along rivers (**runoff**); some soaks into the soil as groundwater and seeps out slowly (about 5% a day). Drag the fraction that soaks in and watch the water returned to the ocean build up day by day; the dashed line is the case where everything runs off. {#s3e .explain}
+Once rain hits the ground, how much runs straight off, how much sinks in, and how quickly does it reach the river? Rain first tries to soak into the soil; this is **infiltration**. Each kind of ground can only soak up so much per hour: loose forest soil takes water quickly, concrete hardly at all. Whatever cannot soak in flows over the surface into ditches and then rivers; this is **surface runoff**. The water that soaks in first wets the topsoil, and plants later pull that back out and it evaporates into the air. Any extra keeps sinking until it fills the gaps in soil and rock, becoming **groundwater**, which seeps slowly into rivers. The storm below lasts 2 hours. The top chart shows where its rain went as one bar; the bottom chart shows the river flow, with hours since the rain began across and, up the side, how many millimetres of water drain from the whole area into the river each hour. {#s4e .explain}
 
 ::: html step3-2
-s3cv: Cumulative return to the ocean of 100 units of rain
-inf: Fraction soaking in (%)
-day: Days elapsed
+s4lgRun: "Surface runoff (reaches the river fast)"
+s4lgSoil: "Kept in topsoil (later back to the air)"
+s4lgGround: "Becomes groundwater (reaches the river slowly)"
+s4lgRain: "Pale band: the 2 hours of rain"
+s4lgThick: "In the flow chart each ground has its own colour; the thick line is the one selected"
+forest: "Forest"
+grass: "Grassland"
+farm: "Farmland"
+city: "City"
+rain: "How hard it rains (per hour)"
 :::
 
+What to try: keep the rain the same and press Forest, Grassland, Farmland and City in turn, then compare the peaks in the bottom chart: the city’s flow is high and sudden, the forest’s is low but goes on for much longer. Then make the rain heavier and watch even the forest start to shed runoff. The soaking rates and topsoil capacities are representative teaching values; real ground varies a lot, and this model ignores evaporation during the storm. {#s4hint .hint i18n=text}
+
 ::: strings
-s3ro: {f}% soaks in: by day {d}, {r} units (of 100) are back in the ocean; {run} by runoff, {gw} released slowly from groundwater.
+c4a: "Where this storm’s rain went (total {total} mm)"
+c4b: "River flow / mm per hour   (across: hours)"
+s4readout: "{surf}, rain {I} mm/h × 2 h = {total} mm: surface runoff {run}, kept in topsoil {soil}, groundwater {gw}. River flow peaks at {peak} mm/h, {pt} h after the rain started; {river} mm reach the river within 48 h and {left} mm are still underground, draining slowly."
+s4readout0: "{surf}, rain {I} mm/h × 2 h = {total} mm: all of it soaked in and stayed in the topsoil, so the river does not rise. Plants will later draw this water out and it will evaporate back into the air."
 :::
 
-## Over the whole cycle, does the total change? How much settles in each place? {#step4 h2=s4t pre=1}
+## How long does a drop stay in the sea, the sky and the ground? {#step4 h2=s5t pre=1}
 
 ::: strings
-nav4: 4 Whole cycle
+nav4: "A drop’s journey"
 :::
 
 ::: html step4-1
-s4step: "STEP 4 · "
-s4k: WHOLE CYCLE
+s5k: "One drop’s journey"
 :::
 
-This step answers: what happens when evaporation, rain and runoff are linked? Three “reservoirs”: ocean O, air A and land L, 1000 units of water in all. Each day the ocean evaporates into the air, the air rains (30% on land, 70% back on the ocean), and land water runs off to the ocean. Press Start to watch all three settle to steady values while the total never changes; drag the temperature to change evaporation. {#s4e .explain}
+On average, how long does a drop spend in each place? Think of each reservoir as a bathtub: a tap fills it and a drain empties it. When in and out are equal the amount in the tub stays the same, but the water inside keeps being swapped. The average time a drop spends in the tub is its **residence time**, which equals “water in the tub ÷ water flowing out per year”. The top picture shows five reservoirs and how much water moves between them each year (thousand cubic kilometres per year; thicker arrows carry more). Press “Release one drop” and the drop takes 10 random legs: how long it stays and where it goes next are drawn by lot, weighted by the real flows. In the bottom chart each grid line is ×10, from 1 day to 100,000 years; hollow rings are the residence times from the formula, and solid dots are the average stays of every simulated drop so far. {#s5e .explain}
 
 ::: html step4-2
-s4cv: Top: share in the three reservoirs; bottom: water in air and land over the days
-reset4: Reset to day 0
+c5a: "Water moving between five reservoirs (thousand km³/yr)"
+s5lgFormula: "Formula: water ÷ outflow per year"
+s5lgSim: "Average stay of simulated drops"
+s5lgDrop: "The drop on its way"
+oneDrop: "Release one drop, 10 legs"
+hundred: "Release 100 drops at once"
+s5clear: "Clear the tally"
 :::
+
+What to try: release one drop and read its journey: it usually spends thousands of years in the sea, yet only days in the air. Then press “Release 100 drops at once” a few times and watch the solid dots settle onto the hollow rings: the average of many random trips is exactly “water ÷ outflow”. Notes: the land surface lumps lakes, rivers and soil water together; the ice flow of about 2.5 and the groundwater flow of about 13 thousand km³ a year are this page’s approximations. {#s5hint .hint i18n=text}
+
+Worked example: how often is the water in the air replaced? {#wrh .sub tag=h3 i18n=text}
+
+::: html step4-3
+wr1: "The air holds about 12,700 km³ of water as vapour."
+wr2: "Rain and snow over the whole world add up to about 486,000 km³ a year, or 486,000 ÷ 365 ≈ 1330 km³ a day."
+wr3: "12,700 ÷ 1330 ≈ <b>9.5 days</b>. So the water in the air is replaced about every ten days, while the ocean takes more than three thousand years."
+:::
+
+How much water moves each year {#flh .sub tag=h3 i18n=text}
+
+::: html step4-4
+fl0a: "Flow"
+fl0b: "Per year (km³)"
+fl1a: "Evaporation from the ocean"
+fl1b: "413 000"
+fl2a: "Rain and snow on the ocean"
+fl2b: "373 000"
+fl3a: "Rain and snow on land"
+fl3b: "113 000"
+fl4a: "Evaporation and transpiration from land"
+fl4b: "73 000"
+fl5a: "Rivers, ice and groundwater back to the ocean"
+fl5b: "40 000"
+:::
+
+The books balance: the ocean gives off 40,000 more than falls back on it. Wind carries that part over land, where it falls as rain and snow, and rivers bring it home. Spread over the whole Earth, 486,000 km³ of water would be 0.95 m deep; NOAA gives <a class="xlink" href="https://www.noaa.gov/jetstream/atmosphere/hydro" rel="noopener">about 980 mm</a> for the average yearly precipitation, close to that. The figures are from Trenberth and colleagues (2007), and <a class="xlink" href="https://courses.ems.psu.edu/meteo7/book/export/html/2353" rel="noopener">a Penn State course page</a> gives the same ones; other studies differ by a few to some ten percent. {#flp .explain}
 
 ::: strings
-play: Start
-pause: Pause
-s4ro: Day {d}: ocean {o}, air {a}, land {l}, total {tot}; steady values: ocean {os}, air {as}, land {ls}.
+c5b: "Average time spent (each grid ×10)"
+s5journey: "This drop’s journey: {legs}. Total {total}."
+s5stats: "{n} drops simulated, {k} stays in all. Air: formula {air}, simulation {airSim} ({airN} stays). Every reservoir has inflow = outflow, so the amount in each one stays the same."
+s5empty: "No drops released yet. Press a button above to start."
+s5progress: "Travelling leg {k}/10…"
 :::
 
-## In a warmer world, does the air hold more water? {#step5 h2=s5t pre=1}
+## Where is Earth’s water? {#step6 h2=s0t pre=1}
 
 ::: strings
-nav5: 5 Wrap-up
+nav6: "Where it is"
 :::
+
+::: html step6-1
+s0k: "Take stock"
+:::
+
+Where is Earth’s water kept, and how much is in each place? Scientists call each place that holds water a **reservoir** (not a dam, just “somewhere water is stored”): the ocean, glaciers and ice sheets, groundwater, lakes, water in the soil, water vapour in the air, rivers, and the water inside living things. There are three bars below. The first is all of the water. The second takes the tiny “everything except the ocean” piece at the right end of the first bar and **zooms in** until it fills a whole bar. The third does the same with the “everything except ice and groundwater” piece of the second bar. The numbers are scientists’ global estimates (Trenberth and colleagues, 2007). {#s0e .explain}
+
+::: html step6-2
+bottle: "A 1-litre bottle"
+bucket: "A 10-litre bucket"
+tub: "A 150-litre bathtub"
+:::
+
+What to look at: first the top bar, which the ocean almost fills; then follow the zoom lines down to the second and third bars. Then press the three container buttons and see how much water vapour the air gets in each. Keep that tiny number in mind: because the air holds so little, its water is completely replaced about every ten days. {#s0hint .hint i18n=text}
+
+::: strings
+s0lgOcean: "Ocean"
+s0lgIce: "Glaciers and ice sheets"
+s0lgGround: "Groundwater"
+s0lgLakes: "Lakes"
+s0lgSoil: "Water in soil"
+s0lgPerma: "Ice in frozen ground"
+s0lgAir: "Water vapour in air"
+s0lgRivers: "Rivers"
+s0lgLife: "Inside living things"
+c0row0: "All of the water"
+c0row1: "Zoom into the {p}% that is not ocean"
+c0row2: "Zoom into the {p}% that is not ice or groundwater"
+s0readout: "If all the world’s water filled {c}: ocean {ocean}, glaciers {ice}, groundwater {ground}, lakes plus rivers {lr}, and the water vapour in the air just {air} (about {drops} drops, at 20 drops to a millilitre)."
+:::
+
+## How does temperature affect the water cycle? {#step5 h2=s7t}
+
+::: strings
+nav5: "Temperature"
+:::
+
+When it gets warmer {#s7k .step-kicker i18n=text}
+
+Warmer water evaporates faster, and warmer air can hold more vapour: about 7% more for each degree Celsius (<a class="xlink" href="https://science.nasa.gov/earth/climate-change/steamy-relationships-how-atmospheric-water-vapor-amplifies-earths-greenhouse-effect/" rel="noopener">NASA</a>). With more vapour available, a heavy storm can drop more rain. Where it does not rain, the soil dries out faster. {#s7e .explain}
 
 ::: html step5-1
-s5step: "STEP 5 · "
-s5k: WRAP-UP
+tp0a: "Air temperature"
+tp0b: "Most vapour 1 m³ of air can hold"
+tp0c: "A puddle 1 cm deep dries in"
+tp1a: "0 ℃"
+tp1b: "4.8 g"
+tp1c: "12.6 days"
+tp2a: "10 ℃"
+tp2b: "9.4 g"
+tp2c: "6.3 days"
+tp3a: "20 ℃"
+tp3b: "17.3 g"
+tp3c: "3.3 days"
+tp4a: "30 ℃"
+tp4b: "30.3 g"
+tp4c: "1.8 days"
+tp5a: "40 ℃"
+tp5b: "51.0 g"
+tp5c: "1.0 days"
 :::
 
-This step answers: how does the cycle change when it gets warmer? Using the model of step 4, drag the temperature and read the water in the air at steady state. Because air can hold more vapour as it warms, evaporation is faster and the steady amount of water in the air is larger. {#s5e .explain}
+The last column comes from the puddle formula above, at 50% relative humidity with no wind and without the Sun heating the water directly. Water vapour is itself a greenhouse gas: warming adds vapour, and the vapour adds warming; see [[climate-feedback#step0|climate feedback]]. {#s7p .explain}
 
-::: html step5-2
-s5cv: Steady water in the air at different temperatures
-tempF: Air temperature (°C)
-recapTitle: Recap
-recap1: The Sun heats water into vapour; rising vapour cools to its dew point and forms cloud.
-recap2: Cloud droplets merge and fall as rain; runoff and groundwater carry water back to the sea.
-recap3: The total water in the cycle is constant; how much settles in each place depends on how fast evaporation and rain go.
-modelTitle: Scope and limits of this model
-modelText: This is a simplified three-reservoir model (ocean, air, land) with illustrative rate constants, not observations; the real cycle also includes ice, plant transpiration and deep groundwater. Saturation vapour pressure uses the Magnus empirical formula, and the cloud-base rule applies to rising unsaturated air.
-linkPart: → Particles & States: what molecules do in evaporation and condensation
-linkClim: → Climate Energy Budget: where the Sun’s energy goes
-linkFb: → Climate Feedback: the feedback that water vapour adds when it warms
-:::
-
-Page complete. {#done .readout .success i18n=text}
+## Common questions about the water cycle {#step7 h2=s8t}
 
 ::: strings
-s5ro: {T} °C: the steady water in the air is {a} units, {pct}% more than the {a20} units at 20 °C.
-docTitle: The Water Cycle · One Drop’s Journey
+nav7: "Q&A"
+:::
+
+Questions {#s8k .step-kicker i18n=text}
+
+What comes first in the water cycle? {#fq1 .sub tag=h3 i18n=text}
+
+It is a loop, so any starting point works. Evaporation usually comes first because that is where the Sun’s energy enters and drives everything else. {#fa1 .explain}
+
+What comes after evaporation? And after condensation? {#fq2 .sub tag=h3 i18n=text}
+
+After evaporation, the vapour rises with the air, cools and condenses into cloud; wind often carries it somewhere else on the way. After condensation, the droplets grow and fall as precipitation. {#fa2 .explain}
+
+What does the Sun do in the water cycle? {#fq3 .sub tag=h3 i18n=text}
+
+It supplies the energy. Turning water into vapour takes a lot of heat, and that heat comes from sunlight; sunlight also warms the ground unevenly, which drives the wind. Gravity does the rest, pulling rain down and rivers downhill. {#fa3 .explain}
+
+How does precipitation return water to the ocean? {#fq4 .sub tag=h3 i18n=text}
+
+Most rain and snow, about three quarters, falls straight onto the sea. Of what falls on land, part evaporates again and the rest reaches the sea through rivers, glaciers and groundwater. {#fa4 .explain}
+
+The sea is salty, so why isn’t rain? {#fq5 .sub tag=h3 i18n=text}
+
+Only the water evaporates. The salt stays behind in the sea. {#fa5 .explain}
+
+Can the Earth run out of water? {#fq6 .sub tag=h3 i18n=text}
+
+The total barely changes. What can run short is fresh water in a particular place and time: groundwater shrinks when it is pumped out faster than rain refills it. {#fa6 .explain}
+
+## Summary {#step8 h2=s6t pre=1}
+
+::: strings
+nav8: "Summary"
+:::
+
+::: html step8-1
+s6k: "Summary"
+:::
+
+::: html step8-2
+quizPrompt: "Quick check: on average, how long does it take to replace all the water vapour in the air?"
+quizA: "About 10 days"
+quizB: "About 1 year"
+quizC: "About 3000 years"
+check: "Check"
+boundary: "Scope: the numbers here are global averages and vary a lot from place to place and season to season. The sections on evaporation, clouds, rain and landing are simplified teaching models: evaporation ignores sunshine heating the water; pressure follows a fixed rule with height; fall speeds use a piecewise approximation; soaking uses representative values and ignores evaporation during the storm. The ice and groundwater flows in the drop’s journey are this page’s approximations."
+linksTitle: "Where to go next"
+lk1: "→ States of matter: why the fastest particles leave the water first"
+lk2: "→ Pressure: why the air pressure is lower higher up"
+lk3: "→ Earth’s energy budget: why one Sun delivers different energy to different places"
+lk4: "→ Climate feedback: balancing the energy coming in and going out"
+:::
+
+::: strings
+s6fin: "Warm, dry and windy weather makes water <strong>evaporate</strong> faster. Rising air cools and can hold less vapour, so the extra <strong>condenses</strong> into cloud. Thousands or even a million droplets must merge into one raindrop before it falls as <strong>precipitation</strong>. On the ground some rain becomes <strong>runoff</strong> and reaches rivers quickly, and some <strong>infiltrates</strong> and travels slowly underground. About 97% of Earth’s water is in the sea, and the vapour in the air is less than one part in a hundred thousand. Every store gains what it loses, so the totals stay the same while the water keeps moving: the air’s water is replaced about every {airDays} days, the ocean’s only every {oceanYears} years or so."
 :::

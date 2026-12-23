@@ -40,8 +40,8 @@
      "to": "step2"
     },
     {
-     "from": "step5",
-     "to": "step1"
+     "from": "step8",
+     "to": "step2"
     }
    ]
   },

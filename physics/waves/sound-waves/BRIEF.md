@@ -58,3 +58,12 @@
 纯静态零依赖；读数全部由 app.js 中的纯函数按当前参数实时计算（探针独立手算核对）；中英文字典键集一致；canvas 文字经 t()；DPR/resize 幂等；播放类控件可重放、减弱动态时直接显示终态、页面隐藏时停止。
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：共用的 `text()` 加了标注避让和限界（同一次绘制中重叠的标注错开一行，文字不伸出画布），见 specs/reviews/canvas-text-survey-20261109.md。修后 `tests/canvas-text-overlap.cjs --sweep` 通过。
+
+## 2026-12-23 one edition (Claude Code, claude-opus-5-6; self-check only)
+
+Owner's decision: one edition per topic. The edition written on 2026-11-09 is the better lesson (trace film showing that the parcel stays while the pattern moves; three materials on one ruler; decibels; echo), so its text, figures and model are now the page. Everything above this section describes the earlier lesson, by Claude Sonnet.
+
+Kept from the earlier lesson: beats (redrawn in this page's style, model.js beatSum/beatEnv/beatFreq), infrasound/audible/ultrasound (now a table), distance from thunder (now a worked sum). New: a direct answer (mechanical, longitudinal), 440 Hz worked out, a wavelength table, questions.
+Anchors: 0 what travels, 1 wavelength and v = fλ, 2 beats, 3 timbre, 4 echo and thunder, 5 frequency and hearing, 6 summary, 7 loudness, 8 questions. Shown in the order 0, 5, 1, 7, 3, 2, 4, 8, 6 without step numbers.
+Dropped from the earlier lesson: the band quiz, the roll-off slider for harmonics (the edition has one slider per harmonic). Speed in steel is 5900 m/s (bulk) instead of 5000 m/s (thin rod); the page says so.
+Sources opened: OpenStax University Physics 17.1 (transverse and longitudinal in solids), US National Weather Service (thunder: seconds ÷ 5 = miles), Engineering Toolbox (water 1481 m/s at 20 °C). Not opened today: the 20–20,000 Hz range, 85 dB for 8 hours, 5900 m/s in steel (common reference values).

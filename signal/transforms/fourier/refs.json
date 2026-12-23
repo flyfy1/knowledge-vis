@@ -147,6 +147,15 @@
    ]
   },
   {
+   "from": "sound-waves",
+   "links": [
+    {
+     "from": "step6",
+     "to": "step5"
+    }
+   ]
+  },
+  {
    "from": "modulation",
    "links": [
     {

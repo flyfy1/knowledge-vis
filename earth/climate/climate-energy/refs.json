@@ -18,6 +18,10 @@
    "from": "seasons-orbit",
    "links": [
     {
+     "from": "step2",
+     "to": "step0"
+    },
+    {
      "from": "step5",
      "to": "step0"
     }
@@ -49,7 +53,7 @@
    "from": "water-cycle",
    "links": [
     {
-     "from": "step5",
+     "from": "step8",
      "to": "step0"
     }
    ]

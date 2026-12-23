@@ -18,3 +18,12 @@ State, transition matrix, memoryless (0); stationary distribution (3); eigenvalu
 Seeded simulation; finite first-order chains only; convergence needs irreducible and aperiodic (a=b=1 oscillates); the 3-state matrix is a made-up teaching example, not climate data.
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：共用的 `text()` 加了标注避让和限界（同一次绘制中重叠的标注错开一行，文字不伸出画布），见 specs/reviews/canvas-text-survey-20261109.md。修后 `tests/canvas-text-overlap.cjs --sweep` 通过。
+
+## 2026-12-23 one edition (Claude Code, claude-opus-5-6; self-check only)
+
+Owner's decision: one edition per topic. The edition written on 2026-11-09 is the better lesson (a fleet of bikes forgetting its start, the steady state as a balance of flows, |λ₂| as the speed, two ways to fail, waiting for HH), so its text, figures and model are now the page. Everything above this section describes the earlier lesson, by Claude Sonnet.
+
+Kept from the earlier lesson: sun and rain (now the worked example, with an interactive for a and b) and the gambler (absorbing states, model.js gambler/ruin). Dropped: the three-weather chain with one knob and the random path with a running share; the bikes cover both.
+New: a direct answer, a table of uses, P and two-day probabilities worked out, ruin for four win rates, questions (including how an analysis is done and rows against columns).
+Anchors: 0 what it is, 1 weather, 2 n steps, 3 steady state (most links into the page land here), 4 speed, 5 gambler, 6 conditions, 7 waiting times, 8 summary, 9 questions. Shown in the order 0, 1, 2, 3, 4, 6, 5, 7, 9, 8 without step numbers.
+Source opened: Pishro-Nik, Introduction to Probability, 11.2.1 and 11.2.6 (definition, convergence theorem). All other numbers are computed by the model and pinned in tests/core.cjs.

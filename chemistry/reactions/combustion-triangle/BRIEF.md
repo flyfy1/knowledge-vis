@@ -30,3 +30,12 @@
 
 ## 模拟与现实、模型失配
 所有数值为教学近似（着火点、16% 熄火线、1 mL/s 耗氧、60/(k·a) 烧完时间）；火焰是示意动画；三角模型省略链式反应；真实灭火需考虑安全，请勿模仿。
+
+## 2026-12-23 one edition (Claude Code, claude-opus-5-6; self-check only)
+
+Owner's decision: one edition per topic. The edition written on 2026-11-09 is the better lesson (one heat-budget model explains lighting, the candle and putting out; textbook phosphorus experiment), so its text, figures and model are now the page. Everything above this section describes the earlier lesson, by Claude Sonnet.
+
+Kept from the earlier lesson: the three switches on the triangle (step 0), ignition points of several substances (now a table, step 2), and fires against methods (now a table, step 3). New: a direct answer first, the match worked by hand (3.3 s), the oxygen left in the jar (160 of 210 mL), the two extra conditions for a dust explosion, questions (step 6).
+Anchors: 0 the three sides, 1 candle in a jar, 2 lighting and ignition points, 3 putting out, 4 chopping, 5 summary, 6 questions. The edition had 1 and 2 the other way round; the page shows 0, 2, 1, 3, 4, 6, 5, without step numbers.
+Corrected on the way: chopped wood plus a flame does not explode by itself (dust must be dispersed and confined); a real fire can relight from embers; 'the oxygen is used up' answered plainly.
+Sources opened: OSHA portable extinguishers (elements, classes, no water on liquids or live equipment, CO2 and embers), OSHA SHIB 07-31-2005 (explosion pentagon), Engineering Toolbox (ignition temperatures), US Fire Administration (cover the pan), NSTA blog (candle could not be relit below about 17% oxygen). The 16% extinction line, 40/240 °C for phosphorus and the Chinese fire classes come from the earlier texts and general knowledge, not from a source opened today.

@@ -105,7 +105,7 @@ const STR = {
     "site.bl.5": "<a href=\"../why-probability-fools-us/\">三门问题和生日悖论：概率为什么总骗人</a>：<a href=\"../why-probability-fools-us/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../why-probability-fools-us/#ch9\">该文第 9 章</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.6": "<a href=\"../../everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.7": "<a href=\"../../inference/bayes-diagnostics/\">贝叶斯诊断 · 阳性结果说明什么？</a>：<a href=\"../../inference/bayes-diagnostics/#step1\">该课第 1 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../inference/bayes-diagnostics/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.8": "<a href=\"../../stochastic/markov-chains/\">马尔可夫链 · 下一步只看现在</a>：<a href=\"../../stochastic/markov-chains/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.8": "<a href=\"../../stochastic/markov-chains/\">马尔可夫链：转移矩阵、稳态分布和例子</a>：<a href=\"../../stochastic/markov-chains/#step8\">该课第 8 步</a> → <a href=\"#step4\">本页第 4 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -211,7 +211,7 @@ const STR = {
     "site.bl.5": "<a href=\"../why-probability-fools-us/\">Monty Hall Problem and Birthday Paradox: Why Probability Fools Us</a>: <a href=\"../why-probability-fools-us/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../why-probability-fools-us/#ch9\">its chapter 9</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.6": "<a href=\"../../everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#step2\">this page step 2</a>",
     "site.bl.7": "<a href=\"../../inference/bayes-diagnostics/\">Bayes Diagnostics · What Does a Positive Mean?</a>: <a href=\"../../inference/bayes-diagnostics/#step1\">its step 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../inference/bayes-diagnostics/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.8": "<a href=\"../../stochastic/markov-chains/\">Markov Chains · The Next Step Depends Only on Now</a>: <a href=\"../../stochastic/markov-chains/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.8": "<a href=\"../../stochastic/markov-chains/\">Markov Chains Explained: Transition Matrix, Steady State, Examples</a>: <a href=\"../../stochastic/markov-chains/#step8\">its step 8</a> → <a href=\"#step4\">this page step 4</a>"
   }
 };
 let currentLang = 'en';

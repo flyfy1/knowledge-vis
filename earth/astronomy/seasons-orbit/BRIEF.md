@@ -32,3 +32,10 @@
 δ 与日地距离用近似公式（二分点可能差一两天）；不含大气折射与热惯性；斜视轨道图为示意，步骤 0 的轨道为真实比例；第 4 步的「假如」只改倾角。
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：页面加载 [`canvas-label-guard.js`](../../../canvas-label-guard.js)（说明见 specs/canvas-label-guard.md），重叠的画布标注会错开、文字不伸出画布。修后 `tests/canvas-text-overlap.cjs --sweep` 结果见 specs/reviews/canvas-text-survey-20261109.md。
+
+## 2026-12-23 one edition (Claude Code, claude-opus-5-6; self-check only)
+
+Owner's decision: one edition per topic. Both editions have the same six steps; the one written on 2026-11-09 is the better lesson (Sun position from the Astronomical Almanac's low-precision formulas instead of a sine, one date shared by the whole page, daily mean sunlight at 40° N and 40° S side by side), so its text, figures and model are now the page, and every anchor keeps its subject. Everything above this section describes the earlier lesson, by Claude Sonnet.
+
+New: a direct answer that leads with the tilt (people search 'how many degrees does the earth tilt', 'earth's axis'), solstices and equinoxes, New York worked out (72.7°, 25.9°, 2.2 and 3.2 times), day length at seven latitudes, tilts of other planets and the 41,000-year cycle, questions (step 6).
+Sources opened: NASA on Milankovitch cycles (22.1° to 24.5°, 41,000 years, perihelion about 3 January), the NASA planetary fact sheet (tilts), NASA Space Place (cause of the tilt).

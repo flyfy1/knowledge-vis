@@ -3,183 +3,418 @@ lang: en
 ---
 
 ::: strings
-languageLabel: Language
-back: ← Knowledge Index
-navLabel: Step navigation
-catBadge: Earth & Space
-stageBadge: Junior High
-foot: Latitude & Longitude · Built by Claude Sonnet via Mini Claude Code · static bilingual page
-docTitle: Latitude & Longitude · Two Angles Name Any Spot on Earth
-pageTitle: Latitude & Longitude
-tagline: Earth is a sphere with no built-in grid — yet “so many degrees north, so many east” pins down any point on its surface.
+back: "← Knowledge Index"
+navLabel: "Latitude and longitude steps"
+pageTitle: "Latitude and Longitude"
+tagline: "Two angles name any point on Earth: how far it is from the equator, and how far from the prime meridian. Turn a globe to learn to read them, then see how long a degree is, why maps stretch, why flight paths curve, and how longitude becomes time."
+foot: "Latitude and Longitude · Built with Claude Code (written by claude-opus-5-5, merged and revised by claude-opus-5-6)"
+docTitle: "Latitude and Longitude: How to Read and Write Coordinates"
+category: "Earth & Space"
+stage: "Junior High"
+langLabel: "Language"
+gradeGreat: "spot on (within 300 km)."
+gradeClose: "close (within 1000 km); check how many degrees it sits from the nearest grid line."
+gradeFar: "quite far off: first make sure it is north or south of the equator, east or west of the prime meridian."
+cCairo: "Cairo"
+cNewyork: "New York"
+cSydney: "Sydney"
+cSingapore: "Singapore"
+cReykjavik: "Reykjavík"
+cRio: "Rio de Janeiro"
+cTokyo: "Tokyo"
+cCapetown: "Cape Town"
+cBeijing: "Beijing"
+cLondon: "London"
+cHonolulu: "Honolulu"
+day: "day"
+night: "night"
+fN: "{v}° N"
+fS: "{v}° S"
+fEq: "0° (equator)"
+fE: "{v}° E"
+fW: "{v}° W"
+fPM: "0° longitude"
 :::
 
-## How do two numbers name any place on Earth’s surface? {#step0 h2=s0t}
+## What are latitude and longitude? {#step0 h2=s0t pre=1}
 
 ::: strings
-nav0: 0 Two angles
+nav0: "Two angles"
 :::
-
-Step 0 · Two angles {#s0k .step-kicker i18n=text}
-
-This step asks: why do two angles locate any point on Earth? **Latitude** is the angle north or south of the equator (0°–90°); points of equal latitude form a circle parallel to the equator, a parallel. **Longitude** is the angle east or west of the prime meridian (through Greenwich in Britain) (0°–180°); points of equal longitude form a half-circle from pole to pole, a meridian. Pick a city or drag the sliders for latitude and longitude, and drag “rotate the globe” to see the far side. {#s0e .explain}
 
 ::: html step0-1
-s0stage: The globe (seen from above and to the side): a parallel and a meridian every 30°; the orange dot is the chosen point and the orange arcs are its parallel and meridian; city positions are approximate
-s0canvas: A globe with its grid: the chosen point sits where its parallel and meridian cross
-s0city: Pick a city
-s0lat: Latitude (north positive)
-s0lon: Longitude (east positive)
-s0view: Rotate the globe (view longitude)
+s0k: "Writing an address"
 :::
 
-Takeaway: latitude + longitude = one definite point; meridians meet at the poles, so longitude means nothing exactly at a pole. Holds with Earth approximated as a sphere and approximate city coordinates. {#s0result .readout i18n=text}
+**Latitude** tells you north–south: how many degrees a point is from the equator, 0° to 90°. **Longitude** tells you east–west: how many degrees it is from the prime meridian, 0° to 180°. Latitude is written first, so New York is 40.7° N, 74.0° W. Lines of latitude run across the map; lines of longitude run up and down. {#s0a .explain}
+
+Given any point on Earth's surface, can two numbers describe it so precisely that someone else can find the very same point? The trick is to measure two **angles**, both seen from Earth's centre. **Latitude**: how many degrees north (or south) of the equator, from 0° to 90°, written N or S. All points with the same latitude form a circle parallel to the equator, called a **parallel**. **Longitude**: how many degrees east (or west) of a starting meridian, from 0° to 180°, written E or W. A **meridian** is a half-circle from pole to pole; the starting one runs through Greenwich in London and is called the **prime meridian** (0° longitude) — an international agreement, not something nature chose. Treat latitude as "up–down" and longitude as "left–right" and you get a net much like a coordinate grid ([[coordinate-plane#step2|Coordinate plane: two numbers locate a point on a plane]]). {#s0e .explain}
+
+::: html step0-2
+c0a: "Globe: both angles measured from the centre"
+c0b: "The same point on a latitude–longitude grid"
+s0lgPar: "the point's parallel"
+s0lgMer: "the point's meridian"
+s0lgLatA: "latitude angle (from the equator)"
+s0lgLonA: "longitude angle (from the prime meridian)"
+s0lgRef: "equator and prime meridian"
+pBeijing: "Beijing"
+pLondon: "London"
+pSydney: "Sydney"
+pQuito: "Quito (on the equator)"
+pPole: "North Pole"
+latS: "Latitude φ"
+lonS: "Longitude λ"
+viewS: "Turn the globe (changes the view, not the point)"
+:::
+
+What to watch: drag only "Latitude" — the point slides along the cyan meridian, the orange wedge opens or closes, and the dot on the grid moves only up and down. Then drag only "Longitude" — the point travels round the orange parallel, the cyan wedge changes, and the grid dot moves only sideways. Finally drag "Turn the globe": the coordinates stay put; only your viewing direction changes. {#s0hint .hint i18n=text}
+
+Examples of coordinates {#exh .sub tag=h3 i18n=text}
+
+::: html step0-3
+ex0a: "Place"
+ex0b: "Latitude"
+ex0c: "Longitude"
+ex0d: "With signs"
+ex1a: "Beijing"
+ex1b: "39.9° N"
+ex1c: "116.4° E"
+ex1d: "39.9, 116.4"
+ex2a: "New York"
+ex2b: "40.7° N"
+ex2c: "74.0° W"
+ex2d: "40.7, −74.0"
+ex3a: "Sydney"
+ex3b: "33.9° S"
+ex3c: "151.2° E"
+ex3d: "−33.9, 151.2"
+ex4a: "Rio de Janeiro"
+ex4b: "22.9° S"
+ex4c: "43.2° W"
+ex4d: "−22.9, −43.2"
+ex5a: "Singapore"
+ex5b: "1.3° N"
+ex5c: "103.8° E"
+ex5d: "1.3, 103.8"
+:::
+
+A **negative latitude** means south of the equator, and a **negative longitude** means west of the prime meridian. Map software often uses signs instead of N, S, E and W. {#exp .explain}
+
+Latitudes worth knowing {#kyh .sub tag=h3 i18n=text}
+
+::: html step0-4
+ky0a: "Line"
+ky0b: "Latitude"
+ky0c: "Why it matters"
+ky1a: "Equator"
+ky1b: "0°"
+ky1c: "The longest parallel, about 40,030 km"
+ky2a: "Tropics of Cancer and Capricorn"
+ky2b: "about 23.4° N / S"
+ky2c: "The farthest north and south the Sun can be straight overhead"
+ky3a: "Arctic and Antarctic Circles"
+ky3b: "about 66.6° N / S"
+ky3c: "Beyond them the Sun stays up all day at least once a year"
+ky4a: "Poles"
+ky4b: "90° N / S"
+ky4c: "All meridians meet; no longitude needed"
+:::
+
+The 23.4° comes from the tilt of the Earth’s axis; see [[seasons-orbit#step1|why there are seasons]]. {#kyp .explain}
 
 ::: strings
-s0ro: {name}: {lat}, {lon}. It sits where the parallel ({la}° from the equator) crosses the meridian ({lo}° from the prime meridian).
-s0hid: (This point is on the far side of the globe right now; rotate to see it.)
+s0readout: "This point: {lat}, {lon}. {latMeaning}{lonMeaning}{back}"
+s0latN: "Seen from the centre it is {v}° north of the equator; "
+s0latS: "Seen from the centre it is {v}° south of the equator; "
+s0lat0: "It sits on the equator (latitude 0°); "
+s0lonE: "its meridian is {v}° east of the prime meridian."
+s0lonW: "its meridian is {v}° west of the prime meridian."
+s0lon0: "it sits on the prime meridian (longitude 0°)."
+s0lon180: "it is on the 180° meridian — 180° whether you count east or west."
+s0pole: "At a pole every meridian meets, so any longitude names the same point; a pole needs only its latitude."
+s0back: " (The point has turned to the far side of the globe and shows as a dim dot. Drag \"Turn the globe\" to bring it back.)"
 :::
 
-## How far is one degree of longitude, and is it the same at every latitude? {#step1 h2=s1t}
+## How do you read latitude and longitude on a globe? {#step6 h2=s1t pre=1}
 
 ::: strings
-nav1: 1 Circles shrink
+nav6: "Read a point"
 :::
 
-Step 1 · Circles shrink {#s1k .step-kicker i18n=text}
+::: html step6-1
+s1k: "Read it backwards"
+:::
 
-This step asks: walking 1° of longitude along a parallel, is the distance the same at the equator and at high latitude? A parallel’s circumference is 2πR·cos φ (R ≈ 6371 km is Earth’s radius, φ the latitude); the nearer a pole, the smaller the circle, so 1° of longitude covers less ground — while 1° of latitude (along a meridian) is about 111 km everywhere. Drag the latitude and watch the highlighted parallel and the readout. {#s1e .explain}
+The globe above went from coordinates to a point — can you go from a point to coordinates? The yellow star on the globe is a city. Grid lines are 15° apart and every 30° line is numbered: numbers along the equator are longitudes (E east, W west), numbers along the middle vertical line are latitudes (N north, S south). Find which two parallels and which two meridians the star sits between, then estimate how far it is from each. Drag the two sliders to put the orange cross on the star and press "Check". The error is the shortest distance along the ground between the two points, in kilometres. {#s1e .explain}
+
+::: html step6-2
+c1: "Globe: which city is the star? (grid every 15°)"
+s1lgStar: "the city to read"
+s1lgGuess: "your estimate"
+s1lgErr: "ground distance between them"
+guessLat: "Your latitude reading"
+guessLon: "Your longitude reading"
+check: "Check"
+nextCity: "Another city"
+:::
+
+Tip: grid lines are 15° apart, so "between 30°N and 45°N, nearer 30°N" is about 35°N. Longitude works the same way. A new city turns the globe roughly towards it, but never exactly. {#s1hint .hint i18n=text}
+
+Degrees, minutes and seconds to decimals {#dmh .sub tag=h3 i18n=text}
+
+One degree is 60 minutes (′) and one minute is 60 seconds (″). The Statue of Liberty is at 40°41′21″ N, 74°02′40″ W. In decimals: {#dmp .explain}
+
+::: html step6-3
+dm1: "Latitude: 40 + 41 ÷ 60 + 21 ÷ 3600 = 40 + 0.6833 + 0.0058 ≈ <b>40.689° N</b>"
+dm2: "Longitude: 74 + 2 ÷ 60 + 40 ÷ 3600 = 74 + 0.0333 + 0.0111 ≈ <b>74.044° W</b>"
+dm3: "West is negative, so in a map search you type <b>40.689, -74.044</b>"
+:::
+
+Enter latitude first, then longitude, and use a point, not a comma, for the decimals (<a class="xlink" href="https://support.google.com/maps/answer/18539" rel="noopener">Google Maps help</a>). {#dmq .explain}
+
+::: strings
+s1before: "Round {round}. Current estimate: {lat}, {lon}. Press \"Check\" when you are happy with it."
+s1after: "Round {round}: it is {city}, {lat}, {lon}. Your estimate is {km} km away — {grade}"
+s1hist: "{n} rounds done, errors: {list} km."
+s1histNone: "Nothing checked yet."
+f180: "180° longitude"
+:::
+
+## How far is one degree of latitude or longitude? {#step1 h2=s2t pre=1}
+
+::: strings
+nav1: "How long is 1°"
+:::
 
 ::: html step1-1
-s1stage: Left: the orange ring is the parallel at the chosen latitude; right: the cos φ curve (a parallel’s length relative to the equator), the orange dot is the current latitude
-s1canvas: One highlighted parallel on the globe and the cos curve: the higher the latitude, the smaller the circle
-s1lat: Latitude (north positive)
+s2k: "Not every degree is equal"
 :::
 
-Takeaway: 1° of latitude is about 111 km everywhere, 1° of longitude = 111.2 km × cos latitude, shrinking to 0 at the poles. Holds treating Earth as a 6371 km sphere; the real Earth is slightly flattened. {#s1result .readout i18n=text}
+How many kilometres apart are two places 1° of longitude apart, and does it depend on latitude? Slice the Earth and look from the side (the "side slice" panel): a parallel is a horizontal circle centred on the axis, and its radius is the horizontal distance from the axis to the surface. The larger the latitude φ, the closer the circle sits to the axis and the smaller its radius. The ratio of that radius to Earth's radius R = 6371 km depends only on φ; it is called the **cosine** of φ, written cos φ ([[trigonometry#step3|Trigonometry: cos is the horizontal part]]). So the parallel's radius is R·cos φ and its length is 2πR·cos φ; meridians cut it into 360 pieces, so 1° of longitude ≈ 111.2 × cos φ km. Meridians are different: each is half of a great circle of the Earth, so 1° of latitude along a meridian is about 111.2 km everywhere. {#s2e .explain}
+
+::: html step1-2
+c2a: "Side slice: radius of the parallel"
+c2b: "Ground length of 1° of longitude (km)"
+s2lgR: "Earth radius R"
+s2lgr: "parallel radius R·cos φ"
+s2lgCurve: "111.2 × cos φ"
+s2lgRef: "length of 1° of latitude (constant)"
+s2lgDot: "latitudes already visited"
+lat2: "Latitude φ (north)"
+:::
+
+What to watch: drag "Latitude" from 0° to 90° — in the side slice the orange radius shortens, and on the length plot the dot slides down the curve, while the green dashed line (1° of latitude) never moves. Try 60°: 1° of longitude is exactly half its equator length. Singapore is near 1° N and Harbin near 46° N — visit both and compare. {#s2hint .hint i18n=text}
+
+::: html step1-3
+dg0a: "Latitude"
+dg0b: "1° of longitude"
+dg0c: "Share of the equator’s"
+dg0d: "1° of latitude"
+dg1a: "0°"
+dg1b: "111.2 km"
+dg1c: "100%"
+dg1d: "111.2 km"
+dg2a: "15°"
+dg2b: "107.4 km"
+dg2c: "97%"
+dg2d: "111.2 km"
+dg3a: "30°"
+dg3b: "96.3 km"
+dg3c: "87%"
+dg3d: "111.2 km"
+dg4a: "45°"
+dg4b: "78.6 km"
+dg4c: "71%"
+dg4d: "111.2 km"
+dg5a: "60°"
+dg5b: "55.6 km"
+dg5c: "50%"
+dg5d: "111.2 km"
+dg6a: "75°"
+dg6b: "28.8 km"
+dg6c: "26%"
+dg6d: "111.2 km"
+dg7a: "90°"
+dg7b: "0 km"
+dg7c: "0%"
+dg7d: "111.2 km"
+:::
+
+These treat the Earth as a perfect sphere. One minute of latitude is about 1.85 km, which is where the nautical mile comes from, and one second is about 31 m. NOAA gives the same figures: about 111 km per degree, and about 56 km for a degree of longitude at 60° (<a class="xlink" href="https://oceanservice.noaa.gov/facts/latitude.html" rel="noopener">latitude</a>, <a class="xlink" href="https://oceanservice.noaa.gov/facts/longitude.html" rel="noopener">longitude</a>). {#dgp .explain}
 
 ::: strings
-s1ro: Latitude {lat}°: this parallel is {len} km round ({pct}% of the equator); 1° of longitude along it is about {dlon} km, while 1° of latitude along a meridian is about {dlat} km.
+s2readout: "{lat}° N: parallel radius = 6371 × cos {lat}° ≈ {r} km, once round ≈ {L} km. Going 1° of longitude east along it ≈ {k} km, {pct}% of the equator value; going 1° of latitude north along a meridian is still ≈ {kl} km."
+s2pole: "90° N is the North Pole: the parallel shrinks to a point with radius 0, so 1° of longitude has length 0 — every meridian meets here. 1° of latitude along a meridian is still ≈ {kl} km."
 :::
 
-## Flatten the sphere into a rectangular map: where does it get stretched? {#step2 h2=s2t}
+## Why do flat maps distort the world? {#step2 h2=s3t pre=1}
 
 ::: strings
-nav2: 2 Peel the orange
+nav2: "Flatten it"
 :::
-
-Step 2 · Peel the orange {#s2k .step-kicker i18n=text}
-
-This step asks: a sphere cannot be flattened without distortion — where does it show up? Imagine peeling Earth like an orange: each parallel’s true length is 2πR·cos φ, so the “peel” has curved sides (drag all the way left). To force a rectangular world map, every parallel has to be stretched to the equator’s length, so at high latitude the horizontal stretch is 1 / cos φ. Drag “flatten” and watch what happens to the orange circle (a true circle on the sphere). {#s2e .explain}
 
 ::: html step2-1
-s2stage: Map: x longitude, y latitude; the left end is the orange peel (each parallel keeps its true length), the right end a rectangle; the orange ellipse is how a same-size circle on the sphere looks once stretched
-s2canvas: Flattening the globe: the orange-peel shape is stretched into a rectangle and circles at high latitude are pulled wide
-s2u: Flatten (0 peel → 100 rectangle)
-s2lat: Latitude of the observed circle
+s3k: "Flatten the sphere"
 :::
 
-Takeaway: a rectangular world map stretches high latitudes sideways by 1/cos φ, which is why Greenland looks far bigger than it is; every flat map trades off shape, area and distance. Compares only the “orange peel (sinusoidal)” and “equirectangular” layouts; many other projections exist. {#s2result .readout i18n=text}
+Parallels get shorter towards the poles, yet a rectangular map draws every parallel as long as the equator — where does the extra length come from? A rule for drawing the sphere on a flat sheet is a **projection**. Two are compared here. The **plate carrée** (equirectangular) map uses longitude and latitude directly as x and y, so parallels are evenly spaced. The **Mercator** map also spreads the parallels apart at high latitude by the same factor, so small shapes keep their form — which is why sailors liked it. The circles on the globe are all the same size on the ground (radius 800 km); see what they become on the map. Stretch = the circle's width (or height, or area) on the map ÷ the width (height, area) of the same circle at the equator; 1 means no distortion. The formulas in brackets are for a vanishingly small circle; an 800 km circle spans several degrees at high latitude, so the measured value comes out a little larger — by about 2–7% at 70° N. {#s3e .explain}
+
+::: html step2-2
+c3a: "Globe: every circle is the same size on the ground"
+c3b: "Map: the same circles, as drawn"
+s3lgMove: "movable circle (800 km)"
+s3lgRef: "reference circles at 0°, 30°, 60°"
+s3lgLand: "continents (rough hand-drawn outline)"
+projPlate: "Plate carrée"
+projMerc: "Mercator"
+lat3: "Latitude of the orange circle"
+:::
 
 ::: strings
-s2ro: Flatten {u}%: at latitude {lat}° the horizontal stretch is {k}× the truth and the area is magnified {k}×.
-s2none: Not stretched yet: every parallel keeps its true length and the circle stays a circle (but the map edges are curved).
+s3readout: "{proj}, orange circle at {lat}° N: east–west stretch ×{ew} (formula 1/cos φ = {few}), north–south ×{ns} (formula {fns}), area ×{area} (formula {farea}). {note}"
+s3notePlate: "Only the width is stretched, so high-latitude circles become flat ellipses."
+s3noteMerc: "Width and height stretch equally, so circles stay round — but their area grows even faster."
+s3note0: "At the equator neither map distorts."
+s3hint: "What to watch: with \"Plate carrée\" drag the latitude from 0° to 70° — the orange circle widens but keeps its height. Repeat with \"Mercator\": it stays round but grows. On the globe they are all the same size. Greenland sits near 72° N, where Mercator inflates area about {g}-fold — which is why it looks as big as Africa."
 :::
 
-## Why is the shortest route between two cities curved on a flat map? {#step3 h2=s3t}
+## Why does the shortest route look curved on a map? {#step3 h2=s4t pre=1}
 
 ::: strings
-nav3: 3 Shortest route
+nav3: "Shortest route"
 :::
-
-Step 3 · Shortest route {#s3k .step-kicker i18n=text}
-
-This step asks: what is the shortest path between two points on a sphere, and why does it look curved on a rectangular map? The shortest path is the arc cut by the plane through both points and Earth’s centre, a **great circle**, and its length comes from the haversine formula. If you instead treat degrees on the rectangular map as flat coordinates, you get too big a distance. Pick two cities and compare the two numbers. {#s3e .explain}
 
 ::: html step3-1
-s3stage: Top: the two cities and the great-circle route on the globe (orange); bottom: the rectangular map — the orange curve is the great circle, the grey dashed line is the straight line drawn on the map
-s3canvas: The great-circle route between two cities: the shortest arc on the sphere, a curve on the rectangular map
-s3a: From
-s3b: To
+s4k: "The shortest route"
 :::
 
-Takeaway: the shortest route on a sphere is the great-circle arc; a straight line on a rectangular map is not shortest, especially at high latitude and across large longitude gaps. Holds for a spherical Earth (R = 6371 km), ignoring terrain and air traffic rules; “measuring in degrees” treats every degree as 111.2 km, a crude method. {#s3result .readout i18n=text}
+On a sphere, which path from A to B is shortest? On a plane it is a straight line; on a sphere it is an arc of a **great circle** — a circle whose centre is exactly Earth's centre, like the equator or any full meridian circle. Apart from the equator, parallels are not great circles: their centres sit on the axis, above or below Earth's centre. Put both cities at latitude φ, Δλ of longitude apart. Along the parallel the distance is R·cos φ × Δλ (Δλ in radians); along the great circle it comes from spherical trigonometry (the model uses the haversine formula). The great-circle route first bulges towards the pole and then comes back; on a plate carrée map it looks bent, yet it is the straight one. {#s4e .explain}
+
+::: html step3-2
+c4a: "Globe: two routes"
+c4b: "The same two routes on a plate carrée map"
+s4lgAlong: "along the parallel"
+s4lgGreat: "great-circle route (shortest)"
+s4lgEnds: "the two cities"
+lat4: "Latitude of both cities φ"
+dl4: "Longitude difference Δλ"
+preset4: "≈ Madrid → Beijing (40° N, about 120° apart)"
+:::
+
+What to watch: keep the difference at 120° and drag latitude upwards — the further north, the more the blue great circle beats the orange parallel and the higher it arches. Then fix the latitude and drag the difference to 180°: the great circle goes straight over the North Pole. Only these two routes are compared; real flights also weigh winds, airspace and airports. {#s4hint .hint i18n=text}
+
+Real distances between cities {#dsh .sub tag=h3 i18n=text}
+
+::: html step3-3
+ds0a: "Cities"
+ds0b: "Great-circle distance"
+ds0c: "Straight line on a plate carrée map"
+ds0d: "Too long by"
+ds1a: "London–New York"
+ds1b: "5573 km"
+ds1c: "8305 km"
+ds1d: "49%"
+ds2a: "Beijing–New York"
+ds2b: "10,991 km"
+ds2c: "21,172 km"
+ds2d: "93%"
+ds3a: "Singapore–Sydney"
+ds3b: "6305 km"
+ds3c: "6565 km"
+ds3d: "4%"
+ds4a: "Cape Town–Rio de Janeiro"
+ds4b: "6060 km"
+ds4c: "6958 km"
+ds4d: "15%"
+:::
+
+The third column counts every degree on the map as 111.2 km. The farther from the equator and the bigger the longitude difference, the worse it gets. For Beijing–New York the straight line on this map runs across Eurasia and the Atlantic, while the real shortest route passes near the North Pole. {#dsp .explain}
 
 ::: strings
-s3ro: {a} → {b}: great-circle distance {gc} km; measuring the map as flat degrees gives {flat} km, which is {diff}% off.
-s3same: The start and end are the same city, so the distance is 0.
+s4readout: "Latitude {lat}° N, {dl}° of longitude apart: along the parallel ≈ {along} km, along the great circle ≈ {great} km, saving {saved}%. The great circle bulges as far north as {top}° N."
+s4zero: "Longitude difference 0°: the two points coincide, distance 0."
+s4eq: "On the equator (φ = 0°) the parallel is itself a great circle; the two routes coincide and the saving is 0%."
 :::
 
-## Why does the time get earlier as you go east? {#step4 h2=s4t}
+## Longitude and time: when it is noon in Beijing, what time is it in London and New York? {#step4 h2=s5t pre=1}
 
 ::: strings
-nav4: 4 Longitude & time
+nav4: "Longitude & time"
 :::
-
-Step 4 · Longitude & time {#s4k .step-kicker i18n=text}
-
-This step asks: how are longitude and time related? Earth turns 360° in 24 hours, so every 15° of longitude is 1 hour. **Local solar time** is time with noon when the Sun is overhead: universal time (UTC, the time on the prime meridian) plus longitude ÷ 15. Drag the UTC and watch the day/night boundary slide west across the map; pick a city to read its local solar time. {#s4e .explain}
 
 ::: html step4-1
-s4stage: Rectangular map: the bright half is day (assuming an equinox, Sun over the equator), the dark half is night; the orange vertical line is the meridian at noon; dots are cities
-s4canvas: Day and night on a world map: the boundary moves west with universal time, 15° of longitude per hour
-s4utc: Universal time (UTC)
-s4city: City
+s5k: "Longitude and time"
 :::
 
-Takeaway: each 15° east adds an hour of local solar time, and the day/night boundary moves west as Earth turns. Simplified with an equinox and local solar time; real time zones are set by countries, and daylight saving and the season change the shape of the boundary. {#s4result .readout i18n=text}
+Why can longitude be turned into time? Earth spins west to east, 360° in 24 hours — 15° per hour ([[day-night-rotation#step2|Day and night: one turn is one day]]). The meridian facing the Sun is the **noon meridian**: it is 12:00 there right now, and it moves 15° west every hour. Time counted so that 12:00 is when the Sun is highest is called **local solar time**: local solar time = UT + longitude ÷ 15 (east positive, west negative, in hours). UT, universal time, is the local solar time at 0° longitude. The dark half of the map is night, drawn for an equinox (the Sun over the equator, so day and night are split by two vertical lines). {#s5e .explain}
 
-::: strings
-s4ro: UTC {utc}: noon is at {noon}° longitude; local solar time in {city} ({lon}) is {local}, {dn}.
-s4day: it is daytime there
-s4night: it is night there
+::: html step4-2
+c5: "Plate carrée map: which meridian faces the Sun now?"
+s5lgNoon: "noon meridian"
+s5lgNight: "night (equinox day)"
+s5lgSwept: "longitudes that have had noon this round"
+s5lgCity: "cities (numbers in the table)"
+utc5: "Universal time (local solar time at 0°)"
+play5: "Play one day (24 h)"
+noon5: "Back to noon in Beijing"
+clear5: "Clear trace"
 :::
 
-## Explain latitude and longitude to a friend {#step5 h2=s5t h2part=1}
+::: strings
+pause5: "Pause"
+s5readout: "Universal time {utc}: the noon meridian is at {noon}. {prog}"
+s5prog: "Longitudes that have had noon this round: {deg}°/360° (that is {h} hours of turning)."
+s5progNone: "Press \"Play one day\" to start recording which longitudes have had noon."
+s5row: "{n}. {city} ({lon}): local solar time {time}, {dn}"
+s5hint: "What to watch: press \"Play one day\" — the orange noon line sweeps from right to left and the orange bar on top records which longitudes have already had noon; the cities' clocks all run together, but the gaps between them never change. Beijing is at 116.4° E and London near 0°: 116.4 ÷ 15 ≈ 7.8 hours apart. Everyday \"Beijing time\" is the local solar time of 120° E, fixed by the time zone; Beijing itself sits at 116.4° E, so its local solar time runs about {lag} minutes behind Beijing time."
+:::
+
+## Common questions about latitude and longitude {#step7 h2=s7t}
 
 ::: strings
-nav5: 5 Recap
+nav7: "Q&A"
+:::
+
+Questions {#s7k .step-kicker i18n=text}
+
+Which comes first, latitude or longitude? {#fq1 .sub tag=h3 i18n=text}
+
+Latitude, then longitude, in everyday use and in map software. Alphabetical order is an easy reminder. Some data formats, such as GeoJSON, put longitude first, so check before copying numbers. {#fa1 .explain}
+
+Which way do lines of latitude run? {#fq2 .sub tag=h3 i18n=text}
+
+East–west, across the map. They are parallel to one another and get smaller toward the poles. Lines of longitude run north–south and meet at the poles. The confusing part is that a line of latitude is drawn across, yet the number it carries tells you how far north or south you are. {#fa2 .explain}
+
+Where is the angle of latitude measured? {#fq3 .sub tag=h3 i18n=text}
+
+At the Earth’s centre: one side of the angle points to the equator, the other to your position. You can estimate it at night: in the northern hemisphere the height of the North Star above the horizon is roughly your latitude. {#fa3 .explain}
+
+How do I find the coordinates of a place? {#fq4 .sub tag=h3 i18n=text}
+
+Press and hold a spot in a phone map app, or right-click it in Google Maps on a computer. The coordinates appear with latitude first. {#fa4 .explain}
+
+Why does longitude go to 180° but latitude only to 90°? {#fq5 .sub tag=h3 i18n=text}
+
+From the equator to a pole is a quarter turn, 90°. From the prime meridian to the far side of the Earth is half a turn, 180° either way. 180° E and 180° W are the same line, and the International Date Line roughly follows it. {#fa5 .explain}
+
+## Summary {#step5 h2=s6t pre=1}
+
+::: strings
+nav5: "Summary"
 :::
 
 ::: html step5-1
-s5k: Step 5 · Recap
-s5e: Latitude (angle from the equator) and longitude (angle from the prime meridian) together locate any point on Earth; flattening a sphere always distorts.
-f1t: Locating
-f1b: Parallels run parallel to the equator, meridians meet at the poles; two angles fix a point (step 0).
-f2t: Scale
-f2b: 1° of latitude is about 111 km, 1° of longitude = 111 km × cos latitude (step 1); flattening stretches high latitudes sideways (step 2).
-f3t: Routes and time
-f3b: The shortest route is a great-circle arc (step 3); 15° of longitude is one hour (step 4).
-modelT: Honest model notes
-model1: Earth is a sphere of radius 6371 km; the real Earth is slightly flattened, with an equatorial radius about 21 km larger than the polar one.
-model2: The maps here draw no coastlines and city coordinates are approximate; equirectangular and “orange peel” are just two of many projections.
-model3: Day/night uses an equinox and ignores refraction; time zones and daylight saving are human conventions, different from local solar time.
-nextT: Keep going (on this site)
-l1: Coordinate Plane · step 0: (x, y) locate a point on a plane; on a sphere two angles take over
-l2: Day & Night · step 2: how day and night sweep across the longitudes in one turn
-l3: Earth’s Orbit & the Seasons · step 1: how the Sun’s overhead latitude changes with the seasons
+s6k: "Summary"
 :::
 
-::: strings
-ct0: Singapore
-ct1: London
-ct2: New York
-ct3: Sydney
-ct4: Rio de Janeiro
-ct5: Nairobi
-ct6: Reykjavik
-ct7: Beijing
-ctNone: A point you set
-dirN: N
-dirS: S
-dirE: E
-dirW: W
-dirEq: the equator
-dirPm: the prime meridian
-unitKm: km
-unitDeg: °
-unitH: h
-latFmt: {v}°{dir}
-lonFmt: {v}°{dir}
-mapLbl: Orange ellipses = same-size circles on the sphere (bold = chosen latitude)
+::: html step5-2
+s6fin: "<strong>Latitude</strong> is the angle from the equator and <strong>longitude</strong> the angle from the prime meridian, both seen from Earth's centre; together they pin down one point on the surface (a pole needs only its latitude). Because a parallel has radius R·cos φ, 1° of longitude shrinks with latitude while 1° of latitude stays about 111.2 km; that is also why flattening the globe into a rectangle must stretch high latitudes, and why the shortest route (a great circle) looks bent on a grid map. Earth turns 15° an hour, so every 15° of longitude is one hour of local solar time."
+formula: "1° of longitude ≈ 111.2 × cos φ km\n1° of latitude ≈ 111.2 km\nlocal solar time = UT + longitude ÷ 15"
+boundary: "Honest model notes: Earth is treated as a perfect sphere of radius 6371 km (the real one is slightly flattened; its equatorial radius is about 21 km longer than its polar radius); city coordinates are given to about 0.1°; continent outlines are rough hand drawings for orientation only and never enter a calculation; the day–night map is drawn for an equinox only — on other days the boundary curves; time zones and daylight saving are human rules, not local solar time."
+linksTitle: "Keep going"
+lk1: "Coordinate plane: two numbers locate a point on a plane →"
+lk2: "Trigonometry: why cos is \"the horizontal part\" →"
+lk3: "Day and night: one turn of the Earth is one day →"
+lk4: "Earth's orbit & the seasons: the tilted axis moves the overhead Sun between latitudes →"
 :::

@@ -29,3 +29,8 @@ Unit examples recomputed, all right. Corrected: step 2 asked why enzymes are mos
 
 Owner's decision: one edition per topic. Moved: heating a tube, cooling it to 37 °C and measuring again (step 2; the original only said "usually for good"). As text: how many times faster an enzyme makes a reaction, in step 0 (e^(40/2.579) = 5.4 million; a factor of 10 per 5.9 kJ/mol).
 Not borrowed: the barrier sliders (activation-energy has them), the single enzyme with three substrates (step 0 here), the 20-molecule pictures (step 1 shows occupied enzymes; step 4's readout gives apparent Vmax and Km).
+
+## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
+
+Corrected: at 20 °C the new readout said "Heated to 20 °C at most, then cooled"; a tube kept at or below 37 °C now has its own message, and the button says what it does at any temperature. The page did not say that heat damage grows with time and repetition (the model keeps only the highest temperature), nor that some enzymes refold (ribonuclease A) or tolerate heat (Taq polymerase); it does now.
+Recomputed and unchanged: 5.9 kJ/mol per factor of 10 and 5.4 million for 40 kJ/mol at 37 °C, optimum 46 °C, 3.5% left after 60 °C, 16.67 nkat, 2.4 U/mL, 12 U/mg.

@@ -2,17 +2,25 @@
   "slug": "sound-waves",
   "kind": "lesson",
   "title": {
-    "zh": "声音是波 · 看见自己的声音",
-    "en": "Sound Is a Wave · Seeing Your Own Voice"
+    "zh": "声波是什么？声音的频率、波长、声速、响度和音色",
+    "en": "What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness"
   },
   "desc": {
-    "zh": "声音是空气一疏一密的传播：音调管波形的疏密，响度管振幅，音色管波形的形状；速度、波长、频率用 v = fλ 连在一起。本页不播放声音，只画波。",
-    "en": "Sound is a pattern of squeezing and loosening carried through air: frequency sets how close the pattern is, amplitude the loudness, and the wave’s shape the timbre; v = fλ ties speed, wavelength and frequency together. This page plays no sound, it only draws the waves."
+    "zh": "声波是一疏一密向外传播的图样，空气本身不跟着走。动手看频率、波长、声速和 v = fλ，算 440 Hz 的波长，附常见频率波长表、分贝、音色、拍和回声测距。",
+    "en": "A sound wave is a travelling pattern of squeezes and stretches; the air itself stays put. See frequency, wavelength, speed, loudness, timbre and beats, with v = fλ worked out."
   },
   "tags": [
     {
-      "zh": "物理与电路",
-      "en": "Physics & Circuits"
+      "zh": "声波",
+      "en": "Sound Waves"
+    },
+    {
+      "zh": "波",
+      "en": "Waves"
+    },
+    {
+      "zh": "物理",
+      "en": "Physics"
     }
   ],
   "category": "physics",
@@ -23,37 +31,6 @@
   "created": "2026-10-30",
   "order": 2410,
   "layout": "lesson",
-  "enCjk": [
-    "foot"
-  ],
-  "legacyLayout": {
-    "_note": "Whitespace and markup of the hand-written lesson this page was converted from, so the conversion could be checked byte for byte (specs/site-template.md §3c).",
-    "section": {
-      "open": "<section class=\"step\" id=\"{id}\" data-step=\"{n}\"><div class=\"step-inner\">",
-      "close": "</div></section>"
-    },
-    "indent": "",
-    "leads": {
-      "step0-2": "\n",
-      "step1-2": "\n",
-      "step2-2": "\n",
-      "step3-2": "\n",
-      "step4-2": "\n",
-      "step5-2": "\n"
-    },
-    "mainGaps": [
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n"
-    ],
-    "stepNav": {
-      "item": "<a href=\"#{id}\" data-i18n=\"{key}\"></a>",
-      "end": ""
-    }
-  },
-  "version": "20261223b"
+  "version": "20261223u",
+  "titleKey": "docTitle"
 }

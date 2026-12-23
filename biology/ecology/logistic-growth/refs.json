@@ -91,7 +91,7 @@
    "from": "compound-interest",
    "links": [
     {
-     "from": "step5",
+     "from": "step6",
      "to": "step0"
     }
    ]

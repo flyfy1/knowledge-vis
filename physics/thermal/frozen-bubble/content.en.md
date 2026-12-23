@@ -132,7 +132,7 @@ stopAlt: "Left: a bubble with its frozen part shaded and an orange line at the f
 stopAir: Air temperature
 stopCold: A · Cold air, −18°C
 stopWarm: B · Warm air, +25°C
-stopNote: "A sketch, not a prediction: film temperature moves from the base value towards the air value by an exponential rule. Its length is chosen so that B stops at the same height as in the comparison above. A real front also depends on film thickness, heat flow through the ice and air currents."
+stopNote: "A sketch, not a prediction: film temperature goes from the base value at the bottom to the air value at the top along a smooth curve. Its shape is chosen so that B stops at the same height as in the comparison above. A real front also depends on film thickness, heat flow through the ice and air currents."
 :::
 
 ::: strings

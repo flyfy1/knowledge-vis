@@ -3372,7 +3372,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 黑洞到底是什么：霍金辐射与本页的边界 / What a black hole is: Hawking radiation and the limits | ../earth/astronomy/what-is-a-black-hole/#ch10 | what-is-a-black-hole |
 | 地转偏向力与地转风：风为什么绕着低压转 / The Coriolis force and geostrophic wind: why wind circles a low | ../earth/climate/how-weather-is-forecast/#ch1 | how-weather-is-forecast |
 | 宇宙膨胀 · 哈勃定律 / Cosmic expansion · Hubble’s law | ../earth/astronomy/cosmology-expansion/#step1 | cosmology-expansion#step1 |
-| 开普勒轨道 · 椭圆、速度与凌日 / Kepler orbits · ellipses, speed and transits | ../earth/astronomy/kepler-orbits/ | kepler-orbits |
+| 开普勒轨道 · 椭圆、速度与凌日 / Kepler orbits · ellipses, speed and transits | ../earth/astronomy/kepler-orbits/#step0 | kepler-orbits#step0 |
 | 热成风、斜压不稳定与锋面：温带气旋怎样长出来 / Thermal wind, baroclinic instability and fronts: how mid-latitude cyclones grow | ../earth/climate/how-weather-is-forecast/#ch2 | how-weather-is-forecast |
 | 数值天气预报：把大气切成格子往前算 / Numerical weather prediction: stepping a gridded atmosphere forward | ../earth/climate/how-weather-is-forecast/#ch3 | how-weather-is-forecast |
 | 资料同化：把观测揉进模型得到“现在” / Data assimilation: blending observations into the model to find 'now' | ../earth/climate/how-weather-is-forecast/#ch4 | how-weather-is-forecast |
@@ -5489,7 +5489,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 复数与旋转 / Complex rotation | `math/algebra/complex-numbers/#step4` |
 
-### 驻波 · 原地起伏的波 / Standing Waves · The Wave That Stays in Place
+### 驻波：形成、波节与波腹、公式和常见例子 / Standing Waves: Nodes, Antinodes, Equations and Examples
 
 `physics/waves/standing-wave/` · lesson
 
@@ -5966,7 +5966,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 浮力与阿基米德原理 / Buoyancy & Archimedes' principle | `physics/matter/buoyancy-archimedes/#step1` |
 
-### 燃烧三要素 / The Fire Triangle
+### 燃烧三要素（火三角）：可燃物、氧气、温度与灭火原理 / The Fire Triangle: Fuel, Oxygen, Heat, and How to Break It
 
 `chemistry/reactions/combustion-triangle/` · lesson
 
@@ -6094,7 +6094,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 气体动理论 / Kinetic theory of gases | `physics/thermal/kinetic-theory/#step0` |
 
-### 经纬网 / Latitude & Longitude
+### 经度和纬度：怎么读、怎么写，一度有多少千米 / Latitude and Longitude: How to Read and Write Coordinates
 
 `earth/geo/latitude-longitude/` · lesson
 
@@ -6182,7 +6182,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 压强 / Pressure | `physics/matter/pressure/#step0` |
 
-### 地球公转与四季 / Earth’s Orbit & the Seasons
+### 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
 
 `earth/astronomy/seasons-orbit/` · lesson
 
@@ -6439,7 +6439,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 三视图 · 三张影子拼回立体 / Three Views · Three Shadows Rebuild a Solid | `math/geometry/three-views/#step3` |
 
-### 水的循环 · 一滴水的旅行 / The Water Cycle · One Drop’s Journey
+### 水循环：蒸发、凝结、降水、径流的过程和顺序 / The Water Cycle: Steps in Order, From Evaporation to Runoff
 
 `earth/climate/water-cycle/` · lesson
 
@@ -6607,7 +6607,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 假设检验与 p 值 / Hypothesis testing & p-values | `probability/inference/hypothesis-testing/#step0` |
 
-### 马尔可夫链 · 下一步只看现在 / Markov Chains · The Next Step Depends Only on Now
+### 马尔可夫链：转移矩阵、稳态分布和例子 / Markov Chains Explained: Transition Matrix, Steady State, Examples
 
 `probability/stochastic/markov-chains/` · lesson
 
@@ -6719,7 +6719,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | RSA 公钥加密 / RSA Public-Key Encryption | `computing/systems/rsa-encryption/#step3` |
 
-### 地震波探地心 · 地核是被波“照”出来的 / Seismic Waves · The Core Was “Lit Up” by Waves
+### 地震波：P 波、S 波、面波（L 波）和地核影区 / Seismic Waves: P, S and L Waves, and What They Reveal
 
 `earth/geo/seismic-waves/` · lesson
 
@@ -6759,7 +6759,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 立体几何 / Solid Geometry | `math/geometry/solid-geometry/#step2` |
 
-### 声音是波 · 看见自己的声音 / Sound Is a Wave · Seeing Your Own Voice
+### 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
 
 `physics/waves/sound-waves/` · lesson
 

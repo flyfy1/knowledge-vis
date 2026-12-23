@@ -347,5 +347,5 @@ window.ESSAY_COPY.zh = {
   "site.rel.3": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/entropy/\">熵 · 惊讶的平均值</a>",
   "site.rel.5": "<a href=\"../../../computing/ml/how-a-chatbot-writes/\">聊天 AI 是怎么“写”出一句话的</a>",
-  "site.rel.6": "<a href=\"../../../variants/claude-code/markov-chains/\">马尔可夫链 · 下一步只看现在</a>"
+  "site.rel.6": "<a href=\"../../../probability/stochastic/markov-chains/\">马尔可夫链：转移矩阵、稳态分布和例子</a>"
 };

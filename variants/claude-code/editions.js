@@ -166,11 +166,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "standing-wave",
-  "original": "standing-wave",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "negative-numbers",
   "original": "negative-numbers",
   "model": "claude-opus-5-5"
@@ -416,11 +411,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "combustion-triangle",
-  "original": "combustion-triangle",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "conic-sections",
   "original": "conic-sections",
   "model": "claude-opus-5-5"
@@ -486,11 +476,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "latitude-longitude",
-  "original": "latitude-longitude",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "magnetic-force",
   "original": "magnetic-force",
   "model": "claude-opus-5-5"
@@ -531,11 +516,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "seasons-orbit",
-  "original": "seasons-orbit",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "titration-curves",
   "original": "titration-curves",
   "model": "claude-opus-5-5"
@@ -573,11 +553,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "circle-intro",
   "original": "circle-intro",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "clock-angles",
-  "original": "clock-angles",
   "model": "claude-opus-5-5"
  },
  {
@@ -686,11 +661,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "water-cycle",
-  "original": "water-cycle",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "wavelets",
   "original": "wavelets",
   "model": "claude-opus-5-5"
@@ -731,11 +701,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "compound-interest",
-  "original": "compound-interest",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "counting-permutations",
   "original": "counting-permutations",
   "model": "claude-opus-5-5"
@@ -768,11 +733,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "hypothesis-testing",
   "original": "hypothesis-testing",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "markov-chains",
-  "original": "markov-chains",
   "model": "claude-opus-5-5"
  },
  {
@@ -836,11 +796,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "seismic-waves",
-  "original": "seismic-waves",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "sequences-series",
   "original": "sequences-series",
   "model": "claude-opus-5-5"
@@ -853,11 +808,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "shortest-path",
   "original": "shortest-path",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "sound-waves",
-  "original": "sound-waves",
   "model": "claude-opus-5-5"
  },
  {
@@ -889,5 +839,5 @@ window.CLAUDE_EDITIONS = [
   "slug": "fees-compounding",
   "original": "fees-compounding",
   "model": "claude-opus-5-5"
- },
+ }
 ];

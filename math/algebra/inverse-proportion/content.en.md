@@ -116,7 +116,7 @@ brK: "Constant k (may be negative)"
 :::
 
 ::: strings
-brRo: "k = {k}, x = {x}: y = {k} ÷ {d} = {y}, in quadrant {q}. The shaded area is {a}, the size of k without its sign."
+brRo: "k = {k}, x = {x}: y = {k} ÷ {d} {eq} {y}, in quadrant {q}. The shaded area is {a}, the size of k without its sign."
 brOff: "(The point is off the picture; the shading is cut at the edge.)"
 brX0: "x = 0: {k} ÷ 0 has no value, so there is no point here. The two branches never join."
 brZero: "k = 0: y is 0 whatever x is. Nothing falls as x grows, so this is not an inverse proportion."

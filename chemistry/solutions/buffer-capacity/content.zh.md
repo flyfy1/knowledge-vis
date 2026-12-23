@@ -163,13 +163,13 @@ pb2: "磷酸二氢根 / 磷酸氢根"
 pb3: "铵根 / 氨"
 :::
 
-例如用磷酸盐配 pH 7.40 的缓冲液：比值 = 10^(7.40 − 7.21) ≈ **1.5**，即 HPO₄²⁻ 约为 H₂PO₄⁻ 的 1.5 倍。这是理想稀溶液的结果；实际的磷酸盐缓冲液含盐较多，有效 pKa 更低，约 6.8，所以配好后要用 pH 计校准。 {#s5p .explain}
+例如用磷酸盐配 pH 7.40 的缓冲液：比值 = 10^(7.40 − 7.21) ≈ **1.5**，即 HPO₄²⁻ 约为 H₂PO₄⁻ 的 1.5 倍。这是理想稀溶液的结果。溶液里的离子会压低有效 pKa：极稀时是 7.20，磷酸盐总浓度为 0.1 mol/L 时约为 6.8（<a class="xlink" href="https://www.chem.fsu.edu/chemlab/Mastering/PhosphateBuffers.htm" rel="noopener">佛罗里达州立大学的数据表</a>，由 Green 1933 年的测量算出）。按 6.8 算，同样的 pH 需要约 4 倍的比值。所以要按浓度选 pKa，配好后再用 pH 计校准。 {#s5p .explain}
 
 血液的 pH 为什么是 7.4？ {#s5h3 .sub tag=h3 i18n=text}
 
 ::: html step5-3
 ex4: "血液靠溶解的 CO₂（碳酸）和碳酸氢根 HCO₃⁻ 缓冲，在体温下表观 pKa 约 6.1。"
-ex5: "正常动脉血里两者约为 1.2 和 24 mmol/L，比值是 20。"
+ex5: "正常动脉血浆里，溶解的 CO₂ 约为 1.2 mmol/L，HCO₃⁻ 约为 24 mmol/L（参考范围约 22–28），比值是 20。<a class=\"xlink\" href=\"https://acutecaretesting.org/en/articles/parameters-that-reflect-the-carbon-dioxide-content-of-blood\" rel=\"noopener\">来源：Higgins，2008</a>。"
 ex6: "pH = 6.1 + log 20 ≈ <b>7.40</b>。比值离 1 很远，它却很有效，因为肺会呼出多余的 CO₂，肾会调节 HCO₃⁻；本页的烧杯没有这种补给。"
 :::
 

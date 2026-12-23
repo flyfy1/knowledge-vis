@@ -1,3 +1,9 @@
-<div class="stage"><canvas class="cv" id="cv3" data-ratio="0.7" data-wide="0.45" role="img" data-i18n-aria="s3cv"></canvas></div>
-<div class="ctl"><label for="r3" data-i18n="lblStayRain"></label><input type="range" id="r3" data-step="3" min="0" max="90" step="1" value="40"><output id="r3v">40</output></div>
-<p class="readout" id="ro3" aria-live="polite"></p>
+<div class="stage"><canvas id="c2" height="300" role="img" data-i18n-aria="c2title"></canvas></div>
+<p class="legend"><span class="lg"><span class="sw sw-pink"></span><span data-i18n="s2lgOut"></span></span><span class="lg"><span class="sw sw-green"></span><span data-i18n="s2lgIn"></span></span></p>
+<div class="controls">
+  <label><span data-i18n="a2"></span><output id="a2v"></output><input id="a2" data-step="3" type="range" min="0" max="100" step="0.1" value="60"></label>
+  <label><span data-i18n="b2"></span><output id="b2v"></output><input id="b2" data-step="3" type="range" min="0" max="100" step="0.1" value="20"></label>
+  <label><span data-i18n="c2l"></span><output id="c2v"></output></label>
+</div>
+<div class="btn-row"><button class="btn primary" id="stepBtn2" type="button" data-step="3" data-i18n="step2b"></button><button class="btn" id="solve2" type="button" data-step="3" data-i18n="solve2"></button></div>
+<p class="readout" id="r2" aria-live="polite"></p>

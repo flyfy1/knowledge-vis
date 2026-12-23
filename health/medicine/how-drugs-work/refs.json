@@ -15,7 +15,7 @@
   {
    "from": "hero.note",
    "to": "enzymes",
-   "anchor": "step1"
+   "anchor": "step0"
   },
   {
    "from": "hero.note",
@@ -30,7 +30,7 @@
   {
    "from": "ch1.p2",
    "to": "enzymes",
-   "anchor": "step1"
+   "anchor": "step0"
   },
   {
    "from": "ch1.p2",
