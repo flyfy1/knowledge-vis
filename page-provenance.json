@@ -5014,8 +5014,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-causes-tides-20261223",
       "kind": "original",
-      "sourceRevision": "329170ff91d7d9b299a4e660d44022c26843910f",
-      "previousSourceRevision": "642e5392bccea91ed589f7fdd433255067c39c38",
+      "sourceRevision": "994212df1d755dca419970ad2cf67548d7c1d30d",
+      "previousSourceRevision": "329170ff91d7d9b299a4e660d44022c26843910f",
       "scope": {
         "zh": "整篇长文从零编写：潮汐是什么力引起的？不是拉力，是拉力的差；背着月亮的那一面，为什么也涨潮？；为什么一天有两次涨潮，每天还晚五十分钟？；大潮和小潮有什么区别？；海里真的有两个水包吗？；为什么有的地方一天只涨一次潮？；为什么芬迪湾潮差那么大，钱塘江会有涌潮？；潮汐表是怎么算出来的？；月亮正在远离地球吗，一天会变长吗？；前沿：潮汐能，还有哪些没弄清楚？；去海边之前，怎么读潮汐表？",
         "en": "Whole essay written from scratch: What force causes tides? Not the pull, but the difference in pull; Why is there a high tide on the side facing away from the Moon?; Why are there two high tides a day, and why 50 minutes later each day?; Spring tide vs neap tide: what is the difference?; Are there really two tidal bulges in the ocean?; Why do some places have only one high tide a day?; Why are the Bay of Fundy tides so high, and what makes a tidal bore?; How do tide tables work?; Is the Moon moving away, and are days getting longer?; Tidal energy and open questions: what is still being worked out?; How do you read a tide table before going to the beach?"
@@ -5164,7 +5164,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-calendars-keep-time-20261223",
       "kind": "original",
-      "sourceRevision": "eb7975967e590d1f3e53f6a0052f228bbce4ca56",
+      "sourceRevision": "994212df1d755dca419970ad2cf67548d7c1d30d",
       "previousSourceRevision": "eb7975967e590d1f3e53f6a0052f228bbce4ca56",
       "scope": {
         "zh": "整篇长文从零编写：为什么要有闰年？因为一年多出不到四分之一天；为什么 12 个月凑不成一年？；九月为什么叫 September？月份名字的来历；1582 年消失的十天是怎么回事？；伊斯兰历为什么每年提前十一天左右？；希伯来历怎样让逾越节总在春天？；农历的初一是怎么定的？大月小月谁说了算；二十四节气是怎么来的？它是太阳的刻度；为什么有闰月？闰几月是怎么定的；还有什么没定下来？闰秒、远日期和统一的伊斯兰历；农历生日怎么算？换算器和用法",
