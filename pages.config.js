@@ -805,8 +805,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "频率响应与滤波 · 按频率挑食的盒子", en: "Frequency Response & Filters · A Box That Eats by Frequency" },
     desc: { zh: "频率响应说明系统对每个频率的正弦波放大多少、推迟多少。本页教你读波特图、找截止频率，用算例设计滤波器，并在图上亲手验证。", en: "Frequency response is how much a system scales and delays each frequency. Read a Bode plot, find the cutoff, work through RC examples and design a filter." },
     tags: [{ zh: "频率响应", en: "Frequency Response" }, { zh: "滤波器", en: "Filters" }, { zh: "波特图", en: "Bode Plot" }],
-    category: "signal", subtopic: "systems", stage: "university", status: "live", path: "signal/systems/frequency-response/", created: "2026-10-16",
-    editions: { "claude-code": "variants/claude-code/frequency-response/" }
+    category: "signal", subtopic: "systems", stage: "university", status: "live", path: "signal/systems/frequency-response/", created: "2026-10-16"
   },
   {
     slug: "modulation",
