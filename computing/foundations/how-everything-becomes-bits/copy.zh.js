@@ -24,7 +24,7 @@ window.ESSAY_COPY.zh = {
   "hero.kicker": "计算与智能 · 计算的基本原理 · 第 1 层 / 共 8 层",
   "hero.sub": "一张照片、一句“你好”、一首歌和数字 42，在机器里都是一串 0 和 1。<br>同一种东西怎么装得下这么不同的内容，机器又怎么知道哪串是什么？",
   "hero.lead": "打开手机相册，一张照片几兆字节；发一条微信，“你好”两个字走过半个地球；耳机里的歌每秒钟要送进将近十万个数。这些东西看起来毫无共同之处，可在存储芯片和网线里，它们都只是一长串开和关、高和低、有和无。<strong>这篇文章只问一件事：一串 0 和 1 是怎么装下数、字、图和声音的，读的人又凭什么知道该怎么读？</strong>第 1 章讲一个比特到底是什么。第 2、3 章讲数：二进制、十六进制，负数和小数。第 4、5 章讲字：从 ASCII 到各国各编各的码，乱码是怎么来的，再到 Unicode 和 UTF-8。第 6 章讲图，第 7 章讲声音。第 8 章把前面的都翻过来看：同一串位，换一种读法就是另一样东西。第 9 章说真的机器比这里的模型多做了什么，第 10 章是前沿，第 11 章是两件能马上用上的事：看懂乱码，估算文件大小。",
-  "hero.note": "这是“计算的基本原理”八篇里的第一篇，最底下一层：它不讲电路怎么做（那是下一篇《晶体管是怎么变成逻辑门的》），只讲“把东西写成位”这件事本身。读之前不需要任何计算机知识，会乘法和乘方就够了。有几件事别的页面讲得更深，这里只用三两句带过并给出链接：一条消息“值”多少位，在<a href=\"../../../variants/claude-code/entropy/\">熵 · 惊讶的平均值</a>；二进制计数和补码，在<a href=\"../../systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>；浮点数的位怎么排，在<a href=\"../../systems/how-a-cpu-does-math/\">CPU 是怎么算小数的，又怎么一次算一排</a>；采样为什么会看错，在<a href=\"../../../variants/claude-code/sampling/\">采样与混叠 · 偷看得太懒，就会看错</a>；压缩和纠错，在<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>。这篇文章是 AI 写的。每个模型都是真东西的缩小版，但它们做的是精确的事：每一个字节都由页面上的代码算出来，文字编码直接用浏览器自带的编码表。每章最后一段写明模型省掉了什么。",
+  "hero.note": "这是“计算的基本原理”八篇里的第一篇，最底下一层：它不讲电路怎么做（那是下一篇《晶体管是怎么变成逻辑门的》），只讲“把东西写成位”这件事本身。读之前不需要任何计算机知识，会乘法和乘方就够了。有几件事别的页面讲得更深，这里只用三两句带过并给出链接：一条消息“值”多少位，在<a href=\"../../../variants/claude-code/entropy/\">熵 · 惊讶的平均值</a>；二进制计数和补码，在<a href=\"../../systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>；浮点数的位怎么排，在<a href=\"../../systems/how-a-cpu-does-math/\">CPU 是怎么算小数的，又怎么一次算一排</a>；采样为什么会看错，在<a href=\"../../../signal/sampling/sampling/\">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>；压缩和纠错，在<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>。这篇文章是 AI 写的。每个模型都是真东西的缩小版，但它们做的是精确的事：每一个字节都由页面上的代码算出来，文字编码直接用浏览器自带的编码表。每章最后一段写明模型省掉了什么。",
   "ch1.title": "一个比特是一次二选一",
   "toc.ch1": "一个比特是一次二选一",
   "ch1.law": "一个比特就是一次“是”或“否”。一个位能分出 2 种情况，每多一位，能分出的情况翻一倍：n 位能分出 2ⁿ 种。要从 k 种东西里指出一种，至少需要 n 位，n 是让 2ⁿ 不小于 k 的最小整数。",
@@ -358,10 +358,10 @@ window.ESSAY_COPY.zh = {
   "site.crumb.sub": "计算基础",
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../from-truth-tables-to-an-alu/\">从一张真值表到一台运算器</a>",
+  "site.bl.2": "<a href=\"../../../signal/sampling/sampling/\">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>：<a href=\"../../../signal/sampling/sampling/#step8\">该课第 8 步</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/entropy/\">熵 · 惊讶的平均值</a>",
   "site.rel.2": "<a href=\"../../systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/sampling/\">采样与混叠 · 偷看得太懒，就会看错</a>",
-  "site.rel.4": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>",
-  "site.rel.5": "<a href=\"../../systems/how-a-cpu-does-math/\">CPU 是怎么算小数的，又怎么一次算一排</a>"
+  "site.rel.3": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>",
+  "site.rel.4": "<a href=\"../../systems/how-a-cpu-does-math/\">CPU 是怎么算小数的，又怎么一次算一排</a>"
 };

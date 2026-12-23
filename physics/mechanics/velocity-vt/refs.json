@@ -3,6 +3,11 @@
  "page": "velocity-vt",
  "refs": [
   {
+   "from": "x2p1",
+   "to": "why-3d-prints-fail",
+   "anchor": "ch7"
+  },
+  {
    "from": "s4e",
    "to": "integral",
    "anchor": "step2"
@@ -25,6 +30,15 @@
     {
      "from": null,
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "why-3d-prints-fail",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step6"
     }
    ]
   },

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>神经动作电位 · 一次脉冲如何跑过神经元</title>
+  <meta name="description" content="用膜电位、阈值、离子通道和不应期理解神经动作电位。">
+  <link rel="stylesheet" href="style.css">
+  <script src="sim-core.js" defer></script>
+  <script src="i18n.js?v=20261223md" defer></script>
+  <script src="app.js?v=20261223md" defer></script>
+  <link rel="stylesheet" href="../../../edition-compare.css">
+{{siteNavCss}}
+</head>
+<body>
+  <header class="site-head">
+    <div class="head-main">
+      <p class="backline"><a href="../../../" data-i18n="back">{{zh:back}}</a></p>
+      {{prose:page}}
+      <h1 data-i18n="title">{{zh:title}}</h1>
+      {{prose:page-2}}
+    </div>
+    <div class="lang-toggle" id="langToggle"><button type="button" data-lang="zh">中</button><button type="button" data-lang="en">EN</button></div>
+  </header>
+<p class="edition-compare"><a href="../../../variants/claude-code/action-potential/"><span class="ec-zh" lang="zh-CN">对照 Claude Code 版 →</span><span class="ec-en" lang="en">Compare with the Claude Code edition →</span></a></p>
+
+  <nav class="step-nav" id="stepNav" aria-label="lesson steps">
+    <a class="nav-step active" href="#step0" data-i18n="nav0">{{zh:nav0}}</a>
+    <a class="nav-step" href="#step1" data-i18n="nav1">{{zh:nav1}}</a>
+    <a class="nav-step" href="#step2" data-i18n="nav2">{{zh:nav2}}</a>
+    <a class="nav-step" href="#step3" data-i18n="nav3">{{zh:nav3}}</a>
+  </nav>
+
+  <main>
+    <section class="step" id="step0" data-step="0">
+      <div class="step-inner">
+        {{prose:step0}}
+        <h2 data-i18n="s0title">{{zh:s0title}}</h2>
+        {{prose:step0-2}}
+        <div class="panel controls">
+          <label><span data-i18n="stimulusLab">{{zh:stimulusLab}}</span><output id="stimulusOut">0.70</output><input id="stimulus" type="range" min="0" max="1" step="0.01" value="0.70"></label>
+          <label><span data-i18n="thresholdLab">{{zh:thresholdLab}}</span><output id="thresholdOut">0.55</output><input id="threshold" type="range" min="0.35" max="0.85" step="0.01" value="0.55"></label>
+          <label><span data-i18n="windowLab">{{zh:windowLab}}</span><output id="windowOut">12 ms</output><input id="window" type="range" min="8" max="20" step="1" value="12"></label>
+        </div>
+        <div class="stage"><canvas id="membraneCanvas" height="320" aria-label="membrane voltage waveform"></canvas></div>
+        <div class="readout-grid">
+          <p class="readout"><span data-i18n="peakLabel">{{zh:peakLabel}}</span><strong id="peakVoltage">—</strong></p>
+          <p class="readout"><span data-i18n="stateLabel">{{zh:stateLabel}}</span><strong id="spikeState">—</strong></p>
+          <p class="readout"><span data-i18n="latencyLabel">{{zh:latencyLabel}}</span><strong id="latency">—</strong></p>
+        </div>
+        <p class="formula">V<sub>m</sub> ≥ V<sub>threshold</sub> → Na⁺ influx → spike</p>
+        <p class="hint" data-i18n-html="s0hint"><strong>因果链：</strong>刺激使膜去极化 → 超过阈值 → Na⁺ 内流的正反馈把电压推到约 +30 mV。</p>
+        <a class="next-link" href="#step1" data-i18n="next1">{{zh:next1}}</a>
+      </div>
+    </section>
+
+    <section class="step" id="step1" data-step="1">
+      <div class="step-inner">
+        {{prose:step1}}
+        <h2 data-i18n="s1title">{{zh:s1title}}</h2>
+        {{prose:step1-2}}
+        <div class="panel controls compact">
+          <label><span data-i18n="timeLab">{{zh:timeLab}}</span><output id="phaseTimeOut">2.2 ms</output><input id="phaseTime" type="range" min="0" max="8" step="0.1" value="2.2"></label>
+          <label><span data-i18n="leakLab">{{zh:leakLab}}</span><output id="leakOut">0.10</output><input id="leak" type="range" min="0" max="0.4" step="0.01" value="0.10"></label>
+        </div>
+        <div class="stage"><canvas id="phaseCanvas" height="300" aria-label="action potential phases chart"></canvas></div>
+        <div class="channel-grid">
+          <article class="channel-card na"><span class="channel-icon">Na⁺</span><div><b data-i18n="naTitle">{{zh:naTitle}}</b>{{prose:step1-3:joined}}</div><strong id="naState">—</strong></article>
+          <article class="channel-card k"><span class="channel-icon">K⁺</span><div><b data-i18n="kTitle">{{zh:kTitle}}</b>{{prose:step1-4:joined}}</div><strong id="kState">—</strong></article>
+          <article class="channel-card leak"><span class="channel-icon">Cl⁻</span><div><b data-i18n="leakTitle">{{zh:leakTitle}}</b>{{prose:step1-5:joined}}</div><strong id="leakState">—</strong></article>
+        </div>
+        <p class="readout" id="phaseReadout" aria-live="polite"></p>
+        <a class="next-link" href="#step2" data-i18n="next2">{{zh:next2}}</a>
+      </div>
+    </section>
+
+    <section class="step" id="step2" data-step="2">
+      <div class="step-inner">
+        {{prose:step2}}
+        <h2 data-i18n="s2title">{{zh:s2title}}</h2>
+        {{prose:step2-2}}
+        <div class="panel controls">
+          <label><span data-i18n="freqLab">{{zh:freqLab}}</span><output id="frequencyOut">40 Hz</output><input id="frequency" type="range" min="1" max="160" step="1" value="40"></label>
+          <label><span data-i18n="refractoryLab">{{zh:refractoryLab}}</span><output id="refractoryOut">3.0 ms</output><input id="refractory" type="range" min="1" max="12" step="0.5" value="3"></label>
+        </div>
+        <div class="stage"><canvas id="trainCanvas" height="280" aria-label="spike train and refractory period chart"></canvas></div>
+        <div class="readout-grid">
+          <p class="readout"><span data-i18n="inputLabel">{{zh:inputLabel}}</span><strong id="inputPulses">—</strong></p>
+          <p class="readout"><span data-i18n="outputLabel">{{zh:outputLabel}}</span><strong id="outputPulses">—</strong></p>
+          <p class="readout"><span data-i18n="maxRateLabel">{{zh:maxRateLabel}}</span><strong id="maxRate">—</strong></p>
+        </div>
+        {{prose:step2-3}}
+        <a class="next-link" href="#step3" data-i18n="next3">{{zh:next3}}</a>
+      </div>
+    </section>
+
+    <section class="step" id="step3" data-step="3">
+      <div class="step-inner">
+        {{prose:step3}}
+        <h2 data-i18n="s3title">{{zh:s3title}}</h2>
+        {{prose:step3-2}}
+        <div class="quiz" id="quiz">
+          {{prose:step3-3}}
+          <div class="quiz-options">
+            <button type="button" data-answer="wrong" data-i18n="qA">{{zh:qA}}</button>
+            <button type="button" data-answer="correct" data-i18n="qB">{{zh:qB}}</button>
+            <button type="button" data-answer="wrong" data-i18n="qC">{{zh:qC}}</button>
+          </div>
+          <p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p>
+        </div>
+        <div class="finish"><strong data-i18n="finishTitle">{{zh:finishTitle}}</strong><span data-i18n="finishBody">{{zh:finishBody}}</span></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-foot" data-i18n="foot">{{zh:foot}}</footer>
+{{siteNavJs}}
+</body>
+</html>

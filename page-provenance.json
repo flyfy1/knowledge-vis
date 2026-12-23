@@ -309,7 +309,8 @@
       "retainedContributions": "Original lesson, samplers and authors retained; original tool identity is not reclassified",
       "path": "probability/stochastic/monte-carlo/index.html",
       "previousSourceRevision": "dfe9f1e3a5c8d5868012f58487b52c12f02d004b",
-      "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
+      "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md",
+      "originalAuthorship": "one sentence that links to why-projects-run-late added by a Claude Code registrar session on 2026-12-23 (commit 731d53cee)"
     },
     "bayes-updating": {
       "developer": "Codex",
@@ -379,7 +380,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-step-response-20261108",
       "kind": "original",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "0836bf565f0c032a1b68cdf077decba81cccaeb4",
       "scope": {
         "zh": "整课从零编写：阶跃响应、阻尼比、超调、调节时间、s 平面极点与设计挑战",
         "en": "Whole lesson written from scratch: step response, damping ratio, overshoot, settling time, s-plane poles and a design challenge"
@@ -387,13 +388,13 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); independently reviewed 2026-11-09 by a separate Claude Code session (same model), see specs/reviews/claude-pages-review-20261109.md; cross-model review pending",
       "path": "engineering/control/step-response/index.html",
       "originalSourceRevision": "7bda08bd982cbf2e40ac93be0d5507d39830af68",
-      "previousSourceRevision": "3b05effd3eeeb5aad07d522ab407772daa6e57fc"
+      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b"
     },
     "signal-detection": {
       "developer": "Claude Code",
       "edition": "claude-code-signal-detection-20261108",
       "kind": "original",
-      "sourceRevision": "1c4a523cec3422c61d0e7e65ea6f4356befe78e9",
+      "sourceRevision": "5aeb2fe75e4a20d19104aac0a977b250b4d22f43",
       "scope": {
         "zh": "整课从零编写：证据分布、判断标准、敏感度 d'、ROC 曲线与代价最优",
         "en": "Whole lesson written from scratch: evidence distributions, criterion, sensitivity d', ROC curve and cost-optimal criterion"
@@ -401,7 +402,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); independently reviewed 2026-11-09 by a separate Claude Code session (same model), see specs/reviews/claude-pages-review-20261109.md; cross-model review pending",
       "path": "psychology/cognition/signal-detection/index.html",
       "originalSourceRevision": "f04007b5c827cbb15cf7fd6f16bff0e0e747902e",
-      "previousSourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0"
+      "previousSourceRevision": "1c4a523cec3422c61d0e7e65ea6f4356befe78e9"
     },
     "veil-of-ignorance": {
       "developer": "Claude Code",
@@ -2191,8 +2192,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-numbers-lie-20261111",
       "kind": "original",
-      "sourceRevision": "1c4a523cec3422c61d0e7e65ea6f4356befe78e9",
-      "previousSourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0",
+      "sourceRevision": "6b981988f33e3d77365e9677fd61e112d34d19f0",
+      "previousSourceRevision": "731d53ceeea461614611faf37b48357710209eb5",
       "scope": {
         "zh": "整篇长文从零编写：辛普森悖论、平均数与中位数、幸存者偏差、均值回归、基础比率、多重比较、相对风险与古德哈特定律",
         "en": "Whole essay written from scratch: Simpson’s paradox, mean versus median, survivorship bias, regression to the mean, base rates, multiple comparisons, relative risk and Goodhart’s law"
@@ -2767,14 +2768,14 @@
       "developer": "Claude Code",
       "edition": "claude-code-bayes-diagnostics-20261117",
       "kind": "original",
-      "sourceRevision": "d999547106b14e69fd0b2d1847661837d80ff7dc",
+      "sourceRevision": "255e939b32ed3782c4296280a727d4ef0d46a044",
       "scope": {
         "zh": "整课由 claude-opus-5-5 从零编写（2026-11-09 写在 variants/claude-code/bayes-diagnostics/），2026-11-17 起取代本地址上的原版",
         "en": "Whole lesson written from scratch by claude-opus-5-5 (in variants/claude-code/bayes-diagnostics/ on 2026-11-09); since 2026-11-17 it replaces the earlier lesson at this address"
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition in 185f4c6a52e867c5f0cc3231501f4e24a6b861cc (variants/claude-code/bayes-diagnostics/); promoted to this address in a3a44e7d38c4b3e85f5c32fafe19d1f96d640eea after the comparison in specs/reviews/lesson-version-choice-20261117.md; self-checked, then independently reviewed 2026-11-17 by a separate Claude Code session (same model), specs/reviews/site-template-phase3c-review-20261117.md; no human or cross-model review yet",
       "path": "probability/inference/bayes-diagnostics/index.html",
-      "previousSourceRevision": "2afe5d0c47eda14c131a09b974e93b58bd2e058b"
+      "previousSourceRevision": "d999547106b14e69fd0b2d1847661837d80ff7dc"
     },
     "how-a-chatbot-writes": {
       "developer": "Claude Code",
@@ -3107,8 +3108,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-when-buyers-cant-see-quality-20261125",
       "kind": "original",
-      "sourceRevision": "eb3e3c3446db7c4256a43279ef7d2dc1ffad199e",
-      "previousSourceRevision": "76138855a6c098816d24cea983a3504b2cb0a685",
+      "sourceRevision": "06aed3d795378ad45f8fe3517666f13dd664ab9a",
+      "previousSourceRevision": "eb3e3c3446db7c4256a43279ef7d2dc1ffad199e",
       "scope": {
         "zh": "整篇长文从零编写：风险厌恶与确定性等价、风险池化、柠檬市场与逆向选择、保险的死亡螺旋与强制参保、免赔额菜单与筛选、信号、道德风险与自付比例、信贷配给、信用分、大数据定价与参保规则的前沿",
         "en": "Whole essay written from scratch: risk aversion and the certainty equivalent, risk pooling, the market for lemons and adverse selection, the insurance death spiral and mandates, deductible menus and screening, signalling, moral hazard and co-pays, credit rationing, credit scores, the frontier of data-driven pricing and enrolment rules"
@@ -3122,8 +3123,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-random-walks-20261202",
       "kind": "original",
-      "sourceRevision": "2da1a2e1736d3261ef66be929f926874166662fa",
-      "previousSourceRevision": "7796112daa12cb3e4f2354e26f8d60464e69b772",
+      "sourceRevision": "0836bf565f0c032a1b68cdf077decba81cccaeb4",
+      "previousSourceRevision": "731d53ceeea461614611faf37b48357710209eb5",
       "scope": {
         "zh": "整篇长文从零编写：醉汉走路与平方根距离、方差相加与 √t 定律、布朗运动与扩散（爱因斯坦、佩兰、巴舍利耶）、几何布朗运动与年化波动率、真实指数的肥尾与波动率聚集、赌徒破产与首次到达、期权与 AI 扩散模型、2026 年 11 月的前沿",
         "en": "Whole essay written from scratch: the drunkard's walk and square-root distance, variances adding and the √t law, Brownian motion and diffusion (Einstein, Perrin, Bachelier), geometric Brownian motion and annualised volatility, fat tails and volatility clustering in a real index, gambler's ruin and first passage, options and AI diffusion models, the frontier in November 2026"
@@ -3272,7 +3273,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-where-wages-come-from-20261202",
       "kind": "original",
-      "sourceRevision": "eb3e3c3446db7c4256a43279ef7d2dc1ffad199e",
+      "sourceRevision": "06aed3d795378ad45f8fe3517666f13dd664ab9a",
       "scope": {
         "zh": "整篇长文从零编写：工资是对“多你一个人多出多少”的出价；雇主只有一家的时候：买方垄断；最低工资：同一条规定，在两种市场里效果相反；技能溢价：教育和技术的赛跑；机器替代的是任务，不是职业；替代、生产率和新任务：工资是涨是跌；瓶颈：最慢的那一环决定整体；鲍莫尔成本病：没进步的行业为什么越来越贵；劳动份额：蛋糕变大，和分到多少，是两件事；前沿在哪（2026 年 11 月）；收尾：读到“AI 将取代 X% 的工作”时，问五件事",
         "en": "Whole essay written from scratch: A wage is a bid for what one more person adds; When there is only one employer: monopsony; The minimum wage: one rule, opposite effects in two kinds of market; The skill premium: the race between education and technology; Machines replace tasks, not jobs; Displacement, productivity and new tasks: do wages rise or fall?; Bottlenecks: the slowest link sets the pace; Baumol's cost disease: why stagnant sectors get more expensive; The labour share: a bigger pie and a slice of it are different things; The frontier (November 2026); Wrap-up: when you read \"AI will replace X% of jobs\", ask five things"
@@ -3281,7 +3282,7 @@
       "path": "economics/labour/where-wages-come-from/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking default",
-      "previousSourceRevision": "04844b96a869659a0a68f9056e6d6f829ba29c72"
+      "previousSourceRevision": "eb3e3c3446db7c4256a43279ef7d2dc1ffad199e"
     },
     "why-banks-run": {
       "developer": "Claude Code",
@@ -3317,8 +3318,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-a-few-firms-win-20261202",
       "kind": "original",
-      "sourceRevision": "81cf137c6e5097c55c010dd24d99d2ed9767b4dc",
-      "previousSourceRevision": "76138855a6c098816d24cea983a3504b2cb0a685",
+      "sourceRevision": "c5df553be69e6d15268dd47c342fe5ba81aa37ca",
+      "previousSourceRevision": "81cf137c6e5097c55c010dd24d99d2ed9767b4dc",
       "scope": {
         "zh": "整篇长文从零编写：定价权：卖家为什么故意少卖；成本结构决定市场能容下几家；几家之间：数量竞争、价格竞争和差异化；进入：一个市场能养活几家；网络效应：用的人越多越值钱；两个标准的赛跑：小事件决定大结果；双边平台：为什么一边免费；数据与学习：越用越好，就会越来越大吗；捆绑、纵向一体化与自我优待；赢家通吃不是必然；怎么测量市场势力；前沿在哪：AI 这一摞生意；读懂一条反垄断新闻",
         "en": "Whole essay written from scratch: Pricing Power: Why a Seller Holds Back Output; Cost Structure Sets How Many Firms Fit; Among a Few Firms: Quantity, Price, and Differentiation; Entry: How Many Firms a Market Can Support; Network Effects: More Valuable as More People Use It; Two Standards Racing: Small Events Decide Big Outcomes; Two-Sided Platforms: Why One Side Is Free; Data and Learning: Does Getting Better Always Make You Bigger?; Tying, Vertical Integration, and Self-Preferencing; Winner-Take-All Is Not Inevitable; How Market Power Is Measured; Where the Frontier Is: The AI Stack; How to Read an Antitrust Headline"
@@ -3512,8 +3513,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-we-know-what-causes-what-20261202",
       "kind": "original",
-      "sourceRevision": "e1c9a89fcfab0f3af801e62821648f86525c4299",
-      "previousSourceRevision": "dd9491aeddb14b8d1b7448f542f7615450553161",
+      "sourceRevision": "6b981988f33e3d77365e9677fd61e112d34d19f0",
+      "previousSourceRevision": "2bc4d61d344469e75051a04d64ce29dd320177a3",
       "scope": {
         "zh": "整篇长文从零编写：相关从哪里来；随机分组为什么管用；不能做实验时：前后对比加对照组；借一个只影响原因的变量；门槛两边的人；实验多大才够，结论能重复吗；前沿在哪；收尾：读一条“研究发现”，问三件事",
         "en": "Whole essay written from scratch: Where Correlation Comes From; Why Random Assignment Works; When You Cannot Experiment: Before-and-After Plus a Control Group; Borrowing a Variable That Moves Only the Cause; People on Either Side of a Cut-Off; How Big a Study Must Be, and Do Results Replicate?; Where the Frontier Is; Wrap-up: Reading a \"Study Finds\" Headline, Three Questions"
@@ -3692,8 +3693,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-we-choose-badly-20261202",
       "kind": "original",
-      "sourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0",
-      "previousSourceRevision": "c10ed77cc695abb8a1ae5ebb5e6073e230f1a083",
+      "sourceRevision": "06aed3d795378ad45f8fe3517666f13dd664ab9a",
+      "previousSourceRevision": "731d53ceeea461614611faf37b48357710209eb5",
       "scope": {
         "zh": "整篇长文从零编写：第一个数字会拖住后面的估计；今天的一块钱和明天的一块钱：不一致的耐心；不选也是一种选；钱在心里分了账户；觉得自己有九成把握的时候；容易想到的就觉得常见；哪些结论站住了：重复实验之后；前沿在哪；收尾：下次做选择之前",
         "en": "Whole essay written from scratch: The first number drags the estimate; Today's money and tomorrow's money: inconsistent patience; Not choosing is also a choice; Money gets split into mental accounts; Feeling 90% sure; What comes to mind easily feels common; Which findings survived: after the replications; Where the frontier is; Wrap-up: before your next choice"
@@ -3722,8 +3723,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-bridges-stand-20261202",
       "kind": "original",
-      "sourceRevision": "2b9024342e30924334ce588a2adc1a09818a0087",
-      "previousSourceRevision": "585b481a33eec406b10f05e80a2866226632b0ae",
+      "sourceRevision": "0836bf565f0c032a1b68cdf077decba81cccaeb4",
+      "previousSourceRevision": "2b9024342e30924334ce588a2adc1a09818a0087",
       "scope": {
         "zh": "整篇长文从零编写：每个节点上，力都要抵消；梁怎么弯：弯矩和截面形状；细长的柱子不是被压碎的，是被压弯的；拱、悬索和斜拉：让材料只受拉或只受压；放大一倍为什么不行；风、人群和共振；留多少余量：安全系数与疲劳；前沿在哪（2026 年 12 月）：最长跨度、健康监测、垮塌调查",
         "en": "Whole essay written from scratch: Force balance at every joint; How a beam bends: bending moment and section shape; Slender columns are not crushed, they buckle; Arches, cables and cable-stays: keeping material in tension or compression; Why you cannot simply scale a bridge up; Wind, crowds and resonance; How much margin to leave: safety factors and fatigue; Where the frontier is (December 2026): record spans, health monitoring, collapse investigations"
@@ -3752,8 +3753,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-children-melt-down-20261210",
       "kind": "original",
-      "sourceRevision": "e1c9a89fcfab0f3af801e62821648f86525c4299",
-      "previousSourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16",
+      "sourceRevision": "6b981988f33e3d77365e9677fd61e112d34d19f0",
+      "previousSourceRevision": "e1c9a89fcfab0f3af801e62821648f86525c4299",
       "scope": {
         "zh": "整篇长文从零编写：一次崩溃的解剖；多久算常见：一条长尾巴；情绪来得快，刹车长得慢；先靠大人：静止脸实验；不同步是常态，要紧的是修回来；天生的差别：气质；大人怎么回应，证据说了什么；饿了、困了、要换场了：触发条件；哪些说法站住了；前沿在哪；在家里这意味着什么",
         "en": "Whole essay written from scratch: The anatomy of a meltdown; How long is usual: a long tail; Feelings come fast, the brakes grow slowly; Leaning on the adult: the still-face experiment; Out of step is normal; what matters is getting back; Born different: temperament; How adults respond, and what the evidence says; Hungry, tired, time to go: triggers; Which claims held up; Where the frontier is; What this means at home"
@@ -3767,8 +3768,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-discipline-that-works-20261210",
       "kind": "original",
-      "sourceRevision": "e1c9a89fcfab0f3af801e62821648f86525c4299",
-      "previousSourceRevision": "7bcfe9d3146e25b2698cf73ba19a18a5899a83b6",
+      "sourceRevision": "5b65da322361d2e14c7ad470037f5bd71a748b8b",
+      "previousSourceRevision": "e1c9a89fcfab0f3af801e62821648f86525c4299",
       "scope": {
         "zh": "整篇长文从零编写：为什么罚看起来有效，夸看起来没用；行为跟着后果走：匹配律；强制循环：两个人互相训练；偶尔让一次步，最难改；一个效应有多大：读懂 d = 0.33；打屁股的证据；又暖又有规矩：权威型教养，和“管”；父母课程里哪些成分起作用；哪些说法站住了；前沿在哪；在家里，这意味着什么",
         "en": "Whole essay written from scratch: Why Punishment Seems to Work and Praise Seems to Backfire; Behaviour Follows Its Consequences: the Matching Law; The Coercion Cycle: Two People Training Each Other; Giving In Now and Then Is the Hardest Habit to Break; How Big Is an Effect? Reading d = 0.33; The Evidence on Spanking; Warm and Firm: Authoritative Parenting, and Guan; Which Parts of Parenting Programmes Do the Work; Which Claims Held Up; Where the Frontier Is; What This Means at Home"
@@ -3840,7 +3841,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-web-login-works-20261210",
       "kind": "original",
-      "sourceRevision": "44732e2ceb4f4a9304ce4aefc280ec3313c60a4c",
+      "sourceRevision": "c5df553be69e6d15268dd47c342fe5ba81aa37ca",
       "scope": {
         "zh": "整篇长文从零编写：点一下“登录”之后发生了什么",
         "en": "Whole essay written from scratch: What Happens When You Click Sign In"
@@ -3848,7 +3849,8 @@
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "computing/software/how-web-login-works/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "44732e2ceb4f4a9304ce4aefc280ec3313c60a4c"
     },
     "how-tmux-keeps-sessions-alive": {
       "developer": "Claude Code",
@@ -3912,7 +3914,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-an-os-shares-a-cpu-20261210",
       "kind": "original",
-      "sourceRevision": "bc96a74120b07ea5c755a1b9b8c4dc928d69f106",
+      "sourceRevision": "0ebb193467fa840faf13184c90ba46642b2839e7",
       "scope": {
         "zh": "整篇长文从零编写：一颗 CPU 怎么同时跑一百个程序",
         "en": "Whole essay written from scratch: How One CPU Runs a Hundred Programs at Once"
@@ -3921,7 +3923,7 @@
       "path": "computing/systems/how-an-os-shares-a-cpu/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "b09e5cb2d0541f876d16d386dcb11e3533f75ec8"
+      "previousSourceRevision": "bc96a74120b07ea5c755a1b9b8c4dc928d69f106"
     },
     "how-a-database-keeps-its-promises": {
       "developer": "Claude Code",
@@ -3985,7 +3987,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-habits-form-20261210",
       "kind": "original",
-      "sourceRevision": "e1c9a89fcfab0f3af801e62821648f86525c4299",
+      "sourceRevision": "0ebb193467fa840faf13184c90ba46642b2839e7",
       "scope": {
         "zh": "整篇长文从零编写：习惯是怎么养成的，又为什么那么难改",
         "en": "Whole essay written from scratch: How Habits Form, and Why They're Hard to Break"
@@ -3994,13 +3996,13 @@
       "path": "psychology/behaviour/how-habits-form/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "357b8905d2dd3dc580d2853bcaf7abff800d14b0"
+      "previousSourceRevision": "5b65da322361d2e14c7ad470037f5bd71a748b8b"
     },
     "what-makes-people-happy": {
       "developer": "Claude Code",
       "edition": "claude-code-what-makes-people-happy-20261210",
       "kind": "original",
-      "sourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16",
+      "sourceRevision": "6b981988f33e3d77365e9677fd61e112d34d19f0",
       "scope": {
         "zh": "整篇长文从零编写：钱能买到多少快乐",
         "en": "Whole essay written from scratch: How Much Happiness Money Buys"
@@ -4009,13 +4011,13 @@
       "path": "psychology/emotion/what-makes-people-happy/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "a29fc7b1180e00b8428fa880efa71af5cb3b85a4"
+      "previousSourceRevision": "5b65da322361d2e14c7ad470037f5bd71a748b8b"
     },
     "why-we-go-along": {
       "developer": "Claude Code",
       "edition": "claude-code-why-we-go-along-20261210",
       "kind": "original",
-      "sourceRevision": "76138855a6c098816d24cea983a3504b2cb0a685",
+      "sourceRevision": "2bc4d61d344469e75051a04d64ce29dd320177a3",
       "scope": {
         "zh": "整篇长文从零编写：明明看得出别人错了，为什么还是跟着说",
         "en": "Whole essay written from scratch: Why We Go Along with Others"
@@ -4024,7 +4026,7 @@
       "path": "psychology/social/why-we-go-along/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0"
+      "previousSourceRevision": "76138855a6c098816d24cea983a3504b2cb0a685"
     },
     "why-the-industrial-revolution-started-in-britain": {
       "developer": "Claude Code",
@@ -4060,7 +4062,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-exercise-changes-20261210",
       "kind": "original",
-      "sourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16",
+      "sourceRevision": "255e939b32ed3782c4296280a727d4ef0d46a044",
       "scope": {
         "zh": "整篇长文从零编写：运动到底改变了身体什么",
         "en": "Whole essay written from scratch: What Exercise Changes in the Body"
@@ -4069,7 +4071,7 @@
       "path": "health/body/what-exercise-changes/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "8c05b7eaea66b672d9c0eec123f483187cdaccde"
+      "previousSourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16"
     },
     "how-to-read-a-medical-study": {
       "developer": "Claude Code",
@@ -4105,7 +4107,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-cooking-times-vary-20261210",
       "kind": "original",
-      "sourceRevision": "49cb613b85826475ec329958bb6b86b85c07cd67",
+      "sourceRevision": "0836bf565f0c032a1b68cdf077decba81cccaeb4",
       "scope": {
         "zh": "整篇长文从零编写：一块肉要煮多久",
         "en": "Whole essay written from scratch: How Long Food Takes to Cook"
@@ -4114,7 +4116,7 @@
       "path": "food/cooking/why-cooking-times-vary/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "8ba027b4abe1d93f3080127affbf7320fe6c63d9"
+      "previousSourceRevision": "49cb613b85826475ec329958bb6b86b85c07cd67"
     },
     "how-machines-agree": {
       "developer": "Claude Code",
@@ -4149,7 +4151,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-weight-is-hard-to-lose-20261210",
       "kind": "original",
-      "sourceRevision": "2dffd2ad7bd43c431bc4178fce708f5f1824ca91",
+      "sourceRevision": "6b981988f33e3d77365e9677fd61e112d34d19f0",
       "scope": {
         "zh": "整篇长文从零编写：体重为什么难减",
         "en": "Whole essay written from scratch: Why Weight Is Hard to Lose"
@@ -4157,7 +4159,8 @@
       "originalAuthorship": "written in zh and en (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "health/body/why-weight-is-hard-to-lose/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "2dffd2ad7bd43c431bc4178fce708f5f1824ca91"
     },
     "why-we-age": {
       "developer": "Antigravity",
@@ -4308,8 +4311,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-stress-does-20261223",
       "kind": "original",
-      "sourceRevision": "d999547106b14e69fd0b2d1847661837d80ff7dc",
-      "previousSourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16",
+      "sourceRevision": "2bc4d61d344469e75051a04d64ce29dd320177a3",
+      "previousSourceRevision": "d999547106b14e69fd0b2d1847661837d80ff7dc",
       "scope": {
         "zh": "整篇长文从零编写：人一紧张，身体里先后发生了什么？；皮质醇是怎么把自己关掉的？；有点压力，真的能发挥得更好吗？；长期压力对身体有什么影响？；压力会伤脑子吗？；为什么自己能控制的压力没那么伤人？；同一件事，为什么有人觉得是挑战，有人觉得是威胁？；职位越低，压力越大、身体越差吗？；运动、冥想和朋友，哪个真能减压？；关于压力，哪些说法站住了，哪些没有？；哪种压力该减，哪种可以留？",
         "en": "Whole essay written from scratch: What Happens in Your Body When You're Stressed?; How Does Your Body Turn Cortisol Off?; Does a Little Stress Help You Perform Better?; What Does Chronic Stress Do to Your Body?; Does Stress Damage Your Brain?; Why Is Stress Easier to Bear When You Have Control?; Why Do Some People See a Challenge and Others a Threat?; Do People in Lower-Ranked Jobs Have More Stress and Worse Health?; What Actually Reduces Stress? Exercise, Meditation and Friends Compared; Which Famous Claims About Stress Turned Out to Be Wrong?; Which Stress Should You Cut, and Which Can You Keep?"
@@ -4413,8 +4416,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-the-brain-divides-its-work-20261223",
       "kind": "original",
-      "sourceRevision": "d42ccffa2270c2ef560241676c878a011d3038ff",
-      "previousSourceRevision": "be7b8ae8e29fdd043cb85a5d41345497b09a3e74",
+      "sourceRevision": "0ebb193467fa840faf13184c90ba46642b2839e7",
+      "previousSourceRevision": "d42ccffa2270c2ef560241676c878a011d3038ff",
       "scope": {
         "zh": "整篇长文从零编写：大脑各个区域分别管什么？；大脑受伤，为什么会丢掉某一样本事？；怎样才能证明两件事归两处管？；大脑里真的有一张身体地图吗？；大脑地图会改吗？失去一根手指以后；左脑管逻辑，右脑管创意，是真的吗？；切断左右脑的连接，会变成两个人吗？；彩色脑图上的亮点，量的到底是什么？；拿起一杯水，要动用大脑的多少地方？；前沿：连接图谱和脑机接口（2026）；看到“科学家发现大脑某区管某事”，该怎么读？",
         "en": "Whole essay written from scratch: What are the main parts of the brain and their functions?; Why does brain damage take away one particular ability?; How can you prove that two abilities depend on different parts of the brain?; Is there really a map of the body in the brain?; Can the brain rewire itself? What happens after losing a finger; Left brain vs right brain: is the difference real?; What happens if you cut the connection between left and right brain?; How does fMRI work, and what do the coloured spots measure?; How many parts of the brain does it take to pick up a glass of water?; The frontier: connectomes and brain–computer interfaces (2026); “Scientists find the brain area for X”: how should you read that?"
@@ -4458,8 +4461,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-evolution-works-20261223",
       "kind": "original",
-      "sourceRevision": "2da1a2e1736d3261ef66be929f926874166662fa",
-      "previousSourceRevision": "7796112daa12cb3e4f2354e26f8d60464e69b772",
+      "sourceRevision": "6b981988f33e3d77365e9677fd61e112d34d19f0",
+      "previousSourceRevision": "2da1a2e1736d3261ef66be929f926874166662fa",
       "scope": {
         "zh": "整篇长文从零编写：进化需要什么才会发生？；变异从哪里来？；一点点优势要多少代才能传开？；没有选择，也会进化吗？；一个物种怎么变成两个？；人是猴子变的吗？；眼睛这么复杂，怎么一步步来？；有什么证据证明进化？；关于进化，最常见的五个误解；生物学家还在争什么？；听到“为了……而进化”，怎么改写？",
         "en": "Whole essay written from scratch: What does evolution need in order to happen?; Where do new genetic differences come from?; How long does a small advantage take to spread?; Genetic drift vs natural selection: can evolution happen without selection?; What is speciation? How one species becomes two; Did humans evolve from monkeys?; How could something as complex as the eye evolve?; What is the evidence for evolution?; Five common misconceptions about evolution; What do biologists still disagree about?; How to rewrite “it evolved in order to…”"
@@ -4563,8 +4566,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-sleep-does-20261223",
       "kind": "original",
-      "sourceRevision": "d999547106b14e69fd0b2d1847661837d80ff7dc",
-      "previousSourceRevision": "1d9cdc7d98a592baf6c47230f05584eec0f2d368",
+      "sourceRevision": "255e939b32ed3782c4296280a727d4ef0d46a044",
+      "previousSourceRevision": "d999547106b14e69fd0b2d1847661837d80ff7dc",
       "scope": {
         "zh": "整篇长文从零编写：睡眠分哪几个阶段？；一个睡眠周期是 90 分钟吗？；深度睡眠和快速眼动睡眠有什么区别？；手表测的深度睡眠准吗？；睡觉真的能帮助记忆吗？；睡觉时大脑真的在“洗澡”吗？；每晚只睡六小时，两周后会怎样？；一天睡几个小时最好？深度睡眠要多久才够？；睡得少真的会让人生病、短命吗？；人为什么要睡觉？；睡不好怎么办，什么时候该看医生？",
         "en": "Whole essay written from scratch: What Are the Stages of Sleep?; How Long Is a Sleep Cycle? Is It 90 Minutes?; Deep Sleep vs REM Sleep: What Is the Difference?; How Accurate Are Sleep Trackers?; Does Sleep Help You Remember?; Does Your Brain Really Wash Itself While You Sleep?; What Happens If You Sleep Six Hours a Night for Two Weeks?; How Much Sleep Do You Need, and How Much Deep Sleep?; Does Too Little Sleep Make You Ill or Shorten Your Life?; Why Do We Sleep?; What to Do If You Sleep Badly, and When to See a Doctor"
@@ -4728,8 +4731,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-we-believe-wrong-things-20261223",
       "kind": "original",
-      "sourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0",
-      "previousSourceRevision": "8c175badc9f9f08ce5722bf96b604e448c216653",
+      "sourceRevision": "5aeb2fe75e4a20d19104aac0a977b250b4d22f43",
+      "previousSourceRevision": "2bc4d61d344469e75051a04d64ce29dd320177a3",
       "scope": {
         "zh": "整篇长文从零编写：确认偏误是什么？先玩一局 2-4-6；四张卡片：为什么想不到去翻那张能推翻的？；面对同一份证据，两边为什么还是谈不拢？；聪明人是不是更会骗自己？；为什么听多了就觉得是真的？；为什么事后总觉得“我早就知道”？；达克效应是什么？原论文里没有那座“愚昧之山”；达克效应是真的吗，还是统计造成的？；纠正错误信息，会适得其反吗？；能不能提前打预防针？AI 又带来了什么？；怎样克服确认偏误？什么办法有用，有多大用？",
         "en": "Whole essay written from scratch: What is confirmation bias? Start with a round of 2-4-6; The Wason card task: why don’t we turn the card that could prove us wrong?; Why do two sides read the same evidence and still disagree?; Are smart people better at fooling themselves?; Why does hearing something often make it feel true?; Hindsight bias: why does it feel as if we knew it all along?; What is the Dunning–Kruger effect? There is no “Mount Stupid” in the paper; Is the Dunning–Kruger effect real, or a statistical artifact?; Does correcting misinformation backfire?; Can prebunking protect us, and which side is AI on?; How to overcome confirmation bias: what works, and by how much?"
@@ -4818,8 +4821,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-strangers-cooperate-20261223",
       "kind": "original",
-      "sourceRevision": "76138855a6c098816d24cea983a3504b2cb0a685",
-      "previousSourceRevision": "784846eaa0621c9da3ec7f26a9d83085d02611c3",
+      "sourceRevision": "06aed3d795378ad45f8fe3517666f13dd664ab9a",
+      "previousSourceRevision": "76138855a6c098816d24cea983a3504b2cb0a685",
       "scope": {
         "zh": "整篇长文从零编写：占便宜更划算，为什么还有人合作？；还会再见面，结果会有什么不同？；以牙还牙是什么策略？它为什么赢了？；一次误会之后，以牙还牙会怎样？；你没见过我，为什么肯帮我？；大家凑钱，为什么越凑越少？；允许罚人，合作就能保住吗？；公地悲剧是什么意思？公地一定会毁掉吗？；哪些实验站住了，哪些没有？；现在还在争什么？；怎样设计一个让人愿意合作的规则？",
         "en": "Whole essay written from scratch: Why do people cooperate when cheating pays better?; What changes if you will meet again?; What is the tit for tat strategy, and why did it win?; What happens to tit for tat when someone makes a mistake?; Why would someone who has never met me help me?; Why does giving fade in public goods games?; Does punishment keep cooperation going?; What is the tragedy of the commons, and is it inevitable?; Which cooperation experiments held up?; What are researchers still arguing about?; How do you design rules people want to follow?"
@@ -4848,8 +4851,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-search-engines-rank-pages-20261223",
       "kind": "original",
-      "sourceRevision": "81cf137c6e5097c55c010dd24d99d2ed9767b4dc",
-      "previousSourceRevision": "4aa286600e3f8e4823ea127acbcf59a933e3c914",
+      "sourceRevision": "c5df553be69e6d15268dd47c342fe5ba81aa37ca",
+      "previousSourceRevision": "81cf137c6e5097c55c010dd24d99d2ed9767b4dc",
       "scope": {
         "zh": "整篇长文从零编写：文章发布以后会发生什么；搜索引擎怎样发现新网页；网页抓取了，为什么没被收录；搜索引擎怎样找到含有这些词的网页；关键词怎样变成分数：手算一次 BM25；没有写那个词，为什么也能被搜到；对上了的网页，怎样排出先后；哪些排名因素有证据，哪些只是传说；排名第一能拿到多少点击，标题有多大作用；AI 答案放在搜索结果上面，改变了什么；我的网页卡在哪一步：一张自查清单",
         "en": "Whole essay written from scratch: What happens after you publish a page?; How do search engines find a new page?; Why is my page crawled but not indexed?; How does a search engine find pages with your words?; How is a page scored? BM25 worked out by hand; Why can a page be found without the exact words?; How are matching pages put in order?; Which ranking factors have evidence, and which are myths?; How many clicks does the first result get, and does the title matter?; What do AI answers above the search results change?; Where is my page stuck? A checklist"
@@ -4901,6 +4904,156 @@
       },
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
       "path": "childhood/mind/can-children-wait/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "what-keeps-us-going": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-keeps-us-going-20261223",
+      "kind": "original",
+      "sourceRevision": "0ebb193467fa840faf13184c90ba46642b2839e7",
+      "previousSourceRevision": "5b65da322361d2e14c7ad470037f5bd71a748b8b",
+      "scope": {
+        "zh": "整篇长文从零编写：内在动机和外在动机有什么区别？；多巴胺会给你动力吗？；为什么开头最难？；为什么一个长项目做到中段就没劲了？；自主、胜任和归属，在工作里真的有用吗？；奖励会毁掉兴趣吗？给钱什么时候管用？；目标有用吗？什么时候会坏事？；什么能让人进入心流？；意志力会用完吗？；还有哪些没搞清楚？；一件拖着的事，可以改哪里？",
+        "en": "Whole essay written from scratch: What Is the Difference Between Intrinsic and Extrinsic Motivation?; Does Dopamine Give You Motivation?; Why Is Starting the Hardest Part?; Why Do We Lose Motivation in the Middle of a Long Project?; Do Autonomy, Competence and Relatedness Really Matter at Work?; Do Rewards Kill Motivation, and When Does Pay Work?; Do Goals Work, and When Do They Backfire?; What Puts You in a Flow State?; Does Willpower Run Out?; What Do We Still Not Know About Motivation?; What Can You Change About a Task You Keep Putting Off?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "psychology/motivation/what-keeps-us-going/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "what-a-smartwatch-can-measure": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-a-smartwatch-can-measure-20261223",
+      "kind": "original",
+      "sourceRevision": "255e939b32ed3782c4296280a727d4ef0d46a044",
+      "previousSourceRevision": "766b098138384f5bddee0a8edb09d64c0d72c001",
+      "scope": {
+        "zh": "整篇长文从零编写：手表里到底有哪些传感器？；手表背面的绿光是怎么数心跳的？；运动时手表测的心率准吗？；心率变异性是什么，为什么少一拍就全乱了？；手表怎么测血氧？肤色会影响准确度吗？；手表算的卡路里准吗？；手表怎么知道我的压力、睡眠和最大摄氧量？；手表测血压准吗？；手表提醒房颤或高血压，有几成是真的？；还有哪些问题没有答案？；手表的数据该怎么看，什么时候该看医生？",
+        "en": "Whole essay written from scratch: What sensors does a smartwatch have?; How does the green light on a watch count heartbeats?; Are smartwatch heart rates accurate during exercise?; What is heart rate variability, and why does one missed beat ruin it?; How does a watch measure blood oxygen, and does skin tone matter?; How accurate are smartwatches for calories burned?; How does a smartwatch measure stress, sleep and VO₂ max?; How does a smartwatch measure blood pressure, and is it accurate?; If a watch warns of AFib or high blood pressure, how often is it right?; What do we still not know about smartwatch data?; How should you read smartwatch data, and when should you see a doctor?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "tech/devices/what-a-smartwatch-can-measure/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "why-projects-run-late": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-projects-run-late-20261223",
+      "kind": "original",
+      "sourceRevision": "0ebb193467fa840faf13184c90ba46642b2839e7",
+      "previousSourceRevision": "731d53ceeea461614611faf37b48357710209eb5",
+      "scope": {
+        "zh": "整篇长文从零编写：估计都很公道，为什么加起来还是晚？；为什么一个团队晚了，所有人都要等？；什么是关键路径？它为什么会变？；什么是规划谬误？人估时间到底偏多少？；一天的活，为什么要等一星期？；项目超期超支有多常见？多少项目会失败？；是估错了，还是故意报低？；给延期的项目加人，会更晚吗？；哪些办法真的有用？参考类预测和小步交付；还有哪些事情没有弄清楚？；下一次做计划，可以怎么做？",
+        "en": "Whole essay written from scratch: Why do projects take longer than planned, even with fair estimates?; Why does one late team hold up everyone?; What is the critical path, and why does it move?; What is the planning fallacy, and how far off are people?; Why does a one-day job take a week when another team does it?; How often do projects overrun, and what share of projects fail?; Are the estimates mistakes, or lies?; Does adding people to a late project make it later?; What actually helps? Reference class forecasting and smaller steps; What is still not known about project delays?; What can you do with your next plan?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "society/work/why-projects-run-late/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-online-ads-pay-a-page": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-online-ads-pay-a-page-20261223",
+      "kind": "original",
+      "sourceRevision": "c5df553be69e6d15268dd47c342fe5ba81aa37ca",
+      "previousSourceRevision": "4754a9d8fe9ea9c55d3e3759ae6b8503decae58a",
+      "scope": {
+        "zh": "整篇长文从零编写：打开网页的一瞬间，广告位是怎么卖掉的；谁在出价，凭什么出这个价；按点击付钱和按展示付钱，怎么放在一起比；赢了的人付自己的出价，还是付第二名的价；搜索结果页上的几个广告位怎么排；底价定多高才合适；广告主花一块钱，网站拿到几毛；同样一千次浏览，收入为什么差这么多；跟踪、拦截和作弊，各让谁付出代价；还没有答案的问题；怎样估一张页面能赚多少：给范围，不给数字",
+        "en": "Whole essay written from scratch: How is an ad slot sold while the page loads?; Who bids for an ad slot, and how do they choose a price?; How do you compare paying per click with paying per view?; First-price or second-price: what does the winner pay?; How do Google's search ad auctions sell several slots at once?; How high should a floor price be?; How much of an advertiser's dollar reaches the publisher?; How much do 1,000 page views earn, and why does it vary so much?; What do tracking, ad blocking and invalid clicks cost, and whom?; What is still unknown about online ads?; How do you estimate what a page could earn? A range, not a number"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "economics/markets/how-online-ads-pay-a-page/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "what-couples-arguments-predict": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-couples-arguments-predict-20261223",
+      "kind": "original",
+      "sourceRevision": "2bc4d61d344469e75051a04d64ce29dd320177a3",
+      "previousSourceRevision": "3ccc8d9f2c14f0febf5df460dc08794129dddfb1",
+      "scope": {
+        "zh": "整篇长文从零编写：吵架能预测离婚吗？“九成准确”是怎么来的；什么是“四骑士”？“五比一”是一条规则吗？；为什么公式在老数据上那么准，换一批人就不灵？；离婚率不高的时候，“九成准确”值多少？；把四十三份研究放在一起，能看出感情会变好还是变坏吗？；是吵架伤了感情，还是感情不好才吵架？；为什么总是一个追、一个躲？；为什么会为小事吵架？又为什么总为钱吵？；伴侣咨询有用吗？关系课程呢？；吵完架怎么和好？道歉有用吗？；还有什么不知道？你能带走什么？",
+        "en": "Whole essay written from scratch: Can arguments predict divorce? Where does \"90% accurate\" come from?; What are the four horsemen? Is the 5 to 1 ratio a rule?; Why does a formula look so good on old couples and fail on new ones?; If most couples stay together, what is \"90% accurate\" worth?; Can 43 studies put together tell which relationships will get better or worse?; Do arguments make couples unhappy, or do unhappy couples argue more?; Why does one partner chase while the other shuts down?; Why do couples fight over small things, and why about money?; Does couples therapy work? What about relationship courses?; How do you repair after a fight? Do apologies work?; What is still unknown, and what can you take away?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "psychology/social/what-couples-arguments-predict/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "why-3d-prints-fail": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-3d-prints-fail-20261223",
+      "kind": "original",
+      "sourceRevision": "0836bf565f0c032a1b68cdf077decba81cccaeb4",
+      "previousSourceRevision": "2bdfa0809dc640cc6e1aace1f6c94edaaf507bba",
+      "scope": {
+        "zh": "整篇长文从零编写：3D 打印机怎么把一个形状变成实物？；两层塑料是怎么粘在一起的？；3D 打印件为什么总是沿着层断？；为什么会翘边、从平台上脱落？；3D 打印为什么会拉丝？；3D 打印为什么需要支撑？；3D 打印为什么这么慢？；表面的波纹和尺寸不准从哪里来？；光固化和粉末打印有什么不同？；在家里 3D 打印安全吗？；3D 打印还有哪些没解决的问题？；打印失败，先改哪一样？",
+        "en": "Whole essay written from scratch: How does a 3D printer turn a shape into an object?; How do 3D printed layers stick together?; Why do 3D prints break along the layers?; Why do 3D prints warp or come off the bed?; What causes stringing in 3D prints?; Why do 3D prints need supports?; Why does 3D printing take so long?; What causes ringing and wrong dimensions?; How are resin and powder 3D printing different?; Is 3D printing safe at home?; What can't 3D printing do well yet?; Why did my 3D print fail, and what should I change first?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "engineering/making/why-3d-prints-fail/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "why-performance-ratings-go-wrong": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-performance-ratings-go-wrong-20261223",
+      "kind": "original",
+      "sourceRevision": "5aeb2fe75e4a20d19104aac0a977b250b4d22f43",
+      "previousSourceRevision": "9fc65da64cb786709b56258f42183dd4f75300af",
+      "scope": {
+        "zh": "整篇长文从零编写：为什么换个主管，分数就不一样？；什么是光环效应？一个优点会照亮全部吗？；两个主管给同一个人打分，有多一致？；今年第一，明年为什么掉下来？；员工的表现，是钟形还是少数人包办？；强制分布公平吗？每组真的必须有人垫底？；末位淘汰能让队伍变强吗？；评分里有性别和群体的偏见吗？；彼得原理是真的吗？最好的员工会是好经理吗？；什么办法真能让评分更准？能准多少？；还不知道什么？可以做什么？",
+        "en": "Whole essay written from scratch: Why do different managers rate the same person differently?; What is the halo effect in performance reviews?; How much do two managers agree? Inter-rater reliability; Why does this year's top performer slip next year?; Does employee performance follow a bell curve?; Is forced ranking fair? Must every team have a worst performer?; Does rank and yank work? Evidence on firing the bottom 10%; Are performance reviews biased by gender or race?; Is the Peter principle true? Do the best workers make good managers?; What makes performance ratings more accurate, and by how much?; What is still unknown, and what can you do about your review?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "society/work/why-performance-ratings-go-wrong/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "what-switching-tasks-costs": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-switching-tasks-costs-20261223",
+      "kind": "original",
+      "sourceRevision": "0ebb193467fa840faf13184c90ba46642b2839e7",
+      "previousSourceRevision": "43f96b0053e4ca481867eee462f630661e5e68a4",
+      "scope": {
+        "zh": "整篇长文从零编写：切换任务会慢多少？先测一次自己；切换一次要多久？“浪费 40% 的时间”从哪来？；能同时做两件事吗？走路、听歌、开车看手机；只被打断几秒，为什么会做错步骤？；被打断后要 23 分钟才能重新专心吗？；注意力残留是什么？打断一定是坏事吗？；几件事轮着做，为什么件件都晚？；经常开很多窗口的人，注意力更差吗？；番茄钟、关通知、留整块时间，有用吗？；前沿：关于切换，还有什么不知道？；什么时候值得切换？",
+        "en": "Whole essay written from scratch: How much does switching tasks slow you down? Test yourself; How long does task switching take, and does it waste 40% of your time?; Can you really do two things at once? Walking, music, phones at the wheel; Why do a few seconds of interruption cause mistakes?; Does it take 23 minutes to refocus after an interruption?; What is attention residue, and are interruptions always bad?; Why does working on everything at once make everything late?; Do heavy media multitaskers have worse attention?; Does the Pomodoro Technique work? And turning off notifications, or time blocking?; The frontier: what is still unknown about switching?; When is it worth switching tasks?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "psychology/cognition/what-switching-tasks-costs/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-genes-become-traits": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-genes-become-traits-20261223",
+      "kind": "original",
+      "sourceRevision": "6b981988f33e3d77365e9677fd61e112d34d19f0",
+      "previousSourceRevision": "d0b0e1f6388f8de606562dc9a761ae54f5c69051",
+      "scope": {
+        "zh": "整篇长文从零编写：从 DNA 到性状，中间经过什么？；每个细胞的 DNA 都一样，为什么长得不同？；基因是怎么打开和关上的？；眼睛颜色、卷舌头，是一个基因决定的吗？；为什么身高是一条钟形曲线，而不是几个档次？；全基因组关联分析找到了什么，找不到什么？；遗传率 80% 是什么意思？身高有多少由遗传决定？；环境能改变基因吗？表观遗传会传给孩子吗？；基因检测准吗？风险分说明什么？；还有哪些不知道？；“科学家发现了某某基因”，这种新闻怎么读？",
+        "en": "Whole essay written from scratch: How do genes determine traits? From DNA to RNA to protein; What is gene expression, and why do cells with the same DNA look different?; How are genes turned on and off?; Is eye colour controlled by one gene? What about tongue rolling?; What is a polygenic trait, and why is height a bell curve?; What is a GWAS, and what can it find?; What does heritability mean, and how much of height is genetic?; Can your environment change your genes? Is epigenetics inherited?; Are genetic tests accurate? What a polygenic risk score means; What do we still not know?; How to read a headline that says “scientists find the gene for…”"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "biology/cells/how-genes-become-traits/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-negotiation-works": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-negotiation-works-20261223",
+      "kind": "original",
+      "sourceRevision": "06aed3d795378ad45f8fe3517666f13dd664ab9a",
+      "previousSourceRevision": "96f0a434a73791978bdc2ca5d4c5b20a39a9c027",
+      "scope": {
+        "zh": "整篇长文从零编写：BATNA 是什么？谈不成的时候你会怎样？；什么是可能成交的区间（ZOPA）？；中间的空当怎么分？纳什讨价还价解说了什么？；最后通牒博弈：人为什么会拒绝白给的钱？；谈判要不要先开价？；几件事一起谈，为什么两边都能多得？；明明有得谈，为什么还会谈崩？；谈工资时，女性真的更少开口吗？；哪些谈判技巧真的有用？说谎算技巧吗？；不同文化的人，谈判方式不同吗？；还有什么不知道？谈之前可以写下什么？",
+        "en": "Whole essay written from scratch: What is a BATNA, and what happens if you don't agree?; What is the zone of possible agreement (ZOPA)?; How should the gap be split? What does the Nash bargaining solution say?; The ultimatum game: why do people turn down free money?; Should you make the first offer in a negotiation?; Why can negotiating several issues at once help both sides?; Why do negotiations fail when a deal was possible?; Do women really negotiate their pay less?; Which negotiation tactics actually work? Is lying one of them?; Do people from different cultures negotiate differently?; What is still unknown, and what can you write down beforehand?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "society/work/how-negotiation-works/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
     },
@@ -4999,20 +5152,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (c498ba083dc71a84a0561246d41423eecbf9d828, variants/claude-code/blackbody-radiation/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a definition, worked examples, a table of six objects and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
       "path": "physics/modern/blackbody-radiation/index.html",
-      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
-    },
-    "activation-energy": {
-      "developer": "Claude Code",
-      "edition": "claude-code-activation-energy-20261224",
-      "kind": "original",
-      "sourceRevision": "6f713e1cb41f1c4bf56ef1c84f8a3e8b93f18821",
-      "scope": {
-        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；定义、用阿伦尼乌斯公式计算 HI 分解的活化能（含数据表）、各节直接答案、问答由 claude-opus-5-6 新写",
-        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the definition, the Arrhenius calculation for hydrogen iodide with its data table, the direct answers and the questions are new, by claude-opus-5-6"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (a5630b65c4c99e4db34ef987d417f63cd1912570, variants/claude-code/activation-energy/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a definition, an Arrhenius calculation from measured data, direct answers and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
-      "path": "chemistry/reactions/activation-energy/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
     },
@@ -5156,20 +5295,6 @@
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
     },
-    "eye-vision": {
-      "developer": "Claude Code",
-      "edition": "claude-code-eye-vision-20261224",
-      "kind": "original",
-      "sourceRevision": "929988bd900d699f5d20957941312d769036fdd8",
-      "scope": {
-        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；近视、远视、老花对照表、瞳孔大小（原版主题，新图与新模型）、度数算例与验光单、问答由 claude-opus-5-6 新写",
-        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the comparison of myopia, hyperopia and presbyopia, pupil size (a subject of the earlier lesson, with a new figure and model), the prescription examples and the questions are new, by claude-opus-5-6"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (7f53d5df62a77294f7a54de82dc5bb3e76a11cbb, variants/claude-code/eye-vision/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a comparison of myopia, hyperopia and presbyopia, rebuilt the pupil figure of the earlier lesson, and added prescription examples and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
-      "path": "physics/optics/eye-vision/index.html",
-      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
-    },
     "food-web": {
       "developer": "Claude Code",
       "edition": "claude-code-food-web-20261224",
@@ -5267,6 +5392,30 @@
       "path": "chemistry/matter/molecular-shapes/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "cc-eye-vision": {
+      "developer": "Claude Code",
+      "edition": "claude-code-eye-vision-20261109",
+      "kind": "original",
+      "sourceRevision": "7f53d5df62a77294f7a54de82dc5bb3e76a11cbb",
+      "scope": {
+        "zh": "整课由 claude-opus-5-5 从零编写，是原版《眼睛与眼镜 · 为什么近视要戴凹透镜》的平行版本",
+        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
+      "path": "variants/claude-code/eye-vision/index.html"
+    },
+    "cc-activation-energy": {
+      "developer": "Claude Code",
+      "edition": "claude-code-activation-energy-20261109",
+      "kind": "original",
+      "sourceRevision": "a5630b65c4c99e4db34ef987d417f63cd1912570",
+      "scope": {
+        "zh": "整课由 claude-opus-5-5 从零编写，是原版《活化能 · 反应要翻过的那座山》的平行版本",
+        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Activation Energy · The Hill a Reaction Has to Climb"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
+      "path": "variants/claude-code/activation-energy/index.html"
     }
   },
   "exceptions": {

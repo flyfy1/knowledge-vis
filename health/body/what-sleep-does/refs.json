@@ -28,6 +28,11 @@
    "anchor": "step3"
   },
   {
+   "from": "ch4.limit",
+   "to": "what-a-smartwatch-can-measure",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch5.p2",
    "to": "neuroscience-basics",
    "anchor": "step0"
@@ -134,6 +139,15 @@
     {
      "from": "ch4",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "what-a-smartwatch-can-measure",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch4"
     }
    ]
   }

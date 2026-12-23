@@ -387,7 +387,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.sub": "天文",
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../what-is-a-black-hole/\">黑洞到底是什么</a>：<a href=\"../what-is-a-black-hole/#ch10\">该文第 10 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
-  "site.bl.2": "<a href=\"../../../physics/modern/blackbody-radiation/\">黑体辐射 · 热的物体为什么发光</a>：<a href=\"../../../physics/modern/blackbody-radiation/#step2\">该课第 2 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.2": "<a href=\"../../../physics/modern/blackbody-radiation/\">黑体辐射：普朗克定律、维恩位移定律与辐射曲线</a>：<a href=\"../../../physics/modern/blackbody-radiation/#step2\">该课第 2 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.3": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch5\">该文第 5 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.4": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../../physics/modern/why-fusion-is-hard/#ch1\">该文第 1 章</a> → <a href=\"#ch7\">本页第 7 章</a>；<a href=\"../../../physics/modern/why-fusion-is-hard/#ch3\">该文第 3 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.rel.title": "相关页面",

@@ -22,6 +22,7 @@ Added 2026-12-23. A reader who logs in sees how far they have read, and can high
 | `reader/anchor.mjs` | where a note belongs in a text; no DOM |
 | `reader/paint.mjs` | from the page to the text index, from a selection to a note's place, painting |
 | `reader/notes.mjs` | toolbar, panel, writing, replies, reports |
+| `reader/rating.mjs` | "was this helpful?" at the end of an essay |
 | `reader/text.mjs` | what readers write, as text nodes and safe links |
 | `reader/my-reading.mjs` | `/my-reading/` and `/en/my-reading/` |
 | `reader/main.mjs` | entry, account menu, login prompt |
@@ -70,7 +71,22 @@ Notes work on every page except the home page, the atlas and the account pages (
 - The panel (a sheet on phones) lists the page's notes in reading order. A press on a quote goes to the text; a press on a
   highlight opens its note, and again the next one below it when several overlap. `Esc` closes.
 - A page in the other language has its own text, so its notes are counted and linked, not mixed in.
+- Others' notes (`shared`): readers who are logged in see public notes with the chosen name and time; the switch in the
+  panel says everyone, only mine or off. The form says who will see a note before it is saved, asks once for a name (not
+  an email address), and remembers the choice. A reply is never more visible than its note. Anyone can report; the
+  administrator finds reports on "my reading" and can hide a note, whose author is told. Notes from the time of `own`
+  stay private. New notes arrive when a page opens or the panel is refreshed.
 - A note edited on two devices: the later edit stays, the other text is shown in the note until its author drops it.
+
+## Ratings
+
+Owner, 2026-12-23. At the end of an essay (a page with parts to read), before the related pages, a logged-in reader says
+whether it was helpful and may add one line of up to 300 characters. The API switches it with `KAPI_RATINGS`.
+
+- One per reader and essay, zh and en together; it can be changed and taken back, also offline. The later edit stays.
+- The number of helpful ratings is shown from three upwards, to logged-in readers.
+- The line goes to the administrator only (on "my reading", without a name). Public discussion belongs in comments.
+- No rating markup for search engines.
 
 ## Anchors
 
@@ -104,4 +120,6 @@ in `reader/`. A web address becomes a link with `rel="nofollow ugc noopener"`.
 - `node tests/reader-core.cjs` and `node tests/reader-anchor.cjs` (run by `deploy-pi.py`).
 - Browser, on this machine only, with invented users: integ-auth in demo mode on 18991, the API on 18990, a built package
   on 18951, then `node tests/reader-progress-browser.cjs`
-  and `node tests/reader-notes-browser.cjs` (API with `KAPI_NOTES=own`). `READER_SHOTS=<dir>` keeps screenshots.
+  and `node tests/reader-notes-browser.cjs` (API with `KAPI_NOTES=own`),
+  `node tests/reader-shared-browser.cjs` (`shared`) and `node tests/reader-rating-browser.cjs` (`KAPI_RATINGS=on`), both
+  with `admin@example.test` as administrator of the local login. `READER_SHOTS=<dir>` keeps screenshots.

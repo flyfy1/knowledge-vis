@@ -113,7 +113,7 @@ Now turn it round. If the real rule were “going up by 2” and you guessed “
 
 So testing examples that fit your guess is not foolish. In 1987 Joshua Klayman and Young-Won Ha pointed out that much of what is called confirmation bias is really a **positive test strategy**: look first where your idea predicts something will happen. In many realistic situations that works very well. It goes wrong systematically when the guess is too narrow. Since you cannot tell beforehand whether yours is too narrow or too broad, try both kinds.
 
-**Where this chapter stops.** “Confirmation bias” is a big bag holding at least three things: being partial when we search, when we read, and when we remember. The game shows only the first, and the players had no feelings about the answer. Nor will they in the next chapter; feelings arrive in Chapter 3. For how to design a proper test that is able to say no, see [[hypothesis-testing#step0|“Hypothesis Testing & p-Values”]]. {.take}
+**Where this chapter stops.** “Confirmation bias” is a big bag holding at least three things: being partial when we search, when we read, and when we remember. The game shows only the first, and the players had no feelings about the answer. Nor will they in the next chapter; feelings arrive in Chapter 3. For how to design a proper test that is able to say no, see [[hypothesis-testing#step0|“Hypothesis Testing & p-Values”]]. A manager’s overall impression goes looking for examples in the same way; see [[why-performance-ratings-go-wrong#ch2|Why Performance Reviews Go Wrong, chapter 2]]. {.take}
 
 ## The Wason card task: why don’t we turn the card that could prove us wrong? {#ch2}
 
@@ -321,7 +321,7 @@ Why does this help a wrong belief survive? Because **if you do not remember bein
 
 What can be done? In a 2012 review, Neal Roese and Kathleen Vohs concluded that thinking seriously about how things could have turned out otherwise can reduce it. But the meta-analysis above did not see the various remedies clearly lower the effect. A record made beforehand is safer than an effort made afterwards: **write down your prediction and how sure you are, and date it.** Paper does not change its story.
 
-**Where this chapter stops.** Sometimes it is reasonable to find an event more likely afterwards, because you have learned something. The bias lies in remembering today’s knowledge as yesterday’s. Whether your confidence is accurate in the first place is another subject; see [[why-we-choose-badly#ch5|Chapter 5 of “Why We Choose Badly, Predictably”]]. For why “I’ve got this” is often unreliable when studying, see [[why-we-forget#ch8|Chapter 8 of “Why We Forget What We Studied”]]. {.take}
+**Where this chapter stops.** Sometimes it is reasonable to find an event more likely afterwards, because you have learned something. The bias lies in remembering today’s knowledge as yesterday’s. Whether your confidence is accurate in the first place is another subject; see [[why-we-choose-badly#ch5|Chapter 5 of “Why We Choose Badly, Predictably”]]. For why “I’ve got this” is often unreliable when studying, see [[why-we-forget#ch8|Chapter 8 of “Why We Forget What We Studied”]]. Once a couple has split up, every argument looks like a sign; see [[what-couples-arguments-predict#ch1|Can Arguments Predict Divorce?, chapter 1]]. {.take}
 
 ## What is the Dunning–Kruger effect? There is no “Mount Stupid” in the paper {#ch7}
 

@@ -162,7 +162,7 @@
           "全加器",
           "进位",
           "计算机怎么做加法",
-          "关键路径",
+          "电路关键路径",
           "门延迟"
         ],
         "en": [
@@ -171,7 +171,7 @@
           "full adder",
           "carry propagation",
           "how computers add",
-          "critical path",
+          "critical path in digital circuits",
           "gate delay",
           "how a computer adds numbers"
         ]

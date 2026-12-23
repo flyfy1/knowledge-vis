@@ -320,7 +320,7 @@ window.ESSAY_COPY.en = {
   "site.bl.2": "<a href=\"../../../physics/modern/blackbody-radiation/\">Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve</a>: <a href=\"../../../physics/modern/blackbody-radiation/#step7\">its step 7</a> → <a href=\"#ch6\">this page chapter 6</a>; <a href=\"../../../physics/modern/blackbody-radiation/#step8\">its step 8</a>",
   "site.bl.3": "<a href=\"../../../physics/waves/interference/\">Wave Interference: Constructive vs Destructive, with Examples</a>: <a href=\"../../../physics/waves/interference/#step7\">its step 7</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/eye-vision/\">Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight</a>",
+  "site.rel.1": "<a href=\"../../../variants/claude-code/eye-vision/\">The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens</a>",
   "site.rel.2": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>",
   "site.rel.3": "<a href=\"../../../probability/basics/genetics-probability/\">Genetics & Probability · From Gametes to Phenotypes</a>",
   "site.rel.4": "<a href=\"../../../physics/optics/why-the-sky-is-blue/\">Why Is the Sky Blue?</a>",

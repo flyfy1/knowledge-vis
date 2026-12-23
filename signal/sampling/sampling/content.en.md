@@ -305,7 +305,7 @@ b7off: "Decimate directly"
 b7on: "Blur first, then decimate"
 :::
 
-Decimation only keeps one pixel in every few; nothing in the program draws broad stripes. Switch to “Blur first, then decimate” and the false stripes almost vanish while the sun stays, at the cost of the fine stripes. An average is not an ideal low-pass filter, so a trace remains. {#x7p5 .explain}
+Decimation only keeps one pixel in every few; nothing in the program draws broad stripes. Switch to “Blur first, then decimate” and the false stripes almost vanish while the sun stays, at the cost of the fine stripes. An average is not an ideal low-pass filter, so a trace remains. A watch samples light to count heartbeats, and a swinging arm can make it lock on to the wrong rhythm; see [[what-a-smartwatch-can-measure#ch3|are watch heart rates accurate during exercise]]. {#x7p5 .explain}
 
 ## Common questions about sampling and aliasing {#step9 h2=h9t pre=1}
 

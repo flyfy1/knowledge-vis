@@ -147,7 +147,7 @@ nav2: "Thin strips"
 k2: "Thin strips"
 :::
 
-Still from the area. Cut the time into many thin strips. Within each one the velocity hardly changes, so it is almost a rectangle, and the thinner the strips, the closer their sum is to the area under the line. {#x2p1 .explain}
+Still from the area. Cut the time into many thin strips. Within each one the velocity hardly changes, so it is almost a rectangle, and the thinner the strips, the closer their sum is to the area under the line. When a 3D printer draws a short line, its speed graph is just a small triangle, which is why it cannot go fast; see [[why-3d-prints-fail#ch7|why 3D printing takes so long]]. {#x2p1 .explain}
 
 A car starts from rest, gains 1 m/s every second and drives for 6 s (ending at 6 m/s). Its v–t graph is a slanted line with a triangle beneath it. Is the triangle’s area, ½ × 6 s × 6 m/s = **18 m**, really the distance? Cut the 6 s into N narrow strips and pretend the speed is constant within each one. The **low estimate** uses the speed at the *start* of each strip (steps under the line); the **high estimate** uses the speed at the *end* (steps above it). The true distance is squeezed between them, and the thinner the strips, the closer both staircases hug the line ([[integral#step2|The definite integral: the same trick on a v–t graph is called integration]]). {#s4e .explain}
 

@@ -392,7 +392,7 @@ One more approach sounds the least technical but has experimental support: keep 
 
 What these methods share is that none asks you to win a contest of will at the moment the urge is strongest. They spend the effort before the urge arrives, on the setting and on the plan.
 
-The model's "pull" and "trouble" have no units: whether one unit of trouble is a few seconds or a few yuan depends on the person and the thing. It also treats everyone alike, while in reality the same hassle means something quite different to someone acting out of mere convenience and to someone who badly wants the thing. The average effect of implementation intentions comes from an older meta-analysis, when studies were generally small; recent large studies find smaller effects. {.take}
+The model's "pull" and "trouble" have no units: whether one unit of trouble is a few seconds or a few yuan depends on the person and the thing. It also treats everyone alike, while in reality the same hassle means something quite different to someone acting out of mere convenience and to someone who badly wants the thing. The average effect of implementation intentions comes from an older meta-analysis, when studies were generally small; recent large studies find smaller effects. For where the drive comes from before a habit exists, and why starting is hard, see [[what-keeps-us-going#ch3|Intrinsic vs Extrinsic Motivation, chapter 3]]. For whether turning off notifications helps, see [[what-switching-tasks-costs#ch9|Is Multitasking a Myth?, chapter 9]]. {.take}
 
 ## Which claims hold up {#ch7}
 

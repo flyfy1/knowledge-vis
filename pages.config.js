@@ -90,7 +90,8 @@ window.KNOWLEDGE_SUBTOPICS = {
   "engineering": [
     { id: "control", name: { zh: "控制工程", en: "Control Engineering" } },
     { id: "structures", name: { zh: "结构工程", en: "Structural Engineering" } },
-    { id: "flight", name: { zh: "飞行", en: "Flight" } }
+    { id: "flight", name: { zh: "飞行", en: "Flight" } },
+    { id: "making", name: { zh: "动手制造", en: "Making Things" } }
   ],
   "probability": [
     { id: "basics", name: { zh: "概率基础", en: "Probability Basics" } },
@@ -145,6 +146,7 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "networks", name: { zh: "网络与集体行为", en: "Networks & Collective Behaviour" } },
     { id: "inequality", name: { zh: "贫富与机会", en: "Inequality and Opportunity" } },
     { id: "cooperation", name: { zh: "合作与规则", en: "Cooperation and Rules" } },
+    { id: "work", name: { zh: "工作", en: "Work" } },
     { id: "population", name: { zh: "人口与家庭", en: "Population & Family" } }
   ],
   "earth": [
@@ -165,7 +167,8 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "decision", name: { zh: "判断与决策", en: "Judgement & Decision-Making" } },
     { id: "behaviour", name: { zh: "行为", en: "Behaviour" } },
     { id: "emotion", name: { zh: "情绪与幸福", en: "Emotion & Well-being" } },
-    { id: "social", name: { zh: "社会心理", en: "Social Psychology" } }
+    { id: "social", name: { zh: "社会心理", en: "Social Psychology" } },
+    { id: "motivation", name: { zh: "动力", en: "Motivation" } }
   ],
   "health": [
     { id: "body", name: { zh: "身体", en: "The Body" } },
@@ -377,6 +380,16 @@ window.KNOWLEDGE_ESSAYS = [
   "is-the-golden-ratio-real",
   "why-children-draw-that-way",
   "can-children-wait",
+  "what-keeps-us-going",
+  "what-a-smartwatch-can-measure",
+  "why-projects-run-late",
+  "how-online-ads-pay-a-page",
+  "what-couples-arguments-predict",
+  "why-3d-prints-fail",
+  "why-performance-ratings-go-wrong",
+  "what-switching-tasks-costs",
+  "how-genes-become-traits",
+  "how-negotiation-works",
   "scarcity-moves"
 ];
 
@@ -757,11 +770,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "sampling",
-    title: { zh: "采样与混叠 · 偷看得太懒，就会看错", en: "Sampling & Aliasing · Peek Too Lazily and You'll See It Wrong" },
-    desc: { zh: "车轮在视频里为什么会倒转？采样就是每隔一会儿偷看世界一眼——看得太懒，眼睛会连出一波根本不存在的假信号。奈奎斯特的那条线、44.1 kHz 的由来，都在这里亲手玩明白。", en: "Why do wheels spin backwards on video? Sampling is peeking at the world every so often — peek too lazily and your eyes will invent a signal that was never there. Play with the Nyquist line and the origin of 44.1 kHz until they click." },
-    tags: [{ zh: "采样", en: "Sampling" }, { zh: "混叠", en: "Aliasing" }, { zh: "奈奎斯特", en: "Nyquist" }],
-    category: "signal", subtopic: "sampling", stage: "university", status: "live", path: "signal/sampling/sampling/", created: "2026-10-16",
-    editions: { "claude-code": "variants/claude-code/sampling/" }
+    title: { zh: "采样定理与混叠：奈奎斯特频率、算例与频谱图解", en: "Nyquist Sampling Theorem and Aliasing, with Examples" },
+    desc: { zh: "采样定理：采样率必须高于信号最高频率的两倍，否则会发生混叠。用车轮倒转、录音和条纹图片看懂奈奎斯特频率、折叠公式、频谱复制和抗混叠滤波，附算例与常用采样率表。", en: "Sample at more than twice the highest frequency, or aliasing turns it into a false low one. See it in a backward wheel, a sound and a picture, with the folding formula, examples and a table." },
+    tags: [{ zh: "采样定理", en: "Sampling Theorem" }, { zh: "混叠", en: "Aliasing" }, { zh: "奈奎斯特频率", en: "Nyquist Frequency" }],
+    category: "signal", subtopic: "sampling", stage: "university", status: "live", path: "signal/sampling/sampling/", created: "2026-10-16"
   },
   {
     slug: "trigonometry",
@@ -938,11 +950,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "velocity-vt",
-    title: { zh: "速度与 v-t 图 · 面积就是路", en: "Speed and the v–t Graph · Area Is Distance" },
-    desc: { zh: "先看一场赛跑：位置—时间图像的陡缓就是快慢；换上速度—时间图像，看的是高低、不是陡缓；图像下方的面积，数出来正是走过的路——把加速段切成 4 条、8 条、16 条窄条，台阶和会一步步贴近真路程。", en: "Start with a race: on a position–time graph, steepness is speed. Switch to a velocity–time graph and you read height, not steepness — and the area under the graph counts out exactly the distance travelled. Slice the speeding-up stretch into 4, 8, 16 thin strips and watch the step sums close in on the true distance." },
-    tags: [{ zh: "位置—时间图", en: "Position–Time Graph" }, { zh: "速度—时间图", en: "Velocity–Time Graph" }, { zh: "图像下面积", en: "Area Under Graph" }],
-    category: "physics", subtopic: "mechanics", stage: "junior", status: "live", path: "physics/mechanics/velocity-vt/", created: "2026-10-20",
-    editions: { "claude-code": "variants/claude-code/velocity-vt/" }
+    title: { zh: "v-t 图像怎么看？斜率是加速度，面积是位移", en: "Velocity–Time Graph: Slope, Area, Distance and Examples" },
+    desc: { zh: "v-t 图像三步看懂：高度是速度，斜率是加速度，线下面积是位移。用公交车的例题算出加速度和路程，对比 x-t 图和 v-t 图，附各种图线形状的含义和自测题。", en: "Read a velocity–time graph: height is velocity, slope is acceleration and the area under the line is displacement. Includes a worked bus example, a table of line shapes and a short quiz." },
+    tags: [{ zh: "v-t 图像", en: "Velocity–Time Graph" }, { zh: "位移与路程", en: "Distance" }, { zh: "加速度", en: "Acceleration" }],
+    category: "physics", subtopic: "mechanics", stage: "junior", status: "live", path: "physics/mechanics/velocity-vt/", created: "2026-10-20"
   },
   {
     slug: "integral",
@@ -969,11 +980,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "lens",
-    title: { zh: "凸透镜成像 · 远近变像", en: "The Convex Lens · Near or Far, the Image Transforms" },
-    desc: { zh: "蜡烛离凸透镜的远近一变，像的大小、正倒、实虚全跟着变：越过二倍焦距，像由大变小；越过一倍焦距，像从光屏上跳进眼睛里——实像能被屏接住，虚像接不住、只能看。三条特殊光线，就能把像画出来。", en: "Slide a candle toward a convex lens and everything about its image changes — size, orientation, real or virtual. Cross twice the focal length and the image starts shrinking; cross one focal length and it leaps off the screen into your eye: a real image can be caught on a screen, a virtual one can only be seen. Three special rays are all it takes to draw exactly where the image lands." },
-    tags: [{ zh: "焦距", en: "Focal Length" }, { zh: "实像与虚像", en: "Real & Virtual Images" }, { zh: "放大镜", en: "The Magnifier" }],
-    category: "physics", subtopic: "optics", stage: "junior", status: "live", path: "physics/optics/lens/", created: "2026-10-20",
-    editions: { "claude-code": "variants/claude-code/lens/" }
+    title: { zh: "凸透镜成像规律：表格、光路图、公式与例题", en: "Convex Lens Images: Ray Diagrams, Table and Lens Formula" },
+    desc: { zh: "凸透镜成像规律一张表看懂：物距大于 2f 倒立缩小，f 到 2f 之间倒立放大，小于 f 正立放大虚像。可拖动的光路图，附透镜公式 1/f = 1/u + 1/v 的例题和常见问题。", en: "See where a convex lens puts the image: beyond 2f reduced, between f and 2f enlarged, inside f virtual. Drag the candle in a live ray diagram, then use 1/f = 1/u + 1/v in worked examples." },
+    tags: [{ zh: "凸透镜", en: "Convex Lens" }, { zh: "透镜成像", en: "Image Formation" }, { zh: "焦距", en: "Focal Length" }],
+    category: "physics", subtopic: "optics", stage: "junior", status: "live", path: "physics/optics/lens/", created: "2026-10-20"
   },
   {
     slug: "interference",
@@ -1077,19 +1087,17 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "day-night-rotation",
-    title: { zh: "昼夜交替 · 地球自己在转", en: "Day and Night · The Earth Itself Is Turning" },
-    desc: { zh: "不是太阳绕着我们跑：地球绕着自己的轴转，每个地方轮流朝向太阳，于是有了昼夜。转满一圈是一天；站在转动的地面上看，太阳就成了东升西落。", en: "The Sun does not circle us: the Earth spins on its own axis and every place takes its turn facing the Sun — that is day and night. One full turn makes a day, and standing on the turning ground, the Sun appears to rise in the east and set in the west." },
-    tags: [{ zh: "地球自转", en: "Earth's Rotation" }, { zh: "晨昏线", en: "The Terminator" }, { zh: "太阳东升西落", en: "Sunrise in the East" }],
-    category: "earth", subtopic: "astronomy", stage: "primary", status: "live", path: "earth/astronomy/day-night-rotation/", created: "2026-10-20",
-    editions: { "claude-code": "variants/claude-code/day-night-rotation/" }
+    title: { zh: "为什么有白天和黑夜？地球自转与昼夜交替的原因", en: "What Causes Day and Night? The Earth’s Rotation Explained" },
+    desc: { zh: "白天黑夜是地球自转造成的：朝着太阳的一半是白天，背着的一半是黑夜，约 24 小时转一圈。动画演示昼夜交替、晨昏线、太阳东升西落、各地时刻和自转速度，附小测验。", en: "Day and night happen because the Earth spins once every 24 hours: the half facing the Sun has day, the other half night. Watch it turn, see why the Sun rises in the east, and take a quiz." },
+    tags: [{ zh: "白天和黑夜", en: "Day and Night" }, { zh: "地球自转", en: "Earth’s Rotation" }, { zh: "晨昏线", en: "Terminator" }],
+    category: "earth", subtopic: "astronomy", stage: "primary", status: "live", path: "earth/astronomy/day-night-rotation/", created: "2026-10-20"
   },
   {
     slug: "mass-conservation",
-    title: { zh: "质量守恒 · 原子一个都不丢", en: "Mass Conservation · Not a Single Atom Lost" },
-    desc: { zh: "化学反应看起来变重变轻，原子却一个不多、一个不少，只是重新排队。这一页把反应拆开逐个原子数，再用天平对账：敞口跑掉的气体、从空气里加入的氧，都逃不过这本账。", en: "Reactions seem to gain or lose weight, yet not a single atom is created or destroyed — they only reshuffle. Take reactions apart and count atoms one by one, then settle it on a balance: escaping gas and oxygen joining from the air both show up in the ledger." },
-    tags: [{ zh: "原子重排", en: "Atom Rearrangement" }, { zh: "配平", en: "Balancing" }, { zh: "气体逸出", en: "Escaping Gas" }],
-    category: "chemistry", subtopic: "reactions", stage: "junior", status: "live", path: "chemistry/reactions/mass-conservation/", created: "2026-10-21",
-    editions: { "claude-code": "variants/claude-code/mass-conservation/" }
+    title: { zh: "质量守恒定律：内容、原因、计算与敞口实验", en: "Law of Conservation of Mass: Definition, Examples and Math" },
+    desc: { zh: "参加化学反应的各物质质量总和，等于生成的各物质质量总和，因为原子只是重新组合。用天平实验看懂密闭和敞口的区别，附计算例题、六个反应的质量表和常见问题。", en: "In a chemical reaction the total mass of the reactants equals the total mass of the products, because atoms are only rearranged. See it on a balance, then work through examples and a table." },
+    tags: [{ zh: "质量守恒定律", en: "Conservation of Mass" }, { zh: "化学方程式", en: "Chemical Equations" }, { zh: "原子", en: "Atoms" }],
+    category: "chemistry", subtopic: "reactions", stage: "junior", status: "live", path: "chemistry/reactions/mass-conservation/", created: "2026-10-21"
   },
   {
     slug: "cell-structure",
@@ -1458,11 +1466,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "buoyancy-archimedes",
-    title: { zh: "浮力与阿基米德", en: "Buoyancy & Archimedes" },
-    desc: { zh: "把物体慢慢浸入水里，弹簧秤读数一路掉下去——掉的那部分恰好等于被它排开的水的重量。", en: "Lower an object into water and the spring scale reading keeps dropping — by exactly the weight of the water it pushes aside." },
-    tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
-    category: "physics", subtopic: "matter", stage: "junior", status: "live", path: "physics/matter/buoyancy-archimedes/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/buoyancy-archimedes/" }
+    title: { zh: "浮力与阿基米德原理：公式、算例与浮沉条件", en: "Buoyancy and Archimedes’ Principle: Formula and Examples" },
+    desc: { zh: "浮力等于物体排开的液体受到的重力：F浮 = ρ液 g V排。用弹簧秤和溢水杯看懂阿基米德原理，附算例、浸没比例表和浮沉条件，并解释钢船为什么能浮。", en: "Buoyant force equals the weight of the fluid displaced: F = ρgV. See Archimedes’ principle with a spring scale and an overflow can, then use worked examples to tell what floats and why steel ships do." },
+    tags: [{ zh: "浮力", en: "Buoyancy" }, { zh: "阿基米德原理", en: "Archimedes’ Principle" }, { zh: "浮沉条件", en: "Float or Sink" }],
+    category: "physics", subtopic: "matter", stage: "junior", status: "live", path: "physics/matter/buoyancy-archimedes/", created: "2026-10-30"
   },
   {
     slug: "combustion-triangle",
@@ -1473,11 +1480,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "conic-sections",
-    title: { zh: "圆锥曲线", en: "Conic Sections" },
-    desc: { zh: "圆、椭圆、抛物线、双曲线看起来毫不相干，其实是同一个圆锥被不同角度的平面切出来的一家人，一个离心率 e 就能把它们连成一条线。", en: "Circle, ellipse, parabola and hyperbola look unrelated, yet they are one family cut from the same cone by planes at different angles — and a single number, the eccentricity e, strings them on one line." },
-    tags: [{ zh: "数学基础", en: "Mathematical Foundations" }],
-    category: "math", subtopic: "geometry", stage: "senior", status: "live", path: "math/geometry/conic-sections/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/conic-sections/" }
+    title: { zh: "圆锥曲线：椭圆、抛物线、双曲线的定义、方程与离心率", en: "Conic Sections: Ellipse, Parabola, Hyperbola, Equations" },
+    desc: { zh: "圆、椭圆、抛物线、双曲线怎样从同一个圆锥切出来？一张表对照定义、标准方程和离心率 e，附焦点计算例题、用判别式 B² − 4AC 认曲线，以及可以动手拖的图。", en: "How one cone gives a circle, ellipse, parabola and hyperbola. A table of definitions, standard equations and eccentricity, worked examples, the B² − 4AC test, and figures you can drag." },
+    tags: [{ zh: "圆锥曲线", en: "Conic Sections" }, { zh: "椭圆", en: "Ellipse" }, { zh: "离心率", en: "Eccentricity" }],
+    category: "math", subtopic: "geometry", stage: "senior", status: "live", path: "math/geometry/conic-sections/", created: "2026-10-30"
   },
   {
     slug: "contour-lines",
@@ -1488,11 +1494,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "density",
-    title: { zh: "密度", en: "Density" },
-    desc: { zh: "同样大的铁块和木块，天平一称就分出高下——「每立方厘米里装了多少质量」就是密度。", en: "An iron block and a wood block of the same size: one weighing tells them apart. Density is how much mass fits in each cubic centimetre." },
-    tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
-    category: "physics", subtopic: "matter", stage: "junior", status: "live", path: "physics/matter/density/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/density/" }
+    title: { zh: "密度是什么？公式、单位换算与常见物质密度表", en: "Density: Formula, Units, Table and How to Calculate It" },
+    desc: { zh: "密度是单位体积的质量，ρ = m/V。讲清公式和 g/cm³ 与 kg/m³ 的换算，附常见物质密度表、算例，用排水法测不规则物体，并解释物体的浮沉。", en: "Density is mass per unit volume, ρ = m/V. Learn the formula and units, convert g/cm³ to kg/m³, look up common materials in a table, and measure an irregular object by displacement." },
+    tags: [{ zh: "密度", en: "Density" }, { zh: "密度公式", en: "Density Formula" }, { zh: "排水法", en: "Displacement Method" }],
+    category: "physics", subtopic: "matter", stage: "junior", status: "live", path: "physics/matter/density/", created: "2026-10-30"
   },
   {
     slug: "dissolution-saturation",
@@ -1512,11 +1517,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "doppler-effect",
-    title: { zh: "多普勒效应 · 驶近变尖，驶远变沉", en: "The Doppler Effect · Higher as It Approaches, Lower as It Leaves" },
-    desc: { zh: "一个发声的源在运动，波前被挤密或拉疏；从波前的间距算出听到的频率，再到掠过时的音调曲线和超音速的马赫锥。", en: "A sound source moves, and its wavefronts bunch up or stretch out; from the wavefront spacing work out the heard frequency, then the pitch curve of a pass-by and the Mach cone." },
-    tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
-    category: "physics", subtopic: "waves", stage: "senior", status: "live", path: "physics/waves/doppler-effect/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/doppler-effect/" }
+    title: { zh: "多普勒效应：公式、原理、例题与救护车警笛", en: "Doppler Effect: Formula, Examples and Why Sirens Drop" },
+    desc: { zh: "声源和听者彼此靠近时听到的频率变高，远离时变低：f′ = f(c ± u)/(c ∓ v)。用动画数波峰，附警笛例题、四种情况对照表、斜向运动、回声测速、马赫锥和常见问题。", en: "Moving closer raises the frequency you hear, moving apart lowers it: f′ = f(c ± u)/(c ∓ v). See why by counting wave crests, with a siren worked out, a table of cases, radar and sonic booms." },
+    tags: [{ zh: "多普勒效应", en: "Doppler Effect" }, { zh: "声波", en: "Sound Waves" }, { zh: "马赫锥", en: "Mach Cone" }],
+    category: "physics", subtopic: "waves", stage: "senior", status: "live", path: "physics/waves/doppler-effect/", created: "2026-10-30"
   },
   {
     slug: "electric-fields",
@@ -1566,19 +1570,17 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "food-web",
-    title: { zh: "食物网", en: "Food Webs" },
-    desc: { zh: "草、兔、狐连成网——吃与被吃把能量一层层往上送，网里任何一个结点变了，别处也会跟着变。", en: "Grass, rabbit, fox joined into a web — eating and being eaten passes energy up level by level, and a change at any node ripples to others." },
-    tags: [{ zh: "生物", en: "Biology" }],
-    category: "biology", subtopic: "ecology", stage: "junior", status: "live", path: "biology/ecology/food-web/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/food-web/" }
+    title: { zh: "食物链和食物网：区别、箭头方向、营养级与能量传递", en: "Food Chain vs Food Web: Arrows, Trophic Levels, Energy" },
+    desc: { zh: "食物链是一条线，食物网是许多条链交织成的网。箭头从被吃的指向吃它的。用一个池塘学会数食物链、排营养级、算能量传递，看少了一种生物会怎样，附例题和问答。", en: "A food chain is one path; a food web is many chains joined. Arrows point from the eaten to the eater. Count chains, find trophic levels and work out energy." },
+    tags: [{ zh: "食物链", en: "Food Chain" }, { zh: "食物网", en: "Food Web" }, { zh: "营养级", en: "Trophic Level" }],
+    category: "biology", subtopic: "ecology", stage: "junior", status: "live", path: "biology/ecology/food-web/", created: "2026-10-30"
   },
   {
     slug: "isomers",
-    title: { zh: "同分异构体 · 同一组原子，不同的拼法", en: "Isomers · The Same Atoms, Put Together Differently" },
-    desc: { zh: "分子式相同、原子连接方式不同，就是不同的分子：数骨架、判断“画法不同还是分子不同”，再看单键与双键怎样让镜像般的异构体分得开。", en: "Same molecular formula, different connections between atoms, means different molecules: count the skeletons, tell \"drawn differently\" from \"really different\", and see why double bonds keep cis and trans apart." },
-    tags: [{ zh: "化学", en: "Chemistry" }],
-    category: "chemistry", subtopic: "matter", stage: "senior", status: "live", path: "chemistry/matter/isomers/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/isomers/" }
+    title: { zh: "同分异构体：定义、类型、判断方法与数目（附例题）", en: "Isomers: Definition, Types, Examples and How to Count" },
+    desc: { zh: "同分异构体是分子式相同、结构不同的化合物。讲清碳链异构、位置异构、官能团异构和顺反异构，怎样判断两个结构是否同一种，C₄H₁₀ 到 C₈H₁₈ 各有几种，附例题。", en: "Isomers have the same molecular formula but different structures. See the types with examples, how to tell two drawings apart, and how many isomers C₄H₁₀ to C₈H₁₈ have." },
+    tags: [{ zh: "同分异构体", en: "Isomers" }, { zh: "构造异构", en: "Structural Isomers" }, { zh: "顺反异构", en: "Cis–trans" }],
+    category: "chemistry", subtopic: "matter", stage: "senior", status: "live", path: "chemistry/matter/isomers/", created: "2026-10-30"
   },
   {
     slug: "kinetic-theory",
@@ -1597,27 +1599,24 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "magnetic-force",
-    title: { zh: "磁场与洛伦兹力 · 力总是垂直于速度", en: "Magnetic Force · The Force Is Always Sideways to the Velocity" },
-    desc: { zh: "从一个带电粒子在磁场里“拐弯”出发，推出圆半径、周期，再用它称离子质量、挑选速度。", en: "Start with a charged particle bending in a magnetic field, derive its radius and period, then use them to weigh ions and pick out a speed." },
-    tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
-    category: "physics", subtopic: "electromagnetism", stage: "senior", status: "live", path: "physics/electromagnetism/magnetic-force/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/magnetic-force/" }
+    title: { zh: "洛伦兹力：公式、左手定则、圆周运动半径与周期", en: "Magnetic Force on a Moving Charge: F = qvB and r = mv/qB" },
+    desc: { zh: "洛伦兹力 F = qvB，方向用左手定则判断，始终垂直于速度，不做功。由它推出圆周运动半径 r = mv/(qB) 和周期 T = 2πm/(qB)，附质子、电子算例、速度选择器和质谱仪。", en: "The magnetic force on a moving charge is F = qvB, always at right angles to the velocity. See the right-hand rule, the circle r = mv/qB and its period, with worked examples and applications." },
+    tags: [{ zh: "洛伦兹力", en: "Lorentz Force" }, { zh: "左手定则", en: "Right-Hand Rule" }, { zh: "质谱仪", en: "Mass Spectrometer" }],
+    category: "physics", subtopic: "electromagnetism", stage: "senior", status: "live", path: "physics/electromagnetism/magnetic-force/", created: "2026-10-30"
   },
   {
     slug: "meiosis",
-    title: { zh: "减数分裂 · 洗牌、切半，造配子", en: "Meiosis · Shuffle, Halve, Make Gametes" },
-    desc: { zh: "染色体成对配对、交换片段、先分开同源染色体再分开姐妹染色单体：一个二倍体细胞变成四个互不完全相同的单倍体配子。", en: "Chromosomes pair up, swap pieces, first separate the homologs and then the sister chromatids: one diploid cell becomes four haploid gametes that are not all alike." },
-    tags: [{ zh: "生物", en: "Biology" }],
-    category: "biology", subtopic: "cells", stage: "senior", status: "live", path: "biology/cells/meiosis/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/meiosis/" }
+    title: { zh: "减数分裂：过程图解、各时期特点、与有丝分裂的区别", en: "Meiosis: Stages, Diagram and How It Differs from Mitosis" },
+    desc: { zh: "减数分裂复制一次、分裂两次，把一个 2n 细胞变成四个 n 的配子。用可拖动的图看清各时期，附染色体与 DNA 数目表、与有丝分裂的对比，讲清交叉互换和不分离。", en: "Meiosis copies DNA once and divides twice, turning one diploid cell into four haploid gametes. Step through each stage, count chromosomes and DNA, compare it with mitosis, and see crossing over." },
+    tags: [{ zh: "减数分裂", en: "Meiosis" }, { zh: "减数分裂与有丝分裂", en: "Meiosis vs Mitosis" }, { zh: "交叉互换", en: "Crossing Over" }],
+    category: "biology", subtopic: "cells", stage: "senior", status: "live", path: "biology/cells/meiosis/", created: "2026-10-30"
   },
   {
     slug: "molecular-shapes",
-    title: { zh: "分子构型 · 电子对互相躲开", en: "Molecular Shapes · Electron Pairs Keeping Out of Each Other's Way" },
-    desc: { zh: "中心原子周围的电子对彼此排斥，自己排成最分散的队形；水为什么弯、甲烷为什么是正四面体，都从这里来。", en: "Electron pairs around a central atom repel one another and settle into the most spread-out arrangement; that is why water is bent and methane is a regular tetrahedron." },
-    tags: [{ zh: "化学", en: "Chemistry" }],
-    category: "chemistry", subtopic: "matter", stage: "senior", status: "live", path: "chemistry/matter/molecular-shapes/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/molecular-shapes/" }
+    title: { zh: "VSEPR 模型与分子的空间构型：形状表、键角与判断方法", en: "Molecular Geometry: VSEPR Chart, Shapes and Bond Angles" },
+    desc: { zh: "怎样判断分子的空间构型？先数电子域和孤对电子，再查表：直线形、平面三角形、四面体、三角锥、V 形等。附键角表、例题、可转动的 3D 模型和极性判断。", en: "Find a molecule’s shape with VSEPR: count bonds and lone pairs, then read the chart of shapes and bond angles. With worked examples, a 3D model and polarity." },
+    tags: [{ zh: "分子构型", en: "Molecular Geometry" }, { zh: "VSEPR", en: "VSEPR" }, { zh: "键角", en: "Bond Angle" }, { zh: "分子极性", en: "Molecular Polarity" }],
+    category: "chemistry", subtopic: "matter", stage: "senior", status: "live", path: "chemistry/matter/molecular-shapes/", created: "2026-10-30"
   },
   {
     slug: "molecules-atoms",
@@ -1636,11 +1635,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "patterns-sequences",
-    title: { zh: "找规律 · 不画也能报出第 100 个", en: "Patterns · Name the 100th Without Drawing It" },
-    desc: { zh: "用火柴棒摆图形：数出前几个，找到“每次多几根”，就能直接算出任意第 n 个。", en: "Build shapes from matchsticks: count the first few, find how many are added each time, then compute any figure n directly." },
-    tags: [{ zh: "数学基础", en: "Mathematical Foundations" }],
-    category: "math", subtopic: "algebra", stage: "primary", status: "live", path: "math/algebra/patterns-sequences/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/patterns-sequences/" }
+    title: { zh: "找规律：怎样找出规律、算出第 n 个（图解和例题）", en: "Number Patterns: How to Find the Rule and the nth Term" },
+    desc: { zh: "找规律的方法：先算相邻两个数的差，差不变就写成「差 × n + 一个数」。用拼桌子和火柴棒图解，算出第 100 个，附常见数列表、差会变的规律、例题和问答。", en: "Find the rule in a number pattern: subtract neighbours, and if the difference stays the same the rule is difference × n plus a number. With pictures, examples and a table." },
+    tags: [{ zh: "找规律", en: "Number Patterns" }, { zh: "第 n 个", en: "nth Term" }, { zh: "等差", en: "Common Difference" }],
+    category: "math", subtopic: "algebra", stage: "primary", status: "live", path: "math/algebra/patterns-sequences/", created: "2026-10-30"
   },
   {
     slug: "periodic-trends",
@@ -1689,11 +1687,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "titration-curves",
-    title: { zh: "滴定曲线 · 终点附近 pH 的“悬崖”", en: "Titration Curves · The pH Cliff Near the End Point" },
-    desc: { zh: "往酸里一滴滴加碱：pH 先缓慢爬升，在等当点附近陡然跳升；指示剂变色要对准这个跳升。", en: "Add base to acid drop by drop: pH creeps up, then leaps near the equivalence point; the indicator must change colour right on that leap." },
-    tags: [{ zh: "化学", en: "Chemistry" }],
-    category: "chemistry", subtopic: "solutions", stage: "senior", status: "live", path: "chemistry/solutions/titration-curves/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/titration-curves/" }
+    title: { zh: "酸碱滴定曲线：化学计量点、突跃范围、pKa 与指示剂选择", en: "Titration Curve Explained: Equivalence Point, pKa, Indicator" },
+    desc: { zh: "滴定曲线怎么看？强酸的化学计量点 pH 是 7，弱酸大于 7，半中和点的 pH 等于 pKa。附可拖动的滴定图、pH 数据表、指示剂变色范围表、浓度计算例题和问答。", en: "How to read an acid–base titration curve: the equivalence point, the half-equivalence point (pH = pKa) and the right indicator, with interactive graphs and an example." },
+    tags: [{ zh: "滴定曲线", en: "Titration Curve" }, { zh: "化学计量点", en: "Equivalence Point" }, { zh: "酸碱指示剂", en: "pH Indicator" }],
+    category: "chemistry", subtopic: "solutions", stage: "senior", status: "live", path: "chemistry/solutions/titration-curves/", created: "2026-10-30"
   },
   {
     slug: "attention-mechanism",
@@ -1760,11 +1757,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "decision-trees",
-    title: { zh: "决策树与信息增益", en: "Decision Trees and Information Gain" },
-    desc: { zh: "每一刀都问一个是非题：怎样挑最能降低混乱度的那一刀，一刀接一刀长成一棵树，又为什么不能长得太深。", en: "Each cut asks a yes/no question: how to pick the cut that reduces disorder the most, grow a tree one cut at a time, and why it should not grow too deep." },
-    tags: [{ zh: "计算与智能", en: "Computing & AI" }],
-    category: "computing", subtopic: "ml", stage: "university", status: "live", path: "computing/ml/decision-trees/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/decision-trees/" }
+    title: { zh: "决策树算法：信息增益怎么算，例题与图解", en: "Decision Tree Algorithm: Entropy, Information Gain, Example" },
+    desc: { zh: "决策树怎样一步步长成：熵、基尼指数和信息增益的公式，「是否打球」经典例题的手算过程，怎样给新数据分类，树太深为什么会过拟合，附可拖动的图和问答。", en: "How a decision tree is built: entropy, Gini and information gain formulas, the play-tennis example worked by hand, classifying a new case, and why deep trees overfit." },
+    tags: [{ zh: "决策树", en: "Decision Tree" }, { zh: "信息增益", en: "Information Gain" }, { zh: "熵", en: "Entropy" }],
+    category: "computing", subtopic: "ml", stage: "university", status: "live", path: "computing/ml/decision-trees/", created: "2026-10-30"
   },
   {
     slug: "embeddings",
@@ -1831,11 +1827,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "moon-phases",
-    title: { zh: "月相 · 从地球看被照亮的那一半", en: "Moon Phases · The Lit Half, Seen from Earth" },
-    desc: { zh: "月亮永远有半边被太阳照亮；我们每晚看到多少，取决于它在轨道上跑到了哪里。", en: "Half the Moon is always lit by the Sun; how much of it we see each night depends on where it is on its orbit." },
-    tags: [{ zh: "地球与太空", en: "Earth & Space" }],
-    category: "earth", subtopic: "astronomy", stage: "primary", status: "live", path: "earth/astronomy/moon-phases/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/moon-phases/" }
+    title: { zh: "月相变化图解：八种月相的名称、顺序、时间和成因", en: "Moon Phases: The 8 Phases in Order, Names and Causes" },
+    desc: { zh: "月相是怎么形成的？八种月相按顺序是新月、蛾眉月、上弦月、盈凸月、满月、亏凸月、下弦月、残月，约 29.5 天一轮。附农历日期、升落时间表、可拖动的图和问答。", en: "What causes the phases of the Moon? See the eight phases in order, from new moon to waning crescent, with a chart of dates, moonrise times and an interactive diagram." },
+    tags: [{ zh: "月相", en: "Moon Phases" }, { zh: "满月", en: "Full Moon" }, { zh: "朔望月", en: "Lunar Month" }],
+    category: "earth", subtopic: "astronomy", stage: "primary", status: "live", path: "earth/astronomy/moon-phases/", created: "2026-10-30"
   },
   {
     slug: "overfitting",
@@ -1863,11 +1858,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "polygon-angles",
-    title: { zh: "多边形内角和 · 撕下来拼一拼", en: "Polygon Angle Sums · Tear and Rearrange" },
-    desc: { zh: "三角形的三个角拼在一起是平角 180°；任何多边形都能剖成三角形，内角和就是 (n − 2) × 180°。", en: "A triangle’s three angles fit together into a straight angle of 180°; any polygon can be cut into triangles, so its interior angles add up to (n − 2) × 180°." },
-    tags: [{ zh: "数学基础", en: "Mathematical Foundations" }],
-    category: "math", subtopic: "geometry", stage: "junior", status: "live", path: "math/geometry/polygon-angles/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/polygon-angles/" }
+    title: { zh: "多边形内角和公式：(n − 2) × 180°，推导、例题与角度表", en: "Interior Angles of a Polygon: Sum Formula, Table, Examples" },
+    desc: { zh: "n 边形内角和 = (n − 2) × 180°，外角和 = 360°。附三角形到十二边形的角度表、由内角求边数的例题，用动画看懂三种推导、凹多边形和正多边形铺地砖。", en: "The interior angles of an n-sided polygon add up to (n − 2) × 180°, the exterior angles to 360°. See why in moving pictures, with a table from triangle to 12-gon and worked examples." },
+    tags: [{ zh: "多边形内角和", en: "Interior Angles" }, { zh: "外角和", en: "Exterior Angles" }, { zh: "正多边形", en: "Regular Polygons" }],
+    category: "math", subtopic: "geometry", stage: "junior", status: "live", path: "math/geometry/polygon-angles/", created: "2026-10-30"
   },
   {
     slug: "probability-frequency",
@@ -1988,11 +1982,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "blackbody-radiation",
-    title: { zh: "黑体辐射 · 热的物体为什么发光", en: "Blackbody Radiation · Why Hot Things Glow" },
-    desc: { zh: "温度越高，颜色从红变白再变蓝；经典理论在紫外一端失败，普朗克的“能量一份一份”把它救了回来。", en: "Hotter things glow from red to white to blue; classical theory fails in the ultraviolet, and Planck’s idea that energy comes in lumps rescues it." },
-    tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
-    category: "physics", subtopic: "modern", stage: "senior", status: "live", path: "physics/modern/blackbody-radiation/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/blackbody-radiation/" }
+    title: { zh: "黑体辐射：普朗克定律、维恩位移定律与辐射曲线", en: "Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve" },
+    desc: { zh: "黑体辐射只由温度决定：峰值波长 λ = b/T，总功率 σT⁴，整条曲线由普朗克定律给出。拖动温度看曲线变化，附太阳、人体、灯丝的数值表和算例，讲清紫外灾难。", en: "Blackbody radiation depends only on temperature. Drag a slider to see the curve change, then use Wien’s law, σT⁴ and Planck’s law, with worked examples and a table from the human body to the Sun." },
+    tags: [{ zh: "黑体辐射", en: "Blackbody Radiation" }, { zh: "普朗克定律", en: "Planck’s Law" }, { zh: "维恩位移定律", en: "Wien’s Law" }],
+    category: "physics", subtopic: "modern", stage: "senior", status: "live", path: "physics/modern/blackbody-radiation/", created: "2026-10-30"
   },
   {
     slug: "carbon-cycle",
@@ -2250,11 +2243,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "taylor-series",
-    title: { zh: "泰勒级数 · 把曲线一项项贴上去", en: "Taylor Series · Patch the Curve Term by Term" },
-    desc: { zh: "多项式一项项加上去，曲线在一点附近被逐段贴合到重合；这是“局部”的逼近，与傅里叶“整体”的逼近恰成对照。", en: "Add a polynomial term by term and the curve gets matched ever farther around one point; this is a “local” approximation, the counterpart of Fourier’s “global” one." },
-    tags: [{ zh: "数学基础", en: "Mathematical Foundations" }],
-    category: "math", subtopic: "calculus", stage: "university", status: "live", path: "math/calculus/taylor-series/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/taylor-series/" }
+    title: { zh: "泰勒级数（泰勒展开）：公式、常用展开式与误差", en: "Taylor Series Formula: Examples, Common Series and Error" },
+    desc: { zh: "泰勒公式把函数写成多项式：系数是 f⁽ᵏ⁾(a)/k!。附 sin、cos、eˣ、ln(1+x) 等常用展开式，用算例和动图讲清误差估计、收敛半径，以及与傅里叶级数的区别。", en: "The Taylor series writes a function as a polynomial with coefficients f⁽ᵏ⁾(a)/k!. See a worked example, a table for sin, cos, eˣ and ln(1+x), the error bound and the radius of convergence." },
+    tags: [{ zh: "泰勒级数", en: "Taylor Series" }, { zh: "麦克劳林级数", en: "Maclaurin Series" }, { zh: "收敛半径", en: "Radius of Convergence" }],
+    category: "math", subtopic: "calculus", stage: "university", status: "live", path: "math/calculus/taylor-series/", created: "2026-10-30"
   },
   {
     slug: "vectors",
@@ -2330,6 +2322,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "画面是平的，远近靠一条规则：离眼睛远一倍，画出来就小一半。这篇讲清消失点从哪来、一点两点三点透视有什么区别、长卷为什么不用一个视点、焦距改不改透视。", en: "Perspective works by one rule: twice as far from the eye, half the size. Where vanishing points come from, 1-, 2- and 3-point perspective, and focal length." },
     tags: [{ zh: "透视", en: "Perspective" }, { zh: "绘画", en: "Drawing" }, { zh: "摄影", en: "Photography" }, { zh: "长文", en: "Long-form Essay" }],
     category: "arts", subtopic: "visual", stage: "senior", status: "live", path: "arts/visual/how-perspective-works/", created: "2026-12-23"
+  },
+  {
+    slug: "how-genes-become-traits",
+    title: { zh: "基因是怎么决定性状的", en: "How Genes Become Traits" },
+    desc: { zh: "基因是怎么决定性状的？亲手把一段真实的 DNA 译成蛋白质，再看基因开关、多基因遗传、身高的遗传率、全基因组关联分析和基因检测的风险分到底说明什么。", en: "How do genes determine traits? Translate real DNA by hand, then see gene expression, polygenic traits, how much of height is genetic, and what risk scores mean." },
+    tags: [{ zh: "生物", en: "Biology" }, { zh: "遗传", en: "Genetics" }, { zh: "基因", en: "Genes" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "biology", subtopic: "cells", stage: "senior", status: "live", path: "biology/cells/how-genes-become-traits/", created: "2026-12-23"
   },
   {
     slug: "how-evolution-works",
@@ -2710,6 +2709,13 @@ window.KNOWLEDGE_PAGES = [
     category: "economics", subtopic: "markets", stage: "university", status: "live", path: "economics/markets/how-electricity-is-priced/", created: "2026-12-02"
   },
   {
+    slug: "how-online-ads-pay-a-page",
+    title: { zh: "网站广告是怎么赚钱的：一次展示背后的竞价", en: "How Ad Auctions Work, and How Much AdSense Pays a Web Page" },
+    desc: { zh: "打开网页的一瞬间，广告位怎样被拍卖？谁在出价，底价和中间商各起什么作用，网站能分到多少，一千次浏览的收入为什么差得很远。", en: "How does a web page earn from ads? How ad auctions work, how much AdSense pays per 1,000 views, who takes a cut on the way, and why earnings vary so widely." },
+    tags: [{ zh: "网络广告", en: "Online Advertising" }, { zh: "拍卖", en: "Auctions" }, { zh: "互联网", en: "The Web" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "economics", subtopic: "markets", stage: "senior", status: "live", path: "economics/markets/how-online-ads-pay-a-page/", created: "2026-12-23"
+  },
+  {
     slug: "when-buyers-cant-see-quality",
     title: { zh: "看不清质量的时候：柠檬市场与保险", en: "When Buyers Can't See Quality: Lemons and Insurance" },
     desc: { zh: "二手车市场为什么烂车多？保险为什么要免赔额、要体检？医保为什么要大家都参加？银行为什么宁可不借也不涨利率？这篇从期望和风险厌恶讲起：风险池化、柠檬市场、保险的死亡螺旋、免赔额菜单、信号、道德风险、信贷配给和信用分，八个可以动手的模型，最后是大数据定价、基因信息和医保参保规则的前沿。", en: "Why are used-car lots full of lemons? Why does insurance come with deductibles and medical exams? Why should everyone join public health insurance, and why will a bank refuse a loan rather than raise the rate? Starting from expected value and risk aversion: risk pooling, the market for lemons, the insurance death spiral, deductible menus, signalling, moral hazard, credit rationing and credit scores, with eight hands-on models, ending at the frontier of data-driven pricing, genetic information and enrolment rules." },
@@ -2806,6 +2812,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "飞机能飞，是因为机翼不停地把空气往下推，空气也以同样大的力往上托机翼。这篇讲清“等时说”错在哪、升力从哪来、为什么会失速、没有动力能滑多远、航程由什么决定。", en: "Planes fly because their wings keep pushing air down, and the air pushes back up. What makes lift, why the equal-time story is wrong, and why planes stall." },
     tags: [{ zh: "空气动力学", en: "Aerodynamics" }, { zh: "飞行", en: "Flight" }, { zh: "流体", en: "Fluids" }, { zh: "长文", en: "Long-form Essay" }],
     category: "engineering", subtopic: "flight", stage: "senior", status: "live", path: "engineering/flight/why-planes-fly/", created: "2026-12-22"
+  },
+  {
+    slug: "why-3d-prints-fail",
+    title: { zh: "3D 打印是怎么打出来的，又为什么会失败", en: "How 3D Printing Works, and Why Prints Fail" },
+    desc: { zh: "3D 打印件为什么会翘边、拉丝、从平台上脱落、沿着层断开？从塑料受热、冷却和收缩讲起，分清哪些有测量、哪些是经验，最后给出每种毛病该先改的一件事。", en: "Why do 3D prints warp, string, come loose or split between layers? The physics of heat, shrinkage and flow, and the one thing to change first for each fault." },
+    tags: [{ zh: "3D 打印", en: "3D Printing" }, { zh: "制造", en: "Making" }, { zh: "材料", en: "Materials" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "engineering", subtopic: "making", stage: "senior", status: "live", path: "engineering/making/why-3d-prints-fail/", created: "2026-12-23"
   },
   {
     slug: "why-bridges-stand",
@@ -3130,6 +3143,13 @@ window.KNOWLEDGE_PAGES = [
     category: "psychology", subtopic: "cognition", stage: "senior", status: "live", path: "psychology/cognition/how-the-brain-divides-its-work/", created: "2026-12-23"
   },
   {
+    slug: "what-switching-tasks-costs",
+    title: { zh: "一心多用真的行吗：切换任务要付多少代价", en: "Is Multitasking a Myth? What Context Switching Costs Your Attention" },
+    desc: { zh: "切换任务到底慢多少？“浪费40%”“23分钟才能专心”从哪来？自己测一次，再看注意力残留、多任务、开车用手机、番茄钟和关通知各有多少证据。", en: "How much does task switching slow you down? Test yourself, then trace the 40% and 23-minute claims, attention residue, phones at the wheel and Pomodoro." },
+    tags: [{ zh: "注意力", en: "Attention" }, { zh: "多任务", en: "Multitasking" }, { zh: "证据", en: "Evidence" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "psychology", subtopic: "cognition", stage: "senior", status: "live", path: "psychology/cognition/what-switching-tasks-costs/", created: "2026-12-23"
+  },
+  {
     slug: "why-we-believe-wrong-things",
     title: { zh: "确认偏误和达克效应：聪明人为什么也会信错", en: "Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things" },
     desc: { zh: "确认偏误是什么？达克效应是真的吗，还是统计造成的？纠正错误信息会适得其反吗？亲手玩 2-4-6 游戏，拆开那张著名的图，再看什么办法有用、有多大用。", en: "What confirmation bias is, whether the Dunning–Kruger effect is real or a statistical artifact, if corrections backfire, and what helps, by how much." },
@@ -3165,6 +3185,20 @@ window.KNOWLEDGE_PAGES = [
     category: "psychology", subtopic: "emotion", stage: "senior", status: "live", path: "psychology/emotion/what-stress-does/", created: "2026-12-22"
   },
   {
+    slug: "what-keeps-us-going",
+    title: { zh: "内在动机和外在动机：干劲是从哪来的", en: "Intrinsic vs Extrinsic Motivation: Where Motivation Comes From" },
+    desc: { zh: "内在动机和外在动机有什么区别？为什么开头最难、中段最没劲，奖励会不会毁掉兴趣，目标和意志力到底管不管用：看证据有多大，再动手试模型。", en: "Intrinsic vs extrinsic motivation explained: why starting is hard, why effort sags midway, whether rewards kill interest, and what goals and willpower do." },
+    tags: [{ zh: "动机", en: "Motivation" }, { zh: "拖延", en: "Procrastination" }, { zh: "工作与激励", en: "Work and Incentives" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "psychology", subtopic: "motivation", stage: "senior", status: "live", path: "psychology/motivation/what-keeps-us-going/", created: "2026-12-23"
+  },
+  {
+    slug: "what-couples-arguments-predict",
+    title: { zh: "夫妻吵架能预测离婚吗：研究到底发现了什么", en: "Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen" },
+    desc: { zh: "看伴侣吵一刻钟，真能九成准确地预测离婚？拆开这个数字，再看四骑士、五比一、一个追一个躲、伴侣咨询的效果，以及研究说不了什么。", en: "Can 15 minutes of arguing predict divorce with 90% accuracy? A look at that claim, the four horsemen, the 5:1 ratio, and whether couples therapy works." },
+    tags: [{ zh: "亲密关系", en: "Relationships" }, { zh: "心理学", en: "Psychology" }, { zh: "统计", en: "Statistics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "psychology", subtopic: "social", stage: "senior", status: "live", path: "psychology/social/what-couples-arguments-predict/", created: "2026-12-23"
+  },
+  {
     slug: "why-we-go-along",
     title: { zh: "明明看得出别人错了，为什么还是跟着说", en: "Why We Go Along with Others" },
     desc: { zh: "阿希的线段实验里三分之一的回答跟了明显错的多数；米尔格拉姆的电击实验和斯坦福监狱实验后来被翻出档案重读；旁观的人越多，每个人越不伸手；人人私下反对、又都以为别人赞成。这篇从从众的两种理由讲起，五个可以动手的模型，再看哪些经典实验站住了，最后是线上从众的前沿和让一屋子人敢说不同意见的办法。", en: "In Asch's line experiment a third of the answers followed an obviously wrong majority; Milgram's shock studies and the Stanford Prison Experiment were later reread from their archives; the more people stand by, the less each one acts; everyone privately disagrees and assumes everyone else agrees. Starting from the two reasons people conform, with five hands-on models; then which classic experiments held up, the frontier of conformity online, and how to get a room to voice disagreement." },
@@ -3198,6 +3232,34 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "生育率今天降下来，为什么人口要几十年后才开始减，而且很难再升回去？从人口金字塔和总和生育率讲起：2.1 为什么是更替水平，推迟生育怎样让数字暂时偏低，人口惯性怎样让已经出生的人决定未来三十年，人口转变的几个阶段和生育率下降的原因，东亚为什么低到 1 以下，鼓励生育的政策效果有多大，老龄化怎样改变养老金的账，联合国和 IHME 的预测为什么不同。六个可以动手的模型，最后是 2026 年的前沿和读人口新闻的五个问题。", en: "If fertility falls today, why does a population take decades to start shrinking, and why is it so hard to turn back? Starting from the population pyramid and the total fertility rate: why 2.1 is the replacement level, how postponing births pushes the numbers down for a while, how population momentum lets the people already born set the next thirty years, the stages of the demographic transition and why fertility falls, why East Asia has fallen to around one child per woman or below, how much pro-natal policies achieve, how ageing changes the arithmetic of pensions, and why the UN and IHME projections differ. Six hands-on models, ending with the 2026 frontier and five questions for reading population news." },
     tags: [{ zh: "人口学", en: "Demography" }, { zh: "生育率", en: "Fertility" }, { zh: "老龄化", en: "Population Ageing" }, { zh: "人口预测", en: "Population Projections" }, { zh: "长文", en: "Long-form Essay" }],
     category: "society", subtopic: "population", stage: "senior", status: "live", path: "society/population/why-fewer-babies/", created: "2026-12-10"
+  },
+  {
+    slug: "how-negotiation-works",
+    title: { zh: "谈判技巧背后的道理：底线、BATNA 和先开价", en: "How Negotiation Works: BATNA, First Offers and Fair Splits" },
+    desc: { zh: "谈判最后落在哪里，由什么决定？BATNA 是什么，该不该先开价，几件事一起谈为什么能让两边都多得？哪些谈判技巧有证据，哪些只是流传？配五个可以动手的模型。", en: "What decides where a negotiation ends? What a BATNA is, whether to make the first offer, how both sides can gain, and which tactics have evidence behind them." },
+    tags: [{ zh: "谈判", en: "Negotiation" }, { zh: "博弈", en: "Game Theory" }, { zh: "公平", en: "Fairness" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "society", subtopic: "work", stage: "senior", status: "live", path: "society/work/how-negotiation-works/", created: "2026-12-23"
+  },
+  {
+    slug: "why-performance-ratings-go-wrong",
+    title: { zh: "绩效考核为什么常常不准：评分者、强制分布和彼得原理", en: "Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle" },
+    desc: { zh: "同一个人换个主管，分数就变了。绩效评分里有多少是被评的人，有多少是打分的人？强制分布、末位淘汰和彼得原理有什么证据，哪些办法真能让评分准一点？", en: "How accurate are performance reviews? What studies say about rater bias, forced ranking, the bell curve and the Peter principle, and what makes ratings fairer." },
+    tags: [{ zh: "绩效考核", en: "Performance Reviews" }, { zh: "测量", en: "Measurement" }, { zh: "统计", en: "Statistics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "society", subtopic: "work", stage: "senior", status: "live", path: "society/work/why-performance-ratings-go-wrong/", created: "2026-12-23"
+  },
+  {
+    slug: "why-projects-run-late",
+    title: { zh: "项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律", en: "Why Projects Run Late: The Planning Fallacy, Critical Path and Brooks's Law" },
+    desc: { zh: "每一步的估计都不离谱，项目为什么还是晚？从偏斜的工期、互相等待和排队讲到规划谬误、关键路径、布鲁克斯定律，以及哪些办法真有证据。", en: "Why do projects run late even when every estimate is fair? Skewed tasks, waiting on other teams, the planning fallacy, Brooks's law, and what helps." },
+    tags: [{ zh: "项目管理", en: "Project Management" }, { zh: "估时", en: "Estimation" }, { zh: "概率", en: "Probability" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "society", subtopic: "work", stage: "senior", status: "live", path: "society/work/why-projects-run-late/", created: "2026-12-23"
+  },
+  {
+    slug: "what-a-smartwatch-can-measure",
+    title: { zh: "智能手表准吗：心率、血压、睡眠和卡路里是怎么测的", en: "How Accurate Are Smartwatches? What They Measure and What They Guess" },
+    desc: { zh: "手表上的数字，哪些是量出来的，哪些是猜出来的？从一束绿光讲起，看心率、心率变异性、血氧、卡路里、睡眠和血压各有多少证据，以及房颤提醒响了有几成是真的。", en: "How accurate are smartwatches for heart rate, HRV, blood oxygen, calories, sleep and blood pressure? What is measured, what is guessed, and what alerts mean." },
+    tags: [{ zh: "智能手表", en: "Smartwatches" }, { zh: "心率", en: "Heart Rate" }, { zh: "心率变异性", en: "Heart Rate Variability" }, { zh: "测量误差", en: "Measurement Error" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "tech", subtopic: "devices", stage: "senior", status: "live", path: "tech/devices/what-a-smartwatch-can-measure/", created: "2026-12-23"
   },
   {
     slug: "how-a-solar-cell-works",

@@ -48,6 +48,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch8.limit",
+   "to": "how-online-ads-pay-a-page",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch10.p2",
    "to": "what-a-frontier-model-takes",
    "anchor": "ch10"
@@ -55,6 +60,11 @@
   {
    "from": "ch10.o2",
    "to": "why-a-few-firms-win",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch10.limit",
+   "to": "how-online-ads-pay-a-page",
    "anchor": "ch7"
   }
  ],
@@ -83,6 +93,19 @@
     {
      "from": "ch2",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-online-ads-pay-a-page",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch7"
+    },
+    {
+     "from": "ch10",
+     "to": "ch10"
     }
    ]
   },

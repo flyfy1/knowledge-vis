@@ -48,6 +48,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch5.limit",
+   "to": "what-keeps-us-going",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch6.limit",
    "to": "what-stress-does",
    "anchor": "ch4"
@@ -61,6 +66,11 @@
    "from": "ch9.p1",
    "to": "why-we-choose-badly",
    "anchor": "ch7"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "how-genes-become-traits",
+   "anchor": "ch7"
   }
  ],
  "backlinks": [
@@ -69,6 +79,15 @@
    "links": [
     {
      "from": "ch8",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "what-keeps-us-going",
+   "links": [
+    {
+     "from": "ch5",
      "to": "ch5"
     }
    ]

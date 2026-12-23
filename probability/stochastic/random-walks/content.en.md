@@ -171,7 +171,7 @@ The default is a bead of radius 0.5 µm in water at 20 °C: D = {=ch3.Db} µm²/
 
 Drag the radius to its minimum (0.5 nm, about the size of a sugar molecule) and D is roughly {=ch3.Dm} µm²/s: 10 µm takes only {=ch3.m10} seconds, but 1 cm takes {=ch3.m1cm} days. That is the other face of the square-root law: **ten times the distance takes a hundred times as long**. Diffusion moves things quickly across a cell (see [[membrane-transport]]), sugar in unstirred tea takes ages, and any animal bigger than a speck needs a circulation.
 
-The Stokes–Einstein relation treats a molecule as a small sphere in water, so for small molecules it is only an order-of-magnitude estimate. Einstein's ⟨x²⟩ = 2Dt also fails over very short times, where the particle still carries its inertia; chapter 8 describes the 2010 measurement. The spread of farming into Europe has been worked out as diffusion of something that also multiplies; see [[why-farming-began#ch9|The Neolithic Revolution, chapter 9]]. {.take}
+The Stokes–Einstein relation treats a molecule as a small sphere in water, so for small molecules it is only an order-of-magnitude estimate. Einstein's ⟨x²⟩ = 2Dt also fails over very short times, where the particle still carries its inertia; chapter 8 describes the 2010 measurement. The spread of farming into Europe has been worked out as diffusion of something that also multiplies; see [[why-farming-began#ch9|The Neolithic Revolution, chapter 9]]. Two layers of a 3D print also bond by chains wandering across the boundary in this way; see [[why-3d-prints-fail#ch2|How 3D Printing Works, and Why Prints Fail, chapter 2]]. {.take}
 
 ## Drift plus noise: geometric Brownian motion {#ch4}
 
@@ -298,7 +298,7 @@ The answer changes a lot from era to era. In 1971–1989 the correlation between
 
 Taking all eras together, the one-month variance ratio is {=ch5.allvr21}, just above the top of the range, {=ch5.allhi21}, but that comes mostly from the 1970s and 1980s. Researchers have also recorded two patterns pointing opposite ways. Comparing individual shares with each other: shares that rose most over the past 3–12 months tend to keep beating the rest over the next 3–12 months (momentum; Jegadeesh and Titman, 1993). In the time series of portfolios and whole-market indexes: 3–5-year returns tend to reverse (Fama and French with size-sorted portfolios, Poterba and Summers with market indexes and variance ratios, both 1988). Such patterns often weaken once published: McLean and Pontiff (2016) looked at 97 predictors and found average returns 58% lower after publication than in the original samples.
 
-The shuffled band is only a rough test: shuffling also destroys volatility clustering, which makes the variance ratio itself noisier, so the band is drawn too narrow and "outside the band" is not strict statistical significance. Conclusions from one index and one data source do not carry over automatically to other markets. {.take}
+The shuffled band is only a rough test: shuffling also destroys volatility clustering, which makes the variance ratio itself noisier, so the band is drawn too narrow and "outside the band" is not strict statistical significance. Conclusions from one index and one data source do not carry over automatically to other markets. Project cost overruns have a heavy tail as well; see [[why-projects-run-late#ch6|Why Projects Run Late, chapter 6]]. {.take}
 
 ## Hitting a wall: gambler's ruin {#ch6}
 

@@ -684,5 +684,15 @@ window.CLAUDE_EDITIONS = [
   "slug": "fees-compounding",
   "original": "fees-compounding",
   "model": "claude-opus-5-5"
+ },
+ {
+  "slug": "eye-vision",
+  "original": "eye-vision",
+  "model": "claude-opus-5-5"
+ },
+ {
+  "slug": "activation-energy",
+  "original": "activation-energy",
+  "model": "claude-opus-5-5"
  }
 ];

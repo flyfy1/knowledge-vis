@@ -1,0 +1,238 @@
+{
+  "slug": "what-keeps-us-going",
+  "path": "psychology/motivation/what-keeps-us-going/",
+  "category": "psychology",
+  "subtopic": "motivation",
+  "stage": "senior",
+  "title": {
+    "zh": "内在动机和外在动机：干劲是从哪来的",
+    "en": "Intrinsic vs Extrinsic Motivation: Where Motivation Comes From"
+  },
+  "desc": {
+    "zh": "内在动机和外在动机有什么区别？为什么开头最难、中段最没劲，奖励会不会毁掉兴趣，目标和意志力到底管不管用：看证据有多大，再动手试模型。",
+    "en": "Intrinsic vs extrinsic motivation explained: why starting is hard, why effort sags midway, whether rewards kill interest, and what goals and willpower do."
+  },
+  "tags": [
+    {
+      "zh": "动机",
+      "en": "Motivation"
+    },
+    {
+      "zh": "拖延",
+      "en": "Procrastination"
+    },
+    {
+      "zh": "工作与激励",
+      "en": "Work and Incentives"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "intrinsic-extrinsic-motivation",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "内在动机与外在动机",
+        "en": "Intrinsic and extrinsic motivation"
+      },
+      "desc": {
+        "zh": "为事情本身而做，还是为它带来的结果而做；中间的“认同”与工作表现的相关最高（2021 年元分析，ρ 约 0.43）。",
+        "en": "Doing something for itself or for what it brings; the grade in between, identification, correlates most with work performance (2021 meta-analysis, ρ about 0.43)."
+      },
+      "aliases": {
+        "zh": [
+          "内在动机",
+          "外在动机",
+          "自我决定理论",
+          "自主胜任归属",
+          "动机的来源"
+        ],
+        "en": [
+          "intrinsic motivation",
+          "extrinsic motivation",
+          "self-determination theory",
+          "autonomy competence relatedness",
+          "intrinsic vs extrinsic motivation"
+        ]
+      },
+      "relatedPages": [
+        "how-habits-form",
+        "what-makes-people-happy"
+      ]
+    },
+    {
+      "id": "effort-opportunity-cost-of-time",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "时间的机会成本与出力快慢",
+        "en": "Response vigour and the opportunity cost of time"
+      },
+      "desc": {
+        "zh": "周围的平均回报越高，最佳用时越短，最不值钱的事最先被放弃；一种假说认为多巴胺的平均水平报告这个行情。",
+        "en": "The higher the average payoff around you, the shorter the best time per job and the sooner the least valuable job is dropped; one hypothesis says background dopamine reports this rate."
+      },
+      "aliases": {
+        "zh": [
+          "多巴胺与动力",
+          "出力的机会成本"
+        ],
+        "en": [
+          "dopamine and motivation",
+          "response vigour"
+        ]
+      },
+      "relatedPages": [
+        "how-habits-form",
+        "bandit-arms"
+      ]
+    },
+    {
+      "id": "temporal-motivation-procrastination",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "时间动机理论与拖延",
+        "en": "Temporal motivation theory and procrastination"
+      },
+      "desc": {
+        "zh": "动力 = 把握 × 价值 ÷（1 + 冲动 × 延迟）：截止日期临近时干劲陡升；中途期限的实验结果互相矛盾。",
+        "en": "Drive = expectancy × value ÷ (1 + impulsiveness × delay): effort shoots up near a deadline, and experiments on interim deadlines disagree."
+      },
+      "aliases": {
+        "zh": [
+          "时间动机理论",
+          "为什么会拖延",
+          "拖延症的公式",
+          "为什么开头最难",
+          "截止日期效应"
+        ],
+        "en": [
+          "temporal motivation theory",
+          "why do we procrastinate",
+          "procrastination equation",
+          "why is starting so hard",
+          "deadline effect"
+        ]
+      },
+      "relatedPages": [
+        "why-we-choose-badly",
+        "how-habits-form"
+      ]
+    },
+    {
+      "id": "goal-gradient-middle-slump",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "目标梯度与中段低谷",
+        "en": "The goal gradient and the slump in the middle"
+      },
+      "desc": {
+        "zh": "离终点越近越卖力，离起点和终点都远时劲头最低；切成几段能把低谷变浅，切得太碎反而更慢。",
+        "en": "Effort rises near the finish and is lowest far from both ends; a few sub-goals make the dip shallower, too many slow you down."
+      },
+      "aliases": {
+        "zh": [
+          "目标梯度效应",
+          "中段低谷",
+          "赠送进度效应",
+          "为什么做到一半没动力"
+        ],
+        "en": [
+          "goal gradient effect",
+          "stuck in the middle",
+          "endowed progress effect",
+          "losing motivation halfway"
+        ]
+      },
+      "relatedPages": [
+        "how-habits-form"
+      ]
+    },
+    {
+      "id": "overjustification-crowding-out",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "过度理由效应与奖励之争",
+        "en": "The overjustification effect and the dispute over rewards"
+      },
+      "desc": {
+        "zh": "事先许诺的实物奖励会让人事后少做有趣的事（自由时间约 −0.36 个标准差），表扬平均不会；影响多久消退、在工作中是否成立仍有争议。",
+        "en": "A tangible reward promised in advance reduces later free time on an interesting task (about −0.36 SD), praise on average does not; how long this lasts and whether it holds at work are disputed."
+      },
+      "aliases": {
+        "zh": [
+          "过度理由效应",
+          "奖励会毁掉兴趣吗",
+          "动机挤出效应",
+          "德西效应"
+        ],
+        "en": [
+          "overjustification effect",
+          "motivation crowding out",
+          "do rewards undermine motivation",
+          "undermining effect"
+        ]
+      },
+      "relatedPages": [
+        "scarcity-moves",
+        "discipline-that-works"
+      ]
+    },
+    {
+      "id": "goal-setting-effects",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "目标设定的效果与副作用",
+        "en": "Goal setting: effects and side effects"
+      },
+      "desc": {
+        "zh": "设目标平均提高约 0.34 个标准差；统一目标会让一部分人放弃，也会让人忽视没被计数的事或虚报。",
+        "en": "Setting goals helps by about 0.34 SD on average; one goal for all makes some give up, and goals can crowd out what is not counted or invite misreporting."
+      },
+      "aliases": {
+        "zh": [
+          "目标设定理论",
+          "目标管理的副作用",
+          "设定目标有用吗"
+        ],
+        "en": [
+          "goal setting theory",
+          "goals gone wild",
+          "does goal setting work"
+        ]
+      },
+      "relatedPages": [
+        "numbers-lie",
+        "scarcity-moves"
+      ]
+    },
+    {
+      "id": "motivation-research-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "动机研究的前沿（2026）",
+        "en": "The frontier of motivation research (2026)"
+      },
+      "desc": {
+        "zh": "截止日期压力的计算模型、奖励停止后兴趣多久恢复、奖金在真实工作里的作用，以及疲劳到底是什么在变。",
+        "en": "Computational models of deadline pressure, how long interest takes to return after rewards stop, what bonuses do in real jobs, and what changes when we tire."
+      },
+      "aliases": {
+        "zh": [
+          "动机研究前沿",
+          "截止日期压力"
+        ],
+        "en": [
+          "frontier of motivation research",
+          "deadline pressure"
+        ]
+      },
+      "relatedPages": [
+        "how-we-know-what-causes-what",
+        "why-we-choose-badly"
+      ]
+    }
+  ]
+}

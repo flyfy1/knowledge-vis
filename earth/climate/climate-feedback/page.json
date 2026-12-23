@@ -29,5 +29,9 @@
   "status": "live",
   "path": "earth/climate/climate-feedback/",
   "created": "2026-10-29",
-  "order": 1160
+  "order": 1160,
+  "layout": "framed",
+  "table": {
+    "type": "i18n"
+  }
 }

@@ -11,7 +11,6 @@ const SAME = 'same';
 module.exports = {
   SAME,
   RETIRED: {
-    'activation-energy': { 0: 0, 1: 1, 2: 6, 3: 2, 4: 3, 5: 4, 6: 5 },
     'atmospheric-circulation': { 0: 1, 1: 1, 2: 2, 3: 7, 4: 3, 5: 4 },
     'atomic-structure': { 0: 0, 1: 1, 2: 2, 3: 3, 4: 4, 5: 6 },
     'auction-basics': { 0: 0, 1: 0, 2: 1, 3: 2, 4: 3, 5: 5, 6: 6 },
@@ -33,7 +32,6 @@ module.exports = {
     'doppler-effect': { 0: 0, 1: 1, 2: 6, 3: 3, 4: 7, 5: 4, 6: 5 },
     enzymes: { 0: 0, 1: 0, 2: 1, 3: 2, 4: 3, 5: 4, 6: 5 },
     'equation-balancing': { 0: 0, 1: 6, 2: 1, 3: 2, 4: 3, 5: 4, 6: 5 },
-    'eye-vision': { 0: 0, 1: 1, 2: 2, 3: 3, 4: 6, 5: 5 },
     'food-web': { 0: 0, 1: 6, 2: 1, 3: 3, 4: 2, 5: 4, 6: 5 },
     'frequency-response': { 0: 1, 1: 2, 2: 4, 3: 6, 4: 5, 5: 6 },
     'frozen-bubble': { 0: 0, 1: 1, 2: 1, 3: 1, 4: 1, 5: 1 },

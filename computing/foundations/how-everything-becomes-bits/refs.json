@@ -112,12 +112,20 @@
      "to": null
     }
    ]
+  },
+  {
+   "from": "sampling",
+   "links": [
+    {
+     "from": "step8",
+     "to": null
+    }
+   ]
   }
  ],
  "related": [
   "entropy",
   "switches-that-compute",
-  "sampling",
   "inside-a-phone",
   "how-a-cpu-does-math"
  ],

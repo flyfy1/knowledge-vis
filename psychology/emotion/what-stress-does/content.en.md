@@ -260,7 +260,7 @@ big: larger
 
 If combat stress had shrunk the hippocampus, the twin who stayed home should have a normal one. The twin's was small too. So at least part of the difference **was there beforehand**: a smaller hippocampus may be a cause or marker of vulnerability rather than a scar left by stress. The study had only about forty pairs of twins, and the difference showed only in the more severe cases; some later work supports further change after stress as well. A fair summary is that both play a part.
 
-Animal experiments can assign stress at random, so cause is clear, but the doses and settings are a long way from human life. Human brain-imaging studies are mostly small, cannot assign stress, and often contradict each other. When a headline says "stress changes the brain", ask first: the same people before and after, or two different groups? {.take}
+Animal experiments can assign stress at random, so cause is clear, but the doses and settings are a long way from human life. Human brain-imaging studies are mostly small, cannot assign stress, and often contradict each other. When a headline says "stress changes the brain", ask first: the same people before and after, or two different groups? For how tiredness and outside stress get into arguments at home, see [[what-couples-arguments-predict#ch8|Can Arguments Predict Divorce?, chapter 8]]. {.take}
 
 ## Why Is Stress Easier to Bear When You Have Control? {#ch6}
 
@@ -321,7 +321,7 @@ With the prefrontal cortex working, both theories predict that about two thirds 
 
 What might the rewrite mean for people? It moves the emphasis from "avoid learning the wrong lesson" to "learn that you have some control": one action that really works may count for more than one piece of reassurance. That step is an inference, though, not an experimental result.
 
-The model's percentages were tuned to resemble the classic results. That learning in the old theory needs the prefrontal cortex is my assumption, added to allow a comparison; the original theory named no brain region. Animals of different sexes and strains respond differently. It is a long way from shocked rats to human depression, experiments on people used loud noise or unsolvable puzzles, which are far milder, and Maier and Seligman themselves limit "passivity is the default" to severe, unpleasant events. {.take}
+The model's percentages were tuned to resemble the classic results. That learning in the old theory needs the prefrontal cortex is my assumption, added to allow a comparison; the original theory named no brain region. Animals of different sexes and strains respond differently. It is a long way from shocked rats to human depression, experiments on people used loud noise or unsolvable puzzles, which are far milder, and Maier and Seligman themselves limit "passivity is the default" to severe, unpleasant events. For how having a say at work relates to motivation, see [[what-keeps-us-going#ch5|Intrinsic vs Extrinsic Motivation, chapter 5]]. {.take}
 
 ## Why Do Some People See a Challenge and Others a Threat? {#ch7}
 
@@ -495,7 +495,7 @@ They fall into three groups below. For the wider replication record of famous ps
 - **Is inflammation the link in the middle?** Chronic stress, low-grade inflammation and depression often occur together. Anti-inflammatory drugs may help some people with depression, but it is not clear which ones. {#c3}
 - **Does early stress leave lasting molecular marks?** The work on rat pups is elegant; the human results are mostly correlations in small samples. {#c4}
 
-The third group changes quickly, and this is the general picture as the author knows it, not a literature review. "Fallen" refers to that specific claim, not to everything around it. {.take}
+The third group changes quickly, and this is the general picture as the author knows it, not a literature review. "Fallen" refers to that specific claim, not to everything around it. For what a watch’s “stress score” is worked out from, see [[what-a-smartwatch-can-measure#ch7|How Accurate Are Smartwatches?, chapter 7]]. {.take}
 
 ## Which Stress Should You Cut, and Which Can You Keep? {#ch11}
 

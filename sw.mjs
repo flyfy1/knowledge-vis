@@ -11,7 +11,12 @@ const SHELL_CACHE = PREFIX + 'shell-' + RELEASE;
 // only if the cache layout changes. Freshness comes from stale-while-revalidate, not from renaming.
 const PAGES = PREFIX + 'pages-v1';
 const ASSETS = PREFIX + 'assets-v1';
-const KEEP = [SHELL_CACHE, PAGES, ASSETS];
+// Everything, saved on purpose (offline-pack.mjs, specs/offline.md "The pack"): files under their hash, plus two lists
+// {release, files: {path: hash}}. "active" is a complete, checked version of the whole site and answers first, online
+// too, so a page never meets scripts of another version. "draft" is a download under way, used only when all else fails.
+const PACK = PREFIX + 'pack-v1', PACK_AT = self.location.origin + '/__pack/';
+const KEEP = [SHELL_CACHE, PAGES, ASSETS, PACK];
+const PAGE_WAIT = 12000, FILE_WAIT = 20000; // in-flight Wi-Fi accepts a request and never answers it
 const OFFLINE_URL = '/offline/';
 // The pages manifest + graph (offline-sync.mjs, tier 2). Served from this release's shell first, never stored in
 // ASSETS: a page sees the manifest of its worker's release, and views do not revalidate 0.5 MB each.
@@ -19,23 +24,43 @@ const MANIFEST = '/offline-pages.json';
 // Same-origin paths that are never cached: the GA loader, the family GTM loader, Cloudflare's beacon, the worker itself.
 const NEVER = /^\/(?:google-analytics\.js|integ-gtm\.js|cdn-cgi\/|sw\.mjs)/;
 
+// Installing is kept to one page, or to nothing when everything is saved: a browser may leave the new worker waiting for
+// good when a reader leaves a page while it installs. The rest of the shell follows with the first requests; until it is
+// complete, the shell of the release before stays.
+const FULL = self.location.origin + '/__shell-complete';
+let shellP = null;
+function shell() {
+  return shellP || (shellP = (async () => {
+    if ((await packs()).active) return dropOld();
+    if (await caches.match(FULL, {cacheName: SHELL_CACHE})) return;
+    await fillShell(SHELL);
+    if (!(await caches.match(self.location.origin + OFFLINE_URL, {cacheName: SHELL_CACHE}))) { shellP = null; return; } // no network just now
+    await (await caches.open(SHELL_CACHE)).put(FULL, new Response('1'));
+    await dropOld();
+  })().catch(() => { shellP = null; }));
+}
+async function dropOld() { for (const name of await caches.keys()) if (name.startsWith(PREFIX) && !KEEP.includes(name)) await caches.delete(name); }
+async function fillShell(list) {
+  const cache = await caches.open(SHELL_CACHE);
+  // One missing file must not fail the rest (cache.addAll would).
+  await Promise.all(list.map(url => fetchIn(FILE_WAIT, url, {cache: 'no-cache'})
+    .then(async res => {
+      const u = new URL(url, self.location.origin), asPage = isPageUrl(u);
+      return (asPage ? await ourPage(res) : storable(res) && !isHtml(res)) ? cache.put(asPage ? pageKey(u) : u.href, res) : null;
+    })
+    .catch(() => null)));
+}
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
-    const cache = await caches.open(SHELL_CACHE);
-    // One missing file must not fail the install (cache.addAll would).
-    await Promise.all(SHELL.map(url => fetch(url, {cache: 'no-cache'})
-      .then(res => {
-        const u = new URL(url, self.location.origin);
-        return storable(res) ? cache.put(isPageUrl(u) ? pageKey(u) : u.href, res) : null;
-      })
-      .catch(() => null)));
+    const offline = await fromPack('active', new URL(OFFLINE_URL, self.location.origin));
+    if (offline) await (await caches.open(SHELL_CACHE)).put(self.location.origin + OFFLINE_URL, offline);
+    else await fillShell([OFFLINE_URL]);
     await self.skipWaiting();
   })());
 });
 
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
-    for (const name of await caches.keys()) if (name.startsWith(PREFIX) && !KEEP.includes(name)) await caches.delete(name);
     // Copies the earlier /offline/ page left in ASSETS would otherwise shadow the shell's (caches.match order).
     if ((await caches.keys()).includes(ASSETS)) await (await caches.open(ASSETS)).delete(self.location.origin + MANIFEST, {ignoreSearch: true});
     await self.clients.claim();
@@ -49,6 +74,39 @@ async function putAsset(cache, req, res) {
   return cache.put(req, res);
 }
 function storable(res) { return res && res.status === 200 && res.type === 'basic' && !res.redirected; }
+// A login page of a hotel or airline must not be stored in place of a file of ours.
+function isHtml(res) { return /^text\/html/i.test((res.headers && res.headers.get('content-type')) || ''); }
+async function ourPage(res) {
+  if (!storable(res) || !isHtml(res)) return false;
+  const text = await res.clone().text();
+  return !/<head\b/i.test(text) || text.includes('<!-- offline -->') || /http-equiv=["']?refresh/i.test(text);
+}
+function fetchIn(ms, req, init) {
+  const stop = new AbortController(), timer = setTimeout(() => stop.abort(), ms);
+  return fetch(req, {...init, signal: stop.signal}).finally(() => clearTimeout(timer));
+}
+
+let packP = null, packNow = null; // packNow: the same, for decisions that cannot wait
+function packs(again) {
+  if (!packP || again) {
+    const read = async name => { const r = await caches.match(PACK_AT + name, {cacheName: PACK}); return r ? r.json() : null; };
+    packP = Promise.all([read('active'), read('draft')]).then(([active, draft]) => (packNow = {active, draft}), () => ({}));
+  }
+  return packP;
+}
+function packKey(url) { return isPageUrl(url) ? url.pathname.replace(/\/index\.html$/, '/') : url.pathname.replace(/^\/en\//, '/'); }
+// A page or figure under /en/ without a file of its own is a link to the root original on the server.
+const inPack = (p, key) => p ? p.files[key] || (key.startsWith('/en/') ? p.files[key.slice(3)] : undefined) : undefined;
+async function wait(url, ms) { return (await fromPack('draft', url)) ? 4000 : ms; } // something to fall back on
+async function fromPack(which, url) {
+  for (const again of [false, true]) {
+    const p = (await packs(again))[which], hash = inPack(p, packKey(url));
+    if (!hash) return null;
+    const hit = await caches.match(PACK_AT + hash, {cacheName: PACK});
+    if (hit) return hit; // else: the list in memory may be older than the store
+  }
+  return null;
+}
 function isPageUrl(url) { return /\/$|\.html$/.test(url.pathname); }
 // Pages are keyed by path only: /?category=x, ?utm_… and #chapters all share one copy.
 function pageKey(url) { return url.origin + url.pathname.replace(/\/index\.html$/, '/'); }
@@ -62,11 +120,26 @@ self.addEventListener('fetch', event => {
   if (req.method !== 'GET' || req.headers.has('range')) return;
   const url = new URL(req.url);
   // Cross-origin (Google tag, APIs, other integ.life sites): not touched at all.
+  // Never stored, but a Wi-Fi that does not answer must not keep a saved page "loading" for minutes because of them.
+  if (packNow && packNow.active && /^\/(google-analytics|integ-gtm)\.js$/.test(url.pathname) && url.origin === self.location.origin) {
+    event.respondWith(fetchIn(3000, req).catch(() => Response.error()));
+    return;
+  }
   if (!cacheable(url)) return;
+  if (url.searchParams.has('kgpack')) return; // the pack's own download, which checks and stores by itself
+  event.waitUntil(shell());
   if (url.pathname === MANIFEST) event.respondWith(manifest(event));
-  else if (req.mode === 'navigate' || isPageUrl(url)) event.respondWith(page(event, url));
-  else event.respondWith(asset(event, url));
+  else event.respondWith(answer(event, url));
 });
+async function answer(event, url) {
+  const asPage = event.request.mode === 'navigate' || isPageUrl(url), hit = await fromPack('active', url);
+  if (hit) return hit;
+  if (asPage && !isPageUrl(url)) {
+    const p = (await packs()).active;
+    if (inPack(p, url.pathname + '/')) return Response.redirect(url.pathname + '/' + url.search, 301);
+  }
+  return asPage ? page(event, url) : asset(event, url);
+}
 
 async function matchPage(key) {
   // caches.match with cacheName never creates a cache (caches.open would, and an old worker finishing a
@@ -75,8 +148,8 @@ async function matchPage(key) {
 }
 
 async function refreshPage(url) {
-  const res = await fetch(pageKey(url), {cache: 'no-cache', credentials: 'same-origin'});
-  if (storable(res)) await (await caches.open(PAGES)).put(pageKey(url), res.clone());
+  const res = await fetchIn(FILE_WAIT, pageKey(url), {cache: 'no-cache', credentials: 'same-origin'});
+  if (await ourPage(res)) await (await caches.open(PAGES)).put(pageKey(url), res.clone());
   return res;
 }
 
@@ -89,13 +162,15 @@ async function page(event, url) {
     return cached;
   }
   try {
-    const res = await fetch(event.request);
+    const res = await fetchIn(await wait(url, PAGE_WAIT), event.request);
     if (storable(res)) {
       const copy = res.clone();
-      event.waitUntil(caches.open(PAGES).then(c => c.put(pageKey(url), copy)));
+      event.waitUntil(ourPage(copy).then(ok => ok ? caches.open(PAGES).then(c => c.put(pageKey(url), copy)) : null).catch(() => null));
     }
     return res;
   } catch (err) {
+    const draft = await fromPack('draft', url);
+    if (draft) return draft;
     if (event.request.mode !== 'navigate') return Response.error();
     // Offline /a/b: redirect to a saved /a/b/ (as the server would), so its relative links resolve.
     if (!isPageUrl(url) && (await matchPage(url.origin + url.pathname + '/'))) return Response.redirect(url.pathname + '/' + url.search, 301);
@@ -107,7 +182,9 @@ async function page(event, url) {
 async function manifest(event) {
   const hit = await caches.match(self.location.origin + MANIFEST, {cacheName: SHELL_CACHE, ignoreSearch: true});
   if (hit) return hit;
-  try { return await fetch(event.request); } catch (err) { return Response.error(); }
+  const saved = await fromPack('active', new URL(event.request.url));
+  if (saved) return saved;
+  try { return await fetchIn(FILE_WAIT, event.request); } catch (err) { return Response.error(); }
 }
 
 // Assets: stale-while-revalidate for all. The site has no content hashes: a ?v= tag is often left unchanged
@@ -118,8 +195,9 @@ async function asset(event, url) {
   const req = event.request, key = assetKey(url);
   const cache = await caches.open(ASSETS);
   const cached = (await cache.match(key)) || (await caches.match(key)) || (key !== url.href ? await caches.match(req) : null);
-  const update = () => fetch(req).then(res => {
-    if (storable(res)) return putAsset(cache, key, res.clone()).then(() => res);
+  const ms = cached ? FILE_WAIT : await wait(url, FILE_WAIT);
+  const update = () => fetchIn(ms, req).then(res => {
+    if (storable(res) && !isHtml(res)) return putAsset(cache, key, res.clone()).then(() => res);
     return res;
   });
   if (cached) {
@@ -129,7 +207,7 @@ async function asset(event, url) {
   try {
     return await update();
   } catch (err) {
-    return (await caches.match(key, {ignoreSearch: true})) || (await caches.match(req, {ignoreSearch: true})) || Response.error();
+    return (await fromPack('draft', url)) || (await caches.match(key, {ignoreSearch: true})) || (await caches.match(req, {ignoreSearch: true})) || Response.error();
   }
 }
 
@@ -139,7 +217,10 @@ async function asset(event, url) {
 //   {type: 'version'}           replies {release} on the message port.
 self.addEventListener('message', event => {
   const data = event.data || {};
-  if (data.type === 'version' && event.ports[0]) event.ports[0].postMessage({release: RELEASE});
+  if (data.type === 'version' && event.ports[0]) event.ports[0].postMessage({release: RELEASE, pack: 1});
+  if (data.type === 'skip') event.waitUntil(self.skipWaiting());
+  // Without a pack (any more), the shell is needed again.
+  if (data.type === 'pack-changed') event.waitUntil(packs(true).then(() => { shellP = null; return shell(); }).then(() => event.ports[0] && event.ports[0].postMessage({ok: 1})));
   if (data.type === 'cache-urls' && Array.isArray(data.urls)) event.waitUntil(cacheUrls(data.urls.slice(0, 300)));
 });
 
@@ -153,10 +234,11 @@ async function cacheUrls(list) {
     const asPage = isPageUrl(url);
     if (url.pathname === MANIFEST) continue;
     const key = asPage ? pageKey(url) : assetKey(url);
+    if (await fromPack('active', url)) continue;
     if (await (asPage ? pages : assets).match(key)) continue;
     try {
       const res = await fetch(asPage ? key : url.href, {credentials: 'same-origin'});
-      if (storable(res)) await (asPage ? pages.put(key, res) : putAsset(assets, key, res));
+      if (asPage ? await ourPage(res) : storable(res) && !isHtml(res)) await (asPage ? pages.put(key, res) : putAsset(assets, key, res));
     } catch (e) { /* offline or gone: skip */ }
   }
 }

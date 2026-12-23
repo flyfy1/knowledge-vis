@@ -42,7 +42,7 @@ const STR = {
     s2t: "加数据能治过拟合吗？",
     nav2: "2 数据越多",
     s2k: "第 2 步 · 数据越多越稳",
-    s2e: "这一步要回答：固定一条很灵活的曲线（d = 9），样本数 n 增加会怎样？拖动「训练点数 n」：上图是用 n 个点拟合出的曲线，下图是<strong>学习曲线</strong>：横轴 n，青线是训练 RMSE，橙线是测试 RMSE。n 很小时橙线冲出图外（曲线在点间乱晃）；n 增大后两线逐渐靠拢到噪声线附近，说明足够的数据能约束住灵活的模型。注意：每个 n 的点都是按固定种子重新生成的，同一 n 的数值依赖这个种子。",
+    s2e: "这一步要回答：固定一条很灵活的曲线（d = 9），样本数 n 增加会怎样？拖动「训练点数 n」：上图是用 n 个点拟合出的曲线，下图是<strong>学习曲线</strong>：横轴 n，青线是训练 RMSE，橙线是测试 RMSE。n 很小时橙线冲出图外（曲线在点间乱晃）；n 增大后两线逐渐靠拢到噪声线附近，说明足够的数据能约束住灵活的模型。注意：每个 n 的点都是按固定种子重新生成的，同一 n 的数值依赖这个种子。“看吵架预测离婚九成准”也栽在这里，见<a href=\"../../../psychology/social/what-couples-arguments-predict/#ch3\">《夫妻吵架能预测离婚吗》第 3 章</a>。",
     cv2: "拟合曲线与学习曲线",
     s2nL: "训练点数 n",
     s2reset: "重置",
@@ -102,7 +102,7 @@ const STR = {
     "site.crumb.cat": "计算与智能",
     "site.crumb.sub": "机器学习",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../decision-trees/\">决策树与信息增益</a>：<a href=\"../decision-trees/#step3\">该课第 3 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.1": "<a href=\"../decision-trees/\">决策树算法：信息增益怎么算，例题与图解</a>：<a href=\"../decision-trees/#step3\">该课第 3 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../decision-trees/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.2": "<a href=\"../how-a-chatbot-writes/\">聊天 AI 是怎么“写”出一句话的</a>：<a href=\"../how-a-chatbot-writes/#ch7\">该文第 7 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.3": "<a href=\"../noise-into-pictures/\">AI 是怎么把一团噪声变成一张图的</a>：<a href=\"../noise-into-pictures/#ch8\">该文第 8 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.4": "<a href=\"../what-a-frontier-model-takes/\">造出并运行一个最前沿的大语言模型，需要什么</a>：<a href=\"../what-a-frontier-model-takes/#ch13\">该文第 13 章</a> → <a href=\"#step0\">本页第 0 步</a>",
@@ -110,7 +110,8 @@ const STR = {
     "site.bl.6": "<a href=\"../../../history/states/why-dynasties-cycle/\">王朝为什么兴衰：“周期”是真的吗</a>：<a href=\"../../../history/states/why-dynasties-cycle/#ch9\">该文第 9 章</a>",
     "site.bl.7": "<a href=\"../../../math/calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../../../math/calculus/the-best-under-constraints/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.8": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>：<a href=\"../../../philosophy/reasoning/how-science-decides/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.9": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch1\">该文第 1 章</a>；<a href=\"../../../psychology/cognition/why-we-forget/#ch10\">该文第 10 章</a>"
+    "site.bl.9": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch1\">该文第 1 章</a>；<a href=\"../../../psychology/cognition/why-we-forget/#ch10\">该文第 10 章</a>",
+    "site.bl.10": "<a href=\"../../../psychology/social/what-couples-arguments-predict/\">夫妻吵架能预测离婚吗：研究到底发现了什么</a>：<a href=\"../../../psychology/social/what-couples-arguments-predict/#ch3\">该文第 3 章</a>"
   },
   en: {
     docTitle: "Overfitting · Training Error Keeps Falling, Test Error Turns Back",
@@ -154,7 +155,7 @@ const STR = {
     s2t: "Can more data cure overfitting?",
     nav2: "2 More data",
     s2k: "Step 2 · More data, more stability",
-    s2e: "This step answers: keep a very flexible curve (d = 9) and increase the number of samples n; what happens? Drag “training points n”: the upper picture is the curve fitted to n points and the lower one is the <strong>learning curve</strong>: n across, training RMSE in cyan, test RMSE in orange. With very small n the orange line shoots off the chart (the curve swings between the points); as n grows the two lines move together toward the noise line, showing that enough data can hold a flexible model in check. Note: the points for each n are regenerated from a fixed seed, so the numbers for a given n depend on that seed.",
+    s2e: "This step answers: keep a very flexible curve (d = 9) and increase the number of samples n; what happens? Drag “training points n”: the upper picture is the curve fitted to n points and the lower one is the <strong>learning curve</strong>: n across, training RMSE in cyan, test RMSE in orange. With very small n the orange line shoots off the chart (the curve swings between the points); as n grows the two lines move together toward the noise line, showing that enough data can hold a flexible model in check. Note: the points for each n are regenerated from a fixed seed, so the numbers for a given n depend on that seed. The claim that arguments predict divorce with 90% accuracy fails here too; see <a href=\"../../../psychology/social/what-couples-arguments-predict/#ch3\">Can Arguments Predict Divorce?, chapter 3</a>.",
     cv2: "Fitted curve and learning curve",
     s2nL: "Training points n",
     s2reset: "Reset",
@@ -214,7 +215,7 @@ const STR = {
     "site.crumb.cat": "Computing & AI",
     "site.crumb.sub": "Machine Learning",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../decision-trees/\">Decision Trees and Information Gain</a>: <a href=\"../decision-trees/#step3\">its step 3</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.1": "<a href=\"../decision-trees/\">Decision Tree Algorithm: Entropy, Information Gain, Example</a>: <a href=\"../decision-trees/#step3\">its step 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../decision-trees/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.2": "<a href=\"../how-a-chatbot-writes/\">How a Chatbot Writes a Sentence</a>: <a href=\"../how-a-chatbot-writes/#ch7\">its chapter 7</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.3": "<a href=\"../noise-into-pictures/\">How a Machine Turns Noise into a Picture</a>: <a href=\"../noise-into-pictures/#ch8\">its chapter 8</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.4": "<a href=\"../what-a-frontier-model-takes/\">What It Takes to Build and Run a Frontier Large Language Model</a>: <a href=\"../what-a-frontier-model-takes/#ch13\">its chapter 13</a> → <a href=\"#step0\">this page step 0</a>",
@@ -222,7 +223,8 @@ const STR = {
     "site.bl.6": "<a href=\"../../../history/states/why-dynasties-cycle/\">Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle</a>: <a href=\"../../../history/states/why-dynasties-cycle/#ch9\">its chapter 9</a>",
     "site.bl.7": "<a href=\"../../../math/calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../../../math/calculus/the-best-under-constraints/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.8": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>: <a href=\"../../../philosophy/reasoning/how-science-decides/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.9": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch1\">its chapter 1</a>; <a href=\"../../../psychology/cognition/why-we-forget/#ch10\">its chapter 10</a>"
+    "site.bl.9": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch1\">its chapter 1</a>; <a href=\"../../../psychology/cognition/why-we-forget/#ch10\">its chapter 10</a>",
+    "site.bl.10": "<a href=\"../../../psychology/social/what-couples-arguments-predict/\">Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen</a>: <a href=\"../../../psychology/social/what-couples-arguments-predict/#ch3\">its chapter 3</a>"
   }
 };
 let currentLang = 'en';

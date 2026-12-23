@@ -226,6 +226,15 @@
      "to": "ch2"
     }
    ]
+  },
+  {
+   "from": "how-negotiation-works",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch2"
+    }
+   ]
   }
  ],
  "related": [

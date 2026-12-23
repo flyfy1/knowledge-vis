@@ -320,7 +320,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../../../physics/modern/blackbody-radiation/\">黑体辐射：普朗克定律、维恩位移定律与辐射曲线</a>：<a href=\"../../../physics/modern/blackbody-radiation/#step7\">该课第 7 步</a> → <a href=\"#ch6\">本页第 6 章</a>；<a href=\"../../../physics/modern/blackbody-radiation/#step8\">该课第 8 步</a>",
   "site.bl.3": "<a href=\"../../../physics/waves/interference/\">波的干涉：加强与抵消的条件、公式和算例</a>：<a href=\"../../../physics/waves/interference/#step7\">该课第 7 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/eye-vision/\">近视为什么戴凹透镜？近视、远视、老花的原理与度数</a>",
+  "site.rel.1": "<a href=\"../../../variants/claude-code/eye-vision/\">眼睛与眼镜 · 为什么近视要戴凹透镜</a>",
   "site.rel.2": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>",
   "site.rel.3": "<a href=\"../../../probability/basics/genetics-probability/\">遗传与概率 · 从配子到表型</a>",
   "site.rel.4": "<a href=\"../../../physics/optics/why-the-sky-is-blue/\">天为什么是蓝的</a>",

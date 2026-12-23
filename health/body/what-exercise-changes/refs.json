@@ -33,6 +33,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch2.limit",
+   "to": "what-a-smartwatch-can-measure",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch3.p3",
    "to": "body-in-balance",
    "anchor": "ch1"
@@ -85,6 +90,19 @@
     {
      "from": "ch9",
      "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "what-a-smartwatch-can-measure",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch2"
+    },
+    {
+     "from": "ch7",
+     "to": "ch2"
     }
    ]
   }

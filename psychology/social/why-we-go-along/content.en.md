@@ -494,7 +494,7 @@ f: The more dramatic the story, check the record
 
 A shared lesson: what held up best in these experiments is usually the **structure**, not the **number**. "Unanimity matters more than numbers", "one ally makes refusing easy", "each person acting less is not nobody acting", "silence gets misread as agreement": these regularities appear again and again across eras and populations, while specific shares like "a third of people" or "65% of people" depend heavily on the details of that particular room.
 
-One more point: many of these classic experiments would not pass an ethics review today. Asch's deception was relatively mild; Milgram put some participants through intense distress, for which Diana Baumrind criticised him in 1964; the ethical problems of the Stanford study were more serious still. Research today leans more on gentler designs, observation of the real world (such as CCTV footage) and large online experiments, which is the subject of the next chapter. {.take}
+One more point: many of these classic experiments would not pass an ethics review today. Asch's deception was relatively mild; Milgram put some participants through intense distress, for which Diana Baumrind criticised him in 1964; the ethical problems of the Stanford study were more serious still. Research today leans more on gentler designs, observation of the real world (such as CCTV footage) and large online experiments, which is the subject of the next chapter. For another famous figure, “90% accurate from watching couples argue”, and how it did on new couples, see [[what-couples-arguments-predict#ch3|Can Arguments Predict Divorce?, chapter 3]]. {.take}
 
 ## The frontier: conformity online {#ch10}
 

@@ -1,0 +1,34 @@
+{
+  "slug": "why-projects-run-late",
+  "kind": "essay",
+  "created": "2026-12-23",
+  "category": "society",
+  "subtopic": "work",
+  "stage": "senior",
+  "status": "live",
+  "path": "society/work/why-projects-run-late/",
+  "tags": [
+    { "zh": "项目管理", "en": "Project Management" },
+    { "zh": "估时", "en": "Estimation" },
+    { "zh": "概率", "en": "Probability" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224a",
+  "provenanceNote": {
+    "zh": "由 Claude 于 2026-12-23 写成，同日由另一个 Claude 会话独立审校（模型另行重算，研究数字对照原文）。有几篇只读了摘要，逐条见 BRIEF.md。",
+    "en": "Written by Claude on 2026-12-23 and independently reviewed the same day in a separate Claude session (models recomputed, research figures checked against the papers). A few papers were read only as abstracts, itemised in BRIEF.md."
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html", "figures/ch*-model.html"] }],
+  "dynamicKeys": {
+    "u": ["day", "days", "pct", "x"],
+    "ch1.est": ["mode", "median", "mean", "p80"],
+    "ch1.say": ["late", "fair", "safe", "over"],
+    "ch3.say": ["line"],
+    "ch5.say": ["line"],
+    "ch8.say": ["later", "sooner", "none", "never"],
+    "ch9.sh": ["even", "tail", "two"],
+    "ch9.say": ["ok", "off"]
+  }
+}

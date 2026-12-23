@@ -56,6 +56,15 @@
      "to": "step2"
     }
    ]
+  },
+  {
+   "from": "conic-sections",
+   "links": [
+    {
+     "from": "step8",
+     "to": null
+    }
+   ]
   }
  ],
  "related": [],

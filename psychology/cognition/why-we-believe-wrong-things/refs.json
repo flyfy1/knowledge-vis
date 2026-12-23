@@ -8,6 +8,11 @@
    "anchor": "step0"
   },
   {
+   "from": "ch1.limit",
+   "to": "why-performance-ratings-go-wrong",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch2.limit",
    "to": "how-arguments-work",
    "anchor": "ch3"
@@ -61,6 +66,11 @@
    "from": "ch6.limit",
    "to": "why-we-forget",
    "anchor": "ch8"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "what-couples-arguments-predict",
+   "anchor": "ch1"
   },
   {
    "from": "ch8.p3",
@@ -157,11 +167,33 @@
    ]
   },
   {
+   "from": "what-couples-arguments-predict",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch6"
+    },
+    {
+     "from": "ch11",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "why-we-go-along",
    "links": [
     {
      "from": "ch7",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-performance-ratings-go-wrong",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
     }
    ]
   }

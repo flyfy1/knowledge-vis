@@ -58,6 +58,11 @@
    "anchor": "ch9"
   },
   {
+   "from": "ch3.limit",
+   "to": "why-3d-prints-fail",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch4.p2",
    "to": "exponents-logarithms",
    "anchor": "step2"
@@ -96,6 +101,11 @@
    "from": "ch5.p5",
    "to": "numbers-lie",
    "anchor": "c8"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "why-projects-run-late",
+   "anchor": "ch6"
   },
   {
    "from": "ch6.p1",
@@ -188,6 +198,15 @@
     {
      "from": "ch5",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-3d-prints-fail",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch3"
     }
    ]
   },
@@ -371,6 +390,15 @@
    "links": [
     {
      "from": "ch4",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-projects-run-late",
+   "links": [
+    {
+     "from": "ch6",
      "to": "ch5"
     }
    ]

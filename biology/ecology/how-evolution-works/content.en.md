@@ -86,7 +86,7 @@ say.noselect: Differences exist and are inherited, but they have nothing to do w
 
 So “individuals don't evolve, populations do” is more than a quibble. A bird keeps essentially the same genes all its life. Evolution is the difference between two lists of names, some generations apart. People often ask how an animal knows what to turn into. Nobody has to know.
 
-This model assumes the supply of differences never runs out, so the trait can grow for ever. Real populations use up the differences they have, and an oversized beak has costs. On this same island, selection reversed in 1984–85 and favoured smaller birds. {.take}
+This model assumes the supply of differences never runs out, so the trait can grow for ever. Real populations use up the differences they have, and an oversized beak has costs. On this same island, selection reversed in 1984–85 and favoured smaller birds. For how heritability is measured, and why it is not how genetic you are, see [[how-genes-become-traits#ch7|How Genes Become Traits, chapter 7]]. {.take}
 
 ## Where do new genetic differences come from? {#ch2}
 

@@ -18,12 +18,26 @@
    "anchor": "step2"
   },
   {
+   "from": "x6p1",
+   "to": "how-genes-become-traits",
+   "anchor": "ch5"
+  },
+  {
    "from": "x8p10",
    "to": "how-evolution-works",
    "anchor": "ch2"
   }
  ],
  "backlinks": [
+  {
+   "from": "how-genes-become-traits",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step2"
+    }
+   ]
+  },
   {
    "from": "how-evolution-works",
    "links": [

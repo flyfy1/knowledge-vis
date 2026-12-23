@@ -366,7 +366,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.6": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../../probability/stochastic/random-walks/#ch3\">该文第 3 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../demos/scarcity-moves/\">稀缺会搬家</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/food-web/\">食物网</a>",
+  "site.rel.2": "<a href=\"../../../biology/ecology/food-web/\">食物链和食物网：区别、箭头方向、营养级与能量传递</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/public-health/\">公共卫生 · 从曲线到干预</a>",
   "site.rel.4": "<a href=\"../../../biology/ecology/logistic-growth/\">种群增长曲线：S 形曲线和 J 形曲线的区别</a>",
   "site.rel.5": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>"

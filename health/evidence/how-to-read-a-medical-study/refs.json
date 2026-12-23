@@ -103,6 +103,15 @@
    ]
   },
   {
+   "from": "what-switching-tasks-costs",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
    "from": "what-stress-does",
    "links": [
     {

@@ -33,6 +33,16 @@
    "anchor": "ch9"
   },
   {
+   "from": "ch5.limit",
+   "to": "what-couples-arguments-predict",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "what-keeps-us-going",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch8.p3",
    "to": "how-we-know-what-causes-what",
    "anchor": "ch1"
@@ -55,6 +65,11 @@
   {
    "from": "ch10.p1",
    "to": "why-we-choose-badly",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch10.limit",
+   "to": "what-a-smartwatch-can-measure",
    "anchor": "ch7"
   }
  ],
@@ -119,6 +134,41 @@
     {
      "from": "ch6",
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "what-keeps-us-going",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch6"
+    },
+    {
+     "from": "ch8",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "what-couples-arguments-predict",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch5"
+    },
+    {
+     "from": "ch9",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "what-a-smartwatch-can-measure",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch10"
     }
    ]
   }

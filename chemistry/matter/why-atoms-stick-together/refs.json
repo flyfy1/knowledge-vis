@@ -109,6 +109,15 @@
    ]
   },
   {
+   "from": "how-genes-become-traits",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
    "from": "molecules-atoms",
    "links": [
     {
@@ -162,6 +171,15 @@
     {
      "from": "ch6",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-3d-prints-fail",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch8"
     }
    ]
   },

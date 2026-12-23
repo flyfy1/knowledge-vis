@@ -36,6 +36,19 @@
    ]
   },
   {
+   "from": "patterns-sequences",
+   "links": [
+    {
+     "from": "step8",
+     "to": "step0"
+    },
+    {
+     "from": "step5",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "is-the-golden-ratio-real",
    "links": [
     {

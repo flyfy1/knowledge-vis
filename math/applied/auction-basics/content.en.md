@@ -159,7 +159,7 @@ clearDots: "Clear tried bids"
 
 What to try: keep v = 80 and slide the bid slowly from 100 down to 0. The orange dots thin out (you win less often), yet the white dots rise and then fall, peaking near b = 40. Change v (this clears the dots): the peak is always at half of v. Across every v and b on the sliders, the simulated average stays within $1 of the formula. Assumptions: one rival, your belief about their bid is uniform on 0–100, and you care only about the average payoff. {#s1hint .hint i18n=text}
 
-The more rivals, the less you shade. With n bidders and values spread evenly over 0–100, the equilibrium bid is value × (n − 1)/n: half with 2 bidders, 80% with 5, 90% with 10. {#x0p1 .explain}
+The more rivals, the less you shade. With n bidders and values spread evenly over 0–100, the equilibrium bid is value × (n − 1)/n: half with 2 bidders, 80% with 5, 90% with 10. For what happened when online ads moved from second price to first price, see [[how-online-ads-pay-a-page#ch4|How Ad Auctions Work, chapter 4]]. {#x0p1 .explain}
 
 ::: strings
 s1readout: "Bid {b}: won {w} of the simulated auctions (formula {wt}); each win earns v − b = {g}; average payoff per auction: simulated {e} · formula {et}. Best bid v/2 = {best}, expected payoff {bv}."

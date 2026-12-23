@@ -33,6 +33,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch5.limit",
+   "to": "how-genes-become-traits",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch6.p9",
    "to": "numbers-lie",
    "anchor": "c1"

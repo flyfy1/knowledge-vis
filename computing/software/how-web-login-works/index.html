@@ -149,7 +149,7 @@
   }
 </style>
 <link rel="stylesheet" href="../../../page-provenance.css">
-<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261223d">
+<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261224a">
 </head>
 <body>
 <div class="topbar">
@@ -165,7 +165,7 @@
     <p class="sub" data-i18n-html="hero.sub">登录框里的按钮是怎么按需出现的，<br>点下去之后，网站又是怎么在每一次请求里把你认出来的？</p>
     <p class="lead" data-i18n-html="hero.lead">有的网站只给一个“用 Google 继续”；有的先问邮箱，再寄来六位数字；有的手机直接弹出指纹框。换一台电脑、换一个浏览器，看到的登录页还可能不一样。这篇文章只回答一个问题：<strong>从你打开登录页到网站认出你，中间到底发生了什么？</strong>按顺序是：HTTP 为什么天生不记得你（第 1 章）；Cookie 会被带到哪些地方（第 2 章）；密码应该怎么存（第 3 章）；登录页上的按钮是怎么拼出来的（第 4 章）；“用 Google 登录”背后的 OAuth 2.0 与 OpenID Connect（第 5 章）；那张证明你身份的 ID Token 怎么验（第 6 章）；几个产品怎样共用一个登录中心（第 7 章）；不用密码的验证码和通行密钥（第 8 章）；退出、过期和四种常见攻击（第 9 章）；哪些老规矩还站得住、前沿在哪（第 10 章）；最后是对普通用户和对做网站的人各自意味着什么（第 11 章）。</p>
     <p class="note" data-i18n-html="hero.note"><strong>读前须知。</strong>本文由 AI（Claude）根据公开规范和通行做法写成，拿不准的地方写成了条件句或删掉，上线前有独立评审复核。六个模型都是玩具：按规范的规则真实运行（Cookie 匹配、SHA-256、ES256 签名都是真算的），但省掉了许多细节，每章末尾会说省掉了什么。不需要会编程。哈希本身见<a href="../../../variants/claude-code/hashing/">哈希 · 把任意输入压成固定指纹</a>，公钥签名见<a href="../../systems/a-secret-in-public/#ch4">RSA 签名与填充</a>和<a href="../../../variants/claude-code/rsa-encryption/">RSA 公钥加密 · 乘起来容易，拆开来难</a>，HTTPS 证书链见<a href="../../systems/a-secret-in-public/#ch6">签名、证书链与 TLS 握手</a>，浏览器怎么把页面画出来见<a href="../how-chromium-renders-a-web-page/">Chromium 如何把一个网页画上屏幕</a>；这些在本文里只做最多三句的回顾。</p>
-    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-how-web-login-works-20261210" data-source-revision="44732e2ceb4f4a9304ce4aefc280ec3313c60a4c" data-model="claude-opus-5-5" data-thinking="thinking default"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Claude（claude-opus-5-5）按要求从自己的知识写成，中英文由同一模型完成；协议细节对照 RFC 6265、RFC 6749、RFC 7636、OpenID Connect Core 与 WebAuthn Level 2 的公开规范，独立评审待做。</span><span class="provenance-en" lang="en">Written by Claude (claude-opus-5-5) from its own knowledge, as requested; one model wrote both editions. Protocol details follow the public specifications (RFC 6265, RFC 6749, RFC 7636, OpenID Connect Core, WebAuthn Level 2). Independent review pending.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-5 · 思考深度：thinking default</span><span class="provenance-en" lang="en">Model: claude-opus-5-5 · Thinking: thinking default</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：点一下“登录”之后发生了什么。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: What Happens When You Click Sign In.</span></p><p>claude-code-how-web-login-works-20261210 · <a href="https://github.com/flyfy1/knowledge-vis/commit/44732e2ceb4f4a9304ce4aefc280ec3313c60a4c"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 44732e2c</a></p></details>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-how-web-login-works-20261210" data-source-revision="c5df553be69e6d15268dd47c342fe5ba81aa37ca" data-model="claude-opus-5-5" data-thinking="thinking default"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Claude（claude-opus-5-5）按要求从自己的知识写成，中英文由同一模型完成；协议细节对照 RFC 6265、RFC 6749、RFC 7636、OpenID Connect Core 与 WebAuthn Level 2 的公开规范，独立评审待做。</span><span class="provenance-en" lang="en">Written by Claude (claude-opus-5-5) from its own knowledge, as requested; one model wrote both editions. Protocol details follow the public specifications (RFC 6265, RFC 6749, RFC 7636, OpenID Connect Core, WebAuthn Level 2). Independent review pending.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-5 · 思考深度：thinking default</span><span class="provenance-en" lang="en">Model: claude-opus-5-5 · Thinking: thinking default</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：点一下“登录”之后发生了什么。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: What Happens When You Click Sign In.</span></p><p>claude-code-how-web-login-works-20261210 · <a href="https://github.com/flyfy1/knowledge-vis/commit/c5df553be69e6d15268dd47c342fe5ba81aa37ca"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · c5df553b</a></p></details>
   </div>
 </header>
 
@@ -240,7 +240,7 @@
     <p data-i18n-html="ch2.p6">默认的组合（不写 Domain、Path=/、Secure、HttpOnly、SameSite=Lax）在 10 个请求里只让 3 个带上纸条：两个在 app 自己页面上的请求，加上你从别的网站点链接跳过来的那一次。最后这一次之所以要带，是因为你确实是想打开账户页，要是连这次都不带，用户就得在每次从外链进来时重新登录，这正是 Lax 比 Strict 更常用的原因。把属性放宽到 <code>Domain=example.com; SameSite=None</code> 并去掉 HttpOnly，带上纸条的请求变成 8 个，其中包括别的网站在后台偷偷提交的转账表单，这就是第 9 章要讲的跨站请求伪造。</p>
     <p data-i18n-html="ch2.p7">仿冒网址那一行无论怎么调都不会带：<code>app.example.com.evil.test</code> 看起来以 <code>app.example.com</code> 开头，但浏览器从右往左按点分段比对，它属于 <code>evil.test</code>。人眼容易被骗，浏览器的规则不会。</p>
     <p data-i18n-html="ch2.p8">两个后面会用到的名字：<strong>最小作用域</strong>，登录 Cookie 默认不写 Domain；<strong>站点与源的区别</strong>，SameSite 挡不住同一站点下的兄弟子域。第 7 章讲登录中心时会回到这个实验。</p>
-    <p class="take" data-i18n-html="ch2.limit">模型省掉了：<code>__Host-</code> 名字前缀（强制 Secure、Path=/、不写 Domain，给登录 Cookie 加锁的好办法）；Chromium 对未声明 SameSite 的新 Cookie 短时间内放行跨站 POST 的过渡规则；第三方 Cookie 的拦截与分区；以及过期时间（<code>Expires</code> / <code>Max-Age</code>）。</p>
+    <p class="take" data-i18n-html="ch2.limit">模型省掉了：<code>__Host-</code> 名字前缀（强制 Secure、Path=/、不写 Domain，给登录 Cookie 加锁的好办法）；Chromium 对未声明 SameSite 的新 Cookie 短时间内放行跨站 POST 的过渡规则；第三方 Cookie 的拦截与分区；以及过期时间（<code>Expires</code> / <code>Max-Age</code>）。第三方 Cookie 对网站的广告收入值多少，见<a href="../../../economics/markets/how-online-ads-pay-a-page/#ch9">《网站广告是怎么赚钱的》第 9 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch3">
@@ -501,6 +501,10 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../../economics/markets/how-online-ads-pay-a-page/">网站广告是怎么赚钱的：一次展示背后的竞价</a>：<a href="../../../economics/markets/how-online-ads-pay-a-page/#ch9">该文第 9 章</a> → <a href="#ch2">本页第 2 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/hashing/">哈希 · 把任意输入压成固定指纹</a></li>
@@ -513,10 +517,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>RFC 6265 与 RFC 6265bis 草案（Cookie、SameSite）；RFC 6749（OAuth 2.0）、RFC 7636（PKCE，附录 B 示例值由本页复算）、RFC 9700（OAuth 安全最佳实践）；OpenID Connect Core 1.0 第 3.1.3.7 节与 RFC 7519（ID Token、JWT）；W3C WebAuthn Level 2（通行密钥）；OWASP 的密码存储、会话管理、认证与 CSRF 防护备忘单；NIST SP 800-63B。第 7 章的例子来自本站作者自己的登录服务的设计文档与源代码，只描述架构。未逐条核查的内容列在本页 BRIEF.md。</p><p><strong>模型。</strong>六个模型都由本页 <code>models.js</code> 实现，无外部依赖：Cookie 匹配按 RFC 6265 的规则；破解时间是精确的密码空间除以读者可调的假设速度；SHA-256 为自行实现，用 RFC 7636 示例值交叉核对；JWT 与通行密钥的签名用浏览器自带的 WebCrypto（P-256 ECDSA）真实生成与验证，密钥只在你的浏览器里。本文由 Claude（AI）写成。</p></div></footer>
 
-<script src="models.js?v=20261210b"></script>
-<script src="copy.zh.js?v=20261210b"></script>
-<script src="copy.en.js?v=20261210b" onerror="void 0"></script>
-<script src="app.js?v=20261210b"></script>
-<script defer src="../../../site-nav.js?v=sn-20261223d"></script>
+<script src="models.js?v=20261223a"></script>
+<script src="copy.zh.js?v=20261223a"></script>
+<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
+<script src="app.js?v=20261223a"></script>
+<script defer src="../../../site-nav.js?v=sn-20261224a"></script>
 </body>
 </html>

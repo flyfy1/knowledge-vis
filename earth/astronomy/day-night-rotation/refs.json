@@ -37,8 +37,16 @@
    "from": "moon-phases",
    "links": [
     {
-     "from": "step5",
-     "to": "step0"
+     "from": "step6",
+     "to": "step3"
+    },
+    {
+     "from": "step9",
+     "to": "step1"
+    },
+    {
+     "from": "step9",
+     "to": "step3"
     }
    ]
   },

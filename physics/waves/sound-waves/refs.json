@@ -106,6 +106,27 @@
    ]
   },
   {
+   "from": "doppler-effect",
+   "links": [
+    {
+     "from": "step0",
+     "to": "step1"
+    },
+    {
+     "from": "step7",
+     "to": "step2"
+    },
+    {
+     "from": "step5",
+     "to": "step1"
+    },
+    {
+     "from": "step5",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "interference",
    "links": [
     {

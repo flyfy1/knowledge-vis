@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "expected-value",
- "refs": [],
+ "refs": [
+  {
+   "from": "s3e",
+   "to": "how-online-ads-pay-a-page",
+   "anchor": "ch3"
+  }
+ ],
  "backlinks": [
   {
    "from": "can-children-wait",
@@ -9,6 +15,23 @@
     {
      "from": "ch4",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-online-ads-pay-a-page",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step0"
+    },
+    {
+     "from": "ch3",
+     "to": "step2"
+    },
+    {
+     "from": "ch8",
+     "to": "step3"
     }
    ]
   },
@@ -146,6 +169,15 @@
     {
      "from": "step5",
      "to": "step4"
+    }
+   ]
+  },
+  {
+   "from": "how-negotiation-works",
+   "links": [
+    {
+     "from": "ch4",
+     "to": null
     }
    ]
   }

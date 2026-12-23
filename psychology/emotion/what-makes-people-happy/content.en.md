@@ -280,7 +280,7 @@ The default is a good event of size 1 step, with ρ = 0.3 and τ = 12 months. In
 
 When people forecast their future, they almost always forget about adaptation. Daniel Gilbert and Timothy Wilson call this the **impact bias**: people overestimate how happy or miserable an event will make them, and overestimate even more how long the feeling will last. One often-quoted example: young assistant professors predicted that being denied tenure would make them unhappy for years; years later, those who had been denied were not much less happy than those who had been granted it (the samples were small, so treat it as an illustration). A related phenomenon is the **focusing illusion**. David Schkade and Kahneman asked students in the American Midwest and in California who was more satisfied with life. Both groups thought Californians would be happier, because of the weather; in fact their satisfaction did not differ. When people think about "living in California" they think only of the weather; people who live in California spend most of their time not thinking about the weather. Kahneman summed it up in one sentence: nothing in life is as important as you think it is while you are thinking about it.
 
-In the model the reference point catches up at a fixed exponential rate, everyone has the same ρ, τ and λ, and a situation is reduced to a single number. Real adaptation differs from person to person: after the same event some people recover in a few months and others never get back, and average curves often blend the two kinds together. The model's parameters were picked to show the shape. {.take}
+In the model the reference point catches up at a fixed exponential rate, everyone has the same ρ, τ and λ, and a situation is reduced to a single number. Real adaptation differs from person to person: after the same event some people recover in a few months and others never get back, and average curves often blend the two kinds together. The model's parameters were picked to show the shape. For whether bonuses and rewards raise motivation for long, see [[what-keeps-us-going#ch6|Intrinsic vs Extrinsic Motivation, chapter 6]]. {.take}
 
 ## What we do not get used to: unemployment, commuting, noise {#ch6}
 
@@ -477,7 +477,7 @@ The third is the **positivity ratio**. A 2005 paper claimed that people "flouris
 
 The three cases have something in common: each offered a **simple, precise, reassuring** answer. The findings that held up tend instead to be a shape (a log curve), a direction (unemployment hurts) or a qualified statement (who levels off and who does not).
 
-The grouping in this chapter is this essay's summary, and some entries (for instance the effect of spending on others, or whether experiences beat things) are still disputed among researchers; "held up" means that the direction is consistent across large samples and several methods, not that the size of the effect is settled. {.take}
+The grouping in this chapter is this essay's summary, and some entries (for instance the effect of spending on others, or whether experiences beat things) are still disputed among researchers; "held up" means that the direction is consistent across large samples and several methods, not that the size of the effect is settled. For why heritability is not the share that cannot change, see [[how-genes-become-traits#ch7|How Genes Become Traits, chapter 7]]. {.take}
 
 ## The frontier {#ch10}
 

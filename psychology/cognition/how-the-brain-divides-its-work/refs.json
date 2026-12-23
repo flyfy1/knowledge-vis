@@ -48,6 +48,11 @@
    "anchor": "c4"
   },
   {
+   "from": "ch8.limit",
+   "to": "what-switching-tasks-costs",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch11.p4",
    "to": "bayes-diagnostics",
    "anchor": "step3"
@@ -69,6 +74,15 @@
     {
      "from": "ch2",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "what-switching-tasks-costs",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch8"
     }
    ]
   },

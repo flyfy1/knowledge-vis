@@ -87,6 +87,15 @@
    ]
   },
   {
+   "from": "what-couples-arguments-predict",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "same-votes-different-winner",
    "links": [
     {
@@ -114,6 +123,15 @@
     {
      "from": "ch2",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "how-negotiation-works",
+   "links": [
+    {
+     "from": "ch7",
+     "to": null
     }
    ]
   }

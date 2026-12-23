@@ -8,6 +8,11 @@
    "anchor": "step0"
   },
   {
+   "from": "x0p1",
+   "to": "how-online-ads-pay-a-page",
+   "anchor": "ch4"
+  },
+  {
    "from": "x7p8",
    "to": "mechanism-design",
    "anchor": null
@@ -20,6 +25,23 @@
     {
      "from": "ch3",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-online-ads-pay-a-page",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step1"
+    },
+    {
+     "from": "ch4",
+     "to": "step2"
+    },
+    {
+     "from": "ch4",
+     "to": "step5"
     }
    ]
   },
@@ -69,6 +91,15 @@
     {
      "from": "ch10",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-negotiation-works",
+   "links": [
+    {
+     "from": "ch7",
+     "to": null
     }
    ]
   }

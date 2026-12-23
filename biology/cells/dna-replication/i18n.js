@@ -25,7 +25,7 @@ const STR={
     r1: "复制 {r} 轮：共 {tot} 个双链分子；其中重–重 {hh} 个、重–轻 {hl} 个、轻–轻 {ll} 个；离心带占比：重–轻 {fhl}%，轻–轻 {fll}%。",
     s2t: "转录：把基因抄成 mRNA",
     nav2: "2 转录",
-    s2e: "这一步要回答：基因里的信息怎样被抄出来？在细胞核里，RNA 聚合酶沿着 DNA 的<strong>模板链</strong>移动，按配对规则合成一条 <strong>mRNA</strong>：A 配 U（RNA 里用尿嘧啶 U 代替 T），T 配 A，G 配 C，C 配 G。mRNA 的序列与另一条（编码链）相同，只是 T 换成 U。滑块是已抄出的碱基数；mRNA 每 3 个碱基为一个<strong>密码子</strong>（下一步用到）。",
+    s2e: "这一步要回答：基因里的信息怎样被抄出来？在细胞核里，RNA 聚合酶沿着 DNA 的<strong>模板链</strong>移动，按配对规则合成一条 <strong>mRNA</strong>：A 配 U（RNA 里用尿嘧啶 U 代替 T），T 配 A，G 配 C，C 配 G。mRNA 的序列与另一条（编码链）相同，只是 T 换成 U。滑块是已抄出的碱基数；mRNA 每 3 个碱基为一个<strong>密码子</strong>（下一步用到）。每个细胞的 DNA 几乎一样，抄哪些基因、抄多少却不同，这叫基因表达，见<a href=\"../how-genes-become-traits/#ch2\">《基因是怎么决定性状的》第 2 章</a>。",
     s2o: "把滑块从 0 拉到 18：看 mRNA 一格一格长出来，每个字母与模板链上方的字母对应配对；换基因 2、3 对比序列；核对读数里“编码链”与 mRNA 的关系。",
     lPos: "位置",
     gene1: "基因 1",
@@ -42,7 +42,7 @@ const STR={
     nextNone: "尚未开始",
     s4t: "突变：改一个字母，蛋白质会怎样？",
     nav4: "4 突变",
-    s4e: "这一步要回答：DNA 上的小变化会让蛋白质变成什么样？在 mRNA 上选一个位置：<strong>替换</strong>一个碱基；或<strong>删除</strong>、<strong>插入</strong>一个碱基。结果有几类：<strong>同义突变</strong>（密码子变了但氨基酸没变）、<strong>错义突变</strong>（换了一个氨基酸）、<strong>无义突变</strong>（变成终止密码子，肽链提前结束）、<strong>移码突变</strong>（插入或删除 1–2 个碱基，后面所有密码子的分组都错位）。页面把改后的 mRNA 重新翻译，与原蛋白质比对后自动判类。基因按第 3 步的选择（可在此切换）。这样的新突变每个人身上大约有多少、会不会应需要而来，见<a href=\"../../ecology/how-evolution-works/#ch2\">《进化是怎么发生的》第 2 章</a>。",
+    s4e: "这一步要回答：DNA 上的小变化会让蛋白质变成什么样？在 mRNA 上选一个位置：<strong>替换</strong>一个碱基；或<strong>删除</strong>、<strong>插入</strong>一个碱基。结果有几类：<strong>同义突变</strong>（密码子变了但氨基酸没变）、<strong>错义突变</strong>（换了一个氨基酸）、<strong>无义突变</strong>（变成终止密码子，肽链提前结束）、<strong>移码突变</strong>（插入或删除 1–2 个碱基，后面所有密码子的分组都错位）。页面把改后的 mRNA 重新翻译，与原蛋白质比对后自动判类。基因按第 3 步的选择（可在此切换）。这样的新突变每个人身上大约有多少、会不会应需要而来，见<a href=\"../../ecology/how-evolution-works/#ch2\">《进化是怎么发生的》第 2 章</a>。只换一个碱基怎样变成镰状细胞病，见<a href=\"../how-genes-become-traits/#ch1\">《基因是怎么决定性状的》第 1 章</a>。",
     s4o: "以基因 1 为例试一试：把第 6 位改成任意碱基（GCU→GCx 都是丙氨酸 Ala，同义）；把第 4 位改成 C（GCU→CCU，Ala 变 Pro，错义）；把第 9 位改成 A（UAC→UAA，出现终止密码子，无义）；删除一个碱基（移码）。点重置恢复。",
     subA: "把此位置改成 A",
     subU: "把此位置改成 U",
@@ -83,9 +83,11 @@ const STR={
     "site.crumb.cat": "生物",
     "site.crumb.sub": "细胞与分子",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../ecology/how-evolution-works/\">进化是怎么发生的</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../ecology/how-evolution-works/#ch2\">该文第 2 章</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.2": "<a href=\"../../ecology/natural-selection/\">自然选择 · 胡椒蛾的颜色为什么翻转</a>：<a href=\"../../ecology/natural-selection/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.3": "<a href=\"../../../health/body/why-we-age/\">人为什么会变老</a>：→ <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../health/body/why-we-age/#ch5\">该文第 5 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.1": "<a href=\"../how-genes-become-traits/\">基因是怎么决定性状的</a>",
+    "site.bl.2": "<a href=\"../meiosis/\">减数分裂：过程图解、各时期特点、与有丝分裂的区别</a>：<a href=\"../meiosis/#step1\">该课第 1 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../meiosis/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.3": "<a href=\"../../ecology/how-evolution-works/\">进化是怎么发生的</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../ecology/how-evolution-works/#ch2\">该文第 2 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.4": "<a href=\"../../ecology/natural-selection/\">自然选择 · 胡椒蛾的颜色为什么翻转</a>：<a href=\"../../ecology/natural-selection/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.5": "<a href=\"../../../health/body/why-we-age/\">人为什么会变老</a>：→ <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../health/body/why-we-age/#ch5\">该文第 5 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     pageTitle: "DNA Replication and Translation · A Zipper, a Copy and an Assembly Line",
@@ -112,7 +114,7 @@ const STR={
     r1: "After {r} rounds: {tot} duplex molecules, of which heavy–heavy {hh}, heavy–light {hl}, light–light {ll}; centrifuge bands: heavy–light {fhl}%, light–light {fll}%.",
     s2t: "Transcription: copy the gene into mRNA",
     nav2: "2 Transcription",
-    s2e: "This step answers: how is the information in a gene copied out? In the nucleus RNA polymerase moves along the DNA <strong>template strand</strong> and builds an <strong>mRNA</strong> by the pairing rules: A pairs with U (RNA uses uracil, U, in place of T), T with A, G with C, C with G. The mRNA's sequence matches the other (coding) strand with T replaced by U. The slider is the number of bases copied so far; every 3 bases of mRNA form a <strong>codon</strong> (used in the next step).",
+    s2e: "This step answers: how is the information in a gene copied out? In the nucleus RNA polymerase moves along the DNA <strong>template strand</strong> and builds an <strong>mRNA</strong> by the pairing rules: A pairs with U (RNA uses uracil, U, in place of T), T with A, G with C, C with G. The mRNA's sequence matches the other (coding) strand with T replaced by U. The slider is the number of bases copied so far; every 3 bases of mRNA form a <strong>codon</strong> (used in the next step). Cells have nearly the same DNA but copy different genes, in different amounts; that is gene expression, see <a href=\"../how-genes-become-traits/#ch2\">How Genes Become Traits, chapter 2</a>.",
     s2o: "Move the slider from 0 to 18: watch the mRNA grow one letter at a time, each paired with the template letter above it; compare genes 2 and 3; check the relationship between \"coding strand\" and mRNA in the readout.",
     lPos: "Position",
     gene1: "Gene 1",
@@ -129,7 +131,7 @@ const STR={
     nextNone: "not started",
     s4t: "Mutations: change one letter, what happens to the protein?",
     nav4: "4 Mutations",
-    s4e: "This step answers: what do small changes in DNA do to the protein? Pick a position on the mRNA and <strong>substitute</strong> a base, or <strong>delete</strong> or <strong>insert</strong> one. The outcomes fall in classes: <strong>silent</strong> (the codon changes but the amino acid does not), <strong>missense</strong> (a different amino acid), <strong>nonsense</strong> (a stop codon appears and the chain ends early) and <strong>frameshift</strong> (inserting or deleting 1–2 bases shifts the grouping of every codon after it). The page re-translates the changed mRNA and compares it with the original protein to name the class. The gene is the one picked in step 3 (you can switch it here). For how many new mutations each of us carries, and whether they come when needed, see <a href=\"../../ecology/how-evolution-works/#ch2\">How Evolution Works, chapter 2</a>.",
+    s4e: "This step answers: what do small changes in DNA do to the protein? Pick a position on the mRNA and <strong>substitute</strong> a base, or <strong>delete</strong> or <strong>insert</strong> one. The outcomes fall in classes: <strong>silent</strong> (the codon changes but the amino acid does not), <strong>missense</strong> (a different amino acid), <strong>nonsense</strong> (a stop codon appears and the chain ends early) and <strong>frameshift</strong> (inserting or deleting 1–2 bases shifts the grouping of every codon after it). The page re-translates the changed mRNA and compares it with the original protein to name the class. The gene is the one picked in step 3 (you can switch it here). For how many new mutations each of us carries, and whether they come when needed, see <a href=\"../../ecology/how-evolution-works/#ch2\">How Evolution Works, chapter 2</a>. For how one changed base leads to sickle cell disease, see <a href=\"../how-genes-become-traits/#ch1\">How Genes Become Traits, chapter 1</a>.",
     s4o: "With gene 1, try: change position 6 to any base (GCU→GCx is always alanine, Ala: silent); change position 4 to C (GCU→CCU, Ala becomes Pro: missense); change position 9 to A (UAC→UAA, a stop codon appears: nonsense); delete a base (frameshift). Press reset to restore.",
     subA: "Change this position to A",
     subU: "Change this position to U",
@@ -170,9 +172,11 @@ const STR={
     "site.crumb.cat": "Biology",
     "site.crumb.sub": "Cells & Molecules",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../ecology/how-evolution-works/\">How Evolution Works</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../../ecology/how-evolution-works/#ch2\">its chapter 2</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.2": "<a href=\"../../ecology/natural-selection/\">Natural Selection · Why the Peppered Moth Flipped Colour</a>: <a href=\"../../ecology/natural-selection/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.3": "<a href=\"../../../health/body/why-we-age/\">Why We Age</a>: → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../health/body/why-we-age/#ch5\">its chapter 5</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.1": "<a href=\"../how-genes-become-traits/\">How Genes Become Traits</a>",
+    "site.bl.2": "<a href=\"../meiosis/\">Meiosis: Stages, Diagram and How It Differs from Mitosis</a>: <a href=\"../meiosis/#step1\">its step 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../meiosis/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.3": "<a href=\"../../ecology/how-evolution-works/\">How Evolution Works</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../../ecology/how-evolution-works/#ch2\">its chapter 2</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.4": "<a href=\"../../ecology/natural-selection/\">Natural Selection · Why the Peppered Moth Flipped Colour</a>: <a href=\"../../ecology/natural-selection/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.5": "<a href=\"../../../health/body/why-we-age/\">Why We Age</a>: → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../health/body/why-we-age/#ch5\">its chapter 5</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 

@@ -160,7 +160,7 @@ const STR = {
     h6t: "为什么亲兄弟姐妹长得不一样？平均共享多少？",
     nav6: "兄弟姐妹",
     k6: "兄弟姐妹",
-    x6p1: "每个孩子从父母那里各抽到一副随机的配子，所以平均共享一半，但几乎不可能完全一样。同卵双胞胎例外，他们来自同一个受精卵。",
+    x6p1: "每个孩子从父母那里各抽到一副随机的配子，所以平均共享一半，但几乎不可能完全一样。同卵双胞胎例外，他们来自同一个受精卵。洗牌以后，兄弟姐妹的身高会差多少，见<a href=\"../how-genes-become-traits/#ch5\">基因怎样决定身高</a>。",
     s4e: "父亲的每对染色体里，一条来自祖父、一条来自祖母，他给孩子的那条随机是其中之一；母亲那边同理（外祖父或外祖母）。两个孩子在某一位置上拿到同一位祖辈的那条，概率是 1/2，各位置互不影响。这里不考虑交叉互换，只数整条染色体。上半图是最近一对兄弟姐妹：每对染色体画两格，左格来自父亲，右格来自母亲，颜色表示它最初来自哪位祖辈；两人相同的位置下面画绿点。下半图是很多对兄弟姐妹的「共享比例」分布。",
     s4t: "同一对父母的两个孩子，平均共享多少条染色体？",
     s4lgGF: "祖父",
@@ -224,7 +224,8 @@ const STR = {
     "site.crumb.cat": "生物",
     "site.crumb.sub": "细胞与分子",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../ecology/how-evolution-works/\">进化是怎么发生的</a>：<a href=\"../../ecology/how-evolution-works/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.1": "<a href=\"../how-genes-become-traits/\">基因是怎么决定性状的</a>：<a href=\"../how-genes-become-traits/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.2": "<a href=\"../../ecology/how-evolution-works/\">进化是怎么发生的</a>：<a href=\"../../ecology/how-evolution-works/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -385,7 +386,7 @@ const STR = {
     h6t: "Why are siblings different, and how much do they share?",
     nav6: "Siblings",
     k6: "Siblings",
-    x6p1: "Each child gets a random gamete from each parent, so siblings share half on average and are practically never identical. Identical twins are the exception: they come from one fertilised egg.",
+    x6p1: "Each child gets a random gamete from each parent, so siblings share half on average and are practically never identical. Identical twins are the exception: they come from one fertilised egg. For how much this shuffling makes brothers and sisters differ in height, see <a href=\"../how-genes-become-traits/#ch5\">how genes shape height</a>.",
     s4e: "In each of the father’s pairs, one chromosome came from his father and one from his mother; he passes one of the two at random. The same goes for the mother and her parents. At any one position, two children get the same grandparent’s copy with probability 1/2, independently of every other position. Crossing over is ignored here; only whole chromosomes are counted. The top panel is the latest pair of siblings: each chromosome pair is two cells, the left one from the father and the right one from the mother, coloured by the grandparent it first came from; a green dot marks positions where both children match. The bottom panel is the spread of the “shared share” over many sibling pairs.",
     s4t: "Two children of the same parents — how many chromosomes do they share on average?",
     s4lgGF: "Paternal grandfather",
@@ -449,7 +450,8 @@ const STR = {
     "site.crumb.cat": "Biology",
     "site.crumb.sub": "Cells & Molecules",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../ecology/how-evolution-works/\">How Evolution Works</a>: <a href=\"../../ecology/how-evolution-works/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.1": "<a href=\"../how-genes-become-traits/\">How Genes Become Traits</a>: <a href=\"../how-genes-become-traits/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.2": "<a href=\"../../ecology/how-evolution-works/\">How Evolution Works</a>: <a href=\"../../ecology/how-evolution-works/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

@@ -309,7 +309,7 @@ window.ESSAY_COPY.en = {
   "site.bl.8": "<a href=\"../../../physics/optics/why-the-sky-is-blue/\">Why Is the Sky Blue?</a>: <a href=\"../../../physics/optics/why-the-sky-is-blue/#ch6\">its chapter 6</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/eye-vision/\">The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/lens/\">The Convex Lens · Near or Far, the Image Transforms</a>",
+  "site.rel.2": "<a href=\"../../../physics/optics/lens/\">Convex Lens Images: Ray Diagrams, Table and Lens Formula</a>",
   "site.rel.3": "<a href=\"../../colour/what-colour-is/\">What Colour Is</a>",
   "site.rel.4": "<a href=\"../../../computing/ml/noise-into-pictures/\">How a Machine Turns Noise into a Picture</a>"
 };

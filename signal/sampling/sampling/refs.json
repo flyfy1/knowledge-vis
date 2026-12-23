@@ -21,6 +21,11 @@
    "from": "s5e",
    "to": "frequency-response",
    "anchor": "step2"
+  },
+  {
+   "from": "x7p5",
+   "to": "what-a-smartwatch-can-measure",
+   "anchor": "ch3"
   }
  ],
  "backlinks": [
@@ -114,6 +119,15 @@
     {
      "from": "step6",
      "to": "step4"
+    }
+   ]
+  },
+  {
+   "from": "what-a-smartwatch-can-measure",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step3"
     }
    ]
   },

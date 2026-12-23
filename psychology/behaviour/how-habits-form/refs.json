@@ -63,6 +63,16 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch6.limit",
+   "to": "what-keeps-us-going",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "what-switching-tasks-costs",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch7.p1",
    "to": "why-we-choose-badly",
    "anchor": "ch7"
@@ -140,6 +150,32 @@
     {
      "from": "ch1",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "what-switching-tasks-costs",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "what-keeps-us-going",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    },
+    {
+     "from": "ch9",
+     "to": "ch6"
+    },
+    {
+     "from": "ch11",
+     "to": "ch6"
     }
    ]
   }

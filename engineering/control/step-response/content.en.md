@@ -83,7 +83,7 @@ zetaAxis: ζ
 
 Step 3 · The second knob {#s3k .step-kicker i18n=text}
 
-This step asks: how do you make the system faster without changing how far it overshoots? The **natural frequency ωn** is the angular frequency at which the system would swing on its own with no damping (rad/s); a stiffer spring or a lighter mass raises it. The **2% settling time ts** is the time it takes the output to enter the band 1 ± 0.02 and *stay* there; smaller is faster. With ζ fixed, doubling ωn squeezes the whole curve to half its length in time: the same overshoot (how far the peak rises above the steady-state value), half the peak time and settling time. A common estimate is ts ≈ 4/(ζωn): the time for the envelope e^(−ζωn·t) to shrink to about 2% (e^(−4) ≈ 1.8%). {#s3e .explain}
+This step asks: how do you make the system faster without changing how far it overshoots? The **natural frequency ωn** is the angular frequency at which the system would swing on its own with no damping (rad/s); a stiffer spring or a lighter mass raises it. The **2% settling time ts** is the time it takes the output to enter the band 1 ± 0.02 and *stay* there; smaller is faster. With ζ fixed, doubling ωn squeezes the whole curve to half its length in time: the same overshoot (how far the peak rises above the steady-state value), half the peak time and settling time. A common estimate is ts ≈ 4/(ζωn): the time for the envelope e^(−ζωn·t) to shrink to about 2% (e^(−4) ≈ 1.8%). A 3D printer’s head shakes in the same way after a sharp stop and leaves ripples on the surface; see [[why-3d-prints-fail#ch8|How 3D Printing Works, and Why Prints Fail, chapter 8]]. {#s3e .explain}
 
 ::: html step3-1
 :::

@@ -93,7 +93,7 @@ const STR = {
     h2t: "速度一直在变，路程怎么算？",
     nav2: "切成窄条",
     k2: "切成窄条",
-    x2p1: "还是算面积。把时间切成很多窄条，每一条里速度几乎不变，就又成了长方形；条越窄，加起来越接近图线下的面积。",
+    x2p1: "还是算面积。把时间切成很多窄条，每一条里速度几乎不变，就又成了长方形；条越窄，加起来越接近图线下的面积。3D 打印机画短线时，速度图就只剩一个小三角，所以快不起来，见<a href=\"../../../engineering/making/why-3d-prints-fail/#ch7\">3D 打印为什么这么慢</a>。",
     s4e: "一辆车从静止出发，每秒快 1 m/s，开了 6 s（最后速度 6 m/s）。它的 v-t 图是一条斜线，线下是三角形。三角形的面积 ½ × 6 s × 6 m/s = <strong>18 m</strong> 真的是路程吗？办法是把 6 s 切成 N 段窄条，假装每段里速度不变：<strong>偏小的估计</strong>每条取这段<em>开头</em>的速度（台阶在斜线下方），<strong>偏大的估计</strong>取这段<em>结尾</em>的速度（台阶在斜线上方）。真路程一定夹在两者之间。条切得越细，两个台阶越贴近斜线（<a href=\"../../../math/calculus/integral/#step2\">定积分：同一招在 v-t 图上叫积分</a>）。",
     c4aA: "速度斜线和两种台阶",
     c4bA: "每次切条得到的两个估计",
@@ -215,12 +215,13 @@ const STR = {
     "site.crumb.sub": "力学",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../atlas/\">知识地图 · 概念与联系</a>：→ <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.2": "<a href=\"../../../math/calculus/derivative/\">导数 · 把平均压成此刻</a>：<a href=\"../../../math/calculus/derivative/#step3\">该课第 3 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../math/calculus/derivative/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../../../math/calculus/integral/\">定积分 · 把小条加回整体</a>：<a href=\"../../../math/calculus/integral/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../math/calculus/integral/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../mechanical-energy/\">机械能守恒 · 过山车的能量账本</a>：<a href=\"../mechanical-energy/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.5": "<a href=\"../newton-laws/\">牛顿运动定律 · F = ma 是调出来的</a>：<a href=\"../newton-laws/#step0\">该课第 0 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../newton-laws/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.6": "<a href=\"../projectile-circular/\">抛体与圆周 · 一直在掉，但总掉不到地上</a>：<a href=\"../projectile-circular/#step0\">该课第 0 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../projectile-circular/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.7": "<a href=\"../../modern/relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../../modern/relativity/#step1\">该课第 1 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../modern/relativity/#step7\">该课第 7 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.2": "<a href=\"../../../engineering/making/why-3d-prints-fail/\">3D 打印是怎么打出来的，又为什么会失败</a>：<a href=\"../../../engineering/making/why-3d-prints-fail/#ch7\">该文第 7 章</a> → <a href=\"#step6\">本页第 6 步</a>",
+    "site.bl.3": "<a href=\"../../../math/calculus/derivative/\">导数 · 把平均压成此刻</a>：<a href=\"../../../math/calculus/derivative/#step3\">该课第 3 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../math/calculus/derivative/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.4": "<a href=\"../../../math/calculus/integral/\">定积分 · 把小条加回整体</a>：<a href=\"../../../math/calculus/integral/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../math/calculus/integral/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../mechanical-energy/\">机械能守恒 · 过山车的能量账本</a>：<a href=\"../mechanical-energy/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.6": "<a href=\"../newton-laws/\">牛顿运动定律 · F = ma 是调出来的</a>：<a href=\"../newton-laws/#step0\">该课第 0 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../newton-laws/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.7": "<a href=\"../projectile-circular/\">抛体与圆周 · 一直在掉，但总掉不到地上</a>：<a href=\"../projectile-circular/#step0\">该课第 0 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../projectile-circular/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.8": "<a href=\"../../modern/relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../../modern/relativity/#step1\">该课第 1 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../modern/relativity/#step7\">该课第 7 步</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -314,7 +315,7 @@ const STR = {
     h2t: "How do you find the distance when the velocity keeps changing?",
     nav2: "Thin strips",
     k2: "Thin strips",
-    x2p1: "Still from the area. Cut the time into many thin strips. Within each one the velocity hardly changes, so it is almost a rectangle, and the thinner the strips, the closer their sum is to the area under the line.",
+    x2p1: "Still from the area. Cut the time into many thin strips. Within each one the velocity hardly changes, so it is almost a rectangle, and the thinner the strips, the closer their sum is to the area under the line. When a 3D printer draws a short line, its speed graph is just a small triangle, which is why it cannot go fast; see <a href=\"../../../engineering/making/why-3d-prints-fail/#ch7\">why 3D printing takes so long</a>.",
     s4e: "A car starts from rest, gains 1 m/s every second and drives for 6 s (ending at 6 m/s). Its v–t graph is a slanted line with a triangle beneath it. Is the triangle’s area, ½ × 6 s × 6 m/s = <strong>18 m</strong>, really the distance? Cut the 6 s into N narrow strips and pretend the speed is constant within each one. The <strong>low estimate</strong> uses the speed at the <em>start</em> of each strip (steps under the line); the <strong>high estimate</strong> uses the speed at the <em>end</em> (steps above it). The true distance is squeezed between them, and the thinner the strips, the closer both staircases hug the line (<a href=\"../../../math/calculus/integral/#step2\">The definite integral: the same trick on a v–t graph is called integration</a>).",
     c4aA: "The slanted speed line and two staircases",
     c4bA: "The two estimates for every strip count tried",
@@ -436,12 +437,13 @@ const STR = {
     "site.crumb.sub": "Mechanics",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../atlas/\">Knowledge Atlas · Concepts & Connections</a>: → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.2": "<a href=\"../../../math/calculus/derivative/\">The Derivative · Squeezing the Average into the Instant</a>: <a href=\"../../../math/calculus/derivative/#step3\">its step 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../math/calculus/derivative/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../../../math/calculus/integral/\">The Definite Integral · Adding the Strips Back Up</a>: <a href=\"../../../math/calculus/integral/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../math/calculus/integral/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../mechanical-energy/\">Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger</a>: <a href=\"../mechanical-energy/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.5": "<a href=\"../newton-laws/\">Newton’s Laws of Motion · F = ma, Tuned by Hand</a>: <a href=\"../newton-laws/#step0\">its step 0</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../newton-laws/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.6": "<a href=\"../projectile-circular/\">Projectiles & Circular Motion · Always Falling, Never Landing</a>: <a href=\"../projectile-circular/#step0\">its step 0</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../projectile-circular/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.7": "<a href=\"../../modern/relativity/\">Special Relativity and Time Dilation, Explained Visually</a>: <a href=\"../../modern/relativity/#step1\">its step 1</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../modern/relativity/#step7\">its step 7</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.2": "<a href=\"../../../engineering/making/why-3d-prints-fail/\">How 3D Printing Works, and Why Prints Fail</a>: <a href=\"../../../engineering/making/why-3d-prints-fail/#ch7\">its chapter 7</a> → <a href=\"#step6\">this page step 6</a>",
+    "site.bl.3": "<a href=\"../../../math/calculus/derivative/\">The Derivative · Squeezing the Average into the Instant</a>: <a href=\"../../../math/calculus/derivative/#step3\">its step 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../math/calculus/derivative/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.4": "<a href=\"../../../math/calculus/integral/\">The Definite Integral · Adding the Strips Back Up</a>: <a href=\"../../../math/calculus/integral/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../math/calculus/integral/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../mechanical-energy/\">Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger</a>: <a href=\"../mechanical-energy/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.6": "<a href=\"../newton-laws/\">Newton’s Laws of Motion · F = ma, Tuned by Hand</a>: <a href=\"../newton-laws/#step0\">its step 0</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../newton-laws/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.7": "<a href=\"../projectile-circular/\">Projectiles & Circular Motion · Always Falling, Never Landing</a>: <a href=\"../projectile-circular/#step0\">its step 0</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../projectile-circular/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.8": "<a href=\"../../modern/relativity/\">Special Relativity and Time Dilation, Explained Visually</a>: <a href=\"../../modern/relativity/#step1\">its step 1</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../modern/relativity/#step7\">its step 7</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let currentLang = 'en';

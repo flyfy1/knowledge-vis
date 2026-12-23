@@ -252,7 +252,7 @@ nav6: "Siblings"
 k6: "Siblings"
 :::
 
-Each child gets a random gamete from each parent, so siblings share half on average and are practically never identical. Identical twins are the exception: they come from one fertilised egg. {#x6p1 .explain}
+Each child gets a random gamete from each parent, so siblings share half on average and are practically never identical. Identical twins are the exception: they come from one fertilised egg. For how much this shuffling makes brothers and sisters differ in height, see [[how-genes-become-traits#ch5|how genes shape height]]. {#x6p1 .explain}
 
 In each of the father’s pairs, one chromosome came from his father and one from his mother; he passes one of the two at random. The same goes for the mother and her parents. At any one position, two children get the same grandparent’s copy with probability 1/2, independently of every other position. Crossing over is ignored here; only whole chromosomes are counted. The top panel is the latest pair of siblings: each chromosome pair is two cells, the left one from the father and the right one from the mother, coloured by the grandparent it first came from; a green dot marks positions where both children match. The bottom panel is the spread of the “shared share” over many sibling pairs. {#s4e .explain}
 

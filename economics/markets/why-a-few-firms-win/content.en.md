@@ -768,7 +768,7 @@ Three jurisdictions take distinct paths. The US relies primarily on court litiga
 
 Which route works best extends Chapter 11's schools table: ex-ante rules act faster and give clarity at the risk of banning efficiencies; case-by-case trials probe deeper yet move slowly—sometimes after markets shift beneath them (as in Meta, where the court held TikTok and YouTube reshaped the market). {#p5}
 
-Numbers here will age and sit together in models.js's FRONTIER block for easy updates; shares come from analyst estimates that can differ sharply across methodologies. {.take}
+Numbers here will age and sit together in models.js's FRONTIER block for easy updates; shares come from analyst estimates that can differ sharply across methodologies. For the layers that advertisers’ money passes through, and what a site keeps, see [[how-online-ads-pay-a-page#ch7|How Ad Auctions Work, chapter 7]]. {.take}
 
 ## How to Read an Antitrust Headline {#ch13}
 

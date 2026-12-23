@@ -158,7 +158,7 @@ const STR = {
     x9h3: "行星为什么不掉进太阳？",
     x9p4: "它们一直在往太阳落，但同时有足够大的横向速度，所以落的方向不断改变，结果绕着太阳转。没有阻力，这个速度就不会耗掉。",
     x9h5: "所有轨道都是椭圆吗？",
-    x9p6: "不是。速度达到逃逸速度时，轨道是抛物线；再快就是双曲线，天体只经过一次。圆是 e = 0 的椭圆。见<a href=\"../../../variants/claude-code/conic-sections/\">圆锥曲线</a>。",
+    x9p6: "不是。速度达到逃逸速度时，轨道是抛物线；再快就是双曲线，天体只经过一次。圆是 e = 0 的椭圆。见<a href=\"../../../math/geometry/conic-sections/\">圆锥曲线</a>。",
     x9h7: "开普勒定律什么时候不够准？",
     x9p8: "有别的天体拉扯，或者离大质量天体很近的时候。行星互相牵引，会让轨道慢慢变化；水星近日点的进动里，有一小部分要用广义相对论解释。在<a href=\"../what-is-a-black-hole/\">黑洞</a>附近，差别就很大。",
     x9h9: "开普勒望远镜和开普勒定律有什么关系？",
@@ -180,7 +180,8 @@ const STR = {
     "site.crumb.sub": "天文",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../what-is-a-black-hole/\">黑洞到底是什么</a>：<a href=\"../what-is-a-black-hole/#ch10\">该文第 10 章</a>",
-    "site.bl.2": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">火箭原理：在太空怎么加速，为什么要分级</a>：<a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.2": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">火箭原理：在太空怎么加速，为什么要分级</a>：<a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.3": "<a href=\"../../../math/geometry/conic-sections/\">圆锥曲线：椭圆、抛物线、双曲线的定义、方程与离心率</a>：<a href=\"../../../math/geometry/conic-sections/#step8\">该课第 8 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -339,7 +340,7 @@ const STR = {
     x9h3: "Why don’t planets fall into the Sun?",
     x9p4: "They are falling towards the Sun all the time, but they also move sideways fast enough that the fall keeps bending round into an orbit. With nothing to slow them down, that sideways motion is not used up.",
     x9h5: "Are all orbits ellipses?",
-    x9p6: "No. At exactly escape speed the path is a parabola, and faster still it is a hyperbola, so the body passes only once. A circle is an ellipse with e = 0. See <a href=\"../../../variants/claude-code/conic-sections/\">conic sections</a>.",
+    x9p6: "No. At exactly escape speed the path is a parabola, and faster still it is a hyperbola, so the body passes only once. A circle is an ellipse with e = 0. See <a href=\"../../../math/geometry/conic-sections/\">conic sections</a>.",
     x9h7: "When are Kepler’s laws not exact?",
     x9p8: "When other bodies pull too, or very close to a large mass. The planets tug on one another, so their orbits slowly change, and a small part of the shift of Mercury’s perihelion needs general relativity. Near a <a href=\"../what-is-a-black-hole/\">black hole</a> the difference is large.",
     x9h9: "What does the Kepler telescope have to do with Kepler’s laws?",
@@ -361,7 +362,8 @@ const STR = {
     "site.crumb.sub": "Astronomy",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../what-is-a-black-hole/\">What Is a Black Hole, Really?</a>: <a href=\"../what-is-a-black-hole/#ch10\">its chapter 10</a>",
-    "site.bl.2": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit</a>: <a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.2": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit</a>: <a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.3": "<a href=\"../../../math/geometry/conic-sections/\">Conic Sections: Ellipse, Parabola, Hyperbola, Equations</a>: <a href=\"../../../math/geometry/conic-sections/#step8\">its step 8</a>"
   }
 };
 let currentLang = 'en';

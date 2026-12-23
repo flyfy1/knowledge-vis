@@ -33,6 +33,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-negotiation-works",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch2.p1",
    "to": "why-one-rate-moves-everything",
    "anchor": "ch1"
@@ -41,6 +46,11 @@
    "from": "ch2.p1",
    "to": "where-money-comes-from",
    "anchor": "ch6"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "what-keeps-us-going",
+   "anchor": "ch3"
   },
   {
    "from": "ch3.p3",
@@ -131,6 +141,11 @@
    "from": "ch5.limit",
    "to": "why-we-believe-wrong-things",
    "anchor": "ch8"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "why-projects-run-late",
+   "anchor": "ch4"
   },
   {
    "from": "ch6.p1",
@@ -372,6 +387,28 @@
    ]
   },
   {
+   "from": "what-keeps-us-going",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch2"
+    },
+    {
+     "from": "ch9",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "what-couples-arguments-predict",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
    "from": "why-we-go-along",
    "links": [
     {
@@ -381,6 +418,24 @@
     {
      "from": "ch9",
      "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-negotiation-works",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-projects-run-late",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch5"
     }
    ]
   }

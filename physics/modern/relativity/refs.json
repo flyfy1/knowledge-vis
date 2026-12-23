@@ -48,6 +48,15 @@
    ]
   },
   {
+   "from": "magnetic-force",
+   "links": [
+    {
+     "from": "step5",
+     "to": "step5"
+    }
+   ]
+  },
+  {
    "from": "what-travels-through-empty-space",
    "links": [
     {
@@ -78,6 +87,15 @@
     },
     {
      "from": "ch11",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "doppler-effect",
+   "links": [
+    {
+     "from": "step9",
      "to": null
     }
    ]

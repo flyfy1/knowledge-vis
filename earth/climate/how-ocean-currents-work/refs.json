@@ -120,11 +120,19 @@
      "to": "ch8"
     }
    ]
+  },
+  {
+   "from": "why-the-planet-warms",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch5"
+    }
+   ]
   }
  ],
  "related": [
-  "density",
-  "why-the-planet-warms"
+  "density"
  ],
  "bindings": [
   "ch1.acc",

@@ -63,7 +63,7 @@ function dark() {
 
 // Reader accounts (specs/reader-accounts.md). For everybody else this is a button and nothing more: reader/ is loaded
 // when somebody presses it, is logged in on this device, or has just come back from the login page.
-const READER = 'rd-7258df9a73'; // bump with any change in reader/ (tests/reader-core.cjs checks it)
+const READER = 'rd-a939cbbca0'; // bump with any change in reader/ (tests/reader-core.cjs checks it)
 const readerModule = () => import('/reader/main.mjs?v=' + READER);
 function setUpReader() {
   window.KG_READER_V = READER;

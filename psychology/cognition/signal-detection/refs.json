@@ -3,6 +3,11 @@
  "page": "signal-detection",
  "refs": [
   {
+   "from": "s2e",
+   "to": "why-performance-ratings-go-wrong",
+   "anchor": "ch1"
+  },
+  {
    "from": "s3e",
    "to": "why-we-believe-wrong-things",
    "anchor": "ch10"
@@ -78,6 +83,15 @@
    ]
   },
   {
+   "from": "what-switching-tasks-costs",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "why-we-believe-wrong-things",
    "links": [
     {
@@ -109,11 +123,29 @@
    ]
   },
   {
+   "from": "why-performance-ratings-go-wrong",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "inside-a-phone",
    "links": [
     {
      "from": null,
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "what-a-smartwatch-can-measure",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "step3"
     }
    ]
   }

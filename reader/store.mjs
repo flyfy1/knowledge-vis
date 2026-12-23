@@ -19,10 +19,12 @@ export class ApiError extends Error { constructor(status, code) { super(code); t
 export async function api(method, path, body) {
   let res;
   try {
-    res = await fetch(API + path, {method, credentials: 'include', cache: 'no-store', signal: AbortSignal.timeout ? AbortSignal.timeout(25000) : undefined,
+    res = await fetch(API + path, {method, credentials: 'include', cache: 'no-store', signal: AbortSignal.timeout ? AbortSignal.timeout(12000) : undefined,
       headers: body === undefined ? {} : {'Content-Type': 'application/json'}, body: body === undefined ? undefined : JSON.stringify(body)});
   } catch (e) { throw new ApiError(0, 'offline'); }
-  const data = await res.json().catch(() => ({}));
+  // An answer that is not ours (the login page of a Wi-Fi) counts as no connection.
+  const data = await res.json().catch(() => null);
+  if (!data || typeof data !== 'object') throw new ApiError(0, 'offline');
   if (!res.ok) throw new ApiError(res.status, data.error || 'server');
   return data;
 }
@@ -54,6 +56,7 @@ export class ReaderStore extends EventTarget {
     if (!s.device) { s.device = newId(); await s.setKv('device', s.device); }
     s.lastSync = (await s.kv('lastSync')) || 0;
     s.mode = (await s.kv('mode')) || 'off';
+    s.rating = !!(await s.kv('rating'));
     s.state = 'idle'; // idle, syncing, offline, expired, other (another account is signed in)
     if (globalThis.BroadcastChannel) {
       s.channel = new BroadcastChannel(PREFIX + 'tabs');
@@ -115,9 +118,23 @@ export class ReaderStore extends EventTarget {
   deleteNote(id) { return this.write(id, old => old && (old.base || old.sent ? {...old, dirty: 'del'} : null)); }
   settle(id) { return this.write(id, old => old && ({...old, other: undefined, dirty: old.dirty || 'settle'})); }
 
+  /* ratings: one small map for all pages {page: {value, text, edited, dirty, seq}} */
+  async ratings() { return (await this.kv('ratings')) || {}; }
+  async helpful() { return (await this.kv('helpful')) || {}; }
+  async rate(page, {value, text}) {
+    await this.tx(['kv'], 'readwrite', async s => {
+      const all = (await done(s.get('ratings'))) || {}, old = all[page];
+      all[page] = {value, text: value ? text || '' : '', edited: Math.max(Date.now(), old ? old.edited + 1 : 0), dirty: 1, seq: ((old && old.seq) || 0) + 1};
+      await done(s.put(all, 'ratings'));
+    });
+    this.emit('change');
+    this.soon(400);
+  }
+
+  // Ratings count with the notes: to the reader both are "changes waiting".
   async waiting() {
-    const [p, n] = await Promise.all([this.allProgress(), this.notes()]);
-    return {progress: p.filter(x => x.dirty).length, notes: n.filter(x => x.dirty).length, stuck: n.filter(x => x.stuck).length};
+    const [p, n, r] = await Promise.all([this.allProgress(), this.notes(), this.ratings()]);
+    return {progress: p.filter(x => x.dirty).length, notes: n.filter(x => x.dirty).length + Object.values(r).filter(x => x.dirty).length, stuck: n.filter(x => x.stuck).length};
   }
 
   /* ---------- sync ---------- */
@@ -149,10 +166,12 @@ export class ReaderStore extends EventTarget {
       // Notes before the replies to them.
       const sendN = notes.filter(n => n.dirty && !n.stuck).sort((a, b) => (a.parent ? 1 : 0) - (b.parent ? 1 : 0) || a.created - b.created).slice(0, 100);
       if (sendN.some(n => !n.sent)) await this.tx(['notes'], 'readwrite', async s => { for (const n of sendN) { const cur = await done(s.get(n.id)); if (cur && !cur.sent) await done(s.put({...cur, sent: 1})); } });
+      const sendR = Object.entries(await this.ratings()).filter(([, r]) => r.dirty).slice(0, 100);
       let out;
       try {
         await this.sendProfile();
         out = await api('POST', '/v1/sync', {reader: this.uid, device: this.device, epoch: epoch || '', since: since || 0,
+          ratings: sendR.map(([page, r]) => ({page, value: r.value, text: r.text, edited: r.edited})),
           progress: sendP.map(p => ({page: p.page, read: p.read, all: p.all, pos: p.pos})),
           notes: sendN.map(n => ({op: n.dirty, id: n.id, base: n.base || 0, parent: n.parent || '', page: n.page, lang: n.lang, sel: n.sel, body: n.body || '', visibility: n.visibility, created: n.created, edited: n.edited}))});
       } catch (e) {
@@ -164,22 +183,32 @@ export class ReaderStore extends EventTarget {
         return;
       }
       Object.assign(out.reader, await this.kv('profile')); // a name chosen meanwhile is newer than the answer
-      changed = (await this.absorb(out, sendP, sendN)) || changed;
-      if (!out.more && sendP.length < 100 && sendN.length < 100) break;
+      changed = (await this.absorb(out, sendP, sendN, sendR)) || changed;
+      if (!out.more && sendP.length < 100 && sendN.length < 100 && sendR.length < 100) break;
     }
     this.lastSync = Date.now();
     await this.setKv('lastSync', this.lastSync);
     this.setState('idle');
     if (changed) this.emit('change');
   }
-  absorb(out, sentP, sentN) {
+  absorb(out, sentP, sentN, sentR) {
     const seqP = new Map(sentP.map(p => [p.page, p.seq])), seqN = new Map(sentN.map(n => [n.id, n.seq]));
-    this.reader = out.reader; this.mode = out.mode;
+    this.reader = out.reader; this.mode = out.mode; this.rating = !!out.rating;
     setHint({id: out.reader.id, name: out.reader.name});
     return this.tx(['kv', 'progress', 'notes'], 'readwrite', async (kv, ps, ns) => {
       let changed = sentP.length + sentN.length + out.progress.length + out.notes.length > 0;
       await done(kv.put(out.epoch, 'epoch')); await done(kv.put(out.cursor, 'cursor'));
       await done(kv.put(out.reader, 'reader')); await done(kv.put(out.mode, 'mode'));
+      await done(kv.put(this.rating, 'rating'));
+      if (out.rating) {
+        // The answer holds all of the reader's ratings; only one changed here meanwhile stays as it is.
+        const was = (await done(kv.get('ratings'))) || {}, now = {}, seqR = new Map(sentR.map(([page, r]) => [page, r.seq]));
+        for (const r of out.ratings || []) now[r.page] = {value: r.value, text: r.text, edited: r.edited, seq: (was[r.page] && was[r.page].seq) || 0};
+        for (const [page, r] of Object.entries(was)) if (r.dirty && r.seq !== seqR.get(page)) now[page] = r;
+        const helpful = out.helpful || {};
+        if (JSON.stringify([was, await done(kv.get('helpful'))]) !== JSON.stringify([now, helpful])) changed = true;
+        await done(kv.put(now, 'ratings')); await done(kv.put(helpful, 'helpful'));
+      }
       if (out.reset) {
         // A new history: forget what came from the server, keep what waits here.
         for (const n of await done(ns.getAll())) if (!n.dirty) await done(ns.delete(n.id));
@@ -211,6 +240,11 @@ export class ReaderStore extends EventTarget {
           const cur = await done(ns.get(r.id));
           if (cur && cur.seq === seqN.get(r.id)) await done(ns.put({...cur, stuck: r.error}));
         } else if (r.note) await take(r.note, r);
+        else if (r.status === 'ok') {
+          // Deleted, and nothing comes back for a note the server never had: written and deleted without a network.
+          const cur = await done(ns.get(r.id));
+          if (cur && cur.dirty === 'del' && cur.seq === seqN.get(r.id)) await done(ns.delete(r.id));
+        }
       }
       const answeredIds = new Set(out.results.filter(r => r.note).map(r => r.id));
       for (const n of out.notes) if (!answeredIds.has(n.id)) await take(n, null);

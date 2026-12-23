@@ -81,6 +81,15 @@
    ]
   },
   {
+   "from": "blackbody-radiation",
+   "links": [
+    {
+     "from": "step6",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "why-the-sky-is-blue",
    "links": [
     {

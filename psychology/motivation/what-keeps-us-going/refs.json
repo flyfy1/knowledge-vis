@@ -1,0 +1,184 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-keeps-us-going",
+ "refs": [
+  {
+   "from": "ch2.p2",
+   "to": "how-habits-form",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch3.p4",
+   "to": "why-we-choose-badly",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch5.p7",
+   "to": "what-makes-people-happy",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch5.p7",
+   "to": "what-stress-does",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "discipline-that-works",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch6.p9",
+   "to": "scarcity-moves",
+   "anchor": "c5"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "why-performance-ratings-go-wrong",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch7.p7",
+   "to": "numbers-lie",
+   "anchor": "c9"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "what-stress-does",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "bandit-arms",
+   "anchor": null
+  },
+  {
+   "from": "ch8.limit",
+   "to": "what-switching-tasks-costs",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "why-we-choose-badly",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch9.p5",
+   "to": "how-habits-form",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch10.p1",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch11.q2",
+   "to": "how-habits-form",
+   "anchor": "ch6"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "discipline-that-works",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-habits-form",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "what-switching-tasks-costs",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-we-choose-badly",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "what-makes-people-happy",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "what-stress-does",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-performance-ratings-go-wrong",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "bandit-arms",
+  "scarcity-moves",
+  "numbers-lie",
+  "how-we-know-what-causes-what"
+ ],
+ "bindings": [
+  "ch2.t",
+  "ch2.t1",
+  "ch2.dt",
+  "ch2.tip",
+  "ch3.half",
+  "ch3.fin",
+  "ch3.last",
+  "ch3.felt",
+  "ch3.feltLast",
+  "ch3.none",
+  "ch3.weak",
+  "ch4.one",
+  "ch4.four",
+  "ch4.best",
+  "ch4.bt",
+  "ch4.many",
+  "ch4.plain",
+  "ch4.bonus",
+  "ch4.seen",
+  "ch4.fit",
+  "ch4.hiDays",
+  "ch6.fast",
+  "ch6.floor",
+  "ch7.lift",
+  "ch7.bestG",
+  "ch7.bestL",
+  "ch7.bestD",
+  "ch7.own",
+  "ch7.drop20",
+  "ch7.lift20"
+ ]
+}
