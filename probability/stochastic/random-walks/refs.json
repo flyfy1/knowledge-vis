@@ -326,6 +326,15 @@
    ]
   },
   {
+   "from": "why-probability-fools-us",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "why-we-forget",
    "links": [
     {

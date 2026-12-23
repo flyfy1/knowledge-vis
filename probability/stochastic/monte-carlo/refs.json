@@ -134,6 +134,15 @@
    ]
   },
   {
+   "from": "why-probability-fools-us",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "bayes-updating",
    "links": [
     {

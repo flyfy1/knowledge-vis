@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2181 linked page pairs · 1362 covered by an atlas edge · 14 with no concept on one side · **805 to do**.
+2197 linked page pairs · 1375 covered by an atlas edge · 14 with no concept on one side · **808 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -3162,6 +3162,18 @@ anchor; a link to the page top has no anchor).
 ## 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away” → 活化能 · 反应要翻过的那座山 / Activation Energy · The Hill a Reaction Has to Climb
 
 - `why-fusion-is-hard#ch11` → `activation-energy`: fusion-thirty-years → ?
+
+## 三门问题和生日悖论：概率为什么总骗人 / Monty Hall Problem and Birthday Paradox: Why Probability Fools Us → 随机游走与布朗运动 / Random Walks and Brownian Motion
+
+- `why-probability-fools-us#ch9` → `random-walks#ch1`
+
+## 三门问题和生日悖论：概率为什么总骗人 / Monty Hall Problem and Birthday Paradox: Why Probability Fools Us → 蒙特卡洛 · 撒豆子算 π / Monte Carlo · Counting π with Scattered Beans
+
+- `why-probability-fools-us#ch11` → `monte-carlo#step1`
+
+## 三门问题和生日悖论：概率为什么总骗人 / Monty Hall Problem and Birthday Paradox: Why Probability Fools Us → 期望 · 彩票、骰子、保险放在同一台秤上 / Expected Value · Lotteries, Dice and Insurance on One Scale
+
+- `why-probability-fools-us#ch11` → `expected-value#step1`: ? → expected-value
 
 ## 怎么知道是 A 导致了 B / How Do We Know What Causes What? → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
 

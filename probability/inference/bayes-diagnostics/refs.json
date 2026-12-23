@@ -49,6 +49,15 @@
    ]
   },
   {
+   "from": "why-probability-fools-us",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "numbers-lie",
    "links": [
     {

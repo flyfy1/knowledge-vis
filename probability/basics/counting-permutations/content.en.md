@@ -131,7 +131,7 @@ s5step: "Step 5 · "
 s5k: Finale · probability by counting
 :::
 
-<b>This step answers: how do you turn a permutation count into a probability?</b> Take a 365-day year with equally likely birthdays. The number of ways for n people to all have different birthdays is 365Pn out of 365ⁿ equally likely combinations, so P(no match) = 365Pn/365ⁿ and P(at least one match) is 1 minus that. Drag the number of people: at 23 the chance already exceeds 50%, because the number of pairs, n(n−1)/2, grows fast. {#s5e .explain}
+<b>This step answers: how do you turn a permutation count into a probability?</b> Take a 365-day year with equally likely birthdays. The number of ways for n people to all have different birthdays is 365Pn out of 365ⁿ equally likely combinations, so P(no match) = 365Pn/365ⁿ and P(at least one match) is 1 minus that. Drag the number of people: at 23 the chance already exceeds 50%, because the number of pairs, n(n−1)/2, grows fast. For why 23 feels like too few, see [[why-probability-fools-us#ch6|Monty Hall Problem and Birthday Paradox, chapter 6]]; for real birthdays, which are not evenly spread, see [[why-probability-fools-us#ch7|Monty Hall Problem and Birthday Paradox, chapter 7]]. {#s5e .explain}
 
 ::: html step5-2
 s5cv: Probability that at least two share a birthday rising with the number of people

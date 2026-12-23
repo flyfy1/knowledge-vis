@@ -170,13 +170,14 @@ const STR = {
     "site.bl.12": "<a href=\"../../../math/arithmetic/fractions/\">分数 · 把整体切开来数</a>：<a href=\"../../../math/arithmetic/fractions/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.13": "<a href=\"../../basics/expected-value/\">期望 · 彩票、骰子、保险放在同一台秤上</a>：<a href=\"../../basics/expected-value/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.14": "<a href=\"../../basics/probability-frequency/\">概率与频率 · 转得越多，越贴近概率</a>：<a href=\"../../basics/probability-frequency/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.15": "<a href=\"../../inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>：<a href=\"../../inference/bayes-updating/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.16": "<a href=\"../../statistics/central-limit-theorem/\">中心极限定理 · 平均值总会变成钟形</a>：<a href=\"../../statistics/central-limit-theorem/#step3\">该课第 3 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../statistics/central-limit-theorem/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.17": "<a href=\"../bandit-arms/\">多臂老虎机 · 探索还是利用</a>：<a href=\"../bandit-arms/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.18": "<a href=\"../poisson-process/\">泊松过程 · 随机到达的规律</a>：<a href=\"../poisson-process/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.19": "<a href=\"../random-walks/\">随机游走与布朗运动</a>：<a href=\"../random-walks/#ch2\">该文第 2 章</a>",
-    "site.bl.20": "<a href=\"../risk-pooling/\">风险池化与保险 · 一万人各摊一点</a>：<a href=\"../risk-pooling/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.21": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch9\">该文第 9 章</a>；<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch14\">该文第 14 章</a>"
+    "site.bl.15": "<a href=\"../../basics/why-probability-fools-us/\">三门问题和生日悖论：概率为什么总骗人</a>：<a href=\"../../basics/why-probability-fools-us/#ch11\">该文第 11 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.16": "<a href=\"../../inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>：<a href=\"../../inference/bayes-updating/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.17": "<a href=\"../../statistics/central-limit-theorem/\">中心极限定理 · 平均值总会变成钟形</a>：<a href=\"../../statistics/central-limit-theorem/#step3\">该课第 3 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../statistics/central-limit-theorem/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.18": "<a href=\"../bandit-arms/\">多臂老虎机 · 探索还是利用</a>：<a href=\"../bandit-arms/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.19": "<a href=\"../poisson-process/\">泊松过程 · 随机到达的规律</a>：<a href=\"../poisson-process/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.20": "<a href=\"../random-walks/\">随机游走与布朗运动</a>：<a href=\"../random-walks/#ch2\">该文第 2 章</a>",
+    "site.bl.21": "<a href=\"../risk-pooling/\">风险池化与保险 · 一万人各摊一点</a>：<a href=\"../risk-pooling/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.22": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch9\">该文第 9 章</a>；<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch14\">该文第 14 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -340,13 +341,14 @@ const STR = {
     "site.bl.12": "<a href=\"../../../math/arithmetic/fractions/\">Fractions · Cutting the Whole to Count</a>: <a href=\"../../../math/arithmetic/fractions/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.13": "<a href=\"../../basics/expected-value/\">Expected Value · Lotteries, Dice and Insurance on One Scale</a>: <a href=\"../../basics/expected-value/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.14": "<a href=\"../../basics/probability-frequency/\">Probability & Frequency · The More Spins, the Closer to the Probability</a>: <a href=\"../../basics/probability-frequency/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.15": "<a href=\"../../inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>: <a href=\"../../inference/bayes-updating/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.16": "<a href=\"../../statistics/central-limit-theorem/\">Central Limit Theorem · Averages Always Turn Bell-Shaped</a>: <a href=\"../../statistics/central-limit-theorem/#step3\">its step 3</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../statistics/central-limit-theorem/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.17": "<a href=\"../bandit-arms/\">Multi-Armed Bandits · Explore or Exploit</a>: <a href=\"../bandit-arms/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.18": "<a href=\"../poisson-process/\">The Poisson Process · The Pattern in Random Arrivals</a>: <a href=\"../poisson-process/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.19": "<a href=\"../random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../random-walks/#ch2\">its chapter 2</a>",
-    "site.bl.20": "<a href=\"../risk-pooling/\">Risk Pooling & Insurance · Ten Thousand People Each Chip In</a>: <a href=\"../risk-pooling/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.21": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch9\">its chapter 9</a>; <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch14\">its chapter 14</a>"
+    "site.bl.15": "<a href=\"../../basics/why-probability-fools-us/\">Monty Hall Problem and Birthday Paradox: Why Probability Fools Us</a>: <a href=\"../../basics/why-probability-fools-us/#ch11\">its chapter 11</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.16": "<a href=\"../../inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>: <a href=\"../../inference/bayes-updating/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.17": "<a href=\"../../statistics/central-limit-theorem/\">Central Limit Theorem · Averages Always Turn Bell-Shaped</a>: <a href=\"../../statistics/central-limit-theorem/#step3\">its step 3</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../statistics/central-limit-theorem/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.18": "<a href=\"../bandit-arms/\">Multi-Armed Bandits · Explore or Exploit</a>: <a href=\"../bandit-arms/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.19": "<a href=\"../poisson-process/\">The Poisson Process · The Pattern in Random Arrivals</a>: <a href=\"../poisson-process/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.20": "<a href=\"../random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../random-walks/#ch2\">its chapter 2</a>",
+    "site.bl.21": "<a href=\"../risk-pooling/\">Risk Pooling & Insurance · Ten Thousand People Each Chip In</a>: <a href=\"../risk-pooling/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.22": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch9\">its chapter 9</a>; <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch14\">its chapter 14</a>"
   }
 };
 

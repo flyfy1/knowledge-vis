@@ -360,6 +360,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-causes-tides",
   "how-bread-rises",
   "how-arguments-work",
+  "why-probability-fools-us",
   "scarcity-moves"
 ];
 
@@ -3033,6 +3034,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "从原子质量、库仑势垒、隧穿和劳森判据，一路走到托卡马克、惯性约束、氚与中子，再到截至 2026 年的实验记录和 1976 年的经费规划：聚变为什么这么难，又为什么总是“还要三十年”。", en: "From atomic masses, the Coulomb barrier, tunnelling and the Lawson criterion, through tokamaks, inertial confinement, tritium and neutrons, to the experimental record as of 2026 and the 1976 funding plans: why fusion is so hard, and why it is always “thirty years away”." },
     tags: [{ zh: "核聚变", en: "Nuclear Fusion" }, { zh: "等离子体", en: "Plasma" }, { zh: "劳森判据", en: "Lawson Criterion" }, { zh: "长文", en: "Long-form Essay" }],
     category: "physics", subtopic: "modern", stage: "university", status: "live", path: "physics/modern/why-fusion-is-hard/", created: "2026-11-18"
+  },
+  {
+    slug: "why-probability-fools-us",
+    title: { zh: "三门问题和生日悖论：概率为什么总骗人", en: "Monty Hall Problem and Birthday Paradox: Why Probability Fools Us" },
+    desc: { zh: "三门问题为什么换门能赢 2/3？生日悖论为什么 23 个人就过半？亲手玩一遍，把主持人的规则改一改，再学一个五步法，拆开下一道概率题。", en: "The Monty Hall problem and birthday paradox explained with fractions: why switching wins 2/3, why 23 people are enough, and how to solve the next puzzle." },
+    tags: [{ zh: "概率谜题", en: "Probability Puzzles" }, { zh: "条件概率", en: "Conditional Probability" }, { zh: "直觉与偏差", en: "Intuition and Bias" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "probability", subtopic: "basics", stage: "senior", status: "live", path: "probability/basics/why-probability-fools-us/", created: "2026-12-23"
   },
   {
     slug: "how-we-know-what-causes-what",

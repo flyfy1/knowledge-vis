@@ -6,6 +6,11 @@
    "from": "s1e",
    "to": "how-arguments-work",
    "anchor": "ch5"
+  },
+  {
+   "from": "s2e",
+   "to": "why-probability-fools-us",
+   "anchor": "ch2"
   }
  ],
  "backlinks": [
@@ -136,6 +141,15 @@
     {
      "from": "step5",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "why-probability-fools-us",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step2"
     }
    ]
   },

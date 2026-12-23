@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1610 个概念 · 2830 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1617 个概念 · 2841 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2971,6 +2971,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 估计与不确定度 / Estimation & uncertainty | ../chemistry/solutions/titration-curves/#step4 | titration-curves#step4 |
 | 减数分裂与配子多样性 / Meiosis and gamete diversity | ../biology/cells/meiosis/#step2 | meiosis#step2 |
 | 孟德尔遗传的概率 · Punnett 方格 / Mendelian inheritance as probability · the Punnett square | ../probability/basics/genetics-probability/#step1 | genetics-probability#step1 |
+| 三门问题：换门赢 2/3 / The Monty Hall problem: switching wins 2/3 | ../probability/basics/why-probability-fools-us/#ch1 | why-probability-fools-us |
 | 自然选择 / Natural selection | ../biology/ecology/natural-selection/#step2 | natural-selection#step2 |
 | 阳性预测值 · 检测阳性说明什么 / Positive predictive value · what a positive test means | ../probability/inference/bayes-diagnostics/#step3 | bayes-diagnostics#step3, public-health#step1 |
 | 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape | ../probability/basics/probability-distribution/#step0 | probability-distribution#step0 |
@@ -2979,16 +2980,22 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 滴定曲线与指示剂 / Titration curves and indicators | ../chemistry/solutions/titration-curves/#step2 | titration-curves#step2 |
 | 有效与可靠：真的是句子，有效的是关系 / Valid vs sound arguments: truth is about statements, validity about the link | ../philosophy/reasoning/how-arguments-work/#ch2 | how-arguments-work |
 | “如果……那么”的四种推理：两种有效，两种无效 / Four conditional inferences: two valid, two invalid | ../philosophy/reasoning/how-arguments-work/#ch3 | how-arguments-work |
+| 消息是怎么来的：主持人知不知道 / How the news reached you: does the host know? | ../probability/basics/why-probability-fools-us/#ch2 | why-probability-fools-us |
 | 小样本波动更大 / Small samples swing more | ../probability/everyday/numbers-lie/#c2 | numbers-lie |
+| 伯特兰箱子悖论 / Bertrand’s box paradox | ../probability/basics/why-probability-fools-us/#ch4 | why-probability-fools-us |
 | 幸存者偏差 / Survivorship bias | ../probability/everyday/numbers-lie/#c3 | numbers-lie |
 | 用三个圆圈检查三段论 / Testing a syllogism with a Venn diagram | ../philosophy/reasoning/how-arguments-work/#ch4 | how-arguments-work |
+| 男孩女孩悖论 / The boy or girl paradox | ../probability/basics/why-probability-fools-us/#ch5 | why-probability-fools-us |
 | 常见逻辑谬误，以及什么时候不算错 / Common logical fallacies, and when they are not mistakes | ../philosophy/reasoning/how-arguments-work/#ch6 | how-arguments-work |
 | 多重比较 / Many comparisons | ../probability/everyday/numbers-lie/#c4 | numbers-lie |
+| 生日悖论：23 个人就过半 / The birthday paradox: 23 people are enough | ../probability/basics/why-probability-fools-us/#ch6 | why-probability-fools-us |
 | 辛普森悖论与混杂因素 / Simpson's paradox and confounding | ../probability/everyday/numbers-lie/#c5 | numbers-lie |
 | 稻草人与把对方说强 / Straw man and steelman | ../philosophy/reasoning/how-arguments-work/#ch7 | how-arguments-work |
 | 忽视基础比率 / Base-rate neglect | ../probability/everyday/numbers-lie/#c6 | numbers-lie |
+| 极大数定律：巧合为什么常见 / The law of truly large numbers: why coincidences are common | ../probability/basics/why-probability-fools-us/#ch8 | why-probability-fools-us |
 | 滑坡：一条链的可能性 / Slippery slope: the probability of a chain | ../philosophy/reasoning/how-arguments-work/#ch8 | how-arguments-work |
 | 机器与论证的前沿（2026 年 12 月） / Machines and arguments: the frontier (December 2026) | ../philosophy/reasoning/how-arguments-work/#ch10 | how-arguments-work |
+| 人真的不擅长概率吗（2026） / Are people bad at probability? (2026) | ../probability/basics/why-probability-fools-us/#ch10 | why-probability-fools-us |
 | 相对风险与绝对风险 / Relative versus absolute risk | ../probability/everyday/numbers-lie/#c7 | numbers-lie |
 | 长尾里的平均数与中位数 / Mean versus median in a long tail | ../probability/everyday/numbers-lie/#c8 | numbers-lie |
 | 古德哈特定律 / Goodhart's law | ../probability/everyday/numbers-lie/#c9 | numbers-lie |
@@ -4377,7 +4384,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-362 个页面拥有 1607 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+363 个页面拥有 1614 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -8248,6 +8255,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 氚增殖、中子损伤与偏滤器 / Tritium breeding, neutron damage and the divertor | `physics/modern/why-fusion-is-hard/#ch9` |
 | 聚变前沿：纪录与开放问题 / The fusion frontier: records and open problems | `physics/modern/why-fusion-is-hard/#ch10` |
 | “还要三十年”从哪来 / Where “thirty years away” comes from | `physics/modern/why-fusion-is-hard/#ch11` |
+
+### 三门问题和生日悖论：概率为什么总骗人 / Monty Hall Problem and Birthday Paradox: Why Probability Fools Us
+
+`probability/basics/why-probability-fools-us/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 三门问题：换门赢 2/3 / The Monty Hall problem: switching wins 2/3 | `probability/basics/why-probability-fools-us/#ch1` |
+| 消息是怎么来的：主持人知不知道 / How the news reached you: does the host know? | `probability/basics/why-probability-fools-us/#ch2` |
+| 伯特兰箱子悖论 / Bertrand’s box paradox | `probability/basics/why-probability-fools-us/#ch4` |
+| 男孩女孩悖论 / The boy or girl paradox | `probability/basics/why-probability-fools-us/#ch5` |
+| 生日悖论：23 个人就过半 / The birthday paradox: 23 people are enough | `probability/basics/why-probability-fools-us/#ch6` |
+| 极大数定律：巧合为什么常见 / The law of truly large numbers: why coincidences are common | `probability/basics/why-probability-fools-us/#ch8` |
+| 人真的不擅长概率吗（2026） / Are people bad at probability? (2026) | `probability/basics/why-probability-fools-us/#ch10` |
 
 ### 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 

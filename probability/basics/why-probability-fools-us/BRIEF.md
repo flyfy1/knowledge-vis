@@ -118,3 +118,11 @@ Not opened: Selvin's letters, Gardner's columns, Bloom 1973, the full texts of M
 Reimers et al., Warren et al. 2018, Miller and Sanjurjo 2024, Lantis and Nesson, and Zhu et al. The page says so or relies on the abstract.
 
 Verified-By: Claude Code (claude-opus-5-6), a separate session from the writer: independent review of all probabilities, main claims and sources, both languages, graph names, model and browser tests, canvas sweep and screenshots
+
+## Status 2026-12-23 (registrar)
+
+Registered as probability/basics, stage senior. All 11 proposed edges added after checking each against its chapter. The tag Probability became Probability
+Puzzles, so that a search for 概率 or "probability" still opens probability-distribution. Back-links added on counting-permutations (step 5), hashing
+(step 3), bayes-updating (step 2), probability-frequency (step 4), why-we-choose-badly (ch6) and numbers-lie (c4). Third-party data: people.cjs and the
+data paragraph in both languages now name all four authors, the source and CC BY 4.0 and say that the data was reduced; the file holds only 165 strings of
+50 letters, no participant ids.

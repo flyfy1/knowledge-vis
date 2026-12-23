@@ -158,6 +158,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch6.limit",
+   "to": "why-probability-fools-us",
+   "anchor": "ch10"
+  },
+  {
    "from": "ch7.p1",
    "to": "how-we-know-what-causes-what",
    "anchor": "ch6"
@@ -241,6 +246,15 @@
     {
      "from": "ch7",
      "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-probability-fools-us",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch6"
     }
    ]
   },

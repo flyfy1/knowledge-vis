@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1610,
-    "edges": 2830,
+    "nodes": 1617,
+    "edges": 2841,
     "trails": 14,
     "questions": 124,
-    "fragments": 333
+    "fragments": 334
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -17295,6 +17295,121 @@
       ]
     },
     {
+      "concept": "monty-hall-problem",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "monty-hall-problem",
+      "page": "probability-frequency",
+      "taughtBy": [
+        "probability-vs-frequency"
+      ]
+    },
+    {
+      "concept": "information-protocol",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "information-protocol",
+      "page": "bayes-diagnostics",
+      "taughtBy": [
+        "positive-predictive-value"
+      ]
+    },
+    {
+      "concept": "bertrands-box-paradox",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "boy-or-girl-paradox",
+      "page": "genetics-probability",
+      "taughtBy": [
+        "mendelian-inheritance"
+      ]
+    },
+    {
+      "concept": "boy-or-girl-paradox",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "birthday-problem",
+      "page": "counting-permutations",
+      "taughtBy": [
+        "counting-permutations"
+      ]
+    },
+    {
+      "concept": "birthday-problem",
+      "page": "hashing",
+      "taughtBy": [
+        "hashing"
+      ]
+    },
+    {
+      "concept": "law-of-truly-large-numbers",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "law-of-truly-large-numbers",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "probability-intuition-frontier",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "probability-intuition-frontier",
+      "page": "bayes-diagnostics",
+      "taughtBy": [
+        "positive-predictive-value"
+      ]
+    },
+    {
       "concept": "paradox-of-thrift",
       "page": "scarcity-moves",
       "taughtBy": [
@@ -18639,13 +18754,13 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3544223,
+  "sizeBytes": 3556180,
   "questionsBytes": 173006,
-  "combinedBytes": 3717229,
-  "indexBytes": 64384,
+  "combinedBytes": 3729186,
+  "indexBytes": 64633,
   "chunkBytes": {
     "math.nodes": 67019,
-    "math.edges": 205519,
+    "math.edges": 205946,
     "math.questions": 36438,
     "waves.nodes": 80345,
     "waves.edges": 166648,
@@ -18656,20 +18771,20 @@
     "systems.nodes": 36301,
     "systems.edges": 120968,
     "systems.questions": 21577,
-    "measurement.nodes": 51784,
-    "measurement.edges": 200681,
+    "measurement.nodes": 56751,
+    "measurement.edges": 205801,
     "measurement.questions": 30126,
     "matter.nodes": 78839,
     "matter.edges": 94514,
     "matter.questions": 7898,
     "life.nodes": 128267,
-    "life.edges": 112493,
+    "life.edges": 112982,
     "life.questions": 2806,
     "earth.nodes": 53182,
     "earth.edges": 90490,
     "earth.questions": 6822,
     "computing.nodes": 510579,
-    "computing.edges": 480159,
+    "computing.edges": 480606,
     "computing.questions": 2766,
     "society.nodes": 328582,
     "society.edges": 482637,
@@ -18678,12 +18793,12 @@
     "tech.edges": 111080,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 60773,
-    "titles.en": 71277
+    "titles.zh": 61001,
+    "titles.en": 71556
   },
   "titleBytes": {
-    "zh": 60773,
-    "en": 71277
+    "zh": 61001,
+    "en": 71556
   },
-  "upfrontBytes": 135661
+  "upfrontBytes": 136189
 }

@@ -1218,6 +1218,15 @@ chapters.push(
   ['稻草人谬误', 'straw man fallacy', ARGS + '#ch7'],
   ['滑坡谬误', 'slippery slope fallacy', ARGS + '#ch8'],
 );
+// why-probability-fools-us (2026-12-23, probability/basics).
+const FOOLS = 'probability/basics/why-probability-fools-us/';
+chapters.push(
+  ['三门问题', 'monty hall problem', FOOLS + '#ch1'],
+  ['伯特兰箱子悖论', "bertrand's box paradox", FOOLS + '#ch4'],
+  ['男孩女孩悖论', 'boy or girl paradox', FOOLS + '#ch5'],
+  ['生日悖论', 'birthday paradox', FOOLS + '#ch6'],
+  ['极大数定律', 'law of truly large numbers', FOOLS + '#ch8'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

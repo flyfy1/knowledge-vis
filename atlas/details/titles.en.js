@@ -240,6 +240,7 @@ Confidence intervals & standard error
 Estimation & uncertainty
 Meiosis and gamete diversity
 Mendelian inheritance as probability · the Punnett square
+The Monty Hall problem: switching wins 2/3
 Natural selection
 Positive predictive value · what a positive test means
 Probability Distributions · Randomness Has a Shape
@@ -248,16 +249,22 @@ Regression to the mean
 Titration curves and indicators
 Valid vs sound arguments: truth is about statements, validity about the link
 Four conditional inferences: two valid, two invalid
+How the news reached you: does the host know?
 Small samples swing more
+Bertrand’s box paradox
 Survivorship bias
 Testing a syllogism with a Venn diagram
+The boy or girl paradox
 Common logical fallacies, and when they are not mistakes
 Many comparisons
+The birthday paradox: 23 people are enough
 Simpson's paradox and confounding
 Straw man and steelman
 Base-rate neglect
+The law of truly large numbers: why coincidences are common
 Slippery slope: the probability of a chain
 Machines and arguments: the frontier (December 2026)
+Are people bad at probability? (2026)
 Relative versus absolute risk
 Mean versus median in a long tail
 Goodhart's law

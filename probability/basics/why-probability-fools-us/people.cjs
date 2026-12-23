@@ -1,6 +1,7 @@
 // Sequences typed by people: the first 50 recorded choices of each participant in two of the five instruction groups of
 // Guseva, Bogler, Allefeld and Haynes, Instruction effects on randomness in sequence generation, Frontiers in Psychology 14:1113654, 2023.
-// Data: https://osf.io/z8rjx/ (dat.csv, CC BY 4.0), downloaded 2026-12-23. H = heads, T = tails; order as in the file; no identifiers kept.
+// Data: https://osf.io/z8rjx/ (dat.csv, CC BY 4.0), downloaded 2026-12-23. H = heads, T = tails; order as in the file.
+// Changed from the original: reduced to two groups and 50 choices per person; participant ids and all other columns removed.
 // coin: "simulate a coin toss in your head" (85 people). random: "choose the sides of the coin randomly" (80 people).
 // Used by bindings.cjs, tools/diagrams.cjs and tests/models.cjs; not loaded by the page.
 module.exports = {
