@@ -138,7 +138,7 @@ Most populations do not double in neat generations; births and deaths happen all
 ::: html step1-2
 c1a: "Exponential growth curve"
 c1b: "Per-capita growth rate against population size"
-lgExp: "exponential growth N₀e^(rt)"
+lgExp: "exponential growth N₀eʳᵗ"
 lgDoubling: "each doubling"
 lgPrevR: "r values you tried before"
 rSlider: "Intrinsic growth rate r (per hour)"
@@ -177,6 +177,7 @@ What to try: press "Play" and watch both charts together. Early on N is far belo
 
 ::: strings
 lt001: "less than 0.001"
+s2tiny: "t = {t} h: logistic model N = {nl}; exponential model with the same r: N = {ne}. Per-capita growth rate now r(1 − N/K): {pc}, under 1% of r."
 s2readout: "t = {t} h: logistic model N = {nl}; exponential model with the same r: N = {ne}. Per-capita growth rate now r(1 − N/K) = {pc}, only {pct}% of r."
 :::
 
@@ -305,7 +306,7 @@ What to try: press the four buttons r = 0.8, 1.8, 2.2 and 2.8 in turn, then drag
 ::: strings
 k_monotone: "it approaches K steadily without overshooting (true for all r ≤ 1)."
 k_damped: "it overshoots K, then swings back and forth with shrinking swings and settles at K (1 < r ≤ 2)."
-k_cycle: "it no longer settles at K but cycles among {p} values."
+k_cycle: "it no longer settles at K but cycles between {p} values."
 k_chaos: "it jumps irregularly and never repeats: this is chaos. Start a hair's breadth away and within a few dozen generations the path is completely different."
 k_crash: "the model breaks down: generation {g} comes out negative. Real populations cannot go below zero, so the rule no longer describes anything here."
 s6readout: "r = {r}: {kind}"
@@ -349,7 +350,7 @@ k5: "Summary"
 
 ::: html step5-2
 s7fin: "<strong>J-curve</strong>: with no limits the per-capita growth rate stays at r, and the doubling time ln2 ÷ r never changes. <strong>S-curve</strong>: with limited resources the per-capita rate falls in a straight line to 0, so dN/dt = rN(1 − N/K). <strong>Fastest</strong>: the population as a whole grows fastest at N = K/2, adding rK/4 per hour. <strong>K</strong> is a stable equilibrium that pulls the population back from both sides. <strong>Real data</strong>: yeast is described well with r ≈ 0.54 per hour and K ≈ 664. <strong>Bred generation by generation</strong>, r above 1 overshoots K, above 2 keeps oscillating, and larger still turns chaotic."
-formula: "dN/dt = rN(1 − N/K)\nN(t) = K / (1 + ((K − N₀)/N₀)·e^(−rt))"
+formula: "dN/dt = rN(1 − N/K)\nN(t) = K / (1 + ((K − N₀)/N₀)·e⁻ʳᵗ)"
 boundary: "Model limits: the logistic equation assumes the per-capita rate falls in a straight line with N, reacts to crowding instantly, keeps r and K fixed over time, and involves a single species. Real populations have age structure, predators and competitors, seasons and random swings, and K itself shifts with the environment. The doubling bacteria are an idealised calculation; the yeast fit shows only that the curve describes these data, not why growth stopped; the oscillations at high r come from the lag built into the generation-by-generation model."
 linksTitle: "Where to go next"
 lk1: "→ Exponents & Logarithms: why the doubling time is ln2 ÷ r"

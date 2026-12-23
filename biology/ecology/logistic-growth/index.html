@@ -67,7 +67,7 @@
     <h2 data-i18n="h1t">增长率 r 和翻倍时间</h2>
     <p class="explain" data-i18n-html="s1e">多数种群不会整齐地一代一代翻倍，而是随时都有出生和死亡，这时用<strong>内禀增长率 r</strong>描述增长：在资源不受限时，平均每个个体每小时带来的净增数（出生率减死亡率）。于是整个种群每小时增加 r·N，写成 dN/dt = rN，解是 N(t) = N₀e<sup>rt</sup>，叫<strong>指数增长</strong>。它翻一倍需要的时间固定为 ln2 ÷ r，与此刻有多少个体无关（<a href="../../../math/algebra/exponents-logarithms/#step2">指数与对数：用对数求翻倍时间</a>）。本页最关键的一个量是<strong>个体平均增长率</strong>（dN/dt）÷ N，也就是平均每个个体每小时带来几个新增；在指数模型里它恒等于 r。下面两张图：标题为「个体数 N」的图画出 N₀ = 10 时的增长，标题为「个体平均增长率」的图画出这个量与 N 的关系。</p>
     <div class="stage twin"><canvas id="c1" height="320" role="img" data-i18n-aria="c1a" aria-label="指数增长曲线"></canvas><canvas id="c1b" height="320" role="img" data-i18n-aria="c1b" aria-label="个体平均增长率与个体数的关系"></canvas></div>
-<p class="legend"><span class="lg"><span class="sw sw-orange"></span><span data-i18n="lgExp">指数增长 N₀e^(rt)</span></span><span class="lg"><span class="sw sw-dot"></span><span data-i18n="lgDoubling">每翻一倍的时刻</span></span><span class="lg"><span class="sw sw-ghost"></span><span data-i18n="lgPrevR">你之前试过的 r</span></span></p>
+<p class="legend"><span class="lg"><span class="sw sw-orange"></span><span data-i18n="lgExp">指数增长 N₀eʳᵗ</span></span><span class="lg"><span class="sw sw-dot"></span><span data-i18n="lgDoubling">每翻一倍的时刻</span></span><span class="lg"><span class="sw sw-ghost"></span><span data-i18n="lgPrevR">你之前试过的 r</span></span></p>
 <div class="controls"><label><span data-i18n="rSlider">内禀增长率 r（每小时）</span><output id="r1v"></output><input id="r1" data-step="1" type="range" min="0.1" max="1.5" step="0.05" value="0.5"></label></div>
 <p class="readout" id="rd1" aria-live="polite"></p>
     <p class="hint" data-i18n="s1hint">观察顺序：拖 r，看标题为「个体数 N」的图里白点（每翻一倍的时刻）的间距：r 加倍，间距减半，而间距在整条曲线上处处相等。再看「个体平均增长率」那张图：不管 N 多大，它都是一条水平线，这就是指数增长停不下来的原因。灰色虚线留着你之前试过的 r，方便对比。</p>
@@ -172,7 +172,7 @@
     <p class="step-kicker" data-i18n="k5">小结</p>
     <h2 data-i18n="h5t">小结</h2>
     <div class="finale"><p data-i18n-html="s7fin"><strong>J 形</strong>：没有限制时，个体平均增长率恒为 r，翻倍时间 ln2 ÷ r 固定不变。<strong>S 形</strong>：资源有限时，个体平均增长率随 N 直线降到 0，dN/dt = rN(1 − N/K)。<strong>最快</strong>：整个种群在 N = K/2 时长得最快，每小时 rK/4。<strong>K</strong>：从上下两侧都会被拉回去的稳定平衡点。<strong>真实数据</strong>：酵母可以用 r ≈ 0.54/小时、K ≈ 664 很好地描述。<strong>按代繁殖</strong>：r 超过 1 会越过 K，超过 2 会持续振荡，再大会变成混沌。</p><p class="formula" data-i18n="formula">dN/dt = rN(1 − N/K)
-N(t) = K / (1 + ((K − N₀)/N₀)·e^(−rt))</p><p data-i18n="boundary">模型边界：逻辑斯蒂方程假设个体平均增长率随 N 直线下降、立刻对拥挤作出反应、r 和 K 不随时间变化，并且只有一个物种。真实种群有年龄结构、天敌和竞争者、季节和随机波动，K 也会随环境改变。细菌翻倍是理想化的计算；酵母拟合只说明曲线能描述这组数据，不能说明停长的机制；按代计算时的振荡来自离散模型本身的滞后。</p>
+N(t) = K / (1 + ((K − N₀)/N₀)·e⁻ʳᵗ)</p><p data-i18n="boundary">模型边界：逻辑斯蒂方程假设个体平均增长率随 N 直线下降、立刻对拥挤作出反应、r 和 K 不随时间变化，并且只有一个物种。真实种群有年龄结构、天敌和竞争者、季节和随机波动，K 也会随环境改变。细菌翻倍是理想化的计算；酵母拟合只说明曲线能描述这组数据，不能说明停长的机制；按代计算时的振荡来自离散模型本身的滞后。</p>
 <p class="links-title" data-i18n="linksTitle">接着看</p>
 <a class="xlink" href="../../../math/algebra/exponents-logarithms/#step2" data-i18n="lk1">→ 指数与对数：为什么翻倍时间是 ln2 ÷ r</a>
 <a class="xlink" href="../../../math/algebra/sequences-series/#step2" data-i18n="lk2">→ 数列与求和：等比数列，翻倍增长的离散版本</a>

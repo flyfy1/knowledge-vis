@@ -15,6 +15,8 @@ const fmtRaw = (v, d = 2) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; 
 const fmt = (...a) => fmtRaw(...a).replace(/^-/, '−');
 const SUP = { '-': '⁻', 0: '⁰', 1: '¹', 2: '²', 3: '³', 4: '⁴', 5: '⁵', 6: '⁶', 7: '⁷', 8: '⁸', 9: '⁹' };
 const sup = n => String(n).split('').map(c => SUP[c]).join('');
+// one decimal below 100 and just beside K, where a whole number would look like K itself
+const near = (n, K) => fmt(n, n < 100 || (Math.abs(n - K) < 1 && Math.abs(n - K) > 0.05) ? 1 : 0);
 function sci(x) {
   if (x === 0) return '0';
   if (x >= 0.01 && x < 1e6) return x >= 100 ? Math.round(x).toLocaleString('en-US') : fmt(x, 2);
@@ -157,7 +159,7 @@ function draw2() {
     if (ne <= 1100) dot(ctx, A.x(ne), A.y(r), 4.5, C.orange, C.bg);
     dot(ctx, A.x(nl), A.y(pc), 5.5, C.cyan, C.bg);
   }
-  $('rd2').textContent = t('s2readout', { t: fmt(tt, 1), nl: fmt(nl, Math.abs(nl - K) < 1 && Math.abs(nl - K) > 0.05 ? 1 : 0), ne: sci(ne), pc: pc > 0 && pc < 0.001 ? t('lt001') : fmt(pc, 3), pct: pc > 0 && pc / r < 0.005 ? '<1' : fmt(100 * pc / r, 0) });
+  $('rd2').textContent = t(pc > 0 && pc / r < 0.005 ? 's2tiny' : 's2readout', { t: fmt(tt, 1), nl: near(nl, K), ne: ne < 100 ? fmt(ne, 1) : sci(ne), pc: pc > 0 && pc < 0.001 ? t('lt001') : fmt(pc, 3), pct: fmt(100 * pc / r, 0) });
 }
 
 /* ---------- step 3: steepest moment ---------- */
@@ -181,7 +183,7 @@ function draw3() {
     curve(ctx, A, v => M.growth(r, K, v), 0, K, C.green, 2.8);
     dot(ctx, A.x(n), A.y(g), 5.5, C.orange, C.bg);
   }
-  $('rd3').textContent = t('s3readout', { t: fmt(tt, 1), n: fmt(n, 0), g: fmt(g, 1), half: K / 2, ts: fmt(ts, 1), pk: fmt(M.peakGrowth(r, K), 0) });
+  $('rd3').textContent = t('s3readout', { t: fmt(tt, 1), n: near(n, K), g: fmt(g, 1), half: K / 2, ts: fmt(ts, 1), pk: fmt(M.peakGrowth(r, K), 0) });
 }
 
 /* ---------- step 4: K attracts ---------- */
