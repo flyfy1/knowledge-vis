@@ -33,6 +33,11 @@
    "anchor": "ch9"
   },
   {
+   "from": "ch6.limit",
+   "to": "what-keeps-us-going",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch8.p3",
    "to": "how-we-know-what-causes-what",
    "anchor": "ch1"
@@ -119,6 +124,19 @@
     {
      "from": "ch6",
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "what-keeps-us-going",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch6"
+    },
+    {
+     "from": "ch8",
+     "to": "ch3"
     }
    ]
   }

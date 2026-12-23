@@ -19,6 +19,7 @@ The Gompertz–Makeham law: mortality doubles every eight years
 Habits and goal-directed action: do you still act once the outcome is devalued?
 The HPA axis: how cortisol switches itself off
 Innate and adaptive immunity
+Intrinsic and extrinsic motivation
 Life evaluation and experienced well-being: two ways to measure happiness
 Logistic growth · the S-shaped curve
 Reinforcement, punishment and the matching law: behaviour follows its consequences
@@ -38,6 +39,7 @@ Agonists, partial agonists, potency, and efficacy
 The inverted U: stress and performance, and how weak the evidence is
 The coercion cycle: parent and child train each other
 Half-life and the dosing plateau
+Response vigour and the opportunity cost of time
 The selection shadow: why natural selection fades with age
 Income and well-being: the log curve and the plateau dispute
 Informational and normative influence: two kinds of conformity
@@ -79,6 +81,7 @@ To wait or not: expected delay and trust in the adult
 Sleep and memory consolidation
 The spacing effect
 Surrogate endpoints: a better number is not a healthier person
+Temporal motivation theory and procrastination
 The vocabulary spurt: acceleration without a switch
 Affinity maturation: how antibodies improve
 The bystander effect and diffusion of responsibility
@@ -91,6 +94,7 @@ Dual representation: being one thing and standing for another
 Effect size: how much two distributions overlap
 Executive function: inhibition, working memory, flexibility
 Blood glucose as negative feedback
+The goal gradient and the slump in the middle
 Hedonic adaptation: lottery wins, injuries and what we never get used to
 Left brain vs right brain: functions lean, people do not
 Hindsight bias: I knew it all along
@@ -118,6 +122,7 @@ Language input: child-directed speech, conversational turns and the word gap
 Why life expectancy soared while maximum lifespan barely moved
 Meta-analysis and the forest plot: pooling trials, including the ones in the drawer
 Overconfidence and calibration: 90% intervals that are too narrow
+The overjustification effect and the dispute over rewards
 The peak–end rule and duration neglect: memory is not experience
 The evidence on spanking: a small, consistent link, a disputed cause
 Pluralistic ignorance: everyone thinks everyone else agrees
@@ -137,6 +142,7 @@ Drawings as tests: weak for intelligence, no use for spotting abuse
 How adults respond to children's emotions: the evidence on emotion coaching
 Does attention training work? Near and far transfer
 The frontier of exercise science (2026)
+Goal setting: effects and side effects
 Changing a habit: friction, substitution and if-then plans
 The frontier of happiness research (2026)
 Insomnia: what guidelines say and when to see a doctor
@@ -160,6 +166,7 @@ The frontier of habit research (2026)
 The frontier of immunology (2026)
 The frontier of child language research (2026)
 Prebunking, discernment and AI (2026)
+The frontier of motivation research (2026)
 The frontier of research on children's self-control (2026)
 Why we sleep: known, disputed and open (2026)
 Stress research: what held up, what fell, and the frontier (2026)

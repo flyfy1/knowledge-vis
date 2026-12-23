@@ -114,7 +114,8 @@ const STR = {
     "site.bl.2": "<a href=\"../../basics/expected-value/\">期望 · 彩票、骰子、保险放在同一台秤上</a>：<a href=\"../../basics/expected-value/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.3": "<a href=\"../../inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：<a href=\"../../inference/how-we-know-what-causes-what/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.4": "<a href=\"../../../psychology/behaviour/how-habits-form/\">习惯养成：习惯是怎么形成的，要多少天，为什么难改</a>：→ <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../psychology/behaviour/how-habits-form/#ch2\">该文第 2 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../psychology/behaviour/how-habits-form/#ch4\">该文第 4 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.5": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch10\">该文第 10 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.5": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch10\">该文第 10 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.6": "<a href=\"../../../psychology/motivation/what-keeps-us-going/\">内在动机和外在动机：干劲是从哪来的</a>：<a href=\"../../../psychology/motivation/what-keeps-us-going/#ch8\">该文第 8 章</a>"
   },
   en: {
     docTitle: "Multi-Armed Bandits · Explore or Exploit",
@@ -230,7 +231,8 @@ const STR = {
     "site.bl.2": "<a href=\"../../basics/expected-value/\">Expected Value · Lotteries, Dice and Insurance on One Scale</a>: <a href=\"../../basics/expected-value/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.3": "<a href=\"../../inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>: <a href=\"../../inference/how-we-know-what-causes-what/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.4": "<a href=\"../../../psychology/behaviour/how-habits-form/\">Habit Formation: How Habits Form, and How Long It Takes</a>: → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../psychology/behaviour/how-habits-form/#ch2\">its chapter 2</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../psychology/behaviour/how-habits-form/#ch4\">its chapter 4</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.5": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch10\">its chapter 10</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.5": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch10\">its chapter 10</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.6": "<a href=\"../../../psychology/motivation/what-keeps-us-going/\">Intrinsic vs Extrinsic Motivation: Where Motivation Comes From</a>: <a href=\"../../../psychology/motivation/what-keeps-us-going/#ch8\">its chapter 8</a>"
   }
 };
 let currentLang = 'en';

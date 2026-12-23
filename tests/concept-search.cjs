@@ -1370,6 +1370,15 @@ chapters.push(
   ['执行功能', 'executive function', WAIT + '#ch6'],
   ['专注力训练', 'brain training for children', WAIT + '#ch8'],
 );
+// what-keeps-us-going (2026-12-23, psychology/motivation).
+const MOTIV = 'psychology/motivation/what-keeps-us-going/';
+chapters.push(
+  ['内在动机', 'intrinsic motivation', MOTIV + '#ch1'],
+  ['为什么会拖延', 'why do we procrastinate', MOTIV + '#ch3'],
+  ['目标梯度效应', 'goal gradient effect', MOTIV + '#ch4'],
+  ['过度理由效应', 'overjustification effect', MOTIV + '#ch6'],
+  ['目标设定理论', 'goal setting theory', MOTIV + '#ch7'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

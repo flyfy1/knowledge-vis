@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1720 个概念 · 3012 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1727 个概念 · 3021 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3171,6 +3171,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 习惯与目标导向行为：结果贬值之后还做不做 / Habits and goal-directed action: do you still act once the outcome is devalued? | ../psychology/behaviour/how-habits-form/#ch1 | how-habits-form |
 | HPA 轴：皮质醇怎样关掉自己 / The HPA axis: how cortisol switches itself off | ../psychology/emotion/what-stress-does/#ch2 | what-stress-does |
 | 先天免疫和适应性免疫 / Innate and adaptive immunity | ../health/body/how-the-immune-system-decides/#ch1 | how-the-immune-system-decides |
+| 内在动机与外在动机 / Intrinsic and extrinsic motivation | ../psychology/motivation/what-keeps-us-going/#ch1 | what-keeps-us-going |
 | 生活评价与体验幸福感：快乐的两种量法 / Life evaluation and experienced well-being: two ways to measure happiness | ../psychology/emotion/what-makes-people-happy/#ch1 | what-makes-people-happy |
 | 逻辑斯蒂增长 · S 形曲线 / Logistic growth · the S-shaped curve | ../biology/ecology/logistic-growth/#step2 | logistic-growth#step2, population-ecology#step1 |
 | 强化、惩罚与匹配律：行为跟着后果走 / Reinforcement, punishment and the matching law: behaviour follows its consequences | ../childhood/parenting/discipline-that-works/#ch2 | discipline-that-works |
@@ -3190,6 +3191,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 倒 U 曲线：压力和表现，以及证据有多弱 / The inverted U: stress and performance, and how weak the evidence is | ../psychology/emotion/what-stress-does/#ch3 | what-stress-does |
 | 强制循环：大人和孩子互相训练 / The coercion cycle: parent and child train each other | ../childhood/parenting/discipline-that-works/#ch3 | discipline-that-works |
 | 半衰期与给药平台 / Half-life and the dosing plateau | ../biology/body/body-in-balance/#ch2 | body-in-balance |
+| 时间的机会成本与出力快慢 / Response vigour and the opportunity cost of time | ../psychology/motivation/what-keeps-us-going/#ch2 | what-keeps-us-going |
 | 选择阴影：自然选择为什么不管老年 / The selection shadow: why natural selection fades with age | ../health/body/why-we-age/#ch2 | why-we-age |
 | 收入与幸福感：对数曲线和封顶之争 / Income and well-being: the log curve and the plateau dispute | ../psychology/emotion/what-makes-people-happy/#ch2 | what-makes-people-happy |
 | 信息性影响与规范性影响：两种从众 / Informational and normative influence: two kinds of conformity | ../psychology/social/why-we-go-along/#ch2 | why-we-go-along |
@@ -3231,6 +3233,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 睡眠与记忆巩固 / Sleep and memory consolidation | ../health/body/what-sleep-does/#ch5 | what-sleep-does |
 | 间隔效应 / The spacing effect | ../psychology/cognition/why-we-forget/#ch3 | why-we-forget |
 | 替代终点：指标好了，人未必好 / Surrogate endpoints: a better number is not a healthier person | ../health/evidence/how-to-read-a-medical-study/#ch4 | how-to-read-a-medical-study |
+| 时间动机理论与拖延 / Temporal motivation theory and procrastination | ../psychology/motivation/what-keeps-us-going/#ch3 | what-keeps-us-going |
 | 词汇爆发：不需要开关的加速 / The vocabulary spurt: acceleration without a switch | ../childhood/learning/how-children-learn-to-talk/#ch3 | how-children-learn-to-talk |
 | 亲和力成熟：抗体越打越准 / Affinity maturation: how antibodies improve | ../health/body/how-the-immune-system-decides/#ch6 | how-the-immune-system-decides |
 | 旁观者效应与责任分散 / The bystander effect and diffusion of responsibility | ../psychology/social/why-we-go-along/#ch5 | why-we-go-along |
@@ -3243,6 +3246,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 效应量：两条分布重叠多少 / Effect size: how much two distributions overlap | ../childhood/parenting/discipline-that-works/#ch5 | discipline-that-works |
 | 执行功能：抑制、工作记忆、灵活转换 / Executive function: inhibition, working memory, flexibility | ../childhood/mind/can-children-wait/#ch6 | can-children-wait |
 | 血糖的负反馈 / Blood glucose as negative feedback | ../biology/body/body-in-balance/#ch4 | body-in-balance |
+| 目标梯度与中段低谷 / The goal gradient and the slump in the middle | ../psychology/motivation/what-keeps-us-going/#ch4 | what-keeps-us-going |
 | 享乐适应：中奖、受伤和适应不了的事 / Hedonic adaptation: lottery wins, injuries and what we never get used to | ../psychology/emotion/what-makes-people-happy/#ch5 | what-makes-people-happy |
 | 左脑右脑：功能会偏向一侧，人不会 / Left brain vs right brain: functions lean, people do not | ../psychology/cognition/how-the-brain-divides-its-work/#ch6 | how-the-brain-divides-its-work |
 | 后见之明偏差：我早就知道 / Hindsight bias: I knew it all along | ../psychology/cognition/why-we-believe-wrong-things/#ch6 | why-we-believe-wrong-things |
@@ -3270,6 +3274,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 预期寿命涨了，最长寿命为什么没怎么涨 / Why life expectancy soared while maximum lifespan barely moved | ../health/body/why-we-age/#ch8 | why-we-age |
 | 荟萃分析与森林图：把试验合起来，连同抽屉里的 / Meta-analysis and the forest plot: pooling trials, including the ones in the drawer | ../health/evidence/how-to-read-a-medical-study/#ch7 | how-to-read-a-medical-study |
 | 过度自信与校准：九成把握的范围太窄 / Overconfidence and calibration: 90% intervals that are too narrow | ../psychology/decision/why-we-choose-badly/#ch5 | why-we-choose-badly |
+| 过度理由效应与奖励之争 / The overjustification effect and the dispute over rewards | ../psychology/motivation/what-keeps-us-going/#ch6 | what-keeps-us-going |
 | 峰终规律与时长忽略：回忆和经历不一样 / The peak–end rule and duration neglect: memory is not experience | ../psychology/emotion/what-makes-people-happy/#ch8 | what-makes-people-happy |
 | 打屁股的证据：小而一致的关联，因果有争议 / The evidence on spanking: a small, consistent link, a disputed cause | ../childhood/parenting/discipline-that-works/#ch6 | discipline-that-works |
 | 多数无知：人人都以为别人赞成 / Pluralistic ignorance: everyone thinks everyone else agrees | ../psychology/social/why-we-go-along/#ch6 | why-we-go-along |
@@ -3289,6 +3294,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 大人怎么回应孩子的情绪：情绪引导的证据 / How adults respond to children's emotions: the evidence on emotion coaching | ../childhood/mind/why-children-melt-down/#ch7 | why-children-melt-down |
 | 专注力训练有用吗：近迁移和远迁移 / Does attention training work? Near and far transfer | ../childhood/mind/can-children-wait/#ch8 | can-children-wait |
 | 运动科学的前沿（2026） / The frontier of exercise science (2026) | ../health/body/what-exercise-changes/#ch10 | what-exercise-changes |
+| 目标设定的效果与副作用 / Goal setting: effects and side effects | ../psychology/motivation/what-keeps-us-going/#ch7 | what-keeps-us-going |
 | 改习惯：摩擦、替代和“如果—那么”计划 / Changing a habit: friction, substitution and if-then plans | ../psychology/behaviour/how-habits-form/#ch6 | how-habits-form |
 | 幸福研究的前沿（2026） / The frontier of happiness research (2026) | ../psychology/emotion/what-makes-people-happy/#ch10 | what-makes-people-happy |
 | 失眠：指南怎么说，何时看医生 / Insomnia: what guidelines say and when to see a doctor | ../health/body/what-sleep-does/#ch11 | what-sleep-does |
@@ -3312,6 +3318,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 免疫学的前沿（2026） / The frontier of immunology (2026) | ../health/body/how-the-immune-system-decides/#ch10 | how-the-immune-system-decides |
 | 儿童语言研究的前沿（2026） / The frontier of child language research (2026) | ../childhood/learning/how-children-learn-to-talk/#ch10 | how-children-learn-to-talk |
 | 预防针、眼力与 AI（2026） / Prebunking, discernment and AI (2026) | ../psychology/cognition/why-we-believe-wrong-things/#ch10 | why-we-believe-wrong-things |
+| 动机研究的前沿（2026） / The frontier of motivation research (2026) | ../psychology/motivation/what-keeps-us-going/#ch10 | what-keeps-us-going |
 | 儿童自控力研究的前沿（2026） / The frontier of research on children's self-control (2026) | ../childhood/mind/can-children-wait/#ch10 | can-children-wait |
 | 人为什么要睡觉：已知、争议和未知（2026） / Why we sleep: known, disputed and open (2026) | ../health/body/what-sleep-does/#ch10 | what-sleep-does |
 | 压力研究：站住的、没站住的和前沿（2026） / Stress research: what held up, what fell, and the frontier (2026) | ../psychology/emotion/what-stress-does/#ch10 | what-stress-does |
@@ -4487,7 +4494,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-378 个页面拥有 1717 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+379 个页面拥有 1724 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -8663,6 +8670,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 评估：挑战还是威胁 / Appraisal: challenge or threat | `psychology/emotion/what-stress-does/#ch7` |
 | 白厅研究：职位与健康的梯度 / The Whitehall studies: the gradient between rank and health | `psychology/emotion/what-stress-does/#ch8` |
 | 压力研究：站住的、没站住的和前沿（2026） / Stress research: what held up, what fell, and the frontier (2026) | `psychology/emotion/what-stress-does/#ch10` |
+
+### 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From
+
+`psychology/motivation/what-keeps-us-going/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 内在动机与外在动机 / Intrinsic and extrinsic motivation | `psychology/motivation/what-keeps-us-going/#ch1` |
+| 时间的机会成本与出力快慢 / Response vigour and the opportunity cost of time | `psychology/motivation/what-keeps-us-going/#ch2` |
+| 时间动机理论与拖延 / Temporal motivation theory and procrastination | `psychology/motivation/what-keeps-us-going/#ch3` |
+| 目标梯度与中段低谷 / The goal gradient and the slump in the middle | `psychology/motivation/what-keeps-us-going/#ch4` |
+| 过度理由效应与奖励之争 / The overjustification effect and the dispute over rewards | `psychology/motivation/what-keeps-us-going/#ch6` |
+| 目标设定的效果与副作用 / Goal setting: effects and side effects | `psychology/motivation/what-keeps-us-going/#ch7` |
+| 动机研究的前沿（2026） / The frontier of motivation research (2026) | `psychology/motivation/what-keeps-us-going/#ch10` |
 
 ### 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others
 

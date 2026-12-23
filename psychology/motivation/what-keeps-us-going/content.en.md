@@ -268,7 +268,7 @@ In health, 73 experimental studies of programmes built on this theory found smal
 
 Some favourite examples of "the power of autonomy" show something else. At the Chinese travel company Ctrip, call-centre volunteers assigned at random to work from home performed 13% better. Nine points came from working more minutes and four from more calls per minute, which the researchers put down to a quieter place. Home workers were more satisfied and half as likely to leave, but less likely to be promoted for the same performance.
 
-People also partly get used to good conditions; [[what-makes-people-happy#ch5|Chapter 5 of the essay on happiness]] works through that. And the essay on stress shows why control matters: people who could stop a noise kept going longer on hard puzzles afterwards, even if they never pressed the button (<a href="../../emotion/what-stress-does/#ch6">Chapter 6 of "What Stress Does to Your Body and Brain"</a>).
+People also partly get used to good conditions; [[what-makes-people-happy#ch5|Chapter 5 of the essay on happiness]] works through that. And the essay on stress shows why control matters: people who could stop a noise kept going longer on hard puzzles afterwards, even if they never pressed the button ([[what-stress-does#ch6|Chapter 6 of "What Stress Does to Your Body and Brain"]]).
 
 Most studies in these meta-analyses measured everything at once with a questionnaire, so they cannot say which came first. Whether there are exactly three needs, and whether they weigh the same across cultures, is still debated. {.take}
 
@@ -425,7 +425,7 @@ y: ↑ difficulty
 
 A 2014 meta-analysis of 28 studies found a moderate link between matched challenge and skill and flow, and a smaller one with intrinsic motivation. Clear goals and a sense of control mattered too. At work and in education the link was weaker.
 
-Experiments are cooler still. In a preregistered 2023 study, 309 people played a game similar to Go against a computer set to win, to draw or to lose. Players did find the drawing version the most balanced. Yet balance did not change how they played on, and enjoyment did not trace the predicted inverted U. The essay on stress covers another famous inverted U with less behind it than the drawing suggests (<a href="../../emotion/what-stress-does/#ch3">Chapter 3 of "What Stress Does to Your Body and Brain"</a>). A handsome curve deserves a second question.
+Experiments are cooler still. In a preregistered 2023 study, 309 people played a game similar to Go against a computer set to win, to draw or to lose. Players did find the drawing version the most balanced. Yet balance did not change how they played on, and enjoyment did not trace the predicted inverted U. The essay on stress covers another famous inverted U with less behind it than the drawing suggests ([[what-stress-does#ch3|Chapter 3 of "What Stress Does to Your Body and Brain"]]). A handsome curve deserves a second question.
 
 And flow and performance? Across 22 studies of sport and video games the correlation was 0.31. The authors say they cannot tell whether absorption makes people play well or playing well makes them absorbed.
 

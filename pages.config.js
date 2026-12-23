@@ -165,7 +165,8 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "decision", name: { zh: "判断与决策", en: "Judgement & Decision-Making" } },
     { id: "behaviour", name: { zh: "行为", en: "Behaviour" } },
     { id: "emotion", name: { zh: "情绪与幸福", en: "Emotion & Well-being" } },
-    { id: "social", name: { zh: "社会心理", en: "Social Psychology" } }
+    { id: "social", name: { zh: "社会心理", en: "Social Psychology" } },
+    { id: "motivation", name: { zh: "动力", en: "Motivation" } }
   ],
   "health": [
     { id: "body", name: { zh: "身体", en: "The Body" } },
@@ -377,6 +378,7 @@ window.KNOWLEDGE_ESSAYS = [
   "is-the-golden-ratio-real",
   "why-children-draw-that-way",
   "can-children-wait",
+  "what-keeps-us-going",
   "scarcity-moves"
 ];
 
@@ -3171,6 +3173,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "压力对身体和脑有什么影响？肾上腺素几秒就到，皮质醇半小时才到顶；长期压力会改变什么，为什么能控制的压力没那么伤人，哪些著名说法没站住。", en: "What stress does to your body and brain: adrenaline in seconds, cortisol in half an hour, what chronic stress may change, and which famous claims failed." },
     tags: [{ zh: "压力", en: "Stress" }, { zh: "情绪", en: "Emotion" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
     category: "psychology", subtopic: "emotion", stage: "senior", status: "live", path: "psychology/emotion/what-stress-does/", created: "2026-12-22"
+  },
+  {
+    slug: "what-keeps-us-going",
+    title: { zh: "内在动机和外在动机：干劲是从哪来的", en: "Intrinsic vs Extrinsic Motivation: Where Motivation Comes From" },
+    desc: { zh: "内在动机和外在动机有什么区别？为什么开头最难、中段最没劲，奖励会不会毁掉兴趣，目标和意志力到底管不管用：看证据有多大，再动手试模型。", en: "Intrinsic vs extrinsic motivation explained: why starting is hard, why effort sags midway, whether rewards kill interest, and what goals and willpower do." },
+    tags: [{ zh: "动机", en: "Motivation" }, { zh: "拖延", en: "Procrastination" }, { zh: "工作与激励", en: "Work and Incentives" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "psychology", subtopic: "motivation", stage: "senior", status: "live", path: "psychology/motivation/what-keeps-us-going/", created: "2026-12-23"
   },
   {
     slug: "why-we-go-along",

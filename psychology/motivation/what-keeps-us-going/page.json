@@ -1,6 +1,17 @@
 {
   "slug": "what-keeps-us-going",
   "kind": "essay",
+  "category": "psychology",
+  "subtopic": "motivation",
+  "stage": "senior",
+  "status": "live",
+  "path": "psychology/motivation/what-keeps-us-going/",
+  "tags": [
+    { "zh": "动机", "en": "Motivation" },
+    { "zh": "拖延", "en": "Procrastination" },
+    { "zh": "工作与激励", "en": "Work and Incentives" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "created": "2026-12-23",
   "layout": "essay",
   "scripts": [
@@ -9,7 +20,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261223a",
+  "version": "20261223b",
   "generators": [
     {
       "run": "tools/diagrams.cjs",

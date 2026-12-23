@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1720,
-    "edges": 3012,
+    "nodes": 1727,
+    "edges": 3021,
     "trails": 14,
     "questions": 124,
-    "fragments": 349
+    "fragments": 350
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -12728,6 +12728,189 @@
       ]
     },
     {
+      "concept": "intrinsic-extrinsic-motivation",
+      "page": "how-habits-form",
+      "taughtBy": [
+        "habit-vs-goal-directed",
+        "striatum-dopamine-prediction-error",
+        "habit-formation-time",
+        "reinforcement-schedules-variable-reward",
+        "habit-context-discontinuity",
+        "habit-change-friction-if-then",
+        "habit-research-frontier"
+      ]
+    },
+    {
+      "concept": "intrinsic-extrinsic-motivation",
+      "page": "what-makes-people-happy",
+      "taughtBy": [
+        "life-evaluation-vs-experience",
+        "income-wellbeing-log",
+        "easterlin-paradox-relative-income",
+        "hedonic-adaptation",
+        "peak-end-rule",
+        "happiness-research-frontier"
+      ]
+    },
+    {
+      "concept": "effort-opportunity-cost-of-time",
+      "page": "how-habits-form",
+      "taughtBy": [
+        "habit-vs-goal-directed",
+        "striatum-dopamine-prediction-error",
+        "habit-formation-time",
+        "reinforcement-schedules-variable-reward",
+        "habit-context-discontinuity",
+        "habit-change-friction-if-then",
+        "habit-research-frontier"
+      ]
+    },
+    {
+      "concept": "effort-opportunity-cost-of-time",
+      "page": "bandit-arms",
+      "taughtBy": [
+        "bandit-arms"
+      ]
+    },
+    {
+      "concept": "temporal-motivation-procrastination",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "temporal-motivation-procrastination",
+      "page": "how-habits-form",
+      "taughtBy": [
+        "habit-vs-goal-directed",
+        "striatum-dopamine-prediction-error",
+        "habit-formation-time",
+        "reinforcement-schedules-variable-reward",
+        "habit-context-discontinuity",
+        "habit-change-friction-if-then",
+        "habit-research-frontier"
+      ]
+    },
+    {
+      "concept": "goal-gradient-middle-slump",
+      "page": "how-habits-form",
+      "taughtBy": [
+        "habit-vs-goal-directed",
+        "striatum-dopamine-prediction-error",
+        "habit-formation-time",
+        "reinforcement-schedules-variable-reward",
+        "habit-context-discontinuity",
+        "habit-change-friction-if-then",
+        "habit-research-frontier"
+      ]
+    },
+    {
+      "concept": "overjustification-crowding-out",
+      "page": "scarcity-moves",
+      "taughtBy": [
+        "opportunity-cost",
+        "marginal-thinking",
+        "sunk-cost",
+        "comparative-advantage",
+        "price-signal",
+        "incentives",
+        "market-failure",
+        "growth-from-ideas",
+        "spending-is-income",
+        "income-to-the-scarce",
+        "institutions-trust",
+        "ai-cheap-thinking",
+        "ai-tasks-wages",
+        "relative-prices-after-ai",
+        "ai-forecast"
+      ]
+    },
+    {
+      "concept": "overjustification-crowding-out",
+      "page": "discipline-that-works",
+      "taughtBy": [
+        "matching-law-behaviour",
+        "coercion-cycle",
+        "partial-reinforcement-extinction-burst",
+        "effect-size-overlap",
+        "physical-punishment-evidence",
+        "authoritative-parenting-culture",
+        "discipline-frontier"
+      ]
+    },
+    {
+      "concept": "goal-setting-effects",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "goal-setting-effects",
+      "page": "scarcity-moves",
+      "taughtBy": [
+        "opportunity-cost",
+        "marginal-thinking",
+        "sunk-cost",
+        "comparative-advantage",
+        "price-signal",
+        "incentives",
+        "market-failure",
+        "growth-from-ideas",
+        "spending-is-income",
+        "income-to-the-scarce",
+        "institutions-trust",
+        "ai-cheap-thinking",
+        "ai-tasks-wages",
+        "relative-prices-after-ai",
+        "ai-forecast"
+      ]
+    },
+    {
+      "concept": "motivation-research-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "motivation-research-frontier",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
       "concept": "stick-slip-elastic-rebound",
       "page": "plate-tectonics",
       "taughtBy": [
@@ -20440,10 +20623,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3740168,
+  "sizeBytes": 3751520,
   "questionsBytes": 173006,
-  "combinedBytes": 3913174,
-  "indexBytes": 68988,
+  "combinedBytes": 3924526,
+  "indexBytes": 69274,
   "chunkBytes": {
     "math.nodes": 72088,
     "math.edges": 212443,
@@ -20458,13 +20641,13 @@
     "systems.edges": 130665,
     "systems.questions": 21577,
     "measurement.nodes": 61837,
-    "measurement.edges": 221966,
+    "measurement.edges": 222827,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 98094,
     "matter.questions": 7898,
-    "life.nodes": 149344,
-    "life.edges": 134866,
+    "life.nodes": 154619,
+    "life.edges": 139122,
     "life.questions": 2806,
     "earth.nodes": 64364,
     "earth.edges": 102971,
@@ -20473,7 +20656,7 @@
     "computing.edges": 486342,
     "computing.questions": 2766,
     "society.nodes": 343575,
-    "society.edges": 499468,
+    "society.edges": 500408,
     "society.questions": 3743,
     "tech.nodes": 64372,
     "tech.edges": 118222,
@@ -20485,7 +20668,7 @@
     "titles.zh.systems": 1843,
     "titles.zh.measurement": 2917,
     "titles.zh.matter": 3943,
-    "titles.zh.life": 7666,
+    "titles.zh.life": 7887,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
     "titles.zh.society": 14701,
@@ -20496,7 +20679,7 @@
     "titles.en.systems": 2272,
     "titles.en.measurement": 3372,
     "titles.en.matter": 4761,
-    "titles.en.life": 9284,
+    "titles.en.life": 9601,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
     "titles.en.society": 17260,
@@ -20509,7 +20692,7 @@
     "titles.zh.systems": 1843,
     "titles.zh.measurement": 2917,
     "titles.zh.matter": 3943,
-    "titles.zh.life": 7666,
+    "titles.zh.life": 7887,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
     "titles.zh.society": 14701,
@@ -20520,7 +20703,7 @@
     "titles.en.systems": 2272,
     "titles.en.measurement": 3372,
     "titles.en.matter": 4761,
-    "titles.en.life": 9284,
+    "titles.en.life": 9601,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
     "titles.en.society": 17260,
@@ -20530,5 +20713,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 96443
+  "upfrontBytes": 96729
 }

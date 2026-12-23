@@ -5283,6 +5283,21 @@
       "path": "childhood/mind/can-children-wait/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "what-keeps-us-going": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-keeps-us-going-20261223",
+      "kind": "original",
+      "sourceRevision": "fa7a60335fbd1edb878024034ac11098ee73e395",
+      "previousSourceRevision": "fa7a60335fbd1edb878024034ac11098ee73e395",
+      "scope": {
+        "zh": "整篇长文从零编写：内在动机和外在动机有什么区别？；多巴胺会给你动力吗？；为什么开头最难？；为什么一个长项目做到中段就没劲了？；自主、胜任和归属，在工作里真的有用吗？；奖励会毁掉兴趣吗？给钱什么时候管用？；目标有用吗？什么时候会坏事？；什么能让人进入心流？；意志力会用完吗？；还有哪些没搞清楚？；一件拖着的事，可以改哪里？",
+        "en": "Whole essay written from scratch: What Is the Difference Between Intrinsic and Extrinsic Motivation?; Does Dopamine Give You Motivation?; Why Is Starting the Hardest Part?; Why Do We Lose Motivation in the Middle of a Long Project?; Do Autonomy, Competence and Relatedness Really Matter at Work?; Do Rewards Kill Motivation, and When Does Pay Work?; Do Goals Work, and When Do They Backfire?; What Puts You in a Flow State?; Does Willpower Run Out?; What Do We Still Not Know About Motivation?; What Can You Change About a Task You Keep Putting Off?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "psychology/motivation/what-keeps-us-going/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

@@ -43,6 +43,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch2.limit",
+   "to": "what-keeps-us-going",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch3.p3",
    "to": "why-markets-go-mad",
    "anchor": "ch6"
@@ -367,6 +372,19 @@
    "links": [
     {
      "from": "ch10",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "what-keeps-us-going",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch2"
+    },
+    {
+     "from": "ch9",
      "to": "ch7"
     }
    ]

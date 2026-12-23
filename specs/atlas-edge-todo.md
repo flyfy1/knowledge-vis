@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2470 linked page pairs · 1557 covered by an atlas edge · 14 with no concept on one side · **899 to do**.
+2484 linked page pairs · 1564 covered by an atlas edge · 14 with no concept on one side · **906 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -1665,6 +1665,10 @@ anchor; a link to the page top has no anchor).
 ## 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
 
 - `why-children-melt-down#ch4` → `what-stress-does#ch9`: co-regulation-mismatch-repair → ?
+
+## 管教：什么真的管用 / Discipline: What Actually Works → 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From
+
+- `discipline-that-works#ch4` → `what-keeps-us-going#ch6`: partial-reinforcement-extinction-burst → overjustification-crowding-out
 
 ## 管教：什么真的管用 / Discipline: What Actually Works → 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait?
 
@@ -3677,6 +3681,10 @@ anchor; a link to the page top has no anchor).
 
 - `what-makes-people-happy#ch2` → `regression-correlation#step1`: income-wellbeing-log → regression-correlation
 
+## 钱能买到多少快乐 / How Much Happiness Money Buys → 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From
+
+- `what-makes-people-happy#ch5` → `what-keeps-us-going#ch6`: hedonic-adaptation → overjustification-crowding-out
+
 ## 钱能买到多少快乐 / How Much Happiness Money Buys → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
 
 - `what-makes-people-happy#ch6` → `what-stress-does#ch4`: ? → allostatic-load
@@ -3684,6 +3692,10 @@ anchor; a link to the page top has no anchor).
 ## 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
 
 - `what-stress-does#ch4` → `what-sleep-does#ch9`: allostatic-load → ?
+
+## 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain → 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From
+
+- `what-stress-does#ch6` → `what-keeps-us-going#ch5`: controllability-learned-helplessness → ?
 
 ## 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain → 运动到底改变了身体什么 / What Exercise Changes in the Body
 
@@ -3696,6 +3708,23 @@ anchor; a link to the page top has no anchor).
 ## 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain → 一条健康新闻该信几分 / How to Read a Medical Study
 
 - `what-stress-does#ch9` → `how-to-read-a-medical-study#ch7`: ? → meta-analysis-forest-plot
+
+## 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From → 钱能买到多少快乐 / How Much Happiness Money Buys
+
+- `what-keeps-us-going#ch5` → `what-makes-people-happy#ch5`: ? → hedonic-adaptation
+
+## 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
+
+- `what-keeps-us-going#ch5` → `what-stress-does#ch6`: ? → controllability-learned-helplessness
+- `what-keeps-us-going#ch8` → `what-stress-does#ch3`: ? → arousal-performance-inverted-u
+
+## 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From → 管教：什么真的管用 / Discipline: What Actually Works
+
+- `what-keeps-us-going#ch6` → `discipline-that-works#ch5`: overjustification-crowding-out → effect-size-overlap
+
+## 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `what-keeps-us-going#ch10` → `how-we-know-what-causes-what#ch6`: motivation-research-frontier → statistical-power-replication
 
 ## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
 

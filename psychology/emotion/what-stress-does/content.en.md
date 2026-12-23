@@ -321,7 +321,7 @@ With the prefrontal cortex working, both theories predict that about two thirds 
 
 What might the rewrite mean for people? It moves the emphasis from "avoid learning the wrong lesson" to "learn that you have some control": one action that really works may count for more than one piece of reassurance. That step is an inference, though, not an experimental result.
 
-The model's percentages were tuned to resemble the classic results. That learning in the old theory needs the prefrontal cortex is my assumption, added to allow a comparison; the original theory named no brain region. Animals of different sexes and strains respond differently. It is a long way from shocked rats to human depression, experiments on people used loud noise or unsolvable puzzles, which are far milder, and Maier and Seligman themselves limit "passivity is the default" to severe, unpleasant events. {.take}
+The model's percentages were tuned to resemble the classic results. That learning in the old theory needs the prefrontal cortex is my assumption, added to allow a comparison; the original theory named no brain region. Animals of different sexes and strains respond differently. It is a long way from shocked rats to human depression, experiments on people used loud noise or unsolvable puzzles, which are far milder, and Maier and Seligman themselves limit "passivity is the default" to severe, unpleasant events. For how having a say at work relates to motivation, see [[what-keeps-us-going#ch5|Intrinsic vs Extrinsic Motivation, chapter 5]]. {.take}
 
 ## Why Do Some People See a Challenge and Others a Threat? {#ch7}
 
