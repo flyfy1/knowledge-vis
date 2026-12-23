@@ -65,9 +65,9 @@
 </p>
 <h2 data-i18n="s0t">
 </h2>
-<p class="explain" data-i18n-html="s0a"><strong>波的干涉</strong>是同一种波相遇时发生的事：每一点的位移，等于各列波单独在那里引起的位移相加。步调一致的地方互相加强，叫<strong>相长干涉</strong>；步调恰好相反的地方互相抵消，叫<strong>相消干涉</strong>。如果波源频率相同、相位差固定，强的地方和静止的地方就不会移动，形成一幅稳定的<strong>干涉图样</strong>。</p>
-<table class="cmp"><thead><tr><th scope="col" data-i18n="foH1">干涉类型</th><th scope="col" data-i18n="foH2">路程差（两波源同相）</th><th scope="col" data-i18n="foH3">两列等幅波（振幅 A）的结果</th></tr></thead><tbody><tr><th scope="row" data-i18n-html="fo1">加强（相长干涉）<br>两列波步调一致</th><td data-i18n-html="fo1a">0、λ、2λ、3λ……</td><td data-i18n-html="fo1b">合振幅 2A，振动最强</td></tr><tr><th scope="row" data-i18n-html="fo2">抵消（相消干涉）<br>波峰遇上波谷</th><td data-i18n-html="fo2a">½λ、1½λ、2½λ……</td><td data-i18n-html="fo2b">合振幅 0，成为静点</td></tr><tr><th scope="row" data-i18n-html="fo3">介于两者之间</th><td data-i18n-html="fo3a">其他任何值</td><td data-i18n-html="fo3b">合振幅在 0 与 2A 之间</td></tr></tbody></table>
-<p class="explain" data-i18n-html="s0b">表里的 λ 是波长，<strong>路程差</strong>是一列波比另一列多走的距离。第 1、2 步可以亲手检验每一行。</p>
+<p class="explain" data-i18n-html="s0a"><strong>波的干涉</strong>是同一种波相遇时发生的事：每一点的位移，等于各列波单独在那里引起的位移相加。步调一致的地方互相加强，叫<strong>相长干涉</strong>；步调恰好相反的地方互相抵消，叫<strong>相消干涉</strong>。如果波源频率相同、相位差固定（一个总比另一个早同样一小段周期），强的地方和静止的地方就不会移动，形成一幅稳定的<strong>干涉图样</strong>。</p>
+<table class="cmp"><thead><tr><th scope="col" data-i18n="foH1">干涉类型</th><th scope="col" data-i18n="foH2">路程差（两波源步调一致）</th><th scope="col" data-i18n="foH3">两列等幅波（振幅 A）的结果</th></tr></thead><tbody><tr><th scope="row" data-i18n-html="fo1">加强（相长干涉）<br>两列波步调一致</th><td data-i18n-html="fo1a">0、λ、2λ、3λ……</td><td data-i18n-html="fo1b">合振幅 2A，振动最强</td></tr><tr><th scope="row" data-i18n-html="fo2">抵消（相消干涉）<br>波峰遇上波谷</th><td data-i18n-html="fo2a">½λ、1½λ、2½λ……</td><td data-i18n-html="fo2b">合振幅 0，成为静点</td></tr><tr><th scope="row" data-i18n-html="fo3">介于两者之间</th><td data-i18n-html="fo3a">其他任何值</td><td data-i18n-html="fo3b">合振幅在 0 与 2A 之间</td></tr></tbody></table>
+<p class="explain" data-i18n-html="s0b">表里的 λ 是<strong>波长</strong>，也就是相邻两个波峰之间的距离。<strong>振幅</strong> A 是一点离开平静位置最远的距离。<strong>路程差</strong>是一列波比另一列多走的距离。第 1、2 步可以亲手检验每一行。</p>
 <h3 class="sub" data-i18n="s0h">先看清一列波：每一点只是在原地振动</h3>
 <p class="explain" data-i18n-html="s0e">
 </p>
@@ -194,6 +194,13 @@
 </p>
 <p class="readout" id="s2-cls" aria-live="polite">
 </p>
+<h3 class="sub" data-i18n="s2h2">试试把图样弄乱</h3>
+<p class="explain" data-i18n-html="s2b">这幅图上越亮的地方振动越大，暗的地方几乎不动。S₁ 的波长固定为 2 个单位。先改两个波源的间距，再让 S₂ 比 S₁ 振动得稍快一点，按「播放」。</p>
+<div class="stage"><canvas id="w7" height="300" role="img" data-i18n-aria="w7a" aria-label="两个波源周围各处振动大小的地图"></canvas><canvas id="w7t" height="150" role="img" data-i18n-aria="w7b" aria-label="P 处水面高低，40 秒"></canvas></div>
+<div class="controls"><label><span data-i18n="d7L">两波源的间距 d</span> <output id="d7v"></output><input id="d7" data-step="2" type="range" min="1" max="10" step="0.5" value="6"></label><label><span data-i18n="q7L">S₂ 的频率 ÷ S₁ 的频率</span> <output id="q7v"></output><input id="q7" data-step="2" type="range" min="1" max="1.2" step="0.1" value="1"></label></div>
+<div class="btn-row"><button type="button" class="btn" id="p7" data-i18n="p7">播放 / 暂停</button><button type="button" class="btn" id="z7" data-i18n="z7">回到 t = 0</button></div>
+<p class="readout" id="r7" aria-live="polite"></p>
+<p class="hint" data-i18n="s2bh">观察顺序：先让频率比保持 1，把两个波源拉开。亮带越来越多，因为路程差能达到更多个 λ 的整数倍。再把频率比调到 1.1，按「播放」：亮带在水面上扫过去，P 处的振动时强时弱。频率不同，图样就只存在一瞬间。</p>
 </div>
 </section>
 <section class="step" id="step3" data-step="3">
@@ -212,7 +219,7 @@
 <canvas id="s3-trace" height="190" data-i18n-aria="canvasLabel" aria-label="本步交互图；操作方法见上方说明" role="img">
 </canvas>
 </div>
-<p class="hint" data-i18n="phaseTrace">曲线是“当前 P 与参数”的前两个周期解析预测，不是过去的实测记录；改参会整段重画。右端圆点是同一时刻的值；前两行纵轴范围为 ±A，合成行是 ±2A，不能把不同标尺下的屏幕高度直接相比。合振幅描述周期极值，某一时刻的和为零并不等于振幅为零。</p>
+<p class="hint" data-i18n="phaseTrace">曲线是按现在的设置算出的最近两个周期；改动任何设置，整段都会重画。右端圆点是同一时刻的值；前两行纵轴范围为 ±A，合成行是 ±2A，不能把不同标尺下的屏幕高度直接相比。合振幅描述周期极值，某一时刻的和为零并不等于振幅为零。</p>
 <div class="controls">
 <label>
 <span data-i18n="pxLab">
@@ -408,6 +415,8 @@
 <script src="../../../canvas-label-guard.js">
 </script>
 <script src="app.js?v=20261223un">
+</script>
+<script src="spread.js?v=20261223un">
 </script>
 <script defer src="../../../site-nav.js?v=sn-20261224a"></script>
 </body>

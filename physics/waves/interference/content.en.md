@@ -24,7 +24,7 @@ nav5: 5 Wrap-up
 s0k: Step 0
 :::
 
-**Wave interference** is what happens when waves of the same kind meet: at every point, the displacement is the sum of the displacements each wave would cause alone. Where the waves arrive in step they reinforce each other, which is **constructive interference**. Where they arrive exactly out of step they cancel, which is **destructive interference**. If the sources share one frequency and keep a fixed phase difference, the strong and still places stay put and form an **interference pattern**. {#s0a .explain}
+**Wave interference** is what happens when waves of the same kind meet: at every point, the displacement is the sum of the displacements each wave would cause alone. Where the waves arrive in step they reinforce each other, which is **constructive interference**. Where they arrive exactly out of step they cancel, which is **destructive interference**. If the sources share one frequency and keep a fixed phase difference (one is always the same part of a cycle ahead of the other), the strong and still places stay put and form an **interference pattern**. {#s0a .explain}
 
 ::: html step0-3
 foH1: "Interference"
@@ -41,7 +41,7 @@ fo3a: "Any other value"
 fo3b: "Amplitude between 0 and 2A"
 :::
 
-Here λ is the wavelength, and the **path difference** is how much farther one wave has travelled than the other. Steps 1 and 2 let you test each row. {#s0b .explain}
+Here λ is the **wavelength**, the distance from one crest to the next. The **amplitude** A is the farthest a point moves from rest. The **path difference** is how much farther one wave has travelled than the other. Steps 1 and 2 let you test each row. {#s0b .explain}
 
 Read one wave first: every point just vibrates in place {#s0h .sub tag=h3 i18n=text}
 
@@ -67,7 +67,7 @@ traceTitle: P's displacement vs time
 
 ::: html step1-1
 s1k: Step 1
-s1e: This step answers: add a second source — which points get stronger, which get weaker? Sources S₁ and S₂ ripple together with the same frequency, wavelength and starting phase. Any point P receives both waves at once, and its displacement at every instant is the **sum** of the two waves' displacements — superposition (<a class="fourier-link" href="../../../signal/transforms/fourier/#step2">Step 2 of the Fourier page is all about this: a complex waveform = simple waves added →</a>). The difference of P's distances to the two sources is the **path difference Δr**. Drag P around and watch the three curves below: each wave's displacement at P, and their sum. At some points the two waves always rise and fall together and the combined amplitude reaches 2A; at others they always oppose each other, the sum stays 0 forever, and the point never moves — a **still point**. This settling of two superposed waves into a fixed pattern of strong and weak is called **interference**.
+s1e: This step answers: add a second source — which points get stronger, which get weaker? Sources S₁ and S₂ ripple together with the same frequency, wavelength and starting phase. Any point P receives both waves at once, and its displacement at every instant is the **sum** of the two waves' displacements — superposition (<a class="fourier-link" href="../../../signal/transforms/fourier/#step2">Step 2 of the Fourier page is all about this: a complex waveform = simple waves added →</a>). The difference of P's distances to the two sources is the **path difference Δr**. Drag P around and watch the three curves below: each wave's displacement at P, and their sum. At some points the two waves always rise and fall together and the combined amplitude reaches 2A; at others they always oppose each other, the sum stays 0 forever, and the point never moves — a **still point**. Why does the path difference decide? One extra wavelength delays the second wave by one whole period, so the two are back in step. Half a wavelength delays it by half a period, so one wave is at a crest when the other is at a trough.
 btnMax: Move P to a reinforcement point (Δr = 0)
 btnMin: Move P to a still point (Δr = λ/2)
 :::
@@ -91,7 +91,7 @@ stillPt: still point
 
 ::: html step2-1
 s2k: Step 2
-s2e: This step answers: the ripples look like a jumble — why call the pattern steady? Join all points with Δr exactly kλ (k = 0, 1, 2, …) and you get a family of hyperbolas — the **reinforcement lines** (green); join all points with Δr exactly (k+½)λ and you get a second family — the **still lines** (red, dashed). Turn on the envelope view: the animation keeps playing and these lines do not move at all, because whether a point is reinforced or cancelled is fixed by its path difference alone, not by time. Drag the λ slider: the smaller λ, the more densely the two families pack. Conditions: the two sources must share one frequency with a constant phase difference; with different frequencies the strong and weak spots drift over time and no steady pattern forms.
+s2e: This step answers: the ripples look like a jumble — why call the pattern steady? Join all points with Δr exactly kλ (k = 0, 1, 2, …) and you get a family of hyperbolas — the **reinforcement lines** (green); join all points with Δr exactly (k+½)λ and you get a second family — the **still lines** (red, dashed). Turn on the envelope view: the animation keeps playing and these lines do not move at all, because whether a point is reinforced or cancelled is fixed by its path difference alone, not by time. Drag the λ slider: the smaller λ, the more densely the two families pack. Conditions: the two sources must share one frequency with a constant phase difference.
 envLab: Envelope view: overlay reinforcement and still lines
 legMax: — Reinforcement Δr = kλ
 legMin: ┄ Still Δr = (k+½)λ
@@ -101,14 +101,35 @@ legMin: ┄ Still Δr = (k+½)λ
 s2ro: P: Δr = {dr} = {n}λ (λ = {lam}); combined amplitude = {amp}A.
 :::
 
+Try to break the pattern {#s2h2 .sub tag=h3 i18n=text}
+
+Bright places on this map swing the most, and dark places hardly move. The wavelength of S₁ is fixed at 2 units. Change how far apart the sources are, then let S₂ run slightly faster than S₁ and press Play. {#s2b .explain}
+
+::: html step2-2
+w7a: "Map of the swing size around the two sources"
+w7b: "Water height at P over 40 s"
+d7L: "Distance between the sources d"
+q7L: "Frequency of S₂ ÷ frequency of S₁"
+p7: "Play / pause"
+z7: "Back to t = 0"
+:::
+
+What to try: keep the ratio at 1 and pull the sources apart. More and more bright bands fan out, because the path difference can reach more multiples of λ. Then set the ratio to 1.1 and press Play. The bands now sweep across the water, and the motion at P swells and fades. With unequal frequencies the pattern exists only for a moment. {#s2bh .hint i18n=text}
+
+::: strings
+r7a: "d = {d} = {n}λ. Lines crossing between the sources: {l} of strongest swing, {s} still."
+r7s: "Same frequency: this map does not change with time. At P the swing stays at {b}A."
+r7b: "S₂ is {p}% faster, so it gains one full wave on S₁ every {t} s. That is how long one swell and fade takes at P. At t = {now} s the swing at P is {b}A."
+:::
+
 ## Keep the same point and time; change only relative phase {#step3 h2=s3t h2part=1}
 
 ::: html step3-1
 s3k: Step 3
-s3e: Phase marks progress through a cycle. The source phase difference φ is measured in radians (one turn is 2π). Editing φ pauses and keeps the current P and time t; all traces are immediately recalculated. Arrival phase also includes propagation: **δ=φ−2π(r₂−r₁)/λ**. Here d=r₂−r₁ is signed. The absolute path difference used for the earlier in-phase cases cannot replace it at general φ.
+s3e: Phase marks progress through a cycle. The source phase difference φ is measured in radians (one turn is 2π). Editing φ pauses and keeps the current P and time t; all traces are immediately recalculated. Arrival phase also includes propagation: **δ=φ−2π(r₂−r₁)/λ**. Here Δr = r₂ − r₁ keeps its sign: it is negative when P is nearer to S₂. In steps 1 and 2 the sign did not matter; with a phase difference φ it does.
 :::
 
-Traces are the previous two cycles of the CURRENT-parameter analytic prediction, not recorded measurements; edits redraw the whole prediction. Right-end dots show the same instant. The first two rows span ±A; the sum row spans ±2A. Do not compare screen heights across these different scales. Cycle amplitude is the largest excursion, so a zero sum now does not imply zero amplitude. {#phaseTrace .hint i18n=text}
+The curves show the last two cycles, calculated for the settings you have now; change a setting and they are redrawn from the start. Right-end dots show the same instant. The first two rows span ±A; the sum row spans ±2A. Do not compare screen heights across these different scales. Cycle amplitude is the largest excursion, so a zero sum now does not imply zero amplitude. {#phaseTrace .hint i18n=text}
 
 ::: html step3-2
 phaseSlider: Source phase φ/π (0–2; editing pauses)
@@ -134,7 +155,7 @@ phaseSource: OpenStax 16.5 · add waves at the same point ↗
 :::
 
 ::: strings
-s3ro: Directed path difference d={d} ({n}λ); source phase φ={phi}π rad, arrival phase δ≈{delta}π rad. Cycle amplitude B=2A|cos(δ/2)|≈{amp}A.
+s3ro: Signed path difference Δr={d} ({n}λ); source phase φ={phi}π rad, arrival phase δ≈{delta}π rad. Cycle amplitude B=2A|cos(δ/2)|≈{amp}A.
 :::
 
 ## Self-check: three questions, one ruler — the path difference {#step4 h2=s4t h2part=1}
