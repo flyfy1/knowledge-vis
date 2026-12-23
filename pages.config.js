@@ -931,8 +931,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "光的反射与折射：区别、定律和算例", en: "Reflection vs Refraction: Differences, Laws and Examples" },
     desc: { zh: "反射是光弹回原来的介质，折射是光进入另一种介质时改变方向。本页用对照表讲清两者的区别，再用斯涅尔定律算例题，并在光路图上验证。", en: "Reflection sends light back; refraction bends it as it enters another material. Compare the two in a table, then work through examples with Snell’s law." },
     tags: [{ zh: "反射定律", en: "Law of Reflection" }, { zh: "折射与斯涅尔定律", en: "Snell's Law" }, { zh: "全反射", en: "Total Internal Reflection" }],
-    category: "physics", subtopic: "optics", stage: "junior", status: "live", path: "physics/optics/reflection-refraction/", created: "2026-10-20",
-    editions: { "claude-code": "variants/claude-code/reflection-refraction/" }
+    category: "physics", subtopic: "optics", stage: "junior", status: "live", path: "physics/optics/reflection-refraction/", created: "2026-10-20"
   },
   {
     slug: "derivative",
@@ -955,8 +954,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "波的干涉：加强与抵消的条件、公式和算例", en: "Wave Interference: Constructive vs Destructive, with Examples" },
     desc: { zh: "波的干涉是几列波相遇时位移相加的结果。本页用一张表说清加强和抵消的条件，再用路程差算三道例题，并在动画里亲手验证。", en: "Wave interference is what happens when waves meet and add up. See when they reinforce or cancel, use the path difference rule, and work through three examples." },
     tags: [{ zh: "叠加原理", en: "Superposition" }, { zh: "路程差", en: "Path Difference" }, { zh: "干涉图样", en: "Interference Pattern" }],
-    category: "physics", subtopic: "waves", stage: "senior", status: "live", path: "physics/waves/interference/", created: "2026-10-20",
-    editions: { "claude-code": "variants/claude-code/interference/" }
+    category: "physics", subtopic: "waves", stage: "senior", status: "live", path: "physics/waves/interference/", created: "2026-10-20"
   },
   {
     slug: "exponents-logarithms",
@@ -1283,11 +1281,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "buffer-capacity",
-    title: { zh: "缓冲溶液 · 把 pH 稳住", en: "Buffer Capacity · Holding pH Steady" },
-    desc: { zh: "调节酸碱加入量、浓度与 pKa，观察共轭对如何吸收扰动，以及缓冲容量何时耗尽。", en: "Tune acid/base additions, concentration and pKa to see a conjugate pair absorb disturbance and reveal when capacity runs out." },
+    title: { zh: "缓冲溶液：原理、pH 计算公式和算例", en: "Buffer Solutions: How They Work, pH Formula and Examples" },
+    desc: { zh: "缓冲溶液怎样稳住 pH：弱酸和共轭碱如何接住外来的酸碱，亨德森–哈塞尔巴尔赫公式怎样算 pH，缓冲容量和有效范围，附血液和磷酸盐算例。", en: "How a buffer solution holds its pH: what absorbs added acid or base, the Henderson–Hasselbalch formula, buffer capacity and range, with worked examples." },
     tags: [{ zh: "缓冲溶液", en: "Buffer Solutions" }, { zh: "pH", en: "pH" }, { zh: "共轭酸碱对", en: "Conjugate Pairs" }],
-    category: "chemistry", subtopic: "solutions", stage: "senior", status: "live", path: "chemistry/solutions/buffer-capacity/", created: "2026-10-29",
-    editions: { "claude-code": "variants/claude-code/buffer-capacity/" }
+    category: "chemistry", subtopic: "solutions", stage: "senior", status: "live", path: "chemistry/solutions/buffer-capacity/", created: "2026-10-29"
   },
   {
     slug: "quantum-basics",
@@ -1635,8 +1632,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "元素周期律：原子半径、电离能、电负性的变化规律", en: "Periodic Trends: Atomic Radius, Ionization, Electronegativity" },
     desc: { zh: "元素周期律：同一周期从左到右，原子半径变小，电离能和电负性变大；同一族从上到下相反。附汇总表、原因、例外和排序算例。", en: "Periodic trends in one table: how atomic radius, ionization energy and electronegativity change across a period and down a group, why, and the exceptions." },
     tags: [{ zh: "化学", en: "Chemistry" }],
-    category: "chemistry", subtopic: "matter", stage: "senior", status: "live", path: "chemistry/matter/periodic-trends/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/periodic-trends/" }
+    category: "chemistry", subtopic: "matter", stage: "senior", status: "live", path: "chemistry/matter/periodic-trends/", created: "2026-10-30"
   },
   {
     slug: "ph-scale",
@@ -2142,8 +2138,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "泊松过程：定义、公式和算例", en: "Poisson Process: Definition, Formulas and Worked Examples" },
     desc: { zh: "泊松过程描述以稳定平均速率随机发生的事件。本页给出定义、公式表和三组算例，说明它和泊松分布、泊松抽样的区别，并可动手模拟。", en: "A Poisson process models events that arrive at random at a steady average rate. See the formulas, work through examples, and how Poisson sampling differs." },
     tags: [{ zh: "概率与统计", en: "Probability & Statistics" }],
-    category: "probability", subtopic: "stochastic", stage: "university", status: "live", path: "probability/stochastic/poisson-process/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/poisson-process/" }
+    category: "probability", subtopic: "stochastic", stage: "university", status: "live", path: "probability/stochastic/poisson-process/", created: "2026-10-30"
   },
   {
     slug: "prisoners-dilemma",

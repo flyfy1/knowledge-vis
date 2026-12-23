@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2100 linked page pairs · 1298 covered by an atlas edge · 14 with no concept on one side · **788 to do**.
+2103 linked page pairs · 1299 covered by an atlas edge · 14 with no concept on one side · **790 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -108,7 +108,7 @@ anchor; a link to the page top has no anchor).
 
 - `how-soy-sauce-gets-its-flavor#ch10` → `acid-base-equilibrium`
 
-## 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor → 缓冲溶液 · 把 pH 稳住 / Buffer Capacity · Holding pH Steady
+## 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor → 缓冲溶液：原理、pH 计算公式和算例 / Buffer Solutions: How They Work, pH Formula and Examples
 
 - `how-soy-sauce-gets-its-flavor#ch10` → `buffer-capacity`
 
@@ -589,7 +589,7 @@ anchor; a link to the page top has no anchor).
 
 - `logistic-growth#step5` → `chemical-equilibrium#step2`
 
-## 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance → 缓冲溶液 · 把 pH 稳住 / Buffer Capacity · Holding pH Steady
+## 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance → 缓冲溶液：原理、pH 计算公式和算例 / Buffer Solutions: How They Work, pH Formula and Examples
 
 - `chemical-equilibrium#step7` → `buffer-capacity#step0`
 
@@ -635,7 +635,7 @@ anchor; a link to the page top has no anchor).
 
 - `linear-transform#step0` → `how-perspective-works#ch4`: matrix-transform → ?
 
-## 缓冲溶液 · 把 pH 稳住 / Buffer Capacity · Holding pH Steady → 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance
+## 缓冲溶液：原理、pH 计算公式和算例 / Buffer Solutions: How They Work, pH Formula and Examples → 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance
 
 - `buffer-capacity#step4` → `chemical-equilibrium#step2`
 
@@ -800,7 +800,7 @@ anchor; a link to the page top has no anchor).
 
 - `patterns-sequences#step5` → `equation-scale#step3`
 
-## pH 标度 / The pH Scale → 缓冲溶液 · 把 pH 稳住 / Buffer Capacity · Holding pH Steady
+## pH 标度 / The pH Scale → 缓冲溶液：原理、pH 计算公式和算例 / Buffer Solutions: How They Work, pH Formula and Examples
 
 - `ph-scale#step5` → `buffer-capacity#step2`
 
@@ -3177,6 +3177,16 @@ anchor; a link to the page top has no anchor).
 ## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick
 
 - `how-habits-form#ch3` → `why-we-forget`: habit-formation-time → ?
+
+## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 管教：什么真的管用 / Discipline: What Actually Works
+
+- `how-habits-form#ch4` → `discipline-that-works#ch4`: reinforcement-schedules-variable-reward → partial-reinforcement-extinction-burst
+- `how-habits-form#ch8` → `discipline-that-works`
+- `how-habits-form#ch8` → `discipline-that-works#ch4`: ? → partial-reinforcement-extinction-burst
+
+## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do
+
+- `how-habits-form#ch8` → `why-children-melt-down#ch7`: ? → emotion-coaching-evidence
 
 ## 大脑是怎么分工的 / Parts of the Brain and What They Do → 眼睛与眼镜 · 为什么近视要戴凹透镜 / The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens
 

@@ -151,11 +151,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "reflection-refraction",
-  "original": "reflection-refraction",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "derivative",
   "original": "derivative",
   "model": "claude-opus-5-5"
@@ -163,11 +158,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "lens",
   "original": "lens",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "interference",
-  "original": "interference",
   "model": "claude-opus-5-5"
  },
  {
@@ -348,11 +338,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "thermodynamics",
   "original": "thermodynamics",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "buffer-capacity",
-  "original": "buffer-capacity",
   "model": "claude-opus-5-5"
  },
  {
@@ -553,11 +538,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "patterns-sequences",
   "original": "patterns-sequences",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "periodic-trends",
-  "original": "periodic-trends",
   "model": "claude-opus-5-5"
  },
  {
@@ -848,11 +828,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "ohms-law",
   "original": "ohms-law",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "poisson-process",
-  "original": "poisson-process",
   "model": "claude-opus-5-5"
  },
  {
