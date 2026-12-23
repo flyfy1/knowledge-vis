@@ -40,7 +40,7 @@ A magnetic field pushes a moving charge with the force **F = qvB·sinθ**, where
 
 Turn the velocity and watch the force {#x0h3 .sub tag=h3 i18n=text}
 
-A **magnetic field** is described by its strength B (in tesla, T). In every diagram on this page B points straight through the screen: × means into the screen, · means out of it ([[magnets#step2|Magnets: iron filings make the field visible]]). The push of a magnetic field on a moving charge is the **Lorentz force**, F = q v × B. When the velocity v is perpendicular to B its size is F = qvB, where q is the charge. For the direction, use the **right-hand rule**: point your fingers along v, curl them toward B, and your thumb gives F for a positive charge; for a negative charge the force is reversed. Teaching units here: |q| = 1, v = 1, B = 1, so F = 1. {#s0e .explain}
+A **magnetic field** is described by its strength B (in tesla, T). In every diagram on this page B points straight through the screen: × means into the screen, · means out of it ([[magnets#step2|Magnets: iron filings make the field visible]]). The push of a magnetic field on a moving charge is the **Lorentz force**. When the velocity v is perpendicular to B its size is F = qvB, where q is the charge. For the direction, use the **right-hand rule**: point your fingers along v, curl them toward B, and your thumb gives F for a positive charge; for a negative charge the force is reversed. Teaching units here: v = 1, while |q| and B can be changed; the longer the force arrow, the larger the force. {#s0e .explain}
 
 ::: html step0-2
 s0t: "A charge moves through a magnetic field. Which way does the field push it?"
@@ -48,18 +48,21 @@ lgV: "velocity v"
 lgF: "Lorentz force F"
 lgB: "field B (× into the screen, · out)"
 ang0: "Velocity direction (degrees, counter-clockwise from right)"
+qs0: "Charge size |q|"
+lblB0: "Field B"
 qPos: "Positive charge +q"
 qNeg: "Negative charge −q"
 bIn: "B into the screen ×"
 bOut: "B out of the screen ·"
 :::
 
-What to try: first drag only the velocity direction. The orange force arrow turns with it and stays at a right angle to the cyan velocity arrow. Then switch only to “Negative charge”: the force flips. Switch back to positive and flip B instead: the force flips again. Flip both the charge and B and the force points the original way. {#s0hint .hint i18n=text}
+What to try: first drag only the velocity direction. The orange force arrow turns with it and stays at a right angle to the cyan velocity arrow. Then switch only to “Negative charge”: the force flips. Switch back to positive and flip B instead: the force flips again. Flip both the charge and B and the force points the original way. Last, change the sizes: double the charge or the field and the force doubles; with charge 0, a neutral particle, there is no force. {#s0hint .hint i18n=text}
 
 ::: strings
 cw: "clockwise"
 ccw: "counter-clockwise"
-s0readout: "v points at {va}°, F at {fa}°: F is v turned 90° {dir}, and the angle between them is {ang}° (F·v = {dot}). Size F = |q|vB = {F}."
+s0readout: "v points at {va}°, F at {fa}°: F is v turned 90° {dir}, and the angle between them is {ang}°. Size F = |q|vB = {q} × 1 × {B} = {F}."
+s0zero: "|q| = 0: the particle carries no charge, F = |q|vB = 0 × 1 × {B} = 0, so the field does not push it."
 :::
 
 ## Why does the magnetic force do no work? {#step6 h2=h6t pre=1}
@@ -74,7 +77,7 @@ k6: "No work"
 
 Because it is always perpendicular to the velocity. It has no part along the motion, so it can change the direction of travel but not the speed. {#x6p1 .explain}
 
-A force raises an object’s kinetic energy by doing **work**: in a short time Δt the work is F·v·cosθ·Δt, where θ is the angle between force and velocity. The Lorentz force is always at 90° to the velocity, and cos 90° = 0, so it does no work at all. Kinetic energy ½mv² stays fixed, and so does the speed; only the direction changes. For contrast, switch to an **electric force** qE of fixed direction ([[electric-fields#step4|Electric fields: release a charge and the field accelerates it]]). It does not turn with the velocity, its angle to the velocity is below 90°, it keeps doing positive work, and the particle goes faster and faster. Both runs start at the same point with the same velocity (to the right, speed 1). Teaching units: m = 1, q = +1, B = 1 (into the screen), E = 0.2 (upward). The work is a numerical integral of F·v over time, not a formula. {#s1e .explain}
+A force raises an object’s kinetic energy by doing **work**: in a short time Δt the work is F v cos φ Δt, where φ is the angle between force and velocity. The Lorentz force is always at 90° to the velocity, and cos 90° = 0, so it does no work at all. Kinetic energy ½mv² stays fixed, and so does the speed; only the direction changes. For contrast, switch to an **electric force** qE of fixed direction ([[electric-fields#step4|Electric fields: release a charge and the field accelerates it]]). It does not turn with the velocity, its angle to the velocity is below 90°, it keeps doing positive work, and the particle goes faster and faster. Both runs start at the same point with the same velocity (to the right, speed 1). Teaching units: m = 1, q = +1, B = 1 (into the screen), E = 0.2 (upward). The work is a numerical integral of F·v over time, not a formula. {#s1e .explain}
 
 ::: html step6-2
 s1t: "The Lorentz force never lets go. Does the particle keep speeding up?"
@@ -118,7 +121,7 @@ x1t2r3a: "Deuteron"
 x1t2r4a: "Alpha particle"
 :::
 
-Every particle here enters a 0.50 T field at right angles at 1.0 × 10⁶ m/s. What sets the radius and the period is the ratio of mass to charge, m/q: a deuteron and an alpha particle have almost the same ratio, so their circles are nearly equal. The electron is negative and circles the other way. {#x1p3 .explain}
+Every particle here enters a 0.50 T field at right angles at 1.0 × 10⁶ m/s. What sets the radius and the period is the ratio of mass to charge, m/q: a deuteron and an alpha particle have almost the same ratio, so their circles are nearly equal. The electron is negative and circles the other way. The period T is the time for one lap; the <a href="#step2">next section</a> explains it. {#x1p3 .explain}
 
 With constant speed and a force always perpendicular to the velocity, the particle is in **uniform circular motion**, which needs a force of size mv²/r pointing at the centre (the **centripetal force**; [[projectile-circular#step3|Projectiles and circular motion: how large the centripetal acceleration is]]). Here the Lorentz force qvB supplies it. Set the two equal: qvB = mv²/r, so **r = mv/(qB)**. Faster means a bigger circle, because the force needed to turn grows as v² while the Lorentz force only grows as v; a stronger B or a larger charge means a smaller circle; more mass means harder to turn. The page does not draw the formula’s circle. It pushes the particle around a full lap by numerical integration (RK4, step 0.002), takes the largest distance from the start point (a diameter) and halves it: that is the **measured radius**, compared with the formula. Teaching units, q = +1, B into the screen. {#s2e .explain}
 
@@ -197,7 +200,7 @@ v6: "Speed v"
 E6: "Electric field E"
 :::
 
-Set v to the E/B in the readout and the path becomes straight. Go above and below it to see which way the particle bends, then change E and watch the passing speed move. In the figure q = 1, m = 1, B = 1 (into the screen) and the electric field points down. {#x4p3 .explain}
+Set v to the E/B in the readout and the path becomes straight. Go above and below it to see which way the particle bends, then change E and watch the passing speed move. Off balance, the particle circles and drifts at the same time, along a curve called a cycloid. In the figure q = 1, m = 1, B = 1 (into the screen) and the electric field points down. {#x4p3 .explain}
 
 ::: strings
 selOk: "the forces balance and it goes straight"
@@ -296,6 +299,10 @@ It follows a helix: the part of the velocity across the field makes it circle, a
 How does the magnetic force differ from the electric force? {#x8h7 .sub tag=h3 i18n=text}
 
 The electric force qE also acts on a charge at rest, points along the field and can speed a particle up. The magnetic force acts only on moving charges, points across the velocity and leaves the speed alone. Many books use “Lorentz force” for the sum of the two, q(E + v × B). See [[electric-fields#step4|electric fields]]. {#x8p8 .explain}
+
+A proton and an alpha particle enter the same field at the same speed. Whose circle is larger? {#x8h9 .sub tag=h3 i18n=text}
+
+The alpha particle’s, about twice as large. The radius is r = mv/(qB), so with the same v and B only the ratio m/q matters: an alpha particle has about 4 times the mass and 2 times the charge of a proton, and 4 ÷ 2 = 2. The size of a track therefore measures m/q, not mass or charge alone. {#x8p10 .explain}
 
 ## Summary, formulas and a self-check {#step5 h2=h5t pre=1}
 

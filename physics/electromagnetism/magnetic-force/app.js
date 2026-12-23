@@ -106,22 +106,23 @@ function draw0() {
   const a = num('ang0'); $('ang0v').textContent = a + '°';
   $('qPos0').setAttribute('aria-pressed', String(s0.q > 0)); $('qNeg0').setAttribute('aria-pressed', String(s0.q < 0));
   $('bIn0').setAttribute('aria-pressed', String(s0.into)); $('bOut0').setAttribute('aria-pressed', String(!s0.into));
-  const vx = Math.cos(a * Math.PI / 180), vy = Math.sin(a * Math.PI / 180), Bz = s0.into ? -1 : 1, F = M.lorentz(s0.q, vx, vy, Bz);
+  const size = num('qs0'), B = num('B0'), Fs = size * B; $('qs0v').textContent = String(size); $('B0v').textContent = B.toFixed(1);
+  const vx = Math.cos(a * Math.PI / 180), vy = Math.sin(a * Math.PI / 180), Bz = s0.into ? -1 : 1, F = M.lorentz(s0.q, vx, vy, Bz); // direction only; the size is Fs
   const { ctx, W, H } = fitCanvas($('c0'));
   title(ctx, t('c0a'), 8, 16, W - 16);
   fieldMarks(ctx, 8, 26, W - 8, H - 6, s0.into);
   const cx = W / 2, cy = (26 + H) / 2, L = Math.min(110, W / 2 - 40, (H - 26) / 2 - 34);
   // right-angle mark between v and F
-  const ux = vx, uy = -vy, fx = F.fx, fy = -F.fy, k = 16;
-  ctx.save(); ctx.strokeStyle = C.text; ctx.globalAlpha = 0.6; ctx.lineWidth = 1.2; ctx.beginPath();
-  ctx.moveTo(cx + ux * k, cy + uy * k); ctx.lineTo(cx + ux * k + fx * k, cy + uy * k + fy * k); ctx.lineTo(cx + fx * k, cy + fy * k); ctx.stroke(); ctx.restore();
-  arrow(ctx, cx, cy, cx + ux * L, cy + uy * L, C.cyan); arrow(ctx, cx, cy, cx + fx * L, cy + fy * L, C.orange);
+  const ux = vx, uy = -vy, fx = F.fx, fy = -F.fy, k = Math.min(12, L * Fs / 3 - 6), LF = L * Fs / 3; // the F arrow grows with F: full length at F = 3
+  if (Fs) { ctx.save(); ctx.strokeStyle = C.text; ctx.globalAlpha = 0.6; ctx.lineWidth = 1.2; ctx.beginPath();
+  ctx.moveTo(cx + ux * k, cy + uy * k); ctx.lineTo(cx + ux * k + fx * k, cy + uy * k + fy * k); ctx.lineTo(cx + fx * k, cy + fy * k); ctx.stroke(); ctx.restore(); }
+  arrow(ctx, cx, cy, cx + ux * L, cy + uy * L, C.cyan); if (Fs) arrow(ctx, cx, cy, cx + fx * (LF + 13), cy + fy * (LF + 13), C.orange);
   ctx.save(); ctx.font = '600 15px system-ui,sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-  ctx.fillStyle = C.cyan; ctx.fillText('v', cx + ux * (L + 16), cy + uy * (L + 16)); ctx.fillStyle = C.orange; ctx.fillText('F', cx + fx * (L + 16), cy + fy * (L + 16)); ctx.restore();
-  dot(ctx, cx, cy, 13, s0.q > 0 ? '#d9534f' : '#3f7fd9', C.text);
-  ctx.save(); ctx.strokeStyle = '#fff'; ctx.lineWidth = 2.4; ctx.beginPath(); ctx.moveTo(cx - 6, cy); ctx.lineTo(cx + 6, cy); if (s0.q > 0) { ctx.moveTo(cx, cy - 6); ctx.lineTo(cx, cy + 6); } ctx.stroke(); ctx.restore();
+  ctx.fillStyle = C.cyan; ctx.fillText('v', cx + ux * (L + 16), cy + uy * (L + 16)); if (Fs) { ctx.fillStyle = C.orange; ctx.fillText('F', cx + fx * (LF + 29), cy + fy * (LF + 29)); } ctx.restore();
+  dot(ctx, cx, cy, 13, !size ? '#6b7787' : s0.q > 0 ? '#d9534f' : '#3f7fd9', C.text);
+  if (size) { ctx.save(); ctx.strokeStyle = '#fff'; ctx.lineWidth = 2.4; ctx.beginPath(); ctx.moveTo(cx - 6, cy); ctx.lineTo(cx + 6, cy); if (s0.q > 0) { ctx.moveTo(cx, cy - 6); ctx.lineTo(cx, cy + 6); } ctx.stroke(); ctx.restore(); }
   const turnDeg = M.turn(vx, vy, F.fx, F.fy);
-  $('r0').textContent = t('s0readout', { va: a, fa: Math.round(M.angleDeg(F.fx, F.fy)) % 360, dir: t(turnDeg > 0 ? 'ccw' : 'cw'), ang: Math.round(Math.abs(turnDeg)), dot: (F.fx * vx + F.fy * vy).toFixed(3), F: fmt(Math.hypot(F.fx, F.fy)) });
+  $('r0').textContent = !size ? t('s0zero', { B: fmt(B) }) : t('s0readout', { va: a, fa: Math.round(M.angleDeg(F.fx, F.fy)) % 360, dir: t(turnDeg > 0 ? 'ccw' : 'cw'), ang: Math.round(Math.abs(turnDeg)), q: size, B: fmt(B), F: fmt(Fs) });
 }
 
 /* ---------- step 1: no work ---------- */
@@ -320,6 +321,7 @@ function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); draw5(); draw6
 
 function setup() {
   $('ang0').addEventListener('input', draw0);
+  for (const id of ['qs0', 'B0']) $(id).addEventListener('input', draw0);
   $('qPos0').addEventListener('click', () => { s0.q = 1; draw0(); }); $('qNeg0').addEventListener('click', () => { s0.q = -1; draw0(); });
   $('bIn0').addEventListener('click', () => { s0.into = true; draw0(); }); $('bOut0').addEventListener('click', () => { s0.into = false; draw0(); });
 
