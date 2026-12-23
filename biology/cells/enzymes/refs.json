@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "enzymes",
- "refs": [],
+ "refs": [
+  {
+   "from": "s0x",
+   "to": "activation-energy",
+   "anchor": "step3"
+  }
+ ],
  "backlinks": [
   {
    "from": "body-in-balance",

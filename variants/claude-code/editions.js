@@ -471,11 +471,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "enzymes",
-  "original": "enzymes",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "equation-balancing",
   "original": "equation-balancing",
   "model": "claude-opus-5-5"

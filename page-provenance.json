@@ -2422,18 +2422,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/energy-pyramid/index.html"
     },
-    "cc-enzymes": {
-      "developer": "Claude Code",
-      "edition": "claude-code-enzymes-20261109",
-      "kind": "original",
-      "sourceRevision": "aa68be23df92debf40ad034a66b1d2e7b827d3ea",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《酶 · 生物体内的催化剂》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Enzymes · Catalysts of the Living World"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/enzymes/index.html"
-    },
     "cc-cell-structure": {
       "developer": "Claude Code",
       "edition": "claude-code-cell-structure-20261109",
