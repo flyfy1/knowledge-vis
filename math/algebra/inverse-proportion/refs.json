@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "inverse-proportion",
- "refs": [],
+ "refs": [
+  {
+   "from": "fa3",
+   "to": "ohms-law",
+   "anchor": "step0"
+  }
+ ],
  "backlinks": [],
  "related": [],
  "bindings": []

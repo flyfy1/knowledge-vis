@@ -17,3 +17,8 @@
 只画 k>0、x>0 的一支；现实情景是总量固定的理想化；图的范围固定（x≤10 或 120）。
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：共用的 `text()` 加了标注避让和限界（同一次绘制中重叠的标注错开一行，文字不伸出画布），见 specs/reviews/canvas-text-survey-20261109.md。修后 `tests/canvas-text-overlap.cjs --sweep` 通过。
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Search Console, 2026-12-10 to 12-22: 125 impressions over 47 "proportion" queries, average position 19.8.
+The title, description and first heading now say "inversely proportional" with the symbol and formula; step 0 has a definition and a table against direct proportion; step 6 has two examples and three questions.
