@@ -3370,7 +3370,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-the-os-talks-to-hardware-20261115",
       "kind": "original",
-      "sourceRevision": "9a470caf2cbab9074d88816d56817f5a915d3eda",
+      "sourceRevision": "22bc959ae5037d9bdefae965403126588ed3911f",
       "scope": {
         "zh": "整篇长文从零编写：特权级、系统调用与它的代价、设备寄存器（MMIO 与端口 I/O）、中断走过的路、中断与轮询和 NAPI、DMA 与描述符环、IOMMU、驱动怎么认出设备、一次 read() 穿过的每一层、epoll 与 io_uring、绕开内核、操作系统与硬件的前沿",
         "en": "Whole essay written from scratch: privilege levels, system calls and their cost, device registers (MMIO and port I/O), the path of an interrupt, interrupts, polling and NAPI, DMA and descriptor rings, the IOMMU, how drivers find devices, every layer of one read(), epoll and io_uring, kernel bypass, the OS-and-hardware frontier"
@@ -3378,7 +3378,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-15 by a separate Claude Code session (same model), see the page BRIEF.md and specs/reviews/how-the-os-talks-to-hardware-review-20261115.md; cross-model review pending",
       "path": "computing/systems/how-the-os-talks-to-hardware/index.html",
       "originalSourceRevision": "20a942e2f71f7b831c9f3843c8362a004b8558a3",
-      "previousSourceRevision": "c3cef443bee88cb580a52b84e8efa8466f3d1f20"
+      "previousSourceRevision": "9a470caf2cbab9074d88816d56817f5a915d3eda"
     },
     "how-pixels-reach-a-screen": {
       "developer": "Claude Code",
@@ -4360,8 +4360,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-colour-is-20261202",
       "kind": "original",
-      "sourceRevision": "73a5e1219b22ecde35940f49e4d17e308bd56bbf",
-      "previousSourceRevision": "945519da39c4087c6a99fb88d770bcf12386133c",
+      "sourceRevision": "2ef999fa28366108b8abbf202d73ef62375f3d78",
+      "previousSourceRevision": "73a5e1219b22ecde35940f49e4d17e308bd56bbf",
       "scope": {
         "zh": "整篇长文从零编写：三种视锥，三个数；把所有颜色画在一张图上；光相加，颜料相减；屏幕、打印机各能显示多少；亮度不是线性的；同一条裙子，两种颜色：大脑在猜光源；颜料和结构色从哪来；前沿在哪（2026 年 12 月）：广色域、色觉缺陷矫正、量子点",
         "en": "Whole essay written from scratch: Three cones, three numbers; Plotting every colour on one chart; Adding light, subtracting paint; Screens and printers: how much they can show; Brightness is not linear; The same dress, two colours: the brain is guessing the light; Where pigment and structural colour come from; Where the frontier is (December 2026): wide gamuts, correcting colour blindness, quantum dots"
