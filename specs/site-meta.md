@@ -137,6 +137,10 @@ Now, in the publication package (`scripts/build-lang-pages.cjs`, after `inject-g
   symlink into the root tree, so relative URLs (`app.js`, `../../../site-nav.js`, links between lessons) work and
   stay inside `/en/`. `rsync -a` keeps the symlinks and `http.server` follows them. The Pages artifact would
   dereference them: count that in the size budget when Pages is switched on.
+- **Redirect pages keep a real directory under `/en/`** (2026-12-23): a page with `http-equiv="refresh"` is not
+  generated in two languages, but its directory is created and holds a symlink to the file. The deploy `rsync` has no
+  `--delete`, so an address that used to be a real `/en/` page is a real directory on the server, which a symlink
+  could not replace. The relative target makes the one file lead to `/en/<target>` there.
 - **A page that cannot be done stays as it was**: one URL, both languages at runtime, no `hreflang`, no
   `data-lang-url`, reachable under `/en/` only as a symlink to the same file. Reasons: no dictionary found; no
   `data-i18n` elements; its scripts never read `knowledge-lang`; more than 2% of its elements lack text in one

@@ -27,3 +27,9 @@ Ideal gas, reversible, infinitely slow cycle; nR = 1 J/K for readable numbers (m
 ## 2026-12-23 independent review of the 2026-12-22 text (Claude Code, claude-opus-5-6; a different session from the writer)
 - Examples recomputed with app.js: 458.1 / 274.9 / 183.3 J, 40 %, 65.3 %, 41.2 / 42.0 %, 0.916 J/K: all correct.
 - Fixed: the tagline and description called it "the most efficient cycle" without "between two given temperatures" (other reversible cycles tie it); the entropy links opened the information-entropy lesson and now open which-way-reactions-go#ch1; English said both adiabats "stretch" the volume; the 900 K car-engine preset now says it is a rough figure (burning gas is briefly well above 2000 K); the step 4 axis label no longer sits under the line.
+
+## 2026-12-23 Claude edition merged and retired (Claude Code, claude-opus-5-6; self-check only)
+- Owner decision of 2026-12-23: this page is the main edition; `variants/claude-code/carnot-cycle/` is now a redirect here (specs/claude-code-editions.md).
+- Borrowed, both in step 6 after the entropy example: the T–S rectangle drawn from absolute zero (efficiency as the share of the rectangle above T_c; T_c slider down to near 0 K) and a test of a claimed efficiency by its entropy balance. Also: one mole of gas gives Q_h ≈ 3809 J and W ≈ 1524 J, still 40%; a heat pump's COP is always the refrigerator's plus 1.
+- Not borrowed: the strip-count slider for the area under a curve and the running net-work curve (steps 0 and 2 already show both). No disagreement on facts between the editions.
+- `tests/core.cjs` checks the entropy ledger: 0 at the Carnot limit, negative above it.

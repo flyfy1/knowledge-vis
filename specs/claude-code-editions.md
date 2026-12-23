@@ -5,6 +5,8 @@
 
 ## 进度
 
+**2026-12-23 起部分平行版退役并回原版，见文末「2026-12-23：退役」；下文 2026-11 的数字是当时的记录。**
+
 截至 2026-11-10 已完成全部 201 / 201 页，交接与评审建议见 [claude-code-editions-handover](claude-code-editions-handover.md)。
 
 ## 模型选择（2026-11-09）
@@ -392,3 +394,27 @@ Yangyu 2026-11-19：「请你做一个配置，让 Claude Code 开发的版本�
 | `earth/climate/water-cycle/` | 1 | 0 | 0 |
 | `signal/transforms/wavelets/` | 1 | 0 | 0 |
 | `signal/transforms/z-transform/` | 1 | 5 | 0 |
+
+## 2026-12-23：退役（并回原版）
+
+Yangyu 2026-12-23 决定（大意）：以最近两天修订过的原版为主版本，把早先的 Claude 版并进去；没有值得借的就直接用新原版；旧的 Claude 版下线。
+范围只有下面 8 课，其余平行版不动，仍按「默认版本」一节的开关走。
+
+一课退役时一起做：
+
+1. 通读两版，挑原版缺而且讲得更清楚的部分并进原版的 `content.zh.md` / `content.en.md`；借了什么、没借什么写进该页 `BRIEF.md`。
+2. `variants/claude-code/<slug>/` 只留一个 `index.html` 跳转页（meta refresh + `location.replace`，相对地址 `../../../<原版 path>`），
+   旧文件从仓库删掉，内容在 git 历史里。
+   - 服务器是 Pi 上的 `python3 -m http.server`，发不了 301（见 [site-meta](site-meta.md)），所以用仓库已有的跳转页写法。
+   - 一个文件管两种语言：目标是相对地址，`/en/variants/claude-code/<slug>/` 下的同一文件跳到 `/en/<原版 path>`。
+   - 保留查询串，丢掉 `#stepN`：两版的步骤编号对不上，带过去会停在错的步骤。
+   - 目录必须留着：线上 `rsync` 不带 `--delete`，`build-lang-pages.cjs` 因此在 `/en/` 下给跳转页留真目录（见 site-meta）。
+3. 删掉原版的「对照 Claude Code 版 →」、`page.json` 的 `defaultEdition`（没有第二版可选，不需要钉住）、`page-provenance.json` 的 `cc-<slug>`、
+   `variants/claude-code/editions.js` 的那一行（同时换 `index.html` 里它的 `?v=`）。
+4. 重新生成注册表、site-nav、页面、搜索索引、首页、pagefind。`scripts/lib/editions.cjs` 的 `detect()` 不把跳转页算作一个版本，
+   所以各处默认链接自动回到原版。
+5. `tests/default-edition.cjs` 的退役名单加上这一课：检查目录里只剩跳转页、目标正确、没有钉住、原版不再链接它、汇总页与实际存在的版本一致。
+
+| 课 | 并进原版的内容 |
+| --- | --- |
+| carnot-cycle | 从绝对零度画起的 T–S 图、「给一个声称的效率算熵账」两个交互；1 mol 的数值；热泵 COP 总比制冷 COP 大 1 |

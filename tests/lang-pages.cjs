@@ -44,6 +44,7 @@ try {
   write('bio/blood/app.js', '// app');
   write('bio/blood/figures/a.svg', '<svg/>');
   // Alternate edition of the same lesson: English static text, canonical is the original.
+  write('variants/alt/gone/index.html', '<html><head><meta http-equiv="refresh" content="0; url=../../../bio/blood/"></head></html>');
   write('variants/alt/blood/i18n.js', read('bio/blood/i18n.js'));
   write('variants/alt/blood/index.html', lesson.replace('lang="zh-CN"', 'lang="en"').replace('<title>血液循环 · 双环路线', '<title>Blood Circulation · Two Loops')
     .replace('aria-label="步骤导航"', 'aria-label="Step navigation"').replace('>血液循环</h1>', '>Blood Circulation</h1>').replace(zhText + '<strong>两个环</strong>', enText + '<strong>two loops</strong>'));
@@ -110,6 +111,8 @@ try {
   assert.equal(read('en/bio/blood/app.js'), '// app');
   assert.ok(isLink('en/bio/draft') && isLink('en/bio/plain') && isLink('en/leetcode/index.html'), 'pages without an English URL are reachable under /en/ as the same file');
   assert.equal(read('bio/draft/index.html'), draft);
+  // A page that became a redirect: a real directory under /en/ (rsync cannot turn the old one into a symlink) with the same file.
+  assert.ok(!isLink('en/variants/alt/gone') && isLink('en/variants/alt/gone/index.html') && read('en/variants/alt/gone/index.html') === read('variants/alt/gone/index.html'));
 
   // Later steps on both trees.
   seo.inject(root, {dates: {'bio/blood/app.js': '2026-12-01T10:00:00+08:00'}});

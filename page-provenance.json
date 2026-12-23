@@ -1706,18 +1706,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/series-parallel/index.html"
     },
-    "cc-carnot-cycle": {
-      "developer": "Claude Code",
-      "edition": "claude-code-carnot-cycle-20261109",
-      "kind": "original",
-      "sourceRevision": "514a978a151ca33868743dcf301c7c006ea5b677",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《卡诺循环 · 热机的效率上限》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson The Carnot Cycle · The Ceiling on Heat-Engine Efficiency"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/carnot-cycle/index.html"
-    },
     "cc-sound-vibration": {
       "developer": "Claude Code",
       "edition": "claude-code-sound-vibration-20261109",

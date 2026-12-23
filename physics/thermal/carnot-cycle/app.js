@@ -69,8 +69,10 @@ function loopPoint(s, Th, Tc, r) { const st = states(Th, Tc, r), k = Math.floor(
   else if (k === 2) { T = Tc; V = st[2][0] * Math.pow(st[3][0] / st[2][0], f); } else { T = Tc + (Th - Tc) * f; V = st[3][0] * Math.pow(Tc / T, EXPN); }
   return { V, T, P: Pof(V, T), k }; }
 function loopWork(Th, Tc, r) { let W = 0, prev = loopPoint(0, Th, Tc, r); const N = 4000; for (let i = 1; i <= N; i++) { const q = loopPoint(i * 4 / N, Th, Tc, r); W += 0.5 * (prev.P + q.P) * (q.V - prev.V); prev = q; } return W; } // closed integral of P dV, trapezoid
+/* entropy ledger of any engine between Th and Tc that takes in Qh and claims efficiency eta (J/K) */
+function entropyLedger(Th, Tc, eta, Qh) { const W = eta * Qh, Qc = Qh - W, hot = -Qh / Th, cold = Qc / Tc; return { W, Qc, hot, cold, total: hot + cold }; }
 const f0 = v => String(Math.round(v)), f1 = v => (Math.round(v * 10) / 10).toFixed(1), f2 = v => (Math.round(v * 100) / 100).toFixed(2);
-const S = { T0: 400, V20: 3, Tc1: 300, Th2: 500, Tc2: 300, r2: 2.5, s2: 0, Th3: 500, Tc3: 300, Th4: 500, Tc4: 300, Th5: 300, Tc5: 270 };
+const S = { T0: 400, V20: 3, Tc1: 300, Th2: 500, Tc2: 300, r2: 2.5, s2: 0, Th3: 500, Tc3: 300, Th4: 500, Tc4: 300, Th5: 300, Tc5: 270, Th6: 500, Tc6: 300, claim: 0.5 };
 const PCOL = [COL.red, COL.orange, COL.cyan, COL.violet];
 const play2 = ticker(dt => { S.s2 = (S.s2 + dt * 0.5) % 4; render2(); });
 function frame(ctx, w, h, vmax, pmax) { const L = { x: 40, y: 14, w: w - 54, h: h - 46 }; axes(ctx, L); const X = v => L.x + v / vmax * L.w, Y = p => L.y + L.h - p / pmax * L.h; text(ctx, 'V', L.x + L.w, L.y + L.h + 28, { align: 'right', size: 11 }); text(ctx, 'P', L.x + 4, L.y + 10, { size: 11 }); [0, 0.5, 1].forEach(q => { text(ctx, f0(vmax * q), X(vmax * q), L.y + L.h + 14, { align: 'center', size: 10 }); }); return { L, X, Y }; }
@@ -122,6 +124,24 @@ function render5() {
   const c = cop(Th, Tc), Wn = workToCool(1000, Th, Tc);
   $('ro5').textContent = t('s5ro', { Th: Th, Tc: Tc, cop: f2(c), w: f0(Wn), qh: f0(1000 + Wn) });
 }
+function render6() {
+  const { ctx, w, h } = setup($('cv6')), Th = S.Th6, Tc = S.Tc6, r = 2.5, L = { x: 48, y: 22, w: w - 66, h: h - 50 }, Y = T => L.y + L.h - T / 900 * L.h, x0 = L.x + L.w * 0.12, bw = L.w * 0.76;
+  axes(ctx, L); [0, 300, 600, 900].forEach(T => text(ctx, f0(T), L.x - 6, Y(T) + 4, { align: 'right', size: 10 })); text(ctx, 'T (K)', L.x + 6, 14, { size: 11 }); text(ctx, t('axS'), L.x + L.w, L.y + L.h + 18, { align: 'right', size: 11 });
+  ctx.fillStyle = 'rgba(103,215,249,.28)'; ctx.fillRect(x0, Y(Tc), bw, Y(0) - Y(Tc)); ctx.fillStyle = 'rgba(116,223,170,.42)'; ctx.fillRect(x0, Y(Th), bw, Y(Tc) - Y(Th));
+  arrow(ctx, x0, Y(Th), x0 + bw, Y(Th), COL.red, 3); arrow(ctx, x0 + bw, Y(Th), x0 + bw, Y(Tc), COL.orange, 2); arrow(ctx, x0 + bw, Y(Tc), x0, Y(Tc), COL.cyan, 3); arrow(ctx, x0, Y(Tc), x0, Y(Th), COL.violet, 2);
+  const mid = x0 + bw / 2, tag = (s, a, b) => { if (Y(b) - Y(a) >= 18) text(ctx, s, mid, (Y(a) + Y(b)) / 2 + 4, { align: 'center', size: 12, color: COL.ink, bold: true, mw: bw - 16 }); };
+  tag(t('lblW', { v: f0(netWork(Th, Tc, r)) }), Th, Tc); tag(t('lblQc', { v: f0(heatCold(Tc, r)) }), Tc, 0);
+  $('ro6').textContent = t('s6ro', { Th, Tc, ds: Math.log(r).toFixed(3), qh: f0(heatHot(Th, r)), w: f0(netWork(Th, Tc, r)), qc: f0(heatCold(Tc, r)), eta: f1(efficiency(Th, Tc) * 100) });
+}
+function render7() {
+  const { ctx, w, h } = setup($('cv7')), Th = S.Th6, Tc = S.Tc6, q = entropyLedger(Th, Tc, S.claim, 1000), m = Math.max(-q.hot, q.cold) * 1.08, x0 = w / 2, sc = (w / 2 - 12) / m, rh = (h - 12) / 3;
+  const sgn = v => (Math.abs(v) < 0.0005 ? '0' : (v > 0 ? '+' : '−') + Math.abs(v).toFixed(3)), at = Math.abs(q.total) < 1e-9;
+  [['barHot', q.hot, COL.red], ['barCold', q.cold, COL.cyan], ['barTotal', q.total, q.total < -1e-9 ? COL.orange : COL.green]].forEach(([k, v, c], i) => {
+    const y = 6 + i * rh; text(ctx, t(k, { v: sgn(v) }), 12, y + 16, { size: 12, color: c, bold: true, free: true }); ctx.fillStyle = c; ctx.fillRect(Math.min(x0, x0 + v * sc), y + 24, Math.max(at && i === 2 ? 0 : 1, Math.abs(v) * sc), Math.max(8, rh - 34)); });
+  for (let i = 0; i < 3; i++) line(ctx, x0, 6 + i * rh + 21, x0, 6 + i * rh + 24 + Math.max(8, rh - 34) + 3, COL.muted, 1.5);
+  $('claimv').textContent = f1(S.claim * 100).replace('.0', '');
+  $('ro7').textContent = t('s7ro', { e: f1(S.claim * 100), eta: f1(efficiency(Th, Tc) * 100), w: f0(q.W), qc: f0(q.Qc), tot: sgn(q.total), verdict: t(at ? 'vAt' : q.total < 0 ? 'vOver' : 'vUnder') });
+}
 function wire() {
   slider('T0', v => { S.T0 = v; render0(); }); slider10('V20', v => { S.V20 = v; render0(); }); slider('Tc1', v => { S.Tc1 = v; render1(); });
   const clampPair = (hi, lo, key, min) => () => { S['Tc' + key] = Math.min(S['Tc' + key], S['Th' + key] - min); $('Tc' + key).value = S['Tc' + key]; $('Tc' + key + 'v').textContent = S['Tc' + key]; };
@@ -132,11 +152,14 @@ function wire() {
   slider('Th3', v => { S.Th3 = v; c3(); render3(); }); slider('Tc3', v => { S.Tc3 = Math.min(v, S.Th3 - 10); c3(); render3(); });
   slider('Th4', v => { S.Th4 = v; c4(); render4(); }); slider('Tc4', v => { S.Tc4 = Math.min(v, S.Th4 - 10); c4(); render4(); });
   [['pre1', 800, 300], ['pre2', 900, 300], ['pre3', 300, 277]].forEach(([id, a, b]) => $(id).addEventListener('click', () => { S.Th4 = a; S.Tc4 = b; $('Th4').value = a; $('Th4v').textContent = a; $('Tc4').value = b; $('Tc4v').textContent = b; render4(); }));
+  const c6 = clampPair('Th', 'Tc', '6', 10), both = () => { render6(); render7(); };
+  slider('Th6', v => { S.Th6 = v; c6(); both(); }); slider('Tc6', v => { S.Tc6 = Math.min(v, S.Th6 - 10); c6(); both(); }); slider('claim', v => { S.claim = v / 100; render7(); });
+  $('setCarnot').addEventListener('click', () => { S.claim = efficiency(S.Th6, S.Tc6); $('claim').value = Math.round(S.claim * 100); render7(); });
   slider('Th5', v => { S.Th5 = v; c5(); render5(); }); slider('Tc5', v => { S.Tc5 = Math.min(v, S.Th5 - 5); c5(); render5(); });
 }
 
 /* boot */
-const RENDERS = [render0, render1, render2, render3, render4, render5];
+const RENDERS = [render0, render1, render2, render3, render4, render5, render6, render7];
 function renderAll() { RENDERS.forEach(f => f()); }
 function boot() {
   initLang();
@@ -151,4 +174,4 @@ function boot() {
 }
 if (typeof document !== 'undefined' && document.getElementById('ro0')) boot();
 
-if (typeof module !== 'undefined') module.exports = { GAMMA, states, Pof, heatHot, heatCold, netWork, efficiency, cop, workToCool, isoWork, trapWork, loopPoint, loopWork };
+if (typeof module !== 'undefined') module.exports = { GAMMA, states, Pof, heatHot, heatCold, netWork, efficiency, cop, workToCool, isoWork, trapWork, loopPoint, loopWork, entropyLedger };
