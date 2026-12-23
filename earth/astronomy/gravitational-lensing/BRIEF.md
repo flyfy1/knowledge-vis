@@ -33,3 +33,6 @@ Examples 1 to 3 and the solar focal distance recomputed and confirmed. Fixed: st
 - Borrowed: the two-colour source in step 4, traced back from the sky, which shows that the inner image is mirror-flipped; the 1.34× brightness at u = 1; how a small error in the ring radius doubles in the mass.
 - Numbers: A(1) = 3/√5 = 1.342; 1.05² = 1.1025.
 - Not borrowed: the old edition's 1/b chart, lens-equation chart, θE-against-distance chart and mass chart. Each repeats a relation that steps 0–5 already let the reader drag. No disagreement on facts (deflection 1.75″, focus about 550 AU, same formulas).
+
+## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
+- No error found. Traced the default source of step 4 independently: above the axis the outer image is all cyan and the inner one all violet, as the text says; A(1) = 1.342; 5% in radius is 10% in mass.
