@@ -165,3 +165,5 @@ Titles before: "How Habits Form, and Why They're Hard to Break · A Hands-on Ess
 ## 2026-12-23 independent review (Claude Code, claude-opus-5-6)
 
 Model figures recomputed and consistent with the prose (4.5% by day 21, about day 157 for nine in ten, 13 against 29 presses, 82% to 24.4%). Corrected: two passages announced the child-development essays as not yet live; both are, and are now linked. In Chinese, the bar height was called a per-minute rate although it is relative, and 复燃 was given as a translation of renewal although it usually names another effect. The literature figures (Lally, Webb and Sheeran, Gollwitzer and Sheeran and others) were compared with the reviewer's own knowledge only, not looked up again.
+
+- The canvas sweep also found the vertical-axis label of the chapter 4 chart cut off at 390 and 320 px; the label is shorter now in both languages.

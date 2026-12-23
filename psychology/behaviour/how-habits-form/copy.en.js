@@ -170,7 +170,7 @@ window.ESSAY_COPY.en = {
   "ch4.ctl.a": "How unlikely before giving up",
   "ch4.cv.aria": "Line chart: misses in a row after rewards stop on the horizontal axis, and on the vertical (log scale) how likely such a run is under the training rule; the cyan curve drops steeply near n, the gold curve falls slowly; a horizontal dashed line is the give-up threshold",
   "ch4.cv.x": "misses in a row after rewards stop",
-  "ch4.cv.y": "how common such a run is under the training rule",
+  "ch4.cv.y": "chance of such a run in training",
   "ch4.cv.fr": "fixed ratio",
   "ch4.cv.vr": "variable ratio",
   "ch4.cv.th": "give-up threshold",

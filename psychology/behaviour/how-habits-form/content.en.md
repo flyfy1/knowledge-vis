@@ -260,7 +260,7 @@ ctl.n: One reward per n presses
 ctl.a: How unlikely before giving up
 cv.aria: Line chart: misses in a row after rewards stop on the horizontal axis, and on the vertical (log scale) how likely such a run is under the training rule; the cyan curve drops steeply near n, the gold curve falls slowly; a horizontal dashed line is the give-up threshold
 cv.x: misses in a row after rewards stop
-cv.y: how common such a run is under the training rule
+cv.y: chance of such a run in training
 cv.fr: fixed ratio
 cv.vr: variable ratio
 cv.th: give-up threshold
