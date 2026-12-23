@@ -666,11 +666,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "water-cycle",
-  "original": "water-cycle",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "wavelets",
   "original": "wavelets",
   "model": "claude-opus-5-5"

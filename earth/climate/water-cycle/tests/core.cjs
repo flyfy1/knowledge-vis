@@ -1,10 +1,10 @@
 'use strict';
-// Water cycle (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Water cycle core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const both = (key, test, msg) => ['zh', 'en'].forEach(l => ok(test(STRINGS[l][key]), `${msg} (${l}.${key})`));
@@ -89,12 +89,20 @@ for (const b of ['ocean', 'air', 'land']) { const m = tallies[b].s / tallies[b].
 ok(M.journey(5, 10).length === 10, 'ten legs per drop');
 for (let d = 1; d < 200; d++) M.journey(d, 10).forEach(l => ok(M.FLOWS.some(f => f[0] === l.box && f[1] === l.next), 'journeys only follow real flows'));
 
+// ---- added at this address: worked example, yearly flows, temperature table ----
+near(12700 / (486000 / 365), 9.5, 0.05, '9.5 days'); near(486000 / 365, 1330, 5, 'per day'); near(486000 / 510.1e6 * 1000, 0.95, 0.005, 'metres a year over the Earth');
+both('wr2', s => s.includes('1330'), 'daily'); both('wr3', s => s.includes('9.5'), 'days');
+{ const n = k => Number(STRINGS.en[k].replace(/\s/g, '')), f = (a, b) => M.FLOWS.filter(q => a(q[0]) && b(q[1])).reduce((s, q) => s + q[2], 0) * 1000, is = x => y => y === x, not = x => y => y !== x;
+  near(n('fl1b'), f(is('ocean'), is('air')), 1e-6, 'ocean evaporation'); near(n('fl2b'), f(is('air'), is('ocean')), 1e-6, 'rain on ocean'); near(n('fl3b'), f(is('air'), not('ocean')), 1e-6, 'rain on land'); near(n('fl4b'), f(is('land'), is('air')), 1e-6, 'land evaporation'); near(n('fl5b'), f(not('air'), is('ocean')), 1e-6, 'back to the ocean');
+  ok(n('fl1b') + n('fl4b') === n('fl2b') + n('fl3b') && n('fl1b') - n('fl2b') === n('fl5b'), 'the books balance'); near(373 / 486, 0.75, 0.03, 'three quarters falls on the sea');
+  [0, 10, 20, 30, 40].forEach((T, i) => { near(parseFloat(STRINGS.en['tp' + (i + 1) + 'b']), M.es(T) * 100 / (461.5 * (T + 273.15)) * 1000, 0.051, 'g/m³ at ' + T); near(parseFloat(STRINGS.en['tp' + (i + 1) + 'c']), M.dryHours(T, 0.5, 0) / 24, 0.051, 'days at ' + T); near(M.es(T + 1) / M.es(T), 1.065, 0.011, 'about 7% per °C'); }); }
+
 // ---- bilingual parity ----
 const zk = Object.keys(STRINGS.zh).sort(), ek = Object.keys(STRINGS.en).sort();
 assert.deepEqual(zk, ek, 'zh/en key sets match'); checks++;
 const ph = s => (s.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
-for (const k of zk) ok(STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
+for (const k of zk) if (!/^[a-z]{2}\d+[a-g]$/.test(k)) if (!/^[a-z]{2}\d+[a-g]$/.test(k) && /[a-z一-鿿]/i.test(STRINGS.zh[k].replace(/\{\w+\}/g, ''))) ok(STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
 both('foot', s => s.includes('claude-opus-5-5'), 'footer names the model');
 for (const l of ['zh', 'en']) for (const [k, v] of Object.entries(STRINGS[l])) ok(!/左图|右图|left chart|right chart|left panel|right panel/i.test(v), 'no left/right figure references: ' + k);
 
@@ -104,7 +112,7 @@ for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRING
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
 for (const id of ['cBottle', 'cBucket', 'cTub', 'T1', 'H1', 'U1', 'sun1', 'clear1', 'T2', 'H2', 'Z2', 'climb2', 'R3', 'W3', 'grow3', 'sForest', 'sGrass', 'sFarm', 'sCity', 'I4', 'drop5', 'many5', 'clear5', 'checkQuiz']) ok(html.includes(`id="${id}"`), 'control ' + id);
 ok(!html.includes('canvas-label-guard'), 'no label guard');
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'provenance placeholder and stylesheet');
+ok(/<details class="page-provenance"/.test(html) && html.includes('../../../page-provenance.css'), 'authorship label + css');
 
 // ---- deep links land on existing step anchors ----
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
@@ -114,7 +122,6 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../earth/climate/water-cycle/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 8; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
 
 console.log(`PASS water-cycle core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links · air ${airDays.toFixed(1)} d · ocean ${M.residenceYears('ocean').toFixed(0)} yr`);

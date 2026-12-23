@@ -1,3 +1,9 @@
-<div class="stage"><canvas class="cv" id="cv1" data-ratio="0.6" data-wide="0.45" role="img" data-i18n-aria="s1cv"></canvas></div>
-<div class="ctl"><label for="a1" data-i18n="t0"></label><input type="range" id="a1" data-step="1" min="5" max="40" value="25"><output id="a1v">25</output></div><div class="ctl"><label for="b1" data-i18n="td0"></label><input type="range" id="b1" data-step="1" min="-5" max="40" value="13"><output id="b1v">13</output></div>
-<p class="readout" id="ro1" aria-live="polite"></p>
+<div class="stage twin"><canvas id="c2" height="360" role="img" data-i18n-aria="c2a"></canvas><canvas id="c2b" height="360" role="img" data-i18n-aria="c2b"></canvas></div>
+<p class="legend"><span class="lg"><span class="sw sw-line" style="background:#67d7f9"></span><span data-i18n="s2lgCap"></span></span><span class="lg"><span class="sw sw-line" style="background:#ffb454"></span><span data-i18n="s2lgVap"></span></span><span class="lg"><span class="sw" style="background:#e8edf4"></span><span data-i18n="s2lgCloud"></span></span><span class="lg"><span class="sw sw-dash" style="border-color:#c9d2dc"></span><span data-i18n="s2lgBase"></span></span></p>
+<div class="controls">
+  <label><span data-i18n="t0"></span><output id="T2v"></output><input id="T2" data-step="1" type="range" min="10" max="35" step="1" value="25"></label>
+  <label><span data-i18n="rh0"></span><output id="H2v"></output><input id="H2" data-step="1" type="range" min="10" max="100" step="5" value="60"></label>
+  <label><span data-i18n="zh"></span><output id="Z2v"></output><input id="Z2" data-step="1" type="range" min="0" max="4000" step="50" value="0"></label>
+</div>
+<div class="btn-row"><button class="btn primary" id="climb2" type="button" data-step="1" data-i18n="climbBtn"></button></div>
+<p class="readout" id="r2" aria-live="polite"></p>

@@ -1,5 +1,5 @@
 'use strict';
-// Water cycle (Claude Code edition) — pure model shared by the page and tests/core.cjs.
+// Water cycle — pure model shared by the page and tests/core.cjs.
 // Author: Claude Code (claude-opus-5-5), 2026-11-09.
 (function (root) {
 
