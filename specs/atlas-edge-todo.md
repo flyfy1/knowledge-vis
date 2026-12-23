@@ -11,9 +11,9 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2012 linked page pairs · 1227 covered by an atlas edge · 14 with no concept on one side · **771 to do**.
+2013 linked page pairs · 1227 covered by an atlas edge · 14 with no concept on one side · **772 to do**.
 
-## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
+## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
 - `frozen-bubble#step2` → `reflection-refraction#step2`
 
@@ -892,6 +892,10 @@ anchor; a link to the page top has no anchor).
 ## 圆的认识 · 圆规、半径与 π / The Circle · Compass, Radius and π → 乘法是面积 · 点阵铺成一块地 / Multiplication Is Area · Arrays Become a Tiled Floor
 
 - `circle-intro#step5` → `area-model#step1`: ? → area-model-multiplication
+
+## 时钟与角度 · 两根针的赛跑 / Clocks & Angles · A Race Between Two Hands → 昼夜交替 · 地球自己在转 / Day and Night · The Earth Itself Is Turning
+
+- `clock-angles#step1` → `day-night-rotation#step4`: clock-angles → ?
 
 ## 时钟与角度 · 两根针的赛跑 / Clocks & Angles · A Race Between Two Hands → 对称与旋转 · 对折与转圈 / Symmetry & Rotation · Folding and Turning
 

@@ -331,5 +331,5 @@ window.ESSAY_COPY.en = {
   "site.rel.11": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>",
   "site.rel.12": "<a href=\"../../../variants/claude-code/blackbody-radiation/\">Blackbody Radiation · Why Hot Things Glow</a>",
   "site.rel.13": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">Why Atoms Stick Together</a>",
-  "site.rel.14": "<a href=\"../../../variants/claude-code/frozen-bubble/\">Frozen Soap Bubbles · Ice in a Thin Film</a>"
+  "site.rel.14": "<a href=\"../../../variants/claude-code/frozen-bubble/\">How to Make Frozen Soap Bubbles, and Why They Freeze</a>"
 };

@@ -183,7 +183,7 @@ const STR = {
     "site.bl.6": "<a href=\"../eye-vision/\">眼睛与眼镜 · 为什么近视要戴凹透镜</a>：<a href=\"../eye-vision/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.7": "<a href=\"../lens/\">凸透镜成像 · 远近变像</a>：<a href=\"../lens/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.8": "<a href=\"../pinhole-camera/\">小孔成像 · 一个孔的相机</a>：<a href=\"../pinhole-camera/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.9": "<a href=\"../../thermal/frozen-bubble/\">冰冻肥皂泡 · 水膜里的结晶</a>：<a href=\"../../thermal/frozen-bubble/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.9": "<a href=\"../../thermal/frozen-bubble/\">冰冻泡泡怎么做，为什么会结出冰花</a>：<a href=\"../../thermal/frozen-bubble/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     docTitle: "Reflection vs Refraction: Differences, Laws and Examples",
@@ -367,7 +367,7 @@ const STR = {
     "site.bl.6": "<a href=\"../eye-vision/\">The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens</a>: <a href=\"../eye-vision/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.7": "<a href=\"../lens/\">The Convex Lens · Near or Far, the Image Transforms</a>: <a href=\"../lens/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.8": "<a href=\"../pinhole-camera/\">Pinhole Camera · A Camera With One Tiny Hole</a>: <a href=\"../pinhole-camera/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.9": "<a href=\"../../thermal/frozen-bubble/\">Frozen Soap Bubbles · Ice in a Thin Film</a>: <a href=\"../../thermal/frozen-bubble/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.9": "<a href=\"../../thermal/frozen-bubble/\">How to Make Frozen Soap Bubbles, and Why They Freeze</a>: <a href=\"../../thermal/frozen-bubble/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let _lang = null;

@@ -107,7 +107,7 @@ const STR = {
     "site.bl.10": "<a href=\"../../../physics/circuits/simple-circuits/\">简单电路 · 电流要走一圈</a>：<a href=\"../../../physics/circuits/simple-circuits/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.11": "<a href=\"../../../physics/matter/density/\">密度</a>：<a href=\"../../../physics/matter/density/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>、<a href=\"#step2\">本页第 2 步</a>",
     "site.bl.12": "<a href=\"../../../physics/matter/pressure/\">压强</a>：<a href=\"../../../physics/matter/pressure/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.13": "<a href=\"../../../physics/thermal/frozen-bubble/\">冰冻肥皂泡 · 水膜里的结晶</a>：<a href=\"../../../physics/thermal/frozen-bubble/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.13": "<a href=\"../../../physics/thermal/frozen-bubble/\">冰冻泡泡怎么做，为什么会结出冰花</a>：<a href=\"../../../physics/thermal/frozen-bubble/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.14": "<a href=\"../../../physics/thermal/kinetic-theory/\">气体压强的微观图景 · 撞墙的账本</a>：<a href=\"../../../physics/thermal/kinetic-theory/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.15": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
@@ -217,7 +217,7 @@ const STR = {
     "site.bl.10": "<a href=\"../../../physics/circuits/simple-circuits/\">Simple Circuits · Current Must Go Round</a>: <a href=\"../../../physics/circuits/simple-circuits/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.11": "<a href=\"../../../physics/matter/density/\">Density</a>: <a href=\"../../../physics/matter/density/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>, <a href=\"#step2\">this page step 2</a>",
     "site.bl.12": "<a href=\"../../../physics/matter/pressure/\">Pressure</a>: <a href=\"../../../physics/matter/pressure/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.13": "<a href=\"../../../physics/thermal/frozen-bubble/\">Frozen Soap Bubbles · Ice in a Thin Film</a>: <a href=\"../../../physics/thermal/frozen-bubble/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.13": "<a href=\"../../../physics/thermal/frozen-bubble/\">How to Make Frozen Soap Bubbles, and Why They Freeze</a>: <a href=\"../../../physics/thermal/frozen-bubble/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.14": "<a href=\"../../../physics/thermal/kinetic-theory/\">The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits</a>: <a href=\"../../../physics/thermal/kinetic-theory/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.15": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>"
   }

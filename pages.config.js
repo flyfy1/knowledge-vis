@@ -370,8 +370,8 @@ window.knowledgeEditionPath = function (page, edition) {
 window.KNOWLEDGE_PAGES = [
   {
     slug: "frozen-bubble",
-    title: { zh: "冰冻肥皂泡 · 水膜里的结晶", en: "Frozen Soap Bubbles · Ice in a Thin Film" },
-    desc: { zh: "亲手放入冰核，对比枝状生长、潜热驱动的流动与两种环境的冻结趋势，分清薄膜和冰晶的颜色。", en: "Seed a crystal, compare branching growth and heat-driven transport in two environments, and separate film color from ice optics." },
+    title: { zh: "冰冻泡泡怎么做，为什么会结出冰花", en: "How to Make Frozen Soap Bubbles, and Why They Freeze" },
+    desc: { zh: "做冰冻泡泡，要远低于 −6.5°C 的静止空气、结冰的接触面，以及水、甘油和洗洁精的配方。照步骤动手，再看冰晶为什么会沿着膜漂动。", en: "Frozen soap bubbles need still air well below −6.5 °C, an icy surface and a water, glycerol and soap mix. Follow the steps, then see why the crystals drift." },
     tags: [{ zh: "相变", en: "Phase Change" }, { zh: "表面张力", en: "Surface Tension" }],
     category: "physics", subtopic: "thermal", stage: "junior", status: "live", path: "physics/thermal/frozen-bubble/", created: "2026-10-26",
     editions: { "claude-code": "variants/claude-code/frozen-bubble/" }

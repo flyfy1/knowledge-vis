@@ -218,15 +218,15 @@
       "developer": "Codex",
       "edition": "codex-teaching-20261026",
       "kind": "revised",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "1a63ece9e401d5fbf33c4d6652ce3f5268cc014d",
       "scope": {
         "zh": "从观察到结冰机制的教学顺序、研究背景与手机对比",
         "en": "Observation-first teaching sequence, research context and mobile comparison"
       },
       "originalAuthorship": "Codex implementation in1d90150c retained; this source records the teaching revision",
-      "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md",
+      "provenanceEvidence": "specs/reviews/frozen-bubble-search-rewrite-20261223.md",
       "path": "physics/thermal/frozen-bubble/index.html",
-      "previousSourceRevision": "4bf835291778b33a14d89968c3267a2307b0cdcf"
+      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b"
     },
     "power-converters": {
       "developer": "Codex",
