@@ -1,10 +1,10 @@
 'use strict';
-// Lorentz-force (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Lorentz-force core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 let checks = 0;
 const ok = (c, m) => { assert.ok(c, m); checks++; };
 const near = (a, b, tol, m) => ok(Math.abs(a - b) <= tol, `${m}: ${a} vs ${b}`);
@@ -129,7 +129,6 @@ for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRING
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'\s*[,)]/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
 for (const st of ['extracted', 'stalled', 'limit']) ok(STRINGS.zh['st_' + st] && STRINGS.en['st_' + st], 'status string ' + st);
 for (const id of ['ang0', 'qPos0', 'qNeg0', 'bIn0', 'bOut0', 't1', 'fieldB1', 'fieldE1', 'play1', 'v2', 'B2', 'm2', 'play2', 'clear2', 'B3', 'm3', 't3', 'play3', 'U4', 'B4', 'B5', 'U5', 'd5', 'play5', 'end5', 'checkQuiz']) ok(html.includes(`id="${id}"`), 'control ' + id);
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css') && !html.includes('canvas-label-guard'), 'provenance placeholder, no label guard');
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
 for (const l of ['zh', 'en']) for (const v of Object.values(STRINGS[l])) for (const m of v.matchAll(/href="([^"]+#step\d+)"/g)) hrefs.push(m[1]);
 for (const h of new Set(hrefs)) {
@@ -137,7 +136,17 @@ for (const h of new Set(hrefs)) {
   const [rel2, anchor] = h.split('#'), target = path.join(dir, rel2, 'index.html');
   ok(fs.existsSync(target), 'link target ' + h); ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../physics/electromagnetism/magnetic-force/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 8; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- velocity selector, table and worked examples added at this address ----
+for (const Ef of [0.4, 0.8, 1.2]) for (const v of [0.4, 0.8, 1.1, 1.6]) { // exact path against RK4 with both fields
+  let s = [0, 0, v, 0]; const f = q => { const F = M.lorentz(1, q[2], q[3], -1); return [q[2], q[3], F.fx, F.fy - Ef]; }, dt = 0.005;
+  for (let i = 0; i < 1000; i++) { const k1 = f(s), k2 = f(s.map((x, j) => x + dt / 2 * k1[j])), k3 = f(s.map((x, j) => x + dt / 2 * k2[j])), k4 = f(s.map((x, j) => x + dt * k3[j])); s = s.map((x, j) => x + dt / 6 * (k1[j] + 2 * k2[j] + 2 * k3[j] + k4[j])); }
+  const p = M.crossed(v, Ef, 1, 5); near(p.x, s[0], 1e-7, 'crossed fields x'); near(p.y, s[1], 1e-7, 'crossed fields y');
+  const path = M.selectorPath(v, Ef, 1, 8); ok(path.every(q => q.y > -1.9 && q.y < 2.7 && q.x > -0.4), 'path inside the view'); ok(path[path.length - 1].x >= 8, 'path reaches the end');
+  if (v > Ef) ok(path[20].y > 0, 'too fast bends up'); else if (v < Ef) ok(path[20].y < 0, 'too slow bends down'); else ok(path.every(q => Math.abs(q.y) < 1e-12), 'balanced goes straight'); }
+{ const ME = 9.1093837e-31, MA = 6.6446573e-27, V = 1e6, B = 0.5;
+  for (const [m, z, F, r, T] of [[ME, 1, 8.0e-14, 11e-6, 71e-12], [M.MP, 1, 8.0e-14, 0.021, 131e-9], [M.MD, 1, 8.0e-14, 0.042, 262e-9], [MA, 2, 1.6e-13, 0.041, 261e-9]]) { const q = z * M.E; near(q * V * B / F, 1, 0.01, 'force'); near(M.radius(m, V, q, B) / r, 1, 0.035, 'radius'); near(M.period(m, q, B) / T, 1, 0.008, 'period'); }
+  near(2e4 / 0.05, 4e5, 1e-6, 'selector example'); }
 
 console.log(`PASS magnetic-force core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);

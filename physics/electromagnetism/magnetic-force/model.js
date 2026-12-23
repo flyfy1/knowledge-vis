@@ -1,5 +1,5 @@
 'use strict';
-// Lorentz-force lesson model (Claude Code edition). Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Lorentz-force lesson model, first written as a parallel edition and moved here on 2026-12-23 by claude-opus-5-6. Author: Claude Code (claude-opus-5-5), 2026-11-09.
 // Every arrow, path, landing mark and readout on the page is computed here; tests/core.cjs pins the claims.
 // Units: steps 0–3 use teaching units (charge ±1, mass 1–3, field 0.5–2, speed 0.5–2; no SI meaning);
 // steps 4–5 use SI with CODATA constants. Single particle, uniform fields, no radiation, non-relativistic
@@ -77,6 +77,12 @@
   // Mass recovered from a landing distance x: m = q B² x² / (8 U)
   function massFromX(x, Uacc, B, q = E) { return q * B * B * x * x / (8 * Uacc) / U; }
 
+  /* ---------- velocity selector (teaching units, q = m = 1, B into the screen, E down) ---------- */
+  // Straight drift at E/B plus a circle of radius |v − E/B|/B: exact solution of the motion.
+  function crossed(v, Ef, B, t) { const d = Ef / B, u = v - d; return { x: d * t + u / B * Math.sin(B * t), y: u / B * (1 - Math.cos(B * t)) }; }
+  // Path until the particle has travelled len sideways for the first time.
+  function selectorPath(v, Ef, B, len, dt = 0.02) { const out = [{ x: 0, y: 0 }]; for (let i = 1; i < 5000; i++) { const p = crossed(v, Ef, B, i * dt); out.push(p); if (p.x >= len) break; } return out; }
+
   /* ---------- step 5: cyclotron (SI) ---------- */
   // Protons start at rest at the gap. Crossing k (k = 0, 1, …) happens at t = k·Tc/2 and gains q·U·cos(π·k·δ),
   // where δ = f_rf / f_c − 1 (thin gap, no transit-time effect, non-relativistic). Half-turn k then has radius
@@ -119,7 +125,7 @@
   const MEV = 1e6 * E;
   function gamma(Ekin, m) { return 1 + Ekin / (m * C * C); }
 
-  const api = { E, U, MP, MD, C, MEV, lorentz, angleDeg, turn, orbitAt, radius, period, center, eFieldAt, rk4, measurePeriod, measureRadius, ISOTOPES, spectro, massFromX, cyclotron, cycloPath, tolerance, gamma };
+  const api = { E, U, MP, MD, C, MEV, lorentz, angleDeg, turn, orbitAt, radius, period, center, eFieldAt, rk4, measurePeriod, measureRadius, ISOTOPES, spectro, massFromX, crossed, selectorPath, cyclotron, cycloPath, tolerance, gamma };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.MF_MODEL = api;
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -462,3 +462,4 @@ Yangyu 2026-11-19：「请你做一个配置，让 Claude Code 开发的版本�
 | kepler-orbits | 本地址自 2026-11-17 起就是 Claude 版，旧地址上是同一课的冻结副本，这次删去；新增三定律总述、火星算例、八大行星数据表、问答；#step0–#step6 不变，新增 #step7 三定律（放在最前）、#step8 行星数据、#step9 问答；不再需要 defaultEdition 固定 |
 | blackbody-radiation | 整页换成 Claude 版（颜色、普朗克曲线、维恩、T⁴、紫外灾难、能量子）；新增定义、太阳算例、六种物体数值表、净散热算例、问答；锚点 0–6 不变，新增 #step7 数值表、#step8 问答 |
 | activation-energy | 整页换成 Claude 版（能量图、碰撞能量、等待时间、升温、催化剂、逆反应）；新增定义、HI 分解的阿伦尼乌斯计算与数据表、问答；锚点按原版主题：#step2 升温、#step3 催化剂、#step4 正反两向、#step5 小结，等待时间移到 #step6，新增 #step7 计算、#step8 问答 |
+| magnetic-force | 整页换成 Claude 版（方向、不做功、半径、周期、质谱、回旋加速器）；新增左手定则、质子算例、四种粒子数值表、速度选择器（原版主题，新图与新模型）、问答；锚点按原版主题：#step1 半径、#step2 周期、#step3 质谱、#step4 速度选择器、#step5 小结，不做功移到 #step6，回旋加速器 #step7，新增 #step8 问答 |
