@@ -73,6 +73,15 @@
      "to": null
     }
    ]
+  },
+  {
+   "from": "compound-interest",
+   "links": [
+    {
+     "from": "step6",
+     "to": "step2"
+    }
+   ]
   }
  ],
  "related": [],

@@ -172,8 +172,12 @@
    "from": "compound-interest",
    "links": [
     {
-     "from": "step5",
-     "to": "step0"
+     "from": "step2",
+     "to": "step2"
+    },
+    {
+     "from": "step6",
+     "to": "step2"
     }
    ]
   },

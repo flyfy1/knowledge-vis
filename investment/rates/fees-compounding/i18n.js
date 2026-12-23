@@ -100,7 +100,8 @@ const STR = {
     "site.bl.4": "<a href=\"../../derivatives/what-the-wheel-earns/\">卖期权收租：The Wheel 到底赚了多少</a>：<a href=\"../../derivatives/what-the-wheel-earns/#ch9\">该文第 9 章</a>",
     "site.bl.5": "<a href=\"../../derivatives/what-volatility-is/\">波动率是什么，能不能拿来交易</a>：<a href=\"../../derivatives/what-volatility-is/#ch8\">该文第 8 章</a>",
     "site.bl.6": "<a href=\"../../planning/how-long-will-the-money-last/\">存的钱够花多少年</a>：<a href=\"../../planning/how-long-will-the-money-last/#ch2\">该文第 2 章</a>",
-    "site.bl.7": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../portfolio/how-much-risk-is-worth-taking/#ch7\">该文第 7 章</a>"
+    "site.bl.7": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../portfolio/how-much-risk-is-worth-taking/#ch7\">该文第 7 章</a>",
+    "site.bl.8": "<a href=\"../compound-interest/\">复利与贴现 · 时间是钱的形状</a>：<a href=\"../compound-interest/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -201,7 +202,8 @@ const STR = {
     "site.bl.4": "<a href=\"../../derivatives/what-the-wheel-earns/\">Renting Out a Stock: What the Wheel Really Earns</a>: <a href=\"../../derivatives/what-the-wheel-earns/#ch9\">its chapter 9</a>",
     "site.bl.5": "<a href=\"../../derivatives/what-volatility-is/\">What Volatility Is, and Whether It Can Be Traded</a>: <a href=\"../../derivatives/what-volatility-is/#ch8\">its chapter 8</a>",
     "site.bl.6": "<a href=\"../../planning/how-long-will-the-money-last/\">How Long Will the Money Last?</a>: <a href=\"../../planning/how-long-will-the-money-last/#ch2\">its chapter 2</a>",
-    "site.bl.7": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>: <a href=\"../../portfolio/how-much-risk-is-worth-taking/#ch7\">its chapter 7</a>"
+    "site.bl.7": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>: <a href=\"../../portfolio/how-much-risk-is-worth-taking/#ch7\">its chapter 7</a>",
+    "site.bl.8": "<a href=\"../compound-interest/\">Compound Interest & Discounting · Time Is the Shape of Money</a>: <a href=\"../compound-interest/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 

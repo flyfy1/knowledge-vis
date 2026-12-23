@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2244 linked page pairs · 1402 covered by an atlas edge · 14 with no concept on one side · **828 to do**.
+2246 linked page pairs · 1405 covered by an atlas edge · 14 with no concept on one side · **827 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -1156,11 +1156,7 @@ anchor; a link to the page top has no anchor).
 
 ## 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money → 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From
 
-- `compound-interest#step5` → `logistic-growth#step0`
-
-## 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
-
-- `compound-interest#step5` → `probability-distribution#step1`
+- `compound-interest#step6` → `logistic-growth#step0`
 
 ## 排列与组合 · 数清楚有多少种 / Permutations & Combinations · Counting How Many Ways → 数论与组合 · 把结构算出来 / Number Theory & Counting · Compute the Structure
 
@@ -2779,8 +2775,8 @@ anchor; a link to the page top has no anchor).
 
 ## 药是怎么起作用的 / How Drugs Work → 酶：怎样起作用，受什么影响，酶活力单位怎么算 / Enzymes: How They Work, What Affects Them, Enzyme Units
 
-- `how-drugs-work` → `enzymes#step1`: ? → enzymes
-- `how-drugs-work#ch1` → `enzymes#step1`: ? → enzymes
+- `how-drugs-work` → `enzymes#step0`
+- `how-drugs-work#ch1` → `enzymes#step0`
 
 ## 药是怎么起作用的 / How Drugs Work → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 
