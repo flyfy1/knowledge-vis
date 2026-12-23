@@ -420,7 +420,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-vowel-space-20261108",
       "kind": "original",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "2450f3665cc94a2b4657c226cb43c649b2a72d01",
       "scope": {
         "zh": "整课从零编写：基频与共振峰、F1–F2 元音平面、三组说话人与说话人归一化",
         "en": "Whole lesson written from scratch: F0 and formants, the F1–F2 vowel plane, three speaker groups and speaker normalisation"
@@ -428,7 +428,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); independently reviewed 2026-11-09 by a separate Claude Code session (same model), see specs/reviews/claude-pages-review-20261109.md; cross-model review pending",
       "path": "language/phonology/vowel-space/index.html",
       "originalSourceRevision": "0b10e5531f5804abfccf9a7e52904693c7ee0e81",
-      "previousSourceRevision": "3b05effd3eeeb5aad07d522ab407772daa6e57fc"
+      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b"
     },
     "population-ecology": {
       "developer": "Codex",
@@ -4407,8 +4407,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-a-few-words-do-most-of-the-work-20261202",
       "kind": "original",
-      "sourceRevision": "73a5e1219b22ecde35940f49e4d17e308bd56bbf",
-      "previousSourceRevision": "4c7421b63b94c3458ca76e2c766b5e3d138ed672",
+      "sourceRevision": "2450f3665cc94a2b4657c226cb43c649b2a72d01",
+      "previousSourceRevision": "73a5e1219b22ecde35940f49e4d17e308bd56bbf",
       "scope": {
         "zh": "整篇长文从零编写：第二名是第一名的一半；读得越多，新词来得越慢；常用的词为什么短；一句话里有多少是多余的；猴子打字也有齐夫律：什么解释才算解释；从词到词元：模型怎么切；前沿在哪（2026 年 12 月）：每秒多少比特，每字多少比特；收尾：看到一条直线，问三件事",
         "en": "Whole essay written from scratch: The second word is half the first; The more you read, the slower new words come; Why common words are short; How much of a sentence is redundant; Monkey typing also gives Zipf's law: what counts as an explanation; From words to tokens: how models cut text; Where the frontier is (December 2026): bits per second, bits per character; Closing: when you see a straight line, ask three questions"
@@ -4833,7 +4833,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-chinese-characters-work-20261210",
       "kind": "original",
-      "sourceRevision": "1ad445a3509af029c1b2f43e034085496b1b006c",
+      "sourceRevision": "2450f3665cc94a2b4657c226cb43c649b2a72d01",
       "scope": {
         "zh": "整篇长文从零编写：汉字是怎么造出来、又怎么被认出来的",
         "en": "Whole essay written from scratch: How Chinese Characters Are Built and Read"
@@ -4841,7 +4841,8 @@
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "language/writing/how-chinese-characters-work/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "1ad445a3509af029c1b2f43e034085496b1b006c"
     },
     "what-exercise-changes": {
       "developer": "Claude Code",
@@ -5167,7 +5168,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-languages-change-20261223",
       "kind": "original",
-      "sourceRevision": "c22656029301291d80839a45a2d9ff4ad4e05d97",
+      "sourceRevision": "2450f3665cc94a2b4657c226cb43c649b2a72d01",
       "previousSourceRevision": "c22656029301291d80839a45a2d9ff4ad4e05d97",
       "scope": {
         "zh": "整篇长文从零编写：唐诗用今天的音为什么不押韵？；发音变化是乱变的吗？；没有录音，怎么知道古人怎么说话？；一个新说法是怎么传开的？；新说法赢了，是因为更好，还是因为运气？；语法词是从哪里来的？；声调是怎么长出来的？；方言和语言的界线在哪里？；能用词汇算出两种语言哪年分家吗？；网络和 AI 会让语言变得更快吗？（2026 年 12 月）；怎样听出两种话之间的对应规律？",
