@@ -62,52 +62,59 @@ function trace0(thetaDeg) {
     thetaR: segAngle(r[0], r[1], 0, -1)
   };
 }
-// ---- 第 1 步（漫反射）：平行光束 + 小斜面 ----
-const BEAM_DIR = [Math.sin(30 * RAD), Math.cos(30 * RAD)];
-const BEAM_STARTS = [[90, 55], [150, 55], [210, 55]];
-const FLAT_Y = 240;
-const FACETS = [[60, 248], [120, 228], [180, 250], [240, 226], [300, 252], [360, 230], [420, 246]];
+// ---- step 1 (diffuse reflection): a rough surface is a row of small flat pieces, each with its own normal ----
+// World units, y up; ported from the retired edition (variants/claude-code/reflection-refraction/model.js at a1ba43d2c).
+const ROUGH = { pieces: 14, width: 14, top: 6, slope: 0.18, rays: 9 };
+function seeded(seed) { let a = seed >>> 0; return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+function roughSurface(r) { const q = seeded(3), p = []; for (let i = 0; i <= ROUGH.pieces; i++) p.push([i * ROUGH.width / ROUGH.pieces, r * ROUGH.slope * (2 * q() - 1)]); return p; }
 function raySegT(px, py, dx, dy, ax, ay, bx, by) {
-  const ex = bx - ax, ey = by - ay;
-  const den = dx * ey - dy * ex;
+  const ex = bx - ax, ey = by - ay, den = dx * ey - dy * ex;
   if (Math.abs(den) < 1e-12) return null;
-  const t = ((ax - px) * ey - (ay - py) * ex) / den;
-  const u = ((ax - px) * dy - (ay - py) * dx) / den;
-  return (t > 1e-6 && u >= 0 && u <= 1) ? t : null;
+  const t = ((ax - px) * ey - (ay - py) * ex) / den, u = ((ax - px) * dy - (ay - py) * dx) / den;
+  return (t > 1e-9 && u >= 0 && u <= 1) ? t : null;
 }
-function facetNormal(ax, ay, bx, by) {
-  let n = vUnit(-(by - ay), bx - ax);
-  if (n[1] > 0) n = [-n[0], -n[1]];
-  return n;
+function traceRough(thetaDeg, x0, r) {
+  const P = roughSurface(r), th = thetaDeg * RAD;
+  let p = [x0 - ROUGH.top * Math.tan(th), ROUGH.top], d = [Math.sin(th), -Math.cos(th)];
+  const pts = [p], hits = [];
+  for (let k = 0; k < 4; k++) {
+    let best = null;
+    for (let i = 0; i < P.length - 1; i++) { const t = raySegT(p[0], p[1], d[0], d[1], ...P[i], ...P[i + 1]); if (t !== null && (!best || t < best.t)) best = { t, i }; }
+    if (!best) break;
+    const a = P[best.i], b = P[best.i + 1], n = vUnit(a[1] - b[1], b[0] - a[0]), out = reflectVec(d[0], d[1], n[0], n[1]);
+    p = [p[0] + best.t * d[0], p[1] + best.t * d[1]];
+    hits.push({ p, n, inc: segAngle(-d[0], -d[1], n[0], n[1]), ref: segAngle(out[0], out[1], n[0], n[1]) }); pts.push(p); d = out;
+  }
+  const t = d[1] > 1e-9 ? (ROUGH.top - p[1]) / d[1] : 40; pts.push([p[0] + t * d[0], p[1] + t * d[1]]);
+  return { pts, hits, out: Math.atan2(d[0], d[1]) * DEG };
 }
-function traceBeam(surface) {
-  return BEAM_STARTS.map(function (st) {
-    let hit = null, n = null;
-    if (surface === 'flat') {
-      const t = (FLAT_Y - st[1]) / BEAM_DIR[1];
-      hit = [st[0] + t * BEAM_DIR[0], FLAT_Y];
-      n = [0, -1];
-    } else {
-      let best = Infinity;
-      for (let i = 0; i < FACETS.length - 1; i++) {
-        const a = FACETS[i], b = FACETS[i + 1];
-        const t = raySegT(st[0], st[1], BEAM_DIR[0], BEAM_DIR[1], a[0], a[1], b[0], b[1]);
-        if (t !== null && t < best) { best = t; n = facetNormal(a[0], a[1], b[0], b[1]); }
-      }
-      if (!isFinite(best)) return null;
-      hit = [st[0] + best * BEAM_DIR[0], st[1] + best * BEAM_DIR[1]];
-    }
-    const r = reflectVec(BEAM_DIR[0], BEAM_DIR[1], n[0], n[1]);
-    return { start: st, hit: hit, n: n, reflDir: r, reflEnd: [hit[0] + 185 * r[0], hit[1] + 185 * r[1]] };
-  }).filter(Boolean);
+function roughBeam(thetaDeg, r) {
+  const rays = []; for (let i = 0; i < ROUGH.rays; i++) rays.push(traceRough(thetaDeg, 2.2 + i * (ROUGH.width - 4.4) / (ROUGH.rays - 1), r));
+  const o = rays.map(q => q.out), min = Math.min(...o), max = Math.max(...o);
+  return { rays, min, max, spread: max - min };
+}
+// ---- step 5 (light in a glass rod): diameter 1, length ROD_LEN; light enters the centre of the flat left end from air ----
+const N_GLASS = 1.5, N_COAT = 1.46, ROD_LEN = 8;
+function rod(entryDeg, nOut) {
+  const inside = snellDeg(N_AIR, N_GLASS, entryDeg).theta, wall = 90 - inside, crit = criticalDeg(N_GLASS, nOut), kept = wall > crit;
+  const slope = Math.tan(inside * RAD), pts = [[0, 0]]; let x = 0, y = 0, dir = 1, bounces = 0, escape = null;
+  for (;;) {
+    const dx = slope < 1e-12 ? Infinity : (0.5 - dir * y) / slope;
+    if (x + dx >= ROD_LEN) { pts.push([ROD_LEN, y + dir * slope * (ROD_LEN - x)]); break; }
+    x += dx; y = dir / 2; pts.push([x, y]);
+    if (!kept) { escape = { x, y, theta: snellDeg(N_GLASS, nOut, wall).theta }; break; }
+    bounces++; dir = -dir;
+  }
+  const na = Math.sqrt(N_GLASS * N_GLASS - nOut * nOut);
+  return { inside, wall, crit, kept, bounces, escape, pts, limit: na >= 1 ? 90 : Math.asin(na) * DEG };
 }
 // ---- 第 2 步（空气→水）：界面 y=165 ----
 const O2 = [240, 165], R2 = 140;
-function trace2(thetaDeg) {
+function trace2(thetaDeg, n2 = N_WATER) {
   const th = thetaDeg * RAD;
   const S = [O2[0] + R2 * Math.sin(th), O2[1] - R2 * Math.cos(th)];
   const d = vUnit(O2[0] - S[0], O2[1] - S[1]);
-  const solution = snellDeg(N_AIR,N_WATER,Math.abs(thetaDeg));
+  const solution = snellDeg(N_AIR,n2,Math.abs(thetaDeg));
   const thetaR = solution.theta * RAD;
   const tv = [-Math.sign(thetaDeg)*Math.sin(thetaR),Math.cos(thetaR)];
   return {
@@ -185,10 +192,10 @@ function trace4(eyeX) {
 
 const S = {
   s0: { theta: -35, side: -1 },
-  s1: { mode: 'mirror' },
   s2: { theta: -40, side: -1 },
   s3: { theta: -30, side: -1 },
   s4: { eyeX: 300 },
+  mat: N_WATER, rodOut: N_AIR,
   quiz: {
     q1: { picked: null, tries: 0, done: false },
     q2: { picked: null, tries: 0, done: false },
@@ -297,57 +304,50 @@ function setTheta0(deg) {
   $('s0-ang').value = Math.abs(Math.round(S.s0.theta));
   render0();
 }
-/* ---------- 第 1 步：漫反射 ---------- */
-function drawBeam(ctx, surface, withLabel, annotate) {
-  const traces = traceBeam(surface);
-  if (surface === 'flat') line(ctx, [30, 240], [450, 240], '#c9d4e2', 3);
-  else {
-    ctx.beginPath();
-    FACETS.forEach((p, i) => i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]));
-    ctx.strokeStyle = '#c9d4e2'; ctx.lineWidth = 3; ctx.stroke();
-  }
-  if (withLabel) text(ctx, t('cBeam'), 96, 30, cyan, 13);
-  traces.forEach(tr => {
-    // 落点小法线：加长（46）加亮，让学生在图上就能对着它量角（评审 S2）
-    line(ctx, [tr.hit[0], tr.hit[1]], [tr.hit[0] + 46 * tr.n[0], tr.hit[1] + 46 * tr.n[1]], 'rgba(205,216,232,.92)', 1.7, [7, 4]);
-    ray(ctx, tr.start, tr.hit, cyan, 2.2);
-  });
-  if (annotate && surface === 'rough' && traces[1]) {
-    // 中间一条光线补入射/反射角弧：两角都对落点法线由 PURE 的 segAngle 实算，
-    // 读数相等——「每条小光线仍守定律」直接在图上对一次账（评审 S2）
-    const tr = traces[1];
-    const angI = segAngle(-BEAM_DIR[0], -BEAM_DIR[1], tr.n[0], tr.n[1]);
-    const angR = segAngle(tr.reflDir[0], tr.reflDir[1], tr.n[0], tr.n[1]);
-    arcLabel(ctx, tr.hit, tr.n, [-BEAM_DIR[0], -BEAM_DIR[1]], 34, fmtDeg(angI), cyan);
-    arcLabel(ctx, tr.hit, tr.n, tr.reflDir, 34, fmtDeg(angR), orange);
-  }
-  traces.forEach(tr => { ray(ctx, tr.hit, tr.reflEnd, orange, 2.2); dot(ctx, tr.hit, '#e8edf4', 3); });
-}
+/* ---------- step 1: roughness ---------- */
+// A canvas whose height follows its width; drawing in CSS pixels, so labels keep their size on a phone.
+function board(id, heightOf) { const cv = $(id); cv.dataset.cssH = String(Math.round(heightOf(cv.clientWidth || 300))); const ctx = fitCanvas(cv); ctx.clearRect(0, 0, cv._w, cv._h); return { ctx, w: cv._w, h: cv._h }; }
+const signed = v => fmtDeg(v).replace(/^-0\.0°$/, '0.0°').replace('-', '−');
 function render1() {
-  const mode = S.s1.mode, ctx = scene('s1-canvas', 480, 330);
-  if (mode === 'both') {
-    ctx.save(); ctx.beginPath(); ctx.rect(0, 0, 238, 330); ctx.clip(); ctx.translate(4, 82); ctx.scale(0.485, 0.485); drawBeam(ctx, 'flat', false); ctx.restore();
-    ctx.save(); ctx.beginPath(); ctx.rect(242, 0, 238, 330); ctx.clip(); ctx.translate(242, 82); ctx.scale(0.485, 0.485); drawBeam(ctx, 'rough', false); ctx.restore();
-    line(ctx, [240, 14], [240, 316], '#2b3547', 1.4);
-    text(ctx, t('s1bMirror'), 120, 24, muted, 14);
-    text(ctx, t('s1bRough'), 360, 24, muted, 14);
-  } else {
-    drawBeam(ctx, mode === 'mirror' ? 'flat' : 'rough', true, mode === 'rough');
-  }
-  ctx.restore();
-  ['mirror', 'rough', 'both'].forEach(m => {
-    const b = $('s1-' + m);
-    b.classList.toggle('active', mode === m);
-    b.setAttribute('aria-pressed', String(mode === m));
+  const r = Number($('s1-rgh').value), th = Number($('s1-ang').value), B = roughBeam(th, r), P = roughSurface(r);
+  const { ctx, w, h } = board('s1-canvas', w => clamp(w * 0.5 + 8, 150, 340)), sc = Math.min(w / ROUGH.width, (h - 8) / (ROUGH.top + 0.9)), ox = (w - ROUGH.width * sc) / 2, oy = 4 + ROUGH.top * sc, at = p => [ox + p[0] * sc, oy - p[1] * sc];
+  ctx.save(); ctx.beginPath(); ctx.rect(ox, 4, ROUGH.width * sc, h - 8); ctx.clip();
+  ctx.beginPath(); P.forEach((p, i) => i ? ctx.lineTo(...at(p)) : ctx.moveTo(...at(p))); ctx.strokeStyle = '#c9d4e2'; ctx.lineWidth = 3; ctx.stroke(); ctx.lineTo(...at([ROUGH.width, -2])); ctx.lineTo(...at([0, -2])); ctx.fillStyle = '#243243'; ctx.fill();
+  B.rays.forEach((q, i) => {
+    const big = i === 4, a = q.pts.map(at); q.hits.forEach(k => line(ctx, at(k.p), at([k.p[0] + 0.9 * k.n[0], k.p[1] + 0.9 * k.n[1]]), '#e8edf4', 1.3, [4, 3]));
+    line(ctx, a[0], a[1], cyan, big ? 3 : 1.5); for (let k = 2; k < a.length; k++) line(ctx, a[k - 1], a[k], orange, big ? 3 : 1.5);
   });
-  ro('s1-ro', t(mode === 'mirror' ? 's1roMirror' : mode === 'rough' ? 's1roRough' : 's1roBoth'));
+  ctx.restore();
+  $('s1-rghv').textContent = r.toFixed(2); $('s1-angv').textContent = th + '°';
+  const m = B.rays[4].hits[0];
+  ro('s1-ro', B.spread < 0.05 ? t('s1roFlat', { a: signed(B.min) }) : t('s1ro', { a: signed(B.min), b: signed(B.max), s: fmtDeg(B.spread), i: fmtDeg(m.inc), r: fmtDeg(m.ref) }));
+}
+/* ---------- angle graphs under steps 2 and 3, driven by the same sliders as the ray diagrams ---------- */
+const violet = '#b79cff';
+function graph(id) {
+  const { ctx, w, h } = board(id, w => clamp(w * 0.45, 210, 300)), L = 40, T = 26, Rr = w - 14, B = h - 40, X = v => L + v / 90 * (Rr - L), Y = v => B - v / 90 * (B - T);
+  for (const v of [0, 30, 60, 90]) { line(ctx, [X(v), T], [X(v), B], '#2b3547', 1); line(ctx, [L, Y(v)], [Rr, Y(v)], '#2b3547', 1); text(ctx, v + '°', X(v), B + 12, muted, 11); if (v) text(ctx, v + '°', L - 18, Y(v), muted, 11); }
+  text(ctx, t('gOut'), L, 11, muted, 12, 'left'); text(ctx, t('gIn'), Rr, h - 9, muted, 12, 'right');
+  line(ctx, [X(0), Y(0)], [X(90), Y(90)], muted, 1.2, [5, 5]);
+  const curve = (n1, n2, top, col, lw) => { ctx.beginPath(); for (let i = 0; i <= 180; i++) { const a = top * i / 180, q = snellDeg(n1, n2, a).theta; i ? ctx.lineTo(X(a), Y(q)) : ctx.moveTo(X(a), Y(q)); } ctx.strokeStyle = col; ctx.lineWidth = lw; ctx.stroke(); };
+  return { ctx, X, Y, T, B, Rr, curve };
+}
+function graph2(tr) {
+  const g = graph('s2-graph'), glass = S.mat === N_GLASS; g.curve(N_AIR, N_WATER, 90, cyan, glass ? 1.4 : 3); g.curve(N_AIR, N_GLASS, 90, violet, glass ? 3 : 1.4);
+  text(g.ctx, t('gStraight'), g.X(50) - 8, g.Y(60), muted, 12, 'right'); text(g.ctx, t('cWater'), g.X(80), g.Y(snellDeg(1, N_WATER, 80).theta) - 14, cyan, 12.5); text(g.ctx, t('cGlass'), g.X(80), g.Y(snellDeg(1, N_GLASS, 80).theta) + 15, violet, 12.5);
+  dot(g.ctx, [g.X(tr.thetaI), g.Y(tr.thetaR)], '#fff2cc', 6);
+}
+function graph3(tr) {
+  const g = graph('s3-graph'); g.ctx.fillStyle = 'rgba(255,122,147,.13)'; g.ctx.fillRect(g.X(CRIT), g.T, g.Rr - g.X(CRIT), g.B - g.T); line(g.ctx, [g.X(CRIT), g.T], [g.X(CRIT), g.B], pink, 1.3, [4, 4]); g.curve(N_WATER, N_AIR, CRIT, green, 3);
+  text(g.ctx, t('cTIRs'), (g.X(CRIT) + g.Rr) / 2, g.Y(12), pink, 12.5); text(g.ctx, t('gStraight'), g.X(CRIT) - 7, g.Y(16), muted, 12, 'right');
+  if (tr.thetaR === null) line(g.ctx, [g.X(tr.thetaI), g.T], [g.X(tr.thetaI), g.B], '#fff2cc', 2); else dot(g.ctx, [g.X(tr.thetaI), g.Y(tr.thetaR)], '#fff2cc', 6);
 }
 /* ---------- 第 2 步：空气→水折射 ---------- */
 function render2() {
-  const tr = trace2(S.s2.theta), ctx = scene('s2-canvas', 480, 330);
-  waterFill(ctx, 165, 480, 330);
+  const tr = trace2(S.s2.theta, S.mat), ctx = scene('s2-canvas', 480, 330), glass = S.mat === N_GLASS;
+  if (glass) { ctx.fillStyle = 'rgba(183,156,255,.14)'; ctx.fillRect(0, 165, 480, 165); line(ctx, [0, 165], [480, 165], violet, 1.6); } else waterFill(ctx, 165, 480, 330);
   text(ctx, t('cAir'), 34, 26, muted, 13.5);
-  text(ctx, t('cWater'), 34, 196, cyan, 13.5);
+  text(ctx, t(glass ? 'cGlass' : 'cWater'), 34, 196, glass ? violet : cyan, 13.5);
   line(ctx, [240, 26], [240, 306], muted, 1.4, [6, 5]);
   text(ctx, t('cNormal'), 240, 14, muted, 12.5);
   ray(ctx, tr.S, tr.O, cyan, 2.5);
@@ -359,8 +359,9 @@ function render2() {
   ctx.restore();
   const bend = tr.thetaI - tr.thetaR;
   ro('s2-ro', t('s2ro', { i: fmtDeg(tr.thetaI), r: fmtDeg(tr.thetaR), d: fmtDeg(bend) }));
-  ro('s2-ro2', tr.thetaI < 0.05 ? t('s2zero') : t('s2ro2'));
-  renderSnell('s2-snell',N_AIR,N_WATER,tr);
+  ro('s2-ro2', tr.thetaI < 0.05 ? t('s2zero', { n: S.mat.toFixed(2) }) : t('s2ro2', { a: Math.sin(tr.thetaI * RAD).toFixed(4), b: Math.sin(tr.thetaR * RAD).toFixed(4), n: S.mat.toFixed(2) }));
+  [['s2-water', false], ['s2-glass', true]].forEach(([id, g]) => { $(id).classList.toggle('active', glass === g); $(id).setAttribute('aria-pressed', String(glass === g)); });
+  graph2(tr); renderSnell('s2-snell',N_AIR,S.mat,tr);
 }
 function setTheta2(deg) {
   S.s2.theta = clamp(deg, -80, 80);
@@ -403,7 +404,7 @@ function render3() {
   dot(ctx, tr.O, '#e8edf4', 3.5);
   ctx.restore();
   $('s3-pcrit').textContent = t('s3pCrit', { crit: fmtDeg(CRIT) });
-  renderSnell('s3-snell',N_WATER,N_AIR,tr);
+  graph3(tr); renderSnell('s3-snell',N_WATER,N_AIR,tr);
   const roEl = $('s3-ro');
   if (tr.mode === 'refract') {
     roEl.classList.remove('alert');
@@ -480,6 +481,20 @@ function render4() {
     real: fmtNum(tr.realDepth), app: fmtNum(tr.appDepth), diff: fmtNum(tr.realDepth - tr.appDepth)
   }));
 }
+/* ---------- step 5: light in a glass rod ---------- */
+function renderRod() {
+  const a = Number($('rod-ang').value), q = rod(a, S.rodOut), { ctx, w, h } = board('rod-canvas', w => 2.9 * (w - 12) / (ROD_LEN + 1.8) + 30), u = (w - 12) / (ROD_LEN + 1.8), ox = 6 + 1.8 * u, oy = 26 + (h - 26) / 2, at = p => [ox + p[0] * u, oy - p[1] * u], W = ROD_LEN * u;
+  if (S.rodOut !== N_AIR) { ctx.fillStyle = S.rodOut === N_WATER ? 'rgba(103,215,249,.12)' : 'rgba(183,156,255,.2)'; ctx.fillRect(ox, 26, W, h - 30); }
+  text(ctx, t(S.rodOut === N_AIR ? 'cAir' : S.rodOut === N_WATER ? 'cWater' : 'cCoat') + ', n = ' + S.rodOut.toFixed(2), ox + W, 12, S.rodOut === N_AIR ? muted : S.rodOut === N_WATER ? cyan : violet, 12.5, 'right');
+  ctx.fillStyle = 'rgba(150,190,220,.25)'; ctx.fillRect(ox, oy - u / 2, W, u); ctx.strokeStyle = '#a9c6de'; ctx.lineWidth = 1.6; ctx.strokeRect(ox, oy - u / 2, W, u);
+  line(ctx, at([-1.7, 0]), at([ROD_LEN, 0]), muted, 1, [4, 4]);
+  ray(ctx, at([-1.6 * Math.cos(a * RAD), -1.6 * Math.sin(a * RAD)]), at([0, 0]), cyan, 2.5);
+  q.pts.slice(1).forEach((p, i) => line(ctx, at(q.pts[i]), at(p), q.kept ? orange : cyan, 2.5));
+  if (Math.abs(q.pts[1][1]) === 0.5) { const x = q.pts[1][0]; line(ctx, at([x, -0.1]), at([x, 1]), '#e8edf4', 1.3, [4, 3]); }
+  if (q.escape) { const e = q.escape, o = e.theta * RAD; ray(ctx, at([e.x, e.y]), at([e.x + 1.1 * Math.sin(o), e.y + 1.1 * Math.cos(o)]), pink, 2.8); }
+  $('rod-angv').textContent = a + '°'; [['rod-air', N_AIR], ['rod-water', N_WATER], ['rod-coat', N_COAT]].forEach(([id, n]) => { $(id).classList.toggle('active', S.rodOut === n); $(id).setAttribute('aria-pressed', String(S.rodOut === n)); });
+  ro('rod-ro', !q.bounces && q.kept ? t('rodStraight') : t(q.kept ? 'rodKept' : 'rodLeak', { b: fmtDeg(q.inside), w: fmtDeg(q.wall), c: fmtDeg(q.crit), k: q.bounces }) + ' ' + (q.limit === 90 ? t('rodAll') : t('rodLimit', { v: fmtDeg(q.limit) })));
+}
 /* ---------- 自测 ---------- */
 function renderQuiz() {
   ['q1', 'q2', 'q3'].forEach(q => {
@@ -507,7 +522,7 @@ function renderAll() {
     const item = window.KNOWLEDGE_STAGES.find(x => x.id === 'junior');
     if (item) sb.textContent = item.name[getLang()];
   }
-  render0(); render1(); render2(); render3(); render4(); renderQuiz();
+  render0(); render1(); render2(); render3(); render4(); renderRod(); renderQuiz();
 }
 /* ---------- 拖拽（画布坐标 → 逻辑坐标 → 角度/位置） ----------
    S1 硬化（无行为变更）：结束事件（pointerup/pointercancel/lostpointercapture）按 pointerId
@@ -563,12 +578,13 @@ function bind() {
     const dx = x - O0[0], dy = y - O0[1];
     if (dy < -18) setTheta0(clamp(Math.atan2(dx, -dy) * DEG, -80, 80));
   }, { grab: (x, y) => { const s = trace0(S.s0.theta).S; return Math.hypot(x - s[0], y - s[1]) <= 42; } });
-  ['mirror', 'rough', 'both'].forEach(m => {
-    $('s1-' + m).onclick = () => { S.s1.mode = m; render1(); };
-  });
+  ['s1-rgh', 's1-ang'].forEach(id => $(id).addEventListener('input', render1));
+  [['s2-water', N_WATER], ['s2-glass', N_GLASS]].forEach(([id, n]) => { $(id).onclick = () => { S.mat = n; render2(); }; });
+  $('rod-ang').addEventListener('input', renderRod);
+  [['rod-air', N_AIR], ['rod-water', N_WATER], ['rod-coat', N_COAT]].forEach(([id, n]) => { $(id).onclick = () => { S.rodOut = n; renderRod(); }; });
   $('s2-ang').addEventListener('input', e => setTheta2(S.s2.side * Number(e.target.value)));
   $('s2-p0').onclick = () => setTheta2(0);
-  $('s2-reset').onclick = () => { S.s2.side = -1; setTheta2(-40); };
+  $('s2-reset').onclick = () => { S.s2.side = -1; S.mat = N_WATER; setTheta2(-40); };
   drag('s2-canvas', (x, y) => {
     const dx = x - O2[0], dy = y - O2[1];
     if (dy < -15) setTheta2(clamp(Math.atan2(dx, -dy) * DEG, -80, 80));
@@ -634,6 +650,6 @@ applyLang(getLang());
 window.REFRACTION = {
   get state() { return JSON.parse(JSON.stringify(S)); },
   snellDeg: snellDeg, criticalDeg: criticalDeg, fmtDeg: fmtDeg,
-  trace0: trace0, trace1: traceBeam, trace2: trace2, trace3: trace3, trace4: trace4,
+  trace0: trace0, roughBeam: roughBeam, rod: rod, trace2: trace2, trace3: trace3, trace4: trace4,
   CRIT: CRIT
 };
