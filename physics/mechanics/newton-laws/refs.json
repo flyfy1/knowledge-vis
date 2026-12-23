@@ -11,6 +11,11 @@
    "from": "s4e",
    "to": "momentum-collision",
    "anchor": "step1"
+  },
+  {
+   "from": "s4e",
+   "to": "why-planes-fly",
+   "anchor": "ch2"
   }
  ],
  "backlinks": [
@@ -20,6 +25,15 @@
     {
      "from": "ch1",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "why-planes-fly",
+   "links": [
+    {
+     "from": null,
+     "to": "step4"
     }
    ]
   },

@@ -106,7 +106,8 @@ types ("为什么要打疫苗", "how does my phone know where I am"), not only t
    `KNOWLEDGE_PAGES` block of `pages.config.js` is generated: do not add or edit a row there by hand
    (`node scripts/build-registry.cjs --check` fails, and the next run drops the row).
    - Hand-edited, as before: a new category in `KNOWLEDGE_CATEGORIES` and subtopic in `KNOWLEDGE_SUBTOPICS`, plus a
-     `<category>/index.html` redirect (copy `probability/index.html`); append the slug to `window.KNOWLEDGE_ESSAYS`.
+     `<category>/index.html` redirect (copy `probability/index.html`); add the slug to `window.KNOWLEDGE_ESSAYS`,
+     just before `scarcity-moves`, which stays last, and give `page.json` a `"created"` date (`scripts/test_index_pagination.cjs` checks both).
    - **A hand-written essay** (the old pattern, e.g. the 17 drafts): create `<category>/<subtopic>/<slug>/page.json`
      with the metadata only, copying title, desc and tags from its `REGISTRY.json`:
      ```json

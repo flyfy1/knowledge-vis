@@ -6,9 +6,23 @@
    "from": "s2e",
    "to": "solid-geometry",
    "anchor": "step1"
+  },
+  {
+   "from": "s5e",
+   "to": "why-planes-fly",
+   "anchor": "ch4"
   }
  ],
  "backlinks": [
+  {
+   "from": "why-planes-fly",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step2"
+    }
+   ]
+  },
   {
    "from": "why-bridges-stand",
    "links": [

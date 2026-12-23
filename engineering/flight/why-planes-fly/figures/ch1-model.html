@@ -1,0 +1,18 @@
+<figure class="lab" id="lab1">
+  <h3 data-i18n="ch1.model.title"></h3>
+  <p class="how" data-i18n="ch1.model.how"></p>
+  
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch1.ctl.alpha"></span><input type="range" id="c1Al" min="-6" max="10" step="0.5" value="5"><output id="c1Alo" for="c1Al"></output></label>
+    <label class="rng"><span data-i18n="ch1.ctl.kap"></span><input type="range" id="c1Ka" min="0" max="0.14" step="0.01" value="0.08"><output id="c1Kao" for="c1Ka"></output></label>
+    <button type="button" class="btn" id="c1Play" data-i18n="ch1.btn.play"></button>
+  </div>
+  <canvas class="cv tall" id="c1Cv" role="img" data-i18n-aria="ch1.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch1.read.up"></span><b id="c1Up" class="c"></b></div>
+    <div><span data-i18n="ch1.read.lo"></span><b id="c1Lo" class="g"></b></div>
+    <div><span data-i18n="ch1.read.cl"></span><b id="c1Cl" class="n"></b></div>
+    <div><span data-i18n="ch1.read.eq"></span><b id="c1Eq" class="r"></b></div>
+  </div>
+  <p class="say" id="c1Say" aria-live="polite"></p>
+</figure>

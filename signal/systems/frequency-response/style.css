@@ -204,3 +204,13 @@ input[type=range]:disabled{opacity:.4;cursor:not-allowed}
 .step h2 { overflow-wrap: anywhere; }
 
 #s3-w { min-height:48px; }
+
+/* ---------- table, worked examples, Q&A ---------- */
+.sub{font-size:18px;line-height:1.4;margin:24px 0 8px}
+.cmp{width:100%;border-collapse:collapse;margin:14px 0 18px;font-size:15px}
+.cmp th,.cmp td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+.cmp thead th{color:var(--accent)}
+.cmp tbody th{font-weight:600;color:var(--text)}
+.calc{color:#c9d4e2;font-size:16px;margin:10px 0 18px;padding-left:1.4em}
+.calc li{margin:4px 0}
+@media(max-width:520px){.cmp{font-size:13px}.cmp th,.cmp td{padding:6px 5px}}

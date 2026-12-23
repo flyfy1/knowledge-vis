@@ -45,15 +45,17 @@
       "developer": "Codex",
       "edition": "codex-20261026",
       "kind": "revised",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "88654398b17a6b4710849eac790c5da77d34a89c",
       "scope": {
         "zh": "共振、频率响应与稳态边界说明",
         "en": "Resonance, frequency response and steady-state boundaries"
       },
       "originalAuthorship": "not asserted; prior contributions retained",
       "path": "signal/systems/frequency-response/index.html",
-      "previousSourceRevision": "f60206b085b573f39957895900b60e7f92ba1a73",
-      "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
+      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "provenanceEvidence": "specs/reviews/frequency-response-search-rewrite-20261223.md",
+      "model": "model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6",
+      "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"
     },
     "integral": {
       "developer": "Codex",
@@ -446,7 +448,7 @@
       "developer": "Alberto (Muse)",
       "edition": "muse-linear-transform-20261029",
       "kind": "original",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "8700a9b5488eb8e8127b2d11de92c2e29b8763ee",
       "scope": {
         "zh": "从零写出二维线性变换课：网格变形、基向量记账、行列式读面积、可逆与坍缩、组合顺序",
         "en": "Wrote the 2D linear-map lesson from scratch: grid deformation, basis bookkeeping, determinant as area, invertible vs collapsed maps, composition order"
@@ -454,7 +456,9 @@
       "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md",
       "path": "math/linear-algebra/linear-transform/index.html",
       "originalSourceRevision": "fec9407f4127c63c9c5ec4753537cbc277e9852c",
-      "previousSourceRevision": "fec9407f4127c63c9c5ec4753537cbc277e9852c"
+      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "model": "model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6",
+      "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"
     },
     "cc-convolution": {
       "developer": "Claude Code",
@@ -4496,8 +4500,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-bridges-stand-20261202",
       "kind": "original",
-      "sourceRevision": "585b481a33eec406b10f05e80a2866226632b0ae",
-      "previousSourceRevision": "60aaeea08c266863f4313bcaa67377ac65f49940",
+      "sourceRevision": "2b9024342e30924334ce588a2adc1a09818a0087",
+      "previousSourceRevision": "585b481a33eec406b10f05e80a2866226632b0ae",
       "scope": {
         "zh": "整篇长文从零编写：每个节点上，力都要抵消；梁怎么弯：弯矩和截面形状；细长的柱子不是被压碎的，是被压弯的；拱、悬索和斜拉：让材料只受拉或只受压；放大一倍为什么不行；风、人群和共振；留多少余量：安全系数与疲劳；前沿在哪（2026 年 12 月）：最长跨度、健康监测、垮塌调查",
         "en": "Whole essay written from scratch: Force balance at every joint; How a beam bends: bending moment and section shape; Slender columns are not crushed, they buckle; Arches, cables and cable-stays: keeping material in tension or compression; Why you cannot simply scale a bridge up; Wind, crowds and resonance; How much margin to leave: safety factors and fatigue; Where the frontier is (December 2026): record spans, health monitoring, collapse investigations"
@@ -4987,6 +4991,21 @@
       "path": "society/population/why-fewer-babies/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default"
+    },
+    "why-planes-fly": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-planes-fly-20261222",
+      "kind": "original",
+      "sourceRevision": "2b9024342e30924334ce588a2adc1a09818a0087",
+      "previousSourceRevision": "5615e1066aea0bb538a9610d92fe963fa2e9f80b",
+      "scope": {
+        "zh": "整篇长文从零编写：机翼上面的空气为什么更快？常见解释错在哪；升力是怎么产生的：压强差，还是把空气往下推？；是什么让上表面的空气更快？；飞机为什么会失速？；飞机的阻力从哪来？；机翼为什么要做得又细又长？；发动机全停了，飞机还能飞多远？；喷气发动机的推力从哪来？；飞机能飞多远？；未来的飞机会是什么样？（2026）；坐在窗边能看到什么？",
+        "en": "Whole essay written from scratch: Why does air move faster over a wing? The usual answer is wrong; How do wings generate lift: pressure difference, or pushing air down?; What makes the air above a wing faster?; Why do planes stall?; What causes drag on an airplane?; Why are airplane wings long and thin?; How far can a plane glide without engines?; How do jet engines produce thrust?; How far can a plane fly on its fuel?; What will planes look like in the future? (2026); What can you see from a window seat?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-22 from model knowledge; reviewed on 2026-12-22 by a separate Claude Code session (claude-opus-5-6), which looked up the accident reports and the programme status and corrected both editions, see the page BRIEF.md",
+      "path": "engineering/flight/why-planes-fly/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

@@ -3,20 +3,47 @@ lang: en
 ---
 
 ::: strings
-docTitle: Frequency Response & Filters · The Picky Box · One Interaction per Step
+docTitle: "Frequency Response: Bode Plots, Cutoff and Filter Design"
 back: ← Knowledge Index
 pageTitle: Frequency Response & Filters · The Picky Box
 tagline: An LTI box answers a sine wave with a sine wave of the same frequency — only scaled, only delayed. Plot the pass rate |H(ω)| and the lateness φ(ω) against frequency and you have the box’s entire character: its frequency response. It is both a system’s medical report and a filter’s blueprint — filtering is just being picky by frequency. Every curve on this page is measured and computed live.
 foot: knowledge.integ.life · Frequency Response & Filters — one interaction per step
 :::
 
-## A box that is picky by frequency {#step0 h2=s0t}
+## What is frequency response? {#step0 h2=s0t}
 
 ::: strings
 nav0: 0 The Picky Box
 :::
 
 Step 0 · The Hook {#s0k .step-kicker i18n=text}
+
+**Frequency response** tells you what a system does to a sine wave of each frequency: how much it scales the wave, |H(ω)|, and how far it shifts the wave in time, the phase φ(ω). It applies to **linear time-invariant (LTI)** systems, which always answer a sine with a sine of the same frequency. A **filter** is a system whose frequency response is chosen on purpose, to keep some frequencies and hold back others. {#s0a .explain}
+
+::: html step0-4
+ftH1: "Filter"
+ftH2: "Lets through"
+ftH3: "Holds back"
+ftH4: "Try it in"
+ft1: "Low-pass"
+ft1a: "Slow changes"
+ft1b: "Fast changes, such as hiss"
+ft1c: "step 1"
+ft2: "High-pass"
+ft2a: "Fast changes"
+ft2b: "Slow drift and constant offsets"
+ft2c: "step 5"
+ft3: "Band-pass"
+ft3a: "One band around a peak"
+ft3b: "Everything well above or below it"
+ft3c: "step 5"
+ft4: "Moving average"
+ft4a: "Slow changes"
+ft4b: "Its zero frequencies completely, other fast changes in part"
+ft4c: "step 3"
+:::
+
+A box that is picky by frequency {#s0h .sub tag=h3 i18n=text}
 
 Start with a box of unknown principle. The top trace is a **slow, clean sine wave** buried under a layer of **fast, fine noise**. Feed it through the box and look at the output — most of the noise is gone, the slow wave is almost untouched. The box has never seen this waveform. How does it know what to keep and what to throw away? <a class="fourier-link" href="../../transforms/fourier/#step5">Who splits a signal into these frequencies: the spectrum step on the Fourier page →</a> {#s0e .explain}
 
@@ -40,7 +67,7 @@ start: Start exploring ↓
 ::: strings
 s0ro: f = <span>{f} Hz</span> · measured pass rate |H| = <span>{g}</span> (steady-state amplitude ratio from a time-domain simulation) · <span>{n}</span> frequency points measured so far
 cv0In: Input: 0.5 Hz sine + 7 Hz noise
-cv0Out: Output: noise mostly blocked, slow wave survives
+cv0Out: Output: slow wave kept, most noise gone
 cv0InTone: Probe sine (input)
 cv0OutTone: The box’s answer (output)
 cvFreq: Frequency f (Hz, log axis)
@@ -68,7 +95,7 @@ s1cardA: Analytic card · from the formula
 s1cardB: Measured card · from the waveform
 :::
 
-Look closely at ω = ωc = 1: |H| is exactly 1/√2 ≈ 0.707 and φ is exactly −45°. This frequency is the **cutoff**, and the next step’s whole Bode plot revolves around it. One definition, stated plainly: “measured” means **steady state** — the brief switch-on transient does not count. The simulation lets the circuit run for 6τ plus several periods before measuring, and the reviewers use the same convention (the method is printed under the measured card). {#s1hint .hint}
+Look closely at ω = ωc = 1: |H| is exactly 1/√2 ≈ 0.707 and φ is exactly −45°. This frequency is the **cutoff**, and the next step’s whole Bode plot revolves around it. One definition, stated plainly: “measured” means **steady state** — the brief switch-on transient does not count. The simulation lets the circuit run for 6τ plus several periods before measuring (the method is printed under the measured card). {#s1hint .hint}
 
 ::: strings
 s1anaSub: |H| = 1/√(1+(ωτ)²), φ = −atan(ωτ)
@@ -98,7 +125,36 @@ s2quizT: Reading drill: don’t compute — read
 s2quizNext: Next question
 :::
 
-The Bode trick: the curve is flat at 0 dB at low frequency, then past ωc it hugs the −20 dB/dec ramp — so if you know where ωc sits, you can sketch the whole curve freehand to within a dB or two. Two such stages ideally cascaded give a −40 dB/dec ramp (step 6 uses this; “ideal” because a real passive cascade loads its predecessor — stages need a buffer between them). {#s2hint .hint}
+Values worth remembering for a first-order low-pass {#s2h .sub tag=h3 i18n=text}
+
+::: html step2-2
+btH1: "ω / ωc"
+btH2: "|H|"
+btH3: "In decibels"
+btH4: "Phase φ"
+bt1: "0.1"
+bt1a: "0.995"
+bt1b: "−0.04 dB"
+bt1c: "−5.7°"
+bt2: "0.5"
+bt2a: "0.894"
+bt2b: "−0.97 dB"
+bt2c: "−26.6°"
+bt3: "1"
+bt3a: "0.707"
+bt3b: "−3.01 dB"
+bt3c: "−45.0°"
+bt4: "2"
+bt4a: "0.447"
+bt4b: "−6.99 dB"
+bt4c: "−63.4°"
+bt5: "10"
+bt5a: "0.100"
+bt5b: "−20.04 dB"
+bt5c: "−84.3°"
+:::
+
+The Bode trick: the curve is flat at 0 dB at low frequency, then past ωc it hugs the −20 dB/dec ramp — so if you know where ωc sits, you can sketch the whole curve with two straight lines. The sketch is off by at most about 3 dB, and that happens right at ωc. Two such stages ideally cascaded give a −40 dB/dec ramp (step 6 uses this; “ideal” because a real passive cascade loads its predecessor — stages need a buffer between them). {#s2hint .hint}
 
 ::: strings
 s2ro: τ = RC = <span>{tau} s</span> · ωc = <span>{wc} rad/s</span> · at ωc: |H| = <span>0.7071 (−3.01 dB)</span>, φ = <span>−45.0°</span> · high-frequency slope (numerical difference between 10ωc and 100ωc) = <span>{slope} dB/dec</span>
@@ -155,7 +211,7 @@ nav4: 4 Phase Wrecks Waveforms
 
 Step 4 · Phase {#s4k .step-kicker i18n=text}
 
-The first three steps stared at |H|. Now the other half of the character: **phase**. Two boxes compete: a **pure delay** (|H| identically 1 — it cuts no frequency at all — with phase −ωτ<sub>d</sub> growing linearly with frequency) and the **RC low-pass** (|H| cuts the highs, and its phase −atan(ωτ) is bent). Feed both the same pulse train: the delay’s output is merely late, its **shape identical**; the RC output has rounded edges and a tail — because its frequency components are delayed by different amounts, the formation they marched in with falls apart. Below are the two phase curves and the RC’s **group delay** τ<sub>g</sub>(ω) = −dφ/dω, computed by numerically differentiating the phase formula: it varies with frequency, and that variation is exactly why the formation breaks up. {#s4e .explain}
+The first three steps stared at |H|. Now the other half of the character: **phase**. Two boxes compete: a **pure delay** (|H| identically 1 — it cuts no frequency at all — with phase −ωτ<sub>d</sub> growing linearly with frequency) and the **RC low-pass** (|H| cuts the highs, and its phase −atan(ωτ) is bent). Feed both the same pulse train: the delay’s output is merely late, its **shape identical**; the RC output has rounded edges and a tail. Two things cause that: its high frequencies come out weaker, and its components are delayed by different amounts, so they no longer line up. Below are the two phase curves and the RC’s **group delay** τ<sub>g</sub>(ω) = −dφ/dω, computed by numerically differentiating the phase formula: it varies with frequency, and that variation is the part of the damage that phase does. {#s4e .explain}
 
 ::: html step4-1
 s4sigLab: Test signal
@@ -164,7 +220,7 @@ s4sigSquare: Square wave
 s4tauLab: Delay τd / RC τ (one shared slider)
 :::
 
-Judging by |H| alone breeds two illusions: that a delay “changes nothing” (it changes time itself), and that the RC “only turns the volume down” (it scrambles the waveform). In audio, phase distortion muffles the sound; in images, the equivalent effect blurs edges. **Magnitude decides whether each frequency is still present; phase decides whether they still recognize each other when they come back.** One more convention: the RC waveform above is the 0–8 s steady segment obtained by **pre-integrating the circuit from rest for 8 s**, after the transient has essentially died out — not the full switch-on transient from zero. The comparison is about steady-state shape-keeping versus deformation, so the switch-on moment is deliberately excluded. {#s4hint .hint}
+Judging by |H| alone breeds two illusions: that a delay “changes nothing” (it changes time itself), and that the RC “only turns the volume down” (it scrambles the waveform). In audio, losing the highs makes sound dull, while uneven delays can smear sharp attacks such as drum hits. **Magnitude decides whether each frequency is still present; phase decides whether they still recognize each other when they come back.** One more convention: the RC waveform above is the 0–8 s steady segment obtained by **pre-integrating the circuit from rest for 8 s**, after the transient has essentially died out — not the full switch-on transient from zero. The comparison is about steady-state shape-keeping versus deformation, so the switch-on moment is deliberately excluded. {#s4hint .hint}
 
 ::: strings
 s4ro: τ = <span>{tau} s</span> · pure delay: |H| ≡ <span>1 (0 dB)</span>, φ(ω) = −ωτ, group delay constantly τ · RC: group delay falls from <span>{gd0} s</span> at ω=0 to <span>{gd2} s</span> at ω=2 — unequal lateness, so the waveform must deform
@@ -264,3 +320,74 @@ cv6Db: |H(f)| (dB)
 cv6Spec1: −1 dB line
 cv6Spec2: −20 dB line
 :::
+
+## How do you calculate a frequency response? {#step7 h2=s7t}
+
+::: strings
+nav7: 7 Worked examples
+:::
+
+Step 7 · Worked examples {#s7k .step-kicker i18n=text}
+
+Example 1: an RC low-pass with R = 1.6 kΩ and C = 1 µF, fed a 2 V sine at 50 Hz {#s7h1 .sub tag=h3 i18n=text}
+
+::: html step7-1
+ex1: "Time constant: τ = RC = 1600 × 0.000001 = 0.0016 s"
+ex2: "Cutoff: fc = 1/(2πRC) ≈ 99.5 Hz"
+ex3: "Pass rate at 50 Hz: |H| = 1/√(1 + (50/99.5)²) ≈ 0.893, so 2 V comes out as about 1.79 V"
+ex4: "Phase at 50 Hz: −atan(50/99.5) ≈ −26.7°, which is a delay of (26.7/360) × 20 ms ≈ 1.5 ms"
+:::
+
+Example 2: why one RC stage fails the step 6 test {#s7h2 .sub tag=h3 i18n=text}
+
+::: html step7-2
+ex5: "Lose at most 1 dB at 50 Hz: fc must be at least 98.3 Hz"
+ex6: "Lose at least 20 dB at 500 Hz: fc must be at most 50.3 Hz"
+ex7: "No fc satisfies both. With fc = 100 Hz the losses are 0.97 dB and only 14.15 dB"
+:::
+
+Example 3: two buffered RC stages {#s7h3 .sub tag=h3 i18n=text}
+
+::: html step7-3
+ex8: "With fc = 150 Hz, each stage loses 0.46 dB at 50 Hz and 10.83 dB at 500 Hz"
+ex9: "Two stages lose 0.92 dB and 21.66 dB, so both limits are met. Any fc from about 143.2 to 166.6 Hz works"
+:::
+
+Example 4: an 8-point moving average at 4000 samples per second {#s7h4 .sub tag=h3 i18n=text}
+
+::: html step7-4
+ex10: "Zeros sit at multiples of 4000/8 = 500 Hz, so the interference is removed completely"
+ex11: "At 50 Hz the loss is only 0.14 dB"
+:::
+
+## Questions people ask about frequency response {#step8 h2=s8t}
+
+::: strings
+nav8: 8 Q&A
+:::
+
+Step 8 · Questions and common mistakes {#s8k .step-kicker i18n=text}
+
+What does the cutoff frequency mean? {#q1 .sub tag=h3 i18n=text}
+
+It is where the output amplitude has dropped to 1/√2 ≈ 0.707 of its passband value, or −3 dB. Power goes with amplitude squared, so half the power gets through. It is not a wall: frequencies just above it still pass, only weaker. {#a1 .explain}
+
+Why does a first-order filter fall at 20 dB per decade? {#q2 .sub tag=h3 i18n=text}
+
+Far above the cutoff, |H| ≈ ωc/ω. Ten times the frequency then gives one tenth of the amplitude, and 20·log₁₀(1/10) = −20 dB. Each extra ideal stage adds another 20 dB per decade. {#a2 .explain}
+
+What is the difference between a transfer function and a frequency response? {#q3 .sub tag=h3 i18n=text}
+
+The transfer function H(s) is defined for complex s. For a stable system, the frequency response is its value along the imaginary axis, s = jω. [[laplace#step2|Laplace transform, step 2]] shows that cut. Digital filters use the unit circle instead, as in [[z-transform#step6|Z-transform, step 6]]. {#a3 .explain}
+
+How is it related to the impulse response? {#q4 .sub tag=h3 i18n=text}
+
+They hold the same information. The frequency response is the Fourier transform of the impulse response. [[lti-systems#step2|LTI systems, step 2]] shows why the impulse response is enough, and [[convolution#step6|convolution, step 6]] shows why filtering is multiplication in frequency. {#a4 .explain}
+
+Does every system have a frequency response? {#q5 .sub tag=h3 i18n=text}
+
+Not in this sense. An amplifier that clips turns one sine into several frequencies, so no single number per frequency describes it. The system must be linear and must not change with time. {#a5 .explain}
+
+Is resonance a frequency response? {#q6 .sub tag=h3 i18n=text}
+
+Yes. A lightly damped swing or spring responds most strongly near one frequency. [[resonance#step3|Resonance, step 3]] draws the curve for a mass on a spring. {#a6 .explain}

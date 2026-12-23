@@ -63,7 +63,7 @@ s2step: "Step 2 · "
 s2k: The ledger with friction
 :::
 
-<b>This step answers: how does friction change the energy ledger?</b> Sliding friction does work that turns mechanical energy into internal energy (heat). The cart rolls back and forth, each time reaching a lower peak, until it rests in the valley. The red bar Q is the heat produced so far, and E<sub>p</sub> + E<sub>k</sub> + Q always equals the starting energy: nothing disappears, it is only transferred. Friction here is μ × the normal force; drag μ to see how fast the cart stops. Press Play. {#s2e .explain}
+<b>This step answers: how does friction change the energy ledger?</b> Sliding friction does work that turns mechanical energy into internal energy (heat). The cart rolls back and forth, each time reaching a lower peak, until it rests in the valley. The red bar Q is the heat produced so far, and E<sub>p</sub> + E<sub>k</sub> + Q always equals the starting energy: nothing disappears, it is only transferred. Friction here is μ × the normal force; drag μ to see how fast the cart stops. Press Play. A plane with its engines off keeps the same ledger: drag takes a little energy each metre and losing height pays for it, which is why it can glide a long way (see [[why-planes-fly#ch7|How Do Planes Fly?, chapter 7]]). {#s2e .explain}
 
 ::: html step2-2
 s2cv: The cart sliding back and forth on the track with bars for potential, kinetic and heat

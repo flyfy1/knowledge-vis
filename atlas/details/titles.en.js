@@ -190,14 +190,21 @@ Activation energy and the Arrhenius law
 DNA replication, transcription and translation
 Enzymes: biological catalysts
 Gravity and orbits
+Two accounts of lift: pressure difference and downward momentum
 PID control · present, past and trend
 Equilibrium at the joints: which truss members pull and which push
 Second-order step response · damping ratio and natural frequency
 Bending moment, second moment of area and the I-beam
+Circulation and the Kutta condition: why the top is faster
 Euler buckling: slender struts bend before they crush
+Angle of attack and stall
 Arches, cables and cable-stays: shapes in pure compression or pure tension
+Lift-to-drag ratio, two kinds of drag and glide ratio
+Induced drag, wingtip vortices and aspect ratio
 Self-weight and the limit on span: the square–cube law applied to bridges
+The Breguet range equation
 Bridge vibration: damping, tuned mass dampers and negative damping
+The future of aircraft (2026)
 Safety factors, probability of failure and metal fatigue
 The bridge frontier (December 2026): record spans, health monitoring and collapse investigations
 Attention mechanism

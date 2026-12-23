@@ -1,0 +1,97 @@
+{
+  "slug": "why-planes-fly",
+  "path": "engineering/flight/why-planes-fly/",
+  "category": "engineering",
+  "subtopic": "flight",
+  "stage": "senior",
+  "title": { "zh": "飞机为什么能飞", "en": "How Do Planes Fly?" },
+  "desc": {
+    "zh": "飞机能飞，是因为机翼不停地把空气往下推，空气也以同样大的力往上托机翼。这篇讲清“等时说”错在哪、升力从哪来、为什么会失速、没有动力能滑多远、航程由什么决定。",
+    "en": "Planes fly because their wings keep pushing air down, and the air pushes back up. What makes lift, why the equal-time story is wrong, and why planes stall."
+  },
+  "tags": [
+    { "zh": "空气动力学", "en": "Aerodynamics" },
+    { "zh": "飞行", "en": "Flight" },
+    { "zh": "流体", "en": "Fluids" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "lift-momentum-pressure",
+      "anchor": "#ch2",
+      "title": { "zh": "升力的两本账：压强差与向下的动量", "en": "Two accounts of lift: pressure difference and downward momentum" },
+      "desc": { "zh": "机翼上下表面的压强差，和空气每秒得到的向下动量，是同一个力。围着机翼画一个盒子，两者的份额随盒子形状改变，总和总是升力。", "en": "The pressure difference on a wing and the downward momentum given to the air each second are one force. Draw a box round the wing: the split depends on the box, the total is always the lift." },
+      "aliases": {
+        "zh": ["飞机靠什么飞起来", "升力是怎么产生的", "机翼升力", "升力", "下洗气流", "伯努利原理和升力", "机翼把空气往下推"],
+        "en": ["why do planes fly", "how do airplanes fly", "how do wings generate lift", "what causes lift", "aerodynamic lift", "downwash", "Bernoulli vs Newton lift"]
+      },
+      "relatedPages": ["newton-laws", "pressure", "momentum-collision"]
+    },
+    {
+      "id": "circulation-kutta-condition",
+      "anchor": "#ch3",
+      "title": { "zh": "环量与库塔条件：上表面为什么更快", "en": "Circulation and the Kutta condition: why the top is faster" },
+      "desc": { "zh": "后缘的平顺条件选定绕机翼的环量，环量让上面快、下面慢；升力等于密度乘速度乘环量。空气不需要同时到达后缘。", "en": "Smooth flow off the back edge fixes the circulation round a wing, which speeds up the top and slows the bottom; lift is density times speed times circulation. The two streams do not arrive together." },
+      "aliases": {
+        "zh": ["环量", "库塔条件", "库塔茹科夫斯基定理", "等时说", "机翼上表面空气为什么快", "茹科夫斯基翼型"],
+        "en": ["Kutta condition", "Kutta–Joukowski theorem", "circulation around a wing", "equal transit time theory", "why does air move faster over a wing", "Joukowski aerofoil", "Joukowsky airfoil"]
+      },
+      "relatedPages": ["pressure", "momentum-collision"]
+    },
+    {
+      "id": "stall-angle-of-attack",
+      "anchor": "#ch4",
+      "title": { "zh": "迎角与失速", "en": "Angle of attack and stall" },
+      "desc": { "zh": "升力随迎角增加，到临界迎角时气流分离，升力下降。失速速度随转弯、重量和高度变化；失速和发动机停转无关。", "en": "Lift grows with angle of attack until the flow separates at a critical angle and lift falls. Stall speed changes with bank, weight and altitude; a stall is not an engine failure." },
+      "aliases": {
+        "zh": ["失速", "飞机为什么会失速", "迎角", "攻角", "失速速度", "气流分离", "边界层分离"],
+        "en": ["why do planes stall", "aircraft stall", "aerodynamic stall", "angle of attack", "stall speed", "flow separation", "critical angle of attack"]
+      },
+      "relatedPages": ["similarity-scaling"]
+    },
+    {
+      "id": "lift-to-drag-glide-ratio",
+      "anchor": "#ch5",
+      "title": { "zh": "升阻比、两种阻力与滑翔比", "en": "Lift-to-drag ratio, two kinds of drag and glide ratio" },
+      "desc": { "zh": "寄生阻力随速度上升，诱导阻力随速度下降，两者相等时升阻比最大；无动力时，前进距离与下降高度之比就等于升阻比，与重量无关。", "en": "Parasite drag rises with speed and induced drag falls; the lift-to-drag ratio peaks where they are equal. With no power, distance per height lost equals that ratio, whatever the weight." },
+      "aliases": {
+        "zh": ["升阻比", "滑翔比", "寄生阻力", "飞机没有动力能飞多远", "发动机停了飞机会掉下来吗", "飞机的阻力"],
+        "en": ["lift to drag ratio", "glide ratio", "drag polar", "parasite drag", "how far can a plane glide", "can a plane fly without engines", "best glide speed"]
+      },
+      "relatedPages": ["mechanical-energy"]
+    },
+    {
+      "id": "induced-drag-wingspan",
+      "anchor": "#ch6",
+      "title": { "zh": "诱导阻力、翼尖涡与展弦比", "en": "Induced drag, wingtip vortices and aspect ratio" },
+      "desc": { "zh": "翼展越大，每秒推动的空气越多，制造升力的能量代价越小：重量和速度不变时，诱导阻力与翼展的平方成反比。", "en": "A longer span moves more air each second, so lift costs less energy: at fixed weight and speed, induced drag falls with the square of the span." },
+      "aliases": {
+        "zh": ["诱导阻力", "翼尖涡", "翼尖小翼", "展弦比", "机翼为什么细长", "飞机尾流", "大雁为什么排成人字形"],
+        "en": ["induced drag", "wingtip vortices", "winglets", "aspect ratio wing", "why are airplane wings long", "wake turbulence", "why do geese fly in a V"]
+      },
+      "relatedPages": ["why-bridges-stand", "similarity-scaling"]
+    },
+    {
+      "id": "breguet-range",
+      "anchor": "#ch9",
+      "title": { "zh": "布雷盖航程公式", "en": "The Breguet range equation" },
+      "desc": { "zh": "航程等于能量密度、总效率、升阻比与重量比的对数相乘。燃料越烧越轻，电池不会，这是电动飞机飞不远的第二个原因。", "en": "Range is energy density times efficiency times lift-to-drag ratio times the log of the weight ratio. Fuel burns off and batteries do not, the second reason electric planes have short range." },
+      "aliases": {
+        "zh": ["布雷盖公式", "布雷盖航程公式", "飞机能飞多远", "飞机航程", "电动飞机为什么飞不远"],
+        "en": ["Breguet range equation", "how far can a plane fly", "aircraft range", "why are there no electric planes", "electric aircraft range"]
+      },
+      "relatedPages": ["carnot-cycle", "exponents-logarithms"]
+    },
+    {
+      "id": "flight-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "未来的飞机（2026）", "en": "The future of aircraft (2026)" },
+      "desc": { "zh": "更长的翼展、更大的风扇、更轻的能源：复合材料机翼、编队飞行、支撑翼、开式风扇、翼身融合与氢，按证据强弱分级。", "en": "Longer spans, bigger fans, lighter energy: composite wings, formation flight, truss-braced wings, open fans, blended wing bodies and hydrogen, sorted by evidence." },
+      "aliases": {
+        "zh": ["未来的飞机", "翼身融合", "开式风扇", "支撑翼飞机", "氢动力飞机"],
+        "en": ["future of aircraft", "blended wing body", "open fan engine", "truss-braced wing", "hydrogen aircraft"]
+      },
+      "relatedPages": ["why-bridges-stand"]
+    }
+  ]
+}

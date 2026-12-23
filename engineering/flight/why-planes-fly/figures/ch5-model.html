@@ -1,0 +1,21 @@
+<figure class="lab" id="lab5">
+  <h3 data-i18n="ch5.model.title"></h3>
+  <p class="how" data-i18n="ch5.model.how"></p>
+  <div class="seg" role="radiogroup" data-i18n-aria="ch5.seg.lbl"><span class="lbl" data-i18n="ch5.seg.lbl"></span><label><input type="radio" name="c5p" value="liner" checked><span data-i18n="ch5.seg.liner"></span></label><label><input type="radio" name="c5p" value="light"><span data-i18n="ch5.seg.light"></span></label><label><input type="radio" name="c5p" value="glider"><span data-i18n="ch5.seg.glider"></span></label></div>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch5.ctl.v"></span><input type="range" id="c5V" min="130" max="290" step="1" value="230"><output id="c5Vo" for="c5V"></output></label>
+    <label class="rng"><span data-i18n="ch5.ctl.ar"></span><input type="range" id="c5Ar" min="5" max="30" step="0.5" value="10"><output id="c5Aro" for="c5Ar"></output></label>
+    <label class="rng"><span data-i18n="ch5.ctl.m"></span><input type="range" id="c5M" min="40000" max="80000" step="1000" value="70000"><output id="c5Mo" for="c5M"></output></label>
+    <label class="rng"><span data-i18n="ch5.ctl.h"></span><input type="range" id="c5H" min="0" max="12000" step="500" value="11000"><output id="c5Ho" for="c5H"></output></label>
+  </div>
+  <canvas class="cv tall" id="c5Cv" role="img" data-i18n-aria="ch5.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch5.read.dp"></span><b id="c5Dp" class="c"></b></div>
+    <div><span data-i18n="ch5.read.di"></span><b id="c5Di" class="v"></b></div>
+    <div><span data-i18n="ch5.read.ld"></span><b id="c5Ld" class="g"></b></div>
+    <div><span data-i18n="ch5.read.best"></span><b id="c5Vb" class="n"></b></div>
+    <div><span data-i18n="ch5.read.max"></span><b id="c5Max" class="n"></b></div>
+    <div><span data-i18n="ch5.read.dist"></span><b id="c5Dist" class="g"></b></div>
+  </div>
+  <p class="say" id="c5Say" aria-live="polite"></p>
+</figure>

@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1466,
-    "edges": 2586,
+    "nodes": 1473,
+    "edges": 2601,
     "trails": 14,
     "questions": 124,
-    "fragments": 312
+    "fragments": 313
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -14907,6 +14907,104 @@
       ]
     },
     {
+      "concept": "lift-momentum-pressure",
+      "page": "newton-laws",
+      "taughtBy": [
+        "newton-laws"
+      ]
+    },
+    {
+      "concept": "lift-momentum-pressure",
+      "page": "pressure",
+      "taughtBy": [
+        "pressure"
+      ]
+    },
+    {
+      "concept": "lift-momentum-pressure",
+      "page": "momentum-collision",
+      "taughtBy": [
+        "momentum-collision"
+      ]
+    },
+    {
+      "concept": "circulation-kutta-condition",
+      "page": "pressure",
+      "taughtBy": [
+        "pressure"
+      ]
+    },
+    {
+      "concept": "circulation-kutta-condition",
+      "page": "momentum-collision",
+      "taughtBy": [
+        "momentum-collision"
+      ]
+    },
+    {
+      "concept": "stall-angle-of-attack",
+      "page": "similarity-scaling",
+      "taughtBy": [
+        "similarity-scaling"
+      ]
+    },
+    {
+      "concept": "lift-to-drag-glide-ratio",
+      "page": "mechanical-energy",
+      "taughtBy": [
+        "mechanical-energy"
+      ]
+    },
+    {
+      "concept": "induced-drag-wingspan",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "induced-drag-wingspan",
+      "page": "similarity-scaling",
+      "taughtBy": [
+        "similarity-scaling"
+      ]
+    },
+    {
+      "concept": "breguet-range",
+      "page": "carnot-cycle",
+      "taughtBy": [
+        "carnot-cycle"
+      ]
+    },
+    {
+      "concept": "breguet-range",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "flight-frontier",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
       "concept": "paradox-of-thrift",
       "page": "scarcity-moves",
       "taughtBy": [
@@ -16069,22 +16167,22 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3264894,
+  "sizeBytes": 3281390,
   "questionsBytes": 173006,
-  "combinedBytes": 3437900,
-  "indexBytes": 59019,
+  "combinedBytes": 3454396,
+  "indexBytes": 59261,
   "chunkBytes": {
     "math.nodes": 67019,
-    "math.edges": 199430,
+    "math.edges": 200502,
     "math.questions": 36438,
     "waves.nodes": 74385,
-    "waves.edges": 157457,
+    "waves.edges": 158983,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
-    "circuits.edges": 83251,
+    "circuits.edges": 83865,
     "circuits.questions": 12351,
-    "systems.nodes": 30292,
-    "systems.edges": 108246,
+    "systems.nodes": 36301,
+    "systems.edges": 116622,
     "systems.questions": 21577,
     "measurement.nodes": 46144,
     "measurement.edges": 181797,
@@ -16108,12 +16206,12 @@
     "tech.edges": 103872,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 55364,
-    "titles.en": 64755
+    "titles.zh": 55600,
+    "titles.en": 65063
   },
   "titleBytes": {
-    "zh": 55364,
-    "en": 64755
+    "zh": 55600,
+    "en": 65063
   },
-  "upfrontBytes": 123774
+  "upfrontBytes": 124324
 }

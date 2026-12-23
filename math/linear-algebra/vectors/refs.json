@@ -6,6 +6,11 @@
    "from": "s1e",
    "to": "newton-laws",
    "anchor": "step2"
+  },
+  {
+   "from": "s2e",
+   "to": "linear-transform",
+   "anchor": "step0"
   }
  ],
  "backlinks": [
@@ -24,6 +29,15 @@
     {
      "from": "ch1",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "linear-transform",
+   "links": [
+    {
+     "from": "step6",
+     "to": "step2"
     }
    ]
   }

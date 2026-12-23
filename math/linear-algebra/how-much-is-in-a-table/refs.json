@@ -152,10 +152,18 @@
      "to": "ch4"
     }
    ]
+  },
+  {
+   "from": "linear-transform",
+   "links": [
+    {
+     "from": "step6",
+     "to": "ch1"
+    }
+   ]
   }
  ],
  "related": [
-  "linear-transform",
   "eigenvectors",
   "how-pixels-reach-a-screen",
   "inside-a-phone",

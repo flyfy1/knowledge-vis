@@ -1,0 +1,185 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-planes-fly",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "newton-laws",
+   "anchor": "step4"
+  },
+  {
+   "from": "hero.note",
+   "to": "pressure",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "momentum-collision",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch4.p7",
+   "to": "similarity-scaling",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "why-planes-fly",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "why-bridges-stand",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch7.p1",
+   "to": "mechanical-energy",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "why-planes-fly",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "carnot-cycle",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "exponents-logarithms",
+   "anchor": null
+  },
+  {
+   "from": "ch9.limit",
+   "to": "atmospheric-circulation",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch11.p.bump",
+   "to": "why-we-choose-badly",
+   "anchor": "ch6"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "why-bridges-stand",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "similarity-scaling",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "pressure",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "mechanical-energy",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "newton-laws",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "carnot-cycle",
+   "links": [
+    {
+     "from": "step7",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "momentum-collision",
+  "exponents-logarithms"
+ ],
+ "bindings": [
+  "ch1.pathPct",
+  "ch1.clEq",
+  "ch1.clNeed",
+  "ch1.short",
+  "ch1.up",
+  "ch1.lo",
+  "ch1.behind",
+  "ch2.press",
+  "ch2.sea",
+  "ch2.air",
+  "ch2.w",
+  "ch2.tall",
+  "ch2.wide",
+  "ch3.cl",
+  "ch3.cl0",
+  "ch3.sym0",
+  "ch4.aMax",
+  "ch4.cMax",
+  "ch4.a50",
+  "ch4.a30",
+  "ch4.vs",
+  "ch4.vsk",
+  "ch4.vs60",
+  "ch4.vs3",
+  "ch5.dp",
+  "ch5.di",
+  "ch5.d",
+  "ch5.w",
+  "ch5.ld",
+  "ch5.vBest",
+  "ch5.ldMax",
+  "ch5.d160",
+  "ch6.b",
+  "ch6.diHalf",
+  "ch6.diDouble",
+  "ch6.ld20",
+  "ch7.liner",
+  "ch7.sink",
+  "ch7.sink0",
+  "ch7.v70",
+  "ch7.v50",
+  "ch7.light",
+  "ch7.glider",
+  "ch7.gliderKm",
+  "ch8.dv1",
+  "ch8.dv2",
+  "ch8.eff1",
+  "ch8.eff2",
+  "ch8.waste",
+  "ch8.sound",
+  "ch9.r25",
+  "ch9.r40",
+  "ch9.last",
+  "ch9.batt",
+  "ch9.dens",
+  "ch9.r10",
+  "ch10.span"
+ ]
+}

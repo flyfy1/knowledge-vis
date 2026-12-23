@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1854 linked page pairs · 1112 covered by an atlas edge · 14 with no concept on one side · **728 to do**.
+1874 linked page pairs · 1130 covered by an atlas edge · 14 with no concept on one side · **730 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -410,6 +410,7 @@ anchor; a link to the page top has no anchor).
 
 ## 频率响应与滤波 · 按频率挑食的盒子 / Frequency Response & Filters · A Box That Eats by Frequency → Z 变换 · 把 s 平面卷成单位圆 / The Z-Transform · Rolling the s-Plane into the Unit Circle
 
+- `frequency-response#step8` → `z-transform#step6`
 - `frequency-response#step6` → `z-transform#step6`
 
 ## 调制与频移 · 把信号搬上高频运走 / Modulation · Shipping Signals on a Carrier → 频率响应与滤波 · 按频率挑食的盒子 / Frequency Response & Filters · A Box That Eats by Frequency
@@ -2295,6 +2296,14 @@ anchor; a link to the page top has no anchor).
 - `who-pays-a-tariff` → `scarcity-moves#c3`: ? → comparative-advantage
 - `who-pays-a-tariff#ch4` → `scarcity-moves#c3`: ? → comparative-advantage
 - `who-pays-a-tariff#ch4` → `scarcity-moves#c1`: ? → opportunity-cost
+
+## 飞机为什么能飞 / How Do Planes Fly? → 大气环流与季风 · 风从哪里来 / Atmospheric Circulation & Monsoons · Where Winds Come From
+
+- `why-planes-fly#ch9` → `atmospheric-circulation#step3`: breguet-range → ?
+
+## 飞机为什么能飞 / How Do Planes Fly? → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
+
+- `why-planes-fly#ch11` → `why-we-choose-badly#ch6`: ? → availability-representativeness
 
 ## 桥为什么不塌 / Why Bridges Stand → 牛顿运动定律 · F = ma 是调出来的 / Newton’s Laws of Motion · F = ma, Tuned by Hand
 

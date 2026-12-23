@@ -1,7 +1,33 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "frequency-response",
- "refs": [],
+ "refs": [
+  {
+   "from": "a3",
+   "to": "laplace",
+   "anchor": "step2"
+  },
+  {
+   "from": "a3",
+   "to": "z-transform",
+   "anchor": "step6"
+  },
+  {
+   "from": "a4",
+   "to": "lti-systems",
+   "anchor": "step2"
+  },
+  {
+   "from": "a4",
+   "to": "convolution",
+   "anchor": "step6"
+  },
+  {
+   "from": "a6",
+   "to": "resonance",
+   "anchor": "step3"
+  }
+ ],
  "backlinks": [
   {
    "from": "why-notes-sound-good-together",
@@ -42,6 +68,10 @@
   {
    "from": "resonance",
    "links": [
+    {
+     "from": "step3",
+     "to": "step5"
+    },
     {
      "from": "step5",
      "to": "step0"

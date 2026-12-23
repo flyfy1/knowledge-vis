@@ -6,6 +6,16 @@
    "from": "final3",
    "to": "eigenvectors",
    "anchor": "step1"
+  },
+  {
+   "from": "a6",
+   "to": "how-much-is-in-a-table",
+   "anchor": "ch1"
+  },
+  {
+   "from": "a6",
+   "to": "vectors",
+   "anchor": "step2"
   }
  ],
  "backlinks": [
@@ -95,6 +105,10 @@
   {
    "from": "vectors",
    "links": [
+    {
+     "from": "step2",
+     "to": "step0"
+    },
     {
      "from": "step5",
      "to": "step0"

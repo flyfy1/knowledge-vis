@@ -69,7 +69,7 @@ s2step: "STEP 2 · "
 s2k: Stretch, reverse, subtract
 :::
 
-This step asks: what else can be done with vectors? **Scalar multiplication** k·a: the arrow’s length becomes |k| times as long; k &gt; 0 keeps the direction, k &lt; 0 reverses it, k = 0 gives the zero vector. **Subtraction** a − b is a + (−b): reverse b and add; the result is the arrow from the end of b to the end of a (the purple dashes show −b attached). Here a and b are the vectors set with the sliders in the previous step. **What to do:** drag k: the orange arrow stretches along a’s line and flips to the opposite direction when k is negative; the green a − b has components subtracted one by one. {#s2e .explain}
+This step asks: what else can be done with vectors? **Scalar multiplication** k·a: the arrow’s length becomes |k| times as long; k &gt; 0 keeps the direction, k &lt; 0 reverses it, k = 0 gives the zero vector. **Subtraction** a − b is a + (−b): reverse b and add; the result is the arrow from the end of b to the end of a (the purple dashes show −b attached). Here a and b are the vectors set with the sliders in the previous step. **What to do:** drag k: the orange arrow stretches along a’s line and flips to the opposite direction when k is negative; the green a − b has components subtracted one by one. Adding and scaling are exactly what a [[linear-transform#step0|linear transformation]] keeps intact. {#s2e .explain}
 
 ::: html step2-2
 s2cv: a (cyan), k·a (orange), b (violet) and a − b (green)
