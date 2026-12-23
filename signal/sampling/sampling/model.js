@@ -70,7 +70,38 @@
     return { want: dB(butter(S5.want, fc, N)), hum: dB(butter(S5.hum, fc, N)), humAt: fold(S5.hum, S5.fs), edge: dB(butter(S5.hear, fc, N)), stop: S5.fs - S5.hear, stopDb: dB(butter(S5.fs - S5.hear, fc, N)) };
   }
 
-  const api = { aliasK, aliasSigned, fold, wrap180, FPS, wheel, spoke, S1, cosw, sameSamples, RATES, S3, sinc, samples, recon, predicted, reconRun, tri, sampledSpec, aliasFraction, aliasFractionTheory, S5, butter, dB, antiAlias };
+  // Hearing and seeing aliasing (added by claude-opus-5-6, 2026-12-24).
+  function tone(f, fs, seconds) { const n = Math.round(fs * seconds), out = new Float32Array(n); for (let i = 0; i < n; i++) out[i] = Math.sin(2 * Math.PI * ((f * i) % fs) / fs); return out; }
+  // A sine starting at phase 0 leaves only zeros when f is a multiple of fs/2.
+  const silent = (f, fs) => { const g = fold(f, fs); return g < 1e-9 || Math.abs(g - fs / 2) < 1e-9; };
+  // Picture: a bright sun on a darker sky, plus stripes 2 px dark, 2 px light (period 4 px).
+  const PIC = { W: 160, H: 96, period: 4, amp: 40 };
+  function picture() {
+    const g = new Float32Array(PIC.W * PIC.H);
+    for (let y = 0; y < PIC.H; y++) for (let x = 0; x < PIC.W; x++) {
+      const d = Math.hypot(x - 104, y - 40), base = Math.max(70, 205 - 1.6 * Math.max(0, d - 14));
+      g[y * PIC.W + x] = base + (Math.floor(x / 2) % 2 ? PIC.amp : -PIC.amp);
+    }
+    return g;
+  }
+  function decimate(g, W, H, m) {
+    const w = Math.ceil(W / m), h = Math.ceil(H / m), out = new Float32Array(w * h);
+    for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) out[j * w + i] = g[j * m * W + i * m];
+    return { g: out, w, h };
+  }
+  const clampI = (v, hi) => Math.max(0, Math.min(hi, v));
+  function boxBlur(g, W, H, r) {
+    const tmp = new Float32Array(W * H), out = new Float32Array(W * H), n = 2 * r + 1;
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { let s = 0; for (let i = -r; i <= r; i++) s += g[y * W + clampI(x + i, W - 1)]; tmp[y * W + x] = s / n; }
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { let s = 0; for (let i = -r; i <= r; i++) s += tmp[clampI(y + i, H - 1) * W + x]; out[y * W + x] = s / n; }
+    return out;
+  }
+  const blurRadius = m => Math.max(2, Math.round(m / 2));
+  // Contrast of the period-4 stripes left after two passes of a (2r+1)-pixel average.
+  const stripeLeft = r => (Math.sin((2 * r + 1) * Math.PI / 4) / ((2 * r + 1) * Math.sin(Math.PI / 4))) ** 2;
+  const falsePeriod = m => { const g = fold(1 / PIC.period, 1 / m); return g < 1e-9 ? Infinity : 1 / g; };
+
+  const api = { tone, silent, PIC, picture, decimate, boxBlur, blurRadius, stripeLeft, falsePeriod, aliasK, aliasSigned, fold, wrap180, FPS, wheel, spoke, S1, cosw, sameSamples, RATES, S3, sinc, samples, recon, predicted, reconRun, tri, sampledSpec, aliasFraction, aliasFractionTheory, S5, butter, dB, antiAlias };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.SAMP_MODEL = api;
 })(typeof window !== 'undefined' ? window : globalThis);

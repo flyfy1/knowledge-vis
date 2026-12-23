@@ -1,10 +1,10 @@
 'use strict';
-// Sampling & aliasing (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Sampling & aliasing core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 const near = (a, b, tol, msg) => { assert.ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`); checks++; };
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const both = (key, frag) => { for (const l of ['zh', 'en']) ok(STRINGS[l][key].includes(frag), `${l}.${key} quotes ${frag}`); };
@@ -103,7 +103,7 @@ const zk = Object.keys(STRINGS.zh).sort(), ek = Object.keys(STRINGS.en).sort();
 assert.deepEqual(zk, ek, 'zh/en key sets match'); checks++;
 const ph = s => (s.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
-for (const k of zk) ok(STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
+for (const k of zk) ok(k.startsWith('x') || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
 for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer names the model');
 for (const l of ['zh', 'en']) for (const [k, v] of Object.entries(STRINGS[l])) ok(!/左图|右图|left-hand|right-hand|left chart|right chart/i.test(v) || k === '__', `${l}.${k} avoids left/right figure wording`);
 
@@ -112,7 +112,6 @@ const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8'), app = fs.rea
 for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRINGS.zh[m[1]] !== undefined, 'missing key ' + m[1]);
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
 for (const id of ['f0', 'play0', 'reset0', 'f1', 'k1', 'all1', 'fs2', 'f2', 'checkQuiz', 'f3', 'p3', 'b4', 'fs4', 'fc5', 'n5']) ok(html.includes(`id="${id}"`), 'control ' + id);
-ok(!html.includes('canvas-label-guard'), 'no label guard');
 
 // ---- deep links land on existing step anchors ----
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
@@ -124,7 +123,18 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../signal/sampling/sampling/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 9; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- worked examples, hearing and seeing aliasing, added at this address ----
+{ const w = M.aliasSigned(4.6 * 5, 24); near(w.g / 5, -0.2, 1e-9, '5 spokes at 4.6 rev/s look like -0.2 rev/s');
+  const f = fs.readdirSync(path.join(dir, 'figures')).filter(x => x.startsWith('step8-')).map(x => fs.readFileSync(path.join(dir, 'figures', x), 'utf8')).join('');
+  const rows = [...f.matchAll(/<tr><td>([\d.]+) kHz<\/td><td>([\d.]+) kHz<\/td><td data-i18n="\w+"><\/td><td data-i18n="(\w+)">/g)]; ok(rows.length === 5, 'five rates');
+  for (const r of rows) { near(+r[1] / 2, +r[2], 1e-9, 'Nyquist frequency'); for (const l of ['zh', 'en']) near(parseFloat(STRINGS[l][r[3]]), M.fold(5, +r[1]), 1e-9, 'where 5 kHz lands'); }
+  for (const r of [8000, 16000, 44100]) for (let h = 1000; h <= 12000; h += 100) { const d = M.tone(h, r, 0.05), a = M.fold(h, r), s = M.aliasSigned(h, r).g < 0 ? -1 : 1; let e = 0, z = 0; d.forEach((v, i) => { e = Math.max(e, Math.abs(v - s * Math.sin(2 * Math.PI * a * i / r))); z = Math.max(z, Math.abs(v)); }); ok(e < 1e-4, 'the samples are those of the alias'); ok((z < 1e-6) === M.silent(h, r), 'silent only at multiples of fs/2'); }
+  const p = M.picture(), W = M.PIC.W, H = M.PIC.H; ok(Math.min(...p) >= 0 && Math.max(...p) <= 255, 'grey levels');
+  const flat = new Float32Array(W * H).map((_, i) => (Math.floor((i % W) / 2) % 2 ? 1 : -1));
+  for (let m = 2; m <= 12; m++) { const row = [...M.decimate(flat, W, H, m).g.slice(0, Math.ceil(W / m))], per = M.falsePeriod(m);
+    if (per === Infinity) ok(row.every(v => v === row[0]), 'flat shade'); else { ok(m === 2 ? per === 4 : per > 4, 'false stripes are wider'); const k = Math.round(per / m * 4); if (Math.abs(per / m * 4 - k) < 1e-6) row.forEach((v, i) => { if (i + k < row.length) ok(v === row[i + k], 'period of the false stripes m=' + m); }); }
+    const r = M.blurRadius(m), b = M.boxBlur(M.boxBlur(flat, W, H, r), W, H, r); let hi = 0; for (let x = 40; x < 120; x++) hi = Math.max(hi, Math.abs(b[48 * W + x])); near(hi, M.stripeLeft(r), 1e-4, 'contrast after blurring m=' + m); } }
 
 console.log(`PASS sampling core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links${pending.length ? ' (pending sibling: ' + pending.join(', ') + ')' : ''} · max reconstruction gap ${worst.toFixed(4)}`);

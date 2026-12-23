@@ -1,914 +1,325 @@
 'use strict';
-/* 采样与混叠交互讲解 — 全部逻辑（无依赖，原生 Canvas 2D + Web Audio）
-   依赖 i18n.js 先行加载：t() / getLang() / onLangRefresh() / STR。
+// Sampling & aliasing lesson, first written as a parallel edition and moved here on 2026-12-23 by claude-opus-5-6. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Every curve, dot and readout comes from window.SAMP_MODEL (model.js). Canvas text is limited to
+// panel titles and axis ticks laid out in fixed rows; legends and numbers live in the DOM.
+(function () {
 
-   ★ 红线：混叠频率公式全页唯一实现（aliasSigned / aliasFreq）。
-   第 0 步轮子表观转速、第 2 步假波、第 3 步判据、第 4 步频谱峰位置、
-   第 5 步音频 buffer 与轮子验算，全部调用这一处，不许各算各的。 */
-const TAU = Math.PI * 2;
 const $ = id => document.getElementById(id);
+const M = window.SAMP_MODEL;
+const t = (...a) => window.t(...a);
+const C = { cyan: '#67d7f9', orange: '#ffb454', green: '#7ee2a8', pink: '#ff7a93', muted: '#9aaabd', grid: '#22303f', axis: '#4a5f78', text: '#e8edf4', bg: '#0d1621', ghost: '#8696aa' };
+const reduceMotion = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const num = id => Number($(id).value);
+// Fixed decimals, trailing zeros trimmed only after a decimal point; −0 shown as 0.
+const fmtRaw = (v, d = 2) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; const s = v.toFixed(d); return s.includes('.') ? s.replace(/0+$/, '').replace(/\.$/, '') : s; };
+const fmt = (...a) => fmtRaw(...a).replace(/^-/, '−');
 
-/* ---------- 混叠公式（全页唯一口径） ----------
-   k 取使 f − k·f_s 落入 [−f_s/2, f_s/2] 的整数（即 round(f/f_s)）；
-   带符号结果 g 的绝对值就是 f_alias，符号表示折叠方向（负 = 相位/方向翻转）。 */
-function aliasSigned(f, fs) {
-  const k = Math.round(f / fs);
-  return { k, g: f - k * fs };
-}
-function aliasFreq(f, fs) { return Math.abs(aliasSigned(f, fs).g); }
-// Read-only inspection adapter for the existing zero-phase unit sine model.
-function samplePair(f,fs,n){
-  if(![f,fs,n].every(Number.isFinite)||f<0||fs<=0||!Number.isInteger(n)||n<0)throw new RangeError('Invalid sampling pair');
-  const{k,g}=aliasSigned(f,fs),at=index=>{const time=index/fs,original=Math.sin(TAU*f*time),folded=Math.sin(TAU*g*time);return{time,original,folded,difference:original-folded};};
-  return{k,g,alias:Math.abs(g),spacing:1/fs,sample:at(n),between:at(n+.25)};
-}
-/* 供自测/评审在控制台对账 */
-window.SAMPLING = { aliasSigned, aliasFreq, samplePair, get pairState(){return{...S2};} };
-
-/* ---------- 画布适配（DPR）：沿用傅里叶页 fitCanvas 方案 ---------- */
-function fitCanvas(cv) {
-  const dpr = Math.min(window.devicePixelRatio || 1, 3);
-  if (cv.dataset.cssH === undefined) {
-    const hAttr = parseInt(cv.getAttribute('height'), 10);
-    cv.dataset.cssH = hAttr ? String(hAttr) : '';
+function fitCanvas(canvas) {
+  const dpr = Math.min(3, window.devicePixelRatio || 1);
+  const width = Math.max(240, canvas.clientWidth || 600);
+  if (!canvas.dataset.h) { canvas.dataset.h = canvas.getAttribute('height') || 300; canvas.style.height = canvas.dataset.h + 'px'; }
+  const height = Number(canvas.dataset.h);
+  if (canvas.width !== Math.round(width * dpr) || canvas.height !== Math.round(height * dpr)) {
+    canvas.width = Math.round(width * dpr); canvas.height = Math.round(height * dpr);
   }
-  if (cv.dataset.cssH) cv.style.height = cv.dataset.cssH + 'px';
-  const w = cv.clientWidth;
-  const h = cv.clientHeight || parseInt(cv.dataset.cssH || '0', 10);
-  const bw = Math.max(2, Math.round(w * dpr));
-  const bh = Math.max(2, Math.round(h * dpr));
-  if (cv.width !== bw) cv.width = bw;
-  if (cv.height !== bh) cv.height = bh;
-  const ctx = cv.getContext('2d');
+  const ctx = canvas.getContext('2d');
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-  cv._w = w; cv._h = h;
-  return ctx;
+  ctx.clearRect(0, 0, width, height);
+  ctx.fillStyle = C.bg; ctx.fillRect(0, 0, width, height);
+  return { ctx, W: width, H: height };
 }
-const allCanvases = [];
-function ctxOf(id) { const cv = $(id); if (!allCanvases.includes(cv)) allCanvases.push(cv); return fitCanvas(cv); }
-const refitHooks = [];
-function onRefit(fn) { refitHooks.push(fn); }
-let refitQueued = false;
-window.addEventListener('resize', () => {
-  if (refitQueued) return;
-  refitQueued = true;
-  requestAnimationFrame(() => {
-    refitQueued = false;
-    allCanvases.forEach(fitCanvas);
-    refitHooks.forEach(fn => { try { fn(); } catch (e) { console.error(e); } });
+
+// Panel title: shrinks the font until it fits the canvas width.
+function title(ctx, text, X, Y, maxW) {
+  let size = 12;
+  ctx.save(); ctx.fillStyle = C.text; ctx.textAlign = 'left';
+  do { ctx.font = `600 ${size}px system-ui,sans-serif`; if (ctx.measureText(text).width <= maxW) break; size -= 0.5; } while (size > 7);
+  ctx.fillText(text, X, Y); ctx.restore();
+}
+function niceStep(span, px, minPx, steps) { for (const s of steps) if (s / span * px >= minPx) return s; return steps[steps.length - 1]; }
+
+// Plot panel: title in its own row above, y ticks to the left, x ticks below.
+function panel(ctx, W, o) {
+  const P = { l: o.left || 38, r: W - (o.right || 12), t: o.top, b: o.bottom };
+  const x = v => P.l + (v - o.xMin) / (o.xMax - o.xMin) * (P.r - P.l);
+  const y = v => P.b - (v - o.yMin) / (o.yMax - o.yMin) * (P.b - P.t);
+  ctx.save(); ctx.lineWidth = 1; ctx.font = '11px system-ui,sans-serif'; ctx.fillStyle = C.muted;
+  for (const v of o.yTicks) {
+    ctx.strokeStyle = v === 0 ? C.axis : C.grid; ctx.beginPath(); ctx.moveTo(P.l, y(v)); ctx.lineTo(P.r, y(v)); ctx.stroke();
+    ctx.textAlign = 'right'; ctx.fillText(fmt(v, 2), P.l - 6, y(v) + 4);
+  }
+  if (o.xTicks) {
+    const step = niceStep(o.xMax - o.xMin, P.r - P.l, o.minPx || 30, o.xSteps || [0.1, 0.2, 0.25, 0.5, 1, 2, 5, 10, 20, 50]);
+    const first = Math.ceil((o.xMin - 1e-9) / step) * step;
+    ctx.textAlign = 'center';
+    for (let v = first; v <= o.xMax + 1e-9; v += step) {
+      ctx.strokeStyle = C.grid; ctx.beginPath(); ctx.moveTo(x(v), P.b); ctx.lineTo(x(v), P.b + 4); ctx.stroke();
+      ctx.fillText(fmt(v, o.xDigits || 2), x(v), P.b + 15);
+    }
+  }
+  ctx.restore();
+  if (o.title) title(ctx, o.title, 8, P.t - 9, W - 16);
+  return { x, y, P };
+}
+function curve(ctx, m, xs, fn, color, { lw = 2, dash = null, alpha = 1, clip = true } = {}) {
+  ctx.save(); ctx.globalAlpha = alpha; ctx.strokeStyle = color; ctx.lineWidth = lw; if (dash) ctx.setLineDash(dash);
+  if (clip) { ctx.beginPath(); ctx.rect(m.P.l, m.P.t - 1, m.P.r - m.P.l, m.P.b - m.P.t + 2); ctx.clip(); }
+  ctx.beginPath(); xs.forEach((v, i) => { const X = m.x(v), Y = m.y(fn(v, i)); if (i === 0) ctx.moveTo(X, Y); else ctx.lineTo(X, Y); }); ctx.stroke(); ctx.restore();
+}
+function dot(ctx, X, Y, r, color, ring = true) { ctx.save(); ctx.fillStyle = color; ctx.beginPath(); ctx.arc(X, Y, r, 0, 7); ctx.fill(); if (ring) { ctx.strokeStyle = C.bg; ctx.lineWidth = 1.5; ctx.stroke(); } ctx.restore(); }
+function vline(ctx, X, y0, y1, color, dash = [4, 4], alpha = 0.7) { ctx.save(); ctx.strokeStyle = color; ctx.globalAlpha = alpha; ctx.setLineDash(dash); ctx.lineWidth = 1.2; ctx.beginPath(); ctx.moveTo(X, y0); ctx.lineTo(X, y1); ctx.stroke(); ctx.restore(); }
+const grid = (a, b, n) => Array.from({ length: n + 1 }, (_, i) => a + (b - a) * i / n);
+
+/* ---------- shared animation runner (respects reduced motion and hidden pages) ---------- */
+const anims = {};
+function animate(name, ms, frame, done) {
+  stopAnim(name);
+  if (reduceMotion()) { frame(1); if (done) done(); return; }
+  const start = performance.now();
+  const tick = now => {
+    const p = Math.min(1, (now - start) / ms);
+    frame(p);
+    if (p < 1) anims[name] = { id: requestAnimationFrame(tick), frame, done };
+    else { delete anims[name]; if (done) done(); }
+  };
+  anims[name] = { id: requestAnimationFrame(tick), frame, done };
+}
+function stopAnim(name) { if (anims[name]) { cancelAnimationFrame(anims[name].id); delete anims[name]; } }
+function finishAll() { Object.keys(anims).forEach(k => { const a = anims[k]; cancelAnimationFrame(a.id); delete anims[k]; a.frame(1); if (a.done) a.done(); }); }
+
+/* ---------- step 0: the strobed wheel ---------- */
+const s0 = { m: 5, playing: false, tried: new Set([23]) };
+function draw0() {
+  const f = num('f0'), w = M.wheel(f);
+  $('f0v').textContent = fmt(f, 1);
+  let { ctx, W, H } = fitCanvas($('c0'));
+  title(ctx, t('c0a'), 8, 17, W - 16);
+  const cx = W / 2, cy = (H + 26) / 2, R = Math.min(W / 2 - 24, (H - 26) / 2 - 22);
+  ctx.save();
+  ctx.strokeStyle = C.axis; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(cx, cy, R, 0, 7); ctx.stroke();
+  for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6; ctx.strokeStyle = C.grid; ctx.beginPath(); ctx.moveTo(cx + (R - 6) * Math.sin(a), cy - (R - 6) * Math.cos(a)); ctx.lineTo(cx + R * Math.sin(a), cy - R * Math.cos(a)); ctx.stroke(); }
+  const P = deg => [cx + R * 0.86 * Math.sin(deg * Math.PI / 180), cy - R * 0.86 * Math.cos(deg * Math.PI / 180)];
+  const m = s0.m, from = Math.max(0, m - 5);
+  for (let j = from; j < m; j++) {
+    const [X, Y] = P(M.spoke(f, j)); ctx.globalAlpha = 0.18 + 0.5 * (j - from + 1) / (m - from + 1);
+    ctx.strokeStyle = C.orange; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(X, Y); ctx.stroke();
+  }
+  ctx.globalAlpha = 1;
+  if (m > 0 && !w.edge && Math.abs(w.app) > 0.5) {
+    // the eye's shortest-path step from the previous frame to this one
+    const a0 = M.spoke(f, m - 1), a1 = a0 + w.app, r = R * 0.5;
+    ctx.strokeStyle = C.orange; ctx.lineWidth = 2; ctx.beginPath();
+    const toRad = d => (d - 90) * Math.PI / 180;
+    ctx.arc(cx, cy, r, toRad(a0), toRad(a1), w.app < 0); ctx.stroke();
+    const ex = cx + r * Math.cos(toRad(a1)), ey = cy + r * Math.sin(toRad(a1)), dir = w.app > 0 ? 1 : -1, tg = toRad(a1) + dir * Math.PI / 2;
+    ctx.fillStyle = C.orange; ctx.beginPath(); ctx.moveTo(ex + 7 * Math.cos(tg), ey + 7 * Math.sin(tg)); ctx.lineTo(ex + 4 * Math.cos(tg + 2.2), ey + 4 * Math.sin(tg + 2.2)); ctx.lineTo(ex + 4 * Math.cos(tg - 2.2), ey + 4 * Math.sin(tg - 2.2)); ctx.fill();
+  }
+  const [X, Y] = P(M.spoke(f, m));
+  ctx.strokeStyle = C.cyan; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(X, Y); ctx.stroke();
+  dot(ctx, X, Y, 6, C.cyan); dot(ctx, cx, cy, 4, C.text, false);
+  ctx.restore();
+
+  ({ ctx, W, H } = fitCanvas($('c0b')));
+  const B = panel(ctx, W, { top: 26, bottom: H - 26, xMin: 0, xMax: 50, yMin: -13, yMax: 13, yTicks: [-12, -6, 0, 6, 12], xTicks: true, xSteps: [6, 12, 24], minPx: 26, title: t('c0b') });
+  ctx.save(); ctx.strokeStyle = C.orange; ctx.lineWidth = 2;
+  for (let k = 0; k <= 2; k++) { // one tooth per multiple of 24, drawn separately so the jumps are not joined
+    const a = Math.max(0, 24 * k - 12), b = Math.min(50, 24 * k + 12);
+    ctx.beginPath(); ctx.moveTo(B.x(a), B.y(a - 24 * k)); ctx.lineTo(B.x(b), B.y(b - 24 * k)); ctx.stroke();
+  }
+  ctx.restore();
+  for (const v of s0.tried) if (v !== f) dot(ctx, B.x(v), B.y(M.wheel(v).appHz), 3.5, C.text);
+  dot(ctx, B.x(f), B.y(w.appHz), 6, C.cyan);
+  vline(ctx, B.x(f), B.P.t, B.P.b, C.cyan);
+  const dir = w.edge ? t('dirEdge') : Math.abs(w.appHz) < 1e-9 ? t('dirStill') : w.appHz > 0 ? t('dirCW') : t('dirCCW');
+  $('r0').textContent = t('s0readout', { f: fmt(f, 1), step: fmt(w.step, 1), k: w.turns, app: fmt(w.app, 1), dir, fa: fmt(Math.abs(w.appHz), 1) });
+  $('r0b').textContent = s0.playing || s0.m === 24 ? t('s0play', { m: s0.m, tr: fmt(f * s0.m / 24, 2), ap: fmt(w.appHz * s0.m / 24, 2) }) : '';
+}
+
+/* ---------- step 1: one set of samples, many cosines ---------- */
+const s1 = { all: false };
+function draw1() {
+  const f = num('f1'), k = num('k1'), fs = M.S1.fs, r = M.sameSamples(f, k);
+  $('f1v').textContent = fmt(f, 1); $('k1v').textContent = fmt(k, 0);
+  const { ctx, W, H } = fitCanvas($('c1'));
+  const A = panel(ctx, W, { top: 26, bottom: H - 26, xMin: 0, xMax: 1, yMin: -1.25, yMax: 1.25, yTicks: [-1, 0, 1], xTicks: true, xSteps: [0.125, 0.25, 0.5], xDigits: 3, minPx: 38, title: t('c1') });
+  const ts = grid(0, 1, Math.max(400, Math.round(W * 1.5)));
+  if (s1.all) for (let kk = -2; kk <= 2; kk++) if (kk !== k && kk !== 0) { const g = Math.abs(f + kk * fs); curve(ctx, A, ts, v => M.cosw(g, v), C.orange, { lw: 1.2, alpha: 0.35 }); }
+  curve(ctx, A, ts, v => M.cosw(f, v), C.ghost, { lw: 2, dash: [6, 4] });
+  if (k !== 0) curve(ctx, A, ts, v => M.cosw(r.g, v), C.orange, { lw: 2 });
+  for (let n = 0; n <= fs; n++) dot(ctx, A.x(n / fs), A.y(M.cosw(f, n / fs)), 5, C.text);
+  $('r1').textContent = t('s1readout', { f: fmt(f, 1), k: fmt(k, 0), g: fmt(r.g, 1), d0: r.d0.toFixed(3), d1: r.d1.toFixed(3), low: fmt(r.low, 1) }) + (k === 0 ? t('s1self') : '');
+}
+
+/* ---------- step 2: the folding chart ---------- */
+const s2 = { tried: new Set([30]) };
+function draw2() {
+  const fs = M.RATES[num('fs2')], f = num('f2'), { k, g } = M.aliasSigned(f, fs), fa = Math.abs(g);
+  $('fs2v').textContent = fmt(fs, 2); $('f2v').textContent = fmt(f, 1);
+  const { ctx, W, H } = fitCanvas($('c2'));
+  const A = panel(ctx, W, { top: 26, bottom: H - 26, xMin: 0, xMax: 60, yMin: 0, yMax: 25, yTicks: [0, 5, 10, 15, 20, 25], xTicks: true, xSteps: [5, 10, 20, 30], minPx: 30, title: t('c2') });
+  ctx.save(); ctx.fillStyle = 'rgba(103,215,249,0.10)'; ctx.fillRect(A.P.l, A.y(fs / 2), A.P.r - A.P.l, A.y(0) - A.y(fs / 2)); ctx.restore();
+  for (let j = 1; j * fs / 2 < 60; j++) vline(ctx, A.x(j * fs / 2), A.P.t, A.P.b, j % 2 ? C.muted : C.axis, [3, 4], 0.45);
+  curve(ctx, A, grid(0, 60, 1200), v => M.fold(v, fs), C.orange, { lw: 2 });
+  for (const v of s2.tried) if (Math.abs(v - f) > 1e-9) dot(ctx, A.x(v), A.y(M.fold(v, fs)), 3.5, C.text);
+  vline(ctx, A.x(f), A.y(fa), A.P.b, C.cyan, [4, 4], 0.8);
+  dot(ctx, A.x(f), A.y(fa), 6, C.cyan);
+  const ny = fs / 2, state = Math.abs(f - ny) < 1e-9 ? t('s2at') : f < ny ? t('s2below') : t('s2above');
+  $('r2').textContent = t('s2readout', { f: fmt(f, 1), fs: fmt(fs, 2), k, kfs: fmt(k * fs, 2), g: fmt(Math.abs(f - k * fs), 2), fa: fmt(fa, 2), ny: fmt(ny, 3), state });
+}
+
+/* ---------- step 3: ideal reconstruction ---------- */
+function draw3() {
+  const f = num('f3'), phd = num('p3'), ph = phd * Math.PI / 180, R = M.reconRun(f, ph), fs = M.S3.fs;
+  $('f3v').textContent = fmt(f, 2); $('p3v').textContent = phd + '°';
+  const { ctx, W, H } = fitCanvas($('c3'));
+  const A = panel(ctx, W, { top: 26, bottom: H - 26, xMin: 0, xMax: 2, yMin: -1.3, yMax: 1.3, yTicks: [-1, 0, 1], xTicks: true, xSteps: [0.1, 0.2, 0.25, 0.5], minPx: 34, title: t('c3') });
+  const ts = grid(0, 2, Math.max(400, Math.round(W * 1.5)));
+  curve(ctx, A, ts, v => M.cosw(f, v, ph), C.ghost, { lw: 1.8, dash: [6, 4] });
+  curve(ctx, A, R.ts, (v, i) => R.y[i], C.cyan, { lw: 2.4 });
+  for (let n = 0; n <= 2 * fs; n++) dot(ctx, A.x(n / fs), A.y(M.cosw(f, n / fs, ph)), 4.5, C.text);
+  const P = R.P, g = P.g;
+  const note = Math.abs(g) < 1e-9 && f > 0 ? t('s3zero') : P.edge ? t('s3edge') : f < fs / 2 ? t('s3below') : t('s3above');
+  const rph = Math.round(P.phase * 180 / Math.PI);
+  $('r3').textContent = t('s3readout', { f: fmt(f, 2), ph: phd, fa: fmt(P.fa, 2), amp: fmt(P.amp, 3), rph: P.amp < 0 ? 0 : rph, e0: R.eOrig.toFixed(3), e1: R.eAlias.toFixed(3), note });
+}
+
+/* ---------- step 4: spectral copies ---------- */
+function draw4() {
+  const B = num('b4'), fs = num('fs4');
+  $('b4v').textContent = fmt(B, 1); $('fs4v').textContent = fmt(fs, 1);
+  const { ctx, W, H } = fitCanvas($('c4'));
+  const opt = { xMin: -30, xMax: 30, xTicks: true, xSteps: [5, 10, 15, 30], minPx: 30 };
+  const A = panel(ctx, W, { ...opt, top: 26, bottom: 130, yMin: 0, yMax: 1.25, yTicks: [0, 1], title: t('c4a') });
+  const fsx = grid(-30, 30, Math.max(600, Math.round(W * 1.5)));
+  ctx.save(); ctx.fillStyle = 'rgba(103,215,249,0.25)'; ctx.beginPath(); ctx.moveTo(A.x(-30), A.y(0)); fsx.forEach(v => ctx.lineTo(A.x(v), A.y(M.tri(v, B)))); ctx.lineTo(A.x(30), A.y(0)); ctx.fill(); ctx.restore();
+  curve(ctx, A, fsx, v => M.tri(v, B), C.cyan, { lw: 2 });
+  const Bp = panel(ctx, W, { ...opt, top: 174, bottom: H - 26, yMin: 0, yMax: 2.1, yTicks: [0, 1, 2], title: t('c4b') });
+  ctx.save(); ctx.fillStyle = 'rgba(103,215,249,0.10)'; ctx.fillRect(Bp.x(-fs / 2), Bp.P.t, Bp.x(fs / 2) - Bp.x(-fs / 2), Bp.P.b - Bp.P.t); ctx.restore();
+  vline(ctx, Bp.x(-fs / 2), Bp.P.t, Bp.P.b, C.cyan, [3, 3], 0.6); vline(ctx, Bp.x(fs / 2), Bp.P.t, Bp.P.b, C.cyan, [3, 3], 0.6);
+  // pink: the excess of the sum over the largest single copy, i.e. where copies pile up
+  ctx.save(); ctx.fillStyle = 'rgba(255,122,147,0.55)';
+  const K = Math.ceil(30 / fs) + 2, copyMax = v => { let m = 0; for (let k = -K; k <= K; k++) m = Math.max(m, M.tri(v - k * fs, B)); return m; };
+  for (let i = 1; i < fsx.length; i++) {
+    const v = (fsx[i - 1] + fsx[i]) / 2, s = M.sampledSpec(v, B, fs, K), mx = copyMax(v);
+    if (s - mx > 1e-6) ctx.fillRect(Bp.x(fsx[i - 1]), Bp.y(s), Bp.x(fsx[i]) - Bp.x(fsx[i - 1]) + 0.5, Bp.y(mx) - Bp.y(s));
+  }
+  ctx.restore();
+  for (let k = -K; k <= K; k++) if (k !== 0) curve(ctx, Bp, fsx, v => M.tri(v - k * fs, B), C.orange, { lw: 1.5, alpha: 0.9 });
+  curve(ctx, Bp, fsx, v => M.tri(v, B), C.cyan, { lw: 2 });
+  curve(ctx, Bp, fsx, v => M.sampledSpec(v, B, fs, K), C.text, { lw: 1.6, dash: [5, 3] });
+  const tb = 2 * B, pct = 100 * M.aliasFraction(B, fs, 8000);
+  const state = Math.abs(fs - tb) < 1e-9 ? t('s4touch') : fs > tb ? t('s4gap', { gap: fmt(fs - tb, 1) }) : t('s4lack', { lack: fmt(tb - fs, 1) });
+  const theory = fs < tb && fs >= B ? t('s4theory', { th: fmt(100 * M.aliasFractionTheory(B, fs), 1) }) : '';
+  $('r4').textContent = t('s4readout', { fs: fmt(fs, 1), tb: fmt(tb, 1), state, pct: fmt(pct, 1), theory });
+}
+
+/* ---------- step 5: anti-aliasing filter ---------- */
+function draw5() {
+  const fc = num('fc5'), N = num('n5'), r = M.antiAlias(fc, N), S = M.S5;
+  $('fc5v').textContent = fmt(fc, 1); $('n5v').textContent = String(N);
+  const clampDb = v => Math.max(-80, v);
+  let { ctx, W, H } = fitCanvas($('c5'));
+  const A = panel(ctx, W, { top: 26, bottom: H - 26, xMin: 0, xMax: 50, yMin: -80, yMax: 5, yTicks: [-80, -60, -40, -20, 0], xTicks: true, xSteps: [5, 10, 25], minPx: 30, title: t('c5a') });
+  ctx.save(); ctx.fillStyle = 'rgba(103,215,249,0.10)'; ctx.fillRect(A.x(0), A.P.t, A.x(S.hear) - A.x(0), A.P.b - A.P.t); ctx.restore();
+  vline(ctx, A.x(S.fs / 2), A.P.t, A.P.b, C.muted, [4, 4], 0.8); vline(ctx, A.x(r.stop), A.P.t, A.P.b, C.muted, [2, 3], 0.8);
+  curve(ctx, A, grid(0, 50, 600), v => clampDb(M.dB(M.butter(v, fc, N))), C.cyan, { lw: 2.2 });
+  dot(ctx, A.x(S.want), A.y(clampDb(r.want)), 6, C.green);
+  dot(ctx, A.x(S.hum), A.y(clampDb(r.hum)), 6, C.pink);
+  ({ ctx, W, H } = fitCanvas($('c5b')));
+  const Bp = panel(ctx, W, { top: 26, bottom: H - 26, xMin: 0, xMax: S.fs / 2, yMin: -80, yMax: 5, yTicks: [-80, -60, -40, -20, 0], xTicks: true, xSteps: [5, 10], minPx: 30, title: t('c5b') });
+  const bar = (f, v, col) => { const w = Math.max(10, (Bp.P.r - Bp.P.l) * 0.06); ctx.save(); ctx.fillStyle = col; ctx.globalAlpha = 0.85; ctx.fillRect(Bp.x(f) - w / 2, Bp.y(clampDb(v)), w, Bp.y(-80) - Bp.y(clampDb(v))); ctx.restore(); };
+  bar(S.want, r.want, C.green); bar(r.humAt, r.hum, C.pink);
+  $('r5').textContent = t('s5readout', { fc: fmt(fc, 1), N, w: fmt(r.want, 2), h: fmt(r.hum, 1), e: fmt(-r.edge, 1), s: fmt(-r.stopDb, 1) });
+}
+
+/* ---------- step 7: hear it and see it (added by claude-opus-5-6, 2026-12-24) ---------- */
+const s7 = { fs: 8000, blur: false, ctx: null, node: null, pic: null, soft: {} };
+function draw7() {
+  const f = num('f7'), fs = s7.fs, fa = M.fold(f, fs), ny = fs / 2;
+  $('f7v').textContent = String(f);
+  $('r7').textContent = M.silent(f, fs) ? t('s7zero', { f, fs }) : t('s7ro', { f, fs, fa: fmt(fa, 0), note: t(f < ny ? 's7same' : 's7alias', { ny }) });
+  const m = num('m7'), P = M.PIC, r = M.blurRadius(m), p = M.falsePeriod(m);
+  $('m7v').textContent = String(m);
+  if (!s7.pic) s7.pic = M.picture();
+  if (s7.blur && !s7.soft[r]) s7.soft[r] = M.boxBlur(M.boxBlur(s7.pic, P.W, P.H, r), P.W, P.H, r);
+  drawPic($('c7a'), t('c7a'), { g: s7.pic, w: P.W, h: P.H }, 1);
+  drawPic($('c7b'), t('c7b'), M.decimate(s7.blur ? s7.soft[r] : s7.pic, P.W, P.H, m), m);
+  const state = s7.blur ? '' : m === 2 ? t('s7mok') : p === Infinity ? t('s7mgone') : t('s7mfake', { p: fmt(p, 0) });
+  $('r7m').textContent = t('s7m', { m, state, blur: s7.blur ? t('s7blur', { w: 2 * r + 1, c: fmt(100 * M.stripeLeft(r), 1) }).trim() : '' });
+}
+// Pixels are drawn at a whole number of device pixels each, so the screen adds no moiré of its own.
+function drawPic(canvas, name, d, m) {
+  const { ctx, W, H } = fitCanvas(canvas), dpr = canvas.width / W, P = M.PIC;
+  title(ctx, name, 8, 17, W - 16);
+  const sc = Math.max(1, Math.floor(Math.min((W - 8) / P.W, (H - 32) / P.H) * dpr)) / dpr;
+  const x0 = Math.round((W - P.W * sc) / 2 * dpr) / dpr, y0 = Math.round((26 + (H - 32 - P.H * sc) / 2) * dpr) / dpr;
+  for (let j = 0; j < d.h; j++) for (let i = 0; i < d.w; i++) {
+    const v = Math.max(0, Math.min(255, Math.round(d.g[j * d.w + i])));
+    ctx.fillStyle = 'rgb(' + v + ',' + v + ',' + v + ')';
+    ctx.fillRect(x0 + i * m * sc, y0 + j * m * sc, Math.min(m, P.W - i * m) * sc, Math.min(m, P.H - j * m) * sc);
+  }
+}
+function play7(sampled) {
+  if (!s7.ctx) s7.ctx = new (window.AudioContext || window.webkitAudioContext)();
+  const ac = s7.ctx, f = num('f7'), dur = 1.5, gain = ac.createGain();
+  if (ac.state === 'suspended') ac.resume();
+  if (s7.node) { try { s7.node.stop(); } catch (_) { /* already ended */ } }
+  let src;
+  if (sampled) { const data = M.tone(f, s7.fs, dur), buf = ac.createBuffer(1, data.length, s7.fs); buf.getChannelData(0).set(data); src = ac.createBufferSource(); src.buffer = buf; }
+  else { src = ac.createOscillator(); src.frequency.value = f; }
+  const t0 = ac.currentTime;
+  gain.gain.setValueAtTime(0, t0); gain.gain.linearRampToValueAtTime(0.1, t0 + 0.03); gain.gain.setValueAtTime(0.1, t0 + dur - 0.1); gain.gain.linearRampToValueAtTime(0, t0 + dur);
+  src.connect(gain); gain.connect(ac.destination); src.start(t0); src.stop(t0 + dur); s7.node = src;
+}
+
+function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); draw5(); draw7(); }
+
+function setup() {
+  $('f0').addEventListener('input', () => { stopAnim('s0'); s0.playing = false; s0.m = 5; s0.tried.add(num('f0')); draw0(); });
+  $('play0').addEventListener('click', () => {
+    s0.playing = true; s0.m = 0; draw0();
+    animate('s0', 24 * 260, p => { s0.m = Math.min(24, Math.floor(p * 24.999)); draw0(); }, () => { s0.playing = false; s0.m = 24; draw0(); });
   });
-});
+  $('reset0').addEventListener('click', () => { stopAnim('s0'); s0.playing = false; s0.m = 5; s0.tried = new Set([num('f0')]); draw0(); });
 
-/* ---------- 动画调度：只跑视口内的步骤 ---------- */
-const animators = [];
-const visibleSet = new Set();
-const io = new IntersectionObserver(es => {
-  es.forEach(e => { if (e.isIntersecting) visibleSet.add(e.target); else visibleSet.delete(e.target); });
-}, { threshold: 0.05 });
-function animate(el, fn) { animators.push({ el, fn }); io.observe(el); }
-let lastTs = 0;
-function loop(ts) {
-  const dt = Math.min(0.05, lastTs ? (ts - lastTs) / 1000 : 0.016);
-  lastTs = ts;
-  for (const a of animators) if (visibleSet.has(a.el)) { try { a.fn(dt); } catch (err) { console.error(err); } }
-  requestAnimationFrame(loop);
+  ['f1', 'k1'].forEach(id => $(id).addEventListener('input', draw1));
+  $('all1').addEventListener('click', () => { s1.all = !s1.all; $('all1').setAttribute('aria-pressed', String(s1.all)); $('all1').dataset.i18n = s1.all ? 'one1' : 'all1'; $('all1').textContent = t($('all1').dataset.i18n); draw1(); });
+
+  $('fs2').addEventListener('input', () => { s2.tried = new Set([num('f2')]); draw2(); });
+  $('f2').addEventListener('input', () => { s2.tried.add(num('f2')); draw2(); });
+  $('checkQuiz').addEventListener('click', () => {
+    const choice = document.querySelector('input[name="quiz"]:checked');
+    const ok = !!choice && choice.value === 'b';
+    $('quizFeedback').textContent = t(ok ? 'correct' : 'wrong');
+    $('quizFeedback').style.color = ok ? C.green : C.orange;
+    $('quizFeedback').dataset.state = ok ? 'correct' : 'wrong';
+  });
+
+  ['f3', 'p3'].forEach(id => $(id).addEventListener('input', draw3));
+  ['b4', 'fs4'].forEach(id => $(id).addEventListener('input', draw4));
+  ['fc5', 'n5'].forEach(id => $(id).addEventListener('input', draw5));
+
+  ['f7', 'm7'].forEach(id => $(id).addEventListener('input', draw7));
+  const rates = [...document.querySelectorAll('[data-r7]')];
+  rates.forEach(b => b.addEventListener('click', () => { s7.fs = Number(b.dataset.r7); rates.forEach(o => o.setAttribute('aria-pressed', String(o === b))); draw7(); }));
+  $('p7a').addEventListener('click', () => play7(true)); $('p7o').addEventListener('click', () => play7(false));
+  [['b7off', false], ['b7on', true]].forEach(([id, on]) => $(id).addEventListener('click', () => { s7.blur = on; $('b7off').setAttribute('aria-pressed', String(!on)); $('b7on').setAttribute('aria-pressed', String(on)); draw7(); }));
+
+  const links = [...document.querySelectorAll('.nav-step')], steps = [...document.querySelectorAll('.step')];
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) links.forEach((l, i) => l.classList.toggle('active', i === steps.indexOf(e.target)));
+    }), { rootMargin: '-25% 0px -60% 0px' });
+    steps.forEach(s => io.observe(s));
+  }
+  let rz = null;
+  window.addEventListener('resize', () => { cancelAnimationFrame(rz); rz = requestAnimationFrame(refresh); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) finishAll(); });
+  initLang();
+  document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+  window.addEventListener('langchange', refresh);
+  refresh();
 }
-requestAnimationFrame(loop);
 
-/* ---------- 导航高亮 ---------- */
-(function nav() {
-  const links = document.querySelectorAll('.nav-step');
-  const nio = new IntersectionObserver(es => {
-    es.forEach(e => {
-      if (e.isIntersecting) links.forEach(l => l.classList.toggle('active', l.dataset.nav === e.target.dataset.step));
-    });
-  }, { rootMargin: '-40% 0px -50% 0px' });
-  document.querySelectorAll('.step').forEach(s => nio.observe(s));
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup); else setup();
 })();
-
-/* ---------- 小工具 ---------- */
-function clamp(v, lo, hi) { return v < lo ? lo : v > hi ? hi : v; }
-function fmt(v, d) { return (Math.round(v * Math.pow(10, d)) / Math.pow(10, d)).toFixed(d); }
-function dirKey(g) { return g > 1e-9 ? 'dirFwd' : (g < -1e-9 ? 'dirRev' : 'dirStill'); }
-/* 轮子边界情形：|g| 恰为 f_s/2 时正/倒转不可分辨（第 3 步等号情形），读数加注 */
-function edgeNote(g, fs) { return Math.abs(Math.abs(g) - fs / 2) < 1e-9 ? t('wNoteEdge') : ''; }
-
-/* ---------- 共享波形场景渲染（第 1/2/3 步共用） ----------
-   opts: { f, fs, win, phase(采样相位 rad), connect:'line'|'hold'|null,
-           showAlias, reveal(0..1 已落下的采样点比例) }
-   采样点坐标严格由 t_n = n / f_s 计算，值 = sin(2π f t_n + phase)；
-   假波画 sin(2π g t + phase)，g 为带符号折叠频率 —— 它数学上穿过每个采样点。 */
-function drawWaveScene(cv, o) {
-  const ctx = fitCanvas(cv);
-  const w = cv._w, h = cv._h;
-  if (w < 10) return;
-  ctx.clearRect(0, 0, w, h);
-  const padL = 12, padR = 12, padT = 30, padB = 26;
-  const pw = w - padL - padR, ph = h - padT - padB;
-  const X = tt => padL + (tt / o.win) * pw;
-  const Y = v => padT + ph / 2 - v * (ph / 2) / 1.3;
-  /* 图例 */
-  ctx.font = '12.5px system-ui, sans-serif';
-  ctx.textBaseline = 'middle';
-  let lx = padL;
-  const legend = [[t('cOrig'), '#8494ab']];
-  if (o.connect) legend.push([t('cRecon'), '#6ee7ff']);
-  if (o.showAlias) legend.push([t('cAlias'), '#ff7a93']);
-  legend.push([t('cSamp'), '#ffd166']);
-  for (const [txt, col] of legend) {
-    ctx.strokeStyle = col; ctx.fillStyle = col; ctx.lineWidth = 2.5;
-    ctx.beginPath(); ctx.moveTo(lx, 13); ctx.lineTo(lx + 20, 13); ctx.stroke();
-    ctx.fillText(txt, lx + 25, 14);
-    lx += 25 + ctx.measureText(txt).width + 18;
-  }
-  /* 网格与零线 */
-  ctx.strokeStyle = '#232d3f'; ctx.lineWidth = 1;
-  ctx.beginPath(); ctx.moveTo(padL, Y(0)); ctx.lineTo(padL + pw, Y(0)); ctx.stroke();
-  ctx.strokeStyle = '#1a2230';
-  ctx.strokeRect(padL, padT, pw, ph);
-  /* 时间轴刻度 */
-  ctx.fillStyle = '#9aa7b8'; ctx.font = '12px system-ui, sans-serif';
-  ctx.textAlign = 'center';
-  const tickDec = (o.win / 2) % 1 !== 0 ? 1 : 0;
-  for (const tt of [0, o.win / 2, o.win]) {
-    ctx.fillText(fmt(tt, tickDec) + 's', X(tt), padT + ph + 14);
-  }
-  ctx.textAlign = 'left';
-  /* 原波 */
-  ctx.strokeStyle = '#8494ab'; ctx.lineWidth = 1.6;
-  ctx.beginPath();
-  for (let i = 0; i <= pw; i++) {
-    const tt = (i / pw) * o.win;
-    const v = Math.sin(TAU * o.f * tt);
-    i ? ctx.lineTo(X(tt), Y(v)) : ctx.moveTo(X(tt), Y(v));
-  }
-  ctx.stroke();
-  /* 采样点（真实采样时刻） */
-  const total = Math.floor(o.fs * o.win) + 1;
-  const shown = o.reveal === undefined ? total : Math.max(0, Math.min(total, Math.floor(o.reveal * total)));
-  const pts = [];
-  /* 采样相位 = 采样时刻整体平移 shift 秒；点画在偷看发生的瞬间，值取该瞬间原波的值 */
-  const shift = (o.phase || 0) / (TAU * o.f);
-  for (let n = 0; n < shown; n++) {
-    const tn = n / o.fs;
-    pts.push([tn + shift, Math.sin(TAU * o.f * tn + (o.phase || 0))]);
-  }
-  /* 假波（采样点不可分辨的那条波） */
-  if (o.showAlias) {
-    const g = aliasSigned(o.f, o.fs).g;
-    ctx.strokeStyle = '#ff7a93'; ctx.lineWidth = 2.4;
-    ctx.beginPath();
-    for (let i = 0; i <= pw; i++) {
-      const tt = (i / pw) * o.win;
-      const v = Math.abs(g) < 1e-12
-        ? Math.sin(o.phase || 0)
-        : Math.sin(TAU * g * tt + (o.phase || 0));
-      i ? ctx.lineTo(X(tt), Y(v)) : ctx.moveTo(X(tt), Y(v));
-    }
-    ctx.stroke();
-  }
-  /* 连点重建 */
-  if (o.connect && pts.length > 1) {
-    ctx.strokeStyle = '#6ee7ff'; ctx.lineWidth = 2;
-    ctx.beginPath();
-    if (o.connect === 'hold') {
-      ctx.moveTo(X(pts[0][0]), Y(pts[0][1]));
-      for (let i = 1; i < pts.length; i++) {
-        ctx.lineTo(X(pts[i][0]), Y(pts[i - 1][1]));
-        ctx.lineTo(X(pts[i][0]), Y(pts[i][1]));
-      }
-    } else {
-      pts.forEach((p, i) => { i ? ctx.lineTo(X(p[0]), Y(p[1])) : ctx.moveTo(X(p[0]), Y(p[1])); });
-    }
-    ctx.stroke();
-  }
-  /* 采样点标记 */
-  for (const p of pts) {
-    ctx.beginPath();
-    ctx.arc(X(p[0]), Y(p[1]), 4, 0, TAU);
-    ctx.fillStyle = '#ffd166'; ctx.fill();
-    ctx.lineWidth = 1.4; ctx.strokeStyle = '#0d1117'; ctx.stroke();
-  }
-  if(Number.isInteger(o.probe)){
-    const pair=samplePair(o.f,o.fs,o.probe);
-    ctx.save();ctx.lineWidth=2;ctx.strokeStyle='#ffd166';ctx.beginPath();ctx.arc(X(pair.sample.time),Y(pair.sample.original),8,0,TAU);ctx.stroke();
-    const q=pair.between;ctx.setLineDash([4,4]);ctx.strokeStyle='#6ee7ff';ctx.beginPath();ctx.moveTo(X(q.time),padT);ctx.lineTo(X(q.time),padT+ph);ctx.stroke();ctx.setLineDash([]);
-    for(const[v,col]of [[q.original,'#8494ab'],[q.folded,'#ff7a93']]){const x=X(q.time),y=Y(v);ctx.beginPath();ctx.moveTo(x,y-6);ctx.lineTo(x+6,y);ctx.lineTo(x,y+6);ctx.lineTo(x-6,y);ctx.closePath();ctx.strokeStyle=col;ctx.stroke();}ctx.restore();
-  }
-}
-
-/* ---------- 轮子渲染（第 0 步与第 5 步共用） ----------
-   angle = 摄像机当前帧定格的角度（采样保持）；trueAngle = 此刻真角度（画橙点）。 */
-function drawWheel(cv, angle, spokes, trueAngle, flash) {
-  const ctx = fitCanvas(cv);
-  const w = cv._w, h = cv._h;
-  if (w < 10) return;
-  ctx.clearRect(0, 0, w, h);
-  const cx = w / 2, cy = h / 2 - 6, R = Math.min(w, h) * 0.38;
-  /* 地面与支架 */
-  ctx.strokeStyle = '#2b3547'; ctx.lineWidth = 2;
-  ctx.beginPath(); ctx.moveTo(cx - R - 26, cy + R + 16); ctx.lineTo(cx + R + 26, cy + R + 16); ctx.stroke();
-  ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx - 16, cy + R + 16); ctx.moveTo(cx, cy); ctx.lineTo(cx + 16, cy + R + 16); ctx.stroke();
-  /* 轮胎 */
-  ctx.beginPath(); ctx.arc(cx, cy, R, 0, TAU);
-  ctx.strokeStyle = '#9aa7b8'; ctx.lineWidth = Math.max(6, R * 0.09); ctx.stroke();
-  ctx.beginPath(); ctx.arc(cx, cy, R * 0.86, 0, TAU);
-  ctx.strokeStyle = '#232d3f'; ctx.lineWidth = 1.5; ctx.stroke();
-  /* 辐条 */
-  ctx.strokeStyle = '#6ee7ff'; ctx.lineWidth = Math.max(3, R * 0.045); ctx.lineCap = 'round';
-  for (let i = 0; i < spokes; i++) {
-    const a = angle + i * TAU / spokes;
-    ctx.beginPath();
-    ctx.moveTo(cx, cy);
-    ctx.lineTo(cx + R * 0.84 * Math.cos(a), cy + R * 0.84 * Math.sin(a));
-    ctx.stroke();
-  }
-  /* 轮毂 */
-  ctx.beginPath(); ctx.arc(cx, cy, R * 0.11, 0, TAU);
-  ctx.fillStyle = '#e8edf4'; ctx.fill();
-  /* 真实位置点（橙） */
-  if (trueAngle !== null && trueAngle !== undefined) {
-    const tx = cx + R * Math.cos(trueAngle), ty = cy + R * Math.sin(trueAngle);
-    ctx.beginPath(); ctx.arc(tx, ty, 6.5, 0, TAU);
-    ctx.fillStyle = '#ffb454'; ctx.fill();
-    ctx.lineWidth = 1.6; ctx.strokeStyle = '#0d1117'; ctx.stroke();
-    ctx.font = '12.5px system-ui, sans-serif'; ctx.fillStyle = '#ffb454';
-    ctx.textAlign = tx > cx ? 'left' : 'right';
-    ctx.fillText(t('cRealPos'), tx + (tx > cx ? 10 : -10), ty - 12);
-    ctx.textAlign = 'left';
-  }
-  /* 左上角标注 + 抓拍闪光 */
-  ctx.font = '12.5px system-ui, sans-serif'; ctx.fillStyle = '#9aa7b8';
-  ctx.fillText(t('cSeen'), 12, 18);
-  if (flash > 0.02) {
-    ctx.strokeStyle = 'rgba(232,237,244,' + (flash * 0.55).toFixed(3) + ')';
-    ctx.lineWidth = 3;
-    ctx.strokeRect(3, 3, w - 6, h - 6);
-  }
-}
-
-/* ============================================================
-   第 0 步：轮子钩子（真转速恒定，摄像机采样保持）
-   辐条通过频率 = N × rev = 6 × 2.5 = 15 Hz；表观转速 = aliasSigned(15, fps).g / 6
-   ============================================================ */
-const S0 = { rev: 2.5, spokes: 6, fps: 14, t: 0, held: 0, nextCap: 0, flash: 0 };
-function s0Readout() {
-  const sp = S0.spokes * S0.rev;
-  const { g } = aliasSigned(sp, S0.fps);
-  const app = g / S0.spokes;
-  $('s0-readout').innerHTML = t('s0ro', {
-    rev: fmt(S0.rev, 1), sp: fmt(sp, 0), fps: S0.fps,
-    app: fmt(app, 2), dir: t(dirKey(g)), note: edgeNote(g, S0.fps)
-  });
-}
-function initS0() {
-  const sec = $('step0'), cv = $('s0-canvas');
-  $('s0-fps').addEventListener('input', e => {
-    S0.fps = +e.target.value;
-    $('s0-fps-val').textContent = S0.fps;
-    S0.nextCap = S0.t; /* 帧率变了：从此刻重新计抓拍，避免补帧爆发 */
-    S0.held = TAU * S0.rev * S0.t;
-    s0Readout();
-  });
-  $('s0-start').addEventListener('click', () => {
-    document.getElementById('step1').scrollIntoView({ behavior: 'smooth' });
-  });
-  animate(sec, dt => {
-    S0.t += dt;
-    const interval = 1 / S0.fps;
-    while (S0.t >= S0.nextCap) {
-      S0.held = TAU * S0.rev * S0.nextCap;
-      S0.nextCap += interval;
-      S0.flash = 1;
-    }
-    S0.flash = Math.max(0, S0.flash - dt * 5);
-    drawWheel(cv, S0.held, S0.spokes, TAU * S0.rev * S0.t, S0.flash);
-  });
-  onLangRefresh(s0Readout);
-  onRefit(() => {});
-  s0Readout();
-}
-
-/* ============================================================
-   第 1 步：采样是偷看（点逐个落下；点位严格 t_n = n/f_s）
-   ============================================================ */
-const S1 = { f: 3, fs: 11, mode: 'line', animT: 0 };
-function s1Readout() {
-  $('s1-readout').innerHTML = t('s1ro', {
-    f: fmt(S1.f, 1), fs: S1.fs, spp: fmt(S1.fs / S1.f, 1)
-  });
-}
-function initS1() {
-  const sec = $('step1'), cv = $('s1-canvas');
-  $('s1-f').addEventListener('input', e => {
-    S1.f = +e.target.value; $('s1-f-val').textContent = fmt(S1.f, 1);
-    S1.animT = 0; s1Readout();
-  });
-  $('s1-fs').addEventListener('input', e => {
-    S1.fs = +e.target.value; $('s1-fs-val').textContent = S1.fs;
-    S1.animT = 0; s1Readout();
-  });
-  const setMode = m => {
-    S1.mode = m;
-    $('s1-mode-line').classList.toggle('active', m === 'line');
-    $('s1-mode-hold').classList.toggle('active', m === 'hold');
-  };
-  $('s1-mode-line').addEventListener('click', () => setMode('line'));
-  $('s1-mode-hold').addEventListener('click', () => setMode('hold'));
-  animate(sec, dt => {
-    S1.animT += dt;
-    const total = Math.floor(S1.fs * 1) + 1;
-    const dropTime = total / 14;          /* 每秒落约 14 个点 */
-    const cycle = dropTime + 1.3;         /* 落完停一会儿再重来 */
-    const lt = S1.animT % cycle;
-    const reveal = clamp(lt / dropTime, 0, 1);
-    drawWaveScene(cv, { f: S1.f, fs: S1.fs, win: 1, connect: S1.mode, reveal });
-  });
-  onLangRefresh(() => { s1Readout(); });
-  s1Readout();
-}
-
-/* ============================================================
-   第 2 步：假波诞生（假波与采样点严丝合缝；读数走唯一公式）
-   ============================================================ */
-const S2 = { f: 9, fs: 10, n:1 };
-try{const q=history.state?.samplingPair;if(q&&[q.f,q.fs,q.n].every(Number.isFinite)&&q.f>=1&&q.f<=20&&q.fs>=2&&q.fs<=30&&Number.isInteger(q.f*2)&&Number.isInteger(q.fs*2)&&Number.isInteger(q.n)&&q.n>=0&&q.n<Math.floor(2*q.fs))Object.assign(S2,{f:q.f,fs:q.fs,n:q.n});}catch(_){}
-function saveSamplingPair(){try{const h=history.state;history.replaceState({...((h&&typeof h==='object')?h:{}),samplingPair:{f:S2.f,fs:S2.fs,n:S2.n}},'',location.href);}catch(_){}}
-function pairNumber(x){return x===0?'0':Math.abs(x)<1e-6?x.toExponential(2):Number(x.toPrecision(7)).toString().replace('-', '−');}
-function s2Draw() {
-  drawWaveScene($('s2-canvas'), { f: S2.f, fs: S2.fs, win: 2, connect: null, showAlias: true, probe:S2.n });
-}
-function s2Readout() {
-  const { k, g } = aliasSigned(S2.f, S2.fs);
-  const alias = Math.abs(g);
-  let note = '';
-  if (alias < 1e-12) note = t('s2noteDC');
-  else if (Math.abs(g - S2.f) < 1e-12) note = t('s2noteSame');
-  else note = t('s2noteAlias');
-  $('s2-readout').innerHTML = t('s2ro', {
-    f: fmt(S2.f, 1), fs: fmt(S2.fs, 1), k, g:pairNumber(g), alias: fmt(alias, 1), note
-  });
-}
-function s2Sync() {
-  S2.n=Math.max(0,Math.min(Math.floor(2*S2.fs)-1,S2.n));
-  $('s2-n').max=Math.floor(2*S2.fs)-1;
-  for(const key of ['f','fs','n']){$('s2-'+key).value=S2[key];$('s2-'+key+'-val').textContent=S2[key];}
-  const q=samplePair(S2.f,S2.fs,S2.n),params={n:S2.n,dt:pairNumber(q.spacing),time:pairNumber(q.sample.time),original:pairNumber(q.sample.original),folded:pairNumber(q.sample.folded),difference:pairNumber(q.sample.difference),other:pairNumber(q.between.time),o:pairNumber(q.between.original),a:pairNumber(q.between.folded),d:pairNumber(q.between.difference)};
-  $('s2-pair-sample').textContent=t('pairSample',params);$('s2-pair-between').textContent=t('pairBetween',params);
-  s2Draw();s2Readout();
-}
-function initS2() {
-  $('s2-f').addEventListener('input', e => {
-    S2.f = +e.target.value; $('s2-f-val').textContent = fmt(S2.f, 1); s2Sync();
-  });
-  $('s2-fs').addEventListener('input', e => {
-    S2.fs = +e.target.value; $('s2-fs-val').textContent = fmt(S2.fs, 1); s2Sync();
-  });
-  const preset = (f, fs) => () => {
-    S2.f = f; S2.fs = fs;
-    $('s2-f').value = f; $('s2-fs').value = fs;
-    $('s2-f-val').textContent = fmt(f, 1); $('s2-fs-val').textContent = fmt(fs, 1);
-    s2Sync();saveSamplingPair();
-  };
-  $('s2-n').addEventListener('input',e=>{S2.n=Number(e.target.value);s2Sync();});
-  for(const id of ['s2-f','s2-fs','s2-n'])$(id).addEventListener('change',saveSamplingPair);
-  $('s2-reset').onclick=()=>{Object.assign(S2,{f:9,fs:10,n:1});s2Sync();saveSamplingPair();};
-  window.addEventListener('pagehide',saveSamplingPair);
-  $('s2-p-slow').addEventListener('click', preset(9, 10));
-  $('s2-p-dc').addEventListener('click', preset(10, 10));
-  $('s2-p-fold').addEventListener('click', preset(14, 20));
-  $('s2-p-clean').addEventListener('click', preset(3, 25));
-  onLangRefresh(s2Sync);
-  onRefit(s2Draw);
-  s2Sync();
-}
-
-/* ============================================================
-   第 3 步：奈奎斯特线（恰好 2f 时相位决定一切）
-   ============================================================ */
-const S3 = { f: 4, fs: 10, phaseDeg: 90 };
-function s3AtLine() { return Math.abs(S3.fs - 2 * S3.f) < 0.001; }
-function s3PhaseRad() { return s3AtLine() ? S3.phaseDeg * Math.PI / 180 : 0; }
-function s3Draw() {
-  drawWaveScene($('s3-canvas'), {
-    f: S3.f, fs: S3.fs, win: 1, connect: 'line',
-    showAlias: S3.fs < 2 * S3.f - 0.001, phase: s3PhaseRad()
-  });
-}
-function s3Readout() {
-  const two = 2 * S3.f;
-  if (s3AtLine()) {
-    $('s3-readout').innerHTML = t('s3roAt', {
-      two: fmt(two, 1), amp: fmt(Math.abs(Math.sin(s3PhaseRad())), 2)
-    });
-  } else if (S3.fs > two) {
-    $('s3-readout').innerHTML = t('s3roAbove', { fs: fmt(S3.fs, 1), two: fmt(two, 1) });
-  } else {
-    $('s3-readout').innerHTML = t('s3roBelow', {
-      fs: fmt(S3.fs, 1), two: fmt(two, 1), alias: fmt(aliasFreq(S3.f, S3.fs), 1)
-    });
-  }
-  $('s3-phase').disabled = !s3AtLine();
-}
-function s3Sync() { s3Draw(); s3Readout(); }
-function initS3() {
-  $('s3-f').addEventListener('input', e => {
-    S3.f = +e.target.value; $('s3-f-val').textContent = fmt(S3.f, 1); s3Sync();
-  });
-  $('s3-fs').addEventListener('input', e => {
-    S3.fs = +e.target.value; $('s3-fs-val').textContent = fmt(S3.fs, 1); s3Sync();
-  });
-  $('s3-phase').addEventListener('input', e => {
-    S3.phaseDeg = +e.target.value; $('s3-phase-val').textContent = S3.phaseDeg; s3Sync();
-  });
-  $('s3-snap').addEventListener('click', () => {
-    S3.fs = 2 * S3.f;
-    $('s3-fs').value = S3.fs; $('s3-fs-val').textContent = fmt(S3.fs, 1);
-    s3Sync();
-  });
-  onLangRefresh(s3Sync);
-  onRefit(s3Draw);
-  s3Sync();
-}
-
-/* ============================================================
-   第 4 步：频域看混叠（频谱以 f_s 为周期复制；峰位走唯一公式）
-   ============================================================ */
-const S4 = { f: 13, fs: 10 };
-function s4Draw() {
-  const cv = $('s4-canvas');
-  const ctx = fitCanvas(cv);
-  const w = cv._w, h = cv._h;
-  if (w < 10) return;
-  ctx.clearRect(0, 0, w, h);
-  const { f, fs } = S4;
-  const padL = 14, padR = 14, padT = 34, padB = 30;
-  const pw = w - padL - padR, ph = h - padT - padB;
-  const fmax = Math.ceil(Math.max(2.6 * fs, f + 0.9 * fs) / 5) * 5;
-  const X = v => padL + (v / fmax) * pw;
-  const base = padT + ph;
-  /* 基带 [0, fs/2] */
-  ctx.fillStyle = 'rgba(110,231,255,0.07)';
-  ctx.fillRect(padL, padT - 8, X(fs / 2) - padL, ph + 8);
-  ctx.strokeStyle = 'rgba(110,231,255,0.35)';
-  ctx.setLineDash([4, 4]);
-  ctx.strokeRect(padL, padT - 8, X(fs / 2) - padL, ph + 8);
-  ctx.setLineDash([]);
-  ctx.font = '12.5px system-ui, sans-serif'; ctx.fillStyle = '#6ee7ff';
-  ctx.fillText(t('cBase'), padL + 4, padT - 14);
-  /* 复制中心虚线（每 fs 一条） */
-  ctx.strokeStyle = '#232d3f'; ctx.lineWidth = 1;
-  for (let m = 1; m * fs < fmax; m++) {
-    ctx.beginPath(); ctx.moveTo(X(m * fs), padT - 6); ctx.lineTo(X(m * fs), base); ctx.stroke();
-  }
-  /* 轴线与刻度 */
-  ctx.strokeStyle = '#2b3547';
-  ctx.beginPath(); ctx.moveTo(padL, base); ctx.lineTo(padL + pw, base); ctx.stroke();
-  ctx.fillStyle = '#9aa7b8'; ctx.font = '12px system-ui, sans-serif'; ctx.textAlign = 'center';
-  const tick = fmax > 60 ? 20 : 10;
-  for (let v = 0; v <= fmax; v += tick) ctx.fillText(v + '', X(v), base + 16);
-  ctx.textAlign = 'right';
-  ctx.fillText('Hz', padL + pw, padT - 14);
-  ctx.textAlign = 'left';
-  /* 峰集合：副本位置 |m·f_s ± f|。重合的副本不能只并位置——要按复幅值带符号相加：
-     本页纯音取正弦，+f 支幅值 +1/(2j)、−f 支 −1/(2j)，符号相反，同一位置相遇即相消。
-     f 为 f_s 的半整数倍时，采样点全落在正弦过零点上、序列恒为 0，所有副本两两相消、
-     一根峰都不剩（与第 2 步 f = f_s 的零假波同口径）。coef =（+f 支数) −（−f 支数），
-     峰高 ∝ |coef|；不重合时 |coef| 恒为 1，与旧版等高一致。 */
-  const coef = new Map();
-  const M4 = Math.ceil((fmax + f) / fs) + 1;
-  for (let m = -M4; m <= M4; m++) {
-    for (const s of [1, -1]) {
-      const v = m * fs + s * f;
-      if (v < -0.01 || v >= fmax) continue;
-      const p = Math.round(Math.max(0, v) * 1000) / 1000;
-      coef.set(p, (coef.get(p) || 0) + s);
-    }
-  }
-  const pos = [...coef.keys()].filter(p => coef.get(p) !== 0);
-  const halfW = Math.max(0.45, fmax * 0.011);
-  const peakH = ph * 0.66;
-  const alias = aliasFreq(f, fs);
-  let copyLabeled = false;
-  pos.sort((a, b) => a - b).forEach(p => {
-    const pkH = peakH * Math.abs(coef.get(p));
-    const isOrig = Math.abs(p - f) < 1e-9;
-    const isAlias = !isOrig && p <= fs / 2 + 1e-9 && Math.abs(p - alias) < 1e-9;
-    const col = isOrig ? '#6ee7ff' : isAlias ? '#ff7a93' : '#8494ab';
-    ctx.beginPath();
-    if (p === 0) {
-      /* 直流折叠峰：中心在 0，只画右半个三角，贴住左轴 */
-      ctx.moveTo(X(0), base);
-      ctx.lineTo(X(0), base - pkH);
-      ctx.lineTo(X(halfW), base);
-    } else {
-      ctx.moveTo(X(p - halfW), base);
-      ctx.lineTo(X(p), base - pkH);
-      ctx.lineTo(X(p + halfW), base);
-    }
-    ctx.closePath();
-    ctx.fillStyle = col; ctx.globalAlpha = isOrig || isAlias ? 0.95 : 0.55;
-    ctx.fill(); ctx.globalAlpha = 1;
-    ctx.font = '12.5px system-ui, sans-serif'; ctx.fillStyle = col; ctx.textAlign = 'center';
-    if (isOrig) ctx.fillText(t('cPeak') + ' = ' + fmt(f, 1), X(p), base - pkH - 10);
-    else if (isAlias && p === 0) {
-      /* 0 Hz 峰的标签居中会溢出左缘：靠左轴左对齐 */
-      ctx.textAlign = 'left';
-      ctx.fillText(t('cAliasPeak') + ' = ' + fmt(p, 1), X(0) + 5, base - pkH - 10);
-      ctx.textAlign = 'center';
-    }
-    else if (isAlias) ctx.fillText(t('cAliasPeak') + ' = ' + fmt(p, 1), X(p), base - pkH - 10);
-    else if (!copyLabeled && p > fs / 2) { ctx.fillText(t('cCopy'), X(p), base - pkH - 10); copyLabeled = true; }
-    ctx.fillText(fmt(p, 0), X(p), base - 16);
-    ctx.textAlign = 'left';
-  });
-}
-function s4Readout() {
-  const { f, fs } = S4;
-  /* f 恰为 f_s 的半整数倍：正弦采样点全落在过零点上，序列恒为 0、频谱全空（图中无峰与此读数同口径） */
-  if (Math.abs(2 * f / fs - Math.round(2 * f / fs)) < 1e-9) {
-    $('s4-readout').innerHTML = t('s4roZero');
-  } else if (f > fs / 2) {
-    $('s4-readout').innerHTML = t('s4ro', { fs, half: fmt(fs / 2, 1), alias: fmt(aliasFreq(f, fs), 1) });
-  } else {
-    $('s4-readout').innerHTML = t('s4roClean', { fs, half: fmt(fs / 2, 1) });
-  }
-}
-function s4Sync() { s4Draw(); s4Readout(); }
-function initS4() {
-  $('s4-f').addEventListener('input', e => {
-    S4.f = +e.target.value; $('s4-f-val').textContent = fmt(S4.f, 1); s4Sync();
-  });
-  $('s4-fs').addEventListener('input', e => {
-    S4.fs = +e.target.value; $('s4-fs-val').textContent = S4.fs; s4Sync();
-  });
-  onLangRefresh(s4Sync);
-  onRefit(s4Draw);
-  s4Sync();
-}
-
-/* ============================================================
-   图像管线工具（第 5、6 步共用同一条管线，只差预滤波一步）
-   灰度图以 Float32Array 存（行主序）；抽取 = 最近邻取点。
-   ============================================================ */
-function makeGray(W, H, fn) {
-  const g = new Float32Array(W * H);
-  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) g[y * W + x] = fn(x, y);
-  return g;
-}
-function grayToCanvas(gray, W, H) {
-  const cv = document.createElement('canvas');
-  cv.width = W; cv.height = H;
-  const ctx = cv.getContext('2d');
-  const img = ctx.createImageData(W, H);
-  for (let i = 0; i < W * H; i++) {
-    const v = clamp(Math.round(gray[i]), 0, 255);
-    img.data[i * 4] = v; img.data[i * 4 + 1] = v; img.data[i * 4 + 2] = v; img.data[i * 4 + 3] = 255;
-  }
-  ctx.putImageData(img, 0, 0);
-  return cv;
-}
-function decimate(gray, W, H, stride) {
-  const w2 = Math.ceil(W / stride), h2 = Math.ceil(H / stride);
-  const out = new Float32Array(w2 * h2);
-  for (let j = 0; j < h2; j++) for (let i = 0; i < w2; i++) {
-    out[j * w2 + i] = gray[(j * stride) * W + i * stride];
-  }
-  return { gray: out, w: w2, h: h2 };
-}
-function boxBlur(gray, W, H, r) {
-  if (r < 1) return gray;
-  const tmp = new Float32Array(W * H), out = new Float32Array(W * H);
-  const win = 2 * r + 1;
-  for (let y = 0; y < H; y++) {
-    let acc = 0;
-    for (let x = -r; x <= r; x++) acc += gray[y * W + clamp(x, 0, W - 1)];
-    for (let x = 0; x < W; x++) {
-      tmp[y * W + x] = acc / win;
-      acc += gray[y * W + clamp(x + r + 1, 0, W - 1)] - gray[y * W + clamp(x - r, 0, W - 1)];
-    }
-  }
-  for (let x = 0; x < W; x++) {
-    let acc = 0;
-    for (let y = -r; y <= r; y++) acc += tmp[clamp(y, 0, H - 1) * W + x];
-    for (let y = 0; y < H; y++) {
-      out[y * W + x] = acc / win;
-      acc += tmp[clamp(y + r + 1, 0, H - 1) * W + x] - tmp[clamp(y - r, 0, H - 1) * W + x];
-    }
-  }
-  return out;
-}
-function drawGrayInto(cv, srcCanvas, pixelated) {
-  const ctx = fitCanvas(cv);
-  if (cv._w < 10) return;
-  ctx.clearRect(0, 0, cv._w, cv._h);
-  ctx.imageSmoothingEnabled = !pixelated;
-  ctx.drawImage(srcCanvas, 0, 0, cv._w, cv._h);
-}
-
-/* ============================================================
-   第 5 步 ①：音频——高频正弦按标称采样率逐点采样成 buffer
-   buffer 第 n 个样本 = sin(2π f · n/f_s)，即采样时刻 t = n/f_s 的真值。
-   播放时浏览器按 buffer 的 sampleRate 播出这些点，听到的音高 = f_alias。
-   ============================================================ */
-const S5A = { f: 6000, fs: 8000, data: null, zcrHz: 0, ctx: null, srcNode: null, oscNode: null };
-function s5aBuild() {
-  const dur = 2;
-  const len = Math.round(dur * S5A.fs);
-  const data = new Float32Array(len);
-  for (let n = 0; n < len; n++) data[n] = Math.sin(TAU * S5A.f * n / S5A.fs);
-  S5A.data = data;
-  /* 过零率（带死区，避开浮点尘埃误计数）：显著符号翻转次数 / 2 / 时长 */
-  let last = 0, flips = 0;
-  for (let n = 0; n < len; n++) {
-    const v = data[n];
-    if (Math.abs(v) < 1e-3) continue;
-    const s = v > 0 ? 1 : -1;
-    if (last && s !== last) flips++;
-    last = s;
-  }
-  S5A.zcrHz = flips / 2 / dur;
-}
-function s5aDraw() {
-  const cv = $('s5a-canvas');
-  const ctx = fitCanvas(cv);
-  const w = cv._w, h = cv._h;
-  if (w < 10 || !S5A.data) return;
-  ctx.clearRect(0, 0, w, h);
-  ctx.font = '12.5px system-ui, sans-serif'; ctx.fillStyle = '#9aa7b8';
-  ctx.fillText(t('cBuf'), 12, 18);
-  const midY = h / 2 + 12, amp = (h - 50) / 2;
-  ctx.strokeStyle = '#232d3f';
-  ctx.beginPath(); ctx.moveTo(10, midY); ctx.lineTo(w - 10, midY); ctx.stroke();
-  const N = Math.min(240, S5A.data.length);
-  ctx.strokeStyle = '#6ee7ff'; ctx.fillStyle = '#ffd166'; ctx.lineWidth = 1;
-  for (let n = 0; n < N; n++) {
-    const x = 12 + (n / (N - 1)) * (w - 24);
-    const v = S5A.data[n];
-    ctx.beginPath(); ctx.moveTo(x, midY); ctx.lineTo(x, midY - v * amp); ctx.stroke();
-    ctx.beginPath(); ctx.arc(x, midY - v * amp, 1.8, 0, TAU); ctx.fill();
-  }
-}
-function s5aReadout() {
-  const { k } = aliasSigned(S5A.f, S5A.fs);
-  $('s5a-readout').innerHTML = t('s5aro', {
-    f: S5A.f, fs: S5A.fs, k,
-    alias: fmt(aliasFreq(S5A.f, S5A.fs), 0), zcr: fmt(S5A.zcrHz, 0)
-  });
-}
-function s5aSync() { s5aBuild(); s5aDraw(); s5aReadout(); }
-function s5aCtx() {
-  if (!S5A.ctx) S5A.ctx = new (window.AudioContext || window.webkitAudioContext)();
-  if (S5A.ctx.state === 'suspended') S5A.ctx.resume();
-  return S5A.ctx;
-}
-function initS5Audio() {
-  $('s5a-f').addEventListener('input', e => {
-    S5A.f = +e.target.value; $('s5a-f-val').textContent = S5A.f; s5aSync();
-  });
-  $('s5a-fs-row').querySelectorAll('button[data-fs]').forEach(b => {
-    b.addEventListener('click', () => {
-      $('s5a-fs-row').querySelectorAll('button').forEach(x => x.classList.toggle('active', x === b));
-      S5A.fs = +b.dataset.fs;
-      s5aSync();
-    });
-  });
-  $('s5a-play-alias').addEventListener('click', () => {
-    const ctx = s5aCtx();
-    if (S5A.srcNode) { try { S5A.srcNode.stop(); } catch (e) {} }
-    const buf = new AudioBuffer({ length: S5A.data.length, numberOfChannels: 1, sampleRate: S5A.fs });
-    buf.copyToChannel(S5A.data, 0);
-    const src = ctx.createBufferSource();
-    src.buffer = buf;
-    const gain = ctx.createGain();
-    gain.gain.value = 0.15;
-    src.connect(gain); gain.connect(ctx.destination);
-    src.start();
-    S5A.srcNode = src;
-  });
-  $('s5a-play-orig').addEventListener('click', () => {
-    const ctx = s5aCtx();
-    if (S5A.oscNode) { try { S5A.oscNode.stop(); } catch (e) {} }
-    const osc = ctx.createOscillator();
-    osc.type = 'sine'; osc.frequency.value = S5A.f;
-    const gain = ctx.createGain();
-    const t0 = ctx.currentTime;
-    gain.gain.setValueAtTime(0.12, t0);
-    gain.gain.exponentialRampToValueAtTime(0.001, t0 + 1.5);
-    osc.connect(gain); gain.connect(ctx.destination);
-    osc.start(); osc.stop(t0 + 1.55);
-    S5A.oscNode = osc;
-  });
-  onLangRefresh(() => { s5aDraw(); s5aReadout(); });
-  onRefit(s5aDraw);
-  s5aSync();
-}
-
-/* ============================================================
-   第 5 步 ②：图像摩尔纹（真实最近邻抽取，无画纹代码）
-   ============================================================ */
-const S5I = { W: 480, H: 300, pattern: 'stripes', stride: 5, srcGray: null, srcCv: null };
-function s5iBuildSrc() {
-  const { W, H } = S5I;
-  S5I.srcGray = S5I.pattern === 'stripes'
-    ? makeGray(W, H, x => (Math.floor(x / 2) % 2 ? 235 : 25))
-    : makeGray(W, H, (x, y) => ((Math.floor(x / 2) + Math.floor(y / 2)) % 2 ? 235 : 25));
-  S5I.srcCv = grayToCanvas(S5I.srcGray, W, H);
-}
-function s5iDraw() {
-  if (!S5I.srcCv) return;
-  drawGrayInto($('s5i-src'), S5I.srcCv, false);
-  const d = decimate(S5I.srcGray, S5I.W, S5I.H, S5I.stride);
-  drawGrayInto($('s5i-out'), grayToCanvas(d.gray, d.w, d.h), true);
-  $('s5i-readout').innerHTML = t('s5iro', {
-    w: S5I.W, h: S5I.H, m: S5I.stride, w2: d.w, h2: d.h
-  });
-}
-function initS5Image() {
-  $('s5i-stride').addEventListener('input', e => {
-    S5I.stride = +e.target.value; $('s5i-stride-val').textContent = S5I.stride;
-    s5iDraw();
-    /* hint 里带步长数字，切语言/改步长都要刷新：直接重写 hint 文案 */
-    const hintEl = document.querySelector('[data-i18n-html="s5iHint"]');
-    if (hintEl) hintEl.innerHTML = t('s5iHint', { m: S5I.stride });
-  });
-  const setPat = p => {
-    S5I.pattern = p;
-    $('s5i-p-stripes').classList.toggle('active', p === 'stripes');
-    $('s5i-p-grid').classList.toggle('active', p === 'grid');
-    s5iBuildSrc(); s5iDraw();
-  };
-  $('s5i-p-stripes').addEventListener('click', () => setPat('stripes'));
-  $('s5i-p-grid').addEventListener('click', () => setPat('grid'));
-  onLangRefresh(() => {
-    s5iDraw();
-    const hintEl = document.querySelector('[data-i18n-html="s5iHint"]');
-    if (hintEl) hintEl.innerHTML = t('s5iHint', { m: S5I.stride });
-  });
-  onRefit(() => { if (!$('s5-panel-image').classList.contains('hidden')) s5iDraw(); });
-  s5iBuildSrc(); s5iDraw();
-  const hintEl0 = document.querySelector('[data-i18n-html="s5iHint"]');
-  if (hintEl0) hintEl0.innerHTML = t('s5iHint', { m: S5I.stride });
-}
-
-/* ============================================================
-   第 5 步 ③：轮子验算（与第 0 步同一 drawWheel + 同一公式）
-   ============================================================ */
-const S5W = { n: 6, rev: 2.5, fps: 14, t: 0, held: 0, nextCap: 0, flash: 0 };
-function s5wReadout() {
-  const sp = S5W.n * S5W.rev;
-  const { k, g } = aliasSigned(sp, S5W.fps);
-  $('s5w-readout').innerHTML = t('s5wro', {
-    n: S5W.n, rev: fmt(S5W.rev, 2), sp: fmt(sp, 1), k,
-    app: fmt(g / S5W.n, 2), dir: t(dirKey(g)), note: edgeNote(g, S5W.fps)
-  });
-}
-function initS5Wheel() {
-  const cv = $('s5w-canvas');
-  const bind = (id, valId, key, fmtD) => {
-    $(id).addEventListener('input', e => {
-      S5W[key] = +e.target.value;
-      $(valId).textContent = fmt(S5W[key], fmtD);
-      S5W.nextCap = S5W.t; S5W.held = TAU * S5W.rev * S5W.t;
-      s5wReadout();
-    });
-  };
-  bind('s5w-n', 's5w-n-val', 'n', 0);
-  bind('s5w-rev', 's5w-rev-val', 'rev', 2);
-  bind('s5w-fps', 's5w-fps-val', 'fps', 0);
-  animate($('step5'), dt => {
-    if ($('s5-panel-wheel').classList.contains('hidden')) return;
-    S5W.t += dt;
-    const interval = 1 / S5W.fps;
-    while (S5W.t >= S5W.nextCap) {
-      S5W.held = TAU * S5W.rev * S5W.nextCap;
-      S5W.nextCap += interval;
-      S5W.flash = 1;
-    }
-    S5W.flash = Math.max(0, S5W.flash - dt * 5);
-    drawWheel(cv, S5W.held, S5W.n, TAU * S5W.rev * S5W.t, S5W.flash);
-  });
-  onLangRefresh(s5wReadout);
-  s5wReadout();
-}
-
-/* ---------- 第 5 步页签 ---------- */
-function initS5Tabs() {
-  const tabs = { audio: $('s5-tab-audio'), image: $('s5-tab-image'), wheel: $('s5-tab-wheel') };
-  const panels = { audio: $('s5-panel-audio'), image: $('s5-panel-image'), wheel: $('s5-panel-wheel') };
-  const show = name => {
-    for (const k in tabs) {
-      tabs[k].classList.toggle('active', k === name);
-      panels[k].classList.toggle('hidden', k !== name);
-    }
-    /* 面板刚变可见时画布 clientWidth 才有效：重新适配并重绘 */
-    requestAnimationFrame(() => {
-      allCanvases.forEach(fitCanvas);
-      if (name === 'audio') s5aDraw();
-      if (name === 'image') s5iDraw();
-    });
-  };
-  tabs.audio.addEventListener('click', () => show('audio'));
-  tabs.image.addEventListener('click', () => show('image'));
-  tabs.wheel.addEventListener('click', () => show('wheel'));
-}
-
-/* ============================================================
-   第 6 步：终章——抗混叠（同管线，只差预滤波一步）
-   ============================================================ */
-const S6 = { W: 440, H: 280, pattern: 'scene', stride: 6, srcGray: null };
-function s6BuildSrc() {
-  const { W, H } = S6;
-  if (S6.pattern === 'scene') {
-    /* 粗结构（太阳 + 天空渐变）叠加细条纹：模糊后粗结构应存活、细条纹应消失 */
-    const sx = W * 0.68, sy = H * 0.36;
-    S6.srcGray = makeGray(W, H, (x, y) => {
-      const base = clamp(215 - Math.hypot(x - sx, y - sy) * 0.62 + (y / H) * 46 - 30, 20, 245);
-      return base + (Math.floor(x / 2) % 2 ? 40 : -40);
-    });
-  } else {
-    S6.srcGray = makeGray(W, H, x => (Math.floor(x / 2) % 2 ? 235 : 25));
-  }
-}
-function s6Draw() {
-  if (!S6.srcGray) return;
-  const { W, H, stride } = S6;
-  const d1 = decimate(S6.srcGray, W, H, stride);
-  drawGrayInto($('s6-left'), grayToCanvas(d1.gray, d1.w, d1.h), true);
-  const r = Math.max(2, Math.round(stride / 2));
-  const blurred = boxBlur(boxBlur(S6.srcGray, W, H, r), W, H, r);
-  const d2 = decimate(blurred, W, H, stride);
-  drawGrayInto($('s6-right'), grayToCanvas(d2.gray, d2.w, d2.h), true);
-  $('s6-readout').innerHTML = t('s6ro', { m: stride, r, w2: d1.w, h2: d1.h });
-}
-function s6SpecDraw() {
-  const cv = $('s6-spec');
-  const ctx = fitCanvas(cv);
-  const w = cv._w, h = cv._h;
-  if (w < 10) return;
-  ctx.clearRect(0, 0, w, h);
-  const padL = 14, padR = 14, padT = 30, padB = 28;
-  const pw = w - padL - padR, ph = h - padT - padB;
-  const X = khz => padL + (khz / 48) * pw;
-  const base = padT + ph;
-  /* 信号带 0–20k */
-  ctx.fillStyle = 'rgba(110,231,255,0.20)';
-  ctx.fillRect(padL, base - ph * 0.62, X(20) - padL, ph * 0.62);
-  ctx.font = '12.5px system-ui, sans-serif'; ctx.fillStyle = '#6ee7ff';
-  ctx.fillText(t('cEar'), padL + 5, base - ph * 0.62 - 8);
-  /* 滤波器滚降曲线：20k 前平坦，之后滚降到 24k 近零 */
-  ctx.strokeStyle = '#ffb454'; ctx.lineWidth = 2.4;
-  ctx.beginPath();
-  for (let i = 0; i <= pw; i++) {
-    const khz = (i / pw) * 48;
-    let resp;
-    if (khz <= 20) resp = 1;
-    else if (khz >= 24) resp = 0.02;
-    else { const u = (khz - 20) / 4; resp = 0.02 + 0.98 * (0.5 + 0.5 * Math.cos(Math.PI * u)); }
-    const y = base - resp * ph * 0.62;
-    i ? ctx.lineTo(padL + i, y) : ctx.moveTo(padL + i, y);
-  }
-  ctx.stroke();
-  ctx.fillStyle = '#ffb454';
-  ctx.fillText(t('cLpf'), X(24.5), base - ph * 0.30);
-  /* fs/2 与 fs 虚线 */
-  ctx.strokeStyle = '#ff7a93'; ctx.setLineDash([5, 4]); ctx.lineWidth = 1.5;
-  ctx.beginPath(); ctx.moveTo(X(22.05), padT - 8); ctx.lineTo(X(22.05), base); ctx.stroke();
-  ctx.strokeStyle = '#7ee2a8';
-  ctx.beginPath(); ctx.moveTo(X(44.1), padT - 8); ctx.lineTo(X(44.1), base); ctx.stroke();
-  ctx.setLineDash([]);
-  ctx.fillStyle = '#ff7a93'; ctx.fillText(t('cHalfFs'), X(22.05) - 46, padT - 14);
-  ctx.fillStyle = '#7ee2a8'; ctx.fillText(t('cCD'), X(44.1) - 40, padT - 14);
-  /* 轴 */
-  ctx.strokeStyle = '#2b3547'; ctx.lineWidth = 1;
-  ctx.beginPath(); ctx.moveTo(padL, base); ctx.lineTo(padL + pw, base); ctx.stroke();
-  ctx.fillStyle = '#9aa7b8'; ctx.font = '12px system-ui, sans-serif'; ctx.textAlign = 'center';
-  for (const v of [0, 10, 20, 30, 40]) ctx.fillText(v + '', X(v), base + 16);
-  /* 末刻度与单位合成一枚右对齐标，避免「kHz」与「48」在右缘重叠 */
-  ctx.textAlign = 'right';
-  ctx.fillText('48 kHz', padL + pw, base + 16);
-  ctx.textAlign = 'left';
-}
-function initS6() {
-  $('s6-stride').addEventListener('input', e => {
-    S6.stride = +e.target.value; $('s6-stride-val').textContent = S6.stride; s6Draw();
-  });
-  const setPat = p => {
-    S6.pattern = p;
-    $('s6-p-rings').classList.toggle('active', p === 'scene');
-    $('s6-p-stripes').classList.toggle('active', p === 'stripes');
-    s6BuildSrc(); s6Draw();
-  };
-  $('s6-p-rings').addEventListener('click', () => setPat('scene'));
-  $('s6-p-stripes').addEventListener('click', () => setPat('stripes'));
-  onLangRefresh(() => { s6Draw(); s6SpecDraw(); });
-  onRefit(() => { s6Draw(); s6SpecDraw(); });
-  s6BuildSrc(); s6Draw(); s6SpecDraw();
-}
-
-/* ---------- 启动（i18n 的 applyLang 已先行运行，各步 init 末尾各自首绘） ---------- */
-document.addEventListener('DOMContentLoaded', () => {
-  initS0(); initS1(); initS2(); initS3(); initS4();
-  initS5Tabs(); initS5Audio(); initS5Image(); initS5Wheel();
-  initS6();
-});

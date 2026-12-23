@@ -3,234 +3,353 @@ lang: en
 ---
 
 ::: strings
-docTitle: Sampling & Aliasing · One Interaction at a Time
-back: ← Knowledge Index
-pageTitle: Sampling & Aliasing
-tagline: Why can a wheel turn backwards on video? How do equally spaced samples differ from the continuous world between them? Compare sine, wheel and image examples, then test reconstruction under a known bandlimit.
-foot: knowledge.integ.life · Sampling & Aliasing — one interaction at a time
+back: "← Knowledge Index"
+navLabel: "Sampling and aliasing steps"
+pageTitle: "The Sampling Theorem and Aliasing"
+tagline: "Why do wheels spin backwards on video, and why does a recording need more than forty thousand numbers a second? One rule answers both: sample at more than twice the highest frequency, or high frequencies pass themselves off as low ones and cannot be told apart afterwards."
+foot: "Sampling and Aliasing · Built with Claude Code (written by claude-opus-5-5, merged and revised by claude-opus-5-6)"
+docTitle: "Nyquist Sampling Theorem and Aliasing, with Examples"
+category: "Signals & Systems"
+stage: "University"
+langLabel: "Language"
+dirCW: "clockwise"
+dirCCW: "anticlockwise (backwards)"
+dirStill: "standing still"
+dirEdge: "exactly half a turn, so no direction can be told"
+one1: "Show one candidate"
+c4a: "Spectrum of the signal (frequency in kHz, relative size)"
+s7ro: "A {f} Hz tone sampled {fs} times a second: you hear {fa} Hz. {note}"
+s7same: "It is below {ny} Hz, so the pitch is unchanged."
+s7alias: "It is above {ny} Hz, so it folds into a false tone."
+s7zero: "A {f} Hz tone sampled {fs} times a second: every sample falls on a zero of the sine wave, so you hear nothing."
+s7m: "One pixel kept out of every {m}. {state}{blur}"
+s7mok: "Each stripe period still gets exactly 2 samples: the boundary case, and the stripes can still be made out."
+s7mgone: "Every sample falls on the same part of a stripe, so the stripes turn into one flat shade."
+s7mfake: "Each stripe period gets fewer than 2 samples, so the 4-pixel stripes turn into false stripes {p} pixels wide."
+s7blur: " Before decimating, a {w} × {w} average is applied twice: the stripes keep only {c}% of their contrast, while the large light and dark areas survive."
 :::
 
-## Which way is this wheel actually turning? {#step0 h2=s0t}
+## What are sampling and aliasing? Why do wheels spin backwards on video? {#step0 h2=h0t pre=1}
 
 ::: strings
-nav0: 0 Hook
+nav0: "What it is"
 :::
-
-Step 0 · Get fooled first {#s0k .step-kicker i18n=text}
-
-The wheel below turns at a steady **2.5 revolutions per second** and never changes. The only thing you may touch is the camera’s frame rate: drag the slider and watch it slow down, freeze, and then **spin backwards**. The wheel never changed — the sampling did. Every camera, and every eye, only peeks at the world once in a while. {#s0e .explain}
 
 ::: html step0-1
-s0fps: Camera frame rate f_s (fps)
+k0: "What it is"
 :::
 
-The orange dot on the rim marks the wheel’s **true position** — it keeps turning honestly, never pausing. The apparent speed is not a guess: fold the spoke-passing frequency with f<sub>alias</sub> = |f − k·f<sub>s</sub>| and divide by the spoke count, and you get exactly the speed your eyes report. Step 5 checks this formula on the spot. {#s0hint .hint}
+**Sampling** records the value of a signal at fixed intervals; the number of records per second is the **sampling rate** fₛ. The **sampling theorem** says that if a signal contains no frequency above B, samples taken at a rate fₛ > 2B determine it completely (<a class="xlink" href="https://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem" rel="noopener">Wikipedia</a>). Sample too slowly and a high frequency leaves exactly the same samples as some low one. That is **aliasing**. {#x0p1 .explain}
+
+**Worked example:** a wheel with 5 spokes turns 4.6 times a second, so 4.6 × 5 = 23 spokes pass the top each second. On video at 24 frames a second those 23 look like 23 − 24 = −1, so the wheel seems to turn **backwards** at 1/5 = 0.2 turns a second. {#x0p2 .explain}
+
+Try it: film a single spoke {#x0h3 .sub tag=h3 i18n=text}
+
+Here the sampling rate is the 24 frames per second of film. The wheel has a single spoke and turns at f revolutions per second (clockwise is positive). Between two frames the spoke really moves 360°·f/f<sub>s</sub>, but a photo cannot show how many whole turns happened in between, so the eye joins two frames by the **shortest** rotation: the angle left after removing whole turns, between −180° and 180°. {#s0e .explain}
 
 ::: html step0-2
-start: Start exploring ↓
+c0a: "Film frames: where the spoke is in each frame"
+c0b: "Speed seen on film vs true speed (rev/s)"
+s0lgSpoke: "Spoke in the current frame"
+s0lgTrail: "Earlier frames (fainter = older)"
+s0lgLine: "Speed seen on film (model)"
+s0lgDot: "Speeds you tried"
+fSlider0: "True speed f (rev/s)"
+play0: "Play 1 second of film (24 frames, slowed)"
+reset0: "Clear tried speeds"
 :::
+
+What to watch: drag f to 24 first. The spoke is back in the same place every frame, so the wheel stands still on film. Then try 23 and 25: one creeps backwards, the other creeps forwards. Press Play to see one second of 24 frames: the wheel really turns 23 times, yet the picture slips back by one turn. The white dots in the "speed seen on film" chart are the speeds you tried; they all lie on the same sawtooth, and the on-film speed returns to 0 every 24 rev/s. {#s0hint .hint i18n=text}
 
 ::: strings
-s0ro: True speed {rev} rev/s (constant) · spoke-passing frequency {sp} Hz · frame rate {fps} fps → apparent speed {app} rev/s · {dir}{note}
-cRealPos: true position
-cSeen: what the camera sees
+s0readout: "True {f} rev/s → the spoke really turns {step}° per frame; after removing whole turns ({k}), {app}° remain → on film it looks {dir} at {fa} rev/s."
+s0play: "Frame {m}/24: the wheel has really turned {tr} revolutions; on film it seems to have turned {ap}."
 :::
 
-## Can a row of dots remember a wave? {#step1 h2=s1t}
+## Why does aliasing happen? Different waves, the same samples {#step1 h2=h1t pre=1}
 
 ::: strings
-nav1: 1 Sampling = peeking
+nav1: "Same samples"
 :::
-
-Step 1 · What sampling is {#s1k .step-kicker i18n=text}
-
-This step uses an ideal continuous sine. **Sampling** records x[n] = x(tₙ) at tₙ = n/fₛ seconds: n is an integer index, f is cycles per second (Hz), and fₛ counts samples per second. The dots lie on the source. Straight joins or a hold are **display interpolations**, usually different from the continuous source. More samples can improve these approximations; exact ideal reconstruction also needs a known bandlimit and a suitable reconstruction filter. {#s1e .explain}
 
 ::: html step1-1
-labF: Signal frequency f (Hz)
-labFs: Sample rate f_s (Hz)
-s1line: Connect with lines
-s1hold: Hold (steps)
+k1: "Same samples"
 :::
 
-Lower fₛ and compare straight joins with a hold: the same source samples give different display curves. These are approximations. **Removing the joins does not remove ambiguity**: different continuous waves can share every sample. Next, compare two such sines directly. {#s1hint .hint}
+Because nothing records what happens between samples. Two waves whose frequencies differ by a whole number of sampling rates turn a whole number of extra times between samples, and agree again at every sampling instant. {#x1p1 .explain}
+
+The signal is cos(2πft) with t in seconds. The sampling rate is f<sub>s</sub> = 8 Hz (hertz = cycles per second), so the samples are x[n] = cos(2πf·n/f<sub>s</sub>), where n is an integer index and sample n sits at t = n/f<sub>s</sub> seconds. Replace f by f + k·f<sub>s</sub> for any integer k: at each sampling instant the phase gains 2π·k·n, a whole number of turns, so every sample is unchanged. Such frequencies are **aliases** of each other. Cosine does not care about the sign of its argument, cos(−θ) = cos θ, so we write |f + k·f<sub>s</sub>|. {#s1e .explain}
+
+::: html step1-2
+c1: "Signal, candidate and samples over 1 s (fₛ = 8 Hz)"
+s1lgOrig: "Signal cos(2πft)"
+s1lgCand: "Candidate cos(2π|f + k·8|t)"
+s1lgAll: "Other candidates"
+s1lgDot: "Samples (one every 1/8 s)"
+fSlider1: "Signal frequency f (Hz)"
+kSlider1: "Candidate k (candidate frequency |f + k·8|)"
+all1: "Overlay all 5 candidates (k = −2…2)"
+:::
+
+What to watch: keep f = 3 Hz and drag k from −2 to 2. The orange candidate gets busier and busier, yet it passes through exactly the same white dots every time; the gap at the samples stays 0 while the largest gap along the curves is big, so these really are different signals. Then press Overlay: all 5 curves meet at each white dot. {#s1hint .hint i18n=text}
 
 ::: strings
-dirFwd: forward, same direction
-dirRev: BACKWARDS!
-dirStill: frozen still
-wNoteEdge: " — boundary case: exactly at ±f_s/2, forwards and backwards are indistinguishable — the wheel actually flickers between two positions (the step-3 “exactly 2f: it depends on phase” case)."
-s1ro: f = {f} Hz · f_s = {fs} Hz · samples per period = {spp}
-cOrig: original wave
-cSamp: sample points
-cRecon: display interpolation
+s1readout: "Candidate frequency |{f} + ({k})×8| = {g} Hz. Largest gap between the curves at the 9 samples = {d0}; largest gap anywhere along the curves (between the samples) = {d1}. The lowest alias of this set of samples is {low} Hz."
+s1self: " (k = 0 is the signal itself.)"
 :::
 
-## Same samples, different continuous waves {#step2 h2=s2t h2part=1}
+## How do you calculate the alias frequency? The folding formula {#step2 h2=h2t pre=1}
 
 ::: strings
-nav2: 2 A fake wave is born
+nav2: "Alias frequency"
 :::
-
-Step 2 · A fake is born {#s2k .step-kicker i18n=text}
 
 ::: html step2-1
+k2: "Alias frequency"
 :::
 
-Record one point every Δt=1/fₛ seconds. Different continuous waves can produce exactly the same samples: **aliasing**. Initially f=9 Hz and fₛ=10 Hz; the pink curve uses signed frequency g=−1 Hz and still passes through every gold sample. The sign means sin(2πgt)=−sin(2π|g|t), not a negative frequency magnitude. Select sample n, then change f or fₛ. The circled sample time and diamond-marked non-sample time are checked against the SAME curves below. Aliasing generally begins above fₛ/2; fₛ need not fall below f. {#s2e .explain}
+Find the multiple of the sampling rate nearest to f and take the size of the difference: **fₐ = |f − k·fₛ|**. For a 30 kHz tone sampled at 44.1 kHz the nearest multiple is 1 × 44.1, so fₐ = |30 − 44.1| = **14.1 kHz**, a false tone you can hear. {#x2p1 .explain}
+
+A frequency f and every |f − k·f<sub>s</sub>| leave the same samples. A digital system can only read them as the lowest one (which is also what <a href="#step3">ideal reconstruction</a> produces), called the **apparent frequency** f<sub>a</sub>: find the multiple of f<sub>s</sub> nearest to f and take the size of the difference. That puts f<sub>a</sub> between 0 and **f<sub>s</sub>/2**, the **Nyquist frequency**: only frequencies below it are recorded faithfully. Think of the frequency axis as a paper strip folded back and forth every f<sub>s</sub>/2; wherever f lands, read off where it sits on the first panel. {#s2e .explain}
 
 ::: html step2-2
-pairLegend: Gold circle: actual sample n. Cyan dashed line and open diamonds: t=(n+¼)/fₛ BETWEEN samples, a comparison only, not an extra sample. Original is grey; folded is pink. Diamonds can coincide.
-pairIndex: Select integer sample n (arrows ±1)
-pairSelected: Current n =
-pairReset: Reset this step
-s2pSlow: Classic slow wave: f=9, f_s=10
-s2pDC: Pinned to one phase: f=f_s=10
-s2pFold: Folded: f=14, f_s=20
-s2pClean: No aliasing: f=3, f_s=25
-s2formulaNote: This page uses k=round(f/fₛ), placing signed g=f−k·fₛ in [−fₛ/2,fₛ/2], then takes the frequency magnitude |g|. Endpoints have representation ambiguity: see Step 3. Draw with g, not |g| in an unchanged-phase sine. Other steps retain the same folding function.
+c2: "Apparent frequency fₐ against true frequency f (kHz)"
+s2lgLine: "Apparent frequency fₐ (model)"
+s2lgBand: "0…fₛ/2: the faithfully recorded range"
+s2lgDot: "Frequencies you tried"
+rateSlider: "Sampling rate fₛ (kHz)"
+fSlider2: "True frequency f (kHz)"
+quizPrompt: "Quick check: sampling at 48 kHz, what does a 40 kHz ultrasonic interference turn into?"
+quizA: "40 kHz: ultrasound is high, so it stays as it is"
+quizB: "8 kHz: it becomes an audible tone"
+quizC: "24 kHz: it lands on the Nyquist frequency"
+check: "Check"
 :::
 
-Why equal samples? At tₙ=n/fₛ the phase difference is 2π(f−g)n/fₛ=2πkn: an integer number of turns. Sine returns to the same value after every whole turn. Thus sin(2πftₙ)=sin(2πgtₙ) for every integer n. Away from sample times, that whole-turn condition is no longer guaranteed. {#pairWhy .explain .small i18n=text}
-
-This compares two ideal zero-initial-phase, unit-amplitude sine candidates. A few coincident points do not identify an arbitrary continuous signal. Even when these curves coincide, higher aliases remain possible. Unique reconstruction needs a known bandlimit, the complete ideal uniform sample sequence and the corresponding reconstruction conditions; neither straight joins nor this finite plot prove it. {#pairLimits .hint i18n=text}
-
-With default9/10, predict equal values at the circle and possibly different values at the diamonds, then move n to check. Why do both displayed curves coincide at3/25? k=0 and g=f; higher candidates such as28 Hz still share the samples. {#pairQuestion .hint i18n=text}
-
-The nastiest preset is “pinned to one phase”: when f is an exact multiple of f<sub>s</sub>, every peek lands on exactly the same phase, all dots collapse to a single value — **no matter how fast the wave, it looks frozen**. That is the truth behind the “stopped” wheel in step 0. {#s2hint .hint}
-
-::: html step2-3
-pairNext: Next: how does a known bandlimit rule out aliases? → Step 3
-pairSourceTitle: Source and model limits
-pairSource: TI AN236 illustrates aliases through identical sample sets and discusses ideal reconstruction with bandlimiting. The whole-turn identity here follows directly from the current sine model. Noise, quantization and clock jitter are not simulated, and finite data do not establish recovery of arbitrary signals.
-:::
+What to watch: keep fₛ = 44.1 kHz and drag f slowly from 0 to 60. fₐ rises with it, turns back down at 22.05 kHz, reaches 0 at 44.1 kHz and climbs again. Each f you visit leaves a dot. Then pick another fₛ: the turning points move with fₛ/2 while the zigzag keeps its shape. {#s2hint .hint i18n=text}
 
 ::: strings
-s2ro: f = {f} Hz · fₛ = {fs} Hz · k = {k} · g = {g} Hz · f_alias = |g| = {alias} Hz{note}
-s2noteAlias: " — that is the fake wave"
-s2noteSame: " — these two curves coincide; other, higher-frequency candidates are not ruled out."
-s2noteDC: " — DC: every peek hits the same phase"
-cAlias: fake wave f_alias
-pairSample: Spacing Δt≈{dt} s; n={n}, tₙ≈{time} s: original≈{original}, folded≈{folded}, difference≈{difference}. Equal in theory; displayed arithmetic includes floating-point roundoff.
-pairBetween: NON-sample comparison t≈{other} s: original≈{o}, folded≈{a}, difference≈{d}. Values use unit amplitude. They may differ here, or happen to agree.
+correct: "Right. |40 − 48| = 8 kHz, squarely in the audible range. Set fₛ to 48 and f to 40 to confirm."
+wrong: "Not quite: find the multiple of 48 kHz closest to 40 kHz, then take the difference. Set fₛ to 48 and f to 40 to confirm."
+s2readout: "f = {f} kHz, fₛ = {fs} kHz: the nearest multiple is {k} × {fs} = {kfs} kHz, a difference of {g} kHz → apparent frequency fₐ = {fa} kHz. The Nyquist frequency is {ny} kHz; {state}"
+s2below: "f is below it, so the samples record f faithfully."
+s2above: "f is above it, so it is folded into a false frequency."
+s2at: "f sits exactly on it, the boundary, where amplitude and phase get mixed up."
 :::
 
-## The Nyquist line: twice, and not a hair less {#step3 h2=s3t}
+## The sampling theorem: can samples give the original signal back? {#step3 h2=h3t pre=1}
 
 ::: strings
-nav3: 3 The Nyquist line
+nav3: "Nyquist condition"
 :::
-
-Step 3 · The line {#s3k .step-kicker i18n=text}
-
-This step compares ideal single tones. The **Nyquist condition** assumes a known bandlimit: if all components satisfy |f| ≤ B and fₛ > 2B, the complete uniform sample sequence determines the signal within that band. Here B=f: sweep fₛ across 2f. Without restricting candidate frequencies, higher aliases can still share every sample. Straight joins are display interpolation; their varying height does not decide exact reconstruction. Pin fₛ=2f and change phase to inspect the boundary ambiguity. {#s3e .explain}
 
 ::: html step3-1
-s3phase: Sampling phase φ (°)
-s3snap: Pin to exactly 2f
+k3: "Nyquist condition"
 :::
 
-At the boundary x[n] = A(−1)ⁿ sinφ. With φ=90° the dots alternate at full amplitude; with φ=0° they vanish. Even nonzero dots determine only A sinφ, not A and φ separately: A=1, φ=30° and A=0.5, φ=90° give identical samples. Nonzero dots are no guarantee of recovery. This page uses strict fₛ>2B with ideal uniform, complete sampling; quantization, noise and finite-record errors are omitted. <a class="fourier-link" href="https://www.ti.com/lit/pdf/snaa079">Basis: TI · sampling and reconstruction →</a> {#s3hint .hint}
+Yes, on two conditions: you know the highest frequency B in advance, and the sampling rate is **strictly more** than 2B. The threshold 2B is the **Nyquist rate** and belongs to the signal; fₛ/2 is the **Nyquist frequency** and belongs to the sampler. Exactly twice is not enough: the samples may all fall on zeros, and amplitude and phase cannot be separated. {#x3p1 .explain}
+
+**Ideal (Shannon) reconstruction** places a sinc pulse sinc(f<sub>s</sub>t − n) at sample n, scales it by the sample value and adds them all up. sinc(u) = sin(πu)/(πu) equals 1 at its own sample and 0 at every other sample, so the result passes through every sample, and it contains only frequencies below f<sub>s</sub>/2. Hence: if you know in advance that the signal has no frequencies at or above f<sub>s</sub>/2 (a known **bandlimit**), the reconstruction is the original; otherwise it is the lowest alias. Here f<sub>s</sub> = 10 Hz, the signal is cos(2πft + φ) with phase φ, and only the 420 samples n = −200…219 are used, so a small truncation error remains. {#s3e .explain}
+
+::: html step3-2
+c3: "Original, samples and ideal reconstruction (0–2 s, fₛ = 10 Hz)"
+s3lgOrig: "Original signal"
+s3lgRec: "Ideal reconstruction (420 samples)"
+s3lgDot: "Samples (one every 0.1 s)"
+fSlider3: "Signal frequency f (Hz)"
+phSlider3: "Phase φ (degrees)"
+:::
+
+What to watch: keep φ = 0. Park f at 3 Hz and the cyan reconstruction covers the grey original. Drag to 7 Hz: the cyan curve becomes a slow 3 Hz wave (far from the original, almost on top of the predicted alias). Drag to 5 Hz and then move φ: at φ = 90° every sample is 0 and the reconstruction is a flat line. Over the whole slider range the gap to the prediction stays below 0.013, largest at the 5 Hz boundary. {#s3hint .hint i18n=text}
 
 ::: strings
-s3roAbove: f_s = {fs} Hz > 2f = {two} Hz: this tone is inside baseband; uniqueness still assumes a known bandlimit.
-s3roBelow: f_s = {fs} Hz < 2f = {two} Hz: aliased — fake wave at {alias} Hz.
-s3roAt: f_s = 2f = {two} Hz: all down to phase — max |sample| = {amp} (1 = full amplitude, 0 = wiped out).
-cAmp: sample envelope
+s3readout: "f = {f} Hz, φ = {ph}° → the reconstruction is a {fa} Hz cosine with amplitude {amp} and phase {rph}°. RMS gap to the original: {e0}; RMS gap to the wave predicted by folding: {e1} (truncation error only). {note}"
+s3below: "f is below 5 Hz: the reconstruction is the original."
+s3above: "f is above 5 Hz: the reconstruction is an alias, not the original, and folding flips the sign of the phase."
+s3edge: "f is an odd multiple of 5 Hz: the samples are just cos φ·(−1)ⁿ, amplitude and phase are mixed together, and only cos φ of the amplitude comes back."
+s3zero: "f is a multiple of 10 Hz: every sample is the same, so the reconstruction is a flat line at height cos φ."
 :::
 
-## Aliasing in the frequency domain: the spectrum clones itself {#step4 h2=s4t}
+## How do you choose a sampling rate? Common rates compared {#step8 h2=h8t pre=1}
 
 ::: strings
-nav4: 4 Aliasing in frequency
+nav8: "Choosing a rate"
 :::
 
-Step 4 · The frequency view {#s4k .step-kicker i18n=text}
+::: html step8-1
+k8: "Choosing a rate"
+:::
 
-A real sine has positive and negative frequency components. This diagram shows only **positive-frequency peak positions**, not a complete magnitude/phase spectrum. Ideal uniform sampling repeats the two-sided spectrum every fₛ Hz. With known B&lt;fₛ/2, ideal reconstruction selects the two-sided baseband. The displayed [0,fₛ/2] is only its positive half; peak locations alone do not recover a waveform. Drag fₛ to see copies fold into this region. <a class="fourier-link" href="../../transforms/fourier/#step5">Compare the Fourier spectrum →</a> <a class="fourier-link" href="../../transforms/z-transform/#step5">Convert on the Z page: spacing fₛ Hz or 2π/T rad/s →</a> {#s4e .explain}
+::: html step8-2
+x8l1i0: "<strong>Decide the highest frequency B you want to keep.</strong> Telephone speech keeps up to about 3.4 kHz; human hearing reaches roughly 20 kHz."
+x8l1i1: "<strong>Work out the limit 2B.</strong> Speech needs more than 6.8 kHz, music more than 40 kHz."
+x8l1i2: "<strong>Leave room for the filter.</strong> Telephones use 8 kHz, which leaves 0.6 kHz between 3.4 and 4 kHz; CDs use 44.1 kHz, which leaves 2.05 kHz between 20 and 22.05 kHz (<a class=\"xlink\" href=\"https://en.wikipedia.org/wiki/44,100_Hz\" rel=\"noopener\">Wikipedia</a>)."
+:::
+
+::: html step8-3
+x8t2r0a: "Sampling rate fₛ"
+x8t2r0b: "Nyquist frequency fₛ/2"
+x8t2r0c: "Typical use"
+x8t2r0d: "A 5 kHz tone becomes"
+x8t2r1c: "Telephone speech"
+x8t2r1d: "3 kHz (aliased)"
+x8t2r2c: "Internet calls (wideband speech)"
+x8t2r2d: "5 kHz"
+x8t2r3c: "Audio CD"
+x8t2r3d: "5 kHz"
+x8t2r4c: "Video and professional audio"
+x8t2r4d: "5 kHz"
+x8t2r5c: "Some professional recording"
+x8t2r5d: "5 kHz"
+:::
+
+Uses follow <a class="xlink" href="https://en.wikipedia.org/wiki/Sampling_(signal_processing)" rel="noopener">Wikipedia: Sampling</a>. The last column assumes no filter before sampling. For how sound, pictures and text become numbers, see [[how-everything-becomes-bits]]; for how much a line can carry each second, see [[how-much-a-wire-can-carry]]. {#x8p3 .explain}
+
+## Aliasing in the frequency domain: a copy of the spectrum every fₛ {#step4 h2=h4t pre=1}
+
+::: strings
+nav4: "Spectral copies"
+:::
 
 ::: html step4-1
+k4: "Spectral copies"
 :::
 
-Notice what aliasing really is: not “the signal got a bit dirty”, but **high-frequency information moved bodily into the low frequencies, impersonating them**. Once sampling is done, the true peak and the alias peak look identical — no filter afterwards can separate them. Prevention has to happen before sampling. {#s4hint .hint}
+Sampling repeats the original spectrum every fₛ. Above 2B there are gaps between the copies and the original is intact; below 2B neighbouring copies overlap. {#x4p1 .explain}
+
+A real signal holds many frequencies, which together make up its **spectrum** (the size of each frequency component; [[fourier#step5|Fourier transform: the spectrum view]]). Since f and f + k·f<sub>s</sub> leave the same samples, the sampled spectrum is the original spectrum copied every f<sub>s</sub> and summed. The **bandwidth** B is the signal's highest frequency, and the spectrum is drawn as a triangle on −B…B (negative and positive frequencies mirror each other; they are two halves of the same cosines). If f<sub>s</sub> ≥ 2B the copies do not overlap and only the original lives in −f<sub>s</sub>/2…f<sub>s</sub>/2. If f<sub>s</sub> &lt; 2B, the tails of the neighbouring copies reach in and pile onto the original. That is **aliasing** in the spectrum: once added, the pieces can no longer be told apart. {#s4e .explain}
+
+::: html step4-2
+c4b: "After sampling: a copy every fₛ, all added up"
+s4lgOrig: "Original spectrum (k = 0)"
+s4lgCopy: "Copies (k ≠ 0)"
+s4lgSum: "Sum of all copies"
+s4lgOver: "Where copies overlap"
+s4lgBand: "The band −fₛ/2…fₛ/2"
+bSlider: "Signal bandwidth B (kHz)"
+fsSlider4: "Sampling rate fₛ (kHz)"
+:::
+
+What to watch: keep B = 6 kHz and drag fₛ down from 24. The copies close in, touch end to end at fₛ = 12 kHz (= 2B), and below that a pink overlap appears and the percentage starts climbing. Then hold fₛ and drag B: it is the same story, because all that matters is whether fₛ or 2B is larger. {#s4hint .hint i18n=text}
 
 ::: strings
-s4ro: Copy spacing = f_s = {fs} Hz · the peak inside the baseband [0, {half} Hz] sits at {alias} Hz — the same number as the time-domain fake wave in step 2.
-s4roClean: Copy spacing = f_s = {fs} Hz · f_s > 2f: the baseband [0, {half} Hz] holds only the original peak. Clean.
-s4roZero: This step fixes phase to zero. If f = k·f_s/2 for integer k, every sine sample is zero and no sampled-spectrum peak remains. This depends on phase; step3 shows nonzero-phase cases at the same frequency boundary.
-cPeak: original peak f
-cCopy: spectral copy
-cBase: baseband [0, f_s/2]
-cAliasPeak: alias peak f_alias
+s4readout: "fₛ = {fs} kHz, 2B = {tb} kHz: {state}. Copy area reaching into −fₛ/2…fₛ/2 is {pct}% of the original spectrum's area{theory}."
+s4gap: "a gap of {gap} kHz between copies, no overlap"
+s4touch: "the copies just touch, no overlap"
+s4lack: "{lack} kHz short of 2B, so the copies overlap"
+s4theory: " (for a triangular spectrum with B ≤ fₛ ≤ 2B this is (1 − fₛ/2B)², also {th}%)"
 :::
 
-## It is everywhere in daily life {#step5 h2=s5t}
+## How do you prevent aliasing? Low-pass filter before sampling {#step5 h2=h5t pre=1}
 
 ::: strings
-nav5: 5 Aliasing everywhere
+nav5: "Anti-alias filter"
 :::
-
-Step 5 · Aliasing everywhere {#s5k .step-kicker i18n=text}
-
-Three exhibits, one formula. ①**Sound**: sample a high tone at a low rate, point by point and for real, then play it back — what you hear is not the original, it is the fake wave. ②**Images**: decimate a fine striped picture pixel by pixel and a moiré grows by itself. ③**The wheel**: back to step 0, checking the apparent-speed formula on the spot. {#s5e .explain}
 
 ::: html step5-1
-tabAudio: ① Audio
-tabImage: ② Image moiré
-tabWheel: ③ Checking the wheel
-s5aF: Source frequency f (Hz)
-s5aFs: Nominal sample rate f_s
-s5aPlayAlias: ▶ Play the sampled result
-s5aPlayOrig: ▶ Play the original frequency
-s5aHint: Full disclosure: the plot above shows the first 240 sample points of the playback buffer, each computed as the sine value at its true sampling instant t = n/f<sub>s</sub> — **not a low-frequency wave faking it**. The pitch you hear is the zero-crossing rate of those very points (the “measured zero-crossings” in the readout is exactly the check a reviewer would run). Silent by default, click to play, volume kept low. Above 10 kHz some people cannot hear the original at all — but its alias falls back into the audible range, where everyone can hear it. Special case: when f is an exact multiple of f<sub>s</sub> (f = f<sub>s</sub>, 2f<sub>s</sub>, …), every sample lands on the same phase (a zero crossing of the sine), so the buffer is all zeros and playback is silence — also true.
-s5iSrc: Original (fine stripes)
-s5iOut: After decimation (magnified)
-s5iStride: Decimation stride (take one pixel every …)
-patStripes: Vertical stripes
-patGrid: Grid
-s5iHint: There is no “draw a wavy pattern” code anywhere: the right image merely **takes one pixel out of every {m}** (nearest-neighbour decimation) and magnifies the result. The fat waves grow out of the sampling grid folding against the fine stripes — moiré is aliasing for images. Drag the stride and the waves change thickness and direction. Step6 compares prefiltering and its limits.
-s5wN: Spokes N
-s5wRev: True speed (rev/s)
-s5wFps: Frame rate f_s (fps)
-s5wHint: The check works exactly as in step 0: the spoke pattern repeats N times per revolution, so the “signal frequency” is the spoke-passing frequency N×speed; fold it against the frame rate with f<sub>alias</sub> and divide by N to get the apparent speed. A negative sign means backwards. Drag until the spoke frequency hits an exact multiple of the frame rate and the wheel “freezes”.
+k5: "Anti-alias filter"
 :::
+
+Raise the sampling rate, or push down everything above fₛ/2 with an **anti-aliasing filter** **before** sampling (<a class="xlink" href="https://en.wikipedia.org/wiki/Anti-aliasing_filter" rel="noopener">Wikipedia</a>). Filtering afterwards is too late: the false frequency has already been added to the real ones and cannot be separated. {#x5p1 .explain}
+
+Picture a recording (a simulated set-up): the wanted 5 kHz tone plus 30 kHz ultrasound leaking from a switching power supply, sampled at f<sub>s</sub> = 44.1 kHz. By the <a href="#step2">folding formula</a> the 30 kHz lands at |30 − 44.1| = 14.1 kHz, right inside human hearing (roughly 20 Hz–20 kHz). The filter is an N-th order **Butterworth low-pass**: its gain (output amplitude ÷ input amplitude) is |H(f)| = 1/√(1 + (f/f<sub>c</sub>)<sup>2N</sup>), where f<sub>c</sub> is the **cutoff frequency**, and a larger N falls more steeply beyond f<sub>c</sub> ([[frequency-response#step2|Frequency response: reading a gain curve]]). Gain is shown in **dB**: 20·log₁₀|H|, where 0 dB passes unchanged, −20 dB leaves 1/10 of the amplitude and −40 dB leaves 1/100. {#s5e .explain}
+
+::: html step5-2
+c5a: "Filter gain (dB) and the frequencies that matter (kHz)"
+c5b: "What is left in 0–22.05 kHz after sampling (dB)"
+s5lgGain: "Filter gain (dB)"
+s5lgHear: "Hearing range 0–20 kHz"
+s5lgWant: "Wanted 5 kHz tone"
+s5lgHum: "30 kHz interference / the 14.1 kHz ghost it folds into"
+s5lgLine: "Dashed: fₛ/2 = 22.05 kHz and 24.1 kHz"
+fcSlider: "Cutoff frequency f_c (kHz)"
+nSlider: "Filter order N"
+:::
+
+What to watch: leave f_c at 20 kHz and drag N from 1 to 10. The gain curve steepens, the pink dot at 30 kHz sinks and the ghost in the "what is left after sampling" chart shrinks, while the wanted 5 kHz tone barely changes. Now look at the dashed line at 24.1 kHz: between 20 and 24.1 kHz there is only a 4.1 kHz transition band, and even N = 10 pushes it down by only about 16 dB. Lowering f_c buys more attenuation at the cost of dulling the treble near 20 kHz. That narrow gap is the room 44.1 kHz leaves for the filter (this is a bandwidth budget, not the history of the number). {#s5hint .hint i18n=text}
 
 ::: strings
-s5aro: Source f = {f} Hz · sample rate f_s = {fs} Hz · k = {k} · formula alias f_alias = {alias} Hz · measured zero-crossings of the buffer ≈ {zcr} Hz
-cBuf: first 240 samples of the playback buffer (dot = one real sample)
-patRings: Concentric rings
-s5wro: Spoke-passing frequency f_sp = N × speed = {n} × {rev} = {sp} Hz · k = {k} · apparent speed = {app} rev/s · {dir}{note}
+s5readout: "f_c = {fc} kHz, N = {N}: the 5 kHz tone changes by {w} dB; the 30 kHz interference is pushed to {h} dB and then folds to 14.1 kHz. At 20 kHz (the top of hearing) the loss is {e} dB; at 24.1 kHz the filter manages only {s} dB, and anything between 24.1 and 64.1 kHz folds into 0–20 kHz."
 :::
 
-## Before you sample, learn to squint {#step6 h2=s6t}
+## What does aliasing sound and look like? {#step7 h2=h7t pre=1}
 
 ::: strings
-nav6: 6 Squint first
+nav7: "Hear and see it"
 :::
 
-Step 6 · Finale {#s6k .step-kicker i18n=text}
+::: html step7-1
+k7: "Hear and see it"
+:::
 
-Anti-aliasing suppresses high frequencies before decimation. Both sides use the same source and decimator; the right side first applies a **finite box convolution twice**. Compare how much moiré weakens and how much detail is lost. A box filter has sidelobes and cannot guarantee zero aliasing; results depend on the pattern and stride. This image example is not an ideal brick-wall low-pass. {#s6e .explain}
+In sound it is a tone at the wrong pitch. In pictures it is broad stripes that were never there, called **moiré** (<a class="xlink" href="https://en.wikipedia.org/wiki/Moir%C3%A9_pattern" rel="noopener">Wikipedia</a>), often seen when photographing a finely striped shirt or a screen. {#x7p1 .explain}
+
+Hear a tone fold down {#x7h2 .sub tag=h3 i18n=text}
+
+::: html step7-2
+f7l: "Original frequency (Hz)"
+r7l: "Sampling rate"
+p7a: "Play the sampled sound"
+p7o: "Play the original"
+:::
+
+What plays is the samples themselves, sin(2πf·n/fₛ) computed point by point; no low tone is mixed in. Choose 8 kHz, move the frequency from 1000 to 8000 and play it each time: the pitch climbs towards 4000 Hz, then comes back down. At exactly 4000 and 8000 Hz every sample falls on a zero, so you hear nothing. {#x7p3 .explain}
+
+See fine stripes turn into false ones {#x7h4 .sub tag=h3 i18n=text}
+
+::: html step7-3
+c7a: "Original: stripes repeating every 4 pixels"
+c7b: "After decimation (enlarged)"
+m7l: "Keep one pixel out of every"
+b7off: "Decimate directly"
+b7on: "Blur first, then decimate"
+:::
+
+Decimation only keeps one pixel in every few; nothing in the program draws broad stripes. Switch to “Blur first, then decimate” and the false stripes almost vanish while the sun stays, at the cost of the fine stripes. An average is not an ideal low-pass filter, so a trace remains. {#x7p5 .explain}
+
+## Common questions about sampling and aliasing {#step9 h2=h9t pre=1}
+
+::: strings
+nav9: "Q&A"
+:::
+
+::: html step9-1
+k9: "Questions"
+:::
+
+Is exactly twice the highest frequency enough? {#x9h1 .sub tag=h3 i18n=text}
+
+No, it must be strictly more. Sample a 5 Hz sine at 10 Hz with the first sample on a zero, and every later sample is zero too. {#x9p2 .explain}
+
+Can aliasing be removed after recording? {#x9h3 .sub tag=h3 i18n=text}
+
+In general, no. A false tone at 14.1 kHz and a real one leave exactly the same samples, so the data cannot tell them apart. Only extra knowledge about the original signal can help you guess. {#x9p4 .explain}
+
+What is the difference between sampling and quantization? {#x9h5 .sub tag=h3 i18n=text}
+
+Sampling decides **when** to record; quantization decides **how finely** each value is written down. Too low a sampling rate causes aliasing; too few bits cause rounding errors, heard as noise or distortion. {#x9p6 .explain}
+
+Can you see a wheel turn backwards without a camera? {#x9h7 .sub tag=h3 i18n=text}
+
+Yes. Some fluorescent lamps on a 50 Hz supply flicker 100 times a second, which acts like looking 100 times a second. A similar effect has been reported in steady sunlight (<a class="xlink" href="https://en.wikipedia.org/wiki/Wagon-wheel_effect" rel="noopener">Wikipedia</a>), and there the light is not doing the sampling. {#x9p8 .explain}
+
+## Summary: what can samples tell us? {#step6 h2=h6t pre=1}
+
+::: strings
+nav6: "Summary"
+:::
 
 ::: html step6-1
-s6direct: Direct decimation
-s6blur: Blur first, then decimate
-patScene: Scene + fine stripes
+k6: "Summary"
 :::
-
-Audio also needs anti-alias filtering before analog-to-digital conversion. For a 20 kHz passband and 44.1 kHz sample rate, the Nyquist frequency is 22.05 kHz, leaving a 2.05 kHz transition region for a practical filter to attenuate; it does not cut abruptly at 20 kHz. This illustrates a bandwidth budget, not the historical derivation of 44.1 kHz. Stopband attenuation, hearing limits and hardware performance need separate specifications. {#s6audio .explain}
 
 ::: html step6-2
-s6fin: The sampling theorem does not really say “sample as fast as you can”. It says **“decide what to give up first, then sample”**: you surrender the high-frequency detail precisely so it cannot dress up as low frequency and lie to you. Two threads from this page — why spectra clone themselves, and why blur can save the day — are the home turf of the Fourier and convolution pages; feel free to go back and compare notes.
-s6linkF: ← Back to Fourier: why spectra clone themselves
-s6linkC: On to convolution: what the blur kernel is doing →
-:::
-
-::: strings
-s5iro: Original {w}×{h} · stride {m} px · {w2}×{h2} samples left (magnified)
-s6ro: Stride {m} px · both sides keep {w2}×{h2} samples · the right side applies a box blur (radius {r} px, two passes) before decimating
-cEar: signal (ear limit ≈ 20 kHz)
-cLpf: anti-alias filter rolloff
-cHalfFs: f_s/2 = 22.05 kHz
-cCD: f_s = 44.1 kHz
+s6fin: "Uniform sampling looks at a signal only at t = n/f<sub>s</sub>. At those instants f and f + k·f<sub>s</sub> differ by whole turns of phase, so they leave the same samples; a digital system reads them as the lowest one, folding the apparent frequency into 0…f<sub>s</sub>/2. If you know beforehand that every frequency is strictly below f<sub>s</sub>/2, ideal reconstruction returns the original; otherwise it returns an alias. In the spectrum, sampling copies the whole spectrum every f<sub>s</sub> and adds the copies, which overlap when f<sub>s</sub> &lt; 2B. Overlaps cannot be undone, so content above f<sub>s</sub>/2 must be filtered out before sampling."
+formula: "x[n] = x(n / fₛ)\nf and f + k·fₛ give the same samples → fₐ = |f − k·fₛ| (nearest multiple) ∈ [0, fₛ/2]\nknown f < fₛ/2 ⇒ x(t) = Σₙ x[n]·sinc(fₛ·t − n)\nsampled spectrum = Σₖ X(f − k·fₛ)"
+boundary: "Scope: ideal, instantaneous, evenly spaced samples with no quantisation error or clock jitter. Ideal reconstruction needs infinitely many samples and a known bandlimit; the figure uses 420 samples, so there is truncation error. f exactly at fₛ/2 is not enough; it must be strictly below. Bandpass sampling (folding on purpose), rolling-shutter video, and the oversampling plus digital filtering of real converters are not covered here. The 30 kHz interference in the recording example is simulated."
+linksTitle: "Where to go next"
+lk1: "Fourier transform: splitting a signal into the size of each frequency gives the spectrum that sampling copies →"
+lk2: "Z-transform: z = e^(sT) rolls s-plane points 2π/T apart onto the same spot, which is aliasing →"
+lk3: "Convolution: blurring a picture is a weighted average of each pixel and its neighbours →"
+lk4: "Modulation: multiplying by a cosine shifts the whole spectrum, the same kind of move as sampling's copies →"
 :::

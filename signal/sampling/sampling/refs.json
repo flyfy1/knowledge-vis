@@ -1,7 +1,28 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "sampling",
- "refs": [],
+ "refs": [
+  {
+   "from": "x8p3",
+   "to": "how-everything-becomes-bits",
+   "anchor": null
+  },
+  {
+   "from": "x8p3",
+   "to": "how-much-a-wire-can-carry",
+   "anchor": null
+  },
+  {
+   "from": "s4e",
+   "to": "fourier",
+   "anchor": "step5"
+  },
+  {
+   "from": "s5e",
+   "to": "frequency-response",
+   "anchor": "step2"
+  }
+ ],
  "backlinks": [
   {
    "from": "why-notes-sound-good-together",
