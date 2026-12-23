@@ -6,7 +6,7 @@ lang: en
 back: "← Knowledge Index"
 navLabel: "Seismic waves steps"
 pageTitle: "Seismic Waves"
-tagline: "An earthquake sends out fast P waves, slower S waves, and surface waves that run along the ground. The gap between them tells you how far away it was. The way they bend and vanish measured a core nobody has visited."
+tagline: "The deepest hole ever drilled goes down about 12 km, yet the centre of the Earth is 6371 km below us. Earthquakes reach it: one sends out fast P waves, slower S waves, and surface waves that run along the ground. The gap between them tells you how far away it was. The way they bend and vanish measured a core nobody has visited."
 foot: "Seismic Waves · Built with Claude Code (written by claude-opus-5-5, merged and revised by claude-opus-5-6)"
 docTitle: "Seismic Waves: P, S and L Waves, and What They Reveal"
 category: "Earth & Space"
@@ -55,7 +55,7 @@ P and S speeds are from <a class="xlink" href="https://openstax.org/books/univer
 
 From the time gap to the distance {#sph .sub tag=h3 i18n=text}
 
-From one seismogram recorded at one station, can we tell how far away the source was? A quake sends out two kinds of body wave at once. The **P wave** (primary, compressional) squeezes and stretches rock along its direction of travel and is fast; the **S wave** (secondary, shear) shakes rock sideways, across its direction of travel, and is slower. A liquid cannot be sheared, so S waves cannot cross liquids. We use typical crustal speeds v_P = 6.0 km/s and v_S = 3.5 km/s. Over a distance d, P takes d/v_P seconds and S takes d/v_S, and the difference is the **S − P time**: d·(1/v_S − 1/v_P). Turned round, d = (S − P) × 8.4 km/s: each second of gap means about 8.4 km. It is the same idea as counting seconds between lightning and thunder ([[sound-waves#step4|Sound waves: distance from the lightning–thunder gap]]). {#s0e .explain}
+From one seismogram recorded at one station, can we tell how far away the source was? We use typical crustal speeds v_P = 6.0 km/s and v_S = 3.5 km/s. Over a distance d, P takes d/v_P seconds and S takes d/v_S, and the difference is the **S − P time**: d·(1/v_S − 1/v_P). Turned round, d = (S − P) × 8.4 km/s: each second of gap means about 8.4 km. It is the same idea as counting seconds between lightning and thunder ([[sound-waves#step4|Sound waves: distance from the lightning–thunder gap]]). {#s0e .explain}
 
 ::: html step0-2
 c0a: "Cross-section: P (fast) and S (slow) wavefronts"
@@ -101,7 +101,7 @@ dl1: "Station B clock error δ (s)"
 What to try: keep δ = 0 and drag the epicentre’s x and y: the three circles always meet at the red true epicentre, and the estimate sits right on it. Then drag δ to +2: B’s circle grows, the three circles enclose a small triangle, and the estimate (white cross) lands inside it, about 15 km off (with the epicentre at (180, 200)). Each second of error is about 8.4 km of radius. {#s1hint .hint i18n=text}
 
 ::: strings
-s1readout: "S − P: A {a} s, B {b} s, C {c} s → radii {ra}, {rb}, {rc} km. The least-squares estimate is ({x}, {y}), {miss} km from the true epicentre; the circles miss the estimate by an RMS of {rms} km."
+s1readout: "S − P: A {a} s, B {b} s, C {c} s → radii {ra}, {rb}, {rc} km. The least-squares estimate is ({x}, {y}), {miss} km from the true epicentre; the circles miss the estimate by {rms} km on average (root mean square)."
 :::
 
 ## How do you read a seismogram to find the distance? {#step5 h2=s8t}
@@ -115,7 +115,7 @@ Practice · reading a seismogram {#s8k .step-kicker i18n=text}
 Find the moment the first small wiggles begin: that is the P wave. Then find where they suddenly grow: that is the S wave. Multiply the gap by 8.4 km/s to get the distance. {#s8e .explain}
 
 ::: html step5-1
-wr1: "On the trace, P begins at 33 s and S begins at 57 s."
+wr1: "In the first lab, set d = 200 km: P begins at 33 s and S begins at 57 s."
 wr2: "S − P = 57 − 33 = <b>24 s</b>."
 wr3: "Distance ≈ 24 × 8.4 ≈ <b>200 km</b>. One station gives the distance but not the direction, which is why you need <a href=\"#step1\">three</a>."
 :::
@@ -167,7 +167,7 @@ mg4b: "1000"
 mg4c: "6.3 × 10¹⁶"
 mg4d: "15 million tonnes"
 mg5a: "9"
-mg5b: "10 000"
+mg5b: "10,000"
 mg5c: "2.0 × 10¹⁸"
 mg5d: "480 million tonnes"
 :::
@@ -212,7 +212,7 @@ nav3: "Shadow zone"
 s3k: "The shadow zone"
 :::
 
-Send many P rays from one source into the Earth. Where do they come back up? Distance between two places on the surface is given as the **epicentral distance** Δ: the angle the two points make at the Earth’s centre (0° to 180°). The Earth is cut into 10 km thick spherical shells, each with a speed from a simplified Earth model, and rays are traced shell by shell keeping r·sin i / v fixed (the same rule as in flat layers, in its spherical form). The **core** extends 3480 km out from the centre (the **core–mantle boundary** is 2891 km down). The outer core is liquid, and P waves drop there from about 13.7 km/s to about 8.1 km/s. Entering a slower layer bends a ray towards the normal, pulling it towards the centre, so over a range of Δ no direct P wave reaches the surface: the **P-wave shadow zone**. In 1913 Gutenberg used the shadow zone to fix the depth of the core–mantle boundary; in 1936 Lehmann explained faint P waves inside the shadow by an **inner core**, later shown to be solid. S waves do not enter the outer core at all, which is the evidence that it is liquid (see <a href="#step6">the S-wave shadow zone</a>). {#s3e .explain}
+Send many P rays from one source into the Earth. Where do they come back up? Distance between two places on the surface is given as the **epicentral distance** Δ: the angle the two points make at the Earth’s centre (0° to 180°). The Earth is cut into 10 km thick spherical shells, each with a speed from a simplified Earth model, and rays are traced shell by shell keeping r·sin i / v fixed (the same rule as in flat layers, in its spherical form). The **core** extends 3480 km out from the centre (the **core–mantle boundary** is 2891 km down). The outer core is liquid, and P waves drop there from about 13.7 km/s to about 8.1 km/s. Entering a slower layer bends a ray towards the normal (the line at right angles to the boundary), pulling it towards the centre, so over a range of Δ no direct P wave reaches the surface: the **P-wave shadow zone**. In 1913 Gutenberg used the shadow zone to fix the depth of the core–mantle boundary; in 1936 Lehmann explained faint P waves inside the shadow by an **inner core**, later shown to be solid. S waves do not enter the outer core at all, which is the evidence that it is liquid (see <a href="#step6">the S-wave shadow zone</a>). {#s3e .explain}
 
 ::: html step3-2
 c3a: "P rays in a slice of the Earth (source at the top, right half only)"
@@ -305,7 +305,7 @@ s4arrP: "P arrives at {t} min"
 s4arrPKP: "PKP at {t} min"
 s4arrS: "S at {t} min"
 s4sp: "S − P = {t} min"
-s4none: "no direct or core-crossing P and no S wave arrives (P shadow zone)"
+s4none: "no direct or core-crossing P wave arrives (P shadow zone)"
 s4noS: "no S wave (S shadow zone)"
 :::
 
