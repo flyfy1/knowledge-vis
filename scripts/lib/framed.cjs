@@ -211,7 +211,8 @@ function buildFramed(dir, opts = {}) {
   const nav = T.siteNavIncludes(page.path);
   html = html.split('{{siteNavCss}}').join(nav.link).split('{{siteNavJs}}').join(nav.script);
   if (html.includes('{{provenance}}')) html = html.split('{{provenance}}').join(T.provenanceLabel(site, page, meta));
-  for (const k of T.i18nKeysIn(html)) if (!(k in copy.zh)) errors.push(`the page names key ${k}, which content.zh.md does not define`);
+  // page.json.missingKeys: keys the hand-written page already named without defining them (the reader sees the key)
+  for (const k of T.i18nKeysIn(html)) if (!(k in copy.zh) && !(meta.missingKeys || []).includes(k)) errors.push(`the page names key ${k}, which content.zh.md does not define`);
   html = /^<!doctype html>\n/i.test(html) ? html.replace('\n', '\n' + GENERATED) : GENERATED + html;
   if (errors.length) return fail();
 
@@ -462,7 +463,8 @@ function convertFramed(dir, { root = T.REPO_ROOT } = {}) {
     write(`content.${l}.md`, emit(l, flat, tokens, note));
   }
   if (tables.shell) write('i18n.shell.js', tables.shell);
-  const next = { ...meta, layout: 'framed', ...(tables.spec ? { table: tables.spec } : {}) };
+  const undefinedKeys = [...T.i18nKeysIn(html)].filter(k => !(k in flat.zh) && !(k in flat.en));
+  const next = { ...meta, layout: 'framed', ...(tables.spec ? { table: tables.spec } : {}), ...(undefinedKeys.length ? { missingKeys: undefinedKeys } : {}) };
   fs.writeFileSync(pjFile, JSON.stringify(next, null, 2) + '\n');
 
   /* the equivalence proof: the build gives back the page byte for byte (plus the GENERATED line) and the same tables */
