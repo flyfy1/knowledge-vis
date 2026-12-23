@@ -15,3 +15,10 @@ Atomic (covalent) radius, ionisation energy, electronegativity (0); period/group
 
 ## Simulation vs reality
 26 main-group elements only; covalent radii are bonding-environment dependent; textbook IE₁ and Pauling χ; Slater is crude; correlation shows agreement, not a derivation.
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Search Console, 2026-12-10 to 12-22: 182 impressions, average position 11.4, no clicks; 159 of them for “periodic trends”.
+Title and description use the search terms (titleKey is docTitle; the shell now sets document.title from it). Step 0 opens with a definition and a summary table; steps 6 (worked examples) and 7 (Q&A) are new.
+Corrected: the task in step 1 said the radius turns up only at the noble gas, but in period 4 it levels off (122, 120, 119, 120, 120, 116 pm); ionisation energy dips twice in periods 3 and 4 as well (Mg→Al, P→S; Ca→Ga, As→Se).
+All values come from MODEL.EL; Slater Zeff for Na and Cl recomputed as 2.2 and 6.1. canvas-label-guard.js separates chart labels that collided on 320 px screens. Links in: molecular-shapes#step4, atomic-structure#step3.

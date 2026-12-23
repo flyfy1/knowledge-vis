@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "atomic-structure",
- "refs": [],
+ "refs": [
+  {
+   "from": "s3e",
+   "to": "periodic-trends",
+   "anchor": "step1"
+  }
+ ],
  "backlinks": [
   {
    "from": "molecular-shapes",
@@ -28,6 +34,10 @@
   {
    "from": "periodic-trends",
    "links": [
+    {
+     "from": "step7",
+     "to": "step2"
+    },
     {
      "from": "step5",
      "to": "step2"

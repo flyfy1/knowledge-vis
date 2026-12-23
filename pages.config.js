@@ -1619,8 +1619,8 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "periodic-trends",
-    title: { zh: "元素周期律 · 周期表上的渐变", en: "Periodic Trends · Gradients Across the Periodic Table" },
-    desc: { zh: "把原子半径、电离能、电负性涂成热图：沿周期、沿族有规律的渐变，由核电荷和电子层数解释，也有少数例外。", en: "Colour atomic radius, ionisation energy and electronegativity onto the table: they change in regular gradients along periods and groups, explained by nuclear charge and the number of shells, with a few exceptions." },
+    title: { zh: "元素周期律：原子半径、电离能、电负性的变化规律", en: "Periodic Trends: Atomic Radius, Ionization, Electronegativity" },
+    desc: { zh: "元素周期律：同一周期从左到右，原子半径变小，电离能和电负性变大；同一族从上到下相反。附汇总表、原因、例外和排序算例。", en: "Periodic trends in one table: how atomic radius, ionization energy and electronegativity change across a period and down a group, why, and the exceptions." },
     tags: [{ zh: "化学", en: "Chemistry" }],
     category: "chemistry", subtopic: "matter", stage: "senior", status: "live", path: "chemistry/matter/periodic-trends/", created: "2026-10-30",
     editions: { "claude-code": "variants/claude-code/periodic-trends/" }

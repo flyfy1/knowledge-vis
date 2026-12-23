@@ -5957,7 +5957,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 找规律 · 不画也能报出第 100 个 / Patterns · Name the 100th Without Drawing It | `math/algebra/patterns-sequences/#step2` |
 
-### 元素周期律 · 周期表上的渐变 / Periodic Trends · Gradients Across the Periodic Table
+### 元素周期律：原子半径、电离能、电负性的变化规律 / Periodic Trends: Atomic Radius, Ionization, Electronegativity
 
 `chemistry/matter/periodic-trends/` · lesson
 
