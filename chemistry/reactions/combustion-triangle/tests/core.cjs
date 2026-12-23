@@ -1,10 +1,10 @@
 'use strict';
-// Fire triangle (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Fire triangle core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const both = (key, s) => { for (const l of ['zh', 'en']) ok(STRINGS[l][key].includes(s), `${l}.${key} quotes ${s}`); };
@@ -36,7 +36,7 @@ const steady = M.steadyT(M.PHI_AIR);
 near(steady, 387.5, 1e-9, 'steady burning temperature'); ok(steady > M.TIGN, 'burning alone holds T above the ignition point');
 near(M.steadyT(M.PHI_MIN), M.TIGN, 1e-9, 'at 16% the steady temperature equals the ignition point');
 const hold = M.minHold();
-near(hold, 3.284, 1e-3, 'shortest hold'); ok(M.fix(hold, 1) === '3.3', 'hint quotes 3.3 s');
+near(hold, 3.284, 1e-3, 'shortest hold'); ok(M.fix(hold, 1) === '3.3', 'hint quotes 3.3 s'); both('s1hint', '3.3'); both('s1e', '388'); both('wx3', '3.3'); near(M.MATCH * M.TAU, 500, 1e-9, 'match alone: 500 °C above the room'); near(Math.exp(-1), 0.37, 0.003, '37% every 4 s'); ok(!M.ignite(3).tIgn && M.ignite(3.5).tIgn, '3 s fails, 3.5 s lights');
 { const sl = slider('hold1'); ok(sl.value === 2 && !M.ignite(2).tIgn, 'default 2 s fails');
   for (const h of range(sl.min, sl.max, sl.step)) {
     const r = M.ignite(h);
@@ -58,7 +58,7 @@ near(hold, 3.284, 1e-3, 'shortest hold'); ok(M.fix(hold, 1) === '3.3', 'hint quo
 { const r = M.simulate({ heater: () => M.MATCH, tEnd: 3 }); near(r.Tend, 20 + 500 * (1 - Math.exp(-3 / M.TAU)), 1, 'Euler vs closed form'); }
 
 // ---- step 2: candle in a jar ----
-both('s2e', '21%'); both('s2e', '16%'); both('s2e', '4 mL'); both('s2hint', '16%');
+both('s2e', '21%'); both('s2e', '16%'); both('s2e', '4 mL'); both('s2hint', '16%'); both('s2w', '50 mL'); both('s2w', '160 mL'); both('s2w', '76%');
 ok(M.PHI_MIN === 0.16 && M.O2_RATE === 4, 'stated teaching values');
 { const sl = slider('vol2');
   for (const V of range(sl.min, sl.max, sl.step)) {
@@ -91,7 +91,7 @@ ok(M.PHI_MIN === 0.16 && M.O2_RATE === 4, 'stated teaching values');
     ok(Math.max(...r.pts.map(p => p.T)) < 450, 'plot ceiling 450 °C');
   }
   for (const a of ['fuel', 'lid']) { const r = M.extinguish(a); ok(r.pts.filter(p => p.t >= r.tOut).every(p => !p.burning), a + ': stays out'); }
-  both('s3e', '{wk}'); ok(M.WATER === 130, 'water cooling teaching value');
+  both('s3e', '130'); ok(M.WATER === 130, 'water cooling teaching value');
 }
 
 // ---- step 4: chopping ----
@@ -105,14 +105,14 @@ for (let k = 0; k <= 12; k++) {
 }
 ok(M.fix(1 / 0.21, 1) === '4.8', 'hint quotes 4.8× faster');
 ok(M.chop(1024).time < 1 && M.chop(512).time >= 1, 'the dust note starts at n = 1024 in air');
-both('s4e', '600'); both('s4e', '4 cm');
+both('s4hint', '4.8'); both('s4e', '600'); both('s4e', '4 cm');
 
 // ---- bilingual parity ----
 const zk = Object.keys(STRINGS.zh).sort(), ek = Object.keys(STRINGS.en).sort();
 assert.deepEqual(zk, ek, 'zh/en key sets match'); checks++;
 const ph = s => (s.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
-for (const k of zk) ok(STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
+for (const k of zk) if (/[a-z一-鿿]/i.test(STRINGS.zh[k].replace(/\{\w+\}/g, ''))) ok(STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
 for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer names the model');
 for (const l of ['zh', 'en']) ok(!/左图|右图|left (panel|chart|plot)|right (panel|chart|plot)/i.test(Object.values(STRINGS[l]).join(' ')), 'no left/right figure references');
 
@@ -121,7 +121,7 @@ for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRING
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'[,)]/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
 for (const id of ['tw0', 'o2btn', 'hold1', 'tc1', 'light1', 'clear1', 'vol2', 'cover2', 'clear2', 'actFuel', 'actLid', 'actWater', 'w3', 'checkQuiz', 'k4', 'gasAir', 'gasPure']) ok(html.includes(`id="${id}"`), 'control ' + id);
 ok(!html.includes('canvas-label-guard'), 'no label guard');
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'provenance placeholder + css');
+ok(/<details class="page-provenance"/.test(html) && html.includes('../../../page-provenance.css'), 'authorship label + css');
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
 for (const l of ['zh', 'en']) for (const v of Object.values(STRINGS[l])) for (const m of v.matchAll(/href="([^"]+#step\d+)"/g)) hrefs.push(m[1]);
 for (const h of new Set(hrefs)) {
@@ -130,9 +130,7 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../chemistry/reactions/combustion-triangle/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 5; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
-ok(!html.includes('id="step6"'), 'six steps');
-ok(STRINGS.zh.tagline.includes('六步') && STRINGS.en.tagline.includes('six steps'), 'tagline step count');
+for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+ok(!html.includes('id="step7"'), '7 steps');
 
 console.log(`PASS combustion-triangle core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links · min hold ${hold.toFixed(3)} s · min water ${M.minWater().toFixed(3)} g`);

@@ -416,11 +416,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "combustion-triangle",
-  "original": "combustion-triangle",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "conic-sections",
   "original": "conic-sections",
   "model": "claude-opus-5-5"
@@ -879,5 +874,5 @@ window.CLAUDE_EDITIONS = [
   "slug": "fees-compounding",
   "original": "fees-compounding",
   "model": "claude-opus-5-5"
- },
+ }
 ];
