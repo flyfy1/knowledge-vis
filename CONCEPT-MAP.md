@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1624 个概念 · 2849 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1631 个概念 · 2857 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3045,6 +3045,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 粒子与物态 · 热闹程度即温度 / Particles & States · Temperature Is How Wildly They Move | ../chemistry/matter/particles-states/#step1 | particles-states#step1 |
 | pH 标度 / The pH scale | ../chemistry/solutions/ph-scale/#step1 | ph-scale#step1 |
 | 缓冲溶液与缓冲容量 / Buffer solutions & buffer capacity | ../chemistry/solutions/buffer-capacity/#step1 | buffer-capacity#step1 |
+| 辣椒素和 TRPV1：烫的假警报 / Capsaicin and TRPV1: a false heat alarm | ../food/flavor/why-spicy-is-not-a-taste/#ch2 | why-spicy-is-not-a-taste |
 | 反应速率与碰撞理论 / Reaction rates & collision theory | ../chemistry/reactions/reaction-rates/#step0 | reaction-rates#step0 |
 | 厚一倍，时间四倍：热扩散时间 L²/α / Twice as thick, four times as long: the diffusion time L²/α | ../food/cooking/why-cooking-times-vary/#ch2 | why-cooking-times-vary |
 | 化学平衡 · 动态平衡与勒夏特列原理 / Chemical equilibrium · dynamic balance and Le Chatelier | ../chemistry/reactions/chemical-equilibrium/#step1 | chemical-equilibrium#step1 |
@@ -3057,17 +3058,21 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 内切酶和外切酶的配合 / Endopeptidases and exopeptidases working together | ../food/flavor/why-fermented-tofu-tastes-good/#ch2 | why-fermented-tofu-tastes-good |
 | 制曲：先养一批酶 / Koji: growing a batch of enzymes | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch2 | how-soy-sauce-gets-its-flavor |
 | 鸡蛋和肉：蛋白质在几度凝固 / Eggs and meat: the temperatures at which proteins set | ../food/cooking/why-cooking-times-vary/#ch3 | why-cooking-times-vary |
+| 花椒的麻 / The tingle of Sichuan pepper | ../food/flavor/why-spicy-is-not-a-taste/#ch3 | why-spicy-is-not-a-taste |
 | 100 °C 水墙：表面先干才开始上色 / The 100 °C water wall: dry first, brown second | ../food/cooking/why-browning-tastes-good/#ch3 | why-browning-tastes-good |
 | 酸碱度与小苏打：解放游离氨基 / pH and baking soda: freeing reactive amines | ../food/cooking/why-browning-tastes-good/#ch5 | why-browning-tastes-good |
 | 胶原变明胶：炖肉为什么要几个小时 / Collagen into gelatin: why a braise takes hours | ../food/cooking/why-cooking-times-vary/#ch4 | why-cooking-times-vary |
+| 史高维尔辣度单位 / The Scoville scale | ../food/flavor/why-spicy-is-not-a-taste/#ch4 | why-spicy-is-not-a-taste |
 | 为什么酱油要加小麦 / Why soy sauce uses wheat | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch3 | how-soy-sauce-gets-its-flavor |
 | 鲜味与鲜味相乘 / Umami and umami synergy | ../food/flavor/why-fermented-tofu-tastes-good/#ch3 | why-fermented-tofu-tastes-good |
 | 酵母发面：糖变成气 / How yeast makes dough rise | ../food/cooking/how-bread-rises/#ch4 | how-bread-rises |
 | 香气窗口：为什么火太大反而没那么香 / The aroma window: why too much heat burns aroma | ../food/cooking/why-browning-tastes-good/#ch6 | why-browning-tastes-good |
+| 辣感随浓度的对数增长 / Burn grows with the log of the dose | ../food/flavor/why-spicy-is-not-a-taste/#ch5 | why-spicy-is-not-a-taste |
 | 离火以后还在熟：余温和静置 / Still cooking off the heat: carry-over and resting | ../food/cooking/why-cooking-times-vary/#ch6 | why-cooking-times-vary |
 | 盐水里的接力：乳酸菌和酵母 / The relay in brine: lactic bacteria then yeast | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch4 | how-soy-sauce-gets-its-flavor |
 | 盐、水分活度和谁能活 / Salt, water activity and what can grow | ../food/flavor/why-fermented-tofu-tastes-good/#ch4 | why-fermented-tofu-tastes-good |
 | 酸面种：酵母和乳酸菌谁长得快 / Sourdough: the balance of yeast and lactic bacteria | ../food/cooking/how-bread-rises/#ch6 | how-bread-rises |
+| 吃辣的敏化和脱敏 / Building tolerance to spicy food | ../food/flavor/why-spicy-is-not-a-taste/#ch7 | why-spicy-is-not-a-taste |
 | 气味活度值：闻到的不是最多的 / Odour activity value: what you smell is not what is most abundant | ../food/flavor/why-fermented-tofu-tastes-good/#ch5 | why-fermented-tofu-tastes-good |
 | 炉内膨胀：进炉后的最后一胀 / Oven spring | ../food/cooking/how-bread-rises/#ch7 | how-bread-rises |
 | “锁住肉汁”是错的；先煎还是后煎 / Searing does not seal in juices; reverse searing | ../food/cooking/why-browning-tastes-good/#ch7 | why-browning-tastes-good |
@@ -3077,10 +3082,12 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 松花蛋：碱渗进蛋里 / Century egg: alkali soaking into an egg | ../food/flavor/why-fermented-tofu-tastes-good/#ch6 | why-fermented-tofu-tastes-good |
 | 烹饪物理的前沿：周期加热、射频烤箱和会预测的温度计 / The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers | ../food/cooking/why-cooking-times-vary/#ch10 | why-cooking-times-vary |
 | 酱油的香从哪来 / Where soy sauce aroma comes from | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch6 | how-soy-sauce-gets-its-flavor |
+| 吃辣和健康：证据到哪一步 / Spicy food and health: what the evidence shows | ../food/flavor/why-spicy-is-not-a-taste/#ch9 | why-spicy-is-not-a-taste |
 | 淀粉糊化与面包定型、回生 / Starch gelatinisation, crumb setting and staling | ../food/cooking/how-bread-rises/#ch8 | how-bread-rises |
 | 氨基酸态氮：瓶子上的数字 / Amino-acid nitrogen: the number on the bottle | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch7 | how-soy-sauce-gets-its-flavor |
 | 面包科学的前沿与争议 / Open questions in bread science | ../food/cooking/how-bread-rises/#ch10 | how-bread-rises |
 | 发酵食物是同一个原理吗 / Do fermented foods work by the same principle? | ../food/flavor/why-fermented-tofu-tastes-good/#ch7 | why-fermented-tofu-tastes-good |
+| 关于辣，没弄清和还在争的 / Spiciness: open questions | ../food/flavor/why-spicy-is-not-a-taste/#ch10 | why-spicy-is-not-a-taste |
 | 酿半年和做几天：酿造酱油、低盐固态和酸水解 / Six months or a few days: brewed, low-salt solid-state and acid-hydrolysed | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch8 | how-soy-sauce-gets-its-flavor |
 | 为什么有人觉得臭 / Why some people find it stinky | ../food/flavor/why-fermented-tofu-tastes-good/#ch8 | why-fermented-tofu-tastes-good |
 | 钠、生物胺和铅：机制与标准 / Sodium, biogenic amines and lead: mechanisms and standards | ../food/flavor/why-fermented-tofu-tastes-good/#ch9 | why-fermented-tofu-tastes-good |
@@ -4391,7 +4398,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-364 个页面拥有 1621 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+365 个页面拥有 1628 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -7814,6 +7821,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 离火以后还在熟：余温和静置 / Still cooking off the heat: carry-over and resting | `food/cooking/why-cooking-times-vary/#ch6` |
 | 杀菌是温度乘时间：D 值和 z 值 / Killing bacteria is temperature times time: D and z values | `food/cooking/why-cooking-times-vary/#ch9` |
 | 烹饪物理的前沿：周期加热、射频烤箱和会预测的温度计 / The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers | `food/cooking/why-cooking-times-vary/#ch10` |
+
+### 辣为什么不是一种味道 / Why Spicy Is Not a Taste
+
+`food/flavor/why-spicy-is-not-a-taste/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 辣椒素和 TRPV1：烫的假警报 / Capsaicin and TRPV1: a false heat alarm | `food/flavor/why-spicy-is-not-a-taste/#ch2` |
+| 花椒的麻 / The tingle of Sichuan pepper | `food/flavor/why-spicy-is-not-a-taste/#ch3` |
+| 史高维尔辣度单位 / The Scoville scale | `food/flavor/why-spicy-is-not-a-taste/#ch4` |
+| 辣感随浓度的对数增长 / Burn grows with the log of the dose | `food/flavor/why-spicy-is-not-a-taste/#ch5` |
+| 吃辣的敏化和脱敏 / Building tolerance to spicy food | `food/flavor/why-spicy-is-not-a-taste/#ch7` |
+| 吃辣和健康：证据到哪一步 / Spicy food and health: what the evidence shows | `food/flavor/why-spicy-is-not-a-taste/#ch9` |
+| 关于辣，没弄清和还在争的 / Spiciness: open questions | `food/flavor/why-spicy-is-not-a-taste/#ch10` |
 
 ### 免疫系统怎么分清敌我 / How the Immune System Works: Telling Friend from Foe
 

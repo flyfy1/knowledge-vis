@@ -40,6 +40,15 @@
    ]
   },
   {
+   "from": "why-spicy-is-not-a-taste",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "why-markets-go-mad",
    "links": [
     {

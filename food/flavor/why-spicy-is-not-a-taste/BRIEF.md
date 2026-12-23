@@ -111,3 +111,12 @@ Status 2026-12-23 (writer): written and built; model tests 1109/1109, browser te
 READY for registration. Main corrections: the two swapped couplings in the TRPV1 gate model; rating lab narrowed to the step; ch7 lab relabelled as laboratory doses; Scoville's endpoint is a just perceptible burn, not none; milk claim limited to direct comparisons (Nolden 2019 and Nasrawi 1990, 0 against 10 % fat); two-week drop about a quarter (26–31 % in the randomised study); edition and landing-place disputes attributed; BfR's life-threatening warning attached to excessive amounts, not to children; autopsy finding added.
 Not verified: Yang 2010 full text (publisher and PMC blocked the reviewer; the figures are the writer's); Graham 1988 (secondary description only); the 1591 printing and the Sizhou gazetteer (seen only in quotation); no Chinese official source on spicy food itself was found; the one cited covers H. pylori and ulcers only. The coupling equation of Matta & Ahern was not seen (see the ch2 note).
 Verified-By: Claude Code (claude-opus-5-6), separate review session; cold read zh and en, sources reopened as listed, models re-derived with a separate script, model, browser and canvas checks
+
+## Status 2026-12-23 (registrar)
+
+Registered as food/flavor, stage senior. All 8 proposed edges added after checking each against its chapter. "spicy", "chili", 辣 and 辣椒 became search
+names of capsaicin-trpv1. Back-links added on why-fermented-tofu-tastes-good (ch1), how-soy-sauce-gets-its-flavor (ch6), action-potential (step 0),
+how-drugs-work (ch1) and how-to-read-a-medical-study (ch1); not on how-we-know-what-causes-what, whose chapter 1 already ends with three such links.
+There was no draft check in the tests to flip.
+Compared with the live soy sauce, fermented tofu, neuroscience-basics and action-potential pages: no contradiction. One wording point: the tofu essay
+(ch5, ch8) quotes a paper that describes the smell of decadienal as "spicy" (辛香); that is the smell of spices, not the burn.

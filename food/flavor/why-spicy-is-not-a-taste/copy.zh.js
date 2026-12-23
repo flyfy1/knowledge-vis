@@ -330,12 +330,15 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "饮食与风味",
   "site.crumb.sub": "味道从哪来",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../how-soy-sauce-gets-its-flavor/#ch6\">该文第 6 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.2": "<a href=\"../why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../why-fermented-tofu-tastes-good/#ch1\">该文第 1 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.3": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">一条健康新闻该信几分</a>：<a href=\"../../../health/evidence/how-to-read-a-medical-study/#ch1\">该文第 1 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.4": "<a href=\"../../../health/medicine/how-drugs-work/\">药是怎么起作用的</a>：<a href=\"../../../health/medicine/how-drugs-work/#ch1\">该文第 1 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/action-potential/\">神经动作电位 · 一次脉冲如何跑过神经元</a>",
-  "site.rel.2": "<a href=\"../../../health/medicine/how-drugs-work/\">药是怎么起作用的</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/neuroscience-basics/\">神经科学基础 · 从静息到脉冲</a>",
-  "site.rel.4": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>",
-  "site.rel.5": "<a href=\"../../../psychology/emotion/what-makes-people-happy/\">钱能买到多少快乐</a>",
-  "site.rel.6": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">一条健康新闻该信几分</a>",
-  "site.rel.7": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>"
+  "site.rel.2": "<a href=\"../../../variants/claude-code/neuroscience-basics/\">神经科学基础 · 从静息到脉冲</a>",
+  "site.rel.3": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>",
+  "site.rel.4": "<a href=\"../../../psychology/emotion/what-makes-people-happy/\">钱能买到多少快乐</a>",
+  "site.rel.5": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>"
 };

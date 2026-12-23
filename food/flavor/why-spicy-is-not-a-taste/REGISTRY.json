@@ -48,14 +48,21 @@
           "辣是味觉还是痛觉",
           "TRPV1",
           "为什么辣会觉得烫",
-          "化学感觉"
+          "化学感觉",
+          "辣",
+          "辣椒",
+          "辣椒素"
         ],
         "en": [
           "what is capsaicin",
           "is spicy a taste",
           "TRPV1 receptor",
           "why does chili feel hot",
-          "chemesthesis"
+          "chemesthesis",
+          "spicy",
+          "chili",
+          "chilli",
+          "capsaicin"
         ]
       },
       "relatedPages": [
@@ -204,7 +211,7 @@
       "id": "spicy-frontier",
       "anchor": "#ch10",
       "title": {
-        "zh": "辣：没弄清和还在争的",
+        "zh": "关于辣，没弄清和还在争的",
         "en": "Spiciness: open questions"
       },
       "desc": {

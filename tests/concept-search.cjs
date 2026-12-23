@@ -1237,6 +1237,15 @@ chapters.push(
   ['人为什么要睡觉', 'why do we sleep', SLEEP + '#ch10'],
   ['失眠', 'insomnia', SLEEP + '#ch11'],
 );
+// why-spicy-is-not-a-taste (2026-12-23, food/flavor).
+const SPICY = 'food/flavor/why-spicy-is-not-a-taste/';
+chapters.push(
+  ['辣椒素是什么', 'what is capsaicin', SPICY + '#ch2'],
+  ['花椒为什么麻', 'why Sichuan pepper tingles', SPICY + '#ch3'],
+  ['史高维尔指数', 'scoville scale', SPICY + '#ch4'],
+  ['为什么越吃越能吃辣', 'how to build spice tolerance', SPICY + '#ch7'],
+  ['吃辣会得胃溃疡吗', 'does spicy food cause ulcers', SPICY + '#ch9'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

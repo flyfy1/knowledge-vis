@@ -53,14 +53,49 @@
    "anchor": "ch6"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-soy-sauce-gets-its-flavor",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-fermented-tofu-tastes-good",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-to-read-a-medical-study",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-drugs-work",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    }
+   ]
+  }
+ ],
  "related": [
   "action-potential",
-  "how-drugs-work",
   "neuroscience-basics",
   "signal-detection",
   "what-makes-people-happy",
-  "how-to-read-a-medical-study",
   "how-we-know-what-causes-what"
  ],
  "bindings": [

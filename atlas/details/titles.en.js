@@ -309,6 +309,7 @@ Molecules & atoms
 Particles & States · Temperature Is How Wildly They Move
 The pH scale
 Buffer solutions & buffer capacity
+Capsaicin and TRPV1: a false heat alarm
 Reaction rates & collision theory
 Twice as thick, four times as long: the diffusion time L²/α
 Chemical equilibrium · dynamic balance and Le Chatelier
@@ -321,17 +322,21 @@ Dough hydration and baker's percentage
 Endopeptidases and exopeptidases working together
 Koji: growing a batch of enzymes
 Eggs and meat: the temperatures at which proteins set
+The tingle of Sichuan pepper
 The 100 °C water wall: dry first, brown second
 pH and baking soda: freeing reactive amines
 Collagen into gelatin: why a braise takes hours
+The Scoville scale
 Why soy sauce uses wheat
 Umami and umami synergy
 How yeast makes dough rise
 The aroma window: why too much heat burns aroma
+Burn grows with the log of the dose
 Still cooking off the heat: carry-over and resting
 The relay in brine: lactic bacteria then yeast
 Salt, water activity and what can grow
 Sourdough: the balance of yeast and lactic bacteria
+Building tolerance to spicy food
 Odour activity value: what you smell is not what is most abundant
 Oven spring
 Searing does not seal in juices; reverse searing
@@ -341,10 +346,12 @@ The frontier of browning science: asparaginase, PEF and vision control
 Century egg: alkali soaking into an egg
 The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers
 Where soy sauce aroma comes from
+Spicy food and health: what the evidence shows
 Starch gelatinisation, crumb setting and staling
 Amino-acid nitrogen: the number on the bottle
 Open questions in bread science
 Do fermented foods work by the same principle?
+Spiciness: open questions
 Six months or a few days: brewed, low-salt solid-state and acid-hydrolysed
 Why some people find it stinky
 Sodium, biogenic amines and lead: mechanisms and standards

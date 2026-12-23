@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1624,
-    "edges": 2849,
+    "nodes": 1631,
+    "edges": 2857,
     "trails": 14,
     "questions": 124,
-    "fragments": 335
+    "fragments": 336
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -17824,6 +17824,96 @@
       ]
     },
     {
+      "concept": "capsaicin-trpv1",
+      "page": "action-potential",
+      "taughtBy": [
+        "action-potential"
+      ]
+    },
+    {
+      "concept": "capsaicin-trpv1",
+      "page": "how-drugs-work",
+      "taughtBy": [
+        "drug-targets-occupancy",
+        "agonist-potency-efficacy",
+        "first-pass-bioavailability",
+        "cyp-drug-interactions",
+        "antibiotics-vs-viruses-trials",
+        "pharmacology-frontier"
+      ]
+    },
+    {
+      "concept": "capsaicin-trpv1",
+      "page": "neuroscience-basics",
+      "taughtBy": [
+        "action-potential",
+        "resting-potential"
+      ]
+    },
+    {
+      "concept": "sichuan-pepper-tingle",
+      "page": "action-potential",
+      "taughtBy": [
+        "action-potential"
+      ]
+    },
+    {
+      "concept": "scoville-scale",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "burn-log-dose",
+      "page": "how-drugs-work",
+      "taughtBy": [
+        "drug-targets-occupancy",
+        "agonist-potency-efficacy",
+        "first-pass-bioavailability",
+        "cyp-drug-interactions",
+        "antibiotics-vs-viruses-trials",
+        "pharmacology-frontier"
+      ]
+    },
+    {
+      "concept": "capsaicin-desensitisation",
+      "page": "what-makes-people-happy",
+      "taughtBy": [
+        "life-evaluation-vs-experience",
+        "income-wellbeing-log",
+        "easterlin-paradox-relative-income",
+        "hedonic-adaptation",
+        "peak-end-rule",
+        "happiness-research-frontier"
+      ]
+    },
+    {
+      "concept": "spicy-food-health-evidence",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "spicy-food-health-evidence",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
       "concept": "malthusian-trap",
       "page": "logistic-growth",
       "taughtBy": [
@@ -18897,10 +18987,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3566582,
+  "sizeBytes": 3576160,
   "questionsBytes": 173006,
-  "combinedBytes": 3739588,
-  "indexBytes": 64860,
+  "combinedBytes": 3749166,
+  "indexBytes": 65075,
   "chunkBytes": {
     "math.nodes": 67019,
     "math.edges": 205946,
@@ -18915,13 +19005,13 @@
     "systems.edges": 120968,
     "systems.questions": 21577,
     "measurement.nodes": 56751,
-    "measurement.edges": 207232,
+    "measurement.edges": 207688,
     "measurement.questions": 30126,
-    "matter.nodes": 78839,
-    "matter.edges": 94514,
+    "matter.nodes": 83336,
+    "matter.edges": 98094,
     "matter.questions": 7898,
     "life.nodes": 133327,
-    "life.edges": 116713,
+    "life.edges": 117139,
     "life.questions": 2806,
     "earth.nodes": 53182,
     "earth.edges": 90490,
@@ -18936,12 +19026,12 @@
     "tech.edges": 111080,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 61246,
-    "titles.en": 71817
+    "titles.zh": 61451,
+    "titles.en": 72047
   },
   "titleBytes": {
-    "zh": 61246,
-    "en": 71817
+    "zh": 61451,
+    "en": 72047
   },
-  "upfrontBytes": 136677
+  "upfrontBytes": 137122
 }

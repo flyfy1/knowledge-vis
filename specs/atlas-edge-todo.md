@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2217 linked page pairs · 1387 covered by an atlas edge · 14 with no concept on one side · **816 to do**.
+2229 linked page pairs · 1391 covered by an atlas edge · 14 with no concept on one side · **824 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -86,6 +86,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-soy-sauce-gets-its-flavor#ch4` → `population-ecology`: moromi-microbial-relay → ?
 - `how-soy-sauce-gets-its-flavor#ch10` → `population-ecology`
+
+## 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor → 辣为什么不是一种味道 / Why Spicy Is Not a Taste
+
+- `how-soy-sauce-gets-its-flavor#ch6` → `why-spicy-is-not-a-taste#ch1`: soy-sauce-aroma-sources → ?
 
 ## 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor → 滴定曲线 · 终点附近 pH 的“悬崖” / Titration Curves · The pH Cliff Near the End Point
 
@@ -2588,6 +2592,26 @@ anchor; a link to the page top has no anchor).
 
 - `why-cooking-times-vary#ch9` → `exponents-logarithms`: time-temperature-pasteurisation → ?
 
+## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 钱能买到多少快乐 / How Much Happiness Money Buys
+
+- `why-spicy-is-not-a-taste#ch8` → `what-makes-people-happy#ch5`: ? → hedonic-adaptation
+
+## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `why-spicy-is-not-a-taste#ch9` → `how-we-know-what-causes-what#ch1`: spicy-food-health-evidence → confounding-causal-diagram
+
+## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 一条健康新闻该信几分 / How to Read a Medical Study
+
+- `why-spicy-is-not-a-taste#ch9` → `how-to-read-a-medical-study#ch1`: spicy-food-health-evidence → study-designs-healthy-user
+
+## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 为什么煎过烤过的更香 / Why Browned Food Tastes Better
+
+- `why-spicy-is-not-a-taste#ch11` → `why-browning-tastes-good#ch1`: ? → maillard-vs-caramelisation
+
+## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor
+
+- `why-spicy-is-not-a-taste#ch11` → `how-soy-sauce-gets-its-flavor#ch6`: ? → soy-sauce-aroma-sources
+
 ## 免疫系统怎么分清敌我 / How the Immune System Works: Telling Friend from Foe → 药是怎么起作用的 / How Drugs Work
 
 - `how-the-immune-system-decides#ch7` → `how-drugs-work#ch7`: ? → antibiotics-vs-viruses-trials
@@ -2720,6 +2744,10 @@ anchor; a link to the page top has no anchor).
 - `how-to-read-a-medical-study` → `why-we-choose-badly#ch7`: ? → behavioural-replication-record
 - `how-to-read-a-medical-study#ch7` → `why-we-choose-badly#ch7`: meta-analysis-forest-plot → behavioural-replication-record
 
+## 一条健康新闻该信几分 / How to Read a Medical Study → 辣为什么不是一种味道 / Why Spicy Is Not a Taste
+
+- `how-to-read-a-medical-study#ch1` → `why-spicy-is-not-a-taste#ch9`: study-designs-healthy-user → spicy-food-health-evidence
+
 ## 一条健康新闻该信几分 / How to Read a Medical Study → 统计推断 · 从样本到判断 / Statistical Inference · From Sample to Judgment
 
 - `how-to-read-a-medical-study#ch6` → `statistical-inference#step1`: ? → confidence-interval
@@ -2751,6 +2779,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-drugs-work` → `numbers-lie#c1`: ? → regression-to-the-mean
 - `how-drugs-work#ch8` → `numbers-lie#c1`: ? → regression-to-the-mean
+
+## 药是怎么起作用的 / How Drugs Work → 辣为什么不是一种味道 / Why Spicy Is Not a Taste
+
+- `how-drugs-work#ch1` → `why-spicy-is-not-a-taste#ch2`: ? → capsaicin-trpv1
 
 ## 药是怎么起作用的 / How Drugs Work → 疫苗是怎么保护人的 / How Vaccines Protect You and the People Around You
 

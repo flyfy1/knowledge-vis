@@ -330,12 +330,15 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Food & Flavor",
   "site.crumb.sub": "Where Flavor Comes From",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../how-soy-sauce-gets-its-flavor/#ch6\">its chapter 6</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.2": "<a href=\"../why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../why-fermented-tofu-tastes-good/#ch1\">its chapter 1</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.3": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">How to Read a Medical Study</a>: <a href=\"../../../health/evidence/how-to-read-a-medical-study/#ch1\">its chapter 1</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.4": "<a href=\"../../../health/medicine/how-drugs-work/\">How Drugs Work</a>: <a href=\"../../../health/medicine/how-drugs-work/#ch1\">its chapter 1</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/action-potential/\">Action Potentials · How One Pulse Travels</a>",
-  "site.rel.2": "<a href=\"../../../health/medicine/how-drugs-work/\">How Drugs Work</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/neuroscience-basics/\">Neuroscience Basics · From Rest to Spike</a>",
-  "site.rel.4": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>",
-  "site.rel.5": "<a href=\"../../../psychology/emotion/what-makes-people-happy/\">How Much Happiness Money Buys</a>",
-  "site.rel.6": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">How to Read a Medical Study</a>",
-  "site.rel.7": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>"
+  "site.rel.2": "<a href=\"../../../variants/claude-code/neuroscience-basics/\">Neuroscience Basics · From Rest to Spike</a>",
+  "site.rel.3": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>",
+  "site.rel.4": "<a href=\"../../../psychology/emotion/what-makes-people-happy/\">How Much Happiness Money Buys</a>",
+  "site.rel.5": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>"
 };
