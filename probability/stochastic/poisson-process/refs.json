@@ -8,14 +8,19 @@
    "anchor": "step2"
   },
   {
+   "from": "s2e",
+   "to": "risk-pooling",
+   "anchor": "step1"
+  },
+  {
+   "from": "s2f",
+   "to": "binomial-normal",
+   "anchor": "step2"
+  },
+  {
    "from": "s5e",
    "to": "why-projects-run-late",
    "anchor": "ch5"
-  },
-  {
-   "from": "fa5",
-   "to": "binomial-normal",
-   "anchor": "step2"
   }
  ],
  "backlinks": [
