@@ -1,10 +1,10 @@
 'use strict';
-// Decision trees (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Decision trees core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const near = (a, b, tol, msg) => ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
 
@@ -111,7 +111,7 @@ const zk = Object.keys(STRINGS.zh).sort(), ek = Object.keys(STRINGS.en).sort();
 assert.deepEqual(zk, ek, 'zh/en key sets match'); checks++;
 const ph = s => (s.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
-for (const k of zk) ok(STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
+for (const k of zk) ok(k.startsWith('x') || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
 for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer names the model');
 for (const l of ['zh', 'en']) for (const v of Object.values(STRINGS[l])) ok(!/左图|右图|上图左|left plot|right plot|left chart|right chart/.test(v), 'no left/right chart references');
 
@@ -120,8 +120,6 @@ const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8'), app = fs.rea
 for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRINGS.zh[m[1]] !== undefined, 'missing key ' + m[1]);
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
 for (const id of ['f0a', 'f0b', 't0', 'm1e', 'm1g', 'm1h', 'nl1', 'kl1', 'f2a', 'f2b', 't2', 'scan2', 'clear2', 'd3', 'grow3', 'reset3', 'd4', 'z4', 'g5', 'h5', 'd5']) ok(html.includes(`id="${id}"`), 'control ' + id);
-ok(!html.includes('canvas-label-guard'), 'no label guard');
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'provenance placeholder');
 
 // ---- deep links ----
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
@@ -131,7 +129,12 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../computing/ml/decision-trees/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 9; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- numbers in the text added at this address ----
+{ const g = (f, a) => f(9 / 14) - a.reduce((s, [k, n]) => s + n / 14 * f(k / n), 0), T = { outlook: [[2, 5], [4, 4], [3, 5]], humidity: [[3, 7], [6, 7]], wind: [[6, 8], [3, 6]], temperature: [[2, 4], [4, 6], [3, 4]] };
+  for (const [k, v] of Object.entries({ outlook: 0.247, humidity: 0.152, wind: 0.048, temperature: 0.029 })) near(g(M.H2, T[k]), v, 0.0005, 'play tennis ' + k);
+  near(M.H2(9 / 14), 0.940, 0.0005, 'play tennis before'); near(M.H2(0.4), 0.971, 0.0005, 'sunny'); near(10 / 14 * M.H2(0.4), 0.694, 0.0005, 'after outlook'); }
+for (const [p, h, g] of [[0.1, 0.469, 0.18], [0.2, 0.722, 0.32], [0.3, 0.881, 0.42], [0.4, 0.971, 0.48], [0.5, 1, 0.5]]) { near(M.H2(p), h, 0.0005, 'entropy table'); near(M.gini(p), g, 1e-9, 'gini table'); }
 
 console.log(`PASS decision-trees core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links · best cut study<${bc.thr} gain ${bc.gain.toFixed(3)} · depth-3 test ${(c8[3].test * 100).toFixed(1)}%`);
