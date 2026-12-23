@@ -17,4 +17,8 @@ for (let Th = 300; Th <= 900; Th += 10) for (let Tc = 100; Tc <= Th - 10; Tc += 
 near(M.entropyLedger(500, 300, 0.5, 1000).total, -1 / 3, 1e-12);
 // Heating COP is the cooling COP plus one.
 for (const [h, c] of [[300, 270], [330, 200], [293, 268]]) near(h / (h - c), M.cop(h, c) + 1, 1e-12);
+// Strips under the curve: too much, and closing in.
+for (const T of [200, 400, 600]) for (const V of [1.5, 3, 5]) { let last = Infinity; for (let n = 1; n <= 40; n++) { const e = M.stripWork(T, 1, V, n) - T * Math.log(V); assert.ok(e > 0 && e < last); last = e; } }
+for (let r = 1.5; r <= 4; r += 0.1) near(M.netWork(500, 300, r) / M.heatHot(500, r), 0.4, 1e-12);
+assert.ok(M.heatHot(900, 4) < 1500);
 console.log('PASS: carnot-cycle numbers and entropy lab');

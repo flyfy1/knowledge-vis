@@ -27,6 +27,8 @@ s0k: What it is
 
 The **Carnot cycle** is an ideal, fully reversible cycle for a heat engine that takes heat from a hot source at temperature T<sub>h</sub> and rejects heat to a cold sink at T<sub>c</sub>. A gas goes through four steps and returns to where it began: isothermal expansion, adiabatic expansion, isothermal compression, adiabatic compression. Its efficiency is **η = 1 − T<sub>c</sub>/T<sub>h</sub>**, with both temperatures in kelvin, and no engine working between the same two temperatures can do better. {#s0a .explain}
 
+“Isothermal” means at constant temperature; “adiabatic” means with no heat exchanged. The French engineer Sadi Carnot published the idea in 1824, while asking how much work the [[why-the-industrial-revolution-started-in-britain#ch7|steam engines of his day]] could ever get out of heat. {#s0b .explain}
+
 ::: html step0-3
 stH1: Step
 stH2: Temperature
@@ -50,16 +52,15 @@ st4q: None
 st4w: Done on the gas
 :::
 
-“Isothermal” means at constant temperature; “adiabatic” means with no heat exchanged. The French engineer Sadi Carnot published the idea in 1824, while asking how much work the [[why-the-industrial-revolution-started-in-britain#ch7|steam engines of his day]] could ever get out of heat. {#s0b .explain}
-
 First, how do you read work on a P–V diagram? {#s0h .sub tag=h3 i18n=text}
 
-When a gas expands, the work it does is W = ∫P dV, the area under the curve. For an isothermal expansion P = nRT/V and the area is W = nRT·ln(V₂/V₁). This page takes nR = 1 J/K and V₁ = 1 to keep numbers readable. Drag the temperature and the end volume and compare the formula with a numerical sum of strips under the curve. {#s0e .explain}
+When the piston moves out a little and the volume grows by ΔV, the gas does work P·ΔV. On the diagram that is a thin strip, P high and ΔV wide. Add up all the strips and you get the area under the curve, W = ∫P dV. For an isothermal expansion P = nRT/V and the area is W = nRT·ln(V₂/V₁). This page takes nR = 1 J/K and V₁ = 1 to keep numbers readable. Start with a few strips: each is as tall as the curve at its left edge, so their sum is too big. Then use more and thinner strips and watch the sum close in on the formula. {#s0e .explain}
 
 ::: html step0-2
 s0cv: Isothermal expansion curve with the area beneath it shaded
 lblT: Temperature T (K)
 lblV2: End volume V₂
+lblN0: Number of strips
 :::
 
 ## After one expansion the work is spent; how can the engine keep working? {#step1 h2=s1t pre=1}
@@ -77,7 +78,7 @@ s1k: Why we must compress again
 
 ::: html step1-2
 s1cv: The green area between the hot and cold isotherms stands for the net work
-lblTc: Cold sink T_c (K)
+lblTc: Cold sink T<sub>c</sub> (K)
 :::
 
 ## How do isothermal and adiabatic steps close into a loop? {#step2 h2=s2t pre=1}
@@ -91,11 +92,11 @@ s2step: "Step 2 · "
 s2k: The full Carnot cycle
 :::
 
-<b>This step answers: what are the four steps of the Carnot cycle?</b> ① Isothermal expansion in contact with the hot source (absorbing Q<sub>h</sub>); ② adiabatic expansion with no heat exchange, cooling to T<sub>c</sub>; ③ isothermal compression in contact with the cold sink (releasing Q<sub>c</sub>); ④ adiabatic compression back to T<sub>h</sub>. Adiabatic steps obey PV<sup>γ</sup> = constant, with γ = 5/3 for a monatomic ideal gas. Press Play to move the point around the loop; the readout names the current step and gives the full-cycle Q<sub>h</sub>, Q<sub>c</sub> and W. {#s2e .explain}
+<b>This step answers: what are the four steps of the Carnot cycle?</b> Here are the four rows of the table as one loop. The gas touches the hot source on the red line and the cold sink on the cyan line; on the orange and violet lines it is insulated, so only its own work changes its temperature. The green area inside the loop is the net work. Adiabatic steps obey PV<sup>γ</sup> = constant, with γ = 5/3 for a monatomic ideal gas. Press Play to move the point around the loop; the readout names the current step and gives the full-cycle Q<sub>h</sub>, Q<sub>c</sub> and W. {#s2e .explain}
 
 ::: html step2-2
-s2cv: The four Carnot segments on a p–V diagram: red isothermal expansion, orange adiabatic expansion, cyan isothermal compression, violet adiabatic compression
-lblTh: Hot source T_h (K)
+s2cv: The four Carnot segments on a P–V diagram: red isothermal expansion, orange adiabatic expansion, cyan isothermal compression, violet adiabatic compression
+lblTh: Hot source T<sub>h</sub> (K)
 lblR: Volume ratio V₂/V₁
 play: Play
 restart: Back to start
@@ -116,9 +117,10 @@ s3step: "Step 3 · "
 s3k: The energy ledger
 :::
 
-<b>This step answers: how is the heat taken in, Q<sub>h</sub>, split into work and waste heat?</b> After one full cycle the internal energy is unchanged, so Q<sub>h</sub> = W + Q<sub>c</sub>. The red bar is heat in, green is work out, cyan is heat rejected to the cold sink, and the last two together equal the red bar. Since Q<sub>h</sub> = T<sub>h</sub>·ln r and Q<sub>c</sub> = T<sub>c</sub>·ln r, their ratio depends only on the temperature ratio. Drag T<sub>h</sub> and T<sub>c</sub>. {#s3e .explain}
+<b>This step answers: how is the heat taken in, Q<sub>h</sub>, split into work and waste heat?</b> After one full cycle the internal energy is unchanged, so Q<sub>h</sub> = W + Q<sub>c</sub>. The red bar is heat in, green is work out, cyan is heat rejected to the cold sink, and the last two together equal the red bar. The internal energy of an ideal gas depends only on its temperature. On an isotherm it does not change, so all the heat taken in becomes work, and Q<sub>h</sub> is the area formula of step 0. Write r for the volume ratio V₂/V₁. Since Q<sub>h</sub> = T<sub>h</sub>·ln r and Q<sub>c</sub> = T<sub>c</sub>·ln r, their ratio depends only on the temperature ratio. Drag the volume ratio first: a bigger stroke makes all three bars longer together, and the efficiency does not move. Then drag T<sub>h</sub> and T<sub>c</sub>. {#s3e .explain}
 
 ::: html step3-2
+lblR3: Volume ratio V₂/V₁
 s3cv: Three energy bars: heat in, work out and heat rejected
 :::
 
@@ -136,7 +138,7 @@ s4k: The efficiency ceiling
 <b>This step answers: can the efficiency ever reach 100%?</b> η = W/Q<sub>h</sub> = 1 − T<sub>c</sub>/T<sub>h</sub> (temperatures in kelvin). A colder sink and a hotter source raise it; reaching 100% would need T<sub>c</sub> at absolute zero. The second law adds that no engine working between the same two temperatures can beat the Carnot cycle. The three presets are of the order of a steam turbine, a car engine and an ocean-thermal plant (a tiny temperature gap, so a low ceiling). The 900 K is only a rough figure for a car engine: burning gas in the cylinder is briefly well above 2000 K. Real machines also have friction and heat leaks and fall short of the ceiling. For how far a car engine falls short of this ceiling, and why, see [[how-an-engine-moves-a-car#ch2|How Car Engines and Electric Motors Work, chapter 2]]. {#s4e .explain}
 
 ::: html step4-2
-s4cv: The Carnot efficiency falling linearly with T_c/T_h with the chosen operating point marked
+s4cv: The Carnot efficiency falling linearly with the ratio of cold to hot temperature, with the chosen operating point marked
 preSteam: Steam-turbine scale 800→300 K
 preCar: Car-engine scale 900→300 K
 preOcean: Ocean thermal 300→277 K
@@ -144,35 +146,35 @@ preOcean: Ocean thermal 300→277 K
 
 ::: strings
 lblArea: work W
-s0ro: T = {T} K, V₁ = 1 → V₂ = {V2}: formula W = T·ln(V₂/V₁) = {w} J; summing 400 strips under the curve gives {n} J.
+s0ro: T = {T} K, V₁ = 1 → V₂ = {V2}: formula W = T·ln(V₂/V₁) = {w} J. Strips: {N}, adding up to {n} J, which is {d} J too much.
 lblHotCurve: hot isotherm {T} K
 lblColdCurve: cold isotherm {T} K
 lblNet: net work
-s1ro: T_h = 500 K, T_c = {Tc} K, V₂/V₁ = 3: expansion does {wo} J, compression costs {wi} J, net work {net} J ({frac}% of the expansion work). With T_c = T_h the net work is 0.
+s1ro: T<sub>h</sub> = 500 K, T<sub>c</sub> = {Tc} K, V₂/V₁ = 3: expansion does {wo} J, compression costs {wi} J, net work {net} J ({frac}% of the expansion work). With T<sub>c</sub> = T<sub>h</sub> the net work is 0.
 procIso1: ① isothermal expansion (heat in)
 procAd1: ② adiabatic expansion (cooling)
 procIso2: ③ isothermal compression (heat out)
 procAd2: ④ adiabatic compression (warming)
-s2ro: {proc}: T = {T} K, V = {V}, P = {P}. Full cycle: Q_h = {qh} J, Q_c = {qc} J, net work W = {w} J.
-lblQh: heat in Q_h = {v} J
+s2ro: {proc}: T = {T} K, V = {V}, P = {P} (P and V in relative units). Full cycle: Q<sub>h</sub> = {qh} J, Q<sub>c</sub> = {qc} J, net work W = {w} J.
+lblQh: heat in {v} J
 lblW: work W = {v} J
-lblQc: heat out Q_c = {v} J
-lblEff: efficiency W/Q_h = {e}%
-s3ro: T_h = {Th} K, T_c = {Tc} K: Q_h = {qh} J, W = {w} J, Q_c = {qc} J; W + Q_c = {sum} J. Efficiency W/Q_h = {eta}%, and 1 − T_c/T_h = {eta2}%.
-axRatio: T_c / T_h
+lblQc: heat out {v} J
+lblEff: efficiency = work ÷ heat in = {e}%
+s3ro: V₂/V₁ = {r}, T<sub>h</sub> = {Th} K, T<sub>c</sub> = {Tc} K: Q<sub>h</sub> = {qh} J, W = {w} J, Q<sub>c</sub> = {qc} J; W + Q<sub>c</sub> = {sum} J. Efficiency W/Q<sub>h</sub> = {eta}%, and 1 − T<sub>c</sub>/T<sub>h</sub> = {eta2}%.
+axRatio: cold ÷ hot temperature
 axEta: Carnot efficiency
-s4ro: T_h = {Th} K, T_c = {Tc} K (ratio {q}): efficiency ceiling {eta}%. Reaching 100% would need T_c = 0 K.
+s4ro: T<sub>h</sub> = {Th} K, T<sub>c</sub> = {Tc} K (ratio {q}): efficiency ceiling {eta}%. Reaching 100% would need T<sub>c</sub> = 0 K.
 lblReverse: reversed: refrigeration
 axS: entropy S
-s6ro: "T_h = {Th} K, T_c = {Tc} K, V₂/V₁ = 2.5: width ΔS = ln 2.5 = {ds} J/K. Whole block Q_h = {qh} J, green W = {w} J, cyan Q_c = {qc} J; W/Q_h = {eta}%."
+s6ro: "T<sub>h</sub> = {Th} K, T<sub>c</sub> = {Tc} K, V₂/V₁ = 2.5: width ΔS = ln 2.5 = {ds} J/K. Whole block Q<sub>h</sub> = {qh} J, green W = {w} J, cyan Q<sub>c</sub> = {qc} J; W/Q<sub>h</sub> = {eta}%."
 barHot: "hot source: {v} J/K"
 barCold: "cold sink: {v} J/K"
 barTotal: "total: {v} J/K"
-s7ro: "Claimed efficiency {e}% (Carnot limit {eta}%). From 1000 J the engine would deliver W = {w} J and reject Q_c = {qc} J. Total entropy change {tot} J/K: {verdict}"
+s7ro: "Claimed efficiency {e}% (Carnot limit {eta}%). From 1000 J the engine would deliver W = {w} J and reject Q<sub>c</sub> = {qc} J. Total entropy change {tot} J/K: {verdict}"
 vOver: impossible, because total entropy would fall.
 vAt: exactly the reversible limit, a Carnot engine.
 vUnder: possible, but some work is wasted.
-s5ro: Hot side {Th} K, cold side {Tc} K: COP = T_c/(T_h − T_c) = {cop}; moving 1000 J of heat takes {w} J of work and releases {qh} J to the hot side.
+s5ro: Hot side {Th} K, cold side {Tc} K: COP = T<sub>c</sub>/(T<sub>h</sub> − T<sub>c</sub>) = {cop}; moving 1000 J of heat takes {w} J of work and releases {qh} J to the hot side.
 :::
 
 ## How do you calculate Carnot efficiency? {#step6 h2=s6t pre=1}
@@ -202,10 +204,10 @@ Convert to kelvin first: T<sub>h</sub> = 873 K and T<sub>c</sub> = 303 K. Then �
 
 The same result from entropy {#s6h3 .sub tag=h3 i18n=text}
 
-A reversible cycle leaves total [[which-way-reactions-go#ch1|entropy]] unchanged: what the hot source loses, Q<sub>h</sub>/T<sub>h</sub>, the cold sink gains, Q<sub>c</sub>/T<sub>c</sub>. In example 1 both are about 0.916 J/K. On a temperature–entropy (T–S) diagram the Carnot cycle is a plain rectangle, with the isothermal steps as its horizontal sides and the adiabatic steps as its vertical ones. The diagram below starts at absolute zero. The whole block up to the top edge is Q<sub>h</sub>, the green part between the two temperatures is W, and the cyan part below it is Q<sub>c</sub>. The green share of the height is (T<sub>h</sub> − T<sub>c</sub>)/T<sub>h</sub>, which is the efficiency. {#s6d .explain}
+When heat Q flows in or out reversibly at temperature T, entropy changes by Q/T: it rises when heat comes in, falls when heat goes out, and stays the same on an adiabat. A reversible cycle leaves total [[which-way-reactions-go#ch1|entropy]] unchanged: what the hot source loses, Q<sub>h</sub>/T<sub>h</sub>, the cold sink gains, Q<sub>c</sub>/T<sub>c</sub>. In example 1 both are about 0.916 J/K. On a temperature–entropy (T–S) diagram the Carnot cycle is a plain rectangle, with the isothermal steps as its horizontal sides and the adiabatic steps as its vertical ones. The diagram below starts at absolute zero. The whole block up to the top edge is Q<sub>h</sub>, the green part between the two temperatures is W, and the cyan part below it is Q<sub>c</sub>. The green share of the height is (T<sub>h</sub> − T<sub>c</sub>)/T<sub>h</sub>, which is the efficiency. {#s6d .explain}
 
 ::: html step6-2
-s6cv: "Temperature–entropy diagram of the Carnot cycle from absolute zero: a green rectangle for the work W above a cyan rectangle for the rejected heat Q_c"
+s6cv: "Temperature–entropy diagram of the Carnot cycle from absolute zero: a green rectangle for the work W above a cyan rectangle for the rejected heat"
 :::
 
 How can you tell whether a claimed efficiency is possible? {#s6h4 .sub tag=h3 i18n=text}
@@ -229,16 +231,16 @@ s5step: "Step 5 · "
 s5k: Finale · the Carnot cycle in reverse
 :::
 
-<b>This step answers: what is a heat engine run in reverse?</b> Reverse the arrows and the cycle becomes a refrigerator: work W goes in, heat Q<sub>c</sub> is drawn from the cold side and Q<sub>h</sub> = Q<sub>c</sub> + W is released to the hot side. Its figure of merit is the coefficient of performance COP = Q<sub>c</sub>/W = T<sub>c</sub>/(T<sub>h</sub> − T<sub>c</sub>). The smaller the temperature gap, the less work it takes to move the same heat. The readout uses 1000 J of heat removed as the example. Fridges, air conditioners and heat pumps work this way; real machines fall short of the ideal. {#s5e .explain}
+<b>This step answers: what is a heat engine run in reverse?</b> Reverse the arrows and the cycle becomes a refrigerator: work W goes in, heat Q<sub>c</sub> is drawn from the cold side and Q<sub>h</sub> = Q<sub>c</sub> + W is released to the hot side. Its figure of merit is the coefficient of performance COP = Q<sub>c</sub>/W = T<sub>c</sub>/(T<sub>h</sub> − T<sub>c</sub>). It can be far above 1, because the heat is moved, not made from the work. The smaller the temperature gap, the less work it takes to move the same heat. The readout uses 1000 J of heat removed as the example. Fridges, air conditioners and heat pumps work this way; real machines fall short of the ideal. {#s5e .explain}
 
 ::: html step5-2
 s5cv: The Carnot loop with reversed arrows, representing refrigeration
-lblThRoom: Outside (hot side) T_h (K)
-lblTcFridge: Inside (cold side) T_c (K)
+lblThRoom: Outside (hot side) T<sub>h</sub> (K)
+lblTcFridge: Inside (cold side) T<sub>c</sub> (K)
 recapTitle: Recap
-recap1: Work is the area under a p–V curve; the net work of a cycle is the area the loop encloses.
-recap2: Carnot cycle: isothermal expansion, adiabatic expansion, isothermal compression, adiabatic compression; Q_h = W + Q_c.
-recap3: Efficiency ceiling η = 1 − T_c/T_h; the reversed refrigerator has COP = T_c/(T_h − T_c).
+recap1: Work is the area under a P–V curve; the net work of a cycle is the area the loop encloses.
+recap2: Carnot cycle: isothermal expansion, adiabatic expansion, isothermal compression, adiabatic compression; Q<sub>h</sub> = W + Q<sub>c</sub>.
+recap3: Efficiency ceiling η = 1 − T<sub>c</sub>/T<sub>h</sub>; the reversed refrigerator has COP = T<sub>c</sub>/(T<sub>h</sub> − T<sub>c</sub>).
 modelTitle: Scope and limits of the model
 modelText: Model: a monatomic ideal gas with nR = 1 J/K (γ = 5/3), reversible, frictionless and infinitely slow; the vertical joins in step 1 are only a sketch. Real engines are irreversible and fall below the Carnot ceiling; the presets use only temperature scales, not the parameters of a specific machine.
 link0: → Thermodynamics: engine efficiency and the first law
