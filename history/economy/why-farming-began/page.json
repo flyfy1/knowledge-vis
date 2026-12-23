@@ -22,7 +22,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261224a",
+  "version": "20261224b",
   "provenanceNote": {
     "zh": "由 Claude 于 2026-12-23 写成。史实与数字对照来源写作：约一半论文读了全文或相关部分，其余只读了摘要，少数经别的论文转述，逐条见 BRIEF.md。2026-12-23 由另一个 Claude 会话独立评审并修改。",
     "en": "Written by Claude on 2026-12-23. Facts and figures were written against sources: about half the papers read in full or in part, the rest only as abstracts, and a few cited by way of other papers, itemised in BRIEF.md. Reviewed and corrected on 2026-12-23 by a separate Claude session."
