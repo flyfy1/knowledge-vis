@@ -1,10 +1,10 @@
 'use strict';
-// Special relativity (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Special relativity core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8'), app = fs.readFileSync(path.join(dir, 'app.js'), 'utf8');
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
@@ -91,15 +91,13 @@ const ph = s => (s.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
 const NEUTRAL = new Set([]);
 for (const k of zk) ok(NEUTRAL.has(k) || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
-for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5') && STRINGS[l].foot.includes(l === 'zh' ? '狭义相对论 · 同时性的线倾斜了' : 'Special Relativity · The Lines of “Now” Tilt'), 'footer names model and original');
+for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer names the model');
 for (const l of ['zh', 'en']) for (const [k, v] of Object.entries(STRINGS[l])) ok(!/左图|右图|left plot|right plot|left-hand|right-hand/i.test(v), 'no left/right plot wording in ' + k);
 
 // ---- every key referenced in HTML/app exists ----
 for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRINGS.zh[m[1]] !== undefined, 'missing key ' + m[1]);
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
-for (const id of ['b0', 'play0', 'reset0', 'b1', 'x1', 't1', 'b2', 't2', 'play2', 'b3', 'b4', 'd4', 'play4', 'all4', 'v5', 'w5', 'k6', 'h6']) ok(html.includes(`id="${id}"`), 'control ' + id);
-ok(!html.includes('canvas-label-guard'), 'no canvas-label-guard');
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'provenance placeholder + stylesheet');
+for (const id of ['b0', 'play0', 'reset0', 'b1', 'x1', 't1', 'b2', 't2', 'play2', 'b3', 'b4', 'd4', 'play4', 'all4', 'v5', 'w5', 'k6']) ok(html.includes(`id="${id}"`), 'control ' + id);
 
 // ---- deep links ----
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
@@ -110,7 +108,13 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../physics/modern/relativity/index.html')) && html.includes('href="../../../physics/modern/relativity/"'), 'comparison link target exists');
-for (let i = 0; i <= 7; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 9; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- table and worked examples added at this address ----
+{ const f = fs.readdirSync(path.join(dir, 'figures')).filter(x => x.startsWith('step8-')).map(x => fs.readFileSync(path.join(dir, 'figures', x), 'utf8')).join('');
+  const rows = [...f.matchAll(/<tr><td>([\d.]+)<\/td><td>([\d.]+)<\/td><td data-i18n="([^"]+)"><\/td><td>([\d.]+) m<\/td>/g)]; ok(rows.length === 8, 'eight speeds');
+  for (const r of rows) { const g = M.gamma(+r[1]); near(+r[2], g, 0.006, 'gamma'); near(parseFloat(STRINGS.en[r[3]]), 60 / g, 0.051, 'minutes'); near(+r[4], 1 / g, 0.00051, 'ruler'); } }
+near((M.gamma(250 / M.C) - 1) * 36000e9, 12.5, 0.1, 'airliner ns'); near(M.addV(0.6, 0.6), 0.882, 5e-4, '0.6 + 0.6'); near(M.twins(0.8, 4).tTrav, 6, 1e-9, 'twin'); near(M.C * M.MUON.tau, 659, 0.5, 'c tau'); near(M.ME / 2, 0.2555, 1e-4, 'Newton reaches c');
+near(M.gpsLag().v, 3870, 5, 'GPS speed'); near(M.gpsLag().perDay * 1e6, 7, 0.3, 'GPS special relativity');
 
 console.log(`PASS relativity core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);

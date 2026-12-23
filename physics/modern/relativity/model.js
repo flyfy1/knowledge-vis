@@ -1,5 +1,5 @@
 'use strict';
-// Special relativity model (Claude Code edition). Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Special relativity model, first written as a parallel edition and moved here on 2026-12-23 by claude-opus-5-6. Author: Claude Code (claude-opus-5-5), 2026-11-09.
 // Spacetime diagrams use c = 1 (distance in light-seconds or light-years, time in seconds or years).
 // Loaded by the page (window.SR_MODEL) and by node (tests/core.cjs).
 (function (root) {

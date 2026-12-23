@@ -59,3 +59,12 @@
 纯静态零依赖；读数全部由 app.js 中的纯函数按当前参数实时计算（探针独立手算核对）；中英文字典键集一致；canvas 文字经 t()；DPR/resize 幂等；播放类控件可重放、减弱动态时直接显示终态、页面隐藏时停止。
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：第 0 步两个时钟标注窄屏不再相撞；第 1、2 步 x/x′、ct′、B 标注避让；运动系同时线改为图下图例；第 3 步说明放不下时换行，短条上的数值改为浅色；窄屏第 3 步画布加高。 依据 specs/reviews/canvas-text-survey-20261109.md 的复查，修后 `tests/canvas-text-overlap.cjs --sweep` 通过。
+
+## 2026-12-23 one edition (Claude Code, claude-opus-5-6; self-check only)
+
+Owner's decision: one edition per topic. The edition written on 2026-11-09 covers everything in the earlier lesson and adds the twins and a movable event in the diagram, so its text, figures and model are now the page. Everything above this section describes the earlier lesson.
+
+New: a direct answer with the two postulates, 60 minutes at 0.8c worked out, a table of the factor for eight speeds, an airliner's clock, direct answers for the twins and for 0.6c plus 0.6c, questions.
+Changed: the GPS note now gives both parts (7 microseconds a day slow from speed, 45 fast from weaker gravity, 38 fast together); it named only the first. The readout of the twins says what the traveller reckons, not what the traveller sees: what is seen also contains the Doppler effect. One tick of the resting clock is shown with three decimals like the moving one.
+Anchors: 0 light clock, 1 spacetime diagram, 2 simultaneity, 3 muons, 4 adding speeds, 5 energy, 6 twins, 7 summary, 8 table, 9 questions. Shown in the order 0, 8, 1, 2, 3, 6, 4, 5, 9, 7. Ids in app.js keep the numbers of the old edition.
+Sources opened: OpenStax University Physics 3, 5.1 (postulates) and 5.3 (time dilation, muon at 0.95c, twins, Hafele and Keating); Ohio State University, Astronomy 162 (GPS). The rows of the table are checked against the model in tests/core.cjs.

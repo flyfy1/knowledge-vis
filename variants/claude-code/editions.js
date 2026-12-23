@@ -776,11 +776,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "relativity",
-  "original": "relativity",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "risk-pooling",
   "original": "risk-pooling",
   "model": "claude-opus-5-5"
