@@ -1,0 +1,25 @@
+{
+  "slug": "why-the-rich-get-richer",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261223b",
+  "provenanceNote": {
+    "zh": "由 Claude 于 2026-12-23 写成。数字对照世界银行、经合组织、中美统计机构和论文写作；部分论文只读了摘要，逐条见 BRIEF.md。同日由另一个 Claude 独立审校。",
+    "en": "Written by Claude on 2026-12-23. Figures were written against the World Bank, the OECD, the Chinese and US statistical offices and the papers themselves; some papers were read only as abstracts, itemised in BRIEF.md. Reviewed the same day by a separate Claude."
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html", "figures/countries.html", "figures/ch3-model.html"] }],
+  "dynamicKeys": {
+    "u": ["yrs", "gen", "gen1", "of100", "nolimit", "never"],
+    "c": ["NAM", "COL", "ZAF", "BRA", "TUR", "MEX", "USA", "MYS", "PHL", "VNM", "CHN", "IDN", "ITA", "NGA", "AUS", "DEU", "ESP", "THA", "RUS", "KOR", "GBR", "JPN", "FRA", "CAN", "DNK", "SWE", "NOR", "NLD", "CZE", "SVN", "SVK", "IND"],
+    "w": ["inc", "con"],
+    "ch2.say": ["line", "eq", "one", "zero"],
+    "ch3.say": ["same", "mix", "one"],
+    "ch5.say": ["start", "free", "levy"],
+    "ch6.say": ["rg", "gr", "run"],
+    "ch7.say": ["rand", "like", "full", "opp"],
+    "ch7.cv": ["l", "m", "r"],
+    "ch8.say": ["us", "lot", "loose", "stick"],
+    "ch8": ["f0", "f1", "f2", "f3", "f4"]
+  }
+}
