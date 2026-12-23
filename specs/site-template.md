@@ -374,6 +374,7 @@ ch3.data:= [1, 2]                              ← := a JSON value that is not a
 - `{{provenance}}`, `{{siteNavCss}}` and `{{siteNavJs}}` render as on template pages.
 - Where the page's HTML also holds a string from the table, it is filled from the content too: `fill=1` on a prose
   line (the element carries the Chinese string), or `{{zh:key}}` / `{{en:key}}` in `layout.html`.
+- `page.json` `"table": {"type": "none"}`: no string table; `layout.html` takes every string by `{{zh:key}}` / `{{en:key}}`.
 - `page.json.missingKeys` lists keys the hand-written page already named without defining (the reader sees the key).
 - A lesson that kept its table inside `app.js` first has it moved to `i18n.js` by
   `node scripts/move-strings.cjs <page-dir>`; sentences built from live values stay in `app.js`.
