@@ -130,7 +130,8 @@ function draw0() {
   drawBalls(ctx, A0.g, { x: 8, y: 10, w: half, h: top - 20 }, { hl: s0.hl });
   drawBalls(ctx, B0.g, { x: 16 + half, y: 10, w: half, h: top - 20 }, { hl: s0.hl });
   ctx.strokeStyle = C.grid; ctx.beginPath(); ctx.moveTo(W / 2, 14); ctx.lineTo(W / 2, top - 10); ctx.stroke();
-  const P = panel(ctx, W, { top: top + 34, bottom: top + 34, left: 20, right: 20, xMin: -20, xMax: 30, yTicks: [], xTicks: niceTicks(-20, 30, Math.max(3, Math.floor((W - 40) / 60))), xFmt: v => temp(v).replace('.0', ''), title: t('c0bp') });
+  const P = panel(ctx, W, { top: top + 50, bottom: top + 50, left: 20, right: 20, xMin: -20, xMax: 30, yTicks: [], xTicks: niceTicks(-20, 30, Math.max(3, Math.floor((W - 40) / 60))), xFmt: v => temp(v).replace('.0', '') });
+  title(ctx, t('c0bp'), 8, top + 24, W - 16);
   ctx.save(); ctx.setLineDash([4, 4]); ctx.strokeStyle = C.pink; ctx.beginPath(); ctx.moveTo(P.x(25), P.P.b - 22); ctx.lineTo(P.x(25), P.P.b); ctx.stroke(); ctx.restore();
   dot(ctx, P.x(A0.bp), P.P.b - 9, 6, C.cyan); dot(ctx, P.x(B0.bp), P.P.b - 9, 6, C.orange);
   const fa = M.formula(A0.g), fb = M.formula(B0.g);

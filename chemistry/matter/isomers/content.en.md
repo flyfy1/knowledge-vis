@@ -95,7 +95,7 @@ h0H: "Count hydrogens"
 h0L: "Find the longest chain"
 :::
 
-What to try: press the three buttons in turn. Count carbons, then hydrogens, and check whether the two molecules have the same number lit up (the readout gives the counts). Then press “Find the longest chain” and see how many carbons form one unbroken chain in each. The two dots on the temperature axis below are their boiling points. {#s0hint .hint i18n=text}
+What to try: press the three buttons in turn. Count carbons, then hydrogens, and check whether the two molecules have the same number lit up (the readout gives the counts). Then press “Find the longest chain” and see how many carbons form one unbroken chain in each. The two dots on the temperature axis at the bottom of the picture are their boiling points. {#s0hint .hint i18n=text}
 
 ## What are the types of isomers? {#step7 h2=h7t pre=1}
 
@@ -268,13 +268,14 @@ k4: "Cis and trans"
 
 Two matching groups on the **same side of a double bond are cis; on opposite sides, trans**. Rings cannot turn freely either, so they can also have cis and trans forms. {#x4p1 .explain}
 
-Compare butane with 2-butene (CH₃–CH=CH–CH₃). If the bond between the two middle carbons is a **single bond**, the ends can rotate around it. The shapes this produces are called **conformations**; at room temperature molecules switch between them constantly, and they do not count as different molecules. A **double bond** has, besides an ordinary bond, a second bond (a π bond) that needs both ends held in one plane; turning means breaking it, which costs a great deal of energy. So 2-butene with both CH₃ groups on the same side, **cis** (boiling point 3.7 °C), and on opposite sides, **trans** (0.9 °C), cannot turn into each other: they are two substances. This is **cis–trans isomerism**. The upper picture is a side view along the middle bond (the rotating end is drawn larger as it swings towards you); the lower graph is the energy for each rotation angle θ. θ = 0° means the two CH₃ groups are on the same side. {#s5e .explain}
+Compare butane with 2-butene (CH₃–CH=CH–CH₃). If the bond between the two middle carbons is a **single bond**, the ends can rotate around it. The shapes this produces are called **conformations**; at room temperature molecules switch between them constantly, and they do not count as different molecules. A **double bond** has, besides an ordinary bond, a second bond (a π bond) that needs both ends held in one plane; turning means breaking it, which costs a great deal of energy. So 2-butene with both CH₃ groups on the same side, **cis** (boiling point 3.7 °C), and on opposite sides, **trans** (0.9 °C), cannot turn into each other: they are two substances. This is **cis–trans isomerism**. The upper picture shows the molecule from the side, with the middle bond lying across the page (the rotating end is drawn larger as it swings towards you); the lower graph is the energy for each rotation angle θ. θ = 0° means the two CH₃ groups are on the same side. {#s5e .explain}
 
 ::: html step4-2
 c5: "Side view of a molecule turning about its middle bond, with an energy curve"
 lgCH3: "carbon of an end CH₃"
 lgCurve: "energy curve (teaching fit)"
 lgTried: "angles tried"
+lgNow5: "current angle"
 lgRT: "thermal energy scale RT"
 b5s: "Single bond: butane"
 b5d: "Double bond: 2-butene"
