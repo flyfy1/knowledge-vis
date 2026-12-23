@@ -77,3 +77,7 @@
 
 Search Console, 2026-12-10 to 12-22: 83 impressions over the "formant" queries, average position 9.4.
 Title and description lead with formants; step 1 has a table of F1 and F2 for ten vowels and three speaker groups, generated from MEANS in sim-core.js, and one worked reading.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6)
+
+The script replaced the search title with the short heading after loading; it now keeps docTitle. No error in the text. All 30 table cells equal MEANS in sim-core.js; the 300 / 2250 Hz example and the lowest and highest vowels agree with the table.

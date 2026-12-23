@@ -256,7 +256,7 @@ function setLang(next) {
   lang = next === 'en' ? 'en' : 'zh';
   try { localStorage.setItem('knowledge-lang', lang); } catch (_) { /* ignore denied storage */ }
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
-  document.title = t('pageTitle');
+  document.title = t('docTitle');
   document.querySelectorAll('[data-i18n]').forEach(node => { node.textContent = t(node.dataset.i18n); });
   document.querySelectorAll('[data-i18n-html]').forEach(node => { node.innerHTML = t(node.dataset.i18nHtml); });
   document.querySelectorAll('[data-i18n-aria]').forEach(node => { node.setAttribute('aria-label', t(node.dataset.i18nAria)); });
