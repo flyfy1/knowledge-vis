@@ -5,13 +5,13 @@
       "developer": "Claude Code",
       "edition": "claude-atlas-knowledge-search-20261111",
       "kind": "revised",
-      "sourceRevision": "1ef6c3b980a6448434e5028248838f33efc7f1f9",
+      "sourceRevision": "d15b1720dcecfb0baeb100bbe93193bce157dc7d",
       "scope": {
         "zh": "并入供电与网卡两篇长文的 26 个章节概念与 38 条关系；并入 SIMD 与浮点一篇长文的 13 个章节概念与 21 条关系",
         "en": "adds 26 chapter concepts and 38 relations from the power and NIC essays; adds 13 chapter concepts and 21 relations from the SIMD and floating-point essay"
       },
       "originalAuthorship": "not asserted; prior contributions retained",
-      "previousSourceRevision": "3539c70a30ae329dc2b1af6855529299415cd133"
+      "previousSourceRevision": "1ef6c3b980a6448434e5028248838f33efc7f1f9"
     },
     "complex-numbers": {
       "developer": "Codex",
@@ -258,7 +258,7 @@
       "developer": "Claude Code",
       "edition": "claude-atlas-galaxy-knowledge-search-20261111",
       "kind": "revised",
-      "sourceRevision": "1ef6c3b980a6448434e5028248838f33efc7f1f9",
+      "sourceRevision": "d15b1720dcecfb0baeb100bbe93193bce157dc7d",
       "scope": {
         "zh": "分步载入：先显示各主题的星云，打开主题后再载入它的概念、页面与联系；位置改在构建时算好。保留 Codex 的三维星图、路径追踪、手势与列表",
         "en": "Loads in steps: the subject nebulae first, then a subject's concepts, pages and connections when it is opened; positions are computed at build time. Keeps Codex's 3D galaxy, path tracing, gestures and lists"
@@ -266,7 +266,7 @@
       "originalAuthorship": "existing atlas contributions retained; galaxy presentation developed with Codex",
       "path": "atlas/galaxy.html",
       "integrationRevision": "cb457b914170078cb61f96eb6377b35ab68fd0a1",
-      "previousSourceRevision": "3539c70a30ae329dc2b1af6855529299415cd133"
+      "previousSourceRevision": "1ef6c3b980a6448434e5028248838f33efc7f1f9"
     },
     "leetcode/42": {
       "developer": "Codex",
