@@ -6052,7 +6052,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 机制设计与拍卖 · 报价如何改变结果 / Mechanism Design & Auctions · How Bids Change Outcomes | `math/applied/mechanism-design/` |
 
-### 活化能 · 反应要翻过的那座山 / Activation Energy · The Hill a Reaction Has to Climb
+### 活化能是什么？定义、能量图与阿伦尼乌斯公式计算 / Activation Energy: Definition, Diagram and Arrhenius Equation
 
 `chemistry/reactions/activation-energy/` · lesson
 
@@ -6685,7 +6685,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 外部性与庇古税 / Externalities and Pigouvian taxes | `math/applied/externalities/#step3` |
 
-### 眼睛与眼镜 · 为什么近视要戴凹透镜 / The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens
+### 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight
 
 `physics/optics/eye-vision/` · lesson
 

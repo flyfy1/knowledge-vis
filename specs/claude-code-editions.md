@@ -481,3 +481,5 @@ Yangyu 2026-11-19：「请你做一个配置，让 Claude Code 开发的版本�
 | moon-phases | 整页换成 Claude 版；新增八种月相表、问答；同一面朝地球为原版主题，新图；锚点按原版主题，新增 #step6 升落、#step7 月相表、#step8 问答、#step9 小结 |
 | titration-curves | 整页换成 Claude 版；重新制作未知浓度练习；新增 pH 数据表、指示剂表、四种滴定对比、问答；锚点按原版主题，新增 #step6 浓度、#step7 四种类型、#step8 问答 |
 | molecular-shapes | 整页换成 Claude 版；新增构型与键角表、判断步骤与例题、问答；锚点 0–5 沿用，新增 #step6 构型表、#step7 判断方法、#step8 问答 |
+| eye-vision | 整页换成 Claude 版；新增近视、远视、老花对照表、度数算例与验光单、问答；瞳孔大小为原版主题，新图与新模型；锚点按原版主题：#step4 瞳孔、#step5 小结，老花移到 #step6，新增 #step7 度数、#step8 问答 |
+| activation-energy | 整页换成 Claude 版（能量图、碰撞能量、等待时间、升温、催化剂、逆反应）；新增定义、HI 分解的阿伦尼乌斯计算与数据表、问答；锚点按原版主题：#step2 升温、#step3 催化剂、#step4 正反两向、#step5 小结，等待时间移到 #step6，新增 #step7 计算、#step8 问答 |

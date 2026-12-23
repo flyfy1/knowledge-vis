@@ -1450,11 +1450,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "activation-energy",
-    title: { zh: "活化能 · 反应要翻过的那座山", en: "Activation Energy · The Hill a Reaction Has to Climb" },
-    desc: { zh: "反应物要先爬上一座能量山才能变成生成物：山多高、有多少分子爬得上去，决定了反应有多快。", en: "Reactants must climb an energy hill before they become products: how high the hill is, and how many molecules can climb it, decides how fast the reaction goes." },
-    tags: [{ zh: "化学", en: "Chemistry" }],
-    category: "chemistry", subtopic: "reactions", stage: "senior", status: "live", path: "chemistry/reactions/activation-energy/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/activation-energy/" }
+    title: { zh: "活化能是什么？定义、能量图与阿伦尼乌斯公式计算", en: "Activation Energy: Definition, Diagram and Arrhenius Equation" },
+    desc: { zh: "活化能是反应物变成生成物必须越过的能量门槛 Eₐ。用能量图看懂 Eₐ 和 ΔH，用阿伦尼乌斯公式由两个温度的速率常数算出活化能，并讲清升温和催化剂的作用。", en: "Activation energy is the minimum energy a collision needs to turn reactants into products. See it on an energy diagram, calculate it with the Arrhenius equation, and see what heat and catalysts do." },
+    tags: [{ zh: "活化能", en: "Activation Energy" }, { zh: "阿伦尼乌斯公式", en: "Arrhenius Equation" }, { zh: "催化剂", en: "Catalysts" }],
+    category: "chemistry", subtopic: "reactions", stage: "senior", status: "live", path: "chemistry/reactions/activation-energy/", created: "2026-10-30"
   },
   {
     slug: "blood-circulation",
@@ -2058,11 +2057,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "eye-vision",
-    title: { zh: "眼睛与眼镜 · 为什么近视要戴凹透镜", en: "The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens" },
-    desc: { zh: "眼睛是一台自带变焦的照相机：晶状体把光聚在视网膜上；聚到视网膜前面就是近视，凹透镜把焦点推回去。", en: "The eye is a camera with a built-in zoom: the lens focuses light on the retina; when focus lands in front of it you are short-sighted and a concave lens pushes it back." },
-    tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
-    category: "physics", subtopic: "optics", stage: "junior", status: "live", path: "physics/optics/eye-vision/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/eye-vision/" }
+    title: { zh: "近视为什么戴凹透镜？近视、远视、老花的原理与度数", en: "Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight" },
+    desc: { zh: "近视是光聚在视网膜前面，用凹透镜；远视和老花是聚在后面，用凸透镜。一张表分清三者，附远点与度数的换算例题、验光单怎么看，以及可以拖动的眼球图。", en: "Short sight focuses light in front of the retina and needs a concave lens; long sight and presbyopia need a convex one. A comparison table, dioptre examples and an eye you can adjust." },
+    tags: [{ zh: "近视", en: "Myopia" }, { zh: "眼镜度数", en: "Glasses Prescription" }, { zh: "眼睛", en: "Eye" }],
+    category: "physics", subtopic: "optics", stage: "junior", status: "live", path: "physics/optics/eye-vision/", created: "2026-10-30"
   },
   {
     slug: "gravitational-lensing",

@@ -5393,29 +5393,47 @@
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
     },
-    "cc-eye-vision": {
+    "eye-vision": {
       "developer": "Claude Code",
-      "edition": "claude-code-eye-vision-20261109",
+      "edition": "claude-code-eye-vision-20261224",
       "kind": "original",
-      "sourceRevision": "7f53d5df62a77294f7a54de82dc5bb3e76a11cbb",
+      "sourceRevision": "929988bd900d699f5d20957941312d769036fdd8",
       "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《眼睛与眼镜 · 为什么近视要戴凹透镜》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens"
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；近视、远视、老花对照表、瞳孔大小（原版主题，新图与新模型）、度数算例与验光单、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the comparison of myopia, hyperopia and presbyopia, pupil size (a subject of the earlier lesson, with a new figure and model), the prescription examples and the questions are new, by claude-opus-5-6"
       },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/eye-vision/index.html"
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (7f53d5df62a77294f7a54de82dc5bb3e76a11cbb, variants/claude-code/eye-vision/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a comparison of myopia, hyperopia and presbyopia, rebuilt the pupil figure of the earlier lesson, and added prescription examples and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
+      "path": "physics/optics/eye-vision/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
     },
-    "cc-activation-energy": {
+    "activation-energy": {
       "developer": "Claude Code",
-      "edition": "claude-code-activation-energy-20261109",
+      "edition": "claude-code-activation-energy-20261224",
       "kind": "original",
-      "sourceRevision": "a5630b65c4c99e4db34ef987d417f63cd1912570",
+      "sourceRevision": "6f713e1cb41f1c4bf56ef1c84f8a3e8b93f18821",
       "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《活化能 · 反应要翻过的那座山》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Activation Energy · The Hill a Reaction Has to Climb"
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；定义、用阿伦尼乌斯公式计算 HI 分解的活化能（含数据表）、各节直接答案、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the definition, the Arrhenius calculation for hydrogen iodide with its data table, the direct answers and the questions are new, by claude-opus-5-6"
       },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/activation-energy/index.html"
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (a5630b65c4c99e4db34ef987d417f63cd1912570, variants/claude-code/activation-energy/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a definition, an Arrhenius calculation from measured data, direct answers and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
+      "path": "chemistry/reactions/activation-energy/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "genetics-probability": {
+      "developer": "Claude Code",
+      "edition": "claude-code-genetics-probability-20261224",
+      "kind": "original",
+      "sourceRevision": "e4cb07a367cd99edcec5137e85b61e200571fc54",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版（原版由 Codex 编写），由 claude-opus-5-6 合并修订；配子写法、小样本、术语表、比例表、例题、问答和测验由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address (by Codex), merged and revised by claude-opus-5-6; the gamete rule, the small batches, the terms, the table of ratios, the worked examples, the questions and the quiz are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (185f4c6a5, now retired); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6)",
+      "path": "probability/basics/genetics-probability/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
     }
   },
   "exceptions": {

@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2684 linked page pairs · 1707 covered by an atlas edge · 14 with no concept on one side · **963 to do**.
+2688 linked page pairs · 1711 covered by an atlas edge · 14 with no concept on one side · **963 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -61,7 +61,7 @@ anchor; a link to the page top has no anchor).
 
 - `why-the-sky-is-blue#ch6` → `how-perspective-works#ch8`: sky-gradient-horizon-white → ?
 
-## 天为什么是蓝的 / Why Is the Sky Blue? → 眼睛与眼镜 · 为什么近视要戴凹透镜 / The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens
+## 天为什么是蓝的 / Why Is the Sky Blue? → 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight
 
 - `why-the-sky-is-blue#ch10` → `eye-vision`
 
@@ -645,7 +645,7 @@ anchor; a link to the page top has no anchor).
 
 - `acid-base-equilibrium#step4` → `reaction-rates#step0`: ? → collision-theory
 
-## 酸碱平衡 · 分子在两边来回走 / Acid–Base Equilibrium · Molecules Move Both Ways → 活化能 · 反应要翻过的那座山 / Activation Energy · The Hill a Reaction Has to Climb
+## 酸碱平衡 · 分子在两边来回走 / Acid–Base Equilibrium · Molecules Move Both Ways → 活化能是什么？定义、能量图与阿伦尼乌斯公式计算 / Activation Energy: Definition, Diagram and Arrhenius Equation
 
 - `acid-base-equilibrium#step4` → `activation-energy#step3`
 
@@ -805,7 +805,7 @@ anchor; a link to the page top has no anchor).
 
 - `electrochemistry#step5` → `chemical-equilibrium#step0`
 
-## 电化学 · 电子沿导线跑，还是被电推着跑 / Electrochemistry · Electrons Running Down the Wire, or Pushed Along → 活化能 · 反应要翻过的那座山 / Activation Energy · The Hill a Reaction Has to Climb
+## 电化学 · 电子沿导线跑，还是被电推着跑 / Electrochemistry · Electrons Running Down the Wire, or Pushed Along → 活化能是什么？定义、能量图与阿伦尼乌斯公式计算 / Activation Energy: Definition, Diagram and Arrhenius Equation
 
 - `electrochemistry#step5` → `activation-energy#step4`
 
@@ -817,7 +817,7 @@ anchor; a link to the page top has no anchor).
 
 - `enzymes#step5` → `acid-base-equilibrium#step0`
 
-## 化学方程式配平：方法、步骤与例题 / How to Balance Chemical Equations: Steps and Examples → 活化能 · 反应要翻过的那座山 / Activation Energy · The Hill a Reaction Has to Climb
+## 化学方程式配平：方法、步骤与例题 / How to Balance Chemical Equations: Steps and Examples → 活化能是什么？定义、能量图与阿伦尼乌斯公式计算 / Activation Energy: Definition, Diagram and Arrhenius Equation
 
 - `equation-balancing#step7` → `activation-energy`
 
@@ -1593,7 +1593,7 @@ anchor; a link to the page top has no anchor).
 
 - `why-notes-sound-good-together#ch10` → `resonance`
 
-## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 眼睛与眼镜 · 为什么近视要戴凹透镜 / The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens
+## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight
 
 - `how-perspective-works#ch1` → `eye-vision#step2`: picture-plane-projection → eye-vision
 
@@ -1746,7 +1746,7 @@ anchor; a link to the page top has no anchor).
 - `why-children-draw-that-way#ch4` → `how-children-learn-to-talk#ch3`: dual-representation-symbols → vocabulary-explosion-model
 - `why-children-draw-that-way#ch10` → `how-children-learn-to-talk#ch5`: ? → language-input-quantity-quality
 
-## 孩子的画为什么是那个样子？ / Why Do Children Draw That Way? → 眼睛与眼镜 · 为什么近视要戴凹透镜 / The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens
+## 孩子的画为什么是那个样子？ / Why Do Children Draw That Way? → 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight
 
 - `why-children-draw-that-way#ch3` → `eye-vision#step2`: intellectual-visual-realism → eye-vision
 
@@ -2875,7 +2875,7 @@ anchor; a link to the page top has no anchor).
 
 - `why-browning-tastes-good#ch2` → `thermodynamics#step1`: ? → first-law-thermodynamics
 
-## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → 活化能 · 反应要翻过的那座山 / Activation Energy · The Hill a Reaction Has to Climb
+## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → 活化能是什么？定义、能量图与阿伦尼乌斯公式计算 / Activation Energy: Definition, Diagram and Arrhenius Equation
 
 - `why-browning-tastes-good#ch4` → `activation-energy#step2`: ? → activation-energy
 
@@ -2929,7 +2929,7 @@ anchor; a link to the page top has no anchor).
 
 - `why-cooking-times-vary#ch3` → `why-fermented-tofu-tastes-good#ch6`: protein-set-temperatures → century-egg-alkali
 
-## 一块肉要煮多久 / How Long Food Takes to Cook → 活化能 · 反应要翻过的那座山 / Activation Energy · The Hill a Reaction Has to Climb
+## 一块肉要煮多久 / How Long Food Takes to Cook → 活化能是什么？定义、能量图与阿伦尼乌斯公式计算 / Activation Energy: Definition, Diagram and Arrhenius Equation
 
 - `why-cooking-times-vary#ch4` → `activation-energy#step2`: collagen-gelatin-time → activation-energy
 - `why-cooking-times-vary#ch9` → `activation-energy#step2`: time-temperature-pasteurisation → activation-energy
@@ -3638,7 +3638,7 @@ anchor; a link to the page top has no anchor).
 - `why-fusion-is-hard#ch8` → `carnot-cycle`: fusion-gain-definitions → ?
 - `why-fusion-is-hard#ch11` → `carnot-cycle`: fusion-thirty-years → ?
 
-## 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away” → 活化能 · 反应要翻过的那座山 / Activation Energy · The Hill a Reaction Has to Climb
+## 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away” → 活化能是什么？定义、能量图与阿伦尼乌斯公式计算 / Activation Energy: Definition, Diagram and Arrhenius Equation
 
 - `why-fusion-is-hard#ch11` → `activation-energy`: fusion-thirty-years → ?
 
@@ -3744,7 +3744,7 @@ anchor; a link to the page top has no anchor).
 
 - `how-habits-form#ch8` → `why-children-melt-down#ch7`: ? → emotion-coaching-evidence
 
-## 大脑是怎么分工的 / Parts of the Brain and What They Do → 眼睛与眼镜 · 为什么近视要戴凹透镜 / The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens
+## 大脑是怎么分工的 / Parts of the Brain and What They Do → 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight
 
 - `how-the-brain-divides-its-work#ch1` → `eye-vision#step2`: brain-regions-overview → eye-vision
 
