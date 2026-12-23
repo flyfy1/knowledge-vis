@@ -3,7 +3,7 @@ lang: en
 ---
 
 ::: strings
-docTitle: 2D Linear Maps · One Interaction at a Time
+docTitle: "Linear Transformations in 2D: Matrices and Worked Examples"
 back: ← Knowledge Index
 pageTitle: 2D Linear Maps · How Basis Vectors Carry a Plane
 tagline: Treat every point as a combination of two basis vectors. Drag the matrix and watch the grid stretch, shear, or flip; the determinant reports the area change and shows when a whole plane collapses to a line.
@@ -11,13 +11,41 @@ provenance: A self-contained lesson on 2D real matrices, basis vectors, determin
 foot: knowledge.integ.life · 2D Linear Maps 二维线性变换
 :::
 
-## Four numbers move the whole plane {#step0 h2=s0t}
+## What is a linear transformation? {#step0 h2=s0t}
 
 ::: strings
 nav0: 0 Warp the Grid
 :::
 
 Step 0 · Hook {#s0k .step-kicker i18n=text}
+
+A **linear transformation**, or **linear map**, is a rule T that moves vectors and keeps two things intact: T(u + v) = T(u) + T(v), and T(cu) = cT(u) for any number c. In the plane, every such rule is multiplication by a 2 × 2 matrix. Its first column is where (1, 0) lands and its second column is where (0, 1) lands. {#s0a .explain}
+
+::: html step0-3
+mtH1: "Map"
+mtH2: "Matrix, row by row"
+mtH3: "Determinant"
+mt1: "Identity (nothing moves)"
+mt1a: "[[1, 0], [0, 1]]"
+mt1b: "1"
+mt2: "Scaling by k"
+mt2a: "[[k, 0], [0, k]]"
+mt2b: "k²"
+mt3: "Rotation by θ, counterclockwise"
+mt3a: "[[cos θ, −sin θ], [sin θ, cos θ]]"
+mt3b: "1"
+mt4: "Reflection in the x-axis"
+mt4a: "[[1, 0], [0, −1]]"
+mt4b: "−1"
+mt5: "Horizontal shear by k"
+mt5a: "[[1, k], [0, 1]]"
+mt5b: "1"
+mt6: "Projection onto the x-axis"
+mt6a: "[[1, 0], [0, 0]]"
+mt6b: "0"
+:::
+
+Four numbers move the whole plane {#s0h .sub tag=h3 i18n=text}
 
 A matrix **A** does not need a rule for every point: once we know where the basis vectors **e₁=(1,0)** and **e₂=(0,1)** go, every grid point is determined. Drag the four entries and watch the grid, the two basis arrows, and the unit square move together. {#s0e .explain}
 
@@ -43,7 +71,7 @@ nav1: 1 Keep the Basis Ledger
 
 Step 1 · The Ledger {#s1k .step-kicker i18n=text}
 
-Choose p=(x,y). The blue point walks x copies of e₁, then y copies of e₂; the orange point is A applied to it. The coefficients x and y do not get recomputed: the same ledger with two new basis vectors gives a new position. {#s1e .explain}
+Choose p=(x,y). The green point walks x copies of e₁, then y copies of e₂; the orange point is A applied to it. The coefficients x and y do not get recomputed: the same ledger with two new basis vectors gives a new position. {#s1e .explain}
 
 ::: html step1-1
 basisAria: An input point decomposed in basis vectors and its transformed point
@@ -81,7 +109,7 @@ nav3: 3 Invertible or Collapsed
 
 Step 3 · Invertibility {#s3k .step-kicker i18n=text}
 
-When det=0, the two output basis vectors are collinear and the unit square has area 0. Many different inputs land on one output, so the input cannot be recovered uniquely. An inverse matrix exists only when det≠0. {#s3e .explain}
+When det=0, the two output basis vectors lie on one line and the unit square has area 0. (If all four entries are 0, everything lands on the origin.) Many different inputs land on one output, so the input cannot be recovered uniquely. An inverse matrix exists only when det≠0. {#s3e .explain}
 
 ::: html step3-1
 inverseAria: A grid for invertible and singular matrices
@@ -103,13 +131,13 @@ nav4: 4 Composition & Quiz
 
 Step 4 · Composition & Quiz {#s4k .step-kicker i18n=text}
 
-For two matrices, the rightmost map acts first: **BAp** means A then B. In general AB≠BA; the same point lands somewhere else. {#s4e .explain}
+For two matrices, the rightmost map acts first: **BAp** means A then B. In general AB≠BA; the same point lands somewhere else. Here A is your matrix from step 0, B is fixed at [[0.80, −0.30], [0.45, 1.10]], and p = (1.25, 0.80). {#s4e .explain}
 
 ::: html step4-1
 composeAria: Compare A then B with the reverse order
 orderAB: A → B
 orderBA: B → A
-quizH: Quick check: which readout is det(A)?
+quizH: "Quick check: what is det A for A = [[1.20, 0.35], [−0.20, 0.80]]?"
 quizA: 1.03
 quizB: 0.83
 quizC: −1.00
@@ -118,10 +146,82 @@ final1: Once we know where the two basis vectors go, the action of a linear map 
 final2H: The determinant is the ledger
 final2: It records area scale and orientation; when it is zero, the ledger reports lost information.
 final3H: Next: eigen-directions
-final3: Some vectors change only length under A and stay on their line — those are [[eigenvectors#step1|eigenvectors]].
+final3: Many matrices leave some directions on their own line, so vectors there are only stretched, shrunk or reversed. Those are [[eigenvectors#step1|eigenvectors]]. The example matrix on this page has none; the Flip preset has two such directions.
 :::
 
 From a grid to a line, linear algebra keeps doing one thing: choose a basis, track where it goes, and let algebra keep the geometric ledger. {#finale .finale}
+
+## How do you work with a linear transformation? {#step5 h2=s5t}
+
+::: strings
+nav5: 5 Worked examples
+:::
+
+Step 5 · Worked examples {#s5k .step-kicker i18n=text}
+
+Example 1: apply A = [[1.2, 0.35], [−0.2, 0.8]] to p = (1.5, 0.8) {#s5h1 .sub tag=h3 i18n=text}
+
+::: html step5-1
+ex1: "First coordinate: 1.2 × 1.5 + 0.35 × 0.8 = 1.80 + 0.28 = 2.08"
+ex2: "Second coordinate: −0.2 × 1.5 + 0.8 × 0.8 = −0.30 + 0.64 = 0.34"
+ex3: "So Ap = (2.08, 0.34), the readout step 1 opens with"
+:::
+
+Example 2: undo the same map {#s5h2 .sub tag=h3 i18n=text}
+
+::: html step5-2
+ex4: "det A = 1.2 × 0.8 − 0.35 × (−0.2) = 0.96 + 0.07 = 1.03"
+ex5: "A⁻¹ = (1/1.03) × [[0.8, −0.35], [0.2, 1.2]] ≈ [[0.78, −0.34], [0.19, 1.17]]"
+ex6: "Check: A⁻¹ takes (2.08, 0.34) back to (1.5, 0.8)"
+:::
+
+Example 3: find the matrix of a 90° counterclockwise turn {#s5h3 .sub tag=h3 i18n=text}
+
+::: html step5-3
+ex7: "(1, 0) turns to (0, 1): that is the first column"
+ex8: "(0, 1) turns to (−1, 0): that is the second column"
+ex9: "The matrix is [[0, −1], [1, 0]]. It sends (2, 1) to (−1, 2)"
+:::
+
+Example 4: swap the order, with B = [[0.8, −0.3], [0.45, 1.1]] and p = (1.25, 0.8) {#s5h4 .sub tag=h3 i18n=text}
+
+::: html step5-4
+ex10: "A then B: Ap = (1.78, 0.39), then B(Ap) ≈ (1.31, 1.23)"
+ex11: "B then A: Bp = (0.76, 1.4425), then A(Bp) ≈ (1.42, 1.00)"
+ex12: "The two end points are about 0.25 apart, so BA and AB are different maps"
+:::
+
+## Questions people ask about linear transformations {#step6 h2=s6t}
+
+::: strings
+nav6: 6 Q&A
+:::
+
+Step 6 · Questions and common mistakes {#s6k .step-kicker i18n=text}
+
+Is a linear map the same as a linear transformation? {#q1 .sub tag=h3 i18n=text}
+
+Usually yes. Some books keep “transformation” for a map from a space to itself, such as the plane to the plane, and use “map” for the general case. {#a1 .explain}
+
+How do I check whether a rule is linear? {#q2 .sub tag=h3 i18n=text}
+
+Test both conditions: T(u + v) = T(u) + T(v) and T(cu) = cT(u). A quick first test is the origin. If T(0) is not 0, the rule is not linear. Passing that test alone proves nothing: (x, y) → (x², y) keeps the origin but is not linear. {#a2 .explain}
+
+Is moving everything 2 to the right linear? {#q3 .sub tag=h3 i18n=text}
+
+No. It sends (0, 0) to (2, 0). A shift like this, alone or after a linear map, is called **affine**. Computer graphics handles it with a 3 × 3 matrix and an extra coordinate equal to 1. {#a3 .explain}
+
+Is y = mx + b linear in this sense? {#q4 .sub tag=h3 i18n=text}
+
+Only when b = 0. Its graph is a straight line for any b, but adding b breaks T(cu) = cT(u). {#a4 .explain}
+
+What gets lost when the determinant is 0? {#q5 .sub tag=h3 i18n=text}
+
+Different points land together. The step 2 preset [[1, 1], [2, 2]] sends (1, 0) and (0, 1) both to (1, 2), and squeezes the plane onto the line y = 2x. From the result alone you cannot tell which point you started from. {#a5 .explain}
+
+Can every matrix be broken into simpler moves? {#q6 .sub tag=h3 i18n=text}
+
+Yes: a rotation, a stretch along two perpendicular axes, and another rotation, where a reflection may take the place of a rotation. [[how-much-is-in-a-table#ch1|How Much Is Really in a Big Table, chapter 1]] explains this. For adding and scaling arrows, see [[vectors#step2|vectors, step 2]]. {#a6 .explain}
 
 ::: strings
 inv: invertible

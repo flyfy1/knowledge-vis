@@ -1248,7 +1248,7 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "linear-transform",
     title: { zh: "二维线性变换 · 矩阵如何挪动平面", en: "2D Linear Transformations · How Matrices Move the Plane" },
-    desc: { zh: "拖动矩阵四个参数，观察网格、基向量、行列式面积和特征方向如何一起变化。", en: "Tune four matrix entries and watch the grid, basis vectors, determinant area and eigen-directions move together." },
+    desc: { zh: "线性变换保持向量的加法和数乘，在平面上等于乘一个 2 × 2 矩阵。拖动矩阵看网格变形，并用算例学会求像、行列式、逆矩阵和复合。", en: "A linear transformation keeps vector sums and multiples intact. Drag a 2 × 2 matrix, see the grid move, and work through determinants, inverses and order." },
     tags: [{ zh: "矩阵", en: "Matrices" }, { zh: "行列式", en: "Determinants" }, { zh: "基向量", en: "Basis Vectors" }],
     category: "math", subtopic: "linear-algebra", stage: "university", status: "live", path: "math/linear-algebra/linear-transform/", created: "2026-10-29",
     editions: { "claude-code": "variants/claude-code/linear-transform/" }
