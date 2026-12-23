@@ -78,3 +78,12 @@ Examples 1 and 2 recomputed and confirmed. Fixed: example 1 sent readers to step
 - Fixed: example 3 ends at 52% B, while Warm in step 3 ends near 47% (its factors are 1.6 and 1.2); the text now says the two are not the same calculation.
 - `tests/core.cjs` is new and derives example 3 from the barriers.
 - Checked: placing a bet alone reveals the single-particle strip.
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Search Console showed queries for "10 examples of chemical equilibrium"; the Q&A step now opens with a table of ten.
+drawParticles: the last row of dots now ends above the caption line (it was covered at 320 px).
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+The canvas took its height from the height attribute, which it had just overwritten with the pixel height, so on screens with a pixel ratio above 1 it grew on every redraw. The first height is now remembered.
