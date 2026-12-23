@@ -51,7 +51,8 @@ for (const r of range(0, 100, 0.5)) {
   const d = M.spPayoff(60, 90, r) - M.spPayoff(60, 60, r);
   ok((d < 0) === (r >= 60 && r < 90 && r !== 60) || (r === 60 && d === 0), 'quiz region');
 }
-ok(M.spPayoff(60, 90, 75) < 0 && M.spPayoff(60, 60, 75) === 0, 'quiz example');
+ok(M.spPayoff(60, 90, 75) < 0 && M.spPayoff(60, 60, 75) === 0, 'table row 75');
+for (let r = 0; r <= 100; r++) ok((M.spPayoff(40, 65, r) < M.spPayoff(40, 40, r)) === (r > 40 && r < 65), 'quiz region 40 to 65');
 
 // ---- step 3: revenue equivalence and spread ratio ----
 for (let n = 2; n <= 8; n++) {

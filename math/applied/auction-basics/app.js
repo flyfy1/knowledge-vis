@@ -98,6 +98,17 @@ function stopAnim(name) { if (anims[name]) { cancelAnimationFrame(anims[name].id
 function finishAll() { Object.keys(anims).forEach(k => { const a = anims[k]; cancelAnimationFrame(a.id); delete anims[k]; a.frame(1); if (a.done) a.done(); }); }
 
 /* ---------- step 0: first price, rival bid known ---------- */
+function draw0() {
+  const v = num('v0'), r = num('r0'), b = num('b0');
+  $('v0v').textContent = v; $('r0v').textContent = r; $('b0v').textContent = b;
+  const { ctx, W, H } = fitCanvas($('c0')), lo = -100, m = panel(ctx, W, { top: 26, bottom: H - 26, xMin: 0, xMax: 100, yMin: lo, yMax: 100, yTicks: [-100, -50, 0, 50, 100], title: t('c0') });
+  if (r < v) { ctx.save(); ctx.fillStyle = 'rgba(116,223,170,0.25)'; ctx.beginPath(); ctx.moveTo(m.x(r), m.y(0)); ctx.lineTo(m.x(r), m.y(v - r)); ctx.lineTo(m.x(v), m.y(0)); ctx.closePath(); ctx.fill(); ctx.restore(); }
+  vline(ctx, m, r, C.orange);
+  ctx.save(); clipTo(ctx, m); ctx.strokeStyle = C.cyan; ctx.lineWidth = 2.6; ctx.beginPath(); ctx.moveTo(m.x(0), m.y(0)); ctx.lineTo(m.x(r), m.y(0)); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(m.x(r), m.y(v - r)); ctx.lineTo(m.x(100), m.y(v - 100)); ctx.stroke(); ctx.restore();
+  const u = M.fpPayoff(v, b, r); dot(ctx, m.x(b), m.y(u), 6, C.text);
+  $('out0').textContent = t(b > r ? 's0win' : 's0lose', { b, r, u: fmt(u) }) + ' ' + (r < v ? t('s0best', { r, g: fmt(v - r) }) : t('s0none'));
+}
 
 /* ---------- step 1: first price, rival bid unknown ---------- */
 const s1 = { tried: new Map() };
@@ -180,7 +191,7 @@ function draw3() {
   if (!k) { $('out3').textContent = t('s3empty', { n, th, f: fmt(M.eqBidFactor(n), 3) }); return; }
   const F = M.meanSd(R.map(q => q.first)), S = M.meanSd(R.map(q => q.second));
   const last = t('s3last', { w: cur.winner + 1, hv: fmt(cur.high), p1: fmt(cur.first, 2), p2: fmt(cur.second) });
-  $('out3').textContent = last + ' ' + t('s3readout', { k, cap: CAP3, a1: fmt(F.m, 2), a2: fmt(S.m, 2), th, d1: fmt(F.sd, 1), d2: fmt(S.sd, 1), t1: fmt(M.sdFirst(n), 1), t2: fmt(M.sdSecond(n), 1) });
+  $('out3').textContent = last + ' ' + t('s3readout', { k, cap: CAP3, a1: fmt(F.m, 2), a2: fmt(S.m, 2), th, d1: k > 1 ? fmt(F.sd, 1) : '—', d2: k > 1 ? fmt(S.sd, 1) : '—', t1: fmt(M.sdFirst(n), 1), t2: fmt(M.sdSecond(n), 1) });
 }
 
 /* ---------- step 4: rising and falling clocks ---------- */
@@ -265,9 +276,10 @@ function draw5() {
 }
 
 function refresh() { const fb = $('quizFeedback'); if (fb.dataset.state) fb.textContent = t(fb.dataset.state);
-  draw1(); draw2(); draw3(); draw4(); draw5(); }
+  draw0(); draw1(); draw2(); draw3(); draw4(); draw5(); }
 
 function setup() {
+  ['v0', 'r0', 'b0'].forEach(id => $(id).addEventListener('input', draw0));
   $('v1').addEventListener('input', () => { s1.tried.clear(); draw1(); });
   $('b1').addEventListener('input', draw1);
   $('clear1').addEventListener('click', () => { s1.tried.clear(); draw1(); });
@@ -292,7 +304,7 @@ function setup() {
   $('new4').addEventListener('click', () => { s4.set = (s4.set + 1) % 50; resetClock(); });
   $('play4').addEventListener('click', () => {
     const vals = M.clockValues(s4.set), eng = s4.mode === 'eng';
-    const from = eng ? 0 : 100, to = eng ? M.english(vals, 0).price : M.dutch(vals, 100).price;
+    const from = eng ? 0 : 100, to = eng ? M.english(vals, 0).price : Math.floor(M.dutch(vals, 100).price * 10) / 10; // the clock shows one decimal: stop at or just below the shout
     animate('s4', Math.abs(to - from) * 45, p => { $('p4').value = (from + (to - from) * p).toFixed(1); draw4(); });
   });
 
