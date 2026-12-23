@@ -101,7 +101,7 @@ DRAW[2]=function(x,w,h){const narrow=w<520,p1=narrow?{x:40,y:14,w:w-56,h:h*0.5-3
   x.strokeStyle=C.line;x.strokeRect(p2.x,p2.y,p2.w,p2.h);txt(x,'I',p2.x+4,p2.y+13,C.muted,12);txt(x,t('lIshort'),p2.x+p2.w-4,p2.y+p2.h+14,C.muted,12,'right');
   const above=MODEL.energy(S.f2)>phi;x.strokeStyle=above?C.acc3:C.muted;x.lineWidth=2.5;x.beginPath();x.moveTo(p2.x,p2.y+p2.h);x.lineTo(p2.x+p2.w,above?p2.y+8:p2.y+p2.h);x.stroke()};
 function r2(){const k=S.metal,phi=mt().phi,P=S.pts[k],f=fit2(k),others=Object.keys(S.pts).filter(j=>j!==k&&fit2(j)).map(j=>t('r2o',{metal:t(MODEL.METALS[j].name),h:fx(fit2(j).slope*10,2)}));ro('s2-ro',t(f?'r2':'needMore',{metal:t(mt().name),n:P.length,na:P.filter(q=>q.on).length,h:f?fx(f.slope*10,2):'—',phif:f?fx(-f.icpt,2):'—',phi:fx(phi,2)})+(others.length?' '+t('r2all')+others.join(t('sep'))+t('stop'):''))}
-function setMetal(k){S.metal=k;document.querySelectorAll('[data-metal]').forEach(b=>b.classList.toggle('active',b.dataset.metal===k));redrawAll();r1();r2();r3()}
+function setMetal(k){S.metal=k;document.querySelectorAll('[data-metal]').forEach(b=>b.classList.toggle('active',b.dataset.metal===k));redrawAll();r1();r2();r3();rq3()}
 DRAW[3]=function(x,w,h){const phi=mt().phi,ke=MODEL.ke(S.f3,phi),vs=ke,p={x:40,y:14,w:w-56,h:h-44},X=v=>p.x+p.w*(v+1)/5.5,Y=i=>p.y+p.h*(1-i/1.2);for(let v=-1;v<=4;v++)txt(x,fx(v,0),X(v),p.y+p.h+14,C.muted,11,'center');x.strokeStyle=C.line;x.strokeRect(p.x,p.y,p.w,p.h);txt(x,'I',p.x+4,p.y+13,C.muted,12);txt(x,t('axV'),p.x+p.w,p.y+p.h+30,C.muted,12,'right');line(x,X(0),p.y,X(0),p.y+p.h,'rgba(255,255,255,.15)',1);
   const cv=(i0,col,dash)=>{x.setLineDash(dash?[5,4]:[]);x.strokeStyle=col;x.lineWidth=2.5;x.beginPath();for(let k=0;k<=100;k++){const v=-1+5.5*k/100,i=MODEL.stopI(i0,v,vs);k?x.lineTo(X(v),Y(i)):x.moveTo(X(v),Y(i))}x.stroke();x.setLineDash([])};
   if(S.q3!==undefined)cv(0.5,'rgba(160,170,185,.6)',true);cv(1,C.acc2,false);if(vs>0){line(x,X(vs),p.y,X(vs),p.y+p.h,C.good,1);txt(x,'Vₛ',X(vs)+(vs>4?-6:6),p.y+16,C.good,12,vs>4?'right':'left')}dot(x,X(S.v3),Y(MODEL.stopI(1,S.v3,vs)),6,C.acc)};
@@ -124,12 +124,12 @@ function init(){
   slider('s1-f',v=>fx(v,1),v=>{S.f1=v;redraw(1);r1()});slider('s1-i',v=>fx(v,0),v=>{S.i1=v;redraw(1);r1()});
   slider('s1p-l',v=>v+' nm',v=>{S.lam=v;redraw('1p');r1p()});slider('s1p-p',v=>fx(v,1)+' mW',v=>{S.pw=v;redraw('1p');r1p()});
   slider('s2-f',v=>fx(v,1),v=>{S.f2=v;redraw(2);r2()});btn('s2-add',()=>{add2(S.metal,S.f2);redraw(2);r2()});btn('s2-clear',()=>{clear2();redraw(2);r2()});btn('s2-all',()=>{clear2();for(const f of [6.5,9,12,15]){add2('cs',f);add2('na',f)}for(const f of [11,12,13.5,15])add2('zn',f);redraw(2);r2()});
-  slider('s3-v',v=>fx(v,1),v=>{S.v3=v;redraw(3);redraw('3r');r3()});slider('s3-f',v=>fx(v,1),v=>{S.f3=v;redraw(3);redraw('3r');r3()});
+  slider('s3-v',v=>fx(v,1),v=>{S.v3=v;redraw(3);redraw('3r');r3()});slider('s3-f',v=>fx(v,1),v=>{S.f3=v;redraw(3);redraw('3r');r3();rq3()});
   slider('s4-i',v=>v===0?'1':sci(Math.pow(10,v)),v=>{S.i4=v;redraw(4);r4()});btn('s4-new',()=>{S.seed=(S.seed*48271)%2147483647;redraw(4);r4()});
   document.querySelectorAll('[data-q3]').forEach(b=>btn(b.id,()=>{S.q3=+b.dataset.q3;rq3();redrawAll()}));
   [['cs','s1-cs'],['na','s1-na'],['zn','s1-zn'],['cs','s2-cs'],['na','s2-na'],['zn','s2-zn'],['cs','s3-cs'],['na','s3-na'],['zn','s3-zn']].forEach(([k,id])=>{$(id).dataset.metal=k;btn(id,()=>setMetal(k))});
   setMetal('na')}
-function rq3(){const e=$('q3-ro');if(S.q3===undefined){e.textContent='';return}const ok=S.q3===1;e.className='readout'+(ok?' ok':'');e.textContent=ok?t('qRight')+' '+t('q3why'):t('q3no')}
+function rq3(){const e=$('q3-ro');if(S.q3===undefined){e.textContent='';return}const ok=S.q3===1;e.className='readout'+(ok?' ok':'');const on=MODEL.ke(S.f3,mt().phi)>0;e.textContent=ok?t('qRight')+' '+t('q3why')+t(on?'q3curve':'q3raise'):t(on?'q3no':'q3none')}
 function render(){redrawAll();rq3();r0();r1();r1p();r2();r3();r4()}
 
 QUIZ.ans=1;QUIZ.step=1;

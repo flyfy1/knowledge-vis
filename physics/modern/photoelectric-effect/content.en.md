@@ -164,7 +164,10 @@ q3o2: It doubles
 
 ::: strings
 q3no: "Not quite. Look at the two curves above: do they reach zero at different voltages?"
-q3why: "Half as many electrons come out each second, so the current halves. The fastest ones still have the energy hf − φ, so the same voltage stops them. The dashed curve that has now appeared above reaches zero at the same Vₛ."
+q3why: "Half as many electrons come out each second, so the current halves. The fastest ones still have the energy hf − φ, so the same voltage stops them."
+q3curve: " The dashed curve that has now appeared above reaches zero at the same Vₛ."
+q3raise: " Raise f above the threshold in the figure and a dashed curve shows it: it reaches zero at the same Vₛ."
+q3none: "Not quite. With this metal and frequency no electrons come out. Raise f above the threshold in the figure, then compare the two curves."
 :::
 
 How is h really measured? {#s3hh .sub tag=h3 i18n=text}
