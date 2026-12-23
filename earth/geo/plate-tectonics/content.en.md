@@ -7,7 +7,7 @@ back: ← Knowledge index
 docTitle: "Plate Tectonics: Boundary Types, Causes and Evidence"
 title: Plate Tectonics · Earth in Slow Motion
 tagline: Earth’s outer shell is split into plates that move a few centimetres a year. Most earthquakes, volcanoes and mountain ranges form where those plates meet.
-foot: Plate tectonics · One map, four interactions. All numbers are teaching models.
+foot: Plate tectonics · The pictures are schematic, and the earthquakes in the figures are simulated.
 :::
 
 ## What is plate tectonics? {#step0 h2=s0t}
@@ -22,10 +22,17 @@ Step 0 · What it is {#s0k .step-kicker i18n=text}
 
 A plate is a piece of the **lithosphere**, which is the crust together with the stiff top of the mantle, typically about 100 km thick. It rests on the **asthenosphere**, mantle rock that is still solid but hot enough to flow very slowly. There are seven very large plates (Pacific, North American, South American, Eurasian, African, Antarctic and Indo-Australian) and a number of smaller ones, such as the Nazca, Arabian and Philippine Sea plates. {#s0b .explain}
 
-Plates travel only a few centimetres a year, about as fast as fingernails grow, yet over millions of years that opens oceans and raises mountains. Drag time to see one boundary accumulate consequences. {#s0e .explain}
+Plates travel only a few centimetres a year, about as fast as fingernails grow, yet over millions of years that opens oceans and raises mountains. Drag time forward and watch an ocean open between two continents at a steady 4 cm a year. {#s0e .explain}
 
 ::: html step0-1
 time: Geologic time
+mapAria: Two continents seen from above, moving apart; new oceanic crust forms at the ridge between them
+ago: "{n} million years ago"
+ago100: 100 million years ago
+today: Today
+mapRo: "{t}: at a steady 4 cm a year, {d} km of new sea floor lies between the continents."
+mapRo0: "{t}: the two continents still touch. They are about to move apart by 4 cm a year."
+cmyr: cm/yr
 start: Start exploring ↓
 :::
 
@@ -37,12 +44,28 @@ nav1: 1 Three boundaries
 
 Step 1 · Three boundaries {#s1k .step-kicker i18n=text}
 
-They differ in how the two plates move relative to each other: apart (**divergent**), together (**convergent**) or sideways (**transform**). Choose a type in the diagram; the arrows show the relative motion and the line below names the common result. {#s1e .explain}
+They differ in how the two plates move relative to each other: apart (**divergent**), together (**convergent**) or sideways (**transform**). Choose a type, or turn the motion with the slider. The left plate is held still; the blue arrow is the motion of the right one. It is made up of a part straight across the boundary (pink) and a part along it (green). Real boundaries are often oblique, with some of both. {#s1e .explain}
 
 ::: html step1-1
 divergent: Divergent
 convergent: Convergent
 transform: Transform
+dirLbl: Direction the right plate moves (0° = straight away, 180° = straight in)
+bdAria: Boundary seen from above, with the motion of the right plate split into a part across and a part along the boundary, and a slice through the same boundary below
+bdTry: "Try it: start at 0° and drag to 90°. The pink part shrinks, the green part grows, and past 70° the figure calls the boundary transform. That limit, less than 20° from the boundary line, is a rule for this figure; nature draws no such line."
+:::
+
+::: strings
+mapV: seen from above
+still: held still
+cutV: the same boundary cut open
+volc: volcano
+trench: trench
+faultV: vertical fault
+obl: ", oblique"
+bdRoA: "Apart {o} cm/yr, sideways {s} cm/yr, {off}° from the boundary line: {type}{obl}."
+bdRoT: "Together {o} cm/yr, sideways {s} cm/yr, {off}° from the boundary line: {type}{obl}."
+bdRo0: "Only sideways, {s} cm/yr, along the boundary line: {type}."
 :::
 
 ::: html step1-2
@@ -68,13 +91,31 @@ b5b: The San Andreas Fault in California
 
 Think about it: a fault that has been quiet for a century may still be storing strain. Why does “no earthquake” not mean “no stress”? {#s1h .hint i18n=text}
 
+Which of two ocean plates sinks? {#s1sh .sub tag=h3 i18n=text}
+
+Sea floor cools, shrinks and grows denser as it ages, so it settles lower on the mantle and the sea above it gets deeper. The curve is a fit to measured depths by <a class="xlink" href="https://earthref.org/ERR/43966/" rel="noopener">Parsons and Sclater (1977)</a>, whose data reach 160 million years. When two such plates meet, the lower, denser one goes down. {#s1s .explain}
+
+::: html step1-3
+ageA: Age of plate A (million years)
+ageB: Age of plate B (million years)
+sinkAria: Sea-floor depth against age with both plates marked, and a slice below in which the older plate sinks
+sinkTry: "Try it: drag plate A below the age of plate B. The two dots change order on the curve, and the sinking side changes with them. In numbers, with age in millions of years, the depth in metres is 2500 + 350√age up to about 26 million years in this figure and 6400 − 3200·e^(−age/62.8) after that, so old floor deepens ever more slowly."
+:::
+
+::: strings
+sinkAx: depth of the sea floor (m)
+ageAx: age (million years)
+plA: plate A
+plB: plate B
+sinkRo: "Plate {s} sinks: it is {o} million years old and its floor lies at about {d} m. The other is {y} million years old, at about {e} m."
+sinkTie: "{a} and {b} million years: too close in age to call. Small differences, such as an island chain on one plate, could decide."
+:::
+
 ::: strings
 rDiv: "Mid-ocean ridge: molten rock wells up and forms new oceanic crust."
-rCon: "Subduction zone: one plate sinks; water it releases makes the mantle above it partly melt."
+rCon: "Subduction zone: one plate sinks; water it releases makes the mantle above it partly melt. The slice shows an ocean plate meeting a continent."
 rTra: "Transform fault: the plates slide sideways, and stored stress is released as earthquakes."
 cDiv: new crust + ridge
-cCon: trench + volcano
-cTra: seen from above · fault + earthquakes
 cNew: new oceanic crust
 :::
 
@@ -86,7 +127,7 @@ nav2: 2 Speed & heat
 
 Step 2 · Speed & heat {#s2k .step-kicker i18n=text}
 
-Plate speed sets how much area moves per unit time; mantle heat sets how easily rock deforms. Together they change three observables: seafloor spreading, stress buildup and volcanic activity. Predict first, then drag to test. {#s2e .explain}
+Plate speed sets how much area moves per unit time; mantle heat sets how easily rock deforms. Together they change seafloor spreading and stress buildup; volcanic activity here depends on heat alone. The line below plots the three values, with spreading multiplied by 10. Predict first, then drag to test. {#s2e .explain}
 
 ::: html step2-1
 speed: Plate speed
@@ -125,23 +166,7 @@ nav3: 3 Evidence chain
 
 Step 3 · Evidence chain {#s3k .step-kicker i18n=text}
 
-Connect three visible clues back to the mechanism. Click cards to select them; then shuffle and see if you can tell one complete story with all three. {#s3e .explain i18n=text}
-
-::: html step3-1
-shuffle: Shuffle evidence
-check: Check my connections
-:::
-
-::: strings
-e1t: Volcanic arc
-e1b: "Convergence and subduction: water carried down into the mantle lets rock melt, and the magma rises."
-e2t: Magnetic stripes
-e2b: "Divergence: new basalt on both sides of a ridge records reversals of the magnetic field in matching stripes."
-e3t: Earthquake belt
-e3b: "Transform motion: a fault locks, stores stress, and sends out seismic waves when it slips."
-chkOk: ✓ All three clues selected. The loop is complete.
-chkNo: Select all three evidence cards first, then check.
-:::
+Rocks and earthquakes record how the plates have moved. Read the clues one by one; at the end of this step you use them to name three unknown boundaries. {#s3e .explain i18n=text}
 
 **Matching stripes on the sea floor.** Basalt that cools at a ridge records the direction of the Earth’s magnetic field. The field has reversed many times, and the stripes on one side of a ridge mirror those on the other, as they should if new sea floor spreads out both ways. {#s3a .explain}
 
@@ -158,16 +183,76 @@ stN: normal
 stR: reversed
 stRidge: ridge
 stAxis: distance from the ridge (km)
-stRo: "0.78 Myr × {v} cm/yr = {d} km: the last reversal is recorded {d} km from the ridge on each side. Counting both sides, the two plates move apart by {f} cm a year."
+stRo: "0.78 million years × {v} cm/yr = {d} km: the last reversal is recorded {d} km from the ridge on each side. Counting both sides, the two plates move apart by {f} cm a year."
+:::
+
+::: html step3-4
+rateQ: "Now the other way round: on another ridge the last reversal lies 23.4 km from the ridge. How fast does the sea floor move on each side?"
+rateA: 1.5 cm/yr
+rateB: 3 cm/yr
+rateC: 6 cm/yr
+rateCheck: Check
+:::
+
+::: strings
+ratePick: Choose an answer first.
+rateOk: "Right. 23.4 km ÷ 0.78 million years = 30 km per million years = 3 cm a year."
+rateNo: "Not quite. Divide distance by time to get km per million years, then divide by 10 for cm a year."
 :::
 
 **Young sea floor, old continents.** Sea floor is youngest at the ridges and older farther away. Almost none of it is older than about 200 million years, because older floor has sunk back into the mantle; some continental rocks are about 4 billion years old. {#s3b .explain}
 
-**Earthquakes that get deeper.** Under a trench, earthquakes start shallow and get deeper in the direction the plate is sinking, down to about 700 km, tracing its path. This sloping zone is called the Wadati–Benioff zone, and only subduction zones have earthquakes that deep. The volcanic arc stands above the point where the plate has sunk to about 100 km, so if the plate sank in a straight line from the trench, the arc would lie about 100 km away for a dip of 45° and about 170 km for 30°. Real plates bend down gently at first, so the distance is often greater. [[seismic-waves#step1|Seismic Waves]] shows how each one is located, and [[what-magnitude-means#ch1|What “Magnitude 7” Really Means]] shows how a locked fault stores strain. {#s3c .explain}
+**Earthquakes that get deeper.** Under a trench, earthquakes start shallow and get deeper in the direction the plate is sinking, down to about 700 km, tracing its path. This sloping zone is called the Wadati–Benioff zone, and only subduction zones have earthquakes that deep. A chain of volcanoes, the volcanic arc, stands above the point where the plate has sunk to about 100 km; under real arcs the depth ranges from roughly 70 to 170 km. [[seismic-waves#step1|Seismic Waves]] shows how each one is located, and [[what-magnitude-means#ch1|What “Magnitude 7” Really Means]] shows how a locked fault stores strain. {#s3c .explain}
+
+**Reading the angle from the dots.** These 300 simulated earthquakes are scattered around the upper surface of a plate that sinks in a straight line at the angle you set; the shaded band is the plate. The dashed line is fitted to the dots alone, as a seismologist would do without seeing the plate. {#s3q .explain}
+
+::: html step3-3
+dipLbl: Sinking angle
+slabAria: Slice through a subduction zone with simulated earthquakes in a sloping band, a line fitted to them, and the volcano above the point where the plate is 100 km deep
+newQuakes: Another 300 earthquakes
+slabTry: "Try it: go from 30° to 60°. The volcano moves from about 173 km to about 58 km from the trench, because a steep plate reaches 100 km depth sooner. Then ask for other earthquakes: the dots change, the fitted angle hardly does. Real plates bend down gently at first, so the volcanoes are often farther away than here."
+:::
+
+::: strings
+slabAx: depth (km)
+slabX: distance from the trench (km)
+volcL: volcanoes
+slabRo: "Plate set at {dip}°; the line through the earthquakes gives {est}°. Deepest one: {max} km. The volcanoes stand 100 km ÷ tan {dip}° ≈ {arc} km from the trench."
+:::
 
 **Fossils and coastlines.** South America and Africa fit together like puzzle pieces, and fossils of the same small reptile, *Mesosaurus*, which could hardly have swum across an ocean, are found on both. {#s3d .explain}
 
 **Direct measurement.** GPS stations fixed to the ground on different plates drift apart or together by centimetres a year, at rates close to those worked out from the sea floor. {#s3f .explain}
+
+Three unknown boundaries: which type is each? {#s3uh .sub tag=h3 i18n=text}
+
+Each site has a simulated record of 140 earthquakes and a line of field notes. Start with the depths, then read the notes. Choose a type for each and check. {#s3u .explain}
+
+::: html step3-1
+shuffle: Shuffle and start again
+check: Check my answers
+:::
+
+::: strings
+site: Site
+siteX: distance from the boundary (km)
+ev_t: "No earthquake deeper than 20 km, all along one straight line. The line cuts a mid-ocean ridge and shifts its two halves about 100 km apart. No volcanoes on the line."
+ev_d: "No earthquake deeper than 15 km. Magnetic stripes on the two sides mirror each other, and the rock gets younger toward the boundary."
+ev_c: "Earthquakes in a sloping band, some deeper than 600 km. A deep trench, and a line of volcanoes about 100 km from it."
+whyNone: No answer chosen yet.
+why_t_t: "Right. Shallow earthquakes on a straight line that shifts a ridge sideways: a transform fault."
+why_t_d: "Not this one. Where plates part, new rock forms along the boundary itself, with stripes on both sides. This line only shifts the ridge sideways."
+why_t_c: "Not this one. A sinking plate would leave a trench and much deeper earthquakes; colliding continents would raise mountains."
+why_d_d: "Right. Mirrored stripes and ever younger rock toward the boundary: new sea floor is forming at a ridge."
+why_d_t: "Not this one. Sliding plates make no new crust, so the rock would not get younger toward the boundary from both sides."
+why_d_c: "Not this one. A sinking plate would leave a trench and much deeper earthquakes, and rock would not be newest at the boundary."
+why_c_c: "Right. A sloping band of earthquakes, a trench and a volcanic arc: one plate sinks under the other."
+why_c_d: "Not this one. At a ridge the rock is hot and soft a short way down, so earthquakes stay shallow. Here they reach 600 km."
+why_c_t: "Not this one. Plates that slide past each other break only the stiff outer layer, so there would be no earthquakes at 600 km and no trench."
+chkOk: "3 of 3 correct. You read the motion of the plates from what they leave behind."
+chkNone: Choose a type for each site first.
+chkNo: "{n} of 3 correct. Read the notes under the sites, change your answer and check again."
+:::
 
 The core of plate tectonics is a testable loop, not a slogan: **heat drives flow → boundaries reshape the lithosphere → rocks record the motion**. {#finale .finale}
 
@@ -205,4 +290,4 @@ Yes. About 300 million years ago they formed one supercontinent, Pangaea, which 
 
 Why does the ocean plate sink under the continent? {#q7 .sub tag=h3 i18n=text}
 
-Because it is heavier. Continental crust has a density of about 2.7 g/cm³, ocean crust about 2.9, and the mantle below about 3.3. As an ocean plate moves away from its ridge it cools and thickens until, taken as a whole, it is slightly denser than the hot mantle beneath it, so it sinks readily. Continental crust is thick and light and resists sinking. The other two kinds of collision in the step 1 table follow from the same rule. {#a7 .explain}
+Because it is heavier. Continental crust has a density of about 2.7 g/cm³, ocean crust about 2.9, and the mantle below about 3.3. As an ocean plate moves away from its ridge it cools and thickens until, taken as a whole, it is slightly denser than the hot mantle beneath it, so it sinks readily ([[density#step3|what decides whether something floats or sinks]]). Continental crust is thick and light and resists sinking. The other two kinds of collision in the step 1 table follow from the same rule, and the figure below that table shows how sea floor settles as it ages. {#a7 .explain}
