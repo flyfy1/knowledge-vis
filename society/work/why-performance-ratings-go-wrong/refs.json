@@ -1,0 +1,113 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-performance-ratings-go-wrong",
+ "refs": [
+  {
+   "from": "ch1.p2",
+   "to": "signal-detection",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "regression-correlation",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "numbers-lie",
+   "anchor": "c1"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "regression-correlation",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "central-limit-theorem",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.p6",
+   "to": "central-limit-theorem",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "numbers-lie",
+   "anchor": "c2"
+  },
+  {
+   "from": "ch10.limit",
+   "to": "numbers-lie",
+   "anchor": "c9"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "signal-detection",
+  "regression-correlation",
+  "why-we-choose-badly",
+  "numbers-lie",
+  "central-limit-theorem",
+  "random-walks",
+  "how-we-know-what-causes-what"
+ ],
+ "bindings": [
+  "ch1.raw",
+  "ch1.cen",
+  "ch1.raw12",
+  "ch1.rawT",
+  "ch1.cenT",
+  "ch3.wrong",
+  "ch3.wrong65",
+  "ch3.k2",
+  "ch3.k3",
+  "ch3.k5",
+  "ch3.wrong3",
+  "ch4.now",
+  "ch4.next",
+  "ch4.lo",
+  "ch4.mid",
+  "ch4.hi",
+  "ch5.w1",
+  "ch5.w12",
+  "ch5.w50",
+  "ch5.j1",
+  "ch5.j12",
+  "ch5.thin",
+  "ch5.fat",
+  "ch6.none",
+  "ch6.hit",
+  "ch6.miss",
+  "ch6.perfect",
+  "ch6.hit45",
+  "ch6.hitT",
+  "ch6.aboveT",
+  "ch6.n50",
+  "ch7.one",
+  "ch7.five",
+  "ch7.last",
+  "ch7.share",
+  "ch7.wrong",
+  "ch7.v2",
+  "ch7.f5",
+  "ch7.even",
+  "ch8.roth",
+  "ch8.joshi",
+  "ch8.race",
+  "ch9.csB",
+  "ch9.csW",
+  "ch9.csB2",
+  "ch9.csW2",
+  "ch9.phB",
+  "ch9.phW",
+  "ch9.phR",
+  "ch9.phF"
+ ]
+}
