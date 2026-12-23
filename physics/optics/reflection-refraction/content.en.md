@@ -53,7 +53,7 @@ fo6b: "Lens, a straw that looks broken in water, a pool that looks shallow"
 Mirror bounce: angle in equals angle out {#s0h .sub tag=h3 i18n=text}
 
 ::: html step0-2
-s0e: Question: when light hits a mirror, which way does it go? The **angle of incidence** lies between the incoming ray and the normal (the dashed line in the diagram), the **angle of reflection** between the reflected ray and the normal; never measure from the mirror surface. Drag the light source in the diagram (or use the slider) and watch the two arc readings: however you drag, the angle of reflection always equals the angle of incidence. This holds for smooth, mirror-like surfaces.
+s0e: Question: when light hits a mirror, which way does it go? The ray that travels to the mirror is the **incident ray**; the one that leaves it is the **reflected ray**. The **angle of incidence** lies between the incident ray and the normal (the dashed line in the diagram), the **angle of reflection** between the reflected ray and the normal; never measure from the mirror surface. Drag the light source in the diagram (or use the slider) and watch the two arc readings: however you drag, the angle of reflection always equals the angle of incidence. This holds for smooth, mirror-like surfaces.
 canvasLabel: Interactive ray diagram for this step; instructions appear above
 s0angLab: Angle of incidence (or drag the source in the diagram)
 s0p0: Incidence 0° (head-on)
@@ -66,6 +66,8 @@ s0hint: Note: angles are measured from the normal. Measured from the mirror surf
 s0ro: Angle of incidence = {i}, angle of reflection = {r} — equal.
 s0zero: The ray now hits the mirror head-on (incidence 0°) and returns along its own path.
 cNormal: normal
+cIncident: incident ray
+cReflected: reflected ray
 cMirror: mirror
 cIn: in
 cRefl: out
@@ -243,7 +245,7 @@ rodtry: "Try it: with air outside, go from 0° to 80°; the light never gets out
 cCoat: coat
 rodStraight: "The light runs to the far end without touching the wall."
 rodKept: "Inside, the ray is {b} from the axis, so it meets the wall at {w} from the normal. That is more than the critical angle, {c}: total reflection. Bounces in this rod: {k}."
-rodLeak: "Inside, the ray is {b} from the axis, so it meets the wall at {w} from the normal. That is less than the critical angle, {c}: some light leaks out at every bounce (pink), and little reaches the far end."
+rodLeak: "Inside, the ray is {b} from the axis, so it meets the wall at {w} from the normal. That is less than the critical angle, {c}: light leaks out where it meets the wall (pink). The weak part that is reflected is not drawn; it loses more at every bounce, so little reaches the far end."
 rodAll: "With air outside, light entering at any angle stays in."
 rodLimit: "With this material outside, light entering within {v} of the axis stays in."
 :::
@@ -286,6 +288,6 @@ fc2b: Oblique air-to-water rays bend toward the normal; water-to-air rays bend a
 fc3t: Virtual images: the eye looks back wrongly
 fc3b: The outgoing ray is extended backward to the fish’s vertical line to compare apparent depth. This reference-line illustration is not a full virtual-image solution.
 opticsAtlas: See the atlas: unit circle → Snell and total reflection →
-nextLens: Continue the existing lens lesson: why focus separates real and virtual images →
-finNote: The existing thin-lens lesson adds a focal-length relation. It is distinct from this plane-interface model and from pinhole imaging.
+nextLens: Next: how a convex lens uses refraction to form an image →
+finNote: Both faces of a lens are curved, and light bends at each of them; that is what brings it together.
 :::

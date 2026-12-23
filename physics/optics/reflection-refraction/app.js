@@ -295,6 +295,8 @@ function render0() {
   arcLabel(ctx, tr.O, [0, -1], vUnit(tr.S[0] - tr.O[0], tr.S[1] - tr.O[1]), 44, fmtDeg(tr.thetaI), cyan);
   arcLabel(ctx, tr.O, [0, -1], tr.reflDir, 44, fmtDeg(tr.thetaR), orange);
   srcDot(ctx, tr.S);
+  // names of the two rays, below the mirror on the side each ray is on
+  { const left = tr.S[0] <= tr.O[0]; text(ctx, t('cIncident'), left ? 110 : 340, 304, cyan, 13); text(ctx, t('cReflected'), left ? 340 : 110, 304, orange, 13); }
   ctx.restore();
   ro('s0-ro', t('s0ro', { i: fmtDeg(tr.thetaI), r: fmtDeg(tr.thetaR) }) + (tr.thetaI < 0.05 ? ' ' + t('s0zero') : ''));
 }
@@ -397,7 +399,7 @@ function render3() {
     ctx.shadowColor = orange; ctx.shadowBlur = 14;
     ray(ctx, tr.O, tr.reflEnd, orange, 4);
     ctx.restore();
-    tag(ctx, t('cTIR'), (tr.O[0] + tr.reflEnd[0]) / 2, (tr.O[1] + tr.reflEnd[1]) / 2 - 14, orange, 14);
+    tag(ctx, t('cTIR'), (tr.O[0] + tr.reflEnd[0]) / 2, (tr.O[1] + tr.reflEnd[1]) / 2 + (tr.thetaI > 58 ? 26 : -14), orange, 14);
   }
   arcLabel(ctx, tr.O, [0, 1], vUnit(tr.S[0] - tr.O[0], tr.S[1] - tr.O[1]), 42, fmtDeg(tr.thetaI), cyan);
   srcDot(ctx, tr.S);
