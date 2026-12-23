@@ -331,7 +331,7 @@
       "developer": "Codex",
       "edition": "codex-interference-phase-20261026",
       "kind": "revised",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "ffc070ea0631beca310d14810f511543f9de61ce",
       "originalSourceRevision": "29b73a166cf152cd680ec488c3e228449d17ea75",
       "scope": {
         "zh": "连续相位、近抵消判定及图谱连接",
@@ -339,8 +339,10 @@
       },
       "retainedContributions": "Original844643ca commit credits Alberto/Muse; original course, yAt/ySum and other contributors retained; no original Codex authorship asserted",
       "path": "physics/waves/interference/index.html",
-      "previousSourceRevision": "342d2474f6d7f2adc6d0817d90f95192a8bf3f65",
-      "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
+      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "provenanceEvidence": "specs/reviews/interference-search-rewrite-20261223.md",
+      "model": "model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6",
+      "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"
     },
     "standing-wave": {
       "developer": "Codex",
