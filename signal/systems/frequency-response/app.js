@@ -167,7 +167,7 @@ function bpHalfPower(f0, Q) {
 const DESIGN_FS = 4000, DESIGN_F1 = 50, DESIGN_F2 = 500;
 function designMag(tool, prm, f) {
   if (tool === 'rc1') return 1 / Math.sqrt(1 + (f / prm.fc) * (f / prm.fc));
-  if (tool === 'rc2') { const m = 1 / Math.sqrt(1 + (f / prm.fc) * (f / prm.fc)); return m * m; }
+  if (tool === 'rc2' || tool === 'rc4') { const m = 1 / Math.sqrt(1 + (f / prm.fc) * (f / prm.fc)); return Math.pow(m, tool === 'rc2' ? 2 : 4); }
   return maMag(prm.M, 2 * Math.PI * f / DESIGN_FS); // ma
 }
 function designAtt(tool, prm, f) { // 衰减 dB（正数）；数值零时给出 >300 的大数，显示层封顶
@@ -953,7 +953,7 @@ function updateS5() {
 /* ================================================================
    第 6 步 · 设计台
    ================================================================ */
-const s6 = { tool: 'rc1', fc: 100, M: 8, judged: false };
+const s6 = { tool: 'rc1', fc: 100, M: 4, judged: false };
 function s6prm() { return s6.tool === 'ma' ? { M: s6.M } : { fc: s6.fc }; }
 function fmtAtt(a) { return a > 120 ? t('s6huge') : fmtS(a, 2) + ' dB'; }
 function drawS6() {
@@ -999,11 +999,12 @@ function updateS6() {
     ? t('s6roParamM', { M: s6.M, z: fmtS(DESIGN_FS / s6.M, 1) })
     : t('s6roParamFc', { fc: fmtS(s6.fc, 0) });
   $('s6-readout').innerHTML = t('s6ro', {
-    tool: t(s6.tool === 'rc1' ? 's6toolRc1' : s6.tool === 'rc2' ? 's6toolRc2' : 's6toolMa'),
+    tool: t(s6.tool === 'rc1' ? 's6toolRc1' : s6.tool === 'rc2' ? 's6toolRc2' : s6.tool === 'rc4' ? 's6toolRc4' : 's6toolMa'),
     param, a50: fmtAtt(j.a50), a500: fmtAtt(j.a500)
   });
   if (!s6.judged) $('s6-verdict').innerHTML = t('s6idle');
   drawS6();
+  if (window.drawBenchWave) drawBenchWave();
 }
 function judgeS6() {
   const j = judgeDesign(s6.tool, s6prm());

@@ -6,7 +6,7 @@ lang: en
 docTitle: "Frequency Response: Bode Plots, Cutoff and Filter Design"
 back: ← Knowledge Index
 pageTitle: Frequency Response & Filters · The Picky Box
-tagline: An LTI box answers a sine wave with a sine wave of the same frequency — only scaled, only delayed. Plot the pass rate |H(ω)| and the lateness φ(ω) against frequency and you have the box’s entire character: its frequency response. It is both a system’s medical report and a filter’s blueprint — filtering is just being picky by frequency. Every curve on this page is measured and computed live.
+tagline: Feed a circuit one steady tone at a time and note how loud and how late each one comes out. Those two curves are its frequency response, and choosing them on purpose is filter design.
 foot: knowledge.integ.life · Frequency Response & Filters — one interaction per step
 :::
 
@@ -39,18 +39,18 @@ ft3b: "Everything well above or below it"
 ft3c: "step 5"
 ft4: "Moving average"
 ft4a: "Slow changes"
-ft4b: "Its zero frequencies completely, other fast changes in part"
+ft4b: "Fast changes; a few frequencies vanish completely"
 ft4c: "step 3"
 :::
 
 A box that is picky by frequency {#s0h .sub tag=h3 i18n=text}
 
-Start with a box of unknown principle. The top trace is a **slow, clean sine wave** buried under a layer of **fast, fine noise**. Feed it through the box and look at the output — most of the noise is gone, the slow wave is almost untouched. The box has never seen this waveform. How does it know what to keep and what to throw away? <a class="fourier-link" href="../../transforms/fourier/#step5">Who splits a signal into these frequencies: the spectrum step on the Fourier page →</a> {#s0e .explain}
+Start with a box of unknown principle. The top trace is a **slow, clean sine wave** buried under a layer of **fast, fine noise**. Feed it through the box and look at the output — most of the noise is gone, the slow wave is almost untouched. The box has never seen this waveform; it goes by frequency alone. Where does “slow” end and “fast” begin for it? <a class="fourier-link" href="../../transforms/fourier/#step5">Who splits a signal into these frequencies: the spectrum step on the Fourier page →</a> {#s0e .explain}
 
 ::: html step0-1
 :::
 
-The answer: it **judges by frequency alone**. Below, feed it pure sine waves one notch at a time: the higher the frequency, the shorter the output. Measure each frequency once, record “output amplitude ÷ input amplitude” as a point — sweep through them all and the box’s menu appears. {#s0e2 .explain}
+To find out, feed it pure sine waves one notch at a time: the higher the frequency, the shorter the output. Measure each frequency once, record “output amplitude ÷ input amplitude” as a point — sweep through them all and the box’s menu appears. {#s0e2 .explain}
 
 ::: html step0-2
 s0fLab: Probe sine frequency f
@@ -82,7 +82,7 @@ nav1: 1 Sine In, Sine Out
 
 Step 1 · What a Frequency Response Is {#s1k .step-kicker i18n=text}
 
-Open the box: a resistor R and a capacitor C, output taken across the capacitor — the classic first-order **RC low-pass**. Feed it cos(ωt) and, once the transient dies out, the output is **still a sine of the same frequency**, with only two changes: its amplitude is multiplied by |H(ω)|, and its phase is pushed back by φ(ω). The two cards below record the answer at the current frequency side by side: one **computed from the formula** (the analytic card), one **measured off the simulated waveform with an oscilloscope mindset** (the measured card: the page really integrates the circuit equation with RK4, then projects the steady-state waveform to extract amplitude and phase). If the two cards disagree, neither can be trusted. Drag ω through the range; every frequency you visit lights a point on the |H| curve below. {#s1e .explain}
+Open the box: a resistor R and a capacitor C, output taken across the capacitor — the classic first-order **RC low-pass**. The capacitor needs time to charge through the resistor; the product τ = RC, in seconds, is called the **time constant**. Fast changes are over before the capacitor has caught up. Feed it cos(ωt) and, once the transient dies out, the output is **still a sine of the same frequency**, with only two changes: its amplitude is multiplied by |H(ω)|, and its phase is pushed back by φ(ω). The two cards below record the answer at the current frequency side by side: one **computed from the formula** (the analytic card), one **measured off the simulated waveform with an oscilloscope mindset** (the measured card: the page really integrates the circuit equation with RK4, then projects the steady-state waveform to extract amplitude and phase). If the two cards disagree, neither can be trusted. Drag ω through the range; every frequency you visit lights a point on the |H| curve below. {#s1e .explain}
 
 ::: html step1-1
 :::
@@ -193,7 +193,7 @@ s3hint: Range: 0.05 to π rad/sample. Slider arrows step 0.005; Shift+arrow step
 :::
 
 ::: strings
-s3ro: M = <span>{M}</span> · ω = <span>{w}</span> rad/sample · analytic |H| = <span>{ana}</span> · simulated steady-state amplitude = <span>{mea}</span>{sideSeg} · linear-phase group delay on nonzero bands = <span>{gd}</span> samples (phase/local group delay undefined at zeros)
+s3ro: M = <span>{M}</span> · ω = <span>{w}</span> rad/sample · analytic |H| = <span>{ana}</span> · simulated steady-state amplitude = <span>{mea}</span>{sideSeg} · every frequency that gets through comes out <span>{gd}</span> samples late (undefined at the zeros)
 s3sideSeg: " · first sidelobe peak |H| = <span>{side}</span> ({sidedb} dB)"
 s3sideNoneSeg: " · first sidelobe peak: <span>none</span> (at M = 2 the zero already sits at π — no sidelobe inside [0, π])"
 cv3In: Input x[n] = cos(ωn)
@@ -218,6 +218,21 @@ s4sigLab: Test signal
 s4sigPulse: Pulse train
 s4sigSquare: Square wave
 s4tauLab: Delay τd / RC τ (one shared slider)
+:::
+
+How much of the damage is done by lateness alone? {#s4ph .sub tag=h3 i18n=text}
+
+Take an RC low-pass with a cutoff of 1000 Hz and feed it a wave made of two sines, f₁ and 3f₁. The dashed curve is what would come out if both sines were weakened as they really are but arrived equally late. The solid curve is the real output. Every gap between them comes from unequal lateness. Start on the left and raise f₁. {#s4pe .explain}
+
+::: html step4-2
+s4pLab: Lower frequency f₁
+s4pAlt: "Input, real output and an output with equal delays, over two periods of f₁"
+:::
+
+::: strings
+s4pro: "f₁ = {f} Hz arrives {a} ms late, 3f₁ arrives {b} ms late. Difference between the two curves: {m} of the output’s own size."
+cv4pRef: "Both equally late"
+cv4pOut: "Real output"
 :::
 
 Judging by |H| alone breeds two illusions: that a delay “changes nothing” (it changes time itself), and that the RC “only turns the volume down” (it scrambles the waveform). In audio, losing the highs makes sound dull, while uneven delays can smear sharp attacks such as drum hits. **Magnitude decides whether each frequency is still present; phase decides whether they still recognize each other when they come back.** One more convention: the RC waveform above is the 0–8 s steady segment obtained by **pre-integrating the circuit from rest for 8 s**, after the transient has essentially died out — not the full switch-on transient from zero. The comparison is about steady-state shape-keeping versus deformation, so the switch-on moment is deliberately excluded. {#s4hint .hint}
@@ -247,7 +262,7 @@ Same R and C — just take the output across the **resistor** instead, and the l
 s5tauLab: RC high-pass τ (ωc = 1/τ)
 :::
 
-One more step: put a low-pass and a high-pass back to back so only a **middle band** of frequencies passes — a **band-pass**. The standard second-order band-pass H(jω) = 1 / (1 + jQ(ω/ω₀ − ω₀/ω)) peaks at ω₀ with height 1, and the **quality factor Q** sets how fat the peak is — larger Q, sharper peak. One readout below is a live audit: the half-power bandwidth Δω measured off the curve (the distance between the two points where |H| falls to 1/√2 of the peak) must satisfy **Q = ω₀/Δω** — whether the measured number matches the slider is for the digits to say. The two half-power points also satisfy f₁·f₂ = f₀². With f₀ = 100 Hz and Q = 1 they sit near 61.8 Hz and 161.8 Hz: not equally far from the peak in hertz. The plot below looks symmetric because its frequency axis is logarithmic. This is a normalized band-pass output. A spring’s displacement/force response has a different numerator, so its peak location and height cannot be copied from this curve. <a class="fourier-link" href="../../../atlas/?trail=response&amp;node=resonance#response-lab">Compare damping, displacement peaks and poles in the atlas →</a> {#s5e2 .explain}
+One more step: put a low-pass and a high-pass back to back so only a **middle band** of frequencies passes — a **band-pass**. The standard second-order band-pass H(jω) = 1 / (1 + jQ(ω/ω₀ − ω₀/ω)) peaks at ω₀ with height 1, and the **quality factor Q** sets how fat the peak is — larger Q, sharper peak. One real circuit that does this is a resistor, an inductor L and a capacitor C in series, with the output taken across the resistor: at f₀ = 1/(2π√(LC)) the inductor and the capacitor cancel each other and the whole signal gets through. One readout below is a live audit: the half-power bandwidth Δω measured off the curve (the distance between the two points where |H| falls to 1/√2 of the peak) must satisfy **Q = ω₀/Δω** — whether the measured number matches the slider is for the digits to say. The two half-power points also satisfy f₁·f₂ = f₀². With f₀ = 100 Hz and Q = 1 they sit near 61.8 Hz and 161.8 Hz: not equally far from the peak in hertz. The plot below looks symmetric because its frequency axis is logarithmic. This is a normalized band-pass output. A spring’s displacement/force response has a different numerator, so its peak location and height cannot be copied from this curve. <a class="fourier-link" href="../../../atlas/?trail=response&amp;node=resonance#response-lab">Compare damping, displacement peaks and poles in the atlas →</a> {#s5e2 .explain}
 
 ::: html step5-2
 s5f0Lab: Band-pass peak f₀
@@ -275,20 +290,24 @@ nav6: 6 Finale · Design Bench
 
 Step 6 · Finale {#s6k .step-kicker i18n=text}
 
-The last step is an exam. The job: in one signal, **50 Hz is the wanted signal and 500 Hz is interference**. The toolbox holds three tools; the parameters are yours; press “Verify” and the page computes the attenuation at both frequencies from the chosen filter’s |H| formula, **live** — how much margin, how many dB short, reported on the spot, no pre-baked verdicts. One spoiler: a first-order RC cannot pass at any setting (its rolloff is too gentle) — a direct consequence of step 2’s −20 dB/dec. The second-order cascade and the moving average each have a way through — and the moving average’s way hides in its zeros: at Fs = 4000 Hz the zeros sit at k·(4000/M) Hz. What M puts 500 Hz exactly on a zero? {#s6e .explain}
+This step is an exam. The job: in one signal, **50 Hz is the wanted signal and 500 Hz is interference**. The toolbox holds four tools; the parameters are yours; press “Verify” and the page computes the attenuation at both frequencies from the chosen filter’s |H| formula, **live** — how much margin, how many dB short, reported on the spot, no pre-baked verdicts. One spoiler: a first-order RC cannot pass at any setting (its rolloff is too gentle) — a direct consequence of step 2’s −20 dB/dec. Cascades of two or four stages and the moving average each have a way through — and the moving average’s way hides in its zeros: at Fs = 4000 Hz the zeros sit at k·(4000/M) Hz. What M puts 500 Hz exactly on a zero? {#s6e .explain}
 
 ::: html step6-1
 s6spec1: Keep the <b>50 Hz</b> signal: attenuation <b>≤ 1 dB</b>
 s6spec2: Kill the <b>500 Hz</b> interference: attenuation <b>≥ 20 dB</b>
 s6toolRc1: First-order RC low-pass
 s6toolRc2: Second-order RC cascade (ideal)
+s6toolRc4: Four RC stages (ideal)
 s6toolMa: Moving average (Fs = 4000 Hz)
+s6waveAlt: "One 50 Hz period: the input with 500 Hz interference and the output of the chosen filter"
 s6fcLab: Cutoff frequency fc
 s6mLab: Averaging length M
 s6judge: Verify →
 :::
 
-Two conventions, stated plainly. First, the second-order option is an **ideal cascade**: the two RC stages are assumed isolated by a buffer amplifier, so |H| is the square of the first-order one; a real passive cascade suffers loading — the second stage drags on the first and the curve changes shape (in hardware you either add the buffer or re-derive the network as a whole). Second, the moving average’s attenuation is computed from the Dirichlet formula with the digital frequency ω = 2πf/Fs at Fs = 4000 Hz; when 500 Hz lands exactly on a zero the attenuation is a numerical zero, displayed capped as “>120 dB”. {#s6note .hint}
+More stages buy a steeper slope. If the 50 Hz signal may lose exactly 1 dB, one stage weakens the 500 Hz interference by about 14 dB, two stages by 22 dB and four by 34 dB. The price: the wanted wave comes out later with every stage, as the waveform in the second chart above shows. {#s6ord .explain}
+
+Two conventions, stated plainly. First, the options with two and four stages are **ideal cascades**: the RC stages are assumed isolated by buffer amplifiers, so |H| is the first-order one squared, or raised to the fourth power; a real passive cascade suffers loading — the second stage drags on the first and the curve changes shape (in hardware you either add the buffer or re-derive the network as a whole). Second, the moving average’s attenuation is computed from the Dirichlet formula with the digital frequency ω = 2πf/Fs at Fs = 4000 Hz; when 500 Hz lands exactly on a zero the attenuation is a numerical zero, displayed capped as “>120 dB”. {#s6note .hint}
 
 ::: html step6-2
 s6card1T: The equalizer
@@ -301,6 +320,9 @@ s6fin: To wrap up: from medical report to blueprint it is **one and the same cur
 s6lkL: Laplace: reading resonance from poles →
 s6lkZ: Z-transform: response on the unit circle →
 s6lkLti: Impulse & LTI: the h fingerprint →
+s6lkSam: "Sampling: low-pass first, then sample →"
+cv6in: "Input: 50 Hz with interference"
+cv6out: "Output of the filter"
 :::
 
 ::: strings
