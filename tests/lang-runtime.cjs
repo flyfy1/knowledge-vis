@@ -4,10 +4,11 @@
  * have run, and on English addresses the text it shows, with the language of its address. The static checks cannot see a page script that ignores the address
  * (11 English pages showed Chinese this way until 2026-12-23).
  * Needs playwright (NODE_PATH). Usage: node tests/lang-runtime.cjs [base, default https://knowledge.integ.life]
- * A page that exists in one language only is listed in SINGLE. */
+ * SINGLE lists the addresses without a counterpart in the other language: one English-only page and two that follow
+ * the browser's language. */
 const { chromium } = require('playwright');
 const base = (process.argv[2] || 'https://knowledge.integ.life').replace(/\/$/, '');
-const SINGLE = ['/biology/cells/membrane-transport/'];
+const SINGLE = ['/biology/cells/membrane-transport/', '/atlas/galaxy.html', '/investment/atlas/'];
 (async () => {
   const xml = await (await fetch(base + '/sitemap.xml')).text();
   const paths = [...new Set([...xml.matchAll(/<loc>([^<]+)/g)].map(m => new URL(m[1]).pathname))];
