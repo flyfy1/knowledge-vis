@@ -794,7 +794,7 @@ Almost every clash in an earnings transcript or court opinion reduces to estimat
 
 When a market leaves only a few winners, the commonest driver is *cost*: high fixed costs and low marginal costs only fit a few firms. Next comes *demand-side scale*: network effects and data loops make a lead self-reinforcing, provided users single-home and returns fade slowly. Few firms do not automatically mean high prices: prices depend on *how firms compete* and *how easy entry is*. Real buyer harms are concrete—prices held far above cost, better rivals excluded via tying or ranking, users trapped by switching costs—and each has a quantity to measure, even when the measurements themselves are contested. {#sum .sum tag=div}
 
-Related pages: <a href="../../../demos/scarcity-moves/">Scarcity Moves</a> · <a href="../../../math/applied/supply-demand/">Supply & Demand</a> · <a href="../../../math/applied/game-theory/">Game Theory</a> · <a href="../../../math/applied/prisoners-dilemma/">The Prisoner's Dilemma & Evolutionary Games</a> · <a href="../../../math/applied/externalities/">Externalities & the Tragedy of the Commons</a> · <a href="../../../math/applied/auction-basics/">Auctions</a> {#links style="margin-top:2em"}
+Related pages: <a href="../../../demos/scarcity-moves/">Scarcity Moves</a> · <a href="../../../math/applied/supply-demand/">Supply & Demand</a> · <a href="../../../math/applied/game-theory/">Game Theory</a> · <a href="../../../math/applied/prisoners-dilemma/">The Prisoner's Dilemma & Evolutionary Games</a> · <a href="../../../math/applied/externalities/">Externalities and Pigouvian Taxes</a> · <a href="../../../math/applied/auction-basics/">Auctions</a> {#links style="margin-top:2em"}
 
 ::: strings
 merit.h1: Quantity

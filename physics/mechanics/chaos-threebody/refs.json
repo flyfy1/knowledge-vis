@@ -4,6 +4,19 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "logistic-growth",
+   "links": [
+    {
+     "from": "step4",
+     "to": "step0"
+    },
+    {
+     "from": "step5",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "how-weather-is-forecast",
    "links": [
     {

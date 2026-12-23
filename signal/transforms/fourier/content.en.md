@@ -69,7 +69,7 @@ s2presetSquare: Square-wave recipe (1 + 3 + 5)
 s2presetRandom: Random set
 :::
 
-Now turn it around: if any complex waveform can be *built* by adding sine waves, can it also be *taken apart* back into them? That is exactly what the Fourier transform does. Tide tables are worked out by adding up many sine waves; see [[what-causes-tides#ch8|What Causes Tides, chapter 8]]. {#s2hint .hint i18n=text}
+Now turn it around: if any complex waveform can be *built* by adding sine waves, can it also be *taken apart* back into them? That is exactly what the Fourier transform does. Tide tables are worked out by adding up many sine waves; see [[what-causes-tides#ch8|What Causes Tides, chapter 8]]. {#s2hint .hint}
 
 ## A Sine Wave Is a Circle’s Shadow on the Wall {#step3 h2=s3title}
 

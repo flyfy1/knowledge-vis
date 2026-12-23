@@ -318,7 +318,7 @@ window.ESSAY_COPY.en = {
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">How Car Engines and Electric Motors Work: Gas vs Electric</a>: <a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch8\">its chapter 8</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/externalities/\">Externalities & the Tragedy of the Commons · Who Pays the Bill</a>",
+  "site.rel.1": "<a href=\"../../../variants/claude-code/externalities/\">Externalities and Pigouvian Taxes · Who Pays the Bill</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/supply-demand/\">Supply & Demand · Where the Market Clears</a>",
   "site.rel.3": "<a href=\"../where-taxes-fall/\">Where Taxes and Price Caps Really Fall</a>",
   "site.rel.4": "<a href=\"../../../demos/scarcity-moves/\">Scarcity Moves</a>",

@@ -211,6 +211,15 @@
    ]
   },
   {
+   "from": "why-strangers-cooperate",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "why-the-rich-get-richer",
    "links": [
     {

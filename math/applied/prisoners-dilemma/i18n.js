@@ -94,7 +94,7 @@ const STR = {
     nav5: "5 犯错与宽容",
     s5step: "第 5 步 · ",
     s5k: "会犯错的世界",
-    s5e: "这一步要回答：如果每个动作都有一定概率被误做成相反的（比如想合作却手滑背叛），“以牙还牙”还好使吗？<strong>噪声</strong> e 是每次动作出错的概率。两个以牙还牙互相遇到时，一次失误会引发长时间的互相报复；<strong>宽容以牙还牙</strong>在对方背叛后仍以概率 g 选择合作，便能打断这个循环。<strong>观察：</strong>拖动 e：红线（以牙还牙）掉得比绿线（宽容以牙还牙）快；调 g：g = 0 时两条线重合，g 太大又会被背叛者占便宜（本页只演示自我对局，没有演示被剥削）。纵轴是长期每轮平均得分，上限 3。",
+    s5e: "这一步要回答：如果每个动作都有一定概率被误做成相反的（比如想合作却手滑背叛），“以牙还牙”还好使吗？<strong>噪声</strong> e 是每次动作出错的概率。两个以牙还牙互相遇到时，一次失误会引发长时间的互相报复；<strong>宽容以牙还牙</strong>在对方背叛后仍以概率 g 选择合作，便能打断这个循环。<strong>观察：</strong>拖动 e：红线（以牙还牙）掉得比绿线（宽容以牙还牙）快；调 g：g = 0 时两条线重合，g 太大又会被背叛者占便宜（本页只演示自我对局，没有演示被剥削）。纵轴是长期每轮平均得分，上限 3。以牙还牙在 1980 年的比赛里为什么得第一，见<a href=\"../../../society/cooperation/why-strangers-cooperate/#ch3\">《陌生人为什么能合作》第 3 章</a>；自己派一个策略去参加带失误的比赛，见<a href=\"../../../society/cooperation/why-strangers-cooperate/#ch4\">《陌生人为什么能合作》第 4 章</a>。",
     s5cv: "两个同类玩家对局的每轮平均得分随噪声变化",
     noiseL: "出错概率 e",
     forgiveL: "宽容度 g",
@@ -127,7 +127,8 @@ const STR = {
     "site.bl.6": "<a href=\"../../../economics/money/why-banks-run/\">银行为什么会挤兑</a>：<a href=\"../../../economics/money/why-banks-run/#ch4\">该文第 4 章</a>",
     "site.bl.7": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.8": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch10\">该文第 10 章</a>",
-    "site.bl.9": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.9": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">陌生人为什么能合作</a>：<a href=\"../../../society/cooperation/why-strangers-cooperate/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../society/cooperation/why-strangers-cooperate/#ch4\">该文第 4 章</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.10": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -222,7 +223,7 @@ const STR = {
     nav5: "5 Mistakes and forgiveness",
     s5step: "STEP 5 · ",
     s5k: "A world with mistakes",
-    s5e: "This step asks: if each move is flipped by mistake with some probability (you meant to cooperate but slipped), does tit-for-tat still work? <strong>Noise</strong> e is the chance a move goes wrong. When two tit-for-tat players meet, a single slip sets off a long run of mutual retaliation; <strong>generous tit-for-tat</strong> still cooperates with probability g after a defection and so breaks the cycle. <strong>What to do:</strong> drag e: the red line (tit-for-tat) falls faster than the green (generous tit-for-tat); change g: at g = 0 the lines coincide, while a very large g would invite exploitation (this page only shows self-play, not exploitation). The vertical axis is the long-run average score per round, capped at 3.",
+    s5e: "This step asks: if each move is flipped by mistake with some probability (you meant to cooperate but slipped), does tit-for-tat still work? <strong>Noise</strong> e is the chance a move goes wrong. When two tit-for-tat players meet, a single slip sets off a long run of mutual retaliation; <strong>generous tit-for-tat</strong> still cooperates with probability g after a defection and so breaks the cycle. <strong>What to do:</strong> drag e: the red line (tit-for-tat) falls faster than the green (generous tit-for-tat); change g: at g = 0 the lines coincide, while a very large g would invite exploitation (this page only shows self-play, not exploitation). The vertical axis is the long-run average score per round, capped at 3. For how tit for tat came first in the 1980 tournament, see <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch3\">Why Strangers Cooperate, chapter 3</a>; to enter a strategy of your own in a tournament with slips, see <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch4\">Why Strangers Cooperate, chapter 4</a>.",
     s5cv: "Per-round average score for two identical players against noise",
     noiseL: "Mistake probability e",
     forgiveL: "Forgiveness g",
@@ -255,7 +256,8 @@ const STR = {
     "site.bl.6": "<a href=\"../../../economics/money/why-banks-run/\">Why Banks Run</a>: <a href=\"../../../economics/money/why-banks-run/#ch4\">its chapter 4</a>",
     "site.bl.7": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">What a Tonne of Carbon Should Cost</a>: <a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.8": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch10\">its chapter 10</a>",
-    "site.bl.9": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.9": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">Why Strangers Cooperate</a>: <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch4\">its chapter 4</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.10": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = 'en';

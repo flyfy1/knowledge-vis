@@ -558,7 +558,7 @@ window.ESSAY_COPY.zh = {
   "ch13.q5": "<strong>领先者有没有用一个市场的地位去影响另一个市场？</strong>被绑的产品有没有独立的买家，对手需不需要规模才能活（第九章）。",
   "ch13.p2": "这一领域里真正要盯的量，就是下面这几个。财报和判决里的争论，几乎都可以还原成对其中某一个量的估计：",
   "ch13.sum": "一个市场最后只剩少数几家，最常见的原因是<em>成本</em>：固定成本大、边际成本小，市场只够养活几家。其次是<em>需求一侧的规模</em>：网络效应和数据回路让领先自我强化，但前提是用户只能待在一边、数据回报递减得慢。少数几家并不自动意味着高价：价格取决于<em>竞争方式</em>和<em>进入是否容易</em>。伤害买家的情形是具体的：价格被定在远高于边际成本处、更好的对手被捆绑或排序挤走、用户被转换成本锁住。每一条都有对应的量可以测，而测量本身也有争议。",
-  "ch13.links": "相关页面：<a href=\"../../../demos/scarcity-moves/\">稀缺会搬家</a> · <a href=\"../../../math/applied/supply-demand/\">供需与市场均衡</a> · <a href=\"../../../math/applied/game-theory/\">博弈论</a> · <a href=\"../../../math/applied/prisoners-dilemma/\">囚徒困境与演化博弈</a> · <a href=\"../../../math/applied/externalities/\">外部性与公地悲剧</a> · <a href=\"../../../math/applied/auction-basics/\">拍卖</a>",
+  "ch13.links": "相关页面：<a href=\"../../../demos/scarcity-moves/\">稀缺会搬家</a> · <a href=\"../../../math/applied/supply-demand/\">供需与市场均衡</a> · <a href=\"../../../math/applied/game-theory/\">博弈论</a> · <a href=\"../../../math/applied/prisoners-dilemma/\">囚徒困境与演化博弈</a> · <a href=\"../../../math/applied/externalities/\">外部性与庇古税</a> · <a href=\"../../../math/applied/auction-basics/\">拍卖</a>",
   "ch13.merit.h1": "量",
   "ch13.merit.h2": "它衡量什么",
   "ch13.merit.h3": "本页在哪里",
@@ -600,5 +600,5 @@ window.ESSAY_COPY.zh = {
   "site.rel.2": "<a href=\"../../../demos/scarcity-moves/\">稀缺会搬家</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/game-theory/\">博弈论 · 先看对手会怎么选</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/prisoners-dilemma/\">囚徒困境与演化博弈 · 合作怎样活下来</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/externalities/\">外部性与公地悲剧 · 账记在谁头上</a>"
+  "site.rel.5": "<a href=\"../../../variants/claude-code/externalities/\">外部性与庇古税 · 账记在谁头上</a>"
 };

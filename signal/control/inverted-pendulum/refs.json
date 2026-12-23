@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "inverted-pendulum",
- "refs": [],
+ "refs": [
+  {
+   "from": "s6e",
+   "to": "how-rockets-reach-orbit",
+   "anchor": "ch9"
+  }
+ ],
  "backlinks": [
   {
    "from": "why-children-melt-down",
@@ -67,6 +73,15 @@
     {
      "from": "step5",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-rockets-reach-orbit",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "step6"
     }
    ]
   },

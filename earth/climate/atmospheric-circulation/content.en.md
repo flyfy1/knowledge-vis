@@ -133,7 +133,7 @@ s3step: "Step 3 · "
 s3k: Three cells
 :::
 
-<b>This step answers: how do the real wind belts come from loops plus deflection?</b> Spin breaks the single loop into three cells: Hadley (0–30°), Ferrel (30–60°) and polar (60–90°). In each, the surface north–south flow (cyan) is deflected into an east–west part (orange): trade winds, westerlies, polar easterlies. Drag the latitude; the readout lists the belt, wind direction and rising or sinking air at the line. {#s3e .explain}
+<b>This step answers: how do the real wind belts come from loops plus deflection?</b> Spin breaks the single loop into three cells: Hadley (0–30°), Ferrel (30–60°) and polar (60–90°). In each, the surface north–south flow (cyan) is deflected into an east–west part (orange): trade winds, westerlies, polar easterlies. Drag the latitude; the readout lists the belt, wind direction and rising or sinking air at the line. The trades and the westerlies also drive the great circles of the oceans; see [[how-ocean-currents-work#ch2|What Causes Ocean Currents?, chapter 2]]. {#s3e .explain}
 
 ::: html step3-2
 s3cv: Latitude bands with three cells, surface wind arrows and rising and sinking markers
@@ -158,7 +158,7 @@ c3a: "Polar easterlies: from the northeast in the north, from the southeast in t
 c3b: Rises near 60°, sinks at the pole
 :::
 
-Winds are named after where they come **from**: a northeast trade wind blows toward the southwest. The boundaries at 30° and 60° are averages that shift with the season, and on any given day storms and land hide the neat pattern. {#s3b .explain}
+Winds are named after where they come **from**: a northeast trade wind blows toward the southwest. The boundaries at 30° and 60° are averages that shift with the season, and on any given day storms and land hide the neat pattern. During El Niño the trade winds weaken, and during La Niña they strengthen; see [[how-ocean-currents-work#ch8|What Causes Ocean Currents?, chapter 8]]. {#s3b .explain}
 
 ::: strings
 belt_trade: trade-wind belt (Hadley cell)

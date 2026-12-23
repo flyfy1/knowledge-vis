@@ -63,6 +63,15 @@
    ]
   },
   {
+   "from": "how-rockets-reach-orbit",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "why-cooking-times-vary",
    "links": [
     {

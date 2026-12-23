@@ -15,6 +15,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-rockets-reach-orbit",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "why-planes-fly",
    "links": [
     {
@@ -29,6 +38,19 @@
     {
      "from": "ch6",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "relativity",
+   "links": [
+    {
+     "from": "step5",
+     "to": "step5"
+    },
+    {
+     "from": "step7",
+     "to": "step5"
     }
    ]
   },

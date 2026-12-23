@@ -4,6 +4,19 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "logistic-growth",
+   "links": [
+    {
+     "from": "step0",
+     "to": "step2"
+    },
+    {
+     "from": "step5",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "compound-interest",
    "links": [
     {

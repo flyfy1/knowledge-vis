@@ -346,7 +346,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.cat": "语言与语言学",
   "site.crumb.sub": "语言变化",
   "site.bl.title": "被这些页面引用",
-  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">种群增长 · S 形曲线从哪来</a>：<a href=\"../../../biology/ecology/logistic-growth/#step2\">该课第 2 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">种群增长曲线：S 形曲线和 J 形曲线的区别</a>：<a href=\"../../../biology/ecology/logistic-growth/#step9\">该课第 9 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.2": "<a href=\"../../../biology/ecology/natural-selection/\">自然选择 · 胡椒蛾的颜色为什么翻转</a>：<a href=\"../../../biology/ecology/natural-selection/#step1\">该课第 1 步</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.3": "<a href=\"../../phonology/phonemes/\">语音与音位 · 从口腔到对立</a>：<a href=\"../../phonology/phonemes/#step3\">该课第 3 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.4": "<a href=\"../../phonology/vowel-space/\">元音的共振峰：美式英语元音 F1、F2 对照表</a>：<a href=\"../../phonology/vowel-space/#step1\">该课第 1 步</a> → <a href=\"#ch1\">本页第 1 章</a>",

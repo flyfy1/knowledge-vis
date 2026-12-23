@@ -46,15 +46,6 @@
    ]
   },
   {
-   "from": "trigonometry",
-   "links": [
-    {
-     "from": "step1",
-     "to": "snell-bridge"
-    }
-   ]
-  },
-  {
    "from": "what-travels-through-empty-space",
    "links": [
     {

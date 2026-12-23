@@ -110,6 +110,15 @@
      "to": "ch7"
     }
    ]
+  },
+  {
+   "from": "why-strangers-cooperate",
+   "links": [
+    {
+     "from": "ch9",
+     "to": null
+    }
+   ]
   }
  ],
  "related": [

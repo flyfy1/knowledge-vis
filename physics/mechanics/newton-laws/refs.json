@@ -16,6 +16,11 @@
    "from": "s4e",
    "to": "why-planes-fly",
    "anchor": "ch2"
+  },
+  {
+   "from": "s5e",
+   "to": "how-rockets-reach-orbit",
+   "anchor": "ch3"
   }
  ],
  "backlinks": [
@@ -25,6 +30,19 @@
     {
      "from": "ch1",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-rockets-reach-orbit",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step4"
+    },
+    {
+     "from": "ch3",
+     "to": "step5"
     }
    ]
   },
@@ -61,15 +79,6 @@
   },
   {
    "from": "projectile-circular",
-   "links": [
-    {
-     "from": "step5",
-     "to": "step0"
-    }
-   ]
-  },
-  {
-   "from": "relativity",
    "links": [
     {
      "from": "step5",

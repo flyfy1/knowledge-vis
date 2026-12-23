@@ -33,6 +33,18 @@ const pjBefore = fs.existsSync(pjFile) ? fs.readFileSync(pjFile, 'utf8') : null;
 const pjOld = pjBefore != null ? JSON.parse(pjBefore) : null;
 if (pjOld && pjOld.layout) { console.error(sitePath + ' already has page.json with a layout (already migrated)'); process.exit(1); }
 
+// --framed (§3d): the page keeps its own HTML frame and only its strings move to Markdown. For pages whose head, hero
+// or sections differ from the essay layout, where rebuilding them on the layout would change what readers get.
+if (args.includes('--framed')) {
+  let r;
+  try { r = require('./lib/framed.cjs').convertFramed(dir, { root }); } catch (e) { console.error(`convert ${page.slug}: ${e.message}`); process.exit(1); }
+  if (!r.ok) { console.error(r.problems.slice(0, 20).map(p => 'MISMATCH ' + p).join('\n')); process.exit(1); }
+  console.log(`converted framed ${r.slug}: ${r.summary}; round trip: index.html byte-identical apart from the GENERATED line, string tables equal in zh and en`);
+  console.log('commit trailers:');
+  for (const d of r.derived) console.log('Derived-From: ' + d);
+  process.exit(0);
+}
+
 // A lesson (Phase 3, specs/site-template.md §3c): strings in an i18n.js STR table, steps in <section id="stepN">.
 // The same command converts it, through scripts/lib/lesson.cjs, so conversions keep one Built-By line.
 if (!fs.existsSync(path.join(dir, 'copy.zh.js')) && (fs.existsSync(path.join(dir, 'i18n.js')) || /class="step-nav/.test(fs.readFileSync(path.join(dir, 'index.html'), 'utf8')))) {

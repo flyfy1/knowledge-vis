@@ -138,7 +138,7 @@ s3k: Where the carbon goes
 s3cv: A stacked bar splitting cumulative emissions into air, land and ocean
 :::
 
-**Why can the ocean not just take it all?** Most CO₂ that dissolves in seawater is held only by reacting with carbonate, and each bit used leaves less for the next. As a result, every extra 1% of carbon in surface water pushes CO₂ back into the air about 10% harder. This multiplier is called the **buffer factor**, or Revelle factor, and the model here uses 10. So the surface soon comes back into balance with the air, and the rest has to wait for slow mixing into the deep ocean. {#s3b .explain}
+**Why can the ocean not just take it all?** Most CO₂ that dissolves in seawater is held only by reacting with carbonate, and each bit used leaves less for the next. As a result, every extra 1% of carbon in surface water pushes CO₂ back into the air about 10% harder. This multiplier is called the **buffer factor**, or Revelle factor, and the model here uses 10. So the surface soon comes back into balance with the air, and the rest has to wait for slow mixing into the deep ocean. One trip through the deep sea takes about a thousand years; see [[how-ocean-currents-work#ch5|What Causes Ocean Currents?, chapter 5]]. {#s3b .explain}
 
 ## If emissions stopped suddenly, would CO₂ fall back right away? {#step4 h2=s4t pre=1}
 

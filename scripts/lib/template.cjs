@@ -72,10 +72,12 @@ function createSite(root = REPO_ROOT) {
     cats: w.KNOWLEDGE_CATEGORIES || [], subs: w.KNOWLEDGE_SUBTOPICS || {},
     dirOf: p => path.join(root, p.path),
     isMigrated: p => isTemplateDir(path.join(root, p.path)),
+    // "framed" pages (§3d) keep their own HTML, without chrome or pre-fill: ids and links are read as on a hand-written page
+    isFramed: p => { try { return JSON.parse(fs.readFileSync(path.join(root, p.path, 'page.json'), 'utf8')).layout === 'framed'; } catch (e) { return false; } },
     anchors(p) {
       if (anchorCache.has(p.slug)) return anchorCache.get(p.slug);
       const d = path.join(root, p.path), set = new Set();
-      for (const f of ['index.html', 'content.zh.md']) {
+      for (const f of site.isFramed(p) ? ['index.html'] : ['index.html', 'content.zh.md']) {
         let s = '';
         try { s = fs.readFileSync(path.join(d, f), 'utf8'); } catch (e) { continue; }
         for (const m of s.matchAll(/\bid="([\w-]+)"/g)) set.add(m[1]);
@@ -475,7 +477,7 @@ function scanLinks(site) {
     // copy.zh.js, so one --all pass is final even when an earlier page in the pass gained a link) and its
     // figures/*.html partials. Its index.html repeats them (pre-fill), and its site.* keys are generated backlinks /
     // related links; neither may feed back.
-    const migrated = site.isMigrated(p);
+    const migrated = site.isMigrated(p) && !site.isFramed(p);
     const figs = migrated && fs.existsSync(path.join(d, 'figures')) ? fs.readdirSync(path.join(d, 'figures')).filter(f => f.endsWith('.html')).sort().map(f => 'figures/' + f) : [];
     // a lesson's ::: html partials sit inside a step: links in figures/<name>.html are credited to that step too
     const partStep = new Map();
@@ -624,6 +626,7 @@ function buildEssay(dir, opts = {}) {
   const sitePath = path.relative(site.root, dir).split(path.sep).join('/') + '/';
   const meta = readJson(path.join(dir, 'page.json'));
   if (meta.layout === 'lesson') return require('./lesson.cjs').buildLesson(dir, opts); // Phase 3 (§3c)
+  if (meta.layout === 'framed') return require('./framed.cjs').buildFramed(dir, opts); // the page's own frame (§3d)
   let page = site.bySlug.get(meta.slug);
   if (!page && site.byPath.has(sitePath)) return { errors: [`page.json slug "${meta.slug}" differs from the slug registered for ${sitePath}: "${site.byPath.get(sitePath).slug}"`], warnings, outputs: {} };
   if (!page) {

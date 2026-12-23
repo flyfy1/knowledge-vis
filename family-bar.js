@@ -1,7 +1,7 @@
 /* Integ Life family bar (@integ-life/ui 0.8.2, vendor/integ-ui-0.8.2/) on every published page (specs/family-bar.md).
    scripts/inject-family-bar.cjs puts <integ-family-bar product="knowledge"> at the start of <body> and loads this
-   module; it is never added to source pages. Layout: [logo ▾ | Knowledge Graph] … [language]. No accounts (no Sign
-   in), no appearance control (the pages have one fixed look each).
+   module; it is never added to source pages. Layout: [logo ▾ | Knowledge Graph] … [language] [Sign in or account]. No
+   appearance control (the pages have one fixed look each).
    - Language goes through the page's own 中 | EN buttons ([data-lang], now hidden): on published pages the
      build-lang-pages.cjs head script turns that click into a move to the other URL (/<path> ↔ /en/<path>); on
      unpinned pages the page's own handler re-renders in place. The bar follows <html lang>.
@@ -40,6 +40,8 @@ function sync() {
   const value = current();
   if (bar.getAttribute('locale') !== value) bar.setAttribute('locale', value);
   bar.setAttribute('name', value === 'zh' ? '知识图谱' : 'Knowledge Graph');
+  // Pages served under /en/ from one file for both languages (my-reading, reader-privacy, offline).
+  if (/^\/en\//.test(location.pathname)) bar.setAttribute('home-href', '/en/');
   bar.language = { value, options: OPTIONS, onChange: setLanguage };
 }
 function dark() {
@@ -57,6 +59,21 @@ function dark() {
   // No background colour (a gradient or image, or none): light body text means a dark page.
   const text = lum(getComputedStyle(document.body).color);
   return text != null && text > 160;
+}
+
+// Reader accounts (specs/reader-accounts.md). For everybody else this is a button and nothing more: reader/ is loaded
+// when somebody presses it, is logged in on this device, or has just come back from the login page.
+const READER = 'rd-7258df9a73'; // bump with any change in reader/ (tests/reader-core.cjs checks it)
+const readerModule = () => import('/reader/main.mjs?v=' + READER);
+function setUpReader() {
+  window.KG_READER_V = READER;
+  const get = (area, key) => { try { return window[area].getItem(key); } catch (e) { return null; } };
+  const who = get('localStorage', 'kg-reader');
+  bar.signIn = { onClick: () => readerModule().then(m => m.prompt()) };
+  if (who) { try { bar.account = { name: JSON.parse(who).name || '·', items: [], onSignOut: null }; } catch (e) { /* the module sorts it out */ } }
+  if (who || get('localStorage', 'kg-reader-logout') || get('sessionStorage', 'kg-reader-login')) {
+    readerModule().then(m => m.start(bar)).then(store => { if (!store) bar.account = null; }).catch(() => { /* offline before the first save */ });
+  }
 }
 
 // Elements moved off the bar by clearBar(): element -> {top (px, as authored), fixed}.
@@ -84,6 +101,7 @@ if (bar && window.top !== window.self) {
     else document.querySelectorAll('button[data-lang]').forEach(el => { if (el.parentElement === group) el.classList.add('kg-lang-hidden'); });
   }
   sync();
+  setUpReader();
   new MutationObserver(sync).observe(root, { attributes: true, attributeFilter: ['lang'] });
   root.classList.add('kg-family-bar');
   root.dataset.familyBar = uiVersion;

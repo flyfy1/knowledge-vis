@@ -1,1 +1,3 @@
-{ "why-planes-fly": { "selector": "#dg-forces svg" } }
+{ "why-planes-fly": { "selector": "#dg-forces svg" },
+  "how-rockets-reach-orbit": { "selector": "#dg-stage svg" }
+}

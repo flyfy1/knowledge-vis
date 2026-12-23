@@ -140,7 +140,8 @@ const STRINGS = {
     "site.crumb.cat": "地球与太空",
     "site.crumb.sub": "天文",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../what-is-a-black-hole/\">黑洞到底是什么</a>：<a href=\"../what-is-a-black-hole/#ch10\">该文第 10 章</a>"
+    "site.bl.1": "<a href=\"../what-is-a-black-hole/\">黑洞到底是什么</a>：<a href=\"../what-is-a-black-hole/#ch10\">该文第 10 章</a>",
+    "site.bl.2": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">火箭原理：在太空怎么加速，为什么要分级</a>：<a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     pageTitle: "Kepler Orbits · Ellipses, Swept Areas and Transits",
@@ -278,7 +279,8 @@ const STRINGS = {
     "site.crumb.cat": "Earth & Space",
     "site.crumb.sub": "Astronomy",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../what-is-a-black-hole/\">What Is a Black Hole, Really?</a>: <a href=\"../what-is-a-black-hole/#ch10\">its chapter 10</a>"
+    "site.bl.1": "<a href=\"../what-is-a-black-hole/\">What Is a Black Hole, Really?</a>: <a href=\"../what-is-a-black-hole/#ch10\">its chapter 10</a>",
+    "site.bl.2": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit</a>: <a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 

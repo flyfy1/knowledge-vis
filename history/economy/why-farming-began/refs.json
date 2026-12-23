@@ -79,15 +79,6 @@
    ]
   },
   {
-   "from": "logistic-growth",
-   "links": [
-    {
-     "from": "step1",
-     "to": "ch8"
-    }
-   ]
-  },
-  {
    "from": "natural-selection",
    "links": [
     {
@@ -137,6 +128,7 @@
   "scarcity-moves",
   "food-web",
   "public-health",
+  "logistic-growth",
   "how-we-know-what-causes-what"
  ],
  "bindings": [

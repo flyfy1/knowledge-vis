@@ -1298,6 +1298,35 @@ chapters.push(
   ['二十四节气', '24 solar terms', CAL + '#ch8'],
   ['为什么有闰月', 'Chinese leap month', CAL + '#ch9'],
 );
+// how-ocean-currents-work (2026-12-23, earth/climate).
+const SEA = 'earth/climate/how-ocean-currents-work/';
+chapters.push(
+  ['洋流是怎么形成的', 'what causes ocean currents', SEA + '#ch1'],
+  ['黑潮', 'Gulf Stream', SEA + '#ch3'],
+  ['温盐环流', 'ocean conveyor belt', SEA + '#ch4'],
+  ['上升流', 'upwelling', SEA + '#ch6'],
+  ['厄尔尼诺和拉尼娜的区别', 'El Niño vs La Niña', SEA + '#ch8'],
+  ['大西洋环流崩溃', 'AMOC collapse', SEA + '#ch9'],
+);
+// how-rockets-reach-orbit (2026-12-23, engineering/flight).
+const ROCKET = 'engineering/flight/how-rockets-reach-orbit/';
+chapters.push(
+  ['火箭方程', 'rocket equation', ROCKET + '#ch2'],
+  ['火箭为什么要分级', 'why do rockets have stages', ROCKET + '#ch4'],
+  ['重力转弯', 'gravity turn', ROCKET + '#ch5'],
+  ['比冲', 'specific impulse', ROCKET + '#ch6'],
+  ['再入大气层', 'heat shield', ROCKET + '#ch8'],
+  ['火箭回收原理', 'reusable rockets', ROCKET + '#ch9'],
+);
+// why-strangers-cooperate (2026-12-23, society/cooperation) owns the tragedy of the commons and the evolution of cooperation; externalities keeps external cost and the Pigouvian tax.
+const COOP = 'society/cooperation/why-strangers-cooperate/';
+chapters.push(
+  ['公地悲剧', 'tragedy of the commons', COOP + '#ch8'],
+  ['以牙还牙', 'tit for tat', COOP + '#ch3'],
+  ['合作的演化', 'evolution of cooperation', COOP + '#ch3'],
+  ['公共品博弈', 'public goods game', COOP + '#ch6'],
+  ['利他惩罚', 'altruistic punishment', COOP + '#ch7'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

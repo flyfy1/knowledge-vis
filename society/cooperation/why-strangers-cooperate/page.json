@@ -1,0 +1,98 @@
+{
+  "slug": "why-strangers-cooperate",
+  "kind": "essay",
+  "created": "2026-12-23",
+  "category": "society",
+  "subtopic": "cooperation",
+  "stage": "senior",
+  "status": "live",
+  "path": "society/cooperation/why-strangers-cooperate/",
+  "tags": [
+    { "zh": "社会", "en": "Society" },
+    { "zh": "合作", "en": "Cooperation" },
+    { "zh": "博弈论", "en": "Game Theory" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261223c",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；实验数字逐条查过来源（部分只读到摘要或转述，见 BRIEF.md），1980 年的比赛数据抄自公开论文，模型与独立程序库核对过并有测试钉住。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; experimental figures were checked against sources (some only in abstract or second-hand, see BRIEF.md), the 1980 tournament scores are copied from an open paper, and the strategy model was compared with an independent library and pinned by tests."
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "dynamicKeys": {
+    "u": [
+      "pct"
+    ],
+    "ch3.n": [
+      "TFT",
+      "ANON",
+      "RAND"
+    ],
+    "ch3.say": [
+      "one",
+      "other",
+      "none"
+    ],
+    "ch4.n": [
+      "tft",
+      "tf2t",
+      "gtft",
+      "wsls",
+      "grim",
+      "davis",
+      "zdg",
+      "allc",
+      "joss",
+      "feld",
+      "extort",
+      "rand",
+      "alld",
+      "you"
+    ],
+    "ch4.say": [
+      "one",
+      "tie",
+      "none",
+      "you"
+    ],
+    "ch5.say": [
+      "up",
+      "mid",
+      "down",
+      "cant"
+    ],
+    "ch6.say": [
+      "down",
+      "hold",
+      "free"
+    ],
+    "ch7.say": [
+      "none",
+      "low",
+      "tipno",
+      "tippay",
+      "tippaya",
+      "anti"
+    ],
+    "ch8.say": [
+      "open",
+      "low",
+      "mid",
+      "ok"
+    ]
+  }
+}

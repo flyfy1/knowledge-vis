@@ -159,7 +159,8 @@ const STR = {
     "site.bl.1": "<a href=\"../gravity-orbits/\">万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走</a>：<a href=\"../gravity-orbits/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../gravity-orbits/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.2": "<a href=\"../what-is-a-black-hole/\">黑洞到底是什么</a>：<a href=\"../what-is-a-black-hole/#ch7\">该文第 7 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../what-is-a-black-hole/#ch10\">该文第 10 章</a>",
     "site.bl.3": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>：<a href=\"../../../philosophy/reasoning/how-science-decides/#ch4\">该文第 4 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.4": "<a href=\"../../../physics/optics/lens/\">凸透镜成像 · 远近变像</a>：<a href=\"../../../physics/optics/lens/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.4": "<a href=\"../../../physics/modern/relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../../../physics/modern/relativity/#step9\">该课第 9 步</a>",
+    "site.bl.5": "<a href=\"../../../physics/optics/lens/\">凸透镜成像 · 远近变像</a>：<a href=\"../../../physics/optics/lens/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -319,7 +320,8 @@ const STR = {
     "site.bl.1": "<a href=\"../gravity-orbits/\">Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape</a>: <a href=\"../gravity-orbits/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../gravity-orbits/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.2": "<a href=\"../what-is-a-black-hole/\">What Is a Black Hole, Really?</a>: <a href=\"../what-is-a-black-hole/#ch7\">its chapter 7</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../what-is-a-black-hole/#ch10\">its chapter 10</a>",
     "site.bl.3": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>: <a href=\"../../../philosophy/reasoning/how-science-decides/#ch4\">its chapter 4</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.4": "<a href=\"../../../physics/optics/lens/\">The Convex Lens · Near or Far, the Image Transforms</a>: <a href=\"../../../physics/optics/lens/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.4": "<a href=\"../../../physics/modern/relativity/\">Special Relativity and Time Dilation, Explained Visually</a>: <a href=\"../../../physics/modern/relativity/#step9\">its step 9</a>",
+    "site.bl.5": "<a href=\"../../../physics/optics/lens/\">The Convex Lens · Near or Far, the Image Transforms</a>: <a href=\"../../../physics/optics/lens/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let currentLang = 'en';

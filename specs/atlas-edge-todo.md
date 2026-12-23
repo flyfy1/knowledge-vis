@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2350 linked page pairs · 1477 covered by an atlas edge · 14 with no concept on one side · **859 to do**.
+2407 linked page pairs · 1514 covered by an atlas edge · 14 with no concept on one side · **879 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -96,7 +96,7 @@ anchor; a link to the page top has no anchor).
 - `how-soy-sauce-gets-its-flavor#ch7` → `titration-curves`: amino-acid-nitrogen-label → ?
 - `how-soy-sauce-gets-its-flavor#ch10` → `titration-curves`
 
-## 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor → 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From
+## 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
 
 - `how-soy-sauce-gets-its-flavor#ch10` → `logistic-growth`
 
@@ -360,6 +360,10 @@ anchor; a link to the page top has no anchor).
 - `inverted-pendulum#step2` → `lti-systems#step2`: feedback → impulse
 - `inverted-pendulum#step6` → `lti-systems#step3`: ? → lti
 
+## 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls → 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit
+
+- `inverted-pendulum#step6` → `how-rockets-reach-orbit#ch9`: ? → booster-reuse-economics
+
 ## 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls → 拉普拉斯与 ROC · 给频率配一个寿命 / Laplace Transform & ROC · Giving Frequencies a Lifespan
 
 - `inverted-pendulum#step6` → `laplace#step4`: ? → poles
@@ -367,6 +371,10 @@ anchor; a link to the page top has no anchor).
 ## 采样与混叠 · 偷看得太懒，就会看错 / Sampling & Aliasing · Peek Too Lazily and You'll See It Wrong → 卷积 · 一步一交互 / Convolution · One Interaction at a Time
 
 - `sampling#step6` → `convolution#step4`
+
+## 单位圆：sin、cos、tan 的定义、数值表与图像 / Unit Circle Explained: Sin, Cos, Tan Chart and Graphs → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
+
+- `trigonometry#step5` → `sound-waves`
 
 ## 蒙特卡洛 · 撒豆子算 π / Monte Carlo · Counting π with Scattered Beans → 卷积 · 一步一交互 / Convolution · One Interaction at a Time
 
@@ -381,7 +389,7 @@ anchor; a link to the page top has no anchor).
 
 - `laplace#step6` → `sampling#step4`
 
-## Z 变换 · 把 s 平面卷成单位圆 / The Z-Transform · Rolling the s-Plane into the Unit Circle → 三角函数 · 单位圆 / Trigonometric Functions · The Unit Circle
+## Z 变换 · 把 s 平面卷成单位圆 / The Z-Transform · Rolling the s-Plane into the Unit Circle → 单位圆：sin、cos、tan 的定义、数值表与图像 / Unit Circle Explained: Sin, Cos, Tan Chart and Graphs
 
 - `z-transform#step6` → `trigonometry#step0`
 
@@ -542,7 +550,7 @@ anchor; a link to the page top has no anchor).
 
 - `complex-numbers#step6` → `eigenvectors#step2`
 
-## 驻波：形成、波节与波腹、公式和常见例子 / Standing Waves: Nodes, Antinodes, Equations and Examples → 三角函数 · 单位圆 / Trigonometric Functions · The Unit Circle
+## 驻波：形成、波节与波腹、公式和常见例子 / Standing Waves: Nodes, Antinodes, Equations and Examples → 单位圆：sin、cos、tan 的定义、数值表与图像 / Unit Circle Explained: Sin, Cos, Tan Chart and Graphs
 
 - `standing-wave#step0` → `trigonometry#step2`
 - `standing-wave#step6` → `trigonometry#step2`
@@ -595,9 +603,14 @@ anchor; a link to the page top has no anchor).
 
 - `photosynthesis#step6` → `mass-conservation#step1`
 
-## 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From → 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance
+## 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve) → 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains
 
-- `logistic-growth#step5` → `chemical-equilibrium#step2`
+- `logistic-growth#step0` → `sequences-series#step2`
+- `logistic-growth#step5` → `sequences-series#step2`
+
+## 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve) → 人口为什么会变少、变老 / Why Populations Shrink and Age
+
+- `logistic-growth#step9` → `why-fewer-babies`
 
 ## 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance → 缓冲溶液：原理、pH 计算公式和算例 / Buffer Solutions: How They Work, pH Formula and Examples
 
@@ -634,7 +647,7 @@ anchor; a link to the page top has no anchor).
 
 ## 轨道运动 · 椭圆、速度与凌日 / Orbital Motion · Ellipses, Speed & Transits → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
 
-- `kepler-orbits#step0` → `seasons-orbit#step0`
+- `kepler-orbits#step0` → `seasons-orbit#step0`: kepler-orbits → ?
 - `kepler-orbits#step6` → `seasons-orbit#step0`
 
 ## 轨道运动 · 椭圆、速度与凌日 / Orbital Motion · Ellipses, Speed & Transits → 黑体辐射 · 热的物体为什么发光 / Blackbody Radiation · Why Hot Things Glow
@@ -752,7 +765,7 @@ anchor; a link to the page top has no anchor).
 
 - `food-web#step5` → `photosynthesis#step1`: ? → photosynthesis
 
-## 食物网 / Food Webs → 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From
+## 食物网 / Food Webs → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
 
 - `food-web#step5` → `logistic-growth#step3`
 
@@ -1171,7 +1184,7 @@ anchor; a link to the page top has no anchor).
 
 - `cnn-feature-maps#step5` → `backpropagation#step0`
 
-## 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money → 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From
+## 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
 
 - `compound-interest#step6` → `logistic-growth#step0`
 
@@ -1196,7 +1209,7 @@ anchor; a link to the page top has no anchor).
 
 - `expected-value#step5` → `bandit-arms#step0`
 
-## 外部性与公地悲剧 · 账记在谁头上 / Externalities & the Tragedy of the Commons · Who Pays the Bill → 气候反馈 · 一笔一笔对上能量账 / Climate Feedback · Balance the Energy Ledger
+## 外部性与庇古税 · 账记在谁头上 / Externalities and Pigouvian Taxes · Who Pays the Bill → 气候反馈 · 一笔一笔对上能量账 / Climate Feedback · Balance the Energy Ledger
 
 - `externalities#step5` → `climate-feedback#step0`
 
@@ -1246,7 +1259,7 @@ anchor; a link to the page top has no anchor).
 
 - `newton-method#step5` → `gradient-descent#step0`: ? → gradient-descent
 
-## 微分方程相图 · 捕食者与猎物的回路 / ODE Phase Portraits · Predators and Prey in a Loop → 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From
+## 微分方程相图 · 捕食者与猎物的回路 / ODE Phase Portraits · Predators and Prey in a Loop → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
 
 - `ode-phase-portraits#step5` → `logistic-growth#step2`: ? → logistic-growth
 
@@ -1271,7 +1284,7 @@ anchor; a link to the page top has no anchor).
 
 - `poisson-process#step5` → `central-limit-theorem#step3`: ? → variance
 
-## 囚徒困境与演化博弈 · 合作怎样活下来 / The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives → 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From
+## 囚徒困境与演化博弈 · 合作怎样活下来 / The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
 
 - `prisoners-dilemma#step5` → `logistic-growth#step2`: ? → logistic-growth
 
@@ -1299,17 +1312,28 @@ anchor; a link to the page top has no anchor).
 
 - `regression-correlation#step5` → `statistical-inference#step1`: ? → confidence-interval
 
-## 狭义相对论 · 同时性的线倾斜了 / Special Relativity · The Lines of “Now” Tilt → 多普勒效应 · 驶近变尖，驶远变沉 / The Doppler Effect · Higher as It Approaches, Lower as It Leaves
+## 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually → 速度与 v-t 图 · 面积就是路 / Speed and the v–t Graph · Area Is Distance
 
-- `relativity#step5` → `doppler-effect#step0`
+- `relativity#step1` → `velocity-vt#step0`: relativity → ?
+- `relativity#step7` → `velocity-vt#step0`
 
-## 狭义相对论 · 同时性的线倾斜了 / Special Relativity · The Lines of “Now” Tilt → 光电效应 · 光是一份一份的 / The Photoelectric Effect · Light Comes in Packets
+## 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually → 多普勒效应 · 驶近变尖，驶远变沉 / The Doppler Effect · Higher as It Approaches, Lower as It Leaves
 
-- `relativity#step5` → `photoelectric-effect#step0`
+- `relativity#step4` → `doppler-effect#step1`
+- `relativity#step7` → `doppler-effect#step1`
 
-## 狭义相对论 · 同时性的线倾斜了 / Special Relativity · The Lines of “Now” Tilt → 牛顿运动定律 · F = ma 是调出来的 / Newton’s Laws of Motion · F = ma, Tuned by Hand
+## 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually → 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger
 
-- `relativity#step5` → `newton-laws#step0`
+- `relativity#step5` → `mechanical-energy#step5`
+- `relativity#step7` → `mechanical-energy#step5`
+
+## 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually → 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens
+
+- `relativity#step9` → `gravitational-lensing`
+
+## 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually → 抛体与圆周 · 一直在掉，但总掉不到地上 / Projectiles & Circular Motion · Always Falling, Never Landing
+
+- `relativity#step7` → `projectile-circular#step5`
 
 ## 风险池化与保险 · 一万人各摊一点 / Risk Pooling & Insurance · Ten Thousand People Each Chip In → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
 
@@ -1490,7 +1514,7 @@ anchor; a link to the page top has no anchor).
 
 - `how-evolution-works#ch2` → `body-in-balance#ch8`: sources-of-genetic-variation → antibiotic-selection-window
 
-## 进化是怎么发生的 / How Evolution Works → 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From
+## 进化是怎么发生的 / How Evolution Works → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
 
 - `how-evolution-works#ch3` → `logistic-growth#step2`: selection-coefficient-fixation → logistic-growth
 
@@ -2336,6 +2360,15 @@ anchor; a link to the page top has no anchor).
 
 - `what-causes-tides#ch4` → `how-calendars-keep-time#ch7`: spring-neap-tides → ?
 
+## 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day? → 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ
+
+- `what-causes-tides#ch5` → `how-ocean-currents-work#ch8`: amphidromic-rotating-tides → el-nino-bjerknes-feedback
+
+## 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ → 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day?
+
+- `how-ocean-currents-work` → `what-causes-tides`
+- `how-ocean-currents-work#ch8` → `what-causes-tides#ch5`: el-nino-bjerknes-feedback → amphidromic-rotating-tides
+
 ## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
 
 - `what-magnitude-means#ch3` → `sound-waves#step1`: intensity-attenuation → sound-waves
@@ -2458,7 +2491,7 @@ anchor; a link to the page top has no anchor).
 - `why-a-few-firms-win#ch3` → `prisoners-dilemma`: cournot-bertrand-hhi → ?
 - `why-a-few-firms-win#ch13` → `prisoners-dilemma`
 
-## 为什么总是少数几家公司拿走整个市场 / Why Do a Few Companies End Up Owning Whole Markets? → 外部性与公地悲剧 · 账记在谁头上 / Externalities & the Tragedy of the Commons · Who Pays the Bill
+## 为什么总是少数几家公司拿走整个市场 / Why Do a Few Companies End Up Owning Whole Markets? → 外部性与庇古税 · 账记在谁头上 / Externalities and Pigouvian Taxes · Who Pays the Bill
 
 - `why-a-few-firms-win#ch13` → `externalities`
 
@@ -2554,7 +2587,7 @@ anchor; a link to the page top has no anchor).
 
 - `where-taxes-fall#ch5` → `why-the-rich-get-richer#ch9`: marginal-average-tax-rate → ?
 
-## 税和限价：写在谁头上，落在谁头上 / Where Taxes and Price Caps Really Fall → 外部性与公地悲剧 · 账记在谁头上 / Externalities & the Tragedy of the Commons · Who Pays the Bill
+## 税和限价：写在谁头上，落在谁头上 / Where Taxes and Price Caps Really Fall → 外部性与庇古税 · 账记在谁头上 / Externalities and Pigouvian Taxes · Who Pays the Bill
 
 - `where-taxes-fall#ch7` → `externalities#step3`: ? → externalities
 
@@ -2563,6 +2596,32 @@ anchor; a link to the page top has no anchor).
 - `who-pays-a-tariff` → `scarcity-moves#c3`: ? → comparative-advantage
 - `who-pays-a-tariff#ch4` → `scarcity-moves#c3`: ? → comparative-advantage
 - `who-pays-a-tariff#ch4` → `scarcity-moves#c1`: ? → opportunity-cost
+
+## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 飞机为什么能飞 / How Do Planes Fly?
+
+- `how-rockets-reach-orbit#ch1` → `why-planes-fly#ch8`
+- `how-rockets-reach-orbit#ch2` → `why-planes-fly#ch9`: rocket-equation-delta-v → breguet-range
+
+## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 燃烧三要素（火三角）：可燃物、氧气、温度与灭火原理 / The Fire Triangle: Fuel, Oxygen, Heat, and How to Break It
+
+- `how-rockets-reach-orbit#ch1` → `combustion-triangle#step3`: ? → combustion-triangle
+
+## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 轨道运动 · 椭圆、速度与凌日 / Orbital Motion · Ellipses, Speed & Transits
+
+- `how-rockets-reach-orbit#ch7` → `kepler-orbits#step2`
+
+## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 黑体辐射 · 热的物体为什么发光 / Blackbody Radiation · Why Hot Things Glow
+
+- `how-rockets-reach-orbit#ch8` → `blackbody-radiation#step0`: reentry-heating → ?
+
+## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls
+
+- `how-rockets-reach-orbit#ch9` → `inverted-pendulum#step6`: booster-reuse-economics → ?
+
+## 飞机为什么能飞 / How Do Planes Fly? → 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit
+
+- `why-planes-fly#ch8` → `how-rockets-reach-orbit#ch1`
+- `why-planes-fly#ch9` → `how-rockets-reach-orbit#ch2`: breguet-range → rocket-equation-delta-v
 
 ## 飞机为什么能飞 / How Do Planes Fly? → 大气环流与季风 · 风从哪里来 / Atmospheric Circulation & Monsoons · Where Winds Come From
 
@@ -2922,7 +2981,7 @@ anchor; a link to the page top has no anchor).
 - `why-the-industrial-revolution-started-in-britain#ch7` → `why-some-countries-got-rich#ch7`: steam-engine-duty-efficiency → wrights-law-cost-curve
 - `why-the-industrial-revolution-started-in-britain#ch8` → `why-some-countries-got-rich#ch10`
 
-## 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain → 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From
+## 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
 
 - `why-the-industrial-revolution-started-in-britain#ch1` → `logistic-growth`: malthusian-trap → ?
 
@@ -3278,7 +3337,7 @@ anchor; a link to the page top has no anchor).
 - `what-travels-through-empty-space#ch1` → `magnetic-force`: em-field-as-real-thing → ?
 - `what-travels-through-empty-space#ch13` → `magnetic-force`
 
-## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 狭义相对论 · 同时性的线倾斜了 / Special Relativity · The Lines of “Now” Tilt
+## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually
 
 - `what-travels-through-empty-space#ch3` → `relativity`: em-wave-equation → ?
 - `what-travels-through-empty-space#ch13` → `relativity`
@@ -3575,9 +3634,37 @@ anchor; a link to the page top has no anchor).
 
 - `why-we-go-along#ch2` → `same-votes-different-winner#ch9`: informational-normative-influence → condorcet-jury-theorem
 
+## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 陌生人为什么能合作 / Why Strangers Cooperate
+
+- `why-we-go-along#ch6` → `why-strangers-cooperate#ch6`: pluralistic-ignorance → public-goods-game
+
 ## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 
 - `why-we-go-along#ch9` → `how-we-know-what-causes-what#ch6`: ? → statistical-power-replication
+
+## 陌生人为什么能合作 / Why Strangers Cooperate → 博弈论 · 先看对手会怎么选 / Game Theory · Look at the Other Choice First
+
+- `why-strangers-cooperate#ch1` → `game-theory`
+
+## 陌生人为什么能合作 / Why Strangers Cooperate → 进化是怎么发生的 / How Evolution Works
+
+- `why-strangers-cooperate#ch4` → `how-evolution-works`: reciprocity-with-errors → ?
+
+## 陌生人为什么能合作 / Why Strangers Cooperate → 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others
+
+- `why-strangers-cooperate#ch6` → `why-we-go-along#ch6`: public-goods-game → pluralistic-ignorance
+
+## 陌生人为什么能合作 / Why Strangers Cooperate → 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns
+
+- `why-strangers-cooperate#ch7` → `how-small-choices-become-big-patterns#ch2`: costly-punishment → threshold-cascade
+
+## 陌生人为什么能合作 / Why Strangers Cooperate → 一条健康新闻该信几分 / How to Read a Medical Study
+
+- `why-strangers-cooperate#ch9` → `how-to-read-a-medical-study`
+
+## 陌生人为什么能合作 / Why Strangers Cooperate → 机制设计与拍卖 · 报价如何改变结果 / Mechanism Design & Auctions · How Bids Change Outcomes
+
+- `why-strangers-cooperate#ch11` → `mechanism-design`
 
 ## 基尼系数是什么意思：贫富差距是怎么拉开的 / Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer → 房价为什么这么贵 / Why Housing Costs So Much
 
@@ -3605,7 +3692,7 @@ anchor; a link to the page top has no anchor).
 - `why-fewer-babies#ch1` → `how-long-will-the-money-last#ch6`: ? → survival-curve-gompertz
 - `why-fewer-babies#ch8` → `how-long-will-the-money-last#ch7`: ? → longevity-risk-annuity
 
-## 人口为什么会变少、变老 / Why Populations Shrink and Age → 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From
+## 人口为什么会变少、变老 / Why Populations Shrink and Age → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
 
 - `why-fewer-babies#ch5` → `logistic-growth#step2`: demographic-transition → logistic-growth
 
