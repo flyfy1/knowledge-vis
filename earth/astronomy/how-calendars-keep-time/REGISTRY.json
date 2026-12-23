@@ -1,0 +1,254 @@
+{
+  "slug": "how-calendars-keep-time",
+  "path": "earth/astronomy/how-calendars-keep-time/",
+  "category": "earth",
+  "subtopic": "astronomy",
+  "stage": "senior",
+  "title": {
+    "zh": "农历是怎么算的：闰年、闰月和二十四节气",
+    "en": "Why Do We Have Leap Years? How Solar and Lunar Calendars Work"
+  },
+  "desc": {
+    "zh": "农历每月从朔日开始，闰月加在没有中气的月份。从一年为什么不是整数天讲起，说清公历闰年、伊斯兰历、希伯来历、二十四节气和 2033 年闰十一月，附 1929—2100 年公历农历换算。",
+    "en": "A year is 365.2422 days, so calendars add leap days or leap months. See how the Gregorian, Islamic, Hebrew and Chinese calendars and the 24 solar terms work."
+  },
+  "tags": [
+    {
+      "zh": "历法",
+      "en": "Calendars"
+    },
+    {
+      "zh": "闰年",
+      "en": "Leap Years"
+    },
+    {
+      "zh": "二十四节气",
+      "en": "Solar Terms"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "leap-year-rule",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "闰年：为什么四年多一天",
+        "en": "Leap years"
+      },
+      "desc": {
+        "zh": "四季一轮是 365.2422 天，零头攒够一天就加一个闰日。四年加一次略多，所以逢百年不加、逢四百年再加。",
+        "en": "The seasons take 365.2422 days, so the leftover is saved up and added as a leap day. Every four years is slightly too often, so three century years in four are skipped."
+      },
+      "aliases": {
+        "zh": [
+          "闰年",
+          "为什么要有闰年",
+          "闰年怎么算",
+          "回归年",
+          "为什么 2000 年是闰年"
+        ],
+        "en": [
+          "leap year",
+          "why do we have leap years",
+          "why do we have leap years every four years",
+          "leap day",
+          "tropical year"
+        ]
+      },
+      "relatedPages": [
+        "seasons-orbit",
+        "day-night-rotation"
+      ]
+    },
+    {
+      "id": "lunisolar-calendar",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "阳历、阴历和阴阳合历",
+        "en": "Solar, lunar and lunisolar calendars"
+      },
+      "desc": {
+        "zh": "十二个朔望月比一年少约 11 天。日历可以守住太阳、守住月亮，或者用闰月两样都守住；19 年大约等于 235 个月。",
+        "en": "Twelve lunar months fall about 11 days short of a year. A calendar can keep the Sun, keep the Moon, or keep both with leap months; 19 years are almost exactly 235 months."
+      },
+      "aliases": {
+        "zh": [
+          "阴阳合历",
+          "阴历和阳历的区别",
+          "朔望月",
+          "默冬章",
+          "十九年七闰",
+          "希伯来历"
+        ],
+        "en": [
+          "lunisolar calendar",
+          "lunar calendar",
+          "solar calendar vs lunar calendar",
+          "synodic month",
+          "Metonic cycle",
+          "Hebrew calendar"
+        ]
+      },
+      "relatedPages": [
+        "moon-phases",
+        "seasons-orbit"
+      ]
+    },
+    {
+      "id": "gregorian-reform-1582",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "格里高利历改革",
+        "en": "The Gregorian calendar reform"
+      },
+      "desc": {
+        "zh": "1582 年去掉十天，并让每 400 年少三个闰日，春分因此回到 3 月 21 日前后。各地改历的时间不同。",
+        "en": "In 1582 ten days were dropped and three leap days in every 400 years were abolished, which returned the equinox to about 21 March. Countries changed at different times."
+      },
+      "aliases": {
+        "zh": [
+          "格里高利历",
+          "儒略历",
+          "1582 年消失的十天",
+          "公历的由来"
+        ],
+        "en": [
+          "Gregorian calendar",
+          "Julian calendar",
+          "ten lost days of 1582",
+          "give us our eleven days"
+        ]
+      },
+      "relatedPages": [
+        "seasons-orbit"
+      ]
+    },
+    {
+      "id": "islamic-lunar-calendar",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "伊斯兰历：只跟月亮的历法",
+        "en": "The Islamic calendar"
+      },
+      "desc": {
+        "zh": "每年十二个月，不加闰月，所以斋月每年提前约 11 天，约 33 年走遍四季。月初传统上以看见新月牙为准，各地可能不同。",
+        "en": "Twelve months a year and no leap month, so Ramadan moves about 11 days earlier each year and goes round the seasons in about 33 years. By tradition a month begins when the crescent is seen, and places can differ."
+      },
+      "aliases": {
+        "zh": [
+          "伊斯兰历",
+          "斋月为什么每年提前",
+          "回历",
+          "见月"
+        ],
+        "en": [
+          "Islamic calendar",
+          "why does Ramadan change every year",
+          "Hijri calendar",
+          "crescent sighting"
+        ]
+      },
+      "relatedPages": [
+        "moon-phases"
+      ]
+    },
+    {
+      "id": "twenty-four-solar-terms",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "二十四节气",
+        "en": "The 24 solar terms"
+      },
+      "desc": {
+        "zh": "太阳在黄道上每走 15 度是一个节气，和月亮无关。冬天约 14.7 天走一格，夏天约 15.7 天。",
+        "en": "A solar term begins each time the Sun moves 15 degrees along the ecliptic; the Moon plays no part. A step takes about 14.7 days in winter and 15.7 in summer."
+      },
+      "aliases": {
+        "zh": [
+          "二十四节气",
+          "节气是怎么来的",
+          "中气",
+          "黄经",
+          "节气是阳历还是阴历"
+        ],
+        "en": [
+          "24 solar terms",
+          "Chinese solar terms",
+          "ecliptic longitude",
+          "zhongqi",
+          "Qingming date"
+        ]
+      },
+      "relatedPages": [
+        "seasons-orbit",
+        "gravity-orbits",
+        "kepler-orbits"
+      ]
+    },
+    {
+      "id": "chinese-leap-month",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "农历的闰月",
+        "en": "The Chinese leap month"
+      },
+      "desc": {
+        "zh": "两个冬至月之间有 13 个月时，第一个没有中气的月是闰月。2033 年因此闰十一月，而不是闰七月。",
+        "en": "When 13 months run from one winter-solstice month to the next, the first with no major solar term is the leap month. That is why 2033 has a leap month 11, not a leap month 7."
+      },
+      "aliases": {
+        "zh": [
+          "闰月",
+          "为什么有闰月",
+          "农历是怎么算的",
+          "无中气置闰",
+          "2033 年闰十一月",
+          "农历生日怎么算"
+        ],
+        "en": [
+          "Chinese leap month",
+          "Chinese lunar calendar",
+          "how does the Chinese calendar work",
+          "leap month",
+          "2033 problem",
+          "Chinese New Year date"
+        ]
+      },
+      "relatedPages": [
+        "moon-phases",
+        "seasons-orbit"
+      ]
+    },
+    {
+      "id": "calendar-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "历法里还没定下来的事（2026）",
+        "en": "What is still unsettled in calendars (2026)"
+      },
+      "desc": {
+        "zh": "闰秒从 2027 年停用；离半夜太近的朔还不能写死；统一的伊斯兰历仍在商量。",
+        "en": "Leap seconds end in 2027; new Moons too close to midnight cannot yet be dated; a shared Islamic calendar is still being discussed."
+      },
+      "aliases": {
+        "zh": [
+          "闰秒",
+          "闰秒取消",
+          "农历 2057 年"
+        ],
+        "en": [
+          "leap second",
+          "leap second abolished",
+          "global Islamic calendar"
+        ]
+      },
+      "relatedPages": [
+        "day-night-rotation",
+        "moon-phases"
+      ]
+    }
+  ]
+}
