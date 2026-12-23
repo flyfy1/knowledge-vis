@@ -85,7 +85,7 @@ say.stall: Normally every command finishes in microseconds, but once request #3 
 
 Under the default 50% hot-key contention, the lock-free loop sustains {=ch1.loopKops} kops/s while 4 mutex-locked threads drop to {=ch1.lock4Kops} kops/s; injecting one 2 ms `KEYS *` stall blocks all {=ch1.blocked} queued requests behind it for {=ch1.slowP99} ms. That trade-off explains both Redis's speed and its golden rule: never run O(N) scans inside the command loop.
 
-Model limits: this analytical model approximates mutex overhead as serialized critical-section fraction plus cache-line bounce; real throughput also depends on socket I/O framing (chapter 6) and OS scheduler load. {.take}
+Model limits: this analytical model approximates mutex overhead as serialized critical-section fraction plus cache-line bounce; real throughput also depends on socket I/O framing (chapter 6) and OS scheduler load. For other ways to do without locks by handling one thing at a time, see [[why-concurrent-programs-break#ch7|Why Concurrent Programs Break, chapter 7]]. {.take}
 
 ## RESP2 / RESP3 Framing & Pipelining {#ch2}
 

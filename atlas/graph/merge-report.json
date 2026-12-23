@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1501,
-    "edges": 2651,
+    "nodes": 1521,
+    "edges": 2693,
     "trails": 14,
     "questions": 124,
-    "fragments": 317
+    "fragments": 320
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -3064,6 +3064,99 @@
         "kernel-bypass",
         "os-hardware-frontier",
         "io-troubleshooting"
+      ]
+    },
+    {
+      "concept": "b-tree-fanout",
+      "page": "binary-search",
+      "taughtBy": [
+        "binary-search"
+      ]
+    },
+    {
+      "concept": "b-tree-fanout",
+      "page": "how-sqlite-fits-a-database-in-one-file",
+      "taughtBy": [
+        "sqlite-file-format-pages",
+        "sqlite-btree-cells",
+        "sqlite-vdbe-bytecode",
+        "sqlite-rollback-journal-atomic-commit",
+        "sqlite-wal-checkpoint",
+        "sqlite-locking-single-writer",
+        "sqlite-frontier"
+      ]
+    },
+    {
+      "concept": "composite-covering-index",
+      "page": "how-postgresql-runs-a-query",
+      "taughtBy": [
+        "pg-query-pipeline",
+        "pg-cost-planner",
+        "pg-slotted-page-hot",
+        "pg-mvcc-snapshot",
+        "pg-vacuum-xid-wraparound",
+        "pg-shared-buffers-clock",
+        "pg-nbtree-lehman-yao",
+        "pg-hash-join-work-mem",
+        "pg-wal-full-page-writes",
+        "pg-aio-skipscan-pgvector-frontier",
+        "pg-diagnostic-checklist"
+      ]
+    },
+    {
+      "concept": "lsm-tree-compaction",
+      "page": "how-kafka-stores-a-stream",
+      "taughtBy": [
+        "kafka-partitioned-log-segments",
+        "kafka-record-batch-producer",
+        "kafka-page-cache-zero-copy",
+        "kafka-isr-high-watermark",
+        "kafka-consumer-groups-rebalance",
+        "kafka-idempotence-transactions",
+        "kafka-frontier"
+      ]
+    },
+    {
+      "concept": "lsm-tree-compaction",
+      "page": "what-a-drive-is-made-of",
+      "taughtBy": [
+        "block-device-lba-sectors",
+        "hdd-seek-rotation-latency",
+        "smr-shingled-recording-hamr",
+        "nand-cell-levels-slc-qlc",
+        "flash-endurance-ecc-tbw",
+        "flash-translation-layer-gc",
+        "storage-interface-layer-map",
+        "ssd-vs-hdd-latency-bandwidth",
+        "storage-frontier-2026"
+      ]
+    },
+    {
+      "concept": "bloom-filter",
+      "page": "hashing",
+      "taughtBy": [
+        "hashing"
+      ]
+    },
+    {
+      "concept": "rum-amplification-tradeoff",
+      "page": "why-nvme-is-fast",
+      "taughtBy": [
+        "nvme-protocol-overhead",
+        "nvme-pcie-lanes-littles-law",
+        "nvme-64k-queues",
+        "nvme-ring-doorbell-dma",
+        "ssd-nand-channel-parallelism",
+        "ssd-write-amplification-trim",
+        "nvme-polling-vs-interrupts",
+        "nvme-pcie6-zns-gpudirect"
+      ]
+    },
+    {
+      "concept": "storage-engine-frontier",
+      "page": "embeddings",
+      "taughtBy": [
+        "embeddings"
       ]
     },
     {
@@ -11220,6 +11313,142 @@
       ]
     },
     {
+      "concept": "hpa-axis-cortisol-feedback",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "hpa-axis-cortisol-feedback",
+      "page": "inverted-pendulum",
+      "taughtBy": [
+        "feedback"
+      ]
+    },
+    {
+      "concept": "hpa-axis-cortisol-feedback",
+      "page": "pid-control",
+      "taughtBy": [
+        "pid-controller"
+      ]
+    },
+    {
+      "concept": "arousal-performance-inverted-u",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "arousal-performance-inverted-u",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "allostatic-load",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "controllability-learned-helplessness",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "challenge-threat-appraisal",
+      "page": "what-makes-people-happy",
+      "taughtBy": [
+        "life-evaluation-vs-experience",
+        "income-wellbeing-log",
+        "easterlin-paradox-relative-income",
+        "hedonic-adaptation",
+        "peak-end-rule",
+        "happiness-research-frontier"
+      ]
+    },
+    {
+      "concept": "social-gradient-health",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "social-gradient-health",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "stress-research-frontier",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
       "concept": "option-price-inputs-time-value",
       "page": "a-fair-price-for-a-bet",
       "taughtBy": [
@@ -14311,6 +14540,168 @@
       ]
     },
     {
+      "concept": "thread-interleaving-count",
+      "page": "how-cores-share-memory",
+      "taughtBy": [
+        "cache-coherence-problem",
+        "coherence-invariants",
+        "snooping-msi-mesi-moesi",
+        "directory-coherence",
+        "lost-update-race",
+        "atomic-instructions",
+        "contended-cache-line",
+        "sequential-consistency-store-buffer",
+        "tso-weak-ordering-fences",
+        "spinlock-scaling",
+        "coherence-frontier-2026",
+        "shared-data-checklist"
+      ]
+    },
+    {
+      "concept": "thread-interleaving-count",
+      "page": "how-an-os-shares-a-cpu",
+      "taughtBy": [
+        "process-thread-model",
+        "scheduling-turnaround-response",
+        "multilevel-feedback-queue",
+        "proportional-share-scheduling",
+        "priority-inversion",
+        "scheduling-frontier"
+      ]
+    },
+    {
+      "concept": "mutex-critical-section",
+      "page": "how-cores-share-memory",
+      "taughtBy": [
+        "cache-coherence-problem",
+        "coherence-invariants",
+        "snooping-msi-mesi-moesi",
+        "directory-coherence",
+        "lost-update-race",
+        "atomic-instructions",
+        "contended-cache-line",
+        "sequential-consistency-store-buffer",
+        "tso-weak-ordering-fences",
+        "spinlock-scaling",
+        "coherence-frontier-2026",
+        "shared-data-checklist"
+      ]
+    },
+    {
+      "concept": "mutex-critical-section",
+      "page": "how-an-os-shares-a-cpu",
+      "taughtBy": [
+        "process-thread-model",
+        "scheduling-turnaround-response",
+        "multilevel-feedback-queue",
+        "proportional-share-scheduling",
+        "priority-inversion",
+        "scheduling-frontier"
+      ]
+    },
+    {
+      "concept": "condition-variable-semaphore",
+      "page": "how-an-os-shares-a-cpu",
+      "taughtBy": [
+        "process-thread-model",
+        "scheduling-turnaround-response",
+        "multilevel-feedback-queue",
+        "proportional-share-scheduling",
+        "priority-inversion",
+        "scheduling-frontier"
+      ]
+    },
+    {
+      "concept": "deadlock-four-conditions",
+      "page": "graph-algorithms",
+      "taughtBy": [
+        "graph-algorithms"
+      ]
+    },
+    {
+      "concept": "deadlock-four-conditions",
+      "page": "markov-chains",
+      "taughtBy": [
+        "markov-chains"
+      ]
+    },
+    {
+      "concept": "deadlock-four-conditions",
+      "page": "how-a-database-keeps-its-promises",
+      "taughtBy": [
+        "acid-transaction",
+        "isolation-anomalies",
+        "serializability-conflict-graph",
+        "snapshot-isolation-write-skew",
+        "write-ahead-log-recovery",
+        "transaction-frontier"
+      ]
+    },
+    {
+      "concept": "lock-free-cas-aba",
+      "page": "how-cores-share-memory",
+      "taughtBy": [
+        "cache-coherence-problem",
+        "coherence-invariants",
+        "snooping-msi-mesi-moesi",
+        "directory-coherence",
+        "lost-update-race",
+        "atomic-instructions",
+        "contended-cache-line",
+        "sequential-consistency-store-buffer",
+        "tso-weak-ordering-fences",
+        "spinlock-scaling",
+        "coherence-frontier-2026",
+        "shared-data-checklist"
+      ]
+    },
+    {
+      "concept": "message-passing-csp-actors",
+      "page": "how-v8-runs-javascript",
+      "taughtBy": [
+        "v8-tiered-pipeline",
+        "v8-pointer-tagging-compression",
+        "v8-hidden-classes-map",
+        "v8-inline-caches",
+        "v8-ignition-bytecode",
+        "v8-deoptimization-osr",
+        "v8-elements-kind",
+        "v8-orinoco-gc",
+        "v8-eventloop-microtasks",
+        "v8-turboshaft-sandbox-jspi-frontier"
+      ]
+    },
+    {
+      "concept": "message-passing-csp-actors",
+      "page": "how-redis-answers-in-microseconds",
+      "taughtBy": [
+        "redis-event-loop",
+        "redis-resp-pipelining",
+        "redis-embstr-listpack-encodings",
+        "redis-incremental-rehash",
+        "redis-zset-skiplist",
+        "redis-io-threads",
+        "redis-bgsave-cow-aof",
+        "redis-active-expire",
+        "redis-approx-lru-morris-lfu",
+        "redis-hash-slots",
+        "redis-scan-reverse-cursor",
+        "redis-vector-sets-frontier"
+      ]
+    },
+    {
+      "concept": "concurrency-frontier",
+      "page": "how-machines-agree",
+      "taughtBy": [
+        "two-generals-flp",
+        "quorums-and-paxos",
+        "raft-consensus",
+        "linearizability-consistency",
+        "cap-pacelc-leases",
+        "consensus-frontier"
+      ]
+    },
+    {
       "concept": "cooking-time-thickness",
       "page": "thermodynamics",
       "taughtBy": [
@@ -16543,13 +16934,13 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3337933,
+  "sizeBytes": 3380945,
   "questionsBytes": 173006,
-  "combinedBytes": 3510939,
-  "indexBytes": 60308,
+  "combinedBytes": 3553951,
+  "indexBytes": 61093,
   "chunkBytes": {
     "math.nodes": 67019,
-    "math.edges": 203587,
+    "math.edges": 204039,
     "math.questions": 36438,
     "waves.nodes": 74385,
     "waves.edges": 158983,
@@ -16558,22 +16949,22 @@
     "circuits.edges": 83865,
     "circuits.questions": 12351,
     "systems.nodes": 36301,
-    "systems.edges": 117189,
+    "systems.edges": 118178,
     "systems.questions": 21577,
     "measurement.nodes": 46144,
-    "measurement.edges": 185380,
+    "measurement.edges": 186417,
     "measurement.questions": 30126,
     "matter.nodes": 74163,
     "matter.edges": 89624,
     "matter.questions": 7898,
-    "life.nodes": 111847,
-    "life.edges": 96884,
+    "life.nodes": 117028,
+    "life.edges": 100442,
     "life.questions": 2806,
     "earth.nodes": 41408,
     "earth.edges": 75386,
     "earth.questions": 6822,
-    "computing.nodes": 500055,
-    "computing.edges": 461881,
+    "computing.nodes": 510579,
+    "computing.edges": 479109,
     "computing.questions": 2766,
     "society.nodes": 302462,
     "society.edges": 460612,
@@ -16582,12 +16973,12 @@
     "tech.edges": 103872,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 56643,
-    "titles.en": 66292
+    "titles.zh": 57527,
+    "titles.en": 67353
   },
   "titleBytes": {
-    "zh": 56643,
-    "en": 66292
+    "zh": 57527,
+    "en": 67353
   },
-  "upfrontBytes": 126600
+  "upfrontBytes": 128446
 }

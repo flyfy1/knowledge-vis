@@ -68,6 +68,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch6.p5",
+   "to": "why-concurrent-programs-break",
+   "anchor": null
+  },
+  {
    "from": "ch7.p1",
    "to": "how-cores-share-memory",
    "anchor": "ch7"
@@ -123,7 +128,25 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-concurrent-programs-break",
+   "links": [
+    {
+     "from": null,
+     "to": "ch1"
+    },
+    {
+     "from": "ch2",
+     "to": "ch6"
+    },
+    {
+     "from": "ch10",
+     "to": null
+    }
+   ]
+  }
+ ],
  "related": [
   "how-the-os-talks-to-hardware",
   "how-virtual-memory-works"

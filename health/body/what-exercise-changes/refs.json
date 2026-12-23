@@ -63,6 +63,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch8.limit",
+   "to": "what-stress-does",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch9.p3",
    "to": "body-in-balance",
    "anchor": "ch1"
@@ -73,7 +78,17 @@
    "anchor": "step2"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-stress-does",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
  "related": [
   "body-in-balance",
   "which-way-reactions-go",

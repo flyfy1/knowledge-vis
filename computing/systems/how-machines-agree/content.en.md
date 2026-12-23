@@ -430,7 +430,7 @@ A cleaner approach is to design data so **merges never conflict**. In 2011, Marc
 
 Between the two extremes sit **causal consistency**, **read-your-writes**, and **monotonic reads**, each patching one of the most confusing surprises of eventual consistency.
 
-The checker uses brute-force search: five operations have at most 120 permutations. Real traces have thousands of operations, and testing linearizability in general is NP-complete; tools like Jepsen (Chapter 9) rely on pruning and decomposition to finish in reasonable time. The lab also has only one register with reads and writes; queues, sets, and compare-and-swap each have their own sequential specification. {.take}
+The checker uses brute-force search: five operations have at most 120 permutations. Real traces have thousands of operations, and testing linearizability in general is NP-complete; tools like Jepsen (Chapter 9) rely on pruning and decomposition to finish in reasonable time. The lab also has only one register with reads and writes; queues, sets, and compare-and-swap each have their own sequential specification. For the same definition applied to lock-free queues and counters inside one machine, see [[why-concurrent-programs-break#ch6|Why Concurrent Programs Break, chapter 6]]. {.take}
 
 ## When a Partition Hits: What CAP Actually Says, and PACELC {#ch7}
 

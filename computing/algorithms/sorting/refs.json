@@ -37,6 +37,19 @@
    ]
   },
   {
+   "from": "how-data-is-found-on-disk",
+   "links": [
+    {
+     "from": null,
+     "to": "step4"
+    },
+    {
+     "from": "ch5",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "the-best-under-constraints",
    "links": [
     {

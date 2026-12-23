@@ -128,7 +128,7 @@ say.indexonly: With every page marked all-visible in the Visibility Map, <em>Ind
 
 There is a notorious statistics trap here: the planner assumes single-column predicates are independent by default. If `city = 'Shanghai'` and `country = 'CN'` each match `10%` of rows, multiplying them predicts `1%` ({=ch2.corrEst} rows) when in truth they move together and match {=ch2.corrAct} rows—an underestimate of **{=ch2.corrRatio}×**, enough to trick the optimizer into a Nested Loop that runs orders of magnitude slower. Creating multi-column extended statistics (`CREATE STATISTICS`) fixes that independence blind spot.
 
-The model omits: multi-table join cardinality, parallel gather worker allocation (`max_parallel_workers_per_gather`), and high physical correlation (`pg_stats.correlation`) discounting random seeks on clustered columns. Cost units are relative `costsize.c` figures, not wall-clock milliseconds. {.take}
+The model omits: multi-table join cardinality, parallel gather worker allocation (`max_parallel_workers_per_gather`), and high physical correlation (`pg_stats.correlation`) discounting random seeks on clustered columns. Cost units are relative `costsize.c` figures, not wall-clock milliseconds. For why an index saves so many disk reads, see [[how-data-is-found-on-disk#ch2|How Database Indexes Work, chapter 2]]. {.take}
 
 ## Slotted 8 KiB pages & HOT updates: why one update never overwrites in place {#ch3}
 
@@ -392,7 +392,7 @@ say.rand: Random UUIDv4-style keys punctured middle pages for {splits} splits ac
 say.hop: Under concurrent split simulation, a reader following a stale downlink saw key ≥ <code>P_HIKEY</code> and hopped <em>{hops} page(s) right</em> along <code>btpo_next</code> to finish safely.
 :::
 
-The model leaves out: key deduplication on equal keys (PG 13+) and `VACUUM`'s two-phase empty-page deletion (`BTP_HALF_DEAD`). Adding non-key columns via `INCLUDE (...)` builds covering indexes that work with chapter 5's Visibility Map for Index-Only Scans. {.take}
+The model leaves out: key deduplication on equal keys (PG 13+) and `VACUUM`'s two-phase empty-page deletion (`BTP_HALF_DEAD`). Adding non-key columns via `INCLUDE (...)` builds covering indexes that work with chapter 5's Visibility Map for Index-Only Scans. For how a B-tree inserts and splits in the first place, see [[how-data-is-found-on-disk#ch3|How Database Indexes Work, chapter 3]]. {.take}
 
 ## Join algorithms & `work_mem`: what happens the moment hash tables spill to disk {#ch8}
 

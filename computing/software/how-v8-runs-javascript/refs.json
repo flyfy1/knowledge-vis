@@ -38,6 +38,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch9.limit",
+   "to": "why-concurrent-programs-break",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch11.links",
    "to": "how-a-cpu-runs-a-program",
    "anchor": null
@@ -65,6 +70,15 @@
     {
      "from": "ch5",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-concurrent-programs-break",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch9"
     }
    ]
   }

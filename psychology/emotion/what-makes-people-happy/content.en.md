@@ -335,7 +335,7 @@ By default, once you are used to the fixed daily burden your average feeling is 
 
 This also hints at how money might be spent, which Chapter 11 returns to: using money to reduce the burdens that have to be lived through afresh every day (commuting, noise, unpredictable chaos) may pay off better than using it to add one-off gains that are quickly got used to.
 
-The burden in the model is a mechanical cycle; real noise and commuting also work through sleep, health and time with family, none of which the model has. "Irregular things are harder to adapt to" has a fair amount of support in psychology, but how much harder depends on the case; the German panel curves are averages, and individual differences are large. {.take}
+The burden in the model is a mechanical cycle; real noise and commuting also work through sleep, health and time with family, none of which the model has. "Irregular things are harder to adapt to" has a fair amount of support in psychology, but how much harder depends on the case; the German panel curves are averages, and individual differences are large. For what long-lasting stress leaves behind in the body, see [[what-stress-does#ch4|What Stress Does to Your Body and Brain, chapter 4]]. {.take}
 
 ## Comparing ourselves with others {#ch7}
 

@@ -1168,6 +1168,35 @@ for (const [q, href] of [['RAG', 'computing/ml/what-a-frontier-model-takes/#ch10
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
 }
+// how-data-is-found-on-disk (2026-12-23, computing/systems).
+const DI = 'computing/systems/how-data-is-found-on-disk/';
+chapters.push(
+  ['数据库索引', 'database index', DI + '#ch2'],
+  ['联合索引', 'composite index', DI + '#ch4'],
+  ['LSM 树', 'LSM tree', DI + '#ch5'],
+  ['布隆过滤器', 'Bloom filter', DI + '#ch6'],
+  ['写放大', 'write amplification', DI + '#ch7'],
+  ['向量索引', 'vector index', DI + '#ch10'],
+);
+// why-concurrent-programs-break (2026-12-23, computing/systems).
+const CP = 'computing/systems/why-concurrent-programs-break/';
+chapters.push(
+  ['线程交错', 'thread interleaving', CP + '#ch1'],
+  ['互斥锁', 'mutex', CP + '#ch2'],
+  ['信号量', 'semaphore', CP + '#ch3'],
+  ['死锁', 'deadlock', CP + '#ch4'],
+  ['ABA 问题', 'ABA problem', CP + '#ch5'],
+  ['协程', 'coroutine', CP + '#ch7'],
+);
+// what-stress-does (2026-12-23, psychology/emotion).
+const ST = 'psychology/emotion/what-stress-does/';
+chapters.push(
+  ['皮质醇', 'cortisol', ST + '#ch2'],
+  ['耶基斯多德森定律', 'Yerkes-Dodson law', ST + '#ch3'],
+  ['慢性压力', 'chronic stress effects', ST + '#ch4'],
+  ['习得性无助', 'learned helplessness', ST + '#ch6'],
+  ['白厅研究', 'Whitehall study', ST + '#ch8'],
+);
 // how-to-read-financial-statements (2026-12-23, investment/basics).
 const FS = 'investment/basics/how-to-read-financial-statements/';
 chapters.push(

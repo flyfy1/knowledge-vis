@@ -553,5 +553,6 @@ window.ESSAY_COPY.zh = {
   "site.bl.13": "<a href=\"../how-thunderbolt-works/\">雷电接口是怎么工作的</a>：<a href=\"../how-thunderbolt-works/#ch8\">该文第 8 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.14": "<a href=\"../how-virtual-memory-works/\">虚拟内存是怎么工作的</a>：<a href=\"../how-virtual-memory-works/#ch10\">该文第 10 章</a> → <a href=\"#ch3\">本页第 3 章</a>；<a href=\"../how-virtual-memory-works/#ch11\">该文第 11 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.15": "<a href=\"../storage-over-a-network/\">隔着网线的硬盘</a>：<a href=\"../storage-over-a-network/#ch6\">该文第 6 章</a> → <a href=\"#ch12\">本页第 12 章</a>",
-  "site.bl.16": "<a href=\"../why-nvme-is-fast/\">NVMe 为什么这么快</a>：<a href=\"../why-nvme-is-fast/#ch7\">该文第 7 章</a> → <a href=\"#ch11\">本页第 11 章</a>"
+  "site.bl.16": "<a href=\"../why-concurrent-programs-break/\">两个线程为什么会把程序弄坏：竞态、锁与死锁</a>：<a href=\"../why-concurrent-programs-break/#ch7\">该文第 7 章</a> → <a href=\"#ch11\">本页第 11 章</a>",
+  "site.bl.17": "<a href=\"../why-nvme-is-fast/\">NVMe 为什么这么快</a>：<a href=\"../why-nvme-is-fast/#ch7\">该文第 7 章</a> → <a href=\"#ch11\">本页第 11 章</a>"
 };

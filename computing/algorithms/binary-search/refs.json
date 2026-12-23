@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "binary-search",
- "refs": [],
+ "refs": [
+  {
+   "from": "s4e",
+   "to": "how-data-is-found-on-disk",
+   "anchor": "ch1"
+  }
+ ],
  "backlinks": [
   {
    "from": "recursion-divide",
@@ -44,6 +50,15 @@
    "links": [
     {
      "from": "ch2",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-data-is-found-on-disk",
+   "links": [
+    {
+     "from": null,
      "to": null
     }
    ]

@@ -3,9 +3,19 @@
  "page": "how-postgresql-runs-a-query",
  "refs": [
   {
+   "from": "ch2.limit",
+   "to": "how-data-is-found-on-disk",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch6.limit",
    "to": "how-the-os-talks-to-hardware",
    "anchor": null
+  },
+  {
+   "from": "ch7.limit",
+   "to": "how-data-is-found-on-disk",
+   "anchor": "ch3"
   },
   {
    "from": "ch9.p1",
@@ -121,6 +131,27 @@
     {
      "from": "ch11",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-data-is-found-on-disk",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch3",
+     "to": "ch7"
+    },
+    {
+     "from": "ch8",
+     "to": "ch6"
+    },
+    {
+     "from": "ch11",
+     "to": "ch2"
     }
    ]
   },

@@ -38,6 +38,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch4.limit",
+   "to": "what-stress-does",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch5.p3",
    "to": "markov-chains",
    "anchor": null
@@ -94,6 +99,15 @@
     {
      "from": null,
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "what-stress-does",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch4"
     }
    ]
   }

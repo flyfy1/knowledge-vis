@@ -385,6 +385,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.1": "<a href=\"../how-kafka-stores-a-stream/\">Kafka 怎么把消息流存成一本日志</a>：<a href=\"../how-kafka-stores-a-stream/#ch4\">该文第 4 章</a> → <a href=\"#ch9\">本页第 9 章</a>；<a href=\"../how-kafka-stores-a-stream/#ch11\">该文第 11 章</a>",
   "site.bl.2": "<a href=\"../how-kubernetes-keeps-a-cluster-running/\">Kubernetes 怎么让集群自己保持想要的样子</a>：<a href=\"../how-kubernetes-keeps-a-cluster-running/#ch8\">该文第 8 章</a> → <a href=\"#ch6\">本页第 6 章</a>；<a href=\"../how-kubernetes-keeps-a-cluster-running/#ch11\">该文第 11 章</a>",
   "site.bl.3": "<a href=\"../how-tmux-keeps-sessions-alive/\">tmux 为什么断了线还在</a>：→ <a href=\"#ch3\">本页第 3 章</a>；<a href=\"../how-tmux-keeps-sessions-alive/#ch9\">该文第 9 章</a> → <a href=\"#ch3\">本页第 3 章</a>；<a href=\"../how-tmux-keeps-sessions-alive/#ch11\">该文第 11 章</a>",
+  "site.bl.4": "<a href=\"../../systems/why-concurrent-programs-break/\">两个线程为什么会把程序弄坏：竞态、锁与死锁</a>：<a href=\"../../systems/why-concurrent-programs-break/#ch7\">该文第 7 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../systems/how-virtual-memory-works/\">虚拟内存是怎么工作的</a>",
   "site.rel.2": "<a href=\"../../systems/how-the-os-talks-to-hardware/\">操作系统是怎么和硬件说话的</a>",

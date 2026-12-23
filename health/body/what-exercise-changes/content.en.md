@@ -453,7 +453,7 @@ Can't we just run a randomised trial? For "does exercise let people live years l
 
 So the reasonable reading is this: exercise has real health benefits, supported by mechanisms and randomised trials; but precise numbers like "every so many minutes a week adds so many years" come from observational data that exaggerate the effect, and should be discounted. One more point matters more for individuals: the curve is steepest at the start, which means the biggest gain is from going from no activity to some, with no need to aim for a large amount at first.
 
-This model has a single confounder, and it assumes exercise works the same in the ill and the healthy and that the two groups differ in nothing else. Real studies have many confounders, and they do not all push the same way (some ill people are told by doctors to exercise more); and "already ill" is not a yes-or-no variable. The model's numbers only show how large the bias can be; they are not an estimate for any study. {.take}
+This model has a single confounder, and it assumes exercise works the same in the ill and the healthy and that the two groups differ in nothing else. Real studies have many confounders, and they do not all push the same way (some ill people are told by doctors to exercise more); and "already ill" is not a yes-or-no variable. The model's numbers only show how large the bias can be; they are not an estimate for any study. For how much exercise eases stress and anxiety, and how strong that evidence is, see [[what-stress-does#ch9|What Stress Does to Your Body and Brain, chapter 9]]. {.take}
 
 ## Why exercise takes off so little weight, and which claims held up {#ch9}
 

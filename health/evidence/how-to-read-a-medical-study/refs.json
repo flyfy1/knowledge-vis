@@ -73,7 +73,17 @@
    "anchor": "ch7"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-stress-does",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
   "how-we-know-what-causes-what",
   "numbers-lie",

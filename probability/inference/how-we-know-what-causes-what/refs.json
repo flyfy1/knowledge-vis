@@ -43,6 +43,11 @@
    "anchor": "c3"
   },
   {
+   "from": "ch1.limit",
+   "to": "what-stress-does",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch2.p5",
    "to": "numbers-lie",
    "anchor": "c2"
@@ -311,6 +316,19 @@
    "links": [
     {
      "from": null,
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "what-stress-does",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch6"
+    },
+    {
+     "from": "ch8",
      "to": "ch1"
     }
    ]
