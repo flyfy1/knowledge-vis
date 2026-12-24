@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "cell-structure",
- "refs": [],
+ "refs": [
+  {
+   "from": "s1e",
+   "to": "how-cells-divide",
+   "anchor": "ch3"
+  }
+ ],
  "backlinks": [
   {
    "from": "blood-circulation",
@@ -26,6 +32,15 @@
    "links": [
     {
      "from": "ch1",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-cells-divide",
+   "links": [
+    {
+     "from": "ch7",
      "to": "step1"
     }
    ]

@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3579 linked page pairs · 2258 covered by an atlas edge · 14 with no concept on one side · **1307 to do**.
+3597 linked page pairs · 2267 covered by an atlas edge · 14 with no concept on one side · **1316 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -1872,6 +1872,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-bacteria-beat-antibiotics#ch1` → `logistic-growth#step2`: bacterial-cell-vs-virus → logistic-growth
 
+## 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works → 细胞是怎么分裂的 / How Cells Divide
+
+- `how-bacteria-beat-antibiotics#ch1` → `how-cells-divide#ch2`: bacterial-cell-vs-virus → cell-cycle-phases
+
 ## 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works → 疫苗是怎么保护人的 / How Vaccines Protect You and the People Around You
 
 - `how-bacteria-beat-antibiotics#ch8` → `how-vaccines-work`
@@ -1884,9 +1888,37 @@ anchor; a link to the page top has no anchor).
 
 - `how-bacteria-beat-antibiotics#ch11` → `how-the-immune-system-decides#ch7`
 
+## 细胞是怎么分裂的 / How Cells Divide → 桥为什么不塌 / Why Bridges Stand
+
+- `how-cells-divide#ch1` → `why-bridges-stand#ch5`: ? → square-cube-structural-scaling
+
+## 细胞是怎么分裂的 / How Cells Divide → 基因是怎么决定性状的 / How Genes Become Traits
+
+- `how-cells-divide#ch2` → `how-genes-become-traits#ch2`: cell-cycle-phases → cell-differentiation-same-genome
+
+## 细胞是怎么分裂的 / How Cells Divide → 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works
+
+- `how-cells-divide#ch2` → `how-bacteria-beat-antibiotics#ch1`: cell-cycle-phases → bacterial-cell-vs-virus
+
+## 细胞是怎么分裂的 / How Cells Divide → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
+
+- `how-cells-divide#ch6` → `exponents-logarithms#step0`: mitosis-stages → ?
+
+## 细胞是怎么分裂的 / How Cells Divide → 进化是怎么发生的 / How Evolution Works
+
+- `how-cells-divide#ch9` → `how-evolution-works#ch2`: ? → sources-of-genetic-variation
+
+## 细胞是怎么分裂的 / How Cells Divide → 人为什么会变老 / Why We Age
+
+- `how-cells-divide#ch10` → `why-we-age#ch5`: tissue-renewal-balance → ?
+
 ## 基因是怎么决定性状的 / How Genes Become Traits → 原子为什么会粘在一起 / Why Atoms Stick Together
 
 - `how-genes-become-traits#ch1` → `why-atoms-stick-together#ch9`: ? → protein-folding-hp
+
+## 基因是怎么决定性状的 / How Genes Become Traits → 细胞是怎么分裂的 / How Cells Divide
+
+- `how-genes-become-traits#ch2` → `how-cells-divide#ch3`: cell-differentiation-same-genome → ?
 
 ## 基因是怎么决定性状的 / How Genes Become Traits → 进化是怎么发生的 / How Evolution Works
 
@@ -3770,6 +3802,10 @@ anchor; a link to the page top has no anchor).
 ## 人为什么会变老 / Why We Age → 进化是怎么发生的 / How Evolution Works
 
 - `why-we-age#ch3` → `how-evolution-works#ch3`: antagonistic-pleiotropy → selection-coefficient-fixation
+
+## 人为什么会变老 / Why We Age → 细胞是怎么分裂的 / How Cells Divide
+
+- `why-we-age#ch5` → `how-cells-divide#ch10`: ? → tissue-renewal-balance
 
 ## 人为什么会变老 / Why We Age → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
 

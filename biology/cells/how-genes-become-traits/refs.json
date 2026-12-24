@@ -18,6 +18,11 @@
    "anchor": "ch9"
   },
   {
+   "from": "ch2.limit",
+   "to": "how-cells-divide",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch4.p1",
    "to": "genetics-probability",
    "anchor": "step1"
@@ -64,6 +69,15 @@
     {
      "from": "step4",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-cells-divide",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
     }
    ]
   },

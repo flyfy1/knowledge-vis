@@ -256,7 +256,7 @@ toc: Telomeres and division limits
 
 Normal human somatic cells stop dividing after a few dozen rounds in a dish because every round of DNA copying clips a little off the protective "telomere" caps at chromosome ends—a hard boundary set to trade late-life tissue renewal for cancer protection. {.law}
 
-Until the 1960s, many biologists believed somatic cells were immortal in culture and that ageing belonged only to whole organs. In 1961, Leonard Hayflick and Paul Moorhead overturned that view with human embryonic fibroblasts: after roughly 40 to 60 population doublings, normal cells invariably stopped dividing, even in fresh medium—a ceiling now called the **Hayflick limit**.
+Until the 1960s, many biologists believed somatic cells were immortal in culture and that ageing belonged only to whole organs. In 1961, Leonard Hayflick and Paul Moorhead overturned that view with human embryonic fibroblasts: after roughly 40 to 60 population doublings, normal cells invariably stopped dividing, even in fresh medium—a ceiling now called the **Hayflick limit**. For how the body normally replaces its cells, see [[how-cells-divide#ch10|What Is Mitosis?, chapter 10]].
 
 Why can a cell count its divisions? The answer lies in the geometry of DNA copying ([[dna-replication#step3|the end-replication problem]]). DNA polymerase only synthesises in one direction and needs a short RNA primer to start. When it reaches the very tip of a linear chromosome and that final RNA primer is removed, the polymerase cannot fill the gap left behind. Every division therefore **clips a short stretch off the end of each chromosome**.
 

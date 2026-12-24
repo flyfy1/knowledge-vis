@@ -150,6 +150,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-cells-divide",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "membrane-transport",
    "links": [
     {

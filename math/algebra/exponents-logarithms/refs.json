@@ -46,6 +46,15 @@
    ]
   },
   {
+   "from": "how-cells-divide",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "logistic-growth",
    "links": [
     {

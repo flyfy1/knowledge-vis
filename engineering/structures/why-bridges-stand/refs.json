@@ -160,6 +160,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-cells-divide",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "why-planes-fly",
    "links": [
     {

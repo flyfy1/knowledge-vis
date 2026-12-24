@@ -11,6 +11,7 @@ The attachment behavioural system: why children cling
 Bacteria vs viruses: what is the difference?
 Dynamic energy balance: weight approaches a new level instead of falling in a line
 Parts of the brain and their functions: lobes, cerebellum, brainstem
+The phases of the cell cycle
 Same DNA, different cells
 Confirmation bias: testing only what will say yes
 The marshmallow test: how delay of gratification is measured
@@ -67,6 +68,7 @@ Deep sleep and REM sleep
 Secondary response and memory cells
 The secure base: a loop of comfort and exploring
 The selection coefficient and the chance of fixation
+Spindle search and capture
 Striatum and dopamine: how prediction errors stamp in an action
 The tadpole figure: a head with legs
 How long and how often tantrums usually are
@@ -100,6 +102,7 @@ To wait or not: expected delay and trust in the adult
 Four ways bacteria resist antibiotics
 Sleep and memory consolidation
 The spacing effect
+The spindle checkpoint
 The Strange Situation and the four patterns
 Surrogate endpoints: a better number is not a healthier person
 Temporal motivation theory and procrastination
@@ -126,6 +129,7 @@ Impact winter
 The “23 minutes to refocus” claim and attention residue
 Lead time and overdiagnosis: the illusions of screening
 Mental accounting: money in separate mental jars
+The stages of mitosis
 The optimal gap between study sessions
 Polygenic traits and the bell curve
 Schedules of reinforcement: why variable rewards are the hardest to quit
@@ -142,6 +146,7 @@ The Big Five: five continuous scales
 Appraisal: challenge or threat
 The tree of life: did humans evolve from monkeys?
 How long should an antibiotic course be? The evidence
+Cyclins and CDKs: the switch for division
 The Dunning–Kruger effect: how much of the chart is statistics
 The dose curve of exercise and lifespan
 Fever as a raised set point
@@ -195,6 +200,7 @@ Immune tolerance and autoimmune disease
 The Whitehall studies: the gradient between rank and health
 The frontier of conformity research: conformity online (2026)
 Dose–response and the therapeutic window
+The balance of tissue renewal
 Coverage needed: threshold ÷ efficacy
 The frontier of weight-loss research (2026)
 The frontier against resistant bacteria (2026)
@@ -203,6 +209,7 @@ The frontier: switching in real work
 The replication record of behavioural science: what held up
 The frontier of brain mapping and brain–computer interfaces (2026)
 Cardiac output = heart rate × stroke volume
+The frontier of cell division (2026)
 Dinosaur extinction: open questions (2026)
 The frontier of discipline research (2026)
 The frontier of research on children's drawing (2026)

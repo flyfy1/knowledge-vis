@@ -33,6 +33,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-cells-divide",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch3.p3",
    "to": "poisson-process",
    "anchor": "step2"
@@ -89,6 +94,15 @@
     {
      "from": "ch8",
      "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-cells-divide",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
     }
    ]
   },

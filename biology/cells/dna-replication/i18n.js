@@ -19,7 +19,7 @@ const STR={
     wrong: "选错了：{t} 只能与 {c} 配对。",
     s1t: "半保留复制：每个子代 DNA 一条旧链、一条新链",
     nav1: "1 半保留复制",
-    s1e: "这一步要回答：DNA 复制后，新旧链是怎样分配的？复制时双链解开，<strong>每条旧链当模板</strong>，按碱基配对合成一条新链，所以每个子代 DNA 由一条旧链和一条新链组成，叫<strong>半保留复制</strong>。1958 年梅塞尔森–斯塔尔用重氮（¹⁵N，旧链）标记，再放入轻氮（¹⁴N，新链）培养，用密度离心验证了这一点。图中紫色是最初的两条旧链，青色是新合成的链；右侧是离心管：重–重、重–轻、轻–轻三种 DNA 沉在不同密度位置。滑块是复制轮数。",
+    s1e: "这一步要回答：DNA 复制后，新旧链是怎样分配的？复制时双链解开，<strong>每条旧链当模板</strong>，按碱基配对合成一条新链，所以每个子代 DNA 由一条旧链和一条新链组成，叫<strong>半保留复制</strong>。1958 年梅塞尔森–斯塔尔用重氮（¹⁵N，旧链）标记，再放入轻氮（¹⁴N，新链）培养，用密度离心验证了这一点。图中紫色是最初的两条旧链，青色是新合成的链；右侧是离心管：重–重、重–轻、轻–轻三种 DNA 沉在不同密度位置。滑块是复制轮数。细胞为什么一定要先复制再分裂，见<a href=\"../how-cells-divide/#ch2\">《有丝分裂的过程》第 2 章</a>。",
     s1o: "把轮数从 0 拉到 4：看分子总数 2^轮数，含旧链的分子始终只有 2 个；右侧离心管里，中间的“重–轻”带在第 1 轮占 100%，之后越来越淡，“轻–轻”带越来越浓。",
     lRounds: "已复制的轮数",
     r1: "复制 {r} 轮：共 {tot} 个双链分子；其中重–重 {hh} 个、重–轻 {hl} 个、轻–轻 {ll} 个；离心带占比：重–轻 {fhl}%，轻–轻 {fll}%。",
@@ -83,11 +83,12 @@ const STR={
     "site.crumb.cat": "生物",
     "site.crumb.sub": "细胞与分子",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../how-genes-become-traits/\">基因是怎么决定性状的</a>",
-    "site.bl.2": "<a href=\"../meiosis/\">减数分裂：过程图解、各时期特点、与有丝分裂的区别</a>：<a href=\"../meiosis/#step1\">该课第 1 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../meiosis/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../../ecology/how-evolution-works/\">进化是怎么发生的</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../ecology/how-evolution-works/#ch2\">该文第 2 章</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.4": "<a href=\"../../ecology/natural-selection/\">自然选择 · 胡椒蛾的颜色为什么翻转</a>：<a href=\"../../ecology/natural-selection/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.5": "<a href=\"../../../health/body/why-we-age/\">人为什么会变老</a>：→ <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../health/body/why-we-age/#ch5\">该文第 5 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.1": "<a href=\"../how-cells-divide/\">细胞是怎么分裂的</a>：<a href=\"../how-cells-divide/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.2": "<a href=\"../how-genes-become-traits/\">基因是怎么决定性状的</a>",
+    "site.bl.3": "<a href=\"../meiosis/\">减数分裂：过程图解、各时期特点、与有丝分裂的区别</a>：<a href=\"../meiosis/#step1\">该课第 1 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../meiosis/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.4": "<a href=\"../../ecology/how-evolution-works/\">进化是怎么发生的</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../ecology/how-evolution-works/#ch2\">该文第 2 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.5": "<a href=\"../../ecology/natural-selection/\">自然选择 · 胡椒蛾的颜色为什么翻转</a>：<a href=\"../../ecology/natural-selection/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.6": "<a href=\"../../../health/body/why-we-age/\">人为什么会变老</a>：→ <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../health/body/why-we-age/#ch5\">该文第 5 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     pageTitle: "DNA Replication and Translation · A Zipper, a Copy and an Assembly Line",
@@ -108,7 +109,7 @@ const STR={
     wrong: "Wrong: {t} can only pair with {c}.",
     s1t: "Semi-conservative replication: each daughter DNA has one old strand and one new",
     nav1: "1 Semi-conservative copying",
-    s1e: "This step answers: after DNA copies itself, how are old and new strands shared out? During replication the duplex unwinds and <strong>each old strand is a template</strong> on which a new strand is made by base pairing, so every daughter DNA is one old strand plus one new strand: <strong>semi-conservative replication</strong>. In 1958 Meselson and Stahl labelled DNA with heavy nitrogen (¹⁵N, old strands), moved it to light nitrogen (¹⁴N, new strands) and confirmed this by density centrifugation. In the figure purple is the original two old strands and cyan is newly made strand; on the right is the centrifuge tube, where heavy–heavy, heavy–light and light–light DNA settle at different densities. The slider is the number of rounds.",
+    s1e: "This step answers: after DNA copies itself, how are old and new strands shared out? During replication the duplex unwinds and <strong>each old strand is a template</strong> on which a new strand is made by base pairing, so every daughter DNA is one old strand plus one new strand: <strong>semi-conservative replication</strong>. In 1958 Meselson and Stahl labelled DNA with heavy nitrogen (¹⁵N, old strands), moved it to light nitrogen (¹⁴N, new strands) and confirmed this by density centrifugation. In the figure purple is the original two old strands and cyan is newly made strand; on the right is the centrifuge tube, where heavy–heavy, heavy–light and light–light DNA settle at different densities. The slider is the number of rounds. For why a cell has to copy its DNA before it divides, see <a href=\"../how-cells-divide/#ch2\">What Is Mitosis?, chapter 2</a>.",
     s1o: "Move the rounds from 0 to 4: the total number of molecules is 2^rounds, but only 2 molecules ever contain an old strand; in the tube the middle \"heavy–light\" band is 100% after round 1, then fades while the \"light–light\" band thickens.",
     lRounds: "Rounds of replication",
     r1: "After {r} rounds: {tot} duplex molecules, of which heavy–heavy {hh}, heavy–light {hl}, light–light {ll}; centrifuge bands: heavy–light {fhl}%, light–light {fll}%.",
@@ -172,11 +173,12 @@ const STR={
     "site.crumb.cat": "Biology",
     "site.crumb.sub": "Cells & Molecules",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../how-genes-become-traits/\">How Genes Become Traits</a>",
-    "site.bl.2": "<a href=\"../meiosis/\">Meiosis: Stages, Diagram and How It Differs from Mitosis</a>: <a href=\"../meiosis/#step1\">its step 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../meiosis/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../../ecology/how-evolution-works/\">How Evolution Works</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../../ecology/how-evolution-works/#ch2\">its chapter 2</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.4": "<a href=\"../../ecology/natural-selection/\">Natural Selection · Why the Peppered Moth Flipped Colour</a>: <a href=\"../../ecology/natural-selection/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.5": "<a href=\"../../../health/body/why-we-age/\">Why We Age</a>: → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../health/body/why-we-age/#ch5\">its chapter 5</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.1": "<a href=\"../how-cells-divide/\">How Cells Divide</a>: <a href=\"../how-cells-divide/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.2": "<a href=\"../how-genes-become-traits/\">How Genes Become Traits</a>",
+    "site.bl.3": "<a href=\"../meiosis/\">Meiosis: Stages, Diagram and How It Differs from Mitosis</a>: <a href=\"../meiosis/#step1\">its step 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../meiosis/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.4": "<a href=\"../../ecology/how-evolution-works/\">How Evolution Works</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../../ecology/how-evolution-works/#ch2\">its chapter 2</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.5": "<a href=\"../../ecology/natural-selection/\">Natural Selection · Why the Peppered Moth Flipped Colour</a>: <a href=\"../../ecology/natural-selection/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.6": "<a href=\"../../../health/body/why-we-age/\">Why We Age</a>: → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../health/body/why-we-age/#ch5\">its chapter 5</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 

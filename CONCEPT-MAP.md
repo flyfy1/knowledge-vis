@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2144 个概念 · 3699 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2151 个概念 · 3711 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3288,6 +3288,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 细菌和病毒的区别 / Bacteria vs viruses: what is the difference? | ../biology/cells/how-bacteria-beat-antibiotics/#ch1 | how-bacteria-beat-antibiotics |
 | 体重的动态能量平衡：靠近新平衡，而不是直线下降 / Dynamic energy balance: weight approaches a new level instead of falling in a line | ../health/body/why-weight-is-hard-to-lose/#ch2 | why-weight-is-hard-to-lose |
 | 大脑各个区域的功能：四个叶、小脑和脑干 / Parts of the brain and their functions: lobes, cerebellum, brainstem | ../psychology/cognition/how-the-brain-divides-its-work/#ch1 | how-the-brain-divides-its-work |
+| 细胞周期的几个时期 / The phases of the cell cycle | ../biology/cells/how-cells-divide/#ch2 | how-cells-divide |
 | 同样的 DNA，不同的细胞 / Same DNA, different cells | ../biology/cells/how-genes-become-traits/#ch2 | how-genes-become-traits |
 | 确认偏误：只试会说“对”的 / Confirmation bias: testing only what will say yes | ../psychology/cognition/why-we-believe-wrong-things/#ch1 | why-we-believe-wrong-things |
 | 棉花糖实验：延迟满足怎么测 / The marshmallow test: how delay of gratification is measured | ../childhood/mind/can-children-wait/#ch1 | can-children-wait |
@@ -3344,6 +3345,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 二次免疫应答与记忆细胞 / Secondary response and memory cells | ../biology/body/how-vaccines-work/#ch2 | how-vaccines-work |
 | 安全基地：安慰和独立的循环 / The secure base: a loop of comfort and exploring | ../childhood/mind/how-attachment-works/#ch2 | how-attachment-works |
 | 选择系数与固定概率 / The selection coefficient and the chance of fixation | ../biology/ecology/how-evolution-works/#ch3 | how-evolution-works |
+| 纺锤体的搜索与捕捉 / Spindle search and capture | ../biology/cells/how-cells-divide/#ch4 | how-cells-divide |
 | 纹状体与多巴胺：预测误差怎样把动作刻进去 / Striatum and dopamine: how prediction errors stamp in an action | ../psychology/behaviour/how-habits-form/#ch2 | how-habits-form |
 | 蝌蚪人：一个头直接长出腿 / The tadpole figure: a head with legs | ../childhood/learning/why-children-draw-that-way/#ch2 | why-children-draw-that-way |
 | 发脾气多长、多频繁算常见 / How long and how often tantrums usually are | ../childhood/mind/why-children-melt-down/#ch2 | why-children-melt-down |
@@ -3377,6 +3379,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 细菌的四类耐药机制 / Four ways bacteria resist antibiotics | ../biology/cells/how-bacteria-beat-antibiotics/#ch4 | how-bacteria-beat-antibiotics |
 | 睡眠与记忆巩固 / Sleep and memory consolidation | ../health/body/what-sleep-does/#ch5 | what-sleep-does |
 | 间隔效应 / The spacing effect | ../psychology/cognition/why-we-forget/#ch3 | why-we-forget |
+| 纺锤体检查点 / The spindle checkpoint | ../biology/cells/how-cells-divide/#ch5 | how-cells-divide |
 | 陌生情境和四种依恋类型 / The Strange Situation and the four patterns | ../childhood/mind/how-attachment-works/#ch3 | how-attachment-works |
 | 替代终点：指标好了，人未必好 / Surrogate endpoints: a better number is not a healthier person | ../health/evidence/how-to-read-a-medical-study/#ch4 | how-to-read-a-medical-study |
 | 时间动机理论与拖延 / Temporal motivation theory and procrastination | ../psychology/motivation/what-keeps-us-going/#ch3 | what-keeps-us-going |
@@ -3403,6 +3406,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | “23 分钟才能重新专心”与注意力残留 / The “23 minutes to refocus” claim and attention residue | ../psychology/cognition/what-switching-tasks-costs/#ch5 | what-switching-tasks-costs |
 | 领先时间与过度诊断：筛查的错觉 / Lead time and overdiagnosis: the illusions of screening | ../health/evidence/how-to-read-a-medical-study/#ch5 | how-to-read-a-medical-study |
 | 心理账户：钱在心里分了账 / Mental accounting: money in separate mental jars | ../psychology/decision/why-we-choose-badly/#ch4 | why-we-choose-badly |
+| 有丝分裂的各个时期 / The stages of mitosis | ../biology/cells/how-cells-divide/#ch6 | how-cells-divide |
 | 最优复习间隔 / The optimal gap between study sessions | ../psychology/cognition/why-we-forget/#ch4 | why-we-forget |
 | 多基因遗传与钟形曲线 / Polygenic traits and the bell curve | ../biology/cells/how-genes-become-traits/#ch5 | how-genes-become-traits |
 | 强化程序与不确定的奖励：为什么可变比率最难停 / Schedules of reinforcement: why variable rewards are the hardest to quit | ../psychology/behaviour/how-habits-form/#ch4 | how-habits-form |
@@ -3419,6 +3423,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 评估：挑战还是威胁 / Appraisal: challenge or threat | ../psychology/emotion/what-stress-does/#ch7 | what-stress-does |
 | 生命树：人是猴子变的吗 / The tree of life: did humans evolve from monkeys? | ../biology/ecology/how-evolution-works/#ch6 | how-evolution-works |
 | 抗生素疗程该多长：证据 / How long should an antibiotic course be? The evidence | ../biology/cells/how-bacteria-beat-antibiotics/#ch7 | how-bacteria-beat-antibiotics |
+| 周期蛋白与 CDK：分裂的开关 / Cyclins and CDKs: the switch for division | ../biology/cells/how-cells-divide/#ch8 | how-cells-divide |
 | 达克效应：那张图有多少是统计 / The Dunning–Kruger effect: how much of the chart is statistics | ../psychology/cognition/why-we-believe-wrong-things/#ch7 | why-we-believe-wrong-things |
 | 运动量和寿命的剂量曲线 / The dose curve of exercise and lifespan | ../health/body/what-exercise-changes/#ch8 | what-exercise-changes |
 | 发烧是设定点上调 / Fever as a raised set point | ../biology/body/body-in-balance/#ch5 | body-in-balance |
@@ -3472,6 +3477,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 白厅研究：职位与健康的梯度 / The Whitehall studies: the gradient between rank and health | ../psychology/emotion/what-stress-does/#ch8 | what-stress-does |
 | 从众研究的前沿：线上的从众（2026） / The frontier of conformity research: conformity online (2026) | ../psychology/social/why-we-go-along/#ch10 | why-we-go-along |
 | 剂量—反应与治疗窗 / Dose–response and the therapeutic window | ../biology/body/body-in-balance/#ch6 | body-in-balance |
+| 组织更新的平衡 / The balance of tissue renewal | ../biology/cells/how-cells-divide/#ch10 | how-cells-divide |
 | 需要的接种率：阈值 ÷ 效力 / Coverage needed: threshold ÷ efficacy | ../biology/body/how-vaccines-work/#ch6 | how-vaccines-work |
 | 减重研究的前沿（2026） / The frontier of weight-loss research (2026) | ../health/body/why-weight-is-hard-to-lose/#ch10 | why-weight-is-hard-to-lose |
 | 对付耐药菌的前沿（2026） / The frontier against resistant bacteria (2026) | ../biology/cells/how-bacteria-beat-antibiotics/#ch10 | how-bacteria-beat-antibiotics |
@@ -3480,6 +3486,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 行为科学的重复记录：哪些结论站住了 / The replication record of behavioural science: what held up | ../psychology/decision/why-we-choose-badly/#ch7 | why-we-choose-badly |
 | 脑图谱与脑机接口的前沿（2026） / The frontier of brain mapping and brain–computer interfaces (2026) | ../psychology/cognition/how-the-brain-divides-its-work/#ch10 | how-the-brain-divides-its-work |
 | 心输出量 = 心率 × 每搏量 / Cardiac output = heart rate × stroke volume | ../biology/body/body-in-balance/#ch7 | body-in-balance |
+| 细胞分裂的前沿（2026） / The frontier of cell division (2026) | ../biology/cells/how-cells-divide/#ch11 | how-cells-divide |
 | 恐龙灭绝：还没有答案的（2026） / Dinosaur extinction: open questions (2026) | ../biology/ecology/what-killed-the-dinosaurs/#ch11 | what-killed-the-dinosaurs |
 | 管教研究的前沿（2026） / The frontier of discipline research (2026) | ../childhood/parenting/discipline-that-works/#ch10 | discipline-that-works |
 | 儿童画研究的前沿（2026） / The frontier of research on children's drawing (2026) | ../childhood/learning/why-children-draw-that-way/#ch9 | why-children-draw-that-way |
@@ -4911,7 +4918,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-439 个页面拥有 2141 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+440 个页面拥有 2148 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -7378,6 +7385,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 抗生素疗程该多长：证据 / How long should an antibiotic course be? The evidence | `biology/cells/how-bacteria-beat-antibiotics/#ch7` |
 | 为什么新抗生素这么少 / Why are there so few new antibiotics? | `biology/cells/how-bacteria-beat-antibiotics/#ch9` |
 | 对付耐药菌的前沿（2026） / The frontier against resistant bacteria (2026) | `biology/cells/how-bacteria-beat-antibiotics/#ch10` |
+
+### 细胞是怎么分裂的 / How Cells Divide
+
+`biology/cells/how-cells-divide/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 细胞周期的几个时期 / The phases of the cell cycle | `biology/cells/how-cells-divide/#ch2` |
+| 纺锤体的搜索与捕捉 / Spindle search and capture | `biology/cells/how-cells-divide/#ch4` |
+| 纺锤体检查点 / The spindle checkpoint | `biology/cells/how-cells-divide/#ch5` |
+| 有丝分裂的各个时期 / The stages of mitosis | `biology/cells/how-cells-divide/#ch6` |
+| 周期蛋白与 CDK：分裂的开关 / Cyclins and CDKs: the switch for division | `biology/cells/how-cells-divide/#ch8` |
+| 组织更新的平衡 / The balance of tissue renewal | `biology/cells/how-cells-divide/#ch10` |
+| 细胞分裂的前沿（2026） / The frontier of cell division (2026) | `biology/cells/how-cells-divide/#ch11` |
 
 ### 基因是怎么决定性状的 / How Genes Become Traits
 

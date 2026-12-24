@@ -125,7 +125,7 @@ const STR = {
     x4t1r6a: "子细胞之间",
     x4t1r6b: "一般各不相同（没有交换时两两相同）",
     x4t1r6c: "彼此相同，也和原来的细胞相同",
-    x4p2: "对比来自<a class=\"xlink\" href=\"https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis\" rel=\"noopener\">OpenStax</a>。在上面的动画里切到「对照：有丝分裂」，可以看到它的染色体数最后又回到 6 条。细胞里还有哪些结构，见<a href=\"../../../variants/claude-code/cell-structure/\">细胞结构</a>。",
+    x4p2: "对比来自<a class=\"xlink\" href=\"https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis\" rel=\"noopener\">OpenStax</a>。在上面的动画里切到「对照：有丝分裂」，可以看到它的染色体数最后又回到 6 条。细胞里还有哪些结构，见<a href=\"../../../variants/claude-code/cell-structure/\">细胞结构</a>。有丝分裂每一步在解决什么问题，见<a href=\"../how-cells-divide/#ch6\">《有丝分裂的过程》第 6 章</a>。",
     h2t: "自由组合（独立分配）：一个人能产生多少种配子？",
     nav2: "自由组合",
     k2: "自由组合",
@@ -205,7 +205,7 @@ const STR = {
     x8h5: "染色体数目是在哪一步减半的？",
     x8p6: "第一次分裂结束时。那时每个细胞只有每对中的一条，不过每条还带着两根姐妹单体；第二次分裂把单体分开，分完以后每个细胞的染色体数和第一次分裂结束时一样。",
     x8h7: "为什么高龄孕妇更容易怀上染色体异常的胎儿？",
-    x8p8: "卵母细胞在前期 I 停留几十年，年龄越大，染色体分错的机会越高，过了 35 岁上升得更快（<a class=\"xlink\" href=\"https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders\" rel=\"noopener\">OpenStax</a>）。具体风险和产前筛查请咨询医生。",
+    x8p8: "卵母细胞在前期 I 停留几十年，年龄越大，染色体分错的机会越高，过了 35 岁上升得更快（<a class=\"xlink\" href=\"https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders\" rel=\"noopener\">OpenStax</a>）。具体风险和产前筛查请咨询医生。等了几十年的染色体为什么更容易分错，见<a href=\"../how-cells-divide/#ch9\">《有丝分裂的过程》第 9 章</a>。",
     x8h9: "减数分裂会产生新的基因吗？",
     x8p10: "它主要是重新组合已有的版本。新的版本来自突变，见<a href=\"../../ecology/how-evolution-works/#ch2\">演化怎样发生</a>。",
     h5t: "小结与自测",
@@ -228,9 +228,10 @@ const STR = {
     "site.crumb.cat": "生物",
     "site.crumb.sub": "细胞与分子",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../how-genes-become-traits/\">基因是怎么决定性状的</a>：<a href=\"../how-genes-become-traits/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../../ecology/how-evolution-works/\">进化是怎么发生的</a>：<a href=\"../../ecology/how-evolution-works/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../../../probability/basics/genetics-probability/\">孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率）</a>：<a href=\"../../../probability/basics/genetics-probability/#step0\">该课第 0 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../probability/basics/genetics-probability/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../probability/basics/genetics-probability/#step7\">该课第 7 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../probability/basics/genetics-probability/#step4\">该课第 4 步</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.1": "<a href=\"../how-cells-divide/\">细胞是怎么分裂的</a>：<a href=\"../how-cells-divide/#ch6\">该文第 6 章</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../how-cells-divide/#ch9\">该文第 9 章</a> → <a href=\"#step1\">本页第 1 步</a>、<a href=\"#step3\">本页第 3 步</a>、<a href=\"#step2\">本页第 2 步</a>、<a href=\"#step7\">本页第 7 步</a>",
+    "site.bl.2": "<a href=\"../how-genes-become-traits/\">基因是怎么决定性状的</a>：<a href=\"../how-genes-become-traits/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.3": "<a href=\"../../ecology/how-evolution-works/\">进化是怎么发生的</a>：<a href=\"../../ecology/how-evolution-works/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../../../probability/basics/genetics-probability/\">孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率）</a>：<a href=\"../../../probability/basics/genetics-probability/#step0\">该课第 0 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../probability/basics/genetics-probability/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../probability/basics/genetics-probability/#step7\">该课第 7 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../probability/basics/genetics-probability/#step4\">该课第 4 步</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -356,7 +357,7 @@ const STR = {
     x4t1r6a: "Genetically",
     x4t1r6b: "usually all different (identical in twos if no crossing over)",
     x4t1r6c: "identical to each other and to the parent cell",
-    x4p2: "The comparison follows <a class=\"xlink\" href=\"https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis\" rel=\"noopener\">OpenStax</a>. Switch the animation above to “Compare: mitosis” to see its chromosome number end where it began, at 6. For the cell around it all, see <a href=\"../../../variants/claude-code/cell-structure/\">cell structure</a>.",
+    x4p2: "The comparison follows <a class=\"xlink\" href=\"https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis\" rel=\"noopener\">OpenStax</a>. Switch the animation above to “Compare: mitosis” to see its chromosome number end where it began, at 6. For the cell around it all, see <a href=\"../../../variants/claude-code/cell-structure/\">cell structure</a>. For the problem that each stage of mitosis solves, see <a href=\"../how-cells-divide/#ch6\">What Is Mitosis?, chapter 6</a>.",
     h2t: "Independent assortment: how many kinds of gamete?",
     nav2: "Assortment",
     k2: "Assortment",
@@ -436,7 +437,7 @@ const STR = {
     x8h5: "At which step is the number halved?",
     x8p6: "At the end of division I. Each cell then has one of every pair, though each still consists of two sister chromatids. Division II parts the chromatids, and when it is over each cell has as many chromosomes as at the end of division I.",
     x8h7: "Why does the risk of trisomy rise with the mother’s age?",
-    x8p8: "Egg cells wait in prophase I for decades, and the older they are, the more often chromosomes separate wrongly; the risk climbs faster after 35 (<a class=\"xlink\" href=\"https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders\" rel=\"noopener\">OpenStax</a>). For personal risk and prenatal tests, ask a doctor.",
+    x8p8: "Egg cells wait in prophase I for decades, and the older they are, the more often chromosomes separate wrongly; the risk climbs faster after 35 (<a class=\"xlink\" href=\"https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders\" rel=\"noopener\">OpenStax</a>). For personal risk and prenatal tests, ask a doctor. For why chromosomes that have waited for decades separate wrongly more often, see <a href=\"../how-cells-divide/#ch9\">What Is Mitosis?, chapter 9</a>.",
     x8h9: "Does meiosis create new genes?",
     x8p10: "Mostly it recombines versions that already exist. New versions come from mutation; see <a href=\"../../ecology/how-evolution-works/#ch2\">how evolution works</a>.",
     h5t: "Summary and self-check",
@@ -459,9 +460,10 @@ const STR = {
     "site.crumb.cat": "Biology",
     "site.crumb.sub": "Cells & Molecules",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../how-genes-become-traits/\">How Genes Become Traits</a>: <a href=\"../how-genes-become-traits/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../../ecology/how-evolution-works/\">How Evolution Works</a>: <a href=\"../../ecology/how-evolution-works/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../../../probability/basics/genetics-probability/\">Punnett Squares and Probability: Why 3:1 and 9:3:3:1?</a>: <a href=\"../../../probability/basics/genetics-probability/#step0\">its step 0</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../probability/basics/genetics-probability/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../probability/basics/genetics-probability/#step7\">its step 7</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../probability/basics/genetics-probability/#step4\">its step 4</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step3\">this page step 3</a>"
+    "site.bl.1": "<a href=\"../how-cells-divide/\">How Cells Divide</a>: <a href=\"../how-cells-divide/#ch6\">its chapter 6</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../how-cells-divide/#ch9\">its chapter 9</a> → <a href=\"#step1\">this page step 1</a>, <a href=\"#step3\">this page step 3</a>, <a href=\"#step2\">this page step 2</a>, <a href=\"#step7\">this page step 7</a>",
+    "site.bl.2": "<a href=\"../how-genes-become-traits/\">How Genes Become Traits</a>: <a href=\"../how-genes-become-traits/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.3": "<a href=\"../../ecology/how-evolution-works/\">How Evolution Works</a>: <a href=\"../../ecology/how-evolution-works/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../../../probability/basics/genetics-probability/\">Punnett Squares and Probability: Why 3:1 and 9:3:3:1?</a>: <a href=\"../../../probability/basics/genetics-probability/#step0\">its step 0</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../probability/basics/genetics-probability/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../probability/basics/genetics-probability/#step7\">its step 7</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../probability/basics/genetics-probability/#step4\">its step 4</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = 'en';

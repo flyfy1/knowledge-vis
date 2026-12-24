@@ -2003,6 +2003,15 @@ chapters.push(
   ['天气雷达', 'weather radar', RADAR + '#ch6'],
   ['合成孔径雷达', 'synthetic aperture radar', RADAR + '#ch8'],
 );
+// how-cells-divide (2026-12-24, biology/cells).
+const DIVIDE = 'biology/cells/how-cells-divide/';
+chapters.push(
+  ['细胞周期', 'cell cycle', DIVIDE + '#ch2'],
+  ['细胞周期分为哪几个时期', 'cell cycle phases', DIVIDE + '#ch2'],
+  ['纺锤体', 'mitotic spindle', DIVIDE + '#ch4'],
+  ['有丝分裂各时期特点', 'mitosis stages in order', DIVIDE + '#ch6'],
+  ['周期蛋白', 'cyclin', DIVIDE + '#ch8'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2309,6 +2318,11 @@ for (const q of ['哥伦布大交换', 'columbian exchange', '哥伦布大交换
 for (const q of ['雷达原理', 'how does radar work']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === RADAR, `"${q}" opens the page ${RADAR} itself (got ${hit && hit.href})`);
+}
+// how-cells-divide: the question of the whole page opens the page itself.
+for (const q of ['有丝分裂', 'mitosis', '细胞为什么要分裂', 'what is mitosis']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === DIVIDE, `"${q}" opens the page ${DIVIDE} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

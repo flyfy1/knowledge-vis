@@ -112,6 +112,15 @@
    ]
   },
   {
+   "from": "how-cells-divide",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "how-genes-become-traits",
    "links": [
     {

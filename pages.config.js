@@ -454,6 +454,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-the-pyramids-were-built",
   "what-the-columbian-exchange-changed",
   "how-radar-works",
+  "how-cells-divide",
   "scarcity-moves"
 ];
 
@@ -2411,6 +2412,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "细菌耐药性是怎么产生的？超级细菌是什么？抗生素要不要吃完一个疗程？从细菌和病毒的区别讲到基因传抄、医院与农场、新药和噬菌体，配五个可以动手的模型。", en: "How do bacteria become resistant to antibiotics, and what is a superbug? Selection, shared genes, finishing the course, hospitals, farms and new drugs." },
     tags: [{ zh: "生物", en: "Biology" }, { zh: "细菌", en: "Bacteria" }, { zh: "抗生素", en: "Antibiotics" }, { zh: "长文", en: "Long-form Essay" }],
     category: "biology", subtopic: "cells", stage: "senior", status: "live", path: "biology/cells/how-bacteria-beat-antibiotics/", created: "2026-12-24"
+  },
+  {
+    slug: "how-cells-divide",
+    title: { zh: "细胞是怎么分裂的", en: "How Cells Divide" },
+    desc: { zh: "有丝分裂分哪几个时期？细胞为什么要分裂，而不是一直长大？46 条染色体怎样一条不多、一条不少地分到两边？用五个可以动手的模型讲清细胞周期、纺锤体和检查点，再讲减数分裂为什么会出错。", en: "The stages of mitosis in order, the phases of the cell cycle, why cells divide instead of growing, and how 46 chromosomes are shared without losing one." },
+    tags: [{ zh: "生物", en: "Biology" }, { zh: "细胞", en: "The Cell" }, { zh: "有丝分裂", en: "Mitosis" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "biology", subtopic: "cells", stage: "senior", status: "live", path: "biology/cells/how-cells-divide/", created: "2026-12-24"
   },
   {
     slug: "how-genes-become-traits",

@@ -88,20 +88,73 @@
    "anchor": "ch5"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "cell-structure",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "dna-replication",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-bacteria-beat-antibiotics",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-genes-become-traits",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "meiosis",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch6"
+    },
+    {
+     "from": "step8",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-we-age",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch10"
+    }
+   ]
+  }
+ ],
  "related": [
-  "dna-replication",
-  "cell-structure",
-  "how-bacteria-beat-antibiotics",
   "random-walks",
   "poisson-process",
-  "meiosis",
   "exponents-logarithms",
   "enzymes",
   "body-in-balance",
-  "why-we-age",
-  "how-evolution-works",
-  "how-genes-become-traits"
+  "how-evolution-works"
  ],
  "bindings": [
   "ch1.sec",

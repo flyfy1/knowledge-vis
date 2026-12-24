@@ -28,6 +28,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch5.p1",
+   "to": "how-cells-divide",
+   "anchor": "ch10"
+  },
+  {
    "from": "ch5.p2",
    "to": "dna-replication",
    "anchor": "step3"
@@ -44,6 +49,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-cells-divide",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch5"
+    }
+   ]
+  },
   {
    "from": "how-evolution-works",
    "links": [

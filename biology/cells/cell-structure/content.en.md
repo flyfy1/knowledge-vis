@@ -45,7 +45,7 @@ nav1: 1 Border & command
 
 STEP 1 · BORDER & COMMAND {#s1k .step-kicker i18n=text}
 
-This step answers: how does a cell separate inside from outside, and where does it keep genetic information? Click a structure in the diagram or a button below. The **cell membrane** is the selective border; the **nucleus** stores genetic information and coordinates activity. The others dim so the current question stays visible. {#s1e .explain}
+This step answers: how does a cell separate inside from outside, and where does it keep genetic information? Click a structure in the diagram or a button below. The **cell membrane** is the selective border; the **nucleus** stores genetic information and coordinates activity. The others dim so the current question stays visible. For how one cell shares this information equally between two, see [[how-cells-divide#ch3|What Is Mitosis?, chapter 3]]. {#s1e .explain}
 
 ::: html step1-1
 s1Svg: Animal cell cross-section: membrane and nucleus

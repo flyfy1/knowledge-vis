@@ -13,6 +13,11 @@
    "anchor": null
   },
   {
+   "from": "x4p2",
+   "to": "how-cells-divide",
+   "anchor": "ch6"
+  },
+  {
    "from": "s2e",
    "to": "genetics-probability",
    "anchor": "step2"
@@ -23,12 +28,46 @@
    "anchor": "ch5"
   },
   {
+   "from": "x8p8",
+   "to": "how-cells-divide",
+   "anchor": "ch9"
+  },
+  {
    "from": "x8p10",
    "to": "how-evolution-works",
    "anchor": "ch2"
   }
  ],
  "backlinks": [
+  {
+   "from": "how-cells-divide",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch6",
+     "to": "step4"
+    },
+    {
+     "from": "ch9",
+     "to": "step1"
+    },
+    {
+     "from": "ch9",
+     "to": "step3"
+    },
+    {
+     "from": "ch9",
+     "to": "step2"
+    },
+    {
+     "from": "ch9",
+     "to": "step7"
+    }
+   ]
+  },
   {
    "from": "how-genes-become-traits",
    "links": [

@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2144,
-    "edges": 3699,
+    "nodes": 2151,
+    "edges": 3711,
     "trails": 14,
     "questions": 124,
-    "fragments": 410
+    "fragments": 411
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -4041,6 +4041,159 @@
         "dialect-continuum",
         "glottochronology",
         "language-change-frontier"
+      ]
+    },
+    {
+      "concept": "cell-cycle-phases",
+      "page": "dna-replication",
+      "taughtBy": [
+        "dna-replication"
+      ]
+    },
+    {
+      "concept": "cell-cycle-phases",
+      "page": "cell-structure",
+      "taughtBy": [
+        "cell-structure"
+      ]
+    },
+    {
+      "concept": "cell-cycle-phases",
+      "page": "how-bacteria-beat-antibiotics",
+      "taughtBy": [
+        "bacterial-cell-vs-virus",
+        "luria-delbruck-fluctuation",
+        "resistance-mechanisms",
+        "horizontal-gene-transfer-plasmid",
+        "course-length-evidence",
+        "antibiotic-pipeline-economics",
+        "antimicrobial-resistance-frontier"
+      ]
+    },
+    {
+      "concept": "spindle-search-capture",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "spindle-search-capture",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "spindle-checkpoint",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "spindle-checkpoint",
+      "page": "meiosis",
+      "taughtBy": [
+        "meiosis"
+      ]
+    },
+    {
+      "concept": "mitosis-stages",
+      "page": "meiosis",
+      "taughtBy": [
+        "meiosis"
+      ]
+    },
+    {
+      "concept": "mitosis-stages",
+      "page": "cell-structure",
+      "taughtBy": [
+        "cell-structure"
+      ]
+    },
+    {
+      "concept": "mitosis-stages",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "cyclin-cdk-switch",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "cyclin-cdk-switch",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "tissue-renewal-balance",
+      "page": "why-we-age",
+      "taughtBy": [
+        "gompertz-makeham-mortality",
+        "hamilton-selection-shadow",
+        "antagonistic-pleiotropy",
+        "reliability-theory-ageing",
+        "life-expectancy-vs-lifespan",
+        "ageing-frontier"
+      ]
+    },
+    {
+      "concept": "tissue-renewal-balance",
+      "page": "how-evolution-works",
+      "taughtBy": [
+        "sources-of-genetic-variation",
+        "selection-coefficient-fixation",
+        "genetic-drift",
+        "speciation-reproductive-isolation",
+        "common-ancestry-phylogeny",
+        "complex-trait-stepwise-evolution",
+        "evolution-frontier"
+      ]
+    },
+    {
+      "concept": "cell-division-frontier",
+      "page": "why-we-age",
+      "taughtBy": [
+        "gompertz-makeham-mortality",
+        "hamilton-selection-shadow",
+        "antagonistic-pleiotropy",
+        "reliability-theory-ageing",
+        "life-expectancy-vs-lifespan",
+        "ageing-frontier"
+      ]
+    },
+    {
+      "concept": "cell-division-frontier",
+      "page": "how-genes-become-traits",
+      "taughtBy": [
+        "cell-differentiation-same-genome",
+        "gene-regulation-switch",
+        "epistasis-gene-interaction",
+        "polygenic-trait-bell-curve",
+        "genome-wide-association",
+        "heritability",
+        "polygenic-score-limits",
+        "genotype-phenotype-frontier"
       ]
     },
     {
@@ -28300,10 +28453,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4471819,
+  "sizeBytes": 4482700,
   "questionsBytes": 173006,
-  "combinedBytes": 4644825,
-  "indexBytes": 84575,
+  "combinedBytes": 4655706,
+  "indexBytes": 84802,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 226705,
@@ -28315,16 +28468,16 @@
     "circuits.edges": 95361,
     "circuits.questions": 12351,
     "systems.nodes": 62920,
-    "systems.edges": 158080,
+    "systems.edges": 158776,
     "systems.questions": 21577,
     "measurement.nodes": 77307,
-    "measurement.edges": 282315,
+    "measurement.edges": 283435,
     "measurement.questions": 30126,
     "matter.nodes": 98515,
     "matter.edges": 116292,
     "matter.questions": 7898,
-    "life.nodes": 191560,
-    "life.edges": 193205,
+    "life.nodes": 196237,
+    "life.edges": 197706,
     "life.questions": 2806,
     "earth.nodes": 107017,
     "earth.edges": 151347,
@@ -28345,7 +28498,7 @@
     "titles.zh.systems": 2894,
     "titles.zh.measurement": 3822,
     "titles.zh.matter": 4725,
-    "titles.zh.life": 9715,
+    "titles.zh.life": 9910,
     "titles.zh.earth": 4785,
     "titles.zh.computing": 24823,
     "titles.zh.society": 20384,
@@ -28356,7 +28509,7 @@
     "titles.en.systems": 3503,
     "titles.en.measurement": 4379,
     "titles.en.matter": 5698,
-    "titles.en.life": 11732,
+    "titles.en.life": 11942,
     "titles.en.earth": 5743,
     "titles.en.computing": 27455,
     "titles.en.society": 23685,
@@ -28369,7 +28522,7 @@
     "titles.zh.systems": 2894,
     "titles.zh.measurement": 3822,
     "titles.zh.matter": 4725,
-    "titles.zh.life": 9715,
+    "titles.zh.life": 9910,
     "titles.zh.earth": 4785,
     "titles.zh.computing": 24823,
     "titles.zh.society": 20384,
@@ -28380,7 +28533,7 @@
     "titles.en.systems": 3503,
     "titles.en.measurement": 4379,
     "titles.en.matter": 5698,
-    "titles.en.life": 11732,
+    "titles.en.life": 11942,
     "titles.en.earth": 5743,
     "titles.en.computing": 27455,
     "titles.en.society": 23685,
@@ -28390,5 +28543,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 112030
+  "upfrontBytes": 112257
 }
