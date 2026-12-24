@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1997,
-    "edges": 3467,
+    "nodes": 2004,
+    "edges": 3479,
     "trails": 14,
     "questions": 124,
-    "fragments": 389
+    "fragments": 390
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -5671,6 +5671,149 @@
         "optical-fibre-loss-1550",
         "diffraction-limit-rayleigh",
         "em-frontier-2026"
+      ]
+    },
+    {
+      "concept": "equivalence-principle",
+      "page": "relativity",
+      "taughtBy": [
+        "relativity"
+      ]
+    },
+    {
+      "concept": "equivalence-principle",
+      "page": "gravity-orbits",
+      "taughtBy": [
+        "gravity-orbits"
+      ]
+    },
+    {
+      "concept": "free-fall-longest-own-time",
+      "page": "relativity",
+      "taughtBy": [
+        "relativity"
+      ]
+    },
+    {
+      "concept": "free-fall-longest-own-time",
+      "page": "gravity-orbits",
+      "taughtBy": [
+        "gravity-orbits"
+      ]
+    },
+    {
+      "concept": "spacetime-curvature",
+      "page": "what-causes-tides",
+      "taughtBy": [
+        "tidal-force-differential",
+        "two-tidal-bulges",
+        "spring-neap-tides",
+        "amphidromic-rotating-tides",
+        "tidal-resonance-bay",
+        "tidal-constituents-prediction",
+        "tide-frontier"
+      ]
+    },
+    {
+      "concept": "spacetime-curvature",
+      "page": "what-is-a-black-hole",
+      "taughtBy": [
+        "schwarzschild-radius",
+        "black-hole-size-density",
+        "black-holes-dont-suck",
+        "isco-photon-sphere",
+        "spaghettification",
+        "gravitational-time-dilation",
+        "black-hole-shadow",
+        "sgr-a-star-s2",
+        "gravitational-wave-chirp",
+        "hawking-radiation-limits"
+      ]
+    },
+    {
+      "concept": "einstein-field-equation",
+      "page": "cosmology-expansion",
+      "taughtBy": [
+        "cosmic-expansion"
+      ]
+    },
+    {
+      "concept": "einstein-field-equation",
+      "page": "what-is-a-black-hole",
+      "taughtBy": [
+        "schwarzschild-radius",
+        "black-hole-size-density",
+        "black-holes-dont-suck",
+        "isco-photon-sphere",
+        "spaghettification",
+        "gravitational-time-dilation",
+        "black-hole-shadow",
+        "sgr-a-star-s2",
+        "gravitational-wave-chirp",
+        "hawking-radiation-limits"
+      ]
+    },
+    {
+      "concept": "light-bending-two-halves",
+      "page": "gravitational-lensing",
+      "taughtBy": [
+        "gravitational-lensing"
+      ]
+    },
+    {
+      "concept": "light-bending-two-halves",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
+      "concept": "mercury-perihelion-43",
+      "page": "kepler-orbits",
+      "taughtBy": [
+        "kepler-orbits"
+      ]
+    },
+    {
+      "concept": "mercury-perihelion-43",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
+      "concept": "general-relativity-frontier",
+      "page": "cosmology-expansion",
+      "taughtBy": [
+        "cosmic-expansion"
+      ]
+    },
+    {
+      "concept": "general-relativity-frontier",
+      "page": "what-is-a-black-hole",
+      "taughtBy": [
+        "schwarzschild-radius",
+        "black-hole-size-density",
+        "black-holes-dont-suck",
+        "isco-photon-sphere",
+        "spaghettification",
+        "gravitational-time-dilation",
+        "black-hole-shadow",
+        "sgr-a-star-s2",
+        "gravitational-wave-chirp",
+        "hawking-radiation-limits"
       ]
     },
     {
@@ -25467,16 +25610,16 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4231893,
+  "sizeBytes": 4243773,
   "questionsBytes": 173006,
-  "combinedBytes": 4404899,
-  "indexBytes": 79278,
+  "combinedBytes": 4416779,
+  "indexBytes": 79534,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 224237,
     "math.questions": 36438,
-    "waves.nodes": 100743,
-    "waves.edges": 196575,
+    "waves.nodes": 105524,
+    "waves.edges": 201871,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
     "circuits.edges": 94951,
@@ -25494,7 +25637,7 @@
     "life.edges": 195237,
     "life.questions": 2806,
     "earth.nodes": 81153,
-    "earth.edges": 121327,
+    "earth.edges": 124439,
     "earth.questions": 6822,
     "computing.nodes": 515757,
     "computing.edges": 491548,
@@ -25507,7 +25650,7 @@
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3345,
-    "titles.zh.waves": 4016,
+    "titles.zh.waves": 4187,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 3536,
@@ -25518,7 +25661,7 @@
     "titles.zh.society": 18376,
     "titles.zh.tech": 4093,
     "titles.en.math": 3935,
-    "titles.en.waves": 4891,
+    "titles.en.waves": 5105,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2479,
     "titles.en.measurement": 4034,
@@ -25531,7 +25674,7 @@
   },
   "titleBytes": {
     "titles.zh.math": 3345,
-    "titles.zh.waves": 4016,
+    "titles.zh.waves": 4187,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 3536,
@@ -25542,7 +25685,7 @@
     "titles.zh.society": 18376,
     "titles.zh.tech": 4093,
     "titles.en.math": 3935,
-    "titles.en.waves": 4891,
+    "titles.en.waves": 5105,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2479,
     "titles.en.measurement": 4034,
@@ -25557,5 +25700,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 106733
+  "upfrontBytes": 106989
 }

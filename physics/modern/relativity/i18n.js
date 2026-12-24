@@ -122,7 +122,7 @@ const STR = {
     nav4: "速度相加",
     k4: "速度相加",
     x4p1: "不是 1.2c，而是 (0.6 + 0.6)/(1 + 0.6 × 0.6) = 1.2/1.36 ≈ <strong>0.882c</strong>。",
-    s5e: "飞船相对地面以 v 飞行，向前发射一个探测器，探测器相对飞船的速度是 w。地面测到探测器的速度 u 是多少？日常经验说 u = v + w，但那样 0.6c + 0.6c = 1.2c，超过了光速。由洛伦兹变换推出的答案是 <strong>u = (v + w)/(1 + vw/c²)</strong>。图的横轴是 w，纵轴是 u（都以 c 为单位）：橙色虚线是直接相加，青线是相对论的结果。v、w 都远小于 c 时，分母约等于 1，两者重合；w = c（发射的是光）时，不管 v 多大，u 都恰好是 c，这正是光速不变（对照：<a href=\"../../waves/doppler-effect/#step1\">多普勒效应：声速也不随声源速度叠加，声源动起来只改变波前间距</a>）。",
+    s5e: "飞船相对地面以 v 飞行，向前发射一个探测器，探测器相对飞船的速度是 w。地面测到探测器的速度 u 是多少？日常经验说 u = v + w，但那样 0.6c + 0.6c = 1.2c，超过了光速。由洛伦兹变换推出的答案是 <strong>u = (v + w)/(1 + vw/c²)</strong>。图的横轴是 w，纵轴是 u（都以 c 为单位）：橙色虚线是直接相加，青线是相对论的结果。v、w 都远小于 c 时，分母约等于 1，两者重合；w = c（发射的是光）时，不管 v 多大，u 都恰好是 c，这正是光速不变（对照：<a href=\"../../waves/doppler-effect/#step1\">多普勒效应：声速也不随声源速度叠加，声源动起来只改变波前间距</a>）。这一页没有算引力；引力怎样让时间变慢、让空间弯曲，见<a href=\"../how-gravity-bends-time/#ch3\">《广义相对论：质量怎么让时间变慢、让空间弯曲》第 3 章</a>。",
     s5t: "飞船上再往前发射一个探测器，速度能叠加过光速吗？",
     lg5Naive: "直接相加 v + w",
     lg5Rel: "相对论 (v + w)/(1 + vw)",
@@ -177,10 +177,11 @@ const STR = {
     "site.bl.2": "<a href=\"../../electromagnetism/magnetic-force/\">洛伦兹力：公式、左手定则、圆周运动半径与周期</a>：<a href=\"../../electromagnetism/magnetic-force/#step5\">该课第 5 步</a> → <a href=\"#step5\">本页第 5 步</a>",
     "site.bl.3": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch3\">该文第 3 章</a>；<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch13\">该文第 13 章</a>",
     "site.bl.4": "<a href=\"../how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../how-a-reactor-stays-critical/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.5": "<a href=\"../why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../why-fusion-is-hard/#ch1\">该文第 1 章</a>；<a href=\"../why-fusion-is-hard/#ch11\">该文第 11 章</a>",
-    "site.bl.6": "<a href=\"../../waves/doppler-effect/\">多普勒效应：公式、原理、例题与救护车警笛</a>：<a href=\"../../waves/doppler-effect/#step9\">该课第 9 步</a>",
-    "site.bl.7": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.8": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch7\">该文第 7 章</a>"
+    "site.bl.5": "<a href=\"../how-gravity-bends-time/\">广义相对论：质量怎么让时间变慢、让空间弯曲</a>：<a href=\"../how-gravity-bends-time/#ch3\">该文第 3 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../how-gravity-bends-time/#ch4\">该文第 4 章</a> → <a href=\"#step6\">本页第 6 步</a>",
+    "site.bl.6": "<a href=\"../why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../why-fusion-is-hard/#ch1\">该文第 1 章</a>；<a href=\"../why-fusion-is-hard/#ch11\">该文第 11 章</a>",
+    "site.bl.7": "<a href=\"../../waves/doppler-effect/\">多普勒效应：公式、原理、例题与救护车警笛</a>：<a href=\"../../waves/doppler-effect/#step9\">该课第 9 步</a>",
+    "site.bl.8": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.9": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch7\">该文第 7 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -303,7 +304,7 @@ const STR = {
     nav4: "Adding speeds",
     k4: "Adding speeds",
     x4p1: "Not 1.2c, but (0.6 + 0.6)/(1 + 0.6 × 0.6) = 1.2/1.36 ≈ <strong>0.882c</strong>.",
-    s5e: "A ship flies at v relative to the ground and launches a probe forward at w relative to the ship. What speed u does the ground measure for the probe? Everyday experience says u = v + w, but then 0.6c + 0.6c = 1.2c, faster than light. The Lorentz transformation gives <strong>u = (v + w)/(1 + vw/c²)</strong>. The plot has w across and u up (both in units of c): the orange dashed line simply adds, the cyan line is relativity. When v and w are both much smaller than c the denominator is about 1 and the two agree; when w = c (the ship sends out light), u is exactly c whatever v is, which is just the constancy of light speed (compare <a href=\"../../waves/doppler-effect/#step1\">Doppler effect: sound doesn’t pick up the source’s speed either; a moving source only changes the spacing of the wavefronts</a>).",
+    s5e: "A ship flies at v relative to the ground and launches a probe forward at w relative to the ship. What speed u does the ground measure for the probe? Everyday experience says u = v + w, but then 0.6c + 0.6c = 1.2c, faster than light. The Lorentz transformation gives <strong>u = (v + w)/(1 + vw/c²)</strong>. The plot has w across and u up (both in units of c): the orange dashed line simply adds, the cyan line is relativity. When v and w are both much smaller than c the denominator is about 1 and the two agree; when w = c (the ship sends out light), u is exactly c whatever v is, which is just the constancy of light speed (compare <a href=\"../../waves/doppler-effect/#step1\">Doppler effect: sound doesn’t pick up the source’s speed either; a moving source only changes the spacing of the wavefronts</a>). This page leaves gravity out; for how gravity slows time and bends space, see <a href=\"../how-gravity-bends-time/#ch3\">General Relativity Explained, chapter 3</a>.",
     s5t: "Launch a probe forward from a moving ship. Can the speeds add up past light?",
     lg5Naive: "Simple sum v + w",
     lg5Rel: "Relativity (v + w)/(1 + vw)",
@@ -358,10 +359,11 @@ const STR = {
     "site.bl.2": "<a href=\"../../electromagnetism/magnetic-force/\">Magnetic Force on a Moving Charge: F = qvB and r = mv/qB</a>: <a href=\"../../electromagnetism/magnetic-force/#step5\">its step 5</a> → <a href=\"#step5\">this page step 5</a>",
     "site.bl.3": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch3\">its chapter 3</a>; <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch13\">its chapter 13</a>",
     "site.bl.4": "<a href=\"../how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../how-a-reactor-stays-critical/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.5": "<a href=\"../why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../why-fusion-is-hard/#ch1\">its chapter 1</a>; <a href=\"../why-fusion-is-hard/#ch11\">its chapter 11</a>",
-    "site.bl.6": "<a href=\"../../waves/doppler-effect/\">Doppler Effect: Formula, Examples and Why Sirens Drop</a>: <a href=\"../../waves/doppler-effect/#step9\">its step 9</a>",
-    "site.bl.7": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.8": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch7\">its chapter 7</a>"
+    "site.bl.5": "<a href=\"../how-gravity-bends-time/\">General Relativity Explained: How Mass Bends Space and Time</a>: <a href=\"../how-gravity-bends-time/#ch3\">its chapter 3</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../how-gravity-bends-time/#ch4\">its chapter 4</a> → <a href=\"#step6\">this page step 6</a>",
+    "site.bl.6": "<a href=\"../why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../why-fusion-is-hard/#ch1\">its chapter 1</a>; <a href=\"../why-fusion-is-hard/#ch11\">its chapter 11</a>",
+    "site.bl.7": "<a href=\"../../waves/doppler-effect/\">Doppler Effect: Formula, Examples and Why Sirens Drop</a>: <a href=\"../../waves/doppler-effect/#step9\">its step 9</a>",
+    "site.bl.8": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.9": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch7\">its chapter 7</a>"
   }
 };
 let currentLang = 'en';

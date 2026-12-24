@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3205 linked page pairs · 2039 covered by an atlas edge · 14 with no concept on one side · **1152 to do**.
+3221 linked page pairs · 2049 covered by an atlas edge · 14 with no concept on one side · **1158 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -4109,6 +4109,10 @@ anchor; a link to the page top has no anchor).
 - `how-science-decides#ch2` → `how-arguments-work#ch5`: problem-of-induction → ?
 - `how-science-decides#ch11` → `how-arguments-work#ch6`: ? → informal-fallacies
 
+## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time
+
+- `how-science-decides#ch3` → `how-gravity-bends-time#ch9`: auxiliary-hypotheses-duhem → mercury-perihelion-43
+
 ## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens
 
 - `how-science-decides#ch4` → `gravitational-lensing#step0`
@@ -4223,6 +4227,24 @@ anchor; a link to the page top has no anchor).
 ## 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow → 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ
 
 - `how-fluids-flow#ch10` → `how-ocean-currents-work#ch2`: turbulence-navier-stokes-frontier → ?
+
+## 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time → 万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走 / Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape
+
+- `how-gravity-bends-time#ch1` → `gravity-orbits#step4`: ? → gravity-orbits
+
+## 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time → 多普勒效应：公式、原理、例题与救护车警笛 / Doppler Effect: Formula, Examples and Why Sirens Drop
+
+- `how-gravity-bends-time#ch3` → `doppler-effect`
+
+## 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time → 北斗和 GPS 的定位原理，为什么在高楼间会漂移 / How Does GPS Work, and Why Does It Fail Between Tall Buildings?
+
+- `how-gravity-bends-time#ch3` → `how-gps-finds-you#ch7`
+- `how-gravity-bends-time#ch10` → `how-gps-finds-you#ch7`
+
+## 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time → 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience
+
+- `how-gravity-bends-time#ch8` → `how-science-decides#ch4`: light-bending-two-halves → ?
+- `how-gravity-bends-time#ch9` → `how-science-decides#ch3`: mercury-perihelion-43 → auxiliary-hypotheses-duhem
 
 ## 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away” → 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency
 
@@ -4945,6 +4967,10 @@ anchor; a link to the page top has no anchor).
 ## 北斗和 GPS 的定位原理，为什么在高楼间会漂移 / How Does GPS Work, and Why Does It Fail Between Tall Buildings? → 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually
 
 - `how-gps-finds-you#ch7` → `relativity`
+
+## 北斗和 GPS 的定位原理，为什么在高楼间会漂移 / How Does GPS Work, and Why Does It Fail Between Tall Buildings? → 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time
+
+- `how-gps-finds-you#ch7` → `how-gravity-bends-time#ch3`
 
 ## 一根线到底能传多少信息 / How Much a Wire Can Carry → Git 如何存下全部历史 / How Git Stores All History
 

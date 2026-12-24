@@ -1792,6 +1792,16 @@ chapters.push(
   ['高血压标准', 'what is high blood pressure', BLOODP + '#ch7'],
   ['去肾神经术', 'renal denervation', BLOODP + '#ch10'],
 );
+// how-gravity-bends-time (2026-12-24, physics/modern).
+const GRAVT = 'physics/modern/how-gravity-bends-time/';
+chapters.push(
+  ['爱因斯坦电梯', 'why are you weightless in free fall', GRAVT + '#ch2'],
+  ['测地线', 'geodesic', GRAVT + '#ch5'],
+  ['时空弯曲', 'rubber sheet analogy', GRAVT + '#ch6'],
+  ['爱因斯坦场方程', 'Einstein field equations', GRAVT + '#ch7'],
+  ['光线偏折', 'why does gravity bend light', GRAVT + '#ch8'],
+  ['量子引力', 'quantum gravity', GRAVT + '#ch11'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -1993,6 +2003,11 @@ for (const q of ['自然常数', '自然常数 e', 'euler\'s number', '自然常
 for (const q of ['高压和低压是什么意思', 'what do blood pressure numbers mean']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === BLOODP, `"${q}" opens the page ${BLOODP} itself (got ${hit && hit.href})`);
+}
+// how-gravity-bends-time: the question of the whole page opens the page itself.
+for (const q of ['广义相对论', 'general relativity', '广义相对论是什么', 'what is general relativity']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === GRAVT, `"${q}" opens the page ${GRAVT} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

@@ -8,6 +8,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch3.limit",
+   "to": "how-gravity-bends-time",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch4.p8",
    "to": "bayes-updating",
    "anchor": "step2"
@@ -135,6 +140,19 @@
     {
      "from": "ch8",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-gravity-bends-time",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch4"
+    },
+    {
+     "from": "ch9",
+     "to": "ch3"
     }
    ]
   },

@@ -1,6 +1,17 @@
 {
   "slug": "how-gravity-bends-time",
   "kind": "essay",
+  "category": "physics",
+  "subtopic": "modern",
+  "stage": "senior",
+  "status": "live",
+  "path": "physics/modern/how-gravity-bends-time/",
+  "tags": [
+    { "zh": "广义相对论", "en": "General Relativity" },
+    { "zh": "引力", "en": "Gravity" },
+    { "zh": "时间膨胀", "en": "Time Dilation" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "created": "2026-12-24",
   "category": "physics",
   "subtopic": "modern",
@@ -15,7 +26,7 @@
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
   "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
-  "version": "20261224a",
+  "version": "20261224b",
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成；实验数字、历史和前沿在 2026-12-24 打开来源核对，只读了摘要的在文末注明。模型数字由页面代码算出，并用独立计算和公开数值检验。",
     "en": "Written by Claude Code (claude-opus-5-6). Experimental figures, history and open questions were checked against opened sources on 2026-12-24; the source list marks those read only as abstracts. Model numbers come from the page's own code and are tested against independent calculations and published values."

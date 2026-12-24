@@ -29,7 +29,7 @@ A **gravitational lens** is a massive object, such as a star, a galaxy or a clus
 
 How much does light grazing the Sun’s edge bend? {#s0h .sub tag=h3 i18n=text}
 
-<b>This step answers: how does mass bend light and by how much?</b> General relativity gives the deflection α = 4GM/(c²b), where b is the closest distance of the ray from the mass. For the Sun (M = 1 M☉) at the limb (b = R☉) α ≈ 1.75 arcseconds, twice what you get from Newtonian gravity alone. The angle is proportional to mass and inversely proportional to distance. The drawing exaggerates the angle so it is visible; the readout gives the true angle in arcseconds. The eclipse expeditions of 1919 put these two values to the test; see [[how-science-decides#ch4|What Is Falsifiability?, chapter 4]]. {#s0e .explain}
+<b>This step answers: how does mass bend light and by how much?</b> General relativity gives the deflection α = 4GM/(c²b), where b is the closest distance of the ray from the mass. For the Sun (M = 1 M☉) at the limb (b = R☉) α ≈ 1.75 arcseconds, twice what you get from Newtonian gravity alone. The angle is proportional to mass and inversely proportional to distance. The drawing exaggerates the angle so it is visible; the readout gives the true angle in arcseconds. The eclipse expeditions of 1919 put these two values to the test; see [[how-science-decides#ch4|What Is Falsifiability?, chapter 4]]. For why it is exactly twice the Newtonian value, see [[how-gravity-bends-time#ch8|General Relativity Explained, chapter 8]]. {#s0e .explain}
 
 ::: html step0-2
 s0cv: A light ray passing a mass and being deflected (angle exaggerated)

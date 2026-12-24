@@ -93,15 +93,65 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "gravitational-lensing",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "what-causes-tides",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "what-is-a-black-hole",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-science-decides",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "relativity",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-gps-finds-you",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
  "related": [
-  "relativity",
   "gravity-orbits",
-  "what-causes-tides",
-  "what-is-a-black-hole",
   "cosmology-expansion",
-  "gravitational-lensing",
-  "how-science-decides",
   "kepler-orbits"
  ],
  "bindings": [

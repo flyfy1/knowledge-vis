@@ -421,13 +421,15 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Physics & Circuits",
   "site.crumb.sub": "Modern Physics",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../earth/astronomy/gravitational-lensing/\">Gravitational Lensing · A Cosmic Convex Lens</a>: <a href=\"../../../earth/astronomy/gravitational-lensing/#step0\">its step 0</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.2": "<a href=\"../../../earth/astronomy/what-causes-tides/\">What Causes Tides, and Why Are There Two High Tides a Day?</a>: <a href=\"../../../earth/astronomy/what-causes-tides/#ch1\">its chapter 1</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.3": "<a href=\"../../../earth/astronomy/what-is-a-black-hole/\">What Is a Black Hole, Really?</a>: <a href=\"../../../earth/astronomy/what-is-a-black-hole/#ch6\">its chapter 6</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.4": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>: <a href=\"../../../philosophy/reasoning/how-science-decides/#ch3\">its chapter 3</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.5": "<a href=\"../relativity/\">Special Relativity and Time Dilation, Explained Visually</a>: <a href=\"../relativity/#step4\">its step 4</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.6": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch7\">its chapter 7</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../relativity/\">Special Relativity and Time Dilation, Explained Visually</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/gravity-orbits/\">Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape</a>",
-  "site.rel.3": "<a href=\"../../../earth/astronomy/what-causes-tides/\">What Causes Tides, and Why Are There Two High Tides a Day?</a>",
-  "site.rel.4": "<a href=\"../../../earth/astronomy/what-is-a-black-hole/\">What Is a Black Hole, Really?</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/cosmology-expansion/\">Cosmic Expansion · Space Itself Gets Larger</a>",
-  "site.rel.6": "<a href=\"../../../earth/astronomy/gravitational-lensing/\">Gravitational Lensing · A Cosmic Convex Lens</a>",
-  "site.rel.7": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>",
-  "site.rel.8": "<a href=\"../../../earth/astronomy/kepler-orbits/\">Kepler Orbits: Kepler’s Three Laws with Worked Examples</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/gravity-orbits/\">Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/cosmology-expansion/\">Cosmic Expansion · Space Itself Gets Larger</a>",
+  "site.rel.3": "<a href=\"../../../earth/astronomy/kepler-orbits/\">Kepler Orbits: Kepler’s Three Laws with Worked Examples</a>"
 };

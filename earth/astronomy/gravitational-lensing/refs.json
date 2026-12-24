@@ -8,6 +8,11 @@
    "anchor": "ch4"
   },
   {
+   "from": "s0e",
+   "to": "how-gravity-bends-time",
+   "anchor": "ch8"
+  },
+  {
    "from": "a1",
    "to": "lens",
    "anchor": "step0"
@@ -51,6 +56,15 @@
     {
      "from": "ch4",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-gravity-bends-time",
+   "links": [
+    {
+     "from": "ch8",
+     "to": null
     }
    ]
   },

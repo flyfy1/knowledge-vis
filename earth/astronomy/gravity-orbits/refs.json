@@ -130,6 +130,15 @@
    ]
   },
   {
+   "from": "how-gravity-bends-time",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step4"
+    }
+   ]
+  },
+  {
    "from": "inside-a-phone",
    "links": [
     {

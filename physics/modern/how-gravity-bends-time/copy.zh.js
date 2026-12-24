@@ -421,13 +421,15 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "物理与电路",
   "site.crumb.sub": "近代物理",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../earth/astronomy/gravitational-lensing/\">引力透镜 · 宇宙里的凸透镜</a>：<a href=\"../../../earth/astronomy/gravitational-lensing/#step0\">该课第 0 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.2": "<a href=\"../../../earth/astronomy/what-causes-tides/\">潮汐是怎么形成的，为什么一天涨两次</a>：<a href=\"../../../earth/astronomy/what-causes-tides/#ch1\">该文第 1 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.3": "<a href=\"../../../earth/astronomy/what-is-a-black-hole/\">黑洞到底是什么</a>：<a href=\"../../../earth/astronomy/what-is-a-black-hole/#ch6\">该文第 6 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.4": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>：<a href=\"../../../philosophy/reasoning/how-science-decides/#ch3\">该文第 3 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.5": "<a href=\"../relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../relativity/#step4\">该课第 4 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.6": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch7\">该文第 7 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/gravity-orbits/\">万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走</a>",
-  "site.rel.3": "<a href=\"../../../earth/astronomy/what-causes-tides/\">潮汐是怎么形成的，为什么一天涨两次</a>",
-  "site.rel.4": "<a href=\"../../../earth/astronomy/what-is-a-black-hole/\">黑洞到底是什么</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/cosmology-expansion/\">宇宙膨胀 · 空间本身在变大</a>",
-  "site.rel.6": "<a href=\"../../../earth/astronomy/gravitational-lensing/\">引力透镜 · 宇宙里的凸透镜</a>",
-  "site.rel.7": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>",
-  "site.rel.8": "<a href=\"../../../earth/astronomy/kepler-orbits/\">开普勒三定律：椭圆轨道、面积、周期公式与算例</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/gravity-orbits/\">万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/cosmology-expansion/\">宇宙膨胀 · 空间本身在变大</a>",
+  "site.rel.3": "<a href=\"../../../earth/astronomy/kepler-orbits/\">开普勒三定律：椭圆轨道、面积、周期公式与算例</a>"
 };

@@ -430,6 +430,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-killed-the-dinosaurs",
   "what-is-eulers-number",
   "what-blood-pressure-means",
+  "how-gravity-bends-time",
   "scarcity-moves"
 ];
 
@@ -549,7 +550,7 @@ window.KNOWLEDGE_PAGES = [
     slug: "what-is-a-black-hole",
     title: { zh: "黑洞到底是什么", en: "What Is a Black Hole, Really?" },
     desc: { zh: "把一团质量压进 2GM/c² 以内会怎样？九个可以拖动的模型：逃逸速度追上光速、黑洞不会“吸”（除非你进到 3 r_s 以内）、相对论轨道、潮汐撕裂、时间变慢、比视界大的影子，以及恒星轨道和引力波这些证据。", en: "What happens when a mass is squeezed inside 2GM/c²? Nine models you can push: escape speed reaching light speed, why black holes don't suck (until you are within 3 r_s), relativistic orbits, tidal stretching, slowed clocks, a shadow bigger than the horizon, and the evidence from stellar orbits and gravitational waves." },
-    tags: [{ zh: "黑洞", en: "Black Holes" }, { zh: "广义相对论", en: "General Relativity" }, { zh: "引力", en: "Gravity" }, { zh: "长文", en: "Long-form Essay" }],
+    tags: [{ zh: "黑洞", en: "Black Holes" }, { zh: "引力", en: "Gravity" }, { zh: "长文", en: "Long-form Essay" }],
     category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/what-is-a-black-hole/", created: "2026-11-11"
   },
   {
@@ -3286,6 +3287,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "链式反应每一代都在翻倍，反应堆凭什么能稳稳停在“正好一倍”？这篇从原子核的衰变与半衰期讲起：一个中子换两三个、中子为什么要先慢下来、不到百分之一的缓发中子怎样留出操作余地、温度系数为什么决定稳不稳、停堆后的衰变热和乏燃料的时间尺度，八个可以动手的模型，最后是小型堆、第四代堆和建设成本的前沿。", en: "A chain reaction can double every generation, so how does a reactor sit at exactly one for decades? Starting from radioactive decay and half-life: two or three neutrons per neutron, why neutrons must be slowed down, how delayed neutrons (under one per cent) give all the room for control, why the sign of the temperature coefficient decides stability, decay heat after shutdown and the time scales of spent fuel; eight hands-on models, ending at the frontier of small modular reactors, Generation IV designs and construction cost." },
     tags: [{ zh: "核裂变", en: "Nuclear Fission" }, { zh: "核反应堆", en: "Nuclear Reactors" }, { zh: "放射性衰变", en: "Radioactive Decay" }, { zh: "核电", en: "Nuclear Power" }, { zh: "长文", en: "Long-form Essay" }],
     category: "physics", subtopic: "modern", stage: "university", status: "live", path: "physics/modern/how-a-reactor-stays-critical/", created: "2026-12-02"
+  },
+  {
+    slug: "how-gravity-bends-time",
+    title: { zh: "广义相对论：质量怎么让时间变慢、让空间弯曲", en: "General Relativity Explained: How Mass Bends Space and Time" },
+    desc: { zh: "广义相对论的通俗解释：高处的钟为什么走得快、快多少，为什么这一点点时间差就足以让苹果落地，时空弯曲是什么意思，爱因斯坦方程说了什么，以及水星、1919 年日食和原子钟怎样检验它。", en: "General relativity explained simply. How much faster clocks run higher up, why slow time makes an apple fall, what curved spacetime means, and how it was tested." },
+    tags: [{ zh: "广义相对论", en: "General Relativity" }, { zh: "引力", en: "Gravity" }, { zh: "时间膨胀", en: "Time Dilation" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "physics", subtopic: "modern", stage: "senior", status: "live", path: "physics/modern/how-gravity-bends-time/", created: "2026-12-24"
   },
   {
     slug: "why-fusion-is-hard",

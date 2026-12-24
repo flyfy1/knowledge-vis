@@ -87,7 +87,7 @@ Here μg means one millionth of the gravity at the Earth’s surface. The tidal 
 
 At half the distance the pull is 4 times stronger, but the tidal force is about 8 times stronger. A pull changes with the square of the distance; the difference between two places a fixed length apart changes with the **cube**. That is why the Sun, which pulls the Earth {=ch1.sunpull} times harder than the Moon does, raises a tide only about {=ch1.suntide}% as big. It is too far away. Close to a black hole the same difference would draw a person out like spaghetti: see [[what-is-a-black-hole#ch5|Chapter 5 of the essay on black holes]].
 
-This step is Newton’s gravity computed exactly, with the Moon and the Sun treated as points. The arrows are rescaled each time so you can see them, so judge size by the readouts. {.take}
+This step is Newton’s gravity computed exactly, with the Moon and the Sun treated as points. The arrows are rescaled each time so you can see them, so judge size by the readouts. In Einstein’s theory this difference in pull is the curvature of spacetime; see [[how-gravity-bends-time#ch6|General Relativity Explained, chapter 6]]. {.take}
 
 ## Why is there a high tide on the side facing away from the Moon? {#ch2}
 
