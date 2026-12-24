@@ -2676,7 +2676,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-pixels-reach-a-screen-20261115",
       "kind": "original",
-      "sourceRevision": "0902d36cc2c1687655c00770068341ba55a0cf9b",
+      "sourceRevision": "e2608bddab686f42b1ebc08ec812ec260c6b6c98",
       "scope": {
         "zh": "整篇长文从零编写：帧缓冲、像素时钟与消隐、撕裂与垂直同步、可变刷新率与低帧率补偿、显示引擎与合成器和颜色管线、DisplayPort 与 HDMI 链路、DSC 与 4:2:0、时序控制器与一行的充电时间、LCD 与 OLED 和运动模糊、HDR 与 PQ 曲线、从点击到屏幕的延迟、显示前沿",
         "en": "Whole essay written from scratch: the framebuffer, pixel clock and blanking, tearing and vsync, variable refresh and low framerate compensation, the display engine, compositor and colour pipeline, DisplayPort and HDMI links, DSC and 4:2:0, the timing controller and row time, LCD, OLED and motion blur, HDR and the PQ curve, click-to-photon latency, the display frontier"
@@ -2684,7 +2684,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-15 by a separate Claude Code session (same model), see the page BRIEF.md and specs/reviews/how-pixels-reach-a-screen-review-20261115.md; cross-model review pending",
       "path": "computing/systems/how-pixels-reach-a-screen/index.html",
       "originalSourceRevision": "3e6bf23d4915087961f4098abf08f7a2b518d589",
-      "previousSourceRevision": "9a470caf2cbab9074d88816d56817f5a915d3eda"
+      "previousSourceRevision": "0902d36cc2c1687655c00770068341ba55a0cf9b"
     },
     "how-power-reaches-the-cpu": {
       "developer": "Claude Code",
@@ -2896,7 +2896,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-threejs-draws-a-scene-20261120",
       "kind": "original",
-      "sourceRevision": "356576589a01a8ef88d8e839720daf118827f0ee",
+      "sourceRevision": "e2608bddab686f42b1ebc08ec812ec260c6b6c98",
       "scope": {
         "zh": "整篇长文从零编写：renderer.render() 下面的各层、场景树与世界矩阵、BufferGeometry 的字节、相机投影与深度精度、剔除与排序、材质怎么变成着色器程序、一个像素的颜色与 BRDF、光栅化与深度测试、纹理与 mipmap、阴影贴图、draw call 与实例化和合批、拾取与四元数、WebGPU 与 TSL 前沿、收尾时问的问题",
         "en": "Whole essay written from scratch: the layers under renderer.render(), the scene graph and world matrices, the bytes of a BufferGeometry, camera, projection and depth precision, culling and sorting, how a material becomes a shader program, the colour of one pixel and the BRDF, rasterisation and the depth test, textures and mipmaps, shadow maps, draw calls, instancing and batching, picking and quaternions, the WebGPU and TSL frontier, closing questions"
@@ -2904,7 +2904,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) directly in the Markdown site template, against the three.js r187 source; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-20 by a separate Claude Code session (same model), see the page BRIEF.md and specs/reviews/how-threejs-draws-a-scene-review-20261120.md; cross-model review pending",
       "path": "computing/software/how-threejs-draws-a-scene/index.html",
       "originalSourceRevision": "f75ec1237f8d07ed5d32322825608431f8beeccc",
-      "previousSourceRevision": "168d2ce013c922cf8f7aef411b7f7c61651c9d50"
+      "previousSourceRevision": "356576589a01a8ef88d8e839720daf118827f0ee"
     },
     "how-git-stores-history": {
       "developer": "Antigravity",
@@ -3608,8 +3608,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-a-few-words-do-most-of-the-work-20261202",
       "kind": "original",
-      "sourceRevision": "c3119261fd4030e8668605eab854d3b9c2bba2b8",
-      "previousSourceRevision": "482af4db5ed4a951534c88259d4c11b60ff40263",
+      "sourceRevision": "0d3360ea55f00668f52f066560f48b58854d7f41",
+      "previousSourceRevision": "c3119261fd4030e8668605eab854d3b9c2bba2b8",
       "scope": {
         "zh": "整篇长文从零编写：第二名是第一名的一半；读得越多，新词来得越慢；常用的词为什么短；一句话里有多少是多余的；猴子打字也有齐夫律：什么解释才算解释；从词到词元：模型怎么切；前沿在哪（2026 年 12 月）：每秒多少比特，每字多少比特；收尾：看到一条直线，问三件事",
         "en": "Whole essay written from scratch: The second word is half the first; The more you read, the slower new words come; Why common words are short; How much of a sentence is redundant; Monkey typing also gives Zipf's law: what counts as an explanation; From words to tokens: how models cut text; Where the frontier is (December 2026): bits per second, bits per character; Closing: when you see a straight line, ask three questions"
@@ -3964,7 +3964,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-computers-cannot-compute-20261210",
       "kind": "original",
-      "sourceRevision": "8d0bceeece099b035808a2ce091c48d63fad6248",
+      "sourceRevision": "0c00a736a4bd0857eb6d574f800bf83d24aa1aab",
       "scope": {
         "zh": "整篇长文从零编写：什么是“计算”，有什么是永远算不出来的",
         "en": "Whole essay written from scratch: What Computing Is, and What Can Never Be Computed"
@@ -3973,7 +3973,7 @@
       "path": "computing/foundations/what-computers-cannot-compute/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "15f4cef8f189c779f58bccda5f49b07ac1536066"
+      "previousSourceRevision": "8d0bceeece099b035808a2ce091c48d63fad6248"
     },
     "how-habits-form": {
       "developer": "Claude Code",
@@ -4039,7 +4039,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-chinese-characters-work-20261210",
       "kind": "original",
-      "sourceRevision": "5149b3eac87f19fde17e1f4ebb3425e6e15d7a52",
+      "sourceRevision": "0d3360ea55f00668f52f066560f48b58854d7f41",
       "scope": {
         "zh": "整篇长文从零编写：汉字是怎么造出来、又怎么被认出来的",
         "en": "Whole essay written from scratch: How Chinese Characters Are Built and Read"
@@ -4048,7 +4048,7 @@
       "path": "language/writing/how-chinese-characters-work/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "482af4db5ed4a951534c88259d4c11b60ff40263"
+      "previousSourceRevision": "5149b3eac87f19fde17e1f4ebb3425e6e15d7a52"
     },
     "what-exercise-changes": {
       "developer": "Claude Code",
@@ -4379,8 +4379,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-languages-change-20261223",
       "kind": "original",
-      "sourceRevision": "742dc7b574a10d0bbb4be1c208e3359abc13a82b",
-      "previousSourceRevision": "5149b3eac87f19fde17e1f4ebb3425e6e15d7a52",
+      "sourceRevision": "0d3360ea55f00668f52f066560f48b58854d7f41",
+      "previousSourceRevision": "742dc7b574a10d0bbb4be1c208e3359abc13a82b",
       "scope": {
         "zh": "整篇长文从零编写：唐诗用今天的音为什么不押韵？；发音变化是乱变的吗？；没有录音，怎么知道古人怎么说话？；一个新说法是怎么传开的？；新说法赢了，是因为更好，还是因为运气？；语法词是从哪里来的？；声调是怎么长出来的？；方言和语言的界线在哪里？；能用词汇算出两种语言哪年分家吗？；网络和 AI 会让语言变得更快吗？（2026 年 12 月）；怎样听出两种话之间的对应规律？",
         "en": "Whole essay written from scratch: Why don't old poems rhyme any more?; Is sound change random?; How do we know how people spoke before recordings?; How does a new word or pronunciation spread?; Do new forms win because they are better, or by luck?; Where do grammar words come from?; How do languages get tones?; What is the difference between a language and a dialect?; Can words tell us when two languages split?; Are the internet and AI changing language faster? (December 2026); How can you hear the patterns between two languages?"
@@ -4529,8 +4529,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-arguments-work-20261223",
       "kind": "original",
-      "sourceRevision": "6cee51206fd3dd9df337fc59b89916b13c04281d",
-      "previousSourceRevision": "15f4cef8f189c779f58bccda5f49b07ac1536066",
+      "sourceRevision": "0c00a736a4bd0857eb6d574f800bf83d24aa1aab",
+      "previousSourceRevision": "6cee51206fd3dd9df337fc59b89916b13c04281d",
       "scope": {
         "zh": "整篇长文从零编写：什么是论证？前提、结论，和中间那一步；有效、真、可靠，有什么区别？；“如果……那么……”的四种用法，哪两种靠不住？；所有、有些、没有：怎么用三个圆圈检查？；演绎和归纳有什么区别？大多数论证是在加分；常见的逻辑谬误有哪些？什么时候它们不算错？；稻草人谬误是什么？先把对方的话说强；滑坡谬误是什么？什么时候真的会滑下去？；偷换概念和循环论证错在哪里？；机器会检查论证吗？2026 年的前沿；怎样分析一篇文章的论证？拆一份倡议书",
         "en": "Whole essay written from scratch: What is an argument? Premises, a conclusion, and the step between; Valid vs sound: what is the difference?; Which “if … then” arguments are valid?; All, some, none: how do you test a syllogism with a Venn diagram?; Deductive vs inductive: what if an argument only makes things likely?; What are the most common logical fallacies, and when are they not mistakes?; What is a straw man argument, and what is steelmanning?; Slippery slope fallacy: when does the slope really slip?; What is equivocation, and what is wrong with circular reasoning?; Can AI check an argument? The frontier in 2026; How do you analyse an argument in a text? Take a letter apart"
@@ -5171,8 +5171,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-consciousness-is-20261223",
       "kind": "original",
-      "sourceRevision": "6cee51206fd3dd9df337fc59b89916b13c04281d",
-      "previousSourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
+      "sourceRevision": "0c00a736a4bd0857eb6d574f800bf83d24aa1aab",
+      "previousSourceRevision": "6cee51206fd3dd9df337fc59b89916b13c04281d",
       "scope": {
         "zh": "整篇长文从零编写：“意识”这个词是什么意思？；什么是意识的难问题？；怎么用实验研究意识？；没看见的东西，也会影响你吗？盲视和掩蔽；大脑比你先做决定吗？里贝特实验；意识的主要理论有哪些？；整合信息理论是什么？Φ 怎么算；两个对手理论面对面检验，结果怎样？；意识只是大脑活动吗？二元论、泛心论和错觉论；没有反应的病人，会不会还有意识？；动物有意识吗？人工智能会有意识吗？；看到“科学家解开意识之谜”，该问哪五个问题？",
         "en": "Whole essay written from scratch: What does “consciousness” mean?; What is the hard problem of consciousness?; How can you study consciousness in an experiment?; Can you respond to something you never saw? Blindsight and masking; Does your brain decide before you do? The Libet experiment; What are the main theories of consciousness?; What is integrated information theory? Computing Φ; Two rival theories, one experiment: who won?; Is consciousness just brain activity? Dualism, panpsychism, illusionism; Can an unresponsive patient be aware?; Are animals conscious? Can AI be conscious?; “Scientists solve the mystery of consciousness”: five questions to ask"
@@ -5670,8 +5670,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-learning-a-language-is-hard-20261224",
       "kind": "original",
-      "sourceRevision": "981b43c5901c00d955246a2ebe20bcff866c6758",
-      "previousSourceRevision": "c863958cd8fe938e13542232cbac453781c97f74",
+      "sourceRevision": "0d3360ea55f00668f52f066560f48b58854d7f41",
+      "previousSourceRevision": "981b43c5901c00d955246a2ebe20bcff866c6758",
       "scope": {
         "zh": "整篇长文从零编写：学会一门外语要多少小时？；为什么有些音我就是听不出来？；口音改得掉吗？成年人还能把耳朵练回来吗？；几岁学外语最好？过了年龄就学不会吗？；多少词汇量才能看懂英文？；怎么背单词才不会忘？；语法要专门学，还是多听就会？；为什么看得懂，却说不出口？；为什么学到中级就不进步了？；用 App 或和 AI 聊天能学会外语吗？；给自己排一年的计划",
         "en": "Whole essay written from scratch: How many hours does it take to learn a language?; Why can't I hear the difference between some sounds?; Can adults train their ear and lose an accent?; Is there a critical period for learning a second language?; How many words do you need to know?; What is the best way to memorise vocabulary?; Should you study grammar or just pick it up?; Why can I understand a language but not speak it?; Why do I stop improving at the intermediate level?; Can you learn a language with an app or an AI?; How to learn a language in a year: a plan"
@@ -5790,8 +5790,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-film-editing-works-20261224",
       "kind": "original",
-      "sourceRevision": "0902d36cc2c1687655c00770068341ba55a0cf9b",
-      "previousSourceRevision": "3260192c3572ea05ed7933d85954097696ca37e2",
+      "sourceRevision": "e2608bddab686f42b1ebc08ec812ec260c6b6c98",
+      "previousSourceRevision": "0902d36cc2c1687655c00770068341ba55a0cf9b",
       "scope": {
         "zh": "整篇长文从零编写：静止的画为什么会动？；放电影的灯一亮一灭，为什么不觉得闪？；剪辑有哪几种？；180 度轴线是什么？越了轴会怎样？；为什么要在动作中间剪？；看电影时，大家的眼睛在看哪？；专门去数，还会漏掉多少剪辑？；蒙太奇是什么？库里肖夫效应是真的吗？；一百年来，镜头真的越来越短吗？；前沿：短视频和头戴设备改变了什么？；怎样看懂一场戏的剪辑？",
         "en": "Whole essay written from scratch: How do still pictures seem to move?; Why doesn't a film flicker?; What are the main types of cuts?; What is the 180-degree rule, and what happens if you break it?; What is a match on action, and why cut in the middle of a movement?; Where do people look when they watch a film?; How many cuts do you miss, even when you are counting?; What is montage, and is the Kuleshov effect real?; Have shots really been getting shorter for a hundred years?; What are short videos and headsets changing?; How do you analyse the editing of a scene?"
@@ -5895,8 +5895,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-lost-scripts-are-read-20261224",
       "kind": "original",
-      "sourceRevision": "c3119261fd4030e8668605eab854d3b9c2bba2b8",
-      "previousSourceRevision": "482af4db5ed4a951534c88259d4c11b60ff40263",
+      "sourceRevision": "4f907c3901c4648c13c4aa48d70a09515db9c15f",
+      "previousSourceRevision": "c3119261fd4030e8668605eab854d3b9c2bba2b8",
       "scope": {
         "zh": "整篇长文从零编写：破译文字，到底是哪里不认识？；怎么知道它是字母、音节还是一字一词？；罗塞塔石碑上写了什么，它怎样帮人读懂圣书字？；象形文字是图画吗？；没有双语石碑，线形文字 B 是怎么读出来的？；要多少文字才够破译？；玛雅文字为什么拖了那么久才读懂？；甲骨文是怎么发现的，又是怎么读懂的？；还有哪些文字没有破译，难在哪里？；AI 能破译古文字吗？（2026 年 12 月）；看到“某人破译了”的新闻，该问什么？",
         "en": "Whole essay written from scratch: What does it mean to decipher a script?; How can you tell an alphabet from a syllabary?; What does the Rosetta Stone say, and how did it help?; Are hieroglyphs pictures or letters?; How was Linear B deciphered without a Rosetta Stone?; How much text do you need to decipher a script?; How were Mayan hieroglyphs deciphered, and why so late?; What are oracle bones, and how were they read?; What scripts are still undeciphered, and why?; Can AI decipher ancient scripts? (December 2026); How do you judge a claim that a script has been deciphered?"
@@ -6043,8 +6043,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-where-is-everybody-20261224",
       "kind": "original",
-      "sourceRevision": "6b39ec7ecd7617eda6f1304397efae841a619af3",
-      "previousSourceRevision": "ac99c76bb2542d7e872bb8a74bdb8202b8314fef",
+      "sourceRevision": "0c00a736a4bd0857eb6d574f800bf83d24aa1aab",
+      "previousSourceRevision": "6b39ec7ecd7617eda6f1304397efae841a619af3",
       "scope": {
         "zh": "整篇长文从零编写：费米到底问了什么？；德雷克公式到底在算什么？；七个数里，哪些已经量出来了？；把“不知道”也算进去，答案会怎么变？；就算慢慢走，走遍银河要多久？；我们到底听了多少？；大过滤器在我们身后，还是在前面？；只有地球这一个样本，能推出什么？；黑暗森林、动物园……费米悖论的这些答案，各要付什么代价？；2026 年底，找到哪一步了？；看到“发现外星信号”的新闻，该问什么？",
         "en": "Whole essay written from scratch: What did Fermi actually ask?; What does the Drake equation work out?; Which of the seven numbers have been measured?; What changes when you count what you don't know?; How long would it take to cross the galaxy slowly?; How much have we actually listened to?; Is the great filter behind us or ahead of us?; What can you learn from one example?; What do the dark forest, the zoo and other Fermi paradox solutions cost?; How far has the search got by the end of 2026?; What should you ask about an \"alien signal\" headline?"
@@ -6253,8 +6253,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-which-shapes-tile-a-floor-20261224",
       "kind": "original",
-      "sourceRevision": "8d0bceeece099b035808a2ce091c48d63fad6248",
-      "previousSourceRevision": "2926b3efb6a2d4863be5199f27463d7cc351b5ac",
+      "sourceRevision": "81f439d80d9e7f13ea9995f62f7a11dcece4fbe4",
+      "previousSourceRevision": "8d0bceeece099b035808a2ce091c48d63fad6248",
       "scope": {
         "zh": "整篇长文从零编写：什么叫密铺？砖角碰头的地方要满足什么？；为什么任意三角形、任意四边形都能密铺？；哪些五边形能密铺？是谁找到的？；怎么把方砖改成一条鱼？；为什么花纹只有 17 种？；为什么重复的花纹里没有五重对称？；彭罗斯密铺是什么？；准晶和伊斯兰古花纹，跟它有什么关系？；“帽子”是什么？为什么它永远铺不出重复？；前沿：关于密铺，还有哪些问题没人会？（2026 年 12 月）；怎么自己设计一幅密铺图案？",
         "en": "Whole essay written from scratch: What is a tessellation, and what has to happen at a corner?; Why does every triangle and every quadrilateral tile?; Which pentagons tile, and who found them?; How do you turn a square into a fish?; Why are there only 17 kinds of wallpaper pattern?; Why can't a repeating floor have fivefold symmetry?; What is a Penrose tiling?; What do quasicrystals and old Islamic patterns have to do with it?; What is the hat, the tile that never repeats?; Which tiling questions are still open? (December 2026); How do you design your own tessellation?"
@@ -6343,8 +6343,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-many-languages-are-there-20261224",
       "kind": "original",
-      "sourceRevision": "742dc7b574a10d0bbb4be1c208e3359abc13a82b",
-      "previousSourceRevision": "37f72bf1018649362996a321fe0f47ee35e16b1b",
+      "sourceRevision": "4f907c3901c4648c13c4aa48d70a09515db9c15f",
+      "previousSourceRevision": "742dc7b574a10d0bbb4be1c208e3359abc13a82b",
       "scope": {
         "zh": "整篇长文从零编写：世界上一共有多少种语言？；为什么两本权威目录的数字不一样？；语言和方言怎么分？；为什么一个岛上能有几百种语言？；语言是怎么越分越多的？；一半的人只说几种语言？；世界上最古老的语言是哪一种？；语言消失得有多快？；还有多少语言没有被数到？；记录和复兴走到哪一步了？（2026 年 12 月）；看到“有多少种语言”，先问什么？",
         "en": "Whole essay written from scratch: How many languages are there in the world?; Why do the two main catalogues give different numbers?; What is the difference between a language and a dialect?; Why are there so many languages, and so many in one place?; How does one language become many?; Do half the world's people speak only a few languages?; What is the oldest language in the world?; How fast are languages disappearing?; How many languages have never been counted?; Can AI and revival projects keep languages in use? (December 2026); What should you ask when someone says how many languages there are?"
@@ -6388,8 +6388,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-do-animals-have-language-20261224",
       "kind": "original",
-      "sourceRevision": "c3119261fd4030e8668605eab854d3b9c2bba2b8",
-      "previousSourceRevision": "59e1b729241d15b633f571d3a438c6e36ff2e554",
+      "sourceRevision": "4f907c3901c4648c13c4aa48d70a09515db9c15f",
+      "previousSourceRevision": "c3119261fd4030e8668605eab854d3b9c2bba2b8",
       "scope": {
         "zh": "整篇长文从零编写：动物有语言吗？先看怎么定义；蜜蜂是怎么说出花在哪里的？；同伴真的看懂蜜蜂的舞蹈了吗？；猴子的叫声是词吗？；鸟会造句吗？；鲸怎么隔着大海交流？；海豚和大象会叫名字吗？；教猿猴手语，教出了什么？；人类的语言有什么特点？；AI 能翻译动物的语言吗？（2026 年 12 月）；看到“科学家破译了动物语言”，先问什么？",
         "en": "Whole essay written from scratch: Do animals have language? It depends what you mean; How do bees communicate the location of food?; Do other bees understand the waggle dance?; Are monkey alarm calls words?; Can birds make sentences?; How do whales communicate over long distances?; Do dolphins and elephants call each other by name?; What did teaching sign language to apes show?; What makes human language different?; Can AI translate animal language? (December 2026); \"Scientists decode animal language\": what should you ask first?"
@@ -6493,7 +6493,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-paper-folds-20261224",
       "kind": "original",
-      "sourceRevision": "8c1bdec7e33d8b1bf0e7c67576268d3140b45854",
+      "sourceRevision": "81f439d80d9e7f13ea9995f62f7a11dcece4fbe4",
       "previousSourceRevision": "8c1bdec7e33d8b1bf0e7c67576268d3140b45854",
       "scope": {
         "zh": "整篇长文从零编写：一张纸真的最多只能折七次吗？；对折一次要“吃掉”多少纸？；一张纸对折 42 次，真能到月亮吗？；纸为什么记得住折痕？；怎样的折痕能压平？；山折和谷折为什么总差两条？；什么样的地图一拉就开？；折纸能做到尺规做不到的事吗？；折纸怎么用到太空和医疗器械里？；关于折叠，还有什么没解决？；怎样自己检查一张折痕图？",
@@ -6508,7 +6508,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-machine-translation-works-20261224",
       "kind": "original",
-      "sourceRevision": "16ad876e782d13c66dfc5f7731f193b73e5fdfe0",
+      "sourceRevision": "4f907c3901c4648c13c4aa48d70a09515db9c15f",
       "previousSourceRevision": "16ad876e782d13c66dfc5f7731f193b73e5fdfe0",
       "scope": {
         "zh": "整篇长文从零编写：为什么不能一个词一个词地换？；机器翻译走过哪三个阶段？；只看成对的句子，机器怎么猜出词的意思？；词都对了，顺序怎么排？；神经网络翻译换了什么做法？；译文好不好，机器怎么打分？；原文没说是“他”还是“她”，译文怎么办？；为什么有的语言翻得好，有的很差？；整篇文章为什么比单句难？；机器翻译现在有多准，会取代人工翻译吗？（2026 年 12 月）；看不懂的译文，怎么检查？",
@@ -6523,7 +6523,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-english-spelling-is-strange-20261224",
       "kind": "original",
-      "sourceRevision": "525fb9c97a078a7e7d3687b43d6dfe279ae691c4",
+      "sourceRevision": "0d3360ea55f00668f52f066560f48b58854d7f41",
       "previousSourceRevision": "525fb9c97a078a7e7d3687b43d6dfe279ae691c4",
       "scope": {
         "zh": "整篇长文从零编写：英语拼写真的没有规律吗？；英语为什么有不发音的字母？从 knight 说起；元音大推移是什么？；是印刷工把拼写定住的吗？；debt 里的 b 是谁加的？；外来词为什么不改成英语的拼法？；拼写有没有在表示意思？；拼写规则到底能管住多少词？；英语拼写为什么改不动？；自动改错会改变英语拼写吗？；遇到生词怎么猜读音？",
@@ -6538,7 +6538,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-animation-works-20261224",
       "kind": "original",
-      "sourceRevision": "e12d022d8f2515b0777df70122e7cd955e0dc59d",
+      "sourceRevision": "e2608bddab686f42b1ebc08ec812ec260c6b6c98",
       "previousSourceRevision": "e12d022d8f2515b0777df70122e7cd955e0dc59d",
       "scope": {
         "zh": "整篇长文从零编写：一个圆，怎么看得出轻重？；动画十二法则是哪十二条，谁提出的？；同样多的画，为什么动得不一样？；压扁和拉长，为什么总量不能变？；动之前为什么要先往回缩？；尾巴为什么总是慢半拍？；关键画和中间画，各由谁来画？；一秒要画几张，一部片子要画多少张？；定格、手绘、三维和动作捕捉，差在哪里？；机器能替人画中间画吗？（2026 年 12 月）；怎样自己做一段弹跳的小球？",
@@ -6553,7 +6553,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-are-we-living-in-a-simulation-20261224",
       "kind": "original",
-      "sourceRevision": "f2d38fc1f024440f6340e7c86301bc170487b3d3",
+      "sourceRevision": "0c00a736a4bd0857eb6d574f800bf83d24aa1aab",
       "previousSourceRevision": "f2d38fc1f024440f6340e7c86301bc170487b3d3",
       "scope": {
         "zh": "整篇长文从零编写：“我们活在模拟里”是结论，还是三选一？；把数字填进去，会得到什么？；多数头脑是模拟的，“我”就多半是吗？；睡美人醒来时，该信几分之几？；算出一个世界，要多少计算？；有没有办法测出来？模拟世界理论有哪些证据？；庄周梦蝶和缸中之脑，问的是同一件事吗？；有人说，“我是缸中之脑”这句话自己就不成立？；如果是真的，有什么会不同？；争论到哪一步了？（2026 年 12 月）；看到“科学家证明世界是模拟的”，先问哪几句？",
