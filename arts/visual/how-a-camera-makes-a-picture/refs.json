@@ -88,6 +88,15 @@
    ]
   },
   {
+   "from": "eye-vision",
+   "links": [
+    {
+     "from": "step6",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "lens",
    "links": [
     {
@@ -116,7 +125,6 @@
   }
  ],
  "related": [
-  "eye-vision",
   "poisson-process",
   "sampling",
   "noise-into-pictures"

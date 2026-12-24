@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3141 linked page pairs · 2004 covered by an atlas edge · 14 with no concept on one side · **1123 to do**.
+3142 linked page pairs · 2004 covered by an atlas edge · 14 with no concept on one side · **1124 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -1434,6 +1434,10 @@ anchor; a link to the page top has no anchor).
 ## 外部性与庇古税 · 账记在谁头上 / Externalities and Pigouvian Taxes · Who Pays the Bill → 气候反馈 · 一笔一笔对上能量账 / Climate Feedback · Balance the Energy Ledger
 
 - `externalities#step5` → `climate-feedback#step0`
+
+## 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight → 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture?
+
+- `eye-vision#step6` → `how-a-camera-makes-a-picture#ch3`: ? → aperture-depth-of-field
 
 ## 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens → 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience
 
