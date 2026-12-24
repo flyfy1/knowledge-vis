@@ -619,10 +619,10 @@ http {
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>核心数据结构与算法规则对照 Nginx <code>1.28.0</code> 稳定版源码规格（2025 年 4 月 23 日发布）：<code>src/core/ngx_connection.h</code>、<code>ngx_palloc.h</code>、<code>ngx_rbtree.h</code>、<code>ngx_cycle.c</code>；<code>src/os/unix/ngx_process_cycle.c</code>、<code>ngx_linux_sendfile_chain.c</code>；<code>src/event/ngx_event.c</code>、<code>ngx_event_timer.h</code>、<code>modules/ngx_epoll_module.c</code>；<code>src/http/ngx_http_core_module.h</code>、<code>ngx_http_core_module.c</code>、<code>ngx_http_request.c</code>、<code>ngx_http_upstream_round_robin.c</code>、<code>modules/ngx_http_limit_req_module.c</code>。</p><p>延伸规范与工程文献：D. Kegel，The C10K Problem（1999）；J. Lemon，Kqueue: A Generic and Scalable Event Notification Facility（USENIX 2001）；RFC 9000（QUIC）与 RFC 9114（HTTP/3）；nginx.org 1.28.0 / 1.30.0 / 1.31.x 更新记录（截至 2026 年 11 月查证）；Cloudflare 工程博客 "How we built Pingora, the proxy that connects Cloudflare to the Internet"（2022/2024 公开 CPU/内存对比数据）。</p><p><strong>模型说明。</strong>本构建主机未安装原生 <code>nginx</code> 可执行文件，因此页面不直接调用 Nginx 二进制，而是按源码规则重写了全部 9 个核心算法，并由 <code>tools/crosscheck.cjs</code> 对照数学闭式解、SWRR 守恒不变量、漏桶定点公式、<code>location</code> 边界规则与红黑树性质逐项校验（细节见目录内 <code>BRIEF.md</code>）。第 1 章多线程上下文切换耗时与第 3 章微秒级曲线斜率均为可调参数化估算，仅用于数量级演示。本文由 Antigravity 编写。</p></div></footer>
 
-<script src="models.js?v=20261223a"></script>
-<script src="copy.zh.js?v=20261223a"></script>
-<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
-<script src="app.js?v=20261223a"></script>
+<script src="models.js?v=c82993b8"></script>
+<script src="copy.zh.js?v=808646f8"></script>
+<script src="copy.en.js?v=4dc608bb" onerror="void 0"></script>
+<script src="app.js?v=e24d0468"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>
 </html>

@@ -167,6 +167,23 @@ Added 2026-11-21 in `site-nav.js` and `site-nav.css` so every chaptered page (te
   - `< 1180 px`: zero body left padding; fixed bottom-left `.site-chapter-fab`; `.site-chapter-rail.is-open` slides out as a drawer (`width: min(280px, 86vw)`) with `inert` + `aria-hidden="true"` when closed, `Escape` / backdrop / link click close, and focus restoration to `.site-chapter-fab` on dismiss.
   - All visible buttons and rail links meet `>= 48 × 48 px` tap-target sizing; `prefers-reduced-motion`, `forced-colors`, and `print` media queries are supported.
 
+## Urgent signs
+
+A block that tells a reader to get help now ("call the emergency number if…", a crisis line, "see a doctor today") must
+never have a floating button over its words.
+
+- **Mark it:** list its key in the page's `page.json`: `"urgent": ["hero.nodoc", "ch11.p.emerg"]`. The build
+  (`markUrgent` in `scripts/lib/template.cjs`, for all three layouts) writes `data-urgent` on the paragraph or list item and
+  loads `/urgent-clear.js` before `site-nav.js`. Pages without the list load nothing more. The key of the script is the
+  hash of the file: after a change to it, rebuild the pages that list signs.
+- **What happens:** at every width, while a sign is on screen, `<body>` has the class `urgent-in-view`, and the chapter,
+  search and notes buttons and the "saved for offline" message are transparent and let presses through. They come back
+  0.35 s after the last sign has left. A button reached with the keyboard shows itself. Selecting text and the note toolbar
+  are not affected. A page needs no rule or script of its own for this.
+- **Checks:** `node tests/urgent-signs.cjs` fails when a block with an emergency number is not listed; it runs in `scripts/deploy-pi.py`.
+  `PACK_DIR=<package> node tests/urgent-clear-browser.cjs [part of a path]` scrolls every sign through three phone
+  screens and one of 1180 px, zh and en, signed in and out, and fails when anything fixed covers a word.
+
 ## Tests
 
 ```sh

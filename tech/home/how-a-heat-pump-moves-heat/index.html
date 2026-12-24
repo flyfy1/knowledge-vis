@@ -5,8 +5,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="category" content="tech"><meta name="stage" content="senior">
-<title>冰箱和空调是怎么把热「搬」走的 · 一篇可以动手的长文</title>
-<meta name="description" content="一度电怎么能送出三四度电的热，这不违反能量守恒吗？这篇从液体蒸发吸热讲起：制冷剂为什么在低压下零下几十度就沸腾、压缩—冷凝—节流—蒸发怎样转成一圈、能效比 COP 为什么有卡诺上限、外面越冷为什么越难搬、一栋房子一年漏掉多少热、热泵和燃气锅炉谁更省钱，以及制冷剂自己的温室账。七个可以动手的模型，最后是低温机型的实测、工业高温热泵和把房子当成电池用的前沿。">
+<title>热泵原理：冰箱和空调怎样搬热，COP 怎么算</title>
+<meta name="description" content="一度电送出三四度电的热，并不违反能量守恒：热泵不造热，只把热从冷的一侧搬到热的一侧。七个可以动手的模型，讲蒸发吸热与凝结放热、压缩—冷凝—节流—蒸发转成一圈、能效比 COP 的卡诺上限、外面越冷越难搬和「平衡点」、一栋房子一年漏多少热、热泵和燃气锅炉谁更省，以及制冷剂自己的温室账。">
 <link rel="icon" href="data:,">
 <style>
   /* Styles follow tech/energy/how-a-solar-cell-works/page.css. */
@@ -489,10 +489,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>Y. A. Çengel、M. A. Boles，Thermodynamics: An Engineering Approach（第 9 版，McGraw-Hill，2019）：蒸气压缩循环、p–h 图、反向卡诺循环。ASHRAE Handbook—Fundamentals（2021）：传热系数、渗风、度日数法。NIST Chemistry WebBook，Thermophysical Properties of Fluid Systems（丙烷、R-32、水的饱和性质，2026 年 12 月读取）。O. Ruhnau、L. Hirth、A. Praktiknjo，Time series of heat demand and heat pump efficiency for energy system modeling，Scientific Data 6:189（2019）；I. Staffell 等，A review of domestic heat pumps，Energy &amp; Environmental Science 5, 9291（2012）。EN ISO 13790:2008 表 12：建筑内部热容的分级。IPCC 第四次评估报告（2007）的 GWP 值；《蒙特利尔议定书》基加利修正案（2016）及欧洲氟化物生产商协会对其削减时间表的整理。欧盟法规 (EU) 2024/573 及欧盟委员会关于固定式空调和热泵的说明页。IEA，The Future of Heat Pumps（2022 年 11 月）。Ofgem 能源价格上限单价页（2026 年 12 月读取）。Energy Systems Catapult，Electrification of Heat 中期性能报告（2023）。D. Gibb 等，Coming in from the cold: heat pump efficiency at low temperatures，Joule 7(9)，1939–1942（2023）。MAN Energy Solutions 新闻稿（2024 年 11 月 28 日）；Canary Media 关于 AtmosZero、Skyven 的报道。逐条出处和没有核实的地方见本页目录里的 BRIEF.md。</p><p><strong>模型。</strong>第 1 章：克劳修斯–克拉珀龙方程，B 取常数（丙烷用 NIST 的 0 °C 和 40 °C 两点定，水用 100 °C 的潜热），丙烷潜热用沃森公式 hfg ∝ (T临界 − T)^0.38。第 2 章：饱和蒸气进压缩机、饱和液体出冷凝器，等熵压缩按 s = s饱和 + cp ln(T/T饱和) 求出口，再除以等熵效率；液体比热 2.68、过热蒸气比热 2.10 kJ/(kg·K)。第 3 章：蒸发器比室外低 6 度、冷凝器比供水高 5 度。第 4 章：需求从 16 °C 起线性增加，−15 °C 时 8 千瓦；两台机器的制热量是直线，供水 45 °C。第 5 章：两层方盒子，窗为建筑面积的两成，空气体积热容 0.34 Wh/(m³·K)。第 6 章：泄漏按每年固定比例加报废损失，天然气燃烧每千瓦时 0.202 千克二氧化碳。第 7 章：单节点房子，时间常数 = 热容 ÷ UA。所有参数都是为模型挑的。这篇文章由 Claude（Anthropic 的 AI）写成。</p></div></footer>
 
-<script src="models.js?v=20261223y"></script>
-<script src="copy.zh.js?v=20261223y"></script>
-<script src="copy.en.js?v=20261223y" onerror="void 0"></script>
-<script src="app.js?v=20261223y"></script>
+<script src="models.js?v=c5144036"></script>
+<script src="copy.zh.js?v=d184ff31"></script>
+<script src="copy.en.js?v=2cc40d5d" onerror="void 0"></script>
+<script src="app.js?v=34fdcead"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>
 </html>

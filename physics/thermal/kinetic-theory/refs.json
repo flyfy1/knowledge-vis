@@ -4,6 +4,15 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "membrane-transport",
+   "links": [
+    {
+     "from": "step0",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "activation-energy",
    "links": [
     {

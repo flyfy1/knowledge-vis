@@ -58,5 +58,6 @@
       "zh": "长文",
       "en": "Long-form Essay"
     }
-  ]
+  ],
+  "urgent": ["hero.nodoc"]
 }

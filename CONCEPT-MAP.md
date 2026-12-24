@@ -6034,7 +6034,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 图算法 / Graph algorithms | `computing/algorithms/graph-algorithms/#step1` |
 
-### 膜运输 · 梯度如何变成通量 / Membrane Transport · From Gradient to Flux
+### 物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用 / Membrane Transport and Osmosis: Passive vs Active Transport
 
 `biology/cells/membrane-transport/` · lesson
 

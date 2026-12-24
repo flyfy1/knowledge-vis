@@ -377,9 +377,13 @@ fs.writeFileSync(path.join(dir, 'page.json'), JSON.stringify(meta, null, 2) + '\
 const res = T.buildEssay(dir, { root, chrome: false, prefill: false });
 const problems = [...res.errors];
 if (!res.errors.length) {
-  if (res.outputs['index.html'] !== html) {
-    const a = res.outputs['index.html'], i = [...a].findIndex((c, j) => c !== html[j]);
-    problems.push(`index.html differs from the live page at byte ${i}: built ${JSON.stringify(a.slice(Math.max(0, i - 40), i + 60))} vs live ${JSON.stringify(html.slice(Math.max(0, i - 40), i + 60))}`);
+  // The cache key of a file the page loads from its own folder is not part of the conversion: since
+  // 2026-12-24 the build writes it from that file's content (specs/site-template.md 「缓存键」), so a
+  // converted page's own scripts get new keys on purpose, exactly once. Compare the rest byte for byte.
+  const noKeys = s => s.replace(/(src|href)="([^"\/:?#]+\.(?:js|mjs|css))\?v=[^"&]*/g, '$1="$2?v=');
+  if (noKeys(res.outputs['index.html']) !== noKeys(html)) {
+    const a = noKeys(res.outputs['index.html']), b = noKeys(html), i = [...a].findIndex((c, j) => c !== b[j]);
+    problems.push(`index.html differs from the live page at byte ${i} (cache keys aside): built ${JSON.stringify(a.slice(Math.max(0, i - 40), i + 60))} vs live ${JSON.stringify(b.slice(Math.max(0, i - 40), i + 60))}`);
   }
   for (const l of T.LANGS) {
     const a = res.copy[l], b = COPY[l];

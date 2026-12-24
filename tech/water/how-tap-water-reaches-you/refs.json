@@ -70,6 +70,15 @@
  ],
  "backlinks": [
   {
+   "from": "membrane-transport",
+   "links": [
+    {
+     "from": "step11",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "ph-scale",
    "links": [
     {

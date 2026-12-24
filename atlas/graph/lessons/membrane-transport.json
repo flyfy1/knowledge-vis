@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "slug": "membrane-transport",
- "note": "The page has no stepN section ids; the concept links to the page root.",
+ "note": "The concept is the whole lesson, so it links to the page root; #step0 to #step11 exist.",
  "nodes": [
   {
    "id": "membrane-transport",
@@ -36,7 +36,14 @@
      "钠钾泵",
      "高渗 低渗 等渗",
      "红细胞放进清水会怎样",
-     "细胞膜的选择透过性"
+     "细胞膜的选择透过性",
+     "协助扩散",
+     "质壁分离",
+     "半透膜",
+     "渗透压",
+     "协同转运",
+     "继发性主动运输",
+     "生理盐水为什么是 0.9%"
     ],
     "en": [
      "transport across the cell membrane",
@@ -47,7 +54,14 @@
      "sodium–potassium pump",
      "hypertonic hypotonic isotonic",
      "what happens to a red blood cell in pure water",
-     "selective permeability"
+     "selective permeability",
+     "facilitated diffusion",
+     "plasmolysis",
+     "semipermeable membrane",
+     "osmotic pressure",
+     "tonicity",
+     "cotransport",
+     "secondary active transport"
     ]
    }
   }

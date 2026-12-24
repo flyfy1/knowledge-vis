@@ -93,6 +93,15 @@
    ]
   },
   {
+   "from": "membrane-transport",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "how-evolution-works",
    "links": [
     {
@@ -133,7 +142,6 @@
   "cell-structure",
   "poisson-process",
   "enzymes",
-  "membrane-transport",
   "public-health",
   "dna-replication",
   "how-to-read-a-medical-study",

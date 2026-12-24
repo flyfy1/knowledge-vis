@@ -29,5 +29,6 @@
     "ch6.cv": ["skim", "whole"],
     "ch6.say": ["skim", "mid", "whole"],
     "ch7.say": ["numb", "hot"]
-  }
+  },
+  "urgent": ["ch9.d3", "ch9.d4"]
 }

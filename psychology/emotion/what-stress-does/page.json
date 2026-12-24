@@ -71,5 +71,6 @@
       "b",
       "c"
     ]
-  }
+  },
+  "urgent": ["hero.nodoc", "ch11.p.emerg", "ch11.p.crisis"]
 }

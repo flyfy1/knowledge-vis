@@ -11,7 +11,7 @@ navLabel: Step navigation
 foot: Educational demo: all numbers are fictional examples, not investment advice.
 pageTitle: Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise
 tagline: A bond is not a dead IOU; its present value is recalculated every time rates move.
-docTitle: Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise
+docTitle: Bond Prices and Interest Rates: Why Bonds Fall When Rates Rise
 :::
 
 ## What future money does one bond actually correspond to? {#step0 h2=s0t pre=1}

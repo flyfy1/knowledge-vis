@@ -1998,18 +1998,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/action-potential/index.html"
     },
-    "cc-membrane-transport": {
-      "developer": "Claude Code",
-      "edition": "claude-code-membrane-transport-20261109",
-      "kind": "original",
-      "sourceRevision": "9a17380e7278123ec9a93f708f2d28ecaf750c77",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《膜运输 · 梯度如何变成通量》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Membrane Transport · From Gradient to Flux"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/membrane-transport/index.html"
-    },
     "cc-neuroscience-basics": {
       "developer": "Claude Code",
       "edition": "claude-code-neuroscience-basics-20261109",
@@ -5951,6 +5939,20 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (185f4c6a5, now retired); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6)",
       "path": "probability/basics/genetics-probability/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "membrane-transport": {
+      "developer": "Claude Code",
+      "edition": "claude-code-membrane-transport-20261224",
+      "kind": "original",
+      "sourceRevision": "212641ce3262bae9396e68bbfc57dc6b981bdf92",
+      "scope": {
+        "zh": "扩散、载体、细胞大小、渗透、钠钾泵五个实验及其模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；对比表、通透性表、植物细胞、尿素与等渗、协同转运、例题、问答由 claude-opus-5-6 新写",
+        "en": "The five labs on diffusion, carriers, cell size, osmosis and the sodium pump, with their models, written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 they replace the earlier lesson at this address, merged and revised by claude-opus-5-6; the comparison and permeability tables, plant cell, urea and tonicity, cotransport, worked examples and questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (9a17380e7278123ec9a93f708f2d28ecaf750c77, variants/claude-code/membrane-transport/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added sections, tables, examples and questions; compared with both older editions and fact-checked on 2026-12-24 by a separate Claude agent, corrections applied by the author",
+      "path": "biology/cells/membrane-transport/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
     }
