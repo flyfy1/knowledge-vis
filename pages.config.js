@@ -216,7 +216,8 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "music", name: { zh: "音乐", en: "Music" } },
     { id: "colour", name: { zh: "色彩", en: "Colour" } },
     { id: "visual", name: { zh: "绘画与图像", en: "Pictures & Drawing" } },
-    { id: "craft", name: { zh: "工艺", en: "Craft" } }
+    { id: "craft", name: { zh: "工艺", en: "Craft" } },
+    { id: "architecture", name: { zh: "建筑", en: "Architecture" } }
   ]
 };
 
@@ -497,6 +498,7 @@ window.KNOWLEDGE_ESSAYS = [
   "does-birth-order-shape-personality",
   "how-porcelain-is-made",
   "how-children-learn-to-count",
+  "how-brunelleschis-dome-was-built",
   "scarcity-moves"
 ];
 
@@ -2405,6 +2407,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "投资的 12 个概念、22 条联系、5 条问题路线：从基础概念、市场与工具、风险、估值到行为，沿问题链走进对应的交互讲解。", en: "12 investment concepts, 22 connections, 5 question routes across foundations, markets, risk, valuation, and behavior — follow a question into its interactive lesson." },
     tags: [{ zh: "概念关系", en: "Concept Connections" }, { zh: "探索路线", en: "Exploration Routes" }],
     category: "investment", stage: "university", status: "live", path: "investment/atlas/", created: "2026-10-30"
+  },
+  {
+    slug: "how-brunelleschis-dome-was-built",
+    title: { zh: "圣母百花大教堂的穹顶是怎么建成的？", en: "How Was Brunelleschi's Dome Built?" },
+    desc: { zh: "四十多米的大口，没有从地面搭起的木拱架，布鲁内莱斯基的穹顶怎么一圈圈砌到顶？鱼骨纹、双层壳、牛拉吊机和裂缝，文书写了什么，哪些只是后人推想。五个可以动手的模型。", en: "How was Brunelleschi's dome built with no timber frame from the ground? Rings, herringbone brick, two shells and an ox hoist: what is documented, what is theory." },
+    tags: [{ zh: "建筑", en: "Architecture" }, { zh: "穹顶", en: "Domes" }, { zh: "文艺复兴", en: "Renaissance" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "architecture", stage: "senior", status: "live", path: "arts/architecture/how-brunelleschis-dome-was-built/", created: "2026-12-24"
   },
   {
     slug: "how-paint-colours-mix",

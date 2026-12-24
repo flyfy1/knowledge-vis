@@ -6761,6 +6761,21 @@
       "path": "childhood/learning/how-children-learn-to-count/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-brunelleschis-dome-was-built": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-brunelleschis-dome-was-built-20261224",
+      "kind": "original",
+      "sourceRevision": "2ac03d214bc4a5fa503bcaccaff79886f73718ad",
+      "previousSourceRevision": "2ac03d214bc4a5fa503bcaccaff79886f73718ad",
+      "scope": {
+        "zh": "整篇长文从零编写：大教堂为什么开着口等了一百多年？；拱砌到一半，为什么站不住？；穹顶和拱有什么不同？；斜面上的砖为什么没有滑下来？；鱼骨纹到底起什么作用？；为什么要做两层壳？；穹顶为什么会往外撑？；几百万块砖是怎么吊上去的？；今天的裂缝说明了什么？；截至 2026 年 12 月，还有什么没解开？；站在穹顶下，该看哪里？",
+        "en": "Whole essay written from scratch: Why did the cathedral wait over a century for its dome?; Why can't half an arch stand up?; How is a dome different from an arch?; Why didn't the bricks slide off?; What does the herringbone pattern do?; Why does the dome have two shells?; Why does a dome push outwards?; How were millions of bricks lifted up there?; What do the cracks tell us today?; What is still unsolved? (as of December 2026); Where should you look when you stand under the dome?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "arts/architecture/how-brunelleschis-dome-was-built/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

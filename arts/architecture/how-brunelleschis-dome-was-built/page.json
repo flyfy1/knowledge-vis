@@ -1,6 +1,7 @@
 {
   "slug": "how-brunelleschis-dome-was-built",
   "kind": "essay",
+  "status": "live",
   "category": "arts",
   "subtopic": "architecture",
   "stage": "senior",
@@ -14,7 +15,7 @@
   "created": "2026-12-24",
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261224a",
+  "version": "20261224b",
   "dynamicKeys": {
     "u": ["deg", "m", "kg", "n", "min", "kj", "pct", "w"],
     "ch3": ["count", "wt", "nil"],
