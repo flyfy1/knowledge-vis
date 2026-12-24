@@ -1,0 +1,91 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-lightning-forms",
+ "refs": [
+  {
+   "from": "ch1.p1",
+   "to": "water-cycle",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p1",
+   "to": "atmospheric-circulation",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p1",
+   "to": "how-hurricanes-form",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "electric-fields",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "simple-circuits",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "mandelbrot",
+   "anchor": null
+  },
+  {
+   "from": "ch2.p4",
+   "to": "random-walks",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "poisson-process",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch5.p1",
+   "to": "sound-waves",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "sound-waves",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "how-a-solar-cell-works",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch10.p3",
+   "to": "how-we-see-inside-the-body",
+   "anchor": "ch1"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "electric-fields",
+  "water-cycle",
+  "simple-circuits",
+  "sound-waves",
+  "poisson-process",
+  "how-electricity-reaches-you",
+  "how-a-solar-cell-works",
+  "how-we-see-inside-the-body"
+ ],
+ "bindings": [
+  "ch1.g0",
+  "ch1.mid",
+  "ch5.up",
+  "ch5.away",
+  "ch6.k1",
+  "ch7.kwhC",
+  "ch7.w",
+  "ch7.pv",
+  "ch8.r3",
+  "ch8.r5",
+  "ch8.r10",
+  "ch8.r16"
+ ]
+}

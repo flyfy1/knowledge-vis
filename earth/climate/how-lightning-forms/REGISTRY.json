@@ -1,0 +1,241 @@
+{
+  "slug": "how-lightning-forms",
+  "path": "earth/climate/how-lightning-forms/",
+  "category": "earth",
+  "subtopic": "climate",
+  "stage": "senior",
+  "title": {
+    "zh": "闪电是怎么形成的？雷声又是怎么来的",
+    "en": "How Does Lightning Form, and What Causes Thunder?"
+  },
+  "desc": {
+    "zh": "云里的冰粒互相碰撞，把正负电分开，空气被击穿，就有了闪电；通道里的空气猛然受热膨胀，就有了雷声。打雷离你多远，为什么总打高的东西，车里为什么比较安全。六个能动手的模型。",
+    "en": "How lightning forms in clouds, step by step: how charge builds up, whether it strikes up or down, why thunder rumbles, and how far away lightning is."
+  },
+  "tags": [
+    {
+      "zh": "闪电",
+      "en": "Lightning"
+    },
+    {
+      "zh": "天气",
+      "en": "Weather"
+    },
+    {
+      "zh": "电",
+      "en": "Electricity"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "thundercloud-charging",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "雷雨云怎样带电",
+        "en": "How a thundercloud becomes charged"
+      },
+      "desc": {
+        "zh": "小冰晶和软雹在过冷水滴中碰撞，各带走一种电，上升气流和重力把它们分到云的上部和中部。细节仍在研究。",
+        "en": "Ice crystals and graupel collide among supercooled drops and part with opposite charges; rising air and gravity sort them. The details are still being studied."
+      },
+      "aliases": {
+        "zh": [
+          "云为什么带电",
+          "雷雨云",
+          "雷雨云的电荷",
+          "软雹"
+        ],
+        "en": [
+          "thundercloud",
+          "graupel",
+          "why are clouds charged",
+          "how do clouds become charged"
+        ]
+      },
+      "relatedPages": [
+        "electric-fields",
+        "water-cycle"
+      ]
+    },
+    {
+      "id": "stepped-leader-return-stroke",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "梯级先导和回击：闪电从上往下还是从下往上",
+        "en": "Stepped leader and return stroke: does lightning go up or down?"
+      },
+      "desc": {
+        "zh": "暗淡的先导约 50 米一步从云里往下走，接通后，明亮的回击以约三分之一光速从地面往上冲。",
+        "en": "A faint leader comes down in steps of about 50 m; once it connects, a bright return stroke runs up at about a third of the speed of light."
+      },
+      "aliases": {
+        "zh": [
+          "梯级先导",
+          "回击",
+          "闪电是从上往下还是从下往上",
+          "闪电为什么总打高的东西",
+          "晴天霹雳"
+        ],
+        "en": [
+          "stepped leader",
+          "return stroke",
+          "does lightning go up or down",
+          "why does lightning strike tall objects",
+          "bolt from the blue"
+        ]
+      },
+      "relatedPages": [
+        "electric-fields",
+        "simple-circuits"
+      ]
+    },
+    {
+      "id": "thunder-rumble-geometry",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "雷声是怎么来的，为什么隆隆响",
+        "en": "What causes thunder, and why it rumbles"
+      },
+      "desc": {
+        "zh": "空气猛然受热膨胀发出巨响；整条通道几乎同时响，近处先到，远处后到，响多久等于远近之差除以声速。",
+        "en": "Air heated in an instant bursts outward. The whole channel sounds at once, but near parts arrive first: the length of thunder is the difference in distance over the speed of sound."
+      },
+      "aliases": {
+        "zh": [
+          "雷声",
+          "打雷",
+          "雷声是怎么产生的",
+          "雷声为什么隆隆响"
+        ],
+        "en": [
+          "thunder",
+          "what causes thunder",
+          "why does thunder rumble"
+        ]
+      },
+      "relatedPages": [
+        "sound-waves"
+      ]
+    },
+    {
+      "id": "flash-to-bang",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "打雷离你有多远",
+        "en": "How far away is lightning"
+      },
+      "desc": {
+        "zh": "从闪光数到雷声，秒数除以 3 是千米，除以 5 是英里。这只是这一道的距离；听见雷声，就已经在可能被打到的范围里。",
+        "en": "Count from flash to thunder: divide by 3 for km, by 5 for miles. That is the distance of this flash only. If you hear thunder, you are already within range."
+      },
+      "aliases": {
+        "zh": [
+          "打雷距离怎么算",
+          "闪电距离怎么算",
+          "闪电离我多远"
+        ],
+        "en": [
+          "how far away is lightning",
+          "lightning distance",
+          "flash to bang",
+          "how far away is lightning when you hear thunder"
+        ]
+      },
+      "relatedPages": [
+        "sound-waves",
+        "poisson-process"
+      ]
+    },
+    {
+      "id": "rolling-sphere-protection",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "避雷针的原理和滚球法",
+        "en": "Lightning rods and the rolling sphere method"
+      },
+      "desc": {
+        "zh": "避雷针不阻止打雷，它抢先接住并把电流送进地里。工程师用一个大球滚过房子，查哪里可能被打到。",
+        "en": "A rod does not prevent lightning; it takes the strike and leads it to the ground. Engineers roll an imaginary ball over a building to see what could be hit."
+      },
+      "aliases": {
+        "zh": [
+          "避雷针",
+          "避雷针原理",
+          "滚球法",
+          "接闪杆"
+        ],
+        "en": [
+          "lightning rod",
+          "how do lightning rods work",
+          "what does a lightning rod do",
+          "rolling sphere method"
+        ]
+      },
+      "relatedPages": [
+        "electric-fields",
+        "how-electricity-reaches-you"
+      ]
+    },
+    {
+      "id": "lightning-energy",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "一道闪电有多少电，能发电吗",
+        "en": "How much energy is in a lightning bolt"
+      },
+      "desc": {
+        "zh": "一道约几百度电，但散在很大的地方；就算一道不漏，一平方千米全年平均也只有几十瓦。",
+        "en": "A few hundred kWh, but thinly spread: even if every flash were caught, a square kilometre of average US lightning gives only tens of watts."
+      },
+      "aliases": {
+        "zh": [
+          "一道闪电有多少电",
+          "闪电能发电吗",
+          "闪电能用来发电吗"
+        ],
+        "en": [
+          "how much energy is in a lightning bolt",
+          "can we harvest lightning",
+          "lightning energy"
+        ]
+      },
+      "relatedPages": [
+        "how-a-solar-cell-works"
+      ]
+    },
+    {
+      "id": "lightning-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "闪电的前沿：最长的闪电、X 射线和第一个火花（2026）",
+        "en": "The lightning frontier: longest flash, X-rays and the first spark (2026)"
+      },
+      "desc": {
+        "zh": "最长的闪电 829 千米；闪电会放出 X 射线；云里的电场总比击穿空气需要的弱，第一个火花怎样点着，没有公认答案。",
+        "en": "The longest flash is 829 km; lightning gives off X-rays; and since fields in clouds fall short of what breaks air down, how the first spark is lit has no agreed answer."
+      },
+      "aliases": {
+        "zh": [
+          "最长的闪电",
+          "超级闪电",
+          "闪电是怎么触发的",
+          "球状闪电"
+        ],
+        "en": [
+          "longest lightning",
+          "megaflash",
+          "what triggers lightning",
+          "lightning initiation",
+          "ball lightning"
+        ]
+      },
+      "relatedPages": [
+        "how-we-see-inside-the-body"
+      ]
+    }
+  ]
+}

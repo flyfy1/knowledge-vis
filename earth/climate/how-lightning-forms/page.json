@@ -1,0 +1,124 @@
+{
+  "slug": "how-lightning-forms",
+  "kind": "essay",
+  "category": "earth",
+  "subtopic": "climate",
+  "stage": "senior",
+  "path": "earth/climate/how-lightning-forms/",
+  "tags": [
+    {
+      "zh": "闪电",
+      "en": "Lightning"
+    },
+    {
+      "zh": "天气",
+      "en": "Weather"
+    },
+    {
+      "zh": "电",
+      "en": "Electricity"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "created": "2026-12-24",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224a",
+  "urgent": [
+    "hero.n.now",
+    "hero.note",
+    "ch11.p.hit",
+    "ch11.p.call"
+  ],
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；写作时对照过公开来源，清单见 BRIEF.md。只读到摘要或转引的地方正文注明。安全提示摘自美国国家气象局、英国气象局和中国气象局。模型数字由页面代码算出并有测试钉住。没有气象学家或医生审过。",
+    "en": "Written by Claude Code (claude-opus-5-6). Claims were checked against public sources, listed in BRIEF.md; the text marks what was read only as an abstract or second-hand. Safety advice is taken from the US National Weather Service, the UK Met Office and the China Meteorological Administration. Model numbers come from the page’s own code and are pinned by tests. No meteorologist or doctor has checked it."
+  },
+  "dynamicKeys": {
+    "u": [
+      "kvm",
+      "km",
+      "m",
+      "s",
+      "c",
+      "ka",
+      "gj",
+      "pct",
+      "kwh",
+      "w",
+      "kw",
+      "x",
+      "cells",
+      "of",
+      "no"
+    ],
+    "ch1.say": [
+      "pos",
+      "low",
+      "far",
+      "zero"
+    ],
+    "ch1.val": [
+      "pos",
+      "neg",
+      "zero"
+    ],
+    "ch2.say": [
+      "0",
+      "1",
+      "3"
+    ],
+    "ch5.say": [
+      "up",
+      "away",
+      "cloud"
+    ],
+    "ch5.btn": [
+      "play",
+      "stop"
+    ],
+    "ch6.say": [
+      "first",
+      "near",
+      "far",
+      "rule"
+    ],
+    "ch6.btn": [
+      "next",
+      "new"
+    ],
+    "ch7.say": [
+      "less",
+      "more"
+    ],
+    "ch7.val": [
+      "l"
+    ],
+    "ch8.say": [
+      "none",
+      "gap",
+      "hold",
+      "tail"
+    ],
+    "ch8.val": [
+      "yes",
+      "no"
+    ]
+  }
+}
