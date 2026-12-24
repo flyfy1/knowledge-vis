@@ -28,6 +28,11 @@
    "anchor": "step4"
   },
   {
+   "from": "s3e",
+   "to": "what-dark-matter-is",
+   "anchor": "ch2"
+  },
+  {
    "from": "s5e",
    "to": "how-the-solar-system-formed",
    "anchor": "ch10"
@@ -67,6 +72,15 @@
    ]
   },
   {
+   "from": "what-dark-matter-is",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "what-is-a-black-hole",
    "links": [
     {
@@ -90,6 +104,15 @@
     {
      "from": "step8",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-gravity-bends-time",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "step0"
     }
    ]
   },

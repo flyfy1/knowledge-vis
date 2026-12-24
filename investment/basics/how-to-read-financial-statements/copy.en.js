@@ -383,5 +383,6 @@ window.ESSAY_COPY.en = {
   "site.bl.1": "<a href=\"../../../economics/money/why-banks-run/\">Why Banks Run</a>: <a href=\"../../../economics/money/why-banks-run/#ch2\">its chapter 2</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.2": "<a href=\"../stocks-bonds/\">Stocks & Bonds · What Do You Actually Buy</a>: <a href=\"../stocks-bonds/#step5\">its step 5</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.3": "<a href=\"../what-a-stock-is-worth/\">What a Stock Is Worth</a>: <a href=\"../what-a-stock-is-worth/#ch3\">its chapter 3</a> → <a href=\"#ch4\">this page chapter 4</a>; <a href=\"../what-a-stock-is-worth/#ch4\">its chapter 4</a> → <a href=\"#ch5\">this page chapter 5</a>",
-  "site.bl.4": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#ch9\">this page chapter 9</a>"
+  "site.bl.4": "<a href=\"../../portfolio/how-leverage-cuts-both-ways/\">Leverage and Margin Calls Explained: How Traders Get Wiped Out</a>: <a href=\"../../portfolio/how-leverage-cuts-both-ways/#ch8\">its chapter 8</a>",
+  "site.bl.5": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#ch9\">this page chapter 9</a>"
 };

@@ -1,0 +1,18 @@
+<figure class="lab" id="lab3">
+  <h3 data-i18n="ch3.model.title"></h3>
+  <p class="how" data-i18n="ch3.model.how"></p>
+  <div class="btns"><button type="button" class="btn" data-pre="shelf" aria-pressed="false" data-i18n="ch3.pre.shelf"></button><button type="button" class="btn" data-pre="mount" aria-pressed="false" data-i18n="ch3.pre.mount"></button><button type="button" class="btn" data-pre="plane" aria-pressed="false" data-i18n="ch3.pre.plane"></button><button type="button" class="btn" data-pre="iss" aria-pressed="false" data-i18n="ch3.pre.iss"></button><button type="button" class="btn" data-pre="gps" aria-pressed="false" data-i18n="ch3.pre.gps"></button></div>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch3.ctl.h"></span><input type="range" id="c3H" min="0" max="1160" step="1" value="600"><output id="c3Ho" for="c3H"></output></label>
+    <label class="rng"><span data-i18n="ch3.ctl.v"></span><input type="range" id="c3V" min="0" max="410" step="1" value="0"><output id="c3Vo" for="c3V"></output></label>
+  </div>
+  <div class="seg" role="radiogroup" data-i18n-aria="ch3.span.lbl"><span class="lbl" data-i18n="ch3.span.lbl"></span><label><input type="radio" name="c3s" value="day" checked><span data-i18n="ch3.span.day"></span></label><label><input type="radio" name="c3s" value="year"><span data-i18n="ch3.span.year"></span></label><label><input type="radio" name="c3s" value="life"><span data-i18n="ch3.span.life"></span></label></div>
+  <canvas class="cv tall" id="c3Cv" role="img" data-i18n-aria="ch3.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch3.read.up"></span><b id="c3U" class="g"></b></div>
+    <div><span data-i18n="ch3.read.down"></span><b id="c3D" class="r"></b></div>
+    <div><span data-i18n="ch3.read.net"></span><b id="c3N" class="c"></b></div>
+    <div><span data-i18n="ch3.read.err"></span><b id="c3E"></b></div>
+  </div>
+  <p class="say" id="c3Say" aria-live="polite"></p>
+</figure>

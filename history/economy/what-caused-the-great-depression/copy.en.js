@@ -419,6 +419,7 @@ window.ESSAY_COPY.en = {
   "site.bl.5": "<a href=\"../../../economics/money/why-banks-run/\">Why Banks Run</a>: <a href=\"../../../economics/money/why-banks-run/#ch7\">its chapter 7</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.bl.6": "<a href=\"../../../economics/trade/who-pays-a-tariff/\">Who Pays a Tariff</a>: <a href=\"../../../economics/trade/who-pays-a-tariff/#ch6\">its chapter 6</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.7": "<a href=\"../how-money-changed-shape/\">The History of Money: From Barter Myth to Gold Standard to Bank Money</a>: <a href=\"../how-money-changed-shape/#ch9\">its chapter 9</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.8": "<a href=\"../../../investment/portfolio/how-leverage-cuts-both-ways/\">Leverage and Margin Calls Explained: How Traders Get Wiped Out</a>: <a href=\"../../../investment/portfolio/how-leverage-cuts-both-ways/#ch9\">its chapter 9</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../economics/money/where-money-comes-from/\">Where Money Comes From</a>",
   "site.rel.2": "<a href=\"../../../economics/money/why-one-rate-moves-everything/\">Why One Central-Bank Rate Moves the Price of Everything</a>",

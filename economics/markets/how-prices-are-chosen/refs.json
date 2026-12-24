@@ -144,6 +144,15 @@
    ]
   },
   {
+   "from": "how-a-trade-gets-done",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "poisson-process",
    "links": [
     {

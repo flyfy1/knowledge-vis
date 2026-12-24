@@ -317,6 +317,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.1": "<a href=\"../../../economics/labour/where-wages-come-from/\">工资是怎么定出来的，AI 会改什么</a>：<a href=\"../../../economics/labour/where-wages-come-from/#ch4\">该文第 4 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.2": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">看不清质量的时候：柠檬市场与保险</a>：<a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch6\">该文第 6 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.3": "<a href=\"../why-dynasties-cycle/\">王朝为什么兴衰：“周期”是真的吗</a>：<a href=\"../why-dynasties-cycle/#ch4\">该文第 4 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
-  "site.bl.4": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#ch7\">本页第 7 章</a>",
-  "site.bl.5": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">基尼系数是什么意思：贫富差距是怎么拉开的</a>：<a href=\"../../../society/inequality/why-the-rich-get-richer/#ch8\">该文第 8 章</a> → <a href=\"#ch9\">本页第 9 章</a>"
+  "site.bl.4": "<a href=\"../../../language/writing/how-lost-scripts-are-read/\">古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字</a>：<a href=\"../../../language/writing/how-lost-scripts-are-read/#ch8\">该文第 8 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.5": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.6": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">基尼系数是什么意思：贫富差距是怎么拉开的</a>：<a href=\"../../../society/inequality/why-the-rich-get-richer/#ch8\">该文第 8 章</a> → <a href=\"#ch9\">本页第 9 章</a>"
 };

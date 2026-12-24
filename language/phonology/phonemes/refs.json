@@ -93,6 +93,15 @@
      "to": "step1"
     }
    ]
+  },
+  {
+   "from": "how-lost-scripts-are-read",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
+    }
+   ]
   }
  ],
  "related": [],

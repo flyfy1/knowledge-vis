@@ -27,5 +27,6 @@
     "ch5.say": ["early", "fight", "done"],
     "ch6.say": ["up", "flat", "down"],
     "ch7.say": ["win", "hold", "late", "weak", "none"]
-  }
+  },
+  "urgent": ["hero.nodoc", "ch7.p.emerg", "ch7.p.baby", "ch8.p6", "ch11.p.doctor"]
 }

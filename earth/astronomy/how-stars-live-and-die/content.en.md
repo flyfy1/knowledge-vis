@@ -490,7 +490,7 @@ The borders in Fig. 10 are blurred for good reasons. Observed supernova progenit
 
 A white dwarf can also explode. If it gains enough mass from a companion star, or merges with another white dwarf, its carbon ignites. You know what follows from Chapter 2: the pressure ignores temperature, there is no thermostat, and the fire runs through the whole star. As a rule nothing is left. This is **type Ia**. It is bright enough to measure distances across the universe, which is how [[cosmology-expansion#step1|the expansion of the universe]] could be followed so far out.
 
-In the lab, all the light comes from one decay chain. After about two years the real supernova is brighter than that, because of longer-lived isotopes such as cobalt-57. The share of gamma rays caught follows a simple published formula for spreading debris, and that formula was set up for this very supernova. Switch the leak off, and the best half-life comes out near 68 days, so the match with 77 rests partly on the formula. {.take}
+In the lab, all the light comes from one decay chain. After about two years the real supernova is brighter than that, because of longer-lived isotopes such as cobalt-57. The share of gamma rays caught follows a simple published formula for spreading debris, and that formula was set up for this very supernova. Switch the leak off, and the best half-life comes out near 68 days, so the match with 77 rests partly on the formula. One kind of supernova is of nearly even brightness, and astronomers used it to find that the expansion is speeding up; see [[what-dark-matter-is#ch11|What Is Dark Matter?, chapter 11]]. {.take}
 
 ## Where do the elements in your body come from? {#ch9}
 

@@ -1,0 +1,239 @@
+{
+  "slug": "what-dark-matter-is",
+  "path": "earth/astronomy/what-dark-matter-is/",
+  "category": "earth",
+  "subtopic": "astronomy",
+  "stage": "senior",
+  "title": {
+    "zh": "暗物质是什么，和暗能量有什么区别",
+    "en": "What Is Dark Matter? Dark Matter vs Dark Energy"
+  },
+  "desc": {
+    "zh": "看不见也摸不着，凭什么说暗物质在那里？六个能动手的模型，从称星系、称星系团讲到地下探测器和修正引力，分清哪些是定论、哪些在争、哪些没人知道，也讲清暗能量为什么是另一回事。",
+    "en": "What is dark matter made of, and how do we know it is there if nobody can see it? Six models you can run, what the searches rule out, and why dark energy differs."
+  },
+  "tags": [
+    {
+      "zh": "暗物质",
+      "en": "Dark Matter"
+    },
+    {
+      "zh": "暗能量",
+      "en": "Dark Energy"
+    },
+    {
+      "zh": "天文",
+      "en": "Astronomy"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "dark-matter",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "暗物质可能是什么",
+        "en": "What dark matter could be made of"
+      },
+      "desc": {
+        "zh": "一种不发光、只靠引力显形的东西，约占物质的 84%。普通暗天体已经排除占大头，剩下重粒子、轴子和小行星重的原初黑洞等候选，都还没找到。",
+        "en": "Matter that shows itself only by gravity, about 84% of all matter. Dim ordinary bodies are ruled out as the bulk; heavy particles, axions and asteroid-mass black holes remain, all unseen."
+      },
+      "aliases": {
+        "zh": [
+          "暗物质由什么组成",
+          "轴子",
+          "原初黑洞",
+          "弱作用重粒子"
+        ],
+        "en": [
+          "what is dark matter made of",
+          "axion",
+          "primordial black hole",
+          "WIMP"
+        ]
+      },
+      "relatedPages": [
+        "how-stars-live-and-die",
+        "what-is-a-black-hole"
+      ]
+    },
+    {
+      "id": "galaxy-rotation-curve",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "星系的旋转曲线",
+        "en": "Galaxy rotation curves"
+      },
+      "desc": {
+        "zh": "星系外围的气体转得和里面一样快。用 M = v²r/G 一算，里面的质量比看得见的多好几倍，这就是暗物质晕的由来。",
+        "en": "Gas far outside a galaxy turns as fast as gas farther in. By M = v²r/G the mass inside is several times what we can see, which is why a dark halo is proposed."
+      },
+      "aliases": {
+        "zh": [
+          "旋转曲线",
+          "星系旋转曲线",
+          "暗物质晕",
+          "星系为什么转得那么快"
+        ],
+        "en": [
+          "galaxy rotation curve",
+          "flat rotation curve",
+          "dark matter halo",
+          "why do galaxies spin so fast"
+        ]
+      },
+      "relatedPages": [
+        "kepler-orbits",
+        "gravity-orbits",
+        "doppler-effect"
+      ]
+    },
+    {
+      "id": "cluster-missing-mass",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "星系团缺的质量与子弹星系团",
+        "en": "Missing mass in clusters and the Bullet Cluster"
+      },
+      "desc": {
+        "zh": "星系团里的星系跑得太快，光也弯得太多。子弹星系团相撞以后，大部分质量跟着星系走，没有留在占普通物质大头的气体里。",
+        "en": "Galaxies in clusters move too fast and light bends too much. In the Bullet Cluster most of the mass went with the galaxies, not with the gas that holds most ordinary matter."
+      },
+      "aliases": {
+        "zh": [
+          "子弹星系团",
+          "后发座星系团",
+          "弱引力透镜",
+          "星系团的质量"
+        ],
+        "en": [
+          "Bullet Cluster",
+          "Coma cluster",
+          "weak gravitational lensing",
+          "galaxy cluster mass"
+        ]
+      },
+      "relatedPages": [
+        "gravitational-lensing"
+      ]
+    },
+    {
+      "id": "cmb-acoustic-peaks",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "宇宙微波背景的声波峰",
+        "en": "The peaks in the cosmic microwave background"
+      },
+      "desc": {
+        "zh": "早期宇宙的声波留下几个峰。第三峰和第二峰差不多高，说明有不跟光一起弹的物质；古老气体里的氘独立给出普通物质的量。",
+        "en": "Sound waves in the early universe left peaks. The third is about as high as the second, which needs matter that does not bounce with light; deuterium gives the ordinary share independently."
+      },
+      "aliases": {
+        "zh": [
+          "宇宙微波背景",
+          "微波背景辐射",
+          "宇宙声学峰"
+        ],
+        "en": [
+          "cosmic microwave background",
+          "CMB",
+          "CMB acoustic peaks"
+        ]
+      },
+      "relatedPages": [
+        "cosmology-expansion"
+      ]
+    },
+    {
+      "id": "modified-gravity-mond",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "修正引力 MOND",
+        "en": "Modified gravity (MOND)"
+      },
+      "desc": {
+        "zh": "不加暗物质，只在加速度极小时改动引力，一个数就能对上许多星系；但在星系团中心和早期宇宙，仍需要看不见的东西。",
+        "en": "Change gravity only where accelerations are tiny, and one number fits many galaxies without dark matter; cluster centres and the early universe still need something unseen."
+      },
+      "aliases": {
+        "zh": [
+          "修正引力",
+          "修正牛顿动力学",
+          "修正的牛顿动力学"
+        ],
+        "en": [
+          "MOND",
+          "modified gravity",
+          "modified Newtonian dynamics"
+        ]
+      },
+      "relatedPages": [
+        "how-science-decides"
+      ]
+    },
+    {
+      "id": "dark-energy",
+      "anchor": "#ch11",
+      "title": {
+        "zh": "暗能量，和暗物质的区别",
+        "en": "Dark energy, and how it differs from dark matter"
+      },
+      "desc": {
+        "zh": "暗能量均匀地充满空间，让膨胀加速；暗物质聚成团，把东西拉拢。2025 年起有迹象说暗能量在变弱，还没有到公认发现的程度。",
+        "en": "Dark energy fills space evenly and speeds up the expansion; dark matter clumps and pulls. Since 2025 there are hints that dark energy is weakening, short of a discovery."
+      },
+      "aliases": {
+        "zh": [
+          "暗能量",
+          "暗物质和暗能量",
+          "暗物质和暗能量的区别",
+          "宇宙学常数"
+        ],
+        "en": [
+          "dark energy",
+          "dark matter vs dark energy",
+          "cosmological constant",
+          "difference between dark matter and dark energy"
+        ]
+      },
+      "relatedPages": [
+        "cosmology-expansion",
+        "how-stars-live-and-die"
+      ]
+    },
+    {
+      "id": "dark-matter-searches-frontier",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "暗物质搜寻到了哪一步（2026）",
+        "en": "The search for dark matter (2026)"
+      },
+      "desc": {
+        "zh": "地下的液氙、天上的伽马射线、对撞机和轴子空腔都还没有公认的发现。LZ 在 2026 年报告了一次来历不明的撞击，合作组没有说那是暗物质。",
+        "en": "Liquid xenon underground, gamma rays, colliders and axion cavities have no accepted detection. In 2026 LZ reported one unexplained hit and did not claim it was dark matter."
+      },
+      "aliases": {
+        "zh": [
+          "暗物质探测",
+          "暗物质探测器",
+          "找到暗物质了吗",
+          "LZ 实验"
+        ],
+        "en": [
+          "dark matter detector",
+          "has dark matter been found",
+          "direct detection of dark matter",
+          "LUX-ZEPLIN"
+        ]
+      },
+      "relatedPages": [
+        "poisson-process",
+        "hypothesis-testing"
+      ]
+    }
+  ]
+}

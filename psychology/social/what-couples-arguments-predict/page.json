@@ -32,5 +32,6 @@
     "ch7.say": ["fake", "even", "hidden", "flat", "lean"],
     "ch9.trial": ["edu", "shm", "our", "own"],
     "ch9.say": ["edu", "shm", "our", "own"]
-  }
+  },
+  "urgent": ["ch10.s1", "ch10.s2", "ch10.s3", "ch10.s5", "ch10.s4"]
 }

@@ -18,6 +18,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch4.limit",
+   "to": "how-lost-scripts-are-read",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch7.p2",
    "to": "why-a-few-words-do-most-of-the-work",
    "anchor": "ch1"
@@ -55,6 +60,23 @@
     {
      "from": "ch1",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-lost-scripts-are-read",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    },
+    {
+     "from": "ch4",
+     "to": "ch2"
+    },
+    {
+     "from": "ch8",
+     "to": "ch5"
     }
    ]
   }

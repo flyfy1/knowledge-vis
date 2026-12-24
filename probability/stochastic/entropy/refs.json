@@ -146,6 +146,15 @@
    ]
   },
   {
+   "from": "how-lost-scripts-are-read",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "inside-a-phone",
    "links": [
     {

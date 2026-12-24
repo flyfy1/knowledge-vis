@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1990,
-    "edges": 3458,
+    "nodes": 2025,
+    "edges": 3511,
     "trails": 14,
     "questions": 124,
-    "fragments": 388
+    "fragments": 393
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -2627,6 +2627,161 @@
         "missing-money-capacity-payment",
         "lcoe-capture-price",
         "electricity-markets-frontier-2026"
+      ]
+    },
+    {
+      "concept": "limit-order-book",
+      "page": "supply-demand",
+      "taughtBy": [
+        "supply-demand"
+      ]
+    },
+    {
+      "concept": "limit-order-book",
+      "page": "how-prices-are-chosen",
+      "taughtBy": [
+        "willingness-to-pay-distribution",
+        "product-versioning-menu",
+        "bundling-taste-correlation",
+        "revenue-management-seats",
+        "just-below-pricing",
+        "subscription-inertia",
+        "pricing-frontier"
+      ]
+    },
+    {
+      "concept": "square-root-price-impact",
+      "page": "what-volatility-is",
+      "taughtBy": [
+        "realized-volatility-estimators",
+        "volatility-clustering-garch",
+        "vix-from-option-strip",
+        "variance-risk-premium",
+        "vix-futures-term-structure-roll",
+        "volatility-trading-frontier-2026"
+      ]
+    },
+    {
+      "concept": "call-auction-single-price",
+      "page": "auction-basics",
+      "taughtBy": [
+        "auctions"
+      ]
+    },
+    {
+      "concept": "call-auction-single-price",
+      "page": "supply-demand",
+      "taughtBy": [
+        "supply-demand"
+      ]
+    },
+    {
+      "concept": "adverse-selection-spread",
+      "page": "when-buyers-cant-see-quality",
+      "taughtBy": [
+        "certainty-equivalent-insurance",
+        "lemons-market",
+        "insurance-death-spiral",
+        "deductible-screening",
+        "signaling",
+        "moral-hazard",
+        "credit-rationing",
+        "credit-score",
+        "information-pricing-frontier"
+      ]
+    },
+    {
+      "concept": "adverse-selection-spread",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "adverse-selection-spread",
+      "page": "index-or-active",
+      "taughtBy": [
+        "cap-weighted-index-construction",
+        "return-skewness-bessembinder",
+        "luck-vs-skill-persistence",
+        "etf-creation-redemption-arbitrage",
+        "grossman-stiglitz-passive-equilibrium",
+        "index-or-active-frontier-2026"
+      ]
+    },
+    {
+      "concept": "order-routing-payment-for-order-flow",
+      "page": "how-online-ads-pay-a-page",
+      "taughtBy": [
+        "real-time-bidding",
+        "first-price-bid-shading",
+        "position-auction-gsp",
+        "ad-reserve-price",
+        "publisher-revenue-chain",
+        "ad-tracking-value",
+        "online-ads-frontier"
+      ]
+    },
+    {
+      "concept": "stock-settlement-cycle",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
+      "concept": "stock-settlement-cycle",
+      "page": "what-makes-a-stablecoin-stable",
+      "taughtBy": [
+        "money-hierarchy-settlement",
+        "payment-rails-settlement-finality",
+        "bitcoin-unit-of-account",
+        "stablecoin-peg-reserves",
+        "stablecoin-run-depeg",
+        "cbdc-design",
+        "stablecoin-regulation-2025",
+        "stablecoin-frontier-2026"
+      ]
+    },
+    {
+      "concept": "stock-settlement-cycle",
+      "page": "why-markets-go-mad",
+      "taughtBy": [
+        "bubbles-limits-to-arbitrage",
+        "limits-to-arbitrage",
+        "short-selling-squeeze",
+        "information-cascade-herding",
+        "prospect-theory-loss-aversion",
+        "disposition-effect-overtrading",
+        "reflexivity-price-feedback",
+        "behavioural-finance-frontier-2026"
+      ]
+    },
+    {
+      "concept": "market-structure-disputes-2026",
+      "page": "how-a-crisis-spreads",
+      "taughtBy": [
+        "collateral-haircut-repo",
+        "fire-sales-liquidity-spiral",
+        "procyclical-leverage",
+        "common-holdings-contagion",
+        "contagion-financial-network",
+        "credit-cycle-minsky",
+        "securitisation-shadow-banking",
+        "dash-for-cash-2020",
+        "non-bank-intermediation-leverage"
       ]
     },
     {
@@ -5674,6 +5829,149 @@
       ]
     },
     {
+      "concept": "equivalence-principle",
+      "page": "relativity",
+      "taughtBy": [
+        "relativity"
+      ]
+    },
+    {
+      "concept": "equivalence-principle",
+      "page": "gravity-orbits",
+      "taughtBy": [
+        "gravity-orbits"
+      ]
+    },
+    {
+      "concept": "free-fall-longest-own-time",
+      "page": "relativity",
+      "taughtBy": [
+        "relativity"
+      ]
+    },
+    {
+      "concept": "free-fall-longest-own-time",
+      "page": "gravity-orbits",
+      "taughtBy": [
+        "gravity-orbits"
+      ]
+    },
+    {
+      "concept": "spacetime-curvature",
+      "page": "what-causes-tides",
+      "taughtBy": [
+        "tidal-force-differential",
+        "two-tidal-bulges",
+        "spring-neap-tides",
+        "amphidromic-rotating-tides",
+        "tidal-resonance-bay",
+        "tidal-constituents-prediction",
+        "tide-frontier"
+      ]
+    },
+    {
+      "concept": "spacetime-curvature",
+      "page": "what-is-a-black-hole",
+      "taughtBy": [
+        "schwarzschild-radius",
+        "black-hole-size-density",
+        "black-holes-dont-suck",
+        "isco-photon-sphere",
+        "spaghettification",
+        "gravitational-time-dilation",
+        "black-hole-shadow",
+        "sgr-a-star-s2",
+        "gravitational-wave-chirp",
+        "hawking-radiation-limits"
+      ]
+    },
+    {
+      "concept": "einstein-field-equation",
+      "page": "cosmology-expansion",
+      "taughtBy": [
+        "cosmic-expansion"
+      ]
+    },
+    {
+      "concept": "einstein-field-equation",
+      "page": "what-is-a-black-hole",
+      "taughtBy": [
+        "schwarzschild-radius",
+        "black-hole-size-density",
+        "black-holes-dont-suck",
+        "isco-photon-sphere",
+        "spaghettification",
+        "gravitational-time-dilation",
+        "black-hole-shadow",
+        "sgr-a-star-s2",
+        "gravitational-wave-chirp",
+        "hawking-radiation-limits"
+      ]
+    },
+    {
+      "concept": "light-bending-two-halves",
+      "page": "gravitational-lensing",
+      "taughtBy": [
+        "gravitational-lensing"
+      ]
+    },
+    {
+      "concept": "light-bending-two-halves",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
+      "concept": "mercury-perihelion-43",
+      "page": "kepler-orbits",
+      "taughtBy": [
+        "kepler-orbits"
+      ]
+    },
+    {
+      "concept": "mercury-perihelion-43",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
+      "concept": "general-relativity-frontier",
+      "page": "cosmology-expansion",
+      "taughtBy": [
+        "cosmic-expansion"
+      ]
+    },
+    {
+      "concept": "general-relativity-frontier",
+      "page": "what-is-a-black-hole",
+      "taughtBy": [
+        "schwarzschild-radius",
+        "black-hole-size-density",
+        "black-holes-dont-suck",
+        "isco-photon-sphere",
+        "spaghettification",
+        "gravitational-time-dilation",
+        "black-hole-shadow",
+        "sgr-a-star-s2",
+        "gravitational-wave-chirp",
+        "hawking-radiation-limits"
+      ]
+    },
+    {
       "concept": "habit-vs-goal-directed",
       "page": "memory-attention",
       "taughtBy": [
@@ -6101,6 +6399,220 @@
       ]
     },
     {
+      "concept": "leverage-multiplies-gains-losses",
+      "page": "why-banks-run",
+      "taughtBy": [
+        "maturity-liquidity-transformation",
+        "leverage-balance-sheet",
+        "bank-run-diamond-dybvig",
+        "interest-rate-risk-banking-book",
+        "capital-requirements-lender-of-last-resort",
+        "bank-runs-frontier-2026"
+      ]
+    },
+    {
+      "concept": "leverage-multiplies-gains-losses",
+      "page": "where-a-mortgage-payment-goes",
+      "taughtBy": [
+        "nominal-vs-effective-rate",
+        "annuity-payment-formula",
+        "amortisation-schedule",
+        "equal-principal-vs-equal-payment",
+        "mortgage-prepayment",
+        "floating-rate-reset",
+        "apr-irr-flat-fee",
+        "inflation-opportunity-cost-loan",
+        "reading-a-loan-contract"
+      ]
+    },
+    {
+      "concept": "leverage-multiplies-gains-losses",
+      "page": "how-to-read-financial-statements",
+      "taughtBy": [
+        "three-statement-articulation",
+        "accrual-accounting",
+        "cash-conversion-cycle",
+        "dupont-roe",
+        "share-buybacks-eps",
+        "earnings-quality",
+        "financial-reporting-frontier"
+      ]
+    },
+    {
+      "concept": "margin-call-price",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
+      "concept": "margin-call-price",
+      "page": "how-a-crisis-spreads",
+      "taughtBy": [
+        "collateral-haircut-repo",
+        "fire-sales-liquidity-spiral",
+        "procyclical-leverage",
+        "common-holdings-contagion",
+        "contagion-financial-network",
+        "credit-cycle-minsky",
+        "securitisation-shadow-banking",
+        "dash-for-cash-2020",
+        "non-bank-intermediation-leverage"
+      ]
+    },
+    {
+      "concept": "margin-call-price",
+      "page": "how-option-strategies-pay",
+      "taughtBy": [
+        "vertical-spread-collar",
+        "iron-condor-butterfly-straddle",
+        "calendar-diagonal-spread",
+        "option-pop-vs-expected-value",
+        "option-margin-buying-power",
+        "option-strategies-frontier-2026"
+      ]
+    },
+    {
+      "concept": "margin-call-first-passage",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "margin-call-first-passage",
+      "page": "what-volatility-is",
+      "taughtBy": [
+        "realized-volatility-estimators",
+        "volatility-clustering-garch",
+        "vix-from-option-strip",
+        "variance-risk-premium",
+        "vix-futures-term-structure-roll",
+        "volatility-trading-frontier-2026"
+      ]
+    },
+    {
+      "concept": "forced-liquidation-cascade",
+      "page": "how-a-crisis-spreads",
+      "taughtBy": [
+        "collateral-haircut-repo",
+        "fire-sales-liquidity-spiral",
+        "procyclical-leverage",
+        "common-holdings-contagion",
+        "contagion-financial-network",
+        "credit-cycle-minsky",
+        "securitisation-shadow-banking",
+        "dash-for-cash-2020",
+        "non-bank-intermediation-leverage"
+      ]
+    },
+    {
+      "concept": "forced-liquidation-cascade",
+      "page": "why-markets-go-mad",
+      "taughtBy": [
+        "bubbles-limits-to-arbitrage",
+        "limits-to-arbitrage",
+        "short-selling-squeeze",
+        "information-cascade-herding",
+        "prospect-theory-loss-aversion",
+        "disposition-effect-overtrading",
+        "reflexivity-price-feedback",
+        "behavioural-finance-frontier-2026"
+      ]
+    },
+    {
+      "concept": "daily-reset-path-dependence",
+      "page": "how-much-risk-is-worth-taking",
+      "taughtBy": [
+        "mean-variance-efficient-frontier",
+        "sharpe-ratio-capital-market-line",
+        "estimation-error-portfolio",
+        "volatility-drag-geometric-return",
+        "rebalancing-diversification-return",
+        "kelly-criterion",
+        "portfolio-frontier-2026"
+      ]
+    },
+    {
+      "concept": "daily-reset-path-dependence",
+      "page": "compound-interest",
+      "taughtBy": [
+        "compound-interest"
+      ]
+    },
+    {
+      "concept": "daily-reset-path-dependence",
+      "page": "index-or-active",
+      "taughtBy": [
+        "cap-weighted-index-construction",
+        "return-skewness-bessembinder",
+        "luck-vs-skill-persistence",
+        "etf-creation-redemption-arbitrage",
+        "grossman-stiglitz-passive-equilibrium",
+        "index-or-active-frontier-2026"
+      ]
+    },
+    {
+      "concept": "synthetic-leverage",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
+      "concept": "synthetic-leverage",
+      "page": "how-option-strategies-pay",
+      "taughtBy": [
+        "vertical-spread-collar",
+        "iron-condor-butterfly-straddle",
+        "calendar-diagonal-spread",
+        "option-pop-vs-expected-value",
+        "option-margin-buying-power",
+        "option-strategies-frontier-2026"
+      ]
+    },
+    {
+      "concept": "leverage-disputes-2026",
+      "page": "how-a-crisis-spreads",
+      "taughtBy": [
+        "collateral-haircut-repo",
+        "fire-sales-liquidity-spiral",
+        "procyclical-leverage",
+        "common-holdings-contagion",
+        "contagion-financial-network",
+        "credit-cycle-minsky",
+        "securitisation-shadow-banking",
+        "dash-for-cash-2020",
+        "non-bank-intermediation-leverage"
+      ]
+    },
+    {
       "concept": "llvm-three-phase-ir",
       "page": "how-a-cpu-runs-a-program",
       "taughtBy": [
@@ -6408,6 +6920,137 @@
         "retirement-age-levers",
         "fiscal-multiplier",
         "public-debt-2026-frontier"
+      ]
+    },
+    {
+      "concept": "sign-inventory-script-type",
+      "page": "how-chinese-characters-work",
+      "taughtBy": [
+        "morphosyllabic-writing",
+        "six-categories-of-characters",
+        "phono-semantic-compounds",
+        "character-frequency-coverage",
+        "chinese-input-unicode",
+        "chinese-characters-frontier"
+      ]
+    },
+    {
+      "concept": "sign-inventory-script-type",
+      "page": "phonemes",
+      "taughtBy": [
+        "phonemes"
+      ]
+    },
+    {
+      "concept": "proper-name-crib",
+      "page": "a-secret-in-public",
+      "taughtBy": [
+        "key-distribution-problem",
+        "modular-arithmetic-finite-fields",
+        "one-way-function-discrete-log",
+        "diffie-hellman-key-exchange",
+        "rsa-signatures-padding",
+        "elliptic-curve-cryptography",
+        "certificates-chain-of-trust",
+        "bits-of-security",
+        "quantum-threat-shor-grover",
+        "lattices-lwe-ml-kem",
+        "post-quantum-frontier-2026"
+      ]
+    },
+    {
+      "concept": "mixed-logographic-phonetic-script",
+      "page": "how-chinese-characters-work",
+      "taughtBy": [
+        "morphosyllabic-writing",
+        "six-categories-of-characters",
+        "phono-semantic-compounds",
+        "character-frequency-coverage",
+        "chinese-input-unicode",
+        "chinese-characters-frontier"
+      ]
+    },
+    {
+      "concept": "decipherment-grid-method",
+      "page": "how-languages-change",
+      "taughtBy": [
+        "regular-sound-change",
+        "comparative-method",
+        "spread-of-linguistic-forms",
+        "tonogenesis",
+        "dialect-continuum",
+        "glottochronology",
+        "language-change-frontier"
+      ]
+    },
+    {
+      "concept": "unicity-distance-decipherment",
+      "page": "entropy",
+      "taughtBy": [
+        "cross-entropy",
+        "information-entropy"
+      ]
+    },
+    {
+      "concept": "unicity-distance-decipherment",
+      "page": "why-a-few-words-do-most-of-the-work",
+      "taughtBy": [
+        "zipf-law",
+        "heaps-law-vocabulary-growth",
+        "word-length-efficient-coding",
+        "language-redundancy-entropy-rate",
+        "zipf-explanations",
+        "language-statistics-frontier"
+      ]
+    },
+    {
+      "concept": "unicity-distance-decipherment",
+      "page": "a-secret-in-public",
+      "taughtBy": [
+        "key-distribution-problem",
+        "modular-arithmetic-finite-fields",
+        "one-way-function-discrete-log",
+        "diffie-hellman-key-exchange",
+        "rsa-signatures-padding",
+        "elliptic-curve-cryptography",
+        "certificates-chain-of-trust",
+        "bits-of-security",
+        "quantum-threat-shor-grover",
+        "lattices-lwe-ml-kem",
+        "post-quantum-frontier-2026"
+      ]
+    },
+    {
+      "concept": "undeciphered-scripts",
+      "page": "overfitting",
+      "taughtBy": [
+        "overfitting"
+      ]
+    },
+    {
+      "concept": "undeciphered-scripts",
+      "page": "hypothesis-testing",
+      "taughtBy": [
+        "hypothesis-testing"
+      ]
+    },
+    {
+      "concept": "decipherment-frontier",
+      "page": "how-chinese-characters-work",
+      "taughtBy": [
+        "morphosyllabic-writing",
+        "six-categories-of-characters",
+        "phono-semantic-compounds",
+        "character-frequency-coverage",
+        "chinese-input-unicode",
+        "chinese-characters-frontier"
+      ]
+    },
+    {
+      "concept": "decipherment-frontier",
+      "page": "overfitting",
+      "taughtBy": [
+        "overfitting"
       ]
     },
     {
@@ -15218,6 +15861,117 @@
         "regression-discontinuity",
         "statistical-power-replication",
         "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "dark-matter",
+      "page": "how-stars-live-and-die",
+      "taughtBy": [
+        "hydrostatic-equilibrium-star",
+        "main-sequence-lifetime",
+        "hertzsprung-russell-diagram",
+        "white-dwarf-degeneracy",
+        "core-collapse-supernova",
+        "stellar-nucleosynthesis",
+        "stellar-frontier"
+      ]
+    },
+    {
+      "concept": "dark-matter",
+      "page": "what-is-a-black-hole",
+      "taughtBy": [
+        "schwarzschild-radius",
+        "black-hole-size-density",
+        "black-holes-dont-suck",
+        "isco-photon-sphere",
+        "spaghettification",
+        "gravitational-time-dilation",
+        "black-hole-shadow",
+        "sgr-a-star-s2",
+        "gravitational-wave-chirp",
+        "hawking-radiation-limits"
+      ]
+    },
+    {
+      "concept": "galaxy-rotation-curve",
+      "page": "kepler-orbits",
+      "taughtBy": [
+        "kepler-orbits"
+      ]
+    },
+    {
+      "concept": "galaxy-rotation-curve",
+      "page": "gravity-orbits",
+      "taughtBy": [
+        "gravity-orbits"
+      ]
+    },
+    {
+      "concept": "galaxy-rotation-curve",
+      "page": "doppler-effect",
+      "taughtBy": [
+        "doppler-effect"
+      ]
+    },
+    {
+      "concept": "cluster-missing-mass",
+      "page": "gravitational-lensing",
+      "taughtBy": [
+        "gravitational-lensing"
+      ]
+    },
+    {
+      "concept": "cmb-acoustic-peaks",
+      "page": "cosmology-expansion",
+      "taughtBy": [
+        "cosmic-expansion"
+      ]
+    },
+    {
+      "concept": "modified-gravity-mond",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
+      "concept": "dark-energy",
+      "page": "cosmology-expansion",
+      "taughtBy": [
+        "cosmic-expansion"
+      ]
+    },
+    {
+      "concept": "dark-energy",
+      "page": "how-stars-live-and-die",
+      "taughtBy": [
+        "hydrostatic-equilibrium-star",
+        "main-sequence-lifetime",
+        "hertzsprung-russell-diagram",
+        "white-dwarf-degeneracy",
+        "core-collapse-supernova",
+        "stellar-nucleosynthesis",
+        "stellar-frontier"
+      ]
+    },
+    {
+      "concept": "dark-matter-searches-frontier",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "dark-matter-searches-frontier",
+      "page": "hypothesis-testing",
+      "taughtBy": [
+        "hypothesis-testing"
       ]
     },
     {
@@ -25290,95 +26044,95 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4220680,
+  "sizeBytes": 4278083,
   "questionsBytes": 173006,
-  "combinedBytes": 4393686,
-  "indexBytes": 78990,
+  "combinedBytes": 4451089,
+  "indexBytes": 80270,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 224237,
     "math.questions": 36438,
-    "waves.nodes": 100743,
-    "waves.edges": 195645,
+    "waves.nodes": 105524,
+    "waves.edges": 201353,
     "waves.questions": 24627,
-    "circuits.nodes": 31833,
+    "circuits.nodes": 31853,
     "circuits.edges": 94534,
     "circuits.questions": 12351,
     "systems.nodes": 45956,
     "systems.edges": 144784,
     "systems.questions": 21577,
-    "measurement.nodes": 71900,
-    "measurement.edges": 269767,
+    "measurement.nodes": 71873,
+    "measurement.edges": 271977,
     "measurement.questions": 30126,
-    "matter.nodes": 93680,
+    "matter.nodes": 93708,
     "matter.edges": 111720,
     "matter.questions": 7898,
     "life.nodes": 191560,
     "life.edges": 191205,
     "life.questions": 2806,
-    "earth.nodes": 81153,
-    "earth.edges": 121327,
+    "earth.nodes": 86484,
+    "earth.edges": 128656,
     "earth.questions": 6822,
-    "computing.nodes": 515757,
+    "computing.nodes": 515786,
     "computing.edges": 491548,
     "computing.questions": 2766,
-    "society.nodes": 416402,
-    "society.edges": 575530,
+    "society.nodes": 431096,
+    "society.edges": 589294,
     "society.questions": 3743,
     "tech.nodes": 85387,
     "tech.edges": 142222,
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3345,
-    "titles.zh.waves": 4016,
+    "titles.zh.waves": 4187,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 3536,
     "titles.zh.matter": 4475,
     "titles.zh.life": 9715,
-    "titles.zh.earth": 3591,
+    "titles.zh.earth": 3802,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 18376,
+    "titles.zh.society": 19188,
     "titles.zh.tech": 4093,
     "titles.en.math": 3935,
-    "titles.en.waves": 4891,
+    "titles.en.waves": 5105,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2479,
     "titles.en.measurement": 4034,
     "titles.en.matter": 5410,
     "titles.en.life": 11732,
-    "titles.en.earth": 4325,
+    "titles.en.earth": 4582,
     "titles.en.computing": 27455,
-    "titles.en.society": 21410,
+    "titles.en.society": 22311,
     "titles.en.tech": 4894
   },
   "titleBytes": {
     "titles.zh.math": 3345,
-    "titles.zh.waves": 4016,
+    "titles.zh.waves": 4187,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 3536,
     "titles.zh.matter": 4475,
     "titles.zh.life": 9715,
-    "titles.zh.earth": 3591,
+    "titles.zh.earth": 3802,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 18376,
+    "titles.zh.society": 19188,
     "titles.zh.tech": 4093,
     "titles.en.math": 3935,
-    "titles.en.waves": 4891,
+    "titles.en.waves": 5105,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2479,
     "titles.en.measurement": 4034,
     "titles.en.matter": 5410,
     "titles.en.life": 11732,
-    "titles.en.earth": 4325,
+    "titles.en.earth": 4582,
     "titles.en.computing": 27455,
-    "titles.en.society": 21410,
+    "titles.en.society": 22311,
     "titles.en.tech": 4894
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 106445
+  "upfrontBytes": 107725
 }

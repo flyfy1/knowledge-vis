@@ -1,0 +1,176 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-dark-matter-is",
+ "refs": [
+  {
+   "from": "ch1.p5",
+   "to": "kepler-orbits",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch1.p6",
+   "to": "how-science-decides",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "doppler-effect",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "gravitational-lensing",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "how-gravity-bends-time",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch4.p6",
+   "to": "gravitational-lensing",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch11.d1",
+   "to": "how-stars-live-and-die",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch11.d2",
+   "to": "cosmology-expansion",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch12.p7",
+   "to": "how-science-decides",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch12.p8",
+   "to": "gravitational-lensing",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch12.p8",
+   "to": "what-is-a-black-hole",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch12.p8",
+   "to": "how-the-solar-system-formed",
+   "anchor": null
+  },
+  {
+   "from": "ch12.p8",
+   "to": "how-gravity-bends-time",
+   "anchor": "ch11"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "gravitational-lensing",
+   "links": [
+    {
+     "from": "step7",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-stars-live-and-die",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "kepler-orbits",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-science-decides",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "how-gravity-bends-time",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "doppler-effect",
+   "links": [
+    {
+     "from": "step6",
+     "to": "ch2"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "what-is-a-black-hole",
+  "gravity-orbits",
+  "cosmology-expansion",
+  "poisson-process",
+  "hypothesis-testing"
+ ],
+ "bindings": [
+  "ch1.sun",
+  "ch2.kly",
+  "ch2.kpc",
+  "ch2.inside",
+  "ch2.vis",
+  "ch2.ratio",
+  "ch3.zw",
+  "ch3.vr",
+  "ch3.sq",
+  "ch3.sq3",
+  "ch3.dist",
+  "ch3.far",
+  "ch3.now",
+  "ch4.coin",
+  "ch4.rad",
+  "ch4.d",
+  "ch4.dm",
+  "ch4.m",
+  "ch5.s",
+  "ch5.r",
+  "ch6.obs",
+  "ch6.none",
+  "ch6.share",
+  "ch6.bbn",
+  "ch6.cmb",
+  "ch6.diff",
+  "ch7.dens",
+  "ch7.none",
+  "ch8.rs",
+  "ch8.nax",
+  "ch8.nwimp",
+  "ch8.au",
+  "ch9.reach",
+  "ch10.year",
+  "ch10.mb",
+  "ch10.flat",
+  "ch10.cl",
+  "ch10.over",
+  "ch11.prot",
+  "ch11.denser"
+ ]
+}

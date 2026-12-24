@@ -2266,7 +2266,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-is-a-black-hole-20261111",
       "kind": "original",
-      "sourceRevision": "ca9db42acbc9d0582e8711f1b23a3d899e5870dc",
+      "sourceRevision": "f89671b749a032da9677f0fe61b5e22f336745d5",
       "scope": {
         "zh": "整篇长文从零编写：逃逸速度与史瓦西半径、黑洞的大小与密度、黑洞不会“吸”、相对论轨道、潮汐、引力时间膨胀、黑洞的影子、恒星 S2 与引力波",
         "en": "Whole essay written from scratch: escape speed and the Schwarzschild radius, size and density, why black holes don’t suck, relativistic orbits, tides, gravitational time dilation, the shadow, the star S2 and gravitational waves"
@@ -2274,7 +2274,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-11 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "earth/astronomy/what-is-a-black-hole/index.html",
       "originalSourceRevision": "6a6fe6c16a3fa04ada5ed612182206f61da32a18",
-      "previousSourceRevision": "329170ff91d7d9b299a4e660d44022c26843910f"
+      "previousSourceRevision": "ca9db42acbc9d0582e8711f1b23a3d899e5870dc"
     },
     "how-vaccines-work": {
       "developer": "Claude Code",
@@ -2732,14 +2732,14 @@
       "developer": "Claude Code",
       "edition": "claude-code-kepler-orbits-20261117",
       "kind": "original",
-      "sourceRevision": "3832bc8d85190be2cb90f215ab7c3820b05f0014",
+      "sourceRevision": "00125566bac9b0c38dab00dfcab8c465045392ed",
       "scope": {
         "zh": "整课由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-11-17 起取代本地址上的原版；2026-12-23 由 claude-opus-5-6 修订：新增三定律总述、火星算例、八大行星数据表和问答，标题和小标题重写",
         "en": "Whole lesson written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-11-17 it replaces the earlier lesson at this address; revised on 2026-12-23 by claude-opus-5-6: the statement of the three laws, the example for Mars, the table of eight planets and the questions are new, title and headings rewritten"
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition in 51e9f8bf8f92b58cc94540bfc552913d3b6d9192 (variants/claude-code/kepler-orbits/); promoted to this address in 408201ac6ddbe3007df7b669cbeaf4cbb4a3601c after the comparison in specs/reviews/lesson-version-choice-20261117.md; self-checked, then independently reviewed 2026-11-17 by a separate Claude Code session (same model), specs/reviews/site-template-phase3c-review-20261117.md; no human or cross-model review yet; revised 2026-12-23 by Claude Code (claude-opus-5-6), self-checked, that revision has had no independent review yet",
       "path": "earth/astronomy/kepler-orbits/index.html",
-      "previousSourceRevision": "ced3fff1cb9d3b955141a09b23680c9a92fb7ced"
+      "previousSourceRevision": "3832bc8d85190be2cb90f215ab7c3820b05f0014"
     },
     "acid-base-equilibrium": {
       "developer": "Claude Code",
@@ -3068,8 +3068,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-a-fair-price-for-a-bet-20261125",
       "kind": "original",
-      "sourceRevision": "a3fe1891a744ef6b09ab49933d52f7ee6b227834",
-      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "90dc1764cceea84c6d9bd6acb522f528c3293ce5",
+      "previousSourceRevision": "a3fe1891a744ef6b09ab49933d52f7ee6b227834",
       "scope": {
         "zh": "整篇长文从零编写：远期价格与持有成本、期权收益与看涨–看跌平价、一步二叉树的复制与风险中性概率、CRR 二叉树与美式期权、几何布朗运动、布莱克–斯科尔斯公式与方程、希腊字母与 Delta 对冲、隐含波动率微笑与肥尾、赫斯顿随机波动率、保证金与中央清算、套期保值与基差风险、2026 年 11 月的衍生品市场前沿、读到衍生品时问的四件事",
         "en": "Whole essay written from scratch: forward prices and cost of carry, option payoffs and put–call parity, one-step replication and risk-neutral probability, the CRR tree and American options, geometric Brownian motion, the Black–Scholes formula and equation, the Greeks and delta hedging, the implied-volatility smile and fat tails, Heston stochastic volatility, margin and central clearing, hedging and basis risk, the derivatives frontier in November 2026, four questions to ask about a derivative"
@@ -3098,8 +3098,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-when-buyers-cant-see-quality-20261125",
       "kind": "original",
-      "sourceRevision": "9c9370aac3e8374b4b93846b4bd168d9e56b1ed8",
-      "previousSourceRevision": "bc22e841454c67292b6ee389f29b2b87b3e0308a",
+      "sourceRevision": "97fc8a0c7fbff41f4146170e3ebbfd2162413748",
+      "previousSourceRevision": "9c9370aac3e8374b4b93846b4bd168d9e56b1ed8",
       "scope": {
         "zh": "整篇长文从零编写：风险厌恶与确定性等价、风险池化、柠檬市场与逆向选择、保险的死亡螺旋与强制参保、免赔额菜单与筛选、信号、道德风险与自付比例、信贷配给、信用分、大数据定价与参保规则的前沿",
         "en": "Whole essay written from scratch: risk aversion and the certainty equivalent, risk pooling, the market for lemons and adverse selection, the insurance death spiral and mandates, deductible menus and screening, signalling, moral hazard and co-pays, credit rationing, credit scores, the frontier of data-driven pricing and enrolment rules"
@@ -3218,8 +3218,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-much-risk-is-worth-taking-20261202",
       "kind": "original",
-      "sourceRevision": "93c9f569394e2dc5ae0019e7af96fd4bfc16af26",
-      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "90dc1764cceea84c6d9bd6acb522f528c3293ce5",
+      "previousSourceRevision": "93c9f569394e2dc5ae0019e7af96fd4bfc16af26",
       "scope": {
         "zh": "整篇长文从零编写：从两只到 N 只资产的风险地板、均值–方差有效前沿、无风险资产与资本市场线、夏普比率的估计误差与多重比较、CAPM、估计误差让最优组合不稳、波动拖累与几何回报、再平衡的分散收益、凯利公式、2026 年 11 月的前沿、看到“高夏普策略”时问的五件事",
         "en": "Whole essay written from scratch: the risk floor from two assets to N, the mean–variance efficient frontier, the risk-free asset and the capital market line, the estimation error of Sharpe ratios and multiple comparisons, CAPM, why estimation error makes optimal portfolios unstable, volatility drag and geometric returns, the diversification return from rebalancing, the Kelly criterion, the frontier in November 2026, five questions to ask about a high-Sharpe strategy"
@@ -3233,8 +3233,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-crisis-spreads-20261202",
       "kind": "original",
-      "sourceRevision": "60c920ae9df9470f0891b0f79d0e3a55175c18c6",
-      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "90dc1764cceea84c6d9bd6acb522f528c3293ce5",
+      "previousSourceRevision": "60c920ae9df9470f0891b0f79d0e3a55175c18c6",
       "scope": {
         "zh": "整篇长文从零编写：不靠存款的银行、回购与折扣率、回购挤兑与折扣率螺旋、杠杆目标与顺周期、共同持仓与甩卖传染、2022 年英国养老金危机、Eisenberg–Noe 债务网络、明斯基与信贷周期、证券化与影子银行、2020 年 3 月的美债抛售、2026 年 12 月非银行金融的前沿、听到“风险可控”时问的五件事",
         "en": "Whole essay written from scratch: banks without deposits, repo and haircuts, the run on repo and the haircut spiral, leverage targets and procyclicality, common holdings and fire-sale contagion, the 2022 UK pensions crisis, the Eisenberg–Noe debt network, Minsky and the credit cycle, securitisation and shadow banking, the March 2020 Treasury sell-off, the non-bank frontier in December 2026, five questions to ask when told the risk is under control"
@@ -3278,7 +3278,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-banks-run-20261202",
       "kind": "original",
-      "sourceRevision": "60c920ae9df9470f0891b0f79d0e3a55175c18c6",
+      "sourceRevision": "90dc1764cceea84c6d9bd6acb522f528c3293ce5",
       "scope": {
         "zh": "整篇长文从零编写：银行的账本：借短，贷长；杠杆：一张很薄的垫子；缺现金，还是资不抵债；挤兑是一个关于预期的博弈；没做坏账，也会亏：利率风险；一家倒，一串倒：甩卖、影子银行与 2008 年；三道防线：保险、最后贷款人、资本规则；前沿在哪（2026 年 11 月）；看一家银行，先问五个问题",
         "en": "Whole essay written from scratch: The Bank's Ledger: Borrow Short, Lend Long; Leverage: A Very Thin Cushion; Out of Cash, or Insolvent?; The Run as a Game of Expectations; No Bad Loans, Still a Loss: Interest-Rate Risk; One Falls, Then Others: Fire Sales, Shadow Banks and 2008; Three Lines of Defense: Insurance, the Lender of Last Resort, Capital Rules; Where the Frontier Is (November 2026); Five Questions to Ask About a Bank"
@@ -3287,7 +3287,7 @@
       "path": "economics/money/why-banks-run/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking default",
-      "previousSourceRevision": "cbb7f3e5b80396c78ce3e483b7ce94895d3c36bc"
+      "previousSourceRevision": "60c920ae9df9470f0891b0f79d0e3a55175c18c6"
     },
     "why-recessions-happen": {
       "developer": "Claude Code",
@@ -3353,8 +3353,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-markets-go-mad-20261202",
       "kind": "original",
-      "sourceRevision": "585b481a33eec406b10f05e80a2866226632b0ae",
-      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "97fc8a0c7fbff41f4146170e3ebbfd2162413748",
+      "previousSourceRevision": "585b481a33eec406b10f05e80a2866226632b0ae",
       "scope": {
         "zh": "整篇长文从零编写：价格 = 价值 + 一个差距；理性的人也会买贵：转售的期权；套利的极限：对的人先被清出场；做空与逼空：亏损没有上限；羊群：跟着别人走可以是理性的；怎样掂量得失：前景理论；处置效应与过度交易：账户里的证据；实验室里的泡沫：人人都知道价值；价格反过来改变价值：反身性；历史上的泡沫，按证据强弱排；前沿在哪（2026 年 12 月）；听到“这次不一样”时问的五件事",
         "en": "Whole essay written from scratch: Price = value + a gap; Rational people also pay too much: the resale option; The limits of arbitrage: the right people get forced out first; Short selling and squeezes: losses have no ceiling; Herding: following others can be rational; How to weigh gains and losses: prospect theory; The disposition effect and overtrading: the evidence in accounts; Bubbles in the laboratory: everyone knows the value; Prices change value in turn: reflexivity; History's bubbles, sorted by strength of evidence; Where the frontier is (December 2026); Five questions to ask when you hear \"this time is different\""
@@ -3608,8 +3608,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-a-few-words-do-most-of-the-work-20261202",
       "kind": "original",
-      "sourceRevision": "981b43c5901c00d955246a2ebe20bcff866c6758",
-      "previousSourceRevision": "81cf137c6e5097c55c010dd24d99d2ed9767b4dc",
+      "sourceRevision": "482af4db5ed4a951534c88259d4c11b60ff40263",
+      "previousSourceRevision": "981b43c5901c00d955246a2ebe20bcff866c6758",
       "scope": {
         "zh": "整篇长文从零编写：第二名是第一名的一半；读得越多，新词来得越慢；常用的词为什么短；一句话里有多少是多余的；猴子打字也有齐夫律：什么解释才算解释；从词到词元：模型怎么切；前沿在哪（2026 年 12 月）：每秒多少比特，每字多少比特；收尾：看到一条直线，问三件事",
         "en": "Whole essay written from scratch: The second word is half the first; The more you read, the slower new words come; Why common words are short; How much of a sentence is redundant; Monkey typing also gives Zipf's law: what counts as an explanation; From words to tokens: how models cut text; Where the frontier is (December 2026): bits per second, bits per character; Closing: when you see a straight line, ask three questions"
@@ -4037,7 +4037,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-chinese-characters-work-20261210",
       "kind": "original",
-      "sourceRevision": "2450f3665cc94a2b4657c226cb43c649b2a72d01",
+      "sourceRevision": "482af4db5ed4a951534c88259d4c11b60ff40263",
       "scope": {
         "zh": "整篇长文从零编写：汉字是怎么造出来、又怎么被认出来的",
         "en": "Whole essay written from scratch: How Chinese Characters Are Built and Read"
@@ -4046,7 +4046,7 @@
       "path": "language/writing/how-chinese-characters-work/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "1ad445a3509af029c1b2f43e034085496b1b006c"
+      "previousSourceRevision": "2450f3665cc94a2b4657c226cb43c649b2a72d01"
     },
     "what-exercise-changes": {
       "developer": "Claude Code",
@@ -4189,7 +4189,7 @@
         "zh": "整篇长文从零编写：指数基金还是主动基金：什么都不挑的基金为什么长期排在前面",
         "en": "Whole essay written from scratch: Index Funds vs. Active Management: Why Choosing Nothing Beats Most Managers"
       },
-      "originalAuthorship": "written in zh and en (gemini-4-hydrogen) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "originalAuthorship": "written in zh and en (gemini-4-hydrogen) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md; one sentence that links to how-a-trade-gets-done added by a Claude Code registrar session on 2026-12-24 (commit 97fc8a0c7)",
       "path": "investment/basics/index-or-active/index.html",
       "model": "gemini-4-hydrogen",
       "thinking": "thinking medium"
@@ -4377,8 +4377,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-languages-change-20261223",
       "kind": "original",
-      "sourceRevision": "0b8ccf0b52ffd7420282d3076d19fdc65528d587",
-      "previousSourceRevision": "2450f3665cc94a2b4657c226cb43c649b2a72d01",
+      "sourceRevision": "482af4db5ed4a951534c88259d4c11b60ff40263",
+      "previousSourceRevision": "0b8ccf0b52ffd7420282d3076d19fdc65528d587",
       "scope": {
         "zh": "整篇长文从零编写：唐诗用今天的音为什么不押韵？；发音变化是乱变的吗？；没有录音，怎么知道古人怎么说话？；一个新说法是怎么传开的？；新说法赢了，是因为更好，还是因为运气？；语法词是从哪里来的？；声调是怎么长出来的？；方言和语言的界线在哪里？；能用词汇算出两种语言哪年分家吗？；网络和 AI 会让语言变得更快吗？（2026 年 12 月）；怎样听出两种话之间的对应规律？",
         "en": "Whole essay written from scratch: Why don't old poems rhyme any more?; Is sound change random?; How do we know how people spoke before recordings?; How does a new word or pronunciation spread?; Do new forms win because they are better, or by luck?; Where do grammar words come from?; How do languages get tones?; What is the difference between a language and a dialect?; Can words tell us when two languages split?; Are the internet and AI changing language faster? (December 2026); How can you hear the patterns between two languages?"
@@ -4392,8 +4392,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-stars-live-and-die-20261223",
       "kind": "original",
-      "sourceRevision": "2b9e2ad5597a16c30917635d93d80d0d6c45fa60",
-      "previousSourceRevision": "d8c2fe74bbd3a98c4a083855b6cf9f13cd2dceb1",
+      "sourceRevision": "00125566bac9b0c38dab00dfcab8c465045392ed",
+      "previousSourceRevision": "2b9e2ad5597a16c30917635d93d80d0d6c45fa60",
       "scope": {
         "zh": "整篇长文从零编写：恒星是怎么形成的？一团撑不住自己的冷气体；恒星靠什么撑住自己？引力往里压，压强往外顶；为什么越重的恒星越短命？；赫罗图怎么看？一张恒星的人口普查；氢烧完了会怎样？红巨星；太阳最后会变成什么？白矮星；大质量恒星为什么烧到铁就停？；超新星是什么？一次塌缩变成的爆炸；你身上的元素从哪来？；关于恒星，还有哪些事不知道？（2026）；抬头看星星的颜色，能知道什么？",
         "en": "Whole essay written from scratch: How are stars formed? A cold cloud that cannot hold itself up; What holds a star up? Gravity in, pressure out; Why do massive stars die young?; How do you read the Hertzsprung–Russell diagram?; What happens when a star runs out of hydrogen? The red giant; What will happen to the Sun? The white dwarf; Why do massive stars stop at iron?; What is a supernova? A collapse that turns into an explosion; Where do the elements in your body come from?; What do we still not know about stars? (2026); What can you tell from the colour of a star?"
@@ -4497,8 +4497,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-causes-tides-20261223",
       "kind": "original",
-      "sourceRevision": "d8c2fe74bbd3a98c4a083855b6cf9f13cd2dceb1",
-      "previousSourceRevision": "b44f18b59e51f52ae5a0f364c034febebff53ca4",
+      "sourceRevision": "f89671b749a032da9677f0fe61b5e22f336745d5",
+      "previousSourceRevision": "d8c2fe74bbd3a98c4a083855b6cf9f13cd2dceb1",
       "scope": {
         "zh": "整篇长文从零编写：潮汐是什么力引起的？不是拉力，是拉力的差；背着月亮的那一面，为什么也涨潮？；为什么一天有两次涨潮，每天还晚五十分钟？；大潮和小潮有什么区别？；海里真的有两个水包吗？；为什么有的地方一天只涨一次潮？；为什么芬迪湾潮差那么大，钱塘江会有涌潮？；潮汐表是怎么算出来的？；月亮正在远离地球吗，一天会变长吗？；前沿：潮汐能，还有哪些没弄清楚？；去海边之前，怎么读潮汐表？",
         "en": "Whole essay written from scratch: What force causes tides? Not the pull, but the difference in pull; Why is there a high tide on the side facing away from the Moon?; Why are there two high tides a day, and why 50 minutes later each day?; Spring tide vs neap tide: what is the difference?; Are there really two tidal bulges in the ocean?; Why do some places have only one high tide a day?; Why are the Bay of Fundy tides so high, and what makes a tidal bore?; How do tide tables work?; Is the Moon moving away, and are days getting longer?; Tidal energy and open questions: what is still being worked out?; How do you read a tide table before going to the beach?"
@@ -4737,8 +4737,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-science-decides-20261223",
       "kind": "original",
-      "sourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
-      "previousSourceRevision": "dd9491aeddb14b8d1b7448f542f7615450553161",
+      "sourceRevision": "00125566bac9b0c38dab00dfcab8c465045392ed",
+      "previousSourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
       "scope": {
         "zh": "整篇长文从零编写：可证伪性是什么意思？；理论为什么永远不能被证明？；预测错了，理论就该扔掉吗？；为什么冒险的预测说对了更有分量？；简单的理论更可能是对的吗？；什么是范式转移？；科学和伪科学怎么区分？；科学共识算不算证据？；科学家为什么会错很久？；重复危机之后，科学在怎么改？；听到一个新说法，该问哪五个问题？",
         "en": "Whole essay written from scratch: What does falsifiability mean?; Why can a theory never be proved?; If a prediction fails, is the theory wrong?; Why is a risky prediction worth more?; Is a simpler theory more likely to be true?; What is a paradigm shift?; Science vs pseudoscience: where is the line?; Does scientific consensus count as evidence?; Why can scientists be wrong for so long?; What has changed since the replication crisis?; What five questions should you ask about a new claim?"
@@ -5052,7 +5052,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-relativity-20261223",
       "kind": "original",
-      "sourceRevision": "4e054c8668ce9a7ae7eb1b7c464dbc6a060b166e",
+      "sourceRevision": "f89671b749a032da9677f0fe61b5e22f336745d5",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；两条公设、飞船算例、γ 数值表、双生子和速度相加的直接答案、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the two postulates, the spaceship example, the table of γ, the direct answers on the twins and on adding speeds and the questions are new, by claude-opus-5-6"
@@ -5061,7 +5061,7 @@
       "path": "physics/modern/relativity/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "d0dfa96caa21dcabbe3f0cde164ce54c25d31b8e"
+      "previousSourceRevision": "4e054c8668ce9a7ae7eb1b7c464dbc6a060b166e"
     },
     "logistic-growth": {
       "developer": "Claude Code",
@@ -5082,7 +5082,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-auction-basics-20261223",
       "kind": "original",
-      "sourceRevision": "5193198f9e96ab6aa58a94b5d32f9438a20351b5",
+      "sourceRevision": "97fc8a0c7fbff41f4146170e3ebbfd2162413748",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；四种拍卖对照表、五人算例、现实例子和问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the table of four auction types, the five-bidder example, the real cases and the questions are new, by claude-opus-5-6"
@@ -5090,7 +5090,8 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (2e03726da1c7878ba3fc4a6e1914e6df0f8e4309, variants/claude-code/auction-basics/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which put second price first, dropped its opening step with a known rival bid, and added a payoff table, a table of the four types, real cases and questions; self-checked, no independent review yet",
       "path": "math/applied/auction-basics/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
+      "previousSourceRevision": "5193198f9e96ab6aa58a94b5d32f9438a20351b5"
     },
     "equation-balancing": {
       "developer": "Claude Code",
@@ -5139,8 +5140,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-gps-finds-you-20261223",
       "kind": "original",
-      "sourceRevision": "2b9e2ad5597a16c30917635d93d80d0d6c45fa60",
-      "previousSourceRevision": "ca9db42acbc9d0582e8711f1b23a3d899e5870dc",
+      "sourceRevision": "f89671b749a032da9677f0fe61b5e22f336745d5",
+      "previousSourceRevision": "2b9e2ad5597a16c30917635d93d80d0d6c45fa60",
       "scope": {
         "zh": "整篇长文从零编写：GPS 是怎么定位的？；GPS 为什么需要四颗卫星？；信号比噪声还弱，手机怎么收到？；卫星挤在一边，误差为什么会放大？；GPS 的精度到底是多少米？；高楼之间，定位为什么会漂移？；GPS 真的需要相对论吗？每天错 11 公里是怎么回事？；室内和隧道里，手机靠什么定位？；卫星知道我在哪吗？信号能被干扰或伪造吗？；北斗和 GPS 有什么不同？还能更准吗？（2026 年 12 月）；手机定位漂移怎么办？",
         "en": "Whole essay written from scratch: How does GPS work?; Why does GPS need 4 satellites?; How does a phone hear a signal weaker than the noise?; Why do bunched satellites make the error bigger?; How accurate is GPS?; Why is GPS wrong between tall buildings?; Does GPS really need relativity? Where does \"11 km a day\" come from?; How does your phone find you indoors and in tunnels?; Can GPS satellites track you? Can GPS be jammed or faked?; How do BeiDou, Galileo and GLONASS differ from GPS, and can they get better? (December 2026); What should you do when your location is wrong?"
@@ -5416,7 +5417,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-doppler-effect-20261224",
       "kind": "original",
-      "sourceRevision": "459cb35fef83624f2c25216f2edfabb06937deb8",
+      "sourceRevision": "00125566bac9b0c38dab00dfcab8c465045392ed",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；直接答案、斜向运动与血流测速算例、公式表与例题、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct answer, motion at an angle with the blood-flow example, the table of formulas with examples, and the questions are new, by claude-opus-5-6"
@@ -5424,7 +5425,8 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (12c2becad8e15d9b7748f9cc3b5673cf34adbc24, variants/claude-code/doppler-effect/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a direct answer, motion at an angle with a blood-flow example, a table of formulas with worked examples, and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
       "path": "physics/waves/doppler-effect/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)",
+      "previousSourceRevision": "459cb35fef83624f2c25216f2edfabb06937deb8"
     },
     "conic-sections": {
       "developer": "Claude Code",
@@ -5821,6 +5823,81 @@
       },
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
       "path": "math/calculus/what-is-eulers-number/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-gravity-bends-time": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-gravity-bends-time-20261224",
+      "kind": "original",
+      "sourceRevision": "f89671b749a032da9677f0fe61b5e22f336745d5",
+      "previousSourceRevision": "ebd232e8a10bcd478675d4fea33c86f436f9e371",
+      "scope": {
+        "zh": "整篇长文从零编写：往下掉的人，为什么感觉不到自己有重量？；光没有重量，为什么也会被引力弯曲？；高处的时间真的走得更快吗？快多少？；什么叫“自己的时间”？为什么照直走的人老得最多？；没有力在拉，苹果为什么还是会落下来？；掉下去就没有重量，那引力是假的吗？；爱因斯坦方程到底说了什么？；星光为什么比牛顿算的多弯一倍？；水星的轨道为什么自己会转？；广义相对论被证实了吗？；它还有什么解释不了？（2026 年 12 月）；橡皮膜的比喻错在哪？",
+        "en": "Whole essay written from scratch: Why do you feel weightless in free fall?; Light has no weight. Why does gravity bend it?; Does time run faster higher up, and by how much?; What is your own time, and why does going straight make you oldest?; Why does an apple fall if nothing pulls it?; If falling removes gravity, is gravity just an illusion?; What does Einstein’s field equation say?; Why does starlight bend twice as much as Newton’s sum says?; Why does Mercury’s orbit slowly turn?; Has general relativity been proven?; What can’t general relativity explain? (December 2026); What is wrong with the rubber sheet picture of gravity?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "physics/modern/how-gravity-bends-time/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-leverage-cuts-both-ways": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-leverage-cuts-both-ways-20261224",
+      "kind": "original",
+      "sourceRevision": "90dc1764cceea84c6d9bd6acb522f528c3293ce5",
+      "previousSourceRevision": "c647bbcfe942b51c3f61f4acf1ed5a47d88efeae",
+      "scope": {
+        "zh": "整篇长文从零编写：杠杆是什么意思？先看一套贷款买的房子；借钱的利息怎么改变盈亏？；保证金追缴是什么？跌到什么价会被强制平仓？；方向看对了，为什么还会爆仓？；被强制平仓的卖单，为什么会引发更多平仓？；杠杆 ETF 为什么长期会走偏？；杠杆越高，长期增长越快吗？；没有借钱，也会有杠杆吗？；历史上的五次爆仓，有什么共同点？；关于杠杆，还有哪些没有定论？；看到“几倍杠杆”，可以问哪几个问题？",
+        "en": "Whole essay written from scratch: What Does Leverage Mean? Start With a House and a Loan; How Does Interest Change the Result?; What Is a Margin Call, and at What Price Does It Come?; Can You Be Right About the Price and Still Be Wiped Out?; Why Does Forced Selling Push Prices Down Further?; Why Do Leveraged ETFs Drift Away From Their Index?; Does More Leverage Always Mean Faster Growth?; Can You Have Leverage Without Borrowing?; Five Famous Blow-ups: What Did They Have in Common?; What Is Still Disputed About Leverage?; What Should You Ask When You Read “Ten Times Leverage”?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "investment/portfolio/how-leverage-cuts-both-ways/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-a-trade-gets-done": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-a-trade-gets-done-20261224",
+      "kind": "original",
+      "sourceRevision": "97fc8a0c7fbff41f4146170e3ebbfd2162413748",
+      "previousSourceRevision": "45cac46b41ea3a94eb01c610d6e9d7ab4f7d9a94",
+      "scope": {
+        "zh": "整篇长文从零编写：买卖价差是什么？先看两个人和一个价格；订单簿怎么看？价格优先，时间优先；市价单和限价单有什么区别？；大单为什么会推动价格？；集合竞价是什么？开盘价和收盘价怎么来的？；做市商是谁？价差为什么存在？；订单送去了哪里？暗池和订单流付款；成交以后股票就是我的了吗？清算、交收和 T+1；高频交易在做什么？2010 年闪崩是怎么回事？；买卖一次股票要花多少钱？看得见的和看不见的；还有哪些事没有定论？怎样读懂一笔成交？",
+        "en": "Whole essay written from scratch: What is the bid–ask spread? Start with two people and one price; How do you read an order book? Best price first, then first come; Market order vs limit order: what is the difference?; Why do large orders move the price?; How are opening and closing prices set? Call auctions; What does a market maker do, and why is there a spread?; Where does your order go? Dark pools and payment for order flow; When do you actually own the stock? Clearing, settlement and T+1; What is high-frequency trading, and what caused the 2010 flash crash?; What does it cost to buy and sell a stock? The seen and the unseen; What is still disputed, and how do you read a trade?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "investment/basics/how-a-trade-gets-done/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "what-dark-matter-is": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-dark-matter-is-20261224",
+      "kind": "original",
+      "sourceRevision": "00125566bac9b0c38dab00dfcab8c465045392ed",
+      "previousSourceRevision": "2e9a906690728eb1fb672c8ed0c326fe641a0261",
+      "scope": {
+        "zh": "整篇长文从零编写：看不见的东西，怎么称重？；星系为什么转得那么快？；星系团为什么没有散掉？；光也能称重吗？；两个星系团撞过以后，质量在哪里？；宇宙最早的光说了什么？；没有暗物质，星系来得及长出来吗？；暗物质可能是什么？；找了这么多年，排除了什么？；会不会是引力定律错了？；暗物质和暗能量有什么区别？；什么结果能了结这件事？",
+        "en": "Whole essay written from scratch: How do you weigh something you cannot see?; Why do galaxies spin so fast?; Why don't galaxy clusters fly apart?; Can you weigh things with light?; After two clusters collide, where is the mass?; What does the oldest light in the universe say?; Could galaxies have formed without dark matter?; What could dark matter be made of?; Have we found dark matter? What do the searches rule out?; Could the law of gravity be wrong instead?; Dark matter vs dark energy: what is the difference?; What would settle it?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "earth/astronomy/what-dark-matter-is/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-lost-scripts-are-read": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-lost-scripts-are-read-20261224",
+      "kind": "original",
+      "sourceRevision": "482af4db5ed4a951534c88259d4c11b60ff40263",
+      "previousSourceRevision": "2676b338f9fc6b17a02fca5bd1bfad85381b899e",
+      "scope": {
+        "zh": "整篇长文从零编写：破译文字，到底是哪里不认识？；怎么知道它是字母、音节还是一字一词？；罗塞塔石碑上写了什么，它怎样帮人读懂圣书字？；象形文字是图画吗？；没有双语石碑，线形文字 B 是怎么读出来的？；要多少文字才够破译？；玛雅文字为什么拖了那么久才读懂？；甲骨文是怎么发现的，又是怎么读懂的？；还有哪些文字没有破译，难在哪里？；AI 能破译古文字吗？（2026 年 12 月）；看到“某人破译了”的新闻，该问什么？",
+        "en": "Whole essay written from scratch: What does it mean to decipher a script?; How can you tell an alphabet from a syllabary?; What does the Rosetta Stone say, and how did it help?; Are hieroglyphs pictures or letters?; How was Linear B deciphered without a Rosetta Stone?; How much text do you need to decipher a script?; How were Mayan hieroglyphs deciphered, and why so late?; What are oracle bones, and how were they read?; What scripts are still undeciphered, and why?; Can AI decipher ancient scripts? (December 2026); How do you judge a claim that a script has been deciphered?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "language/writing/how-lost-scripts-are-read/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
     },

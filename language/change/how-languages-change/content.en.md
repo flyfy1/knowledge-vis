@@ -202,7 +202,7 @@ Reconstruction can even predict sounds nobody has seen. In 1879 Ferdinand de Sau
 
 There is a hard limit: mergers are one-way streets. If every descendant has collapsed two sounds into one, no number of descendants can separate them again. So a reconstruction is the simplest ancestor that explains today's evidence, not a transcript of what anyone said in a particular year.
 
-The model is told the rules in advance. The real method has to work out the rules and the ancestor at the same time, which is much harder. In choosing the words I avoided messier cases, such as some Guangzhou words with old voiced beginnings, and Shanghai contributes only its first consonant and whether the word ends in a glottal stop. For Chinese before this period, reconstructions rest on early poetry, on characters that share a sound part and on related languages; scholars' systems differ a good deal, and none is used here. {.take}
+The model is told the rules in advance. The real method has to work out the rules and the ancestor at the same time, which is much harder. In choosing the words I avoided messier cases, such as some Guangzhou words with old voiced beginnings, and Shanghai contributes only its first consonant and whether the word ends in a glottal stop. For Chinese before this period, reconstructions rest on early poetry, on characters that share a sound part and on related languages; scholars' systems differ a good deal, and none is used here. For how descendant languages help people read a lost script, see [[how-lost-scripts-are-read#ch8|How Were Hieroglyphs Deciphered?, chapter 8]]. {.take}
 
 ## How does a new word or pronunciation spread? {#ch4}
 

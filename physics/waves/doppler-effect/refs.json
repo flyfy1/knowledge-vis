@@ -8,6 +8,11 @@
    "anchor": "step1"
   },
   {
+   "from": "s2e",
+   "to": "what-dark-matter-is",
+   "anchor": "ch2"
+  },
+  {
    "from": "s4e",
    "to": "sound-waves",
    "anchor": "step2"
@@ -30,11 +35,29 @@
  ],
  "backlinks": [
   {
+   "from": "what-dark-matter-is",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "how-weather-is-forecast",
    "links": [
     {
      "from": "ch4",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-gravity-bends-time",
+   "links": [
+    {
+     "from": "ch3",
+     "to": null
     }
    ]
   },

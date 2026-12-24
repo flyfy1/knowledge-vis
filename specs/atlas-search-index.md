@@ -311,6 +311,11 @@ an idea inside a page goes to `aliases.json` instead.
 
 ## Search index format (`window.KNOWLEDGE_CONCEPTS`)
 
+`search/page-phrases.json` (2026-12-24) lists a few phrases that open a page itself although they are not a visible tag,
+by page path. The build copies them into the manifest as `asks`; the homepage adds them to that page's search record. Search
+data only: never page HTML, meta tags or structured data. Only phrases that open the wrong place without the entry
+(`tests/concept-search.cjs` checks both).
+
 `search/manifest.js` initializes `window.KNOWLEDGE_CONCEPTS` (v2) with `chunks` and an `add(rows)` helper;
 each `search/chunks/*.js` appends its rows via `window.KNOWLEDGE_CONCEPTS.add([...])`:
 

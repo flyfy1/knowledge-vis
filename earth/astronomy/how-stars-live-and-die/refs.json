@@ -83,6 +83,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch8.limit",
+   "to": "what-dark-matter-is",
+   "anchor": "ch11"
+  },
+  {
    "from": "ch11.q1",
    "to": "blackbody-radiation",
    "anchor": "step2"
@@ -104,6 +109,15 @@
     {
      "from": "ch3",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "what-dark-matter-is",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch8"
     }
    ]
   },

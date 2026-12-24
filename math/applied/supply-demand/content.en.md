@@ -23,7 +23,7 @@ STEP 0 · MARKET COORDINATION {#s0k .step-kicker i18n=text}
 ## The equilibrium price is where both sides plan to trade {#s0t}
 
 ::: prose step0-2
-Demand records how much buyers want at each price; supply records how much sellers offer. Where they cross, **Qd = Qs**: price compresses distributed plans into one visible signal. {#s0e .explain}
+Demand records how much buyers want at each price; supply records how much sellers offer. Where they cross, **Qd = Qs**: price compresses distributed plans into one visible signal. In a stock market both curves are written down in the order book; see [[how-a-trade-gets-done#ch2|How the Stock Market Works, chapter 2]]. {#s0e .explain}
 :::
 
 ::: strings

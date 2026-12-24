@@ -363,7 +363,7 @@ With the defaults μ = 7%, σ = 18% and r = 3%: at 1× the growth rate g is {=ch
 
 This is **why leveraged ETFs shrink over the long run**: resetting to L times every day means taking L² times the variance every day. The product is not deceptive: its prospectus describes L times the daily return. The problem is that over many days, the product of L-times daily returns is not L times the index's cumulative return. Real products also charge management fees (how fees accumulate year by year is in [[fees-compounding]]) and financing spreads, which the model leaves out. What happens at the margin desk when leverage loses money is in chapter 9 of [[a-fair-price-for-a-bet#ch9|How Can a Bet on the Future Have a Fair Price?]].
 
-Limits of the model: geometric Brownian motion has no fat tails and no gaps. A fall of more than 1/L in one day (33% at 3×) wipes the position out, and real products have circuit breakers and early-termination clauses. The index's μ and σ are treated as known; chapter 6 explained that μ is in fact very hard to know. {.take}
+Limits of the model: geometric Brownian motion has no fat tails and no gaps. A fall of more than 1/L in one day (33% at 3×) wipes the position out, and real products have circuit breakers and early-termination clauses. The index's μ and σ are treated as known; chapter 6 explained that μ is in fact very hard to know. For why a leveraged fund that resets daily drifts away from its multiple of the index, see [[how-leverage-cuts-both-ways#ch6|Leverage and Margin Calls Explained, chapter 6]]. {.take}
 
 ## Rebalancing: recovering a little from volatility drag {#ch8}
 

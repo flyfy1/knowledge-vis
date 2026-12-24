@@ -38,6 +38,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch3.limit",
+   "to": "how-leverage-cuts-both-ways",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch4.p1",
    "to": "supply-demand",
    "anchor": null
@@ -172,6 +177,15 @@
    ]
   },
   {
+   "from": "how-a-trade-gets-done",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "why-markets-go-mad",
    "links": [
     {
@@ -194,6 +208,23 @@
     {
      "from": "ch11",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-leverage-cuts-both-ways",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch3"
+    },
+    {
+     "from": "ch9",
+     "to": "ch4"
+    },
+    {
+     "from": "ch9",
+     "to": null
     }
    ]
   },

@@ -13,6 +13,11 @@
    "anchor": "ch4"
   },
   {
+   "from": "s5e",
+   "to": "how-a-trade-gets-done",
+   "anchor": "ch5"
+  },
+  {
    "from": "x7p8",
    "to": "mechanism-design",
    "anchor": null
@@ -69,6 +74,15 @@
     {
      "from": "ch2",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-a-trade-gets-done",
+   "links": [
+    {
+     "from": "ch5",
+     "to": null
     }
    ]
   },

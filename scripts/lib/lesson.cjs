@@ -413,6 +413,7 @@ function buildLesson(dir, opts = {}) {
   const runtimeText = ['i18n.shell.js', 'app.js'].map(f => (fs.existsSync(path.join(dir, f)) ? fs.readFileSync(path.join(dir, f), 'utf8') : '')).join('\n');
   const ariaRuntime = /data-i18n-aria|i18nAria/.test(runtimeText);
   html = PREFILL ? prefill(html, Z, { aria: ariaRuntime }) : fillSome(html, Z, legacy.filled || []);
+  html = t.markUrgent(html, meta, page.path, errors);
 
   /* i18n.js: the page's runtime (i18n.shell.js) around the generated table */
   let i18n = '';

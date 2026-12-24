@@ -27,7 +27,7 @@
       "desc": { "zh": "单个核何时衰变无法预测，一大群核每过一个半衰期少一半；两步衰变链里子核会和母核达到暂时平衡（锝发生器）。", "en": "No one can say when a single nucleus decays, but a large population halves every half-life; in a two-step chain the daughter reaches transient equilibrium with the parent (the technetium generator)." },
       "aliases": {
         "zh": ["半衰期", "放射性衰变", "衰变", "放射性", "α衰变", "β衰变", "γ射线", "衰变链", "锝发生器", "放射性为什么会减少", "什么是半衰期"],
-        "en": ["half-life", "radioactive decay", "radioactivity", "alpha decay", "beta decay", "gamma decay", "decay chain", "Bateman equation", "technetium generator", "what is a half-life"]
+        "en": ["half-life", "radioactive decay", "radioactivity", "alpha decay", "beta decay", "gamma decay", "decay chain", "Bateman equation", "technetium generator", "what is a half-life", "what is half-life"]
       },
       "relatedPages": ["atomic-structure", "exponents-logarithms", "quantum-tunneling", "body-in-balance", "poisson-process"]
     },

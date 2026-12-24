@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3221 linked page pairs · 2050 covered by an atlas edge · 14 with no concept on one side · **1157 to do**.
+3301 linked page pairs · 2093 covered by an atlas edge · 14 with no concept on one side · **1194 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -859,6 +859,10 @@ anchor; a link to the page top has no anchor).
 - `doppler-effect#step7` → `sound-waves#step2`
 - `doppler-effect#step5` → `sound-waves#step1`: ? → sound-waves
 - `doppler-effect#step5` → `sound-waves#step2`
+
+## 多普勒效应：公式、原理、例题与救护车警笛 / Doppler Effect: Formula, Examples and Why Sirens Drop → 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy
+
+- `doppler-effect#step6` → `what-dark-matter-is#ch2`: ? → galaxy-rotation-curve
 
 ## 多普勒效应：公式、原理、例题与救护车警笛 / Doppler Effect: Formula, Examples and Why Sirens Drop → X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body
 
@@ -2885,6 +2889,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-stars-live-and-die#ch2` → `what-causes-the-northern-lights#ch3`: hydrostatic-equilibrium-star → ?
 
+## 恒星的一生 / The Life Cycle of a Star: How Stars Live and Die → 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy
+
+- `how-stars-live-and-die#ch8` → `what-dark-matter-is#ch11`: core-collapse-supernova → dark-energy
+
 ## 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
 
 - `how-the-solar-system-formed#ch5` → `seasons-orbit#step1`
@@ -2932,6 +2940,32 @@ anchor; a link to the page top has no anchor).
 ## 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day? → 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets
 
 - `what-causes-tides#ch9` → `how-the-solar-system-formed#ch7`: ? → giant-impact-moon
+
+## 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy → 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience
+
+- `what-dark-matter-is#ch1` → `how-science-decides#ch3`: ? → auxiliary-hypotheses-duhem
+- `what-dark-matter-is#ch12` → `how-science-decides#ch4`
+
+## 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy → 多普勒效应：公式、原理、例题与救护车警笛 / Doppler Effect: Formula, Examples and Why Sirens Drop
+
+- `what-dark-matter-is#ch2` → `doppler-effect#step2`: galaxy-rotation-curve → doppler-effect
+
+## 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy → 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time
+
+- `what-dark-matter-is#ch4` → `how-gravity-bends-time#ch8`: ? → light-bending-two-halves
+- `what-dark-matter-is#ch12` → `how-gravity-bends-time#ch11`: ? → general-relativity-frontier
+
+## 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy → 恒星的一生 / The Life Cycle of a Star: How Stars Live and Die
+
+- `what-dark-matter-is#ch11` → `how-stars-live-and-die#ch8`: dark-energy → core-collapse-supernova
+
+## 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy → 黑洞到底是什么 / What Is a Black Hole, Really?
+
+- `what-dark-matter-is#ch12` → `what-is-a-black-hole#ch8`: ? → sgr-a-star-s2
+
+## 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy → 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets
+
+- `what-dark-matter-is#ch12` → `how-the-solar-system-formed`
 
 ## 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ → 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day?
 
@@ -3744,6 +3778,27 @@ anchor; a link to the page top has no anchor).
 
 - `why-inventions-spread-slowly#ch11` → `why-farming-began`: adoption-without-results → ?
 
+## 股票是怎么成交的：订单簿和买卖价差 / How the Stock Market Works: Order Books and the Bid–Ask Spread → 商家是怎么定价的：分档、捆绑、浮动价和 9.9 元 / How Do Companies Set Prices? Dynamic Pricing, Versions, Bundles and $9.99
+
+- `how-a-trade-gets-done#ch1` → `how-prices-are-chosen#ch1`: ? → willingness-to-pay-distribution
+
+## 股票是怎么成交的：订单簿和买卖价差 / How the Stock Market Works: Order Books and the Bid–Ask Spread → 波动率是什么，能不能拿来交易 / What Volatility Is, and Whether It Can Be Traded
+
+- `how-a-trade-gets-done#ch4` → `what-volatility-is`: square-root-price-impact → ?
+
+## 股票是怎么成交的：订单簿和买卖价差 / How the Stock Market Works: Order Books and the Bid–Ask Spread → 稳定币、数字人民币和“新钱” / Stablecoins, CBDCs and New Kinds of Money
+
+- `how-a-trade-gets-done#ch8` → `what-makes-a-stablecoin-stable#ch2`: stock-settlement-cycle → payment-rails-settlement-finality
+
+## 股票是怎么成交的：订单簿和买卖价差 / How the Stock Market Works: Order Books and the Bid–Ask Spread → 价格可以离谱多久 / How Long Can a Price Stay Wrong?
+
+- `how-a-trade-gets-done#ch8` → `why-markets-go-mad#ch4`: stock-settlement-cycle → short-selling-squeeze
+- `how-a-trade-gets-done#ch10` → `why-markets-go-mad#ch7`: ? → disposition-effect-overtrading
+
+## 股票是怎么成交的：订单簿和买卖价差 / How the Stock Market Works: Order Books and the Bid–Ask Spread → 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out
+
+- `how-a-trade-gets-done#ch10` → `how-leverage-cuts-both-ways`
+
 ## 指数基金还是主动基金：什么都不挑的基金为什么长期排在前面 / Index Funds vs. Active Management: Why Choosing Nothing Beats Most Managers → 一只股票值多少钱 / What a Stock Is Worth
 
 - `index-or-active` → `what-a-stock-is-worth#ch9`: ? → active-management-arithmetic
@@ -3790,9 +3845,17 @@ anchor; a link to the page top has no anchor).
 
 - `what-a-stock-is-worth#ch12` → `expected-value`
 
+## 价格可以离谱多久 / How Long Can a Price Stay Wrong? → 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out
+
+- `why-markets-go-mad#ch4` → `how-leverage-cuts-both-ways#ch4`: short-selling-squeeze → margin-call-first-passage
+
 ## 价格可以离谱多久 / How Long Can a Price Stay Wrong? → 多臂老虎机 · 探索还是利用 / Multi-Armed Bandits · Explore or Exploit
 
 - `why-markets-go-mad#ch5` → `bandit-arms#step1`: information-cascade-herding → ?
+
+## 价格可以离谱多久 / How Long Can a Price Stay Wrong? → 股票是怎么成交的：订单簿和买卖价差 / How the Stock Market Works: Order Books and the Bid–Ask Spread
+
+- `why-markets-go-mad#ch7` → `how-a-trade-gets-done#ch10`: disposition-effect-overtrading → ?
 
 ## 价格可以离谱多久 / How Long Can a Price Stay Wrong? → 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong
 
@@ -3929,6 +3992,51 @@ anchor; a link to the page top has no anchor).
 
 - `how-long-will-the-money-last#ch3` → `what-makes-prices-rise`
 
+## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 基尼系数是什么意思：贫富差距是怎么拉开的 / Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer
+
+- `how-leverage-cuts-both-ways#ch1` → `why-the-rich-get-richer#ch4`: leverage-multiplies-gains-losses → ?
+
+## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 利率与债券 · 利率升为什么债价跌 / Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise
+
+- `how-leverage-cuts-both-ways#ch1` → `interest-rates-bonds`: leverage-multiplies-gains-losses → ?
+
+## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You
+
+- `how-leverage-cuts-both-ways#ch1` → `what-standard-deviation-means`: leverage-multiplies-gains-losses → ?
+
+## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 波动率是什么，能不能拿来交易 / What Volatility Is, and Whether It Can Be Traded
+
+- `how-leverage-cuts-both-ways#ch1` → `what-volatility-is`: leverage-multiplies-gains-losses → ?
+- `how-leverage-cuts-both-ways#ch4` → `what-volatility-is#ch3`: margin-call-first-passage → volatility-clustering-garch
+
+## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 每个月的房贷，钱到底还到哪儿去了 / Where Does Your Mortgage Payment Actually Go?
+
+- `how-leverage-cuts-both-ways#ch2` → `where-a-mortgage-payment-goes`
+
+## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 价格可以离谱多久 / How Long Can a Price Stay Wrong?
+
+- `how-leverage-cuts-both-ways#ch5` → `why-markets-go-mad#ch4`: forced-liquidation-cascade → short-selling-squeeze
+
+## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 股票是怎么成交的：订单簿和买卖价差 / How the Stock Market Works: Order Books and the Bid–Ask Spread
+
+- `how-leverage-cuts-both-ways#ch5` → `how-a-trade-gets-done#ch4`: forced-liquidation-cascade → square-root-price-impact
+
+## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money
+
+- `how-leverage-cuts-both-ways#ch6` → `compound-interest`: daily-reset-path-dependence → ?
+
+## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 期权策略各自在赌什么 / What Each Option Strategy Bets On
+
+- `how-leverage-cuts-both-ways#ch8` → `how-option-strategies-pay#ch7`: synthetic-leverage → option-margin-buying-power
+
+## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 三张财务报表是怎么连在一起的 / How to Read Financial Statements
+
+- `how-leverage-cuts-both-ways#ch8` → `how-to-read-financial-statements`: synthetic-leverage → ?
+
+## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 1929 年大萧条的原因：银行、黄金和物价 / What Caused the Great Depression? Bank Runs, Gold and Falling Prices
+
+- `how-leverage-cuts-both-ways#ch9` → `what-caused-the-great-depression`
+
 ## 多少风险值得冒 / How Much Risk Is Worth Taking → 收益率曲线在说什么 / What the Yield Curve Says
 
 - `how-much-risk-is-worth-taking` → `what-the-yield-curve-says#ch5`: ? → term-premium-acm-kim-wright
@@ -3996,6 +4104,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-languages-change#ch1` → `how-chinese-characters-work#ch3`: ? → phono-semantic-compounds
 
+## 语言为什么会变 / Why Languages Change → 古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字 / How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read
+
+- `how-languages-change#ch3` → `how-lost-scripts-are-read#ch8`: comparative-method → ?
+
 ## 语言为什么会变 / Why Languages Change → 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work
 
 - `how-languages-change#ch6` → `why-a-few-words-do-most-of-the-work#ch3`: ? → word-length-efficient-coding
@@ -4054,6 +4166,14 @@ anchor; a link to the page top has no anchor).
 ## 汉字是怎么造出来、又怎么被认出来的 / How Chinese Characters Are Built and Read → 聊天 AI 是怎么“写”出一句话的 / How a Chatbot Writes a Sentence
 
 - `how-chinese-characters-work#ch8` → `how-a-chatbot-writes#ch2`: ? → next-token-bigram
+
+## 古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字 / How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read → 科举制度：考试流程、录取率和谁考得上 / The Chinese Imperial Examination (Keju): How It Worked and Who Passed
+
+- `how-lost-scripts-are-read#ch8` → `how-the-keju-selected-officials#ch1`: ? → imperial-examination-system
+
+## 古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字 / How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read → 语言为什么会变 / Why Languages Change
+
+- `how-lost-scripts-are-read#ch8` → `how-languages-change#ch3`: ? → comparative-method
 
 ## 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth → 抛物线 · 投篮的弧线 / Parabolas · The Arc of a Shot
 
@@ -4133,6 +4253,14 @@ anchor; a link to the page top has no anchor).
 
 - `how-science-decides#ch2` → `how-arguments-work#ch5`: problem-of-induction → ?
 - `how-science-decides#ch11` → `how-arguments-work#ch6`: ? → informal-fallacies
+
+## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time
+
+- `how-science-decides#ch3` → `how-gravity-bends-time#ch9`: auxiliary-hypotheses-duhem → mercury-perihelion-43
+
+## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy
+
+- `how-science-decides#ch3` → `what-dark-matter-is#ch10`: auxiliary-hypotheses-duhem → modified-gravity-mond
 
 ## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens
 
@@ -4248,6 +4376,28 @@ anchor; a link to the page top has no anchor).
 ## 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow → 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ
 
 - `how-fluids-flow#ch10` → `how-ocean-currents-work#ch2`: turbulence-navier-stokes-frontier → ?
+
+## 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time → 万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走 / Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape
+
+- `how-gravity-bends-time#ch1` → `gravity-orbits#step4`: ? → gravity-orbits
+
+## 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time → 多普勒效应：公式、原理、例题与救护车警笛 / Doppler Effect: Formula, Examples and Why Sirens Drop
+
+- `how-gravity-bends-time#ch3` → `doppler-effect`
+
+## 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time → 北斗和 GPS 的定位原理，为什么在高楼间会漂移 / How Does GPS Work, and Why Does It Fail Between Tall Buildings?
+
+- `how-gravity-bends-time#ch3` → `how-gps-finds-you#ch7`
+- `how-gravity-bends-time#ch10` → `how-gps-finds-you#ch7`
+
+## 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time → 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience
+
+- `how-gravity-bends-time#ch8` → `how-science-decides#ch4`: light-bending-two-halves → ?
+- `how-gravity-bends-time#ch9` → `how-science-decides#ch3`: mercury-perihelion-43 → auxiliary-hypotheses-duhem
+
+## 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time → 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy
+
+- `how-gravity-bends-time#ch11` → `what-dark-matter-is#ch11`: general-relativity-frontier → dark-energy
 
 ## 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away” → 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency
 
@@ -4966,6 +5116,10 @@ anchor; a link to the page top has no anchor).
 ## 北斗和 GPS 的定位原理，为什么在高楼间会漂移 / How Does GPS Work, and Why Does It Fail Between Tall Buildings? → 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually
 
 - `how-gps-finds-you#ch7` → `relativity`
+
+## 北斗和 GPS 的定位原理，为什么在高楼间会漂移 / How Does GPS Work, and Why Does It Fail Between Tall Buildings? → 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time
+
+- `how-gps-finds-you#ch7` → `how-gravity-bends-time#ch3`
 
 ## 一根线到底能传多少信息 / How Much a Wire Can Carry → Git 如何存下全部历史 / How Git Stores All History
 

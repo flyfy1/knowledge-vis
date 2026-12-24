@@ -9,7 +9,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261224a",
+  "version": "20261224b",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，中英文两版都由同一个模型写成，直接用 Markdown 站点模板写成。文中的模型数字都由本页代码（带固定随机种子的模拟和公式）算出并经测试核对；外部事实按作者的知识写成，出处见 BRIEF.md。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), which wrote both the Chinese and the English editions directly in the Markdown site template. Every model number in the text is computed by this page's code (formulas and simulations with fixed random seeds) and checked by tests; outside facts were written from the author's knowledge, with sources listed in BRIEF.md."

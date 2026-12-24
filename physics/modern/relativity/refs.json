@@ -13,6 +13,11 @@
    "anchor": "step1"
   },
   {
+   "from": "s5e",
+   "to": "how-gravity-bends-time",
+   "anchor": "ch3"
+  },
+  {
    "from": "s6e",
    "to": "mechanical-energy",
    "anchor": "step5"
@@ -75,6 +80,23 @@
     {
      "from": "ch2",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-gravity-bends-time",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch3",
+     "to": "step0"
+    },
+    {
+     "from": "ch4",
+     "to": "step6"
     }
    ]
   },

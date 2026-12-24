@@ -23,6 +23,11 @@
    "anchor": "step3"
   },
   {
+   "from": "ch3.limit",
+   "to": "how-lost-scripts-are-read",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch4.p2",
    "to": "logistic-growth",
    "anchor": "step2"
@@ -141,6 +146,15 @@
    "links": [
     {
      "from": "ch3",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-lost-scripts-are-read",
+   "links": [
+    {
+     "from": "ch8",
      "to": "ch3"
     }
    ]

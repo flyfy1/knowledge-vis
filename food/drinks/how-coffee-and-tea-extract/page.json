@@ -28,5 +28,6 @@
     "ch6.say": ["start", "mid", "end"],
     "ch8.say": ["rinse", "short", "long"],
     "ch9.say": ["fast", "mid", "slow", "long"]
-  }
+  },
+  "urgent": ["hero.nodoc", "ch9.l4"]
 }

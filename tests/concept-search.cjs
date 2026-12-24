@@ -91,7 +91,7 @@ for (const r of K.concepts) {
 // Ten everyday terms, both languages: first result's destination.
 const tx = v => v == null ? [] : typeof v === 'string' ? [v] : [v.zh, v.en].filter(Boolean);
 const items = [
-  ...pages.map(p => ({ kind: 'page', href: p.path, record: CS.prepare({ titles: tx(p.title), aliases: (p.tags || []).flatMap(tx), texts: tx(p.desc) }) })),
+  ...pages.map(p => ({ kind: 'page', href: p.path, record: CS.prepare({ titles: tx(p.title), aliases: [...(p.tags || []).flatMap(tx), ...(K.asks[p.path] || [])], texts: tx(p.desc) }) })),
   ...K.concepts.map(r => ({ kind: 'concept', href: r[2], record: CS.prepare({ titles: [r[3], r[4]], aliases: [...r[5], ...r[6]], texts: [r[7], r[8]] }) })),
 ];
 // Ties as on the homepage: a page before a concept, except an essay page (KNOWLEDGE_ESSAYS), whose chapters go first.
@@ -99,6 +99,38 @@ const essays = new Set(box.window.KNOWLEDGE_ESSAYS || []);
 const essayPaths = new Set(pages.filter(p => essays.has(p.slug)).map(p => p.path));
 const tie = x => x.kind === 'page' ? (essayPaths.has(x.href) ? 2 : 0) : 1;
 const first = q => CS.arrange(CS.rank(items, q).sort((x, y) => y.score - x.score || tie(x) - tie(y)), q, x => x.record)[0];
+// A question must find what its content words find: a description that happens to contain them no longer comes first (2026-12-24).
+for (const [q, href] of [['what is leverage', 'investment/portfolio/how-leverage-cuts-both-ways/'], ['标准差是什么意思', 'probability/statistics/what-standard-deviation-means/'],
+  ['what does standard deviation mean', 'probability/statistics/what-standard-deviation-means/'], ['what is half-life', 'physics/modern/how-a-reactor-stays-critical/#ch1'],
+  ['what is Gibbs free energy', 'chemistry/reactions/which-way-reactions-go/#ch4'], ['what is USB Power Delivery', 'computing/systems/how-thunderbolt-works/#ch7'],
+  ['what is Sharpe ratio', 'investment/portfolio/how-much-risk-is-worth-taking/#ch3'], ['what is machine learning', 'computing/ml/what-a-neural-network-is/#ch1']]) {
+  const hit = first(q);
+  ok(hit && hit.href === href, `"${q}" opens ${href} (got ${hit && hit.href})`);
+}
+ok(CS.score(rec(['Leverage'], [], ['what leverage is']), 'what is leverage') === 95, 'a description hit does not hide the title');
+// Hidden page phrases (search/page-phrases.json, 2026-12-24). Each opens its page, is needed (without the entry another result
+// comes first), and stays out of the page: hidden keywords in HTML, meta tags or structured data would hurt us with search engines.
+{
+  const bare = (path, q) => items.map(x => x.kind === 'page' && x.href === path ? { ...x, record: (p => CS.prepare({ titles: tx(p.title), aliases: [...(p.tags || []).flatMap(tx), ...K.asks[path].filter(a => a !== q)], texts: tx(p.desc) }))(pages.find(p => p.path === path)) } : x);
+  const without = (path, q) => CS.arrange(CS.rank(bare(path, q), q).sort((x, y) => y.score - x.score || tie(x) - tie(y)), q, x => x.record)[0];
+  const read = f => fs.existsSync(path.join(root, f)) ? fs.readFileSync(path.join(root, f), 'utf8') : '';
+  const flat = s => s.normalize('NFKC').toLowerCase().replace(/\s+/g, ' ');
+  for (const [p, list] of Object.entries(K.asks)) {
+    // What a visitor can read: the page's text, without head, scripts, attributes and comments.
+    const seen = html => flat(html.replace(/<head[\s\S]*?<\/head>|<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<!--[\s\S]*?-->/g, ' ').replace(/<[^>]*>/g, ' '));
+    const html = read(p + 'index.html'), text = seen(html) + flat(read(p + 'content.zh.md') + read(p + 'content.en.md'));
+    ok(html, `${p} is built`);
+    for (const q of list) {
+      const hit = first(q), other = without(p, q), used = text.includes(flat(q));
+      ok(hit && hit.kind === 'page' && hit.href === p, `"${q}" opens the page ${p} itself (got ${hit && hit.href})`);
+      ok(!other || other.kind !== 'page' || other.href !== p, `"${q}" opens ${p} without search/page-phrases.json: remove it there`);
+      for (const f of ['index.html', 'page.json', 'copy.zh.js', 'copy.en.js', 'i18n.js', 'layout.html']) ok(used || !flat(read(p + f)).includes(flat(q)), `"${q}" is in ${p}${f} although the text does not use it`);
+      ok(used || !flat(read('index.html') + read('pages.config.js') + read('home-data.js')).includes(flat(q)), `"${q}" is on the home page or in pages.config.js`);
+    }
+  }
+  const users = fs.readdirSync(path.join(root, 'scripts'), { recursive: true }).filter(f => /\.(cjs|js|mjs|py)$/.test(f) && !f.includes('node_modules') && read('scripts/' + f).includes('page-phrases'));
+  assert.deepEqual(users, ['build-search-index.cjs'], 'only the search index build reads search/page-phrases.json'); checks++;
+}
 const expected = [
   ['傅里叶', 'Fourier', 'signal/transforms/fourier/'],
   ['利息', 'interest', 'investment/rates/'],
@@ -1781,6 +1813,58 @@ chapters.push(
   ['欧拉恒等式', 'euler\'s identity', EULER + '#ch8'],
   ['超越数', 'is e irrational', EULER + '#ch10'],
 );
+// how-gravity-bends-time (2026-12-24, physics/modern).
+const GRAVT = 'physics/modern/how-gravity-bends-time/';
+chapters.push(
+  ['爱因斯坦电梯', 'why are you weightless in free fall', GRAVT + '#ch2'],
+  ['测地线', 'geodesic', GRAVT + '#ch5'],
+  ['时空弯曲', 'rubber sheet analogy', GRAVT + '#ch6'],
+  ['爱因斯坦场方程', 'Einstein field equations', GRAVT + '#ch7'],
+  ['光线偏折', 'why does gravity bend light', GRAVT + '#ch8'],
+  ['量子引力', 'quantum gravity', GRAVT + '#ch11'],
+);
+// how-leverage-cuts-both-ways (2026-12-24, investment/portfolio).
+const LEVER = 'investment/portfolio/how-leverage-cuts-both-ways/';
+chapters.push(
+  ['杠杆倍数怎么算', 'leverage ratio explained', LEVER + '#ch1'],
+  ['爆仓是什么意思', 'what is a margin call', LEVER + '#ch3'],
+  ['爆仓概率', 'probability of a margin call', LEVER + '#ch4'],
+  ['连环爆仓', 'liquidation cascade', LEVER + '#ch5'],
+  ['每日重置', 'inverse etf', LEVER + '#ch6'],
+  ['隐含杠杆', 'total return swap', LEVER + '#ch8'],
+);
+// how-a-trade-gets-done (2026-12-24, investment/basics).
+const TRADE = 'investment/basics/how-a-trade-gets-done/';
+chapters.push(
+  ['订单簿是什么', 'market order vs limit order', TRADE + '#ch2'],
+  ['价格冲击', 'market impact cost', TRADE + '#ch4'],
+  ['集合竞价是什么', 'closing auction', TRADE + '#ch5'],
+  ['做市商靠什么赚钱', 'what is the bid-ask spread', TRADE + '#ch6'],
+  ['暗池是什么', 'payment for order flow', TRADE + '#ch7'],
+  ['T+1是什么意思', 'what does t+1 mean', TRADE + '#ch8'],
+);
+// what-dark-matter-is (2026-12-24, earth/astronomy).
+const DARKM = 'earth/astronomy/what-dark-matter-is/';
+chapters.push(
+  ['旋转曲线', 'why do galaxies spin so fast', DARKM + '#ch2'],
+  ['子弹星系团', 'Bullet Cluster', DARKM + '#ch5'],
+  ['宇宙微波背景', 'cosmic microwave background', DARKM + '#ch6'],
+  ['轴子', 'what is dark matter made of', DARKM + '#ch8'],
+  ['找到暗物质了吗', 'has dark matter been found', DARKM + '#ch9'],
+  ['修正引力', 'MOND', DARKM + '#ch10'],
+  ['暗能量', 'dark matter vs dark energy', DARKM + '#ch11'],
+);
+// how-lost-scripts-are-read (2026-12-24, language/writing).
+const SCRIPTS = 'language/writing/how-lost-scripts-are-read/';
+chapters.push(
+  ['音节文字', 'alphabet vs syllabary', SCRIPTS + '#ch2'],
+  ['罗塞塔石碑上写了什么', 'what does the rosetta stone say', SCRIPTS + '#ch3'],
+  ['圣书字', 'are hieroglyphs letters or pictures', SCRIPTS + '#ch4'],
+  ['线形文字B', 'linear b', SCRIPTS + '#ch5'],
+  ['唯一解距离', 'unicity distance', SCRIPTS + '#ch6'],
+  ['还没破译的文字', 'undeciphered scripts', SCRIPTS + '#ch9'],
+  ['AI能破译古文字吗', 'can AI decipher ancient scripts', SCRIPTS + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -1977,6 +2061,31 @@ for (const q of ['恐龙是怎么灭绝的', 'what killed the dinosaurs']) {
 for (const q of ['自然常数', '自然常数 e', 'euler\'s number', '自然常数 e 是怎么来的', 'what is euler\'s number']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === EULER, `"${q}" opens the page ${EULER} itself (got ${hit && hit.href})`);
+}
+// how-gravity-bends-time: the question of the whole page opens the page itself.
+for (const q of ['广义相对论', 'general relativity', '广义相对论是什么', 'what is general relativity']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === GRAVT, `"${q}" opens the page ${GRAVT} itself (got ${hit && hit.href})`);
+}
+// how-leverage-cuts-both-ways: the question of the whole page opens the page itself.
+for (const q of ['leverage', 'how does leverage work']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === LEVER, `"${q}" opens the page ${LEVER} itself (got ${hit && hit.href})`);
+}
+// how-a-trade-gets-done: the question of the whole page opens the page itself.
+for (const q of ['股票是怎么成交的', 'how the stock market works']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === TRADE, `"${q}" opens the page ${TRADE} itself (got ${hit && hit.href})`);
+}
+// what-dark-matter-is: the question of the whole page opens the page itself.
+for (const q of ['暗物质', 'dark matter', '暗物质是什么', 'what is dark matter']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === DARKM, `"${q}" opens the page ${DARKM} itself (got ${hit && hit.href})`);
+}
+// how-lost-scripts-are-read: the question of the whole page opens the page itself.
+for (const q of ['古文字是怎么破译的', 'how were hieroglyphs deciphered']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === SCRIPTS, `"${q}" opens the page ${SCRIPTS} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

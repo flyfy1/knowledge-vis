@@ -34,6 +34,7 @@ How Plague Spreads: Rats, Fleas and Lungs
 Real-time bidding: an auction while the page loads
 Regular sound change: Grimm’s law
 Schelling's segregation model: mild preferences, strong patterns
+Counting signs: letters, syllables or words
 Total fertility rate and the replacement level of 2.1
 The veil of ignorance · average rule vs maximin
 Five counting rules
@@ -58,6 +59,7 @@ Loans create deposits
 How Many People Died in the Black Death
 The planning fallacy: planning for the best case again
 Versioning: basic, standard and pro
+The Rosetta Stone: names as the first key
 Receptive bilingualism: understands but does not speak
 Forgiving mistakes: generous tit for tat
 Compound Growth of a Religion
@@ -84,6 +86,7 @@ Indirect reciprocity: how reputation supports cooperation
 The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr)
 Inter-rater reliability: how far two managers agree
 Labour Scarcity and Real Wages
+Hieroglyphs: signs for sounds, words and kinds of word
 Nash bargaining solution: how to split the extra
 Phono-semantic compounds: a meaning class and a worn sound hint
 Population momentum: the people already born set the next decades
@@ -105,6 +108,7 @@ How Buddhism Took Root in China
 Character frequency and coverage: a few thousand characters cover a book
 Common law vs civil law
 The long tail of overruns: the middle project is on budget, the average is not
+The grid method: how Linear B was read
 The demographic transition and why fertility falls
 The eight-legged essay
 Elite overproduction
@@ -159,6 +163,7 @@ The Black Death and Serfdom: Two Paths
 Plea bargains and settlements: how most cases end
 States and Conversion
 Steam Engine Efficiency: From Newcomen to Cornwall
+Unicity distance: how much text is enough
 Monkeys typing obey Zipf too: what counts as an explanation
 What ad tracking is worth, and who pays
 The illusion in 'adoption is getting faster'
@@ -190,6 +195,7 @@ The Smoot-Hawley tariff
 The frontier of research on state collapse (2026)
 Strategic voting and the Gibbard–Satterthwaite theorem
 Auto-renewal and hard-to-cancel subscriptions
+Undeciphered scripts: Linear A, Indus, rongorongo
 Open: many users, few visible results
 Open Questions on the Origins of Agriculture
 The true annual rate: IRR and flat-fee instalments
@@ -198,6 +204,7 @@ Cities after working from home (2026)
 Frontier: large-scale experiments on real social networks
 The frontier of cooperation research (2026)
 Wrongful conviction rates and what is not known
+Frontier: AI and decipherment (December 2026)
 What ended the Great Depression: open debates (2026)
 The frontier of language change (2026)
 Loan amortisation and extra payments
@@ -232,7 +239,9 @@ Forward price and cost of carry
 Game theory
 GDP Three Ways & Value Added
 House price = land + construction: location and the bid-rent curve
+Leverage ratio: how gains and losses are multiplied
 The lifetime budget and the saving rate
+The limit order book: price first, then time
 Maturity transformation, liquidity and solvency
 The mean–variance efficient frontier
 Mechanism Design & Auctions · How Bids Change Outcomes
@@ -268,6 +277,7 @@ Straddles, iron condors and butterflies: betting on movement vs range
 The market for lemons and adverse selection
 Leverage and the equity cushion
 The limits to arbitrage
+The price of a margin call
 The margin: is one more step worth it?
 Minimum efficient scale and natural monopoly
 Monopsony and the minimum wage
@@ -280,6 +290,7 @@ Own-currency vs foreign-currency debt
 Right-skewed stock returns and the handful of winners
 Scarcity pricing with near-vertical demand
 Sharpe ratio and the capital market line
+Price impact and the square-root rule
 Tariff welfare and the optimal tariff
 The P/E ratio and reverse DCF
 Volatility clustering and GARCH(1,1)
@@ -288,6 +299,7 @@ The Diamond–Dybvig run game: two equilibria
 One-step binomial: replication and risk-neutral probability
 Is bitcoin money? The unit-of-account test
 Calendar and diagonal spreads: betting on time and term structure
+The call auction: one price, the most shares
 Shiller's cyclically adjusted P/E (CAPE)
 The cash conversion cycle and self-funded growth
 Oligopoly: Cournot, Bertrand and the HHI
@@ -298,6 +310,7 @@ The gamma–theta trade-off: time decay is the rent on gamma
 Inflation expectations: anchored and de-anchored
 Death spirals, mandates and underwriting
 Survivorship bias, mean reversion, and telling skill from luck
+Touching the line once: the chance of a margin call
 The marginal abatement cost curve and the equimarginal principle
 Marginal and average tax rates, and notches
 Why cycles oscillate: multiplier–accelerator
@@ -315,6 +328,7 @@ The user cost of housing and the price-to-rent ratio
 From a strip of options to 30-day variance (how the VIX is computed)
 Wright's Law: Each Doubling of Output Cuts Cost
 Yield curve, spot and forward rates
+Adverse selection and the bid–ask spread
 Common holdings and fire-sale contagion
 Trade and comparative advantage
 The CRR binomial tree and American options
@@ -325,6 +339,7 @@ Demographics and Growth: After the Working-Age Peak
 DuPont analysis: the three parts of ROE
 The equity risk premium
 ETF creation–redemption and the arbitrage band
+A cascade of forced liquidations
 Free entry, sunk costs and contestable markets
 Annualised Rates, Base Effects, Seasonal Adjustment & Revisions
 Convexity, immunisation and the barbell
@@ -352,6 +367,7 @@ Deposit insurance, the lender of last resort and capital rules
 CAPM and beta
 Pricing climate tail risk
 Contagion: how one failure topples others
+The daily reset of leveraged funds
 Deflation and debt deflation: Japan and China
 Export controls and chokepoints
 Foreign-currency debt and balance-sheet effects
@@ -364,6 +380,7 @@ Longevity risk and annuities
 The missing money and capacity payments
 Network effects and critical mass
 Option margin and buying power: defined risk vs naked shorts
+Order routing: dark pools and payment for order flow
 Purchasing Power Parity, Mean vs Median & Gini Coefficient
 Premium is not profit: equity = cash + stock − option liability
 Price controls and shortages
@@ -406,6 +423,8 @@ Moral hazard, co-payment and principal–agent
 Option strategies: the frontier (December 2026)
 Position Greeks: reading a strategy as net delta, gamma, theta and vega
 The renminbi fixing and the managed float
+The stock settlement cycle: what T+1 means
+Synthetic leverage: leverage without a loan
 The Taylor rule and the neutral rate r*
 Volatility research: the frontier (December 2026)
 Business Cycles, Potential Output & the Sahm Rule
@@ -419,7 +438,9 @@ The Greeks and delta hedging
 The housing frontier (December 2026)
 Decomposing the 2021–2026 inflations
 Leading indicators and the forecasting record
+Disputes about leverage (2026)
 Markets can fail
+Market structure: what is disputed (2026)
 The New Keynesian model and the Phillips curve
 Option Greeks: the frontier (December 2026)
 Portfolio research frontier (2026)

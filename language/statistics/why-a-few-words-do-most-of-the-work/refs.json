@@ -113,6 +113,11 @@
    "anchor": "compress"
   },
   {
+   "from": "ch4.limit",
+   "to": "how-lost-scripts-are-read",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch5.q2",
    "to": "how-small-choices-become-big-patterns",
    "anchor": "ch4"
@@ -214,6 +219,15 @@
     {
      "from": null,
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-lost-scripts-are-read",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch4"
     }
    ]
   },

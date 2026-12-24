@@ -78,6 +78,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch4.limit",
+   "to": "how-leverage-cuts-both-ways",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch5.p2",
    "to": "bayes-updating",
    "anchor": null
@@ -101,6 +106,11 @@
    "from": "ch7.p4",
    "to": "what-a-stock-is-worth",
    "anchor": "ch9"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "how-a-trade-gets-done",
+   "anchor": "ch10"
   },
   {
    "from": "ch9.p3",
@@ -164,6 +174,19 @@
    ]
   },
   {
+   "from": "how-a-trade-gets-done",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch4"
+    },
+    {
+     "from": "ch10",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
    "from": "what-a-stock-is-worth",
    "links": [
     {
@@ -178,6 +201,15 @@
     {
      "from": "ch1",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-leverage-cuts-both-ways",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch4"
     }
    ]
   },

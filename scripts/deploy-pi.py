@@ -149,7 +149,9 @@ def main():
                  # Every file a page loads from its own folder carries ?v=<content key> (specs/site-template.md
                  # 「缓存键」). Without one, the edge pairs an old script with a new table: molecules-atoms threw
                  # a script error in Chinese on 2026-12-24 for four hours.
-                 ('tests/cache-keys.cjs',)]:
+                 ('tests/cache-keys.cjs',),
+                 # A block with an emergency number is listed in page.json "urgent", so no button floats over it.
+                 ('tests/urgent-signs.cjs',)]:
         run('node', *args)
     # Home page data (specs/home.md): a warning, never a stop. A registration that did not re-run build-home.cjs still
     # publishes; the home page then shows the fallback picture for the new page and slightly older map numbers.

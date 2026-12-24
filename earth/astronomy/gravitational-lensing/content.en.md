@@ -29,7 +29,7 @@ A **gravitational lens** is a massive object, such as a star, a galaxy or a clus
 
 How much does light grazing the Sun’s edge bend? {#s0h .sub tag=h3 i18n=text}
 
-<b>This step answers: how does mass bend light and by how much?</b> General relativity gives the deflection α = 4GM/(c²b), where b is the closest distance of the ray from the mass. For the Sun (M = 1 M☉) at the limb (b = R☉) α ≈ 1.75 arcseconds, twice what you get from Newtonian gravity alone. The angle is proportional to mass and inversely proportional to distance. The drawing exaggerates the angle so it is visible; the readout gives the true angle in arcseconds. {#s0e .explain}
+<b>This step answers: how does mass bend light and by how much?</b> General relativity gives the deflection α = 4GM/(c²b), where b is the closest distance of the ray from the mass. For the Sun (M = 1 M☉) at the limb (b = R☉) α ≈ 1.75 arcseconds, twice what you get from Newtonian gravity alone. The angle is proportional to mass and inversely proportional to distance. The drawing exaggerates the angle so it is visible; the readout gives the true angle in arcseconds. For why it is exactly twice the Newtonian value, see [[how-gravity-bends-time#ch8|General Relativity Explained, chapter 8]]. {#s0e .explain}
 
 ::: html step0-2
 s0cv: A light ray passing a mass and being deflected (angle exaggerated)
@@ -269,7 +269,7 @@ No light is created. The lens redirects toward us rays that would have missed us
 
 How does lensing reveal dark matter? {#q5 .sub tag=h3 i18n=text}
 
-Example 2 gives the total mass inside the ring. For galaxies and especially clusters, that is more than the stars and gas can account for. Weak lensing shows how the extra mass is spread out. {#a5 .explain}
+Example 2 gives the total mass inside the ring. For galaxies and especially clusters, that is more than the stars and gas can account for. Weak lensing shows how the extra mass is spread out. For how dark matter is weighed this way, see [[what-dark-matter-is#ch4|What Is Dark Matter?, chapter 4]]. {#a5 .explain}
 
 How long does a microlensing event last? {#q6 .sub tag=h3 i18n=text}
 

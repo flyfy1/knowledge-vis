@@ -425,7 +425,7 @@ Equally important is a distinction that is often blurred: **price discovery is d
 
 That does not mean high passive share has zero side effects. Index reconstitution effects (chapter 1) grow larger when more money trades on the same effective date, and co-movement among index members can tick up slightly—questions we revisit in chapter 10.
 
-Index funds do free-ride on active price discovery, yet as long as mispricing pays for research, someone will always stay at the wheel—and daily trading flow matters far more for prices than passive holdings sitting still. {.take}
+Index funds do free-ride on active price discovery, yet as long as mispricing pays for research, someone will always stay at the wheel—and daily trading flow matters far more for prices than passive holdings sitting still. For how such trades move the price, see [[how-a-trade-gets-done#ch4|How the Stock Market Works, chapter 4]]. {.take}
 
 ## Does active pay more in less-efficient markets? {#ch9}
 

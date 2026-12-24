@@ -1,0 +1,42 @@
+{
+  "slug": "how-a-trade-gets-done",
+  "kind": "essay",
+  "category": "investment",
+  "subtopic": "basics",
+  "stage": "university",
+  "status": "live",
+  "path": "investment/basics/how-a-trade-gets-done/",
+  "tags": [
+    { "zh": "订单簿", "en": "Order Book" },
+    { "zh": "买卖价差", "en": "Bid\u2013Ask Spread" },
+    { "zh": "做市商", "en": "Market Makers" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-24",
+  "category": "investment",
+  "subtopic": "basics",
+  "stage": "university",
+  "path": "investment/basics/how-a-trade-gets-done/",
+  "tags": [
+    { "zh": "订单簿", "en": "Order Book" },
+    { "zh": "买卖价差", "en": "Bid–Ask Spread" },
+    { "zh": "做市商", "en": "Market Makers" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "由 Claude 于 2026-12-24 写成。交易规则、收费和历史数字对照交易所规则、监管机构文件和论文写作；部分论文只读了摘要，逐条见 BRIEF.md。",
+    "en": "Written by Claude on 2026-12-24. Trading rules, fees and historical figures were written against exchange rule books, regulators’ documents and papers; some papers were read only as abstracts, itemised in BRIEF.md."
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "dynamicKeys": {
+    "u": ["sh", "bp", "day", "none"],
+    "ch3.say": ["start", "fill", "void", "rest", "part", "flow", "idle", "hit"],
+    "ch4.say": ["ok", "fast", "over"],
+    "ch5.say": ["zero", "all", "some", "no", "last", "nil"],
+    "ch6.say": ["low", "even", "high", "shut"],
+    "ch10.say": ["min", "ok", "zero"]
+  }
+}

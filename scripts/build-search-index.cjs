@@ -141,6 +141,16 @@ for (const g of groups) {
   }
 }
 
+// Phrases that open a page itself but are not a visible tag: search/page-phrases.json, {page path: [phrase, …]}.
+// They exist in the search data only. Never put them into page HTML, meta tags or structured data; tests/concept-search.cjs
+// checks that, and that every phrase would open something else without the entry.
+const asks = JSON.parse(fs.readFileSync(path.join(root, 'search', 'page-phrases.json'), 'utf8'));
+for (const [p, list] of Object.entries(asks)) {
+  const pg = pageByPath.get(p);
+  if (!pg || pg.status !== 'live') { console.error(`ERROR: search/page-phrases.json: ${p} is not a live page`); process.exit(1); }
+  if (!Array.isArray(list) || !list.length || list.some(x => typeof x !== 'string' || !x.trim())) { console.error(`ERROR: search/page-phrases.json: ${p} needs a list of phrases`); process.exit(1); }
+}
+
 const chunkRefs = [];
 for (const [name, js] of chunkFiles) {
   const hash = crypto.createHash('sha1').update(js).digest('hex').slice(0, 10);
@@ -156,6 +166,7 @@ const manifestJS = [
   `  "regions": [${groups.map(g => emit([g.id, g.label.zh, g.label.en])).join(', ')}],`,
   `  "fields": ["id","region","href","titleZh","titleEn","aliasesZh","aliasesEn","summaryZh","summaryEn"],`,
   `  "chunks": ${emit(chunkRefs)},`,
+  `  "asks": ${emit(asks)},`,
   `  "concepts": [],`,
   `  "add": function (rows) { for (var i = 0; i < rows.length; i++) this.concepts.push(rows[i]); }`,
   `};`,

@@ -416,7 +416,7 @@ Then why correct for it at all?
 
 So the fair way to put it is this. The drift is real and has to be dealt with, but it does not make your position slide 11 km a day. The opposite slogan, that GPS could not work at all without relativity, goes too far as well. Ground stations measure the satellite clocks all the time and put corrections into the navigation message, and the field reserved there for a clock's rate has room for about {=ch7.room} times this drift. Even if nobody had heard of relativity, a steady gain could be treated as ordinary clock drift and corrected. But the accumulated error would outgrow its own field in the message after about {=ch7.fill} days, so the clocks would have to be reset again and again, and it is much easier to tune them before launch. What relativity gives engineers is the reason for the drift, its exact size, and the part that rises and falls with the orbit, which no fixed setting can remove.
 
-The model uses the 24-satellite reference layout from the GPS standard, seen from one fixed, made-up spot. The result for "just one" depends on which satellite it is and where it stands in the sky, so go by the order of magnitude. {.take}
+The model uses the 24-satellite reference layout from the GPS standard, seen from one fixed, made-up spot. The result for "just one" depends on which satellite it is and where it stands in the sky, so go by the order of magnitude. For why a clock runs faster high up, see [[how-gravity-bends-time#ch3|General Relativity Explained, chapter 3]]. {.take}
 
 ## How does your phone find you indoors and in tunnels? {#ch8}
 

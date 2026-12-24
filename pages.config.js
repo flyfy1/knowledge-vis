@@ -429,6 +429,11 @@ window.KNOWLEDGE_ESSAYS = [
   "how-film-editing-works",
   "what-killed-the-dinosaurs",
   "what-is-eulers-number",
+  "how-gravity-bends-time",
+  "how-leverage-cuts-both-ways",
+  "how-a-trade-gets-done",
+  "what-dark-matter-is",
+  "how-lost-scripts-are-read",
   "scarcity-moves"
 ];
 
@@ -548,7 +553,7 @@ window.KNOWLEDGE_PAGES = [
     slug: "what-is-a-black-hole",
     title: { zh: "黑洞到底是什么", en: "What Is a Black Hole, Really?" },
     desc: { zh: "把一团质量压进 2GM/c² 以内会怎样？九个可以拖动的模型：逃逸速度追上光速、黑洞不会“吸”（除非你进到 3 r_s 以内）、相对论轨道、潮汐撕裂、时间变慢、比视界大的影子，以及恒星轨道和引力波这些证据。", en: "What happens when a mass is squeezed inside 2GM/c²? Nine models you can push: escape speed reaching light speed, why black holes don't suck (until you are within 3 r_s), relativistic orbits, tidal stretching, slowed clocks, a shadow bigger than the horizon, and the evidence from stellar orbits and gravitational waves." },
-    tags: [{ zh: "黑洞", en: "Black Holes" }, { zh: "广义相对论", en: "General Relativity" }, { zh: "引力", en: "Gravity" }, { zh: "长文", en: "Long-form Essay" }],
+    tags: [{ zh: "黑洞", en: "Black Holes" }, { zh: "引力", en: "Gravity" }, { zh: "长文", en: "Long-form Essay" }],
     category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/what-is-a-black-hole/", created: "2026-11-11"
   },
   {
@@ -2752,6 +2757,13 @@ window.KNOWLEDGE_PAGES = [
     category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/what-causes-tides/", created: "2026-12-23"
   },
   {
+    slug: "what-dark-matter-is",
+    title: { zh: "暗物质是什么，和暗能量有什么区别", en: "What Is Dark Matter? Dark Matter vs Dark Energy" },
+    desc: { zh: "看不见也摸不着，凭什么说暗物质在那里？六个能动手的模型，从称星系、称星系团讲到地下探测器和修正引力，分清哪些是定论、哪些在争、哪些没人知道，也讲清暗能量为什么是另一回事。", en: "What is dark matter made of, and how do we know it is there if nobody can see it? Six models you can run, what the searches rule out, and why dark energy differs." },
+    tags: [{ zh: "暗物质", en: "Dark Matter" }, { zh: "暗能量", en: "Dark Energy" }, { zh: "天文", en: "Astronomy" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/what-dark-matter-is/", created: "2026-12-24"
+  },
+  {
     slug: "how-ocean-currents-work",
     title: { zh: "洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别", en: "What Causes Ocean Currents? And How El Niño and La Niña Differ" },
     desc: { zh: "风拖着海面走，地球自转让水偏到一旁，冷而咸的水沉进深海。从黑潮、温盐环流讲到厄尔尼诺和拉尼娜的区别，配六个能动手的模型。", en: "What causes ocean currents? Wind, the Earth’s spin, and cold salty water that sinks. Then how El Niño and La Niña differ, with six models you can try." },
@@ -3088,6 +3100,13 @@ window.KNOWLEDGE_PAGES = [
     category: "history", subtopic: "technology", stage: "senior", status: "live", path: "history/technology/why-inventions-spread-slowly/", created: "2026-12-24"
   },
   {
+    slug: "how-a-trade-gets-done",
+    title: { zh: "股票是怎么成交的：订单簿和买卖价差", en: "How the Stock Market Works: Order Books and the Bid–Ask Spread" },
+    desc: { zh: "按下“买入”以后，是谁把股票卖给了你，价格又是谁定的？从两个人和一个价格讲起，动手玩订单簿、集合竞价和做市商，再看订单送去哪里、T+1 交收、2010 年闪崩和一笔小额买卖的真实成本。只讲机制，不是投资建议。", en: "Who sells you the stock when you press Buy, and who sets the price? Order books, spreads, auctions, market makers, T+1 settlement and the flash crash." },
+    tags: [{ zh: "订单簿", en: "Order Book" }, { zh: "买卖价差", en: "Bid–Ask Spread" }, { zh: "做市商", en: "Market Makers" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "investment", subtopic: "basics", stage: "university", status: "live", path: "investment/basics/how-a-trade-gets-done/", created: "2026-12-24"
+  },
+  {
     slug: "how-to-read-financial-statements",
     title: { zh: "三张财务报表是怎么连在一起的", en: "How to Read Financial Statements" },
     desc: { zh: "利润表、资产负债表、现金流量表分别怎么看，三张表怎样连在一起，为什么一家赚钱的公司账上会没钱。用一家虚构小公司的十笔交易讲清楚。", en: "How to read an income statement, balance sheet and cash flow statement, how the three connect, and why a profitable company can run out of cash." },
@@ -3158,6 +3177,13 @@ window.KNOWLEDGE_PAGES = [
     category: "investment", subtopic: "planning", stage: "university", status: "live", path: "investment/planning/how-long-will-the-money-last/", created: "2026-12-02"
   },
   {
+    slug: "how-leverage-cuts-both-ways",
+    title: { zh: "杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF", en: "Leverage and Margin Calls Explained: How Traders Get Wiped Out" },
+    desc: { zh: "杠杆就是用借来的钱放大自己那份钱的盈亏。从一套贷款买的房子讲起，推出保证金追缴价，说明为什么跌一下就可能出局、被迫卖出为什么会连锁、杠杆 ETF 为什么越放越偏，以及 1929 到 2021 年的五次爆仓。只讲机制，不是投资建议。", en: "What leverage is, how to work out the price of a margin call, why forced selling spreads, why leveraged ETFs drift, and five blow-ups from 1929 to 2021." },
+    tags: [{ zh: "金融杠杆", en: "Leverage" }, { zh: "保证金", en: "Margin" }, { zh: "杠杆 ETF", en: "Leveraged ETFs" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "investment", subtopic: "portfolio", stage: "university", status: "live", path: "investment/portfolio/how-leverage-cuts-both-ways/", created: "2026-12-24"
+  },
+  {
     slug: "how-much-risk-is-worth-taking",
     title: { zh: "多少风险值得冒", en: "How Much Risk Is Worth Taking" },
     desc: { zh: "分散能消掉一部分风险，剩下的那部分才有人付钱。这篇从 N 只资产的风险地板讲起，推出有效前沿、无风险资产加进来之后的资本市场线和夏普比率，再说明为什么测出来的夏普比率和“最优组合”都很不可靠；然后离开一期模型：波动拖累、杠杆 ETF 为什么长期会缩水、再平衡多出来的那一点回报，以及凯利公式告诉你下多大注、又为什么没人敢用满。九个可以动手的模型，只讲机制，不是投资建议。", en: "Diversification removes part of the risk; only what is left gets paid. Starting from the risk floor of N assets, this essay derives the efficient frontier, the capital market line and the Sharpe ratio once a risk-free asset is added, then shows why measured Sharpe ratios and “optimal” portfolios are so unreliable. It then leaves the one-period world: volatility drag, why leveraged ETFs shrink over time, the small extra return from rebalancing, and the Kelly criterion, which says how much to bet and why nobody bets the full amount. Nine hands-on models; mechanisms only, not investment advice." },
@@ -3205,6 +3231,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "汉字不是图画，也不是直接表达意思的“表意文字”：它一个字记一个音节、通常也是一个语素，大多数字是“形旁加声旁”的形声字。这篇从世界上的三类文字讲起：六书和它的毛病、声旁还有多准、部首管什么、甲骨文到楷书的隶变、1950–60 年代的简化、几千个字怎样覆盖一本书、一个字带多少比特、拼音输入法怎样猜字、Unicode 怎样给汉字编号，六个可以动手的模型，最后核对流行说法，再教你认一个没见过的字。", en: "Chinese characters are not pictures, and they are not an \"ideographic\" script that writes ideas directly: each character writes one syllable, usually one morpheme, and most characters pair a meaning component with a sound component. Starting from the three kinds of writing in the world, this essay covers the six categories and their flaws, how well the sound component still works, what radicals do, the change from oracle bones to standard script, the simplification of the 1950s and 60s, how a few thousand characters cover a book, how many bits a character carries, how pinyin input guesses characters and how Unicode numbers them, with six hands-on models, ending with a check of popular claims and a method for reading a character you have never seen." },
     tags: [{ zh: "汉字", en: "Chinese Characters" }, { zh: "文字系统", en: "Writing Systems" }, { zh: "语言统计", en: "Language Statistics" }, { zh: "长文", en: "Long-form Essay" }],
     category: "language", subtopic: "writing", stage: "senior", status: "live", path: "language/writing/how-chinese-characters-work/", created: "2026-12-10"
+  },
+  {
+    slug: "how-lost-scripts-are-read",
+    title: { zh: "古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字", en: "How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read" },
+    desc: { zh: "没有人会读的文字，第一个字是怎么认出来的？罗塞塔石碑上写了什么，线形文字 B、玛雅文字和甲骨文怎样被读懂，哪些还没有，AI 能帮多少忙。五个可以动手的模型。", en: "How hieroglyphs were deciphered, what the Rosetta Stone says, how Linear B, Maya and Chinese oracle bones were read, and what AI can do with the rest." },
+    tags: [{ zh: "古文字破译", en: "Decipherment" }, { zh: "圣书字", en: "Hieroglyphs" }, { zh: "甲骨文", en: "Oracle Bone Script" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "language", subtopic: "writing", stage: "senior", status: "live", path: "language/writing/how-lost-scripts-are-read/", created: "2026-12-24"
   },
   {
     slug: "is-the-golden-ratio-real",
@@ -3275,6 +3308,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "链式反应每一代都在翻倍，反应堆凭什么能稳稳停在“正好一倍”？这篇从原子核的衰变与半衰期讲起：一个中子换两三个、中子为什么要先慢下来、不到百分之一的缓发中子怎样留出操作余地、温度系数为什么决定稳不稳、停堆后的衰变热和乏燃料的时间尺度，八个可以动手的模型，最后是小型堆、第四代堆和建设成本的前沿。", en: "A chain reaction can double every generation, so how does a reactor sit at exactly one for decades? Starting from radioactive decay and half-life: two or three neutrons per neutron, why neutrons must be slowed down, how delayed neutrons (under one per cent) give all the room for control, why the sign of the temperature coefficient decides stability, decay heat after shutdown and the time scales of spent fuel; eight hands-on models, ending at the frontier of small modular reactors, Generation IV designs and construction cost." },
     tags: [{ zh: "核裂变", en: "Nuclear Fission" }, { zh: "核反应堆", en: "Nuclear Reactors" }, { zh: "放射性衰变", en: "Radioactive Decay" }, { zh: "核电", en: "Nuclear Power" }, { zh: "长文", en: "Long-form Essay" }],
     category: "physics", subtopic: "modern", stage: "university", status: "live", path: "physics/modern/how-a-reactor-stays-critical/", created: "2026-12-02"
+  },
+  {
+    slug: "how-gravity-bends-time",
+    title: { zh: "广义相对论：质量怎么让时间变慢、让空间弯曲", en: "General Relativity Explained: How Mass Bends Space and Time" },
+    desc: { zh: "广义相对论的通俗解释：高处的钟为什么走得快、快多少，为什么这一点点时间差就足以让苹果落地，时空弯曲是什么意思，爱因斯坦方程说了什么，以及水星、1919 年日食和原子钟怎样检验它。", en: "General relativity explained simply. How much faster clocks run higher up, why slow time makes an apple fall, what curved spacetime means, and how it was tested." },
+    tags: [{ zh: "广义相对论", en: "General Relativity" }, { zh: "引力", en: "Gravity" }, { zh: "时间膨胀", en: "Time Dilation" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "physics", subtopic: "modern", stage: "senior", status: "live", path: "physics/modern/how-gravity-bends-time/", created: "2026-12-24"
   },
   {
     slug: "why-fusion-is-hard",

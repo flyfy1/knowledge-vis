@@ -174,13 +174,14 @@
   // content word is, so a description-only or mid-word match is not enough.
   function single(r, query, strict) {
     const s = literal(r, query, strict);
-    if (s) return s;
+    // A description-only hit (20) must not hide a title or alias that matches the content words (2026-12-24).
+    if (s > 20) return s;
     const q = unquestion(query);
     const s2 = q ? Math.max(0, literal(r, q, strict) - 5) : 0;
-    if (s2) return s2;
+    if (s2 > s) return s2;
     // Scaffolding dropped: the same 5 below the plain words as a question.
     const q3 = unscaffold(query);
-    return q3 && q3 !== q ? Math.max(0, literal(r, q3, true) - 5) : 0;
+    return Math.max(s, q3 && q3 !== q ? literal(r, q3, true) - 5 : 0);
   }
   function match(r, query) {
     const s = single(r, query);

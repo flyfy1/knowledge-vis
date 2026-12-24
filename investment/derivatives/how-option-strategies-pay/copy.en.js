@@ -321,6 +321,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Investment",
   "site.crumb.sub": "Derivatives",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../portfolio/how-leverage-cuts-both-ways/\">Leverage and Margin Calls Explained: How Traders Get Wiped Out</a>: <a href=\"../../portfolio/how-leverage-cuts-both-ways/#ch8\">its chapter 8</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../a-fair-price-for-a-bet/\">How Can a Bet on the Future Have a Fair Price?</a>",
   "site.rel.2": "<a href=\"../what-the-wheel-earns/\">Renting Out a Stock: What the Wheel Really Earns</a>",

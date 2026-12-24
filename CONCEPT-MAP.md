@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1990 个概念 · 3458 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2025 个概念 · 3511 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2816,6 +2816,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 似动与闪烁融合 / Apparent motion and flicker fusion | ../arts/film/how-film-editing-works/#ch1 | how-film-editing-works |
 | 三种视锥，三个数：三色视觉与色盲 / Three cones, three numbers: trichromacy and colour blindness | ../arts/colour/what-colour-is/#ch1 | what-colour-is |
 | 多普勒效应 / The Doppler effect | ../physics/waves/doppler-effect/#step2 | doppler-effect#step2 |
+| 等效原理 / The equivalence principle | ../physics/modern/how-gravity-bends-time/#ch2 | how-gravity-bends-time |
 | 曝光三要素：光圈、快门、ISO 按档互换 / The exposure triangle: trading aperture, shutter and ISO in stops | ../arts/visual/how-a-camera-makes-a-picture/#ch7 | how-a-camera-makes-a-picture |
 | 泛音与音色 / Harmonics and timbre | ../arts/music/why-notes-sound-good-together/#ch1 | why-notes-sound-good-together |
 | 叠加与干涉 / Superposition & interference | ../physics/waves/interference/#step1 | interference#step1 |
@@ -2834,6 +2835,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 伯努利原理及其适用条件 / Bernoulli's principle and its conditions | ../physics/mechanics/how-fluids-flow/#ch3 | how-fluids-flow |
 | 色度图与颜色空间：品红为什么不在彩虹里 / The chromaticity diagram and colour spaces: why magenta is not in the rainbow | ../arts/colour/what-colour-is/#ch2 | what-colour-is |
 | 连贯剪辑与切的种类 / Continuity editing and types of cuts | ../arts/film/how-film-editing-works/#ch3 | how-film-editing-works |
+| 下落是自己的钟走得最多的路 / Free fall as the path of most own time | ../physics/modern/how-gravity-bends-time/#ch5 | how-gravity-bends-time |
 | 瑞利散射的 1/λ⁴ 定律 / Rayleigh's 1/λ⁴ law | ../physics/optics/why-the-sky-is-blue/#ch2 | why-the-sky-is-blue |
 | 简单整数比与重合的泛音 / Simple ratios share harmonics | ../arts/music/why-notes-sound-good-together/#ch2 | why-notes-sound-good-together |
 | 切分音与想动的感觉 / Syncopation and groove | ../arts/music/why-rhythm-moves-us/#ch4 | why-rhythm-moves-us |
@@ -2846,9 +2848,11 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 复节奏 / Polyrhythm | ../arts/music/why-rhythm-moves-us/#ch5 | why-rhythm-moves-us |
 | 快门速度与运动模糊 / Shutter speed and motion blur | ../arts/visual/how-a-camera-makes-a-picture/#ch4 | how-a-camera-makes-a-picture |
 | 天空光的光谱峰在紫外 / The skylight spectrum peaks in the ultraviolet | ../physics/optics/why-the-sky-is-blue/#ch3 | why-the-sky-is-blue |
+| 时空弯曲 / Curved spacetime | ../physics/modern/how-gravity-bends-time/#ch6 | how-gravity-bends-time |
 | 设备色域：sRGB、P3、Rec. 2020 和 RGB 到 XYZ 的矩阵 / Device gamuts: sRGB, P3, Rec. 2020 and the RGB-to-XYZ matrix | ../arts/colour/what-colour-is/#ch4 | what-colour-is |
 | 不协和曲线 / The dissonance curve | ../arts/music/why-notes-sound-good-together/#ch4 | why-notes-sound-good-together |
 | 剪辑盲与变化盲 / Edit blindness and change blindness | ../arts/film/how-film-editing-works/#ch7 | how-film-editing-works |
+| 爱因斯坦场方程 / Einstein’s field equation | ../physics/modern/how-gravity-bends-time/#ch7 | how-gravity-bends-time |
 | ISO 是放大，不是更敏感 / ISO is gain, not sensitivity | ../arts/visual/how-a-camera-makes-a-picture/#ch6 | how-a-camera-makes-a-picture |
 | 长卷与平行画法：不用一个视点 / Handscrolls and parallel projection: no single viewpoint | ../arts/visual/how-perspective-works/#ch5 | how-perspective-works |
 | 雷诺数：层流还是湍流 / Reynolds number: laminar or turbulent | ../physics/mechanics/how-fluids-flow/#ch6 | how-fluids-flow |
@@ -2857,6 +2861,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 拜耳滤镜、去马赛克与白平衡 / Bayer filter, demosaicing and white balance | ../arts/visual/how-a-camera-makes-a-picture/#ch8 | how-a-camera-makes-a-picture |
 | 焦距不改变透视，距离才改变：滑动变焦 / Distance, not focal length, sets perspective: the dolly zoom | ../arts/visual/how-perspective-works/#ch6 | how-perspective-works |
 | 伽马与感知亮度：为什么一半亮的灰只反射 18% / Gamma and perceived lightness: why mid-grey reflects only 18 percent | ../arts/colour/what-colour-is/#ch5 | what-colour-is |
+| 光线偏折的两半 / The two halves of light bending | ../physics/modern/how-gravity-bends-time/#ch8 | how-gravity-bends-time |
 | 蒙太奇与库里肖夫效应 / Montage and the Kuleshov effect | ../arts/film/how-film-editing-works/#ch8 | how-film-editing-works |
 | 跟拍子：预测与误差修正 / Tapping in time: prediction and error correction | ../arts/music/why-rhythm-moves-us/#ch7 | why-rhythm-moves-us |
 | 落日为什么是红的：大气质量 / Why sunsets are red: air mass | ../physics/optics/why-the-sky-is-blue/#ch5 | why-the-sky-is-blue |
@@ -2866,11 +2871,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 边界层与阻力 / Boundary layer and drag | ../physics/mechanics/how-fluids-flow/#ch9 | how-fluids-flow |
 | 色温与色彩恒常：同一条裙子为什么有两种颜色 / Colour temperature and colour constancy: why one dress has two colours | ../arts/colour/what-colour-is/#ch6 | what-colour-is |
 | 计算摄影：连拍叠加与算出来的虚化 / Computational photography: merged bursts and synthetic blur | ../arts/visual/how-a-camera-makes-a-picture/#ch9 | how-a-camera-makes-a-picture |
+| 水星多转的 43 角秒 / Mercury’s extra 43 arcseconds | ../physics/modern/how-gravity-bends-time/#ch9 | how-gravity-bends-time |
 | 各地怎么数拍子 / How traditions count beats | ../arts/music/why-rhythm-moves-us/#ch10 | why-rhythm-moves-us |
 | 五度相生律与毕达哥拉斯音差 / Pythagorean tuning and the comma | ../arts/music/why-notes-sound-good-together/#ch6 | why-notes-sound-good-together |
 | 大小恒常、透视错觉与歪像 / Size constancy, perspective illusions and anamorphosis | ../arts/visual/how-perspective-works/#ch9 | how-perspective-works |
 | 头顶最蓝、地平线发白 / Deepest blue overhead, white at the horizon | ../physics/optics/why-the-sky-is-blue/#ch6 | why-the-sky-is-blue |
 | 剪辑的前沿 / Open questions about film editing | ../arts/film/how-film-editing-works/#ch10 | how-film-editing-works |
+| 广义相对论的边界（2026） / The limits of general relativity (2026) | ../physics/modern/how-gravity-bends-time/#ch11 | how-gravity-bends-time |
 | 米氏散射：云为什么是白的 / Mie scattering: why clouds are white | ../physics/optics/why-the-sky-is-blue/#ch7 | why-the-sky-is-blue |
 | 照片还是不是记录：规则与前沿（2026） / When is a photo still a record: rules and the frontier (2026) | ../arts/visual/how-a-camera-makes-a-picture/#ch10 | how-a-camera-makes-a-picture |
 | 从图片倒推三维：前沿（2026） / From pictures back to three dimensions: the frontier (2026) | ../arts/visual/how-perspective-works/#ch10 | how-perspective-works |
@@ -3462,6 +3469,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 碳循环 / The carbon cycle | ../earth/climate/carbon-cycle/#step2 | carbon-cycle#step2 |
 | 气候能量账本 / Climate energy budget | ../earth/climate/climate-energy/#step2 | climate-energy#step2 |
 | 气候反馈 · 放大或削弱初始升温 / Climate feedbacks · amplifying or damping the first warming | ../earth/climate/climate-feedback/#step2 | climate-feedback#step2 |
+| 暗物质可能是什么 / What dark matter could be made of | ../earth/astronomy/what-dark-matter-is/#ch8 | what-dark-matter-is |
 | 埃克曼输送：风推水，水往旁边走 / Ekman transport: wind pushes, water goes sideways | ../earth/climate/how-ocean-currents-work/#ch1 | how-ocean-currents-work |
 | 流体静力平衡：恒星为什么稳 / Hydrostatic equilibrium: why stars are stable | ../earth/astronomy/how-stars-live-and-die/#ch2 | how-stars-live-and-die |
 | 闰年：为什么四年多一天 / Leap years | ../earth/astronomy/how-calendars-keep-time/#ch1 | how-calendars-keep-time |
@@ -3474,6 +3482,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 引潮力：两处引力的差 / Tide-raising force: a difference in gravity | ../earth/astronomy/what-causes-tides/#ch1 | what-causes-tides |
 | 黑洞的大小与“密度” / Black hole size and 'density' | ../earth/astronomy/what-is-a-black-hole/#ch2 | what-is-a-black-hole |
 | 冷却快慢与晶体大小 / Cooling rate and crystal size | ../earth/geo/how-rocks-form/#ch3 | how-rocks-form |
+| 星系的旋转曲线 / Galaxy rotation curves | ../earth/astronomy/what-dark-matter-is/#ch2 | what-dark-matter-is |
 | 温室效应：一层只挡红外的大气 / Greenhouse effect: one infrared-absorbing layer | ../earth/climate/why-the-planet-warms/#ch2 | why-the-planet-warms |
 | 阳历、阴历和阴阳合历 / Solar, lunar and lunisolar calendars | ../earth/astronomy/how-calendars-keep-time/#ch2 | how-calendars-keep-time |
 | 磁层与磁镜：为什么不会直接灌进来 / The magnetosphere and the magnetic mirror | ../earth/astronomy/what-causes-the-northern-lights/#ch4 | what-causes-the-northern-lights |
@@ -3483,6 +3492,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 雪线：哪里能结冰 / The snow line: where ice can form | ../earth/astronomy/how-the-solar-system-formed/#ch3 | how-the-solar-system-formed |
 | 为什么一天涨两次潮 / Why there are two high tides a day | ../earth/astronomy/what-causes-tides/#ch2 | what-causes-tides |
 | 黑洞不会“吸” / Black holes don't suck | ../earth/astronomy/what-is-a-black-hole/#ch3 | what-is-a-black-hole |
+| 星系团缺的质量与子弹星系团 / Missing mass in clusters and the Bullet Cluster | ../earth/astronomy/what-dark-matter-is/#ch5 | what-dark-matter-is |
 | 排放高度：越高越冷，从高处散热 / Emission height: cooler air higher up radiates to space | ../earth/climate/why-the-planet-warms/#ch3 | why-the-planet-warms |
 | 格里高利历改革 / The Gregorian calendar reform | ../earth/astronomy/how-calendars-keep-time/#ch4 | how-calendars-keep-time |
 | 赫罗图与星团定年 / The Hertzsprung–Russell diagram and cluster ages | ../earth/astronomy/how-stars-live-and-die/#ch4 | how-stars-live-and-die |
@@ -3494,6 +3504,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 温盐环流：冷而咸的水沉进深海 / Thermohaline circulation: cold, salty water sinks | ../earth/climate/how-ocean-currents-work/#ch4 | how-ocean-currents-work |
 | 无潮点和旋转的潮波 / Amphidromic points and rotating tides | ../earth/astronomy/what-causes-tides/#ch5 | what-causes-tides |
 | 极光圈与 Kp 指数 / The auroral oval and the Kp index | ../earth/astronomy/what-causes-the-northern-lights/#ch6 | what-causes-the-northern-lights |
+| 宇宙微波背景的声波峰 / The peaks in the cosmic microwave background | ../earth/astronomy/what-dark-matter-is/#ch6 | what-dark-matter-is |
 | “已经饱和”与对数强迫 / "Already saturated" and logarithmic forcing | ../earth/climate/why-the-planet-warms/#ch4 | why-the-planet-warms |
 | 上升流与渔场 / Upwelling and fishing grounds | ../earth/climate/how-ocean-currents-work/#ch6 | how-ocean-currents-work |
 | 最内稳定圆轨道与光子球 / Innermost stable orbit and the photon sphere | ../earth/astronomy/what-is-a-black-hole/#ch4 | what-is-a-black-hole |
@@ -3508,11 +3519,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 核心塌缩超新星与中子星 / Core-collapse supernovae and neutron stars | ../earth/astronomy/how-stars-live-and-die/#ch8 | how-stars-live-and-die |
 | 厄尔尼诺和拉尼娜 / El Niño and La Niña | ../earth/climate/how-ocean-currents-work/#ch8 | how-ocean-currents-work |
 | 大碰撞：月球的来历 / The giant impact: how the Moon formed | ../earth/astronomy/how-the-solar-system-formed/#ch7 | how-the-solar-system-formed |
+| 修正引力 MOND / Modified gravity (MOND) | ../earth/astronomy/what-dark-matter-is/#ch10 | what-dark-matter-is |
 | 铀铅法测年 / Uranium–lead dating | ../earth/geo/how-rocks-form/#ch8 | how-rocks-form |
 | 潮汐力与面条化 / Tides and spaghettification | ../earth/astronomy/what-is-a-black-hole/#ch5 | what-is-a-black-hole |
 | 海湾共振与涌潮 / Tidal resonance in bays, and tidal bores | ../earth/astronomy/what-causes-tides/#ch7 | what-causes-tides |
 | 二十四节气 / The 24 solar terms | ../earth/astronomy/how-calendars-keep-time/#ch8 | how-calendars-keep-time |
 | 农历的闰月 / The Chinese leap month | ../earth/astronomy/how-calendars-keep-time/#ch9 | how-calendars-keep-time |
+| 暗能量，和暗物质的区别 / Dark energy, and how it differs from dark matter | ../earth/astronomy/what-dark-matter-is/#ch11 | what-dark-matter-is |
 | 地质年代表 / The geological time scale | ../earth/geo/how-rocks-form/#ch9 | how-rocks-form |
 | 太阳风暴的风险：电网、卫星、导航 / Solar storm risk: grids, satellites and GPS | ../earth/astronomy/what-causes-the-northern-lights/#ch8 | what-causes-the-northern-lights |
 | 引力时间膨胀与引力红移 / Gravitational time dilation and redshift | ../earth/astronomy/what-is-a-black-hole/#ch6 | what-is-a-black-hole |
@@ -3525,6 +3538,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 别的行星的极光与没弄懂的事（2026） / Auroras elsewhere and open questions (2026) | ../earth/astronomy/what-causes-the-northern-lights/#ch10 | what-causes-the-northern-lights |
 | 黑洞的影子 / The black hole shadow | ../earth/astronomy/what-is-a-black-hole/#ch7 | what-is-a-black-hole |
 | 历法里还没定下来的事（2026） / What is still unsettled in calendars (2026) | ../earth/astronomy/how-calendars-keep-time/#ch10 | how-calendars-keep-time |
+| 暗物质搜寻到了哪一步（2026） / The search for dark matter (2026) | ../earth/astronomy/what-dark-matter-is/#ch9 | what-dark-matter-is |
 | 测年前沿（2026） / The frontier of dating rocks (2026) | ../earth/geo/how-rocks-form/#ch10 | how-rocks-form |
 | 洋流与厄尔尼诺研究的前沿（2026） / The frontier of ocean circulation and El Niño (2026) | ../earth/climate/how-ocean-currents-work/#ch10 | how-ocean-currents-work |
 | 海洋的拖延与时间常数 / Ocean lag and the time constant | ../earth/climate/why-the-planet-warms/#ch7 | why-the-planet-warms |
@@ -4199,6 +4213,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 实时竞价：网页加载时的拍卖 / Real-time bidding: an auction while the page loads | ../economics/markets/how-online-ads-pay-a-page/#ch1 | how-online-ads-pay-a-page |
 | 音变是成规律的：格林定律 / Regular sound change: Grimm’s law | ../language/change/how-languages-change/#ch2 | how-languages-change |
 | 谢林隔离模型：温和偏好推出强烈格局 / Schelling's segregation model: mild preferences, strong patterns | ../society/networks/how-small-choices-become-big-patterns/#ch1 | how-small-choices-become-big-patterns |
+| 数符号：字母、音节还是一字一词 / Counting signs: letters, syllables or words | ../language/writing/how-lost-scripts-are-read/#ch2 | how-lost-scripts-are-read |
 | 总和生育率与更替水平 2.1 / Total fertility rate and the replacement level of 2.1 | ../society/population/why-fewer-babies/#ch2 | why-fewer-babies |
 | 无知之幕 · 平均原则与最大最小原则 / The veil of ignorance · average rule vs maximin | ../psychology/ethics/veil-of-ignorance/#step0 | veil-of-ignorance#step0 |
 | 五种计票规则 / Five counting rules | ../society/civics/same-votes-different-winner/#ch1 | same-votes-different-winner |
@@ -4223,6 +4238,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 黑死病死了多少人 / How Many People Died in the Black Death | ../history/economy/what-the-black-death-changed/#ch4 | what-the-black-death-changed |
 | 规划谬误：知道以前拖，还是照顺利的样子估 / The planning fallacy: planning for the best case again | ../society/work/why-projects-run-late/#ch4 | why-projects-run-late |
 | 分档卖：基础版、标准版、专业版 / Versioning: basic, standard and pro | ../economics/markets/how-prices-are-chosen/#ch3 | how-prices-are-chosen |
+| 罗塞塔石碑：名字是第一把钥匙 / The Rosetta Stone: names as the first key | ../language/writing/how-lost-scripts-are-read/#ch3 | how-lost-scripts-are-read |
 | 听得懂却不肯说：接受型双语 / Receptive bilingualism: understands but does not speak | ../language/change/how-a-home-language-gets-lost/#ch2 | how-a-home-language-gets-lost |
 | 有失误时要宽容：宽容版以牙还牙 / Forgiving mistakes: generous tit for tat | ../society/cooperation/why-strangers-cooperate/#ch4 | why-strangers-cooperate |
 | 信徒人数的复利增长 / Compound Growth of a Religion | ../society/religion/how-religions-spread/#ch3 | how-religions-spread |
@@ -4249,6 +4265,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 工业启蒙：知识和手艺之间的桥（Mokyr） / The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr) | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch5 | why-the-industrial-revolution-started-in-britain |
 | 评分者间信度：两个主管有多一致 / Inter-rater reliability: how far two managers agree | ../society/work/why-performance-ratings-go-wrong/#ch3 | why-performance-ratings-go-wrong |
 | 人少了，工资为什么涨 / Labour Scarcity and Real Wages | ../history/economy/what-the-black-death-changed/#ch6 | what-the-black-death-changed |
+| 象形文字：记音、记词、提示类别 / Hieroglyphs: signs for sounds, words and kinds of word | ../language/writing/how-lost-scripts-are-read/#ch4 | how-lost-scripts-are-read |
 | 纳什讨价还价解：多出来的怎么分 / Nash bargaining solution: how to split the extra | ../society/work/how-negotiation-works/#ch3 | how-negotiation-works |
 | 形声字：形旁给类别，声旁给一个被磨模糊的读音 / Phono-semantic compounds: a meaning class and a worn sound hint | ../language/writing/how-chinese-characters-work/#ch3 | how-chinese-characters-work |
 | 人口惯性：已经出生的人决定未来几十年 / Population momentum: the people already born set the next decades | ../society/population/why-fewer-babies/#ch4 | why-fewer-babies |
@@ -4270,6 +4287,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 字频与覆盖率：几千个字覆盖一本书 / Character frequency and coverage: a few thousand characters cover a book | ../language/writing/how-chinese-characters-work/#ch7 | how-chinese-characters-work |
 | 大陆法系和英美法系的区别 / Common law vs civil law | ../society/law/how-courts-decide/#ch6 | how-courts-decide |
 | 超支的长尾：中间的项目不超，平均却超 80% / The long tail of overruns: the middle project is on budget, the average is not | ../society/work/why-projects-run-late/#ch6 | why-projects-run-late |
+| 格子法：线形文字 B 的破译 / The grid method: how Linear B was read | ../language/writing/how-lost-scripts-are-read/#ch5 | how-lost-scripts-are-read |
 | 人口转变与生育率为什么下降 / The demographic transition and why fertility falls | ../society/population/why-fewer-babies/#ch5 | why-fewer-babies |
 | 八股文 / The eight-legged essay | ../history/states/how-the-keju-selected-officials/#ch7 | how-the-keju-selected-officials |
 | 精英过剩 / Elite overproduction | ../history/states/why-dynasties-cycle/#ch4 | why-dynasties-cycle |
@@ -4324,6 +4342,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 认罪认罚与和解：多数案子怎样结束 / Plea bargains and settlements: how most cases end | ../society/law/how-courts-decide/#ch9 | how-courts-decide |
 | 国家与改信 / States and Conversion | ../society/religion/how-religions-spread/#ch7 | how-religions-spread |
 | 蒸汽机的效率：从纽科门到康沃尔 / Steam Engine Efficiency: From Newcomen to Cornwall | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch7 | why-the-industrial-revolution-started-in-britain |
+| 唯一解距离：要多少文字才够 / Unicity distance: how much text is enough | ../language/writing/how-lost-scripts-are-read/#ch6 | how-lost-scripts-are-read |
 | 猴子打字也有齐夫律：什么解释才算解释 / Monkeys typing obey Zipf too: what counts as an explanation | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch5 | why-a-few-words-do-most-of-the-work |
 | 跟踪值多少钱，谁付代价 / What ad tracking is worth, and who pays | ../economics/markets/how-online-ads-pay-a-page/#ch9 | how-online-ads-pay-a-page |
 | “普及越来越快”里的错觉 / The illusion in 'adoption is getting faster' | ../history/technology/why-inventions-spread-slowly/#ch10 | why-inventions-spread-slowly |
@@ -4355,6 +4374,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 国家兴亡研究的前沿（2026） / The frontier of research on state collapse (2026) | ../history/states/why-dynasties-cycle/#ch10 | why-dynasties-cycle |
 | 策略投票与吉巴德–萨特斯韦特定理 / Strategic voting and the Gibbard–Satterthwaite theorem | ../society/civics/same-votes-different-winner/#ch5 | same-votes-different-winner |
 | 自动续费与难取消 / Auto-renewal and hard-to-cancel subscriptions | ../economics/markets/how-prices-are-chosen/#ch9 | how-prices-are-chosen |
+| 还没破译的文字：线形文字 A、印度河、朗格朗格 / Undeciphered scripts: Linear A, Indus, rongorongo | ../language/writing/how-lost-scripts-are-read/#ch9 | how-lost-scripts-are-read |
 | 未解：用的人多了，为什么还看不见效果 / Open: many users, few visible results | ../history/technology/why-inventions-spread-slowly/#ch11 | why-inventions-spread-slowly |
 | 农业起源的前沿 / Open Questions on the Origins of Agriculture | ../history/economy/why-farming-began/#ch11 | why-farming-began |
 | 真实年利率：内部收益率与分期手续费 / The true annual rate: IRR and flat-fee instalments | ../economics/money/where-a-mortgage-payment-goes/#ch7 | where-a-mortgage-payment-goes |
@@ -4363,6 +4383,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 前沿：真实社交网络上的大规模实验 / Frontier: large-scale experiments on real social networks | ../society/networks/how-small-choices-become-big-patterns/#ch7 | how-small-choices-become-big-patterns |
 | 合作研究的前沿（2026） / The frontier of cooperation research (2026) | ../society/cooperation/why-strangers-cooperate/#ch10 | why-strangers-cooperate |
 | 错判率和法院研究的前沿 / Wrongful conviction rates and what is not known | ../society/law/how-courts-decide/#ch11 | how-courts-decide |
+| 前沿：AI 与古文字破译（2026 年 12 月） / Frontier: AI and decipherment (December 2026) | ../language/writing/how-lost-scripts-are-read/#ch10 | how-lost-scripts-are-read |
 | 大萧条怎么结束：还在争的问题（2026） / What ended the Great Depression: open debates (2026) | ../history/economy/what-caused-the-great-depression/#ch10 | what-caused-the-great-depression |
 | 语言变化的前沿（2026） / The frontier of language change (2026) | ../language/change/how-languages-change/#ch10 | how-languages-change |
 | 等额本息与提前还款 / Loan amortisation and extra payments | ../economics/money/where-money-comes-from/#ch7 | where-money-comes-from |
@@ -4397,7 +4418,9 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 博弈论 / Game theory | ../math/applied/game-theory/#step0 | game-theory#step0 |
 | GDP 三面等价与增加值 / GDP Three Ways & Value Added | ../economics/macro/how-an-economy-is-measured/#ch1 | how-an-economy-is-measured |
 | 房价是地价加造价：区位与竞租曲线 / House price = land + construction: location and the bid-rent curve | ../economics/markets/why-housing-costs-so-much/#ch1 | why-housing-costs-so-much |
+| 杠杆倍数：盈亏怎样被放大 / Leverage ratio: how gains and losses are multiplied | ../investment/portfolio/how-leverage-cuts-both-ways/#ch1 | how-leverage-cuts-both-ways |
 | 一生的预算与储蓄率 / The lifetime budget and the saving rate | ../investment/planning/how-long-will-the-money-last/#ch1 | how-long-will-the-money-last |
+| 限价订单簿：价格优先、时间优先 / The limit order book: price first, then time | ../investment/basics/how-a-trade-gets-done/#ch2 | how-a-trade-gets-done |
 | 期限转换、流动性与偿付能力 / Maturity transformation, liquidity and solvency | ../economics/money/why-banks-run/#ch1 | why-banks-run |
 | 均值–方差与有效前沿 / The mean–variance efficient frontier | ../investment/portfolio/how-much-risk-is-worth-taking/#ch2 | how-much-risk-is-worth-taking |
 | 机制设计与拍卖 · 报价如何改变结果 / Mechanism Design & Auctions · How Bids Change Outcomes | ../math/applied/mechanism-design/#s1 | mechanism-design |
@@ -4433,6 +4456,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 柠檬市场与逆向选择 / The market for lemons and adverse selection | ../economics/markets/when-buyers-cant-see-quality/#ch3 | when-buyers-cant-see-quality |
 | 杠杆与股本垫子 / Leverage and the equity cushion | ../economics/money/why-banks-run/#ch2 | why-banks-run |
 | 套利的极限 / The limits to arbitrage | ../investment/basics/why-markets-go-mad/#ch3 | why-markets-go-mad |
+| 追缴保证金与强平价 / The price of a margin call | ../investment/portfolio/how-leverage-cuts-both-ways/#ch3 | how-leverage-cuts-both-ways |
 | 边际：再多一点值不值 / The margin: is one more step worth it? | ../demos/scarcity-moves/#c2 | scarcity-moves |
 | 最小有效规模与自然垄断 / Minimum efficient scale and natural monopoly | ../economics/markets/why-a-few-firms-win/#ch2 | why-a-few-firms-win |
 | 买方垄断与最低工资 / Monopsony and the minimum wage | ../economics/labour/where-wages-come-from/#ch2 | where-wages-come-from |
@@ -4445,6 +4469,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 股票回报右偏与少数大赢家 / Right-skewed stock returns and the handful of winners | ../investment/basics/index-or-active/#ch4 | index-or-active |
 | 稀缺电价：需求几乎不动时的价格 / Scarcity pricing with near-vertical demand | ../economics/markets/how-electricity-is-priced/#ch4 | how-electricity-is-priced |
 | 夏普比率与资本市场线 / Sharpe ratio and the capital market line | ../investment/portfolio/how-much-risk-is-worth-taking/#ch3 | how-much-risk-is-worth-taking |
+| 价格冲击的平方根规律 / Price impact and the square-root rule | ../investment/basics/how-a-trade-gets-done/#ch4 | how-a-trade-gets-done |
 | 关税福利账本与最优关税 / Tariff welfare and the optimal tariff | ../economics/trade/who-pays-a-tariff/#ch3 | who-pays-a-tariff |
 | 市盈率与反向 DCF / The P/E ratio and reverse DCF | ../investment/basics/what-a-stock-is-worth/#ch4 | what-a-stock-is-worth |
 | 波动聚集与 GARCH(1,1) / Volatility clustering and GARCH(1,1) | ../investment/derivatives/what-volatility-is/#ch3 | what-volatility-is |
@@ -4453,6 +4478,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 一步二叉树：复制与风险中性概率 / One-step binomial: replication and risk-neutral probability | ../investment/derivatives/a-fair-price-for-a-bet/#ch3 | a-fair-price-for-a-bet |
 | 比特币是货币吗：记账单位的检验 / Is bitcoin money? The unit-of-account test | ../economics/money/what-makes-a-stablecoin-stable/#ch3 | what-makes-a-stablecoin-stable |
 | 日历价差与对角价差：赌时间与期限结构 / Calendar and diagonal spreads: betting on time and term structure | ../investment/derivatives/how-option-strategies-pay/#ch5 | how-option-strategies-pay |
+| 集合竞价：一个价格成交最多 / The call auction: one price, the most shares | ../investment/basics/how-a-trade-gets-done/#ch5 | how-a-trade-gets-done |
 | 席勒市盈率（CAPE） / Shiller's cyclically adjusted P/E (CAPE) | ../investment/basics/what-a-stock-is-worth/#ch5 | what-a-stock-is-worth |
 | 现金转换周期与自给增速 / The cash conversion cycle and self-funded growth | ../investment/basics/how-to-read-financial-statements/#ch6 | how-to-read-financial-statements |
 | 寡头竞争：古诺、伯特兰与 HHI / Oligopoly: Cournot, Bertrand and the HHI | ../economics/markets/why-a-few-firms-win/#ch3 | why-a-few-firms-win |
@@ -4463,6 +4489,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 通胀预期：锚住与松动 / Inflation expectations: anchored and de-anchored | ../economics/macro/what-makes-prices-rise/#ch4 | what-makes-prices-rise |
 | 死亡螺旋、强制参保与核保 / Death spirals, mandates and underwriting | ../economics/markets/when-buyers-cant-see-quality/#ch4 | when-buyers-cant-see-quality |
 | 幸存者偏差与区分运气和本事 / Survivorship bias, mean reversion, and telling skill from luck | ../investment/basics/index-or-active/#ch5 | index-or-active |
+| 碰一次就出局：触线概率 / Touching the line once: the chance of a margin call | ../investment/portfolio/how-leverage-cuts-both-ways/#ch4 | how-leverage-cuts-both-ways |
 | 边际减排成本曲线与等边际原则 / The marginal abatement cost curve and the equimarginal principle | ../economics/public-finance/what-carbon-should-cost/#ch3 | what-carbon-should-cost |
 | 边际税率、平均税率与断崖 / Marginal and average tax rates, and notches | ../economics/public-finance/where-taxes-fall/#ch5 | where-taxes-fall |
 | 乘数–加速数：周期为什么会自己摆 / Why cycles oscillate: multiplier–accelerator | ../economics/macro/why-recessions-happen/#ch3 | why-recessions-happen |
@@ -4480,6 +4507,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 从一排期权到 30 天的方差（VIX 算法） / From a strip of options to 30-day variance (how the VIX is computed) | ../investment/derivatives/what-volatility-is/#ch4 | what-volatility-is |
 | 赖特定律：累计产量翻倍，成本降一截 / Wright's Law: Each Doubling of Output Cuts Cost | ../economics/growth/why-some-countries-got-rich/#ch7 | why-some-countries-got-rich |
 | 收益率曲线、即期利率与远期利率 / Yield curve, spot and forward rates | ../economics/money/why-one-rate-moves-everything/#ch3 | why-one-rate-moves-everything |
+| 逆向选择与买卖价差 / Adverse selection and the bid–ask spread | ../investment/basics/how-a-trade-gets-done/#ch6 | how-a-trade-gets-done |
 | 共同持仓与甩卖传染 / Common holdings and fire-sale contagion | ../economics/money/how-a-crisis-spreads/#ch5 | how-a-crisis-spreads |
 | 交换与比较优势 / Trade and comparative advantage | ../demos/scarcity-moves/#c3 | scarcity-moves |
 | CRR 二叉树与美式期权 / The CRR binomial tree and American options | ../investment/derivatives/a-fair-price-for-a-bet/#ch4 | a-fair-price-for-a-bet |
@@ -4490,6 +4518,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 杜邦分解：净资产收益率的三块 / DuPont analysis: the three parts of ROE | ../investment/basics/how-to-read-financial-statements/#ch7 | how-to-read-financial-statements |
 | 股权风险溢价 / The equity risk premium | ../investment/basics/what-a-stock-is-worth/#ch6 | what-a-stock-is-worth |
 | ETF 申购赎回机制与套利带 / ETF creation–redemption and the arbitrage band | ../investment/basics/index-or-active/#ch7 | index-or-active |
+| 强制平仓的连锁 / A cascade of forced liquidations | ../investment/portfolio/how-leverage-cuts-both-ways/#ch5 | how-leverage-cuts-both-ways |
 | 自由进入、沉没成本与可竞争市场 / Free entry, sunk costs and contestable markets | ../economics/markets/why-a-few-firms-win/#ch4 | why-a-few-firms-win |
 | 折年率、基数效应、季节调整与数据修订 / Annualised Rates, Base Effects, Seasonal Adjustment & Revisions | ../economics/macro/how-an-economy-is-measured/#ch4 | how-an-economy-is-measured |
 | 凸性、免疫与哑铃型组合 / Convexity, immunisation and the barbell | ../investment/rates/what-the-yield-curve-says/#ch7 | what-the-yield-curve-says |
@@ -4517,6 +4546,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | CAPM 与 β / CAPM and beta | ../investment/basics/what-a-stock-is-worth/#ch7 | what-a-stock-is-worth |
 | 气候的尾部风险怎么计价 / Pricing climate tail risk | ../economics/public-finance/what-carbon-should-cost/#ch5 | what-carbon-should-cost |
 | 传染：一家倒下怎么带倒别家 / Contagion: how one failure topples others | ../economics/money/how-a-crisis-spreads/#ch7 | how-a-crisis-spreads |
+| 杠杆基金的每日重置 / The daily reset of leveraged funds | ../investment/portfolio/how-leverage-cuts-both-ways/#ch6 | how-leverage-cuts-both-ways |
 | 通缩与债务通缩：日本与中国 / Deflation and debt deflation: Japan and China | ../economics/macro/what-makes-prices-rise/#ch7 | what-makes-prices-rise |
 | 出口管制与卡脖子点 / Export controls and chokepoints | ../economics/trade/who-pays-a-tariff/#ch7 | who-pays-a-tariff |
 | 外币债与资产负债表效应 / Foreign-currency debt and balance-sheet effects | ../economics/money/what-sets-an-exchange-rate/#ch9 | what-sets-an-exchange-rate |
@@ -4529,6 +4559,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 缺失的钱与容量电价 / The missing money and capacity payments | ../economics/markets/how-electricity-is-priced/#ch8 | how-electricity-is-priced |
 | 网络效应与临界规模 / Network effects and critical mass | ../economics/markets/why-a-few-firms-win/#ch5 | why-a-few-firms-win |
 | 期权保证金与资金效率：定义风险与裸卖 / Option margin and buying power: defined risk vs naked shorts | ../investment/derivatives/how-option-strategies-pay/#ch7 | how-option-strategies-pay |
+| 订单送去哪里：暗池与订单流付款 / Order routing: dark pools and payment for order flow | ../investment/basics/how-a-trade-gets-done/#ch7 | how-a-trade-gets-done |
 | 购买力平价 PPP、均值与中位数及基尼系数 / Purchasing Power Parity, Mean vs Median & Gini Coefficient | ../economics/macro/how-an-economy-is-measured/#ch5 | how-an-economy-is-measured |
 | 权利金不等于利润：净值 = 现金 + 股票 − 期权负债 / Premium is not profit: equity = cash + stock − option liability | ../investment/derivatives/what-the-wheel-earns/#ch5 | what-the-wheel-earns |
 | 限价、短缺与排队 / Price controls and shortages | ../economics/public-finance/where-taxes-fall/#ch8 | where-taxes-fall |
@@ -4571,6 +4602,8 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 期权策略的前沿（2026 年 12 月） / Option strategies: the frontier (December 2026) | ../investment/derivatives/how-option-strategies-pay/#ch10 | how-option-strategies-pay |
 | 组合的希腊字母：把策略读成净 Delta、Gamma、Theta、Vega / Position Greeks: reading a strategy as net delta, gamma, theta and vega | ../investment/derivatives/what-the-greeks-measure/#ch8 | what-the-greeks-measure |
 | 人民币中间价与有管理的浮动 / The renminbi fixing and the managed float | ../economics/money/what-sets-an-exchange-rate/#ch10 | what-sets-an-exchange-rate |
+| 股票交收周期：T+1 的两种意思 / The stock settlement cycle: what T+1 means | ../investment/basics/how-a-trade-gets-done/#ch8 | how-a-trade-gets-done |
+| 合成杠杆：没有借款的杠杆 / Synthetic leverage: leverage without a loan | ../investment/portfolio/how-leverage-cuts-both-ways/#ch8 | how-leverage-cuts-both-ways |
 | 泰勒规则与自然利率 r* / The Taylor rule and the neutral rate r* | ../economics/money/why-one-rate-moves-everything/#ch6 | why-one-rate-moves-everything |
 | 波动率研究的前沿（2026 年 12 月） / Volatility research: the frontier (December 2026) | ../investment/derivatives/what-volatility-is/#ch10 | what-volatility-is |
 | 经济周期、潜在产出与萨姆规则 / Business Cycles, Potential Output & the Sahm Rule | ../economics/macro/how-an-economy-is-measured/#ch7 | how-an-economy-is-measured |
@@ -4584,7 +4617,9 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 住房前沿（2026 年 12 月） / The housing frontier (December 2026) | ../economics/markets/why-housing-costs-so-much/#ch7 | why-housing-costs-so-much |
 | 2021–2026 年通胀的分解证据 / Decomposing the 2021–2026 inflations | ../economics/macro/what-makes-prices-rise/#ch10 | what-makes-prices-rise |
 | 领先指标与衰退预测的记录 / Leading indicators and the forecasting record | ../economics/macro/why-recessions-happen/#ch8 | why-recessions-happen |
+| 杠杆研究的争论（2026） / Disputes about leverage (2026) | ../investment/portfolio/how-leverage-cuts-both-ways/#ch10 | how-leverage-cuts-both-ways |
 | 市场会失灵 / Markets can fail | ../demos/scarcity-moves/#c6 | scarcity-moves |
+| 交易制度的争论（2026） / Market structure: what is disputed (2026) | ../investment/basics/how-a-trade-gets-done/#ch11 | how-a-trade-gets-done |
 | 新凯恩斯模型与菲利普斯曲线 / The New Keynesian model and the Phillips curve | ../economics/money/why-one-rate-moves-everything/#ch7 | why-one-rate-moves-everything |
 | 期权希腊字母的前沿（2026 年 12 月） / Option Greeks: the frontier (December 2026) | ../investment/derivatives/what-the-greeks-measure/#ch10 | what-the-greeks-measure |
 | 组合研究的前沿（2026） / Portfolio research frontier (2026) | ../investment/portfolio/how-much-risk-is-worth-taking/#ch10 | how-much-risk-is-worth-taking |
@@ -4757,7 +4792,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-417 个页面拥有 1987 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+422 个页面拥有 2022 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -8026,6 +8061,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 分潮与潮汐表 / Tidal constituents and tide tables | `earth/astronomy/what-causes-tides/#ch8` |
 | 潮汐研究的前沿（2026） / The frontier of tide research (2026) | `earth/astronomy/what-causes-tides/#ch10` |
 
+### 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy
+
+`earth/astronomy/what-dark-matter-is/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 暗物质可能是什么 / What dark matter could be made of | `earth/astronomy/what-dark-matter-is/#ch8` |
+| 星系的旋转曲线 / Galaxy rotation curves | `earth/astronomy/what-dark-matter-is/#ch2` |
+| 星系团缺的质量与子弹星系团 / Missing mass in clusters and the Bullet Cluster | `earth/astronomy/what-dark-matter-is/#ch5` |
+| 宇宙微波背景的声波峰 / The peaks in the cosmic microwave background | `earth/astronomy/what-dark-matter-is/#ch6` |
+| 修正引力 MOND / Modified gravity (MOND) | `earth/astronomy/what-dark-matter-is/#ch10` |
+| 暗能量，和暗物质的区别 / Dark energy, and how it differs from dark matter | `earth/astronomy/what-dark-matter-is/#ch11` |
+| 暗物质搜寻到了哪一步（2026） / The search for dark matter (2026) | `earth/astronomy/what-dark-matter-is/#ch9` |
+
 ### 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ
 
 `earth/climate/how-ocean-currents-work/` · essay
@@ -8704,6 +8753,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | “普及越来越快”里的错觉 / The illusion in 'adoption is getting faster' | `history/technology/why-inventions-spread-slowly/#ch10` |
 | 未解：用的人多了，为什么还看不见效果 / Open: many users, few visible results | `history/technology/why-inventions-spread-slowly/#ch11` |
 
+### 股票是怎么成交的：订单簿和买卖价差 / How the Stock Market Works: Order Books and the Bid–Ask Spread
+
+`investment/basics/how-a-trade-gets-done/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 限价订单簿：价格优先、时间优先 / The limit order book: price first, then time | `investment/basics/how-a-trade-gets-done/#ch2` |
+| 价格冲击的平方根规律 / Price impact and the square-root rule | `investment/basics/how-a-trade-gets-done/#ch4` |
+| 集合竞价：一个价格成交最多 / The call auction: one price, the most shares | `investment/basics/how-a-trade-gets-done/#ch5` |
+| 逆向选择与买卖价差 / Adverse selection and the bid–ask spread | `investment/basics/how-a-trade-gets-done/#ch6` |
+| 订单送去哪里：暗池与订单流付款 / Order routing: dark pools and payment for order flow | `investment/basics/how-a-trade-gets-done/#ch7` |
+| 股票交收周期：T+1 的两种意思 / The stock settlement cycle: what T+1 means | `investment/basics/how-a-trade-gets-done/#ch8` |
+| 交易制度的争论（2026） / Market structure: what is disputed (2026) | `investment/basics/how-a-trade-gets-done/#ch11` |
+
 ### 三张财务报表是怎么连在一起的 / How to Read Financial Statements
 
 `investment/basics/how-to-read-financial-statements/` · essay
@@ -8854,6 +8917,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 定投与一次投入 / Regular investing against a lump sum | `investment/planning/how-long-will-the-money-last/#ch10` |
 | 退休收入研究前沿（2026） / Retirement income research (2026) | `investment/planning/how-long-will-the-money-last/#ch11` |
 
+### 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out
+
+`investment/portfolio/how-leverage-cuts-both-ways/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 杠杆倍数：盈亏怎样被放大 / Leverage ratio: how gains and losses are multiplied | `investment/portfolio/how-leverage-cuts-both-ways/#ch1` |
+| 追缴保证金与强平价 / The price of a margin call | `investment/portfolio/how-leverage-cuts-both-ways/#ch3` |
+| 碰一次就出局：触线概率 / Touching the line once: the chance of a margin call | `investment/portfolio/how-leverage-cuts-both-ways/#ch4` |
+| 强制平仓的连锁 / A cascade of forced liquidations | `investment/portfolio/how-leverage-cuts-both-ways/#ch5` |
+| 杠杆基金的每日重置 / The daily reset of leveraged funds | `investment/portfolio/how-leverage-cuts-both-ways/#ch6` |
+| 合成杠杆：没有借款的杠杆 / Synthetic leverage: leverage without a loan | `investment/portfolio/how-leverage-cuts-both-ways/#ch8` |
+| 杠杆研究的争论（2026） / Disputes about leverage (2026) | `investment/portfolio/how-leverage-cuts-both-ways/#ch10` |
+
 ### 多少风险值得冒 / How Much Risk Is Worth Taking
 
 `investment/portfolio/how-much-risk-is-worth-taking/` · essay
@@ -8950,6 +9027,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 字频与覆盖率：几千个字覆盖一本书 / Character frequency and coverage: a few thousand characters cover a book | `language/writing/how-chinese-characters-work/#ch7` |
 | 拼音输入法与 Unicode：猜字和统一编号 / Pinyin input and Unicode: guessing characters, numbering them once | `language/writing/how-chinese-characters-work/#ch9` |
 | 前沿：释读甲骨文、收齐罕用字、书写在变 / Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting | `language/writing/how-chinese-characters-work/#ch10` |
+
+### 古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字 / How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read
+
+`language/writing/how-lost-scripts-are-read/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 数符号：字母、音节还是一字一词 / Counting signs: letters, syllables or words | `language/writing/how-lost-scripts-are-read/#ch2` |
+| 罗塞塔石碑：名字是第一把钥匙 / The Rosetta Stone: names as the first key | `language/writing/how-lost-scripts-are-read/#ch3` |
+| 象形文字：记音、记词、提示类别 / Hieroglyphs: signs for sounds, words and kinds of word | `language/writing/how-lost-scripts-are-read/#ch4` |
+| 格子法：线形文字 B 的破译 / The grid method: how Linear B was read | `language/writing/how-lost-scripts-are-read/#ch5` |
+| 唯一解距离：要多少文字才够 / Unicity distance: how much text is enough | `language/writing/how-lost-scripts-are-read/#ch6` |
+| 还没破译的文字：线形文字 A、印度河、朗格朗格 / Undeciphered scripts: Linear A, Indus, rongorongo | `language/writing/how-lost-scripts-are-read/#ch9` |
+| 前沿：AI 与古文字破译（2026 年 12 月） / Frontier: AI and decipherment (December 2026) | `language/writing/how-lost-scripts-are-read/#ch10` |
 
 ### 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth
 
@@ -9096,6 +9187,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 衰变热：停堆之后还在发热 / Decay heat: still hot after shutdown | `physics/modern/how-a-reactor-stays-critical/#ch6` |
 | 乏燃料与核废料的时间尺度 / Spent fuel and the time scales of nuclear waste | `physics/modern/how-a-reactor-stays-critical/#ch7` |
 | 裂变前沿：小型堆、第四代堆与建设成本（2026） / The fission frontier: small modular reactors, Generation IV and construction cost (2026) | `physics/modern/how-a-reactor-stays-critical/#ch8` |
+
+### 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time
+
+`physics/modern/how-gravity-bends-time/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 等效原理 / The equivalence principle | `physics/modern/how-gravity-bends-time/#ch2` |
+| 下落是自己的钟走得最多的路 / Free fall as the path of most own time | `physics/modern/how-gravity-bends-time/#ch5` |
+| 时空弯曲 / Curved spacetime | `physics/modern/how-gravity-bends-time/#ch6` |
+| 爱因斯坦场方程 / Einstein’s field equation | `physics/modern/how-gravity-bends-time/#ch7` |
+| 光线偏折的两半 / The two halves of light bending | `physics/modern/how-gravity-bends-time/#ch8` |
+| 水星多转的 43 角秒 / Mercury’s extra 43 arcseconds | `physics/modern/how-gravity-bends-time/#ch9` |
+| 广义相对论的边界（2026） / The limits of general relativity (2026) | `physics/modern/how-gravity-bends-time/#ch11` |
 
 ### 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away”
 

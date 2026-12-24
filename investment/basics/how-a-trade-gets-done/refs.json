@@ -1,0 +1,169 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-a-trade-gets-done",
+ "refs": [
+  {
+   "from": "ch1.limit",
+   "to": "supply-demand",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch1.limit",
+   "to": "how-prices-are-chosen",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "what-volatility-is",
+   "anchor": null
+  },
+  {
+   "from": "ch5.p5",
+   "to": "auction-basics",
+   "anchor": null
+  },
+  {
+   "from": "ch6.p4",
+   "to": "when-buyers-cant-see-quality",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch6.p5",
+   "to": "bayes-updating",
+   "anchor": null
+  },
+  {
+   "from": "ch6.p5",
+   "to": "index-or-active",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "what-makes-a-stablecoin-stable",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "why-markets-go-mad",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch9.p6",
+   "to": "how-a-crisis-spreads",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch10.p4",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch10.p5",
+   "to": "why-markets-go-mad",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch10.p5",
+   "to": "how-leverage-cuts-both-ways",
+   "anchor": null
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "when-buyers-cant-see-quality",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "index-or-active",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-markets-go-mad",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "how-leverage-cuts-both-ways",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "auction-basics",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch5"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "supply-demand",
+  "how-prices-are-chosen",
+  "what-volatility-is",
+  "bayes-updating",
+  "how-online-ads-pay-a-page",
+  "a-fair-price-for-a-bet",
+  "what-makes-a-stablecoin-stable",
+  "how-a-crisis-spreads"
+ ],
+ "bindings": [
+  "ch1.spr",
+  "ch1.low",
+  "ch1.high",
+  "ch3.avg",
+  "ch3.over",
+  "ch3.newask",
+  "ch3.newspr",
+  "ch4.s1",
+  "ch4.s4",
+  "ch4.c1",
+  "ch4.c2",
+  "ch4.c5",
+  "ch4.r1",
+  "ch4.r5",
+  "ch5.p",
+  "ch5.v",
+  "ch5.d",
+  "ch5.s",
+  "ch5.left",
+  "ch5.tie",
+  "ch6.bid",
+  "ch6.ask",
+  "ch6.a",
+  "ch6.up",
+  "ch6.a2",
+  "ch6.b2",
+  "ch10.t",
+  "ch10.s",
+  "ch10.c",
+  "ch10.x",
+  "ch10.u",
+  "ch10.big",
+  "ch10.min",
+  "ch10.hk"
+ ]
+}

@@ -68,6 +68,11 @@
    "anchor": null
   },
   {
+   "from": "ch7.limit",
+   "to": "how-gravity-bends-time",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch8.s3",
    "to": "inside-a-phone",
    "anchor": "accel"
@@ -112,6 +117,19 @@
     {
      "from": "ch9",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-gravity-bends-time",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch7"
+    },
+    {
+     "from": "ch10",
+     "to": "ch7"
     }
    ]
   },
