@@ -32,5 +32,8 @@
   "order": 820,
   "layout": "lesson",
   "version": "20261223x",
-  "titleKey": "docTitle"
+  "titleKey": "docTitle",
+  "stepNumbers": {
+    "6": 7
+  }
 }

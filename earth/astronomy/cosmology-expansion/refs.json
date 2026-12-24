@@ -1,0 +1,109 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "cosmology-expansion",
+ "refs": [
+  {
+   "from": "s1e",
+   "to": "how-stars-live-and-die",
+   "anchor": "ch8"
+  },
+  {
+   "from": "s2e",
+   "to": "regression-correlation",
+   "anchor": "step1"
+  },
+  {
+   "from": "s3e",
+   "to": "doppler-effect",
+   "anchor": "step1"
+  },
+  {
+   "from": "s4e",
+   "to": "what-dark-matter-is",
+   "anchor": "ch11"
+  },
+  {
+   "from": "s9a6",
+   "to": "doppler-effect",
+   "anchor": "step1"
+  },
+  {
+   "from": "s6links",
+   "to": "doppler-effect",
+   "anchor": "step1"
+  },
+  {
+   "from": "s6links",
+   "to": "regression-correlation",
+   "anchor": "step1"
+  },
+  {
+   "from": "s6links",
+   "to": "gravitational-lensing",
+   "anchor": "step2"
+  },
+  {
+   "from": "s6links",
+   "to": "relativity",
+   "anchor": "step0"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "gravitational-lensing",
+   "links": [
+    {
+     "from": "step5",
+     "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "gravity-orbits",
+   "links": [
+    {
+     "from": "step5",
+     "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-stars-live-and-die",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "what-dark-matter-is",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-gravity-bends-time",
+   "links": [
+    {
+     "from": "ch11",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "is-time-travel-possible",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step1"
+    }
+   ]
+  }
+ ],
+ "related": [],
+ "bindings": []
+}

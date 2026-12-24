@@ -40,6 +40,23 @@
  ],
  "backlinks": [
   {
+   "from": "cosmology-expansion",
+   "links": [
+    {
+     "from": "step3",
+     "to": "step1"
+    },
+    {
+     "from": "step9",
+     "to": "step1"
+    },
+    {
+     "from": "step6",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "what-dark-matter-is",
    "links": [
     {

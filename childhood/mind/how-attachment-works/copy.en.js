@@ -421,7 +421,7 @@ window.ESSAY_COPY.en = {
   "site.bl.5": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>: <a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch6\">its chapter 6</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/natural-selection/\">Natural Selection · Why the Peppered Moth Flipped Colour</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>",
+  "site.rel.2": "<a href=\"../../../signal/control/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/pid-control/\">Feedback Control · See the Error, Then Act</a>",
   "site.rel.4": "<a href=\"../../../biology/body/body-in-balance/\">How the Body Keeps Things Steady</a>",
   "site.rel.5": "<a href=\"../../../variants/claude-code/regression-correlation/\">Regression & Correlation · The Best Line Through a Cloud</a>",

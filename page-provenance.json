@@ -50,7 +50,7 @@
         "zh": "共振、频率响应与稳态边界说明",
         "en": "Resonance, frequency response and steady-state boundaries"
       },
-      "originalAuthorship": "not asserted; prior contributions retained",
+      "originalAuthorship": "not asserted; prior contributions retained; one sentence that links to how-noise-cancelling-works added by a Claude Code registrar session on 2026-12-23 (commit 8de1e78a7); one sentence that links to how-buildings-survive-earthquakes added by a Claude Code registrar session on 2026-12-24 (commit 85bd1ec79)",
       "path": "signal/systems/frequency-response/index.html",
       "previousSourceRevision": "fb580dc3de868b48a73a6dc1d2333c8e6bea5103",
       "provenanceEvidence": "specs/reviews/frequency-response-search-rewrite-20261223.md",
@@ -70,6 +70,20 @@
       "path": "math/calculus/integral/index.html",
       "previousSourceRevision": "f60206b085b573f39957895900b60e7f92ba1a73",
       "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
+    },
+    "inverted-pendulum": {
+      "developer": "Claude Code",
+      "edition": "claude-code-inverted-pendulum-20261224",
+      "kind": "revised",
+      "sourceRevision": "50024305e760997964389d638b9d14d65ff3db8a",
+      "scope": {
+        "zh": "2026-12-24 由 claude-opus-5-6 并入已退役的 Claude Code 平行版（claude-opus-5-5，2026-11-09）：第 1 步的 τ = √(L/g)、翻倍时间与杆长平方根定律，第 4 步的特征方程、极点与阻尼比表，第 7 步电机极限的硬边界，以及新增的第 6 步「车也要回家」（位置回路、极点配置、非最小相位）；平行版的 model.js 改名 analysis.js 留在本页。原版七个实验与其余行文不在此列，作者未记录",
+        "en": "Merged on 2026-12-24 by claude-opus-5-6 from the retired Claude Code parallel edition (claude-opus-5-5, 2026-11-09): the time constant and doubling times in step 1, the characteristic equation with the pole and damping tables in step 4, the hard motor-limit bound in step 7, and the new step 6 on the cart running away (position loop, pole placement, non-minimum phase); the parallel edition’s model.js stayed as analysis.js. The original seven labs and the rest of the prose are not covered here, and their author is not recorded"
+      },
+      "originalAuthorship": "not asserted for the original lesson; prior contributions retained. The sections listed above were written from scratch by Claude Code (claude-opus-5-5) as a parallel edition and rewritten for this page by Claude Code (claude-opus-5-6), which recomputed every number with this page’s g = 9.8 and its own two engines; see that page’s BRIEF.md and specs/claude-code-editions.md",
+      "path": "signal/control/inverted-pendulum/index.html",
+      "model": "claude-opus-5-6 (2026-12-24 merge; the merged material by claude-opus-5-5)",
+      "thinking": "on, effort unavailable"
     },
     "laplace": {
       "developer": "Codex",
@@ -122,7 +136,7 @@
         "zh": "相似三角形、带符号放大率与图形联动",
         "en": "Similar triangles, signed magnification and linked diagrams"
       },
-      "originalAuthorship": "not asserted; prior contributions retained; one sentence that links to how-a-camera-makes-a-picture added by a Claude Code registrar session on 2026-12-24 (commit cf7d70e36)",
+      "originalAuthorship": "not asserted; prior contributions retained; one sentence that links to how-a-camera-makes-a-picture added by a Claude Code registrar session on 2026-12-24 (commit cf7d70e36); one sentence that links to how-perspective-works added by a Claude Code registrar session on 2026-12-23 (commit 356576589)",
       "path": "physics/optics/pinhole-camera/index.html",
       "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
       "provenanceEvidence": "specs/reviews/lesson-string-table-fixes-20261116.md"
@@ -221,7 +235,7 @@
         "zh": "从观察到结冰机制的教学顺序、研究背景与手机对比",
         "en": "Observation-first teaching sequence, research context and mobile comparison"
       },
-      "originalAuthorship": "Codex implementation in1d90150c retained; this source records the teaching revision",
+      "originalAuthorship": "Codex implementation in1d90150c retained; this source records the teaching revision; one sentence that links to why-oil-and-water-dont-mix added by a Claude Code registrar session on 2026-12-24 (commit 5e8a4b158)",
       "provenanceEvidence": "specs/reviews/frozen-bubble-search-rewrite-20261223.md",
       "path": "physics/thermal/frozen-bubble/index.html",
       "previousSourceRevision": "77ed641a6a07f1ea5bf41a0bad7f4fa2f551ceac"
@@ -249,7 +263,7 @@
         "zh": "特征方向、带符号伸缩与数值共线边界",
         "en": "Eigendirections, signed scaling and numerical collinearity boundaries"
       },
-      "originalAuthorship": "Original course retained; this source records the bounded direction revision, not exclusive creation; one sentence that links to what-tests-measure added by a Claude Code registrar session on 2026-12-24 (commit 26c0eb14f)",
+      "originalAuthorship": "Original course retained; this source records the bounded direction revision, not exclusive creation; one sentence that links to what-tests-measure added by a Claude Code registrar session on 2026-12-24 (commit 26c0eb14f); one sentence that links to why-bicycles-stay-upright added by a Claude Code registrar session on 2026-12-24 (commit 1254b7e5b)",
       "path": "math/linear-algebra/eigenvectors/index.html",
       "previousSourceRevision": "3f6becac6445c60577ae5133c7c9742f36c5a21c",
       "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
@@ -291,7 +305,7 @@
         "zh": "第2步同模型输入与处理后试听、音量与音频生命周期；无脚本回退状态",
         "en": "Step2 same-model input/output audition, volume and audio lifecycle; script-free fallback state"
       },
-      "originalAuthorship": "not asserted; prior contributions retained",
+      "originalAuthorship": "not asserted; prior contributions retained; one sentence that links to how-noise-cancelling-works added by a Claude Code registrar session on 2026-12-23 (commit 8de1e78a7)",
       "path": "signal/systems/lti-systems/index.html",
       "previousSourceRevision": "7941940aaaf17ce62ba378ca40eafd47cd841b9a",
       "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
@@ -310,7 +324,7 @@
       "path": "probability/stochastic/monte-carlo/index.html",
       "previousSourceRevision": "dfe9f1e3a5c8d5868012f58487b52c12f02d004b",
       "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md",
-      "originalAuthorship": "one sentence that links to why-projects-run-late added by a Claude Code registrar session on 2026-12-23 (commit 731d53cee)"
+      "originalAuthorship": "one sentence that links to why-projects-run-late added by a Claude Code registrar session on 2026-12-23 (commit 731d53cee); one sentence that links to where-is-everybody added by a Claude Code registrar session on 2026-12-24 (commit ac99c76bb)"
     },
     "bayes-updating": {
       "developer": "Codex",
@@ -327,7 +341,7 @@
       "path": "probability/inference/bayes-updating/index.html",
       "previousSourceRevision": "1048a0e49a6b697c45abb2322be5d13dbfa05a08",
       "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md",
-      "originalAuthorship": "one sentence that links to how-courts-decide added by a Claude Code registrar session on 2026-12-24 (commit ae4c4ff0f)"
+      "originalAuthorship": "one sentence that links to how-courts-decide added by a Claude Code registrar session on 2026-12-24 (commit ae4c4ff0f); one sentence that links to how-arguments-work added by a Claude Code registrar session on 2026-12-23 (commit dd0d1ac5f); one sentence that links to why-probability-fools-us added by a Claude Code registrar session on 2026-12-23 (commit c10ed77cc); one sentence that links to how-science-decides added by a Claude Code registrar session on 2026-12-23 (commit dd9491aed)"
     },
     "interference": {
       "developer": "Codex",
@@ -344,7 +358,8 @@
       "previousSourceRevision": "2d0845e23029698885752ef3732660f0fc95fd65",
       "provenanceEvidence": "specs/reviews/interference-search-rewrite-20261223.md",
       "model": "model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6",
-      "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"
+      "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable",
+      "originalAuthorship": "one sentence that links to how-noise-cancelling-works added by a Claude Code registrar session on 2026-12-23 (commit 8de1e78a7)"
     },
     "standing-wave": {
       "developer": "Claude Code",
@@ -376,7 +391,7 @@
       "path": "signal/systems/convolution/index.html",
       "previousSourceRevision": "4b18ed1b7cb52ddd606ca91d8cb8785becb0140d",
       "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md",
-      "originalAuthorship": "one sentence that links to how-gps-finds-you added by a Claude Code registrar session on 2026-12-24 (commit ca9db42ac)"
+      "originalAuthorship": "one sentence that links to how-gps-finds-you added by a Claude Code registrar session on 2026-12-24 (commit ca9db42ac); one sentence that links to how-the-brain-divides-its-work added by a Claude Code registrar session on 2026-12-23 (commit d42ccffa2); one sentence that links to how-noise-cancelling-works added by a Claude Code registrar session on 2026-12-23 (commit 8de1e78a7)"
     },
     "step-response": {
       "developer": "Claude Code",
@@ -462,7 +477,8 @@
       "originalSourceRevision": "fec9407f4127c63c9c5ec4753537cbc277e9852c",
       "previousSourceRevision": "80f2b49e6bc049da3f5103ea866fc83c8aa91f29",
       "model": "model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6",
-      "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"
+      "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable",
+      "originalAuthorship": "one sentence that links to how-perspective-works added by a Claude Code registrar session on 2026-12-23 (commit 356576589)"
     },
     "cc-convolution": {
       "developer": "Claude Code",
@@ -1326,18 +1342,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/fourier/index.html"
     },
-    "cc-inverted-pendulum": {
-      "developer": "Claude Code",
-      "edition": "claude-code-inverted-pendulum-20261109",
-      "kind": "original",
-      "sourceRevision": "55c508012dbbe2a21fea8ee3f9b2814241442d26",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《反馈与控制 · 双轮车为什么倒不下去》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Feedback & Control · Why the Two-Wheeled Bot Never Falls"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/inverted-pendulum/index.html"
-    },
     "cc-quantum-tunneling": {
       "developer": "Claude Code",
       "edition": "claude-code-quantum-tunneling-20261109",
@@ -1902,17 +1906,19 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/climate-feedback/index.html"
     },
-    "cc-cosmology-expansion": {
+    "cosmology-expansion": {
       "developer": "Claude Code",
-      "edition": "claude-code-cosmology-expansion-20261109",
+      "edition": "claude-code-cosmology-expansion-20261224",
       "kind": "original",
-      "sourceRevision": "c2d1cb6d17f789db33eef409d39c0b0b7a718899",
+      "sourceRevision": "f49d6eb721a2505da1b4481924913726e984619c",
       "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《宇宙膨胀 · 空间本身在变大》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Cosmic Expansion · Space Itself Gets Larger"
+        "zh": "尺度因子、哈勃定律、从带噪声的数据量 H₀、红移、膨胀史、三种距离六个实验及其模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；开头的直接回答与数值表、z = 0.1 的算例与三种距离对照表、问答由 claude-opus-5-6 新写",
+        "en": "The six labs on the scale factor, Hubble’s law, fitting H₀ to noisy data, redshift, the expansion history and the three distances, with their models, written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 they replace the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct answer and its table of values, the worked example at z = 0.1 with the three-distance table, and the questions are new, by claude-opus-5-6"
       },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/cosmology-expansion/index.html"
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (variants/claude-code/cosmology-expansion/, commit c2d1cb6d); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added the direct answer, a worked example, two tables and the questions; the numbers were recomputed from the page’s own model, and the measured values of H₀ and the age of the universe were checked against the Planck 2018 and SH0ES papers",
+      "path": "earth/astronomy/cosmology-expansion/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
     },
     "cc-gravity-orbits": {
       "developer": "Claude Code",
@@ -2399,7 +2405,7 @@
         "zh": "整篇长文从零编写：GDP 三面等价、链式费雪与物价指数、CPI 权重与质量调整、增长率陷阱与 ALFRED 修订档案、PPP 与基尼系数、劳动力市场与奥肯定律、萨姆规则与潜在产出、索洛增长核算、GDP 边界以及 2025 SNA 前沿",
         "en": "Whole essay written from scratch: three-sided GDP identity, chained Fisher and price indexes, CPI weights and hedonics, growth-rate traps and ALFRED vintages, PPP and Gini, labour markets and Okun's law, Sahm rule and potential output, Solow growth accounting, beyond-GDP boundaries, and 2025 SNA frontiers"
       },
-      "originalAuthorship": "written from scratch in zh and en by Antigravity (gemini-4-hydrogen), 2026-11-13; independently reviewed by Antigravity (gemini-4-hydrogen) with models.cjs, FRED/ALFRED/IMF/UN/BEA spot-checks, browser.cjs, and canvas-text-overlap --sweep, see BRIEF.md",
+      "originalAuthorship": "written from scratch in zh and en by Antigravity (gemini-4-hydrogen), 2026-11-13; independently reviewed by Antigravity (gemini-4-hydrogen) with models.cjs, FRED/ALFRED/IMF/UN/BEA spot-checks, browser.cjs, and canvas-text-overlap --sweep, see BRIEF.md; one sentence that links to why-the-rich-get-richer added by a Claude Code registrar session on 2026-12-23 (commit 04844b96a)",
       "path": "economics/macro/how-an-economy-is-measured/index.html",
       "originalSourceRevision": "9fc23bf445c9523f4f1dede0f244a0e30f8f3e5b",
       "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
@@ -2739,7 +2745,7 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition in 51e9f8bf8f92b58cc94540bfc552913d3b6d9192 (variants/claude-code/kepler-orbits/); promoted to this address in 408201ac6ddbe3007df7b669cbeaf4cbb4a3601c after the comparison in specs/reviews/lesson-version-choice-20261117.md; self-checked, then independently reviewed 2026-11-17 by a separate Claude Code session (same model), specs/reviews/site-template-phase3c-review-20261117.md; no human or cross-model review yet; revised 2026-12-23 by Claude Code (claude-opus-5-6), self-checked, that revision has had no independent review yet",
       "path": "earth/astronomy/kepler-orbits/index.html",
-      "previousSourceRevision": "3832bc8d85190be2cb90f215ab7c3820b05f0014"
+      "previousSourceRevision": "00125566bac9b0c38dab00dfcab8c465045392ed"
     },
     "acid-base-equilibrium": {
       "developer": "Claude Code",
@@ -2947,7 +2953,7 @@
         "zh": "整篇长文从零编写：单线程 ae 事件循环、RESP2/RESP3 与流水线、redisObject/44B embstr 与 listpack、dict 渐进式 rehash 与 SipHash-1-2、span 跳表与 ZSET、Redis 8 io-threads、fork() 写时复制与 Multi-Part AOF、主动过期与近似 LRU/Morris LFU、16384 槽与逆二进制 SCAN、Vector Sets 与 Valkey 前沿、排障提问",
         "en": "Whole essay written from scratch: single-threaded ae event loop, RESP2/RESP3 pipelining, redisObject/44B embstr and listpack, incremental rehashing with SipHash-1-2, span-indexed ZSET skiplists, Redis 8 io-threads, fork() CoW and Multi-Part AOF, active expiration and LRU/Morris LFU, 16384 cluster slots and reverse-binary SCAN, Vector Sets/Valkey frontier, closing diagnostics"
       },
-      "originalAuthorship": "written from scratch by Antigravity (gemini-flash-worker-agy, thinking: on, effort unavailable; planned and verified by gemini-pro-orchestrator-neon, thinking: effort=1.00) in the Markdown site template against Redis 8.0 source specs and verified 395/395 against protocol/hash/math reference vectors (no local redis-server binary); independent cross-model review pending",
+      "originalAuthorship": "written from scratch by Antigravity (gemini-flash-worker-agy, thinking: on, effort unavailable; planned and verified by gemini-pro-orchestrator-neon, thinking: effort=1.00) in the Markdown site template against Redis 8.0 source specs and verified 395/395 against protocol/hash/math reference vectors (no local redis-server binary); independent cross-model review pending; one sentence that links to why-concurrent-programs-break added by a Claude Code registrar session on 2026-12-23 (commit bc96a7412)",
       "path": "computing/software/how-redis-answers-in-microseconds/index.html",
       "originalSourceRevision": "19f8386b0656584774b5b86a234c4b50ae40d028",
       "previousSourceRevision": "dae92263dc53cce21e4c3c8ec753705d446ccc83",
@@ -2963,7 +2969,7 @@
         "zh": "整篇长文从零编写：Ignition/Sparkplug/Maglev/TurboFan 四级流水线、Smi 标签与指针压缩、Map 隐藏类迁移树、内联缓存 IC 状态机、字节码累加器与 FeedbackVector、OSR 与退优化守卫、ElementsKind 数组格栅、Orinoco 分代并发 GC、微任务检查点、Turboshaft/Sandbox/JSPI 前沿、排障提问",
         "en": "Whole essay written from scratch: Ignition/Sparkplug/Maglev/TurboFan 4-tier pipeline, Smi tagging and pointer compression, Map hidden-class transitions, inline caches, bytecode accumulator and FeedbackVector, OSR and eager deopt guards, ElementsKind lattice, Orinoco generational/concurrent GC, microtask checkpoints, Turboshaft/Sandbox/JSPI frontier, closing diagnostics"
       },
-      "originalAuthorship": "written from scratch by Antigravity (gemini-flash-worker-agy, thinking: on, effort unavailable; planned and verified by gemini-pro-orchestrator-neon, thinking: effort=1.00) in the Markdown site template and verified 47/47 against host Node v26.12.1 (V8 14.6.202.34-node.40); independent cross-model review pending",
+      "originalAuthorship": "written from scratch by Antigravity (gemini-flash-worker-agy, thinking: on, effort unavailable; planned and verified by gemini-pro-orchestrator-neon, thinking: effort=1.00) in the Markdown site template and verified 47/47 against host Node v26.12.1 (V8 14.6.202.34-node.40); independent cross-model review pending; one sentence that links to why-concurrent-programs-break added by a Claude Code registrar session on 2026-12-23 (commit bc96a7412)",
       "path": "computing/software/how-v8-runs-javascript/index.html",
       "originalSourceRevision": "28e950b9ece04e9901f5836eb3495059db31ff86",
       "previousSourceRevision": "dae92263dc53cce21e4c3c8ec753705d446ccc83",
@@ -2979,7 +2985,7 @@
         "zh": "整篇长文从零编写：Volcano 查询执行管道、代价估算优化器与相关性、8 KiB 页布局与 HOT 更新、MVCC 快照可见性、VACUUM 与 32 位 XID 回卷、shared_buffers 时钟扫描与环形缓冲、Lehman-Yao nbtree 分裂、Hash Join 与 work_mem 落盘、WAL Castagnoli CRC-32C 与 FPW、PG 18/19 AIO 与跳扫前沿、排障提问",
         "en": "Whole essay written from scratch: Volcano pull pipeline, cost-based planner and correlation, 8 KiB slotted pages and HOT updates, MVCC snapshot visibility, VACUUM and 32-bit XID wraparound, shared_buffers clock sweep and ring buffer, Lehman-Yao nbtree splits, Hash Join work_mem spills, WAL Castagnoli CRC-32C and full-page writes, PG 18/19 AIO/skip-scan frontier, closing diagnostics"
       },
-      "originalAuthorship": "written from scratch by Antigravity (gemini-flash-worker-agy, thinking: on, effort unavailable; planned and verified by gemini-pro-orchestrator-neon, thinking: effort=1.00) in the Markdown site template against PostgreSQL 17.6/18.0 internals and verified 285/285 against reference vectors (no local postgres/psql binary); independent cross-model review pending",
+      "originalAuthorship": "written from scratch by Antigravity (gemini-flash-worker-agy, thinking: on, effort unavailable; planned and verified by gemini-pro-orchestrator-neon, thinking: effort=1.00) in the Markdown site template against PostgreSQL 17.6/18.0 internals and verified 285/285 against reference vectors (no local postgres/psql binary); independent cross-model review pending; 2 sentences that link to how-data-is-found-on-disk added by a Claude Code registrar session on 2026-12-23 (commit 4d545b64c)",
       "path": "computing/software/how-postgresql-runs-a-query/index.html",
       "originalSourceRevision": "62203e84497c5b9680e1aa52f8d6a6eeb18ce27a",
       "previousSourceRevision": "dae92263dc53cce21e4c3c8ec753705d446ccc83",
@@ -4134,7 +4140,7 @@
         "zh": "整篇长文从零编写：为什么煎过烤过的更香",
         "en": "Whole essay written from scratch: Why Browned Food Tastes Better"
       },
-      "originalAuthorship": "written in zh and en (gemini-4-hydrogen) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "originalAuthorship": "written in zh and en (gemini-4-hydrogen) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md; one sentence that links to how-bread-rises added by a Claude Code registrar session on 2026-12-23 (commit 49cb613b8); one sentence that links to why-chocolate-turns-white added by a Claude Code registrar session on 2026-12-24 (commit 755625884); one passage corrected, with a link to why-onions-make-you-cry, by a Claude Code registrar session on 2026-12-24 (commit 4f70aea49)",
       "path": "food/cooking/why-browning-tastes-good/index.html",
       "model": "gemini-4-hydrogen",
       "thinking": "thinking medium"
@@ -4163,7 +4169,7 @@
         "zh": "整篇长文从零编写：人为什么会变老",
         "en": "Whole essay written from scratch: Why We Age"
       },
-      "originalAuthorship": "written in zh and en (gemini-4-hydrogen) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md; on 2026-12-23 Claude Code (claude-opus-5-6) corrected one clause on sleep and inflammation in chapter 11 and added two sources (commit d99954710); safety corrections on 2026-12-24 by Claude Code (claude-opus-5-6), commit 21c5ad7c4; safety corrections on 2026-12-24 by Claude Code (claude-opus-5-6), commit 005592486",
+      "originalAuthorship": "written in zh and en (gemini-4-hydrogen) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md; on 2026-12-23 Claude Code (claude-opus-5-6) corrected one clause on sleep and inflammation in chapter 11 and added two sources (commit d99954710); safety corrections on 2026-12-24 by Claude Code (claude-opus-5-6), commit 21c5ad7c4; safety corrections on 2026-12-24 by Claude Code (claude-opus-5-6), commit 005592486; one sentence that links to how-evolution-works added by a Claude Code registrar session on 2026-12-23 (commit 7796112da); one sentence that links to how-cells-divide added by a Claude Code registrar session on 2026-12-24 (commit 4f4e0805d)",
       "path": "health/body/why-we-age/index.html",
       "model": "gemini-4-hydrogen",
       "thinking": "thinking medium"
@@ -4177,7 +4183,7 @@
         "zh": "整篇长文从零编写：药是怎么起作用的",
         "en": "Whole essay written from scratch: How Drugs Work"
       },
-      "originalAuthorship": "written in zh and en (gemini-4-hydrogen) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md; one sentence that links to how-bacteria-beat-antibiotics added by a Claude Code registrar session on 2026-12-24 (commit 3449e1431); safety corrections on 2026-12-24 by Claude Code (claude-opus-5-6), commit 1ca5bc852; safety corrections on 2026-12-24 by Claude Code (claude-opus-5-6), commit 005592486",
+      "originalAuthorship": "written in zh and en (gemini-4-hydrogen) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md; one sentence that links to how-bacteria-beat-antibiotics added by a Claude Code registrar session on 2026-12-24 (commit 3449e1431); safety corrections on 2026-12-24 by Claude Code (claude-opus-5-6), commit 1ca5bc852; safety corrections on 2026-12-24 by Claude Code (claude-opus-5-6), commit 005592486; one sentence that links to how-the-immune-system-decides added by a Claude Code registrar session on 2026-12-23 (commit 5bb1a866d); one sentence that links to why-spicy-is-not-a-taste added by a Claude Code registrar session on 2026-12-23 (commit df392b3c2)",
       "path": "health/medicine/how-drugs-work/index.html",
       "model": "gemini-4-hydrogen",
       "thinking": "thinking medium"
@@ -4274,8 +4280,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-the-immune-system-decides-20261223",
       "kind": "original",
-      "sourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
-      "previousSourceRevision": "1ca5bc852171a69e3b3edff9851bea7b20b41f86",
+      "sourceRevision": "74d0ee6d6189a3d2c9260ae29c0cf529d9996c6b",
+      "previousSourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
       "scope": {
         "zh": "整篇长文从零编写：免疫系统是怎么工作的？；没见过的病毒，免疫系统怎么认得出？；一百多段基因，怎么造得出上亿种抗体？；免疫系统为什么不攻击自己的身体？；生病时，为什么淋巴结会肿？；抗体为什么会越打越准？；发炎和发烧到底在干什么？；为什么会过敏？；自身免疫病是怎么来的？；免疫学的前沿在做什么？；血常规里的白细胞各在数什么？",
         "en": "Whole essay written from scratch: How does the immune system work?; How does the immune system recognise a new virus?; How can a few genes make billions of antibodies?; Why doesn’t the immune system attack your own body?; Why do lymph nodes swell when you are sick?; Why do antibodies get better over time?; What are inflammation and fever for?; What causes allergies?; What causes autoimmune disease?; What is new in immunology?; What do white blood cell counts measure?"
@@ -5054,7 +5060,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-relativity-20261223",
       "kind": "original",
-      "sourceRevision": "6b39ec7ecd7617eda6f1304397efae841a619af3",
+      "sourceRevision": "3974f4df5ca40453716b300e30cf4e1cbc6817b6",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；两条公设、飞船算例、γ 数值表、双生子和速度相加的直接答案、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the two postulates, the spaceship example, the table of γ, the direct answers on the twins and on adding speeds and the questions are new, by claude-opus-5-6"
@@ -5063,7 +5069,7 @@
       "path": "physics/modern/relativity/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "3974f4df5ca40453716b300e30cf4e1cbc6817b6"
+      "previousSourceRevision": "f89671b749a032da9677f0fe61b5e22f336745d5"
     },
     "logistic-growth": {
       "developer": "Claude Code",
@@ -5084,7 +5090,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-auction-basics-20261223",
       "kind": "original",
-      "sourceRevision": "5193198f9e96ab6aa58a94b5d32f9438a20351b5",
+      "sourceRevision": "97fc8a0c7fbff41f4146170e3ebbfd2162413748",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；四种拍卖对照表、五人算例、现实例子和问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the table of four auction types, the five-bidder example, the real cases and the questions are new, by claude-opus-5-6"
@@ -5092,7 +5098,8 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (2e03726da1c7878ba3fc4a6e1914e6df0f8e4309, variants/claude-code/auction-basics/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which put second price first, dropped its opening step with a known rival bid, and added a payoff table, a table of the four types, real cases and questions; self-checked, no independent review yet",
       "path": "math/applied/auction-basics/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
+      "previousSourceRevision": "5193198f9e96ab6aa58a94b5d32f9438a20351b5"
     },
     "equation-balancing": {
       "developer": "Claude Code",
@@ -5431,7 +5438,7 @@
       "path": "physics/waves/doppler-effect/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)",
-      "previousSourceRevision": "459cb35fef83624f2c25216f2edfabb06937deb8"
+      "previousSourceRevision": "00125566bac9b0c38dab00dfcab8c465045392ed"
     },
     "conic-sections": {
       "developer": "Claude Code",
@@ -6088,8 +6095,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-oil-and-water-dont-mix-20261224",
       "kind": "original",
-      "sourceRevision": "5e8a4b158d18e24bc63150b62f0646d0de2a66c8",
-      "previousSourceRevision": "140c5851bea7e0e6a3c8d2914fab2a00e9082f41",
+      "sourceRevision": "be0181ae70b7542f2b9deae89f600f91571ed60b",
+      "previousSourceRevision": "5e8a4b158d18e24bc63150b62f0646d0de2a66c8",
       "scope": {
         "zh": "整篇长文从零编写：沙拉汁摇匀了，为什么还会分层？；油和水到底为什么不相溶？；把油打成小滴，要付出什么？；蛋黄里有什么，能做成蛋黄酱？；一个蛋黄能留住多少油？；蛋黄酱为什么会散，怎么救？；肥皂为什么能去油？；牛奶、黄油、冰淇淋和沙拉汁有什么不同？；分散剂能清除海上的溢油吗？；还有哪些没有定论？（2026 年 12 月）；怎样做出不分层的酱？",
         "en": "Whole essay written from scratch: Why does salad dressing separate after you shake it?; So why don't oil and water mix in the first place?; What does it take to break oil into tiny drops?; What in egg yolk makes mayonnaise possible?; How much oil can one egg yolk hold?; Why does mayonnaise split, and how do you fix it?; How does soap work on grease?; How are milk, butter, ice cream and dressing different?; Do dispersants clean up an oil spill?; What is still being argued about? (December 2026); How do you make a sauce that doesn't separate?"
