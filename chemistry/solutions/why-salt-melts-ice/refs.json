@@ -1,0 +1,84 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-salt-melts-ice",
+ "refs": [
+  {
+   "from": "ch1.p3",
+   "to": "dissolution-saturation",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch1.limit",
+   "to": "frozen-bubble",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "why-atoms-stick-together",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "which-way-reactions-go",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "which-way-reactions-go",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch3.p7",
+   "to": "how-ocean-currents-work",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "how-a-heat-pump-moves-heat",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch5.p6",
+   "to": "particles-states",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "why-oil-and-water-dont-mix",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "why-fermented-tofu-tastes-good",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch8.i1",
+   "to": "how-rocks-form",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "why-concrete-hardens",
+   "anchor": "ch8"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "dissolution-saturation",
+  "which-way-reactions-go",
+  "how-ocean-currents-work",
+  "particles-states",
+  "why-oil-and-water-dont-mix",
+  "how-rocks-form",
+  "why-concrete-hardens"
+ ],
+ "bindings": [
+  "ch3.real10",
+  "ch3.law10",
+  "ch3.real30",
+  "ch3.law30",
+  "ch4.caheat",
+  "ch4.camax"
+ ]
+}

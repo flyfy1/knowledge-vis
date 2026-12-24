@@ -1,0 +1,107 @@
+{
+  "slug": "why-salt-melts-ice",
+  "path": "chemistry/solutions/why-salt-melts-ice/",
+  "category": "chemistry",
+  "subtopic": "solutions",
+  "stage": "senior",
+  "title": {
+    "zh": "盐为什么能融化冰，又为什么能做冰淇淋",
+    "en": "Why Does Salt Melt Ice, and How Does It Make Ice Cream?"
+  },
+  "desc": {
+    "zh": "盐不是把冰烤化的，它让水更难冻回去。撒盐融雪的原理、为什么冰加盐反而更冷、氯化钠和氯化钙冷到几度就不管用、冰淇淋为什么有冰碴，以及路上的盐最后去了哪里。配五个可以动手的模型。",
+    "en": "Salt does not heat ice; it stops meltwater freezing back. Why ice and salt get colder, when road salt stops working, and why homemade ice cream turns icy."
+  },
+  "tags": [
+    { "zh": "溶液", "en": "Solutions" },
+    { "zh": "凝固点", "en": "Freezing Point" },
+    { "zh": "冰淇淋", "en": "Ice Cream" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "freezing-point-depression",
+      "anchor": "#ch3",
+      "title": { "zh": "凝固点降低", "en": "Freezing-point depression" },
+      "desc": {
+        "zh": "溶进东西以后，冻回去的那一边变弱，要更冷才能打平；稀的时候每千克水每摩尔粒子降 1.86 °C，浓盐水要用测量值。",
+        "en": "Dissolved particles weaken freezing, so the tie with melting comes at a lower temperature: 1.86 °C per mole of particles in a kilogram of water when dilute; strong brine needs measurements."
+      },
+      "aliases": {
+        "zh": ["冰点降低", "盐水的冰点", "盐水几度结冰", "依数性"],
+        "en": ["freezing point of salt water", "colligative properties", "why does salt water freeze at a lower temperature", "cryoscopic constant"]
+      },
+      "relatedPages": ["dissolution-saturation", "which-way-reactions-go", "how-ocean-currents-work"]
+    },
+    {
+      "id": "eutectic-brine",
+      "anchor": "#ch4",
+      "title": { "zh": "盐水的共晶点", "en": "The eutectic point of brine" },
+      "desc": {
+        "zh": "冰和食盐水能共存的最低温度，约 −21 °C、23.3%；再冷全是固体。",
+        "en": "The lowest temperature at which ice and salt brine can exist together, about −21 °C at 23.3% salt; below it everything is solid."
+      },
+      "aliases": {
+        "zh": ["共晶温度", "共晶点", "盐水最低冰点"],
+        "en": ["eutectic temperature of salt", "eutectic point", "salt water phase diagram"]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "salt-ice-freezing-mixture",
+      "anchor": "#ch5",
+      "title": { "zh": "冰加盐为什么更冷", "en": "Why ice and salt get colder" },
+      "desc": {
+        "zh": "盐让冰在 0 °C 以下也能化；化冰要热，热从冰和盐水自己身上出，于是降温。",
+        "en": "Salt lets ice melt below 0 °C; melting needs heat, and the mixture pays with its own, so it cools."
+      },
+      "aliases": {
+        "zh": ["冰盐混合物", "冷却混合物", "冰加盐为什么温度更低", "冰盐浴"],
+        "en": ["freezing mixture", "ice salt bath", "why does salt make ice colder", "frigorific mixture"]
+      },
+      "relatedPages": ["particles-states"]
+    },
+    {
+      "id": "ice-cream-frozen-fraction",
+      "anchor": "#ch7",
+      "title": { "zh": "冰淇淋里有多少水结了冰", "en": "How much of the water in ice cream is frozen" },
+      "desc": {
+        "zh": "水结成纯冰，糖留在剩下的水里越来越浓，所以冷冻室里也总有一份糖浆是液体。",
+        "en": "Water freezes out as pure ice and the sugar left behind gets stronger, so some syrup stays liquid even in the freezer."
+      },
+      "aliases": {
+        "zh": ["冷冻浓缩", "冰淇淋为什么不硬", "冰淇淋冰点曲线"],
+        "en": ["freeze concentration", "ice cream freezing curve", "why is ice cream soft"]
+      },
+      "relatedPages": ["why-oil-and-water-dont-mix", "how-rocks-form"]
+    },
+    {
+      "id": "deicing-salt-limits",
+      "anchor": "#ch11",
+      "title": { "zh": "路盐冷到几度就不管用", "en": "How cold is too cold for road salt" },
+      "desc": {
+        "zh": "食盐的共晶温度约 −21 °C，路面实用到约 −9 °C；氯化镁和氯化钙更低，但都是氯化物。",
+        "en": "Table salt has its floor at about −21 °C but is practical only to about −9 °C pavement temperature; magnesium and calcium chloride go lower, but are chlorides too."
+      },
+      "aliases": {
+        "zh": ["融雪剂", "撒盐融雪", "融雪盐最低温度", "氯化钙融雪剂"],
+        "en": ["road salt temperature", "at what temperature does salt stop working", "de-icing salt", "calcium chloride vs rock salt"]
+      },
+      "relatedPages": ["why-concrete-hardens"]
+    },
+    {
+      "id": "deicing-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "路盐的替代品：前沿", "en": "Alternatives to road salt: the frontier" },
+      "desc": {
+        "zh": "糖醇和甜菜成分大多是添加剂，不是替代品；效果各家测得不一致。",
+        "en": "Sugar alcohols and beet products are mostly additives, not replacements, and tests of how much they help disagree."
+      },
+      "aliases": {
+        "zh": ["环保融雪剂", "甜菜汁融雪", "路盐替代品"],
+        "en": ["road salt alternatives", "beet juice deicer", "eco-friendly deicer"]
+      },
+      "relatedPages": []
+    }
+  ]
+}
