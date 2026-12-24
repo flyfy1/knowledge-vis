@@ -1,0 +1,36 @@
+{
+  "slug": "how-vinyl-records-work",
+  "kind": "essay",
+  "category": "arts",
+  "subtopic": "music",
+  "stage": "senior",
+  "path": "arts/music/how-vinyl-records-work/",
+  "tags": [
+    { "zh": "黑胶唱片", "en": "Vinyl Records" },
+    { "zh": "声学", "en": "Acoustics" },
+    { "zh": "录音技术", "en": "Sound Recording" },
+    { "zh": "立体声", "en": "Stereo Sound" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-24",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224a",
+  "generators": [
+    { "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }
+  ],
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写；外部事实逐条打开来源核对（只读到摘要或转引的，文中或文末注明），模型数字由页面代码算出并有测试钉住；所有声音都由浏览器合成，没有使用任何唱片录音。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6); outside facts were checked against sources that were opened (abstracts and second-hand quotations are marked in the text or at the end), model numbers come from the page's own code and are pinned by tests, and every sound is synthesised in the browser; no record was sampled."
+  },
+  "dynamicKeys": {
+    "ch2.say": ["big", "mid", "tiny", "two"],
+    "ch3.say": ["none", "left", "right", "same", "opp", "mix"],
+    "ch5.say": ["ok", "mid", "bad", "no"],
+    "ch6.say": ["low", "ref", "high"],
+    "ch6.cv": ["cut", "play", "sum"],
+    "ch7.cv": ["loud", "quiet"],
+    "ch7.say": ["fit", "over", "follow"],
+    "ch8.say": ["zero", "in", "out"]
+  }
+}

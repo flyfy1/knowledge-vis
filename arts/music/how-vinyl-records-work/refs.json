@@ -1,0 +1,103 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-vinyl-records-work",
+ "refs": [
+  {
+   "from": "ch2.p1",
+   "to": "fourier",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "why-notes-sound-good-together",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "electromagnetic-induction",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "sound-waves",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "frequency-response",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "why-notes-sound-good-together",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch9.k1",
+   "to": "how-everything-becomes-bits",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch9.k4",
+   "to": "sampling",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch2"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "fourier",
+  "electromagnetic-induction",
+  "how-instruments-make-sound",
+  "projectile-circular",
+  "frequency-response",
+  "why-notes-sound-good-together",
+  "sampling",
+  "how-everything-becomes-bits"
+ ],
+ "bindings": [
+  "ch1.rout",
+  "ch1.rin",
+  "ch1.turns",
+  "ch1.len",
+  "ch2.speed",
+  "ch2.w50",
+  "ch2.w10k",
+  "ch2.y100",
+  "ch2.y10k",
+  "ch4.min224",
+  "ch4.v78",
+  "ch4.v45",
+  "ch4.v33",
+  "ch4.ratio",
+  "ch4.share",
+  "ch5.outcm",
+  "ch5.incm",
+  "ch5.vout",
+  "ch5.vin",
+  "ch5.lout",
+  "ch5.lin",
+  "ch5.times",
+  "ch6.flat50",
+  "ch6.cut50",
+  "ch6.flat10k",
+  "ch6.cut10k",
+  "ch6.p20",
+  "ch6.p20k",
+  "ch7.band",
+  "ch7.per20",
+  "ch7.m0",
+  "ch7.m6",
+  "ch7.m12",
+  "ch8.c1",
+  "ch8.cstd",
+  "ch8.cstdout",
+  "ch10.ru",
+  "ch10.rm",
+  "ch11.mpa"
+ ]
+}
