@@ -1,0 +1,31 @@
+{
+  "slug": "do-animals-have-language",
+  "kind": "essay",
+  "category": "language",
+  "subtopic": "origins",
+  "stage": "senior",
+  "path": "language/origins/do-animals-have-language/",
+  "tags": [
+    { "zh": "动物交流", "en": "Animal Communication" },
+    { "zh": "语言的定义", "en": "What Counts as Language" },
+    { "zh": "蜜蜂舞蹈", "en": "Waggle Dance" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-24",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224a",
+  "dynamicKeys": {
+    "u": ["deg", "s", "km", "m", "bits", "pct"],
+    "ch2.cv": ["up", "n"],
+    "ch2.dir": ["0", "1", "2", "3", "4", "5", "6", "7"],
+    "ch2.say": ["sun", "away", "left", "right"],
+    "ch4.say": ["both", "one", "two", "none", "poolrun", "poolstay"],
+    "ch5.call": ["X", "D", "XD", "DX", "XF", "FX"],
+    "ch5.does": ["00", "10", "01", "11"],
+    "ch5.say": ["list", "any", "rule"],
+    "ch6.say": ["part", "all"],
+    "ch9.say": ["order", "free", "fits", "edge", "over"]
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }]
+}
