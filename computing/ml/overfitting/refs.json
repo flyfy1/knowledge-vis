@@ -13,6 +13,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "s1e",
+   "to": "how-lost-scripts-are-read",
+   "anchor": "ch9"
+  },
+  {
    "from": "s2e",
    "to": "what-couples-arguments-predict",
    "anchor": "ch3"
@@ -83,6 +88,15 @@
     {
      "from": "ch9",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-lost-scripts-are-read",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "step1"
     }
    ]
   },

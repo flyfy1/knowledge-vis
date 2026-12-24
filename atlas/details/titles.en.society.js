@@ -34,6 +34,7 @@ How Plague Spreads: Rats, Fleas and Lungs
 Real-time bidding: an auction while the page loads
 Regular sound change: Grimm’s law
 Schelling's segregation model: mild preferences, strong patterns
+Counting signs: letters, syllables or words
 Total fertility rate and the replacement level of 2.1
 The veil of ignorance · average rule vs maximin
 Five counting rules
@@ -58,6 +59,7 @@ Loans create deposits
 How Many People Died in the Black Death
 The planning fallacy: planning for the best case again
 Versioning: basic, standard and pro
+The Rosetta Stone: names as the first key
 Receptive bilingualism: understands but does not speak
 Forgiving mistakes: generous tit for tat
 Compound Growth of a Religion
@@ -84,6 +86,7 @@ Indirect reciprocity: how reputation supports cooperation
 The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr)
 Inter-rater reliability: how far two managers agree
 Labour Scarcity and Real Wages
+Hieroglyphs: signs for sounds, words and kinds of word
 Nash bargaining solution: how to split the extra
 Phono-semantic compounds: a meaning class and a worn sound hint
 Population momentum: the people already born set the next decades
@@ -105,6 +108,7 @@ How Buddhism Took Root in China
 Character frequency and coverage: a few thousand characters cover a book
 Common law vs civil law
 The long tail of overruns: the middle project is on budget, the average is not
+The grid method: how Linear B was read
 The demographic transition and why fertility falls
 The eight-legged essay
 Elite overproduction
@@ -159,6 +163,7 @@ The Black Death and Serfdom: Two Paths
 Plea bargains and settlements: how most cases end
 States and Conversion
 Steam Engine Efficiency: From Newcomen to Cornwall
+Unicity distance: how much text is enough
 Monkeys typing obey Zipf too: what counts as an explanation
 What ad tracking is worth, and who pays
 The illusion in 'adoption is getting faster'
@@ -190,6 +195,7 @@ The Smoot-Hawley tariff
 The frontier of research on state collapse (2026)
 Strategic voting and the Gibbard–Satterthwaite theorem
 Auto-renewal and hard-to-cancel subscriptions
+Undeciphered scripts: Linear A, Indus, rongorongo
 Open: many users, few visible results
 Open Questions on the Origins of Agriculture
 The true annual rate: IRR and flat-fee instalments
@@ -198,6 +204,7 @@ Cities after working from home (2026)
 Frontier: large-scale experiments on real social networks
 The frontier of cooperation research (2026)
 Wrongful conviction rates and what is not known
+Frontier: AI and decipherment (December 2026)
 What ended the Great Depression: open debates (2026)
 The frontier of language change (2026)
 Loan amortisation and extra payments

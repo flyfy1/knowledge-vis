@@ -434,6 +434,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-leverage-cuts-both-ways",
   "how-a-trade-gets-done",
   "what-dark-matter-is",
+  "how-lost-scripts-are-read",
   "scarcity-moves"
 ];
 
@@ -3241,6 +3242,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "汉字不是图画，也不是直接表达意思的“表意文字”：它一个字记一个音节、通常也是一个语素，大多数字是“形旁加声旁”的形声字。这篇从世界上的三类文字讲起：六书和它的毛病、声旁还有多准、部首管什么、甲骨文到楷书的隶变、1950–60 年代的简化、几千个字怎样覆盖一本书、一个字带多少比特、拼音输入法怎样猜字、Unicode 怎样给汉字编号，六个可以动手的模型，最后核对流行说法，再教你认一个没见过的字。", en: "Chinese characters are not pictures, and they are not an \"ideographic\" script that writes ideas directly: each character writes one syllable, usually one morpheme, and most characters pair a meaning component with a sound component. Starting from the three kinds of writing in the world, this essay covers the six categories and their flaws, how well the sound component still works, what radicals do, the change from oracle bones to standard script, the simplification of the 1950s and 60s, how a few thousand characters cover a book, how many bits a character carries, how pinyin input guesses characters and how Unicode numbers them, with six hands-on models, ending with a check of popular claims and a method for reading a character you have never seen." },
     tags: [{ zh: "汉字", en: "Chinese Characters" }, { zh: "文字系统", en: "Writing Systems" }, { zh: "语言统计", en: "Language Statistics" }, { zh: "长文", en: "Long-form Essay" }],
     category: "language", subtopic: "writing", stage: "senior", status: "live", path: "language/writing/how-chinese-characters-work/", created: "2026-12-10"
+  },
+  {
+    slug: "how-lost-scripts-are-read",
+    title: { zh: "古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字", en: "How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read" },
+    desc: { zh: "没有人会读的文字，第一个字是怎么认出来的？罗塞塔石碑上写了什么，线形文字 B、玛雅文字和甲骨文怎样被读懂，哪些还没有，AI 能帮多少忙。五个可以动手的模型。", en: "How hieroglyphs were deciphered, what the Rosetta Stone says, how Linear B, Maya and Chinese oracle bones were read, and what AI can do with the rest." },
+    tags: [{ zh: "古文字破译", en: "Decipherment" }, { zh: "圣书字", en: "Hieroglyphs" }, { zh: "甲骨文", en: "Oracle Bone Script" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "language", subtopic: "writing", stage: "senior", status: "live", path: "language/writing/how-lost-scripts-are-read/", created: "2026-12-24"
   },
   {
     slug: "is-the-golden-ratio-real",

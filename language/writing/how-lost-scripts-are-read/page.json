@@ -1,6 +1,18 @@
 {
   "slug": "how-lost-scripts-are-read",
   "kind": "essay",
+  "created": "2026-12-24",
+  "category": "language",
+  "subtopic": "writing",
+  "stage": "senior",
+  "status": "live",
+  "path": "language/writing/how-lost-scripts-are-read/",
+  "tags": [
+    { "zh": "古文字破译", "en": "Decipherment" },
+    { "zh": "圣书字", "en": "Hieroglyphs" },
+    { "zh": "甲骨文", "en": "Oracle Bone Script" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": [
     "data.js",
@@ -10,7 +22,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261224a",
+  "version": "20261224b",
   "dynamicKeys": {
     "u": [
       "pct"

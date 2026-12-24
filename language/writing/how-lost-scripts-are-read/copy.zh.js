@@ -348,13 +348,14 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "语言与语言学",
   "site.crumb.sub": "文字",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../computing/ml/overfitting/\">过拟合</a>：<a href=\"../../../computing/ml/overfitting/#step1\">该课第 1 步</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.2": "<a href=\"../../change/how-languages-change/\">语言为什么会变</a>：<a href=\"../../change/how-languages-change/#ch3\">该文第 3 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.3": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch4\">该文第 4 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.4": "<a href=\"../how-chinese-characters-work/\">汉字是怎么造出来、又怎么被认出来的</a>：<a href=\"../how-chinese-characters-work/#ch4\">该文第 4 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../how-chinese-characters-work/\">汉字是怎么造出来、又怎么被认出来的</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/phonemes/\">语音与音位 · 从口腔到对立</a>",
-  "site.rel.3": "<a href=\"../../../computing/systems/a-secret-in-public/\">当着所有人的面约定一个秘密</a>",
-  "site.rel.4": "<a href=\"../../change/how-languages-change/\">语言为什么会变</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/entropy/\">熵 · 惊讶的平均值</a>",
-  "site.rel.6": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>",
-  "site.rel.7": "<a href=\"../../../variants/claude-code/overfitting/\">过拟合</a>",
-  "site.rel.8": "<a href=\"../../../variants/claude-code/hypothesis-testing/\">假设检验与 p 值 · 法庭模型判硬币冤不冤</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/phonemes/\">语音与音位 · 从口腔到对立</a>",
+  "site.rel.2": "<a href=\"../../../computing/systems/a-secret-in-public/\">当着所有人的面约定一个秘密</a>",
+  "site.rel.3": "<a href=\"../../../variants/claude-code/entropy/\">熵 · 惊讶的平均值</a>",
+  "site.rel.4": "<a href=\"../../../variants/claude-code/hypothesis-testing/\">假设检验与 p 值 · 法庭模型判硬币冤不冤</a>"
 };

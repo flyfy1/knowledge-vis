@@ -5938,6 +5938,21 @@
       "path": "earth/astronomy/what-dark-matter-is/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-lost-scripts-are-read": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-lost-scripts-are-read-20261224",
+      "kind": "original",
+      "sourceRevision": "2676b338f9fc6b17a02fca5bd1bfad85381b899e",
+      "previousSourceRevision": "2676b338f9fc6b17a02fca5bd1bfad85381b899e",
+      "scope": {
+        "zh": "整篇长文从零编写：破译文字，到底是哪里不认识？；怎么知道它是字母、音节还是一字一词？；罗塞塔石碑上写了什么，它怎样帮人读懂圣书字？；象形文字是图画吗？；没有双语石碑，线形文字 B 是怎么读出来的？；要多少文字才够破译？；玛雅文字为什么拖了那么久才读懂？；甲骨文是怎么发现的，又是怎么读懂的？；还有哪些文字没有破译，难在哪里？；AI 能破译古文字吗？（2026 年 12 月）；看到“某人破译了”的新闻，该问什么？",
+        "en": "Whole essay written from scratch: What does it mean to decipher a script?; How can you tell an alphabet from a syllabary?; What does the Rosetta Stone say, and how did it help?; Are hieroglyphs pictures or letters?; How was Linear B deciphered without a Rosetta Stone?; How much text do you need to decipher a script?; How were Mayan hieroglyphs deciphered, and why so late?; What are oracle bones, and how were they read?; What scripts are still undeciphered, and why?; Can AI decipher ancient scripts? (December 2026); How do you judge a claim that a script has been deciphered?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "language/writing/how-lost-scripts-are-read/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

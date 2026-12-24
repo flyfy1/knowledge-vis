@@ -1833,6 +1833,17 @@ chapters.push(
   ['修正引力', 'MOND', DARKM + '#ch10'],
   ['暗能量', 'dark matter vs dark energy', DARKM + '#ch11'],
 );
+// how-lost-scripts-are-read (2026-12-24, language/writing).
+const SCRIPTS = 'language/writing/how-lost-scripts-are-read/';
+chapters.push(
+  ['音节文字', 'alphabet vs syllabary', SCRIPTS + '#ch2'],
+  ['罗塞塔石碑上写了什么', 'what does the rosetta stone say', SCRIPTS + '#ch3'],
+  ['圣书字', 'are hieroglyphs letters or pictures', SCRIPTS + '#ch4'],
+  ['线形文字B', 'linear b', SCRIPTS + '#ch5'],
+  ['唯一解距离', 'unicity distance', SCRIPTS + '#ch6'],
+  ['还没破译的文字', 'undeciphered scripts', SCRIPTS + '#ch9'],
+  ['AI能破译古文字吗', 'can AI decipher ancient scripts', SCRIPTS + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2054,6 +2065,11 @@ for (const q of ['股票是怎么成交的', 'how the stock market works']) {
 for (const q of ['暗物质', 'dark matter', '暗物质是什么', 'what is dark matter']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === DARKM, `"${q}" opens the page ${DARKM} itself (got ${hit && hit.href})`);
+}
+// how-lost-scripts-are-read: the question of the whole page opens the page itself.
+for (const q of ['古文字是怎么破译的', 'how were hieroglyphs deciphered']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === SCRIPTS, `"${q}" opens the page ${SCRIPTS} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

@@ -58,15 +58,48 @@
    "anchor": "step0"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "overfitting",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-languages-change",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-words-do-most-of-the-work",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-chinese-characters-work",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
  "related": [
-  "how-chinese-characters-work",
   "phonemes",
   "a-secret-in-public",
-  "how-languages-change",
   "entropy",
-  "why-a-few-words-do-most-of-the-work",
-  "overfitting",
   "hypothesis-testing"
  ],
  "bindings": [

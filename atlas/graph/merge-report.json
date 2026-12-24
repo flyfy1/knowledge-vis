@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2025,
-    "edges": 3510,
+    "nodes": 2032,
+    "edges": 3520,
     "trails": 14,
     "questions": 124,
-    "fragments": 393
+    "fragments": 394
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -6920,6 +6920,137 @@
         "retirement-age-levers",
         "fiscal-multiplier",
         "public-debt-2026-frontier"
+      ]
+    },
+    {
+      "concept": "sign-inventory-script-type",
+      "page": "how-chinese-characters-work",
+      "taughtBy": [
+        "morphosyllabic-writing",
+        "six-categories-of-characters",
+        "phono-semantic-compounds",
+        "character-frequency-coverage",
+        "chinese-input-unicode",
+        "chinese-characters-frontier"
+      ]
+    },
+    {
+      "concept": "sign-inventory-script-type",
+      "page": "phonemes",
+      "taughtBy": [
+        "phonemes"
+      ]
+    },
+    {
+      "concept": "proper-name-crib",
+      "page": "a-secret-in-public",
+      "taughtBy": [
+        "key-distribution-problem",
+        "modular-arithmetic-finite-fields",
+        "one-way-function-discrete-log",
+        "diffie-hellman-key-exchange",
+        "rsa-signatures-padding",
+        "elliptic-curve-cryptography",
+        "certificates-chain-of-trust",
+        "bits-of-security",
+        "quantum-threat-shor-grover",
+        "lattices-lwe-ml-kem",
+        "post-quantum-frontier-2026"
+      ]
+    },
+    {
+      "concept": "mixed-logographic-phonetic-script",
+      "page": "how-chinese-characters-work",
+      "taughtBy": [
+        "morphosyllabic-writing",
+        "six-categories-of-characters",
+        "phono-semantic-compounds",
+        "character-frequency-coverage",
+        "chinese-input-unicode",
+        "chinese-characters-frontier"
+      ]
+    },
+    {
+      "concept": "decipherment-grid-method",
+      "page": "how-languages-change",
+      "taughtBy": [
+        "regular-sound-change",
+        "comparative-method",
+        "spread-of-linguistic-forms",
+        "tonogenesis",
+        "dialect-continuum",
+        "glottochronology",
+        "language-change-frontier"
+      ]
+    },
+    {
+      "concept": "unicity-distance-decipherment",
+      "page": "entropy",
+      "taughtBy": [
+        "cross-entropy",
+        "information-entropy"
+      ]
+    },
+    {
+      "concept": "unicity-distance-decipherment",
+      "page": "why-a-few-words-do-most-of-the-work",
+      "taughtBy": [
+        "zipf-law",
+        "heaps-law-vocabulary-growth",
+        "word-length-efficient-coding",
+        "language-redundancy-entropy-rate",
+        "zipf-explanations",
+        "language-statistics-frontier"
+      ]
+    },
+    {
+      "concept": "unicity-distance-decipherment",
+      "page": "a-secret-in-public",
+      "taughtBy": [
+        "key-distribution-problem",
+        "modular-arithmetic-finite-fields",
+        "one-way-function-discrete-log",
+        "diffie-hellman-key-exchange",
+        "rsa-signatures-padding",
+        "elliptic-curve-cryptography",
+        "certificates-chain-of-trust",
+        "bits-of-security",
+        "quantum-threat-shor-grover",
+        "lattices-lwe-ml-kem",
+        "post-quantum-frontier-2026"
+      ]
+    },
+    {
+      "concept": "undeciphered-scripts",
+      "page": "overfitting",
+      "taughtBy": [
+        "overfitting"
+      ]
+    },
+    {
+      "concept": "undeciphered-scripts",
+      "page": "hypothesis-testing",
+      "taughtBy": [
+        "hypothesis-testing"
+      ]
+    },
+    {
+      "concept": "decipherment-frontier",
+      "page": "how-chinese-characters-work",
+      "taughtBy": [
+        "morphosyllabic-writing",
+        "six-categories-of-characters",
+        "phono-semantic-compounds",
+        "character-frequency-coverage",
+        "chinese-input-unicode",
+        "chinese-characters-frontier"
+      ]
+    },
+    {
+      "concept": "decipherment-frontier",
+      "page": "overfitting",
+      "taughtBy": [
+        "overfitting"
       ]
     },
     {
@@ -26090,10 +26221,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4278321,
+  "sizeBytes": 4289223,
   "questionsBytes": 173006,
-  "combinedBytes": 4451327,
-  "indexBytes": 80293,
+  "combinedBytes": 4462229,
+  "indexBytes": 80558,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 224237,
@@ -26108,7 +26239,7 @@
     "systems.edges": 145211,
     "systems.questions": 21577,
     "measurement.nodes": 71900,
-    "measurement.edges": 271062,
+    "measurement.edges": 272406,
     "measurement.questions": 30126,
     "matter.nodes": 93680,
     "matter.edges": 111720,
@@ -26122,8 +26253,8 @@
     "computing.nodes": 515757,
     "computing.edges": 491548,
     "computing.questions": 2766,
-    "society.nodes": 426721,
-    "society.edges": 584707,
+    "society.nodes": 431073,
+    "society.edges": 589294,
     "society.questions": 3743,
     "tech.nodes": 85387,
     "tech.edges": 142222,
@@ -26138,7 +26269,7 @@
     "titles.zh.life": 9941,
     "titles.zh.earth": 3802,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 18858,
+    "titles.zh.society": 19188,
     "titles.zh.tech": 4093,
     "titles.en.math": 3935,
     "titles.en.waves": 5105,
@@ -26149,7 +26280,7 @@
     "titles.en.life": 12038,
     "titles.en.earth": 4582,
     "titles.en.computing": 27455,
-    "titles.en.society": 21993,
+    "titles.en.society": 22311,
     "titles.en.tech": 4894
   },
   "titleBytes": {
@@ -26162,7 +26293,7 @@
     "titles.zh.life": 9941,
     "titles.zh.earth": 3802,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 18858,
+    "titles.zh.society": 19188,
     "titles.zh.tech": 4093,
     "titles.en.math": 3935,
     "titles.en.waves": 5105,
@@ -26173,12 +26304,12 @@
     "titles.en.life": 12038,
     "titles.en.earth": 4582,
     "titles.en.computing": 27455,
-    "titles.en.society": 21993,
+    "titles.en.society": 22311,
     "titles.en.tech": 4894
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 107748
+  "upfrontBytes": 108013
 }

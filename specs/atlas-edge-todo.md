@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3273 linked page pairs · 2073 covered by an atlas edge · 14 with no concept on one side · **1186 to do**.
+3285 linked page pairs · 2082 covered by an atlas edge · 14 with no concept on one side · **1189 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -4079,6 +4079,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-languages-change#ch1` → `how-chinese-characters-work#ch3`: ? → phono-semantic-compounds
 
+## 语言为什么会变 / Why Languages Change → 古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字 / How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read
+
+- `how-languages-change#ch3` → `how-lost-scripts-are-read#ch8`: comparative-method → ?
+
 ## 语言为什么会变 / Why Languages Change → 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work
 
 - `how-languages-change#ch6` → `why-a-few-words-do-most-of-the-work#ch3`: ? → word-length-efficient-coding
@@ -4137,6 +4141,14 @@ anchor; a link to the page top has no anchor).
 ## 汉字是怎么造出来、又怎么被认出来的 / How Chinese Characters Are Built and Read → 聊天 AI 是怎么“写”出一句话的 / How a Chatbot Writes a Sentence
 
 - `how-chinese-characters-work#ch8` → `how-a-chatbot-writes#ch2`: ? → next-token-bigram
+
+## 古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字 / How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read → 科举制度：考试流程、录取率和谁考得上 / The Chinese Imperial Examination (Keju): How It Worked and Who Passed
+
+- `how-lost-scripts-are-read#ch8` → `how-the-keju-selected-officials#ch1`: ? → imperial-examination-system
+
+## 古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字 / How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read → 语言为什么会变 / Why Languages Change
+
+- `how-lost-scripts-are-read#ch8` → `how-languages-change#ch3`: ? → comparative-method
 
 ## 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth → 抛物线 · 投篮的弧线 / Parabolas · The Arc of a Shot
 

@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2025 个概念 · 3510 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2032 个概念 · 3520 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -4220,6 +4220,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 实时竞价：网页加载时的拍卖 / Real-time bidding: an auction while the page loads | ../economics/markets/how-online-ads-pay-a-page/#ch1 | how-online-ads-pay-a-page |
 | 音变是成规律的：格林定律 / Regular sound change: Grimm’s law | ../language/change/how-languages-change/#ch2 | how-languages-change |
 | 谢林隔离模型：温和偏好推出强烈格局 / Schelling's segregation model: mild preferences, strong patterns | ../society/networks/how-small-choices-become-big-patterns/#ch1 | how-small-choices-become-big-patterns |
+| 数符号：字母、音节还是一字一词 / Counting signs: letters, syllables or words | ../language/writing/how-lost-scripts-are-read/#ch2 | how-lost-scripts-are-read |
 | 总和生育率与更替水平 2.1 / Total fertility rate and the replacement level of 2.1 | ../society/population/why-fewer-babies/#ch2 | why-fewer-babies |
 | 无知之幕 · 平均原则与最大最小原则 / The veil of ignorance · average rule vs maximin | ../psychology/ethics/veil-of-ignorance/#step0 | veil-of-ignorance#step0 |
 | 五种计票规则 / Five counting rules | ../society/civics/same-votes-different-winner/#ch1 | same-votes-different-winner |
@@ -4244,6 +4245,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 黑死病死了多少人 / How Many People Died in the Black Death | ../history/economy/what-the-black-death-changed/#ch4 | what-the-black-death-changed |
 | 规划谬误：知道以前拖，还是照顺利的样子估 / The planning fallacy: planning for the best case again | ../society/work/why-projects-run-late/#ch4 | why-projects-run-late |
 | 分档卖：基础版、标准版、专业版 / Versioning: basic, standard and pro | ../economics/markets/how-prices-are-chosen/#ch3 | how-prices-are-chosen |
+| 罗塞塔石碑：名字是第一把钥匙 / The Rosetta Stone: names as the first key | ../language/writing/how-lost-scripts-are-read/#ch3 | how-lost-scripts-are-read |
 | 听得懂却不肯说：接受型双语 / Receptive bilingualism: understands but does not speak | ../language/change/how-a-home-language-gets-lost/#ch2 | how-a-home-language-gets-lost |
 | 有失误时要宽容：宽容版以牙还牙 / Forgiving mistakes: generous tit for tat | ../society/cooperation/why-strangers-cooperate/#ch4 | why-strangers-cooperate |
 | 信徒人数的复利增长 / Compound Growth of a Religion | ../society/religion/how-religions-spread/#ch3 | how-religions-spread |
@@ -4270,6 +4272,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 工业启蒙：知识和手艺之间的桥（Mokyr） / The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr) | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch5 | why-the-industrial-revolution-started-in-britain |
 | 评分者间信度：两个主管有多一致 / Inter-rater reliability: how far two managers agree | ../society/work/why-performance-ratings-go-wrong/#ch3 | why-performance-ratings-go-wrong |
 | 人少了，工资为什么涨 / Labour Scarcity and Real Wages | ../history/economy/what-the-black-death-changed/#ch6 | what-the-black-death-changed |
+| 象形文字：记音、记词、提示类别 / Hieroglyphs: signs for sounds, words and kinds of word | ../language/writing/how-lost-scripts-are-read/#ch4 | how-lost-scripts-are-read |
 | 纳什讨价还价解：多出来的怎么分 / Nash bargaining solution: how to split the extra | ../society/work/how-negotiation-works/#ch3 | how-negotiation-works |
 | 形声字：形旁给类别，声旁给一个被磨模糊的读音 / Phono-semantic compounds: a meaning class and a worn sound hint | ../language/writing/how-chinese-characters-work/#ch3 | how-chinese-characters-work |
 | 人口惯性：已经出生的人决定未来几十年 / Population momentum: the people already born set the next decades | ../society/population/why-fewer-babies/#ch4 | why-fewer-babies |
@@ -4291,6 +4294,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 字频与覆盖率：几千个字覆盖一本书 / Character frequency and coverage: a few thousand characters cover a book | ../language/writing/how-chinese-characters-work/#ch7 | how-chinese-characters-work |
 | 大陆法系和英美法系的区别 / Common law vs civil law | ../society/law/how-courts-decide/#ch6 | how-courts-decide |
 | 超支的长尾：中间的项目不超，平均却超 80% / The long tail of overruns: the middle project is on budget, the average is not | ../society/work/why-projects-run-late/#ch6 | why-projects-run-late |
+| 格子法：线形文字 B 的破译 / The grid method: how Linear B was read | ../language/writing/how-lost-scripts-are-read/#ch5 | how-lost-scripts-are-read |
 | 人口转变与生育率为什么下降 / The demographic transition and why fertility falls | ../society/population/why-fewer-babies/#ch5 | why-fewer-babies |
 | 八股文 / The eight-legged essay | ../history/states/how-the-keju-selected-officials/#ch7 | how-the-keju-selected-officials |
 | 精英过剩 / Elite overproduction | ../history/states/why-dynasties-cycle/#ch4 | why-dynasties-cycle |
@@ -4345,6 +4349,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 认罪认罚与和解：多数案子怎样结束 / Plea bargains and settlements: how most cases end | ../society/law/how-courts-decide/#ch9 | how-courts-decide |
 | 国家与改信 / States and Conversion | ../society/religion/how-religions-spread/#ch7 | how-religions-spread |
 | 蒸汽机的效率：从纽科门到康沃尔 / Steam Engine Efficiency: From Newcomen to Cornwall | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch7 | why-the-industrial-revolution-started-in-britain |
+| 唯一解距离：要多少文字才够 / Unicity distance: how much text is enough | ../language/writing/how-lost-scripts-are-read/#ch6 | how-lost-scripts-are-read |
 | 猴子打字也有齐夫律：什么解释才算解释 / Monkeys typing obey Zipf too: what counts as an explanation | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch5 | why-a-few-words-do-most-of-the-work |
 | 跟踪值多少钱，谁付代价 / What ad tracking is worth, and who pays | ../economics/markets/how-online-ads-pay-a-page/#ch9 | how-online-ads-pay-a-page |
 | “普及越来越快”里的错觉 / The illusion in 'adoption is getting faster' | ../history/technology/why-inventions-spread-slowly/#ch10 | why-inventions-spread-slowly |
@@ -4376,6 +4381,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 国家兴亡研究的前沿（2026） / The frontier of research on state collapse (2026) | ../history/states/why-dynasties-cycle/#ch10 | why-dynasties-cycle |
 | 策略投票与吉巴德–萨特斯韦特定理 / Strategic voting and the Gibbard–Satterthwaite theorem | ../society/civics/same-votes-different-winner/#ch5 | same-votes-different-winner |
 | 自动续费与难取消 / Auto-renewal and hard-to-cancel subscriptions | ../economics/markets/how-prices-are-chosen/#ch9 | how-prices-are-chosen |
+| 还没破译的文字：线形文字 A、印度河、朗格朗格 / Undeciphered scripts: Linear A, Indus, rongorongo | ../language/writing/how-lost-scripts-are-read/#ch9 | how-lost-scripts-are-read |
 | 未解：用的人多了，为什么还看不见效果 / Open: many users, few visible results | ../history/technology/why-inventions-spread-slowly/#ch11 | why-inventions-spread-slowly |
 | 农业起源的前沿 / Open Questions on the Origins of Agriculture | ../history/economy/why-farming-began/#ch11 | why-farming-began |
 | 真实年利率：内部收益率与分期手续费 / The true annual rate: IRR and flat-fee instalments | ../economics/money/where-a-mortgage-payment-goes/#ch7 | where-a-mortgage-payment-goes |
@@ -4384,6 +4390,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 前沿：真实社交网络上的大规模实验 / Frontier: large-scale experiments on real social networks | ../society/networks/how-small-choices-become-big-patterns/#ch7 | how-small-choices-become-big-patterns |
 | 合作研究的前沿（2026） / The frontier of cooperation research (2026) | ../society/cooperation/why-strangers-cooperate/#ch10 | why-strangers-cooperate |
 | 错判率和法院研究的前沿 / Wrongful conviction rates and what is not known | ../society/law/how-courts-decide/#ch11 | how-courts-decide |
+| 前沿：AI 与古文字破译（2026 年 12 月） / Frontier: AI and decipherment (December 2026) | ../language/writing/how-lost-scripts-are-read/#ch10 | how-lost-scripts-are-read |
 | 大萧条怎么结束：还在争的问题（2026） / What ended the Great Depression: open debates (2026) | ../history/economy/what-caused-the-great-depression/#ch10 | what-caused-the-great-depression |
 | 语言变化的前沿（2026） / The frontier of language change (2026) | ../language/change/how-languages-change/#ch10 | how-languages-change |
 | 等额本息与提前还款 / Loan amortisation and extra payments | ../economics/money/where-money-comes-from/#ch7 | where-money-comes-from |
@@ -4792,7 +4799,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-422 个页面拥有 2022 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+423 个页面拥有 2029 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -9041,6 +9048,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 字频与覆盖率：几千个字覆盖一本书 / Character frequency and coverage: a few thousand characters cover a book | `language/writing/how-chinese-characters-work/#ch7` |
 | 拼音输入法与 Unicode：猜字和统一编号 / Pinyin input and Unicode: guessing characters, numbering them once | `language/writing/how-chinese-characters-work/#ch9` |
 | 前沿：释读甲骨文、收齐罕用字、书写在变 / Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting | `language/writing/how-chinese-characters-work/#ch10` |
+
+### 古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字 / How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read
+
+`language/writing/how-lost-scripts-are-read/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 数符号：字母、音节还是一字一词 / Counting signs: letters, syllables or words | `language/writing/how-lost-scripts-are-read/#ch2` |
+| 罗塞塔石碑：名字是第一把钥匙 / The Rosetta Stone: names as the first key | `language/writing/how-lost-scripts-are-read/#ch3` |
+| 象形文字：记音、记词、提示类别 / Hieroglyphs: signs for sounds, words and kinds of word | `language/writing/how-lost-scripts-are-read/#ch4` |
+| 格子法：线形文字 B 的破译 / The grid method: how Linear B was read | `language/writing/how-lost-scripts-are-read/#ch5` |
+| 唯一解距离：要多少文字才够 / Unicity distance: how much text is enough | `language/writing/how-lost-scripts-are-read/#ch6` |
+| 还没破译的文字：线形文字 A、印度河、朗格朗格 / Undeciphered scripts: Linear A, Indus, rongorongo | `language/writing/how-lost-scripts-are-read/#ch9` |
+| 前沿：AI 与古文字破译（2026 年 12 月） / Frontier: AI and decipherment (December 2026) | `language/writing/how-lost-scripts-are-read/#ch10` |
 
 ### 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth
 

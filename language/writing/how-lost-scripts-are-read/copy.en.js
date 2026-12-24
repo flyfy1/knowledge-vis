@@ -348,13 +348,14 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Language & Linguistics",
   "site.crumb.sub": "Writing",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../computing/ml/overfitting/\">Overfitting</a>: <a href=\"../../../computing/ml/overfitting/#step1\">its step 1</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.2": "<a href=\"../../change/how-languages-change/\">Why Languages Change</a>: <a href=\"../../change/how-languages-change/#ch3\">its chapter 3</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.3": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch4\">its chapter 4</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.4": "<a href=\"../how-chinese-characters-work/\">How Chinese Characters Are Built and Read</a>: <a href=\"../how-chinese-characters-work/#ch4\">its chapter 4</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../how-chinese-characters-work/\">How Chinese Characters Are Built and Read</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/phonemes/\">Speech Sounds & Phonemes · From Mouth to Contrast</a>",
-  "site.rel.3": "<a href=\"../../../computing/systems/a-secret-in-public/\">Agreeing on a Secret in Plain Sight</a>",
-  "site.rel.4": "<a href=\"../../change/how-languages-change/\">Why Languages Change</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/entropy/\">Entropy · The Average of Surprise</a>",
-  "site.rel.6": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>",
-  "site.rel.7": "<a href=\"../../../variants/claude-code/overfitting/\">Overfitting</a>",
-  "site.rel.8": "<a href=\"../../../variants/claude-code/hypothesis-testing/\">Hypothesis Testing & p-Values · A Courtroom for a Coin</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/phonemes/\">Speech Sounds & Phonemes · From Mouth to Contrast</a>",
+  "site.rel.2": "<a href=\"../../../computing/systems/a-secret-in-public/\">Agreeing on a Secret in Plain Sight</a>",
+  "site.rel.3": "<a href=\"../../../variants/claude-code/entropy/\">Entropy · The Average of Surprise</a>",
+  "site.rel.4": "<a href=\"../../../variants/claude-code/hypothesis-testing/\">Hypothesis Testing & p-Values · A Courtroom for a Coin</a>"
 };

@@ -335,7 +335,7 @@
     <p data-i18n-html="ch4.p5">但也有很多例外。“法”在“氵”部，因为古字“灋”的解释和“平之如水”有关，今天的意思已经和水无关；“没”“活”“演”“治”和水的关系，也要追溯到古义才看得出来。“月”旁更乱：“期”“朗”的月是月亮，“肚”“脸”“胖”“肝”的“月”其实是“肉”变来的，楷书里两者写成了一样，康熙部首里分成两个部，现代字典又常把它们合并。“口”部的“吗”“呢”“吧”和嘴没有直接关系，它们是语气词，“口”在这里表示“这是一个记声音的字”。</p>
     <p data-i18n-html="ch4.p6">所以部首提示的是一个<strong>类别</strong>，而且是造字时的类别。它告诉你“这个字多半和水有关”，而不是这个字的确切意思。对读者来说，这已经很有用：看到一个不认识的、带“疒”的字，可以猜到它是一种病；带“钅”的，是金属或金属做的东西。</p>
     <p data-i18n-html="ch4.p7">部首的另一个用处是<strong>检字</strong>。在拼音普及之前，不知道读音的字只能按字形查：先数部首，在部首目录里找到它的页码，再数剩下的笔画，到那一组里逐个找。模型里的“平均每页要看”就是这个过程的成本：如果你已经知道部首和剩下的笔画，平均要在 8.2 个字里挑一个（按字平均，一级字全体）；挑最大的“氵”部，平均要在 19.2 个字里挑，最挤的一页（剩下 5 画）有 28 个字。这比在三千五百个字里找快得多。二十世纪还出现过不少别的检字法，例如按字的四个角的笔形编号的“四角号码”；今天大多数人直接用拼音或手写输入来查。</p>
-    <p class="take" data-i18n-html="ch4.limit">模型用的是 Unihan 的 kRSUnicode 字段，即每个字的康熙部首和剩余笔画；简化偏旁（讠、钅、纟等）并入对应的康熙部首。它和 2009 年《汉字部首表》的归部不完全一样，不同字典对少数字的归部也不同。“和水有关”这种判断是读者自己看出来的，模型没有替你判断。</p>
+    <p class="take" data-i18n-html="ch4.limit">模型用的是 Unihan 的 kRSUnicode 字段，即每个字的康熙部首和剩余笔画；简化偏旁（讠、钅、纟等）并入对应的康熙部首。它和 2009 年《汉字部首表》的归部不完全一样，不同字典对少数字的归部也不同。“和水有关”这种判断是读者自己看出来的，模型没有替你判断。埃及圣书字也有一种不发音、只提示类别的符号，见<a href="../how-lost-scripts-are-read/#ch4">《古文字是怎么破译的》第 4 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch5">
@@ -571,6 +571,7 @@
     <h2 data-i18n="site.bl.title">被这些页面引用</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.bl.1"><a href="../../change/how-languages-change/">语言为什么会变</a>：<a href="../../change/how-languages-change/#ch1">该文第 1 章</a> → <a href="#ch3">本页第 3 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../how-lost-scripts-are-read/">古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字</a>：<a href="../how-lost-scripts-are-read/#ch2">该文第 2 章</a> → <a href="#ch1">本页第 1 章</a>；<a href="../how-lost-scripts-are-read/#ch4">该文第 4 章</a> → <a href="#ch2">本页第 2 章</a>；<a href="../how-lost-scripts-are-read/#ch8">该文第 8 章</a> → <a href="#ch5">本页第 5 章</a></li>
     </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
@@ -587,11 +588,11 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>许慎《说文解字》（约 100 年，121 年献上）及段玉裁注。裘锡圭《文字学概要》，商务印书馆，1988（英译 Chinese Writing，2000）。唐兰《古文字学导论》，1935；陈梦家《殷虚卜辞综述》，1956。J. DeFrancis，The Chinese Language: Fact and Fantasy，University of Hawaii Press，1984；Visible Speech: The Diverse Oneness of Writing Systems，1989。周有光《现代汉字中声旁的表音功能问题》，《中国语文》1978。W. G. Boltz，The Origin and Early Development of the Chinese Writing System，1994。I. J. Gelb，A Study of Writing，1952。T. S. Mullaney，The Chinese Typewriter: A History，MIT Press，2017。S. Dehaene，Reading in the Brain，2009。L. H. Tan 等，Reading depends on writing, in Chinese，PNAS 102(24)，2005。国家语委、国家教委《现代汉语常用字表》，1988。国务院《通用规范汉字表》，2013。国家语委《简化字总表》，1964 年初版，1986 年重新发表。《汉字简化方案》，1956。教育部《汉字部首表》（GF 0011-2009），2009。GB 2312-1980；GB 18030-2022。The Unicode Standard 与 Unicode Han Database（Unihan，UAX #38），18.0 版数据文件，2026。赵元任《施氏食狮史》。</p><p><strong>数据与模型。</strong>字的读音（kMandarin、kHanyuPinlu、kTGHZ2013）、笔画（kTotalStrokes）、部首（kRSUnicode）、繁简对应（kSimplifiedVariant、kTraditionalVariant）、字表分级（kTGH）、GB 2312 位置（kGB0）和英文释义（kDefinition）都取自 Unihan 18.0 的数据文件，由 tools/derive.cjs 一次性生成 hanzi-data.js。字频取自鲁迅《呐喊》（1923，公有领域，Project Gutenberg 第 27166 号电子书），清理方法与<a href="../../statistics/why-a-few-words-do-most-of-the-work/">《为什么一百个词就占了一半的话》</a>相同；前 85% 的汉字作训练，后 15% 作测试。第 3 章：13 个声旁、手挑的字族，读音用 kMandarin 的第一个读音。第 4 章：一级字按康熙部首和剩余笔画分组，“每页要看”按字平均。第 6 章：7 个句子，逐字转换与最长匹配词表。第 7 章：按训练部分的字频排名，测试部分的覆盖率。第 8 章：一元模型与插值二元模型，加 0.5 平滑。第 9 章：维特比算法，候选为一级字中有该读音的全部字。这篇文章由 Claude（Anthropic 的 AI）写成。</p></div></footer>
 
-<script src="hanzi-data.js?v=20261223am"></script>
-<script src="models.js?v=20261223am"></script>
-<script src="copy.zh.js?v=20261223am"></script>
-<script src="copy.en.js?v=20261223am" onerror="void 0"></script>
-<script src="app.js?v=20261223am"></script>
+<script src="hanzi-data.js?v=20261224a"></script>
+<script src="models.js?v=20261224a"></script>
+<script src="copy.zh.js?v=20261224a"></script>
+<script src="copy.en.js?v=20261224a" onerror="void 0"></script>
+<script src="app.js?v=20261224a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224a"></script>
 </body>
 </html>

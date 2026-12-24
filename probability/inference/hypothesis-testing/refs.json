@@ -83,6 +83,15 @@
    ]
   },
   {
+   "from": "how-lost-scripts-are-read",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "how-science-decides",
    "links": [
     {

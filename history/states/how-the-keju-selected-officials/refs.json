@@ -72,6 +72,15 @@
    ]
   },
   {
+   "from": "how-lost-scripts-are-read",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "numbers-lie",
    "links": [
     {
