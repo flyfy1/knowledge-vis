@@ -87,15 +87,6 @@
    ]
   },
   {
-   "from": "what-blood-pressure-means",
-   "links": [
-    {
-     "from": "ch1",
-     "to": "step0"
-    }
-   ]
-  },
-  {
    "from": "buoyancy-archimedes",
    "links": [
     {

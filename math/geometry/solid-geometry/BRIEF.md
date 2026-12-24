@@ -79,3 +79,22 @@ On 320 px screens the four side-count boxes now fit the drawing, and the pyramid
 ## 2026-12-23 independent review (Claude Code, claude-opus-5-6; reviewer did not write the page)
 
 The 2026-12-23 corrections were recounted: 28,611 slider positions give 10,248 triangles, 10,483 quadrilaterals, 5,480 pentagons and 2,400 hexagons; x = ±1, y = ±1 gives the widest hexagon range (positions 34 to 66). No error found.
+
+## 2026-12-24 lost labs restored (Claude Code, claude-opus-5-6; self-check only)
+
+Replaces the "Not borrowed" line of 2026-12-23. `tests/core.cjs` checks every number and claim below.
+
+| Loss | State |
+|---|---|
+| Lab: painted cube | restored, step 1 (`cv1b`): n from 2 to 8 and "pull apart"; the turning slider is left out |
+| Lab: fold the net | restored inside the step 5 quiz (`cv5`): guess, check, then fold with a slider; now all 11 nets and 5 shapes that fail |
+| Lab: true shape and area curve | restored inside the step 2 picture (`cv2`); no sweep animation, the whole curve is drawn |
+| Lab: push the apex sideways | restored as a slider on the step 4 slices (`cv4`) |
+| Lab: more solids | the cube with a corner cut off and the frame are restored in step 0, since they carry the lesson (2 stays, a hole gives 0); pentagonal prism and octahedron left out, they only repeat "2" |
+| Text: painted-cube counts | restored, step 1 |
+| Text: quick net test | restored, step 5, with the case it misses (a row of four with both other squares on one side) |
+| Text: cap on the sides for other solids | restored, step 3, limited to convex solids; the octahedron shows that the cap is not always reached |
+| Weaker: "at most 6 sides" given before the search | the reason now follows the lab |
+
+Errors corrected: two of the four real nets in the old quiz were the same net (one turned by 90°); pressing Check several times counted the same answer several times; the plane position in steps 2 and 3 read 30 instead of 0.3 once its slider was moved.
+- A separate agent compared the old and new pages in a browser on 2026-12-24. Corrected afterwards: normal and space diagonal are explained in step 2, false nets can leave more than one face open, the slice error is no longer shown as 0, the last link goes to the space diagonal page, and the slanted cut opens at an angle where it can be seen.

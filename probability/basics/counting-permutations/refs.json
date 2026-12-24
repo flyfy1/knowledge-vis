@@ -50,7 +50,11 @@
    "from": "genetics-probability",
    "links": [
     {
-     "from": null,
+     "from": "step5",
+     "to": "step3"
+    },
+    {
+     "from": "step4",
      "to": "step3"
     }
    ]

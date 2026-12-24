@@ -45,6 +45,7 @@ for (const n of [5, 6, 7]) { let same = 0; for (let k = 0; k < 200; k++) {
   if (q.same) { same++; const look = d => { const L = d.path.length, b = d.bend < 0 ? -1 : Math.min(d.bend, L - 1 - d.bend); return JSON.stringify([d.path.slice().sort((x, y) => x - y), b]); };
     ok(look(q.A) !== look(q.B), '"same" pair is drawn two visibly different ways'); } }
   ok(same > 60 && same < 140, 'about half the questions are "same" for C' + n); }
+for (const n of [5, 6, 7]) { let same = 0; for (let k = 0; k < 20; k++) same += M.question(n, k).same ? 1 : 0; ok(same >= 6 && same <= 14, 'always pressing one answer does not pay, n = ' + n + ': ' + same); }
 ok(M.question(6, 3).same === M.question(6, 3).same && JSON.stringify(M.question(6, 3).A.path) === JSON.stringify(M.question(6, 3).A.path), 'questions are reproducible');
 
 // ---- step 3: Wiener index and the boiling-point trend ----

@@ -89,8 +89,8 @@ function spacetime(ctx, W, o) {
   const x = v => P.l + (v - o.xMin) * o.s, y = v => P.b - (v - o.tMin) * o.s;
   ctx.save(); ctx.lineWidth = 1; ctx.font = '11px system-ui,sans-serif'; ctx.fillStyle = C.muted;
   const step = o.s >= 22 ? 1 : 2;
-  for (let v = Math.ceil(o.xMin); v <= o.xMax; v++) { ctx.strokeStyle = v === 0 ? C.axis : C.grid; ctx.beginPath(); ctx.moveTo(x(v), P.t); ctx.lineTo(x(v), P.b); ctx.stroke(); if (v % step === 0) { ctx.textAlign = 'center'; ctx.fillText(String(v), x(v), P.b + 15); } }
-  for (let v = Math.ceil(o.tMin); v <= o.tMax; v++) { ctx.strokeStyle = v === 0 ? C.axis : C.grid; ctx.beginPath(); ctx.moveTo(P.l, y(v)); ctx.lineTo(P.r, y(v)); ctx.stroke(); if (v % step === 0) { ctx.textAlign = 'right'; ctx.fillText(String(v), P.l - 6, y(v) + 4); } }
+  for (let v = Math.ceil(o.xMin); v <= o.xMax; v++) { ctx.strokeStyle = v === 0 ? C.axis : C.grid; ctx.beginPath(); ctx.moveTo(x(v), P.t); ctx.lineTo(x(v), P.b); ctx.stroke(); if (v % step === 0) { ctx.textAlign = 'center'; ctx.fillText(String(v).replace('-', '−'), x(v), P.b + 15); } }
+  for (let v = Math.ceil(o.tMin); v <= o.tMax; v++) { ctx.strokeStyle = v === 0 ? C.axis : C.grid; ctx.beginPath(); ctx.moveTo(P.l, y(v)); ctx.lineTo(P.r, y(v)); ctx.stroke(); if (v % step === 0) { ctx.textAlign = 'right'; ctx.fillText(String(v).replace('-', '−'), P.l - 6, y(v) + 4); } }
   ctx.restore();
   if (o.title) title(ctx, o.title, 8, P.t - 12, W - 16);
   return { x, y, P };
@@ -186,7 +186,7 @@ function draw2() {
   const b = num('b2'), tg = num('t2'), f = M.carFlash(b, L2);
   $('b2v').textContent = fix(b); $('t2v').textContent = fix(tg) + ' s';
   const c = $('c2'), Wc = Math.max(240, c.clientWidth || 600);
-  const s = Math.min((Wc - 56) / (X2[1] - X2[0]), 54), strip = 64, H = Math.round(s * (T2[1] - T2[0]) + strip + 92);
+  const s = Math.min((Wc - 56) / (X2[1] - X2[0]), 42), strip = 64, H = Math.round(s * (T2[1] - T2[0]) + strip + 92);
   const { ctx, W } = fitCanvas(c, H);
   const ox = Math.max(36, (W - s * (X2[1] - X2[0])) / 2);
   // strip: the car at ground time t
@@ -252,7 +252,7 @@ function draw4() {
   $('b4v').textContent = fix(b); $('d4v').textContent = fix(D, 1);
   const c = $('c4'), Wc = Math.max(240, c.clientWidth || 600);
   const xr = [-0.6, D + 0.6], tr = [0, T + 0.4];
-  const s = Math.min((Wc - 60) / (xr[1] - xr[0]), 380 / (tr[1] - tr[0]), 60), H = Math.round(s * (tr[1] - tr[0]) + 40 + 110);
+  const s = Math.min((Wc - 60) / (xr[1] - xr[0]), 290 / (tr[1] - tr[0]), 60), H = Math.round(s * (tr[1] - tr[0]) + 40 + 110);
   const { ctx, W } = fitCanvas(c, H);
   const ox = Math.max(36, (W - s * (xr[1] - xr[0])) / 2);
   const m = spacetime(ctx, W, { ox, top: 32, s, xMin: xr[0], xMax: xr[1], tMin: tr[0], tMax: tr[1], title: t('c4') });
@@ -315,7 +315,7 @@ function draw5() {
 }
 
 /* ---------- step 6: energy ---------- */
-const kFmt = lg => { const v = Math.pow(10, lg); return v >= 1 ? trim(v.toPrecision(3)) : trim(v.toPrecision(2)); };
+const kFmt = lg => { return trim(Math.pow(10, lg).toPrecision(3)); };
 function draw6() {
   const lg = num('k6'), K = Math.pow(10, lg), km = K / M.ME, br = M.betaFromK(km), bc = M.betaClassical(km);
   $('k6v').textContent = kFmt(lg) + ' MeV';

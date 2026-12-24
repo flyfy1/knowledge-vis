@@ -4,13 +4,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>线性变换：矩阵、行列式与算例</title>
+  <title>线性变换（线性映射）：矩阵、行列式与算例</title>
   <link rel="stylesheet" href="../../../lesson-shell.css?v=20261116">
-  <link rel="stylesheet" href="style.css?v=20261223a">
+  <link rel="stylesheet" href="style.css?v=20261224a">
   <link rel="stylesheet" href="../../../page-provenance.css">
-  <script src="i18n.js?v=20261224a"></script>
+  <script src="i18n.js?v=20261224b"></script>
 
-<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261224a">
+<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261224b">
 </head>
 <body>
   <header class="site-head">
@@ -20,7 +20,7 @@
       <h1 data-i18n="pageTitle">二维线性变换 · 基向量怎样带着整个平面走</h1>
       <p class="tagline" data-i18n="tagline">把平面上的每个点都看成两根基向量的组合。拖动矩阵，亲眼看见网格被拉伸、剪切或翻面；行列式读出面积怎样变，退化时一整片平面怎样压成一条线。</p>
       <p class="tagline" style="margin-top:10px" data-i18n="provenance">本页用纯二维实矩阵讲解基向量、行列式与可逆性；数值读数四舍五入，计算仍用浮点真值。</p>
-      <details class="page-provenance" data-developer="Alberto (Muse)" data-edition="muse-linear-transform-20261029" data-source-revision="648f262bacac94aac38448797d0c332d1eb4a03f" data-model="model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6" data-thinking="thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"><summary><span class="provenance-zh" lang="zh-CN">Alberto (Muse) 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Alberto (Muse) · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">模型：model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6 · 思考深度：thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable</span><span class="provenance-en" lang="en">Model: model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6 · Thinking: thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable</span></p><p><span class="provenance-zh" lang="zh-CN">范围：从零写出二维线性变换课：网格变形、基向量记账、行列式读面积、可逆与坍缩、组合顺序。</span><span class="provenance-en" lang="en">Scope: Wrote the 2D linear-map lesson from scratch: grid deformation, basis bookkeeping, determinant as area, invertible vs collapsed maps, composition order.</span></p><p><span class="provenance-zh" lang="zh-CN">建页提交未写 Built-By；作者由站长于 2026-11-09 确认，记在 authorship/overrides.json。</span><span class="provenance-en" lang="en">The creating commit has no Built-By; the site owner confirmed the author on 2026-11-09 (recorded in authorship/overrides.json).</span></p><p>muse-linear-transform-20261029 · <a href="https://github.com/flyfy1/knowledge-vis/commit/648f262bacac94aac38448797d0c332d1eb4a03f"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 648f262b</a></p></details>
+      <details class="page-provenance" data-developer="Alberto (Muse)" data-edition="muse-linear-transform-20261029" data-source-revision="1b2102fd1c26dffe926851461487f85f9a689ec8" data-model="model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6" data-thinking="thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"><summary><span class="provenance-zh" lang="zh-CN">Alberto (Muse) 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Alberto (Muse) · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">模型：model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6 · 思考深度：thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable</span><span class="provenance-en" lang="en">Model: model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6 · Thinking: thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable</span></p><p><span class="provenance-zh" lang="zh-CN">范围：从零写出二维线性变换课：网格变形、基向量记账、行列式读面积、可逆与坍缩、组合顺序。</span><span class="provenance-en" lang="en">Scope: Wrote the 2D linear-map lesson from scratch: grid deformation, basis bookkeeping, determinant as area, invertible vs collapsed maps, composition order.</span></p><p><span class="provenance-zh" lang="zh-CN">建页提交未写 Built-By；作者由站长于 2026-11-09 确认，记在 authorship/overrides.json。</span><span class="provenance-en" lang="en">The creating commit has no Built-By; the site owner confirmed the author on 2026-11-09 (recorded in authorship/overrides.json).</span></p><p>muse-linear-transform-20261029 · <a href="https://github.com/flyfy1/knowledge-vis/commit/1b2102fd1c26dffe926851461487f85f9a689ec8"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 1b2102fd</a></p></details>
     </div>
     <div class="lang-toggle" id="langToggle" role="group" aria-label="Language"><button type="button" data-lang="zh">中</button><button type="button" data-lang="en">EN</button></div>
   </header>
@@ -40,7 +40,8 @@
       <div class="step-inner">
         <p class="step-kicker" data-i18n="s0k">第 0 步 · 钩子</p>
         <h2 data-i18n="s0t">什么是线性变换？</h2>
-        <p class="explain" data-i18n-html="s0a"><strong>线性变换</strong>（也叫<strong>线性映射</strong>）是移动向量的一种规则 T，它保持两件事：T(u + v) = T(u) + T(v)，以及对任意数 c 有 T(cu) = cT(u)。在平面上，每个这样的规则都等于乘一个 2 × 2 矩阵：第一列是 (1, 0) 的去处，第二列是 (0, 1) 的去处。</p>
+        <p class="explain" data-i18n-html="s0a"><strong>线性变换</strong>（也叫<strong>线性映射</strong>）是移动向量的一种规则 T，它保持两件事：T(u + v) = T(u) + T(v)，以及对任意数 k 有 T(ku) = kT(u)。在平面上，每个这样的规则都等于乘一个 2 × 2 矩阵：第一列是 (1, 0) 的去处，第二列是 (0, 1) 的去处。</p>
+        <p class="explain" data-i18n-html="s0det">下表最后一列是行列式：每一块面积变成原来的几倍；如果平面被翻了面，就带负号。第 2 步会说明原因。</p>
         <table class="cmp"><thead><tr><th scope="col" data-i18n="mtH1">变换</th><th scope="col" data-i18n="mtH2">矩阵（逐行写）</th><th scope="col" data-i18n="mtH3">行列式</th></tr></thead><tbody><tr><th scope="row" data-i18n-html="mt1">恒等（什么都不动）</th><td data-i18n-html="mt1a">[[1, 0], [0, 1]]</td><td data-i18n-html="mt1b">1</td></tr><tr><th scope="row" data-i18n-html="mt2">放大 k 倍</th><td data-i18n-html="mt2a">[[k, 0], [0, k]]</td><td data-i18n-html="mt2b">k²</td></tr><tr><th scope="row" data-i18n-html="mt3">逆时针旋转 θ</th><td data-i18n-html="mt3a">[[cos θ, −sin θ], [sin θ, cos θ]]</td><td data-i18n-html="mt3b">1</td></tr><tr><th scope="row" data-i18n-html="mt4">关于 x 轴反射</th><td data-i18n-html="mt4a">[[1, 0], [0, −1]]</td><td data-i18n-html="mt4b">−1</td></tr><tr><th scope="row" data-i18n-html="mt5">水平剪切 k</th><td data-i18n-html="mt5a">[[1, k], [0, 1]]</td><td data-i18n-html="mt5b">1</td></tr><tr><th scope="row" data-i18n-html="mt6">投影到 x 轴</th><td data-i18n-html="mt6a">[[1, 0], [0, 0]]</td><td data-i18n-html="mt6b">0</td></tr></tbody></table>
         <h3 class="sub" data-i18n="s0h">四个数，拖动整个平面</h3>
         <p class="explain" data-i18n-html="s0e">矩阵 <strong>A</strong> 不需要逐点告诉平面怎么走：只要说清楚两根基向量 <strong>e₁=(1,0)</strong>、<strong>e₂=(0,1)</strong> 去了哪里，所有网格点就跟着被决定。拖动四个数，看网格、两个基向量和单位正方形一起变。网格线始终平行、等距，所以单靠矩阵画不出近大远小，见<a href="../../../arts/visual/how-perspective-works/#ch4">《一张平的画，为什么看着有远近？》第 4 章</a>。</p>
@@ -52,9 +53,17 @@
           <label><span>c <output id="c-val">−0.20</output></span><input id="c" type="range" min="-2" max="2" step="0.05" value="-0.2"></label>
           <label><span>d <output id="d-val">0.80</output></span><input id="d" type="range" min="-2" max="2" step="0.05" value="0.8"></label>
         </div>
-        <div class="btn-row"><button class="btn" data-preset="identity" data-i18n="pIdentity">单位矩阵</button><button class="btn" data-preset="shear" data-i18n="pShear">剪切</button><button class="btn" data-preset="flip" data-i18n="pFlip">翻面</button><button class="btn" data-preset="reset" data-i18n="pReset">回到示例</button></div>
+        <div class="btn-row"><button class="btn" data-preset="identity" data-i18n="pIdentity">单位矩阵</button><button class="btn" data-preset="rotate" data-i18n="pRotate">旋转 45°</button><button class="btn" data-preset="stretch" data-i18n="pStretch">拉伸</button><button class="btn" data-preset="shear" data-i18n="pShear">剪切</button><button class="btn" data-preset="flip" data-i18n="pFlip">翻面</button><button class="btn" data-preset="reset" data-i18n="pReset">回到示例</button></div>
         <p class="readout" id="grid-readout"></p>
         <p class="hint" data-i18n-html="s0hint">先盯住橙色 Ae₁ 与粉色 Ae₂：它们是变换的两根“方向尺”。任意点都由它们按坐标合成。下一步把这笔账写出来。</p>
+        <h3 class="sub" data-i18n="s0ruleH">哪些规则是线性的？试三个</h3>
+        <p class="explain" data-i18n-html="s0rule">下面三个规则都先用矩阵 [[1.2, 0.5], [−0.3, 1]]。第二个在矩阵之后把所有点平移 (0.8, 0.5)；第三个在矩阵之后不平移，而是把平面稍微掰弯。输入固定为 u = (1, 0.5) 和 v = (0.5, 1)。求 T(u) + T(v) 时，把两根箭头首尾相接，终点用白圈标出。规则如果是线性的，每个实心点都会落在同色的圈里。</p>
+        <div class="stage"><canvas id="rule-canvas" height="430" role="img" data-i18n-aria="ruleAria" aria-label="所选规则作用后的网格，比较 T(u + v) 与 T(u) + T(v)、T(ku) 与 kT(u)"></canvas></div>
+        <p class="legend"><span><i class="sw cyan"></i><span data-i18n="ruleLgUV">T(u) 和 T(v)</span></span><span><i class="sw dot"></i><span data-i18n="ruleLgSum">白点：T(u + v)</span></span><span><i class="sw ring"></i><span data-i18n="ruleLgSum2">白圈：T(u) + T(v)</span></span><span><i class="sw pink"></i><span data-i18n="ruleLgK">粉点：T(ku)；粉圈：kT(u)</span></span></p>
+        <div class="btn-row"><button class="btn" data-rule="matrix" data-i18n="ruleMatrix">只用矩阵</button><button class="btn" data-rule="shift" data-i18n="ruleShift">矩阵，再平移</button><button class="btn" data-rule="bend" data-i18n="ruleBend">矩阵，再掰弯</button></div>
+        <div class="controls one"><label><span data-i18n="ruleKL">k：u 的倍数</span><output id="rule-k-val">2.00</output><input id="rule-k" type="range" min="-2" max="2" step="0.25" value="2"></label></div>
+        <p class="readout" id="rule-readout" aria-live="polite"></p>
+        <p class="hint" data-i18n-html="s0ruleHint">试一试：选“只用矩阵”，拖动 k，两个实心点始终在圈里。换成平移：白点偏出 0.94，正好是平移的长度；粉点只在 k = 1 时落进圈里。再换成掰弯：原点不动，白点仍然偏出。所以“原点不动”是必要的，但还不够。</p>
         <a class="btn primary" href="#step1" data-i18n="start">开始探索 ↓</a>
       </div>
     </section>
@@ -71,7 +80,7 @@
           <label><span data-i18n="yLab">y：e₂ 的份数</span><output id="y-val">0.80</output><input id="y-coord" type="range" min="-2.5" max="2.5" step="0.05" value="0.8"></label>
         </div>
         <p class="readout" id="basis-readout"></p>
-        <p class="hint" data-i18n-html="s1hint">这就是线性：A(xe₁+ye₂)=xAe₁+yAe₂。知道基向量的去向，就知道整个平面的去向；原点仍在原点，因为没有额外平移。</p>
+        <p class="hint" data-i18n-html="s1hint">这就是线性：A(xe₁+ye₂)=xAe₁+yAe₂。知道基向量的去向，就知道整个平面的去向；原点仍在原点，因为没有额外平移。设 A = [[a, b], [c, d]]，就得到矩阵乘向量的算法：Ap = x·(a, c) + y·(b, d) = (ax + by, cx + dy)。</p>
       </div>
     </section>
 
@@ -84,6 +93,12 @@
         <div class="stage split-stage"><canvas id="det-canvas" height="320" role="img" data-i18n-aria="detAria" aria-label="单位正方形和变换后的平行四边形"></canvas><div class="det-meter"><div class="meter-label" data-i18n="areaLabel">单位正方形 → 变换后的平行四边形</div><div class="meter"><span id="area-meter"></span></div><p id="det-readout" class="big-readout"></p><p id="orientation-readout"></p></div></div>
         <div class="btn-row"><button class="btn" data-preset="positive" data-i18n="detPositive">正向：det &gt; 0</button><button class="btn" data-preset="negative" data-i18n="detNegative">翻面：det &lt; 0</button><button class="btn" data-preset="zero" data-i18n="detZero">零面积：det = 0</button></div>
         <p class="hint" data-i18n-html="s2hint">面积不是“看起来差不多”：它由两根输出基向量张成的平行四边形精确决定。det=2 就是面积变两倍，det=−1 是等面积但反向。</p>
+        <h3 class="sub" data-i18n="s2swH">行列式什么时候变号？</h3>
+        <p class="explain" data-i18n-html="s2sw">这里 Ae₁ 固定不动：长 1.4，指向 30°。让长 1.2 的 Ae₂ 绕原点转，θ 是它所指的方向。虚线字母 F 是原来的，实线的是它变换后的样子。</p>
+        <div class="stage"><canvas id="swing-canvas" height="340" role="img" data-i18n-aria="swingAria" aria-label="Ae₂ 转动时单位正方形和字母 F 的像，以及 det A 随 θ 变化的曲线"></canvas></div>
+        <div class="controls one"><label><span data-i18n="swingL">θ：Ae₂ 的方向</span><output id="swing-th-val">80°</output><input id="swing-th" type="range" min="0" max="360" step="5" value="80"></label></div>
+        <p class="readout" id="swing-readout" aria-live="polite"></p>
+        <p class="hint" data-i18n-html="s2swHint">试一试：让 θ 慢慢越过 210°。正方形越来越扁，正好 210° 时成为线段，再张开时 F 已经反了。所以 det A 不是从正数直接跳到负数，而是要经过 0：两根箭头共线时（30° 和 210°）它就是 0。两根箭头垂直时它最大，为 1.4 × 1.2 = 1.68。</p>
       </div>
     </section>
 
@@ -91,13 +106,19 @@
       <div class="step-inner">
         <p class="step-kicker" data-i18n="s3k">第 3 步 · 可逆性</p>
         <h2 data-i18n="s3t">det = 0：平面被压成一条线</h2>
-        <p class="explain" data-i18n-html="s3e">当 det=0，两根输出基向量落在同一条线上，单位正方形的面积变成 0。（如果四个数全是 0，所有点都落到原点。）许多不同输入会落在同一个结果上，信息无法从结果唯一找回。det≠0 时才存在逆矩阵。</p>
+        <p class="explain" data-i18n-html="s3e">当 det=0，两根输出基向量落在同一条线上，单位正方形的面积变成 0。（如果四个数全是 0，所有点都落到原点。）许多不同输入会落在同一个结果上，信息无法从结果唯一找回。det≠0 时才存在逆矩阵，因为公式里要除以 det A：A⁻¹ = (1/det A)·[[d, −b], [−c, a]]。</p>
         <div class="stage"><canvas id="inverse-canvas" height="360" role="img" data-i18n-aria="inverseAria" aria-label="可逆与退化矩阵的网格"></canvas></div>
         <div class="btn-row"><button class="btn" id="invert-btn" data-i18n="invertBtn">试着反变换</button><button class="btn" id="invert-reset" data-i18n="invertReset">清空</button></div>
         <p class="readout" id="inverse-readout"></p>
         <div class="cards"><article class="card"><h3 data-i18n="invCard1H">det ≠ 0</h3><p data-i18n="invCard1">两根输出基向量不共线，每个结果都有唯一的输入；逆矩阵存在。</p></article><article class="card"><h3 data-i18n="invCard2H">det = 0</h3><p data-i18n="invCard2">两根输出基向量落在同一条线上，信息被压扁；不同输入可能撞到同一个结果。</p></article></div>
         <p class="hint" data-i18n-html="s3hint">把“能不能倒回去”先看成几何问题：网格有没有被压扁？行列式提供了同一个问题的一个数字答案。</p>
         <p class="explain" data-i18n-html="s3near">行列式不是 0、但离 0 很近时，理论上能倒回去，实际却很不可靠。例如 [[1, 1.8], [0.5, 1]] 的行列式只有 0.1，逆矩阵是 [[10, −18], [−5, 10]]。结果的第二个坐标只要量错 0.01，倒推出的点就会偏移 (−0.18, 0.10)。解方程组时也会遇到同样的事：两条直线越接近平行，交点越不稳定，见<a href="../../algebra/simultaneous-equations/#step4">方程组第 4 步</a>。</p>
+        <h3 class="sub" data-i18n="s3labH">小误差会被放大多少？</h3>
+        <p class="explain" data-i18n-html="s3lab">这里的矩阵是 A = [[1, s], [0.5, 1]]，所以 det A = 1 − 0.5s；s = 1.8 就是上面的例子。Ap 周围的小圆表示最多 0.1 的测量误差。用 A⁻¹ 把它送回去，就成了 p 周围的橙色区域：真正的起点可能在其中任何一处。</p>
+        <div class="stage"><canvas id="near-canvas" height="340" role="img" data-i18n-aria="nearAria" aria-label="Ap 周围的误差圆，以及倒推回去后变成的形状"></canvas></div>
+        <div class="controls one"><label><span data-i18n="nearL">s：A 右上角的数</span><output id="near-s-val">1.0</output><input id="near-s" type="range" min="0" max="3" step="0.1" value="1"></label></div>
+        <p class="readout" id="near-readout" aria-live="polite"></p>
+        <p class="hint" data-i18n-html="s3labHint">试一试：把 s 从 0 拖向 2。Ap 的误差一直没变，倒推出的点最多偏多少却在增大：s = 0 时 0.13，s = 1 时 0.36，s = 1.8 时 2.34。到 s = 2，一整条直线上的点都落到 Ap。超过 2 以后又有逆矩阵了，只是平面翻了面。</p>
       </div>
     </section>
 
@@ -105,11 +126,13 @@
       <div class="step-inner">
         <p class="step-kicker" data-i18n="s4k">第 4 步 · 组合与自测</p>
         <h2 data-i18n="s4t">先做 A，再做 B：顺序真的会改变结果</h2>
-        <p class="explain" data-i18n-html="s4e">两个矩阵连续作用时，右边的先做：<strong>BAp</strong> 表示先 A 后 B。一般情况下 AB≠BA；画面中的同一个点会落在不同位置。这里 A 是你在第 0 步设定的矩阵，B 固定为 [[0.80, −0.30], [0.45, 1.10]]，p = (1.25, 0.80)。</p>
+        <p class="explain" data-i18n-html="s4e">两个矩阵连续作用时，右边的先做：<strong>BAp</strong> 表示先 A 后 B。一般情况下 AB≠BA；画面中的同一个点会落在不同位置。这里 A 是你在第 0 步设定的矩阵，B 一开始是 [[0.80, −0.30], [0.45, 1.10]]，p = (1.25, 0.80)。你也可以把 B 换成转 90° 或转 180°。</p>
         <div class="stage"><canvas id="compose-canvas" height="320" role="img" data-i18n-aria="composeAria" aria-label="先做 A 再做 B 与相反顺序的比较"></canvas></div>
         <div class="btn-row"><button class="btn active" id="order-ab" data-i18n="orderAB">A → B</button><button class="btn" id="order-ba" data-i18n="orderBA">B → A</button></div>
+        <div class="btn-row"><button class="btn active" data-b="example" data-i18n="bExample">B：示例矩阵</button><button class="btn" data-b="quarter" data-i18n="bQuarter">B：转 90°</button><button class="btn" data-b="half" data-i18n="bHalf">B：转 180°</button></div>
         <p class="readout" id="compose-readout"></p>
-        <div class="quiz" id="quiz"><h3 data-i18n="quizH">小测：A = [[1.20, 0.35], [−0.20, 0.80]] 时，det A 是多少？</h3><div class="btn-row"><button class="btn quiz-option" data-answer="1.03" data-i18n="quizA">1.03</button><button class="btn quiz-option" data-answer="0.83" data-i18n="quizB">0.83</button><button class="btn quiz-option" data-answer="-1.00" data-i18n="quizC">−1.00</button></div><p class="readout" id="quiz-feedback"></p></div>
+        <p class="hint" data-i18n-html="s4hint">试一试：每换一个 B，都把两种顺序各看一次。B 是转 180° 时，不管第 0 步把 A 设成什么，两个终点总是相同，因为转 180° 就是把每个向量乘以 −1。B 是转 90° 时，两个终点通常不同。</p>
+        <div class="quiz" id="quiz"><h3 data-i18n="quizH">小测：A = [[2, 1], [0.5, −1]] 时，det A 是多少？</h3><div class="btn-row"><button class="btn quiz-option" data-answer="size" data-i18n="quizA">2.5</button><button class="btn quiz-option" data-answer="plus" data-i18n="quizB">−1.5</button><button class="btn quiz-option" data-answer="ok" data-i18n="quizC">−2.5</button></div><p class="readout" id="quiz-feedback"></p></div>
         <div class="cards"><article class="card"><h3 data-i18n="final1H">矩阵就是规则</h3><p data-i18n="final1">只要知道两根基向量去了哪里，线性变换对整个平面的作用就被决定了。</p></article><article class="card"><h3 data-i18n="final2H">行列式就是账本</h3><p data-i18n="final2">它记录面积倍率和方向是否翻转；det 为零时，账本显示信息丢失。</p></article><article class="card"><h3 data-i18n="final3H">下一站：特征方向</h3><p data-i18n-html="final3">许多矩阵会让某些方向留在原来的直线上，那里的向量只会伸长、缩短或反向，这就是<a href="../eigenvectors/#step1">特征向量</a>。本页的示例矩阵没有这样的方向，“翻面”预设有两个。</p></article></div>
         <p class="finale" data-i18n-html="finale">从一张网格到一条线，线性代数一直在做同一件事：选择一组基，追踪它们的去向，再用代数把几何变化记账。</p>
       </div>
@@ -138,11 +161,11 @@
         <h3 class="sub" data-i18n="q1">线性映射和线性变换是一回事吗？</h3>
         <p class="explain" data-i18n-html="a1">通常是。有些书把“变换”留给从一个空间到它自身的映射，例如从平面到平面，一般情形则叫“映射”。</p>
         <h3 class="sub" data-i18n="q2">怎样判断一个规则是不是线性的？</h3>
-        <p class="explain" data-i18n-html="a2">检验两个条件：T(u + v) = T(u) + T(v)，以及 T(cu) = cT(u)。可以先看原点：如果 T(0) 不是 0，就不是线性的。但只通过这一关说明不了什么：(x, y) → (x², y) 保持原点不动，却不是线性的。</p>
+        <p class="explain" data-i18n-html="a2">检验两个条件：T(u + v) = T(u) + T(v)，以及 T(ku) = kT(u)。可以先看原点：如果 T(0) 不是 0，就不是线性的。但只通过这一关说明不了什么：(x, y) → (x², y) 保持原点不动，却不是线性的。第 0 步有三个规则可以试。</p>
         <h3 class="sub" data-i18n="q3">把所有点向右移 2 是线性的吗？</h3>
         <p class="explain" data-i18n-html="a3">不是，它把 (0, 0) 送到 (2, 0)。这种平移，不论单独做还是接在线性变换之后，都叫<strong>仿射</strong>变换。计算机图形学的做法是多加一个等于 1 的坐标，再用 3 × 3 矩阵。</p>
         <h3 class="sub" data-i18n="q4">y = mx + b 在这个意义上是线性的吗？</h3>
-        <p class="explain" data-i18n-html="a4">只有 b = 0 时才是。不管 b 是多少，图像都是直线，但加上 b 就破坏了 T(cu) = cT(u)。</p>
+        <p class="explain" data-i18n-html="a4">只有 b = 0 时才是。不管 b 是多少，图像都是直线，但加上 b 就破坏了 T(ku) = kT(u)。</p>
         <h3 class="sub" data-i18n="q5">行列式为 0 时丢了什么？</h3>
         <p class="explain" data-i18n-html="a5">不同的点会落到一起。第 2 步的预设 [[1, 1], [2, 2]] 把 (1, 0) 和 (0, 1) 都送到 (1, 2)，把整个平面压到直线 y = 2x 上。只看结果，无法知道原来是哪个点。</p>
         <h3 class="sub" data-i18n="q6">每个矩阵都能拆成更简单的动作吗？</h3>
@@ -170,7 +193,8 @@
 </section>
   <footer class="site-foot"><span data-i18n="foot">knowledge.integ.life · 二维线性变换 Linear Maps</span></footer>
   <script src="../../../canvas-label-guard.js"></script>
-  <script src="app.js?v=20261224a"></script>
-<script defer src="../../../site-nav.js?v=sn-20261224a"></script>
+  <script src="model.js?v=20261224b"></script>
+  <script src="app.js?v=20261224b"></script>
+<script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>
 </html>

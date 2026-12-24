@@ -15,7 +15,7 @@
   ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261224a",
+  "version": "20261224b",
   "provenanceNote": {
     "zh": "由 Claude 于 2026-12-23 写成。数字对照世界银行、经合组织、中美统计机构和论文写作；部分论文只读了摘要，逐条见 BRIEF.md。同日由另一个 Claude 独立审校。",
     "en": "Written by Claude on 2026-12-23. Figures were written against the World Bank, the OECD, the Chinese and US statistical offices and the papers themselves; some papers were read only as abstracts, itemised in BRIEF.md. Reviewed the same day by a separate Claude."

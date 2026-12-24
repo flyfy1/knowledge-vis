@@ -430,7 +430,6 @@ window.KNOWLEDGE_ESSAYS = [
   "how-film-editing-works",
   "what-killed-the-dinosaurs",
   "what-is-eulers-number",
-  "what-blood-pressure-means",
   "how-gravity-bends-time",
   "how-leverage-cuts-both-ways",
   "how-a-trade-gets-done",
@@ -1229,9 +1228,9 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "genetics-probability",
-    title: { zh: "遗传与概率 · 从配子到表型", en: "Genetics & Probability · From Gametes to Phenotypes" },
-    desc: { zh: "从等位基因分离到 Punnett 方格、独立分配和条件概率，亲手把 3:1 与 9:3:3:1 拆成一条可追踪的因果链。", en: "Trace segregation, Punnett squares, independent assortment and conditional probability until 3:1 and 9:3:3:1 become causal, recomputable outcomes." },
-    tags: [{ zh: "孟德尔遗传", en: "Mendelian Genetics" }, { zh: "Punnett 方格", en: "Punnett Squares" }, { zh: "条件概率", en: "Conditional Probability" }],
+    title: { zh: "孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率）", en: "Punnett Squares and Probability: Why 3:1 and 9:3:3:1?" },
+    desc: { zh: "用庞纳特方格（棋盘法）算遗传概率：基因分离定律为什么给出 3:1，自由组合定律为什么给出 9:3:3:1。附配子写法、测交、重组率、由表型倒推基因型和例题。", en: "Use a Punnett square to see why Aa × Aa gives a 3:1 ratio and two genes give 9:3:3:1. List gametes, run a test cross and work back from phenotype to genotype." },
+    tags: [{ zh: "孟德尔遗传", en: "Mendelian Genetics" }, { zh: "庞纳特方格", en: "Punnett Squares" }, { zh: "条件概率", en: "Conditional Probability" }],
     category: "probability", subtopic: "basics", stage: "senior", status: "live", path: "probability/basics/genetics-probability/", created: "2026-10-29"
   },
   {
@@ -1337,7 +1336,7 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "linear-transform",
-    title: { zh: "二维线性变换 · 矩阵如何挪动平面", en: "2D Linear Transformations · How Matrices Move the Plane" },
+    title: { zh: "线性变换（线性映射）：矩阵、行列式与算例", en: "Linear Map (Linear Transformation): Matrix and Examples" },
     desc: { zh: "线性变换保持向量的加法和数乘，在平面上等于乘一个 2 × 2 矩阵。拖动矩阵看网格变形，并用算例学会求像、行列式、逆矩阵和复合。", en: "A linear map, or linear transformation, keeps vector sums and multiples intact. Drag a 2 × 2 matrix, watch the grid move, and work out images and inverses." },
     tags: [{ zh: "矩阵", en: "Matrices" }, { zh: "行列式", en: "Determinants" }, { zh: "基向量", en: "Basis Vectors" }],
     category: "math", subtopic: "linear-algebra", stage: "university", status: "live", path: "math/linear-algebra/linear-transform/", created: "2026-10-29"
@@ -1501,11 +1500,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "activation-energy",
-    title: { zh: "活化能 · 反应要翻过的那座山", en: "Activation Energy · The Hill a Reaction Has to Climb" },
-    desc: { zh: "反应物要先爬上一座能量山才能变成生成物：山多高、有多少分子爬得上去，决定了反应有多快。", en: "Reactants must climb an energy hill before they become products: how high the hill is, and how many molecules can climb it, decides how fast the reaction goes." },
-    tags: [{ zh: "化学", en: "Chemistry" }],
-    category: "chemistry", subtopic: "reactions", stage: "senior", status: "live", path: "chemistry/reactions/activation-energy/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/activation-energy/" }
+    title: { zh: "活化能是什么？定义、能量图与阿伦尼乌斯公式计算", en: "Activation Energy: Definition, Diagram and Arrhenius Equation" },
+    desc: { zh: "活化能是反应物变成生成物必须越过的能量门槛 Eₐ。用能量图看懂 Eₐ 和 ΔH，用阿伦尼乌斯公式由两个温度的速率常数算出活化能，并讲清升温和催化剂的作用。", en: "Activation energy is the minimum energy a collision needs to turn reactants into products. See it on an energy diagram, calculate it with the Arrhenius equation, and see what heat and catalysts do." },
+    tags: [{ zh: "活化能", en: "Activation Energy" }, { zh: "阿伦尼乌斯公式", en: "Arrhenius Equation" }, { zh: "催化剂", en: "Catalysts" }],
+    category: "chemistry", subtopic: "reactions", stage: "senior", status: "live", path: "chemistry/reactions/activation-energy/", created: "2026-10-30"
   },
   {
     slug: "blood-circulation",
@@ -2109,11 +2107,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "eye-vision",
-    title: { zh: "眼睛与眼镜 · 为什么近视要戴凹透镜", en: "The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens" },
-    desc: { zh: "眼睛是一台自带变焦的照相机：晶状体把光聚在视网膜上；聚到视网膜前面就是近视，凹透镜把焦点推回去。", en: "The eye is a camera with a built-in zoom: the lens focuses light on the retina; when focus lands in front of it you are short-sighted and a concave lens pushes it back." },
-    tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
-    category: "physics", subtopic: "optics", stage: "junior", status: "live", path: "physics/optics/eye-vision/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/eye-vision/" }
+    title: { zh: "近视为什么戴凹透镜？近视、远视、老花的原理与度数", en: "Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight" },
+    desc: { zh: "近视是光聚在视网膜前面，用凹透镜；远视和老花是聚在后面，用凸透镜。一张表分清三者，附远点与度数的换算例题、验光单怎么看，以及可以拖动的眼球图。", en: "Short sight focuses light in front of the retina and needs a concave lens; long sight and presbyopia need a convex one. A comparison table, dioptre examples and an eye you can adjust." },
+    tags: [{ zh: "近视", en: "Myopia" }, { zh: "眼镜度数", en: "Glasses Prescription" }, { zh: "眼睛", en: "Eye" }],
+    category: "physics", subtopic: "optics", stage: "junior", status: "live", path: "physics/optics/eye-vision/", created: "2026-10-30"
   },
   {
     slug: "gravitational-lensing",
@@ -3024,13 +3021,6 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "身体从没见过的病毒，免疫系统凭什么认得出来？从随机造受体、胸腺筛选、克隆扩增，讲到抗体越打越准、发炎发烧、过敏和自身免疫，最后读懂血常规里的白细胞。", en: "How does the immune system recognise a virus it has never met? Random receptors, clonal selection, fever, allergies, autoimmunity and blood counts explained." },
     tags: [{ zh: "免疫学", en: "Immunology" }, { zh: "过敏与自身免疫", en: "Allergy & Autoimmunity" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
     category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/how-the-immune-system-decides/", created: "2026-12-23"
-  },
-  {
-    slug: "what-blood-pressure-means",
-    title: { zh: "高压和低压是什么意思：血压的两个数字", en: "What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained" },
-    desc: { zh: "高压和低压是同一条压力波的顶和底。讲清血压为什么会高、血管怎么变硬和堵住、多少算高、降压的好处和坏处，以及在家怎么量才准，带五个可以拖动的模型。", en: "What systolic and diastolic mean, what counts as high in the US, Europe and China, why arteries stiffen and clog, and how to measure at home. Five models." },
-    tags: [{ zh: "血压", en: "Blood pressure" }, { zh: "血管", en: "Arteries" }, { zh: "临床试验", en: "Clinical trials" }, { zh: "长文", en: "Long-form Essay" }],
-    category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/what-blood-pressure-means/", created: "2026-12-24"
   },
   {
     slug: "what-exercise-changes",

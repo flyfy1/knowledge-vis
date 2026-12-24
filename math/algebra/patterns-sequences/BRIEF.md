@@ -25,3 +25,16 @@ Owner's decision: one edition per topic. The edition written in November by clau
 New: steps for finding a rule, matchstick examples, a table of common patterns, questions. The staircase of dots was a subject of the earlier lesson; its figure is new.
 Anchors 0 to 5 keep the subjects of the earlier lesson; 6 working backwards, 7 examples, 8 table, 9 questions.
 Source opened: Wikipedia: Dividing a circle into areas. Ids in app.js keep the numbers of the old edition.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with the earlier lesson at this address (0c43b0a30) and the retired edition.
+
+| Loss or fault | Now |
+|---|---|
+| Matchstick chains, with the first stick apart and three shapes | restored as one lab in step 7 |
+| From a number of sticks back to n | restored in the same lab |
+| How much each row adds to the staircase | restored in its readout |
+| "Step" and "difference" for one thing, never linked | linked at first use |
+| Powers in the English table of patterns | written out, as in Chinese |
+| Adding squares one by one with a button; side by side graph of three shapes | covered by the slider and the table |

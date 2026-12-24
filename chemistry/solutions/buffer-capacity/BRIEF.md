@@ -52,3 +52,15 @@ Recomputed and unchanged: 4.62, 5.06, 5.00, 4.79, 4.96, 3.05, 0.41 C, 0.08 C, 7.
 ## 2026-12-23 sources for the phosphate and blood numbers (Claude Code, claude-opus-5-6)
 
 Phosphate: Florida State University's table (from A. A. Green, J. Am. Chem. Soc. 55, 2331, 1933) gives an apparent pK2 of 7.20 at zero and 6.81 at 0.10 M total phosphate, so the page now says which concentration "about 6.8" belongs to. Blood: C. Higgins (acutecaretesting.org, 2008) gives about 1.2 mmol/L of dissolved CO2 in arterial plasma, a bicarbonate reference range of 22 to 28 mmol/L and an apparent pK of 6.1; 24 is the usual middle value.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+The note of 2026-12-23 that the four interactions already cover the buffer index was wrong: all of them start at 1:1.
+
+| Loss or fault | Now |
+|---|---|
+| Buffer index against pH, off-centre ratio, acid and base capacity | restored at the end of step 3 (index-lab.js) |
+| Where the ratio formula fails | the same lab: ratio to 0.01, C to 0.001 mol/L, true pH beside the formula |
+| What β means; protection in one direction | restored in step 3 and in the question on acid and base |
+| HA, A⁻ and conjugate base not explained | explained in the first paragraph |
+| Ammonium (pKa 9.25) outside the pKa slider of step 1 | slider to 10 |

@@ -4,6 +4,11 @@
  "refs": [
   {
    "from": "s2e",
+   "to": "day-night-rotation",
+   "anchor": "step4"
+  },
+  {
+   "from": "s2e",
    "to": "how-hurricanes-form",
    "anchor": "ch4"
   },
@@ -16,6 +21,11 @@
    "from": "s3b",
    "to": "how-ocean-currents-work",
    "anchor": "ch8"
+  },
+  {
+   "from": "s5e",
+   "to": "water-cycle",
+   "anchor": "step1"
   },
   {
    "from": "a2",

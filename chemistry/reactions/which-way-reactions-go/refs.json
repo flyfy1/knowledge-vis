@@ -138,12 +138,17 @@
    "anchor": "ch1"
   },
   {
-   "from": "ch10.p7",
+   "from": "ch10.p2",
    "to": "why-atoms-stick-together",
    "anchor": "ch7"
   },
   {
-   "from": "ch10.p7",
+   "from": "ch10.p8",
+   "to": "why-atoms-stick-together",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch10.p8",
    "to": "why-atoms-stick-together",
    "anchor": "ch9"
   },
@@ -154,6 +159,32 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "why-atoms-stick-together",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch3"
+    },
+    {
+     "from": "ch7",
+     "to": "ch10"
+    },
+    {
+     "from": "ch11",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "activation-energy",
+   "links": [
+    {
+     "from": "step8",
+     "to": "ch7"
+    }
+   ]
+  },
   {
    "from": "chemical-equilibrium",
    "links": [
@@ -203,7 +234,6 @@
   "thermodynamics",
   "entropy",
   "kinetic-theory",
-  "activation-energy",
   "acid-base-equilibrium",
   "dissolution-saturation",
   "reaction-rates",
@@ -211,7 +241,6 @@
   "electrochemistry",
   "why-batteries-hold-so-little",
   "photosynthesis",
-  "why-atoms-stick-together",
   "carbon-cycle"
  ],
  "bindings": [

@@ -48,7 +48,7 @@ s0k: "Step 0 · Rule one answer out"
 
 The seasons come from the **tilt of Earth’s axis**. The axis leans about **23.4°** from the perpendicular to Earth’s orbit and keeps the same direction all the way round the Sun. In June the northern hemisphere leans toward the Sun, the Sun climbs high and the days are long: summer. In December it leans away, the Sun stays low and the days are short: winter. The southern hemisphere has the opposite. Distance is not the cause: Earth is closest to the Sun in early January, in the middle of northern winter. {#s0a .explain}
 
-Can the Earth–Sun distance explain the seasons? Earth goes round the Sun once a year — its **orbit**. The orbit is an ellipse, but very nearly a circle: the closest point is called **perihelion**, the farthest **aphelion**. The closer Earth is, the more sunlight each square metre receives per second; that amount falls off with the square of the distance. "Sunlight strength" below always means the value at the top of the atmosphere (before air weakens it), compared with the value at the average distance. Drag the date or press "Play one year" to watch Earth's place on the orbit and the distance curve; then look at the readout's daily-average sunlight at 40° N and 40° S on the same day — two places exactly as far from the Sun. {#s0e .explain}
+Check it yourself. Earth goes round the Sun once a year — its **orbit**. The orbit is an ellipse, but very nearly a circle: the closest point is called **perihelion**, the farthest **aphelion**. The closer Earth is, the more sunlight each square metre receives per second; that amount falls off with the square of the distance. "Sunlight strength" below always means the value at the top of the atmosphere (before air weakens it), compared with the value at the average distance, about 150 million km, which is called one **astronomical unit (AU)**. Drag the date or press "Play one year" to watch Earth's place on the orbit and the distance curve; then look at the readout's daily-average sunlight at 40° N and 40° S on the same day — two places exactly as far from the Sun. {#s0e .explain}
 
 ::: html step0-2
 c0a: "Orbit seen from above (true proportions)"
@@ -244,6 +244,7 @@ m3: "Apr"
 s3readout: "{date}, {lat}: day length {len}; sunrise {rise}, sunset {set} (local solar time)."
 s3polarDay: "{date}, {lat}: polar day — the Sun stays above the horizon for all 24 hours."
 s3polarNight: "{date}, {lat}: polar night — the Sun never rises."
+s3same: "Here the day is 12 hours long all year."
 s3range: "Over the year, day length here runs from {min} to {max}."
 :::
 
@@ -271,7 +272,7 @@ tilt4: "What-if axial tilt ε"
 real4: "Back to the real tilt 23.44°"
 :::
 
-What to watch: drag the tilt to 0° first — both noon-height curves collapse onto one flat line and the subsolar point parks on the equator. Then increase it slowly: both curves swing more, always in opposite directions; the band swept by the subsolar point widens with the tropics, and the polar circles creep towards the equator. At 45° the tropics and the polar zones meet at ±45°. {#s4hint .hint i18n=text}
+What to watch: drag the tilt to 0° first — both noon-height curves collapse onto one flat line and the subsolar point parks on the equator. Then increase it slowly: both curves swing more, always in opposite directions; the band swept by the subsolar point widens with the tropics, and the polar circles creep towards the equator. At 45° the tropics and the polar zones meet at ±45°. Above a tilt of 40° the overhead point passes 40° N: around midsummer the noon Sun then stands north of overhead, so its height dips a little. {#s4hint .hint i18n=text}
 
 How much are other planets tilted? {#plh .sub tag=h3 i18n=text}
 
@@ -307,7 +308,7 @@ s4zero: "Tilt 0°: the subsolar point stays on the equator all year; at 40° N t
 ## Common questions about Earth’s tilt and the seasons {#step6 h2=s6t}
 
 ::: strings
-nav6: "6 Q&A"
+nav6: "Q&A"
 :::
 
 Questions {#s6k .step-kicker i18n=text}

@@ -35,6 +35,8 @@ stl.r: REM sleep
 kicker: Health · The Body · A hands-on long read
 :::
 
+**An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#nodoc .note}
+
 We seem to do nothing for a third of every day.<br>Why does the body insist on it? {.sub}
 
 Falling asleep is not switching off. Through the night the brain moves back and forth between several states. Light sleep takes up about half. Deep sleep comes mostly in the first part of the night, with large, slow brain waves, and it is also when much of the night's growth hormone is released. REM sleep grows towards morning: the brain is busy, the muscles are limp, and most dreams happen then. **What suffers first and most clearly from short sleep is attention. Sleep does help memory, though by less than is often claimed. Whether the brain "washes itself" during sleep is still disputed.** Science has no agreed answer to what sleep is ultimately for. Chapters 1 to 4 cover the stages, the cycle and sleep trackers; Chapters 5 and 6 memory and brain "washing"; Chapters 7 to 9 what short sleep does and how much you need; Chapters 10 and 11 what is still unknown and when to see a doctor. {.lead}
@@ -537,7 +539,7 @@ Many lists offer "sleep hygiene": less coffee, no phone, a cool room. These do n
 
 **Do not drive when you are sleepy.** In a US study, drivers who had slept less than 4 hours in the past 24 had about 15 times the odds of being responsible for the crash they were in, compared with those who had slept 7 to 9; with 4 hours it was about 3 times. Drivers reported their own sleep, and few had slept so little, so the 15 could really be anything from 4 to 54; the direction is clear even if the size is not. The US National Institute for Occupational Safety and Health lists these effects of fatigue: nodding off, reacting more slowly, drifting out of your lane and forgetting the last few miles. If you notice them, stop somewhere safe. The institute says coffee and a nap of 15 to 30 minutes help only for a while, and that the only cure is sleep. The NHS adds that people with confirmed sleep apnoea and excessive sleepiness must not drive until their symptoms are under control. {#p.drive}
 
-If poor sleep comes with low mood that does not lift, or with thoughts of harming yourself, do not wait: ask a doctor for an emergency appointment or call a crisis line today, tell someone you trust, and call your local emergency number if your life is in danger. {#p.crisis}
+If poor sleep comes with low mood that does not lift, or with thoughts of harming yourself, do not wait. **If your life is in danger, or you feel you may be about to act, call the emergency number (911 in the US, 999 in the UK, 112 in the EU, 120 in mainland China).** Otherwise, call a crisis line today (988 in the US, 116 123 or 111 in the UK, 12356 in mainland China, open at least 18 hours a day), or ask a doctor for an emergency appointment, and tell someone you trust. {#p.crisis}
 
 The advice in this chapter is drawn from public pages of the NHS (insomnia, sleep apnoea, help for suicidal thoughts), the CDC and the US National Institute for Occupational Safety and Health, the abstract of the American Academy of Sleep Medicine's guideline, and press reprints of the Chinese guidance, read on 23 December 2026. It is general information and cannot judge your own case. Driving rules differ between countries. {.take}
 

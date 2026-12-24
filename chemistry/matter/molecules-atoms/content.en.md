@@ -11,7 +11,7 @@ stageBadge: Junior High
 foot: Atoms and Molecules · Built by Claude Sonnet via Mini Claude Code · static bilingual page
 docTitle: Atoms and Molecules: What Is the Difference?
 pageTitle: Atoms and Molecules
-tagline: An atom is the smallest unit of an element. A molecule is two or more atoms bonded together. Chemical change breaks molecules apart and builds new ones; the atoms themselves survive.
+tagline: A drop of water is a crowd of molecules, and each molecule is three atoms bonded together. Chemical change breaks molecules apart and builds new ones; the atoms themselves survive.
 :::
 
 ## What is the difference between an atom and a molecule? {#step0 h2=s0t}
@@ -22,7 +22,7 @@ nav0: 0 Atom or molecule
 
 Step 0 · Atom or molecule {#s0k .step-kicker i18n=text}
 
-An **atom** is the smallest unit of an element: one hydrogen atom, one oxygen atom. A **molecule** is two or more atoms held together by chemical bonds and moving about as one unit: a water molecule, H₂O, is one oxygen atom bonded to two hydrogen atoms. So molecules are made of atoms. {#s0a .explain}
+An **atom** is the smallest unit of an element, and the smallest piece that stays intact in a chemical change: one hydrogen atom, one oxygen atom. A **molecule** is two or more atoms held together by chemical bonds and moving about as one unit: a water molecule, H₂O, is one oxygen atom bonded to two hydrogen atoms. {#s0a .explain}
 
 ::: html step0-2
 cmpA: Atom
@@ -51,7 +51,7 @@ Reading a formula: what does the small number in H₂O mean? {#s0h .sub tag=h3 i
 The small number after an element symbol counts atoms **in one molecule**: H₂O holds two hydrogen atoms and, with no number written, one oxygen atom. A number in front, the **coefficient**, counts whole molecules: 3 H₂O is three water molecules. Pick a molecule, then drag the number of molecules and watch the totals. {#s0e .explain}
 
 ::: html step0-1
-s0stage: Ball-and-stick view: each colour is an element’s atoms, sticks show which atoms are bonded
+s0stage: Ball-and-stick view: each colour is an element’s atoms (white hydrogen, pink oxygen, grey carbon, blue nitrogen), sticks show which atoms are bonded
 s0canvas: Ball-and-stick picture of the chosen molecule repeated the chosen number of times, atoms coloured by element
 s0mol: Pick a molecule
 s0n: Number of molecules (coefficient)
@@ -83,7 +83,7 @@ Takeaway: a change of state alters distances and motion, not the molecules, whic
 
 ::: strings
 s1ro: {T} °C: {state}. {n} molecules, each still H₂O; total atoms {atoms}.
-s1liq: liquid: molecules touch and only jiggle in place
+s1liq: liquid: molecules stay close together, jiggle and slide past one another (the sliding is not drawn)
 s1boil: near boiling: molecules are breaking free and spreading
 s1gas: gas: molecules far apart and flying freely
 :::
@@ -96,7 +96,7 @@ nav2: 2 Electrolysis
 
 Step 2 · Electrolysis {#s2k .step-kicker i18n=text}
 
-This step asks: what happens to water molecules under electric current, and what forms? The current tears water molecules apart and the hydrogen and oxygen atoms pair up anew: 2 H₂O → 2 H₂ + O₂. Hydrogen bubbles off at the negative electrode, oxygen at the positive one. Set the number of water molecules and press “Run current”: with each reaction the water shrinks while hydrogen and oxygen molecules appear; see how many times more H₂ than O₂. {#s2e .explain}
+This step asks: what happens to water molecules under electric current, and what forms? The current tears water molecules apart and the hydrogen and oxygen atoms pair up anew: 2 H₂O → 2 H₂ + O₂. Hydrogen bubbles off at the negative electrode, oxygen at the positive one. Pure water hardly conducts, so in a real experiment a little sodium sulfate is often dissolved in it (<a class="xlink" href="https://edu.rsc.org/experiments/exploding-bubbles-of-hydrogen-and-oxygen/752.article" rel="noopener">Royal Society of Chemistry</a>). Set the number of water molecules and press “Run current”: with each reaction the water shrinks while hydrogen and oxygen molecules appear; see how many times more H₂ than O₂. {#s2e .explain}
 
 ::: html step2-1
 s2stage: Electrolysis cell: hydrogen collects on the left, oxygen on the right; each reaction splits 2 water molecules
@@ -121,7 +121,7 @@ nav3: 3 Physical or chemical
 
 Step 3 · Physical or chemical {#s3k .step-kicker i18n=text}
 
-This step asks: what shows that a change makes a new substance? Compare the **kinds of molecules** before and after: if the kinds are unchanged (only position, spacing or mixing change) it is a **physical change**; if new kinds of molecules appear it is a **chemical change**. Pick a change, guess first, then see the verdict. {#s3e .explain}
+This step asks: what shows that a change makes a new substance? Compare the **kinds of molecules** before and after: if the kinds are unchanged (only position, spacing or mixing change) it is a **physical change**; if new kinds of molecules appear it is a **chemical change**. Pick a change and guess first; the “after” side then appears with the verdict. {#s3e .explain}
 
 ::: html step3-1
 s3stage: Molecule lists before (left) and after (right): each line is a molecule kind and its count
@@ -141,6 +141,10 @@ sc3: Hydrogen burns in oxygen
 sc4: Methane burns
 sc5: Hydrogen and oxygen mixed (no spark)
 sc6: Oxygen turns into ozone
+sc7: Alcohol in an open dish slowly disappears
+sc8: Heated iodine turns into violet vapour
+s3x7: "The alcohol is not gone: its molecules are now spread through the air."
+s3x8: "The colour looks new, but the vapour is the same I₂ molecules, farther apart."
 s3before: Before
 s3after: After
 s3none: (none)
@@ -162,15 +166,16 @@ nav4: 4 Atom ledger
 
 Step 4 · Atom ledger {#s4k .step-kicker i18n=text}
 
-This step asks: in methane burning, CH₄ + 2 O₂ → CO₂ + 2 H₂O, molecule kinds and counts all change — does the atom total? Drag “reactions done”: the top bars are molecules (they change), the bottom bars are atom totals per element (C, H, O). {#s4e .explain}
+This step asks: when molecules regroup, what changes and what stays? Pick a reaction and drag “reactions done”. The top bars count molecules, and the last one adds them all up. The bottom bars count the atoms of each element, and the last one is the mass, on a scale where a hydrogen atom counts as 1, carbon as 12 and oxygen as 16. {#s4e .explain}
 
 ::: html step4-1
-s4stage: Top: counts of each molecule; bottom: atom totals per element (they stay level)
-s4canvas: Two bar groups for methane burning: molecule counts change, atom totals do not
+s4stage: "Top: how many of each molecule; bottom: atoms of each element, and the mass"
+s4rx: "Reaction"
+s4canvas: "Two bar groups for the chosen reaction: molecule counts change, atom totals and mass do not"
 s4reset: Back to before
 :::
 
-Takeaway: molecules change, the atom ledger does not. Holds in this ideal case: start with 4 methane molecules, enough oxygen, no incomplete burning. {#s4result .readout i18n=text}
+Takeaway: the number of molecules can change (12 become 8 when hydrogen burns); the number of atoms and the mass cannot. That is why mass is conserved in a reaction: see [[mass-conservation#step0|Conservation of Mass]]. The model starts with exactly enough oxygen and leaves out incomplete burning. {#s4result .readout}
 
 How do you read atoms and molecules in a chemical equation? {#s4h .sub tag=h3 i18n=text}
 
@@ -191,11 +196,15 @@ ce3a: "2 × 2 = 4"
 ce3b: "2 + 2 × 1 = 4"
 :::
 
-Three molecules go in and three come out here, but that is a coincidence: in 2 H₂ + O₂ → 2 H₂O, three become two. Only the atoms have to match. {#s4b .explain}
+Three molecules go in and three come out here, but that is a coincidence: in 2 H₂ + O₂ → 2 H₂O, three become two. {#s4b .explain}
 
 ::: strings
 s4e2: Reactions done
-s4ro: After {e} reactions: CH₄ {a}, O₂ {b}, CO₂ {c}, H₂O {d}; atom totals C {tc}, H {th}, O {to} (before: C {c0}, H {h0}, O {o0}).
+rx0: "Methane burns: CH₄ + 2 O₂ → CO₂ + 2 H₂O"
+rx1: "Hydrogen burns: 2 H₂ + O₂ → 2 H₂O"
+s4tot: "total"
+s4mass: "mass"
+s4ro: "Reactions done: {e}. Molecules: {m}, {n} in all ({n0} before). Atoms: {at}. Mass: {w}. Atoms and mass are the same as before."
 :::
 
 ## What kinds of molecules are there, and which substances have none? {#step6 h2=s6t}
@@ -232,7 +241,7 @@ mo4b: About 150 °C
 mo4c: Bleaches and kills germs; burns skin when concentrated
 :::
 
-So oxygen turning into ozone (3 O₂ → 2 O₃) is a chemical change: the element is the same, but the kind of molecule is new. It is the last item in the list in step 3. {#s6i .explain}
+So oxygen turning into ozone (3 O₂ → 2 O₃) is a chemical change: the element is the same, but the kind of molecule is new. You can pick it in the list in step 3 (“Oxygen turns into ozone”). {#s6i .explain}
 
 **Single atoms.** Helium, neon and argon atoms hardly ever bond, so these gases are made of separate atoms. Some textbooks call them monatomic molecules. {#s6c .explain}
 
@@ -318,7 +327,6 @@ mCO2: Carbon dioxide CO₂
 mCH4: Methane CH₄
 mNH3: Ammonia NH₃
 unitC: °C
-unitEv: events
-lblMol: Molecule counts (change)
-lblAtom: Atom totals (constant)
+lblMol: "Molecules"
+lblAtom: "Atoms and mass"
 :::

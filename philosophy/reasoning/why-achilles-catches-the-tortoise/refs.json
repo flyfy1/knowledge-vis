@@ -43,11 +43,6 @@
    "anchor": "ch8"
   },
   {
-   "from": "ch6.limit",
-   "to": "what-blood-pressure-means",
-   "anchor": "ch7"
-  },
-  {
    "from": "ch7.limit",
    "to": "what-consciousness-is",
    "anchor": "ch9"
@@ -120,7 +115,6 @@
   }
  ],
  "related": [
-  "what-blood-pressure-means",
   "what-consciousness-is"
  ],
  "bindings": [

@@ -32,4 +32,11 @@ const over=api.bufferState({acid:.07,base:.01});
 assert(over.a===0&&Math.abs(over.excessAcid-.01)<1e-12,'leftover strong acid is neutralized before HA');
 const back=api.bufferState({acid:.03,base:.03});
 assert(Math.abs(back.a-.05)<1e-12&&back.excessAcid===0&&back.excessBase===0,'equal acid and base restore the buffer');
+// The buffer index: highest at the pKa, a third at a ratio of 10, and equal to the slope of the titration
+const X=require('../index-lab.js');
+for(const C of [.05,.1,.5]){const top=X.state(1,C),ten=X.state(10,C),tenth=X.state(.1,C);
+  assert(top.beta>ten.beta&&top.beta>tenth.beta,'highest near the pKa');near(ten.beta/top.top,.33,.02,'a third at 10');near(tenth.beta/top.top,.33,.03,'a third at 0.1');
+  near(top.acid/C,.41,.01,'0.41 C at 1:1');near(ten.acid/C,.41,.01,'acid at 10:1');near(ten.base/C,.08,.005,'base at 10:1');}
+for(const p of [3,4.8,6.5])near((X.charge(p+1e-4,.1)-X.charge(p-1e-4,.1))/2e-4,X.beta(p,.1),1e-5,'beta is the slope');
+near(X.truePH(.01,.1)-X.PKA,-1.71,.02,'0.1 mol/L at ratio 0.01');near(X.truePH(1,.1),4.8,.01,'the formula holds at 1:1');assert(X.truePH(.01,.001)-X.state(.01,.001).hh>.9,'the formula fails when dilute');
 console.log('buffer-capacity core ok');

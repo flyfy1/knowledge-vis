@@ -55,7 +55,7 @@ const STR = {
     s3t: "血压是怎么由心脏和血管共同决定的？",
     nav3: "3 血压从哪来",
     s3k: "第 3 步 · 血压从哪来",
-    s3e: "这一步要回答：血压的高低由哪几样东西决定？<strong>血压</strong>是血液对血管壁的压强（单位 mmHg）。心脏每分钟泵出的血量（心输出量 CO）越大、全身小血管对血流的阻力 R 越大，平均血压越高：平均动脉压 ≈ CO × R。每次心跳时压力上升到<strong>收缩压</strong>、回落到<strong>舒张压</strong>。调心率、每搏输出量、血管阻力，看波形和数字。管子细一点，阻力为什么会大那么多，见<a href=\"../../../physics/mechanics/how-fluids-flow/#ch5\">《伯努利原理、层流和湍流》第 5 章</a>。两次心跳之间血压为什么不会掉到零，见<a href=\"../../../health/body/what-blood-pressure-means/#ch2\">《高压和低压是什么意思》第 2 章</a>。",
+    s3e: "这一步要回答：血压的高低由哪几样东西决定？<strong>血压</strong>是血液对血管壁的压强（单位 mmHg）。心脏每分钟泵出的血量（心输出量 CO）越大、全身小血管对血流的阻力 R 越大，平均血压越高：平均动脉压 ≈ CO × R。每次心跳时压力上升到<strong>收缩压</strong>、回落到<strong>舒张压</strong>。调心率、每搏输出量、血管阻力，看波形和数字。管子细一点，阻力为什么会大那么多，见<a href=\"../../../physics/mechanics/how-fluids-flow/#ch5\">《伯努利原理、层流和湍流》第 5 章</a>。",
     s3stage: "血压波形（教学示意）：横轴时间（2 s），纵轴压力（mmHg）；上沿是收缩压，下沿是舒张压，虚线是平均动脉压",
     s3canvas: "动脉血压波形：随心率、每搏输出量和血管阻力改变而变化",
     s3hr: "心率",
@@ -138,9 +138,8 @@ const STR = {
     "site.crumb.sub": "人体与神经",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../body-in-balance/\">身体是怎么稳住的</a>：<a href=\"../body-in-balance/#ch7\">该文第 7 章</a> → <a href=\"#step4\">本页第 4 步</a>、<a href=\"#step3\">本页第 3 步</a>；<a href=\"../body-in-balance/#ch10\">该文第 10 章</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.2": "<a href=\"../../../health/body/what-blood-pressure-means/\">高压和低压是什么意思：血压的两个数字</a>：<a href=\"../../../health/body/what-blood-pressure-means/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.3": "<a href=\"../../../health/body/what-exercise-changes/\">运动到底改变了身体什么</a>：→ <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.4": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：<a href=\"../../../physics/mechanics/how-fluids-flow/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../physics/mechanics/how-fluids-flow/#ch5\">该文第 5 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.2": "<a href=\"../../../health/body/what-exercise-changes/\">运动到底改变了身体什么</a>：→ <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.3": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：<a href=\"../../../physics/mechanics/how-fluids-flow/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../physics/mechanics/how-fluids-flow/#ch5\">该文第 5 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     languageLabel: "Language",
@@ -196,7 +195,7 @@ const STR = {
     s3t: "How do the heart and the vessels together set blood pressure?",
     nav3: "3 Where pressure comes from",
     s3k: "Step 3 · Where pressure comes from",
-    s3e: "This step asks: what decides how high blood pressure is? <strong>Blood pressure</strong> is the pressure of blood on vessel walls (in mmHg). The more blood the heart pumps per minute (cardiac output, CO) and the more the small vessels resist flow (resistance R), the higher the average pressure: mean arterial pressure ≈ CO × R. With each beat the pressure rises to the <strong>systolic</strong> value and falls to the <strong>diastolic</strong> one. Change the heart rate, stroke volume and resistance to see the waveform and the numbers move. For why a slightly narrower tube resists so much more, see <a href=\"../../../physics/mechanics/how-fluids-flow/#ch5\">Bernoulli's Principle, and Laminar vs Turbulent Flow, chapter 5</a>. For why the pressure does not fall to zero between beats, see <a href=\"../../../health/body/what-blood-pressure-means/#ch2\">What Do Blood Pressure Numbers Mean?, chapter 2</a>.",
+    s3e: "This step asks: what decides how high blood pressure is? <strong>Blood pressure</strong> is the pressure of blood on vessel walls (in mmHg). The more blood the heart pumps per minute (cardiac output, CO) and the more the small vessels resist flow (resistance R), the higher the average pressure: mean arterial pressure ≈ CO × R. With each beat the pressure rises to the <strong>systolic</strong> value and falls to the <strong>diastolic</strong> one. Change the heart rate, stroke volume and resistance to see the waveform and the numbers move. For why a slightly narrower tube resists so much more, see <a href=\"../../../physics/mechanics/how-fluids-flow/#ch5\">Bernoulli's Principle, and Laminar vs Turbulent Flow, chapter 5</a>.",
     s3stage: "Blood pressure waveform (teaching sketch): x time (2 s), y pressure (mmHg); the top is systolic, the bottom diastolic, the dashed line is mean arterial pressure",
     s3canvas: "Arterial pressure waveform changing with heart rate, stroke volume and vessel resistance",
     s3hr: "Heart rate",
@@ -279,9 +278,8 @@ const STR = {
     "site.crumb.sub": "Body & Nervous System",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../body-in-balance/\">How the Body Keeps Things Steady</a>: <a href=\"../body-in-balance/#ch7\">its chapter 7</a> → <a href=\"#step4\">this page step 4</a>, <a href=\"#step3\">this page step 3</a>; <a href=\"../body-in-balance/#ch10\">its chapter 10</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.2": "<a href=\"../../../health/body/what-blood-pressure-means/\">What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained</a>: <a href=\"../../../health/body/what-blood-pressure-means/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.3": "<a href=\"../../../health/body/what-exercise-changes/\">What Exercise Changes in the Body</a>: → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.4": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>: <a href=\"../../../physics/mechanics/how-fluids-flow/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../physics/mechanics/how-fluids-flow/#ch5\">its chapter 5</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.2": "<a href=\"../../../health/body/what-exercise-changes/\">What Exercise Changes in the Body</a>: → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.3": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>: <a href=\"../../../physics/mechanics/how-fluids-flow/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../physics/mechanics/how-fluids-flow/#ch5\">its chapter 5</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = null;

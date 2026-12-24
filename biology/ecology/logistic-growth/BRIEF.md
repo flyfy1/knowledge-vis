@@ -39,3 +39,15 @@ Kept from the earlier lesson: its links to bread, language change and dynasties,
 New: S-curve against J-curve in a table, both models worked out at 6 and 12 hours, the phases of an S-curve in per cent, questions (overshoot, falling rate, world population).
 Anchors: 0 doubling, 1 rate, 2 carrying capacity, 3 above K, 4 high r, 5 summary, 6 fastest at K/2, 7 yeast, 8 S and J, 9 questions. Shown in the order 8, 0, 1, 2, 6, 3, 7, 4, 9, 5.
 Source opened: OpenStax Biology 2e, 45.3 (definitions, yeast, wild populations around K). The yeast data and the cod closure of 1992 were checked when the edition was written, not again.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with both old editions (a1ba43d2c).
+
+| Loss or fault | Now |
+|---|---|
+| Pushing r until the model breaks | restored in step 4: slider to 3.1, a status and a mark at the negative generation |
+| Same letter r, two meanings | restored in step 4 |
+| When the jumps are an artefact and when they are real | restored in step 4; the blowfly experiments are left out because no source was opened |
+| Worked example used the formula before giving it | formula now stands in the example |
+| Inflection point in the phase table before it is explained | explained in the table cell |

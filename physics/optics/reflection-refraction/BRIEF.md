@@ -62,3 +62,26 @@ Not borrowed: the rod, the roughness slider and the sine-segment drawing; steps 
 ## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
 
 No error found. Recomputed: 41.81°, 48.19°, 76.74°, 20.13°; apparent depth / real depth 0.75 straight down, 0.70 at 30° and 0.50 at 60° in air, so a more slanted view does look shallower, as step 4 draws it.
+
+## 2026-12-24 what the edition merge had dropped (Claude Code, claude-opus-5-6; self-check only)
+
+The retired edition (`variants/claude-code/reflection-refraction/` at a1ba43d2c) was compared with this page again. This replaces the "Not borrowed" line of 2026-12-23.
+
+| Loss | Outcome |
+|---|---|
+| Lab: light trapped in a glass rod | restored in step 5 after the fibre example, with air, water or coat outside |
+| Lab: water or glass | restored as two buttons on the step 2 diagram; the readout shows that sin θ₁ ÷ sin θ₂ stays fixed |
+| Lab: graphs of θ₂ against θ₁ | restored under the diagrams of steps 2 and 3, moved by the sliders already there |
+| Sweep buttons and dots of angles already tried | left out: the graphs draw the whole curve, and the slider moves the point along it |
+| Lab: roughness slider with beam angle | restored in step 1; it replaces the three fixed views (roughness 0 is the mirror) |
+| Text: scale of paper | restored with another number, see below |
+| Weaker: `s2zero` "this page leaves it at that" | rewritten; it gives the speed as c/n |
+| Weaker: table used n₁, n₂, v before defining them | index defined in `s0b`, now above the table |
+| Weaker: normal defined twice in step 0 | defined once, in `s0b` |
+| Weaker: wrap-up in the middle of the page | moved behind the questions, as the end of step 6 |
+
+- Old number not copied: "paper fibres rise and fall by tens of micrometres" has no source here. Measured mean height deviation (Sa) of copy paper: 2.3 µm over 50 mm, 2.5 µm over 2 mm (nanovea.com, "A Better Look at Paper", opened).
+- Old readout not copied: "{k} second bounces". No setting of the sliders produces one (tests/labs.cjs).
+- The rod always shows 8 diameters, so the number of bounces is the same on a phone and on a desktop.
+- `tests/snell-browser.cjs` looks for the link back from the trigonometry lesson by its address, because the class it used is gone there.
+- New: `tests/labs.cjs`, `figures/step5-5.html`, `figures/step6-1.html`.

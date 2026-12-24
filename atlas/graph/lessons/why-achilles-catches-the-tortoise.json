@@ -351,20 +351,6 @@
     },
     {
       "from": "sorites-vagueness",
-      "to": "blood-pressure-thresholds-trials",
-      "type": "connection",
-      "label": {
-        "zh": "明明是渐变的，为什么要画一条线",
-        "en": "A gradual change, so why draw a line?"
-      },
-      "reason": {
-        "zh": "第 6 章：线是为了用才画的，两边差一点点的人其实差不多。",
-        "en": "Chapter 6: the line is drawn for use, and people just either side of it hardly differ."
-      },
-      "source": "../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch6"
-    },
-    {
-      "from": "sorites-vagueness",
       "to": "identity-over-time",
       "type": "connection",
       "label": {
@@ -444,8 +430,7 @@
       "sequences-series"
     ],
     "sorites-vagueness": [
-      "how-arguments-work",
-      "what-blood-pressure-means"
+      "how-arguments-work"
     ],
     "identity-over-time": [
       "what-consciousness-is"

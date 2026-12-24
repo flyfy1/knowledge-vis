@@ -74,3 +74,13 @@ Read: both languages against each other and against the model, and every readout
 The magnitude table uses log E = 1.5 M + 4.8 and 4.184 GJ per tonne of TNT, the same as models.js of what-magnitude-means; all five rows agree, and the page now links there.
 Corrected: "d = S − P × 8.4" lacked brackets; the core "needs to be a little bigger" was also shown when it was 1000 km too small.
 Recomputed without a difference: 8.4 km per second, the 15 km miss for +2 s, layer angles, shadow edges for five core radii.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with both old editions (a1ba43d2c).
+
+| Loss or fault | Now |
+|---|---|
+| Hook: deepest hole against the depth of the centre | restored in the tagline |
+| P and S waves defined three times | third definition shortened |
+| Magnitude slider of the earlier lesson | covered by what-magnitude-means |

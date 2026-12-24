@@ -117,7 +117,7 @@
    "from": "gravitational-lensing",
    "links": [
     {
-     "from": "step0",
+     "from": "step6",
      "to": "ch4"
     }
    ]
@@ -141,15 +141,6 @@
     {
      "from": "step5",
      "to": "ch9"
-    }
-   ]
-  },
-  {
-   "from": "what-blood-pressure-means",
-   "links": [
-    {
-     "from": "ch7",
-     "to": "ch8"
     }
    ]
   },

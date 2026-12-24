@@ -61,9 +61,21 @@ function dark() {
   return text != null && text > 160;
 }
 
+// The way to /offline/ from every page: a line in the site menu (behind the logo), which readers have with and without
+// a login. The bar draws itself anew at every change, so the line is put back each time.
+function offlineEntry() {
+  const after = bar.querySelector('.il-current-product');
+  if (!after || bar.querySelector('.kg-offline-link')) return;
+  const a = document.createElement('a'), zh = current() === 'zh';
+  a.className = 'il-current-product kg-offline-link';
+  a.href = (zh ? '' : '/en') + '/offline/';
+  a.textContent = zh ? '存到本机，没网也能看' : 'Save for offline';
+  after.after(a);
+}
+
 // Reader accounts (specs/reader-accounts.md). For everybody else this is a button and nothing more: reader/ is loaded
 // when somebody presses it, is logged in on this device, or has just come back from the login page.
-const READER = 'rd-a939cbbca0'; // bump with any change in reader/ (tests/reader-core.cjs checks it)
+const READER = 'rd-d9a5d6b2e2'; // bump with any change in reader/ (tests/reader-core.cjs checks it)
 const readerModule = () => import('/reader/main.mjs?v=' + READER);
 function setUpReader() {
   window.KG_READER_V = READER;
@@ -102,6 +114,8 @@ if (bar && window.top !== window.self) {
   }
   sync();
   setUpReader();
+  offlineEntry();
+  new MutationObserver(offlineEntry).observe(bar, { childList: true });
   new MutationObserver(sync).observe(root, { attributes: true, attributeFilter: ['lang'] });
   root.classList.add('kg-family-bar');
   root.dataset.familyBar = uiVersion;

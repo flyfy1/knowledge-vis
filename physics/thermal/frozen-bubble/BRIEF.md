@@ -74,3 +74,12 @@ Not borrowed: the seed patch and the two-patch comparison (step 1 here has both)
 
 Corrected: with the retuned fade length the experiment said that the whole bubble freezes in air up to +5 °C, while step 3 says that the air must be colder than −6.5 °C (and the film's top stayed at about +4 °C in +25 °C air). The film temperature now runs from the base value to the air value at the top, T = base + (air − base) z^1.55; the exponent still makes +25 °C stop at 0.46. Test added.
 Recomputed and unchanged: 0.04 g of film, 0.08 g of air, 14%, 0.2% per °C. The paper (PMC6582157) supports a front that halts partway up in room-temperature air; it gives no curve for the height against air temperature, and the page says that this one is a sketch.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+| Loss or fault | Now |
+|---|---|
+| Surface-pull strip with a warm spot | restored in step 2 (causes.js). The old one started at −8°C and warmed the spot to −3°C, above the melting point, which freezing cannot do; it now starts at −12°C |
+| Film temperature against the share frozen | restored beside the 14% estimate |
+| Why film does not freeze at once, why six arms, colors after freezing | restored in steps 1 and 3 |
+| "Freezing front" used before it was explained | explained in the source card, where it first appears |

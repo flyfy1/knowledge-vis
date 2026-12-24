@@ -28,9 +28,9 @@ u.now: at once
 kicker: Food · Drinks · A hands-on essay
 :::
 
-The same bag of beans.<br>Why is it sour one day, bitter the next, and now and then just right? {.sub}
-
 **An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#nodoc .note}
+
+The same bag of beans.<br>Why is it sour one day, bitter the next, and now and then just right? {.sub}
 
 Because the water takes a different amount out of the beans each time, and that amount ends up more or less diluted. **Those are two separate numbers. The share of the coffee that the water carried off is the extraction yield. The share of the drink that is dissolved coffee is its strength.** At the same strength, a cup that took out less tastes more sour and a cup that took out more tastes more bitter. Use too much coffee and both get louder. Everything you can adjust, from ratio and grind to time and water temperature, works by moving those two numbers. Tea follows the same rules, except that bitterness and dryness show up sooner. {.lead}
 

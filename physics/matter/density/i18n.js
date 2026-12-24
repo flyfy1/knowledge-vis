@@ -194,11 +194,12 @@ const STR = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../earth/climate/how-ocean-currents-work/\">洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别</a>：<a href=\"../../../earth/climate/how-ocean-currents-work/#ch4\">该文第 4 章</a>",
     "site.bl.2": "<a href=\"../../../earth/geo/how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>：<a href=\"../../../earth/geo/how-rocks-form/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../../../engineering/ships/why-ships-float/\">轮船为什么能浮在水面上，泰坦尼克号为什么会沉</a>：<a href=\"../../../engineering/ships/why-ships-float/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.4": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.5": "<a href=\"../buoyancy-archimedes/\">浮力与阿基米德原理：公式、算例与浮沉条件</a>：<a href=\"../buoyancy-archimedes/#step3\">该课第 3 步</a> → <a href=\"#step7\">本页第 7 步</a>；<a href=\"../buoyancy-archimedes/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.6": "<a href=\"../pressure/\">压强</a>：<a href=\"../pressure/#step2\">该课第 2 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../pressure/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.7": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>：<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch2\">该文第 2 章</a>"
+    "site.bl.3": "<a href=\"../../../earth/geo/plate-tectonics/\">板块构造 · 三种边界与证据</a>：<a href=\"../../../earth/geo/plate-tectonics/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.4": "<a href=\"../../../engineering/ships/why-ships-float/\">轮船为什么能浮在水面上，泰坦尼克号为什么会沉</a>：<a href=\"../../../engineering/ships/why-ships-float/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.5": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.6": "<a href=\"../buoyancy-archimedes/\">浮力与阿基米德原理：公式、算例与浮沉条件</a>：<a href=\"../buoyancy-archimedes/#step3\">该课第 3 步</a> → <a href=\"#step7\">本页第 7 步</a>；<a href=\"../buoyancy-archimedes/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>、<a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.7": "<a href=\"../pressure/\">压强</a>：<a href=\"../pressure/#step2\">该课第 2 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../pressure/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.8": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>：<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch2\">该文第 2 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -393,11 +394,12 @@ const STR = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../earth/climate/how-ocean-currents-work/\">What Causes Ocean Currents? And How El Niño and La Niña Differ</a>: <a href=\"../../../earth/climate/how-ocean-currents-work/#ch4\">its chapter 4</a>",
     "site.bl.2": "<a href=\"../../../earth/geo/how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>: <a href=\"../../../earth/geo/how-rocks-form/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../../../engineering/ships/why-ships-float/\">Why Do Ships Float, and Why Did the Titanic Sink?</a>: <a href=\"../../../engineering/ships/why-ships-float/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.4": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.5": "<a href=\"../buoyancy-archimedes/\">Buoyancy and Archimedes’ Principle: Formula and Examples</a>: <a href=\"../buoyancy-archimedes/#step3\">its step 3</a> → <a href=\"#step7\">this page step 7</a>; <a href=\"../buoyancy-archimedes/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.6": "<a href=\"../pressure/\">Pressure</a>: <a href=\"../pressure/#step2\">its step 2</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../pressure/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.7": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch2\">its chapter 2</a>"
+    "site.bl.3": "<a href=\"../../../earth/geo/plate-tectonics/\">Plate Tectonics · Boundaries, Causes and Evidence</a>: <a href=\"../../../earth/geo/plate-tectonics/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.4": "<a href=\"../../../engineering/ships/why-ships-float/\">Why Do Ships Float, and Why Did the Titanic Sink?</a>: <a href=\"../../../engineering/ships/why-ships-float/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.5": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.6": "<a href=\"../buoyancy-archimedes/\">Buoyancy and Archimedes’ Principle: Formula and Examples</a>: <a href=\"../buoyancy-archimedes/#step3\">its step 3</a> → <a href=\"#step7\">this page step 7</a>; <a href=\"../buoyancy-archimedes/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>, <a href=\"#step4\">this page step 4</a>",
+    "site.bl.7": "<a href=\"../pressure/\">Pressure</a>: <a href=\"../pressure/#step2\">its step 2</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../pressure/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.8": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch2\">its chapter 2</a>"
   }
 };
 let currentLang = 'en';

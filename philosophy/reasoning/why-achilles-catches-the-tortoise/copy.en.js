@@ -270,7 +270,7 @@ window.ESSAY_COPY.en = {
   "ch6.p6": "The last two theories share a further problem. In the lab’s opening settings the acceptable lines run from 30 grains to 70. Why is 30 acceptable and 29 not? “Acceptable” has no clear boundary either, and the heap is back. This is called <strong>higher-order vagueness</strong>. Those who believe in a hidden line say it shows that adding more grades does not help. They have a question of their own, though: at which grain do we stop <em>knowing</em> that it is a heap?",
   "ch6.p7": "There are other routes. Contextualists say the standard for the word shifts while you are counting. A few philosophers accept the conclusion: strictly speaking, there are no heaps.",
   "ch6.p8": "The degree theory hides a further choice. How do you join many claims that are each almost true? Take 100 steps, each 0.99 true. Under Łukasiewicz’s rule every step costs 0.01, and after all of them 0 is left. If you multiply instead, 0.37 is left. Both rules are studied, and picking one is part of the theory. Nor is 0.99 a probability here: the sand is in front of you, and there is nothing to guess.",
-  "ch6.limit": "A blurred boundary does not mean there is no difference, or that drawing a line is pointless. A doctor deciding on treatment needs a number, so one is set, and may be revised later; <a href=\"../../../health/body/what-blood-pressure-means/#ch7\">the blood pressure thresholds</a> came about that way. A line drawn to get something done is different from a line that was there to be found.",
+  "ch6.limit": "A blurred boundary does not mean there is no difference, or that drawing a line is pointless. A doctor deciding on treatment needs a number, so one is set, and may be revised later; the blood pressure thresholds came about that way. A line drawn to get something done is different from a line that was there to be found.",
   "ch7.title": "The Ship of Theseus: is it still the same ship?",
   "toc.ch7": "The Ship of Theseus",
   "ch7.law": "“The same ship” can mean the same timber, or one unbroken history. The two usually go together, so we never notice. This story pulls them apart.",
@@ -450,6 +450,5 @@ window.ESSAY_COPY.en = {
   "site.bl.5": "<a href=\"../how-arguments-work/\">Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself</a>: <a href=\"../how-arguments-work/#ch8\">its chapter 8</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.bl.6": "<a href=\"../how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>: <a href=\"../how-science-decides/#ch7\">its chapter 7</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../health/body/what-blood-pressure-means/\">What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained</a>",
-  "site.rel.2": "<a href=\"../../mind/what-consciousness-is/\">What Is Consciousness? The Hard Problem, the Main Theories, and AI</a>"
+  "site.rel.1": "<a href=\"../../mind/what-consciousness-is/\">What Is Consciousness? The Hard Problem, the Main Theories, and AI</a>"
 };

@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="style.css">
 <script src="i18n.js?v=20261224b"></script>
   <link rel="stylesheet" href="../../../edition-compare.css">
-<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261224a">
+<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261224b">
 </head>
 <body>
 <header class="site-head"><div class="head-main">
@@ -50,7 +50,7 @@
 <section class="step" id="step4" data-step="4"><div class="step-inner">
 <p class="step-kicker" data-i18n="s4k">第 4 步 · 稀释能变碱吗</p><h2 data-i18n="s4t">不断加水稀释酸，pH 会越过 7 变成碱吗？</h2><p class="explain" data-i18n-html="s4e">这一步要回答：把 pH 2 的酸不断稀释，pH 会一路升高到 7 以上吗？<strong>稀释</strong>是加水让浓度变小。酸越稀 [H⁺] 越小，pH 靠近 7，但水自己也电离出约 10⁻⁷ mol/L 的 H⁺，所以酸怎么稀也不会变成碱。拖稀释倍数（10 的几次方），看 pH 曲线贴近 7。</p>
 <div class="stage"><p class="stage-title" data-i18n="s4stage">曲线：横轴稀释倍数的指数 e（稀释 10^e 倍），纵轴 pH；虚线是 pH = 7；右边烧杯用万能指示剂着色</p><canvas id="s4-cv" height="320" tabindex="0" role="img" data-i18n-aria="s4canvas" aria-label="稀释曲线：pH 随稀释上升，趋近 7 但不越过"></canvas></div>
-<div class="controls"><label for="s4-e"><span><span data-i18n="s4e">这一步要回答：把 pH 2 的酸不断稀释，pH 会一路升高到 7 以上吗？&lt;strong&gt;稀释&lt;/strong&gt;是加水让浓度变小。酸越稀 [H⁺] 越小，pH 靠近 7，但水自己也电离出约 10⁻⁷ mol/L 的 H⁺，所以酸怎么稀也不会变成碱。拖稀释倍数（10 的几次方），看 pH 曲线贴近 7。</span> <output id="s4-e-o" for="s4-e"></output></span><input id="s4-e" data-step="4" type="range" min="0" max="8" step="0.5" value="0"></label></div>
+<div class="controls"><label for="s4-e"><span><span data-i18n="s4e2">稀释倍数的指数 e</span> <output id="s4-e-o" for="s4-e"></output></span><input id="s4-e" data-step="4" type="range" min="0" max="8" step="0.5" value="0"></label></div>
 <div class="btn-row"><button type="button" class="btn" id="s4-reset" data-step="4" data-i18n="s4reset">回到没稀释</button></div>
 <p class="readout" id="s4-ro" aria-live="polite"></p><p class="readout" data-i18n="s4result">结论：稀释酸只会让 pH 无限趋近 7，不会越过。条件：起始 pH 2 的强酸，[H⁺] = 10⁻² / 10^e + 10⁻⁷；该近似忽略了活度与温度变化。</p>
 </div></section>
@@ -78,5 +78,5 @@
   </div>
 </section><footer class="site-foot" data-i18n="foot">pH 标度 · 由 Claude Sonnet 经 Mini Claude Code 构建 · 纯静态双语页</footer>
 <script src="app.js"></script>
-<script defer src="../../../site-nav.js?v=sn-20261224a"></script>
+<script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body></html>

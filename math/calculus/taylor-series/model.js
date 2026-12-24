@@ -81,7 +81,24 @@ function expTerms(x, tol = 1e-6, nMax = 80) {
 }
 const expTermList = (x, K) => { const out = []; let term = 1; for (let k = 0; k < K; k++) { out.push(term); term *= x / (k + 1); } return out; };
 
-const api = { fact, FUNCS, deriv0, coef, coefs, poly, taylor, contact, goodWindow, sinBound, sinError, FLOOR, firstBelow, lor, lorCoefs, lorRadius, lorTaylor, lorError, expTerms, expTermList };
+/* ---------- step 2, first lab: a chosen function about a chosen centre a ---------- */
+const CHOICE = {
+  geo: { f: x => (x !== 1 ? 1 / (1 - x) : NaN), c: (a, k) => 1 / Math.pow(1 - a, k + 1), R: a => Math.abs(1 - a) },
+  ln1p: { f: x => (x > -1 ? Math.log(1 + x) : NaN), c: (a, k) => (k === 0 ? Math.log(1 + a) : (k % 2 ? 1 : -1) / (k * Math.pow(1 + a, k))), R: a => 1 + a },
+  sin: { f: Math.sin, c: (a, k) => [Math.sin(a), Math.cos(a), -Math.sin(a), -Math.cos(a)][k % 4] / fact(k), R: () => Infinity },
+  exp: { f: Math.exp, c: (a, k) => Math.exp(a) / fact(k), R: () => Infinity }
+};
+const choiceCoefs = (name, a, n) => Array.from({ length: n + 1 }, (_, k) => CHOICE[name].c(a, k));
+const choiceError = (name, a, n, x) => Math.abs(CHOICE[name].f(x) - poly(choiceCoefs(name, a, n), x, a));
+
+/* ---------- step 5: Fourier partial sum of 1/(1+x²) on [−π, π] ---------- */
+// even function: b_k = 0, a_k = (2/π)∫₀^π f(x) cos kx dx by Simpson's rule
+const fourierCoef = k => { const N = 2000, h = Math.PI / N; let s = 0; for (let i = 0; i <= N; i++) { const x = i * h; s += (i === 0 || i === N ? 1 : i % 2 ? 4 : 2) * lor(x) * Math.cos(k * x); } return s * h / 3 * 2 / Math.PI; };
+const FC = Array.from({ length: 13 }, (_, k) => fourierCoef(k));
+const fourierSum = (m, x) => { let s = FC[0] / 2; for (let k = 1; k <= m; k++) s += FC[k] * Math.cos(k * x); return s; };
+const fourierWorst = m => { let w = 0; for (let i = 0; i <= 400; i++) { const x = Math.PI * i / 400; w = Math.max(w, Math.abs(lor(x) - fourierSum(m, x))); } return w; };
+
+const api = { CHOICE, choiceCoefs, choiceError, fourierSum, fourierWorst, fact, FUNCS, deriv0, coef, coefs, poly, taylor, contact, goodWindow, sinBound, sinError, FLOOR, firstBelow, lor, lorCoefs, lorRadius, lorTaylor, lorError, expTerms, expTermList };
 if (typeof module !== 'undefined' && module.exports) module.exports = api;
 root.TAYLOR_MODEL = api;
 })(typeof window !== 'undefined' ? window : globalThis);

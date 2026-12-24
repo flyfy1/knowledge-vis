@@ -78,3 +78,6 @@ English: singular "1 person"/"1 month" (code helpers + new keys `unit.person`, `
 
 Not checked by the reviewer: real phone or screen reader; the IgG half-life source (Vidarsson) and Guerra measles R₀ beyond the builder's reading. Cross-link anchors re-checked: public-health #step0, body-in-balance #ch9, numbers-lie #c5/#c6/#c7 exist.
 
+## Safety reading, 2026-12-24
+
+No doctor has reviewed this page. The first screen now says so (key `hero.nodoc`, the same sentence on every medical page).

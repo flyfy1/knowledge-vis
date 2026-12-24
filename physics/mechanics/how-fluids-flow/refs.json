@@ -43,11 +43,6 @@
    "anchor": "step3"
   },
   {
-   "from": "ch5.limit",
-   "to": "what-blood-pressure-means",
-   "anchor": "ch3"
-  },
-  {
    "from": "ch7.p5",
    "to": "atmospheric-circulation",
    "anchor": "step3"
@@ -144,15 +139,6 @@
     {
      "from": "ch11",
      "to": "ch9"
-    }
-   ]
-  },
-  {
-   "from": "what-blood-pressure-means",
-   "links": [
-    {
-     "from": "ch3",
-     "to": "ch5"
     }
    ]
   },

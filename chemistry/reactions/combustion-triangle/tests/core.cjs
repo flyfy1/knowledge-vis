@@ -133,4 +133,7 @@ for (const h of new Set(hrefs)) {
 for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
 ok(!html.includes('id="step7"'), '7 steps');
 
+// four fires, four methods: every outcome has its sentence, and nothing dangerous is called safe
+{ const F = require('../fires.js'), en = fs.readFileSync(path.join(__dirname, '../content.en.md'), 'utf8'), zh = fs.readFileSync(path.join(__dirname, '../content.zh.md'), 'utf8'); for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) for (const s of [en, zh]) ok(s.includes('\nfm' + i + j + ': "'), 'sentence ' + i + j); ok(F.OUT[1][0] === 'fmBad' && F.OUT[1][3] === 'fmBad' && F.OUT[2][0] === 'fmBad' && F.OUT[2][3] === 'fmBad' && F.OUT[1][1] === 'fmOk' && F.OUT[2][2] === 'fmOk', 'oil and gas'); }
+
 console.log(`PASS combustion-triangle core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links · min hold ${hold.toFixed(3)} s · min water ${M.minWater().toFixed(3)} g`);

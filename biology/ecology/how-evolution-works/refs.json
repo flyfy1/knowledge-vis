@@ -170,6 +170,15 @@
    ]
   },
   {
+   "from": "genetics-probability",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "random-walks",
    "links": [
     {

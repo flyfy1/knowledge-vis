@@ -76,8 +76,10 @@ ok(M.storm('forest', 20).runoff === 0 && M.storm('forest', 60).runoff > 0, 'heav
 // ---- step 5: residence times and the random journey ----
 for (const b of M.BOXES) near(M.inFlow(b), M.outFlow(b), 1e-9, 'inflow = outflow for ' + b);
 near(M.outFlow('air'), 486, 1e-9, 'air loses 486 thousand km³ a year (quiz)'); near(M.BOX_STOCK.air, 12.7, 0, 'air holds 12.7 (quiz)');
+function near7(a, b, e) { ok(Math.abs(a - b) <= e, a + ' ≈ ' + b); }
 const airDays = M.residenceYears('air') * 365.25;
-ok(airDays > 9 && airDays < 10, 'air water replaced every ≈ 9.5 days (quiz answer a, s0hint “about ten days”)');
+ok(airDays > 9 && airDays < 10, 'air water replaced every ≈ 9.5 days (s0hint “about ten days”)');
+{ const a = M.airTub(0, 0), b = M.airTub(3, 100); near7(a.ss, 12.7, 1e-9); near7(a.tau, airDays, 0.15); ok(a.at(0) === 0 && a.at(60) > 12.6, 'refills in 60 days'); near7(a.at(a.half), 6.35, 1e-6); near7(a.at(a.near), 12.7 * 0.95, 1e-6); near7(b.ss / 12.7, 1.225, 0.001); ok(b.tau > a.tau, 'a drop stays longer in warmer air'); }
 ok(M.residenceYears('ocean') > 3000 && M.residenceYears('ocean') < 3500, 'ocean ≈ 3200 years (quiz option c is the ocean, not the air)');
 ok(M.residenceYears('ice') > M.residenceYears('ocean') && M.residenceYears('ground') > 100, 'ice and groundwater are slow');
 near(M.FLOWS.filter(f => f[1] === 'ocean' && f[0] !== 'air').reduce((s, f) => s + f[2], 0), 40, 1e-9, 'runoff to the sea = 40 (Trenberth)');
@@ -92,7 +94,7 @@ for (let d = 1; d < 200; d++) M.journey(d, 10).forEach(l => ok(M.FLOWS.some(f =>
 // ---- added at this address: worked example, yearly flows, temperature table ----
 near(12700 / (486000 / 365), 9.5, 0.05, '9.5 days'); near(486000 / 365, 1330, 5, 'per day'); near(486000 / 510.1e6 * 1000, 0.95, 0.005, 'metres a year over the Earth');
 both('wr2', s => s.includes('1330'), 'daily'); both('wr3', s => s.includes('9.5'), 'days');
-{ const n = k => Number(STRINGS.en[k].replace(/\s/g, '')), f = (a, b) => M.FLOWS.filter(q => a(q[0]) && b(q[1])).reduce((s, q) => s + q[2], 0) * 1000, is = x => y => y === x, not = x => y => y !== x;
+{ const n = k => Number(STRINGS.en[k].replace(/[\s,]/g, '')), f = (a, b) => M.FLOWS.filter(q => a(q[0]) && b(q[1])).reduce((s, q) => s + q[2], 0) * 1000, is = x => y => y === x, not = x => y => y !== x;
   near(n('fl1b'), f(is('ocean'), is('air')), 1e-6, 'ocean evaporation'); near(n('fl2b'), f(is('air'), is('ocean')), 1e-6, 'rain on ocean'); near(n('fl3b'), f(is('air'), not('ocean')), 1e-6, 'rain on land'); near(n('fl4b'), f(is('land'), is('air')), 1e-6, 'land evaporation'); near(n('fl5b'), f(not('air'), is('ocean')), 1e-6, 'back to the ocean');
   ok(n('fl1b') + n('fl4b') === n('fl2b') + n('fl3b') && n('fl1b') - n('fl2b') === n('fl5b'), 'the books balance'); near(373 / 486, 0.75, 0.03, 'three quarters falls on the sea');
   [0, 10, 20, 30, 40].forEach((T, i) => { near(parseFloat(STRINGS.en['tp' + (i + 1) + 'b']), M.es(T) * 100 / (461.5 * (T + 273.15)) * 1000, 0.051, 'g/m³ at ' + T); near(parseFloat(STRINGS.en['tp' + (i + 1) + 'c']), M.dryHours(T, 0.5, 0) / 24, 0.051, 'days at ' + T); near(M.es(T + 1) / M.es(T), 1.065, 0.011, 'about 7% per °C'); }); }

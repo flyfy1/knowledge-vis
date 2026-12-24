@@ -35,3 +35,13 @@ Not borrowed: the pinned rectangle and the stretching step (steps 0 and 1 here),
 ## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
 
 Recomputed: 0.6, 0.06, 0.0006, 120/7, quadrants for both signs, the empty case k = 0. Corrected: the readout wrote "= 1.43" for −10 ÷ (−7); rounded quotients now use ≈, and negative numbers a real minus sign.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+| Loss or fault | Now |
+|---|---|
+| Sort four situations, two of them neither | restored in step 3; the reader decides before the bars appear |
+| Zoom out along the axis | restored in step 2, with the height above the axis in pixels |
+| Sharing money: dots instead of a curve | restored as a third situation in step 4 |
+| First question answered by the example above it | other numbers |
+| The model note said only x > 0 is used; "hyperbola" in the first table | corrected |

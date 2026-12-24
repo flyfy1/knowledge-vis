@@ -13,6 +13,15 @@
    ]
   },
   {
+   "from": "trigonometry",
+   "links": [
+    {
+     "from": "step5",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "sound-waves",
    "links": [
     {

@@ -16,6 +16,8 @@ Biology · the body and drugs · a long essay you can play with {#hero.kicker .k
 # How Vaccines Protect You and the People Around You {#hero.title}
 
 ::: prose hero-2
+**An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#hero.nodoc .note}
+
 Take a shot to protect yourself,<br>and protect the people around you who can't get one {#hero.sub .sub}
 
 A vaccine contains no drug that kills the virus, and it doesn't stay in your body for long after the shot. So how does it keep you from getting sick, and how can it keep a baby who hasn't been vaccinated from getting sick too? This essay answers just one question: **how does a vaccine protect you, and how does it protect the people around you?** The first three chapters look inside one person's body: how the virus and the immune system race each other, how the first shot differs from the second, and what happens when that person meets the virus months later. The last four chapters pull back to a whole population: what "95% effective" actually says, why vaccinated people may account for most of the cases, how many people must be vaccinated to stop an outbreak, and what happens when protection wanes. {#hero.lead .lead}

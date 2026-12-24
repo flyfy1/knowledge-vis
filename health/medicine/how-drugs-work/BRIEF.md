@@ -72,3 +72,9 @@ Written from model knowledge by Antigravity (Gemini 4 Hydrogen); built and teste
 - **Remaining caveats**:
   - Empirical figures (BIO 2006–2015 transition rates, Cochrane vitamin C summary, druggable genome ~10–20% share) were verified from model knowledge without opening primary literature.
   - Page remains unregistered (`"status"` not yet `"live"`); subtopic `medicine` and `REGISTRY.json` integration should be checked at registration.
+
+## Safety reading, 2026-12-24
+
+No doctor has reviewed this page. The first screen now says so in both languages (key `hero.nodoc`, the same sentence on every medical page).
+- Emergency numbers: 911, 999, 112 (digital-strategy.ec.europa.eu/en/policies/112, updated 23 November 2026), 120. All opened on 2026-12-24.
+- Chapter 6: medlineplus.gov clopidogrel (a601040, 15 August 2026). Chapter 9: cdc.gov/antibiotic-use/about. Chapter 11: medlineplus.gov warfarin (a682277, 15 March 2026: call your doctor immediately, do not stop without talking to your doctor), nhs.uk antibiotics (999 for swelling, blistered or peeling skin), medlineplus.gov/ency/article/002598.htm (paracetamol: symptoms may come 12 or more hours later) and nhs.uk paracetamol (24 March 2026). Calling the emergency number for bleeding that will not stop is our wording. For missed contraceptive pills no page was opened.

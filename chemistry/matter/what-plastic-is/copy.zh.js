@@ -372,6 +372,6 @@ window.ESSAY_COPY.zh = {
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../molecules-atoms/\">分子与原子</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/activation-energy/\">活化能 · 反应要翻过的那座山</a>",
+  "site.rel.3": "<a href=\"../../reactions/activation-energy/\">活化能是什么？定义、能量图与阿伦尼乌斯公式计算</a>",
   "site.rel.4": "<a href=\"../../../earth/climate/carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>"
 };

@@ -64,3 +64,12 @@ Owner's decision: one edition per topic. The edition written in November by clau
 New: the law stated first, missing masses calculated for several reactions with a table, questions with a safety note on sealed flasks.
 Anchors 0 to 5 unchanged; 6 calculations, 7 questions. Shown in the order 0, 1, 2, 6, 3, 4, 7, 5.
 Sources opened: OpenStax Chemistry 2e, 1.2 and 2.1; Wikipedia: Conservation of mass.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with the earlier lesson at this address (0c43b0a30) and the retired edition.
+
+| Loss | Now |
+|---|---|
+| Balloon that brings the reading back | left out: it is not true on a real balance, because the balloon gets buoyancy; the Q&A gives the numbers |
+| Rusting iron | covered by burning magnesium and the text |

@@ -1,7 +1,43 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "eye-vision",
- "refs": [],
+ "refs": [
+  {
+   "from": "s0e",
+   "to": "lens",
+   "anchor": "step0"
+  },
+  {
+   "from": "s0e",
+   "to": "pinhole-camera",
+   "anchor": "step3"
+  },
+  {
+   "from": "s1e",
+   "to": "lens",
+   "anchor": "step2"
+  },
+  {
+   "from": "s3e",
+   "to": "reflection-refraction",
+   "anchor": "step2"
+  },
+  {
+   "from": "s4e",
+   "to": "how-a-camera-makes-a-picture",
+   "anchor": "ch3"
+  },
+  {
+   "from": "x4p1",
+   "to": "pinhole-camera",
+   "anchor": "step3"
+  },
+  {
+   "from": "x8p10",
+   "to": "lens",
+   "anchor": "step3"
+  }
+ ],
  "backlinks": [
   {
    "from": "what-colour-is",

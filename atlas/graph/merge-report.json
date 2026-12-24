@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2067,
-    "edges": 3571,
+    "nodes": 2060,
+    "edges": 3561,
     "trails": 14,
     "questions": 124,
-    "fragments": 399
+    "fragments": 398
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -15009,183 +15009,6 @@
       ]
     },
     {
-      "concept": "systolic-diastolic-waveform",
-      "page": "blood-circulation",
-      "taughtBy": [
-        "blood-circulation"
-      ]
-    },
-    {
-      "concept": "systolic-diastolic-waveform",
-      "page": "pressure",
-      "taughtBy": [
-        "pressure"
-      ]
-    },
-    {
-      "concept": "arterial-stiffness-windkessel",
-      "page": "power-converters",
-      "taughtBy": [
-        "boost",
-        "buck",
-        "capacitor",
-        "inductor",
-        "power",
-        "pwm",
-        "switch-diode"
-      ]
-    },
-    {
-      "concept": "arterial-stiffness-windkessel",
-      "page": "blood-circulation",
-      "taughtBy": [
-        "blood-circulation"
-      ]
-    },
-    {
-      "concept": "blood-pressure-regulation",
-      "page": "how-fluids-flow",
-      "taughtBy": [
-        "viscosity-shear-stress",
-        "bernoulli-principle",
-        "hagen-poiseuille-law",
-        "reynolds-number",
-        "vortex-shedding",
-        "boundary-layer-drag",
-        "turbulence-navier-stokes-frontier"
-      ]
-    },
-    {
-      "concept": "blood-pressure-regulation",
-      "page": "body-in-balance",
-      "taughtBy": [
-        "steady-state-set-point",
-        "drug-half-life-plateau",
-        "alcohol-zero-order",
-        "glucose-feedback",
-        "fever-set-point",
-        "therapeutic-window",
-        "cardiac-output-budget",
-        "antibiotic-selection-window",
-        "herd-immunity-threshold"
-      ]
-    },
-    {
-      "concept": "blood-pressure-regulation",
-      "page": "inverted-pendulum",
-      "taughtBy": [
-        "feedback"
-      ]
-    },
-    {
-      "concept": "atherosclerosis-plaque-rupture",
-      "page": "how-fluids-flow",
-      "taughtBy": [
-        "viscosity-shear-stress",
-        "bernoulli-principle",
-        "hagen-poiseuille-law",
-        "reynolds-number",
-        "vortex-shedding",
-        "boundary-layer-drag",
-        "turbulence-navier-stokes-frontier"
-      ]
-    },
-    {
-      "concept": "white-coat-masked-hypertension",
-      "page": "numbers-lie",
-      "taughtBy": [
-        "regression-to-the-mean",
-        "small-sample-variability",
-        "survivorship-bias",
-        "multiple-comparisons",
-        "simpsons-paradox",
-        "base-rate-neglect",
-        "relative-vs-absolute-risk",
-        "mean-vs-median-long-tail",
-        "goodharts-law",
-        "questions-to-ask-of-a-number"
-      ]
-    },
-    {
-      "concept": "white-coat-masked-hypertension",
-      "page": "what-a-smartwatch-can-measure",
-      "taughtBy": [
-        "photoplethysmography",
-        "motion-artefact-cadence-lock",
-        "heart-rate-variability-rmssd",
-        "pulse-oximetry-two-colours",
-        "energy-expenditure-estimate-error",
-        "wearable-alert-predictive-value",
-        "wearable-frontier"
-      ]
-    },
-    {
-      "concept": "blood-pressure-thresholds-trials",
-      "page": "how-to-read-a-medical-study",
-      "taughtBy": [
-        "study-designs-healthy-user",
-        "number-needed-to-treat",
-        "surrogate-endpoint",
-        "lead-time-overdiagnosis",
-        "meta-analysis-forest-plot",
-        "medical-evidence-frontier"
-      ]
-    },
-    {
-      "concept": "blood-pressure-thresholds-trials",
-      "page": "numbers-lie",
-      "taughtBy": [
-        "regression-to-the-mean",
-        "small-sample-variability",
-        "survivorship-bias",
-        "multiple-comparisons",
-        "simpsons-paradox",
-        "base-rate-neglect",
-        "relative-vs-absolute-risk",
-        "mean-vs-median-long-tail",
-        "goodharts-law",
-        "questions-to-ask-of-a-number"
-      ]
-    },
-    {
-      "concept": "blood-pressure-thresholds-trials",
-      "page": "how-science-decides",
-      "taughtBy": [
-        "falsifiability",
-        "problem-of-induction",
-        "auxiliary-hypotheses-duhem",
-        "simplicity-model-choice",
-        "paradigm-shift",
-        "demarcation-problem",
-        "philosophy-of-science-frontier"
-      ]
-    },
-    {
-      "concept": "cardiovascular-frontier",
-      "page": "what-a-smartwatch-can-measure",
-      "taughtBy": [
-        "photoplethysmography",
-        "motion-artefact-cadence-lock",
-        "heart-rate-variability-rmssd",
-        "pulse-oximetry-two-colours",
-        "energy-expenditure-estimate-error",
-        "wearable-alert-predictive-value",
-        "wearable-frontier"
-      ]
-    },
-    {
-      "concept": "cardiovascular-frontier",
-      "page": "how-drugs-work",
-      "taughtBy": [
-        "drug-targets-occupancy",
-        "agonist-potency-efficacy",
-        "first-pass-bioavailability",
-        "cyp-drug-interactions",
-        "antibiotics-vs-viruses-trials",
-        "pharmacology-frontier"
-      ]
-    },
-    {
       "concept": "pigouvian-carbon-tax",
       "page": "externalities",
       "taughtBy": [
@@ -21248,19 +21071,6 @@
       ]
     },
     {
-      "concept": "sorites-vagueness",
-      "page": "what-blood-pressure-means",
-      "taughtBy": [
-        "systolic-diastolic-waveform",
-        "arterial-stiffness-windkessel",
-        "blood-pressure-regulation",
-        "atherosclerosis-plaque-rupture",
-        "white-coat-masked-hypertension",
-        "blood-pressure-thresholds-trials",
-        "cardiovascular-frontier"
-      ]
-    },
-    {
       "concept": "identity-over-time",
       "page": "what-consciousness-is",
       "taughtBy": [
@@ -26795,31 +26605,31 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4347182,
+  "sizeBytes": 4335178,
   "questionsBytes": 173006,
-  "combinedBytes": 4520188,
-  "indexBytes": 81791,
+  "combinedBytes": 4508184,
+  "indexBytes": 81499,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 225572,
     "math.questions": 36438,
     "waves.nodes": 105453,
-    "waves.edges": 204748,
+    "waves.edges": 203818,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
-    "circuits.edges": 95388,
+    "circuits.edges": 94971,
     "circuits.questions": 12351,
     "systems.nodes": 51817,
-    "systems.edges": 149349,
+    "systems.edges": 148922,
     "systems.questions": 21577,
     "measurement.nodes": 77307,
-    "measurement.edges": 278511,
+    "measurement.edges": 277630,
     "measurement.questions": 30126,
     "matter.nodes": 93708,
     "matter.edges": 111720,
     "matter.questions": 7898,
-    "life.nodes": 196973,
-    "life.edges": 195689,
+    "life.nodes": 191299,
+    "life.edges": 191205,
     "life.questions": 2806,
     "earth.nodes": 91859,
     "earth.edges": 132932,
@@ -26840,7 +26650,7 @@
     "titles.zh.systems": 2205,
     "titles.zh.measurement": 3822,
     "titles.zh.matter": 4475,
-    "titles.zh.life": 9941,
+    "titles.zh.life": 9715,
     "titles.zh.earth": 4095,
     "titles.zh.computing": 24823,
     "titles.zh.society": 19525,
@@ -26851,7 +26661,7 @@
     "titles.en.systems": 2711,
     "titles.en.measurement": 4379,
     "titles.en.matter": 5410,
-    "titles.en.life": 12038,
+    "titles.en.life": 11732,
     "titles.en.earth": 4936,
     "titles.en.computing": 27455,
     "titles.en.society": 22691,
@@ -26864,7 +26674,7 @@
     "titles.zh.systems": 2205,
     "titles.zh.measurement": 3822,
     "titles.zh.matter": 4475,
-    "titles.zh.life": 9941,
+    "titles.zh.life": 9715,
     "titles.zh.earth": 4095,
     "titles.zh.computing": 24823,
     "titles.zh.society": 19525,
@@ -26875,7 +26685,7 @@
     "titles.en.systems": 2711,
     "titles.en.measurement": 4379,
     "titles.en.matter": 5410,
-    "titles.en.life": 12038,
+    "titles.en.life": 11732,
     "titles.en.earth": 4936,
     "titles.en.computing": 27455,
     "titles.en.society": 22691,
@@ -26885,5 +26695,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 109246
+  "upfrontBytes": 108954
 }

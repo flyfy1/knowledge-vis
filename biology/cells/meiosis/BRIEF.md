@@ -23,3 +23,15 @@ Owner's decision: one edition per topic. The edition written in November by clau
 New: a direct answer, a table of cells, chromosomes and DNA molecules at eight stages of a human cell (checked against the model), a comparison with mitosis after the earlier lesson, direct answers, questions.
 Anchors: 0 what and why, 1 stages, 2 independent assortment, 3 crossing over, 4 against mitosis, 5 summary, 6 siblings, 7 nondisjunction, 8 questions. Ids in app.js keep the numbers of the old edition.
 Sources opened: OpenStax Biology 2e, 11.1 and 13.2; Wikipedia: Meiosis.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with the earlier lesson at this address (0c43b0a30) and the retired edition.
+
+| Loss or fault | Now |
+|---|---|
+| Anaphase II missing from the stages | restored as its own stage |
+| Cells without crossing over | restored: a switch turns crossing over off; the readout counts 2 or 4 kinds of gametes |
+| Terms used in the table before their explanation | explained before the table |
+| Meaning of 50 % recombination | one sentence |
+| Table said the four cells are always different | "usually all different" |

@@ -348,6 +348,6 @@ window.ESSAY_COPY.en = {
   "site.bl.4": "<a href=\"../inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.5": "<a href=\"../../networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../networks/how-much-a-wire-can-carry/#ch8\">its chapter 8</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../math/linear-algebra/linear-transform/\">2D Linear Transformations · How Matrices Move the Plane</a>",
+  "site.rel.1": "<a href=\"../../../math/linear-algebra/linear-transform/\">Linear Map (Linear Transformation): Matrix and Examples</a>",
   "site.rel.2": "<a href=\"../../../signal/sampling/sampling/\">Nyquist Sampling Theorem and Aliasing, with Examples</a>"
 };

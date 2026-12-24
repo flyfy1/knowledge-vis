@@ -83,7 +83,24 @@
   // Heights along a straight cut (n + 1 samples), with horizontal distance in metres.
   function profile(f, p, q, n = 160) { const out = []; for (let k = 0; k <= n; k++) { const s = k / n, x = p[0] + (q[0] - p[0]) * s, y = p[1] + (q[1] - p[1]) * s; out.push({ s, d: s * Math.hypot(q[0] - p[0], q[1] - p[1]) * MAP_M, x, y, h: f(x, y) }); } return out; }
 
-  const api = { B, hillB, grad, grid, contour, climb, features, profile, basinRim };
+  // Path of a raindrop: 2 m steps down the gradient until the map edge, level ground or a hollow.
+  function flow(x, y) {
+    const pts = [[x, y]]; let edge = false;
+    for (let k = 0; k < 4000; k++) {
+      const g = grad(hillB, x, y), L = Math.hypot(g[0], g[1]); if (L < 3) break;
+      const nx = x - g[0] / L * 0.002, ny = y - g[1] / L * 0.002;
+      if (nx < 0 || nx > 1 || ny < 0 || ny > 1) { edge = true; break; }
+      if (hillB(nx, ny) >= hillB(x, y)) break;
+      x = nx; y = ny; pts.push([x, y]);
+    }
+    return { pts, edge, len: (pts.length - 1) * 0.002 * MAP_M, z0: hillB(...pts[0]), z1: hillB(x, y) };
+  }
+  function rainStarts(F) {
+    const r = F.ridge.at, u = B.ridgeU, b = F.basin.at;
+    return { slope: [[0.33, 0.61], [0.40, 0.36], [0.62, 0.40], [0.74, 0.29]], ridge: [[r[0] + 0.02 * u[1], r[1] - 0.02 * u[0]], [r[0] - 0.02 * u[1], r[1] + 0.02 * u[0]]], basin: [[b[0] + 0.06, b[1] + 0.02], [b[0] - 0.03, b[1] - 0.05]] };
+  }
+
+  const api = { flow, rainStarts, B, hillB, grad, grid, contour, climb, features, profile, basinRim };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   let rimCache = null;
   function basinRim() {
@@ -258,7 +275,22 @@ function draw() {
   $('lf-ro').textContent = t(key, { h: hAt, p1: fx(hillB(...FEAT.peak.at), 0), p2: fx(hillB(...climb(hillB, B.p2[0], B.p2[1], 1)), 0), rim: fx(Math.floor(basinRim()), 0) });
 }
 
+/* ---- raindrops on the same upland ---- */
+const RAIN = rainStarts(FEAT), rain = { kind: null, paths: [] };
+function drawRain() {
+  const { ctx, W, H } = fitCanvas($('lf-rain')); title(ctx, t('lfRain'), 8, 18, W - 16);
+  const F = mapFrame(W, H); drawMapBase(ctx, F); drawContours(ctx, F, LEVELS_B, 100);
+  rain.paths.forEach(p => { const q = p.pts.map(([x, y]) => [F.X(x), F.Y(y)]); line(ctx, q, C.bg, 5, null, 0.7); line(ctx, q, '#67d7f9', 2.8); dot(ctx, q[0][0], q[0][1], 5, '#67d7f9', true); });
+  document.querySelectorAll('[data-rain]').forEach(b => { if (b.dataset.rain !== 'clear') b.setAttribute('aria-pressed', String(b.dataset.rain === rain.kind)); });
+  const p = rain.paths[rain.paths.length - 1], z = v => fx(v, 0);
+  $('lr-ro').textContent = !p ? t('lr0') : rain.kind === 'tap' ? t('lrTap', { z0: z(p.z0), len: z(p.len), end: t(p.edge ? 'lrEdge' : 'lrStop', { z1: z(p.z1) }) }) : t({ slope: 'lrSlope', ridge: 'lrRidge', basin: 'lrBasin' }[rain.kind], { h: z(p.z1) });
+  const q = $('fb3'); if (q.dataset.k) q.textContent = t(q.dataset.k);
+}
+document.querySelectorAll('[data-rain]').forEach(b => b.addEventListener('click', () => { const k = b.dataset.rain; rain.kind = k === 'clear' ? null : k; rain.paths = k === 'clear' ? [] : RAIN[k].map(p => flow(p[0], p[1])); drawRain(); }));
+$('lf-rain').addEventListener('click', e => { const cv = $('lf-rain'), r = cv.getBoundingClientRect(), F = mapFrame(cv.clientWidth, parseFloat(cv.style.height)), [x, y] = F.inv(e.clientX - r.left, e.clientY - r.top); if (x < 0 || x > 1 || y < 0 || y > 1) return; if (rain.kind !== 'tap') rain.paths = []; rain.kind = 'tap'; rain.paths.push(flow(x, y)); drawRain(); });
+$('check3').addEventListener('click', () => { const c = document.querySelector('input[name="q3"]:checked'), ok = !!c && c.value === 'b', q = $('fb3'); q.dataset.k = ok ? 'q3ok' : 'q3no'; q.style.color = ok ? '#7ee2a8' : C.orange; drawRain(); });
+
 document.querySelectorAll('[data-feature]').forEach(b => b.addEventListener('click', () => { state.f = b.dataset.feature; draw(); }));
-let raf = 0; window.addEventListener('resize', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(draw); });
-window.drawLandforms = draw;
+let raf = 0; window.addEventListener('resize', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { draw(); drawRain(); }); });
+window.drawLandforms = () => { draw(); drawRain(); };
 })();

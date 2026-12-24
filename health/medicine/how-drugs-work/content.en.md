@@ -26,6 +26,8 @@ na: —
 kicker: Health & the Body · Medicine · An Interactive Essay
 :::
 
+**An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#nodoc .note}
+
 How does a pill weighing a few milligrams know<br>where to go in the body and what to do? {.sub}
 
 Swallow a ten-milligram blood-pressure tablet and it carries no GPS and no motor. It simply dissolves in stomach fluid, crosses into the bloodstream, and gets pumped to every corner of the body. Within an hour blood pressure begins to drift down, while your liver, muscles, and hair follicles do not all react at once. **A few milligrams of powder inside a seventy-kilogram body is neither a smart missile nor magic. It relies on an astronomical number of molecules colliding randomly through thermal motion, sticking only to proteins whose three-dimensional shape and charge match; whether binding flips a switch on, jams it shut, or turns it halfway determines the effect; and how much survives the gut wall and liver determines how much reaches the blood.** Chapter 1 counts the molecules in a tablet and introduces the four main families of protein targets. Chapter 2 builds the occupancy curve—concentration, affinity, and competitive antagonism. Chapter 3 separates agonists from partial agonists and potency from efficacy. Chapter 4 shows why selectivity and side effects are two sides of the same coin. Chapter 5 follows an oral dose from mouth to blood through absorption and first-pass metabolism. Chapter 6 looks at liver enzymes, grapefruit juice, and prodrugs. Chapter 7 explains why antibiotics are useless against viruses. Chapter 8 untangles placebo, natural recovery, and regression to the mean in clinical trials. Chapter 9 follows a drug through Phase I–III trials, counts why roughly nine in ten fail, and audits common beliefs about medicine. Chapter 10 covers the 2026 frontier, and Chapter 11 shows how to read a drug label. {.lead}
@@ -293,7 +295,7 @@ say.miss: Missing dose 7 dips below trough, and resuming normal dosing brings le
 say.double: Doubling the next dose spikes the peak to <em>{peak} mg/L</em> (vs usual steady peak {ssmax} mg/L)—dangerous for narrow-window drugs.
 :::
 
-A one-compartment model treats the body as a single well-mixed tank and ignores how food slows gastric emptying or how extended-release tablets flatten peaks by lowering $k_a$. Yet four parameters already explain why some pills are taken thrice daily, others once daily, and why missed doses should rarely be doubled. {.take}
+A one-compartment model treats the body as a single well-mixed tank and ignores how food slows gastric emptying or how extended-release tablets flatten peaks by lowering $k_a$. Yet four parameters already explain why some pills are taken thrice daily, others once daily, and why missed doses should rarely be doubled. If you do miss one, follow the leaflet or ask a pharmacist: the rule differs from drug to drug, and contraceptive pills have their own. {.take}
 
 ## Liver Enzymes, Grapefruit Juice, and Prodrugs {#ch6}
 
@@ -318,9 +320,9 @@ normNote: Both gates filter normally
 gfNote: Gut gate shut → surge
 :::
 
-A **systemic hepatic inhibitor** (such as ketoconazole or clarithromycin pushing $a_H = 0.1$) slows clearance too, driving AUC up {=ch6.hepAuc}× and stretching half-life. By contrast, **enzyme inducers** (rifampin, carbamazepine, St John's wort) speed up enzyme synthesis, clearing co-administered pills too fast and causing treatment failure.
+A **systemic hepatic inhibitor** (such as ketoconazole or clarithromycin pushing $a_H = 0.1$) slows clearance too, driving AUC up {=ch6.hepAuc}× and stretching half-life. By contrast, **enzyme inducers** (rifampin, carbamazepine, St John's wort) speed up enzyme synthesis, clearing co-administered pills such as contraceptives, anticoagulants and anti-rejection drugs too fast and causing treatment failure.
 
-Then there is the mirror image: **prodrugs**—inactive precursors designed to be switched on by the body's own enzymes. Codeine must be converted to morphine by CYP2D6; clopidogrel must be activated by CYP2C19. Toggle "Prodrug" in the lab with hepatic activity at 0.1: active drug exposure plunges to {=ch6.proActive}×—which is why strong CYP2C19 inhibitors (or poor-metaboliser genetics) can leave a stent patient unprotected on clopidogrel.
+Then there is the mirror image: **prodrugs**—inactive precursors designed to be switched on by the body's own enzymes. Codeine must be converted to morphine by CYP2D6; clopidogrel must be activated by CYP2C19. Toggle "Prodrug" in the lab with hepatic activity at 0.1: active drug exposure plunges to {=ch6.proActive}×—which is why CYP2C19 inhibitors such as omeprazole (or poor-metaboliser genetics) can leave a stent patient less well protected on clopidogrel. If you take both, ask your doctor whether the stomach medicine should be changed. **Do not stop either one on your own, clopidogrel least of all: stopping it too soon after a stent can let a clot form in the stent.**
 
 ::: lab ch6-model
 model.title: Mechanistic DDI model: gut gate, liver gate, and prodrugs
@@ -475,7 +477,7 @@ r6: Daily vitamin C prevents colds
 v6: Mostly false
 :::
 
-1. **"Antibiotics cure colds faster"** — **False.** Most colds are viral; antibiotics lack a target, and recovery after three days is usually natural history (Chapter 8). {#l1}
+1. **"Antibiotics cure colds faster"** — **False.** Nearly all colds are viral, and flu always is; antibiotics lack a target, and recovery after three days is usually natural history (Chapter 8). But if a doctor has examined you and prescribed an antibiotic, take it as directed and do not stop on your own. {#l1}
 2. **"Avoid grapefruit juice with certain statins or calcium-channel blockers"** — **True.** For high-first-pass CYP3A4 substrates (felodipine, simvastatin), grapefruit juice genuinely multiplies systemic exposure. {#l2}
 3. **"Painkillers go straight to the sore knee"** — **False.** They circulate everywhere and act wherever COX enzymes are making prostaglandins. {#l3}
 4. **"Generics must be identical in blood"** — **True within regulatory bioequivalence.** Regulators require 90% confidence intervals for AUC and $C_{\max}$ geometric mean ratios to fall within 80%–125% of the brand drug; for narrow-therapeutic-index drugs (levothyroxine, warfarin), clinicians still monitor switches closely. {#l4}
@@ -523,12 +525,12 @@ toc: How to read a drug label
 You do not need to memorise a thousand-word package insert. Checking six fixed sections with the tools from the previous ten chapters extracts what matters for safety and effectiveness in three minutes. {.law}
 
 {.qs}
-- **Check the generic name, not just the brand.** Big print is the brand name; small print underneath is the active ingredient (such as acetaminophen/paracetamol or ibuprofen). Always check generics before combining cold or pain remedies so you do not accidentally double-dose the same ingredient. {#q1}
+- **Check the generic name, not just the brand.** Big print is the brand name; small print underneath is the active ingredient (such as acetaminophen/paracetamol or ibuprofen). Always check generics before combining cold or pain remedies so you do not accidentally double-dose the same ingredient. If you have taken more paracetamol than the leaflet allows, get medical help at once even if you feel well: symptoms may not appear for 12 hours or more. {#q1}
 - **Read Indications and Contraindications.** Indications list what Phase III trials actually proved the drug treats; Contraindications list situations where harm is established (allergies, pregnancy risks, organ failure, or dangerous co-medications). {#q2}
 - **Check timing and food instructions in Dosage.** "Three times daily" aims for even spacing (τ in Chapter 5), not three pills bunched into eight waking hours. "Empty stomach" usually protects absorption fa; "with food" aids fat-soluble dissolution or spares the stomach; "do not crush or chew" warns that breaking an extended-release matrix dumps a whole day's dose into blood at once. {#q3}
 - **Read Adverse Reactions alongside the placebo column.** Standard bands run from very common (≥ 10%) to common (1%–10%), uncommon (0.1%–1%), and rare (0.01%–0.1%). Look at the control column: "dizziness: 8% drug vs 7% placebo" means most of that dizziness is background noise (Chapter 8), whereas "12% vs 1%" is a real drug signal. {#q4}
 - **Scan Drug Interactions and Renal/Hepatic Dosing.** If you take long-term blood-pressure, cholesterol, blood-thinner, or mood medications—or drink grapefruit juice or take St John's wort—check for CYP3A4/CYP2D6/CYP2C19 warnings and eGFR dose reductions. {#q5}
-- **Note Boxed Warnings and Special Populations.** Pregnancy, breastfeeding, paediatric/geriatric adjustments, and boxed warnings flag the rare but severe tail of Chapter 4's harm curve—telling you which warning signs (unusual bleeding, jaundice, severe muscle pain, or rash) mean stop and seek care immediately. {#q6}
+- **Note Boxed Warnings and Special Populations.** Pregnancy, breastfeeding, paediatric/geriatric adjustments, and boxed warnings flag the rare but severe tail of Chapter 4's harm curve—telling you which warning signs (unusual bleeding, jaundice, severe muscle pain, or rash) mean contacting a doctor immediately and asking whether to stop, because stopping some medicines suddenly is itself dangerous. **For swollen lips, face, tongue or throat, trouble breathing, a blistering or peeling rash, or bleeding that will not stop, call the emergency number at once (911 in the US, 999 in the UK, 112 in the EU, 120 in mainland China).** {#q6}
 
 A few milligrams of medicine work by flooding body water with Avogadro-scale numbers of molecules that collide randomly until shape and charge lock onto receptors, enzymes, channels, or transporters; occupancy follows mass action, potency and efficacy split into affinity and amplification, and selectivity—together with gut and liver first-pass enzymes and blinded Phase III trials—carves out the narrow zone where a pill helps without harming. {#sum .sum}
 

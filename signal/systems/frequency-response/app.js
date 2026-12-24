@@ -98,7 +98,8 @@ function maMag(M, w) {
 }
 function maZeros(M) {
   const z = [];
-  for (let k = 1; 2 * Math.PI * k / M < Math.PI - 1e-12; k++) z.push(2 * Math.PI * k / M);
+  for (let k = 1; 2 * k <= M; k++) // the last one is ω = π when M is even
+    z.push(2 * Math.PI * k / M);
   return z;
 }
 function maSidelobe(M) { // 第一旁瓣峰：在 (2π/M, min(4π/M, π)) 内细扫
@@ -167,7 +168,7 @@ function bpHalfPower(f0, Q) {
 const DESIGN_FS = 4000, DESIGN_F1 = 50, DESIGN_F2 = 500;
 function designMag(tool, prm, f) {
   if (tool === 'rc1') return 1 / Math.sqrt(1 + (f / prm.fc) * (f / prm.fc));
-  if (tool === 'rc2') { const m = 1 / Math.sqrt(1 + (f / prm.fc) * (f / prm.fc)); return m * m; }
+  if (tool === 'rc2' || tool === 'rc4') { const m = 1 / Math.sqrt(1 + (f / prm.fc) * (f / prm.fc)); return Math.pow(m, tool === 'rc2' ? 2 : 4); }
   return maMag(prm.M, 2 * Math.PI * f / DESIGN_FS); // ma
 }
 function designAtt(tool, prm, f) { // 衰减 dB（正数）；数值零时给出 >300 的大数，显示层封顶
@@ -487,7 +488,7 @@ function drawS1Circuit() {
   ctx.beginPath(); ctx.moveTo(xR2, yT); ctx.lineTo(xOut, yT); ctx.stroke();
   /* 底边回线 */
   ctx.strokeStyle = '#9aa7b8';
-  ctx.beginPath(); ctx.moveTo(x0, yB); ctx.lineTo(xN, yB); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(x0, yB); ctx.lineTo(xOut, yB); ctx.stroke();
   /* 节点与电容 */
   drawDot(ctx, xN, yT, '#e8edf4', 3.4);
   ctx.beginPath(); ctx.moveTo(xN, yT); ctx.lineTo(xN, 92); ctx.stroke();
@@ -499,7 +500,7 @@ function drawS1Circuit() {
   /* 输入/输出端子 */
   drawDot(ctx, x0, yT, '#e8edf4', 3); drawDot(ctx, x0, yB, '#e8edf4', 3);
   drawDot(ctx, xOut, yT, '#e8edf4', 3); drawDot(ctx, xOut, yB, '#e8edf4', 3);
-  putText(ctx, 'x(t) = cos(ωt)', x0, yT - 14, { color: '#9aa7b8', font: '13px Georgia, serif' });
+  putText(ctx, 'x(t) = cos(ωt)', x0 - 24, yT - 20, { color: '#9aa7b8', font: '13px Georgia, serif' });
   putText(ctx, 'R', (xR1 + xR2) / 2, yT + 5, { align: 'center', color: '#ffb454', font: 'italic 14px Georgia, serif' });
   putText(ctx, 'C', xN + 24, 100, { color: '#6ee7ff', font: 'italic 14px Georgia, serif' });
   putText(ctx, 'y(t)', xOut, yT - 14, { align: 'right', color: '#e8edf4', font: '13px Georgia, serif' });
@@ -585,7 +586,7 @@ function drawS2Mag() {
     }
   });
   drawDot(ctx, X(wc), Y(bodeDb(1 / SQRT2)), '#ffb454', 4.6, true);
-  drawSideLabel(ctx, t('cvCut'), X(wc), Y(bodeDb(1 / SQRT2)), cv._w, wc < 1);
+  drawSideLabel(ctx, t('cvCut'), X(wc), Y(bodeDb(1 / SQRT2)) + 34, cv._w, false);
   if (s2.quiz && s2.quiz.kind === 'mag') drawDot(ctx, X(s2.quiz.w), Y(bodeDb(rcLPmag(s2.quiz.w, tau))), '#ffb454', 4);
 }
 function drawS2Phase() {
@@ -609,7 +610,7 @@ function drawS2Phase() {
     }
   });
   drawDot(ctx, X(wc), Y(-45), '#ffb454', 4.6, true);
-  drawSideLabel(ctx, t('cvM45'), X(wc), Y(-45), cv._w, wc < 1);
+  drawSideLabel(ctx, t('cvM45'), X(wc), Y(-45), cv._w, true, 16);
   if (s2.quiz && s2.quiz.kind === 'ph') drawDot(ctx, X(s2.quiz.w), Y(rcLPphase(s2.quiz.w, tau) * 180 / Math.PI), '#ffb454', 4);
 }
 function quizTrue(kind, w) {
@@ -747,6 +748,8 @@ function drawS3Tone() {
     }
   });
 }
+// at a zero only floating-point noise is left
+const orZero = v => (Math.abs(v) < 1e-12 ? t('s3round') : fmtSmart(v));
 function updateS3() {
   s3.sim = maSim(s3.M, s3.w);
   const side = maSidelobe(s3.M);
@@ -760,8 +763,8 @@ function updateS3() {
     : t('s3sideNoneSeg');
   $('s3-readout').innerHTML = t('s3ro', {
     M: s3.M, w: fmtS(s3.w, 3),
-    ana: fmtSmart(maMag(s3.M, s3.w)),
-    mea: fmtSmart(s3.sim.amp),
+    ana: orZero(maMag(s3.M, s3.w)),
+    mea: orZero(s3.sim.amp),
     sideSeg,
     gd: fmtS((s3.M - 1) / 2, 1)
   });
@@ -871,7 +874,7 @@ function drawS5HP() {
     xLog: true, xLo: 0.01, xHi: 100, yLo: -0.05, yHi: 1.08,
     xTicks: [[0.01, '0.01'], [0.1, '0.1'], [1, '1'], [10, '10'], [100, '100']],
     yTicks: [[0, '0'], [0.5, '0.5'], [1, '1']],
-    legend: [[t('cv5hp'), '#6ee7ff']]
+    legend: [[t('cv5hp'), '#6ee7ff'], [t('cv5lp'), '#8b98a9']]
   });
   clipTo(ctx, R, () => {
     const lp = [], hp = [];
@@ -935,7 +938,7 @@ function drawS5BPPhase() {
 }
 function updateS5() {
   const wc = 1 / s5.tau;
-  $('s5-tau-val').textContent = fmtS(s5.tau, 2) + ' s（ωc = ' + fmtS(wc, 2) + '）';
+  $('s5-tau-val').textContent = fmtS(s5.tau, 2) + ' s · ωc = ' + fmtS(wc, 2);
   $('s5-hp-ro').innerHTML = t('s5hpro', {
     tau: fmtS(s5.tau, 2), wc: fmtS(wc, 2), lo: fmtS(rcHPmag(0.1 * wc, s5.tau), 4)
   });
@@ -953,7 +956,7 @@ function updateS5() {
 /* ================================================================
    第 6 步 · 设计台
    ================================================================ */
-const s6 = { tool: 'rc1', fc: 100, M: 8, judged: false };
+const s6 = { tool: 'rc1', fc: 100, M: 4, judged: false };
 function s6prm() { return s6.tool === 'ma' ? { M: s6.M } : { fc: s6.fc }; }
 function fmtAtt(a) { return a > 120 ? t('s6huge') : fmtS(a, 2) + ' dB'; }
 function drawS6() {
@@ -999,11 +1002,12 @@ function updateS6() {
     ? t('s6roParamM', { M: s6.M, z: fmtS(DESIGN_FS / s6.M, 1) })
     : t('s6roParamFc', { fc: fmtS(s6.fc, 0) });
   $('s6-readout').innerHTML = t('s6ro', {
-    tool: t(s6.tool === 'rc1' ? 's6toolRc1' : s6.tool === 'rc2' ? 's6toolRc2' : 's6toolMa'),
+    tool: t(s6.tool === 'rc1' ? 's6toolRc1' : s6.tool === 'rc2' ? 's6toolRc2' : s6.tool === 'rc4' ? 's6toolRc4' : 's6toolMa'),
     param, a50: fmtAtt(j.a50), a500: fmtAtt(j.a500)
   });
   if (!s6.judged) $('s6-verdict').innerHTML = t('s6idle');
   drawS6();
+  if (window.drawBenchWave) drawBenchWave();
 }
 function judgeS6() {
   const j = judgeDesign(s6.tool, s6prm());

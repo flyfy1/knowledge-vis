@@ -66,3 +66,11 @@ Sources opened: OpenStax University Physics 16.6 and 17.4 (equations, modes, pip
 Read: both languages against each other and against the model, and every readout of every control on the live site at 1280 and 390 px (no console errors, no overflow; the same text at both widths).
 Corrected: "the further from a peak, the smaller the vibration" is not true between two peaks (the model gives 1.01 at 90 Hz and 0.80 at 50 Hz from the nearest one); at the starting instant both waves happened to be 0 at a node, while the quiz says the readout shows them not to be 0 (the page now starts at 0.35 s, ±0.45 cm).
 Recomputed without a difference: nodes, string harmonics, guitar frequencies.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with both old editions (a1ba43d2c).
+
+| Loss or fault | Now |
+|---|---|
+| Standing wave defined twice | second definition cut |

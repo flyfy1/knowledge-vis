@@ -168,7 +168,7 @@ function draw0() {
   }
   draw0b();
   const sums = s0.hist.map(h => h.a + h.b + h.c);
-  $('r0').textContent = (t('s0readout', { a: fmt(g.a), b: fmt(g.b), c: fmt(g.c), s: fmt(g.a + g.b + g.c) }) + ' ' +
+  $('r0').textContent = (t('s0readout', { a: fmt(g.a), b: fmt(g.b), c: fmt(180 - Number(g.a.toFixed(1)) - Number(g.b.toFixed(1))), s: fmt(g.a + g.b + g.c) }) + ' ' +
     t('s0hist', { k: s0.hist.length, lo: fmt(Math.min(...sums)), hi: fmt(Math.max(...sums)) }) + (s0.p === 1 ? ' ' + t('s0torn') : '')).replace(/。 /g, '。').trim();
 }
 function draw0b() {
@@ -206,7 +206,7 @@ function draw1() {
   path(ctx, [A, B, Cc], { fill: '#1b2a3b', stroke: C.edge, w: 2, close: true });
   const dCA = M.dirDeg(T[2], T[0]);
   wedge(ctx, A, r, 0, g.a, C.cyan, 0.45); wedge(ctx, B, r, 180 - g.b, g.b, C.orange, 0.45); wedge(ctx, Cc, r, dCA, g.c, C.green, 0.45);
-  const lineL = F.p({ x: BOX1.x0 + 0.1, y: cy }), lineR = F.p({ x: BOX1.x1 - 0.1, y: cy });
+  const lineL = { x: 8, y: Cc.y }, lineR = { x: W - 8, y: Cc.y }; // the whole width, so that it never ends beside C
   if (s1.k >= 2) path(ctx, [F.p({ x: cx - 2.2, y: cy }), Cc, A, F.p({ x: 2.2, y: 0 })], { stroke: C.cyan, w: 7, alpha: 0.28 });
   if (s1.k >= 3) path(ctx, [F.p({ x: cx + 2.2, y: cy }), Cc, B, F.p({ x: M.BASE - 2.2, y: 0 })], { stroke: C.orange, w: 7, alpha: 0.28 });
   if (s1.k >= 1) path(ctx, [lineL, lineR], { stroke: C.text, w: 1.8, dash: [7, 5] });
@@ -269,7 +269,7 @@ function draw2() {
   draw2b(n);
   const m = M.sum(ints), f = M.formulaSum(n);
   const prog = k < K ? t('s2prog', { k, K }) : '';
-  $('r2').textContent = prog + (s2.mode === 'v'
+  $('r2').textContent = prog + (n <= 5 ? t('s2list', { list: ints.map(v => fmt(v) + '°').join(t('sep')) }) : '') + (s2.mode === 'v'
     ? t('s2rV', { d: M.diagonalsFromOneVertex(n), t: n - 2, f: fmt(f), n, m: fmt(m) })
     : t('s2rC', { n, big: fmt(n * 180), o: fmt(cut.around), f: fmt(n * 180 - cut.around), m: fmt(m) }));
 }
@@ -372,7 +372,7 @@ function draw3() {
   const ints = M.interiorAngles(poly);
   $('r3').textContent = st.k >= n
     ? t('s3done', { n, s: fmt(sum), f: fmt(n * 180 - sum), m: fmt(M.sum(ints)) })
-    : t('s3readout', { k: st.k, n, s: fmt(sum) });
+    : t('s3readout', { k: st.k, n, s: fmt(sum), w: t(st.k === 1 ? 'cornerOne' : 'cornerMany') });
   $('one3').disabled = s3.pos >= n;
 }
 function walk3(to) {
@@ -452,11 +452,27 @@ function draw5() {
   for (let j = 0; j < k; j++) L.put(fmt(a) + '°', fan(q0, startDir + j * a + a / 2, [side * 0.42, side * 0.3, side * 0.55], [0, 10, -10]), { size: 11, color: PAL[j % 3] });
   if (k >= K && !info.exact) L.put(t('gapLbl', { g: fmt(info.gap) }), fan(q0, 270, [side * 0.75 + 14, side * 0.75 + 28, side * 0.4], [0, 15, -15, 30, -30]), { size: 12, color: C.pink });
   const prog = k < K ? t('s5prog', { k, K }) : '';
-  $('r5').textContent = prog + t('s5readout', { n, a: fmt(a), q: fmt(info.q, 2), fit: info.fit }) + (info.exact ? t('s5fit') : t('s5gap', { g: fmt(info.gap), o: fmt(a - info.gap) }));
+  $('r5').textContent = prog + t('s5readout', { n, a: fmt(a), q: fmt(info.q, 2), eq: info.exact ? '=' : '≈', fit: info.fit }) + (info.exact ? t('s5fit') : t('s5gap', { g: fmt(info.gap), o: fmt(a - info.gap) }));
+}
+
+/* ---------- step 5: from an interior angle to the number of sides ---------- */
+function draw7() {
+  const a = num('a7'), e = 180 - a, q = M.sidesFromInterior(a), whole = Math.abs(q - Math.round(q)) < 1e-9, K = whole ? Math.round(q) : Math.floor(q);
+  $('a7v').textContent = a + '°';
+  const { ctx, W, H } = fitCanvas($('c7'), wideH), L = labeler(ctx, W, H);
+  title(ctx, L, t('c7a'), W);
+  const cx = W / 2, cy = 30 + (H - 30) / 2, r = Math.min(W / 2, (H - 30) / 2) - 22;
+  const pt = j => { const d = (-90 - e / 2 + j * e) * DEG; return { x: cx + r * Math.cos(d), y: cy - r * Math.sin(d) }; };
+  const pts = []; for (let j = 0; j <= K; j++) pts.push(pt(j));
+  if (whole) path(ctx, pts.slice(0, K), { fill: '#18263a', stroke: C.green, w: 2.4, close: true });
+  else { path(ctx, pts, { stroke: C.cyan, w: 2.4 }); path(ctx, [pt(K), pt(K + 1)], { stroke: C.pink, w: 2, dash: [6, 5] }); }
+  if (K <= 40) pts.forEach(z => dot(ctx, z, 2.6, C.text));
+  dot(ctx, pts[0], 4.5, C.orange);
+  $('r7').textContent = t(whole ? 's7yes' : 's7no', { a, e, q: whole ? String(K) : fmt(q, 2), eq: Math.abs(q * 100 - Math.round(q * 100)) < 1e-9 ? '=' : '≈', k: K });
 }
 
 /* ---------- wiring ---------- */
-function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); draw5(); }
+function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); draw5(); draw7(); }
 
 function setup() {
   ['cx0', 'cy0'].forEach(id => {
@@ -502,6 +518,8 @@ function setup() {
     const K = M.aroundPoint(num('n5')).fit; s5.k = 0; draw5();
     animate('s5', K * 550 + 400, p => { s5.k = p >= 1 ? Infinity : Math.floor(p * (K + 0.6)); draw5(); });
   });
+  $('a7').addEventListener('input', draw7);
+  $('regular3').addEventListener('click', () => { stopAnim('s3'); s3.seed = 0; s3.pos = 0; draw3(); });
   $('checkQuiz').addEventListener('click', () => {
     const choice = document.querySelector('input[name="quiz"]:checked');
     const ok = !!choice && choice.value === 'b';

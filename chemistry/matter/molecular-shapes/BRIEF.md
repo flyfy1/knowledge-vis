@@ -25,3 +25,11 @@ Owner's decision: one edition per topic. The edition written in November by clau
 New: a chart of 13 shapes with bond angles, a three-step method with examples, questions, and a note on SF4, where the model is about 22 degrees off.
 Anchors 0 to 5 unchanged; 6 chart, 7 method, 8 questions.
 Sources opened: OpenStax Chemistry 2e, 7.6; Wikipedia: VSEPR theory, Seesaw molecular geometry. Ids in app.js keep the numbers of the old edition.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with the earlier lesson at this address (0c43b0a30) and the retired edition.
+
+| Loss | Now |
+|---|---|
+| Buttons for SF₄ and XeF₂ | covered by step 2 (5 domains with 1 or 3 lone pairs), the worked example for XeF₂ and the text on SF₄ |

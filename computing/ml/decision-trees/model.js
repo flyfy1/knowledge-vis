@@ -91,6 +91,31 @@
     node.right = grow(R, maxDepth, depth + 1, null, br);
     return node;
   }
+  // The same tree grown one cut at a time (step 2, added 2026-12-24 by claude-opus-5-6): of all groups that can still
+  // be cut, cut the one with the largest weighted gain (gain inside the group × group size ÷ all points).
+  function growBestFirst(pts, cuts) {
+    const make = (g, depth, box) => { const c = count(g); return { n: c.n, k: c.k, pred: c.k * 2 >= c.n ? 1 : 0, depth, box, pts: g }; };
+    const root = make(pts, 0, [[-Infinity, Infinity], [-Infinity, Infinity]]), open = [root], hist = [];
+    while (hist.length < cuts) {
+      let best = null;
+      open.forEach((nd, i) => {
+        if (nd.k === 0 || nd.k === nd.n) return;
+        const cut = bestCut(nd.pts), w = cut ? cut.gain * nd.n / pts.length : 0;
+        if (w > 1e-12 && (!best || w > best.w + 1e-12)) best = { i, cut, w };
+      });
+      if (!best) break;
+      const nd = open[best.i], { f, thr } = best.cut, bl = nd.box.map(b => b.slice()), br = nd.box.map(b => b.slice());
+      bl[f][1] = thr; br[f][0] = thr;
+      nd.cut = best.cut;
+      nd.left = make(nd.pts.filter(p => p.x[f] < thr), nd.depth + 1, bl);
+      nd.right = make(nd.pts.filter(p => p.x[f] >= thr), nd.depth + 1, br);
+      open.splice(best.i, 1, nd.left, nd.right);
+      hist.push({ f, thr, gain: best.cut.gain, weighted: best.w, n: nd.n, mixed: open.filter(o => o.k > 0 && o.k < o.n).length });
+    }
+    return { root, hist };
+  }
+  // Every node a point passes, from the first question to its leaf.
+  function pathOf(tree, x) { const out = [tree]; let nd = tree; while (nd.cut) { nd = x[nd.cut.f] < nd.cut.thr ? nd.left : nd.right; out.push(nd); } return out; }
   function predict(tree, x) { let nd = tree; while (nd.cut) nd = x[nd.cut.f] < nd.cut.thr ? nd.left : nd.right; return nd.pred; }
   function leaves(tree) { return tree.cut ? leaves(tree.left).concat(leaves(tree.right)) : [tree]; }
   function depthOf(tree) { return tree.cut ? 1 + Math.max(depthOf(tree.left), depthOf(tree.right)) : 0; }
@@ -114,7 +139,7 @@
   const XOR_PTS = makeXor(31, 80);
   const XOR_TEST = makeXor(77, 600);
 
-  const api = { mulberry32, FEAT, truth, makeSet, TRAIN_RAW, TEST_RAW, NOISE0, train, test, H2, gini, errRate, MEASURES, count, share, decrease, cutStats, candidates, canonical, scan, bestCut, grow, predict, leaves, depthOf, accuracy, depthCurve, ruleAccuracy, makeXor, XOR_PTS, XOR_TEST };
+  const api = { mulberry32, FEAT, truth, makeSet, TRAIN_RAW, TEST_RAW, NOISE0, train, test, H2, gini, errRate, MEASURES, count, share, decrease, cutStats, candidates, canonical, scan, bestCut, grow, growBestFirst, pathOf, predict, leaves, depthOf, accuracy, depthCurve, ruleAccuracy, makeXor, XOR_PTS, XOR_TEST };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.DT_MODEL = api;
 })(typeof window !== 'undefined' ? window : globalThis);

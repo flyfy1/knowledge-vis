@@ -34,3 +34,15 @@ New: a direct answer that also covers slope as acceleration (neither lesson had 
 Changed: the text no longer says "left" and "right" graph, because the graphs stand one above the other on phones.
 Anchors: 0 position–time graph, 1 velocity–time graph, 2 thin strips, 3 bus trip, 4 quiz, 5 summary, 6 area, 7 steady speed, 8 line shapes, 9 questions. Shown in the order 1, 8, 6, 2, 3, 0, 7, 4, 9, 5. Ids in app.js keep the numbers of the old edition.
 Source opened: OpenStax Physics, 2.4.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with the earlier lesson at this address (0c43b0a30) and the retired edition.
+
+| Loss or fault | Now |
+|---|---|
+| Slope, acceleration and displacement used without explanation | explained at first use |
+| Two sentences contradicted each other on what the area means | corrected |
+| Quiz questions of the earlier lesson | one restored in step 1, one in the self-check |
+| Area model link | restored |
+| Summary stood before a lesson step | step 7 moved before step 6 |

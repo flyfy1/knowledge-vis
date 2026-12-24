@@ -16,6 +16,8 @@ Biology · the body and drugs · a long essay you can play with {#hero.kicker .k
 # How the body keeps things steady {#hero.title}
 
 ::: prose hero-2
+**An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#hero.nodoc .note}
+
 A meal, a drink, a pill, a fever,<br>and why the numbers in your body still stay put {#hero.sub .sub}
 
 Your blood sugar, your body temperature, the salt and water in your blood: something is always coming in and something is always going out, and the amounts keep changing. Yet over a day these numbers only wobble within a narrow range. This essay asks one question: **how does the body manage it? When you push it, with a meal, a drink, a pill, or a fever, how does it respond?** Below are nine models, and each one can be dragged. By the end you will see that the answer uses only three things: intake equals output, the shape of the outflow, and a feedback loop that corrects errors. {#hero.lead .lead}
@@ -279,6 +281,8 @@ When body temperature is still at 38 °C and already counts as a fever, you feel
 
 Now look at the external heat load. Keep it at 6 or below, and sweating can still hold body temperature near 37.5 °C; set it to 8, and sweating is at its maximum, with body temperature rising to 39 °C before it stops; set it to 10, and it stops at 41 °C. The set point is still 37 °C at this point: the body is not “wanting” a fever, but the heat-loss outlet has hit its ceiling. This has the same structure as the liver in chapter 3: a capped outlet, and when inflow exceeds the cap, the balance point no longer stays where it was. This is called **hyperthermia** (for example, heat stroke), and it is different from fever. Mechanistically, lowering the set point does not help here, because the set point itself has not moved. {#ch5.p4}
 
+**Heat stroke can kill. If someone in the heat has a very high temperature, confusion, a seizure, fainting or fast breathing, call the emergency number at once (911 in the US, 999 in the UK, 112 in the EU, 120 in mainland China). Any one of these is enough. Call too if they are still unwell after 30 minutes of rest, cooling and fluids.** While you wait, move them somewhere cool, wet their skin with cool water and fan them. {#ch5.heat}
+
 The model has only one “body temperature,” whereas a real body distinguishes core from skin. The “set point” is itself a simplification: some physiologists think body temperature is the result of several control loops each reaching their own balance, with no single set point. The speeds and limits in the model are illustrative only. {#ch5.limit .take}
 :::
 
@@ -395,7 +399,7 @@ The default is a 20-year-old who does not exercise regularly, jumping from rest 
 
 Switch to “Trained”: stroke volume is larger, so the same cardiac output needs fewer beats; resting heart rate drops from 71 to 56, and at intensity 6 from 131 to 100. The heart rate ceiling depends mainly on age; an analysis pooling 351 studies estimates it as 208 − 0.7 × age (more accurate than the common “220 − age”): about 194 at age 20 and about 166 at age 60. That is a population average; people of the same age differ considerably. Drag age to 60 and push the intensity to the maximum: an untrained person's cardiac output tops out at about 21.6 L/min against a need of 25, a shortfall of 3.4. At that point “holding steady” fails, and the only option is to lower the intensity. For how the extra blood is shared out to the muscles, see <a href="../blood-circulation/#step4">step 4 of the Blood Circulation page</a>; for how blood pressure follows from cardiac output and vascular resistance, see <a href="../blood-circulation/#step3">step 3</a>. {#ch7.p4}
 
-The model has stroke volume rise linearly up to moderate intensity and then level off. It ignores the shorter filling time of the ventricles at very high heart rates, and it ignores blood pressure, the redistribution of blood, and the limits of the lungs. Stroke volume in trained people and the speed at which heart rate catches up are illustrative; in the model an untrained 20-year-old can pump up to about 25 L/min, more than the textbook's typical exercise value of about 19.5 L/min. For what keeps blood pressure in its range, see [[what-blood-pressure-means#ch3|What Do Blood Pressure Numbers Mean?, chapter 3]]. {#ch7.limit .take}
+The model has stroke volume rise linearly up to moderate intensity and then level off. It ignores the shorter filling time of the ventricles at very high heart rates, and it ignores blood pressure, the redistribution of blood, and the limits of the lungs. Stroke volume in trained people and the speed at which heart rate catches up are illustrative; in the model an untrained 20-year-old can pump up to about 25 L/min, more than the textbook's typical exercise value of about 19.5 L/min. {#ch7.limit .take}
 :::
 
 ::: strings

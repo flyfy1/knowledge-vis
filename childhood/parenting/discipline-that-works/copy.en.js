@@ -419,5 +419,5 @@ window.ESSAY_COPY.en = {
   "site.rel.2": "<a href=\"../../../variants/claude-code/game-theory/\">Game Theory · Look at the Other Choice First</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/prisoners-dilemma/\">The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives</a>",
   "site.rel.4": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>",
-  "site.rel.5": "<a href=\"../../../probability/basics/genetics-probability/\">Genetics & Probability · From Gametes to Phenotypes</a>"
+  "site.rel.5": "<a href=\"../../../probability/basics/genetics-probability/\">Punnett Squares and Probability: Why 3:1 and 9:3:3:1?</a>"
 };

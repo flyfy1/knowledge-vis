@@ -68,6 +68,15 @@
    ]
   },
   {
+   "from": "trigonometry",
+   "links": [
+    {
+     "from": "step1",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "what-travels-through-empty-space",
    "links": [
     {
@@ -87,6 +96,10 @@
   {
    "from": "eye-vision",
    "links": [
+    {
+     "from": "step3",
+     "to": "step2"
+    },
     {
      "from": "step5",
      "to": "step2"

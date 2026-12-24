@@ -18,3 +18,24 @@ Retina, reduced eye (0), accommodation, diopter, near point (1), myopia, hyperop
 Thin lens, vertex distance ignored, aberrations and diffraction ignored; 10 µm blur threshold is an approximate teaching value; the drawn ray spread before the lens is schematic; not medical advice.
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：共用的 `text()` 加了标注避让和限界（同一次绘制中重叠的标注错开一行，文字不伸出画布），见 specs/reviews/canvas-text-survey-20261109.md。修后 `tests/canvas-text-overlap.cjs --sweep` 通过。
+
+## 2026-12-24 one edition (Claude Code, claude-opus-5-6; facts checked by a separate Claude agent, corrections applied)
+
+Owner's decision: one edition per topic. The edition written in November by claude-opus-5-5 covers the subject of the earlier lesson, so its text, figures and model are now the page. Everything above this section describes the earlier lesson.
+
+New: a direct answer with a comparison table, dioptre examples (one from the textbook), how to read a prescription, questions. Pupil size was a subject of the earlier lesson; its figure and model are new.
+Anchors: 0 comparison and normal eye, 1 accommodation, 2 short sight, 3 concave lens, 4 pupil size, 5 summary, 6 presbyopia, 7 prescriptions, 8 questions. Shown in the order 0, 1, 2, 3, 6, 4, 7, 8, 5. Ids in app.js keep the numbers of the old edition.
+Sources opened: US National Eye Institute (nearsightedness, farsightedness, presbyopia); NHS (short-sightedness); OpenStax College Physics 2e, 26.1 and 26.2; Wikipedia: Eyeglass prescription.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with the earlier lesson at this address (0c43b0a30) and the retired edition.
+
+| Loss | Now |
+|---|---|
+| Glasses for a long-sighted eye (lab) | restored: length slider from 16 mm in step 3, with a readout of the strongest convex lens |
+| Lens formula and error of the eye in dioptres | restored in the summary |
+| Near point = 1 ÷ accommodation range | restored in step 1 |
+| What each eye sees with and without glasses | restored as a table in step 7, from the model (glasses 12 mm in front of the lens) |
+| Why half the pupil gives half the blur | restored as a sentence in step 4 |
+| Openings of steps 1 and 6 repeated below | shortened |

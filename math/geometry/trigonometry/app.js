@@ -10,6 +10,8 @@ const t = (...a) => window.t(...a);
 const C = { cyan: '#67d7f9', orange: '#ffb454', green: '#7ee2a8', pink: '#ff7a93', violet: '#b79cff', muted: '#9aaabd', grid: '#22303f', axis: '#4a5f78', text: '#e8edf4', bg: '#0d1621', ghost: '#55657a' };
 const reduceMotion = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const num = id => Number($(id).value);
+// the slider ends at 6.28; its last position means a full turn
+const angle = id => (num(id) >= 6.28 ? 2 * Math.PI : num(id));
 const fmtRaw = (v, d = 3) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; return v.toFixed(d).replace('-', '−'); };
 const fmt = (...a) => fmtRaw(...a).replace(/^-/, '−');
 const deg = v => (Number.isInteger(v) ? String(v) : v.toFixed(1)) + '°';
@@ -99,7 +101,7 @@ function finishAll() { Object.keys(anims).forEach(k => { const a = anims[k]; can
 /* ---------- step 0: an angle measured by a length ---------- */
 const CHUNK = [C.orange, '#e0913a'];
 function draw0() {
-  const th = num('th0'), r = num('rad0');
+  const th = angle('th0'), r = num('rad0');
   $('th0v').textContent = th.toFixed(2); $('rad0v').textContent = r.toFixed(2);
   const { ctx, W, H } = fitCanvas($('c0'));
   const wide = W >= 560;
@@ -158,7 +160,7 @@ function draw1() {
 /* ---------- step 2: unrolling the height into a wave ---------- */
 const s2 = { cos: false };
 function draw2() {
-  const th = num('th2');
+  const th = angle('th2');
   $('th2v').textContent = th.toFixed(2);
   $('cos2').setAttribute('aria-pressed', String(s2.cos));
   const { ctx, W, H } = fitCanvas($('c2'));
@@ -173,7 +175,7 @@ function draw2() {
   line(ctx, PX, cy, PX, PY, C.orange, 3.5);
   if (s2.cos) line(ctx, cx, cy, PX, cy, C.cyan, 3.5);
   if (link) line(ctx, PX, PY, G.x(th), G.y(Math.sin(th)), C.muted, 1, [4, 4]);
-  dot(ctx, PX, PY, 5.5, C.text); dot(ctx, G.x(th), G.y(Math.sin(th)), 5.5, C.orange);
+  dot(ctx, PX, PY, 5.5, C.orange); dot(ctx, G.x(th), G.y(Math.sin(th)), 5.5, C.orange);
   if (s2.cos) dot(ctx, G.x(th), G.y(Math.cos(th)), 5, C.cyan);
   const prog = s2.play ? t('s2progress', { c: s2.play, N: 360 }) : '';
   $('r2').textContent = prog + t('s2readout', { th: th.toFixed(2), deg: (th / M.DEG).toFixed(0), s: fmt(Math.sin(th)), c: fmt(Math.cos(th)), cs: fmt(Math.sin(th + Math.PI / 2)) });
@@ -246,7 +248,7 @@ function draw4() {
 const T5 = 4 * Math.PI, s5 = { t: T5 };
 function draw5() {
   const A = num('A5'), w = num('w5'), pd = num('p5'), phi = pd * M.DEG, wv = M.wave(A, w, phi);
-  $('A5v').textContent = A.toFixed(2); $('w5v').textContent = w.toFixed(2); $('p5v').textContent = deg(pd);
+  $('A5v').textContent = A.toFixed(2); $('w5v').textContent = w.toFixed(2); $('p5v').textContent = deg(pd).replace('-', '−');
   const { ctx, W, H } = fitCanvas($('c5'));
   title(ctx, t('c5title'), 8, 17, W - 16);
   const { R, cx, cy, P, link } = cgLayout(W, H, 1.7);
@@ -267,7 +269,7 @@ function draw5() {
 
 /* ---------- step 6: adding a cosine and a sine of the same frequency ---------- */
 function draw6() {
-  const a = num('a6'), b = num('b6'), tt = num('t6'), ps = M.phasorSum(a, b);
+  const a = num('a6'), b = num('b6'), tt = angle('t6'), ps = M.phasorSum(a, b);
   $('a6v').textContent = fmt(a, 1); $('b6v').textContent = fmt(b, 1); $('t6v').textContent = tt.toFixed(2);
   const { ctx, W, H } = fitCanvas($('c6'));
   title(ctx, t('c6title'), 8, 17, W - 16);

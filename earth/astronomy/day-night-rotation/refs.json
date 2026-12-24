@@ -77,6 +77,15 @@
    ]
   },
   {
+   "from": "atmospheric-circulation",
+   "links": [
+    {
+     "from": "step2",
+     "to": "step4"
+    }
+   ]
+  },
+  {
    "from": "how-weather-is-forecast",
    "links": [
     {

@@ -38,3 +38,14 @@ Owner's decision: one edition per topic. The edition written in November by clau
 New: a direct answer with a table, four worked examples, questions. Naming a curve from its equation was a subject of the earlier lesson; its figure and model are new. The earlier one called every equation with a negative discriminant an ellipse, even when no point satisfies it, and every one with a positive discriminant a hyperbola, even when it is two crossing lines; the new one tells these cases apart.
 Anchors: 0 cutting a cone, 1 eccentricity, 2 two foci, 3 reflection, 4 equation, 5 summary, 6 Dandelin spheres, 7 examples, 8 questions. Shown in the order 0, 6, 2, 1, 3, 4, 7, 8, 5. Ids in app.js keep the numbers of the old edition.
 Sources opened: OpenStax Calculus 2, 7.5; Wikipedia: Conic section, Dandelin spheres; NASA planetary fact sheet.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with the earlier lesson at this address (0c43b0a30) and the retired edition.
+
+| Loss | Now |
+|---|---|
+| The x term of the general equation | restored in step 4 |
+| Link from the two spheres to the string | restored in step 2 |
+| Directrix used before it is explained | explained |
+| Opening of step 2 repeated below | shortened |

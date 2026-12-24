@@ -122,11 +122,11 @@ function draw0() {
 
 /* ---------- step 1: the stages ---------- */
 const N1 = 3;
-const s1 = { mode: 'meiosis', seed: 7, data: null, orient: null, cross: null, maxSeen: 0 };
+const s1 = { mode: 'meiosis', seed: 7, data: null, orient: null, cross: null, swap: true, maxSeen: 0 };
 function roll1(seed) {
   const r = M.rng(seed);
   s1.orient = Array.from({ length: N1 }, () => r() < 0.5);
-  s1.cross = Array.from({ length: N1 }, () => 0.25 + r() * 0.5);
+  s1.cross = Array.from({ length: N1 }, () => 0.25 + r() * 0.5).map(c => (s1.swap ? c : null));
   s1.data = M.meiosis(N1, s1.orient, s1.cross);
 }
 function layout1(mode, st, W, H) {
@@ -174,6 +174,14 @@ function layout1(mode, st, W, H) {
     });
     return { cells, items, plates };
   }
+  if (st === 7) { // the chromatids part and count as chromosomes
+    const rx = Math.min(W * 0.23, ry * 1.2);
+    [['A', W * 0.26], ['B', W * 0.74]].forEach(([side, cx]) => {
+      cells.push([cx, cy, rx, ry * 0.85]);
+      for (let i = 0; i < N1; i++) homolog(i, side).forEach((c, k) => items.push({ x: cx + (k ? 1 : -1) * rx * 0.5, y: ys[i], len: L[i], wd, chs: [c] }));
+    });
+    return { cells, items, plates };
+  }
   const rx = Math.min(W * 0.115, ry * 0.75);
   D.gametes.forEach((g, k) => {
     const cx = W * (0.125 + 0.25 * k); cells.push([cx, cy, rx, ry * 0.8]);
@@ -186,7 +194,7 @@ function draw1() {
   $('st1').max = String(max); if (num('st1') > max) $('st1').value = String(max);
   $('st1v').textContent = `${st}/${max}`;
   $('modeMeiosis').setAttribute('aria-pressed', s1.mode === 'meiosis'); $('modeMitosis').setAttribute('aria-pressed', s1.mode === 'mitosis');
-  $('reroll1').disabled = s1.mode !== 'meiosis';
+  $('reroll1').disabled = s1.mode !== 'meiosis'; $('swap1').disabled = s1.mode !== 'meiosis'; $('swap1').setAttribute('aria-pressed', String(s1.swap));
   s1.maxSeen = Math.max(s1.maxSeen, st);
   let { ctx, W, H } = fitCanvas($('c1'));
   title(ctx, `${st} · ${t(`st_${s1.mode}_${st}`)}`, 8, 18, W - 16);
@@ -214,7 +222,7 @@ function draw1() {
   ctx.restore();
   const c = M.counts(s1.mode, st, N1);
   let txt = t('s1readout', { mode: t(s1.mode === 'meiosis' ? 'modeMeiosis' : 'modeMitosis'), s: st, name: t(`st_${s1.mode}_${st}`), cells: c.cells, chr: c.chr, dna: c.dna });
-  if (st === max) txt += ' ' + (s1.mode === 'meiosis' ? t('s1tailMeiosis', { n: N1, two: 2 * N1, rec: s1.data.gametes.flat().filter(M.isRecombinant).length }) : t('s1tailMitosis', { two: 2 * N1 }));
+  if (st === max) txt += (document.documentElement.lang === 'en' ? ' ' : '') + (s1.mode === 'meiosis' ? t('s1tailMeiosis', { n: N1, two: 2 * N1, rec: s1.data.gametes.flat().filter(M.isRecombinant).length, kinds: t(M.kindsOf(s1.data.gametes) === 4 ? 's1kinds4' : 's1kinds2') }) : t('s1tailMitosis', { two: 2 * N1 }));
   $('r1').textContent = txt;
 }
 function play1() {
@@ -270,9 +278,9 @@ function draw2() {
   }
   if (s2.runs) { ctx.strokeStyle = C.text; ctx.setLineDash([5, 4]); ctx.lineWidth = 1.3; ctx.beginPath(); ctx.moveTo(P.l, y(exp)); ctx.lineTo(P.r, y(exp)); ctx.stroke(); ctx.setLineDash([]); }
   ctx.restore();
-  if (!s2.runs) { $('r2').textContent = t('s2empty', { ns: supN(n), n, types }) + ' ' + t('s2human', { human: group(String(M.nTypes(23))) }); return; }
+  if (!s2.runs) { $('r2').textContent = t('s2empty', { ns: supN(n), n, types }) + (document.documentElement.lang === 'en' ? ' ' : '') + t('s2human', { human: group(String(M.nTypes(23))) }); return; }
   const seen = s2.tally.filter(v => v > 0).length;
-  const note = (s2.runs <= 3 ? t('s2note1') + ' ' : '') + t('s2human', { human: group(String(M.nTypes(23))) });
+  const note = (s2.runs <= 3 && n > 1 ? t('s2note1') + (document.documentElement.lang === 'en' ? ' ' : '') : '') + t('s2human', { human: group(String(M.nTypes(23))) });
   $('r2').textContent = t('s2readout', { ns: supN(n), n, types, runs: s2.runs, gam: 4 * s2.runs, seen, exp: fx(exp, 1), note });
 }
 
@@ -331,7 +339,7 @@ function draw3() {
   if (!h || !h.runs) { $('r3').textContent = t('s3empty', { d: fx(d, 2), exp }); return; }
   const tot = 4 * h.runs, rf = 100 * (h.tally.Ab + h.tally.aB) / tot;
   let txt = t('s3readout', { d: fx(d, 2), runs: h.runs, total: tot, ...h.tally, rf: fx(rf, 1), exp });
-  if (s3.last != null) txt += ' ' + t('s3last', { c: fx(s3.last, 2), where: t(s3.last > PA && s3.last < pb ? 's3between' : 's3outside') });
+  if (s3.last != null) txt += (document.documentElement.lang === 'en' ? ' ' : '') + t(s3.last > PA && s3.last < pb ? 's3between' : 's3outside');
   $('r3').textContent = txt;
 }
 
@@ -379,7 +387,7 @@ function draw4() {
   const inv = group(String(Math.round(1 / M.pIdentical(n)))), sdT = fx(100 * M.sharedSD(n), 1);
   if (!s4.runs) { $('r4').textContent = t('s4empty', { n, two, sdT, inv }); return; }
   const mean = s4.sum / s4.runs, sd = Math.sqrt(Math.max(0, s4.sum2 / s4.runs - mean * mean));
-  $('r4').textContent = t('s4readout', { ts: supN(two), k: s4.last.shared, two, pct: fx(100 * s4.last.shared / two, 1), runs: s4.runs, mean: fx(100 * mean, 1), sd: fx(100 * sd, 1), sdT, inv });
+  $('r4').textContent = t(s4.runs < 2 ? 's4one' : 's4readout', { ts: supN(two), k: s4.last.shared, two, pct: fx(100 * s4.last.shared / two, 1), runs: s4.runs, mean: fx(100 * mean, 1), sd: fx(100 * sd, 1), sdT, inv });
 }
 
 /* ---------- step 5: nondisjunction ---------- */
@@ -436,6 +444,7 @@ function setup() {
   $('modeMitosis').addEventListener('click', () => { stopAnim('play1'); s1.mode = 'mitosis'; s1.maxSeen = 0; if (num('st1') > 5) $('st1').value = '5'; draw1(); });
   $('st1').addEventListener('input', () => { stopAnim('play1'); draw1(); });
   $('play1').addEventListener('click', play1);
+  $('swap1').addEventListener('click', () => { s1.swap = !s1.swap; roll1(s1.seed); draw1(); });
   $('reroll1').addEventListener('click', () => { s1.seed = nextSeed(); roll1(s1.seed); draw1(); });
 
   reset2(); run2(1);

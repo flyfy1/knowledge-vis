@@ -41,15 +41,6 @@
    ]
   },
   {
-   "from": "what-blood-pressure-means",
-   "links": [
-    {
-     "from": "ch2",
-     "to": "step0"
-    }
-   ]
-  },
-  {
    "from": "inverse-proportion",
    "links": [
     {

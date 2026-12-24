@@ -289,7 +289,7 @@ function setup() {
 
   $('L2').addEventListener('input', () => { s2.L = num('L2'); s2.hist = new Set([String(s2.lam)]); draw2(); });
   $('lam2').addEventListener('input', () => { s2.lam = num('lam2'); s2.hist.add(String(s2.lam)); draw2(); });
-  $('snap2').addEventListener('click', () => { const sn = M.snap(s2.L, s2.lam); s2.lam = Math.min(LAM2.max, Math.max(LAM2.min, sn.lambda)); if (Math.abs(s2.lam - sn.lambda) > 1e-12) s2.lam = M.modeLambda(s2.L, Math.max(1, Math.ceil(2 * s2.L / LAM2.max))); $('lam2').value = s2.lam; s2.hist.add(String(s2.lam)); draw2(); });
+  $('snap2').addEventListener('click', () => { let best = null; for (let n = 1; M.modeLambda(s2.L, n) >= LAM2.min - 1e-9; n++) { const l = M.modeLambda(s2.L, n); if (l <= LAM2.max + 1e-9 && (best === null || Math.abs(l - s2.lam) < Math.abs(best - s2.lam))) best = l; } if (best === null) return; s2.lam = best; $('lam2').value = s2.lam; s2.hist.add(String(s2.lam)); draw2(); });
   $('clear2').addEventListener('click', () => { s2.hist = new Set([String(s2.lam)]); draw2(); });
 
   $('L3').addEventListener('input', () => { s3.L = num('L3'); draw3(); });

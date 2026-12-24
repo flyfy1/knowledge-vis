@@ -20,6 +20,11 @@ for (let s = -0.1; s < 0.09; s += 0.02) { ok(along('ridge', s) > along('ridge', 
 ok(Math.round(at('basin')) === 55 && Math.floor(M.basinRim()) === 74, 'basin floor and rim');
 let c = 0; const row = cut(F.basin.cut, 720); for (let k = 1; k < row.length; k++) if ((row[k - 1] - 60) * (row[k] - 60) < 0) c++;
 ok(c === 4, '60 m is crossed four times');
+// rain: slopes share one outlet, the ridge parts two drops, the basin keeps both
+const W = M.rainStarts(F), run = k => W[k].map(p => M.flow(...p)), last = p => p.pts[p.pts.length - 1];
+for (const p of run('slope')) ok(p.edge && Math.abs(last(p)[0] - 0.54) < 0.01 && last(p)[1] < 0.01, 'reaches the southern outlet ' + last(p));
+{ const [a, b] = run('ridge'); ok(a.edge && b.edge && last(a)[0] < 0.01 && last(b)[1] < 0.01, 'west and south'); ok(Math.abs(Math.hypot(W.ridge[0][0] - W.ridge[1][0], W.ridge[0][1] - W.ridge[1][1]) - 0.04) < 1e-9, '40 m apart'); }
+for (const p of run('basin')) ok(!p.edge && Math.round(p.z1) === 55, 'stops on the basin floor ' + p.z1);
 const src = l => fs.readFileSync(path.join(__dirname, '..', `content.${l}.md`), 'utf8');
 for (const l of ['zh', 'en']) for (const k of ['rdPeak', 'rdRidge', 'rdValley', 'rdSaddle', 'rdBasin', 'lfMap']) ok(new RegExp('^' + k + ': ', 'm').test(src(l)), l + ' ' + k);
 console.log(`PASS landforms: ${n} checks`);

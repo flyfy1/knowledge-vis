@@ -133,3 +133,9 @@ Checks on the final build:
 - `PASS: 978 canvas states across 1 pages × 1280/390/320 × zh/en (with slider/button sweep) have no colliding or clipped text`
 
 Verified-By: Claude Code (claude-opus-5-6), independent review, 2026-12-24
+
+## Safety reading, 2026-12-24
+
+No doctor has reviewed this page. The first screen now says so in both languages (key `hero.nodoc`, the same sentence on every medical page).
+- Emergency numbers: 911, 999, 112 (digital-strategy.ec.europa.eu/en/policies/112, updated 23 November 2026), 120. All opened on 2026-12-24.
+- Chapter 11, question 4: nhs.uk antibiotics, sepsis and C. difficile (24 July 2025: diarrhoea during or after recent antibiotics, or with blood, needs urgent advice); cdc.gov/c-diff/about (13 May 2026).

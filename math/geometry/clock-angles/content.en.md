@@ -56,13 +56,14 @@ minute: Minute
 
 ::: strings
 s1ro: {time}: hour hand {hb}°, minute hand {mb}°, difference {raw}°, so the smaller angle = {ang}°.
+s1slip: "Forget the {x}° the hour hand has moved since {h}:00 and you would get {wrong}°, out by {e}°."
 :::
-
-In astronomy, “hour angle” means something else: how far a star has turned past its highest point, at about 15° per hour, because Earth turns 360° in about 24 hours. [[day-night-rotation#step4|Day and night: how long one turn of the Earth takes]] covers that turn. {#s1x .explain}
 
 The part people forget: the hour hand has moved too {#s1h2 .sub tag=h3 i18n=text}
 
 At 3:30 the hands are not at 90°. The hour hand has gone on 0.5° × 30 = 15° past the 3, so it stands at 105°; the minute hand is at 180°, and the angle is 75°. At 9:45 the hour hand has moved 22.5° past the 9 and stands at 292.5°; the minute hand is at 270°, and the angle is 22.5°, not 0°. {#s1trap .explain}
+
+In astronomy, “hour angle” means something else: how far a star has turned past its highest point, at about 15° per hour, because Earth turns 360° in about 24 hours. [[day-night-rotation#step4|Day and night: how long one turn of the Earth takes]] covers that turn. {#s1x .explain}
 
 ## In 12 hours, how many times do the hands form a right angle? {#step2 h2=s2t pre=1}
 
@@ -75,15 +76,19 @@ s2step: "STEP 2 · "
 s2k: RIGHT ANGLES
 :::
 
-This step answers: how does the angle change with time, and when is it exactly 90°? In the chart the x-axis is time (0–12 h) and the y-axis is the angle between the hands (0°–180°). The minute hand gains 5.5° per minute on the hour hand, so the angle rises and falls in a sawtooth. Drag the slider, watch the dot ride the curve, and count how often it crosses the dashed 90° line. {#s2e .explain}
+This step answers: how does the angle change with time, and when is it exactly 90°? In the chart the x-axis is time (0–12 h) and the y-axis is the angle between the hands (0°–180°). The minute hand gains 5.5° per minute on the hour hand, so the angle rises and falls in a sawtooth. Drag the time to the end and count how often the dot crosses the dashed line. {#s2e .explain}
 
 ::: html step2-2
 s2cv: Angle between the hands against time
 tAll: Time (minutes)
+th2: Angle to look for θ (°)
 :::
 
+Then move the dashed line to another angle and count again. Is the number always the same? Try 0° and 180° too. {#s2hint .hint i18n=text}
+
 ::: strings
-s2ro: Now {time}, angle {ang}°. In 12 hours the angle is exactly 90° {n} times; the next is at {next}.
+s2ro: Now {time}, angle {ang}°. Number of times it has been exactly {th}° since 12:00: {n}. The next is at {next}.
+s2end: Now {time}, angle {ang}°. Number of times it is exactly {th}° in the whole 12 hours: {n}.
 :::
 
 ## The minute hand catches the hour hand: how many times in 12 hours? {#step3 h2=s3t pre=1}
@@ -97,23 +102,24 @@ s3step: "STEP 3 · "
 s3k: OVERLAPS
 :::
 
-This step answers: when do the hands lie on top of each other? The minute hand gains 5.5° per minute, so closing a full 360° gap takes 360 ÷ 5.5 ≈ 65.45 minutes; apart from 12:00, no overlap falls on the hour. Press Play to let time run: each overlap lights its mark on the timeline below and adds to the count. Or use the slider to jump to the k-th overlap. {#s3e .explain}
+This step answers: when do the hands lie on top of each other? The minute hand gains 5.5° per minute, so closing a full 360° gap takes 360 ÷ 5.5 ≈ 65.45 minutes; apart from 12:00, no overlap falls on the hour. Press Play to let time run: the line in the chart shows how many full turns the minute hand has gained (the x-axis is time in hours), and each time it reaches a whole number the hands meet. It is a straight line, so the meetings are evenly spaced. (Counting on from 0 after every full turn is what [[division-remainder|division with a remainder]] does.) Or use the slider to jump from one overlap to the next. {#s3e .explain}
 
 ::: html step3-2
-s3cv: Clock face and overlap marks on a 12-hour timeline
+s3cv: Clock face, and a chart of the turns the minute hand has gained over 12 hours, with a mark at each overlap
+s3ax: Full turns gained
 play: Play
 reset3: Reset to 12:00
-jump: Jump to the k-th overlap
+jump: Overlap number after 12:00 (0 = 12:00 itself)
 :::
 
 ::: strings
 pause: Pause
-s3ro: {time}: angle {ang}°; {c} of {tot} overlaps passed.
+s3ro: {time}: angle {ang}°; {c} of {tot} overlaps so far, counting 12:00.
 :::
 
 Why 11 times and not 12? {#s3h2 .sub tag=h3 i18n=text}
 
-In 12 hours the minute hand makes 12 turns and the hour hand 1, so the minute hand gains 11 full turns, and each turn gained is one overlap. They are 720 ÷ 11 = 65 5/11 minutes apart, about 65 minutes 27 seconds: after 12:00 the next one is at about 1:05:27. {#s3why .explain}
+In 12 hours the minute hand makes 12 turns and the hour hand 1, so the minute hand gains 11 full turns, and each turn gained is one overlap (the 11th is 12:00 again, the start of the next round). They are 720 ÷ 11 = 65 5/11 minutes apart, about 65 minutes 27 seconds: after 12:00 the next one is at about 1:05:27. {#s3why .explain}
 
 ## Given the angle, what time in that hour? {#step4 h2=s4t pre=1}
 
@@ -126,7 +132,7 @@ s4step: "STEP 4 · "
 s4k: TIME FROM ANGLE
 :::
 
-This step answers: for a wanted angle, what time should I look at? Choose an hour h and a target angle θ: (minute hand − hour hand) = 5.5° × m − 30° × h (plus whole turns) must equal ±θ (or ±θ plus 360°). Solve for m and keep only solutions inside that hour (0 ≤ m < 60). The clock shows the first solution. {#s4e .explain}
+This step answers: for a wanted angle, what time should I look at? Choose an hour h and a target angle θ: (minute hand − hour hand) = 5.5° × m − 30° × h (plus whole turns) must equal ±θ (or ±θ plus or minus 360°). Solve for m and keep only solutions inside that hour (0 ≤ m < 60). The clock shows the first solution. {#s4e .explain}
 
 ::: html step4-2
 s4cv: Times that give the target angle
@@ -177,6 +183,7 @@ Page complete. {#done .readout .success i18n=text}
 ::: strings
 s5roAsk: This clock shows {time}. What is the smaller angle between the hands, in degrees?
 s5roOk: Correct: at {time} the angle is {ang}°.
+s5roNone: Enter a number of degrees first.
 s5roNo: Not yet: at {time} the hour hand is at {hb}° and the minute hand at {mb}°; take the difference, then the smaller angle. You entered {g}°.
 docTitle: Clocks & Angles · A Race Between Two Hands
 :::

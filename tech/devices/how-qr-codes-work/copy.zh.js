@@ -348,6 +348,6 @@ window.ESSAY_COPY.zh = {
   "site.bl.4": "<a href=\"../inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.5": "<a href=\"../../networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../networks/how-much-a-wire-can-carry/#ch8\">该文第 8 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../math/linear-algebra/linear-transform/\">二维线性变换 · 矩阵如何挪动平面</a>",
+  "site.rel.1": "<a href=\"../../../math/linear-algebra/linear-transform/\">线性变换（线性映射）：矩阵、行列式与算例</a>",
   "site.rel.2": "<a href=\"../../../signal/sampling/sampling/\">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>"
 };

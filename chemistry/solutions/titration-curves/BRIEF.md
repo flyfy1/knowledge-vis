@@ -23,3 +23,18 @@ Owner's decision: one edition per topic. The edition written in November by clau
 New: a direct answer, a pH table, an indicator table, four types of titration, questions. Finding an unknown concentration was a subject of the earlier lesson; its figure and model are new.
 Anchors 0 to 5 keep the subjects of the earlier lesson; 6 dilute solutions, 7 four types, 8 questions.
 Sources opened: OpenStax Chemistry 2e, 14.7; Wikipedia: Titration curve, pH indicator. Opened by the fact-check agent: Wikipedia: Carbonic acid; the PEP textbook (titration section). Ids in app.js keep the numbers of the old edition.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with the earlier lesson at this address (0c43b0a30) and the retired edition.
+
+| Loss or fault | Now |
+|---|---|
+| Curve and pH in the lab with the unknown acid | restored: the curve is drawn as far as the reader has gone |
+| Single drops could not be set with a finger on the slider | buttons for 1 mL and one drop |
+| Why an indicator changes colour | restored in step 3 |
+| Weak acid in the drop by drop lab | restored in step 1 |
+| Question on the pH at half the equivalence volume | restored; it replaces a question answered in the text |
+| Henderson–Hasselbalch equation; link to chemical equilibrium | restored |
+| Strong acid against strong base named the wrong way round in Chinese; "end point" for the equivalence point; "cliff" | corrected |
+| Volume slider for any weak acid, freely chosen concentration | covered by steps 0, 2 and 6 |
