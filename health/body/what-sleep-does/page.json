@@ -29,5 +29,6 @@
     "ch4.why": ["w", "a", "b", "c", "r"],
     "ch4.x.st": ["c", "r", "light", "w"],
     "ch9.say": ["zero", "some"]
-  }
+  },
+  "urgent": ["hero.nodoc", "ch11.p.crisis"]
 }

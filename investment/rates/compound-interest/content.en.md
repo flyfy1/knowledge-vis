@@ -10,7 +10,7 @@ langLabel: Language
 navLabel: Step navigation
 pageTitle: Compound Interest & Discounting · Time Is the Shape of Money
 tagline: When interest earns interest, money grows by multiples; run it backwards and a future amount is worth less today, which is discounting.
-docTitle: Compound Interest & Discounting · Time Is the Shape of Money
+docTitle: Compound Interest: Formula, Rule of 72 and Present Value
 foot: "Written by Claude Code (claude-opus-5-5); the sections on regular saving and flat-rate loans come from the earlier lesson at this address, by Claude Sonnet."
 :::
 
@@ -233,9 +233,9 @@ s5cross: "Only from month {k} on does more of each payment go to principal than 
 s5crossFirst: "From the very first month, more of each payment goes to principal than to interest."
 :::
 
-What is a flat rate, and why does it look cheap? {#s0h2 .sub tag=h3 i18n=text}
+Flat rate against compound interest: why a flat rate looks cheap {#s0h2 .sub tag=h3 i18n=text}
 
-A **flat rate** on a loan charges interest on the full original amount for the whole term, even though you are paying the loan back. It is simple interest, so it cannot be compared directly with a normal loan rate. {#s0fa .explain}
+A **flat rate** on a loan charges interest on the full original amount for the whole term, even though you are paying the loan back. It is simple interest, so it cannot be compared directly with a normal loan rate: a normal rate applies only to what you still owe, so the interest shrinks as the balance does — the compounding rule of this page, run backwards — while a flat rate keeps charging on the original amount, which makes the same percentage much dearer. {#s0fa .explain}
 
 ::: html step0-3
 fl1: "Borrow 10,000 for 3 years at a flat 5%: interest is 10,000 × 0.05 × 3 = 1,500, and 36 equal payments are 11,500/36 ≈ <b>319.44</b> a month."
@@ -243,7 +243,7 @@ fl2: "At 5% charged only on what you still owe, the payment is 299.71 a month an
 fl3: "To arrive at 319.44 a month, the rate on what you still owe would have to be about <b>9.3%</b> a year, nearly twice the flat rate."
 :::
 
-So compare loans by the annual percentage rate or the total repaid, not by the flat rate. The other side of the same sum, what a fixed stream of payments is worth, is on [[interest-rates-bonds#step2|Interest Rates & Bonds]]. {#s0fb .explain}
+So two loans with the same flat rate can still cost very different amounts; what is comparable between them is the annual percentage rate and the total repaid. The other side of the same sum, what a fixed stream of payments is worth, is on [[interest-rates-bonds#step2|Interest Rates & Bonds]]. {#s0fb .explain}
 
 ## One rule: read forwards it is growth, read backwards it is discounting {#step6 h2=s6t pre=1}
 

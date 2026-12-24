@@ -271,8 +271,34 @@ content to render but missing from the frame fails.
 **i18n.js.** Generated: a GENERATED comment, then `i18n.shell.js` with the table in place of the marker, written as
 `{ zh: { key: "value", … }, en: {…} }` (identifier keys bare, so tests that look for `s0t:` or slice to `\n};` keep
 working). The output name stays `i18n.js`, so `app.js`, `index.html` script tags and page tests are untouched. The
-chrome's `site.*` strings are appended to both tables. `page.json` `version` is the `?v=` of the i18n.js script tag;
-bump it whenever the generated file changes (§9 step 4).
+chrome's `site.*` strings are appended to both tables. `page.json` `version` is the `?v=` the layout's `{{v}}` fills
+in; since 2026-12-24 that key no longer reaches the reader, because the build keys every own file by its content
+(「缓存键」 below).
+
+**缓存键 (cache keys).** Every script and stylesheet a page loads **from its own folder** carries
+`?v=<first eight hex digits of the sha-256 of that file>`. `scripts/lib/template.cjs` `keyOwnFiles` writes them
+while the page is built, for all three kinds of page, hashing a generated file (`i18n.js`, `copy.*.js`) from the
+bytes the build is about to write. The same content always gives the same key, so a rebuild that changes nothing
+changes no address and nothing is downloaded twice; a file that changes gets a new address by itself, and a key
+cannot be forgotten or left stale, because nobody writes it by hand. `scripts/build-atlas-data.cjs
+--bump-versions` writes the same kind of key for `atlas/index.html` (until 2026-12-24 it was an SGT date plus the
+short sha of the last commit touching each file, which went stale when a file changed without a commit of its own).
+
+`tests/cache-keys.cjs` walks every folder with an `index.html`, runs in the shared checks and in
+`scripts/deploy-pi.py`, and distinguishes two cases. A folder with `content.zh.md` is built here: its key must be
+exactly the one the content gives, so a stale key is an error. A folder built elsewhere — the old parallel
+editions under `variants/claude-code/`, the LeetCode lane (whose own publisher writes twelve-hex content keys),
+the two atlases, `demos/scarcity-moves/` and the unregistered drafts — must carry a key of some form, in whatever
+form its builder uses; those keys were written once, from the files' content, on 2026-12-24, and their author
+keeps them. Shared files (`../../../site-nav.js`, `search/concept-search.js`, …) keep the key their own builder
+gives them; `i18n.shell.js` and `page.css` carry none, which is a gap this check does not cover.
+
+Why: an address without a key is kept by Cloudflare and by browsers for hours. On 2026-12-24 the live
+`chemistry/matter/molecules-atoms/` threw `Cannot read properties of undefined` in Chinese, because the edge still
+served an `app.js` from before a rebuild beside the new `i18n.js`, whose table no longer had a key that old code
+asked for. The offline pack is unaffected: `scripts/build-offline-pack.cjs` stores each URL by its path without the
+query, and `sw.mjs` falls back to a saved copy carrying another `?v=`, so a phone that already holds the site keeps
+reading and refreshes in the background.
 
 **Checks** (as §7, adapted): parity of skeleton, key set, `{v}` placeholders and link targets; every key a partial or
 the frame names exists; an English string with Chinese fails unless `page.json` `enCjk` lists its key (the converter

@@ -488,7 +488,7 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "atlas",
     title: { zh: "知识地图 · 概念与联系", en: "Knowledge Atlas · Concepts & Connections" },
-    desc: { zh: "搜一个不懂的词，直接打开课程里讲它的那一步；或从一个问题出发，沿着概念之间的联系走。覆盖数学、物理、化学、生命、地球与太空、计算与社会，每条关系都写明为什么相连。", en: "Look up something you don’t understand and open the step of a lesson that shows it, or start from a question and follow the connections between ideas — across mathematics, physics, chemistry, life, the Earth and space, computing and society, each link with the reason it holds." },
+    desc: { zh: "搜一个不懂的词，直接打开讲它的那一步；或者从一个问题出发，沿着概念之间的联系走。覆盖数学、物理、化学、生命、地球与太空、计算与社会，每条关系都写明为什么相连，并附来源。", en: "Search a term you do not understand and open the step of a lesson that explains it, or start from a question and follow the connections between ideas — across mathematics, physics, chemistry, life, the Earth and space, computing and society. Every connection says why it holds, with its source." },
     tags: [{ zh: "概念搜索", en: "Concept Search" }, { zh: "概念关系", en: "Concept Connections" }, { zh: "探索路线", en: "Exploration Routes" }],
     category: "math", stage: "university", status: "live", path: "atlas/", created: "2026-10-18"
   },
@@ -600,7 +600,7 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "how-soy-sauce-gets-its-flavor",
     title: { zh: "酱油是怎么酿出来的", en: "How Soy Sauce Gets Its Flavor" },
-    desc: { zh: "黄豆、小麦、盐和水，单独都不鲜、不香、不黑，放在一起半年却成了酱油；也有的酱油几天就做出来。六个可以拖动的模型：曲床发热、小麦带来的糖、盐水里乳酸菌和酵母的接力、颜色和温度、瓶子上的氨基酸态氮、一勺里的钠。", en: "Soybeans, wheat, salt and water are each bland, pale and odourless, yet half a year together turns them into soy sauce; some soy sauce is made in days. Six models you can push: a heating koji bed, the sugar wheat brings, the hand-over from lactic bacteria to yeast in brine, colour and temperature, the amino-nitrogen number on the label, and the sodium in a spoonful." },
+    desc: { zh: "黄豆、小麦、盐和水单独都不鲜、不香、不黑，放在一起半年却成了酱油。三关：两三天制曲养出酶、几个月盐水里乳酸菌和酵母接力、最后几十分钟加热。六个可以拖动的模型，还讲清瓶子上的氨基酸态氮怎么分等级、一勺里有多少钠。", en: "Soybeans, wheat, salt and water are each bland, pale and odourless, yet half a year together turns them into soy sauce. Three stages: two or three days of koji to grow the enzymes, months in brine as lactic bacteria hand over to yeast, and a final heating. Six models you can push, plus what the amino-acid nitrogen number on the label grades and how much sodium is in a spoonful." },
     tags: [{ zh: "发酵", en: "Fermentation" }, { zh: "酱油", en: "Soy Sauce" }, { zh: "食品化学", en: "Food Chemistry" }, { zh: "长文", en: "Long-form Essay" }],
     category: "food", subtopic: "flavor", stage: "senior", status: "live", path: "food/flavor/how-soy-sauce-gets-its-flavor/", created: "2026-11-12"
   },
@@ -1259,11 +1259,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "membrane-transport",
-    title: { zh: "膜运输 · 梯度如何变成通量", en: "Membrane Transport · From Gradient to Flux" },
-    desc: { zh: "拖动内外浓度、通透性和 ATP 泵，追踪梯度如何变成净通量、渗透压和细胞体积变化。", en: "Tune inside/outside concentration, permeability and ATP pumping to trace gradients into net flux, osmosis and cell-volume change." },
+    title: { zh: "物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用", en: "Membrane Transport and Osmosis: Passive vs Active Transport" },
+    desc: { zh: "物质怎样进出细胞：自由扩散、协助扩散、主动运输的区别（对比表），什么是渗透作用，红细胞为什么涨破，质壁分离怎样发生，生理盐水为什么是 0.9%。附八个可操作的模型。", en: "Passive vs active transport in one table, what osmosis is, why red blood cells burst and lettuce wilts, and how pumps and cotransport work. Eight labs, two worked examples." },
     tags: [{ zh: "扩散", en: "Diffusion" }, { zh: "渗透", en: "Osmosis" }, { zh: "主动运输", en: "Active Transport" }],
-    category: "biology", subtopic: "cells", stage: "senior", status: "live", path: "biology/cells/membrane-transport/", created: "2026-10-29",
-    editions: { "claude-code": "variants/claude-code/membrane-transport/" }
+    category: "biology", subtopic: "cells", stage: "senior", status: "live", path: "biology/cells/membrane-transport/", created: "2026-10-29"
   },
   {
     slug: "action-potential",
@@ -1800,7 +1799,7 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "clock-angles",
     title: { zh: "时钟与角度 · 两根针的赛跑", en: "Clocks & Angles · A Race Between Two Hands" },
-    desc: { zh: "时针慢、分针快：知道它们各转多快，就能算出任意时刻两针的夹角，也能找到它们重合的时刻。", en: "The hour hand is slow and the minute hand is fast: know how fast each turns and you can find the angle between them at any time, and when they overlap." },
+    desc: { zh: "分针每分钟转 6°，时针每分钟转 0.5°，两者之差就是夹角公式。从两针的转速算起：任意时刻的夹角、12 小时里成直角和重合各多少次、已知夹角反推是几点几分，附例题和可以拖动的钟面。", en: "The minute hand turns 6° a minute and the hour hand 0.5°, and the difference between them gives the formula. Starting from those two speeds: the angle at any time, how often the hands make a right angle or overlap in twelve hours, and how to find the time from a given angle, with worked examples and a clock you can drag." },
     tags: [{ zh: "数学基础", en: "Mathematical Foundations" }],
     category: "math", subtopic: "geometry", stage: "primary", status: "live", path: "math/geometry/clock-angles/", created: "2026-10-30"
   },
@@ -2069,7 +2068,7 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "compound-interest",
     title: { zh: "复利与贴现 · 时间是钱的形状", en: "Compound Interest & Discounting · Time Is the Shape of Money" },
-    desc: { zh: "利息也生利息，钱就按倍数生长；反过来，未来的钱折成今天的价值，就是贴现。", en: "When interest earns interest, money grows by multiples; run it backwards and a future amount is worth less today, which is discounting." },
+    desc: { zh: "利息也生利息，本金就按倍数增长。算清单利和复利差在哪、平息（flat rate）为什么看着便宜、「年利率 8% 按月计息」一年实际涨多少、翻倍要几年（72 法则准不准）、20 年后的 10000 元今天值多少。", en: "When interest earns interest, money grows by multiples. Work out how simple and compound interest differ, why a flat rate looks cheap, what \"8% a year, compounded monthly\" really pays, how long money takes to double and whether the rule of 72 holds, and what 10,000 twenty years from now is worth today." },
     tags: [{ zh: "数学基础", en: "Mathematical Foundations" }],
     category: "investment", subtopic: "rates", stage: "senior", status: "live", path: "investment/rates/compound-interest/", created: "2026-10-30"
   },
@@ -2339,7 +2338,7 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "interest-rates-bonds",
     title: { zh: "利率与债券 · 利率升为什么债价跌", en: "Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise" },
-    desc: { zh: "债券是一串未来现金流，利率升了、折现重了，老债券就必须降价才卖得掉。", en: "A bond is a stream of future cash; when rates rise, discounting gets heavier, so an old bond must drop in price to sell." },
+    desc: { zh: "债券是一串固定的未来现金流。市场利率升高，这些现金流折现得更重，现值就变小，旧债券只有降价才卖得掉。拖动利率看价格怎么走，算出利率到 8% 时这张债券值多少，并看清为什么期限越长跌得越多。", en: "A bond is a fixed stream of future cash. When market rates rise, that cash is discounted more heavily, its present value falls, and an older bond has to drop in price to sell. Drag the rate to watch the price move, work out what the bond is worth at 8%, and see why longer bonds fall further." },
     tags: [{ zh: "投资", en: "Investment" }],
     category: "investment", subtopic: "rates", stage: "senior", status: "live", path: "investment/rates/interest-rates-bonds/", created: "2026-10-30"
   },
@@ -2906,7 +2905,7 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "why-banks-run",
     title: { zh: "银行为什么会挤兑", en: "Why Banks Run" },
-    desc: { zh: "银行会倒闭吗？存款保险的 50 万是怎么回事？硅谷银行没做坏账，为什么两天就倒了？从银行的资产负债表、短借长贷和杠杆的算术出发，经过“缺现金”与“资不抵债”的区别、Diamond–Dybvig 挤兑博弈、利率上升怎样掏空债券组合、甩卖与传染、影子银行与 2008 年，走到存款保险、最后贷款人和巴塞尔 III，以及 2026 年底的私募信贷与稳定币。四个可以拖动的模型，九张示意图。", en: "Can a bank fail? What does the 500,000-yuan deposit insurance limit mean? Why did Silicon Valley Bank die in two days without making a single bad loan? Starting from a bank's balance sheet, the mismatch between short funding and long lending, and the arithmetic of leverage, the essay separates a shortage of cash from insolvency, works through the Diamond–Dybvig bank-run game, shows how rising rates hollow out a bond portfolio, then covers fire sales, contagion, shadow banks and 2008, and ends with deposit insurance, the lender of last resort and Basel III, plus private credit and stablecoins at the end of 2026. Four draggable models and nine diagrams." },
+    desc: { zh: "银行借短贷长：存款随时可以取走，贷款和债券却要很多年才收得回。从资产负债表和杠杆的算术讲起，分清「缺现金」和「资不抵债」，用 Diamond–Dybvig 模型看挤兑为什么是一场关于预期的博弈，再看利率上升怎样掏空硅谷银行的债券、甩卖与传染、2008 年的影子银行，以及存款保险、最后贷款人和资本规则这三道防线。", en: "Banks borrow short and lend long: deposits can leave at any moment, while loans and bonds take years to come back. From the balance sheet and the arithmetic of leverage, the essay separates a shortage of cash from insolvency, uses the Diamond–Dybvig model to show why a run turns on what everyone expects, then follows how rising rates hollowed out Silicon Valley Bank's bonds, fire sales and contagion, the shadow banks of 2008, and the three defences: deposit insurance, the lender of last resort and capital rules." },
     tags: [{ zh: "银行", en: "Banking" }, { zh: "金融危机", en: "Financial Crises" }, { zh: "存款保险", en: "Deposit Insurance" }, { zh: "金融监管", en: "Financial Regulation" }, { zh: "长文", en: "Long-form Essay" }],
     category: "economics", subtopic: "money", stage: "university", status: "live", path: "economics/money/why-banks-run/", created: "2026-11-25"
   },
@@ -3466,7 +3465,7 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "why-we-go-along",
     title: { zh: "明明看得出别人错了，为什么还是跟着说", en: "Why We Go Along with Others" },
-    desc: { zh: "阿希的线段实验里三分之一的回答跟了明显错的多数；米尔格拉姆的电击实验和斯坦福监狱实验后来被翻出档案重读；旁观的人越多，每个人越不伸手；人人私下反对、又都以为别人赞成。这篇从从众的两种理由讲起，五个可以动手的模型，再看哪些经典实验站住了，最后是线上从众的前沿和让一屋子人敢说不同意见的办法。", en: "In Asch's line experiment a third of the answers followed an obviously wrong majority; Milgram's shock studies and the Stanford Prison Experiment were later reread from their archives; the more people stand by, the less each one acts; everyone privately disagrees and assumes everyone else agrees. Starting from the two reasons people conform, with five hands-on models; then which classic experiments held up, the frontier of conformity online, and how to get a room to voice disagreement." },
+    desc: { zh: "阿希的线段实验里，三分之一的回答跟了明显错的多数。这篇分清从众的两种理由——别人的选择里有信息，和不想显得不合群——用五个可以动手的模型看群体规模、旁观的人数和多数无知，再看米尔格拉姆实验的重读、斯坦福监狱实验为什么不算证据，以及坚定的少数怎样翻转多数。", en: "A third of the answers in Asch's line experiment followed an obviously wrong majority. This essay separates the two reasons people conform — information in other people's choices, and not wanting to stand out — with five hands-on models of group size, bystanders and pluralistic ignorance; then it rereads Milgram, explains why the Stanford Prison Experiment is not evidence, and shows how a committed minority flips a majority." },
     tags: [{ zh: "社会心理学", en: "Social Psychology" }, { zh: "从众与服从", en: "Conformity and Obedience" }, { zh: "重复危机", en: "Replication Crisis" }, { zh: "长文", en: "Long-form Essay" }],
     category: "psychology", subtopic: "social", stage: "senior", status: "live", path: "psychology/social/why-we-go-along/", created: "2026-12-10"
   },
@@ -3571,14 +3570,14 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "how-electricity-reaches-you",
     title: { zh: "按下开关的那一刻，电是从哪儿来的", en: "Where the Power Comes From the Instant You Flip the Switch" },
-    desc: { zh: "电线里不存电，每一秒发的电都要等于用的电。九个可以拖动的模型：转动惯量与频率、调速器、当一天调度员、高压输电、变压器、三相电、鸭子曲线、储能和大停电。", en: "Wires store no electricity, so every second the power generated must equal the power used. Nine models you can push: inertia and frequency, governors, a day as grid operator, high-voltage transmission, the transformer, three-phase power, the duck curve, storage and a blackout." },
+    desc: { zh: "电网里不存电：每一秒发出来的电，必须等于这一秒用掉的电。九个可以拖动的模型，从转子的转动惯量与频率、调速器、调度排队，讲到为什么要升到几十万伏、变压器和三相电、傍晚的鸭子曲线、储能，以及一次大停电怎样一根线接一根线地扩散。", en: "The grid stores no electricity: every second, what is generated has to equal what is used. Nine models you can push, from rotor inertia and frequency, governors and the dispatch queue, to why lines run at hundreds of thousands of volts, transformers and three-phase power, the evening duck curve, storage, and how a blackout spreads line by line." },
     tags: [{ zh: "电网", en: "Power Grid" }, { zh: "电网频率", en: "Grid Frequency" }, { zh: "可再生能源", en: "Renewable Energy" }, { zh: "长文", en: "Long-form Essay" }],
     category: "tech", subtopic: "energy", stage: "senior", status: "live", path: "tech/energy/how-electricity-reaches-you/", created: "2026-11-18"
   },
   {
     slug: "how-a-heat-pump-moves-heat",
     title: { zh: "冰箱和空调是怎么把热「搬」走的", en: "How a Heat Pump Moves Heat" },
-    desc: { zh: "一度电怎么能送出三四度电的热，这不违反能量守恒吗？这篇从液体蒸发吸热讲起：制冷剂为什么在低压下零下几十度就沸腾、压缩—冷凝—节流—蒸发怎样转成一圈、能效比 COP 为什么有卡诺上限、外面越冷为什么越难搬、一栋房子一年漏掉多少热、热泵和燃气锅炉谁更省钱，以及制冷剂自己的温室账。七个可以动手的模型，最后是低温机型的实测、工业高温热泵和把房子当成电池用的前沿。", en: "How can one unit of electricity deliver three or four units of heat without breaking energy conservation? Starting from the heat a liquid takes to evaporate: why a refrigerant boils at tens of degrees below zero at low pressure, how compression, condensation, throttling and evaporation make one loop, why the coefficient of performance has a Carnot ceiling, why heat is harder to move when it is colder outside, how much heat a house loses in a year, whether a heat pump or a gas boiler costs less to run, and the refrigerant's own climate bill; seven hands-on models, ending at the frontier of cold-climate field data, industrial high-temperature heat pumps and using a house as a battery." },
+    desc: { zh: "一度电送出三四度电的热，并不违反能量守恒：热泵不造热，只把热从冷的一侧搬到热的一侧。七个可以动手的模型，讲蒸发吸热与凝结放热、压缩—冷凝—节流—蒸发转成一圈、能效比 COP 的卡诺上限、外面越冷越难搬和「平衡点」、一栋房子一年漏多少热、热泵和燃气锅炉谁更省，以及制冷剂自己的温室账。", en: "One unit of electricity delivering three or four units of heat breaks no conservation law: a heat pump does not make heat, it moves heat from the cold side to the warm side. Seven hands-on models cover evaporation and condensation, the compress–condense–throttle–evaporate loop, the Carnot ceiling on the coefficient of performance, why cold weather is harder and what the balance point is, how much heat a house loses in a year, a heat pump against a gas boiler, and the refrigerant's own climate bill." },
     tags: [{ zh: "热泵", en: "Heat Pumps" }, { zh: "制冷", en: "Refrigeration" }, { zh: "热力学", en: "Thermodynamics" }, { zh: "建筑节能", en: "Building Energy" }, { zh: "长文", en: "Long-form Essay" }],
     category: "tech", subtopic: "home", stage: "senior", status: "live", path: "tech/home/how-a-heat-pump-moves-heat/", created: "2026-12-02"
   },

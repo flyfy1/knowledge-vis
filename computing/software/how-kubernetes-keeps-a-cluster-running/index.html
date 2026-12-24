@@ -424,10 +424,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>按 <strong>Kubernetes v1.34</strong>（2025 年 8 月）的设计与默认值写成，来自作者的知识，未在该版本源码上逐行复核。涉及的源码包：<code>staging/src/k8s.io/apiserver</code>（API server、watch 缓存）、<code>client-go/tools/cache</code> 与 <code>client-go/util/workqueue</code>（informer、DeltaFIFO、工作队列）、<code>pkg/controller/replicaset</code>、<code>pkg/controller/deployment</code>、<code>pkg/controller/nodelifecycle</code>、<code>pkg/scheduler/framework</code>、<code>pkg/kubelet</code>、<code>pkg/proxy</code>。另参考 kubernetes.io 概念文档、kubernetes/community 的 API 约定、kubernetes/enhancements 的 KEP、Verma 等（EuroSys 2015）的 Borg 论文和 Burns 等（ACM Queue 2016）《Borg, Omega, and Kubernetes》。待核对项列在本页目录的 <code>BRIEF.md</code> 里。</p><p><strong>模型。</strong>五个实验由 <code>models.js</code> 里的确定性脚本运行，不连接真实集群：控制循环按 ReplicaSet 的差值和节点生命周期控制器的超时推进；工作队列按 client-go 的去重与限速语义；调度器实现资源筛选、污点和两个打分公式；滚动更新按先扩新、再缩旧的顺序；Service 按 iptables 概率链、nftables 取模和 IPVS 轮询分配连接。容器启动时间等参数是模型假设。<code>tests/models.cjs</code> 从模型重新推导正文里的每个数字。本文由 AI（Claude）写作。</p></div></footer>
 
-<script src="models.js?v=20261210b"></script>
-<script src="copy.zh.js?v=20261210b"></script>
-<script src="copy.en.js?v=20261210b" onerror="void 0"></script>
-<script src="app.js?v=20261210b"></script>
+<script src="models.js?v=598adb70"></script>
+<script src="copy.zh.js?v=eee0c39b"></script>
+<script src="copy.en.js?v=93c17869" onerror="void 0"></script>
+<script src="app.js?v=6df29fac"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>
 </html>

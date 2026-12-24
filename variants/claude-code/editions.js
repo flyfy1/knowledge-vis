@@ -226,11 +226,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "membrane-transport",
-  "original": "membrane-transport",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "action-potential",
   "original": "action-potential",
   "model": "claude-opus-5-5"
