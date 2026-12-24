@@ -1,0 +1,102 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-you-cannot-divide-by-zero",
+ "refs": [
+  {
+   "from": "ch1.p4",
+   "to": "division-remainder",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "equation-scale",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "inverse-proportion",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "limits-epsilon",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "derivative",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "a-secret-in-public",
+   "anchor": "mod"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "trigonometry",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "complex-numbers",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "how-a-cpu-does-math",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch9.p7",
+   "to": "real-number-line",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch9.p7",
+   "to": "why-achilles-catches-the-tortoise",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch9.p7",
+   "to": "sequences-series",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch10.p4",
+   "to": "negative-numbers",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch11.q5",
+   "to": "why-achilles-catches-the-tortoise",
+   "anchor": "ch9"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "division-remainder",
+  "inverse-proportion",
+  "limits-epsilon",
+  "derivative",
+  "how-a-cpu-does-math",
+  "real-number-line",
+  "sequences-series",
+  "negative-numbers",
+  "exponents-logarithms",
+  "complex-numbers",
+  "trigonometry"
+ ],
+ "bindings": [
+  "ch3.k10",
+  "ch3.k10l",
+  "ch4.best",
+  "ch9.ten",
+  "ch9.two",
+  "ch10.tried",
+  "ch10.minus",
+  "ch10.none",
+  "ch10.xx",
+  "ch10.e"
+ ]
+}

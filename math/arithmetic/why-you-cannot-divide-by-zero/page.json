@@ -1,0 +1,36 @@
+{
+  "slug": "why-you-cannot-divide-by-zero",
+  "kind": "essay",
+  "created": "2026-12-24",
+  "category": "math",
+  "subtopic": "arithmetic",
+  "stage": "junior",
+  "path": "math/arithmetic/why-you-cannot-divide-by-zero/",
+  "tags": [
+    { "zh": "除以 0", "en": "Division by Zero" },
+    { "zh": "无穷", "en": "Infinity" },
+    { "zh": "0.999…", "en": "0.999…" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；古书引文、标准、程序结果和军舰的报道在写作时对照过来源或实际跑过，清单见 BRIEF.md；模型的结果由页面代码算出，并用另一种算法在测试里重算过。没有经过真人专家审阅。",
+    "en": "Written by Claude Code (claude-opus-5-6). The old texts, the standards, the program results and the reports on the ship were checked against sources or run while writing, as listed in BRIEF.md. The models’ results come from the page’s own code and are recomputed in tests with a different algorithm. No human expert has reviewed it."
+  },
+  "generators": [
+    { "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] },
+    { "run": "tools/labs.cjs", "writes": ["figures/ch*-model.html"] }
+  ],
+  "dynamicKeys": {
+    "ch3.say": ["one", "both", "zero", "meet", "up", "split"],
+    "ch4.law": ["undo", "zero", "split", "twice", "share", "sign"],
+    "ch4.say": ["usual", "nought", "one", "onezero"],
+    "ch6.say": ["plain", "circle", "signed", "bot", "finite", "zero", "inf"],
+    "ch9.say": ["ten", "other"],
+    "ch10.say": ["none", "minus", "plus"],
+    "ch11.say": ["wait", "hit", "miss", "classic", "classic0", "solve", "solveoff", "root"],
+    "ch11": ["classic.0", "classic.1", "classic.2", "classic.3", "classic.4", "classic.5", "classic.6", "classic.w0", "classic.w1", "classic.w2", "classic.w3", "classic.w4", "classic.w5", "classic.w6", "solve.0", "solve.1", "solve.2", "solve.w0", "solve.w1", "solve.w2", "root.0", "root.1", "root.2", "root.3", "root.4", "root.w0", "root.w1", "root.w2", "root.w3", "root.w4"]
+  }
+}
