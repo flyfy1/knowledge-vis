@@ -1894,7 +1894,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-cosmology-expansion-20261224",
       "kind": "original",
-      "sourceRevision": "d468c1296e07c5e94cd45bd9f46d87cb1e8c2972",
+      "sourceRevision": "f49d6eb721a2505da1b4481924913726e984619c",
       "scope": {
         "zh": "尺度因子、哈勃定律、从带噪声的数据量 H₀、红移、膨胀史、三种距离六个实验及其模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；开头的直接回答与数值表、z = 0.1 的算例与三种距离对照表、问答由 claude-opus-5-6 新写",
         "en": "The six labs on the scale factor, Hubble’s law, fitting H₀ to noisy data, redshift, the expansion history and the three distances, with their models, written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 they replace the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct answer and its table of values, the worked example at z = 0.1 with the three-distance table, and the questions are new, by claude-opus-5-6"

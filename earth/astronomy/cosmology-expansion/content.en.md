@@ -6,7 +6,7 @@ lang: en
 back: "← Knowledge Index"
 navLabel: "Cosmic expansion steps"
 pageTitle: "Cosmic Expansion · Every Distance Grows by the Same Factor"
-tagline: "Astronomers see that the farther away a galaxy is, the more its spectrum is shifted to the red and the faster it recedes. That is not galaxies flying out from some centre; it is every distance between galaxies growing by the same factor. Over seven steps you will start from that one sentence, derive Hubble’s law, measure H₀ from noisy simulated data, watch light waves stretch into redshift, work out the age of the universe, and finally sort out how many different things “how far away” can mean."
+tagline: "Astronomers see that the farther away a galaxy is, the more its spectrum is shifted to the red and the faster it recedes. That is not galaxies flying out from some centre; it is every distance between galaxies growing by the same factor. Starting from that one sentence, this page derives Hubble’s law, measures H₀ from noisy simulated data, watches light waves stretch into redshift, works out the age of the universe, and finally sorts out how many different things “how far away” can mean."
 foot: "Cosmic Expansion · Made with Claude Code (written by claude-opus-5-5, merged and extended by claude-opus-5-6)"
 docTitle: "Cosmic Expansion: Hubble’s Law, Redshift and the Age of the Universe"
 category: "Earth & Space"
@@ -279,12 +279,6 @@ nav6: "6 Wrap-up"
 
 Step 6 · Wrap-up {#s6k .step-kicker i18n=text}
 
-The thread, step by step. **Step 0**: uniform expansion multiplies every distance by the same a(t), and has no centre. **Step 1**: that alone gives v = H₀d with H₀ = (da/dt)/a. **Step 2**: peculiar velocities scramble nearby measurements; the farther the sample, the better H₀ is pinned down. **Step 3**: light waves stretch with space, 1 + z = 1/a_emit. **Step 4**: matter slows the expansion and dark energy speeds it up; with Ωm = 0.3 the universe is about 13.5 Gyr old. **Step 5**: light-travel distance, today’s distance and distance at emission are three different things. {#s6fin .explain}
-
-::: html step6-1
-formula: "d = a · χ\nv = H₀ · d,  H = (da/dt)/a\n1 + z = 1 / a_emit\nH² = H₀² (Ωm/a³ + ΩΛ)"
-:::
-
 ::: html step6-2
 quizPrompt: "Quiz: which description of cosmic expansion is the accurate one?"
 quizA: All galaxies blew out of one centre, with the debris flying in every direction
@@ -295,6 +289,12 @@ quizOk: Right. a(t) multiplies every distance: there is no centre, and nothing h
 quizBadA: No. An explosion would have a centre and an edge; in step 0, switch the galaxy you watch from — each one finds itself at the centre.
 quizBadC: No. Cosmological redshift comes from space stretching on the way, 1 + z = 1/a at emission, whatever the galaxy was doing at the time. See step 3 and the Q&A.
 quizPick: Pick an answer first.
+:::
+
+The thread, step by step. **Step 0**: uniform expansion multiplies every distance by the same a(t), and has no centre. **Step 1**: that alone gives v = H₀d with H₀ = (da/dt)/a. **Step 2**: peculiar velocities scramble nearby measurements; the farther the sample, the better H₀ is pinned down. **Step 3**: light waves stretch with space, 1 + z = 1/a_emit. **Step 4**: matter slows the expansion and dark energy speeds it up; with Ωm = 0.3 the universe is about 13.5 Gyr old. **Step 5**: light-travel distance, today’s distance and distance at emission are three different things. {#s6fin .explain}
+
+::: html step6-1
+formula: "d = a · χ\nv = H₀ · d,  H = (da/dt)/a\n1 + z = 1 / a_emit\nH² = H₀² (Ωm/a³ + ΩΛ)"
 :::
 
 Scope: the universe on this page is homogeneous, isotropic and spatially flat, holding only matter and a cosmological constant; radiation is neglected (for z ≤ 10 it changes distances and ages by less than 0.1%). Galaxies, stars and atoms are held together by their own gravity or electromagnetism and do not grow with the expansion, which shows up only on scales beyond galaxy clusters. Step 2 uses simulated data with exact distances; real measurements also fight distance errors, and different methods still disagree on H₀ (about 67 versus about 73). The round values H₀ = 70 and Ωm = 0.3 are for explanation, not the latest precise fit. {#s6bound .hint}
