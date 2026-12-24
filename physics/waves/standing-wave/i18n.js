@@ -234,7 +234,7 @@ const STR = {
     "site.bl.5": "<a href=\"../interference/\">波的干涉：加强与抵消的条件、公式和算例</a>：<a href=\"../interference/#step7\">该课第 7 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.6": "<a href=\"../resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../resonance/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.7": "<a href=\"../sound-vibration/\">声音从振动来 · 米粒会跳的鼓</a>：<a href=\"../sound-vibration/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.8": "<a href=\"../sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../sound-waves/#step2\">该课第 2 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../sound-waves/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.8": "<a href=\"../sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../sound-waves/#step2\">该课「拍」</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../sound-waves/#step6\">该课「小结」</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -469,7 +469,7 @@ const STR = {
     "site.bl.5": "<a href=\"../interference/\">Wave Interference: Constructive vs Destructive, with Examples</a>: <a href=\"../interference/#step7\">its step 7</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.6": "<a href=\"../resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>: <a href=\"../resonance/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.7": "<a href=\"../sound-vibration/\">Sound from Vibration · A Drum with Jumping Rice</a>: <a href=\"../sound-vibration/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.8": "<a href=\"../sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../sound-waves/#step2\">its step 2</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../sound-waves/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.8": "<a href=\"../sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../sound-waves/#step2\">its “Beats”</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../sound-waves/#step6\">its “Summary”</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = 'en';

@@ -110,7 +110,7 @@ const STR = {
     "site.bl.1": "<a href=\"../shortest-path/\">最短路 · 从起点像洪水一样漫开</a>：<a href=\"../shortest-path/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.2": "<a href=\"../../software/how-search-engines-rank-pages/\">搜索引擎怎样给网页排名：好文章为什么没人来</a>：<a href=\"../../software/how-search-engines-rank-pages/#ch7\">该文第 7 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.3": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../../../probability/stochastic/markov-chains/\">马尔可夫链：转移矩阵、稳态分布和例子</a>：<a href=\"../../../probability/stochastic/markov-chains/#step0\">该课第 0 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../probability/stochastic/markov-chains/#step8\">该课第 8 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.4": "<a href=\"../../../probability/stochastic/markov-chains/\">马尔可夫链：转移矩阵、稳态分布和例子</a>：<a href=\"../../../probability/stochastic/markov-chains/#step0\">该课「一辆车」</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../probability/stochastic/markov-chains/#step8\">该课「小结」</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.5": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
@@ -223,7 +223,7 @@ const STR = {
     "site.bl.1": "<a href=\"../shortest-path/\">Shortest Path · Flooding Out From the Start</a>: <a href=\"../shortest-path/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.2": "<a href=\"../../software/how-search-engines-rank-pages/\">How Search Engines Rank Pages, and Why a Good Page Gets No Visitors</a>: <a href=\"../../software/how-search-engines-rank-pages/#ch7\">its chapter 7</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.3": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">How Much Is Really in a Big Table?</a>: <a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../../../probability/stochastic/markov-chains/\">Markov Chains Explained: Transition Matrix, Steady State, Examples</a>: <a href=\"../../../probability/stochastic/markov-chains/#step0\">its step 0</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../probability/stochastic/markov-chains/#step8\">its step 8</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.4": "<a href=\"../../../probability/stochastic/markov-chains/\">Markov Chains Explained: Transition Matrix, Steady State, Examples</a>: <a href=\"../../../probability/stochastic/markov-chains/#step0\">its “One bike”</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../probability/stochastic/markov-chains/#step8\">its “Summary”</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.5": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };

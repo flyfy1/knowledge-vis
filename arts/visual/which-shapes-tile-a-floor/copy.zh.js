@@ -333,7 +333,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.1": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">原子为什么会粘在一起</a>：<a href=\"../../../chemistry/matter/why-atoms-stick-together/#ch4\">该文第 4 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.2": "<a href=\"../../../computing/foundations/what-computers-cannot-compute/\">什么是“计算”，有什么是永远算不出来的</a>：<a href=\"../../../computing/foundations/what-computers-cannot-compute/#ch10\">该文第 10 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.bl.3": "<a href=\"../../../math/arithmetic/is-the-golden-ratio-real/\">黄金分割和斐波那契数列：哪些是真的，哪些是传说</a>：<a href=\"../../../math/arithmetic/is-the-golden-ratio-real/#ch4\">该文第 4 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
-  "site.bl.4": "<a href=\"../../../math/geometry/polygon-angles/\">多边形内角和公式：(n − 2) × 180°，推导、例题与角度表</a>：<a href=\"../../../math/geometry/polygon-angles/#step7\">该课第 7 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.4": "<a href=\"../../../math/geometry/polygon-angles/\">多边形内角和公式：(n − 2) × 180°，推导、例题与角度表</a>：<a href=\"../../../math/geometry/polygon-angles/#step7\">该课「铺地砖」</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.5": "<a href=\"../../../math/geometry/symmetry-rotation/\">对称与旋转 · 对折与转圈</a>：<a href=\"../../../math/geometry/symmetry-rotation/#step3\">该课第 3 步</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/perimeter-area/\">周长 vs 面积 · 一根绳子两种账</a>",

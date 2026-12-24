@@ -398,7 +398,7 @@ window.ESSAY_COPY.en = {
   "site.bl.2": "<a href=\"../../../earth/astronomy/where-is-everybody/\">The Fermi Paradox Explained: The Drake Equation and Where Everybody Is</a>: <a href=\"../../../earth/astronomy/where-is-everybody/#ch1\">its chapter 1</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.3": "<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/\">Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained</a>: <a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch7\">its chapter 7</a> → <a href=\"#ch8\">this page chapter 8</a>; <a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch8\">its chapter 8</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.bl.4": "<a href=\"../how-gravity-bends-time/\">General Relativity Explained: How Mass Bends Space and Time</a>: <a href=\"../how-gravity-bends-time/#ch11\">its chapter 11</a> → <a href=\"#ch3\">this page chapter 3</a>",
-  "site.bl.5": "<a href=\"../relativity/\">Special Relativity and Time Dilation, Explained Visually</a>: <a href=\"../relativity/#step6\">its step 6</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.5": "<a href=\"../relativity/\">Special Relativity and Time Dilation, Explained Visually</a>: <a href=\"../relativity/#step6\">its “Twins”</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/limits-epsilon/\">Limits and ε–δ · Name How Close, and I Can Get That Close</a>",
   "site.rel.2": "<a href=\"../what-entanglement-is/\">Quantum Entanglement Explained: Did the Two Particles Agree in Advance?</a>",

@@ -154,7 +154,7 @@ const STR = {
     "site.bl.2": "<a href=\"../circle-angles/\">圆周角定理：定义、证明、推论和算例</a>：<a href=\"../circle-angles/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.3": "<a href=\"../circle-intro/\">圆的认识 · 圆规、半径与 π</a>：<a href=\"../circle-intro/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.4": "<a href=\"../clock-angles/\">时钟与角度 · 两根针的赛跑</a>：<a href=\"../clock-angles/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.5": "<a href=\"../polygon-angles/\">多边形内角和公式：(n − 2) × 180°，推导、例题与角度表</a>：<a href=\"../polygon-angles/#step3\">该课第 3 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../polygon-angles/#step9\">该课第 9 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../polygon-angles/\">多边形内角和公式：(n − 2) × 180°，推导、例题与角度表</a>：<a href=\"../polygon-angles/#step3\">该课「外角和」</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../polygon-angles/#step9\">该课「小结」</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.6": "<a href=\"../three-views/\">三视图 · 三张影子拼回立体</a>：<a href=\"../three-views/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
@@ -303,7 +303,7 @@ const STR = {
     "site.bl.2": "<a href=\"../circle-angles/\">Inscribed Angle Theorem: Definition, Proof and Examples</a>: <a href=\"../circle-angles/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.3": "<a href=\"../circle-intro/\">The Circle · Compass, Radius and π</a>: <a href=\"../circle-intro/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.4": "<a href=\"../clock-angles/\">Clocks & Angles · A Race Between Two Hands</a>: <a href=\"../clock-angles/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.5": "<a href=\"../polygon-angles/\">Interior Angles of a Polygon: Sum Formula, Table, Examples</a>: <a href=\"../polygon-angles/#step3\">its step 3</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../polygon-angles/#step9\">its step 9</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../polygon-angles/\">Interior Angles of a Polygon: Sum Formula, Table, Examples</a>: <a href=\"../polygon-angles/#step3\">its “Exterior angles”</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../polygon-angles/#step9\">its “Summary”</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.6": "<a href=\"../three-views/\">Three Views · Three Shadows Rebuild a Solid</a>: <a href=\"../three-views/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };

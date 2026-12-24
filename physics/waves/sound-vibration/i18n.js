@@ -85,8 +85,8 @@ const STR = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../arts/music/how-instruments-make-sound/\">乐器发声原理：琴弦、笛子和鼓怎么发出声音</a>：<a href=\"../../../arts/music/how-instruments-make-sound/#ch8\">该文第 8 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.2": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：<a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../../../math/geometry/trigonometry/\">单位圆：sin、cos、tan 的定义、数值表与图像</a>：<a href=\"../../../math/geometry/trigonometry/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../sound-waves/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../sound-waves/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../sound-waves/#step7\">该课第 7 步</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.3": "<a href=\"../../../math/geometry/trigonometry/\">单位圆：sin、cos、tan 的定义、数值表与图像</a>：<a href=\"../../../math/geometry/trigonometry/#step5\">该课「振幅与频率」</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../sound-waves/#step0\">该课「空气在传什么」</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../sound-waves/#step5\">该课「频率」</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../sound-waves/#step7\">该课「响度」</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -172,8 +172,8 @@ const STR = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../arts/music/how-instruments-make-sound/\">How Do Instruments Make Sound? Strings, Pipes and Drums</a>: <a href=\"../../../arts/music/how-instruments-make-sound/#ch8\">its chapter 8</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.2": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>: <a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../../../math/geometry/trigonometry/\">Unit Circle Explained: Sin, Cos, Tan Chart and Graphs</a>: <a href=\"../../../math/geometry/trigonometry/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../sound-waves/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../sound-waves/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../sound-waves/#step7\">its step 7</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.3": "<a href=\"../../../math/geometry/trigonometry/\">Unit Circle Explained: Sin, Cos, Tan Chart and Graphs</a>: <a href=\"../../../math/geometry/trigonometry/#step5\">its “Amplitude”</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../sound-waves/#step0\">its “What travels”</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../sound-waves/#step5\">its “Frequency”</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../sound-waves/#step7\">its “Loudness”</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';

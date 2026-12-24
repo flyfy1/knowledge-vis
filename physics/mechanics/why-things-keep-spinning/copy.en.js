@@ -411,7 +411,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.sub": "Mechanics",
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../../../earth/astronomy/how-the-solar-system-formed/\">How Did the Solar System Form? From Gas Cloud to Planets</a>: <a href=\"../../../earth/astronomy/how-the-solar-system-formed/#ch2\">its chapter 2</a> → <a href=\"#ch3\">this page chapter 3</a>",
-  "site.bl.2": "<a href=\"../../../earth/astronomy/kepler-orbits/\">Kepler Orbits: Kepler’s Three Laws with Worked Examples</a>: <a href=\"../../../earth/astronomy/kepler-orbits/#step1\">its step 1</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.2": "<a href=\"../../../earth/astronomy/kepler-orbits/\">Kepler Orbits: Kepler’s Three Laws with Worked Examples</a>: <a href=\"../../../earth/astronomy/kepler-orbits/#step1\">its “Areas”</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.3": "<a href=\"../../../earth/astronomy/what-causes-tides/\">What Causes Tides, and Why Are There Two High Tides a Day?</a>: <a href=\"../../../earth/astronomy/what-causes-tides/#ch9\">its chapter 9</a> → <a href=\"#ch10\">this page chapter 10</a>",
   "site.bl.4": "<a href=\"../../../engineering/machines/why-bicycles-stay-upright/\">How Do Bicycles Stay Upright, and How Do Gears Work?</a>: <a href=\"../../../engineering/machines/why-bicycles-stay-upright/#ch2\">its chapter 2</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.bl.5": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch2\">its chapter 2</a> → <a href=\"#ch2\">this page chapter 2</a>",

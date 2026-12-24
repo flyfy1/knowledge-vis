@@ -314,10 +314,14 @@ function buildLesson(dir, opts = {}) {
       BL.forEach((r, i) => {
         const href = t.relHref(page.path, r.p.path), groups = new Map();
         for (const x of r.links) { const g = groups.get(x.from || '') || []; if (x.to && !g.includes(x.to)) g.push(x.to); groups.set(x.from || '', g); }
-        // This page's own sections: name the number the page prints, which page.json may remap (stepNumbers).
-        const here = to => `${tx.here}${l === 'zh' ? '' : ' '}${stepIds.has(to) && /\d+$/.test(to) ? tx.step(shownStep(to.match(/\d+$/)[0])) : '#' + to}`;
-        const parts = [...groups].map(([from, tos]) => (from ? `<a href="${href}#${from}">${t.srcLabel(tx, from, r.p.stepNumbers)}</a>` : '') +
-          (tos.length ? (from ? ' → ' : '→ ') + tos.map(to => `<a href="#${to}">${here(to)}</a>`).join(l === 'zh' ? '、' : ', ') : ''));
+        // This page's own sections: the number the page prints beside them, which page.json may remap
+        // (stepNumbers), or else the section's own menu entry (本页「两波相加」; scripts/lib/sections.cjs).
+        const here = to => (stepIds.has(to) && /^step\d+$/.test(to)
+          ? t.hereLabel(tx, to, page.stepNumbers, dir, l, l)
+          : `${tx.here}${l === 'zh' ? '' : ' '}#${to}`);
+        const srcDir = site.dirOf(r.p), lab = from => t.srcLabel(tx, from, r.p.stepNumbers, srcDir, l);
+        const parts = [...groups].map(([from, tos]) => (from && lab(from) ? `<a href="${href}#${from}">${lab(from)}</a>` : '') +
+          (tos.length ? (from && lab(from) ? ' → ' : '→ ') + tos.map(to => `<a href="#${to}">${here(to)}</a>`).join(l === 'zh' ? '、' : ', ') : ''));
         add('site.bl.' + (i + 1), `<a href="${href}">${t.titleOf(r.p, l)}</a>` + (parts.some(Boolean) ? (l === 'zh' ? '：' : ': ') + parts.filter(Boolean).join(l === 'zh' ? '；' : '; ') : ''));
       });
     }

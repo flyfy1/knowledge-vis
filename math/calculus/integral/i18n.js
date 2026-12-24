@@ -92,7 +92,7 @@ const STR = {
     "site.bl.2": "<a href=\"../../../economics/public-finance/where-taxes-fall/\">税和限价：写在谁头上，落在谁头上</a>：<a href=\"../../../economics/public-finance/where-taxes-fall/#ch5\">该文第 5 章</a>",
     "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.4": "<a href=\"../what-is-eulers-number/\">自然常数 e 是怎么来的：从复利到欧拉公式</a>：<a href=\"../what-is-eulers-number/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.5": "<a href=\"../../../physics/mechanics/velocity-vt/\">v-t 图像怎么看？斜率是加速度，面积是位移</a>：<a href=\"../../../physics/mechanics/velocity-vt/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../physics/mechanics/velocity-vt/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../../../physics/mechanics/velocity-vt/\">v-t 图像怎么看？斜率是加速度，面积是位移</a>：<a href=\"../../../physics/mechanics/velocity-vt/#step2\">该课「切成窄条」</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../physics/mechanics/velocity-vt/#step5\">该课「小结」</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.6": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
@@ -186,7 +186,7 @@ const STR = {
     "site.bl.2": "<a href=\"../../../economics/public-finance/where-taxes-fall/\">Where Taxes and Price Caps Really Fall</a>: <a href=\"../../../economics/public-finance/where-taxes-fall/#ch5\">its chapter 5</a>",
     "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.4": "<a href=\"../what-is-eulers-number/\">What Is Euler's Number (e)? From Compound Interest to Euler's Identity</a>: <a href=\"../what-is-eulers-number/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.5": "<a href=\"../../../physics/mechanics/velocity-vt/\">Velocity–Time Graph: Slope, Area, Distance and Examples</a>: <a href=\"../../../physics/mechanics/velocity-vt/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../physics/mechanics/velocity-vt/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../../../physics/mechanics/velocity-vt/\">Velocity–Time Graph: Slope, Area, Distance and Examples</a>: <a href=\"../../../physics/mechanics/velocity-vt/#step2\">its “Thin strips”</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../physics/mechanics/velocity-vt/#step5\">its “Summary”</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.6": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page step 2</a>"
   }
 };

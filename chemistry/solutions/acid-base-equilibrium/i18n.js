@@ -131,11 +131,11 @@ const STRINGS = {
     "site.crumb.sub": "溶液与酸碱",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../biology/cells/enzymes/\">酶：怎样起作用，受什么影响，酶活力单位怎么算</a>：<a href=\"../../../biology/cells/enzymes/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.2": "<a href=\"../../reactions/chemical-equilibrium/\">化学平衡 · 人数不变，人还在跑</a>：<a href=\"../../reactions/chemical-equilibrium/#step7\">该课第 7 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.2": "<a href=\"../../reactions/chemical-equilibrium/\">化学平衡 · 人数不变，人还在跑</a>：<a href=\"../../reactions/chemical-equilibrium/#step7\">该课「问答」</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.3": "<a href=\"../../reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../reactions/which-way-reactions-go/#ch6\">该文第 6 章</a>",
     "site.bl.4": "<a href=\"../buffer-capacity/\">缓冲溶液：原理、pH 计算公式和算例</a>：<a href=\"../buffer-capacity/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.5": "<a href=\"../ph-scale/\">pH 标度</a>：<a href=\"../ph-scale/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.6": "<a href=\"../titration-curves/\">酸碱滴定曲线：化学计量点、突跃范围、pKa 与指示剂选择</a>：<a href=\"../titration-curves/#step7\">该课第 7 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../titration-curves/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.6": "<a href=\"../titration-curves/\">酸碱滴定曲线：化学计量点、突跃范围、pKa 与指示剂选择</a>：<a href=\"../titration-curves/#step7\">该课「四种类型」</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../titration-curves/#step5\">该课「小结」</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.7": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
     "site.bl.8": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>"
   },
@@ -255,11 +255,11 @@ const STRINGS = {
     "site.crumb.sub": "Solutions, Acids & Bases",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../biology/cells/enzymes/\">Enzymes: How They Work, What Affects Them, Enzyme Units</a>: <a href=\"../../../biology/cells/enzymes/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.2": "<a href=\"../../reactions/chemical-equilibrium/\">Chemical Equilibrium · Still Moving at Balance</a>: <a href=\"../../reactions/chemical-equilibrium/#step7\">its step 7</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.2": "<a href=\"../../reactions/chemical-equilibrium/\">Chemical Equilibrium · Still Moving at Balance</a>: <a href=\"../../reactions/chemical-equilibrium/#step7\">its “Q&A”</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.3": "<a href=\"../../reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../reactions/which-way-reactions-go/#ch6\">its chapter 6</a>",
     "site.bl.4": "<a href=\"../buffer-capacity/\">Buffer Solutions: How They Work, pH Formula and Examples</a>: <a href=\"../buffer-capacity/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.5": "<a href=\"../ph-scale/\">The pH Scale</a>: <a href=\"../ph-scale/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.6": "<a href=\"../titration-curves/\">Titration Curve Explained: Equivalence Point, pKa, Indicator</a>: <a href=\"../titration-curves/#step7\">its step 7</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../titration-curves/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.6": "<a href=\"../titration-curves/\">Titration Curve Explained: Equivalence Point, pKa, Indicator</a>: <a href=\"../titration-curves/#step7\">its “Four types”</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../titration-curves/#step5\">its “Summary”</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.7": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
     "site.bl.8": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>"
   }

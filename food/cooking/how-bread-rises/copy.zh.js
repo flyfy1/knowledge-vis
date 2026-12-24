@@ -362,7 +362,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../biology/cells/enzymes/\">酶：怎样起作用，受什么影响，酶活力单位怎么算</a>：<a href=\"../../../biology/cells/enzymes/#step2\">该课第 2 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.2": "<a href=\"../../../biology/cells/how-cells-make-energy/\">细胞呼吸：食物是怎么变成 ATP 的</a>：<a href=\"../../../biology/cells/how-cells-make-energy/#ch8\">该文第 8 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
-  "site.bl.3": "<a href=\"../../../biology/ecology/logistic-growth/\">种群增长曲线：S 形曲线和 J 形曲线的区别</a>：<a href=\"../../../biology/ecology/logistic-growth/#step9\">该课第 9 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.3": "<a href=\"../../../biology/ecology/logistic-growth/\">种群增长曲线：S 形曲线和 J 形曲线的区别</a>：<a href=\"../../../biology/ecology/logistic-growth/#step9\">该课「问答」</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.4": "<a href=\"../why-browning-tastes-good/\">为什么煎过烤过的更香</a>：<a href=\"../why-browning-tastes-good/#ch3\">该文第 3 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.5": "<a href=\"../why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../why-cooking-times-vary/#ch2\">该文第 2 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.6": "<a href=\"../../flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../flavor/how-soy-sauce-gets-its-flavor/#ch4\">该文第 4 章</a> → <a href=\"#ch6\">本页第 6 章</a>",

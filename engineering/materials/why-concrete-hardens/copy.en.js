@@ -375,7 +375,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.cat": "Engineering & Control",
   "site.crumb.sub": "Materials",
   "site.bl.title": "Linked from",
-  "site.bl.1": "<a href=\"../../../chemistry/reactions/mass-conservation/\">Law of Conservation of Mass: Definition, Examples and Math</a>: <a href=\"../../../chemistry/reactions/mass-conservation/#step4\">its step 4</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.1": "<a href=\"../../../chemistry/reactions/mass-conservation/\">Law of Conservation of Mass: Definition, Examples and Math</a>: <a href=\"../../../chemistry/reactions/mass-conservation/#step4\">its “Heavier”</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.bl.2": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch1\">its chapter 1</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.3": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">What a Tonne of Carbon Should Cost</a>: <a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch1\">its chapter 1</a> → <a href=\"#ch10\">this page chapter 10</a>",
   "site.bl.4": "<a href=\"../../structures/how-buildings-survive-earthquakes/\">How Do Buildings Withstand Earthquakes?</a>: <a href=\"../../structures/how-buildings-survive-earthquakes/#ch4\">its chapter 4</a> → <a href=\"#ch6\">this page chapter 6</a>",

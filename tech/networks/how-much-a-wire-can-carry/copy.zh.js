@@ -609,7 +609,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../../../computing/systems/how-a-nic-moves-packets/\">网卡是怎么搬运数据包的</a>：<a href=\"../../../computing/systems/how-a-nic-moves-packets/#ch14\">该文第 14 章</a>",
   "site.bl.3": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch3\">该文第 3 章</a> → <a href=\"#ch2\">本页第 2 章</a>；<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch4\">该文第 4 章</a> → <a href=\"#ch1\">本页第 1 章</a>、<a href=\"#ch6\">本页第 6 章</a>、<a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.4": "<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/#ch9\">该文第 9 章</a> → <a href=\"#ch5\">本页第 5 章</a>；<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/#ch13\">该文第 13 章</a>",
-  "site.bl.5": "<a href=\"../../../signal/sampling/sampling/\">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>：<a href=\"../../../signal/sampling/sampling/#step8\">该课第 8 步</a>",
+  "site.bl.5": "<a href=\"../../../signal/sampling/sampling/\">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>：<a href=\"../../../signal/sampling/sampling/#step8\">该课「怎样选」</a>",
   "site.bl.6": "<a href=\"../../devices/how-qr-codes-work/\">二维码原理：为什么脏了一块还能扫出来</a>：<a href=\"../../devices/how-qr-codes-work/#ch5\">该文第 5 章</a> → <a href=\"#ch8\">本页第 8 章</a>；<a href=\"../../devices/how-qr-codes-work/#ch12\">该文第 12 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/entropy/\">熵 · 惊讶的平均值</a>",

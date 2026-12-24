@@ -84,7 +84,7 @@ const STR = {
     "site.bl.4": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../../../food/cooking/why-cooking-times-vary/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.5": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">金字塔是怎么建成的：石头、坡道和人力的账</a>：<a href=\"../../../history/technology/how-the-pyramids-were-built/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.6": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">黄金分割和斐波那契数列：哪些是真的，哪些是传说</a>：→ <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.7": "<a href=\"../solid-geometry/\">立体几何 · 转一转，再切一刀</a>：<a href=\"../solid-geometry/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.7": "<a href=\"../solid-geometry/\">立体几何 · 转一转，再切一刀</a>：<a href=\"../solid-geometry/#step7\">该课「7 问答」</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.8": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：<a href=\"../../../physics/mechanics/how-fluids-flow/#ch8\">该文第 8 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
@@ -170,7 +170,7 @@ const STR = {
     "site.bl.4": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../../../food/cooking/why-cooking-times-vary/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.5": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour</a>: <a href=\"../../../history/technology/how-the-pyramids-were-built/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.6": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth</a>: → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.7": "<a href=\"../solid-geometry/\">Solid Geometry · Turn It, Then Cut It</a>: <a href=\"../solid-geometry/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.7": "<a href=\"../solid-geometry/\">Solid Geometry · Turn It, Then Cut It</a>: <a href=\"../solid-geometry/#step7\">its “7 Q&A”</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.8": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>: <a href=\"../../../physics/mechanics/how-fluids-flow/#ch8\">its chapter 8</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };

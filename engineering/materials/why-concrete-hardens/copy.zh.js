@@ -375,7 +375,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.cat": "工程与控制",
   "site.crumb.sub": "材料",
   "site.bl.title": "被这些页面引用",
-  "site.bl.1": "<a href=\"../../../chemistry/reactions/mass-conservation/\">质量守恒定律：内容、原因、计算与敞口实验</a>：<a href=\"../../../chemistry/reactions/mass-conservation/#step4\">该课第 4 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.1": "<a href=\"../../../chemistry/reactions/mass-conservation/\">质量守恒定律：内容、原因、计算与敞口实验</a>：<a href=\"../../../chemistry/reactions/mass-conservation/#step4\">该课「变重」</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.2": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch1\">该文第 1 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.3": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch1\">该文第 1 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.bl.4": "<a href=\"../../structures/how-buildings-survive-earthquakes/\">高楼怎么抗震？</a>：<a href=\"../../structures/how-buildings-survive-earthquakes/#ch4\">该文第 4 章</a> → <a href=\"#ch6\">本页第 6 章</a>",

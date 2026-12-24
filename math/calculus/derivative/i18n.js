@@ -132,13 +132,13 @@ var STR = {
     "site.bl.10": "<a href=\"../limits-epsilon/\">极限与 ε–δ · 你说多近，我就能多近</a>：<a href=\"../limits-epsilon/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>、<a href=\"#step2\">本页第 2 步</a>",
     "site.bl.11": "<a href=\"../newton-method/\">牛顿法求根 · 沿切线一刀跳向零点</a>：<a href=\"../newton-method/#step0\">该课第 0 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../newton-method/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.12": "<a href=\"../ode-phase-portraits/\">微分方程相图 · 捕食者与猎物的回路</a>：<a href=\"../ode-phase-portraits/#step0\">该课第 0 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../ode-phase-portraits/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.13": "<a href=\"../taylor-series/\">泰勒级数（泰勒展开）：公式、常用展开式与误差</a>：<a href=\"../taylor-series/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../taylor-series/#step9\">该课第 9 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.13": "<a href=\"../taylor-series/\">泰勒级数（泰勒展开）：公式、常用展开式与误差</a>：<a href=\"../taylor-series/#step7\">该课「误差的阶」</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../taylor-series/#step9\">该课「小结」</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.14": "<a href=\"../the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：→ <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.15": "<a href=\"../what-is-eulers-number/\">自然常数 e 是怎么来的：从复利到欧拉公式</a>：<a href=\"../what-is-eulers-number/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.16": "<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/\">芝诺悖论错在哪里，忒修斯之船还是原来那艘吗</a>：<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch5\">该文第 5 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.17": "<a href=\"../../../physics/electromagnetism/electromagnetic-induction/\">电磁感应 · 磁通量一变，电压就来</a>：<a href=\"../../../physics/electromagnetism/electromagnetic-induction/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.18": "<a href=\"../../../physics/mechanics/newton-laws/\">牛顿运动定律 · F = ma 是调出来的</a>：<a href=\"../../../physics/mechanics/newton-laws/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.19": "<a href=\"../../../physics/mechanics/velocity-vt/\">v-t 图像怎么看？斜率是加速度，面积是位移</a>：<a href=\"../../../physics/mechanics/velocity-vt/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.19": "<a href=\"../../../physics/mechanics/velocity-vt/\">v-t 图像怎么看？斜率是加速度，面积是位移</a>：<a href=\"../../../physics/mechanics/velocity-vt/#step5\">该课「小结」</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     docTitle: "The Derivative · Squeezing an Interval into a Point — One Interaction per Step",
@@ -262,13 +262,13 @@ var STR = {
     "site.bl.10": "<a href=\"../limits-epsilon/\">Limits and ε–δ · Name How Close, and I Can Get That Close</a>: <a href=\"../limits-epsilon/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>, <a href=\"#step2\">this page step 2</a>",
     "site.bl.11": "<a href=\"../newton-method/\">Newton’s Method · Leap to the Root Along a Tangent</a>: <a href=\"../newton-method/#step0\">its step 0</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../newton-method/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.12": "<a href=\"../ode-phase-portraits/\">ODE Phase Portraits · Predators and Prey in a Loop</a>: <a href=\"../ode-phase-portraits/#step0\">its step 0</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../ode-phase-portraits/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.13": "<a href=\"../taylor-series/\">Taylor Series Formula: Examples, Common Series and Error</a>: <a href=\"../taylor-series/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../taylor-series/#step9\">its step 9</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.13": "<a href=\"../taylor-series/\">Taylor Series Formula: Examples, Common Series and Error</a>: <a href=\"../taylor-series/#step7\">its “Order of error”</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../taylor-series/#step9\">its “Summary”</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.14": "<a href=\"../the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: → <a href=\"#step2\">this page step 2</a>",
     "site.bl.15": "<a href=\"../what-is-eulers-number/\">What Is Euler's Number (e)? From Compound Interest to Euler's Identity</a>: <a href=\"../what-is-eulers-number/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.16": "<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/\">Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained</a>: <a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch5\">its chapter 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.17": "<a href=\"../../../physics/electromagnetism/electromagnetic-induction/\">Electromagnetic Induction · Change the Flux, Get a Voltage</a>: <a href=\"../../../physics/electromagnetism/electromagnetic-induction/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.18": "<a href=\"../../../physics/mechanics/newton-laws/\">Newton’s Laws of Motion · F = ma, Tuned by Hand</a>: <a href=\"../../../physics/mechanics/newton-laws/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.19": "<a href=\"../../../physics/mechanics/velocity-vt/\">Velocity–Time Graph: Slope, Area, Distance and Examples</a>: <a href=\"../../../physics/mechanics/velocity-vt/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.19": "<a href=\"../../../physics/mechanics/velocity-vt/\">Velocity–Time Graph: Slope, Area, Distance and Examples</a>: <a href=\"../../../physics/mechanics/velocity-vt/#step5\">its “Summary”</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 function t(key, params){

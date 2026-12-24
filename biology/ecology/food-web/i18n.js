@@ -246,7 +246,7 @@ const STR = {
     "site.crumb.cat": "生物",
     "site.crumb.sub": "生态与进化",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../what-killed-the-dinosaurs/\">恐龙是怎么灭绝的：小行星、火山和五次大灭绝</a>：<a href=\"../what-killed-the-dinosaurs/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.1": "<a href=\"../what-killed-the-dinosaurs/\">恐龙是怎么灭绝的：小行星、火山和五次大灭绝</a>：<a href=\"../what-killed-the-dinosaurs/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页「营养级联」</a>",
     "site.bl.2": "<a href=\"../../../history/economy/what-the-columbian-exchange-changed/\">哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界</a>：<a href=\"../../../history/economy/what-the-columbian-exchange-changed/#ch9\">该文第 9 章</a>",
     "site.bl.3": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch5\">该文第 5 章</a>"
   },
@@ -495,7 +495,7 @@ const STR = {
     "site.crumb.cat": "Biology",
     "site.crumb.sub": "Ecology & Evolution",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../what-killed-the-dinosaurs/\">What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions</a>: <a href=\"../what-killed-the-dinosaurs/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.1": "<a href=\"../what-killed-the-dinosaurs/\">What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions</a>: <a href=\"../what-killed-the-dinosaurs/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page’s “Trophic cascade”</a>",
     "site.bl.2": "<a href=\"../../../history/economy/what-the-columbian-exchange-changed/\">What Was the Columbian Exchange? Crops, Diseases and People After 1492</a>: <a href=\"../../../history/economy/what-the-columbian-exchange-changed/#ch9\">its chapter 9</a>",
     "site.bl.3": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch5\">its chapter 5</a>"
   }

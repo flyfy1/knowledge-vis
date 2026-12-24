@@ -97,7 +97,7 @@ const STR = {
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "几何",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../polygon-angles/\">多边形内角和公式：(n − 2) × 180°，推导、例题与角度表</a>：<a href=\"../polygon-angles/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../polygon-angles/#step9\">该课第 9 步</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.1": "<a href=\"../polygon-angles/\">多边形内角和公式：(n − 2) × 180°，推导、例题与角度表</a>：<a href=\"../polygon-angles/#step0\">该课「三角形」</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../polygon-angles/#step9\">该课「小结」</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -195,7 +195,7 @@ const STR = {
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Geometry",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../polygon-angles/\">Interior Angles of a Polygon: Sum Formula, Table, Examples</a>: <a href=\"../polygon-angles/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../polygon-angles/#step9\">its step 9</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.1": "<a href=\"../polygon-angles/\">Interior Angles of a Polygon: Sum Formula, Table, Examples</a>: <a href=\"../polygon-angles/#step0\">its “Triangle”</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../polygon-angles/#step9\">its “Summary”</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';

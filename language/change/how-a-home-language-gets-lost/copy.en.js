@@ -335,12 +335,12 @@ window.ESSAY_COPY.en = {
   "site.crumb.cat": "Language & Linguistics",
   "site.crumb.sub": "Language Change",
   "site.bl.title": "Linked from",
-  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)</a>: <a href=\"../../../biology/ecology/logistic-growth/#step2\">its step 2</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)</a>: <a href=\"../../../biology/ecology/logistic-growth/#step2\">its “Capacity K”</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.2": "<a href=\"../../../childhood/learning/how-children-learn-to-talk/\">How Children Learn to Talk</a>: <a href=\"../../../childhood/learning/how-children-learn-to-talk/#ch6\">its chapter 6</a> → <a href=\"#ch3\">this page chapter 3</a>; <a href=\"../../../childhood/learning/how-children-learn-to-talk/#ch8\">its chapter 8</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.3": "<a href=\"../how-languages-change/\">Why Languages Change</a>: <a href=\"../how-languages-change/#ch8\">its chapter 8</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.bl.4": "<a href=\"../how-many-languages-are-there/\">How Many Languages Are There in the World? Why the Counts Differ</a>: <a href=\"../how-many-languages-are-there/#ch8\">its chapter 8</a> → <a href=\"#ch7\">this page chapter 7</a>, <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.5": "<a href=\"../../learning/why-learning-a-language-is-hard/\">How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?</a>",
   "site.bl.6": "<a href=\"../../phonology/phonemes/\">Speech Sounds & Phonemes · From Mouth to Contrast</a>: <a href=\"../../phonology/phonemes/#step1\">its step 1</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.7": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>: <a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch2\">its chapter 2</a> → <a href=\"#ch10\">this page chapter 10</a>",
-  "site.bl.8": "<a href=\"../../../probability/stochastic/markov-chains/\">Markov Chains Explained: Transition Matrix, Steady State, Examples</a>: <a href=\"../../../probability/stochastic/markov-chains/#step2\">its step 2</a> → <a href=\"#ch7\">this page chapter 7</a>"
+  "site.bl.8": "<a href=\"../../../probability/stochastic/markov-chains/\">Markov Chains Explained: Transition Matrix, Steady State, Examples</a>: <a href=\"../../../probability/stochastic/markov-chains/#step2\">its “The fleet”</a> → <a href=\"#ch7\">this page chapter 7</a>"
 };

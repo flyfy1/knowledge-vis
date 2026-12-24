@@ -35,6 +35,7 @@ function loadCopy(file) {
  */
 const REG = require('./registry.cjs');
 const ED = require('./editions.cjs');
+const sections = require('./sections.cjs');
 function loadPagesConfig(root = REPO_ROOT) {
   return REG.loadRegistry(root).config;
 }
@@ -334,15 +335,66 @@ function fillLayout(name, slots) {
  */
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const CHROME_TEXT = {
-  zh: { aria: '页面位置', home: '首页', bl: '被这些页面引用', rel: '相关页面', ch: n => `第 ${n} 章`, src: n => `该文第 ${n} 章`, here: '本页', step: n => `第 ${n} 步`, srcStep: n => `该课第 ${n} 步` },
-  en: { aria: 'Breadcrumb', home: 'Home', bl: 'Linked from', rel: 'Related pages', ch: n => `chapter ${n}`, src: n => `its chapter ${n}`, here: 'this page', step: n => `step ${n}`, srcStep: n => `its step ${n}` },
+  zh: { aria: '页面位置', home: '首页', bl: '被这些页面引用', rel: '相关页面', ch: n => `第 ${n} 章`, src: n => `该文第 ${n} 章`, here: '本页', step: n => `第 ${n} 步`, srcStep: n => `该课第 ${n} 步`,
+       srcNamed: s => `该课「${s}」`, hereNamed: s => `本页「${s}」`, cut: 16 },
+  en: { aria: 'Breadcrumb', home: 'Home', bl: 'Linked from', rel: 'Related pages', ch: n => `chapter ${n}`, src: n => `its chapter ${n}`, here: 'this page', step: n => `step ${n}`, srcStep: n => `its step ${n}`,
+       srcNamed: s => `its “${s}”`, hereNamed: s => `this page’s “${s}”`, cut: 30 },
 };
 // A lesson may print its sections in another order than its anchors run, and then declares the printed numbers in
 // page.json ("stepNumbers": {"6": 7, …}; scripts/lib/registry.cjs). Labels have to name what the reader sees.
 const stepNo = (anchor, numbers) => { const n = anchor.replace(/^step/, ''); return (numbers && numbers[n] != null) ? numbers[n] : n; };
-// The source side of a backlink row: an essay chapter (chN, 该文第 N 章) or a lesson step (stepN, 该课第 N 步; Phase 3).
-// `numbers` is the stepNumbers map of the page the link points INTO.
-const srcLabel = (t, from, numbers) => (/^step\d+$/.test(from) ? t.srcStep(stepNo(from, numbers)) : /^ch?\d+$/.test(from) ? t.src(from.replace(/^ch?/, '')) : '#' + from);
+// A label names a section of a page, so it has to say what that page shows there. Most lessons print no step
+// numbers at all - their sections carry a heading and a menu entry and nothing else - and then a number names
+// something the reader cannot find: such labels quote the section's own menu entry instead (scripts/lib/sections.cjs).
+// A long entry is cut at its first break ("1 Discounting: what future money is worth today" -> "1 Discounting"),
+// then, if it is still long, at a word boundary, so that a row of labels stays a row.
+function shortName(s, t) {
+  let out = String(s == null ? '' : s).trim();
+  const brk = out.search(/[:：·—(（,，;；]/);
+  if (brk > 0 && out.slice(0, brk).trim().length >= 2) out = out.slice(0, brk).trim();
+  if (out.length > t.cut) {
+    const head = out.slice(0, t.cut);
+    const sp = head.lastIndexOf(' ');
+    out = (sp > t.cut * 0.5 ? head.slice(0, sp) : head).trim() + '…';
+  }
+  return out;
+}
+// The printed number of a section, or null when the page prints none beside it.
+function shownNumber(dir, anchor, numbers, lang) {
+  const n = anchor.replace(/^step/, '');
+  if (numbers && numbers[n] != null) return numbers[n];
+  if (!dir) return Number(n);                                 // no sources to read: keep the anchor's own number
+  const info = sections.sectionsOf(dir, lang).get(anchor);
+  if (!info) return Number(n);
+  return info.num;
+}
+function sectionName(dir, anchor, lang, t) {
+  const info = dir ? sections.sectionsOf(dir, lang).get(anchor) : null;
+  return info && info.nav ? shortName(info.nav, t) : '';
+}
+/* The source side of a backlink row: an essay chapter (chN, 该文第 N 章) or a lesson section (stepN: its printed
+ * number, 该课第 N 步, or else its menu entry, 该课「两波相加」). `dir` is the directory of the page the link points
+ * INTO, `numbers` its stepNumbers map. Returns '' when the section can be named neither way: the row then carries
+ * the page title alone. */
+const srcLabel = (t, from, numbers, dir, lang) => {
+  if (/^step\d+$/.test(from)) {
+    const n = shownNumber(dir, from, numbers, lang);
+    if (n !== null) return t.srcStep(n);
+    const s = sectionName(dir, from, lang, t);
+    return s ? t.srcNamed(s) : '';
+  }
+  return /^ch?\d+$/.test(from) ? t.src(from.replace(/^ch?/, '')) : '#' + from;
+};
+/* The same for a section of the page being built ("本页第 2 步" / "本页「两波相加」"). */
+const hereLabel = (t, to, numbers, dir, lang, l) => {
+  if (/^step\d+$/.test(to)) {
+    const n = shownNumber(dir, to, numbers, lang);
+    if (n !== null) return `${t.here}${l === 'zh' ? '' : ' '}${t.step(n)}`;
+    const s = sectionName(dir, to, lang, t);
+    if (s) return t.hereNamed(s);
+  }
+  return `${t.here}${l === 'zh' ? '' : ' '}#${to}`;
+};
 const RUNTIME = /\{[a-zA-Z_][\w]*\}/g, HAS_RUNTIME = /\{[a-zA-Z_][\w]*\}/;
 
 function readJson(f) { return JSON.parse(fs.readFileSync(f, 'utf8')); }
@@ -862,8 +914,9 @@ function buildEssay(dir, opts = {}) {
       BL.forEach((r, i) => {
         const href = relHref(page.path, r.p.path), groups = new Map();
         for (const x of r.links) { const g = groups.get(x.from || '') || []; if (x.to && !g.includes(x.to)) g.push(x.to); groups.set(x.from || '', g); }
-        const parts = [...groups].map(([from, tos]) => (from ? `<a href="${href}#${from}">${srcLabel(t, from, r.p.stepNumbers)}</a>` : '') +
-          (tos.length ? (from ? ' → ' : '→ ') + tos.map(to => `<a href="#${to}">${t.here}${l === 'zh' ? '' : ' '}${chapNo(to) ? t.ch(chapNo(to)) : '#' + to}</a>`).join(l === 'zh' ? '、' : ', ') : ''));
+        const srcDir = site.dirOf(r.p), lab = from => srcLabel(t, from, r.p.stepNumbers, srcDir, l);
+        const parts = [...groups].map(([from, tos]) => (from && lab(from) ? `<a href="${href}#${from}">${lab(from)}</a>` : '') +
+          (tos.length ? (from && lab(from) ? ' → ' : '→ ') + tos.map(to => `<a href="#${to}">${t.here}${l === 'zh' ? '' : ' '}${chapNo(to) ? t.ch(chapNo(to)) : '#' + to}</a>`).join(l === 'zh' ? '、' : ', ') : ''));
         add('site.bl.' + (i + 1), `<a href="${href}">${titleOf(r.p, l)}</a>` + (parts.some(Boolean) ? (l === 'zh' ? '：' : ': ') + parts.filter(Boolean).join(l === 'zh' ? '；' : '; ') : ''));
       });
     }
@@ -1008,5 +1061,5 @@ module.exports = { markUrgent,
   fillLayout, buildEssay, migratedPages, TemplateError, esc, prefill, unprefill, scanLinks, scanBacklinks, isTemplateDir,
   compileLang, loadBindings,
   svgLabels, labelRoom, emWidth, plainText,
-  CHROME_TEXT, srcLabel, provenanceLabel, siteNavIncludes, keyOwnFiles, cacheKeyFor, OWN_FILE, readJson, splitTrail, CJK, reEsc, RUNTIME, HAS_RUNTIME,
+  CHROME_TEXT, srcLabel, hereLabel, shortName, provenanceLabel, siteNavIncludes, keyOwnFiles, cacheKeyFor, OWN_FILE, readJson, splitTrail, CJK, reEsc, RUNTIME, HAS_RUNTIME,
 };

@@ -362,7 +362,7 @@ window.ESSAY_COPY.en = {
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../../../biology/cells/enzymes/\">Enzymes: How They Work, What Affects Them, Enzyme Units</a>: <a href=\"../../../biology/cells/enzymes/#step2\">its step 2</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.2": "<a href=\"../../../biology/cells/how-cells-make-energy/\">Cellular Respiration Explained: How Cells Turn Food into ATP</a>: <a href=\"../../../biology/cells/how-cells-make-energy/#ch8\">its chapter 8</a> → <a href=\"#ch4\">this page chapter 4</a>",
-  "site.bl.3": "<a href=\"../../../biology/ecology/logistic-growth/\">S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)</a>: <a href=\"../../../biology/ecology/logistic-growth/#step9\">its step 9</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.3": "<a href=\"../../../biology/ecology/logistic-growth/\">S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)</a>: <a href=\"../../../biology/ecology/logistic-growth/#step9\">its “Q&A”</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.4": "<a href=\"../why-browning-tastes-good/\">Why Browned Food Tastes Better</a>: <a href=\"../why-browning-tastes-good/#ch3\">its chapter 3</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.5": "<a href=\"../why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../why-cooking-times-vary/#ch2\">its chapter 2</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.6": "<a href=\"../../flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../flavor/how-soy-sauce-gets-its-flavor/#ch4\">its chapter 4</a> → <a href=\"#ch6\">this page chapter 6</a>",

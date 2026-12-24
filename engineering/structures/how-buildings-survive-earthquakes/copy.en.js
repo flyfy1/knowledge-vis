@@ -338,7 +338,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.cat": "Engineering & Control",
   "site.crumb.sub": "Structural Engineering",
   "site.bl.title": "Linked from",
-  "site.bl.1": "<a href=\"../../../earth/geo/seismic-waves/\">Seismic Waves: P, S and L Waves, and What They Reveal</a>: <a href=\"../../../earth/geo/seismic-waves/#step5\">its step 5</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.1": "<a href=\"../../../earth/geo/seismic-waves/\">Seismic Waves: P, S and L Waves, and What They Reveal</a>: <a href=\"../../../earth/geo/seismic-waves/#step5\">its “Read a trace”</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.2": "<a href=\"../../../earth/geo/what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../../../earth/geo/what-magnitude-means/#ch3\">its chapter 3</a> → <a href=\"#ch2\">this page chapter 2</a>; <a href=\"../../../earth/geo/what-magnitude-means/#ch4\">its chapter 4</a> → <a href=\"#ch11\">this page chapter 11</a>",
   "site.bl.3": "<a href=\"../../materials/why-concrete-hardens/\">Why Does Concrete Harden, and Why Does It Crack?</a>: <a href=\"../../materials/why-concrete-hardens/#ch6\">its chapter 6</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.4": "<a href=\"../why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../why-bridges-stand/#ch6\">its chapter 6</a> → <a href=\"#ch9\">this page chapter 9</a>",

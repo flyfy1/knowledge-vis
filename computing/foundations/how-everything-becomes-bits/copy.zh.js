@@ -358,7 +358,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.sub": "计算基础",
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../from-truth-tables-to-an-alu/\">从一张真值表到一台运算器</a>",
-  "site.bl.2": "<a href=\"../../../signal/sampling/sampling/\">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>：<a href=\"../../../signal/sampling/sampling/#step8\">该课第 8 步</a>",
+  "site.bl.2": "<a href=\"../../../signal/sampling/sampling/\">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>：<a href=\"../../../signal/sampling/sampling/#step8\">该课「怎样选」</a>",
   "site.bl.3": "<a href=\"../../../tech/devices/how-qr-codes-work/\">二维码原理：为什么脏了一块还能扫出来</a>：<a href=\"../../../tech/devices/how-qr-codes-work/#ch4\">该文第 4 章</a> → <a href=\"#ch5\">本页第 5 章</a>、<a href=\"#ch6\">本页第 6 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/entropy/\">熵 · 惊讶的平均值</a>",

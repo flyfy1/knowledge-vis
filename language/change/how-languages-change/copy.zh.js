@@ -346,7 +346,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.cat": "语言与语言学",
   "site.crumb.sub": "语言变化",
   "site.bl.title": "被这些页面引用",
-  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">种群增长曲线：S 形曲线和 J 形曲线的区别</a>：<a href=\"../../../biology/ecology/logistic-growth/#step9\">该课第 9 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">种群增长曲线：S 形曲线和 J 形曲线的区别</a>：<a href=\"../../../biology/ecology/logistic-growth/#step9\">该课「问答」</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.2": "<a href=\"../../../biology/ecology/natural-selection/\">自然选择 · 胡椒蛾的颜色为什么翻转</a>：<a href=\"../../../biology/ecology/natural-selection/#step1\">该课第 1 步</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.3": "<a href=\"../../../history/evidence/how-carbon-dating-works/\">碳 14 测年法的原理：能测多老，误差有多大</a>：<a href=\"../../../history/evidence/how-carbon-dating-works/#ch11\">该文第 11 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.4": "<a href=\"../../../history/states/how-the-keju-selected-officials/\">科举制度：考试流程、录取率和谁考得上</a>：<a href=\"../../../history/states/how-the-keju-selected-officials/#ch3\">该文第 3 章</a>",

@@ -346,7 +346,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.cat": "Language & Linguistics",
   "site.crumb.sub": "Language Change",
   "site.bl.title": "Linked from",
-  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)</a>: <a href=\"../../../biology/ecology/logistic-growth/#step9\">its step 9</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)</a>: <a href=\"../../../biology/ecology/logistic-growth/#step9\">its “Q&A”</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.2": "<a href=\"../../../biology/ecology/natural-selection/\">Natural Selection · Why the Peppered Moth Flipped Colour</a>: <a href=\"../../../biology/ecology/natural-selection/#step1\">its step 1</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.3": "<a href=\"../../../history/evidence/how-carbon-dating-works/\">How Does Carbon Dating Work, and How Accurate Is It?</a>: <a href=\"../../../history/evidence/how-carbon-dating-works/#ch11\">its chapter 11</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.4": "<a href=\"../../../history/states/how-the-keju-selected-officials/\">The Chinese Imperial Examination (Keju): How It Worked and Who Passed</a>: <a href=\"../../../history/states/how-the-keju-selected-officials/#ch3\">its chapter 3</a>",

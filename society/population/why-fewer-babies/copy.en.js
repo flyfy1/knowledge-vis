@@ -358,7 +358,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.cat": "Society & Collective Choice",
   "site.crumb.sub": "Population & Family",
   "site.bl.title": "Linked from",
-  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)</a>: <a href=\"../../../biology/ecology/logistic-growth/#step9\">its step 9</a>",
+  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)</a>: <a href=\"../../../biology/ecology/logistic-growth/#step9\">its “Q&A”</a>",
   "site.bl.2": "<a href=\"../../../history/economy/what-the-columbian-exchange-changed/\">What Was the Columbian Exchange? Crops, Diseases and People After 1492</a>: <a href=\"../../../history/economy/what-the-columbian-exchange-changed/#ch7\">its chapter 7</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.3": "<a href=\"../../cities/why-cities-grow/\">Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason?</a>: <a href=\"../../cities/why-cities-grow/#ch10\">its chapter 10</a>",
   "site.bl.4": "<a href=\"../../religion/how-religions-spread/\">Major World Religions: How They Spread, and How Many Follow Each</a>: <a href=\"../../religion/how-religions-spread/#ch9\">its chapter 9</a> → <a href=\"#ch5\">this page chapter 5</a>, <a href=\"#ch4\">this page chapter 4</a>, <a href=\"#ch9\">this page chapter 9</a>",

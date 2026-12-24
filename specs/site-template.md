@@ -358,7 +358,26 @@ label (runtime translates `data-i18n-aria`) is left alone.
 
 **Backlinks.** A link in a lesson is credited to its step: the linked-from row on the target reads
 `《课名》：该课第 N 步 → 本页第 M 章` / `Title: its step N → this page chapter M`, and a lesson's own linked-from block
-names steps (`本页第 N 步` / `this page step N`). A link inside a step's `::: html` partial (`figures/<name>.html`) is
+names steps (`本页第 N 步` / `this page step N`).
+
+A label has to name something the reader finds on the page it points into, so it says what that page prints beside
+the section (`scripts/lib/sections.cjs`, read from the target's `content.<lang>.md`, or from its hand-written
+`index.html` where there is none - never from a built page, so that a `--all` run does not depend on build order):
+
+- the section's kicker prints a number (`第 6 步 · 小结`, `第 2 / 6 · 电容`, `STEP 2 · 平衡态`, `Step 2 · Capacitors`)
+  and the label names that number. A lesson that prints its sections in another order than its anchors run declares
+  the printed numbers in `page.json` (`"stepNumbers": {"6": 7}`);
+- the section prints no number - most lessons print none, carrying a heading and a menu entry and nothing else -
+  and the label quotes the menu entry instead: `该课「两波相加」`, `its “Adding two waves”`, `本页「小结」`. A long
+  entry is cut at its first break (`1 Discounting: what future money is worth today` → `1 Discounting`) and then at
+  a word boundary, so that a row of labels stays a row.
+
+`tests/step-labels.cjs` fails on a label that names a number its target does not print, and on a quoted name the
+target does not use. Before 2026-12-24 every label named a number: 2,936 of the 4,564 named one that was nowhere on
+the page they point into, and 54 of those contradicted a number the menu does print (frozen-bubble's `#step1` is
+`02 看冰晶移动`).
+
+A link inside a step's `::: html` partial (`figures/<name>.html`) is
 credited to the step that names the partial, like a keyed paragraph (`scanLinks`, template.cjs). Until the Phase 3a
 review it was not: about 37 links in the 17 converted lessons' partials (mostly the step-6 "where next" cards) gave
 source-less rows (`《课名》：→ 本页第 N 步`), next to a credited row for the same target in kalman ↔ eigenvectors.
