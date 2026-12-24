@@ -1,0 +1,21 @@
+<figure class="lab" id="lab7">
+  <h3 data-i18n="ch7.model.title"></h3>
+  <p class="how" data-i18n="ch7.model.how"></p>
+  <div class="ctl">
+    <div class="seg" role="radiogroup" data-i18n-aria="ch7.ctl.l"><span class="lbl" data-i18n="ch7.ctl.l"></span><label><input type="radio" name="c7l" value="L"><span>L</span></label><label><input type="radio" name="c7l" value="M" checked><span>M</span></label><label><input type="radio" name="c7l" value="Q"><span>Q</span></label><label><input type="radio" name="c7l" value="H"><span>H</span></label></div>
+    <div class="seg" role="radiogroup" data-i18n-aria="ch7.ctl.k"><span class="lbl" data-i18n="ch7.ctl.k"></span><label><input type="radio" name="c7k" value="dark" checked><span data-i18n="ch7.opt.dark"></span></label><label><input type="radio" name="c7k" value="light"><span data-i18n="ch7.opt.light"></span></label><label><input type="radio" name="c7k" value="specks"><span data-i18n="ch7.opt.specks"></span></label></div>
+    <label class="rng"><span data-i18n="ch7.ctl.s"></span><input type="range" id="c7S" min="1" max="20" step="1" value="8"><output id="c7So" for="c7S"></output></label>
+    <label class="rng"><span data-i18n="ch7.ctl.x"></span><input type="range" id="c7X" min="0" max="29" step="0.5" value="18"><output id="c7Xo" for="c7X"></output></label>
+    <label class="rng"><span data-i18n="ch7.ctl.y"></span><input type="range" id="c7Y" min="0" max="29" step="0.5" value="17"><output id="c7Yo" for="c7Y"></output></label>
+  </div>
+  <div class="btns"><button type="button" class="btn" id="c7Mid" data-i18n="ch7.btn.mid"></button><button type="button" class="btn" id="c7Cor" data-i18n="ch7.btn.corner"></button><button type="button" class="btn" id="c7New" data-i18n="ch7.btn.new"></button></div>
+  <canvas class="cv tall" id="c7Cv" role="img" data-i18n-aria="ch7.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch7.read.a"></span><b id="c7A" class=""></b></div>
+    <div><span data-i18n="ch7.read.w"></span><b id="c7W" class="r"></b></div>
+    <div><span data-i18n="ch7.read.b"></span><b id="c7B" class="r"></b></div>
+    <div><span data-i18n="ch7.read.c"></span><b id="c7C" class="c"></b></div>
+    <div><span data-i18n="ch7.read.r"></span><b id="c7R" class="g"></b></div>
+  </div>
+  <p class="say" id="c7Say" aria-live="polite"></p>
+</figure>

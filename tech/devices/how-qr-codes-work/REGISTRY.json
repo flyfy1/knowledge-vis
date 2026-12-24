@@ -1,0 +1,224 @@
+{
+  "slug": "how-qr-codes-work",
+  "path": "tech/devices/how-qr-codes-work/",
+  "category": "tech",
+  "subtopic": "devices",
+  "stage": "senior",
+  "title": {
+    "zh": "二维码原理：为什么脏了一块还能扫出来",
+    "en": "How Do QR Codes Work, and How Much Can Be Damaged?"
+  },
+  "desc": {
+    "zh": "二维码靠三个大方框定位，把文字写成黑白格，再多写一些备用的格子，所以脏了一块还能读。六个能动手的模型：生成真的二维码、弄脏它、摆正它，讲清 L、M、Q、H 四个等级，以及扫码前看什么。",
+    "en": "How QR codes work: three corner squares to find it, text turned into dots, and spare dots that repair damage. Make a real code, dirty it, see when it fails."
+  },
+  "tags": [
+    {
+      "zh": "二维码",
+      "en": "QR Codes"
+    },
+    {
+      "zh": "纠错码",
+      "en": "Error Correction"
+    },
+    {
+      "zh": "条码",
+      "en": "Barcodes"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "qr-finder-timing-patterns",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "二维码的三个大方框：1:1:3:1:1",
+        "en": "QR finder patterns: the 1:1:3:1:1 squares"
+      },
+      "desc": {
+        "zh": "不管从哪个方向穿过大方框的中心，黑白长度都是 1:1:3:1:1，机器靠它找到码；节拍线数出格数。",
+        "en": "Any line through the middle of a corner square crosses black and white in the ratio 1:1:3:1:1, which is how a scanner finds the code. Timing lines count the squares."
+      },
+      "aliases": {
+        "zh": [
+          "二维码三个角的方框",
+          "二维码定位图案",
+          "二维码为什么有三个大方块"
+        ],
+        "en": [
+          "QR finder pattern",
+          "what are the three squares in a QR code",
+          "QR timing pattern"
+        ]
+      },
+      "relatedPages": [
+        "how-everything-becomes-bits"
+      ]
+    },
+    {
+      "id": "qr-perspective-sampling",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "歪着拍的二维码怎么摆正",
+        "en": "Straightening a tilted QR code: the homography"
+      },
+      "desc": {
+        "zh": "四个点就能算回一张近大远小的网格，每格取一个样；弯的面不服从这个规律。",
+        "en": "Four points fix the grid of a flat code seen at an angle, and each square is sampled once. A bent surface breaks the rule."
+      },
+      "aliases": {
+        "zh": [
+          "二维码斜着为什么能扫",
+          "单应变换",
+          "透视校正"
+        ],
+        "en": [
+          "homography",
+          "perspective correction",
+          "scan QR code at an angle"
+        ]
+      },
+      "relatedPages": [
+        "how-perspective-works",
+        "linear-transform",
+        "sampling"
+      ]
+    },
+    {
+      "id": "qr-data-encoding-modes",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "二维码怎样把文字写成格子",
+        "en": "How text becomes a QR code"
+      },
+      "desc": {
+        "zh": "内容按数字、大写字母或任意文字三种写法变成 0 和 1，8 个一组成码字，再沿两格宽的路线填进去。",
+        "en": "Text is written as bits in digit, capital-letter or byte mode, grouped into codewords of eight and laid along a path two squares wide."
+      },
+      "aliases": {
+        "zh": [
+          "二维码生成原理",
+          "二维码编码规则",
+          "二维码里存了什么"
+        ],
+        "en": [
+          "how QR codes store data",
+          "QR code encoding",
+          "QR code versions"
+        ]
+      },
+      "relatedPages": [
+        "how-everything-becomes-bits"
+      ]
+    },
+    {
+      "id": "qr-error-correction-levels",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "二维码纠错等级 L、M、Q、H",
+        "en": "QR code error correction levels L, M, Q and H"
+      },
+      "desc": {
+        "zh": "四个等级大约能救回 7%、15%、25%、30% 的码字。数的是码字，不是面积，而且大码要分组算。",
+        "en": "The four levels recover about 7%, 15%, 25% and 30% of codewords. That is not area, and larger codes repair in separate groups."
+      },
+      "aliases": {
+        "zh": [
+          "二维码纠错等级",
+          "二维码容错率",
+          "二维码能遮住多少",
+          "二维码中间为什么能放图标"
+        ],
+        "en": [
+          "QR code error correction level",
+          "how much of a QR code can be covered",
+          "how much of a QR code can be damaged",
+          "QR code with logo"
+        ]
+      },
+      "relatedPages": [
+        "how-much-a-wire-can-carry",
+        "inside-a-phone"
+      ]
+    },
+    {
+      "id": "qr-masking",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "二维码的花纹（掩码）",
+        "en": "QR code masking and penalty scores"
+      },
+      "desc": {
+        "zh": "写好的格子要再盖一层花纹，打散大片同色和假的大方框；八种都试，选扣分最少的。",
+        "en": "A regular pattern is laid over the squares to break up plain areas and false corner squares. All eight are scored and the lowest wins."
+      },
+      "aliases": {
+        "zh": [
+          "二维码掩码",
+          "二维码为什么看起来乱"
+        ],
+        "en": [
+          "QR code mask pattern",
+          "QR mask penalty",
+          "why do QR codes look random"
+        ]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "qr-link-fraud",
+      "anchor": "#ch11",
+      "title": {
+        "zh": "扫码诈骗与看网址",
+        "en": "QR code scams and checking the address"
+      },
+      "desc": {
+        "zh": "码只是一段字，危险在它带你去的页面。看码、看网址最右边的主人、看它要什么。",
+        "en": "A code is only text; the risk is the page behind it. Check the code, the owner at the right-hand end of the address, and what the page asks for."
+      },
+      "aliases": {
+        "zh": [
+          "扫码诈骗",
+          "扫二维码安全吗",
+          "怎么识别假二维码"
+        ],
+        "en": [
+          "QR code scam",
+          "quishing",
+          "are QR codes safe",
+          "how to check a QR code"
+        ]
+      },
+      "relatedPages": [
+        "how-web-login-works"
+      ]
+    },
+    {
+      "id": "two-dimensional-code-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "二维码的前沿（2026）",
+        "en": "The frontier of two-dimensional codes (2026)"
+      },
+      "desc": {
+        "zh": "收银台到 2027 年底要能读二维的码，长方形的 rMQR 已成标准，付款用一次性的动态码，真伪仍没有通用办法。",
+        "en": "Checkouts aim to read 2D codes by the end of 2027, rectangular rMQR is a standard, payments use one-time codes, and there is still no common proof of origin."
+      },
+      "aliases": {
+        "zh": [
+          "动态码和静态码的区别",
+          "长方形二维码"
+        ],
+        "en": [
+          "rMQR code",
+          "GS1 Sunrise 2027",
+          "dynamic vs static QR code"
+        ]
+      },
+      "relatedPages": []
+    }
+  ]
+}
