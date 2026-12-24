@@ -1,0 +1,24 @@
+<figure class="lab" id="lab6">
+  <h3 data-i18n="ch6.model.title"></h3>
+  <p class="how" data-i18n="ch6.model.how"></p>
+  <div class="ctl">
+    <span class="seg" role="radiogroup" data-i18n-aria="ch6.ctl.s"><span class="lbl" data-i18n="ch6.ctl.s"></span>
+      <label><input type="radio" name="c6s" value="none"><span data-i18n="ch6.opt.none"></span></label>
+      <label><input type="radio" name="c6s" value="wire"><span data-i18n="ch6.opt.wire"></span></label>
+      <label><input type="radio" name="c6s" value="two12" checked><span data-i18n="ch6.opt.two12"></span></label>
+      <label><input type="radio" name="c6s" value="two16"><span data-i18n="ch6.opt.two16"></span></label>
+      <label><input type="radio" name="c6s" value="three16"><span data-i18n="ch6.opt.three16"></span></label>
+    </span>
+    <label class="rng"><span data-i18n="ch6.ctl.p"></span><input type="range" id="c6P" min="0" max="7" step="0.1" value="1.6"><output id="c6Po" for="c6P"></output></label>
+  </div>
+  <figure class="shot"><canvas class="cv mid" id="c6Cv" role="img" data-i18n-aria="ch6.cv.aaria"></canvas><figcaption data-i18n="ch6.cv.a"></figcaption></figure>
+  <div class="read">
+    <div><span data-i18n="ch6.read.c"></span><b id="c6C" class="c"></b></div>
+    <div><span data-i18n="ch6.read.s"></span><b id="c6S" class="g"></b></div>
+    <div><span data-i18n="ch6.read.z"></span><b id="c6Z" class="r"></b></div>
+    <div><span data-i18n="ch6.read.f"></span><b id="c6F" class="n"></b></div>
+  </div>
+  <p class="say" id="c6Say" aria-live="polite"></p>
+  <p class="lim" data-i18n="ch6.model.limit"></p>
+  <p class="lim not" data-i18n="lab.not"></p>
+</figure>

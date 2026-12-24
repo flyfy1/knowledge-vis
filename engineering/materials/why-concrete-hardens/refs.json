@@ -1,0 +1,85 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-concrete-hardens",
+ "refs": [
+  {
+   "from": "ch2.p1",
+   "to": "which-way-reactions-go",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "how-rocks-form",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p4",
+   "to": "reaction-rates",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "why-bridges-stand",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "materials-science",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch7.p7",
+   "to": "why-3d-prints-fail",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "electrochemistry",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "random-walks",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch9.p1",
+   "to": "why-bridges-stand",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch10.o2",
+   "to": "what-carbon-should-cost",
+   "anchor": "ch3"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "reaction-rates",
+  "which-way-reactions-go",
+  "why-bridges-stand",
+  "materials-science",
+  "electrochemistry",
+  "random-walks",
+  "what-carbon-should-cost",
+  "why-the-planet-warms"
+ ],
+ "bindings": [
+  "ch3.h28",
+  "ch3.h3",
+  "ch3.rise3",
+  "ch4.s40",
+  "ch4.s50",
+  "ch4.s60",
+  "ch4.drop",
+  "ch5.a28",
+  "ch5.c28",
+  "ch5.w28",
+  "ch6.p12",
+  "ch8.d25",
+  "ch8.d100",
+  "ch10.stone",
+  "ch10.fire",
+  "ch10.fcut"
+ ]
+}
