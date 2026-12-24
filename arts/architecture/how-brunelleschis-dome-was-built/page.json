@@ -1,0 +1,32 @@
+{
+  "slug": "how-brunelleschis-dome-was-built",
+  "kind": "essay",
+  "category": "arts",
+  "subtopic": "architecture",
+  "stage": "senior",
+  "path": "arts/architecture/how-brunelleschis-dome-was-built/",
+  "tags": [
+    { "zh": "建筑", "en": "Architecture" },
+    { "zh": "穹顶", "en": "Domes" },
+    { "zh": "文艺复兴", "en": "Renaissance" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-24",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224a",
+  "dynamicKeys": {
+    "u": ["deg", "m", "kg", "n", "min", "kj", "pct", "w"],
+    "ch3": ["count", "wt", "nil"],
+    "ch3.say": ["empty", "rough", "open", "closed"],
+    "ch4": ["over"],
+    "ch4.say": ["hold", "edge", "slide"],
+    "ch5": ["count", "nil"],
+    "ch5.say": ["start", "bare", "ring", "part", "shut"],
+    "ch7": ["press", "pull", "nil", "part"],
+    "ch7.say": ["press", "pull", "cut"],
+    "ch8.cv": ["in", "out"],
+    "ch8.say": ["ok", "slow", "swap", "none"]
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }]
+}
