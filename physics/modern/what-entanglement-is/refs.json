@@ -68,15 +68,52 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-quantum-computers-do",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch9"
+    },
+    {
+     "from": "ch3",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "a-secret-in-public",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "relativity",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "hypothesis-testing",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
   "quantum-basics",
-  "what-quantum-computers-do",
   "what-travels-through-empty-space",
-  "hypothesis-testing",
-  "binomial-normal",
-  "relativity",
-  "a-secret-in-public"
+  "binomial-normal"
  ],
  "bindings": [
   "q.rate",

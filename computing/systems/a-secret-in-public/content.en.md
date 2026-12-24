@@ -734,7 +734,7 @@ ML-KEM (FIPS 203) turns this idea into something usable. The elements of s, e an
 ::: prose ch9-6
 The byte counts come from FIPS 203's formulas (public key 384k + 32, ciphertext 32(k·d<sub>u</sub> + d<sub>v</sub>)), and match the constants in the Go standard library's implementation. Security levels 1, 3 and 5 mean at least as hard as breaking AES-128, AES-192 and AES-256 respectively. All three produce a 32-byte shared key in the end. {#ch9.tcap .tcap}
 
-Compared with elliptic curves, the cost is size: an X25519 public key is only 32 bytes, while ML-KEM-768 needs 1,184 bytes for its public key and 1,088 bytes for its ciphertext. This is what the “figures of merit” in the next chapter look at. {#ch9.p6}
+Compared with elliptic curves, the cost is size: an X25519 public key is only 32 bytes, while ML-KEM-768 needs 1,184 bytes for its public key and 1,088 bytes for its ciphertext. This is what the “figures of merit” in the next chapter look at. Another route uses physics, not a hard problem, to share keys; see [[what-entanglement-is#ch10|Quantum Entanglement Explained, chapter 10]]. {#ch9.p6}
 
 The dimensions on this page go up to 32, while ML-KEM-768 is 768-dimensional. The page's noise, modulus and sample counts were chosen to make decryption errors visible, and are not any standard parameters. The “predicted error rate” in the readout is a normal approximation, good only to an order of magnitude when the probability is very small. Regev's original scheme encrypts only 1 bit at a time and has no FO transform, so it does not resist active attacks. {#ch9.limit .take}
 :::

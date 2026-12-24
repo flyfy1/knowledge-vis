@@ -450,6 +450,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-volcanoes-erupt",
   "why-things-keep-spinning",
   "how-buildings-survive-earthquakes",
+  "what-entanglement-is",
   "scarcity-moves"
 ];
 
@@ -3416,6 +3417,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "广义相对论的通俗解释：高处的钟为什么走得快、快多少，为什么这一点点时间差就足以让苹果落地，时空弯曲是什么意思，爱因斯坦方程说了什么，以及水星、1919 年日食和原子钟怎样检验它。", en: "General relativity explained simply. How much faster clocks run higher up, why slow time makes an apple fall, what curved spacetime means, and how it was tested." },
     tags: [{ zh: "广义相对论", en: "General Relativity" }, { zh: "引力", en: "Gravity" }, { zh: "时间膨胀", en: "Time Dilation" }, { zh: "长文", en: "Long-form Essay" }],
     category: "physics", subtopic: "modern", stage: "senior", status: "live", path: "physics/modern/how-gravity-bends-time/", created: "2026-12-24"
+  },
+  {
+    slug: "what-entanglement-is",
+    title: { zh: "量子纠缠是什么意思：两个粒子是不是事先商量好的", en: "Quantum Entanglement Explained: Did the Two Particles Agree in Advance?" },
+    desc: { zh: "量子纠缠的通俗解释：从一个可以自己玩的纸牌游戏开始，看事先商量为什么最多赢 75%，纠缠的粒子为什么能赢 85%，贝尔定理排除了什么，为什么仍然不能超光速传信，以及它现在有什么用。", en: "Quantum entanglement explained with a card game you can play. Why no agreed plan beats 75%, why entangled pairs win 85%, and why they still can’t send a message." },
+    tags: [{ zh: "量子力学", en: "Quantum Mechanics" }, { zh: "贝尔定理", en: "Bell’s Theorem" }, { zh: "概率", en: "Probability" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "physics", subtopic: "modern", stage: "senior", status: "live", path: "physics/modern/what-entanglement-is/", created: "2026-12-24"
   },
   {
     slug: "why-fusion-is-hard",

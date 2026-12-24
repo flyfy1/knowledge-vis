@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2116 个概念 · 3655 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2123 个概念 · 3666 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2826,6 +2826,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 简谐振动 / Harmonic motion | https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion | — |
 | 画面投影：隔着一扇窗，用一只眼看 / Projection onto a picture plane: one window, one eye | ../arts/visual/how-perspective-works/#ch1 | how-perspective-works |
 | 抛体与圆周 / Projectiles & Circular Motion | ../physics/mechanics/projectile-circular/#step4 | projectile-circular#step4 |
+| 纠缠态 / The entangled state | ../physics/modern/what-entanglement-is/#ch3 | what-entanglement-is |
 | 节奏、节拍与拍号 / Rhythm, beat, metre and time signatures | ../arts/music/why-rhythm-moves-us/#ch3 | why-rhythm-moves-us |
 | 地震波探地心 / Seismic Waves Probing the Earth’s Core | ../earth/geo/seismic-waves/#step3 | seismic-waves#step3 |
 | 天空光是被空气拐弯的阳光 / Skylight is sunlight scattered by air | ../physics/optics/why-the-sky-is-blue/#ch1 | why-the-sky-is-blue |
@@ -2838,6 +2839,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 色度图与颜色空间：品红为什么不在彩虹里 / The chromaticity diagram and colour spaces: why magenta is not in the rainbow | ../arts/colour/what-colour-is/#ch2 | what-colour-is |
 | 连贯剪辑与切的种类 / Continuity editing and types of cuts | ../arts/film/how-film-editing-works/#ch3 | how-film-editing-works |
 | 下落是自己的钟走得最多的路 / Free fall as the path of most own time | ../physics/modern/how-gravity-bends-time/#ch5 | how-gravity-bends-time |
+| 隐变量：每个粒子自带的纸条 / Hidden variables: the note each particle might carry | ../physics/modern/what-entanglement-is/#ch4 | what-entanglement-is |
 | 瑞利散射的 1/λ⁴ 定律 / Rayleigh's 1/λ⁴ law | ../physics/optics/why-the-sky-is-blue/#ch2 | why-the-sky-is-blue |
 | 简单整数比与重合的泛音 / Simple ratios share harmonics | ../arts/music/why-notes-sound-good-together/#ch2 | why-notes-sound-good-together |
 | 切分音与想动的感觉 / Syncopation and groove | ../arts/music/why-rhythm-moves-us/#ch4 | why-rhythm-moves-us |
@@ -2845,6 +2847,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 加色混合与减色混合：灯越加越亮，墨越叠越暗 / Additive and subtractive mixing: lights add up, inks multiply down | ../arts/colour/what-colour-is/#ch3 | what-colour-is |
 | 180 度轴线 / The 180-degree rule | ../arts/film/how-film-editing-works/#ch4 | how-film-editing-works |
 | 拍与粗糙度 / Beats and roughness | ../arts/music/why-notes-sound-good-together/#ch3 | why-notes-sound-good-together |
+| 贝尔定理 / Bell’s theorem | ../physics/modern/what-entanglement-is/#ch5 | what-entanglement-is |
 | 泊肃叶定律：流量与半径的四次方 / Poiseuille's law: flow and the fourth power of radius | ../physics/mechanics/how-fluids-flow/#ch5 | how-fluids-flow |
 | 一点、两点、三点透视：同一种投影 / One-, two- and three-point perspective: one projection | ../arts/visual/how-perspective-works/#ch3 | how-perspective-works |
 | 复节奏 / Polyrhythm | ../arts/music/why-rhythm-moves-us/#ch5 | why-rhythm-moves-us |
@@ -2852,6 +2855,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 天空光的光谱峰在紫外 / The skylight spectrum peaks in the ultraviolet | ../physics/optics/why-the-sky-is-blue/#ch3 | why-the-sky-is-blue |
 | 时空弯曲 / Curved spacetime | ../physics/modern/how-gravity-bends-time/#ch6 | how-gravity-bends-time |
 | 力矩改变转动：力矩 = 转动惯量 × 角加速度 / Torque = moment of inertia × angular acceleration | ../physics/mechanics/why-things-keep-spinning/#ch4 | why-things-keep-spinning |
+| 贝尔实验的漏洞 / Bell tests and their loopholes | ../physics/modern/what-entanglement-is/#ch7 | what-entanglement-is |
 | 设备色域：sRGB、P3、Rec. 2020 和 RGB 到 XYZ 的矩阵 / Device gamuts: sRGB, P3, Rec. 2020 and the RGB-to-XYZ matrix | ../arts/colour/what-colour-is/#ch4 | what-colour-is |
 | 不协和曲线 / The dissonance curve | ../arts/music/why-notes-sound-good-together/#ch4 | why-notes-sound-good-together |
 | 剪辑盲与变化盲 / Edit blindness and change blindness | ../arts/film/how-film-editing-works/#ch7 | how-film-editing-works |
@@ -2864,6 +2868,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 为什么天不是紫的：眼睛的三种视锥 / Why the sky isn't violet: the eye's three cones | ../physics/optics/why-the-sky-is-blue/#ch4 | why-the-sky-is-blue |
 | 拜耳滤镜、去马赛克与白平衡 / Bayer filter, demosaicing and white balance | ../arts/visual/how-a-camera-makes-a-picture/#ch8 | how-a-camera-makes-a-picture |
 | 焦距不改变透视，距离才改变：滑动变焦 / Distance, not focal length, sets perspective: the dolly zoom | ../arts/visual/how-perspective-works/#ch6 | how-perspective-works |
+| 贝尔定理之后还剩哪些解释 / What Bell’s theorem leaves open | ../physics/modern/what-entanglement-is/#ch9 | what-entanglement-is |
 | 伽马与感知亮度：为什么一半亮的灰只反射 18% / Gamma and perceived lightness: why mid-grey reflects only 18 percent | ../arts/colour/what-colour-is/#ch5 | what-colour-is |
 | 陀螺为什么不倒：进动 / Why a spinning top does not fall: precession | ../physics/mechanics/why-things-keep-spinning/#ch6 | why-things-keep-spinning |
 | 光线偏折的两半 / The two halves of light bending | ../physics/modern/how-gravity-bends-time/#ch8 | how-gravity-bends-time |
@@ -2876,12 +2881,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 边界层与阻力 / Boundary layer and drag | ../physics/mechanics/how-fluids-flow/#ch9 | how-fluids-flow |
 | 色温与色彩恒常：同一条裙子为什么有两种颜色 / Colour temperature and colour constancy: why one dress has two colours | ../arts/colour/what-colour-is/#ch6 | what-colour-is |
 | 计算摄影：连拍叠加与算出来的虚化 / Computational photography: merged bursts and synthetic blur | ../arts/visual/how-a-camera-makes-a-picture/#ch9 | how-a-camera-makes-a-picture |
+| 纠缠的用处：密钥与隐形传态 / Using entanglement: keys and teleportation | ../physics/modern/what-entanglement-is/#ch10 | what-entanglement-is |
 | 水星多转的 43 角秒 / Mercury’s extra 43 arcseconds | ../physics/modern/how-gravity-bends-time/#ch9 | how-gravity-bends-time |
 | 各地怎么数拍子 / How traditions count beats | ../arts/music/why-rhythm-moves-us/#ch10 | why-rhythm-moves-us |
 | 五度相生律与毕达哥拉斯音差 / Pythagorean tuning and the comma | ../arts/music/why-notes-sound-good-together/#ch6 | why-notes-sound-good-together |
 | 大小恒常、透视错觉与歪像 / Size constancy, perspective illusions and anamorphosis | ../arts/visual/how-perspective-works/#ch9 | how-perspective-works |
 | 头顶最蓝、地平线发白 / Deepest blue overhead, white at the horizon | ../physics/optics/why-the-sky-is-blue/#ch6 | why-the-sky-is-blue |
 | 没有力矩也能转身：猫和反作用轮 / Turning with zero angular momentum: cats and reaction wheels | ../physics/mechanics/why-things-keep-spinning/#ch8 | why-things-keep-spinning |
+| 纠缠的前沿（2026） / The entanglement frontier (2026) | ../physics/modern/what-entanglement-is/#ch11 | what-entanglement-is |
 | 剪辑的前沿 / Open questions about film editing | ../arts/film/how-film-editing-works/#ch10 | how-film-editing-works |
 | 广义相对论的边界（2026） / The limits of general relativity (2026) | ../physics/modern/how-gravity-bends-time/#ch11 | how-gravity-bends-time |
 | 米氏散射：云为什么是白的 / Mie scattering: why clouds are white | ../physics/optics/why-the-sky-is-blue/#ch7 | why-the-sky-is-blue |
@@ -4883,7 +4890,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-435 个页面拥有 2113 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+436 个页面拥有 2120 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -9460,6 +9467,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 光线偏折的两半 / The two halves of light bending | `physics/modern/how-gravity-bends-time/#ch8` |
 | 水星多转的 43 角秒 / Mercury’s extra 43 arcseconds | `physics/modern/how-gravity-bends-time/#ch9` |
 | 广义相对论的边界（2026） / The limits of general relativity (2026) | `physics/modern/how-gravity-bends-time/#ch11` |
+
+### 量子纠缠是什么意思：两个粒子是不是事先商量好的 / Quantum Entanglement Explained: Did the Two Particles Agree in Advance?
+
+`physics/modern/what-entanglement-is/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 纠缠态 / The entangled state | `physics/modern/what-entanglement-is/#ch3` |
+| 隐变量：每个粒子自带的纸条 / Hidden variables: the note each particle might carry | `physics/modern/what-entanglement-is/#ch4` |
+| 贝尔定理 / Bell’s theorem | `physics/modern/what-entanglement-is/#ch5` |
+| 贝尔实验的漏洞 / Bell tests and their loopholes | `physics/modern/what-entanglement-is/#ch7` |
+| 贝尔定理之后还剩哪些解释 / What Bell’s theorem leaves open | `physics/modern/what-entanglement-is/#ch9` |
+| 纠缠的用处：密钥与隐形传态 / Using entanglement: keys and teleportation | `physics/modern/what-entanglement-is/#ch10` |
+| 纠缠的前沿（2026） / The entanglement frontier (2026) | `physics/modern/what-entanglement-is/#ch11` |
 
 ### 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away”
 

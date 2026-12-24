@@ -25,6 +25,7 @@ Newton’s Laws of Motion
 Harmonic motion
 Projection onto a picture plane: one window, one eye
 Projectiles & Circular Motion
+The entangled state
 Rhythm, beat, metre and time signatures
 Seismic Waves Probing the Earth’s Core
 Skylight is sunlight scattered by air
@@ -37,6 +38,7 @@ Bernoulli's principle and its conditions
 The chromaticity diagram and colour spaces: why magenta is not in the rainbow
 Continuity editing and types of cuts
 Free fall as the path of most own time
+Hidden variables: the note each particle might carry
 Rayleigh's 1/λ⁴ law
 Simple ratios share harmonics
 Syncopation and groove
@@ -44,6 +46,7 @@ Vanishing points and the horizon: why parallel lines meet
 Additive and subtractive mixing: lights add up, inks multiply down
 The 180-degree rule
 Beats and roughness
+Bell’s theorem
 Poiseuille's law: flow and the fourth power of radius
 One-, two- and three-point perspective: one projection
 Polyrhythm
@@ -51,6 +54,7 @@ Shutter speed and motion blur
 The skylight spectrum peaks in the ultraviolet
 Curved spacetime
 Torque = moment of inertia × angular acceleration
+Bell tests and their loopholes
 Device gamuts: sRGB, P3, Rec. 2020 and the RGB-to-XYZ matrix
 The dissonance curve
 Edit blindness and change blindness
@@ -63,6 +67,7 @@ Swing ratio and microtiming
 Why the sky isn't violet: the eye's three cones
 Bayer filter, demosaicing and white balance
 Distance, not focal length, sets perspective: the dolly zoom
+What Bell’s theorem leaves open
 Gamma and perceived lightness: why mid-grey reflects only 18 percent
 Why a spinning top does not fall: precession
 The two halves of light bending
@@ -75,12 +80,14 @@ Average shot length
 Boundary layer and drag
 Colour temperature and colour constancy: why one dress has two colours
 Computational photography: merged bursts and synthetic blur
+Using entanglement: keys and teleportation
 Mercury’s extra 43 arcseconds
 How traditions count beats
 Pythagorean tuning and the comma
 Size constancy, perspective illusions and anamorphosis
 Deepest blue overhead, white at the horizon
 Turning with zero angular momentum: cats and reaction wheels
+The entanglement frontier (2026)
 Open questions about film editing
 The limits of general relativity (2026)
 Mie scattering: why clouds are white

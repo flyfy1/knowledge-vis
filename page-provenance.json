@@ -6151,6 +6151,21 @@
       "path": "engineering/structures/how-buildings-survive-earthquakes/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "what-entanglement-is": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-entanglement-is-20261224",
+      "kind": "original",
+      "sourceRevision": "45233a272c3e9ced4c96769026ba9b9e19f99408",
+      "previousSourceRevision": "45233a272c3e9ced4c96769026ba9b9e19f99408",
+      "scope": {
+        "zh": "整篇长文从零编写：事先商量好，能赢几成？；纠缠的粒子，不就是分装两盒的一双手套吗？；那么，纠缠到底是一种什么状态？；爱因斯坦在担心什么？；贝尔定理到底说了什么？；真的有人做过这个实验吗？；会不会是仪器被骗了？；既然隔得再远都有默契，能用它超光速传消息吗？；贝尔定理排除了什么，还剩下什么？；量子纠缠现在有什么用？；2026 年底走到哪一步，听到“量子某某”怎么问？",
+        "en": "Whole essay written from scratch: How often can you win if you agree on a plan?; Aren’t entangled particles just a pair of gloves in two boxes?; So what is an entangled state?; What was bothering Einstein?; What does Bell’s theorem actually say?; Has anyone really done the experiment?; Could the instruments have been fooled?; Can entanglement be used to send messages faster than light?; What does Bell’s theorem rule out, and what is left?; What is quantum entanglement used for today?; Where do things stand at the end of 2026, and how should you read “quantum” news?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "physics/modern/what-entanglement-is/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

@@ -18,6 +18,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "s5e",
+   "to": "what-entanglement-is",
+   "anchor": "ch8"
+  },
+  {
    "from": "s6e",
    "to": "mechanical-energy",
    "anchor": "step5"
@@ -106,6 +111,19 @@
     {
      "from": "ch4",
      "to": "step6"
+    }
+   ]
+  },
+  {
+   "from": "what-entanglement-is",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step5"
+    },
+    {
+     "from": "ch8",
+     "to": "step2"
     }
    ]
   },

@@ -332,12 +332,13 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Physics & Circuits",
   "site.crumb.sub": "Modern Physics",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../computing/quantum/what-quantum-computers-do/\">What Quantum Computers Can Actually Do</a>: <a href=\"../../../computing/quantum/what-quantum-computers-do/#ch3\">its chapter 3</a> → <a href=\"#ch9\">this page chapter 9</a>, <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.2": "<a href=\"../../../computing/systems/a-secret-in-public/\">Agreeing on a Secret in Plain Sight</a>: <a href=\"../../../computing/systems/a-secret-in-public/#ch9\">its chapter 9</a> → <a href=\"#ch10\">this page chapter 10</a>",
+  "site.bl.3": "<a href=\"../relativity/\">Special Relativity and Time Dilation, Explained Visually</a>: <a href=\"../relativity/#step4\">its step 4</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.4": "<a href=\"../../../probability/inference/hypothesis-testing/\">Hypothesis Testing & p-Values · A Courtroom for a Coin</a>: <a href=\"../../../probability/inference/hypothesis-testing/#step0\">its step 0</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/quantum-basics/\">Quantum Basics · Possibility Before Outcome</a>",
-  "site.rel.2": "<a href=\"../../../computing/quantum/what-quantum-computers-do/\">What Quantum Computers Can Actually Do</a>",
-  "site.rel.3": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/hypothesis-testing/\">Hypothesis Testing & p-Values · A Courtroom for a Coin</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/binomial-normal/\">Binomial to Normal · The Bell Curve Growing on a Pegboard</a>",
-  "site.rel.6": "<a href=\"../relativity/\">Special Relativity and Time Dilation, Explained Visually</a>",
-  "site.rel.7": "<a href=\"../../../computing/systems/a-secret-in-public/\">Agreeing on a Secret in Plain Sight</a>"
+  "site.rel.2": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>",
+  "site.rel.3": "<a href=\"../../../variants/claude-code/binomial-normal/\">Binomial to Normal · The Bell Curve Growing on a Pegboard</a>"
 };

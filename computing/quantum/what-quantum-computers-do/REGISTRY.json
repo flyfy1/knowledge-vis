@@ -37,7 +37,7 @@
       "id": "entanglement-chsh",
       "title": { "zh": "纠缠与 CHSH 游戏", "en": "Entanglement and the CHSH game" },
       "desc": { "zh": "共享纠缠的两人赢 CHSH 游戏的概率是 85.4%，任何经典策略最多 75%；但纠缠不能传信。", "en": "Two players sharing entanglement win the CHSH game 85.4% of the time against a classical ceiling of 75%, yet entanglement cannot send a message." },
-      "aliases": { "zh": ["量子纠缠", "贝尔不等式", "CHSH", "纠缠能超光速通信吗", "鬼魅般的超距作用", "不可通信定理"], "en": ["entanglement", "Bell inequality", "CHSH game", "can entanglement send messages faster than light", "spooky action at a distance", "no-signalling"] },
+      "aliases": { "zh": ["CHSH", "纠缠能超光速通信吗", "不可通信定理"], "en": ["CHSH game", "can entanglement send messages faster than light", "no-signalling"] },
       "anchor": "#ch3",
       "relatedPages": ["probability-frequency"]
     },

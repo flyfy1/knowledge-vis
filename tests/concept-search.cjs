@@ -1970,6 +1970,14 @@ chapters.push(
   ['基础隔震', 'base isolation', QUAKE + '#ch8'],
   ['台北101阻尼器', 'Taipei 101 damper', QUAKE + '#ch9'],
 );
+// what-entanglement-is (2026-12-24, physics/modern).
+const ENTANGLE = 'physics/modern/what-entanglement-is/';
+chapters.push(
+  ['隐变量', 'hidden variables', ENTANGLE + '#ch4'],
+  ['贝尔不等式', 'Bell inequality', ENTANGLE + '#ch5'],
+  ['贝尔实验', 'loophole-free Bell test', ENTANGLE + '#ch7'],
+  ['量子隐形传态', 'quantum teleportation', ENTANGLE + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2256,6 +2264,11 @@ for (const q of ['转起来的东西为什么停不下来', 'why do spinning thi
 for (const q of ['高楼怎么抗震', 'how do buildings withstand earthquakes']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === QUAKE, `"${q}" opens the page ${QUAKE} itself (got ${hit && hit.href})`);
+}
+// what-entanglement-is: the question of the whole page opens the page itself.
+for (const q of ['量子纠缠是什么意思', 'quantum entanglement explained', '量子纠缠', 'entanglement', '鬼魅般的超距作用', 'spooky action at a distance']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === ENTANGLE, `"${q}" opens the page ${ENTANGLE} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

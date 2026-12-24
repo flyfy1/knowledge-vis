@@ -109,19 +109,13 @@
       ],
       "aliases": {
         "zh": [
-          "量子纠缠",
-          "贝尔不等式",
           "CHSH",
           "纠缠能超光速通信吗",
-          "鬼魅般的超距作用",
           "不可通信定理"
         ],
         "en": [
-          "entanglement",
-          "Bell inequality",
           "CHSH game",
           "can entanglement send messages faster than light",
-          "spooky action at a distance",
           "no-signalling"
         ]
       }

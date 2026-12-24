@@ -37,7 +37,7 @@
       "anchor": "#ch5",
       "title": { "zh": "贝尔定理", "en": "Bell’s theorem" },
       "desc": { "zh": "答案若写在纸条上，67.5° 时的不一致不会超过三倍的 22.5°；纠缠光子是 85.4% 对 43.9%。", "en": "If answers were on a note, disagreement at 67.5° could be at most three times that at 22.5°. Entangled photons give 85.4% against 43.9%." },
-      "aliases": { "zh": ["贝尔定理", "贝尔不等式不成立意味着什么", "贝尔不等式是什么意思"], "en": ["Bell's theorem", "Bell's theorem explained", "Bell's theorem for dummies"] },
+      "aliases": { "zh": ["贝尔不等式", "贝尔定理", "贝尔不等式不成立意味着什么", "贝尔不等式是什么意思"], "en": ["Bell inequality", "Bell's theorem", "Bell's theorem explained", "Bell's theorem for dummies"] },
       "relatedPages": ["what-quantum-computers-do", "what-travels-through-empty-space"]
     },
     {

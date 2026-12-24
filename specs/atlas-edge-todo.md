@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3493 linked page pairs · 2213 covered by an atlas edge · 14 with no concept on one side · **1266 to do**.
+3506 linked page pairs · 2219 covered by an atlas edge · 14 with no concept on one side · **1273 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -1497,6 +1497,10 @@ anchor; a link to the page top has no anchor).
 
 - `gravity-orbits#step5` → `cosmology-expansion#step0`
 
+## 假设检验与 p 值 · 法庭模型判硬币冤不冤 / Hypothesis Testing & p-Values · A Courtroom for a Coin → 量子纠缠是什么意思：两个粒子是不是事先商量好的 / Quantum Entanglement Explained: Did the Two Particles Agree in Advance?
+
+- `hypothesis-testing#step0` → `what-entanglement-is#ch7`: hypothesis-testing → bell-test-loopholes
+
 ## 假设检验与 p 值 · 法庭模型判硬币冤不冤 / Hypothesis Testing & p-Values · A Courtroom for a Coin → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
 
 - `hypothesis-testing#step5` → `binomial-normal#step0`
@@ -1583,6 +1587,10 @@ anchor; a link to the page top has no anchor).
 
 - `relativity#step4` → `doppler-effect#step1`
 - `relativity#step7` → `doppler-effect#step1`
+
+## 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually → 量子纠缠是什么意思：两个粒子是不是事先商量好的 / Quantum Entanglement Explained: Did the Two Particles Agree in Advance?
+
+- `relativity#step4` → `what-entanglement-is#ch8`
 
 ## 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually → 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger
 
@@ -2721,6 +2729,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-web-login-works` → `how-chromium-renders-a-web-page`
 - `how-web-login-works#ch11` → `how-chromium-renders-a-web-page`
+
+## 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight → 量子纠缠是什么意思：两个粒子是不是事先商量好的 / Quantum Entanglement Explained: Did the Two Particles Agree in Advance?
+
+- `a-secret-in-public#ch9` → `what-entanglement-is#ch10`: lattices-lwe-ml-kem → entanglement-uses
 
 ## 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight → 量子基础 · 可能性先于结果 / Quantum Basics · Possibility Before Outcome
 
@@ -4682,6 +4694,23 @@ anchor; a link to the page top has no anchor).
 ## 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time → 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy
 
 - `how-gravity-bends-time#ch11` → `what-dark-matter-is#ch11`: general-relativity-frontier → dark-energy
+
+## 量子纠缠是什么意思：两个粒子是不是事先商量好的 / Quantum Entanglement Explained: Did the Two Particles Agree in Advance? → 概率与频率 · 转得越多，越贴近概率 / Probability & Frequency · The More Spins, the Closer to the Probability
+
+- `what-entanglement-is#ch2` → `probability-frequency#step2`
+
+## 量子纠缠是什么意思：两个粒子是不是事先商量好的 / Quantum Entanglement Explained: Did the Two Particles Agree in Advance? → 假设检验与 p 值 · 法庭模型判硬币冤不冤 / Hypothesis Testing & p-Values · A Courtroom for a Coin
+
+- `what-entanglement-is#ch7` → `hypothesis-testing#step0`: bell-test-loopholes → hypothesis-testing
+
+## 量子纠缠是什么意思：两个粒子是不是事先商量好的 / Quantum Entanglement Explained: Did the Two Particles Agree in Advance? → 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually
+
+- `what-entanglement-is#ch8` → `relativity#step5`
+- `what-entanglement-is#ch8` → `relativity#step2`
+
+## 量子纠缠是什么意思：两个粒子是不是事先商量好的 / Quantum Entanglement Explained: Did the Two Particles Agree in Advance? → 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight
+
+- `what-entanglement-is#ch10` → `a-secret-in-public#ch9`: entanglement-uses → lattices-lwe-ml-kem
 
 ## 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away” → 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency
 

@@ -13,6 +13,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "s0e",
+   "to": "what-entanglement-is",
+   "anchor": "ch7"
+  },
+  {
    "from": "s2e",
    "to": "will-anyone-want-it",
    "anchor": "ch6"
@@ -106,6 +111,15 @@
     {
      "from": "ch10",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "what-entanglement-is",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step0"
     }
    ]
   },

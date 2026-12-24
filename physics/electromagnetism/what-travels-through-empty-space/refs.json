@@ -329,6 +329,15 @@
    ]
   },
   {
+   "from": "what-entanglement-is",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "how-we-see-inside-the-body",
    "links": [
     {
