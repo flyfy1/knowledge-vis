@@ -156,7 +156,7 @@ You already know this table. It is a clock with five hours, where A is zero and 
 
 This chapter speaks for both sides at once. “Invented”, says one, pointing at the rules: you picked them. “Discovered”, says the other, pointing at the cyan cells: you didn’t pick those.
 
-You might object that the rules weren’t so freely chosen either: these three have survived because so many things obey them. That is a fair point, and Chapter 9 takes it up. The table shows only tiny finite cases, where every possibility can be listed. Most of mathematics can’t be checked that way. {.take}
+You might object that the rules weren’t so freely chosen either: these three have survived because so many things obey them. That is a fair point, and Chapter 9 takes it up. The table shows only tiny finite cases, where every possibility can be listed. Most of mathematics can’t be checked that way. That a negative times a negative must be positive is forced by the rules too; see [[why-you-cannot-divide-by-zero#ch10|Why Can’t You Divide by Zero?, chapter 10]]. {.take}
 
 ## Do the angles of a triangle always add up to 180°? {#ch4}
 

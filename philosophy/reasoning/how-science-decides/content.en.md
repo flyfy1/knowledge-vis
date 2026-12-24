@@ -325,7 +325,7 @@ The curve with four bends matches every known planet exactly and misses Neptune 
 
 More adjustable numbers are not always worse, and the lab has an exception. The point is this: **a fit that you bought by adding knobs does not count as evidence.** Statisticians have ways to charge a penalty for each knob, or they hold back part of the data as an exam.
 
-Philosophers do not agree on why simpler should be better. Popper said that a simple theory forbids more, so it is easier to falsify. Bayesians say that it has not spread its stake. Others think that simplicity deserves trust only in particular problems, because of what we know about them. Nobody has shown that the world itself is simple. {.take}
+Philosophers do not agree on why simpler should be better. Popper said that a simple theory forbids more, so it is easier to falsify. Bayesians say that it has not spread its stake. Others think that simplicity deserves trust only in particular problems, because of what we know about them. Nobody has shown that the world itself is simple. For theories that were beautiful, close to the data and wrong, see [[is-math-invented-or-discovered#ch10|Is Math Invented or Discovered?, chapter 10]]. {.take}
 
 ## What is a paradigm shift? {#ch6}
 

@@ -1,6 +1,7 @@
 {
   "slug": "is-math-invented-or-discovered",
   "kind": "essay",
+  "status": "live",
   "category": "philosophy",
   "subtopic": "reasoning",
   "stage": "senior",
@@ -31,7 +32,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261224a",
+  "version": "20261224b",
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成；引文、年代和第 11 章的消息（截至 2026 年 12 月）对照过公开来源，清单见 BRIEF.md，转引的在文中注明；模型的结果由页面代码算出，并用另一种算法在测试里重算过。第 11 章谈到用 Claude 完成的证明，利益关系已在文中写明。没有经过真人专家审阅。",
     "en": "Written by Claude Code (claude-opus-5-6). Quotations, dates and the news in chapter 11 (to December 2026) were checked against published sources, listed in BRIEF.md; the text says where a quotation is second-hand. The models’ results come from the page’s own code and are recomputed in tests with a different method. Chapter 11 discusses a proof made with Claude and states the conflict of interest. No human expert has reviewed it."
