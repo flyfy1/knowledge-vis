@@ -206,6 +206,7 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "writing", name: { zh: "文字", en: "Writing" } },
     { id: "poetry", name: { zh: "诗歌", en: "Poetry" } },
     { id: "change", name: { zh: "语言变化", en: "Language Change" } },
+    { id: "origins", name: { zh: "语言的本质与起源", en: "Nature & Origins of Language" } },
     { id: "learning", name: { zh: "语言学习", en: "Learning a Language" } }
   ],
   "arts": [
@@ -468,6 +469,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-many-languages-are-there",
   "why-bicycles-stay-upright",
   "how-lightning-forms",
+  "do-animals-have-language",
   "scarcity-moves"
 ];
 
@@ -3405,6 +3407,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "美国外交官学法语约 30 周，学汉语约 88 周，而且是全天学。时间花在哪里：听不出的音、背不完的词、说不出口的句子。有没有年龄的门槛，哪些学法有对照研究。", en: "How long does it take to learn a language? About 30 weeks full time for French, 88 for Chinese. Where the hours go, what age changes, and what helps." },
     tags: [{ zh: "外语学习", en: "Language Learning" }, { zh: "记忆", en: "Memory" }, { zh: "语音", en: "Speech Sounds" }, { zh: "长文", en: "Long-form Essay" }],
     category: "language", subtopic: "learning", stage: "senior", status: "live", path: "language/learning/why-learning-a-language-is-hard/", created: "2026-12-24"
+  },
+  {
+    slug: "do-animals-have-language",
+    title: { zh: "动物有语言吗：从蜜蜂的舞蹈说起", en: "Do Animals Have Language? What Bees, Birds and Whales Can Say" },
+    desc: { zh: "动物有语言吗？动物会交流，有些叫声确实在说外面的事；算不算语言，要看怎么定义。蜜蜂跳舞、猴子报警、鲸的咔嗒声、学手语的猩猩，附六个可以动手的模型。", en: "Do animals have language? They communicate, and some calls carry news about the world. Whether that is language depends on the definition. Six models to try." },
+    tags: [{ zh: "动物交流", en: "Animal Communication" }, { zh: "语言的定义", en: "What Counts as Language" }, { zh: "蜜蜂舞蹈", en: "Waggle Dance" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "language", subtopic: "origins", stage: "senior", status: "live", path: "language/origins/do-animals-have-language/", created: "2026-12-24"
   },
   {
     slug: "how-poems-keep-time",

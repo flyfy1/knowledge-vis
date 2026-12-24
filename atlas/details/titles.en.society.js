@@ -13,6 +13,7 @@ What Was Exchanged in the Columbian Exchange
 Counting languages: what a catalogue includes
 Counting Religious Affiliation
 The critical path method and merge bias: why the path moves
+Design features of language
 Tit for tat and direct reciprocity
 The dynastic cycle: a contested idea
 Ethical frameworks · consequences, rights, fairness and consent
@@ -82,6 +83,7 @@ Standard of proof: beyond a reasonable doubt
 Structural virality: broadcast or relay
 Threshold models: how many must go first
 Urban scaling laws and their critics
+The waggle dance: angle for direction, time for distance
 The Wall Street crash of 1929
 Zone of possible agreement (ZOPA)
 The amortisation schedule: why early payments are mostly interest
@@ -109,6 +111,7 @@ Population momentum: the people already born set the next decades
 Search ad slots: the generalized second-price auction
 Prosecutor's fallacy
 Pyramid ramp designs
+Referential alarm calls
 Regional examination quotas
 Regulated verse: opposition and adhesion
 Critical period for second language acquisition: cliff or slope?
@@ -122,6 +125,7 @@ Why common words are short: Zipf's law of abbreviation and efficient coding
 Hand-offs queue up: a day of work takes a week
 The yard-sale model: fair trades that concentrate wealth
 Floor prices for ads
+Do animal call combinations count as syntax?
 The Atlantic Slave Trade
 How Buddhism Took Root in China
 Character frequency and coverage: a few thousand characters cover a book
@@ -187,6 +191,7 @@ The Farming Ratchet
 How much pro-natal policies achieve
 From advertiser spend to page income
 Who built the pyramids
+Nesting in language, and its limits
 Why revolutions take everyone by surprise (Kuran)
 An S-curve cannot tell you its ceiling
 The Black Death and Serfdom: Two Paths
@@ -197,6 +202,7 @@ Unicity distance: how much text is enough
 Monkeys typing obey Zipf too: what counts as an explanation
 What ad tracking is worth, and who pays
 The illusion in 'adoption is getting faster'
+Frontier: can AI translate animals? (December 2026)
 Hidden limits: why good deals break down
 The bomb pulse
 Can you predict what will go viral?

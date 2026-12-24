@@ -134,6 +134,15 @@
    ]
   },
   {
+   "from": "do-animals-have-language",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "trigonometry",
    "links": [
     {

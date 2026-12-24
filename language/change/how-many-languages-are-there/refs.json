@@ -3,6 +3,11 @@
  "page": "how-many-languages-are-there",
  "refs": [
   {
+   "from": "ch1.limit",
+   "to": "do-animals-have-language",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch3.p1",
    "to": "how-languages-change",
    "anchor": "ch8"
@@ -83,6 +88,15 @@
     {
      "from": "ch8",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "do-animals-have-language",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
     }
    ]
   },

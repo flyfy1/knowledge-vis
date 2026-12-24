@@ -31,6 +31,11 @@
    "from": "s3e",
    "to": "how-courts-decide",
    "anchor": "ch3"
+  },
+  {
+   "from": "s5hint",
+   "to": "do-animals-have-language",
+   "anchor": "ch4"
   }
  ],
  "backlinks": [
@@ -102,6 +107,15 @@
    "links": [
     {
      "from": "ch10",
+     "to": "step5"
+    }
+   ]
+  },
+  {
+   "from": "do-animals-have-language",
+   "links": [
+    {
+     "from": "ch4",
      "to": "step5"
     }
    ]

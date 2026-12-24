@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2222 个概念 · 3814 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2228 个概念 · 3821 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -4340,6 +4340,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 怎么数语言：目录的规矩 / Counting languages: what a catalogue includes | ../language/change/how-many-languages-are-there/#ch2 | how-many-languages-are-there |
 | 宗教人数怎么数 / Counting Religious Affiliation | ../society/religion/how-religions-spread/#ch1 | how-religions-spread |
 | 关键路径法与汇合偏差：最长的线会换人 / The critical path method and merge bias: why the path moves | ../society/work/why-projects-run-late/#ch3 | why-projects-run-late |
+| 语言的设计特征：把“有没有语言”拆开 / Design features of language | ../language/origins/do-animals-have-language/#ch1 | do-animals-have-language |
 | 以牙还牙与直接回报 / Tit for tat and direct reciprocity | ../society/cooperation/why-strangers-cooperate/#ch3 | why-strangers-cooperate |
 | 王朝周期：一种有争议的说法 / The dynastic cycle: a contested idea | ../history/states/why-dynasties-cycle/#ch9 | why-dynasties-cycle |
 | 伦理框架 · 后果、权利、公平与同意 / Ethical frameworks · consequences, rights, fairness and consent | ../psychology/ethics/ethics-decisions/#step0 | ethics-decisions#step0 |
@@ -4409,6 +4410,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 结构性传播度：广播还是接力 / Structural virality: broadcast or relay | ../society/networks/why-some-things-go-viral/#ch4 | why-some-things-go-viral |
 | 阈值模型：多少人先动我才跟 / Threshold models: how many must go first | ../society/networks/how-small-choices-become-big-patterns/#ch2 | how-small-choices-become-big-patterns |
 | 城市标度律和它的批评者 / Urban scaling laws and their critics | ../society/cities/why-cities-grow/#ch4 | why-cities-grow |
+| 蜜蜂的 8 字舞：角度是方向，时间是距离 / The waggle dance: angle for direction, time for distance | ../language/origins/do-animals-have-language/#ch2 | do-animals-have-language |
 | 1929 年股市崩盘 / The Wall Street crash of 1929 | ../history/economy/what-caused-the-great-depression/#ch2 | what-caused-the-great-depression |
 | 可能成交的区间（ZOPA） / Zone of possible agreement (ZOPA) | ../society/work/how-negotiation-works/#ch2 | how-negotiation-works |
 | 还款表：为什么前几年主要还利息 / The amortisation schedule: why early payments are mostly interest | ../economics/money/where-a-mortgage-payment-goes/#ch3 | where-a-mortgage-payment-goes |
@@ -4436,6 +4438,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 搜索广告的多个位置：广义第二价格 / Search ad slots: the generalized second-price auction | ../economics/markets/how-online-ads-pay-a-page/#ch5 | how-online-ads-pay-a-page |
 | 检察官谬误：吻合的概率不是无辜的概率 / Prosecutor's fallacy | ../society/law/how-courts-decide/#ch5 | how-courts-decide |
 | 金字塔的坡道方案 / Pyramid ramp designs | ../history/technology/how-the-pyramids-were-built/#ch6 | how-the-pyramids-were-built |
+| 有所指的报警声 / Referential alarm calls | ../language/origins/do-animals-have-language/#ch4 | do-animals-have-language |
 | 考试的地区名额 / Regional examination quotas | ../history/states/how-the-keju-selected-officials/#ch6 | how-the-keju-selected-officials |
 | 律诗的平仄格式：对与粘 / Regulated verse: opposition and adhesion | ../language/poetry/how-poems-keep-time/#ch4 | how-poems-keep-time |
 | 第二语言的关键期：坎还是坡 / Critical period for second language acquisition: cliff or slope? | ../language/learning/why-learning-a-language-is-hard/#ch4 | why-learning-a-language-is-hard |
@@ -4449,6 +4452,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 工作交接要排队：一天的活等一周 / Hand-offs queue up: a day of work takes a week | ../society/work/why-projects-run-late/#ch5 | why-projects-run-late |
 | 庭院旧货模型：公平交易也会集中 / The yard-sale model: fair trades that concentrate wealth | ../society/inequality/why-the-rich-get-richer/#ch5 | why-the-rich-get-richer |
 | 广告底价 / Floor prices for ads | ../economics/markets/how-online-ads-pay-a-page/#ch6 | how-online-ads-pay-a-page |
+| 动物的叫声组合算不算句法 / Do animal call combinations count as syntax? | ../language/origins/do-animals-have-language/#ch5 | do-animals-have-language |
 | 大西洋奴隶贸易 / The Atlantic Slave Trade | ../history/economy/what-the-columbian-exchange-changed/#ch6 | what-the-columbian-exchange-changed |
 | 佛教传入中国与译经 / How Buddhism Took Root in China | ../society/religion/how-religions-spread/#ch6 | how-religions-spread |
 | 字频与覆盖率：几千个字覆盖一本书 / Character frequency and coverage: a few thousand characters cover a book | ../language/writing/how-chinese-characters-work/#ch7 | how-chinese-characters-work |
@@ -4514,6 +4518,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 鼓励生育的政策效果有多大 / How much pro-natal policies achieve | ../society/population/why-fewer-babies/#ch7 | why-fewer-babies |
 | 从广告主的钱到网站的收入 / From advertiser spend to page income | ../economics/markets/how-online-ads-pay-a-page/#ch7 | how-online-ads-pay-a-page |
 | 建金字塔的是什么人 / Who built the pyramids | ../history/technology/how-the-pyramids-were-built/#ch9 | how-the-pyramids-were-built |
+| 语言里的嵌套与记性 / Nesting in language, and its limits | ../language/origins/do-animals-have-language/#ch9 | do-animals-have-language |
 | 革命为什么总是出人意料（库兰） / Why revolutions take everyone by surprise (Kuran) | ../history/states/what-caused-the-french-revolution/#ch8 | what-caused-the-french-revolution |
 | S 形曲线猜不出顶 / An S-curve cannot tell you its ceiling | ../history/technology/why-inventions-spread-slowly/#ch9 | why-inventions-spread-slowly |
 | 黑死病与农奴制：西欧瓦解，东欧加强 / The Black Death and Serfdom: Two Paths | ../history/economy/what-the-black-death-changed/#ch8 | what-the-black-death-changed |
@@ -4524,6 +4529,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 猴子打字也有齐夫律：什么解释才算解释 / Monkeys typing obey Zipf too: what counts as an explanation | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch5 | why-a-few-words-do-most-of-the-work |
 | 跟踪值多少钱，谁付代价 / What ad tracking is worth, and who pays | ../economics/markets/how-online-ads-pay-a-page/#ch9 | how-online-ads-pay-a-page |
 | “普及越来越快”里的错觉 / The illusion in 'adoption is getting faster' | ../history/technology/why-inventions-spread-slowly/#ch10 | why-inventions-spread-slowly |
+| 前沿：AI 能翻译动物吗（2026 年 12 月） / Frontier: can AI translate animals? (December 2026) | ../language/origins/do-animals-have-language/#ch10 | do-animals-have-language |
 | 藏着的底线：有得谈为什么还会谈崩 / Hidden limits: why good deals break down | ../society/work/how-negotiation-works/#ch7 | how-negotiation-works |
 | 核试验碳脉冲 / The bomb pulse | ../history/evidence/how-carbon-dating-works/#ch10 | how-carbon-dating-works |
 | 爆款能预测吗 / Can you predict what will go viral? | ../society/networks/why-some-things-go-viral/#ch9 | why-some-things-go-viral |
@@ -4989,7 +4995,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-450 个页面拥有 2219 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+451 个页面拥有 2225 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -9507,6 +9513,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 语法要专门学，还是多听就会 / Explicit and implicit grammar learning | `language/learning/why-learning-a-language-is-hard/#ch7` |
 | 看得懂却说不出：输入和输出 / Input and output: why you understand but can't speak | `language/learning/why-learning-a-language-is-hard/#ch8` |
 | 用 App 和 AI 学外语：还不知道什么 / Learning a language with apps and AI: what is unknown | `language/learning/why-learning-a-language-is-hard/#ch10` |
+
+### 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say
+
+`language/origins/do-animals-have-language/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 语言的设计特征：把“有没有语言”拆开 / Design features of language | `language/origins/do-animals-have-language/#ch1` |
+| 蜜蜂的 8 字舞：角度是方向，时间是距离 / The waggle dance: angle for direction, time for distance | `language/origins/do-animals-have-language/#ch2` |
+| 有所指的报警声 / Referential alarm calls | `language/origins/do-animals-have-language/#ch4` |
+| 动物的叫声组合算不算句法 / Do animal call combinations count as syntax? | `language/origins/do-animals-have-language/#ch5` |
+| 语言里的嵌套与记性 / Nesting in language, and its limits | `language/origins/do-animals-have-language/#ch9` |
+| 前沿：AI 能翻译动物吗（2026 年 12 月） / Frontier: can AI translate animals? (December 2026) | `language/origins/do-animals-have-language/#ch10` |
 
 ### 平仄怎么分：格律诗和英文诗的节奏是怎么来的 / What Is Iambic Pentameter? How Poems Keep Time in English and Chinese
 

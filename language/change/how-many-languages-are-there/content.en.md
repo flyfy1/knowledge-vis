@@ -65,7 +65,7 @@ UNESCO does something different. Its Atlas of the World's Languages in Danger, f
 
 So "about 7,000" is safe. A figure like "exactly 7,151" makes sense only with a year and a publisher attached.
 
-Signed languages belong in the count. American Sign Language and Chinese Sign Language are not English and Chinese done with the hands: each has its own words and grammar. Glottolog lists 228 signed languages, {=g.sign} of them still in use. {.take}
+Signed languages belong in the count. American Sign Language and Chinese Sign Language are not English and Chinese done with the hands: each has its own words and grammar. Glottolog lists 228 signed languages, {=g.sign} of them still in use. These are human languages; for whether animals have language, see [[do-animals-have-language#ch1|Do Animals Have Language?, chapter 1]]. {.take}
 
 ## Why do the two main catalogues give different numbers? {#ch2}
 

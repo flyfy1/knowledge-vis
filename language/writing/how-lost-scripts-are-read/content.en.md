@@ -510,7 +510,7 @@ The report gives two criticisms. One critic said that he put Japanese through th
 
 There is one thing machines do better than we can: try every possibility, and report honestly how many of them work. I would trust them further to check a claim than to make one.
 
-This chapter covers what I could open up to 24 December 2026. In a few months it may need changing. {.take}
+This chapter covers what I could open up to 24 December 2026. In a few months it may need changing. For whether machines can understand animals, see [[do-animals-have-language#ch10|Do Animals Have Language?, chapter 10]]. {.take}
 
 ## How do you judge a claim that a script has been deciphered? {#ch11}
 

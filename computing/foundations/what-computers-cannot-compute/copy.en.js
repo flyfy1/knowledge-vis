@@ -409,7 +409,8 @@ window.ESSAY_COPY.en = {
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../../../arts/visual/which-shapes-tile-a-floor/\">What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats</a>: <a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch10\">its chapter 10</a> → <a href=\"#ch6\">this page chapter 6</a>, <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.2": "<a href=\"../from-truth-tables-to-an-alu/\">How an ALU Works: From a Truth Table to an Arithmetic Unit</a>: <a href=\"../from-truth-tables-to-an-alu/#ch10\">its chapter 10</a>",
-  "site.bl.3": "<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/\">Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained</a>: <a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch8\">its chapter 8</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.3": "<a href=\"../../../language/origins/do-animals-have-language/\">Do Animals Have Language? What Bees, Birds and Whales Can Say</a>: <a href=\"../../../language/origins/do-animals-have-language/#ch9\">its chapter 9</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.4": "<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/\">Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained</a>: <a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch8\">its chapter 8</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../systems/switches-that-compute/\">How a Pile of Switches Learned to Do Arithmetic</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/recursion-divide/\">Recursion and Divide-and-Conquer · Splitting a Big Problem Into Small Ones</a>"

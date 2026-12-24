@@ -138,6 +138,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch5.limit",
+   "to": "do-animals-have-language",
+   "anchor": "ch10"
+  },
+  {
    "from": "ch6.p1",
    "to": "how-a-chatbot-writes",
    "anchor": "ch1"
@@ -216,6 +221,19 @@
     {
      "from": "ch9",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "do-animals-have-language",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch1"
+    },
+    {
+     "from": "ch10",
+     "to": "ch5"
     }
    ]
   },

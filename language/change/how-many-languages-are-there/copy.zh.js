@@ -42,7 +42,7 @@ window.ESSAY_COPY.zh = {
   "ch1.p2": "Glottolog 是一批语言学家编的目录，由德国的马克斯·普朗克演化人类学研究所发布，5.4 版是 2026 年 11 月的。ISO 639-3 是给每种语言编三个字母的国际标准，手机和图书馆都用它，负责登记的机构是 SIL。《民族语》（<em>Ethnologue</em>）也由 SIL 出版，用的就是这套代码。它的网站不让自动程序读取，7,170 这个数我是从维基百科转引的，那里注明出自《民族语》自己的公告。",
   "ch1.p3": "联合国教科文组织做的是另一件事。它 2010 年的《世界濒危语言图谱》不是总清单，由各地专家逐条评级，只收约 2,500 种处境危险或不久前停用的语言。它还在编一部要收全部语言的《世界语言地图集》；据维基百科，到 2026 年 9 月，这部地图集还没有编完，网站停着，所以这里没有用它的总数。",
   "ch1.p4": "所以“大约 7000”站得住，“正好 7,151”之类的说法就要看是哪一年、哪一家的。",
-  "ch1.limit": "手语当然算在里面。美国手语、中国手语都不是英语、汉语的手势版，它们有自己的词和语法。Glottolog 收了 228 种手语，其中 225 种还在用。",
+  "ch1.limit": "手语当然算在里面。美国手语、中国手语都不是英语、汉语的手势版，它们有自己的词和语法。Glottolog 收了 228 种手语，其中 225 种还在用。这里数的是人的语言；动物有没有语言，见<a href=\"../../origins/do-animals-have-language/#ch1\">《动物有语言吗》第 1 章</a>。",
   "ch2.title": "为什么两本权威目录的数字不一样？",
   "toc.ch2": "两本目录为什么不一样",
   "ch2.law": "两本目录的总数可以很接近，里面的条目却对不上。总数是规矩定出来的。",
@@ -329,8 +329,9 @@ window.ESSAY_COPY.zh = {
   "site.bl.1": "<a href=\"../../../history/economy/why-farming-began/\">新石器革命：人类为什么开始种地</a>：<a href=\"../../../history/economy/why-farming-began/#ch9\">该文第 9 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.2": "<a href=\"../how-a-home-language-gets-lost/\">母语会忘吗：孩子为什么慢慢不说家里的语言了</a>：<a href=\"../how-a-home-language-gets-lost/#ch9\">该文第 9 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.3": "<a href=\"../how-languages-change/\">语言为什么会变</a>：<a href=\"../how-languages-change/#ch8\">该文第 8 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
-  "site.bl.4": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch1\">该文第 1 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
-  "site.bl.5": "<a href=\"../../writing/how-lost-scripts-are-read/\">古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字</a>：<a href=\"../../writing/how-lost-scripts-are-read/#ch8\">该文第 8 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.4": "<a href=\"../../origins/do-animals-have-language/\">动物有语言吗：从蜜蜂的舞蹈说起</a>：<a href=\"../../origins/do-animals-have-language/#ch1\">该文第 1 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.5": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch1\">该文第 1 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.6": "<a href=\"../../writing/how-lost-scripts-are-read/\">古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字</a>：<a href=\"../../writing/how-lost-scripts-are-read/#ch8\">该文第 8 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../learning/why-learning-a-language-is-hard/\">学会一门外语要多久，成年人为什么学得慢</a>"
 };

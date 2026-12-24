@@ -3,6 +3,11 @@
  "page": "do-animals-have-language",
  "refs": [
   {
+   "from": "ch1.limit",
+   "to": "how-many-languages-are-there",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch3.p5",
    "to": "entropy",
    "anchor": "step2"
@@ -58,16 +63,66 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-children-learn-to-talk",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-many-languages-are-there",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-words-do-most-of-the-work",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "how-lost-scripts-are-read",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "entropy",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "signal-detection",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
  "related": [
-  "how-children-learn-to-talk",
-  "entropy",
-  "signal-detection",
   "natural-selection",
   "what-computers-cannot-compute",
-  "how-a-chatbot-writes",
-  "why-a-few-words-do-most-of-the-work",
-  "how-lost-scripts-are-read"
+  "how-a-chatbot-writes"
  ],
  "bindings": [
   "d.vf",

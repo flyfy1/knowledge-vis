@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3742 linked page pairs · 2365 covered by an atlas edge · 14 with no concept on one side · **1363 to do**.
+3759 linked page pairs · 2373 covered by an atlas edge · 14 with no concept on one side · **1372 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -2178,6 +2178,10 @@ anchor; a link to the page top has no anchor).
 ## 孩子是怎么学会说话的 / How Children Learn to Talk → 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do
 
 - `how-children-learn-to-talk` → `why-children-melt-down`
+
+## 孩子是怎么学会说话的 / How Children Learn to Talk → 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say
+
+- `how-children-learn-to-talk#ch1` → `do-animals-have-language#ch9`: statistical-word-segmentation → recursion-in-language
 
 ## 孩子是怎么学会说话的 / How Children Learn to Talk → 孩子的画为什么是那个样子？ / Why Do Children Draw That Way?
 
@@ -4655,6 +4659,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-languages-change#ch10` → `how-children-learn-to-talk#ch2`: language-change-frontier → perceptual-narrowing-speech
 
+## 世界上有多少种语言？为什么各家数字不一样 / How Many Languages Are There in the World? Why the Counts Differ → 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say
+
+- `how-many-languages-are-there#ch1` → `do-animals-have-language#ch1`: ? → design-features-of-language
+
 ## 世界上有多少种语言？为什么各家数字不一样 / How Many Languages Are There in the World? Why the Counts Differ → 核反应堆怎么做到既不灭也不炸 / How a Reactor Stays Critical
 
 - `how-many-languages-are-there#ch5` → `how-a-reactor-stays-critical#ch2`: ? → fission-chain-reaction-k
@@ -4682,6 +4690,30 @@ anchor; a link to the page top has no anchor).
 ## 学会一门外语要多久，成年人为什么学得慢 / How Long Does It Take to Learn a Language, and Why Is It Hard for Adults? → 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From
 
 - `why-learning-a-language-is-hard#ch9` → `what-keeps-us-going#ch4`: ? → goal-gradient-middle-slump
+
+## 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say → 世界上有多少种语言？为什么各家数字不一样 / How Many Languages Are There in the World? Why the Counts Differ
+
+- `do-animals-have-language#ch1` → `how-many-languages-are-there#ch1`: design-features-of-language → ?
+
+## 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
+
+- `do-animals-have-language#ch4` → `bayes-updating#step4`: referential-alarm-calls → ?
+
+## 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say → 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour
+
+- `do-animals-have-language#ch4` → `natural-selection#step2`: referential-alarm-calls → natural-selection
+
+## 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
+
+- `do-animals-have-language#ch6` → `sound-waves#step1`: ? → sound-waves
+
+## 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say → 孩子是怎么学会说话的 / How Children Learn to Talk
+
+- `do-animals-have-language#ch9` → `how-children-learn-to-talk#ch1`: recursion-in-language → statistical-word-segmentation
+
+## 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say → 古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字 / How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read
+
+- `do-animals-have-language#ch10` → `how-lost-scripts-are-read`: animal-communication-frontier → ?
 
 ## 平仄怎么分：格律诗和英文诗的节奏是怎么来的 / What Is Iambic Pentameter? How Poems Keep Time in English and Chinese → 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work
 
@@ -4732,6 +4764,10 @@ anchor; a link to the page top has no anchor).
 ## 古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字 / How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read → 世界上有多少种语言？为什么各家数字不一样 / How Many Languages Are There in the World? Why the Counts Differ
 
 - `how-lost-scripts-are-read#ch8` → `how-many-languages-are-there#ch7`: ? → oldest-language-question
+
+## 古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字 / How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read → 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say
+
+- `how-lost-scripts-are-read#ch10` → `do-animals-have-language#ch10`: decipherment-frontier → animal-communication-frontier
 
 ## 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth → 抛物线 · 投篮的弧线 / Parabolas · The Arc of a Shot
 

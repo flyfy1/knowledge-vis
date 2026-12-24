@@ -72,6 +72,15 @@
    ]
   },
   {
+   "from": "do-animals-have-language",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "why-achilles-catches-the-tortoise",
    "links": [
     {

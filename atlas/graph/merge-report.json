@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2222,
-    "edges": 3814,
+    "nodes": 2228,
+    "edges": 3821,
     "trails": 14,
     "questions": 124,
-    "fragments": 421
+    "fragments": 422
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -608,6 +608,93 @@
       "page": "genetics-probability",
       "taughtBy": [
         "mendelian-inheritance"
+      ]
+    },
+    {
+      "concept": "design-features-of-language",
+      "page": "how-children-learn-to-talk",
+      "taughtBy": [
+        "statistical-word-segmentation",
+        "perceptual-narrowing-speech",
+        "vocabulary-explosion-model",
+        "vocabulary-norms-variability",
+        "language-input-quantity-quality",
+        "bilingual-first-language-acquisition",
+        "language-acquisition-frontier"
+      ]
+    },
+    {
+      "concept": "waggle-dance-code",
+      "page": "entropy",
+      "taughtBy": [
+        "cross-entropy",
+        "information-entropy"
+      ]
+    },
+    {
+      "concept": "referential-alarm-calls",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "referential-alarm-calls",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "recursion-in-language",
+      "page": "what-computers-cannot-compute",
+      "taughtBy": [
+        "turing-machine",
+        "universal-turing-machine",
+        "diagonal-argument",
+        "halting-problem",
+        "rice-theorem-undecidability",
+        "computability-frontier-2026"
+      ]
+    },
+    {
+      "concept": "animal-communication-frontier",
+      "page": "how-a-chatbot-writes",
+      "taughtBy": [
+        "tokens-bpe",
+        "next-token-bigram",
+        "ngram-sparsity",
+        "word-vectors",
+        "attention-head",
+        "temperature-top-p",
+        "training-cross-entropy",
+        "generation-loop-scale",
+        "using-chatbots-wisely"
+      ]
+    },
+    {
+      "concept": "animal-communication-frontier",
+      "page": "why-a-few-words-do-most-of-the-work",
+      "taughtBy": [
+        "zipf-law",
+        "heaps-law-vocabulary-growth",
+        "word-length-efficient-coding",
+        "language-redundancy-entropy-rate",
+        "zipf-explanations",
+        "language-statistics-frontier"
+      ]
+    },
+    {
+      "concept": "animal-communication-frontier",
+      "page": "how-lost-scripts-are-read",
+      "taughtBy": [
+        "sign-inventory-script-type",
+        "proper-name-crib",
+        "mixed-logographic-phonetic-script",
+        "decipherment-grid-method",
+        "unicity-distance-decipherment",
+        "undeciphered-scripts",
+        "decipherment-frontier"
       ]
     },
     {
@@ -29516,10 +29603,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4588897,
+  "sizeBytes": 4596571,
   "questionsBytes": 173006,
-  "combinedBytes": 4761903,
-  "indexBytes": 87252,
+  "combinedBytes": 4769577,
+  "indexBytes": 87470,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 228977,
@@ -29534,7 +29621,7 @@
     "systems.edges": 174072,
     "systems.questions": 21577,
     "measurement.nodes": 77307,
-    "measurement.edges": 284495,
+    "measurement.edges": 285254,
     "measurement.questions": 30126,
     "matter.nodes": 102670,
     "matter.edges": 120449,
@@ -29546,10 +29633,10 @@
     "earth.edges": 156519,
     "earth.questions": 6822,
     "computing.nodes": 515667,
-    "computing.edges": 495113,
+    "computing.edges": 495887,
     "computing.questions": 2766,
-    "society.nodes": 458667,
-    "society.edges": 615581,
+    "society.nodes": 462209,
+    "society.edges": 618236,
     "society.questions": 3743,
     "tech.nodes": 90041,
     "tech.edges": 149089,
@@ -29564,7 +29651,7 @@
     "titles.zh.life": 10109,
     "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 20637,
+    "titles.zh.society": 20886,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
     "titles.en.waves": 6156,
@@ -29575,7 +29662,7 @@
     "titles.en.life": 12210,
     "titles.en.earth": 6100,
     "titles.en.computing": 27455,
-    "titles.en.society": 23966,
+    "titles.en.society": 24208,
     "titles.en.tech": 5175
   },
   "titleBytes": {
@@ -29588,7 +29675,7 @@
     "titles.zh.life": 10109,
     "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 20637,
+    "titles.zh.society": 20886,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
     "titles.en.waves": 6156,
@@ -29599,12 +29686,12 @@
     "titles.en.life": 12210,
     "titles.en.earth": 6100,
     "titles.en.computing": 27455,
-    "titles.en.society": 23966,
+    "titles.en.society": 24208,
     "titles.en.tech": 5175
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 114707
+  "upfrontBytes": 114925
 }

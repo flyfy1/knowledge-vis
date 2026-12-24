@@ -126,7 +126,7 @@ costRatio: Miss cost ÷ false-alarm cost
 yourC: Your criterion c
 :::
 
-Expected cost uses this page’s model (d' = 1.5), in units of “one false alarm = 1”. Try raising the miss cost to 10 (say, a missed diagnosis is serious) and see where the best criterion moves; then set the base rate to 0.05. {#s5hint .hint i18n=text}
+Expected cost uses this page’s model (d' = 1.5), in units of “one false alarm = 1”. Try raising the miss cost to 10 (say, a missed diagnosis is serious) and see where the best criterion moves; then set the base rate to 0.05. For whether an animal should flee when another gives the alarm, see [[do-animals-have-language#ch4|Do Animals Have Language?, chapter 4]]. {#s5hint .hint i18n=text}
 
 ::: strings
 s5readout: best c = {best} (expected cost {bestCost}) · your c = {c} (expected cost {cost}){verdict}

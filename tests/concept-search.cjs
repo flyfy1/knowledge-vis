@@ -2105,6 +2105,15 @@ chapters.push(
   ['闪电能发电吗', 'how much energy is in a lightning bolt', BOLT + '#ch7'],
   ['避雷针原理', 'how do lightning rods work', BOLT + '#ch8'],
 );
+// do-animals-have-language (2026-12-24, language/origins).
+const ANIMAL = 'language/origins/do-animals-have-language/';
+chapters.push(
+  ['蜜蜂怎么交流', 'waggle dance', ANIMAL + '#ch2'],
+  ['动物报警声', 'vervet monkey alarm calls', ANIMAL + '#ch4'],
+  ['鸟类句法', 'bird syntax', ANIMAL + '#ch5'],
+  ['中心嵌套', 'recursion in human language', ANIMAL + '#ch9'],
+  ['AI 翻译动物语言', 'can AI decode animal language', ANIMAL + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2466,6 +2475,11 @@ for (const q of ['自行车为什么不会倒', 'how do bicycles stay upright'])
 for (const q of ['闪电是怎么形成的', 'how does lightning form', '雷电', 'how does lightning form in clouds']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === BOLT, `"${q}" opens the page ${BOLT} itself (got ${hit && hit.href})`);
+}
+// do-animals-have-language: the question of the whole page opens the page itself.
+for (const q of ['动物有语言吗', 'do animals have language']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === ANIMAL, `"${q}" opens the page ${ANIMAL} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

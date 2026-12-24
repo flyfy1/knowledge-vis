@@ -58,6 +58,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch10.limit",
+   "to": "do-animals-have-language",
+   "anchor": "ch10"
+  },
+  {
    "from": "ch11.q4",
    "to": "hypothesis-testing",
    "anchor": "step0"
@@ -97,6 +102,15 @@
     {
      "from": "ch7",
      "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "do-animals-have-language",
+   "links": [
+    {
+     "from": "ch10",
+     "to": null
     }
    ]
   },

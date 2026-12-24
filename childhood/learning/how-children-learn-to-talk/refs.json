@@ -58,6 +58,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch1.limit",
+   "to": "do-animals-have-language",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch2.p1",
    "to": "phonemes",
    "anchor": null
@@ -208,6 +213,15 @@
     {
      "from": "ch4",
      "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "do-animals-have-language",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch1"
     }
    ]
   },

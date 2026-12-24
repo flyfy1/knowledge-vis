@@ -69,7 +69,7 @@ k0: not seen
 
 The table is no ladder from low to high. A bee can report on something kilometres away, while a monkey's calls are mostly about what is in front of it, and the monkey is much the closer relative of ours.
 
-The list is one view, not a verdict. Hockett said himself that he listed only the features that matter for language. With human language as the ruler, we are favoured from the start. If an animal has an ability we haven't thought of, there is no row for it. {.take}
+The list is one view, not a verdict. Hockett said himself that he listed only the features that matter for language. With human language as the ruler, we are favoured from the start. If an animal has an ability we haven't thought of, there is no row for it. For how many human languages there are, see [[how-many-languages-are-there#ch1|How Many Languages Are There?, chapter 1]]. {.take}
 
 ## How do bees communicate the location of food? {#ch2}
 
