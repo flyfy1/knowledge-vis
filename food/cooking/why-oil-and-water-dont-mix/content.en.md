@@ -392,7 +392,7 @@ The threshold is called the **critical micelle concentration**. The lab uses a w
 
 One caution: use cleaning products one at a time and as the label says. Nothing in this essay calls for mixing them.
 
-**A look further.** Molecules with two tails, like the lecithin in yolk, don't gather in balls but in sheets two molecules thick. Every living cell is wrapped in one. What gets through such a sheet, and what doesn't, is the subject of [[membrane-transport|another lesson]].
+**A look further.** Molecules with two tails, like the lecithin in yolk, don't gather in balls but in sheets two molecules thick. Every living cell is wrapped in one. What gets through such a sheet, and what doesn't, is the subject of [[membrane-transport#step7|another lesson]].
 
 The figure of 60 molecules per cluster is a round textbook-style number, not a measurement I checked; the real number shifts with temperature, salt and concentration. Real washing-up liquid is a blend with a threshold of its own. And grease doesn't always end up inside micelles: much of it leaves as larger coated drops, with help from warmth and rubbing. {.take}
 

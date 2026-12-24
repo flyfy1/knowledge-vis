@@ -300,6 +300,9 @@ function buildLesson(dir, opts = {}) {
   const cat = site.cats.find(c => c.id === page.category);
   const subt = (site.subs[page.category] || []).find(s => s.id === page.subtopic);
   const stepIds = new Set(C.zh.skel.steps.map(s => s.id));
+  // A lesson that prints its sections in another order than its anchors run declares the printed numbers
+  // in page.json: "stepNumbers": {"6": 7, "7": 6}. tests/step-labels.cjs checks them against the built page.
+  const shownStep = n => (page.stepNumbers && page.stepNumbers[n] != null) ? page.stepNumbers[n] : n;
   if (CHROME) for (const l of LANGS) {
     const tx = t.CHROME_TEXT[l], cp = C[l].copy, o = C[l].order;
     const add = (k, v) => { if (k in cp) errors.push(`${l}: chrome key ${k} is also defined in content`); cp[k] = v; o.push(k); };
@@ -311,8 +314,9 @@ function buildLesson(dir, opts = {}) {
       BL.forEach((r, i) => {
         const href = t.relHref(page.path, r.p.path), groups = new Map();
         for (const x of r.links) { const g = groups.get(x.from || '') || []; if (x.to && !g.includes(x.to)) g.push(x.to); groups.set(x.from || '', g); }
-        const here = to => `${tx.here}${l === 'zh' ? '' : ' '}${stepIds.has(to) && /\d+$/.test(to) ? tx.step(to.match(/\d+$/)[0]) : '#' + to}`;
-        const parts = [...groups].map(([from, tos]) => (from ? `<a href="${href}#${from}">${t.srcLabel(tx, from)}</a>` : '') +
+        // This page's own sections: name the number the page prints, which page.json may remap (stepNumbers).
+        const here = to => `${tx.here}${l === 'zh' ? '' : ' '}${stepIds.has(to) && /\d+$/.test(to) ? tx.step(shownStep(to.match(/\d+$/)[0])) : '#' + to}`;
+        const parts = [...groups].map(([from, tos]) => (from ? `<a href="${href}#${from}">${t.srcLabel(tx, from, r.p.stepNumbers)}</a>` : '') +
           (tos.length ? (from ? ' → ' : '→ ') + tos.map(to => `<a href="#${to}">${here(to)}</a>`).join(l === 'zh' ? '、' : ', ') : ''));
         add('site.bl.' + (i + 1), `<a href="${href}">${t.titleOf(r.p, l)}</a>` + (parts.some(Boolean) ? (l === 'zh' ? '：' : ': ') + parts.filter(Boolean).join(l === 'zh' ? '；' : '; ') : ''));
       });
@@ -793,7 +797,10 @@ function convertLesson(dir, opts = {}) {
   if (!res.errors.length) {
     // Cache keys aside: the build writes the ?v= of a page's own files from their content (template.cjs
     // keyOwnFiles, specs/site-template.md 「缓存键」), so a converted lesson's own scripts get new keys once.
-    const noKeys = s => s.replace(/(src|href)="([^"\/:?#]+\.(?:js|mjs|css))\?v=[^"&]*/g, '$1="$2?v=');
+    const noKeys = s => s.replace(/(src|href)="([^"\/:?#]+\.(?:js|mjs|css))\?v=[^"&]*/g, '$1="$2?v=')
+      // page-provenance.css gets its key for the first time here, so a live page may have no query at all:
+      // drop the whole query on both sides (scripts/lib/template.cjs keyRootShared).
+      .replace(/(href)="((?:\.\.\/)+page-provenance\.css)(?:\?v=[^"&]*)?/g, '$1="$2');
     const a = noKeys(res.outputs['index.html']), Hk = noKeys(H);
     if (a !== Hk) {
       const i = [...a].findIndex((c, j) => c !== Hk[j]);

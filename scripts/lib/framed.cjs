@@ -478,7 +478,9 @@ function convertFramed(dir, { root = T.REPO_ROOT } = {}) {
   if (!problems.length) {
     // Cache keys aside: the build writes the ?v= of a page's own files from their content (template.cjs
     // keyOwnFiles, specs/site-template.md 「缓存键」), so a converted page's own scripts get new keys once.
-    const noKeys = s => s.replace(/(src|href)="([^"\/:?#]+\.(?:js|mjs|css))\?v=[^"&]*/g, '$1="$2?v=');
+    const noKeys = s => s.replace(/(src|href)="([^"\/:?#]+\.(?:js|mjs|css))\?v=[^"&]*/g, '$1="$2?v=')
+      // page-provenance.css gets its key for the first time here, so a live page may have no query at all.
+      .replace(/(href)="((?:\.\.\/)+page-provenance\.css)(?:\?v=[^"&]*)?/g, '$1="$2');
     const built = noKeys(res.outputs['index.html'].replace(GENERATED, '')), live = noKeys(html);
     if (built !== live) {
       let i = 0;

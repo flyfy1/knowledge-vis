@@ -358,7 +358,7 @@ window.ESSAY_COPY.en = {
   "site.bl.9": "<a href=\"../../social/what-couples-arguments-predict/\">Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen</a>: <a href=\"../../social/what-couples-arguments-predict/#ch8\">its chapter 8</a> → <a href=\"#ch5\">this page chapter 5</a>; <a href=\"../../social/what-couples-arguments-predict/#ch9\">its chapter 9</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.10": "<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/\">How Accurate Are Smartwatches? What They Measure and What They Guess</a>: <a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch7\">its chapter 7</a> → <a href=\"#ch10\">this page chapter 10</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>",
+  "site.rel.1": "<a href=\"../../../signal/control/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/pid-control/\">Feedback Control · See the Error, Then Act</a>",
   "site.rel.3": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">How to Read a Medical Study</a>"
 };

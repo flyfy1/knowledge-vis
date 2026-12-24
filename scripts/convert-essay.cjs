@@ -99,9 +99,12 @@ const style = (html.match(/<style>\n([\s\S]*?)<\/style>/) || fail('no <style> bl
 const scripts = [...html.matchAll(/<script src="([\w.-]+)(?:\?v=([\w-]+))?"/g)].map(m => m[1]);
 const version = (html.match(/<script src="[\w.-]+\?v=([\w-]+)"/) || [])[1] || null;
 const legacy = { join: [], compactLists: [], gaps: {} };
-if (html.includes(`</style>\n\n<link rel="stylesheet" href="${up}page-provenance.css">`)) legacy.gaps.afterStyle = '\n';
+// page-provenance.css may already carry a cache key (scripts/lib/template.cjs keyRootShared), so the gap
+// patterns allow a ?v= on it; a converted page keeps the layout it had.
+const provCss = `<link rel="stylesheet" href="${up.replace(/\./g, '\\.')}page-provenance\\.css(?:\\?[^"]*)?">`;
+if (new RegExp(`</style>\\n\\n${provCss}`).test(html)) legacy.gaps.afterStyle = '\n';
 if (/<\/footer>\n<script/.test(html)) legacy.gaps.afterFooter = '';
-if (html.includes(`<link rel="stylesheet" href="${up}page-provenance.css">\n\n<link rel="stylesheet" href="${up}site-nav.css`)) legacy.gaps.afterProvenanceCss = '\n';
+if (new RegExp(`${provCss}\\n\\n<link rel="stylesheet" href="${up.replace(/\./g, '\\.')}site-nav\\.css`).test(html)) legacy.gaps.afterProvenanceCss = '\n';
 if (/<\/section>\n\n<section/.test(html)) legacy.gaps.betweenSections = '\n';
 if (/<\/main>\n<footer>/.test(html)) legacy.gaps.afterMain = '';
 if (/<nav class="wrap toc"[^>]*>\n  <h2 data-i18n="toc.title"><\/h2>\n  <ol><li>/.test(html)) legacy.compactToc = true;
@@ -380,7 +383,9 @@ if (!res.errors.length) {
   // The cache key of a file the page loads from its own folder is not part of the conversion: since
   // 2026-12-24 the build writes it from that file's content (specs/site-template.md 「缓存键」), so a
   // converted page's own scripts get new keys on purpose, exactly once. Compare the rest byte for byte.
-  const noKeys = s => s.replace(/(src|href)="([^"\/:?#]+\.(?:js|mjs|css))\?v=[^"&]*/g, '$1="$2?v=');
+  const noKeys = s => s.replace(/(src|href)="([^"\/:?#]+\.(?:js|mjs|css))\?v=[^"&]*/g, '$1="$2?v=')
+    // page-provenance.css gets its key for the first time here, so a live page may have no query at all.
+    .replace(/(href)="((?:\.\.\/)+page-provenance\.css)(?:\?v=[^"&]*)?/g, '$1="$2');
   if (noKeys(res.outputs['index.html']) !== noKeys(html)) {
     const a = noKeys(res.outputs['index.html']), b = noKeys(html), i = [...a].findIndex((c, j) => c !== b[j]);
     problems.push(`index.html differs from the live page at byte ${i} (cache keys aside): built ${JSON.stringify(a.slice(Math.max(0, i - 40), i + 60))} vs live ${JSON.stringify(b.slice(Math.max(0, i - 40), i + 60))}`);

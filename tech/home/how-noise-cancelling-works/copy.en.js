@@ -309,5 +309,5 @@ window.ESSAY_COPY.en = {
   "site.bl.8": "<a href=\"../../../signal/systems/how-radar-works/\">How Does Radar Work? Echoes, Range, Speed and Rain</a>: <a href=\"../../../signal/systems/how-radar-works/#ch11\">its chapter 11</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.9": "<a href=\"../../../signal/systems/lti-systems/\">Impulse & LTI · Slap the System</a>: <a href=\"../../../signal/systems/lti-systems/#step2\">its step 2</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>"
+  "site.rel.1": "<a href=\"../../../signal/control/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>"
 };

@@ -572,7 +572,11 @@
     "en": "Measure an output, compare it with a target, and adjust the input. Results depend on the controller, system, delay and noise."
    },
    "formula": "measure → compare → act",
-   "source": "../signal/control/inverted-pendulum/#step2"
+   "source": "../signal/control/inverted-pendulum/#step2",
+   "aliases": {
+    "zh": ["闭环控制", "负反馈", "PID 控制", "倒立摆", "自平衡机器人", "反馈回路", "开环和闭环的区别"],
+    "en": ["closed-loop control", "negative feedback", "PID control", "inverted pendulum", "self-balancing robot", "feedback loop", "open loop vs closed loop"]
+   }
   },
   {
    "id": "probability",
