@@ -2744,14 +2744,14 @@
       "developer": "Claude Code",
       "edition": "claude-code-kepler-orbits-20261117",
       "kind": "original",
-      "sourceRevision": "3832bc8d85190be2cb90f215ab7c3820b05f0014",
+      "sourceRevision": "4c89227c1ef855f2e903ebf83af5d173b43efb67",
       "scope": {
         "zh": "整课由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-11-17 起取代本地址上的原版；2026-12-23 由 claude-opus-5-6 修订：新增三定律总述、火星算例、八大行星数据表和问答，标题和小标题重写",
         "en": "Whole lesson written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-11-17 it replaces the earlier lesson at this address; revised on 2026-12-23 by claude-opus-5-6: the statement of the three laws, the example for Mars, the table of eight planets and the questions are new, title and headings rewritten"
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition in 51e9f8bf8f92b58cc94540bfc552913d3b6d9192 (variants/claude-code/kepler-orbits/); promoted to this address in 408201ac6ddbe3007df7b669cbeaf4cbb4a3601c after the comparison in specs/reviews/lesson-version-choice-20261117.md; self-checked, then independently reviewed 2026-11-17 by a separate Claude Code session (same model), specs/reviews/site-template-phase3c-review-20261117.md; no human or cross-model review yet; revised 2026-12-23 by Claude Code (claude-opus-5-6), self-checked, that revision has had no independent review yet",
       "path": "earth/astronomy/kepler-orbits/index.html",
-      "previousSourceRevision": "ced3fff1cb9d3b955141a09b23680c9a92fb7ced"
+      "previousSourceRevision": "3832bc8d85190be2cb90f215ab7c3820b05f0014"
     },
     "acid-base-equilibrium": {
       "developer": "Claude Code",
@@ -2811,7 +2811,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-a-secret-in-public-20261118",
       "kind": "original",
-      "sourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7",
+      "sourceRevision": "3974f4df5ca40453716b300e30cf4e1cbc6817b6",
       "scope": {
         "zh": "整篇长文从零编写：钥匙送不出去、单向函数与模运算、Diffie–Hellman 与中间人、RSA、椭圆曲线、签名与证书链、安全强度与分解纪录、量子计算机会改变什么、格与 LWE、截至 2026 年 11 月的后量子迁移、读密码新闻的四个问题",
         "en": "Whole essay written from scratch: why a key cannot be sent, one-way functions and modular arithmetic, Diffie–Hellman and the man in the middle, RSA, elliptic curves, signatures and certificate chains, security levels and factoring records, what a quantum computer would change, lattices and LWE, the post-quantum migration as of November 2026, four questions for crypto news"
@@ -2819,7 +2819,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) and finished by Claude Code (claude-fable-5-2); the English copy was translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-11-18 by a separate Claude Code session (claude-fable-5-2) and revised accordingly, with the review completed by a third session. See the page BRIEF.md and specs/reviews/a-secret-in-public-review-20261118.md.",
       "path": "computing/systems/a-secret-in-public/index.html",
       "originalSourceRevision": "1bfc57027e17d2690f9bbb111cde7c05b75429e0",
-      "previousSourceRevision": "1bfc57027e17d2690f9bbb111cde7c05b75429e0"
+      "previousSourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7"
     },
     "why-chips-are-hard": {
       "developer": "Claude Code",
@@ -2894,8 +2894,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-quantum-computers-do-20261118",
       "kind": "original",
-      "sourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
-      "previousSourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7",
+      "sourceRevision": "3974f4df5ca40453716b300e30cf4e1cbc6817b6",
+      "previousSourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
       "scope": {
         "zh": "整篇长文从零编写：一个量子比特、干涉、纠缠与 CHSH、n 个比特的状态空间、最小的量子算法、格罗弗搜索、周期与肖尔算法、哪些问题会变快、噪声、纠错与表面码、截至 2026 年的前沿、读量子新闻的五个问题",
         "en": "Whole essay written from scratch: one qubit, interference, entanglement and CHSH, the state space of n qubits, the smallest quantum algorithm, Grover's search, period finding and Shor's algorithm, which problems speed up, noise, error correction and the surface code, the frontier as of 2026, five questions for quantum news"
@@ -3410,8 +3410,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-magnitude-means-20261202",
       "kind": "original",
-      "sourceRevision": "355eeab40801c8129fee0cbc5e6141c28dae5b6b",
-      "previousSourceRevision": "290a25c1caa00cd969ff204b8cf52b7523c7d2dc",
+      "sourceRevision": "85bd1ec79cb1e2ab1e662d745b666bb9d7583339",
+      "previousSourceRevision": "355eeab40801c8129fee0cbc5e6141c28dae5b6b",
       "scope": {
         "zh": "整篇长文从零编写：慢慢攒，一下子放；“7 级”量的是断层；震级不是震感；先到的波报信；一整片木块；小震多，大震少；余震越来越少；猜猜下一次；看懂一条地震新闻",
         "en": "Whole essay written from scratch: Slow Build-Up, Sudden Release; “Magnitude 7” Measures the Fault; Magnitude Is Not Shaking; The Early Wave Brings the News; A Whole Field of Blocks; Small Quakes Are Many, Large Ones Few; Aftershocks Thin Out; Guess the Next One; Reading an Earthquake Story"
@@ -3725,8 +3725,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-bridges-stand-20261202",
       "kind": "original",
-      "sourceRevision": "7c63988ddbf37302fdf5cb904bf2c88d6969dcb6",
-      "previousSourceRevision": "0836bf565f0c032a1b68cdf077decba81cccaeb4",
+      "sourceRevision": "85bd1ec79cb1e2ab1e662d745b666bb9d7583339",
+      "previousSourceRevision": "7c63988ddbf37302fdf5cb904bf2c88d6969dcb6",
       "scope": {
         "zh": "整篇长文从零编写：每个节点上，力都要抵消；梁怎么弯：弯矩和截面形状；细长的柱子不是被压碎的，是被压弯的；拱、悬索和斜拉：让材料只受拉或只受压；放大一倍为什么不行；风、人群和共振；留多少余量：安全系数与疲劳；前沿在哪（2026 年 12 月）：最长跨度、健康监测、垮塌调查",
         "en": "Whole essay written from scratch: Force balance at every joint; How a beam bends: bending moment and section shape; Slender columns are not crushed, they buckle; Arches, cables and cable-stays: keeping material in tension or compression; Why you cannot simply scale a bridge up; Wind, crowds and resonance; How much margin to leave: safety factors and fatigue; Where the frontier is (December 2026): record spans, health monitoring, collapse investigations"
@@ -4096,7 +4096,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-we-see-inside-the-body-20261210",
       "kind": "original",
-      "sourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
+      "sourceRevision": "4c89227c1ef855f2e903ebf83af5d173b43efb67",
       "scope": {
         "zh": "整篇长文从零编写：X 光、CT、B 超和核磁是怎么看见身体里面的",
         "en": "Whole essay written from scratch: How X-rays, CT, Ultrasound and MRI See Inside the Body"
@@ -4105,7 +4105,7 @@
       "path": "tech/medical/how-we-see-inside-the-body/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "21c5ad7c46261c3c42637b2c7c02b67ad0dd1229"
+      "previousSourceRevision": "005592486453eb52f06cc23d53867dac5749f293"
     },
     "why-cooking-times-vary": {
       "developer": "Claude Code",
@@ -4376,8 +4376,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-dynasties-cycle-20261223",
       "kind": "original",
-      "sourceRevision": "7151e17e3093fac9889f286d4347c382c361c024",
-      "previousSourceRevision": "eb3e3c3446db7c4256a43279ef7d2dc1ffad199e",
+      "sourceRevision": "02ef269ce0880e410dc738c275235e3a8df3b9bd",
+      "previousSourceRevision": "7151e17e3093fac9889f286d4347c382c361c024",
       "scope": {
         "zh": "整篇长文从零编写：中国的王朝到底能活多久；人口增长会拖垮王朝吗；国家的税基是怎么流失的；什么是“精英过剩”；国家越复杂，越难维持吗；团结会一代一代消退吗；气候和瘟疫会让王朝灭亡吗；外敌是原因，还是最后一根稻草；“王朝周期”这个说法本身对吗；国家兴亡研究的前沿（2026）；读到“某国要衰落了”，该问什么",
         "en": "Whole essay written from scratch: How Long Did Chinese Dynasties Last?; Did Population Growth Bring Dynasties Down?; How Does a State Lose Its Tax Base?; What Is Elite Overproduction?; Do Complex Societies Collapse Under Their Own Weight?; Does Solidarity Fade With Each Generation?; Did Climate and Plague End Dynasties?; Were Invaders the Cause, or the Last Straw?; Is the Dynastic Cycle Real?; What Do Researchers Still Disagree About? (2026); \"Is This Country in Decline?\" Six Questions to Ask"
@@ -4511,8 +4511,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-causes-tides-20261223",
       "kind": "original",
-      "sourceRevision": "1bc51eaa467e682afcd0e4ae187121b7deeb12cc",
-      "previousSourceRevision": "f89671b749a032da9677f0fe61b5e22f336745d5",
+      "sourceRevision": "4c89227c1ef855f2e903ebf83af5d173b43efb67",
+      "previousSourceRevision": "1bc51eaa467e682afcd0e4ae187121b7deeb12cc",
       "scope": {
         "zh": "整篇长文从零编写：潮汐是什么力引起的？不是拉力，是拉力的差；背着月亮的那一面，为什么也涨潮？；为什么一天有两次涨潮，每天还晚五十分钟？；大潮和小潮有什么区别？；海里真的有两个水包吗？；为什么有的地方一天只涨一次潮？；为什么芬迪湾潮差那么大，钱塘江会有涌潮？；潮汐表是怎么算出来的？；月亮正在远离地球吗，一天会变长吗？；前沿：潮汐能，还有哪些没弄清楚？；去海边之前，怎么读潮汐表？",
         "en": "Whole essay written from scratch: What force causes tides? Not the pull, but the difference in pull; Why is there a high tide on the side facing away from the Moon?; Why are there two high tides a day, and why 50 minutes later each day?; Spring tide vs neap tide: what is the difference?; Are there really two tidal bulges in the ocean?; Why do some places have only one high tide a day?; Why are the Bay of Fundy tides so high, and what makes a tidal bore?; How do tide tables work?; Is the Moon moving away, and are days getting longer?; Tidal energy and open questions: what is still being worked out?; How do you read a tide table before going to the beach?"
@@ -4631,7 +4631,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-seismic-waves-20261223",
       "kind": "original",
-      "sourceRevision": "433ca085141bbbb7e8605df8f8d63e4dea45f51e",
+      "sourceRevision": "85bd1ec79cb1e2ab1e662d745b666bb9d7583339",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；震级一节和读地震图练习取自原版（Claude Sonnet）的内容，重新编写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the magnitude section and the seismogram exercise follow the earlier lesson (Claude Sonnet) and were rewritten"
@@ -4640,7 +4640,7 @@
       "path": "earth/geo/seismic-waves/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "cc105f71de5e0f1c85fb3edc9c58dafe17e89e19"
+      "previousSourceRevision": "433ca085141bbbb7e8605df8f8d63e4dea45f51e"
     },
     "latitude-longitude": {
       "developer": "Claude Code",
@@ -4871,8 +4871,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-is-the-golden-ratio-real-20261223",
       "kind": "original",
-      "sourceRevision": "fbf2fea3ebd71e4330fa4e65161678110adada0f",
-      "previousSourceRevision": "f38afd322becfff6664812586074b6ce11d94e42",
+      "sourceRevision": "95b4a147c5cb91f13032989e16b779c088e8176d",
+      "previousSourceRevision": "fbf2fea3ebd71e4330fa4e65161678110adada0f",
       "scope": {
         "zh": "整篇长文从零编写：黄金分割比例是多少，怎么算出来的？；黄金分割为什么是无理数？它有多“无理”？；斐波那契数列的规律，为什么会通向黄金分割？；五边形里为什么也有黄金分割？；斐波那契数列在自然界里真的存在吗？先数向日葵；植物不会算数，怎么找到 137.5°？；鹦鹉螺壳是黄金螺旋吗？；帕特农神庙和金字塔里有黄金分割吗？；黄金矩形真的更好看吗？脸也有黄金比例吗？；设计里谁真的用了黄金分割？还有什么没弄清楚？；看到“黄金比例”的说法，怎么自己检验？",
         "en": "Whole essay written from scratch: What is the golden ratio, and how do you calculate it?; Why is the golden ratio irrational, and how irrational is it?; Fibonacci sequence and golden ratio: why does one lead to the other?; Why is there a golden ratio in the pentagon?; Is the Fibonacci sequence really in nature? Start by counting sunflowers; How does a plant find 137.5° without doing arithmetic?; Is the nautilus shell a golden spiral?; Is the golden ratio in the Parthenon and the pyramids?; Are golden rectangles really more beautiful? And golden ratio faces?; Who really uses the golden ratio in design, and what is still unknown?; How can you check a golden ratio claim yourself?"
@@ -4946,8 +4946,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-projects-run-late-20261223",
       "kind": "original",
-      "sourceRevision": "b1304fb8379129e2ebf9773e9430708f2beb1be0",
-      "previousSourceRevision": "0ebb193467fa840faf13184c90ba46642b2839e7",
+      "sourceRevision": "95b4a147c5cb91f13032989e16b779c088e8176d",
+      "previousSourceRevision": "b1304fb8379129e2ebf9773e9430708f2beb1be0",
       "scope": {
         "zh": "整篇长文从零编写：估计都很公道，为什么加起来还是晚？；为什么一个团队晚了，所有人都要等？；什么是关键路径？它为什么会变？；什么是规划谬误？人估时间到底偏多少？；一天的活，为什么要等一星期？；项目超期超支有多常见？多少项目会失败？；是估错了，还是故意报低？；给延期的项目加人，会更晚吗？；哪些办法真的有用？参考类预测和小步交付；还有哪些事情没有弄清楚？；下一次做计划，可以怎么做？",
         "en": "Whole essay written from scratch: Why do projects take longer than planned, even with fair estimates?; Why does one late team hold up everyone?; What is the critical path, and why does it move?; What is the planning fallacy, and how far off are people?; Why does a one-day job take a week when another team does it?; How often do projects overrun, and what share of projects fail?; Are the estimates mistakes, or lies?; Does adding people to a late project make it later?; What actually helps? Reference class forecasting and smaller steps; What is still not known about project delays?; What can you do with your next plan?"
@@ -5066,7 +5066,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-relativity-20261223",
       "kind": "original",
-      "sourceRevision": "4e054c8668ce9a7ae7eb1b7c464dbc6a060b166e",
+      "sourceRevision": "3974f4df5ca40453716b300e30cf4e1cbc6817b6",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；两条公设、飞船算例、γ 数值表、双生子和速度相加的直接答案、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the two postulates, the spaceship example, the table of γ, the direct answers on the twins and on adding speeds and the questions are new, by claude-opus-5-6"
@@ -5075,7 +5075,7 @@
       "path": "physics/modern/relativity/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "d0dfa96caa21dcabbe3f0cde164ce54c25d31b8e"
+      "previousSourceRevision": "4e054c8668ce9a7ae7eb1b7c464dbc6a060b166e"
     },
     "logistic-growth": {
       "developer": "Claude Code",
@@ -5603,8 +5603,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-the-solar-system-formed-20261224",
       "kind": "original",
-      "sourceRevision": "ac99c76bb2542d7e872bb8a74bdb8202b8314fef",
-      "previousSourceRevision": "139baf6b83c4103ed5eb837c420230934590e46d",
+      "sourceRevision": "4c89227c1ef855f2e903ebf83af5d173b43efb67",
+      "previousSourceRevision": "ac99c76bb2542d7e872bb8a74bdb8202b8314fef",
       "scope": {
         "zh": "整篇长文从零编写：太阳系有什么线索？同一个平面，同一个方向；气体云为什么会变成一个扁盘？；为什么里面是岩石，外面是巨行星？雪线；尘埃怎么变成星子？一米的坎；岩石行星是怎么长成的？；木星为什么那么大？巨行星又搬过家吗？；月亮是撞出来的吗？；太阳系的年龄是怎么量出来的？；剩下的边角料说了什么？小行星、彗星和水；别的行星系也是这样吗？（2026）；你自己能看到什么？",
         "en": "Whole essay written from scratch: What are the clues? One plane, one direction; Why did the gas cloud become a flat disc?; Why are the inner planets rocky and the outer ones giants? The snow line; How does dust become planetesimals? The metre barrier; How did the rocky planets form?; Why is Jupiter so big, and did the giant planets move?; How was the Moon formed?; How do we know the age of the Solar System?; What do the leftovers tell us? Asteroids, comets and water; Do other planetary systems look like ours? (2026); What can you see for yourself?"
@@ -5618,8 +5618,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-rocks-form-20261224",
       "kind": "original",
-      "sourceRevision": "26efdabfab4e41735882a682fb2cfff8e5ce3726",
-      "previousSourceRevision": "139baf6b83c4103ed5eb837c420230934590e46d",
+      "sourceRevision": "02ef269ce0880e410dc738c275235e3a8df3b9bd",
+      "previousSourceRevision": "26efdabfab4e41735882a682fb2cfff8e5ce3726",
       "scope": {
         "zh": "整篇长文从零编写：三大类岩石怎么区分？；岩浆要多久才能变成石头？；花岗岩和玄武岩有什么区别？；沙子和泥是怎么变成石头的？；没有熔化，石头怎么也会变？；岩石循环为什么不是一个圈？；怎么看出哪层石头更老？；怎么知道一块石头几岁？；恐龙灭绝是 6,600 万年前，这个数怎么来的？；关于石头，还有哪些事没有定论？；捡起一块石头，怎么认出它是什么？",
         "en": "Whole essay written from scratch: What are the three types of rock?; How long does magma take to turn into rock?; What is the difference between granite and basalt?; How do sand and mud turn into stone?; How do metamorphic rocks form without melting?; Why is the rock cycle not a circle?; How can you tell which rock layer is older?; How do we know how old a rock is?; How do we know the dinosaurs died out 66 million years ago?; What do geologists still not know about rocks?; How do you identify a rock you have picked up?"
@@ -5633,8 +5633,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-fluids-flow-20261223",
       "kind": "original",
-      "sourceRevision": "7c63988ddbf37302fdf5cb904bf2c88d6969dcb6",
-      "previousSourceRevision": "36660f2a956f876b387dbf51406171f8d812e9e1",
+      "sourceRevision": "02ef269ce0880e410dc738c275235e3a8df3b9bd",
+      "previousSourceRevision": "7c63988ddbf37302fdf5cb904bf2c88d6969dcb6",
       "scope": {
         "zh": "整篇长文从零编写：黏度是什么？蜂蜜为什么流得慢；为什么捏住水管，水就喷得更快；伯努利原理怎么理解？为什么流得快的地方压强低；伯努利原理的三个常见误用；管子细一半，流量为什么只剩十六分之一；层流和湍流的区别：雷诺数是什么；卡门涡街：障碍物后面为什么会甩出漩涡；阻力是怎么来的？雨滴为什么砸不伤人；边界层是什么？高尔夫球为什么有小坑；湍流：哪些已经知道，哪些还不知道（2026）；回家就能看的几件事",
         "en": "Whole essay written from scratch: What is viscosity, and why does honey pour so slowly?; Why does water speed up when you pinch a hose?; Bernoulli's principle explained: why is pressure lower where fluid moves faster?; Three common Bernoulli misconceptions; Halve a pipe's width: why does only a sixteenth of the flow get through?; Laminar vs turbulent flow: what is the Reynolds number?; The Kármán vortex street: why do obstacles shed vortices?; What causes drag, and why don't raindrops hurt?; What is a boundary layer, and why do golf balls have dimples?; Turbulence: what is known and what is not (2026); Fluid dynamics you can see at home"
@@ -5813,8 +5813,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-killed-the-dinosaurs-20261224",
       "kind": "original",
-      "sourceRevision": "94c3eb0c17b44767aed153acbc32cd1660f32f6f",
-      "previousSourceRevision": "139baf6b83c4103ed5eb837c420230934590e46d",
+      "sourceRevision": "02ef269ce0880e410dc738c275235e3a8df3b9bd",
+      "previousSourceRevision": "94c3eb0c17b44767aed153acbc32cd1660f32f6f",
       "scope": {
         "zh": "整篇长文从零编写：恐龙灭绝时，谁死了，谁活了下来？；恐龙是突然灭绝的，还是慢慢衰落的？；是谁发现恐龙死于小行星？铱层的故事；希克苏鲁伯陨石坑在哪里，撞击有多大？；小行星撞击后的几小时、几天里发生了什么？；撞击之后的冬天有多冷，多黑？；为什么恐龙死了，鸟、鳄鱼和哺乳动物却活了下来？；是火山还是小行星灭绝了恐龙？；五次生物大灭绝是哪五次，哪一次最严重？；我们正在经历第六次大灭绝吗？；小行星还会撞地球吗，现在能挡住吗？",
         "en": "Whole essay written from scratch: Which animals died with the dinosaurs, and which survived?; Did the dinosaurs die out suddenly or gradually?; Who discovered that an asteroid killed the dinosaurs? The iridium layer; Where is the Chicxulub crater, and how big was the asteroid?; What happened in the first hours and days after the asteroid hit?; How cold and dark was the impact winter?; Why did birds, crocodiles and mammals survive but not dinosaurs?; Was it volcanoes or an asteroid that killed the dinosaurs?; What were the five mass extinctions, and which was the worst?; Are we in a sixth mass extinction?; Could an asteroid hit Earth again, and could we stop it?"
@@ -6111,7 +6111,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-volcanoes-erupt-20261224",
       "kind": "original",
-      "sourceRevision": "4bb1b71564ca108fdb7a701fb885839689069be0",
+      "sourceRevision": "02ef269ce0880e410dc738c275235e3a8df3b9bd",
       "previousSourceRevision": "4bb1b71564ca108fdb7a701fb885839689069be0",
       "scope": {
         "zh": "整篇长文从零编写：地下的石头为什么会熔化？；是什么把岩浆推出地面？；岩浆为什么有的稀、有的稠？；为什么有的火山流，有的火山炸？；火山有哪几种类型，是怎么堆出来的？；火山灰能冲多高？；火山最危险的是熔岩吗？；火山喷发怎么分级？黄石会不会喷？；火山喷发会让全球变冷吗？；火山喷发能预测吗？；去火山旅行之前，该看什么？",
@@ -6126,7 +6126,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-things-keep-spinning-20261224",
       "kind": "original",
-      "sourceRevision": "09956069d6d4a8cfa9e203cc6b7d88c610c6e259",
+      "sourceRevision": "4c89227c1ef855f2e903ebf83af5d173b43efb67",
       "previousSourceRevision": "09956069d6d4a8cfa9e203cc6b7d88c610c6e259",
       "scope": {
         "zh": "整篇长文从零编写：转起来的东西为什么会一直转？；转动惯量是什么意思？；花样滑冰收手，为什么越转越快？；力矩是什么，它怎样改变转动？；一样重的圈和盘，谁先滚到底？；陀螺为什么不会倒？；陀螺往哪边绕圈，绕多快？；猫从高处落下，没有东西可推，怎么翻身？；自行车不倒，是因为轮子在转吗？；地球自转在变慢吗？；有些死去的恒星，为什么会突然转快？；看到一个转着的东西，先问哪三件事？",
@@ -6141,7 +6141,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-buildings-survive-earthquakes-20261224",
       "kind": "original",
-      "sourceRevision": "918eefc778ec05fbda63c94d1ddae67ef69b386b",
+      "sourceRevision": "85bd1ec79cb1e2ab1e662d745b666bb9d7583339",
       "previousSourceRevision": "918eefc778ec05fbda63c94d1ddae67ef69b386b",
       "scope": {
         "zh": "整篇长文从零编写：地震是怎么把楼推倒的？；高楼和矮楼，哪个更怕地震？；什么是反应谱？；为什么抗震设计允许楼受损？；什么样的楼最容易在地震中倒塌？；软土和液化：为什么有时是地先坏了？；木头房子和斗拱真的更抗震吗？；隔震楼是什么？基础隔震怎么工作？；台北 101 的阻尼器有什么用？；抗震技术的前沿：震后马上能用的楼（截至 2026 年 12 月）；地震来了怎么办？“抗八级”又是什么意思？",
@@ -6156,7 +6156,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-entanglement-is-20261224",
       "kind": "original",
-      "sourceRevision": "45233a272c3e9ced4c96769026ba9b9e19f99408",
+      "sourceRevision": "3974f4df5ca40453716b300e30cf4e1cbc6817b6",
       "previousSourceRevision": "45233a272c3e9ced4c96769026ba9b9e19f99408",
       "scope": {
         "zh": "整篇长文从零编写：事先商量好，能赢几成？；纠缠的粒子，不就是分装两盒的一双手套吗？；那么，纠缠到底是一种什么状态？；爱因斯坦在担心什么？；贝尔定理到底说了什么？；真的有人做过这个实验吗？；会不会是仪器被骗了？；既然隔得再远都有默契，能用它超光速传消息吗？；贝尔定理排除了什么，还剩下什么？；量子纠缠现在有什么用？；2026 年底走到哪一步，听到“量子某某”怎么问？",
@@ -6171,7 +6171,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-the-pyramids-were-built-20261224",
       "kind": "original",
-      "sourceRevision": "a3aa8c1005f3fcd0553c8d2e82ce38d012111b8f",
+      "sourceRevision": "95b4a147c5cb91f13032989e16b779c088e8176d",
       "previousSourceRevision": "a3aa8c1005f3fcd0553c8d2e82ce38d012111b8f",
       "scope": {
         "zh": "整篇长文从零编写：胡夫金字塔用了多少块石头？；第一座金字塔是谁建的？他们失败过吗？；石头从哪里来，用什么工具凿下来？；石头怎么运到工地？一本四千多年前的日记；古埃及人怎么在沙地上拖几吨重的石头？；金字塔的坡道是什么样的？；越往上越难，还是越往上越省？；金字塔为什么能对得这么准？；金字塔是奴隶建的吗？；建金字塔用了多少人？他们吃什么？；金字塔还有哪些未解之谜？怎样判断一条“终于破解”的新闻？",

@@ -15,7 +15,7 @@
   ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261224d",
+  "version": "20261224e",
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成。历史和引用的数字在写作时对照过公开来源，清单和每条读到什么程度见 BRIEF.md，有一项研究只读到摘要；模型的数字用另写的计算和 NIST 的认证值核对过。没有统计学专业人士审阅过。",
     "en": "Written by Claude Code (claude-opus-5-6). History and quoted figures were checked against published sources while writing; BRIEF.md lists them and how much of each was read (one study: abstract only). The models are tested against separately written calculations and NIST's certified values. No professional statistician has reviewed it."

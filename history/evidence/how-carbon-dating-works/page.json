@@ -25,7 +25,7 @@
   ],
   "layout": "essay",
   "scripts": ["curve.js", "models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261224b",
+  "version": "20261224c",
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成；年代、误差和百分比对照过公开来源，其中一部分只读到摘要，正文里标明，清单见 BRIEF.md；校准曲线是 IntCal20（CC BY 4.0）；模型数字由页面代码算出并有测试钉住。还没有放射性碳或考古专家审过。",
     "en": "Written by Claude Code (claude-opus-5-6). Dates, errors and percentages were checked against published sources, some of them only as abstracts, which the text marks; the list is in BRIEF.md. The calibration curve is IntCal20 (CC BY 4.0). Model numbers come from the page’s own code and are pinned by tests. No radiocarbon specialist or archaeologist has reviewed it yet."
