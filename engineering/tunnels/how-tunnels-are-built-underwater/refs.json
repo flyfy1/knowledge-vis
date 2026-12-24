@@ -1,0 +1,81 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-tunnels-are-built-underwater",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "pressure",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch3.p8",
+   "to": "why-bridges-stand",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "why-ships-float",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "why-concrete-hardens",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "pressure",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch6.p7",
+   "to": "how-buildings-survive-earthquakes",
+   "anchor": "ch6"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "why-bridges-stand",
+  "pressure",
+  "why-ships-float",
+  "how-buildings-survive-earthquakes",
+  "binomial-normal"
+ ],
+ "bindings": [
+  "ch1.p40",
+  "ch1.t40",
+  "ch4.lo",
+  "ch4.hi",
+  "ch4.room",
+  "ch4.room5",
+  "ch4.per",
+  "ch4.shift",
+  "ch5.disp",
+  "ch5.spare",
+  "ch6.p20",
+  "ch6.area",
+  "ch6.push",
+  "ch6.t",
+  "ch6.push40",
+  "ch7.q",
+  "ch7.q8",
+  "ch7.grout",
+  "ch7.lim",
+  "ch7.best",
+  "ch7.deep",
+  "ch7.day",
+  "ch7.kw",
+  "ch7.burst",
+  "ch8.S",
+  "ch8.i",
+  "ch8.S40",
+  "ch8.tilt",
+  "ch8.lost",
+  "ch9.add",
+  "ch9.s3",
+  "ch9.b3",
+  "ch9.r3",
+  "ch9.s18",
+  "ch9.r18"
+ ]
+}

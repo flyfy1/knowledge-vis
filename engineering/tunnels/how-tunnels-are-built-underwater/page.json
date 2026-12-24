@@ -1,0 +1,102 @@
+{
+  "slug": "how-tunnels-are-built-underwater",
+  "kind": "essay",
+  "created": "2026-12-24",
+  "category": "engineering",
+  "subtopic": "tunnels",
+  "stage": "senior",
+  "path": "engineering/tunnels/how-tunnels-are-built-underwater/",
+  "tags": [
+    {
+      "zh": "隧道",
+      "en": "Tunnels"
+    },
+    {
+      "zh": "土木工程",
+      "en": "Civil Engineering"
+    },
+    {
+      "zh": "盾构机",
+      "en": "Tunnel Boring Machines"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "version": "20261224a",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；工程数据、事故人数和在建工程的进展在 2026-12-24 打开来源核对，转述的数字在正文或来源里注明。模型数字由页面代码算出并有测试钉住，渗水公式用有限差分检验。",
+    "en": "Written by Claude Code (claude-opus-5-6). Engineering figures, deaths and the progress of current projects were checked against opened sources on 2026-12-24; second-hand figures are marked in the text or the source list. Model numbers come from the page's own code and are pinned by tests, and the leakage formula is checked with finite differences."
+  },
+  "dynamicKeys": {
+    "u": [
+      "kpa",
+      "m",
+      "mm",
+      "km",
+      "mn",
+      "t",
+      "pct",
+      "lps",
+      "m3",
+      "kw",
+      "one",
+      "ms"
+    ],
+    "ch4.say": [
+      "open",
+      "in",
+      "near",
+      "ok",
+      "up"
+    ],
+    "ch6.say": [
+      "apart",
+      "leak",
+      "touch",
+      "half",
+      "shut"
+    ],
+    "ch7.k": [
+      "tight",
+      "joint",
+      "crack",
+      "loose"
+    ],
+    "ch7.say": [
+      "ok",
+      "pump",
+      "flood"
+    ],
+    "ch8.say": [
+      "small",
+      "look"
+    ],
+    "ch9.say": [
+      "short",
+      "long",
+      "deep"
+    ],
+    "ch9.way": [
+      "sink",
+      "bore",
+      "rock"
+    ]
+  }
+}
