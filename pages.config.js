@@ -429,7 +429,6 @@ window.KNOWLEDGE_ESSAYS = [
   "how-film-editing-works",
   "what-killed-the-dinosaurs",
   "what-is-eulers-number",
-  "what-blood-pressure-means",
   "scarcity-moves"
 ];
 
@@ -2990,13 +2989,6 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "身体从没见过的病毒，免疫系统凭什么认得出来？从随机造受体、胸腺筛选、克隆扩增，讲到抗体越打越准、发炎发烧、过敏和自身免疫，最后读懂血常规里的白细胞。", en: "How does the immune system recognise a virus it has never met? Random receptors, clonal selection, fever, allergies, autoimmunity and blood counts explained." },
     tags: [{ zh: "免疫学", en: "Immunology" }, { zh: "过敏与自身免疫", en: "Allergy & Autoimmunity" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
     category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/how-the-immune-system-decides/", created: "2026-12-23"
-  },
-  {
-    slug: "what-blood-pressure-means",
-    title: { zh: "高压和低压是什么意思：血压的两个数字", en: "What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained" },
-    desc: { zh: "高压和低压是同一条压力波的顶和底。讲清血压为什么会高、血管怎么变硬和堵住、多少算高、降压的好处和坏处，以及在家怎么量才准，带五个可以拖动的模型。", en: "What systolic and diastolic mean, what counts as high in the US, Europe and China, why arteries stiffen and clog, and how to measure at home. Five models." },
-    tags: [{ zh: "血压", en: "Blood pressure" }, { zh: "血管", en: "Arteries" }, { zh: "临床试验", en: "Clinical trials" }, { zh: "长文", en: "Long-form Essay" }],
-    category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/what-blood-pressure-means/", created: "2026-12-24"
   },
   {
     slug: "what-exercise-changes",

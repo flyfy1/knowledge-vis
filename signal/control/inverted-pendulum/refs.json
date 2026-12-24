@@ -104,15 +104,6 @@
    ]
   },
   {
-   "from": "what-blood-pressure-means",
-   "links": [
-    {
-     "from": "ch3",
-     "to": "step2"
-    }
-   ]
-  },
-  {
    "from": "what-exercise-changes",
    "links": [
     {

@@ -63,11 +63,6 @@
    "anchor": "c7"
   },
   {
-   "from": "ch3.limit",
-   "to": "what-blood-pressure-means",
-   "anchor": "ch8"
-  },
-  {
    "from": "ch6.p1",
    "to": "hypothesis-testing",
    "anchor": "step0"
@@ -127,19 +122,6 @@
     {
      "from": "ch9",
      "to": "ch1"
-    }
-   ]
-  },
-  {
-   "from": "what-blood-pressure-means",
-   "links": [
-    {
-     "from": "ch8",
-     "to": "ch3"
-    },
-    {
-     "from": "ch8",
-     "to": "ch4"
     }
    ]
   },

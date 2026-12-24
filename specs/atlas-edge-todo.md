@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3233 linked page pairs · 2052 covered by an atlas edge · 14 with no concept on one side · **1167 to do**.
+3210 linked page pairs · 2043 covered by an atlas edge · 14 with no concept on one side · **1153 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -32,10 +32,6 @@ anchor; a link to the page top has no anchor).
 ## 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
 - `numbers-lie` → `central-limit-theorem`
-
-## 身体是怎么稳住的 / How the Body Keeps Things Steady → 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained
-
-- `body-in-balance#ch7` → `what-blood-pressure-means#ch3`: cardiac-output-budget → blood-pressure-regulation
 
 ## 钱是从哪里来的 / Where Money Comes From → 股票与债券 · 买到的到底是什么 / Stocks & Bonds · What Do You Actually Buy
 
@@ -3428,51 +3424,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-the-immune-system-decides#ch7` → `how-drugs-work#ch7`: ? → antibiotics-vs-viruses-trials
 
-## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 压强 / Pressure
-
-- `what-blood-pressure-means#ch1` → `pressure#step0`: systolic-diastolic-waveform → pressure
-
-## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 欧姆定律 · 电流是调出来的 / Ohm’s Law · Current You Tune by Hand
-
-- `what-blood-pressure-means#ch2` → `ohms-law#step0`: arterial-stiffness-windkessel → ohms-law
-
-## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 身体是怎么稳住的 / How the Body Keeps Things Steady
-
-- `what-blood-pressure-means#ch2` → `body-in-balance#ch7`: arterial-stiffness-windkessel → cardiac-output-budget
-
-## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
-
-- `what-blood-pressure-means#ch3` → `what-stress-does`: blood-pressure-regulation → ?
-
-## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 人为什么会变老 / Why We Age
-
-- `what-blood-pressure-means#ch4` → `why-we-age#ch1`: ? → gompertz-makeham-mortality
-
-## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 智能手表准吗：心率、血压、睡眠和卡路里是怎么测的 / How Accurate Are Smartwatches? What They Measure and What They Guess
-
-- `what-blood-pressure-means#ch6` → `what-a-smartwatch-can-measure#ch8`: white-coat-masked-hypertension → ?
-- `what-blood-pressure-means#ch10` → `what-a-smartwatch-can-measure#ch8`: cardiovascular-frontier → ?
-
-## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 信号检测论 · 分得清，和愿意说“有”，是两回事 / Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”
-
-- `what-blood-pressure-means#ch6` → `signal-detection#step3`: white-coat-masked-hypertension → signal-detection-theory
-
-## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience
-
-- `what-blood-pressure-means#ch7` → `how-science-decides#ch8`: blood-pressure-thresholds-trials → ?
-
-## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 药是怎么起作用的 / How Drugs Work
-
-- `what-blood-pressure-means#ch8` → `how-drugs-work#ch11`
-
-## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 体重为什么难减 / Why Weight Is Hard to Lose
-
-- `what-blood-pressure-means#ch9` → `why-weight-is-hard-to-lose#ch9`
-
-## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 运动到底改变了身体什么 / What Exercise Changes in the Body
-
-- `what-blood-pressure-means#ch9` → `what-exercise-changes#ch8`: ? → exercise-dose-response
-
 ## 运动到底改变了身体什么 / What Exercise Changes in the Body → 身体是怎么稳住的 / How the Body Keeps Things Steady
 
 - `what-exercise-changes` → `body-in-balance#ch7`: ? → cardiac-output-budget
@@ -3507,10 +3458,6 @@ anchor; a link to the page top has no anchor).
 ## 运动到底改变了身体什么 / What Exercise Changes in the Body → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
 
 - `what-exercise-changes#ch8` → `what-stress-does#ch9`: exercise-dose-response → ?
-
-## 运动到底改变了身体什么 / What Exercise Changes in the Body → 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained
-
-- `what-exercise-changes#ch8` → `what-blood-pressure-means#ch9`: exercise-dose-response → ?
 
 ## 运动到底改变了身体什么 / What Exercise Changes in the Body → 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls
 
@@ -4855,10 +4802,6 @@ anchor; a link to the page top has no anchor).
 ## 智能手表准吗：心率、血压、睡眠和卡路里是怎么测的 / How Accurate Are Smartwatches? What They Measure and What They Guess → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
 
 - `what-a-smartwatch-can-measure#ch7` → `what-stress-does#ch10`: ? → stress-research-frontier
-
-## 智能手表准吗：心率、血压、睡眠和卡路里是怎么测的 / How Accurate Are Smartwatches? What They Measure and What They Guess → 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained
-
-- `what-a-smartwatch-can-measure#ch8` → `what-blood-pressure-means#ch6`: ? → white-coat-masked-hypertension
 
 ## 智能手表准吗：心率、血压、睡眠和卡路里是怎么测的 / How Accurate Are Smartwatches? What They Measure and What They Guess → 卷积 · 一步一交互 / Convolution · One Interaction at a Time
 

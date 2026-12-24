@@ -323,7 +323,6 @@ window.ESSAY_COPY.zh = {
   "site.crumb.sub": "身体",
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../biology/ecology/how-evolution-works/\">进化是怎么发生的</a>：<a href=\"../../../biology/ecology/how-evolution-works/#ch9\">该文第 9 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
-  "site.bl.2": "<a href=\"../what-blood-pressure-means/\">高压和低压是什么意思：血压的两个数字</a>：<a href=\"../what-blood-pressure-means/#ch4\">该文第 4 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../investment/planning/how-long-will-the-money-last/\">存的钱够花多少年</a>",
   "site.rel.2": "<a href=\"../../../biology/body/body-in-balance/\">身体是怎么稳住的</a>",

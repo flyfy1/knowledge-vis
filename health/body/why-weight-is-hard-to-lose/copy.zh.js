@@ -345,8 +345,6 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "健康与身体",
   "site.crumb.sub": "身体",
-  "site.bl.title": "被这些页面引用",
-  "site.bl.1": "<a href=\"../what-blood-pressure-means/\">高压和低压是什么意思：血压的两个数字</a>：<a href=\"../what-blood-pressure-means/#ch9\">该文第 9 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../biology/body/body-in-balance/\">身体是怎么稳住的</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/thermodynamics/\">热力学 · 一口气追踪能量</a>",
