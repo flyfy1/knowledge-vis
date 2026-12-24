@@ -1,0 +1,244 @@
+{
+  "slug": "why-an-hour-has-sixty-minutes",
+  "path": "history/technology/why-an-hour-has-sixty-minutes/",
+  "category": "history",
+  "subtopic": "technology",
+  "stage": "senior",
+  "title": {
+    "zh": "为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历",
+    "en": "Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero"
+  },
+  "desc": {
+    "zh": "为什么一小时有 60 分钟、一天有 24 小时？60 来自两河流域的计数法，24 来自古埃及的 12 加 12。讲清哪些有文物作证、哪些只是猜测，还有十二时辰与百刻、法国的十进制时间、0 是谁发明的，配五个能动手的模型。",
+    "en": "Why are there 60 minutes in an hour and 24 hours in a day? Babylon’s sixties, Egypt’s twelves, who invented zero, and why decimal time failed in France."
+  },
+  "tags": [
+    {
+      "zh": "计时",
+      "en": "Timekeeping"
+    },
+    {
+      "zh": "六十进制",
+      "en": "Base 60"
+    },
+    {
+      "zh": "数字史",
+      "en": "History of Numbers"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "sexagesimal-system",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "六十进制",
+        "en": "Base 60 (sexagesimal)"
+      },
+      "desc": {
+        "zh": "两河流域从公元前 3200 年前后就用 10 和 6 交替进位来计数；为什么选 60，没有定论。",
+        "en": "Mesopotamia counted in alternating steps of 10 and 6 from about 3200 BC; why it settled on 60 is not known."
+      },
+      "aliases": {
+        "zh": [
+          "60 进制",
+          "苏美尔人为什么用六十进制",
+          "巴比伦六十进制",
+          "十二个指节数到六十"
+        ],
+        "en": [
+          "base 60",
+          "sexagesimal system",
+          "why did the Sumerians use base 60",
+          "Babylonian base 60"
+        ]
+      },
+      "relatedPages": [
+        "place-value",
+        "division-remainder"
+      ]
+    },
+    {
+      "id": "place-value-without-zero",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "没有 0 的位值制",
+        "en": "Place value without a zero"
+      },
+      "desc": {
+        "zh": "巴比伦人用两个记号加位置写数，空着的位看不见，1 和 60 一个样。",
+        "en": "Babylonian scribes wrote numbers with two signs and position; an empty place was invisible, so 1 and 60 looked the same."
+      },
+      "aliases": {
+        "zh": [
+          "巴比伦数字",
+          "楔形文字数字",
+          "巴比伦位值制"
+        ],
+        "en": [
+          "Babylonian numerals",
+          "cuneiform numbers",
+          "numbers without zero"
+        ]
+      },
+      "relatedPages": [
+        "place-value",
+        "switches-that-compute"
+      ]
+    },
+    {
+      "id": "seasonal-hours",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "随季节伸缩的小时",
+        "en": "Seasonal hours"
+      },
+      "desc": {
+        "zh": "白天永远分成 12 份，夏天的一小时就比冬天的长；24 个等长的小时是希腊天文学家的用法，机械钟之后才普及。",
+        "en": "With 12 hours to every day, summer hours are longer than winter ones; 24 equal hours were the practice of Greek astronomers and spread with mechanical clocks."
+      },
+      "aliases": {
+        "zh": [
+          "不等时",
+          "季节小时",
+          "古埃及的小时",
+          "二分时"
+        ],
+        "en": [
+          "unequal hours",
+          "temporal hours",
+          "equinoctial hours",
+          "Egyptian hours"
+        ]
+      },
+      "relatedPages": [
+        "seasons-orbit",
+        "day-night-rotation"
+      ]
+    },
+    {
+      "id": "chinese-shichen-ke",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "十二时辰与百刻",
+        "en": "Chinese shichen and ke"
+      },
+      "desc": {
+        "zh": "一昼夜 100 刻配不上 12 时辰，历代改过 120、96、108，清初改为 96 刻，1670 年起定下来。",
+        "en": "A day of 100 ke does not fit 12 shichen; reforms tried 120, 96 and 108, and the early Qing settled on 96, for good from 1670."
+      },
+      "aliases": {
+        "zh": [
+          "十二时辰",
+          "一刻钟为什么是 15 分钟",
+          "漏刻",
+          "百刻制",
+          "九十六刻"
+        ],
+        "en": [
+          "shichen",
+          "Chinese hours",
+          "ancient Chinese timekeeping",
+          "100 ke"
+        ]
+      },
+      "relatedPages": [
+        "how-calendars-keep-time"
+      ]
+    },
+    {
+      "id": "decimal-time-1793",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "法国的十进制时间",
+        "en": "French decimal time"
+      },
+      "desc": {
+        "zh": "1793 年立法一天 10 小时、每小时 100 分，1794 年 9 月起强制，1795 年 4 月无限期中止。",
+        "en": "A 10-hour day of 100-minute hours: enacted in 1793, compulsory from September 1794, suspended indefinitely in April 1795."
+      },
+      "aliases": {
+        "zh": [
+          "十进制时间",
+          "法国十进制时间",
+          "一天十小时",
+          "十进制钟"
+        ],
+        "en": [
+          "decimal time",
+          "French Revolutionary time",
+          "10-hour clock",
+          "metric time"
+        ]
+      },
+      "relatedPages": [
+        "what-caused-the-french-revolution",
+        "clock-angles"
+      ]
+    },
+    {
+      "id": "history-of-zero",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "0 的历史",
+        "en": "History of zero"
+      },
+      "desc": {
+        "zh": "空位、占位记号、能计算的数是三件事，出现在不同的地方和年代；十个数字来自印度，经阿拉伯世界传到欧洲。",
+        "en": "An empty place, a placeholder mark and a number to calculate with are three things with separate dates; the digits came from India through the Arabic-speaking world."
+      },
+      "aliases": {
+        "zh": [
+          "零的发明",
+          "零的历史",
+          "0 的来历",
+          "阿拉伯数字的来历",
+          "巴赫沙利手稿"
+        ],
+        "en": [
+          "invention of zero",
+          "origin of Arabic numerals",
+          "Hindu-Arabic numerals",
+          "Bakhshali manuscript"
+        ]
+      },
+      "relatedPages": [
+        "place-value",
+        "how-carbon-dating-works"
+      ]
+    },
+    {
+      "id": "time-division-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "秒的新定义（2026）",
+        "en": "Redefining the second (2026)"
+      },
+      "desc": {
+        "zh": "2026 年 10 月国际计量大会决定协调世界时从 2027 年 5 月 20 日起连续计时，并争取在 2030 年提出秒的新定义。",
+        "en": "In October 2026 the General Conference on Weights and Measures decided that UTC runs without breaks from 20 May 2027, and asked for work towards a new definition of the second to be proposed in 2030."
+      },
+      "aliases": {
+        "zh": [
+          "秒的定义",
+          "秒的重新定义",
+          "铯原子秒",
+          "光钟"
+        ],
+        "en": [
+          "definition of the second",
+          "redefinition of the second",
+          "caesium second",
+          "optical clock"
+        ]
+      },
+      "relatedPages": [
+        "how-calendars-keep-time",
+        "why-things-keep-spinning"
+      ]
+    }
+  ]
+}
