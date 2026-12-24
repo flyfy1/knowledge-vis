@@ -337,8 +337,12 @@ const CHROME_TEXT = {
   zh: { aria: '页面位置', home: '首页', bl: '被这些页面引用', rel: '相关页面', ch: n => `第 ${n} 章`, src: n => `该文第 ${n} 章`, here: '本页', step: n => `第 ${n} 步`, srcStep: n => `该课第 ${n} 步` },
   en: { aria: 'Breadcrumb', home: 'Home', bl: 'Linked from', rel: 'Related pages', ch: n => `chapter ${n}`, src: n => `its chapter ${n}`, here: 'this page', step: n => `step ${n}`, srcStep: n => `its step ${n}` },
 };
+// A lesson may print its sections in another order than its anchors run, and then declares the printed numbers in
+// page.json ("stepNumbers": {"6": 7, …}; scripts/lib/registry.cjs). Labels have to name what the reader sees.
+const stepNo = (anchor, numbers) => { const n = anchor.replace(/^step/, ''); return (numbers && numbers[n] != null) ? numbers[n] : n; };
 // The source side of a backlink row: an essay chapter (chN, 该文第 N 章) or a lesson step (stepN, 该课第 N 步; Phase 3).
-const srcLabel = (t, from) => (/^step\d+$/.test(from) ? t.srcStep(from.slice(4)) : /^ch?\d+$/.test(from) ? t.src(from.replace(/^ch?/, '')) : '#' + from);
+// `numbers` is the stepNumbers map of the page the link points INTO.
+const srcLabel = (t, from, numbers) => (/^step\d+$/.test(from) ? t.srcStep(stepNo(from, numbers)) : /^ch?\d+$/.test(from) ? t.src(from.replace(/^ch?/, '')) : '#' + from);
 const RUNTIME = /\{[a-zA-Z_][\w]*\}/g, HAS_RUNTIME = /\{[a-zA-Z_][\w]*\}/;
 
 function readJson(f) { return JSON.parse(fs.readFileSync(f, 'utf8')); }
@@ -858,7 +862,7 @@ function buildEssay(dir, opts = {}) {
       BL.forEach((r, i) => {
         const href = relHref(page.path, r.p.path), groups = new Map();
         for (const x of r.links) { const g = groups.get(x.from || '') || []; if (x.to && !g.includes(x.to)) g.push(x.to); groups.set(x.from || '', g); }
-        const parts = [...groups].map(([from, tos]) => (from ? `<a href="${href}#${from}">${srcLabel(t, from)}</a>` : '') +
+        const parts = [...groups].map(([from, tos]) => (from ? `<a href="${href}#${from}">${srcLabel(t, from, r.p.stepNumbers)}</a>` : '') +
           (tos.length ? (from ? ' → ' : '→ ') + tos.map(to => `<a href="#${to}">${t.here}${l === 'zh' ? '' : ' '}${chapNo(to) ? t.ch(chapNo(to)) : '#' + to}</a>`).join(l === 'zh' ? '、' : ', ') : ''));
         add('site.bl.' + (i + 1), `<a href="${href}">${titleOf(r.p, l)}</a>` + (parts.some(Boolean) ? (l === 'zh' ? '：' : ': ') + parts.filter(Boolean).join(l === 'zh' ? '；' : '; ') : ''));
       });

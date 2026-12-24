@@ -72,7 +72,7 @@ s1release: Let go!
 
 How fast does it fall? τ = √(L/g) {#s1tt .sub-h tag=h3 i18n=text}
 
-The starting angle says where the fall begins; one number sets the pace at which it grows: the **time constant τ = √(L/g)**, where L is the rod's length and g = 9.8 m/s². At small angles the tilt grows as e^(t/τ) — a factor of e ≈ 2.7 every τ seconds. Released from rest, the first doubling takes τ·arccosh 2 ≈ 1.32 τ; every doubling after that takes only τ·ln 2 ≈ 0.69 τ. This page's robot has L = 0.5 m, so τ = 0.23 s: 3° to 6° takes 0.30 s, and 6°→12° and 12°→24° take about 0.16 s each. {#s1te .explain}
+The starting angle says where the fall begins; one number sets the pace at which it grows: the **time constant τ = √(L/g)**, where L is the rod's length and g = 9.8 m/s². At small angles the tilt grows as e^(t/τ) — a factor of e ≈ 2.7 every τ seconds. Released from rest, the first doubling takes τ·arccosh 2 ≈ 1.32 τ; after that the doubling time quickly shrinks to τ·ln 2 ≈ 0.69 τ. This page's robot has L = 0.5 m, so τ = 0.23 s: 3° to 6° takes 0.30 s, then 6°→12° takes 0.17 s and 12°→24° takes 0.16 s. {#s1te .explain}
 
 ::: html step1-3
 tbL: Rod length L
@@ -145,7 +145,7 @@ s3mMid: About right Kp=20
 s3mHard: Too hard Kp=70
 :::
 
-This page’s model has no friction, so a pure-P sway is genuinely constant-amplitude — it is not drawn wrong. On a real robot, a whisper of friction would let it die out eventually, at a pace left to luck. {#s3note .hint i18n=text}
+The line between “too soft” and “it stands” is exactly g. At small angles θ″ = ((g − Kp)/L)·θ (Kp is in m/s² per radian): below 9.8 the rod still falls faster and faster, only less quickly; above 9.8 it is pulled back and swings at angular frequency √((Kp − g)/L), faster for a larger Kp. This page’s model has no friction, so a pure-P sway is genuinely constant-amplitude — it is not drawn wrong. On a real robot, a whisper of friction would let it die out eventually, at a pace left to luck. {#s3note .hint i18n=text}
 
 ::: strings
 s3peak: Peak tilt (last 3 s)
@@ -171,7 +171,7 @@ Kd is not “the bigger the better” either: it is hypersensitive to change, an
 
 What Kd really changes: two poles moving across the complex plane {#s4pt .sub-h tag=h3 i18n=text}
 
-Write the small-angle closed loop as an equation: L·s² + Kd·s + (Kp − g) = 0. Its two roots s are the system's **poles**. The real part is how fast the motion decays (further left, faster), the imaginary part is how fast it swings. The undamped frequency is ωn = √((Kp − g)/L), and the **damping ratio is ζ = Kd / (2L·ωn)**. With Kd = 0 both poles sit exactly on the imaginary axis — that is step 3's swing that never dies. Raise Kd and they slide left along a circle of radius ωn, meet on the real axis at ζ = 1, and then split: one runs further left while the other crawls back towards the origin, which is why heavy damping settles *slowly*. The table uses this step's default Kp = 25 (ωn = 5.51 rad/s, undamped period 1.14 s): {#s4pe .explain}
+Write the small-angle closed loop as an equation: L·θ″ + Kd·θ′ + (Kp − g)·θ = 0. Its solutions are built from e^(st), where s must satisfy L·s² + Kd·s + (Kp − g) = 0; the two roots are the system's **poles**. The real part is how fast the motion decays (further left, faster), the imaginary part is how fast it swings. The undamped frequency is ωn = √((Kp − g)/L), and the **damping ratio is ζ = Kd / (2L·ωn)**. With Kd = 0 both poles sit exactly on the imaginary axis — that is step 3's swing that never dies. Raise Kd and they slide left along a circle of radius ωn, meet on the real axis at ζ = 1, and then split: one runs further left while the other crawls back towards the origin, which is why heavy damping settles *slowly*. The table uses this step's default Kp = 25 (ωn = 5.51 rad/s, undamped period 1.14 s): {#s4pe .explain}
 
 ::: html step4-2
 pbZeta: Damping ratio ζ
@@ -189,7 +189,7 @@ plCircle: circle of radius ωn
 plCap: The locus of the two poles at Kp = 25. With Kd = 0 the pair sits on the imaginary axis (the rod swings for ever). Rising Kd walks them left along a circle of radius ωn = 5.51 until, at Kd = 5.51 (ζ = 1), they meet on the real axis; after that one pole runs out to the left and the other creeps back towards the origin — which is why a very large Kd settles slowly again.
 :::
 
-The fastest settling is not the largest Kd but **ζ between about 0.6 and 1**: in the table ζ = 0.63 takes 1.03 s and ζ = 0.91 takes 0.93 s, while ζ = 2.18 needs 3.00 s. Under-damped swings for too long, over-damped returns too slowly — tuning a controller is moving these two points around the plane. The settling times come from this page's own simulator, with everything it carries: tilt enters ±2 % of its starting value and stays there, Kp = 25, a 5° start, level ground, no noise or delay, but the same 12 ms low-pass on the derivative and the same 25 m/s² force limit as the labs above. The poles are the ideal linear ones, without either. The same plane seen from another angle: [[step-response#step4|Step Response, step 4]]. {#s4pn .hint}
+The fastest settling is not the largest Kd but **ζ between about 0.6 and 1**: in the table ζ = 0.63 takes 1.03 s and ζ = 0.91 takes 0.93 s, while ζ = 2.18 needs 3.00 s. Under-damped swings for too long, over-damped returns too slowly — tuning a controller is moving these two points around the plane. The settling times come from this page's own simulator, with everything it carries: tilt enters ±2 % of its starting value and stays there, Kp = 25, a 5° start, level ground, no noise or delay (the lab readout above uses another yardstick — after a kick, tilt back within 1° and held there for 1.5 s — so the same Kd = 5 shows about 0.75 s), but the same 12 ms low-pass on the derivative and the same 25 m/s² force limit as the labs above. The poles are the ideal linear ones, without either. The same plane seen from another angle: [[step-response#step4|Step Response, step 4]]. Why D can brake early: [[pid-control#step3|Feedback Control, step 3]]. {#s4pn .hint}
 
 ::: strings
 s4settlePD: PD settling time
@@ -246,7 +246,7 @@ nav7: 6 Bring the cart home
 
 Step 6 · Putting the position in the loop too {#s7k .step-kicker i18n=text}
 
-The controller so far knows two things: the tilt θ and how fast it is changing. But at the moment the rod comes upright the cart is usually still moving — so it **rolls away at a steady speed**, rod perfectly vertical, controller perfectly satisfied. With a rod-only PD (Kp = 19.6 = 2g and Kd = 3.1, the value that makes ζ = 0.7) a 5° rescue has the rod upright in 1.35 s, and by 8 s the cart is **2.18 m** from where it started, still travelling at 0.27 m/s. To bring the cart home as well, the cart's position x and velocity v have to enter the feedback: u = Kp·θ + Kd·ω + Kx·x + Kv·v. {#s7e .explain}
+The controller so far knows two things: the tilt θ and how fast it is changing. But at the moment the rod comes upright the cart is usually still moving — so it **rolls away at a steady speed**, rod perfectly vertical, controller perfectly satisfied. With a rod-only PD (Kp = 19.6 = 2g and Kd = 3.1, the value that makes ζ = 0.7) a 5° rescue has the rod upright in 1.35 s, and by 8 s the cart is **2.18 m** from where it started, still travelling at 0.27 m/s. To bring the cart home as well, the cart's position x and velocity v have to enter the feedback: u = Kp·θ + Kd·ω + Kx·x + Kv·v (here u is the cart’s acceleration itself, positive to the right; step 2 wrote u = Kp·e with e = −θ, hence the opposite sign). {#s7e .explain}
 
 How do you pick four gains? Put **all four** closed-loop poles of the linearised system at −p (a larger p returns faster and costs more effort) — that is **pole placement**: Kx = p⁴L/g, Kv = 4p³L/g, Kp = 6p²L + g + L·Kx, Kd = 4pL + L·Kv. The table is for the case "parked 0.5 m from home, called back": {#s7f .explain}
 
@@ -266,7 +266,7 @@ xpCap: Called back from 0.5 m to zero. Every curve first rises — the cart driv
 
 The most counter-intuitive line of the lesson is in that table: **to come home, the cart must first drive away.** To return to the left, the rod has to lean left first, and the only way to make it lean left is to **drive right** — otherwise the moment the cart moves left, the rod tips right and the rescue makes things worse. The larger p is, the more obvious that first step backwards: 0.7 cm at p = 2, but 10.4 cm and a 13.7° lean at p = 6. Control theory calls a system that must move the wrong way first **non-minimum phase**; for an inverted pendulum with a position loop it is a trait, not a tuning mistake. {#s7n .hint}
 
-The numbers and the figure in this section come from a second model of the same bot: the same equations (point mass on a light rod, the motor delivering an acceleration directly), but tracking the cart's position and velocity as well. The simulator behind the interactive labs above treats the cart's left-right motion as an illustration of the force and does not feed it back into the dynamics, which is exactly the blind spot this step is about. {#s7src .hint i18n=text}
+The numbers and the figure in this section come from a second model of the same bot: the same equations (point mass on a light rod, the motor delivering an acceleration directly), but tracking the cart's position and velocity as well, and with no force limit: p = 6 starts by asking for 33 m/s², more than the 25 m/s² the motor has in the labs above. The simulator behind the interactive labs above treats the cart's left-right motion as an illustration of the force and does not feed it back into the dynamics, which is exactly the blind spot this step is about. {#s7src .hint i18n=text}
 
 ## The real world, picking on your tuned parameters {#step6 h2=s6t}
 
@@ -286,7 +286,7 @@ s6noise: ② Measurement noise
 s6sat: ③ Motor force limit
 :::
 
-Late signals mean the controller keeps correcting a posture that has already changed: past roughly 100 ms it starts oscillating on its own, and by 150 ms it falls. The milliseconds here are honest: delay steps × the simulation step of 1/480 s. In engineering: predict with a model, and keep phase margin in reserve. {#s6delayNote .hint}
+Late signals mean the controller keeps correcting a posture that has already changed: kick it, and from about 90 ms the swinging no longer dies away but keeps itself going; at about 125 ms the robot falls. The milliseconds here are honest: delay steps × the simulation step of 1/480 s. In engineering: predict with a model, keep phase margin in reserve, or lower the gains — recovery is slower, but the loop tolerates a longer delay. {#s6delayNote .hint}
 
 A gritty angle reading hits D first — D watches change, and noise is nothing but fake change: the motor output grows fur and the body shivers at high frequency. In engineering: filter, or let D watch a model-estimated rate instead of the raw sensor. {#s6noiseNote .hint}
 
@@ -294,7 +294,7 @@ Drag the force limit down near 4 and kick it: the controller knows exactly what 
 
 The motor limit draws a hard line across disturbances: ω₀ < a_max/(g·τ) {#s6bt .sub-h tag=h3 i18n=text}
 
-That line can be calculated. At small angles the part of the motion that actually falls over is **z = θ + τ·ω** (τ = √(L/g), the time constant from step 1): on its own it grows as z′ = z/τ, and the cart's acceleration can pull it back by at most a_max/g. So there is a way back only while |z| < a_max/g, and for an upright robot given a sideways shove (θ = 0, angular speed ω₀) that is exactly **ω₀ < a_max/(g·τ)**. This is not one controller's weakness: within this small-angle linear model, **no** controller passes that line, however it is tuned. To catch a harder shove the motor has to get stronger — a longer rod does not help here, because a bigger τ lowers the ceiling on ω₀ (what it buys you is time, which is a different problem, and the reason a broom is easier than a pencil to balance by hand). {#s6be .explain}
+That line can be calculated. At small angles the part of the motion that actually falls over is **z = θ + τ·ω** (τ = √(L/g), the time constant from step 1): on its own it grows as z′ = z/τ, and the cart's acceleration can pull it back by at most a_max/g. So there is a way back only while |z| < a_max/g, and for an upright robot given a sideways shove (θ = 0, angular speed ω₀) that is exactly **ω₀ < a_max/(g·τ)**. This is not one controller's weakness: within this small-angle linear model, **no** controller passes that line, however it is tuned. To raise the line, fit a stronger motor. What about a longer rod? Its ceiling on ω₀ is lower, but that does not make it easier to knock over: a shove that gives the top of the rod the same speed v gives a longer rod a smaller angular speed, ω₀ = v/L. Written in terms of v the line is v < a_max·τ, so a longer rod can catch a harder shove. {#s6be .explain}
 
 ::: html step6-4
 sbA: Force limit a_max
@@ -303,7 +303,7 @@ sbMeas: Measured, this controller
 sbShare: Measured ÷ bound
 :::
 
-When the motor is weak the measured boundary hugs the line (97 % of it at 4 m/s²); when it is strong only about seven tenths of it is used (71 % at 25 m/s²) — by then the rescue happens at large angles where the small-angle formula no longer holds, and this PID does not wring the motor dry. The measurements use this page's "balanced" preset {30, 6, 6} on level ground, without noise or delay, bisecting for the largest ω₀ it can still catch. {#s6bn .hint i18n=text}
+When the motor is weak the measured boundary hugs the line (97 % of it at 4 m/s²); when it is strong only about seven tenths of it is used (71 % at 25 m/s²) — by then the rescue happens at large angles where only the cos θ share of the push still helps to right the rod, so the small-angle formula is too optimistic. The PID is not slacking: without the small-angle approximation, pushing at full force throughout can save at most ω₀ = √(2(√(g² + a_max²) − g)/L), which is 102, 193, 326 and 473 °/s for the four rows, and this PID reaches 97–99 % of that. The measurements use this page's "balanced" preset {30, 6, 6} on level ground, without noise or delay, bisecting for the largest ω₀ it can still catch. {#s6bn .hint i18n=text}
 
 ::: html step6-2
 s6demo: One-click demo: survive 30 s of random shoves

@@ -180,6 +180,109 @@ const ok = (cond, what) => { assert.ok(cond, what); checks++; };
   }
 }
 
+/* ── every cell of every table, recomputed: a single changed digit has to fail ── */
+{
+  const cells = f => [...fs.readFileSync(path.join(dir, 'figures/' + f), 'utf8').matchAll(/<tr>(.*?)<\/tr>/gs)]
+    .map(r => [...r[1].matchAll(/<t[dh][^>]*>(.*?)<\/t[dh]>/gs)].map(c => c[1].replace(/<[^>]*>/g, '').trim()))
+    .filter(r => r.length && /\d/.test(r[0]));
+  const row = (t, i) => { const r = cells(t)[i]; ok(!!r, `${t} has a row ${i}`); return r || []; };
+  const same = (got, want, what) => ok(got === want, `${what}: the page says "${got}", the model says "${want}"`);
+
+  // step 1, the rod lengths: τ, the first doubling (3°→6°), the later doublings and 3°→60°
+  const tau = l => Math.sqrt(l / G);
+  const roll = (l, from, to) => {
+    const sim = new S.BalanceSim({ L: l, Kp: 0, Ki: 0, Kd: 0, aMax: 0, theta0: 3 * D2R });
+    let t = 0, t0 = from === 3 ? 0 : null;
+    while (t < 20) { sim.substep(); t += 1 / 480; const a = Math.abs(sim.theta) / D2R; if (t0 === null && a >= from) t0 = t; if (a >= to) return t - t0; }
+    return NaN;
+  };
+  [[0.3, '0.3 m'], [0.5, '0.5 m'], [1.0, '1.0 m'], [2.0, '2.0 m']].forEach(([l, label], i) => {
+    const r = row('step1-3.html', i);
+    same(r[0].replace(/[^\d. m]/g, '').trim(), label, `step 1 table row ${i}: the rod length`);
+    same(r[1], tau(l).toFixed(3) + ' s', `step 1 table row ${i}: τ`);
+    same(r[2], roll(l, 3, 6).toFixed(2) + ' s', `step 1 table row ${i}: the first doubling`);
+    same(r[3], (tau(l) * Math.LN2).toFixed(2) + ' s', `step 1 table row ${i}: the later doublings`);
+    same(r[4], roll(l, 3, 60).toFixed(2) + ' s', `step 1 table row ${i}: 3°→60°`);
+  });
+
+  // step 4, the damping table: ζ, both poles and the 2 % settling time of a 5° start
+  const KP = 25, WN = Math.sqrt((KP - G) / L);
+  [0, 1, 2, 3.5, 5, 7, 10, 12].forEach((Kd, i) => {
+    const r = row('step4-2.html', i);
+    const zeta = Kd / (2 * L * WN), disc = Kd * Kd - 4 * L * (KP - G);
+    const fmt = x => (x < 0 ? '−' : '') + Math.abs(x).toFixed(2);
+    const poles = disc < 0 ? `${fmt(-Kd / (2 * L))} ± ${(Math.sqrt(-disc) / (2 * L)).toFixed(2)}i`
+      : `${fmt((-Kd - Math.sqrt(disc)) / (2 * L))}, ${fmt((-Kd + Math.sqrt(disc)) / (2 * L))}`;
+    same(r[0], String(Kd), `step 4 table row ${i}: Kd`);
+    same(r[1], zeta.toFixed(2), `step 4 table row ${i}: ζ`);
+    same(r[2], poles, `step 4 table row ${i}: the poles`);
+    if (Kd > 0) {
+      // the cells come from the page's own engine: the last moment the 5° start is outside the 2 % band
+      const sim = new S.BalanceSim({ L, Kp: KP, Ki: 0, Kd, aMax: 25, theta0: 5 * D2R });
+      let t = 0, last = 0;
+      while (t < 15) { sim.substep(); t += 1 / 480; if (Math.abs(sim.theta) > 0.02 * 5 * D2R) last = t; }
+      same(r[3], last.toFixed(2) + ' s', `step 4 table row ${i}: the settling time`);
+    }
+  });
+
+  // step 6, the shove table: the linear ceiling, what the PID reaches and the share
+  const caught = (om0, aMax) => {                 // the page's own engine, shoved from upright
+    const sim = new S.BalanceSim({ L, Kp: 30, Ki: 6, Kd: 6, aMax });
+    sim.omega = om0;
+    let peak = 0;
+    for (let i = 0; i < 8 * 480; i++) { sim.substep(); if (i > 6 * 480) peak = Math.max(peak, Math.abs(sim.theta)); }
+    return !sim.fallen && peak < 2 * D2R;
+  };
+  [4, 8, 15, 25].forEach((aMax, i) => {
+    const r = row('step6-4.html', i);
+    const lin = A.pushBound(aMax, L) / D2R;
+    let lo = 0, hi = 1000 * D2R;
+    for (let k = 0; k < 24; k++) { const m = (lo + hi) / 2; if (caught(m, aMax)) lo = m; else hi = m; }
+    const meas = lo / D2R;
+    same(r[0], `${aMax} m/s²`, `step 6 table row ${i}: a_max`);
+    same(r[1], `${Math.round(lin)} °/s`, `step 6 table row ${i}: the linear ceiling`);
+    const printed = Number(r[2].replace(/[^\d.]/g, ''));
+    ok(Math.abs(printed - meas) <= 0.03 * meas, `step 6 table row ${i}: the measured ceiling (${r[2]} vs ${meas.toFixed(0)} °/s)`);
+    ok(Math.abs(Number(r[3].replace(/[^\d.]/g, '')) - 100 * printed / lin) <= 1, `step 6 table row ${i}: the share (${r[3]} of ${(100 * printed / lin).toFixed(0)} %)`);
+  });
+
+  // step 7, the position table: the four gains, the wrong-way excursion and the peak tilt
+  [2, 3, 4, 6].forEach((p, i) => {
+    const r = row('step7-1.html', i), g = A.placeGains(p, L);
+    const run = A.simulate(g, { L, x0: 0.5, th0: 0, T: 6 });
+    same(r[0], `${p} /s`, `step 7 table row ${i}: p`);
+    same(r[1], `${g.Kp.toFixed(1)} / ${g.Kd.toFixed(1)}`, `step 7 table row ${i}: Kp / Kd`);
+    same(r[2], `${g.Kx.toFixed(1)} / ${g.Kv.toFixed(1)}`, `step 7 table row ${i}: Kx / Kv`);
+    const away = (Math.max(...run.x) - 0.5) * 100, tilt = Math.max(...run.th.map(Math.abs)) / D2R;
+    ok(Math.abs(Number(r[3].replace(/[^\d.]/g, '')) - away) <= 0.15, `step 7 table row ${i}: the wrong-way excursion (${r[3]} vs ${away.toFixed(2)} cm)`);
+    ok(Math.abs(Number(r[4].replace(/[^\d.]/g, '')) - tilt) <= 0.15, `step 7 table row ${i}: the peak tilt (${r[4]} vs ${tilt.toFixed(2)}°)`);
+  });
+}
+
+/* ── the drawn curves themselves: every point of figures/step7-2.html against the model ── */
+{
+  const svg = fs.readFileSync(path.join(dir, 'figures/step7-2.html'), 'utf8');
+  const paths = [...svg.matchAll(/ d="(M42 64L[^"]+)"/g)].map(m => m[1]);
+  ok(paths.length === 4, `the x(t) figure draws four curves (found ${paths.length})`);
+  // the axes of the figure: x = 42 px at t = 0 and 338 px at 4 s, y = 184 px at 0 m and 64 px at 0.5 m
+  const T2X = t => 42 + t * (338 - 42) / 4, V2Y = v => 184 - v * (184 - 64) / 0.5;
+  [2, 3, 4, 6].forEach((p, i) => {
+    const run = A.simulate(A.placeGains(p, L), { L, x0: 0.5, th0: 0, T: 6 });
+    const pts = [...paths[i].matchAll(/([\d.]+) ([\d.]+)/g)].map(m => [Number(m[1]), Number(m[2])]);
+    ok(pts.length >= 30, `the p = ${p} curve has enough points (${pts.length})`);
+    let worst = 0, at = null;
+    for (const [px, py] of pts) {
+      const t = (px - 42) * 4 / (338 - 42);
+      const j = run.t.findIndex(v => v >= t);
+      if (j < 0) continue;
+      const d = Math.abs(py - V2Y(run.x[j]));
+      if (d > worst) { worst = d; at = t; }
+    }
+    ok(worst <= 2.5, `the p = ${p} curve follows the model everywhere (worst ${worst.toFixed(2)} px at t = ${at === null ? '—' : at.toFixed(2)} s)`);
+    ok(Math.abs(pts[0][0] - T2X(0)) < 0.5 && Math.abs(pts[0][1] - V2Y(0.5)) < 0.5, `the p = ${p} curve starts at 0.5 m`);
+  });
+}
+
 /* ── the two figures: real coordinates, and the claims their captions make ── */
 {
   const svg = f => fs.readFileSync(path.join(dir, 'figures/' + f), 'utf8');
@@ -213,10 +316,30 @@ const ok = (cond, what) => { assert.ok(cond, what); checks++; };
     while (t < 10 && !sim.fallen) { sim.substep(); t += 1 / 480; if (t > 8) peak = Math.max(peak, Math.abs(sim.theta) / D2R); }
     return { fell: sim.fallen, peak };
   };
+  const swing = ms => {
+    const sim = new S.BalanceSim({ L, Kp: 30, Ki: 6, Kd: 6, aMax: 25, delayMs: ms });
+    sim.kick(1.8);
+    let peak = 0;
+    for (let i = 0; i < 30 * 480; i++) { sim.substep(); if (i > 25 * 480) peak = Math.max(peak, Math.abs(sim.theta) / D2R); }
+    return sim.fallen ? Infinity : peak;
+  };
+  ok(swing(80) < 0.1, 'a kick dies away at 80 ms');
+  ok(swing(90) > 10 && swing(90) < 60, 'at 90 ms the swinging keeps itself going');
+  ok(swing(120) < 60 && swing(125) === Infinity, 'it still stands at 120 ms and falls at 125 ms');
   const a = survives(0), b = survives(100), c = survives(150);
   ok(!a.fell && a.peak < 0.5, 'with no delay the swinging has died away by 8 s');
   ok(!b.fell && b.peak > a.peak, 'at 100 ms the swinging is still there');
   ok(c.fell, 'at 150 ms it falls');
+}
+
+/* ── the shove limit without the small-angle approximation: the energy formula against a full push ── */
+{
+  for (const [aMax, want] of [[4, 102], [8, 193], [15, 326], [25, 473]]) {
+    near(Math.sqrt(2 * (Math.hypot(G, aMax) - G) / L) / D2R, want, 0.6, `full-push limit at a_max = ${aMax}`);
+    const saved = w => { let th = 0; for (let i = 0; i < 1e5; i++) { w += (G * Math.sin(th) - aMax * Math.cos(th)) / L * 1e-4; th += w * 1e-4; if (w <= 0) return true; if (th > S.FALL_RAD) return false; } return true; };
+    ok(saved((want - 2) * D2R) && !saved((want + 2) * D2R), `integration agrees at a_max = ${aMax}`);
+    checks++;
+  }
 }
 
 console.log(`PASS inverted-pendulum core: ${checks} checks · the fall law, the poles, the shove bound and the position loop`);

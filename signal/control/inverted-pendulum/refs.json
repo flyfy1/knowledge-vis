@@ -8,6 +8,11 @@
    "anchor": "step4"
   },
   {
+   "from": "s4pn",
+   "to": "pid-control",
+   "anchor": "step3"
+  },
+  {
    "from": "s6e",
    "to": "how-rockets-reach-orbit",
    "anchor": "ch9"
