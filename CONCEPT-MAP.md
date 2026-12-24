@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2200 个概念 · 3782 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2207 个概念 · 3791 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -4322,6 +4322,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 分支过程：平均传不开，偶尔也会爆 / Branching processes: fizzling on average, exploding now and then | ../society/networks/why-some-things-go-viral/#ch3 | why-some-things-go-viral |
 | 举证责任与疑罪从无 / Burden of proof and the presumption of innocence | ../society/law/how-courts-decide/#ch2 | how-courts-decide |
 | 哥伦布大交换交换了什么 / What Was Exchanged in the Columbian Exchange | ../history/economy/what-the-columbian-exchange-changed/#ch2 | what-the-columbian-exchange-changed |
+| 怎么数语言：目录的规矩 / Counting languages: what a catalogue includes | ../language/change/how-many-languages-are-there/#ch2 | how-many-languages-are-there |
 | 宗教人数怎么数 / Counting Religious Affiliation | ../society/religion/how-religions-spread/#ch1 | how-religions-spread |
 | 关键路径法与汇合偏差：最长的线会换人 / The critical path method and merge bias: why the path moves | ../society/work/why-projects-run-late/#ch3 | why-projects-run-late |
 | 以牙还牙与直接回报 / Tit for tat and direct reciprocity | ../society/cooperation/why-strangers-cooperate/#ch3 | why-strangers-cooperate |
@@ -4377,6 +4378,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 五步抑扬格 / The iambic pentameter line | ../language/poetry/how-poems-keep-time/#ch3 | how-poems-keep-time |
 | 贷款创造存款 / Loans create deposits | ../economics/money/where-money-comes-from/#ch2 | where-money-comes-from |
 | 黑死病死了多少人 / How Many People Died in the Black Death | ../history/economy/what-the-black-death-changed/#ch4 | what-the-black-death-changed |
+| 互通的界线：一条线切不准 / The intelligibility cut-off: no single line works | ../language/change/how-many-languages-are-there/#ch3 | how-many-languages-are-there |
 | 规划谬误：知道以前拖，还是照顺利的样子估 / The planning fallacy: planning for the best case again | ../society/work/why-projects-run-late/#ch4 | why-projects-run-late |
 | 分档卖：基础版、标准版、专业版 / Versioning: basic, standard and pro | ../economics/markets/how-prices-are-chosen/#ch3 | how-prices-are-chosen |
 | 罗塞塔石碑：名字是第一把钥匙 / The Rosetta Stone: names as the first key | ../language/writing/how-lost-scripts-are-read/#ch3 | how-lost-scripts-are-read |
@@ -4411,6 +4413,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 工业启蒙：知识和手艺之间的桥（Mokyr） / The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr) | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch5 | why-the-industrial-revolution-started-in-britain |
 | 评分者间信度：两个主管有多一致 / Inter-rater reliability: how far two managers agree | ../society/work/why-performance-ratings-go-wrong/#ch3 | why-performance-ratings-go-wrong |
 | 人少了，工资为什么涨 / Labour Scarcity and Real Wages | ../history/economy/what-the-black-death-changed/#ch6 | what-the-black-death-changed |
+| 语言密度的地理 / Where languages are densest | ../language/change/how-many-languages-are-there/#ch4 | how-many-languages-are-there |
 | 象形文字：记音、记词、提示类别 / Hieroglyphs: signs for sounds, words and kinds of word | ../language/writing/how-lost-scripts-are-read/#ch4 | how-lost-scripts-are-read |
 | 纳什讨价还价解：多出来的怎么分 / Nash bargaining solution: how to split the extra | ../society/work/how-negotiation-works/#ch3 | how-negotiation-works |
 | 形声字：形旁给类别，声旁给一个被磨模糊的读音 / Phono-semantic compounds: a meaning class and a worn sound hint | ../language/writing/how-chinese-characters-work/#ch3 | how-chinese-characters-work |
@@ -4463,6 +4466,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | r 大于 g 与财富的长尾 / r > g and the tail of the wealth distribution | ../society/inequality/why-the-rich-get-richer/#ch6 | why-the-rich-get-richer |
 | 储库效应 / The reservoir effect | ../history/evidence/how-carbon-dating-works/#ch7 | how-carbon-dating-works |
 | 浮动价与最后几个座位 / Dynamic pricing and the last seats | ../economics/markets/how-prices-are-chosen/#ch7 | how-prices-are-chosen |
+| 说话人数的排名与份额 / Speakers by rank and share | ../language/change/how-many-languages-are-there/#ch6 | how-many-languages-are-there |
 | 《劳工法》：用法律压工资 / The Statute of Labourers: Capping Wages by Law | ../history/economy/what-the-black-death-changed/#ch7 | what-the-black-death-changed |
 | 声调的产生 / Tonogenesis: where tones come from | ../language/change/how-languages-change/#ch7 | how-languages-change |
 | 多少词汇量才能看懂英文 / Vocabulary coverage: how many words you need to understand | ../language/learning/why-learning-a-language-is-hard/#ch5 | why-learning-a-language-is-hard |
@@ -4490,6 +4494,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 破格：替换与诗律学者的分歧 / Metrical substitution, and how metrists disagree | ../language/poetry/how-poems-keep-time/#ch7 | how-poems-keep-time |
 | 提前还款：缩短年限还是减少月供 / Prepaying: shorten the term or lower the payment | ../economics/money/where-a-mortgage-payment-goes/#ch5 | where-a-mortgage-payment-goes |
 | 美洲作物与人口增长 / American Crops and Population Growth | ../history/economy/what-the-columbian-exchange-changed/#ch8 | what-the-columbian-exchange-changed |
+| 最古老的语言：文字的年代不是话的年代 / The oldest language: writing is not age | ../language/change/how-many-languages-are-there/#ch7 | how-many-languages-are-there |
 | 种地的棘轮 / The Farming Ratchet | ../history/economy/why-farming-began/#ch8 | why-farming-began |
 | 鼓励生育的政策效果有多大 / How much pro-natal policies achieve | ../society/population/why-fewer-babies/#ch7 | why-fewer-babies |
 | 从广告主的钱到网站的收入 / From advertiser spend to page income | ../economics/markets/how-online-ads-pay-a-page/#ch7 | how-online-ads-pay-a-page |
@@ -4521,6 +4526,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 利息是时间的价格 / Interest as the price of time | ../economics/money/where-money-comes-from/#ch6 | where-money-comes-from |
 | 饥饿的法官与裁判的一致性 / Hungry judges and judicial consistency | ../society/law/how-courts-decide/#ch10 | how-courts-decide |
 | 科举研究的前沿（2026） / The frontier of research on the keju (2026) | ../history/states/how-the-keju-selected-officials/#ch11 | how-the-keju-selected-officials |
+| 语言停用的速度 / The rate at which languages fall silent | ../language/change/how-many-languages-are-there/#ch8 | how-many-languages-are-there |
 | 保住家庭语言，什么做法有证据 / Keeping a home language: what has evidence, and what is unknown | ../language/change/how-a-home-language-gets-lost/#ch10 | how-a-home-language-gets-lost |
 | 前沿：每秒多少比特，每字多少比特 / Frontier: bits per second, bits per character | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch7 | why-a-few-words-do-most-of-the-work |
 | 单一品种的风险与爱尔兰大饥荒 / Monoculture Risk and the Irish Potato Famine | ../history/economy/what-the-columbian-exchange-changed/#ch9 | what-the-columbian-exchange-changed |
@@ -4551,6 +4557,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 前沿：用数据重看 1789 / At the frontier: re-reading 1789 with data | ../history/states/what-caused-the-french-revolution/#ch10 | what-caused-the-french-revolution |
 | 大萧条怎么结束：还在争的问题（2026） / What ended the Great Depression: open debates (2026) | ../history/economy/what-caused-the-great-depression/#ch10 | what-caused-the-great-depression |
 | 语言变化的前沿（2026） / The frontier of language change (2026) | ../language/change/how-languages-change/#ch10 | how-languages-change |
+| 前沿：记录、复兴和 AI（2026 年 12 月） / Frontier: records, revival and AI (December 2026) | ../language/change/how-many-languages-are-there/#ch10 | how-many-languages-are-there |
 | 等额本息与提前还款 / Loan amortisation and extra payments | ../economics/money/where-money-comes-from/#ch7 | where-money-comes-from |
 | 没有黄金以后的钱：前沿与争论（2026） / Money after Gold: Open Questions (2026) | ../history/economy/how-money-changed-shape/#ch10 | how-money-changed-shape |
 | 谈判研究的前沿：还不知道什么 / The frontier of negotiation research: what is not known | ../society/work/how-negotiation-works/#ch11 | how-negotiation-works |
@@ -4967,7 +4974,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-447 个页面拥有 2197 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+448 个页面拥有 2204 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -9428,6 +9435,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 方言连续体：语言和方言的界线 / Dialect continuum: language or dialect | `language/change/how-languages-change/#ch8` |
 | 语言年代学：词汇时钟为什么不准 / Glottochronology: why the word clock fails | `language/change/how-languages-change/#ch9` |
 | 语言变化的前沿（2026） / The frontier of language change (2026) | `language/change/how-languages-change/#ch10` |
+
+### 世界上有多少种语言？为什么各家数字不一样 / How Many Languages Are There in the World? Why the Counts Differ
+
+`language/change/how-many-languages-are-there/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 怎么数语言：目录的规矩 / Counting languages: what a catalogue includes | `language/change/how-many-languages-are-there/#ch2` |
+| 互通的界线：一条线切不准 / The intelligibility cut-off: no single line works | `language/change/how-many-languages-are-there/#ch3` |
+| 语言密度的地理 / Where languages are densest | `language/change/how-many-languages-are-there/#ch4` |
+| 说话人数的排名与份额 / Speakers by rank and share | `language/change/how-many-languages-are-there/#ch6` |
+| 最古老的语言：文字的年代不是话的年代 / The oldest language: writing is not age | `language/change/how-many-languages-are-there/#ch7` |
+| 语言停用的速度 / The rate at which languages fall silent | `language/change/how-many-languages-are-there/#ch8` |
+| 前沿：记录、复兴和 AI（2026 年 12 月） / Frontier: records, revival and AI (December 2026) | `language/change/how-many-languages-are-there/#ch10` |
 
 ### 学会一门外语要多久，成年人为什么学得慢 / How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?
 

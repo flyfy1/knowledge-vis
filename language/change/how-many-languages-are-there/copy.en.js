@@ -325,11 +325,12 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Language & Linguistics",
   "site.crumb.sub": "Language Change",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../history/economy/why-farming-began/\">The Neolithic Revolution: Why Did Humans Start Farming?</a>: <a href=\"../../../history/economy/why-farming-began/#ch9\">its chapter 9</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.2": "<a href=\"../how-a-home-language-gets-lost/\">Can You Forget Your Native Language? How Families Lose or Keep a Home Language</a>: <a href=\"../how-a-home-language-gets-lost/#ch9\">its chapter 9</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.3": "<a href=\"../how-languages-change/\">Why Languages Change</a>: <a href=\"../how-languages-change/#ch8\">its chapter 8</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.4": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch1\">its chapter 1</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.5": "<a href=\"../../writing/how-lost-scripts-are-read/\">How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read</a>: <a href=\"../../writing/how-lost-scripts-are-read/#ch8\">its chapter 8</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../how-languages-change/\">Why Languages Change</a>",
-  "site.rel.2": "<a href=\"../../learning/why-learning-a-language-is-hard/\">How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?</a>",
-  "site.rel.3": "<a href=\"../../../history/economy/why-farming-began/\">The Neolithic Revolution: Why Did Humans Start Farming?</a>",
-  "site.rel.4": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>",
-  "site.rel.5": "<a href=\"../../writing/how-lost-scripts-are-read/\">How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read</a>",
-  "site.rel.6": "<a href=\"../how-a-home-language-gets-lost/\">Can You Forget Your Native Language? How Families Lose or Keep a Home Language</a>"
+  "site.rel.1": "<a href=\"../../learning/why-learning-a-language-is-hard/\">How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?</a>"
 };

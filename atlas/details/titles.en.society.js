@@ -10,6 +10,7 @@ BATNA and reservation price: your fallback and your limit
 Branching processes: fizzling on average, exploding now and then
 Burden of proof and the presumption of innocence
 What Was Exchanged in the Columbian Exchange
+Counting languages: what a catalogue includes
 Counting Religious Affiliation
 The critical path method and merge bias: why the path moves
 Tit for tat and direct reciprocity
@@ -65,6 +66,7 @@ High Wages, Cheap Energy and Induced Innovation (Allen)
 The iambic pentameter line
 Loans create deposits
 How Many People Died in the Black Death
+The intelligibility cut-off: no single line works
 The planning fallacy: planning for the best case again
 Versioning: basic, standard and pro
 The Rosetta Stone: names as the first key
@@ -99,6 +101,7 @@ Indirect reciprocity: how reputation supports cooperation
 The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr)
 Inter-rater reliability: how far two managers agree
 Labour Scarcity and Real Wages
+Where languages are densest
 Hieroglyphs: signs for sounds, words and kinds of word
 Nash bargaining solution: how to split the extra
 Phono-semantic compounds: a meaning class and a worn sound hint
@@ -151,6 +154,7 @@ Money growth and inflation
 r > g and the tail of the wealth distribution
 The reservoir effect
 Dynamic pricing and the last seats
+Speakers by rank and share
 The Statute of Labourers: Capping Wages by Law
 Tonogenesis: where tones come from
 Vocabulary coverage: how many words you need to understand
@@ -178,6 +182,7 @@ Language competition model: must one language win?
 Metrical substitution, and how metrists disagree
 Prepaying: shorten the term or lower the payment
 American Crops and Population Growth
+The oldest language: writing is not age
 The Farming Ratchet
 How much pro-natal policies achieve
 From advertiser spend to page income
@@ -209,6 +214,7 @@ The dispute over measuring inequality (2026)
 Interest as the price of time
 Hungry judges and judicial consistency
 The frontier of research on the keju (2026)
+The rate at which languages fall silent
 Keeping a home language: what has evidence, and what is unknown
 Frontier: bits per second, bits per character
 Monoculture Risk and the Irish Potato Famine
@@ -239,6 +245,7 @@ Frontier: AI and decipherment (December 2026)
 At the frontier: re-reading 1789 with data
 What ended the Great Depression: open debates (2026)
 The frontier of language change (2026)
+Frontier: records, revival and AI (December 2026)
 Loan amortisation and extra payments
 Money after Gold: Open Questions (2026)
 The frontier of negotiation research: what is not known

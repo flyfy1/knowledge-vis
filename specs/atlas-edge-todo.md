@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3698 linked page pairs · 2335 covered by an atlas edge · 14 with no concept on one side · **1349 to do**.
+3709 linked page pairs · 2341 covered by an atlas edge · 14 with no concept on one side · **1354 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -4135,6 +4135,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-farming-began#ch9` → `why-inventions-spread-slowly#ch1`: farming-spread-wave → ?
 
+## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 世界上有多少种语言？为什么各家数字不一样 / How Many Languages Are There in the World? Why the Counts Differ
+
+- `why-farming-began#ch9` → `how-many-languages-are-there#ch5`: farming-spread-wave → ?
+
 ## 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain → 为什么有的国家富 / Why Some Countries Got Rich
 
 - `why-the-industrial-revolution-started-in-britain` → `why-some-countries-got-rich#ch1`
@@ -4619,6 +4623,18 @@ anchor; a link to the page top has no anchor).
 
 - `how-languages-change#ch10` → `how-children-learn-to-talk#ch2`: language-change-frontier → perceptual-narrowing-speech
 
+## 世界上有多少种语言？为什么各家数字不一样 / How Many Languages Are There in the World? Why the Counts Differ → 核反应堆怎么做到既不灭也不炸 / How a Reactor Stays Critical
+
+- `how-many-languages-are-there#ch5` → `how-a-reactor-stays-critical#ch2`: ? → fission-chain-reaction-k
+
+## 世界上有多少种语言？为什么各家数字不一样 / How Many Languages Are There in the World? Why the Counts Differ → 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming?
+
+- `how-many-languages-are-there#ch5` → `why-farming-began#ch9`: ? → farming-spread-wave
+
+## 世界上有多少种语言？为什么各家数字不一样 / How Many Languages Are There in the World? Why the Counts Differ → 古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字 / How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read
+
+- `how-many-languages-are-there#ch7` → `how-lost-scripts-are-read#ch8`: oldest-language-question → ?
+
 ## 学会一门外语要多久，成年人为什么学得慢 / How Long Does It Take to Learn a Language, and Why Is It Hard for Adults? → 母语会忘吗：孩子为什么慢慢不说家里的语言了 / Can You Forget Your Native Language? How Families Lose or Keep a Home Language
 
 - `why-learning-a-language-is-hard` → `how-a-home-language-gets-lost`
@@ -4680,6 +4696,10 @@ anchor; a link to the page top has no anchor).
 ## 古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字 / How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read → 语言为什么会变 / Why Languages Change
 
 - `how-lost-scripts-are-read#ch8` → `how-languages-change#ch3`: ? → comparative-method
+
+## 古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字 / How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read → 世界上有多少种语言？为什么各家数字不一样 / How Many Languages Are There in the World? Why the Counts Differ
+
+- `how-lost-scripts-are-read#ch8` → `how-many-languages-are-there#ch7`: ? → oldest-language-question
 
 ## 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth → 抛物线 · 投篮的弧线 / Parabolas · The Arc of a Shot
 

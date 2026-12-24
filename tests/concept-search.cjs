@@ -2075,6 +2075,16 @@ chapters.push(
   ['高楼电梯', 'how do elevators work in tall buildings', LIFT + '#ch8'],
   ['电梯调度', 'elevator dispatching', LIFT + '#ch9'],
 );
+// how-many-languages-are-there (2026-12-24, language/change).
+const LANGCOUNT = 'language/change/how-many-languages-are-there/';
+chapters.push(
+  ['语言目录', 'number of living languages', LANGCOUNT + '#ch2'],
+  ['宏语言', 'macrolanguage', LANGCOUNT + '#ch3'],
+  ['巴布亚新几内亚有多少种语言', 'why are there so many languages', LANGCOUNT + '#ch4'],
+  ['说的人最多的语言', 'most spoken languages', LANGCOUNT + '#ch6'],
+  ['最古老的语言', 'oldest language in the world', LANGCOUNT + '#ch7'],
+  ['每两周消失一种语言', 'a language dies every two weeks', LANGCOUNT + '#ch8'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2421,6 +2431,11 @@ for (const q of ['乐器发声原理', 'how do instruments make sound']) {
 for (const q of ['电梯会掉下来吗', 'can an elevator fall']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === LIFT, `"${q}" opens the page ${LIFT} itself (got ${hit && hit.href})`);
+}
+// how-many-languages-are-there: the question of the whole page opens the page itself.
+for (const q of ['世界上有多少种语言', 'how many languages are there in the world']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === LANGCOUNT, `"${q}" opens the page ${LANGCOUNT} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

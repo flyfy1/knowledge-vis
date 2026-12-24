@@ -408,7 +408,7 @@ Ge Liang's count of 2025 puts the pieces found at about 160,000. They carry more
 
 In 2016 the National Museum of Chinese Writing offered 100,000 yuan for reading an unread character and 50,000 for settling a disputed one. In the first round only one entry won the 100,000 yuan, Jiang Yubin's reading of the character *chun*. The second round, announced in 2023, had two first prizes, for Chen Jian and Zhou Zhongbing. Yet a commentary of 10 December 2026 says that only one person had claimed the prize in ten years. The reports disagree. I give them as they stand and won't try to reconcile them. For how the shapes changed, see [[how-chinese-characters-work#ch5|from oracle bones to today's script]].
 
-"Read" has layers: which modern character it is, how it was used then, and how it was pronounced. The last is the hardest, and depends on [[how-languages-change#ch3|working out old sounds without recordings]]. {.take}
+"Read" has layers: which modern character it is, how it was used then, and how it was pronounced. The last is the hardest, and depends on [[how-languages-change#ch3|working out old sounds without recordings]]. The first language to be written down is not the oldest language; see [[how-many-languages-are-there#ch7|How Many Languages Are There?, chapter 7]]. {.take}
 
 ## What scripts are still undeciphered, and why? {#ch9}
 

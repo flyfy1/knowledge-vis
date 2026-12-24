@@ -63,6 +63,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch8.limit",
+   "to": "how-many-languages-are-there",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch9.p2",
    "to": "how-a-reactor-stays-critical",
    "anchor": "ch1"
@@ -121,6 +126,27 @@
     {
      "from": "ch1",
      "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-many-languages-are-there",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch8"
+    },
+    {
+     "from": "ch5",
+     "to": "ch3"
+    },
+    {
+     "from": "ch5",
+     "to": "ch9"
+    },
+    {
+     "from": "ch7",
+     "to": null
     }
    ]
   },

@@ -4,6 +4,17 @@
   "category": "language",
   "subtopic": "change",
   "stage": "senior",
+  "status": "live",
+  "path": "language/change/how-many-languages-are-there/",
+  "tags": [
+    { "zh": "语言数量", "en": "Counting Languages" },
+    { "zh": "语言与方言", "en": "Language or Dialect" },
+    { "zh": "语言多样性", "en": "Language Diversity" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "category": "language",
+  "subtopic": "change",
+  "stage": "senior",
   "path": "language/change/how-many-languages-are-there/",
   "tags": [
     {
@@ -32,7 +43,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261224a",
+  "version": "20261224b",
   "dynamicKeys": {
     "u": [
       "pct",

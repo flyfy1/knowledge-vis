@@ -465,6 +465,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-concrete-hardens",
   "how-instruments-make-sound",
   "how-elevators-work",
+  "how-many-languages-are-there",
   "scarcity-moves"
 ];
 
@@ -3374,6 +3375,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "没有人决定要改，为什么一千年前的话今天听不懂了？从不再押韵的唐诗和英诗讲起：音变为什么成规律、怎样倒推祖先语言、一个新说法怎样沿 S 形曲线普及、选择和漂变怎么分、实词怎样磨成虚词、声调从哪来、方言和语言的界线，以及用词汇算分家时间为什么不准。六个可以动手的模型。", en: "Why do languages change when nobody decides to change them? Lost rhymes, Grimm's law, how new words spread, where tones come from, and language vs dialect." },
     tags: [{ zh: "语言变化", en: "Language Change" }, { zh: "历史语言学", en: "Historical Linguistics" }, { zh: "方言", en: "Dialects" }, { zh: "长文", en: "Long-form Essay" }],
     category: "language", subtopic: "change", stage: "senior", status: "live", path: "language/change/how-languages-change/", created: "2026-12-23"
+  },
+  {
+    slug: "how-many-languages-are-there",
+    title: { zh: "世界上有多少种语言？为什么各家数字不一样", en: "How Many Languages Are There in the World? Why the Counts Differ" },
+    desc: { zh: "世界上有多少种语言？大约 7000 种，可两本权威目录有八百多个条目对不上。语言和方言怎么分，最古老的语言是哪一种，语言消失得有多快。六个可以动手的模型。", en: "How many languages are there in the world? About 7,000, yet the two main catalogues disagree on over 800. Language or dialect, the oldest, how fast they go." },
+    tags: [{ zh: "语言数量", en: "Counting Languages" }, { zh: "语言与方言", en: "Language or Dialect" }, { zh: "语言多样性", en: "Language Diversity" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "language", subtopic: "change", stage: "senior", status: "live", path: "language/change/how-many-languages-are-there/", created: "2026-12-24"
   },
   {
     slug: "why-learning-a-language-is-hard",

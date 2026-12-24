@@ -286,7 +286,7 @@ window.ESSAY_COPY.zh = {
   "ch9.p5": "前七十年平均只差 1.1 个百分点。到 2021 年，模型说 6%，普查是 17.8%。把 a 和地位换成附近的值再配一遍，模型也只给出 4% 到 9%。不是数学算错了，而是世界换了条件。1971 年成立了威尔士语幼儿园的组织，1982 年有了威尔士语电视台，1988 年的教育改革法之后，更多孩子在学校学这门语言。三到四岁孩子会说的比例，从 1971 年的 11.3% 升到 2001 年的 18.8%，2021 年是 18.2%。论文的作者其实预见了这一点。他们写道，双语社会确实存在，用政策、教育和宣传提高小语言的地位，可以让它稳住。",
   "ch9.p6": "不过这场考试对模型也不算完全公平。模型想的是人从一种语言<strong>换到</strong>另一种；普查数的是<strong>会不会说</strong>，在学校学会、回家仍说英语的孩子也算。据学校的统计，说得流利、在家也说的小学生，从 1980 年前后的约 8% 降到 2001 年的约 6.3%。2001 年普查的问法也改过。所以“17.8% 对 6%”说明光看人数和地位不够，不说明威尔士语在家里也停止了减少。模型里没有的还有出生、死亡和搬家，以及谁住在谁旁边。",
   "ch9.p7": "批评者走得更远。米拉（Jorge Mira）和帕雷德斯（Ángel Paredes）2005 年让人可以<strong>两种都会</strong>，双语的人就能让两种语言一起留下来。可是要够像，地位也不能差太多。有意思的是，用他们给加利西亚语配出的数放进 2011 年的分类，加利西亚语仍落在“慢慢消失”那一边。坎德勒（Anne Kandler）等人指出，如果两种语言各有各的场合，比如家里一种、机关一种，小语言可以活下来，但每年要有足够的新人学会它。普罗查斯卡和福格尔则说，不能只数总人数，要看谁住在谁旁边。",
-  "ch9.limit": "最深的一条批评是：“地位”是配出来的，不是量出来的。知道它是 0.43，不告诉你该开学校，还是该在招工启事上写上这门语言。<a href=\"../../../biology/ecology/logistic-growth/\">增长曲线</a>能画出过去的样子，不能替人做决定。用“两种语言有多像”来算上海话和普通话，也没有人验证过。",
+  "ch9.limit": "最深的一条批评是：“地位”是配出来的，不是量出来的。知道它是 0.43，不告诉你该开学校，还是该在招工启事上写上这门语言。<a href=\"../../../biology/ecology/logistic-growth/\">增长曲线</a>能画出过去的样子，不能替人做决定。用“两种语言有多像”来算上海话和普通话，也没有人验证过。全世界的语言消失得有多快，见<a href=\"../how-many-languages-are-there/#ch8\">《世界上有多少种语言》第 8 章</a>。",
   "ch10.title": "什么做法被证明有用？",
   "toc.ch10": "什么做法有证据",
   "ch10.law": "最硬的证据在幼儿园：用家里的语言上课，那门语言长得更好，英语没有吃亏。家里和社区的做法，证据弱得多。",
@@ -338,8 +338,9 @@ window.ESSAY_COPY.zh = {
   "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">种群增长曲线：S 形曲线和 J 形曲线的区别</a>：<a href=\"../../../biology/ecology/logistic-growth/#step2\">该课第 2 步</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.2": "<a href=\"../../../childhood/learning/how-children-learn-to-talk/\">孩子是怎么学会说话的</a>：<a href=\"../../../childhood/learning/how-children-learn-to-talk/#ch6\">该文第 6 章</a> → <a href=\"#ch3\">本页第 3 章</a>；<a href=\"../../../childhood/learning/how-children-learn-to-talk/#ch8\">该文第 8 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.3": "<a href=\"../how-languages-change/\">语言为什么会变</a>：<a href=\"../how-languages-change/#ch8\">该文第 8 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
-  "site.bl.4": "<a href=\"../../learning/why-learning-a-language-is-hard/\">学会一门外语要多久，成年人为什么学得慢</a>",
-  "site.bl.5": "<a href=\"../../phonology/phonemes/\">语音与音位 · 从口腔到对立</a>：<a href=\"../../phonology/phonemes/#step1\">该课第 1 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
-  "site.bl.6": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：<a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch2\">该文第 2 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
-  "site.bl.7": "<a href=\"../../../probability/stochastic/markov-chains/\">马尔可夫链：转移矩阵、稳态分布和例子</a>：<a href=\"../../../probability/stochastic/markov-chains/#step2\">该课第 2 步</a> → <a href=\"#ch7\">本页第 7 章</a>"
+  "site.bl.4": "<a href=\"../how-many-languages-are-there/\">世界上有多少种语言？为什么各家数字不一样</a>：<a href=\"../how-many-languages-are-there/#ch8\">该文第 8 章</a> → <a href=\"#ch7\">本页第 7 章</a>、<a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.5": "<a href=\"../../learning/why-learning-a-language-is-hard/\">学会一门外语要多久，成年人为什么学得慢</a>",
+  "site.bl.6": "<a href=\"../../phonology/phonemes/\">语音与音位 · 从口腔到对立</a>：<a href=\"../../phonology/phonemes/#step1\">该课第 1 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.7": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：<a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch2\">该文第 2 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
+  "site.bl.8": "<a href=\"../../../probability/stochastic/markov-chains/\">马尔可夫链：转移矩阵、稳态分布和例子</a>：<a href=\"../../../probability/stochastic/markov-chains/#step2\">该课第 2 步</a> → <a href=\"#ch7\">本页第 7 章</a>"
 };

@@ -325,11 +325,12 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "语言与语言学",
   "site.crumb.sub": "语言变化",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../history/economy/why-farming-began/\">新石器革命：人类为什么开始种地</a>：<a href=\"../../../history/economy/why-farming-began/#ch9\">该文第 9 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.2": "<a href=\"../how-a-home-language-gets-lost/\">母语会忘吗：孩子为什么慢慢不说家里的语言了</a>：<a href=\"../how-a-home-language-gets-lost/#ch9\">该文第 9 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.3": "<a href=\"../how-languages-change/\">语言为什么会变</a>：<a href=\"../how-languages-change/#ch8\">该文第 8 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.4": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch1\">该文第 1 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.5": "<a href=\"../../writing/how-lost-scripts-are-read/\">古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字</a>：<a href=\"../../writing/how-lost-scripts-are-read/#ch8\">该文第 8 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../how-languages-change/\">语言为什么会变</a>",
-  "site.rel.2": "<a href=\"../../learning/why-learning-a-language-is-hard/\">学会一门外语要多久，成年人为什么学得慢</a>",
-  "site.rel.3": "<a href=\"../../../history/economy/why-farming-began/\">新石器革命：人类为什么开始种地</a>",
-  "site.rel.4": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>",
-  "site.rel.5": "<a href=\"../../writing/how-lost-scripts-are-read/\">古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字</a>",
-  "site.rel.6": "<a href=\"../how-a-home-language-gets-lost/\">母语会忘吗：孩子为什么慢慢不说家里的语言了</a>"
+  "site.rel.1": "<a href=\"../../learning/why-learning-a-language-is-hard/\">学会一门外语要多久，成年人为什么学得慢</a>"
 };

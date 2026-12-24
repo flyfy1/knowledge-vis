@@ -6338,6 +6338,21 @@
       "path": "engineering/machines/how-elevators-work/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-many-languages-are-there": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-many-languages-are-there-20261224",
+      "kind": "original",
+      "sourceRevision": "37f72bf1018649362996a321fe0f47ee35e16b1b",
+      "previousSourceRevision": "37f72bf1018649362996a321fe0f47ee35e16b1b",
+      "scope": {
+        "zh": "整篇长文从零编写：世界上一共有多少种语言？；为什么两本权威目录的数字不一样？；语言和方言怎么分？；为什么一个岛上能有几百种语言？；语言是怎么越分越多的？；一半的人只说几种语言？；世界上最古老的语言是哪一种？；语言消失得有多快？；还有多少语言没有被数到？；记录和复兴走到哪一步了？（2026 年 12 月）；看到“有多少种语言”，先问什么？",
+        "en": "Whole essay written from scratch: How many languages are there in the world?; Why do the two main catalogues give different numbers?; What is the difference between a language and a dialect?; Why are there so many languages, and so many in one place?; How does one language become many?; Do half the world's people speak only a few languages?; What is the oldest language in the world?; How fast are languages disappearing?; How many languages have never been counted?; Can AI and revival projects keep languages in use? (December 2026); What should you ask when someone says how many languages there are?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "language/change/how-many-languages-are-there/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2200,
-    "edges": 3782,
+    "nodes": 2207,
+    "edges": 3791,
     "trails": 14,
     "questions": 124,
-    "fragments": 418
+    "fragments": 419
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -8034,6 +8034,120 @@
         "replication-vs-erasure-coding",
         "network-storage-frontier",
         "network-storage-checklist"
+      ]
+    },
+    {
+      "concept": "counting-languages",
+      "page": "how-languages-change",
+      "taughtBy": [
+        "regular-sound-change",
+        "comparative-method",
+        "spread-of-linguistic-forms",
+        "tonogenesis",
+        "dialect-continuum",
+        "glottochronology",
+        "language-change-frontier"
+      ]
+    },
+    {
+      "concept": "mutual-intelligibility-threshold",
+      "page": "how-languages-change",
+      "taughtBy": [
+        "regular-sound-change",
+        "comparative-method",
+        "spread-of-linguistic-forms",
+        "tonogenesis",
+        "dialect-continuum",
+        "glottochronology",
+        "language-change-frontier"
+      ]
+    },
+    {
+      "concept": "mutual-intelligibility-threshold",
+      "page": "why-learning-a-language-is-hard",
+      "taughtBy": [
+        "language-distance-hours",
+        "foreign-accent-perception",
+        "second-language-critical-period",
+        "vocabulary-coverage-comprehension",
+        "explicit-implicit-grammar",
+        "comprehensible-input-output",
+        "second-language-frontier"
+      ]
+    },
+    {
+      "concept": "language-density-geography",
+      "page": "why-farming-began",
+      "taughtBy": [
+        "foraging-return-rates",
+        "domestication-syndrome",
+        "independent-origins-agriculture",
+        "neolithic-health-cost",
+        "population-ratchet-farming",
+        "farming-spread-wave",
+        "agriculture-origins-frontier"
+      ]
+    },
+    {
+      "concept": "speakers-rank-share",
+      "page": "why-a-few-words-do-most-of-the-work",
+      "taughtBy": [
+        "zipf-law",
+        "heaps-law-vocabulary-growth",
+        "word-length-efficient-coding",
+        "language-redundancy-entropy-rate",
+        "zipf-explanations",
+        "language-statistics-frontier"
+      ]
+    },
+    {
+      "concept": "oldest-language-question",
+      "page": "how-lost-scripts-are-read",
+      "taughtBy": [
+        "sign-inventory-script-type",
+        "proper-name-crib",
+        "mixed-logographic-phonetic-script",
+        "decipherment-grid-method",
+        "unicity-distance-decipherment",
+        "undeciphered-scripts",
+        "decipherment-frontier"
+      ]
+    },
+    {
+      "concept": "oldest-language-question",
+      "page": "how-languages-change",
+      "taughtBy": [
+        "regular-sound-change",
+        "comparative-method",
+        "spread-of-linguistic-forms",
+        "tonogenesis",
+        "dialect-continuum",
+        "glottochronology",
+        "language-change-frontier"
+      ]
+    },
+    {
+      "concept": "language-extinction-rate",
+      "page": "how-a-home-language-gets-lost",
+      "taughtBy": [
+        "first-language-attrition",
+        "receptive-bilingualism",
+        "heritage-language-school-age",
+        "intergenerational-language-shift",
+        "language-competition-model",
+        "language-maintenance-frontier"
+      ]
+    },
+    {
+      "concept": "language-count-frontier",
+      "page": "how-a-home-language-gets-lost",
+      "taughtBy": [
+        "first-language-attrition",
+        "receptive-bilingualism",
+        "heritage-language-school-age",
+        "intergenerational-language-shift",
+        "language-competition-model",
+        "language-maintenance-frontier"
       ]
     },
     {
@@ -29223,10 +29337,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4556454,
+  "sizeBytes": 4566179,
   "questionsBytes": 173006,
-  "combinedBytes": 4729460,
-  "indexBytes": 86489,
+  "combinedBytes": 4739185,
+  "indexBytes": 86750,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 228592,
@@ -29255,8 +29369,8 @@
     "computing.nodes": 515676,
     "computing.edges": 495113,
     "computing.questions": 2766,
-    "society.nodes": 454275,
-    "society.edges": 612010,
+    "society.nodes": 458667,
+    "society.edges": 615581,
     "society.questions": 3743,
     "tech.nodes": 90041,
     "tech.edges": 148370,
@@ -29271,7 +29385,7 @@
     "titles.zh.life": 10109,
     "titles.zh.earth": 4785,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 20384,
+    "titles.zh.society": 20637,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
     "titles.en.waves": 6156,
@@ -29282,7 +29396,7 @@
     "titles.en.life": 12210,
     "titles.en.earth": 5743,
     "titles.en.computing": 27455,
-    "titles.en.society": 23685,
+    "titles.en.society": 23966,
     "titles.en.tech": 5175
   },
   "titleBytes": {
@@ -29295,7 +29409,7 @@
     "titles.zh.life": 10109,
     "titles.zh.earth": 4785,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 20384,
+    "titles.zh.society": 20637,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
     "titles.en.waves": 6156,
@@ -29306,12 +29420,12 @@
     "titles.en.life": 12210,
     "titles.en.earth": 5743,
     "titles.en.computing": 27455,
-    "titles.en.society": 23685,
+    "titles.en.society": 23966,
     "titles.en.tech": 5175
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 113944
+  "upfrontBytes": 114205
 }

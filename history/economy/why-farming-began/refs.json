@@ -93,6 +93,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch9.limit",
+   "to": "how-many-languages-are-there",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch10.p2",
    "to": "why-some-countries-got-rich",
    "anchor": "ch8"
@@ -176,6 +181,15 @@
     {
      "from": "ch11",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-many-languages-are-there",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch9"
     }
    ]
   },

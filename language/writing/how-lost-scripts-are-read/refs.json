@@ -48,6 +48,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch8.limit",
+   "to": "how-many-languages-are-there",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch9.p6",
    "to": "overfitting",
    "anchor": "step1"
@@ -82,6 +87,15 @@
    "links": [
     {
      "from": "ch3",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-many-languages-are-there",
+   "links": [
+    {
+     "from": "ch7",
      "to": "ch8"
     }
    ]

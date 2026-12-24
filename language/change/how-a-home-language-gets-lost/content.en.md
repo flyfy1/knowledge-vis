@@ -453,7 +453,7 @@ Still, the test is not entirely fair to the model. The model is about people **s
 
 Critics went further. In 2005 Jorge Mira and Ángel Paredes let people **speak both**, and bilingual people can then keep two languages going. But the languages must be alike enough, and their status not too unequal. There is a twist: put the numbers they fitted for Galician into their classification of 2011, and Galician still lands on the side that slowly disappears. Anne Kandler and colleagues point out that if each language has its own setting, say one at home and one in offices, the smaller can survive, provided enough new people learn it every year. Prochazka and Vogl say that totals are not enough: it matters who lives next to whom.
 
-The deepest criticism is that "status" is fitted, not measured. Knowing that it is 0.43 does not tell you whether to open a school or to ask for the language in job adverts. Like a [[logistic-growth|growth curve]], the model can trace the shape of the past, but it cannot make decisions. Nor has anyone tested whether "how alike" can stand for Shanghainese and Mandarin. {.take}
+The deepest criticism is that "status" is fitted, not measured. Knowing that it is 0.43 does not tell you whether to open a school or to ask for the language in job adverts. Like a [[logistic-growth|growth curve]], the model can trace the shape of the past, but it cannot make decisions. Nor has anyone tested whether "how alike" can stand for Shanghainese and Mandarin. For how fast languages are falling silent worldwide, see [[how-many-languages-are-there#ch8|How Many Languages Are There?, chapter 8]]. {.take}
 
 ## What has been shown to help children keep a home language? {#ch10}
 

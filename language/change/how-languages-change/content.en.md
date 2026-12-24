@@ -418,7 +418,7 @@ In real life the line is seldom drawn by linguistics. In 1945 the Yiddish schola
 
 Most varieties of Chinese can be derived from the categories of Middle Chinese. The Min group, in and around Fujian, is the exception. It keeps distinctions that the medieval dictionaries had already lost, which suggests that it branched off earlier.
 
-The model's villages stand in a line and its words are unrelated to each other. Real understanding also depends on pronunciation, grammar and exposure, and it is often lopsided: A may follow B better than B follows A. For how many people still speak Chinese dialects or Welsh, see [[how-a-home-language-gets-lost#ch8|Can You Forget Your Native Language?, chapter 8]]. {.take}
+The model's villages stand in a line and its words are unrelated to each other. Real understanding also depends on pronunciation, grammar and exposure, and it is often lopsided: A may follow B better than B follows A. For how many people still speak Chinese dialects or Welsh, see [[how-a-home-language-gets-lost#ch8|Can You Forget Your Native Language?, chapter 8]]. Language catalogues have to draw this line somewhere; for how they do it, see [[how-many-languages-are-there#ch3|How Many Languages Are There?, chapter 3]]. {.take}
 
 ## Can words tell us when two languages split? {#ch9}
 
