@@ -6,7 +6,8 @@ const TAU = Math.PI * 2;
 const D2R = Math.PI / 180, R2D = 180 / Math.PI;
 const $ = id => document.getElementById(id);
 const clamp = (v, lo, hi) => v < lo ? lo : v > hi ? hi : v;
-const fmt = (v, d) => (Math.round(v * Math.pow(10, d)) / Math.pow(10, d)).toFixed(d);
+// a true minus sign, as the rest of the page sets it, not a hyphen
+const fmt = (v, d) => (Math.round(v * Math.pow(10, d)) / Math.pow(10, d)).toFixed(d).replace('-', '\u2212');
 
 /* ---------- 画布适配（DPR）：沿用站内 fitCanvas 方案 ---------- */
 function fitCanvas(cv) {
