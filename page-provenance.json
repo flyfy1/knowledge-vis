@@ -6623,6 +6623,21 @@
       "path": "math/arithmetic/why-you-cannot-divide-by-zero/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "is-pascals-wager-a-good-bet": {
+      "developer": "Claude Code",
+      "edition": "claude-code-is-pascals-wager-a-good-bet-20261224",
+      "kind": "original",
+      "sourceRevision": "33781fe9b995358e2f580cb45432d8d9d40315f1",
+      "previousSourceRevision": "33781fe9b995358e2f580cb45432d8d9d40315f1",
+      "scope": {
+        "zh": "整篇长文从零编写：帕斯卡的赌注是什么意思？；怎么把“信不信”写成一张表？；期望值怎么算？两条命、三条命；奖赏变成无穷大，会发生什么？；为什么抛硬币决定信不信，也是无穷大？；世界上有这么多宗教，该押哪一个？；人能决定自己相信什么吗？；有人许诺天大的好处，概率该给多少？；现实中哪些决定长得像帕斯卡的赌注？；截至 2026 年 12 月，哲学家还在争什么？；下次有人说“万一是真的呢”，怎么想？",
+        "en": "Whole essay written from scratch: What does Pascal’s Wager actually say?; How do you turn belief into a table?; How does expected value work? Two lives, three lives; What happens when the prize is infinite?; Why does tossing a coin score just as well?; What is the many-gods objection?; Can you choose what to believe?; What is Pascal’s mugging?; Which real decisions look like Pascal’s Wager?; What are philosophers still arguing about? The frontier in December 2026; What should you ask when someone says “but what if it’s true?”"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "philosophy/ethics/is-pascals-wager-a-good-bet/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

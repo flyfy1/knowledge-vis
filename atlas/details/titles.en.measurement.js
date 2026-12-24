@@ -16,6 +16,7 @@ Meiosis and gamete diversity
 Mendelian inheritance as probability · the Punnett square
 The Monty Hall problem: switching wins 2/3
 Natural selection
+The wager as a decision table, and dominance
 Positive predictive value · what a positive test means
 Probability Distributions · Randomness Has a Shape
 Regression & Correlation
@@ -30,6 +31,7 @@ Act and rule consequentialism
 Why divide by n − 1: Bessel's correction
 The bland principle of indifference: from “most” to “me”
 Four conditional inferences: two valid, two invalid
+Infinite expected value: the coin toss ties
 How the news reached you: does the host know?
 Neural correlates of consciousness: rivalry, masking and blindsight
 The problem of induction: why theories cannot be proved
@@ -39,11 +41,13 @@ Auxiliary hypotheses: when a prediction fails, what is wrong?
 Bertrand’s box paradox
 The 68–95–99.7 rule and Chebyshev's inequality
 Global workspace, ignition and its rivals
+The many-gods objection
 Means or side effect: double effect and never merely using people
 The Sleeping Beauty problem
 The sorites paradox and vagueness: three theories
 Survivorship bias
 Testing a syllogism with a Venn diagram
+Can you choose what to believe?
 The boy or girl paradox
 The brain in a vat
 The Ship of Theseus: the same thing after change?
@@ -58,6 +62,7 @@ Combining two errors: squares add when they are unrelated
 The liar paradox and sentences that point at each other
 The mind–body problem: physicalism, dualism, panpsychism, illusionism
 Paradigm shift: Kuhn and Lakatos
+Pascal’s mugging: how far to trust a huge promise
 Putnam’s reply: a sentence that refutes itself
 Simpson's paradox and confounding
 Straw man and steelman
@@ -71,6 +76,7 @@ What solving a paradox costs
 Outliers and robust spread: the MAD
 The simulation debate (2026)
 Slippery slope: the probability of a chain
+Frontier: infinite values and tiny chances (December 2026)
 Machines and arguments: the frontier (December 2026)
 The frontier: rival theories tested together (December 2026)
 Paradoxes: what is still open (December 2026)

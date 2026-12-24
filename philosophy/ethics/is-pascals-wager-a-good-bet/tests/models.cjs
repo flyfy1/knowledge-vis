@@ -80,7 +80,7 @@ let sd = 17; const rnd = () => (sd = (sd * 48271) % 2147483647) / 2147483647;
   ok('no advice to the reader in a result', Object.keys(E).filter(k => /\.(say|v)\./.test(k)).every(k => !/you should|you must|you ought/i.test(E[k]) && !/你应该|你必须/.test(Z[k])));
   const src = read('content.en.md'), G = 'you gain, you gain all; if you lose, you lose nothing'; ok('the famous sentence as Trotter has it', src.includes(G));
   ok('held pages are not linked', !/how-cancer-starts|why-teeth-decay|what-blood-pressure-means|why-food-goes-bad|how-kidneys-clean-blood|how-digestion-works/.test(read('index.html')));
-  ok('no registrar field', !('status' in PJ)); for (const [l, L] of [['zh', Z], ['en', E]]) { ok(l + ' registry title is the heading', L['doc.title'].startsWith(REG.title[l]), L['doc.title']); ok(l + ' registry description', L['doc.desc'] === REG.desc[l]); }
+  ok('page is live', PJ.status === 'live'); for (const [l, L] of [['zh', Z], ['en', E]]) { ok(l + ' registry title is the heading', L['doc.title'].startsWith(REG.title[l]), L['doc.title']); ok(l + ' registry description', L['doc.desc'] === REG.desc[l]); }
   ok('six concepts, anchors in the page', REG.concepts.length === 6 && REG.concepts.every(c => /^#ch([1-9]|1[01])$/.test(c.anchor)));
 }
 console.log(`${n - fails}/${n} model checks passed`); process.exit(fails ? 1 : 0);

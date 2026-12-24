@@ -2265,6 +2265,15 @@ chapters.push(
   ['0.999循环等于1吗', 'is 0.9 repeating equal to 1', DIVZERO + '#ch9'],
   ['负负得正', 'why is a negative times a negative a positive', DIVZERO + '#ch10'],
 );
+// is-pascals-wager-a-good-bet (2026-12-24, philosophy/ethics).
+const PASCAL = 'philosophy/ethics/is-pascals-wager-a-good-bet/';
+chapters.push(
+  ['混合策略反驳', 'mixed strategies objection', PASCAL + '#ch5'],
+  ['多神反驳', 'many gods objection', PASCAL + '#ch6'],
+  ['信念的伦理', 'doxastic voluntarism', PASCAL + '#ch7'],
+  ['帕斯卡打劫', 'pascal\'s mugging', PASCAL + '#ch8'],
+  ['极小概率 极大价值', 'fanaticism decision theory', PASCAL + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2706,6 +2715,11 @@ for (const q of ['为什么一小时有60分钟', 'why are there 60 minutes in a
 for (const q of ['为什么0不能做除数', 'why can\'t you divide by zero']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === DIVZERO, `"${q}" opens the page ${DIVZERO} itself (got ${hit && hit.href})`);
+}
+// is-pascals-wager-a-good-bet: the question of the whole page opens the page itself.
+for (const q of ['帕斯卡的赌注是什么', 'what is pascal\'s wager', '帕斯卡的赌注', 'pascal\'s wager']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === PASCAL, `"${q}" opens the page ${PASCAL} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

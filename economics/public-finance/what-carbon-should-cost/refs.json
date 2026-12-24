@@ -138,6 +138,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch5.limit",
+   "to": "is-pascals-wager-a-good-bet",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch6.p1",
    "to": "prisoners-dilemma",
    "anchor": "step3"
@@ -170,6 +175,15 @@
     {
      "from": "ch10",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "is-pascals-wager-a-good-bet",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch5"
     }
    ]
   },

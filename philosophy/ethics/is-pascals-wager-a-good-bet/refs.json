@@ -38,6 +38,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch8.limit",
+   "to": "are-we-living-in-a-simulation",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch9.p2",
    "to": "expected-value",
    "anchor": "step4"
@@ -53,22 +58,60 @@
    "anchor": "step0"
   },
   {
+   "from": "ch9.limit",
+   "to": "what-is-the-trolley-problem",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch11.p1",
    "to": "how-arguments-work",
    "anchor": "ch2"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-carbon-should-cost",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-arguments-work",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "expected-value",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-we-believe-wrong-things",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
   "game-theory",
-  "expected-value",
   "what-computers-cannot-compute",
   "how-religions-spread",
   "how-habits-form",
-  "why-we-believe-wrong-things",
-  "bayes-updating",
-  "what-carbon-should-cost",
-  "how-arguments-work"
+  "bayes-updating"
  ],
  "bindings": [
   "ch3.queue",

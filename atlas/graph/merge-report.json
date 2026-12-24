@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2326,
-    "edges": 3979,
+    "nodes": 2332,
+    "edges": 3990,
     "trails": 14,
     "questions": 124,
-    "fragments": 437
+    "fragments": 438
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -15617,6 +15617,112 @@
       ]
     },
     {
+      "concept": "pascals-wager",
+      "page": "game-theory",
+      "taughtBy": [
+        "game-theory"
+      ]
+    },
+    {
+      "concept": "pascals-wager",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "infinite-expected-value",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "infinite-expected-value",
+      "page": "what-computers-cannot-compute",
+      "taughtBy": [
+        "turing-machine",
+        "universal-turing-machine",
+        "diagonal-argument",
+        "halting-problem",
+        "rice-theorem-undecidability",
+        "computability-frontier-2026"
+      ]
+    },
+    {
+      "concept": "many-gods-objection",
+      "page": "how-religions-spread",
+      "taughtBy": [
+        "counting-religious-affiliation",
+        "religious-growth-compounding",
+        "trade-route-diffusion-of-belief",
+        "buddhism-translation-china",
+        "state-and-conversion",
+        "religious-switching-retention",
+        "religion-demography-frontier"
+      ]
+    },
+    {
+      "concept": "belief-at-will",
+      "page": "how-habits-form",
+      "taughtBy": [
+        "habit-vs-goal-directed",
+        "striatum-dopamine-prediction-error",
+        "habit-formation-time",
+        "reinforcement-schedules-variable-reward",
+        "habit-context-discontinuity",
+        "habit-change-friction-if-then",
+        "habit-research-frontier"
+      ]
+    },
+    {
+      "concept": "belief-at-will",
+      "page": "why-we-believe-wrong-things",
+      "taughtBy": [
+        "confirmation-bias",
+        "motivated-reasoning",
+        "illusory-truth-effect",
+        "hindsight-bias",
+        "dunning-kruger-effect",
+        "backfire-effect",
+        "misinformation-frontier"
+      ]
+    },
+    {
+      "concept": "pascals-mugging",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "pascals-mugging",
+      "page": "what-carbon-should-cost",
+      "taughtBy": [
+        "pigouvian-carbon-tax",
+        "cap-and-trade-prices-vs-quantities",
+        "marginal-abatement-cost",
+        "social-cost-of-carbon-discounting",
+        "climate-tail-risk-pricing",
+        "carbon-leakage-border-adjustment",
+        "carbon-pricing-frontier"
+      ]
+    },
+    {
+      "concept": "wager-frontier",
+      "page": "how-arguments-work",
+      "taughtBy": [
+        "valid-vs-sound-argument",
+        "conditional-reasoning-forms",
+        "syllogism-venn-check",
+        "informal-fallacies",
+        "steelman-straw-man",
+        "slippery-slope-probability",
+        "argumentation-frontier"
+      ]
+    },
+    {
       "concept": "golden-ratio",
       "page": "real-number-line",
       "taughtBy": [
@@ -31119,13 +31225,13 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4746108,
+  "sizeBytes": 4755901,
   "questionsBytes": 173006,
-  "combinedBytes": 4919114,
-  "indexBytes": 90952,
+  "combinedBytes": 4928907,
+  "indexBytes": 91148,
   "chunkBytes": {
     "math.nodes": 81985,
-    "math.edges": 238249,
+    "math.edges": 238973,
     "math.questions": 36438,
     "waves.nodes": 143363,
     "waves.edges": 249428,
@@ -31136,14 +31242,14 @@
     "systems.nodes": 87153,
     "systems.edges": 178543,
     "systems.questions": 21577,
-    "measurement.nodes": 85834,
-    "measurement.edges": 295336,
+    "measurement.nodes": 89886,
+    "measurement.edges": 299339,
     "measurement.questions": 30126,
     "matter.nodes": 119030,
     "matter.edges": 134809,
     "matter.questions": 7898,
     "life.nodes": 201642,
-    "life.edges": 202181,
+    "life.edges": 202537,
     "life.questions": 2806,
     "earth.nodes": 112655,
     "earth.edges": 159158,
@@ -31152,7 +31258,7 @@
     "computing.edges": 498569,
     "computing.questions": 2766,
     "society.nodes": 475074,
-    "society.edges": 631327,
+    "society.edges": 631694,
     "society.questions": 3743,
     "tech.nodes": 90041,
     "tech.edges": 150210,
@@ -31162,7 +31268,7 @@
     "titles.zh.waves": 5965,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 3986,
-    "titles.zh.measurement": 4357,
+    "titles.zh.measurement": 4645,
     "titles.zh.matter": 5782,
     "titles.zh.life": 10109,
     "titles.zh.earth": 5111,
@@ -31173,7 +31279,7 @@
     "titles.en.waves": 7106,
     "titles.en.circuits": 1871,
     "titles.en.systems": 4808,
-    "titles.en.measurement": 4910,
+    "titles.en.measurement": 5166,
     "titles.en.matter": 6954,
     "titles.en.life": 12210,
     "titles.en.earth": 6100,
@@ -31186,7 +31292,7 @@
     "titles.zh.waves": 5965,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 3986,
-    "titles.zh.measurement": 4357,
+    "titles.zh.measurement": 4645,
     "titles.zh.matter": 5782,
     "titles.zh.life": 10109,
     "titles.zh.earth": 5111,
@@ -31197,7 +31303,7 @@
     "titles.en.waves": 7106,
     "titles.en.circuits": 1871,
     "titles.en.systems": 4808,
-    "titles.en.measurement": 4910,
+    "titles.en.measurement": 5166,
     "titles.en.matter": 6954,
     "titles.en.life": 12210,
     "titles.en.earth": 6100,
@@ -31209,5 +31315,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 118407
+  "upfrontBytes": 118603
 }

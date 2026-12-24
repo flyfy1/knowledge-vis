@@ -487,6 +487,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-tunnels-are-built-underwater",
   "why-an-hour-has-sixty-minutes",
   "why-you-cannot-divide-by-zero",
+  "is-pascals-wager-a-good-bet",
   "scarcity-moves"
 ];
 
@@ -3571,6 +3572,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一千行一千列的表，为什么常常只用几十个数就能说清楚？这篇从奇异值分解讲起：任何矩阵都是旋转、拉伸、再旋转；砍掉小的拉伸就是最好的低秩近似；主成分分析、最小二乘和伪逆是同一把刀的不同用法；推荐系统用它给一张填不满的表补空；纯噪声自己也有奇异值，分不清的时候要先知道噪声的地板在哪。最后是随机化 SVD、LoRA 选多大的秩、嵌入到底用了几维。七个可以动手的模型，其中一个是蒙娜丽莎。", en: "A table with a thousand rows and a thousand columns can often be described with a few dozen numbers. Why? Starting from the singular value decomposition: every matrix is a rotation, a stretch and another rotation; dropping the small stretches gives the best low-rank approximation; principal components, least squares and the pseudoinverse are the same tool used three ways; recommender systems use it to fill in a table that is mostly blank; and pure noise has singular values of its own, so you need to know where the noise floor is. Then the frontier: randomised SVD, how large a rank LoRA needs, and how many dimensions embeddings really use. Seven hands-on models, one of them the Mona Lisa." },
     tags: [{ zh: "线性代数", en: "Linear Algebra" }, { zh: "奇异值分解", en: "SVD" }, { zh: "主成分分析", en: "PCA" }, { zh: "长文", en: "Long-form Essay" }],
     category: "math", subtopic: "linear-algebra", stage: "university", status: "live", path: "math/linear-algebra/how-much-is-in-a-table/", created: "2026-12-02"
+  },
+  {
+    slug: "is-pascals-wager-a-good-bet",
+    title: { zh: "帕斯卡的赌注：赌上帝存在，划算吗？", en: "Pascal’s Wager Explained: Is It a Good Bet?" },
+    desc: { zh: "帕斯卡的赌注是什么意思？他说，赌上帝存在，赢了得到一切，输了不失去什么。本文按他写下的顺序讲清几层论证，再看奖赏变成无穷大时哪一步出了问题、有很多种宗教时怎么办，以及人能不能决定自己信什么。", en: "Pascal’s Wager explained simply: his arguments in his own words and order, what infinity does to the table, the many-gods objection, and whether belief is a choice." },
+    tags: [{ zh: "帕斯卡的赌注", en: "Pascal’s Wager" }, { zh: "决策理论", en: "Decision Theory" }, { zh: "宗教哲学", en: "Philosophy of Religion" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "ethics", stage: "senior", status: "live", path: "philosophy/ethics/is-pascals-wager-a-good-bet/", created: "2026-12-24"
   },
   {
     slug: "what-is-the-trolley-problem",

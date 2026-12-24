@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3943 linked page pairs · 2486 covered by an atlas edge · 14 with no concept on one side · **1443 to do**.
+3958 linked page pairs · 2495 covered by an atlas edge · 14 with no concept on one side · **1449 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -5051,6 +5051,30 @@ anchor; a link to the page top has no anchor).
 ## 一张大表里到底有多少信息 / How Much Is Really in a Big Table? → 分散投资 · 为什么不把鸡蛋放一个篮子里 / Diversification · Why Not Put All Eggs in One Basket
 
 - `how-much-is-in-a-table#ch6` → `diversification#step1`: random-matrix-noise-floor → diversification
+
+## 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet? → 看不清质量的时候：柠檬市场与保险 / When Buyers Can't See Quality: Lemons and Insurance
+
+- `is-pascals-wager-a-good-bet#ch3` → `when-buyers-cant-see-quality#ch1`: ? → certainty-equivalent-insurance
+
+## 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet? → 什么是“计算”，有什么是永远算不出来的 / What Computing Is, and What Can Never Be Computed
+
+- `is-pascals-wager-a-good-bet#ch4` → `what-computers-cannot-compute#ch5`: ? → diagonal-argument
+
+## 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet? → 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes
+
+- `is-pascals-wager-a-good-bet#ch7` → `how-habits-form#ch3`: belief-at-will → habit-formation-time
+
+## 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet? → 我们是不是活在模拟世界里：缸中之脑和睡美人 / Are We Living in a Simulation? What the Argument Really Says
+
+- `is-pascals-wager-a-good-bet#ch8` → `are-we-living-in-a-simulation#ch3`: pascals-mugging → bland-indifference
+
+## 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet? → 博弈论 · 先看对手会怎么选 / Game Theory · Look at the Other Choice First
+
+- `is-pascals-wager-a-good-bet#ch9` → `game-theory#step0`: ? → game-theory
+
+## 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet? → 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose
+
+- `is-pascals-wager-a-good-bet#ch9` → `what-is-the-trolley-problem#ch2`: ? → act-rule-consequentialism
 
 ## 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
 

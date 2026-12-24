@@ -1,6 +1,7 @@
 {
   "slug": "is-pascals-wager-a-good-bet",
   "kind": "essay",
+  "status": "live",
   "created": "2026-12-24",
   "category": "philosophy",
   "subtopic": "ethics",
@@ -14,7 +15,7 @@
   ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261224a",
+  "version": "20261224b",
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成；帕斯卡的原文依据可公开读到的早年版本，各家观点在写作时对照过公开来源，清单见 BRIEF.md，只读到摘要或转述的都有标明；模型由页面代码计算，并另行核对。本页不判断上帝是否存在。没有经过真人专家审阅。",
     "en": "Written by Claude Code (claude-opus-5-6). Pascal is quoted from older editions that are free to read online. Other views were checked against public sources while writing, listed in BRIEF.md, which says where only an abstract or a second-hand account was read. The models are computed by the page’s own code and checked separately. The page does not judge whether God exists. No human expert has reviewed it."

@@ -411,8 +411,9 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../../../arts/visual/which-shapes-tile-a-floor/\">密铺：哪些图形能铺满地面，为什么只有 17 种花纹</a>：<a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch10\">该文第 10 章</a> → <a href=\"#ch6\">本页第 6 章</a>、<a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.3": "<a href=\"../from-truth-tables-to-an-alu/\">从一张真值表到一台运算器</a>：<a href=\"../from-truth-tables-to-an-alu/#ch10\">该文第 10 章</a>",
   "site.bl.4": "<a href=\"../../../language/origins/do-animals-have-language/\">动物有语言吗：从蜜蜂的舞蹈说起</a>：<a href=\"../../../language/origins/do-animals-have-language/#ch9\">该文第 9 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
-  "site.bl.5": "<a href=\"../../../philosophy/reasoning/are-we-living-in-a-simulation/\">我们是不是活在模拟世界里：缸中之脑和睡美人</a>：<a href=\"../../../philosophy/reasoning/are-we-living-in-a-simulation/#ch5\">该文第 5 章</a> → <a href=\"#ch3\">本页第 3 章</a>；<a href=\"../../../philosophy/reasoning/are-we-living-in-a-simulation/#ch6\">该文第 6 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
-  "site.bl.6": "<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/\">芝诺悖论错在哪里，忒修斯之船还是原来那艘吗</a>：<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch8\">该文第 8 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.5": "<a href=\"../../../philosophy/ethics/is-pascals-wager-a-good-bet/\">帕斯卡的赌注：赌上帝存在，划算吗？</a>：<a href=\"../../../philosophy/ethics/is-pascals-wager-a-good-bet/#ch4\">该文第 4 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.6": "<a href=\"../../../philosophy/reasoning/are-we-living-in-a-simulation/\">我们是不是活在模拟世界里：缸中之脑和睡美人</a>：<a href=\"../../../philosophy/reasoning/are-we-living-in-a-simulation/#ch5\">该文第 5 章</a> → <a href=\"#ch3\">本页第 3 章</a>；<a href=\"../../../philosophy/reasoning/are-we-living-in-a-simulation/#ch6\">该文第 6 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.7": "<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/\">芝诺悖论错在哪里，忒修斯之船还是原来那艘吗</a>：<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch8\">该文第 8 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/recursion-divide/\">递归与分治 · 把大问题劈成小问题</a>"

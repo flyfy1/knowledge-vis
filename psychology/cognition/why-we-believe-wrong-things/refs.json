@@ -33,6 +33,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch3.limit",
+   "to": "is-pascals-wager-a-good-bet",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch4.p2",
    "to": "numbers-lie",
    "anchor": "c6"
@@ -110,6 +115,15 @@
     {
      "from": "ch2",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "is-pascals-wager-a-good-bet",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch3"
     }
    ]
   },

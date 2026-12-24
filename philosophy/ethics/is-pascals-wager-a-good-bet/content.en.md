@@ -407,7 +407,7 @@ The pattern is clear. **To keep the expected value in check, trust must fall at 
 
 Is it reasonable to discount bigger claims that fast? There is a case for it: far fewer people could deliver a thousand quadrillion days than could deliver one. But no law says that doubt must grow at that rate. The other way out is to put a ceiling on value, a **bounded utility**. Ten billion happy days may not be a million times as good for one person as ten thousand. With a ceiling, even the largest prize counts as some finite number, and the break-even point of Lab 1 returns. That has a cost as well. Near the ceiling, saving a hundred million people counts for hardly more than saving one million, and many people find that wrong.
 
-The St Petersburg paradox makes similar trouble, with prizes that are all finite and an expected value that is not. See [[expected-value#step5|Expected Value, step 5]]. For how evidence should change your confidence, see [[bayes-updating#step1]]. {.take}
+The St Petersburg paradox makes similar trouble, with prizes that are all finite and an expected value that is not. See [[expected-value#step5|Expected Value, step 5]]. For how evidence should change your confidence, see [[bayes-updating#step1]]. The same philosopher built another argument out of probabilities; see [[are-we-living-in-a-simulation#ch3|Are We Living in a Simulation?, chapter 3]]. {.take}
 
 ## Which real decisions look like Pascal’s Wager? {#ch9}
 
@@ -446,7 +446,7 @@ d2: yes
 
 **Freezing a body.** Some recommend this in the wager’s own terms: the person is dead anyway, and what if they could be revived? A paper of 2024 points out that the return need not be positive, since nobody knows how people in the future would treat those they wake. (Abstract only.) The claim that “if you lose, you lose nothing” needs checking first.
 
-Looking like Pascal’s Wager does not make an idea ridiculous. Some very unlikely disasters are real. What helps is to show the basis for the chance, and to put the other side’s “what if” into the table as well. For tables in which other people’s choices matter too, see [[game-theory#step0]]. {.take}
+Looking like Pascal’s Wager does not make an idea ridiculous. Some very unlikely disasters are real. What helps is to show the basis for the chance, and to put the other side’s “what if” into the table as well. For tables in which other people’s choices matter too, see [[game-theory#step0]]. For whether saving more people always wins, see [[what-is-the-trolley-problem#ch2|The Trolley Problem, chapter 2]]. {.take}
 
 ## What are philosophers still arguing about? The frontier in December 2026 {#ch10}
 
