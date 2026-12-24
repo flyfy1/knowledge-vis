@@ -211,7 +211,7 @@ function draw0() {
   // focal-length bracket under the axis
   const by = V.Y(-3.9), fx = V.X(s0.mode === 'beam' ? f : -f);
   line(ctx, [V.X(0), by], [fx, by], C.muted, 1.2); line(ctx, [V.X(0), by - 4], [V.X(0), by + 4], C.muted, 1.2); line(ctx, [fx, by - 4], [fx, by + 4], C.muted, 1.2);
-  L.put('f = ' + fmt(f) + ' cm', [[(V.X(0) + fx) / 2, by - 11], [(V.X(0) + fx) / 2, by + 11]], C.text);
+  L.put('f = ' + fmt(f) + ' cm', [[(V.X(0) + fx) / 2, by - 11], [(V.X(0) + fx) / 2, by + 11], [(V.X(0) + fx) / 2, by - 24], [(V.X(0) + fx) / 2, by + 24]], C.text);
   const cross = M.beamCross(f, ys.filter(y => y !== 0));
   $('r0').textContent = s0.mode === 'beam' ? t('s0beam', { x: fmt(cross[0], 2), f: fmt(f) }) : t('s0point', { f: fmt(f) });
 }
@@ -250,7 +250,7 @@ function draw1() {
     const p = gone ? null : M.meet(R3[act[a]], R3[act[b]]); if (p) meets.push(t(im.type === 'virtual' ? 's1meetV' : 's1meet', { a: names[act[a]], b: names[act[b]], x: fmt(p.x, 2), y: fmt(p.y, 2) }));
   }
   const ms = act.length === 0 ? t('s1none') : act.length === 1 ? t('s1one') : meets.join(lang() === 'zh' ? '；' : '; ');
-  $('r1').textContent = gone ? t('s1inf') : t('s1readout', { v: fmt(im.v, 2), hi: fmt(im.M * h, 2), meets: ms });
+  $('r1').textContent = gone ? t('s1inf') : t(im.type === 'real' ? 's1readout' : 's1virtual', { v: fmt(im.v, 2), hi: fmt(im.M * h, 2), meets: ms });
 }
 
 /* ---------- step 2: near and far ---------- */
@@ -294,7 +294,7 @@ function draw2() {
   const P = { l: 40, r: W - 12, t: tb2 + 10, b: H - 24 }, fx = x => P.l + x / 40 * (P.r - P.l), fy = y => P.t + (60 - y) / 120 * (P.b - P.t);
   [['beyond2f', 2 * f, 40], ['between', f, 2 * f], ['inside', 0, f]].forEach(([k, a, b]) => { ctx.save(); ctx.fillStyle = ZCOL[k]; ctx.globalAlpha = 0.12; ctx.fillRect(fx(a), P.t, fx(b) - fx(a), P.b - P.t); ctx.restore(); });
   ctx.save(); ctx.font = '11px system-ui,sans-serif'; ctx.fillStyle = C.muted; ctx.lineWidth = 1;
-  for (const v of [-60, -30, 0, 30, 60]) { ctx.strokeStyle = v === 0 ? C.axis : C.grid; ctx.beginPath(); ctx.moveTo(P.l, fy(v)); ctx.lineTo(P.r, fy(v)); ctx.stroke(); ctx.textAlign = 'right'; ctx.textBaseline = 'middle'; ctx.fillText(String(v), P.l - 5, fy(v)); L.block(P.l - 30, fy(v) - 7, P.l - 3, fy(v) + 7); }
+  for (const v of [-60, -30, 0, 30, 60]) { ctx.strokeStyle = v === 0 ? C.axis : C.grid; ctx.beginPath(); ctx.moveTo(P.l, fy(v)); ctx.lineTo(P.r, fy(v)); ctx.stroke(); ctx.textAlign = 'right'; ctx.textBaseline = 'middle'; ctx.fillText(fmt(v, 0), P.l - 5, fy(v)); L.block(P.l - 30, fy(v) - 7, P.l - 3, fy(v) + 7); }
   for (const x of [0, 10, 20, 30, 40]) { ctx.textAlign = 'center'; ctx.textBaseline = 'top'; ctx.fillText(String(x), fx(x), P.b + 5); L.block(fx(x) - 10, P.b + 3, fx(x) + 10, P.b + 18); }
   ctx.restore();
   line(ctx, [fx(f), P.t], [fx(f), P.b], C.pink, 1.1, [4, 4]);
@@ -307,7 +307,7 @@ function draw2() {
   const prog = s2.sweeping !== null ? t('s2progress', { c: s2.sweeping, N: SWEEP2.length }) : '';
   if (im.type === 'infinity') { $('r2').textContent = t('s2inf', { prog, u: fmt(u) }); return; }
   const d = M.describe(im.M);
-  $('r2').textContent = t('s2readout', { prog, u: fmt(u), zone: t('zone_' + z), v: fmt(im.v, 2), m: fmt(im.M, 2), kind: t(im.type === 'real' ? 'kReal' : 'kVirtual'), orient: t(d.upright ? 'up' : 'down'), size: t(d.size), a: fmt(Math.abs(im.M), 2) });
+  $('r2').textContent = t('s2readout', { prog, u: fmt(u), zone: t('zone_' + z), v: fmt(im.v, 2), m: fmt(im.M, 2), kind: t(im.type === 'real' ? 'kReal' : 'kVirtual'), orient: t(d.upright ? 'up' : 'down'), size: t(d.size), a: fmt(Math.abs(im.M), 2), cmp: Math.abs(Math.abs(im.M) - 1) < 0.005 ? t('s2as') : t('s2times', { a: fmt(Math.abs(im.M), 2) }) });
 }
 const SWEEP2 = []; for (let x = 400; x >= 20; x -= 5) SWEEP2.push(x / 10);
 

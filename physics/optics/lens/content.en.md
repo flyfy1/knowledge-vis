@@ -160,6 +160,7 @@ ray3: "③ Through the left focus"
 What to try: turn on only ① and ② and see them cross at one point on the right; then turn on ③ — it passes through the very same point. Now drag the object distance or the candle height: the three rays move together, always crossing at one point, matching the (v, image height) the formula gives in the readout. Last, bring the candle closer than 10 cm: on the right the rays spread out, and the dashed lines cross on the left. {#s1hint .hint i18n=text}
 
 ::: strings
+s1virtual: "Formula: v = u·f ÷ (u − f) = {v} cm (negative: on the candle’s side), image height = {hi} cm (positive: upright). Where the drawn rays cross: {meets}."
 s1readout: "Formula: v = u·f ÷ (u − f) = {v} cm, image height = {hi} cm (negative means below the axis, upside down). Where the drawn rays cross: {meets}."
 s1meet: "{a} and {b} at ({x}, {y})"
 s1meetV: "{a} and {b}, extended backwards, at ({x}, {y})"
@@ -201,7 +202,9 @@ What to try: press “Move from 40 cm to 2 cm” and watch only the image. It st
 
 ::: strings
 s2progress: "Visited {c}/{N} positions. "
-s2readout: "{prog}u = {u} cm, {zone}: v = {v} cm, M = {m} — a {kind} image, {orient}, {size} ({a} times the candle’s height)."
+s2readout: "{prog}u = {u} cm, {zone}: v = {v} cm, M = {m} — a {kind} image, {orient}, {size} ({cmp})."
+s2as: "as tall as the candle"
+s2times: "{a} times the candle’s height"
 s2inf: "{prog}u = {u} cm, exactly the focal length. The rays leave the lens parallel and never meet, nor do their backward extensions: the image is at infinity and no screen can catch it. An eye looking into the lens from the right still sees an enlarged view, because a relaxed eye focuses parallel light on the retina."
 :::
 
