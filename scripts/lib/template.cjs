@@ -85,6 +85,15 @@ function createSite(root = REPO_ROOT) {
     pageHref: p => ED.defaultPath(w, p),
     cats: w.KNOWLEDGE_CATEGORIES || [], subs: w.KNOWLEDGE_SUBTOPICS || {},
     dirOf: p => path.join(root, p.path),
+    /* What a link's label may say about a section of another page: the number that page prints beside it (null
+     * when it prints none), that section's own menu entry, and its heading. Labels ask for it through the site
+     * object and never read another page's files themselves, so the pure renderer can answer the same question
+     * from data collected beforehand (scripts/lib/render.cjs, specs/page-renderer.md). undefined means the page
+     * has no such section, which is not the same as num === null. */
+    sectionInfo: (p, anchor, lang) => {
+      const info = sections.sectionsOf(path.join(root, p.path), lang).get(anchor);
+      return info ? { num: info.num, nav: info.nav, heading: info.h2 } : undefined;
+    },
     isMigrated: p => isTemplateDir(path.join(root, p.path)),
     // "framed" pages (§3d) keep their own HTML, without chrome or pre-fill: ids and links are read as on a hand-written page
     isFramed: p => { try { return JSON.parse(fs.readFileSync(path.join(root, p.path, 'page.json'), 'utf8')).layout === 'framed'; } catch (e) { return false; } },
@@ -388,38 +397,37 @@ function shortName(s, t) {
   }
   return out;
 }
-// The printed number of a section, or null when the page prints none beside it.
-function shownNumber(dir, anchor, numbers, lang) {
+/* The printed number of a section, or null when the page prints none beside it. `info` is what
+ * site.sectionInfo answered for this section, or null when the caller has no page to ask about. */
+function shownNumber(info, anchor, numbers) {
   const n = anchor.replace(/^step/, '');
   if (numbers && numbers[n] != null) return numbers[n];
-  if (!dir) return Number(n);                                 // no sources to read: keep the anchor's own number
-  const info = sections.sectionsOf(dir, lang).get(anchor);
-  if (!info) return Number(n);
+  if (!info) return Number(n);                                // nothing to ask: keep the anchor's own number
   return info.num;
 }
-function sectionName(dir, anchor, lang, t) {
-  const info = dir ? sections.sectionsOf(dir, lang).get(anchor) : null;
+function sectionName(info, t) {
   return info && info.nav ? shortName(info.nav, t) : '';
 }
 /* The source side of a backlink row: an essay chapter (chN, 该文第 N 章) or a lesson section (stepN: its printed
- * number, 该课第 N 步, or else its menu entry, 该课「两波相加」). `dir` is the directory of the page the link points
- * INTO, `numbers` its stepNumbers map. Returns '' when the section can be named neither way: the row then carries
- * the page title alone. */
-const srcLabel = (t, from, numbers, dir, lang) => {
+ * number, 该课第 N 步, or else its menu entry, 该课「两波相加」). `at` is what site.sectionInfo answered about that
+ * section of the page the link points INTO, or null when there is no page to ask about; `numbers` is that page's
+ * stepNumbers map. Returns '' when the section can be named neither way: the row then carries the page title
+ * alone. Nothing here reads a file, so the pure renderer can call it with collected data. */
+const srcLabel = (t, from, numbers, at) => {
   if (/^step\d+$/.test(from)) {
-    const n = shownNumber(dir, from, numbers, lang);
+    const n = shownNumber(at, from, numbers);
     if (n !== null) return t.srcStep(n);
-    const s = sectionName(dir, from, lang, t);
+    const s = sectionName(at, t);
     return s ? t.srcNamed(s) : '';
   }
   return /^ch?\d+$/.test(from) ? t.src(from.replace(/^ch?/, '')) : '#' + from;
 };
 /* The same for a section of the page being built ("本页第 2 步" / "本页「两波相加」"). */
-const hereLabel = (t, to, numbers, dir, lang, l) => {
+const hereLabel = (t, to, numbers, at, l) => {
   if (/^step\d+$/.test(to)) {
-    const n = shownNumber(dir, to, numbers, lang);
+    const n = shownNumber(at, to, numbers);
     if (n !== null) return `${t.here}${l === 'zh' ? '' : ' '}${t.step(n)}`;
-    const s = sectionName(dir, to, lang, t);
+    const s = sectionName(at, t);
     if (s) return t.hereNamed(s);
   }
   return `${t.here}${l === 'zh' ? '' : ' '}#${to}`;
@@ -943,7 +951,7 @@ function buildEssay(dir, opts = {}) {
       BL.forEach((r, i) => {
         const href = relHref(page.path, r.p.path), groups = new Map();
         for (const x of r.links) { const g = groups.get(x.from || '') || []; if (x.to && !g.includes(x.to)) g.push(x.to); groups.set(x.from || '', g); }
-        const srcDir = site.dirOf(r.p), lab = from => srcLabel(t, from, r.p.stepNumbers, srcDir, l);
+        const lab = from => srcLabel(t, from, r.p.stepNumbers, (/^step\d+$/.test(from) ? site.sectionInfo(r.p, from, l) : null) || null);
         const parts = [...groups].map(([from, tos]) => (from && lab(from) ? `<a href="${href}#${from}">${lab(from)}</a>` : '') +
           (tos.length ? (from && lab(from) ? ' → ' : '→ ') + tos.map(to => `<a href="#${to}">${t.here}${l === 'zh' ? '' : ' '}${chapNo(to) ? t.ch(chapNo(to)) : '#' + to}</a>`).join(l === 'zh' ? '、' : ', ') : ''));
         add('site.bl.' + (i + 1), `<a href="${href}">${titleOf(r.p, l)}</a>` + (parts.some(Boolean) ? (l === 'zh' ? '：' : ': ') + parts.filter(Boolean).join(l === 'zh' ? '；' : '; ') : ''));

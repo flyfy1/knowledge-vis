@@ -313,9 +313,9 @@ function buildLesson(dir, opts = {}) {
         // This page's own sections: the number the page prints beside them, which page.json may remap
         // (stepNumbers), or else the section's own menu entry (本页「两波相加」; scripts/lib/sections.cjs).
         const here = to => (stepIds.has(to) && /^step\d+$/.test(to)
-          ? t.hereLabel(tx, to, page.stepNumbers, dir, l, l)
+          ? t.hereLabel(tx, to, page.stepNumbers, site.sectionInfo(page, to, l) || null, l)
           : `${tx.here}${l === 'zh' ? '' : ' '}#${to}`);
-        const srcDir = site.dirOf(r.p), lab = from => t.srcLabel(tx, from, r.p.stepNumbers, srcDir, l);
+        const lab = from => t.srcLabel(tx, from, r.p.stepNumbers, (/^step\d+$/.test(from) ? site.sectionInfo(r.p, from, l) : null) || null);
         const parts = [...groups].map(([from, tos]) => (from && lab(from) ? `<a href="${href}#${from}">${lab(from)}</a>` : '') +
           (tos.length ? (from && lab(from) ? ' → ' : '→ ') + tos.map(to => `<a href="#${to}">${here(to)}</a>`).join(l === 'zh' ? '、' : ', ') : ''));
         add('site.bl.' + (i + 1), `<a href="${href}">${t.titleOf(r.p, l)}</a>` + (parts.some(Boolean) ? (l === 'zh' ? '：' : ': ') + parts.filter(Boolean).join(l === 'zh' ? '；' : '; ') : ''));
