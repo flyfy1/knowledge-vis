@@ -127,12 +127,13 @@ function draw1() {
   c.forEach((v, j) => {
     ctx.fillStyle = j === k ? C.orange : C.cyan; ctx.globalAlpha = j === k ? 1 : 0.8;
     const Y0 = A.y(0), Y1 = A.y(v);
-    ctx.fillRect(A.x(j) - bw / 2, Math.min(Y0, Y1), bw, Math.max(2, Math.abs(Y1 - Y0)));
+    const h = Math.max(2, Math.abs(Y1 - Y0)); // thin bars still stand on the side of their sign
+    ctx.fillRect(A.x(j) - bw / 2, v < 0 ? Y0 : Y0 - h, bw, h);
   });
   ctx.globalAlpha = 1;
   $('strip1').innerHTML = c.map((_, j) => `<span class="${j === k ? 'hit' : ''}">${t(j === k ? 'stripHit' : 'stripZero', { j, jb: subN(j) })}</span>`).join('');
   const d = M.deriv0(s1.fn, k), kf = M.fact(k);
-  $('r1').textContent = t('s1readout', { fn: t('fn_' + s1.fn), k, ks: supN(k), kb: subN(k), d: String(d).replace('-', '−'), kf: String(kf), c: fmt(c[k], 4) });
+  $('r1').textContent = t('s1readout', { fn: t('fn_' + s1.fn), k, ks: supN(k), kb: subN(k), d: String(d).replace('-', '−'), kf: String(kf), eq: Math.abs(c[k] - Number(c[k].toFixed(4))) < 1e-12 ? '=' : '≈', c: c[k] && Math.abs(c[k]) < 1e-3 ? sci(c[k], 2).replace(/^-/, '−') : fmt(c[k], 4) });
 }
 
 /* ---------- step 2: term by term for sin x ---------- */
@@ -148,7 +149,7 @@ function draw2(prog = '') {
   curve(ctx, A, Math.sin, -8, 8, C.text, 2.2);
   curve(ctx, A, x => M.poly(cs, x), -8, 8, C.cyan, 2.4);
   const same = n > 0 && n % 2 === 0 ? t('s2same', { nb: subN(n), mb: subN(n - 1) }) : '';
-  $('r2').textContent = t('s2readout', { prog, n, r: fmt(r, 2), same, v: fmt(M.poly(cs, 1.5), 5), sv: fmt(Math.sin(1.5), 5), e: sci(Math.abs(Math.sin(1.5) - M.poly(cs, 1.5)), 2) });
+  $('r2').textContent = t('s2readout', { prog, n, r: fmt(r, 2), same, v: fmt(M.poly(cs, 1.5), 5), sv: fmt(Math.sin(1.5), 5), e: sci(Math.abs(Math.sin(1.5) - M.poly(cs, 1.5)), 3) });
 }
 
 /* ---------- step 3: Lagrange bound vs actual error ---------- */
@@ -161,7 +162,7 @@ function draw3() {
   const L = v => Math.max(Y3.min, Math.min(Y3.max + 2, Math.log10(Math.max(v, 1e-30))));
   ctx.save(); ctx.strokeStyle = C.ghost; ctx.setLineDash([5, 4]); ctx.lineWidth = 1.3; ctx.beginPath(); ctx.moveTo(A.P.l, A.y(-6)); ctx.lineTo(A.P.r, A.y(-6)); ctx.stroke(); ctx.restore();
   clip(ctx, A); ctx.strokeStyle = C.orange; ctx.lineWidth = 2.2; ctx.beginPath();
-  for (let n = 0; n <= N3; n++) { const X = A.x(n), Y = A.y(L(M.sinBound(n, x))); if (!n) ctx.moveTo(X, Y); else ctx.lineTo(X, Y); }
+  for (let n = 0; n <= N3; n++) { const X = A.x(n), Y = A.y(Math.log10(Math.max(M.sinBound(n, x), 1e-90))); if (!n) ctx.moveTo(X, Y); else ctx.lineTo(X, Y); }
   ctx.stroke(); ctx.restore();
   ctx.save(); ctx.fillStyle = C.text;
   for (let n = 0; n <= N3; n++) { ctx.beginPath(); ctx.arc(A.x(n), A.y(L(Math.max(M.sinError(n, x), Math.pow(10, Y3.min)))), 3.8, 0, 7); ctx.fill(); }
@@ -223,8 +224,8 @@ function draw4() {
   ctx.save(); ctx.strokeStyle = C.axis; ctx.lineWidth = 1; ctx.strokeRect(X(span.re[0]), Y(span.im[1]), (span.re[1] - span.re[0]) * s, (span.im[1] - span.im[0]) * s);
   ctx.beginPath(); ctx.moveTo(X(span.re[0]), Y(0)); ctx.lineTo(X(span.re[1]), Y(0)); ctx.moveTo(X(0), Y(span.im[0])); ctx.lineTo(X(0), Y(span.im[1])); ctx.stroke();
   ctx.font = '11px system-ui,sans-serif'; ctx.fillStyle = C.muted; ctx.textAlign = 'center';
-  [-4, -2, 2, 4].forEach(v => ctx.fillText(String(v), X(v), Y(span.im[0]) + 14));
-  ctx.textAlign = 'right'; [-2, 2].forEach(v => ctx.fillText(v + 'i', X(span.re[0]) - 4, Y(v) + 4));
+  [-4, -2, 2, 4].forEach(v => ctx.fillText(fmt(v), X(v), Y(span.im[0]) + 14));
+  ctx.textAlign = 'right'; [-2, 2].forEach(v => ctx.fillText(fmt(v) + 'i', X(span.re[0]) - 4, Y(v) + 4));
   ctx.beginPath(); ctx.rect(X(span.re[0]), Y(span.im[1]), (span.re[1] - span.re[0]) * s, (span.im[1] - span.im[0]) * s); ctx.clip();
   ctx.fillStyle = 'rgba(126,226,168,0.18)'; ctx.strokeStyle = C.green; ctx.lineWidth = 1.6;
   ctx.beginPath(); ctx.arc(X(a), Y(0), R * s, 0, 7); ctx.fill(); ctx.stroke();

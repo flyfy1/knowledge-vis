@@ -51,7 +51,7 @@ play2: "Add terms from n = 0 to 15"
 clear2: "Clear grey traces"
 :::
 
-What to try: press play, or drag n up from 1. Each new odd degree pushes the band out by roughly 0.65–0.75 on each side (±0.39 at n = 1, ±5.50 at n = 15); even degrees change nothing. Outside the band Pₙ shoots off the plot: the top power always overwhelms the bounded sin x eventually. So any fixed n is good only on a finite stretch, but the stretch grows with n, and for sin x it has no upper limit. {#s2hint .hint i18n=text}
+What to try: press “Add terms from n = 0 to 15”, or drag n up from 1. Each new odd degree pushes the band out by roughly 0.65–0.75 on each side (±0.39 at n = 1, ±5.50 at n = 15); even degrees change nothing. Outside the band Pₙ shoots off the plot: the top power always overwhelms the bounded sin x eventually. So any fixed n is good only on a finite stretch, but the stretch grows with n, and for sin x it has no upper limit. {#s2hint .hint i18n=text}
 
 ::: strings
 s2readout: "{prog}n = {n}: for |x| ≤ {r}, Pₙ stays within 0.01 of sin x everywhere. At x = 1.5: Pₙ = {v}, sin 1.5 = {sv}, error {e}. {same}"
@@ -105,7 +105,7 @@ kSlider: "number of derivatives k"
 What to try: pick eˣ and drag k. Every derivative is 1, so the coefficients are 1/k! and the bars collapse fast. Switch to sin x: the derivatives cycle 0, 1, 0, −1, so every even bar is zero and the odd ones alternate in sign. ln(1+x) has coefficients ±1/k, shrinking far more slowly, and 1/(1−x) has every coefficient equal to 1, not shrinking at all. Coefficients that collapse like 1/k! give a series that works for every x; the last two shrink too slowly, and both series have <a href="#step2">radius of convergence</a> 1. {#s1hint .hint}
 
 ::: strings
-s1readout: "{fn}: f⁽{ks}⁾(0) = {d} and {k}! = {kf}, so c{kb} = {d} ÷ {kf} = {c}."
+s1readout: "{fn}: f⁽{ks}⁾(0) = {d} and {k}! = {kf}, so c{kb} = {d} ÷ {kf} {eq} {c}."
 :::
 
 ## Why does matching one more derivative improve the fit? {#step7 h2=h7t pre=1}
@@ -210,6 +210,7 @@ lgLor: "1/(1+x²)"
 lgPn4: "degree-n Taylor polynomial about a"
 lgDisk: "convergence region |x − a| < R"
 lgPole: "singularities ±i"
+lgSmp: "sample points inside and outside, used in the readout"
 aSlider: "centre a"
 nSlider4: "degree n"
 :::
