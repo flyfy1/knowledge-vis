@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3791 linked page pairs · 2389 covered by an atlas edge · 14 with no concept on one side · **1388 to do**.
+3803 linked page pairs · 2395 covered by an atlas edge · 14 with no concept on one side · **1394 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -3304,6 +3304,10 @@ anchor; a link to the page top has no anchor).
 
 - `what-magnitude-means#ch8` → `risk-pooling#step1`: earthquake-prediction → risk-pooling
 
+## 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes → 爆米花为什么会爆开：一粒玉米里的高压锅 / Why Does Popcorn Pop? A Pressure Cooker in Every Kernel
+
+- `why-volcanoes-erupt#ch2` → `why-popcorn-pops#ch4`: volatile-exsolution → starch-foam-expansion
+
 ## 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes → 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age
 
 - `why-volcanoes-erupt#ch3` → `how-rocks-form#ch3`: ? → cooling-rate-crystal-size
@@ -3827,6 +3831,10 @@ anchor; a link to the page top has no anchor).
 - `why-cooking-times-vary#ch4` → `activation-energy#step2`: collagen-gelatin-time → activation-energy
 - `why-cooking-times-vary#ch9` → `activation-energy#step2`: time-temperature-pasteurisation → activation-energy
 
+## 一块肉要煮多久 / How Long Food Takes to Cook → 爆米花为什么会爆开：一粒玉米里的高压锅 / Why Does Popcorn Pop? A Pressure Cooker in Every Kernel
+
+- `why-cooking-times-vary#ch7` → `why-popcorn-pops#ch2`: ? → popcorn-hull-pressure-vessel
+
 ## 一块肉要煮多久 / How Long Food Takes to Cook → 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space
 
 - `why-cooking-times-vary#ch8` → `what-travels-through-empty-space#ch7`: ? → em-spectrum-photon-energy
@@ -3850,6 +3858,23 @@ anchor; a link to the page top has no anchor).
 ## 油和水为什么不相溶 / Why Don't Oil and Water Mix? → 一块肉要煮多久 / How Long Food Takes to Cook
 
 - `why-oil-and-water-dont-mix#ch4` → `why-cooking-times-vary#ch3`: emulsifier-film → protein-set-temperatures
+
+## 爆米花为什么会爆开：一粒玉米里的高压锅 / Why Does Popcorn Pop? A Pressure Cooker in Every Kernel → 一块肉要煮多久 / How Long Food Takes to Cook
+
+- `why-popcorn-pops#ch2` → `why-cooking-times-vary#ch7`: popcorn-hull-pressure-vessel → ?
+- `why-popcorn-pops#ch11` → `why-cooking-times-vary#ch8`
+
+## 爆米花为什么会爆开：一粒玉米里的高压锅 / Why Does Popcorn Pop? A Pressure Cooker in Every Kernel → 压强 / Pressure
+
+- `why-popcorn-pops#ch2` → `pressure#step0`: popcorn-hull-pressure-vessel → pressure
+
+## 爆米花为什么会爆开：一粒玉米里的高压锅 / Why Does Popcorn Pop? A Pressure Cooker in Every Kernel → 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes
+
+- `why-popcorn-pops#ch4` → `why-volcanoes-erupt#ch2`: starch-foam-expansion → volatile-exsolution
+
+## 爆米花为什么会爆开：一粒玉米里的高压锅 / Why Does Popcorn Pop? A Pressure Cooker in Every Kernel → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
+
+- `why-popcorn-pops#ch5` → `sound-waves#step4`
 
 ## 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour → 为什么煎过烤过的更香 / Why Browned Food Tastes Better
 

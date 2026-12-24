@@ -320,10 +320,11 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Food & Flavor",
   "site.crumb.sub": "The Physics of Cooking",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../earth/geo/why-volcanoes-erupt/\">Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes</a>: <a href=\"../../../earth/geo/why-volcanoes-erupt/#ch2\">its chapter 2</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.2": "<a href=\"../how-bread-rises/\">How Dough Becomes Bread</a>: <a href=\"../how-bread-rises/#ch7\">its chapter 7</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.3": "<a href=\"../why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../why-cooking-times-vary/#ch7\">its chapter 7</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../why-cooking-times-vary/\">How Long Food Takes to Cook</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/pressure/\">Pressure</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/materials-science/\">Materials Science · When Stress Becomes Fracture</a>",
-  "site.rel.4": "<a href=\"../how-bread-rises/\">How Dough Becomes Bread</a>",
-  "site.rel.5": "<a href=\"../../../earth/geo/why-volcanoes-erupt/\">Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/pressure/\">Pressure</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/materials-science/\">Materials Science · When Stress Becomes Fracture</a>"
 };

@@ -21,6 +21,7 @@ Chemical equilibrium · dynamic balance and Le Chatelier
 Gluten: the net that holds the gas
 Maillard vs caramelisation: two browning routes
 Polymerisation: small molecules joined into chains of uneven length
+How popcorn works: the hull as a pressure vessel
 Protein has to be cut into amino acids before you taste it
 Soy sauce in three stages: koji, moromi, heating
 Weak-acid equilibrium · Ka
@@ -31,6 +32,7 @@ Endopeptidases and exopeptidases working together
 Glass transition and crystals in plastics
 The cost of oil in water: entropy when small, energy when large
 Koji: growing a batch of enzymes
+What temperature does popcorn pop at
 Eggs and meat: the temperatures at which proteins set
 The tingle of Sichuan pepper
 The 100 °C water wall: dry first, brown second
@@ -42,6 +44,7 @@ Fat bloom: cocoa butter that set again at the surface
 The recycling numbers on plastic
 The Scoville scale
 Why soy sauce uses wheat
+Starch foam: from hard kernel to white flake
 Umami and umami synergy
 How yeast makes dough rise
 The aroma window: why too much heat burns aroma
@@ -54,12 +57,14 @@ Salt, water activity and what can grow
 The six types of tea, by deciding step
 Sourdough: the balance of yeast and lactic bacteria
 Sugar bloom and the dew point: why to warm chocolate before unwrapping
+Why some kernels never pop
 Building tolerance to spicy food
 Why water makes chocolate seize
 Why mayonnaise splits, and how to fix it
 Microplastics: how they are measured and whether they do harm
 Odour activity value: what you smell is not what is most abundant
 Oven spring
+Popcorn moisture: too dry, too wet
 Searing does not seal in juices; reverse searing
 Why soy sauce is brown
 Why tea is astringent
@@ -69,6 +74,7 @@ Caffeine: how much is in a cup and how long it stays
 Century egg: alkali soaking into an egg
 Chocolate without tempering: the frontier
 The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers
+Open questions about popcorn
 Recycling losses and downcycling
 Soap and micelles
 Where soy sauce aroma comes from

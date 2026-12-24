@@ -474,6 +474,7 @@ window.KNOWLEDGE_ESSAYS = [
   "is-time-travel-possible",
   "what-is-the-trolley-problem",
   "how-paint-colours-mix",
+  "why-popcorn-pops",
   "scarcity-moves"
 ];
 
@@ -3145,6 +3146,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "油和水并不互相排斥，只是水分子彼此拉得更紧。从这一点出发，讲清沙拉汁为什么分层、蛋黄酱怎么做和怎么救、肥皂怎么去油，以及溢油分散剂的得失，附可动手的模型。", en: "Oil and water don't repel each other; water holds on to water more tightly. What that explains about mayonnaise, soap, butter and oil spills, with labs." },
     tags: [{ zh: "食品科学", en: "Food Science" }, { zh: "乳化", en: "Emulsions" }, { zh: "分子间作用", en: "Molecular Forces" }, { zh: "长文", en: "Long-form Essay" }],
     category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/why-oil-and-water-dont-mix/", created: "2026-12-24"
+  },
+  {
+    slug: "why-popcorn-pops",
+    title: { zh: "爆米花为什么会爆开：一粒玉米里的高压锅", en: "Why Does Popcorn Pop? A Pressure Cooker in Every Kernel" },
+    desc: { zh: "爆米花的原理不是热胀冷缩，而是关在硬壳里的水变成蒸汽，约 180 °C 时把壳撑破，软掉的淀粉胀成泡沫。讲清为什么有的爆不开、太干太湿为什么不行，附可动手的模型。", en: "Popcorn pops when water sealed inside the hull turns to steam and bursts it at about 180 °C. Why some kernels never pop, and what sets the shape, with labs." },
+    tags: [{ zh: "食品科学", en: "Food Science" }, { zh: "蒸汽与压力", en: "Steam and Pressure" }, { zh: "淀粉", en: "Starch" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/why-popcorn-pops/", created: "2026-12-24"
   },
   {
     slug: "how-coffee-and-tea-extract",

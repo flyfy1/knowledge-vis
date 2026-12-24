@@ -2144,6 +2144,15 @@ chapters.push(
   ['颜料三原色', 'are red yellow and blue the primary colors', PAINT + '#ch8'],
   ['遮盖力', 'glazing in painting', PAINT + '#ch9'],
 );
+// why-popcorn-pops (2026-12-24, food/cooking).
+const POPCORN = 'food/cooking/why-popcorn-pops/';
+chapters.push(
+  ['爆米花多少度爆开', 'what temperature does popcorn pop', POPCORN + '#ch3'],
+  ['淀粉膨化', 'puffed starch', POPCORN + '#ch4'],
+  ['玉米粒爆不开', 'why do some popcorn kernels not pop', POPCORN + '#ch6'],
+  ['爆米花玉米含水量', 'popcorn moisture content', POPCORN + '#ch7'],
+  ['最早的爆米花', 'popcorn in space', POPCORN + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2525,6 +2534,11 @@ for (const q of ['电车难题', 'trolley problem', '电车难题是什么', 'wh
 for (const q of ['颜料混合的原理', 'how paint colours mix']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === PAINT, `"${q}" opens the page ${PAINT} itself (got ${hit && hit.href})`);
+}
+// why-popcorn-pops: the question of the whole page opens the page itself.
+for (const q of ['爆米花为什么会爆', 'why does popcorn pop', 'how does popcorn work']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === POPCORN, `"${q}" opens the page ${POPCORN} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

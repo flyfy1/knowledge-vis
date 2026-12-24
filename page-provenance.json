@@ -6443,6 +6443,21 @@
       "path": "arts/colour/how-paint-colours-mix/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-popcorn-pops": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-popcorn-pops-20261224",
+      "kind": "original",
+      "sourceRevision": "713fc0c550b0c5edd6d04419f0c94fa70e311763",
+      "previousSourceRevision": "713fc0c550b0c5edd6d04419f0c94fa70e311763",
+      "scope": {
+        "zh": "整篇长文从零编写：爆米花的原理是热胀冷缩吗？；水被关在壳里，会怎样？；为什么差不多都在 180 °C 爆？；从硬粒到白花，那一瞬间发生了什么？；“砰”的一声从哪里来，为什么会跳？；为什么有的玉米怎么也爆不开？；太干、太湿，为什么都不行？；蝴蝶形和蘑菇形是怎么来的？；普通玉米为什么爆不成？爆米花机又怎么做到的？；还有什么没弄清？（2026 年 12 月）；想少剩几粒，先看哪三样？",
+        "en": "Whole essay written from scratch: Does popcorn pop because heat makes it expand?; What happens to water sealed inside the hull?; Why do nearly all kernels pop at about 180 °C?; What happens in the instant a kernel turns inside out?; Where does the “pop” sound come from, and why does popcorn jump?; Why do some popcorn kernels not pop?; Why is popcorn that is too dry or too wet no good?; Why does popcorn come in different shapes?; Why won't ordinary corn pop, and how does a popcorn cannon do it?; What is still not known about popcorn? (December 2026); How do you get fewer unpopped kernels?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "food/cooking/why-popcorn-pops/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

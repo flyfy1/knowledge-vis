@@ -78,6 +78,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch7.limit",
+   "to": "why-popcorn-pops",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch8.p2",
    "to": "what-travels-through-empty-space",
    "anchor": "ch7"
@@ -131,6 +136,19 @@
     {
      "from": "ch4",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-popcorn-pops",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch7"
+    },
+    {
+     "from": "ch11",
+     "to": "ch8"
     }
    ]
   },

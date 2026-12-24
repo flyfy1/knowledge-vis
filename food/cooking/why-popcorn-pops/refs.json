@@ -58,13 +58,38 @@
    "anchor": "ch8"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-volcanoes-erupt",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-bread-rises",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-cooking-times-vary",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch2"
+    }
+   ]
+  }
+ ],
  "related": [
-  "why-cooking-times-vary",
   "pressure",
-  "materials-science",
-  "how-bread-rises",
-  "why-volcanoes-erupt"
+  "materials-science"
  ],
  "bindings": [
   "ch1.wet",

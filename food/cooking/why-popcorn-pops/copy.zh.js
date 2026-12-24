@@ -320,10 +320,11 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "饮食与风味",
   "site.crumb.sub": "烹饪的物理",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../earth/geo/why-volcanoes-erupt/\">火山为什么会喷发，为什么有的流、有的炸</a>：<a href=\"../../../earth/geo/why-volcanoes-erupt/#ch2\">该文第 2 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.2": "<a href=\"../how-bread-rises/\">面团是怎么变成面包和馒头的</a>：<a href=\"../how-bread-rises/#ch7\">该文第 7 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.3": "<a href=\"../why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../why-cooking-times-vary/#ch7\">该文第 7 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../why-cooking-times-vary/\">一块肉要煮多久</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/pressure/\">压强</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>",
-  "site.rel.4": "<a href=\"../how-bread-rises/\">面团是怎么变成面包和馒头的</a>",
-  "site.rel.5": "<a href=\"../../../earth/geo/why-volcanoes-erupt/\">火山为什么会喷发，为什么有的流、有的炸</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/pressure/\">压强</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>"
 };
