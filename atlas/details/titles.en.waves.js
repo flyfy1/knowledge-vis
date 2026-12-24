@@ -35,6 +35,7 @@ Seismic Waves Probing the Earth’s Core
 Skylight is sunlight scattered by air
 Standing waves · nodes and antinodes
 Tessellation and the 360° condition
+The 12 principles of animation
 Viscosity and shear stress
 Work & energy changes
 Conservation of angular momentum
@@ -52,6 +53,7 @@ Plucked strings and the Karplus–Strong loop
 Rayleigh's 1/λ⁴ law
 Simple ratios share harmonics
 Syncopation and groove
+Timing and spacing in animation
 Vanishing points and the horizon: why parallel lines meet
 Additive and subtractive mixing: lights add up, inks multiply down
 The 180-degree rule
@@ -67,6 +69,7 @@ Polyrhythm
 Shutter speed and motion blur
 The skylight spectrum peaks in the ultraviolet
 Curved spacetime
+Squash and stretch
 Torque = moment of inertia × angular acceleration
 The 17 wallpaper groups
 Bell tests and their loopholes
@@ -77,6 +80,7 @@ Edit blindness and change blindness
 Einstein’s field equation
 How a flute makes sound
 ISO is gain, not sensitivity
+Follow through and overlapping action
 Handscrolls and parallel projection: no single viewpoint
 Reynolds number: laminar or turbulent
 The Miura fold: a sheet with one movement
@@ -91,6 +95,7 @@ Deutsch’s rule: time loops with parallel worlds
 What Bell’s theorem leaves open
 Gamma and perceived lightness: why mid-grey reflects only 18 percent
 Why a spinning top does not fall: precession
+Keyframes and in-betweening
 The two halves of light bending
 Montage and the Kuleshov effect
 Open and closed pipes
@@ -116,7 +121,9 @@ Pythagorean tuning and the comma
 Quasicrystals and girih patterns
 Size constancy, perspective illusions and anamorphosis
 Deepest blue overhead, white at the horizon
+Stop motion, hand-drawn, 3D and motion capture
 Turning with zero angular momentum: cats and reaction wheels
+Open questions about AI in animation
 The hat: an aperiodic monotile
 The attack and recognising instruments
 The entanglement frontier (2026)

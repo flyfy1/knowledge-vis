@@ -693,7 +693,7 @@ read.euler: Covered by Euler-angle interpolation
 say: The two orientations differ by {a} in all. At t = {t}, slerp has turned {s}, at a steady pace, and covers {a} in total. Interpolating the three Euler angles separately, the path turned <em>{e}</em> in all, going the long way round, with the speed rising and falling.
 :::
 
-The model leaves out: `Raycaster`'s `near`, `far` and `layers`, and picking of lines, points and sprites; double-sided and back-face materials (the page tests only front faces); and `AnimationMixer`'s blending, weights and time scale. {.take}
+The model leaves out: `Raycaster`'s `near`, `far` and `layers`, and picking of lines, points and sprites; double-sided and back-face materials (the page tests only front faces); and `AnimationMixer`'s blending, weights and time scale. For who draws the pictures between keyframes, see [[how-animation-works#ch7|How Does Animation Work?, chapter 7]]. {.take}
 
 ## Where the frontier is (November 2026) {#ch13}
 

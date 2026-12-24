@@ -40,6 +40,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-animation-works",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "how-instruments-make-sound",
    "links": [
     {

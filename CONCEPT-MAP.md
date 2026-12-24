@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2286 个概念 · 3915 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2293 个概念 · 3926 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2836,6 +2836,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 天空光是被空气拐弯的阳光 / Skylight is sunlight scattered by air | ../physics/optics/why-the-sky-is-blue/#ch1 | why-the-sky-is-blue |
 | 驻波 · 波节与波腹 / Standing waves · nodes and antinodes | ../physics/waves/standing-wave/#step1 | standing-wave#step1 |
 | 密铺与 360° 条件 / Tessellation and the 360° condition | ../arts/visual/which-shapes-tile-a-floor/#ch1 | which-shapes-tile-a-floor |
+| 动画十二法则 / The 12 principles of animation | ../arts/film/how-animation-works/#ch2 | how-animation-works |
 | 黏度与切应力 / Viscosity and shear stress | ../physics/mechanics/how-fluids-flow/#ch1 | how-fluids-flow |
 | 功与能量变化 / Work & energy changes | https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem | — |
 | 角动量守恒 / Conservation of angular momentum | ../physics/mechanics/why-things-keep-spinning/#ch3 | why-things-keep-spinning |
@@ -2853,6 +2854,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 瑞利散射的 1/λ⁴ 定律 / Rayleigh's 1/λ⁴ law | ../physics/optics/why-the-sky-is-blue/#ch2 | why-the-sky-is-blue |
 | 简单整数比与重合的泛音 / Simple ratios share harmonics | ../arts/music/why-notes-sound-good-together/#ch2 | why-notes-sound-good-together |
 | 切分音与想动的感觉 / Syncopation and groove | ../arts/music/why-rhythm-moves-us/#ch4 | why-rhythm-moves-us |
+| 动画的时间与间距 / Timing and spacing in animation | ../arts/film/how-animation-works/#ch3 | how-animation-works |
 | 消失点与地平线：平行线为什么会相交 / Vanishing points and the horizon: why parallel lines meet | ../arts/visual/how-perspective-works/#ch2 | how-perspective-works |
 | 加色混合与减色混合：灯越加越亮，墨越叠越暗 / Additive and subtractive mixing: lights add up, inks multiply down | ../arts/colour/what-colour-is/#ch3 | what-colour-is |
 | 180 度轴线 / The 180-degree rule | ../arts/film/how-film-editing-works/#ch4 | how-film-editing-works |
@@ -2868,6 +2870,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 快门速度与运动模糊 / Shutter speed and motion blur | ../arts/visual/how-a-camera-makes-a-picture/#ch4 | how-a-camera-makes-a-picture |
 | 天空光的光谱峰在紫外 / The skylight spectrum peaks in the ultraviolet | ../physics/optics/why-the-sky-is-blue/#ch3 | why-the-sky-is-blue |
 | 时空弯曲 / Curved spacetime | ../physics/modern/how-gravity-bends-time/#ch6 | how-gravity-bends-time |
+| 压扁与拉长 / Squash and stretch | ../arts/film/how-animation-works/#ch4 | how-animation-works |
 | 力矩改变转动：力矩 = 转动惯量 × 角加速度 / Torque = moment of inertia × angular acceleration | ../physics/mechanics/why-things-keep-spinning/#ch4 | why-things-keep-spinning |
 | 17 种墙纸花纹（平面对称群） / The 17 wallpaper groups | ../arts/visual/which-shapes-tile-a-floor/#ch5 | which-shapes-tile-a-floor |
 | 贝尔实验的漏洞 / Bell tests and their loopholes | ../physics/modern/what-entanglement-is/#ch7 | what-entanglement-is |
@@ -2878,6 +2881,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 爱因斯坦场方程 / Einstein’s field equation | ../physics/modern/how-gravity-bends-time/#ch7 | how-gravity-bends-time |
 | 笛子的发声原理 / How a flute makes sound | ../arts/music/how-instruments-make-sound/#ch5 | how-instruments-make-sound |
 | ISO 是放大，不是更敏感 / ISO is gain, not sensitivity | ../arts/visual/how-a-camera-makes-a-picture/#ch6 | how-a-camera-makes-a-picture |
+| 跟随与重叠动作 / Follow through and overlapping action | ../arts/film/how-animation-works/#ch6 | how-animation-works |
 | 长卷与平行画法：不用一个视点 / Handscrolls and parallel projection: no single viewpoint | ../arts/visual/how-perspective-works/#ch5 | how-perspective-works |
 | 雷诺数：层流还是湍流 / Reynolds number: laminar or turbulent | ../physics/mechanics/how-fluids-flow/#ch6 | how-fluids-flow |
 | 三浦折叠：一拉就开的地图 / The Miura fold: a sheet with one movement | ../arts/visual/how-paper-folds/#ch7 | how-paper-folds |
@@ -2892,6 +2896,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 贝尔定理之后还剩哪些解释 / What Bell’s theorem leaves open | ../physics/modern/what-entanglement-is/#ch9 | what-entanglement-is |
 | 伽马与感知亮度：为什么一半亮的灰只反射 18% / Gamma and perceived lightness: why mid-grey reflects only 18 percent | ../arts/colour/what-colour-is/#ch5 | what-colour-is |
 | 陀螺为什么不倒：进动 / Why a spinning top does not fall: precession | ../physics/mechanics/why-things-keep-spinning/#ch6 | why-things-keep-spinning |
+| 关键画与中间画 / Keyframes and in-betweening | ../arts/film/how-animation-works/#ch7 | how-animation-works |
 | 光线偏折的两半 / The two halves of light bending | ../physics/modern/how-gravity-bends-time/#ch8 | how-gravity-bends-time |
 | 蒙太奇与库里肖夫效应 / Montage and the Kuleshov effect | ../arts/film/how-film-editing-works/#ch8 | how-film-editing-works |
 | 开管与闭管 / Open and closed pipes | ../arts/music/how-instruments-make-sound/#ch6 | how-instruments-make-sound |
@@ -2917,7 +2922,9 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 准晶体与伊斯兰几何花纹 / Quasicrystals and girih patterns | ../arts/visual/which-shapes-tile-a-floor/#ch8 | which-shapes-tile-a-floor |
 | 大小恒常、透视错觉与歪像 / Size constancy, perspective illusions and anamorphosis | ../arts/visual/how-perspective-works/#ch9 | how-perspective-works |
 | 头顶最蓝、地平线发白 / Deepest blue overhead, white at the horizon | ../physics/optics/why-the-sky-is-blue/#ch6 | why-the-sky-is-blue |
+| 定格动画、手绘、三维和动作捕捉 / Stop motion, hand-drawn, 3D and motion capture | ../arts/film/how-animation-works/#ch9 | how-animation-works |
 | 没有力矩也能转身：猫和反作用轮 / Turning with zero angular momentum: cats and reaction wheels | ../physics/mechanics/why-things-keep-spinning/#ch8 | why-things-keep-spinning |
+| 机器画中间画的前沿 / Open questions about AI in animation | ../arts/film/how-animation-works/#ch10 | how-animation-works |
 | “帽子”：一块铺不出重复的砖 / The hat: an aperiodic monotile | ../arts/visual/which-shapes-tile-a-floor/#ch9 | which-shapes-tile-a-floor |
 | 起音与认出乐器 / The attack and recognising instruments | ../arts/music/how-instruments-make-sound/#ch9 | how-instruments-make-sound |
 | 纠缠的前沿（2026） / The entanglement frontier (2026) | ../physics/modern/what-entanglement-is/#ch11 | what-entanglement-is |
@@ -5053,7 +5060,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-460 个页面拥有 2283 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+461 个页面拥有 2290 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -7448,6 +7455,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 色温与色彩恒常：同一条裙子为什么有两种颜色 / Colour temperature and colour constancy: why one dress has two colours | `arts/colour/what-colour-is/#ch6` |
 | 颜料色与结构色：吸收，还是干涉 / Pigment and structural colour: absorption or interference | `arts/colour/what-colour-is/#ch7` |
 | 颜色的前沿：量子点、色觉基因治疗与新颜色 / The colour frontier: quantum dots, gene therapy for colour vision and a new colour | `arts/colour/what-colour-is/#ch8` |
+
+### 动画的原理：静止的画为什么会动得像活的 / How Does Animation Work? The 12 Principles, Tried Out
+
+`arts/film/how-animation-works/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 动画十二法则 / The 12 principles of animation | `arts/film/how-animation-works/#ch2` |
+| 动画的时间与间距 / Timing and spacing in animation | `arts/film/how-animation-works/#ch3` |
+| 压扁与拉长 / Squash and stretch | `arts/film/how-animation-works/#ch4` |
+| 跟随与重叠动作 / Follow through and overlapping action | `arts/film/how-animation-works/#ch6` |
+| 关键画与中间画 / Keyframes and in-betweening | `arts/film/how-animation-works/#ch7` |
+| 定格动画、手绘、三维和动作捕捉 / Stop motion, hand-drawn, 3D and motion capture | `arts/film/how-animation-works/#ch9` |
+| 机器画中间画的前沿 / Open questions about AI in animation | `arts/film/how-animation-works/#ch10` |
 
 ### 蒙太奇是什么：剪辑为什么看着不跳 / Types of Cuts and the Kuleshov Effect: How Film Editing Works
 

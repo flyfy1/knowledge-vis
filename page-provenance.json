@@ -6533,6 +6533,21 @@
       "path": "language/writing/why-english-spelling-is-strange/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-animation-works": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-animation-works-20261224",
+      "kind": "original",
+      "sourceRevision": "e12d022d8f2515b0777df70122e7cd955e0dc59d",
+      "previousSourceRevision": "e12d022d8f2515b0777df70122e7cd955e0dc59d",
+      "scope": {
+        "zh": "整篇长文从零编写：一个圆，怎么看得出轻重？；动画十二法则是哪十二条，谁提出的？；同样多的画，为什么动得不一样？；压扁和拉长，为什么总量不能变？；动之前为什么要先往回缩？；尾巴为什么总是慢半拍？；关键画和中间画，各由谁来画？；一秒要画几张，一部片子要画多少张？；定格、手绘、三维和动作捕捉，差在哪里？；机器能替人画中间画吗？（2026 年 12 月）；怎样自己做一段弹跳的小球？",
+        "en": "Whole essay written from scratch: How can a circle look heavy?; What are the 12 principles of animation, and who came up with them?; Why does the same number of drawings move so differently?; Why must squash and stretch keep the same volume?; Why does a character move back before it moves forward?; Why does a tail always lag behind?; What are keyframes and in-betweens, and who draws them?; How many drawings does a second of animation need?; What is stop motion, and how do hand-drawn, 3D and motion capture differ?; Can AI draw the in-betweens? (December 2026); How do you animate a bouncing ball yourself?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "arts/film/how-animation-works/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

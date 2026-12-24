@@ -82,7 +82,7 @@ Your screen limits this model. One that redraws 60 times a second cannot share 2
 
 The smear buttons imitate the time a camera's shutter stays open. How a shutter leaves a smear in one picture is the subject of [[how-a-camera-makes-a-picture#ch4|chapter 4 of "How Does a Camera Make a Picture?"]]. For the blur added by the screen itself, see [[how-pixels-reach-a-screen#ch9|chapter 9 of "How Pixels Reach a Screen"]]. When pictures come too slowly, wheels can seem to turn backwards; that is a [[sampling#step7|sampling]] problem.
 
-So you already fill in the middle every time one picture replaces another. A cut asks for the same thing on a bigger scale: what changes is not one small step but the whole picture. {.take}
+So you already fill in the middle every time one picture replaces another. A cut asks for the same thing on a bigger scale: what changes is not one small step but the whole picture. For how animators arrange the pictures in between, see [[how-animation-works#ch3|How Does Animation Work?, chapter 3]]. {.take}
 
 ## Why doesn't a film flicker? {#ch2}
 

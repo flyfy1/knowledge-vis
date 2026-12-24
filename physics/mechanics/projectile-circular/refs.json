@@ -20,6 +20,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-animation-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "why-bicycles-stay-upright",
    "links": [
     {

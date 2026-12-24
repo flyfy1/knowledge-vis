@@ -2204,6 +2204,17 @@ chapters.push(
   ['正字法深度', 'is English phonetic', SPELLING + '#ch8'],
   ['英语拼写改革', 'English spelling reform', SPELLING + '#ch9'],
 );
+// how-animation-works (2026-12-24, arts/film).
+const ANIMATION = 'arts/film/how-animation-works/';
+chapters.push(
+  ['动画十二法则', '12 principles of animation', ANIMATION + '#ch2'],
+  ['动画间距', 'animation timing', ANIMATION + '#ch3'],
+  ['压扁与拉长', 'squash and stretch', ANIMATION + '#ch4'],
+  ['重叠动作', 'follow through animation', ANIMATION + '#ch6'],
+  ['中间画', 'keyframe animation', ANIMATION + '#ch7'],
+  ['定格动画', 'what is stop motion', ANIMATION + '#ch9'],
+  ['AI 动画', 'AI animation', ANIMATION + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2615,6 +2626,11 @@ for (const q of ['机器翻译的原理', 'how does google translate work']) {
 for (const q of ['英语拼写为什么不规则', 'why is english spelling so weird']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === SPELLING, `"${q}" opens the page ${SPELLING} itself (got ${hit && hit.href})`);
+}
+// how-animation-works: the question of the whole page opens the page itself.
+for (const q of ['动画的原理', 'how does animation work']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === ANIMATION, `"${q}" opens the page ${ANIMATION} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

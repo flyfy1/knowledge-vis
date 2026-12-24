@@ -48,11 +48,38 @@
    "anchor": "ch1"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-film-editing-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-threejs-draws-a-scene",
+   "links": [
+    {
+     "from": "ch12",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-pixels-reach-a-screen",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
  "related": [
   "projectile-circular",
-  "resonance",
-  "how-threejs-draws-a-scene"
+  "resonance"
  ],
  "bindings": [
   "ch1.t",

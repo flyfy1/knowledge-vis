@@ -18,6 +18,11 @@
    "anchor": "step7"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-animation-works",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch4.p2",
    "to": "how-perspective-works",
    "anchor": "ch6"
@@ -44,6 +49,23 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-animation-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    },
+    {
+     "from": "ch5",
+     "to": "ch7"
+    },
+    {
+     "from": "ch8",
+     "to": "ch1"
+    }
+   ]
+  },
   {
    "from": "how-perspective-works",
    "links": [

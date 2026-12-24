@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3858 linked page pairs · 2434 covered by an atlas edge · 14 with no concept on one side · **1410 to do**.
+3868 linked page pairs · 2440 covered by an atlas edge · 14 with no concept on one side · **1414 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -1791,6 +1791,18 @@ anchor; a link to the page top has no anchor).
 
 - `what-colour-is#ch7` → `reflection-refraction#step2`: pigment-structural-colour → ?
 
+## 动画的原理：静止的画为什么会动得像活的 / How Does Animation Work? The 12 Principles, Tried Out → 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger
+
+- `how-animation-works#ch1` → `mechanical-energy#step2`
+
+## 动画的原理：静止的画为什么会动得像活的 / How Does Animation Work? The 12 Principles, Tried Out → 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way
+
+- `how-animation-works#ch6` → `resonance#step1`: overlapping-action → ?
+
+## 动画的原理：静止的画为什么会动得像活的 / How Does Animation Work? The 12 Principles, Tried Out → Three.js 是怎么把一个场景画出来的 / How Three.js Draws a Scene
+
+- `how-animation-works#ch7` → `how-threejs-draws-a-scene#ch12`: keyframes-inbetweening → raycaster-picking, quaternion-slerp
+
 ## 蒙太奇是什么：剪辑为什么看着不跳 / Types of Cuts and the Kuleshov Effect: How Film Editing Works → 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture?
 
 - `how-film-editing-works#ch1` → `how-a-camera-makes-a-picture#ch4`: apparent-motion-flicker → shutter-motion-blur
@@ -2820,6 +2832,10 @@ anchor; a link to the page top has no anchor).
 ## Three.js 是怎么把一个场景画出来的 / How Three.js Draws a Scene → 一张平的画，为什么看着有远近？ / How Does Perspective Work?
 
 - `how-threejs-draws-a-scene#ch4` → `how-perspective-works#ch2`: projection-depth-precision → vanishing-point-horizon
+
+## Three.js 是怎么把一个场景画出来的 / How Three.js Draws a Scene → 动画的原理：静止的画为什么会动得像活的 / How Does Animation Work? The 12 Principles, Tried Out
+
+- `how-threejs-draws-a-scene#ch12` → `how-animation-works#ch7`: raycaster-picking, quaternion-slerp → keyframes-inbetweening
 
 ## Three.js 是怎么把一个场景画出来的 / How Three.js Draws a Scene → 高阶机器人学 · 从角度到末端 / Advanced Robotics · From Angles to the End Effector
 

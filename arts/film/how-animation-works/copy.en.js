@@ -355,8 +355,11 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Arts",
   "site.crumb.sub": "Film",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../how-film-editing-works/\">Types of Cuts and the Kuleshov Effect: How Film Editing Works</a>: <a href=\"../how-film-editing-works/#ch1\">its chapter 1</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.2": "<a href=\"../../../computing/software/how-threejs-draws-a-scene/\">How Three.js Draws a Scene</a>: <a href=\"../../../computing/software/how-threejs-draws-a-scene/#ch12\">its chapter 12</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.3": "<a href=\"../../../computing/systems/how-pixels-reach-a-screen/\">How Pixels Reach a Screen</a>: <a href=\"../../../computing/systems/how-pixels-reach-a-screen/#ch9\">its chapter 9</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/projectile-circular/\">Projectiles & Circular Motion · Always Falling, Never Landing</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>",
-  "site.rel.3": "<a href=\"../../../computing/software/how-threejs-draws-a-scene/\">How Three.js Draws a Scene</a>"
+  "site.rel.2": "<a href=\"../../../variants/claude-code/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>"
 };

@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2286,
-    "edges": 3915,
+    "nodes": 2293,
+    "edges": 3926,
     "trails": 14,
     "questions": 124,
-    "fragments": 431
+    "fragments": 432
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -3260,6 +3260,53 @@
         "nested-paging",
         "vm-frontier",
         "vm-checklist"
+      ]
+    },
+    {
+      "concept": "timing-and-spacing",
+      "page": "projectile-circular",
+      "taughtBy": [
+        "projectile-circular"
+      ]
+    },
+    {
+      "concept": "overlapping-action",
+      "page": "resonance",
+      "taughtBy": [
+        "resonance"
+      ]
+    },
+    {
+      "concept": "keyframes-inbetweening",
+      "page": "how-threejs-draws-a-scene",
+      "taughtBy": [
+        "threejs-render-call",
+        "scene-graph-world-matrix",
+        "buffer-geometry",
+        "projection-depth-precision",
+        "frustum-culling-render-order",
+        "shader-program-cache",
+        "standard-material-brdf",
+        "rasterization-depth-test",
+        "mipmap-texture-filtering",
+        "shadow-mapping",
+        "draw-call-cost",
+        "raycaster-picking",
+        "quaternion-slerp",
+        "webgpu-frontier"
+      ]
+    },
+    {
+      "concept": "stop-motion-and-other-kinds",
+      "page": "how-film-editing-works",
+      "taughtBy": [
+        "apparent-motion-flicker",
+        "continuity-editing",
+        "axis-of-action",
+        "edit-change-blindness",
+        "montage-kuleshov",
+        "average-shot-length",
+        "film-editing-frontier"
       ]
     },
     {
@@ -30548,16 +30595,16 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4684267,
+  "sizeBytes": 4694609,
   "questionsBytes": 173006,
-  "combinedBytes": 4857273,
-  "indexBytes": 89537,
+  "combinedBytes": 4867615,
+  "indexBytes": 89782,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 231860,
     "math.questions": 36438,
-    "waves.nodes": 138743,
-    "waves.edges": 244319,
+    "waves.nodes": 143363,
+    "waves.edges": 248289,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
     "circuits.edges": 97283,
@@ -30578,7 +30625,7 @@
     "earth.edges": 156921,
     "earth.questions": 6822,
     "computing.nodes": 515667,
-    "computing.edges": 497063,
+    "computing.edges": 497377,
     "computing.questions": 2766,
     "society.nodes": 470145,
     "society.edges": 627256,
@@ -30588,7 +30635,7 @@
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3345,
-    "titles.zh.waves": 5787,
+    "titles.zh.waves": 5965,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 3832,
     "titles.zh.measurement": 4140,
@@ -30599,7 +30646,7 @@
     "titles.zh.society": 21369,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
-    "titles.en.waves": 6874,
+    "titles.en.waves": 7106,
     "titles.en.circuits": 1871,
     "titles.en.systems": 4587,
     "titles.en.measurement": 4673,
@@ -30612,7 +30659,7 @@
   },
   "titleBytes": {
     "titles.zh.math": 3345,
-    "titles.zh.waves": 5787,
+    "titles.zh.waves": 5965,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 3832,
     "titles.zh.measurement": 4140,
@@ -30623,7 +30670,7 @@
     "titles.zh.society": 21369,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
-    "titles.en.waves": 6874,
+    "titles.en.waves": 7106,
     "titles.en.circuits": 1871,
     "titles.en.systems": 4587,
     "titles.en.measurement": 4673,
@@ -30638,5 +30685,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 116992
+  "upfrontBytes": 117237
 }

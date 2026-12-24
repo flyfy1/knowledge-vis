@@ -480,6 +480,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-paper-folds",
   "how-machine-translation-works",
   "why-english-spelling-is-strange",
+  "how-animation-works",
   "scarcity-moves"
 ];
 
@@ -2402,6 +2403,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "光只有波长，可“品红”没有对应的波长，那它是什么？这篇从眼睛里的三种视锥讲起：一整条光谱怎样被压成三个数，所有颜色怎样画进一张图，光为什么越加越亮、颜料为什么越混越暗，屏幕和打印机各能显示多少，亮度为什么不是线性的，同一条裙子为什么有人看成白金、有人看成蓝黑，以及颜料和肥皂泡的颜色从哪来。七个可以动手的模型，最后是广色域显示、色觉矫正和量子点的前沿。", en: "Light has only wavelengths, yet magenta has no wavelength of its own, so what is it? This essay starts from the three kinds of cone cell in the eye: how a whole spectrum is squeezed into three numbers, how every colour fits on one chart, why lights get brighter as you add them while paints get darker, how much a screen or a printer can show, why brightness is not linear, why the same dress looks white and gold to some people and blue and black to others, and where the colours of pigments and soap bubbles come from. Seven hands-on models, ending with the frontier: wide-gamut displays, correcting colour blindness and quantum dots." },
     tags: [{ zh: "色彩", en: "Colour" }, { zh: "色觉", en: "Colour Vision" }, { zh: "色度学", en: "Colorimetry" }, { zh: "显示与印刷", en: "Displays & Print" }, { zh: "长文", en: "Long-form Essay" }],
     category: "arts", subtopic: "colour", stage: "senior", status: "live", path: "arts/colour/what-colour-is/", created: "2026-12-02"
+  },
+  {
+    slug: "how-animation-works",
+    title: { zh: "动画的原理：静止的画为什么会动得像活的", en: "How Does Animation Work? The 12 Principles, Tried Out" },
+    desc: { zh: "同一个圆，为什么有的动法像皮球，有的像铁球？从小球的间距讲到动画十二法则、压扁拉长、关键画和中间画、一拍二、定格与动作捕捉，再看 2026 年机器画中间画到了哪一步。六个可以动手的模型。", en: "How still drawings come to look alive: try the 12 principles of animation, with examples, then see keyframes, stop motion, motion capture and AI." },
+    tags: [{ zh: "动画", en: "Animation" }, { zh: "动画十二法则", en: "12 Principles of Animation" }, { zh: "定格动画", en: "Stop Motion" }, { zh: "电影", en: "Film" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "film", stage: "senior", status: "live", path: "arts/film/how-animation-works/", created: "2026-12-24"
   },
   {
     slug: "how-film-editing-works",
