@@ -298,7 +298,7 @@ const STR = {
     ex5b: "the current word",
     ex5c: "write the next word",
     exp: "For web ranking see <a href=\"../../../computing/algorithms/pagerank/#step1\">PageRank</a>. In most of these, \"only the present matters\" is a simplification: after one day of rain and after a week of it, the chance of sun tomorrow may well differ.",
-    c0strip1: "The bike’s position so far",
+    c0strip1: "Where the bike is now",
     c0strip: "The bike’s last {n} positions (oldest left, newest right)",
     s0readout: "Days walked: {days}. The bike is now at {s}. Tomorrow’s probabilities come from this row alone: {row}.",
     s7t: "How do you use a transition matrix? A weather example",

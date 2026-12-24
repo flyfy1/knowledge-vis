@@ -80,7 +80,7 @@ ex5c: "write the next word"
 For web ranking see [[pagerank#step1|PageRank]]. In most of these, "only the present matters" is a simplification: after one day of rain and after a week of it, the chance of sun tomorrow may well differ. {#exp .explain}
 
 ::: strings
-c0strip1: "The bike’s position so far"
+c0strip1: "Where the bike is now"
 c0strip: "The bike’s last {n} positions (oldest left, newest right)"
 s0readout: "Days walked: {days}. The bike is now at {s}. Tomorrow’s probabilities come from this row alone: {row}."
 :::
