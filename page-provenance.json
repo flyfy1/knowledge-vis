@@ -396,7 +396,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-signal-detection-20261108",
       "kind": "original",
-      "sourceRevision": "ae4c4ff0f54f1f28099d5a2b868f4d2cf4af3568",
+      "sourceRevision": "c3119261fd4030e8668605eab854d3b9c2bba2b8",
       "scope": {
         "zh": "整课从零编写：证据分布、判断标准、敏感度 d'、ROC 曲线与代价最优",
         "en": "Whole lesson written from scratch: evidence distributions, criterion, sensitivity d', ROC curve and cost-optimal criterion"
@@ -404,7 +404,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); independently reviewed 2026-11-09 by a separate Claude Code session (same model), see specs/reviews/claude-pages-review-20261109.md; cross-model review pending",
       "path": "psychology/cognition/signal-detection/index.html",
       "originalSourceRevision": "f04007b5c827cbb15cf7fd6f16bff0e0e747902e",
-      "previousSourceRevision": "26c0eb14f89c7478475e19105fc0851055373eed"
+      "previousSourceRevision": "ae4c4ff0f54f1f28099d5a2b868f4d2cf4af3568"
     },
     "veil-of-ignorance": {
       "developer": "Claude Code",
@@ -2266,7 +2266,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-is-a-black-hole-20261111",
       "kind": "original",
-      "sourceRevision": "f89671b749a032da9677f0fe61b5e22f336745d5",
+      "sourceRevision": "6b39ec7ecd7617eda6f1304397efae841a619af3",
       "scope": {
         "zh": "整篇长文从零编写：逃逸速度与史瓦西半径、黑洞的大小与密度、黑洞不会“吸”、相对论轨道、潮汐、引力时间膨胀、黑洞的影子、恒星 S2 与引力波",
         "en": "Whole essay written from scratch: escape speed and the Schwarzschild radius, size and density, why black holes don’t suck, relativistic orbits, tides, gravitational time dilation, the shadow, the star S2 and gravitational waves"
@@ -2274,7 +2274,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-11 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "earth/astronomy/what-is-a-black-hole/index.html",
       "originalSourceRevision": "6a6fe6c16a3fa04ada5ed612182206f61da32a18",
-      "previousSourceRevision": "ca9db42acbc9d0582e8711f1b23a3d899e5870dc"
+      "previousSourceRevision": "f89671b749a032da9677f0fe61b5e22f336745d5"
     },
     "how-vaccines-work": {
       "developer": "Claude Code",
@@ -3443,8 +3443,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-electricity-reaches-you-20261202",
       "kind": "original",
-      "sourceRevision": "2b9e2ad5597a16c30917635d93d80d0d6c45fa60",
-      "previousSourceRevision": "ca7197ff999a1d4336ea992a8f8375d9fc2c58bf",
+      "sourceRevision": "2eb4e4ef51b33aa2fc790e4b5c8d641f1a65a0a4",
+      "previousSourceRevision": "2b9e2ad5597a16c30917635d93d80d0d6c45fa60",
       "scope": {
         "zh": "整篇长文从零编写：电线里没有仓库；调速器：几秒钟内把汽门开大；你来当一天调度员；为什么要升到几十万伏；变压器，和交流电为什么赢了；三根线为什么够用；谁来发电：一条排好的队；太阳落山的那三个小时；把中午的电搬到晚上；大停电是怎么发生的；下次再按开关",
         "en": "Whole essay written from scratch: There is no warehouse in the wires; Governors: opening the valves within seconds; You play grid operator for a day; Why go up to hundreds of kilovolts; The transformer, and why AC won; Why three wires are enough; Who generates: a queue already set; The three hours after sunset; Moving midday power to the evening; How a blackout happens; Next time you flip the switch"
@@ -3608,8 +3608,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-a-few-words-do-most-of-the-work-20261202",
       "kind": "original",
-      "sourceRevision": "482af4db5ed4a951534c88259d4c11b60ff40263",
-      "previousSourceRevision": "981b43c5901c00d955246a2ebe20bcff866c6758",
+      "sourceRevision": "c3119261fd4030e8668605eab854d3b9c2bba2b8",
+      "previousSourceRevision": "482af4db5ed4a951534c88259d4c11b60ff40263",
       "scope": {
         "zh": "整篇长文从零编写：第二名是第一名的一半；读得越多，新词来得越慢；常用的词为什么短；一句话里有多少是多余的；猴子打字也有齐夫律：什么解释才算解释；从词到词元：模型怎么切；前沿在哪（2026 年 12 月）：每秒多少比特，每字多少比特；收尾：看到一条直线，问三件事",
         "en": "Whole essay written from scratch: The second word is half the first; The more you read, the slower new words come; Why common words are short; How much of a sentence is redundant; Monkey typing also gives Zipf's law: what counts as an explanation; From words to tokens: how models cut text; Where the frontier is (December 2026): bits per second, bits per character; Closing: when you see a straight line, ask three questions"
@@ -3773,8 +3773,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-children-learn-to-talk-20261210",
       "kind": "original",
-      "sourceRevision": "981b43c5901c00d955246a2ebe20bcff866c6758",
-      "previousSourceRevision": "638ccdf55f221d468bc686b0c0aeb95a692bf52e",
+      "sourceRevision": "c3119261fd4030e8668605eab854d3b9c2bba2b8",
+      "previousSourceRevision": "981b43c5901c00d955246a2ebe20bcff866c6758",
       "scope": {
         "zh": "整篇长文从零编写：一串没有空格的声音；先收窄，再精通；第一个词到词汇爆发；差别有多大才算正常；听到多少话，重要吗；两种语言一起学；学汉语的孩子；窗口什么时候关；哪些说法站住了；前沿在哪；在家里这意味着什么",
         "en": "Whole essay written from scratch: A Stream of Sound with No Spaces; Narrowing First, Then Mastery; From First Word to Word Spurt; How Much Variation Is Normal?; Does the Amount of Talk Matter?; Learning Two Languages at Once; Children Learning Chinese; When Does the Window Close?; Which Claims Held Up; Where Is the Frontier?; What This Means at Home"
@@ -4379,8 +4379,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-languages-change-20261223",
       "kind": "original",
-      "sourceRevision": "5149b3eac87f19fde17e1f4ebb3425e6e15d7a52",
-      "previousSourceRevision": "482af4db5ed4a951534c88259d4c11b60ff40263",
+      "sourceRevision": "742dc7b574a10d0bbb4be1c208e3359abc13a82b",
+      "previousSourceRevision": "5149b3eac87f19fde17e1f4ebb3425e6e15d7a52",
       "scope": {
         "zh": "整篇长文从零编写：唐诗用今天的音为什么不押韵？；发音变化是乱变的吗？；没有录音，怎么知道古人怎么说话？；一个新说法是怎么传开的？；新说法赢了，是因为更好，还是因为运气？；语法词是从哪里来的？；声调是怎么长出来的？；方言和语言的界线在哪里？；能用词汇算出两种语言哪年分家吗？；网络和 AI 会让语言变得更快吗？（2026 年 12 月）；怎样听出两种话之间的对应规律？",
         "en": "Whole essay written from scratch: Why don't old poems rhyme any more?; Is sound change random?; How do we know how people spoke before recordings?; How does a new word or pronunciation spread?; Do new forms win because they are better, or by luck?; Where do grammar words come from?; How do languages get tones?; What is the difference between a language and a dialect?; Can words tell us when two languages split?; Are the internet and AI changing language faster? (December 2026); How can you hear the patterns between two languages?"
@@ -4424,8 +4424,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-an-engine-moves-a-car-20261223",
       "kind": "original",
-      "sourceRevision": "5b777cbedb2cf1bb9510b5a8db338bc7bbd91df9",
-      "previousSourceRevision": "ca7197ff999a1d4336ea992a8f8375d9fc2c58bf",
+      "sourceRevision": "1254b7e5b002634ca53cfce3517d593290b99612",
+      "previousSourceRevision": "5b777cbedb2cf1bb9510b5a8db338bc7bbd91df9",
       "scope": {
         "zh": "整篇长文从零编写：四冲程发动机是怎么把汽油变成转动的？；发动机的效率为什么上不去？；扭矩和马力有什么区别？扭矩曲线为什么中间鼓？；油车为什么需要变速箱？；电动机是怎么转起来的？为什么一起步就有最大扭矩？；一百公里的能量去哪了？；城里输给刹车，高速输给风：动能回收能省多少？；电是烧煤发的，电车还更干净吗？；快充为什么充到 80% 以后变慢？；发动机和电机的前沿在哪里？（2026）；怎么看懂一张汽车参数表？",
         "en": "Whole essay written from scratch: How does a four-stroke engine turn petrol into rotation?; Why can’t a petrol engine be more efficient?; What is the difference between torque and horsepower?; Why do petrol cars need gears?; How does an electric motor work, and why is its torque instant?; Where does a car’s energy go over 100 km?; How does regenerative braking work, and why does range drop on the motorway?; Are electric cars really cleaner if the electricity comes from coal?; Why does EV charging slow down after 80%?; What is next for engines and electric cars? (2026); How do you read a car’s spec sheet?"
@@ -4604,7 +4604,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-sound-waves-20261223",
       "kind": "original",
-      "sourceRevision": "852481852b499207633f629933936f04a9f87379",
+      "sourceRevision": "2eb4e4ef51b33aa2fc790e4b5c8d641f1a65a0a4",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；拍、听觉频段和雷声测距三部分来自原版（Claude Sonnet）的内容",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the beats, hearing-range and thunder parts follow the earlier lesson (Claude Sonnet)"
@@ -4613,7 +4613,7 @@
       "path": "physics/waves/sound-waves/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "dc073b670543357ec0fb49eccd5e95fc01d31fa9"
+      "previousSourceRevision": "852481852b499207633f629933936f04a9f87379"
     },
     "seismic-waves": {
       "developer": "Claude Code",
@@ -4709,8 +4709,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-farming-began-20261223",
       "kind": "original",
-      "sourceRevision": "58dc74996194f75f90e9af00e2cc8042a6907a06",
-      "previousSourceRevision": "94c3eb0c17b44767aed153acbc32cd1660f32f6f",
+      "sourceRevision": "742dc7b574a10d0bbb4be1c208e3359abc13a82b",
+      "previousSourceRevision": "58dc74996194f75f90e9af00e2cc8042a6907a06",
       "scope": {
         "zh": "整篇长文从零编写：人类什么时候开始种地，我们又怎么知道？；种地比采集更轻松吗？；是气候变化让人开始种地的吗？；野草是怎么变成庄稼的？；为什么只有少数动植物被驯化？；水稻起源于哪里，农业又在哪些地方独立出现？；农业是不是一个错误：它让人更不健康了吗？；既然不一定更好，为什么不回头？；农业是怎么传开的：人走过去，还是主意传过去？；新石器革命的原因：五种解释，各差哪一块？；还有什么没有答案？",
         "en": "Whole essay written from scratch: When Did Humans Start Farming, and How Do We Know?; Was Farming Easier Than Hunting and Gathering?; Did Climate Change Cause Farming?; How Did Wild Plants Become Crops?; Why Were So Few Plants and Animals Domesticated?; Where Did Farming Begin, and Where Does Rice Come From?; Was Agriculture a Mistake? Did Farming Make People Less Healthy?; Why Didn't People Go Back to Foraging?; How Did Farming Spread: Did Farmers Move, or Ideas?; What Caused the Neolithic Revolution? Five Explanations; What Do We Still Not Know About the Origins of Agriculture?"
@@ -5054,7 +5054,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-relativity-20261223",
       "kind": "original",
-      "sourceRevision": "3974f4df5ca40453716b300e30cf4e1cbc6817b6",
+      "sourceRevision": "6b39ec7ecd7617eda6f1304397efae841a619af3",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；两条公设、飞船算例、γ 数值表、双生子和速度相加的直接答案、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the two postulates, the spaceship example, the table of γ, the direct answers on the twins and on adding speeds and the questions are new, by claude-opus-5-6"
@@ -5063,7 +5063,7 @@
       "path": "physics/modern/relativity/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "4e054c8668ce9a7ae7eb1b7c464dbc6a060b166e"
+      "previousSourceRevision": "3974f4df5ca40453716b300e30cf4e1cbc6817b6"
     },
     "logistic-growth": {
       "developer": "Claude Code",
@@ -5156,8 +5156,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-home-language-gets-lost-20261223",
       "kind": "original",
-      "sourceRevision": "981b43c5901c00d955246a2ebe20bcff866c6758",
-      "previousSourceRevision": "0b8ccf0b52ffd7420282d3076d19fdc65528d587",
+      "sourceRevision": "742dc7b574a10d0bbb4be1c208e3359abc13a82b",
+      "previousSourceRevision": "981b43c5901c00d955246a2ebe20bcff866c6758",
       "scope": {
         "zh": "整篇长文从零编写：母语真的会忘光吗？；为什么孩子听得懂，却不肯用它回答？；为什么一上学就变了？；几岁离开最容易丢？大人也会忘吗？；要听多少才够？“30%”有根据吗？；兄弟姐妹和朋友，为什么比父母更有影响？；三代人之间，一门语言会丢掉多少？；汉语方言、威尔士语、爱尔兰语：别处怎么样？；两种语言放在一起，一定有一种会赢吗？；什么做法被证明有用？；一个家可以做什么？",
         "en": "Whole essay written from scratch: Can you really forget your native language completely?; Why does my child understand but answer in the other language?; Why do children stop speaking it once school starts?; At what age is a first language easiest to lose? Do adults forget too?; How much exposure does a bilingual child need? Is \"30%\" real?; Why do siblings and friends matter so much?; How much of a heritage language is lost in three generations?; Why do languages die out? Chinese dialects, Welsh, Irish and Māori; When two languages compete, must one of them win?; What has been shown to help children keep a home language?; How can a family keep a home language?"
@@ -5625,8 +5625,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-fluids-flow-20261223",
       "kind": "original",
-      "sourceRevision": "02ef269ce0880e410dc738c275235e3a8df3b9bd",
-      "previousSourceRevision": "7c63988ddbf37302fdf5cb904bf2c88d6969dcb6",
+      "sourceRevision": "1254b7e5b002634ca53cfce3517d593290b99612",
+      "previousSourceRevision": "02ef269ce0880e410dc738c275235e3a8df3b9bd",
       "scope": {
         "zh": "整篇长文从零编写：黏度是什么？蜂蜜为什么流得慢；为什么捏住水管，水就喷得更快；伯努利原理怎么理解？为什么流得快的地方压强低；伯努利原理的三个常见误用；管子细一半，流量为什么只剩十六分之一；层流和湍流的区别：雷诺数是什么；卡门涡街：障碍物后面为什么会甩出漩涡；阻力是怎么来的？雨滴为什么砸不伤人；边界层是什么？高尔夫球为什么有小坑；湍流：哪些已经知道，哪些还不知道（2026）；回家就能看的几件事",
         "en": "Whole essay written from scratch: What is viscosity, and why does honey pour so slowly?; Why does water speed up when you pinch a hose?; Bernoulli's principle explained: why is pressure lower where fluid moves faster?; Three common Bernoulli misconceptions; Halve a pipe's width: why does only a sixteenth of the flow get through?; Laminar vs turbulent flow: what is the Reynolds number?; The Kármán vortex street: why do obstacles shed vortices?; What causes drag, and why don't raindrops hurt?; What is a boundary layer, and why do golf balls have dimples?; Turbulence: what is known and what is not (2026); Fluid dynamics you can see at home"
@@ -5835,8 +5835,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-gravity-bends-time-20261224",
       "kind": "original",
-      "sourceRevision": "8cf00fe0bff8bfad13f67479ecd6204649f0f40d",
-      "previousSourceRevision": "f89671b749a032da9677f0fe61b5e22f336745d5",
+      "sourceRevision": "6b39ec7ecd7617eda6f1304397efae841a619af3",
+      "previousSourceRevision": "8cf00fe0bff8bfad13f67479ecd6204649f0f40d",
       "scope": {
         "zh": "整篇长文从零编写：往下掉的人，为什么感觉不到自己有重量？；光没有重量，为什么也会被引力弯曲？；高处的时间真的走得更快吗？快多少？；什么叫“自己的时间”？为什么照直走的人老得最多？；没有力在拉，苹果为什么还是会落下来？；掉下去就没有重量，那引力是假的吗？；爱因斯坦方程到底说了什么？；星光为什么比牛顿算的多弯一倍？；水星的轨道为什么自己会转？；广义相对论被证实了吗？；它还有什么解释不了？（2026 年 12 月）；橡皮膜的比喻错在哪？",
         "en": "Whole essay written from scratch: Why do you feel weightless in free fall?; Light has no weight. Why does gravity bend it?; Does time run faster higher up, and by how much?; What is your own time, and why does going straight make you oldest?; Why does an apple fall if nothing pulls it?; If falling removes gravity, is gravity just an illusion?; What does Einstein’s field equation say?; Why does starlight bend twice as much as Newton’s sum says?; Why does Mercury’s orbit slowly turn?; Has general relativity been proven?; What can’t general relativity explain? (December 2026); What is wrong with the rubber sheet picture of gravity?"
@@ -5895,8 +5895,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-lost-scripts-are-read-20261224",
       "kind": "original",
-      "sourceRevision": "482af4db5ed4a951534c88259d4c11b60ff40263",
-      "previousSourceRevision": "2676b338f9fc6b17a02fca5bd1bfad85381b899e",
+      "sourceRevision": "c3119261fd4030e8668605eab854d3b9c2bba2b8",
+      "previousSourceRevision": "482af4db5ed4a951534c88259d4c11b60ff40263",
       "scope": {
         "zh": "整篇长文从零编写：破译文字，到底是哪里不认识？；怎么知道它是字母、音节还是一字一词？；罗塞塔石碑上写了什么，它怎样帮人读懂圣书字？；象形文字是图画吗？；没有双语石碑，线形文字 B 是怎么读出来的？；要多少文字才够破译？；玛雅文字为什么拖了那么久才读懂？；甲骨文是怎么发现的，又是怎么读懂的？；还有哪些文字没有破译，难在哪里？；AI 能破译古文字吗？（2026 年 12 月）；看到“某人破译了”的新闻，该问什么？",
         "en": "Whole essay written from scratch: What does it mean to decipher a script?; How can you tell an alphabet from a syllabary?; What does the Rosetta Stone say, and how did it help?; Are hieroglyphs pictures or letters?; How was Linear B deciphered without a Rosetta Stone?; How much text do you need to decipher a script?; How were Mayan hieroglyphs deciphered, and why so late?; What are oracle bones, and how were they read?; What scripts are still undeciphered, and why?; Can AI decipher ancient scripts? (December 2026); How do you judge a claim that a script has been deciphered?"
@@ -5925,8 +5925,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-achilles-catches-the-tortoise-20261224",
       "kind": "original",
-      "sourceRevision": "15f4cef8f189c779f58bccda5f49b07ac1536066",
-      "previousSourceRevision": "973afd8add3cf00dccef754ff45c59d5dd3aa669",
+      "sourceRevision": "6b39ec7ecd7617eda6f1304397efae841a619af3",
+      "previousSourceRevision": "15f4cef8f189c779f58bccda5f49b07ac1536066",
       "scope": {
         "zh": "整篇长文从零编写：悖论是什么意思？；芝诺悖论：阿喀琉斯为什么追得上乌龟？；一尺之棰，日取其半，为什么万世不竭？；级数求和解决芝诺悖论了吗？；飞矢不动：一瞬间有没有速度？；沙堆悖论：一堆沙少了哪一粒就不是堆了？；忒修斯之船：木板全换过了，还是原来那艘吗？；“这句话是假的”：说谎者悖论怎么解？；解决一个悖论要付什么代价？；前沿：哪些问题还开着？（2026 年 12 月）；遇到一个悖论，先查哪四样？",
         "en": "Whole essay written from scratch: What is a paradox?; Zeno’s paradox explained: why does Achilles catch the tortoise?; Halve a stick every day: why does it never run out?; Does an infinite series solve Zeno’s paradox?; Zeno’s arrow: is there speed at an instant?; The sorites paradox: which grain ends the heap?; The Ship of Theseus: is it still the same ship?; “This sentence is false”: can the liar paradox be solved?; What does it cost to solve a paradox?; What is still unsolved? (December 2026); How do you find the flaw in a paradox?"
@@ -5970,8 +5970,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-hurricanes-form-20261224",
       "kind": "original",
-      "sourceRevision": "1bc51eaa467e682afcd0e4ae187121b7deeb12cc",
-      "previousSourceRevision": "e7a172f59c9d8a090e8073ba69b285b22186eaec",
+      "sourceRevision": "2eb4e4ef51b33aa2fc790e4b5c8d641f1a65a0a4",
+      "previousSourceRevision": "1bc51eaa467e682afcd0e4ae187121b7deeb12cc",
       "scope": {
         "zh": "整篇长文从零编写：台风、飓风和气旋有什么区别？；台风形成要凑齐哪些条件？；海水的热怎么变成风？；台风为什么会转，赤道上为什么没有台风？；台风眼为什么是平静的？；台风最强能有多强？；台风为什么登陆后会减弱？；台风路径图上的圆圈和预测锥是什么意思？；风暴潮、暴雨和大风，哪个更危险？；气候变暖会让台风更强、更多吗？（2026）；怎么看懂一张台风路径图？",
         "en": "Whole essay written from scratch: Hurricane vs typhoon vs cyclone: what's the difference?; What conditions does a hurricane need to form?; How does heat from the sea turn into wind?; Why do hurricanes spin, and why are there none at the equator?; Why is the eye of a hurricane calm?; How strong can a hurricane get?; Why do hurricanes weaken over land?; What does the hurricane forecast cone mean?; Storm surge, rain or wind: which is the most dangerous?; Is climate change making hurricanes stronger? (2026); How do you read a hurricane track map?"
@@ -6043,8 +6043,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-where-is-everybody-20261224",
       "kind": "original",
-      "sourceRevision": "ac99c76bb2542d7e872bb8a74bdb8202b8314fef",
-      "previousSourceRevision": "1a7f02163e508e6e09cf92be29e8df71a17d33a1",
+      "sourceRevision": "6b39ec7ecd7617eda6f1304397efae841a619af3",
+      "previousSourceRevision": "ac99c76bb2542d7e872bb8a74bdb8202b8314fef",
       "scope": {
         "zh": "整篇长文从零编写：费米到底问了什么？；德雷克公式到底在算什么？；七个数里，哪些已经量出来了？；把“不知道”也算进去，答案会怎么变？；就算慢慢走，走遍银河要多久？；我们到底听了多少？；大过滤器在我们身后，还是在前面？；只有地球这一个样本，能推出什么？；黑暗森林、动物园……费米悖论的这些答案，各要付什么代价？；2026 年底，找到哪一步了？；看到“发现外星信号”的新闻，该问什么？",
         "en": "Whole essay written from scratch: What did Fermi actually ask?; What does the Drake equation work out?; Which of the seven numbers have been measured?; What changes when you count what you don't know?; How long would it take to cross the galaxy slowly?; How much have we actually listened to?; Is the great filter behind us or ahead of us?; What can you learn from one example?; What do the dark forest, the zoo and other Fermi paradox solutions cost?; How far has the search got by the end of 2026?; What should you ask about an \"alien signal\" headline?"
@@ -6118,8 +6118,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-things-keep-spinning-20261224",
       "kind": "original",
-      "sourceRevision": "4c89227c1ef855f2e903ebf83af5d173b43efb67",
-      "previousSourceRevision": "09956069d6d4a8cfa9e203cc6b7d88c610c6e259",
+      "sourceRevision": "1254b7e5b002634ca53cfce3517d593290b99612",
+      "previousSourceRevision": "4c89227c1ef855f2e903ebf83af5d173b43efb67",
       "scope": {
         "zh": "整篇长文从零编写：转起来的东西为什么会一直转？；转动惯量是什么意思？；花样滑冰收手，为什么越转越快？；力矩是什么，它怎样改变转动？；一样重的圈和盘，谁先滚到底？；陀螺为什么不会倒？；陀螺往哪边绕圈，绕多快？；猫从高处落下，没有东西可推，怎么翻身？；自行车不倒，是因为轮子在转吗？；地球自转在变慢吗？；有些死去的恒星，为什么会突然转快？；看到一个转着的东西，先问哪三件事？",
         "en": "Whole essay written from scratch: Why does a spinning thing keep spinning?; What is moment of inertia?; Why does a skater spin faster with the arms pulled in?; What is torque, and how does it change a spin?; Which rolls downhill faster, a ring or a disc?; Why does a spinning top not fall over?; Which way does a gyroscope circle, and how fast?; How does a falling cat turn over with nothing to push against?; Do spinning wheels keep a bicycle upright?; Is the Earth’s spin slowing down?; Why do some dead stars suddenly spin faster?; What should you ask about anything that spins?"
@@ -6343,7 +6343,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-many-languages-are-there-20261224",
       "kind": "original",
-      "sourceRevision": "37f72bf1018649362996a321fe0f47ee35e16b1b",
+      "sourceRevision": "742dc7b574a10d0bbb4be1c208e3359abc13a82b",
       "previousSourceRevision": "37f72bf1018649362996a321fe0f47ee35e16b1b",
       "scope": {
         "zh": "整篇长文从零编写：世界上一共有多少种语言？；为什么两本权威目录的数字不一样？；语言和方言怎么分？；为什么一个岛上能有几百种语言？；语言是怎么越分越多的？；一半的人只说几种语言？；世界上最古老的语言是哪一种？；语言消失得有多快？；还有多少语言没有被数到？；记录和复兴走到哪一步了？（2026 年 12 月）；看到“有多少种语言”，先问什么？",
@@ -6358,7 +6358,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-bicycles-stay-upright-20261224",
       "kind": "original",
-      "sourceRevision": "7111c131c95fa971ed21c0a69c5c07188f5a05d9",
+      "sourceRevision": "1254b7e5b002634ca53cfce3517d593290b99612",
       "previousSourceRevision": "7111c131c95fa971ed21c0a69c5c07188f5a05d9",
       "scope": {
         "zh": "整篇长文从零编写：没人骑的自行车为什么也能自己走一段？；自行车不倒，是陀螺效应吗？；自行车的前叉为什么是斜的？；往右拐，为什么要先往左一点？；骑多快才稳？；骑车的人在做什么？；自行车变速是怎么省力的？；骑车时，力气都花在哪里了？；刹前轮会翻过去吗？；前沿：还没解决的问题（2026 年 12 月）；学骑车时，这些知识有用吗？",
@@ -6373,7 +6373,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-lightning-forms-20261224",
       "kind": "original",
-      "sourceRevision": "837779a2165b5e39392971329edd2e180b0e23c8",
+      "sourceRevision": "2eb4e4ef51b33aa2fc790e4b5c8d641f1a65a0a4",
       "previousSourceRevision": "837779a2165b5e39392971329edd2e180b0e23c8",
       "scope": {
         "zh": "整篇长文从零编写：云里的电是怎么分开的？；空气不导电，闪电是怎么过来的？；闪电是从上往下，还是从下往上？；闪电为什么总打高的东西？；雷声是怎么来的，为什么会隆隆响？；打雷离你有多远，怎么算？；一道闪电有多少电，能拿来用吗？；避雷针在做什么？；打雷时，车里为什么比较安全？；前沿：最长的闪电，和还没解开的开头；听到雷声该怎么办？",
@@ -6388,7 +6388,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-do-animals-have-language-20261224",
       "kind": "original",
-      "sourceRevision": "59e1b729241d15b633f571d3a438c6e36ff2e554",
+      "sourceRevision": "c3119261fd4030e8668605eab854d3b9c2bba2b8",
       "previousSourceRevision": "59e1b729241d15b633f571d3a438c6e36ff2e554",
       "scope": {
         "zh": "整篇长文从零编写：动物有语言吗？先看怎么定义；蜜蜂是怎么说出花在哪里的？；同伴真的看懂蜜蜂的舞蹈了吗？；猴子的叫声是词吗？；鸟会造句吗？；鲸怎么隔着大海交流？；海豚和大象会叫名字吗？；教猿猴手语，教出了什么？；人类的语言有什么特点？；AI 能翻译动物的语言吗？（2026 年 12 月）；看到“科学家破译了动物语言”，先问什么？",
@@ -6403,7 +6403,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-is-time-travel-possible-20261224",
       "kind": "original",
-      "sourceRevision": "ba9e251fddbb9f271328d9302af2db704969f50a",
+      "sourceRevision": "6b39ec7ecd7617eda6f1304397efae841a619af3",
       "previousSourceRevision": "ba9e251fddbb9f271328d9302af2db704969f50a",
       "scope": {
         "zh": "整篇长文从零编写：你现在就在时间旅行吗？；能去未来吗？能，而且量过；能回到过去吗？方程允许什么；虫洞怎么变成时间机器？；大自然会不会禁止时间机器？未来的游客在哪里？；祖父悖论说的是什么？为什么杀不死祖父？；有没有总是自洽的历史？；平行世界能解开祖父悖论吗？；量子计算机真的让时间倒流了吗？；没有作者的书：信息从哪里来？；还有什么没解决？（2026 年 12 月）；看时间旅行电影，先问它用哪条规则",
