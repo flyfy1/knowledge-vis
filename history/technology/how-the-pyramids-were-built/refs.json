@@ -1,0 +1,147 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-the-pyramids-were-built",
+ "refs": [
+  {
+   "from": "ch1.p1",
+   "to": "is-the-golden-ratio-real",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch1.p1",
+   "to": "solid-geometry",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "how-rocks-form",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "how-rocks-form",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "newton-laws",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "newton-laws",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "lever-pulley",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch7.p1",
+   "to": "similarity-scaling",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "why-projects-run-late",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "poisson-process",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "why-projects-run-late",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "seasons-orbit",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "day-night-rotation",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch8.p6",
+   "to": "what-standard-deviation-means",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch9.p7",
+   "to": "why-dynasties-cycle",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch10.p2",
+   "to": "mechanical-energy",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch10.p6",
+   "to": "why-weight-is-hard-to-lose",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch10.p6",
+   "to": "why-farming-began",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch11.p2",
+   "to": "how-we-see-inside-the-body",
+   "anchor": "ch2"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "how-rocks-form",
+  "newton-laws",
+  "mechanical-energy",
+  "lever-pulley",
+  "solid-geometry",
+  "what-standard-deviation-means",
+  "seasons-orbit",
+  "why-dynasties-cycle",
+  "why-projects-run-late",
+  "how-we-see-inside-the-body"
+ ],
+ "bindings": [
+  "ch1.vol",
+  "ch1.lo",
+  "ch1.hi",
+  "ch1.each",
+  "ch1.day",
+  "ch1.every",
+  "ch1.e300",
+  "ch1.e120",
+  "ch5.dry",
+  "ch5.wet",
+  "ch5.up",
+  "ch5.over",
+  "ch6.long",
+  "ch6.steep",
+  "ch6.loose",
+  "ch7.half",
+  "ch7.lift",
+  "ch7.top",
+  "ch7.h10",
+  "ch7.p10",
+  "ch8.off",
+  "ch8.one",
+  "ch8.four",
+  "ch10.up",
+  "ch10.ramp",
+  "ch10.flat",
+  "ch10.liftmen",
+  "ch10.site",
+  "ch10.lo",
+  "ch10.hi",
+  "ch10.kj"
+ ]
+}
