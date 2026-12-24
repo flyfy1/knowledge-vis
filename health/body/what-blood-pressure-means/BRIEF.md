@@ -86,6 +86,12 @@ Slug `what-blood-pressure-means`, directory `health/body/what-blood-pressure-mea
 | Village doctors 57% against 20% | CRHCP 2022 Lancet | 2022 | abs |
 | Home technique; when to call | https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/monitoring-your-blood-pressure-at-home and the AHA page on when to call 911 | read 2026 | page |
 | Clinic 140/90, home 135/85 | https://www.nhs.uk/tests-and-treatments/blood-pressure-test/ | read 2026 | page |
+| Safety reading, first screen and ch11: emergency signs whatever the reading; severe headache and confusion; EU number 112 | heart.org (when to call 911); WHO hypertension fact sheet; nhs.uk stroke symptoms, chest pain; cdc.gov stroke signs; digital-strategy.ec.europa.eu/en/policies/112. Moving confusion, severe headache and seizure under the emergency call is the reading's judgement, on the cautious side | read 24 Dec 2026 | extracts |
+| Safety reading, ch11 heart attack: pain that comes back, little chest pain, no driving | cdc.gov/heart-disease/about/heart-attack.html; nhlbi.nih.gov/health/heart-attack/symptoms; medlineplus.gov/ency/article/000195.htm; nhs.uk/conditions/heart-attack/symptoms; wjw.beijing.gov.cn/bmfw_20143/jkzs/jksh/202511/t20251120_4289805.html | read 24 Dec 2026 | extracts |
+| Safety reading, ch11 pregnancy and six weeks after birth | nhs.uk pre-eclampsia; nhs.uk/pregnancy high blood pressure; medlineplus.gov/ency/article/000898.htm and 000899.htm; cdc.gov/hearher/maternal-warning-signs; medlineplus.gov/druginfo/meds/a692051.html. NOT opened in this reading: the ACOG page (402) and the pregnancy part of the Chinese guideline | read 24 Dec 2026 | extracts |
+| Safety reading, ch11 fainting | nhs.uk/conditions/fainting | read 24 Dec 2026 | extracts |
+| Safety reading, ch9 potassium and salt substitutes | medlineplus.gov/druginfo/meds/a692051.html (lisinopril). NOT opened: ncbi.nlm.nih.gov/books/NBK612035 (WHO), seen only in a search summary; "-sartan" is general knowledge, no page opened | read 24 Dec 2026 | extracts |
+| Safety reading, ch9 stopping alcohol when dependent | nhs.uk/conditions/alcohol-misuse/treatment | read 24 Dec 2026 | extracts |
 
 **Not used.** Banegas 2018 (NEJM, ambulatory pressure and mortality) was retracted in 2020. AFP's number needed to treat of 91 is not from SPRINT and is left out. The strength of WHO's advice on 130 to 139 could not be read and is not stated.
 
@@ -129,3 +135,5 @@ Status 2026-12-24 (writer): content, models, figures, tests and both languages d
 Status 2026-12-24 (reviewer): READY for registration. Corrected in zh and en: emergency advice (local numbers, AHA symptoms, stroke, chest pain, pregnancy), the hero note, US 2025 on medicine, the kidney warning on salt substitutes, PURE, Cochrane 2026, ACCORD 2,362, the limit of the chapter 5 model beside the lab, drug approvals. No doctor has reviewed the page.
 
 Verified-By: Claude Code (claude-opus-5-6, thinking: on, effort unavailable), independent review: chapter 11 against AHA, CDC, NHS, WHO, ACOG and Chinese official pages; thresholds; trial numbers recomputed; labs at 320 px in zh and en. Not a medical review.
+
+Status 2026-12-24 (safety reading): seven corrections, BP-1 to BP-7, applied word for word in zh and en. "extracts" in the table: read with an automated fetcher that returns quoted extracts, not the whole page. No doctor has reviewed the page.
