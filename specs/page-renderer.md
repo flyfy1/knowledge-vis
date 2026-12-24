@@ -25,6 +25,7 @@ build(path, sources, siteData)        -> the committed files, as scripts/build-p
 | `scripts/lib/render-data.cjs` | collects `siteData` from the repository. Uses files |
 | `scripts/build-renderer.cjs` | packs the renderer into one file for a browser. Node's modules are absent there; using one throws |
 | `tests/render-pages.cjs` | the proof, in every deploy |
+| `tests/render-worker.cjs` | the same proof in a browser's service worker, run by hand |
 
 ## Rules for changes
 
@@ -64,3 +65,15 @@ It fails in the deploy, after the push. When a page or a builder changed, run it
 
 Pages it can't make are named with a reason in `tests/render-exceptions.json`. The list may only shrink: a listed page that
 renders fails the check (converting a page and removing its entry belong in one commit), and so does a listed page that is newer than the list. A new page must have Markdown sources.
+
+## In a browser
+
+`tests/render-worker.cjs PACKAGE_DIR DATA.json` starts Chromium with a module service worker that imports the packed renderer,
+gets siteData and one page's sources, and answers with the rendered page. Every page in both languages must have the
+published bytes. `/rendered/` never reaches the server, so an answer can only come from the worker. Run it when
+`scripts/build-renderer.cjs` or something the renderer reaches changes in more than wording:
+
+```
+RENDER_DATA=DATA.json python3 scripts/deploy-pi.py --package DIR     # the proof keeps its siteData there
+node tests/render-worker.cjs DIR DATA.json --slow 6
+```

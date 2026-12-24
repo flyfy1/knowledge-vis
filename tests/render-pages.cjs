@@ -8,7 +8,7 @@
    no require, process, fetch or console, and Date, Math.random, Intl and locale functions throw.
    Pages it can't make are named with a reason in tests/render-exceptions.json. That list may only shrink: a page on it that
    renders, a page missing from it, and a page that came to the site after the list was made all fail.
-   --data FILE keeps the siteData (for measuring). */
+   --data FILE (or RENDER_DATA=FILE) keeps the siteData, for measuring and for tests/render-worker.cjs. */
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
@@ -18,7 +18,7 @@ const D = require('../scripts/lib/render-data.cjs');
 
 const ROOT = path.resolve(__dirname, '..'), args = process.argv.slice(2);
 const option = name => { const i = args.indexOf(name); return i < 0 ? null : args.splice(i, 2)[1]; };
-const only = option('--page'), datesFile = option('--dates'), dataFile = option('--data'), PACK = args[0] && path.resolve(args[0]);
+const only = option('--page'), datesFile = option('--dates'), dataFile = option('--data') || process.env.RENDER_DATA, PACK = args[0] && path.resolve(args[0]);
 if (!PACK) { console.error('usage: node tests/render-pages.cjs PACKAGE_DIR [--dates FILE] [--page PATH] [--data FILE]'); process.exit(2); }
 
 const BARE = `
