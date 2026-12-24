@@ -21,11 +21,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "inverted-pendulum",
-  "original": "inverted-pendulum",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "monte-carlo",
   "original": "monte-carlo",
   "model": "claude-opus-5-5"

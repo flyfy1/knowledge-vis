@@ -308,5 +308,5 @@ window.ESSAY_COPY.zh = {
   "site.bl.7": "<a href=\"../../../signal/systems/frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>：<a href=\"../../../signal/systems/frequency-response/#step4\">该课第 4 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.8": "<a href=\"../../../signal/systems/lti-systems/\">冲激与 LTI · 给系统一巴掌</a>：<a href=\"../../../signal/systems/lti-systems/#step2\">该课第 2 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>"
+  "site.rel.1": "<a href=\"../../../signal/control/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>"
 };

@@ -348,7 +348,7 @@ window.ESSAY_COPY.en = {
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../biology/body/body-in-balance/\">How the Body Keeps Things Steady</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/thermodynamics/\">Thermodynamics · Track Energy Through a Gas</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>",
+  "site.rel.3": "<a href=\"../../../signal/control/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>",
   "site.rel.4": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>",
   "site.rel.5": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>"
 };

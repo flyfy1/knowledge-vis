@@ -336,7 +336,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.11": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch6\">该文第 6 章</a> → <a href=\"#ch7\">本页第 7 章</a>、<a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.12": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch10\">该文第 10 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>",
+  "site.rel.1": "<a href=\"../../../signal/control/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/supply-demand/\">供需与市场均衡 · 价格线如何相交</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/diversification/\">分散投资 · 为什么不把鸡蛋放一个篮子里</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/graph-algorithms/\">图算法 · 让边带你走</a>",

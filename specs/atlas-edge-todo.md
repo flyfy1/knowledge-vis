@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3301 linked page pairs · 2093 covered by an atlas edge · 14 with no concept on one side · **1194 to do**.
+3302 linked page pairs · 2093 covered by an atlas edge · 14 with no concept on one side · **1195 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -383,6 +383,10 @@ anchor; a link to the page top has no anchor).
 
 - `inverted-pendulum#step2` → `lti-systems#step2`: feedback → impulse
 - `inverted-pendulum#step6` → `lti-systems#step3`: ? → lti
+
+## 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls → 阶跃响应 · 阻尼比决定冲多远，固有频率决定多快 / Step Response · Damping Sets the Overshoot, Natural Frequency Sets the Speed
+
+- `inverted-pendulum#step4` → `step-response#step4`
 
 ## 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls → 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit
 

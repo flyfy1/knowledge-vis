@@ -3,6 +3,11 @@
  "page": "inverted-pendulum",
  "refs": [
   {
+   "from": "s4pn",
+   "to": "step-response",
+   "anchor": "step4"
+  },
+  {
    "from": "s6e",
    "to": "how-rockets-reach-orbit",
    "anchor": "ch9"

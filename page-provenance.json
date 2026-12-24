@@ -1326,18 +1326,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/fourier/index.html"
     },
-    "cc-inverted-pendulum": {
-      "developer": "Claude Code",
-      "edition": "claude-code-inverted-pendulum-20261109",
-      "kind": "original",
-      "sourceRevision": "55c508012dbbe2a21fea8ee3f9b2814241442d26",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《反馈与控制 · 双轮车为什么倒不下去》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Feedback & Control · Why the Two-Wheeled Bot Never Falls"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/inverted-pendulum/index.html"
-    },
     "cc-quantum-tunneling": {
       "developer": "Claude Code",
       "edition": "claude-code-quantum-tunneling-20261109",

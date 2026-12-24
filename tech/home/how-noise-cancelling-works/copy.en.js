@@ -308,5 +308,5 @@ window.ESSAY_COPY.en = {
   "site.bl.7": "<a href=\"../../../signal/systems/frequency-response/\">Frequency Response & Filters · A Box That Eats by Frequency</a>: <a href=\"../../../signal/systems/frequency-response/#step4\">its step 4</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.bl.8": "<a href=\"../../../signal/systems/lti-systems/\">Impulse & LTI · Slap the System</a>: <a href=\"../../../signal/systems/lti-systems/#step2\">its step 2</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>"
+  "site.rel.1": "<a href=\"../../../signal/control/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>"
 };

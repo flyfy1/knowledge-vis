@@ -16,6 +16,10 @@ module.exports = {
     'atomic-structure': { 0: 0, 1: 1, 2: 2, 3: 3, 4: 4, 5: 6 },
     'auction-basics': { 0: 0, 1: 0, 2: 1, 3: 2, 4: 3, 5: 5, 6: 6 },
     'blackbody-radiation': SAME,
+    // 0 how fast it falls → the τ = √(L/g) section of step 1; 1 tilt only → 3 (P only); 2 add D → 4;
+    // 3 delay → 6 (the real world, trap ①); 4 position → 7 (bring the cart home); 5 motor limit → 6 (trap ③
+    // and the bound); 6 wrap-up → 6 (the finale).
+    'inverted-pendulum': { 0: 1, 1: 3, 2: 4, 3: 6, 4: 7, 5: 6, 6: 6 },
     'buffer-capacity': { 0: 0, 1: 0, 2: 1, 3: 3, 4: 2, 5: 4 },
     'buoyancy-archimedes': { 0: 0, 1: 2, 2: 1, 3: 3, 4: 4, 5: 6, 6: 5 },
     'carbon-cycle': { 0: 0, 1: 4, 2: 2, 3: 3, 4: 4, 5: 7 },
