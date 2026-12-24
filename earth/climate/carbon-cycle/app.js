@@ -161,7 +161,7 @@ function render6() {
 const sinks = (revelle, beta) => { const st = simulate(constE(10), 100, { revelle, beta })[100]; return { a: (st.A - P.A0) / st.cum, l: (st.L - P.L0) / st.cum, o: (st.S - P.S0 + st.D - P.D0) / st.cum }; };
 function render7() {
   const { ctx, w, h } = setup($('cv7')), L = { x: 14, w: w - 28 }, now = sinks(S.rev, S.fert), ref = sinks(P.revelle, P.beta);
-  [[ref, 'sk0', 0.18, 0.55], [now, 'sk1', 0.62, 1]].forEach(([v, k, y, al]) => { text(ctx, t(k), L.x, h * y - 6, { size: 12 }); let x = L.x; [[v.a, COL.cyan, 'lblAtm'], [v.l, COL.green, 'lblLand'], [v.o, '#4e83aa', 'lblOcean']].forEach(([q, c, n], i) => { const ww = q * L.w; ctx.globalAlpha = al; ctx.fillStyle = c; ctx.fillRect(x, h * y, Math.max(0, ww), h * 0.22); ctx.globalAlpha = 1; if (ww > 76) text(ctx, t(n) + ' ' + parts([v.a * 100, v.l * 100, v.o * 100], 100)[i] + '%', x + ww / 2, h * (y + 0.11) + 4, { align: 'center', size: 12, color: '#0a0e14', bold: true }); x += ww; }); });
+  [[ref, 'sk0', 0.18, 0.55], [now, 'sk1', 0.62, 1]].forEach(([v, k, y, al]) => { text(ctx, t(k), L.x, h * y - 6, { size: 12 }); let x = L.x; [[v.a, COL.cyan, 'lblAtm'], [v.l, COL.green, 'lblLand'], [v.o, '#4e83aa', 'lblOcean']].forEach(([q, c, n], i) => { const ww = q * L.w; ctx.globalAlpha = al; ctx.fillStyle = c; ctx.fillRect(x, h * y, Math.max(0, ww), h * 0.22); ctx.globalAlpha = 1; if (ww > 60) text(ctx, t(n) + ' ' + parts([v.a * 100, v.l * 100, v.o * 100], 100)[i] + '%', x + ww / 2, h * (y + 0.11) + 4, { align: 'center', size: 12, color: '#0a0e14', bold: true }); x += ww; }); });
   const pn = parts([now.a * 100, now.l * 100, now.o * 100], 100); $('ro7').textContent = t('skRo', { a: pn[0], l: pn[1], o: pn[2] });
 }
 function render8() {
