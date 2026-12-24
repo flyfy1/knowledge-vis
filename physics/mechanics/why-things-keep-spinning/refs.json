@@ -1,0 +1,135 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-things-keep-spinning",
+ "refs": [
+  {
+   "from": "ch1.p5",
+   "to": "kepler-orbits",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p5",
+   "to": "how-the-solar-system-formed",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "how-electricity-reaches-you",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p8",
+   "to": "why-bridges-stand",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "lever-pulley",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "newton-laws",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.t4",
+   "to": "momentum-collision",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "how-an-engine-moves-a-car",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "mechanical-energy",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch7.p6",
+   "to": "how-calendars-keep-time",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch7.p6",
+   "to": "how-we-see-inside-the-body",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch8.p7",
+   "to": "how-rockets-reach-orbit",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "inverted-pendulum",
+   "anchor": null
+  },
+  {
+   "from": "ch10.p1",
+   "to": "what-causes-tides",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch10.p6",
+   "to": "how-calendars-keep-time",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch11.p1",
+   "to": "how-stars-live-and-die",
+   "anchor": "ch8"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "why-bridges-stand",
+  "how-electricity-reaches-you",
+  "kepler-orbits",
+  "how-the-solar-system-formed",
+  "momentum-collision",
+  "lever-pulley",
+  "newton-laws",
+  "how-an-engine-moves-a-car",
+  "mechanical-energy",
+  "how-we-see-inside-the-body",
+  "how-calendars-keep-time",
+  "how-rockets-reach-orbit",
+  "how-stars-live-and-die"
+ ],
+ "bindings": [
+  "ch3.out",
+  "ch3.in",
+  "ch3.ratio",
+  "ch3.rev",
+  "ch4.door",
+  "ch4.alpha",
+  "ch5.ball",
+  "ch5.disc",
+  "ch5.hollow",
+  "ch5.ring",
+  "ch5.grip",
+  "ch6.sleep",
+  "ch7.l",
+  "ch7.tau",
+  "ch7.add",
+  "ch7.part",
+  "ch7.deg",
+  "ch7.rate",
+  "ch7.period",
+  "ch7.earth",
+  "ch7.arc",
+  "ch8.gain",
+  "ch9.kmh",
+  "ch10.part",
+  "ch10.short",
+  "ch10.now",
+  "ch11.nu",
+  "ch11.n",
+  "ch11.big",
+  "ch11.days",
+  "ch11.share"
+ ]
+}

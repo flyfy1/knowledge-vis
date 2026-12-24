@@ -1,0 +1,76 @@
+{
+  "slug": "why-things-keep-spinning",
+  "path": "physics/mechanics/why-things-keep-spinning/",
+  "category": "physics",
+  "subtopic": "mechanics",
+  "stage": "senior",
+  "title": { "zh": "转动惯量、力矩和角动量：转起来的东西为什么停不下来", "en": "Torque, Moment of Inertia and Angular Momentum Explained" },
+  "desc": {
+    "zh": "陀螺为什么不会倒？花样滑冰收手为什么越转越快？用六个可以动手的模型讲清转动惯量是什么意思、转动惯量与力矩的关系、角动量守恒，从落下的猫、自行车一直讲到脉冲星。",
+    "en": "Why does a spinning top not fall over? Why does a skater speed up? Torque, moment of inertia and angular momentum explained with six labs, from cats to pulsars."
+  },
+  "tags": [
+    { "zh": "力学", "en": "Mechanics" },
+    { "zh": "转动", "en": "Rotation" },
+    { "zh": "角动量", "en": "Angular Momentum" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "moment-of-inertia",
+      "anchor": "#ch2",
+      "title": { "zh": "转动惯量的物理意义", "en": "Moment of inertia" },
+      "desc": { "zh": "每一小块的质量乘以它离轴距离的平方，全部加起来：说的是一样东西绕某根轴有多难转起来、有多难停下。圆圈 MR²，圆盘 ½MR²，细杆绕中点 ML²/12。", "en": "Add up mass times distance from the axis squared. The sum says how hard a body is to set turning or to stop. A ring has MR², a disc ½MR², a rod about its middle ML²/12." },
+      "aliases": { "zh": ["转动惯量是什么意思", "转动惯量公式", "圆盘的转动惯量", "为什么远一倍要算四倍"], "en": ["moment of inertia formula", "moment of inertia of a disk", "moment of inertia of a rod", "rotational inertia"] },
+      "relatedPages": ["why-bridges-stand", "how-electricity-reaches-you"]
+    },
+    {
+      "id": "angular-momentum-conservation",
+      "anchor": "#ch3",
+      "title": { "zh": "角动量守恒", "en": "Conservation of angular momentum" },
+      "desc": { "zh": "外面没有力矩，角动量就不变。收手时转动惯量变小，转速按比例变大；能量不守恒，多出来的是手臂做的功。", "en": "With no torque from outside, angular momentum stays the same. Pull the arms in and the spin gets faster; the energy grows by the work the arms do." },
+      "aliases": { "zh": ["角动量守恒通俗易懂的理解", "角动量是什么", "花样滑冰收手为什么转得快", "滑冰运动员为什么越转越快"], "en": ["angular momentum", "angular momentum conservation", "why do figure skaters spin faster when they pull in their arms", "ice skater spin physics"] },
+      "relatedPages": ["kepler-orbits", "how-the-solar-system-formed", "momentum-collision"]
+    },
+    {
+      "id": "torque-angular-acceleration",
+      "anchor": "#ch4",
+      "title": { "zh": "力矩改变转动：力矩 = 转动惯量 × 角加速度", "en": "Torque = moment of inertia × angular acceleration" },
+      "desc": { "zh": "力乘以离轴的距离就是力矩，它是角动量交接的快慢；它除以转动惯量，就是转速增加的快慢。", "en": "Force times distance from the axis is torque, the rate at which angular momentum is handed over. Divide it by the moment of inertia and you get how fast the spin speeds up." },
+      "aliases": { "zh": ["转动惯量与力矩的关系", "角加速度", "转动定律", "推门为什么要推离门轴远的地方"], "en": ["torque and angular acceleration", "angular acceleration", "Newton's second law for rotation", "torque equals I alpha"] },
+      "relatedPages": ["lever-pulley", "newton-laws", "how-an-engine-moves-a-car"]
+    },
+    {
+      "id": "rolling-without-slipping",
+      "anchor": "#ch5",
+      "title": { "zh": "滚动：圈和盘谁先到底", "en": "Rolling without slipping: ring against disc" },
+      "desc": { "zh": "滚下坡的加速度是 g sin θ ÷ (1 + k)，k 是转动惯量占 MR² 的倍数。质量和半径都约掉，盘总是赢过圈。", "en": "A body rolling downhill accelerates at g sin θ ÷ (1 + k), where k is its share of MR². Mass and radius cancel, and a disc always beats a ring." },
+      "aliases": { "zh": ["圆环和圆盘谁先滚到底", "纯滚动", "滚下斜坡谁更快"], "en": ["which rolls faster hoop or disk", "rolling down an incline", "rolling motion", "hoop vs disk race"] },
+      "relatedPages": ["mechanical-energy", "newton-laws"]
+    },
+    {
+      "id": "gyroscope-precession",
+      "anchor": "#ch6",
+      "title": { "zh": "陀螺为什么不倒：进动", "en": "Why a spinning top does not fall: precession" },
+      "desc": { "zh": "重量一直在扳陀螺，但轮边的每一块要过四分之一圈才显出效果，所以轴往旁边绕圈。快转时，绕圈的快慢 = 重量 × 力臂 ÷ (转动惯量 × 自转)。", "en": "The weight does try to tip a top, but each bit of the rim answers a quarter of a turn late, so the axle circles sideways. For fast spin the rate is weight × arm ÷ (moment of inertia × spin)." },
+      "aliases": { "zh": ["陀螺为什么不会倒", "陀螺进动", "进动", "岁差", "章动", "陀螺仪原理"], "en": ["why does a spinning top not fall over", "why do gyroscopes stay upright", "gyroscope", "precession", "nutation", "spinning top physics"] },
+      "relatedPages": ["how-we-see-inside-the-body", "how-calendars-keep-time"]
+    },
+    {
+      "id": "turning-without-torque",
+      "anchor": "#ch8",
+      "title": { "zh": "没有力矩也能转身：猫和反作用轮", "en": "Turning with zero angular momentum: cats and reaction wheels" },
+      "desc": { "zh": "身体能变形，就能在角动量一直为零的情况下转过一个角度；太空望远镜用电动机带动的轮子做同一件事。", "en": "A body that can change shape can turn round although its angular momentum stays zero. Space telescopes do a similar thing with electric wheels." },
+      "aliases": { "zh": ["猫为什么能翻身", "猫从高处落下为什么四脚着地", "反作用轮", "落猫问题"], "en": ["falling cat problem", "why do cats land on their feet", "cat righting reflex physics", "reaction wheel", "how do satellites turn in space"] },
+      "relatedPages": ["how-rockets-reach-orbit"]
+    },
+    {
+      "id": "rotation-frontier",
+      "anchor": "#ch11",
+      "title": { "zh": "转动的前沿：脉冲星为什么突然加速", "en": "The frontier of rotation: why pulsars glitch" },
+      "desc": { "zh": "船帆座脉冲星 55 年里 26 次突然加速，说明星体内部至少有百分之一点几的转动惯量藏着没跟着变慢。它在哪里、什么触发它，还不知道。", "en": "In 55 years the Vela pulsar has jumped to a faster spin 26 times. Something over 1% of its moment of inertia must be hidden inside. Where it sits and what sets it off is not known." },
+      "aliases": { "zh": ["脉冲星周期跃变", "脉冲星突然加速", "船帆座脉冲星"], "en": ["pulsar glitch", "Vela pulsar glitches", "why do pulsars glitch", "neutron star superfluid"] },
+      "relatedPages": ["how-stars-live-and-die"]
+    }
+  ]
+}
