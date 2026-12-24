@@ -6655,6 +6655,21 @@
       "path": "philosophy/mind/what-the-turing-test-shows/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "which-came-first-chicken-or-egg": {
+      "developer": "Claude Code",
+      "edition": "claude-code-which-came-first-chicken-or-egg-20261224",
+      "kind": "original",
+      "sourceRevision": "6c609729a0377bc96c2fe6dcbe067dc1cdd5a377",
+      "previousSourceRevision": "6c609729a0377bc96c2fe6dcbe067dc1cdd5a377",
+      "scope": {
+        "zh": "整篇长文从零编写：“先有鸡还是先有蛋”为什么难回答？；蛋比鸡早多少？；“鸡蛋”是鸡下的蛋，还是孵出鸡的蛋？；有没有“第一只鸡”？；没有第一只，怎么会有鸡？；鸡是从哪种鸟来的？；“蛋壳蛋白证明先有鸡”对吗？；互相需要的两样东西，怎样开始？；还有哪些事是“鸡生蛋、蛋生鸡”？；截至 2026 年 12 月，还有什么不清楚？；怎样用一句话回答孩子？",
+        "en": "Whole essay written from scratch: Why is “which came first” so hard to answer?; How much older are eggs than chickens?; Is a chicken egg laid by a chicken, or does it hatch one?; Was there ever a first chicken?; If there was no first chicken, how can there be chickens?; Which wild bird did chickens come from?; Does an eggshell protein prove the chicken came first?; How do two things that need each other get started?; What else is a chicken-and-egg problem?; What is still unknown in December 2026?; How do you answer a child in one sentence?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "philosophy/reasoning/which-came-first-chicken-or-egg/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

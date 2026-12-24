@@ -489,6 +489,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-you-cannot-divide-by-zero",
   "is-pascals-wager-a-good-bet",
   "what-the-turing-test-shows",
+  "which-came-first-chicken-or-egg",
   "scarcity-moves"
 ];
 
@@ -3622,6 +3623,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "可证伪性是说，一个说法得讲清什么结果会证明它错了。从波普尔讲到库恩和拉卡托斯，用水星、1919 年日食、大陆漂移的真实历史，看科学怎样在理论之间做选择，又怎样和伪科学分开。", en: "Falsifiability means a claim must say what would prove it wrong. From Popper to Kuhn, with real cases, see how science picks theories and how it differs from pseudoscience." },
     tags: [{ zh: "科学哲学", en: "Philosophy of Science" }, { zh: "科学史", en: "History of Science" }, { zh: "证据", en: "Evidence" }, { zh: "长文", en: "Long-form Essay" }],
     category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/how-science-decides/", created: "2026-12-23"
+  },
+  {
+    slug: "which-came-first-chicken-or-egg",
+    title: { zh: "先有鸡还是先有蛋？科学怎么回答", en: "Which Came First, the Chicken or the Egg? The Scientific Answer" },
+    desc: { zh: "先有鸡还是先有蛋？蛋比鸡早几亿年。如果只问“鸡蛋”，答案要看这个词的意思。动手拨一拨定义、看一群鸟慢慢变成鸡，再看 2010 年的“蛋壳蛋白”新闻到底说明了什么。", en: "What came first, the chicken or the egg? Eggs are hundreds of millions of years older. For a “chicken egg” the answer turns on what the words mean. See both answers for yourself." },
+    tags: [{ zh: "鸡与蛋", en: "Chicken or Egg" }, { zh: "哲学", en: "Philosophy" }, { zh: "进化", en: "Evolution" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/which-came-first-chicken-or-egg/", created: "2026-12-24"
   },
   {
     slug: "why-achilles-catches-the-tortoise",

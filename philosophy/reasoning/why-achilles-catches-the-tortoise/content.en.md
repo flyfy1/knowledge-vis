@@ -402,7 +402,7 @@ There are other routes. Contextualists say the standard for the word shifts whil
 
 The degree theory hides a further choice. How do you join many claims that are each almost true? Take 100 steps, each 0.99 true. Under Łukasiewicz’s rule every step costs 0.01, and after all of them {=ch6.luk} is left. If you multiply instead, {=ch6.prod} is left. Both rules are studied, and picking one is part of the theory. Nor is 0.99 a probability here: the sand is in front of you, and there is nothing to guess.
 
-A blurred boundary does not mean there is no difference, or that drawing a line is pointless. A doctor deciding on treatment needs a number, so one is set, and may be revised later; the blood pressure thresholds came about that way. A line drawn to get something done is different from a line that was there to be found. {.take}
+A blurred boundary does not mean there is no difference, or that drawing a line is pointless. A doctor deciding on treatment needs a number, so one is set, and may be revised later; the blood pressure thresholds came about that way. A line drawn to get something done is different from a line that was there to be found. Between wild birds and chickens there is no such line either; see [[which-came-first-chicken-or-egg#ch5|Which Came First, the Chicken or the Egg?, chapter 5]]. {.take}
 
 ## The Ship of Theseus: is it still the same ship? {#ch7}
 
