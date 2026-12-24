@@ -1,0 +1,126 @@
+{
+  "slug": "how-many-languages-are-there",
+  "kind": "essay",
+  "category": "language",
+  "subtopic": "change",
+  "stage": "senior",
+  "path": "language/change/how-many-languages-are-there/",
+  "tags": [
+    {
+      "zh": "语言数量",
+      "en": "Counting Languages"
+    },
+    {
+      "zh": "语言与方言",
+      "en": "Language or Dialect"
+    },
+    {
+      "zh": "语言多样性",
+      "en": "Language Diversity"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "created": "2026-12-24",
+  "layout": "essay",
+  "scripts": [
+    "data.js",
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224a",
+  "dynamicKeys": {
+    "u": [
+      "pct",
+      "kinds",
+      "of14",
+      "yr",
+      "ky",
+      "perky",
+      "more",
+      "less",
+      "top",
+      "yi",
+      "mil",
+      "weeks",
+      "months"
+    ],
+    "ch2.cv": [
+      "iso",
+      "glotto",
+      "all"
+    ],
+    "ch2.say": [
+      "zero",
+      "more",
+      "less",
+      "same"
+    ],
+    "ch3.p": [
+      "ms",
+      "bs",
+      "qu",
+      "hi",
+      "na",
+      "de",
+      "ru",
+      "da",
+      "kl",
+      "nv",
+      "ar",
+      "zh",
+      "ca",
+      "ja"
+    ],
+    "ch5.say": [
+      "still",
+      "zero",
+      "grow",
+      "even",
+      "shrink"
+    ],
+    "ch6.n": [
+      "hindi",
+      "bengali",
+      "marathi",
+      "telugu",
+      "tamil",
+      "gujarati",
+      "urdu",
+      "bhojpuri",
+      "kannada",
+      "odia",
+      "malayalam",
+      "punjabi",
+      "assamese"
+    ],
+    "ch6.say": [
+      "over",
+      "under"
+    ],
+    "ch8.say": [
+      "zero",
+      "all",
+      "under",
+      "over"
+    ],
+    "ch9.say": [
+      "fair",
+      "copy",
+      "hard",
+      "both"
+    ]
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ]
+}

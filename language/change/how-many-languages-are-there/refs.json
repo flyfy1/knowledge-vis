@@ -1,0 +1,91 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-many-languages-are-there",
+ "refs": [
+  {
+   "from": "ch3.p1",
+   "to": "how-languages-change",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch5.p1",
+   "to": "how-languages-change",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch5.p1",
+   "to": "how-languages-change",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "how-a-reactor-stays-critical",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "why-farming-began",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "how-lost-scripts-are-read",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "how-languages-change",
+   "anchor": null
+  },
+  {
+   "from": "ch7.p4",
+   "to": "how-languages-change",
+   "anchor": null
+  },
+  {
+   "from": "ch8.p5",
+   "to": "how-a-home-language-gets-lost",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "how-a-home-language-gets-lost",
+   "anchor": "ch9"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "how-languages-change",
+  "why-learning-a-language-is-hard",
+  "why-farming-began",
+  "why-a-few-words-do-most-of-the-work",
+  "how-lost-scripts-are-read",
+  "how-a-home-language-gets-lost"
+ ],
+ "bindings": [
+  "g.sign",
+  "o.gap",
+  "o.dis",
+  "c.vu",
+  "c.pg",
+  "l.trop",
+  "v.dbl",
+  "b.mean",
+  "b.gone",
+  "b.top",
+  "f.n",
+  "f.single",
+  "f.top",
+  "s.small",
+  "h.other",
+  "x.elcat",
+  "x.simons",
+  "x.slogan",
+  "a.asr"
+ ]
+}
