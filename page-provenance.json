@@ -203,14 +203,14 @@
       "developer": "Claude Code",
       "edition": "claude-code-photosynthesis-20261117",
       "kind": "original",
-      "sourceRevision": "67bc6af93a2a6aa77ad6cd43356bc09c404c90a9",
+      "sourceRevision": "ef956877aa3c6590ccce5234fd65c6b1cd6ec7e9",
       "scope": {
         "zh": "整课由 claude-opus-5-5 从零编写（2026-11-09 写在 variants/claude-code/photosynthesis/），2026-11-17 起取代本地址上的原版",
         "en": "Whole lesson written from scratch by claude-opus-5-5 (in variants/claude-code/photosynthesis/ on 2026-11-09); since 2026-11-17 it replaces the earlier lesson at this address"
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition in 95a55055eef9d8e068707f4bf168f877296f74e6 (variants/claude-code/photosynthesis/); promoted to this address in 5f94f8bcb61e0fa873d1e1899de188cdc86ffe5b after the comparison in specs/reviews/lesson-version-choice-20261117.md; self-checked, then independently reviewed 2026-11-17 by a separate Claude Code session (same model), specs/reviews/site-template-phase3c-review-20261117.md; no human or cross-model review yet; replaces the Codex revised edition codex-scroll-20261026",
       "path": "biology/cells/photosynthesis/index.html",
-      "previousSourceRevision": "2d6f3d5a088e88e25b4dadb4859ee343206ae288"
+      "previousSourceRevision": "67bc6af93a2a6aa77ad6cd43356bc09c404c90a9"
     },
     "frozen-bubble": {
       "developer": "Codex",
@@ -2868,7 +2868,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-atoms-stick-together-20261118",
       "kind": "original",
-      "sourceRevision": "5e8a4b158d18e24bc63150b62f0646d0de2a66c8",
+      "sourceRevision": "8d0bceeece099b035808a2ce091c48d63fad6248",
       "scope": {
         "zh": "整篇长文从零编写：箱中粒子与动能、H₂⁺ 化学键、往轨道里填电子与休克尔方法、从共价到离子与马德隆常数、能带、分子形状、分子间的弱力与分子动力学、结构决定性质、蛋白质折叠、2026 年 11 月的前沿、看到一样东西时问的四件事",
         "en": "Whole essay written from scratch: a particle in a box and kinetic energy, the H₂⁺ bond, filling orbitals and the Hückel method, from covalent to ionic and the Madelung constant, energy bands, molecular shape, weak forces between molecules and molecular dynamics, structure deciding properties, protein folding, the frontier in November 2026, four questions to ask of a material"
@@ -2876,7 +2876,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-fable-5-2) directly in the Markdown site template; the English text was translated by claude-haiku-5-5; reviewed independently on 2026-11-18 by a second Claude Code instance (claude-fable-5-2). See the page BRIEF.md and specs/reviews/why-atoms-stick-together-review-20261119.md.",
       "path": "chemistry/matter/why-atoms-stick-together/index.html",
       "originalSourceRevision": "351003c0230ce2ca5f99d400317319bc1c8ca8af",
-      "previousSourceRevision": "03ccf886194d4c594d60672d3695ded2417ab0fa"
+      "previousSourceRevision": "5e8a4b158d18e24bc63150b62f0646d0de2a66c8"
     },
     "what-quantum-computers-do": {
       "developer": "Claude Code",
@@ -3383,8 +3383,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-travels-through-empty-space-20261202",
       "kind": "original",
-      "sourceRevision": "ac99c76bb2542d7e872bb8a74bdb8202b8314fef",
-      "previousSourceRevision": "ca9db42acbc9d0582e8711f1b23a3d899e5870dc",
+      "sourceRevision": "e265b4808607c7317be603db26eb38f9c7e492f5",
+      "previousSourceRevision": "ac99c76bb2542d7e872bb8a74bdb8202b8314fef",
       "scope": {
         "zh": "整篇长文从零编写：真空里有东西：场；四条定律，和麦克斯韦补上的一项；波自己掉了出来；进了介质：慢下来，弹回去一部分；波是怎么被甩出来的：加速的电荷；波带着什么：能量、动量和方向；一条频谱，从无线电到伽马射线；大气只开了几扇窗；把信息放上去，再算它能传多远；把光关在玻璃丝里；口径决定清晰度：衍射和天线阵；前沿在哪（2026 年 11 月）；收尾：看任何一条无线或光链路，先问四件事",
         "en": "Whole essay written from scratch: Something Is in the Vacuum: Fields; Four Laws, and the Term Maxwell Added; The Wave Falls Out by Itself; Into a Material: Slower, and Partly Bounced Back; How a Wave Is Shaken Off: Accelerating Charges; What a Wave Carries: Energy, Momentum and Direction; One Spectrum, from Radio to Gamma Rays; The Atmosphere Opens Only a Few Windows; Putting Information On, and Working Out How Far It Goes; Holding Light Inside a Glass Thread; Aperture Decides Sharpness: Diffraction and Antenna Arrays; Where the Frontier Is (November 2026); Wrap-up: Four Questions to Ask First"
@@ -3428,8 +3428,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-which-way-reactions-go-20261202",
       "kind": "original",
-      "sourceRevision": "5e8a4b158d18e24bc63150b62f0646d0de2a66c8",
-      "previousSourceRevision": "f3feab81ab9363f897abebe3f088bb5e5d2c2c70",
+      "sourceRevision": "ef956877aa3c6590ccce5234fd65c6b1cd6ec7e9",
+      "previousSourceRevision": "5e8a4b158d18e24bc63150b62f0646d0de2a66c8",
       "scope": {
         "zh": "整篇长文从零编写：能量不是裁判；熵是在数排法；向周围借能量要付多少：玻尔兹曼因子；把总熵换成只看系统：吉布斯自由能；每种物质的那一份：化学势；Q、K 和平衡往哪边挪；多快是另一回事；把上坡的反应拖上去：耦合；合成氨：两头都不讨好；混还是不混：相分离；前沿在哪（2026 年 11 月）；收尾：看到一个反应，先问四件事",
         "en": "Whole essay written from scratch: Energy is not the judge; Entropy is counting arrangements; The cost of borrowing energy from the surroundings: the Boltzmann factor; Turning total entropy into a system-only quantity: Gibbs free energy ΔG; Each substance's share: chemical potential; Q, K and which way equilibrium shifts; How fast is a separate question; Pulling uphill reactions along: coupling; Ammonia synthesis: neither hot nor cold works; To mix or not: phase separation; Where the frontier is (November 2026); Closing: four questions to ask about any reaction"
@@ -3638,8 +3638,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-weather-is-forecast-20261202",
       "kind": "original",
-      "sourceRevision": "1bc51eaa467e682afcd0e4ae187121b7deeb12cc",
-      "previousSourceRevision": "201d6edad19053cd1e5bf51820e02138a3de941f",
+      "sourceRevision": "e265b4808607c7317be603db26eb38f9c7e492f5",
+      "previousSourceRevision": "1bc51eaa467e682afcd0e4ae187121b7deeb12cc",
       "scope": {
         "zh": "整篇长文从零编写：风为什么绕着低压转；冷暖空气相遇的地方；把大气切成格子往前算；今天的天气到底是什么样：把观测揉进模型；差之毫厘：可预报的期限；算五十遍：集合预报与「降水概率 70%」；台风的能量从哪来；前沿在哪（2026 年 12 月）：机器学习预报模型和传统模型",
         "en": "Whole essay written from scratch: Why wind circles a low; Where warm and cold air meet; Cutting the atmosphere into grid cells and stepping it forward; What the weather is right now: blending observations into the model; Small errors, large differences: the predictability limit; Running fifty times: ensemble forecasts and “70% chance of rain”; Where a typhoon gets its energy; Where the frontier is (December 2026): machine-learning weather models and traditional ones"
@@ -3964,7 +3964,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-computers-cannot-compute-20261210",
       "kind": "original",
-      "sourceRevision": "15f4cef8f189c779f58bccda5f49b07ac1536066",
+      "sourceRevision": "8d0bceeece099b035808a2ce091c48d63fad6248",
       "scope": {
         "zh": "整篇长文从零编写：什么是“计算”，有什么是永远算不出来的",
         "en": "Whole essay written from scratch: What Computing Is, and What Can Never Be Computed"
@@ -3973,7 +3973,7 @@
       "path": "computing/foundations/what-computers-cannot-compute/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "e3029bc78fce1081322e1212e97a2dd4c7cdaae5"
+      "previousSourceRevision": "15f4cef8f189c779f58bccda5f49b07ac1536066"
     },
     "how-habits-form": {
       "developer": "Claude Code",
@@ -4024,7 +4024,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-the-industrial-revolution-started-in-britain-20261210",
       "kind": "original",
-      "sourceRevision": "2da1a2e1736d3261ef66be929f926874166662fa",
+      "sourceRevision": "58dc74996194f75f90e9af00e2cc8042a6907a06",
       "scope": {
         "zh": "整篇长文从零编写：工业革命为什么先在英国发生",
         "en": "Whole essay written from scratch: Why the Industrial Revolution Began in Britain"
@@ -4033,7 +4033,7 @@
       "path": "history/economy/why-the-industrial-revolution-started-in-britain/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074"
+      "previousSourceRevision": "2da1a2e1736d3261ef66be929f926874166662fa"
     },
     "how-chinese-characters-work": {
       "developer": "Claude Code",
@@ -4054,7 +4054,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-exercise-changes-20261210",
       "kind": "original",
-      "sourceRevision": "36660f2a956f876b387dbf51406171f8d812e9e1",
+      "sourceRevision": "ef956877aa3c6590ccce5234fd65c6b1cd6ec7e9",
       "scope": {
         "zh": "整篇长文从零编写：运动到底改变了身体什么",
         "en": "Whole essay written from scratch: What Exercise Changes in the Body"
@@ -4063,7 +4063,7 @@
       "path": "health/body/what-exercise-changes/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "005592486453eb52f06cc23d53867dac5749f293"
+      "previousSourceRevision": "36660f2a956f876b387dbf51406171f8d812e9e1"
     },
     "how-to-read-a-medical-study": {
       "developer": "Claude Code",
@@ -4084,7 +4084,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-we-see-inside-the-body-20261210",
       "kind": "original",
-      "sourceRevision": "4c89227c1ef855f2e903ebf83af5d173b43efb67",
+      "sourceRevision": "e265b4808607c7317be603db26eb38f9c7e492f5",
       "scope": {
         "zh": "整篇长文从零编写：X 光、CT、B 超和核磁是怎么看见身体里面的",
         "en": "Whole essay written from scratch: How X-rays, CT, Ultrasound and MRI See Inside the Body"
@@ -4093,7 +4093,7 @@
       "path": "tech/medical/how-we-see-inside-the-body/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "005592486453eb52f06cc23d53867dac5749f293"
+      "previousSourceRevision": "4c89227c1ef855f2e903ebf83af5d173b43efb67"
     },
     "why-cooking-times-vary": {
       "developer": "Claude Code",
@@ -4364,8 +4364,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-dynasties-cycle-20261223",
       "kind": "original",
-      "sourceRevision": "02ef269ce0880e410dc738c275235e3a8df3b9bd",
-      "previousSourceRevision": "7151e17e3093fac9889f286d4347c382c361c024",
+      "sourceRevision": "58dc74996194f75f90e9af00e2cc8042a6907a06",
+      "previousSourceRevision": "02ef269ce0880e410dc738c275235e3a8df3b9bd",
       "scope": {
         "zh": "整篇长文从零编写：中国的王朝到底能活多久；人口增长会拖垮王朝吗；国家的税基是怎么流失的；什么是“精英过剩”；国家越复杂，越难维持吗；团结会一代一代消退吗；气候和瘟疫会让王朝灭亡吗；外敌是原因，还是最后一根稻草；“王朝周期”这个说法本身对吗；国家兴亡研究的前沿（2026）；读到“某国要衰落了”，该问什么",
         "en": "Whole essay written from scratch: How Long Did Chinese Dynasties Last?; Did Population Growth Bring Dynasties Down?; How Does a State Lose Its Tax Base?; What Is Elite Overproduction?; Do Complex Societies Collapse Under Their Own Weight?; Does Solidarity Fade With Each Generation?; Did Climate and Plague End Dynasties?; Were Invaders the Cause, or the Last Straw?; Is the Dynastic Cycle Real?; What Do Researchers Still Disagree About? (2026); \"Is This Country in Decline?\" Six Questions to Ask"
@@ -4439,8 +4439,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-the-black-death-changed-20261223",
       "kind": "original",
-      "sourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074",
-      "previousSourceRevision": "cbae98c357f91c5db642e1f884b09fde56c12d59",
+      "sourceRevision": "58dc74996194f75f90e9af00e2cc8042a6907a06",
+      "previousSourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074",
       "scope": {
         "zh": "整篇长文从零编写：黑死病是什么，从哪里来？；黑死病是怎么传播的：老鼠、跳蚤还是人？；黑死病传播得有多快？；黑死病到底死了多少人？；黑死病是怎么结束的？；为什么黑死病以后工资会上涨？；国王能用法律把工资压回去吗？；黑死病终结了封建制度吗？；黑死病时，为什么犹太人被当成替罪羊？；黑死病让欧洲变富了吗？西欧以外呢？；古 DNA 说清了什么，今天的疫情像它吗？",
         "en": "Whole essay written from scratch: What Was the Black Death, and Where Did It Start?; How Did the Black Death Spread: Rats, Fleas or People?; How Fast Did the Black Death Spread Across Europe?; How Many People Died in the Black Death?; How Did the Black Death End?; Why Did Wages Rise After the Black Death?; Could a King Push Wages Back Down by Law?; Did the Black Death End Feudalism?; Why Were Jews Blamed for the Black Death?; Did the Black Death Make Europe Rich? And Beyond Europe?; What Has Ancient DNA Settled, and Is a Modern Pandemic Like This?"
@@ -4514,8 +4514,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-bread-rises-20261223",
       "kind": "original",
-      "sourceRevision": "49cb613b85826475ec329958bb6b86b85c07cd67",
-      "previousSourceRevision": "1f466eb471b902ea6fec4b5db2183a9b153f1d9f",
+      "sourceRevision": "ef956877aa3c6590ccce5234fd65c6b1cd6ec7e9",
+      "previousSourceRevision": "49cb613b85826475ec329958bb6b86b85c07cd67",
       "scope": {
         "zh": "整篇长文从零编写：一团面从和面到出锅，经过了什么？；面筋是什么，非揉不可吗？；含水量是什么意思，该加多少水？；酵母是怎么让面团发起来的？；为什么我的面团发不起来？；酸面种和老面靠什么发？；进炉以后，面团为什么还会再胀一截？；面团是在几度变成面包的？；蒸和烤差在哪，馒头为什么没有脆皮？；还有什么没弄清，什么其实有争议？；这次失败了，怎么查原因？",
         "en": "Whole essay written from scratch: What happens to dough on its way to the table?; What is gluten, and do you have to knead?; What does dough hydration mean, and how much water do you need?; How does yeast make bread rise?; Why is my dough not rising?; How does sourdough rise without added yeast?; What is oven spring? Why does bread jump up in the oven?; At what temperature does dough turn into bread?; Steaming or baking: why do steamed buns have no crust?; What is still unknown, and what do bakers argue about?; Why did my bread fail?"
@@ -4694,8 +4694,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-spicy-is-not-a-taste-20261223",
       "kind": "original",
-      "sourceRevision": "df392b3c25ed574c0a3bf252019c0a4f86d84b4b",
-      "previousSourceRevision": "b809b32daa8c5977108c9deb5e8fd6888303cfc5",
+      "sourceRevision": "58dc74996194f75f90e9af00e2cc8042a6907a06",
+      "previousSourceRevision": "df392b3c25ed574c0a3bf252019c0a4f86d84b4b",
       "scope": {
         "zh": "整篇长文从零编写：辣是味觉吗？；辣椒素是什么，为什么吃着会觉得烫？；花椒的麻、薄荷的凉、芥末的冲，也是辣吗？；辣度是怎么量的？史高维尔单位是什么；辣椒加倍，辣会加倍吗？；太辣了，喝什么解辣？牛奶真的有用吗；能吃辣是练出来的吗？；明明是疼，为什么有人爱吃辣？中国人又是怎么吃上辣的；吃辣对身体好不好？会不会得胃溃疡；关于辣，还有什么没弄清？；怎么看懂辣度标签，把一道菜调到刚好？",
         "en": "Whole essay written from scratch: Is spicy a taste?; What is capsaicin, and why does it feel hot?; Are Sichuan pepper, mint and mustard spicy too?; What does the Scoville scale measure?; Does twice the chilli burn twice as much?; Does milk help with spicy food, or water, or sugar?; Can you build up a tolerance to spicy food?; Why do people like spicy food, and how did chillies reach China?; Is spicy food bad for you, or good?; What don't we know yet about spiciness?; How do you read a heat label and get a dish just right?"
@@ -4709,8 +4709,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-farming-began-20261223",
       "kind": "original",
-      "sourceRevision": "94c3eb0c17b44767aed153acbc32cd1660f32f6f",
-      "previousSourceRevision": "5aa906ce07e5672c176c6e996b8d238ec82b41d7",
+      "sourceRevision": "58dc74996194f75f90e9af00e2cc8042a6907a06",
+      "previousSourceRevision": "94c3eb0c17b44767aed153acbc32cd1660f32f6f",
       "scope": {
         "zh": "整篇长文从零编写：人类什么时候开始种地，我们又怎么知道？；种地比采集更轻松吗？；是气候变化让人开始种地的吗？；野草是怎么变成庄稼的？；为什么只有少数动植物被驯化？；水稻起源于哪里，农业又在哪些地方独立出现？；农业是不是一个错误：它让人更不健康了吗？；既然不一定更好，为什么不回头？；农业是怎么传开的：人走过去，还是主意传过去？；新石器革命的原因：五种解释，各差哪一块？；还有什么没有答案？",
         "en": "Whole essay written from scratch: When Did Humans Start Farming, and How Do We Know?; Was Farming Easier Than Hunting and Gathering?; Did Climate Change Cause Farming?; How Did Wild Plants Become Crops?; Why Were So Few Plants and Animals Domesticated?; Where Did Farming Begin, and Where Does Rice Come From?; Was Agriculture a Mistake? Did Farming Make People Less Healthy?; Why Didn't People Go Back to Foraging?; How Did Farming Spread: Did Farmers Move, or Ideas?; What Caused the Neolithic Revolution? Five Explanations; What Do We Still Not Know About the Origins of Agriculture?"
@@ -4859,8 +4859,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-is-the-golden-ratio-real-20261223",
       "kind": "original",
-      "sourceRevision": "95b4a147c5cb91f13032989e16b779c088e8176d",
-      "previousSourceRevision": "fbf2fea3ebd71e4330fa4e65161678110adada0f",
+      "sourceRevision": "8d0bceeece099b035808a2ce091c48d63fad6248",
+      "previousSourceRevision": "95b4a147c5cb91f13032989e16b779c088e8176d",
       "scope": {
         "zh": "整篇长文从零编写：黄金分割比例是多少，怎么算出来的？；黄金分割为什么是无理数？它有多“无理”？；斐波那契数列的规律，为什么会通向黄金分割？；五边形里为什么也有黄金分割？；斐波那契数列在自然界里真的存在吗？先数向日葵；植物不会算数，怎么找到 137.5°？；鹦鹉螺壳是黄金螺旋吗？；帕特农神庙和金字塔里有黄金分割吗？；黄金矩形真的更好看吗？脸也有黄金比例吗？；设计里谁真的用了黄金分割？还有什么没弄清楚？；看到“黄金比例”的说法，怎么自己检验？",
         "en": "Whole essay written from scratch: What is the golden ratio, and how do you calculate it?; Why is the golden ratio irrational, and how irrational is it?; Fibonacci sequence and golden ratio: why does one lead to the other?; Why is there a golden ratio in the pentagon?; Is the Fibonacci sequence really in nature? Start by counting sunflowers; How does a plant find 137.5° without doing arithmetic?; Is the nautilus shell a golden spiral?; Is the golden ratio in the Parthenon and the pyramids?; Are golden rectangles really more beautiful? And golden ratio faces?; Who really uses the golden ratio in design, and what is still unknown?; How can you check a golden ratio claim yourself?"
@@ -5024,8 +5024,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-genes-become-traits-20261223",
       "kind": "original",
-      "sourceRevision": "6b981988f33e3d77365e9677fd61e112d34d19f0",
-      "previousSourceRevision": "d0b0e1f6388f8de606562dc9a761ae54f5c69051",
+      "sourceRevision": "4f4e0805d7c3a3ff94250ecf1226bc4aebb37279",
+      "previousSourceRevision": "6b981988f33e3d77365e9677fd61e112d34d19f0",
       "scope": {
         "zh": "整篇长文从零编写：从 DNA 到性状，中间经过什么？；每个细胞的 DNA 都一样，为什么长得不同？；基因是怎么打开和关上的？；眼睛颜色、卷舌头，是一个基因决定的吗？；为什么身高是一条钟形曲线，而不是几个档次？；全基因组关联分析找到了什么，找不到什么？；遗传率 80% 是什么意思？身高有多少由遗传决定？；环境能改变基因吗？表观遗传会传给孩子吗？；基因检测准吗？风险分说明什么？；还有哪些不知道？；“科学家发现了某某基因”，这种新闻怎么读？",
         "en": "Whole essay written from scratch: How do genes determine traits? From DNA to RNA to protein; What is gene expression, and why do cells with the same DNA look different?; How are genes turned on and off?; Is eye colour controlled by one gene? What about tongue rolling?; What is a polygenic trait, and why is height a bell curve?; What is a GWAS, and what can it find?; What does heritability mean, and how much of height is genetic?; Can your environment change your genes? Is epigenetics inherited?; Are genetic tests accurate? What a polygenic risk score means; What do we still not know?; How to read a headline that says “scientists find the gene for…”"
@@ -5141,8 +5141,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-gps-finds-you-20261223",
       "kind": "original",
-      "sourceRevision": "f89671b749a032da9677f0fe61b5e22f336745d5",
-      "previousSourceRevision": "2b9e2ad5597a16c30917635d93d80d0d6c45fa60",
+      "sourceRevision": "e265b4808607c7317be603db26eb38f9c7e492f5",
+      "previousSourceRevision": "f89671b749a032da9677f0fe61b5e22f336745d5",
       "scope": {
         "zh": "整篇长文从零编写：GPS 是怎么定位的？；GPS 为什么需要四颗卫星？；信号比噪声还弱，手机怎么收到？；卫星挤在一边，误差为什么会放大？；GPS 的精度到底是多少米？；高楼之间，定位为什么会漂移？；GPS 真的需要相对论吗？每天错 11 公里是怎么回事？；室内和隧道里，手机靠什么定位？；卫星知道我在哪吗？信号能被干扰或伪造吗？；北斗和 GPS 有什么不同？还能更准吗？（2026 年 12 月）；手机定位漂移怎么办？",
         "en": "Whole essay written from scratch: How does GPS work?; Why does GPS need 4 satellites?; How does a phone hear a signal weaker than the noise?; Why do bunched satellites make the error bigger?; How accurate is GPS?; Why is GPS wrong between tall buildings?; Does GPS really need relativity? Where does \"11 km a day\" come from?; How does your phone find you indoors and in tunnels?; Can GPS satellites track you? Can GPS be jammed or faked?; How do BeiDou, Galileo and GLONASS differ from GPS, and can they get better? (December 2026); What should you do when your location is wrong?"
@@ -5261,8 +5261,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-money-changed-shape-20261224",
       "kind": "original",
-      "sourceRevision": "9c9370aac3e8374b4b93846b4bd168d9e56b1ed8",
-      "previousSourceRevision": "d586784707971c908d5d8398fe69e97ba2e88c88",
+      "sourceRevision": "58dc74996194f75f90e9af00e2cc8042a6907a06",
+      "previousSourceRevision": "9c9370aac3e8374b4b93846b4bd168d9e56b1ed8",
       "scope": {
         "zh": "整篇长文从零编写：货币是从以物易物来的吗？；人们为什么用贝壳、粮食和称重的白银当钱？；世界上最早的硬币是谁造的？；统治者怎么靠减成色赚钱？；劣币驱逐良币是什么意思，什么时候不成立？；世界上最早的纸币为什么出现在四川？；宋、元、明的纸币为什么都贬值了？；全世界的白银为什么流向中国？；金本位是怎么运作的？；不挂钩黄金以后，钱靠什么支撑？；人们凭什么相信一种钱？",
         "en": "Whole essay written from scratch: Did Barter Come Before Money?; Why Did People Use Shells, Grain and Weighed Silver?; Who Made the First Coins?; How Did Rulers Gain by Thinning the Coinage?; What Is Gresham's Law, and When Does It Fail?; Why Did Paper Money Begin in Sichuan?; Why Did Song, Yuan and Ming Paper Money Fail?; Why Did the World's Silver Flow to China?; How Did the Gold Standard Work?; What Backs Money Now That Gold Is Gone?; What Makes People Trust Any Kind of Money?"
@@ -5363,7 +5363,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-meiosis-20261224",
       "kind": "original",
-      "sourceRevision": "982a1d22b646e1acdb88d640f5213d0dbdf3351a",
+      "sourceRevision": "4f4e0805d7c3a3ff94250ecf1226bc4aebb37279",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；定义与算例、人的细胞各时期数目表、与有丝分裂的对比表、各节直接答案、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the definition and example, the table of counts for a human cell, the comparison with mitosis, the direct answers and the questions are new, by claude-opus-5-6"
@@ -5371,7 +5371,8 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (5be143ece157f0560b0f4a2ef5c98e4ce3bfc8ab, variants/claude-code/meiosis/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a definition, a table of counts at each stage of a human cell, a comparison table with mitosis, direct answers and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
       "path": "biology/cells/meiosis/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)",
+      "previousSourceRevision": "982a1d22b646e1acdb88d640f5213d0dbdf3351a"
     },
     "mass-conservation": {
       "developer": "Claude Code",
@@ -5405,7 +5406,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-polygon-angles-20261224",
       "kind": "original",
-      "sourceRevision": "7566dbf250f910dd9a70b0574d928297d9834339",
+      "sourceRevision": "8d0bceeece099b035808a2ce091c48d63fad6248",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；公式的直接答案、四边形、正多边形角度表与反求边数、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct answer with the formula, the quadrilateral, the table of regular polygons with finding the number of sides, and the questions are new, by claude-opus-5-6"
@@ -5413,13 +5414,14 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (6596778d136cbf25058bc1fcb223f4110fe65b95, variants/claude-code/polygon-angles/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added the formula as a direct answer, the quadrilateral, a table of regular polygons with finding the number of sides, and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
       "path": "math/geometry/polygon-angles/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)",
+      "previousSourceRevision": "7566dbf250f910dd9a70b0574d928297d9834339"
     },
     "doppler-effect": {
       "developer": "Claude Code",
       "edition": "claude-code-doppler-effect-20261224",
       "kind": "original",
-      "sourceRevision": "459cb35fef83624f2c25216f2edfabb06937deb8",
+      "sourceRevision": "e265b4808607c7317be603db26eb38f9c7e492f5",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；直接答案、斜向运动与血流测速算例、公式表与例题、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct answer, motion at an angle with the blood-flow example, the table of formulas with examples, and the questions are new, by claude-opus-5-6"
@@ -5427,7 +5429,8 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (12c2becad8e15d9b7748f9cc3b5673cf34adbc24, variants/claude-code/doppler-effect/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a direct answer, motion at an angle with a blood-flow example, a table of formulas with worked examples, and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
       "path": "physics/waves/doppler-effect/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)",
+      "previousSourceRevision": "459cb35fef83624f2c25216f2edfabb06937deb8"
     },
     "conic-sections": {
       "developer": "Claude Code",
@@ -5576,8 +5579,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-bacteria-beat-antibiotics-20261224",
       "kind": "original",
-      "sourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
-      "previousSourceRevision": "1ca5bc852171a69e3b3edff9851bea7b20b41f86",
+      "sourceRevision": "4f4e0805d7c3a3ff94250ecf1226bc4aebb37279",
+      "previousSourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
       "scope": {
         "zh": "整篇长文从零编写：细菌是什么，和病毒差在哪？；抗生素打的是细菌的哪几个地方？；耐药是用了药才产生的吗？；细菌靠什么躲过抗生素？；耐药基因怎么在细菌之间传？；为什么用药越多，耐药越多？；抗生素一定要吃完一个疗程吗？；医院、农场和河流，各占多少责任？；为什么新的抗生素这么少？；噬菌体能代替抗生素吗？还有哪些新办法？；拿到一张抗生素处方，该问什么？",
         "en": "Whole essay written from scratch: What is the difference between bacteria and viruses?; What do antibiotics attack in bacteria?; Do antibiotics cause resistance, or was it there before?; How do bacteria resist antibiotics? Four ways; How do resistance genes spread between bacteria?; Why does using antibiotics more lead to more resistance?; Do you have to finish a course of antibiotics?; How do hospitals, farms and rivers spread resistance?; Why are there so few new antibiotics?; Can phages replace antibiotics? What else is being tried?; What should you ask when you are prescribed antibiotics?"
@@ -6174,7 +6177,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-membrane-transport-20261224",
       "kind": "original",
-      "sourceRevision": "212641ce3262bae9396e68bbfc57dc6b981bdf92",
+      "sourceRevision": "ef956877aa3c6590ccce5234fd65c6b1cd6ec7e9",
       "scope": {
         "zh": "扩散、载体、细胞大小、渗透、钠钾泵五个实验及其模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；对比表、通透性表、植物细胞、尿素与等渗、协同转运、例题、问答由 claude-opus-5-6 新写",
         "en": "The five labs on diffusion, carriers, cell size, osmosis and the sodium pump, with their models, written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 they replace the earlier lesson at this address, merged and revised by claude-opus-5-6; the comparison and permeability tables, plant cell, urea and tonicity, cotransport, worked examples and questions are new, by claude-opus-5-6"
@@ -6182,13 +6185,14 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (9a17380e7278123ec9a93f708f2d28ecaf750c77, variants/claude-code/membrane-transport/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added sections, tables, examples and questions; compared with both older editions and fact-checked on 2026-12-24 by a separate Claude agent, corrections applied by the author",
       "path": "biology/cells/membrane-transport/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)",
+      "previousSourceRevision": "212641ce3262bae9396e68bbfc57dc6b981bdf92"
     },
     "what-the-columbian-exchange-changed": {
       "developer": "Claude Code",
       "edition": "claude-code-what-the-columbian-exchange-changed-20261224",
       "kind": "original",
-      "sourceRevision": "84ee6a0b4f32f2b5397fe7d987f0a40b1139b947",
+      "sourceRevision": "58dc74996194f75f90e9af00e2cc8042a6907a06",
       "previousSourceRevision": "84ee6a0b4f32f2b5397fe7d987f0a40b1139b947",
       "scope": {
         "zh": "整篇长文从零编写：1492 年以前，美洲有什么？；哥伦布大交换交换了什么？；为什么疾病主要传向美洲？；1492 年以后美洲原住民死了多少人？；只是因为病毒吗？；大西洋奴隶贸易为什么也是哥伦布大交换的一部分？；一公顷土豆能养活多少人？；玉米、红薯和辣椒怎样改变了中国？；只种一个品种有多危险：爱尔兰的土豆；梅毒来自美洲吗？哥伦布大交换让地球变冷了吗？；看到“某种作物改变了世界”，该怎么问？",
@@ -6203,7 +6207,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-radar-works-20261224",
       "kind": "original",
-      "sourceRevision": "574926845e0f9a041c29b8b4b76414ee14707e6d",
+      "sourceRevision": "e265b4808607c7317be603db26eb38f9c7e492f5",
       "previousSourceRevision": "574926845e0f9a041c29b8b4b76414ee14707e6d",
       "scope": {
         "zh": "整篇长文从零编写：雷达是怎么工作的？；为什么远一倍，回波只剩十六分之一？；比噪声还弱的回波，雷达怎么听见？；两个目标挨得很近，雷达怎么分开？；雷达怎么测速度？为什么看得远就测不快？；雷达怎么估算雨量，为什么常常不准？；汽车上的雷达和倒车\"雷达\"是一回事吗？；卫星怎么用雷达看出地面动了几厘米？；雷达是谁发明的？；雷达的辐射对人有害吗？；雷达接下来往哪里走？怎么看懂一张雷达图？",
@@ -6218,7 +6222,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-cells-divide-20261224",
       "kind": "original",
-      "sourceRevision": "958c4ca7a550c771b28464f047188a0595f6bf63",
+      "sourceRevision": "4f4e0805d7c3a3ff94250ecf1226bc4aebb37279",
       "previousSourceRevision": "958c4ca7a550c771b28464f047188a0595f6bf63",
       "scope": {
         "zh": "整篇长文从零编写：细胞为什么要分裂，而不是一直长大？；细胞周期分为哪几个时期？为什么要先复制？；染色体怎样平均分到两个细胞？；纺锤丝怎么找到每一条染色体？；还差一条没挂上，细胞怎么知道要等？；有丝分裂的几个时期，各有什么特点？；细胞质怎么分开？动物、植物和细菌有什么不同？；谁说“可以开始了”？；减数分裂为什么会分错？和妈妈的年龄有什么关系？；身体每天换掉几千亿个细胞，为什么没有越长越大？；前沿在哪里？怎么在显微镜下认出各个时期？",
@@ -6233,7 +6237,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-cells-make-energy-20261224",
       "kind": "original",
-      "sourceRevision": "",
+      "sourceRevision": "ef956877aa3c6590ccce5234fd65c6b1cd6ec7e9",
       "previousSourceRevision": "",
       "scope": {
         "zh": "整篇长文从零编写：细胞呼吸和喘气是一回事吗？；为什么不一把火把糖烧掉？ATP 又放出了什么？；第一步：不用氧，怎么把糖切成两半？；第二步：呼出的二氧化碳是从哪来的？；第三步：电子往下走，质子为什么往外推？；第四步：ATP 合酶真的在转吗？；一个葡萄糖到底能换几个 ATP：38、36、32 还是 30？；没有氧，细胞怎么办？乳酸是坏东西吗？；脂肪为什么更顶用？蛋白质和酒精呢？；线粒体从哪里来？还有什么没弄清？（2026 年 12 月）；一口气看完整条路：“提高代谢”的话站得住吗？",
@@ -6248,7 +6252,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-which-shapes-tile-a-floor-20261224",
       "kind": "original",
-      "sourceRevision": "2926b3efb6a2d4863be5199f27463d7cc351b5ac",
+      "sourceRevision": "8d0bceeece099b035808a2ce091c48d63fad6248",
       "previousSourceRevision": "2926b3efb6a2d4863be5199f27463d7cc351b5ac",
       "scope": {
         "zh": "整篇长文从零编写：什么叫密铺？砖角碰头的地方要满足什么？；为什么任意三角形、任意四边形都能密铺？；哪些五边形能密铺？是谁找到的？；怎么把方砖改成一条鱼？；为什么花纹只有 17 种？；为什么重复的花纹里没有五重对称？；彭罗斯密铺是什么？；准晶和伊斯兰古花纹，跟它有什么关系？；“帽子”是什么？为什么它永远铺不出重复？；前沿：关于密铺，还有哪些问题没人会？（2026 年 12 月）；怎么自己设计一幅密铺图案？",
