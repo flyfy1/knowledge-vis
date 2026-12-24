@@ -30,6 +30,8 @@ module.exports = {
     'combustion-triangle': { 0: 0, 1: 2, 2: 1, 3: 3, 4: 4, 5: 5 },
     'compound-interest': { 0: 0, 1: 2, 2: 1, 3: 3, 4: 4, 5: 5, 6: 6 },
     'conic-sections': { 0: 0, 1: 6, 2: 2, 3: 1, 4: 3, 5: 5 },
+    // the merged lesson is this edition's seven steps in their own order, so every number still fits
+    'cosmology-expansion': SAME,
     'contour-lines': { 0: 0, 1: 6, 2: 1, 3: 2, 4: 2, 5: 3, 6: 5 },
     'day-night-rotation': { 0: 1, 1: 2, 2: 3, 3: 7, 4: 6, 5: 5 },
     'decision-trees': { 0: 6, 1: 0, 2: 1, 3: 2, 4: 3, 5: 7, 6: 5 },

@@ -286,11 +286,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "cosmology-expansion",
-  "original": "cosmology-expansion",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "distributed-systems",
   "original": "distributed-systems",
   "model": "claude-opus-5-5"

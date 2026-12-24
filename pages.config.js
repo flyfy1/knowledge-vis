@@ -1398,11 +1398,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "cosmology-expansion",
-    title: { zh: "宇宙膨胀 · 空间本身在变大", en: "Cosmic Expansion · Space Itself Gets Larger" },
-    desc: { zh: "拖动尺度因子、哈勃常数和红移，沿着 d=aχ、v=H₀d、λ=(1+z)λ₀ 读懂膨胀宇宙。", en: "Tune the scale factor, Hubble constant and redshift to read an expanding universe through d=aχ, v=H₀d and λ=(1+z)λ₀." },
-    tags: [{ zh: "尺度因子", en: "Scale Factor" }, { zh: "哈勃定律", en: "Hubble Law" }, { zh: "红移", en: "Redshift" }],
-    category: "earth", subtopic: "astronomy", stage: "university", status: "live", path: "earth/astronomy/cosmology-expansion/", created: "2026-10-29",
-    editions: { "claude-code": "variants/claude-code/cosmology-expansion/" }
+    title: { zh: "宇宙膨胀：哈勃定律、红移和宇宙年龄怎么算", en: "Cosmic Expansion: Hubble’s Law, Redshift and the Age of the Universe" },
+    desc: { zh: "宇宙膨胀是什么意思：星系之间的距离按同一个比例变长。哈勃定律 v = H₀d 怎么来的、红移 1 + z = 1/a 怎么算、宇宙年龄约 138 亿年怎么推出来，附 z = 0.1 的算例、三种距离的区别和常见问答。", en: "What cosmic expansion means: every distance between galaxies grows by the same factor. Where Hubble’s law v = H₀d comes from, how redshift gives 1 + z = 1/a, how the age of the universe follows, with a worked example at z = 0.1, the three kinds of distance and a short Q&A." },
+    tags: [{ zh: "哈勃定律", en: "Hubble Law" }, { zh: "红移", en: "Redshift" }, { zh: "宇宙年龄", en: "Age of the Universe" }],
+    category: "earth", subtopic: "astronomy", stage: "university", status: "live", path: "earth/astronomy/cosmology-expansion/", created: "2026-10-29"
   },
   {
     slug: "distributed-systems",

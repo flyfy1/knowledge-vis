@@ -294,7 +294,9 @@ keeps them. Shared files (`../../../site-nav.js`, `search/concept-search.js`, �
 gives them. `page-provenance.css` sits at the repo root and every page links it with `../` steps, which the
 own-file pattern skips, so 411 of the 425 pages that load it carried no key at all (measured 2026-12-24, on the
 built pages and live). `keyRootShared` in `scripts/lib/template.cjs` now hashes it from the root file, and
-`tests/cache-keys.cjs` checks that key exactly on every page this build owns, by presence elsewhere. (An
+`tests/cache-keys.cjs` checks that key exactly on the pages this build owns — 286 of them (measured 2026-12-24).
+It checks nothing on the roughly 125 further pages that load the file without a key, because their folders are not
+built here; they keep the unkeyed address until their own builder is taught the key. (An
 earlier version of this paragraph named `i18n.shell.js` and `page.css` as the unkeyed files. That was wrong:
 `i18n.shell.js` is a build source, named in the GENERATED comment of 184 pages and loaded by none, and no page
 loads a `page.css` either — the layout inlines it.)

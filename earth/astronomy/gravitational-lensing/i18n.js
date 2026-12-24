@@ -164,13 +164,14 @@ const STR = {
     "site.crumb.cat": "地球与太空",
     "site.crumb.sub": "天文",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../gravity-orbits/\">万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走</a>：<a href=\"../gravity-orbits/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../gravity-orbits/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.2": "<a href=\"../what-dark-matter-is/\">暗物质是什么，和暗能量有什么区别</a>：<a href=\"../what-dark-matter-is/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step4\">本页第 4 步</a>；<a href=\"../what-dark-matter-is/#ch12\">该文第 12 章</a> → <a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.3": "<a href=\"../what-is-a-black-hole/\">黑洞到底是什么</a>：<a href=\"../what-is-a-black-hole/#ch7\">该文第 7 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../what-is-a-black-hole/#ch10\">该文第 10 章</a>",
-    "site.bl.4": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>：<a href=\"../../../philosophy/reasoning/how-science-decides/#ch4\">该文第 4 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.5": "<a href=\"../../../physics/modern/how-gravity-bends-time/\">广义相对论：质量怎么让时间变慢、让空间弯曲</a>：<a href=\"../../../physics/modern/how-gravity-bends-time/#ch8\">该文第 8 章</a>",
-    "site.bl.6": "<a href=\"../../../physics/modern/relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../../../physics/modern/relativity/#step9\">该课第 9 步</a>",
-    "site.bl.7": "<a href=\"../../../physics/optics/lens/\">凸透镜成像规律：表格、光路图、公式与例题</a>：<a href=\"../../../physics/optics/lens/#step7\">该课第 7 步</a>"
+    "site.bl.1": "<a href=\"../cosmology-expansion/\">宇宙膨胀：哈勃定律、红移和宇宙年龄怎么算</a>：<a href=\"../cosmology-expansion/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.2": "<a href=\"../gravity-orbits/\">万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走</a>：<a href=\"../gravity-orbits/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../gravity-orbits/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.3": "<a href=\"../what-dark-matter-is/\">暗物质是什么，和暗能量有什么区别</a>：<a href=\"../what-dark-matter-is/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step4\">本页第 4 步</a>；<a href=\"../what-dark-matter-is/#ch12\">该文第 12 章</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.4": "<a href=\"../what-is-a-black-hole/\">黑洞到底是什么</a>：<a href=\"../what-is-a-black-hole/#ch7\">该文第 7 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../what-is-a-black-hole/#ch10\">该文第 10 章</a>",
+    "site.bl.5": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>：<a href=\"../../../philosophy/reasoning/how-science-decides/#ch4\">该文第 4 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.6": "<a href=\"../../../physics/modern/how-gravity-bends-time/\">广义相对论：质量怎么让时间变慢、让空间弯曲</a>：<a href=\"../../../physics/modern/how-gravity-bends-time/#ch8\">该文第 8 章</a>",
+    "site.bl.7": "<a href=\"../../../physics/modern/relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../../../physics/modern/relativity/#step9\">该课第 9 步</a>",
+    "site.bl.8": "<a href=\"../../../physics/optics/lens/\">凸透镜成像规律：表格、光路图、公式与例题</a>：<a href=\"../../../physics/optics/lens/#step7\">该课第 7 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -335,13 +336,14 @@ const STR = {
     "site.crumb.cat": "Earth & Space",
     "site.crumb.sub": "Astronomy",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../gravity-orbits/\">Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape</a>: <a href=\"../gravity-orbits/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../gravity-orbits/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.2": "<a href=\"../what-dark-matter-is/\">What Is Dark Matter? Dark Matter vs Dark Energy</a>: <a href=\"../what-dark-matter-is/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step4\">this page step 4</a>; <a href=\"../what-dark-matter-is/#ch12\">its chapter 12</a> → <a href=\"#step5\">this page step 5</a>",
-    "site.bl.3": "<a href=\"../what-is-a-black-hole/\">What Is a Black Hole, Really?</a>: <a href=\"../what-is-a-black-hole/#ch7\">its chapter 7</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../what-is-a-black-hole/#ch10\">its chapter 10</a>",
-    "site.bl.4": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>: <a href=\"../../../philosophy/reasoning/how-science-decides/#ch4\">its chapter 4</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.5": "<a href=\"../../../physics/modern/how-gravity-bends-time/\">General Relativity Explained: How Mass Bends Space and Time</a>: <a href=\"../../../physics/modern/how-gravity-bends-time/#ch8\">its chapter 8</a>",
-    "site.bl.6": "<a href=\"../../../physics/modern/relativity/\">Special Relativity and Time Dilation, Explained Visually</a>: <a href=\"../../../physics/modern/relativity/#step9\">its step 9</a>",
-    "site.bl.7": "<a href=\"../../../physics/optics/lens/\">Convex Lens Images: Ray Diagrams, Table and Lens Formula</a>: <a href=\"../../../physics/optics/lens/#step7\">its step 7</a>"
+    "site.bl.1": "<a href=\"../cosmology-expansion/\">Cosmic Expansion: Hubble’s Law, Redshift and the Age of the Universe</a>: <a href=\"../cosmology-expansion/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.2": "<a href=\"../gravity-orbits/\">Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape</a>: <a href=\"../gravity-orbits/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../gravity-orbits/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.3": "<a href=\"../what-dark-matter-is/\">What Is Dark Matter? Dark Matter vs Dark Energy</a>: <a href=\"../what-dark-matter-is/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step4\">this page step 4</a>; <a href=\"../what-dark-matter-is/#ch12\">its chapter 12</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.4": "<a href=\"../what-is-a-black-hole/\">What Is a Black Hole, Really?</a>: <a href=\"../what-is-a-black-hole/#ch7\">its chapter 7</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../what-is-a-black-hole/#ch10\">its chapter 10</a>",
+    "site.bl.5": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>: <a href=\"../../../philosophy/reasoning/how-science-decides/#ch4\">its chapter 4</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.6": "<a href=\"../../../physics/modern/how-gravity-bends-time/\">General Relativity Explained: How Mass Bends Space and Time</a>: <a href=\"../../../physics/modern/how-gravity-bends-time/#ch8\">its chapter 8</a>",
+    "site.bl.7": "<a href=\"../../../physics/modern/relativity/\">Special Relativity and Time Dilation, Explained Visually</a>: <a href=\"../../../physics/modern/relativity/#step9\">its step 9</a>",
+    "site.bl.8": "<a href=\"../../../physics/optics/lens/\">Convex Lens Images: Ray Diagrams, Table and Lens Formula</a>: <a href=\"../../../physics/optics/lens/#step7\">its step 7</a>"
   }
 };
 let currentLang = 'en';
