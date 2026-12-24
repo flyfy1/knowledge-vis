@@ -1802,6 +1802,16 @@ chapters.push(
   ['光线偏折', 'why does gravity bend light', GRAVT + '#ch8'],
   ['量子引力', 'quantum gravity', GRAVT + '#ch11'],
 );
+// how-leverage-cuts-both-ways (2026-12-24, investment/portfolio).
+const LEVER = 'investment/portfolio/how-leverage-cuts-both-ways/';
+chapters.push(
+  ['杠杆倍数怎么算', 'leverage ratio explained', LEVER + '#ch1'],
+  ['爆仓是什么意思', 'what is a margin call', LEVER + '#ch3'],
+  ['爆仓概率', 'probability of a margin call', LEVER + '#ch4'],
+  ['连环爆仓', 'liquidation cascade', LEVER + '#ch5'],
+  ['每日重置', 'inverse etf', LEVER + '#ch6'],
+  ['隐含杠杆', 'total return swap', LEVER + '#ch8'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2008,6 +2018,11 @@ for (const q of ['高压和低压是什么意思', 'what do blood pressure numbe
 for (const q of ['广义相对论', 'general relativity', '广义相对论是什么', 'what is general relativity']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === GRAVT, `"${q}" opens the page ${GRAVT} itself (got ${hit && hit.href})`);
+}
+// how-leverage-cuts-both-ways: the question of the whole page opens the page itself.
+for (const q of ['leverage', 'how does leverage work']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === LEVER, `"${q}" opens the page ${LEVER} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

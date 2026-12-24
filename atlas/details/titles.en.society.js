@@ -232,6 +232,7 @@ Forward price and cost of carry
 Game theory
 GDP Three Ways & Value Added
 House price = land + construction: location and the bid-rent curve
+Leverage ratio: how gains and losses are multiplied
 The lifetime budget and the saving rate
 Maturity transformation, liquidity and solvency
 The mean–variance efficient frontier
@@ -268,6 +269,7 @@ Straddles, iron condors and butterflies: betting on movement vs range
 The market for lemons and adverse selection
 Leverage and the equity cushion
 The limits to arbitrage
+The price of a margin call
 The margin: is one more step worth it?
 Minimum efficient scale and natural monopoly
 Monopsony and the minimum wage
@@ -298,6 +300,7 @@ The gamma–theta trade-off: time decay is the rent on gamma
 Inflation expectations: anchored and de-anchored
 Death spirals, mandates and underwriting
 Survivorship bias, mean reversion, and telling skill from luck
+Touching the line once: the chance of a margin call
 The marginal abatement cost curve and the equimarginal principle
 Marginal and average tax rates, and notches
 Why cycles oscillate: multiplier–accelerator
@@ -325,6 +328,7 @@ Demographics and Growth: After the Working-Age Peak
 DuPont analysis: the three parts of ROE
 The equity risk premium
 ETF creation–redemption and the arbitrage band
+A cascade of forced liquidations
 Free entry, sunk costs and contestable markets
 Annualised Rates, Base Effects, Seasonal Adjustment & Revisions
 Convexity, immunisation and the barbell
@@ -352,6 +356,7 @@ Deposit insurance, the lender of last resort and capital rules
 CAPM and beta
 Pricing climate tail risk
 Contagion: how one failure topples others
+The daily reset of leveraged funds
 Deflation and debt deflation: Japan and China
 Export controls and chokepoints
 Foreign-currency debt and balance-sheet effects
@@ -406,6 +411,7 @@ Moral hazard, co-payment and principal–agent
 Option strategies: the frontier (December 2026)
 Position Greeks: reading a strategy as net delta, gamma, theta and vega
 The renminbi fixing and the managed float
+Synthetic leverage: leverage without a loan
 The Taylor rule and the neutral rate r*
 Volatility research: the frontier (December 2026)
 Business Cycles, Potential Output & the Sahm Rule
@@ -419,6 +425,7 @@ The Greeks and delta hedging
 The housing frontier (December 2026)
 Decomposing the 2021–2026 inflations
 Leading indicators and the forecasting record
+Disputes about leverage (2026)
 Markets can fail
 The New Keynesian model and the Phillips curve
 Option Greeks: the frontier (December 2026)

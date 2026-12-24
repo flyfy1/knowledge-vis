@@ -431,6 +431,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-is-eulers-number",
   "what-blood-pressure-means",
   "how-gravity-bends-time",
+  "how-leverage-cuts-both-ways",
   "scarcity-moves"
 ];
 
@@ -3168,6 +3169,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "工作四十年，退休三十年，中间那笔账最怕的是什么：收益低、活得长，还是坏年份来得早？这篇从一生只有一本账的现值等式讲起，经过储蓄率和收益率谁更要紧、实际与名义、取钱的耗尽公式、同一组回报换个顺序、生存曲线、年金把长寿风险凑在一起分摊、替代率和三支柱、应急金和定投，走到 2026 年关于安全提取率、寿命表和年金的证据。十个可以拖动的模型，七张示意图。只讲机制，不构成任何理财建议。", en: "Forty years of work, thirty of retirement: what does the arithmetic in between fear most, low returns, a long life, or bad years arriving early? From the lifetime budget as one present-value identity, through saving rate against return, real against nominal, the depletion formula, the same returns in a different order, survival curves, annuities as pooling, replacement rates and the three pillars, emergency funds and regular investing, to the 2026 evidence on safe withdrawal rates, life tables and annuities. Ten models you can drag, seven diagrams. Mechanisms only; not financial advice." },
     tags: [{ zh: "退休规划", en: "Retirement Planning" }, { zh: "安全提取率", en: "Safe Withdrawal Rate" }, { zh: "年金", en: "Annuities" }, { zh: "长文", en: "Long-form Essay" }],
     category: "investment", subtopic: "planning", stage: "university", status: "live", path: "investment/planning/how-long-will-the-money-last/", created: "2026-12-02"
+  },
+  {
+    slug: "how-leverage-cuts-both-ways",
+    title: { zh: "杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF", en: "Leverage and Margin Calls Explained: How Traders Get Wiped Out" },
+    desc: { zh: "杠杆就是用借来的钱放大自己那份钱的盈亏。从一套贷款买的房子讲起，推出保证金追缴价，说明为什么跌一下就可能出局、被迫卖出为什么会连锁、杠杆 ETF 为什么越放越偏，以及 1929 到 2021 年的五次爆仓。只讲机制，不是投资建议。", en: "What leverage is, how to work out the price of a margin call, why forced selling spreads, why leveraged ETFs drift, and five blow-ups from 1929 to 2021." },
+    tags: [{ zh: "金融杠杆", en: "Leverage" }, { zh: "保证金", en: "Margin" }, { zh: "杠杆 ETF", en: "Leveraged ETFs" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "investment", subtopic: "portfolio", stage: "university", status: "live", path: "investment/portfolio/how-leverage-cuts-both-ways/", created: "2026-12-24"
   },
   {
     slug: "how-much-risk-is-worth-taking",

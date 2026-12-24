@@ -133,6 +133,11 @@
    "anchor": "ch9"
   },
   {
+   "from": "ch7.limit",
+   "to": "how-leverage-cuts-both-ways",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch9.p1",
    "to": "exponents-logarithms",
    "anchor": null
@@ -225,6 +230,19 @@
     },
     {
      "from": "ch4",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-leverage-cuts-both-ways",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch7"
+    },
+    {
+     "from": "ch7",
      "to": "ch9"
     }
    ]

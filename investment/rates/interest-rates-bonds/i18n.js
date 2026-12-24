@@ -149,9 +149,10 @@ const STR = {
     "site.bl.6": "<a href=\"../../atlas/\">投资知识地图</a>：→ <a href=\"#step5\">本页第 5 步</a>",
     "site.bl.7": "<a href=\"../../basics/what-a-stock-is-worth/\">一只股票值多少钱</a>：<a href=\"../../basics/what-a-stock-is-worth/#ch12\">该文第 12 章</a>",
     "site.bl.8": "<a href=\"../../derivatives/a-fair-price-for-a-bet/\">对未来的一个赌注，怎么可能有“公道价”</a>：<a href=\"../../derivatives/a-fair-price-for-a-bet/#ch8\">该文第 8 章</a>；<a href=\"../../derivatives/a-fair-price-for-a-bet/#ch12\">该文第 12 章</a>",
-    "site.bl.9": "<a href=\"../compound-interest/\">复利与贴现 · 时间是钱的形状</a>：<a href=\"../compound-interest/#step0\">该课第 0 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../compound-interest/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.10": "<a href=\"../fees-compounding/\">费率与复利 · 1% 的费率怎么吃掉回报</a>：<a href=\"../fees-compounding/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.11": "<a href=\"../what-the-yield-curve-says/\">收益率曲线在说什么</a>：<a href=\"../what-the-yield-curve-says/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.9": "<a href=\"../../portfolio/how-leverage-cuts-both-ways/\">杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF</a>：<a href=\"../../portfolio/how-leverage-cuts-both-ways/#ch1\">该文第 1 章</a>",
+    "site.bl.10": "<a href=\"../compound-interest/\">复利与贴现 · 时间是钱的形状</a>：<a href=\"../compound-interest/#step0\">该课第 0 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../compound-interest/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.11": "<a href=\"../fees-compounding/\">费率与复利 · 1% 的费率怎么吃掉回报</a>：<a href=\"../fees-compounding/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.12": "<a href=\"../what-the-yield-curve-says/\">收益率曲线在说什么</a>：<a href=\"../what-the-yield-curve-says/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -301,9 +302,10 @@ const STR = {
     "site.bl.6": "<a href=\"../../atlas/\">Investment Atlas</a>: → <a href=\"#step5\">this page step 5</a>",
     "site.bl.7": "<a href=\"../../basics/what-a-stock-is-worth/\">What a Stock Is Worth</a>: <a href=\"../../basics/what-a-stock-is-worth/#ch12\">its chapter 12</a>",
     "site.bl.8": "<a href=\"../../derivatives/a-fair-price-for-a-bet/\">How Can a Bet on the Future Have a Fair Price?</a>: <a href=\"../../derivatives/a-fair-price-for-a-bet/#ch8\">its chapter 8</a>; <a href=\"../../derivatives/a-fair-price-for-a-bet/#ch12\">its chapter 12</a>",
-    "site.bl.9": "<a href=\"../compound-interest/\">Compound Interest & Discounting · Time Is the Shape of Money</a>: <a href=\"../compound-interest/#step0\">its step 0</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../compound-interest/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.10": "<a href=\"../fees-compounding/\">Fees & Compounding · How Does a 1% Fee Eat Returns</a>: <a href=\"../fees-compounding/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.11": "<a href=\"../what-the-yield-curve-says/\">What the Yield Curve Says</a>: <a href=\"../what-the-yield-curve-says/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.9": "<a href=\"../../portfolio/how-leverage-cuts-both-ways/\">Leverage and Margin Calls Explained: How Traders Get Wiped Out</a>: <a href=\"../../portfolio/how-leverage-cuts-both-ways/#ch1\">its chapter 1</a>",
+    "site.bl.10": "<a href=\"../compound-interest/\">Compound Interest & Discounting · Time Is the Shape of Money</a>: <a href=\"../compound-interest/#step0\">its step 0</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../compound-interest/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.11": "<a href=\"../fees-compounding/\">Fees & Compounding · How Does a 1% Fee Eat Returns</a>: <a href=\"../fees-compounding/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.12": "<a href=\"../what-the-yield-curve-says/\">What the Yield Curve Says</a>: <a href=\"../what-the-yield-curve-says/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 

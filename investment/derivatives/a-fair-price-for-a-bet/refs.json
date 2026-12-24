@@ -83,6 +83,11 @@
    "anchor": null
   },
   {
+   "from": "ch9.limit",
+   "to": "how-leverage-cuts-both-ways",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch11.e2",
    "to": "why-one-rate-moves-everything",
    "anchor": null
@@ -338,6 +343,19 @@
     {
      "from": "ch6",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-leverage-cuts-both-ways",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch9"
+    },
+    {
+     "from": "ch8",
+     "to": null
     }
    ]
   },

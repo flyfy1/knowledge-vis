@@ -321,6 +321,8 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "投资",
   "site.crumb.sub": "衍生品",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../portfolio/how-leverage-cuts-both-ways/\">杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF</a>：<a href=\"../../portfolio/how-leverage-cuts-both-ways/#ch8\">该文第 8 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../a-fair-price-for-a-bet/\">对未来的一个赌注，怎么可能有“公道价”</a>",
   "site.rel.2": "<a href=\"../what-the-wheel-earns/\">卖期权收租：The Wheel 到底赚了多少</a>",

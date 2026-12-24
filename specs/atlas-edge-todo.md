@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3221 linked page pairs · 2049 covered by an atlas edge · 14 with no concept on one side · **1158 to do**.
+3241 linked page pairs · 2058 covered by an atlas edge · 14 with no concept on one side · **1169 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -3765,6 +3765,10 @@ anchor; a link to the page top has no anchor).
 
 - `what-a-stock-is-worth#ch12` → `expected-value`
 
+## 价格可以离谱多久 / How Long Can a Price Stay Wrong? → 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out
+
+- `why-markets-go-mad#ch4` → `how-leverage-cuts-both-ways#ch4`: short-selling-squeeze → margin-call-first-passage
+
 ## 价格可以离谱多久 / How Long Can a Price Stay Wrong? → 多臂老虎机 · 探索还是利用 / Multi-Armed Bandits · Explore or Exploit
 
 - `why-markets-go-mad#ch5` → `bandit-arms#step1`: information-cascade-herding → ?
@@ -3903,6 +3907,47 @@ anchor; a link to the page top has no anchor).
 ## 存的钱够花多少年 / How Long Will the Money Last? → 物价为什么会涨，又为什么会跌 / What Makes Prices Rise, and Fall
 
 - `how-long-will-the-money-last#ch3` → `what-makes-prices-rise`
+
+## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 基尼系数是什么意思：贫富差距是怎么拉开的 / Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer
+
+- `how-leverage-cuts-both-ways#ch1` → `why-the-rich-get-richer#ch4`: leverage-multiplies-gains-losses → ?
+
+## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 利率与债券 · 利率升为什么债价跌 / Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise
+
+- `how-leverage-cuts-both-ways#ch1` → `interest-rates-bonds`: leverage-multiplies-gains-losses → ?
+
+## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You
+
+- `how-leverage-cuts-both-ways#ch1` → `what-standard-deviation-means`: leverage-multiplies-gains-losses → ?
+
+## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 波动率是什么，能不能拿来交易 / What Volatility Is, and Whether It Can Be Traded
+
+- `how-leverage-cuts-both-ways#ch1` → `what-volatility-is`: leverage-multiplies-gains-losses → ?
+- `how-leverage-cuts-both-ways#ch4` → `what-volatility-is#ch3`: margin-call-first-passage → volatility-clustering-garch
+
+## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 每个月的房贷，钱到底还到哪儿去了 / Where Does Your Mortgage Payment Actually Go?
+
+- `how-leverage-cuts-both-ways#ch2` → `where-a-mortgage-payment-goes`
+
+## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 价格可以离谱多久 / How Long Can a Price Stay Wrong?
+
+- `how-leverage-cuts-both-ways#ch5` → `why-markets-go-mad#ch4`: forced-liquidation-cascade → short-selling-squeeze
+
+## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money
+
+- `how-leverage-cuts-both-ways#ch6` → `compound-interest`: daily-reset-path-dependence → ?
+
+## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 期权策略各自在赌什么 / What Each Option Strategy Bets On
+
+- `how-leverage-cuts-both-ways#ch8` → `how-option-strategies-pay#ch7`: synthetic-leverage → option-margin-buying-power
+
+## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 三张财务报表是怎么连在一起的 / How to Read Financial Statements
+
+- `how-leverage-cuts-both-ways#ch8` → `how-to-read-financial-statements`: synthetic-leverage → ?
+
+## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 1929 年大萧条的原因：银行、黄金和物价 / What Caused the Great Depression? Bank Runs, Gold and Falling Prices
+
+- `how-leverage-cuts-both-ways#ch9` → `what-caused-the-great-depression`
 
 ## 多少风险值得冒 / How Much Risk Is Worth Taking → 收益率曲线在说什么 / What the Yield Curve Says
 

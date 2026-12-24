@@ -78,6 +78,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch4.limit",
+   "to": "how-leverage-cuts-both-ways",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch5.p2",
    "to": "bayes-updating",
    "anchor": null
@@ -178,6 +183,15 @@
     {
      "from": "ch1",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-leverage-cuts-both-ways",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch4"
     }
    ]
   },

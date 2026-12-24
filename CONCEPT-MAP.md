@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2004 个概念 · 3479 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2011 个概念 · 3489 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -4411,6 +4411,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 博弈论 / Game theory | ../math/applied/game-theory/#step0 | game-theory#step0 |
 | GDP 三面等价与增加值 / GDP Three Ways & Value Added | ../economics/macro/how-an-economy-is-measured/#ch1 | how-an-economy-is-measured |
 | 房价是地价加造价：区位与竞租曲线 / House price = land + construction: location and the bid-rent curve | ../economics/markets/why-housing-costs-so-much/#ch1 | why-housing-costs-so-much |
+| 杠杆倍数：盈亏怎样被放大 / Leverage ratio: how gains and losses are multiplied | ../investment/portfolio/how-leverage-cuts-both-ways/#ch1 | how-leverage-cuts-both-ways |
 | 一生的预算与储蓄率 / The lifetime budget and the saving rate | ../investment/planning/how-long-will-the-money-last/#ch1 | how-long-will-the-money-last |
 | 期限转换、流动性与偿付能力 / Maturity transformation, liquidity and solvency | ../economics/money/why-banks-run/#ch1 | why-banks-run |
 | 均值–方差与有效前沿 / The mean–variance efficient frontier | ../investment/portfolio/how-much-risk-is-worth-taking/#ch2 | how-much-risk-is-worth-taking |
@@ -4447,6 +4448,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 柠檬市场与逆向选择 / The market for lemons and adverse selection | ../economics/markets/when-buyers-cant-see-quality/#ch3 | when-buyers-cant-see-quality |
 | 杠杆与股本垫子 / Leverage and the equity cushion | ../economics/money/why-banks-run/#ch2 | why-banks-run |
 | 套利的极限 / The limits to arbitrage | ../investment/basics/why-markets-go-mad/#ch3 | why-markets-go-mad |
+| 追缴保证金与强平价 / The price of a margin call | ../investment/portfolio/how-leverage-cuts-both-ways/#ch3 | how-leverage-cuts-both-ways |
 | 边际：再多一点值不值 / The margin: is one more step worth it? | ../demos/scarcity-moves/#c2 | scarcity-moves |
 | 最小有效规模与自然垄断 / Minimum efficient scale and natural monopoly | ../economics/markets/why-a-few-firms-win/#ch2 | why-a-few-firms-win |
 | 买方垄断与最低工资 / Monopsony and the minimum wage | ../economics/labour/where-wages-come-from/#ch2 | where-wages-come-from |
@@ -4477,6 +4479,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 通胀预期：锚住与松动 / Inflation expectations: anchored and de-anchored | ../economics/macro/what-makes-prices-rise/#ch4 | what-makes-prices-rise |
 | 死亡螺旋、强制参保与核保 / Death spirals, mandates and underwriting | ../economics/markets/when-buyers-cant-see-quality/#ch4 | when-buyers-cant-see-quality |
 | 幸存者偏差与区分运气和本事 / Survivorship bias, mean reversion, and telling skill from luck | ../investment/basics/index-or-active/#ch5 | index-or-active |
+| 碰一次就出局：触线概率 / Touching the line once: the chance of a margin call | ../investment/portfolio/how-leverage-cuts-both-ways/#ch4 | how-leverage-cuts-both-ways |
 | 边际减排成本曲线与等边际原则 / The marginal abatement cost curve and the equimarginal principle | ../economics/public-finance/what-carbon-should-cost/#ch3 | what-carbon-should-cost |
 | 边际税率、平均税率与断崖 / Marginal and average tax rates, and notches | ../economics/public-finance/where-taxes-fall/#ch5 | where-taxes-fall |
 | 乘数–加速数：周期为什么会自己摆 / Why cycles oscillate: multiplier–accelerator | ../economics/macro/why-recessions-happen/#ch3 | why-recessions-happen |
@@ -4504,6 +4507,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 杜邦分解：净资产收益率的三块 / DuPont analysis: the three parts of ROE | ../investment/basics/how-to-read-financial-statements/#ch7 | how-to-read-financial-statements |
 | 股权风险溢价 / The equity risk premium | ../investment/basics/what-a-stock-is-worth/#ch6 | what-a-stock-is-worth |
 | ETF 申购赎回机制与套利带 / ETF creation–redemption and the arbitrage band | ../investment/basics/index-or-active/#ch7 | index-or-active |
+| 强制平仓的连锁 / A cascade of forced liquidations | ../investment/portfolio/how-leverage-cuts-both-ways/#ch5 | how-leverage-cuts-both-ways |
 | 自由进入、沉没成本与可竞争市场 / Free entry, sunk costs and contestable markets | ../economics/markets/why-a-few-firms-win/#ch4 | why-a-few-firms-win |
 | 折年率、基数效应、季节调整与数据修订 / Annualised Rates, Base Effects, Seasonal Adjustment & Revisions | ../economics/macro/how-an-economy-is-measured/#ch4 | how-an-economy-is-measured |
 | 凸性、免疫与哑铃型组合 / Convexity, immunisation and the barbell | ../investment/rates/what-the-yield-curve-says/#ch7 | what-the-yield-curve-says |
@@ -4531,6 +4535,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | CAPM 与 β / CAPM and beta | ../investment/basics/what-a-stock-is-worth/#ch7 | what-a-stock-is-worth |
 | 气候的尾部风险怎么计价 / Pricing climate tail risk | ../economics/public-finance/what-carbon-should-cost/#ch5 | what-carbon-should-cost |
 | 传染：一家倒下怎么带倒别家 / Contagion: how one failure topples others | ../economics/money/how-a-crisis-spreads/#ch7 | how-a-crisis-spreads |
+| 杠杆基金的每日重置 / The daily reset of leveraged funds | ../investment/portfolio/how-leverage-cuts-both-ways/#ch6 | how-leverage-cuts-both-ways |
 | 通缩与债务通缩：日本与中国 / Deflation and debt deflation: Japan and China | ../economics/macro/what-makes-prices-rise/#ch7 | what-makes-prices-rise |
 | 出口管制与卡脖子点 / Export controls and chokepoints | ../economics/trade/who-pays-a-tariff/#ch7 | who-pays-a-tariff |
 | 外币债与资产负债表效应 / Foreign-currency debt and balance-sheet effects | ../economics/money/what-sets-an-exchange-rate/#ch9 | what-sets-an-exchange-rate |
@@ -4585,6 +4590,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 期权策略的前沿（2026 年 12 月） / Option strategies: the frontier (December 2026) | ../investment/derivatives/how-option-strategies-pay/#ch10 | how-option-strategies-pay |
 | 组合的希腊字母：把策略读成净 Delta、Gamma、Theta、Vega / Position Greeks: reading a strategy as net delta, gamma, theta and vega | ../investment/derivatives/what-the-greeks-measure/#ch8 | what-the-greeks-measure |
 | 人民币中间价与有管理的浮动 / The renminbi fixing and the managed float | ../economics/money/what-sets-an-exchange-rate/#ch10 | what-sets-an-exchange-rate |
+| 合成杠杆：没有借款的杠杆 / Synthetic leverage: leverage without a loan | ../investment/portfolio/how-leverage-cuts-both-ways/#ch8 | how-leverage-cuts-both-ways |
 | 泰勒规则与自然利率 r* / The Taylor rule and the neutral rate r* | ../economics/money/why-one-rate-moves-everything/#ch6 | why-one-rate-moves-everything |
 | 波动率研究的前沿（2026 年 12 月） / Volatility research: the frontier (December 2026) | ../investment/derivatives/what-volatility-is/#ch10 | what-volatility-is |
 | 经济周期、潜在产出与萨姆规则 / Business Cycles, Potential Output & the Sahm Rule | ../economics/macro/how-an-economy-is-measured/#ch7 | how-an-economy-is-measured |
@@ -4598,6 +4604,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 住房前沿（2026 年 12 月） / The housing frontier (December 2026) | ../economics/markets/why-housing-costs-so-much/#ch7 | why-housing-costs-so-much |
 | 2021–2026 年通胀的分解证据 / Decomposing the 2021–2026 inflations | ../economics/macro/what-makes-prices-rise/#ch10 | what-makes-prices-rise |
 | 领先指标与衰退预测的记录 / Leading indicators and the forecasting record | ../economics/macro/why-recessions-happen/#ch8 | why-recessions-happen |
+| 杠杆研究的争论（2026） / Disputes about leverage (2026) | ../investment/portfolio/how-leverage-cuts-both-ways/#ch10 | how-leverage-cuts-both-ways |
 | 市场会失灵 / Markets can fail | ../demos/scarcity-moves/#c6 | scarcity-moves |
 | 新凯恩斯模型与菲利普斯曲线 / The New Keynesian model and the Phillips curve | ../economics/money/why-one-rate-moves-everything/#ch7 | why-one-rate-moves-everything |
 | 期权希腊字母的前沿（2026 年 12 月） / Option Greeks: the frontier (December 2026) | ../investment/derivatives/what-the-greeks-measure/#ch10 | what-the-greeks-measure |
@@ -4771,7 +4778,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-419 个页面拥有 2001 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+420 个页面拥有 2008 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -8881,6 +8888,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 应急金：自己给自己的保险 / The emergency fund as self-insurance | `investment/planning/how-long-will-the-money-last/#ch9` |
 | 定投与一次投入 / Regular investing against a lump sum | `investment/planning/how-long-will-the-money-last/#ch10` |
 | 退休收入研究前沿（2026） / Retirement income research (2026) | `investment/planning/how-long-will-the-money-last/#ch11` |
+
+### 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out
+
+`investment/portfolio/how-leverage-cuts-both-ways/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 杠杆倍数：盈亏怎样被放大 / Leverage ratio: how gains and losses are multiplied | `investment/portfolio/how-leverage-cuts-both-ways/#ch1` |
+| 追缴保证金与强平价 / The price of a margin call | `investment/portfolio/how-leverage-cuts-both-ways/#ch3` |
+| 碰一次就出局：触线概率 / Touching the line once: the chance of a margin call | `investment/portfolio/how-leverage-cuts-both-ways/#ch4` |
+| 强制平仓的连锁 / A cascade of forced liquidations | `investment/portfolio/how-leverage-cuts-both-ways/#ch5` |
+| 杠杆基金的每日重置 / The daily reset of leveraged funds | `investment/portfolio/how-leverage-cuts-both-ways/#ch6` |
+| 合成杠杆：没有借款的杠杆 / Synthetic leverage: leverage without a loan | `investment/portfolio/how-leverage-cuts-both-ways/#ch8` |
+| 杠杆研究的争论（2026） / Disputes about leverage (2026) | `investment/portfolio/how-leverage-cuts-both-ways/#ch10` |
 
 ### 多少风险值得冒 / How Much Risk Is Worth Taking
 

@@ -628,7 +628,7 @@ s2: After multilateral netting {=ch9.ccp}
 
 In the example of Figure 7, the total owed among the four institutions is {=ch9.gross}. After each pair nets its debts, {=ch9.bil} remains. After multilateral netting through the clearing house, only {=ch9.ccp} actually has to be paid. The risk has not vanished; it has been concentrated in the clearing house. Its failure would be a systemic event, so it is protected layer by layer: by margin, by members' default funds and by its own capital.
 
-In the Heston model, the initial variance and the long-run level are both 0.04 (that is, 20% volatility), with mean-reversion speed κ = 2. The Monte Carlo used the full-truncation Euler scheme, and the results carry statistical error. In the margin simulation, daily price changes are normal with no jumps, and the maintenance margin is 75% of the initial margin. Real markets do jump, and losses can exceed the money in the account. {.take}
+In the Heston model, the initial variance and the long-run level are both 0.04 (that is, 20% volatility), with mean-reversion speed κ = 2. The Monte Carlo used the full-truncation Euler scheme, and the results carry statistical error. In the margin simulation, daily price changes are normal with no jumps, and the maintenance margin is 75% of the initial margin. Real markets do jump, and losses can exceed the money in the account. For how the price of a margin call is worked out, see [[how-leverage-cuts-both-ways#ch3|Leverage and Margin Calls Explained, chapter 3]]. {.take}
 
 ## Uses and Harms {#ch10}
 

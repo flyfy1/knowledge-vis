@@ -103,18 +103,59 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-a-crisis-spreads",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-banks-run",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-markets-go-mad",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "a-fair-price-for-a-bet",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-much-risk-is-worth-taking",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
  "related": [
-  "why-banks-run",
   "where-a-mortgage-payment-goes",
   "how-to-read-financial-statements",
-  "a-fair-price-for-a-bet",
-  "how-a-crisis-spreads",
   "how-option-strategies-pay",
   "random-walks",
   "what-volatility-is",
-  "why-markets-go-mad",
-  "how-much-risk-is-worth-taking",
   "compound-interest",
   "index-or-active"
  ],

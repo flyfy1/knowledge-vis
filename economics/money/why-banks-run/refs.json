@@ -28,6 +28,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch2.limit",
+   "to": "how-leverage-cuts-both-ways",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch4.p1",
    "to": "where-money-comes-from",
    "anchor": "ch3"
@@ -225,6 +230,15 @@
    "links": [
     {
      "from": "ch3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-leverage-cuts-both-ways",
+   "links": [
+    {
+     "from": "ch1",
      "to": "ch2"
     }
    ]

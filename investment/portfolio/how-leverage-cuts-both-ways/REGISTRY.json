@@ -16,7 +16,7 @@
     { "id": "leverage-multiplies-gains-losses", "anchor": "#ch1",
       "title": { "zh": "杠杆倍数：盈亏怎样被放大", "en": "Leverage ratio: how gains and losses are multiplied" },
       "desc": { "zh": "倍数 = 资产 ÷ 自己的钱；资产变动 1%，自己的钱变动倍数个 1%，再减去利息。资产跌 1 ÷ 倍数，自己的钱归零，再跌就倒欠。", "en": "Leverage = assets ÷ own money: a 1% move in the assets moves your money by that multiple, less interest. A fall of 1 ÷ leverage takes it all, and more leaves a debt." },
-      "aliases": { "zh": ["杠杆是什么意思", "杠杆倍数怎么算", "加杠杆", "借钱投资"], "en": ["what is leverage in finance", "leverage ratio explained", "how does leverage work", "leveraged return"] },
+      "aliases": { "zh": ["杠杆倍数怎么算", "加杠杆", "借钱投资"], "en": ["leverage ratio explained", "leveraged return"] },
       "relatedPages": ["why-banks-run", "where-a-mortgage-payment-goes", "how-to-read-financial-statements"] },
     { "id": "margin-call-price", "anchor": "#ch3",
       "title": { "zh": "追缴保证金与强平价", "en": "The price of a margin call" },
@@ -44,7 +44,7 @@
       "aliases": { "zh": ["隐含杠杆", "总收益互换", "期货杠杆"], "en": ["embedded leverage", "total return swap", "futures leverage", "archegos"] },
       "relatedPages": ["a-fair-price-for-a-bet", "how-option-strategies-pay"] },
     { "id": "leverage-disputes-2026", "anchor": "#ch10",
-      "title": { "zh": "杠杆研究的争论（2026）", "en": "Leverage: what is disputed (2026)" },
+      "title": { "zh": "杠杆研究的争论（2026）", "en": "Disputes about leverage (2026)" },
       "desc": { "zh": "提高保证金能否让市场平静、杠杆 ETF 是否加剧收盘波动、该不该限制散户杠杆、银行以外究竟有多少杠杆。", "en": "Whether margin rules calm markets, whether leveraged ETFs worsen late-day moves, whether to cap retail leverage, and how much leverage sits outside banks." },
       "aliases": { "zh": ["保证金监管争论", "散户杠杆限制"], "en": ["do margin requirements reduce volatility", "retail leverage limits"] },
       "relatedPages": ["how-a-crisis-spreads"] }

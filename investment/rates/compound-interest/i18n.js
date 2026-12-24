@@ -157,13 +157,14 @@ const STR = {
     "site.bl.8": "<a href=\"../../basics/what-a-stock-is-worth/\">一只股票值多少钱</a>：<a href=\"../../basics/what-a-stock-is-worth/#ch2\">该文第 2 章</a>；<a href=\"../../basics/what-a-stock-is-worth/#ch12\">该文第 12 章</a>",
     "site.bl.9": "<a href=\"../../derivatives/a-fair-price-for-a-bet/\">对未来的一个赌注，怎么可能有“公道价”</a>：<a href=\"../../derivatives/a-fair-price-for-a-bet/#ch12\">该文第 12 章</a>",
     "site.bl.10": "<a href=\"../../planning/how-long-will-the-money-last/\">存的钱够花多少年</a>：<a href=\"../../planning/how-long-will-the-money-last/#ch1\">该文第 1 章</a>",
-    "site.bl.11": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../portfolio/how-much-risk-is-worth-taking/#ch7\">该文第 7 章</a>",
-    "site.bl.12": "<a href=\"../fees-compounding/\">费率与复利 · 1% 的费率怎么吃掉回报</a>：<a href=\"../fees-compounding/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.13": "<a href=\"../interest-rates-bonds/\">利率与债券 · 利率升为什么债价跌</a>：<a href=\"../interest-rates-bonds/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.14": "<a href=\"../what-the-yield-curve-says/\">收益率曲线在说什么</a>",
-    "site.bl.15": "<a href=\"../../../math/calculus/what-is-eulers-number/\">自然常数 e 是怎么来的：从复利到欧拉公式</a>：<a href=\"../../../math/calculus/what-is-eulers-number/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../math/calculus/what-is-eulers-number/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.16": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">基尼系数是什么意思：贫富差距是怎么拉开的</a>：<a href=\"../../../society/inequality/why-the-rich-get-richer/#ch6\">该文第 6 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.17": "<a href=\"../../../society/religion/how-religions-spread/\">世界主要宗教是怎么传开的，各有多少人</a>：<a href=\"../../../society/religion/how-religions-spread/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.11": "<a href=\"../../portfolio/how-leverage-cuts-both-ways/\">杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF</a>：<a href=\"../../portfolio/how-leverage-cuts-both-ways/#ch6\">该文第 6 章</a>",
+    "site.bl.12": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../portfolio/how-much-risk-is-worth-taking/#ch7\">该文第 7 章</a>",
+    "site.bl.13": "<a href=\"../fees-compounding/\">费率与复利 · 1% 的费率怎么吃掉回报</a>：<a href=\"../fees-compounding/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.14": "<a href=\"../interest-rates-bonds/\">利率与债券 · 利率升为什么债价跌</a>：<a href=\"../interest-rates-bonds/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.15": "<a href=\"../what-the-yield-curve-says/\">收益率曲线在说什么</a>",
+    "site.bl.16": "<a href=\"../../../math/calculus/what-is-eulers-number/\">自然常数 e 是怎么来的：从复利到欧拉公式</a>：<a href=\"../../../math/calculus/what-is-eulers-number/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../math/calculus/what-is-eulers-number/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.17": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">基尼系数是什么意思：贫富差距是怎么拉开的</a>：<a href=\"../../../society/inequality/why-the-rich-get-richer/#ch6\">该文第 6 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.18": "<a href=\"../../../society/religion/how-religions-spread/\">世界主要宗教是怎么传开的，各有多少人</a>：<a href=\"../../../society/religion/how-religions-spread/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -321,13 +322,14 @@ const STR = {
     "site.bl.8": "<a href=\"../../basics/what-a-stock-is-worth/\">What a Stock Is Worth</a>: <a href=\"../../basics/what-a-stock-is-worth/#ch2\">its chapter 2</a>; <a href=\"../../basics/what-a-stock-is-worth/#ch12\">its chapter 12</a>",
     "site.bl.9": "<a href=\"../../derivatives/a-fair-price-for-a-bet/\">How Can a Bet on the Future Have a Fair Price?</a>: <a href=\"../../derivatives/a-fair-price-for-a-bet/#ch12\">its chapter 12</a>",
     "site.bl.10": "<a href=\"../../planning/how-long-will-the-money-last/\">How Long Will the Money Last?</a>: <a href=\"../../planning/how-long-will-the-money-last/#ch1\">its chapter 1</a>",
-    "site.bl.11": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>: <a href=\"../../portfolio/how-much-risk-is-worth-taking/#ch7\">its chapter 7</a>",
-    "site.bl.12": "<a href=\"../fees-compounding/\">Fees & Compounding · How Does a 1% Fee Eat Returns</a>: <a href=\"../fees-compounding/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.13": "<a href=\"../interest-rates-bonds/\">Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise</a>: <a href=\"../interest-rates-bonds/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.14": "<a href=\"../what-the-yield-curve-says/\">What the Yield Curve Says</a>",
-    "site.bl.15": "<a href=\"../../../math/calculus/what-is-eulers-number/\">What Is Euler's Number (e)? From Compound Interest to Euler's Identity</a>: <a href=\"../../../math/calculus/what-is-eulers-number/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../math/calculus/what-is-eulers-number/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.16": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer</a>: <a href=\"../../../society/inequality/why-the-rich-get-richer/#ch6\">its chapter 6</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.17": "<a href=\"../../../society/religion/how-religions-spread/\">Major World Religions: How They Spread, and How Many Follow Each</a>: <a href=\"../../../society/religion/how-religions-spread/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.11": "<a href=\"../../portfolio/how-leverage-cuts-both-ways/\">Leverage and Margin Calls Explained: How Traders Get Wiped Out</a>: <a href=\"../../portfolio/how-leverage-cuts-both-ways/#ch6\">its chapter 6</a>",
+    "site.bl.12": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>: <a href=\"../../portfolio/how-much-risk-is-worth-taking/#ch7\">its chapter 7</a>",
+    "site.bl.13": "<a href=\"../fees-compounding/\">Fees & Compounding · How Does a 1% Fee Eat Returns</a>: <a href=\"../fees-compounding/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.14": "<a href=\"../interest-rates-bonds/\">Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise</a>: <a href=\"../interest-rates-bonds/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.15": "<a href=\"../what-the-yield-curve-says/\">What the Yield Curve Says</a>",
+    "site.bl.16": "<a href=\"../../../math/calculus/what-is-eulers-number/\">What Is Euler's Number (e)? From Compound Interest to Euler's Identity</a>: <a href=\"../../../math/calculus/what-is-eulers-number/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../math/calculus/what-is-eulers-number/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.17": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer</a>: <a href=\"../../../society/inequality/why-the-rich-get-richer/#ch6\">its chapter 6</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.18": "<a href=\"../../../society/religion/how-religions-spread/\">Major World Religions: How They Spread, and How Many Follow Each</a>: <a href=\"../../../society/religion/how-religions-spread/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

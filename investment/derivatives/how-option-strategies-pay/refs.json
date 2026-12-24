@@ -63,7 +63,17 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-leverage-cuts-both-ways",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
   "a-fair-price-for-a-bet",
   "what-the-wheel-earns",

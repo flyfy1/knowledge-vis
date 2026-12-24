@@ -356,7 +356,7 @@
   <div class="wrap">
     <p data-i18n-html="ch7.p3">默认 μ = 7%、σ = 18%、r = 3%：1 倍时 g = 5.38%，2 倍时 4.52%，3 倍时只剩 0.42%，虽然 3 倍产品的算术平均回报是 15%。10 年后，3 倍产品的平均终值是 4.48 倍，中位数只有 1.04 倍，低于起点的概率是 49%（都是理论值）；模型默认的那 500 条路径里，平均 6.35 倍、中位数 1.25 倍，45% 低于起点；和理论值的差别是只抽 500 条带来的抽样误差，平均值被少数特别好的路径拉动，误差最大。</p>
     <p data-i18n-html="ch7.p4">这就是<strong>为什么杠杆 ETF 长期会缩水</strong>：每天重设到 L 倍，等于每天按 L² 倍承担方差。它没有骗人，说明书说的是“每天”的 L 倍；问题在于多日之后，L 倍日回报的乘积不等于指数的 L 倍。真实产品还要扣管理费（费率怎样逐年累积，见<a href="../../../variants/claude-code/fees-compounding/">费率与复利 · 1% 的费率怎么吃掉回报</a>）和融资利差，模型里没有。加了杠杆的头寸亏钱时保证金那一端发生什么，见<a href="../../derivatives/a-fair-price-for-a-bet/#ch9">《对未来的一个赌注》第 9 章</a>。</p>
-    <p class="take" data-i18n-html="ch7.limit">模型的边界：几何布朗运动没有肥尾，没有跳空；一天跌超过 1/L（3 倍时是 33%）就会归零，真实产品有熔断和提前清盘条款。指数的 μ 和 σ 被当成已知的，第 6 章说过 μ 其实很难知道。</p>
+    <p class="take" data-i18n-html="ch7.limit">模型的边界：几何布朗运动没有肥尾，没有跳空；一天跌超过 1/L（3 倍时是 33%）就会归零，真实产品有熔断和提前清盘条款。指数的 μ 和 σ 被当成已知的，第 6 章说过 μ 其实很难知道。每天重置的杠杆基金，为什么和“几倍指数”对不上，见<a href="../how-leverage-cuts-both-ways/#ch6">《杠杆和爆仓是什么意思》第 6 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch8">
@@ -488,9 +488,10 @@
       <li data-i18n-html="site.bl.4"><a href="../../derivatives/what-the-wheel-earns/">卖期权收租：The Wheel 到底赚了多少</a>：<a href="../../derivatives/what-the-wheel-earns/#ch6">该文第 6 章</a> → <a href="#ch4">本页第 4 章</a></li>
       <li data-i18n-html="site.bl.5"><a href="../../derivatives/what-volatility-is/">波动率是什么，能不能拿来交易</a>：→ <a href="#ch7">本页第 7 章</a>；<a href="../../derivatives/what-volatility-is/#ch8">该文第 8 章</a> → <a href="#ch7">本页第 7 章</a>、<a href="#ch9">本页第 9 章</a></li>
       <li data-i18n-html="site.bl.6"><a href="../../planning/how-long-will-the-money-last/">存的钱够花多少年</a>：<a href="../../planning/how-long-will-the-money-last/#ch4">该文第 4 章</a> → <a href="#ch7">本页第 7 章</a>、<a href="#ch9">本页第 9 章</a></li>
-      <li data-i18n-html="site.bl.7"><a href="../../../math/calculus/the-best-under-constraints/">有限制的时候，怎么找到最好的</a>：<a href="../../../math/calculus/the-best-under-constraints/#ch1">该文第 1 章</a> → <a href="#ch2">本页第 2 章</a>、<a href="#ch9">本页第 9 章</a>；<a href="../../../math/calculus/the-best-under-constraints/#ch2">该文第 2 章</a> → <a href="#ch3">本页第 3 章</a>；<a href="../../../math/calculus/the-best-under-constraints/#ch3">该文第 3 章</a> → <a href="#ch2">本页第 2 章</a></li>
-      <li data-i18n-html="site.bl.8"><a href="../../../math/linear-algebra/how-much-is-in-a-table/">一张大表里到底有多少信息</a>：<a href="../../../math/linear-algebra/how-much-is-in-a-table/#ch6">该文第 6 章</a> → <a href="#ch2">本页第 2 章</a>、<a href="#ch6">本页第 6 章</a></li>
-      <li data-i18n-html="site.bl.9"><a href="../../../probability/stochastic/random-walks/">随机游走与布朗运动</a>：<a href="../../../probability/stochastic/random-walks/#ch4">该文第 4 章</a> → <a href="#ch7">本页第 7 章</a></li>
+      <li data-i18n-html="site.bl.7"><a href="../how-leverage-cuts-both-ways/">杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF</a>：<a href="../how-leverage-cuts-both-ways/#ch7">该文第 7 章</a> → <a href="#ch7">本页第 7 章</a>、<a href="#ch9">本页第 9 章</a></li>
+      <li data-i18n-html="site.bl.8"><a href="../../../math/calculus/the-best-under-constraints/">有限制的时候，怎么找到最好的</a>：<a href="../../../math/calculus/the-best-under-constraints/#ch1">该文第 1 章</a> → <a href="#ch2">本页第 2 章</a>、<a href="#ch9">本页第 9 章</a>；<a href="../../../math/calculus/the-best-under-constraints/#ch2">该文第 2 章</a> → <a href="#ch3">本页第 3 章</a>；<a href="../../../math/calculus/the-best-under-constraints/#ch3">该文第 3 章</a> → <a href="#ch2">本页第 2 章</a></li>
+      <li data-i18n-html="site.bl.9"><a href="../../../math/linear-algebra/how-much-is-in-a-table/">一张大表里到底有多少信息</a>：<a href="../../../math/linear-algebra/how-much-is-in-a-table/#ch6">该文第 6 章</a> → <a href="#ch2">本页第 2 章</a>、<a href="#ch6">本页第 6 章</a></li>
+      <li data-i18n-html="site.bl.10"><a href="../../../probability/stochastic/random-walks/">随机游走与布朗运动</a>：<a href="../../../probability/stochastic/random-walks/#ch4">该文第 4 章</a> → <a href="#ch7">本页第 7 章</a></li>
     </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">

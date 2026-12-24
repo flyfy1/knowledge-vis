@@ -383,5 +383,6 @@ window.ESSAY_COPY.zh = {
   "site.bl.1": "<a href=\"../../../economics/money/why-banks-run/\">银行为什么会挤兑</a>：<a href=\"../../../economics/money/why-banks-run/#ch2\">该文第 2 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.2": "<a href=\"../stocks-bonds/\">股票与债券 · 买到的到底是什么</a>：<a href=\"../stocks-bonds/#step5\">该课第 5 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.3": "<a href=\"../what-a-stock-is-worth/\">一只股票值多少钱</a>：<a href=\"../what-a-stock-is-worth/#ch3\">该文第 3 章</a> → <a href=\"#ch4\">本页第 4 章</a>；<a href=\"../what-a-stock-is-worth/#ch4\">该文第 4 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
-  "site.bl.4": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#ch9\">本页第 9 章</a>"
+  "site.bl.4": "<a href=\"../../portfolio/how-leverage-cuts-both-ways/\">杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF</a>：<a href=\"../../portfolio/how-leverage-cuts-both-ways/#ch8\">该文第 8 章</a>",
+  "site.bl.5": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#ch9\">本页第 9 章</a>"
 };

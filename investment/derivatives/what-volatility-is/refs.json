@@ -85,6 +85,19 @@
  ],
  "backlinks": [
   {
+   "from": "how-leverage-cuts-both-ways",
+   "links": [
+    {
+     "from": "ch1",
+     "to": null
+    },
+    {
+     "from": "ch4",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "what-standard-deviation-means",
    "links": [
     {

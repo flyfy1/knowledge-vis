@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2004,
-    "edges": 3479,
+    "nodes": 2011,
+    "edges": 3489,
     "trails": 14,
     "questions": 124,
-    "fragments": 390
+    "fragments": 391
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -6241,6 +6241,220 @@
         "language-input-quantity-quality",
         "bilingual-first-language-acquisition",
         "language-acquisition-frontier"
+      ]
+    },
+    {
+      "concept": "leverage-multiplies-gains-losses",
+      "page": "why-banks-run",
+      "taughtBy": [
+        "maturity-liquidity-transformation",
+        "leverage-balance-sheet",
+        "bank-run-diamond-dybvig",
+        "interest-rate-risk-banking-book",
+        "capital-requirements-lender-of-last-resort",
+        "bank-runs-frontier-2026"
+      ]
+    },
+    {
+      "concept": "leverage-multiplies-gains-losses",
+      "page": "where-a-mortgage-payment-goes",
+      "taughtBy": [
+        "nominal-vs-effective-rate",
+        "annuity-payment-formula",
+        "amortisation-schedule",
+        "equal-principal-vs-equal-payment",
+        "mortgage-prepayment",
+        "floating-rate-reset",
+        "apr-irr-flat-fee",
+        "inflation-opportunity-cost-loan",
+        "reading-a-loan-contract"
+      ]
+    },
+    {
+      "concept": "leverage-multiplies-gains-losses",
+      "page": "how-to-read-financial-statements",
+      "taughtBy": [
+        "three-statement-articulation",
+        "accrual-accounting",
+        "cash-conversion-cycle",
+        "dupont-roe",
+        "share-buybacks-eps",
+        "earnings-quality",
+        "financial-reporting-frontier"
+      ]
+    },
+    {
+      "concept": "margin-call-price",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
+      "concept": "margin-call-price",
+      "page": "how-a-crisis-spreads",
+      "taughtBy": [
+        "collateral-haircut-repo",
+        "fire-sales-liquidity-spiral",
+        "procyclical-leverage",
+        "common-holdings-contagion",
+        "contagion-financial-network",
+        "credit-cycle-minsky",
+        "securitisation-shadow-banking",
+        "dash-for-cash-2020",
+        "non-bank-intermediation-leverage"
+      ]
+    },
+    {
+      "concept": "margin-call-price",
+      "page": "how-option-strategies-pay",
+      "taughtBy": [
+        "vertical-spread-collar",
+        "iron-condor-butterfly-straddle",
+        "calendar-diagonal-spread",
+        "option-pop-vs-expected-value",
+        "option-margin-buying-power",
+        "option-strategies-frontier-2026"
+      ]
+    },
+    {
+      "concept": "margin-call-first-passage",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "margin-call-first-passage",
+      "page": "what-volatility-is",
+      "taughtBy": [
+        "realized-volatility-estimators",
+        "volatility-clustering-garch",
+        "vix-from-option-strip",
+        "variance-risk-premium",
+        "vix-futures-term-structure-roll",
+        "volatility-trading-frontier-2026"
+      ]
+    },
+    {
+      "concept": "forced-liquidation-cascade",
+      "page": "how-a-crisis-spreads",
+      "taughtBy": [
+        "collateral-haircut-repo",
+        "fire-sales-liquidity-spiral",
+        "procyclical-leverage",
+        "common-holdings-contagion",
+        "contagion-financial-network",
+        "credit-cycle-minsky",
+        "securitisation-shadow-banking",
+        "dash-for-cash-2020",
+        "non-bank-intermediation-leverage"
+      ]
+    },
+    {
+      "concept": "forced-liquidation-cascade",
+      "page": "why-markets-go-mad",
+      "taughtBy": [
+        "bubbles-limits-to-arbitrage",
+        "limits-to-arbitrage",
+        "short-selling-squeeze",
+        "information-cascade-herding",
+        "prospect-theory-loss-aversion",
+        "disposition-effect-overtrading",
+        "reflexivity-price-feedback",
+        "behavioural-finance-frontier-2026"
+      ]
+    },
+    {
+      "concept": "daily-reset-path-dependence",
+      "page": "how-much-risk-is-worth-taking",
+      "taughtBy": [
+        "mean-variance-efficient-frontier",
+        "sharpe-ratio-capital-market-line",
+        "estimation-error-portfolio",
+        "volatility-drag-geometric-return",
+        "rebalancing-diversification-return",
+        "kelly-criterion",
+        "portfolio-frontier-2026"
+      ]
+    },
+    {
+      "concept": "daily-reset-path-dependence",
+      "page": "compound-interest",
+      "taughtBy": [
+        "compound-interest"
+      ]
+    },
+    {
+      "concept": "daily-reset-path-dependence",
+      "page": "index-or-active",
+      "taughtBy": [
+        "cap-weighted-index-construction",
+        "return-skewness-bessembinder",
+        "luck-vs-skill-persistence",
+        "etf-creation-redemption-arbitrage",
+        "grossman-stiglitz-passive-equilibrium",
+        "index-or-active-frontier-2026"
+      ]
+    },
+    {
+      "concept": "synthetic-leverage",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
+      "concept": "synthetic-leverage",
+      "page": "how-option-strategies-pay",
+      "taughtBy": [
+        "vertical-spread-collar",
+        "iron-condor-butterfly-straddle",
+        "calendar-diagonal-spread",
+        "option-pop-vs-expected-value",
+        "option-margin-buying-power",
+        "option-strategies-frontier-2026"
+      ]
+    },
+    {
+      "concept": "leverage-disputes-2026",
+      "page": "how-a-crisis-spreads",
+      "taughtBy": [
+        "collateral-haircut-repo",
+        "fire-sales-liquidity-spiral",
+        "procyclical-leverage",
+        "common-holdings-contagion",
+        "contagion-financial-network",
+        "credit-cycle-minsky",
+        "securitisation-shadow-banking",
+        "dash-for-cash-2020",
+        "non-bank-intermediation-leverage"
       ]
     },
     {
@@ -25610,10 +25824,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4243773,
+  "sizeBytes": 4255216,
   "questionsBytes": 173006,
-  "combinedBytes": 4416779,
-  "indexBytes": 79534,
+  "combinedBytes": 4428222,
+  "indexBytes": 79799,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 224237,
@@ -25628,7 +25842,7 @@
     "systems.edges": 145211,
     "systems.questions": 21577,
     "measurement.nodes": 71900,
-    "measurement.edges": 270196,
+    "measurement.edges": 270640,
     "measurement.questions": 30126,
     "matter.nodes": 93680,
     "matter.edges": 111720,
@@ -25642,8 +25856,8 @@
     "computing.nodes": 515757,
     "computing.edges": 491548,
     "computing.questions": 2766,
-    "society.nodes": 416402,
-    "society.edges": 575530,
+    "society.nodes": 421584,
+    "society.edges": 579925,
     "society.questions": 3743,
     "tech.nodes": 85387,
     "tech.edges": 142222,
@@ -25658,7 +25872,7 @@
     "titles.zh.life": 9941,
     "titles.zh.earth": 3591,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 18376,
+    "titles.zh.society": 18594,
     "titles.zh.tech": 4093,
     "titles.en.math": 3935,
     "titles.en.waves": 5105,
@@ -25669,7 +25883,7 @@
     "titles.en.life": 12038,
     "titles.en.earth": 4325,
     "titles.en.computing": 27455,
-    "titles.en.society": 21410,
+    "titles.en.society": 21684,
     "titles.en.tech": 4894
   },
   "titleBytes": {
@@ -25682,7 +25896,7 @@
     "titles.zh.life": 9941,
     "titles.zh.earth": 3591,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 18376,
+    "titles.zh.society": 18594,
     "titles.zh.tech": 4093,
     "titles.en.math": 3935,
     "titles.en.waves": 5105,
@@ -25693,12 +25907,12 @@
     "titles.en.life": 12038,
     "titles.en.earth": 4325,
     "titles.en.computing": 27455,
-    "titles.en.society": 21410,
+    "titles.en.society": 21684,
     "titles.en.tech": 4894
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 106989
+  "upfrontBytes": 107254
 }

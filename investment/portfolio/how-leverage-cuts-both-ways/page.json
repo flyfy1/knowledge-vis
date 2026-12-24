@@ -1,13 +1,24 @@
 {
   "slug": "how-leverage-cuts-both-ways",
   "kind": "essay",
+  "category": "investment",
+  "subtopic": "portfolio",
+  "stage": "university",
+  "status": "live",
+  "path": "investment/portfolio/how-leverage-cuts-both-ways/",
+  "tags": [
+    { "zh": "金融杠杆", "en": "Leverage" },
+    { "zh": "保证金", "en": "Margin" },
+    { "zh": "杠杆 ETF", "en": "Leveraged ETFs" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "created": "2026-12-24",
   "category": "investment",
   "subtopic": "portfolio",
   "stage": "university",
   "path": "investment/portfolio/how-leverage-cuts-both-ways/",
   "tags": [
-    { "zh": "杠杆", "en": "Leverage" },
+    { "zh": "金融杠杆", "en": "Leverage" },
     { "zh": "保证金", "en": "Margin" },
     { "zh": "杠杆 ETF", "en": "Leveraged ETFs" },
     { "zh": "长文", "en": "Long-form Essay" }
