@@ -11,6 +11,7 @@
 <script src="analysis.js?v=e684bbfc"></script>
 <script src="i18n.js?v=50fb6897"></script>
 <link rel="stylesheet" href="../../../lesson-shell.css?v=20261116">
+<link rel="stylesheet" href="../../../page-provenance.css?v=a0991b31">
 <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261224b">
 </head>
 <body>
@@ -21,6 +22,8 @@
     <nav class="site-nav" data-no-autolink data-i18n-aria="site.crumb.aria"><ol><li><a href="../../../" data-crumb="home" data-i18n="site.crumb.home">首页</a></li><li><a href="../../../?category=signal" data-crumb="cat" data-i18n="site.crumb.cat">信号与系统</a></li><li><a href="../../../?category=signal&amp;subtopic=control" data-crumb="sub" data-i18n="site.crumb.sub">控制与估计</a></li></ol></nav>
     <h1 data-i18n="pageTitle">反馈与控制</h1>
     <p class="tagline" data-i18n="tagline">一辆双轮车，天生站不住。让它站住的不是更大的电机，而是一个每秒转几百圈的圈：量一下、算一下、推一下。这一页把这个圈一层层拆开——先让你亲手当一回控制器。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-inverted-pendulum-20261224" data-source-revision="50024305e760997964389d638b9d14d65ff3db8a" data-model="claude-opus-5-6 (2026-12-24 merge; the merged material by claude-opus-5-5)" data-thinking="on, effort unavailable"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 改进版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Revised edition</span></summary><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-6 (2026-12-24 merge; the merged material by claude-opus-5-5) · 思考深度：on, effort unavailable</span><span class="provenance-en" lang="en">Model: claude-opus-5-6 (2026-12-24 merge; the merged material by claude-opus-5-5) · Thinking: on, effort unavailable</span></p><p><span class="provenance-zh" lang="zh-CN">范围：2026-12-24 由 claude-opus-5-6 并入已退役的 Claude Code 平行版（claude-opus-5-5，2026-11-09）：第 1 步的 τ = √(L/g)、翻倍时间与杆长平方根定律，第 4 步的特征方程、极点与阻尼比表，第 7 步电机极限的硬边界，以及新增的第 6 步「车也要回家」（位置回路、极点配置、非最小相位）；平行版的 model.js 改名 analysis.js 留在本页。原版七个实验与其余行文不在此列，作者未记录。</span><span class="provenance-en" lang="en">Scope: Merged on 2026-12-24 by claude-opus-5-6 from the retired Claude Code parallel edition (claude-opus-5-5, 2026-11-09): the time constant and doubling times in step 1, the characteristic equation with the pole and damping tables in step 4, the hard motor-limit bound in step 7, and the new step 6 on the cart running away (position loop, pole placement, non-minimum phase); the parallel edition’s model.js stayed as analysis.js. The original seven labs and the rest of the prose are not covered here, and their author is not recorded.</span></p><p>claude-code-inverted-pendulum-20261224 · <a href="https://github.com/flyfy1/knowledge-vis/commit/50024305e760997964389d638b9d14d65ff3db8a"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 50024305</a></p></details>
+
   </div>
   <div class="lang-toggle" id="langToggle" role="group" aria-label="Language">
     <button type="button" data-lang="zh">中</button>

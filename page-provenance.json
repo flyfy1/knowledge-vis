@@ -71,6 +71,20 @@
       "previousSourceRevision": "f60206b085b573f39957895900b60e7f92ba1a73",
       "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
     },
+    "inverted-pendulum": {
+      "developer": "Claude Code",
+      "edition": "claude-code-inverted-pendulum-20261224",
+      "kind": "revised",
+      "sourceRevision": "50024305e760997964389d638b9d14d65ff3db8a",
+      "scope": {
+        "zh": "2026-12-24 由 claude-opus-5-6 并入已退役的 Claude Code 平行版（claude-opus-5-5，2026-11-09）：第 1 步的 τ = √(L/g)、翻倍时间与杆长平方根定律，第 4 步的特征方程、极点与阻尼比表，第 7 步电机极限的硬边界，以及新增的第 6 步「车也要回家」（位置回路、极点配置、非最小相位）；平行版的 model.js 改名 analysis.js 留在本页。原版七个实验与其余行文不在此列，作者未记录",
+        "en": "Merged on 2026-12-24 by claude-opus-5-6 from the retired Claude Code parallel edition (claude-opus-5-5, 2026-11-09): the time constant and doubling times in step 1, the characteristic equation with the pole and damping tables in step 4, the hard motor-limit bound in step 7, and the new step 6 on the cart running away (position loop, pole placement, non-minimum phase); the parallel edition’s model.js stayed as analysis.js. The original seven labs and the rest of the prose are not covered here, and their author is not recorded"
+      },
+      "originalAuthorship": "not asserted for the original lesson; prior contributions retained. The sections listed above were written from scratch by Claude Code (claude-opus-5-5) as a parallel edition and rewritten for this page by Claude Code (claude-opus-5-6), which recomputed every number with this page’s g = 9.8 and its own two engines; see that page’s BRIEF.md and specs/claude-code-editions.md",
+      "path": "signal/control/inverted-pendulum/index.html",
+      "model": "claude-opus-5-6 (2026-12-24 merge; the merged material by claude-opus-5-5)",
+      "thinking": "on, effort unavailable"
+    },
     "laplace": {
       "developer": "Codex",
       "edition": "codex-20261026",
