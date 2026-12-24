@@ -401,7 +401,7 @@ Put this chapter beside the last and they turn out to be one thing: **a picture 
 
 Video stacks the two: dozens of pictures a second, plus a soundtrack. Run chapter 6's arithmetic: 1920 × 1080 at 30 frames a second and 24 bits a pixel takes {=ch7.vid} bits a second uncompressed, almost 1.5 Gbit/s, more than most home connections can carry. Yet an HD film streams at a few megabits a second. The missing factor of hundreds comes partly from "neighbouring frames are almost the same" and partly from "details the eye cannot see can be thrown away", which is chapter 9.
 
-The model quantises uniformly, without dither (adding a little noise before quantising so the hiss sounds more natural) and without companding. The measured signal-to-noise ratio is computed for a full-range sine wave over two hundred thousand samples; at very few bits the formula 6.02n + 1.76 stops being accurate, and you can see measurement and formula part ways at 1 and 2 bits. {.take}
+The model quantises uniformly, without dither (adding a little noise before quantising so the hiss sounds more natural) and without companding. The measured signal-to-noise ratio is computed for a full-range sine wave over two hundred thousand samples; at very few bits the formula 6.02n + 1.76 stops being accurate, and you can see measurement and formula part ways at 1 and 2 bits. For how digital sound compares with a vinyl record, see [[how-vinyl-records-work#ch9|How Do Vinyl Records Work?, chapter 9]]. {.take}
 
 ## The same bits, read different ways {#ch8}
 

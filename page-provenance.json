@@ -6670,6 +6670,21 @@
       "path": "philosophy/reasoning/which-came-first-chicken-or-egg/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-vinyl-records-work": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-vinyl-records-work-20261224",
+      "kind": "original",
+      "sourceRevision": "3a087dd6eb961bc883c1c7737ce482ef1309875d",
+      "previousSourceRevision": "3a087dd6eb961bc883c1c7737ce482ef1309875d",
+      "scope": {
+        "zh": "整篇长文从零编写：黑胶唱片的沟槽里刻的是什么？；一根针怎么读出一整支乐队？；立体声唱片：一条沟怎么装下左右两个声道？；为什么黑胶唱片每分钟转 33⅓ 圈？；为什么越靠里，声音越差？；为什么要先把低音压小？RIAA 曲线是什么？；黑胶唱片一面能放多久？为什么只有二十来分钟？；唱片是怎么压出来的？孔打歪了会怎样？；黑胶唱片真的比数字更好听吗？；前沿：黑胶还在变什么？（2026 年 12 月）；怎样让黑胶唱片少磨损？",
+        "en": "Whole essay written from scratch: What is cut into a record's groove?; How does one needle play a whole band?; How does one groove hold stereo?; Why do records spin at 33⅓ rpm?; Why do the inner grooves sound worse?; What is the RIAA curve?; How long can one side of a record play?; How are vinyl records made?; Does vinyl really sound better than digital?; Frontier: what is still changing? (December 2026); How do you keep records from wearing out?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "arts/music/how-vinyl-records-work/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

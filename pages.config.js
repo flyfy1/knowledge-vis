@@ -490,6 +490,7 @@ window.KNOWLEDGE_ESSAYS = [
   "is-pascals-wager-a-good-bet",
   "what-the-turing-test-shows",
   "which-came-first-chicken-or-egg",
+  "how-vinyl-records-work",
   "scarcity-moves"
 ];
 
@@ -2433,6 +2434,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "琴弦自己几乎不出声，笛子里振动的是空气，普通的鼓皮没有明确音高。从吉他、琵琶、钢琴讲到笛子、单簧管、小号和鼓，说清乐器怎么发声、音色为什么不同。五个可以动手、按了才响的模型，声音都由浏览器现场合成。", en: "A string alone is almost silent, a flute vibrates only its air, and most drums have no clear pitch. Hear how guitars, pianos, flutes and drums make sound." },
     tags: [{ zh: "乐器", en: "Musical Instruments" }, { zh: "声学", en: "Acoustics" }, { zh: "音色", en: "Timbre" }, { zh: "声音合成", en: "Sound Synthesis" }, { zh: "长文", en: "Long-form Essay" }],
     category: "arts", subtopic: "music", stage: "senior", status: "live", path: "arts/music/how-instruments-make-sound/", created: "2026-12-24"
+  },
+  {
+    slug: "how-vinyl-records-work",
+    title: { zh: "黑胶唱片原理：唱片为什么能发出声音？", en: "How Do Vinyl Records Work? One Groove, a Whole Band" },
+    desc: { zh: "一条塑料沟槽怎么存下一整支乐队，还分得出左右？从针尖、立体声沟槽、每分钟 33 转、内圈失真、RIAA 曲线讲到压片和磨损，也公平地回答黑胶是不是更好听。六个可以动手的模型，声音按了才响。", en: "How do vinyl records work? One groove holds a whole band in stereo. See the needle, the 33 rpm choice, the RIAA curve, and whether vinyl really sounds better." },
+    tags: [{ zh: "黑胶唱片", en: "Vinyl Records" }, { zh: "声学", en: "Acoustics" }, { zh: "录音技术", en: "Sound Recording" }, { zh: "立体声", en: "Stereo Sound" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "music", stage: "senior", status: "live", path: "arts/music/how-vinyl-records-work/", created: "2026-12-24"
   },
   {
     slug: "why-notes-sound-good-together",
