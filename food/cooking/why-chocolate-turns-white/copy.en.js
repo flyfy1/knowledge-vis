@@ -337,11 +337,13 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Food & Flavor",
   "site.crumb.sub": "The Physics of Cooking",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../chemistry/matter/what-plastic-is/\">What Is Plastic Made Of, and What Do the Recycling Numbers Mean?</a>: <a href=\"../../../chemistry/matter/what-plastic-is/#ch4\">its chapter 4</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.2": "<a href=\"../../../earth/climate/water-cycle/\">The Water Cycle: Steps in Order, From Evaporation to Runoff</a>: <a href=\"../../../earth/climate/water-cycle/#step1\">its step 1</a> → <a href=\"#ch11\">this page chapter 11</a>",
+  "site.bl.3": "<a href=\"../../../earth/geo/how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>: <a href=\"../../../earth/geo/how-rocks-form/#ch3\">its chapter 3</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.4": "<a href=\"../why-browning-tastes-good/\">Why Browned Food Tastes Better</a>: <a href=\"../why-browning-tastes-good/#ch1\">its chapter 1</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/particles-states/\">Particles & States · Temperature Is How Wildly They Move</a>",
   "site.rel.2": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">Why Atoms Stick Together</a>",
-  "site.rel.3": "<a href=\"../../../chemistry/matter/what-plastic-is/\">What Is Plastic Made Of, and What Do the Recycling Numbers Mean?</a>",
-  "site.rel.4": "<a href=\"../../../earth/geo/how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>",
-  "site.rel.5": "<a href=\"../../../chemistry/reactions/activation-energy/\">Activation Energy: Definition, Diagram and Arrhenius Equation</a>",
-  "site.rel.6": "<a href=\"../../../earth/climate/water-cycle/\">The Water Cycle: Steps in Order, From Evaporation to Runoff</a>"
+  "site.rel.3": "<a href=\"../../../chemistry/reactions/activation-energy/\">Activation Energy: Definition, Diagram and Arrhenius Equation</a>"
 };

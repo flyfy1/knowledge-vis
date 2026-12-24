@@ -43,14 +43,48 @@
    "anchor": "step1"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-plastic-is",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "water-cycle",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "how-rocks-form",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-browning-tastes-good",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    }
+   ]
+  }
+ ],
  "related": [
   "particles-states",
   "why-atoms-stick-together",
-  "what-plastic-is",
-  "how-rocks-form",
-  "activation-energy",
-  "water-cycle"
+  "activation-energy"
  ],
  "bindings": [
   "ch5.big",

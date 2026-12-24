@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2173 个概念 · 3743 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2179 个概念 · 3750 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3185,6 +3185,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | pH 标度 / The pH scale | ../chemistry/solutions/ph-scale/#step1 | ph-scale#step1 |
 | 缓冲溶液与缓冲容量 / Buffer solutions & buffer capacity | ../chemistry/solutions/buffer-capacity/#step1 | buffer-capacity#step1 |
 | 辣椒素和 TRPV1：烫的假警报 / Capsaicin and TRPV1: a false heat alarm | ../food/flavor/why-spicy-is-not-a-taste/#ch2 | why-spicy-is-not-a-taste |
+| 可可脂的六种晶型 / The six crystal forms of cocoa butter | ../food/cooking/why-chocolate-turns-white/#ch3 | why-chocolate-turns-white |
 | 萃取率和浓度：一杯咖啡的两个数 / Extraction yield and strength: the two numbers of a cup | ../food/drinks/how-coffee-and-tea-extract/#ch1 | how-coffee-and-tea-extract |
 | 反应速率与碰撞理论 / Reaction rates & collision theory | ../chemistry/reactions/reaction-rates/#step0 | reaction-rates#step0 |
 | 厚一倍，时间四倍：热扩散时间 L²/α / Twice as thick, four times as long: the diffusion time L²/α | ../food/cooking/why-cooking-times-vary/#ch2 | why-cooking-times-vary |
@@ -3197,6 +3198,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 酱油的三段：制曲、酱醪、加热 / Soy sauce in three stages: koji, moromi, heating | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch1 | how-soy-sauce-gets-its-flavor |
 | 弱酸电离平衡 · Ka / Weak-acid equilibrium · Ka | ../chemistry/solutions/acid-base-equilibrium/#step1 | acid-base-equilibrium#step1 |
 | 含水量与烘焙百分比 / Dough hydration and baker's percentage | ../food/cooking/how-bread-rises/#ch3 | how-bread-rises |
+| 巧克力调温 / Tempering chocolate | ../food/cooking/why-chocolate-turns-white/#ch4 | why-chocolate-turns-white |
 | 快冲洗、慢扩散：咖啡是怎么溶出来的 / Fast rinse, slow diffusion: how coffee dissolves | ../food/drinks/how-coffee-and-tea-extract/#ch2 | how-coffee-and-tea-extract |
 | 内切酶和外切酶的配合 / Endopeptidases and exopeptidases working together | ../food/flavor/why-fermented-tofu-tastes-good/#ch2 | why-fermented-tofu-tastes-good |
 | 塑料的玻璃化转变和结晶 / Glass transition and crystals in plastics | ../chemistry/matter/what-plastic-is/#ch4 | what-plastic-is |
@@ -3209,6 +3211,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 胶原变明胶：炖肉为什么要几个小时 / Collagen into gelatin: why a braise takes hours | ../food/cooking/why-cooking-times-vary/#ch4 | why-cooking-times-vary |
 | 油滴的表面积与界面张力 / Droplet surface area and interfacial tension | ../food/cooking/why-oil-and-water-dont-mix/#ch3 | why-oil-and-water-dont-mix |
 | 意式咖啡的通道效应 / Channelling in espresso | ../food/drinks/how-coffee-and-tea-extract/#ch5 | how-coffee-and-tea-extract |
+| 油霜：可可脂跑到表面重新结晶 / Fat bloom: cocoa butter that set again at the surface | ../food/cooking/why-chocolate-turns-white/#ch7 | why-chocolate-turns-white |
 | 瓶底三角里的塑料编号 / The recycling numbers on plastic | ../chemistry/matter/what-plastic-is/#ch6 | what-plastic-is |
 | 史高维尔辣度单位 / The Scoville scale | ../food/flavor/why-spicy-is-not-a-taste/#ch4 | why-spicy-is-not-a-taste |
 | 为什么酱油要加小麦 / Why soy sauce uses wheat | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch3 | how-soy-sauce-gets-its-flavor |
@@ -3223,7 +3226,9 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 盐、水分活度和谁能活 / Salt, water activity and what can grow | ../food/flavor/why-fermented-tofu-tastes-good/#ch4 | why-fermented-tofu-tastes-good |
 | 六大茶类：差在哪一步 / The six types of tea, by deciding step | ../food/drinks/how-coffee-and-tea-extract/#ch7 | how-coffee-and-tea-extract |
 | 酸面种：酵母和乳酸菌谁长得快 / Sourdough: the balance of yeast and lactic bacteria | ../food/cooking/how-bread-rises/#ch6 | how-bread-rises |
+| 糖霜和露点：巧克力出冰箱为什么要先回温 / Sugar bloom and the dew point: why to warm chocolate before unwrapping | ../food/cooking/why-chocolate-turns-white/#ch11 | why-chocolate-turns-white |
 | 吃辣的敏化和脱敏 / Building tolerance to spicy food | ../food/flavor/why-spicy-is-not-a-taste/#ch7 | why-spicy-is-not-a-taste |
+| 巧克力遇水结块 / Why water makes chocolate seize | ../food/cooking/why-chocolate-turns-white/#ch9 | why-chocolate-turns-white |
 | 蛋黄酱为什么会散，怎么救 / Why mayonnaise splits, and how to fix it | ../food/cooking/why-oil-and-water-dont-mix/#ch6 | why-oil-and-water-dont-mix |
 | 微塑料：怎么量，有没有害 / Microplastics: how they are measured and whether they do harm | ../chemistry/matter/what-plastic-is/#ch9 | what-plastic-is |
 | 气味活度值：闻到的不是最多的 / Odour activity value: what you smell is not what is most abundant | ../food/flavor/why-fermented-tofu-tastes-good/#ch5 | why-fermented-tofu-tastes-good |
@@ -3235,6 +3240,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 褐变研究的前沿：天冬酰胺酶、脉冲电场与视觉控温 / The frontier of browning science: asparaginase, PEF and vision control | ../food/cooking/why-browning-tastes-good/#ch10 | why-browning-tastes-good |
 | 咖啡因：一杯有多少，留多久 / Caffeine: how much is in a cup and how long it stays | ../food/drinks/how-coffee-and-tea-extract/#ch9 | how-coffee-and-tea-extract |
 | 松花蛋：碱渗进蛋里 / Century egg: alkali soaking into an egg | ../food/flavor/why-fermented-tofu-tastes-good/#ch6 | why-fermented-tofu-tastes-good |
+| 不用调温的巧克力：前沿 / Chocolate without tempering: the frontier | ../food/cooking/why-chocolate-turns-white/#ch10 | why-chocolate-turns-white |
 | 烹饪物理的前沿：周期加热、射频烤箱和会预测的温度计 / The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers | ../food/cooking/why-cooking-times-vary/#ch10 | why-cooking-times-vary |
 | 回收的逐圈损失和降级回收 / Recycling losses and downcycling | ../chemistry/matter/what-plastic-is/#ch10 | what-plastic-is |
 | 肥皂与胶束 / Soap and micelles | ../food/cooking/why-oil-and-water-dont-mix/#ch7 | why-oil-and-water-dont-mix |
@@ -4940,7 +4946,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-443 个页面拥有 2170 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+444 个页面拥有 2176 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -8798,6 +8804,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 香气窗口：为什么火太大反而没那么香 / The aroma window: why too much heat burns aroma | `food/cooking/why-browning-tastes-good/#ch6` |
 | “锁住肉汁”是错的；先煎还是后煎 / Searing does not seal in juices; reverse searing | `food/cooking/why-browning-tastes-good/#ch7` |
 | 褐变研究的前沿：天冬酰胺酶、脉冲电场与视觉控温 / The frontier of browning science: asparaginase, PEF and vision control | `food/cooking/why-browning-tastes-good/#ch10` |
+
+### 巧克力为什么会变白 / Why Does Chocolate Turn White?
+
+`food/cooking/why-chocolate-turns-white/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 可可脂的六种晶型 / The six crystal forms of cocoa butter | `food/cooking/why-chocolate-turns-white/#ch3` |
+| 巧克力调温 / Tempering chocolate | `food/cooking/why-chocolate-turns-white/#ch4` |
+| 油霜：可可脂跑到表面重新结晶 / Fat bloom: cocoa butter that set again at the surface | `food/cooking/why-chocolate-turns-white/#ch7` |
+| 糖霜和露点：巧克力出冰箱为什么要先回温 / Sugar bloom and the dew point: why to warm chocolate before unwrapping | `food/cooking/why-chocolate-turns-white/#ch11` |
+| 巧克力遇水结块 / Why water makes chocolate seize | `food/cooking/why-chocolate-turns-white/#ch9` |
+| 不用调温的巧克力：前沿 / Chocolate without tempering: the frontier | `food/cooking/why-chocolate-turns-white/#ch10` |
 
 ### 一块肉要煮多久 / How Long Food Takes to Cook
 

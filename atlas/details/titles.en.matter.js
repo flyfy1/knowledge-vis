@@ -12,6 +12,7 @@ Particles & States · Temperature Is How Wildly They Move
 The pH scale
 Buffer solutions & buffer capacity
 Capsaicin and TRPV1: a false heat alarm
+The six crystal forms of cocoa butter
 Extraction yield and strength: the two numbers of a cup
 Reaction rates & collision theory
 Twice as thick, four times as long: the diffusion time L²/α
@@ -24,6 +25,7 @@ Protein has to be cut into amino acids before you taste it
 Soy sauce in three stages: koji, moromi, heating
 Weak-acid equilibrium · Ka
 Dough hydration and baker's percentage
+Tempering chocolate
 Fast rinse, slow diffusion: how coffee dissolves
 Endopeptidases and exopeptidases working together
 Glass transition and crystals in plastics
@@ -36,6 +38,7 @@ pH and baking soda: freeing reactive amines
 Collagen into gelatin: why a braise takes hours
 Droplet surface area and interfacial tension
 Channelling in espresso
+Fat bloom: cocoa butter that set again at the surface
 The recycling numbers on plastic
 The Scoville scale
 Why soy sauce uses wheat
@@ -50,7 +53,9 @@ How long plastic lasts, and where 450 years comes from
 Salt, water activity and what can grow
 The six types of tea, by deciding step
 Sourdough: the balance of yeast and lactic bacteria
+Sugar bloom and the dew point: why to warm chocolate before unwrapping
 Building tolerance to spicy food
+Why water makes chocolate seize
 Why mayonnaise splits, and how to fix it
 Microplastics: how they are measured and whether they do harm
 Odour activity value: what you smell is not what is most abundant
@@ -62,6 +67,7 @@ Killing bacteria is temperature times time: D and z values
 The frontier of browning science: asparaginase, PEF and vision control
 Caffeine: how much is in a cup and how long it stays
 Century egg: alkali soaking into an egg
+Chocolate without tempering: the frontier
 The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers
 Recycling losses and downcycling
 Soap and micelles

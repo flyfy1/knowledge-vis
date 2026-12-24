@@ -2039,6 +2039,15 @@ chapters.push(
   ['铁轨下面为什么铺石子', 'why are there rocks on train tracks', RAIL + '#ch8'],
   ['磁浮', 'maglev', RAIL + '#ch9'],
 );
+// why-chocolate-turns-white (2026-12-24, food/cooking).
+const CHOCO = 'food/cooking/why-chocolate-turns-white/';
+chapters.push(
+  ['可可脂熔点', 'cocoa butter melting point', CHOCO + '#ch3'],
+  ['巧克力怎么调温', 'how to temper chocolate', CHOCO + '#ch4'],
+  ['油霜', 'fat bloom', CHOCO + '#ch7'],
+  ['巧克力进水', 'seized chocolate', CHOCO + '#ch9'],
+  ['糖霜', 'sugar bloom', CHOCO + '#ch11'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2365,6 +2374,11 @@ for (const q of ['密铺', 'what is a tessellation', '密铺是什么意思', 't
 for (const q of ['火车为什么不会脱轨', 'how do trains stay on the track']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === RAIL, `"${q}" opens the page ${RAIL} itself (got ${hit && hit.href})`);
+}
+// why-chocolate-turns-white: the question of the whole page opens the page itself.
+for (const q of ['巧克力为什么会变白', 'why does chocolate turn white']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === CHOCO, `"${q}" opens the page ${CHOCO} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

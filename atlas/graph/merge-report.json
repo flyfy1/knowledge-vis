@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2173,
-    "edges": 3743,
+    "nodes": 2179,
+    "edges": 3750,
     "trails": 14,
     "questions": 124,
-    "fragments": 414
+    "fragments": 415
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -23953,6 +23953,74 @@
       ]
     },
     {
+      "concept": "cocoa-butter-polymorphs",
+      "page": "particles-states",
+      "taughtBy": [
+        "particles-states"
+      ]
+    },
+    {
+      "concept": "cocoa-butter-polymorphs",
+      "page": "why-atoms-stick-together",
+      "taughtBy": [
+        "confinement-kinetic-energy",
+        "h2-plus-lcao",
+        "bond-order-mo-filling",
+        "huckel-aromaticity",
+        "polar-to-ionic-bond",
+        "madelung-lattice-energy",
+        "energy-bands-band-gap",
+        "vsepr-hybridisation",
+        "intermolecular-forces",
+        "lennard-jones-md",
+        "structure-determines-properties",
+        "polymer-entropic-spring",
+        "protein-folding-hp",
+        "electronic-structure-frontier",
+        "four-questions-for-a-material"
+      ]
+    },
+    {
+      "concept": "cocoa-butter-polymorphs",
+      "page": "what-plastic-is",
+      "taughtBy": [
+        "polymerisation-chain-growth",
+        "glass-transition-crystallinity",
+        "resin-identification-code",
+        "plastic-persistence",
+        "microplastics-measurement-health",
+        "recycling-yield-downcycling",
+        "plastics-frontier"
+      ]
+    },
+    {
+      "concept": "chocolate-tempering",
+      "page": "how-rocks-form",
+      "taughtBy": [
+        "three-rock-types",
+        "cooling-rate-crystal-size",
+        "rock-cycle-paths",
+        "stratigraphy-relative-age",
+        "radiometric-dating-uranium-lead",
+        "geological-time-scale",
+        "geochronology-frontier"
+      ]
+    },
+    {
+      "concept": "chocolate-tempering",
+      "page": "activation-energy",
+      "taughtBy": [
+        "activation-energy"
+      ]
+    },
+    {
+      "concept": "sugar-bloom-dew-point",
+      "page": "water-cycle",
+      "taughtBy": [
+        "water-cycle"
+      ]
+    },
+    {
       "concept": "agglomeration-economies",
       "page": "why-a-few-firms-win",
       "taughtBy": [
@@ -28843,10 +28911,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4515627,
+  "sizeBytes": 4523807,
   "questionsBytes": 173006,
-  "combinedBytes": 4688633,
-  "indexBytes": 85573,
+  "combinedBytes": 4696813,
+  "indexBytes": 85760,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 228592,
@@ -28858,19 +28926,19 @@
     "circuits.edges": 96124,
     "circuits.questions": 12351,
     "systems.nodes": 68299,
-    "systems.edges": 162911,
+    "systems.edges": 163273,
     "systems.questions": 21577,
     "measurement.nodes": 77307,
     "measurement.edges": 283435,
     "measurement.questions": 30126,
-    "matter.nodes": 98515,
-    "matter.edges": 117441,
+    "matter.nodes": 102670,
+    "matter.edges": 120049,
     "matter.questions": 7898,
     "life.nodes": 201642,
     "life.edges": 201822,
     "life.questions": 2806,
     "earth.nodes": 107017,
-    "earth.edges": 151347,
+    "earth.edges": 151701,
     "earth.questions": 6822,
     "computing.nodes": 515676,
     "computing.edges": 494730,
@@ -28887,7 +28955,7 @@
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 3040,
     "titles.zh.measurement": 3822,
-    "titles.zh.matter": 4725,
+    "titles.zh.matter": 4923,
     "titles.zh.life": 10109,
     "titles.zh.earth": 4785,
     "titles.zh.computing": 24823,
@@ -28898,7 +28966,7 @@
     "titles.en.circuits": 1871,
     "titles.en.systems": 3703,
     "titles.en.measurement": 4379,
-    "titles.en.matter": 5698,
+    "titles.en.matter": 5955,
     "titles.en.life": 12210,
     "titles.en.earth": 5743,
     "titles.en.computing": 27455,
@@ -28911,7 +28979,7 @@
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 3040,
     "titles.zh.measurement": 3822,
-    "titles.zh.matter": 4725,
+    "titles.zh.matter": 4923,
     "titles.zh.life": 10109,
     "titles.zh.earth": 4785,
     "titles.zh.computing": 24823,
@@ -28922,7 +28990,7 @@
     "titles.en.circuits": 1871,
     "titles.en.systems": 3703,
     "titles.en.measurement": 4379,
-    "titles.en.matter": 5698,
+    "titles.en.matter": 5955,
     "titles.en.life": 12210,
     "titles.en.earth": 5743,
     "titles.en.computing": 27455,
@@ -28933,5 +29001,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 113028
+  "upfrontBytes": 113215
 }

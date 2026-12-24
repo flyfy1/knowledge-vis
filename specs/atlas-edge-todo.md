@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3643 linked page pairs · 2298 covered by an atlas edge · 14 with no concept on one side · **1331 to do**.
+3655 linked page pairs · 2305 covered by an atlas edge · 14 with no concept on one side · **1336 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -3632,6 +3632,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-browning-tastes-good#ch1` → `how-soy-sauce-gets-its-flavor#ch5`: maillard-vs-caramelisation → soy-sauce-browning
 
+## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → 巧克力为什么会变白 / Why Does Chocolate Turn White?
+
+- `why-browning-tastes-good#ch1` → `why-chocolate-turns-white#ch2`: maillard-vs-caramelisation → ?
+
 ## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → 冰箱和空调是怎么把热「搬」走的 / How a Heat Pump Moves Heat
 
 - `why-browning-tastes-good#ch2` → `how-a-heat-pump-moves-heat#ch1`: ? → latent-heat-refrigerant
@@ -3655,6 +3659,22 @@ anchor; a link to the page top has no anchor).
 ## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → 酱豆腐为什么好吃 / Why Fermented Tofu Tastes Good
 
 - `why-browning-tastes-good#ch6` → `why-fermented-tofu-tastes-good#ch5`: aroma-window-overcooking → odour-activity-value
+
+## 巧克力为什么会变白 / Why Does Chocolate Turn White? → 为什么煎过烤过的更香 / Why Browned Food Tastes Better
+
+- `why-chocolate-turns-white#ch2` → `why-browning-tastes-good#ch1`: ? → maillard-vs-caramelisation
+
+## 巧克力为什么会变白 / Why Does Chocolate Turn White? → 原子为什么会粘在一起 / Why Atoms Stick Together
+
+- `why-chocolate-turns-white#ch3` → `why-atoms-stick-together#ch7`: cocoa-butter-polymorphs → intermolecular-forces, lennard-jones-md
+
+## 巧克力为什么会变白 / Why Does Chocolate Turn White? → 活化能是什么？定义、能量图与阿伦尼乌斯公式计算 / Activation Energy: Definition, Diagram and Arrhenius Equation
+
+- `why-chocolate-turns-white#ch3` → `activation-energy#step0`: cocoa-butter-polymorphs → ?
+
+## 巧克力为什么会变白 / Why Does Chocolate Turn White? → 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far
+
+- `why-chocolate-turns-white#ch8` → `which-way-reactions-go#ch10`: ? → phase-separation-regular-solution
 
 ## 一块肉要煮多久 / How Long Food Takes to Cook → 气体压强的微观图景 · 撞墙的账本 / The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits
 

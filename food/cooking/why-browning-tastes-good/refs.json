@@ -8,6 +8,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch1.limit",
+   "to": "why-chocolate-turns-white",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch2.p1",
    "to": "how-a-heat-pump-moves-heat",
    "anchor": "ch1"
@@ -54,6 +59,15 @@
     {
      "from": "ch9",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-chocolate-turns-white",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
     }
    ]
   },

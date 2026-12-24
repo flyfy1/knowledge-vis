@@ -80,7 +80,7 @@ A third kind of browning has nothing to do with heat: **enzymatic browning**. Cu
 
 Separating Maillard from caramelisation clears up everyday kitchen puzzles. Why does butter brown and smell nutty long before vegetable oil smokes? Vegetable oil is nearly pure triglycerides—no sugar, no protein. Butter contains about 1–2% milk solids, which pack both lactose (a reducing sugar) and casein/whey proteins (amino groups). Just past 130–140 °C, those milk solids undergo rapid Maillard browning into *beurre noisette* (brown butter); clarify the butter by skimming off the milk solids and it stops browning so fast. Conversely, adding a splash of milk or cream to melting white sugar turns plain caramel into rich toffee because you have just invited amino groups into a pure-sugar pan.
 
-Different as their starting chemistry is, both high-heat pathways hit the same physical wall in a pan or oven: **water**. As long as the surface stays wet, temperature is pinned at the boiling point of water, and both pathways crawl. {.take}
+Different as their starting chemistry is, both high-heat pathways hit the same physical wall in a pan or oven: **water**. As long as the surface stays wet, temperature is pinned at the boiling point of water, and both pathways crawl. Cocoa beans need roasting too before they taste of chocolate; see [[why-chocolate-turns-white#ch2|Why Does Chocolate Turn White?, chapter 2]]. {.take}
 
 ## Where there is liquid water, temperature stops at 100 °C {#ch2}
 

@@ -6277,6 +6277,21 @@
       "path": "engineering/rail/how-trains-stay-on-track/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-chocolate-turns-white": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-chocolate-turns-white-20261224",
+      "kind": "original",
+      "sourceRevision": "8eac1d4a626c76af33118e87e6c2b3c545ce864b",
+      "previousSourceRevision": "8eac1d4a626c76af33118e87e6c2b3c545ce864b",
+      "scope": {
+        "zh": "整篇长文从零编写：变白的巧克力是发霉了吗？；巧克力是怎么做的？；可可脂为什么能凝固成六种样子？；调温到底在调什么？；三种调温办法差在哪里？；巧克力为什么“啪”地一声断开，又在嘴里化掉？；油霜和糖霜怎么分？；黑、牛奶、白巧克力和代可可脂，有什么不同？；水为什么会让巧克力结块？；能不能做出不用调温的巧克力？；巧克力怎么存放，变白了怎么办？",
+        "en": "Whole essay written from scratch: Is the white coating on chocolate mould?; How is chocolate made?; Why can cocoa butter set in six different ways?; What does tempering actually do?; Which tempering method should you use?; Why does chocolate snap, then melt in your mouth?; How do you tell fat bloom from sugar bloom?; What is the difference between dark, milk, white and compound chocolate?; Why does water make chocolate seize?; Can chocolate be made without tempering?; How should you store chocolate, and what if it has turned white?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "food/cooking/why-chocolate-turns-white/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

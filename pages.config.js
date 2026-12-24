@@ -459,6 +459,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-cells-make-energy",
   "which-shapes-tile-a-floor",
   "how-trains-stay-on-track",
+  "why-chocolate-turns-white",
   "scarcity-moves"
 ];
 
@@ -3067,6 +3068,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "同一块肉，水煮和油煎为什么是两种味道？这篇从美拉德反应和焦糖化讲起：为什么有水的地方过不了 100 °C，表面必须先干才开始上色，温度每升十度快多少，小苏打为什么让洋葱更快变棕，香味分子从哪来、为什么火太大反而没那么香，“锁住肉汁”为什么是错的、先煎还是后煎，爆炒里的锅气怎么来的，丙烯酰胺和焦煳的风险，最后是前沿和让任何东西更香的四个旋钮。", en: "Why do boiled meat and seared meat taste like two completely different foods? Starting from Maillard browning and caramelisation: why liquid water pins the surface at 100 °C, why the surface must dry before it browns, how much faster browning runs for every ten degrees, why baking soda speeds up caramelising onions, where the aroma molecules come from and why too much heat makes them sparser, why \"searing seals in juices\" is wrong and whether to sear first or last, how wok hei happens in fractions of a second, acrylamide and charring risks, and finally the frontier and four knobs to brown anything better." },
     tags: [{ zh: "烹饪", en: "Cooking" }, { zh: "美拉德反应", en: "Maillard Reaction" }, { zh: "食品化学", en: "Food Chemistry" }, { zh: "物理", en: "Physics" }, { zh: "长文", en: "Long-form Essay" }],
     category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/why-browning-tastes-good/", created: "2026-12-10"
+  },
+  {
+    slug: "why-chocolate-turns-white",
+    title: { zh: "巧克力为什么会变白", en: "Why Does Chocolate Turn White?" },
+    desc: { zh: "巧克力变白是发霉吗？常见的是油霜或糖霜，但光看外表不能排除发霉。从可可脂的六种晶型讲到调温、清脆的一声“啪”、水为什么让巧克力结块，以及怎么存放。配五个可以动手的模型。", en: "The white coating is often fat or sugar that has moved, but looks alone cannot rule out mould. How tempering works, why water ruins it, how to store it." },
+    tags: [{ zh: "巧克力", en: "Chocolate" }, { zh: "结晶", en: "Crystallisation" }, { zh: "食品科学", en: "Food Science" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/why-chocolate-turns-white/", created: "2026-12-24"
   },
   {
     slug: "why-cooking-times-vary",
