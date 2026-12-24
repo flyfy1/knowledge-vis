@@ -36,7 +36,7 @@
         "zh": "变化率、有向速度与速率的说明",
         "en": "Explanations of rates of change, signed velocity and speed"
       },
-      "originalAuthorship": "not asserted; prior contributions retained",
+      "originalAuthorship": "not asserted; prior contributions retained; one sentence that links to why-achilles-catches-the-tortoise added by a Claude Code registrar session on 2026-12-24 (commit 15f4cef8f)",
       "path": "math/calculus/derivative/index.html",
       "previousSourceRevision": "f60206b085b573f39957895900b60e7f92ba1a73",
       "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
@@ -2222,8 +2222,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-inside-a-phone-20261111",
       "kind": "original",
-      "sourceRevision": "cf7d70e3672dead9e2754dc549663eee2ca9977a",
-      "previousSourceRevision": "ca9db42acbc9d0582e8711f1b23a3d899e5870dc",
+      "sourceRevision": "07c1342aa4e778fecaea7a37193a2fdb9dc90056",
+      "previousSourceRevision": "cf7d70e3672dead9e2754dc549663eee2ca9977a",
       "scope": {
         "zh": "整篇长文从零编写：GPS 与钟差、电池内阻、三原色与子像素、加速度计、电容触摸、散粒噪声、纠错码与基站切换",
         "en": "Whole essay written from scratch: GPS and clock bias, battery internal resistance, RGB subpixels, the accelerometer, capacitive touch, shot noise, error-correcting codes and cell handover"
@@ -2250,7 +2250,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-same-votes-different-winner-20261111",
       "kind": "original",
-      "sourceRevision": "ae4c4ff0f54f1f28099d5a2b868f4d2cf4af3568",
+      "sourceRevision": "7151e17e3093fac9889f286d4347c382c361c024",
       "scope": {
         "zh": "整篇长文从零编写：投票规则的分歧、孔多塞循环、阿罗定理、搅局者与策略投票、中位选民、杰利蝾螈、议席分配悖论与陪审团定理",
         "en": "Whole essay written from scratch: voting rules that disagree, Condorcet cycles, Arrow’s theorem, spoilers and strategic voting, the median voter, gerrymandering, apportionment paradoxes and the jury theorem"
@@ -2258,7 +2258,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-11 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "society/civics/same-votes-different-winner/index.html",
       "originalSourceRevision": "41ef908404a95bc93256ff3fd912c1494b79a690",
-      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b"
+      "previousSourceRevision": "ae4c4ff0f54f1f28099d5a2b868f4d2cf4af3568"
     },
     "switches-that-compute": {
       "developer": "Claude Code",
@@ -2306,7 +2306,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-the-planet-warms-20261111",
       "kind": "original",
-      "sourceRevision": "139baf6b83c4103ed5eb837c420230934590e46d",
+      "sourceRevision": "1bc51eaa467e682afcd0e4ae187121b7deeb12cc",
       "scope": {
         "zh": "整篇长文从零编写：能量平衡、单层与多层大气、排放高度、二氧化碳“饱和”与对数强迫、气候反馈、敏感度区间与海洋的拖延",
         "en": "Whole essay written from scratch: energy balance, one and many atmospheric layers, emission height, CO₂ “saturation” and logarithmic forcing, climate feedbacks, the sensitivity range and the ocean’s lag"
@@ -2314,7 +2314,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-11 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "earth/climate/why-the-planet-warms/index.html",
       "originalSourceRevision": "73e5581b508fe435a27caee5bbffdcabcc0d88fb",
-      "previousSourceRevision": "b44f18b59e51f52ae5a0f364c034febebff53ca4"
+      "previousSourceRevision": "139baf6b83c4103ed5eb837c420230934590e46d"
     },
     "why-the-sky-is-blue": {
       "developer": "Claude Code",
@@ -3140,8 +3140,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-can-a-country-go-bankrupt-20261202",
       "kind": "original",
-      "sourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2",
-      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "7151e17e3093fac9889f286d4347c382c361c024",
+      "previousSourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2",
       "scope": {
         "zh": "整篇长文从零编写：家庭账与国家账、赤字与债务、r − g 债务方程与稳住比例的基本盈余、本币债与外币债、希腊阿根廷斯里兰卡的违约与重组、现收现付养老金与抚养比、延迟退休、财政乘数、2026 年 11 月美国日本中国的债务读数、看到“某国要破产”时问的五个问题",
         "en": "Whole essay written from scratch: a household's books and a state's books, deficits and debt, the r − g debt equation and the debt-stabilising primary balance, domestic- and foreign-currency debt, the defaults and restructurings of Greece, Argentina and Sri Lanka, pay-as-you-go pensions and the dependency ratio, raising the retirement age, fiscal multipliers, US, Japanese and Chinese debt readings in November 2026, five questions to ask when a country is said to be going bankrupt"
@@ -3500,8 +3500,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-much-a-wire-can-carry-20261202",
       "kind": "original",
-      "sourceRevision": "6b34b72b074f57cdc99f9299db8adc0ba629f342",
-      "previousSourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
+      "sourceRevision": "07c1342aa4e778fecaea7a37193a2fdb9dc90056",
+      "previousSourceRevision": "6b34b72b074f57cdc99f9299db8adc0ba629f342",
       "scope": {
         "zh": "整篇长文从零编写：意外有多少比特；压缩有一个底；压缩就是预测；噪声会翻转比特；带宽和信噪比；香农定理最惊人的那半句；汉明码：用距离换纠错；里德–所罗门：有限域上的多项式；逼近极限：稀疏图上的置信传播；极化码：把信道分成好的和坏的；调制：一个符号带几个比特；多根天线：空间里的平行通道；前沿在哪里；读懂一张规格表",
         "en": "Whole essay written from scratch: How many bits is a surprise; Compression has a floor; Compression is prediction; Noise flips bits; Bandwidth and signal-to-noise ratio; The most astonishing half of Shannon's theorem; Hamming codes: trading distance for correction; Reed–Solomon: polynomials over a finite field; Approaching the limit: belief propagation on sparse graphs; Polar codes: sorting the channel into good and bad; Modulation: several bits per symbol; Multiple antennas: parallel channels in space; Where the frontier is; Reading a spec sheet"
@@ -3590,8 +3590,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-small-choices-become-big-patterns-20261202",
       "kind": "original",
-      "sourceRevision": "5aa906ce07e5672c176c6e996b8d238ec82b41d7",
-      "previousSourceRevision": "73e95831e709ac6f479cef73f025c2661e769478",
+      "sourceRevision": "7151e17e3093fac9889f286d4347c382c361c024",
+      "previousSourceRevision": "5aa906ce07e5672c176c6e996b8d238ec82b41d7",
       "scope": {
         "zh": "整篇长文从零编写：稍微偏好一点，就分成两片；多少人先做我才跟：阈值与雪崩；六个人就能连到任何人；少数节点连着大多数：枢纽从哪来；你的朋友比你朋友多；东西在网络上怎么传；前沿在哪（2026 年 12 月）：在几千万人身上做实验；收尾：看到“爆红”和“突然”，问三件事",
         "en": "Whole essay written from scratch: A slight preference is enough to split the city in two; How many must go first before I follow: thresholds and cascades; Six people to anyone; A few nodes link to most: where hubs come from; Your friends have more friends than you; How things spread on a network; Where the frontier is (December 2026): experiments on tens of millions of people; Wrap-up: when something goes viral or suddenly tips, ask three questions"
@@ -3650,8 +3650,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-weather-is-forecast-20261202",
       "kind": "original",
-      "sourceRevision": "201d6edad19053cd1e5bf51820e02138a3de941f",
-      "previousSourceRevision": "b44f18b59e51f52ae5a0f364c034febebff53ca4",
+      "sourceRevision": "1bc51eaa467e682afcd0e4ae187121b7deeb12cc",
+      "previousSourceRevision": "201d6edad19053cd1e5bf51820e02138a3de941f",
       "scope": {
         "zh": "整篇长文从零编写：风为什么绕着低压转；冷暖空气相遇的地方；把大气切成格子往前算；今天的天气到底是什么样：把观测揉进模型；差之毫厘：可预报的期限；算五十遍：集合预报与「降水概率 70%」；台风的能量从哪来；前沿在哪（2026 年 12 月）：机器学习预报模型和传统模型",
         "en": "Whole essay written from scratch: Why wind circles a low; Where warm and cold air meet; Cutting the atmosphere into grid cells and stepping it forward; What the weather is right now: blending observations into the model; Small errors, large differences: the predictability limit; Running fifty times: ensemble forecasts and “70% chance of rain”; Where a typhoon gets its energy; Where the frontier is (December 2026): machine-learning weather models and traditional ones"
@@ -3725,8 +3725,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-bridges-stand-20261202",
       "kind": "original",
-      "sourceRevision": "0836bf565f0c032a1b68cdf077decba81cccaeb4",
-      "previousSourceRevision": "2b9024342e30924334ce588a2adc1a09818a0087",
+      "sourceRevision": "7c63988ddbf37302fdf5cb904bf2c88d6969dcb6",
+      "previousSourceRevision": "0836bf565f0c032a1b68cdf077decba81cccaeb4",
       "scope": {
         "zh": "整篇长文从零编写：每个节点上，力都要抵消；梁怎么弯：弯矩和截面形状；细长的柱子不是被压碎的，是被压弯的；拱、悬索和斜拉：让材料只受拉或只受压；放大一倍为什么不行；风、人群和共振；留多少余量：安全系数与疲劳；前沿在哪（2026 年 12 月）：最长跨度、健康监测、垮塌调查",
         "en": "Whole essay written from scratch: Force balance at every joint; How a beam bends: bending moment and section shape; Slender columns are not crushed, they buckle; Arches, cables and cable-stays: keeping material in tension or compression; Why you cannot simply scale a bridge up; Wind, crowds and resonance; How much margin to leave: safety factors and fatigue; Where the frontier is (December 2026): record spans, health monitoring, collapse investigations"
@@ -3843,7 +3843,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-web-login-works-20261210",
       "kind": "original",
-      "sourceRevision": "c5df553be69e6d15268dd47c342fe5ba81aa37ca",
+      "sourceRevision": "07c1342aa4e778fecaea7a37193a2fdb9dc90056",
       "scope": {
         "zh": "整篇长文从零编写：点一下“登录”之后发生了什么",
         "en": "Whole essay written from scratch: What Happens When You Click Sign In"
@@ -3852,7 +3852,7 @@
       "path": "computing/software/how-web-login-works/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "44732e2ceb4f4a9304ce4aefc280ec3313c60a4c"
+      "previousSourceRevision": "c5df553be69e6d15268dd47c342fe5ba81aa37ca"
     },
     "how-tmux-keeps-sessions-alive": {
       "developer": "Claude Code",
@@ -3946,7 +3946,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-everything-becomes-bits-20261210",
       "kind": "original",
-      "sourceRevision": "60447b1f82332689c3add31c13be49dd30a07b2c",
+      "sourceRevision": "07c1342aa4e778fecaea7a37193a2fdb9dc90056",
       "scope": {
         "zh": "整篇长文从零编写：一切是怎么变成 0 和 1 的",
         "en": "Whole essay written from scratch: How Everything Becomes Zeros and Ones"
@@ -3954,7 +3954,8 @@
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "computing/foundations/how-everything-becomes-bits/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "60447b1f82332689c3add31c13be49dd30a07b2c"
     },
     "how-a-transistor-becomes-a-gate": {
       "developer": "Claude Code",
@@ -3975,7 +3976,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-computers-cannot-compute-20261210",
       "kind": "original",
-      "sourceRevision": "e3029bc78fce1081322e1212e97a2dd4c7cdaae5",
+      "sourceRevision": "15f4cef8f189c779f58bccda5f49b07ac1536066",
       "scope": {
         "zh": "整篇长文从零编写：什么是“计算”，有什么是永远算不出来的",
         "en": "Whole essay written from scratch: What Computing Is, and What Can Never Be Computed"
@@ -3983,7 +3984,8 @@
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "computing/foundations/what-computers-cannot-compute/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "e3029bc78fce1081322e1212e97a2dd4c7cdaae5"
     },
     "how-habits-form": {
       "developer": "Claude Code",
@@ -4359,8 +4361,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-perspective-works-20261223",
       "kind": "original",
-      "sourceRevision": "0902d36cc2c1687655c00770068341ba55a0cf9b",
-      "previousSourceRevision": "cf7d70e3672dead9e2754dc549663eee2ca9977a",
+      "sourceRevision": "07c1342aa4e778fecaea7a37193a2fdb9dc90056",
+      "previousSourceRevision": "0902d36cc2c1687655c00770068341ba55a0cf9b",
       "scope": {
         "zh": "整篇长文从零编写：一张平的画怎么显出远近？一扇窗，一只眼；平行线为什么会相交于一个消失点？；一点、两点、三点透视有什么区别？；近的东西比远的大多少？地砖该怎么画；中国的长卷为什么不用一个视点？；焦距会改变透视吗？；滑动变焦是怎么拍出来的？；除了透视，还有什么让画面显得深？；眼睛为什么会上当？错觉和歪像；还有哪些问题没有解决？（截至 2026 年 12 月）；怎么在一张照片里找到消失点？",
         "en": "Whole essay written from scratch: How does a flat picture show depth? One window, one eye; Why do parallel lines meet at a vanishing point?; What is the difference between one-, two- and three-point perspective?; How much smaller do things get with distance? Drawing a tiled floor; Why don’t Chinese scroll paintings use a single viewpoint?; Does focal length change perspective?; How does a dolly zoom work?; What creates depth in a picture besides perspective?; Why do optical illusions and anamorphic drawings work?; What is still unsolved? (as of December 2026); How do you find the vanishing point in a photo?"
@@ -4374,8 +4376,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-dynasties-cycle-20261223",
       "kind": "original",
-      "sourceRevision": "eb3e3c3446db7c4256a43279ef7d2dc1ffad199e",
-      "previousSourceRevision": "2da1a2e1736d3261ef66be929f926874166662fa",
+      "sourceRevision": "7151e17e3093fac9889f286d4347c382c361c024",
+      "previousSourceRevision": "eb3e3c3446db7c4256a43279ef7d2dc1ffad199e",
       "scope": {
         "zh": "整篇长文从零编写：中国的王朝到底能活多久；人口增长会拖垮王朝吗；国家的税基是怎么流失的；什么是“精英过剩”；国家越复杂，越难维持吗；团结会一代一代消退吗；气候和瘟疫会让王朝灭亡吗；外敌是原因，还是最后一根稻草；“王朝周期”这个说法本身对吗；国家兴亡研究的前沿（2026）；读到“某国要衰落了”，该问什么",
         "en": "Whole essay written from scratch: How Long Did Chinese Dynasties Last?; Did Population Growth Bring Dynasties Down?; How Does a State Lose Its Tax Base?; What Is Elite Overproduction?; Do Complex Societies Collapse Under Their Own Weight?; Does Solidarity Fade With Each Generation?; Did Climate and Plague End Dynasties?; Were Invaders the Cause, or the Last Straw?; Is the Dynastic Cycle Real?; What Do Researchers Still Disagree About? (2026); \"Is This Country in Decline?\" Six Questions to Ask"
@@ -4509,8 +4511,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-causes-tides-20261223",
       "kind": "original",
-      "sourceRevision": "f89671b749a032da9677f0fe61b5e22f336745d5",
-      "previousSourceRevision": "d8c2fe74bbd3a98c4a083855b6cf9f13cd2dceb1",
+      "sourceRevision": "1bc51eaa467e682afcd0e4ae187121b7deeb12cc",
+      "previousSourceRevision": "f89671b749a032da9677f0fe61b5e22f336745d5",
       "scope": {
         "zh": "整篇长文从零编写：潮汐是什么力引起的？不是拉力，是拉力的差；背着月亮的那一面，为什么也涨潮？；为什么一天有两次涨潮，每天还晚五十分钟？；大潮和小潮有什么区别？；海里真的有两个水包吗？；为什么有的地方一天只涨一次潮？；为什么芬迪湾潮差那么大，钱塘江会有涌潮？；潮汐表是怎么算出来的？；月亮正在远离地球吗，一天会变长吗？；前沿：潮汐能，还有哪些没弄清楚？；去海边之前，怎么读潮汐表？",
         "en": "Whole essay written from scratch: What force causes tides? Not the pull, but the difference in pull; Why is there a high tide on the side facing away from the Moon?; Why are there two high tides a day, and why 50 minutes later each day?; Spring tide vs neap tide: what is the difference?; Are there really two tidal bulges in the ocean?; Why do some places have only one high tide a day?; Why are the Bay of Fundy tides so high, and what makes a tidal bore?; How do tide tables work?; Is the Moon moving away, and are days getting longer?; Tidal energy and open questions: what is still being worked out?; How do you read a tide table before going to the beach?"
@@ -4539,8 +4541,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-arguments-work-20261223",
       "kind": "original",
-      "sourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
-      "previousSourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0",
+      "sourceRevision": "15f4cef8f189c779f58bccda5f49b07ac1536066",
+      "previousSourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
       "scope": {
         "zh": "整篇长文从零编写：什么是论证？前提、结论，和中间那一步；有效、真、可靠，有什么区别？；“如果……那么……”的四种用法，哪两种靠不住？；所有、有些、没有：怎么用三个圆圈检查？；演绎和归纳有什么区别？大多数论证是在加分；常见的逻辑谬误有哪些？什么时候它们不算错？；稻草人谬误是什么？先把对方的话说强；滑坡谬误是什么？什么时候真的会滑下去？；偷换概念和循环论证错在哪里？；机器会检查论证吗？2026 年的前沿；怎样分析一篇文章的论证？拆一份倡议书",
         "en": "Whole essay written from scratch: What is an argument? Premises, a conclusion, and the step between; Valid vs sound: what is the difference?; Which “if … then” arguments are valid?; All, some, none: how do you test a syllogism with a Venn diagram?; Deductive vs inductive: what if an argument only makes things likely?; What are the most common logical fallacies, and when are they not mistakes?; What is a straw man argument, and what is steelmanning?; Slippery slope fallacy: when does the slope really slip?; What is equivocation, and what is wrong with circular reasoning?; Can AI check an argument? The frontier in 2026; How do you analyse an argument in a text? Take a letter apart"
@@ -4749,8 +4751,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-science-decides-20261223",
       "kind": "original",
-      "sourceRevision": "00125566bac9b0c38dab00dfcab8c465045392ed",
-      "previousSourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
+      "sourceRevision": "15f4cef8f189c779f58bccda5f49b07ac1536066",
+      "previousSourceRevision": "00125566bac9b0c38dab00dfcab8c465045392ed",
       "scope": {
         "zh": "整篇长文从零编写：可证伪性是什么意思？；理论为什么永远不能被证明？；预测错了，理论就该扔掉吗？；为什么冒险的预测说对了更有分量？；简单的理论更可能是对的吗？；什么是范式转移？；科学和伪科学怎么区分？；科学共识算不算证据？；科学家为什么会错很久？；重复危机之后，科学在怎么改？；听到一个新说法，该问哪五个问题？",
         "en": "Whole essay written from scratch: What does falsifiability mean?; Why can a theory never be proved?; If a prediction fails, is the theory wrong?; Why is a risky prediction worth more?; Is a simpler theory more likely to be true?; What is a paradigm shift?; Science vs pseudoscience: where is the line?; Does scientific consensus count as evidence?; Why can scientists be wrong for so long?; What has changed since the replication crisis?; What five questions should you ask about a new claim?"
@@ -5344,7 +5346,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-buoyancy-archimedes-20261224",
       "kind": "original",
-      "sourceRevision": "3e946a492b60daf02f6866ce72873324d7500fa1",
+      "sourceRevision": "7c63988ddbf37302fdf5cb904bf2c88d6969dcb6",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；定义与算例、浸没比例表、各节直接答案、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the definition and example, the table of floating fractions, the direct answers and the questions are new, by claude-opus-5-6"
@@ -5352,7 +5354,8 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (504ab72e432052d55b1b6e0d590c3d9db4335476, variants/claude-code/buoyancy-archimedes/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a definition, a worked example, a table of floating fractions, direct answers and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
       "path": "physics/matter/buoyancy-archimedes/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)",
+      "previousSourceRevision": "3e946a492b60daf02f6866ce72873324d7500fa1"
     },
     "taylor-series": {
       "developer": "Claude Code",
@@ -5630,8 +5633,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-fluids-flow-20261223",
       "kind": "original",
-      "sourceRevision": "36660f2a956f876b387dbf51406171f8d812e9e1",
-      "previousSourceRevision": "3e90b4bf0dba3326346fe739be61600e3d08c95d",
+      "sourceRevision": "7c63988ddbf37302fdf5cb904bf2c88d6969dcb6",
+      "previousSourceRevision": "36660f2a956f876b387dbf51406171f8d812e9e1",
       "scope": {
         "zh": "整篇长文从零编写：黏度是什么？蜂蜜为什么流得慢；为什么捏住水管，水就喷得更快；伯努利原理怎么理解？为什么流得快的地方压强低；伯努利原理的三个常见误用；管子细一半，流量为什么只剩十六分之一；层流和湍流的区别：雷诺数是什么；卡门涡街：障碍物后面为什么会甩出漩涡；阻力是怎么来的？雨滴为什么砸不伤人；边界层是什么？高尔夫球为什么有小坑；湍流：哪些已经知道，哪些还不知道（2026）；回家就能看的几件事",
         "en": "Whole essay written from scratch: What is viscosity, and why does honey pour so slowly?; Why does water speed up when you pinch a hose?; Bernoulli's principle explained: why is pressure lower where fluid moves faster?; Three common Bernoulli misconceptions; Halve a pipe's width: why does only a sixteenth of the flow get through?; Laminar vs turbulent flow: what is the Reynolds number?; The Kármán vortex street: why do obstacles shed vortices?; What causes drag, and why don't raindrops hurt?; What is a boundary layer, and why do golf balls have dimples?; Turbulence: what is known and what is not (2026); Fluid dynamics you can see at home"
@@ -5915,7 +5918,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-ships-float-20261224",
       "kind": "original",
-      "sourceRevision": "8eaf6958f0eb06d8c17311d4693d34e6c8e7cffd",
+      "sourceRevision": "7c63988ddbf37302fdf5cb904bf2c88d6969dcb6",
       "previousSourceRevision": "8eaf6958f0eb06d8c17311d4693d34e6c8e7cffd",
       "scope": {
         "zh": "整篇长文从零编写：为什么钢块会沉，钢做的船却能浮？；船能装多少货？排水量、吃水和载重线；船为什么不会翻？重心、浮心和稳心；船歪到多少度就回不来了？；船为什么会晃，稳的船为什么反而晃得难受？；舱里一点水为什么能让船翻？自由液面；水密隔舱：为什么进水只淹一格？；泰坦尼克号为什么会沉？；渡轮和货船为什么会翻？进水、超载和装货；前沿：2026 年还没弄清楚的事；看一条船，先看哪三样？",
@@ -5930,7 +5933,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-achilles-catches-the-tortoise-20261224",
       "kind": "original",
-      "sourceRevision": "973afd8add3cf00dccef754ff45c59d5dd3aa669",
+      "sourceRevision": "15f4cef8f189c779f58bccda5f49b07ac1536066",
       "previousSourceRevision": "973afd8add3cf00dccef754ff45c59d5dd3aa669",
       "scope": {
         "zh": "整篇长文从零编写：悖论是什么意思？；芝诺悖论：阿喀琉斯为什么追得上乌龟？；一尺之棰，日取其半，为什么万世不竭？；级数求和解决芝诺悖论了吗？；飞矢不动：一瞬间有没有速度？；沙堆悖论：一堆沙少了哪一粒就不是堆了？；忒修斯之船：木板全换过了，还是原来那艘吗？；“这句话是假的”：说谎者悖论怎么解？；解决一个悖论要付什么代价？；前沿：哪些问题还开着？（2026 年 12 月）；遇到一个悖论，先查哪四样？",
@@ -5945,7 +5948,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-qr-codes-work-20261224",
       "kind": "original",
-      "sourceRevision": "81c954c33b2d9408e82ec8186ebc7b4d82130e04",
+      "sourceRevision": "07c1342aa4e778fecaea7a37193a2fdb9dc90056",
       "previousSourceRevision": "81c954c33b2d9408e82ec8186ebc7b4d82130e04",
       "scope": {
         "zh": "整篇长文从零编写：二维码是谁发明的，比条码强在哪里？；三个角上的大方框是干什么用的？；斜着拍、贴在瓶子上，为什么也能扫？；一句话是怎么变成二维码的？；多写几个数，怎么就能找出错在哪里？；二维码能弄脏多少？L、M、Q、H 是什么意思？；同样大的污渍，落在哪里差别有多大？；二维码为什么看起来总是乱糟糟的？；二维码中间放图标，为什么还能扫？；二维码接下来会变成什么样？；扫二维码安全吗？扫之前看什么？；选读：里德–所罗门码怎么算",
@@ -5960,7 +5963,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-caused-the-french-revolution-20261224",
       "kind": "original",
-      "sourceRevision": "5174888a552eaa29b1d4912f7484ff91e518a6f4",
+      "sourceRevision": "7151e17e3093fac9889f286d4347c382c361c024",
       "previousSourceRevision": "5174888a552eaa29b1d4912f7484ff91e518a6f4",
       "scope": {
         "zh": "整篇长文从零编写：法国大革命是怎么发生的？先看一串事；国王欠了多少钱，钱花到哪里去了？；国王为什么不能直接加税？；1789 年，一家人的面包要花掉多少工钱？；是坏天气引发了法国大革命吗？；三级会议为什么卡在怎么数票上？；为什么从会场到了街头？巴士底狱和大恐慌；为什么没有人料到？谁先走一步；史学家怎么解释法国大革命？；用数据重看 1789：新近的研究知道了什么？；听到“某件事导致了法国大革命”，可以怎么问？",
@@ -5975,7 +5978,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-hurricanes-form-20261224",
       "kind": "original",
-      "sourceRevision": "e7a172f59c9d8a090e8073ba69b285b22186eaec",
+      "sourceRevision": "1bc51eaa467e682afcd0e4ae187121b7deeb12cc",
       "previousSourceRevision": "e7a172f59c9d8a090e8073ba69b285b22186eaec",
       "scope": {
         "zh": "整篇长文从零编写：台风、飓风和气旋有什么区别？；台风形成要凑齐哪些条件？；海水的热怎么变成风？；台风为什么会转，赤道上为什么没有台风？；台风眼为什么是平静的？；台风最强能有多强？；台风为什么登陆后会减弱？；台风路径图上的圆圈和预测锥是什么意思？；风暴潮、暴雨和大风，哪个更危险？；气候变暖会让台风更强、更多吗？（2026）；怎么看懂一张台风路径图？",
