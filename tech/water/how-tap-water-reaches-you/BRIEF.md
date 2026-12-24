@@ -151,3 +151,8 @@ Checks on the final build (20261224e):
 - `PASS: 1611 canvas states across 1 pages × 1280/390/320 × zh/en (with slider/button sweep) have no colliding or clipped text`
 
 Verified-By: Claude Code (claude-opus-5-6, thinking: on, effort unavailable), independent reviewer; sources, models, both languages, labs at 320 px
+
+## Safety reading, 2026-12-24
+
+No doctor has reviewed this page. The first screen now says so (key `hero.nodoc`, the same sentence on every medical page).
+- Chapter 8, lead: epa.gov basic information about lead (28 November 2026: cold water only, boiling does not remove lead, certified filter), cdc.gov/lead-prevention drinking water (20 August 2025: formula, certified filters, bottled water).

@@ -66,3 +66,8 @@ The task asked for east-slower-than-west to come out of the model with τ > 24. 
 - Full texts of Khalsa 2003, St Hilaire 2012, Duffy 2011, Czeisler 1999, Diekman & Bose 2018, Folkard 2008, Flynn-Evans 2014, Drake 2013 (abstracts only; publisher pages blocked).
 - Model PRC was compared with the measured peak-to-trough and sign pattern, not fitted point by point.
 - English layout (no copy.en.js yet); screen readers beyond aria-labels and aria-live.
+
+## Safety reading, 2026-12-24
+
+No doctor has reviewed this page. The first screen now says so (key `hero.nodoc`, the same sentence on every medical page).
+The page has no English edition, so the line is there in Chinese only.

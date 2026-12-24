@@ -93,3 +93,8 @@ Not checked:
 - The BMJ 2017 full text and the WHO AUDIT manual were not read directly (see table).
 - Screen-reader output was not listened to; only accessible names and `aria-live` regions were checked in the DOM.
 - The builder's list above predates the independent review; see "Review 2026-11-11".
+
+## Safety reading, 2026-12-24
+
+No doctor has reviewed this page. The first screen now says so (key `hero.nodoc`, the same sentence on every medical page).
+- Chapter 5, heat stroke (`ch5.heat`): nhs.uk/conditions/heat-exhaustion-heatstroke (28 May 2026).

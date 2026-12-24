@@ -48,7 +48,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261223c",
+  "version": "20261224h1",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-6）编写，中英文两版由同一个模型写成；写作时查阅了论文摘要、部分全文和官方页面，文末列出来源；真实信号来自公开数据集 PPG-DaLiA（CC BY 4.0），模型数字由页面代码算出并有测试钉住。",
     "en": "This essay was written with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; it consulted paper abstracts, some full texts and official pages while writing, listed at the end; the real signals come from the public data set PPG-DaLiA (CC BY 4.0), and model numbers come from the page's own code and are pinned by tests."

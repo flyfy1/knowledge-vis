@@ -49,3 +49,15 @@
 - **Remaining caveats**:
   - 文中质量衰减系数、超声声速/衰减、1.5 T 下 T1/T2 弛豫时间、成人典型检查有效剂量均为凭领域知识写入的典型教科书数值，未逐条对照 NIST/ICRP 原始表格查验；不同机构、机型与患者体型间常见 30%–100% 差异，正文与页尾已明确标注。
   - 第 10 章前沿条目的审批年份（如 2021 光子计数 CT、2019 uEXPLORER、2020 Hyperfine Swoop、2024 Iseult 11.7 T 首图等）均凭模型知识写入，正式发布前如需精确引用建议核对原始 FDA/机构公告。
+
+## Safety reading, 2026-12-24
+
+No doctor has reviewed this page. The first screen now says so (key `hero.nodoc`, the same sentence on every medical page).
+- Radiation doses (chapters 8 and 9), opened on 2026-12-24. These replace "from memory" above for the doses only:
+  - gov.uk, UKHSA, Patient dose information (28 September 2026): limbs and bitewing dental below 0.01, chest 0.02, head CT 2, chest CT 8, abdomen/pelvis CT 10 mSv; fatal cancer risk 1 in 2,000 for the last, about double for children.
+  - gov.uk, UKHSA, Ionising radiation dose comparisons (28 September 2026): dental 0.005, chest 0.014, head CT 1.4, chest CT 6.6 mSv, transatlantic flight 0.08, UK average 2.6 a year, workers' limit 20, blood changes from 100, nausea and fewer white cells at 1,000 mSv.
+  - radiologyinfo.org, radiation dose (15 April 2025): dental 0.005, limb below 0.001, chest 0.1, mammography 0.28, lung screening CT 1.5, head CT 1.6, chest CT 6.1, abdomen/pelvis CT 7.7, whole-body PET/CT 22.7 mSv.
+  - cdc.gov air travel (15 July 2026): 0.035 mSv coast to coast. The 0.005 mSv per hour of the model is our rounding from such figures.
+  - FDG: PMC9908780 (2023) quotes 0.019 mSv/MBq from ICRP 128 and recalculates 0.017.
+  - Background 2.4 mSv: cnsc-ccsn.gc.ca (2020), citing UNSCEAR 2008. UNSCEAR's 2026 estimate of about 3.0 was seen only in a search extract of its press release (the page refused the fetcher).
+  - Not opened: the ICRP 103 text for 5% per sievert. UKHSA's 1 in 2,000 for 10 mSv agrees with it.
