@@ -34,7 +34,7 @@ c3plot: "Fraction under the surface vs object density (g/cm³)"
 c4scene: "The boat from the side: draught and sides"
 c4plot: "Draught (cm) vs cargo mass (g)"
 c5scene: "The hydrometer floating in the liquid"
-c5scale: "Marks on the stem (cm)"
+c5scale: "Left: cm up the stem; right: g/cm³"
 :::
 
 ## What is buoyancy, and why do things feel lighter in water? {#step0 h2=h0t pre=1}
@@ -213,6 +213,7 @@ What to watch: keep the sides at 5 cm and drag the cargo up from 0. The boat sit
 s4rim: "H = {H} cm, cargo {c} g: total {m} g, draught {d} cm, so the water is exactly at the rim; average density {avg} g/cm³, equal to water. Any more cargo and it sinks."
 s4float: "H = {H} cm, cargo {c} g: total {m} g, draught {d} cm, {fb} cm below the rim; average density {avg} g/cm³, less than water, so it floats. It can take {left} g more. The same 600 g of steel as a lump: about {lv} cm³, buoyant force {lf} N against a weight of {lw} N — it sinks."
 s4sink: "H = {H} cm, cargo {c} g: total {m} g would need a draught of {d} cm, more than the {H} cm sides, so water pours in and the boat sinks. Average density {avg} g/cm³, more than water. With these sides it can carry at most {max} g."
+s4never: "H = {H} cm: with these sides even the empty boat sinks. It alone needs a draught of 3.0 cm."
 s4none: "H = {H} cm: the empty boat already sits {d} cm deep, so the sides are too low to carry anything."
 :::
 

@@ -92,7 +92,7 @@ function springScale(ctx, cx, topY, hookY, reading, full) {
   ctx.fillStyle = '#1d2a3a'; ctx.strokeStyle = C.wall; ctx.fillRect(cx - hw / 2, y0, hw, hh); ctx.strokeRect(cx - hw / 2, y0, hw, hh);
   const py = y0 + 6 + (hh - 12) * Math.min(1, reading / full);
   ctx.strokeStyle = C.cyan; ctx.lineWidth = 1.2; ctx.beginPath();
-  const turns = 7; for (let i = 0; i <= turns * 2; i++) { const yy = y0 + 4 + (py - y0 - 4) * i / (turns * 2); ctx.lineTo(cx + (i % 2 ? 5 : -5), yy); } ctx.stroke();
+  const turns = py - y0 < 14 ? 3 : 7; for (let i = 0; i <= turns * 2; i++) { const yy = y0 + 4 + (py - y0 - 4) * i / (turns * 2); ctx.lineTo(cx + (i % 2 ? 5 : -5), yy); } ctx.stroke();
   ctx.fillStyle = C.cyan; ctx.fillRect(cx - hw / 2 + 2, py - 1.5, hw - 4, 3);
   ctx.strokeStyle = C.ghost; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(cx, y0 + hh); ctx.lineTo(cx, hookY); ctx.stroke();
   ctx.restore();
@@ -199,9 +199,10 @@ function draw2() {
   const A = panel(ctx, W, { top: 262, bottom: H - 26, xMin: 0, xMax: 450, yMin: 0, yMax: 4.5, yTicks: [0, 1, 2, 3, 4], xTicks: [0, 100, 200, 300, 400], title: t('c2plot') });
   path(ctx, [[A.x(0), A.y(0)], [A.x(450), A.y(M.N(450))]], C.ghost, 1.6, [6, 5]);
   const mats = Object.keys(M.MATS);
-  s2.rec.forEach(r => { const off = (mats.indexOf(r.mat) - 1.5) * 4; dot(ctx, A.x(r.V * r.part) + off, A.y(M.overflow(r.mat, r.V, 1, r.part).Fb), MATCOL[r.mat], 4.2); });
+  // same place, different sizes: dots of several materials on one spot show as rings
+  [...s2.rec.values()].sort((a, b) => mats.indexOf(a.mat) - mats.indexOf(b.mat)).forEach(r => dot(ctx, A.x(r.V * r.part), A.y(M.overflow(r.mat, r.V, 1, r.part).Fb), MATCOL[r.mat], 7.5 - 1.7 * mats.indexOf(r.mat)));
   dot(ctx, A.x(V * part), A.y(q.Fb), MATCOL[k], 7, true);
-  $('r2').textContent = cap(t(part === 1 ? 's2readout' : 's2part', { mat: t(MATKEY[k]), V, p: num('p2'), Vs: fmt(V * part, 0), W: fmt(q.W), read: fmt(q.reading), Fb: fmt(q.Fb), sm: fmt(q.spilledMass, 0), sw: fmt(q.spilledWeight) }));
+  $('r2').textContent = cap(t(part === 1 ? 's2readout' : 's2part', { mat: t(MATKEY[k]), V, p: num('p2'), Vs: fmt(V * part, 0), W: fmt(q.W, 3), read: fmt(q.reading, 3), Fb: fmt(q.Fb, 3), sm: fmt(q.spilledMass, 0), sw: fmt(q.spilledWeight, 3) }));
 }
 
 /* ---------- step 3: float, hover or sink ---------- */
@@ -264,16 +265,16 @@ function draw4() {
   title(ctx, t('c4scene'), 8, 19, W - 16);
   const s = Math.min(12, (W - 60) / (Bt.L + 6)), surf = 110, bl = Bt.L * s, cx = W / 2, floor = surf + 9 * s + 8;
   tank(ctx, 14, W - 14, 40, surf, Math.min(floor, 232));
-  const bottomY = q.sinks ? Math.min(floor, 232) - 3 : surf + q.draft * s, hp = H4 * s;
+  const bottomY = q.sinks ? Math.min(floor, 232) - 12 : surf + q.draft * s, hp = H4 * s;
   ctx.save();
   if (q.sinks) { ctx.translate(cx, bottomY); ctx.rotate(-0.08); ctx.translate(-cx, -bottomY); }
   // hull (open box): bottom + two ends; cargo as a block inside
   ctx.fillStyle = 'rgba(150,165,185,0.25)'; ctx.fillRect(cx - bl / 2, bottomY - hp, bl, hp);
   const cargoH = Math.min(hp - 2, (c / 1500) * hp * 0.9);
   if (c > 0) { ctx.fillStyle = '#c89a5a'; ctx.fillRect(cx - bl * 0.3, bottomY - 3 - cargoH, bl * 0.6, cargoH); }
+  if (q.sinks) { ctx.fillStyle = C.water; ctx.fillRect(cx - bl / 2 + 2, bottomY - hp, bl - 4, hp - 2); }
   ctx.strokeStyle = q.sinks ? C.pink : C.metal; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(cx - bl / 2, bottomY - hp); ctx.lineTo(cx - bl / 2, bottomY); ctx.lineTo(cx + bl / 2, bottomY); ctx.lineTo(cx + bl / 2, bottomY - hp); ctx.stroke();
   ctx.restore();
-  if (q.sinks) { ctx.save(); ctx.fillStyle = C.water; ctx.fillRect(cx - bl / 2 + 2, bottomY - hp, bl - 4, hp - 2); ctx.restore(); }
   const yMax = 11, A = panel(ctx, W, { top: 262, bottom: H - 26, xMin: 0, xMax: 1500, yMin: 0, yMax, yTicks: [0, 2, 4, 6, 8, 10], xTicks: [0, 300, 600, 900, 1200, 1500], title: t('c4plot') });
   const cmax = Math.max(0, Math.min(1500, q.maxCargo));
   path(ctx, [[A.x(0), A.y(M.boat(H4, 0).draft)], [A.x(cmax), A.y(M.boat(H4, cmax).draft)]], C.cyan, 2.4);
@@ -281,7 +282,7 @@ function draw4() {
   s4.trail.forEach(p => { const qq = M.boat(p.H, p.c); if (p.H === H4) dot(ctx, A.x(p.c), A.y(Math.min(yMax, qq.draft)), qq.sinks ? C.pink : C.text, 3); });
   dot(ctx, A.x(c), A.y(Math.min(yMax, q.draft)), q.sinks ? C.pink : C.cyan, 6.5, true);
   const p = { H: H4.toFixed(1), c, m: q.mass, d: fmt(q.draft, 1), fb: fmt(q.freeboard, 1), avg: fmt(q.avg, 2), left: Math.max(0, q.maxCargo - c), max: Math.max(0, q.maxCargo), lv: fmt(q.lumpV, 0), lf: fmt(q.lumpFb), lw: fmt(q.lumpW) };
-  $('r4').textContent = q.maxCargo <= 0 && c === 0 ? t('s4none', p) : t(q.sinks ? 's4sink' : q.freeboard < 1e-9 ? 's4rim' : 's4float', p);
+  $('r4').textContent = q.maxCargo < 0 ? t('s4never', p) : q.maxCargo === 0 && c === 0 ? t('s4none', p) : t(q.sinks ? 's4sink' : q.freeboard < 1e-9 ? 's4rim' : 's4float', p);
 }
 function addTrail4() { const H4 = num('H4'), c = num('m4'); s4.trail = s4.trail.filter(p => !(p.H === H4 && p.c === c)); s4.trail.push({ H: H4, c }); }
 
