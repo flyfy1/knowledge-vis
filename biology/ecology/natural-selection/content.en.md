@@ -82,7 +82,7 @@ nav3: 3 A changing world
 ::: html step3-1
 :::
 
-This step answers: when the environment changes, how does selection keep up? Take the industrial revolution: soot blackened the bark, and later cleaner air made it pale again. The bark darkness varies by generation (grey line: 0.4 at first, rising to 0.9 over generations 10–40, falling to 0.15 over generations 60–90) and the dark share (orange line) updates each generation by the formula of the last step (plus 0.1% of individuals changing to the other colour by mutation each generation, in both directions, so a rare colour never vanishes completely), starting at 2% (at b = 0.5 both colours do equally well, and selection reverses only once b crosses 0.5). Drag the generation slider and the dot moves along both curves. You will see the population always trails the environment, since each generation can change only part of the way. {#s3e .explain}
+This step answers: when the environment changes, how does selection keep up? Take the industrial revolution: soot blackened the bark, and later cleaner air made it pale again. The bark darkness varies by generation (grey line: 0.4 at first, rising to 0.9 over generations 10–40, falling to 0.15 over generations 60–90) and the dark share (orange line) updates each generation by the formula of the last step (plus 0.1% of individuals changing to the other colour by mutation each generation, in both directions, so a rare colour never vanishes completely), starting at 2% (at b = 0.5 both colours do equally well, and selection reverses only once b crosses 0.5). Drag the generation slider and the dot moves along both curves. You will see the population always trails the environment, since each generation can change only part of the way. Resistant bacteria also decline slowly once an antibiotic is no longer used; see [[how-bacteria-beat-antibiotics#ch6|How Antibiotic Resistance Works, chapter 6]]. {#s3e .explain}
 
 ::: html step3-2
 s3o: Drag the generation from 0 to 110: use the readout to see how many generations after the bark crosses 0.5 the dark share crosses 50%, and likewise on the way down; raise the predation strength k and the lag shortens.
@@ -123,7 +123,7 @@ nav5: 5 Recap & check
 ::: html step5-1
 :::
 
-**Recap**: (1) individuals differ in a heritable way (light and dark); (2) the environment (birds, bark) gives different individuals different survival; (3) survivors breed and the ratio shifts generation by generation, with logit(p) rising by ln(w_dark/w_light) each generation; (4) stronger selection means faster change, and a population lags a changing environment; (5) in small populations chance alone can make the ratio drift even without selection. {#s5e .explain}
+**Recap**: (1) individuals differ in a heritable way (light and dark); (2) the environment (birds, bark) gives different individuals different survival; (3) survivors breed and the ratio shifts generation by generation, with logit(p) rising by ln(w_dark/w_light) each generation; (4) stronger selection means faster change, and a population lags a changing environment; (5) in small populations chance alone can make the ratio drift even without selection. For how fossils are dated, see [[how-rocks-form#ch9|The Rock Cycle, chapter 9]]. {#s5e .explain}
 
 ::: html step5-2
 qq: After soot blackened the bark, why did dark moths become more common?

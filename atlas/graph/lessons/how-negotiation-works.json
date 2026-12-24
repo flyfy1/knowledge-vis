@@ -443,6 +443,20 @@
         "en": "Chapter 1: whether you can walk away sets where you stand in a bargain, and that includes pay."
       },
       "source": "../society/work/how-negotiation-works/#ch1"
+    },
+    {
+      "from": "costly-punishment",
+      "to": "batna-reservation-price",
+      "type": "connection",
+      "label": {
+        "zh": "宁可自己少拿，也不让对方占便宜",
+        "en": "Giving up money so that unfairness doesn’t pay"
+      },
+      "reason": {
+        "zh": "第 4 章：拒绝不公平的分法，自己也拿不到钱，和花钱惩罚不出力的人相似；所以公平感也是一条底线。",
+        "en": "Chapter 4: refusing an unfair split costs you too, much like paying to punish people who don’t contribute, so a sense of fairness is a limit as well."
+      },
+      "source": "../society/work/how-negotiation-works/#ch4"
     }
   ],
   "questions": [],

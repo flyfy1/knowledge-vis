@@ -1,0 +1,76 @@
+{
+  "slug": "why-some-things-go-viral",
+  "path": "society/networks/why-some-things-go-viral/",
+  "category": "society",
+  "subtopic": "networks",
+  "stage": "senior",
+  "title": { "zh": "为什么有的东西会火，大多数不会", "en": "Why Do Some Things Go Viral? Reproduction Numbers, Luck and Big Accounts" },
+  "desc": {
+    "zh": "火起来的东西有什么共同点，能不能提前看出来？从转发的再生数、大号和接力、音乐实验里的运气，讲到情绪、假消息、推荐系统和幸存者偏差，附六个可以动手的模型。",
+    "en": "Why do some things go viral and others don't? What studies of a billion posts show about sharing, luck, emotion, big accounts and algorithms, with six models."
+  },
+  "tags": [
+    { "zh": "传播", "en": "Diffusion" },
+    { "zh": "社交媒体", "en": "Social Media" },
+    { "zh": "社会网络", "en": "Social Networks" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "branching-process-extinction",
+      "anchor": "#ch3",
+      "title": { "zh": "分支过程：平均传不开，偶尔也会爆", "en": "Branching processes: fizzling on average, exploding now and then" },
+      "desc": { "zh": "每人平均带来 R 个。R 小于 1 时总会停下，平均总数是 1 ÷（1 − R）；少数人带来很多时，偶尔仍会很大。", "en": "Each brings R more on average. Below 1 the chain always ends, with 1/(1 − R) in all; if a few bring many, rare chains are still huge." },
+      "aliases": { "zh": ["分支过程", "转发的再生数", "灭绝概率"], "en": ["branching process", "Galton-Watson process", "extinction probability", "viral coefficient"] },
+      "relatedPages": ["public-health", "how-a-reactor-stays-critical", "how-small-choices-become-big-patterns"]
+    },
+    {
+      "id": "structural-virality",
+      "anchor": "#ch4",
+      "title": { "zh": "结构性传播度：广播还是接力", "en": "Structural virality: broadcast or relay" },
+      "desc": { "zh": "传播树上任意两人的平均步数。推特 2011 到 2012 年最大的图片和视频传播不到 3 步，接近一次广播。", "en": "Average steps between two people in a sharing tree. For the largest picture and video cascades on Twitter in 2011–12 it was under 3, close to one broadcast." },
+      "aliases": { "zh": ["结构性传播度", "病毒式传播", "大号转发"], "en": ["structural virality", "viral phenomenon", "viral video", "broadcast vs viral"] },
+      "relatedPages": ["how-small-choices-become-big-patterns"]
+    },
+    {
+      "id": "cultural-market-luck",
+      "anchor": "#ch5",
+      "title": { "zh": "走红里的运气：平行世界的音乐实验", "en": "Luck in hits: the parallel-worlds music experiment" },
+      "desc": { "zh": "能看到别人的选择时，早期的偶然会放大：好的更可能赢，但不一定赢；时间够长又会慢慢纠正。", "en": "When people see others' choices, early accidents grow: the better one is likelier to win, not sure to; given long enough, it recovers." },
+      "aliases": { "zh": ["音乐实验室", "走红靠运气吗", "平行世界实验"], "en": ["Music Lab experiment", "is going viral luck", "cumulative advantage in hits"] },
+      "relatedPages": ["how-small-choices-become-big-patterns", "why-we-go-along", "why-markets-go-mad"]
+    },
+    {
+      "id": "emotion-and-sharing",
+      "anchor": "#ch6",
+      "title": { "zh": "情绪与转发", "en": "Emotion and sharing" },
+      "desc": { "zh": "情绪强的内容平均多转一点；“哪一种情绪一定行”换个地方常常对不上，身体兴奋的实验没有重现。", "en": "Emotional content is shared somewhat more on average; claims for one emotion often fail elsewhere, and the arousal experiment did not replicate." },
+      "aliases": { "zh": ["情绪传播", "标题党", "为什么人们喜欢转发"], "en": ["what makes content go viral", "why do people share things online", "moral contagion", "clickbait"] },
+      "relatedPages": ["how-we-know-what-causes-what"]
+    },
+    {
+      "id": "false-news-spread",
+      "anchor": "#ch7",
+      "title": { "zh": "假消息传得更快吗", "en": "Does false news spread faster?" },
+      "desc": { "zh": "在被查证过的说法里，假的平均传得更大；同样大小时形状相近。推广到所有消息，证据不够。", "en": "Among fact-checked claims the false ones grew larger; at equal size their shapes match. The evidence does not stretch to all news." },
+      "aliases": { "zh": ["假消息传播", "谣言为什么传得快"], "en": ["does false news spread faster than truth", "spread of misinformation"] },
+      "relatedPages": ["how-we-know-what-causes-what"]
+    },
+    {
+      "id": "cascade-predictability-limit",
+      "anchor": "#ch9",
+      "title": { "zh": "爆款能预测吗", "en": "Can you predict what will go viral?" },
+      "desc": { "zh": "发出之前，最好的模型也只解释不到一半的差别，而且主要靠账号过去的成绩；发出后看早期反应会准一些。", "en": "Before posting, the best models explain under half the variation, mostly from the account's past; early reactions help more." },
+      "aliases": { "zh": ["爆款预测", "怎么预测什么会火"], "en": ["predict virality", "can you predict what will go viral", "cascade prediction"] },
+      "relatedPages": ["numbers-lie", "how-small-choices-become-big-patterns"]
+    },
+    {
+      "id": "virality-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "推荐系统与传播：公开了什么（2026）", "en": "Recommendation systems and spread: what is public (2026)" },
+      "desc": { "zh": "脸书美国信息流 2026 年初有 39.0% 的浏览来自没有关注的来源；推荐让偶然更大还是更小，还没有公开答案。", "en": "Early in 2026, 39.0% of US Facebook feed views came from sources people don't follow; whether recommending adds or removes luck is open." },
+      "aliases": { "zh": ["推荐算法怎么决定你看到什么", "推荐页"], "en": ["how social media algorithms decide what you see", "For You page"] },
+      "relatedPages": ["how-small-choices-become-big-patterns"]
+    }
+  ]
+}

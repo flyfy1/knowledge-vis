@@ -395,11 +395,29 @@
    ]
   },
   {
+   "from": "why-some-things-go-viral",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "why-projects-run-late",
    "links": [
     {
      "from": "ch6",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-tap-water-reaches-you",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch3"
     }
    ]
   }

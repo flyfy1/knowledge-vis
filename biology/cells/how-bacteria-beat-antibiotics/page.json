@@ -1,0 +1,32 @@
+{
+  "slug": "how-bacteria-beat-antibiotics",
+  "kind": "essay",
+  "created": "2026-12-24",
+  "category": "biology",
+  "subtopic": "cells",
+  "stage": "senior",
+  "status": "live",
+  "path": "biology/cells/how-bacteria-beat-antibiotics/",
+  "tags": [
+    { "zh": "生物", "en": "Biology" },
+    { "zh": "细菌", "en": "Bacteria" },
+    { "zh": "抗生素", "en": "Antibiotics" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；数字、年代和各国说法逐条查过来源（不少只读到摘要，见 BRIEF.md），模型数字有测试钉住。本文只讲道理，不是医疗建议。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; numbers, dates and national advice were checked against sources (many only in abstract, see BRIEF.md) and the model numbers are pinned by tests. It explains; it is not medical advice."
+  },
+  "dynamicKeys": {
+    "u": ["pct", "day", "year", "tick"],
+    "ch3.say": ["before", "after", "real"],
+    "ch5.net": ["yes", "no"],
+    "ch5.say": ["free", "slow", "held", "heldon", "drug"],
+    "ch6.say": ["back", "zero", "stuck", "up", "low"],
+    "ch7.say": ["quick", "short", "quickfew", "none", "free", "mixed", "back", "there", "gone", "backres"],
+    "ch8.say": ["over", "under"]
+  }
+}

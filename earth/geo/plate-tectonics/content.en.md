@@ -44,7 +44,7 @@ nav1: 1 Three boundaries
 
 Step 1 · Three boundaries {#s1k .step-kicker i18n=text}
 
-They differ in how the two plates move relative to each other: apart (**divergent**), together (**convergent**) or sideways (**transform**). Choose a type, or turn the motion with the slider. The left plate is held still; the blue arrow is the motion of the right one. It is made up of a part straight across the boundary (pink) and a part along it (green). Real boundaries are often oblique, with some of both. {#s1e .explain}
+They differ in how the two plates move relative to each other: apart (**divergent**), together (**convergent**) or sideways (**transform**). Choose a type, or turn the motion with the slider. The left plate is held still; the blue arrow is the motion of the right one. It is made up of a part straight across the boundary (pink) and a part along it (green). Real boundaries are often oblique, with some of both. Moving plates also turn one kind of rock into another; see [[how-rocks-form#ch6|The Rock Cycle, chapter 6]]. {#s1e .explain}
 
 ::: html step1-1
 divergent: Divergent

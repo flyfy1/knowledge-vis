@@ -8,6 +8,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "s0e",
+   "to": "what-tests-measure",
+   "anchor": "ch2"
+  },
+  {
    "from": "s5e",
    "to": "why-performance-ratings-go-wrong",
    "anchor": "ch4"
@@ -19,6 +24,15 @@
    "links": [
     {
      "from": "ch7",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-attachment-works",
+   "links": [
+    {
+     "from": null,
      "to": "step1"
     }
    ]
@@ -132,6 +146,15 @@
     {
      "from": "ch2",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "what-tests-measure",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step0"
     }
    ]
   },

@@ -1,0 +1,33 @@
+{
+  "slug": "where-wastewater-goes",
+  "kind": "essay",
+  "created": "2026-12-24",
+  "category": "tech",
+  "subtopic": "water",
+  "stage": "senior",
+  "status": "live",
+  "path": "tech/water/where-wastewater-goes/",
+  "tags": [
+    { "zh": "污水处理", "en": "Sewage Treatment" },
+    { "zh": "化粪池", "en": "Septic Tanks" },
+    { "zh": "活性污泥", "en": "Activated Sludge" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；标准限值和统计数字在写作时对照过公开来源，清单见 BRIEF.md；模型数字由页面代码算出并有测试钉住。",
+    "en": "Written by Claude Code (claude-opus-5-6). Limits and statistics were checked against published sources while writing, listed in BRIEF.md. Model numbers come from the page’s own code and are pinned by tests."
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "dynamicKeys": {
+    "u": ["c", "mm", "pct", "ms", "ls", "m3", "m3s", "mgl", "hour", "day", "year", "km", "pd", "person", "lpy"],
+    "ch2.say": ["full", "ok", "slow"],
+    "ch3.say": ["none", "some", "much"],
+    "ch5.say": ["out", "thin", "ok", "nit", "thick"],
+    "ch5.nit": ["yes", "no"],
+    "ch7.say": ["good", "low", "bad", "none"],
+    "ch9.say": ["ok", "mid", "bad"]
+  }
+}

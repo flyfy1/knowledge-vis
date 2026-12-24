@@ -142,7 +142,7 @@ const STR = {
     "site.bl.1": "<a href=\"../../../arts/visual/how-perspective-works/\">一张平的画，为什么看着有远近？</a>：<a href=\"../../../arts/visual/how-perspective-works/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.2": "<a href=\"../../../math/algebra/linear-functions/\">一次函数 · 斜率是陡缓，截距是起点</a>：<a href=\"../../../math/algebra/linear-functions/#step2\">该课第 2 步</a> → <a href=\"#geometry-bridge\">本页#geometry-bridge</a>",
     "site.bl.3": "<a href=\"../../../math/geometry/similarity-scaling/\">相似与缩放 · 长度、面积、体积各变几倍</a>：<a href=\"../../../math/geometry/similarity-scaling/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.4": "<a href=\"../eye-vision/\">眼睛与眼镜 · 为什么近视要戴凹透镜</a>：<a href=\"../eye-vision/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.4": "<a href=\"../eye-vision/\">近视为什么戴凹透镜？近视、远视、老花的原理与度数</a>：<a href=\"../eye-vision/#step0\">该课第 0 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../eye-vision/#step4\">该课第 4 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../eye-vision/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.5": "<a href=\"../lens/\">凸透镜成像规律：表格、光路图、公式与例题</a>：<a href=\"../lens/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
@@ -286,7 +286,7 @@ const STR = {
     "site.bl.1": "<a href=\"../../../arts/visual/how-perspective-works/\">How Does Perspective Work?</a>: <a href=\"../../../arts/visual/how-perspective-works/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.2": "<a href=\"../../../math/algebra/linear-functions/\">Linear Functions · Slope Is Steepness, Intercept Is the Start</a>: <a href=\"../../../math/algebra/linear-functions/#step2\">its step 2</a> → <a href=\"#geometry-bridge\">this page #geometry-bridge</a>",
     "site.bl.3": "<a href=\"../../../math/geometry/similarity-scaling/\">Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently</a>: <a href=\"../../../math/geometry/similarity-scaling/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.4": "<a href=\"../eye-vision/\">The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens</a>: <a href=\"../eye-vision/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.4": "<a href=\"../eye-vision/\">Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight</a>: <a href=\"../eye-vision/#step0\">its step 0</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../eye-vision/#step4\">its step 4</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../eye-vision/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.5": "<a href=\"../lens/\">Convex Lens Images: Ray Diagrams, Table and Lens Formula</a>: <a href=\"../lens/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };

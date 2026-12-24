@@ -38,6 +38,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-prices-are-chosen",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch2.p1",
    "to": "why-one-rate-moves-everything",
    "anchor": "ch1"
@@ -86,6 +91,11 @@
    "from": "ch3.p7",
    "to": "ethics-decisions",
    "anchor": "step0"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "how-prices-are-chosen",
+   "anchor": "ch9"
   },
   {
    "from": "ch4.p2",
@@ -146,6 +156,11 @@
    "from": "ch5.limit",
    "to": "why-projects-run-late",
    "anchor": "ch4"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "will-anyone-want-it",
+   "anchor": "ch5"
   },
   {
    "from": "ch6.p1",
@@ -270,6 +285,32 @@
    ]
   },
   {
+   "from": "how-prices-are-chosen",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch1"
+    },
+    {
+     "from": "ch9",
+     "to": "ch2"
+    },
+    {
+     "from": "ch9",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "will-anyone-want-it",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "why-planes-fly",
    "links": [
     {
@@ -387,6 +428,15 @@
    ]
   },
   {
+   "from": "what-tests-measure",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
    "from": "what-keeps-us-going",
    "links": [
     {
@@ -418,6 +468,15 @@
     {
      "from": "ch9",
      "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-courts-decide",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch1"
     }
    ]
   },

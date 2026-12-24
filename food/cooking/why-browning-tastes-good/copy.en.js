@@ -338,7 +338,7 @@ window.ESSAY_COPY.en = {
   "site.bl.2": "<a href=\"../../flavor/why-spicy-is-not-a-taste/\">Why Spicy Is Not a Taste</a>: <a href=\"../../flavor/why-spicy-is-not-a-taste/#ch11\">its chapter 11</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/activation-energy/\">Activation Energy · The Hill a Reaction Has to Climb</a>",
+  "site.rel.2": "<a href=\"../../../chemistry/reactions/activation-energy/\">Activation Energy: Definition, Diagram and Arrhenius Equation</a>",
   "site.rel.3": "<a href=\"../../flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>",
   "site.rel.4": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>",
   "site.rel.5": "<a href=\"../../../variants/claude-code/thermodynamics/\">Thermodynamics · Track Energy Through a Gas</a>",

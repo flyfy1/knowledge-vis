@@ -1,0 +1,187 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-rocks-form",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "plate-tectonics",
+   "anchor": "step0"
+  },
+  {
+   "from": "hero.note",
+   "to": "exponents-logarithms",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch1.p1",
+   "to": "why-atoms-stick-together",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "density",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "water-cycle",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "carbon-cycle",
+   "anchor": null
+  },
+  {
+   "from": "ch5.limit",
+   "to": "plate-tectonics",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch6.p5",
+   "to": "seismic-waves",
+   "anchor": null
+  },
+  {
+   "from": "ch7.p4",
+   "to": "contour-lines",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch8.p1",
+   "to": "how-a-reactor-stays-critical",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "how-stars-live-and-die",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch9.p5",
+   "to": "natural-selection",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch9.p7",
+   "to": "how-the-solar-system-formed",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "how-evolution-works",
+   "anchor": "ch6"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "natural-selection",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-atoms-stick-together",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-the-solar-system-formed",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "carbon-cycle",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "contour-lines",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "plate-tectonics",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-a-reactor-stays-critical",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "density",
+  "water-cycle",
+  "exponents-logarithms"
+ ],
+ "bindings": [
+  "ch2.d130",
+  "ch2.alae",
+  "ch2.iki",
+  "ch2.i67",
+  "ch2.i75",
+  "ch2.i79",
+  "ch2.iki110",
+  "ch2.iki135",
+  "ch2.alset",
+  "ch2.w79",
+  "ch2.wet",
+  "ch3.s1",
+  "ch3.s100",
+  "ch3.s10",
+  "ch3.n10",
+  "ch3.x",
+  "ch3.y1",
+  "ch3.y2",
+  "ch4.strip",
+  "ch5.t10",
+  "ch5.p10",
+  "ch5.atm",
+  "ch5.t15",
+  "ch5.back",
+  "ch6.book",
+  "ch6.half",
+  "ch6.dbl",
+  "ch7.hard",
+  "ch7.all",
+  "ch8.ex",
+  "ch8.r235",
+  "ch8.a238",
+  "ch8.a235",
+  "ch8.up",
+  "ch9.b25",
+  "ch9.b28",
+  "ch9.gap",
+  "ch9.cam",
+  "ch9.kpg"
+ ]
+}

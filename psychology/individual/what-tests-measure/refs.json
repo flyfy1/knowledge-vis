@@ -1,0 +1,166 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-tests-measure",
+ "refs": [
+  {
+   "from": "ch1.p7",
+   "to": "binomial-normal",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "regression-correlation",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch2.p9",
+   "to": "numbers-lie",
+   "anchor": "c1"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "signal-detection",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch4.p9",
+   "to": "eigenvectors",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch6.n5",
+   "to": "memory-attention",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "why-we-forget",
+   "anchor": null
+  },
+  {
+   "from": "ch7.p3",
+   "to": "why-performance-ratings-go-wrong",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch7.p8",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch7.p8",
+   "to": "when-buyers-cant-see-quality",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch8.n3",
+   "to": "why-we-choose-badly",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch10.p7",
+   "to": "how-genes-become-traits",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch11.f1",
+   "to": "what-a-frontier-model-takes",
+   "anchor": "ch7"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "how-children-learn-to-talk",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "eigenvectors",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "binomial-normal",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "regression-correlation",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "signal-detection",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-performance-ratings-go-wrong",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "numbers-lie",
+  "how-we-know-what-causes-what",
+  "why-we-choose-badly",
+  "what-a-frontier-model-takes"
+ ],
+ "bindings": [
+  "ch1.two",
+  "ch1.p130",
+  "ch1.easyTop",
+  "ch1.strong",
+  "ch1.old",
+  "ch2.rel",
+  "ch2.ten",
+  "ch2.best130",
+  "ch4.miss",
+  "ch4.share",
+  "ch4.lo",
+  "ch4.hi",
+  "ch4.lshare",
+  "ch4.lmiss",
+  "ch4.pool100",
+  "ch4.pool20000",
+  "ch6.retest",
+  "ch7.lo",
+  "ch7.hi",
+  "ch7.pair54",
+  "ch7.pair22",
+  "ch7.pair44",
+  "ch7.pair16",
+  "ch7.top22",
+  "ch8.pair28",
+  "ch9.s81",
+  "ch9.s86",
+  "ch9.f81",
+  "ch9.f86",
+  "ch9.hump",
+  "ch9.blur"
+ ]
+}

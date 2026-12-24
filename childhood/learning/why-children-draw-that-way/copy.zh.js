@@ -322,5 +322,5 @@ window.ESSAY_COPY.zh = {
   "site.bl.5": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>：<a href=\"../../../psychology/cognition/signal-detection/#step3\">该课第 3 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/memory-attention/\">心理与认知 · 注意、记忆与干扰</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/eye-vision/\">眼睛与眼镜 · 为什么近视要戴凹透镜</a>"
+  "site.rel.2": "<a href=\"../../../physics/optics/eye-vision/\">近视为什么戴凹透镜？近视、远视、老花的原理与度数</a>"
 };

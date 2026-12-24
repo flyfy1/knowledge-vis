@@ -38,6 +38,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch1.limit",
+   "to": "why-learning-a-language-is-hard",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch2.p2",
    "to": "hashing",
    "anchor": "step0"
@@ -118,6 +123,11 @@
    "anchor": "c3"
   },
   {
+   "from": "ch5.limit",
+   "to": "why-cities-grow",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch6.p1",
    "to": "how-a-chatbot-writes",
    "anchor": "ch1"
@@ -178,6 +188,19 @@
    ]
   },
   {
+   "from": "why-learning-a-language-is-hard",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch1"
+    },
+    {
+     "from": "ch9",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "how-chinese-characters-work",
    "links": [
     {
@@ -191,6 +214,19 @@
     {
      "from": null,
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-cities-grow",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch1"
+    },
+    {
+     "from": "ch5",
+     "to": "ch5"
     }
    ]
   }

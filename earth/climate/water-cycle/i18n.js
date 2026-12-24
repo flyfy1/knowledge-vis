@@ -111,7 +111,7 @@ const STR = {
     s4t: "径流和下渗：雨落到地上以后去了哪里？",
     nav3: "落地以后",
     s4k: "落地以后",
-    s4e: "雨落到地上以后，有多少直接流走，有多少钻进地下，又多快回到河里？雨水先往土里钻，叫<strong>下渗</strong>；每种地面每小时最多能渗进去的水量不同，森林的松软土壤渗得快，水泥路面几乎不渗。渗不进去的水在地面上流进小沟、再汇进河，叫<strong>地表径流</strong>。渗进去的水先把表层土壤润湿，这部分以后会被植物吸走、再蒸发回空气；多余的继续往下，填满土壤和岩石的缝隙，成为<strong>地下水</strong>，地下水再慢慢渗进河里。下面一场雨下 2 小时。上图把这场雨的去向画成一条横条；下图画河里的流量：横轴是从开始下雨算起的小时数，纵轴是「整片地每小时流进河的水有多少毫米深」。",
+    s4e: "雨落到地上以后，有多少直接流走，有多少钻进地下，又多快回到河里？雨水先往土里钻，叫<strong>下渗</strong>；每种地面每小时最多能渗进去的水量不同，森林的松软土壤渗得快，水泥路面几乎不渗。渗不进去的水在地面上流进小沟、再汇进河，叫<strong>地表径流</strong>。渗进去的水先把表层土壤润湿，这部分以后会被植物吸走、再蒸发回空气；多余的继续往下，填满土壤和岩石的缝隙，成为<strong>地下水</strong>，地下水再慢慢渗进河里。下面一场雨下 2 小时。上图把这场雨的去向画成一条横条；下图画河里的流量：横轴是从开始下雨算起的小时数，纵轴是「整片地每小时流进河的水有多少毫米深」。河水和地下水也是自来水的来源，见<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch1\">《自来水是怎么来的，能直接喝吗》第 1 章</a>。",
     s4lgRun: "地表径流（很快进河）",
     s4lgSoil: "留在表层土壤（以后回到空气）",
     s4lgGround: "变成地下水（慢慢进河）",
@@ -130,7 +130,7 @@ const STR = {
     s5t: "一滴水会在海里、天上、地下各待多久？",
     nav4: "一滴水的旅行",
     s5k: "一滴水的旅行",
-    s5e: "一滴水平均在每个地方停留多久？科学家把存水的地方叫作<strong>水库</strong>，这里不是指水坝，海洋和空气也各算一个。把每个水库看成一个浴缸：水龙头往里放水，下水口往外流水。进出一样多时，缸里的水量不变，但里面的水在不断更换。平均一滴水在缸里待的时间叫<strong>停留时间</strong>，等于「缸里的水量 ÷ 每年流出的水量」。上图画了五个水库和它们之间每年流动的水量（单位：千立方千米/年，箭头越粗流量越大）。按「放一滴水」，这滴水会随机地走 10 段：在每个地方待多久、下一站去哪里，都按真实的流量比例抽签决定。下图横轴每一格乘 10（只有 100 天到 1 年这一格较窄），从 1 天到 10 万年；空心圈是公式算出的停留时间，实心点是到目前为止所有模拟的水滴实际待的平均时间。",
+    s5e: "一滴水平均在每个地方停留多久？科学家把存水的地方叫作<strong>水库</strong>，这里不是指水坝，海洋和空气也各算一个。把每个水库看成一个浴缸：水龙头往里放水，下水口往外流水。进出一样多时，缸里的水量不变，但里面的水在不断更换。平均一滴水在缸里待的时间叫<strong>停留时间</strong>，等于「缸里的水量 ÷ 每年流出的水量」。上图画了五个水库和它们之间每年流动的水量（单位：千立方千米/年，箭头越粗流量越大）。按「放一滴水」，这滴水会随机地走 10 段：在每个地方待多久、下一站去哪里，都按真实的流量比例抽签决定。下图横轴每一格乘 10（只有 100 天到 1 年这一格较窄），从 1 天到 10 万年；空心圈是公式算出的停留时间，实心点是到目前为止所有模拟的水滴实际待的平均时间。用过的水处理以后还能不能再用，见<a href=\"../../../tech/water/where-wastewater-goes/#ch8\">《污水处理的流程和化粪池原理》第 8 章</a>。",
     c5a: "五个水库之间每年流动的水（千 km³/年）",
     s5lgFormula: "公式：水量 ÷ 每年流出量",
     s5lgSim: "模拟水滴的平均停留",
@@ -256,7 +256,10 @@ const STR = {
     "site.crumb.sub": "大气与气候",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../atmospheric-circulation/\">大气环流与季风 · 风从哪里来</a>：<a href=\"../atmospheric-circulation/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.2": "<a href=\"../how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../how-weather-is-forecast/#ch7\">该文第 7 章</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.2": "<a href=\"../how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../how-weather-is-forecast/#ch7\">该文第 7 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.3": "<a href=\"../../geo/how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>：<a href=\"../../geo/how-rocks-form/#ch4\">该文第 4 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.4": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>：<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch1\">该文第 1 章</a>",
+    "site.bl.5": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch8\">该文第 8 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -368,7 +371,7 @@ const STR = {
     s4t: "Runoff and infiltration: where does rain go after it lands?",
     nav3: "After landing",
     s4k: "After landing",
-    s4e: "Once rain hits the ground, how much runs straight off, how much sinks in, and how quickly does it reach the river? Rain first tries to soak into the soil; this is <strong>infiltration</strong>. Each kind of ground can only soak up so much per hour: loose forest soil takes water quickly, concrete hardly at all. Whatever cannot soak in flows over the surface into ditches and then rivers; this is <strong>surface runoff</strong>. The water that soaks in first wets the topsoil, and plants later pull that back out and it evaporates into the air. Any extra keeps sinking until it fills the gaps in soil and rock, becoming <strong>groundwater</strong>, which seeps slowly into rivers. The storm below lasts 2 hours. The top chart shows where its rain went as one bar; the bottom chart shows the river flow, with hours since the rain began across and, up the side, how many millimetres of water drain from the whole area into the river each hour.",
+    s4e: "Once rain hits the ground, how much runs straight off, how much sinks in, and how quickly does it reach the river? Rain first tries to soak into the soil; this is <strong>infiltration</strong>. Each kind of ground can only soak up so much per hour: loose forest soil takes water quickly, concrete hardly at all. Whatever cannot soak in flows over the surface into ditches and then rivers; this is <strong>surface runoff</strong>. The water that soaks in first wets the topsoil, and plants later pull that back out and it evaporates into the air. Any extra keeps sinking until it fills the gaps in soil and rock, becoming <strong>groundwater</strong>, which seeps slowly into rivers. The storm below lasts 2 hours. The top chart shows where its rain went as one bar; the bottom chart shows the river flow, with hours since the rain began across and, up the side, how many millimetres of water drain from the whole area into the river each hour. Rivers and groundwater are also where tap water comes from; see <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch1\">How Water Treatment and Water Towers Work, chapter 1</a>.",
     s4lgRun: "Surface runoff (reaches the river fast)",
     s4lgSoil: "Kept in topsoil (later back to the air)",
     s4lgGround: "Becomes groundwater (reaches the river slowly)",
@@ -387,7 +390,7 @@ const STR = {
     s5t: "How long does a drop stay in the sea, the sky and the ground?",
     nav4: "A drop’s journey",
     s5k: "One drop’s journey",
-    s5e: "On average, how long does a drop spend in each place? Scientists call any place that stores water, such as the ocean or the air, a <strong>reservoir</strong>. Think of each one as a bathtub: a tap fills it and a drain empties it. When in and out are equal the amount in the tub stays the same, but the water inside keeps being swapped. The average time a drop spends in the tub is its <strong>residence time</strong>, which equals “water in the tub ÷ water flowing out per year”. The top picture shows five reservoirs and how much water moves between them each year (thousand cubic kilometres per year; thicker arrows carry more). Press “Release one drop” and the drop takes 10 random legs: how long it stays and where it goes next are drawn by lot, weighted by the real flows. In the bottom chart each grid line is ×10 (only the step from 100 days to 1 year is smaller), from 1 day to 100,000 years; hollow rings are the residence times from the formula, and solid dots are the average stays of every simulated drop so far.",
+    s5e: "On average, how long does a drop spend in each place? Scientists call any place that stores water, such as the ocean or the air, a <strong>reservoir</strong>. Think of each one as a bathtub: a tap fills it and a drain empties it. When in and out are equal the amount in the tub stays the same, but the water inside keeps being swapped. The average time a drop spends in the tub is its <strong>residence time</strong>, which equals “water in the tub ÷ water flowing out per year”. The top picture shows five reservoirs and how much water moves between them each year (thousand cubic kilometres per year; thicker arrows carry more). Press “Release one drop” and the drop takes 10 random legs: how long it stays and where it goes next are drawn by lot, weighted by the real flows. In the bottom chart each grid line is ×10 (only the step from 100 days to 1 year is smaller), from 1 day to 100,000 years; hollow rings are the residence times from the formula, and solid dots are the average stays of every simulated drop so far. For whether used water can be treated and used again, see <a href=\"../../../tech/water/where-wastewater-goes/#ch8\">How Sewage Treatment and Septic Tanks Work, chapter 8</a>.",
     c5a: "Water moving between five reservoirs (thousand km³/yr)",
     s5lgFormula: "Formula: water ÷ outflow per year",
     s5lgSim: "Average stay of simulated drops",
@@ -513,7 +516,10 @@ const STR = {
     "site.crumb.sub": "Atmosphere & Climate",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../atmospheric-circulation/\">Atmospheric Circulation & Monsoons · Where Winds Come From</a>: <a href=\"../atmospheric-circulation/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.2": "<a href=\"../how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../how-weather-is-forecast/#ch7\">its chapter 7</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.2": "<a href=\"../how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../how-weather-is-forecast/#ch7\">its chapter 7</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.3": "<a href=\"../../geo/how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>: <a href=\"../../geo/how-rocks-form/#ch4\">its chapter 4</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.4": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch1\">its chapter 1</a>",
+    "site.bl.5": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch8\">its chapter 8</a>"
   }
 };
 let currentLang = 'en';

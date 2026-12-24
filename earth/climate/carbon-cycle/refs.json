@@ -3,6 +3,11 @@
  "page": "carbon-cycle",
  "refs": [
   {
+   "from": "s3e",
+   "to": "how-rocks-form",
+   "anchor": "ch4"
+  },
+  {
    "from": "s3b",
    "to": "how-ocean-currents-work",
    "anchor": "ch5"
@@ -88,6 +93,15 @@
    ]
   },
   {
+   "from": "how-rocks-form",
+   "links": [
+    {
+     "from": "ch4",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "what-carbon-should-cost",
    "links": [
     {
@@ -102,6 +116,15 @@
     {
      "from": "ch3",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "where-wastewater-goes",
+   "links": [
+    {
+     "from": "ch5",
+     "to": null
     }
    ]
   }

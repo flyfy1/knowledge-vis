@@ -323,6 +323,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.7": "<a href=\"../../../psychology/emotion/what-makes-people-happy/\">钱能买到多少快乐</a>：→ <a href=\"#ch6\">本页第 6 章</a>；<a href=\"../../../psychology/emotion/what-makes-people-happy/#ch5\">该文第 5 章</a> → <a href=\"#ch6\">本页第 6 章</a>；<a href=\"../../../psychology/emotion/what-makes-people-happy/#ch7\">该文第 7 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.8": "<a href=\"../../../psychology/social/why-we-go-along/\">明明看得出别人错了，为什么还是跟着说</a>：→ <a href=\"#ch5\">本页第 5 章</a>；<a href=\"../../../psychology/social/why-we-go-along/#ch2\">该文第 2 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.9": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">该文第 2 章</a> → <a href=\"#ch5\">本页第 5 章</a>、<a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.10": "<a href=\"../../../society/networks/why-some-things-go-viral/\">为什么有的东西会火，大多数不会</a>：<a href=\"../../../society/networks/why-some-things-go-viral/#ch5\">该文第 5 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../economics/money/how-a-crisis-spreads/\">一家出事，为什么全市场一起缺钱</a>",
   "site.rel.2": "<a href=\"../../derivatives/a-fair-price-for-a-bet/\">对未来的一个赌注，怎么可能有“公道价”</a>",

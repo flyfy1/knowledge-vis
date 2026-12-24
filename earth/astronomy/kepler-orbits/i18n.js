@@ -44,7 +44,7 @@ const STR = {
     h1t: "第二定律：为什么相等时间扫过相等面积？",
     nav1: "面积",
     k1: "面积",
-    s1e: "把一圈的时间平均切成 12 段，看每段里行星走了多远、连线扫过多大面积。开普勒第二定律说：这条连线在相等时间里扫过<strong>相等面积</strong>。原因是引力始终指向恒星，没有横向的拉力，改变不了行星的角动量（质量 × 距离 × 横向速度），这叫<strong>角动量守恒</strong>：距离变小，横向速度就相应变大。单位时间扫过的面积正好等于角动量的一半除以行星质量，所以它是常数。本页按<strong>开普勒方程</strong> M = E − e·sin E 由时间求位置（它就是第二定律写成的式子）：M 是平均近点角 = 2π × 已过时间 ÷ 周期，E 是<a href=\"#step0\">椭圆图</a>里点 P 的参数角。阴影面积则另外用多边形逐块实测。",
+    s1e: "把一圈的时间平均切成 12 段，看每段里行星走了多远、连线扫过多大面积。开普勒第二定律说：这条连线在相等时间里扫过<strong>相等面积</strong>。原因是引力始终指向恒星，没有横向的拉力，改变不了行星的角动量（质量 × 距离 × 横向速度），这叫<strong>角动量守恒</strong>：距离变小，横向速度就相应变大。单位时间扫过的面积正好等于角动量的一半除以行星质量，所以它是常数。本页按<strong>开普勒方程</strong> M = E − e·sin E 由时间求位置（它就是第二定律写成的式子）：M 是平均近点角 = 2π × 已过时间 ÷ 周期，E 是<a href=\"#step0\">椭圆图</a>里点 P 的参数角。阴影面积则另外用多边形逐块实测。同样是角动量守恒，让一团气体塌成了扁盘，见<a href=\"../how-the-solar-system-formed/#ch2\">《太阳系是怎么形成的》第 2 章</a>。",
     c1: "每段时间相同：1/12 周期",
     s1lgSlice: "扫过的扇形（两色交替）",
     s1lgDot: "每 1/12 周期的位置",
@@ -132,7 +132,7 @@ const STR = {
     h5t: "为什么大多数行星系统看不到凌日？",
     nav5: "对齐",
     k5: "对齐",
-    s5e: "从远处看，轨道面与视线的夹角用<strong>倾角 i</strong> 表示：i = 90° 时我们正好从侧面看轨道。行星经过恒星前方时，在天空上离星面中心的最近距离（以恒星半径计）叫<strong>碰撞参数 b = (a/R★)·cos i</strong>。只要 b < 1 + Rp/R★，行星的圆盘就会碰到星面，发生凌日。所以轨道离恒星越远，i 只要比 90° 小一点点，行星就会从星面旁边擦过去。对于朝向完全随机的轨道（cos i 在 0 到 1 之间均匀分布），能看到凌日的比例约为 <strong>(R★ + Rp)/a</strong>。这里行星取木星大小（11.2 R⊕），恒星仍是太阳，轨道为圆。",
+    s5e: "从远处看，轨道面与视线的夹角用<strong>倾角 i</strong> 表示：i = 90° 时我们正好从侧面看轨道。行星经过恒星前方时，在天空上离星面中心的最近距离（以恒星半径计）叫<strong>碰撞参数 b = (a/R★)·cos i</strong>。只要 b < 1 + Rp/R★，行星的圆盘就会碰到星面，发生凌日。所以轨道离恒星越远，i 只要比 90° 小一点点，行星就会从星面旁边擦过去。对于朝向完全随机的轨道（cos i 在 0 到 1 之间均匀分布），能看到凌日的比例约为 <strong>(R★ + Rp)/a</strong>。这里行星取木星大小（11.2 R⊕），恒星仍是太阳，轨道为圆。用这类办法找到的行星系，长得像不像太阳系，见<a href=\"../how-the-solar-system-formed/#ch10\">《太阳系是怎么形成的》第 10 章</a>。",
     c5a: "从地球看：行星划过的路径",
     c5r: "会凌日的比例（%），横轴是已摆的轨道数",
     c5b: "随机朝向的轨道：cos i（0 到 1）",
@@ -180,9 +180,11 @@ const STR = {
     "site.crumb.cat": "地球与太空",
     "site.crumb.sub": "天文",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../what-is-a-black-hole/\">黑洞到底是什么</a>：<a href=\"../what-is-a-black-hole/#ch10\">该文第 10 章</a>",
-    "site.bl.2": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">火箭原理：在太空怎么加速，为什么要分级</a>：<a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../../../math/geometry/conic-sections/\">圆锥曲线：椭圆、抛物线、双曲线的定义、方程与离心率</a>：<a href=\"../../../math/geometry/conic-sections/#step8\">该课第 8 步</a>"
+    "site.bl.1": "<a href=\"../how-the-solar-system-formed/\">太阳系是怎么形成的：从一团气体到八颗行星</a>：<a href=\"../how-the-solar-system-formed/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../how-the-solar-system-formed/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../how-the-solar-system-formed/#ch10\">该文第 10 章</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.2": "<a href=\"../what-is-a-black-hole/\">黑洞到底是什么</a>：<a href=\"../what-is-a-black-hole/#ch10\">该文第 10 章</a>",
+    "site.bl.3": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">火箭原理：在太空怎么加速，为什么要分级</a>：<a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../../../math/geometry/conic-sections/\">圆锥曲线：椭圆、抛物线、双曲线的定义、方程与离心率</a>：<a href=\"../../../math/geometry/conic-sections/#step8\">该课第 8 步</a>",
+    "site.bl.5": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch1\">该文第 1 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -227,7 +229,7 @@ const STR = {
     h1t: "Second law: why equal areas in equal times?",
     nav1: "Areas",
     k1: "Areas",
-    s1e: "Cut one lap into 12 equal stretches of time, and see how far the planet moves in each and how much area the star–planet line sweeps. Kepler’s second law says the line sweeps <strong>equal areas in equal times</strong>. The reason: gravity always points straight at the star, so it has no sideways pull that could change the planet’s angular momentum (mass × distance × sideways speed). This is called <strong>conservation of angular momentum</strong>: when the distance shrinks, the sideways speed grows to match. The area swept per unit time is exactly half the angular momentum divided by the planet’s mass, so it stays constant. The page finds the position at each time from <strong>Kepler’s equation</strong> M = E − e·sin E (the second law written as a formula): M, the mean anomaly, is 2π × time elapsed ÷ period, and E is the parameter angle of P in the <a href=\"#step0\">ellipse plot</a>. The shaded areas are then measured separately, polygon by polygon.",
+    s1e: "Cut one lap into 12 equal stretches of time, and see how far the planet moves in each and how much area the star–planet line sweeps. Kepler’s second law says the line sweeps <strong>equal areas in equal times</strong>. The reason: gravity always points straight at the star, so it has no sideways pull that could change the planet’s angular momentum (mass × distance × sideways speed). This is called <strong>conservation of angular momentum</strong>: when the distance shrinks, the sideways speed grows to match. The area swept per unit time is exactly half the angular momentum divided by the planet’s mass, so it stays constant. The page finds the position at each time from <strong>Kepler’s equation</strong> M = E − e·sin E (the second law written as a formula): M, the mean anomaly, is 2π × time elapsed ÷ period, and E is the parameter angle of P in the <a href=\"#step0\">ellipse plot</a>. The shaded areas are then measured separately, polygon by polygon. The same conservation of angular momentum made a cloud of gas collapse into a flat disc; see <a href=\"../how-the-solar-system-formed/#ch2\">How Did the Solar System Form?, chapter 2</a>.",
     c1: "Every slice takes the same time: 1/12 of a period",
     s1lgSlice: "Swept sector (alternating colours)",
     s1lgDot: "Position every 1/12 period",
@@ -315,7 +317,7 @@ const STR = {
     h5t: "Why do most planetary systems never show a transit?",
     nav5: "Alignment",
     k5: "Alignment",
-    s5e: "Seen from afar, the angle between the orbital plane and our line of sight is described by the <strong>inclination i</strong>: at i = 90° we see the orbit exactly edge-on. As the planet passes in front of the star, its closest approach to the centre of the disc on the sky, in star radii, is the <strong>impact parameter b = (a/R★)·cos i</strong>. Whenever b < 1 + Rp/R★ the planet’s disc touches the star and a transit happens. So the further out the orbit, the smaller the tilt away from 90° that makes the planet miss. For orbits facing random directions (cos i spread evenly between 0 and 1), the fraction that transit is about <strong>(R★ + Rp)/a</strong>. The planet here is Jupiter-size (11.2 R⊕), the star is still the Sun, the orbit circular.",
+    s5e: "Seen from afar, the angle between the orbital plane and our line of sight is described by the <strong>inclination i</strong>: at i = 90° we see the orbit exactly edge-on. As the planet passes in front of the star, its closest approach to the centre of the disc on the sky, in star radii, is the <strong>impact parameter b = (a/R★)·cos i</strong>. Whenever b < 1 + Rp/R★ the planet’s disc touches the star and a transit happens. So the further out the orbit, the smaller the tilt away from 90° that makes the planet miss. For orbits facing random directions (cos i spread evenly between 0 and 1), the fraction that transit is about <strong>(R★ + Rp)/a</strong>. The planet here is Jupiter-size (11.2 R⊕), the star is still the Sun, the orbit circular. For whether the planetary systems found in this way look like ours, see <a href=\"../how-the-solar-system-formed/#ch10\">How Did the Solar System Form?, chapter 10</a>.",
     c5a: "Seen from Earth: the planet’s path",
     c5r: "Transits (%) against number of orbits placed",
     c5b: "Randomly oriented orbits: cos i (0 to 1)",
@@ -363,9 +365,11 @@ const STR = {
     "site.crumb.cat": "Earth & Space",
     "site.crumb.sub": "Astronomy",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../what-is-a-black-hole/\">What Is a Black Hole, Really?</a>: <a href=\"../what-is-a-black-hole/#ch10\">its chapter 10</a>",
-    "site.bl.2": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit</a>: <a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../../../math/geometry/conic-sections/\">Conic Sections: Ellipse, Parabola, Hyperbola, Equations</a>: <a href=\"../../../math/geometry/conic-sections/#step8\">its step 8</a>"
+    "site.bl.1": "<a href=\"../how-the-solar-system-formed/\">How Did the Solar System Form? From Gas Cloud to Planets</a>: <a href=\"../how-the-solar-system-formed/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../how-the-solar-system-formed/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../how-the-solar-system-formed/#ch10\">its chapter 10</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.2": "<a href=\"../what-is-a-black-hole/\">What Is a Black Hole, Really?</a>: <a href=\"../what-is-a-black-hole/#ch10\">its chapter 10</a>",
+    "site.bl.3": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit</a>: <a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../../../math/geometry/conic-sections/\">Conic Sections: Ellipse, Parabola, Hyperbola, Equations</a>: <a href=\"../../../math/geometry/conic-sections/#step8\">its step 8</a>",
+    "site.bl.5": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch1\">its chapter 1</a>"
   }
 };
 let currentLang = 'en';

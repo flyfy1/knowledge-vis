@@ -94,6 +94,15 @@
    ]
   },
   {
+   "from": "poisson-process",
+   "links": [
+    {
+     "from": "step2",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "random-walks",
    "links": [
     {

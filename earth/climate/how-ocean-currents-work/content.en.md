@@ -135,7 +135,7 @@ aria: World coastlines with arrows for five gyres: two clockwise in the north, t
 
 The colours in Fig. 3 give a useful rule. On the **western** side of a subtropical ocean the current comes warm from the tropics; on the **eastern** side it comes cold from higher latitudes. At the same subtropical latitude, the sea is often colder on the eastern shore of an ocean than on the western one. That is why Californian water is colder than the water off southern Japan. Further north it is the other way round: the sea off western Europe is warmer than the sea off eastern Canada at the same latitude.
 
-The water in a gyre does not turn neatly. The real sea is full of eddies tens to hundreds of kilometres across, and the arrows are averages over many years. The current around Antarctica meets no continent and can keep going round, so it is not one of the five. {.take}
+The water in a gyre does not turn neatly. The real sea is full of eddies tens to hundreds of kilometres across, and the arrows are averages over many years. The current around Antarctica meets no continent and can keep going round, so it is not one of the five. For what turbulence is like in general, see [[how-fluids-flow#ch10|Bernoulli's Principle, and Laminar vs Turbulent Flow, chapter 10]]. {.take}
 
 ## Why are the Gulf Stream and the Kuroshio so narrow and fast? {#ch3}
 

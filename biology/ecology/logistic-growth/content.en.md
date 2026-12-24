@@ -160,7 +160,7 @@ nav2: "Capacity K"
 k2: "Capacity K"
 :::
 
-When food and space run short, the simplest assumption is that the more crowded it gets, the less each individual adds: the per-capita growth rate starts at r when N is small and falls in a straight line, reaching 0 at N = **K**. K is the **carrying capacity**, the largest population the environment can sustain in the long run. As a formula, per-capita growth rate = r(1 − N/K), so dN/dt = rN(1 − N/K), the **logistic equation**. The chart titled "Population N" draws it alongside exponential growth with the same r and the same start N₀ = 10; the chart titled "Per-capita growth rate" shows the brake itself: a straight line falling from r to 0. {#s2e .explain}
+When food and space run short, the simplest assumption is that the more crowded it gets, the less each individual adds: the per-capita growth rate starts at r when N is small and falls in a straight line, reaching 0 at N = **K**. K is the **carrying capacity**, the largest population the environment can sustain in the long run. As a formula, per-capita growth rate = r(1 − N/K), so dN/dt = rN(1 − N/K), the **logistic equation**. The chart titled "Population N" draws it alongside exponential growth with the same r and the same start N₀ = 10; the chart titled "Per-capita growth rate" shows the brake itself: a straight line falling from r to 0. Similar equations have been used for two languages competing for speakers; see [[how-a-home-language-gets-lost#ch9|Can You Forget Your Native Language?, chapter 9]]. {#s2e .explain}
 
 ::: html step2-2
 c2a: "Logistic and exponential growth compared"
@@ -191,7 +191,7 @@ nav6: "Fastest at K/2"
 k6: "Fastest at K/2"
 :::
 
-Keep two quantities apart. The per-capita rate r(1 − N/K) is largest at the start, but the whole population's gain per hour, dN/dt = rN(1 − N/K), multiplies it by N. When N is small each individual adds a lot but there are few of them; near K there are many, but each adds almost nothing. Both ends are slow. As a function of N, dN/dt is a downward parabola with its peak at **N = K/2** and maximum rK/4; that is where the S-curve is steepest, a point called the **inflection point**. The charts below fix r = 0.5 per hour, K = 600, N₀ = 10. {#s3e .explain}
+Keep two quantities apart. The per-capita rate r(1 − N/K) is largest at the start, but the whole population's gain per hour, dN/dt = rN(1 − N/K), multiplies it by N. When N is small each individual adds a lot but there are few of them; near K there are many, but each adds almost nothing. Both ends are slow. As a function of N, dN/dt is a downward parabola with its peak at **N = K/2** and maximum rK/4; that is where the S-curve is steepest, a point called the **inflection point**. The charts below fix r = 0.5 per hour, K = 600, N₀ = 10. Sewage plants keep a tankful of bacteria growing to eat the waste; see [[where-wastewater-goes#ch5|How Sewage Treatment and Septic Tanks Work, chapter 5]]. {#s3e .explain}
 
 ::: html step6-2
 c3a: "S-curve with its tangent"
@@ -217,7 +217,7 @@ nav3: "Above K"
 k3: "Above K"
 :::
 
-Suppose the population starts above K, say a herd of deer moved onto a smaller range. When N > K, 1 − N/K is negative, so the per-capita growth rate is negative and the population shrinks. So K is not a wall that blocks growth but an **equilibrium** (a value where dN/dt = 0), and one that pulls the population back from either side: a **stable equilibrium**, or attractor. N = 0 is also an equilibrium, but an **unstable** one: a single individual is enough for the population to move away from 0. The chart titled "Direction" plots dN/dt against N: where the curve is above the axis N increases (arrows point right); where it is below, N decreases (arrows point left). The charts below keep r = 0.5 and K = 600. {#s4e .explain}
+Suppose the population starts above K, say a herd of deer moved onto a smaller range. When N > K, 1 − N/K is negative, so the per-capita growth rate is negative and the population shrinks. So K is not a wall that blocks growth but an **equilibrium** (a value where dN/dt = 0), and one that pulls the population back from either side: a **stable equilibrium**, or attractor. N = 0 is also an equilibrium, but an **unstable** one: a single individual is enough for the population to move away from 0. The chart titled "Direction" plots dN/dt against N: where the curve is above the axis N increases (arrows point right); where it is below, N decreases (arrows point left). The charts below keep r = 0.5 and K = 600. The spread of a new technology is often drawn as an S-curve too, but its ceiling is hard to guess in advance; see [[why-inventions-spread-slowly#ch9|The Technology Adoption Curve, chapter 9]]. {#s4e .explain}
 
 ::: html step3-2
 c4a: "Growth paths from different starting sizes"

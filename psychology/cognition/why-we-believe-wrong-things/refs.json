@@ -58,6 +58,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch5.limit",
+   "to": "why-some-things-go-viral",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch6.limit",
    "to": "why-we-choose-badly",
    "anchor": "ch5"
@@ -99,6 +104,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "will-anyone-want-it",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    }
+   ]
+  },
   {
    "from": "how-arguments-work",
    "links": [
@@ -185,6 +199,19 @@
     {
      "from": "ch7",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-some-things-go-viral",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch5"
+    },
+    {
+     "from": "ch7",
+     "to": "ch9"
     }
    ]
   },

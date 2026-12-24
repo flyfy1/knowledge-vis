@@ -1,8 +1,32 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "bandit-arms",
- "refs": [],
+ "refs": [
+  {
+   "from": "s2e",
+   "to": "will-anyone-want-it",
+   "anchor": "ch7"
+  }
+ ],
  "backlinks": [
+  {
+   "from": "how-prices-are-chosen",
+   "links": [
+    {
+     "from": "ch11",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "will-anyone-want-it",
+   "links": [
+    {
+     "from": "ch7",
+     "to": null
+    }
+   ]
+  },
   {
    "from": "why-markets-go-mad",
    "links": [

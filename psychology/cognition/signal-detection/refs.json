@@ -3,9 +3,19 @@
  "page": "signal-detection",
  "refs": [
   {
+   "from": "s1e",
+   "to": "what-tests-measure",
+   "anchor": "ch9"
+  },
+  {
    "from": "s2e",
    "to": "why-performance-ratings-go-wrong",
    "anchor": "ch1"
+  },
+  {
+   "from": "s2e",
+   "to": "what-consciousness-is",
+   "anchor": "ch4"
   },
   {
    "from": "s3e",
@@ -16,6 +26,11 @@
    "from": "s3e",
    "to": "why-children-draw-that-way",
    "anchor": "ch8"
+  },
+  {
+   "from": "s3e",
+   "to": "how-courts-decide",
+   "anchor": "ch3"
   }
  ],
  "backlinks": [
@@ -83,6 +98,19 @@
    ]
   },
   {
+   "from": "what-consciousness-is",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step3"
+    },
+    {
+     "from": "ch4",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "what-switching-tasks-costs",
    "links": [
     {
@@ -119,6 +147,24 @@
     {
      "from": "ch5",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "what-tests-measure",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step5"
+    }
+   ]
+  },
+  {
+   "from": "how-courts-decide",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step2"
     }
    ]
   },

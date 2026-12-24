@@ -13,6 +13,11 @@
    "anchor": "step0"
   },
   {
+   "from": "s1e",
+   "to": "how-the-solar-system-formed",
+   "anchor": "ch2"
+  },
+  {
    "from": "s2e",
    "to": "gravity-orbits",
    "anchor": "step3"
@@ -21,6 +26,11 @@
    "from": "s3e",
    "to": "gravity-orbits",
    "anchor": "step4"
+  },
+  {
+   "from": "s5e",
+   "to": "how-the-solar-system-formed",
+   "anchor": "ch10"
   },
   {
    "from": "x9p2",
@@ -39,6 +49,23 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-the-solar-system-formed",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
+    },
+    {
+     "from": "ch4",
+     "to": "step2"
+    },
+    {
+     "from": "ch10",
+     "to": "step5"
+    }
+   ]
+  },
   {
    "from": "what-is-a-black-hole",
    "links": [
@@ -62,6 +89,15 @@
    "links": [
     {
      "from": "step8",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-gps-finds-you",
+   "links": [
+    {
+     "from": "ch1",
      "to": null
     }
    ]

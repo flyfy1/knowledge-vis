@@ -43,6 +43,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch3.limit",
+   "to": "how-money-changed-shape",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch4.p5",
    "to": "veil-of-ignorance",
    "anchor": "step0"
@@ -61,6 +66,11 @@
    "from": "ch5.p2",
    "to": "auction-basics",
    "anchor": "step2"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "how-prices-are-chosen",
+   "anchor": "ch3"
   },
   {
    "from": "ch6.p3",
@@ -133,6 +143,11 @@
    "anchor": "c9"
   },
   {
+   "from": "ch9.limit",
+   "to": "how-prices-are-chosen",
+   "anchor": "ch10"
+  },
+  {
    "from": "ch10.e3",
    "to": "why-a-few-firms-win",
    "anchor": "ch1"
@@ -145,6 +160,19 @@
     {
      "from": "ch4",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-prices-are-chosen",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch5"
+    },
+    {
+     "from": "ch10",
+     "to": "ch10"
     }
    ]
   },
@@ -211,6 +239,15 @@
    ]
   },
   {
+   "from": "how-money-changed-shape",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "how-the-keju-selected-officials",
    "links": [
     {
@@ -238,6 +275,15 @@
     {
      "from": "ch4",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "what-tests-measure",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch6"
     }
    ]
   },

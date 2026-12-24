@@ -182,7 +182,7 @@ This is often retold as "more than 60% of a performance rating measures the mana
 
 The real argument lies one level deeper. In 2000 Murphy and DeShon said that two managers see the same person in different settings, so a disagreement need not be an error, and this correlation should not be called reliability. Schmidt and colleagues answered in the same journal that, on that view, nothing could be measured at all (abstracts only for both papers). Jackson and colleagues tried a middle way. Borrowing an estimate from another kind of assessment, they counted a little over a third of the rater differences as true, and reliability came out a good deal higher. They call this a projection, and say the real share is not known.
 
-So both slogans are wrong. "The ratings are all made up by managers" is wrong, and so is "the rating is what you are worth". The model takes what raters see in common as the standard, but they can also be wrong together. {.take}
+So both slogans are wrong. "The ratings are all made up by managers" is wrong, and so is "the rating is what you are worth". The model takes what raters see in common as the standard, but they can also be wrong together. For how much interviews and intelligence tests predict about job performance, see [[what-tests-measure#ch7|What Do IQ, Big Five and MBTI Tests Actually Measure?, chapter 7]]. {.take}
 
 ## Why does this year's top performer slip next year? {#ch4}
 

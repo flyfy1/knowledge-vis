@@ -12,23 +12,29 @@ Climate feedbacks · amplifying or damping the first warming
 Ekman transport: wind pushes, water goes sideways
 Hydrostatic equilibrium: why stars are stable
 Leap years
+The nebular hypothesis: a turning cloud becomes a disc
 Planetary energy balance and effective temperature
 Plate tectonics · three kinds of boundary
 Escape speed and the Schwarzschild radius
 Stick–slip and elastic rebound
+The three types of rock
 Tide-raising force: a difference in gravity
 Black hole size and 'density'
+Cooling rate and crystal size
 Greenhouse effect: one infrared-absorbing layer
 Solar, lunar and lunisolar calendars
 Main-sequence lifetime: heavy stars die young
 Moment magnitude
 Ocean gyres and western jets: the Gulf Stream and the Kuroshio
+The snow line: where ice can form
 Why there are two high tides a day
 Black holes don't suck
 Emission height: cooler air higher up radiates to space
 The Gregorian calendar reform
 The Hertzsprung–Russell diagram and cluster ages
 Intensity and attenuation
+From dust to planets: planetesimals and accretion
+Paths through the rock cycle
 Spring and neap tides
 Thermohaline circulation: cold, salty water sinks
 Amphidromic points and rotating tides
@@ -36,27 +42,35 @@ Amphidromic points and rotating tides
 Upwelling and fishing grounds
 Innermost stable orbit and the photon sphere
 The Islamic calendar
+Planetary migration: the giants moved
 S−P location and earthquake early warning
+Rock layers and relative age
 White dwarfs, degeneracy pressure and the Chandrasekhar limit
 Spring-block sheet (Burridge–Knopoff / OFC)
 Climate feedbacks: one degree becomes three
 Core-collapse supernovae and neutron stars
 El Niño and La Niña
+The giant impact: how the Moon formed
+Uranium–lead dating
 Tides and spaghettification
 Tidal resonance in bays, and tidal bores
 The 24 solar terms
 The Chinese leap month
+The geological time scale
 Gravitational time dilation and redshift
 Gutenberg–Richter law
+Dating meteorites: the age of the Solar System
 Could the Atlantic overturning suddenly stop?
 Why the climate sensitivity range is so wide
 Stellar nucleosynthesis: where elements come from
 Tidal constituents and tide tables
 The black hole shadow
 What is still unsettled in calendars (2026)
+The frontier of dating rocks (2026)
 The frontier of ocean circulation and El Niño (2026)
 Ocean lag and the time constant
 Omori's law and aftershock probability
+Open questions about planet formation (2026)
 Open questions about stars (2026)
 The frontier of tide research (2026)
 Why earthquakes can't be predicted

@@ -145,7 +145,7 @@ const STR = {
     h3t: "密度怎样决定浮沉？",
     nav3: "浮与沉",
     k3: "浮与沉",
-    x3p1: "密度比液体小就浮，比液体大就沉。浮着的实心物体，浸在液体里的比例等于两个密度之比：冰在淡水里浸没 0.917 ÷ 1.000 ≈ <strong>92%</strong>。",
+    x3p1: "密度比液体小就浮，比液体大就沉。浮着的实心物体，浸在液体里的比例等于两个密度之比：冰在淡水里浸没 0.917 ÷ 1.000 ≈ <strong>92%</strong>。颗粒很细的时候，比水重也会沉得极慢，见<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch2\">《自来水是怎么来的，能直接喝吗》第 2 章</a>。",
     s5e: "把蜂蜜、洗洁精、水、植物油依次慢慢倒进杯子，它们会分成四层：密度大的沉到下面，小的浮在上面。放进一个小方块，它会穿过所有比它「轻」的液体，停在第一层比它「重」的液体上面，夹在两层的分界处；如果比最上面的油还轻，就浮在油面上；比蜂蜜还重，就沉到杯底。为什么密度小的会被托起来，见<a href=\"../buoyancy-archimedes/#step3\">浮力：浮还是沉，比的是两个密度</a>。",
     s5t: "四种液体倒进同一个杯子，为什么会分层？一个小方块会停在哪一层？",
     r5Slider: "小方块的密度（g/cm³）",
@@ -193,10 +193,12 @@ const STR = {
     "site.crumb.sub": "物质与流体",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../earth/climate/how-ocean-currents-work/\">洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别</a>：<a href=\"../../../earth/climate/how-ocean-currents-work/#ch4\">该文第 4 章</a>",
-    "site.bl.2": "<a href=\"../../../earth/geo/plate-tectonics/\">板块构造 · 三种边界与证据</a>：<a href=\"../../../earth/geo/plate-tectonics/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../buoyancy-archimedes/\">浮力与阿基米德原理：公式、算例与浮沉条件</a>：<a href=\"../buoyancy-archimedes/#step3\">该课第 3 步</a> → <a href=\"#step7\">本页第 7 步</a>；<a href=\"../buoyancy-archimedes/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.5": "<a href=\"../pressure/\">压强</a>：<a href=\"../pressure/#step2\">该课第 2 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../pressure/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.2": "<a href=\"../../../earth/geo/how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>：<a href=\"../../../earth/geo/how-rocks-form/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.3": "<a href=\"../../../earth/geo/plate-tectonics/\">板块构造 · 三种边界与证据</a>：<a href=\"../../../earth/geo/plate-tectonics/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.4": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../buoyancy-archimedes/\">浮力与阿基米德原理：公式、算例与浮沉条件</a>：<a href=\"../buoyancy-archimedes/#step3\">该课第 3 步</a> → <a href=\"#step7\">本页第 7 步</a>；<a href=\"../buoyancy-archimedes/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>、<a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.6": "<a href=\"../pressure/\">压强</a>：<a href=\"../pressure/#step2\">该课第 2 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../pressure/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.7": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>：<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch2\">该文第 2 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -342,7 +344,7 @@ const STR = {
     h3t: "How does density decide what floats or sinks?",
     nav3: "Float or sink",
     k3: "Float or sink",
-    x3p1: "Less dense than the liquid, it floats; denser, it sinks. For a floating solid, the part under the surface equals the ratio of the two densities: ice in fresh water is 0.917 ÷ 1.000 ≈ <strong>92%</strong> under.",
+    x3p1: "Less dense than the liquid, it floats; denser, it sinks. For a floating solid, the part under the surface equals the ratio of the two densities: ice in fresh water is 0.917 ÷ 1.000 ≈ <strong>92%</strong> under. When grains are very fine, even those denser than water sink extremely slowly; see <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch2\">How Water Treatment and Water Towers Work, chapter 2</a>.",
     s5e: "Pour honey, dish soap, water and vegetable oil slowly into a glass, one after another, and they settle into four layers: the denser ones sink to the bottom, the less dense ones float on top. Drop in a small cube and it passes through every liquid less dense than itself and stops on top of the first one that is denser, wedged at the boundary between two layers. If it is less dense than the oil on top, it floats on the oil; if it is denser than honey, it sinks to the bottom. For why the less dense one gets pushed up, see <a href=\"../buoyancy-archimedes/#step3\">Buoyancy: float or sink comes down to two densities</a>.",
     s5t: "Pour four liquids into one glass: why do they form layers, and where does a small cube come to rest?",
     r5Slider: "Density of the cube (g/cm³)",
@@ -390,10 +392,12 @@ const STR = {
     "site.crumb.sub": "Matter & Fluids",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../earth/climate/how-ocean-currents-work/\">What Causes Ocean Currents? And How El Niño and La Niña Differ</a>: <a href=\"../../../earth/climate/how-ocean-currents-work/#ch4\">its chapter 4</a>",
-    "site.bl.2": "<a href=\"../../../earth/geo/plate-tectonics/\">Plate Tectonics · Boundaries, Causes and Evidence</a>: <a href=\"../../../earth/geo/plate-tectonics/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../buoyancy-archimedes/\">Buoyancy and Archimedes’ Principle: Formula and Examples</a>: <a href=\"../buoyancy-archimedes/#step3\">its step 3</a> → <a href=\"#step7\">this page step 7</a>; <a href=\"../buoyancy-archimedes/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.5": "<a href=\"../pressure/\">Pressure</a>: <a href=\"../pressure/#step2\">its step 2</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../pressure/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.2": "<a href=\"../../../earth/geo/how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>: <a href=\"../../../earth/geo/how-rocks-form/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.3": "<a href=\"../../../earth/geo/plate-tectonics/\">Plate Tectonics · Boundaries, Causes and Evidence</a>: <a href=\"../../../earth/geo/plate-tectonics/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.4": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../buoyancy-archimedes/\">Buoyancy and Archimedes’ Principle: Formula and Examples</a>: <a href=\"../buoyancy-archimedes/#step3\">its step 3</a> → <a href=\"#step7\">this page step 7</a>; <a href=\"../buoyancy-archimedes/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>, <a href=\"#step4\">this page step 4</a>",
+    "site.bl.6": "<a href=\"../pressure/\">Pressure</a>: <a href=\"../pressure/#step2\">its step 2</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../pressure/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.7": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch2\">its chapter 2</a>"
   }
 };
 let currentLang = 'en';

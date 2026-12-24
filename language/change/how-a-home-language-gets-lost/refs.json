@@ -1,0 +1,159 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-a-home-language-gets-lost",
+ "refs": [
+  {
+   "from": "ch1.w3",
+   "to": "how-languages-change",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch1.p6",
+   "to": "how-children-learn-to-talk",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch1.p6",
+   "to": "phonemes",
+   "anchor": null
+  },
+  {
+   "from": "ch2.p2",
+   "to": "how-children-learn-to-talk",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "why-learning-a-language-is-hard",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch7.p6",
+   "to": "markov-chains",
+   "anchor": null
+  },
+  {
+   "from": "ch9.limit",
+   "to": "logistic-growth",
+   "anchor": null
+  },
+  {
+   "from": "ch10.p1",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch2"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "logistic-growth",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-children-learn-to-talk",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch3"
+    },
+    {
+     "from": "ch8",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-languages-change",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "why-learning-a-language-is-hard",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "phonemes",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-we-know-what-causes-what",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "markov-chains",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
+ "related": [],
+ "bindings": [
+  "l.school",
+  "l.after",
+  "l.half",
+  "l.low",
+  "l.s3",
+  "l.s10",
+  "c.lo",
+  "c.hi",
+  "t.four",
+  "t.relax",
+  "a.chi2",
+  "a.chi3",
+  "a.only2",
+  "a.only3",
+  "a.chiHome",
+  "a.chiThird",
+  "g.child",
+  "g.grand",
+  "g.great",
+  "g.halfGrand",
+  "g.floor",
+  "g.together",
+  "g.apart",
+  "g.together4",
+  "g.apart4",
+  "s.old",
+  "s.young",
+  "s.young2",
+  "s.m10",
+  "s.m20",
+  "s.d10",
+  "s.d20",
+  "s.e10",
+  "s.e20",
+  "y.gz",
+  "y.zq",
+  "i.day",
+  "m.err",
+  "m.now",
+  "m.lo",
+  "m.hi"
+ ]
+}

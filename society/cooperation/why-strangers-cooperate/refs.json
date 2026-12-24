@@ -73,6 +73,11 @@
    "anchor": "ch4"
   },
   {
+   "from": "ch9.limit",
+   "to": "how-religions-spread",
+   "anchor": "ch11"
+  },
+  {
    "from": "ch11.p2",
    "to": "mechanism-design",
    "anchor": null
@@ -80,14 +85,23 @@
  ],
  "backlinks": [
   {
+   "from": "how-bacteria-beat-antibiotics",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "scarcity-moves",
    "links": [
     {
-     "from": "ch6",
+     "from": "c6",
      "to": "ch6"
     },
     {
-     "from": "ch6",
+     "from": "c6",
      "to": "ch8"
     }
    ]
@@ -129,6 +143,15 @@
     {
      "from": "ch6",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-religions-spread",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch9"
     }
    ]
   },

@@ -367,6 +367,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.3": "<a href=\"../../../math/algebra/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>：<a href=\"../../../math/algebra/exponents-logarithms/#step5\">该课第 5 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.4": "<a href=\"../../../physics/mechanics/newton-laws/\">牛顿运动定律 · F = ma 是调出来的</a>：<a href=\"../../../physics/mechanics/newton-laws/#step5\">该课第 5 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.5": "<a href=\"../../../signal/control/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>：<a href=\"../../../signal/control/inverted-pendulum/#step6\">该课第 6 步</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.6": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch1\">该文第 1 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/momentum-collision/\">动量与碰撞 · 速度不是全部</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/thermodynamics/\">热力学 · 一口气追踪能量</a>",

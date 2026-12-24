@@ -38,6 +38,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch2.limit",
+   "to": "how-bacteria-beat-antibiotics",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch3.p1",
    "to": "natural-selection",
    "anchor": "step2"
@@ -84,6 +89,19 @@
    ]
   },
   {
+   "from": "how-bacteria-beat-antibiotics",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "how-genes-become-traits",
    "links": [
     {
@@ -111,6 +129,15 @@
    ]
   },
   {
+   "from": "how-rocks-form",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "why-we-age",
    "links": [
     {
@@ -125,6 +152,15 @@
     {
      "from": "ch4",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "genetics-probability",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch2"
     }
    ]
   },

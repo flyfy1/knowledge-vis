@@ -23,6 +23,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-money-changed-shape",
+   "anchor": "ch10"
+  },
+  {
    "from": "ch2.p2",
    "to": "why-one-rate-moves-everything",
    "anchor": "ch5"
@@ -197,6 +202,19 @@
     {
      "from": "ch8",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-money-changed-shape",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch1"
+    },
+    {
+     "from": "ch10",
+     "to": "ch3"
     }
    ]
   }

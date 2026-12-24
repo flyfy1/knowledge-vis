@@ -213,7 +213,7 @@ At C = 0.5 the scheme is stable, but after one loop the peak is only {=ch3.keep}
 
 With real numbers: for 9 km cells and a jet stream at 100 m/s, the time step cannot exceed {=ch3.dt100} seconds. Sound and gravity waves in the atmosphere are faster: at 300 m/s the limit is only {=ch3.dt300} seconds, and 10 days would take {=ch3.n10} steps. Operational models get around this limit with "semi-implicit, semi-Lagrangian" schemes: fast waves are handled implicitly, and advection traces the wind back, so the time step can be several times larger than the CFL limit. In the model above, switch to the semi-Lagrangian scheme: at C = 2.5 it stays stable, and after one loop the peak is still {=ch3.sl}.
 
-This model has one variable, one uniform wind and a line of sixty cells. It has no pressure, no Coriolis effect and no phase change of water. The errors of real models come from three places: the scheme itself (like the numerical diffusion above), the parameterisation of small-scale processes that cannot be seen, and an inaccurate starting point. The third is the subject of the next chapter. {.take}
+This model has one variable, one uniform wind and a line of sixty cells. It has no pressure, no Coriolis effect and no phase change of water. The errors of real models come from three places: the scheme itself (like the numerical diffusion above), the parameterisation of small-scale processes that cannot be seen, and an inaccurate starting point. The third is the subject of the next chapter. For why turbulence smaller than a grid cell is so hard to compute, see [[how-fluids-flow#ch10|Bernoulli's Principle, and Laminar vs Turbulent Flow, chapter 10]]. {.take}
 
 ## What the weather is right now: blending observations into the model {#ch4}
 

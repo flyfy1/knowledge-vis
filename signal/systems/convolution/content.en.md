@@ -122,7 +122,7 @@ nav3: 3 Overlap area
 
 Step 3 · The continuous version {#s3k .step-kicker i18n=text}
 
-Swap the sequences for continuous pulses and the same moves become: slide one pulse across the other — **the area of overlap** is the output at that shift. Drag the shift τ and watch the output curve below grow point by point. Rectangle × rectangle convolves into a **triangle**: its base is the sum of the two widths, its peak the overlap area at perfect alignment. {#s3e .explain}
+Swap the sequences for continuous pulses and the same moves become: slide one pulse across the other — **the area of overlap** is the output at that shift. Drag the shift τ and watch the output curve below grow point by point. Rectangle × rectangle convolves into a **triangle**: its base is the sum of the two widths, its peak the overlap area at perfect alignment. A phone finds a satellite signal in much the same way, by sliding, multiplying and adding up; see [[how-gps-finds-you#ch3|How Does GPS Work, chapter 3]]. {#s3e .explain}
 
 ::: html step3-1
 s3shift: Shift τ

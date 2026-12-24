@@ -7,7 +7,7 @@
 <title>等高线：怎么看懂，怎么判断坡陡坡缓</title>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="style.css?v=20261223s">
-<script src="i18n.js?v=20261223s"></script>
+<script src="i18n.js?v=20261224a"></script>
 <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261224a">
 </head>
 <body>
@@ -42,7 +42,7 @@
 <p class="readout" id="lf-ro" aria-live="polite"></p><p class="explain" data-i18n-html="s2lf2">最该记住的是盆地：它的线和山顶的线看起来一样，只有数字能把它们分开。</p>
 </div></section>
 <section class="step" id="step3" data-step="3"><div class="step-inner">
-<p class="step-kicker" data-i18n="s3k">第 3 步 · 水往哪流</p><h2 data-i18n="s3t">把一滴水放在山坡上，它会沿什么方向流？</h2><p class="explain" data-i18n-html="s3e">这一步要回答：水在地形上往哪个方向流，和等高线有什么几何关系？水总是沿<strong>最陡的下坡方向</strong>流，这个方向和等高线垂直。选一块地形，设好水滴的位置，按「放水」，看水滴走出来的路径怎样一路垂直穿过等高线，最后流到哪里。</p>
+<p class="step-kicker" data-i18n="s3k">第 3 步 · 水往哪流</p><h2 data-i18n="s3t">把一滴水放在山坡上，它会沿什么方向流？</h2><p class="explain" data-i18n-html="s3e">这一步要回答：水在地形上往哪个方向流，和等高线有什么几何关系？水总是沿<strong>最陡的下坡方向</strong>流，这个方向和等高线垂直。选一块地形，设好水滴的位置，按「放水」，看水滴走出来的路径怎样一路垂直穿过等高线，最后流到哪里。地面被水切开以后，露出的岩层哪一层更老，见<a href="../how-rocks-form/#ch7">《三大类岩石是怎么形成的》第 7 章</a>。</p>
 <div class="stage"><p class="stage-title" data-i18n="s3stage">地图：蓝点是水滴起点，蓝线是水流经过的路径（越走越长）；路径每一步都垂直于所在位置的等高线</p><canvas id="s3-cv" height="340" tabindex="0" role="img" data-i18n-aria="s3canvas" aria-label="地图上的水流路径：垂直穿过等高线，从高处流向低处"></canvas></div>
 <div class="controls"><label for="s3-ter"><span data-i18n="s3ter">地形</span><select id="s3-ter" data-step="3"></select></label><label for="s3-x"><span><span data-i18n="s3x">水滴左右位置</span> <output id="s3-x-o" for="s3-x"></output></span><input id="s3-x" data-step="3" type="range" min="0.05" max="0.95" step="0.01" value="0.32"></label><label for="s3-y"><span><span data-i18n="s3y">水滴上下位置</span> <output id="s3-y-o" for="s3-y"></output></span><input id="s3-y" data-step="3" type="range" min="0.05" max="0.95" step="0.01" value="0.42"></label></div>
 <div class="btn-row"><button type="button" class="btn primary" id="s3-go" data-step="3" data-i18n="s3go">放水</button><button type="button" class="btn" id="s3-reset" data-step="3" data-i18n="s3reset">清除水流</button></div>
@@ -74,7 +74,8 @@
     <h2 data-i18n="site.bl.title">被这些页面引用</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.bl.1"><a href="../../../computing/ml/gradient-descent/">梯度下降 · 摸黑下山</a>：<a href="../../../computing/ml/gradient-descent/#step1">该课第 1 步</a> → <a href="#step0">本页第 0 步</a></li>
-      <li data-i18n-html="site.bl.2"><a href="../../../math/calculus/the-best-under-constraints/">有限制的时候，怎么找到最好的</a>：<a href="../../../math/calculus/the-best-under-constraints/#ch2">该文第 2 章</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../how-rocks-form/">三大类岩石是怎么形成的，又怎么知道它几岁</a>：<a href="../how-rocks-form/#ch7">该文第 7 章</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../../math/calculus/the-best-under-constraints/">有限制的时候，怎么找到最好的</a>：<a href="../../../math/calculus/the-best-under-constraints/#ch2">该文第 2 章</a> → <a href="#step1">本页第 1 步</a></li>
     </ul>
   </div>
 </section><footer class="site-foot" data-i18n="foot">等高线 · 由 Claude Sonnet 经 Mini Claude Code 构建 · 纯静态双语页</footer>

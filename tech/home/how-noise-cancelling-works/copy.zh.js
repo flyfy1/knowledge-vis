@@ -302,7 +302,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.1": "<a href=\"../../../computing/ml/gradient-descent/\">梯度下降 · 摸黑下山</a>：<a href=\"../../../computing/ml/gradient-descent/#step4\">该课第 4 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.2": "<a href=\"../../../engineering/control/pid-control/\">反馈控制 · 先看差多少，再决定推多少</a>：<a href=\"../../../engineering/control/pid-control/#step4\">该课第 4 步</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.3": "<a href=\"../../../physics/waves/interference/\">波的干涉：加强与抵消的条件、公式和算例</a>：<a href=\"../../../physics/waves/interference/#step7\">该课第 7 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
-  "site.bl.4": "<a href=\"../../../physics/waves/sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../../../physics/waves/sound-waves/#step4\">该课第 4 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.4": "<a href=\"../../../physics/waves/sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../../../physics/waves/sound-waves/#step2\">该课第 2 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.5": "<a href=\"../../../signal/systems/convolution/\">卷积 · 一步一交互</a>：<a href=\"../../../signal/systems/convolution/#step5\">该课第 5 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.6": "<a href=\"../../../signal/systems/frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>：<a href=\"../../../signal/systems/frequency-response/#step4\">该课第 4 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.7": "<a href=\"../../../signal/systems/lti-systems/\">冲激与 LTI · 给系统一巴掌</a>：<a href=\"../../../signal/systems/lti-systems/#step2\">该课第 2 步</a> → <a href=\"#ch7\">本页第 7 章</a>",

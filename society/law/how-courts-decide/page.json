@@ -1,0 +1,31 @@
+{
+  "slug": "how-courts-decide",
+  "kind": "essay",
+  "created": "2026-12-24",
+  "category": "society",
+  "subtopic": "law",
+  "stage": "senior",
+  "status": "live",
+  "path": "society/law/how-courts-decide/",
+  "tags": [
+    { "zh": "法律", "en": "Law" },
+    { "zh": "证据", "en": "Evidence" },
+    { "zh": "概率", "en": "Probability" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "由 Claude 于 2026-12-24 写成。法条、判决、统计和研究数字对照原文、官方数据或摘要；哪些只读了摘要或转引，逐条见 BRIEF.md。",
+    "en": "Written by Claude on 2026-12-24. Statutes, judgments, statistics and research figures were checked against originals, official data or abstracts; BRIEF.md lists which were read only as abstracts or quotations."
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html", "figures/ch*-model.html"] }],
+  "dynamicKeys": {
+    "ch3.say": ["low", "mid", "high"],
+    "ch5.say": ["weak", "mid", "strong"],
+    "ch7.say": ["easy", "hard", "floor"],
+    "ch9.say": ["deal", "none"],
+    "ch10.say": ["drop", "flat"]
+  }
+}

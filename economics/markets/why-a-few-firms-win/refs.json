@@ -18,9 +18,24 @@
    "anchor": "step2"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-prices-are-chosen",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "how-tap-water-reaches-you",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch3.p2",
    "to": "game-theory",
    "anchor": "step2"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "why-inventions-spread-slowly",
+   "anchor": "ch8"
   },
   {
    "from": "ch7.limit",
@@ -31,6 +46,11 @@
    "from": "ch8.p5",
    "to": "why-some-countries-got-rich",
    "anchor": "ch7"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "how-prices-are-chosen",
+   "anchor": "ch5"
   },
   {
    "from": "ch12.money",
@@ -98,6 +118,23 @@
    ]
   },
   {
+   "from": "how-prices-are-chosen",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    },
+    {
+     "from": "ch5",
+     "to": "ch9"
+    },
+    {
+     "from": "ch10",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "when-buyers-cant-see-quality",
    "links": [
     {
@@ -133,6 +170,19 @@
    ]
   },
   {
+   "from": "why-inventions-spread-slowly",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch5"
+    },
+    {
+     "from": "ch8",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "why-markets-go-mad",
    "links": [
     {
@@ -151,6 +201,15 @@
    ]
   },
   {
+   "from": "why-cities-grow",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "how-small-choices-become-big-patterns",
    "links": [
     {
@@ -160,6 +219,15 @@
     {
      "from": "ch2",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-tap-water-reaches-you",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
     }
    ]
   }

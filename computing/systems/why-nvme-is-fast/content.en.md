@@ -7,7 +7,7 @@ lang: en
 ::: strings
 doc.title: Why NVMe Is So Fast · An Interactive Essay
 doc.desc: Why does switching from SATA/AHCI to NVMe over PCIe multiply storage speed? Eight interactive models trace the shift from latency breakdown, bus lanes, and 64K parallel queues to ring buffers, NAND channels, write amplification, polling, and PCIe 6.0 GPUDirect.
-nav.back: ← Knowledge Index
+nav.back: ← Knowledge Graph
 :::
 
 ::: prose hero
@@ -390,7 +390,7 @@ ch8.say: Loading {size} GB of weights via <em>{path}</em> achieves <em>{bw}</em>
 ::: prose footer
 **Models & Sources:** Each model is implemented locally and pinned by node tests. Bus and protocol figures reference NVM Express Base Specification 2.0 / 2.1 and PCI-SIG PCIe 4.0/5.0/6.0; queuing and polling models follow Linux blk-mq, io_uring (IOPOLL), and SPDK architectures; NAND latency and WAF follow standard steady-state FTL/GC models; 2026 enterprise SSD specs reference Micron (Feb 2026) and Samsung (Jul 2026) announcements. {#footer.sources}
 
-**Related on this site:** <a href="../why-compute-waits-for-memory/#ch4">Why Compute Waits for Memory · Little's Law & Memory Wall</a> · <a href="../switches-that-compute/#ch7">Switches That Compute · Clocks & Pipeline Beats</a> · <a href="../../../">Back to Knowledge Index</a> {#footer.related}
+**Related on this site:** <a href="../why-compute-waits-for-memory/#ch4">Why Compute Waits for Memory · Little's Law & Memory Wall</a> · <a href="../switches-that-compute/#ch7">Switches That Compute · Clocks & Pipeline Beats</a> · <a href="../../../">Back to Knowledge Graph</a> {#footer.related}
 :::
 
 ::: strings

@@ -109,12 +109,14 @@ const STR = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../how-calendars-keep-time/\">农历是怎么算的：闰年、闰月和二十四节气</a>：<a href=\"../how-calendars-keep-time/#ch8\">该文第 8 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.2": "<a href=\"../how-stars-live-and-die/\">恒星的一生</a>：→ <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../kepler-orbits/\">开普勒三定律：椭圆轨道、面积、周期公式与算例</a>：<a href=\"../kepler-orbits/#step2\">该课第 2 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../kepler-orbits/#step3\">该课第 3 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../kepler-orbits/#step9\">该课第 9 步</a>；<a href=\"../kepler-orbits/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../what-causes-tides/\">潮汐是怎么形成的，为什么一天涨两次</a>：→ <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.5": "<a href=\"../what-is-a-black-hole/\">黑洞到底是什么</a>：<a href=\"../what-is-a-black-hole/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../what-is-a-black-hole/#ch10\">该文第 10 章</a>",
-    "site.bl.6": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">火箭原理：在太空怎么加速，为什么要分级</a>：→ <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>、<a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.7": "<a href=\"../../../math/geometry/conic-sections/\">圆锥曲线：椭圆、抛物线、双曲线的定义、方程与离心率</a>：<a href=\"../../../math/geometry/conic-sections/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../math/geometry/conic-sections/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.8": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step4\">本页第 4 步</a>"
+    "site.bl.3": "<a href=\"../how-the-solar-system-formed/\">太阳系是怎么形成的：从一团气体到八颗行星</a>：<a href=\"../how-the-solar-system-formed/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.4": "<a href=\"../kepler-orbits/\">开普勒三定律：椭圆轨道、面积、周期公式与算例</a>：<a href=\"../kepler-orbits/#step2\">该课第 2 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../kepler-orbits/#step3\">该课第 3 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../kepler-orbits/#step9\">该课第 9 步</a>；<a href=\"../kepler-orbits/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../what-causes-tides/\">潮汐是怎么形成的，为什么一天涨两次</a>：→ <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.6": "<a href=\"../what-is-a-black-hole/\">黑洞到底是什么</a>：<a href=\"../what-is-a-black-hole/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../what-is-a-black-hole/#ch10\">该文第 10 章</a>",
+    "site.bl.7": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">火箭原理：在太空怎么加速，为什么要分级</a>：→ <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>、<a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.8": "<a href=\"../../../math/geometry/conic-sections/\">圆锥曲线：椭圆、抛物线、双曲线的定义、方程与离心率</a>：<a href=\"../../../math/geometry/conic-sections/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../math/geometry/conic-sections/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.9": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.10": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch1\">该文第 1 章</a> → <a href=\"#step4\">本页第 4 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -224,12 +226,14 @@ const STR = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../how-calendars-keep-time/\">Why Do We Have Leap Years? How Solar and Lunar Calendars Work</a>: <a href=\"../how-calendars-keep-time/#ch8\">its chapter 8</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.2": "<a href=\"../how-stars-live-and-die/\">The Life Cycle of a Star: How Stars Live and Die</a>: → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../kepler-orbits/\">Kepler Orbits: Kepler’s Three Laws with Worked Examples</a>: <a href=\"../kepler-orbits/#step2\">its step 2</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../kepler-orbits/#step3\">its step 3</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../kepler-orbits/#step9\">its step 9</a>; <a href=\"../kepler-orbits/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../what-causes-tides/\">What Causes Tides, and Why Are There Two High Tides a Day?</a>: → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.5": "<a href=\"../what-is-a-black-hole/\">What Is a Black Hole, Really?</a>: <a href=\"../what-is-a-black-hole/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../what-is-a-black-hole/#ch10\">its chapter 10</a>",
-    "site.bl.6": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit</a>: → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>, <a href=\"#step2\">this page step 2</a>",
-    "site.bl.7": "<a href=\"../../../math/geometry/conic-sections/\">Conic Sections: Ellipse, Parabola, Hyperbola, Equations</a>: <a href=\"../../../math/geometry/conic-sections/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../math/geometry/conic-sections/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.8": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step4\">this page step 4</a>"
+    "site.bl.3": "<a href=\"../how-the-solar-system-formed/\">How Did the Solar System Form? From Gas Cloud to Planets</a>: <a href=\"../how-the-solar-system-formed/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.4": "<a href=\"../kepler-orbits/\">Kepler Orbits: Kepler’s Three Laws with Worked Examples</a>: <a href=\"../kepler-orbits/#step2\">its step 2</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../kepler-orbits/#step3\">its step 3</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../kepler-orbits/#step9\">its step 9</a>; <a href=\"../kepler-orbits/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../what-causes-tides/\">What Causes Tides, and Why Are There Two High Tides a Day?</a>: → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.6": "<a href=\"../what-is-a-black-hole/\">What Is a Black Hole, Really?</a>: <a href=\"../what-is-a-black-hole/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../what-is-a-black-hole/#ch10\">its chapter 10</a>",
+    "site.bl.7": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit</a>: → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>, <a href=\"#step2\">this page step 2</a>",
+    "site.bl.8": "<a href=\"../../../math/geometry/conic-sections/\">Conic Sections: Ellipse, Parabola, Hyperbola, Equations</a>: <a href=\"../../../math/geometry/conic-sections/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../math/geometry/conic-sections/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.9": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.10": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch1\">its chapter 1</a> → <a href=\"#step4\">this page step 4</a>"
   }
 };
 let currentLang = 'en';

@@ -28,6 +28,15 @@
    ]
   },
   {
+   "from": "how-attachment-works",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "how-kubernetes-keeps-a-cluster-running",
    "links": [
     {

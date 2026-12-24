@@ -33,6 +33,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch7.limit",
+   "to": "what-consciousness-is",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch8.p2",
    "to": "how-we-see-inside-the-body",
    "anchor": "ch5"
@@ -59,6 +64,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "what-consciousness-is",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch7"
+    }
+   ]
+  },
   {
    "from": "numbers-lie",
    "links": [

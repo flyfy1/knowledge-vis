@@ -21,7 +21,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261223e",
+  "version": "20261224a",
   "dynamicKeys": {
     "ch3.state": ["ok", "grow", "blown"]
   },

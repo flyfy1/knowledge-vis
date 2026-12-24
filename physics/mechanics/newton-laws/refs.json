@@ -78,6 +78,15 @@
    ]
   },
   {
+   "from": "how-fluids-flow",
+   "links": [
+    {
+     "from": null,
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "projectile-circular",
    "links": [
     {

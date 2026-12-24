@@ -319,7 +319,7 @@ nav6: "问答"
 
 地球为什么是斜的？ {#fq2 .sub tag=h3 i18n=text}
 
-科学家认为，地球很年轻的时候被一个大天体撞过，地轴就此歪了（<a class="xlink" href="https://spaceplace.nasa.gov/seasons/en/" rel="noopener">美国航天局的科普页</a>）。月球很可能也是那次撞击的碎片聚成的。 {#fa2 .explain}
+科学家认为，地球很年轻的时候被一个大天体撞过，地轴就此歪了（<a class="xlink" href="https://spaceplace.nasa.gov/seasons/en/" rel="noopener">美国航天局的科普页</a>）。月球很可能也是那次撞击的碎片聚成的。这个说法有哪些证据，还有哪些说不通，见[[how-the-solar-system-formed#ch7|《太阳系是怎么形成的》第 7 章]]。 {#fa2 .explain}
 
 1 月离太阳最近，为什么北半球不热？ {#fq3 .sub tag=h3 i18n=text}
 

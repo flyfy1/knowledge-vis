@@ -115,7 +115,7 @@ Sexual reproduction shuffles on top of this. Each child takes half from each par
 
 Do mutations answer to need? In 1952 Esther and Joshua Lederberg ran a clean test. They let bacteria grow on an ordinary dish, then pressed a piece of velvet onto it like a rubber stamp and printed the whole pattern onto a dish coated with a virus that kills bacteria. A few spots grew. They went back to the original dish, which had never met the virus, and took bacteria from the same positions. Resistant cells were already there. **The resistance came before the killer, and the killer only picked it out.** Antibiotics work the same way, which is also why resistant bacteria spread when antibiotics are used; [[body-in-balance#ch8|chapter 8 of How the Body Keeps Things Steady]] covers the dosing side.
 
-“Random” has a narrow meaning here: a mutation happens regardless of whether it would be useful. It does not mean every error is equally likely, because some places and some kinds of slip really are more common. The average above treats them all alike, so read it only as an order of magnitude. {.take}
+“Random” has a narrow meaning here: a mutation happens regardless of whether it would be useful. It does not mean every error is equally likely, because some places and some kinds of slip really are more common. The average above treats them all alike, so read it only as an order of magnitude. Were resistant bacteria there before the drug? A famous experiment answered that; see [[how-bacteria-beat-antibiotics#ch3|How Antibiotic Resistance Works, chapter 3]]. {.take}
 
 ## How long does a small advantage take to spread? {#ch3}
 

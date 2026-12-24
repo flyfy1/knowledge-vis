@@ -1,0 +1,209 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "will-anyone-want-it",
+ "refs": [
+  {
+   "from": "ch1.limit",
+   "to": "how-prices-are-chosen",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "why-we-believe-wrong-things",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "numbers-lie",
+   "anchor": "c2"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "statistical-inference",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "how-search-engines-rank-pages",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "how-online-ads-pay-a-page",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "bayes-diagnostics",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "bayes-updating",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "why-we-choose-badly",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "why-projects-run-late",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "hypothesis-testing",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "why-probability-fools-us",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "bandit-arms",
+   "anchor": null
+  },
+  {
+   "from": "ch7.limit",
+   "to": "numbers-lie",
+   "anchor": "c4"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "numbers-lie",
+   "anchor": "c3"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "why-some-things-go-viral",
+   "anchor": "ch11"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch2"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "how-prices-are-chosen",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "numbers-lie",
+   "links": [
+    {
+     "from": null,
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "bayes-diagnostics",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-we-know-what-causes-what",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "hypothesis-testing",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "bandit-arms",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-we-choose-badly",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-some-things-go-viral",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "statistical-inference",
+  "binomial-normal",
+  "when-buyers-cant-see-quality",
+  "expected-value"
+ ],
+ "bindings": [
+  "ch1.at",
+  "ch1.best",
+  "ch1.lost",
+  "ch1.over",
+  "ch3.z20",
+  "ch3.z30",
+  "ch3.miss",
+  "ch3.lo",
+  "ch3.hi",
+  "ch3.h12",
+  "ch3.five",
+  "ch5.hit",
+  "ch5.slip",
+  "ch5.pass",
+  "ch5.pass6",
+  "ch5.hit6",
+  "ch6.need",
+  "ch6.need4",
+  "ch6.l10",
+  "ch6.l20",
+  "ch7.k0",
+  "ch7.over",
+  "ch7.k3",
+  "ch7.under",
+  "ch7.a4",
+  "ch7.a1",
+  "ch7.a0",
+  "ch7.f4",
+  "ch7.f1",
+  "ch11.miss",
+  "ch11.slip"
+ ]
+}

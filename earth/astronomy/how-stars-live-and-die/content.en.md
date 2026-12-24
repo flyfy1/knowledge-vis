@@ -86,7 +86,7 @@ The model keeps the temperature fixed, and at first that is realistic. Falling g
 
 Not every knot makes it. Below about 0.075 solar masses, the shrinking stops before the centre is hot enough. The result is a **brown dwarf**, which glows for a while and then fades.
 
-Real clouds are not smooth, still balls. They swirl, carry magnetic fields, are squeezed by their surroundings, and usually break into many pieces at once. The threshold also depends on how you define it: textbook versions of the Jeans mass differ from this one by a factor of a few. Read it as “about this much”. {.take}
+Real clouds are not smooth, still balls. They swirl, carry magnetic fields, are squeezed by their surroundings, and usually break into many pieces at once. The threshold also depends on how you define it: textbook versions of the Jeans mass differ from this one by a factor of a few. Read it as “about this much”. For how the leftover gas and dust became a disc and then planets, see [[how-the-solar-system-formed#ch2|How Did the Solar System Form?, chapter 2]]. {.take}
 
 ## What holds a star up? Gravity in, pressure out {#ch2}
 

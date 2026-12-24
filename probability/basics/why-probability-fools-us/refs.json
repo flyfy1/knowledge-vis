@@ -28,6 +28,11 @@
    "anchor": "c4"
   },
   {
+   "from": "ch8.limit",
+   "to": "how-courts-decide",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch9.p7",
    "to": "probability-frequency",
    "anchor": "step4"
@@ -69,6 +74,15 @@
    ]
   },
   {
+   "from": "will-anyone-want-it",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "counting-permutations",
    "links": [
     {
@@ -78,6 +92,15 @@
     {
      "from": "step5",
      "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "genetics-probability",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch5"
     }
    ]
   },
@@ -125,11 +148,19 @@
      "to": "ch10"
     }
    ]
+  },
+  {
+   "from": "how-courts-decide",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch8"
+    }
+   ]
   }
  ],
  "related": [
   "bayes-diagnostics",
-  "genetics-probability",
   "random-walks"
  ],
  "bindings": [

@@ -88,6 +88,16 @@
    "anchor": "step2"
   },
   {
+   "from": "ch2.limit",
+   "to": "how-a-home-language-gets-lost",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "will-anyone-want-it",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch3.p3",
    "to": "where-wages-come-from",
    "anchor": "ch2"
@@ -163,6 +173,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch6.limit",
+   "to": "how-attachment-works",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch7.c2",
    "to": "where-wages-come-from",
    "anchor": "ch2"
@@ -228,6 +243,19 @@
    ]
   },
   {
+   "from": "how-attachment-works",
+   "links": [
+    {
+     "from": null,
+     "to": "ch1"
+    },
+    {
+     "from": "ch4",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "why-children-melt-down",
    "links": [
     {
@@ -284,6 +312,32 @@
     {
      "from": "ch2",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-prices-are-chosen",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch6"
+    },
+    {
+     "from": "ch11",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "will-anyone-want-it",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch6"
+    },
+    {
+     "from": "ch9",
+     "to": "ch2"
     }
    ]
   },
@@ -419,6 +473,24 @@
    ]
   },
   {
+   "from": "how-a-home-language-gets-lost",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-learning-a-language-is-hard",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "how-arguments-work",
    "links": [
     {
@@ -524,6 +596,15 @@
    ]
   },
   {
+   "from": "what-tests-measure",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "what-keeps-us-going",
    "links": [
     {
@@ -555,11 +636,29 @@
    ]
   },
   {
+   "from": "why-cities-grow",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "why-the-rich-get-richer",
    "links": [
     {
      "from": "ch8",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-some-things-go-viral",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch2"
     }
    ]
   },

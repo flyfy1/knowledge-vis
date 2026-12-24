@@ -159,6 +159,15 @@
    ]
   },
   {
+   "from": "what-consciousness-is",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "blackbody-radiation",
    "links": [
     {
@@ -179,12 +188,20 @@
      "to": "ch7"
     }
    ]
+  },
+  {
+   "from": "genetics-probability",
+   "links": [
+    {
+     "from": "step10",
+     "to": "ch1"
+    }
+   ]
   }
  ],
  "related": [
   "eye-vision",
   "inside-a-phone",
-  "genetics-probability",
   "why-the-sky-is-blue",
   "eigenvectors",
   "linear-transform",

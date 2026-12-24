@@ -1,0 +1,97 @@
+{
+  "slug": "how-fluids-flow",
+  "path": "physics/mechanics/how-fluids-flow/",
+  "category": "physics",
+  "subtopic": "mechanics",
+  "stage": "senior",
+  "title": { "zh": "伯努利原理、层流和湍流：水和空气是怎么流的", "en": "Bernoulli's Principle, and Laminar vs Turbulent Flow" },
+  "desc": {
+    "zh": "从蜂蜜、水龙头和烟讲到黏度、连续性、伯努利原理的适用条件、雷诺数、层流和湍流、阻力与边界层。带六个可以拖动的模型，并讲清三个常见的伯努利误用。",
+    "en": "Bernoulli's principle and when it fails, laminar vs turbulent flow, the Reynolds number, viscosity, drag and the boundary layer, with six models to try."
+  },
+  "tags": [
+    { "zh": "流体", "en": "Fluids" },
+    { "zh": "伯努利原理", "en": "Bernoulli's principle" },
+    { "zh": "湍流", "en": "Turbulence" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "viscosity-shear-stress",
+      "anchor": "#ch1",
+      "title": { "zh": "黏度与切应力", "en": "Viscosity and shear stress" },
+      "desc": { "zh": "流体各层互相拖拽，切应力等于黏度乘以速度梯度。运动传开的快慢由运动黏度（黏度除以密度）决定，所以空气比水更快跟上。", "en": "Layers of a fluid drag on one another: shear stress is viscosity times the velocity gradient. How fast motion spreads depends on kinematic viscosity (viscosity over density), so air catches up sooner than water." },
+      "aliases": {
+        "zh": ["黏度", "粘度", "黏度是什么", "蜂蜜为什么流得慢", "运动黏度", "牛顿流体"],
+        "en": ["viscosity", "what is viscosity", "why is honey so thick", "kinematic viscosity", "Newtonian fluid", "Couette flow"]
+      },
+      "relatedPages": ["kinetic-theory", "newton-laws"]
+    },
+    {
+      "id": "bernoulli-principle",
+      "anchor": "#ch3",
+      "title": { "zh": "伯努利原理及其适用条件", "en": "Bernoulli's principle and its conditions" },
+      "desc": { "zh": "稳定、无摩擦、密度不变的流动里，沿同一条流线 p + ½ρv² + ρgh 处处相等。压强差推着流体加速；两股不同来历的流体不能用它比较。", "en": "In steady flow of constant density without friction, p + ½ρv² + ρgh is the same along a streamline. Pressure differences speed the fluid up; two streams with different histories cannot be compared this way." },
+      "aliases": {
+        "zh": ["伯努利原理", "伯努利方程", "伯努利原理简单解释", "流速越快压强越小", "文丘里管", "吹纸条实验"],
+        "en": ["Bernoulli's principle", "Bernoulli equation", "Bernoulli's principle explained", "why is pressure lower when fluid moves faster", "Venturi effect", "Bernoulli misconceptions"]
+      },
+      "relatedPages": ["mechanical-energy", "pressure", "why-planes-fly"]
+    },
+    {
+      "id": "hagen-poiseuille-law",
+      "anchor": "#ch5",
+      "title": { "zh": "泊肃叶定律：流量与半径的四次方", "en": "Poiseuille's law: flow and the fourth power of radius" },
+      "desc": { "zh": "平稳的管流里，流量等于 πR⁴Δp/(8μL)。半径减半，同样的压强差只能推过十六分之一。", "en": "In smooth pipe flow the flow rate is πR⁴Δp/(8μL). Halve the radius and the same pressure difference pushes through a sixteenth as much." },
+      "aliases": {
+        "zh": ["泊肃叶定律", "哈根泊肃叶", "管径和流量的关系"],
+        "en": ["Poiseuille's law", "Hagen–Poiseuille equation", "pipe radius and flow rate"]
+      },
+      "relatedPages": ["ohms-law", "blood-circulation"]
+    },
+    {
+      "id": "reynolds-number",
+      "anchor": "#ch6",
+      "title": { "zh": "雷诺数：层流还是湍流", "en": "Reynolds number: laminar or turbulent" },
+      "desc": { "zh": "雷诺数是惯性与黏性的比。圆管里低于约 2,000 时扰动会消失，更高时可能变成湍流；界线随形状和扰动而变。", "en": "The ratio of inertia to viscosity. In a round pipe disturbances die out below about 2,000 and can turn into turbulence above it; the limit depends on shape and disturbance." },
+      "aliases": {
+        "zh": ["雷诺数", "层流", "湍流", "层流和湍流", "层流和湍流的区别", "水流为什么会变乱"],
+        "en": ["Reynolds number", "laminar flow", "turbulent flow", "laminar vs turbulent flow", "critical Reynolds number", "transition to turbulence"]
+      },
+      "relatedPages": ["similarity-scaling"]
+    },
+    {
+      "id": "vortex-shedding",
+      "anchor": "#ch7",
+      "title": { "zh": "卡门涡街与斯特劳哈尔数", "en": "Kármán vortex street and Strouhal number" },
+      "desc": { "zh": "流过圆柱的水快到一定程度，后面的尾流自己摇摆，轮流甩出漩涡；节奏由斯特劳哈尔数 fD/v 描述。", "en": "Past a certain speed the wake of a cylinder starts to sway by itself and sheds vortices in turn; the Strouhal number fD/v gives the beat." },
+      "aliases": {
+        "zh": ["卡门涡街", "涡街", "斯特劳哈尔数", "障碍物后面的漩涡"],
+        "en": ["Kármán vortex street", "von Karman vortex street", "vortex shedding", "Strouhal number", "flow past a cylinder"]
+      },
+      "relatedPages": ["atmospheric-circulation"]
+    },
+    {
+      "id": "boundary-layer-drag",
+      "anchor": "#ch9",
+      "title": { "zh": "边界层与阻力", "en": "Boundary layer and drag" },
+      "desc": { "zh": "贴着表面的薄层决定摩擦和流体在哪里脱开，也就决定压差阻力。高尔夫球的小坑让边界层提前变成湍流，尾流变窄。", "en": "The thin layer beside a surface sets the friction and where the flow leaves the surface, and so the pressure drag. A golf ball's dimples turn it turbulent early, which narrows the wake." },
+      "aliases": {
+        "zh": ["边界层", "边界层是什么", "阻力系数", "终端速度", "斯托克斯阻力", "高尔夫球为什么有小坑", "阻力危机"],
+        "en": ["boundary layer", "what is a boundary layer", "drag coefficient", "terminal velocity", "Stokes drag", "why do golf balls have dimples", "drag crisis"]
+      },
+      "relatedPages": ["why-planes-fly"]
+    },
+    {
+      "id": "turbulence-navier-stokes-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "前沿：湍流与纳维–斯托克斯问题", "en": "Frontier: turbulence and the Navier–Stokes problem" },
+      "desc": { "zh": "截至 2026-12-24：五分之四定律是精确的，−5/3 谱不是严格推导；大奖题问的是三维光滑解会不会爆掉，2026 年公布了几份声称的证明，独立验证还没有完成，克雷研究所尚未颁奖。", "en": "As of 2026-12-24: the four-fifths law is exact and the −5/3 spectrum is not strictly derived. The prize problem asks whether smooth solutions in three dimensions can blow up; several proofs were announced in 2026, independent checking is not finished, and the Clay Institute has awarded no prize." },
+      "aliases": {
+        "zh": ["纳维斯托克斯方程", "千禧年大奖难题 流体", "湍流为什么难", "柯尔莫哥洛夫", "能量级串"],
+        "en": ["Navier–Stokes equations", "Navier-Stokes existence and smoothness", "Navier-Stokes Millennium Prize", "energy cascade", "Kolmogorov 1941", "is turbulence solved"]
+      },
+      "relatedPages": ["how-weather-is-forecast", "chaos-threebody"]
+    }
+  ]
+}

@@ -410,7 +410,7 @@ Four common cases. **Incomplete dominance:** red and white snapdragons give pink
 
 Can I use a Punnett square for eye colour or height? {#x10h7 .sub tag=h3 i18n=text}
 
-Not reliably. Many genes affect them, and height also depends on the environment. A human trait that does come mainly from one gene is wet or dry earwax; see [[how-genes-become-traits#ch4|when one gene sets one trait]]. {#x10p8 .explain}
+Not reliably. Many genes affect them, and height also depends on the environment ([[how-genes-become-traits#ch5|what happens when many genes act on one trait]]). A human trait that does come mainly from one gene is wet or dry earwax; see [[how-genes-become-traits#ch4|when one gene sets one trait]]. {#x10p8 .explain}
 
 ## Quick check and summary {#step4 h2=h4t pre=1}
 

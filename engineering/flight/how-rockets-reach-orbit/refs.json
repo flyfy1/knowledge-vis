@@ -156,6 +156,15 @@
      "to": "ch9"
     }
    ]
+  },
+  {
+   "from": "how-gps-finds-you",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch7"
+    }
+   ]
   }
  ],
  "related": [

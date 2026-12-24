@@ -43,6 +43,11 @@
    "anchor": "ch4"
   },
   {
+   "from": "ch5.limit",
+   "to": "why-cities-grow",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch6.p3",
    "to": "random-walks",
    "anchor": "ch5"
@@ -64,6 +69,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "will-anyone-want-it",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch9"
+    }
+   ]
+  },
   {
    "from": "numbers-lie",
    "links": [
@@ -115,6 +129,15 @@
     {
      "from": "ch5",
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-cities-grow",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch5"
     }
    ]
   },

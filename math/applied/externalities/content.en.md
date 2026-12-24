@@ -62,7 +62,7 @@ s2step: "Step 2 · "
 s2k: The deadweight loss
 :::
 
-<b>This step answers: why are the extra units not worth producing?</b> Between the optimal quantity Q\* and the market quantity Q<sub>m</sub>, each extra unit costs society more (red line) than buyers are willing to pay (cyan line); the red triangle is the deadweight loss = ½·e·(Q<sub>m</sub> − Q\*). Here Q<sub>m</sub> − Q\* = e/(b + d): the steeper the supply line, the smaller the over-production. Drag e and the supply slope d. {#s2e .explain}
+<b>This step answers: why are the extra units not worth producing?</b> Between the optimal quantity Q\* and the market quantity Q<sub>m</sub>, each extra unit costs society more (red line) than buyers are willing to pay (cyan line); the red triangle is the deadweight loss = ½·e·(Q<sub>m</sub> − Q\*). Here Q<sub>m</sub> − Q\* = e/(b + d): the steeper the supply line, the smaller the over-production. Drag e and the supply slope d. Sewage put into a river upstream, at the cost of people downstream, is one example; see [[where-wastewater-goes#ch7|How Sewage Treatment and Septic Tanks Work, chapter 7]]. {#s2e .explain}
 
 ::: html step2-2
 s2cv: The red deadweight-loss triangle between the market quantity and the optimal quantity
@@ -80,7 +80,7 @@ s3step: "Step 3 · "
 s3k: The Pigouvian tax
 :::
 
-<b>This step answers: how high should the tax be?</b> A per-unit tax t on the firm lifts the supply line by t (green line) and cuts output to Q = (a − c − t)/(b + d). Social welfare = total surplus + tax revenue − external damage is a parabola in t whose peak is exactly at t = e: the tax equals the marginal external damage. The lower plot is welfare against the tax rate; too low does not cure enough and too high overshoots. {#s3e .explain}
+<b>This step answers: how high should the tax be?</b> A per-unit tax t on the firm lifts the supply line by t (green line) and cuts output to Q = (a − c − t)/(b + d). Social welfare = total surplus + tax revenue − external damage is a parabola in t whose peak is exactly at t = e: the tax equals the marginal external damage. The lower plot is welfare against the tax rate; too low does not cure enough and too high overshoots. Charging people to drive into a city centre uses the same idea; see [[why-cities-grow#ch8|Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason?, chapter 8]]. {#s3e .explain}
 
 ::: html step3-2
 s3cv: Top: the supply line with the tax and the new quantity; bottom: welfare against the tax rate, peaking at t = e

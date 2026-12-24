@@ -23,6 +23,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch6.limit",
+   "to": "what-consciousness-is",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch7.p8",
    "to": "how-we-know-what-causes-what",
    "anchor": "ch2"
@@ -31,6 +36,11 @@
    "from": "ch7.limit",
    "to": "why-we-believe-wrong-things",
    "anchor": "ch1"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "what-consciousness-is",
+   "anchor": "ch7"
   },
   {
    "from": "ch8.p2",
@@ -92,7 +102,7 @@
    "from": "gravitational-lensing",
    "links": [
     {
-     "from": "step0",
+     "from": "step6",
      "to": "ch4"
     }
    ]
@@ -103,6 +113,19 @@
     {
      "from": "step5",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "what-consciousness-is",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch7"
+    },
+    {
+     "from": "ch8",
+     "to": "ch6"
     }
    ]
   },

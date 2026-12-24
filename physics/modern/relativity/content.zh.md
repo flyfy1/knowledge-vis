@@ -309,7 +309,7 @@ k7: "小结"
 
 ::: html step7-2
 s7fin: "<strong>钟慢</strong>：光速不变，所以运动的钟慢 γ 倍，γ = 1/√(1 − β²)。<strong>时空图</strong>：坐标因人而异，间隔 s² 不变。<strong>同时性</strong>：「同一时刻」的线会倾斜，因观察者而异。<strong>尺缩</strong>：地面说缪子的钟慢，缪子说距离短，两种说法给出同一个数。<strong>双生子</strong>：掉头的那一方更年轻。<strong>速度</strong>：不能直接相加，光速是上限。<strong>能量</strong>：越接近光速，加速越贵，趋于无穷。"
-gps: "每天都在用的例子：GPS 卫星以约 3.87 km/s 绕地球运行。只算狭义相对论，它的钟每天比地面慢约 7 µs；引力较弱又让它每天快约 45 µs，合起来每天快约 38 µs。光 1 µs 走约 300 m，所以不校正的话，定位误差每天会累积约 10 km（<a class=\"xlink\" href=\"https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html\" rel=\"noopener\">俄亥俄州立大学</a>）。"
+gps: "每天都在用的例子：GPS 卫星以约 3.87 km/s 绕地球运行。只算狭义相对论，它的钟每天比地面慢约 7 µs；引力较弱又让它每天快约 45 µs，合起来每天快约 38 µs（<a class=\"xlink\" href=\"https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html\" rel=\"noopener\">俄亥俄州立大学</a>；更细的计算是 38.6）。不校正的话，量出的距离每天会多错约 11 km，也就是 38.6 µs 乘以光速。位置会错多少，要看各颗卫星的钟是不是错得一样：一样时只差几厘米，不一样时一天可以差好几千米，见<a href=\"../../../tech/networks/how-gps-finds-you/#ch7\">《北斗和 GPS 的定位原理》第 7 章</a>。"
 formula: "γ = 1 / √(1 − β²)\nx′ = γ(x − β·ct)，ct′ = γ(ct − β·x)\nu = (v + w) / (1 + vw/c²)\nK = (γ − 1)mc²"
 boundary: "适用范围：狭义相对论只处理惯性观察者，本页只用一个空间维度。双生子的掉头被理想化为瞬间完成；掉头时的加速度本身不改变结论，因为固有时只取决于世界线。缪子用单一速度和 15 km 的产生高度，不计能量损失和速度分布。卫星速度按半径 26 560 km 的圆轨道计算；引力的影响属于广义相对论，本页只引用结果。"
 linksTitle: "接着去看"

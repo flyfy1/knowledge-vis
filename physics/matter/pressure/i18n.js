@@ -34,7 +34,7 @@ const STR = {
     s2t: "液体里某一点的压强，由什么决定？",
     nav2: "2 水越深压越大",
     s2k: "第 2 步 · 水越深压越大",
-    s2e: "这一步要回答：容器侧壁越靠下的小孔，水为什么喷得越用力？液体内部 <strong>深度 h</strong>（该点到液面的竖直距离）处的压强 p = ρgh，ρ 是液体密度（<a href=\"../density/#step0\">密度页</a>讲了它），g = 9.8 N/kg。拖水位，选液体，看每个孔的压强箭头和水柱。",
+    s2e: "这一步要回答：容器侧壁越靠下的小孔，水为什么喷得越用力？液体内部 <strong>深度 h</strong>（该点到液面的竖直距离）处的压强 p = ρgh，ρ 是液体密度（<a href=\"../density/#step0\">密度页</a>讲了它），g = 9.8 N/kg。拖水位，选液体，看每个孔的压强箭头和水柱。水塔为什么要建得高，也是这个道理，见<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch6\">《自来水是怎么来的，能直接喝吗》第 6 章</a>。",
     s2stage: "水槽：四个小孔，箭头长度 = 孔处压强；水柱走势按理想小孔出流画",
     s2canvas: "侧壁开孔的水槽：越靠下的孔压强箭头越长、水喷得越远",
     s2liq: "液体",
@@ -44,7 +44,7 @@ const STR = {
     s3t: "我们头顶的空气有多大压强，高处为什么变小？",
     nav3: "3 大气的重量",
     s3k: "第 3 步 · 大气的重量",
-    s3e: "这一步要回答：空气也有重量，所以也有压强。<strong>大气压</strong>就是头顶整个空气柱压在单位面积上的力，海平面约 101.3 kPa。用<strong>气压计</strong>：管里的液柱被大气压托住，液柱高 h = p ÷ (ρg)。拖海拔，看液柱怎么落。大气压其实很大：机翼下表面的压强只要比上表面平均高出约 5% 个大气压，就托得住一架客机（见<a href=\"../../../engineering/flight/why-planes-fly/#ch2\">《飞机为什么能飞》第 2 章</a>）。",
+    s3e: "这一步要回答：空气也有重量，所以也有压强。<strong>大气压</strong>就是头顶整个空气柱压在单位面积上的力，海平面约 101.3 kPa。用<strong>气压计</strong>：管里的液柱被大气压托住，液柱高 h = p ÷ (ρg)。拖海拔，看液柱怎么落。大气压其实很大：机翼下表面的压强只要比上表面平均高出约 5% 个大气压，就托得住一架客机（见<a href=\"../../../engineering/flight/why-planes-fly/#ch2\">《飞机为什么能飞》第 2 章</a>）。空气流得快的地方压强为什么会低一些，见<a href=\"../../mechanics/how-fluids-flow/#ch3\">《伯努利原理、层流和湍流》第 3 章</a>。",
     s3stage: "气压计：管里的液柱高度由大气压托起；虚线是海平面处的高度",
     s3canvas: "气压计示意图：海拔越高液柱越矮",
     s3liq: "管里的液体",
@@ -109,7 +109,10 @@ const STR = {
     "site.bl.4": "<a href=\"../../../engineering/flight/why-planes-fly/\">飞机为什么能飞</a>：→ <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.5": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.6": "<a href=\"../buoyancy-archimedes/\">浮力与阿基米德原理：公式、算例与浮沉条件</a>：<a href=\"../buoyancy-archimedes/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../buoyancy-archimedes/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.7": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.7": "<a href=\"../../mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：→ <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.8": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.9": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>：<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch6\">该文第 6 章</a>",
+    "site.bl.10": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch2\">该文第 2 章</a>"
   },
   en: {
     languageLabel: "Language",
@@ -144,7 +147,7 @@ const STR = {
     s2t: "What sets the pressure at a point inside a liquid?",
     nav2: "2 Deeper, harder",
     s2k: "Step 2 · Deeper, harder",
-    s2e: "This step asks: why does a hole lower on a tank wall spray harder? In a liquid at <strong>depth h</strong> (vertical distance below the surface) the pressure is p = ρgh, where ρ is the liquid’s density (see the <a href=\"../density/#step0\">density page</a>) and g = 9.8 N/kg. Drag the water level, pick a liquid, and watch each hole’s pressure arrow and jet.",
+    s2e: "This step asks: why does a hole lower on a tank wall spray harder? In a liquid at <strong>depth h</strong> (vertical distance below the surface) the pressure is p = ρgh, where ρ is the liquid’s density (see the <a href=\"../density/#step0\">density page</a>) and g = 9.8 N/kg. Drag the water level, pick a liquid, and watch each hole’s pressure arrow and jet. This is also why water towers are built high; see <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch6\">How Water Treatment and Water Towers Work, chapter 6</a>.",
     s2stage: "Tank: four small holes; arrow length = pressure at the hole; jet paths are drawn for ideal outflow",
     s2canvas: "Tank with holes in its wall: lower holes have longer pressure arrows and the jets reach farther",
     s2liq: "Liquid",
@@ -154,7 +157,7 @@ const STR = {
     s3t: "How much pressure does the air above us exert, and why does it fall with height?",
     nav3: "3 Weight of air",
     s3k: "Step 3 · Weight of air",
-    s3e: "This step asks: air has weight, so does it press? <strong>Atmospheric pressure</strong> is the weight of the whole air column above, per unit area; at sea level it is about 101.3 kPa. A <strong>barometer</strong> holds a liquid column up with it: column height h = p ÷ (ρg). Drag the altitude and watch the column fall. That is a lot of pressure: if the air below a wing presses harder than the air above by about 5% of it, on average, that holds up an airliner (see <a href=\"../../../engineering/flight/why-planes-fly/#ch2\">How Do Planes Fly?, chapter 2</a>).",
+    s3e: "This step asks: air has weight, so does it press? <strong>Atmospheric pressure</strong> is the weight of the whole air column above, per unit area; at sea level it is about 101.3 kPa. A <strong>barometer</strong> holds a liquid column up with it: column height h = p ÷ (ρg). Drag the altitude and watch the column fall. That is a lot of pressure: if the air below a wing presses harder than the air above by about 5% of it, on average, that holds up an airliner (see <a href=\"../../../engineering/flight/why-planes-fly/#ch2\">How Do Planes Fly?, chapter 2</a>). For why pressure can be lower where air moves faster, see <a href=\"../../mechanics/how-fluids-flow/#ch3\">Bernoulli's Principle, and Laminar vs Turbulent Flow, chapter 3</a>.",
     s3stage: "Barometer: air pressure holds up the liquid column; the dashed line marks the sea-level height",
     s3canvas: "Barometer diagram: the higher the altitude, the shorter the column",
     s3liq: "Liquid in the tube",
@@ -219,7 +222,10 @@ const STR = {
     "site.bl.4": "<a href=\"../../../engineering/flight/why-planes-fly/\">How Do Planes Fly?</a>: → <a href=\"#step3\">this page step 3</a>",
     "site.bl.5": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.6": "<a href=\"../buoyancy-archimedes/\">Buoyancy and Archimedes’ Principle: Formula and Examples</a>: <a href=\"../buoyancy-archimedes/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../buoyancy-archimedes/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.7": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.7": "<a href=\"../../mechanics/how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>: → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.8": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.9": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch6\">its chapter 6</a>",
+    "site.bl.10": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch2\">its chapter 2</a>"
   }
 };
 let currentLang = null;

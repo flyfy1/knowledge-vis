@@ -40,8 +40,16 @@
    "from": "eye-vision",
    "links": [
     {
+     "from": "step0",
+     "to": "step3"
+    },
+    {
+     "from": "step4",
+     "to": "step3"
+    },
+    {
      "from": "step5",
-     "to": "step0"
+     "to": "step3"
     }
    ]
   },

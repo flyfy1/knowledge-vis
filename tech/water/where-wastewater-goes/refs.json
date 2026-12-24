@@ -1,0 +1,195 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "where-wastewater-goes",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "how-tap-water-reaches-you",
+   "anchor": null
+  },
+  {
+   "from": "ch2.p3",
+   "to": "pressure",
+   "anchor": null
+  },
+  {
+   "from": "ch2.limit",
+   "to": "how-fluids-flow",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "how-tap-water-reaches-you",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "enzymes",
+   "anchor": null
+  },
+  {
+   "from": "ch5.p2",
+   "to": "carbon-cycle",
+   "anchor": null
+  },
+  {
+   "from": "ch5.p2",
+   "to": "logistic-growth",
+   "anchor": null
+  },
+  {
+   "from": "ch5.p6",
+   "to": "population-ecology",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.p6",
+   "to": "food-web",
+   "anchor": null
+  },
+  {
+   "from": "ch6.p1",
+   "to": "dissolution-saturation",
+   "anchor": null
+  },
+  {
+   "from": "ch6.p7",
+   "to": "how-tap-water-reaches-you",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch7.p6",
+   "to": "externalities",
+   "anchor": null
+  },
+  {
+   "from": "ch8.p5",
+   "to": "membrane-transport",
+   "anchor": null
+  },
+  {
+   "from": "ch8.p6",
+   "to": "water-cycle",
+   "anchor": null
+  },
+  {
+   "from": "ch10.p1",
+   "to": "public-health",
+   "anchor": null
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "food-web",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "logistic-growth",
+   "links": [
+    {
+     "from": "step6",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "dissolution-saturation",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "water-cycle",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "externalities",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-tap-water-reaches-you",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    }
+   ]
+  }
+ ],
+ "related": [
+  "pressure",
+  "enzymes",
+  "carbon-cycle",
+  "density",
+  "public-health",
+  "membrane-transport"
+ ],
+ "bindings": [
+  "ch1.food",
+  "ch1.raw",
+  "ch1.flow",
+  "ch1.ls",
+  "ch2.seal",
+  "ch2.full",
+  "ch2.min",
+  "ch2.lowv",
+  "ch2.bigv",
+  "ch2.eight",
+  "ch3.rain",
+  "ch3.spill",
+  "ch3.sew",
+  "ch3.half",
+  "ch3.day",
+  "ch4.kept",
+  "ch4.left",
+  "ch4.mgl",
+  "ch4.sludge",
+  "ch4.wet",
+  "ch5.vol",
+  "ch5.age0",
+  "ch5.food0",
+  "ch5.age",
+  "ch5.food",
+  "ch5.cells",
+  "ch6.o2",
+  "ch6.nit",
+  "ch6.back",
+  "ch6.kwh",
+  "ch6.per",
+  "ch6.year",
+  "ch7.sat",
+  "ch7.mix",
+  "ch7.ult",
+  "ch7.low",
+  "ch7.km",
+  "ch7.day",
+  "ch7.mid",
+  "ch7.clean",
+  "ch7.hot",
+  "ch8.gas",
+  "ch8.kwh",
+  "ch8.ocwd",
+  "ch9.days",
+  "ch9.quarter",
+  "ch9.half",
+  "ch9.later"
+ ]
+}

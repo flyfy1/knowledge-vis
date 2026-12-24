@@ -756,7 +756,8 @@ chapters.push(
   ['固态电池', 'solid-state battery', BAT + '#ch9'],
   ['收益率曲线', 'yield curve', RATE + '#ch3'],
   ['泰勒规则', 'Taylor rule', RATE + '#ch6'],
-  ['VSEPR', 'VSEPR', BOND + '#ch6'],
+  // Since 2026-12-24 the lesson on molecular shapes carries VSEPR in its title, so it answers the bare word.
+  ['VSEPR', 'VSEPR', 'chemistry/matter/molecular-shapes/'],
   ['光刻机', 'EUV lithography', CHIP + '#ch6'],
   ['暗硅', 'dark silicon', CHIP + '#ch4'],
   ['pn 结', 'pn junction', CHIP + '#ch2'],
@@ -1466,6 +1467,218 @@ chapters.push(
   ['要不要先报价', 'should you make the first offer', DEAL + '#ch5'],
   ['双赢谈判', 'integrative negotiation', DEAL + '#ch6'],
   ['谈判破裂原因', 'why negotiations fail', DEAL + '#ch7'],
+);
+// how-gps-finds-you (2026-12-23, tech/networks).
+const GPS = 'tech/networks/how-gps-finds-you/';
+chapters.push(
+  ['扩频通信', 'how GPS signals are received below noise', GPS + '#ch3'],
+  ['手机海拔为什么不准', 'why is GPS altitude inaccurate', GPS + '#ch4'],
+  ['GPS 精度', 'how accurate is GPS', GPS + '#ch5'],
+  ['城市峡谷', 'urban canyon', GPS + '#ch6'],
+  ['室内定位', 'indoor positioning', GPS + '#ch8'],
+  ['载波相位', 'carrier phase', GPS + '#ch10'],
+);
+// how-a-home-language-gets-lost (2026-12-23, language/change).
+const HOMELANG = 'language/change/how-a-home-language-gets-lost/';
+chapters.push(
+  ['母语会忘吗', 'can you forget your native language', HOMELANG + '#ch1'],
+  ['听得懂不会说', 'receptive bilingual', HOMELANG + '#ch2'],
+  ['传承语', 'heritage language loss', HOMELANG + '#ch3'],
+  ['语言转用', 'language shift', HOMELANG + '#ch7'],
+  ['语言竞争模型', 'why do languages die', HOMELANG + '#ch9'],
+  ['怎样让孩子保住母语', 'heritage language maintenance', HOMELANG + '#ch10'],
+);
+// what-consciousness-is (2026-12-23, philosophy/mind).
+const CONSCIOUS = 'philosophy/mind/what-consciousness-is/';
+chapters.push(
+  ['意识的难问题', 'hard problem of consciousness', CONSCIOUS + '#ch2'],
+  ['盲视', 'blindsight', CONSCIOUS + '#ch3'],
+  ['全局工作空间理论', 'global workspace theory', CONSCIOUS + '#ch6'],
+  ['整合信息理论', 'integrated information theory', CONSCIOUS + '#ch7'],
+  ['对抗式合作', 'Cogitate consortium', CONSCIOUS + '#ch8'],
+  ['身心问题', 'mind-body problem', CONSCIOUS + '#ch9'],
+  ['AI 有意识吗', 'can AI be conscious', CONSCIOUS + '#ch11'],
+);
+// how-prices-are-chosen (2026-12-23, economics/markets).
+const PRICES = 'economics/markets/how-prices-are-chosen/';
+chapters.push(
+  ['支付意愿', 'willingness to pay', PRICES + '#ch1'],
+  ['三档套餐', 'three-tier pricing', PRICES + '#ch3'],
+  ['打包定价', 'bundle pricing', PRICES + '#ch5'],
+  ['动态定价', 'dynamic pricing', PRICES + '#ch7'],
+  ['9.9 元定价', 'charm pricing', PRICES + '#ch8'],
+  ['自动续费', 'subscription trap', PRICES + '#ch9'],
+  ['千人千价', 'surveillance pricing', PRICES + '#ch10'],
+);
+// why-some-things-go-viral (2026-12-23, society/networks).
+const VIRAL = 'society/networks/why-some-things-go-viral/';
+chapters.push(
+  ['分支过程', 'viral coefficient', VIRAL + '#ch3'],
+  ['病毒式传播', 'structural virality', VIRAL + '#ch4'],
+  ['走红靠运气吗', 'is going viral luck', VIRAL + '#ch5'],
+  ['标题党', 'clickbait', VIRAL + '#ch6'],
+  ['谣言为什么传得快', 'does false news spread faster than truth', VIRAL + '#ch7'],
+  ['爆款能预测吗', 'can you predict what will go viral', VIRAL + '#ch9'],
+  ['推荐页', 'how social media algorithms decide what you see', VIRAL + '#ch10'],
+);
+// will-anyone-want-it (2026-12-24, economics/markets).
+const WANT = 'economics/markets/will-anyone-want-it/';
+chapters.push(
+  ['假想偏差', 'hypothetical bias', WANT + '#ch1'],
+  ['三分法则', 'how many user interviews are enough', WANT + '#ch3'],
+  ['假门测试', 'fake door test', WANT + '#ch4'],
+  ['提前停止实验', 'when to stop an A/B test', WANT + '#ch6'],
+  ['厚尾创新', 'how many ideas to test', WANT + '#ch7'],
+  ['精益创业有用吗', 'does lean startup work', WANT + '#ch10'],
+);
+// how-attachment-works (2026-12-24, childhood/mind).
+const ATTACH = 'childhood/mind/how-attachment-works/';
+chapters.push(
+  ['分离焦虑', 'separation anxiety', ATTACH + '#ch1'],
+  ['陌生情境', 'Strange Situation', ATTACH + '#ch3'],
+  ['依恋对孩子将来的影响', 'effects of insecure attachment', ATTACH + '#ch6'],
+  ['依恋类型测试', 'attachment style quiz', ATTACH + '#ch7'],
+  ['依恋研究前沿', 'attachment research frontier', ATTACH + '#ch10'],
+);
+// what-tests-measure (2026-12-24, psychology/individual).
+const TESTS = 'psychology/individual/what-tests-measure/';
+chapters.push(
+  ['智商测试准吗', 'what does IQ measure', TESTS + '#ch1'],
+  ['重测信度', 'test-retest reliability', TESTS + '#ch2'],
+  ['一般智力', 'positive manifold', TESTS + '#ch4'],
+  ['弗林效应', 'reverse Flynn effect', TESTS + '#ch5'],
+  ['大五人格', 'Big Five personality traits', TESTS + '#ch8'],
+  ['MBTI 准吗', 'is the MBTI accurate', TESTS + '#ch9'],
+  ['AI 智商测试', 'can AI take an IQ test', TESTS + '#ch11'],
+);
+// how-money-changed-shape (2026-12-24, history/economy).
+const MONEYHIST = 'history/economy/how-money-changed-shape/';
+chapters.push(
+  ['以物易物存在过吗', 'barter myth', MONEYHIST + '#ch1'],
+  ['最早的硬币', 'oldest coins in the world', MONEYHIST + '#ch3'],
+  ['罗马货币贬值', 'roman debasement', MONEYHIST + '#ch4'],
+  ['格雷欣法则', 'bad money drives out good', MONEYHIST + '#ch5'],
+  ['世界上最早的纸币', 'who invented paper money', MONEYHIST + '#ch6'],
+  ['古典金本位', 'how did the gold standard work', MONEYHIST + '#ch9'],
+  ['现金会消失吗', 'what backs money today', MONEYHIST + '#ch10'],
+);
+// how-tap-water-reaches-you (2026-12-24, tech/water).
+const WATER = 'tech/water/how-tap-water-reaches-you/';
+chapters.push(
+  ['絮凝', 'water treatment process', WATER + '#ch2'],
+  ['余氯', 'why does tap water smell like chlorine', WATER + '#ch5'],
+  ['水塔原理', 'how do water towers work', WATER + '#ch6'],
+  ['水锤', 'water hammer', WATER + '#ch7'],
+  ['铅水管', 'PFAS in drinking water', WATER + '#ch10'],
+);
+// how-courts-decide (2026-12-24, society/law).
+const COURTS = 'society/law/how-courts-decide/';
+chapters.push(
+  ['举证责任', 'presumption of innocence', COURTS + '#ch2'],
+  ['排除合理怀疑', 'balance of probabilities', COURTS + '#ch3'],
+  ['检察官谬误', 'prosecutor\'s fallacy', COURTS + '#ch5'],
+  ['英美法系', 'stare decisis', COURTS + '#ch6'],
+  ['辩诉交易', 'plea bargaining', COURTS + '#ch9'],
+  ['饥饿法官效应', 'hungry judge effect', COURTS + '#ch10'],
+  ['冤案率', 'wrongful conviction rate', COURTS + '#ch11'],
+);
+// how-religions-spread (2026-12-24, society/religion).
+const FAITH = 'society/religion/how-religions-spread/';
+chapters.push(
+  ['世界宗教人口', 'largest religions in the world', FAITH + '#ch1'],
+  ['早期基督教的增长', 'rise of christianity in the roman empire', FAITH + '#ch3'],
+  ['丝绸之路与佛教', 'buddhism on the silk road', FAITH + '#ch5'],
+  ['佛教是怎么传入中国的', 'how did buddhism spread to china', FAITH + '#ch6'],
+  ['宗教为什么会消失', 'leaving a religion', FAITH + '#ch10'],
+  ['世俗化', 'secularization', FAITH + '#ch11'],
+);
+// how-bacteria-beat-antibiotics (2026-12-24, biology/cells).
+const BACTERIA = 'biology/cells/how-bacteria-beat-antibiotics/';
+chapters.push(
+  ['细菌和病毒有什么不同', 'bacteria vs virus', BACTERIA + '#ch1'],
+  ['彷徨实验', 'fluctuation test', BACTERIA + '#ch3'],
+  ['外排泵', 'efflux pump', BACTERIA + '#ch4'],
+  ['质粒', 'plasmid', BACTERIA + '#ch5'],
+  ['抗生素要吃完一个疗程吗', 'do you have to finish antibiotics', BACTERIA + '#ch7'],
+  ['新抗生素研发', 'new antibiotics pipeline', BACTERIA + '#ch9'],
+  ['噬菌体疗法', 'phage therapy', BACTERIA + '#ch10'],
+);
+// how-the-solar-system-formed (2026-12-24, earth/astronomy).
+const SOLSYS = 'earth/astronomy/how-the-solar-system-formed/';
+chapters.push(
+  ['星云假说', 'nebular hypothesis', SOLSYS + '#ch2'],
+  ['冰线', 'frost line', SOLSYS + '#ch3'],
+  ['星子', 'planetesimal', SOLSYS + '#ch4'],
+  ['行星迁移', 'Grand Tack', SOLSYS + '#ch6'],
+  ['大碰撞假说', 'giant impact hypothesis', SOLSYS + '#ch7'],
+  ['太阳系的年龄', 'how old is the solar system', SOLSYS + '#ch8'],
+  ['第九行星', 'Planet Nine', SOLSYS + '#ch10'],
+);
+// how-rocks-form (2026-12-24, earth/geo).
+const ROCKS = 'earth/geo/how-rocks-form/';
+chapters.push(
+  ['三大类岩石', 'types of rocks', ROCKS + '#ch1'],
+  ['花岗岩和玄武岩的区别', 'granite vs basalt', ROCKS + '#ch3'],
+  ['岩石循环', 'rock cycle diagram', ROCKS + '#ch6'],
+  ['地层层序律', 'law of superposition', ROCKS + '#ch7'],
+  ['同位素测年', 'radiometric dating', ROCKS + '#ch8'],
+  ['地质年代表', 'geologic time scale', ROCKS + '#ch9'],
+  ['最古老的岩石', 'oldest rock on Earth', ROCKS + '#ch10'],
+);
+// how-fluids-flow (2026-12-24, physics/mechanics).
+const FLUIDS = 'physics/mechanics/how-fluids-flow/';
+chapters.push(
+  ['蜂蜜为什么流得慢', 'why is honey so thick', FLUIDS + '#ch1'],
+  ['伯努利方程', 'Bernoulli equation', FLUIDS + '#ch3'],
+  ['泊肃叶定律', 'Poiseuille\'s law', FLUIDS + '#ch5'],
+  ['雷诺数', 'laminar vs turbulent flow', FLUIDS + '#ch6'],
+  ['卡门涡街', 'vortex shedding', FLUIDS + '#ch7'],
+  ['高尔夫球为什么有小坑', 'what is a boundary layer', FLUIDS + '#ch9'],
+  ['纳维斯托克斯方程', 'Navier-Stokes Millennium Prize', FLUIDS + '#ch10'],
+);
+// why-cities-grow (2026-12-24, society/cities).
+const CITIES = 'society/cities/why-cities-grow/';
+chapters.push(
+  ['集聚经济', 'urban wage premium', CITIES + '#ch3'],
+  ['城市标度律', 'urban scaling', CITIES + '#ch4'],
+  ['位序规模法则', 'rank-size rule', CITIES + '#ch5'],
+  ['诱导需求', 'induced demand', CITIES + '#ch7'],
+  ['拥堵费', 'congestion pricing', CITIES + '#ch8'],
+  ['幽灵堵车', 'phantom traffic jam', CITIES + '#ch9'],
+  ['甜甜圈效应', 'donut effect', CITIES + '#ch10'],
+);
+// where-wastewater-goes (2026-12-24, tech/water).
+const SEWAGE = 'tech/water/where-wastewater-goes/';
+chapters.push(
+  ['存水弯', 'why do drains smell', SEWAGE + '#ch2'],
+  ['活性污泥法', 'sewage treatment process', SEWAGE + '#ch5'],
+  ['富营养化', 'eutrophication', SEWAGE + '#ch6'],
+  ['氧垂曲线', 'biochemical oxygen demand', SEWAGE + '#ch7'],
+  ['化粪池原理', 'how does a septic tank work', SEWAGE + '#ch9'],
+  ['湿巾能冲马桶吗', 'can you flush wet wipes', SEWAGE + '#ch11'],
+  ['污水监测疫情', 'wastewater surveillance', SEWAGE + '#ch10'],
+);
+// why-learning-a-language-is-hard (2026-12-24, language/learning).
+const L2 = 'language/learning/why-learning-a-language-is-hard/';
+chapters.push(
+  ['学会一门外语要多少小时', 'how long does it take to learn a language', L2 + '#ch1'],
+  ['听不出外语的音', 'high variability phonetic training', L2 + '#ch2'],
+  ['第二语言关键期', 'best age to learn a language', L2 + '#ch4'],
+  ['词汇覆盖率', 'vocabulary coverage', L2 + '#ch5'],
+  ['外语语法要不要学', 'should you study grammar', L2 + '#ch7'],
+  ['可理解输入', 'comprehensible input', L2 + '#ch8'],
+  ['用App学外语有用吗', 'can you learn a language with an app', L2 + '#ch10'],
+);
+// why-inventions-spread-slowly (2026-12-24, history/technology).
+const SPREAD = 'history/technology/why-inventions-spread-slowly/';
+chapters.push(
+  ['巴斯模型', 'technology adoption curve', SPREAD + '#ch2'],
+  ['杂交玉米的扩散', 'hybrid corn diffusion', SPREAD + '#ch3'],
+  ['活字印刷', 'movable type in China', SPREAD + '#ch4'],
+  ['工厂电气化', 'factory electrification', SPREAD + '#ch7'],
+  ['S 曲线预测', 'S-curve forecasting', SPREAD + '#ch9'],
+  ['技术普及越来越快吗', 'adoption lag', SPREAD + '#ch10'],
+  ['生产率悖论', 'productivity paradox', SPREAD + '#ch11'],
 );
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';

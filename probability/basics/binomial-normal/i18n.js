@@ -55,7 +55,7 @@ const STR = {
     nav3: "3 钟形曲线",
     s3step: "第 3 步 · ",
     s3k: "套上正态曲线",
-    s3e: "<b>这一步回答：正态曲线能多准地替代二项柱子？</b>橙色曲线是正态密度 (1/(σ√2π))·exp(−(x−μ)²/(2σ²))，用的就是同一组 μ 和 σ。读数给出柱高和曲线的最大差距。n 大、p 靠近 0.5 时贴得很好；n 小或 p 很偏时，会看到偏斜与明显缝隙。许多基因各加一点，身高也就成了钟形，见<a href=\"../../../biology/cells/how-genes-become-traits/#ch5\">《基因是怎么决定性状的》第 5 章</a>。",
+    s3e: "<b>这一步回答：正态曲线能多准地替代二项柱子？</b>橙色曲线是正态密度 (1/(σ√2π))·exp(−(x−μ)²/(2σ²))，用的就是同一组 μ 和 σ。读数给出柱高和曲线的最大差距。n 大、p 靠近 0.5 时贴得很好；n 小或 p 很偏时，会看到偏斜与明显缝隙。许多基因各加一点，身高也就成了钟形，见<a href=\"../../../biology/cells/how-genes-become-traits/#ch5\">《基因是怎么决定性状的》第 5 章</a>。智商分数就是照这条曲线定出来的：先排名次，再换算成数，见<a href=\"../../../psychology/individual/what-tests-measure/#ch1\">《智商测试和 MBTI 准吗》第 1 章</a>。",
     s3cv: "二项柱状图与同均值同标准差的正态密度曲线叠加",
     s4t: "n 要多大，正态才够用？",
     nav4: "4 要多大 n",
@@ -97,10 +97,11 @@ const STR = {
     "site.bl.9": "<a href=\"../../../investment/derivatives/what-the-greeks-measure/\">期权的希腊字母：一张期权的价格到底对什么敏感</a>：<a href=\"../../../investment/derivatives/what-the-greeks-measure/#ch2\">该文第 2 章</a>",
     "site.bl.10": "<a href=\"../../../investment/derivatives/what-volatility-is/\">波动率是什么，能不能拿来交易</a>",
     "site.bl.11": "<a href=\"../../inference/hypothesis-testing/\">假设检验与 p 值 · 法庭模型判硬币冤不冤</a>：<a href=\"../../inference/hypothesis-testing/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.12": "<a href=\"../../stochastic/poisson-process/\">泊松过程：定义、公式和算例</a>：<a href=\"../../stochastic/poisson-process/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.12": "<a href=\"../../stochastic/poisson-process/\">泊松过程：定义、公式和算例</a>：<a href=\"../../stochastic/poisson-process/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.13": "<a href=\"../../stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../stochastic/random-walks/#ch2\">该文第 2 章</a>",
     "site.bl.14": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>：<a href=\"../../../psychology/cognition/signal-detection/#step1\">该课第 1 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.15": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch9\">该文第 9 章</a> → <a href=\"#step5\">本页第 5 步</a>"
+    "site.bl.15": "<a href=\"../../../psychology/individual/what-tests-measure/\">智商测试和 MBTI 准吗：它们量的到底是什么</a>：<a href=\"../../../psychology/individual/what-tests-measure/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.16": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch9\">该文第 9 章</a> → <a href=\"#step5\">本页第 5 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -156,7 +157,7 @@ const STR = {
     nav3: "3 Bell curve",
     s3step: "Step 3 · ",
     s3k: "Overlaying the normal curve",
-    s3e: "<b>This step answers: how well does a normal curve stand in for the binomial bars?</b> The orange curve is the normal density (1/(σ√2π))·exp(−(x−μ)²/(2σ²)) built from the same μ and σ. The readout gives the largest gap between bar height and curve. With large n and p near 0.5 the fit is tight; with small n or a very lopsided p you see skew and visible gaps. Many genes, each adding a little, give height its bell shape in the same way; see <a href=\"../../../biology/cells/how-genes-become-traits/#ch5\">How Genes Become Traits, chapter 5</a>.",
+    s3e: "<b>This step answers: how well does a normal curve stand in for the binomial bars?</b> The orange curve is the normal density (1/(σ√2π))·exp(−(x−μ)²/(2σ²)) built from the same μ and σ. The readout gives the largest gap between bar height and curve. With large n and p near 0.5 the fit is tight; with small n or a very lopsided p you see skew and visible gaps. Many genes, each adding a little, give height its bell shape in the same way; see <a href=\"../../../biology/cells/how-genes-become-traits/#ch5\">How Genes Become Traits, chapter 5</a>. IQ scores are made to follow this curve: people are ranked first, and the ranks are turned into numbers; see <a href=\"../../../psychology/individual/what-tests-measure/#ch1\">What Do IQ, Big Five and MBTI Tests Actually Measure?, chapter 1</a>.",
     s3cv: "Binomial bars overlaid with a normal density of the same mean and standard deviation",
     s4t: "How large must n be before the normal curve is good enough?",
     nav4: "4 How large n",
@@ -198,10 +199,11 @@ const STR = {
     "site.bl.9": "<a href=\"../../../investment/derivatives/what-the-greeks-measure/\">What the Option Greeks Measure</a>: <a href=\"../../../investment/derivatives/what-the-greeks-measure/#ch2\">its chapter 2</a>",
     "site.bl.10": "<a href=\"../../../investment/derivatives/what-volatility-is/\">What Volatility Is, and Whether It Can Be Traded</a>",
     "site.bl.11": "<a href=\"../../inference/hypothesis-testing/\">Hypothesis Testing & p-Values · A Courtroom for a Coin</a>: <a href=\"../../inference/hypothesis-testing/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.12": "<a href=\"../../stochastic/poisson-process/\">Poisson Process: Definition, Formulas and Worked Examples</a>: <a href=\"../../stochastic/poisson-process/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.12": "<a href=\"../../stochastic/poisson-process/\">Poisson Process: Definition, Formulas and Worked Examples</a>: <a href=\"../../stochastic/poisson-process/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.13": "<a href=\"../../stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../stochastic/random-walks/#ch2\">its chapter 2</a>",
     "site.bl.14": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>: <a href=\"../../../psychology/cognition/signal-detection/#step1\">its step 1</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.15": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch9\">its chapter 9</a> → <a href=\"#step5\">this page step 5</a>"
+    "site.bl.15": "<a href=\"../../../psychology/individual/what-tests-measure/\">What Do IQ, Big Five and MBTI Tests Actually Measure?</a>: <a href=\"../../../psychology/individual/what-tests-measure/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.16": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch9\">its chapter 9</a> → <a href=\"#step5\">this page step 5</a>"
   }
 };
 let currentLang = 'en';

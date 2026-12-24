@@ -13,6 +13,11 @@
    "anchor": "step1"
   },
   {
+   "from": "s2e",
+   "to": "how-prices-are-chosen",
+   "anchor": "ch7"
+  },
+  {
    "from": "s2f",
    "to": "binomial-normal",
    "anchor": "step2"
@@ -24,6 +29,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-bacteria-beat-antibiotics",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step2"
+    }
+   ]
+  },
   {
    "from": "how-a-blockchain-agrees",
    "links": [
@@ -66,6 +80,15 @@
     {
      "from": "ch7",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-prices-are-chosen",
+   "links": [
+    {
+     "from": "ch7",
+     "to": null
     }
    ]
   },

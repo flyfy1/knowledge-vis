@@ -87,7 +87,7 @@ const STRINGS = {
     s2readout: "{word} /{ipa}/ 的 F1 / F2（Hz）：男性 {m1} / {m2} · 女性 {w1} / {w2} · 儿童 {c1} / {c2}　→ 儿童 ÷ 男性：F1 ×{r1}，F2 ×{r2}",
     s3t: "拿男性的 10 个点当模板，去认别人的元音",
     s3k: "第 3 步 · 只看绝对频率",
-    s3e: "这一步要回答：如果只按绝对频率，把一个点认成离它最近的那个元音，会怎样？把男性的 10 个平均点当成<strong>模板</strong>；对女性或儿童的每个元音平均点，找<strong>最近的男性模板</strong>（在对数 F1–F2 平面上量直线距离；F1、F2 是第一、第二共振峰，即声道放大的两个最低的峰），箭头指向它。认对是绿色，认错是红色。",
+    s3e: "这一步要回答：如果只按绝对频率，把一个点认成离它最近的那个元音，会怎样？把男性的 10 个平均点当成<strong>模板</strong>；对女性或儿童的每个元音平均点，找<strong>最近的男性模板</strong>（在对数 F1–F2 平面上量直线距离；F1、F2 是第一、第二共振峰，即声道放大的两个最低的峰），箭头指向它。认对是绿色，认错是红色。大人听外语，也常把陌生的音归到母语里最近的那个，见<a href=\"../../learning/why-learning-a-language-is-hard/#ch2\">《学会一门外语要多久，成年人为什么学得慢》第 2 章</a>。",
     s3hint: "对儿童：10 个只认对 3 个，比如儿童的 hid 落到了男性 head 的旁边。说明「F1 = 530 Hz」这个绝对数字本身不告诉你是哪个元音——还要知道是谁在说。",
     s3readout: "{group}的 10 个元音平均点：{ok} 个认对，{bad} 个认错{list}",
     asWord: "认成",
@@ -121,7 +121,8 @@ const STRINGS = {
     "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：<a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.2": "<a href=\"../../../childhood/learning/how-children-learn-to-talk/\">孩子是怎么学会说话的</a>",
     "site.bl.3": "<a href=\"../../change/how-languages-change/\">语言为什么会变</a>：<a href=\"../../change/how-languages-change/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.4": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.4": "<a href=\"../../learning/why-learning-a-language-is-hard/\">学会一门外语要多久，成年人为什么学得慢</a>：<a href=\"../../learning/why-learning-a-language-is-hard/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.5": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     docTitle: "Vowel Formants: F1 and F2 Chart for American English Vowels",
@@ -207,7 +208,7 @@ const STRINGS = {
     s2readout: "{word} /{ipa}/ F1 / F2 (Hz): men {m1} / {m2} · women {w1} / {w2} · children {c1} / {c2}　→ children ÷ men: F1 ×{r1}, F2 ×{r2}",
     s3t: "Use the men’s ten points as templates to recognise other speakers’ vowels",
     s3k: "Step 3 · Absolute frequency only",
-    s3e: "This step asks: if you label a point as whichever vowel is closest by absolute frequency, what happens? Treat the men’s ten average points as <strong>templates</strong>. For each of the women’s or children’s vowel averages, find the <strong>nearest men’s template</strong> (straight-line distance on the log F1–F2 plane; F1 and F2 are the first and second formants, the two lowest peaks the vocal tract amplifies); the arrow points to it. Green means recognised correctly, red means wrong.",
+    s3e: "This step asks: if you label a point as whichever vowel is closest by absolute frequency, what happens? Treat the men’s ten average points as <strong>templates</strong>. For each of the women’s or children’s vowel averages, find the <strong>nearest men’s template</strong> (straight-line distance on the log F1–F2 plane; F1 and F2 are the first and second formants, the two lowest peaks the vocal tract amplifies); the arrow points to it. Green means recognised correctly, red means wrong. Adults hearing a foreign language also tend to sort a strange sound into the nearest one of their own; see <a href=\"../../learning/why-learning-a-language-is-hard/#ch2\">How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?, chapter 2</a>.",
     s3hint: "For children only 3 of 10 are right; for example the children’s “hid” lands next to the men’s “head”. So the number “F1 = 530 Hz” on its own does not tell you which vowel it is — you also need to know who is speaking.",
     s3readout: "{group}’s ten vowel averages: {ok} correct, {bad} wrong{list}",
     asWord: "as",
@@ -241,7 +242,8 @@ const STRINGS = {
     "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>: <a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.2": "<a href=\"../../../childhood/learning/how-children-learn-to-talk/\">How Children Learn to Talk</a>",
     "site.bl.3": "<a href=\"../../change/how-languages-change/\">Why Languages Change</a>: <a href=\"../../change/how-languages-change/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.4": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.4": "<a href=\"../../learning/why-learning-a-language-is-hard/\">How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?</a>: <a href=\"../../learning/why-learning-a-language-is-hard/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.5": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 

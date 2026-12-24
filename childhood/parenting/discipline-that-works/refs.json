@@ -73,6 +73,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch8.limit",
+   "to": "how-attachment-works",
+   "anchor": "ch10"
+  },
+  {
    "from": "ch9.p1",
    "to": "why-we-choose-badly",
    "anchor": "ch7"
@@ -125,6 +130,31 @@
     {
      "from": "ch11",
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-attachment-works",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch5",
+     "to": "ch5"
+    },
+    {
+     "from": "ch5",
+     "to": "ch9"
+    },
+    {
+     "from": "ch6",
+     "to": "ch5"
+    },
+    {
+     "from": "ch10",
+     "to": "ch8"
     }
    ]
   },

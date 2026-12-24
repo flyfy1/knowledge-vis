@@ -45,7 +45,7 @@ const STR = {
     s2t: "怎样让「拉得少」的机器也有机会？",
     nav2: "2 UCB",
     s2k: "第 2 步 · 乐观面对不确定",
-    s2e: "这一步要回答：不靠抛硬币，能不能系统地决定探索谁？<strong>UCB</strong>（上置信界）给每台机器的估计加一个「乐观加成」：得分 = 估计 + c·√(2·ln t / n)，t 是已拉的总次数，n 是这台机器已拉的次数。拉得少的机器加成大，所以会被试一试；拉得多的机器加成小，估计更可信。c 是探索权重（c = 1 是教科书的 UCB1）。拖动「已拉步数 t」或按「自动播放」：白色短横线是估计 + 加成，白框是下一步选中的机器；柱子是估计，红线是真实概率。再拖 c：c 越大探索越多，c 小则更接近贪心。（一次固定随机种子的模拟。）",
+    s2e: "这一步要回答：不靠抛硬币，能不能系统地决定探索谁？<strong>UCB</strong>（上置信界）给每台机器的估计加一个「乐观加成」：得分 = 估计 + c·√(2·ln t / n)，t 是已拉的总次数，n 是这台机器已拉的次数。拉得少的机器加成大，所以会被试一试；拉得多的机器加成小，估计更可信。c 是探索权重（c = 1 是教科书的 UCB1）。拖动「已拉步数 t」或按「自动播放」：白色短横线是估计 + 加成，白框是下一步选中的机器；柱子是估计，红线是真实概率。再拖 c：c 越大探索越多，c 小则更接近贪心。（一次固定随机种子的模拟。）来的人很少时，该多试几个想法还是试准一个，见<a href=\"../../../economics/markets/will-anyone-want-it/#ch7\">《最小可行产品》第 7 章</a>。",
     cv2: "各台的估计、乐观上界与下一步选择",
     s2tL: "已拉步数 t",
     s2cL: "探索权重 c",
@@ -110,12 +110,14 @@ const STR = {
     "site.crumb.cat": "概率与统计",
     "site.crumb.sub": "随机过程与信息",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../investment/basics/why-markets-go-mad/\">价格可以离谱多久</a>：<a href=\"../../../investment/basics/why-markets-go-mad/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.2": "<a href=\"../../basics/expected-value/\">期望 · 彩票、骰子、保险放在同一台秤上</a>：<a href=\"../../basics/expected-value/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.3": "<a href=\"../../inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：<a href=\"../../inference/how-we-know-what-causes-what/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../../../psychology/behaviour/how-habits-form/\">习惯养成：习惯是怎么形成的，要多少天，为什么难改</a>：→ <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../psychology/behaviour/how-habits-form/#ch2\">该文第 2 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../psychology/behaviour/how-habits-form/#ch4\">该文第 4 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.5": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch10\">该文第 10 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.6": "<a href=\"../../../psychology/motivation/what-keeps-us-going/\">内在动机和外在动机：干劲是从哪来的</a>：<a href=\"../../../psychology/motivation/what-keeps-us-going/#ch8\">该文第 8 章</a>"
+    "site.bl.1": "<a href=\"../../../economics/markets/how-prices-are-chosen/\">商家是怎么定价的：分档、捆绑、浮动价和 9.9 元</a>：<a href=\"../../../economics/markets/how-prices-are-chosen/#ch11\">该文第 11 章</a>",
+    "site.bl.2": "<a href=\"../../../economics/markets/will-anyone-want-it/\">最小可行产品：做出来之前，怎么知道有没有人要</a>：<a href=\"../../../economics/markets/will-anyone-want-it/#ch7\">该文第 7 章</a>",
+    "site.bl.3": "<a href=\"../../../investment/basics/why-markets-go-mad/\">价格可以离谱多久</a>：<a href=\"../../../investment/basics/why-markets-go-mad/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.4": "<a href=\"../../basics/expected-value/\">期望 · 彩票、骰子、保险放在同一台秤上</a>：<a href=\"../../basics/expected-value/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.5": "<a href=\"../../inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：<a href=\"../../inference/how-we-know-what-causes-what/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.6": "<a href=\"../../../psychology/behaviour/how-habits-form/\">习惯养成：习惯是怎么形成的，要多少天，为什么难改</a>：→ <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../psychology/behaviour/how-habits-form/#ch2\">该文第 2 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../psychology/behaviour/how-habits-form/#ch4\">该文第 4 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.7": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch10\">该文第 10 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.8": "<a href=\"../../../psychology/motivation/what-keeps-us-going/\">内在动机和外在动机：干劲是从哪来的</a>：<a href=\"../../../psychology/motivation/what-keeps-us-going/#ch8\">该文第 8 章</a>"
   },
   en: {
     docTitle: "Multi-Armed Bandits · Explore or Exploit",
@@ -162,7 +164,7 @@ const STR = {
     s2t: "How can a rarely pulled machine get a chance?",
     nav2: "2 UCB",
     s2k: "Step 2 · Optimism under uncertainty",
-    s2e: "This step answers: instead of coin flips, can we decide systematically whom to explore? <strong>UCB</strong> (upper confidence bound) adds an “optimism bonus” to every machine’s estimate: score = estimate + c·√(2·ln t / n), where t is the total number of pulls so far and n the number of pulls of this machine. A rarely pulled machine gets a large bonus and is tried; a often-pulled one gets a small bonus because its estimate is more trustworthy. c is the exploration weight (c = 1 is textbook UCB1). Drag “pulls so far t” or press “Auto play”: the short white bar is estimate + bonus, the white frame marks the machine chosen next; the bars are estimates and the red lines are the true probabilities. Then drag c: a larger c explores more, a small c is closer to greedy. (One simulation with a fixed random seed.)",
+    s2e: "This step answers: instead of coin flips, can we decide systematically whom to explore? <strong>UCB</strong> (upper confidence bound) adds an “optimism bonus” to every machine’s estimate: score = estimate + c·√(2·ln t / n), where t is the total number of pulls so far and n the number of pulls of this machine. A rarely pulled machine gets a large bonus and is tried; a often-pulled one gets a small bonus because its estimate is more trustworthy. c is the exploration weight (c = 1 is textbook UCB1). Drag “pulls so far t” or press “Auto play”: the short white bar is estimate + bonus, the white frame marks the machine chosen next; the bars are estimates and the red lines are the true probabilities. Then drag c: a larger c explores more, a small c is closer to greedy. (One simulation with a fixed random seed.) For whether to test many ideas or one idea well when visitors are few, see <a href=\"../../../economics/markets/will-anyone-want-it/#ch7\">Minimum Viable Products and A/B Tests, chapter 7</a>.",
     cv2: "Estimates, optimistic upper bounds and the next choice",
     s2tL: "Pulls so far t",
     s2cL: "Exploration weight c",
@@ -227,12 +229,14 @@ const STR = {
     "site.crumb.cat": "Probability & Statistics",
     "site.crumb.sub": "Stochastic Processes & Information",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../investment/basics/why-markets-go-mad/\">How Long Can a Price Stay Wrong?</a>: <a href=\"../../../investment/basics/why-markets-go-mad/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.2": "<a href=\"../../basics/expected-value/\">Expected Value · Lotteries, Dice and Insurance on One Scale</a>: <a href=\"../../basics/expected-value/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.3": "<a href=\"../../inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>: <a href=\"../../inference/how-we-know-what-causes-what/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../../../psychology/behaviour/how-habits-form/\">Habit Formation: How Habits Form, and How Long It Takes</a>: → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../psychology/behaviour/how-habits-form/#ch2\">its chapter 2</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../psychology/behaviour/how-habits-form/#ch4\">its chapter 4</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.5": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch10\">its chapter 10</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.6": "<a href=\"../../../psychology/motivation/what-keeps-us-going/\">Intrinsic vs Extrinsic Motivation: Where Motivation Comes From</a>: <a href=\"../../../psychology/motivation/what-keeps-us-going/#ch8\">its chapter 8</a>"
+    "site.bl.1": "<a href=\"../../../economics/markets/how-prices-are-chosen/\">How Do Companies Set Prices? Dynamic Pricing, Versions, Bundles and $9.99</a>: <a href=\"../../../economics/markets/how-prices-are-chosen/#ch11\">its chapter 11</a>",
+    "site.bl.2": "<a href=\"../../../economics/markets/will-anyone-want-it/\">Minimum Viable Products and A/B Tests: How to Tell If Anyone Wants Your Idea</a>: <a href=\"../../../economics/markets/will-anyone-want-it/#ch7\">its chapter 7</a>",
+    "site.bl.3": "<a href=\"../../../investment/basics/why-markets-go-mad/\">How Long Can a Price Stay Wrong?</a>: <a href=\"../../../investment/basics/why-markets-go-mad/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.4": "<a href=\"../../basics/expected-value/\">Expected Value · Lotteries, Dice and Insurance on One Scale</a>: <a href=\"../../basics/expected-value/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.5": "<a href=\"../../inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>: <a href=\"../../inference/how-we-know-what-causes-what/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.6": "<a href=\"../../../psychology/behaviour/how-habits-form/\">Habit Formation: How Habits Form, and How Long It Takes</a>: → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../psychology/behaviour/how-habits-form/#ch2\">its chapter 2</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../psychology/behaviour/how-habits-form/#ch4\">its chapter 4</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.7": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch10\">its chapter 10</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.8": "<a href=\"../../../psychology/motivation/what-keeps-us-going/\">Intrinsic vs Extrinsic Motivation: Where Motivation Comes From</a>: <a href=\"../../../psychology/motivation/what-keeps-us-going/#ch8\">its chapter 8</a>"
   }
 };
 let currentLang = 'en';

@@ -13,6 +13,16 @@
    "anchor": "step3"
   },
   {
+   "from": "s4e",
+   "to": "how-tap-water-reaches-you",
+   "anchor": "ch1"
+  },
+  {
+   "from": "s5e",
+   "to": "where-wastewater-goes",
+   "anchor": "ch8"
+  },
+  {
    "from": "s7p",
    "to": "climate-feedback",
    "anchor": "step0"
@@ -34,6 +44,33 @@
     {
      "from": "ch7",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-rocks-form",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "how-tap-water-reaches-you",
+   "links": [
+    {
+     "from": "ch1",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "where-wastewater-goes",
+   "links": [
+    {
+     "from": "ch8",
+     "to": null
     }
    ]
   }

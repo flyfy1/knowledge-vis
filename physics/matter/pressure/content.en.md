@@ -68,7 +68,7 @@ nav2: 2 Deeper, harder
 
 Step 2 · Deeper, harder {#s2k .step-kicker i18n=text}
 
-This step asks: why does a hole lower on a tank wall spray harder? In a liquid at **depth h** (vertical distance below the surface) the pressure is p = ρgh, where ρ is the liquid’s density (see the [[density#step0|density page]]) and g = 9.8 N/kg. Drag the water level, pick a liquid, and watch each hole’s pressure arrow and jet. {#s2e .explain}
+This step asks: why does a hole lower on a tank wall spray harder? In a liquid at **depth h** (vertical distance below the surface) the pressure is p = ρgh, where ρ is the liquid’s density (see the [[density#step0|density page]]) and g = 9.8 N/kg. Drag the water level, pick a liquid, and watch each hole’s pressure arrow and jet. This is also why water towers are built high; see [[how-tap-water-reaches-you#ch6|How Water Treatment and Water Towers Work, chapter 6]]. {#s2e .explain}
 
 ::: html step2-1
 s2stage: Tank: four small holes; arrow length = pressure at the hole; jet paths are drawn for ideal outflow
@@ -91,7 +91,7 @@ nav3: 3 Weight of air
 
 Step 3 · Weight of air {#s3k .step-kicker i18n=text}
 
-This step asks: air has weight, so does it press? **Atmospheric pressure** is the weight of the whole air column above, per unit area; at sea level it is about 101.3 kPa. A **barometer** holds a liquid column up with it: column height h = p ÷ (ρg). Drag the altitude and watch the column fall. That is a lot of pressure: if the air below a wing presses harder than the air above by about 5% of it, on average, that holds up an airliner (see [[why-planes-fly#ch2|How Do Planes Fly?, chapter 2]]). {#s3e .explain}
+This step asks: air has weight, so does it press? **Atmospheric pressure** is the weight of the whole air column above, per unit area; at sea level it is about 101.3 kPa. A **barometer** holds a liquid column up with it: column height h = p ÷ (ρg). Drag the altitude and watch the column fall. That is a lot of pressure: if the air below a wing presses harder than the air above by about 5% of it, on average, that holds up an airliner (see [[why-planes-fly#ch2|How Do Planes Fly?, chapter 2]]). For why pressure can be lower where air moves faster, see [[how-fluids-flow#ch3|Bernoulli's Principle, and Laminar vs Turbulent Flow, chapter 3]]. {#s3e .explain}
 
 ::: html step3-1
 s3stage: Barometer: air pressure holds up the liquid column; the dashed line marks the sea-level height

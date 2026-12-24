@@ -90,7 +90,7 @@ s2step: "Step 2 · "
 s2k: The significance level α
 :::
 
-<b>This step answers: what does α control?</b> Fix α in advance and reject H₀ when p ≤ α. Then a fair coin is wrongly convicted (a type I error) with probability at most α: the orange bars form the “rejection region” and their probabilities add up to the actual type I error rate. Because head counts are whole numbers, the actual value is often a little below α. α is the budget of wrongful convictions you accept; shrinking it narrows the rejection region. Drag α and the number of flips. {#s2e .explain}
+<b>This step answers: what does α control?</b> Fix α in advance and reject H₀ when p ≤ α. Then a fair coin is wrongly convicted (a type I error) with probability at most α: the orange bars form the “rejection region” and their probabilities add up to the actual type I error rate. Because head counts are whole numbers, the actual value is often a little below α. α is the budget of wrongful convictions you accept; shrinking it narrows the rejection region. Drag α and the number of flips. But if you keep looking as the data come in and stop at the first significant result, false alarms multiply; see [[will-anyone-want-it#ch6|Minimum Viable Products and A/B Tests, chapter 6]]. {#s2e .explain}
 
 ::: html step2-2
 s2cv: The distribution for a fair coin with the rejection region as orange bars
@@ -108,7 +108,7 @@ s3step: "Step 3 · "
 s3k: Type II error and power
 :::
 
-<b>This step answers: when something really is wrong, how likely is the test to notice?</b> Blue bars show the fair coin; the bars on the right belong to a real coin with bias q. The part of them inside the rejection region (green) is the probability of correctly rejecting H₀, the power = 1 − β; the part outside (red) is a miss, the type II error β. The further q is from 0.5 and the more flips, the higher the power; tightening α lowers it. Drag q, the number of flips and α. {#s3e .explain}
+<b>This step answers: when something really is wrong, how likely is the test to notice?</b> Blue bars show the fair coin; the bars on the right belong to a real coin with bias q. The part of them inside the rejection region (green) is the probability of correctly rejecting H₀, the power = 1 − β; the part outside (red) is a miss, the type II error β. The further q is from 0.5 and the more flips, the higher the power; tightening α lowers it. Drag q, the number of flips and α. Courts also have to choose a line between convicting the innocent and freeing the guilty; see [[how-courts-decide#ch3|How Courts Decide, chapter 3]]. {#s3e .explain}
 
 ::: html step3-2
 s3cv: The distribution for a fair coin (blue) and a biased one (green/red) with green inside the rejection region

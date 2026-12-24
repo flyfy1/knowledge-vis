@@ -50,6 +50,11 @@
   {
    "from": "x10p8",
    "to": "how-genes-become-traits",
+   "anchor": "ch5"
+  },
+  {
+   "from": "x10p8",
+   "to": "how-genes-become-traits",
    "anchor": "ch4"
   }
  ],
@@ -117,6 +122,15 @@
     {
      "from": "step5",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-attachment-works",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step1"
     }
    ]
   },

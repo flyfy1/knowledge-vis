@@ -1,0 +1,140 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-money-changed-shape",
+ "refs": [
+  {
+   "from": "ch1.p5",
+   "to": "where-money-comes-from",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "where-money-comes-from",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "what-makes-prices-rise",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "when-buyers-cant-see-quality",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "where-money-comes-from",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "what-sets-an-exchange-rate",
+   "anchor": null
+  },
+  {
+   "from": "ch9.limit",
+   "to": "what-sets-an-exchange-rate",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "what-caused-the-great-depression",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch10.p3",
+   "to": "where-money-comes-from",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch10.p3",
+   "to": "what-makes-a-stablecoin-stable",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch10.s4",
+   "to": "how-a-blockchain-agrees",
+   "anchor": null
+  },
+  {
+   "from": "ch10.o1",
+   "to": "why-banks-run",
+   "anchor": null
+  },
+  {
+   "from": "ch10.o2",
+   "to": "what-makes-a-stablecoin-stable",
+   "anchor": "ch3"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "what-makes-prices-rise",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "when-buyers-cant-see-quality",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "what-makes-a-stablecoin-stable",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "what-sets-an-exchange-rate",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "where-money-comes-from",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "how-a-blockchain-agrees",
+  "why-banks-run"
+ ],
+ "bindings": [
+  "ch1.gross",
+  "ch1.pair",
+  "ch1.all",
+  "ch1.saved",
+  "ch4.half0",
+  "ch4.f0",
+  "ch4.f1",
+  "ch5.none",
+  "ch5.few",
+  "ch6.res",
+  "ch7.jump",
+  "ch7.safe",
+  "ch7.shut",
+  "ch7.v",
+  "ch9.close",
+  "ch9.out"
+ ]
+}

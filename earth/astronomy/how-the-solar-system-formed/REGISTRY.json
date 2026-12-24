@@ -1,0 +1,94 @@
+{
+  "slug": "how-the-solar-system-formed",
+  "path": "earth/astronomy/how-the-solar-system-formed/",
+  "category": "earth",
+  "subtopic": "astronomy",
+  "stage": "senior",
+  "title": { "zh": "太阳系是怎么形成的：从一团气体到八颗行星", "en": "How Did the Solar System Form? From Gas Cloud to Planets" },
+  "desc": { "zh": "约 46 亿年前，一团冷气体塌缩、转快、摊成盘，盘里的尘埃一步步长成行星。六个能动手的模型，讲清雪线、行星搬家、月亮的来历，以及年龄怎么量。", "en": "About 4.6 billion years ago a cold gas cloud collapsed, spun up and flattened into a disc, and its dust grew into planets. Six models you can run yourself." },
+  "tags": [
+    { "zh": "太阳系", "en": "Solar System" },
+    { "zh": "行星形成", "en": "Planet Formation" },
+    { "zh": "天文", "en": "Astronomy" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "nebular-hypothesis-disc",
+      "anchor": "#ch2",
+      "title": { "zh": "星云假说：旋转的云塌成盘", "en": "The nebular hypothesis: a turning cloud becomes a disc" },
+      "desc": { "zh": "云核收缩时角动量守恒，越缩越快；转动只挡住往轴心的下落，挡不住上下压扁，所以塌成盘，盘里长出行星。", "en": "A shrinking cloud core keeps its angular momentum and spins up. Spin stops infall towards the axis but not along it, so the cloud becomes a disc, where planets form." },
+      "aliases": {
+        "zh": ["星云假说", "星云说", "太阳系是怎么形成的", "太阳系的起源", "原行星盘", "为什么行星在同一个平面上"],
+        "en": ["nebular hypothesis", "solar nebula theory", "how did the solar system form", "protoplanetary disk", "why are the planets in the same plane", "formation of the solar system"]
+      },
+      "relatedPages": ["kepler-orbits", "gravity-orbits"]
+    },
+    {
+      "id": "snow-line-condensation",
+      "anchor": "#ch3",
+      "title": { "zh": "雪线：哪里能结冰", "en": "The snow line: where ice can form" },
+      "desc": { "zh": "盘越往外越冷。约 170 K 处水结成冰，固体材料多出一倍，所以里面长岩石行星，外面长得出巨行星的核心。", "en": "The disc cools outwards. Where it reaches about 170 K water freezes and solids double, so rocky planets form inside and the cores of giants outside." },
+      "aliases": {
+        "zh": ["雪线（行星形成）", "冰线", "为什么内行星是岩石行星", "为什么外行星是气态巨行星"],
+        "en": ["frost line", "snow line solar system", "why are the inner planets rocky", "why are the outer planets gas giants"]
+      },
+      "relatedPages": ["why-the-planet-warms", "blackbody-radiation", "particles-states"]
+    },
+    {
+      "id": "planetesimal-accretion",
+      "anchor": "#ch4",
+      "title": { "zh": "从尘埃到行星：星子与吸积", "en": "From dust to planets: planetesimals and accretion" },
+      "desc": { "zh": "尘埃能粘到毫米，一米左右的石块却会很快掉进太阳。颗粒扎堆塌成星子，跨过这道坎，再合并成胚胎和行星。", "en": "Dust sticks up to about a millimetre, but metre-sized rocks soon fall into the Sun. Crowded pebbles collapse into planetesimals, which merge into embryos and planets." },
+      "aliases": {
+        "zh": ["星子", "行星是怎么形成的", "米级障碍", "流体不稳定性（星子）", "行星胚胎", "卵石吸积", "核心吸积"],
+        "en": ["planetesimal", "how were planets formed", "how do planets form", "metre-size barrier", "streaming instability", "pebble accretion", "core accretion"]
+      },
+      "relatedPages": ["kepler-orbits", "momentum-collision", "chaos-threebody"]
+    },
+    {
+      "id": "planetary-migration",
+      "anchor": "#ch6",
+      "title": { "zh": "行星迁移：巨行星搬过家", "en": "Planetary migration: the giants moved" },
+      "desc": { "zh": "冥王星又扁又和海王星合拍的轨道，说明海王星至少往外走了 5 au。更大的失稳故事是模型，晚期重轰炸已受质疑。", "en": "Pluto's stretched orbit in step with Neptune shows that Neptune moved out by at least 5 au. The larger instability story is modelled, and the Late Heavy Bombardment is now doubted." },
+      "aliases": {
+        "zh": ["行星迁移", "尼斯模型", "大转向假说", "晚期重轰炸", "冥王星为什么不会撞上海王星", "柯伊伯带"],
+        "en": ["planet migration", "Nice model", "Grand Tack", "Late Heavy Bombardment", "why doesn't Pluto hit Neptune", "Kuiper belt"]
+      },
+      "relatedPages": ["resonance", "kepler-orbits"]
+    },
+    {
+      "id": "giant-impact-moon",
+      "anchor": "#ch7",
+      "title": { "zh": "大碰撞：月球的来历", "en": "The giant impact: how the Moon formed" },
+      "desc": { "zh": "另一颗行星撞上早期地球，溅出的物质聚成月球。它解释了月球缺铁和转动量大；同位素为什么那么像地球，还在争论。", "en": "A planet struck the early Earth and the debris became the Moon. This explains the Moon's lack of iron and the system's rotation; why its isotopes match the Earth's is still debated." },
+      "aliases": {
+        "zh": ["大碰撞假说", "月球是怎么来的", "月亮是怎么形成的", "忒伊亚", "月球的起源"],
+        "en": ["giant impact hypothesis", "how was the moon formed", "Theia", "origin of the Moon", "how did the moon form"]
+      },
+      "relatedPages": ["moon-phases", "seismic-waves", "seasons-orbit"]
+    },
+    {
+      "id": "meteorite-age-solar-system",
+      "anchor": "#ch8",
+      "title": { "zh": "陨石定年：太阳系的年龄", "en": "Dating meteorites: the age of the Solar System" },
+      "desc": { "zh": "两种铀以不同的半衰期变成两种铅，同龄的石头排成直线，斜率给出年龄。陨石里最早的固体有 45.673 亿年。", "en": "Two kinds of uranium decay to two kinds of lead at different rates, so rocks of one age fall on a line whose slope gives it. The first solids in meteorites are 4.5673 billion years old." },
+      "aliases": {
+        "zh": ["太阳系的年龄", "地球的年龄是怎么知道的", "等时线", "铅铅定年", "陨石的年龄"],
+        "en": ["how old is the solar system", "how do we know the age of the earth", "isochron dating", "lead-lead dating", "age of meteorites"]
+      },
+      "relatedPages": ["how-a-reactor-stays-critical", "plate-tectonics"]
+    },
+    {
+      "id": "planet-formation-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "行星形成的前沿（2026）", "en": "Open questions about planet formation (2026)" },
+      "desc": { "zh": "盘里的环和年轻行星、龙宫与贝努的样品、六千多颗系外行星已有观测；第九颗行星、地球水的来源仍未定论。", "en": "Rings and young planets in discs, samples of Ryugu and Bennu and over 6,000 exoplanets are observed; a ninth planet and the source of Earth's water remain open." },
+      "aliases": {
+        "zh": ["第九行星", "地球的水从哪来", "贝努样品", "太阳系特别吗", "系外行星有多少颗"],
+        "en": ["Planet Nine", "where did Earth's water come from", "Bennu samples", "is our solar system unusual", "how many exoplanets are there"]
+      },
+      "relatedPages": ["kepler-orbits"]
+    }
+  ]
+}

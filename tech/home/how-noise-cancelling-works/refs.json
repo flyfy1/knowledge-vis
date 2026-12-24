@@ -105,7 +105,7 @@
    "from": "sound-waves",
    "links": [
     {
-     "from": "step4",
+     "from": "step2",
      "to": "ch3"
     }
    ]

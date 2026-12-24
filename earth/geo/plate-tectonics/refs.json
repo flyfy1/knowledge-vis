@@ -3,6 +3,11 @@
  "page": "plate-tectonics",
  "refs": [
   {
+   "from": "s1e",
+   "to": "how-rocks-form",
+   "anchor": "ch6"
+  },
+  {
    "from": "s3c",
    "to": "seismic-waves",
    "anchor": "step1"
@@ -29,6 +34,28 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-the-solar-system-formed",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-rocks-form",
+   "links": [
+    {
+     "from": null,
+     "to": "step0"
+    },
+    {
+     "from": "ch5",
+     "to": "step1"
+    }
+   ]
+  },
   {
    "from": "seismic-waves",
    "links": [

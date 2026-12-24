@@ -1,0 +1,42 @@
+{
+  "slug": "how-fluids-flow",
+  "kind": "essay",
+  "created": "2026-12-23",
+  "category": "physics",
+  "subtopic": "mechanics",
+  "stage": "senior",
+  "status": "live",
+  "path": "physics/mechanics/how-fluids-flow/",
+  "tags": [
+    { "zh": "流体", "en": "Fluids" },
+    { "zh": "伯努利原理", "en": "Bernoulli's principle" },
+    { "zh": "湍流", "en": "Turbulence" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "start.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "version": "20261223b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；物性数值、历史实验和近期进展在 2026-12-23 和 24 日打开来源核对。模型数字由页面代码算出并有测试钉住，圆柱绕流的解算程序用公开的 DFG 标准题检验。",
+    "en": "Written by Claude Code (claude-opus-5-6). Material properties, historical experiments and recent events were checked against opened sources on 23 and 24 December 2026. Model numbers come from the page's own code and are pinned by tests, and the cylinder flow solver is checked against the published DFG benchmark."
+  },
+  "dynamicKeys": {
+    "u": ["ms", "mms", "ums", "m", "cm", "mm", "um", "s", "msec", "min", "kpa", "pa", "pam", "lps", "pct", "x"],
+    "fl": ["air", "water", "oil", "honey"],
+    "ch1.say": ["none", "some", "all"],
+    "ch3.say": ["main", "ideal", "suck", "boil", "same"],
+    "ch6.state": ["lam", "mid", "turb"],
+    "ch6.say": ["lam", "mid", "turb", "rey"],
+    "ch7.btn": ["pause", "run"],
+    "ch7.say": ["start", "shed", "fade", "steady", "still"],
+    "ch8.say": ["stokes", "mid", "newton", "flat"],
+    "ch9.say": ["lam", "mid", "turb"]
+  }
+}

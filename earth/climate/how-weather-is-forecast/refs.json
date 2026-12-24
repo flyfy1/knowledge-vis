@@ -63,6 +63,11 @@
    "anchor": "step3"
   },
   {
+   "from": "ch3.limit",
+   "to": "how-fluids-flow",
+   "anchor": "ch10"
+  },
+  {
    "from": "ch4.p1",
    "to": "kalman",
    "anchor": "step2"
@@ -215,10 +220,23 @@
    ]
   },
   {
+   "from": "how-fluids-flow",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch3"
+    },
+    {
+     "from": "ch10",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "doppler-effect",
    "links": [
     {
-     "from": "step2",
+     "from": "step7",
      "to": "ch4"
     }
    ]

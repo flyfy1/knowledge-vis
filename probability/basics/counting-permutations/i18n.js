@@ -99,7 +99,7 @@ const STR = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.2": "<a href=\"../../../health/body/how-the-immune-system-decides/\">免疫系统怎么分清敌我</a>：<a href=\"../../../health/body/how-the-immune-system-decides/#ch3\">该文第 3 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.3": "<a href=\"../genetics-probability/\">遗传与概率 · 从配子到表型</a>：→ <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.3": "<a href=\"../genetics-probability/\">孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率）</a>：<a href=\"../genetics-probability/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../genetics-probability/#step4\">该课第 4 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.4": "<a href=\"../why-probability-fools-us/\">三门问题和生日悖论：概率为什么总骗人</a>：<a href=\"../why-probability-fools-us/#ch6\">该文第 6 章</a> → <a href=\"#step5\">本页第 5 步</a>"
   },
   en: {
@@ -200,7 +200,7 @@ const STR = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.2": "<a href=\"../../../health/body/how-the-immune-system-decides/\">How the Immune System Works: Telling Friend from Foe</a>: <a href=\"../../../health/body/how-the-immune-system-decides/#ch3\">its chapter 3</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.3": "<a href=\"../genetics-probability/\">Genetics & Probability · From Gametes to Phenotypes</a>: → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.3": "<a href=\"../genetics-probability/\">Punnett Squares and Probability: Why 3:1 and 9:3:3:1?</a>: <a href=\"../genetics-probability/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../genetics-probability/#step4\">its step 4</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.4": "<a href=\"../why-probability-fools-us/\">Monty Hall Problem and Birthday Paradox: Why Probability Fools Us</a>: <a href=\"../why-probability-fools-us/#ch6\">its chapter 6</a> → <a href=\"#step5\">this page step 5</a>"
   }
 };

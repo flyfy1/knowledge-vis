@@ -51,6 +51,15 @@
    ]
   },
   {
+   "from": "decision-trees",
+   "links": [
+    {
+     "from": "step5",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "noise-into-pictures",
    "links": [
     {
@@ -114,6 +123,15 @@
    ]
   },
   {
+   "from": "will-anyone-want-it",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "why-markets-go-mad",
    "links": [
     {
@@ -159,6 +177,15 @@
     {
      "from": "step5",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "genetics-probability",
+   "links": [
+    {
+     "from": "step3",
+     "to": null
     }
    ]
   },
@@ -304,6 +331,15 @@
     {
      "from": "step6",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-courts-decide",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step6"
     }
    ]
   },

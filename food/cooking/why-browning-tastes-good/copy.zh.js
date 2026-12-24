@@ -338,7 +338,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../../flavor/why-spicy-is-not-a-taste/\">辣为什么不是一种味道</a>：<a href=\"../../flavor/why-spicy-is-not-a-taste/#ch11\">该文第 11 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/activation-energy/\">活化能 · 反应要翻过的那座山</a>",
+  "site.rel.2": "<a href=\"../../../chemistry/reactions/activation-energy/\">活化能是什么？定义、能量图与阿伦尼乌斯公式计算</a>",
   "site.rel.3": "<a href=\"../../flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>",
   "site.rel.4": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>",
   "site.rel.5": "<a href=\"../../../variants/claude-code/thermodynamics/\">热力学 · 一口气追踪能量</a>",

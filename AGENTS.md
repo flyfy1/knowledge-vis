@@ -81,6 +81,7 @@ node scripts/build-pages.cjs --all --check        # 已迁移页面的生成物�
 node tests/site-template.cjs                      # 夹具构建、失败模式、转换器 round trip
 node tests/framed.cjs                             # "layout": "framed" 页面的内容格式
 node tests/markdown-sources.cjs                   # 登记的课和文章都要有 content.zh.md / content.en.md（例外按名字列出）
+node tests/head-tags.cjs                          # 课和文章发布后的 zh / en 标题与描述：齐全、语言正确、不重复
 # 站点登记表（page.json → pages.config.js KNOWLEDGE_PAGES、site-registry.json、CONCEPT-MAP 页面概念表、specs/atlas-edge-todo.md）
 node scripts/build-registry.cjs --check
 node tests/build-registry.cjs

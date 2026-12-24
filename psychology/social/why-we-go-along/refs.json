@@ -33,6 +33,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch2.limit",
+   "to": "why-some-things-go-viral",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch6.p3",
    "to": "why-strangers-cooperate",
    "anchor": "ch6"
@@ -97,6 +102,24 @@
     {
      "from": "ch6",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-courts-decide",
+   "links": [
+    {
+     "from": "ch7",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-some-things-go-viral",
+   "links": [
+    {
+     "from": "ch5",
+     "to": null
     }
    ]
   }

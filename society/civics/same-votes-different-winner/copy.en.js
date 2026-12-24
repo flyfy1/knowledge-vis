@@ -3,7 +3,7 @@ window.ESSAY_COPY = window.ESSAY_COPY || {};
 window.ESSAY_COPY.en = {
   "doc.title": "Same Ballots, Different Winner · Voting Rules and Fairness",
   "doc.desc": "Hold the voters' preferences fixed and change the counting method, and you can change the winner. Eleven small models you can play with: the spoiler, the median voter, majority cycles, strategic voting, Arrow's theorem, the Alabama paradox in seat allocation, drawing districts, and Condorcet's jury theorem.",
-  "nav.back": "← Knowledge index",
+  "nav.back": "← Knowledge Graph",
   "lang.group": "Language",
   "hero.kicker": "Society and public choice · an interactive long read",
   "hero.title": "Same Ballots, Different Winner",
@@ -278,7 +278,7 @@ window.ESSAY_COPY.en = {
   "ch9.n": "Number of people",
   "ch9.after1": "When each person is 60% right, a majority of 11 is right about 75% of the time, and a majority of 101 about 98%. But if each person is only 45% right, a majority of 101 is right only about 16% of the time, and of 301 about 4%. It is the same theorem, magnifying judgments slightly worse than a coin flip into near-certain error.",
   "ch9.after2": "Copying is more troubling. When each person is 60% right, once more than one-sixth of the group copies the leader (1 − 1/(2 × 0.6) ≈ 17%), adding more people only pushes the majority's chance of being right toward 60%, the leader's own level. The wisdom of crowds comes from independent errors canceling out. When everyone copies the same answer, the errors no longer cancel.",
-  "ch9.limit": "In the model, everyone has the same p, and everyone who copies copies the same one person. Real correlations are more complicated. This is also why many settings that need a collective judgment have people write down their views on their own before discussing them.",
+  "ch9.limit": "In the model, everyone has the same p, and everyone who copies copies the same one person. Real correlations are more complicated. This is also why many settings that need a collective judgment have people write down their views on their own before discussing them. How many votes a jury needs to convict also changes which mistake it makes; see <a href=\"../../law/how-courts-decide/#ch7\">How Courts Decide, chapter 7</a>.",
   "ch9.axisx": "Number of people →",
   "ch9.axisy": "↑ Probability the majority is right",
   "ch9.t.now": "Majority of {n} right: {v}%",

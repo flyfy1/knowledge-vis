@@ -18,6 +18,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-the-solar-system-formed",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch2.p4",
    "to": "why-fusion-is-hard",
    "anchor": "ch1"
@@ -80,11 +85,29 @@
  ],
  "backlinks": [
   {
+   "from": "how-the-solar-system-formed",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "what-is-a-black-hole",
    "links": [
     {
      "from": "ch10",
      "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-rocks-form",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch9"
     }
    ]
   },

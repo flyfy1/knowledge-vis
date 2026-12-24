@@ -60,6 +60,7 @@ certainty: 证据确定度
 expectedLabel: 期望分数
 harmLabel: 风险权重
 uncertaintyLabel: 不确定度
+s1hint: 拖动上面的收益、伤害和确定度，看分数怎样变。分数高，不代表有人同意承担这份伤害。
 :::
 
 ::: prose step2

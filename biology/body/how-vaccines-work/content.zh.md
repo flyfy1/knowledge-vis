@@ -389,7 +389,7 @@ ch7.say.gaps: 每 {B} 个月加强一次，可保护在第 {T} 个月就退到�
 
 合起来是一句话：疫苗不杀病毒，它*教*免疫系统，让你在真正的赛跑里起跑得更早；身边学过的人够多，病毒就*传不下去*，没学过的人也一起被护住。 {#ch8.sum .sum tag=div}
 
-本页只解释机制。你自己或家人该怎样接种，请看当地的免疫规划，或者问医生。站内相关的页面：<a href="../body-in-balance/#ch9">身体是怎么稳住的</a>（群体免疫的点阵模拟）、<a href="../public-health/#step0">公共卫生</a>（R₀ 与传播曲线）、<a href="../../../probability/everyday/numbers-lie/#c6">数字没有说谎，结论却错了</a>（基础比率与相对风险）、<a href="../../../probability/inference/bayes-diagnostics/">贝叶斯诊断</a>（检测阳性意味着什么）。 {#ch8.links style="margin-top:2em"}
+本页只解释机制。你自己或家人该怎样接种，请看当地的免疫规划，或者问医生。站内相关的页面：<a href="../body-in-balance/#ch9">身体是怎么稳住的</a>（群体免疫的点阵模拟）、<a href="../public-health/#step0">公共卫生</a>（R₀ 与传播曲线）、<a href="../../../probability/everyday/numbers-lie/#c6">数字没有说谎，结论却错了</a>（基础比率与相对风险）、<a href="../../../probability/inference/bayes-diagnostics/">贝叶斯诊断</a>（检测阳性意味着什么）。儿童疫苗还能减少多少与耐药有关的死亡，见[[how-bacteria-beat-antibiotics#ch8|《细菌耐药性是怎么产生的》第 8 章]]。 {#ch8.links style="margin-top:2em"}
 :::
 
 ::: prose footer

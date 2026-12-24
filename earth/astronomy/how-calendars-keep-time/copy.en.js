@@ -233,7 +233,7 @@ window.ESSAY_COPY.en = {
   "dg.cres.b2": "perhaps a crescent",
   "ch5.p4": "Whether it can be seen depends on the weather, the place, how far the Moon has moved from the Sun, and the observer. So people may not know until the evening of the 29th whether a month will have 29 days or 30, and places can differ. In 2026 Saudi Arabia, the United Arab Emirates and others began Ramadan on 18 February. Egypt, Turkey, Pakistan and others began on 19 February. Nobody had made an error. Communities use different methods: some rely on local sighting, some accept witnesses from elsewhere, and some calculate.",
   "ch5.p5": "When dates are needed in advance, people use a calculated calendar. An old method is the <strong>tabular calendar</strong>: odd months have 30 days, even months 29, and in 11 years out of every 30 the last month gets an extra day. Its average month fits the Moon very well, but a particular month can be a day or two away from the date that is announced. Saudi Arabia’s Umm al-Qura calendar is calculated for Mecca, and the authorities can still adjust Ramadan and other religious months after reports of a sighting.",
-  "ch5.limit": "The model in Chapter 6 uses the tabular calendar, only to show how the year moves through the seasons. It cannot tell you when Ramadan begins where you live. For that, follow your local religious authority.",
+  "ch5.limit": "The model in Chapter 6 uses the tabular calendar, only to show how the year moves through the seasons. It cannot tell you when Ramadan begins where you live. For that, follow your local religious authority. For when and where the major world religions began, see <a href=\"../../../society/religion/how-religions-spread/#ch2\">Major World Religions, chapter 2</a>.",
   "ch6.title": "How does the Hebrew calendar keep Passover in spring?",
   "toc.ch6": "How does the Hebrew calendar work?",
   "ch6.law": "The Hebrew calendar takes its months from the Moon and adds 7 leap months in a fixed cycle of 19 years, which keeps Passover in the northern spring.",
@@ -463,6 +463,7 @@ window.ESSAY_COPY.en = {
   "site.bl.3": "<a href=\"../moon-phases/\">Moon Phases: The 8 Phases in Order, Names and Causes</a>: <a href=\"../moon-phases/#step2\">its step 2</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.4": "<a href=\"../seasons-orbit/\">Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons</a>: <a href=\"../seasons-orbit/#step1\">its step 1</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.5": "<a href=\"../what-causes-tides/\">What Causes Tides, and Why Are There Two High Tides a Day?</a>: <a href=\"../what-causes-tides/#ch4\">its chapter 4</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.6": "<a href=\"../../../society/religion/how-religions-spread/\">Major World Religions: How They Spread, and How Many Follow Each</a>: <a href=\"../../../society/religion/how-religions-spread/#ch11\">its chapter 11</a> → <a href=\"#ch4\">this page chapter 4</a>, <a href=\"#ch5\">this page chapter 5</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../kepler-orbits/\">Kepler Orbits: Kepler’s Three Laws with Worked Examples</a>"
 };

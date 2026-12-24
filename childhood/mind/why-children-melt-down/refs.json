@@ -23,6 +23,11 @@
    "anchor": null
   },
   {
+   "from": "hero.note",
+   "to": "how-attachment-works",
+   "anchor": null
+  },
+  {
    "from": "ch2.p3",
    "to": "mean-median-mode",
    "anchor": null
@@ -132,6 +137,23 @@
     {
      "from": "ch6",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-attachment-works",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch2",
+     "to": "ch5"
+    },
+    {
+     "from": "ch2",
+     "to": "ch6"
     }
    ]
   },

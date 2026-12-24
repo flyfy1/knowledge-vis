@@ -1,0 +1,83 @@
+{
+  "slug": "will-anyone-want-it",
+  "kind": "essay",
+  "created": "2026-12-23",
+  "category": "economics",
+  "subtopic": "markets",
+  "stage": "senior",
+  "status": "live",
+  "path": "economics/markets/will-anyone-want-it/",
+  "tags": [
+    { "zh": "创业", "en": "Start-ups" },
+    { "zh": "统计", "en": "Statistics" },
+    { "zh": "实验", "en": "Experiments" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261223b",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；事实查过来源，其中好几篇论文只读了摘要（见 BRIEF.md），模型有测试钉住。没有人类专家审阅。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both editions; facts were checked against sources, several of them abstracts only (see BRIEF.md), and the models are pinned by tests. No human expert has reviewed it."
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "dynamicKeys": {
+    "u": [
+      "pct",
+      "usd",
+      "x",
+      "people",
+      "ideas",
+      "looks"
+    ],
+    "ch1.s": [
+      "none",
+      "some",
+      "wide"
+    ],
+    "ch1.say": [
+      "fine",
+      "mild",
+      "bad",
+      "none"
+    ],
+    "ch3.say": [
+      "zero",
+      "common",
+      "rare"
+    ],
+    "ch5.bar": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "ch5.say": [
+      "half",
+      "more",
+      "none"
+    ],
+    "ch6.say": [
+      "same",
+      "one",
+      "up"
+    ],
+    "ch7.say": [
+      "few",
+      "many",
+      "near"
+    ]
+  }
+}

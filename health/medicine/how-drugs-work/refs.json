@@ -68,6 +68,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch7.p5",
+   "to": "how-bacteria-beat-antibiotics",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch8.p2",
    "to": "numbers-lie",
    "anchor": "c1"
@@ -79,6 +84,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-bacteria-beat-antibiotics",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch7"
+    }
+   ]
+  },
   {
    "from": "how-the-immune-system-decides",
    "links": [

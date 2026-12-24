@@ -139,6 +139,15 @@
      "to": "ch4"
     }
    ]
+  },
+  {
+   "from": "how-religions-spread",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch3"
+    }
+   ]
   }
  ],
  "related": [

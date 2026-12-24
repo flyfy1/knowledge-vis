@@ -126,7 +126,8 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "networks", name: { zh: "网络与通信", en: "Networks & Communication" } },
     { id: "home", name: { zh: "家里的机器", en: "Machines at Home" } },
     { id: "medical", name: { zh: "医学影像与设备", en: "Medical Imaging & Devices" } },
-    { id: "vehicles", name: { zh: "汽车", en: "Vehicles" } }
+    { id: "vehicles", name: { zh: "汽车", en: "Vehicles" } },
+    { id: "water", name: { zh: "水", en: "Water" } }
   ],
   "economics": [
     { id: "money", name: { zh: "货币与银行", en: "Money & Banking" } },
@@ -147,7 +148,10 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "inequality", name: { zh: "贫富与机会", en: "Inequality and Opportunity" } },
     { id: "cooperation", name: { zh: "合作与规则", en: "Cooperation and Rules" } },
     { id: "work", name: { zh: "工作", en: "Work" } },
-    { id: "population", name: { zh: "人口与家庭", en: "Population & Family" } }
+    { id: "population", name: { zh: "人口与家庭", en: "Population & Family" } },
+    { id: "religion", name: { zh: "宗教", en: "Religion" } },
+    { id: "law", name: { zh: "法律", en: "Law" } },
+    { id: "cities", name: { zh: "城市", en: "Cities" } }
   ],
   "earth": [
     { id: "astronomy", name: { zh: "天文", en: "Astronomy" } },
@@ -168,7 +172,8 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "behaviour", name: { zh: "行为", en: "Behaviour" } },
     { id: "emotion", name: { zh: "情绪与幸福", en: "Emotion & Well-being" } },
     { id: "social", name: { zh: "社会心理", en: "Social Psychology" } },
-    { id: "motivation", name: { zh: "动力", en: "Motivation" } }
+    { id: "motivation", name: { zh: "动力", en: "Motivation" } },
+    { id: "individual", name: { zh: "个体差异", en: "Individual Differences" } }
   ],
   "health": [
     { id: "body", name: { zh: "身体", en: "The Body" } },
@@ -177,10 +182,12 @@ window.KNOWLEDGE_SUBTOPICS = {
   ],
   "history": [
     { id: "economy", name: { zh: "经济史", en: "Economic History" } },
-    { id: "states", name: { zh: "国家与王朝", en: "States and Dynasties" } }
+    { id: "states", name: { zh: "国家与王朝", en: "States and Dynasties" } },
+    { id: "technology", name: { zh: "技术史", en: "Technology" } }
   ],
   "philosophy": [
-    { id: "reasoning", name: { zh: "推理与论证", en: "Reasoning" } }
+    { id: "reasoning", name: { zh: "推理与论证", en: "Reasoning" } },
+    { id: "mind", name: { zh: "心智", en: "Mind" } }
   ],
   "childhood": [
     { id: "mind", name: { zh: "孩子的心智", en: "How Children Think and Feel" } },
@@ -191,7 +198,8 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "phonology", name: { zh: "语音与音系", en: "Phonetics & Phonology" } },
     { id: "statistics", name: { zh: "语言统计", en: "Language Statistics" } },
     { id: "writing", name: { zh: "文字", en: "Writing" } },
-    { id: "change", name: { zh: "语言变化", en: "Language Change" } }
+    { id: "change", name: { zh: "语言变化", en: "Language Change" } },
+    { id: "learning", name: { zh: "语言学习", en: "Learning a Language" } }
   ],
   "arts": [
     { id: "music", name: { zh: "音乐", en: "Music" } },
@@ -390,6 +398,26 @@ window.KNOWLEDGE_ESSAYS = [
   "what-switching-tasks-costs",
   "how-genes-become-traits",
   "how-negotiation-works",
+  "how-gps-finds-you",
+  "how-a-home-language-gets-lost",
+  "what-consciousness-is",
+  "how-prices-are-chosen",
+  "why-some-things-go-viral",
+  "will-anyone-want-it",
+  "how-attachment-works",
+  "what-tests-measure",
+  "how-money-changed-shape",
+  "how-tap-water-reaches-you",
+  "how-courts-decide",
+  "how-religions-spread",
+  "how-bacteria-beat-antibiotics",
+  "how-the-solar-system-formed",
+  "how-rocks-form",
+  "how-fluids-flow",
+  "why-cities-grow",
+  "where-wastewater-goes",
+  "why-learning-a-language-is-hard",
+  "why-inventions-spread-slowly",
   "scarcity-moves"
 ];
 
@@ -1178,9 +1206,9 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "genetics-probability",
-    title: { zh: "遗传与概率 · 从配子到表型", en: "Genetics & Probability · From Gametes to Phenotypes" },
-    desc: { zh: "从等位基因分离到 Punnett 方格、独立分配和条件概率，亲手把 3:1 与 9:3:3:1 拆成一条可追踪的因果链。", en: "Trace segregation, Punnett squares, independent assortment and conditional probability until 3:1 and 9:3:3:1 become causal, recomputable outcomes." },
-    tags: [{ zh: "孟德尔遗传", en: "Mendelian Genetics" }, { zh: "Punnett 方格", en: "Punnett Squares" }, { zh: "条件概率", en: "Conditional Probability" }],
+    title: { zh: "孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率）", en: "Punnett Squares and Probability: Why 3:1 and 9:3:3:1?" },
+    desc: { zh: "用庞纳特方格（棋盘法）算遗传概率：基因分离定律为什么给出 3:1，自由组合定律为什么给出 9:3:3:1。附配子写法、测交、重组率、由表型倒推基因型和例题。", en: "Use a Punnett square to see why Aa × Aa gives a 3:1 ratio and two genes give 9:3:3:1. List gametes, run a test cross and work back from phenotype to genotype." },
+    tags: [{ zh: "孟德尔遗传", en: "Mendelian Genetics" }, { zh: "庞纳特方格", en: "Punnett Squares" }, { zh: "条件概率", en: "Conditional Probability" }],
     category: "probability", subtopic: "basics", stage: "senior", status: "live", path: "probability/basics/genetics-probability/", created: "2026-10-29"
   },
   {
@@ -1286,7 +1314,7 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "linear-transform",
-    title: { zh: "二维线性变换 · 矩阵如何挪动平面", en: "2D Linear Transformations · How Matrices Move the Plane" },
+    title: { zh: "线性变换（线性映射）：矩阵、行列式与算例", en: "Linear Map (Linear Transformation): Matrix and Examples" },
     desc: { zh: "线性变换保持向量的加法和数乘，在平面上等于乘一个 2 × 2 矩阵。拖动矩阵看网格变形，并用算例学会求像、行列式、逆矩阵和复合。", en: "A linear map, or linear transformation, keeps vector sums and multiples intact. Drag a 2 × 2 matrix, watch the grid move, and work out images and inverses." },
     tags: [{ zh: "矩阵", en: "Matrices" }, { zh: "行列式", en: "Determinants" }, { zh: "基向量", en: "Basis Vectors" }],
     category: "math", subtopic: "linear-algebra", stage: "university", status: "live", path: "math/linear-algebra/linear-transform/", created: "2026-10-29"
@@ -2322,6 +2350,13 @@ window.KNOWLEDGE_PAGES = [
     category: "arts", subtopic: "visual", stage: "senior", status: "live", path: "arts/visual/how-perspective-works/", created: "2026-12-23"
   },
   {
+    slug: "how-bacteria-beat-antibiotics",
+    title: { zh: "细菌耐药性是怎么产生的", en: "How Antibiotic Resistance Works" },
+    desc: { zh: "细菌耐药性是怎么产生的？超级细菌是什么？抗生素要不要吃完一个疗程？从细菌和病毒的区别讲到基因传抄、医院与农场、新药和噬菌体，配五个可以动手的模型。", en: "How do bacteria become resistant to antibiotics, and what is a superbug? Selection, shared genes, finishing the course, hospitals, farms and new drugs." },
+    tags: [{ zh: "生物", en: "Biology" }, { zh: "细菌", en: "Bacteria" }, { zh: "抗生素", en: "Antibiotics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "biology", subtopic: "cells", stage: "senior", status: "live", path: "biology/cells/how-bacteria-beat-antibiotics/", created: "2026-12-24"
+  },
+  {
     slug: "how-genes-become-traits",
     title: { zh: "基因是怎么决定性状的", en: "How Genes Become Traits" },
     desc: { zh: "基因是怎么决定性状的？亲手把一段真实的 DNA 译成蛋白质，再看基因开关、多基因遗传、身高的遗传率、全基因组关联分析和基因检测的风险分到底说明什么。", en: "How do genes determine traits? Translate real DNA by hand, then see gene expression, polygenic traits, how much of height is genetic, and what risk scores mean." },
@@ -2376,6 +2411,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "四岁时能不能忍住不吃那块棉花糖，预测得了一生吗？这篇从斯坦福的棉花糖实验讲起，看后来更大的研究重做出了什么、为什么有时候不等才合理、大人说话算不算数有多要紧、等待的本事怎样随年龄长、练习能不能迁移，以及在家里什么真的帮得上忙。五个可以动手的模型。", en: "What did the marshmallow test really show? Larger replications, trust, age, culture, training, and what helps a young child wait. With five interactive models." },
     tags: [{ zh: "儿童发展", en: "Child Development" }, { zh: "自控力", en: "Self-Control" }, { zh: "养育", en: "Parenting" }, { zh: "长文", en: "Long-form Essay" }],
     category: "childhood", subtopic: "mind", stage: "senior", status: "live", path: "childhood/mind/can-children-wait/", created: "2026-12-23"
+  },
+  {
+    slug: "how-attachment-works",
+    title: { zh: "依恋是怎么回事，它到底决定多少", en: "Attachment in Children: How It Works, and How Much It Decides" },
+    desc: { zh: "孩子黏人正常吗？安全型依恋怎么来，又能决定多少？这篇讲陌生情境测的是什么、各国比例、父母敏感度的分量（相关约 0.25）、依恋会不会跟一辈子，以及托班、老人带、爸爸带、哭着睡会不会伤到依恋，把早期剥夺和普通家庭分开讲。六个可以动手的模型。", en: "What is secure attachment, where does it come from, and does it last? Attachment theory, day care and sleep training, with real effect sizes and six models." },
+    tags: [{ zh: "儿童发展", en: "Child Development" }, { zh: "依恋", en: "Attachment" }, { zh: "养育", en: "Parenting" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "childhood", subtopic: "mind", stage: "senior", status: "live", path: "childhood/mind/how-attachment-works/", created: "2026-12-23"
   },
   {
     slug: "why-children-melt-down",
@@ -2644,6 +2686,13 @@ window.KNOWLEDGE_PAGES = [
     category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/how-stars-live-and-die/", created: "2026-12-23"
   },
   {
+    slug: "how-the-solar-system-formed",
+    title: { zh: "太阳系是怎么形成的：从一团气体到八颗行星", en: "How Did the Solar System Form? From Gas Cloud to Planets" },
+    desc: { zh: "约 46 亿年前，一团冷气体塌缩、转快、摊成盘，盘里的尘埃一步步长成行星。六个能动手的模型，讲清雪线、行星搬家、月亮的来历，以及年龄怎么量。", en: "About 4.6 billion years ago a cold gas cloud collapsed, spun up and flattened into a disc, and its dust grew into planets. Six models you can run yourself." },
+    tags: [{ zh: "太阳系", en: "Solar System" }, { zh: "行星形成", en: "Planet Formation" }, { zh: "天文", en: "Astronomy" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/how-the-solar-system-formed/", created: "2026-12-24"
+  },
+  {
     slug: "what-causes-tides",
     title: { zh: "潮汐是怎么形成的，为什么一天涨两次", en: "What Causes Tides, and Why Are There Two High Tides a Day?" },
     desc: { zh: "月亮只在一边，海水为什么一天涨两次？从两头的引力差讲到大潮小潮、旋转的潮波、芬迪湾、钱塘江和潮汐表，配六个能动手的模型。", en: "Tides come from the difference in the Moon’s pull across the Earth. See why there are two high tides a day, spring vs neap tides, and how tide tables work." },
@@ -2663,6 +2712,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "三天后的雨能报准，三十天后的为什么永远报不准？这篇从风为什么绕着低压转讲起：冷暖空气相遇怎样长出温带气旋，怎样把大气切成格子一步步往前算，怎样把上千万个观测揉进模型得到“现在”，为什么初始误差两天翻一倍、预报推不过两周，五十个成员的集合预报怎样给出“降水概率 70%”，以及台风这台热机的能量从哪来。七个可以动手的模型，最后是机器学习预报模型和传统模型的成绩对比。", en: "Rain three days out can be forecast well, so why will rain thirty days out never be? This essay starts with why wind circles a low: how cyclones grow where warm and cold air meet, how the atmosphere is cut into grid cells and stepped forward, how tens of millions of observations are blended into the model to find out what 'now' is, why initial errors double in about two days so that forecasts cannot reach past two weeks, how a fifty-member ensemble produces '70% chance of rain', and where a typhoon's heat engine gets its energy. Seven hands-on models, ending with how machine-learning forecast models score against traditional ones." },
     tags: [{ zh: "天气", en: "Weather" }, { zh: "数值预报", en: "Numerical Prediction" }, { zh: "混沌与可预报性", en: "Chaos & Predictability" }, { zh: "概率预报", en: "Probabilistic Forecasting" }, { zh: "长文", en: "Long-form Essay" }],
     category: "earth", subtopic: "climate", stage: "university", status: "live", path: "earth/climate/how-weather-is-forecast/", created: "2026-12-02"
+  },
+  {
+    slug: "how-rocks-form",
+    title: { zh: "三大类岩石是怎么形成的，又怎么知道它几岁", en: "The Rock Cycle: Three Types of Rock and How We Know Their Age" },
+    desc: { zh: "岩浆岩、沉积岩、变质岩各是怎么来的，花岗岩和玄武岩有什么区别，岩石循环为什么不是一个圈，又怎么用铀和铅算出石头的年龄。配六个能动手的模型。", en: "How igneous, sedimentary and metamorphic rocks form, why the rock cycle is not a circle, and how uranium and lead tell us how old a rock is." },
+    tags: [{ zh: "岩石", en: "Rocks" }, { zh: "地质年代", en: "Geological time" }, { zh: "同位素测年", en: "Radiometric dating" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "geo", stage: "senior", status: "live", path: "earth/geo/how-rocks-form/", created: "2026-12-24"
   },
   {
     slug: "what-magnitude-means",
@@ -2714,6 +2770,13 @@ window.KNOWLEDGE_PAGES = [
     category: "economics", subtopic: "markets", stage: "senior", status: "live", path: "economics/markets/how-online-ads-pay-a-page/", created: "2026-12-23"
   },
   {
+    slug: "how-prices-are-chosen",
+    title: { zh: "商家是怎么定价的：分档、捆绑、浮动价和 9.9 元", en: "How Do Companies Set Prices? Dynamic Pricing, Versions, Bundles and $9.99" },
+    desc: { zh: "同一件东西，为什么是这个价，为什么你和别人付的不一样？分三档、打包卖、机票浮动价、9.9 元、自动续费和个人定价，各有多少证据，附五个可以动手的模型。", en: "How do companies set prices? What tests show about three-tier plans, bundles, plane tickets, $9.99, free trials and personal prices, with five models to try." },
+    tags: [{ zh: "定价", en: "Pricing" }, { zh: "消费", en: "Shopping" }, { zh: "市场", en: "Markets" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "economics", subtopic: "markets", stage: "senior", status: "live", path: "economics/markets/how-prices-are-chosen/", created: "2026-12-23"
+  },
+  {
     slug: "when-buyers-cant-see-quality",
     title: { zh: "看不清质量的时候：柠檬市场与保险", en: "When Buyers Can't See Quality: Lemons and Insurance" },
     desc: { zh: "二手车市场为什么烂车多？保险为什么要免赔额、要体检？医保为什么要大家都参加？银行为什么宁可不借也不涨利率？这篇从期望和风险厌恶讲起：风险池化、柠檬市场、保险的死亡螺旋、免赔额菜单、信号、道德风险、信贷配给和信用分，八个可以动手的模型，最后是大数据定价、基因信息和医保参保规则的前沿。", en: "Why are used-car lots full of lemons? Why does insurance come with deductibles and medical exams? Why should everyone join public health insurance, and why will a bank refuse a loan rather than raise the rate? Starting from expected value and risk aversion: risk pooling, the market for lemons, the insurance death spiral, deductible menus, signalling, moral hazard, credit rationing and credit scores, with eight hands-on models, ending at the frontier of data-driven pricing, genetic information and enrolment rules." },
@@ -2733,6 +2796,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "盖一套房的成本在哪儿都差不多，为什么有的城市房价是收入的四倍，有的是二十倍？从“房价是地价加造价”讲起：单中心城市里离市中心越近地越贵，供给弹性决定同样的需求冲击变成房子还是变成价格，使用成本把房价和房租连起来，利率与首付给买家能出的价封顶，人口与城镇化决定每年要盖多少，房子作为抵押品让价格和信贷互相推，六个可以动手的模型，最后是放松管制、租金管制的新证据和 2020 年以来各国房价的走势。", en: "Building a home costs about the same everywhere, so why do homes cost four times income in some cities and twenty times in others? Starting from \"house price = land + construction\": in a monocentric city, land is dearer the closer it is to the centre; supply elasticity decides whether the same demand shock becomes more homes or higher prices; the user cost of housing ties prices to rents; interest rates and down payments cap what buyers can bid; population and urbanisation decide how much must be built each year; and housing as collateral lets prices and credit push each other. Six hands-on models, ending with the new evidence on zoning, rent control and house-price paths since 2020." },
     tags: [{ zh: "住房经济学", en: "Housing Economics" }, { zh: "城市经济学", en: "Urban Economics" }, { zh: "房贷与信贷", en: "Mortgages & Credit" }, { zh: "长文", en: "Long-form Essay" }],
     category: "economics", subtopic: "markets", stage: "university", status: "live", path: "economics/markets/why-housing-costs-so-much/", created: "2026-12-02"
+  },
+  {
+    slug: "will-anyone-want-it",
+    title: { zh: "最小可行产品：做出来之前，怎么知道有没有人要", en: "Minimum Viable Products and A/B Tests: How to Tell If Anyone Wants Your Idea" },
+    desc: { zh: "大家都说“好啊我会买”，为什么做出来没人买？说和做差多少，几个人的意见能说明什么，假门和预售测到了什么，要多少人、看几次才算数，创业训练的随机实验又说了什么。", en: "Everyone says they'd buy it, so why does nobody pay? What interviews, landing pages, pre-orders and A/B tests can tell you, and how many people you need." },
+    tags: [{ zh: "创业", en: "Start-ups" }, { zh: "统计", en: "Statistics" }, { zh: "实验", en: "Experiments" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "economics", subtopic: "markets", stage: "senior", status: "live", path: "economics/markets/will-anyone-want-it/", created: "2026-12-23"
   },
   {
     slug: "how-a-crisis-spreads",
@@ -2903,6 +2973,13 @@ window.KNOWLEDGE_PAGES = [
     category: "health", subtopic: "medicine", stage: "senior", status: "live", path: "health/medicine/how-drugs-work/", created: "2026-12-10"
   },
   {
+    slug: "how-money-changed-shape",
+    title: { zh: "货币的起源：从贝壳、金本位到今天的钱", en: "The History of Money: From Barter Myth to Gold Standard to Bank Money" },
+    desc: { zh: "货币真是从以物易物来的吗？贝壳、铸币、交子、白银、金本位、银行存款，每换一次形态都是被什么逼的？用五个可以动手的模型，对照史料和检测数据讲清楚。", en: "Did barter really come first? How shells, coins, paper notes, silver, gold and bank records each became money, and what broke them, in five hands-on models." },
+    tags: [{ zh: "货币史", en: "history of money" }, { zh: "铸币", en: "coins" }, { zh: "交子", en: "paper money" }, { zh: "白银", en: "silver" }, { zh: "金本位", en: "gold standard" }, { zh: "数字货币", en: "digital currency" }],
+    category: "history", subtopic: "economy", stage: "senior", status: "live", path: "history/economy/how-money-changed-shape/", created: "2026-12-24"
+  },
+  {
     slug: "what-caused-the-great-depression",
     title: { zh: "1929 年大萧条的原因：银行、黄金和物价", en: "What Caused the Great Depression? Bank Runs, Gold and Falling Prices" },
     desc: { zh: "1929 年股市崩盘只是开头。银行成批倒闭、钱变少、物价下跌，金本位又把麻烦传到全世界，才把一次衰退变成十年的失业。六个可以动手的模型，逐个检验几种主要解释和它们的反对意见，并看中国的银本位和各国离开黄金的先后。", en: "The 1929 crash alone did not cause the Great Depression. How bank failures, falling prices and the gold standard deepened it, and who disagrees." },
@@ -2943,6 +3020,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一个运转了两百年的国家，是被外面打垮的，还是自己先空了？从 64 个政权的寿命讲起，逐个检验人口与财政、土地逃税、精英过剩、复杂性、团结消退、气候瘟疫和外敌这几种解释，再认真看一遍对“王朝周期”本身的反驳。六个可以动手的模型，九张示意图。", en: "Was a two-hundred-year-old state broken from outside, or already hollow? The dynastic cycle tested against 64 regimes, money, elites, climate and war." },
     tags: [{ zh: "中国历史", en: "Chinese History" }, { zh: "国家兴衰", en: "Rise and Fall of States" }, { zh: "王朝周期", en: "Dynastic Cycle" }, { zh: "长文", en: "Long-form Essay" }],
     category: "history", subtopic: "states", stage: "senior", status: "live", path: "history/states/why-dynasties-cycle/", created: "2026-12-23"
+  },
+  {
+    slug: "why-inventions-spread-slowly",
+    title: { zh: "创新扩散曲线：好发明为什么要几十年才普及", en: "The Technology Adoption Curve: Why Good Inventions Spread Slowly" },
+    desc: { zh: "好发明为什么普及得这么慢？从杂交玉米、工厂电动机、集装箱到活字印刷和手机支付，一条一条讲清原因，再看 S 形扩散曲线能说明什么、不能预测什么，附六个可以动手的模型。", en: "Why do good inventions spread so slowly? Hybrid corn, factory motors, containers and mobile money, and what the technology adoption S-curve cannot predict." },
+    tags: [{ zh: "技术史", en: "History of Technology" }, { zh: "创新", en: "Innovation" }, { zh: "扩散", en: "Diffusion" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "history", subtopic: "technology", stage: "senior", status: "live", path: "history/technology/why-inventions-spread-slowly/", created: "2026-12-24"
   },
   {
     slug: "how-to-read-financial-statements",
@@ -3029,11 +3113,25 @@ window.KNOWLEDGE_PAGES = [
     category: "investment", subtopic: "rates", stage: "university", status: "live", path: "investment/rates/what-the-yield-curve-says/", created: "2026-11-25"
   },
   {
+    slug: "how-a-home-language-gets-lost",
+    title: { zh: "母语会忘吗：孩子为什么慢慢不说家里的语言了", en: "Can You Forget Your Native Language? How Families Lose or Keep a Home Language" },
+    desc: { zh: "家里明明一直在说，孩子上学几年后却只肯用外面的语言回答。母语会不会忘光，要听多少才够，三代人之间丢掉多少，汉语方言怎么样，什么做法有证据。", en: "Can you forget your native language? Why children stop answering in it, how much exposure they need, what three generations lose, and what helps." },
+    tags: [{ zh: "双语", en: "Bilingualism" }, { zh: "语言变化", en: "Language Change" }, { zh: "方言", en: "Chinese Dialects" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "language", subtopic: "change", stage: "senior", status: "live", path: "language/change/how-a-home-language-gets-lost/", created: "2026-12-23"
+  },
+  {
     slug: "how-languages-change",
     title: { zh: "语言为什么会变", en: "Why Languages Change" },
     desc: { zh: "没有人决定要改，为什么一千年前的话今天听不懂了？从不再押韵的唐诗和英诗讲起：音变为什么成规律、怎样倒推祖先语言、一个新说法怎样沿 S 形曲线普及、选择和漂变怎么分、实词怎样磨成虚词、声调从哪来、方言和语言的界线，以及用词汇算分家时间为什么不准。六个可以动手的模型。", en: "Why do languages change when nobody decides to change them? Lost rhymes, Grimm's law, how new words spread, where tones come from, and language vs dialect." },
     tags: [{ zh: "语言变化", en: "Language Change" }, { zh: "历史语言学", en: "Historical Linguistics" }, { zh: "方言", en: "Dialects" }, { zh: "长文", en: "Long-form Essay" }],
     category: "language", subtopic: "change", stage: "senior", status: "live", path: "language/change/how-languages-change/", created: "2026-12-23"
+  },
+  {
+    slug: "why-learning-a-language-is-hard",
+    title: { zh: "学会一门外语要多久，成年人为什么学得慢", en: "How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?" },
+    desc: { zh: "美国外交官学法语约 30 周，学汉语约 88 周，而且是全天学。时间花在哪里：听不出的音、背不完的词、说不出口的句子。有没有年龄的门槛，哪些学法有对照研究。", en: "How long does it take to learn a language? About 30 weeks full time for French, 88 for Chinese. Where the hours go, what age changes, and what helps." },
+    tags: [{ zh: "外语学习", en: "Language Learning" }, { zh: "记忆", en: "Memory" }, { zh: "语音", en: "Speech Sounds" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "language", subtopic: "learning", stage: "senior", status: "live", path: "language/learning/why-learning-a-language-is-hard/", created: "2026-12-24"
   },
   {
     slug: "why-a-few-words-do-most-of-the-work",
@@ -3071,6 +3169,13 @@ window.KNOWLEDGE_PAGES = [
     category: "math", subtopic: "linear-algebra", stage: "university", status: "live", path: "math/linear-algebra/how-much-is-in-a-table/", created: "2026-12-02"
   },
   {
+    slug: "what-consciousness-is",
+    title: { zh: "意识是什么：几种理论，以及人工智能会不会有意识", en: "What Is Consciousness? The Hard Problem, the Main Theories, and AI" },
+    desc: { zh: "意识是什么，目前没有公认的答案。从难问题讲到全局工作空间和整合信息，看盲视、里贝特实验和对没有反应的病人的研究查明了什么，再看动物和人工智能该用什么标准判断。", en: "What is consciousness? Nobody has an agreed answer. Try the experiments, compare the main views fairly, and see how people judge patients, animals and AI." },
+    tags: [{ zh: "心灵哲学", en: "Philosophy of Mind" }, { zh: "神经科学", en: "Neuroscience" }, { zh: "人工智能", en: "Artificial Intelligence" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "mind", stage: "senior", status: "live", path: "philosophy/mind/what-consciousness-is/", created: "2026-12-23"
+  },
+  {
     slug: "how-arguments-work",
     title: { zh: "逻辑谬误有哪些：一个论证怎样才算成立", en: "Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself" },
     desc: { zh: "结论是真的，论证也可能是错的。用真值表和三个圆圈亲手检查一个论证，分清有效与可靠、演绎与归纳，看懂稻草人、滑坡、诉诸权威等常见逻辑谬误，以及它们什么时候其实不算错。", en: "What makes an argument valid or sound? Test one with a truth table and circles, then see common logical fallacies and when they are not mistakes." },
@@ -3090,6 +3195,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "旅行者 1 号离我们一光日，中间什么都没有，信号还是到了。这篇从电场和磁场讲起：麦克斯韦的四条定律怎么让波自己跑起来，光速从哪两个常数里算出来，波怎么被甩出来、带着什么、遇到物质和大气会怎样，再到调制、链路预算、光纤、衍射极限和相控阵，最后是 2026 年的前沿。十四个可以动手的模型，每个都是真方程的缩小版。", en: "Voyager 1 is one light-day away with nothing in between, and its signal still arrives. This essay starts from electric and magnetic fields: how Maxwell's four laws make a wave that carries itself, how the speed of light falls out of two bench-top constants, how waves are radiated, what they carry, and what matter and the atmosphere do to them; then modulation, link budgets, optical fibre, the diffraction limit and phased arrays, and the frontier as of 2026. Fourteen hands-on models, each the real equation at small scale." },
     tags: [{ zh: "电磁波", en: "Electromagnetic Waves" }, { zh: "麦克斯韦方程组", en: "Maxwell's Equations" }, { zh: "电磁波谱", en: "Electromagnetic Spectrum" }, { zh: "无线通信", en: "Wireless Communication" }, { zh: "长文", en: "Long-form Essay" }],
     category: "physics", subtopic: "electromagnetism", stage: "university", status: "live", path: "physics/electromagnetism/what-travels-through-empty-space/", created: "2026-11-18"
+  },
+  {
+    slug: "how-fluids-flow",
+    title: { zh: "伯努利原理、层流和湍流：水和空气是怎么流的", en: "Bernoulli's Principle, and Laminar vs Turbulent Flow" },
+    desc: { zh: "从蜂蜜、水龙头和烟讲到黏度、连续性、伯努利原理的适用条件、雷诺数、层流和湍流、阻力与边界层。带六个可以拖动的模型，并讲清三个常见的伯努利误用。", en: "Bernoulli's principle and when it fails, laminar vs turbulent flow, the Reynolds number, viscosity, drag and the boundary layer, with six models to try." },
+    tags: [{ zh: "流体", en: "Fluids" }, { zh: "伯努利原理", en: "Bernoulli's principle" }, { zh: "湍流", en: "Turbulence" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "physics", subtopic: "mechanics", stage: "senior", status: "live", path: "physics/mechanics/how-fluids-flow/", created: "2026-12-23"
   },
   {
     slug: "how-a-reactor-stays-critical",
@@ -3183,6 +3295,13 @@ window.KNOWLEDGE_PAGES = [
     category: "psychology", subtopic: "emotion", stage: "senior", status: "live", path: "psychology/emotion/what-stress-does/", created: "2026-12-22"
   },
   {
+    slug: "what-tests-measure",
+    title: { zh: "智商测试和 MBTI 准吗：它们量的到底是什么", en: "What Do IQ, Big Five and MBTI Tests Actually Measure?" },
+    desc: { zh: "智商 100 是什么意思？同一个人重测会差多少？MBTI 准吗，和大五人格有什么区别？从分数怎么来讲起，看测验能预测什么、预测得多弱，以及怎么读一份测评报告。", en: "What an IQ of 100 means, how far a score moves on a retest, how accurate the MBTI is next to the Big Five, what tests predict, and how to read a report." },
+    tags: [{ zh: "心理测量", en: "Psychometrics" }, { zh: "智力", en: "Intelligence" }, { zh: "人格", en: "Personality" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "psychology", subtopic: "individual", stage: "senior", status: "live", path: "psychology/individual/what-tests-measure/", created: "2026-12-24"
+  },
+  {
     slug: "what-keeps-us-going",
     title: { zh: "内在动机和外在动机：干劲是从哪来的", en: "Intrinsic vs Extrinsic Motivation: Where Motivation Comes From" },
     desc: { zh: "内在动机和外在动机有什么区别？为什么开头最难、中段最没劲，奖励会不会毁掉兴趣，目标和意志力到底管不管用：看证据有多大，再动手试模型。", en: "Intrinsic vs extrinsic motivation explained: why starting is hard, why effort sags midway, whether rewards kill interest, and what goals and willpower do." },
@@ -3204,6 +3323,13 @@ window.KNOWLEDGE_PAGES = [
     category: "psychology", subtopic: "social", stage: "senior", status: "live", path: "psychology/social/why-we-go-along/", created: "2026-12-10"
   },
   {
+    slug: "why-cities-grow",
+    title: { zh: "城市为什么越来越大，为什么会莫名堵车", en: "Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason?" },
+    desc: { zh: "大城市又贵又堵，人和公司为什么还往里挤？从共享、匹配、学习讲到城市规模的规律、修路为什么不解堵、拥堵费的实测效果，再亲手造一场没有原因的堵车。", en: "Why do cities keep growing when they are expensive and crowded? Zipf's law, induced demand, congestion pricing and phantom traffic jams, explained." },
+    tags: [{ zh: "城市", en: "Cities" }, { zh: "堵车", en: "Traffic Jams" }, { zh: "城市经济学", en: "Urban Economics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "society", subtopic: "cities", stage: "senior", status: "live", path: "society/cities/why-cities-grow/", created: "2026-12-24"
+  },
+  {
     slug: "why-strangers-cooperate",
     title: { zh: "陌生人为什么能合作", en: "Why Strangers Cooperate" },
     desc: { zh: "占便宜明明更划算，为什么多数人多数时候不这么做？从囚徒困境、以牙还牙讲到名声、公共品实验、惩罚和公地悲剧，配六个可以动手的模型，也说清哪些实验没能重复出来。", en: "Why do strangers cooperate when cheating pays? Tit for tat, reputation, public goods games, punishment and the tragedy of the commons, with six models to try." },
@@ -3218,6 +3344,13 @@ window.KNOWLEDGE_PAGES = [
     category: "society", subtopic: "inequality", stage: "senior", status: "live", path: "society/inequality/why-the-rich-get-richer/", created: "2026-12-23"
   },
   {
+    slug: "how-courts-decide",
+    title: { zh: "法院怎么判案：疑罪从无，以及两大法系的区别", en: "Beyond a Reasonable Doubt: How Courts Decide, and Common Law vs Civil Law" },
+    desc: { zh: "证据永远不完整，法院凭什么敢下判决？举证责任、证明标准、排除合理怀疑和高度盖然性是什么意思，陪审员怎么投票，两大法系差在哪里，错判有多少。配五个可以动手的模型。", en: "Evidence is never complete, so how can a court dare to decide? Burden and standards of proof, juries, common law and civil law, pleas and wrongful convictions." },
+    tags: [{ zh: "法律", en: "Law" }, { zh: "证据", en: "Evidence" }, { zh: "概率", en: "Probability" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "society", subtopic: "law", stage: "senior", status: "live", path: "society/law/how-courts-decide/", created: "2026-12-24"
+  },
+  {
     slug: "how-small-choices-become-big-patterns",
     title: { zh: "每个人只动一小步，为什么结果这么极端", en: "How Small Choices Become Big Patterns" },
     desc: { zh: "没有人想要隔离、踩踏或一夜爆红，它们为什么还是发生？这篇从“每个人只看身边几个人”讲起：谢林隔离模型、格兰诺维特的阈值与雪崩、六度分隔的小世界、富者愈富长出的枢纽、你的朋友为什么比你朋友多、东西在网络上怎么传，八个可以动手的模型，最后是在几千万人身上做的社交网络实验。", en: "Nobody wants segregation, a stampede or an overnight hit, so why do they happen anyway? Starting from people who only look at the few people around them: Schelling's segregation model, Granovetter's thresholds and avalanches, the small world of six degrees, hubs grown by the rich getting richer, why your friends have more friends than you, and how things spread on a network, with eight hands-on models, ending with social-network experiments run on tens of millions of people." },
@@ -3225,11 +3358,25 @@ window.KNOWLEDGE_PAGES = [
     category: "society", subtopic: "networks", stage: "senior", status: "live", path: "society/networks/how-small-choices-become-big-patterns/", created: "2026-12-02"
   },
   {
+    slug: "why-some-things-go-viral",
+    title: { zh: "为什么有的东西会火，大多数不会", en: "Why Do Some Things Go Viral? Reproduction Numbers, Luck and Big Accounts" },
+    desc: { zh: "火起来的东西有什么共同点，能不能提前看出来？从转发的再生数、大号和接力、音乐实验里的运气，讲到情绪、假消息、推荐系统和幸存者偏差，附六个可以动手的模型。", en: "Why do some things go viral and others don't? What studies of a billion posts show about sharing, luck, emotion, big accounts and algorithms, with six models." },
+    tags: [{ zh: "传播", en: "Diffusion" }, { zh: "社交媒体", en: "Social Media" }, { zh: "社会网络", en: "Social Networks" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "society", subtopic: "networks", stage: "senior", status: "live", path: "society/networks/why-some-things-go-viral/", created: "2026-12-23"
+  },
+  {
     slug: "why-fewer-babies",
     title: { zh: "人口为什么会变少、变老", en: "Why Populations Shrink and Age" },
     desc: { zh: "生育率今天降下来，为什么人口要几十年后才开始减，而且很难再升回去？从人口金字塔和总和生育率讲起：2.1 为什么是更替水平，推迟生育怎样让数字暂时偏低，人口惯性怎样让已经出生的人决定未来三十年，人口转变的几个阶段和生育率下降的原因，东亚为什么低到 1 以下，鼓励生育的政策效果有多大，老龄化怎样改变养老金的账，联合国和 IHME 的预测为什么不同。六个可以动手的模型，最后是 2026 年的前沿和读人口新闻的五个问题。", en: "If fertility falls today, why does a population take decades to start shrinking, and why is it so hard to turn back? Starting from the population pyramid and the total fertility rate: why 2.1 is the replacement level, how postponing births pushes the numbers down for a while, how population momentum lets the people already born set the next thirty years, the stages of the demographic transition and why fertility falls, why East Asia has fallen to around one child per woman or below, how much pro-natal policies achieve, how ageing changes the arithmetic of pensions, and why the UN and IHME projections differ. Six hands-on models, ending with the 2026 frontier and five questions for reading population news." },
     tags: [{ zh: "人口学", en: "Demography" }, { zh: "生育率", en: "Fertility" }, { zh: "老龄化", en: "Population Ageing" }, { zh: "人口预测", en: "Population Projections" }, { zh: "长文", en: "Long-form Essay" }],
     category: "society", subtopic: "population", stage: "senior", status: "live", path: "society/population/why-fewer-babies/", created: "2026-12-10"
+  },
+  {
+    slug: "how-religions-spread",
+    title: { zh: "世界主要宗教是怎么传开的，各有多少人", en: "Major World Religions: How They Spread, and How Many Follow Each" },
+    desc: { zh: "世界主要宗教有哪些，各有多少人？佛教怎么传入中国，基督教怎么在罗马变多，伊斯兰教怎么沿商路传开？六个可以动手的模型，加上普查、史书和调查数据。", en: "The largest religions in the world by number of followers, and how each one spread: trade routes, rulers, translation, migration and births, in six models." },
+    tags: [{ zh: "世界宗教", en: "world religions" }, { zh: "宗教人口", en: "religious demography" }, { zh: "佛教", en: "Buddhism" }, { zh: "基督教", en: "Christianity" }, { zh: "伊斯兰教", en: "Islam" }, { zh: "丝绸之路", en: "Silk Road" }],
+    category: "society", subtopic: "religion", stage: "senior", status: "live", path: "society/religion/how-religions-spread/", created: "2026-12-24"
   },
   {
     slug: "how-negotiation-works",
@@ -3295,6 +3442,13 @@ window.KNOWLEDGE_PAGES = [
     category: "tech", subtopic: "medical", stage: "senior", status: "live", path: "tech/medical/how-we-see-inside-the-body/", created: "2026-12-10"
   },
   {
+    slug: "how-gps-finds-you",
+    title: { zh: "北斗和 GPS 的定位原理，为什么在高楼间会漂移", en: "How Does GPS Work, and Why Does It Fail Between Tall Buildings?" },
+    desc: { zh: "手机只收不发，靠信号走了多久算出自己到几颗卫星的距离。这篇讲清为什么要四颗星、误差有多大、高楼间为什么漂移、相对论到底影响多少，以及室内和隧道靠什么定位。", en: "Your phone only listens. How GPS turns signal delays into a position, why it needs 4 satellites, how accurate it is, and why it drifts between tall buildings." },
+    tags: [{ zh: "卫星导航", en: "Satellite Navigation" }, { zh: "北斗", en: "BeiDou" }, { zh: "定位", en: "Positioning" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "tech", subtopic: "networks", stage: "senior", status: "live", path: "tech/networks/how-gps-finds-you/", created: "2026-12-23"
+  },
+  {
     slug: "how-much-a-wire-can-carry",
     title: { zh: "一根线到底能传多少信息", en: "How Much a Wire Can Carry" },
     desc: { zh: "香农算出了一根线、一段空气能传的比特上限，七十年后的编码已经离它不到一分贝。从熵、压缩、噪声信道到汉明码、里德–所罗门、LDPC、极化码、QAM 和多天线，每个算法都在页面里真跑。", en: "Shannon computed how many bits a wire or a stretch of air can carry; seventy years on, codes sit within a decibel of that limit. From entropy, compression and noisy channels to Hamming, Reed–Solomon, LDPC, polar codes, QAM and MIMO, every algorithm runs live in the page." },
@@ -3314,6 +3468,20 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "发动机先把汽油烧成热，电动机直接用磁场拧动轮子。这篇讲清两者怎么工作，油车为什么要变速箱，一百公里的能量去了哪，以及用煤电的电车还干不干净。", en: "How a gas (petrol) engine and an electric motor make torque, why only one needs a gearbox, where the energy goes over 100 km, and which is cleaner." },
     tags: [{ zh: "汽车", en: "Cars" }, { zh: "发动机", en: "Engines" }, { zh: "电动车", en: "Electric Vehicles" }, { zh: "长文", en: "Long-form Essay" }],
     category: "tech", subtopic: "vehicles", stage: "senior", status: "live", path: "tech/vehicles/how-an-engine-moves-a-car/", created: "2026-12-23"
+  },
+  {
+    slug: "how-tap-water-reaches-you",
+    title: { zh: "自来水是怎么来的，能直接喝吗", en: "How Water Treatment and Water Towers Work: From River to Tap" },
+    desc: { zh: "自来水是怎么来的？从河水到水龙头：混凝、沉淀、过滤、消毒，再靠水塔和水泵送上楼。水塔有什么用、为什么有氯味、能不能直接喝，配六个能动手的模型。", en: "How is drinking water treated, how do water towers work, and is tap water safe to drink? Follow it from river to tap, with six models you can try." },
+    tags: [{ zh: "自来水", en: "Tap Water" }, { zh: "水处理", en: "Water Treatment" }, { zh: "水塔", en: "Water Towers" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "tech", subtopic: "water", stage: "senior", status: "live", path: "tech/water/how-tap-water-reaches-you/", created: "2026-12-24"
+  },
+  {
+    slug: "where-wastewater-goes",
+    title: { zh: "污水处理的流程和化粪池原理：马桶冲下去的水去哪了", en: "How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush" },
+    desc: { zh: "马桶冲下去的水去哪了？跟着它走一遍：存水弯、下水道、格栅、活性污泥、除氮除磷、再生水，再看化粪池原理和湿巾能不能冲马桶，配五个能动手的模型。", en: "Where does toilet water go? Follow it through the sewer, the bacteria of a sewage treatment plant or a septic tank, and back to the river, with five models." },
+    tags: [{ zh: "污水处理", en: "Sewage Treatment" }, { zh: "化粪池", en: "Septic Tanks" }, { zh: "活性污泥", en: "Activated Sludge" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "tech", subtopic: "water", stage: "senior", status: "live", path: "tech/water/where-wastewater-goes/", created: "2026-12-24"
   }
 ];
 /* ===== END GENERATED: KNOWLEDGE_PAGES ===== */

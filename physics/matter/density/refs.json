@@ -8,6 +8,11 @@
    "anchor": "step0"
   },
   {
+   "from": "x3p1",
+   "to": "how-tap-water-reaches-you",
+   "anchor": "ch2"
+  },
+  {
    "from": "s5e",
    "to": "buoyancy-archimedes",
    "anchor": "step3"
@@ -30,6 +35,15 @@
     {
      "from": "ch4",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-rocks-form",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step2"
     }
    ]
   },
@@ -61,6 +75,10 @@
     {
      "from": "step5",
      "to": "step3"
+    },
+    {
+     "from": "step5",
+     "to": "step4"
     }
    ]
   },
@@ -74,6 +92,15 @@
     {
      "from": "step5",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "how-tap-water-reaches-you",
+   "links": [
+    {
+     "from": "ch2",
+     "to": null
     }
    ]
   }

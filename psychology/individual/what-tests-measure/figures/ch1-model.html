@@ -1,0 +1,18 @@
+<figure class="lab" id="lab1">
+  <h3 data-i18n="ch1.model.title"></h3>
+  <p class="how" data-i18n="ch1.model.how"></p>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch1.ctl.hard"></span><input type="range" id="c1H" min="-2" max="2" step="1" value="0"><output id="c1Ho" for="c1H"></output></label>
+    <label class="rng"><span data-i18n="ch1.ctl.raw"></span><input type="range" id="c1K" min="0" max="60" step="1" value="30"><output id="c1Ko" for="c1K"></output></label>
+    <div class="seg" role="radiogroup" data-i18n-aria="ch1.ctl.group"><span class="lbl" data-i18n="ch1.ctl.group"></span><label><input type="radio" name="c1g" value="now" checked><span data-i18n="ch1.g.now"></span></label><label><input type="radio" name="c1g" value="old"><span data-i18n="ch1.g.old"></span></label><label><input type="radio" name="c1g" value="strong"><span data-i18n="ch1.g.strong"></span></label></div>
+  </div>
+  <canvas class="cv two" id="c1Cv" role="img" data-i18n-aria="ch1.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch1.read.rank"></span><b id="c1R" class="c"></b></div>
+    <div><span data-i18n="ch1.read.score"></span><b id="c1S" class="g"></b></div>
+    <div><span data-i18n="ch1.read.mean"></span><b id="c1M" class=""></b></div>
+    <div><span data-i18n="ch1.read.top"></span><b id="c1T" class="v"></b></div>
+  </div>
+  <p class="say" id="c1Say" aria-live="polite"></p>
+  <p class="how setby" data-i18n="ch1.model.note"></p>
+</figure>

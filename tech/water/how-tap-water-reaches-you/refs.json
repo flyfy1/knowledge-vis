@@ -1,0 +1,200 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-tap-water-reaches-you",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "where-wastewater-goes",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p1",
+   "to": "water-cycle",
+   "anchor": null
+  },
+  {
+   "from": "ch1.limit",
+   "to": "why-a-few-firms-win",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "density",
+   "anchor": null
+  },
+  {
+   "from": "ch2.p5",
+   "to": "random-walks",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "how-fluids-flow",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "why-cooking-times-vary",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "how-vaccines-work",
+   "anchor": null
+  },
+  {
+   "from": "ch4.limit",
+   "to": "ph-scale",
+   "anchor": null
+  },
+  {
+   "from": "ch5.p2",
+   "to": "body-in-balance",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "pressure",
+   "anchor": null
+  },
+  {
+   "from": "ch6.limit",
+   "to": "how-fluids-flow",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch9.p5",
+   "to": "membrane-transport",
+   "anchor": null
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "ph-scale",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "water-cycle",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-firms-win",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-cooking-times-vary",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "density",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "pressure",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "where-wastewater-goes",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch4",
+     "to": "ch2"
+    },
+    {
+     "from": "ch6",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "random-walks",
+  "float-sink",
+  "how-vaccines-work",
+  "body-in-balance"
+ ],
+ "bindings": [
+  "ch2.days",
+  "ch2.um",
+  "ch2.dens",
+  "ch2.fmm",
+  "ch2.fmin",
+  "ch2.fcold",
+  "ch2.rate",
+  "ch2.ratemm",
+  "ch3.gap",
+  "ch3.p1",
+  "ch3.p20",
+  "ch3.psmall",
+  "ch3.weak",
+  "ch4.whoct",
+  "ch4.whog",
+  "ch4.whoshare",
+  "ch4.reg",
+  "ch4.bact",
+  "ch4.gap",
+  "ch5.slow",
+  "ch5.fast",
+  "ch6.more",
+  "ch6.rough",
+  "ch7.pvc",
+  "ch5.half",
+  "ch5.c20",
+  "ch5.k30",
+  "ch5.c30",
+  "ch6.kpa",
+  "ch6.peak",
+  "ch6.mean",
+  "ch6.six",
+  "ch6.thirty",
+  "ch6.loss",
+  "ch6.low",
+  "ch6.half",
+  "ch6.lift",
+  "ch6.liftr",
+  "ch7.leak",
+  "ch7.people",
+  "ch7.c",
+  "ch7.cp",
+  "ch7.bar",
+  "ch7.trip",
+  "ch7.home",
+  "ch8.litres",
+  "ch8.sec",
+  "ch9.miss"
+ ]
+}

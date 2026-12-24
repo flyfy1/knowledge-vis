@@ -191,6 +191,15 @@
      "to": "ch4"
     }
    ]
+  },
+  {
+   "from": "how-money-changed-shape",
+   "links": [
+    {
+     "from": "ch10",
+     "to": null
+    }
+   ]
   }
  ],
  "related": [

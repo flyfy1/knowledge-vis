@@ -17,6 +17,15 @@
    ]
   },
   {
+   "from": "how-the-solar-system-formed",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step5"
+    }
+   ]
+  },
+  {
    "from": "how-weather-is-forecast",
    "links": [
     {
@@ -34,6 +43,15 @@
    "links": [
     {
      "from": "ch8",
+     "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "how-fluids-flow",
+   "links": [
+    {
+     "from": "ch10",
      "to": "step3"
     }
    ]

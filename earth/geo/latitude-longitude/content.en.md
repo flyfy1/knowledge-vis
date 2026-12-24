@@ -48,7 +48,7 @@ s0k: "Writing an address"
 
 **Latitude** tells you north–south: how many degrees a point is from the equator, 0° to 90°. **Longitude** tells you east–west: how many degrees it is from the prime meridian, 0° to 180°. Latitude is written first, so New York is 40.7° N, 74.0° W. Lines of latitude run across the map; lines of longitude run up and down. {#s0a .explain}
 
-Both numbers are **angles** seen from Earth's centre, so they need nothing but the globe itself. All points with the same latitude form a circle parallel to the equator, called a **parallel**. A **meridian** is a half-circle from pole to pole. The starting one, the **prime meridian**, runs through Greenwich in London: people agreed on it, nature did not choose it. Think of latitude as "up–down" and longitude as "left–right", and you get a net much like a coordinate grid ([[coordinate-plane#step2|Coordinate plane: two numbers locate a point on a plane]]). {#s0e .explain}
+Both numbers are **angles** seen from Earth's centre, so they need nothing but the globe itself. All points with the same latitude form a circle parallel to the equator, called a **parallel**. A **meridian** is a half-circle from pole to pole. The starting one, the **prime meridian**, runs through Greenwich in London: people agreed on it, nature did not choose it. Think of latitude as "up–down" and longitude as "left–right", and you get a net much like a coordinate grid ([[coordinate-plane#step2|Coordinate plane: two numbers locate a point on a plane]]). For why maps in mainland China give coordinates that differ from GPS for the same place, see [[how-gps-finds-you#ch11|How Does GPS Work, chapter 11]]. {#s0e .explain}
 
 ::: html step0-2
 c0a: "Globe: both angles measured from the centre"

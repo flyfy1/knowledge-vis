@@ -337,7 +337,7 @@ window.ESSAY_COPY.zh = {
   "ch8.p4": "<strong>表扬和更大的效果相关，而“训斥更能换来服从”也是真的。</strong>欧文、斯莱普和海曼 2012 年回顾了 41 项研究，看的是大人说完一句指令之后孩子<strong>马上</strong>是否照做：训斥和负面的非语言反应一致地提高了立即服从；表扬的结果有好有坏。这和莱滕的结论并不矛盾：一个测的是这一分钟，一个测的是几个月里问题行为的总量。第 2 章的匹配律说的正是后者：好好说得到回报的次数多了，它在孩子的“办法库”里的份额就会变大。表扬在什么情况下有反作用、和“夸多了会骄傲”的关系，是本系列讲表扬与奖励那一篇的内容。",
   "ch8.p5": "<strong>time-out 在试验里。</strong>达兹和塔利 2019 年在《美国心理学家》上的综述称，time-out 是全世界最常用、研究最多的管教办法之一，有大量证据支持它有效、被家长接受（作者的用词是“压倒性”）；他们从依恋、自我调节和创伤的角度重新审视后认为，只要按当代学习理论和依恋理论一致的方式执行，它对亲子系统是一种积极的扰动，而不是伤害（某方声称：综述作者的判断，摘要里没有给出效应量）。本文没有找到“按研究的方式执行的 time-out 伤害亲子依恋”的直接证据；而日常里也被叫作 time-out 的“关小黑屋”，和“几个小时不理孩子”这种冷战（第 4 章说的第三种冷处理），都不是研究检验过的那个东西。莱滕的分析里，time-out 不在那 3 个与更大效果相关的技巧之中（摘要没有单独报告它）。",
   "ch8.p6": "<strong>批评和中国的数据。</strong>父母课程的证据也有它的问题。威尔逊等人 2012 年对 Triple P 的系统综述发现，33 项研究里有 32 项的作者和这个课程有关联，绝大多数对照组是“等待名单”，只有 2 项用了另一种干预作对照，而这 2 项没有发现差别；母亲报告的效应量是 0.61，父亲报告的不显著（已演示：对一个课程证据基础的批评）。在华人家庭里，香港有一项小型随机试验：给发育障碍学龄前儿童的家长上小组 Triple P，42 个家庭上课、39 个等待，上课组孩子的问题行为明显更少，6 个月后仍然保持（已演示）。内地经过随机试验的父母课程研究，本文没有找到可以核对的效应量。",
-  "ch8.limit": "试验能回答“一整套课程比不上课好多少”，回答“哪个成分起作用”就难得多：莱滕的拆解是在试验之间做比较，本身是相关性的，包含表扬的课程可能在别的方面也不一样。大多数试验来自西方，结果多由参加课程的家长自己报告，家长知道自己上了课，评分可能偏乐观。",
+  "ch8.limit": "试验能回答“一整套课程比不上课好多少”，回答“哪个成分起作用”就难得多：莱滕的拆解是在试验之间做比较，本身是相关性的，包含表扬的课程可能在别的方面也不一样。大多数试验来自西方，结果多由参加课程的家长自己报告，家长知道自己上了课，评分可能偏乐观。“time-out 会伤害依恋”这一类说法各有多少证据，见<a href=\"../../mind/how-attachment-works/#ch10\">《依恋是怎么回事》第 10 章</a>。",
   "ch9.title": "哪些说法站住了",
   "toc.ch9": "哪些说法站住了",
   "ch9.law": "管教领域里流传最广的说法，经过大样本、纵向和随机试验之后，有的更稳了，有的缩水了或只在某些条件下成立，有的找不到证据。",
@@ -410,13 +410,14 @@ window.ESSAY_COPY.zh = {
   "site.bl.1": "<a href=\"../../learning/how-children-learn-to-talk/\">孩子是怎么学会说话的</a>：<a href=\"../../learning/how-children-learn-to-talk/#ch9\">该文第 9 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.2": "<a href=\"../../learning/why-children-draw-that-way/\">孩子的画为什么是那个样子？</a>：<a href=\"../../learning/why-children-draw-that-way/#ch10\">该文第 10 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.3": "<a href=\"../../mind/can-children-wait/\">棉花糖之后：孩子的自控力从哪来</a>：<a href=\"../../mind/can-children-wait/#ch8\">该文第 8 章</a> → <a href=\"#ch5\">本页第 5 章</a>；<a href=\"../../mind/can-children-wait/#ch11\">该文第 11 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
-  "site.bl.4": "<a href=\"../../mind/why-children-melt-down/\">孩子为什么会崩溃大哭，大人能做什么</a>：<a href=\"../../mind/why-children-melt-down/#ch4\">该文第 4 章</a> → <a href=\"#ch5\">本页第 5 章</a>；<a href=\"../../mind/why-children-melt-down/#ch7\">该文第 7 章</a> → <a href=\"#ch4\">本页第 4 章</a>；<a href=\"../../mind/why-children-melt-down/#ch9\">该文第 9 章</a> → <a href=\"#ch4\">本页第 4 章</a>；<a href=\"../../mind/why-children-melt-down/#ch11\">该文第 11 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
-  "site.bl.5": "<a href=\"../../../psychology/behaviour/how-habits-form/\">习惯养成：习惯是怎么形成的，要多少天，为什么难改</a>：<a href=\"../../../psychology/behaviour/how-habits-form/#ch4\">该文第 4 章</a> → <a href=\"#ch4\">本页第 4 章</a>；<a href=\"../../../psychology/behaviour/how-habits-form/#ch8\">该文第 8 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
-  "site.bl.6": "<a href=\"../../../psychology/motivation/what-keeps-us-going/\">内在动机和外在动机：干劲是从哪来的</a>：<a href=\"../../../psychology/motivation/what-keeps-us-going/#ch6\">该文第 6 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.4": "<a href=\"../../mind/how-attachment-works/\">依恋是怎么回事，它到底决定多少</a>：<a href=\"../../mind/how-attachment-works/#ch5\">该文第 5 章</a> → <a href=\"#ch5\">本页第 5 章</a>、<a href=\"#ch9\">本页第 9 章</a>；<a href=\"../../mind/how-attachment-works/#ch6\">该文第 6 章</a> → <a href=\"#ch5\">本页第 5 章</a>；<a href=\"../../mind/how-attachment-works/#ch10\">该文第 10 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.5": "<a href=\"../../mind/why-children-melt-down/\">孩子为什么会崩溃大哭，大人能做什么</a>：<a href=\"../../mind/why-children-melt-down/#ch4\">该文第 4 章</a> → <a href=\"#ch5\">本页第 5 章</a>；<a href=\"../../mind/why-children-melt-down/#ch7\">该文第 7 章</a> → <a href=\"#ch4\">本页第 4 章</a>；<a href=\"../../mind/why-children-melt-down/#ch9\">该文第 9 章</a> → <a href=\"#ch4\">本页第 4 章</a>；<a href=\"../../mind/why-children-melt-down/#ch11\">该文第 11 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.6": "<a href=\"../../../psychology/behaviour/how-habits-form/\">习惯养成：习惯是怎么形成的，要多少天，为什么难改</a>：<a href=\"../../../psychology/behaviour/how-habits-form/#ch4\">该文第 4 章</a> → <a href=\"#ch4\">本页第 4 章</a>；<a href=\"../../../psychology/behaviour/how-habits-form/#ch8\">该文第 8 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.7": "<a href=\"../../../psychology/motivation/what-keeps-us-going/\">内在动机和外在动机：干劲是从哪来的</a>：<a href=\"../../../psychology/motivation/what-keeps-us-going/#ch6\">该文第 6 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/game-theory/\">博弈论 · 先看对手会怎么选</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/prisoners-dilemma/\">囚徒困境与演化博弈 · 合作怎样活下来</a>",
   "site.rel.4": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>",
-  "site.rel.5": "<a href=\"../../../probability/basics/genetics-probability/\">遗传与概率 · 从配子到表型</a>"
+  "site.rel.5": "<a href=\"../../../probability/basics/genetics-probability/\">孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率）</a>"
 };

@@ -162,7 +162,7 @@ const STR = {
     nav7: "小结",
     k7: "小结",
     s7fin: "<strong>钟慢</strong>：光速不变，所以运动的钟慢 γ 倍，γ = 1/√(1 − β²)。<strong>时空图</strong>：坐标因人而异，间隔 s² 不变。<strong>同时性</strong>：「同一时刻」的线会倾斜，因观察者而异。<strong>尺缩</strong>：地面说缪子的钟慢，缪子说距离短，两种说法给出同一个数。<strong>双生子</strong>：掉头的那一方更年轻。<strong>速度</strong>：不能直接相加，光速是上限。<strong>能量</strong>：越接近光速，加速越贵，趋于无穷。",
-    gps: "每天都在用的例子：GPS 卫星以约 3.87 km/s 绕地球运行。只算狭义相对论，它的钟每天比地面慢约 7 µs；引力较弱又让它每天快约 45 µs，合起来每天快约 38 µs。光 1 µs 走约 300 m，所以不校正的话，定位误差每天会累积约 10 km（<a class=\"xlink\" href=\"https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html\" rel=\"noopener\">俄亥俄州立大学</a>）。",
+    gps: "每天都在用的例子：GPS 卫星以约 3.87 km/s 绕地球运行。只算狭义相对论，它的钟每天比地面慢约 7 µs；引力较弱又让它每天快约 45 µs，合起来每天快约 38 µs（<a class=\"xlink\" href=\"https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html\" rel=\"noopener\">俄亥俄州立大学</a>；更细的计算是 38.6）。不校正的话，量出的距离每天会多错约 11 km，也就是 38.6 µs 乘以光速。位置会错多少，要看各颗卫星的钟是不是错得一样：一样时只差几厘米，不一样时一天可以差好几千米，见<a href=\"../../../tech/networks/how-gps-finds-you/#ch7\">《北斗和 GPS 的定位原理》第 7 章</a>。",
     formula: "γ = 1 / √(1 − β²)\nx′ = γ(x − β·ct)，ct′ = γ(ct − β·x)\nu = (v + w) / (1 + vw/c²)\nK = (γ − 1)mc²",
     boundary: "适用范围：狭义相对论只处理惯性观察者，本页只用一个空间维度。双生子的掉头被理想化为瞬间完成；掉头时的加速度本身不改变结论，因为固有时只取决于世界线。缪子用单一速度和 15 km 的产生高度，不计能量损失和速度分布。卫星速度按半径 26 560 km 的圆轨道计算；引力的影响属于广义相对论，本页只引用结果。",
     linksTitle: "接着去看",
@@ -181,7 +181,8 @@ const STR = {
     "site.bl.4": "<a href=\"../how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../how-a-reactor-stays-critical/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.5": "<a href=\"../why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../why-fusion-is-hard/#ch1\">该文第 1 章</a>；<a href=\"../why-fusion-is-hard/#ch11\">该文第 11 章</a>",
     "site.bl.6": "<a href=\"../../waves/doppler-effect/\">多普勒效应：公式、原理、例题与救护车警笛</a>：<a href=\"../../waves/doppler-effect/#step9\">该课第 9 步</a>",
-    "site.bl.7": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.7": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.8": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch7\">该文第 7 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -344,7 +345,7 @@ const STR = {
     nav7: "Summary",
     k7: "Summary",
     s7fin: "<strong>Time dilation</strong>: light speed is constant, so moving clocks run slow by γ = 1/√(1 − β²). <strong>Spacetime diagram</strong>: coordinates depend on the observer, the interval s² does not. <strong>Simultaneity</strong>: the line of “same moment” tilts, so it depends on who is asking. <strong>Length contraction</strong>: the ground says the muon’s clock is slow, the muon says the trip is short, and both get the same number. <strong>Twins</strong>: the one who turns round comes back younger. <strong>Speeds</strong> do not simply add; light speed is the ceiling. <strong>Energy</strong>: the closer to light speed, the dearer each bit of speed, heading to infinity.",
-    gps: "An everyday example: GPS satellites orbit at about 3.87 km/s. By special relativity alone their clocks fall behind ground clocks by about 7 µs a day; weaker gravity up there makes them gain about 45 µs, so in total they run fast by about 38 µs a day. Light covers about 300 m in 1 µs, so an uncorrected clock would let position errors build up by about 10 km a day (<a class=\"xlink\" href=\"https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html\" rel=\"noopener\">Ohio State University</a>).",
+    gps: "An everyday example: GPS satellites orbit at about 3.87 km/s. By special relativity alone their clocks fall behind ground clocks by about 7 µs a day; weaker gravity up there makes them gain about 45 µs, so in total they run fast by about 38 µs a day (<a class=\"xlink\" href=\"https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html\" rel=\"noopener\">Ohio State University</a>; a finer calculation gives 38.6). Uncorrected, the error in the measured distances would grow by about 11 km a day, which is 38.6 µs times the speed of light. How far the position moves depends on whether all the clocks drift alike: a few centimetres if they do, several kilometres after a day if they don’t; see <a href=\"../../../tech/networks/how-gps-finds-you/#ch7\">How Does GPS Work, chapter 7</a>.",
     formula: "γ = 1 / √(1 − β²)\nx′ = γ(x − β·ct), ct′ = γ(ct − β·x)\nu = (v + w) / (1 + vw/c²)\nK = (γ − 1)mc²",
     boundary: "Scope: special relativity deals with inertial observers, and this page uses a single space dimension. The twin’s turn is idealised as instant; the acceleration during the turn does not change the result, because proper time depends only on the world line. The muons have one speed and a 15 km production height, with no energy loss or speed spread. The satellite speed is for a circular orbit of radius 26 560 km; the effect of gravity belongs to general relativity and is only quoted here.",
     linksTitle: "Where to go next",
@@ -363,7 +364,8 @@ const STR = {
     "site.bl.4": "<a href=\"../how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../how-a-reactor-stays-critical/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.5": "<a href=\"../why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../why-fusion-is-hard/#ch1\">its chapter 1</a>; <a href=\"../why-fusion-is-hard/#ch11\">its chapter 11</a>",
     "site.bl.6": "<a href=\"../../waves/doppler-effect/\">Doppler Effect: Formula, Examples and Why Sirens Drop</a>: <a href=\"../../waves/doppler-effect/#step9\">its step 9</a>",
-    "site.bl.7": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.7": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.8": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch7\">its chapter 7</a>"
   }
 };
 let currentLang = 'en';

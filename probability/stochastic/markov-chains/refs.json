@@ -18,6 +18,11 @@
    "anchor": "step3"
   },
   {
+   "from": "s1e",
+   "to": "how-a-home-language-gets-lost",
+   "anchor": "ch7"
+  },
+  {
    "from": "s3e",
    "to": "eigenvectors",
    "anchor": "step6"
@@ -34,6 +39,15 @@
    "links": [
     {
      "from": "ch1",
+     "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "how-attachment-works",
+   "links": [
+    {
+     "from": "ch7",
      "to": "step3"
     }
    ]
@@ -97,6 +111,15 @@
    ]
   },
   {
+   "from": "how-a-home-language-gets-lost",
+   "links": [
+    {
+     "from": "ch7",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "why-a-few-words-do-most-of-the-work",
    "links": [
     {
@@ -128,6 +151,15 @@
    "links": [
     {
      "from": "ch4",
+     "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "how-religions-spread",
+   "links": [
+    {
+     "from": "ch10",
      "to": "step3"
     }
    ]

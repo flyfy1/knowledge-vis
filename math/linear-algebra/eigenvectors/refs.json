@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "eigenvectors",
- "refs": [],
+ "refs": [
+  {
+   "from": "s5e",
+   "to": "what-tests-measure",
+   "anchor": "ch4"
+  }
+ ],
  "backlinks": [
   {
    "from": "what-colour-is",
@@ -166,6 +172,10 @@
    "from": "markov-chains",
    "links": [
     {
+     "from": "step1",
+     "to": "step6"
+    },
+    {
      "from": "step2",
      "to": "step3"
     },
@@ -180,6 +190,15 @@
     {
      "from": "step8",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "what-tests-measure",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step1"
     }
    ]
   },

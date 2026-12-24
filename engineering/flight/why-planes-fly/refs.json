@@ -13,6 +13,11 @@
    "anchor": "step3"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-fluids-flow",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch2.p3",
    "to": "momentum-collision",
    "anchor": "step1"
@@ -21,6 +26,11 @@
    "from": "ch4.p7",
    "to": "similarity-scaling",
    "anchor": "step2"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "how-fluids-flow",
+   "anchor": "ch9"
   },
   {
    "from": "ch6.p3",
@@ -111,6 +121,19 @@
     {
      "from": "step3",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-fluids-flow",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch1"
+    },
+    {
+     "from": "ch9",
+     "to": "ch4"
     }
    ]
   },

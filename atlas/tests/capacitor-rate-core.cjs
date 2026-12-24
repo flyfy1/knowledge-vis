@@ -1,4 +1,5 @@
 'use strict';
+// Byte pins: the commit they first named (1707df17) is no longer in the repository; they now name b1421e446, which added this test.
 const assert=require('node:assert/strict'),fs=require('fs'),cp=require('node:child_process'),{load,validate}=require('./data-quality.cjs'),{pulse}=require('../../physics/circuits/power-converters/model.js');
 const d=load(),r=d.trails.find(t=>t.id==='charge'),e=d.edges.find(e=>e.id==='derivative:capacitor');
 assert.ok(d.nodes.length>=39);assert.ok(d.edges.length>=51);assert.ok(d.trails.length>=14);assert.equal(e.type,'application');assert.equal(e.prerequisite,undefined);assert.deepEqual(r.nodes,['derivative','capacitor']);assert.deepEqual(r.stationTasks.map(t=>t.href),['../math/calculus/derivative/#step2','../physics/circuits/power-converters/#step2']);assert.deepEqual(validate(d).errors,[]);
@@ -15,5 +16,5 @@ v=pulse('capacitor',v,-.02).value;v=pulse('capacitor',v,-.02).value;assert.ok(Ma
 assert.ok(pulse('capacitor',-.1,-.02).deltaEnergy>0,'Negative current at negativeV can increase energy');
 // atlas/app.js left this byte-equality guard on 2026-11-11 (on-demand details + alias search, specs/atlas-search-index.md);
 // the power-converter model and flow stay pinned.
-for(const f of ['physics/circuits/power-converters/model.js','physics/circuits/power-converters/flow.js'])assert.equal(fs.readFileSync(f,'utf8'),cp.execFileSync('git',['show','1707df178ceda771d2ea5aa1e2792c763e4c458e:'+f.replace(/^physics\/circuits\//,'')],{encoding:'utf8'}),f+' untouched');
+for(const f of ['physics/circuits/power-converters/model.js','physics/circuits/power-converters/flow.js'])assert.equal(fs.readFileSync(f,'utf8'),cp.execFileSync('git',['show','b1421e446a53d3511453dedcbe1a6c4d0c9bf4ff:'+f.replace(/^physics\/circuits\//,'')],{encoding:'utf8'}),f+' untouched');
 console.log(JSON.stringify({pass:true,graph:d.nodes.length+'/'+d.edges.length+'/'+d.trails.length,independentChargeCases:cases,maxResidual,scope:'Existing pulse recurrence and scoped graph metadata; no measured hardware/learning claim'}));

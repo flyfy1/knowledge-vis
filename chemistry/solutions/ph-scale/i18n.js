@@ -14,7 +14,7 @@ const STR = {
     s0t: "怎么用一个数说明一杯水有多酸或多碱？",
     nav0: "0 一条刻度",
     s0k: "第 0 步 · 一条刻度",
-    s0e: "这一步要回答：为什么可以用一条 0–14 的数轴比较电池酸、柠檬汁和肥皂水？<strong>pH</strong> 是衡量溶液酸碱程度的数：pH 小于 7 是<strong>酸性</strong>，等于 7 是<strong>中性</strong>（纯水），大于 7 是<strong>碱性</strong>。彩条上的颜色是万能指示剂在该 pH 的颜色。选一种常见液体，或直接拖滑杆，看标记落在哪里。",
+    s0e: "这一步要回答：为什么可以用一条 0–14 的数轴比较电池酸、柠檬汁和肥皂水？<strong>pH</strong> 是衡量溶液酸碱程度的数：pH 小于 7 是<strong>酸性</strong>，等于 7 是<strong>中性</strong>（纯水），大于 7 是<strong>碱性</strong>。彩条上的颜色是万能指示剂在该 pH 的颜色。选一种常见液体，或直接拖滑杆，看标记落在哪里。水的 pH 还会影响氯的消毒力，见<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch4\">《自来水是怎么来的，能直接喝吗》第 4 章</a>。",
     s0stage: "横轴：pH 0–14，颜色是万能指示剂的颜色；橙色标记是当前位置，圆点是其他常见物质的典型 pH",
     s0canvas: "pH 彩色刻度条：标记随所选物质移动，小于 7 酸、大于 7 碱",
     s0item: "常见液体",
@@ -122,7 +122,8 @@ const STR = {
     "site.bl.3": "<a href=\"../../../food/cooking/how-bread-rises/\">面团是怎么变成面包和馒头的</a>：<a href=\"../../../food/cooking/how-bread-rises/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.4": "<a href=\"../../../food/cooking/why-browning-tastes-good/\">为什么煎过烤过的更香</a>：<a href=\"../../../food/cooking/why-browning-tastes-good/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.5": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
-    "site.bl.6": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch6\">该文第 6 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>"
+    "site.bl.6": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch6\">该文第 6 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
+    "site.bl.7": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>：<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch4\">该文第 4 章</a>"
   },
   en: {
     languageLabel: "Language",
@@ -137,7 +138,7 @@ const STR = {
     s0t: "How can one number say how acidic or alkaline a liquid is?",
     nav0: "0 One ruler",
     s0k: "Step 0 · One ruler",
-    s0e: "This step asks: why can one 0–14 ruler compare battery acid, lemon juice and soapy water? <strong>pH</strong> is a number for how acidic a solution is: below 7 is <strong>acidic</strong>, 7 is <strong>neutral</strong> (pure water), above 7 is <strong>alkaline</strong>. The colours on the bar are what universal indicator shows at each pH. Pick a common liquid or drag the slider and see where the marker lands.",
+    s0e: "This step asks: why can one 0–14 ruler compare battery acid, lemon juice and soapy water? <strong>pH</strong> is a number for how acidic a solution is: below 7 is <strong>acidic</strong>, 7 is <strong>neutral</strong> (pure water), above 7 is <strong>alkaline</strong>. The colours on the bar are what universal indicator shows at each pH. Pick a common liquid or drag the slider and see where the marker lands. The pH of water also affects how well chlorine disinfects it; see <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch4\">How Water Treatment and Water Towers Work, chapter 4</a>.",
     s0stage: "x-axis: pH 0–14, coloured as universal indicator would show; the orange marker is the current position, dots are other everyday liquids at typical pH",
     s0canvas: "A coloured pH bar: the marker follows the chosen liquid, below 7 acid, above 7 alkaline",
     s0item: "Everyday liquid",
@@ -245,7 +246,8 @@ const STR = {
     "site.bl.3": "<a href=\"../../../food/cooking/how-bread-rises/\">How Dough Becomes Bread</a>: <a href=\"../../../food/cooking/how-bread-rises/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.4": "<a href=\"../../../food/cooking/why-browning-tastes-good/\">Why Browned Food Tastes Better</a>: <a href=\"../../../food/cooking/why-browning-tastes-good/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.5": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
-    "site.bl.6": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch6\">its chapter 6</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>"
+    "site.bl.6": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch6\">its chapter 6</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
+    "site.bl.7": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch4\">its chapter 4</a>"
   }
 };
 let currentLang = null;

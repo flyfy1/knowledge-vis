@@ -301,7 +301,7 @@ There are related data from China. A 2018 study tested 150 Chinese children aged
 
 So trust is one cause, not the whole cause. Its grade is <span class="g g2">Demonstrated</span>, and its size is not settled. It also suggests another way to look at chapter 3: children whose lives are unstable and whose hopes are often disappointed may wait less because they are acting on experience. That is a reasonable guess. No study has shown directly that family circumstances affect waiting through trust.
 
-The "usual 6 minutes" comes from other experiments decades earlier, not from a comparison group among the same children. The two broken promises happened in an unfamiliar laboratory, and they cannot tell us that one missed promise at home has any lasting effect. {.take}
+The "usual 6 minutes" comes from other experiments decades earlier, not from a comparison group among the same children. The two broken promises happened in an unfamiliar laboratory, and they cannot tell us that one missed promise at home has any lasting effect. For what it means for a child to count on one particular adult, and how that is observed, see [[how-attachment-works#ch3|Attachment in Children, chapter 3]]. {.take}
 
 ## At what age can children wait? {#ch6}
 

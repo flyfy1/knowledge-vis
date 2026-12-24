@@ -22,7 +22,7 @@ nav0: 0 One ruler
 
 Step 0 · One ruler {#s0k .step-kicker i18n=text}
 
-This step asks: why can one 0–14 ruler compare battery acid, lemon juice and soapy water? **pH** is a number for how acidic a solution is: below 7 is **acidic**, 7 is **neutral** (pure water), above 7 is **alkaline**. The colours on the bar are what universal indicator shows at each pH. Pick a common liquid or drag the slider and see where the marker lands. {#s0e .explain}
+This step asks: why can one 0–14 ruler compare battery acid, lemon juice and soapy water? **pH** is a number for how acidic a solution is: below 7 is **acidic**, 7 is **neutral** (pure water), above 7 is **alkaline**. The colours on the bar are what universal indicator shows at each pH. Pick a common liquid or drag the slider and see where the marker lands. The pH of water also affects how well chlorine disinfects it; see [[how-tap-water-reaches-you#ch4|How Water Treatment and Water Towers Work, chapter 4]]. {#s0e .explain}
 
 ::: html step0-1
 s0stage: x-axis: pH 0–14, coloured as universal indicator would show; the orange marker is the current position, dots are other everyday liquids at typical pH

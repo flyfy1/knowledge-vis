@@ -1,0 +1,158 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-bacteria-beat-antibiotics",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "body-in-balance",
+   "anchor": "ch8"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-evolution-works",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p2",
+   "to": "cell-structure",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "how-drugs-work",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch1.p5",
+   "to": "exponents-logarithms",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch1.limit",
+   "to": "logistic-growth",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "poisson-process",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "how-evolution-works",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "body-in-balance",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "how-vaccines-work",
+   "anchor": null
+  },
+  {
+   "from": "ch9.p3",
+   "to": "externalities",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "why-strangers-cooperate",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch10.limit",
+   "to": "how-to-read-a-medical-study",
+   "anchor": null
+  },
+  {
+   "from": "ch11.q4",
+   "to": "how-the-immune-system-decides",
+   "anchor": "ch7"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "body-in-balance",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-vaccines-work",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-evolution-works",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "natural-selection",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-the-immune-system-decides",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-drugs-work",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch1"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "cell-structure",
+  "poisson-process",
+  "enzymes",
+  "membrane-transport",
+  "public-health",
+  "dna-replication",
+  "how-to-read-a-medical-study",
+  "externalities",
+  "why-strangers-cooperate"
+ ],
+ "bindings": [
+  "ch3.ratio",
+  "ch3.wildB",
+  "ch5.a",
+  "ch5.b",
+  "ch5.aOn",
+  "ch5.bOn",
+  "ch6.reach",
+  "ch6.peak",
+  "ch6.back",
+  "ch7.g5",
+  "ch7.g12",
+  "ch8.e0",
+  "ch8.e50"
+ ]
+}

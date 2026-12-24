@@ -30,7 +30,7 @@ nav3: 3 干扰
 ## 同时抓住多少个项目，取决于容量和分组 {#s0t}
 
 ::: prose step0-2
-工作记忆不是无限白板。项目越多，负担越高；把项目**分组**可以减少需要同时维护的单元。这里是教学模型，不是智力或临床测量。短时记忆和长时记忆不是一回事，证据来自两位病人，见<a href="../how-the-brain-divides-its-work/#ch3">《大脑是怎么分工的》第 3 章</a>。孩子画画时也要用它，见<a href="../../../childhood/learning/why-children-draw-that-way/#ch5">《孩子的画为什么是那个样子？》第 5 章</a>。 {#s0e .explain}
+工作记忆不是无限白板。项目越多，负担越高；把项目**分组**可以减少需要同时维护的单元。这里是教学模型，不是智力或临床测量。短时记忆和长时记忆不是一回事，证据来自两位病人，见<a href="../how-the-brain-divides-its-work/#ch3">《大脑是怎么分工的》第 3 章</a>。孩子画画时也要用它，见<a href="../../../childhood/learning/why-children-draw-that-way/#ch5">《孩子的画为什么是那个样子？》第 5 章</a>。练习工作记忆能不能让人更聪明，见[[what-tests-measure#ch6|《智商测试和 MBTI 准吗》第 6 章]]。 {#s0e .explain}
 :::
 
 ::: strings

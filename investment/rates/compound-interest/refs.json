@@ -8,6 +8,11 @@
    "anchor": "step2"
   },
   {
+   "from": "s2e",
+   "to": "how-religions-spread",
+   "anchor": "ch3"
+  },
+  {
    "from": "s4e",
    "to": "sequences-series",
    "anchor": "step3"
@@ -196,6 +201,15 @@
     {
      "from": "ch6",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-religions-spread",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step2"
     }
    ]
   }

@@ -330,6 +330,7 @@ window.ESSAY_COPY.en = {
   "site.bl.7": "<a href=\"../how-the-keju-selected-officials/\">The Chinese Imperial Examination (Keju): How It Worked and Who Passed</a>: <a href=\"../how-the-keju-selected-officials/#ch11\">its chapter 11</a>",
   "site.bl.8": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.9": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">its chapter 2</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.10": "<a href=\"../../../society/religion/how-religions-spread/\">Major World Religions: How They Spread, and How Many Follow Each</a>: <a href=\"../../../society/religion/how-religions-spread/#ch6\">its chapter 6</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../economics/public-finance/where-taxes-fall/\">Where Taxes and Price Caps Really Fall</a>",
   "site.rel.2": "<a href=\"../../../demos/scarcity-moves/\">Scarcity Moves</a>",

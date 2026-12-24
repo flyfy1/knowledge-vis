@@ -410,7 +410,7 @@ k10: "问答"
 
 眼睛颜色、身高能用方格算吗？ {#x10h7 .sub tag=h3 i18n=text}
 
-不能可靠地算。它们由许多基因共同影响，身高还受环境影响。人身上主要由一个基因决定的例子有耳垢的干湿，见[[how-genes-become-traits#ch4|一个基因管一个性状的情况]]。 {#x10p8 .explain}
+不能可靠地算。它们由许多基因共同影响，身高还受环境影响（[[how-genes-become-traits#ch5|很多基因管一个性状]]）。人身上主要由一个基因决定的例子有耳垢的干湿，见[[how-genes-become-traits#ch4|一个基因管一个性状的情况]]。 {#x10p8 .explain}
 
 ## 自测与小结 {#step4 h2=h4t pre=1}
 

@@ -249,7 +249,7 @@
         "zh": "特征方向、带符号伸缩与数值共线边界",
         "en": "Eigendirections, signed scaling and numerical collinearity boundaries"
       },
-      "originalAuthorship": "Original course retained; this source records the bounded direction revision, not exclusive creation",
+      "originalAuthorship": "Original course retained; this source records the bounded direction revision, not exclusive creation; one sentence that links to what-tests-measure added by a Claude Code registrar session on 2026-12-24 (commit 26c0eb14f)",
       "path": "math/linear-algebra/eigenvectors/index.html",
       "previousSourceRevision": "3f6becac6445c60577ae5133c7c9742f36c5a21c",
       "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
@@ -326,7 +326,8 @@
       "previousRevision": "ce20ae377c52ab8e81629283f31ec3ea84a3e94f",
       "path": "probability/inference/bayes-updating/index.html",
       "previousSourceRevision": "1048a0e49a6b697c45abb2322be5d13dbfa05a08",
-      "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
+      "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md",
+      "originalAuthorship": "one sentence that links to how-courts-decide added by a Claude Code registrar session on 2026-12-24 (commit ae4c4ff0f)"
     },
     "interference": {
       "developer": "Codex",
@@ -374,7 +375,8 @@
       "retainedContributions": "Original185078dd andmaintenance0cdb1700 Muse contributors retained; no original whole-course Codex authorship asserted",
       "path": "signal/systems/convolution/index.html",
       "previousSourceRevision": "4b18ed1b7cb52ddd606ca91d8cb8785becb0140d",
-      "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
+      "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md",
+      "originalAuthorship": "one sentence that links to how-gps-finds-you added by a Claude Code registrar session on 2026-12-24 (commit ca9db42ac)"
     },
     "step-response": {
       "developer": "Claude Code",
@@ -394,7 +396,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-signal-detection-20261108",
       "kind": "original",
-      "sourceRevision": "5aeb2fe75e4a20d19104aac0a977b250b4d22f43",
+      "sourceRevision": "ae4c4ff0f54f1f28099d5a2b868f4d2cf4af3568",
       "scope": {
         "zh": "整课从零编写：证据分布、判断标准、敏感度 d'、ROC 曲线与代价最优",
         "en": "Whole lesson written from scratch: evidence distributions, criterion, sensitivity d', ROC curve and cost-optimal criterion"
@@ -402,7 +404,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); independently reviewed 2026-11-09 by a separate Claude Code session (same model), see specs/reviews/claude-pages-review-20261109.md; cross-model review pending",
       "path": "psychology/cognition/signal-detection/index.html",
       "originalSourceRevision": "f04007b5c827cbb15cf7fd6f16bff0e0e747902e",
-      "previousSourceRevision": "1c4a523cec3422c61d0e7e65ea6f4356befe78e9"
+      "previousSourceRevision": "26c0eb14f89c7478475e19105fc0851055373eed"
     },
     "veil-of-ignorance": {
       "developer": "Claude Code",
@@ -422,7 +424,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-vowel-space-20261108",
       "kind": "original",
-      "sourceRevision": "d58c2b87c925f0a7c132593f4f03915220f1616e",
+      "sourceRevision": "981b43c5901c00d955246a2ebe20bcff866c6758",
       "scope": {
         "zh": "整课从零编写：基频与共振峰、F1–F2 元音平面、三组说话人与说话人归一化",
         "en": "Whole lesson written from scratch: F0 and formants, the F1–F2 vowel plane, three speaker groups and speaker normalisation"
@@ -430,7 +432,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); independently reviewed 2026-11-09 by a separate Claude Code session (same model), see specs/reviews/claude-pages-review-20261109.md; cross-model review pending",
       "path": "language/phonology/vowel-space/index.html",
       "originalSourceRevision": "0b10e5531f5804abfccf9a7e52904693c7ee0e81",
-      "previousSourceRevision": "3e819da0362a4b5c232d1ba53b7a514ae03132b7"
+      "previousSourceRevision": "d58c2b87c925f0a7c132593f4f03915220f1616e"
     },
     "population-ecology": {
       "developer": "Codex",
@@ -2192,8 +2194,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-numbers-lie-20261111",
       "kind": "original",
-      "sourceRevision": "6b981988f33e3d77365e9677fd61e112d34d19f0",
-      "previousSourceRevision": "731d53ceeea461614611faf37b48357710209eb5",
+      "sourceRevision": "2a881a7837977a1fc93673285445315363c26330",
+      "previousSourceRevision": "d96ce39544674d6f8fe38fd792aa07e1b666dd85",
       "scope": {
         "zh": "整篇长文从零编写：辛普森悖论、平均数与中位数、幸存者偏差、均值回归、基础比率、多重比较、相对风险与古德哈特定律",
         "en": "Whole essay written from scratch: Simpson’s paradox, mean versus median, survivorship bias, regression to the mean, base rates, multiple comparisons, relative risk and Goodhart’s law"
@@ -2206,8 +2208,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-body-in-balance-20261111",
       "kind": "original",
-      "sourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16",
-      "previousSourceRevision": "5bb1a866d36c4790b81dbc76890c0b17c4f92a53",
+      "sourceRevision": "3449e1431fa4935f6849cbc5ff3e9dd294e77b28",
+      "previousSourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16",
       "scope": {
         "zh": "整篇长文从零编写：负反馈与调定点、发烧、药物半衰期与稳态、酒精的零级代谢、治疗窗、抗生素选择与群体免疫",
         "en": "Whole essay written from scratch: negative feedback and set points, fever, drug half-life and plateaus, zero-order alcohol clearance, the therapeutic window, antibiotic selection and herd immunity"
@@ -2220,8 +2222,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-inside-a-phone-20261111",
       "kind": "original",
-      "sourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
-      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "ca9db42acbc9d0582e8711f1b23a3d899e5870dc",
+      "previousSourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
       "scope": {
         "zh": "整篇长文从零编写：GPS 与钟差、电池内阻、三原色与子像素、加速度计、电容触摸、散粒噪声、纠错码与基站切换",
         "en": "Whole essay written from scratch: GPS and clock bias, battery internal resistance, RGB subpixels, the accelerometer, capacitive touch, shot noise, error-correcting codes and cell handover"
@@ -2234,8 +2236,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-where-money-comes-from-20261111",
       "kind": "original",
-      "sourceRevision": "07a21b1bc9d36fb46f425c2f9a865d4e913fffb0",
-      "previousSourceRevision": "683b855b8c758421074da3586e88e1f0baa0c509",
+      "sourceRevision": "9c9370aac3e8374b4b93846b4bd168d9e56b1ed8",
+      "previousSourceRevision": "07a21b1bc9d36fb46f425c2f9a865d4e913fffb0",
       "scope": {
         "zh": "整篇长文从零编写：钱作为借据、贷款创造存款、挤兑、货币数量论与通胀、利率传导、房贷摊还与购买力平价",
         "en": "Whole essay written from scratch: money as an IOU, loans creating deposits, bank runs, the quantity theory and inflation, interest-rate transmission, loan amortisation and purchasing-power parity"
@@ -2248,7 +2250,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-same-votes-different-winner-20261111",
       "kind": "original",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "ae4c4ff0f54f1f28099d5a2b868f4d2cf4af3568",
       "scope": {
         "zh": "整篇长文从零编写：投票规则的分歧、孔多塞循环、阿罗定理、搅局者与策略投票、中位选民、杰利蝾螈、议席分配悖论与陪审团定理",
         "en": "Whole essay written from scratch: voting rules that disagree, Condorcet cycles, Arrow’s theorem, spoilers and strategic voting, the median voter, gerrymandering, apportionment paradoxes and the jury theorem"
@@ -2256,7 +2258,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-11 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "society/civics/same-votes-different-winner/index.html",
       "originalSourceRevision": "41ef908404a95bc93256ff3fd912c1494b79a690",
-      "previousSourceRevision": "41ef908404a95bc93256ff3fd912c1494b79a690"
+      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b"
     },
     "switches-that-compute": {
       "developer": "Claude Code",
@@ -2276,7 +2278,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-is-a-black-hole-20261111",
       "kind": "original",
-      "sourceRevision": "329170ff91d7d9b299a4e660d44022c26843910f",
+      "sourceRevision": "ca9db42acbc9d0582e8711f1b23a3d899e5870dc",
       "scope": {
         "zh": "整篇长文从零编写：逃逸速度与史瓦西半径、黑洞的大小与密度、黑洞不会“吸”、相对论轨道、潮汐、引力时间膨胀、黑洞的影子、恒星 S2 与引力波",
         "en": "Whole essay written from scratch: escape speed and the Schwarzschild radius, size and density, why black holes don’t suck, relativistic orbits, tides, gravitational time dilation, the shadow, the star S2 and gravitational waves"
@@ -2284,14 +2286,14 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-11 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "earth/astronomy/what-is-a-black-hole/index.html",
       "originalSourceRevision": "6a6fe6c16a3fa04ada5ed612182206f61da32a18",
-      "previousSourceRevision": "3f2b4bb692309b247ef5fe296ddcf9579947c7be"
+      "previousSourceRevision": "329170ff91d7d9b299a4e660d44022c26843910f"
     },
     "how-vaccines-work": {
       "developer": "Claude Code",
       "edition": "claude-code-how-vaccines-work-20261111",
       "kind": "original",
-      "sourceRevision": "5bb1a866d36c4790b81dbc76890c0b17c4f92a53",
-      "previousSourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
+      "sourceRevision": "3449e1431fa4935f6849cbc5ff3e9dd294e77b28",
+      "previousSourceRevision": "5bb1a866d36c4790b81dbc76890c0b17c4f92a53",
       "scope": {
         "zh": "整篇长文从零编写：初次与二次免疫应答、防感染与防重症、疫苗效力、病例里的接种者比例、群体免疫所需接种率、保护消退与加强针",
         "en": "Whole essay written from scratch: primary and secondary immune responses, infection versus severe disease, vaccine efficacy, the vaccinated share of cases, the coverage needed for herd immunity, waning and boosters"
@@ -2742,14 +2744,14 @@
       "developer": "Claude Code",
       "edition": "claude-code-kepler-orbits-20261117",
       "kind": "original",
-      "sourceRevision": "ced3fff1cb9d3b955141a09b23680c9a92fb7ced",
+      "sourceRevision": "d8c2fe74bbd3a98c4a083855b6cf9f13cd2dceb1",
       "scope": {
         "zh": "整课由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-11-17 起取代本地址上的原版；2026-12-23 由 claude-opus-5-6 修订：新增三定律总述、火星算例、八大行星数据表和问答，标题和小标题重写",
         "en": "Whole lesson written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-11-17 it replaces the earlier lesson at this address; revised on 2026-12-23 by claude-opus-5-6: the statement of the three laws, the example for Mars, the table of eight planets and the questions are new, title and headings rewritten"
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition in 51e9f8bf8f92b58cc94540bfc552913d3b6d9192 (variants/claude-code/kepler-orbits/); promoted to this address in 408201ac6ddbe3007df7b669cbeaf4cbb4a3601c after the comparison in specs/reviews/lesson-version-choice-20261117.md; self-checked, then independently reviewed 2026-11-17 by a separate Claude Code session (same model), specs/reviews/site-template-phase3c-review-20261117.md; no human or cross-model review yet; revised 2026-12-23 by Claude Code (claude-opus-5-6), self-checked, that revision has had no independent review yet",
       "path": "earth/astronomy/kepler-orbits/index.html",
-      "previousSourceRevision": "2afe5d0c47eda14c131a09b974e93b58bd2e058b"
+      "previousSourceRevision": "ced3fff1cb9d3b955141a09b23680c9a92fb7ced"
     },
     "acid-base-equilibrium": {
       "developer": "Claude Code",
@@ -2768,20 +2770,20 @@
       "developer": "Claude Code",
       "edition": "claude-code-bayes-diagnostics-20261117",
       "kind": "original",
-      "sourceRevision": "255e939b32ed3782c4296280a727d4ef0d46a044",
+      "sourceRevision": "2a881a7837977a1fc93673285445315363c26330",
       "scope": {
         "zh": "整课由 claude-opus-5-5 从零编写（2026-11-09 写在 variants/claude-code/bayes-diagnostics/），2026-11-17 起取代本地址上的原版",
         "en": "Whole lesson written from scratch by claude-opus-5-5 (in variants/claude-code/bayes-diagnostics/ on 2026-11-09); since 2026-11-17 it replaces the earlier lesson at this address"
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition in 185f4c6a52e867c5f0cc3231501f4e24a6b861cc (variants/claude-code/bayes-diagnostics/); promoted to this address in a3a44e7d38c4b3e85f5c32fafe19d1f96d640eea after the comparison in specs/reviews/lesson-version-choice-20261117.md; self-checked, then independently reviewed 2026-11-17 by a separate Claude Code session (same model), specs/reviews/site-template-phase3c-review-20261117.md; no human or cross-model review yet",
       "path": "probability/inference/bayes-diagnostics/index.html",
-      "previousSourceRevision": "d999547106b14e69fd0b2d1847661837d80ff7dc"
+      "previousSourceRevision": "255e939b32ed3782c4296280a727d4ef0d46a044"
     },
     "how-a-chatbot-writes": {
       "developer": "Claude Code",
       "edition": "claude-code-how-a-chatbot-writes-20261118",
       "kind": "original",
-      "sourceRevision": "dd0d1ac5f472ef22d8af13e4e9ffca1a20fff786",
+      "sourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
       "scope": {
         "zh": "整篇长文从零编写：把字切成 token、只看前一个 token 的计数、多看几个 token、词向量、注意力、温度与截断采样、用梯度下降训练、把各部分串成生成循环并对比真实模型的规模、用聊天 AI 时的三个问题",
         "en": "Whole essay written from scratch: cutting text into tokens, counting with one previous token, looking at more tokens, word vectors, attention, temperature and truncated sampling, training by gradient descent, the generation loop and the scale of real models, three questions for using a chat AI"
@@ -2789,7 +2791,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) and finished on 2026-11-18; the English copy was translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-11-18 by a separate Claude Code session (claude-opus-5-5) and revised accordingly, with the review completed by a third session (same model; cross-model review pending). See the page BRIEF.md and specs/reviews/how-a-chatbot-writes-review-20261118.md.",
       "path": "computing/ml/how-a-chatbot-writes/index.html",
       "originalSourceRevision": "5f65e9f30759267d9ea380bf8d4beb56fdee3d6a",
-      "previousSourceRevision": "249637eaecf3e01b3b8acb7333386a7845df66a9"
+      "previousSourceRevision": "dd0d1ac5f472ef22d8af13e4e9ffca1a20fff786"
     },
     "what-a-frontier-model-takes": {
       "developer": "Claude Code",
@@ -2864,8 +2866,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-one-rate-moves-everything-20261118",
       "kind": "original",
-      "sourceRevision": "07a21b1bc9d36fb46f425c2f9a865d4e913fffb0",
-      "previousSourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7",
+      "sourceRevision": "3834ce1f4940350cbc3598b6ed089728675d82d7",
+      "previousSourceRevision": "07a21b1bc9d36fb46f425c2f9a865d4e913fffb0",
       "scope": {
         "zh": "整篇长文从零编写：折现、债券与久期、收益率曲线与倒挂记录、预期与期限溢价、央行怎样钉住隔夜利率、泰勒规则与 r*、新凯恩斯三方程模型、股票与房价、汇率与套利交易、零利率之后、r − g、2026 年底各大央行的位置、读加息新闻的五个问题",
         "en": "Whole essay written from scratch: discounting, bonds and duration, the yield curve and its inversion record, expectations and the term premium, how a central bank pins the overnight rate, the Taylor rule and r*, the three-equation New Keynesian model, stocks and house prices, exchange rates and the carry trade, after rates reach zero, r − g, where the major central banks stand at the end of 2026, five questions for rate-hike news"
@@ -2878,7 +2880,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-atoms-stick-together-20261118",
       "kind": "original",
-      "sourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7",
+      "sourceRevision": "a9d66d99d477acfe9f1070c5e1ce0f1793b9da35",
       "scope": {
         "zh": "整篇长文从零编写：箱中粒子与动能、H₂⁺ 化学键、往轨道里填电子与休克尔方法、从共价到离子与马德隆常数、能带、分子形状、分子间的弱力与分子动力学、结构决定性质、蛋白质折叠、2026 年 11 月的前沿、看到一样东西时问的四件事",
         "en": "Whole essay written from scratch: a particle in a box and kinetic energy, the H₂⁺ bond, filling orbitals and the Hückel method, from covalent to ionic and the Madelung constant, energy bands, molecular shape, weak forces between molecules and molecular dynamics, structure deciding properties, protein folding, the frontier in November 2026, four questions to ask of a material"
@@ -2886,7 +2888,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-fable-5-2) directly in the Markdown site template; the English text was translated by claude-haiku-5-5; reviewed independently on 2026-11-18 by a second Claude Code instance (claude-fable-5-2). See the page BRIEF.md and specs/reviews/why-atoms-stick-together-review-20261119.md.",
       "path": "chemistry/matter/why-atoms-stick-together/index.html",
       "originalSourceRevision": "351003c0230ce2ca5f99d400317319bc1c8ca8af",
-      "previousSourceRevision": "351003c0230ce2ca5f99d400317319bc1c8ca8af"
+      "previousSourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7"
     },
     "what-quantum-computers-do": {
       "developer": "Claude Code",
@@ -3108,8 +3110,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-when-buyers-cant-see-quality-20261125",
       "kind": "original",
-      "sourceRevision": "06aed3d795378ad45f8fe3517666f13dd664ab9a",
-      "previousSourceRevision": "eb3e3c3446db7c4256a43279ef7d2dc1ffad199e",
+      "sourceRevision": "9c9370aac3e8374b4b93846b4bd168d9e56b1ed8",
+      "previousSourceRevision": "bc22e841454c67292b6ee389f29b2b87b3e0308a",
       "scope": {
         "zh": "整篇长文从零编写：风险厌恶与确定性等价、风险池化、柠檬市场与逆向选择、保险的死亡螺旋与强制参保、免赔额菜单与筛选、信号、道德风险与自付比例、信贷配给、信用分、大数据定价与参保规则的前沿",
         "en": "Whole essay written from scratch: risk aversion and the certainty equivalent, risk pooling, the market for lemons and adverse selection, the insurance death spiral and mandates, deductible menus and screening, signalling, moral hazard and co-pays, credit rationing, credit scores, the frontier of data-driven pricing and enrolment rules"
@@ -3153,8 +3155,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-sets-an-exchange-rate-20261202",
       "kind": "original",
-      "sourceRevision": "6b34b72b074f57cdc99f9299db8adc0ba629f342",
-      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "9c9370aac3e8374b4b93846b4bd168d9e56b1ed8",
+      "previousSourceRevision": "6b34b72b074f57cdc99f9299db8adc0ba629f342",
       "scope": {
         "zh": "整篇长文从零编写：汇率是一种价格与国际收支、巨无霸指数与购买力平价、实际汇率、利率平价与远期、汇率超调、套息交易与崩盘、不可能三角、用储备守固定汇率、外币债与资产负债表效应、人民币中间价与有管理的浮动、美元为什么是世界货币、2026 年底的去美元化证据、读汇率新闻的方法",
         "en": "Whole essay written from scratch: the exchange rate as a price and the balance of payments, the Big Mac index and purchasing-power parity, the real exchange rate, interest parity and forwards, overshooting, the carry trade and its crashes, the impossible trinity, defending a peg with reserves, foreign-currency debt and balance-sheet effects, the renminbi fixing and managed float, why the dollar is the world's currency, the de-dollarisation evidence at the end of 2026, reading an exchange-rate headline"
@@ -3183,8 +3185,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-some-countries-got-rich-20261202",
       "kind": "original",
-      "sourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074",
-      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "5aa906ce07e5672c176c6e996b8d238ec82b41d7",
+      "previousSourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074",
       "scope": {
         "zh": "整篇长文从零编写：增长率的复利、生产函数与边际回报递减、索洛模型与稳态、条件收敛、增长核算与 TFP、想法的非竞争性与内生增长、学习曲线与光伏、东亚和中国的追赶与中等收入陷阱、AI 的任务模型与哈尔滕定理、J 曲线与最早的证据、2026 年 11 月的前沿、读到“生产率要起飞了”时问的五个问题",
         "en": "Whole essay written from scratch: compounding growth rates, the production function and diminishing returns, the Solow model and the steady state, conditional convergence, growth accounting and TFP, non-rival ideas and endogenous growth, learning curves and solar power, East Asian and Chinese catch-up and the middle-income trap, the AI task model and Hulten's theorem, the J-curve and the earliest evidence, the frontier in November 2026, five questions to ask when productivity is said to be about to take off"
@@ -3198,7 +3200,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-makes-prices-rise-20261202",
       "kind": "original",
-      "sourceRevision": "6b34b72b074f57cdc99f9299db8adc0ba629f342",
+      "sourceRevision": "9c9370aac3e8374b4b93846b4bd168d9e56b1ed8",
       "scope": {
         "zh": "整篇长文从零编写：货币数量论、需求冲击与供给冲击、菲利普斯曲线、通胀预期与锚定、工资–物价螺旋、财政与铸币税、通缩与债务通缩、日本和中国的长期低通胀、恶性通胀、2021–2026 年两轮通胀的分解、读物价新闻时问的五件事",
         "en": "Whole essay written from scratch: the quantity theory of money, demand and supply shocks, the Phillips curve, inflation expectations and anchoring, the wage–price spiral, fiscal policy and seigniorage, deflation and debt deflation, long low inflation in Japan and China, hyperinflation, decomposing the 2021–2026 inflations, five questions to ask about price news"
@@ -3207,7 +3209,7 @@
       "path": "economics/macro/what-makes-prices-rise/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking unavailable",
-      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c"
+      "previousSourceRevision": "6b34b72b074f57cdc99f9299db8adc0ba629f342"
     },
     "who-pays-a-tariff": {
       "developer": "Claude Code",
@@ -3318,8 +3320,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-a-few-firms-win-20261202",
       "kind": "original",
-      "sourceRevision": "c5df553be69e6d15268dd47c342fe5ba81aa37ca",
-      "previousSourceRevision": "81cf137c6e5097c55c010dd24d99d2ed9767b4dc",
+      "sourceRevision": "5aa906ce07e5672c176c6e996b8d238ec82b41d7",
+      "previousSourceRevision": "8e0a110d6d1d316589d2a007f8834b34dfc97866",
       "scope": {
         "zh": "整篇长文从零编写：定价权：卖家为什么故意少卖；成本结构决定市场能容下几家；几家之间：数量竞争、价格竞争和差异化；进入：一个市场能养活几家；网络效应：用的人越多越值钱；两个标准的赛跑：小事件决定大结果；双边平台：为什么一边免费；数据与学习：越用越好，就会越来越大吗；捆绑、纵向一体化与自我优待；赢家通吃不是必然；怎么测量市场势力；前沿在哪：AI 这一摞生意；读懂一条反垄断新闻",
         "en": "Whole essay written from scratch: Pricing Power: Why a Seller Holds Back Output; Cost Structure Sets How Many Firms Fit; Among a Few Firms: Quantity, Price, and Differentiation; Entry: How Many Firms a Market Can Support; Network Effects: More Valuable as More People Use It; Two Standards Racing: Small Events Decide Big Outcomes; Two-Sided Platforms: Why One Side Is Free; Data and Learning: Does Getting Better Always Make You Bigger?; Tying, Vertical Integration, and Self-Preferencing; Winner-Take-All Is Not Inevitable; How Market Power Is Measured; Where the Frontier Is: The AI Stack; How to Read an Antitrust Headline"
@@ -3333,7 +3335,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-makes-a-stablecoin-stable-20261202",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "3834ce1f4940350cbc3598b6ed089728675d82d7",
       "scope": {
         "zh": "整篇长文从零编写：什么东西算钱；一笔付款怎样结清，跨境为什么又慢又贵；比特币是货币吗；稳定币：一家只做一件事的窄银行；挤兑：锚为什么会断；没有储备的“稳定币”：UST 的死亡螺旋；发行人靠什么赚钱；央行数字货币：数字人民币和支付宝有什么不同；规则：GENIUS 法案、MiCA 和香港《稳定币条例》；前沿在哪：2026 年 11 月；收尾：遇到一种“新钱”，问五件事",
         "en": "Whole essay written from scratch: What counts as money; How a payment settles, and why cross-border payments are slow and costly; Is bitcoin money?; Stablecoins: a narrow bank that does one thing; Runs: why the anchor can break; Stablecoins with no reserves: the UST death spiral; How issuers make money; Central bank digital currencies: how the e-CNY differs from Alipay; Rules: the GENIUS Act, MiCA and Hong Kong's Stablecoins Ordinance; The frontier: where things stand in November 2026; Closing: five questions for any \"new money\""
@@ -3342,7 +3344,7 @@
       "path": "economics/money/what-makes-a-stablecoin-stable/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking default",
-      "previousSourceRevision": "e9cae1a72f81c5c808b081fd943d7f459f7fe4d7"
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c"
     },
     "how-long-will-the-money-last": {
       "developer": "Claude Code",
@@ -3393,8 +3395,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-travels-through-empty-space-20261202",
       "kind": "original",
-      "sourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
-      "previousSourceRevision": "355eeab40801c8129fee0cbc5e6141c28dae5b6b",
+      "sourceRevision": "ca9db42acbc9d0582e8711f1b23a3d899e5870dc",
+      "previousSourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
       "scope": {
         "zh": "整篇长文从零编写：真空里有东西：场；四条定律，和麦克斯韦补上的一项；波自己掉了出来；进了介质：慢下来，弹回去一部分；波是怎么被甩出来的：加速的电荷；波带着什么：能量、动量和方向；一条频谱，从无线电到伽马射线；大气只开了几扇窗；把信息放上去，再算它能传多远；把光关在玻璃丝里；口径决定清晰度：衍射和天线阵；前沿在哪（2026 年 11 月）；收尾：看任何一条无线或光链路，先问四件事",
         "en": "Whole essay written from scratch: Something Is in the Vacuum: Fields; Four Laws, and the Term Maxwell Added; The Wave Falls Out by Itself; Into a Material: Slower, and Partly Bounced Back; How a Wave Is Shaken Off: Accelerating Charges; What a Wave Carries: Energy, Momentum and Direction; One Spectrum, from Radio to Gamma Rays; The Atmosphere Opens Only a Few Windows; Putting Information On, and Working Out How Far It Goes; Holding Light Inside a Glass Thread; Aperture Decides Sharpness: Diffraction and Antenna Arrays; Where the Frontier Is (November 2026); Wrap-up: Four Questions to Ask First"
@@ -3468,8 +3470,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-we-forget-20261202",
       "kind": "original",
-      "sourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0",
-      "previousSourceRevision": "d999547106b14e69fd0b2d1847661837d80ff7dc",
+      "sourceRevision": "981b43c5901c00d955246a2ebe20bcff866c6758",
+      "previousSourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0",
       "scope": {
         "zh": "整篇长文从零编写：遗忘的形状；一条条都是指数，平均起来却不是；同样复习四次，分开比挤在一起好；隔多久最好，看你要记多久；越复习，间隔越长；记得越牢，复习越多；考自己，比再读一遍有用；觉得会了，不等于记住了；这些结论各有多可靠；下次要记住什么，先问三个问题",
         "en": "Whole essay written from scratch: The Shape of Forgetting; Each Memory Decays Exponentially, but the Average Does Not; Four Reviews Spaced Out Beat Four Crammed Together; How Long to Wait Depends on How Long You Need to Remember; Reviews Get Spaced Further Apart; The More You Remember, the More You Review; Testing Yourself Works Better Than Rereading; Feeling That You Know It Is Not the Same as Remembering It; How Reliable Each Conclusion Is; Before You Study Next Time, Ask Three Questions"
@@ -3513,8 +3515,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-we-know-what-causes-what-20261202",
       "kind": "original",
-      "sourceRevision": "6b981988f33e3d77365e9677fd61e112d34d19f0",
-      "previousSourceRevision": "2bc4d61d344469e75051a04d64ce29dd320177a3",
+      "sourceRevision": "e2dd14564e38cd18d8c2feec9bbe18985a7ead98",
+      "previousSourceRevision": "0b8ccf0b52ffd7420282d3076d19fdc65528d587",
       "scope": {
         "zh": "整篇长文从零编写：相关从哪里来；随机分组为什么管用；不能做实验时：前后对比加对照组；借一个只影响原因的变量；门槛两边的人；实验多大才够，结论能重复吗；前沿在哪；收尾：读一条“研究发现”，问三件事",
         "en": "Whole essay written from scratch: Where Correlation Comes From; Why Random Assignment Works; When You Cannot Experiment: Before-and-After Plus a Control Group; Borrowing a Variable That Moves Only the Cause; People on Either Side of a Cut-Off; How Big a Study Must Be, and Do Results Replicate?; Where the Frontier Is; Wrap-up: Reading a \"Study Finds\" Headline, Three Questions"
@@ -3543,8 +3545,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-reactor-stays-critical-20261202",
       "kind": "original",
-      "sourceRevision": "3f2b4bb692309b247ef5fe296ddcf9579947c7be",
-      "previousSourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
+      "sourceRevision": "a9d66d99d477acfe9f1070c5e1ce0f1793b9da35",
+      "previousSourceRevision": "3f2b4bb692309b247ef5fe296ddcf9579947c7be",
       "scope": {
         "zh": "整篇长文从零编写：不稳定的原子核：衰变与半衰期；一个中子换两三个：链式反应和 k；中子要先慢下来：慢化与截面；不到百分之一的缓发中子，是全部的操作余地；温度升高，反应自己变弱；停堆之后还在发热；乏燃料和废料的时间尺度；前沿在哪（2026 年 12 月）：小型堆、第四代堆、建设成本；收尾：看到核电新闻，问三件事",
         "en": "Whole essay written from scratch: Unstable Nuclei: Decay and Half-Life; One Neutron In, Two or Three Out: The Chain Reaction and k; Neutrons Must Slow Down: Moderation and Cross Sections; Less Than One Per Cent of Neutrons Are Delayed, and They Give All the Room to Operate; Rising Temperature Weakens the Reaction by Itself; Still Hot After Shutdown; Spent Fuel and Waste: Time Scales; Where the Frontier Is (December 2026): SMRs, Generation IV and Construction Cost; Closing: Three Questions to Ask About Any Nuclear News"
@@ -3573,8 +3575,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-housing-costs-so-much-20261202",
       "kind": "original",
-      "sourceRevision": "04844b96a869659a0a68f9056e6d6f829ba29c72",
-      "previousSourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
+      "sourceRevision": "b1304fb8379129e2ebf9773e9430708f2beb1be0",
+      "previousSourceRevision": "04844b96a869659a0a68f9056e6d6f829ba29c72",
       "scope": {
         "zh": "整篇长文从零编写：房价是地价加造价；供给能不能跟上；买和租怎么比：使用成本与租售比；利率和信贷怎样推房价；人口与结构：需求从哪来；房子同时是住处和资产；前沿在哪（2026 年 12 月）；读一条房价新闻时问的五件事",
         "en": "Whole essay written from scratch: House price = land + construction; Can supply keep up?; Buying vs renting: user cost and the price-to-rent ratio; How interest rates and credit push house prices; Population and structure: where demand comes from; A house is both a home and an asset; Where the frontier lies (December 2026); Five questions to ask when reading a house-price story"
@@ -3588,8 +3590,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-small-choices-become-big-patterns-20261202",
       "kind": "original",
-      "sourceRevision": "fbf2fea3ebd71e4330fa4e65161678110adada0f",
-      "previousSourceRevision": "04844b96a869659a0a68f9056e6d6f829ba29c72",
+      "sourceRevision": "5aa906ce07e5672c176c6e996b8d238ec82b41d7",
+      "previousSourceRevision": "73e95831e709ac6f479cef73f025c2661e769478",
       "scope": {
         "zh": "整篇长文从零编写：稍微偏好一点，就分成两片；多少人先做我才跟：阈值与雪崩；六个人就能连到任何人；少数节点连着大多数：枢纽从哪来；你的朋友比你朋友多；东西在网络上怎么传；前沿在哪（2026 年 12 月）：在几千万人身上做实验；收尾：看到“爆红”和“突然”，问三件事",
         "en": "Whole essay written from scratch: A slight preference is enough to split the city in two; How many must go first before I follow: thresholds and cascades; Six people to anyone; A few nodes link to most: where hubs come from; Your friends have more friends than you; How things spread on a network; Where the frontier is (December 2026): experiments on tens of millions of people; Wrap-up: when something goes viral or suddenly tips, ask three questions"
@@ -3618,8 +3620,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-a-few-words-do-most-of-the-work-20261202",
       "kind": "original",
-      "sourceRevision": "81cf137c6e5097c55c010dd24d99d2ed9767b4dc",
-      "previousSourceRevision": "2450f3665cc94a2b4657c226cb43c649b2a72d01",
+      "sourceRevision": "981b43c5901c00d955246a2ebe20bcff866c6758",
+      "previousSourceRevision": "81cf137c6e5097c55c010dd24d99d2ed9767b4dc",
       "scope": {
         "zh": "整篇长文从零编写：第二名是第一名的一半；读得越多，新词来得越慢；常用的词为什么短；一句话里有多少是多余的；猴子打字也有齐夫律：什么解释才算解释；从词到词元：模型怎么切；前沿在哪（2026 年 12 月）：每秒多少比特，每字多少比特；收尾：看到一条直线，问三件事",
         "en": "Whole essay written from scratch: The second word is half the first; The more you read, the slower new words come; Why common words are short; How much of a sentence is redundant; Monkey typing also gives Zipf's law: what counts as an explanation; From words to tokens: how models cut text; Where the frontier is (December 2026): bits per second, bits per character; Closing: when you see a straight line, ask three questions"
@@ -3648,8 +3650,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-weather-is-forecast-20261202",
       "kind": "original",
-      "sourceRevision": "b44f18b59e51f52ae5a0f364c034febebff53ca4",
-      "previousSourceRevision": "73a5e1219b22ecde35940f49e4d17e308bd56bbf",
+      "sourceRevision": "201d6edad19053cd1e5bf51820e02138a3de941f",
+      "previousSourceRevision": "b44f18b59e51f52ae5a0f364c034febebff53ca4",
       "scope": {
         "zh": "整篇长文从零编写：风为什么绕着低压转；冷暖空气相遇的地方；把大气切成格子往前算；今天的天气到底是什么样：把观测揉进模型；差之毫厘：可预报的期限；算五十遍：集合预报与「降水概率 70%」；台风的能量从哪来；前沿在哪（2026 年 12 月）：机器学习预报模型和传统模型",
         "en": "Whole essay written from scratch: Why wind circles a low; Where warm and cold air meet; Cutting the atmosphere into grid cells and stepping it forward; What the weather is right now: blending observations into the model; Small errors, large differences: the predictability limit; Running fifty times: ensemble forecasts and “70% chance of rain”; Where a typhoon gets its energy; Where the frontier is (December 2026): machine-learning weather models and traditional ones"
@@ -3693,8 +3695,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-we-choose-badly-20261202",
       "kind": "original",
-      "sourceRevision": "06aed3d795378ad45f8fe3517666f13dd664ab9a",
-      "previousSourceRevision": "731d53ceeea461614611faf37b48357710209eb5",
+      "sourceRevision": "2a881a7837977a1fc93673285445315363c26330",
+      "previousSourceRevision": "bc22e841454c67292b6ee389f29b2b87b3e0308a",
       "scope": {
         "zh": "整篇长文从零编写：第一个数字会拖住后面的估计；今天的一块钱和明天的一块钱：不一致的耐心；不选也是一种选；钱在心里分了账户；觉得自己有九成把握的时候；容易想到的就觉得常见；哪些结论站住了：重复实验之后；前沿在哪；收尾：下次做选择之前",
         "en": "Whole essay written from scratch: The first number drags the estimate; Today's money and tomorrow's money: inconsistent patience; Not choosing is also a choice; Money gets split into mental accounts; Feeling 90% sure; What comes to mind easily feels common; Which findings survived: after the replications; Where the frontier is; Wrap-up: before your next choice"
@@ -3753,8 +3755,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-children-melt-down-20261210",
       "kind": "original",
-      "sourceRevision": "6b981988f33e3d77365e9677fd61e112d34d19f0",
-      "previousSourceRevision": "e1c9a89fcfab0f3af801e62821648f86525c4299",
+      "sourceRevision": "e2dd14564e38cd18d8c2feec9bbe18985a7ead98",
+      "previousSourceRevision": "6b981988f33e3d77365e9677fd61e112d34d19f0",
       "scope": {
         "zh": "整篇长文从零编写：一次崩溃的解剖；多久算常见：一条长尾巴；情绪来得快，刹车长得慢；先靠大人：静止脸实验；不同步是常态，要紧的是修回来；天生的差别：气质；大人怎么回应，证据说了什么；饿了、困了、要换场了：触发条件；哪些说法站住了；前沿在哪；在家里这意味着什么",
         "en": "Whole essay written from scratch: The anatomy of a meltdown; How long is usual: a long tail; Feelings come fast, the brakes grow slowly; Leaning on the adult: the still-face experiment; Out of step is normal; what matters is getting back; Born different: temperament; How adults respond, and what the evidence says; Hungry, tired, time to go: triggers; Which claims held up; Where the frontier is; What this means at home"
@@ -3768,8 +3770,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-discipline-that-works-20261210",
       "kind": "original",
-      "sourceRevision": "5b65da322361d2e14c7ad470037f5bd71a748b8b",
-      "previousSourceRevision": "e1c9a89fcfab0f3af801e62821648f86525c4299",
+      "sourceRevision": "e2dd14564e38cd18d8c2feec9bbe18985a7ead98",
+      "previousSourceRevision": "5b65da322361d2e14c7ad470037f5bd71a748b8b",
       "scope": {
         "zh": "整篇长文从零编写：为什么罚看起来有效，夸看起来没用；行为跟着后果走：匹配律；强制循环：两个人互相训练；偶尔让一次步，最难改；一个效应有多大：读懂 d = 0.33；打屁股的证据；又暖又有规矩：权威型教养，和“管”；父母课程里哪些成分起作用；哪些说法站住了；前沿在哪；在家里，这意味着什么",
         "en": "Whole essay written from scratch: Why Punishment Seems to Work and Praise Seems to Backfire; Behaviour Follows Its Consequences: the Matching Law; The Coercion Cycle: Two People Training Each Other; Giving In Now and Then Is the Hardest Habit to Break; How Big Is an Effect? Reading d = 0.33; The Evidence on Spanking; Warm and Firm: Authoritative Parenting, and Guan; Which Parts of Parenting Programmes Do the Work; Which Claims Held Up; Where the Frontier Is; What This Means at Home"
@@ -3783,8 +3785,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-children-learn-to-talk-20261210",
       "kind": "original",
-      "sourceRevision": "1c4a523cec3422c61d0e7e65ea6f4356befe78e9",
-      "previousSourceRevision": "7bcfe9d3146e25b2698cf73ba19a18a5899a83b6",
+      "sourceRevision": "981b43c5901c00d955246a2ebe20bcff866c6758",
+      "previousSourceRevision": "638ccdf55f221d468bc686b0c0aeb95a692bf52e",
       "scope": {
         "zh": "整篇长文从零编写：一串没有空格的声音；先收窄，再精通；第一个词到词汇爆发；差别有多大才算正常；听到多少话，重要吗；两种语言一起学；学汉语的孩子；窗口什么时候关；哪些说法站住了；前沿在哪；在家里这意味着什么",
         "en": "Whole essay written from scratch: A Stream of Sound with No Spaces; Narrowing First, Then Mastery; From First Word to Word Spurt; How Much Variation Is Normal?; Does the Amount of Talk Matter?; Learning Two Languages at Once; Children Learning Chinese; When Does the Window Close?; Which Claims Held Up; Where Is the Frontier?; What This Means at Home"
@@ -4017,7 +4019,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-we-go-along-20261210",
       "kind": "original",
-      "sourceRevision": "2bc4d61d344469e75051a04d64ce29dd320177a3",
+      "sourceRevision": "d96ce39544674d6f8fe38fd792aa07e1b666dd85",
       "scope": {
         "zh": "整篇长文从零编写：明明看得出别人错了，为什么还是跟着说",
         "en": "Whole essay written from scratch: Why We Go Along with Others"
@@ -4026,7 +4028,7 @@
       "path": "psychology/social/why-we-go-along/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "76138855a6c098816d24cea983a3504b2cb0a685"
+      "previousSourceRevision": "2bc4d61d344469e75051a04d64ce29dd320177a3"
     },
     "why-the-industrial-revolution-started-in-britain": {
       "developer": "Claude Code",
@@ -4107,7 +4109,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-cooking-times-vary-20261210",
       "kind": "original",
-      "sourceRevision": "0836bf565f0c032a1b68cdf077decba81cccaeb4",
+      "sourceRevision": "8e0a110d6d1d316589d2a007f8834b34dfc97866",
       "scope": {
         "zh": "整篇长文从零编写：一块肉要煮多久",
         "en": "Whole essay written from scratch: How Long Food Takes to Cook"
@@ -4116,7 +4118,7 @@
       "path": "food/cooking/why-cooking-times-vary/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "49cb613b85826475ec329958bb6b86b85c07cd67"
+      "previousSourceRevision": "0836bf565f0c032a1b68cdf077decba81cccaeb4"
     },
     "how-machines-agree": {
       "developer": "Claude Code",
@@ -4185,7 +4187,7 @@
         "zh": "整篇长文从零编写：药是怎么起作用的",
         "en": "Whole essay written from scratch: How Drugs Work"
       },
-      "originalAuthorship": "written in zh and en (gemini-4-hydrogen) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "originalAuthorship": "written in zh and en (gemini-4-hydrogen) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md; one sentence that links to how-bacteria-beat-antibiotics added by a Claude Code registrar session on 2026-12-24 (commit 3449e1431)",
       "path": "health/medicine/how-drugs-work/index.html",
       "model": "gemini-4-hydrogen",
       "thinking": "thinking medium"
@@ -4222,7 +4224,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-fewer-babies-20261210",
       "kind": "original",
-      "sourceRevision": "c473aa0229fe369fcb15a1681746bb35ca25ca34",
+      "sourceRevision": "73e95831e709ac6f479cef73f025c2661e769478",
       "scope": {
         "zh": "整篇长文从零编写：人口为什么会变少、变老",
         "en": "Whole essay written from scratch: Why Populations Shrink and Age"
@@ -4230,14 +4232,15 @@
       "originalAuthorship": "written in zh and en (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "society/population/why-fewer-babies/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "c473aa0229fe369fcb15a1681746bb35ca25ca34"
     },
     "why-planes-fly": {
       "developer": "Claude Code",
       "edition": "claude-code-why-planes-fly-20261222",
       "kind": "original",
-      "sourceRevision": "5d00cfe7d79dfbdd250c813d0d53072661453e8c",
-      "previousSourceRevision": "2b9024342e30924334ce588a2adc1a09818a0087",
+      "sourceRevision": "201d6edad19053cd1e5bf51820e02138a3de941f",
+      "previousSourceRevision": "5d00cfe7d79dfbdd250c813d0d53072661453e8c",
       "scope": {
         "zh": "整篇长文从零编写：机翼上面的空气为什么更快？常见解释错在哪；升力是怎么产生的：压强差，还是把空气往下推？；是什么让上表面的空气更快？；飞机为什么会失速？；飞机的阻力从哪来？；机翼为什么要做得又细又长？；发动机全停了，飞机还能飞多远？；喷气发动机的推力从哪来？；飞机能飞多远？；未来的飞机会是什么样？（2026）；坐在窗边能看到什么？",
         "en": "Whole essay written from scratch: Why does air move faster over a wing? The usual answer is wrong; How do wings generate lift: pressure difference, or pushing air down?; What makes the air above a wing faster?; Why do planes stall?; What causes drag on an airplane?; Why are airplane wings long and thin?; How far can a plane glide without engines?; How do jet engines produce thrust?; How far can a plane fly on its fuel?; What will planes look like in the future? (2026); What can you see from a window seat?"
@@ -4281,8 +4284,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-the-immune-system-decides-20261223",
       "kind": "original",
-      "sourceRevision": "5bb1a866d36c4790b81dbc76890c0b17c4f92a53",
-      "previousSourceRevision": "ed5fbf64d1c239982e30066c2cf18b10eb17a572",
+      "sourceRevision": "3449e1431fa4935f6849cbc5ff3e9dd294e77b28",
+      "previousSourceRevision": "5bb1a866d36c4790b81dbc76890c0b17c4f92a53",
       "scope": {
         "zh": "整篇长文从零编写：免疫系统是怎么工作的？；没见过的病毒，免疫系统怎么认得出？；一百多段基因，怎么造得出上亿种抗体？；免疫系统为什么不攻击自己的身体？；生病时，为什么淋巴结会肿？；抗体为什么会越打越准？；发炎和发烧到底在干什么？；为什么会过敏？；自身免疫病是怎么来的？；免疫学的前沿在做什么？；血常规里的白细胞各在数什么？",
         "en": "Whole essay written from scratch: How does the immune system work?; How does the immune system recognise a new virus?; How can a few genes make billions of antibodies?; Why doesn’t the immune system attack your own body?; Why do lymph nodes swell when you are sick?; Why do antibodies get better over time?; What are inflammation and fever for?; What causes allergies?; What causes autoimmune disease?; What is new in immunology?; What do white blood cell counts measure?"
@@ -4386,8 +4389,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-languages-change-20261223",
       "kind": "original",
-      "sourceRevision": "2450f3665cc94a2b4657c226cb43c649b2a72d01",
-      "previousSourceRevision": "c22656029301291d80839a45a2d9ff4ad4e05d97",
+      "sourceRevision": "0b8ccf0b52ffd7420282d3076d19fdc65528d587",
+      "previousSourceRevision": "2450f3665cc94a2b4657c226cb43c649b2a72d01",
       "scope": {
         "zh": "整篇长文从零编写：唐诗用今天的音为什么不押韵？；发音变化是乱变的吗？；没有录音，怎么知道古人怎么说话？；一个新说法是怎么传开的？；新说法赢了，是因为更好，还是因为运气？；语法词是从哪里来的？；声调是怎么长出来的？；方言和语言的界线在哪里？；能用词汇算出两种语言哪年分家吗？；网络和 AI 会让语言变得更快吗？（2026 年 12 月）；怎样听出两种话之间的对应规律？",
         "en": "Whole essay written from scratch: Why don't old poems rhyme any more?; Is sound change random?; How do we know how people spoke before recordings?; How does a new word or pronunciation spread?; Do new forms win because they are better, or by luck?; Where do grammar words come from?; How do languages get tones?; What is the difference between a language and a dialect?; Can words tell us when two languages split?; Are the internet and AI changing language faster? (December 2026); How can you hear the patterns between two languages?"
@@ -4401,8 +4404,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-stars-live-and-die-20261223",
       "kind": "original",
-      "sourceRevision": "3f2b4bb692309b247ef5fe296ddcf9579947c7be",
-      "previousSourceRevision": "646440dcf26bad4a0f54f93106ab34962bdf61a9",
+      "sourceRevision": "d8c2fe74bbd3a98c4a083855b6cf9f13cd2dceb1",
+      "previousSourceRevision": "3f2b4bb692309b247ef5fe296ddcf9579947c7be",
       "scope": {
         "zh": "整篇长文从零编写：恒星是怎么形成的？一团撑不住自己的冷气体；恒星靠什么撑住自己？引力往里压，压强往外顶；为什么越重的恒星越短命？；赫罗图怎么看？一张恒星的人口普查；氢烧完了会怎样？红巨星；太阳最后会变成什么？白矮星；大质量恒星为什么烧到铁就停？；超新星是什么？一次塌缩变成的爆炸；你身上的元素从哪来？；关于恒星，还有哪些事不知道？（2026）；抬头看星星的颜色，能知道什么？",
         "en": "Whole essay written from scratch: How are stars formed? A cold cloud that cannot hold itself up; What holds a star up? Gravity in, pressure out; Why do massive stars die young?; How do you read the Hertzsprung–Russell diagram?; What happens when a star runs out of hydrogen? The red giant; What will happen to the Sun? The white dwarf; Why do massive stars stop at iron?; What is a supernova? A collapse that turns into an explosion; Where do the elements in your body come from?; What do we still not know about stars? (2026); What can you tell from the colour of a star?"
@@ -4416,8 +4419,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-the-brain-divides-its-work-20261223",
       "kind": "original",
-      "sourceRevision": "0ebb193467fa840faf13184c90ba46642b2839e7",
-      "previousSourceRevision": "d42ccffa2270c2ef560241676c878a011d3038ff",
+      "sourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
+      "previousSourceRevision": "0ebb193467fa840faf13184c90ba46642b2839e7",
       "scope": {
         "zh": "整篇长文从零编写：大脑各个区域分别管什么？；大脑受伤，为什么会丢掉某一样本事？；怎样才能证明两件事归两处管？；大脑里真的有一张身体地图吗？；大脑地图会改吗？失去一根手指以后；左脑管逻辑，右脑管创意，是真的吗？；切断左右脑的连接，会变成两个人吗？；彩色脑图上的亮点，量的到底是什么？；拿起一杯水，要动用大脑的多少地方？；前沿：连接图谱和脑机接口（2026）；看到“科学家发现大脑某区管某事”，该怎么读？",
         "en": "Whole essay written from scratch: What are the main parts of the brain and their functions?; Why does brain damage take away one particular ability?; How can you prove that two abilities depend on different parts of the brain?; Is there really a map of the body in the brain?; Can the brain rewire itself? What happens after losing a finger; Left brain vs right brain: is the difference real?; What happens if you cut the connection between left and right brain?; How does fMRI work, and what do the coloured spots measure?; How many parts of the brain does it take to pick up a glass of water?; The frontier: connectomes and brain–computer interfaces (2026); “Scientists find the brain area for X”: how should you read that?"
@@ -4461,8 +4464,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-evolution-works-20261223",
       "kind": "original",
-      "sourceRevision": "6b981988f33e3d77365e9677fd61e112d34d19f0",
-      "previousSourceRevision": "2da1a2e1736d3261ef66be929f926874166662fa",
+      "sourceRevision": "3449e1431fa4935f6849cbc5ff3e9dd294e77b28",
+      "previousSourceRevision": "6b981988f33e3d77365e9677fd61e112d34d19f0",
       "scope": {
         "zh": "整篇长文从零编写：进化需要什么才会发生？；变异从哪里来？；一点点优势要多少代才能传开？；没有选择，也会进化吗？；一个物种怎么变成两个？；人是猴子变的吗？；眼睛这么复杂，怎么一步步来？；有什么证据证明进化？；关于进化，最常见的五个误解；生物学家还在争什么？；听到“为了……而进化”，怎么改写？",
         "en": "Whole essay written from scratch: What does evolution need in order to happen?; Where do new genetic differences come from?; How long does a small advantage take to spread?; Genetic drift vs natural selection: can evolution happen without selection?; What is speciation? How one species becomes two; Did humans evolve from monkeys?; How could something as complex as the eye evolve?; What is the evidence for evolution?; Five common misconceptions about evolution; What do biologists still disagree about?; How to rewrite “it evolved in order to…”"
@@ -4506,8 +4509,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-causes-tides-20261223",
       "kind": "original",
-      "sourceRevision": "b44f18b59e51f52ae5a0f364c034febebff53ca4",
-      "previousSourceRevision": "994212df1d755dca419970ad2cf67548d7c1d30d",
+      "sourceRevision": "d8c2fe74bbd3a98c4a083855b6cf9f13cd2dceb1",
+      "previousSourceRevision": "b44f18b59e51f52ae5a0f364c034febebff53ca4",
       "scope": {
         "zh": "整篇长文从零编写：潮汐是什么力引起的？不是拉力，是拉力的差；背着月亮的那一面，为什么也涨潮？；为什么一天有两次涨潮，每天还晚五十分钟？；大潮和小潮有什么区别？；海里真的有两个水包吗？；为什么有的地方一天只涨一次潮？；为什么芬迪湾潮差那么大，钱塘江会有涌潮？；潮汐表是怎么算出来的？；月亮正在远离地球吗，一天会变长吗？；前沿：潮汐能，还有哪些没弄清楚？；去海边之前，怎么读潮汐表？",
         "en": "Whole essay written from scratch: What force causes tides? Not the pull, but the difference in pull; Why is there a high tide on the side facing away from the Moon?; Why are there two high tides a day, and why 50 minutes later each day?; Spring tide vs neap tide: what is the difference?; Are there really two tidal bulges in the ocean?; Why do some places have only one high tide a day?; Why are the Bay of Fundy tides so high, and what makes a tidal bore?; How do tide tables work?; Is the Moon moving away, and are days getting longer?; Tidal energy and open questions: what is still being worked out?; How do you read a tide table before going to the beach?"
@@ -4536,8 +4539,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-arguments-work-20261223",
       "kind": "original",
-      "sourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0",
-      "previousSourceRevision": "dd0d1ac5f472ef22d8af13e4e9ffca1a20fff786",
+      "sourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
+      "previousSourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0",
       "scope": {
         "zh": "整篇长文从零编写：什么是论证？前提、结论，和中间那一步；有效、真、可靠，有什么区别？；“如果……那么……”的四种用法，哪两种靠不住？；所有、有些、没有：怎么用三个圆圈检查？；演绎和归纳有什么区别？大多数论证是在加分；常见的逻辑谬误有哪些？什么时候它们不算错？；稻草人谬误是什么？先把对方的话说强；滑坡谬误是什么？什么时候真的会滑下去？；偷换概念和循环论证错在哪里？；机器会检查论证吗？2026 年的前沿；怎样分析一篇文章的论证？拆一份倡议书",
         "en": "Whole essay written from scratch: What is an argument? Premises, a conclusion, and the step between; Valid vs sound: what is the difference?; Which “if … then” arguments are valid?; All, some, none: how do you test a syllogism with a Venn diagram?; Deductive vs inductive: what if an argument only makes things likely?; What are the most common logical fallacies, and when are they not mistakes?; What is a straw man argument, and what is steelmanning?; Slippery slope fallacy: when does the slope really slip?; What is equivocation, and what is wrong with circular reasoning?; Can AI check an argument? The frontier in 2026; How do you analyse an argument in a text? Take a letter apart"
@@ -4551,8 +4554,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-probability-fools-us-20261223",
       "kind": "original",
-      "sourceRevision": "c10ed77cc695abb8a1ae5ebb5e6073e230f1a083",
-      "previousSourceRevision": "1ba99b81c471e164fd76a663b2a139167aa28c2c",
+      "sourceRevision": "ae4c4ff0f54f1f28099d5a2b868f4d2cf4af3568",
+      "previousSourceRevision": "c10ed77cc695abb8a1ae5ebb5e6073e230f1a083",
       "scope": {
         "zh": "整篇长文从零编写：三门问题：为什么换门更好？；如果主持人不知道车在哪，还该换吗？；为什么那么多人觉得是一半一半？；伯特兰的箱子：看见一枚金币，另一枚也是金的吗？；男孩女孩悖论：两个孩子都是男孩的机会有多大？；生日悖论：为什么只要 23 个人？；真实的生日并不均匀，23 还对吗？；百万分之一的巧合，为什么天天发生？；随机的结果，为什么看起来不随机？；人真的不擅长概率吗？2026 年还在争什么；遇到一道新的概率题，该怎么想？",
         "en": "Whole essay written from scratch: Monty Hall problem explained: why is it better to switch?; What if Monty Hall doesn’t know where the car is?; Why do so many people think it is 50/50?; Bertrand’s box paradox: you see a gold coin. Is the other one gold?; Boy or girl paradox: what is the chance that both children are boys?; Birthday paradox explained: why are 23 people enough?; Real birthdays are not spread evenly. Is it still 23?; Why do one-in-a-million coincidences happen every day?; Why do random results look streaky?; Are people really bad at probability? What is still disputed in 2026; How do you solve a new probability puzzle? Five steps"
@@ -4566,8 +4569,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-sleep-does-20261223",
       "kind": "original",
-      "sourceRevision": "255e939b32ed3782c4296280a727d4ef0d46a044",
-      "previousSourceRevision": "d999547106b14e69fd0b2d1847661837d80ff7dc",
+      "sourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
+      "previousSourceRevision": "255e939b32ed3782c4296280a727d4ef0d46a044",
       "scope": {
         "zh": "整篇长文从零编写：睡眠分哪几个阶段？；一个睡眠周期是 90 分钟吗？；深度睡眠和快速眼动睡眠有什么区别？；手表测的深度睡眠准吗？；睡觉真的能帮助记忆吗？；睡觉时大脑真的在“洗澡”吗？；每晚只睡六小时，两周后会怎样？；一天睡几个小时最好？深度睡眠要多久才够？；睡得少真的会让人生病、短命吗？；人为什么要睡觉？；睡不好怎么办，什么时候该看医生？",
         "en": "Whole essay written from scratch: What Are the Stages of Sleep?; How Long Is a Sleep Cycle? Is It 90 Minutes?; Deep Sleep vs REM Sleep: What Is the Difference?; How Accurate Are Sleep Trackers?; Does Sleep Help You Remember?; Does Your Brain Really Wash Itself While You Sleep?; What Happens If You Sleep Six Hours a Night for Two Weeks?; How Much Sleep Do You Need, and How Much Deep Sleep?; Does Too Little Sleep Make You Ill or Shorten Your Life?; Why Do We Sleep?; What to Do If You Sleep Badly, and When to See a Doctor"
@@ -4581,7 +4584,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-compound-interest-20261223",
       "kind": "original",
-      "sourceRevision": "0196134b1edb0d5ecf87055b9bf5d37b4c87b15c",
+      "sourceRevision": "73e95831e709ac6f479cef73f025c2661e769478",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-23 起取代本地址上的原版；平息贷款和每年存钱两部分来自原版（Claude Sonnet）",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-23 it replaces the earlier lesson at this address, from which the flat-rate loan and yearly-saving sections come (Claude Sonnet)"
@@ -4590,7 +4593,7 @@
       "path": "investment/rates/compound-interest/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "ff394b9ffae4026798294ac6507b3f48862dc2b4"
+      "previousSourceRevision": "0196134b1edb0d5ecf87055b9bf5d37b4c87b15c"
     },
     "combustion-triangle": {
       "developer": "Claude Code",
@@ -4641,7 +4644,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-latitude-longitude-20261223",
       "kind": "original",
-      "sourceRevision": "c9961ccdcc2c8dc21eee845ceb5a24ab692a70ba",
+      "sourceRevision": "ca9db42acbc9d0582e8711f1b23a3d899e5870dc",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；城市间大圆距离与地图直线的对比取自原版（Claude Sonnet）的内容，重新计算",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the comparison of real and flat-map distances between cities follows the earlier lesson (Claude Sonnet) and was recomputed"
@@ -4650,13 +4653,13 @@
       "path": "earth/geo/latitude-longitude/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "521eee65202a6c8a1bd38d161462206bbfd337a9"
+      "previousSourceRevision": "c9961ccdcc2c8dc21eee845ceb5a24ab692a70ba"
     },
     "markov-chains": {
       "developer": "Claude Code",
       "edition": "claude-code-markov-chains-20261223",
       "kind": "original",
-      "sourceRevision": "a33e2920145da52c0a093853b38f874c6a31a8a1",
+      "sourceRevision": "0b8ccf0b52ffd7420282d3076d19fdc65528d587",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；天气算例和赌徒破产两节取自原版（Claude Sonnet）的内容，重新编写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the weather example and the gambler’s ruin follow the earlier lesson (Claude Sonnet) and were rewritten"
@@ -4665,13 +4668,13 @@
       "path": "probability/stochastic/markov-chains/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "a2ee14b1cb8b4acbb7570f525cccbcabadbe4202"
+      "previousSourceRevision": "a33e2920145da52c0a093853b38f874c6a31a8a1"
     },
     "water-cycle": {
       "developer": "Claude Code",
       "edition": "claude-code-water-cycle-20261223",
       "kind": "original",
-      "sourceRevision": "784ce65863c6d9ccd485fc031c749457b2543f6e",
+      "sourceRevision": "9a99367e389f41dda96d2fa8f055b815be2f025e",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；“温度怎样影响水循环”一节取自原版（Claude Sonnet）的题目，重新编写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the section on temperature takes up a question of the earlier lesson (Claude Sonnet) and was rewritten"
@@ -4680,13 +4683,13 @@
       "path": "earth/climate/water-cycle/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "d02d258434690a62697c59d398ea7edd59b7417e"
+      "previousSourceRevision": "8e0a110d6d1d316589d2a007f8834b34dfc97866"
     },
     "seasons-orbit": {
       "developer": "Claude Code",
       "edition": "claude-code-seasons-orbit-20261223",
       "kind": "original",
-      "sourceRevision": "b9f2607e2bb261ac24daaef1792776c5ec21f6a9",
+      "sourceRevision": "d8c2fe74bbd3a98c4a083855b6cf9f13cd2dceb1",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；这个地址上原来的一课由 Claude Sonnet 编写，步骤相同",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the earlier lesson at this address, by Claude Sonnet, had the same steps"
@@ -4695,7 +4698,7 @@
       "path": "earth/astronomy/seasons-orbit/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "ee9fbae1cd08533ab74092bcb407632b7db7997f"
+      "previousSourceRevision": "b9f2607e2bb261ac24daaef1792776c5ec21f6a9"
     },
     "why-spicy-is-not-a-taste": {
       "developer": "Claude Code",
@@ -4716,8 +4719,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-farming-began-20261223",
       "kind": "original",
-      "sourceRevision": "2da1a2e1736d3261ef66be929f926874166662fa",
-      "previousSourceRevision": "6446f1ae724b3086f38ce77bd402bea25854413f",
+      "sourceRevision": "5aa906ce07e5672c176c6e996b8d238ec82b41d7",
+      "previousSourceRevision": "73e95831e709ac6f479cef73f025c2661e769478",
       "scope": {
         "zh": "整篇长文从零编写：人类什么时候开始种地，我们又怎么知道？；种地比采集更轻松吗？；是气候变化让人开始种地的吗？；野草是怎么变成庄稼的？；为什么只有少数动植物被驯化？；水稻起源于哪里，农业又在哪些地方独立出现？；农业是不是一个错误：它让人更不健康了吗？；既然不一定更好，为什么不回头？；农业是怎么传开的：人走过去，还是主意传过去？；新石器革命的原因：五种解释，各差哪一块？；还有什么没有答案？",
         "en": "Whole essay written from scratch: When Did Humans Start Farming, and How Do We Know?; Was Farming Easier Than Hunting and Gathering?; Did Climate Change Cause Farming?; How Did Wild Plants Become Crops?; Why Were So Few Plants and Animals Domesticated?; Where Did Farming Begin, and Where Does Rice Come From?; Was Agriculture a Mistake? Did Farming Make People Less Healthy?; Why Didn't People Go Back to Foraging?; How Did Farming Spread: Did Farmers Move, or Ideas?; What Caused the Neolithic Revolution? Five Explanations; What Do We Still Not Know About the Origins of Agriculture?"
@@ -4731,8 +4734,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-we-believe-wrong-things-20261223",
       "kind": "original",
-      "sourceRevision": "5aeb2fe75e4a20d19104aac0a977b250b4d22f43",
-      "previousSourceRevision": "2bc4d61d344469e75051a04d64ce29dd320177a3",
+      "sourceRevision": "d96ce39544674d6f8fe38fd792aa07e1b666dd85",
+      "previousSourceRevision": "5aeb2fe75e4a20d19104aac0a977b250b4d22f43",
       "scope": {
         "zh": "整篇长文从零编写：确认偏误是什么？先玩一局 2-4-6；四张卡片：为什么想不到去翻那张能推翻的？；面对同一份证据，两边为什么还是谈不拢？；聪明人是不是更会骗自己？；为什么听多了就觉得是真的？；为什么事后总觉得“我早就知道”？；达克效应是什么？原论文里没有那座“愚昧之山”；达克效应是真的吗，还是统计造成的？；纠正错误信息，会适得其反吗？；能不能提前打预防针？AI 又带来了什么？；怎样克服确认偏误？什么办法有用，有多大用？",
         "en": "Whole essay written from scratch: What is confirmation bias? Start with a round of 2-4-6; The Wason card task: why don’t we turn the card that could prove us wrong?; Why do two sides read the same evidence and still disagree?; Are smart people better at fooling themselves?; Why does hearing something often make it feel true?; Hindsight bias: why does it feel as if we knew it all along?; What is the Dunning–Kruger effect? There is no “Mount Stupid” in the paper; Is the Dunning–Kruger effect real, or a statistical artifact?; Does correcting misinformation backfire?; Can prebunking protect us, and which side is AI on?; How to overcome confirmation bias: what works, and by how much?"
@@ -4746,8 +4749,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-science-decides-20261223",
       "kind": "original",
-      "sourceRevision": "dd9491aeddb14b8d1b7448f542f7615450553161",
-      "previousSourceRevision": "b96a03db2dc2191846d8f48cdb777b5cfc40a51d",
+      "sourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
+      "previousSourceRevision": "dd9491aeddb14b8d1b7448f542f7615450553161",
       "scope": {
         "zh": "整篇长文从零编写：可证伪性是什么意思？；理论为什么永远不能被证明？；预测错了，理论就该扔掉吗？；为什么冒险的预测说对了更有分量？；简单的理论更可能是对的吗？；什么是范式转移？；科学和伪科学怎么区分？；科学共识算不算证据？；科学家为什么会错很久？；重复危机之后，科学在怎么改？；听到一个新说法，该问哪五个问题？",
         "en": "Whole essay written from scratch: What does falsifiability mean?; Why can a theory never be proved?; If a prediction fails, is the theory wrong?; Why is a risky prediction worth more?; Is a simpler theory more likely to be true?; What is a paradigm shift?; Science vs pseudoscience: where is the line?; Does scientific consensus count as evidence?; Why can scientists be wrong for so long?; What has changed since the replication crisis?; What five questions should you ask about a new claim?"
@@ -4776,8 +4779,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-calendars-keep-time-20261223",
       "kind": "original",
-      "sourceRevision": "994212df1d755dca419970ad2cf67548d7c1d30d",
-      "previousSourceRevision": "eb7975967e590d1f3e53f6a0052f228bbce4ca56",
+      "sourceRevision": "73e95831e709ac6f479cef73f025c2661e769478",
+      "previousSourceRevision": "994212df1d755dca419970ad2cf67548d7c1d30d",
       "scope": {
         "zh": "整篇长文从零编写：为什么要有闰年？因为一年多出不到四分之一天；为什么 12 个月凑不成一年？；九月为什么叫 September？月份名字的来历；1582 年消失的十天是怎么回事？；伊斯兰历为什么每年提前十一天左右？；希伯来历怎样让逾越节总在春天？；农历的初一是怎么定的？大月小月谁说了算；二十四节气是怎么来的？它是太阳的刻度；为什么有闰月？闰几月是怎么定的；还有什么没定下来？闰秒、远日期和统一的伊斯兰历；农历生日怎么算？换算器和用法",
         "en": "Whole essay written from scratch: Why do we have leap years? Because a year has almost a quarter of a day left over; Why don’t 12 lunar months make a year?; Why is September the ninth month? How the months got their names; What happened to the ten lost days of 1582?; Why does Ramadan move about 11 days earlier each year?; How does the Hebrew calendar keep Passover in spring?; Is the Chinese calendar a lunar calendar? How its months begin; What are the 24 solar terms? Marks on the Sun’s path; How is the Chinese leap month chosen?; What is still unsettled? Leap seconds, far-off dates and a shared Islamic calendar; How do I find my Chinese calendar birthday? A converter"
@@ -4791,8 +4794,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-ocean-currents-work-20261223",
       "kind": "original",
-      "sourceRevision": "b44f18b59e51f52ae5a0f364c034febebff53ca4",
-      "previousSourceRevision": "fa5193b26c135abe7e0aa97437ccb605bf94ec22",
+      "sourceRevision": "201d6edad19053cd1e5bf51820e02138a3de941f",
+      "previousSourceRevision": "b44f18b59e51f52ae5a0f364c034febebff53ca4",
       "scope": {
         "zh": "整篇长文从零编写：洋流是怎么形成的？风往前推，水却往旁边走；大洋里为什么有五个大圈？；黑潮和湾流为什么又窄又急？；冷而咸的水为什么会往下沉？；海水走一圈要多久？湾流让欧洲变暖了吗？；上升流为什么能养出大渔场？；正常年份的太平洋是什么样？；厄尔尼诺是什么意思，和拉尼娜有什么区别？；北大西洋的环流会不会突然停下？；前沿：洋流和厄尔尼诺，还有哪些没弄清？；怎么看懂“今年有厄尔尼诺”的新闻？",
         "en": "Whole essay written from scratch: What causes ocean currents? The wind pushes, and the water goes sideways; Why does the ocean have five great circles?; Why are the Gulf Stream and the Kuroshio so narrow and fast?; Why does cold, salty water sink?; How long does the ocean conveyor take, and does the Gulf Stream warm Europe?; Why does upwelling make great fishing grounds?; What does the Pacific look like in a normal year?; What is El Niño, and how is it different from La Niña?; Could the Atlantic circulation suddenly stop?; The frontier: what is still unknown about currents and El Niño?; How do you read a headline that says “El Niño is here”?"
@@ -4821,8 +4824,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-strangers-cooperate-20261223",
       "kind": "original",
-      "sourceRevision": "06aed3d795378ad45f8fe3517666f13dd664ab9a",
-      "previousSourceRevision": "76138855a6c098816d24cea983a3504b2cb0a685",
+      "sourceRevision": "73e95831e709ac6f479cef73f025c2661e769478",
+      "previousSourceRevision": "06aed3d795378ad45f8fe3517666f13dd664ab9a",
       "scope": {
         "zh": "整篇长文从零编写：占便宜更划算，为什么还有人合作？；还会再见面，结果会有什么不同？；以牙还牙是什么策略？它为什么赢了？；一次误会之后，以牙还牙会怎样？；你没见过我，为什么肯帮我？；大家凑钱，为什么越凑越少？；允许罚人，合作就能保住吗？；公地悲剧是什么意思？公地一定会毁掉吗？；哪些实验站住了，哪些没有？；现在还在争什么？；怎样设计一个让人愿意合作的规则？",
         "en": "Whole essay written from scratch: Why do people cooperate when cheating pays better?; What changes if you will meet again?; What is the tit for tat strategy, and why did it win?; What happens to tit for tat when someone makes a mistake?; Why would someone who has never met me help me?; Why does giving fade in public goods games?; Does punishment keep cooperation going?; What is the tragedy of the commons, and is it inevitable?; Which cooperation experiments held up?; What are researchers still arguing about?; How do you design rules people want to follow?"
@@ -4851,8 +4854,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-search-engines-rank-pages-20261223",
       "kind": "original",
-      "sourceRevision": "c5df553be69e6d15268dd47c342fe5ba81aa37ca",
-      "previousSourceRevision": "81cf137c6e5097c55c010dd24d99d2ed9767b4dc",
+      "sourceRevision": "d96ce39544674d6f8fe38fd792aa07e1b666dd85",
+      "previousSourceRevision": "c5df553be69e6d15268dd47c342fe5ba81aa37ca",
       "scope": {
         "zh": "整篇长文从零编写：文章发布以后会发生什么；搜索引擎怎样发现新网页；网页抓取了，为什么没被收录；搜索引擎怎样找到含有这些词的网页；关键词怎样变成分数：手算一次 BM25；没有写那个词，为什么也能被搜到；对上了的网页，怎样排出先后；哪些排名因素有证据，哪些只是传说；排名第一能拿到多少点击，标题有多大作用；AI 答案放在搜索结果上面，改变了什么；我的网页卡在哪一步：一张自查清单",
         "en": "Whole essay written from scratch: What happens after you publish a page?; How do search engines find a new page?; Why is my page crawled but not indexed?; How does a search engine find pages with your words?; How is a page scored? BM25 worked out by hand; Why can a page be found without the exact words?; How are matching pages put in order?; Which ranking factors have evidence, and which are myths?; How many clicks does the first result get, and does the title matter?; What do AI answers above the search results change?; Where is my page stuck? A checklist"
@@ -4896,8 +4899,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-can-children-wait-20261223",
       "kind": "original",
-      "sourceRevision": "e1c9a89fcfab0f3af801e62821648f86525c4299",
-      "previousSourceRevision": "562f07aba43fa5baea1c04739913d3097cddc488",
+      "sourceRevision": "e2dd14564e38cd18d8c2feec9bbe18985a7ead98",
+      "previousSourceRevision": "e1c9a89fcfab0f3af801e62821648f86525c4299",
       "scope": {
         "zh": "整篇长文从零编写：棉花糖实验本来在测什么？；棉花糖实验真的预测了人生吗？；更大的研究发现了什么？；什么时候不等下去才合理？；孩子信不信大人，有多要紧？；孩子几岁才会等？；为什么有的孩子等得久？；自控力能练出来吗？；关于自控力，哪些说法站住了？；研究的前沿在哪？；在家里能做什么？",
         "en": "Whole essay written from scratch: What was the marshmallow test really testing?; Does the marshmallow test predict success in life?; What did the bigger marshmallow study find?; When does it make sense not to wait?; Does a child's trust in the adult matter?; At what age can children wait?; Why can some children wait longer than others?; Can self-control be trained?; Which claims about self-control held up?; Where is the research going?; How can you help a child wait?"
@@ -4941,8 +4944,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-projects-run-late-20261223",
       "kind": "original",
-      "sourceRevision": "0ebb193467fa840faf13184c90ba46642b2839e7",
-      "previousSourceRevision": "731d53ceeea461614611faf37b48357710209eb5",
+      "sourceRevision": "b1304fb8379129e2ebf9773e9430708f2beb1be0",
+      "previousSourceRevision": "0ebb193467fa840faf13184c90ba46642b2839e7",
       "scope": {
         "zh": "整篇长文从零编写：估计都很公道，为什么加起来还是晚？；为什么一个团队晚了，所有人都要等？；什么是关键路径？它为什么会变？；什么是规划谬误？人估时间到底偏多少？；一天的活，为什么要等一星期？；项目超期超支有多常见？多少项目会失败？；是估错了，还是故意报低？；给延期的项目加人，会更晚吗？；哪些办法真的有用？参考类预测和小步交付；还有哪些事情没有弄清楚？；下一次做计划，可以怎么做？",
         "en": "Whole essay written from scratch: Why do projects take longer than planned, even with fair estimates?; Why does one late team hold up everyone?; What is the critical path, and why does it move?; What is the planning fallacy, and how far off are people?; Why does a one-day job take a week when another team does it?; How often do projects overrun, and what share of projects fail?; Are the estimates mistakes, or lies?; Does adding people to a late project make it later?; What actually helps? Reference class forecasting and smaller steps; What is still not known about project delays?; What can you do with your next plan?"
@@ -4956,8 +4959,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-online-ads-pay-a-page-20261223",
       "kind": "original",
-      "sourceRevision": "c5df553be69e6d15268dd47c342fe5ba81aa37ca",
-      "previousSourceRevision": "4754a9d8fe9ea9c55d3e3759ae6b8503decae58a",
+      "sourceRevision": "bc22e841454c67292b6ee389f29b2b87b3e0308a",
+      "previousSourceRevision": "c5df553be69e6d15268dd47c342fe5ba81aa37ca",
       "scope": {
         "zh": "整篇长文从零编写：打开网页的一瞬间，广告位是怎么卖掉的；谁在出价，凭什么出这个价；按点击付钱和按展示付钱，怎么放在一起比；赢了的人付自己的出价，还是付第二名的价；搜索结果页上的几个广告位怎么排；底价定多高才合适；广告主花一块钱，网站拿到几毛；同样一千次浏览，收入为什么差这么多；跟踪、拦截和作弊，各让谁付出代价；还没有答案的问题；怎样估一张页面能赚多少：给范围，不给数字",
         "en": "Whole essay written from scratch: How is an ad slot sold while the page loads?; Who bids for an ad slot, and how do they choose a price?; How do you compare paying per click with paying per view?; First-price or second-price: what does the winner pay?; How do Google's search ad auctions sell several slots at once?; How high should a floor price be?; How much of an advertiser's dollar reaches the publisher?; How much do 1,000 page views earn, and why does it vary so much?; What do tracking, ad blocking and invalid clicks cost, and whom?; What is still unknown about online ads?; How do you estimate what a page could earn? A range, not a number"
@@ -5001,8 +5004,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-performance-ratings-go-wrong-20261223",
       "kind": "original",
-      "sourceRevision": "5aeb2fe75e4a20d19104aac0a977b250b4d22f43",
-      "previousSourceRevision": "9fc65da64cb786709b56258f42183dd4f75300af",
+      "sourceRevision": "26c0eb14f89c7478475e19105fc0851055373eed",
+      "previousSourceRevision": "5aeb2fe75e4a20d19104aac0a977b250b4d22f43",
       "scope": {
         "zh": "整篇长文从零编写：为什么换个主管，分数就不一样？；什么是光环效应？一个优点会照亮全部吗？；两个主管给同一个人打分，有多一致？；今年第一，明年为什么掉下来？；员工的表现，是钟形还是少数人包办？；强制分布公平吗？每组真的必须有人垫底？；末位淘汰能让队伍变强吗？；评分里有性别和群体的偏见吗？；彼得原理是真的吗？最好的员工会是好经理吗？；什么办法真能让评分更准？能准多少？；还不知道什么？可以做什么？",
         "en": "Whole essay written from scratch: Why do different managers rate the same person differently?; What is the halo effect in performance reviews?; How much do two managers agree? Inter-rater reliability; Why does this year's top performer slip next year?; Does employee performance follow a bell curve?; Is forced ranking fair? Must every team have a worst performer?; Does rank and yank work? Evidence on firing the bottom 10%; Are performance reviews biased by gender or race?; Is the Peter principle true? Do the best workers make good managers?; What makes performance ratings more accurate, and by how much?; What is still unknown, and what can you do about your review?"
@@ -5046,8 +5049,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-negotiation-works-20261223",
       "kind": "original",
-      "sourceRevision": "06aed3d795378ad45f8fe3517666f13dd664ab9a",
-      "previousSourceRevision": "96f0a434a73791978bdc2ca5d4c5b20a39a9c027",
+      "sourceRevision": "ae4c4ff0f54f1f28099d5a2b868f4d2cf4af3568",
+      "previousSourceRevision": "06aed3d795378ad45f8fe3517666f13dd664ab9a",
       "scope": {
         "zh": "整篇长文从零编写：BATNA 是什么？谈不成的时候你会怎样？；什么是可能成交的区间（ZOPA）？；中间的空当怎么分？纳什讨价还价解说了什么？；最后通牒博弈：人为什么会拒绝白给的钱？；谈判要不要先开价？；几件事一起谈，为什么两边都能多得？；明明有得谈，为什么还会谈崩？；谈工资时，女性真的更少开口吗？；哪些谈判技巧真的有用？说谎算技巧吗？；不同文化的人，谈判方式不同吗？；还有什么不知道？谈之前可以写下什么？",
         "en": "Whole essay written from scratch: What is a BATNA, and what happens if you don't agree?; What is the zone of possible agreement (ZOPA)?; How should the gap be split? What does the Nash bargaining solution say?; The ultimatum game: why do people turn down free money?; Should you make the first offer in a negotiation?; Why can negotiating several issues at once help both sides?; Why do negotiations fail when a deal was possible?; Do women really negotiate their pay less?; Which negotiation tactics actually work? Is lying one of them?; Do people from different cultures negotiate differently?; What is still unknown, and what can you write down beforehand?"
@@ -5061,7 +5064,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-relativity-20261223",
       "kind": "original",
-      "sourceRevision": "d0dfa96caa21dcabbe3f0cde164ce54c25d31b8e",
+      "sourceRevision": "ca9db42acbc9d0582e8711f1b23a3d899e5870dc",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；两条公设、飞船算例、γ 数值表、双生子和速度相加的直接答案、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the two postulates, the spaceship example, the table of γ, the direct answers on the twins and on adding speeds and the questions are new, by claude-opus-5-6"
@@ -5069,13 +5072,14 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (8d16569c70fa08dc1f47c90fa8ea38f265f32346, variants/claude-code/relativity/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which added the two postulates, a worked example, a table of the Lorentz factor, direct answers and questions; self-checked, no independent review yet",
       "path": "physics/modern/relativity/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
+      "previousSourceRevision": "d0dfa96caa21dcabbe3f0cde164ce54c25d31b8e"
     },
     "logistic-growth": {
       "developer": "Claude Code",
       "edition": "claude-code-logistic-growth-20261223",
       "kind": "original",
-      "sourceRevision": "e0135caff3c5e4b9c9693358370bbe743ce1b8bb",
+      "sourceRevision": "5aa906ce07e5672c176c6e996b8d238ec82b41d7",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；S 形与 J 形对照表、算例、阶段表和问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the comparison of S-curve and J-curve, the worked example, the table of phases and the questions are new, by claude-opus-5-6"
@@ -5083,7 +5087,8 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (95a55055eef9d8e068707f4bf168f877296f74e6, variants/claude-code/logistic-growth/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which added a comparison of the S-curve and the J-curve, a worked example, a table of phases and questions; self-checked, no independent review yet",
       "path": "biology/ecology/logistic-growth/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
+      "previousSourceRevision": "0b8ccf0b52ffd7420282d3076d19fdc65528d587"
     },
     "auction-basics": {
       "developer": "Claude Code",
@@ -5131,7 +5136,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-kalman-20261223",
       "kind": "original",
-      "sourceRevision": "f4f27045b4fdc58426098faee1db35ef332d7ef5",
+      "sourceRevision": "ca9db42acbc9d0582e8711f1b23a3d899e5870dc",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；定义、数值算例、四步手算表、与移动平均和指数平滑的对比（取自原版的内容，重新计算）、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the definition, the worked example, the four steps by hand, the comparison with averaging (a subject of the earlier lesson, computed again) and the questions are new, by claude-opus-5-6"
@@ -5139,7 +5144,158 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (4d8b26a5aed677171b6b623ccc1aa3c68bfa89cc, variants/claude-code/kalman/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which added a definition, a worked example, four steps by hand, a comparison with moving averages and exponential smoothing after the earlier lesson, and questions; self-checked, no independent review yet",
       "path": "signal/control/kalman/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
+      "previousSourceRevision": "f4f27045b4fdc58426098faee1db35ef332d7ef5"
+    },
+    "how-gps-finds-you": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-gps-finds-you-20261223",
+      "kind": "original",
+      "sourceRevision": "ca9db42acbc9d0582e8711f1b23a3d899e5870dc",
+      "previousSourceRevision": "0ba2030d48577a89ff30c6eb7436537c9e824847",
+      "scope": {
+        "zh": "整篇长文从零编写：GPS 是怎么定位的？；GPS 为什么需要四颗卫星？；信号比噪声还弱，手机怎么收到？；卫星挤在一边，误差为什么会放大？；GPS 的精度到底是多少米？；高楼之间，定位为什么会漂移？；GPS 真的需要相对论吗？每天错 11 公里是怎么回事？；室内和隧道里，手机靠什么定位？；卫星知道我在哪吗？信号能被干扰或伪造吗？；北斗和 GPS 有什么不同？还能更准吗？（2026 年 12 月）；手机定位漂移怎么办？",
+        "en": "Whole essay written from scratch: How does GPS work?; Why does GPS need 4 satellites?; How does a phone hear a signal weaker than the noise?; Why do bunched satellites make the error bigger?; How accurate is GPS?; Why is GPS wrong between tall buildings?; Does GPS really need relativity? Where does \"11 km a day\" come from?; How does your phone find you indoors and in tunnels?; Can GPS satellites track you? Can GPS be jammed or faked?; How do BeiDou, Galileo and GLONASS differ from GPS, and can they get better? (December 2026); What should you do when your location is wrong?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "tech/networks/how-gps-finds-you/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-a-home-language-gets-lost": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-a-home-language-gets-lost-20261223",
+      "kind": "original",
+      "sourceRevision": "981b43c5901c00d955246a2ebe20bcff866c6758",
+      "previousSourceRevision": "0b8ccf0b52ffd7420282d3076d19fdc65528d587",
+      "scope": {
+        "zh": "整篇长文从零编写：母语真的会忘光吗？；为什么孩子听得懂，却不肯用它回答？；为什么一上学就变了？；几岁离开最容易丢？大人也会忘吗？；要听多少才够？“30%”有根据吗？；兄弟姐妹和朋友，为什么比父母更有影响？；三代人之间，一门语言会丢掉多少？；汉语方言、威尔士语、爱尔兰语：别处怎么样？；两种语言放在一起，一定有一种会赢吗？；什么做法被证明有用？；一个家可以做什么？",
+        "en": "Whole essay written from scratch: Can you really forget your native language completely?; Why does my child understand but answer in the other language?; Why do children stop speaking it once school starts?; At what age is a first language easiest to lose? Do adults forget too?; How much exposure does a bilingual child need? Is \"30%\" real?; Why do siblings and friends matter so much?; How much of a heritage language is lost in three generations?; Why do languages die out? Chinese dialects, Welsh, Irish and Māori; When two languages compete, must one of them win?; What has been shown to help children keep a home language?; How can a family keep a home language?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "language/change/how-a-home-language-gets-lost/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "what-consciousness-is": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-consciousness-is-20261223",
+      "kind": "original",
+      "sourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
+      "previousSourceRevision": "4a43bf9bc1e304be64f88fd22eaf80c67c62188f",
+      "scope": {
+        "zh": "整篇长文从零编写：“意识”这个词是什么意思？；什么是意识的难问题？；怎么用实验研究意识？；没看见的东西，也会影响你吗？盲视和掩蔽；大脑比你先做决定吗？里贝特实验；意识的主要理论有哪些？；整合信息理论是什么？Φ 怎么算；两个对手理论面对面检验，结果怎样？；意识只是大脑活动吗？二元论、泛心论和错觉论；没有反应的病人，会不会还有意识？；动物有意识吗？人工智能会有意识吗？；看到“科学家解开意识之谜”，该问哪五个问题？",
+        "en": "Whole essay written from scratch: What does “consciousness” mean?; What is the hard problem of consciousness?; How can you study consciousness in an experiment?; Can you respond to something you never saw? Blindsight and masking; Does your brain decide before you do? The Libet experiment; What are the main theories of consciousness?; What is integrated information theory? Computing Φ; Two rival theories, one experiment: who won?; Is consciousness just brain activity? Dualism, panpsychism, illusionism; Can an unresponsive patient be aware?; Are animals conscious? Can AI be conscious?; “Scientists solve the mystery of consciousness”: five questions to ask"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "philosophy/mind/what-consciousness-is/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-prices-are-chosen": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-prices-are-chosen-20261223",
+      "kind": "original",
+      "sourceRevision": "2a881a7837977a1fc93673285445315363c26330",
+      "previousSourceRevision": "bc22e841454c67292b6ee389f29b2b87b3e0308a",
+      "scope": {
+        "zh": "整篇长文从零编写：公司到底怎么定价？；涨价一成，能走掉多少客人？；为什么总有基础版、标准版和专业版？；三个套餐的页面，中间那个真的最好卖吗？；打包卖为什么反而能多赚？；机票和酒店为什么一天一个价？；最后几个座位该卖多少钱？；标价 9.99 真的有用吗？；免费试用和自动续费，怎么会一直扣钱？；网站会给我看一个比别人贵的价吗？；没有数据的小店，怎么知道别人肯付多少？",
+        "en": "Whole essay written from scratch: How do companies really set prices?; How many customers can you lose if you raise the price 10%?; Why do so many products come in three versions?; Do three-tier pricing pages and the decoy effect work?; Why does bundling make more money?; Why are plane tickets so expensive one day and cheap the next?; How should the last few seats be priced?; Does charm pricing like $9.99 actually work?; Why do free trials and subscriptions keep charging you?; Do websites show different prices to different people?; How can a small seller find the right price?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "economics/markets/how-prices-are-chosen/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "why-some-things-go-viral": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-some-things-go-viral-20261223",
+      "kind": "original",
+      "sourceRevision": "2a881a7837977a1fc93673285445315363c26330",
+      "previousSourceRevision": "d96ce39544674d6f8fe38fd792aa07e1b666dd85",
+      "scope": {
+        "zh": "整篇长文从零编写：发出去的东西，多少有人转？；一次转发平均带来几次转发？；平均传不开，为什么偶尔也会爆？；火起来的，是接力还是大号推的？；同样的歌，换一个世界还会红吗？；什么样的内容让人想转？；假消息真的传得更快吗？；为什么有的事看一次不够？；能不能提前看出什么会火？；现在是谁决定你看到什么？；从爆款里能学到什么？",
+        "en": "Whole essay written from scratch: How many posts ever get shared?; How many new shares does one share bring?; Why does something explode if it fizzles on average?; Do things go viral person to person, or through big accounts?; Would the same song be a hit in another world?; What kind of content gets shared more?; Does false news really spread faster than the truth?; Why is seeing it once sometimes not enough?; Can you predict what will go viral?; Who decides what you see now?; What can you learn from viral hits?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "society/networks/why-some-things-go-viral/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "will-anyone-want-it": {
+      "developer": "Claude Code",
+      "edition": "claude-code-will-anyone-want-it-20261223",
+      "kind": "original",
+      "sourceRevision": "2a881a7837977a1fc93673285445315363c26330",
+      "previousSourceRevision": "f1cfcd35eabb98d8ff6a67b0831f307a46782b52",
+      "scope": {
+        "zh": "整篇长文从零编写：为什么人们说会买，最后却不买；用户访谈该问什么，朋友的意见能信几分；二十个人里没有一个买，说明什么；落地页、假门和预售，各测到了什么；测试说“有人要”，是真的有几成；A/B 测试要多少人，可以提早停吗；人很少时，该试很多想法，还是试准一个；“九成创业会失败”是真的吗，成功故事少了谁；精益创业的方法有用吗：随机实验怎么说；做出来之前，有什么是没法知道的；怎么验证一个想法：先写好什么结果算“没人要”",
+        "en": "Whole essay written from scratch: Why do people say they'll buy and then not buy?; What should you ask in a customer interview, and can you trust your friends?; Twenty people looked and nobody bought. What does that tell you?; What do landing pages, fake doors and pre-orders really measure?; If the test says yes, how likely is it to be right?; How many people does an A/B test need, and can you stop early?; With few visitors, should you test many ideas or one idea well?; Do nine in ten start-ups fail, and who is missing from the success stories?; Does the lean startup method work? What randomised trials found; What can't you know before you build it?; How do you validate an idea? Decide first what would count as “nobody wants it”"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "economics/markets/will-anyone-want-it/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-attachment-works": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-attachment-works-20261223",
+      "kind": "original",
+      "sourceRevision": "e2dd14564e38cd18d8c2feec9bbe18985a7ead98",
+      "previousSourceRevision": "ff6d37e608ba9e0419ecb69bcb585b249ad2a9cc",
+      "scope": {
+        "zh": "整篇长文从零编写：孩子为什么总要黏着大人？；黏人和独立，是反着来的吗？；陌生情境到底测的是什么？；不同国家的孩子，依恋不一样吗？；父母要多敏感，孩子才会安全？；依恋能预测孩子的将来吗？；小时候的依恋，会跟一辈子吗？；没有固定的人照顾，会怎样？；托班、老人带、哭着睡，会伤到依恋吗？；关于依恋，哪些说法站住了？；在家里，这意味着什么？",
+        "en": "Whole essay written from scratch: Why do young children cling to their parents?; Are clinginess and independence opposites?; What does the Strange Situation measure?; Is attachment different in different countries?; How sensitive do parents need to be?; Does attachment predict a child's future?; Does early attachment last a lifetime?; What happens when nobody stays?; Do day care, grandparents or sleep training harm attachment?; Which claims about attachment hold up?; What does this mean at home?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "childhood/mind/how-attachment-works/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "what-tests-measure": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-tests-measure-20261224",
+      "kind": "original",
+      "sourceRevision": "26c0eb14f89c7478475e19105fc0851055373eed",
+      "previousSourceRevision": "251bd7abda9a64720f7653832440dfe8dc6b0bb6",
+      "scope": {
+        "zh": "整篇长文从零编写：智商 100 是什么意思？；同一个人再测一次，会差多少？；“准”是什么意思？信度和效度；真有一个总的“聪明”吗？g 因素的争论；为什么人类的智商分数一代比一代高，最近又停了？；智商能提高吗？上学、刷题和补习的作用有多大；智商能预测成绩、工作和收入吗？；大五人格是什么，怎么数出来的？；MBTI 准吗？16 型人格为什么测两次不一样；测验被怎样误用过？公平是什么意思？；前沿：AI 做智商测验说明什么，手机能看出性格吗？（2026）；怎么读一份测评报告？",
+        "en": "Whole essay written from scratch: What does an IQ score of 100 mean?; How accurate is one IQ score? Taking the test twice; What makes a test accurate? Reliability and validity; Is there one general intelligence? The g factor debate; Why did IQ scores rise for a century, and why have some stopped? The Flynn effect; Can you raise your IQ? What schooling, practice and coaching do; Does IQ predict grades, job performance and income?; What are the Big Five personality traits, and where do they come from?; How accurate is the MBTI, and why does your type change?; How have intelligence tests been misused, and what is a fair test?; What happens when AI takes an IQ test? The frontier in 2026; How do you read a test report?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "psychology/individual/what-tests-measure/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-money-changed-shape": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-money-changed-shape-20261224",
+      "kind": "original",
+      "sourceRevision": "9c9370aac3e8374b4b93846b4bd168d9e56b1ed8",
+      "previousSourceRevision": "d586784707971c908d5d8398fe69e97ba2e88c88",
+      "scope": {
+        "zh": "整篇长文从零编写：货币是从以物易物来的吗？；人们为什么用贝壳、粮食和称重的白银当钱？；世界上最早的硬币是谁造的？；统治者怎么靠减成色赚钱？；劣币驱逐良币是什么意思，什么时候不成立？；世界上最早的纸币为什么出现在四川？；宋、元、明的纸币为什么都贬值了？；全世界的白银为什么流向中国？；金本位是怎么运作的？；不挂钩黄金以后，钱靠什么支撑？；人们凭什么相信一种钱？",
+        "en": "Whole essay written from scratch: Did Barter Come Before Money?; Why Did People Use Shells, Grain and Weighed Silver?; Who Made the First Coins?; How Did Rulers Gain by Thinning the Coinage?; What Is Gresham's Law, and When Does It Fail?; Why Did Paper Money Begin in Sichuan?; Why Did Song, Yuan and Ming Paper Money Fail?; Why Did the World's Silver Flow to China?; How Did the Gold Standard Work?; What Backs Money Now That Gold Is Gone?; What Makes People Trust Any Kind of Money?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "history/economy/how-money-changed-shape/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-tap-water-reaches-you": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-tap-water-reaches-you-20261224",
+      "kind": "original",
+      "sourceRevision": "9a99367e389f41dda96d2fa8f055b815be2f025e",
+      "previousSourceRevision": "8e0a110d6d1d316589d2a007f8834b34dfc97866",
+      "scope": {
+        "zh": "整篇长文从零编写：自来水从哪里来？；浑水放着，为什么不会自己变清？；砂粒之间的缝那么大，怎么拦得住细菌？；自来水怎么消毒？要加多少氯？；自来水为什么有氯味？；水塔有什么用？高楼怎么供水？；水管为什么会漏，为什么会“砰”地响？；从水厂到水龙头，还会出什么问题？；自来水能直接喝吗？；供水的前沿在哪里？；水发白、发黄、有味，怎么办？",
+        "en": "Whole essay written from scratch: Where does tap water come from?; Why doesn’t muddy water clear by itself?; How can sand catch things smaller than its gaps?; How is drinking water disinfected, and how much chlorine is needed?; Why does tap water smell like chlorine?; How do water towers work, and how does water reach tall buildings?; Why do water pipes leak, and why do they bang?; What can go wrong between the plant and the tap?; Is tap water safe to drink?; What is new in water supply?; Why is my tap water cloudy, brown or smelly, and what should I do?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "tech/water/how-tap-water-reaches-you/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     },
     "blackbody-radiation": {
       "developer": "Claude Code",
@@ -5173,7 +5329,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-density-20261224",
       "kind": "original",
-      "sourceRevision": "c1a21d7f0bf73095c24d7dbb832575434852f62d",
+      "sourceRevision": "8e0a110d6d1d316589d2a007f8834b34dfc97866",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；定义与算例、17 种物质的密度表、公式变形与单位换算表、各节直接答案、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the definition and example, the table of 17 materials, the table of formulas and conversions, the direct answers and the questions are new, by claude-opus-5-6"
@@ -5181,7 +5337,8 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (9f4ee340a1050ef6b1b8e608f6e7a13bbb592f6e, variants/claude-code/density/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a definition, a worked example, a table of 17 materials, a table of formulas and unit conversions, direct answers and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
       "path": "physics/matter/density/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)",
+      "previousSourceRevision": "c1a21d7f0bf73095c24d7dbb832575434852f62d"
     },
     "buoyancy-archimedes": {
       "developer": "Claude Code",
@@ -5299,7 +5456,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-food-web-20261224",
       "kind": "original",
-      "sourceRevision": "318de8f16a58487c27c680b8f42c4b53e65c2d3f",
+      "sourceRevision": "9a99367e389f41dda96d2fa8f055b815be2f025e",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；食物链与食物网的区别、营养级表、能量算例、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the comparison of chain and web, the table of trophic levels, the energy example and the questions are new, by claude-opus-5-6"
@@ -5307,7 +5464,8 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (5be143ece157f0560b0f4a2ef5c98e4ce3bfc8ab, variants/claude-code/food-web/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a comparison of food chain and food web, a table of trophic levels, an energy example and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
       "path": "biology/ecology/food-web/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)",
+      "previousSourceRevision": "318de8f16a58487c27c680b8f42c4b53e65c2d3f"
     },
     "isomers": {
       "developer": "Claude Code",
@@ -5392,6 +5550,156 @@
       "path": "chemistry/matter/molecular-shapes/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "how-courts-decide": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-courts-decide-20261224",
+      "kind": "original",
+      "sourceRevision": "ae4c4ff0f54f1f28099d5a2b868f4d2cf4af3568",
+      "previousSourceRevision": "81d130c925e38ea53b38bd3273acd020d7c502c0",
+      "scope": {
+        "zh": "整篇长文从零编写：法院判案，到底在判什么？；举证责任是什么？谁来证明？；“排除合理怀疑”要多确定？；目击者和口供可靠吗？；检察官谬误是什么？；大陆法系和英美法系有什么区别？；陪审团和合议庭，几个人一起判更准吗？；上诉和再审，在查什么？；认罪认罚与和解：为什么多数案子没有开庭？；换个法官，结果会不会不同？；冤案有多少？还有什么不知道？",
+        "en": "Whole essay written from scratch: What does a court actually decide?; What is the burden of proof, and who carries it?; How sure is \"beyond a reasonable doubt\"?; How reliable are eyewitnesses and confessions?; What is the prosecutor's fallacy?; Common law vs civil law: what is the difference?; Are juries and panels more accurate than one judge?; What do appeals and retrials check?; Plea bargains and settlements: why do most cases never go to trial?; Would a different judge have decided differently?; How many people are wrongly convicted, and what don't we know?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "society/law/how-courts-decide/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-religions-spread": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-religions-spread-20261224",
+      "kind": "original",
+      "sourceRevision": "73e95831e709ac6f479cef73f025c2661e769478",
+      "previousSourceRevision": "b69dd46f229d1af5ff373a7a47b8eb4c6b6b3610",
+      "scope": {
+        "zh": "整篇长文从零编写：世界主要宗教有哪些，各有多少人？；这些宗教是什么时候、从哪里开始的？；基督教在罗马帝国是怎么变多的？；人为什么会改信？常常从认识的人开始；佛教和伊斯兰教怎么沿着商路传开？；佛教是怎么传入中国的？；国家能让人改信吗？；宗教怎样跟着人搬家？；为什么有的宗教人数涨得快？；为什么有人离开，为什么有的宗教消失了？；还没弄清的事，和怎样读一张世界宗教地图",
+        "en": "Whole essay written from scratch: What Are the Largest Religions in the World?; When and Where Did the Major Religions Begin?; How Did Christianity Spread in the Roman Empire?; Why Do People Convert to a Religion? It Often Starts With People They Know; How Did Trade Routes Spread Buddhism and Islam?; How Did Buddhism Spread to China?; Did Conquest and Rulers Spread Religion?; How Does Migration Spread Religion?; Why Are Some Religions Growing Faster Than Others?; Why Do People Leave a Religion, and Why Do Some Disappear?; Open Questions, and How to Read a World Religion Map"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "society/religion/how-religions-spread/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-bacteria-beat-antibiotics": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-bacteria-beat-antibiotics-20261224",
+      "kind": "original",
+      "sourceRevision": "3449e1431fa4935f6849cbc5ff3e9dd294e77b28",
+      "previousSourceRevision": "fca0adfd1a5ac54544e082a42c1a3a4a9fce109b",
+      "scope": {
+        "zh": "整篇长文从零编写：细菌是什么，和病毒差在哪？；抗生素打的是细菌的哪几个地方？；耐药是用了药才产生的吗？；细菌靠什么躲过抗生素？；耐药基因怎么在细菌之间传？；为什么用药越多，耐药越多？；抗生素一定要吃完一个疗程吗？；医院、农场和河流，各占多少责任？；为什么新的抗生素这么少？；噬菌体能代替抗生素吗？还有哪些新办法？；拿到一张抗生素处方，该问什么？",
+        "en": "Whole essay written from scratch: What is the difference between bacteria and viruses?; What do antibiotics attack in bacteria?; Do antibiotics cause resistance, or was it there before?; How do bacteria resist antibiotics? Four ways; How do resistance genes spread between bacteria?; Why does using antibiotics more lead to more resistance?; Do you have to finish a course of antibiotics?; How do hospitals, farms and rivers spread resistance?; Why are there so few new antibiotics?; Can phages replace antibiotics? What else is being tried?; What should you ask when you are prescribed antibiotics?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "biology/cells/how-bacteria-beat-antibiotics/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-the-solar-system-formed": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-the-solar-system-formed-20261224",
+      "kind": "original",
+      "sourceRevision": "d8c2fe74bbd3a98c4a083855b6cf9f13cd2dceb1",
+      "previousSourceRevision": "1e6300d5d88c6a385e418f3ec52f888868adfc1b",
+      "scope": {
+        "zh": "整篇长文从零编写：太阳系有什么线索？同一个平面，同一个方向；气体云为什么会变成一个扁盘？；为什么里面是岩石，外面是巨行星？雪线；尘埃怎么变成星子？一米的坎；岩石行星是怎么长成的？；木星为什么那么大？巨行星又搬过家吗？；月亮是撞出来的吗？；太阳系的年龄是怎么量出来的？；剩下的边角料说了什么？小行星、彗星和水；别的行星系也是这样吗？（2026）；你自己能看到什么？",
+        "en": "Whole essay written from scratch: What are the clues? One plane, one direction; Why did the gas cloud become a flat disc?; Why are the inner planets rocky and the outer ones giants? The snow line; How does dust become planetesimals? The metre barrier; How did the rocky planets form?; Why is Jupiter so big, and did the giant planets move?; How was the Moon formed?; How do we know the age of the Solar System?; What do the leftovers tell us? Asteroids, comets and water; Do other planetary systems look like ours? (2026); What can you see for yourself?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "earth/astronomy/how-the-solar-system-formed/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-rocks-form": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-rocks-form-20261224",
+      "kind": "original",
+      "sourceRevision": "a9d66d99d477acfe9f1070c5e1ce0f1793b9da35",
+      "previousSourceRevision": "2a6a4e93cba375a8ebd8a9830d30e572794f5a8c",
+      "scope": {
+        "zh": "整篇长文从零编写：三大类岩石怎么区分？；岩浆要多久才能变成石头？；花岗岩和玄武岩有什么区别？；沙子和泥是怎么变成石头的？；没有熔化，石头怎么也会变？；岩石循环为什么不是一个圈？；怎么看出哪层石头更老？；怎么知道一块石头几岁？；恐龙灭绝是 6,600 万年前，这个数怎么来的？；关于石头，还有哪些事没有定论？；捡起一块石头，怎么认出它是什么？",
+        "en": "Whole essay written from scratch: What are the three types of rock?; How long does magma take to turn into rock?; What is the difference between granite and basalt?; How do sand and mud turn into stone?; How do metamorphic rocks form without melting?; Why is the rock cycle not a circle?; How can you tell which rock layer is older?; How do we know how old a rock is?; How do we know the dinosaurs died out 66 million years ago?; What do geologists still not know about rocks?; How do you identify a rock you have picked up?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "earth/geo/how-rocks-form/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-fluids-flow": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-fluids-flow-20261223",
+      "kind": "original",
+      "sourceRevision": "201d6edad19053cd1e5bf51820e02138a3de941f",
+      "previousSourceRevision": "f05358f7c3fa30eae991ff6726e1eb33cc90e85e",
+      "scope": {
+        "zh": "整篇长文从零编写：黏度是什么？蜂蜜为什么流得慢；为什么捏住水管，水就喷得更快；伯努利原理怎么理解？为什么流得快的地方压强低；伯努利原理的三个常见误用；管子细一半，流量为什么只剩十六分之一；层流和湍流的区别：雷诺数是什么；卡门涡街：障碍物后面为什么会甩出漩涡；阻力是怎么来的？雨滴为什么砸不伤人；边界层是什么？高尔夫球为什么有小坑；湍流：哪些已经知道，哪些还不知道（2026）；回家就能看的几件事",
+        "en": "Whole essay written from scratch: What is viscosity, and why does honey pour so slowly?; Why does water speed up when you pinch a hose?; Bernoulli's principle explained: why is pressure lower where fluid moves faster?; Three common Bernoulli misconceptions; Halve a pipe's width: why does only a sixteenth of the flow get through?; Laminar vs turbulent flow: what is the Reynolds number?; The Kármán vortex street: why do obstacles shed vortices?; What causes drag, and why don't raindrops hurt?; What is a boundary layer, and why do golf balls have dimples?; Turbulence: what is known and what is not (2026); Fluid dynamics you can see at home"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "physics/mechanics/how-fluids-flow/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "why-cities-grow": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-cities-grow-20261224",
+      "kind": "original",
+      "sourceRevision": "b1304fb8379129e2ebf9773e9430708f2beb1be0",
+      "previousSourceRevision": "fe1b8ded853f754198b0bd886d14f6785ba85984",
+      "scope": {
+        "zh": "整篇长文从零编写：多大才算城市？；人为什么要挤在一起？；大城市的人为什么挣得多？；城市大一倍，产出多不止一倍？；为什么总有一座最大、许多很小？；好处这么多，为什么不都搬进一座城？；多修路，为什么还是堵？；收拥堵费有用吗？；为什么会莫名其妙地堵车？；城市会缩小吗？在家上班以后呢？（2026）；读一条关于城市的新闻：六个问题",
+        "en": "Whole essay written from scratch: How big does a place have to be to count as a city?; Why do people crowd together at all?; Why do people in big cities earn more?; If a city doubles, does its output more than double?; Why is there one giant city and so many small ones?; With so many gains, why don't we all live in one city?; Why are roads still jammed after we build more?; Do congestion charges work?; Why do traffic jams happen for no reason?; Do cities shrink, and what about working from home? (2026); How to read news about a city: six questions"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "society/cities/why-cities-grow/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "where-wastewater-goes": {
+      "developer": "Claude Code",
+      "edition": "claude-code-where-wastewater-goes-20261224",
+      "kind": "original",
+      "sourceRevision": "9a99367e389f41dda96d2fa8f055b815be2f025e",
+      "previousSourceRevision": "0c521eedd5545f31d7066c792dd330afbac8481a",
+      "scope": {
+        "zh": "整篇长文从零编写：马桶冲下去的水去哪了？；下水道为什么不臭，又为什么不堵？；下大雨时，污水为什么会溢出来？；污水进了处理厂，先做什么？；活性污泥是什么？；为什么要一直吹气，又为什么要除氮除磷？；污水直接排进河里会怎样？；污泥去哪了，处理过的水能再用吗？；化粪池是什么原理？没有下水道的地方怎么办？；从污水里怎么看出疫情？；湿巾能冲马桶吗？哪些东西不能冲？",
+        "en": "Whole essay written from scratch: Where does toilet water go?; Why don’t drains smell, and why don’t sewers clog?; Why do sewers overflow when it rains?; What happens first at a sewage treatment plant?; What is activated sludge?; Why do plants blow air, and why remove nitrogen and phosphorus?; What happens if sewage goes straight into a river?; Where does the sludge go, and can treated water be reused?; How does a septic tank work, and what if there is no sewer?; How can sewage reveal an epidemic?; Can you flush wet wipes? What should never go down the drain?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "tech/water/where-wastewater-goes/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "why-learning-a-language-is-hard": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-learning-a-language-is-hard-20261224",
+      "kind": "original",
+      "sourceRevision": "981b43c5901c00d955246a2ebe20bcff866c6758",
+      "previousSourceRevision": "c863958cd8fe938e13542232cbac453781c97f74",
+      "scope": {
+        "zh": "整篇长文从零编写：学会一门外语要多少小时？；为什么有些音我就是听不出来？；口音改得掉吗？成年人还能把耳朵练回来吗？；几岁学外语最好？过了年龄就学不会吗？；多少词汇量才能看懂英文？；怎么背单词才不会忘？；语法要专门学，还是多听就会？；为什么看得懂，却说不出口？；为什么学到中级就不进步了？；用 App 或和 AI 聊天能学会外语吗？；给自己排一年的计划",
+        "en": "Whole essay written from scratch: How many hours does it take to learn a language?; Why can't I hear the difference between some sounds?; Can adults train their ear and lose an accent?; Is there a critical period for learning a second language?; How many words do you need to know?; What is the best way to memorise vocabulary?; Should you study grammar or just pick it up?; Why can I understand a language but not speak it?; Why do I stop improving at the intermediate level?; Can you learn a language with an app or an AI?; How to learn a language in a year: a plan"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "language/learning/why-learning-a-language-is-hard/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "why-inventions-spread-slowly": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-inventions-spread-slowly-20261224",
+      "kind": "original",
+      "sourceRevision": "5aa906ce07e5672c176c6e996b8d238ec82b41d7",
+      "previousSourceRevision": "138431ad06de13b253809505fdc368c8833d7a75",
+      "scope": {
+        "zh": "整篇长文从零编写：一样发明要多久才普及？；大家都听说了，为什么还不用？；对谁划算？；中国有活字，为什么还刻木板？；为什么要等它便宜？；它还缺什么才能用？；装上电动机，工厂为什么没有变快？；非得大家一起用才行吗？；S 形曲线能预测未来吗？；新技术普及得越来越快吗？；电脑和 AI 也会这样吗？",
+        "en": "Whole essay written from scratch: How long does an invention take to spread?; Everyone has heard of it, so why does no one use it?; Better for whom?; China had movable type, so why did it keep carving blocks?; Why wait until it gets cheaper?; What else does it need before it works?; They put in electric motors, so why were factories no faster?; Does everyone have to switch together?; Can an S-curve predict the future?; Is new technology spreading faster and faster?; Is it the same with computers and AI?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "history/technology/why-inventions-spread-slowly/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     },
     "eye-vision": {
       "developer": "Claude Code",

@@ -30,7 +30,7 @@ STEP 0 · CURVE {#s0k .step-kicker i18n=text}
 ## R₀ drives growth; intervention bends the curve down {#s0t}
 
 ::: prose step0-2
-Treat **R₀** as average new cases from one case. The curve counts people ill at the same time: it starts rising exponentially at the effective R, but recovered people cannot be infected again, so **the pool of susceptibles shrinks** and the curve turns down by itself (a medieval case: <a href="../../../history/economy/what-the-black-death-changed/#ch5">how the Black Death ended</a>). Intervention lowers effective transmission; tune it and watch peak size and timing move. {#s0e .explain}
+Treat **R₀** as average new cases from one case. The curve counts people ill at the same time: it starts rising exponentially at the effective R, but recovered people cannot be infected again, so **the pool of susceptibles shrinks** and the curve turns down by itself (a medieval case: <a href="../../../history/economy/what-the-black-death-changed/#ch5">how the Black Death ended</a>). Intervention lowers effective transmission; tune it and watch peak size and timing move. Shares online have a number like this too, usually far below 1; see [[why-some-things-go-viral#ch2|Why Do Some Things Go Viral?, chapter 2]]. {#s0e .explain}
 :::
 
 ::: strings
@@ -70,7 +70,7 @@ STEP 2 · TRADE-OFF {#s2k .step-kicker i18n=text}
 ## Lower peaks usually trade off coverage and time {#s2t}
 
 ::: prose step2-2
-Intervention lowers effective R, so the peak is lower and later. The peak comes when susceptibles fall to 1/Rₑ of the population: from then on each case infects fewer than one other person. That is what the **herd-immunity threshold** 1 − 1/Rₑ means — here it is reached through mass infection. The ledger reports model curve height and test readouts; it does not make real-world policy claims. {#s2e .explain}
+Intervention lowers effective R, so the peak is lower and later. The peak comes when susceptibles fall to 1/Rₑ of the population: from then on each case infects fewer than one other person. That is what the **herd-immunity threshold** 1 − 1/Rₑ means — here it is reached through mass infection. The ledger reports model curve height and test readouts; it does not make real-world policy claims. Sewage can show an epidemic too; see [[where-wastewater-goes#ch10|How Sewage Treatment and Septic Tanks Work, chapter 10]]. {#s2e .explain}
 :::
 
 ::: strings

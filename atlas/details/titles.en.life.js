@@ -7,6 +7,8 @@ Photosynthesis
 The action potential · an all-or-none nerve pulse
 Anchoring and adjustment: the first number drags the estimate
 Asch's conformity experiment: unanimity matters more than numbers
+The attachment behavioural system: why children cling
+Bacteria vs viruses: what is the difference?
 Dynamic energy balance: weight approaches a new level instead of falling in a line
 Parts of the brain and their functions: lobes, cerebellum, brainstem
 Same DNA, different cells
@@ -22,6 +24,7 @@ Habits and goal-directed action: do you still act once the outcome is devalued?
 The HPA axis: how cortisol switches itself off
 Innate and adaptive immunity
 Intrinsic and extrinsic motivation
+IQ scores: a rank put on a bell curve
 Life evaluation and experienced well-being: two ways to measure happiness
 Logistic growth · the S-shaped curve
 Reinforcement, punishment and the matching law: behaviour follows its consequences
@@ -50,6 +53,7 @@ The selection shadow: why natural selection fades with age
 Income and well-being: the log curve and the plateau dispute
 Informational and normative influence: two kinds of conformity
 Brain lesions and double dissociation: why it takes two patients
+The Luria–Delbrück fluctuation test
 The marshmallow test replicated: how much prediction is left
 Metabolic adaptation: expenditure falls more than the lost tissue explains
 Averaging exponentials gives a power law
@@ -59,10 +63,12 @@ Perceptual narrowing: ears tuned to the home language
 Present bias and hyperbolic discounting: inconsistent patience
 Deep sleep and REM sleep
 Secondary response and memory cells
+The secure base: a loop of comfort and exploring
 The selection coefficient and the chance of fixation
 Striatum and dopamine: how prediction errors stamp in an action
 The tadpole figure: a head with legs
 How long and how often tantrums usually are
+Reliability, validity and the error on one score
 V(D)J recombination: billions of receptors from a few parts
 VO2max: the product of an oxygen chain
 Zero-order elimination of alcohol
@@ -78,6 +84,7 @@ How emotion regulation develops: from the adult to the child
 Epistasis, and traits wrongly blamed on one gene
 Oral absorption, first-pass effect, and bioavailability
 The fitness–fatigue model: why training pays off late
+The g factor: a fact and a debate
 Genetic drift: evolution without selection
 How long a habit takes: the asymptotic curve and where "21 days" came from
 The illusory truth effect: repetition feels like truth
@@ -87,8 +94,10 @@ Interruptions and sequence errors: losing your place
 Milgram's obedience studies and their rereading
 Partial reinforcement, extinction and the extinction burst
 To wait or not: expected delay and trust in the adult
+Four ways bacteria resist antibiotics
 Sleep and memory consolidation
 The spacing effect
+The Strange Situation and the four patterns
 Surrogate endpoints: a better number is not a healthier person
 Temporal motivation theory and procrastination
 The vocabulary spurt: acceleration without a switch
@@ -103,11 +112,13 @@ Low-fat versus low-carb: what the diet trials found
 Dual representation: being one thing and standing for another
 Effect size: how much two distributions overlap
 Executive function: inhibition, working memory, flexibility
+The Flynn effect and its reversal
 Blood glucose as negative feedback
 The goal gradient and the slump in the middle
 Hedonic adaptation: lottery wins, injuries and what we never get used to
 Left brain vs right brain: functions lean, people do not
 Hindsight bias: I knew it all along
+Plasmids and horizontal gene transfer
 The “23 minutes to refocus” claim and attention residue
 Lead time and overdiagnosis: the illusions of screening
 Mental accounting: money in separate mental jars
@@ -115,14 +126,18 @@ The optimal gap between study sessions
 Polygenic traits and the bell curve
 Schedules of reinforcement: why variable rewards are the hardest to quit
 Reliability theory: machines that run out of redundancy
+Parental sensitivity and the transmission gap
 How new species form: reproductive isolation
 Strength training: nerves first, muscle later
 Vaccine efficacy as relative risk reduction
 Vocabulary norms, variability and late talkers
 What causes allergies: IgE and mast cells
 Why antibiotics do not work on viruses
+How much attachment predicts
+The Big Five: five continuous scales
 Appraisal: challenge or threat
 The tree of life: did humans evolve from monkeys?
+How long should an antibiotic course be? The evidence
 The Dunning–Kruger effect: how much of the chart is statistics
 The dose curve of exercise and lifespan
 Fever as a raised set point
@@ -147,6 +162,8 @@ Repairing trust: promises are quick, deception lingers
 The vaccinated share of cases
 The arithmetic of juggling: why everything finishes late
 The frontier of ageing research (2026)
+Why are there so few new antibiotics?
+Does attachment last? The chain and the root
 Authoritative parenting across cultures: warm, firm, and guan
 Availability and representativeness: what comes to mind seems common
 The backfire effect: do corrections make it worse?
@@ -163,6 +180,7 @@ Changing a habit: friction, substitution and if-then plans
 The frontier of happiness research (2026)
 Heritability: what it does and does not say
 Insomnia: what guidelines say and when to see a doctor
+The MBTI: cutting scales into types
 Media multitasking and attention: a small link, cause unknown
 The frontier of medical evidence (2026)
 Pharmacology frontier: beyond small-molecule keys (2026)
@@ -173,6 +191,8 @@ The frontier of conformity research: conformity online (2026)
 Dose–response and the therapeutic window
 Coverage needed: threshold ÷ efficacy
 The frontier of weight-loss research (2026)
+The frontier against resistant bacteria (2026)
+The frontier of attachment research (2026)
 The frontier: switching in real work
 The replication record of behavioural science: what held up
 The frontier of brain mapping and brain–computer interfaces (2026)
@@ -187,6 +207,7 @@ The frontier of child language research (2026)
 Prebunking, discernment and AI (2026)
 The frontier of motivation research (2026)
 What a polygenic risk score can and cannot say
+The frontier of psychological testing (2026)
 The frontier of research on children's self-control (2026)
 Why we sleep: known, disputed and open (2026)
 Stress research: what held up, what fell, and the frontier (2026)

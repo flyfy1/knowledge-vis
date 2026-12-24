@@ -1,0 +1,121 @@
+{
+  "slug": "what-tests-measure",
+  "path": "psychology/individual/what-tests-measure/",
+  "category": "psychology",
+  "subtopic": "individual",
+  "stage": "senior",
+  "title": {
+    "zh": "智商测试和 MBTI 准吗：它们量的到底是什么",
+    "en": "What Do IQ, Big Five and MBTI Tests Actually Measure?"
+  },
+  "desc": {
+    "zh": "智商 100 是什么意思？同一个人重测会差多少？MBTI 准吗，和大五人格有什么区别？从分数怎么来讲起，看测验能预测什么、预测得多弱，以及怎么读一份测评报告。",
+    "en": "What an IQ of 100 means, how far a score moves on a retest, how accurate the MBTI is next to the Big Five, what tests predict, and how to read a report."
+  },
+  "tags": [
+    { "zh": "心理测量", "en": "Psychometrics" },
+    { "zh": "智力", "en": "Intelligence" },
+    { "zh": "人格", "en": "Personality" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "iq-score-norms",
+      "anchor": "#ch1",
+      "title": { "zh": "智商分数：换算成钟形的名次", "en": "IQ scores: a rank put on a bell curve" },
+      "desc": {
+        "zh": "智商是你在同龄常模里的名次，换算成平均 100、标准差 15 的刻度。钟形来自换算规则。",
+        "en": "An IQ score is a rank within an age group's norms, rewritten on a scale with mean 100 and standard deviation 15. The bell comes from the conversion."
+      },
+      "aliases": {
+        "zh": ["智商", "智商测试", "智商 100 是什么意思", "智商测试准吗", "常模"],
+        "en": ["IQ", "IQ test", "what does IQ measure", "what does an IQ of 100 mean", "norm-referenced score"]
+      },
+      "relatedPages": ["binomial-normal", "how-children-learn-to-talk"]
+    },
+    {
+      "id": "test-reliability-validity",
+      "anchor": "#ch2",
+      "title": { "zh": "信度、效度和单个分数的误差", "en": "Reliability, validity and the error on one score" },
+      "desc": {
+        "zh": "信度说量得稳不稳，决定一个分数前后要留多宽的范围；效度说某种用法有没有证据。量得稳不等于量对了。",
+        "en": "Reliability says how steady a test is and sets the band around one score. Validity asks whether a use has evidence. Steady does not mean right."
+      },
+      "aliases": {
+        "zh": ["信度", "效度", "信度和效度的区别", "测量标准误", "重测信度"],
+        "en": ["test reliability", "test validity", "reliability vs validity", "standard error of measurement", "test-retest reliability"]
+      },
+      "relatedPages": ["regression-correlation", "signal-detection", "numbers-lie"]
+    },
+    {
+      "id": "g-factor",
+      "anchor": "#ch4",
+      "title": { "zh": "g 因素：一起高低的事实与争论", "en": "The g factor: a fact and a debate" },
+      "desc": {
+        "zh": "各种能力测验总是正相关，一个共同因素能概括其中很大一部分；但许多互不相干的小技能也能造出同样的表。",
+        "en": "Ability tests all correlate, and one common factor sums up much of it. Yet many small unrelated skills can produce the same table."
+      },
+      "aliases": {
+        "zh": ["g 因素", "一般智力", "斯皮尔曼 智力", "智力的二因素论"],
+        "en": ["g factor", "general intelligence", "positive manifold", "is there one general intelligence"]
+      },
+      "relatedPages": ["eigenvectors", "regression-correlation"]
+    },
+    {
+      "id": "flynn-effect",
+      "anchor": "#ch5",
+      "title": { "zh": "弗林效应和它的反转", "en": "The Flynn effect and its reversal" },
+      "desc": {
+        "zh": "二十世纪许多国家的测验分数平均每十年涨近 3 分，近几十年一些国家停住或回落；同一家的兄弟之间也看得到。",
+        "en": "Scores rose nearly 3 points a decade in many countries during the twentieth century, then stalled or fell in some. It shows even between brothers."
+      },
+      "aliases": {
+        "zh": ["弗林效应", "反弗林效应", "人类智商在下降吗"],
+        "en": ["Flynn effect", "reverse Flynn effect", "are IQ scores falling"]
+      },
+      "relatedPages": ["how-we-know-what-causes-what"]
+    },
+    {
+      "id": "big-five-personality",
+      "anchor": "#ch8",
+      "title": { "zh": "大五人格：五个连续的刻度", "en": "The Big Five: five continuous scales" },
+      "desc": {
+        "zh": "从形容人的词里数出来的五组差别。相当稳定，能弱弱地预测学业和工作，大多经得起重做，但只描述、不解释。",
+        "en": "Five groups of differences found by counting words for people. Fairly stable, weakly predictive and mostly replicable, but they describe rather than explain."
+      },
+      "aliases": {
+        "zh": ["大五人格", "大五人格测试", "五因素模型", "尽责性"],
+        "en": ["Big Five", "Big Five personality traits", "OCEAN personality", "five-factor model", "conscientiousness"]
+      },
+      "relatedPages": ["why-we-choose-badly", "regression-correlation"]
+    },
+    {
+      "id": "mbti-type-cutoffs",
+      "anchor": "#ch9",
+      "title": { "zh": "MBTI：把刻度切成类型", "en": "The MBTI: cutting scales into types" },
+      "desc": {
+        "zh": "四个刻度量到了大五里的四项，重测也算稳；可是从中间切成字母后，几周后重测，大约三分之一到一半的人会换类型。",
+        "en": "Its four scales track four of the Big Five and retest fairly well. Cut into letters, about a third to a half of people change type within weeks."
+      },
+      "aliases": {
+        "zh": ["MBTI", "MBTI 准吗", "MBTI 科学吗", "16 型人格", "巴纳姆效应"],
+        "en": ["MBTI", "Myers-Briggs", "is the MBTI accurate", "16 personalities", "Barnum effect", "Forer effect"]
+      },
+      "relatedPages": ["regression-correlation", "signal-detection"]
+    },
+    {
+      "id": "psychological-testing-frontier",
+      "anchor": "#ch11",
+      "title": { "zh": "心理测验的前沿（2026）", "en": "The frontier of psychological testing (2026)" },
+      "desc": {
+        "zh": "大模型做智力测验的分数不能按人的常模来读；脑影像和手机数据能预测的比想象的少。",
+        "en": "Models' scores on IQ tests cannot be read against human norms, and brain scans and phone data predict less than was hoped."
+      },
+      "aliases": {
+        "zh": ["AI 智商测试", "手机预测性格"],
+        "en": ["AI IQ test", "can AI take an IQ test", "personality from smartphone data"]
+      },
+      "relatedPages": ["what-a-frontier-model-takes"]
+    }
+  ]
+}

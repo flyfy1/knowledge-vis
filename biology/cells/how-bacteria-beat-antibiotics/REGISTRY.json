@@ -1,0 +1,121 @@
+{
+  "slug": "how-bacteria-beat-antibiotics",
+  "path": "biology/cells/how-bacteria-beat-antibiotics/",
+  "category": "biology",
+  "subtopic": "cells",
+  "stage": "senior",
+  "title": {
+    "zh": "细菌耐药性是怎么产生的",
+    "en": "How Antibiotic Resistance Works"
+  },
+  "desc": {
+    "zh": "细菌耐药性是怎么产生的？超级细菌是什么？抗生素要不要吃完一个疗程？从细菌和病毒的区别讲到基因传抄、医院与农场、新药和噬菌体，配五个可以动手的模型。",
+    "en": "How do bacteria become resistant to antibiotics, and what is a superbug? Selection, shared genes, finishing the course, hospitals, farms and new drugs."
+  },
+  "tags": [
+    { "zh": "生物", "en": "Biology" },
+    { "zh": "细菌", "en": "Bacteria" },
+    { "zh": "抗生素", "en": "Antibiotics" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "bacterial-cell-vs-virus",
+      "anchor": "#ch1",
+      "title": { "zh": "细菌和病毒的区别", "en": "Bacteria vs viruses: what is the difference?" },
+      "desc": {
+        "zh": "细菌是能自己生长分裂的细胞；病毒是装着遗传信息的包裹，要借细胞才能复制，所以打细菌零件的抗生素对它没用。",
+        "en": "Bacteria are cells that feed and divide on their own; a virus is a packet of genes that needs a cell to copy it, so antibiotics have nothing in it to hit."
+      },
+      "aliases": {
+        "zh": ["细菌和病毒有什么不同", "什么是细菌", "细菌的结构"],
+        "en": ["bacteria vs virus", "difference between bacteria and viruses", "what is a bacterium"]
+      },
+      "relatedPages": ["cell-structure", "how-drugs-work"]
+    },
+    {
+      "id": "luria-delbruck-fluctuation",
+      "anchor": "#ch3",
+      "title": { "zh": "卢里亚—德尔布吕克起伏实验", "en": "The Luria–Delbrück fluctuation test" },
+      "desc": {
+        "zh": "各自养大的细菌里，不怕杀手的数目起伏极大，说明抵抗力在遇到杀手之前就因抄错而出现。",
+        "en": "Separate cultures differ wildly in how many cells survive, which shows that resistance arose by copying errors before the killer arrived."
+      },
+      "aliases": {
+        "zh": ["彷徨实验", "波动实验", "耐药是用药前就有的吗", "突变先于选择"],
+        "en": ["fluctuation test", "Luria-Delbruck experiment", "does resistance exist before antibiotics", "jackpot cultures"]
+      },
+      "relatedPages": ["natural-selection", "poisson-process", "how-evolution-works"]
+    },
+    {
+      "id": "resistance-mechanisms",
+      "anchor": "#ch4",
+      "title": { "zh": "细菌的四类耐药机制", "en": "Four ways bacteria resist antibiotics" },
+      "desc": {
+        "zh": "拆掉药、挡在外面或泵出去、改变靶子、绕道而行；同一个细菌可以同时用几种。",
+        "en": "Destroy the drug, keep it out or pump it out, change the target, or work around it; one bacterium can do several at once."
+      },
+      "aliases": {
+        "zh": ["耐药机制", "超级细菌是什么", "细菌怎么抵抗抗生素", "外排泵"],
+        "en": ["mechanisms of antibiotic resistance", "what is a superbug", "efflux pump", "antibiotic tolerance and persisters"]
+      },
+      "relatedPages": ["enzymes", "membrane-transport"]
+    },
+    {
+      "id": "horizontal-gene-transfer-plasmid",
+      "anchor": "#ch5",
+      "title": { "zh": "质粒与基因的水平转移", "en": "Plasmids and horizontal gene transfer" },
+      "desc": {
+        "zh": "细菌能把质粒抄给邻居，甚至抄给别的种类；抄得比代价快，耐药基因不用药也能传开。",
+        "en": "Bacteria can copy a plasmid to a neighbour, even of another species; if copying outruns its cost, a resistance gene spreads without any drug."
+      },
+      "aliases": {
+        "zh": ["质粒", "水平基因转移", "细菌接合", "耐药基因怎么传播"],
+        "en": ["plasmid", "horizontal gene transfer", "bacterial conjugation", "how resistance genes spread"]
+      },
+      "relatedPages": ["public-health", "dna-replication"]
+    },
+    {
+      "id": "course-length-evidence",
+      "anchor": "#ch7",
+      "title": { "zh": "抗生素疗程该多长：证据", "en": "How long should an antibiotic course be? The evidence" },
+      "desc": {
+        "zh": "要治的感染和路过的住客都在被选；有的感染短疗程一样好，有的短了会复发，所以照开药的人说的做。",
+        "en": "The infection and the body's own bacteria are both under selection; some infections do as well on shorter courses and some relapse, so follow the prescriber."
+      },
+      "aliases": {
+        "zh": ["抗生素要吃完一个疗程吗", "短疗程抗生素", "附带选择", "抗生素可以提前停吗"],
+        "en": ["do you have to finish antibiotics", "short-course antibiotics", "collateral selection", "stopping antibiotics early"]
+      },
+      "relatedPages": ["body-in-balance", "how-to-read-a-medical-study"]
+    },
+    {
+      "id": "antibiotic-pipeline-economics",
+      "anchor": "#ch9",
+      "title": { "zh": "为什么新抗生素这么少", "en": "Why are there so few new antibiotics?" },
+      "desc": {
+        "zh": "最好的用法是留着少用，按销量付钱就养不起它；订阅式付费把收入和用量分开。",
+        "en": "The best use of a new antibiotic is to hold it back, so payment by volume cannot support it; subscriptions separate income from use."
+      },
+      "aliases": {
+        "zh": ["新抗生素研发", "抗生素订阅付费", "抗生素为什么不赚钱"],
+        "en": ["new antibiotics pipeline", "antibiotic subscription model", "why drug companies stopped making antibiotics"]
+      },
+      "relatedPages": ["externalities", "why-strangers-cooperate"]
+    },
+    {
+      "id": "antimicrobial-resistance-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "对付耐药菌的前沿（2026）", "en": "The frontier against resistant bacteria (2026)" },
+      "desc": {
+        "zh": "选择和预防已有定论；噬菌体、疗程长短和农场的份量还在争；能不能造出不易被躲过的药还不知道。",
+        "en": "Selection and prevention are settled; phage therapy, course length and the share of farming are argued over; whether a hard-to-dodge drug can exist is unknown."
+      },
+      "aliases": {
+        "zh": ["噬菌体疗法", "噬菌体能代替抗生素吗", "超级细菌有办法治吗"],
+        "en": ["phage therapy", "can phages replace antibiotics", "AI-discovered antibiotics"]
+      },
+      "relatedPages": ["how-vaccines-work", "natural-selection", "how-evolution-works"]
+    }
+  ]
+}

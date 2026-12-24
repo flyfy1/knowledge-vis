@@ -54,7 +54,7 @@ const STR = {
     s2t: "钱翻一倍要多少年？「72 法则」准不准？",
     nav2: "2 七十二法则",
     s2k: "第 2 步 · 翻倍时间",
-    s2e: "这一步要回答：按年利率 r 复利，余额翻一倍要多少年？复利每年都把余额乘以同一个数 (1 + r)，所以每过同样多的年数，余额就翻一倍，这个年数叫<strong>翻倍时间</strong> T。它满足 (1 + r)ᵀ = 2，两边取对数得 T = ln 2 ÷ ln(1 + r)（ln 是以 e 为底的对数，它把指数「拿下来」，<a href=\"../../../math/algebra/exponents-logarithms/#step2\">指数与对数第 2 步：对数为什么能解出指数</a>）。<strong>72 法则</strong>是心算近似：T ≈ 72 ÷ 利率的百分数，例如 8% 约 9 年。上图横轴是年数，纵轴是余额（本金记为 1 倍）；默认用<strong>对数纵轴</strong>：每往上一格，数值翻一倍，于是复利曲线变成一条直线，橙点是每次翻倍的时刻。下图横轴是利率，纵轴是 72 法则的<strong>相对误差</strong> = 近似值 ÷ 精确值 − 1，正数表示近似值高估了等待时间；绿色带是 ±2%。",
+    s2e: "这一步要回答：按年利率 r 复利，余额翻一倍要多少年？复利每年都把余额乘以同一个数 (1 + r)，所以每过同样多的年数，余额就翻一倍，这个年数叫<strong>翻倍时间</strong> T。它满足 (1 + r)ᵀ = 2，两边取对数得 T = ln 2 ÷ ln(1 + r)（ln 是以 e 为底的对数，它把指数「拿下来」，<a href=\"../../../math/algebra/exponents-logarithms/#step2\">指数与对数第 2 步：对数为什么能解出指数</a>）。<strong>72 法则</strong>是心算近似：T ≈ 72 ÷ 利率的百分数，例如 8% 约 9 年。上图横轴是年数，纵轴是余额（本金记为 1 倍）；默认用<strong>对数纵轴</strong>：每往上一格，数值翻一倍，于是复利曲线变成一条直线，橙点是每次翻倍的时刻。下图横轴是利率，纵轴是 72 法则的<strong>相对误差</strong> = 近似值 ÷ 精确值 − 1，正数表示近似值高估了等待时间；绿色带是 ±2%。同样的算法也用来估计早期基督徒的人数，见<a href=\"../../../society/religion/how-religions-spread/#ch3\">《世界主要宗教是怎么传开的》第 3 章</a>。",
     c2a: "上：余额随年数增长并标出翻倍时刻；下：72 法则的相对误差随利率变化",
     lgGrowth: "余额（倍）",
     lgDoubles: "每次翻倍的时刻",
@@ -168,7 +168,8 @@ const STR = {
     "site.bl.12": "<a href=\"../fees-compounding/\">费率与复利 · 1% 的费率怎么吃掉回报</a>：<a href=\"../fees-compounding/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.13": "<a href=\"../interest-rates-bonds/\">利率与债券 · 利率升为什么债价跌</a>：<a href=\"../interest-rates-bonds/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.14": "<a href=\"../what-the-yield-curve-says/\">收益率曲线在说什么</a>",
-    "site.bl.15": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">基尼系数是什么意思：贫富差距是怎么拉开的</a>：<a href=\"../../../society/inequality/why-the-rich-get-richer/#ch6\">该文第 6 章</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.15": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">基尼系数是什么意思：贫富差距是怎么拉开的</a>：<a href=\"../../../society/inequality/why-the-rich-get-richer/#ch6\">该文第 6 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.16": "<a href=\"../../../society/religion/how-religions-spread/\">世界主要宗教是怎么传开的，各有多少人</a>：<a href=\"../../../society/religion/how-religions-spread/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -223,7 +224,7 @@ const STR = {
     s2t: "How many years until money doubles, and how good is the rule of 72?",
     nav2: "2 Rule of 72",
     s2k: "Step 2 · Doubling time",
-    s2e: "The question for this step: compounding at rate r, how many years until the balance doubles? Compounding multiplies the balance by the same number, (1 + r), every year, so it doubles again after every equal stretch of years. That stretch is the <strong>doubling time</strong> T. It satisfies (1 + r)ᵀ = 2, and taking logarithms gives T = ln 2 ÷ ln(1 + r) (ln is the logarithm to base e; it brings the exponent down, <a href=\"../../../math/algebra/exponents-logarithms/#step2\">Exponents & logarithms, step 2: why a logarithm solves for an exponent</a>). The <strong>rule of 72</strong> is a mental shortcut: T ≈ 72 ÷ the rate in percent, so 8% doubles in about 9 years. In the top panel, across is years and up is the balance as a multiple of the deposit. By default the vertical axis is <strong>logarithmic</strong>: each grid line up doubles the value, so compound growth becomes a straight line, and the orange dots mark each doubling. In the bottom panel, across is the rate and up is the rule’s <strong>relative error</strong> = estimate ÷ exact − 1; positive means the rule overstates the wait. The green band is ±2%.",
+    s2e: "The question for this step: compounding at rate r, how many years until the balance doubles? Compounding multiplies the balance by the same number, (1 + r), every year, so it doubles again after every equal stretch of years. That stretch is the <strong>doubling time</strong> T. It satisfies (1 + r)ᵀ = 2, and taking logarithms gives T = ln 2 ÷ ln(1 + r) (ln is the logarithm to base e; it brings the exponent down, <a href=\"../../../math/algebra/exponents-logarithms/#step2\">Exponents & logarithms, step 2: why a logarithm solves for an exponent</a>). The <strong>rule of 72</strong> is a mental shortcut: T ≈ 72 ÷ the rate in percent, so 8% doubles in about 9 years. In the top panel, across is years and up is the balance as a multiple of the deposit. By default the vertical axis is <strong>logarithmic</strong>: each grid line up doubles the value, so compound growth becomes a straight line, and the orange dots mark each doubling. In the bottom panel, across is the rate and up is the rule’s <strong>relative error</strong> = estimate ÷ exact − 1; positive means the rule overstates the wait. The green band is ±2%. The same arithmetic is used to estimate the number of early Christians; see <a href=\"../../../society/religion/how-religions-spread/#ch3\">Major World Religions, chapter 3</a>.",
     c2a: "Top: balance growing over the years with each doubling marked. Bottom: the rule of 72’s relative error against the rate",
     lgGrowth: "Balance (multiple)",
     lgDoubles: "Each doubling",
@@ -337,7 +338,8 @@ const STR = {
     "site.bl.12": "<a href=\"../fees-compounding/\">Fees & Compounding · How Does a 1% Fee Eat Returns</a>: <a href=\"../fees-compounding/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.13": "<a href=\"../interest-rates-bonds/\">Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise</a>: <a href=\"../interest-rates-bonds/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.14": "<a href=\"../what-the-yield-curve-says/\">What the Yield Curve Says</a>",
-    "site.bl.15": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer</a>: <a href=\"../../../society/inequality/why-the-rich-get-richer/#ch6\">its chapter 6</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.15": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer</a>: <a href=\"../../../society/inequality/why-the-rich-get-richer/#ch6\">its chapter 6</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.16": "<a href=\"../../../society/religion/how-religions-spread/\">Major World Religions: How They Spread, and How Many Follow Each</a>: <a href=\"../../../society/religion/how-religions-spread/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

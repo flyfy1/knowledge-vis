@@ -113,6 +113,23 @@
    ]
   },
   {
+   "from": "genetics-probability",
+   "links": [
+    {
+     "from": "step10",
+     "to": "ch4"
+    },
+    {
+     "from": "step10",
+     "to": "ch5"
+    },
+    {
+     "from": "step4",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "numbers-lie",
    "links": [
     {
@@ -138,11 +155,19 @@
      "to": "ch7"
     }
    ]
+  },
+  {
+   "from": "what-tests-measure",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch7"
+    }
+   ]
   }
  ],
  "related": [
   "cell-structure",
-  "genetics-probability",
   "regression-correlation"
  ],
  "bindings": [

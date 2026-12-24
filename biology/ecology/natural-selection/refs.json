@@ -18,9 +18,19 @@
    "anchor": "ch6"
   },
   {
+   "from": "s3e",
+   "to": "how-bacteria-beat-antibiotics",
+   "anchor": "ch6"
+  },
+  {
    "from": "s4e",
    "to": "how-evolution-works",
    "anchor": "ch4"
+  },
+  {
+   "from": "s5e",
+   "to": "how-rocks-form",
+   "anchor": "ch9"
   }
  ],
  "backlinks": [
@@ -65,6 +75,24 @@
     {
      "from": "ch4",
      "to": "step4"
+    }
+   ]
+  },
+  {
+   "from": "how-attachment-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-rocks-form",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "step2"
     }
    ]
   },
@@ -114,6 +142,15 @@
     {
      "from": "step5",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "genetics-probability",
+   "links": [
+    {
+     "from": "step4",
+     "to": "step4"
     }
    ]
   }

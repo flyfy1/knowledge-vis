@@ -51,7 +51,7 @@ const STR = {
     s3t: "怎么用一个数说清溶液有多浓，什么时候饱和？",
     nav3: "3 多浓才算饱",
     s3k: "第 3 步 · 多浓才算饱",
-    s3e: "这一步要回答：溶液有多浓，怎么判断饱和没饱和？<strong>溶质质量分数</strong> = 已溶解的溶质质量 ÷ 溶液总质量（溶质 + 水）。拖溶质质量和水量，选物质和温度：溶质多于「溶解度 × 水量 ÷ 100」时，多的部分沉底，溶液浓度停在饱和值。",
+    s3e: "这一步要回答：溶液有多浓，怎么判断饱和没饱和？<strong>溶质质量分数</strong> = 已溶解的溶质质量 ÷ 溶液总质量（溶质 + 水）。拖溶质质量和水量，选物质和温度：溶质多于「溶解度 × 水量 ÷ 100」时，多的部分沉底，溶液浓度停在饱和值。氧气也能溶在水里，河里的氧够不够鱼用，见<a href=\"../../../tech/water/where-wastewater-goes/#ch7\">《污水处理的流程和化粪池原理》第 7 章</a>。",
     s3stage: "左：烧杯颜色越深越浓；右：竖条是浓度，横线是该温度下的饱和浓度",
     s3canvas: "烧杯和浓度竖条：浓度随溶质增加上升，到饱和线后不再上升",
     s3sol: "溶质",
@@ -114,8 +114,10 @@ const STR = {
     "site.crumb.sub": "溶液与酸碱",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../reactions/which-way-reactions-go/#ch6\">该文第 6 章</a>",
-    "site.bl.2": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
-    "site.bl.3": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch4\">该文第 4 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>"
+    "site.bl.2": "<a href=\"../../../earth/climate/carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>：<a href=\"../../../earth/climate/carbon-cycle/#step3\">该课第 3 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.3": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
+    "site.bl.4": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch4\">该文第 4 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
+    "site.bl.5": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch6\">该文第 6 章</a>"
   },
   en: {
     languageLabel: "Language",
@@ -167,7 +169,7 @@ const STR = {
     s3t: "How can one number say how strong a solution is and when it is saturated?",
     nav3: "3 How concentrated",
     s3k: "Step 3 · How concentrated",
-    s3e: "This step asks: how do you judge how concentrated a solution is and whether it is saturated? <strong>Mass fraction of solute</strong> = dissolved solute mass ÷ total solution mass (solute + water). Drag the solute mass and water mass and pick a substance and temperature: if there is more solute than “solubility × water ÷ 100”, the excess sinks and the concentration stops at the saturation value.",
+    s3e: "This step asks: how do you judge how concentrated a solution is and whether it is saturated? <strong>Mass fraction of solute</strong> = dissolved solute mass ÷ total solution mass (solute + water). Drag the solute mass and water mass and pick a substance and temperature: if there is more solute than “solubility × water ÷ 100”, the excess sinks and the concentration stops at the saturation value. Oxygen dissolves in water too; for whether a river holds enough of it for fish, see <a href=\"../../../tech/water/where-wastewater-goes/#ch7\">How Sewage Treatment and Septic Tanks Work, chapter 7</a>.",
     s3stage: "Left: darker beaker = stronger; right: the vertical bar is concentration and the line is the saturation level at this temperature",
     s3canvas: "Beaker and concentration bar: concentration rises with solute until the saturation line, then stops",
     s3sol: "Solute",
@@ -230,8 +232,10 @@ const STR = {
     "site.crumb.sub": "Solutions, Acids & Bases",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../reactions/which-way-reactions-go/#ch6\">its chapter 6</a>",
-    "site.bl.2": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
-    "site.bl.3": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch4\">its chapter 4</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>"
+    "site.bl.2": "<a href=\"../../../earth/climate/carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>: <a href=\"../../../earth/climate/carbon-cycle/#step3\">its step 3</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.3": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
+    "site.bl.4": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch4\">its chapter 4</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
+    "site.bl.5": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch6\">its chapter 6</a>"
   }
 };
 let currentLang = null;

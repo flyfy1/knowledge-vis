@@ -1,0 +1,33 @@
+{
+  "slug": "how-the-solar-system-formed",
+  "kind": "essay",
+  "created": "2026-12-24",
+  "category": "earth",
+  "subtopic": "astronomy",
+  "stage": "senior",
+  "status": "live",
+  "path": "earth/astronomy/how-the-solar-system-formed/",
+  "tags": [
+    { "zh": "太阳系", "en": "Solar System" },
+    { "zh": "行星形成", "en": "Planet Formation" },
+    { "zh": "天文", "en": "Astronomy" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224b",
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；日期、质量、温度和年龄在写作时对照过公开来源，清单见 BRIEF.md，其中不少论文只读了摘要；模型数字由页面代码算出并有测试钉住。2026-12-24 由另一个没有参与写作的 Claude Code Agent（claude-opus-5-6）独立评审并修改；还没有天文学家审过。",
+    "en": "Written by Claude Code (claude-opus-5-6). Dates, masses, temperatures and ages were checked against published sources while writing, listed in BRIEF.md; many of the papers were read only as abstracts. Model numbers come from the page's own code and are pinned by tests. Independently reviewed and corrected on 2026-12-24 by another Claude Code agent (claude-opus-5-6) that took no part in the writing; no astronomer has reviewed it."
+  },
+  "dynamicKeys": {
+    "u": ["au", "k", "big", "mid", "small", "mm", "um", "cm", "m", "km", "ms", "cms", "x", "me", "kg", "sun", "mdot", "ga"],
+    "ch2.say": ["none", "go", "flat"],
+    "ch3.say": ["gas", "rock", "ice"],
+    "ch4.say": ["dust", "dive", "slow", "safe"],
+    "ch5.say": ["few", "mid", "many"],
+    "ch6.say": ["hit", "low", "high", "way"],
+    "ch8.say": ["young", "old", "fit"]
+  }
+}

@@ -277,6 +277,6 @@ s6linkIdx: ← Back to the index, for the next stop on the probability line
 
 ::: strings
 s6fbNone: Pick one — see whether this page has trained your Bayesian instincts.
-s6fbRight: **Correct.** P(evidence | innocent) = one in a million talks about a random innocent person matching the evidence; P(innocent | evidence) still has to be multiplied by the prior and divided by how often the evidence shows up at all — in a city of millions, several innocent people may match. Swap the direction and drop the base rate, and you get step 0's ledger wearing a wig in court.
+s6fbRight: **Correct.** P(evidence | innocent) = one in a million talks about a random innocent person matching the evidence; P(innocent | evidence) still has to be multiplied by the prior and divided by how often the evidence shows up at all — in a city of millions, several innocent people may match. Swap the direction and drop the base rate, and you get step 0's ledger wearing a wig in court. Real courts have made this mistake; see <a href="../../../society/law/how-courts-decide/#ch5">How Courts Decide, chapter 5</a>.
 s6fbWrong: Not quite. Think back to step 0: however accurate a test is, you cannot read P(positive | healthy) as P(healthy | positive). **The error is swapping the two directions of a conditional probability**: P(evidence | innocent) being one in a million does not make P(innocent | evidence) one in a million — the latter still depends on the base: how many people could produce this evidence.
 :::

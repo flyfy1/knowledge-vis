@@ -45,7 +45,7 @@ const STR = {
     s2t: "为什么血在毛细血管里流得最慢？",
     nav2: "2 三种血管",
     s2k: "第 2 步 · 三种血管",
-    s2e: "这一步要回答：同样一股血流，经过不同的血管，流速怎么变？血流量 Q（每分钟流过的血量）在整条回路里各处都相同，血管的<strong>总横截面积</strong> A 越大，流速 v = Q ÷ A 越小。从主动脉到毛细血管，分支越来越多，总面积增大约 1000 倍以上，所以毛细血管里血流最慢，有时间交换物质。选一段血管，拖心输出量，看流速怎么变。",
+    s2e: "这一步要回答：同样一股血流，经过不同的血管，流速怎么变？血流量 Q（每分钟流过的血量）在整条回路里各处都相同，血管的<strong>总横截面积</strong> A 越大，流速 v = Q ÷ A 越小。从主动脉到毛细血管，分支越来越多，总面积增大约 1000 倍以上，所以毛细血管里血流最慢，有时间交换物质。选一段血管，拖心输出量，看流速怎么变。捏住水管，水为什么会变快，是同一个道理，见<a href=\"../../../physics/mechanics/how-fluids-flow/#ch2\">《伯努利原理、层流和湍流》第 2 章</a>。",
     s2stage: "上：各段血管的总横截面积（对数刻度）；下：对应的血流速度（对数刻度）；橙色高亮是选中的那段",
     s2canvas: "各段血管的总横截面积与血流速度：面积越大流速越小，毛细血管最慢",
     s2seg: "选一段血管",
@@ -55,7 +55,7 @@ const STR = {
     s3t: "血压是怎么由心脏和血管共同决定的？",
     nav3: "3 血压从哪来",
     s3k: "第 3 步 · 血压从哪来",
-    s3e: "这一步要回答：血压的高低由哪几样东西决定？<strong>血压</strong>是血液对血管壁的压强（单位 mmHg）。心脏每分钟泵出的血量（心输出量 CO）越大、全身小血管对血流的阻力 R 越大，平均血压越高：平均动脉压 ≈ CO × R。每次心跳时压力上升到<strong>收缩压</strong>、回落到<strong>舒张压</strong>。调心率、每搏输出量、血管阻力，看波形和数字。",
+    s3e: "这一步要回答：血压的高低由哪几样东西决定？<strong>血压</strong>是血液对血管壁的压强（单位 mmHg）。心脏每分钟泵出的血量（心输出量 CO）越大、全身小血管对血流的阻力 R 越大，平均血压越高：平均动脉压 ≈ CO × R。每次心跳时压力上升到<strong>收缩压</strong>、回落到<strong>舒张压</strong>。调心率、每搏输出量、血管阻力，看波形和数字。管子细一点，阻力为什么会大那么多，见<a href=\"../../../physics/mechanics/how-fluids-flow/#ch5\">《伯努利原理、层流和湍流》第 5 章</a>。",
     s3stage: "血压波形（教学示意）：横轴时间（2 s），纵轴压力（mmHg）；上沿是收缩压，下沿是舒张压，虚线是平均动脉压",
     s3canvas: "动脉血压波形：随心率、每搏输出量和血管阻力改变而变化",
     s3hr: "心率",
@@ -138,7 +138,8 @@ const STR = {
     "site.crumb.sub": "人体与神经",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../body-in-balance/\">身体是怎么稳住的</a>：<a href=\"../body-in-balance/#ch7\">该文第 7 章</a> → <a href=\"#step4\">本页第 4 步</a>、<a href=\"#step3\">本页第 3 步</a>；<a href=\"../body-in-balance/#ch10\">该文第 10 章</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.2": "<a href=\"../../../health/body/what-exercise-changes/\">运动到底改变了身体什么</a>：→ <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.2": "<a href=\"../../../health/body/what-exercise-changes/\">运动到底改变了身体什么</a>：→ <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.3": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：<a href=\"../../../physics/mechanics/how-fluids-flow/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../physics/mechanics/how-fluids-flow/#ch5\">该文第 5 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     languageLabel: "Language",
@@ -184,7 +185,7 @@ const STR = {
     s2t: "Why does blood flow slowest in the capillaries?",
     nav2: "2 Three vessels",
     s2k: "Step 2 · Three vessels",
-    s2e: "This step asks: for the same stream of blood, how does speed change from vessel to vessel? The flow Q (blood per minute) is the same all around the circuit, and the more <strong>total cross-section</strong> A the vessels add up to, the lower the speed v = Q ÷ A. From aorta to capillaries the vessels branch so much that the total area grows more than a thousand times, so capillary flow is slowest — leaving time to exchange material. Pick a vessel segment, drag the cardiac output, and watch the speeds.",
+    s2e: "This step asks: for the same stream of blood, how does speed change from vessel to vessel? The flow Q (blood per minute) is the same all around the circuit, and the more <strong>total cross-section</strong> A the vessels add up to, the lower the speed v = Q ÷ A. From aorta to capillaries the vessels branch so much that the total area grows more than a thousand times, so capillary flow is slowest — leaving time to exchange material. Pick a vessel segment, drag the cardiac output, and watch the speeds. Water speeds up in a pinched hose for the same reason; see <a href=\"../../../physics/mechanics/how-fluids-flow/#ch2\">Bernoulli's Principle, and Laminar vs Turbulent Flow, chapter 2</a>.",
     s2stage: "Top: total cross-sectional area of each segment (log scale); bottom: blood speed in each (log scale); the orange highlight is the chosen segment",
     s2canvas: "Total cross-sectional area and blood speed per segment: the bigger the area, the slower the flow, slowest in capillaries",
     s2seg: "Pick a vessel type",
@@ -194,7 +195,7 @@ const STR = {
     s3t: "How do the heart and the vessels together set blood pressure?",
     nav3: "3 Where pressure comes from",
     s3k: "Step 3 · Where pressure comes from",
-    s3e: "This step asks: what decides how high blood pressure is? <strong>Blood pressure</strong> is the pressure of blood on vessel walls (in mmHg). The more blood the heart pumps per minute (cardiac output, CO) and the more the small vessels resist flow (resistance R), the higher the average pressure: mean arterial pressure ≈ CO × R. With each beat the pressure rises to the <strong>systolic</strong> value and falls to the <strong>diastolic</strong> one. Change the heart rate, stroke volume and resistance to see the waveform and the numbers move.",
+    s3e: "This step asks: what decides how high blood pressure is? <strong>Blood pressure</strong> is the pressure of blood on vessel walls (in mmHg). The more blood the heart pumps per minute (cardiac output, CO) and the more the small vessels resist flow (resistance R), the higher the average pressure: mean arterial pressure ≈ CO × R. With each beat the pressure rises to the <strong>systolic</strong> value and falls to the <strong>diastolic</strong> one. Change the heart rate, stroke volume and resistance to see the waveform and the numbers move. For why a slightly narrower tube resists so much more, see <a href=\"../../../physics/mechanics/how-fluids-flow/#ch5\">Bernoulli's Principle, and Laminar vs Turbulent Flow, chapter 5</a>.",
     s3stage: "Blood pressure waveform (teaching sketch): x time (2 s), y pressure (mmHg); the top is systolic, the bottom diastolic, the dashed line is mean arterial pressure",
     s3canvas: "Arterial pressure waveform changing with heart rate, stroke volume and vessel resistance",
     s3hr: "Heart rate",
@@ -277,7 +278,8 @@ const STR = {
     "site.crumb.sub": "Body & Nervous System",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../body-in-balance/\">How the Body Keeps Things Steady</a>: <a href=\"../body-in-balance/#ch7\">its chapter 7</a> → <a href=\"#step4\">this page step 4</a>, <a href=\"#step3\">this page step 3</a>; <a href=\"../body-in-balance/#ch10\">its chapter 10</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.2": "<a href=\"../../../health/body/what-exercise-changes/\">What Exercise Changes in the Body</a>: → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.2": "<a href=\"../../../health/body/what-exercise-changes/\">What Exercise Changes in the Body</a>: → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.3": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>: <a href=\"../../../physics/mechanics/how-fluids-flow/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../physics/mechanics/how-fluids-flow/#ch5\">its chapter 5</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = null;

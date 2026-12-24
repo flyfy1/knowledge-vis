@@ -231,7 +231,7 @@ const STR = {
     x10h5: "什么时候不是 3:1 或 9:3:3:1？",
     x10p6: "常见的有四种。<strong>不完全显性：</strong>红色和白色的金鱼草杂交得到粉色，粉色再互相杂交，红、粉、白是 1:2:1（<a class=\"xlink\" href=\"https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits\" rel=\"noopener\">OpenStax</a>）。<strong>一个基因盖住另一个：</strong>拉布拉多犬的毛色是 9:3:4，见<a href=\"../../../biology/cells/how-genes-become-traits/#ch4\">《基因是怎么决定性状的》</a>。<strong>基因在 X 染色体上：</strong>男性只有一条 X，比例因性别而不同，例如<a href=\"../../../arts/colour/what-colour-is/#ch1\">红绿色觉缺陷</a>。<strong>两个基因连锁：</strong>见<a href=\"#step7\">上文</a>。",
     x10h7: "眼睛颜色、身高能用方格算吗？",
-    x10p8: "不能可靠地算。它们由许多基因共同影响，身高还受环境影响。人身上主要由一个基因决定的例子有耳垢的干湿，见<a href=\"../../../biology/cells/how-genes-become-traits/#ch4\">一个基因管一个性状的情况</a>。",
+    x10p8: "不能可靠地算。它们由许多基因共同影响，身高还受环境影响（<a href=\"../../../biology/cells/how-genes-become-traits/#ch5\">很多基因管一个性状</a>）。人身上主要由一个基因决定的例子有耳垢的干湿，见<a href=\"../../../biology/cells/how-genes-become-traits/#ch4\">一个基因管一个性状的情况</a>。",
     h4t: "自测与小结",
     nav4: "自测与小结",
     k4: "自测与小结",
@@ -274,7 +274,8 @@ const STR = {
     "site.bl.4": "<a href=\"../../../biology/cells/meiosis/\">减数分裂：过程图解、各时期特点、与有丝分裂的区别</a>：<a href=\"../../../biology/cells/meiosis/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../biology/cells/meiosis/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step0\">本页第 0 步</a>",
     "site.bl.5": "<a href=\"../../../biology/ecology/how-evolution-works/\">进化是怎么发生的</a>：→ <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.6": "<a href=\"../../../biology/ecology/natural-selection/\">自然选择 · 胡椒蛾的颜色为什么翻转</a>：<a href=\"../../../biology/ecology/natural-selection/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.7": "<a href=\"../../../childhood/parenting/discipline-that-works/\">管教：什么真的管用</a>：<a href=\"../../../childhood/parenting/discipline-that-works/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.7": "<a href=\"../../../childhood/mind/how-attachment-works/\">依恋是怎么回事，它到底决定多少</a>：<a href=\"../../../childhood/mind/how-attachment-works/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.8": "<a href=\"../../../childhood/parenting/discipline-that-works/\">管教：什么真的管用</a>：<a href=\"../../../childhood/parenting/discipline-that-works/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -506,7 +507,7 @@ const STR = {
     x10h5: "When is it not 3:1 or 9:3:3:1?",
     x10p6: "Four common cases. <strong>Incomplete dominance:</strong> red and white snapdragons give pink offspring, and pink crossed with pink gives red, pink and white at 1:2:1 (<a class=\"xlink\" href=\"https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits\" rel=\"noopener\">OpenStax</a>). <strong>One gene hides another:</strong> coat colour in Labradors comes out 9:3:4; see <a href=\"../../../biology/cells/how-genes-become-traits/#ch4\">How Genes Become Traits</a>. <strong>The gene is on the X chromosome:</strong> men have only one X, so the ratio differs between the sexes, as in <a href=\"../../../arts/colour/what-colour-is/#ch1\">red-green colour deficiency</a>. <strong>The two genes are linked:</strong> see <a href=\"#step7\">above</a>.",
     x10h7: "Can I use a Punnett square for eye colour or height?",
-    x10p8: "Not reliably. Many genes affect them, and height also depends on the environment. A human trait that does come mainly from one gene is wet or dry earwax; see <a href=\"../../../biology/cells/how-genes-become-traits/#ch4\">when one gene sets one trait</a>.",
+    x10p8: "Not reliably. Many genes affect them, and height also depends on the environment (<a href=\"../../../biology/cells/how-genes-become-traits/#ch5\">what happens when many genes act on one trait</a>). A human trait that does come mainly from one gene is wet or dry earwax; see <a href=\"../../../biology/cells/how-genes-become-traits/#ch4\">when one gene sets one trait</a>.",
     h4t: "Quick check and summary",
     nav4: "Check & summary",
     k4: "Check & summary",
@@ -549,7 +550,8 @@ const STR = {
     "site.bl.4": "<a href=\"../../../biology/cells/meiosis/\">Meiosis: Stages, Diagram and How It Differs from Mitosis</a>: <a href=\"../../../biology/cells/meiosis/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../biology/cells/meiosis/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step0\">this page step 0</a>",
     "site.bl.5": "<a href=\"../../../biology/ecology/how-evolution-works/\">How Evolution Works</a>: → <a href=\"#step1\">this page step 1</a>",
     "site.bl.6": "<a href=\"../../../biology/ecology/natural-selection/\">Natural Selection · Why the Peppered Moth Flipped Colour</a>: <a href=\"../../../biology/ecology/natural-selection/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.7": "<a href=\"../../../childhood/parenting/discipline-that-works/\">Discipline: What Actually Works</a>: <a href=\"../../../childhood/parenting/discipline-that-works/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.7": "<a href=\"../../../childhood/mind/how-attachment-works/\">Attachment in Children: How It Works, and How Much It Decides</a>: <a href=\"../../../childhood/mind/how-attachment-works/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.8": "<a href=\"../../../childhood/parenting/discipline-that-works/\">Discipline: What Actually Works</a>: <a href=\"../../../childhood/parenting/discipline-that-works/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';

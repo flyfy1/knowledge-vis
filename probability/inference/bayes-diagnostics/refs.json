@@ -11,6 +11,11 @@
    "from": "s3e",
    "to": "what-a-smartwatch-can-measure",
    "anchor": "ch9"
+  },
+  {
+   "from": "s3e",
+   "to": "will-anyone-want-it",
+   "anchor": "ch5"
   }
  ],
  "backlinks": [
@@ -47,6 +52,15 @@
     {
      "from": "ch9",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "will-anyone-want-it",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step3"
     }
    ]
   },

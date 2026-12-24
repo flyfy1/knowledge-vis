@@ -1,0 +1,185 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-learning-a-language-is-hard",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "how-children-learn-to-talk",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "how-children-learn-to-talk",
+   "anchor": "ch6"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-a-home-language-gets-lost",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p4",
+   "to": "how-languages-change",
+   "anchor": null
+  },
+  {
+   "from": "ch2.p1",
+   "to": "how-children-learn-to-talk",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "phonemes",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "vowel-space",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "how-children-learn-to-talk",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "how-children-learn-to-talk",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch5.p1",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "why-we-forget",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "why-we-forget",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "why-we-forget",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "memory-attention",
+   "anchor": null
+  },
+  {
+   "from": "ch9.p4",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch9.p6",
+   "to": "what-keeps-us-going",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch10.p2",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch11.q9",
+   "to": "how-habits-form",
+   "anchor": "ch3"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "how-children-learn-to-talk",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch3"
+    },
+    {
+     "from": "ch8",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-a-home-language-gets-lost",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "phonemes",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "vowel-space",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-words-do-most-of-the-work",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-we-forget",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "memory-attention",
+  "how-we-know-what-causes-what"
+ ],
+ "bindings": [
+  "h.fr",
+  "h.zh",
+  "y.fr",
+  "y.zh",
+  "h.prod",
+  "h.kid",
+  "e.hit",
+  "e.low",
+  "v.one",
+  "v.many",
+  "a.near",
+  "a.gap",
+  "w.lo95",
+  "w.hi95",
+  "w.lo98",
+  "w.hi98",
+  "w.odd",
+  "g.two",
+  "g.five",
+  "g.nine",
+  "r.three",
+  "r.months",
+  "ai.es"
+ ]
+}

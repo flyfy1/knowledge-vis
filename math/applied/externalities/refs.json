@@ -3,12 +3,31 @@
  "page": "externalities",
  "refs": [
   {
+   "from": "s2e",
+   "to": "where-wastewater-goes",
+   "anchor": "ch7"
+  },
+  {
+   "from": "s3e",
+   "to": "why-cities-grow",
+   "anchor": "ch8"
+  },
+  {
    "from": "s4e",
    "to": "why-strangers-cooperate",
    "anchor": "ch8"
   }
  ],
  "backlinks": [
+  {
+   "from": "how-bacteria-beat-antibiotics",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "step3"
+    }
+   ]
+  },
   {
    "from": "how-a-blockchain-agrees",
    "links": [
@@ -73,6 +92,15 @@
    ]
   },
   {
+   "from": "why-cities-grow",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "why-strangers-cooperate",
    "links": [
     {
@@ -87,6 +115,15 @@
     {
      "from": "ch1",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "where-wastewater-goes",
+   "links": [
+    {
+     "from": "ch7",
+     "to": null
     }
    ]
   }

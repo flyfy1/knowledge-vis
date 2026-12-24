@@ -3,6 +3,16 @@
  "page": "phonemes",
  "refs": [
   {
+   "from": "s1e",
+   "to": "how-a-home-language-gets-lost",
+   "anchor": "ch1"
+  },
+  {
+   "from": "s2e",
+   "to": "why-learning-a-language-is-hard",
+   "anchor": "ch2"
+  },
+  {
    "from": "s3e",
    "to": "how-languages-change",
    "anchor": "ch2"
@@ -23,6 +33,15 @@
    ]
   },
   {
+   "from": "how-a-home-language-gets-lost",
+   "links": [
+    {
+     "from": "ch1",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "how-languages-change",
    "links": [
     {
@@ -32,6 +51,15 @@
     {
      "from": "ch2",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "why-learning-a-language-is-hard",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
     }
    ]
   },

@@ -558,7 +558,7 @@ In the background, many searches never led to a click anyway. SparkToro's figure
 
 For people who write pages I draw one cautious conclusion. Questions that can be answered in a sentence will bring fewer and fewer clicks, while content that has to be tried, compared, looked at or checked against its sources gives people more reason to come. The second half of that is my judgement. Google said much the same in 2025, but gave no data.
 
-The straight-line model assumes AI answers affect every search equally. In the experiment nearly all of the effect came from searches where the overview sat at the top. Split by purpose, only searches for information showed a clear loss; the other two groups were smaller. The numbers in this chapter will date fastest. For how visits turn into ad income, see [[how-online-ads-pay-a-page#ch7|How Ad Auctions Work, chapter 7]]. {.take}
+The straight-line model assumes AI answers affect every search equally. In the experiment nearly all of the effect came from searches where the overview sat at the top. Split by purpose, only searches for information showed a clear loss; the other two groups were smaller. The numbers in this chapter will date fastest. For how visits turn into ad income, see [[how-online-ads-pay-a-page#ch7|How Ad Auctions Work, chapter 7]]. Readers who come through recommendations and shares take a different route; see [[why-some-things-go-viral#ch10|Why Do Some Things Go Viral?, chapter 10]]. {.take}
 
 ## Where is my page stuck? A checklist {#ch11}
 

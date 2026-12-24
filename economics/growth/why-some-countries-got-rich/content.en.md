@@ -483,7 +483,7 @@ Converting TFP into output depends on whether capital keeps up. In the Solow mod
 
 The strength of this method is its transparency: every disagreement comes down to four numbers. Those who think AI's effect will be much larger mainly disagree on two points. One is the **share**: the 23% "profitable share" comes from computer vision, and deploying language models may cost much less; as models get stronger, more tasks will be affected. The other is **time**: Hulten's theorem counts only existing tasks becoming cheaper; it does not count new products or new tasks, nor AI speeding up research itself (chapter 6). The next chapter looks at what the actual data say, and chapter 11 puts the estimates side by side.
 
-Hulten's theorem holds under competitive markets and "small changes"; if AI brings large price falls or changes the structure of industries, the first-order approximation may understate or overstate the effect. The "ten years" here is simply the time frame of the paper. {.take}
+Hulten's theorem holds under competitive markets and "small changes"; if AI brings large price falls or changes the structure of industries, the first-order approximation may understate or overstate the effect. The "ten years" here is simply the time frame of the paper. For why wide use of computers and AI is still hard to see in the statistics, see [[why-inventions-spread-slowly#ch11|The Technology Adoption Curve, chapter 11]]. {.take}
 
 ## The J-curve and the earliest evidence {#ch10}
 

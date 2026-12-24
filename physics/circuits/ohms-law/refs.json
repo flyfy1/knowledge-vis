@@ -67,6 +67,15 @@
    ]
   },
   {
+   "from": "how-fluids-flow",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "inside-a-phone",
    "links": [
     {

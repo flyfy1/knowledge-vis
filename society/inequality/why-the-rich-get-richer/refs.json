@@ -73,7 +73,7 @@
    "from": "scarcity-moves",
    "links": [
     {
-     "from": "ch9",
+     "from": "c9",
      "to": "ch5"
     }
    ]
@@ -120,6 +120,15 @@
     {
      "from": "ch9",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-cities-grow",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
     }
    ]
   },

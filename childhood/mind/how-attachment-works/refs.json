@@ -1,0 +1,218 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-attachment-works",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "regression-correlation",
+   "anchor": "step1"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "hero.note",
+   "to": "why-children-melt-down",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "discipline-that-works",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p4",
+   "to": "natural-selection",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "inverted-pendulum",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "pid-control",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "body-in-balance",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "why-children-melt-down",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "why-children-melt-down",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "discipline-that-works",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch5.p7",
+   "to": "genetics-probability",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch5.p7",
+   "to": "discipline-that-works",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "numbers-lie",
+   "anchor": "c7"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "discipline-that-works",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "markov-chains",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch10.m2",
+   "to": "how-children-learn-to-talk",
+   "anchor": null
+  },
+  {
+   "from": "ch10.m4",
+   "to": "discipline-that-works",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch10.m5",
+   "to": "can-children-wait",
+   "anchor": "ch5"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "how-children-learn-to-talk",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "can-children-wait",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-children-melt-down",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "discipline-that-works",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "how-we-know-what-causes-what",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "natural-selection",
+  "inverted-pendulum",
+  "pid-control",
+  "body-in-balance",
+  "regression-correlation",
+  "numbers-lie",
+  "markov-chains"
+ ],
+ "bindings": [
+  "ch4.gb.a",
+  "ch4.gb.b",
+  "ch4.gb.c",
+  "ch4.se.a",
+  "ch4.se.b",
+  "ch4.se.c",
+  "ch4.jp.a",
+  "ch4.jp.b",
+  "ch4.jp.c",
+  "ch4.nl.a",
+  "ch4.nl.b",
+  "ch4.nl.c",
+  "ch4.us.a",
+  "ch4.us.b",
+  "ch4.us.c",
+  "ch4.il.a",
+  "ch4.il.b",
+  "ch4.il.c",
+  "ch4.de.a",
+  "ch4.de.b",
+  "ch4.de.c",
+  "ch4.cn.a",
+  "ch4.cn.b",
+  "ch4.cn.c",
+  "ch2.fast",
+  "ch2.slow",
+  "ch2.back",
+  "ch4.total",
+  "ch4.bet",
+  "ch4.wit",
+  "ch4.ratio",
+  "ch4.us",
+  "ch4.times",
+  "ch4.lo36",
+  "ch4.hi36",
+  "ch5.hi",
+  "ch5.lo",
+  "ch5.qhi",
+  "ch5.qlo",
+  "ch5.var",
+  "ch6.ins",
+  "ch6.rest",
+  "ch6.was",
+  "ch6.guess",
+  "ch6.ins18",
+  "ch6.guess18",
+  "ch7.chain",
+  "ch7.root",
+  "ch9.p14",
+  "ch9.miss14",
+  "ch9.lo14",
+  "ch9.hi14",
+  "ch9.need",
+  "ch9.need10"
+ ]
+}

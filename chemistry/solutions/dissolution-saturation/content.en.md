@@ -98,7 +98,7 @@ nav3: 3 How concentrated
 
 Step 3 · How concentrated {#s3k .step-kicker i18n=text}
 
-This step asks: how do you judge how concentrated a solution is and whether it is saturated? **Mass fraction of solute** = dissolved solute mass ÷ total solution mass (solute + water). Drag the solute mass and water mass and pick a substance and temperature: if there is more solute than “solubility × water ÷ 100”, the excess sinks and the concentration stops at the saturation value. {#s3e .explain}
+This step asks: how do you judge how concentrated a solution is and whether it is saturated? **Mass fraction of solute** = dissolved solute mass ÷ total solution mass (solute + water). Drag the solute mass and water mass and pick a substance and temperature: if there is more solute than “solubility × water ÷ 100”, the excess sinks and the concentration stops at the saturation value. Oxygen dissolves in water too; for whether a river holds enough of it for fish, see [[where-wastewater-goes#ch7|How Sewage Treatment and Septic Tanks Work, chapter 7]]. {#s3e .explain}
 
 ::: html step3-1
 s3stage: Left: darker beaker = stronger; right: the vertical bar is concentration and the line is the saturation level at this temperature

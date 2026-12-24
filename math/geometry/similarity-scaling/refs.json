@@ -8,6 +8,11 @@
    "anchor": "step1"
   },
   {
+   "from": "s2e",
+   "to": "how-fluids-flow",
+   "anchor": "ch8"
+  },
+  {
    "from": "s3e",
    "to": "how-perspective-works",
    "anchor": "ch1"
@@ -69,6 +74,15 @@
    "links": [
     {
      "from": "step7",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-fluids-flow",
+   "links": [
+    {
+     "from": "ch8",
      "to": "step2"
     }
    ]

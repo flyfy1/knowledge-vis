@@ -13,6 +13,21 @@
    "anchor": "step2"
   },
   {
+   "from": "s2e",
+   "to": "how-a-home-language-gets-lost",
+   "anchor": "ch9"
+  },
+  {
+   "from": "s3e",
+   "to": "where-wastewater-goes",
+   "anchor": "ch5"
+  },
+  {
+   "from": "s4e",
+   "to": "why-inventions-spread-slowly",
+   "anchor": "ch9"
+  },
+  {
    "from": "x3p1",
    "to": "why-dynasties-cycle",
    "anchor": "ch2"
@@ -39,6 +54,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-bacteria-beat-antibiotics",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
+    }
+   ]
+  },
   {
    "from": "food-web",
    "links": [
@@ -103,11 +127,29 @@
    ]
   },
   {
+   "from": "why-inventions-spread-slowly",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "compound-interest",
    "links": [
     {
      "from": "step6",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-a-home-language-gets-lost",
+   "links": [
+    {
+     "from": "ch9",
+     "to": null
     }
    ]
   },
@@ -180,6 +222,15 @@
     {
      "from": "ch5",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "where-wastewater-goes",
+   "links": [
+    {
+     "from": "ch5",
+     "to": null
     }
    ]
   }

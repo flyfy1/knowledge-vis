@@ -1,0 +1,19 @@
+<figure class="lab" id="lab9">
+  <h3 data-i18n="ch9.model.title"></h3>
+  <p class="how" data-i18n="ch9.model.how"></p>
+  <div class="ctl">
+    <div class="seg" role="radiogroup" data-i18n-aria="ch9.seg.lbl"><label><input type="radio" name="c9f" value="air" checked><span data-i18n="fl.air"></span></label><label><input type="radio" name="c9f" value="water"><span data-i18n="fl.water"></span></label></div>
+    <label class="rng"><span data-i18n="ch9.ctl.u"></span><input type="range" id="c9U" min="-1" max="1.5" step="0.01" value="0.7"><output id="c9Uo" for="c9U"></output></label>
+    <label class="rng"><span data-i18n="ch9.ctl.l"></span><input type="range" id="c9L" min="-2" max="2.5" step="0.01" value="-0.52"><output id="c9Lo" for="c9L"></output></label>
+    <button type="button" class="btn" id="c9Fan" data-i18n="ch9.btn.fan"></button>
+    <button type="button" class="btn" id="c9Ship" data-i18n="ch9.btn.ship"></button>
+  </div>
+  <canvas class="cv " id="c9Cv" role="img" data-i18n-aria="ch9.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch9.read.re"></span><b id="c9re" class="g"></b></div>
+    <div><span data-i18n="ch9.read.d"></span><b id="c9d" class="c"></b></div>
+    <div><span data-i18n="ch9.read.f"></span><b id="c9fl" class="n"></b></div>
+    <div><span data-i18n="ch9.read.ft"></span><b id="c9ft" class="r"></b></div>
+  </div>
+  <p class="say" id="c9Say" aria-live="polite"></p>
+</figure>
