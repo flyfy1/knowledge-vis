@@ -190,7 +190,7 @@ If wave speed increases with depth, does a ray launched downwards at a slant tra
 c2a: "Layered cross-section (distance km across, depth km down)"
 s2lgRay: "current ray"
 s2lgFan: "other take-off angles"
-s2lgLayer: "darker = faster layer"
+s2lgLayer: "brighter blue = faster layer"
 i2Slider: "Take-off angle i₀ (from the vertical, degrees)"
 :::
 
@@ -326,6 +326,7 @@ c5a: "Slice of the Earth: assumed core and P rays"
 c5b: "Shadow start Δ (degrees) against the assumed core radius (km)"
 s5lgModel: "shadow start from the model"
 s5lgObs: "simulated observation 97.2°"
+s5lgRay: "in the slice: rays through the core (blue: through the mantle only)"
 s5lgNow: "current assumption"
 rc5Slider: "Assumed core radius (km)"
 :::

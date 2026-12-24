@@ -96,7 +96,7 @@
     <h2 data-i18n="s2t">地震波在地球里为什么会拐弯？</h2>
     <p class="explain" data-i18n-html="s2e">如果波速随深度增大，从地面斜着向下出发的波线会走直线吗？不会。和光穿过不同介质时一样（<a href="../../../physics/optics/reflection-refraction/#step2">反射与折射页：光穿过界面为什么拐弯</a>），波每穿过一层界面都会折射，满足 sin i / v 处处相同（i 是波线与竖直方向的夹角，v 是该层波速），这个不变量叫<strong>射线参数</strong>。进入更快的层，sin i 变大，波线更斜；到某一层需要 sin i ≥ 1 时，它进不去，只能折回地面。这里用 6 层、每层 8 km、波速从 4.0 到 8.0 km/s 的简化分层；真实地球的速度是连续变化的，波线就是一条平滑的弧。</p>
     <div class="stage"><canvas id="c2" height="320" role="img" data-i18n-aria="c2a" aria-label="分层剖面（横轴：距离 km，纵轴：深度 km）"></canvas></div>
-<p class="legend"><span class="lg"><span class="sw sw-orange"></span><span data-i18n="s2lgRay">当前波线</span></span><span class="lg"><span class="sw sw-raw"></span><span data-i18n="s2lgFan">其他出射角</span></span><span class="lg"><span class="sw sw-layers"></span><span data-i18n="s2lgLayer">颜色越深，波速越快</span></span></p>
+<p class="legend"><span class="lg"><span class="sw sw-orange"></span><span data-i18n="s2lgRay">当前波线</span></span><span class="lg"><span class="sw sw-raw"></span><span data-i18n="s2lgFan">其他出射角</span></span><span class="lg"><span class="sw sw-layers"></span><span data-i18n="s2lgLayer">蓝色越亮，波速越快</span></span></p>
 <div class="controls"><label><span data-i18n="i2Slider">出射角 i₀（与竖直方向的夹角，度）</span><output id="i2v"></output><input id="i2" data-step="2" type="range" min="10" max="80" step="1" value="50"></label></div>
 <p class="readout" id="r2" aria-live="polite"></p>
     <p class="hint" data-i18n="s2hint">观察顺序：把 i₀ 从 80° 慢慢拖到 10°：越陡的波线（i₀ 越小）钻得越深；每穿过一层，读数里的角度都变大，但 sin i / v 一直不变。i₀ 小于 30° 时，6 层都穿得过去。灰色细线是其他出射角，用来比较。</p>
@@ -145,7 +145,7 @@
     <h2 data-i18n="s5t">怎样由影区量出地核的大小？</h2>
     <p class="explain" data-i18n-html="s5e">如果不知道地核多大，能不能由影区的起点反推出来？思路是：先假设一个地核半径，在模型里追踪波线，算出直达 P 波在哪个 Δ 消失；再与观测比较，调到两者一致为止，这种做法叫<strong>反演</strong>。地核越大，波线越早碰到它，影区就越早开始。这里的「观测」是模拟的：用同一个速度模型和真实核半径 3480 km 算出的影区起点 97.2°。地幔速度按深度延续，地核内的速度按半径同比例缩放。</p>
     <div class="stage twin"><canvas id="c5" height="330" role="img" data-i18n-aria="c5a" aria-label="地球剖面：假设的地核与 P 波线"></canvas><canvas id="c5b" height="330" role="img" data-i18n-aria="c5b" aria-label="影区起点 Δ（度）随假设的地核半径（km）"></canvas></div>
-<p class="legend"><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s5lgModel">模型给出的影区起点</span></span><span class="lg"><span class="sw sw-ghost"></span><span data-i18n="s5lgObs">模拟观测 97.2°</span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="s5lgNow">当前假设</span></span></p>
+<p class="legend"><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s5lgModel">模型给出的影区起点</span></span><span class="lg"><span class="sw sw-ghost"></span><span data-i18n="s5lgObs">模拟观测 97.2°</span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="s5lgNow">当前假设</span></span><span class="lg"><span class="sw sw-green"></span><span data-i18n="s5lgRay">剖面图里：穿过地核的波线（蓝色：只穿过地幔）</span></span></p>
 <div class="controls"><label><span data-i18n="rc5Slider">假设的地核半径（km）</span><output id="rc5v"></output><input id="rc5" data-step="7" type="range" min="2500" max="4500" step="10" value="2800"></label></div>
 <p class="readout" id="r5" aria-live="polite"></p>
     <p class="hint" data-i18n="s5hint">观察顺序：先把半径拖到 2500 km：地核小，波线要走得更远才碰到它，影区从 124° 才开始。再拖到 4500 km：影区提前到约 70°。「影区起点」曲线一路下降，与 97.2° 的虚线只交于一点：半径约 3480 km，深约 2891 km。因为曲线单调，一个影区起点只对应一个地核大小。</p>
