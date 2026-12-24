@@ -35,7 +35,24 @@
 
 **锚点**
 
-原版 #step0–#step3 四个锚点在新页都存在，但含义变了：原版 #step1 是置信区间，新页 #step1 是抽样分布，置信区间在 #step4。站内两条带锚点的入链（`what-standard-deviation-means`、`will-anyone-want-it`，各中英一条）已改指 #step4。
+原版 #step0–#step3 四个锚点在新页都存在，但含义变了：原版 #step1 是置信区间，新页 #step1 是抽样分布，置信区间在 #step4。改指 #step4 的不止手写入链，独立复读（round-5/INFERENCE-SECOND-READ.md）发现的全部如下：
+
+| 来源 | 原指 | 现指 |
+| --- | --- | --- |
+| `what-standard-deviation-means`、`will-anyone-want-it`（各中英一条） | #step1 | #step4 |
+| `atlas/graph/lessons/statistical-inference.json`：confidence-interval 节点与 `lessons[].step` | #step1 / 1 | #step4 / 4 |
+| 同上：hypothesis-testing 的 `attach.step` 与 `note` | 2 | 3 |
+| 同上：gaussian → confidence-interval 边 | #step0 | #step1 |
+| 同上：confidence-interval → hypothesis-testing 边 | #step2 | #step4 |
+| 同上：小问题的 `target.href` 与 `source` | #step1 | #step4 |
+| `variants/claude-code/hypothesis-testing` lk1（链接与中英文案） | #step2 | #step3 |
+| `variants/claude-code/central-limit-theorem` lk1（同上） | #step0 | #step1 |
+| `variants/claude-code/bayes-updating` lk3（同上） | #step1 | #step4 |
+| `variants/claude-code/bandit-arms` s0e 与 lk4：原本指向已退役的平行版地址 | `variants/claude-code/statistical-inference/#step1` | 本页 #step1 |
+
+节点锚点错位会连带 `[[concept:confidence-interval]]` 的所有落点：how-to-read-a-medical-study 第 6 章、how-we-know-what-causes-what 的「先读」提示、以及图谱里那道「95% 是什么意思」的小问题，中英各一。`tests/concept-anchors.cjs` 现在为每个有 lesson JSON 的页面记下该锚点所在小节的标题指纹，页面改版后指纹对不上就报错，提醒重新核对。
+
+**没有改的一处**：问答里写「p = 0.046 < 0.05 就拒绝」，严格的表述是 p ≤ α；教科书与软件两种写法都有，连续分布下取到等号的概率为 0，所以保留现写法。
 
 **数字复核（2026-12-24，claude-opus-5-6）**
 

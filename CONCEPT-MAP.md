@@ -6462,7 +6462,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 
 | 概念 | 深链 |
 | --- | --- |
-| 置信区间与标准误 / Confidence intervals & standard error | `probability/inference/statistical-inference/#step1` |
+| 置信区间与标准误 / Confidence intervals & standard error | `probability/inference/statistical-inference/#step4` |
 
 ### 高阶机器人学 · 从角度到末端 / Advanced Robotics · From Angles to the End Effector
 

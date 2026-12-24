@@ -39,7 +39,7 @@ t7r3b: "z-score and p-value: z = (x̄ − μ₀)/SE, p = P(|Z| ≥ |z|)"
 t7r3c: "z = −2.00, p = 0.046"
 :::
 
-The interval and the p-value answer different questions: the interval says how big the gap is, the p-value says whether the evidence is enough. They come from the same ruler, so at matching levels they agree — a 95% interval that leaves out 500 is exactly a batch that rejects “μ = 500” at α = 0.05. The seven steps below walk the whole chain, and every one of them can be tried by hand. {#s7n .explain}
+The interval and the p-value answer different questions: the interval says how big the gap is, the p-value says whether the evidence is enough. They come from the same ruler, so at matching levels they agree — a 95% interval that leaves out 500 is exactly a batch that rejects “μ = 500” at α = 0.05. The formulas assume independent measurements, a known σ and a sample mean that is close to normal. When σ is unknown, estimate it with the sample standard deviation s, so SE = s/√n; see the questions below. The seven steps below walk the whole chain, and every one of them can be tried by hand. {#s7n .explain}
 
 ## One batch averages under 500. Does that prove the machine short-fills? {#step0 h2=s0t}
 
@@ -91,7 +91,7 @@ s1readout: "{prog}n = {n} bottles per batch, {N} batches: mean of the batch aver
 s1progress: "{c}/{N} batches pulled · "
 :::
 
-What to try: move only n, from 4 up to 100. On the left the hill gets narrower and taller while its centre stays on the green 498; on the right each n you try leaves a measured dot, and the dots follow the 6/√n curve. Across this page’s 7 values of n, the measured standard deviation is 0.96–1.05 times the formula, and the share of batches within 498 ± 1.96 × SE stays between 94.3% and 95.6%. The sampling distribution is close to normal (bell-shaped), which is why “centre ± 1.96 SE” captures about 95% of batch averages. {#s1hint .hint}
+What to try: move only n, from 4 up to 100. On the left the hill gets narrower and taller while its centre stays on the green 498; on the right each n you try leaves a measured dot, and the dots follow the 6/√n curve. Across this page’s 7 values of n, the measured standard deviation is 0.96–1.05 times the formula, and the share of batches within 498 ± 1.96 × SE stays between 94.3% and 95.6%. The sampling distribution is close to normal (bell-shaped), which is why “centre ± 1.96 SE” captures about 95% of batch averages. What narrows is the spread of batch averages; single bottles still spread by 6 mL however many you pull. {#s1hint .hint}
 
 ## How far is this batch’s x̄ from 500, and in what units? {#step2 h2=s2t}
 
@@ -246,9 +246,9 @@ Here are those three formulas on real numbers. A single bottle’s standard devi
 
 **Step two, the confidence interval.** 95% uses z* = 1.96, so the half-width is 1.96 × 1.5 = 2.94 mL and the interval is 497 ± 2.94 = **[494.06, 499.94] mL**. At 99% (z* = 2.576) the half-width becomes 3.86 mL and the interval [493.14, 500.86] does contain 500 — the higher the level, the wider the interval and the easier it is to capture μ. {#s8e2 .explain}
 
-**Step three, z and p.** z = (497 − 500)/1.5 = **−2.00**: x̄ sits a full two standard errors below the claim. The two-sided p = P(|Z| ≥ 2) = **0.0455**, about 4.6%: if the label is honest, roughly one batch in twenty would be off by at least 3 mL. {#s8e3 .explain}
+**Step three, z and p.** z = (497 − 500)/1.5 = **−2.00**: x̄ sits a full two standard errors below the claim. The two-sided p = P(|Z| ≥ 2) = **0.0455**, about 4.6% (from a standard normal table, or =2*(1-NORM.S.DIST(2,TRUE)) in Excel): if the label is honest, roughly one batch in twenty would be off by at least 3 mL. {#s8e3 .explain}
 
-**Step four, read them together.** p = 0.046 < 0.05, so “μ = 500” is rejected at the 5% threshold, and correspondingly the 95% interval [494.06, 499.94] leaves 500 out. But the interval also gives the size of the gap: the true average is somewhere around 494 to 500, a shortfall of 0 to 6 mL — and that is the number that decides whether the machine is worth stopping. {#s8e4 .explain}
+**Step four, read them together.** p = 0.046 < 0.05, so “μ = 500” is rejected at the 5% threshold, and correspondingly the 95% interval [494.06, 499.94] leaves 500 out. But the interval also gives the size of the gap: the true averages compatible with this batch run from about 494 to 500, a shortfall of 0 to 6 mL — and that is the number that decides whether the machine is worth stopping. {#s8e4 .explain}
 
 Change n to 64 with the same x̄ = 497: the SE halves to 0.75 mL, z = −4.00, p = 0.000063, and the interval narrows to [495.53, 498.47]. The gap is still 3 mL, but the evidence is far stronger — which is exactly what step 5 is about. {#s8n .hint}
 
@@ -270,17 +270,17 @@ No. The 95% describes **the method’s** long-run success rate: draw x̄ ± 1.96
 
 If p < 0.05, is the difference important? {#s9q3 .sub tag=h3 i18n=text}
 
-No. A small p means the evidence is strong, not that the gap is big. For a 0.5 mL shortfall, n = 16 gives p = 0.74 and n = 100 gives p = 0.40, neither significant; only at n = 554 does p drop below 0.05, and beyond that p keeps shrinking while the gap stays 0.5 mL. So report both: the interval for how big, the p-value for how sure. {#s9a3 .explain}
+No. A small p means the data fit the null badly, not that the gap is big. For a batch average 0.5 mL below 500, n = 16 gives p = 0.74 and n = 100 gives p = 0.40, neither significant; only at n = 554 does p drop below 0.05, and beyond that p keeps shrinking while the gap stays 0.5 mL. So report both: the interval for how big the gap is, the p-value for how badly the data fit the null. {#s9a3 .explain}
 
 What if σ is unknown? {#s9q4 .sub tag=h3 i18n=text}
 
-In practice it almost always is. Use the sample standard deviation s in its place and swap z* for a **t-distribution** critical value with n − 1 degrees of freedom. For small n that value is noticeably larger (at n = 16, t* = 2.13 against z* = 1.96), so the interval is wider. For large n the two barely differ. {#s9a4 .explain}
+In practice it almost always is. Use the sample standard deviation s in its place (SE = s/√n) and swap z* for a **t-distribution** critical value with n − 1 degrees of freedom. For small n that value is noticeably larger (at n = 16, t* = 2.13 against z* = 1.96), so the interval is wider. The p-value then comes from the t-distribution too. With a small n this needs the individual values to be roughly normal. For large n the two barely differ. {#s9a4 .explain}
 
 One-sided or two-sided? {#s9q5 .sub tag=h3 i18n=text}
 
-Decide in advance, and be honest about it. This page is two-sided: what matters is filling wrongly, over or under. Use one-sided only when the opposite direction is genuinely of no interest beforehand. For the same z, the one-sided p is exactly half the two-sided one (0.023 at z = −2), so switching to one-sided after seeing the data quietly doubles your threshold. {#s9a5 .explain}
+Decide in advance, and be honest about it. This page is two-sided: what matters is filling wrongly, over or under. Use one-sided only when the opposite direction is genuinely of no interest beforehand. If x̄ falls on the side you chose in advance, the one-sided p is half the two-sided one (0.023 at z = −2 when testing only for short-filling); if it falls on the other side, the one-sided p is above 0.5. So picking the direction after seeing the data quietly doubles your threshold. {#s9a5 .explain}
 
 How many bottles do I need? {#s9q6 .sub tag=h3 i18n=text}
 
-Turn the interval formula around: to get a 95% half-width within d, you need n ≥ (1.96σ/d)². With σ = 6, a half-width of 1 mL needs n ≥ (11.76)² ≈ 139 bottles, and 0.5 mL needs n ≥ 554. Twice the precision costs four times the sample — that is the price of √n. {#s9a6 .explain}
+Turn the interval formula around: to get a 95% half-width within d, you need n ≥ (1.96σ/d)². With σ = 6, a half-width of 1 mL needs n ≥ 138.3, so 139 bottles, and 0.5 mL needs n ≥ 553.2, so 554. This is about precision, not detection: with a true 0.5 mL shortfall, 554 bottles give only about an even chance of significance; an 80% chance takes about 1,131. Twice the precision costs four times the sample — that is the price of √n. {#s9a6 .explain}
 

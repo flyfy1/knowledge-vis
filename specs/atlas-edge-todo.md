@@ -816,7 +816,7 @@ anchor; a link to the page top has no anchor).
 
 ## 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
 
-- `statistical-inference#step2` → `binomial-normal#step3`: hypothesis-testing → binomial-normal
+- `statistical-inference#step2` → `binomial-normal#step3`: ? → binomial-normal
 
 ## 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values → 蒙特卡洛 · 撒豆子算 π / Monte Carlo · Counting π with Scattered Beans
 
@@ -1638,7 +1638,7 @@ anchor; a link to the page top has no anchor).
 
 ## 回归与相关 · 散点云里拉一条最贴的线 / Regression & Correlation · The Best Line Through a Cloud → 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values
 
-- `regression-correlation#step5` → `statistical-inference#step1`: ? → confidence-interval
+- `regression-correlation#step5` → `statistical-inference#step1`
 
 ## 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually → v-t 图像怎么看？斜率是加速度，面积是位移 / Velocity–Time Graph: Slope, Area, Distance and Examples
 
@@ -4058,7 +4058,7 @@ anchor; a link to the page top has no anchor).
 
 ## 一条健康新闻该信几分 / How to Read a Medical Study → 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values
 
-- `how-to-read-a-medical-study#ch6` → `statistical-inference#step1`: ? → confidence-interval
+- `how-to-read-a-medical-study#ch6` → `statistical-inference#step4`: ? → confidence-interval
 
 ## 一条健康新闻该信几分 / How to Read a Medical Study → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
