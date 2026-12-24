@@ -40,13 +40,13 @@ A reversible reaction is at **chemical equilibrium** when, in a closed container
 
 The numbers stay the same. Has the reaction stopped? {#s0h .sub tag=h3 i18n=text}
 
-Start with a mixture already near balance. The number of B particles barely changes. If the curve is flat, did the reaction stop? Bet first, then reveal the event counter. {#step0e .explain i18n=text}
+Start with a mixture already near balance. The number of B particles barely changes. Does that mean the reaction has stopped? Bet first, then reveal the event counter. {#step0e .explain i18n=text}
 
 ::: html step0-1
 canvasLabel: A and B particle simulation canvas
 :::
 
-Each dot is one particle in a fixed spot; a white ring marks a particle that converted in this frame (its colour flips in place). The event counter is accumulated from the simulation. {#step0note .hint i18n=text}
+Blue is A, orange is B. Each dot is one particle in a fixed spot; a white ring marks a particle that converted in this frame (its colour flips in place). The event counter is accumulated from the simulation. {#step0note .hint i18n=text}
 
 ::: html step0-2
 guessedMoving: My guess: still moving
@@ -65,7 +65,7 @@ trackAria: The history of one particle, left to right in time; cyan while it is 
 
 ::: strings
 trackWait: Place a bet or press Reveal above first.
-trackRo: Up to frame {f} this particle has switched {k} times and is now {s}. Over the same frames the number of B stayed between {lo} and {hi}. At equilibrium the forward and reverse reactions run at the same rate, so it is also called a dynamic equilibrium.
+trackRo: Up to frame {f}, times this particle has switched: {k}. It is now {s}. Over the same frames the number of B stayed between {lo} and {hi}. At equilibrium the forward and reverse reactions run at the same rate, so it is also called a dynamic equilibrium.
 :::
 
 ::: strings
@@ -156,7 +156,7 @@ yes: yes
 no: no
 convertedNow: converted now
 frames0to: frames 0–{f}
-lastFrames: mean of last {n} frames
+lastFrames: mean over the latest frames: {n}
 flatSince: flat since frame {f}
 pushWindow: In the {w} frames after the push
 netEvents: net forward events (f−r)

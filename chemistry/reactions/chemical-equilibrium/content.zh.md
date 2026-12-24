@@ -40,13 +40,13 @@ STEP 0 · 平衡态 {#step0k .step-kicker i18n=text}
 
 数量不变了，反应停了吗？ {#s0h .sub tag=h3 i18n=text}
 
-先看一个已经处在平衡态的混合物。B 的个数几乎不变。曲线平了，反应停了吗？先押注，再揭晓事件计数。 {#step0e .explain i18n=text}
+先看一个已经处在平衡态的混合物。B 的个数几乎不变。这说明反应停了吗？先押注，再揭晓事件计数。 {#step0e .explain i18n=text}
 
 ::: html step0-1
 canvasLabel: A 与 B 粒子模拟画布
 :::
 
-每个圆点是一个固定的粒子；白圈标出这一帧刚互变的粒子（它的颜色就地翻转）。事件数由模拟逐帧累加。 {#step0note .hint i18n=text}
+蓝色是 A，橙色是 B。每个圆点是一个固定的粒子；白圈标出这一帧刚互变的粒子（它的颜色就地翻转）。事件数由模拟逐帧累加。 {#step0note .hint i18n=text}
 
 ::: html step0-2
 guessedMoving: 我猜：还在动

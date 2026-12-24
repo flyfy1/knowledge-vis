@@ -29,9 +29,9 @@ const STR = {
     step0k: "STEP 0 · 平衡态",
     s0a: "在密闭容器里，可逆反应的反应物和生成物的量不再变化时，就达到了<strong>化学平衡</strong>。温度不变时，从哪一侧出发都会到达同一个平衡。平衡落在哪里，由<strong>平衡常数 K</strong> 表示：对 aA + bB ⇌ cC + dD，<strong>K = [C]<sup>c</sup>[D]<sup>d</sup> / ([A]<sup>a</sup>[B]<sup>b</sup>)</strong>，代入的是平衡时的浓度。对一个确定的反应，K 只随温度改变。",
     s0h: "数量不变了，反应停了吗？",
-    step0e: "先看一个已经处在平衡态的混合物。B 的个数几乎不变。曲线平了，反应停了吗？先押注，再揭晓事件计数。",
+    step0e: "先看一个已经处在平衡态的混合物。B 的个数几乎不变。这说明反应停了吗？先押注，再揭晓事件计数。",
     canvasLabel: "A 与 B 粒子模拟画布",
-    step0note: "每个圆点是一个固定的粒子；白圈标出这一帧刚互变的粒子（它的颜色就地翻转）。事件数由模拟逐帧累加。",
+    step0note: "蓝色是 A，橙色是 B。每个圆点是一个固定的粒子；白圈标出这一帧刚互变的粒子（它的颜色就地翻转）。事件数由模拟逐帧累加。",
     guessedMoving: "我猜：还在动",
     guessedStopped: "我猜：停了",
     reveal: "揭晓",
@@ -251,7 +251,8 @@ const STR = {
     "site.bl.6": "<a href=\"../why-batteries-hold-so-little/\">电池为什么就是装不下更多电</a>：<a href=\"../why-batteries-hold-so-little/#ch10\">该文第 10 章</a>",
     "site.bl.7": "<a href=\"../../solutions/acid-base-equilibrium/\">酸碱平衡 · 分子在两边来回走</a>：<a href=\"../../solutions/acid-base-equilibrium/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../solutions/acid-base-equilibrium/#step3\">该课第 3 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../solutions/acid-base-equilibrium/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.8": "<a href=\"../../solutions/buffer-capacity/\">缓冲溶液：原理、pH 计算公式和算例</a>：<a href=\"../../solutions/buffer-capacity/#step4\">该课第 4 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.9": "<a href=\"../../solutions/dissolution-saturation/\">溶解与饱和</a>：<a href=\"../../solutions/dissolution-saturation/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.9": "<a href=\"../../solutions/dissolution-saturation/\">溶解与饱和</a>：<a href=\"../../solutions/dissolution-saturation/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.10": "<a href=\"../../solutions/titration-curves/\">酸碱滴定曲线：化学计量点、突跃范围、pKa 与指示剂选择</a>：<a href=\"../../solutions/titration-curves/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     docTitle: "Chemical Equilibrium: K, Le Chatelier and Worked Examples",
@@ -282,9 +283,9 @@ const STR = {
     step0k: "STEP 0 · AT BALANCE",
     s0a: "A reversible reaction is at <strong>chemical equilibrium</strong> when, in a closed container, the amounts of its reactants and products no longer change. At constant temperature the same balance is reached from either side. Where it lies is given by the <strong>equilibrium constant K</strong>: for aA + bB ⇌ cC + dD, <strong>K = [C]<sup>c</sup>[D]<sup>d</sup> / ([A]<sup>a</sup>[B]<sup>b</sup>)</strong>, using the concentrations at equilibrium. For a given reaction, K depends only on temperature.",
     s0h: "The numbers stay the same. Has the reaction stopped?",
-    step0e: "Start with a mixture already near balance. The number of B particles barely changes. If the curve is flat, did the reaction stop? Bet first, then reveal the event counter.",
+    step0e: "Start with a mixture already near balance. The number of B particles barely changes. Does that mean the reaction has stopped? Bet first, then reveal the event counter.",
     canvasLabel: "A and B particle simulation canvas",
-    step0note: "Each dot is one particle in a fixed spot; a white ring marks a particle that converted in this frame (its colour flips in place). The event counter is accumulated from the simulation.",
+    step0note: "Blue is A, orange is B. Each dot is one particle in a fixed spot; a white ring marks a particle that converted in this frame (its colour flips in place). The event counter is accumulated from the simulation.",
     guessedMoving: "My guess: still moving",
     guessedStopped: "My guess: stopped",
     reveal: "Reveal",
@@ -293,7 +294,7 @@ const STR = {
     s0f: "Place your bet first, then look at the strip below. It records a single particle, showing whether it was A or B in every frame so far.",
     trackAria: "The history of one particle, left to right in time; cyan while it is A, orange while it is B",
     trackWait: "Place a bet or press Reveal above first.",
-    trackRo: "Up to frame {f} this particle has switched {k} times and is now {s}. Over the same frames the number of B stayed between {lo} and {hi}. At equilibrium the forward and reverse reactions run at the same rate, so it is also called a dynamic equilibrium.",
+    trackRo: "Up to frame {f}, times this particle has switched: {k}. It is now {s}. Over the same frames the number of B stayed between {lo} and {hi}. At equilibrium the forward and reverse reactions run at the same rate, so it is also called a dynamic equilibrium.",
     guessPrompt: "Place your bet: did the reaction stop at balance?",
     events: "conversion events",
     particleA: "A particles",
@@ -347,7 +348,7 @@ const STR = {
     no: "no",
     convertedNow: "converted now",
     frames0to: "frames 0–{f}",
-    lastFrames: "mean of last {n} frames",
+    lastFrames: "mean over the latest frames: {n}",
     flatSince: "flat since frame {f}",
     pushWindow: "In the {w} frames after the push",
     netEvents: "net forward events (f−r)",
@@ -504,7 +505,8 @@ const STR = {
     "site.bl.6": "<a href=\"../why-batteries-hold-so-little/\">Why Batteries Just Can't Hold More Charge</a>: <a href=\"../why-batteries-hold-so-little/#ch10\">its chapter 10</a>",
     "site.bl.7": "<a href=\"../../solutions/acid-base-equilibrium/\">Acid–Base Equilibrium · Molecules Move Both Ways</a>: <a href=\"../../solutions/acid-base-equilibrium/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../solutions/acid-base-equilibrium/#step3\">its step 3</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../solutions/acid-base-equilibrium/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.8": "<a href=\"../../solutions/buffer-capacity/\">Buffer Solutions: How They Work, pH Formula and Examples</a>: <a href=\"../../solutions/buffer-capacity/#step4\">its step 4</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.9": "<a href=\"../../solutions/dissolution-saturation/\">Dissolution & Saturation</a>: <a href=\"../../solutions/dissolution-saturation/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.9": "<a href=\"../../solutions/dissolution-saturation/\">Dissolution & Saturation</a>: <a href=\"../../solutions/dissolution-saturation/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.10": "<a href=\"../../solutions/titration-curves/\">Titration Curve Explained: Equivalence Point, pKa, Indicator</a>: <a href=\"../../solutions/titration-curves/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let _lang = null;
