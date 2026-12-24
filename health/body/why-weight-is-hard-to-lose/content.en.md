@@ -27,9 +27,9 @@ na: —
 kicker: Health & the body · Body · a hands-on long read
 :::
 
-Eat 500 kcal a day less, <br>and why doesn't your weight keep falling? {.sub}
-
 **An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#nodoc .note}
+
+Eat 500 kcal a day less, <br>and why doesn't your weight keep falling? {.sub}
 
 Many people know the pattern. You decide to eat a little less every day, and the first month is a pleasant surprise; the second and third months are slower; by six months the scale has almost stopped, even though you are eating as little as at the start. A year or two later most of what came off is back. The arithmetic passed around online says a kilogram of fat holds about 7,700 kcal, so 500 kcal a day less should take off more than twenty kilograms in a year. Why is reality so far from that? **Is it a lack of willpower, or was the sum wrong to begin with? What does the body actually do while you lose weight, and why is keeping it off harder than taking it off?** Chapter 1 shows how energy balance is kept in a human body. Chapter 2 uses a model of body-weight dynamics to show what is wrong with "7,700 kcal per kilogram". Chapter 3 is about metabolic adaptation, and the study of *The Biggest Loser* contestants six years on. Chapter 4 is about appetite feedback: leptin, ghrelin and the hypothalamus. Chapter 5 takes up the set point and settling point debate, along with genes, environment and the ward trial of ultra-processed food. Chapter 6 asks what the randomised trials of low-fat and low-carb diets found. Chapter 7 explains why exercise counts for little on the scale and a great deal for health. Chapter 8 is about which link GLP-1 drugs change and what happens when people stop. Chapter 9 is about keeping weight off, with a ledger of which claims held up. Chapter 10 is the frontier, and chapter 11 shows how to read a piece of weight-loss advice. {.lead}
 

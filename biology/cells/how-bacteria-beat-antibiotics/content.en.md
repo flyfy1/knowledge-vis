@@ -24,9 +24,9 @@ long: over 40 years
 kicker: Biology · Cells · A hands-on essay
 :::
 
-The drug has not changed.<br>So why does it cure less and less? {.sub}
-
 **An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#nodoc .note}
+
+The drug has not changed.<br>So why does it cure less and less? {.sub}
 
 Because the list of bacteria has changed. In a large crowd of bacteria there are often a very few that happen not to be harmed by a given drug. **The drug kills those it can harm, leaves the others, and the others multiply.** Next time you are facing a different crowd. Bacteria can also copy a resistance gene straight to a neighbour, even one of another species. The more a drug is used, the faster the list changes. No bacterium has “learned” to resist, and no human body has “got used to” the drug. What changed is who is still alive. A superbug is simply a bacterium that several drugs no longer harm. It is not necessarily nastier, only harder to treat. {.lead}
 

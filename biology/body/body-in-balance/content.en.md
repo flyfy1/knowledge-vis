@@ -16,9 +16,9 @@ Biology · the body and drugs · a long essay you can play with {#hero.kicker .k
 # How the body keeps things steady {#hero.title}
 
 ::: prose hero-2
-A meal, a drink, a pill, a fever,<br>and why the numbers in your body still stay put {#hero.sub .sub}
-
 **An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#hero.nodoc .note}
+
+A meal, a drink, a pill, a fever,<br>and why the numbers in your body still stay put {#hero.sub .sub}
 
 Your blood sugar, your body temperature, the salt and water in your blood: something is always coming in and something is always going out, and the amounts keep changing. Yet over a day these numbers only wobble within a narrow range. This essay asks one question: **how does the body manage it? When you push it, with a meal, a drink, a pill, or a fever, how does it respond?** Below are nine models, and each one can be dragged. By the end you will see that the answer uses only three things: intake equals output, the shape of the outflow, and a feedback loop that corrects errors. {#hero.lead .lead}
 

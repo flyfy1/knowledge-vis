@@ -22,9 +22,9 @@ na: —
 kicker: Health & the Body · The Body · An Interactive Essay
 :::
 
-How does your body recognise a virus<br>it has never met? {.sub}
-
 **An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#nodoc .note}
+
+How does your body recognise a virus<br>it has never met? {.sub}
 
 It does not know the virus in advance. **The immune system makes an enormous number of receptors with random shapes, removes most of those that grab your own body, and then copies the few cells that happen to fit the invader.** An older and faster line of defence, which looks for features common to microbes and absent from human cells, holds the ground during the days this takes. So “friend” and “foe” are not entries on a list. They are the result of a filter, and when the filter slips, the immune system hits the wrong target. Chapters 1 to 6 show how the filter works. Chapter 7 is about inflammation and fever, chapters 8 and 9 about two kinds of mistake, allergy and autoimmune disease, and chapter 10 about the frontier. Chapter 11 picks up a routine blood test and asks what each white cell count is counting. {.lead}
 
@@ -523,7 +523,7 @@ Questions worth taking to that appointment:
 - Could a recent infection, medicine or vaccine have affected it? {#q3}
 - Should it be repeated, and when? What should bring me back sooner? {#q4}
 
-**If you are having chemotherapy, or have been told that your neutrophils are very low or your immunity very weak, a temperature of 38 °C (100.4 °F) or more is an emergency: call the number your hospital gave you at once. If you cannot get through, go to an emergency department and tell them this.** For anyone else with a lasting fever, unexplained weight loss, easy bleeding or bruising, repeated infections or a lump that does not go away: do not wait to study the numbers. See a doctor soon. {#p.doctor}
+**If you are having chemotherapy, or have been told that your neutrophils are very low or your immunity very weak, a temperature of 38 °C (100.4 °F) or more is an emergency: call the number your hospital gave you at once. If you cannot get through, go to an emergency department and tell them about the chemotherapy or the weak immunity.** For anyone else with a lasting fever, unexplained weight loss, easy bleeding or bruising, repeated infections or a lump that does not go away: do not wait to study the numbers. See a doctor soon. {#p.doctor}
 
 A blood count is a snapshot. It counts cells in the blood, while most lymphocytes sit in lymph nodes, the spleen and other tissues, out of its sight. The example above is invented and shows only the arithmetic. {.take}
 

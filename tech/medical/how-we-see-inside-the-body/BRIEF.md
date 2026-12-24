@@ -59,5 +59,5 @@ No doctor has reviewed this page. The first screen now says so (key `hero.nodoc`
   - radiologyinfo.org, radiation dose (15 April 2025): dental 0.005, limb below 0.001, chest 0.1, mammography 0.28, lung screening CT 1.5, head CT 1.6, chest CT 6.1, abdomen/pelvis CT 7.7, whole-body PET/CT 22.7 mSv.
   - cdc.gov air travel (15 July 2026): 0.035 mSv coast to coast. The 0.005 mSv per hour of the model is our rounding from such figures.
   - FDG: PMC9908780 (2023) quotes 0.019 mSv/MBq from ICRP 128 and recalculates 0.017.
-  - Background 2.4 mSv: cnsc-ccsn.gc.ca (2020), citing UNSCEAR 2008. UNSCEAR's 2026 estimate of about 3.0 was seen only in a search extract of its press release (the page refused the fetcher).
+  - Background 2.4 mSv: cnsc-ccsn.gc.ca (2020), citing UNSCEAR 2008. UNVERIFIED and not on the page: UNSCEAR may have raised its estimate to about 3.0 in 2026 (search extract of unis.unvienna.org/unis/en/pressrels/2026/unisous453.html; the page refused the fetcher).
   - Not opened: the ICRP 103 text for 5% per sievert. UKHSA's 1 in 2,000 for 10 mSv agrees with it.

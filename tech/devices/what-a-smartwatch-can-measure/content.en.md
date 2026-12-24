@@ -26,9 +26,9 @@ u.sdb: ±{v} bpm
 kicker: Technology · Everyday Devices · An Interactive Essay
 :::
 
-Of all the numbers on your watch,<br>which are measured and which are guessed? {.sub}
-
 **An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#nodoc .note}
+
+Of all the numbers on your watch,<br>which are measured and which are guessed? {.sub}
 
 The short answer: a smartwatch measures only a few things, namely light bouncing back from your skin, the movement of your wrist and, on some models, a faint voltage. **Heart rate at rest is the closest to a measurement, with average errors of mostly a few beats a minute and sometimes about 10; once you move, it goes wrong more easily. Calories, sleep stages, stress scores and VO₂ max are estimates that software builds on those few signals, with much larger errors.** Cuffless blood pressure is not something European or American heart societies currently advise using for diagnosis or for changing medicines. Rhythm alerts do find real problems, but for a young, healthy wearer one alert does not mean illness. This essay takes the numbers one at a time: what was measured, what was guessed, and on whom and with which device it was tested. {.lead}
 
@@ -255,7 +255,7 @@ mix: 2: mixed results
 
 **Question two: medical oximeters.** Here the evidence is much clearer. A 2022 analysis of 32 studies and 6,505 people judged that readings are probably too high in people with dark skin, by 1.11 percentage points on average compared with a blood test (95% interval 0.29 to 1.93). The average gap is small but points in the dangerous direction: it makes low oxygen look less serious. A study the same year, in one US health system, looked at 1,216 COVID-19 patients who had a blood test and an oximeter reading at almost the same time. At least once, the blood test showed low oxygen while the oximeter looked normal in 28.5% of Black, 30.2% of Asian, 29.8% of Hispanic and 17.2% of White patients. Those groups are race and ethnicity as patients reported them, not measured skin tone, and the two are not the same thing. These were also hospital patients and medical devices, so the figures cannot simply be carried over to watches. Research on watches is thin. The 49-person study above found no statistically significant effect of skin tone, but only a few participants had the darkest skin and it did not test low oxygen, so it does not show that watches are free of the problem.
 
-For oximeters used at home, the US Food and Drug Administration (FDA) says not to rely on the oximeter alone and to keep track of symptoms as well. If the reading looks normal and you are struggling to breathe, believe the symptom and call the emergency number (911 in the US, 999 in the UK, 112 in the EU, 120 in mainland China). For a watch, whose oxygen feature is usually labelled for fitness and wellness only, that applies all the more. {.take}
+For oximeters used at home, the US Food and Drug Administration (FDA) says not to rely on the oximeter alone and to keep track of symptoms as well. If the reading looks normal and you are struggling to breathe, believe the symptom: if breathing is very hard, call the emergency number at once (911 in the US, 999 in the UK, 112 in the EU, 120 in mainland China). For a watch, whose oxygen feature is usually labelled for fitness and wellness only, that applies all the more. {.take}
 
 ## How accurate are smartwatches for calories burned? {#ch6}
 

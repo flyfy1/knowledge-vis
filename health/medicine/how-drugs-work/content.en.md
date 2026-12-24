@@ -26,9 +26,9 @@ na: —
 kicker: Health & the Body · Medicine · An Interactive Essay
 :::
 
-How does a pill weighing a few milligrams know<br>where to go in the body and what to do? {.sub}
-
 **An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#nodoc .note}
+
+How does a pill weighing a few milligrams know<br>where to go in the body and what to do? {.sub}
 
 Swallow a ten-milligram blood-pressure tablet and it carries no GPS and no motor. It simply dissolves in stomach fluid, crosses into the bloodstream, and gets pumped to every corner of the body. Within an hour blood pressure begins to drift down, while your liver, muscles, and hair follicles do not all react at once. **A few milligrams of powder inside a seventy-kilogram body is neither a smart missile nor magic. It relies on an astronomical number of molecules colliding randomly through thermal motion, sticking only to proteins whose three-dimensional shape and charge match; whether binding flips a switch on, jams it shut, or turns it halfway determines the effect; and how much survives the gut wall and liver determines how much reaches the blood.** Chapter 1 counts the molecules in a tablet and introduces the four main families of protein targets. Chapter 2 builds the occupancy curve—concentration, affinity, and competitive antagonism. Chapter 3 separates agonists from partial agonists and potency from efficacy. Chapter 4 shows why selectivity and side effects are two sides of the same coin. Chapter 5 follows an oral dose from mouth to blood through absorption and first-pass metabolism. Chapter 6 looks at liver enzymes, grapefruit juice, and prodrugs. Chapter 7 explains why antibiotics are useless against viruses. Chapter 8 untangles placebo, natural recovery, and regression to the mean in clinical trials. Chapter 9 follows a drug through Phase I–III trials, counts why roughly nine in ten fail, and audits common beliefs about medicine. Chapter 10 covers the 2026 frontier, and Chapter 11 shows how to read a drug label. {.lead}
 

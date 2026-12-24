@@ -27,9 +27,9 @@ g.claim: Claimed
 kicker: Health & the Body · Weighing the Evidence · A Hands-on Essay
 :::
 
-“Study finds X cuts the risk of a disease by 30%.”<br>What does that sentence actually tell me? {.sub}
-
 **An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#nodoc .note}
+
+“Study finds X cuts the risk of a disease by 30%.”<br>What does that sentence actually tell me? {.sub}
 
 Stories like this arrive every day: coffee drinkers live longer, people who take a supplement get less cancer, a new drug halves some lab value. Some are overturned by bigger studies a few years later; some really do change what doctors do. **The same words, “a study found”, can stand for a handful of patients or for a randomised trial of tens of thousands; the same “30% lower risk” can mean one fewer case in a hundred people or one fewer in ten thousand. How do you tell from one sentence what it is worth?** Chapter 1 covers the five sources a health claim can come from. Chapter 2 covers the most common mistake of observational studies: people who look after themselves were healthier to begin with, and people who fall ill change their habits. Chapter 3 turns “30% lower” into “how many people must be treated for one to benefit”. Chapter 4 is about lab values that get better while the patient does not. Chapter 5 shows why screening almost always raises “five-year survival”. Chapter 6 reads confidence intervals and asks what happens when one trial is cut into many pieces. Chapter 7 pools many trials and looks at how the unpublished ones in the drawer change the answer. Chapter 8 follows a finding from the paper to the headline. Chapter 9 takes stock of which medical findings held up and which were overturned, Chapter 10 is the frontier, and Chapter 11 is seven questions to ask of any health story. {.lead}
 

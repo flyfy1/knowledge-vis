@@ -20,7 +20,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261224h1",
+  "version": "20261224h2",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成，从已有知识写成；2026-12-23 由另一个独立的 Claude Code Agent（claude-opus-5-6）复核，主要研究和数字对照了已发表的摘要或全文，少数老实验只对照了后人转述；模型数字由页面代码算出并有测试钉住。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition from its own knowledge; on 2026-12-23 a second, independent Claude Code agent (claude-opus-5-6) reviewed it, checking the main studies and figures against published abstracts or full texts, and a few older experiments only against later accounts; the model numbers come from the page's own code and are pinned by tests."

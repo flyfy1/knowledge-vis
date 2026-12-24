@@ -38,9 +38,9 @@ none: none
 kicker: Technology · Water supply · A hands-on essay
 :::
 
-You turn the tap and water comes.<br>Who made it clean, and who pushes it? {.sub}
-
 **An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#nodoc .note}
+
+You turn the tap and water comes.<br>Who made it clean, and who pushes it? {.sub}
 
 **Tap water usually comes from a river, a reservoir or a well. A treatment plant makes the dirt clump, lets it settle, filters the rest through sand and disinfects the water. Pumps then send it into the pipes, and a water tower or a high reservoir holds some of it up in the air, so that gravity keeps the pressure on and water climbs to your floor by itself.** Is it safe to drink? That depends on two stretches. From the plant to your street, national standards and the utility are in charge, and there are test reports you can read. Inside the building, the pipes and tanks are different in every house. In the Netherlands people usually drink it straight; in China most families boil it first. Chapters 1 to 4 show how water is cleaned, chapter 5 explains the smell of chlorine, chapters 6 and 7 cover towers, pumps and pipes, chapter 8 looks at what can go wrong between the plant and the tap, chapter 9 answers the safety question, chapter 10 visits the frontier, and chapter 11 helps when your water is cloudy, brown or smelly. {.lead}
 
