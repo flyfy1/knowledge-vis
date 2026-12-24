@@ -26,7 +26,7 @@ s7m: "One pixel kept out of every {m}. {state}{blur}"
 s7mok: "Each stripe period still gets exactly 2 samples: the boundary case, and the stripes can still be made out."
 s7mgone: "Every sample falls on the same part of a stripe, so the stripes turn into one flat shade."
 s7mfake: "Each stripe period gets fewer than 2 samples, so the 4-pixel stripes turn into false stripes {p} pixels wide."
-s7blur: " Before decimating, a {w} × {w} average is applied twice: the stripes keep only {c}% of their contrast, while the large light and dark areas survive."
+s7blur: " Before pixels are dropped, a {w} × {w} average is applied twice: the stripes keep only {c}% of their contrast, while the large light and dark areas survive."
 :::
 
 ## What are sampling and aliasing? Why do wheels spin backwards on video? {#step0 h2=h0t pre=1}
@@ -93,10 +93,10 @@ kSlider1: "Candidate k (candidate frequency |f + k·8|)"
 all1: "Overlay all 5 candidates (k = −2…2)"
 :::
 
-What to watch: keep f = 3 Hz and drag k from −2 to 2. The orange candidate gets busier and busier, yet it passes through exactly the same white dots every time; the gap at the samples stays 0 while the largest gap along the curves is big, so these really are different signals. Then press Overlay: all 5 curves meet at each white dot. {#s1hint .hint i18n=text}
+What to watch: keep f = 3 Hz and drag k from −2 to 2. The orange candidate becomes 13, 5, 3, 11 and 19 Hz, yet it passes through exactly the same white dots every time; the gap at the samples stays 0 while the largest gap along the curves is big, so these really are different signals. Then press Overlay: all 5 curves meet at each white dot. {#s1hint .hint i18n=text}
 
 ::: strings
-s1readout: "Candidate frequency |{f} + ({k})×8| = {g} Hz. Largest gap between the curves at the 9 samples = {d0}; largest gap anywhere along the curves (between the samples) = {d1}. The lowest alias of this set of samples is {low} Hz."
+s1readout: "Candidate frequency |{f} + {k}×8| = {g} Hz. Largest gap between the curves at the 9 samples = {d0}; largest gap anywhere along the curves (between the samples) = {d1}. The lowest alias of this set of samples is {low} Hz."
 s1self: " (k = 0 is the signal itself.)"
 :::
 
@@ -170,6 +170,8 @@ What to watch: keep φ = 0. Park f at 3 Hz and the cyan reconstruction covers th
 ::: strings
 lines3: "Straight lines"
 s3lines: "Orange joins the dots with straight lines: typical gap to the original {el}, against {e0} for the ideal reconstruction."
+s3tiny: "less than 0.001"
+s3lgLines: "dots joined by straight lines"
 s3readout: "f = {f} Hz, φ = {ph}° → the reconstruction is a {fa} Hz cosine with amplitude {amp} and phase {rph}°. Typical gap (RMS) to the original: {e0}; to the wave predicted by folding: {e1} (truncation error only). {note}"
 s3below: "f is below 5 Hz: the reconstruction is the original."
 s3above: "f is above 5 Hz: the reconstruction is an alias, not the original, and folding flips the sign of the phase."
@@ -236,14 +238,16 @@ s5lgHear: "Hearing range 0–20 kHz"
 s5lgWant: "Wanted 5 kHz tone"
 s5lgHum: "30 kHz interference / the 14.1 kHz ghost it folds into"
 s5lgLine: "Dashed: fₛ/2 = 22.05 kHz and 24.1 kHz"
-fcSlider: "Cutoff frequency f_c (kHz)"
+fcSlider: "Cutoff frequency (kHz)"
 nSlider: "Filter order N"
 :::
 
-What to watch: leave f_c at 20 kHz and drag N from 1 to 10. The gain curve steepens, the pink dot at 30 kHz sinks and the ghost in the "what is left after sampling" chart shrinks, while the wanted 5 kHz tone barely changes. Now look at the dashed line at 24.1 kHz: between 20 and 24.1 kHz there is only a 4.1 kHz transition band, and even N = 10 pushes it down by only about 16 dB. Lowering f_c buys more attenuation at the cost of dulling the treble near 20 kHz. Why 24.1 and not 22.05? Anything between 22.05 and 24.1 kHz folds to between 20 and 22.05 kHz, which people cannot hear; only above 24.1 kHz does it fold into the audible range. That narrow gap is the room 44.1 kHz leaves for the filter (this is a bandwidth budget, not the history of the number). {#s5hint .hint i18n=text}
+What to watch: leave the cutoff at 20 kHz and drag N from 1 to 10. The gain curve steepens, the pink dot at 30 kHz sinks and the ghost in the "what is left after sampling" chart shrinks, while the wanted 5 kHz tone barely changes. Now look at the dashed line at 24.1 kHz: between 20 and 24.1 kHz there is only a 4.1 kHz transition band, and even N = 10 pushes it down by only about 16 dB. Lowering the cutoff buys more attenuation at the cost of dulling the treble near 20 kHz. Why 24.1 and not 22.05? Anything between 22.05 and 24.1 kHz folds to between 20 and 22.05 kHz, which people cannot hear; only above 24.1 kHz does it fold into the audible range. That narrow gap is the room 44.1 kHz leaves for the filter (this is a bandwidth budget, not the history of the number). {#s5hint .hint i18n=text}
 
 ::: strings
-s5readout: "f_c = {fc} kHz, N = {N}: the 5 kHz tone changes by {w} dB; the 30 kHz interference is pushed to {h} dB and then folds to 14.1 kHz. At 20 kHz (the top of hearing) the loss is {e} dB; at 24.1 kHz the filter manages only {s} dB, and anything between 24.1 and 64.1 kHz folds into 0–20 kHz."
+s5tiny: "less than 0.01 dB"
+s5by: "{w} dB"
+s5readout: "Cutoff {fc} kHz, N = {N}: the 5 kHz tone changes by {w}; the 30 kHz interference is pushed to {h} dB and then folds to 14.1 kHz. At 20 kHz (the top of hearing) the loss is {e} dB; at 24.1 kHz the filter manages only {s} dB, and anything between 24.1 and 64.1 kHz folds into 0–20 kHz."
 :::
 
 ## How do you choose a sampling rate? Common rates compared {#step8 h2=h8t pre=1}
@@ -314,7 +318,7 @@ b7off: "Keep pixels directly"
 b7on: "Blur first, then keep pixels"
 :::
 
-Decimation only keeps one pixel in every few; nothing in the program draws broad stripes. Switch to “Blur first, then decimate” and the false stripes almost vanish while the sun stays, at the cost of the fine stripes. An average is not an ideal low-pass filter, so a trace remains. A watch samples light to count heartbeats, and a swinging arm can make it lock on to the wrong rhythm; see [[what-a-smartwatch-can-measure#ch3|are watch heart rates accurate during exercise]]. {#x7p5 .explain}
+Keeping pixels directly means keeping one in every few; nothing in the program draws broad stripes. Switch to “Blur first, then keep pixels” and the false stripes almost vanish while the bright patch stays, at the cost of the fine stripes. An average is not an ideal low-pass filter, so a trace remains. A watch samples light to count heartbeats, and a swinging arm can make it lock on to the wrong rhythm; see [[what-a-smartwatch-can-measure#ch3|are watch heart rates accurate during exercise]]. {#x7p5 .explain}
 
 ## Common questions about sampling and aliasing {#step9 h2=h9t pre=1}
 

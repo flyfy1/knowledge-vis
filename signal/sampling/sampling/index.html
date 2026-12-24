@@ -50,7 +50,7 @@
 </div>
 <div class="btn-row"><button class="btn toggle" id="all1" type="button" data-step="1" aria-pressed="false" data-i18n="all1">叠加全部 5 个候选（k = −2…2）</button></div>
 <p class="readout" id="r1" aria-live="polite"></p>
-    <p class="hint" data-i18n="s1hint">观察顺序：先固定 f = 3 Hz，把 k 从 −2 拖到 2：橙色候选越来越密，却每次都恰好穿过同样的白点；样点处的差一直是 0，曲线上的最大差却很大，说明它们确实是不同的信号。再按「叠加全部候选」，5 条曲线在白点处汇成一点。</p>
+    <p class="hint" data-i18n="s1hint">观察顺序：先固定 f = 3 Hz，把 k 从 −2 拖到 2：橙色候选依次是 13、5、3、11、19 Hz，却每次都恰好穿过同样的白点；样点处的差一直是 0，曲线上的最大差却很大，说明它们确实是不同的信号。再按「叠加全部候选」，5 条曲线在白点处汇成一点。</p>
   </div>
 </section>
 
@@ -79,7 +79,7 @@
     <p class="explain" data-i18n-html="x3p1">能，条件有两个：事先知道信号的最高频率 B，并且采样率<strong>严格大于</strong> 2B。2B 叫<strong>奈奎斯特率</strong>，由信号决定；fₛ/2 叫<strong>奈奎斯特频率</strong>，由采样设备决定。恰好等于两倍还不够：样点可能全落在零点上，振幅和相位也分不开。例如用 10 Hz 采样 5 Hz 的余弦：振幅 1、相位 60°，与振幅 0.5、相位 0°，留下的样点完全相同。</p>
     <p class="explain" data-i18n-html="s3e"><strong>理想重建</strong>（香农插值）在第 n 个样点处放一个 sinc 脉冲 sinc(f<sub>s</sub>t − n)，乘上样点的值，再全部相加。sinc(u) = sin(πu)/(πu)：它在自己的样点处等于 1，在其他样点处都等于 0，所以重建曲线一定穿过每个样点；它只含低于 f<sub>s</sub>/2 的频率。于是：若事先知道原信号的频率都低于 f<sub>s</sub>/2（这叫已知<strong>带限</strong>），重建就是原信号；否则重建出来的是最低的那个别名。这里 f<sub>s</sub> = 10 Hz，原信号 cos(2πft + φ)，φ 是相位；只用 n = −200…219 共 420 个样点，所以会有一点截断误差。</p>
     <div class="stage"><canvas id="c3" height="300" role="img" data-i18n-aria="c3" aria-label="原信号、样点与理想重建（0–2 秒，fₛ = 10 Hz）"></canvas></div>
-<p class="legend"><span class="lg"><span class="sw sw-ghost"></span><span data-i18n="s3lgOrig">原信号</span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s3lgRec">理想重建（420 个样点）</span></span><span class="lg"><span class="sw sw-dot"></span><span data-i18n="s3lgDot">样点（每 0.1 秒一个）</span></span></p>
+<p class="legend"><span class="lg"><span class="sw sw-ghost"></span><span data-i18n="s3lgOrig">原信号</span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s3lgRec">理想重建（420 个样点）</span></span><span class="lg"><span class="sw sw-dot"></span><span data-i18n="s3lgDot">样点（每 0.1 秒一个）</span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="s3lgLines">直线连点</span></span></p>
 <div class="controls">
 <label><span data-i18n="fSlider3">原信号频率 f（Hz）</span><output id="f3v"></output><input id="f3" data-step="3" type="range" min="0" max="20" step="0.25" value="3"></label>
 <label><span data-i18n="phSlider3">相位 φ（度）</span><output id="p3v"></output><input id="p3" data-step="3" type="range" min="0" max="180" step="5" value="0"></label>
@@ -117,11 +117,11 @@
     <div class="stage twin"><canvas id="c5" height="320" role="img" data-i18n-aria="c5a" aria-label="滤波器增益（dB）与要紧的频率（kHz）"></canvas><canvas id="c5b" height="320" role="img" data-i18n-aria="c5b" aria-label="采样后 0–22.05 kHz 内剩下的成分（dB）"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s5lgGain">滤波器增益（dB）</span></span><span class="lg"><span class="sw sw-band"></span><span data-i18n="s5lgHear">人耳范围 0–20 kHz</span></span><span class="lg"><span class="sw sw-green"></span><span data-i18n="s5lgWant">想要的 5 kHz 音</span></span><span class="lg"><span class="sw sw-pink"></span><span data-i18n="s5lgHum">30 kHz 干扰 / 它折成的 14.1 kHz 假音</span></span><span class="lg"><span class="sw sw-dash"></span><span data-i18n="s5lgLine">虚线：fₛ/2 = 22.05 kHz 与 24.1 kHz</span></span></p>
 <div class="controls">
-<label><span data-i18n="fcSlider">截止频率 f_c（kHz）</span><output id="fc5v"></output><input id="fc5" data-step="5" type="range" min="10" max="22" step="0.5" value="20"></label>
+<label><span data-i18n="fcSlider">截止频率（kHz）</span><output id="fc5v"></output><input id="fc5" data-step="5" type="range" min="10" max="22" step="0.5" value="20"></label>
 <label><span data-i18n="nSlider">滤波器阶数 N</span><output id="n5v"></output><input id="n5" data-step="5" type="range" min="1" max="10" step="1" value="2"></label>
 </div>
 <p class="readout" id="r5" aria-live="polite"></p>
-    <p class="hint" data-i18n="s5hint">观察顺序：f_c 留在 20 kHz，把 N 从 1 拖到 10：增益曲线越来越陡，30 kHz 处的粉点沉下去，「采样后剩下的成分」图里的假音变矮；想要的 5 kHz 几乎不受影响。再看 24.1 kHz 那条虚线：从 20 到 24.1 kHz 只有 4.1 kHz 的过渡带，N = 10 时那里也只压了约 16 dB。f_c 往下拖能多压一些，代价是 20 kHz 附近的高音也被削弱。为什么看 24.1 而不是 22.05？22.05 到 24.1 kHz 的成分会折到 20 到 22.05 kHz，人耳听不到；超过 24.1 kHz 才会折进能听到的范围。这道窄缝就是 44.1 kHz 留给滤波器的余量（这里只是带宽算账，不讲它的历史来历）。</p>
+    <p class="hint" data-i18n="s5hint">观察顺序：截止频率留在 20 kHz，把 N 从 1 拖到 10：增益曲线越来越陡，30 kHz 处的粉点沉下去，「采样后剩下的成分」图里的假音变矮；想要的 5 kHz 几乎不受影响。再看 24.1 kHz 那条虚线：从 20 到 24.1 kHz 只有 4.1 kHz 的过渡带，N = 10 时那里也只压了约 16 dB。截止频率往下拖能多压一些，代价是 20 kHz 附近的高音也被削弱。为什么看 24.1 而不是 22.05？22.05 到 24.1 kHz 的成分会折到 20 到 22.05 kHz，人耳听不到；超过 24.1 kHz 才会折进能听到的范围。这道窄缝就是 44.1 kHz 留给滤波器的余量（这里只是带宽算账，不讲它的历史来历）。</p>
   </div>
 </section>
 
@@ -157,7 +157,7 @@
 <div class="controls"><label><span data-i18n="m7l">每隔几个像素取 1 个</span><output id="m7v"></output><input id="m7" data-step="7" type="range" min="2" max="12" step="1" value="5"></label></div>
 <div class="btn-row"><button class="btn toggle" id="b7off" type="button" data-step="7" aria-pressed="true" data-i18n="b7off">直接抽取</button><button class="btn toggle" id="b7on" type="button" data-step="7" aria-pressed="false" data-i18n="b7on">先模糊，再抽取</button></div>
 <p class="readout" id="r7m" aria-live="polite"></p>
-    <p class="explain" data-i18n-html="x7p5">抽取只是每隔几个像素留下一个，程序里没有画过粗条纹。换成“先模糊，再抽取”，假条纹几乎消失，太阳的明暗还在，代价是细条纹也没有了。平均滤波不是理想的低通，所以还会剩下一点。手表用光测心跳也要采样，手臂一摆就容易认错节奏，见<a href="../../../tech/devices/what-a-smartwatch-can-measure/#ch3">运动时手表的心率准吗</a>。</p>
+    <p class="explain" data-i18n-html="x7p5">抽取只是每隔几个像素留下一个，程序里没有画过粗条纹。换成“先模糊，再抽取”，假条纹几乎消失，亮斑还在，代价是细条纹也没有了。平均滤波不是理想的低通，所以还会剩下一点。手表用光测心跳也要采样，手臂一摆就容易认错节奏，见<a href="../../../tech/devices/what-a-smartwatch-can-measure/#ch3">运动时手表的心率准吗</a>。</p>
   </div>
 </section>
 

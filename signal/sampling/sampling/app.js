@@ -150,7 +150,7 @@ function draw1() {
   curve(ctx, A, ts, v => M.cosw(f, v), C.ghost, { lw: 2, dash: [6, 4] });
   if (k !== 0) curve(ctx, A, ts, v => M.cosw(r.g, v), C.orange, { lw: 2 });
   for (let n = 0; n <= fs; n++) dot(ctx, A.x(n / fs), A.y(M.cosw(f, n / fs)), 5, C.text);
-  $('r1').textContent = t('s1readout', { f: fmt(f, 1), k: fmt(k, 0), g: fmt(r.g, 1), d0: r.d0.toFixed(3), d1: r.d1.toFixed(3), low: fmt(r.low, 1) }) + (k === 0 ? t('s1self') : '');
+  $('r1').textContent = t('s1readout', { f: fmt(f, 1), k: k < 0 ? '(' + fmt(k, 0) + ')' : fmt(k, 0), g: fmt(r.g, 1), d0: r.d0.toFixed(3), d1: r.d1.toFixed(3), low: fmt(r.low, 1) }) + (k === 0 ? t('s1self') : '');
 }
 
 /* ---------- step 2: the folding chart ---------- */
@@ -185,7 +185,7 @@ function draw3() {
   const P = R.P, g = P.g;
   const note = Math.abs(g) < 1e-9 && f > 0 ? t('s3zero') : P.edge ? t('s3edge') : f < fs / 2 ? t('s3below') : t('s3above');
   const rph = Math.round(P.phase * 180 / Math.PI);
-  $('r3').textContent = t('s3readout', { f: fmt(f, 2), ph: phd, fa: fmt(P.fa, 2), amp: fmt(P.amp, 3), rph: P.amp < 0 ? 0 : rph, e0: R.eOrig.toFixed(3), e1: R.eAlias.toFixed(3), note }) + (s3.lines ? ' ' + t('s3lines', { el: R.eLine.toFixed(3), e0: R.eOrig.toFixed(3) }) : '');
+  $('r3').textContent = t('s3readout', { f: fmt(f, 2), ph: phd, fa: fmt(P.fa, 2), amp: fmt(P.amp, 3), rph: P.amp < 0 ? 0 : rph, e0: R.eOrig.toFixed(3), e1: R.eAlias < 0.0005 ? t('s3tiny') : R.eAlias.toFixed(3), note }) + (s3.lines ? ' ' + t('s3lines', { el: R.eLine.toFixed(3), e0: R.eOrig.toFixed(3) }) : '');
 }
 
 /* ---------- step 4: spectral copies ---------- */
@@ -234,7 +234,7 @@ function draw5() {
   const Bp = panel(ctx, W, { top: 26, bottom: H - 26, xMin: 0, xMax: S.fs / 2, yMin: -80, yMax: 5, yTicks: [-80, -60, -40, -20, 0], xTicks: true, xSteps: [5, 10], minPx: 30, title: t('c5b') });
   const bar = (f, v, col) => { const w = Math.max(10, (Bp.P.r - Bp.P.l) * 0.06); ctx.save(); ctx.fillStyle = col; ctx.globalAlpha = 0.85; ctx.fillRect(Bp.x(f) - w / 2, Bp.y(clampDb(v)), w, Bp.y(-80) - Bp.y(clampDb(v))); ctx.restore(); };
   bar(S.want, r.want, C.green); bar(r.humAt, r.hum, C.pink);
-  $('r5').textContent = t('s5readout', { fc: fmt(fc, 1), N, w: fmt(r.want, 2), h: fmt(r.hum, 1), e: fmt(-r.edge, 1), s: fmt(-r.stopDb, 1) });
+  $('r5').textContent = t('s5readout', { fc: fmt(fc, 1), N, w: Math.abs(r.want) < 0.005 ? t('s5tiny') : t('s5by', { w: fmt(r.want, 2) }), h: fmt(r.hum, 1), e: fmt(-r.edge, 1), s: fmt(-r.stopDb, 1) });
 }
 
 /* ---------- step 7: hear it and see it (added by claude-opus-5-6, 2026-12-24) ---------- */
