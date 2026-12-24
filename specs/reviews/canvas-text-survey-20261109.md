@@ -129,7 +129,7 @@
 
 ### 仍待处理：带 Codex 标签的 12 页
 
-这些是 Codex 的改进版本。按 provenance 规则，不能由 Claude Code 修改后继续挂在 Codex 名下，所以留给 Codex，或由 Yangyu 决定处理方式。这一轮没有对它们跑 `--sweep`，派单时应一并要求。
+这些是 Codex 的改进版本。按 provenance 规则，不能由 Claude Code 修改后继续挂在 Codex 名下，所以留给 Codex，或由站长决定处理方式。这一轮没有对它们跑 `--sweep`，派单时应一并要求。
 
 | 页面 | 标签 | 最大重叠 px² | 条数 | 例子 |
 |---|---|---|---|---|

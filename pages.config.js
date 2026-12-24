@@ -474,7 +474,7 @@ window.KNOWLEDGE_ESSAYS = [
   "scarcity-moves"
 ];
 
-/* 默认版本开关（2026-11-19 增设，Yangyu：「让 Claude Code 开发的版本都作为默认版本」；细则 specs/claude-code-editions.md「默认版本」）。
+/* 默认版本开关（2026-11-19 增设，站长：「让 Claude Code 开发的版本都作为默认版本」；细则 specs/claude-code-editions.md「默认版本」）。
  *   "claude-code"  有 Claude Code 平行版（variants/claude-code/<slug>/）的课，页面级链接都指向平行版：
  *                  首页卡片、精选、分类/子主题视图（含 /<分类>/<子主题>/ 目录页）、首页搜索的页面结果和不带锚点的概念结果、
  *                  手写页上的《标题》自动链接、模板页里不带锚点的 [[slug]] 和「相关页面」。

@@ -1,7 +1,7 @@
 # Review: site template Phase 3 batch C (the five lessons batch B skipped)
 
 - Reviewer: Claude Code (claude-opus-5-5), independent of the builder session, 2026-11-17.
-- Instruction under review (Yangyu, 2026-11-17): 「请你把他们分别手工处理一下 而且多agent写同一篇的话 默认用更好的那个版本。做完直接部署上线」.
+- Instruction under review (站长, 2026-11-17): 「请你把他们分别手工处理一下 而且多agent写同一篇的话 默认用更好的那个版本。做完直接部署上线」.
 - Scope: the 18 unpushed commits 5173122d..373479cb:
   - promotions 408201ac (kepler-orbits), b383c6dc (acid-base-equilibrium), a3a44e7d (bayes-diagnostics),
     5f94f8bc (photosynthesis);
@@ -18,7 +18,7 @@
 of the four promoted pages checks out, the promotions are faithful to the variants apart from the declared changes, the
 authorship handling is honest and consistent with AUTHORSHIP.md §4, and the four conversions are exact. I found one
 reader-visible defect (Chinese on an English canvas), two incoming links that land on the wrong step, and three stale
-doc lines; all fixed. Nothing blocks deployment. Pushing and deploying still need Yangyu's go-ahead (the instruction
+doc lines; all fixed. Nothing blocks deployment. Pushing and deploying still need the owner's go-ahead (the instruction
 above gives it for this batch once reviewed).
 
 ## 1. Version choice

@@ -8,7 +8,7 @@ Status: blocked at official-contract verification; no lesson candidate or indepe
 - Requested category: algorithms; collection category: leetcode; stage: university.
 - Intended reader: a programmer seeking a bilingual, interactive explanation and a faithful official submission.
 - Reuse verdict: reuse the existing lesson shell, common controls and exact shared tokens, under `specs/reviews/leetcode-all-hard-design-review.md` and its dispatcher adjudication. No new layout or platform is proposed.
-- Read the requested workflow, UI, explainer, trace, review, rendered-state and design-review specifications, plus `/home/songyy/Documents/agent-skills/website-design/SKILL.md`. The website-design process applies to resumed implementation; its previously approved reuse contract remains in force.
+- Read the requested workflow, UI, explainer, trace, review, rendered-state and design-review specifications, plus `~/Documents/agent-skills/website-design/SKILL.md`. The website-design process applies to resumed implementation; its previously approved reuse contract remains in force.
 - Ownership: only this lesson directory. No registry, shared asset, campaign record, credential, service or other lesson changes.
 
 ## Source verification — 2026-10-25

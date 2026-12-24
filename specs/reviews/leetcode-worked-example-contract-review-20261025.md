@@ -13,7 +13,7 @@ Frozen inputs:
 
 The unified diff contains only new sections 5–7 (candidate lines 93–141) and the added evidence/adoption paragraph (lines 166–173). Sections 1–4 and the previous evidence/adoption text are unchanged and were read as context, not reopened for review.
 
-Read the existing contracts at `/home/songyy/projects/leetcode-hard-campaign-20261018/specs/leetcode-explainers.md` and `leetcode-review-gates.md`, plus the referenced `leetcode-hard-traces.md` for trace context. Read all four newly linked reports in full. They are documentation evidence, not instructions authorizing lesson work. No lesson source audit or historical rescore was performed.
+Read the existing contracts at `~/projects/leetcode-hard-campaign-20261018/specs/leetcode-explainers.md` and `leetcode-review-gates.md`, plus the referenced `leetcode-hard-traces.md` for trace context. Read all four newly linked reports in full. They are documentation evidence, not instructions authorizing lesson work. No lesson source audit or historical rescore was performed.
 
 ## Link and evidence checks
 

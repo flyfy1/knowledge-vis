@@ -1,6 +1,6 @@
 # #1157 — Online Majority Element In Subarray
 
-Author run only. Author: Codex (exact model identifier unavailable). Independent lesson review: pending, separate run required. No submission, acceptance, registration, release or learner-outcome claim. Reused product/design contract: `specs/reviews/leetcode-all-hard-design-review.md` and dispatcher adjudication; website-design skill read at `/home/songyy/Documents/agent-skills/website-design/SKILL.md`. No new layout/platform review requested: existing five-section lesson shell and controls are reused.
+Author run only. Author: Codex (exact model identifier unavailable). Independent lesson review: pending, separate run required. No submission, acceptance, registration, release or learner-outcome claim. Reused product/design contract: `specs/reviews/leetcode-all-hard-design-review.md` and dispatcher adjudication; website-design skill read at `~/Documents/agent-skills/website-design/SKILL.md`. No new layout/platform review requested: existing five-section lesson shell and controls are reused.
 
 ## Scope and contract
 Category computing / LeetCode; stage university. Reader knows Python loops, lists, dictionaries, functions and basic binary search; tree and cancellation summaries are introduced locally. Outcome: calculate a query, explain why cancellation preserves a strict majority, merge precomputed blocks, verify one candidate by positions, and reconstruct the Python class.

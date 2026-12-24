@@ -9,7 +9,7 @@ navigation include (specs/site-navigation.md). It covers the editions whose deve
   interference, standing-wave, convolution, population-ecology.
 - **Antigravity** (original editions): how-hybrid-attention-remembers, why-compute-waits-for-memory,
   how-an-economy-is-measured, why-nvme-is-fast.
-- **Alberto (Muse)** (original edition): linear-transform (authorship confirmed by Yangyu in
+- **Alberto (Muse)** (original edition): linear-transform (authorship confirmed by the owner in
   `authorship/overrides.json` against a0ef4c6954ea5d55a2b22db6dc575e99a7fd4283).
 
 ## What the repointing commit changed in these pages
@@ -33,7 +33,7 @@ specs/reviews/frozen-bubble-learning-20261026.md, which remains the record of it
 
 Note: specs/claude-code-editions.md did not repoint Codex labels when it added the navigation-only
 "compare with the Claude Code edition" link. This sweep follows AGENTS.md (every edit of a page directory
-repoints its label) as instructed; whether navigation-only sweeps should repoint is a question for Yangyu.
+repoints its label) as instructed; whether navigation-only sweeps should repoint is a question for the owner.
 
 Checked by: `node tests/page-provenance-core.cjs`, `node tests/site-nav.cjs`, `tests/site-nav-browser.cjs`
 (self-check, Claude Code).

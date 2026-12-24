@@ -8,7 +8,7 @@ Official contract and actual Python3 selector/interface: `../provenance/official
 
 ## Commands and observed results
 
-Executed from `/home/songyy/projects/leetcode-hard-lane-730-20261025`:
+Executed from `~/projects/leetcode-hard-lane-730-20261025`:
 
 - `python3 -B leetcode/730/tests/build_copy.py --check` — passed. The authoring helper rejects duplicate keys before insertion and checks the complete generated two-string-pair dictionary.
 - `python3 -B leetcode/730/tests/test_solution.py` — passed 2,054 exhaustive/seeded mask-oracle cases, both official examples (6, 104860361), and three n=1000 cases against a different endpoint-inclusion/exclusion recurrence. Repeated a returns 1000. Runtime report in `evidence/python-results.json`.

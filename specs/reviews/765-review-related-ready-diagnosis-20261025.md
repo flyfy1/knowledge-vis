@@ -59,7 +59,7 @@ central-state mutation.
 Served the incomplete frozen tree using `python3 -m http.server 18866 --bind
 127.0.0.1 --directory /tmp/leetcode-765-repaired-candidate-20261025`. Ran the archived
 `baseline.cjs` and `differential.cjs` with the installed Playwright package through
-`NODE_PATH=/Users/songyy/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules`.
+`NODE_PATH=~/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules`.
 The baseline terminates with the recorded 30-second readiness timeout; the
 differential runner exits 0 after recording both red fixture trials and the green
 diagnostic overlay. That exit is not a full-suite success.

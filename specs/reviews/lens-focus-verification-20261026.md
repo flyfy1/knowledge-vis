@@ -37,10 +37,10 @@ S1u/h、S2u、S3p用原生step=any保留连续拖动；S2方向键0.1单位，�
 运行文件lens四件套与原BRIEF；reflection-refraction的index/i18n与局部style只补已有课程互链/说明及新入口48px目标；新增lens/tests/focus-core.cjs、focus-browser.cjs及既有索引/本证据。无atlas运行变更、框架依赖或无关重构。
 
 ```sh
-# /Users/songyy/Documents/knowledge-vis；已有服务器运行时不重复启动
+# ~/Documents/knowledge-vis；已有服务器运行时不重复启动
 python3 -m http.server 18775 --bind 127.0.0.1
 node lens/tests/focus-core.cjs
-NODE_PATH=/Users/songyy/Documents/integ-life/integ-games/node_modules \
+NODE_PATH=~/Documents/integ-life/integ-games/node_modules \
   ATLAS_BASE_URL=http://127.0.0.1:18775 LENS_EVIDENCE=/tmp/lens-focus \
   node lens/tests/focus-browser.cjs
 ```

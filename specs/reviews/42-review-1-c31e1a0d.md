@@ -73,7 +73,7 @@ Scope: problem 42, candidate e8db40883f410333b53431d80aeaedc7fab566fb; metadata 
 
 Reproduce from repository root: `python3 -B scripts/register_leetcode_lesson.py 42 --validate-only`.
 
-Expected: non-mutating preflight succeeds, with `lesson-entry.json` complexity exactly one nonempty string covering time and space. Actual: exit **2**, `Metadata validation failed: [Errno 2] No such file or directory: '/home/songyy/projects/leetcode-hard-campaign-20261018/leetcode/42/lesson-entry.json'`. Listing the lesson confirmed the file is absent. The complexity field therefore cannot satisfy the required gate. Violates frozen rubric non-mutating metadata preflight and the user's explicit metadata gate. Owner/next action: lesson author provides valid metadata in a new candidate; reviewer reruns preflight. Fix revision: none. Regression/closure: pending; no candidate repair or registration performed.
+Expected: non-mutating preflight succeeds, with `lesson-entry.json` complexity exactly one nonempty string covering time and space. Actual: exit **2**, `Metadata validation failed: [Errno 2] No such file or directory: '~/projects/leetcode-hard-campaign-20261018/leetcode/42/lesson-entry.json'`. Listing the lesson confirmed the file is absent. The complexity field therefore cannot satisfy the required gate. Violates frozen rubric non-mutating metadata preflight and the user's explicit metadata gate. Owner/next action: lesson author provides valid metadata in a new candidate; reviewer reruns preflight. Fix revision: none. Regression/closure: pending; no candidate repair or registration performed.
 
 ### 42-TEACH-01 — Hand example states depths without working them out (required, medium, open)
 

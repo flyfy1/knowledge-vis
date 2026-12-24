@@ -3,7 +3,7 @@
 ## 定位与边界
 - 这是**试验页**，目的是验证「3D 建模可视化」在本站的效果与成本，不进正式队列。
 - 在独立克隆 ~/Documents/knowledge-vis-3dtrial 里做，新目录 `space-diagonal/`；**不要**登记进 pages.config.js、不要改其他页面、不要 commit 到主 checkout、不要部署。做完留在这个克隆里等验收。
-- 渲染方式（2026-10-17 Yangyu 拍板修订）：**用 Three.js**（CDN 引 pinned 版本 + importmap，OrbitControls 走 examples/jsm；具体版本与 CDN 由你选定并在报告里注明）。半透明面 + 边线 + 简单光照做出深度感，两条对角线用粗线/圆柱体保证在体内也看得清；本站自此页起允许 Three.js 作为 3D 页型的标准依赖（其余规范不变）。
+- 渲染方式（2026-10-17 站长拍板修订）：**用 Three.js**（CDN 引 pinned 版本 + importmap，OrbitControls 走 examples/jsm；具体版本与 CDN 由你选定并在报告里注明）。半透明面 + 边线 + 简单光照做出深度感，两条对角线用粗线/圆柱体保证在体内也看得清；本站自此页起允许 Three.js 作为 3D 页型的标准依赖（其余规范不变）。
 
 ## 教学设计（先想清楚再写码）
 核心直觉一句话：空间对角线不是新公式——是把勾股定理**连用两次**（先底面、再竖起来的那个直角三角形）。

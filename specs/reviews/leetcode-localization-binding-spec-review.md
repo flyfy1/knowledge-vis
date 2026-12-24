@@ -16,7 +16,7 @@ work, or establish release readiness.
 ## Scope and independent assessment
 
 Read WORKFLOW.md and
-`/home/songyy/Documents/agent-skills/website-design/SKILL.md`, inspected the actual
+`~/Documents/agent-skills/website-design/SKILL.md`, inspected the actual
 parent-to-candidate diff and surrounding explainer/review contracts, and checked
 the relevant UI-I18N-SPEC.md and Hard trace language-switch rules. No applicable
 AGENTS.md was found in the checkout or checked ancestor locations. The candidate

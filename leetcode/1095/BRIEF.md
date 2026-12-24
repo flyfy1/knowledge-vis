@@ -1,6 +1,6 @@
 # #1095 Find in Mountain Array — author brief
 
-Author run only. Independent review pending; no acceptance, deployment, actual learner result or LeetCode submission claimed. Candidate c1; exact model identifier unavailable. Own only leetcode/1095. Apply the approved reused pattern and dispatcher adjudication in specs/reviews/leetcode-all-hard-design-review.md, and /home/songyy/Documents/agent-skills/website-design/SKILL.md. No new product/layout review is asserted.
+Author run only. Independent review pending; no acceptance, deployment, actual learner result or LeetCode submission claimed. Candidate c1; exact model identifier unavailable. Own only leetcode/1095. Apply the approved reused pattern and dispatcher adjudication in specs/reviews/leetcode-all-hard-design-review.md, and ~/Documents/agent-skills/website-design/SKILL.md. No new product/layout review is asserted.
 
 Product: one lesson in the existing LeetCode collection; category algorithms (collection leetcode), stage university. Reader knows indexing, comparisons and Python while loops. Smallest useful outcome: reconstruct three binary searches with the minimum-index guarantee and prove the get-call budget. Learning loop: hand-read → observe slope → shrink a justified interval → predict → map to Python.
 

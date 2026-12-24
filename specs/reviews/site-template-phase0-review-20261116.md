@@ -15,7 +15,7 @@
 - Two defects would have hit as soon as there were two migrated pages, or a first native essay. Both are fixed:
   - backlinks echoed between migrated pages;
   - a draft could not be built.
-- One open issue needs Yangyu: the D3 hardening below. It changes AUTHORSHIP.md semantics.
+- One open issue needs the owner: the D3 hardening below. It changes AUTHORSHIP.md semantics.
 
 ## What was run
 
@@ -79,7 +79,7 @@
   - The deriving commit goes to the new file's `mechanical` bucket when it is marked mechanical. The test pins
     this, so a `Built-By: script … / mechanical` conversion makes no one an author.
   - Files without the trailer are unaffected (verified above).
-- **Open: abuse surface (needs Yangyu, AUTHORSHIP.md §4).** The trailer is honoured on any commit, authored or
+- **Open: abuse surface (needs the owner, AUTHORSHIP.md §4).** The trailer is honoured on any commit, authored or
   mechanical, by any committer. It can name any path ever seen in history, including deleted files. So an agent
   could hand-write a new file, declare it derived from a well-attributed old one, and both:
   - become an author of the new lines;

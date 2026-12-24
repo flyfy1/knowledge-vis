@@ -1,6 +1,6 @@
 # Task: economics / investment knowledge graph (经济 · 投资 概念图谱与文章队列)
 
-Requested by Yangyu on 2026-11-25: "建立非常好的 knowledge graph", this round on 经济/投资. This file is the
+Requested by 站长 on 2026-11-25: "建立非常好的 knowledge graph", this round on 经济/投资. This file is the
 architect's plan: the concept map (§1), the trails (§2), reference briefs and the next queue of eight essays
 beyond the eleven commissioned (§3), an ownership and cross-link addendum for each commissioned essay A–K (§4),
 and what the atlas needs fixed (§5). Writers get their §4 addendum; the registrar gets §1 and §5.

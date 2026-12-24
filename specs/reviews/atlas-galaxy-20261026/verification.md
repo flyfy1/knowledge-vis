@@ -25,8 +25,8 @@ Commands from repository root, serial browser runs:
 
 ```
 node atlas/galaxy/tests/core.cjs
-NODE_PATH=/Users/songyy/Documents/integ-life/integ-games/node_modules node atlas/galaxy/tests/browser.cjs
-NODE_PATH=/Users/songyy/Documents/integ-life/integ-games/node_modules node atlas/galaxy/tests/integration.cjs
+NODE_PATH=~/Documents/integ-life/integ-games/node_modules node atlas/galaxy/tests/browser.cjs
+NODE_PATH=~/Documents/integ-life/integ-games/node_modules node atlas/galaxy/tests/integration.cjs
 ```
 
 Server: `python3 -m http.server 18783 --bind 127.0.0.1`.

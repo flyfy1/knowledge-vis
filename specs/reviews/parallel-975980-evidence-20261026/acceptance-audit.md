@@ -72,7 +72,7 @@ covering only the three missing areas without clipboard activity or a full rerun
 Exact execution command (script streamed over SSH, no script written on Pi):
 
 ```sh
-ssh pi 'NODE_PATH=/home/songyy/projects/integ-games/node_modules PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH=/home/songyy/.cache/ms-playwright/chromium-1248/chrome-linux-arm64/chrome /home/songyy/.local/node-v22.23.2-linux-arm64/bin/node -' < specs/reviews/parallel-975980-evidence-20261026/980-supplemental-browser.cjs
+ssh pi 'NODE_PATH=~/projects/integ-games/node_modules PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH=~/.cache/ms-playwright/chromium-1248/chrome-linux-arm64/chrome ~/.local/node-v22.23.2-linux-arm64/bin/node -' < specs/reviews/parallel-975980-evidence-20261026/980-supplemental-browser.cjs
 ```
 
 The actual execution exited **0 at 04:48:12 SGT**, Linux Chromium `156.0.8078.4`;

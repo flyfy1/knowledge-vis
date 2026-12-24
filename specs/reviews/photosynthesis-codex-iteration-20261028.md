@@ -8,7 +8,7 @@ white-screen evidence: a high-DPR canvas sizing feedback loop had produced a 300
 Playwright suite, so the remaining change could stay small and low risk. The baseline was run
 before editing and passed all nine scenarios.
 
-Repository: `/Users/songyy/Documents/projects/knowledge-vis`, remote remains
+Repository: `~/Documents/projects/knowledge-vis`, remote remains
 `git@github.com:flyfy1/knowledge-vis.git`, branch `main`. The checkout was clean at the start;
 no other pending user changes were touched. No push, merge, deployment, credential, or security
 change was performed.

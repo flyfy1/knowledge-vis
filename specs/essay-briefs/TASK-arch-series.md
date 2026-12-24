@@ -1,6 +1,6 @@
 # Task: computer architecture series (计算机体系结构)
 
-Requested by Yangyu on 2026-11-15: "我这个课程的目的可能是希望达到 computer architecture 的效果，还有比如讲一讲 CPU 的
+Requested by 站长 on 2026-11-15: "我这个课程的目的可能是希望达到 computer architecture 的效果，还有比如讲一讲 CPU 的
 L1、L2、L3 缓存，我也希望能看到对应的课程". The storage series (TASK-storage-series.md) and the bus series
 (TASK-bus-series.md) are part of the same course. Together they should cover roughly what an undergraduate
 computer-architecture course covers (Patterson & Hennessy, *Computer Organization and Design*; Hennessy &
@@ -119,7 +119,7 @@ Existing pages are marked (live). New essays are A1–A6; B and S are the other 
 
 11. B6 Thunderbolt / USB4 (in TASK-bus-series.md).
 
-Yangyu, 2026-11-15: "我希望最终的效果是可以通过这个课程，把计算机各个部件的运行原理都讲清楚". So the course also needs,
+站长, 2026-11-15: "我希望最终的效果是可以通过这个课程，把计算机各个部件的运行原理都讲清楚". So the course also needs,
 queued after the above (spec to be written when dispatched): how a computer boots (firmware, UEFI, POST, the boot
 chain; live since 2026-11-15 as `how-a-computer-boots`); how pixels reach a screen (GPU display engine, DisplayPort/HDMI, refresh, VRR; live since 2026-11-15 as `how-pixels-reach-a-screen`); how power reaches the CPU
 (PSU, VRMs, DVFS, why chips throttle); how a network card moves packets (NIC, DMA rings, offloads, RSS); how the

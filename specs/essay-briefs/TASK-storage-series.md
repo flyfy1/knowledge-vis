@@ -1,6 +1,6 @@
 # Task: storage series (硬盘与存储协议)
 
-Requested by Yangyu on 2026-11-14: "关于电脑硬盘的基础知识解释得更加详细一些……目前只看到了 NVMe，其他的协议也希望能
+Requested by 站长 on 2026-11-14: "关于电脑硬盘的基础知识解释得更加详细一些……目前只看到了 NVMe，其他的协议也希望能
 看到单独的介绍……可以写单独文章". The existing page is `computing/systems/why-nvme-is-fast/` (NVMe 为什么这么快,
 built by Antigravity, self-checked only, not independently reviewed).
 

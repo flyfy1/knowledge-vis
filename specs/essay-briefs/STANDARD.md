@@ -68,7 +68,7 @@ A chapter takes 3–6 minutes. Models appear only where they help: ch5 uses case
 
 ## 4a. Diagrams (示意图) — required from 2026-11-15
 
-Yangyu, 2026-11-15: "在生成的时候，我希望你可以生成一些对应的示意图。示意图可以没有交互，有就行". Models show how a
+站长, 2026-11-15: "在生成的时候，我希望你可以生成一些对应的示意图。示意图可以没有交互，有就行". Models show how a
 quantity behaves; diagrams show what the thing *is*. A reader should see the structure before pushing a model.
 
 - **How many.** Every chapter that introduces a structure gets at least one diagram, and an essay has at least

@@ -155,7 +155,13 @@ def main():
                  # three essays and an atlas question to the wrong step for a day (2026-12-24).
                  ('tests/concept-anchors.cjs',),
                  # A block with an emergency number is listed in page.json "urgent", so no button floats over it.
-                 ('tests/urgent-signs.cjs',)]:
+                 ('tests/urgent-signs.cjs',),
+                 # A generated label names something the reader finds at the anchor it points to: the number the
+                 # target prints, or that section's own menu entry. Read from the built pages, not from the
+                 # generator's own reader, which once agreed with the generator about 1,300 wrong labels.
+                 ('tests/step-labels.cjs',),
+                 # Docs, specs and briefs name "the owner", never a person, and write home directories as ~/.
+                 ('tests/no-owner-name.cjs',)]:
         run('node', *args)
     # Home page data (specs/home.md): a warning, never a stop. A registration that did not re-run build-home.cjs still
     # publishes; the home page then shows the fallback picture for the new page and slightly older map numbers.

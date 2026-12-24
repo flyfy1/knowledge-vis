@@ -1,6 +1,6 @@
 # Task: bus series (PCIe 与系统总线)
 
-Requested by Yangyu on 2026-11-15: "我也希望能看到关于 PCIe 以及其他系统总线的解释介绍文章。你可以先用一种语言生成，
+Requested by 站长 on 2026-11-15: "我也希望能看到关于 PCIe 以及其他系统总线的解释介绍文章。你可以先用一种语言生成，
 英文或者中文都行，然后再用简单的模型翻译到另外的语言去". Follows the storage series
 (specs/essay-briefs/TASK-storage-series.md, S1–S5 live).
 
@@ -46,7 +46,7 @@ Order: B1 and B2 first, then B6, B3, B4; B5 optional.
   Scratch in `/tmp/agent-tasks/buses/<slug>/`. Stop your server; browser tests serially. Playwright:
   `NODE_PATH=~/fast/integ-life/integ-games/node_modules`. Report goes in your reply (not `REPORT.md`).
 
-- **Diagrams are required** (Yangyu, 2026-11-15): follow STANDARD.md §4a — a static SVG diagram for every
+- **Diagrams are required** (the owner, 2026-11-15): follow STANDARD.md §4a — a static SVG diagram for every
   chapter that introduces a structure, at least six per essay. Natural ones here: the PCIe tree (root complex,
   switch, endpoints), a lane as differential pairs, the TLP/DLLP/PHY layer stack and a TLP's byte layout, the
   credit loop, the ACK/NAK replay sequence, configuration space and BARs, NRZ vs PAM4 eyes, the FLIT layout;
@@ -138,7 +138,7 @@ Starting chapter list:
 
 ## B6 · `computing/systems/how-thunderbolt-works/` (port 18936; after B1, which it builds on)
 
-Requested by Yangyu, 2026-11-15: "雷电接口是怎么工作的，我也希望看到". `how-usb-drives-talk` #ch8 already covers the
+Requested by 站长, 2026-11-15: "雷电接口是怎么工作的，我也希望看到". `how-usb-drives-talk` #ch8 already covers the
 PCIe tunnel *for a storage enclosure* (bandwidth cap, ~3 GB/s on TB3/4); link it, don't redo it. One question:
 一根 USB-C 线，为什么能同时带显示器、网卡、硬盘和充电，还能一台接一台串下去？雷电和 USB4 到底是什么关系？
 

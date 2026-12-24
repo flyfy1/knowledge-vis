@@ -4,7 +4,7 @@
 
 ## 方法与边界
 
-- 先读祖先 `/Users/songyy/AGENTS.md` 和项目 `UI-I18N-SPEC.md`；没有读课程 app.js、i18n.js、BRIEF、根代理实施结论。
+- 先读祖先 `~/AGENTS.md` 和项目 `UI-I18N-SPEC.md`；没有读课程 app.js、i18n.js、BRIEF、根代理实施结论。
 - 通过 Playwright 标准 DOM、按钮、range 输入、键盘和截图学习。没有用隐藏状态或页面内部 API 证明可理解性。
 - 顺序：采样 EN S1–S4 → ZH S1–S4 → 频响 ZH S0–S6 交互 → EN S0–S6 对照 → 六条概念链接 → 320 键盘短试。
 - 源项目只读；未启动、停止或探查服务进程，未安装依赖，未操作 LeetCode，未推送或部署。证据脚本只写当前任务目录。每段脚本都调用 browser.close()；Chrome 已释放。

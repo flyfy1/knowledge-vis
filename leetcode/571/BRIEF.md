@@ -64,7 +64,7 @@ Executed from repository root:
 `python3 -B scripts/register_leetcode_lesson.py 571 --validate-only`
 
 Exit 2: `Metadata validation failed: [Errno 2] No such file or directory:
-'/home/songyy/projects/leetcode-hard-campaign-20261018/leetcode/571/lesson-entry.json'`.
+'~/projects/leetcode-hard-campaign-20261018/leetcode/571/lesson-entry.json'`.
 
 The gate has not passed. No metadata was invented to clear it. No algorithm,
 browser, learner, LeetCode submission or independent acceptance result is claimed.

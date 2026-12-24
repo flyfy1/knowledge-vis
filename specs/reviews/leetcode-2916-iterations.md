@@ -59,7 +59,7 @@ teach-back evidence remains uncollected.
 
 The six changed public files were staged, hash-checked against both the deployed
 baseline and candidate, and published through the existing Pi static service.
-Rollback files are at `/home/songyy/backups/visual-site/astra-29f91d2` on Pi.
+Rollback files are at `~/backups/visual-site/astra-29f91d2` on Pi.
 The reviewed code is revision `29f91d2`; subsequent review-record commits do not
 change the public implementation.
 

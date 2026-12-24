@@ -10,7 +10,7 @@
 ## 实际发现与阅读顺序
 
 1. 确认工作目录；最初文件名枚举过宽，包含review/LeetCode文件名，没有将其他任务缓存或Codex会话作为结论证据。
-2. 检查适用祖先AGENTS：仅 `/Users/songyy/AGENTS.md` 存在。其本地模型清理条款未触发（未启动模型）。项目/atlas/specs未发现更深AGENTS。
+2. 检查适用祖先AGENTS：仅 `~/AGENTS.md` 存在。其本地模型清理条款未触发（未启动模型）。项目/atlas/specs未发现更深AGENTS。
 3. 读真实仓库 `README.md`。它将atlas指向 `atlas/README.md` 的current development/handoff index；部署段说明Pi生产映射，未据此执行远程操作。
 4. 读 `atlas/README.md` 全文。Current state首项为Round13，直接链接 `specs/reviews/nightly-math-physics-20261026.md`；同页Run/check给本地18775端口及零依赖检查，明确浏览器套件需串行。
 5. 按其入口读 `WORKFLOW.md`、`UI-I18N-SPEC.md` 与 `CONCEPT-MAP.md` 的概念映射入口。概念总表很长且混有LeetCode，不需要全量阅读其算法内容；聚焦数学/物理及Round11映射。
@@ -31,7 +31,7 @@
 
 ## 本人复现的检查
 
-工作目录：`/Users/songyy/Documents/knowledge-vis`。命令完整stdout/stderr、耗时和exit code在 [cli-checks.json](cli-checks.json)。
+工作目录：`~/Documents/knowledge-vis`。命令完整stdout/stderr、耗时和exit code在 [cli-checks.json](cli-checks.json)。
 
 - 4条语法检查：`node --check atlas/{app,data,motion-model,motion-bridge}.js`（实际逐文件执行）。
 - 15条核心检查：atlas的data-quality/data-quality-core/work/foundations/motion/response/rates/travel/legacy-signed-area，laplace pole-boundaries，以及complex keyboard、pinhole geometry、refraction snell、lens focus、trig tangent。

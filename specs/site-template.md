@@ -1,6 +1,6 @@
 # Site template: pages from Markdown + components, one registry, generated links
 
-- **Status: adopted 2026-11-16.** Yangyu approved the proposal with every recommended default (D1–D10), verbatim:
+- **Status: adopted 2026-11-16.** the owner approved the proposal with every recommended default (D1–D10), verbatim:
   「OK，就按照你的方案来吧。补设计图的话，你可以先通过 SVG 生成的方式去；如果需要画图的话，你可以通过我的 LLM proxy 去调用其他的 API 做图片生成」.
 - Background, measurements and the prototype: [proposals/site-template.md](proposals/site-template.md).
   Where the two differ, this file wins.
@@ -148,7 +148,7 @@ language checks; 5de49541 the linked-from colon at 320 px (site-nav.css, include
 - **Authorship gap (cannot be repaired by a commit):** 71144070's `Built-By` reads `script (…; run by Claude Code
   claude-opus-5-5)`, and the registry matches "Claude Code" in it, so `node scripts/authorship.cjs` shows the 227 new
   page.json files as `created: claude-code`, `primary: unattributed` (mechanical). They should read `created: script`;
-  §10 warns about exactly this. Content is unaffected (no label credits a page.json). If Yangyu wants it corrected,
+  §10 warns about exactly this. Content is unaffected (no label credits a page.json). If the owner wants it corrected,
   227 `authorship/overrides.json` entries would be needed; only he may confirm them. Name the operating agent in
   the body or Verified-By next time.
 - **Not in the Pages workflow:** `.github/workflows/pages.yml` runs `build-pages --all --check` but not
@@ -992,7 +992,7 @@ passed (4516 checks). The full build failed only the CJK-in-`index.html` check o
   owners' call); integral and frequency-response link to `atlas/?trail=…` (reported as not a live page).
 
 **Phase 3 batch C: the five lessons batch B skipped (2026-11-17, committed, not pushed or deployed until reviewed).**
-- **Which version first.** Each of the five has a Claude Code twin in `variants/claude-code/<slug>/`. Per Yangyu
+- **Which version first.** Each of the five has a Claude Code twin in `variants/claude-code/<slug>/`. Per the owner
   (2026-11-17, "where more than one agent wrote the same lesson, use the better version") both were compared as a reader
   is served (science, depth, interaction, bilingual text, own tests, canvas sweep, screenshots, incoming links);
   comparison and reasons in specs/reviews/lesson-version-choice-20261117.md. The Claude Code edition replaced

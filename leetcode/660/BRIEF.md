@@ -13,7 +13,7 @@ working from a tiny hand calculation toward a justified executable solution.
 Reuse the lesson pattern approved in
 `../../specs/reviews/leetcode-all-hard-design-review.md` and its dispatcher
 adjudication. The website-design skill at
-`/home/songyy/Documents/agent-skills/website-design/SKILL.md` was read; no new
+`~/Documents/agent-skills/website-design/SKILL.md` was read; no new
 layout review or independent lesson review was performed in this author run.
 
 The intended smallest useful outcome is one complete bilingual lesson with a

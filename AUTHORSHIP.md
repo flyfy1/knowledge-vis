@@ -1,8 +1,8 @@
 # 作者归属宪法（AUTHORSHIP）
 
-本仓库的每一个文件，都必须能回答「是哪个 Agent 写的」。本文件是这件事的最高约定：其他文档（WORKFLOW.md、specs/visual-page-provenance.md、各页 BRIEF）与本文冲突时，以本文为准。修改本文需要 Yangyu 同意，并在 §9 记一笔。
+本仓库的每一个文件，都必须能回答「是哪个 Agent 写的」。本文件是这件事的最高约定：其他文档（WORKFLOW.md、specs/visual-page-provenance.md、各页 BRIEF）与本文冲突时，以本文为准。修改本文需要站长同意，并在 §9 记一笔。
 
-- 制定：Claude Code（claude-opus-5-5），2026-11-08，应 Yangyu 要求起草
+- 制定：Claude Code（claude-opus-5-5），2026-11-08，应站长要求起草
 - 状态：生效
 
 ## 1. 原则
@@ -25,8 +25,10 @@ Agent 是「执行者」，模型是它当时用的具体模型。两者分开�
 | `alberto` | Alberto（Muse）编排者及其派出的子 Agent | `muse-wonder`、`muse-spark` |
 | `antigravity` | Antigravity（Google DeepMind）及其派出的子 Agent | `gemini-pro-orchestrator-neon`、`gemini-flash-worker-agy`、`gemini-4-neon`、`gemini-4-hydrogen`、`gemini-pro`、`gemini-flash` |
 | `script` | 确定性脚本，没有模型参与 | `none` |
-| `human` | Yangyu 亲手写的 | — |
+| `human` | 站长亲手写的 | — |
 | `unattributed` | 历史里没有可用声明（保留值，不得用于新提交） | — |
+
+**不写人名**（2026-12-25 决定）：本仓库的文档、规范、BRIEF、归属数据和页面文本里，提到站长一律写「站长」或 "the owner"，不写姓名、邮箱，也不写带账号名的主目录路径（写 `~/`）。原话引用保留措辞，只去掉名字。`tests/no-owner-name.cjs` 在部署前检查这一条，比对用的名字在运行时从 git config 和环境变量读，不写进代码。Git 历史、提交身份和 LICENSE 不改。
 
 ## 3. 提交声明格式
 
@@ -90,7 +92,7 @@ Derived-From: <旧路径> -> <新路径>
 
 未归属的文件主要来自 2026-10-17 至 10-31 之间、没写 `Built-By` 的集成和证据提交，多数在 `leetcode/`、`specs/reviews/` 下。补救方式：
 
-- 由 Yangyu（或经他确认的知情者）在 `authorship/overrides.json` 的 `commits` 里按提交补记 Agent，并写明 `source`（谁确认、何时）。
+- 由站长（或经其确认的知情者）在 `authorship/overrides.json` 的 `commits` 里按提交补记 Agent，并写明 `source`（谁确认、何时）。
 - 单个文件确有特殊情况（例如提交 A 名义上是集成，实际是某 Agent 手写的），写进 `files`。
 - 不得通过推测批量补记。
 
@@ -125,8 +127,9 @@ node scripts/authorship.cjs --write                                 # 生成完�
 
 | 日期 | 修订 | 执行 | 同意 |
 | --- | --- | --- | --- |
-| 2026-11-08 | 初版 | Claude Code（claude-opus-5-5） | Yangyu（口头要求起草） |
-| 2026-11-13 | §2 注册 `antigravity` Agent | Antigravity | Yangyu（对话同意） |
-| 2026-11-16 | §4 增加派生规则：`Derived-From: <旧路径> -> <新路径>` trailer，`scripts/authorship.cjs` 据此让新文件继承旧文件的归属，旧文件保留自己的记录（站点模板提案 specs/proposals/site-template.md 的决定 D3） | Claude Code（claude-opus-5-5） | Yangyu（对话同意，2026-11-16 批准站点模板提案并按推荐取 D1–D10，原话：「OK，就按照你的方案来吧。补设计图的话，你可以先通过 SVG 生成的方式去；如果需要画图的话，你可以通过我的 LLM proxy 去调用其他的 API 做图片生成」） |
-| 2026-11-16 | §4 派生规则收紧：只认 `Authorship-Impact: mechanical` 提交，且旧路径须在父提交中存在，防止手写改写借用旧文件作者（Phase 0 独立评审 specs/reviews/site-template-phase0-review-20261116.md 的建议；是对同日 D3 的收窄，不扩大其适用范围） | Claude Code（claude-opus-5-5） | Yangyu（同上一行的 D3 同意；本条只收窄，待其确认） |
-| 2026-11-21 | §2、§3、§4、§7、§8 增加思考深度（`thinking`）要求与 Antigravity 双模型 id（`gemini-pro-orchestrator-neon` / `gemini-flash-worker-agy` / `gemini-4-neon`）；`scripts/authorship.cjs` 解析 `thinking`；`page-provenance.json` 与页头标签支持 `model` / `thinking` 字段；通过 `authorship/overrides.json` 追溯补录 2026-11-21 16 笔已推送 Antigravity 提交的模型与思考深度 | Antigravity（`gemini-pro-orchestrator-neon`, thinking: `effort=1.00`; executor: `gemini-flash-worker-agy`） | Yangyu（2026-11-21 对话要求：「我希望你在署名自己模型的时候，也把具体是什么模型、什么思考深度的信息加上去。然后对应的，我需要你把它写到公约里边 -这样子其他模型也可以遵守」） |
+| 2026-11-08 | 初版 | Claude Code（claude-opus-5-5） | 站长（口头要求起草） |
+| 2026-11-13 | §2 注册 `antigravity` Agent | Antigravity | 站长（对话同意） |
+| 2026-11-16 | §4 增加派生规则：`Derived-From: <旧路径> -> <新路径>` trailer，`scripts/authorship.cjs` 据此让新文件继承旧文件的归属，旧文件保留自己的记录（站点模板提案 specs/proposals/site-template.md 的决定 D3） | Claude Code（claude-opus-5-5） | 站长（对话同意，2026-11-16 批准站点模板提案并按推荐取 D1–D10，原话：「OK，就按照你的方案来吧。补设计图的话，你可以先通过 SVG 生成的方式去；如果需要画图的话，你可以通过我的 LLM proxy 去调用其他的 API 做图片生成」） |
+| 2026-11-16 | §4 派生规则收紧：只认 `Authorship-Impact: mechanical` 提交，且旧路径须在父提交中存在，防止手写改写借用旧文件作者（Phase 0 独立评审 specs/reviews/site-template-phase0-review-20261116.md 的建议；是对同日 D3 的收窄，不扩大其适用范围） | Claude Code（claude-opus-5-5） | 站长（同上一行的 D3 同意；本条只收窄，待其确认） |
+| 2026-11-21 | §2、§3、§4、§7、§8 增加思考深度（`thinking`）要求与 Antigravity 双模型 id（`gemini-pro-orchestrator-neon` / `gemini-flash-worker-agy` / `gemini-4-neon`）；`scripts/authorship.cjs` 解析 `thinking`；`page-provenance.json` 与页头标签支持 `model` / `thinking` 字段；通过 `authorship/overrides.json` 追溯补录 2026-11-21 16 笔已推送 Antigravity 提交的模型与思考深度 | Antigravity（`gemini-pro-orchestrator-neon`, thinking: `effort=1.00`; executor: `gemini-flash-worker-agy`） | 站长（2026-11-21 对话要求：「我希望你在署名自己模型的时候，也把具体是什么模型、什么思考深度的信息加上去。然后对应的，我需要你把它写到公约里边 -这样子其他模型也可以遵守」） |
+| 2026-12-25 | §2 增加「不写人名」规则；`authorship/agents.json` 的 `human` 行改为 "The owner, by hand"，匹配式改成只认 `by hand|manual`（不再写姓名）；`authorship/overrides.json` 的 17 条 `source` 与各文档、规范、BRIEF 里的人名改为「站长」/ "the owner"，主目录路径改为 `~/`；新增 `tests/no-owner-name.cjs` 并加入部署前检查 | Claude Code（claude-opus-5-6, thinking: `effort=high`） | 站长（2026-12-25 要求：名字哪里都不要出现） |

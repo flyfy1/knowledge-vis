@@ -199,8 +199,8 @@ node language/phonology/vowel-space/tools/pb-means.cjs <该文件>          → 
 
 - 历史上只有 a0ef4c69（main）及同内容的 6ee84cd7（`local/linear-algebra` 分支），两者都**没有** Built-By；同批 10-29 的 c21cdb49、3820f26b 也都没有；`authorship/overrides.json` 的 commits/files 为空；worklog、spec、BRIEF 都没写作者；`authorship.cjs` 推导为 unattributed。
 - 唯一写着「Codex」的是标签本身（「Codex lesson · Linear map lab」，而且不合契约：无 `data-developer`、无 source revision）。同批其他页面多由 Codex 制作，但按 AUTHORSHIP §1「不猜」，这不能作为证据。
-- 处理：不登记；按 AUTHORSHIP §7「未核实来源的页面不贴标」移除 `<details class="page-provenance">` 和 provenance CSS 引用，保留其中给学习者的数值说明（「数值读数四舍五入…」）作为普通段落。若 Yangyu 确认作者，可在 `overrides.json` 补记后再贴标。
-- **后续（2026-11-09）**：Yangyu 确认作者是 Muse。已在 `overrides.json` 对 a0ef4c69 补记（agent `alberto`，模型未知），并重新贴上 `Alberto (Muse)` 原创版本标签；`page-provenance-core` 现为 32 个标签。原标签声称的 Codex 没有证据，不恢复。
+- 处理：不登记；按 AUTHORSHIP §7「未核实来源的页面不贴标」移除 `<details class="page-provenance">` 和 provenance CSS 引用，保留其中给学习者的数值说明（「数值读数四舍五入…」）作为普通段落。若站长确认作者，可在 `overrides.json` 补记后再贴标。
+- **后续（2026-11-09）**：站长确认作者是 Muse。已在 `overrides.json` 对 a0ef4c69 补记（agent `alberto`，模型未知），并重新贴上 `Alberto (Muse)` 原创版本标签；`page-provenance-core` 现为 32 个标签。原标签声称的 Codex 没有证据，不恢复。
 
 ### 结果
 
@@ -228,7 +228,7 @@ PASS page-provenance-browser
 - 跨模型（如 Codex）交叉评审：本评审与作者同模型，盲区可能重合。
 - 学习者冷走（WORKFLOW 第 3 条第一顺位）只由本评审者以「先不看 BRIEF」的方式走了一遍，没有真人体验者拖动参数验证。
 - 各页 nit：已在后续提交修复第 5 步读数（实为 should-fix，见下）、SDT 极端 F 显示、veil 平局与单复数、vowel F0 标注与 s1er 措辞；未改的是 SR 第 2 步历史轨迹、SDT 揭晓先押后看、SDT 320 宽刻度较挤（均为设计取舍或可读）。
-- ~~linear-transform 的作者需要 Yangyu 确认后才能重新贴标。~~ 已确认为 Muse 并重新贴标。
+- ~~linear-transform 的作者需要站长确认后才能重新贴标。~~ 已确认为 Muse 并重新贴标。
 - Peterson & Barney 1952 原文 Table II 未取得，vowel-space 的均值只核对到 Praat 发行的数据。
 
 ## 9. 后续修复（2026-11-09，同一会话）
@@ -250,9 +250,7 @@ PASS page-provenance-browser
 - 修复后四页共扫 9014 个画布状态，没有重叠。
 - 全站普查见 [canvas-text-survey-20261109](canvas-text-survey-20261109.md)：67 页有重叠；另外查出 coordinate-plane 第 6 步读数为空白的递归 bug，已修复（5abad24c）。
 
-## 11. 复查：§10 的扫描有漏洞（2026-11-09，同一会话，self-check）
-
-Yangyu 要求再审一遍。这次由 Claude Code 自查，没有独立评审：中途委派给 Codex 的评审已按 Yangyu 的要求停掉，没有采用它的结果。
+## 11. 复查：§10 的扫描有漏洞（2026-11-09，同一会话，self-check）站长要求再审一遍。这次由 Claude Code 自查，没有独立评审：中途委派给 Codex 的评审已按站长的要求停掉，没有采用它的结果。
 
 **§10「9014 个状态没有重叠」这个结论不完整。** 当时的 `--sweep` 有这些漏洞：
 

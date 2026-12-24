@@ -1,6 +1,6 @@
 # Round6 verification / handoff — optional starting ideas
 
-Local2026-10-26 / UTC2026-10-25. Same confirmed `/Users/songyy/Documents/knowledge-vis`; initial target baselineHEAD3116c717 includes the parallel LeetCode campaign. Local implementation/tests only. No commit,push,deployment,payment,new credentials,security or process-setting change. No repeat of the previously denied process inspection. Main index: [atlas/README](../../atlas/README.md).
+Local2026-10-26 / UTC2026-10-25. Same confirmed `~/Documents/knowledge-vis`; initial target baselineHEAD3116c717 includes the parallel LeetCode campaign. Local implementation/tests only. No commit,push,deployment,payment,new credentials,security or process-setting change. No repeat of the previously denied process inspection. Main index: [atlas/README](../../atlas/README.md).
 
 ## Completed learning loop and scope
 
@@ -67,7 +67,7 @@ git diff --check
 
 All17 checks passed. New core validates all route/background/source references and54 positive-amplitude crossing fixtures with both velocity directions;zero-amplitude rest is explicitly outside the question. Earlier6107 interval checks and all prior physical invariants still pass. A final copy clarification pairs⟨Vout⟩ with “cycle-average voltage”;data syntax/core and bilingual390px smoke passed after that wording-only change.
 
-Use existing installed Playwright, `NODE_PATH=/Users/songyy/Documents/integ-life/integ-games/node_modules`, `ATLAS_BASE_URL=http://127.0.0.1:18775`, and a writable evidence folder for each suite. **Run browser suites serially** against this lightweight server (round5 records concurrent reset limits):
+Use existing installed Playwright, `NODE_PATH=~/Documents/integ-life/integ-games/node_modules`, `ATLAS_BASE_URL=http://127.0.0.1:18775`, and a writable evidence folder for each suite. **Run browser suites serially** against this lightweight server (round5 records concurrent reset limits):
 
 ```sh
 node atlas/tests/browser.cjs

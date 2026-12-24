@@ -31,7 +31,7 @@
 
 ```sh
 node atlas/tests/signal-domain-core.cjs
-NODE_PATH=/Users/songyy/Documents/integ-life/integ-games/node_modules \
+NODE_PATH=~/Documents/integ-life/integ-games/node_modules \
   ATLAS_BASE_URL=http://127.0.0.1:18775 SIGNAL_EVIDENCE=/tmp/signal-domain \
   node atlas/tests/signal-domain-browser.cjs
 ```

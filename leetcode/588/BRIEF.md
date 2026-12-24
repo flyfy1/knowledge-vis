@@ -18,7 +18,7 @@ dispatcher adjudication. Read alongside `../../WORKFLOW.md`, `../../UI-I18N-SPEC
 `../../specs/leetcode-explainers.md`, `../../specs/leetcode-hard-traces.md`,
 `../../specs/leetcode-review-gates.md`, and
 `../../specs/leetcode-rendered-state-contract.md`. Website-design skill read at
-`/home/songyy/Documents/agent-skills/website-design/SKILL.md`.
+`~/Documents/agent-skills/website-design/SKILL.md`.
 The existing design review is carried forward; this author run does not conduct
 or claim a separate review. No new layout or shared framework is proposed.
 After access, inherit exact shared tokens and controls from `../style.css` and

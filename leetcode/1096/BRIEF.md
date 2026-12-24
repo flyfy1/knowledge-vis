@@ -1,6 +1,6 @@
 # #1096 Brace Expansion II — author brief, candidate c1
 
-Author run only; independent lesson review pending. No independent acceptance, actual learner results, LeetCode submission or publication claimed. Exact model identifier unavailable. Own only leetcode/1096. Reuse product/design review and dispatcher adjudication in specs/reviews/leetcode-all-hard-design-review.md and the website-design skill at /home/songyy/Documents/agent-skills/website-design/SKILL.md. Existing lesson pattern approved; no new framework/layout decision.
+Author run only; independent lesson review pending. No independent acceptance, actual learner results, LeetCode submission or publication claimed. Exact model identifier unavailable. Own only leetcode/1096. Reuse product/design review and dispatcher adjudication in specs/reviews/leetcode-all-hard-design-review.md and the website-design skill at ~/Documents/agent-skills/website-design/SKILL.md. Existing lesson pattern approved; no new framework/layout decision.
 
 Product verdict: reuse existing collection lesson, category algorithms (collection leetcode), stage university. Reader knows Python loops, strings and functions. Smallest useful outcome: expand a nested grammar using union and set concatenation, explain why a recursive child cannot commit its parent's alternatives. Learning loop: hand-expand a{b,c} → compare textual substitution → derive U/T state → step recursive trace → predict fresh union scope → inspect Python.
 

@@ -1,6 +1,6 @@
 # Common brief for essay builders (batch 2026-11-11)
 
-Repo: /Users/songyy/Documents/projects/knowledge-vis — a static site of interactive learning pages
+Repo: ~/Documents/projects/knowledge-vis — a static site of interactive learning pages
 (https://knowledge.integ.life). Read `AGENTS.md` first, then `/tmp/agent-tasks/standard/STANDARD.md`, then the
 reference page `demos/scarcity-moves/index.html` in full (it is the owner's stated quality bar), and
 `specs/demos.md` for the notes on its models.

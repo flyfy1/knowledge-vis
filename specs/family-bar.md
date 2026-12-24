@@ -1,6 +1,6 @@
 # Integ Life family bar (@integ-life/ui 0.8.2)
 
-Added 2026-12-10. Yangyu: "every app should have a top menu bar where you can switch between my apps. On the right,
+Added 2026-12-10. the owner: "every app should have a top menu bar where you can switch between my apps. On the right,
 if you're signed in it's an account dropdown, otherwise language switching and so on. All my apps should use the
 same layout." knowledge.integ.life is product `knowledge` in the @integ-life/ui registry.
 

@@ -1,6 +1,6 @@
 # Claude Code 平行版本 · 任务书与约定
 
-- **目标**：Yangyu 于 2026-11-09 要求，每个课程 topic 都由 Claude Code 独立写一份自己的版本，标明是 Claude 的作品、由哪个模型编写。原版和 Claude 版要能互相跳转，方便对比两边的出品。
+- **目标**：站长于 2026-11-09 要求，每个课程 topic 都由 Claude Code 独立写一份自己的版本，标明是 Claude 的作品、由哪个模型编写。原版和 Claude 版要能互相跳转，方便对比两边的出品。
 - **规则依据**：[visual-page-provenance](visual-page-provenance.md)「Parallel editions」。
 
 ## 进度
@@ -15,7 +15,7 @@
 - 两边单元测试和 canvas 扫描都通过。差别在图表可读性：
   - Opus 版每张图都有坐标刻度和图例；
   - Sonnet 版 convolution 第 1 步各行茎线被压得很矮，几乎读不出数值。
-- Yangyu 要求挑「最能代表 Claude 质量」的产出，因此正式批次全部用 `claude-opus-5-5`。
+- 站长要求挑「最能代表 Claude 质量」的产出，因此正式批次全部用 `claude-opus-5-5`。
 - Sonnet 试点不进仓库，归档在 `~/Documents/archive/knowledge-vis/claude-pilots-20261109/`。
 
 ## 目录与链接
@@ -95,7 +95,7 @@ lead 在原版 `</header>` 之后加一行静态链接「对照 Claude Code 版 
 
 ## 2026-11-17：四个平行版本成为正式版本
 
-按 Yangyu 2026-11-17「多 agent 写同一篇的话 默认用更好的那个版本」，对比后把 kepler-orbits、acid-base-equilibrium、
+按站长 2026-11-17「多 agent 写同一篇的话 默认用更好的那个版本」，对比后把 kepler-orbits、acid-base-equilibrium、
 bayes-diagnostics、photosynthesis 的 Claude Code 版本搬到了原版地址（408201ac、b383c6dc、a3a44e7d、5f94f8bc），
 power-converters 保留 Codex 原版。理由见 [reviews/lesson-version-choice-20261117.md](reviews/lesson-version-choice-20261117.md)。
 
@@ -104,9 +104,7 @@ power-converters 保留 Codex 原版。理由见 [reviews/lesson-version-choice-
 - 原版地址上去掉了「对照 Claude Code 版 →」。
 - 署名怎么记见 [visual-page-provenance](visual-page-provenance.md)「Promoting a parallel edition」。
 
-## 2026-11-19：默认版本（Claude Code 版作为默认版本）
-
-Yangyu 2026-11-19：「请你做一个配置，让 Claude Code 开发的版本都作为默认版本吧」。
+## 2026-11-19：默认版本（Claude Code 版作为默认版本）站长 2026-11-19：「请你做一个配置，让 Claude Code 开发的版本都作为默认版本吧」。
 
 **注意：Claude Code 平行版只做过自查**（编写会话自己跑单元测试、画布扫描、看截图，见上文「自检」），没有独立评审，
 也没有人工或跨模型评审；2026-11-17 只有被搬到原版地址的四课经过对比和独立评审。把它们设为默认版本，读者默认看到的

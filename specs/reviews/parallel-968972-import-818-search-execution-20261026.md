@@ -40,7 +40,7 @@ Current state SHA256: `5c21d881696fd532ebee3f0966bf4d978554aac5d0d1cd595ff8ee23d
 
 STOP SHA256: `0d004ea04e2c96b5202d1b132fa038faa85eb9c062d21a5dc52140883c1c4000`.
 
-STOP owner: `import968972-search818-stage-a-20261026-4b7e902d` (the original transaction owner, not an armed author-to-Mac STOP). Remote receipt: `/home/songyy/projects/leetcode-hard-campaign-state-20261018/import968972-search818-stage-a-20261026-4b7e902d.json`.
+STOP owner: `import968972-search818-stage-a-20261026-4b7e902d` (the original transaction owner, not an armed author-to-Mac STOP). Remote receipt: `~/projects/leetcode-hard-campaign-state-20261018/import968972-search818-stage-a-20261026-4b7e902d.json`.
 
 The queue is intentionally stopped and requires separately reviewed recovery of **only the remaining launch/arm/freeze steps**. Do not repeat imports, request adoption or reopening; do not clear STOP or relaunch from this report. No blind retry, active interruption or state mutation occurred after failure. A future successful recovery must still prove a fresh818 fix, arm its owned STOP during that stage, and finish with a ready immutable candidate and zero new reviewers before Mac measurements.
 

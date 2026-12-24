@@ -3,7 +3,7 @@
 Author candidate; separate independent lesson review remains pending.
 
 ## Product and scope
-Reuse the approved lesson contract in specs/reviews/leetcode-all-hard-design-review.md and its dispatcher adjudication. Apply the website-design skill read at /home/songyy/Documents/agent-skills/website-design/SKILL.md. Route: leetcode/730/. Category: leetcode / computing; stage: university. Reader knows Python loops and sets. Immediate job: reconstruct a duplicate-free interval count and predict a new result. Five sections expose quantity → baseline → causal partition and reversible experiment → transfer → implementation. No shared edits, registry changes or deployment.
+Reuse the approved lesson contract in specs/reviews/leetcode-all-hard-design-review.md and its dispatcher adjudication. Apply the website-design skill read at ~/Documents/agent-skills/website-design/SKILL.md. Route: leetcode/730/. Category: leetcode / computing; stage: university. Reader knows Python loops and sets. Immediate job: reconstruct a duplicate-free interval count and predict a new result. Five sections expose quantity → baseline → causal partition and reversible experiment → transfer → implementation. No shared edits, registry changes or deployment.
 
 P0/highest-return slice: explicit string-versus-index counting, earliest/latest proof, accumulated interval table, bilingual state fidelity, executable Python and independent oracle. P1: exact source transfer and related anchors. P2: none. Deferred: animations, arbitrary large browser input and execution backend; no demonstrated need and exponential teaching-set enumeration must stay bounded.
 
