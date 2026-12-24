@@ -118,7 +118,8 @@ const STR = {
     "site.bl.3": "<a href=\"../intervals-fences/\">间隔与植树 · 段数和点数差一</a>：<a href=\"../intervals-fences/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.4": "<a href=\"../negative-numbers/\">负数 · 0 以下的世界</a>：<a href=\"../negative-numbers/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.5": "<a href=\"../place-value/\">位值与计数器 · 满十进一</a>：<a href=\"../place-value/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.6": "<a href=\"../../geometry/clock-angles/\">时钟与角度 · 两根针的赛跑</a>：<a href=\"../../geometry/clock-angles/#step3\">该课第 3 步</a>"
+    "site.bl.6": "<a href=\"../why-you-cannot-divide-by-zero/\">0 为什么不能做除数，0.999… 等于 1 吗</a>：<a href=\"../why-you-cannot-divide-by-zero/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.7": "<a href=\"../../geometry/clock-angles/\">时钟与角度 · 两根针的赛跑</a>：<a href=\"../../geometry/clock-angles/#step3\">该课第 3 步</a>"
   },
   en: {
     docTitle: "Division & Remainders · Share Fairly, Name What Is Left — One Interaction at a Time",
@@ -230,7 +231,8 @@ const STR = {
     "site.bl.3": "<a href=\"../intervals-fences/\">Intervals & Fences · Gaps and Posts Differ by One</a>: <a href=\"../intervals-fences/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.4": "<a href=\"../negative-numbers/\">Negative Numbers · The World Below Zero</a>: <a href=\"../negative-numbers/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.5": "<a href=\"../place-value/\">Place Value & the Counting Frame · Ten Makes One</a>: <a href=\"../place-value/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.6": "<a href=\"../../geometry/clock-angles/\">Clocks & Angles · A Race Between Two Hands</a>: <a href=\"../../geometry/clock-angles/#step3\">its step 3</a>"
+    "site.bl.6": "<a href=\"../why-you-cannot-divide-by-zero/\">Why Can’t You Divide by Zero, and Does 0.999… Equal 1?</a>: <a href=\"../why-you-cannot-divide-by-zero/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.7": "<a href=\"../../geometry/clock-angles/\">Clocks & Angles · A Race Between Two Hands</a>: <a href=\"../../geometry/clock-angles/#step3\">its step 3</a>"
   }
 };
 

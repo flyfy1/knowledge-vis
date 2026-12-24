@@ -302,7 +302,7 @@
     <p data-i18n-html="ch4.p4">从 2⁻¹²⁷ 往下，每除一次 2 丢一位有效数字：1.7 × 2⁻¹⁴⁰ 只剩 10 位，相对误差 4.6 × 10⁻⁴；到 k = 149 只剩 2 位。把 1 一直除以 2，binary32 要除 150 次才变成 0。</p>
     <p data-i18n-html="ch4.p5">很多处理器可以设成把次正规数当 0：x86 有 FTZ 和 DAZ 两个控制位，Arm 有 FZ 位。原因是在一些芯片上，次正规数要走慢路径，一次运算会慢很多。打开冲零后，1 只除 127 次就到 0，上面那个 a − b 也变成了 0，接着 1/(a − b) 是无穷大。图形和音频程序常这么做，科学计算一般不这么做。AI 的低精度格式里，次正规数的取舍各不相同（第 7 章）。</p>
     <p data-i18n-html="ch4.p6">再看大的一头。指数全 1、尾数全 0 是<strong>无穷大</strong>：1/0 = +∞，−1/0 = −∞，最大的数再乘 2 也是 +∞（溢出）。尾数不全是 0 就是 <strong>NaN</strong>（not a number）：0/0、∞ − ∞、−1 开平方，结果都是 NaN。NaN 有一个出名的性质：它不等于任何数，包括它自己，所以 x != x 是检查 NaN 最老的办法。NaN 还会传下去：加减乘除和开平方，只要有一个操作数是 NaN，结果就是 NaN（比较运算例外，它给出"假"）。一长串计算做完，只要看最后的结果，就知道中间有没有出过问题。标准里还有 +0 和 −0：它们相等，但 1/(+0) = +∞，1/(−0) = −∞。</p>
-    <p class="take" data-i18n-html="ch4.limit">冲零在真实硬件上分两种：FTZ 把结果里的次正规数冲成 0，DAZ 把输入里的次正规数当成 0；模型只模拟了前一种。次正规数到底慢多少，取决于具体的芯片和运算，这里没有测，也不给数字。</p>
+    <p class="take" data-i18n-html="ch4.limit">冲零在真实硬件上分两种：FTZ 把结果里的次正规数冲成 0，DAZ 把输入里的次正规数当成 0；模型只模拟了前一种。次正规数到底慢多少，取决于具体的芯片和运算，这里没有测，也不给数字。换成整数除以 0，电脑会怎么样，见<a href="../../../math/arithmetic/why-you-cannot-divide-by-zero/#ch7">《0 为什么不能做除数》第 7 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch5">
@@ -575,7 +575,8 @@
       <li data-i18n-html="site.bl.6"><a href="../how-a-cpu-runs-a-program/">CPU 是怎么运行一个程序的</a>：<a href="../how-a-cpu-runs-a-program/#ch11">该文第 11 章</a> → <a href="#ch9">本页第 9 章</a>；<a href="../how-a-cpu-runs-a-program/#ch12">该文第 12 章</a></li>
       <li data-i18n-html="site.bl.7"><a href="../how-a-gpu-computes/">GPU 是怎么算的</a>：<a href="../how-a-gpu-computes/#ch1">该文第 1 章</a> → <a href="#ch9">本页第 9 章</a>；<a href="../how-a-gpu-computes/#ch8">该文第 8 章</a> → <a href="#ch7">本页第 7 章</a>、<a href="#ch8">本页第 8 章</a></li>
       <li data-i18n-html="site.bl.8"><a href="../switches-that-compute/">一堆开关是怎么学会算数的</a>：<a href="../switches-that-compute/#ch10">该文第 10 章</a> → <a href="#ch1">本页第 1 章</a></li>
-      <li data-i18n-html="site.bl.9"><a href="../../../probability/statistics/what-standard-deviation-means/">标准差和方差的区别：数据散得有多开</a>：<a href="../../../probability/statistics/what-standard-deviation-means/#ch2">该文第 2 章</a> → <a href="#ch5">本页第 5 章</a></li>
+      <li data-i18n-html="site.bl.9"><a href="../../../math/arithmetic/why-you-cannot-divide-by-zero/">0 为什么不能做除数，0.999… 等于 1 吗</a>：<a href="../../../math/arithmetic/why-you-cannot-divide-by-zero/#ch7">该文第 7 章</a> → <a href="#ch4">本页第 4 章</a></li>
+      <li data-i18n-html="site.bl.10"><a href="../../../probability/statistics/what-standard-deviation-means/">标准差和方差的区别：数据散得有多开</a>：<a href="../../../probability/statistics/what-standard-deviation-means/#ch2">该文第 2 章</a> → <a href="#ch5">本页第 5 章</a></li>
     </ul>
   </div>
 </section>
@@ -584,8 +585,8 @@
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>IEEE Std 754-2019，IEEE Standard for Floating-Point Arithmetic（格式参数、舍入、特殊值；第 1–4 章）。D. Goldberg，What Every Computer Scientist Should Know About Floating-Point Arithmetic，ACM Computing Surveys 23(1)，1991。N. J. Higham，Accuracy and Stability of Numerical Algorithms，第 2 版，SIAM 2002（求和误差、Kahan 求和）。W. Kahan，Further remarks on reducing truncation errors，CACM 8(1)，1965。B. P. Welford，Note on a method for calculating corrected sums of squares and products，Technometrics 4(3)，1962。</p><p>P. Micikevicius 等，FP8 Formats for Deep Learning，arXiv:2209.05433（2022）；OCP 8-bit Floating Point Specification（OFP8）1.0（2023 年 6 月）；OCP Microscaling Formats (MX) Specification 1.0（2023 年 9 月）；B. Darvish Rouhani 等，Microscaling Data Formats for Deep Learning，arXiv:2310.10537（2023）。NVIDIA，Introducing NVFP4 for Efficient and Accurate Low-Precision Inference（技术博客，2025）。</p><p>英特尔，Intel Advanced Vector Extensions 10.2 Architecture Specification，文档号 361050-007，第 7 版（2026 年 4 月）；英特尔 AMX（Intel 指令集扩展参考，clang amxintrin.h）。A. Fog，Instruction tables（2025-09-20 更新）。T. Downs，Gathering Intel on Intel AVX-512 Transitions（2020-01-17）；T. Downs，Ice Lake AVX-512 Downclocking（2020-08-19）。Chips and Cheese，Zen 5's AVX-512 Frequency Behavior（2025-02-28）。Arm，Scalable Matrix Extension 介绍（Arm 开发者博客）；Arm 新闻稿，Lumex CSS（2025-09-10）。S. Remke、A. Breuer，Hello SME!，arXiv:2409.18779（2024）。RISC-V International，RVA23 Profile 1.0（2024-10）。A. Fitzgibbon 等，Novel Aspects of IEEE SA P3109 Arithmetic Formats for Machine Learning，arXiv:2606.04028（2026）。</p><p><strong>模型。</strong>浮点格式和舍入：精确的有理数运算（BigInt）与按 IEEE 754 规则逐位舍入；模拟里用双精度加 TwoSum 求出精确余数再舍入，测试里与精确算法逐一核对。方差：一遍法、两遍法、Welford。求和：顺序、两两、Kahan。块缩放：按 OCP MX 1.0 第 6.3 节取比例，NVFP4 按 NVIDIA 的描述。乘加流水线：逐周期的发射模拟，参数取自 Agner Fog。频率许可：按 Downs 的测量逐微秒模拟。所有随机数用固定种子。这篇文章由 Claude（Anthropic 的 AI）写成，2026 年 11 月 16 日经另一个 Claude 实例独立评审和修改。</p></div></footer>
 
 <script src="models.js?v=b1b4adf3"></script>
-<script src="copy.zh.js?v=b0875314"></script>
-<script src="copy.en.js?v=63266a2b" onerror="void 0"></script>
+<script src="copy.zh.js?v=2eb7e1fb"></script>
+<script src="copy.en.js?v=b719cb61" onerror="void 0"></script>
 <script src="app.js?v=feb43175"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>

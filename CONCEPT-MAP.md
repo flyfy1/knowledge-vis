@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2318 个概念 · 3964 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2326 个概念 · 3979 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2724,6 +2724,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 位值与计数器 · 满十进一 / Place Value & the Counting Frame · Ten Makes One | ../math/arithmetic/place-value/#step2 | place-value#step2 |
 | 轴对称与旋转对称 / Line symmetry & rotational symmetry | ../math/geometry/symmetry-rotation/#step0 | symmetry-rotation#step0 |
 | 平面直角坐标系 · 点的地址 / The coordinate plane · addresses for points | ../math/algebra/coordinate-plane/#step2 | coordinate-plane#step2 |
+| 0 为什么不能做除数 / Why you can’t divide by zero | ../math/arithmetic/why-you-cannot-divide-by-zero/#ch1 | why-you-cannot-divide-by-zero |
 | 最大公因数与辗转相除法 / Greatest common divisor & Euclid’s algorithm | ../math/arithmetic/number-combinatorics/#step1 | number-combinatorics#step1 |
 | 不等式 · 天平倾斜，答案是一整段 / Inequalities · A Tilted Scale Has a Whole Range of Answers | ../math/algebra/inequalities/#step3 | inequalities#step3 |
 | 圆周角定理 · 恰好一半 / The inscribed angle theorem · exactly half | ../math/geometry/circle-angles/#step1 | circle-angles#step1 |
@@ -2739,6 +2740,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 立体几何 / Solid Geometry | ../math/geometry/solid-geometry/#step2 | solid-geometry#step2 |
 | 长方体的空间对角线 / The space diagonal of a box | ../math/geometry/space-diagonal/#step1 | space-diagonal#step1 |
 | 三视图 · 三张影子拼回立体 / Three Views · Three Shadows Rebuild a Solid | ../math/geometry/three-views/#step3 | three-views#step3 |
+| 0 ÷ 0：每个数都是答案 / 0 ÷ 0: every number is an answer | ../math/arithmetic/why-you-cannot-divide-by-zero/#ch2 | why-you-cannot-divide-by-zero |
+| 电脑除以 0：Infinity、NaN 与报错 / Dividing by zero on a computer: Infinity, NaN and errors | ../math/arithmetic/why-you-cannot-divide-by-zero/#ch7 | why-you-cannot-divide-by-zero |
+| “约克敦”号与除以 0（1997） / USS Yorktown and the division by zero (1997) | ../math/arithmetic/why-you-cannot-divide-by-zero/#ch8 | why-you-cannot-divide-by-zero |
+| 0.999… 等于 1 / 0.999… equals 1 | ../math/arithmetic/why-you-cannot-divide-by-zero/#ch9 | why-you-cannot-divide-by-zero |
+| 负负为什么得正 / Why a negative times a negative is positive | ../math/arithmetic/why-you-cannot-divide-by-zero/#ch10 | why-you-cannot-divide-by-zero |
+| 0 的 0 次方 / 0 to the power of 0 | ../math/arithmetic/why-you-cannot-divide-by-zero/#ch10 | why-you-cannot-divide-by-zero |
+| 能除以 0 的数系：射影直线、黎曼球面和轮 / Systems where you can divide by zero: projective line, Riemann sphere, wheels | ../math/arithmetic/why-you-cannot-divide-by-zero/#ch6 | why-you-cannot-divide-by-zero |
 | 复数与旋转 / Complex rotation | ../math/algebra/complex-numbers/#step4 | complex-numbers#step4 |
 | 复利与贴现 / Compound interest & discounting | ../investment/rates/compound-interest/#step1 | compound-interest#step1 |
 | 圆锥曲线 / Conic sections | ../math/geometry/conic-sections/#step1 | conic-sections#step1 |
@@ -5085,7 +5093,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-465 个页面拥有 2315 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+466 个页面拥有 2323 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -9831,6 +9839,21 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 对数螺旋与鹦鹉螺：不是黄金螺旋 / The logarithmic spiral and the nautilus: not a golden spiral | `math/arithmetic/is-the-golden-ratio-real/#ch7` |
 | 黄金分割的传说：帕特农、金字塔、脸和审美 / Golden ratio myths: Parthenon, pyramids, faces and beauty | `math/arithmetic/is-the-golden-ratio-real/#ch8` |
 | 前沿：花盘怎样长出斐波那契数，这种排列有多古老 / Frontier: how flower heads make Fibonacci numbers, and how old the pattern is | `math/arithmetic/is-the-golden-ratio-real/#ch10` |
+
+### 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1?
+
+`math/arithmetic/why-you-cannot-divide-by-zero/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 0 为什么不能做除数 / Why you can’t divide by zero | `math/arithmetic/why-you-cannot-divide-by-zero/#ch1` |
+| 0 ÷ 0：每个数都是答案 / 0 ÷ 0: every number is an answer | `math/arithmetic/why-you-cannot-divide-by-zero/#ch2` |
+| 电脑除以 0：Infinity、NaN 与报错 / Dividing by zero on a computer: Infinity, NaN and errors | `math/arithmetic/why-you-cannot-divide-by-zero/#ch7` |
+| “约克敦”号与除以 0（1997） / USS Yorktown and the division by zero (1997) | `math/arithmetic/why-you-cannot-divide-by-zero/#ch8` |
+| 0.999… 等于 1 / 0.999… equals 1 | `math/arithmetic/why-you-cannot-divide-by-zero/#ch9` |
+| 负负为什么得正 / Why a negative times a negative is positive | `math/arithmetic/why-you-cannot-divide-by-zero/#ch10` |
+| 0 的 0 次方 / 0 to the power of 0 | `math/arithmetic/why-you-cannot-divide-by-zero/#ch10` |
+| 能除以 0 的数系：射影直线、黎曼球面和轮 / Systems where you can divide by zero: projective line, Riemann sphere, wheels | `math/arithmetic/why-you-cannot-divide-by-zero/#ch6` |
 
 ### 有限制的时候，怎么找到最好的 / The Best You Can Do Under Constraints
 

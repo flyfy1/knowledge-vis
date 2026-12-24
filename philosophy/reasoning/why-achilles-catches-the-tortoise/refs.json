@@ -88,6 +88,19 @@
    ]
   },
   {
+   "from": "why-you-cannot-divide-by-zero",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch2"
+    },
+    {
+     "from": "ch11",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
    "from": "derivative",
    "links": [
     {

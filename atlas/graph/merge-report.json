@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2318,
-    "edges": 3964,
+    "nodes": 2326,
+    "edges": 3979,
     "trails": 14,
     "questions": 124,
-    "fragments": 436
+    "fragments": 437
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -30885,6 +30885,122 @@
       ]
     },
     {
+      "concept": "division-by-zero",
+      "page": "division-remainder",
+      "taughtBy": [
+        "division-remainder"
+      ]
+    },
+    {
+      "concept": "division-by-zero",
+      "page": "inverse-proportion",
+      "taughtBy": [
+        "inverse-proportion"
+      ]
+    },
+    {
+      "concept": "zero-over-zero-indeterminate",
+      "page": "limits-epsilon",
+      "taughtBy": [
+        "limit-epsilon-delta"
+      ]
+    },
+    {
+      "concept": "zero-over-zero-indeterminate",
+      "page": "derivative",
+      "taughtBy": [
+        "derivative"
+      ]
+    },
+    {
+      "concept": "division-by-zero-in-computers",
+      "page": "how-a-cpu-does-math",
+      "taughtBy": [
+        "ieee754-bit-layout",
+        "ulp-spacing",
+        "rounding-modes",
+        "subnormals-nan-inf",
+        "cancellation-summation",
+        "fused-multiply-add",
+        "low-precision-formats",
+        "block-scaled-formats",
+        "simd-masks",
+        "auto-vectorization",
+        "latency-throughput-frequency",
+        "sve-sme-amx",
+        "cpu-math-frontier-2026"
+      ]
+    },
+    {
+      "concept": "uss-yorktown-divide-by-zero",
+      "page": "how-a-cpu-does-math",
+      "taughtBy": [
+        "ieee754-bit-layout",
+        "ulp-spacing",
+        "rounding-modes",
+        "subnormals-nan-inf",
+        "cancellation-summation",
+        "fused-multiply-add",
+        "low-precision-formats",
+        "block-scaled-formats",
+        "simd-masks",
+        "auto-vectorization",
+        "latency-throughput-frequency",
+        "sve-sme-amx",
+        "cpu-math-frontier-2026"
+      ]
+    },
+    {
+      "concept": "repeating-nines-equal-one",
+      "page": "real-number-line",
+      "taughtBy": [
+        "real-number-line"
+      ]
+    },
+    {
+      "concept": "repeating-nines-equal-one",
+      "page": "sequences-series",
+      "taughtBy": [
+        "sequences-series"
+      ]
+    },
+    {
+      "concept": "repeating-nines-equal-one",
+      "page": "limits-epsilon",
+      "taughtBy": [
+        "limit-epsilon-delta"
+      ]
+    },
+    {
+      "concept": "negative-times-negative",
+      "page": "negative-numbers",
+      "taughtBy": [
+        "negative-numbers"
+      ]
+    },
+    {
+      "concept": "zero-to-the-zero",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "extended-number-systems",
+      "page": "complex-numbers",
+      "taughtBy": [
+        "complex"
+      ]
+    },
+    {
+      "concept": "extended-number-systems",
+      "page": "trigonometry",
+      "taughtBy": [
+        "sine",
+        "unit-circle"
+      ]
+    },
+    {
       "concept": "hypothetical-bias",
       "page": "why-we-choose-badly",
       "taughtBy": [
@@ -31003,13 +31119,13 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4732567,
+  "sizeBytes": 4746108,
   "questionsBytes": 173006,
-  "combinedBytes": 4905573,
-  "indexBytes": 90642,
+  "combinedBytes": 4919114,
+  "indexBytes": 90952,
   "chunkBytes": {
-    "math.nodes": 76353,
-    "math.edges": 232613,
+    "math.nodes": 81985,
+    "math.edges": 238249,
     "math.questions": 36438,
     "waves.nodes": 143363,
     "waves.edges": 249428,
@@ -31021,7 +31137,7 @@
     "systems.edges": 178543,
     "systems.questions": 21577,
     "measurement.nodes": 85834,
-    "measurement.edges": 294592,
+    "measurement.edges": 295336,
     "measurement.questions": 30126,
     "matter.nodes": 119030,
     "matter.edges": 134809,
@@ -31033,7 +31149,7 @@
     "earth.edges": 159158,
     "earth.questions": 6822,
     "computing.nodes": 515667,
-    "computing.edges": 498147,
+    "computing.edges": 498569,
     "computing.questions": 2766,
     "society.nodes": 475074,
     "society.edges": 631327,
@@ -31042,7 +31158,7 @@
     "tech.edges": 150210,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh.math": 3345,
+    "titles.zh.math": 3598,
     "titles.zh.waves": 5965,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 3986,
@@ -31053,7 +31169,7 @@
     "titles.zh.computing": 24823,
     "titles.zh.society": 21514,
     "titles.zh.tech": 4325,
-    "titles.en.math": 3935,
+    "titles.en.math": 4262,
     "titles.en.waves": 7106,
     "titles.en.circuits": 1871,
     "titles.en.systems": 4808,
@@ -31066,7 +31182,7 @@
     "titles.en.tech": 5175
   },
   "titleBytes": {
-    "titles.zh.math": 3345,
+    "titles.zh.math": 3598,
     "titles.zh.waves": 5965,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 3986,
@@ -31077,7 +31193,7 @@
     "titles.zh.computing": 24823,
     "titles.zh.society": 21514,
     "titles.zh.tech": 4325,
-    "titles.en.math": 3935,
+    "titles.en.math": 4262,
     "titles.en.waves": 7106,
     "titles.en.circuits": 1871,
     "titles.en.systems": 4808,
@@ -31093,5 +31209,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 118097
+  "upfrontBytes": 118407
 }

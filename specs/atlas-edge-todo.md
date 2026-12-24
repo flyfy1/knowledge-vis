@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3924 linked page pairs · 2475 covered by an atlas edge · 14 with no concept on one side · **1435 to do**.
+3943 linked page pairs · 2486 covered by an atlas edge · 14 with no concept on one side · **1443 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -416,6 +416,10 @@ anchor; a link to the page top has no anchor).
 
 - `sampling#step6` → `convolution#step4`
 
+## 单位圆：sin、cos、tan 的定义、数值表与图像 / Unit Circle Explained: Sin, Cos, Tan Chart and Graphs → 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1?
+
+- `trigonometry#step4` → `why-you-cannot-divide-by-zero#ch6`: ? → extended-number-systems
+
 ## 单位圆：sin、cos、tan 的定义、数值表与图像 / Unit Circle Explained: Sin, Cos, Tan Chart and Graphs → 声音从振动来 · 米粒会跳的鼓 / Sound from Vibration · A Drum with Jumping Rice
 
 - `trigonometry#step5` → `sound-vibration#step2`: ? → sound-vibration
@@ -576,6 +580,10 @@ anchor; a link to the page top has no anchor).
 ## 定积分 · 把小条加回整体 / The Definite Integral · Adding the Strips Back Up → 导数 · 把平均压成此刻 / The Derivative · Squeezing the Average into the Instant
 
 - `integral#step5` → `derivative#step2`: ? → derivative
+
+## 导数 · 把平均压成此刻 / The Derivative · Squeezing the Average into the Instant → 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1?
+
+- `derivative#step1` → `why-you-cannot-divide-by-zero#ch3`
 
 ## 导数 · 把平均压成此刻 / The Derivative · Squeezing the Average into the Instant → 抛物线 · 投篮的弧线 / Parabolas · The Arc of a Shot
 
@@ -1669,6 +1677,10 @@ anchor; a link to the page top has no anchor).
 ## 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains → 芝诺悖论错在哪里，忒修斯之船还是原来那艘吗 / Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained
 
 - `sequences-series#step3` → `why-achilles-catches-the-tortoise#ch2`: ? → zeno-dichotomy-achilles
+
+## 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains → 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1?
+
+- `sequences-series#step3` → `why-you-cannot-divide-by-zero#ch9`: ? → repeating-nines-equal-one
 
 ## 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains → 找规律：怎样找出规律、算出第 n 个（图解和例题） / Number Patterns: How to Find the Rule and the nth Term
 
@@ -4981,6 +4993,26 @@ anchor; a link to the page top has no anchor).
 ## 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
 
 - `is-the-golden-ratio-real#ch9` → `why-we-choose-badly#ch7`: ? → behavioural-replication-record
+
+## 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1? → 导数 · 把平均压成此刻 / The Derivative · Squeezing the Average into the Instant
+
+- `why-you-cannot-divide-by-zero#ch3` → `derivative#step1`
+
+## 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1? → 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight
+
+- `why-you-cannot-divide-by-zero#ch4` → `a-secret-in-public#mod`: ? → modular-arithmetic-finite-fields
+
+## 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1? → 单位圆：sin、cos、tan 的定义、数值表与图像 / Unit Circle Explained: Sin, Cos, Tan Chart and Graphs
+
+- `why-you-cannot-divide-by-zero#ch6` → `trigonometry#step4`: extended-number-systems → ?
+
+## 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1? → 实数与数轴 · √2 落在哪一点 / Real Numbers & the Number Line · Where √2 Lands
+
+- `why-you-cannot-divide-by-zero#ch9` → `real-number-line#step2`: repeating-nines-equal-one → real-number-line
+
+## 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1? → 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains
+
+- `why-you-cannot-divide-by-zero#ch9` → `sequences-series#step3`: repeating-nines-equal-one → ?
 
 ## 有限制的时候，怎么找到最好的 / The Best You Can Do Under Constraints → 回归与相关 · 散点云里拉一条最贴的线 / Regression & Correlation · The Best Line Through a Cloud
 

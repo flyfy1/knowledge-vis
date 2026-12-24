@@ -73,19 +73,68 @@
    "anchor": "ch9"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-a-cpu-does-math",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "inverse-proportion",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "sequences-series",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "negative-numbers",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "derivative",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "trigonometry",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
  "related": [
   "division-remainder",
-  "inverse-proportion",
   "limits-epsilon",
-  "derivative",
-  "how-a-cpu-does-math",
   "real-number-line",
-  "sequences-series",
-  "negative-numbers",
   "exponents-logarithms",
-  "complex-numbers",
-  "trigonometry"
+  "complex-numbers"
  ],
  "bindings": [
   "ch3.k10",

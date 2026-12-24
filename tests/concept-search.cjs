@@ -2255,6 +2255,16 @@ chapters.push(
   ['零的发明', 'origin of Arabic numerals', SIXTY + '#ch9'],
   ['秒的重新定义', 'redefinition of the second', SIXTY + '#ch10'],
 );
+// why-you-cannot-divide-by-zero (2026-12-24, math/arithmetic).
+const DIVZERO = 'math/arithmetic/why-you-cannot-divide-by-zero/';
+chapters.push(
+  ['0 除以 0', '0 divided by 0', DIVZERO + '#ch2'],
+  ['黎曼球面', 'Riemann sphere', DIVZERO + '#ch6'],
+  ['除零错误', 'ZeroDivisionError', DIVZERO + '#ch7'],
+  ['约克敦号除以0', 'USS Yorktown divide by zero', DIVZERO + '#ch8'],
+  ['0.999循环等于1吗', 'is 0.9 repeating equal to 1', DIVZERO + '#ch9'],
+  ['负负得正', 'why is a negative times a negative a positive', DIVZERO + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2691,6 +2701,11 @@ for (const q of ['海底隧道是怎么建的', 'how are underwater tunnels buil
 for (const q of ['为什么一小时有60分钟', 'why are there 60 minutes in an hour']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === SIXTY, `"${q}" opens the page ${SIXTY} itself (got ${hit && hit.href})`);
+}
+// why-you-cannot-divide-by-zero: the question of the whole page opens the page itself.
+for (const q of ['为什么0不能做除数', 'why can\'t you divide by zero']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === DIVZERO, `"${q}" opens the page ${DIVZERO} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

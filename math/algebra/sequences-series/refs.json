@@ -8,6 +8,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "s3e",
+   "to": "why-you-cannot-divide-by-zero",
+   "anchor": "ch9"
+  },
+  {
    "from": "s5e",
    "to": "is-the-golden-ratio-real",
    "anchor": "ch3"
@@ -68,6 +73,15 @@
     {
      "from": "ch3",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-you-cannot-divide-by-zero",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "step3"
     }
    ]
   },

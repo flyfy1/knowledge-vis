@@ -67,7 +67,7 @@ s1preLab: Pick a Δx:
 s1dxLab: Δx (difference of the x-coordinates of Q and P; may be negative)
 :::
 
-The negative-Δx side matters just as much: wherever the two sides cannot be forced to the same number, there is no derivative — for instance at a sharp corner of the curve. The wrap-up returns to this. {#s1hint .hint}
+The negative-Δx side matters just as much: wherever the two sides cannot be forced to the same number, there is no derivative — for instance at a sharp corner of the curve. The wrap-up returns to this. For a case where the two sides never meet, see [[why-you-cannot-divide-by-zero#ch3|Why Can’t You Divide by Zero?, chapter 3]]. {#s1hint .hint}
 
 ::: strings
 s1ro: Q = (<span>{qx}</span>, <span>{qy}</span>): Δx = {dx}, Δy = {dy}, secant slope = Δy ÷ Δx = <b>{slope}</b>. For y = x² this slope works out to exactly 2 + Δx — whatever Δx remains is exactly how far it still is from 2.

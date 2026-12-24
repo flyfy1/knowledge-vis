@@ -13,6 +13,7 @@ Perimeter vs area · around and inside
 Place Value & the Counting Frame · Ten Makes One
 Line symmetry & rotational symmetry
 The coordinate plane · addresses for points
+Why you can’t divide by zero
 Greatest common divisor & Euclid’s algorithm
 Inequalities · A Tilted Scale Has a Whole Range of Answers
 The inscribed angle theorem · exactly half
@@ -28,6 +29,13 @@ Straight-line slope
 Solid Geometry
 The space diagonal of a box
 Three Views · Three Shadows Rebuild a Solid
+0 ÷ 0: every number is an answer
+Dividing by zero on a computer: Infinity, NaN and errors
+USS Yorktown and the division by zero (1997)
+0.999… equals 1
+Why a negative times a negative is positive
+0 to the power of 0
+Systems where you can divide by zero: projective line, Riemann sphere, wheels
 Complex rotation
 Compound interest & discounting
 Conic sections

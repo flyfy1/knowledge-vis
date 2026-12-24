@@ -28,8 +28,8 @@
         "en": "Division undoes multiplication. Anything times 0 is 0, so no number times 0 makes 6: 6 ÷ 0 is undefined, which means neither infinite nor forbidden."
       },
       "aliases": {
-        "zh": ["除以 0", "除以零", "0 为什么不能做除数", "0为什么不能做除数的理由", "除数不能为 0"],
-        "en": ["division by zero", "divide by zero", "why can't you divide by zero", "why is one divided by zero undefined", "1 divided by 0"]
+        "zh": ["除以 0", "除以零", "0为什么不能做除数的理由", "除数不能为 0"],
+        "en": ["division by zero", "divide by zero", "why is one divided by zero undefined", "1 divided by 0"]
       },
       "relatedPages": ["division-remainder", "inverse-proportion"]
     },

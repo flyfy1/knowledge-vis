@@ -19,5 +19,6 @@
   "arts/visual/how-paper-folds/": ["一张纸能对折几次"],
   "language/writing/why-english-spelling-is-strange/": ["英语拼写为什么不规则"],
   "philosophy/reasoning/are-we-living-in-a-simulation/": ["我们活在模拟世界里吗"],
-  "chemistry/solutions/why-salt-melts-ice/": ["why does salt melt ice and make it colder"]
+  "chemistry/solutions/why-salt-melts-ice/": ["why does salt melt ice and make it colder"],
+  "math/arithmetic/why-you-cannot-divide-by-zero/": ["为什么0不能做除数"]
 }

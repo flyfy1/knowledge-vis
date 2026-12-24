@@ -6608,6 +6608,21 @@
       "path": "history/technology/why-an-hour-has-sixty-minutes/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-you-cannot-divide-by-zero": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-you-cannot-divide-by-zero-20261224",
+      "kind": "original",
+      "sourceRevision": "adc9be19692e61928ff7022eca296f1656d09b46",
+      "previousSourceRevision": "adc9be19692e61928ff7022eca296f1656d09b46",
+      "scope": {
+        "zh": "整篇长文从零编写：0 为什么不能做除数？；0 ÷ 0 等于几？；1 ÷ 0 等于无穷大吗？；规定 1 ÷ 0 等于一个数，行不行？；古印度的数学家怎么除以 0？；有没有一种数学真的能除以 0？；电脑除以 0 会怎样？；除以 0 让一艘军舰停下来了吗？；0.999… 等于 1 吗？；负负为什么得正，0 的 0 次方是多少？；“1 = 2”的证明错在哪里？",
+        "en": "Whole essay written from scratch: Why can’t you divide by zero?; What is 0 divided by 0?; Is 1 divided by 0 infinity?; Why can’t we just invent an answer for 1 ÷ 0?; What did Brahmagupta, Mahavira and Bhaskara say about dividing by zero?; Is there any maths where you can divide by zero?; What happens when a computer divides by zero?; Did dividing by zero stop a warship?; Does 0.999… equal 1?; Why is a negative times a negative a positive, and what is 0 to the power of 0?; Where is the mistake in the proof that 1 = 2?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "math/arithmetic/why-you-cannot-divide-by-zero/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

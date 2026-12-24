@@ -486,6 +486,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-salt-melts-ice",
   "how-tunnels-are-built-underwater",
   "why-an-hour-has-sixty-minutes",
+  "why-you-cannot-divide-by-zero",
   "scarcity-moves"
 ];
 
@@ -3542,6 +3543,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "黄金分割比例约 1.618，怎么算出来的？它和斐波那契数列是什么关系？向日葵里真有它，鹦鹉螺、帕特农神庙和“完美脸型”多半没有。逐条看证据，自己动手量。", en: "The golden ratio, about 1.618: how to calculate it, how the Fibonacci sequence leads to it, and what holds up in sunflowers, shells, temples and faces." },
     tags: [{ zh: "黄金分割", en: "Golden Ratio" }, { zh: "斐波那契数列", en: "Fibonacci Sequence" }, { zh: "自然中的数学", en: "Mathematics in Nature" }, { zh: "长文", en: "Long-form Essay" }],
     category: "math", subtopic: "arithmetic", stage: "senior", status: "live", path: "math/arithmetic/is-the-golden-ratio-real/", created: "2026-12-23"
+  },
+  {
+    slug: "why-you-cannot-divide-by-zero",
+    title: { zh: "0 为什么不能做除数，0.999… 等于 1 吗", en: "Why Can’t You Divide by Zero, and Does 0.999… Equal 1?" },
+    desc: { zh: "0 为什么不能做除数？6÷0 一个答案都没有，0÷0 每个数都是答案。动手试试把它定成无穷大或别的数会坏掉哪条规则，看电脑怎么除以 0，再弄清 0.999… 为什么等于 1。", en: "Why can’t you divide by zero? 6 ÷ 0 has no answer and 0 ÷ 0 has every answer. Try infinity, see what computers do, and find out why 0.999… equals 1." },
+    tags: [{ zh: "除以 0", en: "Division by Zero" }, { zh: "无穷", en: "Infinity" }, { zh: "0.999…", en: "0.999…" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "math", subtopic: "arithmetic", stage: "junior", status: "live", path: "math/arithmetic/why-you-cannot-divide-by-zero/", created: "2026-12-24"
   },
   {
     slug: "the-best-under-constraints",

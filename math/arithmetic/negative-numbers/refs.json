@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "negative-numbers",
- "refs": [],
+ "refs": [
+  {
+   "from": "s3hint",
+   "to": "why-you-cannot-divide-by-zero",
+   "anchor": "ch10"
+  }
+ ],
  "backlinks": [
   {
    "from": "switches-that-compute",
@@ -44,6 +50,15 @@
     {
      "from": "step5",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "why-you-cannot-divide-by-zero",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "step3"
     }
    ]
   }
