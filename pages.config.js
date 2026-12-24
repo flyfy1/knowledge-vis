@@ -492,6 +492,7 @@ window.KNOWLEDGE_ESSAYS = [
   "which-came-first-chicken-or-egg",
   "how-vinyl-records-work",
   "why-we-cannot-remember-being-babies",
+  "how-fake-paintings-are-caught",
   "scarcity-moves"
 ];
 
@@ -2463,6 +2464,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "光圈、快门决定有多少光进来，ISO 只决定这些光显示得多亮。从一个小孔讲起：对焦、景深、运动模糊、噪点、颜色、手机的计算摄影，以及算出来的照片还算不算记录。", en: "Aperture and shutter speed set how much light gets in; ISO only sets how bright it looks. Built up from a pinhole: focus, depth of field, blur, noise, colour, phones." },
     tags: [{ zh: "摄影", en: "Photography" }, { zh: "光学", en: "Optics" }, { zh: "图像", en: "Images" }, { zh: "长文", en: "Long-form Essay" }],
     category: "arts", subtopic: "visual", stage: "senior", status: "live", path: "arts/visual/how-a-camera-makes-a-picture/", created: "2026-12-24"
+  },
+  {
+    slug: "how-fake-paintings-are-caught",
+    title: { zh: "名画造假是怎么被识破的？", en: "How Are Fake Paintings Caught?" },
+    desc: { zh: "几粒颜料怎么证明一幅画比它的签名年轻？从梅赫伦（van Meegeren）的假维米尔讲起：铅 210、核试验留下的碳 14、不该出现的颜料、X 射线和裂纹，中国书画的临摹与印章，还有 AI。配六个能动手的模型。", en: "How can a few grains of paint show that a painting is younger than its signature? Van Meegeren’s fake Vermeers, lead-210, bomb carbon, pigments, X-rays and AI." },
+    tags: [{ zh: "艺术品鉴定", en: "Art authentication" }, { zh: "赝品", en: "Forgery" }, { zh: "断代", en: "Dating methods" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "visual", stage: "senior", status: "live", path: "arts/visual/how-fake-paintings-are-caught/", created: "2026-12-24"
   },
   {
     slug: "how-paper-folds",

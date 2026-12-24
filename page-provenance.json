@@ -6700,6 +6700,21 @@
       "path": "childhood/mind/why-we-cannot-remember-being-babies/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-fake-paintings-are-caught": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-fake-paintings-are-caught-20261224",
+      "kind": "original",
+      "sourceRevision": "0d556e2a667084f1480191538d9f92d8d793429b",
+      "previousSourceRevision": "0d556e2a667084f1480191538d9f92d8d793429b",
+      "scope": {
+        "zh": "整篇长文从零编写：专家为什么会看走眼？；梅赫伦怎样骗过了专家，又怎样被查清？；颜料里的铅怎么会“计时”？；核试验留下的碳，怎么能查一幅画？；画布是老的，画就是老的吗？；“不可能的颜料”怎么露馅？；一项检测说“没问题”，能信几分？；几项检测怎么合起来判断？；中国书画怎么辨真伪？为什么临本不等于赝品？；截至 2026 年 12 月，AI 能鉴定画吗？；看到一条“发现名画”的新闻，该问什么？",
+        "en": "Whole essay written from scratch: Why do experts get it wrong?; How did van Meegeren fool the experts, and how was he found out?; How can the lead in paint keep time?; How can carbon from nuclear tests date a painting?; If the canvas is old, is the painting old?; How does an “impossible pigment” give a painting away?; If a test finds nothing wrong, how much is that worth?; How do you put several tests together?; How is a Chinese painting judged, when a copy is not a fake?; Can AI tell a fake painting? (December 2026); What should you ask when a “lost masterpiece” is in the news?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "arts/visual/how-fake-paintings-are-caught/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

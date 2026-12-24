@@ -53,7 +53,7 @@ ok('published figures as in tables 5 and 6', B['ch10.prox'] === '95.4' && B['ch1
 ok('same keys in both languages', Object.keys(Z).sort().join() === Object.keys(E).sort().join()); const all = o => Object.values(o).join('\n');
 for (const [l, o] of [['zh', Z], ['en', E]]) { ok(`${l}: no raw binding`, !/\{=/.test(all(o))); ok(`${l}: 5.9, 1.4 and 1.0 in the text`, /5\.9/.test(all(o)) && /1\.4/.test(all(o)) && /1\.0/.test(all(o))); for (const s of ['how-cancer-starts', 'why-teeth-decay', 'what-blood-pressure-means', 'why-food-goes-bad', 'how-kidneys-clean-blood', 'how-digestion-works']) ok(`${l}: no link to ${s}`, !all(o).includes(s)); }
 for (const [p, L] of Object.entries(PJ.dynamicKeys)) for (const k of L) ok(`dynamic key ${p}.${k}`, E[`${p}.${k}`] != null && Z[`${p}.${k}`] != null);
-ok('English description at most 160 characters', RG.desc.en.length <= 160, RG.desc.en.length); ok('registry and page.json agree', RG.path === PJ.path && RG.subtopic === PJ.subtopic && !('status' in PJ));
+ok('English description at most 160 characters', RG.desc.en.length <= 160, RG.desc.en.length); ok('registry and page.json agree', RG.path === PJ.path && RG.subtopic === PJ.subtopic && PJ.status === 'live');
 
 /* registry: no id or alias already in use */
 const SR = JSON.parse(fs.readFileSync(path.join(ROOT, 'site-registry.json'), 'utf8')), used = new Set(), names = new Set();

@@ -517,7 +517,7 @@ The stamp is wearing off. By 2018 the air was only about 1.5% above its level be
 
 **Where the frontier is.** In AD 774 to 775 the carbon-14 in the air leapt within a year, probably because of an extreme solar storm, and in 993 there was a smaller leap. Spikes like these, called Miyake events after Fusa Miyake, whose team first reported them, make dating to the exact year possible, as in chapter 6, and laboratories are now measuring tree rings year by year to find more. In September 2026 some of the experts who build the curves published a paper on how to make the next IntCal, which they plan to release within a year <span class="tag as">Abstract only</span>. An old puzzle is waiting for a finer curve as well: the year of the great eruption of Thera in the Aegean. Radiocarbon and part of the archaeological evidence have long disagreed. Tree rings measured year by year have brought them somewhat closer, but nothing is settled <span class="tag di">Disputed</span>.
 
-The line at 1955 used to be sharp, and it will blur more and more. For samples taken now, writing down the date of collection matters more than it ever did. {.take}
+The line at 1955 used to be sharp, and it will blur more and more. For samples taken now, writing down the date of collection matters more than it ever did. For how this stamp gives fake paintings away, see [[how-fake-paintings-are-caught#ch4|How Are Fake Paintings Caught?, chapter 4]]. {.take}
 
 ## How do you read a date like “1200 ± 40 BC”? {#ch11}
 
