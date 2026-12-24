@@ -1,0 +1,169 @@
+{
+  "slug": "which-came-first-chicken-or-egg",
+  "kind": "essay",
+  "category": "philosophy",
+  "subtopic": "reasoning",
+  "stage": "senior",
+  "path": "philosophy/reasoning/which-came-first-chicken-or-egg/",
+  "tags": [
+    {
+      "zh": "鸡与蛋",
+      "en": "Chicken or Egg"
+    },
+    {
+      "zh": "哲学",
+      "en": "Philosophy"
+    },
+    {
+      "zh": "进化",
+      "en": "Evolution"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "created": "2026-12-24",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224a",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；引文、年代和研究结论在写作时对照过公开来源，清单见 BRIEF.md，只读了摘要的在文中注明；模型的结果由页面代码算出，并用另一种算法在测试里重算过。没有经过真人专家审阅。",
+    "en": "Written by Claude Code (claude-opus-5-6). Quotations, dates and research findings were checked against published sources while writing, listed in BRIEF.md; where only a summary was read, the text says so. The models’ results come from the page’s own code and are recomputed in tests with a different method. No human expert has reviewed it."
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    },
+    {
+      "run": "tools/labs.cjs",
+      "writes": [
+        "figures/ch*-model.html"
+      ]
+    }
+  ],
+  "dynamicKeys": {
+    "u": [
+      "pct",
+      "x",
+      "ago",
+      "yr",
+      "wan",
+      "yi",
+      "mil",
+      "sd",
+      "gen"
+    ],
+    "ch2": [
+      "between",
+      "atleast",
+      "before",
+      "before2"
+    ],
+    "ch2.cv": [
+      "now",
+      "cell",
+      "land",
+      "shell",
+      "off",
+      "hen"
+    ],
+    "ch2.say": [
+      "thin",
+      "small",
+      "gone",
+      "old",
+      "young"
+    ],
+    "ch3": [
+      "bird",
+      "egg",
+      "long"
+    ],
+    "ch3.cv": [
+      "old",
+      "new",
+      "bird",
+      "egg"
+    ],
+    "ch3.f": [
+      "egg",
+      "chicken"
+    ],
+    "ch3.say": [
+      "any",
+      "hatch",
+      "laid",
+      "one",
+      "blur"
+    ],
+    "ch4": [
+      "none",
+      "never",
+      "all",
+      "notyet"
+    ],
+    "ch4.cv": [
+      "x",
+      "y",
+      "mean",
+      "line",
+      "mix"
+    ],
+    "ch4.say": [
+      "done",
+      "part",
+      "never",
+      "still",
+      "bird"
+    ],
+    "ch7.cv": [
+      "late",
+      "early"
+    ],
+    "ch7.sp": [
+      "chicken"
+    ],
+    "ch7.at": [
+      "chicken",
+      "with",
+      "any"
+    ],
+    "ch7.say": [
+      "only",
+      "blind",
+      "old",
+      "oldish",
+      "lost"
+    ],
+    "ch8.cv": [
+      "x",
+      "y",
+      "a",
+      "b"
+    ],
+    "ch8.say": [
+      "up",
+      "down",
+      "edge",
+      "none"
+    ],
+    "ch8.say.from": [
+      "a",
+      "b",
+      "both"
+    ],
+    "ch4.mix": [
+      "every",
+      "some"
+    ]
+  }
+}
