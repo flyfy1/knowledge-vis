@@ -348,7 +348,7 @@ No, you have both. But a short-sighted eye is naturally focused close by, so man
 
 Can you slow short sight in children? {#x8h5 .sub tag=h3 i18n=text}
 
-Children who spend more time outdoors are less likely to become short-sighted, though nobody is sure why (<a class="xlink" href="https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/nearsightedness-myopia" rel="noopener">NEI</a>). Specially designed glasses and contact lenses may slow it down; an optometrist can advise. If a child struggles to read from a distance or sits close to screens, book an eye test (<a class="xlink" href="https://www.nhs.uk/conditions/short-sightedness/" rel="noopener">NHS</a>). {#x8p6 .explain}
+Children who spend more time outdoors are less likely to become short-sighted, though nobody is sure why (<a class="xlink" href="https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/nearsightedness-myopia" rel="noopener">NEI</a>). Specially designed glasses and contact lenses may slow it down. Struggling to read from a distance and sitting close to screens are common signs of it in children (<a class="xlink" href="https://www.nhs.uk/conditions/short-sightedness/" rel="noopener">NHS</a>). {#x8p6 .explain}
 
 What is astigmatism? {#x8h7 .sub tag=h3 i18n=text}
 

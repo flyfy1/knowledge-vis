@@ -42,6 +42,6 @@ Compared with the earlier lesson at this address (0c43b0a30) and the retired edi
 
 ## Status 2026-12-25 (popular science only)
 
-Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. The scope note no longer sends the reader to an optometrist.
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. The scope note and the question on children no longer send the reader to an eye test; the signs are the NHS page's.
 
 Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

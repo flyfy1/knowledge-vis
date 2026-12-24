@@ -348,7 +348,7 @@ k8: "常见问题"
 
 怎样减缓孩子近视加深？ {#x8h5 .sub tag=h3 i18n=text}
 
-研究发现，户外时间多的孩子较少近视，原因还不清楚（<a class="xlink" href="https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/nearsightedness-myopia" rel="noopener">NEI</a>）。有专门设计的眼镜和隐形眼镜可能减缓加深，要由验光师或眼科医生判断；孩子看不清黑板、凑近屏幕，就带去检查（<a class="xlink" href="https://www.nhs.uk/conditions/short-sightedness/" rel="noopener">NHS</a>）。 {#x8p6 .explain}
+研究发现，户外时间多的孩子较少近视，原因还不清楚（<a class="xlink" href="https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/nearsightedness-myopia" rel="noopener">NEI</a>）。有专门设计的眼镜和隐形眼镜可能减缓加深。看不清黑板、凑近屏幕，是孩子近视常见的表现（<a class="xlink" href="https://www.nhs.uk/conditions/short-sightedness/" rel="noopener">NHS</a>）。 {#x8p6 .explain}
 
 散光是什么？ {#x8h7 .sub tag=h3 i18n=text}
 
