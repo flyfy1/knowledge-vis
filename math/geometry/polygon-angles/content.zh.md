@@ -222,9 +222,9 @@ walkReset: "回到起点"
 
 ::: strings
 start: "起点"
-cornerOne: "个顶点"
-cornerMany: "个顶点"
-s3readout: "已走 {k}/{n} 条边，在 {k} 个拐角共转了 {s}°。"
+cornerOne: "个拐角"
+cornerMany: "个拐角"
+s3readout: "已走 {k}/{n} 条边，在 {k} {w}共转了 {s}°。"
 s3done: "回到起点、面朝原方向：{n} 个外角之和 = {s}°，正好一圈。每个顶点 内角 = 180° − 外角，所以 内角和 = {n} × 180° − 360° = {f}°（坐标量出 {m}°）。"
 :::
 
