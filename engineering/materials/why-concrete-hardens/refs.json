@@ -48,6 +48,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch8.limit",
+   "to": "why-salt-melts-ice",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch9.p1",
    "to": "why-bridges-stand",
    "anchor": "ch4"
@@ -74,6 +79,15 @@
     {
      "from": "ch1",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-salt-melts-ice",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch8"
     }
    ]
   },

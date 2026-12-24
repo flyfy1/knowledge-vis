@@ -417,7 +417,7 @@ Extending those five years of tests, the average for concrete sheltered from rai
 
 Oddly, concrete that gets rained on carbonates more slowly, because its pores are full of water and carbon dioxide can't get through. But with water around, steel rusts faster. Carbonation alone doesn't settle the matter.
 
-**Limits of this chapter.** The model covers only carbonation. By the sea and on salted roads, salt usually matters more. The model can't tell you how many years any building has left. {.take}
+**Limits of this chapter.** The model covers only carbonation. By the sea and on salted roads, salt usually matters more. The model can't tell you how many years any building has left. For what else road salt costs, see [[why-salt-melts-ice#ch9|Why Does Salt Melt Ice?, chapter 9]]. {.take}
 
 ## Why has Roman concrete lasted 2,000 years? {#ch9}
 

@@ -63,15 +63,48 @@
    "anchor": "ch8"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "particles-states",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "which-way-reactions-go",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-ocean-currents-work",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-concrete-hardens",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch9"
+    }
+   ]
+  }
+ ],
  "related": [
   "dissolution-saturation",
-  "which-way-reactions-go",
-  "how-ocean-currents-work",
-  "particles-states",
   "why-oil-and-water-dont-mix",
-  "how-rocks-form",
-  "why-concrete-hardens"
+  "how-rocks-form"
  ],
  "bindings": [
   "ch3.real10",

@@ -3,6 +3,11 @@
  "page": "particles-states",
  "refs": [
   {
+   "from": "s2e",
+   "to": "why-salt-melts-ice",
+   "anchor": "ch5"
+  },
+  {
    "from": "s4e",
    "to": "molecules-atoms",
    "anchor": null
@@ -85,6 +90,15 @@
     {
      "from": "step5",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "why-salt-melts-ice",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step2"
     }
    ]
   },

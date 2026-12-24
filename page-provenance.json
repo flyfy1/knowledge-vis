@@ -6563,6 +6563,21 @@
       "path": "philosophy/reasoning/are-we-living-in-a-simulation/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-salt-melts-ice": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-salt-melts-ice-20261224",
+      "kind": "original",
+      "sourceRevision": "b64d7b9ace9f28bf0c7947983eecf14d73b964ed",
+      "previousSourceRevision": "b64d7b9ace9f28bf0c7947983eecf14d73b964ed",
+      "scope": {
+        "zh": "整篇长文从零编写：0 °C 的冰水里，冰在化还是在结？；加了盐，哪一边变慢了？；为什么盐水要更冷才结冰？；冷到多少度，盐就没用了？；化冰为什么会让它变得更冷？；桶里加冰和盐，怎么做出冰淇淋？；冰淇淋在冰箱里为什么不是冰块？；为什么自己做的冰淇淋有冰碴？；路上撒盐的代价是什么，除了盐还能撒什么？；还在找什么替代品？（2026 年 12 月）；看天气，能猜出撒盐有没有用吗？",
+        "en": "Whole essay written from scratch: In ice water at 0 °C, is the ice melting or freezing?; When you add salt, which side slows down?; Why does salt water freeze at a lower temperature?; How cold is too cold for salt?; Why does melting make it colder?; How do ice and salt make ice cream?; Why isn't ice cream a block of ice?; Why is my homemade ice cream icy and not creamy?; What does road salt cost, and what else can you use?; What is replacing road salt? (December 2026); Can you tell from the weather whether salt will work?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "chemistry/solutions/why-salt-melts-ice/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

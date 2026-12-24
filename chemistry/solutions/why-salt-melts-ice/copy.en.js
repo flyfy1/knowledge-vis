@@ -327,12 +327,13 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Chemistry",
   "site.crumb.sub": "Solutions, Acids & Bases",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../matter/particles-states/\">Particles & States · Temperature Is How Wildly They Move</a>: <a href=\"../../matter/particles-states/#step2\">its step 2</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.2": "<a href=\"../../reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../reactions/which-way-reactions-go/#ch5\">its chapter 5</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.3": "<a href=\"../../../earth/climate/how-ocean-currents-work/\">What Causes Ocean Currents? And How El Niño and La Niña Differ</a>: <a href=\"../../../earth/climate/how-ocean-currents-work/#ch4\">its chapter 4</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.4": "<a href=\"../../../engineering/materials/why-concrete-hardens/\">Why Does Concrete Harden, and Why Does It Crack?</a>: <a href=\"../../../engineering/materials/why-concrete-hardens/#ch8\">its chapter 8</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/dissolution-saturation/\">Dissolution & Saturation</a>",
-  "site.rel.2": "<a href=\"../../reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>",
-  "site.rel.3": "<a href=\"../../../earth/climate/how-ocean-currents-work/\">What Causes Ocean Currents? And How El Niño and La Niña Differ</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/particles-states/\">Particles & States · Temperature Is How Wildly They Move</a>",
-  "site.rel.5": "<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/\">Why Don't Oil and Water Mix?</a>",
-  "site.rel.6": "<a href=\"../../../earth/geo/how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>",
-  "site.rel.7": "<a href=\"../../../engineering/materials/why-concrete-hardens/\">Why Does Concrete Harden, and Why Does It Crack?</a>"
+  "site.rel.2": "<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/\">Why Don't Oil and Water Mix?</a>",
+  "site.rel.3": "<a href=\"../../../earth/geo/how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>"
 };

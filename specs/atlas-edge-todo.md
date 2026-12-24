@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3879 linked page pairs · 2448 covered by an atlas edge · 14 with no concept on one side · **1417 to do**.
+3894 linked page pairs · 2456 covered by an atlas edge · 14 with no concept on one side · **1424 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -2203,6 +2203,26 @@ anchor; a link to the page top has no anchor).
 
 - `why-batteries-hold-so-little#ch10` → `exponents-logarithms`
 
+## 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream? → 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
+
+- `why-salt-melts-ice#ch1` → `frozen-bubble#step0`: ? → frozen-bubble
+
+## 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream? → 原子为什么会粘在一起 / Why Atoms Stick Together
+
+- `why-salt-melts-ice#ch2` → `why-atoms-stick-together#ch7`: ? → intermolecular-forces, lennard-jones-md
+
+## 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream? → 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ
+
+- `why-salt-melts-ice#ch3` → `how-ocean-currents-work#ch4`: freezing-point-depression → thermohaline-circulation
+
+## 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream? → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
+
+- `why-salt-melts-ice#ch7` → `why-oil-and-water-dont-mix#ch8`: ice-cream-frozen-fraction → ?
+
+## 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream? → 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack?
+
+- `why-salt-melts-ice#ch9` → `why-concrete-hardens#ch8`: ? → concrete-carbonation-corrosion
+
 ## 孩子是怎么学会说话的 / How Children Learn to Talk → 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do
 
 - `how-children-learn-to-talk` → `why-children-melt-down`
@@ -3226,6 +3246,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-ocean-currents-work#ch2` → `how-fluids-flow#ch10`: ? → turbulence-navier-stokes-frontier
 
+## 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ → 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream?
+
+- `how-ocean-currents-work#ch4` → `why-salt-melts-ice#ch3`: thermohaline-circulation → freezing-point-depression
+
 ## 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ → 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It?
 
 - `how-ocean-currents-work#ch5` → `how-carbon-dating-works#ch7`: ? → reservoir-effect
@@ -3695,6 +3719,10 @@ anchor; a link to the page top has no anchor).
 ## 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack? → 随机游走与布朗运动 / Random Walks and Brownian Motion
 
 - `why-concrete-hardens#ch8` → `random-walks#ch3`: concrete-carbonation-corrosion → brownian-motion-diffusion
+
+## 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack? → 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream?
+
+- `why-concrete-hardens#ch8` → `why-salt-melts-ice#ch9`: concrete-carbonation-corrosion → ?
 
 ## 火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮 / How Do Trains Stay on the Track? Wheels, Curves, Rails and Maglev → 发动机和电动机的工作原理：油车和电车差在哪 / How Car Engines and Electric Motors Work: Gas vs Electric
 

@@ -2224,6 +2224,16 @@ chapters.push(
   ['缸中之脑', 'brain in a vat', SIMULATION + '#ch7'],
   ['语义外在论', 'semantic externalism', SIMULATION + '#ch8'],
 );
+// why-salt-melts-ice (2026-12-24, chemistry/solutions).
+const SALT = 'chemistry/solutions/why-salt-melts-ice/';
+chapters.push(
+  ['盐水几度结冰', 'freezing point of salt water', SALT + '#ch3'],
+  ['共晶点', 'eutectic temperature of salt', SALT + '#ch4'],
+  ['冰加盐为什么更冷', 'why does salt make ice colder', SALT + '#ch5'],
+  ['冰淇淋为什么不硬', 'why is ice cream soft', SALT + '#ch7'],
+  ['甜菜汁融雪', 'road salt alternatives', SALT + '#ch10'],
+  ['融雪盐最低温度', 'at what temperature does salt stop working', SALT + '#ch11'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2645,6 +2655,11 @@ for (const q of ['动画的原理', 'how does animation work']) {
 for (const q of ['我们活在模拟世界里吗', 'are we living in a simulation']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === SIMULATION, `"${q}" opens the page ${SIMULATION} itself (got ${hit && hit.href})`);
+}
+// why-salt-melts-ice: the question of the whole page opens the page itself.
+for (const q of ['撒盐为什么能化冰', 'why does salt melt ice', '盐为什么能融化冰', 'why does salt melt ice and make it colder']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === SALT, `"${q}" opens the page ${SALT} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

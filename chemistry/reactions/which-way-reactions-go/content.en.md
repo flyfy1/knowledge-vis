@@ -335,7 +335,7 @@ At 298 K and 1 bar, this reaction's ΔG° is +{=ch5.dG} kJ/mol, positive, so by 
 
 Raise the pressure from 1 bar to 10 bar and the bottom moves back to ξ = {=ch5.xi10}; lower it to 0.1 bar and it moves forward to {=ch5.xi01}. Raise the temperature to 350 K and the bottom goes to {=ch5.xi350}. Equilibrium is nudged and shifts in the direction that undoes the nudge. This is **Le Chatelier's principle**, which the next chapter gives a quantitative form.
 
-Here both gases are treated as ideal, and ΔH° and ΔS° are fixed at their 298 K values. The error is small across 250–400 K; N<sub>2</sub>O<sub>4</sub> liquefies below 294 K, and that case needs a separate calculation. In liquids and solutions the chemical potential has the same form, with concentrations or "activities" in place of partial pressures. {.take}
+Here both gases are treated as ideal, and ΔH° and ΔS° are fixed at their 298 K values. The error is small across 250–400 K; N<sub>2</sub>O<sub>4</sub> liquefies below 294 K, and that case needs a separate calculation. In liquids and solutions the chemical potential has the same form, with concentrations or "activities" in place of partial pressures. For why salt water has to get colder before it freezes, see [[why-salt-melts-ice#ch3|Why Does Salt Melt Ice?, chapter 3]]. {.take}
 
 ## Q, K and which way equilibrium shifts {#ch6}
 

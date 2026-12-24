@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2299,
-    "edges": 3934,
+    "nodes": 2305,
+    "edges": 3944,
     "trails": 14,
     "questions": 124,
-    "fragments": 433
+    "fragments": 434
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -28426,6 +28426,89 @@
       ]
     },
     {
+      "concept": "freezing-point-depression",
+      "page": "dissolution-saturation",
+      "taughtBy": [
+        "dissolution-saturation"
+      ]
+    },
+    {
+      "concept": "freezing-point-depression",
+      "page": "which-way-reactions-go",
+      "taughtBy": [
+        "spontaneity-total-entropy",
+        "entropy-counting-microstates",
+        "boltzmann-factor",
+        "gibbs-free-energy",
+        "chemical-potential",
+        "reaction-quotient-equilibrium-constant",
+        "kinetics-vs-thermodynamics",
+        "coupled-reactions-ellingham",
+        "haber-bosch",
+        "phase-separation-regular-solution",
+        "thermodynamic-minimum-frontier"
+      ]
+    },
+    {
+      "concept": "freezing-point-depression",
+      "page": "how-ocean-currents-work",
+      "taughtBy": [
+        "ekman-transport",
+        "ocean-gyres-western-boundary",
+        "thermohaline-circulation",
+        "coastal-upwelling",
+        "el-nino-bjerknes-feedback",
+        "overturning-tipping-point",
+        "ocean-circulation-frontier"
+      ]
+    },
+    {
+      "concept": "salt-ice-freezing-mixture",
+      "page": "particles-states",
+      "taughtBy": [
+        "particles-states"
+      ]
+    },
+    {
+      "concept": "ice-cream-frozen-fraction",
+      "page": "why-oil-and-water-dont-mix",
+      "taughtBy": [
+        "droplet-creaming-coalescence",
+        "hydrophobic-hydration-cost",
+        "emulsion-droplet-surface-area",
+        "emulsifier-film",
+        "mayonnaise-droplet-packing",
+        "soap-micelle",
+        "emulsion-frontier"
+      ]
+    },
+    {
+      "concept": "ice-cream-frozen-fraction",
+      "page": "how-rocks-form",
+      "taughtBy": [
+        "three-rock-types",
+        "cooling-rate-crystal-size",
+        "rock-cycle-paths",
+        "stratigraphy-relative-age",
+        "radiometric-dating-uranium-lead",
+        "geological-time-scale",
+        "geochronology-frontier"
+      ]
+    },
+    {
+      "concept": "deicing-salt-limits",
+      "page": "why-concrete-hardens",
+      "taughtBy": [
+        "cement-hydration",
+        "water-cement-ratio",
+        "concrete-curing",
+        "reinforced-concrete-section",
+        "concrete-carbonation-corrosion",
+        "roman-concrete-lime-clasts",
+        "concrete-frontier"
+      ]
+    },
+    {
       "concept": "displacement-draught",
       "page": "buoyancy-archimedes",
       "taughtBy": [
@@ -30701,10 +30784,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4703363,
+  "sizeBytes": 4712589,
   "questionsBytes": 173006,
-  "combinedBytes": 4876369,
-  "indexBytes": 89989,
+  "combinedBytes": 4885595,
+  "indexBytes": 90198,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 231860,
@@ -30721,14 +30804,14 @@
     "measurement.nodes": 85834,
     "measurement.edges": 294592,
     "measurement.questions": 30126,
-    "matter.nodes": 115005,
-    "matter.edges": 131163,
+    "matter.nodes": 119030,
+    "matter.edges": 134809,
     "matter.questions": 7898,
     "life.nodes": 201642,
     "life.edges": 202181,
     "life.questions": 2806,
     "earth.nodes": 112655,
-    "earth.edges": 157322,
+    "earth.edges": 157671,
     "earth.questions": 6822,
     "computing.nodes": 515667,
     "computing.edges": 497788,
@@ -30737,7 +30820,7 @@
     "society.edges": 627256,
     "society.questions": 3743,
     "tech.nodes": 90041,
-    "tech.edges": 149822,
+    "tech.edges": 150210,
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3345,
@@ -30745,7 +30828,7 @@
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 3832,
     "titles.zh.measurement": 4357,
-    "titles.zh.matter": 5629,
+    "titles.zh.matter": 5782,
     "titles.zh.life": 10109,
     "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
@@ -30756,7 +30839,7 @@
     "titles.en.circuits": 1871,
     "titles.en.systems": 4587,
     "titles.en.measurement": 4910,
-    "titles.en.matter": 6752,
+    "titles.en.matter": 6954,
     "titles.en.life": 12210,
     "titles.en.earth": 6100,
     "titles.en.computing": 27455,
@@ -30769,7 +30852,7 @@
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 3832,
     "titles.zh.measurement": 4357,
-    "titles.zh.matter": 5629,
+    "titles.zh.matter": 5782,
     "titles.zh.life": 10109,
     "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
@@ -30780,7 +30863,7 @@
     "titles.en.circuits": 1871,
     "titles.en.systems": 4587,
     "titles.en.measurement": 4910,
-    "titles.en.matter": 6752,
+    "titles.en.matter": 6954,
     "titles.en.life": 12210,
     "titles.en.earth": 6100,
     "titles.en.computing": 27455,
@@ -30791,5 +30874,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 117444
+  "upfrontBytes": 117653
 }

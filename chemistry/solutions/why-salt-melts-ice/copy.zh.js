@@ -327,12 +327,13 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "化学",
   "site.crumb.sub": "溶液与酸碱",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../matter/particles-states/\">粒子与物态 · 热闹程度即温度</a>：<a href=\"../../matter/particles-states/#step2\">该课第 2 步</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.2": "<a href=\"../../reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../reactions/which-way-reactions-go/#ch5\">该文第 5 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.3": "<a href=\"../../../earth/climate/how-ocean-currents-work/\">洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别</a>：<a href=\"../../../earth/climate/how-ocean-currents-work/#ch4\">该文第 4 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.4": "<a href=\"../../../engineering/materials/why-concrete-hardens/\">混凝土为什么会变硬，为什么又会开裂？</a>：<a href=\"../../../engineering/materials/why-concrete-hardens/#ch8\">该文第 8 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/dissolution-saturation/\">溶解与饱和</a>",
-  "site.rel.2": "<a href=\"../../reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>",
-  "site.rel.3": "<a href=\"../../../earth/climate/how-ocean-currents-work/\">洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/particles-states/\">粒子与物态 · 热闹程度即温度</a>",
-  "site.rel.5": "<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/\">油和水为什么不相溶</a>",
-  "site.rel.6": "<a href=\"../../../earth/geo/how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>",
-  "site.rel.7": "<a href=\"../../../engineering/materials/why-concrete-hardens/\">混凝土为什么会变硬，为什么又会开裂？</a>"
+  "site.rel.2": "<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/\">油和水为什么不相溶</a>",
+  "site.rel.3": "<a href=\"../../../earth/geo/how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>"
 };
