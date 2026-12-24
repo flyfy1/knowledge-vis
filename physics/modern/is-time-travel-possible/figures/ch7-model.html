@@ -1,0 +1,23 @@
+<figure class="lab" id="lab3">
+  <h3 data-i18n="ch7.model.title"></h3>
+  <p class="how" data-i18n="ch7.model.how"></p>
+  <div class="seg" role="radiogroup" data-i18n-aria="ch7.rule.lbl"><span class="lbl" data-i18n="ch7.rule.lbl"></span>
+    <label><input type="radio" name="c7r" value="negative" checked><span data-i18n="ch7.rule.negative"></span></label>
+    <label><input type="radio" name="c7r" value="copy"><span data-i18n="ch7.rule.copy"></span></label>
+    <label><input type="radio" name="c7r" value="snap"><span data-i18n="ch7.rule.snap"></span></label>
+  </div>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch7.ctl.x"></span><input type="range" id="c7X" min="0" max="100" step="1" value="15"><output id="c7Xo" for="c7X"></output></label>
+    <label class="rng"><span data-i18n="ch7.ctl.c"></span><input type="range" id="c7C" min="30" max="70" step="5" value="60"><output id="c7Co" for="c7C"></output></label>
+    <label class="rng" id="c7Kl"><span data-i18n="ch7.ctl.k"></span><input type="range" id="c7K" min="2" max="20" step="1" value="10"><output id="c7Ko" for="c7K"></output></label>
+  </div>
+  <div class="btns"><button type="button" class="btn" id="c7Half" data-i18n="ch7.btn.half"></button><button type="button" class="btn" id="c7Clr" data-i18n="ch7.btn.reset"></button></div>
+  <canvas class="cv tall" id="c7Cv" role="img" data-i18n-aria="ch7.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch7.read.out"></span><b id="c7Out"></b></div>
+    <div><span data-i18n="ch7.read.in"></span><b id="c7In" class="g"></b></div>
+    <div><span data-i18n="ch7.read.miss"></span><b id="c7Miss" class="r"></b></div>
+    <div><span data-i18n="ch7.read.n"></span><b id="c7N" class="n"></b></div>
+  </div>
+  <p class="say" id="c7Say" aria-live="polite"></p>
+</figure>

@@ -1,0 +1,126 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "is-time-travel-possible",
+ "refs": [
+  {
+   "from": "ch2.p1",
+   "to": "relativity",
+   "anchor": "step6"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "how-gravity-bends-time",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch2.m1",
+   "to": "how-gravity-bends-time",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch2.m2",
+   "to": "relativity",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch2.m3",
+   "to": "how-gps-finds-you",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "what-is-a-black-hole",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "relativity",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "how-gravity-bends-time",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch3.s1",
+   "to": "cosmology-expansion",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "relativity",
+   "anchor": "step6"
+  },
+  {
+   "from": "ch5.p8",
+   "to": "where-is-everybody",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "why-achilles-catches-the-tortoise",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "limits-epsilon",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch8.w3",
+   "to": "what-entanglement-is",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "why-achilles-catches-the-tortoise",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "what-quantum-computers-do",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "what-entanglement-is",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch11.f1",
+   "to": "how-gravity-bends-time",
+   "anchor": "ch11"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "relativity",
+  "how-gravity-bends-time",
+  "what-is-a-black-hole",
+  "where-is-everybody",
+  "why-achilles-catches-the-tortoise",
+  "limits-epsilon",
+  "what-entanglement-is",
+  "what-quantum-computers-do",
+  "what-computers-cannot-compute"
+ ],
+ "bindings": [
+  "ch2.mu0",
+  "ch2.mu",
+  "ch2.muv",
+  "ch2.kon",
+  "ch2.v10",
+  "ch2.v100",
+  "ch2.e",
+  "ch3.crit",
+  "ch3.vmin",
+  "ch3.ren",
+  "ch3.trip",
+  "ch4.lag",
+  "ch4.gain",
+  "ch4.out",
+  "ch9.two",
+  "ch9.three"
+ ]
+}
