@@ -23,7 +23,7 @@ PI_DIR = '/home/songyy/projects/visual-site'
 # the site root). They are copied last, so a new page is never announced before its scripts and styles are there.
 ANNOUNCING = ('*.html', '/sitemap.xml', '/offline-pages.json', '/pages.config.js', '/home-data.js',
               '/site-nav-data.js', '/llms.txt', '/pagefind/pagefind-entry.json', '/analytics-release.json')
-LAST = ('/sw.mjs', '/offline-pack.json')
+LAST = ('/sw.mjs', '/offline-pack.json', '/offline-pack.zh.json', '/offline-pack.en.json')
 
 def run(*args, **kwargs):
     return subprocess.run(args, cwd=ROOT, check=True, **kwargs)

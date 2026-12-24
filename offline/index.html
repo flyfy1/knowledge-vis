@@ -65,7 +65,7 @@
     <progress id="packBar" max="1" value="0" hidden></progress>
     <ul id="packMissing" hidden></ul>
     <p class="dim" id="packNote"></p>
-    <div class="buttons"><button id="packGo" class="primary" type="button" hidden></button> <button id="packPause" type="button" hidden></button> <button id="packCheck" type="button" hidden></button></div>
+    <div class="buttons"><button id="packGo" class="primary" type="button" hidden></button> <button id="packPause" type="button" hidden></button> <button id="packCheck" type="button" hidden></button> <button id="packLang" type="button" hidden></button></div>
   </section>
 
   <p class="dim" id="storage"></p>
@@ -98,6 +98,7 @@
         idleText: function (size) { return '坐飞机前点一次：全部文章（中文和英文）、交互、搜索、知识地图，约 ' + (size ? size + ' MB' : '200 MB') + '。中途断开也没关系，下次接着存。'; },
         askText: function (size) { return '全部内容约 ' + (size ? size + ' MB' : '200 MB') + '，传输时会压缩，流量大约是它的三分之一。要用移动数据下载吗？'; },
         count: function (n, total, mb, all) { return n + ' / ' + total + ' 个文件 · ' + mb + ' / ' + all + ' MB'; },
+        small: function (size, both) { return (both ? '全部文章（中文和英文）' : '全部文章（中文）') + '、交互、搜索、知识地图' + (size ? '，约 ' + size + ' MB' : '') + '。中途断开也没关系，下次接着存。'; }, both: '把英文版也存下来', one: '只留中文版',
         waitText: '有网时会自动继续，已经存好的不会丢。需要登录的 Wi-Fi，请先在浏览器里登录。', keepOpen: '请让这一页开着，屏幕会保持亮着。已经存下的文章现在就能离线打开。',
         doneText: function (n, mb, when) { return n + ' 个文件，' + mb + ' MB，每一个都和清单核对过。上次核对：' + when + '。'; },
         older: function (when) { return '离线可以完整使用 ' + when + ' 核对过的那一版。'; }, some: '已经存下的部分离线能打开。',
@@ -123,6 +124,7 @@
         idleText: function (size) { return 'Press once before a flight: every essay (Chinese and English), the interactive parts, search and the atlas, about ' + (size ? size + ' MB' : '200 MB') + '. If it is interrupted, it continues where it stopped.'; },
         askText: function (size) { return 'Everything is about ' + (size ? size + ' MB' : '200 MB') + '; it is compressed on the way to roughly a third of that. Download over mobile data?'; },
         count: function (n, total, mb, all) { return n + ' / ' + total + ' files · ' + mb + ' / ' + all + ' MB'; },
+        small: function (size, both) { return (both ? 'Every essay (English and Chinese)' : 'Every essay (in English)') + ', the interactive parts, search and the atlas' + (size ? ', about ' + size + ' MB' : '') + '. If it is interrupted, it continues next time.'; }, both: 'Save Chinese too', one: 'Keep English only',
         waitText: 'It continues by itself when there is a connection; nothing saved is lost. If the Wi-Fi has a login page, log in to it in the browser first.', keepOpen: 'Please keep this page open; the screen stays on. Essays already saved open offline right away.',
         doneText: function (n, mb, when) { return n + ' files, ' + mb + ' MB, each one checked against the list. Last check: ' + when + '.'; },
         older: function (when) { return 'The complete version checked on ' + when + ' works offline.'; }, some: 'What is saved so far opens offline.',
@@ -215,6 +217,10 @@
     $('packTitle').textContent = (phase === 'done' ? '✓ ' : '') + (typeof w[phase] === 'function' ? w[phase](s.missing.length) : w[phase]);
     $('packText').textContent = phase === 'done' ? w.doneText(a.count, mb(a.bytes), when(a.checked)) : phase === 'idle' ? w.idleText(whole) : phase === 'ask' ? w.askText(whole) :
       phase === 'space' ? w.spaceText(mb(s.needBytes || 0), mb(s.freeBytes || 0)) : phase === 'check' ? s.files + ' / ' + s.total : s.totalBytes ? w.count(s.files, s.total, mb(s.bytes), mb(s.totalBytes)) : '';
+    // The source pack (offline-pack.mjs): one language, the other one on request.
+    var few = P.small(), two = few && P.langs().length > 1;
+    if (few && (phase === 'idle' || phase === 'ask')) $('packText').textContent = w.small(whole, two);
+    $('packLang').hidden = !few || phase !== 'done'; $('packLang').textContent = two ? w.one : w.both;
     $('packBar').hidden = !busy && phase !== 'paused'; $('packBar').value = phase === 'check' ? s.files / Math.max(1, s.total) : s.bytes / Math.max(1, s.totalBytes);
     $('packMissing').hidden = phase !== 'missing'; $('packMissing').textContent = '';
     if (phase === 'missing') s.missing.slice(0, 12).forEach(function (p) { var li = document.createElement('li'); try { li.textContent = decodeURIComponent(p); } catch (e) { li.textContent = p; } $('packMissing').appendChild(li); });
@@ -239,6 +245,7 @@
   }
   addEventListener('kg-pack', takePack); takePack();
   $('packGo').addEventListener('click', function () { P.start(); });
+  $('packLang').addEventListener('click', function () { P.setLangs(P.langs().length > 1 ? [lang] : ['zh', 'en']); });
   $('packPause').addEventListener('click', function () { P.pause(); });
   $('packCheck').addEventListener('click', function () { P.recheck(); });
 

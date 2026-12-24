@@ -124,7 +124,11 @@
   var PACK = 'visual-pack-v1';
   function packActive() {
     return caches.has(PACK).then(function (has) {
-      return has ? caches.match(loc.origin + '/__pack/active', {cacheName: PACK}).then(function (r) { return r ? r.json() : null; }) : null;
+      return has ? caches.match(loc.origin + '/__pack/active', {cacheName: PACK}).then(function (r) { return r ? r.json() : null; }).then(function (a) {
+        // Of a source pack, the pages the worker can make count as saved, like files.
+        if (a && a.langs) Object.keys(a.files).forEach(function (p) { var m = p.match(/^\/offline-src\/(zh|en)\/(.+)\.json\.gz$/); if (m) a.files[(m[1] === 'en' ? '/en/' : '/') + m[2] + '/'] = a.files[p]; });
+        return a;
+      }) : null;
     }).catch(function () { return null; });
   }
   // The installed app saves everything by itself; elsewhere only after somebody asked for it.

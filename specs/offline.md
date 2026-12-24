@@ -299,3 +299,30 @@ pack exists or is wanted, tier 1 and 2 collect nothing more.
 
 Tests: `tests/offline.cjs` (rules), `tests/publish-package.py` (hashes, completeness, copy order),
 `tests/offline-pack-browser.cjs` (interruptions, login page, new version half way, restart without network, notes).
+
+## The source pack (2026-12-25, behind a switch)
+
+The second form of "save everything": the device stores the Markdown and makes the pages itself. One language is about 46 MB
+in Chromium instead of 262. **Switch**: `?pack=2` on any page turns it on for this browser (`localStorage['kg-pack'].form`),
+`?pack=1` off. It needs `CompressionStream`; without it the pack of finished files stays.
+
+- **Published for it** (`scripts/build-offline-src.cjs`): `offline-src/renderer.js`, `offline-src/site.json`,
+  `offline-src/<lang>/<page>.json.gz` (specs/page-renderer.md). `offline-pack.<lang>.json` (schema 2, `build-offline-pack.cjs`)
+  lists them with everything a page loads: `[path, size, hash, size as stored]`. Left out: generated pages and string tables,
+  figure files (they are in the sources), Pagefind, the other language's pages and thumbnails, files no page loads.
+- **Stored** in the same cache, under hashes of the published bytes. Text is compressed on the device (`X-Gz: 1`); a check
+  unpacks before it hashes. Renderer, facts and sources stand in one list, so versions never mix.
+- **The worker** (`rendered` in `sw.mjs`) makes a page, `copy.*.js` or `i18n.js` when it is asked for, a few milliseconds
+  each, and keeps nothing. The bytes are the published ones, so notes stay on their words.
+- **The other language**: online it comes from the network, together with its files (never mixed with the pack's version);
+  offline the worker says that the page isn't saved in that language and links the stored one. `/offline/` offers to save both.
+- **Moving** from the pack of finished files: what both lists have is kept, the rest is fetched, and the old pack answers until
+  the new one is complete and checked. Then its files go. Notes and progress are in IndexedDB and are not touched.
+
+### Search without an index
+
+The list's `alias` lets the worker answer `/pagefind/pagefind.js` with `search/offline-search.mjs`: same calls, results from
+`search/text-search.mjs` over the text of the stored content files. 26 of 30 test queries give the same first page as Pagefind.
+
+Check: `PACK_DIR=<package> PACK_PROFILE=<empty dir> node tests/offline-source-browser.cjs` (`PACK_LANG=en`, `PACK_FROM=old` for the
+move with notes in it, `PACK_MBIT=10` for a slow line, `PACK_ALL=1` opens every essay).

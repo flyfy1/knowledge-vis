@@ -3,16 +3,39 @@
    - /offline-pack.json lists every file with its hash. A file is stored only when its bytes have that hash, under the
      hash, so whatever a Wi-Fi login page answers is never kept, and a new version fetches only what changed.
    - The worker goes on answering from the last complete version ("active") until the next one is complete and checked.
+   - Two forms: every finished file (offline-pack.json), or, behind the switch ?pack=2, the sources of one or two languages
+     (offline-pack.<lang>.json), from which the worker makes the pages. Text is then stored compressed (header X-Gz). Going
+     from the first form to the second keeps every file that both have and needs the network only for the rest.
    - Stopping at any point loses nothing: the next start asks only for what is missing. */
 (function (global) {
   'use strict';
   if (global.KGPack || !global.caches || !global.crypto || !global.crypto.subtle || !navigator.serviceWorker) return;
   const PACK = 'visual-pack-v1', AT = location.origin + '/__pack/', LS = 'kg-pack', LIST = '/offline-pack.json';
+  const TEXT = /^(?:text\/|application\/(?:json|javascript|manifest\+json)|image\/svg)/;
   const LANES = 6, WAIT_MS = 25000, RETRY_MS = 8000, TRIES = 3;
   const sleep = ms => new Promise(r => setTimeout(r, ms));
   const nap = ms => Promise.race([sleep(ms), new Promise(r => addEventListener('online', r, {once: true}))]);
   const prefs = () => { try { return JSON.parse(localStorage.getItem(LS) || '{}') || {}; } catch (e) { return {}; } };
   const setPrefs = p => { try { localStorage.setItem(LS, JSON.stringify({...prefs(), ...p})); } catch (e) { /* this visit only */ } };
+
+  // The switch, until the source pack is for everyone: ?pack=2 on any page turns it on for this browser, ?pack=1 off.
+  const asked = new URLSearchParams(location.search).get('pack');
+  if (asked === '2' || asked === '1') setPrefs({form: +asked});
+  const small = () => prefs().form === 2 && !!global.CompressionStream && !!global.DecompressionStream;
+  // The language chosen, else the reader's own: the address says it, on /offline/ (one page for both) the last choice.
+  function langs() {
+    const l = prefs().langs;
+    if (Array.isArray(l) && l.length) return l;
+    let last = null; try { last = localStorage.getItem('knowledge-lang'); } catch (e) { /* the browser's then */ }
+    if (/^\/en\//.test(location.pathname)) return ['en'];
+    return [location.pathname !== '/offline/' ? 'zh' : last === 'zh' || last === 'en' ? last : /^zh/i.test(navigator.language || '') ? 'zh' : 'en'];
+  }
+  const zip = async buf => new Response(new Blob([buf]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer();
+  const bytesOf = r => r.headers.get('X-Gz') ? new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer() : r.arrayBuffer();
+  const store = async (cache, h, buf, type) => {
+    const z = small() && TEXT.test(type) ? await zip(buf) : null, gz = z && z.byteLength < buf.byteLength;
+    await cache.put(AT + h, new Response(gz ? z : buf, {headers: {'Content-Type': type, ...(gz ? {'X-Gz': '1'} : {})}}));
+  };
 
   // phase: idle, ask (mobile data), list, load, wait (no network), check, done, missing, space, paused, old (unsupported
   // worker), elsewhere (another tab is at it)
@@ -34,7 +57,9 @@
     return s;
   }
   const readList = async name => { const r = await caches.match(AT + name, {cacheName: PACK}); return r ? r.json().catch(() => null) : null; };
-  const summary = a => a && {release: a.release, checked: a.checked, count: Object.keys(a.files).length, bytes: a.bytes};
+  const summary = a => a && {release: a.release, checked: a.checked, count: Object.keys(a.files).length, bytes: a.stored || a.bytes, langs: a.langs || null};
+  // Is what is saved what was asked for: the same form, the same languages?
+  const asWanted = a => small() ? !!a.langs && a.langs.slice().sort().join() === langs().slice().sort().join() : !a.langs;
   const active = async () => summary(await readList('active'));
   const writeList = (cache, name, data) => cache.put(AT + name, new Response(JSON.stringify(data), {headers: {'Content-Type': 'application/json'}}));
   async function storedHashes(cache) {
@@ -61,10 +86,18 @@
     throw {status: res.status};
   }
   async function getList() {
-    const {buf} = await get(LIST, 'l' + Date.now()).catch(e => { throw e.status ? {net: true} : e; });
+    if (!small()) return oneList(LIST, 1);
+    const all = await Promise.all(langs().map(l => oneList('/offline-pack.' + l + '.json', 2))), files = new Map();
+    if (all.some(l => l.release !== all[0].release)) throw {net: true}; // a new version is just being published: ask again
+    for (const l of all) for (const f of l.files) files.set(f[0], f);
+    const once = new Map([...files.values()].map(f => [f[2], f]));
+    return {...all[0], langs: all.map(l => l.lang), files: [...files.values()], bytes: [...once.values()].reduce((n, f) => n + f[1], 0), stored: [...once.values()].reduce((n, f) => n + f[3], 0)};
+  }
+  async function oneList(url, schema) {
+    const {buf} = await get(url, 'l' + Date.now()).catch(e => { throw e.status ? {net: true} : e; });
     let list = null;
     try { list = JSON.parse(new TextDecoder().decode(buf)); } catch (e) { throw {net: true}; } // a login page
-    if (!list || list.schema !== 1 || !Array.isArray(list.files) || !list.files.length) throw {net: true};
+    if (!list || list.schema !== schema || !Array.isArray(list.files) || !list.files.length) throw {net: true};
     return list;
   }
 
@@ -72,13 +105,14 @@
   const halted = () => stopped;
   async function run() {
     const v = await askWorker({type: 'version'});
-    if (!v || !v.pack) {
+    const able = w => w && w.pack >= (small() ? 2 : 1);
+    if (!able(v)) {
       // The page is still under the previous worker; the new one takes over by itself within moments.
       const reg = await navigator.serviceWorker.getRegistration();
       if (reg && navigator.onLine) await reg.update().catch(() => {});
       await Promise.race([sleep(15000), new Promise(r => navigator.serviceWorker.addEventListener('controllerchange', r, {once: true}))]);
       const w = await askWorker({type: 'version'});
-      if (!w || !w.pack) { set({phase: 'old'}); return; }
+      if (!able(w)) { set({phase: 'old'}); return; }
     }
     if (navigator.storage && navigator.storage.persist) set({persisted: await navigator.storage.persist().catch(() => false)});
     const cache = await caches.open(PACK);
@@ -90,20 +124,22 @@
       if (list.release !== release) { release = list.release; failures = new Map(); }
       const files = {}, need = new Map(), have = await storedHashes(cache);
       let bytes = 0, there = 0;
-      for (const [path, size, h] of list.files) {
+      const kept = list.langs ? {langs: list.langs, alias: list.alias, stored: list.stored} : {};
+      for (const [path, size, h, less] of list.files) {
         files[path] = h;
         if (need.has(h)) continue;
-        need.set(h, {path, size, h}); bytes += size;
+        need.set(h, {path, size, h, room: less === undefined ? size : less}); bytes += size;
         if (have.has(h)) there += size;
       }
       const todo = [...need.values()].filter(f => !have.has(f.h));
       set({phase: 'load', total: need.size, files: need.size - todo.length, totalBytes: bytes, bytes: there, missing: []});
       const room = navigator.storage && navigator.storage.estimate ? await navigator.storage.estimate().catch(() => ({})) : {};
-      if (room.quota && room.quota - room.usage < (bytes - there) * 1.15) { set({phase: 'space', needBytes: bytes - there, freeBytes: Math.max(0, room.quota - room.usage)}); return; }
-      if (todo.length) { await writeList(cache, 'draft', {release, files}); await askWorker({type: 'pack-changed'}); }
+      const more = todo.reduce((n, f) => n + f.room, 0);
+      if (room.quota && room.quota - room.usage < more * 1.15) { set({phase: 'space', needBytes: more, freeBytes: Math.max(0, room.quota - room.usage)}); return; }
+      if (todo.length) { await writeList(cache, 'draft', {release, files, ...kept}); await askWorker({type: 'pack-changed'}); }
 
       const result = await load(cache, todo, failures, release);
-      if (result === 'space') { set({phase: 'space', needBytes: bytes - there, freeBytes: 0}); return; }
+      if (result === 'space') { set({phase: 'space', needBytes: more, freeBytes: 0}); return; }
       if (result === 'again') continue; // a new version was published meanwhile: go on with its list
       if (halted()) return;
 
@@ -112,10 +148,11 @@
       const bad = await check(cache, need, first);
       if (halted()) return;
       if (bad.length) { set({phase: 'missing', missing: bad.map(f => f.path)}); return; }
-      await writeList(cache, 'active', {release, files, bytes, checked: Date.now()});
+      await writeList(cache, 'active', {release, files, bytes, ...kept, checked: Date.now()});
       await cache.delete(AT + 'draft');
       await askWorker({type: 'pack-changed'});
       for (const h of await storedHashes(cache)) if (!need.has(h)) await cache.delete(AT + h);
+      if (list.langs) await squeeze(cache, need);
       // Copies collected page by page before are older now, and not needed.
       await Promise.all(['visual-pages-v1', 'visual-assets-v1'].map(n => caches.delete(n)));
       set({phase: 'done', files: need.size, bytes, active: await active(), newer: false});
@@ -142,7 +179,7 @@
         try {
           const {buf, type} = await get(f.path, f.h + (failures.get(f.h) ? '-' + Date.now() : '')); // a retry must not meet an edge copy
           if ((await hash(buf)) !== f.h) throw {wrong: true};
-          await cache.put(AT + f.h, new Response(buf, {headers: {'Content-Type': type}}));
+          await store(cache, f.h, buf, type);
           set({files: state.files + 1, bytes: state.bytes + f.size}, true);
         } catch (e) {
           if (e && e.net) { queue.unshift(f); await waitForNet(); continue; }
@@ -159,6 +196,13 @@
     await Promise.all(Array.from({length: LANES}, lane));
     return answer;
   }
+  // Files taken over from the pack of finished files are not compressed yet.
+  async function squeeze(cache, need) {
+    for (const h of need.keys()) {
+      const r = await cache.match(AT + h), type = r && r.headers.get('Content-Type') || '';
+      if (r && !r.headers.get('X-Gz') && TEXT.test(type)) await store(cache, h, await r.arrayBuffer(), type);
+    }
+  }
   async function check(cache, need, whole) {
     const have = await storedHashes(cache), bad = [], list = [...need.values()];
     if (!whole) return list.filter(f => !have.has(f.h));
@@ -167,7 +211,7 @@
     const lane = async () => {
       while (list.length && !halted()) {
         const f = list.pop(), r = have.has(f.h) ? await cache.match(AT + f.h) : null;
-        if (!r || (await hash(await r.arrayBuffer())) !== f.h) { bad.push(f); if (r) await cache.delete(AT + f.h); }
+        if (!r || (await hash(await bytesOf(r).catch(() => new ArrayBuffer(0)))) !== f.h) { bad.push(f); if (r) await cache.delete(AT + f.h); }
         set({files: ++n}, true);
       }
     };
@@ -178,7 +222,7 @@
   function start() {
     if (running) return running;
     stopped = false;
-    setPrefs({want: 1, paused: 0});
+    setPrefs({want: 1, paused: 0, ...(small() ? {langs: langs()} : {})}); // kept: a look at the other language must not change it
     const go = async lock => {
       if (navigator.locks && !lock) { set({elsewhere: true}); return; }
       set({elsewhere: false});
@@ -218,7 +262,7 @@
       set(gone.length ? {phase: 'missing', missing: gone} : {phase: 'done'});
       if (!gone.length) {
         const v = await askWorker({type: 'version'});
-        if (!v || v.release === a.release) return;
+        if ((!v || v.release === a.release) && asWanted(a)) return;
         set({newer: true});
       }
     }
@@ -235,7 +279,10 @@
     start, pause, recheck, ready, state: () => state, mobileData, installed,
     on(f) { listeners.add(f); f(state); return () => listeners.delete(f); },
     // For /offline/ before anything is saved: how much it is. Null without a network.
-    size: () => getList().then(l => ({files: l.files.length, bytes: l.bytes}), () => null),
+    size: () => getList().then(l => ({files: l.files.length, bytes: l.stored || l.bytes}), () => null),
+    small, langs,
+    // One or two languages; what is stored already stays.
+    setLangs(l) { setPrefs({langs: l.filter(x => x === 'zh' || x === 'en')}); return start(); },
     forget() { stopped = true; try { localStorage.removeItem(LS); } catch (e) { /* none */ } set({phase: 'idle', active: null, files: 0, bytes: 0}); }
   };
   dispatchEvent(new Event('kg-pack'));
