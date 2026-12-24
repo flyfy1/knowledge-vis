@@ -8,7 +8,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261224h2a",
+  "version": "20261224t",
   "dynamicKeys": {
     "u": [
       "pct",
@@ -90,5 +90,6 @@
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，中英文两版由同一个模型写成；事实凭作者知识写成，模型数字由页面代码算出并经测试核对；已由独立会话评审。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-5) in both Chinese and English; facts were written from the author's knowledge, model numbers are computed by the page's code and pinned by tests; independently reviewed."
-  }
+  },
+  "urgent": ["hero.nodoc", "ch11.p.emerg"]
 }

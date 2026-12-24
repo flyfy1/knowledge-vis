@@ -1,0 +1,122 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "membrane-transport",
+ "refs": [
+  {
+   "from": "s0e",
+   "to": "kinetic-theory",
+   "anchor": "step1"
+  },
+  {
+   "from": "x0p1",
+   "to": "blood-circulation",
+   "anchor": null
+  },
+  {
+   "from": "x0p1",
+   "to": "random-walks",
+   "anchor": "ch2"
+  },
+  {
+   "from": "s1f",
+   "to": "enzymes",
+   "anchor": "step1"
+  },
+  {
+   "from": "x8p2",
+   "to": "why-fermented-tofu-tastes-good",
+   "anchor": null
+  },
+  {
+   "from": "x4p1",
+   "to": "neuroscience-basics",
+   "anchor": "step0"
+  },
+  {
+   "from": "x11p3",
+   "to": "dissolution-saturation",
+   "anchor": "step2"
+  },
+  {
+   "from": "x11p7",
+   "to": "how-tap-water-reaches-you",
+   "anchor": null
+  },
+  {
+   "from": "x11p7",
+   "to": "where-wastewater-goes",
+   "anchor": null
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "why-batteries-hold-so-little",
+   "links": [
+    {
+     "from": "ch4",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-oil-and-water-dont-mix",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step7"
+    }
+   ]
+  },
+  {
+   "from": "why-fermented-tofu-tastes-good",
+   "links": [
+    {
+     "from": "ch4",
+     "to": null
+    },
+    {
+     "from": "ch9",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "what-exercise-changes",
+   "links": [
+    {
+     "from": "ch4",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "random-walks",
+   "links": [
+    {
+     "from": "ch3",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-tap-water-reaches-you",
+   "links": [
+    {
+     "from": "ch9",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "where-wastewater-goes",
+   "links": [
+    {
+     "from": "ch8",
+     "to": null
+    }
+   ]
+  }
+ ],
+ "related": [],
+ "bindings": []
+}

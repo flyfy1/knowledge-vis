@@ -516,10 +516,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>tmux 3.8a（2026 年 12 月 9 日发布，github.com/tmux/tmux 标签 <code>3.8a</code>）源码：<code>tmux.c</code>（<code>make_label</code>：<code>/tmp/tmux-UID</code>、0700、权限检查）、<code>tmux.h</code>（<code>TMUX_SOCK</code>、<code>TMUX_SOCK_PERM</code>、<code>TMUX_TERM</code>，以及 <code>struct session</code>、<code>winlink</code>、<code>window</code>、<code>window_pane</code>）、<code>proc.c</code>（<code>proc_fork_and_daemon</code>、<code>proc_loop</code>）、<code>client.c</code>（<code>client_send_identify</code>、<code>client_signal</code>）、<code>server.c</code>（<code>server_loop</code>、<code>server_update_socket</code>、SIGUSR1）、<code>server-client.c</code>（<code>server_client_dispatch_identify</code>、<code>server_client_check_pane_buffer</code>）、<code>spawn.c</code>（<code>spawn_pane</code>、<code>fdforkpty</code>）、<code>window.c</code>（<code>window_pane_read_callback</code>）、<code>input.c</code>（解析器，开头注释引用 vt100.net 上 Paul Williams 的 DEC ANSI 解析器）、<code>grid.c</code>、<code>tty.c</code>（<code>tty_start_tty</code>、<code>tty_read_callback</code>、<code>TTY_BLOCK_START</code>、<code>TTY_BLOCK_STOP</code>、<code>TTY_BLOCK_INTERVAL</code>、<code>tty_add</code>、<code>tty_block_maybe</code>、<code>tty_timer_callback</code>、<code>tty_cmd_insertline</code>）、<code>resize.c</code>（<code>clients_calculate_size</code>）、<code>layout.c</code>（<code>layout_split_sizes</code>）、<code>options-table.c</code>（<code>history-limit</code> 2000、<code>escape-time</code> 10、<code>window-size</code> latest、<code>exit-empty</code> 1、<code>default-size</code> 80x24、<code>status-interval</code> 15、<code>prefix</code> C-b）、<code>cmd.c</code>（命令表）、<code>configure.ac</code>（<code>DEFAULT_TERM</code>）、<code>CHANGES</code>；tmux(1) 手册页。终端、会话、进程组和信号：W. R. Stevens、S. Rago，《UNIX 环境高级编程》第 3 版第 9 章（进程关系）、第 10 章（信号）、第 18 章（终端 I/O）、第 19 章（伪终端）；bash 手册“Signals”一节；Linux <code>drivers/tty/n_tty.c</code> 与 <code>tty_jobctrl.c</code>。GNU Screen、tmux 的起始年份，mosh 论文和 systemd-logind 的说法凭记忆写成，未逐条核对。</p><p><strong>模型。</strong>第 1 章：一张进程表加四条规则（挂断时内核给会话首进程发 SIGHUP；交互式 bash 退出前转发给作业；nohup 忽略 SIGHUP；tmux 客户端收到 SIGHUP 退出、服务器读到文件结束就丢掉客户端）。第 2 章：Linux 行规程输入处理的一个子集。第 5 章：按引用计数增删的会话、winlink、窗口、窗格。第 7 章：vt100.net 状态机的一个子集，只懂 ASCII。第 8 章：<code>clients_calculate_size</code> 与 <code>layout_split_sizes</code> 的规则。第 9 章：阻塞阈值和 100 毫秒定时器取自源码；输出速度、恒定带宽、发给客户端的字节数和整屏重画的大小是模型的假设。这篇文章由 Claude（Anthropic 的 AI）写成，尚未经过人工评审。</p></div></footer>
 
-<script src="models.js?v=20261224a"></script>
-<script src="copy.zh.js?v=20261224a"></script>
-<script src="copy.en.js?v=20261224a" onerror="void 0"></script>
-<script src="app.js?v=20261224a"></script>
+<script src="models.js?v=a9812e3b"></script>
+<script src="copy.zh.js?v=540fbc21"></script>
+<script src="copy.en.js?v=66acefd4" onerror="void 0"></script>
+<script src="app.js?v=1c88bffa"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>
 </html>

@@ -236,7 +236,9 @@ const range = xs => [Math.min(...xs), Math.max(...xs)];
     if (others.length) { fails++; console.error(`FAIL Chinese text in ${file}: ${others.slice(0, 3).join(' ')}`); }
   }
   const R = JSON.parse(fs.readFileSync(path.join(DIR, 'REGISTRY.json'), 'utf8'));
-  check('registry title', R.title.zh, Z['doc.title'].split(' · ')[0]); check('registry desc', R.desc.zh, Z['doc.desc']);
+  // The registry title is the page's short name (the heading, and the link text other pages use); doc.title is the
+  // longer <title> a searcher sees. They were the same string until 2026-12-24, when the <title> became a question.
+  check('registry title', R.title.zh, Z['hero.title']); check('registry desc', R.desc.zh, Z['doc.desc']);
   for (const c of R.concepts) check('anchor ' + c.anchor, html.includes('id="' + c.anchor.slice(1) + '"'), true);
   // one word, one owner: the fermented-tofu essay owns these
   const owned = ['鲜味', '味精', 'umami', 'MSG', '水分活度', 'water activity'];
@@ -250,7 +252,7 @@ const range = xs => [Math.min(...xs), Math.max(...xs)];
     const EN = ectx.window.ESSAY_COPY.en, ph = s => [...s.matchAll(/\{(\w+)\}/g)].map(m => m[1]).sort().join(',');
     check('en keys = zh keys', Object.keys(EN).sort().join('|'), Object.keys(Z).sort().join('|'));
     for (const k of Object.keys(Z)) if (EN[k] != null) check('en placeholders ' + k, ph(EN[k]), ph(Z[k]));
-    check('registry title en', R.title.en, EN['doc.title'].split(' · ')[0]); check('registry desc en', R.desc.en, EN['doc.desc']);
+    check('registry title en', R.title.en, EN['hero.title']); check('registry desc en', R.desc.en, EN['doc.desc']);
   }
 }
 

@@ -32,5 +32,6 @@
   "order": 1410,
   "layout": "lesson",
   "version": "20261223x",
-  "titleKey": "docTitle"
+  "titleKey": "docTitle",
+  "urgent": ["fmb"]
 }

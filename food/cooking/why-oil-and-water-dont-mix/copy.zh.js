@@ -255,7 +255,7 @@ window.ESSAY_COPY.zh = {
   "ch7.p5": "<strong>洗手。</strong> 美国疾病控制与预防中心（CDC）说得很直接：用肥皂洗手能把手上的病菌除掉。它建议至少搓 20 秒，还说水温看来不影响除菌的效果。注意它说的是“除掉”，也就是冲走。本文不作更多的断言。",
   "ch7.p6": "<strong>浴缸上那圈灰垢是什么？</strong> 硬水里有钙和镁，肥皂和它们结成不溶的固体，就是那层灰垢。洗涤剂生成的东西能溶于水，所以洗碗、洗衣时更占便宜。",
   "ch7.p7": "提醒一句：清洁用品一次只用一种，按标签使用。本文没有任何地方需要把它们混在一起。",
-  "ch7.p8": "<strong>再往前看一步。</strong> 有两条尾巴的分子，例如蛋黄里的卵磷脂，不抱成球，而是排成两个分子厚的一层薄膜。每个活细胞外面都裹着这样一层膜。什么能穿过去，什么不能，是<a href=\"../../../variants/claude-code/membrane-transport/\">另一课</a>的主题。",
+  "ch7.p8": "<strong>再往前看一步。</strong> 有两条尾巴的分子，例如蛋黄里的卵磷脂，不抱成球，而是排成两个分子厚的一层薄膜。每个活细胞外面都裹着这样一层膜。什么能穿过去，什么不能，是<a href=\"../../../biology/cells/membrane-transport/#step7\">另一课</a>的主题。",
   "ch7.limit": "每团 60 个分子是取整的常见数字，不是我核对过的测量值；真实的个数随温度、盐和浓度而变。真的洗洁精是好几种成分的混合物，门槛也不同。油也不一定都进了胶束：很多是变成较大的、裹着外衣的油滴走的，靠的还有温水和搓洗。",
   "ch8.title": "牛奶、黄油、冰淇淋和沙拉汁有什么不同？",
   "toc.ch8": "牛奶、黄油、冰淇淋、沙拉汁",
@@ -349,5 +349,5 @@ window.ESSAY_COPY.zh = {
   "site.rel.1": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/dissolution-saturation/\">溶解与饱和</a>",
   "site.rel.3": "<a href=\"../why-cooking-times-vary/\">一块肉要煮多久</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/membrane-transport/\">膜运输 · 梯度如何变成通量</a>"
+  "site.rel.4": "<a href=\"../../../biology/cells/membrane-transport/\">物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用</a>"
 };

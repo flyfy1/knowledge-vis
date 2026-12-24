@@ -5,8 +5,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="category" content="economics"><meta name="stage" content="university">
-<title>银行为什么会挤兑：杠杆、流动性与金融危机 · 一篇可以动手的长文</title>
-<meta name="description" content="银行会倒闭吗？存款保险的 50 万是怎么回事？硅谷银行没做坏账，为什么两天就倒了？从银行的资产负债表、短借长贷和杠杆的算术出发，经过“缺现金”与“资不抵债”的区别、Diamond–Dybvig 挤兑博弈、利率上升怎样掏空债券组合、甩卖与传染、影子银行与 2008 年，走到存款保险、最后贷款人和巴塞尔 III，以及 2026 年底的私募信贷与稳定币。四个可以拖动的模型，九张示意图。">
+<title>银行挤兑是什么？杠杆、流动性与 2008 年金融危机</title>
+<meta name="description" content="银行借短贷长：存款随时可以取走，贷款和债券却要很多年才收得回。从资产负债表和杠杆的算术讲起，分清「缺现金」和「资不抵债」，用 Diamond–Dybvig 模型看挤兑为什么是一场关于预期的博弈，再看利率上升怎样掏空硅谷银行的债券、甩卖与传染、2008 年的影子银行，以及存款保险、最后贷款人和资本规则这三道防线。">
 <link rel="icon" href="data:,">
 <style>
   :root { --bg:#0c0e13; --card:#141821; --card2:#1a1f2b; --line:#2b3242; --ink:#ebe8e0; --body:#d5d7de; --mute:#a3aab8; --dim:#9098a8;
@@ -398,10 +398,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>硅谷银行：美联储《Review of the Federal Reserve's Supervision and Regulation of Silicon Valley Bank》（2023 年 4 月 28 日）；SVB 金融集团 2022 年 10-K 合并资产负债表（sec.gov）；FDIC 2023 年倒闭银行列表。美国国债收益率：FRED 年末读数，沿用本站<a href="../why-one-rate-moves-everything/">央行调一个利率，为什么所有东西的价格都跟着动</a>的出处。雷曼兄弟：2007 年年报（财年截至 2007 年 11 月 30 日）。存款保险：《存款保险条例》（国务院令第 660 号，2015 年 5 月 1 日施行）第五条；中国人民银行关于投保机构数的通报（新华财经，2026 年 9 月 10 日）；FDIC 存款保险说明。巴塞尔 III：巴塞尔银行监管委员会《Basel Framework》LCR 章节；欧洲央行 2023 年 12 月《宏观审慎公报》对 LCR 流出率的整理。瑞士信贷：FINMA 2023 年 3 月 19 日公告；瑞士联邦行政法院 2025 年 10 月 14 日新闻稿（B-2334/2023）。2026 年：FDIC《Bank Failures in Brief 2026》；美联储《金融稳定报告》（2026 年 11 月）；欧洲央行《金融稳定评论》专题文章（2026 年 5 月）；加拿大央行《金融系统评估》（2026 年）；美联储 FEDS Notes《In the Shadow of Bank Run》（2025 年 12 月 17 日）。理论：Diamond 与 Dybvig（1983），Journal of Political Economy 91(3)；Goldstein 与 Pauzner（2005），Journal of Finance 60(3)；Brunnermeier 与 Pedersen（2009），Review of Financial Studies 22(6)；Gorton 与 Metrick（2012），Journal of Financial Economics 104(3)；Greenwood、Landier 与 Thesmar（2015），Journal of Financial Economics 115(3)；Bagehot（1873），《Lombard Street》。逐条出处和没有核实的地方见本页目录里的 BRIEF.md。</p><p><strong>模型。</strong>第 2 章是一张只有一种资产的资产负债表；第 4 章是 Diamond–Dybvig 模型（取款按比例分配近似先到先得，储户每轮有一半按最优反应调整，最优反应做了很小的平滑）；第 5 章把债券当作零息债按收益率重新定价；第 7 章用巴塞尔 LCR 的流出率。全部在 models.js 里，页面上的每个数字都由 tests/models.cjs 从模型重新算出。本文由 AI（Claude）撰写，不构成投资建议。</p></div></footer>
 
-<script src="models.js?v=20261224b"></script>
-<script src="copy.zh.js?v=20261224b"></script>
-<script src="copy.en.js?v=20261224b" onerror="void 0"></script>
-<script src="app.js?v=20261224b"></script>
+<script src="models.js?v=1c4399b2"></script>
+<script src="copy.zh.js?v=6fda9a52"></script>
+<script src="copy.en.js?v=00fb0e55" onerror="void 0"></script>
+<script src="app.js?v=2a1a3d02"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>
 </html>

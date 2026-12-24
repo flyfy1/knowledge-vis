@@ -33,6 +33,19 @@
    ]
   },
   {
+   "from": "membrane-transport",
+   "links": [
+    {
+     "from": "step1",
+     "to": "step1"
+    },
+    {
+     "from": "step5",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "what-plastic-is",
    "links": [
     {

@@ -583,10 +583,10 @@ $ git commit -m &quot;init&quot;</pre>
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong> 本文全部底层格式与版本说明均对照本机实测的 <strong>Git 2.56.0</strong>（<code>/opt/homebrew/bin/git</code>，2026 年 9 月 28 日发布）及其随附官方文档：<code>gitformat-loose(5)</code>、<code>gitformat-index(5)</code>、<code>gitformat-pack(5)</code>、<code>gitformat-signature(5)</code>、<code>gitprotocol-v2(5)</code>、<code>gitrepository-layout(5)</code>、<code>git-refs(1)</code>、<code>BreakingChanges.adoc</code>、<code>RelNotes/2.45.0.adoc</code>–<code>2.56.0.adoc</code>，以及 <code>technical/</code> 目录下的 <code>racy-git.adoc</code>、<code>pack-heuristics.adoc</code>、<code>reftable.adoc</code>、<code>hash-function-transition.adoc</code>、<code>partial-clone.adoc</code>、<code>sparse-checkout.adoc</code>、<code>sparse-index.adoc</code> 与 <code>scalar.adoc</code>。差分与基础引用：Eugene W. Myers, <em>An O(ND) Difference Algorithm and Its Variations</em>, Algorithmica 1(2), 1986；RFC 1950 (zlib) 与 RFC 1951 (DEFLATE)；RFC 3174 (SHA-1) 与 NIST FIPS 180-4 (SHA-256)。所有文件行号和实测输出记录在本页目录的 <code>BRIEF.md</code>。</p><p><strong>模型。</strong> 页面不依赖外部库，也不在浏览器里运行原生二进制。<code>models.js</code> 从零实现了纯 JS 版 SHA-1、SHA-256、CRC32、Adler-32 + DEFLATE/zlib 压缩、松散对象封装、树排序与结构共享、commit/tag 编码、<code>DIRC</code> v2 索引与 <code>stat</code> 缓存检查、Myers 差分与三方合并、<code>PACK</code> v2 变长整数与 <code>OFS_DELTA</code> / <code>COPY</code> / <code>INSERT</code> 编解码、<code>.idx</code> v2 扇出二分查找以及克隆/引用/稀疏索引规模模型。<code>tools/crosscheck.cjs</code> 直接在临时目录里调用本机 <code>/opt/homebrew/bin/git</code>（2.56.0）对比了 58 项真实输出（BLOB、嵌套树、提交、标签、索引校验、Racy Git 行为、五组三方合并、真实 <code>.pack</code> 解压与 delta 重建、<code>reftable</code> 文件头），58/58 全部一致。本文由 Antigravity 协助撰写。</p></div></footer>
 
-<script src="models.js?v=20261224a"></script>
-<script src="copy.zh.js?v=20261224a"></script>
-<script src="copy.en.js?v=20261224a" onerror="void 0"></script>
-<script src="app.js?v=20261224a"></script>
+<script src="models.js?v=6e77dd77"></script>
+<script src="copy.zh.js?v=917145ca"></script>
+<script src="copy.en.js?v=6fb5bb88" onerror="void 0"></script>
+<script src="app.js?v=d3c7b332"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>
 </html>
