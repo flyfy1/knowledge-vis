@@ -496,6 +496,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-fake-paintings-are-caught",
   "does-birth-order-shape-personality",
   "how-porcelain-is-made",
+  "how-children-learn-to-count",
   "scarcity-moves"
 ];
 
@@ -2579,6 +2580,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "盐不是把冰烤化的，它让水更难冻回去。撒盐融雪的原理、为什么冰加盐反而更冷、氯化钠和氯化钙冷到几度就不管用、冰淇淋为什么有冰碴，以及路上的盐最后去了哪里。配五个可以动手的模型。", en: "Salt does not heat ice; it stops meltwater freezing back. Why ice and salt get colder, when road salt stops working, and why homemade ice cream turns icy." },
     tags: [{ zh: "溶液", en: "Solutions" }, { zh: "凝固点", en: "Freezing Point" }, { zh: "冰淇淋", en: "Ice Cream" }, { zh: "长文", en: "Long-form Essay" }],
     category: "chemistry", subtopic: "solutions", stage: "senior", status: "live", path: "chemistry/solutions/why-salt-melts-ice/", created: "2026-12-24"
+  },
+  {
+    slug: "how-children-learn-to-count",
+    title: { zh: "孩子是怎么学会数数的？", en: "How Do Children Learn to Count?" },
+    desc: { zh: "会背“一二三”为什么还拿不准三块积木？这篇讲孩子怎样学会数数：一眼认出三个以内，听懂“给我三个”，明白最后一个数就是总数，数手指有没有用，中文数词是不是更好学，以及哪些数数游戏真的有人试过。", en: "How do children learn to count? Why reciting to ten isn't counting, what \"give me three\" shows, whether finger counting helps, and which games were tested." },
+    tags: [{ zh: "数感", en: "Number Sense" }, { zh: "发展心理学", en: "Developmental Psychology" }, { zh: "育儿", en: "Parenting" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "childhood", subtopic: "learning", stage: "senior", status: "live", path: "childhood/learning/how-children-learn-to-count/", created: "2026-12-24"
   },
   {
     slug: "how-children-learn-to-talk",

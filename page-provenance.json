@@ -6746,6 +6746,21 @@
       "path": "arts/craft/how-porcelain-is-made/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-children-learn-to-count": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-children-learn-to-count-20261224",
+      "kind": "original",
+      "sourceRevision": "9d128bd5088fe8b9a215b620d3caef36c1b3a06e",
+      "previousSourceRevision": "9d128bd5088fe8b9a215b620d3caef36c1b3a06e",
+      "scope": {
+        "zh": "整篇长文从零编写：会背“一二三”算会数数吗？；为什么三个以内一眼就看得出来？；婴儿分得清多和少吗？；“给我三个”为什么这么难？；孩子怎样突然明白“最后一个数就是总数”？；中文的数词更好学吗？；数手指在帮什么忙？；从数数到加法，中间多了什么？；没有数词的语言里，人怎么数？；截至 2026 年 12 月，还有什么没弄清？；怎么教孩子数数？在家里可以玩什么？",
+        "en": "Whole essay written from scratch: Is reciting numbers the same as counting?; Why can we see three things without counting?; Can babies tell more from less?; Why is \"give me three\" so hard?; How do children learn that the last number is the total?; Are Chinese number words easier to learn?; Does counting on fingers help?; How do children get from counting to adding?; How do people count in languages without number words?; What is still unknown about how children learn to count? (as of December 2026); How do you teach a child to count? Games to play at home"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "childhood/learning/how-children-learn-to-count/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {
