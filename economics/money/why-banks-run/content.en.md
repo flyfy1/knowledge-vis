@@ -1,7 +1,7 @@
 ---
 lang: en
-title: Why Banks Run: Leverage, Liquidity and Financial Crises · A Hands-On Essay
-desc: Can a bank fail? What does the 500,000-yuan deposit insurance limit mean? Why did Silicon Valley Bank die in two days without making a single bad loan? Starting from a bank's balance sheet, the mismatch between short funding and long lending, and the arithmetic of leverage, the essay separates a shortage of cash from insolvency, works through the Diamond–Dybvig bank-run game, shows how rising rates hollow out a bond portfolio, then covers fire sales, contagion, shadow banks and 2008, and ends with deposit insurance, the lender of last resort and Basel III, plus private credit and stablecoins at the end of 2026. Four draggable models and nine diagrams.
+title: What Is a Bank Run? Leverage, Liquidity and the 2008 Crisis
+desc: Banks borrow short and lend long: deposits can leave at any moment, while loans and bonds take years to come back. From the balance sheet and the arithmetic of leverage, the essay separates a shortage of cash from insolvency, uses the Diamond–Dybvig model to show why a run turns on what everyone expects, then follows how rising rates hollowed out Silicon Valley Bank's bonds, fire sales and contagion, the shadow banks of 2008, and the three defences: deposit insurance, the lender of last resort and capital rules.
 ---
 
 ::: strings
