@@ -1,0 +1,119 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-carbon-dating-works",
+ "refs": [
+  {
+   "from": "ch1.limit",
+   "to": "how-rocks-form",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "atomic-structure",
+   "anchor": null
+  },
+  {
+   "from": "ch2.p2",
+   "to": "carbon-cycle",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "how-a-reactor-stays-critical",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "exponents-logarithms",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "bayes-updating",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "statistical-inference",
+   "anchor": null
+  },
+  {
+   "from": "ch5.p5",
+   "to": "what-standard-deviation-means",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "how-ocean-currents-work",
+   "anchor": null
+  },
+  {
+   "from": "ch9.p2",
+   "to": "what-killed-the-dinosaurs",
+   "anchor": null
+  },
+  {
+   "from": "ch9.k4",
+   "to": "how-rocks-form",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch9.k4",
+   "to": "how-rocks-form",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch11.p5",
+   "to": "what-the-black-death-changed",
+   "anchor": null
+  },
+  {
+   "from": "ch11.p6",
+   "to": "what-standard-deviation-means",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch11.p7",
+   "to": "how-languages-change",
+   "anchor": "ch9"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "how-a-reactor-stays-critical",
+  "carbon-cycle",
+  "bayes-updating",
+  "why-farming-began",
+  "what-standard-deviation-means",
+  "how-ocean-currents-work",
+  "how-rocks-form",
+  "what-killed-the-dinosaurs",
+  "why-the-planet-warms",
+  "how-languages-change"
+ ],
+ "bindings": [
+  "ch3.atoms",
+  "ch3.day",
+  "ch3.pct",
+  "ch4.o10",
+  "ch4.o20",
+  "ch5.otzi",
+  "ch5.steep",
+  "ch5.flat",
+  "ch7.s15",
+  "ch7.s32",
+  "ch8.old",
+  "ch8.mid",
+  "ch8.dead",
+  "ch8.t30",
+  "ch8.first",
+  "ch8.fire",
+  "ch8.shroud",
+  "ch9.f50",
+  "ch9.halv",
+  "ch9.last",
+  "ch10.coal",
+  "ch10.high",
+  "ch11.list"
+ ]
+}
