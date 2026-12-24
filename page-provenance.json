@@ -147,7 +147,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-sampling-20261224",
       "kind": "original",
-      "sourceRevision": "f1817a5faef93f114f3c8b0a139a20fcd846a7f9",
+      "sourceRevision": "c0b0f9605c36f9622e87d1d4ae8e9d58ef24b085",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；采样定理的直接答案、听混叠与看摩尔纹的演示（原版主题，重新制作）、采样率选择表、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct answer, the demonstrations of an audible alias and of moiré stripes (subjects of the earlier lesson, rebuilt), the table of sampling rates and the questions are new, by claude-opus-5-6"
@@ -155,7 +155,8 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (ddca6c23bd02aca24455b2e35098bffb6e17318a, variants/claude-code/sampling/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a direct answer, rebuilt the sound and moiré demonstrations of the earlier lesson, and added a table of sampling rates and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
       "path": "signal/sampling/sampling/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)",
+      "previousSourceRevision": "f1817a5faef93f114f3c8b0a139a20fcd846a7f9"
     },
     "trigonometry": {
       "developer": "Claude Code",
@@ -397,7 +398,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-signal-detection-20261108",
       "kind": "original",
-      "sourceRevision": "c3119261fd4030e8668605eab854d3b9c2bba2b8",
+      "sourceRevision": "67d1e2eaa1ceb4f4b9dfd1053a72309f8de4d9c2",
       "scope": {
         "zh": "整课从零编写：证据分布、判断标准、敏感度 d'、ROC 曲线与代价最优",
         "en": "Whole lesson written from scratch: evidence distributions, criterion, sensitivity d', ROC curve and cost-optimal criterion"
@@ -405,7 +406,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); independently reviewed 2026-11-09 by a separate Claude Code session (same model), see specs/reviews/claude-pages-review-20261109.md; cross-model review pending",
       "path": "psychology/cognition/signal-detection/index.html",
       "originalSourceRevision": "f04007b5c827cbb15cf7fd6f16bff0e0e747902e",
-      "previousSourceRevision": "ae4c4ff0f54f1f28099d5a2b868f4d2cf4af3568"
+      "previousSourceRevision": "c3119261fd4030e8668605eab854d3b9c2bba2b8"
     },
     "veil-of-ignorance": {
       "developer": "Claude Code",
@@ -2759,20 +2760,20 @@
       "developer": "Claude Code",
       "edition": "claude-code-bayes-diagnostics-20261117",
       "kind": "original",
-      "sourceRevision": "2a881a7837977a1fc93673285445315363c26330",
+      "sourceRevision": "71feb1f706c81341e016bd60389bdbad6d9c7f44",
       "scope": {
         "zh": "整课由 claude-opus-5-5 从零编写（2026-11-09 写在 variants/claude-code/bayes-diagnostics/），2026-11-17 起取代本地址上的原版",
         "en": "Whole lesson written from scratch by claude-opus-5-5 (in variants/claude-code/bayes-diagnostics/ on 2026-11-09); since 2026-11-17 it replaces the earlier lesson at this address"
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition in 185f4c6a52e867c5f0cc3231501f4e24a6b861cc (variants/claude-code/bayes-diagnostics/); promoted to this address in a3a44e7d38c4b3e85f5c32fafe19d1f96d640eea after the comparison in specs/reviews/lesson-version-choice-20261117.md; self-checked, then independently reviewed 2026-11-17 by a separate Claude Code session (same model), specs/reviews/site-template-phase3c-review-20261117.md; no human or cross-model review yet",
       "path": "probability/inference/bayes-diagnostics/index.html",
-      "previousSourceRevision": "255e939b32ed3782c4296280a727d4ef0d46a044"
+      "previousSourceRevision": "2a881a7837977a1fc93673285445315363c26330"
     },
     "how-a-chatbot-writes": {
       "developer": "Claude Code",
       "edition": "claude-code-how-a-chatbot-writes-20261118",
       "kind": "original",
-      "sourceRevision": "015111d5f34aa9a813debc23a0df6bf3cc00c645",
+      "sourceRevision": "67d1e2eaa1ceb4f4b9dfd1053a72309f8de4d9c2",
       "scope": {
         "zh": "整篇长文从零编写：把字切成 token、只看前一个 token 的计数、多看几个 token、词向量、注意力、温度与截断采样、用梯度下降训练、把各部分串成生成循环并对比真实模型的规模、用聊天 AI 时的三个问题",
         "en": "Whole essay written from scratch: cutting text into tokens, counting with one previous token, looking at more tokens, word vectors, attention, temperature and truncated sampling, training by gradient descent, the generation loop and the scale of real models, three questions for using a chat AI"
@@ -2780,7 +2781,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) and finished on 2026-11-18; the English copy was translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-11-18 by a separate Claude Code session (claude-opus-5-5) and revised accordingly, with the review completed by a third session (same model; cross-model review pending). See the page BRIEF.md and specs/reviews/how-a-chatbot-writes-review-20261118.md.",
       "path": "computing/ml/how-a-chatbot-writes/index.html",
       "originalSourceRevision": "5f65e9f30759267d9ea380bf8d4beb56fdee3d6a",
-      "previousSourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531"
+      "previousSourceRevision": "015111d5f34aa9a813debc23a0df6bf3cc00c645"
     },
     "what-a-frontier-model-takes": {
       "developer": "Claude Code",
@@ -3099,8 +3100,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-when-buyers-cant-see-quality-20261125",
       "kind": "original",
-      "sourceRevision": "97fc8a0c7fbff41f4146170e3ebbfd2162413748",
-      "previousSourceRevision": "9c9370aac3e8374b4b93846b4bd168d9e56b1ed8",
+      "sourceRevision": "71feb1f706c81341e016bd60389bdbad6d9c7f44",
+      "previousSourceRevision": "97fc8a0c7fbff41f4146170e3ebbfd2162413748",
       "scope": {
         "zh": "整篇长文从零编写：风险厌恶与确定性等价、风险池化、柠檬市场与逆向选择、保险的死亡螺旋与强制参保、免赔额菜单与筛选、信号、道德风险与自付比例、信贷配给、信用分、大数据定价与参保规则的前沿",
         "en": "Whole essay written from scratch: risk aversion and the certainty equivalent, risk pooling, the market for lemons and adverse selection, the insurance death spiral and mandates, deductible menus and screening, signalling, moral hazard and co-pays, credit rationing, credit scores, the frontier of data-driven pricing and enrolment rules"
@@ -3309,8 +3310,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-a-few-firms-win-20261202",
       "kind": "original",
-      "sourceRevision": "5aa906ce07e5672c176c6e996b8d238ec82b41d7",
-      "previousSourceRevision": "8e0a110d6d1d316589d2a007f8834b34dfc97866",
+      "sourceRevision": "71d41f9cfde9943a06a8b76649606a0ad7f68a72",
+      "previousSourceRevision": "5aa906ce07e5672c176c6e996b8d238ec82b41d7",
       "scope": {
         "zh": "整篇长文从零编写：定价权：卖家为什么故意少卖；成本结构决定市场能容下几家；几家之间：数量竞争、价格竞争和差异化；进入：一个市场能养活几家；网络效应：用的人越多越值钱；两个标准的赛跑：小事件决定大结果；双边平台：为什么一边免费；数据与学习：越用越好，就会越来越大吗；捆绑、纵向一体化与自我优待；赢家通吃不是必然；怎么测量市场势力；前沿在哪：AI 这一摞生意；读懂一条反垄断新闻",
         "en": "Whole essay written from scratch: Pricing Power: Why a Seller Holds Back Output; Cost Structure Sets How Many Firms Fit; Among a Few Firms: Quantity, Price, and Differentiation; Entry: How Many Firms a Market Can Support; Network Effects: More Valuable as More People Use It; Two Standards Racing: Small Events Decide Big Outcomes; Two-Sided Platforms: Why One Side Is Free; Data and Learning: Does Getting Better Always Make You Bigger?; Tying, Vertical Integration, and Self-Preferencing; Winner-Take-All Is Not Inevitable; How Market Power Is Measured; Where the Frontier Is: The AI Stack; How to Read an Antitrust Headline"
@@ -3459,8 +3460,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-we-forget-20261202",
       "kind": "original",
-      "sourceRevision": "981b43c5901c00d955246a2ebe20bcff866c6758",
-      "previousSourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0",
+      "sourceRevision": "1f186c374e8897bed8d6e4ee4333d9cd3d387adc",
+      "previousSourceRevision": "981b43c5901c00d955246a2ebe20bcff866c6758",
       "scope": {
         "zh": "整篇长文从零编写：遗忘的形状；一条条都是指数，平均起来却不是；同样复习四次，分开比挤在一起好；隔多久最好，看你要记多久；越复习，间隔越长；记得越牢，复习越多；考自己，比再读一遍有用；觉得会了，不等于记住了；这些结论各有多可靠；下次要记住什么，先问三个问题",
         "en": "Whole essay written from scratch: The Shape of Forgetting; Each Memory Decays Exponentially, but the Average Does Not; Four Reviews Spaced Out Beat Four Crammed Together; How Long to Wait Depends on How Long You Need to Remember; Reviews Get Spaced Further Apart; The More You Remember, the More You Review; Testing Yourself Works Better Than Rereading; Feeling That You Know It Is Not the Same as Remembering It; How Reliable Each Conclusion Is; Before You Study Next Time, Ask Three Questions"
@@ -3534,8 +3535,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-reactor-stays-critical-20261202",
       "kind": "original",
-      "sourceRevision": "26efdabfab4e41735882a682fb2cfff8e5ce3726",
-      "previousSourceRevision": "a9d66d99d477acfe9f1070c5e1ce0f1793b9da35",
+      "sourceRevision": "71feb1f706c81341e016bd60389bdbad6d9c7f44",
+      "previousSourceRevision": "26efdabfab4e41735882a682fb2cfff8e5ce3726",
       "scope": {
         "zh": "整篇长文从零编写：不稳定的原子核：衰变与半衰期；一个中子换两三个：链式反应和 k；中子要先慢下来：慢化与截面；不到百分之一的缓发中子，是全部的操作余地；温度升高，反应自己变弱；停堆之后还在发热；乏燃料和废料的时间尺度；前沿在哪（2026 年 12 月）：小型堆、第四代堆、建设成本；收尾：看到核电新闻，问三件事",
         "en": "Whole essay written from scratch: Unstable Nuclei: Decay and Half-Life; One Neutron In, Two or Three Out: The Chain Reaction and k; Neutrons Must Slow Down: Moderation and Cross Sections; Less Than One Per Cent of Neutrons Are Delayed, and They Give All the Room to Operate; Rising Temperature Weakens the Reaction by Itself; Still Hot After Shutdown; Spent Fuel and Waste: Time Scales; Where the Frontier Is (December 2026): SMRs, Generation IV and Construction Cost; Closing: Three Questions to Ask About Any Nuclear News"
@@ -3654,8 +3655,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-colour-is-20261202",
       "kind": "original",
-      "sourceRevision": "2d1b42bd0c746879f8753fbab9abfe140f4210d2",
-      "previousSourceRevision": "cf7d70e3672dead9e2754dc549663eee2ca9977a",
+      "sourceRevision": "71feb1f706c81341e016bd60389bdbad6d9c7f44",
+      "previousSourceRevision": "2d1b42bd0c746879f8753fbab9abfe140f4210d2",
       "scope": {
         "zh": "整篇长文从零编写：三种视锥，三个数；把所有颜色画在一张图上；光相加，颜料相减；屏幕、打印机各能显示多少；亮度不是线性的；同一条裙子，两种颜色：大脑在猜光源；颜料和结构色从哪来；前沿在哪（2026 年 12 月）：广色域、色觉缺陷矫正、量子点",
         "en": "Whole essay written from scratch: Three cones, three numbers; Plotting every colour on one chart; Adding light, subtracting paint; Screens and printers: how much they can show; Brightness is not linear; The same dress, two colours: the brain is guessing the light; Where pigment and structural colour come from; Where the frontier is (December 2026): wide gamuts, correcting colour blindness, quantum dots"
@@ -3774,8 +3775,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-children-learn-to-talk-20261210",
       "kind": "original",
-      "sourceRevision": "c3119261fd4030e8668605eab854d3b9c2bba2b8",
-      "previousSourceRevision": "981b43c5901c00d955246a2ebe20bcff866c6758",
+      "sourceRevision": "1f186c374e8897bed8d6e4ee4333d9cd3d387adc",
+      "previousSourceRevision": "c3119261fd4030e8668605eab854d3b9c2bba2b8",
       "scope": {
         "zh": "整篇长文从零编写：一串没有空格的声音；先收窄，再精通；第一个词到词汇爆发；差别有多大才算正常；听到多少话，重要吗；两种语言一起学；学汉语的孩子；窗口什么时候关；哪些说法站住了；前沿在哪；在家里这意味着什么",
         "en": "Whole essay written from scratch: A Stream of Sound with No Spaces; Narrowing First, Then Mastery; From First Word to Word Spurt; How Much Variation Is Normal?; Does the Amount of Talk Matter?; Learning Two Languages at Once; Children Learning Chinese; When Does the Window Close?; Which Claims Held Up; Where Is the Frontier?; What This Means at Home"
@@ -3935,7 +3936,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-everything-becomes-bits-20261210",
       "kind": "original",
-      "sourceRevision": "07c1342aa4e778fecaea7a37193a2fdb9dc90056",
+      "sourceRevision": "c0b0f9605c36f9622e87d1d4ae8e9d58ef24b085",
       "scope": {
         "zh": "整篇长文从零编写：一切是怎么变成 0 和 1 的",
         "en": "Whole essay written from scratch: How Everything Becomes Zeros and Ones"
@@ -3944,7 +3945,7 @@
       "path": "computing/foundations/how-everything-becomes-bits/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "60447b1f82332689c3add31c13be49dd30a07b2c"
+      "previousSourceRevision": "07c1342aa4e778fecaea7a37193a2fdb9dc90056"
     },
     "how-a-transistor-becomes-a-gate": {
       "developer": "Claude Code",
@@ -3965,7 +3966,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-computers-cannot-compute-20261210",
       "kind": "original",
-      "sourceRevision": "0c00a736a4bd0857eb6d574f800bf83d24aa1aab",
+      "sourceRevision": "67d1e2eaa1ceb4f4b9dfd1053a72309f8de4d9c2",
       "scope": {
         "zh": "整篇长文从零编写：什么是“计算”，有什么是永远算不出来的",
         "en": "Whole essay written from scratch: What Computing Is, and What Can Never Be Computed"
@@ -3974,7 +3975,7 @@
       "path": "computing/foundations/what-computers-cannot-compute/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "8d0bceeece099b035808a2ce091c48d63fad6248"
+      "previousSourceRevision": "0c00a736a4bd0857eb6d574f800bf83d24aa1aab"
     },
     "how-habits-form": {
       "developer": "Claude Code",
@@ -4410,8 +4411,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-the-brain-divides-its-work-20261223",
       "kind": "original",
-      "sourceRevision": "74b9f4823a7f627b55dfd9b92db610eb16327678",
-      "previousSourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
+      "sourceRevision": "1f186c374e8897bed8d6e4ee4333d9cd3d387adc",
+      "previousSourceRevision": "74b9f4823a7f627b55dfd9b92db610eb16327678",
       "scope": {
         "zh": "整篇长文从零编写：大脑各个区域分别管什么？；大脑受伤，为什么会丢掉某一样本事？；怎样才能证明两件事归两处管？；大脑里真的有一张身体地图吗？；大脑地图会改吗？失去一根手指以后；左脑管逻辑，右脑管创意，是真的吗？；切断左右脑的连接，会变成两个人吗？；彩色脑图上的亮点，量的到底是什么？；拿起一杯水，要动用大脑的多少地方？；前沿：连接图谱和脑机接口（2026）；看到“科学家发现大脑某区管某事”，该怎么读？",
         "en": "Whole essay written from scratch: What are the main parts of the brain and their functions?; Why does brain damage take away one particular ability?; How can you prove that two abilities depend on different parts of the brain?; Is there really a map of the body in the brain?; Can the brain rewire itself? What happens after losing a finger; Left brain vs right brain: is the difference real?; What happens if you cut the connection between left and right brain?; How does fMRI work, and what do the coloured spots measure?; How many parts of the brain does it take to pick up a glass of water?; The frontier: connectomes and brain–computer interfaces (2026); “Scientists find the brain area for X”: how should you read that?"
@@ -4455,8 +4456,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-evolution-works-20261223",
       "kind": "original",
-      "sourceRevision": "ac99c76bb2542d7e872bb8a74bdb8202b8314fef",
-      "previousSourceRevision": "139baf6b83c4103ed5eb837c420230934590e46d",
+      "sourceRevision": "71d41f9cfde9943a06a8b76649606a0ad7f68a72",
+      "previousSourceRevision": "ac99c76bb2542d7e872bb8a74bdb8202b8314fef",
       "scope": {
         "zh": "整篇长文从零编写：进化需要什么才会发生？；变异从哪里来？；一点点优势要多少代才能传开？；没有选择，也会进化吗？；一个物种怎么变成两个？；人是猴子变的吗？；眼睛这么复杂，怎么一步步来？；有什么证据证明进化？；关于进化，最常见的五个误解；生物学家还在争什么？；听到“为了……而进化”，怎么改写？",
         "en": "Whole essay written from scratch: What does evolution need in order to happen?; Where do new genetic differences come from?; How long does a small advantage take to spread?; Genetic drift vs natural selection: can evolution happen without selection?; What is speciation? How one species becomes two; Did humans evolve from monkeys?; How could something as complex as the eye evolve?; What is the evidence for evolution?; Five common misconceptions about evolution; What do biologists still disagree about?; How to rewrite “it evolved in order to…”"
@@ -4530,8 +4531,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-arguments-work-20261223",
       "kind": "original",
-      "sourceRevision": "7554a37f89c3aa2973c66e20a6d95b4144f5c378",
-      "previousSourceRevision": "0c00a736a4bd0857eb6d574f800bf83d24aa1aab",
+      "sourceRevision": "71d41f9cfde9943a06a8b76649606a0ad7f68a72",
+      "previousSourceRevision": "7554a37f89c3aa2973c66e20a6d95b4144f5c378",
       "scope": {
         "zh": "整篇长文从零编写：什么是论证？前提、结论，和中间那一步；有效、真、可靠，有什么区别？；“如果……那么……”的四种用法，哪两种靠不住？；所有、有些、没有：怎么用三个圆圈检查？；演绎和归纳有什么区别？大多数论证是在加分；常见的逻辑谬误有哪些？什么时候它们不算错？；稻草人谬误是什么？先把对方的话说强；滑坡谬误是什么？什么时候真的会滑下去？；偷换概念和循环论证错在哪里？；机器会检查论证吗？2026 年的前沿；怎样分析一篇文章的论证？拆一份倡议书",
         "en": "Whole essay written from scratch: What is an argument? Premises, a conclusion, and the step between; Valid vs sound: what is the difference?; Which “if … then” arguments are valid?; All, some, none: how do you test a syllogism with a Venn diagram?; Deductive vs inductive: what if an argument only makes things likely?; What are the most common logical fallacies, and when are they not mistakes?; What is a straw man argument, and what is steelmanning?; Slippery slope fallacy: when does the slope really slip?; What is equivocation, and what is wrong with circular reasoning?; Can AI check an argument? The frontier in 2026; How do you analyse an argument in a text? Take a letter apart"
@@ -4560,8 +4561,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-sleep-does-20261223",
       "kind": "original",
-      "sourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
-      "previousSourceRevision": "1ca5bc852171a69e3b3edff9851bea7b20b41f86",
+      "sourceRevision": "1f186c374e8897bed8d6e4ee4333d9cd3d387adc",
+      "previousSourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
       "scope": {
         "zh": "整篇长文从零编写：睡眠分哪几个阶段？；一个睡眠周期是 90 分钟吗？；深度睡眠和快速眼动睡眠有什么区别？；手表测的深度睡眠准吗？；睡觉真的能帮助记忆吗？；睡觉时大脑真的在“洗澡”吗？；每晚只睡六小时，两周后会怎样？；一天睡几个小时最好？深度睡眠要多久才够？；睡得少真的会让人生病、短命吗？；人为什么要睡觉？；睡不好怎么办，什么时候该看医生？",
         "en": "Whole essay written from scratch: What Are the Stages of Sleep?; How Long Is a Sleep Cycle? Is It 90 Minutes?; Deep Sleep vs REM Sleep: What Is the Difference?; How Accurate Are Sleep Trackers?; Does Sleep Help You Remember?; Does Your Brain Really Wash Itself While You Sleep?; What Happens If You Sleep Six Hours a Night for Two Weeks?; How Much Sleep Do You Need, and How Much Deep Sleep?; Does Too Little Sleep Make You Ill or Shorten Your Life?; Why Do We Sleep?; What to Do If You Sleep Badly, and When to See a Doctor"
@@ -4710,8 +4711,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-farming-began-20261223",
       "kind": "original",
-      "sourceRevision": "742dc7b574a10d0bbb4be1c208e3359abc13a82b",
-      "previousSourceRevision": "58dc74996194f75f90e9af00e2cc8042a6907a06",
+      "sourceRevision": "71d41f9cfde9943a06a8b76649606a0ad7f68a72",
+      "previousSourceRevision": "742dc7b574a10d0bbb4be1c208e3359abc13a82b",
       "scope": {
         "zh": "整篇长文从零编写：人类什么时候开始种地，我们又怎么知道？；种地比采集更轻松吗？；是气候变化让人开始种地的吗？；野草是怎么变成庄稼的？；为什么只有少数动植物被驯化？；水稻起源于哪里，农业又在哪些地方独立出现？；农业是不是一个错误：它让人更不健康了吗？；既然不一定更好，为什么不回头？；农业是怎么传开的：人走过去，还是主意传过去？；新石器革命的原因：五种解释，各差哪一块？；还有什么没有答案？",
         "en": "Whole essay written from scratch: When Did Humans Start Farming, and How Do We Know?; Was Farming Easier Than Hunting and Gathering?; Did Climate Change Cause Farming?; How Did Wild Plants Become Crops?; Why Were So Few Plants and Animals Domesticated?; Where Did Farming Begin, and Where Does Rice Come From?; Was Agriculture a Mistake? Did Farming Make People Less Healthy?; Why Didn't People Go Back to Foraging?; How Did Farming Spread: Did Farmers Move, or Ideas?; What Caused the Neolithic Revolution? Five Explanations; What Do We Still Not Know About the Origins of Agriculture?"
@@ -5172,8 +5173,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-consciousness-is-20261223",
       "kind": "original",
-      "sourceRevision": "0c00a736a4bd0857eb6d574f800bf83d24aa1aab",
-      "previousSourceRevision": "6cee51206fd3dd9df337fc59b89916b13c04281d",
+      "sourceRevision": "67d1e2eaa1ceb4f4b9dfd1053a72309f8de4d9c2",
+      "previousSourceRevision": "0c00a736a4bd0857eb6d574f800bf83d24aa1aab",
       "scope": {
         "zh": "整篇长文从零编写：“意识”这个词是什么意思？；什么是意识的难问题？；怎么用实验研究意识？；没看见的东西，也会影响你吗？盲视和掩蔽；大脑比你先做决定吗？里贝特实验；意识的主要理论有哪些？；整合信息理论是什么？Φ 怎么算；两个对手理论面对面检验，结果怎样？；意识只是大脑活动吗？二元论、泛心论和错觉论；没有反应的病人，会不会还有意识？；动物有意识吗？人工智能会有意识吗？；看到“科学家解开意识之谜”，该问哪五个问题？",
         "en": "Whole essay written from scratch: What does “consciousness” mean?; What is the hard problem of consciousness?; How can you study consciousness in an experiment?; Can you respond to something you never saw? Blindsight and masking; Does your brain decide before you do? The Libet experiment; What are the main theories of consciousness?; What is integrated information theory? Computing Φ; Two rival theories, one experiment: who won?; Is consciousness just brain activity? Dualism, panpsychism, illusionism; Can an unresponsive patient be aware?; Are animals conscious? Can AI be conscious?; “Scientists solve the mystery of consciousness”: five questions to ask"
@@ -5232,8 +5233,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-attachment-works-20261223",
       "kind": "original",
-      "sourceRevision": "e2dd14564e38cd18d8c2feec9bbe18985a7ead98",
-      "previousSourceRevision": "ff6d37e608ba9e0419ecb69bcb585b249ad2a9cc",
+      "sourceRevision": "1f186c374e8897bed8d6e4ee4333d9cd3d387adc",
+      "previousSourceRevision": "e2dd14564e38cd18d8c2feec9bbe18985a7ead98",
       "scope": {
         "zh": "整篇长文从零编写：孩子为什么总要黏着大人？；黏人和独立，是反着来的吗？；陌生情境到底测的是什么？；不同国家的孩子，依恋不一样吗？；父母要多敏感，孩子才会安全？；依恋能预测孩子的将来吗？；小时候的依恋，会跟一辈子吗？；没有固定的人照顾，会怎样？；托班、老人带、哭着睡，会伤到依恋吗？；关于依恋，哪些说法站住了？；在家里，这意味着什么？",
         "en": "Whole essay written from scratch: Why do young children cling to their parents?; Are clinginess and independence opposites?; What does the Strange Situation measure?; Is attachment different in different countries?; How sensitive do parents need to be?; Does attachment predict a child's future?; Does early attachment last a lifetime?; What happens when nobody stays?; Do day care, grandparents or sleep training harm attachment?; Which claims about attachment hold up?; What does this mean at home?"
@@ -5927,8 +5928,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-achilles-catches-the-tortoise-20261224",
       "kind": "original",
-      "sourceRevision": "6b39ec7ecd7617eda6f1304397efae841a619af3",
-      "previousSourceRevision": "15f4cef8f189c779f58bccda5f49b07ac1536066",
+      "sourceRevision": "71d41f9cfde9943a06a8b76649606a0ad7f68a72",
+      "previousSourceRevision": "6b39ec7ecd7617eda6f1304397efae841a619af3",
       "scope": {
         "zh": "整篇长文从零编写：悖论是什么意思？；芝诺悖论：阿喀琉斯为什么追得上乌龟？；一尺之棰，日取其半，为什么万世不竭？；级数求和解决芝诺悖论了吗？；飞矢不动：一瞬间有没有速度？；沙堆悖论：一堆沙少了哪一粒就不是堆了？；忒修斯之船：木板全换过了，还是原来那艘吗？；“这句话是假的”：说谎者悖论怎么解？；解决一个悖论要付什么代价？；前沿：哪些问题还开着？（2026 年 12 月）；遇到一个悖论，先查哪四样？",
         "en": "Whole essay written from scratch: What is a paradox?; Zeno’s paradox explained: why does Achilles catch the tortoise?; Halve a stick every day: why does it never run out?; Does an infinite series solve Zeno’s paradox?; Zeno’s arrow: is there speed at an instant?; The sorites paradox: which grain ends the heap?; The Ship of Theseus: is it still the same ship?; “This sentence is false”: can the liar paradox be solved?; What does it cost to solve a paradox?; What is still unsolved? (December 2026); How do you find the flaw in a paradox?"
@@ -6030,8 +6031,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-carbon-dating-works-20261224",
       "kind": "original",
-      "sourceRevision": "26efdabfab4e41735882a682fb2cfff8e5ce3726",
-      "previousSourceRevision": "cc11c66b6b7c6a387b4f39ce2dca608fe76f02f4",
+      "sourceRevision": "71feb1f706c81341e016bd60389bdbad6d9c7f44",
+      "previousSourceRevision": "26efdabfab4e41735882a682fb2cfff8e5ce3726",
       "scope": {
         "zh": "整篇长文从零编写：碳 14 测年测的到底是什么？；碳 14 是从哪里来的？；碳 14 的半衰期是多少？怎么数出还剩多少？；为什么算出来的年份还要校准？；为什么一次测量会给出好几段年代？；夏商周断代工程是怎么测年的？几个样品放在一起为什么更准？；为什么吃鱼的人测出来更老？；混进一点新碳会差多少？都灵裹尸布测准了吗？；碳 14 能测恐龙和石头吗？最多能测多少年？；核试验和化石燃料怎样改变了碳 14？；怎么看懂“公元前 1200 ± 40 年”？",
         "en": "Whole essay written from scratch: What does carbon dating actually measure?; Where does carbon-14 come from?; What is the half-life of carbon-14, and how is it counted?; Why do carbon dates need calibrating?; Why does one carbon date give several date ranges?; Why are several samples better than one? The Shang and Zhou dates; Why do fish-eaters look older than they are?; How much does contamination matter, and was the Shroud of Turin dated correctly?; Can carbon dating be used on dinosaurs or rocks? How far back does it go?; How did nuclear tests and fossil fuels change carbon-14?; How do you read a date like “1200 ± 40 BC”?"
@@ -6315,8 +6316,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-instruments-make-sound-20261224",
       "kind": "original",
-      "sourceRevision": "852481852b499207633f629933936f04a9f87379",
-      "previousSourceRevision": "87292258d90ffe8c107ce258f03d6f1bbb94928b",
+      "sourceRevision": "c0b0f9605c36f9622e87d1d4ae8e9d58ef24b085",
+      "previousSourceRevision": "852481852b499207633f629933936f04a9f87379",
       "scope": {
         "zh": "整篇长文从零编写：不同乐器的音色为什么不同？；琴弦自己几乎不出声，吉他的声音从哪里来？；拨在中间和拨在边上为什么不一样？；钢琴发声原理：按下一个键，里面发生了什么？；笛子里是什么在振动？；单簧管和长笛差不多长，为什么低这么多？；小号和嗓子有什么像的地方？；鼓为什么没有明确的音高？；剪掉开头，你还认得出是什么乐器吗？；前沿：能不能用算法造一件乐器？（2026 年 12 月）；怎么听出一件乐器？",
         "en": "Whole essay written from scratch: Why do different instruments sound different?; A string alone is almost silent. How does a guitar make sound?; Why does it matter where you pluck a string?; How does a piano work? What one key press sets off; What vibrates inside a flute?; Why is a clarinet so much lower than a flute of the same length?; What do a trumpet and your voice have in common?; Why do most drums have no clear pitch?; Can you recognise an instrument with the start cut off?; Frontier: can an algorithm build an instrument? (December 2026); How can you tell instruments apart by ear?"
@@ -6390,8 +6391,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-do-animals-have-language-20261224",
       "kind": "original",
-      "sourceRevision": "4f907c3901c4648c13c4aa48d70a09515db9c15f",
-      "previousSourceRevision": "c3119261fd4030e8668605eab854d3b9c2bba2b8",
+      "sourceRevision": "67d1e2eaa1ceb4f4b9dfd1053a72309f8de4d9c2",
+      "previousSourceRevision": "4f907c3901c4648c13c4aa48d70a09515db9c15f",
       "scope": {
         "zh": "整篇长文从零编写：动物有语言吗？先看怎么定义；蜜蜂是怎么说出花在哪里的？；同伴真的看懂蜜蜂的舞蹈了吗？；猴子的叫声是词吗？；鸟会造句吗？；鲸怎么隔着大海交流？；海豚和大象会叫名字吗？；教猿猴手语，教出了什么？；人类的语言有什么特点？；AI 能翻译动物的语言吗？（2026 年 12 月）；看到“科学家破译了动物语言”，先问什么？",
         "en": "Whole essay written from scratch: Do animals have language? It depends what you mean; How do bees communicate the location of food?; Do other bees understand the waggle dance?; Are monkey alarm calls words?; Can birds make sentences?; How do whales communicate over long distances?; Do dolphins and elephants call each other by name?; What did teaching sign language to apes show?; What makes human language different?; Can AI translate animal language? (December 2026); \"Scientists decode animal language\": what should you ask first?"
@@ -6405,8 +6406,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-is-time-travel-possible-20261224",
       "kind": "original",
-      "sourceRevision": "6b39ec7ecd7617eda6f1304397efae841a619af3",
-      "previousSourceRevision": "ba9e251fddbb9f271328d9302af2db704969f50a",
+      "sourceRevision": "71d41f9cfde9943a06a8b76649606a0ad7f68a72",
+      "previousSourceRevision": "6b39ec7ecd7617eda6f1304397efae841a619af3",
       "scope": {
         "zh": "整篇长文从零编写：你现在就在时间旅行吗？；能去未来吗？能，而且量过；能回到过去吗？方程允许什么；虫洞怎么变成时间机器？；大自然会不会禁止时间机器？未来的游客在哪里？；祖父悖论说的是什么？为什么杀不死祖父？；有没有总是自洽的历史？；平行世界能解开祖父悖论吗？；量子计算机真的让时间倒流了吗？；没有作者的书：信息从哪里来？；还有什么没解决？（2026 年 12 月）；看时间旅行电影，先问它用哪条规则",
         "en": "Whole essay written from scratch: Are you time travelling right now?; Can we travel to the future? Yes, and it has been measured; Can we travel to the past? What the equations allow; How could a wormhole become a time machine?; Does nature forbid time machines? And where are the tourists from the future?; What is the grandfather paradox, and why can’t you kill him?; Is there always a history that agrees with itself?; Can parallel worlds solve the grandfather paradox?; Did a quantum computer reverse time?; A book with no author: where did the information come from?; What is still unsolved? (December 2026); Time travel paradoxes in films: which rule are they using?"
@@ -6645,7 +6646,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-the-turing-test-shows-20261224",
       "kind": "original",
-      "sourceRevision": "2e711aa4387be4fc958c37a1f9e18574c389bf80",
+      "sourceRevision": "67d1e2eaa1ceb4f4b9dfd1053a72309f8de4d9c2",
       "previousSourceRevision": "2e711aa4387be4fc958c37a1f9e18574c389bf80",
       "scope": {
         "zh": "整篇长文从零编写：图灵为什么用一个游戏代替“机器会思考吗”？；图灵测试怎么做？；AI 通过图灵测试了吗？；“通过”到底要多少分？；聊得久一点，就能认出来吗？；为什么六十年代的 ELIZA 也能骗到人？；能不能靠一本超大的答案书通过？；中文房间说的是什么？；对中文房间有哪些反驳？；截至 2026 年 12 月，还有哪些没定论？；和机器聊天时，问什么最有用？",
@@ -6660,7 +6661,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-which-came-first-chicken-or-egg-20261224",
       "kind": "original",
-      "sourceRevision": "6c609729a0377bc96c2fe6dcbe067dc1cdd5a377",
+      "sourceRevision": "71d41f9cfde9943a06a8b76649606a0ad7f68a72",
       "previousSourceRevision": "6c609729a0377bc96c2fe6dcbe067dc1cdd5a377",
       "scope": {
         "zh": "整篇长文从零编写：“先有鸡还是先有蛋”为什么难回答？；蛋比鸡早多少？；“鸡蛋”是鸡下的蛋，还是孵出鸡的蛋？；有没有“第一只鸡”？；没有第一只，怎么会有鸡？；鸡是从哪种鸟来的？；“蛋壳蛋白证明先有鸡”对吗？；互相需要的两样东西，怎样开始？；还有哪些事是“鸡生蛋、蛋生鸡”？；截至 2026 年 12 月，还有什么不清楚？；怎样用一句话回答孩子？",
@@ -6675,7 +6676,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-vinyl-records-work-20261224",
       "kind": "original",
-      "sourceRevision": "3a087dd6eb961bc883c1c7737ce482ef1309875d",
+      "sourceRevision": "c0b0f9605c36f9622e87d1d4ae8e9d58ef24b085",
       "previousSourceRevision": "3a087dd6eb961bc883c1c7737ce482ef1309875d",
       "scope": {
         "zh": "整篇长文从零编写：黑胶唱片的沟槽里刻的是什么？；一根针怎么读出一整支乐队？；立体声唱片：一条沟怎么装下左右两个声道？；为什么黑胶唱片每分钟转 33⅓ 圈？；为什么越靠里，声音越差？；为什么要先把低音压小？RIAA 曲线是什么？；黑胶唱片一面能放多久？为什么只有二十来分钟？；唱片是怎么压出来的？孔打歪了会怎样？；黑胶唱片真的比数字更好听吗？；前沿：黑胶还在变什么？（2026 年 12 月）；怎样让黑胶唱片少磨损？",
@@ -6690,7 +6691,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-we-cannot-remember-being-babies-20261224",
       "kind": "original",
-      "sourceRevision": "7e0fb11f6e49a862e214c0efc64b771b2cb3fc0e",
+      "sourceRevision": "1f186c374e8897bed8d6e4ee4333d9cd3d387adc",
       "previousSourceRevision": "7e0fb11f6e49a862e214c0efc64b771b2cb3fc0e",
       "scope": {
         "zh": "整篇长文从零编写：人最早的记忆是几岁？；婴儿有记忆吗？；小孩记得去年的事吗？；三岁以前的记忆是什么时候丢的？；小时候，大脑里的海马体在做什么？；不会说话的时候，能存下一件事吗？；为什么有些文化里的人记得更早？；你的最早记忆，是真的记得还是听来的？；早年的记忆是没了，还是找不到了？；截至 2026 年 12 月，科学家还在争什么？；怎样帮孩子留住今天？",
@@ -6705,7 +6706,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-fake-paintings-are-caught-20261224",
       "kind": "original",
-      "sourceRevision": "0d556e2a667084f1480191538d9f92d8d793429b",
+      "sourceRevision": "71feb1f706c81341e016bd60389bdbad6d9c7f44",
       "previousSourceRevision": "0d556e2a667084f1480191538d9f92d8d793429b",
       "scope": {
         "zh": "整篇长文从零编写：专家为什么会看走眼？；梅赫伦怎样骗过了专家，又怎样被查清？；颜料里的铅怎么会“计时”？；核试验留下的碳，怎么能查一幅画？；画布是老的，画就是老的吗？；“不可能的颜料”怎么露馅？；一项检测说“没问题”，能信几分？；几项检测怎么合起来判断？；中国书画怎么辨真伪？为什么临本不等于赝品？；截至 2026 年 12 月，AI 能鉴定画吗？；看到一条“发现名画”的新闻，该问什么？",
