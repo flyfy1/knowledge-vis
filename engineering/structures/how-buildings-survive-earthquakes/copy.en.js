@@ -337,10 +337,12 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Engineering & Control",
   "site.crumb.sub": "Structural Engineering",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../earth/geo/seismic-waves/\">Seismic Waves: P, S and L Waves, and What They Reveal</a>: <a href=\"../../../earth/geo/seismic-waves/#step5\">its step 5</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.2": "<a href=\"../../../earth/geo/what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../../../earth/geo/what-magnitude-means/#ch3\">its chapter 3</a> → <a href=\"#ch2\">this page chapter 2</a>; <a href=\"../../../earth/geo/what-magnitude-means/#ch4\">its chapter 4</a> → <a href=\"#ch11\">this page chapter 11</a>",
+  "site.bl.3": "<a href=\"../why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../why-bridges-stand/#ch6\">its chapter 6</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.4": "<a href=\"../../../physics/waves/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>: <a href=\"../../../physics/waves/resonance/#step3\">its step 3</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.5": "<a href=\"../../../signal/systems/frequency-response/\">Frequency Response & Filters · A Box That Eats by Frequency</a>: <a href=\"../../../signal/systems/frequency-response/#step5\">its step 5</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../signal/systems/frequency-response/\">Frequency Response & Filters · A Box That Eats by Frequency</a>",
-  "site.rel.2": "<a href=\"../../../earth/geo/what-magnitude-means/\">What “Magnitude 7” Really Means</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/materials-science/\">Materials Science · When Stress Becomes Fracture</a>",
-  "site.rel.4": "<a href=\"../why-bridges-stand/\">Why Bridges Stand</a>",
-  "site.rel.5": "<a href=\"../../../earth/geo/seismic-waves/\">Seismic Waves: P, S and L Waves, and What They Reveal</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/materials-science/\">Materials Science · When Stress Becomes Fracture</a>"
 };

@@ -31,6 +31,11 @@
    "from": "s3e",
    "to": "what-causes-tides",
    "anchor": "ch7"
+  },
+  {
+   "from": "s3e",
+   "to": "how-buildings-survive-earthquakes",
+   "anchor": "ch2"
   }
  ],
  "backlinks": [
@@ -124,6 +129,15 @@
     {
      "from": "ch5",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-buildings-survive-earthquakes",
+   "links": [
+    {
+     "from": "ch2",
+     "to": null
     }
    ]
   },

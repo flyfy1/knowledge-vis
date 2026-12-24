@@ -37,6 +37,15 @@
    ]
   },
   {
+   "from": "how-buildings-survive-earthquakes",
+   "links": [
+    {
+     "from": "ch9",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "why-bridges-stand",
    "links": [
     {

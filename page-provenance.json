@@ -6136,6 +6136,21 @@
       "path": "physics/mechanics/why-things-keep-spinning/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-buildings-survive-earthquakes": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-buildings-survive-earthquakes-20261224",
+      "kind": "original",
+      "sourceRevision": "918eefc778ec05fbda63c94d1ddae67ef69b386b",
+      "previousSourceRevision": "918eefc778ec05fbda63c94d1ddae67ef69b386b",
+      "scope": {
+        "zh": "整篇长文从零编写：地震是怎么把楼推倒的？；高楼和矮楼，哪个更怕地震？；什么是反应谱？；为什么抗震设计允许楼受损？；什么样的楼最容易在地震中倒塌？；软土和液化：为什么有时是地先坏了？；木头房子和斗拱真的更抗震吗？；隔震楼是什么？基础隔震怎么工作？；台北 101 的阻尼器有什么用？；抗震技术的前沿：震后马上能用的楼（截至 2026 年 12 月）；地震来了怎么办？“抗八级”又是什么意思？",
+        "en": "Whole essay written from scratch: How do earthquakes make buildings collapse?; Are tall or short buildings safer in an earthquake?; What is an earthquake response spectrum?; Why do building codes allow earthquake damage?; Which buildings are most likely to collapse in an earthquake?; What are soil amplification and liquefaction?; Are wooden houses and dougong brackets really safer in earthquakes?; How does base isolation work?; What does the Taipei 101 tuned mass damper do?; What comes next: buildings you can use right after an earthquake (as of December 2026); What should you do during an earthquake, and what does \"resists magnitude 8\" mean?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "engineering/structures/how-buildings-survive-earthquakes/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

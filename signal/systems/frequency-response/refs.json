@@ -8,6 +8,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "s5e2",
+   "to": "how-buildings-survive-earthquakes",
+   "anchor": "ch3"
+  },
+  {
    "from": "a3",
    "to": "laplace",
    "anchor": "step2"
@@ -55,6 +60,19 @@
   {
    "from": "how-pcie-works",
    "links": [
+    {
+     "from": "ch8",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-buildings-survive-earthquakes",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step5"
+    },
     {
      "from": "ch8",
      "to": null

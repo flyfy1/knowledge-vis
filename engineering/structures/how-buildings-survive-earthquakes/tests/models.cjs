@@ -111,7 +111,7 @@ near('ch1 100 tonnes at 0.3 g is the weight of 30 tonnes', 100 * 0.3, 30, 1e-9);
   const used = [...app.matchAll(/\bt\('([a-z0-9.]+)'[,)]/gi)].map(m => m[1]).filter(k => !k.endsWith('.')), miss = [...new Set(used)].filter(k => Z[k] == null);
   ok('every literal key exists', miss.length === 0, miss.join());
   for (const [pre, keys] of Object.entries(PJ.dynamicKeys)) for (const k of keys) ok(`dynamic key ${pre}.${k}`, Z[pre + '.' + k] != null);
-  ok('page.json: essay layout, no status before registration', PJ.layout === 'essay' && PJ.status === undefined);
+  ok('page.json: essay layout, page is live', PJ.layout === 'essay' && PJ.status === 'live');
   for (const l of [Z, E]) { ok('every lab says it cannot judge a real building', (raw.match(/data-i18n="lab\.not"/g) || []).length === 6 && l['lab.not'].length > 30); ok('advice for after the shaking and at the coast is present', ['a1', 'a2', 'a3', 'a4'].every(k => String(l['ch11.' + k] || '').length > 40)); ok('emergency numbers are present', ['110', '119', '120', '911', '999', '112'].every(q => Object.keys(l).filter(k => k.startsWith('ch11')).some(k => String(l[k]).includes(q)))); }
   const REG = JSON.parse(fs.readFileSync(path.join(DIR, 'REGISTRY.json'), 'utf8')), SR = JSON.parse(fs.readFileSync(path.join(ROOT, 'site-registry.json'), 'utf8'));
   ok('at most 6 concepts plus the frontier', REG.concepts.length <= 7);

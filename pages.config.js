@@ -449,6 +449,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-oil-and-water-dont-mix",
   "why-volcanoes-erupt",
   "why-things-keep-spinning",
+  "how-buildings-survive-earthquakes",
   "scarcity-moves"
 ];
 
@@ -3002,6 +3003,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "轮船为什么能浮在水面上又不翻？从排水量、载重线、重心和浮心讲到自由液面与水密隔舱，再用 1912 年的调查记录解释泰坦尼克号为什么沉没。带六个可以动手的模型。", en: "Why ships float and don't tip over: displacement, load lines, centre of gravity, free surface and watertight compartments, then why the Titanic sank." },
     tags: [{ zh: "船舶", en: "Ships" }, { zh: "稳性", en: "Stability" }, { zh: "泰坦尼克号", en: "Titanic" }, { zh: "长文", en: "Long-form Essay" }],
     category: "engineering", subtopic: "ships", stage: "senior", status: "live", path: "engineering/ships/why-ships-float/", created: "2026-12-24"
+  },
+  {
+    slug: "how-buildings-survive-earthquakes",
+    title: { zh: "高楼怎么抗震？", en: "How Do Buildings Withstand Earthquakes?" },
+    desc: { zh: "地震推楼，靠的是楼自己的重量。高楼怕慢晃，矮楼怕快晃；规范先保人命，允许楼受损。用真实地震记录试反应谱、底层空旷、隔震垫和台北 101 的阻尼器，并列出官方避震建议。", en: "Shaking pushes a building through its own weight. See why height matters, why codes allow damage, and what base isolation and the Taipei 101 damper really do." },
+    tags: [{ zh: "抗震", en: "Earthquake Engineering" }, { zh: "结构工程", en: "Structural Engineering" }, { zh: "振动", en: "Vibration" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "engineering", subtopic: "structures", stage: "senior", status: "live", path: "engineering/structures/how-buildings-survive-earthquakes/", created: "2026-12-24"
   },
   {
     slug: "why-bridges-stand",

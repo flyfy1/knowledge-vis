@@ -337,10 +337,12 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "工程与控制",
   "site.crumb.sub": "结构工程",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../earth/geo/seismic-waves/\">地震波：P 波、S 波、面波（L 波）和地核影区</a>：<a href=\"../../../earth/geo/seismic-waves/#step5\">该课第 5 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.2": "<a href=\"../../../earth/geo/what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../../../earth/geo/what-magnitude-means/#ch3\">该文第 3 章</a> → <a href=\"#ch2\">本页第 2 章</a>；<a href=\"../../../earth/geo/what-magnitude-means/#ch4\">该文第 4 章</a> → <a href=\"#ch11\">本页第 11 章</a>",
+  "site.bl.3": "<a href=\"../why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../why-bridges-stand/#ch6\">该文第 6 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.4": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../../../physics/waves/resonance/#step3\">该课第 3 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.5": "<a href=\"../../../signal/systems/frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>：<a href=\"../../../signal/systems/frequency-response/#step5\">该课第 5 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../signal/systems/frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>",
-  "site.rel.2": "<a href=\"../../../earth/geo/what-magnitude-means/\">“7 级”到底是什么意思</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>",
-  "site.rel.4": "<a href=\"../why-bridges-stand/\">桥为什么不塌</a>",
-  "site.rel.5": "<a href=\"../../../earth/geo/seismic-waves/\">地震波：P 波、S 波、面波（L 波）和地核影区</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>"
 };

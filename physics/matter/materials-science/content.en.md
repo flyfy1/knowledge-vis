@@ -50,7 +50,7 @@ Step 1 · After yield {#s1k .step-kicker i18n=text}
 ## Past yield, deformation is no longer fully reversible {#s1t}
 
 ::: prose step1-2
-The yield point separates mechanisms: elastic energy storage first, then plastic deformation. Pull farther and the curve necks before fracture. How tough a plastic is depends on how long its chains are; see [[what-plastic-is#ch3|What Is Plastic Made Of?, chapter 3]]. {#s1e .explain}
+The yield point separates mechanisms: elastic energy storage first, then plastic deformation. Pull farther and the curve necks before fracture. How tough a plastic is depends on how long its chains are; see [[what-plastic-is#ch3|What Is Plastic Made Of?, chapter 3]]. Earthquake-resistant buildings rely on steel yielding to use up energy; see [[how-buildings-survive-earthquakes#ch4|How Do Buildings Withstand Earthquakes?, chapter 4]]. {#s1e .explain}
 :::
 
 ::: strings

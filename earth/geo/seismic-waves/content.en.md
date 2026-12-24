@@ -112,7 +112,7 @@ nav5: "Read a trace"
 
 Practice · reading a seismogram {#s8k .step-kicker i18n=text}
 
-Find the moment the first small wiggles begin: that is the P wave. Then find where they suddenly grow: that is the S wave. Multiply the gap by 8.4 km/s to get the distance. {#s8e .explain}
+Find the moment the first small wiggles begin: that is the P wave. Then find where they suddenly grow: that is the S wave. Multiply the gap by 8.4 km/s to get the distance. For how the waves push a building once they arrive, see [[how-buildings-survive-earthquakes#ch1|How Do Buildings Withstand Earthquakes?, chapter 1]]. {#s8e .explain}
 
 ::: html step5-1
 wr1: "In the first lab, set d = 200 km: P begins at 33 s and S begins at 57 s."

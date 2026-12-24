@@ -1961,6 +1961,15 @@ chapters.push(
   ['陀螺为什么不会倒', 'why do gyroscopes stay upright', SPIN + '#ch6'],
   ['猫为什么能翻身', 'falling cat problem', SPIN + '#ch8'],
 );
+// how-buildings-survive-earthquakes (2026-12-24, engineering/structures).
+const QUAKE = 'engineering/structures/how-buildings-survive-earthquakes/';
+chapters.push(
+  ['反应谱', 'response spectrum', QUAKE + '#ch3'],
+  ['软弱层', 'soft story building', QUAKE + '#ch5'],
+  ['砂土液化', 'soil liquefaction', QUAKE + '#ch6'],
+  ['基础隔震', 'base isolation', QUAKE + '#ch8'],
+  ['台北101阻尼器', 'Taipei 101 damper', QUAKE + '#ch9'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2242,6 +2251,11 @@ for (const q of ['火山为什么会喷发', 'why do volcanoes erupt']) {
 for (const q of ['转起来的东西为什么停不下来', 'why do spinning things keep spinning']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === SPIN, `"${q}" opens the page ${SPIN} itself (got ${hit && hit.href})`);
+}
+// how-buildings-survive-earthquakes: the question of the whole page opens the page itself.
+for (const q of ['高楼怎么抗震', 'how do buildings withstand earthquakes']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === QUAKE, `"${q}" opens the page ${QUAKE} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

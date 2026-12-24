@@ -6,6 +6,7 @@ Conservation of mechanical energy
 Activation energy and the Arrhenius law
 Displacement, draught and the load line
 DNA replication, transcription and translation
+Earthquake response spectrum: the force on every building period
 Enzymes: biological catalysts
 Gravity and orbits
 Two accounts of lift: pressure difference and downward momentum
@@ -16,6 +17,7 @@ Equilibrium at the joints: which truss members pull and which push
 Second-order step response · damping ratio and natural frequency
 Bending moment, second moment of area and the I-beam
 Circulation and the Kutta condition: why the top is faster
+Ductility: why codes allow damage but not collapse
 Layer bonding: chains cross the boundary
 Metacentre and metacentric height
 Rocket staging
@@ -23,12 +25,15 @@ Euler buckling: slender struts bend before they crush
 Gravity turn and ascent losses
 Printed parts are weaker across layers
 Righting arm curve and angle of loll
+The soft storey: when all the sway gathers in one floor
 Angle of attack and stall
 Arches, cables and cable-stays: shapes in pure compression or pure tension
 Free surface effect
 Lift-to-drag ratio, two kinds of drag and glide ratio
+Soil liquefaction and soft ground: when the ground fails first
 Nozzles and specific impulse
 Cooling shrinkage and warping
+Base isolation: a building on soft bearings
 Induced drag, wingtip vortices and aspect ratio
 Melt flow limit
 Re-entry heating and blunt bodies
@@ -36,10 +41,12 @@ Self-weight and the limit on span: the square–cube law applied to bridges
 Watertight compartments
 The economics of reusable rockets
 The Breguet range equation
+The Taipei 101 damper: strong against wind, limited in earthquakes
 Progressive flooding: how the Titanic sank
 Resin and powder printing
 Bridge vibration: damping, tuned mass dampers and negative damping
 Open questions in 3D printing
+The frontier of earthquake engineering (December 2026): usable right after
 The future of aircraft (2026)
 Safety factors, probability of failure and metal fatigue
 Frontier: ship stability in waves

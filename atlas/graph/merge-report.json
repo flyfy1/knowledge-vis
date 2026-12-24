@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2109,
-    "edges": 3645,
+    "nodes": 2116,
+    "edges": 3655,
     "trails": 14,
     "questions": 124,
-    "fragments": 405
+    "fragments": 406
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -3674,6 +3674,120 @@
         "aroma-window-overcooking",
         "searing-juices-reverse-sear",
         "browning-frontier"
+      ]
+    },
+    {
+      "concept": "earthquake-response-spectrum",
+      "page": "frequency-response",
+      "taughtBy": [
+        "resonance",
+        "freqresp"
+      ]
+    },
+    {
+      "concept": "earthquake-response-spectrum",
+      "page": "what-magnitude-means",
+      "taughtBy": [
+        "stick-slip-elastic-rebound",
+        "moment-magnitude",
+        "intensity-attenuation",
+        "sp-location-early-warning",
+        "burridge-knopoff-ofc",
+        "gutenberg-richter",
+        "omori-aftershocks",
+        "earthquake-prediction"
+      ]
+    },
+    {
+      "concept": "ductility-energy-dissipation",
+      "page": "materials-science",
+      "taughtBy": [
+        "stress-strain"
+      ]
+    },
+    {
+      "concept": "ductility-energy-dissipation",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "soft-storey-mechanism",
+      "page": "what-magnitude-means",
+      "taughtBy": [
+        "stick-slip-elastic-rebound",
+        "moment-magnitude",
+        "intensity-attenuation",
+        "sp-location-early-warning",
+        "burridge-knopoff-ofc",
+        "gutenberg-richter",
+        "omori-aftershocks",
+        "earthquake-prediction"
+      ]
+    },
+    {
+      "concept": "soil-liquefaction-amplification",
+      "page": "what-magnitude-means",
+      "taughtBy": [
+        "stick-slip-elastic-rebound",
+        "moment-magnitude",
+        "intensity-attenuation",
+        "sp-location-early-warning",
+        "burridge-knopoff-ofc",
+        "gutenberg-richter",
+        "omori-aftershocks",
+        "earthquake-prediction"
+      ]
+    },
+    {
+      "concept": "soil-liquefaction-amplification",
+      "page": "seismic-waves",
+      "taughtBy": [
+        "seismic-waves"
+      ]
+    },
+    {
+      "concept": "base-isolation",
+      "page": "frequency-response",
+      "taughtBy": [
+        "resonance",
+        "freqresp"
+      ]
+    },
+    {
+      "concept": "damper-wind-vs-earthquake",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "earthquake-engineering-frontier",
+      "page": "what-magnitude-means",
+      "taughtBy": [
+        "stick-slip-elastic-rebound",
+        "moment-magnitude",
+        "intensity-attenuation",
+        "sp-location-early-warning",
+        "burridge-knopoff-ofc",
+        "gutenberg-richter",
+        "omori-aftershocks",
+        "earthquake-prediction"
       ]
     },
     {
@@ -27567,22 +27681,22 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4415455,
+  "sizeBytes": 4427218,
   "questionsBytes": 173006,
-  "combinedBytes": 4588461,
-  "indexBytes": 83280,
+  "combinedBytes": 4600224,
+  "indexBytes": 83562,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 225934,
     "math.questions": 36438,
     "waves.nodes": 111170,
-    "waves.edges": 211614,
+    "waves.edges": 212436,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
     "circuits.edges": 95361,
     "circuits.questions": 12351,
-    "systems.nodes": 51817,
-    "systems.edges": 149321,
+    "systems.nodes": 57240,
+    "systems.edges": 153540,
     "systems.questions": 21577,
     "measurement.nodes": 77307,
     "measurement.edges": 281151,
@@ -27594,7 +27708,7 @@
     "life.edges": 191996,
     "life.questions": 2806,
     "earth.nodes": 107017,
-    "earth.edges": 150128,
+    "earth.edges": 150981,
     "earth.questions": 6822,
     "computing.nodes": 515786,
     "computing.edges": 493245,
@@ -27609,7 +27723,7 @@
     "titles.zh.math": 3345,
     "titles.zh.waves": 4447,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 2205,
+    "titles.zh.systems": 2559,
     "titles.zh.measurement": 3822,
     "titles.zh.matter": 4725,
     "titles.zh.life": 9715,
@@ -27620,7 +27734,7 @@
     "titles.en.math": 3935,
     "titles.en.waves": 5402,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 2711,
+    "titles.en.systems": 3132,
     "titles.en.measurement": 4379,
     "titles.en.matter": 5698,
     "titles.en.life": 11732,
@@ -27633,7 +27747,7 @@
     "titles.zh.math": 3345,
     "titles.zh.waves": 4447,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 2205,
+    "titles.zh.systems": 2559,
     "titles.zh.measurement": 3822,
     "titles.zh.matter": 4725,
     "titles.zh.life": 9715,
@@ -27644,7 +27758,7 @@
     "titles.en.math": 3935,
     "titles.en.waves": 5402,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 2711,
+    "titles.en.systems": 3132,
     "titles.en.measurement": 4379,
     "titles.en.matter": 5698,
     "titles.en.life": 11732,
@@ -27657,5 +27771,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 110735
+  "upfrontBytes": 111017
 }

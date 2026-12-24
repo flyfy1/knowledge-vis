@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3481 linked page pairs · 2205 covered by an atlas edge · 14 with no concept on one side · **1262 to do**.
+3493 linked page pairs · 2213 covered by an atlas edge · 14 with no concept on one side · **1266 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -1612,6 +1612,10 @@ anchor; a link to the page top has no anchor).
 ## RSA 公钥加密 · 乘起来容易，拆开来难 / RSA Public-Key Encryption · Easy to Multiply, Hard to Split → 除法与余数 · 分不完的那一点 / Division & Remainders · What Is Left Over
 
 - `rsa-encryption#step5` → `division-remainder#step3`
+
+## 地震波：P 波、S 波、面波（L 波）和地核影区 / Seismic Waves: P, S and L Waves, and What They Reveal → 高楼怎么抗震？ / How Do Buildings Withstand Earthquakes?
+
+- `seismic-waves#step5` → `how-buildings-survive-earthquakes#ch1`
 
 ## 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains → 芝诺悖论错在哪里，忒修斯之船还是原来那艘吗 / Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained
 
@@ -3469,6 +3473,18 @@ anchor; a link to the page top has no anchor).
 ## 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink? → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
 
 - `why-ships-float#ch11` → `how-fluids-flow#ch9`: ? → boundary-layer-drag
+
+## 高楼怎么抗震？ / How Do Buildings Withstand Earthquakes? → 阶跃响应 · 阻尼比决定冲多远，固有频率决定多快 / Step Response · Damping Sets the Overshoot, Natural Frequency Sets the Speed
+
+- `how-buildings-survive-earthquakes#ch9` → `step-response`: damper-wind-vs-earthquake → ?
+
+## 高楼怎么抗震？ / How Do Buildings Withstand Earthquakes? → 地震波：P 波、S 波、面波（L 波）和地核影区 / Seismic Waves: P, S and L Waves, and What They Reveal
+
+- `how-buildings-survive-earthquakes#ch11` → `seismic-waves`
+
+## 高楼怎么抗震？ / How Do Buildings Withstand Earthquakes? → 板块构造 · 三种边界与证据 / Plate Tectonics · Boundaries, Causes and Evidence
+
+- `how-buildings-survive-earthquakes#ch11` → `plate-tectonics`
 
 ## 桥为什么不塌 / Why Bridges Stand → 牛顿运动定律 · F = ma 是调出来的 / Newton’s Laws of Motion · F = ma, Tuned by Hand
 

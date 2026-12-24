@@ -8,6 +8,11 @@
    "anchor": "step4"
   },
   {
+   "from": "s8e",
+   "to": "how-buildings-survive-earthquakes",
+   "anchor": "ch1"
+  },
+  {
    "from": "s7e",
    "to": "what-magnitude-means",
    "anchor": null
@@ -74,6 +79,15 @@
     {
      "from": "ch1",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "how-buildings-survive-earthquakes",
+   "links": [
+    {
+     "from": "ch11",
+     "to": null
     }
    ]
   },

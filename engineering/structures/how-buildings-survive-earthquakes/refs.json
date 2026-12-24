@@ -73,13 +73,59 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "seismic-waves",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "what-magnitude-means",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch2"
+    },
+    {
+     "from": "ch4",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "why-bridges-stand",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "resonance",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "frequency-response",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
  "related": [
-  "frequency-response",
-  "what-magnitude-means",
-  "materials-science",
-  "why-bridges-stand",
-  "seismic-waves"
+  "materials-science"
  ],
  "bindings": [
   "ch2.pgak",
