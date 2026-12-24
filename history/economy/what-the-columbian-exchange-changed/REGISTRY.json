@@ -1,0 +1,227 @@
+{
+  "slug": "what-the-columbian-exchange-changed",
+  "path": "history/economy/what-the-columbian-exchange-changed/",
+  "category": "history",
+  "subtopic": "economy",
+  "subtopicName": {
+    "zh": "经济史",
+    "en": "Economic History"
+  },
+  "stage": "senior",
+  "title": {
+    "zh": "哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界",
+    "en": "What Was the Columbian Exchange? Crops, Diseases and People After 1492"
+  },
+  "desc": {
+    "zh": "哥伦布大交换是什么，哪些作物、动物和疾病过了海？美洲原住民死了多少人，为什么数字差这么多，奴隶贸易、土豆和玉米又改变了什么？三个可以动手的模型。",
+    "en": "The Columbian Exchange explained: which foods, animals and diseases crossed the Atlantic after 1492, how many Indigenous people died, and what potatoes changed."
+  },
+  "tags": {
+    "zh": [
+      "哥伦布大交换",
+      "地理大发现",
+      "美洲原住民",
+      "大西洋奴隶贸易",
+      "土豆",
+      "玉米"
+    ],
+    "en": [
+      "Columbian Exchange",
+      "Age of Exploration",
+      "Indigenous Americas",
+      "Atlantic slave trade",
+      "potato",
+      "maize"
+    ]
+  },
+  "concepts": [
+    {
+      "id": "columbian-exchange",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "哥伦布大交换交换了什么",
+        "en": "What Was Exchanged in the Columbian Exchange"
+      },
+      "desc": {
+        "zh": "1492 年以后，作物、牲畜、疾病和被奴役的人在美洲与欧亚非之间流动；大部分由一方决定装船。",
+        "en": "After 1492 crops, animals, diseases and enslaved people moved between the Americas and Afro-Eurasia, mostly on one side’s orders."
+      },
+      "aliases": {
+        "zh": [
+          "哥伦布大交换示意图",
+          "哥伦布大交换名词解释",
+          "哥伦布大交换五大作物"
+        ],
+        "en": [
+          "columbian exchange definition",
+          "columbian exchange map",
+          "columbian exchange foods"
+        ]
+      },
+      "relatedPages": [
+        "why-farming-began",
+        "how-money-changed-shape"
+      ]
+    },
+    {
+      "id": "first-exposure-epidemics",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "为什么疾病主要传向美洲",
+        "en": "Why Diseases Mostly Went One Way"
+      },
+      "desc": {
+        "zh": "没有人得过的病会让全村同时病倒；致死多少还取决于食物、照顾和战争，不是“没有抵抗力”一句话。",
+        "en": "A disease nobody has had makes a whole village ill at once; how many die also depends on food, care and war, not on immunity alone."
+      },
+      "aliases": {
+        "zh": [
+          "哥伦布大交换的疾病",
+          "天花传入美洲"
+        ],
+        "en": [
+          "columbian exchange diseases",
+          "smallpox in the americas"
+        ]
+      },
+      "relatedPages": [
+        "public-health",
+        "body-in-balance"
+      ]
+    },
+    {
+      "id": "contact-population-estimates",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "1492 年以后美洲原住民死了多少人",
+        "en": "How Many Indigenous People Died After 1492"
+      },
+      "desc": {
+        "zh": "1492 年的人口都是倒推的：假定减少八成还是九成五，起点差四倍；减少的原因不止疾病。",
+        "en": "Every population figure for 1492 is worked backwards: assume an 80% or a 95% decline and the start differs fourfold."
+      },
+      "aliases": {
+        "zh": [
+          "美洲原住民死了多少人",
+          "1492年美洲人口"
+        ],
+        "en": [
+          "how many native americans died after 1492",
+          "population of the americas in 1492"
+        ]
+      },
+      "relatedPages": [
+        "what-the-black-death-changed",
+        "numbers-lie"
+      ]
+    },
+    {
+      "id": "atlantic-slave-trade",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "大西洋奴隶贸易",
+        "en": "The Atlantic Slave Trade"
+      },
+      "desc": {
+        "zh": "1501 到 1866 年约 1250 万非洲人被装上船，约 1070 万人活着上岸；八成以上在 1700 年以后。",
+        "en": "From 1501 to 1866 about 12.5 million Africans were put on ships and about 10.7 million landed alive, over 80% of them after 1700."
+      },
+      "aliases": {
+        "zh": [
+          "大西洋奴隶贸易",
+          "黑奴贸易"
+        ],
+        "en": [
+          "atlantic slave trade",
+          "transatlantic slave trade numbers"
+        ]
+      },
+      "relatedPages": [
+        "why-the-industrial-revolution-started-in-britain"
+      ]
+    },
+    {
+      "id": "new-world-crops-population",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "美洲作物与人口增长",
+        "en": "American Crops and Population Growth"
+      },
+      "desc": {
+        "zh": "土豆、玉米和番薯养活了更多人；它们是人口增长的原因还是结果，欧洲和清代中国的研究都有争论。",
+        "en": "Potatoes, maize and sweet potatoes fed more people; whether they caused the growth or followed it is disputed for Europe and Qing China."
+      },
+      "aliases": {
+        "zh": [
+          "玉米红薯与清代人口",
+          "红薯什么时候传入中国",
+          "玉米什么时候传入中国"
+        ],
+        "en": [
+          "new world crops in china",
+          "maize and sweet potato in qing china",
+          "when did sweet potato reach china"
+        ]
+      },
+      "relatedPages": [
+        "why-dynasties-cycle",
+        "how-we-know-what-causes-what",
+        "why-the-industrial-revolution-started-in-britain"
+      ]
+    },
+    {
+      "id": "monoculture-blight-risk",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "单一品种的风险与爱尔兰大饥荒",
+        "en": "Monoculture Risk and the Irish Potato Famine"
+      },
+      "desc": {
+        "zh": "品种多不会降低平均损失，却让“几乎全丢”变少；歉收变成饥荒还要看贫穷和政策。",
+        "en": "More varieties leave the average loss unchanged but make near-total loss rarer; poverty and policy turn a failed harvest into famine."
+      },
+      "aliases": {
+        "zh": [
+          "爱尔兰大饥荒",
+          "马铃薯晚疫病",
+          "单一种植的风险"
+        ],
+        "en": [
+          "irish potato famine causes",
+          "monoculture risks",
+          "potato blight 1845"
+        ]
+      },
+      "relatedPages": [
+        "food-web"
+      ]
+    },
+    {
+      "id": "columbian-exchange-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "梅毒起源与小冰期：前沿与争论（2026）",
+        "en": "Syphilis Origins and the Little Ice Age: Open Questions (2026)"
+      },
+      "desc": {
+        "zh": "古基因组把梅毒类病菌的祖先指向美洲；人口减少让气候变冷多少、1492 年有多少人仍有争论。",
+        "en": "Ancient genomes trace syphilis-type germs to the Americas; how far depopulation cooled the climate, and how many lived there in 1492, stay open."
+      },
+      "aliases": {
+        "zh": [
+          "梅毒起源",
+          "梅毒来自美洲吗",
+          "小冰期与美洲人口减少"
+        ],
+        "en": [
+          "origin of syphilis",
+          "did columbus bring syphilis to europe",
+          "great dying little ice age"
+        ]
+      },
+      "relatedPages": [
+        "how-we-know-what-causes-what"
+      ]
+    }
+  ]
+}

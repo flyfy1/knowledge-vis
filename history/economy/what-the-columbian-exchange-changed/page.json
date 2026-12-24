@@ -1,0 +1,85 @@
+{
+  "slug": "what-the-columbian-exchange-changed",
+  "kind": "essay",
+  "created": "2026-12-24",
+  "category": "history",
+  "subtopic": "economy",
+  "stage": "senior",
+  "path": "history/economy/what-the-columbian-exchange-changed/",
+  "tags": [
+    {
+      "zh": "哥伦布大交换",
+      "en": "Columbian Exchange"
+    },
+    {
+      "zh": "地理大发现",
+      "en": "Age of Exploration"
+    },
+    {
+      "zh": "美洲原住民",
+      "en": "Indigenous Americas"
+    },
+    {
+      "zh": "大西洋奴隶贸易",
+      "en": "Atlantic slave trade"
+    },
+    {
+      "zh": "土豆",
+      "en": "potato"
+    },
+    {
+      "zh": "玉米",
+      "en": "maize"
+    }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224a",
+  "provenanceNote": {
+    "zh": "由 Claude 于 2026-12-24 写成。史实与数字对照来源写作：部分论文读了全文或相关章节，部分只读了摘要，少数说法经别处转述，逐条见 BRIEF.md。",
+    "en": "Written by Claude on 2026-12-24. Facts and figures were written against sources: some papers read in full or in part, some only as abstracts, and a few claims second-hand, itemised in BRIEF.md."
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "dynamicKeys": {
+    "u": [
+      "per",
+      "x",
+      "kinds"
+    ],
+    "ch3.say": [
+      "big",
+      "off",
+      "same",
+      "mild"
+    ],
+    "ch7.say": [
+      "more",
+      "same",
+      "less"
+    ],
+    "ch7.cv": [
+      "wheat",
+      "barley",
+      "oats",
+      "potato"
+    ],
+    "ch9.say": [
+      "one",
+      "many",
+      "link",
+      "fake"
+    ]
+  }
+}
