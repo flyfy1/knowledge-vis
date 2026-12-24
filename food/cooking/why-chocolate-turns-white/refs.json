@@ -1,0 +1,63 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-chocolate-turns-white",
+ "refs": [
+  {
+   "from": "ch2.g3",
+   "to": "why-browning-tastes-good",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "why-atoms-stick-together",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "particles-states",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch3.p6",
+   "to": "activation-energy",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch3.p6",
+   "to": "what-plastic-is",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "how-rocks-form",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "which-way-reactions-go",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch11.p3",
+   "to": "water-cycle",
+   "anchor": "step1"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "particles-states",
+  "why-atoms-stick-together",
+  "what-plastic-is",
+  "how-rocks-form",
+  "activation-energy",
+  "water-cycle"
+ ],
+ "bindings": [
+  "ch5.big",
+  "ch5.mid",
+  "ch5.dbl",
+  "ch7.m29",
+  "ch7.m32",
+  "ch11.dew"
+ ]
+}
