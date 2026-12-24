@@ -1,0 +1,94 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-oil-and-water-dont-mix",
+ "refs": [
+  {
+   "from": "ch1.p3",
+   "to": "density",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p3",
+   "to": "how-tap-water-reaches-you",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "how-fluids-flow",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "why-atoms-stick-together",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "which-way-reactions-go",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch2.p7",
+   "to": "dissolution-saturation",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "frozen-bubble",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch4.y2",
+   "to": "why-atoms-stick-together",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "why-cooking-times-vary",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch7.p8",
+   "to": "membrane-transport",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "how-tap-water-reaches-you",
+  "density",
+  "how-fluids-flow",
+  "why-atoms-stick-together",
+  "which-way-reactions-go",
+  "dissolution-saturation",
+  "frozen-bubble",
+  "why-cooking-times-vary",
+  "membrane-transport"
+ ],
+ "bindings": [
+  "ch1.bigUm",
+  "ch1.bigMin",
+  "ch1.smallUm",
+  "ch1.smallH",
+  "ch1.over",
+  "ch2.flatG",
+  "ch2.flatH",
+  "ch2.flatS",
+  "ch2.min",
+  "ch2.cross",
+  "ch2.h25",
+  "ch3.ball",
+  "ch3.area",
+  "ch3.j",
+  "ch3.lap",
+  "ch5.prot",
+  "ch5.cov",
+  "ch5.oil",
+  "ch5.water",
+  "ch5.r64",
+  "ch5.r74",
+  "ch7.g",
+  "ch8.ratio",
+  "ch10.pick"
+ ]
+}
