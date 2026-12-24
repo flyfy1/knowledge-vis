@@ -137,7 +137,7 @@ nav3: "Period"
 k3: "Period"
 :::
 
-Kepler’s third law says **T² ∝ a³**. Around the Sun, measuring T in years and a in AU, the constant is exactly 1: **T = √(a³) years**. The precise form is T = 2π√(a³/GM): it contains a but not e ([[gravity-orbits#step4|Gravity and orbits: bigger orbits take longer]]). In the orbit plot two planets leave perihelion together: cyan follows a circle of radius a, orange an ellipse with the same a and eccentricity e. The period plot uses **log scales** (each grid step is a factor of 10): a across, T up; the line is T = √(a³) and the dots are the measured periods of the eight planets and Halley’s comet. {#s3e .explain}
+Kepler’s third law says **T² ∝ a³**. Around the Sun, measuring T in years and a in AU, the constant is exactly 1: **T = √(a³) years**. The precise form is T = 2π√(a³/GM): it contains a but not e ([[gravity-orbits#step4|Gravity and orbits: bigger orbits take longer]]). In the orbit plot two planets leave perihelion together: cyan follows a circle of radius a, orange an ellipse with the same a and eccentricity e. The period plot uses **log scales** (equal steps multiply by the same factor: 10 per grid step upwards, about 3 across): a across, T up; the line is T = √(a³) and the dots are the measured periods of the eight planets and Halley’s comet. {#s3e .explain}
 
 ::: html step3-2
 c3a: "Same a: circle (cyan) and ellipse (orange)"
@@ -151,7 +151,7 @@ e3Slider: "Eccentricity e of the orange orbit"
 playLaps: "Run both for two laps"
 :::
 
-What to try: press “Run both for two laps”. Orange pulls ahead near perihelion and cyan catches up near aphelion, and at the end of every lap the two are back at the start together (same count). Drag e to 0.9 and run again: same result. Finally drag a: the white ring in the period plot slides along the line; make a 4 times larger and T becomes 8 times longer (√(4³) = 8). {#s3hint .hint i18n=text}
+What to try: press “Run both for two laps”. Orange pulls ahead near perihelion and cyan catches up near aphelion, and at the end of every lap the two are back at the start together (same count). Drag e to 0.9 and run again: same result. Finally drag a: the white ring in the period plot slides along the line; with a twice as large, T is about 2.83 times longer (√(2³)); 4 times as large, 8 times longer (√(4³) = 8). {#s3hint .hint i18n=text}
 
 ::: strings
 pause: "Pause"
@@ -244,6 +244,7 @@ Seen from afar, the angle between the orbital plane and our line of sight is des
 
 ::: html step5-2
 c5a: "Seen from Earth: the planet’s path"
+c5r: "Transits (%) against number of orbits placed"
 c5b: "Randomly oriented orbits: cos i (0 to 1)"
 s5lgStar: "Stellar disc"
 s5lgTrack: "Planet path (closest approach to the centre = b)"

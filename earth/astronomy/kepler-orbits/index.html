@@ -84,7 +84,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="k3">周期</p>
     <h2 data-i18n="h3t">第三定律：轨道大一倍，一圈要多久？</h2>
-    <p class="explain" data-i18n-html="s3e">开普勒第三定律说：<strong>T² ∝ a³</strong>。绕太阳时，用「年」量 T、用 AU 量 a，比例系数正好是 1：<strong>T = √(a³) 年</strong>。准确形式是 T = 2π√(a³/GM)，只含 a，不含 e（<a href="../gravity-orbits/#step4">引力与轨道：轨道越大一圈越久</a>）。轨道图让两颗行星同时从近日点出发：青色走半长轴为 a 的圆，橙色走同样 a、偏心率 e 的椭圆。周期图用<strong>对数坐标</strong>（每格代表 10 倍）：横轴 a，纵轴 T，斜线是 T = √(a³)，圆点是八大行星和哈雷彗星的实测周期。</p>
+    <p class="explain" data-i18n-html="s3e">开普勒第三定律说：<strong>T² ∝ a³</strong>。绕太阳时，用「年」量 T、用 AU 量 a，比例系数正好是 1：<strong>T = √(a³) 年</strong>。准确形式是 T = 2π√(a³/GM)，只含 a，不含 e（<a href="../gravity-orbits/#step4">引力与轨道：轨道越大一圈越久</a>）。轨道图让两颗行星同时从近日点出发：青色走半长轴为 a 的圆，橙色走同样 a、偏心率 e 的椭圆。周期图用<strong>对数坐标</strong>（每走一格就乘以同一个倍数：纵向每格 10 倍，横向每格约 3 倍）：横轴 a，纵轴 T，斜线是 T = √(a³)，圆点是八大行星和哈雷彗星的实测周期。</p>
     <div class="stage twin"><canvas id="c3" height="340" role="img" data-i18n-aria="c3a" aria-label="同一个 a：圆（青）与椭圆（橙）"></canvas><canvas id="c3b" height="340" role="img" data-i18n-aria="c3b" aria-label="周期 T（年）对半长轴 a（AU），对数坐标"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s3lgCirc">圆轨道</span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="s3lgEll">同 a 的椭圆轨道</span></span><span class="lg"><span class="sw sw-violet"></span><span data-i18n="s3lgLaw">T = √(a³)</span></span><span class="lg"><span class="sw sw-dot"></span><span data-i18n="s3lgBody">实测周期</span></span></p>
 <div class="controls">
@@ -93,7 +93,7 @@
 </div>
 <div class="btn-row"><button class="btn primary" id="play3" type="button" data-step="3" data-i18n="playLaps">同时放两圈</button></div>
 <p class="readout" id="r3" aria-live="polite"></p>
-    <p class="hint" data-i18n="s3hint">观察顺序：按「同时放两圈」，看橙色在近日点冲到前面、在远日点被青色追回，每到一圈结束两者恰好同时回到起点（计数相同）。再拖 e 到 0.9 重放，结论不变。最后拖 a：周期图里的白圈沿斜线移动，a 放大 4 倍，T 放大 8 倍（√(4³) = 8）。</p>
+    <p class="hint" data-i18n="s3hint">观察顺序：按「同时放两圈」，看橙色在近日点冲到前面、在远日点被青色追回，每到一圈结束两者恰好同时回到起点（计数相同）。再拖 e 到 0.9 重放，结论不变。最后拖 a：周期图里的白圈沿斜线移动，a 放大 2 倍，T 放大约 2.83 倍（√(2³)）；a 放大 4 倍，T 放大 8 倍（√(4³) = 8）。</p>
   </div>
 </section>
 
@@ -119,7 +119,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="k4">凌日</p>
     <h2 data-i18n="h4t">行星凌日：挡住多少星光，持续多久？</h2>
-    <p class="explain" data-i18n-html="s4e">我们看不见遥远的行星本身，但当它从恒星和我们之间穿过（<strong>凌日</strong>），会挡住一小块星面。被挡的比例就是亮度下降的比例，叫<strong>凌日深度</strong>：把恒星看成亮度均匀的圆盘（忽略边缘较暗的「临边昏暗」），完全进入后深度 = (行星半径 Rp ÷ 恒星半径 R★)²。持续时间取决于行星在轨道上跑多快：轨道越近，周期越短（见<a href="#step3">周期</a>），穿过星面越快。这里设恒星是太阳、轨道为圆、行星正好穿过星面中心。Rp 用<strong>地球半径 R⊕</strong>（约 6371 km）计；木星约 11.2 R⊕。下图是<strong>光变曲线</strong>：横轴是离凌日中点的小时数，纵轴是亮度相对未遮挡时的变化（0 = 没挡住，越往下越暗）。</p>
+    <p class="explain" data-i18n-html="s4e">我们看不见遥远的行星本身，但当它从恒星和我们之间穿过（<strong>凌日</strong>），会挡住一小块星面。被挡的比例就是亮度下降的比例，叫<strong>凌日深度</strong>：把恒星看成亮度均匀的圆盘（忽略边缘较暗的「临边昏暗」），完全进入后深度 = (行星半径 Rp ÷ 恒星半径 R★)²。持续时间取决于行星在轨道上跑多快：轨道越近，周期越短（见<a href="#step3">周期</a>），穿过星面越快。这里设恒星是太阳、轨道为圆、行星正好穿过星面中心。Rp 用<strong>地球半径 R⊕</strong>（约 6371 km）计；木星约 11.2 R⊕。图的下半部分是<strong>光变曲线</strong>：横轴是离凌日中点的小时数，纵轴是亮度相对未遮挡时的变化（0 = 没挡住，越往下越暗）。</p>
     <div class="stage"><canvas id="c4" height="430" role="img" data-i18n-aria="c4b" aria-label="光变曲线：亮度下降多少，对时间（小时）"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-star"></span><span data-i18n="s4lgStar">恒星盘</span></span><span class="lg"><span class="sw sw-ring"></span><span data-i18n="s4lgPlanet">行星</span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s4lgCurve">已扫过的光变曲线</span></span><span class="lg"><span class="sw sw-raw"></span><span data-i18n="s4lgFull">完整曲线</span></span></p>
 <div class="controls">
@@ -129,7 +129,7 @@
 </div>
 <div class="btn-row"><button class="btn primary" id="sweep4" type="button" data-step="4" data-i18n="sweep4">让行星穿过星面</button></div>
 <p class="readout" id="r4" aria-live="polite"></p>
-    <p class="hint" data-i18n="s4hint">观察顺序：先按「让行星穿过星面」，看下图曲线：入盘时亮度沿斜边下降，整颗进入后是平底，出盘时回升。再只改 Rp：平底的深度按 Rp² 变化（半径加倍，深度变 4 倍；纵轴会自动缩放，以读数为准）。最后只改 a：深度不变，但全程时间随 a 拉长（大约按 √a）。地球大小、1 AU 时深度约 84 ppm（ppm = 百万分之一），全程约 13 小时；木星大小时约 1%。</p>
+    <p class="hint" data-i18n="s4hint">观察顺序：先按「让行星穿过星面」，看图下半部分的曲线：入盘时亮度沿斜边下降，整颗进入后是平底，出盘时回升。再只改 Rp：平底的深度按 Rp² 变化（半径加倍，深度变 4 倍；纵轴会自动缩放，以读数为准）。最后只改 a：深度不变，但全程时间随 a 拉长（大约按 √a）。地球大小、1 AU 时深度约 84 ppm（ppm = 百万分之一），全程约 13 小时；木星大小时约 1%。</p>
   </div>
 </section>
 
