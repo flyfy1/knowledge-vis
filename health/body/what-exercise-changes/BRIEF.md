@@ -110,3 +110,10 @@ Verdict: ready to register. Read cold (zh in full, en spot-checked against zh); 
 - REGISTRY.json: zh alias 过度训练 collided with live concept pretraining-frontier -> 运动过度训练 (models.cjs was 174/175).
 No numbers in the models changed, so no test changes. Checks: build + --check OK; models.cjs 175/175;
 browser.cjs 58/58 (ESSAY_PORT=18952).
+
+## Safety reading, 2026-12-24
+
+No doctor has reviewed this page. The first screen now says so in both languages (key `hero.nodoc`, the same sentence on every medical page).
+- Emergency numbers: 911, 999, 112 (digital-strategy.ec.europa.eu/en/policies/112, updated 23 November 2026), 120. All opened on 2026-12-24.
+- Chapter 11: emergency signs during exercise have their own paragraph before "ask a doctor first": nhs.uk fainting (17 August 2026), heart palpitations (17 March 2026), chest pain; cdc.gov heart attack. "See a doctor before you exercise again" and "breathlessness that does not ease once you stop" are our wording.
+- Chapter 2, blood doping: usada.org/spirit-of-sport/blood-doping-epo-faq (banned at all times; quotes WADA on heart disease, stroke and embolism with erythropoietin). The page gives no risk for transfusion, so none is stated.
