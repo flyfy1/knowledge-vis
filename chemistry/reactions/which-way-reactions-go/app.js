@@ -105,6 +105,22 @@ function bind(ids, fn) {
 function bindRadio(name, fn) { $$(`input[name="${name}"]`).forEach(e => e.addEventListener('change', fn)); }
 
 /* chart helpers */
+/* All canvas text goes through say(): a label is kept inside the canvas, narrowed if it is wider than the canvas, and moved
+   a line up or down when it would cover text already drawn on the same canvas in the same pass. Axis numbers stay where they are. */
+let sayTurn = 0, sayTick = false;
+function say(c, s, x, y, fixed) {
+  if (!sayTick) { sayTick = true; queueMicrotask(() => { sayTurn++; sayTick = false; }); }
+  const cv = c.canvas; if (cv._sayTurn !== sayTurn) { cv._sayTurn = sayTurn; cv._says = []; }
+  const T = c.getTransform(), W = cv.width / T.a, H = cv.height / T.d, m = c.measureText(s), q = Math.min(1, (W - 4) / (m.width || 1));
+  const b = { l: x - m.actualBoundingBoxLeft * q, r: x + m.actualBoundingBoxRight * q, t: y - m.actualBoundingBoxAscent, b: y + m.actualBoundingBoxDescent };
+  const move = (dx, dy) => { x += dx; y += dy; b.l += dx; b.r += dx; b.t += dy; b.b += dy; };
+  move(b.l < 1 ? 1 - b.l : b.r > W - 1 ? W - 1 - b.r : 0, b.t < 1 ? 1 - b.t : b.b > H - 1 ? H - 1 - b.b : 0);
+  if (!fixed) {
+    const lh = b.b - b.t + 4, hit = e => cv._says.some(k => Math.min(k.r, b.r) - Math.max(k.l, b.l) > 0 && Math.min(k.b, b.b + e) - Math.max(k.t, b.t + e) > 0);
+    move(0, [0, 0.5, -0.5, 1, -1, 1.5, -1.5, 2, -2, 3, -3].map(k => k * lh).find(e => b.t + e >= 1 && b.b + e <= H - 1 && !hit(e)) || 0);
+  }
+  cv._says.push({ ...b }); if (q < 1) c.fillText(s, x, y, W - 4); else c.fillText(s, x, y);
+}
 function frame(w, h, m, x0, x1, y0, y1) {
   const L = m[3], R = w - m[1], T = m[0], B = h - m[2];
   return { L, R, T, B, x0, x1, y0, y1, X: x => L + (R - L) * (x - x0) / (x1 - x0 || 1), Y: y => B - (B - T) * (y - y0) / (y1 - y0 || 1) };
@@ -118,13 +134,14 @@ function axes(c, F, opts = {}) {
   c.strokeStyle = C.grid; c.lineWidth = 1; c.fillStyle = C.mute; c.textAlign = 'right';
   for (let v = Math.ceil(F.y0 / st - 1e-9) * st; v <= F.y1 + 1e-9; v += st) {
     const y = F.Y(v); c.beginPath(); c.moveTo(F.L, y); c.lineTo(F.R, y); c.stroke();
-    c.fillText(opts.yf ? opts.yf(v) : fmt(v, dec), F.L - 6, y);
+    say(c, opts.yf ? opts.yf(v) : fmt(v, dec), F.L - 6, y, true);
   }
   c.strokeStyle = C.axis; c.beginPath(); c.moveTo(F.L, F.T); c.lineTo(F.L, F.B); c.lineTo(F.R, F.B); c.stroke();
 }
 function xTicks(c, F, vals, f) {
   c.fillStyle = C.mute; c.textAlign = 'center'; c.textBaseline = 'top';
-  vals.forEach(v => c.fillText(f ? f(v) : fmt(v, 0), F.X(v), F.B + 5));
+  let end = -1e9; // on narrow screens a number that would touch the one before it is left out
+  vals.forEach(v => { const s = f ? f(v) : fmt(v, 0), x = F.X(v), w = c.measureText(s).width / 2; if (Math.max(x, w + 1) - w < end + 4) return; end = Math.max(x, w + 1) + w; say(c, s, x, F.B + 5, true); });
   c.textBaseline = 'middle';
 }
 function autoTicks(F, n) { const st = niceStep(F.x1 - F.x0, n), out = []; for (let v = Math.ceil(F.x0 / st - 1e-9) * st; v <= F.x1 + 1e-9; v += st) out.push(v); return out; }
@@ -132,7 +149,7 @@ function line(c, pts, color, w = 2.5, dash) {
   c.strokeStyle = color; c.lineWidth = w; c.setLineDash(dash || []); c.beginPath();
   pts.forEach(([x, y], i) => (i ? c.lineTo(x, y) : c.moveTo(x, y))); c.stroke(); c.setLineDash([]);
 }
-function label(c, s, x, y, color, align) { c.fillStyle = color || C.mute; c.textAlign = align || 'left'; c.fillText(s, x, y); }
+function label(c, s, x, y, color, align) { c.fillStyle = color || C.mute; c.textAlign = align || 'left'; say(c, s, x, y); }
 function dot(c, x, y, r, color) { c.fillStyle = color; c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); }
 function clip(c, F) { c.save(); c.beginPath(); c.rect(F.L, F.T - 2, F.R - F.L, F.B - F.T + 4); c.clip(); }
 function titles(c, F, w, h, xs, ys) {
