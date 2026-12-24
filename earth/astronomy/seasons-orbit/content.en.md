@@ -244,6 +244,7 @@ m3: "Apr"
 s3readout: "{date}, {lat}: day length {len}; sunrise {rise}, sunset {set} (local solar time)."
 s3polarDay: "{date}, {lat}: polar day — the Sun stays above the horizon for all 24 hours."
 s3polarNight: "{date}, {lat}: polar night — the Sun never rises."
+s3same: "Here the day is 12 hours long all year."
 s3range: "Over the year, day length here runs from {min} to {max}."
 :::
 
@@ -271,7 +272,7 @@ tilt4: "What-if axial tilt ε"
 real4: "Back to the real tilt 23.44°"
 :::
 
-What to watch: drag the tilt to 0° first — both noon-height curves collapse onto one flat line and the subsolar point parks on the equator. Then increase it slowly: both curves swing more, always in opposite directions; the band swept by the subsolar point widens with the tropics, and the polar circles creep towards the equator. At 45° the tropics and the polar zones meet at ±45°. {#s4hint .hint i18n=text}
+What to watch: drag the tilt to 0° first — both noon-height curves collapse onto one flat line and the subsolar point parks on the equator. Then increase it slowly: both curves swing more, always in opposite directions; the band swept by the subsolar point widens with the tropics, and the polar circles creep towards the equator. At 45° the tropics and the polar zones meet at ±45°. Above a tilt of 40° the overhead point passes 40° N: around midsummer the noon Sun then stands north of overhead, so its height dips a little. {#s4hint .hint i18n=text}
 
 How much are other planets tilted? {#plh .sub tag=h3 i18n=text}
 

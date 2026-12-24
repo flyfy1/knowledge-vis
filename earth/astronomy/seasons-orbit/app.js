@@ -98,6 +98,7 @@ function stopAnim(name) { const a = anims[name]; if (!a) return; cancelAnimation
 function playLabels() { document.querySelectorAll('.play-year').forEach(b => { b.textContent = anims.year ? t('pause') : t('playYear'); }); }
 function playYear() {
   if (anims.year) { stopAnim('year'); playLabels(); return; }
+  if (S.seen.size >= M.YEAR_DAYS) S.seen = new Set([S.n]); // a year already traced starts again
   const n0 = S.n; let k0 = 0;
   animate('year', 14000, p => {
     const K = Math.min(M.YEAR_DAYS, Math.floor(p * M.YEAR_DAYS));
@@ -272,7 +273,7 @@ function draw3() {
   let lo = 24, hi = 0; for (let d = 1; d <= M.YEAR_DAYS; d++) { const v = f(d); lo = Math.min(lo, v); hi = Math.max(hi, v); }
   const a = { date: dateText(n), lat: latText(lat) };
   const main = dl.kind === 'polarDay' ? t('s3polarDay', a) : dl.kind === 'polarNight' ? t('s3polarNight', a) : t('s3readout', { ...a, len: hm(dl.hours), rise: clock(12 - dl.hours / 2), set: clock(12 + dl.hours / 2) });
-  $('r3').textContent = main + ' ' + t('s3range', { min: hm(lo), max: hm(hi) });
+  $('r3').textContent = main + (document.documentElement.lang === 'en' ? ' ' : '') + (hm(lo) === hm(hi) ? t('s3same') : t('s3range', { min: hm(lo), max: hm(hi) }));
 }
 
 /* ---------- step 4: turn the tilt ---------- */
