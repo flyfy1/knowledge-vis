@@ -1,0 +1,246 @@
+{
+  "slug": "what-causes-ice-ages",
+  "path": "earth/climate/what-causes-ice-ages/",
+  "category": "earth",
+  "subtopic": "climate",
+  "stage": "senior",
+  "title": {
+    "zh": "冰河时期是怎么来的：米兰科维奇循环",
+    "en": "What Caused the Ice Ages? Milankovitch Cycles Explained"
+  },
+  "desc": {
+    "zh": "冰河时期形成的原因是什么，多少年一次，下一次什么时候来？从地球轨道的三种摇晃讲起，看冰、海洋和二氧化碳怎样把它放大，配六个能动手的模型。",
+    "en": "What caused the ice ages, what ended the last one, and is another coming? Milankovitch cycles explained step by step, with ice, oceans, CO2 and six models to try."
+  },
+  "tags": [
+    {
+      "zh": "冰期",
+      "en": "Ice Ages"
+    },
+    {
+      "zh": "米兰科维奇循环",
+      "en": "Milankovitch Cycles"
+    },
+    {
+      "zh": "古气候",
+      "en": "Past Climate"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "milankovitch-orbital-cycles",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "米兰科维奇循环：轨道的三种摇晃",
+        "en": "Milankovitch cycles: the three wobbles of the orbit"
+      },
+      "desc": {
+        "zh": "轨道的扁度约十万年和四十万年一变，地轴倾斜约 4.1 万年，近日点的日期约 1.9 万和 2.3 万年。三者都能算出来。",
+        "en": "The stretch of the orbit changes over about 100,000 and 400,000 years, the tilt over about 41,000, and the date closest to the Sun over about 19,000 and 23,000. All three can be calculated."
+      },
+      "aliases": {
+        "zh": [
+          "米兰科维奇循环",
+          "米兰科维奇理论",
+          "米兰科维奇旋回",
+          "地球轨道变化",
+          "岁差周期",
+          "黄赤交角变化"
+        ],
+        "en": [
+          "Milankovitch cycles",
+          "Milankovitch cycles explained",
+          "Milankovitch theory",
+          "orbital forcing",
+          "axial precession and climate",
+          "obliquity cycle"
+        ]
+      },
+      "relatedPages": [
+        "seasons-orbit",
+        "kepler-orbits",
+        "how-calendars-keep-time"
+      ]
+    },
+    {
+      "id": "summer-insolation-threshold",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "夏季阳光：北纬 65° 的雪化不化得完",
+        "en": "Summer sunlight: whether the snow at 65° north melts"
+      },
+      "desc": {
+        "zh": "轨道几乎不改变全年阳光总量，只改变它在季节间的分配。冰盖能不能长大，主要看夏天能否化完冬雪。",
+        "en": "The orbit hardly changes the year’s total sunlight, only its share among the seasons. Ice sheets grow when summer cannot melt the winter’s snow."
+      },
+      "aliases": {
+        "zh": [
+          "北纬65度夏季日照",
+          "夏季太阳辐射与冰盖",
+          "冰盖是怎么形成的"
+        ],
+        "en": [
+          "65 degrees north summer insolation",
+          "summer insolation and ice sheets",
+          "how do ice sheets form"
+        ]
+      },
+      "relatedPages": [
+        "seasons-orbit",
+        "climate-energy"
+      ]
+    },
+    {
+      "id": "ice-core-sediment-record",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "冰芯、海底沉积、黄土与石笋：过去气候的四种记录",
+        "en": "Ice cores, sea-floor mud, loess and caves: four records of past climate"
+      },
+      "desc": {
+        "zh": "海底小壳记冰量，冰芯气泡存旧空气，黄土记风尘，石笋自带放射性时钟。年代来路不同，才能互相核对。",
+        "en": "Shells record ice volume, bubbles keep old air, loess keeps dust, and cave stone carries its own radioactive clock. Dates of different origin can check one another."
+      },
+      "aliases": {
+        "zh": [
+          "冰芯",
+          "冰芯记录",
+          "黄土高原的形成",
+          "石笋记录",
+          "古气候记录",
+          "氧同位素与古气候"
+        ],
+        "en": [
+          "ice core",
+          "ice core records",
+          "Loess Plateau",
+          "speleothem",
+          "how do we know past climate",
+          "oxygen isotopes and past climate",
+          "LR04"
+        ]
+      },
+      "relatedPages": [
+        "how-rocks-form"
+      ]
+    },
+    {
+      "id": "ice-sheet-asymmetry",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "长得慢，化得快：冰期是怎么结束的",
+        "en": "Slow to grow, quick to melt: how glacials end"
+      },
+      "desc": {
+        "zh": "冰盖靠降雪慢慢长，却会因表面下沉、岩石回弹太慢而迅速垮掉，曲线因此像锯齿。",
+        "en": "Ice sheets grow slowly by snowfall but can collapse fast once their surface is low and the bedrock is slow to spring back, which gives the record its sawtooth shape."
+      },
+      "aliases": {
+        "zh": [
+          "冰期是怎么结束的",
+          "冰盖消融",
+          "末次冰消期",
+          "冰川均衡回弹"
+        ],
+        "en": [
+          "what caused the ice age to end",
+          "what ended the last ice age",
+          "deglaciation",
+          "glacial termination",
+          "isostatic rebound"
+        ]
+      },
+      "relatedPages": [
+        "how-ocean-currents-work"
+      ]
+    },
+    {
+      "id": "hundred-thousand-year-problem",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "十万年难题与中更新世转型",
+        "en": "The 100,000-year problem and the mid-Pleistocene transition"
+      },
+      "desc": {
+        "zh": "十万年的轨道变化对阳光影响最小，冰期却以它为主；约一百万年前主要节奏还从四万年变成了十万年。至今没有公认解释。",
+        "en": "The 100,000-year orbital cycle changes sunlight least, yet glacials follow it; about a million years ago the main rhythm changed from 41,000 to 100,000 years. There is no agreed explanation."
+      },
+      "aliases": {
+        "zh": [
+          "十万年难题",
+          "十万年周期问题",
+          "中更新世转型"
+        ],
+        "en": [
+          "100,000-year problem",
+          "100 kyr problem",
+          "mid-Pleistocene transition"
+        ]
+      },
+      "relatedPages": [
+        "fourier",
+        "resonance"
+      ]
+    },
+    {
+      "id": "glacial-co2-amplifier",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "冰期里的二氧化碳：放大器，不是发令枪",
+        "en": "Carbon dioxide in the glacial cycles: an amplifier, not the trigger"
+      },
+      "desc": {
+        "zh": "轨道先动，二氧化碳随后跟上并反过来加热。落后多久与放大多少是两回事。",
+        "en": "The orbit moves first, and carbon dioxide follows and warms in turn. How far it lags and how much it amplifies are separate questions."
+      },
+      "aliases": {
+        "zh": [
+          "二氧化碳滞后于温度",
+          "二氧化碳是原因还是结果",
+          "冰期二氧化碳"
+        ],
+        "en": [
+          "CO2 lags temperature",
+          "does CO2 lead or lag temperature",
+          "glacial CO2"
+        ]
+      },
+      "relatedPages": [
+        "climate-feedback",
+        "carbon-cycle",
+        "why-the-planet-warms"
+      ]
+    },
+    {
+      "id": "ice-age-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "冰期研究的前沿（2026）",
+        "en": "The frontier of ice age research (2026)"
+      },
+      "desc": {
+        "zh": "超越 EPICA 的百万年冰芯、蓝冰里的二氧化碳之争，以及冰期节奏能否由轨道推出。",
+        "en": "The million-year Beyond EPICA core, the dispute over carbon dioxide in blue ice, and whether the orbit alone sets the rhythm."
+      },
+      "aliases": {
+        "zh": [
+          "超越EPICA",
+          "最古老的冰芯",
+          "蓝冰"
+        ],
+        "en": [
+          "Beyond EPICA",
+          "oldest ice core",
+          "blue ice"
+        ]
+      },
+      "relatedPages": [
+        "climate-feedback"
+      ]
+    }
+  ]
+}
