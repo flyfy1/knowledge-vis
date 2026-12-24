@@ -215,6 +215,7 @@ function buildFramed(dir, opts = {}) {
   if (html.includes('{{provenance}}')) html = html.split('{{provenance}}').join(T.provenanceLabel(site, page, meta));
   // page.json.missingKeys: keys the hand-written page already named without defining them (the reader sees the key)
   for (const k of T.i18nKeysIn(html)) if (!(k in copy.zh) && !(meta.missingKeys || []).includes(k)) errors.push(`the page names key ${k}, which content.zh.md does not define`);
+  html = T.markUrgent(html, meta, page.path, errors);
   html = /^<!doctype html>\n/i.test(html) ? html.replace('\n', '\n' + GENERATED) : GENERATED + html;
   if (errors.length) return fail();
 

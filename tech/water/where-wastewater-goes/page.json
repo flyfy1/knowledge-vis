@@ -29,5 +29,6 @@
     "ch5.nit": ["yes", "no"],
     "ch7.say": ["good", "low", "bad", "none"],
     "ch9.say": ["ok", "mid", "bad"]
-  }
+  },
+  "urgent": ["ch9.p7"]
 }

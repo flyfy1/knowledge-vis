@@ -28,5 +28,6 @@
     "ch6.say": ["back", "zero", "stuck", "up", "low"],
     "ch7.say": ["quick", "short", "quickfew", "none", "free", "mixed", "back", "there", "gone", "backres"],
     "ch8.say": ["over", "under"]
-  }
+  },
+  "urgent": ["hero.nodoc", "ch11.q4"]
 }

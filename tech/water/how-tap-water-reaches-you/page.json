@@ -41,5 +41,6 @@
     "ch5.say": ["ok", "mid", "low"],
     "ch6.say": ["short", "none", "pipe", "ok"],
     "ch7.say": ["slam", "some", "calm"]
-  }
+  },
+  "urgent": ["hero.nodoc"]
 }
