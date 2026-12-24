@@ -81,6 +81,11 @@
    "from": "ch8.p5",
    "to": "how-we-know-what-causes-what",
    "anchor": "ch2"
+  },
+  {
+   "from": "ch11.q6",
+   "to": "how-the-immune-system-decides",
+   "anchor": "ch8"
   }
  ],
  "backlinks": [

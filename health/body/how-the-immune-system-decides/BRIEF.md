@@ -93,3 +93,9 @@ No doctor has reviewed this page. The first screen now says so in both languages
 - Chapter 7: nhs.uk sepsis (14 May 2026), meningitis (12 June 2026) and fever in children (3 January 2024). For a high temperature in a baby the first two say 999 or A&E, the third says 111; the text follows the more careful two.
 - Chapter 8: nhs.uk anaphylaxis (21 June 2023) and antibiotics (swelling of the mouth, face and lips).
 - Chapter 11: cdc.gov/cancer-preventing-infections/patients/fever.html (14 November 2024). Extending it to other causes of very low neutrophils is our reading.
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. Cut: first aid with doses, the chemotherapy fever rule and the reasons to see a doctor (ch11), "do not test yourself". Ch7 and ch8 now quote the NHS on sepsis (reviewed 14 May 2026) and anaphylaxis (21 June 2023); the action of adrenaline is from MedlinePlus (opened). The vaccine bullet in ch10 was already corrected.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

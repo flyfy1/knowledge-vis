@@ -139,3 +139,9 @@ No doctor has reviewed this page. The first screen now says so in both languages
 - Emergency numbers: 911, 999, 112 (digital-strategy.ec.europa.eu/en/policies/112, updated 23 November 2026), 120. All opened on 2026-12-24.
 - Crisis lines: 12356 (news.cn, 8 May 2025: in use in all 31 provinces since 1 May 2025; beijing.gov.cn, 26 December 2024: at least 18 hours a day; no later national statement of the hours was found), 988 by call or text (nimh.nih.gov/health/find-help), 116 123 at any hour (samaritans.org) and 111 (nhs.uk, help for suicidal thoughts).
 - Chapter 11: danger to life now comes first, then the crisis lines. The sleep apnoea signs are credited to the NHS in Chinese too.
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. Ch11 now explains insomnia, sleep apnoea and moving in sleep instead of telling the reader when to see a doctor; NHS insomnia page (reviewed 19 March 2024); sleep diary from Carney and others 2012 (abstract). The helplines and emergency numbers stay.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.
