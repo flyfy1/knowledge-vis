@@ -73,3 +73,14 @@ Sources opened: OpenStax University Physics 17.1 (transverse and longitudinal in
 Read: both languages against each other and against the model, and every readout of every control on the live site at 1280 and 390 px (no console errors, no overflow; the same text at both widths).
 Corrected: the Chinese text had the compression lines run down to the right (they run up to the right, later = further right); a 17 m wavelength is five or six storeys, not "taller than a storey"; "1 components", "0 of a period" and "0.606 × −10" in readouts.
 Recomputed without a difference: wavelengths, beats, echo and lightning distances, speed against temperature.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with both old editions (a1ba43d2c).
+
+| Loss or fault | Now |
+|---|---|
+| Frequency axis from 1 Hz to 1 MHz with sources and a sorting question | restored at the end of step 1, with one question; the bars are now what animals hear (LSU table, G. M. Strain) and the notes of a piano |
+| Thunder sliders | covered by the echo lab and the lines on thunder |
+| Table of bands gave wavelengths before the word is explained | the whole part (anchor bdh) moved behind the wavelength step |
+| "The air does not travel along" said three times | cut from the tagline |

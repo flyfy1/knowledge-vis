@@ -43,7 +43,7 @@ underLabel: How far below melting point? (undercooling ΔT)
 underNote: The melting point Tm is the reference temperature for equilibrium between ice and liquid; it depends on the recipe. ΔT = Tm − film temperature. For example, −6.5°C minus −18°C gives 11.5°C. The slider preserves seeds and time to redraw a hypothetical comparison; it does not cool a bubble over time.
 :::
 
-The seed you added stands in for the first small, stable patch of ice forming naturally: nucleation. Water nearby then freezes and the crystal grows. Different growth rates in different directions can produce branches. The six-arm drawing helps you recognize growth; it does not predict a real crystal’s shape. {#growthWhy .explain i18n=text}
+The seed you added stands in for the first small, stable patch of ice forming naturally: nucleation. Water nearby then freezes and the crystal grows. Liquid film below its melting point does not freeze at once by itself: it needs such a seed. Water molecules in ice sit in a six-sided pattern, so crystals often grow six main arms. Different growth rates in different directions produce branches. The drawing shows the idea; it does not predict a real crystal’s shape. {#growthWhy .explain i18n=text}
 
 ::: html step0-3
 nextQuestion: The ice can grow. Why can it also move? Continue to Step 2 →
@@ -81,7 +81,7 @@ You have seen growth; now bring the whole bubble back into view. Compare two env
 researchTitle: Which study is this comparison based on?
 researchConditions: Ahmadi and colleagues used approximately 79% water, 20% glycerol and 1% dish soap by volume, with a melting point of about −6.5°C. A: air and icy base near −18°C. B: air near +25°C and bases from −10 to −40°C; this diagram selects −20°C as an example. Both began freezing on contact with an icy base.
 researchScope: See Experimental setup, Figs. 2–4 and Methods in the original paper. These are redrawn qualitative diagrams, not its measured times, paths or front heights. Recipe, size and surroundings matter.
-researchBridge: Use this source card as the map for the labels below: A = all cold; B = warm air + a cold base. The controls hold both cases at one diagram time. First compare the visible crystal paths and freezing front; then return to the explanation of heat and liquid motion below.
+researchBridge: "The freezing front is the edge between ice and liquid film. Use this source card as the map for the labels below: A = all cold; B = warm air + a cold base. The controls hold both cases at one diagram time. First compare the visible crystal paths and freezing front; then return to the explanation of heat and liquid motion below."
 :::
 
 Choose “Early” to see A’s arrow near the base, “Grow” to follow crystals and trails, then “Later” to compare B’s orange line. These buttons pause at diagram moments; you can also play continuously. On phones, switch A/B at the same time. This experiment does not inherit Step 1’s seeds or undercooling. {#s1task .hint i18n=text}
@@ -114,9 +114,42 @@ cause2: Temperature differences can create differences in the surface’s pull. 
 cause3: Flow can detach small crystals from the freezing front and carry them as they grow. In A, cyan trails mark travel and pale branches mark ice. The crystals are on the film, not snow falling inside the bubble.
 :::
 
+Test it: warm one spot of the film {#mrTitle .mechanism-title tag=h3 i18n=text}
+
+This is a flat strip of film at −12°C with small ice crystals on it. One spot is warmer, as if ice had just formed there. Set how much warmer it is and drag the time. {#mrBody .explain i18n=text}
+
+::: html step1-7
+mrAlt: "A strip of film with a warm spot; arrows show the liquid moving away from it and dots show ice crystals with the path they have drifted"
+mrD: "How much warmer the spot is"
+mrX: "Position of the warm spot"
+mrT: "Time (diagram units)"
+mrGo: "Play"
+mrNote: "A sketch: the flow is taken as proportional to how steeply the surface pull changes along the strip. The size of the pull is that of water; a soap film pulls less, but it also weakens when it warms."
+:::
+
+::: strings
+mrSpot: "warm spot"
+mrRo: "The spot is at {t}°C and the rest at −12°C. The surface pulls with {a} mN/m at the spot and {b} mN/m far from it, so liquid is drawn away on both sides. Crystals that have moved: {n} of 9."
+mrRo0: "The film has the same temperature everywhere, so the surface pulls equally everywhere. Nothing moves."
+:::
+
 Why does the film not freeze all at once? Freezing 1 g of water releases about 334 J, while warming 1 g of water by 1°C takes only about 4.2 J. A film 11.5°C below its melting point can therefore freeze only about 4.18 × 11.5 ÷ 334 ≈ 14% of its water before the released heat brings it back to the melting point. The rest can freeze only as fast as the cold air and the cold base take the heat away. (Values for pure water.) {#s1heat .explain}
 
-Why does B’s orange line slow down? This boundary between frozen and liquid regions is the freezing front. The base is cold, but warm air supplies heat and the thin shell conducts heat poorly to the base. The front can therefore stall. B may also have brief flow; this drawing isolates the longer-term front trend. {#warmWhy i18n=text}
+::: html step1-8
+lhAlt: "Film temperature against the share of the film that is frozen: it rises in a straight line and goes flat at the melting point"
+lhA: "Starting temperature of the film (same as the air)"
+lhF: "Share of the film frozen"
+lhX: "share frozen (%)"
+lhY: "film temperature (°C)"
+:::
+
+::: strings
+lhRo: "Start at {a}°C. With {f}% frozen, the film is at {t}°C. {s}"
+lhUp: "It is still warming up; it reaches the melting point when {p}% is frozen."
+lhFlat: "It has been at the melting point since {p}% froze. From here on, more ice needs heat to leave through the cold air or the base."
+:::
+
+Why does B’s orange line, the freezing front, slow down? The base is cold, but warm air supplies heat and the thin shell conducts heat poorly to the base. The front can therefore stall. B may also have brief flow; this drawing isolates the longer-term front trend. {#warmWhy i18n=text}
 
 ::: html step1-5
 historyAlt: The warm-air freezing front rises with diagram time, then levels off. A vertical marker shows the current time.
@@ -170,7 +203,7 @@ This step asks: where could the colors in the video come from? Several optical e
 filmTitle: 01 · Remaining liquid film
 filmBody: Light reflected from the two film surfaces combines. Different wavelengths reinforce or cancel, producing thin-film interference colors. Thickness and viewing angle affect the result. [[interference#step1|Explore how path difference controls reinforcement and cancellation →]]
 iceTitle: 02 · Ice crystals
-iceBody: Crystal faces reflect, refract and scatter light. Branches change which light reaches your eye; thin-film interference does not explain every colored feature. [[reflection-refraction#step2|Explore how light changes direction at an interface →]]
+iceBody: Crystal faces reflect, refract and scatter light. Branches change which light reaches your eye; once the film is frozen, its rough ice scatters light in all directions and the bright colors fade to white and gray. [[reflection-refraction#step2|Explore how light changes direction at an interface →]]
 lightTitle: 03 · Lighting, background & recording
 lightBody: Sunset, sky and background contribute colored light. Exposure, white balance and editing also affect a recording. These principles cannot determine whether the source video was color graded. This lesson’s colors distinguish film, ice and trails only.
 limitsTitle: What can this model explain?

@@ -189,7 +189,7 @@ function draw2() {
   ctx.save(); ctx.strokeStyle = C.yellow; ctx.globalAlpha = 0.55; ctx.setLineDash([4, 4]); ctx.beginPath(); ctx.moveTo(B.P.l, B.y(z / 1000)); ctx.lineTo(B.P.r, B.y(z / 1000)); ctx.stroke(); ctx.restore();
   dot(ctx, B.x(at.ws), B.y(z / 1000), 4.5, C.cyan); dot(ctx, B.x(at.vap), B.y(z / 1000), 4.5, C.orange);
   const td = fmt(M.dewPoint(T0, rh), 1);
-  const base = path.base !== null ? t('s2base', { b: group(fmt(Math.round(path.base / 10) * 10, 0)), td }) : t('s2nobase', { td });
+  const base = rh >= 1 ? t('s2fog', { td }) : path.base !== null ? t('s2base', { b: group(fmt(Math.round(path.base / 10) * 10, 0)), td }) : t('s2nobase', { td });
   $('r2').textContent = t('s2readout', { z: group(String(z)), T: fmt(at.T, 1), ws: fmt(at.ws, 1), vap: fmt(at.vap, 1), cloud: fmt(at.cloud, 1), base });
 }
 
@@ -289,7 +289,7 @@ function flowPath(g, from, to) {
 }
 function draw5() {
   const { ctx, W, H } = fitCanvas($('c5'));
-  const netTop = 34, netH = 290;
+  const netTop = 34, netH = 240;
   title(ctx, t('c5a'), 8, 18, W - 16);
   const g = boxGeom(W, netTop, netH);
   // arrows with widths growing with the flow; labels sit beside the arrow, on its own side
@@ -373,10 +373,22 @@ function releaseOne() {
 /* ---------- step 6: summary numbers from the model ---------- */
 function draw6() {
   $('fin6').innerHTML = t('s6fin', { airDays: fmt(M.residenceYears('air') * 365.25, 1), oceanYears: group(fmt(Math.round(M.residenceYears('ocean') / 100) * 100, 0)) });
-  const fb = $('quizFeedback'); if (fb.dataset.state) fb.textContent = t(fb.dataset.state, { d: fmt(M.residenceYears('air') * 365.25, 1) });
+  const fb = $('quizFeedback'); if (fb.dataset.state) fb.textContent = t(fb.dataset.state);
 }
 
-function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); draw5(); draw6(); }
+/* ---------- step 5: the air as a tub that settles ---------- */
+function draw7() {
+  const dT = num('D7'), start = num('A7'), o = M.airTub(dT, start), { ctx, W, H } = fitCanvas($('c7')), deg = lang() === 'zh' ? ' ℃' : ' °C';
+  $('A7v').textContent = start + '%'; $('D7v').textContent = dT + deg;
+  const P = panel(ctx, W, { top: 34, bottom: H - 26, xMin: 0, xMax: 60, yMin: 0, yMax: 30, yTicks: [0, 10, 20, 30], xSteps: [10, 20], title: t('g7'), left: 34 });
+  polyline(ctx, [[P.P.l, P.y(o.ss)], [P.P.r, P.y(o.ss)]], C.muted, 1.5, [6, 5]);
+  fitText(ctx, t('g7s'), P.P.r - 4, P.y(o.ss) + (o.a0 > o.ss ? 16 : -7), 140, { color: C.muted, align: 'right' });
+  const pts = []; for (let d = 0; d <= 60; d += 0.5) pts.push([P.x(d), P.y(o.at(d))]);
+  polyline(ctx, pts, C.cyan, 2.8); dot(ctx, pts[0][0], pts[0][1], 4.5, C.cyan);
+  const pct = f => (dT ? t('r7more', { p: fmt((f - 1) * 100, 0) }) : t('r7same')), gap = Math.abs(o.a0 - o.ss) > 0.05;
+  $('r7').textContent = t('r7', { dT, ss: fmt(o.ss, 1), rain: fmt(o.rain, 0), pv: pct(Math.pow(1.07, dT)), pr: pct(Math.pow(1.02, dT)), tau: fmt(o.tau, 1), st: gap ? t('r7far', { a: fmt(o.a0, 1), h: fmt(o.half, 0), n: fmt(o.near, 0) }) : t('r7at') });
+}
+function refresh() { draw7(); draw0(); draw1(); draw2(); draw3(); draw4(); draw5(); draw6(); }
 
 function setup() {
   initLang();
@@ -405,6 +417,7 @@ function setup() {
   Object.keys(SURF_BTN).forEach(k => $(SURF_BTN[k]).addEventListener('click', () => { s4.surf = k; s4.seen.add(k); draw4(); }));
   $('I4').addEventListener('input', draw4);
 
+  ['A7', 'D7'].forEach(id => $(id).addEventListener('input', draw7));
   $('drop5').addEventListener('click', releaseOne);
   $('many5').addEventListener('click', () => {
     stopAnim('s5'); if (s5.legs.length && s5.shown < s5.legs.length) tally(s5.legs);

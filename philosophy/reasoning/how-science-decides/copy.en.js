@@ -370,7 +370,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.sub": "Reasoning",
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../../../computing/ml/overfitting/\">Overfitting</a>: <a href=\"../../../computing/ml/overfitting/#step1\">its step 1</a> → <a href=\"#ch5\">this page chapter 5</a>",
-  "site.bl.2": "<a href=\"../../../earth/astronomy/gravitational-lensing/\">Gravitational Lensing · A Cosmic Convex Lens</a>: <a href=\"../../../earth/astronomy/gravitational-lensing/#step0\">its step 0</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.2": "<a href=\"../../../earth/astronomy/gravitational-lensing/\">Gravitational Lensing · A Cosmic Convex Lens</a>: <a href=\"../../../earth/astronomy/gravitational-lensing/#step6\">its step 6</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.3": "<a href=\"../../../earth/geo/plate-tectonics/\">Plate Tectonics · Boundaries, Causes and Evidence</a>: <a href=\"../../../earth/geo/plate-tectonics/#step5\">its step 5</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.4": "<a href=\"../../../health/body/what-blood-pressure-means/\">What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained</a>: <a href=\"../../../health/body/what-blood-pressure-means/#ch7\">its chapter 7</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.bl.5": "<a href=\"../../mind/what-consciousness-is/\">What Is Consciousness? The Hard Problem, the Main Theories, and AI</a>: <a href=\"../../mind/what-consciousness-is/#ch7\">its chapter 7</a> → <a href=\"#ch7\">this page chapter 7</a>; <a href=\"../../mind/what-consciousness-is/#ch8\">its chapter 8</a> → <a href=\"#ch6\">this page chapter 6</a>",

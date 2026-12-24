@@ -48,3 +48,13 @@ Not borrowed: flooding the hill (the slicing plane does the same), reading a hei
 ## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
 
 No error found. The five landforms were recomputed on a 1001 x 1001 grid from hillB() in landforms.js: summits 199 m and 134.5 m, each in its own 80 m ring; one 60 m ring around both; 140, 160 and 180 m rings only around the higher one; the basin floor at 54.9 m inside a closed inner 60 m ring. The readouts say the same in both languages.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+| Loss or fault | Now |
+|---|---|
+| Raindrops on the landform map | restored in step 3: slopes around the valley, both sides of the ridge, basin, or a tap anywhere |
+| Quiz on V-shaped contours | restored below it, with numbers on the lines |
+| What a ridge, a valley, a saddle, a basin and elevation are | defined in steps 0 and 2 before they are used |
+| Heights exaggerated in the 3-D view | said in the text |
+| Contour line and contour interval defined two and three times | once each |

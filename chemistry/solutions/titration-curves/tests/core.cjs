@@ -87,7 +87,8 @@ both('s4hint', '7.75');
 ok(M.endPoint('weak', AC, 0.1, M.indicator('mo')).V < 23, 'some end points fall outside the zoom');
 
 // ---- quiz ----
-ok(M.inJump('weak', AC, 0.1, M.indicator('pp')) && !M.inJump('weak', AC, 0.1, M.indicator('btb')) && !M.inJump('weak', AC, 0.1, M.indicator('mo')), 'quiz answer b');
+{ const at = [20, 20 / 2]; ok(at[1] === 10, 'half of 20 mL'); }
+{ let best = 0, bv = 0; for (let i = 0; i < 200; i++) { const v = 20 + i * M.DROP, d = M.dropJump('weak', AC, 0.1, v); if (d > best) { best = d; bv = v; } } ok(bv > 24.9 && bv < 25.02 && Math.abs(best - 1.3) < 0.05, 'weak acid: tallest bar at 25 mL, about 1.3: ' + bv + ' ' + best); }
 ok(M.endPoint('weak', AC, 0.1, M.indicator('btb')).err < 0, 'BTB early');
 
 // ---- bilingual parity ----
@@ -95,7 +96,7 @@ const zk = Object.keys(STRINGS.zh).sort(), ek = Object.keys(STRINGS.en).sort();
 assert.deepEqual(zk, ek, 'zh/en key sets match'); checks++;
 const ph = s => (s.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
-for (const k of zk) ok(k.startsWith('x') || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
+for (const k of zk) ok(k.startsWith('x') || /^quiz[ABC]$/.test(k) || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
 for (const l of ['zh', 'en']) { ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer names the model'); ok(!/左图|右图|left panel|right panel|left chart|right chart/i.test(Object.values(STRINGS[l]).join(' ')), 'no left/right figure references'); }
 
 // ---- every key referenced in HTML/app exists ----

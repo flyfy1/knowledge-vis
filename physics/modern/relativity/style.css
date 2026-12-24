@@ -21,7 +21,7 @@
 .table-wrap{overflow-x:auto;margin:6px 0 12px}.iso-table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}.iso-table th,.iso-table td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;color:#c9d5e3}.iso-table th{color:var(--muted);font-weight:600}.iso-table tr.on td{color:var(--orange);font-weight:700}
 .formula{white-space:pre-line}
 @media(max-width:640px){.iso-table{font-size:12.5px}.iso-table th,.iso-table td{padding:5px 4px}}
-.sw-grid{background:transparent;border:1px solid #3a4a5e;height:10px}.sw-line-yellow{background:transparent;border-top:2px dashed #ffe27a;height:0;width:16px}.sw-dash-cyan{background:transparent;border-top:2px dashed #67d7f9;height:0;width:16px}.sw-dot-orange{background:#ffb454;border-radius:50%;width:9px;height:9px}.sw-atm{background:rgba(103,215,249,.25);border:1px solid rgba(103,215,249,.6)}
+.sw-grid{background:transparent;border:1px solid #3a4a5e;height:10px}.sw-line-yellow{background:transparent;border-top:2px dashed #ffe27a;height:0;width:16px}.sw-dash-cyan{background:transparent;border-top:2px dashed #67d7f9;height:0;width:16px}.sw-dot-orange{background:#ffb454;border-radius:50%;width:9px;height:9px}.sw-ring-yellow{background:transparent;border:2px solid #ffe27a;border-radius:50%;width:11px;height:11px}.sw-dots-cyan{background:transparent;border-top:1px dotted #67d7f9;height:0;width:16px}.sw-atm{background:rgba(103,215,249,.25);border:1px solid rgba(103,215,249,.6)}
 
 /* parts of the site template and additions at this address (claude-opus-5-6, 2026-12-23) */
 .badges{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}.badge{font-size:.78rem;color:var(--cyan);border:1px solid var(--line);border-radius:999px;padding:2px 9px}

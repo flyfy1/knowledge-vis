@@ -232,7 +232,7 @@ function draw3() {
   [...s3.dots].forEach(q => { if (q === r) return; ctx.fillStyle = C.text; ctx.beginPath(); ctx.arc(B.x(q), B.y(M.levelAt(L1, q)), 3.4, 0, 7); ctx.fill(); });
   ctx.fillStyle = C.cyan; ctx.beginPath(); ctx.arc(B.x(r), B.y(L), 6, 0, 7); ctx.fill(); ctx.restore();
   vline(ctx, B.x(r), B.P.t, B.P.b, C.cyan, 1.2, [4, 4], 0.6);
-  $('r3').textContent = t('s3readout', { L1, r: fmt(r, 1), L: fmt(L, 1), pk: sig(pk, 2), risk: L >= 85 ? t('s3risk') : '' });
+  $('r3').textContent = t(r === 1 ? 's3readout1' : 's3readout', { L1, r: fmt(r, 1), L: fmt(L, 1), pk: sig(pk, 2), risk: L >= 85 ? t('s3risk') : '' });
 }
 
 /* ---------- step 4: timbre is the mix of harmonics ---------- */
@@ -320,7 +320,19 @@ function draw8() {
   $('r8').textContent = d ? t('s8ro', { a, b, d, p: fmt(1000 / d, 0), m: fmt((a + b) / 2, 1) }) : t('s8same');
 }
 
-function refresh() { draw8(); draw0(); sync0(); draw1(); draw2(); draw3(); draw4(); draw5(); }
+/* ---------- hearing ranges on a log scale ---------- */
+const bigNum = v => { const s = v < 10 ? fmt(v, 1) : String(Math.round(v)), th = document.documentElement.lang.startsWith('en') ? ',' : '\u202f'; return s.replace(/\B(?=(\d{3})+(?!\d))/g, th); };
+function draw9() {
+  const f = M.roundFreq(num('f9')), { ctx, W, H } = fitCanvas($('c9')), l = 10, r = W - 10, X = v => l + Math.log10(v) / 6 * (r - l), top = 30, bot = H - 26;
+  $('f9v').textContent = bigNum(f) + ' Hz';
+  [[1, 20, 'k9i', 'rgba(183,156,255,0.16)'], [20, 20000, 'k9u', 'rgba(103,215,249,0.10)'], [20000, 1e6, 'k9s', 'rgba(255,180,84,0.16)']].forEach(([a, b, k, c]) => { ctx.fillStyle = c; ctx.fillRect(X(a), top, X(b) - X(a), bot - top); fitText(ctx, t(k), (X(a) + X(b)) / 2, 18, X(b) - X(a) - 4, { align: 'center' }); });
+  for (let d = 0; d <= 6; d++) { vline(ctx, X(10 ** d), top, bot, C.muted, 1, [], 0.25); fitText(ctx, d < 3 ? String(10 ** d) : d < 6 ? 10 ** (d - 3) + 'k' : '1M', X(10 ** d) + (d === 0 ? 4 : d === 6 ? -8 : 0), H - 9, 40, { align: 'center', size: 11, color: C.muted }); }
+  M.HEARING.forEach(([k, a, b], i) => { const y = top + 8 + i * 38, on = f >= a && f <= b; ctx.fillStyle = on ? C.cyan : C.ghost; ctx.fillRect(X(a), y + 17, X(b) - X(a), 9); fitText(ctx, t(k), X(a), y + 12, W - X(a) - 8, { size: 12, color: on ? C.text : C.muted }); });
+  vline(ctx, X(f), top, bot, C.orange, 2, [], 1);
+  const lam = 343 / f; $('r9').textContent = t('r9ro', { f: bigNum(f), k: t(M.band(f)), l: lam >= 1 ? fmt(lam, lam < 10 ? 1 : 0) + ' m' : lam >= 0.01 ? fmt(lam * 100, 1) + ' cm' : fmt(lam * 1000, 1) + ' mm' });
+  const q = $('fb9'); if (q.dataset.k) q.textContent = t(q.dataset.k);
+}
+function refresh() { draw9(); draw8(); draw0(); sync0(); draw1(); draw2(); draw3(); draw4(); draw5(); }
 
 function setup() {
   initLang();
@@ -336,6 +348,8 @@ function setup() {
   $('quarter0').addEventListener('click', () => { s0.want = false; sync0(); s0.t += 0.25 / num('f0'); draw0(); });
   $('clear0').addEventListener('click', () => { s0.t0 = s0.t; draw0(); });
   // step 1
+  $('f9').addEventListener('input', draw9);
+  $('check9').addEventListener('click', () => { const c = document.querySelector('input[name="q9"]:checked'), ok = !!c && c.value === 'b', q = $('fb9'); q.dataset.k = ok ? 'q9ok' : 'q9no'; q.style.color = ok ? C.green : C.orange; draw9(); });
   $('f1').addEventListener('input', draw1);
   $('f1').addEventListener('change', () => { const f = num('f1'); if (f !== s1.committed) { s1.prev = s1.committed; s1.committed = f; } draw1(); });
   // step 2

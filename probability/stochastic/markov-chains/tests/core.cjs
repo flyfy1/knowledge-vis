@@ -131,4 +131,7 @@ for (const h of new Set(hrefs)) {
 }
 for (let i = 0; i <= 9; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
 
+// one run of weather: the share of sunny days closes in on b / (a + b)
+for (const [a, b] of [[0.2, 0.4], [0.5, 0.5], [1, 1], [0.05, 0.9]]) for (let k = 11; k < 21; k++) { const r = M.weatherRun(a, b, 20000, k); if (Math.abs(r.reduce((x, y) => x + y, 0) / r.length - b / (a + b)) > 0.03) throw new Error('weather run ' + a + ' ' + b); }
+for (let k = 11, w = 0; k < 211; k++) { const r = M.weatherRun(0.2, 0.4, 1000, k); w = Math.max(w, Math.abs(r.reduce((x, y) => x + y, 0) / 1000 - 2 / 3)); if (w > 0.1) throw new Error('1000 days'); }
 console.log(`PASS markov-chains core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);

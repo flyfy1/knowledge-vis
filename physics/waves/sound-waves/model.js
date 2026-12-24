@@ -80,9 +80,14 @@
   const beatSum = (a, b, t) => Math.sin(2 * Math.PI * a * t) + Math.sin(2 * Math.PI * b * t);
   const beatEnv = (a, b, t) => 2 * Math.abs(Math.cos(Math.PI * (a - b) * t));
   const beatFreq = (a, b) => Math.abs(a - b);
+  // Hearing ranges in Hz: G. M. Strain, LSU, after Fay 1988 and Warfield 1973. Piano: A0 to C8.
+  const HEARING = [['m9p', 27.5, 4186], ['m9e', 16, 12000], ['m9d', 67, 45000], ['m9b', 2000, 110000]];
+  const band = f => (f < 20 ? 'k9i' : f <= 20000 ? 'k9u' : 'k9s');
+  const roundFreq = x => { const v = Math.pow(10, x), d = Math.pow(10, Math.floor(Math.log10(v) + 1e-9) - 1); return Math.round(v / d) * d; }; // two figures
+
 
   const API = { beatSum, beatEnv, beatFreq, P0, RHO_AIR, SLOW, DRAW_AMP, ECHO_GAP, vAir, MEDIA, wavelength, period, displacement, pressure, compressions, pressureFrom, realDisplacement,
-    micPressure, crestTimes, nearestNote, prms, levelOf, levelAt, harmonicWave, repeatPeriod, peakOf, PRESETS, gcd,
+    micPressure, HEARING, band, roundFreq, crestTimes, nearestNote, prms, levelOf, levelAt, harmonicWave, repeatPeriod, peakOf, PRESETS, gcd,
     echoDelay, distanceFromDelay, minEchoDistance, pulseDistance, QUIZ };
   if (typeof module !== 'undefined' && module.exports) module.exports = API;
   root.SOUND_MODEL = API;

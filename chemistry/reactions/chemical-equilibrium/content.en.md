@@ -6,7 +6,7 @@ lang: en
 docTitle: "Chemical Equilibrium: K, Le Chatelier and Worked Examples"
 back: ← Knowledge Index
 pageTitle: Chemical Equilibrium
-tagline: Balance does not mean the reaction stopped: forward and reverse directions run at the same rate, so the headcount looks steady while particles keep moving.
+tagline: Let a small reaction settle, then add material, warm it up or give it a catalyst, and see where its balance goes.
 category: Chemistry
 stage: Senior high
 navLabel: Step navigation
@@ -31,22 +31,22 @@ settle: At balance
 ## What is chemical equilibrium? {#step0 h2=step0t}
 
 ::: strings
-nav0: 0 Dynamic balance
+nav0: 0 At balance
 :::
 
-STEP 0 · DYNAMIC BALANCE {#step0k .step-kicker i18n=text}
+STEP 0 · AT BALANCE {#step0k .step-kicker i18n=text}
 
-A reversible reaction is at **chemical equilibrium** when its forward and reverse reactions run at the same rate. The amounts of reactants and products then stay constant, although both reactions keep going, which is why it is called a **dynamic equilibrium**. In a closed container at constant temperature the same balance is reached from either side. Where it lies is given by the **equilibrium constant K**: for aA + bB ⇌ cC + dD, **K = [C]<sup>c</sup>[D]<sup>d</sup> / ([A]<sup>a</sup>[B]<sup>b</sup>)**, using the concentrations at equilibrium. For a given reaction, K depends only on temperature. {#s0a .explain}
+A reversible reaction is at **chemical equilibrium** when, in a closed container, the amounts of its reactants and products no longer change. At constant temperature the same balance is reached from either side. Where it lies is given by the **equilibrium constant K**: for aA + bB ⇌ cC + dD, **K = [C]<sup>c</sup>[D]<sup>d</sup> / ([A]<sup>a</sup>[B]<sup>b</sup>)**, using the concentrations at equilibrium. For a given reaction, K depends only on temperature. {#s0a .explain}
 
-A steady headcount does not mean nobody moves {#s0h .sub tag=h3 i18n=text}
+The numbers stay the same. Has the reaction stopped? {#s0h .sub tag=h3 i18n=text}
 
-Start with a mixture already near balance. The number of B particles barely changes, but A ⇌ B conversion events still happen. The question is simple: if the curve is flat, did the reaction stop? Bet first, then reveal the event counter. {#step0e .explain i18n=text}
+Start with a mixture already near balance. The number of B particles barely changes. Does that mean the reaction has stopped? Bet first, then reveal the event counter. {#step0e .explain i18n=text}
 
 ::: html step0-1
 canvasLabel: A and B particle simulation canvas
 :::
 
-Each dot is one particle in a fixed spot; a white ring marks a particle that converted in this frame (its colour flips in place). The event counter is accumulated from the simulation. {#step0note .hint i18n=text}
+Blue is A, orange is B. Each dot is one particle in a fixed spot; a white ring marks a particle that converted in this frame (its colour flips in place). The event counter is accumulated from the simulation. {#step0note .hint i18n=text}
 
 ::: html step0-2
 guessedMoving: My guess: still moving
@@ -57,7 +57,7 @@ reset: Reset this step
 
 Follow one particle {#s0h2 .sub tag=h3 i18n=text}
 
-A steady total does not mean steady particles. Place your bet first, then look at the strip below. It records a single particle, showing whether it was A or B in every frame so far. {#s0f .explain}
+Place your bet first, then look at the strip below. It records a single particle, showing whether it was A or B in every frame so far. {#s0f .explain}
 
 ::: html step0-3
 trackAria: The history of one particle, left to right in time; cyan while it is A, orange while it is B
@@ -65,7 +65,7 @@ trackAria: The history of one particle, left to right in time; cyan while it is 
 
 ::: strings
 trackWait: Place a bet or press Reveal above first.
-trackRo: Up to frame {f} this particle has switched {k} times and is now {s}. Over the same frames the number of B stayed between {lo} and {hi}.
+trackRo: Up to frame {f}, times this particle has switched: {k}. It is now {s}. Over the same frames the number of B stayed between {lo} and {hi}. At equilibrium the forward and reverse reactions run at the same rate, so it is also called a dynamic equilibrium.
 :::
 
 ::: strings
@@ -96,8 +96,6 @@ STEP 1 · START FROM ZERO {#step1k .step-kicker i18n=text}
 
 Start with pure A. At first only the forward direction can fire; as B builds up, the reverse direction fires more often. The curve is drawn frame by frame as it plays; both rate readouts are moving averages of measured events over the latest 30 frames, not a pre-drawn curve. Switch to the B-rich start to verify that coming from the other side reaches the same B share. {#step1e .explain i18n=text}
 
-Start from pure A: forward events happen first; as B builds, reverse events catch up; only then do the headcounts flatten. {#step1bridge .hint i18n=text}
-
 ::: html step1-1
 play: Play
 showRates: Show rate curves
@@ -125,14 +123,31 @@ STEP 2 · DISTURBANCE 1: ADD MATERIAL {#step2k .step-kicker i18n=text}
 
 Let the system settle, then inject a batch of A at frame 150. Compared with the same seeded run without the push, extra forward events appear in the frames right after it, the net change points toward B, and the curve settles at a new level. The readout also shows A and B levels before and after. {#step2e .explain i18n=text}
 
-Let the curve flatten first, then add A: forward events briefly lead, reverse events catch up, and the system settles at a new level. {#step2bridge .hint i18n=text}
-
 ::: html step2-1
 inputA: A particles to add
 addA: Add A
 :::
 
 “Resist” means the opposing direction strengthens and blunts the external change; it does not mean the composition returns to its old value. {#step2hint .hint i18n=text}
+
+Push it again and again, from either side {#qxh .sub tag=h3 i18n=text}
+
+At any moment, take the ratio **Q = number of B ÷ number of A**. At balance Q equals K, here 0.67. While Q is below K, the forward reaction is the faster one, so A turns into B on balance and Q rises. While Q is above K, the reverse reaction wins and Q falls. Predict which way Q jumps when you add A, and when you add B, then try both. {#qxb .explain}
+
+::: html step2-2
+qxAlt: "Q over time: each addition makes it jump away from the dashed K line, and then it returns"
+qxA: "Add 30 A"
+qxB: "Add 30 B"
+qxNote: "This chart shows the average behaviour. A real run with so few particles jitters around it, as in the chart above."
+:::
+
+::: strings
+qxT: "Q = B/A over time (frames)"
+qxRo0: "At balance: {a} A and {b} B, Q = {q} = K."
+qxRo: "Adding 30 {w} took Q from {q0} to {q1}, {s} K. The net change ran toward {d} until Q was back at {q2}. Now {a} A and {b} B."
+qxLo: "below"
+qxHi: "above"
+:::
 
 ::: strings
 added: Added +{n} A particles at frame {f}
@@ -141,7 +156,7 @@ yes: yes
 no: no
 convertedNow: converted now
 frames0to: frames 0–{f}
-lastFrames: mean of last {n} frames
+lastFrames: mean over the latest frames: {n}
 flatSince: flat since frame {f}
 pushWindow: In the {w} frames after the push
 netEvents: net forward events (f−r)
@@ -170,9 +185,25 @@ normal: Baseline
 warm: Warm
 :::
 
-Temperature is qualitative here: both probabilities change with different amplitudes; this is not a quantitative Arrhenius calculation. {#step3hint .hint i18n=text}
+In this chart temperature is qualitative: both probabilities change with different amplitudes; this is not a quantitative Arrhenius calculation. {#step3hint .hint i18n=text}
 
 **Why does warming not speed both directions up by the same factor?** Every conversion has to clear an energy barrier, and the hotter it is, the better the odds. The direction with the higher barrier is the more sensitive to temperature. That is the endothermic direction, so warming speeds it up more and K grows. [[activation-energy#step2|Activation energy]] covers this exponential law, and example 3 in the worked examples puts numbers to it. {#s3a .explain}
+
+Measure the balance at any temperature {#mth .sub tag=h3 i18n=text}
+
+Now the barriers are 30 kJ/mol forward and 20 kJ/mol in reverse, so the forward reaction absorbs 10 kJ/mol. The line is the prediction, share of B = K/(1 + K). Set a temperature and press Measure: the page runs 240 particles and marks the share of B that it finds. {#mtb .explain}
+
+::: html step3-2
+mtAlt: "Share of B at balance against temperature: a rising line, with dots for the runs measured so far"
+mtLab: "Temperature"
+mtGo: "Measure"
+:::
+
+::: strings
+mtT: "share of B at balance (%)"
+mtRo0: "At {t} K, K = {k}. The prediction is {p}% B. Not measured yet."
+mtRo: "At {t} K, K = {k}. Predicted {p}% B, measured {m}% B."
+:::
 
 ::: strings
 heatSensitive: this page treats forward as endothermic
@@ -196,8 +227,6 @@ nav4: 4 Catalyst
 STEP 4 · CATALYST {#step4k .step-kicker i18n=text}
 
 Run two copies from the same initial state and the same random seed. The catalyst multiplies forward and reverse probabilities by the same factor. The chart overlays both B curves; compare the frame each run covers 80% of the way, and the final B share. {#step4e .explain i18n=text}
-
-Both runs are drawn together: compare their frames to balance and check whether the final B share stays the same. {#step4bridge .hint i18n=text}
 
 ::: html step4-1
 :::
@@ -239,6 +268,21 @@ nav6: Worked example
 
 WORKED EXAMPLES {#step6k .step-kicker i18n=text}
 
+Which way will a reaction go? Compare Q with K {#s6h3 .sub tag=h3 i18n=text}
+
+The **reaction quotient Q** has the same formula as K but uses the concentrations at this moment, whether or not the system is at equilibrium. {#s6d .explain}
+
+::: html step6-3
+qH1: Compare
+qH2: Net reaction
+qk1: "Q < K"
+qk1a: Forward, making more product
+qk2: Q = K
+qk2a: None; the system is at equilibrium
+qk3: "Q > K"
+qk3a: Reverse, making more reactant
+:::
+
 Example 1: this page’s A ⇌ B model {#s6h1 .sub tag=h3 i18n=text}
 
 In steps 1 to 4, at the baseline temperature, each A has a 0.02 chance per frame of turning into B and each B a 0.03 chance of turning back. There are 240 particles. {#s6a .explain}
@@ -273,22 +317,7 @@ ex10: "K becomes 0.67 × 4.12 / 2.57 ≈ 1.07"
 ex11: "The share of B, K/(1 + K), rises from 40% to about 52%"
 :::
 
-Both directions are faster, so balance is also reached sooner; it moves only because they do not speed up equally. The barriers are chosen for illustration and do not belong to a real reaction. The Warm button in step 3 uses its own schematic factors, so the share of B rises less there. {#s6f .explain}
-
-Which way will a reaction go? Compare Q with K {#s6h3 .sub tag=h3 i18n=text}
-
-The **reaction quotient Q** has the same formula as K but uses the concentrations at this moment, whether or not the system is at equilibrium. {#s6d .explain}
-
-::: html step6-3
-qH1: Compare
-qH2: Net reaction
-qk1: "Q < K"
-qk1a: Forward, making more product
-qk2: Q = K
-qk2a: None; the system is at equilibrium
-qk3: "Q > K"
-qk3a: Reverse, making more reactant
-:::
+Both directions are faster, so balance is also reached sooner; it moves only because they do not speed up equally. The barriers are chosen for illustration and do not belong to a real reaction. The last chart in step 3 uses the same barriers, so you can measure this there. The Warm button above it uses its own schematic factors, and the share of B rises less. {#s6f .explain}
 
 ## Explain “equilibrium” to someone else {#step5 h2=step5t}
 
@@ -300,11 +329,9 @@ STEP 5 · WRAP-UP {#step5k .step-kicker i18n=text}
 
 Dynamic equilibrium means both directions are still happening, but their average rates per unit time match, so the macroscopic headcount stops changing visibly. Add material and the balance shifts; temperature changes the balance point; a catalyst only gets you there sooner. {#step5e .explain i18n=text}
 
-Four moves, four ideas: equal rates explain the flat line; adding material shifts balance; temperature changes the endpoint; a catalyst changes only the speed. {#step5bridge .hint i18n=text}
-
 ::: html step5-1
 modelTitle: Model boundary
-modelBody: This page uses finite particles, discrete frames, and probabilistic A ⇌ B events to build intuition. The temperature effect is qualitative, not an Arrhenius calculation; particle count is not a real concentration scale.
+modelBody: This page uses finite particles, discrete frames, and probabilistic A ⇌ B events to build intuition. The Cool and Warm buttons in step 3 are qualitative; the measuring chart below them uses e^(−E/RT) with barriers chosen for illustration; particle count is not a real concentration scale.
 ratesLink: → Reaction rates: where the two rates come from
 massLink: → Conservation of mass: why no atom is lost along the way
 :::

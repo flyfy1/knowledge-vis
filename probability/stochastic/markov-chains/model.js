@@ -103,7 +103,9 @@
   }
   function ruin(p, i, N = 10) { const r = (1 - p) / p; return Math.abs(p - 0.5) < 1e-9 ? 1 - i / N : (r ** i - r ** N) / (1 - r ** N); }
 
-  const api = { weather, gambler, ruin, P0, PRESETS, step, evolve, tv, unit, solve, stationary, flows, det3, eigOthers, sticky, mixDays, rng, next, walk, conditional, automaton, expectedWait, waitPmf, waitSample };
+  // One run of days, starting on a sunny day: 1 = sunny, 0 = rainy.
+  function weatherRun(a, b, n, seed) { const r = rng(seed), out = [1]; while (out.length < n) { const u = r(); out.push(out[out.length - 1] ? (u < a ? 0 : 1) : (u < b ? 1 : 0)); } return out; }
+  const api = { weather, weatherRun, gambler, ruin, P0, PRESETS, step, evolve, tv, unit, solve, stationary, flows, det3, eigOthers, sticky, mixDays, rng, next, walk, conditional, automaton, expectedWait, waitPmf, waitSample };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.MC_MODEL = api;
 })(typeof window !== 'undefined' ? window : globalThis);

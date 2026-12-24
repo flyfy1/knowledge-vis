@@ -260,6 +260,15 @@
    ]
   },
   {
+   "from": "taylor-series",
+   "links": [
+    {
+     "from": "step9",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "what-is-eulers-number",
    "links": [
     {

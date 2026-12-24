@@ -370,7 +370,7 @@ window.ESSAY_COPY.en = {
   "site.bl.7": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch5\">its chapter 5</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/neuroscience-basics/\">Neuroscience Basics · From Rest to Spike</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/eye-vision/\">The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens</a>",
+  "site.rel.2": "<a href=\"../../../physics/optics/eye-vision/\">Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/memory-attention/\">Psychology & Cognition · Attention, Memory & Interference</a>",
   "site.rel.4": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>",
   "site.rel.5": "<a href=\"../../../childhood/learning/how-children-learn-to-talk/\">How Children Learn to Talk</a>",

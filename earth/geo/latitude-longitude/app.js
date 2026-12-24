@@ -14,7 +14,7 @@ const num = id => Number($(id).value);
 const D2R = Math.PI / 180;
 // Trim trailing zeros only when there is a decimal point; show −0 as 0.
 const fmt = (v, d = 1) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; let s = v.toFixed(d); if (s.includes('.')) s = s.replace(/0+$/, '').replace(/\.$/, ''); return s; };
-const km = v => Math.round(v).toLocaleString('en-US');
+const km = v => { const s = Math.round(v).toLocaleString('en-US'); return document.documentElement.lang === 'en' ? s : s.replace(/,/g, ''); };
 const latText = v => (Math.abs(v) < 0.05 ? t('fEq') : t(v > 0 ? 'fN' : 'fS', { v: fmt(Math.abs(v)) }));
 const lonText = v => { const a = Math.abs(v); if (a < 0.05) return t('fPM'); if (a > 179.95) return t('f180'); return t(v > 0 ? 'fE' : 'fW', { v: fmt(a) }); };
 const latTick = v => (v === 0 ? '0°' : Math.abs(v) + (v > 0 ? '°N' : '°S'));
@@ -149,7 +149,7 @@ function mapBase(m, { latStep = 30 } = {}) {
 function mapLine(m, pts, { color, lw = 2, dash = null } = {}) {
   const { ctx } = m; ctx.save(); ctx.strokeStyle = color; ctx.lineWidth = lw; ctx.lineJoin = 'round'; ctx.setLineDash(dash || []); ctx.beginPath();
   let prev = null;
-  pts.forEach(q => { const X = m.x(q.lon), Y = m.y(q.lat); if (prev && Math.abs(q.lon - prev.lon) > 180) ctx.moveTo(X, Y); else if (prev) ctx.lineTo(X, Y); else ctx.moveTo(X, Y); prev = q; });
+  pts.filter(q => Math.abs(q.lat) < 89.9).forEach(q => { const X = m.x(q.lon), Y = m.y(q.lat); if (prev && (Math.abs(q.lon - prev.lon) > 180 || (Math.abs(q.lon - prev.lon) > 150 && Math.abs(q.lat) > 87))) ctx.moveTo(X, Y); else if (prev) ctx.lineTo(X, Y); else ctx.moveTo(X, Y); prev = q; });
   ctx.stroke(); ctx.restore();
 }
 
@@ -199,7 +199,7 @@ function draw0() {
   const pole = Math.abs(lat) > 89.95;
   const latMeaning = Math.abs(lat) < 0.05 ? t('s0lat0') : t(lat > 0 ? 's0latN' : 's0latS', { v: fmt(Math.abs(lat)) });
   const lonMeaning = pole ? t('s0pole') : Math.abs(lon) < 0.05 ? t('s0lon0') : Math.abs(lon) > 179.95 ? t('s0lon180') : t(lon > 0 ? 's0lonE' : 's0lonW', { v: fmt(Math.abs(lon)) });
-  $('r0').textContent = t('s0readout', { lat: latText(lat), lon: pole ? '—' : lonText(lon), latMeaning, lonMeaning, back: behind ? t('s0back') : '' });
+  $('r0').textContent = t('s0readout', { lat: latText(lat), lon: pole ? t('s0noLon') : lonText(lon), latMeaning, lonMeaning, back: behind ? t(lat < -89.95 ? 's0hidden' : 's0back') : '' });
 }
 
 /* ---------- step 1: read a point ---------- */
@@ -233,8 +233,8 @@ function draw1() {
   title(ctx, t('c1'), 8, 18, W - 16);
   if (s1.checked) {
     const d = M.distance(gl, gn, tg.lat, tg.lon);
-    $('r1').textContent = t('s1after', { round: s1.round, city: cityName(tg.key), lat: latText(tg.lat), lon: lonText(tg.lon), km: km(d), grade: t('grade' + { great: 'Great', close: 'Close', far: 'Far' }[M.quizGrade(d)]) });
-  } else $('r1').textContent = t('s1before', { round: s1.round, lat: latText(gl), lon: lonText(gn) });
+    $('r1').textContent = t('s1after', { round: s1.round, city: cityName(tg.key), lat: latText(tg.lat), lon: lonText(tg.lon), km: km(d), grade: t('grade' + { great: 'Great', close: 'Close', far: 'Far' }[M.quizGrade(d)]) }) + (Q.z < 0 ? t('s1far') : '');
+  } else $('r1').textContent = t('s1before', { round: s1.round, lat: latText(gl), lon: lonText(gn) }) + (Q.z < 0 ? t('s1far') : '');
   const done = s1.hist.filter(x => x !== undefined);
   $('h1').textContent = done.length ? t('s1hist', { n: done.length, list: done.map(km).join(', ') }) : t('s1histNone');
 }
@@ -331,7 +331,7 @@ function draw4() {
   const r = M.routes(lat, dl);
   if (dl === 0) { $('r4').textContent = t('s4zero'); return; }
   if (lat === 0) { $('r4').textContent = t('s4eq'); return; }
-  $('r4').textContent = t('s4readout', { lat, dl, along: km(r.along), great: km(r.great), saved: fmt(100 * r.saved, 1), top: fmt(r.top, 1) });
+  $('r4').textContent = t('s4readout', { lat, dl, along: km(r.along), great: km(r.great), saved: fmt(100 * r.saved, 1), top: fmt(r.top, 1) }) + (dl === 180 ? t('s4pole') : '');
 }
 
 /* ---------- step 5: longitude and time ---------- */
@@ -365,7 +365,7 @@ function draw5() {
   M.TIME_CITIES.forEach((k, i) => { const c = M.CITIES[k], X = m.x(c.lon), Y = m.y(c.lat); dot(ctx, X, Y, 4, M.isDay(u, c.lat, c.lon) ? C.text : C.muted, '#0d1621'); ctx.fillStyle = C.text; ctx.strokeStyle = '#0d1621'; ctx.lineWidth = 3; ctx.lineJoin = 'round'; ctx.strokeText(String(i + 1), X + 6, Y - 6); ctx.fillText(String(i + 1), X + 6, Y - 6); });
   ctx.restore();
   title(ctx, t('c5'), 8, 18, W - 16);
-  const deg = s5.swept.reduce((s, v) => s + v, 0);
+  const cells = s5.swept.reduce((s, v) => s + v, 0), deg = cells >= 360 ? 360 : Math.max(0, cells - 1); // the cell the line started in has not been crossed
   $('r5').textContent = t('s5readout', { utc: M.hhmm(u), noon: lonText(noon), prog: deg > 1 ? t('s5prog', { h: fmt(deg / 15, 1), deg }) : t('s5progNone') });
   $('t5').innerHTML = '';
   M.TIME_CITIES.forEach((k, i) => {

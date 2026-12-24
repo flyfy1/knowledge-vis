@@ -127,9 +127,9 @@ nav2: "Pins and string"
 k2: "Pins and string"
 :::
 
-Tie the ends of a string to two pins, pull it tight with a pencil and go round. The string keeps its length, so the **sum of the distances** to the pins is fixed and the pencil draws an ellipse. A hyperbola keeps the **difference** fixed. {#x2p1 .explain}
+The fixed sum that the two spheres gave is exactly what a string gives you: pull it tight round two pins with a pencil and go round. The string keeps its length, so the **sum of the distances** to the pins is fixed and the pencil draws an ellipse. A hyperbola keeps the **difference** fixed. {#x2p1 .explain}
 
-Push two pins F₁ and F₂ into the paper, 2c apart; tie a string of length 2a to both pins, pull it taut with a pencil and go round: the pencil traces an ellipse, because its tip P always satisfies PF₁ + PF₂ = 2a. Swap “sum” for “difference”, |PF₁ − PF₂| = 2a, and you get the two branches of a hyperbola. To write equations, put the pins on the x-axis at (−c, 0) and (c, 0) with the origin halfway: the ellipse is x²/a² + y²/b² = 1 with b² = a² − c²; the hyperbola is x²/a² − y²/b² = 1 with b² = c² − a². The **eccentricity** is e = c/a: the further apart the pins (the closer c gets to a), the flatter the ellipse. Planets orbit the Sun on ellipses with the Sun at one focus ([[gravity-orbits#step2|Gravity and orbits: why an orbit swings between two distances]]). {#s2e .explain}
+Call the pins F₁ and F₂, 2c apart, and the string length 2a. The pencil tip P then always satisfies PF₁ + PF₂ = 2a, and the pins are the foci. Swap “sum” for “difference”, |PF₁ − PF₂| = 2a, and you get the two branches of a hyperbola. To write equations, put the pins on the x-axis at (−c, 0) and (c, 0) with the origin halfway: the ellipse is x²/a² + y²/b² = 1 with b² = a² − c²; the hyperbola is x²/a² − y²/b² = 1 with b² = c² − a². The **eccentricity** is e = c/a: the further apart the pins (the closer c gets to a), the flatter the ellipse. Planets orbit the Sun on ellipses with the Sun at one focus ([[gravity-orbits#step2|Gravity and orbits: why an orbit swings between two distances]]). {#s2e .explain}
 
 ::: html step2-2
 s2t: "Without a cone, how do you draw an ellipse or a hyperbola straight onto paper?"
@@ -166,7 +166,7 @@ nav1: "Eccentricity"
 k1: "Eccentricity"
 :::
 
-**Eccentricity, e,** says how far a curve is from a circle: 0 is a circle, an ellipse gets longer as e nears 1, exactly 1 is a parabola and above 1 a hyperbola. It is the distance from a point to the focus divided by its distance to the directrix, the same at every point. Earth’s orbit has e = 0.017, almost a circle; Mercury’s has 0.206 (<a class="xlink" href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/" rel="noopener">NASA</a>). {#x1p1 .explain}
+**Eccentricity, e,** says how far a curve is from a circle: 0 is a circle, an ellipse gets longer as e nears 1, exactly 1 is a parabola and above 1 a hyperbola. Earth’s orbit has e = 0.017, almost a circle; Mercury’s has 0.206 (<a class="xlink" href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/" rel="noopener">NASA</a>). {#x1p1 .explain}
 
 Pick a fixed point F (the **focus**) and a fixed line (the **directrix**). For any point P in the plane, measure its distance PF to the focus and its distance PD to the directrix (straight across, at right angles). Join every point with **PF = e · PD**: e < 1 gives an ellipse, e = 1 a parabola, e > 1 the two branches of a hyperbola. This e is the **eccentricity**, the same number as sin β ÷ sin 60° when <a href="#step0">cutting the cone</a> and c/a with <a href="#step2">pins and string</a> (this can be proved, though not here). To keep the curves comparable in size we fix one measurement: the distance from F straight up to the curve is always 1.5. The directrix then sits 1.5 ÷ e to the left of F; the smaller e, the further away it is, and as e → 0 it retreats to infinity and the curve becomes a circle centred on F. {#s3e .explain}
 
@@ -186,7 +186,8 @@ clearGhosts: "Clear the faint curves"
 What to try: press “Sweep e from 0.2 to 2.0” and watch the faint curves pile up: small e gives a nearly round ellipse, which stretches as e approaches 1; at e = 1 (orange) one end opens into a parabola; beyond that you get a two-branch hyperbola. Then hold one e and drag the direction of P: PF and PD change together, but their ratio stays at e. With e > 1, turn the direction to around 0° and P jumps to the branch beyond the directrix. {#s3hint .hint i18n=text}
 
 ::: strings
-s3kind: "e = {e}: {kind}; the directrix is {d} to the left of F. "
+s3kind: "e = {e}: {kind}. "
+s3dir: "The directrix is {d} to the left of F. "
 s3readout: "At this point PF = {pf}, PD = {pd}, PF ÷ PD = {ratio}{branch}."
 s3circle: "At e = 0 the directrix is at infinity and the curve is the circle of radius {pf} centred on F."
 s3inf: "In this direction P runs off to infinity (this is where the curve opens up); try another angle."
@@ -204,7 +205,7 @@ k3: "Focusing light"
 
 A parabolic mirror sends parallel light to one point; an elliptical one sends light from one focus to the other. A satellite dish uses the first. In an elliptical whispering gallery, a whisper at one focus is heard at the other, thanks to the second (<a class="xlink" href="https://openstax.org/books/calculus-volume-2/pages/7-5-conic-sections" rel="noopener">OpenStax</a>). {#x3p1 .explain}
 
-Make the curve into a mirror. Light bounces off it by the **law of reflection**: the incoming and outgoing rays make equal angles with the normal, the line at right angles to the mirror ([[reflection-refraction#step0|Reflection and refraction: the angle in equals the angle out]]). A parabolic mirror sends rays that fall straight down, parallel to each other, through the focus. An elliptical mirror sends every ray leaving one focus through the other. Each reflected direction here is computed from the mirror’s normal at its landing point. Press “Fire” and each ray carries a pulse moving at the same speed: since every path has the same length, the pulses reach the focus together. {#s4e .explain}
+Make the curve into a mirror. Light bounces off it by the **law of reflection**: the incoming and outgoing rays make equal angles with the normal, the line at right angles to the mirror ([[reflection-refraction#step0|Reflection and refraction: the angle in equals the angle out]]). Each reflected direction here is computed from the mirror’s normal at its landing point. Press “Fire” and each ray carries a pulse moving at the same speed: since every path has the same length, the pulses reach the focus together. {#s4e .explain}
 
 ::: html step3-2
 s4t: "Why “focus”? How do parabolic and elliptical mirrors gather light at a point?"
@@ -254,7 +255,7 @@ q4C: "C, coefficient of y²"
 q4E: "E, coefficient of y"
 :::
 
-Press “Ellipse”, then drag C slowly past 0. While C is positive the curve is closed; at C = 0 it is two parallel lines; once C is negative it opens into a hyperbola. Then press “Parabola” and drag E to 0 to see it degenerate. {#x4p2 .explain}
+Press “Ellipse”, then drag C slowly past 0. While C is positive the curve is closed; at C = 0 it is two parallel lines; once C is negative it opens into a hyperbola. Then press “Parabola” and drag E to 0 to see it degenerate. The full equation can also have an x term, Dx. It does not enter B² − 4AC, so the test for the family stays the same. It can move the curve and change its size, and it can decide whether the graph is degenerate: y² = 1 is two parallel lines, but y² + x = 1 is a parabola. {#x4p2 .explain}
 
 ::: strings
 q4ro: "A = {a}, B = {b}, C = {c}, E = {e}: B² − 4AC = {d}, {sign}. The graph is {kind}. {note}"
@@ -286,7 +287,7 @@ k7: "Examples"
 
 ::: html step7-2
 x7l1i0: "<strong>Foci and eccentricity of x²/25 + y²/9 = 1:</strong> a = 5, b = 3, c = √(25 − 9) = 4. The foci are (−4, 0) and (4, 0), e = 4 ÷ 5 = <strong>0.8</strong>, and every point is 2a = 10 in total from the two foci."
-x7l1i1: "<strong>The hyperbola x²/9 − y²/16 = 1:</strong> c = √(9 + 16) = 5, e = 5 ÷ 3 ≈ <strong>1.67</strong>, and the asymptotes are y = ±(4/3)x. Note the plus sign here and the minus sign for the ellipse."
+x7l1i1: "<strong>The hyperbola x²/9 − y²/16 = 1:</strong> c = √(9 + 16) = 5, e = 5 ÷ 3 ≈ <strong>1.67</strong>, and the asymptotes (the two straight lines the branches get ever closer to) are y = ±(4/3)x. Note the plus sign here and the minus sign for the ellipse."
 x7l1i2: "<strong>The focus of a dish:</strong> it is 60 cm across and 9 cm deep, with cross-section y = x²/(4f). At the rim x = 30 and y = 9, so f = 30² ÷ (4 × 9) = <strong>25 cm</strong>: the receiver goes 25 cm in front of the bottom of the dish."
 x7l1i3: "<strong>Which curve is x² + xy + y² = 1?</strong> B² − 4AC = 1 − 4 = −3, below 0: an <strong>ellipse</strong>. The xy term tilts it."
 :::

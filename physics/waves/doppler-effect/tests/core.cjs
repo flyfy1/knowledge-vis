@@ -116,7 +116,7 @@ for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'f
 const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8'), app = fs.readFileSync(path.join(dir, 'app.js'), 'utf8');
 for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRINGS.zh[m[1]] !== undefined, 'missing key ' + m[1]);
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
-for (const id of ['f0', 'play0', 'v1', 'play1', 's2', 'play2', 'v3', 'd3', 't3', 'drive3', 'u4', 'play4', 'm5', 'play5', 'checkQuiz']) ok(html.includes(`id="${id}"`), 'control ' + id);
+for (const id of ['f0', 'play0', 'v1', 'play1', 's2', 'play2', 'thA', 'beA', 'checkQ2', 'v3', 'd3', 't3', 'drive3', 'u4', 'play4', 'm5', 'play5', 'checkQuiz']) ok(html.includes(`id="${id}"`), 'control ' + id);
 
 // ---- deep links land on existing step anchors ----
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
@@ -135,5 +135,10 @@ near(M.heard(500, c, 0, -34), 454.5, 0.05, 'table'); near(M.heard(500, c, -34, 0
 { const f = fs.readdirSync(path.join(dir, 'figures')).filter(x => x.startsWith('step2-')).map(x => fs.readFileSync(path.join(dir, 'figures', x), 'utf8')).join('');
   const rows = [...f.matchAll(/<td>(\d+)°<\/td><td data-i18n="\w+"><\/td><td>([\d.]+)<\/td>/g)]; ok(rows.length === 5, 'five angles'); for (const r of rows) near(+r[2], 1 / (1 - 0.1 * Math.cos(+r[1] * Math.PI / 180)), 5e-4, 'angle ' + r[1]); }
 near(2 * 5e6 * 0.5 * 0.5 / 1540, 1620, 5, 'blood flow'); near(M.machAngle(2) * 180 / Math.PI, 30, 1e-9, 'Mach 2');
+
+// ---- the listener at any angle, and the two quizzes ----
+for (const be of [0, 0.1, 0.3, 0.6]) { near(M.angleRatio(be, Math.PI / 2), 1, 1e-12, 'unchanged at 90 degrees'); near(M.angleRatio(be, 0) * 440, M.heard(440, c, 0, be * c), 1e-6, 'straight ahead'); near(M.angleRatio(be, Math.PI) * 440, M.heard(440, c, 0, -be * c), 1e-6, 'straight behind');
+  const T = 1 / 440, a = 1.1, P = 500, f1 = 1 / (M.arrivalAt(440, c, be * c, 1, P * Math.cos(a), P * Math.sin(a)) - M.arrivalAt(440, c, be * c, 0, P * Math.cos(a), P * Math.sin(a))); near(f1 / 440, M.angleRatio(be, a), 2e-3, 'formula against counted crests'); }
+near(M.heard(500, c, 0, 68), 625, 1e-9, 'quiz: car at 68'); near(M.heard(500, c, 68, 0), 600, 1e-9, 'quiz: listener at 68'); near(M.heard(1, c, 0, c / 2), 2, 1e-12, 'quiz: half the speed of sound');
 
 console.log(`PASS doppler-effect core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);

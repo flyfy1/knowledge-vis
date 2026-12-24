@@ -370,7 +370,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.sub": "推理与论证",
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../computing/ml/overfitting/\">过拟合</a>：<a href=\"../../../computing/ml/overfitting/#step1\">该课第 1 步</a> → <a href=\"#ch5\">本页第 5 章</a>",
-  "site.bl.2": "<a href=\"../../../earth/astronomy/gravitational-lensing/\">引力透镜 · 宇宙里的凸透镜</a>：<a href=\"../../../earth/astronomy/gravitational-lensing/#step0\">该课第 0 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.2": "<a href=\"../../../earth/astronomy/gravitational-lensing/\">引力透镜 · 宇宙里的凸透镜</a>：<a href=\"../../../earth/astronomy/gravitational-lensing/#step6\">该课第 6 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.3": "<a href=\"../../../earth/geo/plate-tectonics/\">板块构造 · 三种边界与证据</a>：<a href=\"../../../earth/geo/plate-tectonics/#step5\">该课第 5 步</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.4": "<a href=\"../../../health/body/what-blood-pressure-means/\">高压和低压是什么意思：血压的两个数字</a>：<a href=\"../../../health/body/what-blood-pressure-means/#ch7\">该文第 7 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.5": "<a href=\"../../mind/what-consciousness-is/\">意识是什么：几种理论，以及人工智能会不会有意识</a>：<a href=\"../../mind/what-consciousness-is/#ch7\">该文第 7 章</a> → <a href=\"#ch7\">本页第 7 章</a>；<a href=\"../../mind/what-consciousness-is/#ch8\">该文第 8 章</a> → <a href=\"#ch6\">本页第 6 章</a>",

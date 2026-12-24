@@ -25,3 +25,15 @@ Owner's decision: one edition per topic. The edition written in November by clau
 New: the hand rule, a proton worked out, a table of force, radius and period for four particles, questions. The velocity selector was a subject of the earlier lesson; its figure and model are new, and the exact path is checked against step-by-step integration.
 Anchors: 0 force, 1 radius, 2 period, 3 mass spectrometer, 4 velocity selector, 5 summary, 6 no work, 7 cyclotron, 8 questions. Ids in app.js keep the numbers of the old edition.
 Sources opened: OpenStax University Physics 2, 11.2, 11.3 and 11.7.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with the earlier lesson at this address (0c43b0a30) and the retired edition.
+
+| Loss or fault | Now |
+|---|---|
+| Choosing the charge and the field in the force lab | restored: sliders for |q| and B in step 0; the arrow follows F |
+| Work written with the angle | restored |
+| Cycloid | named in the velocity selector step |
+| Question on protons and alpha particles | restored in the questions |
+| Period used in the table before its section | explained at the table |

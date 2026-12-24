@@ -628,5 +628,5 @@ window.ESSAY_COPY.zh = {
   "site.rel.15": "<a href=\"../../../variants/claude-code/modulation/\">调制与频移 · 把信号搬上高频运走</a>",
   "site.rel.16": "<a href=\"../../devices/inside-a-phone/\">一部手机里的十个道理</a>",
   "site.rel.17": "<a href=\"../../../variants/claude-code/eigenvectors/\">特征值与特征向量 · 矩阵不转的那些方向</a>",
-  "site.rel.18": "<a href=\"../../../math/linear-algebra/linear-transform/\">二维线性变换 · 矩阵如何挪动平面</a>"
+  "site.rel.18": "<a href=\"../../../math/linear-algebra/linear-transform/\">线性变换（线性映射）：矩阵、行列式与算例</a>"
 };

@@ -322,5 +322,5 @@ window.ESSAY_COPY.en = {
   "site.bl.5": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>: <a href=\"../../../psychology/cognition/signal-detection/#step3\">its step 3</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/memory-attention/\">Psychology & Cognition · Attention, Memory & Interference</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/eye-vision/\">The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens</a>"
+  "site.rel.2": "<a href=\"../../../physics/optics/eye-vision/\">Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight</a>"
 };

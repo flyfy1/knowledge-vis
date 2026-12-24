@@ -9,11 +9,11 @@
 <title>圆周角定理：定义、证明、推论和算例</title>
 <link rel="stylesheet" href="style.css?v=20261223a">
 <script src="../../../canvas-label-guard.js"></script>
-<script src="../../../pages.config.js?v=20261223-053cfa87">
+<script src="../../../pages.config.js?v=20261224zc">
 </script>
-<script src="i18n.js?v=20261223t">
+<script src="i18n.js?v=20261223u">
 </script>
-<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261224a">
+<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261224b">
 </head>
 <body>
 <header class="site-head">
@@ -152,6 +152,7 @@
 </div>
 <p class="hint" data-i18n="s2fixNote">
 </p>
+<div class="btn-row"><button type="button" class="btn" id="s2-in" data-i18n="caseIn">O 在角内</button><button type="button" class="btn" id="s2-out" data-i18n="caseOut">O 在角外</button></div>
 <div class="btn-row">
 <button type="button" class="btn big primary" id="s2-next" data-i18n="proofNext">
 </button>
@@ -222,6 +223,11 @@
 </div>
 <div class="controls">
 <label>
+<span data-i18n="centralLab2">
+</span>
+<input id="s4-central" type="range" min="50" max="150" step="1" value="80">
+</label>
+<label>
 <span data-i18n="posLab">
 </span>
 <input id="s4-pos" type="range" min="0" max="359.5" step="0.5" value="250">
@@ -248,9 +254,9 @@
 <p class="explain" data-i18n="q1t">
 </p>
 <div class="btn-row">
-<button type="button" class="btn big" data-q="q1" data-val="40">40°</button>
-<button type="button" class="btn big" data-q="q1" data-val="80">80°</button>
-<button type="button" class="btn big" data-q="q1" data-val="160">160°</button>
+<button type="button" class="btn big" data-q="q1" data-val="55">55°</button>
+<button type="button" class="btn big" data-q="q1" data-val="110">110°</button>
+<button type="button" class="btn big" data-q="q1" data-val="220">220°</button>
 </div>
 <p class="readout" id="q1-fb" aria-live="polite">
 </p>
@@ -359,11 +365,11 @@
 <h3 class="sub" data-i18n="fq1">圆周角和圆心角有什么区别？</h3>
 <p class="explain" data-i18n-html="fa1">区别在顶点。圆心角的顶点在圆心，两边是半径；圆周角的顶点在圆上，两边是弦（半径、直径和弦见<a href="../circle-intro/#step1">《圆的认识》第 1 步</a>）。对着同一段弧时，圆心角是圆周角的两倍。</p>
 <h3 class="sub" data-i18n="fq2">这个定理怎样证明才完整？</h3>
-<p class="explain" data-i18n-html="fa2">分三种情形。圆心在角的一条边上时，一个等腰三角形加上它的外角就得到一半。圆心在角的内部时，过顶点作直径，把角分成两个前面那样的角，再相加，第 2 步演示的就是这种。圆心在角的外部时，改成相减。</p>
+<p class="explain" data-i18n-html="fa2">分三种情形。圆心在角的一条边上时，一个等腰三角形加上它的外角就得到一半。圆心在角的内部时，过顶点作直径，把角分成两个前面那样的角，再相加，第 2 步演示的就是这种。圆心在角的外部时，改成相减，在第 2 步点「O 在角外」就能看到。</p>
 <h3 class="sub" data-i18n="fq3">为什么有时是 140°，而不是 40°？</h3>
 <p class="explain" data-i18n-html="fa3">因为顶点换到了另一段弧上。这时它所对的是较长的那段弧，圆心角是 360° − 80° = 280°，一半就是 140°。第 4 步可以看到这个跳变。</p>
 <h3 class="sub" data-i18n="fq4">90° 的圆周角一定对着直径吗？</h3>
-<p class="explain" data-i18n-html="fa4">是的。A、B、P 都在圆上且 ∠APB = 90° 时，所对弧的圆心角是 180°，所以 AB 过圆心。（只知道三边怎样判断直角，见<a href="../pythagoras/#step4">勾股定理第 4 步</a>。）用这一点可以找圆盘的圆心：把一张纸的直角顶点放在圆周上，在纸的两条边与圆周相交处做记号，连起来就是直径；再做一次，两条直径的交点就是圆心。第 7 步末尾可以动手试。</p>
+<p class="explain" data-i18n-html="fa4">是的。A、B、P 都在圆上且 ∠APB = 90° 时，所对弧的圆心角是 180°，所以 AB 过圆心。（只知道三边怎样判断直角，见<a href="../pythagoras/#step4">勾股定理第 4 步</a>。）用这一点，拿一张纸的直角就能找出圆盘的圆心，第 7 步末尾可以动手试。</p>
 <h3 class="sub" data-i18n="fq5">切线和弦的夹角呢？</h3>
 <p class="explain" data-i18n-html="fa5">它等于弦另一侧的圆周角，也就是所夹弧的圆心角的一半，叫弦切角定理。可以想象顶点 P 沿圆周滑到 A：直线 PA 就变成了 A 点的切线。</p>
 </div>
@@ -382,8 +388,8 @@
 </section>
 <footer class="site-foot" data-i18n="foot">
 </footer>
-<script src="app.js?v=20261223s">
+<script src="app.js?v=20261224zc">
 </script>
-<script defer src="../../../site-nav.js?v=sn-20261224a"></script>
+<script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>
 </html>

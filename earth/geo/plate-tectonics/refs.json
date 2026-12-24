@@ -26,6 +26,11 @@
    "from": "a2",
    "to": "seismic-waves",
    "anchor": "step3"
+  },
+  {
+   "from": "a7",
+   "to": "density",
+   "anchor": "step3"
   }
  ],
  "backlinks": [

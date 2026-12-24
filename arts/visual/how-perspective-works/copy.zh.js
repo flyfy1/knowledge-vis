@@ -306,11 +306,11 @@ window.ESSAY_COPY.zh = {
   "site.bl.5": "<a href=\"../../../math/arithmetic/is-the-golden-ratio-real/\">黄金分割和斐波那契数列：哪些是真的，哪些是传说</a>：<a href=\"../../../math/arithmetic/is-the-golden-ratio-real/#ch8\">该文第 8 章</a>",
   "site.bl.6": "<a href=\"../../../math/geometry/similarity-scaling/\">相似与缩放 · 长度、面积、体积各变几倍</a>：<a href=\"../../../math/geometry/similarity-scaling/#step3\">该课第 3 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.7": "<a href=\"../../../math/geometry/three-views/\">三视图 · 三张影子拼回立体</a>：<a href=\"../../../math/geometry/three-views/#step2\">该课第 2 步</a> → <a href=\"#ch5\">本页第 5 章</a>",
-  "site.bl.8": "<a href=\"../../../math/linear-algebra/linear-transform/\">二维线性变换 · 矩阵如何挪动平面</a>：<a href=\"../../../math/linear-algebra/linear-transform/#step0\">该课第 0 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.8": "<a href=\"../../../math/linear-algebra/linear-transform/\">线性变换（线性映射）：矩阵、行列式与算例</a>：<a href=\"../../../math/linear-algebra/linear-transform/#step0\">该课第 0 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.9": "<a href=\"../../../physics/optics/pinhole-camera/\">小孔成像 · 一个孔的相机</a>：<a href=\"../../../physics/optics/pinhole-camera/#step2\">该课第 2 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.10": "<a href=\"../../../physics/optics/why-the-sky-is-blue/\">天为什么是蓝的</a>：<a href=\"../../../physics/optics/why-the-sky-is-blue/#ch6\">该文第 6 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/eye-vision/\">眼睛与眼镜 · 为什么近视要戴凹透镜</a>",
+  "site.rel.1": "<a href=\"../../../physics/optics/eye-vision/\">近视为什么戴凹透镜？近视、远视、老花的原理与度数</a>",
   "site.rel.2": "<a href=\"../../../physics/optics/lens/\">凸透镜成像规律：表格、光路图、公式与例题</a>",
   "site.rel.3": "<a href=\"../../colour/what-colour-is/\">颜色到底是什么</a>",
   "site.rel.4": "<a href=\"../../../computing/ml/noise-into-pictures/\">AI 是怎么把一团噪声变成一张图的</a>"

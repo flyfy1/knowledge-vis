@@ -33,3 +33,15 @@ Owner's decision: one edition per topic. Borrowed as text only: the hour hand's 
 ## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
 
 No error found. Recomputed: 75 degrees at 3:30, 22.5 degrees at 9:45, overlaps every 65 min 27 s, 22 right angles in 12 hours, with a single one from 2 to 3 (2:27) and from 8 to 9 (8:27), because the second falls on 3:00 and on 9:00.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with both old editions (a1ba43d2c).
+
+| Loss or fault | Now |
+|---|---|
+| Line at any angle, with the count | restored in step 2; the readout counts only what has been passed, so the reader can count first |
+| Line of turns gained | restored in step 3 in place of the timeline |
+| What the common mistake costs at each time | restored in the step 1 readout |
+| Link to division with a remainder | restored in step 3 |
+| Note on the astronomical hour angle split step 1 | moved to the end of the step |

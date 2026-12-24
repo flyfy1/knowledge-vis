@@ -114,10 +114,12 @@ for (const [id, r] of [['p6a', 0.8], ['p6b', 1.8], ['p6c', 2.2], ['p6d', 2.8]]) 
 { const xs = M.iterate(0.05, 1.8, 40); ok(Math.max(...xs) > 1.05 && xs.slice(1).some((x, i) => x < 1 && xs[i] > 1), 'r = 1.8 visibly overshoots and swings back'); }
 ok(kinds(0.8).kind === 'monotone' && kinds(1.8).kind === 'damped' && kinds(2.2).kind === 'cycle' && kinds(2.8).kind === 'chaos', 'four presets show four behaviours');
 near(Math.sqrt(6), 2.449, 0.001, 'period-4 onset √6 ≈ 2.45');
-for (let r = 0.1; r <= 2.9001; r += 0.05) ok(M.iterate(0.05, r, 40).every(x => x > 0 && x < 1.4), 'series fits 0..1.4 axis');
+for (let r = 0.1; r <= 3.0001; r += 0.05) ok(M.iterate(0.05, r, 40).every(x => x > 0 && x < 1.4), 'series fits 0..1.4 axis');
+for (const r of [3.05, 3.1]) { const c = kinds(r); ok(c.kind === 'crash' && M.iterate(0.05, r, c.gen)[c.gen] < 0 && M.iterate(0.05, r, c.gen - 1).every(x => x > 0 && x < 1.4), 'breaks above 3: ' + r + ' at ' + c.gen); }
+ok(kinds(3).kind === 'chaos', 'r = 3 still runs');
 // sensitivity: 1e-6 apart → very different after 50 gens at r = 2.8
 ok(Math.abs(M.iterate(0.05, 2.8, 60)[60] - M.iterate(0.050001, 2.8, 60)[60]) > 0.1, 'chaos: tiny start difference grows');
-ok(attr('r6', 'max') === M.MAX_R, 'slider capped at 2.9');
+ok(attr('r6', 'max') === M.MAX_R, 'slider ends at 3.1');
 
 // ---- bilingual parity ----
 const zk = Object.keys(Z).sort(), ek = Object.keys(E).sort();

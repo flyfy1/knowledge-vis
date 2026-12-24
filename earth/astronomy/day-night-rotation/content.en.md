@@ -47,17 +47,19 @@ city_beijing: "Beijing"
 city_tokyo: "Tokyo"
 city_london: "London"
 city_newyork: "New York"
-q3b: "About {ny} the evening before"
-q3c: "About {wrong} the next morning"
+q3b: "About {bj} in the evening"
+q3c: "About {wrong} in the morning"
 f1ok: "Right. The Earth has turned your place onto the half facing away from the Sun."
 f1a: "No: the Sun never stops shining or “rests”; the Earth has turned you to the side facing away from it."
 f1c: "No: clouds only block the Sun for a while, and a cloudless night is just as dark."
 f2ok: "Right. One turn is one day, about 24 hours."
 f2b: "No: a month is roughly how long the Moon takes to go round the Earth."
 f2c: "No: a year is how long the Earth takes to go round the Sun (its orbit)."
-f3ok: "Right. New York is about {d}° west of Beijing; at one hour per 15° its clock is about {h} hours behind, so it is around {ny} the evening before."
+f3ok: "Right. Beijing is about {d}° east of London; at one hour per 15° its clock is about {h} hours ahead, so it is around {bj} in the evening."
+f4ok: "Right. We are the ones turning, so the Sun seems to come up in the east."
+f4a: "It looks that way, but we are the ones turning. Go back to the section on sunrise and compare the two pictures."
 f3a: "No: different longitudes get the Sun overhead at different moments."
-f3c: "No: New York is west of Beijing, so you subtract the difference instead of adding it."
+f3c: "No: Beijing is east of London, so you add the difference instead of subtracting it."
 unanswered: "Not answered yet."
 :::
 
@@ -75,7 +77,7 @@ k0: "Answer"
 
 **Example:** at noon in Beijing the Sun is shining on Asia. Twelve hours later the Earth has made half a turn: Beijing faces away from the Sun and it is midnight there, while in South America it is around midday. {#x0p2 .explain}
 
-Neither the Moon nor clouds make it dark at night, and nor does the Earth’s journey round the Sun. That journey takes a year and goes with [[seasons-orbit|the seasons]]. {#x0p3 .explain}
+Neither the Moon nor clouds make it dark at night, and nor does the Earth’s journey round the Sun. When the Moon does block the Sun, that is a solar eclipse: it is rare, and any one place is dark for a few minutes at most. The journey round the Sun takes a year and goes with [[seasons-orbit|the seasons]]. {#x0p3 .explain}
 
 ## What is the terminator? The Sun lights only half the Earth {#step1 h2=h1t pre=1}
 
@@ -89,7 +91,7 @@ k1: "Half lit"
 
 The **terminator** is the line between day and night. Anyone standing on it is watching a sunrise or a sunset. {#x1p1 .explain}
 
-The Sun is so far from the Earth that its light arrives as a row of almost exactly parallel straight lines, called **parallel light**. The circle in the middle of the picture is a ball (think of it as the Earth), and the yellow lamp can move around it, sending parallel light from its side. The half of the ball facing the lamp is lit; the half facing away gets no light. The line between the lit half and the dark half is called the **terminator**. Standing on the lit half means **day**; standing on the dark half means **night**. Sam is standing on top of the ball. Note that the lamp and ball are not drawn to scale. The real Sun could hold about 1.3 million Earths and is about 150 million km away; drawn to scale, this page would show just a tiny dot. {#s0e .explain}
+The Sun is so far from the Earth that its light arrives as a row of almost exactly parallel straight lines, called **parallel light**. The circle in the middle of the picture is a ball (think of it as the Earth), and the yellow lamp can move around it, sending parallel light from its side. The half of the ball facing the lamp is lit; the half facing away gets no light; the white dashed line is the terminator. Sam is standing on top of the ball. Note that the lamp and ball are not drawn to scale. The real Sun could hold about 1.3 million Earths and is about 150 million km away; drawn to scale, this page would show just a tiny dot. {#s0e .explain}
 
 ::: html step1-2
 c0title: "Lamp and ball (sizes and distance not to scale)"
@@ -104,7 +106,7 @@ lampSlider: "Lamp position (around the ball)"
 What to try: drag the lamp all the way round the ball. The lit half always faces the lamp, and the white dashed line (the terminator) always crosses the rays at a right angle. When the lamp is on Sam’s side it is day for him; when it moves to the far side it is night. Then switch the lamp off: with no light, there is no day or night. {#s0hint .hint i18n=text}
 
 ::: strings
-s0readout: "Lamp at {a}°: exactly half of the ball is lit ({pct}%), and the terminator always crosses the light rays at a right angle. Where Sam stands it is {state}."
+s0readout: "Lamp at {a}°: exactly half of the ball is lit ({pct}%), and the terminator always crosses the light rays at a right angle. Where Sam stands: {state}."
 s0off: "Lamp off: the whole ball is dark, and there is no day or night at all."
 :::
 
@@ -120,7 +122,28 @@ k2: "One turn"
 
 Noon, sunset, midnight, sunrise and noon again, all in 24 hours. The Earth turns once a day, yet the sea rises and falls twice; [[what-causes-tides#ch3|the tides]] explain why. {#x2p1 .explain}
 
-Now look **down from right above the North Pole**: the circle is the Earth and the dot in the middle is the North Pole. The Earth turns around an **axis** through the North and South Poles (an imaginary line it turns around — there is no real rod stuck through the Earth); this turning is called **rotation**. Seen from above the North Pole the Earth turns **anticlockwise**, once a day, that is once every 24 hours. Sunlight comes in parallel from the right, so the right half is lit and the left half is dark, with the terminator between them. Sam stands on the equator (the orange dot) and is carried round with the Earth. In the picture one turn takes a dozen seconds or so; that is just animation speed, standing for a real 24 hours. {#s1e .explain}
+First take a walk round the Earth. Sam stands on the **equator**, the circle round the Earth’s widest part, equally far from both poles. {#x2p2 .explain}
+
+::: html step2-3
+c8title: "The Earth as you see it (move to another place)"
+s8lgKid: "Sam and the equator"
+s8lgPole: "North Pole"
+el8l: "How high you are (0° beside the equator, 90° above the North Pole)"
+az8l: "Walk round the Earth"
+pole8b: "Look from above the North Pole"
+:::
+
+What to try: drag “Walk round the Earth” first. As you move, you see more or less of the lit side, yet the terminator has not moved on the Earth: only the direction of the Sun decides where it is. It is a full ring round the ball, not a straight line. Then drag the time and watch Sam turn into the dark half. Last, press “Look from above the North Pole”, and the picture becomes the one below. {#x2p3 .hint i18n=text}
+
+::: strings
+s8readout: "Of the side you can see, {near}% is lit; the whole Earth is always half lit and half dark. {kid}{sun}"
+kidSeen: "Sam is on your side."
+kidHidden: "Sam has turned to the far side, where you cannot see him."
+sunBehindYou: "The Sun is behind you."
+sunBehindBall: "The Sun is behind the Earth."
+:::
+
+Now look **down from right above the North Pole**: the circle is the Earth and the dot in the middle is the North Pole. The Earth turns around an **axis** through the North and South Poles (an imaginary line it turns around — there is no real rod stuck through the Earth); this turning is called **rotation**. Seen from above the North Pole the Earth turns **anticlockwise**, once a day, that is once every 24 hours. Sunlight comes in parallel from the right, so the right half is lit and the left half is dark, with the terminator between them. Sam is the orange dot, carried round with the Earth. In the picture one turn takes a dozen seconds or so; that is just animation speed, standing for a real 24 hours. {#s1e .explain}
 
 ::: html step2-2
 c1title: "From above the North Pole (sunlight from the right)"
@@ -153,7 +176,7 @@ k3: "East to west"
 
 Because the Earth turns from west to east and carries us eastwards. Trees seem to slide backwards when you sit in a moving car; in the same way the Sun seems to move the opposite way to us, up in the east and down in the west. {#x3p1 .explain}
 
-Sam cannot feel himself turning; all he sees is the sky. The first picture is Sam’s sky: he faces south, so east is on his left and west on his right. The line across the middle is the **horizon**, where sky and ground seem to meet when you stand on the ground; once the Sun drops below it, you cannot see it. The second picture again looks down from above the North Pole at the very same moment. The Earth turns **from west to east** (anticlockwise seen from above the North Pole), carrying Sam round towards the Sun again and again. To him it looks as if the Sun rises over the eastern horizon, climbs overhead by noon and sets in the west. The Sun rising in the east and setting in the west is how the Earth’s spin looks from the ground. {#s2e .explain}
+Sam cannot feel himself turning; all he sees is the sky. The first picture is Sam’s sky: he faces south, so east is on his left and west on his right. The line across the middle is the **horizon**, where sky and ground seem to meet when you stand on the ground; once the Sun drops below it, you cannot see it. The second picture again looks down from above the North Pole at the very same moment. The Earth turns **from west to east** (anticlockwise seen from above the North Pole), carrying Sam round towards the Sun again and again. To him it looks as if the Sun rises over the eastern horizon, climbs overhead by noon and sets in the west. {#s2e .explain}
 
 ::: html step3-2
 c2sky: "Sam’s sky (facing south: east on the left, west on the right)"
@@ -227,7 +250,7 @@ k7: "Around the world"
 
 By the Sun, when it is 12:00 in Beijing it is about 4:14 in the morning in London, and about 23:18 in New York, late the evening before. The Earth turns 15° an hour, so every 15° of longitude makes one hour’s difference. {#x7p1 .explain}
 
-Because the Earth turns, different places take turns being carried into the lit half. Maps give east–west position as **longitude**: a full circle is 360°, London is near 0°, Beijing is at about 116° east, Tokyo about 140° east and New York about 74° west. The Earth turns 360° in 24 hours, so 15° every hour: a place 15° of longitude further east gets the Sun overhead one hour earlier. The picture again looks down from above the North Pole; the four coloured dots are four cities (drawn on one circle so they are easy to see). {#s3e .explain}
+Because the Earth turns, different places take turns being carried into the lit half. Maps give east–west position as **longitude**: a full circle is 360°, London is near 0°, Beijing is at about 116° east, Tokyo about 140° east and New York about 74° west. A place 15° of longitude further east gets the Sun overhead one hour earlier. The picture again looks down from above the North Pole; the four coloured dots are four cities (drawn on one circle so they are easy to see). {#s3e .explain}
 
 ::: html step7-2
 c3title: "Four cities at one moment (from above the North Pole)"
@@ -253,7 +276,7 @@ k6: "Speed"
 
 About 1670 km an hour at the equator, less towards the poles and almost nothing at the poles themselves. We do not feel it because the ground, the air and our bodies all move together at a steady speed, and the turning is very slow. {#x6p1 .explain}
 
-The Earth’s radius is about 6371 km, so the equator is 2 × π × radius, about 40 000 km, around. Covering that in 24 hours means about 1670 km every hour — faster than a jet plane. The further from the equator, the smaller the circle. **Latitude** says how far from the equator you are: 0° at the equator, 90° at the North Pole; Beijing is at about 40° north. The picture shows the Earth from the side, and the orange ring is the circle a person at that latitude travels round each day. Why can’t we feel it? We, the air and the buildings all move together at the same speed, and that speed hardly changes. The turning is also very gentle — just once a day — so the “turning force” needed is less than 0.4% of gravity. It is like sitting in a plane in smooth flight, where the water in your cup stays level. {#s4e .explain}
+The Earth’s radius is about 6371 km, so the equator is 2 × π × radius, about 40,000 km, around. Covering that in 24 hours is faster than a jet plane. The further from the equator, the smaller the circle. **Latitude** says how far from the equator you are: 0° at the equator, 90° at the North Pole; Beijing is at about 40° north. The picture shows the Earth from the side, and the orange ring is the circle a person at that latitude travels round each day. How gentle is the turning? It is just once a day, so the “turning force” needed is less than 0.4% of gravity. It is like sitting in a plane in smooth flight, where the water in your cup stays level. {#s4e .explain}
 
 ::: html step6-2
 c4side: "Earth from the side: orange ring = the daily circle"
@@ -331,7 +354,7 @@ k5: "Summary and quiz"
 s5fin: "<strong>Day and night come from the Earth’s rotation.</strong> The Sun lights the half of the Earth that faces it. The Earth turns west to east around its axis, so every place takes turns on the lit half and the dark half, one turn every 24 hours. Standing on the turning ground, we see the Sun rise in the east and set in the west. At any moment some places have day and others night, and every 15° further east the Sun is overhead an hour earlier. At the equator we are carried along at about 1670 km an hour, yet cannot feel it because everything moves with us and the turning is extremely gentle."
 truthTitle: "What this page simplifies"
 truth1: "The axis: this page draws the axis upright, so every place gets 12 hours of day and 12 of night. The real axis is tilted by about 23.5°, so the length of the day changes with the seasons — see <a href=\"../../../earth/astronomy/seasons-orbit/\">the seasons</a>."
-truth2: "The length of a day: “one turn in 24 hours” here is measured against the Sun. Measured against the distant stars, one turn takes about 23 hours 56 minutes; the missing minutes come from the Earth also travelling round the Sun at the same time (its orbit, which takes a year)."
+truth2: "The length of a day: “one turn in 24 hours” here is measured against the Sun. Against the distant stars a turn is about 4 minutes shorter; the section on which way and how long explains why."
 truth3: "Sizes and distances: the Sun and Earth are not drawn to scale. Drawing sunlight as parallel lines, though, is a very good approximation, because the Sun is so far away."
 quizTitle: "Test yourself"
 q1: "1. It is night where you are. What is the most direct reason?"
@@ -342,7 +365,10 @@ q2: "2. About how long does the Earth take to spin round once?"
 q2a: "A day (24 hours)"
 q2b: "A month"
 q2c: "A year"
-q3: "3. When it is 12:00 local time in Beijing, what is the local time in New York (74° west), roughly?"
+q3: "3. When it is 12:00 local time in London, what is the local time in Beijing (116° east), roughly?"
+q4: "4. The Sun rises in the east because …"
+q4a: "the Sun goes round the Earth from east to west"
+q4b: "the Earth turns from west to east and carries us towards the Sun"
 q3a: "Also 12:00"
 check: "Check"
 linksTitle: "Where to next"

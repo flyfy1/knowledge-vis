@@ -87,3 +87,14 @@ drawParticles: the last row of dots now ends above the caption line (it was cove
 ## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
 
 The canvas took its height from the height attribute, which it had just overwritten with the pixel height, so on screens with a pixel ratio above 1 it grew on every redraw. The first height is now remembered.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+| Loss or fault | Now |
+|---|---|
+| Push from either side and watch Q return to K | restored in step 2 (labs.js) |
+| Balance measured against temperature | restored in step 3 with the barriers of example 3, whose 52% can now be measured |
+| Why Q below K means a net forward change | restored in step 2 |
+| The bet in step 0 was answered three times above it | the answer now comes after the bet |
+| Q used in example 1 before it was defined | defined in step 2, and the Q against K table stands before example 1 |
+| Hints repeating the paragraph above them (steps 1, 2, 4) | removed |

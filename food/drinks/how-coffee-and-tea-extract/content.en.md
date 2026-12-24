@@ -28,6 +28,8 @@ u.now: at once
 kicker: Food · Drinks · A hands-on essay
 :::
 
+**An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#nodoc .note}
+
 The same bag of beans.<br>Why is it sour one day, bitter the next, and now and then just right? {.sub}
 
 Because the water takes a different amount out of the beans each time, and that amount ends up more or less diluted. **Those are two separate numbers. The share of the coffee that the water carried off is the extraction yield. The share of the drink that is dissolved coffee is its strength.** At the same strength, a cup that took out less tastes more sour and a cup that took out more tastes more bitter. Use too much coffee and both get louder. Everything you can adjust, from ratio and grind to time and water temperature, works by moving those two numbers. Tea follows the same rules, except that bitterness and dryness show up sooner. {.lead}
@@ -494,7 +496,7 @@ These are what public agencies say about people in general. They are not advice 
 - **Adults**: the European Food Safety Authority (EFSA, 2015) found that up to 200 mg at one time and up to 400 mg over a day raise no safety concerns for healthy adults. The FDA (2024) also cites 400 mg a day, and adds that people vary widely. {#l1}
 - **Pregnancy and breastfeeding**: EFSA's figure is up to 200 mg a day from all sources. For pregnancy, the UK's National Health Service (NHS, page reviewed June 2026) also says no more than 200 mg a day. The World Health Organization (WHO, page updated August 2023) recommends that pregnant women who take more than 300 mg a day cut down. The FDA suggests talking to your own health care provider. {#l2}
 - **Children and teenagers**: EFSA uses 3 mg per kilogram of body weight a day (about 1.4 mg per pound) as a reference, a figure carried over from adults. The NHS (page reviewed in 2022) says tea and coffee are not suitable for babies or young children. The FDA says medical experts advise against energy drinks for them, and that children under two should avoid caffeinated drinks. {#l3}
-- **Pure caffeine powder and concentrated liquid are dangerous.** The FDA says that about 1,200 mg taken quickly can bring on toxic effects such as seizures, and that less than half a teaspoon of pure caffeine holds that much. {#l4}
+- **Pure caffeine powder and concentrated liquid are dangerous.** The FDA says that about 1,200 mg taken quickly can bring on toxic effects such as seizures, and that less than half a teaspoon of pure caffeine holds that much. If someone has taken too much and has a seizure, confusion, trouble breathing or an irregular heartbeat, call the emergency number (911 in the US, 999 in the UK, 112 in the EU, 120 in mainland China), and do not make them vomit. {#l4}
 
 ### How long it stays: the half-life {#h.half .sub3}
 

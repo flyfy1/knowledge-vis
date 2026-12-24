@@ -61,6 +61,8 @@ function plot(ctx,{series,max,left,top,width,height,frames,upto=frames-1,marks=[
   const X=i=>left+i/(frames-1)*width,Y=v=>top+height-(v/max)*height;
   series.forEach(s=>{ctx.strokeStyle=s.color;ctx.lineWidth=2;ctx.setLineDash(s.dash||[]);ctx.beginPath();for(let i=0;i<=Math.min(upto,s.values.length-1);i++){i?ctx.lineTo(X(i),Y(s.values[i])):ctx.moveTo(X(i),Y(s.values[i]));}ctx.stroke();});
   ctx.setLineDash([4,4]);ctx.lineWidth=1;marks.forEach(m=>{ctx.strokeStyle=m.color;ctx.beginPath();ctx.moveTo(X(m.frame),top);ctx.lineTo(X(m.frame),top+height);ctx.stroke();});ctx.setLineDash([]);
+  // grid numbers last, on a dark ground, so that no curve runs through a digit
+  ctx.font='10px system-ui';ctx.textAlign='right';for(let i=0;i<4;i++){const y=top+i*height/3,v=max*(3-i)/3,s=max>20?String(Math.round(v)):v.toFixed(1),tw=ctx.measureText(s).width;ctx.fillStyle='rgba(17,26,37,.9)';ctx.fillRect(left+width-tw-4,y-13,tw+5,12);ctx.fillStyle='#8d9db0';ctx.fillText(s,left+width-1,y-3);}ctx.textAlign='left';
 }
 function chartFrame(canvas){const {ctx,w,h}=fitCanvas(canvas);ctx.clearRect(0,0,w,h);ctx.fillStyle='#111a25';ctx.fillRect(0,0,w,h);return {ctx,w,h,pad:18};}
 function drawCounts(sim,canvas,opts={}){
@@ -108,7 +110,7 @@ function render2(){
   const sum=summarize(s2);drawCounts(s2,document.getElementById('s2-canvas'),{marks:s2Injected?[{frame:C.addAt,color:'#7ee2a8'}]:[]});const el=document.getElementById('s2-ro');
   if(!s2Injected){el.innerHTML=`${t('netDirection')}: <b>${t('noChange')}</b> · ${t('balance')}: <b>${sum.balanced?t('balanced'):t('settling')}</b>`;return;}
   const p=pushResponse(s2,s2Control),dir=p.extraNet>0?t('towardB'):p.extraNet<0?t('towardA'):t('noNet');
-  el.innerHTML=`${t('added',{n:p.added,f:C.addAt})}.<br>${t('pushWindow',{w:p.window})}: ${t('netEvents')} <b>${p.net}</b> (${p.forward}−${p.reverse})${t('withoutPush')} <b>${p.controlNet}</b> → ${t('netDirection')}: <b>${dir}</b> (${p.extraNet>0?'+':''}${p.extraNet})<br>${t('levels')}: A <b>${p.beforeA.toFixed(1)}</b> → <b>${p.afterA.toFixed(1)}</b> · B <b>${p.beforeB.toFixed(1)}</b> → <b>${p.afterB.toFixed(1)}</b> · ${t('balance')}: <b>${sum.balanced?t('balanced'):t('settling')}</b>`;
+  el.innerHTML=`${t('added',{n:p.added,f:C.addAt})}.<br>${t('pushWindow',{w:p.window})}: ${t('netEvents')} <b>${String(p.net).replace('-','−')}</b> (${p.forward}−${p.reverse})${t('withoutPush')} <b>${String(p.controlNet).replace('-','−')}</b> → ${t('netDirection')}: <b>${dir}</b> (${p.extraNet>0?'+':''}${String(p.extraNet).replace('-','−')})<br>${t('levels')}: A <b>${p.beforeA.toFixed(1)}</b> → <b>${p.afterA.toFixed(1)}</b> · B <b>${p.beforeB.toFixed(1)}</b> → <b>${p.afterB.toFixed(1)}</b> · ${t('balance')}: <b>${sum.balanced?t('balanced'):t('settling')}</b>`;
 }
 function render3(){
   const sim=s3Runs[s3Temp];drawCounts(sim,document.getElementById('s3-canvas'));const sum=summarize(sim,undefined,C.endWindow);

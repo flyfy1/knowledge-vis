@@ -137,11 +137,11 @@ function draw0() {
   dot(ctx, V.X(fd.x), V.Y(fd.y), 6, C.text);
   // reserve marks before labels
   [[V.X(0), V.Y(0), 8], [V.X(-2 * S.c), V.Y(0), 6], [V.X(fd.x), V.Y(fd.y), 7], [V.X(S.rp), V.Y(0), 5], [V.X(-S.ra), V.Y(0), 5]].forEach(([X, Y, r]) => L.block(X - r, Y - r, X + r, Y + r));
-  L.put('P', V.X(fd.x), V.Y(fd.y), { cands: AROUND(11), weight: 700 });
-  L.put(t('lbStar'), V.X(0), V.Y(0), { cands: [[0, 22], [0, -14], [12, 18, 'left'], [-12, 18, 'right']], color: C.star });
-  L.put(t('lbPeri'), V.X(S.rp), V.Y(0), { cands: [[0, -12], [0, 22], [-6, -12, 'right'], [-6, 22, 'right']], color: C.cyan });
-  L.put(t('lbApo'), V.X(-S.ra), V.Y(0), { cands: [[0, -12], [0, 22], [6, -12, 'left'], [6, 22, 'left']], color: C.cyan });
-  if (S.c > 0.04) L.put(t('lbEmpty'), V.X(-2 * S.c), V.Y(0), { cands: [[0, 22], [0, -12], [0, 36], [0, -26]], color: C.green });
+  L.put('P', V.X(fd.x), V.Y(fd.y), { cands: [[0, fd.y >= 0 ? -12 : 22], ...AROUND(11)], weight: 700 });
+  L.put(t('lbStar'), V.X(0), V.Y(0), { cands: [[0, 22], [0, -14], [12, 18, 'left'], [-12, 18, 'right']], color: C.star, bg: true });
+  L.put(t('lbPeri'), V.X(S.rp), V.Y(0), { cands: [[0, -12], [0, 22], [-6, -12, 'right'], [-6, 22, 'right']], color: C.cyan, bg: true });
+  L.put(t('lbApo'), V.X(-S.ra), V.Y(0), { cands: [[0, -12], [0, 22], [6, -12, 'left'], [6, 22, 'left']], color: C.cyan, bg: true });
+  if (S.c > 0.04) L.put(t('lbEmpty'), V.X(-2 * S.c), V.Y(0), { cands: [[0, 22], [0, -12], [0, 36], [0, -26]], color: C.green, bg: true });
   const mid = (x0, y0, x1, y1) => [V.X((x0 + x1) / 2), V.Y((y0 + y1) / 2)];
   const [m1x, m1y] = mid(fd.x, fd.y, 0, 0), [m2x, m2y] = mid(fd.x, fd.y, -2 * S.c, 0);
   L.put('r₁', m1x, m1y, { cands: AROUND(9), color: C.orange, weight: 700, bg: true });
@@ -195,8 +195,8 @@ function draw2() {
   arrow(ctx, V.X(st.x), V.Y(st.y), V.X(st.x) + st.ux * len, V.Y(st.y) - st.uy * len, C.cyan);
   dot(ctx, V.X(st.x), V.Y(st.y), 6, C.cyan);
   L.block(V.X(0) - 8, V.Y(0) - 8, V.X(0) + 8, V.Y(0) + 8); L.block(V.X(st.x) - 7, V.Y(st.y) - 7, V.X(st.x) + 7, V.Y(st.y) + 7);
-  L.put(t('lbPeri'), V.X(S.rp), V.Y(0), { cands: [[0, 22], [0, -12], [-4, 22, 'right']], color: C.muted });
-  L.put(t('lbApo'), V.X(-S.ra), V.Y(0), { cands: [[0, 22], [0, -12], [4, 22, 'left']], color: C.muted });
+  L.put(t('lbPeri'), V.X(S.rp), V.Y(0), { cands: [[0, 22], [0, -12], [-4, 22, 'right']], color: C.muted, bg: true });
+  L.put(t('lbApo'), V.X(-S.ra), V.Y(0), { cands: [[0, 22], [0, -12], [4, 22, 'left']], color: C.muted, bg: true });
   L.put(fmt(st.v, 1) + ' km/s', V.X(st.x) + st.ux * len, V.Y(st.y) - st.uy * len, { cands: AROUND(10), color: C.cyan, weight: 700, bg: true });
 
   ({ ctx, W, H, L } = fitCanvas($('c2b')));
@@ -258,7 +258,7 @@ const xi = v => Math.round((v - X4.min) / X4.d);
 function mark4(v) { const i = xi(v), j = s4.last === undefined ? i : s4.last; for (let k = Math.min(i, j); k <= Math.max(i, j); k++) s4.seen.add(k); s4.last = i; }
 function draw4() {
   const rp = num('rp4'), a = Math.pow(10, num('a4')), x = num('x4'), tr = M.transit(rp, a, 90), k = tr.k;
-  $('rp4v').textContent = rp.toFixed(1) + ' R⊕'; $('a4v').textContent = sig(a) + ' AU'; $('x4v').textContent = x.toFixed(2);
+  $('rp4v').textContent = rp.toFixed(1) + ' R⊕'; $('a4v').textContent = sig(a) + ' AU'; $('x4v').textContent = x.toFixed(2).replace('-', '−');
   const { ctx, W, H, L } = fitCanvas($('c4'));
   title(L, W, t('c4a'));
   // disc view: ±1.75 star radii across, centred
@@ -286,7 +286,7 @@ function draw4() {
   dot(ctx, P.x(hNow), P.y(yOf(x)), 5, C.orange);
   L.put(t('s4axis'), P.P.r - 4, P.P.b - 6, { align: 'right', color: C.muted, size: 10, maxW: (P.P.r - P.P.l) * 0.7 });
   const drop = 1 - M.flux(Math.abs(x), k);
-  $('r4').textContent = t('s4readout', { rp: rp.toFixed(1), a: sig(a), P: fmt(M.periodDays(a), 1), depth: depthStr(depth), dur: tr.durH.toFixed(1), dt: (hNow >= 0 ? '+' : '−') + Math.abs(hNow).toFixed(1), f: drop < 1e-9 ? '0' : depthStr(drop) });
+  $('r4').textContent = t('s4readout', { rp: rp.toFixed(1), a: sig(a), P: M.periodDays(a).toFixed(1), depth: depthStr(depth), dur: tr.durH.toFixed(1), dt: Math.abs(hNow) < 0.05 ? '0' : (hNow > 0 ? '+' : '−') + Math.abs(hNow).toFixed(1), f: drop < 1e-9 ? '0' : depthStr(drop) });
 }
 
 /* ---------- step 5: alignment window and random orientations ---------- */
@@ -318,7 +318,7 @@ function draw5() {
   s5.cosI.forEach(c => { const yy = A.P.t + 6 + u() * (A.P.b - A.P.t - 12); const hit = c * tr.A < 1 + k; ctx.fillStyle = hit ? C.green : 'rgba(85,101,122,0.8)'; ctx.fillRect(A.x(c) - (hit ? 2 : 1), yy - (hit ? 2 : 1), hit ? 4 : 2, hit ? 4 : 2); });
   // running fraction vs number placed
   const top = Math.max(0.02, Math.min(1, Math.ceil(tr.prob * 2.2 * 100) / 100)), Nmax = Math.max(500, Math.ceil(n / 500) * 500);
-  const B = panel(ctx, L, W, { top: 172, bottom: H - 30, left: 44, xMin: 0, xMax: Nmax, yMin: 0, yMax: top, yTicks: [{ v: 0, s: '0%', zero: true }, { v: top, s: fmt(top * 100, 1) + '%' }], xTicks: [{ v: 0, s: '0' }, { v: Nmax, s: String(Nmax) }], title: t('s5lgHit') + ' %' });
+  const B = panel(ctx, L, W, { top: 172, bottom: H - 30, left: 44, xMin: 0, xMax: Nmax, yMin: 0, yMax: top, yTicks: [{ v: 0, s: '0%', zero: true }, { v: top, s: fmt(top * 100, 1) + '%' }], xTicks: [{ v: 0, s: '0' }, { v: Nmax, s: String(Nmax) }], title: t('c5r') });
   seg(ctx, B.x(0), B.y(tr.prob), B.x(Nmax), B.y(tr.prob), C.orange, 1.6, [5, 4]);
   if (n) {
     ctx.save(); ctx.strokeStyle = C.green; ctx.lineWidth = 2; ctx.beginPath(); let h = 0;

@@ -25,3 +25,13 @@ Recomputed and unchanged: all four worked examples and both tables.
 - Borrowed, text only: components far below 1/τ are all delayed by about τ, so slow signals keep their shape (step 4); the half-power points satisfy f₁·f₂ = f₀², which makes a band-pass symmetric only on a logarithmic axis (step 5).
 - Not borrowed: the old labs. Measuring gain and delay, the Bode plot, stage count, high-pass and band-pass, and design to a spec all have their own lab here. Its figure for how far a two-tone wave is deformed needs a definition this page does not use. Step 3 and its repair contract are untouched.
 - `tests/core.cjs` (new) checks both passages.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+| Loss or fault | Now |
+|---|---|
+| Two tones against an "equally late" reference | restored in step 4 (waves.js): it separates lateness from weakening |
+| Order and cutoff on a visible waveform | restored in step 6: four RC stages as a tool, and the input and output of the chosen filter |
+| Time constant, RLC circuit, link to sampling | restored in steps 1, 5 and 6 |
+| Three-band design task | covered by step 6 |
+| Tagline repeated the first paragraph; the puzzle in step 0 was answered above it; "zero frequencies" too early | rewritten |

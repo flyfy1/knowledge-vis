@@ -155,7 +155,14 @@ function simulateShares(seed, drops, hops) {
   return time;
 }
 
-const API = { STOCKS, TOTAL, DROP_ML, shares, zoomRows, ZOOM, es, evapRate, dryHours, PUDDLE_MM, pAt, wsat, parcel, dewPoint,
+// The air as one tub: vapour +7 %, rain and snow +2 % per degree of warming (IPCC AR6 WG1 ch. 8: 1 to 3 %).
+const RAIN = 486; // thousand km³ a year
+function airTub(dT, start) {
+  const ss = BOX_STOCK.air * Math.pow(1.07, dT), rain = RAIN * Math.pow(1.02, dT), tau = ss / rain * 365.25, a0 = BOX_STOCK.air * start / 100;
+  return { ss, rain, tau, a0, at: d => ss + (a0 - ss) * Math.exp(-d / tau), half: tau * Math.LN2, near: tau * Math.log(20) };
+}
+
+const API = { airTub, STOCKS, TOTAL, DROP_ML, shares, zoomRows, ZOOM, es, evapRate, dryHours, PUDDLE_MM, pAt, wsat, parcel, dewPoint,
   fallSpeed, dropletsPerDrop, CLOUD_R, R12, R23, SURFACES, storm, STORM_H, FLOW_STEP, KQ, KG, HOURS,
   BOXES, BOX_STOCK, FLOWS, outFlow, inFlow, residenceYears, journey, timeShares, simulateShares, mulberry32 };
 if (typeof module !== 'undefined' && module.exports) module.exports = API;

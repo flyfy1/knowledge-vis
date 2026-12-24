@@ -290,10 +290,10 @@
   const petDose = (mbq, coef) => (mbq == null ? PET.mbq : mbq) * (coef == null ? PET.coef : coef);
 
   /* ───────── ch9: doses in plain units ─────────
-     Typical adult effective doses (mSv), recalled from radiology-society and UNSCEAR-style tables; real doses vary
+     Typical adult effective doses (mSv), checked 2026-12-24 against UKHSA (2026-09) and RadiologyInfo (2025-04); real doses vary
      by machine, body size and protocol, often by a factor of two. */
   const EXAMS = {
-    dental: 0.005, limb: 0.001, chest: 0.02, mammo: 0.4, headCT: 2, lowCT: 1.5, chestCT: 7, abdCT: 10,
+    dental: 0.005, limb: 0.001, chest: 0.02, mammo: 0.3, headCT: 2, lowCT: 1.5, chestCT: 7, abdCT: 10,
     pet: petDose(), us: 0, mri: 0
   };
   const BG = 2.4;                 // world-average natural background, mSv per year (UNSCEAR)

@@ -51,16 +51,19 @@
   const E1 = 10000; // kJ per m² per year captured by the algae (teaching number)
   const energyAt = (eff, level) => E1 * Math.pow(eff, level - 1);
   const algaePerTop = (eff, level) => 1 / Math.pow(eff, level - 1); // kJ of algae per kJ at that level
+  const NEED = 5; // kJ per m² per year a level needs to live on (teaching number)
+  const supported = (eff, n) => Array.from({ length: n }, (_, i) => energyAt(eff, i + 1)).filter(v => v >= NEED * (1 - 1e-9)).length;
   function longestChain() { return chains().reduce((a, c) => (c.length > a.length ? c : a), []); }
 
   // ---- step 3: a persistent toxin concentrates up a chain ----
   // To add 1 kg of body a consumer eats 1/eff kg of food; it keeps a fraction `keep` of the toxin in it.
   // Concentration ratio per level = keep / eff.
   const TOX_CHAIN = ['algae', 'zoo', 'fish', 'pike', 'heron'];
-  const C1 = 0.002; // mg per kg in the algae (teaching number)
+  const C1 = 0.002; // mg per kg in the algae at the start (teaching number)
+  const C1_CHOICES = [0.0005, 0.001, 0.002, 0.005, 0.01, 0.02]; // slider in step 3
   const LIMIT = 1; // mg per kg: illustrative warning line
   const toxFactor = (keep, eff) => keep / eff;
-  const toxAt = (keep, eff, level) => C1 * Math.pow(toxFactor(keep, eff), level - 1);
+  const toxAt = (keep, eff, level, c1 = C1) => c1 * Math.pow(toxFactor(keep, eff), level - 1);
 
   // ---- step 4: a four-level chain over time (Lotka–Volterra with self-limited algae) ----
   // dA/dt = A(r(1 − A/K) − a·Z);  dX_i/dt = X_i(e·a·X_{i−1} − m_i − a·X_{i+1})
@@ -122,6 +125,55 @@
     return after.map((v, i) => 100 * v / base[i]);
   }
 
+  // ---- the whole pond web over time (added 2026-12-24, claude-opus-5-6) ----
+  // Teaching numbers: `size` is how much of each species there is, `diet` the shares of its foods. Every consumer
+  // loses `death` of its number per time unit without food, plus `crowd` × its number (crowding).
+  // One unit eaten makes `gain` units of eater. How fast each consumer feeds is not chosen: it is worked out
+  // from the top down so that the complete web is exactly in balance at 100 %.
+  const NET = {
+    size: { algae: 100, weed: 100, zoo: 40, snail: 40, larva: 15, fish: 10, frog: 8, pike: 3, heron: 2 },
+    diet: { zoo: { algae: 1 }, snail: { weed: 0.6, algae: 0.4 }, larva: { zoo: 1 }, fish: { zoo: 0.7, larva: 0.3 }, frog: { larva: 0.5, snail: 0.5 }, pike: { fish: 0.7, frog: 0.3 }, heron: { fish: 0.3, frog: 0.5, pike: 0.2 } },
+    gain: 0.5, death: 0.1, crowd: 0.15, crowdProducer: 1, GONE: 0.01, dt: 0.05, T: 200, T_CUT: 20, DT_OUT: 1
+  };
+  // Interaction table for numbers measured as share of the original: dx_i/dt = x_i (r_i + Σ_j A_ij x_j).
+  const NETM = (function () {
+    const n = IDS.length, ix = id => IDS.indexOf(id), A = Array.from({ length: n }, () => new Array(n).fill(0)), r = new Array(n).fill(0), eaten = new Array(n).fill(0);
+    for (let i = n - 1; i >= 0; i--) { // the species list runs from the bottom of the web to the top, so eaters come first here
+      const s = SPECIES[i], own = s.producer ? NET.crowdProducer : NET.crowd;
+      A[i][i] = -own;
+      if (s.producer) { r[i] = own + eaten[i]; continue; }
+      r[i] = -NET.death;
+      const feed = NET.death + own + eaten[i];
+      s.eats.forEach(f => {
+        const j = ix(f), g = feed * NET.diet[s.id][f], loss = g * NET.size[s.id] / NET.size[f] / NET.gain;
+        A[i][j] += g; A[j][i] -= loss; eaten[j] += loss;
+      });
+    }
+    return { A, r };
+  })();
+  function netDeriv(x) { return x.map((v, i) => { let g = NETM.r[i]; for (let j = 0; j < x.length; j++) g += NETM.A[i][j] * x[j]; return v * g; }); }
+  // Remove one species (id, or null) at T_CUT and keep it out. A species that falls under GONE (1 % of its
+  // original number) counts as died out and is set to exactly 0. Samples are percentages of the original.
+  function simulateWeb(cut, start = null, T = NET.T) {
+    const c = cut ? IDS.indexOf(cut) : -1, h = NET.dt, every = Math.round(NET.DT_OUT / h), steps = Math.round(T / h), nCut = Math.round(NET.T_CUT / h);
+    let x = start ? start.slice() : IDS.map(() => 1); const out = [];
+    const add = (u, k, s) => u.map((v, i) => v + s * k[i]);
+    for (let s = 0; s <= steps; s++) {
+      if (c >= 0 && s >= nCut) x[c] = 0;
+      if (s % every === 0) out.push({ t: s * h, pct: x.map(v => 100 * v) });
+      if (s === steps) break;
+      const k1 = netDeriv(x), k2 = netDeriv(add(x, k1, h / 2)), k3 = netDeriv(add(x, k2, h / 2)), k4 = netDeriv(add(x, k3, h));
+      x = x.map((v, i) => { const w = v + h / 6 * (k1[i] + 2 * k2[i] + 2 * k3[i] + k4[i]); return w < NET.GONE ? 0 : w; });
+    }
+    return out;
+  }
+  // Where the species in `alive` would settle, solved directly from the balance equations (percent).
+  function netBalance(alive) {
+    const ids = alive.map(id => IDS.indexOf(id)), x = solve(ids.map(i => ids.map(j => NETM.A[i][j])), ids.map(i => -NETM.r[i])), out = IDS.map(() => 0);
+    ids.forEach((i, k) => { out[i] = 100 * x[k]; });
+    return out;
+  }
+
   // ---- step 5: who starves when species disappear ----
   // A consumer starves when none of its foods is left. Producers never starve.
   function starved(removed, web = 'full') {
@@ -138,7 +190,7 @@
   }
   function singleRemovalTable(web = 'full') { return IDS.map(id => ({ id, lost: starved([id], web) })); }
 
-  const api = { SPECIES, IDS, byId, edges, foodsOf, eatersOf, chains, levels, E1, energyAt, algaePerTop, longestChain, TOX_CHAIN, C1, LIMIT, toxFactor, toxAt, LV, deriv, equilibrium, SIM, simulate, predicted, starved, singleRemovalTable };
+  const api = { SPECIES, IDS, byId, edges, foodsOf, eatersOf, chains, levels, E1, energyAt, algaePerTop, longestChain, TOX_CHAIN, C1, C1_CHOICES, LIMIT, toxFactor, toxAt, LV, deriv, equilibrium, SIM, simulate, predicted, supported, NEED, NET, NETM, simulateWeb, netBalance, starved, singleRemovalTable };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.FOODWEB_MODEL = api;
 })(typeof window !== 'undefined' ? window : globalThis);

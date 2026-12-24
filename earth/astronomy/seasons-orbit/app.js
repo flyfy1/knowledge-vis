@@ -98,6 +98,7 @@ function stopAnim(name) { const a = anims[name]; if (!a) return; cancelAnimation
 function playLabels() { document.querySelectorAll('.play-year').forEach(b => { b.textContent = anims.year ? t('pause') : t('playYear'); }); }
 function playYear() {
   if (anims.year) { stopAnim('year'); playLabels(); return; }
+  if (S.seen.size >= M.YEAR_DAYS) S.seen = new Set([S.n]); // a year already traced starts again
   const n0 = S.n; let k0 = 0;
   animate('year', 14000, p => {
     const K = Math.min(M.YEAR_DAYS, Math.floor(p * M.YEAR_DAYS));
@@ -232,14 +233,14 @@ function draw2() {
   ctx.save(); ctx.strokeStyle = C.text; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(X0 - w / 2, gy + 14); ctx.lineTo(X0 + w / 2, gy + 14); ctx.stroke(); ctx.restore();
   title(ctx, t('c2a'), 8, 18, W - 16);
   ({ ctx, W, H } = fitCanvas($('c2b'), () => 300));
-  const ch = dateChart(ctx, W, H, { yMin: -30, yMax: 95, yTicks: [-30, 0, 30, 60, 90], yFmt: v => v + '°', title: t('c2b') });
+  const ch = dateChart(ctx, W, H, { yMin: -30, yMax: 95, yTicks: [-30, 0, 30, 60, 90], yFmt: v => fmt(v, 0) + '°', title: t('c2b') });
   nowLine(ctx, ch, n);
   curve(ctx, ch, d => M.noonAltitude(lat, M.declination(d)), { color: C.cyan, lw: 2.2 });
   dot(ctx, ch.x(n), ch.y(h), 6, C.yellow, C.bg);
-  const args = { date: dateText(n), lat: latText(lat), phi: lat, dec: fmt(dec, 2), h: fmt(h, 2) };
+  const args = { date: dateText(n), lat: latText(lat), phi: fmt(lat, 0), dec: fmt(dec, 2), h: fmt(h, 2) };
   if (h <= 0) { $('r2').textContent = t('s2below', args); return; }
   const dir = Math.abs(lat - dec) < 0.005 ? t('dirZ') : t(lat > dec ? 'dirS' : 'dirN');
-  $('r2').textContent = t('s2readout', { ...args, dir, stretch: fmt(1 / Math.sin(h * D2R), 2), pct: fmt(100 * Math.sin(h * D2R), 0) });
+  $('r2').textContent = t('s2readout', { ...args, dir, stretch: fmt(1 / Math.sin(h * D2R), 2), pct: fmt(100 * Math.sin(h * D2R), Math.sin(h * D2R) < 0.0095 ? 1 : 0) });
 }
 
 /* ---------- step 3: day length ---------- */
@@ -272,7 +273,7 @@ function draw3() {
   let lo = 24, hi = 0; for (let d = 1; d <= M.YEAR_DAYS; d++) { const v = f(d); lo = Math.min(lo, v); hi = Math.max(hi, v); }
   const a = { date: dateText(n), lat: latText(lat) };
   const main = dl.kind === 'polarDay' ? t('s3polarDay', a) : dl.kind === 'polarNight' ? t('s3polarNight', a) : t('s3readout', { ...a, len: hm(dl.hours), rise: clock(12 - dl.hours / 2), set: clock(12 + dl.hours / 2) });
-  $('r3').textContent = main + ' ' + t('s3range', { min: hm(lo), max: hm(hi) });
+  $('r3').textContent = main + (document.documentElement.lang === 'en' ? ' ' : '') + (hm(lo) === hm(hi) ? t('s3same') : t('s3range', { min: hm(lo), max: hm(hi) }));
 }
 
 /* ---------- step 4: turn the tilt ---------- */

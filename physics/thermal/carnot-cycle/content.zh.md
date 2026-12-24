@@ -27,6 +27,8 @@ s0k: 是什么
 
 **卡诺循环**是一种理想的、完全可逆的热机循环：从温度为 T<sub>h</sub> 的热源吸热，向温度为 T<sub>c</sub> 的冷源放热。气体依次经过等温膨胀、绝热膨胀、等温压缩、绝热压缩四步，回到起点。它的效率是 **η = 1 − T<sub>c</sub>/T<sub>h</sub>**（温度用开尔文），工作在同样两个温度之间的任何热机都不会比它更高。 {#s0a .explain}
 
+「等温」是温度不变，「绝热」是不与外界交换热量。法国工程师萨迪·卡诺在 1824 年发表了这个想法，他当时想弄清楚：[[why-the-industrial-revolution-started-in-britain#ch7|那个年代的蒸汽机]]最多能从热里得到多少功。 {#s0b .explain}
+
 ::: html step0-3
 stH1: 过程
 stH2: 温度
@@ -50,16 +52,15 @@ st4q: 无
 st4w: 外界对气体做功
 :::
 
-「等温」是温度不变，「绝热」是不与外界交换热量。法国工程师萨迪·卡诺在 1824 年发表了这个想法，他当时想弄清楚：[[why-the-industrial-revolution-started-in-britain#ch7|那个年代的蒸汽机]]最多能从热里得到多少功。 {#s0b .explain}
+先看懂 P–V 图：功怎么读？ {#s0h .sub tag=h3 i18n=text}
 
-先看懂 p–V 图：功怎么读？ {#s0h .sub tag=h3 i18n=text}
-
-气体膨胀时对外做的功 W = ∫P dV，就是曲线下方的面积。恒温（等温）膨胀时 P = nRT/V，面积是 W = nRT·ln(V₂/V₁)。本页取 nR = 1 J/K、V₁ = 1，数字更好读。拖动温度和终点体积，对照公式值与对曲线逐段相加的数值面积。 {#s0e .explain}
+活塞向外移一小段、体积增加 ΔV 时，气体做功 P·ΔV。在图上，这是一条高为 P、宽为 ΔV 的细条。把所有细条加起来，就是曲线下方的面积 W = ∫P dV。恒温（等温）膨胀时 P = nRT/V，面积是 W = nRT·ln(V₂/V₁)。本页取 nR = 1 J/K、V₁ = 1，数字更好读。先只用几条：每条的高度取左边缘处的曲线高度，所以总和偏大。再把细条加多、变窄，看总和怎样逼近公式值。 {#s0e .explain}
 
 ::: html step0-2
 s0cv: 等温膨胀曲线及其下方的阴影面积
 lblT: 温度 T（K）
 lblV2: 终点体积 V₂
+lblN0: 细条的条数
 :::
 
 ## 一次膨胀做的功用完了，怎样才能重复工作？ {#step1 h2=s1t pre=1}
@@ -77,7 +78,7 @@ s1k: 为什么要压回去
 
 ::: html step1-2
 s1cv: 热等温线与冷等温线之间的绿色面积代表净功
-lblTc: 冷源温度 T_c（K）
+lblTc: 冷源温度 T<sub>c</sub>（K）
 :::
 
 ## 怎样用等温和绝热两种过程围成一个闭环？ {#step2 h2=s2t pre=1}
@@ -91,11 +92,11 @@ s2step: "第 2 步 · "
 s2k: 完整的卡诺循环
 :::
 
-<b>这一步回答：卡诺循环的四步是什么？</b>①与热源接触等温膨胀（吸热 Q<sub>h</sub>）；②与外界隔热，绝热膨胀，温度降到 T<sub>c</sub>；③与冷源接触等温压缩（放热 Q<sub>c</sub>）；④隔热绝热压缩，温度回到 T<sub>h</sub>。绝热过程满足 PV<sup>γ</sup> = 常数，γ = 5/3（单原子理想气体）。点“播放”让点沿回路运动，读数显示当前步骤与全程的 Q<sub>h</sub>、Q<sub>c</sub>、W。 {#s2e .explain}
+<b>这一步回答：卡诺循环的四步是什么？</b>把表里的四行画成一个闭环：走红线时气体与热源接触，走青线时与冷源接触；走橙线和紫线时气体与外界隔热，温度只因做功而变。环内的绿色面积就是净功。绝热过程满足 PV<sup>γ</sup> = 常数，γ = 5/3（单原子理想气体）。点“播放”让点沿回路运动，读数显示当前步骤与全程的 Q<sub>h</sub>、Q<sub>c</sub>、W。 {#s2e .explain}
 
 ::: html step2-2
-s2cv: p–V 图上的四段卡诺循环：红等温膨胀、橙绝热膨胀、青等温压缩、紫绝热压缩
-lblTh: 热源温度 T_h（K）
+s2cv: P–V 图上的四段卡诺循环：红等温膨胀、橙绝热膨胀、青等温压缩、紫绝热压缩
+lblTh: 热源温度 T<sub>h</sub>（K）
 lblR: 体积比 V₂/V₁
 play: 播放
 restart: 回到起点
@@ -116,9 +117,10 @@ s3step: "第 3 步 · "
 s3k: 能量账本
 :::
 
-<b>这一步回答：吸来的热 Q<sub>h</sub> 如何分成功和废热？</b>一圈回来内能不变，所以 Q<sub>h</sub> = W + Q<sub>c</sub>。红条是吸热，绿条是输出的功，青条是排给冷源的热，二者合起来正好等于红条。因为 Q<sub>h</sub> = T<sub>h</sub>·ln r，Q<sub>c</sub> = T<sub>c</sub>·ln r，两者之比只取决于温度之比。拖动 T<sub>h</sub> 与 T<sub>c</sub>。 {#s3e .explain}
+<b>这一步回答：吸来的热 Q<sub>h</sub> 如何分成功和废热？</b>一圈回来内能不变，所以 Q<sub>h</sub> = W + Q<sub>c</sub>。红条是吸热，绿条是输出的功，青条是排给冷源的热，二者合起来正好等于红条。理想气体的内能只取决于温度，等温过程中内能不变，吸的热全部变成功，所以 Q<sub>h</sub> 就是第 0 步的面积公式。记体积比 V₂/V₁ 为 r。因为 Q<sub>h</sub> = T<sub>h</sub>·ln r，Q<sub>c</sub> = T<sub>c</sub>·ln r，两者之比只取决于温度之比。先拖体积比：冲程越大，三根条一起变长，效率却不动。再拖动 T<sub>h</sub> 与 T<sub>c</sub>。 {#s3e .explain}
 
 ::: html step3-2
+lblR3: 体积比 V₂/V₁
 s3cv: 吸热、输出功与排热三条能量条
 :::
 
@@ -136,7 +138,7 @@ s4k: 效率上限
 <b>这一步回答：效率能不能做到 100%？</b>η = W/Q<sub>h</sub> = 1 − T<sub>c</sub>/T<sub>h</sub>（温度用开尔文）。冷源越冷、热源越热，效率越高；要到 100%，T<sub>c</sub> 必须是绝对零度。第二定律还说：工作在同样两个温度之间的任何热机，效率都不会超过卡诺循环。点三个预设：蒸汽轮机量级、汽车发动机量级、海洋温差发电（温差很小，上限很低）。其中汽车发动机的 900 K 只是粗略取值：气缸里燃气的温度会短暂超过 2000 K。实际机器还有摩擦、散热，达不到这个上限。汽车发动机离这个上限差多少、为什么，见[[how-an-engine-moves-a-car#ch2|《发动机和电动机的工作原理》第 2 章]]。 {#s4e .explain}
 
 ::: html step4-2
-s4cv: 卡诺效率随 T_c/T_h 下降的直线，标出所选工作点
+s4cv: 卡诺效率随冷、热源温度之比下降的直线，标出所选工作点
 preSteam: 蒸汽轮机量级 800→300 K
 preCar: 汽车发动机量级 900→300 K
 preOcean: 海洋温差 300→277 K
@@ -144,35 +146,35 @@ preOcean: 海洋温差 300→277 K
 
 ::: strings
 lblArea: 功 W
-s0ro: T = {T} K，V₁ = 1 → V₂ = {V2}：公式 W = T·ln(V₂/V₁) = {w} J；对曲线下方 400 条窄条逐段相加 = {n} J。
+s0ro: T = {T} K，V₁ = 1 → V₂ = {V2}：公式 W = T·ln(V₂/V₁) = {w} J。用 {N} 条细条相加得 {n} J，多算了 {d} J。
 lblHotCurve: 热等温线 {T} K
 lblColdCurve: 冷等温线 {T} K
 lblNet: 净功
-s1ro: T_h = 500 K，T_c = {Tc} K，V₂/V₁ = 3：膨胀做功 {wo} J，压缩耗功 {wi} J，净功 {net} J（占膨胀功的 {frac}%）。T_c 等于 T_h 时净功为 0。
+s1ro: T<sub>h</sub> = 500 K，T<sub>c</sub> = {Tc} K，V₂/V₁ = 3：膨胀做功 {wo} J，压缩耗功 {wi} J，净功 {net} J（占膨胀功的 {frac}%）。T<sub>c</sub> 等于 T<sub>h</sub> 时净功为 0。
 procIso1: ① 等温膨胀（吸热）
 procAd1: ② 绝热膨胀（降温）
 procIso2: ③ 等温压缩（放热）
 procAd2: ④ 绝热压缩（升温）
-s2ro: {proc}：T = {T} K，V = {V}，P = {P}。全程：Q_h = {qh} J，Q_c = {qc} J，净功 W = {w} J。
-lblQh: 吸热 Q_h = {v} J
+s2ro: {proc}：T = {T} K，V = {V}，P = {P}（P、V 用相对单位）。全程：Q<sub>h</sub> = {qh} J，Q<sub>c</sub> = {qc} J，净功 W = {w} J。
+lblQh: 吸热 {v} J
 lblW: 功 W = {v} J
-lblQc: 排热 Q_c = {v} J
-lblEff: 效率 W/Q_h = {e}%
-s3ro: T_h = {Th} K，T_c = {Tc} K：Q_h = {qh} J，W = {w} J，Q_c = {qc} J；W + Q_c = {sum} J。效率 W/Q_h = {eta}%，1 − T_c/T_h = {eta2}%。
-axRatio: T_c / T_h
+lblQc: 排热 {v} J
+lblEff: 效率 = 功 ÷ 吸热 = {e}%
+s3ro: V₂/V₁ = {r}，T<sub>h</sub> = {Th} K，T<sub>c</sub> = {Tc} K：Q<sub>h</sub> = {qh} J，W = {w} J，Q<sub>c</sub> = {qc} J；W + Q<sub>c</sub> = {sum} J。效率 W/Q<sub>h</sub> = {eta}%，1 − T<sub>c</sub>/T<sub>h</sub> = {eta2}%。
+axRatio: 冷源温度 ÷ 热源温度
 axEta: 卡诺效率
-s4ro: T_h = {Th} K，T_c = {Tc} K（比值 {q}）：效率上限 {eta}%。要达到 100%，需要 T_c = 0 K。
+s4ro: T<sub>h</sub> = {Th} K，T<sub>c</sub> = {Tc} K（比值 {q}）：效率上限 {eta}%。要达到 100%，需要 T<sub>c</sub> = 0 K。
 lblReverse: 倒转：制冷
 axS: 熵 S
-s6ro: "T_h = {Th} K，T_c = {Tc} K，V₂/V₁ = 2.5：宽度 ΔS = ln 2.5 = {ds} J/K。整块 Q_h = {qh} J，绿色 W = {w} J，青色 Q_c = {qc} J；W/Q_h = {eta}%。"
+s6ro: "T<sub>h</sub> = {Th} K，T<sub>c</sub> = {Tc} K，V₂/V₁ = 2.5：宽度 ΔS = ln 2.5 = {ds} J/K。整块 Q<sub>h</sub> = {qh} J，绿色 W = {w} J，青色 Q<sub>c</sub> = {qc} J；W/Q<sub>h</sub> = {eta}%。"
 barHot: "热源：{v} J/K"
 barCold: "冷源：{v} J/K"
 barTotal: "总计：{v} J/K"
-s7ro: "声称效率 {e}%（卡诺上限 {eta}%）。吸热 1000 J，要做功 W = {w} J、排热 Q_c = {qc} J。总熵变化 {tot} J/K：{verdict}"
+s7ro: "声称效率 {e}%（卡诺上限 {eta}%）。吸热 1000 J，要做功 W = {w} J、排热 Q<sub>c</sub> = {qc} J。总熵变化 {tot} J/K：{verdict}"
 vOver: 不可能，总熵会减少。
 vAt: 正好是可逆极限，也就是卡诺热机。
 vUnder: 可以存在，但浪费了一些功。
-s5ro: 热侧 {Th} K，冷侧 {Tc} K：COP = T_c/(T_h − T_c) = {cop}；搬走 1000 J 的热要做功 {w} J，向热侧放出 {qh} J。
+s5ro: 热侧 {Th} K，冷侧 {Tc} K：COP = T<sub>c</sub>/(T<sub>h</sub> − T<sub>c</sub>) = {cop}；搬走 1000 J 的热要做功 {w} J，向热侧放出 {qh} J。
 :::
 
 ## 卡诺效率怎么算？ {#step6 h2=s6t pre=1}
@@ -202,10 +204,10 @@ ex4: 效率：η = W/Q<sub>h</sub> = 183/458 ≈ 40%，与 1 − 300/500 相同
 
 用熵得到同样的结果 {#s6h3 .sub tag=h3 i18n=text}
 
-可逆循环不改变总[[which-way-reactions-go#ch1|熵]]：热源失去的 Q<sub>h</sub>/T<sub>h</sub>，正好等于冷源得到的 Q<sub>c</sub>/T<sub>c</sub>。例 1 中两者都约为 0.916 J/K。画在温度–熵（T–S）图上，卡诺循环就是一个矩形：等温过程是上下两条水平边，绝热过程是左右两条竖直边。下图的纵轴从绝对零度画起：上边以下的整块面积是 Q<sub>h</sub>，两个温度之间的绿色部分是 W，再往下的青色部分是 Q<sub>c</sub>。绿色占总高度的比例是 (T<sub>h</sub> − T<sub>c</sub>)/T<sub>h</sub>，正好就是效率。 {#s6d .explain}
+热量 Q 在温度 T 下可逆地流入或流出时，熵改变 Q/T：吸热时增加，放热时减少，绝热时不变。可逆循环不改变总[[which-way-reactions-go#ch1|熵]]：热源失去的 Q<sub>h</sub>/T<sub>h</sub>，正好等于冷源得到的 Q<sub>c</sub>/T<sub>c</sub>。例 1 中两者都约为 0.916 J/K。画在温度–熵（T–S）图上，卡诺循环就是一个矩形：等温过程是上下两条水平边，绝热过程是左右两条竖直边。下图的纵轴从绝对零度画起：上边以下的整块面积是 Q<sub>h</sub>，两个温度之间的绿色部分是 W，再往下的青色部分是 Q<sub>c</sub>。绿色占总高度的比例是 (T<sub>h</sub> − T<sub>c</sub>)/T<sub>h</sub>，正好就是效率。 {#s6d .explain}
 
 ::: html step6-2
-s6cv: 从绝对零度画起的卡诺循环温度–熵图：上方绿色矩形是功 W，下方青色矩形是排出的热 Q_c
+s6cv: 从绝对零度画起的卡诺循环温度–熵图：上方绿色矩形是功 W，下方青色矩形是排出的热
 :::
 
 有人声称热机效率很高，怎么判断可不可能？ {#s6h4 .sub tag=h3 i18n=text}
@@ -229,16 +231,16 @@ s5step: "第 5 步 · "
 s5k: 终章 · 倒着转的卡诺
 :::
 
-<b>这一步回答：倒转的热机是什么？</b>箭头反向，循环就成了制冷机：外界做功 W，从冷处吸热 Q<sub>c</sub>，向热处放热 Q<sub>h</sub> = Q<sub>c</sub> + W。衡量好坏的是性能系数 COP = Q<sub>c</sub>/W = T<sub>c</sub>/(T<sub>h</sub> − T<sub>c</sub>)。冷热温差越小，搬同样多的热越省功。读数以搬走 1000 J 的热为例。冰箱、空调、热泵都是这个原理，实际机器达不到理想值。 {#s5e .explain}
+<b>这一步回答：倒转的热机是什么？</b>箭头反向，循环就成了制冷机：外界做功 W，从冷处吸热 Q<sub>c</sub>，向热处放热 Q<sub>h</sub> = Q<sub>c</sub> + W。衡量好坏的是性能系数 COP = Q<sub>c</sub>/W = T<sub>c</sub>/(T<sub>h</sub> − T<sub>c</sub>)。它可以远大于 1，因为热是被搬过去的，不是用功变出来的。冷热温差越小，搬同样多的热越省功。读数以搬走 1000 J 的热为例。冰箱、空调、热泵都是这个原理，实际机器达不到理想值。 {#s5e .explain}
 
 ::: html step5-2
 s5cv: 倒转的卡诺循环，箭头方向相反，代表制冷
-lblThRoom: 外界（热侧）温度 T_h（K）
-lblTcFridge: 箱内（冷侧）温度 T_c（K）
+lblThRoom: 外界（热侧）温度 T<sub>h</sub>（K）
+lblTcFridge: 箱内（冷侧）温度 T<sub>c</sub>（K）
 recapTitle: 回顾
-recap1: 功是 p–V 曲线下的面积；一圈的净功是回路围出的面积。
-recap2: 卡诺循环：等温膨胀、绝热膨胀、等温压缩、绝热压缩；Q_h = W + Q_c。
-recap3: 效率上限 η = 1 − T_c/T_h，倒转后的制冷机性能系数 COP = T_c/(T_h − T_c)。
+recap1: 功是 P–V 曲线下的面积；一圈的净功是回路围出的面积。
+recap2: 卡诺循环：等温膨胀、绝热膨胀、等温压缩、绝热压缩；Q<sub>h</sub> = W + Q<sub>c</sub>。
+recap3: 效率上限 η = 1 − T<sub>c</sub>/T<sub>h</sub>，倒转后的制冷机性能系数 COP = T<sub>c</sub>/(T<sub>h</sub> − T<sub>c</sub>)。
 modelTitle: 模型范围与局限
 modelText: 模型：nR = 1 J/K 的单原子理想气体（γ = 5/3），可逆、无摩擦、无限慢；步骤 1 中两端的竖直连线只是示意。真实热机不可逆，效率低于卡诺上限；预设只取温度量级，不代表具体机器的参数。
 link0: → 热力学：热机效率与第一定律

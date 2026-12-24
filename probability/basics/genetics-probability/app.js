@@ -1,30 +1,413 @@
-(() => {
-  'use strict';
-  const S={zh:{...(typeof STR!=='undefined'&&STR.zh),smRo:(n,p1,p0,f,m)=>`n = ${n}：${n%4?`${n} 不是 4 的倍数，不可能恰好 1/4 是 aa`:`恰好 1/4 是 aa（${n/4} 个）的概率是 ${p1}`}；一个 aa 也没有的概率是 ${p0}。${f?`已模拟 ${f} 窝，平均每窝 ${m} 个 aa，理论平均是 ${n/4}。`:''}`,prob:p=>`${+(p*100).toFixed(1)}%`,splitReadout:(a,b)=>`亲本 A 的配子：${a}；亲本 B 的配子：${b}。每一格的权重 = 两边概率相乘。`,offspringNote:g=>`可能基因型：${g}`,selectedCell:(g,p)=>`你点中了 ${g}：它占 ${p}，先看基因型，再看表型。`,linked:r=>`当前 r = ${r}%：设 A 和 B 在同一条染色体上，亲本型配子（AB、ab）更常见，重组型配子（Ab、aB）合计 ${r}%。`,cond:(n,d,v)=>`保留下来的目标格占 ${n}，证据格占 ${d}，所以条件概率 = ${v}。`},en:{...(typeof STR!=='undefined'&&STR.en),smRo:(n,p1,p0,f,m)=>`n = ${n}: ${n%4?`${n} is not a multiple of 4, so exactly 1/4 aa is impossible`:`the chance that exactly 1/4 are aa (${n/4} of them) is ${p1}`}; the chance of no aa at all is ${p0}. ${f?`${f} batches simulated: on average ${m} aa per batch, against ${n/4} in theory.`:''}`,prob:p=>`${+(p*100).toFixed(1)}%`,splitReadout:(a,b)=>`Parent A gametes: ${a}; Parent B gametes: ${b}. Each cell’s weight is the product of both probabilities.`,offspringNote:g=>`Possible genotypes: ${g}`,selectedCell:(g,p)=>`You selected ${g}: it contributes ${p}. Read genotype first, then phenotype.`,linked:r=>`At r = ${r}%, taking A and B to sit on the same chromosome: parental gametes (AB, ab) are more common; recombinant gametes (Ab, aB) total ${r}%.`,cond:(n,d,v)=>`Target cells cover ${n}; evidence cells cover ${d}; conditional probability = ${v}.`}};
-  let lang=(()=>{try{let v=localStorage.getItem('knowledge-lang');return v==='en'||v==='zh'?v:null}catch(e){return null}})()||((navigator.language||'zh').toLowerCase().startsWith('zh')?'zh':'en');
-  const t=k=>S[lang][k]??S.zh[k]??k,$=id=>document.getElementById(id),pct=p=>t('prob')(p),set=(id,v)=>{const e=$(id);if(e)e.textContent=v};
-  const gametes=g=>{const[a,b]=g.split('');return a===b?[{g:a,p:1}]:[{g:a,p:.5},{g:b,p:.5}]};
-  const canon=(a,b)=>{if(a===b)return a+b;const u=a.toUpperCase();return (a===u||b===u)?u+u.toLowerCase():u.toLowerCase()+u.toLowerCase()};
-  const pheno=g=>g.includes('A')?'A_':'aa';
-  function i18n(){document.documentElement.lang=lang==='zh'?'zh-CN':'en';document.querySelectorAll('[data-i18n]').forEach(e=>{const k=e.dataset.i18n;if(S[lang][k]!=null)e.textContent=S[lang][k]});document.querySelectorAll('[data-i18n-html]').forEach(e=>{const k=e.dataset.i18nHtml;if(S[lang][k]!=null)e.innerHTML=S[lang][k]});document.querySelectorAll('#langToggle button').forEach(b=>b.classList.toggle('on',b.dataset.lang===lang));render();}
-  function stack(id,g){const box=$(id);box.innerHTML='';gametes(g).forEach(x=>{const d=document.createElement('div');d.className='gamete-card';d.innerHTML=`<strong>${x.g}</strong><span>${pct(x.p)}</span>`;box.append(d)})}
-  function bars(id,items){const box=$(id);box.innerHTML='';items.forEach(x=>{const d=document.createElement('div');d.className='bar-row';d.innerHTML=`<span class="bar-label">${x.label}</span><span class="bar-track"><span class="bar-fill" style="width:${x.p*100}%"></span></span><span class="bar-value">${pct(x.p)}</span>`;box.append(d)})}
-  function parentView(){const p1=$('p1').value,p2=$('p2').value;set('p1-card',p1);stack('p1-gametes',p1);stack('p2-gametes',p2);const gs=[];gametes(p1).forEach(a=>gametes(p2).forEach(b=>{const g=canon(a.g,b.g);if(!gs.includes(g))gs.push(g)}));set('offspring-preview',gs.join(' / '));set('s0-preview-note',t('offspringNote')(gs.join(', ')));set('s0-readout',t('splitReadout')(gametes(p1).map(x=>`${x.g} ${pct(x.p)}`).join(', '),gametes(p2).map(x=>`${x.g} ${pct(x.p)}`).join(', ')));$('p1-s1').value=p1;$('p2-s1').value=p2;punnett();}
-  function punnett(){const p1=$('p1-s1').value,p2=$('p2-s1').value,a=gametes(p1),b=gametes(p2),table=$('punnettTable'),counts={AA:0,Aa:0,aa:0},ph={'A_':0,aa:0};table.innerHTML='';const h=document.createElement('tr');h.innerHTML='<th class="corner">×</th>'+a.map(x=>`<th>${x.g}<small>${pct(x.p)}</small></th>`).join('');table.append(h);b.forEach(y=>{const tr=document.createElement('tr');tr.innerHTML=`<th>${y.g}<small>${pct(y.p)}</small></th>`;a.forEach(x=>{const g=canon(x.g,y.g),p=x.p*y.p;counts[g]+=p;ph[pheno(g)]+=p;const td=document.createElement('td');td.dataset.g=g;td.innerHTML=`<span class="geno">${g}</span><span class="chance">${pct(p)}</span>`;td.onclick=()=>{table.querySelectorAll('td').forEach(e=>e.classList.remove('focused'));td.classList.add('focused');set('s1-readout',t('selectedCell')(g,pct(p)))};tr.append(td)});table.append(tr)});bars('genotypeBars',[{label:'AA',p:counts.AA},{label:'Aa',p:counts.Aa},{label:'aa',p:counts.aa}]);bars('phenotypeBars',[{label:lang==='zh'?'显性 A_':'dominant A_',p:ph['A_']},{label:lang==='zh'?'隐性 aa':'recessive aa',p:ph.aa}]);set('ratio-chip',Object.values(counts).map(x=>Math.round(x*4)).join(' : '));set('s1-table-note',`${a.length*b.length} ${lang==='zh'?'个等可能结合':'equally likely combinations'}`);if(!$('s1-readout').textContent)set('s1-readout',lang==='zh'?'点击一个格子，看它怎样进入账本。':'Click a cell to trace it into the ledger.');}
-  // a small batch: k aa among n offspring of Aa x Aa (moved from the Claude Code edition, 2026-12-23)
-  const binom=(n,k)=>{let c=1;for(let i=0;i<k;i++)c=c*(n-i)/(i+1);return c*Math.pow(.25,k)*Math.pow(.75,n-k)};
-  const sim={n:4,f:0,hit:[]},one=p=>p<.0005?'&lt;0.1%':`${(p*100).toFixed(1)}%`;
-  function batch(){const n=+$('sm-n').value;if(n!==sim.n){sim.n=n;sim.f=0;sim.hit=[]}$('sm-nv').value=n;const box=$('smallBars');box.innerHTML='';let sum=0;for(let k=0;k<=n;k++){const p=binom(n,k),h=sim.hit[k]||0;sum+=k*h;const d=document.createElement('div');d.className='bar-row';d.innerHTML=`<span class="bar-label">${k} aa</span><span class="bar-track sm"><span class="bar-fill" style="width:${p*200}%"></span>${sim.f?`<i style="left:${Math.min(100,h/sim.f*200)}%"></i>`:''}</span><span class="bar-value">${one(p)}</span>`;box.append(d)}
-    set('sm-readout',t('smRo')(n,one(binom(n,n/4)),one(binom(n,0)),sim.f,sim.f?(sum/sim.f).toFixed(2):''))}
-  function simulate(){for(let i=0;i<100;i++){let k=0;for(let j=0;j<sim.n;j++)if(Math.random()<.25)k++;sim.hit[k]=(sim.hit[k]||0)+1}sim.f+=100;batch()}
-  const dg=['AB','Ab','aB','ab'];
-  const recomb=r=>{const q=r/100;return{AB:(1-q)/2,ab:(1-q)/2,Ab:q/2,aB:q/2}};
-  function dihybrid(){const r=+$('recombination').value,p=recomb(r),a=dg.map(g=>({g,p:p[g]}));$('recombination-value').value=`${r}%`;set('s2-gamete-note',r===50?t('independent'):t('linked')(r));set('gamete-ratio',a.map(x=>+(x.p*100).toFixed(1)).join(' : '));const gb=$('dihybridGametes');gb.innerHTML='';a.forEach(x=>{const d=document.createElement('div');d.className='gamete-card';d.innerHTML=`<strong>${x.g}</strong><span>${pct(x.p)}</span>`;gb.append(d)});const out={'A_ B_':0,'A_ bb':0,'aa B_':0,'aa bb':0},table=$('dihybridTable');table.innerHTML='';const h=document.createElement('tr');h.innerHTML='<th class="corner">×</th>'+a.map(x=>`<th>${x.g}<small>${pct(x.p)}</small></th>`).join('');table.append(h);a.forEach(y=>{const tr=document.createElement('tr');tr.innerHTML=`<th>${y.g}<small>${pct(y.p)}</small></th>`;a.forEach(x=>{const ga=canon(y.g[0],x.g[0]),gbb=canon(y.g[1],x.g[1]),key=(ga.includes('A')?'A_':'aa')+' '+(gbb.includes('B')?'B_':'bb'),q=y.p*x.p;out[key]+=q;const td=document.createElement('td');td.style.background=`linear-gradient(135deg,rgba(119,225,193,${.08+q*.8}),#14253b)`;td.innerHTML=`<span class="geno">${ga}${gbb}</span><span class="chance">${pct(q)}</span>`;tr.append(td)});table.append(tr)});bars('dihybridBars',[{label:'A_ B_',p:out['A_ B_']},{label:'A_ bb',p:out['A_ bb']},{label:'aa B_',p:out['aa B_']},{label:'aa bb',p:out['aa bb']}]);set('dihybrid-ratio',Object.values(out).map(x=>+(x*16).toFixed(1)).join(' : '));set('s2-readout',r===50?'9/16, 3/16, 3/16, 1/16 → 9:3:3:1':Object.values(out).map(pct).join(' · '));}
-  const cdata={dominant:['AA','Aa'],recessive:['aa'],carrier:['Aa']};
-  function conditional(){const ev=$('evidence').value,target=$('target').value,keep=cdata[ev],tg=target==='hetero'?'Aa':target==='homoDominant'?'AA':'aa',vals=['AA','Aa','Aa','aa'];const box=$('conditionalTokens');box.innerHTML='';vals.forEach(g=>{const d=document.createElement('div'),ok=keep.includes(g),hit=g===tg;d.className=`conditional-token ${ok?'keep':'dim'} ${hit?'target':''}`;d.innerHTML=`<span class="geno">${g}</span><span class="token-prob">${lang==='zh'?(ok?(hit?'目标':'保留'):'筛掉'):(ok?(hit?'target':'kept'):'filtered')}</span>`;box.append(d)});const denom=vals.filter(g=>keep.includes(g)).length,num=vals.filter(g=>keep.includes(g)&&g===tg).length,val=denom?num/denom:0,frac=val===2/3?'2/3':val===1/3?'1/3':val===1?'1':val===0?'0':val.toFixed(2);set('conditionalFormula',`P(${tg} | ${ev==='dominant'?'A_':ev==='recessive'?'aa':'Aa'}) = ${frac}`);set('s3-readout',t('cond')(`${num}/4`,`${denom}/4`,frac));const fs=$('filterSteps');fs.innerHTML='';[['1',lang==='zh'?'先看四个等可能格':'Start with four equally likely cells','AA · Aa · Aa · aa'],['2',lang==='zh'?'应用证据，筛掉不可能的格':'Apply evidence and filter cells',vals.filter(x=>keep.includes(x)).join(' · ')],['3',lang==='zh'?'在新分母里数目标':'Count target under the new denominator',`${num} / ${denom} = ${frac}`]].forEach(x=>{const d=document.createElement('div');d.className='filter-step';d.innerHTML=`<b class="num">${x[0]}</b><div><strong>${x[1]}</strong><span>${x[2]}</span></div>`;fs.append(d)});}
-  const quiz=[{q:{zh:'Aa × Aa 的基因型比例是什么？',en:'What is the genotype ratio for Aa × Aa?'},opts:[['1:2:1','1:2:1',1],['3:1','3:1',0],['9:3:3:1','9:3:3:1',0]],why:{zh:'四个格子里 AA、Aa、Aa、aa。',en:'The four cells are AA, Aa, Aa, aa.'}},{q:{zh:'独立分配时，AaBb 的四种配子各占多少？',en:'Under independent assortment, how common is each AaBb gamete?'},opts:[['25%','25%',1],['50%','50%',0],['75%','75%',0]],why:{zh:'r=50% 时，AB、Ab、aB、ab 各占 1/4。',en:'At r=50%, AB, Ab, aB and ab are each 1/4.'}},{q:{zh:'已知后代呈显性表型，基因型是 Aa 的概率？',en:'Given a dominant phenotype, what is P(genotype = Aa)?'},opts:[['1/2','1/2',0],['2/3','2/3',1],['3/4','3/4',0]],why:{zh:'显性证据保留 AA、Aa、Aa，两个保留格是 Aa，所以是 2/3。',en:'Dominant evidence keeps AA, Aa, Aa; two of the three retained cells are Aa, so 2/3.'}}];let qi=0,score=0,answered=false;
-  function quizRender(){const it=quiz[qi],box=$('quiz-options');set('quiz-progress',`${qi+1} / ${quiz.length}`);set('quiz-score',`${score} / ${qi}`);set('quiz-question',it.q[lang]);box.innerHTML='';set('quiz-feedback','');$('quiz-feedback').className='quiz-feedback';$('quiz-next').hidden=true;answered=false;it.opts.forEach((o,i)=>{const b=document.createElement('button');b.type='button';b.className='quiz-option';b.textContent=o[lang==='zh'?0:1];b.onclick=()=>{if(answered)return;answered=true;box.querySelectorAll('button').forEach(e=>e.disabled=true);b.classList.add(o[2]?'correct':'wrong');if(!o[2])it.opts.forEach((z,j)=>{if(z[2])box.children[j].classList.add('correct')});if(o[2])score++;const f=$('quiz-feedback');f.className=`quiz-feedback ${o[2]?'good':'bad'}`;f.textContent=`${o[2]?t('good'):t('bad')} ${it.why[lang]}`;set('quiz-score',`${score} / ${qi+1}`);if(qi<quiz.length-1)$('quiz-next').hidden=false;else $('lessonFinish').hidden=false};box.append(b)})}
-  function render(){parentView();batch();dihybrid();conditional();quizRender()}
-  function wire(){document.querySelectorAll('#langToggle button').forEach(b=>b.onclick=()=>{lang=b.dataset.lang;try{localStorage.setItem('knowledge-lang',lang)}catch(e){}i18n()});$('p1').onchange=parentView;$('p2').onchange=parentView;$('p1-s1').onchange=punnett;$('p2-s1').onchange=punnett;$('sm-n').oninput=batch;$('sm-sim').onclick=simulate;$('sm-clr').onclick=()=>{sim.f=0;sim.hit=[];batch()};$('recombination').oninput=dihybrid;$('independent-btn').onclick=()=>{$('recombination').value=50;dihybrid()};$('evidence').onchange=conditional;$('target').onchange=conditional;$('quiz-next').onclick=()=>{qi++;quizRender()};const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)document.querySelectorAll('.nav-step').forEach(n=>n.classList.toggle('active',n.dataset.nav===e.target.dataset.step))}),{rootMargin:'-25% 0px -65% 0px'});document.querySelectorAll('.step').forEach(s=>io.observe(s));}
-  wire();i18n();window.GeneticsProbability={binom,gametes,canon,pheno,recomb,cdata};
+'use strict';
+// Genetics & probability lesson, first written as a parallel edition and moved here on 2026-12-24 by claude-opus-5-6. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Numbers in ids and function names (c3, draw5) are those of the old edition; the page's anchors are in content.*.md.
+// Every square, bar, curve and readout comes from window.GENE_MODEL (model.js). Canvas text is
+// limited to panel titles, allele letters, fractions and axis ticks; legends live in the DOM.
+(function () {
+
+const $ = id => document.getElementById(id);
+const M = window.GENE_MODEL;
+const t = (...a) => window.t(...a);
+const supN = n => String(n).replace(/\d/g, c => '⁰¹²³⁴⁵⁶⁷⁸⁹'[c]);
+const C = { cyan: '#67d7f9', orange: '#ffb454', green: '#7ee2a8', pink: '#ff7a93', violet: '#b79cff', white: '#e8edf4', muted: '#9aaabd', grid: '#22303f', axis: '#4a5f78', text: '#e8edf4', bg: '#0d1621', panel: '#152131', grey: '#7d8ca0', ink: '#0a0e14' };
+const PHCOL = { AB: C.violet, Ab: C.pink, aB: C.cyan, ab: C.grey };
+const reduceMotion = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const num = id => Number($(id).value);
+// Trim trailing zeros only when there is a decimal point (toFixed(0) of 90 stays "90").
+const fmt = (v, d = 1) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; let s = v.toFixed(d); if (s.includes('.')) s = s.replace(/0+$/, '').replace(/\.$/, ''); return s; };
+const pct = (p, d = 1) => fmt(p * 100, d) + '%';
+// A chance that would round to 0.0% is not zero: '<0.1%' in a drawing, words in a sentence.
+const small = p => p > 0 && p < 0.0005;
+const pctBar = p => (small(p) ? '<0.1%' : pct(p));
+const pctSay = p => (small(p) ? t('tiny') : pct(p));
+const fs = M.fstr;
+
+function fitCanvas(canvas, heightFor) {
+  const dpr = Math.min(3, window.devicePixelRatio || 1);
+  const width = Math.max(240, canvas.clientWidth || 600);
+  if (!canvas.dataset.h) canvas.dataset.h = canvas.getAttribute('height') || 300;
+  const height = Math.round(heightFor ? heightFor(width) : Number(canvas.dataset.h));
+  canvas.style.height = height + 'px';
+  if (canvas.width !== Math.round(width * dpr) || canvas.height !== Math.round(height * dpr)) {
+    canvas.width = Math.round(width * dpr); canvas.height = Math.round(height * dpr);
+  }
+  const ctx = canvas.getContext('2d');
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.clearRect(0, 0, width, height);
+  ctx.fillStyle = C.bg; ctx.fillRect(0, 0, width, height);
+  return { ctx, W: width, H: height };
+}
+// One-line label that shrinks its font until it fits maxW (never overflows).
+function label(ctx, text, X, Y, maxW, { size = 12, weight = 600, color = C.text, align = 'left', base = 'alphabetic' } = {}) {
+  ctx.save(); ctx.fillStyle = color; ctx.textAlign = align; ctx.textBaseline = base;
+  do { ctx.font = `${weight} ${size}px system-ui,sans-serif`; if (ctx.measureText(text).width <= maxW) break; size -= 0.5; } while (size > 7);
+  ctx.fillText(text, X, Y); ctx.restore();
+}
+function chip(ctx, X, Y, r, letter, { alpha = 1 } = {}) {
+  const dom = letter === letter.toUpperCase();
+  const col = 'Aa'.includes(letter) ? (dom ? C.violet : C.white) : (dom ? C.green : C.orange);
+  ctx.save(); ctx.globalAlpha = alpha; ctx.fillStyle = col; ctx.beginPath(); ctx.arc(X, Y, r, 0, 7); ctx.fill(); ctx.restore();
+  label(ctx, letter, X, Y + 0.5, r * 1.6, { size: Math.round(r * 1.15), weight: 700, color: C.ink, align: 'center', base: 'middle' });
+}
+function rrect(ctx, x, y, w, h, r) { ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath(); }
+function axesY(ctx, P, ticks, yMax, fmtTick) {
+  const y = v => P.b - v / yMax * (P.b - P.t);
+  ctx.save(); ctx.font = '11px system-ui,sans-serif'; ctx.fillStyle = C.muted; ctx.lineWidth = 1;
+  ticks.forEach(v => { ctx.strokeStyle = v === 0 ? C.axis : C.grid; ctx.beginPath(); ctx.moveTo(P.l, y(v)); ctx.lineTo(P.r, y(v)); ctx.stroke(); ctx.textAlign = 'right'; ctx.fillText(fmtTick(v), P.l - 6, y(v) + 4); });
+  ctx.restore(); return y;
+}
+
+/* ---------- shared animation runner (respects reduced motion and hidden pages) ---------- */
+const anims = {};
+function animate(name, ms, frame, done) {
+  stopAnim(name);
+  if (reduceMotion()) { frame(1); if (done) done(); return; }
+  const start = performance.now();
+  const tick = now => { const p = Math.min(1, (now - start) / ms); frame(p); if (p < 1) anims[name] = { id: requestAnimationFrame(tick), frame, done }; else { delete anims[name]; if (done) done(); } };
+  anims[name] = { id: requestAnimationFrame(tick), frame, done };
+}
+function stopAnim(name) { if (anims[name]) { cancelAnimationFrame(anims[name].id); delete anims[name]; } }
+function finishAll() { Object.keys(anims).forEach(k => { const a = anims[k]; cancelAnimationFrame(a.id); delete anims[k]; a.frame(1); if (a.done) a.done(); }); }
+const pressed = (ids, on) => ids.forEach(id => $(id).setAttribute('aria-pressed', id === on));
+
+/* ---------- step 0: segregation, one gamete at a time ---------- */
+const CAP0 = 2000;
+const s0 = { g: 'Aa', seq: [], rand: M.rng(20), slide: 1 };
+function draw0() {
+  const g = s0.g, n = s0.seq.length, nA = s0.seq.filter(a => a === 'A').length, theory = M.gameteProbs(g).A || 0;
+  pressed(['g0AA', 'g0Aa', 'g0aa'], 'g0' + g);
+  $('one0').disabled = $('fifty0').disabled = n >= CAP0;
+  const { ctx, W, H } = fitCanvas($('c0'));
+  label(ctx, t('c0top', { g }), 8, 18, W - 16);
+  // parent cell with its two alleles
+  ctx.save(); ctx.strokeStyle = C.axis; ctx.fillStyle = C.panel; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(48, 74, 34, 0, 7); ctx.fill(); ctx.stroke(); ctx.restore();
+  chip(ctx, 34, 74, 12, g[0]); chip(ctx, 62, 74, 12, g[1]);
+  ctx.save(); ctx.strokeStyle = C.muted; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(88, 74); ctx.lineTo(102, 74); ctx.lineTo(97, 69); ctx.moveTo(102, 74); ctx.lineTo(97, 79); ctx.stroke(); ctx.restore();
+  const x0 = 122, step = 26, slots = Math.max(1, Math.floor((W - x0 - 14) / step) + 1);
+  if (!n) label(ctx, t('c0empty'), x0 - 10, 78, W - x0, { size: 12, weight: 400, color: C.muted });
+  for (let i = 0; i < Math.min(slots, n); i++) {
+    const a = s0.seq[n - 1 - i];
+    const X = i === 0 ? 48 + (x0 - 48) * s0.slide : x0 + i * step;
+    chip(ctx, X, 74, 11, a, { alpha: i === 0 ? 1 : Math.max(0.35, 1 - i * 0.04) });
+  }
+  // running share of A
+  label(ctx, t('c0bot', { theory: pct(theory, 0) }), 8, 148, W - 16);
+  const P = { l: 44, r: W - 12, t: 160, b: H - 30 };
+  const y = axesY(ctx, P, [0, 0.25, 0.5, 0.75, 1], 1, v => Math.round(v * 100) + '%');
+  const xMax = Math.max(20, n), x = v => P.l + v / xMax * (P.r - P.l);
+  ctx.save(); ctx.font = '11px system-ui,sans-serif'; ctx.fillStyle = C.muted; ctx.textAlign = 'center';
+  const stepX = [5, 10, 20, 50, 100, 200, 500, 1000].find(s => s / xMax * (P.r - P.l) >= 44) || 1000;
+  for (let v = 0; v <= xMax + 1e-9; v += stepX) ctx.fillText(String(v), x(v), P.b + 15);
+  ctx.textAlign = 'right'; ctx.fillText(t('axGametes'), P.r, P.b + 28); ctx.restore();
+  ctx.save(); ctx.strokeStyle = C.white; ctx.globalAlpha = 0.7; ctx.setLineDash([5, 4]); ctx.beginPath(); ctx.moveTo(P.l, y(theory)); ctx.lineTo(P.r, y(theory)); ctx.stroke(); ctx.restore();
+  if (n) {
+    ctx.save(); ctx.strokeStyle = C.cyan; ctx.lineWidth = 2; ctx.beginPath(); let cA = 0;
+    s0.seq.forEach((a, i) => { if (a === 'A') cA++; const X = x(i + 1), Y = y(cA / (i + 1)); if (!i) ctx.moveTo(X, Y); else ctx.lineTo(X, Y); });
+    ctx.stroke(); ctx.fillStyle = C.cyan; ctx.beginPath(); ctx.arc(x(n), y(nA / n), 4.5, 0, 7); ctx.fill(); ctx.restore();
+  }
+  $('r0').textContent = n ? t('s0readout', { g, n, nA, na: n - nA, share: pct(nA / n), theory: pct(theory, 0) }) : t('s0readout0', { g, theory: pct(theory, 0), theoryA: pct(1 - theory, 0) });
+}
+function addGametes(k) {
+  for (let i = 0; i < k && s0.seq.length < CAP0; i++) s0.seq.push(M.drawGamete(s0.g, s0.rand));
+}
+
+/* ---------- Punnett square helper ---------- */
+// rows/cols: arrays of gamete strings; cell(i, j, x, y, w, h) draws the body; returns geometry.
+function square(ctx, X, Y, size, rows, cols, cell) {
+  const hb = Math.max(26, Math.min(44, size * 0.16)), cw = (size - hb) / cols.length, ch = (size - hb) / rows.length;
+  const chipR = Math.min(11, hb * 0.3, hb / (rows[0].length * 2.3), cw / (cols[0].length * 2.6));
+  const chips = (str, cx, cy) => { const n = str.length; [...str].forEach((a, q) => chip(ctx, cx + (q - (n - 1) / 2) * chipR * 2.2, cy, chipR, a)); };
+  cols.forEach((g, j) => chips(g, X + hb + (j + 0.5) * cw, Y + hb / 2));
+  rows.forEach((g, i) => chips(g, X + hb / 2, Y + hb + (i + 0.5) * ch));
+  rows.forEach((_, i) => cols.forEach((__, j) => cell(i, j, X + hb + j * cw, Y + hb + i * ch, cw, ch)));
+  ctx.save(); ctx.strokeStyle = C.axis; ctx.lineWidth = 1;
+  for (let j = 0; j <= cols.length; j++) { ctx.beginPath(); ctx.moveTo(X + hb + j * cw, Y + hb); ctx.lineTo(X + hb + j * cw, Y + size); ctx.stroke(); }
+  for (let i = 0; i <= rows.length; i++) { ctx.beginPath(); ctx.moveTo(X + hb, Y + hb + i * ch); ctx.lineTo(X + size, Y + hb + i * ch); ctx.stroke(); }
+  ctx.restore();
+  return { hb, cw, ch };
+}
+
+/* ---------- step 1: monohybrid Punnett square ---------- */
+const s1 = { g1: 'Aa', g2: 'Aa' };
+function layout1(W) {
+  const wide = W >= 620, size = wide ? Math.min(300, W * 0.42) : Math.min(W - 24, 280);
+  if (wide) return { wide, size, sx: 12, sy: 34, bx: 12 + size + 40, by: 34, bw: W - (12 + size + 40) - 14, H: Math.max(34 + size + 14, 290) };
+  const by = 34 + size + 30;
+  return { wide, size, sx: (W - size) / 2, sy: 34, bx: 12, by, bw: W - 26, H: by + 250 };
+}
+function hbars(ctx, X, Y, w, title, items) {
+  label(ctx, title, X, Y, w);
+  const lw = 54, vw = 40, bw = w - lw - vw - 8;
+  items.forEach((it, q) => {
+    const yy = Y + 14 + q * 34;
+    label(ctx, it.name, X, yy + 16, lw - 6, { weight: 600, color: C.text, size: 12 });
+    ctx.fillStyle = '#1b2a3b'; ctx.fillRect(X + lw, yy + 4, bw, 18);
+    ctx.fillStyle = it.color; ctx.fillRect(X + lw, yy + 4, bw * it.v, 18);
+    label(ctx, it.val, X + lw + bw + 8, yy + 17, vw, { weight: 700, size: 12 });
+  });
+}
+function draw1() {
+  pressed(['pa1AA', 'pa1Aa', 'pa1aa'], 'pa1' + s1.g1); pressed(['pb1AA', 'pb1Aa', 'pb1aa'], 'pb1' + s1.g2);
+  const { ctx, W } = fitCanvas($('c1'), W => layout1(W).H), L = layout1(W);
+  const P = M.punnett(s1.g1, s1.g2), X = M.cross(s1.g1, s1.g2);
+  label(ctx, t('c1sq', { g1: s1.g1, g2: s1.g2 }), L.sx, 18, L.wide ? L.size : W - 2 * L.sx);
+  square(ctx, L.sx, L.sy, L.size, P.rows, P.cols, (i, j, x, y, w, h) => {
+    const g = P.cells[i * 2 + j].g, dom = M.dominantShown(g);
+    ctx.fillStyle = dom ? 'rgba(183,156,255,0.32)' : 'rgba(232,237,244,0.16)'; ctx.fillRect(x + 1, y + 1, w - 2, h - 2);
+    label(ctx, g, x + w / 2, y + h / 2 - 2, w - 8, { size: 18, weight: 700, color: dom ? C.violet : C.white, align: 'center' });
+    label(ctx, '1/4', x + w / 2, y + h / 2 + 18, w - 8, { size: 11, weight: 400, color: C.muted, align: 'center' });
+  });
+  hbars(ctx, L.bx, L.by + 12, L.bw, t('c1geno'), X.keys.map(k => ({ name: k, v: X.geno[k].v, val: fs(X.geno[k]), color: M.dominantShown(k) ? C.violet : C.white })));
+  hbars(ctx, L.bx, L.by + 150, L.bw, t('c1pheno'), [{ name: t('purple'), v: X.dom.v, val: fs(X.dom), color: C.violet }, { name: t('white'), v: X.rec.v, val: fs(X.rec), color: C.white }]);
+  const q = k => Math.round(X.geno[k].v * 4);
+  $('r1').textContent = t('s1readout', { g1: s1.g1, g2: s1.g2, gAA: fs(X.geno.AA), gAa: fs(X.geno.Aa), gaa: fs(X.geno.aa), dom: fs(X.dom), rec: fs(X.rec), cAA: q('AA'), cAa: q('Aa'), caa: q('aa'), cdom: Math.round(X.dom.v * 4), crec: Math.round(X.rec.v * 4) });
+}
+
+/* ---------- step 2: a small batch of offspring ---------- */
+const s2 = { hist: [], rand: M.rng(2026) };
+function draw2() {
+  const n = num('n2'), pmf = M.binomPMF(n, 0.25);
+  $('n2v').textContent = String(n);
+  const { ctx, W, H } = fitCanvas($('c2'));
+  label(ctx, t('c2title', { n }), 8, 18, W - 16);
+  const f = s2.hist.length, sim = pmf.map((_, k) => (f ? s2.hist.filter(v => v === k).length / f : 0));
+  const top = Math.max(...pmf, ...sim), yMax = [0.25, 0.5, 0.75, 1].find(v => v >= top + 0.04) || 1;
+  const P = { l: 44, r: W - 12, t: 44, b: H - 44 };
+  const y = axesY(ctx, P, [0, yMax / 2, yMax], yMax, v => Math.round(v * 100) + '%');
+  const slot = (P.r - P.l) / (n + 1), bw = Math.min(46, slot * 0.66);
+  pmf.forEach((p, k) => {
+    const cx = P.l + slot * (k + 0.5);
+    ctx.fillStyle = C.violet; ctx.globalAlpha = 0.85; ctx.fillRect(cx - bw / 2, y(p), bw, P.b - y(p)); ctx.globalAlpha = 1;
+    label(ctx, String(k), cx, P.b + 16, slot, { size: 11, weight: 400, color: C.muted, align: 'center' });
+    if (slot >= 40) label(ctx, pctBar(p), cx, Math.min(y(p), f ? y(sim[k]) - 6 : y(p)) - 6, slot - 2, { size: 11, weight: 600, align: 'center' });
+    if (f) { ctx.fillStyle = C.orange; ctx.strokeStyle = C.bg; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(cx, y(sim[k]), 5, 0, 7); ctx.fill(); ctx.stroke(); }
+  });
+  label(ctx, t('axK'), P.r, P.b + 32, W / 2, { size: 11, weight: 400, color: C.muted, align: 'right' });
+  const top2 = M.modes(pmf), pm = pct(pmf[top2[0]]);
+  const modeTxt = top2.length > 1 ? t('s2modes', { a: top2[0], b: top2[1], pm }) : t('s2mode', { k: top2[0], pm });
+  const quarter = n % 4 === 0 ? t('s2quarter', { k: n / 4, pq: pct(pmf[n / 4]) }) : t('s2noQuarter', { n });
+  const simTxt = f ? t('s2sim', { f, mean: fmt(s2.hist.reduce((a, b) => a + b, 0) / f, 2), th: fmt(n / 4, 2) }) : '';
+  $('r2').textContent = t('s2readout', { n, ns: supN(n), mode: modeTxt, p0: pctSay(pmf[0]), pa: (small(pmf[n]) ? t('tinySep') : ' = ') + pctSay(pmf[n]), quarter, sim: simTxt });
+}
+
+/* ---------- step 3: two genes, 16 cells and the product rule ---------- */
+const s3 = { a: 0, b: 0 };
+const parents3 = () => { const A = M.CROSSES_A[s3.a], B = M.CROSSES_B[s3.b]; return [{ A: A[0], B: B[0] }, { A: A[1], B: B[1] }]; };
+const pname = p => p.A + p.B;
+function draw3() {
+  pressed(['xa0', 'xa1', 'xa2'], 'xa' + s3.a); pressed(['xb0', 'xb1', 'xb2'], 'xb' + s3.b);
+  const [p1, p2] = parents3(), D = M.dihybrid(p1, p2), PR = M.productRule(p1, p2);
+  const sizeFor = W => Math.min(W - 24, 440);
+  let { ctx, W } = fitCanvas($('c3'), W => 30 + sizeFor(W) + 10);
+  const size = sizeFor(W), sx = W >= 620 ? 12 : (W - size) / 2;
+  label(ctx, t('c3sq', { p1: pname(p1), p2: pname(p2) }), sx, 18, W - 2 * sx);
+  square(ctx, sx, 30, size, D.rows, D.cols, (i, j, x, y, w, h) => {
+    const c = D.cells[i * 4 + j];
+    ctx.fillStyle = PHCOL[c.ph]; ctx.globalAlpha = 0.24; ctx.fillRect(x + 1, y + 1, w - 2, h - 2); ctx.globalAlpha = 1;
+    label(ctx, c.gA + c.gB, x + w / 2, y + h / 2 + 5, w - 6, { size: 14, weight: 700, color: C.text, align: 'center' });
+  });
+  $('lg3').innerHTML = M.PHENO.map(k => `<span class="lg"><span class="sw" style="background:${PHCOL[k]}"></span><span>${t('ph' + k)} · ${D.count[k]}/16</span></span>`).join('');
+
+  // area model: x splits by colour, y by shape
+  const aFor = W => Math.min(W - 96, 320);
+  ({ ctx, W } = fitCanvas($('c3b'), W => 54 + aFor(W) + 14));
+  const s = aFor(W), ax = W >= 620 ? 84 : Math.max(80, (W - s) / 2 + 30), ay = 54;
+  label(ctx, t('c3area'), 8, 18, W - 16);
+  const xa = M.cross(p1.A, p2.A), xb = M.cross(p1.B, p2.B);
+  const cols = [['A', xa.dom], ['a', xa.rec]], rows = [['B', xb.dom], ['b', xb.rec]];
+  let cx = ax;
+  cols.forEach(([ca, fa]) => {
+    const w = fa.v * s;
+    if (w > 0) label(ctx, `${t(ca === 'A' ? 'purple' : 'white')} ${fs(fa)}`, cx + w / 2, ay - 8, w - 4, { size: 11, weight: 600, color: ca === 'A' ? C.violet : C.white, align: 'center' });
+    let cy = ay;
+    rows.forEach(([rb, fb]) => {
+      const h = fb.v * s, k = ca + rb;
+      if (w > 0 && h > 0) {
+        ctx.fillStyle = PHCOL[k]; ctx.globalAlpha = 0.45; ctx.fillRect(cx, cy, w, h); ctx.globalAlpha = 1;
+        ctx.strokeStyle = C.bg; ctx.lineWidth = 2; ctx.strokeRect(cx, cy, w, h);
+        if (w > 24 && h > 18) label(ctx, fs(PR[k]), cx + w / 2, cy + h / 2 + 5, w - 6, { size: 14, weight: 700, align: 'center' });
+      }
+      cy += h;
+    });
+    cx += w;
+  });
+  let cy = ay;
+  rows.forEach(([rb, fb]) => {
+    const h = fb.v * s;
+    if (h > 0) label(ctx, `${t(rb === 'B' ? 'round' : 'wrinkled')} ${fs(fb)}`, ax - 8, cy + h / 2 + 4, ax - 14, { size: 11, weight: 600, color: rb === 'B' ? C.green : C.orange, align: 'right' });
+    cy += h;
+  });
+  const prod = M.PHENO.map(k => `${t('ph' + k)} ${fs(k[0] === 'A' ? xa.dom : xa.rec)} × ${fs(k[1] === 'B' ? xb.dom : xb.rec)} = ${fs(PR[k])}`).join(t('listSep'));
+  $('r3').textContent = t('s3readout', { p1: pname(p1), p2: pname(p2), c: M.PHENO.map(k => D.count[k]).join(' : '), prod });
+}
+
+/* ---------- linkage: gametes of AB/ab, and offspring of AB/ab x AB/ab ---------- */
+const PH4 = ['AB', 'Ab', 'aB', 'ab'];
+// Four phenotype bars with the value under independent assortment dashed; sim = simulated counts or null.
+function phenoBars(ctx, P, probs, indep, ticks, yMax, sim) {
+  const y = axesY(ctx, P, ticks, yMax, v => Math.round(v * 100) + '%');
+  const bs = (P.r - P.l) / 4, bw = Math.min(70, bs * 0.6), n = sim ? PH4.reduce((s, k) => s + sim[k], 0) : 0;
+  PH4.forEach((k, q) => {
+    const cx = P.l + bs * (q + 0.5), v = probs[k];
+    ctx.fillStyle = PHCOL[k]; ctx.globalAlpha = 0.85; ctx.fillRect(cx - bw / 2, y(v), bw, P.b - y(v)); ctx.globalAlpha = 1;
+    ctx.save(); ctx.strokeStyle = C.white; ctx.setLineDash([5, 4]); ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(cx - bw / 2 - 5, y(indep[k])); ctx.lineTo(cx + bw / 2 + 5, y(indep[k])); ctx.stroke(); ctx.restore();
+    // the number sits above the bar, or above the dashed line when that would cross it
+    let ly = y(v) - 6; const d = y(indep[k]);
+    if (d > ly - 13 && d < ly + 4) ly = d - 6;
+    label(ctx, pct(v), cx, ly, bs - 4, { size: 12, weight: 700, align: 'center' });
+    label(ctx, t(k[0] === 'A' ? 'purple' : 'white'), cx, P.b + 16, bs - 4, { size: 12, weight: 400, color: C.muted, align: 'center' });
+    label(ctx, t(k[1] === 'B' ? 'round' : 'wrinkled'), cx, P.b + 31, bs - 4, { size: 12, weight: 400, color: C.muted, align: 'center' });
+    if (sim) { ctx.fillStyle = C.orange; ctx.strokeStyle = C.bg; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(cx + bw / 2 + 7, y(sim[k] / n), 5, 0, 7); ctx.fill(); ctx.stroke(); }
+  });
+}
+function draw4() {
+  const r = num('r4') / 100;
+  $('r4v').textContent = pct(r, 0);
+  const { ctx, W, H } = fitCanvas($('c4'));
+  label(ctx, t('c4chrom'), 8, 18, W - 16);
+  const g = M.linkedGametes(r), order = ['AB', 'ab', 'Ab', 'aB'], slot = (W - 16) / 4;
+  order.forEach((k, q) => {
+    const x = 8 + q * slot, rec = k === 'Ab' || k === 'aB';
+    ctx.save(); ctx.fillStyle = rec ? '#25303d' : C.panel; ctx.strokeStyle = rec ? C.grey : C.axis; ctx.lineWidth = 1;
+    rrect(ctx, x + 4, 30, slot - 8, 92, 8); ctx.fill(); ctx.stroke(); ctx.restore();
+    // chromosome: a rod carrying the two alleles
+    const cxm = x + slot / 2;
+    ctx.save(); ctx.fillStyle = '#56708f'; rrect(ctx, cxm - 6, 36, 12, 60, 6); ctx.fill(); ctx.restore();
+    chip(ctx, cxm, 52, 9, k[0]); chip(ctx, cxm, 80, 9, k[1]);
+    label(ctx, pct(g[k]), cxm, 114, slot - 12, { size: 12, weight: 700, color: rec ? C.muted : C.text, align: 'center' });
+  });
+  label(ctx, t('c4bars'), 8, 152, W - 16);
+  const probs = M.selfLinked(r);
+  phenoBars(ctx, { l: 44, r: W - 12, t: 176, b: H - 42 }, probs, M.selfLinked(0.5), [0, 0.25, 0.5, 0.75], 0.85, null);
+  $('rd4').textContent = t('s4readout', { r: pct(r, 0), par: pct(g.AB), rec: pct(g.Ab), pAB: pct(probs.AB, 2), pAb: pct(probs.Ab, 2), paB: pct(probs.aB, 2), pab: pct(probs.ab, 2) });
+}
+
+/* ---------- test cross: AB/ab x aabb, and r read back from simulated offspring ---------- */
+const s6 = { sim: null, rand: M.rng(404) };
+function draw6() {
+  const r = num('r6') / 100, probs = M.testcross(r);
+  $('r6v').textContent = pct(r, 0);
+  const { ctx, W, H } = fitCanvas($('c6'));
+  label(ctx, t('c6bars'), 8, 18, W - 16);
+  phenoBars(ctx, { l: 44, r: W - 12, t: 40, b: H - 42 }, probs, M.testcross(0.5), [0, 0.25, 0.5], 0.62, s6.sim);
+  let sim = t('s6empty');
+  if (s6.sim) { const n = PH4.reduce((s, k) => s + s6.sim[k], 0), k = s6.sim.Ab + s6.sim.aB; sim = t('s6sim', { n, k, obs: pct(k / n) }); }
+  $('rd6').textContent = t('s6readout', { r: pct(r, 0), ratio: PH4.map(k => pct(probs[k])).join(' : '), sim });
+}
+
+/* ---------- step 5: conditional probability and the next generation ---------- */
+const s5 = { ev: 'dom', target: 'Aa', partner: 'aa' };
+const EV = { none: 'ev0', dom: 'ev1', rec: 'ev2' }, EVKEY = { none: 'evNone', dom: 'evDom', rec: 'evRec' };
+function draw5() {
+  pressed(['ev0', 'ev1', 'ev2'], EV[s5.ev]); pressed(['tgAA', 'tgAa', 'tgaa'], 'tg' + s5.target); pressed(['ptaa', 'ptAa'], 'pt' + s5.partner);
+  const R = M.conditional(s5.ev, s5.target), P = M.punnett('Aa', 'Aa');
+  const sizeFor = W => Math.min(W - 24, 280);
+  let { ctx, W, H } = fitCanvas($('c5'), W => 30 + sizeFor(W) + 10);
+  const size = sizeFor(W), sx = W >= 620 ? 12 : (W - size) / 2;
+  label(ctx, t('c5sq'), sx, 18, W - 2 * sx);
+  square(ctx, sx, 30, size, P.rows, P.cols, (i, j, x, y, w, h) => {
+    const c = R.cells[i * 2 + j], dom = M.dominantShown(c.g), hit = c.kept && c.g === s5.target;
+    ctx.globalAlpha = c.kept ? 1 : 0.5;
+    ctx.fillStyle = dom ? 'rgba(183,156,255,0.32)' : 'rgba(232,237,244,0.16)'; ctx.fillRect(x + 1, y + 1, w - 2, h - 2);
+    label(ctx, c.g, x + w / 2, c.kept ? y + h / 2 + 6 : y + h * 0.24, w - 8, { size: 18, weight: 700, color: dom ? C.violet : C.white, align: 'center' });
+    ctx.globalAlpha = 1;
+    if (!c.kept) { ctx.save(); ctx.strokeStyle = C.pink; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(x + 10, y + 10); ctx.lineTo(x + w - 10, y + h - 10); ctx.moveTo(x + w - 10, y + 10); ctx.lineTo(x + 10, y + h - 10); ctx.stroke(); ctx.restore(); }
+    if (hit) { ctx.save(); ctx.strokeStyle = C.orange; ctx.lineWidth = 3; ctx.strokeRect(x + 4, y + 4, w - 8, h - 8); ctx.restore(); }
+  });
+  $('r5').textContent = s5.ev === 'none'
+    ? t('s5readoutNone', { target: s5.target, hit: R.hit, p: fs(R.p) })
+    : t('s5readout', { ev: t(EVKEY[s5.ev]), evs: t(s5.ev === 'dom' ? 'purple' : 'white'), kept: R.kept, target: s5.target, hit: R.hit, p: fs(R.p) });
+
+  // probability tree for the next generation (always starts from a purple offspring)
+  ({ ctx, W, H } = fitCanvas($('c5b')));
+  const NG = M.nextGeneration(s5.partner), partnerName = t(s5.partner === 'aa' ? 'pnAa0' : 'pnAa1');
+  label(ctx, t('c5tree', { partner: partnerName }), 8, 18, W - 16);
+  const rootX = 8, rootW = Math.min(96, W * 0.24), midX = W * 0.36, midW = Math.min(64, W * 0.17), leafX = W * 0.6, leafW = Math.min(110, W * 0.2), prodX = W - 8;
+  const rootY = 140, ys = [86, 196];
+  const box = (x, yy, w, text, col) => { ctx.save(); ctx.fillStyle = C.panel; ctx.strokeStyle = col; ctx.lineWidth = 1.5; rrect(ctx, x, yy - 16, w, 32, 8); ctx.fill(); ctx.stroke(); ctx.restore(); label(ctx, text, x + w / 2, yy + 4, w - 8, { size: 12, weight: 700, color: col, align: 'center' }); };
+  ctx.save(); ctx.strokeStyle = C.axis; ctx.lineWidth = 1.5;
+  ys.forEach(yy => { ctx.beginPath(); ctx.moveTo(rootX + rootW, rootY); ctx.lineTo(midX, yy); ctx.moveTo(midX + midW, yy); ctx.lineTo(leafX, yy); ctx.stroke(); });
+  ctx.restore();
+  box(rootX, rootY, rootW, t('treeRoot'), C.violet);
+  NG.branches.forEach((b, q) => {
+    const yy = ys[q];
+    box(midX, yy, midW, b.g, C.violet);
+    // on the outer side of the branch, clear of the line at every width
+    label(ctx, fs(b.w), (rootX + rootW + midX) / 2 - 5, (rootY + yy) / 2 + (q ? 16 : -7), 40, { size: 12, weight: 700, color: C.orange, align: 'right' });
+    box(leafX, yy, leafW, `${t('white')} ${fs(b.white)}`, C.white);
+    label(ctx, `= ${fs(b.path)}`, prodX, yy + 4, W - leafX - leafW - 14, { size: 13, weight: 700, color: C.cyan, align: 'right' });
+  });
+  const wAA = fs(NG.branches[0].white), wAa = fs(NG.branches[1].white);
+  $('r5b').textContent = t('s5readoutB', { partner: partnerName, wAA, wAa, total: fs(NG.sum) });
+}
+
+// The answer stays on screen in the reader's language after a switch.
+function feedback() { document.querySelectorAll('.quiz-feedback').forEach(o => { if (o.dataset.key) o.textContent = t(o.dataset.key); }); }
+function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); draw6(); draw5(); feedback(); }
+
+function setup() {
+  ['AA', 'Aa', 'aa'].forEach(g => $('g0' + g).addEventListener('click', () => { stopAnim('s0'); s0.g = g; s0.seq = []; s0.slide = 1; draw0(); }));
+  $('one0').addEventListener('click', () => { addGametes(1); s0.slide = 0; draw0(); animate('s0', 450, p => { s0.slide = p; draw0(); }); });
+  $('fifty0').addEventListener('click', () => {
+    const start = s0.seq.length, extra = [];
+    for (let i = 0; i < 50 && start + i < CAP0; i++) extra.push(M.drawGamete(s0.g, s0.rand));
+    s0.slide = 1;
+    animate('s0', 1500, p => { const want = start + Math.round(p * extra.length); while (s0.seq.length < want) s0.seq.push(extra[s0.seq.length - start]); draw0(); });
+  });
+  $('clear0').addEventListener('click', () => { stopAnim('s0'); s0.seq = []; s0.slide = 1; draw0(); });
+
+  ['AA', 'Aa', 'aa'].forEach(g => {
+    $('pa1' + g).addEventListener('click', () => { s1.g1 = g; draw1(); });
+    $('pb1' + g).addEventListener('click', () => { s1.g2 = g; draw1(); });
+  });
+
+  $('n2').addEventListener('input', () => { s2.hist = []; draw2(); });
+  $('sim2').addEventListener('click', () => {
+    const n = num('n2'), batch = Array.from({ length: 100 }, () => M.family(n, s2.rand)), start = s2.hist.length;
+    animate('s2', 1200, p => { const want = start + Math.round(p * 100); while (s2.hist.length < want) s2.hist.push(batch[s2.hist.length - start]); draw2(); });
+  });
+  $('clear2').addEventListener('click', () => { stopAnim('s2'); s2.hist = []; draw2(); });
+  document.querySelectorAll('.quiz').forEach(box => {
+    const q = box.dataset.q, out = box.querySelector('.quiz-feedback');
+    // a new choice clears the verdict on the old one
+    box.addEventListener('change', () => { out.textContent = ''; delete out.dataset.key; delete out.dataset.state; });
+    box.querySelector('.check').addEventListener('click', () => {
+      const choice = box.querySelector('input:checked'), ok = !!choice && choice.value === box.dataset.answer;
+      out.dataset.state = !choice ? 'none' : ok ? 'correct' : 'wrong';
+      out.dataset.key = !choice ? 'pickOne' : ok ? q + 'ok' : q + 'no';
+      out.style.color = ok ? C.green : C.orange;
+      feedback();
+    });
+  });
+
+  [0, 1, 2].forEach(i => { $('xa' + i).addEventListener('click', () => { s3.a = i; draw3(); }); $('xb' + i).addEventListener('click', () => { s3.b = i; draw3(); }); });
+
+  $('r4').addEventListener('input', draw4);
+  $('r6').addEventListener('input', () => { s6.sim = null; draw6(); });
+  $('sim6').addEventListener('click', () => {
+    const add = M.simulateTestcross(num('r6') / 100, 200, s6.rand);
+    s6.sim = s6.sim || { AB: 0, Ab: 0, aB: 0, ab: 0 }; PH4.forEach(k => { s6.sim[k] += add[k]; }); draw6();
+  });
+  $('clear6').addEventListener('click', () => { s6.sim = null; draw6(); });
+
+  ['none', 'dom', 'rec'].forEach(e => $(EV[e]).addEventListener('click', () => { s5.ev = e; draw5(); }));
+  ['AA', 'Aa', 'aa'].forEach(g => $('tg' + g).addEventListener('click', () => { s5.target = g; draw5(); }));
+  $('ptaa').addEventListener('click', () => { s5.partner = 'aa'; draw5(); });
+  $('ptAa').addEventListener('click', () => { s5.partner = 'Aa'; draw5(); });
+
+  const links = [...document.querySelectorAll('.nav-step')], steps = [...document.querySelectorAll('.step')];
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach((l, i) => l.classList.toggle('active', i === steps.indexOf(e.target))); }), { rootMargin: '-25% 0px -60% 0px' });
+    steps.forEach(s => io.observe(s));
+  }
+  let rz = null;
+  window.addEventListener('resize', () => { cancelAnimationFrame(rz); rz = requestAnimationFrame(refresh); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) finishAll(); });
+  initLang();
+  document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+  window.addEventListener('langchange', refresh);
+  refresh();
+}
+
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup); else setup();
 })();

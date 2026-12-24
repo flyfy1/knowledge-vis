@@ -245,7 +245,7 @@
    "from": "doppler-effect",
    "links": [
     {
-     "from": "step2",
+     "from": "step7",
      "to": "ch4"
     }
    ]

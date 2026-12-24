@@ -72,7 +72,7 @@ function cross(ctx, v, seat, color, alpha = 1) {
 /* ---------- small bar chart with a "+k" row ---------- */
 // values: array for x = first..; shows bars, a row of increments above, ticks on the left.
 function barChart(ctx, rect, values, o) {
-  const P = { l: rect.L + 30, r: rect.R - 6, t: rect.T + 34, b: rect.B - 20 }, n = o.slots;
+  const P = { l: rect.L + 30, r: rect.R - 6, t: rect.T + 42, b: rect.B - 20 }, n = o.slots;
   const step = (P.r - P.l) / n, bw = Math.min(30, step * 0.56), yMax = o.yMax;
   const y = v => P.b - v / yMax * (P.b - P.t), x = i => P.l + step * (i + 0.5);
   ctx.save(); ctx.font = '11px system-ui,sans-serif'; ctx.fillStyle = C.muted; ctx.lineWidth = 1;
@@ -251,10 +251,34 @@ function drawStairs() {
     if (mine) { ctx.fillStyle = i === n - 1 ? C.orange : C.cyan; ctx.fill(); } else { ctx.strokeStyle = C.muted; ctx.lineWidth = 1.6; ctx.stroke(); }
   }
   const sum = Array.from({ length: n }, (_, i) => i + 1).join(' + ') + (n > 1 ? ' = ' + s : '');
-  $('r9txt').textContent = t('r9', { n, s, m: n + 1, p: n * (n + 1), sum });
+  $('r9txt').textContent = t('r9', { n, a: s - n, s, m: n + 1, p: n * (n + 1), sum });
 }
 
-function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); drawStairs(); draw5(); }
+/* ---------- step 7: matchstick chains ---------- */
+const s7 = { shape: 'square' };
+const STICK_COLS = [C.cyan, C.green, C.violet, C.orange];
+function draw7() {
+  const n = num('n7'), list = M.sticks(s7.shape, n), per = M.SHAPES[s7.shape] - 1;
+  $('n7v').textContent = n;
+  ['triangle', 'square', 'hexagon'].forEach(k => $('sh7' + k).setAttribute('aria-pressed', k === s7.shape ? 'true' : 'false'));
+  const { ctx, W, H } = fitCanvas($('c7'));
+  title(ctx, t('c7'), 10, 20, W - 20);
+  const v = fitView({ L: 4, R: W - 4, T: 28, B: H - 4 }, M.row(s7.shape, n), 70);
+  ctx.save(); ctx.lineCap = 'round'; ctx.lineWidth = Math.max(3, Math.min(6, v.s * 0.12));
+  list.forEach(s => {
+    const f = 0.1, A = [s.a[0] + (s.b[0] - s.a[0]) * f, s.a[1] + (s.b[1] - s.a[1]) * f], B = [s.b[0] - (s.b[0] - s.a[0]) * f, s.b[1] - (s.b[1] - s.a[1]) * f];
+    ctx.strokeStyle = s.group === 0 ? C.text : STICK_COLS[(s.group - 1) % STICK_COLS.length];
+    ctx.beginPath(); ctx.moveTo(v.X(A[0]), v.Y(A[1])); ctx.lineTo(v.X(B[0]), v.Y(B[1])); ctx.stroke();
+  });
+  ctx.restore();
+  $('r7').textContent = t(n === 1 ? 'r7one' : 'r7', { n, per, s: list.length });
+  const raw = $('tot7').value.trim(), T = Math.round(Number(raw));
+  if (raw === '' || !(T >= 1 && T <= 9999)) { $('r7b').textContent = t('r7ask'); return; }
+  const b = M.shapesFrom(s7.shape, T);
+  $('r7b').textContent = !b.n ? t('r7few', { t: T, f: per + 1 }) : b.left ? t('r7left', { t: T, n: b.n, u: b.used, l: b.left }) : t('r7fit', { t: T, n: b.n, per });
+}
+
+function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); drawStairs(); draw5(); draw7(); }
 
 function setup() {
   $('n0').addEventListener('input', () => { stopAnim('s0'); s0.shown = Infinity; draw0(); });
@@ -277,6 +301,8 @@ function setup() {
   $('g4').addEventListener('input', draw4);
   $('k5').addEventListener('input', draw5);
   $('n9').addEventListener('input', drawStairs);
+  ['triangle', 'square', 'hexagon'].forEach(k => $('sh7' + k).addEventListener('click', () => { s7.shape = k; draw7(); }));
+  $('n7').addEventListener('input', draw7); $('tot7').addEventListener('input', draw7);
 
   const links = [...document.querySelectorAll('.nav-step')], steps = [...document.querySelectorAll('.step')];
   if ('IntersectionObserver' in window) {

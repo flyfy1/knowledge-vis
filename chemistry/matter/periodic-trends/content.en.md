@@ -17,7 +17,9 @@ nav0: 0 Heat map
 ::: html step0-1
 :::
 
-**Periodic trends** are the regular ways in which the properties of elements change across the periodic table. From left to right along a period, atoms get smaller, while ionisation energy (also spelled ionization energy) and electronegativity rise. From top to bottom of a group, atoms get larger, while ionisation energy and electronegativity fall. Two things drive this: how strongly the nucleus pulls on the outer electrons, and how many electron shells the atom has. {#s0a .explain}
+**Periodic trends** are the regular ways in which the properties of elements change across the periodic table. From left to right along a period (a row), atoms get smaller, it takes more energy to pull an electron off them (**ionisation energy**, also spelled ionization energy), and they pull harder on the electrons they share in a bond (**electronegativity**). Down a group (a column), all three go the other way. Two things drive this: how strongly the nucleus pulls on the outer electrons, and how many electron shells the atom has. {#s0a .explain}
+
+The table gives sizes in picometres (1 pm = 10⁻¹² m) and energies in kilojoules per mole of atoms (kJ/mol). {#s0u .explain}
 
 ::: html step0-3
 foH1: "Property"
@@ -44,7 +46,7 @@ These are general rules for the main-group elements. Step 1 shows the small dips
 
 Paint a property onto the periodic table {#s0h .sub tag=h3 i18n=text}
 
-This step answers: are element properties on the periodic table patternless? Below are the main-group elements of the first four periods (groups 1–2 and 13–18; transition metals are left out). Brighter means a larger value. Three properties: **atomic radius** r (covalent radius, how "big" the atom is, in pm = 10⁻¹² m); **first ionisation energy** IE₁ (the energy needed to remove one outermost electron from a gas-phase atom; larger means harder to lose an electron; kJ/mol); **electronegativity** χ (Pauling scale, an atom's ability to pull electrons in a bond, unitless; noble gases do not bond, so no value is given and they show grey). Click an element or drag the slider to read the numbers. {#s0e .explain}
+This step answers: are element properties on the periodic table patternless? Below are the main-group elements of the first four periods (groups 1–2 and 13–18; transition metals are left out). Brighter means a larger value. Three properties: **atomic radius** r (covalent radius: half the distance between the nuclei of two bonded atoms of the same element, in pm); **first ionisation energy** IE₁ (the energy needed to remove one outermost electron from a gas-phase atom; larger means harder to lose an electron; kJ/mol); **electronegativity** χ (Pauling scale, an atom's ability to pull electrons in a bond, unitless; noble gases rarely bond, so no value is given here and they show grey). Click an element or drag the slider to read the numbers. {#s0e .explain}
 
 ::: html step0-2
 s0o: Click the three property buttons in turn: watch which way the brightness grows along each row (period) and down each column (group); for instance, is the brightest corner for r on the same side as those for IE₁ and χ?
@@ -94,7 +96,7 @@ nav1: 1 Along a period
 ::: html step1-1
 :::
 
-This step answers: how does the property change from left to right along a period? In the plot the horizontal axis is the element (ordered by group) and the vertical axis is the chosen property; the three lines are periods 2, 3 and 4 (the period picked by the slider is drawn thick). The overall trend: radius shrinks while ionisation energy and electronegativity grow. But ionisation energy dips twice in each of these periods (Be→B and N→O in period 2), so it is not strictly monotonic; noble gases have no electronegativity. The readout counts changes between neighbouring elements in the selected period. {#s1e .explain}
+This step answers: how does the property change from left to right along a period? In the plot the horizontal axis is the element (ordered by group) and the vertical axis is the chosen property; the three lines are periods 2, 3 and 4 (the period picked by the slider is drawn thick). The overall trend: radius shrinks while ionisation energy and electronegativity grow. But ionisation energy dips twice in each of these periods, so it is not strictly monotonic; noble gases have no electronegativity. The readout counts changes between neighbouring elements in the selected period. {#s1e .explain}
 
 ::: html step1-2
 s1o: Choose IE₁ and switch the period from 2 to 3 and 4: each line rises overall but with small dips; find between which two elements the dips happen; then choose r and check that it falls through periods 2 and 3 until a small upturn at the noble gas, while in period 4 it levels off near 120 pm from Ga onwards.
@@ -103,6 +105,28 @@ lPer: Period to highlight
 
 ::: strings
 r1: Period {per}, {prop}: from {first} to {last} the value goes {d1}→{d2}; neighbour-to-neighbour decreases {down}, increases {up}.
+:::
+
+Where do the two dips come from? {#s1bh .sub tag=h3 i18n=text}
+
+Within a shell, electrons live in **orbitals**, drawn here as boxes that hold at most two electrons each: one s box and three p boxes. The s box fills first. The p boxes then take one electron each, and only after that do electrons pair up. Move along the period you chose above and watch the orange electron, the one that is removed. {#s1b .explain}
+
+::: html step1-3
+lGrp: Position in the period
+s1c: "The outer shell as boxes: one s box and three p boxes. The orange arrow is the electron that is removed."
+s1c2: "Outer electrons"
+:::
+
+::: strings
+b1: "{name}: IE₁ = {ie} kJ/mol. {why}"
+b1p: "{name}: IE₁ = {ie} kJ/mol, {d} kJ/mol {dir} than {prev}. {why}"
+bMore: more
+bLess: less
+whyFirst: "A single electron in a new shell, far from the nucleus: the easiest one to remove in this period."
+whyNormal: "The electron is in the same kind of box as before, and the nucleus has one more proton."
+whyS2: "The second electron joins the s box; the nucleus has one more proton."
+whyNewP: "This is the first p electron of the period. It has a higher energy than the s electrons, so it comes off more easily."
+whyPair: "The fourth p electron has to share a box. The two electrons repel each other, so one comes off more easily."
 :::
 
 ## Why: more nuclear charge pulls tighter, more shells loosen {#step2 h2=s2t pre=1}
@@ -138,16 +162,19 @@ This step answers: how does a property change from top to bottom of a group? Ele
 From sodium down, the net charge that the outer electron feels hardly changes. By Slater’s rules, sodium has Zeff = 2.2 (worked out in step 6). Potassium (Z = 19) has S = 8 × 0.85 + 10 × 1 = 16.8, so its Zeff is also 2.2: the 8 extra protons are cancelled by 8 extra inner electrons. What changes is the distance. Potassium’s outer electron is in shell 4 and sodium’s in shell 3; the same net charge pulls more weakly from farther away, so the ionisation energy falls from 496 to 419 kJ/mol. Rubidium, the next one down, again has Zeff = 2.2, and its value is 403 kJ/mol. {#s3d .explain}
 
 ::: html step3-2
-s3o: Choose alkali metals with IE₁: the bars get shorter period by period, matching "easier to lose an electron the lower you go"; switch to halogens with χ: electronegativity falls from F downward; for noble gases with χ there are no values.
+s3o: Choose alkali metals with IE₁: the bars get shorter period by period, matching "easier to lose an electron the lower you go"; switch to halogens with χ: electronegativity falls from F downward; for noble gases with χ there are no values. The line under each bar gives Zeff. Finally choose group 13 with χ: from Al to Ga the value goes up, and Zeff shows why.
 gAlk: Alkali metals Li·Na·K
 gAe: Alkaline earths Be·Mg·Ca
 gHal: Halogens F·Cl·Br
 gNg: Noble gases He·Ne·Ar·Kr
+gG13: Group 13 B·Al·Ga
+gG14: Group 14 C·Si·Ge
+zBar: Zeff
 :::
 
 ::: strings
 pickBtn: Pick {s}
-r3: {grp}, {prop}: {list}; ratio of last to first = {ratio}.
+r3: "{grp}, {prop}: {list}; ratio of last to first = {ratio}. Zeff: {zs}."
 :::
 
 ## Predict and compare: guess with the pattern, then check with data {#step4 h2=s4t pre=1}
@@ -176,9 +203,13 @@ r4n: Not answered yet  (answered {tot}, correct {ok})
 good: Correct
 bad: Wrong
 noteSamePer: Same period; {z} has the larger Z; the trend generally holds here.
-noteSamePerEx: Same period; {z} has the larger Z; but this pair is an exception to the overall trend.
+noteSamePerEx: "Same period, but an exception: {why}"
 noteSameGrp: Same group; {z} is lower in the group; the trend generally holds here.
-noteSameGrpEx: Same group; {z} is lower in the group; but this pair is an exception.
+noteSameGrpEx: "Same group, but an exception: ten 3d electrons come before {z} and screen the nucleus poorly, so its Zeff jumps."
+exP: "{z} loses its period’s first p electron, which comes off more easily."
+exPair: "in {z} the electron shares a p box with another one, so it comes off more easily."
+exNg: "{z} is a noble gas; it forms no ordinary bonds, so its radius is only an estimate."
+exTiny: "the radii differ by only 1 pm, less than the uncertainty of such values."
 noteNone: Different period and different group: no simple rule, only data.
 :::
 

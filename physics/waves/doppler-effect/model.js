@@ -23,6 +23,8 @@
 
   // Arrival time of crest k at a fixed point (xL, yL): emission time + travel time.
   function arrivalAt(f, c, v, k, xL, yL) { const tk = k / f; return tk + Math.hypot(xL - v * tk, yL) / c; }
+  // Heard ÷ sent when the source moves at beta = v/c and the listener is at angle theta from its motion, both at the moment of emission.
+  const angleRatio = (beta, theta) => 1 / (1 - beta * Math.cos(theta));
   // All crest arrivals at (xL, yL) with t0 ≤ time ≤ t1 (arrival time grows with k when |v| < c).
   function arrivals(f, c, v, xL, yL, t0, t1) {
     const out = [];
@@ -105,7 +107,7 @@
   // Does any crest reach a point straight ahead of the source before the source does? Only if M < 1.
   function aheadSpacing(M) { return 1 - M; } // in units of λ (still-source wavelength)
 
-  const api = { C_AIR, F0, heard, rings, arrivalAt, arrivals, meanInterval, intervals, arrivalsMovingListener, laneCrests,
+  const api = { C_AIR, F0, heard, angleRatio, rings, arrivalAt, arrivals, meanInterval, intervals, arrivalsMovingListener, laneCrests,
     emissionTime, passBy, passByNumeric, reflect, speedFromBeat, echoLane, echoArrivals, machAngle, aheadSpacing };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.DOPPLER_MODEL = api;

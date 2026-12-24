@@ -56,11 +56,30 @@ play: Play air parcels
 reset: Reset
 :::
 
-**How does a temperature difference become wind?** Warm air is puffier than cold air, so the same amount of air makes a taller column. High up, at any given height, the pressure is therefore higher on the warm side, and air flows from warm to cold. That lowers the pressure at the ground on the warm side, so near the ground the wind blows from cold to warm and closes the loop. Each extra 1 °C in the column lifts the 500 hPa level by about 20 m. {#s1a .explain}
+**How does a temperature difference become wind?** Warm air is puffier than cold air, so the same amount of air makes a taller column. High up, at any given height, the pressure is therefore higher on the warm side, and air flows from warm to cold. That lowers the pressure at the ground on the warm side, so near the ground the wind blows from cold to warm and closes the loop. {#s1a .explain}
+
+Try it: warm one side and watch the pressure tilt {#s1ph .sub tag=h3 i18n=text}
+
+The figure compares air over the sea with air over the land. Air pressure is given in hectopascals (hPa): about 1000 at the ground, and less the higher you go. Each line joins the heights where the two sides have the same pressure; the bright one is 500 hPa, with half of the air below it. Both sides start with equal pressure at the ground. {#s1p .explain}
+
+::: html step1-4
+s1pcv: Lines of equal pressure over sea and land; they lie higher on the warmer side, and arrows show the loop of air
+s1pn: Numbers at the right are pressures in hPa. The tilt of the lines is drawn 3 times too large; the readout has the true heights.
+dt7Lbl: Land warmer than sea by (°C, average of the whole column)
+:::
+
+What to try: at 0 every line is level, and nothing pushes the air. Make the land warmer: the lines rise over the land and sink over the sea, more the higher you look. Each 1 °C of difference puts the 500 hPa line about 20 m higher over the land than over the sea. Then make the land colder: the tilt reverses, and so does the loop. Many coasts go through both every day, with a **sea breeze** off the water by day and a **land breeze** toward it at night. {#s1pt .explain}
+
+::: strings
+axKm: height (km)
+s1pw: "Land {d} °C warmer: 500 hPa lies at {zl} m over the land and {zs} m over the sea, {dz} m higher on the land side. High up, air flows from land to sea; along the ground the wind blows from sea to land, as in a sea breeze."
+s1pc: "Land {d} °C colder: 500 hPa lies at {zl} m over the land and {zs} m over the sea, {dz} m lower on the land side. High up, air flows from sea to land; along the ground the wind blows from land to sea, as in a land breeze."
+s1p0: "Equally warm: 500 hPa lies at {zl} m on both sides. All lines are level, so there is no push and no loop."
+:::
 
 How much heat does the circulation move? {#s1h .sub tag=h3 i18n=text}
 
-If air and sea carried no heat at all, the equator would be more than a hundred degrees warmer than the poles. Drag the transport strength, which lumps winds and ocean currents together, and watch the temperature curve flatten. {#s1b .explain}
+If air and sea carried no heat at all, the equator would be more than a hundred degrees warmer than the poles. Drag the transport strength, which lumps winds and ocean currents together, and watch the temperature curve flatten. Transport is given in petawatts (PW); 1 PW is 10¹⁵ watts. {#s1b .explain}
 
 ::: html step1-3
 s1cvb: Annual-mean temperature from the equator to the pole; the stronger the transport, the flatter the curve; the grey dashed line is the case with no transport
@@ -74,7 +93,7 @@ s1rob: "D = {D}: equator {eq} °C, pole {po} °C, a gap of {gap} °C. Poleward t
 s1rob0: "D = 0: each latitude has to balance on its own. Equator {eq} °C, pole {po} °C, a gap of {gap} °C."
 :::
 
-At about D = 0.6 both the gap and the transport come close to the real Earth, where observations give a peak of roughly 5 to 6 PW in each hemisphere (1 PW is 10¹⁵ watts). The global average does not change with D, because transport only shifts heat from low to high latitudes. This is a simplified model that knows only latitude and does not say whether winds or ocean currents do the carrying. {#s1c .explain}
+At about D = 0.6 both the gap and the transport come close to the real Earth, where observations give a peak of roughly 5 to 6 PW in each hemisphere. Between the equator and about 35° the Earth absorbs more heat than it gives off to space; beyond that it gives off more than it absorbs. The transport peaks near 35° because all the surplus has joined it by then. The global average does not change with D, because transport only shifts heat from low to high latitudes. This is a simplified model that knows only latitude and does not say whether winds or ocean currents do the carrying. {#s1c .explain}
 
 ::: strings
 pause: Pause
@@ -116,7 +135,7 @@ s2step: "Step 2 · "
 s2k: Coriolis deflection
 :::
 
-<b>This step answers: how does Earth’s spin bend the wind?</b> Spin deflects moving air to the right in the northern hemisphere and to the left in the southern, with strength proportional to f = 2Ω sin φ (Ω ≈ 7.292×10⁻⁵ s⁻¹ is the spin rate). At the equator f = 0, so there is no deflection. Cyan is the direction the pressure push alone would give; orange is the deflected wind. Below 30° and above 60° the push along the ground is toward the equator; between them it is toward the pole, for the reason step 3 gives. {#s2e .explain}
+<b>This step answers: how does Earth’s spin bend the wind?</b> Spin deflects moving air to the right in the northern hemisphere and to the left in the southern, with strength proportional to f = 2Ω sin φ (Ω ≈ 7.292×10⁻⁵ s⁻¹ is the spin rate). At the equator f = 0, so there is no deflection. Cyan is the direction the pressure push alone would give; orange is the deflected wind. Below 30° and above 60° the push along the ground is toward the equator, as in the single loop of step 1. Between them it is toward the pole, because on the real Earth that loop breaks into three and the middle one turns the other way (step 3 draws all three). The spin itself takes about 24 hours; see [[day-night-rotation#step4|which way the Earth turns]]. {#s2e .explain}
 
 ::: html step2-2
 s2cv: Arrows showing the pressure-driven direction and the deflected wind at the chosen latitude
@@ -182,8 +201,9 @@ w_offshore: wind blows from land to sea
 w_calm: weak wind
 summerMon: summer monsoon
 winterMon: winter monsoon
-calmMon: transition season
-s4ro: Month {m}: land minus sea {d} K (toy value) → {wind} ({mon}).
+calmMon: land and sea are about equally warm
+axAnom: difference from its own yearly average (°C)
+s4ro: "{m}: land {l} °C, sea {s} °C from their yearly averages; land minus sea {d} °C → {wind} ({mon}). Over the year the land's coldest and warmest times differ by {la} °C, and it is warmest in {lp}; the sea's differ by {sa} °C, and it is warmest in {sp}."
 wet: wet
 dry: dry
 k_wet: rainy
@@ -192,28 +212,10 @@ k_mid: in between
 s5ro: Latitude {lat}°, shift {s}°: wetness index {wi} (schematic 0–1) → {kind}.
 :::
 
-## Why does the wind at a coast reverse with the seasons? {#step4 h2=s4t pre=1}
+## How strong is the Coriolis effect, and how far does the Hadley cell reach? {#step6 h2=s6t pre=1}
 
 ::: strings
-nav4: 4 Monsoon
-:::
-
-::: html step4-1
-s4step: "Step 4 · "
-s4k: Monsoon
-:::
-
-<b>This step answers: how does land–sea contrast decide the wind direction?</b> Land warms and cools faster than the sea: wind and waves stir the top few tens of metres of water, which all absorb heat together, while on land only a thin surface layer takes part. In summer the land is hotter, its air rises, surface pressure drops and the wind blows from sea to land (summer monsoon); in winter it reverses. The wind is also deflected on its way, so South Asia’s summer monsoon arrives from the southwest and its winter monsoon from the northeast. The small curve below is the land-minus-sea difference (a toy sinusoid peaking in July, as in the northern hemisphere). Drag the month: the arrows change direction and length with the difference. {#s4e .explain}
-
-::: html step4-2
-s4cv: Coastline cross-section with surface and upper-level wind arrows and the yearly temperature-difference curve
-monLbl: Month
-:::
-
-## How strong is the Coriolis effect? {#step6 h2=s6t pre=1}
-
-::: strings
-nav6: Worked example
+nav6: 3 Worked example
 :::
 
 Worked examples {#s6k .step-kicker i18n=text}
@@ -242,6 +244,63 @@ ex6: "At 60°: u = 465 × 0.75 / 0.5 ≈ 697 m/s"
 
 On average, real upper winds near 30° blow at only a few tens of metres per second. Long before it could reach the values above, the fast westerly flow becomes unstable and breaks into the travelling highs and lows of middle latitudes, which take over the job of carrying heat poleward. That is why the Hadley cell ends near 30°, and why a fast westerly **jet stream** blows high above its edge. {#s6d .explain}
 
+What if Earth spun faster or slower? {#q8 .sub tag=h3 i18n=text}
+
+::: html step6-3
+quizPrompt: "First a guess: if Earth spun half as fast, with a 48-hour day and nothing else changed, what would happen to the edge of the Hadley cell?"
+quizA: It would stay near 30°
+quizB: It would move toward the pole, to about twice the latitude
+quizC: It would move toward the equator, to about half the latitude
+quizCheck: Check
+:::
+
+Now try it. The orange loop is the Hadley cell, seen from the side between the equator and the pole. In the shaded part, storms carry the heat instead. {#s6e .explain}
+
+::: html step6-4
+s6cv: Side view from the equator to the pole; the Hadley cell is a loop whose edge moves with the length of the day and the temperature gap
+dayLbl: Length of the day (hours)
+gapLbl: Equator–pole gap without transport (°C)
+:::
+
+The faster the spin, the sooner air moving poleward reaches the extreme winds of example 2, and the narrower the cell. The figure uses an estimate by Held and Hou (1980) for a layer of air 10 km deep: the width is inversely proportional to the spin rate and proportional to the square root of the temperature gap there would be without transport. With a 24-hour day and the gap of about 120 °C from step 1, the edge lands near 32°, close to the real one near 30°. {#a8 .explain}
+
+What to try: a 12-hour day halves the width, to about 16°. Then go back to 24 hours and move the gap from 40 to 160 °C. That is four times the gap, yet the edge only moves from 18° to 36°, twice as far: that is the square root. Past about 45° the formula shows only the trend, so the loop is dashed there. {#s6f .explain}
+
+::: strings
+pole1: pole
+realEdge: real edge, about 30°
+s6ro: "{h}-hour day, gap {g} °C: the estimate puts the edge of the Hadley cell at about {e}°."
+s6rof: "{h}-hour day, gap {g} °C: the estimate gives about {e}°. That is past 45°, so take it only as “much wider than today”."
+s6rop: "{h}-hour day, gap {g} °C: the estimate runs past the pole. The formula no longer holds; all it says is that a single cell could reach very high latitudes."
+quizPick: Choose an answer first.
+quizOk: "Right. Half the spin means twice the width: the estimate goes from about {a}° to about {b}°. So far from the equator it is only a rough guide, but the direction is clear."
+quizNo: "Not quite. On a slower Earth the air starts with less eastward speed, so the winds of example 2 are weaker and the air can get farther. Set the day to 48 hours in the figure below."
+:::
+
+## Why does the wind at a coast reverse with the seasons? {#step4 h2=s4t pre=1}
+
+::: strings
+nav4: 4 Monsoon
+:::
+
+::: html step4-1
+s4step: "Step 4 · "
+s4k: Monsoon
+:::
+
+<b>This step answers: how does land–sea contrast decide the wind direction?</b> Land warms and cools faster than the sea: wind and waves stir the top few tens of metres of water, which all absorb heat together, while on land only a thin surface layer takes part. In summer the land is hotter, its air rises, surface pressure drops and the wind blows from sea to land (summer monsoon); in winter it reverses. The wind is also deflected on its way, so South Asia’s summer monsoon arrives from the southwest and its winter monsoon from the northeast. The curves show a coast at 20° N. Each gives the temperature above or below that surface’s own yearly average, worked out from the sunlight it takes in and the heat it loses. {#s4e .explain}
+
+::: html step4-2
+s4cv: Coastline cross-section with wind arrows, and the yearly temperature curves of land and sea
+s4n: "Top: the wind at the coast. Bottom: red is land, violet is sea; the dashed line marks the month."
+monLbl: Month
+depLbl: Depth of sea that warms together (m)
+:::
+
+What to try: drag the month through the year. The land is warmest in July, soon after the strongest sunlight; the sea 50 m deep changes by less than 2 °C either way and is warmest only in September. Then make the sea shallower. At 10 m it swings by almost 8 °C either way, and the July difference drops from 24.4 to 20.8 °C. At 1 m it stores no more heat than the land does in this model: the curves coincide, so there is no difference to drive a wind in any month. The same Sun shines on both, so it is the difference in stored heat that makes the monsoon. {#s4t2 .explain}
+
+The model has no clouds, evaporation or winds to carry heat away, so its land swings far more than real land does. Trust only the direction of the wind and the order of events (land first, sea later). The months are rough: here the wind turns in April, while the summer monsoon normally reaches the southern tip of India around 1 June. {#s4t3 .explain}
+
 ## Why do deserts and rainforests sit at particular latitudes? {#step5 h2=s5t pre=1}
 
 ::: strings
@@ -253,7 +312,7 @@ s5step: "Step 5 · "
 s5k: Finale
 :::
 
-<b>This step answers: how do the wind belts decide where it rains?</b> Rising air cools into cloud and rain (equator, 60°); sinking air warms and dries (30°, the poles). The “wetness index” below is only a schematic cosine, not climate data. Drag “seasonal shift” to move the wet bands north or south as a rough picture of the tropical rain belt following the Sun. {#s5e .explain}
+<b>This step answers: how do the wind belts decide where it rains?</b> Rising air cools and its vapour turns into cloud and rain (equator, 60°; see [[water-cycle#step1|how clouds form]]); sinking air warms and dries (30°, the poles). The “wetness index” below is only a schematic cosine, not climate data. Drag “seasonal shift” to move the wet bands north or south as a rough picture of the tropical rain belt following the Sun. {#s5e .explain}
 
 ::: html step5-2
 s5cv: Schematic wetness index against latitude with the chosen latitude marked
@@ -263,7 +322,7 @@ recap1: Uneven heating → temperature contrast → circulation: rising at the e
 recap2: Coriolis deflection from spin twists north–south flow into trade winds, westerlies and polar easterlies, and splits one loop into three cells.
 recap3: Land–sea contrast reverses the monsoon with the season; rising belts are wet and sinking belts are dry.
 modelTitle: Scope and limits of the model
-modelText: This is an idealised Earth without continents. The toy relations show direction and trend, not observations. Real circulation also depends on terrain, land–sea layout, latent heat, jet streams and eddies, and the real rain-belt shift is far more complex than the schematic here.
+modelText: This is an idealised Earth without continents. Its simple relations show direction and trend, not observations. Real circulation also depends on terrain, land–sea layout, latent heat, jet streams and eddies, and the real rain-belt shift is far more complex than the schematic here.
 link0: → Seasons & Orbit: how the overhead Sun moves north and south
 link1: → Climate Energy Ledger: how latitude changes the heating
 link2: → Latitude & Longitude: how latitude is measured
@@ -280,10 +339,6 @@ Questions and common mistakes {#s7k .step-kicker i18n=text}
 Why are there three cells instead of one? {#q1 .sub tag=h3 i18n=text}
 
 Because Earth spins fast. Example 2 shows that a single cell reaching the pole would need impossibly fast winds. The Hadley and polar cells are driven directly by warm air rising and cold air sinking. The Ferrel cell between them is different: it is an average left behind by the storms of middle latitudes, and it runs in the opposite sense. {#a1 .explain}
-
-What if Earth spun faster or slower? {#q8 .sub tag=h3 i18n=text}
-
-The faster the spin, the narrower the Hadley cell. An estimate by Held and Hou (1980) makes its width inversely proportional to the spin rate and proportional to the square root of the equator–pole temperature gap there would be without transport. With the gap of about 120 °C from step 1 and a layer of air 10 km deep, it gives about 32°, close to the real edge near 30°. With a 12-hour day it would shrink to about 16°; with a 48-hour day it would reach well into higher latitudes, where the estimate shows only the trend. {#a8 .explain}
 
 What is the ITCZ? {#q2 .sub tag=h3 i18n=text}
 

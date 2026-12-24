@@ -47,3 +47,13 @@ Sources opened: NOAA facts on latitude and longitude, Google Maps help (order an
 Read: both languages against each other and against the model, and every readout of every control on the live site at 1280 and 390 px (no console errors, no overflow; the same text at both widths).
 Corrected: "Quito (on the equator)" while the readout says 0.2° S; "0° N"; the Chinese text put every parallel's centre above the Earth's centre and made parallels shorter "towards the north" (both only true of the northern half); the heading asks what time it is in London and New York at noon in Beijing but only solar time was given (clock times added).
 Recomputed without a difference: all four city pairs, seven degree lengths, 40.689° and 74.044°.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+| Loss or fault | Now |
+|---|---|
+| Orange peel pulled into a rectangle | restored in step 2 (peel.js); it now shows that the peel keeps area but slants shapes, which the two projections above do not teach |
+| Choosing any two cities | restored in step 3; the table keeps four fixed pairs |
+| "Every flat map trades off shape, area and distance" | restored in step 2 |
+| Second opening paragraph repeated the definitions of the first | shortened to what is new: angles from the centre, parallels, meridians, the agreement on Greenwich |
+| Distance worked out as degrees × 111.2 km | covered by the text under the city table |

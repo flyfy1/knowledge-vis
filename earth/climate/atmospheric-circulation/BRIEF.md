@@ -43,3 +43,27 @@ Example 1 and 2 recomputed and confirmed. Fixed: step 2 asks about wind blowing 
 ## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
 
 Step 2 drew a definite wind at 30 and 60 degrees, where step 3 speaks of a boundary. It now draws no arrows there and says why.
+
+## 2026-12-24 what the edition merge had dropped (Claude Code, claude-opus-5-6; self-check only)
+
+The retired edition (`variants/claude-code/atmospheric-circulation/` at a1ba43d2c) was compared with this page again. This replaces the "Not borrowed" line of 2026-12-23.
+
+| Loss | Outcome |
+|---|---|
+| Lab: how far the Hadley cell reaches (day length, temperature gap) | restored after example 2, with question `q8`, which moved there from the Q&A |
+| Lab: mixed-layer monsoon (month, sea depth) | restored as step 4's own figure; it replaces the toy sinusoid, so the page has one set of July numbers |
+| Its "play one year" button | left out because the month slider shows the same |
+| Lab: pressure surfaces over sea and land | restored under `s1a` |
+| Lab: angular momentum by latitude | covered by example 2 (134 and 697 m/s) |
+| Text: surplus inside about 35°, deficit beyond | restored in `s1c` |
+| Quiz: a 48-hour day | restored, placed before the lab and before `a8`, which answer it |
+| Lab: absorbed against emitted heat, surplus and deficit shaded | text only, the row above |
+| Links to water-cycle#step1 and day-night-rotation#step4 | restored in steps 5 and 2 |
+| Weaker: "for the reason step 3 gives" | step 2 now gives the reason itself |
+| Weaker: worked examples between steps 4 and 5 | moved to follow step 3, which they explain; ids unchanged. The nav label is "3 Worked example", so that the side menu, which numbers chapters from their labels, counts 0, 1, 2, 3, 3, 4, 5 |
+
+- Changed against the old labs: the Hadley lab starts from this page's 120 °C (32°), not 115 °C (31°), and no longer quotes an angular-momentum wind at the edge, which is meaningless beyond the formula's range. The tilt of the pressure lines is drawn 3 times too large, and the page says so. The sea can be made as shallow as the land's 1 m, which removes the monsoon and so shows its cause.
+- Old hint corrected: a 10 m sea shrinks the July difference only a little (24.4 to 20.8 °C); the clear effect is on the sea's own swing (±1.6 to ±7.7 °C).
+- Model limits stated beside the monsoon lab: the land's swing of ±29 °C is far too large, for lack of clouds, evaporation and heat transport.
+- `tests/core.cjs` derives every number in the hints, and checks the seasonal model against a separate hourly integration.
+- A separate agent compared the old and new pages in a browser on 2026-12-24 (both languages, 1280 and 390 px). Its six errors were corrected the same day: what the pressure lines do on each side, how far the months can be trusted, half swings in the Chinese text, a readout that called 45° "past 45°", the case with equal stores, and the menu number.

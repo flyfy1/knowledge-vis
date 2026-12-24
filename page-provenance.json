@@ -45,7 +45,7 @@
       "developer": "Codex",
       "edition": "codex-20261026",
       "kind": "revised",
-      "sourceRevision": "9afb286a2dc5ab870d556c68543ba7288350305a",
+      "sourceRevision": "93cdf69c4b657d7cb8e202f4caec74d9c0cb88d0",
       "scope": {
         "zh": "共振、频率响应与稳态边界说明",
         "en": "Resonance, frequency response and steady-state boundaries"
@@ -89,7 +89,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-lens-20261224",
       "kind": "original",
-      "sourceRevision": "cf7d70e3672dead9e2754dc549663eee2ca9977a",
+      "sourceRevision": "714eba67cf296ca7bf92235d051d37a86d979571",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；成像规律表、透镜公式例题、各节直接答案、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the table of image cases, the lens-formula examples, the direct answers and the questions are new, by claude-opus-5-6"
@@ -97,8 +97,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (a68a6d1c11cc009842281a22d936d82e9ef2c1ed, variants/claude-code/lens/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a table of image cases, worked examples of the lens formula, direct answers and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
       "path": "physics/optics/lens/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)",
-      "previousSourceRevision": "9224e2b6fd39ee3afa0b16999fa6649694a84e13"
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
     },
     "linear-functions": {
       "developer": "Codex",
@@ -132,7 +131,7 @@
       "developer": "Codex",
       "edition": "codex-20261026",
       "kind": "revised",
-      "sourceRevision": "1ad4f50d9cb39d0bfc90e065b13f7c2e9656798d",
+      "sourceRevision": "ea8d8a310abb0c595dae6290d0a12cc21077a54e",
       "scope": {
         "zh": "法线角度、折射和全反射边界",
         "en": "Angles to the normal, refraction and total-reflection boundaries"
@@ -148,7 +147,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-sampling-20261224",
       "kind": "original",
-      "sourceRevision": "221f735042d3d42f52c5ed62cc6ef747a25f4d22",
+      "sourceRevision": "f1817a5faef93f114f3c8b0a139a20fcd846a7f9",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；采样定理的直接答案、听混叠与看摩尔纹的演示（原版主题，重新制作）、采样率选择表、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct answer, the demonstrations of an audible alias and of moiré stripes (subjects of the earlier lesson, rebuilt), the table of sampling rates and the questions are new, by claude-opus-5-6"
@@ -162,7 +161,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-trigonometry-20261223",
       "kind": "original",
-      "sourceRevision": "573c3f7fb27fe9847df163c72cee746ce77f7108",
+      "sourceRevision": "b6c8ce21c6880a568157eefbc9d14ca0aafc88d4",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；单位圆数值表、象限符号表、弧度换算、摩天轮算例和问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the unit circle chart, the table of signs, the conversion of degrees, the Ferris wheel example and the questions are new, by claude-opus-5-6"
@@ -176,7 +175,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-velocity-vt-20261224",
       "kind": "original",
-      "sourceRevision": "8c1e55fd637be693531eb1112da38e99b5a5dabd",
+      "sourceRevision": "9d45806c7d6e8260cd6921bb4ae5ad99b6b6d487",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；定义与例题、图线形状对照表、公交车例题表（加速度与路程）、各节直接答案、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct answer and example, the table of line shapes, the table of the bus trip with its accelerations, the direct answers and the questions are new, by claude-opus-5-6"
@@ -217,7 +216,7 @@
       "developer": "Codex",
       "edition": "codex-teaching-20261026",
       "kind": "revised",
-      "sourceRevision": "ae6931326acc3522baefec7654413ce648a4147b",
+      "sourceRevision": "8d7c9c39f0518bf5ab54101ed82812cf4888c8d7",
       "scope": {
         "zh": "从观察到结冰机制的教学顺序、研究背景与手机对比",
         "en": "Observation-first teaching sequence, research context and mobile comparison"
@@ -334,7 +333,7 @@
       "developer": "Codex",
       "edition": "codex-interference-phase-20261026",
       "kind": "revised",
-      "sourceRevision": "48f8a5b10605a146d327c924fda77e401dd9ffd9",
+      "sourceRevision": "3de5dfe724f6687a7c9be1f4c81fc80c8f9b853c",
       "originalSourceRevision": "29b73a166cf152cd680ec488c3e228449d17ea75",
       "scope": {
         "zh": "连续相位、近抵消判定及图谱连接",
@@ -351,7 +350,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-standing-wave-20261223",
       "kind": "original",
-      "sourceRevision": "7a3479a7cca743d5e9ee1557648d66a229cc1692",
+      "sourceRevision": "60358271bc5bcd822dc308aefe93834f192f2bd3",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；问答中「同为零不等于同相」取自原版（Codex 修订）",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the question about two points both at zero follows the earlier lesson (as revised by Codex)"
@@ -453,7 +452,7 @@
       "developer": "Alberto (Muse)",
       "edition": "muse-linear-transform-20261029",
       "kind": "original",
-      "sourceRevision": "648f262bacac94aac38448797d0c332d1eb4a03f",
+      "sourceRevision": "1b2102fd1c26dffe926851461487f85f9a689ec8",
       "scope": {
         "zh": "从零写出二维线性变换课：网格变形、基向量记账、行列式读面积、可逆与坍缩、组合顺序",
         "en": "Wrote the 2D linear-map lesson from scratch: grid deformation, basis bookkeeping, determinant as area, invertible vs collapsed maps, composition order"
@@ -1243,18 +1242,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/double-slit/index.html"
     },
-    "cc-eye-vision": {
-      "developer": "Claude Code",
-      "edition": "claude-code-eye-vision-20261109",
-      "kind": "original",
-      "sourceRevision": "7f53d5df62a77294f7a54de82dc5bb3e76a11cbb",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《眼睛与眼镜 · 为什么近视要戴凹透镜》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/eye-vision/index.html"
-    },
     "cc-mechanical-energy": {
       "developer": "Claude Code",
       "edition": "claude-code-mechanical-energy-20261109",
@@ -1795,18 +1782,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/cnn-feature-maps/index.html"
     },
-    "cc-activation-energy": {
-      "developer": "Claude Code",
-      "edition": "claude-code-activation-energy-20261109",
-      "kind": "original",
-      "sourceRevision": "a5630b65c4c99e4db34ef987d417f63cd1912570",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《活化能 · 反应要翻过的那座山》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Activation Energy · The Hill a Reaction Has to Climb"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/activation-energy/index.html"
-    },
     "cc-dissolution-saturation": {
       "developer": "Claude Code",
       "edition": "claude-code-dissolution-saturation-20261109",
@@ -2233,8 +2208,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-body-in-balance-20261111",
       "kind": "original",
-      "sourceRevision": "3e90b4bf0dba3326346fe739be61600e3d08c95d",
-      "previousSourceRevision": "70b87727949b671137857e5f12f0e04ab4926c48",
+      "sourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
+      "previousSourceRevision": "21c5ad7c46261c3c42637b2c7c02b67ad0dd1229",
       "scope": {
         "zh": "整篇长文从零编写：负反馈与调定点、发烧、药物半衰期与稳态、酒精的零级代谢、治疗窗、抗生素选择与群体免疫",
         "en": "Whole essay written from scratch: negative feedback and set points, fever, drug half-life and plateaus, zero-order alcohol clearance, the therapeutic window, antibiotic selection and herd immunity"
@@ -2317,8 +2292,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-vaccines-work-20261111",
       "kind": "original",
-      "sourceRevision": "3449e1431fa4935f6849cbc5ff3e9dd294e77b28",
-      "previousSourceRevision": "5bb1a866d36c4790b81dbc76890c0b17c4f92a53",
+      "sourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
+      "previousSourceRevision": "21c5ad7c46261c3c42637b2c7c02b67ad0dd1229",
       "scope": {
         "zh": "整篇长文从零编写：初次与二次免疫应答、防感染与防重症、疫苗效力、病例里的接种者比例、群体免疫所需接种率、保护消退与加强针",
         "en": "Whole essay written from scratch: primary and secondary immune responses, infection versus severe disease, vaccine efficacy, the vaccinated share of cases, the coverage needed for herd immunity, waning and boosters"
@@ -2769,7 +2744,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-kepler-orbits-20261117",
       "kind": "original",
-      "sourceRevision": "d8c2fe74bbd3a98c4a083855b6cf9f13cd2dceb1",
+      "sourceRevision": "3832bc8d85190be2cb90f215ab7c3820b05f0014",
       "scope": {
         "zh": "整课由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-11-17 起取代本地址上的原版；2026-12-23 由 claude-opus-5-6 修订：新增三定律总述、火星算例、八大行星数据表和问答，标题和小标题重写",
         "en": "Whole lesson written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-11-17 it replaces the earlier lesson at this address; revised on 2026-12-23 by claude-opus-5-6: the statement of the three laws, the example for Mars, the table of eight planets and the questions are new, title and headings rewritten"
@@ -2905,7 +2880,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-atoms-stick-together-20261118",
       "kind": "original",
-      "sourceRevision": "80d892f7b82de8821084c053c3b1cb7dd65a1863",
+      "sourceRevision": "03ccf886194d4c594d60672d3695ded2417ab0fa",
       "scope": {
         "zh": "整篇长文从零编写：箱中粒子与动能、H₂⁺ 化学键、往轨道里填电子与休克尔方法、从共价到离子与马德隆常数、能带、分子形状、分子间的弱力与分子动力学、结构决定性质、蛋白质折叠、2026 年 11 月的前沿、看到一样东西时问的四件事",
         "en": "Whole essay written from scratch: a particle in a box and kinetic energy, the H₂⁺ bond, filling orbitals and the Hückel method, from covalent to ionic and the Madelung constant, energy bands, molecular shape, weak forces between molecules and molecular dynamics, structure deciding properties, protein folding, the frontier in November 2026, four questions to ask of a material"
@@ -2913,7 +2888,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-fable-5-2) directly in the Markdown site template; the English text was translated by claude-haiku-5-5; reviewed independently on 2026-11-18 by a second Claude Code instance (claude-fable-5-2). See the page BRIEF.md and specs/reviews/why-atoms-stick-together-review-20261119.md.",
       "path": "chemistry/matter/why-atoms-stick-together/index.html",
       "originalSourceRevision": "351003c0230ce2ca5f99d400317319bc1c8ca8af",
-      "previousSourceRevision": "a9d66d99d477acfe9f1070c5e1ce0f1793b9da35"
+      "previousSourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7"
     },
     "what-quantum-computers-do": {
       "developer": "Claude Code",
@@ -3465,7 +3440,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-which-way-reactions-go-20261202",
       "kind": "original",
-      "sourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
+      "sourceRevision": "f3feab81ab9363f897abebe3f088bb5e5d2c2c70",
       "previousSourceRevision": "0c8188e8e1a4b48d8b6a20c6d7d98d1c6c7afc9d",
       "scope": {
         "zh": "整篇长文从零编写：能量不是裁判；熵是在数排法；向周围借能量要付多少：玻尔兹曼因子；把总熵换成只看系统：吉布斯自由能；每种物质的那一份：化学势；Q、K 和平衡往哪边挪；多快是另一回事；把上坡的反应拖上去：耦合；合成氨：两头都不讨好；混还是不混：相分离；前沿在哪（2026 年 11 月）；收尾：看到一个反应，先问四件事",
@@ -4089,7 +4064,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-exercise-changes-20261210",
       "kind": "original",
-      "sourceRevision": "3e90b4bf0dba3326346fe739be61600e3d08c95d",
+      "sourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
       "scope": {
         "zh": "整篇长文从零编写：运动到底改变了身体什么",
         "en": "Whole essay written from scratch: What Exercise Changes in the Body"
@@ -4098,13 +4073,13 @@
       "path": "health/body/what-exercise-changes/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "255e939b32ed3782c4296280a727d4ef0d46a044"
+      "previousSourceRevision": "1ca5bc852171a69e3b3edff9851bea7b20b41f86"
     },
     "how-to-read-a-medical-study": {
       "developer": "Claude Code",
       "edition": "claude-code-how-to-read-a-medical-study-20261210",
       "kind": "original",
-      "sourceRevision": "3e90b4bf0dba3326346fe739be61600e3d08c95d",
+      "sourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
       "scope": {
         "zh": "整篇长文从零编写：一条健康新闻该信几分",
         "en": "Whole essay written from scratch: How to Read a Medical Study"
@@ -4113,13 +4088,13 @@
       "path": "health/evidence/how-to-read-a-medical-study/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "80d892f7b82de8821084c053c3b1cb7dd65a1863"
+      "previousSourceRevision": "21c5ad7c46261c3c42637b2c7c02b67ad0dd1229"
     },
     "how-we-see-inside-the-body": {
       "developer": "Claude Code",
       "edition": "claude-code-how-we-see-inside-the-body-20261210",
       "kind": "original",
-      "sourceRevision": "b9f2607e2bb261ac24daaef1792776c5ec21f6a9",
+      "sourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
       "scope": {
         "zh": "整篇长文从零编写：X 光、CT、B 超和核磁是怎么看见身体里面的",
         "en": "Whole essay written from scratch: How X-rays, CT, Ultrasound and MRI See Inside the Body"
@@ -4128,7 +4103,7 @@
       "path": "tech/medical/how-we-see-inside-the-body/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "56fc915d494c9e6d2e21cfadaf2a39551062af77"
+      "previousSourceRevision": "21c5ad7c46261c3c42637b2c7c02b67ad0dd1229"
     },
     "why-cooking-times-vary": {
       "developer": "Claude Code",
@@ -4178,7 +4153,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-weight-is-hard-to-lose-20261210",
       "kind": "original",
-      "sourceRevision": "6b981988f33e3d77365e9677fd61e112d34d19f0",
+      "sourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
       "scope": {
         "zh": "整篇长文从零编写：体重为什么难减",
         "en": "Whole essay written from scratch: Why Weight Is Hard to Lose"
@@ -4187,7 +4162,7 @@
       "path": "health/body/why-weight-is-hard-to-lose/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "2dffd2ad7bd43c431bc4178fce708f5f1824ca91"
+      "previousSourceRevision": "1ca5bc852171a69e3b3edff9851bea7b20b41f86"
     },
     "why-we-age": {
       "developer": "Antigravity",
@@ -4198,7 +4173,7 @@
         "zh": "整篇长文从零编写：人为什么会变老",
         "en": "Whole essay written from scratch: Why We Age"
       },
-      "originalAuthorship": "written in zh and en (gemini-4-hydrogen) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md; on 2026-12-23 Claude Code (claude-opus-5-6) corrected one clause on sleep and inflammation in chapter 11 and added two sources (commit d99954710)",
+      "originalAuthorship": "written in zh and en (gemini-4-hydrogen) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md; on 2026-12-23 Claude Code (claude-opus-5-6) corrected one clause on sleep and inflammation in chapter 11 and added two sources (commit d99954710); safety corrections on 2026-12-24 by Claude Code (claude-opus-5-6), commit 21c5ad7c4; safety corrections on 2026-12-24 by Claude Code (claude-opus-5-6), commit 005592486",
       "path": "health/body/why-we-age/index.html",
       "model": "gemini-4-hydrogen",
       "thinking": "thinking medium"
@@ -4212,7 +4187,7 @@
         "zh": "整篇长文从零编写：药是怎么起作用的",
         "en": "Whole essay written from scratch: How Drugs Work"
       },
-      "originalAuthorship": "written in zh and en (gemini-4-hydrogen) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md; one sentence that links to how-bacteria-beat-antibiotics added by a Claude Code registrar session on 2026-12-24 (commit 3449e1431)",
+      "originalAuthorship": "written in zh and en (gemini-4-hydrogen) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md; one sentence that links to how-bacteria-beat-antibiotics added by a Claude Code registrar session on 2026-12-24 (commit 3449e1431); safety corrections on 2026-12-24 by Claude Code (claude-opus-5-6), commit 1ca5bc852; safety corrections on 2026-12-24 by Claude Code (claude-opus-5-6), commit 005592486",
       "path": "health/medicine/how-drugs-work/index.html",
       "model": "gemini-4-hydrogen",
       "thinking": "thinking medium"
@@ -4309,8 +4284,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-the-immune-system-decides-20261223",
       "kind": "original",
-      "sourceRevision": "3449e1431fa4935f6849cbc5ff3e9dd294e77b28",
-      "previousSourceRevision": "5bb1a866d36c4790b81dbc76890c0b17c4f92a53",
+      "sourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
+      "previousSourceRevision": "1ca5bc852171a69e3b3edff9851bea7b20b41f86",
       "scope": {
         "zh": "整篇长文从零编写：免疫系统是怎么工作的？；没见过的病毒，免疫系统怎么认得出？；一百多段基因，怎么造得出上亿种抗体？；免疫系统为什么不攻击自己的身体？；生病时，为什么淋巴结会肿？；抗体为什么会越打越准？；发炎和发烧到底在干什么？；为什么会过敏？；自身免疫病是怎么来的？；免疫学的前沿在做什么？；血常规里的白细胞各在数什么？",
         "en": "Whole essay written from scratch: How does the immune system work?; How does the immune system recognise a new virus?; How can a few genes make billions of antibodies?; Why doesn’t the immune system attack your own body?; Why do lymph nodes swell when you are sick?; Why do antibodies get better over time?; What are inflammation and fever for?; What causes allergies?; What causes autoimmune disease?; What is new in immunology?; What do white blood cell counts measure?"
@@ -4339,8 +4314,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-stress-does-20261223",
       "kind": "original",
-      "sourceRevision": "2bc4d61d344469e75051a04d64ce29dd320177a3",
-      "previousSourceRevision": "d999547106b14e69fd0b2d1847661837d80ff7dc",
+      "sourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
+      "previousSourceRevision": "1ca5bc852171a69e3b3edff9851bea7b20b41f86",
       "scope": {
         "zh": "整篇长文从零编写：人一紧张，身体里先后发生了什么？；皮质醇是怎么把自己关掉的？；有点压力，真的能发挥得更好吗？；长期压力对身体有什么影响？；压力会伤脑子吗？；为什么自己能控制的压力没那么伤人？；同一件事，为什么有人觉得是挑战，有人觉得是威胁？；职位越低，压力越大、身体越差吗？；运动、冥想和朋友，哪个真能减压？；关于压力，哪些说法站住了，哪些没有？；哪种压力该减，哪种可以留？",
         "en": "Whole essay written from scratch: What Happens in Your Body When You're Stressed?; How Does Your Body Turn Cortisol Off?; Does a Little Stress Help You Perform Better?; What Does Chronic Stress Do to Your Body?; Does Stress Damage Your Brain?; Why Is Stress Easier to Bear When You Have Control?; Why Do Some People See a Challenge and Others a Threat?; Do People in Lower-Ranked Jobs Have More Stress and Worse Health?; What Actually Reduces Stress? Exercise, Meditation and Friends Compared; Which Famous Claims About Stress Turned Out to Be Wrong?; Which Stress Should You Cut, and Which Can You Keep?"
@@ -4594,8 +4569,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-sleep-does-20261223",
       "kind": "original",
-      "sourceRevision": "70b87727949b671137857e5f12f0e04ab4926c48",
-      "previousSourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
+      "sourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
+      "previousSourceRevision": "1ca5bc852171a69e3b3edff9851bea7b20b41f86",
       "scope": {
         "zh": "整篇长文从零编写：睡眠分哪几个阶段？；一个睡眠周期是 90 分钟吗？；深度睡眠和快速眼动睡眠有什么区别？；手表测的深度睡眠准吗？；睡觉真的能帮助记忆吗？；睡觉时大脑真的在“洗澡”吗？；每晚只睡六小时，两周后会怎样？；一天睡几个小时最好？深度睡眠要多久才够？；睡得少真的会让人生病、短命吗？；人为什么要睡觉？；睡不好怎么办，什么时候该看医生？",
         "en": "Whole essay written from scratch: What Are the Stages of Sleep?; How Long Is a Sleep Cycle? Is It 90 Minutes?; Deep Sleep vs REM Sleep: What Is the Difference?; How Accurate Are Sleep Trackers?; Does Sleep Help You Remember?; Does Your Brain Really Wash Itself While You Sleep?; What Happens If You Sleep Six Hours a Night for Two Weeks?; How Much Sleep Do You Need, and How Much Deep Sleep?; Does Too Little Sleep Make You Ill or Shorten Your Life?; Why Do We Sleep?; What to Do If You Sleep Badly, and When to See a Doctor"
@@ -4609,7 +4584,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-compound-interest-20261223",
       "kind": "original",
-      "sourceRevision": "0804228fa48629f37248d51a5cfe3b436ec65e85",
+      "sourceRevision": "1804b295020d6798f506d66a75191029b80b252f",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-23 起取代本地址上的原版；平息贷款和每年存钱两部分来自原版（Claude Sonnet）",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-23 it replaces the earlier lesson at this address, from which the flat-rate loan and yearly-saving sections come (Claude Sonnet)"
@@ -4618,13 +4593,13 @@
       "path": "investment/rates/compound-interest/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "73e95831e709ac6f479cef73f025c2661e769478"
+      "previousSourceRevision": "0196134b1edb0d5ecf87055b9bf5d37b4c87b15c"
     },
     "combustion-triangle": {
       "developer": "Claude Code",
       "edition": "claude-code-combustion-triangle-20261223",
       "kind": "original",
-      "sourceRevision": "29292ae468e9a5bf911c380a7356495d36358556",
+      "sourceRevision": "d4245bc4dd0865c7151e6b77d08d8304ed2dc6ea",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；三要素开关、着火点对照和分火种灭火三处的想法来自原版（Claude Sonnet）",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the three-switch triangle, the ignition-point comparison and the kinds-of-fire comparison follow ideas from the earlier lesson (Claude Sonnet)"
@@ -4639,7 +4614,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-sound-waves-20261223",
       "kind": "original",
-      "sourceRevision": "45e29090013cc01f581b27e1d5f467edb03e998b",
+      "sourceRevision": "dc073b670543357ec0fb49eccd5e95fc01d31fa9",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；拍、听觉频段和雷声测距三部分来自原版（Claude Sonnet）的内容",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the beats, hearing-range and thunder parts follow the earlier lesson (Claude Sonnet)"
@@ -4654,7 +4629,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-seismic-waves-20261223",
       "kind": "original",
-      "sourceRevision": "8659cc9c70b9ef85cfdbf86604612cc252314c72",
+      "sourceRevision": "433ca085141bbbb7e8605df8f8d63e4dea45f51e",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；震级一节和读地震图练习取自原版（Claude Sonnet）的内容，重新编写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the magnitude section and the seismogram exercise follow the earlier lesson (Claude Sonnet) and were rewritten"
@@ -4669,7 +4644,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-latitude-longitude-20261223",
       "kind": "original",
-      "sourceRevision": "ca9db42acbc9d0582e8711f1b23a3d899e5870dc",
+      "sourceRevision": "79f87f1735489ca378c22c666a7db8b6ca9a439d",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；城市间大圆距离与地图直线的对比取自原版（Claude Sonnet）的内容，重新计算",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the comparison of real and flat-map distances between cities follows the earlier lesson (Claude Sonnet) and was recomputed"
@@ -4684,7 +4659,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-markov-chains-20261223",
       "kind": "original",
-      "sourceRevision": "0b8ccf0b52ffd7420282d3076d19fdc65528d587",
+      "sourceRevision": "f03dc9e162670956efe2453ccdbdba2fed34d316",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；天气算例和赌徒破产两节取自原版（Claude Sonnet）的内容，重新编写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the weather example and the gambler’s ruin follow the earlier lesson (Claude Sonnet) and were rewritten"
@@ -4699,7 +4674,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-water-cycle-20261223",
       "kind": "original",
-      "sourceRevision": "9a99367e389f41dda96d2fa8f055b815be2f025e",
+      "sourceRevision": "6ed9cf3dd218aceddbf4473b15f447b07b454f35",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；“温度怎样影响水循环”一节取自原版（Claude Sonnet）的题目，重新编写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the section on temperature takes up a question of the earlier lesson (Claude Sonnet) and was rewritten"
@@ -4714,7 +4689,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-seasons-orbit-20261223",
       "kind": "original",
-      "sourceRevision": "d8c2fe74bbd3a98c4a083855b6cf9f13cd2dceb1",
+      "sourceRevision": "133b7e408a32b087140632df31640027184a7728",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；这个地址上原来的一课由 Claude Sonnet 编写，步骤相同",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the earlier lesson at this address, by Claude Sonnet, had the same steps"
@@ -4954,8 +4929,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-a-smartwatch-can-measure-20261223",
       "kind": "original",
-      "sourceRevision": "3e90b4bf0dba3326346fe739be61600e3d08c95d",
-      "previousSourceRevision": "255e939b32ed3782c4296280a727d4ef0d46a044",
+      "sourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
+      "previousSourceRevision": "21c5ad7c46261c3c42637b2c7c02b67ad0dd1229",
       "scope": {
         "zh": "整篇长文从零编写：手表里到底有哪些传感器？；手表背面的绿光是怎么数心跳的？；运动时手表测的心率准吗？；心率变异性是什么，为什么少一拍就全乱了？；手表怎么测血氧？肤色会影响准确度吗？；手表算的卡路里准吗？；手表怎么知道我的压力、睡眠和最大摄氧量？；手表测血压准吗？；手表提醒房颤或高血压，有几成是真的？；还有哪些问题没有答案？；手表的数据该怎么看，什么时候该看医生？",
         "en": "Whole essay written from scratch: What sensors does a smartwatch have?; How does the green light on a watch count heartbeats?; Are smartwatch heart rates accurate during exercise?; What is heart rate variability, and why does one missed beat ruin it?; How does a watch measure blood oxygen, and does skin tone matter?; How accurate are smartwatches for calories burned?; How does a smartwatch measure stress, sleep and VO₂ max?; How does a smartwatch measure blood pressure, and is it accurate?; If a watch warns of AFib or high blood pressure, how often is it right?; What do we still not know about smartwatch data?; How should you read smartwatch data, and when should you see a doctor?"
@@ -5089,7 +5064,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-relativity-20261223",
       "kind": "original",
-      "sourceRevision": "ca9db42acbc9d0582e8711f1b23a3d899e5870dc",
+      "sourceRevision": "4e054c8668ce9a7ae7eb1b7c464dbc6a060b166e",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；两条公设、飞船算例、γ 数值表、双生子和速度相加的直接答案、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the two postulates, the spaceship example, the table of γ, the direct answers on the twins and on adding speeds and the questions are new, by claude-opus-5-6"
@@ -5104,7 +5079,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-logistic-growth-20261223",
       "kind": "original",
-      "sourceRevision": "0804228fa48629f37248d51a5cfe3b436ec65e85",
+      "sourceRevision": "44d8f2c2fcef46fca6500afeb1b6a3d94720bcc9",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；S 形与 J 形对照表、算例、阶段表和问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the comparison of S-curve and J-curve, the worked example, the table of phases and the questions are new, by claude-opus-5-6"
@@ -5113,13 +5088,13 @@
       "path": "biology/ecology/logistic-growth/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "5aa906ce07e5672c176c6e996b8d238ec82b41d7"
+      "previousSourceRevision": "0b8ccf0b52ffd7420282d3076d19fdc65528d587"
     },
     "auction-basics": {
       "developer": "Claude Code",
       "edition": "claude-code-auction-basics-20261223",
       "kind": "original",
-      "sourceRevision": "d17178a2a017dbf09ba15727f1ea088603711987",
+      "sourceRevision": "5193198f9e96ab6aa58a94b5d32f9438a20351b5",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；四种拍卖对照表、五人算例、现实例子和问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the table of four auction types, the five-bidder example, the real cases and the questions are new, by claude-opus-5-6"
@@ -5133,7 +5108,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-equation-balancing-20261223",
       "kind": "original",
-      "sourceRevision": "6de8c136bd3e2f18164418096227c29d3a693ed4",
+      "sourceRevision": "a23fb663bee9ad7d697705ac22f9cc1dea275401",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；铁生锈的最小公倍数例题取自原版（Claude Sonnet）并改写，五步法、常见方程式表和问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the rust example with the lowest common multiple follows the earlier lesson (Claude Sonnet) and was rewritten; the five steps, the table of common equations and the questions are new, by claude-opus-5-6"
@@ -5147,7 +5122,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-atomic-structure-20261223",
       "kind": "original",
-      "sourceRevision": "2b9e2ad5597a16c30917635d93d80d0d6c45fa60",
+      "sourceRevision": "3a5d6dccb283083ce2be46c2293d9c0b09119129",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；三种粒子对照表、前 20 号元素表、同位素、例题和问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the table of the three particles, the table of the first 20 elements, isotopes, the worked examples and the questions are new, by claude-opus-5-6"
@@ -5155,14 +5130,13 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (8ad591fc900164db571776b7e1112108512c538b, variants/claude-code/atomic-structure/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which added a table of the three particles, isotopes, the first 20 elements, worked examples in place of the quiz of the earlier lesson, and questions; self-checked, no independent review yet",
       "path": "chemistry/matter/atomic-structure/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "59dc3b1db5fb648b99a6ffd42cc0bf28c10b9ae3"
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
     },
     "kalman": {
       "developer": "Claude Code",
       "edition": "claude-code-kalman-20261223",
       "kind": "original",
-      "sourceRevision": "ca9db42acbc9d0582e8711f1b23a3d899e5870dc",
+      "sourceRevision": "683249a3a23edba8a13d755fc9d219e90539bff0",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；定义、数值算例、四步手算表、与移动平均和指数平滑的对比（取自原版的内容，重新计算）、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the definition, the worked example, the four steps by hand, the comparison with averaging (a subject of the earlier lesson, computed again) and the questions are new, by claude-opus-5-6"
@@ -5312,8 +5286,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-tap-water-reaches-you-20261224",
       "kind": "original",
-      "sourceRevision": "9a99367e389f41dda96d2fa8f055b815be2f025e",
-      "previousSourceRevision": "8e0a110d6d1d316589d2a007f8834b34dfc97866",
+      "sourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
+      "previousSourceRevision": "21c5ad7c46261c3c42637b2c7c02b67ad0dd1229",
       "scope": {
         "zh": "整篇长文从零编写：自来水从哪里来？；浑水放着，为什么不会自己变清？；砂粒之间的缝那么大，怎么拦得住细菌？；自来水怎么消毒？要加多少氯？；自来水为什么有氯味？；水塔有什么用？高楼怎么供水？；水管为什么会漏，为什么会“砰”地响？；从水厂到水龙头，还会出什么问题？；自来水能直接喝吗？；供水的前沿在哪里？；水发白、发黄、有味，怎么办？",
         "en": "Whole essay written from scratch: Where does tap water come from?; Why doesn’t muddy water clear by itself?; How can sand catch things smaller than its gaps?; How is drinking water disinfected, and how much chlorine is needed?; Why does tap water smell like chlorine?; How do water towers work, and how does water reach tall buildings?; Why do water pipes leak, and why do they bang?; What can go wrong between the plant and the tap?; Is tap water safe to drink?; What is new in water supply?; Why is my tap water cloudy, brown or smelly, and what should I do?"
@@ -5327,7 +5301,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-blackbody-radiation-20261224",
       "kind": "original",
-      "sourceRevision": "6f713e1cb41f1c4bf56ef1c84f8a3e8b93f18821",
+      "sourceRevision": "db93a711344790452c8ef6c712d817a7062ff8b8",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；定义与太阳算例、六种物体的数值表、净散热算例、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the definition, the Sun as a worked example, the table of six objects, the net heat loss and the questions are new, by claude-opus-5-6"
@@ -5341,7 +5315,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-magnetic-force-20261224",
       "kind": "original",
-      "sourceRevision": "2b9e2ad5597a16c30917635d93d80d0d6c45fa60",
+      "sourceRevision": "c1f5fd201c6c168eb15354b5ec98f406eee30cea",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；左手定则、质子算例、四种粒子的数值表、速度选择器（含图）、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the hand rule, the proton worked out, the table of four particles, the velocity selector with its figure and the questions are new, by claude-opus-5-6"
@@ -5349,8 +5323,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (51bac1b0780ff1099ed00b038ea2a0cf7e4c86e8, variants/claude-code/magnetic-force/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added the hand rule, a worked example, a table of four particles, the velocity selector of the earlier lesson with a new figure, and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
       "path": "physics/electromagnetism/magnetic-force/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)",
-      "previousSourceRevision": "dbc486c5e1061265fac877551d104c215b819822"
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
     },
     "density": {
       "developer": "Claude Code",
@@ -5371,7 +5344,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-buoyancy-archimedes-20261224",
       "kind": "original",
-      "sourceRevision": "0d9a46abf05b8374707fd81fa8da1c1402260a63",
+      "sourceRevision": "3e946a492b60daf02f6866ce72873324d7500fa1",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；定义与算例、浸没比例表、各节直接答案、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the definition and example, the table of floating fractions, the direct answers and the questions are new, by claude-opus-5-6"
@@ -5385,7 +5358,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-taylor-series-20261224",
       "kind": "original",
-      "sourceRevision": "0804228fa48629f37248d51a5cfe3b436ec65e85",
+      "sourceRevision": "9593d8b90265e65bf1da658956b0fea44b33c00d",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；定义、sin 0.5 与误差算例、常用展开式表、与傅里叶级数的对比、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the definition, the examples for sin 0.5 and its error, the table of common series, the comparison with Fourier series and the questions are new, by claude-opus-5-6"
@@ -5393,14 +5366,13 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (303209d17c00aa7ca2061396a294d9c633acdbe8, variants/claude-code/taylor-series/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a definition, worked examples, a table of common series, a comparison with Fourier series (a subject of the earlier lesson) and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
       "path": "math/calculus/taylor-series/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)",
-      "previousSourceRevision": "016bba887beed23fad362a7020c6951be9844400"
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
     },
     "meiosis": {
       "developer": "Claude Code",
       "edition": "claude-code-meiosis-20261224",
       "kind": "original",
-      "sourceRevision": "718e0752edf0454a33fff81c7fe2bfd3198a13db",
+      "sourceRevision": "982a1d22b646e1acdb88d640f5213d0dbdf3351a",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；定义与算例、人的细胞各时期数目表、与有丝分裂的对比表、各节直接答案、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the definition and example, the table of counts for a human cell, the comparison with mitosis, the direct answers and the questions are new, by claude-opus-5-6"
@@ -5428,7 +5400,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-day-night-rotation-20261224",
       "kind": "original",
-      "sourceRevision": "112352d431d5c3fc9747e1e4fb22ab11237eae69",
+      "sourceRevision": "167b83bc0b7407b4817c6fa5037ea9c802ad8922",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；直接答案、自转方向与 24 小时和 23 小时 56 分的区别、其他行星的昼夜长度表、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct answer, the section on direction and on 24 h against 23 h 56 min, the table of day lengths on other worlds and the questions are new, by claude-opus-5-6"
@@ -5442,7 +5414,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-polygon-angles-20261224",
       "kind": "original",
-      "sourceRevision": "4f2e95fa4293b034529771d224964eb6047f4197",
+      "sourceRevision": "7566dbf250f910dd9a70b0574d928297d9834339",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；公式的直接答案、四边形、正多边形角度表与反求边数、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct answer with the formula, the quadrilateral, the table of regular polygons with finding the number of sides, and the questions are new, by claude-opus-5-6"
@@ -5456,7 +5428,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-doppler-effect-20261224",
       "kind": "original",
-      "sourceRevision": "188120125952ec3b02b377d42dd48034d4b78081",
+      "sourceRevision": "459cb35fef83624f2c25216f2edfabb06937deb8",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；直接答案、斜向运动与血流测速算例、公式表与例题、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct answer, motion at an angle with the blood-flow example, the table of formulas with examples, and the questions are new, by claude-opus-5-6"
@@ -5470,7 +5442,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-conic-sections-20261224",
       "kind": "original",
-      "sourceRevision": "929988bd900d699f5d20957941312d769036fdd8",
+      "sourceRevision": "b07aa120ffe4e7972887ee82704bdc719623f303",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；四种曲线对照表、看方程认曲线（原版主题，新图与新模型）、例题、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the table of the four curves, naming a curve from its equation (a subject of the earlier lesson, with a new figure and model), the examples and the questions are new, by claude-opus-5-6"
@@ -5484,7 +5456,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-food-web-20261224",
       "kind": "original",
-      "sourceRevision": "139baf6b83c4103ed5eb837c420230934590e46d",
+      "sourceRevision": "07a78cd44b80995f18566b9ef8f71169d7ff106b",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；食物链与食物网的区别、营养级表、能量算例、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the comparison of chain and web, the table of trophic levels, the energy example and the questions are new, by claude-opus-5-6"
@@ -5493,13 +5465,13 @@
       "path": "biology/ecology/food-web/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)",
-      "previousSourceRevision": "9a99367e389f41dda96d2fa8f055b815be2f025e"
+      "previousSourceRevision": "318de8f16a58487c27c680b8f42c4b53e65c2d3f"
     },
     "isomers": {
       "developer": "Claude Code",
       "edition": "claude-code-isomers-20261224",
       "kind": "original",
-      "sourceRevision": "dd1db159f086afcf9536b1ea6d18ceac91697d37",
+      "sourceRevision": "cfae75761319e1a2aff246b0ede80aac73ca3c51",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；类型表、逐个写出异构体的例题、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the table of types, the worked examples that list every isomer and the questions are new, by claude-opus-5-6"
@@ -5513,7 +5485,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-decision-trees-20261224",
       "kind": "original",
-      "sourceRevision": "8f7e6a730c3934a211f524017b0a9f8b247a1281",
+      "sourceRevision": "9ed0034d50c6436b5786ad90184ed994a3ec5b2a",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；熵的直接答案、给新学生分类的图（原版主题，新图）、打网球数据集的完整算例、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct answer on entropy, the figure that classifies a new student (a subject of the earlier lesson, new figure), the full play-tennis example and the questions are new, by claude-opus-5-6"
@@ -5527,7 +5499,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-patterns-sequences-20261224",
       "kind": "original",
-      "sourceRevision": "c0402c216186a0bfdfa4eeac5853c18104f3b1b1",
+      "sourceRevision": "3e70f4157ac23edc0677975bd10a549e69775e24",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；找规律的步骤、点阵台阶图（原版主题，新图）、火柴棒例题、常见规律表、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the steps for finding a rule, the staircase of dots (a subject of the earlier lesson, new figure), the matchstick examples, the table of common patterns and the questions are new, by claude-opus-5-6"
@@ -5541,7 +5513,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-moon-phases-20261224",
       "kind": "original",
-      "sourceRevision": "bdfb4f8e7e54db7389b9a0fe8f704bb171535f47",
+      "sourceRevision": "d6de0947055da3a4f7b4d157b90326b4083edbd2",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；八种月相表、同一面朝地球的图（原版主题，新图）、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the table of eight phases, the figure on the side that always faces us (a subject of the earlier lesson, new figure) and the questions are new, by claude-opus-5-6"
@@ -5555,7 +5527,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-titration-curves-20261224",
       "kind": "original",
-      "sourceRevision": "6b011b3a1425eab260f8401bc8c526bf8ef157d4",
+      "sourceRevision": "cf2d026a87982ff87c4484e06e48f738031618a6",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；pH 数据表、指示剂表、未知浓度练习（原版主题，新图）与例题、四种滴定对比、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the pH table, the indicator table, the unknown-concentration practice (a subject of the earlier lesson, new figure) with its example, the four types of titration and the questions are new, by claude-opus-5-6"
@@ -5613,8 +5585,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-bacteria-beat-antibiotics-20261224",
       "kind": "original",
-      "sourceRevision": "3449e1431fa4935f6849cbc5ff3e9dd294e77b28",
-      "previousSourceRevision": "fca0adfd1a5ac54544e082a42c1a3a4a9fce109b",
+      "sourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
+      "previousSourceRevision": "1ca5bc852171a69e3b3edff9851bea7b20b41f86",
       "scope": {
         "zh": "整篇长文从零编写：细菌是什么，和病毒差在哪？；抗生素打的是细菌的哪几个地方？；耐药是用了药才产生的吗？；细菌靠什么躲过抗生素？；耐药基因怎么在细菌之间传？；为什么用药越多，耐药越多？；抗生素一定要吃完一个疗程吗？；医院、农场和河流，各占多少责任？；为什么新的抗生素这么少？；噬菌体能代替抗生素吗？还有哪些新办法？；拿到一张抗生素处方，该问什么？",
         "en": "Whole essay written from scratch: What is the difference between bacteria and viruses?; What do antibiotics attack in bacteria?; Do antibiotics cause resistance, or was it there before?; How do bacteria resist antibiotics? Four ways; How do resistance genes spread between bacteria?; Why does using antibiotics more lead to more resistance?; Do you have to finish a course of antibiotics?; How do hospitals, farms and rivers spread resistance?; Why are there so few new antibiotics?; Can phages replace antibiotics? What else is being tried?; What should you ask when you are prescribed antibiotics?"
@@ -5748,8 +5720,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-coffee-and-tea-extract-20261224",
       "kind": "original",
-      "sourceRevision": "70b87727949b671137857e5f12f0e04ab4926c48",
-      "previousSourceRevision": "2139c01c6201d507ca6b9f5c08300f69ecb99163",
+      "sourceRevision": "3f9944f19934f4da2a36b7ff5b4402b23b47795f",
+      "previousSourceRevision": "70b87727949b671137857e5f12f0e04ab4926c48",
       "scope": {
         "zh": "整篇长文从零编写：一杯咖啡的浓淡和萃取，怎么算？；真的是先出酸、后出甜、最后出苦吗？；为什么磨得越细，出味越快？；萃取率 18% 到 22% 真是“黄金区”吗？；意式为什么要加压，为什么会又酸又苦？；水温要多高，冷萃真的不酸吗？；六大茶类差在哪里，只是氧化程度吗？；茶为什么会涩、会苦，怎么泡才不会？；一杯有多少咖啡因，在身体里留多久？；还有哪些问题没有定论？；一杯不好喝，先调哪个？",
         "en": "Whole essay written from scratch: How do you work out extraction yield and strength?; Does sour really come out first, then sweet, then bitter?; Why does a finer grind brew faster?; Is an extraction yield of 18% to 22% really ideal?; Why does espresso need pressure, and why can it be sour and bitter at once?; How hot should the water be, and is cold brew really less acidic?; Are the six types of tea just degrees of oxidation?; Why does tea taste bitter and dry, and how do you avoid it?; How much caffeine is in a cup, and how long does it stay?; What is still unsettled?; My cup tastes bad. What should I change first?"
@@ -5878,6 +5850,49 @@
       "path": "health/body/what-blood-pressure-means/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "eye-vision": {
+      "developer": "Claude Code",
+      "edition": "claude-code-eye-vision-20261224",
+      "kind": "original",
+      "sourceRevision": "030b4615ded625bd3155a5b64ebc7c65d36af17e",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；近视、远视、老花对照表、瞳孔大小（原版主题，新图与新模型）、度数算例与验光单、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the comparison of myopia, hyperopia and presbyopia, pupil size (a subject of the earlier lesson, with a new figure and model), the prescription examples and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (7f53d5df62a77294f7a54de82dc5bb3e76a11cbb, variants/claude-code/eye-vision/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a comparison of myopia, hyperopia and presbyopia, rebuilt the pupil figure of the earlier lesson, and added prescription examples and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
+      "path": "physics/optics/eye-vision/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)",
+      "previousSourceRevision": "ee4fcde5e897abcc352d3884a7de8739d9d6372d"
+    },
+    "activation-energy": {
+      "developer": "Claude Code",
+      "edition": "claude-code-activation-energy-20261224",
+      "kind": "original",
+      "sourceRevision": "c1ed9f99d585598d8e0f954527a6425b2b5c80bd",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；定义、用阿伦尼乌斯公式计算 HI 分解的活化能（含数据表）、各节直接答案、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the definition, the Arrhenius calculation for hydrogen iodide with its data table, the direct answers and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (a5630b65c4c99e4db34ef987d417f63cd1912570, variants/claude-code/activation-energy/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a definition, an Arrhenius calculation from measured data, direct answers and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
+      "path": "chemistry/reactions/activation-energy/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "genetics-probability": {
+      "developer": "Claude Code",
+      "edition": "claude-code-genetics-probability-20261224",
+      "kind": "original",
+      "sourceRevision": "7f80bb24f5bc0729d36416ba75672bcfb53b17f5",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版（原版由 Codex 编写），由 claude-opus-5-6 合并修订；配子写法、小样本、术语表、比例表、例题、问答和测验由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address (by Codex), merged and revised by claude-opus-5-6; the gamete rule, the small batches, the terms, the table of ratios, the worked examples, the questions and the quiz are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (185f4c6a5, now retired); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6)",
+      "path": "probability/basics/genetics-probability/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
     }
   },
   "exceptions": {

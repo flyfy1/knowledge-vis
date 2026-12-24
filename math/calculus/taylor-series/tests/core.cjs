@@ -123,7 +123,7 @@ const zk = Object.keys(STRINGS.zh).sort(), ek = Object.keys(STRINGS.en).sort();
 assert.deepEqual(zk, ek, 'zh/en key sets match'); checks++;
 const ph = s => (s.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
-const NEUTRAL = new Set(['fn_exp', 'fn_sin', 'fn_cos', 'fn_ln1p', 'fn_geo', 'lgF0', 'lgSin', 'lgLor']);
+const NEUTRAL = new Set(['fn_exp', 'fn_sin', 'fn_cos', 'fn_ln1p', 'fn_geo', 'lgF0', 'lgSin', 'lgLor', 'lgLor7', 'quizA', 'quizB']);
 for (const k of zk) ok(NEUTRAL.has(k) || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
 for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer names model and original');
 
@@ -152,5 +152,13 @@ near(M.lorTaylor(0, 10, 2), -819, 1e-9, 'Taylor at 2'); near(M.lorError(0, 10, 0
 near((0.1 - Math.sin(0.1)) / Math.sin(0.1), 0.0017, 5e-5, 'small angle 0.1'); near((0.5 - Math.sin(0.5)) / Math.sin(0.5), 0.043, 0.001, 'small angle 0.5');
 { const at = (g, x) => { let s = 0; for (let k = 0; k < 400; k++) s += g(k) * Math.pow(x, k); return s; };
   near(at(k => (k % 2 ? ((k - 1) / 2 % 2 ? -1 : 1) / k : 0), 0.7), Math.atan(0.7), 1e-12, 'arctan'); near(at((r => k => { let c = 1; for (let i = 0; i < k; i++) c *= (r - i) / (i + 1); return c; })(0.5), 0.7), Math.sqrt(1.7), 1e-12, 'binomial'); }
+
+// ---- function choice and Fourier comparison ----
+for (const nm of ['geo', 'ln1p', 'sin', 'exp']) for (const a of [-0.5, -0.25, 0, 0.25, 0.5]) { ok(M.choiceError(nm, a, 30, a + 0.3) < 1e-4, 'inside ' + nm + a);
+  const Rr = M.CHOICE[nm].R(a); if (isFinite(Rr)) ok(M.choiceError(nm, a, 20, a + 2.3) > M.choiceError(nm, a, 4, a + 2.3), 'outside grows ' + nm + a); else ok(M.choiceError(nm, a, 20, a + 2.3) < 1e-9, 'everywhere ' + nm); }
+for (let k = 0; k < 8; k++) near(M.CHOICE.geo.c(0, k), M.coef('geo', k), 1e-12, 'geo c'), near(M.CHOICE.sin.c(0, k), M.coef('sin', k), 1e-12, 'sin c');
+near(M.fourierSum(0, 1), Math.atan(Math.PI) / Math.PI, 1e-9, 'mean value'); ok(M.fourierWorst(12) < M.fourierWorst(4) && M.fourierWorst(4) < M.fourierWorst(1), 'Fourier improves everywhere');
+ok(M.lorError(0, 20, 2.5) > 1e6 && M.lorError(0, 20, 0.3) < 1e-9, 'Taylor good inside, wild outside');
+near(M.CHOICE.geo.R(-1), 2, 1e-12, 'quiz radius');
 
 console.log(`PASS taylor-series core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);

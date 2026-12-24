@@ -82,7 +82,8 @@
     return { rgb: xyzToRgb(X, Y, Z), x: X / s, y: Y / s };
   }
   // Colour of a single wavelength, for the rainbow strip.
-  function lineColor(nm) { const q = cmf(nm); return xyzToRgb(q[0], q[1], q[2]); }
+  // At both ends of the band the fitted curves are almost zero and their ratio is meaningless: hold violet and deep red.
+  function lineColor(nm) { const q = cmf(Math.max(410, Math.min(680, nm))); return xyzToRgb(q[0], q[1], q[2]); }
 
   const PRESETS = [
     { id: 'body', T: 310 }, { id: 'ember', T: 1000 }, { id: 'bulb', T: 2800 }, { id: 'sun', T: 5772 }, { id: 'sirius', T: 9940 }

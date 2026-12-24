@@ -149,3 +149,5 @@ for (let i = 0; i <= 11; i++) ok(html.includes(`id="step${i}"`) && html.includes
 }
 
 console.log(`PASS trigonometry core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);
+// spin.js: the piston stays longer in the lower half, less so with a long rod
+{ const A = require('node:assert/strict'), P = require('../spin.js'); let prev = 1; for (let L = 1.5; L <= 10; L += 0.5) { let low = 0, gap = 0; const n = 36000; for (let i = 0; i < n; i++) { const a = 2 * Math.PI * i / n, p = P.piston(a, L); A.ok(p <= 1 + 1e-9 && p >= -1 - 1e-9); if (p < 0) low++; gap = Math.max(gap, Math.abs(p - Math.cos(a))); } A.ok(Math.abs(low / n - P.lowShare(L)) < 1e-3, 'share ' + L); A.ok(Math.abs(gap - (L - Math.sqrt(L * L - 1))) < 1e-6, 'gap at 90°'); A.ok(P.lowShare(L) > 0.5 && P.lowShare(L) < prev); prev = P.lowShare(L); } console.log('PASS trigonometry spin'); }
