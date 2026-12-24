@@ -725,15 +725,21 @@ if (args.has('--bump-versions') && !graphArg) {
   const vApp = vOf('atlas/app.js');
   const vQuestions = vOf('atlas/questions.js');
   const vIndex = vOf('atlas/atlas-index.js');
-  for (const htmlFile of [path.join(root, 'atlas', 'index.html')]) {
+  // investment/atlas/ loads this map's app.js and style.css from here, with a key of its own; it is bumped in
+  // the same pass, or an old app.js stays on that page (it did, from the title change of 2026-12-24 until the
+  // key batch). Nothing else keeps those two references current.
+  const vStyle = vOf('atlas/style.css');
+  for (const htmlFile of [path.join(root, 'atlas', 'index.html'), path.join(root, 'investment', 'atlas', 'index.html')]) {
     if (!fs.existsSync(htmlFile)) continue;
     let html = fs.readFileSync(htmlFile, 'utf8');
     html = html.replace(/src="data\.js\?v=[^"]*"/g, `src="data.js?v=${vData}"`);
     html = html.replace(/src="questions\.js\?v=[^"]*"/g, `src="questions.js?v=${vQuestions}"`);
     html = html.replace(/src="atlas-index\.js\?v=[^"]*"/g, `src="atlas-index.js?v=${vIndex}"`);
     html = html.replace(/src="app\.js\?v=[^"]*"/g, `src="app.js?v=${vApp}"`);
+    html = html.replace(/src="\.\.\/\.\.\/atlas\/app\.js\?v=[^"]*"/g, `src="../../atlas/app.js?v=${vApp}"`);
+    html = html.replace(/href="\.\.\/\.\.\/atlas\/style\.css\?v=[^"]*"/g, `href="../../atlas/style.css?v=${vStyle}"`);
     fs.writeFileSync(htmlFile, html);
-    console.log(`BUMPED ${path.relative(root, htmlFile)} data=${vData} index=${vIndex} app=${vApp} questions=${vQuestions}`);
+    console.log(`BUMPED ${path.relative(root, htmlFile)} data=${vData} index=${vIndex} app=${vApp} questions=${vQuestions} style=${vStyle}`);
   }
 }
 if (args.has('--bump-versions') && graphArg) console.log('NOTE: --bump-versions skipped for --graph (main atlas only).');
