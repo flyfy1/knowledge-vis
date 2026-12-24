@@ -400,11 +400,15 @@ window.ESSAY_COPY.zh = {
   "site.crumb.aria": "页面位置",
   "site.crumb.home": "首页",
   "site.crumb.cat": "工程与控制",
+  "site.crumb.sub": "机械",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../computing/systems/how-sata-works/\">SATA 为什么用了二十多年</a>：<a href=\"../../../computing/systems/how-sata-works/#ch5\">该文第 5 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.2": "<a href=\"../../structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#ch8\">本页第 8 章</a>；<a href=\"../../structures/why-bridges-stand/#ch7\">该文第 7 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.3": "<a href=\"../../../physics/mechanics/lever-pulley/\">杠杆与滑轮 · 支点挪一挪，省力见分晓</a>：<a href=\"../../../physics/mechanics/lever-pulley/#step3\">该课第 3 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.4": "<a href=\"../../../physics/mechanics/newton-laws/\">牛顿运动定律 · F = ma 是调出来的</a>：<a href=\"../../../physics/mechanics/newton-laws/#step5\">该课第 5 步</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.5": "<a href=\"../../../physics/modern/how-gravity-bends-time/\">广义相对论：质量怎么让时间变慢、让空间弯曲</a>：<a href=\"../../../physics/modern/how-gravity-bends-time/#ch1\">该文第 1 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.6": "<a href=\"../../../probability/stochastic/poisson-process/\">泊松过程：定义、公式和算例</a>：<a href=\"../../../probability/stochastic/poisson-process/#step2\">该课第 2 步</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/lever-pulley/\">杠杆与滑轮 · 支点挪一挪，省力见分晓</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/mechanical-energy/\">机械能守恒 · 过山车的能量账本</a>",
-  "site.rel.3": "<a href=\"../../structures/why-bridges-stand/\">桥为什么不塌</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>",
-  "site.rel.5": "<a href=\"../../../probability/stochastic/poisson-process/\">泊松过程：定义、公式和算例</a>",
-  "site.rel.6": "<a href=\"../../../computing/systems/how-sata-works/\">SATA 为什么用了二十多年</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/mechanical-energy/\">机械能守恒 · 过山车的能量账本</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>"
 };

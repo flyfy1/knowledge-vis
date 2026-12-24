@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2194,
-    "edges": 3772,
+    "nodes": 2200,
+    "edges": 3782,
     "trails": 14,
     "questions": 124,
-    "fragments": 417
+    "fragments": 418
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -5644,6 +5644,106 @@
         "securitisation-shadow-banking",
         "dash-for-cash-2020",
         "non-bank-intermediation-leverage"
+      ]
+    },
+    {
+      "concept": "elevator-counterweight",
+      "page": "lever-pulley",
+      "taughtBy": [
+        "lever-pulley"
+      ]
+    },
+    {
+      "concept": "elevator-counterweight",
+      "page": "mechanical-energy",
+      "taughtBy": [
+        "mechanical-energy"
+      ]
+    },
+    {
+      "concept": "traction-sheave-capstan",
+      "page": "lever-pulley",
+      "taughtBy": [
+        "lever-pulley"
+      ]
+    },
+    {
+      "concept": "overspeed-governor-safety-gear",
+      "page": "mechanical-energy",
+      "taughtBy": [
+        "mechanical-energy"
+      ]
+    },
+    {
+      "concept": "overspeed-governor-safety-gear",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "hoist-rope-length-limit",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "hoist-rope-length-limit",
+      "page": "materials-science",
+      "taughtBy": [
+        "stress-strain"
+      ]
+    },
+    {
+      "concept": "elevator-dispatch",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "elevator-dispatch",
+      "page": "how-sata-works",
+      "taughtBy": [
+        "sata-protocol-layers",
+        "parallel-ata-timing-skew",
+        "8b10b-encoding",
+        "sata-fis-frames",
+        "ncq-rotational-scheduling",
+        "sata-link-power-hotplug",
+        "port-multiplier-esata-msata",
+        "why-sata-stopped-at-6g",
+        "sata-frontier-2026",
+        "reading-a-drive-spec-sheet"
+      ]
+    },
+    {
+      "concept": "elevator-frontier",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
       ]
     },
     {
@@ -29123,25 +29223,25 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4546443,
+  "sizeBytes": 4556454,
   "questionsBytes": 173006,
-  "combinedBytes": 4719449,
-  "indexBytes": 86272,
+  "combinedBytes": 4729460,
+  "indexBytes": 86489,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 228592,
     "math.questions": 36438,
     "waves.nodes": 126101,
-    "waves.edges": 229276,
+    "waves.edges": 230446,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
     "circuits.edges": 96513,
     "circuits.questions": 12351,
-    "systems.nodes": 73437,
-    "systems.edges": 166276,
+    "systems.nodes": 77869,
+    "systems.edges": 170018,
     "systems.questions": 21577,
     "measurement.nodes": 77307,
-    "measurement.edges": 283435,
+    "measurement.edges": 283782,
     "measurement.questions": 30126,
     "matter.nodes": 102670,
     "matter.edges": 120449,
@@ -29153,7 +29253,7 @@
     "earth.edges": 151701,
     "earth.questions": 6822,
     "computing.nodes": 515676,
-    "computing.edges": 494730,
+    "computing.edges": 495113,
     "computing.questions": 2766,
     "society.nodes": 454275,
     "society.edges": 612010,
@@ -29165,7 +29265,7 @@
     "titles.zh.math": 3345,
     "titles.zh.waves": 5132,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 3362,
+    "titles.zh.systems": 3668,
     "titles.zh.measurement": 3822,
     "titles.zh.matter": 4923,
     "titles.zh.life": 10109,
@@ -29176,7 +29276,7 @@
     "titles.en.math": 3935,
     "titles.en.waves": 6156,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 4078,
+    "titles.en.systems": 4416,
     "titles.en.measurement": 4379,
     "titles.en.matter": 5955,
     "titles.en.life": 12210,
@@ -29189,7 +29289,7 @@
     "titles.zh.math": 3345,
     "titles.zh.waves": 5132,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 3362,
+    "titles.zh.systems": 3668,
     "titles.zh.measurement": 3822,
     "titles.zh.matter": 4923,
     "titles.zh.life": 10109,
@@ -29200,7 +29300,7 @@
     "titles.en.math": 3935,
     "titles.en.waves": 6156,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 4078,
+    "titles.en.systems": 4416,
     "titles.en.measurement": 4379,
     "titles.en.matter": 5955,
     "titles.en.life": 12210,
@@ -29213,5 +29313,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 113727
+  "upfrontBytes": 113944
 }

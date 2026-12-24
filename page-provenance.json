@@ -6322,6 +6322,21 @@
       "path": "arts/music/how-instruments-make-sound/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-elevators-work": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-elevators-work-20261224",
+      "kind": "original",
+      "sourceRevision": "06ea05f873fdca1e40a5967885b93a30a39cda43",
+      "previousSourceRevision": "06ea05f873fdca1e40a5967885b93a30a39cda43",
+      "scope": {
+        "zh": "整篇长文从零编写：电梯的工作原理：它是被拉上去的吗？；电梯的配重有什么用？；钢丝绳只是搭在轮子上，为什么不打滑？；电梯钢丝绳断了会怎样？；电梯安全钳和限速器怎么工作？；电梯坠落时跳起来有用吗？；最长的一次电梯坠落：1945 年帝国大厦；大楼越高，电梯绳子越重：高楼的电梯怎么工作？；为什么等电梯总要等这么久？；前沿：超高层和无绳电梯（2026 年 12 月）；电梯停住了，被困电梯怎么办？",
+        "en": "Whole essay written from scratch: How do elevators work? Are they pulled up?; What does an elevator counterweight do?; Why don't elevator ropes slip on the wheel?; What happens if an elevator cable breaks?; How do elevator safety brakes and governors work?; Can you survive a falling elevator if you jump?; The longest elevator fall: the Empire State Building, 1945; How do elevators work in tall buildings? Ropes that carry themselves; Why do elevators take so long to come?; What comes next: supertall towers and ropeless elevators (December 2026); What should you do if you get stuck in an elevator?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "engineering/machines/how-elevators-work/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

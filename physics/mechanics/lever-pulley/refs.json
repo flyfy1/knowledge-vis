@@ -11,9 +11,27 @@
    "from": "s2e",
    "to": "how-the-pyramids-were-built",
    "anchor": "ch6"
+  },
+  {
+   "from": "s3hint",
+   "to": "how-elevators-work",
+   "anchor": "ch2"
   }
  ],
  "backlinks": [
+  {
+   "from": "how-elevators-work",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step4"
+    },
+    {
+     "from": "ch2",
+     "to": "step3"
+    }
+   ]
+  },
   {
    "from": "why-ships-float",
    "links": [

@@ -26,6 +26,11 @@
    "from": "s5e",
    "to": "how-rockets-reach-orbit",
    "anchor": "ch3"
+  },
+  {
+   "from": "s5e",
+   "to": "how-elevators-work",
+   "anchor": "ch6"
   }
  ],
  "backlinks": [
@@ -57,6 +62,15 @@
     {
      "from": null,
      "to": "step4"
+    }
+   ]
+  },
+  {
+   "from": "how-elevators-work",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step5"
     }
    ]
   },

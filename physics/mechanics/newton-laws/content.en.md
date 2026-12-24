@@ -143,7 +143,7 @@ s5step: "STEP 5 · "
 s5k: F = ma explains “feeling heavy”
 :::
 
-This step asks: what does the scale actually read? It reads the support force N it exerts on you. If the lift accelerates upward at a (negative for downward), you feel gravity mg down and N up, so the net force is N − mg = ma and N = m(g + a). **What to do:** fix your mass and drag the lift’s acceleration: upward → reading above the weight line; downward → below it; a = −9.8 m/s² (free fall) → reading 0. The slider changes the lift’s motion, not your mass. Astronauts float in a space station for the same reason; see [[how-rockets-reach-orbit#ch3|How Do Rockets Work in Space?, chapter 3]]. {#s5e .explain}
+This step asks: what does the scale actually read? It reads the support force N it exerts on you. If the lift accelerates upward at a (negative for downward), you feel gravity mg down and N up, so the net force is N − mg = ma and N = m(g + a). **What to do:** fix your mass and drag the lift’s acceleration: upward → reading above the weight line; downward → below it; a = −9.8 m/s² (free fall) → reading 0. The slider changes the lift’s motion, not your mass. Astronauts float in a space station for the same reason; see [[how-rockets-reach-orbit#ch3|How Do Rockets Work in Space?, chapter 3]]. For whether jumping helps in a falling elevator, see [[how-elevators-work#ch6|Can an Elevator Fall?, chapter 6]]. {#s5e .explain}
 
 ::: html step5-2
 s5cv: Lift and scale: acceleration arrow and a reading bar against the weight line

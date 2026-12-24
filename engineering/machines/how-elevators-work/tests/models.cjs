@@ -90,7 +90,7 @@ ok('every binding is pinned', Object.keys(B).every(k => want[k] != null), Object
   const used = [...app.matchAll(/\bt\('([a-z0-9.]+)'[,)]/gi)].map(m => m[1]).filter(k => !k.endsWith('.')), miss = [...new Set(used)].filter(k => Z[k] == null);
   ok('every literal key exists', miss.length === 0, miss.join());
   for (const [pre, keys] of Object.entries(PJ.dynamicKeys)) for (const k of keys) ok(`dynamic key ${pre}.${k}`, Z[pre + '.' + k] != null);
-  ok('page.json: essay layout, no status before registration', PJ.layout === 'essay' && PJ.status === undefined);
+  ok('page.json: essay layout, page is live', PJ.layout === 'essay' && PJ.status === 'live');
   ok('labs 5 and 6 say they are no advice', (raw.match(/data-i18n="lab\.not"/g) || []).length === 2);
   for (const l of [Z, E]) { const s = Object.keys(l).filter(k => k.startsWith('ch11')).map(k => l[k]).join(' '); ok('emergency numbers are present', ['119', '999', '911'].every(q => s.includes(q))); }
   ok('no held page is linked', !/how-cancer-starts|why-teeth-decay|what-blood-pressure-means|why-food-goes-bad/.test(raw + JSON.stringify(Z) + JSON.stringify(E)));

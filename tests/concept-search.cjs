@@ -2066,6 +2066,15 @@ chapters.push(
   ['单簧管为什么比长笛低', 'why is a clarinet lower than a flute', INSTR + '#ch6'],
   ['鼓为什么没有音高', 'why drums have no pitch', INSTR + '#ch8'],
 );
+// how-elevators-work (2026-12-24, engineering/machines).
+const LIFT = 'engineering/machines/how-elevators-work/';
+chapters.push(
+  ['电梯配重', 'elevator counterweight', LIFT + '#ch2'],
+  ['曳引轮', 'traction sheave', LIFT + '#ch3'],
+  ['电梯安全钳', 'overspeed governor', LIFT + '#ch5'],
+  ['高楼电梯', 'how do elevators work in tall buildings', LIFT + '#ch8'],
+  ['电梯调度', 'elevator dispatching', LIFT + '#ch9'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2407,6 +2416,11 @@ for (const q of ['混凝土为什么会变硬', 'why does concrete harden']) {
 for (const q of ['乐器发声原理', 'how do instruments make sound']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === INSTR, `"${q}" opens the page ${INSTR} itself (got ${hit && hit.href})`);
+}
+// how-elevators-work: the question of the whole page opens the page itself.
+for (const q of ['电梯会掉下来吗', 'can an elevator fall']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === LIFT, `"${q}" opens the page ${LIFT} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

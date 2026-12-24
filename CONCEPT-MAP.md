@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2194 个概念 · 3772 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2200 个概念 · 3782 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3003,6 +3003,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 排水量、吃水与载重线 / Displacement, draught and the load line | ../engineering/ships/why-ships-float/#ch2 | why-ships-float |
 | DNA 复制、转录与翻译 / DNA replication, transcription and translation | ../biology/cells/dna-replication/#step3 | dna-replication#step3 |
 | 地震反应谱：每种周期的楼各受多大的力 / Earthquake response spectrum: the force on every building period | ../engineering/structures/how-buildings-survive-earthquakes/#ch3 | how-buildings-survive-earthquakes |
+| 电梯配重：电动机只对付两边的差 / Elevator counterweight: the motor lifts only the difference | ../engineering/machines/how-elevators-work/#ch2 | how-elevators-work |
 | 酶：生物催化剂 / Enzymes: biological catalysts | ../biology/cells/enzymes/#step1 | enzymes#step1 |
 | 万有引力与轨道 / Gravity and orbits | ../earth/astronomy/gravity-orbits/#step4 | gravity-orbits#step4 |
 | 升力的两本账：压强差与向下的动量 / Two accounts of lift: pressure difference and downward momentum | ../engineering/flight/why-planes-fly/#ch2 | why-planes-fly |
@@ -3020,11 +3021,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 稳心与稳心高 GM / Metacentre and metacentric height | ../engineering/ships/why-ships-float/#ch3 | why-ships-float |
 | 雷达方程和四次方定律 / The radar equation and the fourth-power law | ../signal/systems/how-radar-works/#ch2 | how-radar-works |
 | 火箭分级 / Rocket staging | ../engineering/flight/how-rockets-reach-orbit/#ch4 | how-rockets-reach-orbit |
+| 曳引轮与绞盘公式：绳子为什么不打滑 / The traction sheave and the capstan equation | ../engineering/machines/how-elevators-work/#ch3 | how-elevators-work |
 | 水灰比：多出来的水变成孔 / The water–cement ratio: spare water turns into pores | ../engineering/materials/why-concrete-hardens/#ch4 | why-concrete-hardens |
 | 混凝土养护：为什么要浇水 / Curing concrete: why it is kept wet | ../engineering/materials/why-concrete-hardens/#ch5 | why-concrete-hardens |
 | 欧拉屈曲：细长的杆是被压弯的 / Euler buckling: slender struts bend before they crush | ../engineering/structures/why-bridges-stand/#ch3 | why-bridges-stand |
 | 脱轨与纳达尔界线 / Derailment and Nadal's limit | ../engineering/rail/how-trains-stay-on-track/#ch6 | how-trains-stay-on-track |
 | 重力转弯与上升损失 / Gravity turn and ascent losses | ../engineering/flight/how-rockets-reach-orbit/#ch5 | how-rockets-reach-orbit |
+| 限速器与安全钳：绳子断了靠什么停 / Overspeed governor and safety gear: what stops a falling elevator | ../engineering/machines/how-elevators-work/#ch5 | how-elevators-work |
 | 打印件各方向强度不同 / Printed parts are weaker across layers | ../engineering/making/why-3d-prints-fail/#ch3 | why-3d-prints-fail |
 | 扫频脉冲、脉冲压缩和调频连续波 / Swept pulses, pulse compression and FMCW | ../signal/systems/how-radar-works/#ch4 | how-radar-works |
 | 复原力臂曲线与永倾角 / Righting arm curve and angle of loll | ../engineering/ships/why-ships-float/#ch4 | why-ships-float |
@@ -3033,6 +3036,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 拱、悬索与斜拉：只受压或只受拉的形状 / Arches, cables and cable-stays: shapes in pure compression or pure tension | ../engineering/structures/why-bridges-stand/#ch4 | why-bridges-stand |
 | 无缝线路 / Continuous welded rail | ../engineering/rail/how-trains-stay-on-track/#ch7 | how-trains-stay-on-track |
 | 自由液面效应 / Free surface effect | ../engineering/ships/why-ships-float/#ch6 | why-ships-float |
+| 电梯能有多高：绳子先要吊住自己 / How tall can an elevator be? A rope must hold itself first | ../engineering/machines/how-elevators-work/#ch8 | how-elevators-work |
 | 升阻比、两种阻力与滑翔比 / Lift-to-drag ratio, two kinds of drag and glide ratio | ../engineering/flight/why-planes-fly/#ch5 | why-planes-fly |
 | 看得远还是测得快：多普勒两难 / Far or fast: the Doppler dilemma | ../signal/systems/how-radar-works/#ch5 | how-radar-works |
 | 钢筋混凝土：混凝土管压，钢筋管拉 / Reinforced concrete: concrete takes the squeeze, steel the pull | ../engineering/materials/why-concrete-hardens/#ch6 | why-concrete-hardens |
@@ -3041,6 +3045,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 冷却收缩与翘边 / Cooling shrinkage and warping | ../engineering/making/why-3d-prints-fail/#ch4 | why-3d-prints-fail |
 | 基础隔震：把楼放在软支座上 / Base isolation: a building on soft bearings | ../engineering/structures/how-buildings-survive-earthquakes/#ch8 | how-buildings-survive-earthquakes |
 | 碳化与钢筋锈蚀：锈把混凝土胀裂 / Carbonation and rusting steel: how rust splits concrete | ../engineering/materials/why-concrete-hardens/#ch8 | why-concrete-hardens |
+| 电梯调度：为什么等电梯总要这么久 / Elevator dispatching: why the wait is so long | ../engineering/machines/how-elevators-work/#ch9 | how-elevators-work |
 | 诱导阻力、翼尖涡与展弦比 / Induced drag, wingtip vortices and aspect ratio | ../engineering/flight/why-planes-fly/#ch6 | why-planes-fly |
 | 熔化流量上限 / Melt flow limit | ../engineering/making/why-3d-prints-fail/#ch7 | why-3d-prints-fail |
 | 天气雷达怎么估雨量，波束为什么越远越高 / How weather radar estimates rain, and why the beam climbs | ../signal/systems/how-radar-works/#ch6 | how-radar-works |
@@ -3051,6 +3056,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 火箭回收的经济账 / The economics of reusable rockets | ../engineering/flight/how-rockets-reach-orbit/#ch9 | how-rockets-reach-orbit |
 | 布雷盖航程公式 / The Breguet range equation | ../engineering/flight/why-planes-fly/#ch9 | why-planes-fly |
 | 台北 101 的阻尼器：抗风很灵，抗震有限 / The Taipei 101 damper: strong against wind, limited in earthquakes | ../engineering/structures/how-buildings-survive-earthquakes/#ch9 | how-buildings-survive-earthquakes |
+| 电梯的前沿（2026 年 12 月）：超高层与无绳电梯 / The elevator frontier (December 2026): supertall and ropeless | ../engineering/machines/how-elevators-work/#ch10 | how-elevators-work |
 | 合成孔径雷达和 InSAR：从太空量地面移动 / Synthetic aperture radar and InSAR: measuring ground movement from space | ../signal/systems/how-radar-works/#ch8 | how-radar-works |
 | 磁悬浮 / Magnetic levitation | ../engineering/rail/how-trains-stay-on-track/#ch9 | how-trains-stay-on-track |
 | 渐进进水：泰坦尼克号怎样沉没 / Progressive flooding: how the Titanic sank | ../engineering/ships/why-ships-float/#ch8 | why-ships-float |
@@ -4961,7 +4967,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-446 个页面拥有 2191 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+447 个页面拥有 2197 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -8736,6 +8742,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 诱导阻力、翼尖涡与展弦比 / Induced drag, wingtip vortices and aspect ratio | `engineering/flight/why-planes-fly/#ch6` |
 | 布雷盖航程公式 / The Breguet range equation | `engineering/flight/why-planes-fly/#ch9` |
 | 未来的飞机（2026） / The future of aircraft (2026) | `engineering/flight/why-planes-fly/#ch10` |
+
+### 电梯会突然坠落吗？ / Can an Elevator Fall?
+
+`engineering/machines/how-elevators-work/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 电梯配重：电动机只对付两边的差 / Elevator counterweight: the motor lifts only the difference | `engineering/machines/how-elevators-work/#ch2` |
+| 曳引轮与绞盘公式：绳子为什么不打滑 / The traction sheave and the capstan equation | `engineering/machines/how-elevators-work/#ch3` |
+| 限速器与安全钳：绳子断了靠什么停 / Overspeed governor and safety gear: what stops a falling elevator | `engineering/machines/how-elevators-work/#ch5` |
+| 电梯能有多高：绳子先要吊住自己 / How tall can an elevator be? A rope must hold itself first | `engineering/machines/how-elevators-work/#ch8` |
+| 电梯调度：为什么等电梯总要这么久 / Elevator dispatching: why the wait is so long | `engineering/machines/how-elevators-work/#ch9` |
+| 电梯的前沿（2026 年 12 月）：超高层与无绳电梯 / The elevator frontier (December 2026): supertall and ropeless | `engineering/machines/how-elevators-work/#ch10` |
 
 ### 3D 打印是怎么打出来的，又为什么会失败 / How 3D Printing Works, and Why Prints Fail
 

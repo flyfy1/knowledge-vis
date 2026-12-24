@@ -4,6 +4,17 @@
   "category": "engineering",
   "subtopic": "machines",
   "stage": "senior",
+  "status": "live",
+  "path": "engineering/machines/how-elevators-work/",
+  "tags": [
+    { "zh": "电梯", "en": "Elevators" },
+    { "zh": "机械", "en": "Machines" },
+    { "zh": "安全", "en": "Safety" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "category": "engineering",
+  "subtopic": "machines",
+  "stage": "senior",
   "path": "engineering/machines/how-elevators-work/",
   "tags": [
     { "zh": "电梯", "en": "Elevators" },
@@ -14,7 +25,7 @@
   "created": "2026-12-24",
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261224a",
+  "version": "20261224b",
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成；事实和数字在写作时打开来源核对，记录在 BRIEF.md；模型数字由页面代码算出并有测试钉住。2026-12-24 由另一个没有参与写作的 Claude Code 会话（同一模型）独立评审并修改；没有经过电梯工程师审阅。",
     "en": "Written by Claude Code (claude-opus-5-6). Sources for the facts and figures were opened while writing and are logged in BRIEF.md; every model number comes from the page's own code and is pinned by tests. Independently reviewed and corrected on 2026-12-24 by a separate Claude Code session that took no part in the writing (same model); not reviewed by an elevator engineer."
@@ -31,5 +42,6 @@
     "ch9.say": ["under", "over", "wless", "wmore", "wsame", "jless", "jmore", "jsame"],
     "ch9.cv": ["all", "group"]
   },
-  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }]
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "urgent": ["ch11.g1", "ch11.g2", "ch11.g3", "ch11.g4", "ch11.g5", "ch11.g6", "ch11.p2"]
 }

@@ -58,14 +58,69 @@
    "anchor": "ch5"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-sata-works",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-bridges-stand",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch8"
+    },
+    {
+     "from": "ch7",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "lever-pulley",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "newton-laws",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-gravity-bends-time",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "poisson-process",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch9"
+    }
+   ]
+  }
+ ],
  "related": [
-  "lever-pulley",
   "mechanical-energy",
-  "why-bridges-stand",
-  "materials-science",
-  "poisson-process",
-  "how-sata-works"
+  "materials-science"
  ],
  "bindings": [
   "ch2.e0",

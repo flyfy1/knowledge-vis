@@ -118,7 +118,7 @@ s3diag: Pull at an angle
 s3sLab: Rope pulled out, s
 :::
 
-Conclusion: **a fixed pulley saves neither force nor distance — it only changes the direction of the force.** That direction is exactly what it is worth: you can stand on the ground and pull down, lending your own body weight, instead of climbing up to hug the load. Conditions: ideal pulley (no friction, no rope weight); the pull may point along the rope in any direction, its size never changes. {#s3hint .hint}
+Conclusion: **a fixed pulley saves neither force nor distance — it only changes the direction of the force.** That direction is exactly what it is worth: you can stand on the ground and pull down, lending your own body weight, instead of climbing up to hug the load. Conditions: ideal pulley (no friction, no rope weight); the pull may point along the rope in any direction, its size never changes. A fixed pulley saves no force, yet an elevator gets by with a modest motor, thanks to the weight on the other side; see [[how-elevators-work#ch2|Can an Elevator Fall?, chapter 2]]. {#s3hint .hint}
 
 ::: strings
 s3ro: With the fixed pulley: pull force F = <span>{f} N</span>, rope pulled s = {s} m, load rises h = {h} m.<br>Baseline for comparison — lifting directly by hand, no pulley: F is still 200 N, and the load rises exactly as far as your hand lifts it; s and h match to the digit.

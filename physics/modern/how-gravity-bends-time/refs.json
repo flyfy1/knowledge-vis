@@ -13,6 +13,11 @@
    "anchor": null
   },
   {
+   "from": "ch1.p1",
+   "to": "how-elevators-work",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch1.p2",
    "to": "gravity-orbits",
    "anchor": "step4"
@@ -136,6 +141,19 @@
     {
      "from": "ch6",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-elevators-work",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch1"
+    },
+    {
+     "from": "ch6",
+     "to": "ch2"
     }
    ]
   },

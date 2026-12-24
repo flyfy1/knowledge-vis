@@ -400,11 +400,15 @@ window.ESSAY_COPY.en = {
   "site.crumb.aria": "Breadcrumb",
   "site.crumb.home": "Home",
   "site.crumb.cat": "Engineering & Control",
+  "site.crumb.sub": "Machines",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../computing/systems/how-sata-works/\">Why SATA Has Lasted Over Twenty Years</a>: <a href=\"../../../computing/systems/how-sata-works/#ch5\">its chapter 5</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.2": "<a href=\"../../structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#ch8\">this page chapter 8</a>; <a href=\"../../structures/why-bridges-stand/#ch7\">its chapter 7</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.3": "<a href=\"../../../physics/mechanics/lever-pulley/\">Levers & Pulleys · Move the Fulcrum, Feel the Trade</a>: <a href=\"../../../physics/mechanics/lever-pulley/#step3\">its step 3</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.4": "<a href=\"../../../physics/mechanics/newton-laws/\">Newton’s Laws of Motion · F = ma, Tuned by Hand</a>: <a href=\"../../../physics/mechanics/newton-laws/#step5\">its step 5</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.5": "<a href=\"../../../physics/modern/how-gravity-bends-time/\">General Relativity Explained: How Mass Bends Space and Time</a>: <a href=\"../../../physics/modern/how-gravity-bends-time/#ch1\">its chapter 1</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.6": "<a href=\"../../../probability/stochastic/poisson-process/\">Poisson Process: Definition, Formulas and Worked Examples</a>: <a href=\"../../../probability/stochastic/poisson-process/#step2\">its step 2</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/lever-pulley/\">Levers & Pulleys · Move the Fulcrum, Feel the Trade</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/mechanical-energy/\">Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger</a>",
-  "site.rel.3": "<a href=\"../../structures/why-bridges-stand/\">Why Bridges Stand</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/materials-science/\">Materials Science · When Stress Becomes Fracture</a>",
-  "site.rel.5": "<a href=\"../../../probability/stochastic/poisson-process/\">Poisson Process: Definition, Formulas and Worked Examples</a>",
-  "site.rel.6": "<a href=\"../../../computing/systems/how-sata-works/\">Why SATA Has Lasted Over Twenty Years</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/mechanical-energy/\">Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/materials-science/\">Materials Science · When Stress Becomes Fracture</a>"
 };

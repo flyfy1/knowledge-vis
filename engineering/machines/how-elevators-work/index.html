@@ -144,12 +144,13 @@
 
 <header class="hero">
   <div class="wrap">
-    <nav class="site-nav" data-no-autolink data-i18n-aria="site.crumb.aria" aria-label="页面位置"><ol><li><a href="../../../" data-crumb="home" data-i18n="site.crumb.home">首页</a></li><li><a href="../../../?category=engineering" data-crumb="cat" data-i18n="site.crumb.cat">工程与控制</a></li></ol></nav>
+    <nav class="site-nav" data-no-autolink data-i18n-aria="site.crumb.aria" aria-label="页面位置"><ol><li><a href="../../../" data-crumb="home" data-i18n="site.crumb.home">首页</a></li><li><a href="../../../?category=engineering" data-crumb="cat" data-i18n="site.crumb.cat">工程与控制</a></li><li><a href="../../../?category=engineering&amp;subtopic=machines" data-crumb="sub" data-i18n="site.crumb.sub">机械</a></li></ol></nav>
     <div class="kicker" data-i18n="hero.kicker">工程 · 机械 · 互动长文</div>
     <h1 data-i18n="hero.title">电梯会突然坠落吗？</h1>
     <p class="sub" data-i18n-html="hero.sub">钢丝绳要是断了，<br>是什么把电梯停住的？</p>
     <p class="lead" data-i18n-html="hero.lead"><strong>电梯可能坠落，但要好几道保护同时失效才行。</strong> 轿厢由好几根钢丝绳吊着，整组绳子的强度是所需的七倍到十二倍左右。就算绳子全断，轿厢一超速，井道顶上的限速器就会拉动轿厢上的安全钳，把它夹停在导轨上。这套装置靠机械动作，不靠电。它也失灵过：2013 年香港有一部电梯四根绳几乎同时断开，安全钳没有动作，七人受伤。官方调查查出的原因是保养不善。在美国 1992 到 2003 年的工作死亡统计里，跟电梯有关的死亡最常见的原因是人跌进井道，约占一半（第 5 章）。前三章讲电梯怎么动，第 4 到 7 章讲坠落和防坠落，第 8 到 10 章讲高楼、等待和前沿，第 11 章是被困时各地官方机构的说法。</p>
     <p class="note" data-i18n-html="hero.note">本文由 AI 写成，讲的是原理，不评估任何一部真实的电梯。文中的事故只取自官方调查和统计，1945 年那次例外，我没有找到关于那部电梯的官方调查报告，正文会说明。六个模型里的电梯是我设定的，数字用来看清道理。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-how-elevators-work-20261224" data-source-revision="06ea05f873fdca1e40a5967885b93a30a39cda43" data-model="claude-opus-5-6" data-thinking="thinking unavailable"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">由 Claude Code（claude-opus-5-6）写成；事实和数字在写作时打开来源核对，记录在 BRIEF.md；模型数字由页面代码算出并有测试钉住。2026-12-24 由另一个没有参与写作的 Claude Code 会话（同一模型）独立评审并修改；没有经过电梯工程师审阅。</span><span class="provenance-en" lang="en">Written by Claude Code (claude-opus-5-6). Sources for the facts and figures were opened while writing and are logged in BRIEF.md; every model number comes from the page's own code and is pinned by tests. Independently reviewed and corrected on 2026-12-24 by a separate Claude Code session that took no part in the writing (same model); not reviewed by an elevator engineer.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-6 · 思考深度：thinking unavailable</span><span class="provenance-en" lang="en">Model: claude-opus-5-6 · Thinking: thinking unavailable</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：电梯的工作原理：它是被拉上去的吗？；电梯的配重有什么用？；钢丝绳只是搭在轮子上，为什么不打滑？；电梯钢丝绳断了会怎样？；电梯安全钳和限速器怎么工作？；电梯坠落时跳起来有用吗？；最长的一次电梯坠落：1945 年帝国大厦；大楼越高，电梯绳子越重：高楼的电梯怎么工作？；为什么等电梯总要等这么久？；前沿：超高层和无绳电梯（2026 年 12 月）；电梯停住了，被困电梯怎么办？。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: How do elevators work? Are they pulled up?; What does an elevator counterweight do?; Why don't elevator ropes slip on the wheel?; What happens if an elevator cable breaks?; How do elevator safety brakes and governors work?; Can you survive a falling elevator if you jump?; The longest elevator fall: the Empire State Building, 1945; How do elevators work in tall buildings? Ropes that carry themselves; Why do elevators take so long to come?; What comes next: supertall towers and ropeless elevators (December 2026); What should you do if you get stuck in an elevator?.</span></p><p>claude-code-how-elevators-work-20261224 · <a href="https://github.com/flyfy1/knowledge-vis/commit/06ea05f873fdca1e40a5967885b93a30a39cda43"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 06ea05f8</a></p></details>
   </div>
 </header>
 
@@ -523,14 +524,14 @@
     <figure class="dia" id="dg-stuck" data-dg="stuck"><svg viewBox="0 0 360 224" role="img" data-i18n-aria="dg.stuck.aria" aria-label="三个方框从上到下：一，留在轿厢里；二，求助；三，等专业人员来。"><rect x="12" y="12" width="336" height="60" fill="#1a1f2b" stroke="#63c7e6" stroke-width="1.6"/><text x="34" y="48" font-size="14" text-anchor="middle" class="c">1</text><text x="116" y="38" font-size="14" class="c" data-i18n="dg.stuck.stay">留在轿厢里</text><text x="116" y="59" font-size="14" class="m" data-i18n="dg.stuck.stay2">不要扒门</text><rect x="58" y="20" width="40" height="44" fill="none" stroke="#63c7e6" stroke-width="2"/><circle cx="78" cy="34" r="5" fill="#ebe8e0"/><line x1="78" y1="39" x2="78" y2="51" stroke="#ebe8e0" stroke-width="3"/><line x1="78" y1="51" x2="74" y2="60" stroke="#ebe8e0" stroke-width="2.4"/><line x1="78" y1="51" x2="82" y2="60" stroke="#ebe8e0" stroke-width="2.4"/><rect x="12" y="84" width="336" height="60" fill="#1a1f2b" stroke="#e9b949" stroke-width="1.6"/><text x="34" y="120" font-size="14" text-anchor="middle" class="g">2</text><text x="116" y="110" font-size="14" class="g" data-i18n="dg.stuck.alarm">求助</text><text x="116" y="131" font-size="14" class="m" data-i18n="dg.stuck.alarm2">警铃、对讲或紧急电话</text><circle cx="78" cy="114" r="18" fill="none" stroke="#e9b949" stroke-width="2.4"/><polyline points="68,122 71,118 71,111 75,105 81,105 85,111 85,118 88,122 68,122" fill="none" stroke="#e9b949" stroke-width="2.2" stroke-linejoin="round"/><circle cx="78" cy="126" r="2.4" fill="#e9b949"/><rect x="12" y="156" width="336" height="60" fill="#1a1f2b" stroke="#7ad6a0" stroke-width="1.6"/><text x="34" y="192" font-size="14" text-anchor="middle" class="n">3</text><text x="116" y="182" font-size="14" class="n" data-i18n="dg.stuck.wait">等专业人员</text><text x="116" y="203" font-size="14" class="m" data-i18n="dg.stuck.wait2">维保或救援人员</text><circle cx="78" cy="186" r="18" fill="none" stroke="#7ad6a0" stroke-width="2.4"/><line x1="78" y1="186" x2="78" y2="174" stroke="#7ad6a0" stroke-width="2.6"/><line x1="78" y1="186" x2="87" y2="191" stroke="#7ad6a0" stroke-width="2.6"/></svg><figcaption data-i18n-html="dg.stuck.cap">图 11 · 各地官方机构共同的三条。具体说法见下文。</figcaption></figure>
     <p data-i18n-html="ch11.p1">以下是各机构自己的说法，由我缩写，2026 年 12 月读到。<strong>请以你所在地最新的官方说明为准。</strong></p>
     <ul>
-      <li data-i18n-html="ch11.g1"><strong>北京</strong>（市场监督管理局、消防救援局，2025 年 6 月）：用轿厢里的紧急报警装置呼救；联系不上，就用"一梯一码"或《特种设备使用标志》上的应急救援电话；还是联系不上，拨 119；接警员会问有没有人受伤，有就通知 120。保持镇静，不要做出扒门等危险动作。手机没有信号时，可以间歇性地呼救或拍打电梯门，引起外面的人注意。</li>
-      <li data-i18n-html="ch11.g2"><strong>香港</strong>（机电工程署，2012 年版指南和一份未注明日期的宣传稿）：保持冷静，用警钟和对讲机求助，等待救援人员，切勿尝试自行开启升降机门；电梯可能突然恢复运行，不要撬门，也不要从轿厢顶的活板门离开。有人不适、受伤或发生火警时，由管理人员拨 999。</li>
-      <li data-i18n-html="ch11.g3"><strong>纽约</strong>（房屋局网页，标注 2025 年）：按警铃；放松，救援正在路上；等待，不要撬门。没有大楼管理方或急救人员的协助，绝不要试图离开停住的电梯。危及生命时拨 911。</li>
-      <li data-i18n-html="ch11.g6"><strong>英国</strong>（沃金市议会和伦敦消防局网页，2026 年 12 月）：沃金市议会对公寓住户说，保持冷静，按住警铃几秒，等控制室回应，没人应就再按一次；不要强行开门，受过训练的技工会来放你出去。伦敦消防局说，被困的人没有直接的人身或医疗危险时，它没有义务出动，大楼业主应当提供全天候的解困服务；有紧急情况才找消防。</li>
-      <li data-i18n-html="ch11.g4"><strong>新加坡</strong>（建设局网页，2026 年 12 月）：按警铃等待，不要撬门，可以拨打轿厢里的紧急电话。</li>
-      <li data-i18n-html="ch11.g5"><strong>加拿大不列颠哥伦比亚省</strong>（Technical Safety BC，2019 年 8 月）：留在轿厢里最安全，轿厢有通风；停住的电梯随时可能动起来，不要扒门，不要爬天花板的出口，也不要踢打轿门。求助没人应答时，用手机拨 911；没有手机或信号，就大声呼喊。</li>
+      <li data-urgent data-i18n-html="ch11.g1"><strong>北京</strong>（市场监督管理局、消防救援局，2025 年 6 月）：用轿厢里的紧急报警装置呼救；联系不上，就用"一梯一码"或《特种设备使用标志》上的应急救援电话；还是联系不上，拨 119；接警员会问有没有人受伤，有就通知 120。保持镇静，不要做出扒门等危险动作。手机没有信号时，可以间歇性地呼救或拍打电梯门，引起外面的人注意。</li>
+      <li data-urgent data-i18n-html="ch11.g2"><strong>香港</strong>（机电工程署，2012 年版指南和一份未注明日期的宣传稿）：保持冷静，用警钟和对讲机求助，等待救援人员，切勿尝试自行开启升降机门；电梯可能突然恢复运行，不要撬门，也不要从轿厢顶的活板门离开。有人不适、受伤或发生火警时，由管理人员拨 999。</li>
+      <li data-urgent data-i18n-html="ch11.g3"><strong>纽约</strong>（房屋局网页，标注 2025 年）：按警铃；放松，救援正在路上；等待，不要撬门。没有大楼管理方或急救人员的协助，绝不要试图离开停住的电梯。危及生命时拨 911。</li>
+      <li data-urgent data-i18n-html="ch11.g6"><strong>英国</strong>（沃金市议会和伦敦消防局网页，2026 年 12 月）：沃金市议会对公寓住户说，保持冷静，按住警铃几秒，等控制室回应，没人应就再按一次；不要强行开门，受过训练的技工会来放你出去。伦敦消防局说，被困的人没有直接的人身或医疗危险时，它没有义务出动，大楼业主应当提供全天候的解困服务；有紧急情况才找消防。</li>
+      <li data-urgent data-i18n-html="ch11.g4"><strong>新加坡</strong>（建设局网页，2026 年 12 月）：按警铃等待，不要撬门，可以拨打轿厢里的紧急电话。</li>
+      <li data-urgent data-i18n-html="ch11.g5"><strong>加拿大不列颠哥伦比亚省</strong>（Technical Safety BC，2019 年 8 月）：留在轿厢里最安全，轿厢有通风；停住的电梯随时可能动起来，不要扒门，不要爬天花板的出口，也不要踢打轿门。求助没人应答时，用手机拨 911；没有手机或信号，就大声呼喊。</li>
     </ul>
-    <p data-i18n-html="ch11.p2"><strong>有人发病或受伤怎么办？</strong> 这时要叫紧急服务，不能只等维修人员。纽约说危及生命就拨 911；香港说有人不适或受伤，由升降机负责人拨 999；北京的 119 接警时会问伤情，并通知 120；伦敦消防局说，有直接的人身或医疗危险才属于它要出动的情况，英国的紧急电话是 999。按警铃时也要把情况告诉接听的人。</p>
+    <p data-urgent data-i18n-html="ch11.p2"><strong>有人发病或受伤怎么办？</strong> 这时要叫紧急服务，不能只等维修人员。纽约说危及生命就拨 911；香港说有人不适或受伤，由升降机负责人拨 999；北京的 119 接警时会问伤情，并通知 120；伦敦消防局说，有直接的人身或医疗危险才属于它要出动的情况，英国的紧急电话是 999。按警铃时也要把情况告诉接听的人。</p>
     <p data-i18n-html="ch11.p3"><strong>哪里不一样？</strong> 北京说没有信号时可以拍打电梯门来引人注意，不列颠哥伦比亚省说不要踢打轿门。各地的求助电话也不同。</p>
     <p data-i18n-html="ch11.p4"><strong>为什么这么坚持不要出去？</strong> 香港劳工处 2012 年 2 月的一份安全警示记录了一起死亡事故：一名大厦管理员从停住的电梯里往外爬，跌到井底身亡。劳工处要求雇员留在原处，等待救援。停在两层之间的轿厢，下面就是空的井道。</p>
     <p data-i18n-html="ch11.p5">轿厢会不会闷死人？机电工程署说，电梯有通风装置、紧急照明和通话设备，留在里面等候是最安全的。</p>
@@ -541,14 +542,19 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../../computing/systems/how-sata-works/">SATA 为什么用了二十多年</a>：<a href="../../../computing/systems/how-sata-works/#ch5">该文第 5 章</a> → <a href="#ch9">本页第 9 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../structures/why-bridges-stand/">桥为什么不塌</a>：<a href="../../structures/why-bridges-stand/#ch5">该文第 5 章</a> → <a href="#ch8">本页第 8 章</a>；<a href="../../structures/why-bridges-stand/#ch7">该文第 7 章</a> → <a href="#ch4">本页第 4 章</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../../physics/mechanics/lever-pulley/">杠杆与滑轮 · 支点挪一挪，省力见分晓</a>：<a href="../../../physics/mechanics/lever-pulley/#step3">该课第 3 步</a> → <a href="#ch2">本页第 2 章</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../../physics/mechanics/newton-laws/">牛顿运动定律 · F = ma 是调出来的</a>：<a href="../../../physics/mechanics/newton-laws/#step5">该课第 5 步</a> → <a href="#ch6">本页第 6 章</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../../physics/modern/how-gravity-bends-time/">广义相对论：质量怎么让时间变慢、让空间弯曲</a>：<a href="../../../physics/modern/how-gravity-bends-time/#ch1">该文第 1 章</a> → <a href="#ch5">本页第 5 章</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../../../probability/stochastic/poisson-process/">泊松过程：定义、公式和算例</a>：<a href="../../../probability/stochastic/poisson-process/#step2">该课第 2 步</a> → <a href="#ch9">本页第 9 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/lever-pulley/">杠杆与滑轮 · 支点挪一挪，省力见分晓</a></li>
-      <li data-i18n-html="site.rel.2"><a href="../../../variants/claude-code/mechanical-energy/">机械能守恒 · 过山车的能量账本</a></li>
-      <li data-i18n-html="site.rel.3"><a href="../../structures/why-bridges-stand/">桥为什么不塌</a></li>
-      <li data-i18n-html="site.rel.4"><a href="../../../variants/claude-code/materials-science/">材料科学 · 应力如何变成断裂</a></li>
-      <li data-i18n-html="site.rel.5"><a href="../../../probability/stochastic/poisson-process/">泊松过程：定义、公式和算例</a></li>
-      <li data-i18n-html="site.rel.6"><a href="../../../computing/systems/how-sata-works/">SATA 为什么用了二十多年</a></li>
+      <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/mechanical-energy/">机械能守恒 · 过山车的能量账本</a></li>
+      <li data-i18n-html="site.rel.2"><a href="../../../variants/claude-code/materials-science/">材料科学 · 应力如何变成断裂</a></li>
     </ul>
   </div>
 </section>
@@ -556,10 +562,11 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong> 写作时打开核对：美国加州法规 Title 8 第 3035、3036、3042、3107 条；香港机电工程署对 2013 年 3 月 2 日北角英皇道电梯事故的技术调查报告（2013 年 7 月）、《升降机急坠的误解》中英文稿（未注明日期）、升降机负责人指南（2012 年版）；香港劳工处安全警示（2012 年 2 月）；国家市场监督管理总局关于 2025 年全国特种设备安全状况的通报（2026 年 4 月 13 日发布）和 2023 年 10 月的通知；北京市市场监督管理局、北京市消防救援局《电梯困人事件应急处置流程》（2025 年 6 月 9 日）；纽约市房屋局、新加坡建设局、Technical Safety BC、英国沃金市议会和伦敦消防局的网页；CPWR 关于电梯和扶梯伤亡的报告（McCann 和 Zaleski，2006 年）；N. Mellor，EN 81-50 的计算，第四届电梯与扶梯技术研讨会；J. Sorsa，电梯交通设计，第十届电梯与扶梯技术研讨会；S. Tanida，arXiv 2012.12571（2021 年）；Certex 的 Certlift 8F 电梯绳数据；通力公司 2013 年 6 月 10 日和 2025 年 10 月 8 日的新闻稿；三菱电机 2016 年 12 月 9 日的新闻稿；TK Elevator 的液压电梯和 MULTI 网页。二手或媒体来源：《美国遗产》（1978 年）和 ASME 的奥的斯小传（历史）；《电梯世界》（1996 年）、吉尼斯世界纪录网站（2023 年）、《99% Invisible》第 99 集、纽约市档案馆的文章（2019 年）（1945 年的坠落）；The Register（2013 年，通力的数字）；CNN（电梯速度）；Propmodo（MULTI 样机）；《海湾新闻》（2026 年 10 月 6 日，吉达塔）。</p><p><strong>模型。</strong> 重力加速度取 9.81 m/s²。绳槽按 EN 81-50 的公式折算；断绳后自由下落到触发速度，再延迟 0.1 秒，然后匀减速；电梯绳的断裂长度等于最小破断力除以每米重量；候梯模型逐个乘客计算，随机数有固定种子。</p><p>由 Claude Code（claude-opus-5-6）写成。2026-12-24 由另一个没有参与写作的 Claude Code 会话（同一模型，也是 AI）独立评审并修改；还没有经过电梯工程师审阅。图和模型都是为本页制作的。</p></div></footer>
 
-<script src="models.js?v=20261224a"></script>
-<script src="copy.zh.js?v=20261224a"></script>
-<script src="copy.en.js?v=20261224a" onerror="void 0"></script>
-<script src="app.js?v=20261224a"></script>
+<script src="models.js?v=c1ecd63c"></script>
+<script src="copy.zh.js?v=83f282b0"></script>
+<script src="copy.en.js?v=b670d491" onerror="void 0"></script>
+<script src="app.js?v=79f5a44c"></script>
+<script defer src="../../../urgent-clear.js?v=11da7038"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>
 </html>

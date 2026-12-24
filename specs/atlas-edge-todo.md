@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3683 linked page pairs · 2322 covered by an atlas edge · 14 with no concept on one side · **1347 to do**.
+3698 linked page pairs · 2335 covered by an atlas edge · 14 with no concept on one side · **1349 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -1545,6 +1545,10 @@ anchor; a link to the page top has no anchor).
 ## 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger → v-t 图像怎么看？斜率是加速度，面积是位移 / Velocity–Time Graph: Slope, Area, Distance and Examples
 
 - `mechanical-energy#step5` → `velocity-vt#step3`
+
+## 牛顿运动定律 · F = ma 是调出来的 / Newton’s Laws of Motion · F = ma, Tuned by Hand → 电梯会突然坠落吗？ / Can an Elevator Fall?
+
+- `newton-laws#step5` → `how-elevators-work#ch6`
 
 ## 牛顿法求根 · 沿切线一刀跳向零点 / Newton’s Method · Leap to the Root Along a Tangent → 梯度下降 · 摸黑下山 / Gradient Descent · Feeling Your Way Downhill
 
@@ -3578,6 +3582,10 @@ anchor; a link to the page top has no anchor).
 ## 飞机为什么能飞 / How Do Planes Fly? → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
 
 - `why-planes-fly#ch11` → `why-we-choose-badly#ch6`: ? → availability-representativeness
+
+## 电梯会突然坠落吗？ / Can an Elevator Fall? → 牛顿运动定律 · F = ma 是调出来的 / Newton’s Laws of Motion · F = ma, Tuned by Hand
+
+- `how-elevators-work#ch6` → `newton-laws#step5`
 
 ## 3D 打印是怎么打出来的，又为什么会失败 / How 3D Printing Works, and Why Prints Fail → 气体压强的微观图景 · 撞墙的账本 / The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits
 

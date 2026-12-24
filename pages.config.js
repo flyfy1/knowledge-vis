@@ -92,6 +92,7 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "structures", name: { zh: "结构工程", en: "Structural Engineering" } },
     { id: "flight", name: { zh: "飞行", en: "Flight" } },
     { id: "ships", name: { zh: "船舶", en: "Ships" } },
+    { id: "machines", name: { zh: "机械", en: "Machines" } },
     { id: "materials", name: { zh: "材料", en: "Materials" } },
     { id: "rail", name: { zh: "铁路", en: "Rail" } },
     { id: "making", name: { zh: "动手制造", en: "Making Things" } }
@@ -463,6 +464,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-chocolate-turns-white",
   "why-concrete-hardens",
   "how-instruments-make-sound",
+  "how-elevators-work",
   "scarcity-moves"
 ];
 
@@ -3029,6 +3031,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "飞机能飞，是因为机翼不停地把空气往下推，空气也以同样大的力往上托机翼。这篇讲清“等时说”错在哪、升力从哪来、为什么会失速、没有动力能滑多远、航程由什么决定。", en: "Planes fly because their wings keep pushing air down, and the air pushes back up. What makes lift, why the equal-time story is wrong, and why planes stall." },
     tags: [{ zh: "空气动力学", en: "Aerodynamics" }, { zh: "飞行", en: "Flight" }, { zh: "流体", en: "Fluids" }, { zh: "长文", en: "Long-form Essay" }],
     category: "engineering", subtopic: "flight", stage: "senior", status: "live", path: "engineering/flight/why-planes-fly/", created: "2026-12-22"
+  },
+  {
+    slug: "how-elevators-work",
+    title: { zh: "电梯会突然坠落吗？", en: "Can an Elevator Fall?" },
+    desc: { zh: "钢丝绳断了，是什么把电梯停住的？从配重、曳引轮到限速器和安全钳，动手试六个模型，看清跳起来有没有用、为什么总要等，以及被困时官方怎么说。", en: "If the cable snaps, what stops an elevator? Try six models of counterweights, grip and safety brakes, see if jumping helps, and read what to do when stuck." },
+    tags: [{ zh: "电梯", en: "Elevators" }, { zh: "机械", en: "Machines" }, { zh: "安全", en: "Safety" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "engineering", subtopic: "machines", stage: "senior", status: "live", path: "engineering/machines/how-elevators-work/", created: "2026-12-24"
   },
   {
     slug: "why-3d-prints-fail",

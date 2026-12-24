@@ -23,6 +23,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "s2e",
+   "to": "how-elevators-work",
+   "anchor": "ch9"
+  },
+  {
    "from": "s2f",
    "to": "binomial-normal",
    "anchor": "step2"
@@ -129,6 +134,15 @@
    "links": [
     {
      "from": "ch7",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-elevators-work",
+   "links": [
+    {
+     "from": "ch9",
      "to": null
     }
    ]

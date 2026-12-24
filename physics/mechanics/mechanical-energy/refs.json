@@ -42,6 +42,15 @@
    ]
   },
   {
+   "from": "how-elevators-work",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step5"
+    }
+   ]
+  },
+  {
    "from": "why-bridges-stand",
    "links": [
     {
