@@ -25,7 +25,7 @@
       "title": { "zh": "三条供能路与临界速度", "en": "The three energy systems and critical speed" },
       "desc": { "zh": "磷酸肌酸撑几秒、糖酵解撑一两分钟、有氧代谢撑几小时；两分钟到半小时的全力运动里，距离 ≈ 临界速度 × 时间 + D′，世界纪录拟合出约 6.2 米/秒。", "en": "Phosphocreatine lasts seconds, glycolysis a minute or two, aerobic metabolism hours; in all-out efforts of two to thirty minutes, distance ≈ critical speed × time + D′, and world records give about 6.2 m/s." },
       "aliases": {
-        "zh": ["供能系统", "三大供能系统", "无氧运动和有氧运动的区别", "磷酸肌酸", "糖酵解", "临界速度", "临界功率", "跑步成绩预测", "能跑多快能跑多久"],
+        "zh": ["供能系统", "三大供能系统", "无氧运动和有氧运动的区别", "磷酸肌酸", "临界速度", "临界功率", "跑步成绩预测", "能跑多快能跑多久"],
         "en": ["energy systems", "phosphocreatine", "anaerobic vs aerobic exercise", "critical speed", "critical power", "W prime", "race time prediction"]
       },
       "relatedPages": ["body-in-balance", "which-way-reactions-go"]

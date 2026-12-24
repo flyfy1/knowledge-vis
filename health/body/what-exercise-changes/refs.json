@@ -28,6 +28,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-cells-make-energy",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch2.p4",
    "to": "body-in-balance",
    "anchor": "ch7"
@@ -84,6 +89,19 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-cells-make-energy",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch6"
+    },
+    {
+     "from": "ch11",
+     "to": "ch4"
+    }
+   ]
+  },
   {
    "from": "what-stress-does",
    "links": [

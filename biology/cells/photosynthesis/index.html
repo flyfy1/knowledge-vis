@@ -10,7 +10,7 @@
   <title>光合作用 · 用光开工的糖厂</title>
   <link rel="stylesheet" href="style.css?v=404bd7b8">
   <script src="model.js?v=6ec1eb0d"></script>
-  <script src="i18n.js?v=08c16af7"></script>
+  <script src="i18n.js?v=4a8b8f20"></script>
   <link rel="stylesheet" href="../../../page-provenance.css">
   <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261224b">
 </head>
@@ -71,7 +71,7 @@
     </div></section>
 
     <section class="step" id="step3" data-step="3"><div class="step-inner">
-      <p class="step-kicker" data-i18n="s3k">第 3 步 · 光强</p><h2 data-i18n="s3t">光越强，叶子就造糖越快吗？会一直快下去吗？</h2><p class="explain" data-i18n-html="s3e">这一步要回答：光强和造糖速度到底是什么关系？用一个简化模型：在空气里的 CO₂ 浓度（约 420 ppm，ppm 表示每一百万份空气里有几份）下，造糖速率（<strong>总光合速率</strong>）先随光强成正比上升，等到 CO₂ 供应跟不上时就不再变快，这叫<strong>光饱和</strong>。另外，叶子细胞一直在做<strong>呼吸作用</strong>：用掉一部分糖来获取能量，白天黑夜都在进行。真正能攒下来的是<strong>净光合速率</strong> = 总光合速率 − 呼吸消耗。速率用示意单位，只比大小。</p>
+      <p class="step-kicker" data-i18n="s3k">第 3 步 · 光强</p><h2 data-i18n="s3t">光越强，叶子就造糖越快吗？会一直快下去吗？</h2><p class="explain" data-i18n-html="s3e">这一步要回答：光强和造糖速度到底是什么关系？用一个简化模型：在空气里的 CO₂ 浓度（约 420 ppm，ppm 表示每一百万份空气里有几份）下，造糖速率（<strong>总光合速率</strong>）先随光强成正比上升，等到 CO₂ 供应跟不上时就不再变快，这叫<strong>光饱和</strong>。另外，叶子细胞一直在做<strong>呼吸作用</strong>：用掉一部分糖来获取能量，白天黑夜都在进行。真正能攒下来的是<strong>净光合速率</strong> = 总光合速率 − 呼吸消耗。速率用示意单位，只比大小。呼吸作用怎样把糖变成 ATP，见<a href="../how-cells-make-energy/#ch1">《细胞呼吸》第 1 章</a>。</p>
       <div class="stage"><canvas id="c3" height="340" role="img" data-i18n-aria="c3a" aria-label="光强与光合速率的关系曲线"></canvas></div>
       <p class="legend"><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="lgGross">总光合速率</span></span><span class="lg"><span class="sw sw-dash"></span><span data-i18n="lgResp">呼吸消耗</span></span><span class="lg"><span class="sw sw-green"></span><span data-i18n="lgNet">净光合速率</span></span><span class="lg"><span class="sw sw-dot"></span><span data-i18n="lgTried">你试过的光强</span></span></p>
       <div class="controls"><label><span data-i18n="lightPct">光强（满日照的 %）</span><output id="i3v"></output><input id="i3" data-step="3" type="range" min="0" max="100" step="1" value="30"></label></div>
@@ -121,10 +121,11 @@
     <h2 data-i18n="site.bl.title">被这些页面引用</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.bl.1"><a href="../cell-structure/">细胞 · 生命的最小单位间</a>：<a href="../cell-structure/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.2"><a href="../../ecology/energy-pyramid/">能量金字塔 · 为什么顶级捕食者那么少</a>：<a href="../../ecology/energy-pyramid/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.3"><a href="../../ecology/food-web/">食物链和食物网：区别、箭头方向、营养级与能量传递</a>：<a href="../../ecology/food-web/#step0">该课第 0 步</a> → <a href="#step1">本页第 1 步</a>；<a href="../../ecology/food-web/#step8">该课第 8 步</a> → <a href="#step1">本页第 1 步</a>；<a href="../../ecology/food-web/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.4"><a href="../../../chemistry/reactions/which-way-reactions-go/">一个反应往哪边走，能走多远</a>：<a href="../../../chemistry/reactions/which-way-reactions-go/#ch8">该文第 8 章</a> → <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.5"><a href="../../../earth/climate/carbon-cycle/">碳循环 · 大气里的碳去了哪里</a>：<a href="../../../earth/climate/carbon-cycle/#step7">该课第 7 步</a> → <a href="#step2">本页第 2 步</a>；<a href="../../../earth/climate/carbon-cycle/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../how-cells-make-energy/">细胞呼吸：食物是怎么变成 ATP 的</a>：<a href="../how-cells-make-energy/#ch1">该文第 1 章</a> → <a href="#step1">本页第 1 步</a>、<a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../ecology/energy-pyramid/">能量金字塔 · 为什么顶级捕食者那么少</a>：<a href="../../ecology/energy-pyramid/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../ecology/food-web/">食物链和食物网：区别、箭头方向、营养级与能量传递</a>：<a href="../../ecology/food-web/#step0">该课第 0 步</a> → <a href="#step1">本页第 1 步</a>；<a href="../../ecology/food-web/#step8">该课第 8 步</a> → <a href="#step1">本页第 1 步</a>；<a href="../../ecology/food-web/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../../chemistry/reactions/which-way-reactions-go/">一个反应往哪边走，能走多远</a>：<a href="../../../chemistry/reactions/which-way-reactions-go/#ch8">该文第 8 章</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../../../earth/climate/carbon-cycle/">碳循环 · 大气里的碳去了哪里</a>：<a href="../../../earth/climate/carbon-cycle/#step7">该课第 7 步</a> → <a href="#step2">本页第 2 步</a>；<a href="../../../earth/climate/carbon-cycle/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
     </ul>
   </div>
 </section>

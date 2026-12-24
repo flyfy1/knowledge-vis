@@ -80,6 +80,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-cells-make-energy",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "why-batteries-hold-so-little",
    "links": [
     {

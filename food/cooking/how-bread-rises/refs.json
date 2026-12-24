@@ -13,6 +13,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch4.limit",
+   "to": "how-cells-make-energy",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch6.p6",
    "to": "ph-scale",
    "anchor": "step1"
@@ -59,6 +64,15 @@
    "links": [
     {
      "from": "step2",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-cells-make-energy",
+   "links": [
+    {
+     "from": "ch8",
      "to": "ch4"
     }
    ]

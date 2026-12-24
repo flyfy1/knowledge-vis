@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3597 linked page pairs · 2267 covered by an atlas edge · 14 with no concept on one side · **1316 to do**.
+3617 linked page pairs · 2278 covered by an atlas edge · 14 with no concept on one side · **1325 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -655,6 +655,10 @@ anchor; a link to the page top has no anchor).
 ## 质量守恒定律：内容、原因、计算与敞口实验 / Law of Conservation of Mass: Definition, Examples and Math → 燃烧三要素（火三角）：可燃物、氧气、温度与灭火原理 / The Fire Triangle: Fuel, Oxygen, Heat, and How to Break It
 
 - `mass-conservation#step5` → `combustion-triangle#step1`
+
+## 细胞 · 生命的最小单位间 / The Cell · Life's Smallest Workshop → 细胞呼吸：食物是怎么变成 ATP 的 / Cellular Respiration Explained: How Cells Turn Food into ATP
+
+- `cell-structure#step2` → `how-cells-make-energy#ch6`: ? → atp-synthase-rotary-motor
 
 ## 细胞 · 生命的最小单位间 / The Cell · Life's Smallest Workshop → 粒子与物态 · 热闹程度即温度 / Particles & States · Temperature Is How Wildly They Move
 
@@ -1911,6 +1915,39 @@ anchor; a link to the page top has no anchor).
 ## 细胞是怎么分裂的 / How Cells Divide → 人为什么会变老 / Why We Age
 
 - `how-cells-divide#ch10` → `why-we-age#ch5`: tissue-renewal-balance → ?
+
+## 细胞呼吸：食物是怎么变成 ATP 的 / Cellular Respiration Explained: How Cells Turn Food into ATP → 血液循环 / Blood Circulation
+
+- `how-cells-make-energy#ch1` → `blood-circulation`: cellular-respiration-overview → ?
+
+## 细胞呼吸：食物是怎么变成 ATP 的 / Cellular Respiration Explained: How Cells Turn Food into ATP → 细胞 · 生命的最小单位间 / The Cell · Life's Smallest Workshop
+
+- `how-cells-make-energy#ch1` → `cell-structure#step2`: cellular-respiration-overview → ?
+
+## 细胞呼吸：食物是怎么变成 ATP 的 / Cellular Respiration Explained: How Cells Turn Food into ATP → 发动机和电动机的工作原理：油车和电车差在哪 / How Car Engines and Electric Motors Work: Gas vs Electric
+
+- `how-cells-make-energy#ch2` → `how-an-engine-moves-a-car#ch2`: ? → otto-cycle-compression-ratio
+
+## 细胞呼吸：食物是怎么变成 ATP 的 / Cellular Respiration Explained: How Cells Turn Food into ATP → 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency
+
+- `how-cells-make-energy#ch2` → `carnot-cycle#step4`: ? → carnot-cycle
+
+## 细胞呼吸：食物是怎么变成 ATP 的 / Cellular Respiration Explained: How Cells Turn Food into ATP → 酶：怎样起作用，受什么影响，酶活力单位怎么算 / Enzymes: How They Work, What Affects Them, Enzyme Units
+
+- `how-cells-make-energy#ch2` → `enzymes#step0`
+
+## 细胞呼吸：食物是怎么变成 ATP 的 / Cellular Respiration Explained: How Cells Turn Food into ATP → 体重为什么难减 / Why Weight Is Hard to Lose
+
+- `how-cells-make-energy#ch2` → `why-weight-is-hard-to-lose#ch1`
+- `how-cells-make-energy#ch9` → `why-weight-is-hard-to-lose#ch3`: ? → metabolic-adaptation
+
+## 细胞呼吸：食物是怎么变成 ATP 的 / Cellular Respiration Explained: How Cells Turn Food into ATP → 身体是怎么稳住的 / How the Body Keeps Things Steady
+
+- `how-cells-make-energy#ch9` → `body-in-balance#ch3`: ? → alcohol-zero-order
+
+## 细胞呼吸：食物是怎么变成 ATP 的 / Cellular Respiration Explained: How Cells Turn Food into ATP → 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works
+
+- `how-cells-make-energy#ch10` → `how-bacteria-beat-antibiotics#ch2`: mitochondria-frontier → ?
 
 ## 基因是怎么决定性状的 / How Genes Become Traits → 原子为什么会粘在一起 / Why Atoms Stick Together
 

@@ -42,7 +42,7 @@
         "en": "Sugar is cut in half, its carbon leaves as carbon dioxide, and its electrons are loaded into carriers such as NADH."
       },
       "aliases": {
-        "zh": ["糖酵解的过程", "三羧酸循环", "柠檬酸循环", "克雷布斯循环", "呼出的二氧化碳从哪来", "NADH 是什么"],
+        "zh": ["糖酵解", "糖酵解的过程", "三羧酸循环", "柠檬酸循环", "克雷布斯循环", "呼出的二氧化碳从哪来", "NADH 是什么"],
         "en": ["glycolysis", "Krebs cycle", "citric acid cycle", "TCA cycle", "where does exhaled carbon dioxide come from", "what is NADH"]
       },
       "relatedPages": ["enzymes", "membrane-transport"]

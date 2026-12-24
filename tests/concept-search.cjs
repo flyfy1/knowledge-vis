@@ -2012,6 +2012,15 @@ chapters.push(
   ['有丝分裂各时期特点', 'mitosis stages in order', DIVIDE + '#ch6'],
   ['周期蛋白', 'cyclin', DIVIDE + '#ch8'],
 );
+// how-cells-make-energy (2026-12-24, biology/cells).
+const RESPIRE = 'biology/cells/how-cells-make-energy/';
+chapters.push(
+  ['糖酵解', 'glycolysis', RESPIRE + '#ch3'],
+  ['电子传递链', 'electron transport chain', RESPIRE + '#ch5'],
+  ['ATP 合酶', 'ATP synthase', RESPIRE + '#ch6'],
+  ['一个葡萄糖产生多少 ATP', 'how many ATP per glucose', RESPIRE + '#ch7'],
+  ['内共生学说', 'endosymbiotic theory', RESPIRE + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2323,6 +2332,11 @@ for (const q of ['雷达原理', 'how does radar work']) {
 for (const q of ['有丝分裂', 'mitosis', '细胞为什么要分裂', 'what is mitosis']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === DIVIDE, `"${q}" opens the page ${DIVIDE} itself (got ${hit && hit.href})`);
+}
+// how-cells-make-energy: the question of the whole page opens the page itself.
+for (const q of ['细胞呼吸', 'cellular respiration']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === RESPIRE, `"${q}" opens the page ${RESPIRE} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

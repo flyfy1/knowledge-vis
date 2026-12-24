@@ -93,17 +93,66 @@
    "anchor": "ch4"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "cell-structure",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "membrane-transport",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "photosynthesis",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "which-way-reactions-go",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-bread-rises",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "what-exercise-changes",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
  "related": [
-  "photosynthesis",
-  "cell-structure",
   "blood-circulation",
   "enzymes",
-  "membrane-transport",
   "why-atoms-stick-together",
-  "which-way-reactions-go",
-  "what-exercise-changes",
-  "how-bread-rises",
   "how-bacteria-beat-antibiotics"
  ],
  "bindings": [

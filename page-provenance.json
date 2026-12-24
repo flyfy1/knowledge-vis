@@ -6228,6 +6228,21 @@
       "path": "biology/cells/how-cells-divide/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-cells-make-energy": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-cells-make-energy-20261224",
+      "kind": "original",
+      "sourceRevision": "",
+      "previousSourceRevision": "",
+      "scope": {
+        "zh": "整篇长文从零编写：细胞呼吸和喘气是一回事吗？；为什么不一把火把糖烧掉？ATP 又放出了什么？；第一步：不用氧，怎么把糖切成两半？；第二步：呼出的二氧化碳是从哪来的？；第三步：电子往下走，质子为什么往外推？；第四步：ATP 合酶真的在转吗？；一个葡萄糖到底能换几个 ATP：38、36、32 还是 30？；没有氧，细胞怎么办？乳酸是坏东西吗？；脂肪为什么更顶用？蛋白质和酒精呢？；线粒体从哪里来？还有什么没弄清？（2026 年 12 月）；一口气看完整条路：“提高代谢”的话站得住吗？",
+        "en": "Whole essay written from scratch: Is cellular respiration the same as breathing?; Why don't cells just burn sugar? And what does ATP really release?; How can a cell split sugar without oxygen?; Where does the carbon dioxide you breathe out come from?; How does the electron transport chain push protons out?; Does ATP synthase really spin?; How many ATP does one glucose make: 38, 36, 32 or 30?; What do cells do without oxygen? Is lactic acid bad?; Why does fat hold more energy than sugar? What about protein and alcohol?; Where did mitochondria come from, and what is still open? (December 2026); The whole picture in one go: can you “boost your metabolism”?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "biology/cells/how-cells-make-energy/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

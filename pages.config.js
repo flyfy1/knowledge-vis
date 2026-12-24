@@ -455,6 +455,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-the-columbian-exchange-changed",
   "how-radar-works",
   "how-cells-divide",
+  "how-cells-make-energy",
   "scarcity-moves"
 ];
 
@@ -2419,6 +2420,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "有丝分裂分哪几个时期？细胞为什么要分裂，而不是一直长大？46 条染色体怎样一条不多、一条不少地分到两边？用五个可以动手的模型讲清细胞周期、纺锤体和检查点，再讲减数分裂为什么会出错。", en: "The stages of mitosis in order, the phases of the cell cycle, why cells divide instead of growing, and how 46 chromosomes are shared without losing one." },
     tags: [{ zh: "生物", en: "Biology" }, { zh: "细胞", en: "The Cell" }, { zh: "有丝分裂", en: "Mitosis" }, { zh: "长文", en: "Long-form Essay" }],
     category: "biology", subtopic: "cells", stage: "senior", status: "live", path: "biology/cells/how-cells-divide/", created: "2026-12-24"
+  },
+  {
+    slug: "how-cells-make-energy",
+    title: { zh: "细胞呼吸：食物是怎么变成 ATP 的", en: "Cellular Respiration Explained: How Cells Turn Food into ATP" },
+    desc: { zh: "吃下去的糖怎么变成肌肉能用的 ATP？从糖酵解、三羧酸循环、电子传递到会转的 ATP 合酶，讲清一个葡萄糖换几个 ATP、没有氧怎么办，以及“ATP 的能量存在键里”错在哪，附五个可动手的模型。", en: "Cellular respiration step by step: glycolysis, the Krebs cycle, electron transport and the spinning ATP synthase, and why books say 38, 32 or 30 ATP." },
+    tags: [{ zh: "细胞呼吸", en: "Cellular Respiration" }, { zh: "线粒体", en: "Mitochondria" }, { zh: "生物化学", en: "Biochemistry" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "biology", subtopic: "cells", stage: "senior", status: "live", path: "biology/cells/how-cells-make-energy/", created: "2026-12-24"
   },
   {
     slug: "how-genes-become-traits",

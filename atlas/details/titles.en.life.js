@@ -13,6 +13,7 @@ Dynamic energy balance: weight approaches a new level instead of falling in a li
 Parts of the brain and their functions: lobes, cerebellum, brainstem
 The phases of the cell cycle
 Same DNA, different cells
+The stages of cellular respiration
 Confirmation bias: testing only what will say yes
 The marshmallow test: how delay of gratification is measured
 Divorce prediction on new couples: why the 90% falls
@@ -50,6 +51,7 @@ Half-life and the dosing plateau
 Dual-task interference: two tasks, one bottleneck
 Response vigour and the opportunity cost of time
 Gene switches: repressors, activators and memory
+Glycolysis and the Krebs cycle
 The four horsemen and the 5 to 1 ratio: averages, not rules
 The selection shadow: why natural selection fades with age
 Income and well-being: the log curve and the plateau dispute
@@ -85,6 +87,7 @@ Cortical maps and plasticity: a moved border is not new wiring
 Do arguments cause unhappiness, or the reverse?
 Defaults and choice architecture: not choosing is a choice
 The Easterlin paradox and relative income: comparing with others
+The electron transport chain and the proton gradient
 How emotion regulation develops: from the adult to the child
 Epistasis, and traits wrongly blamed on one gene
 Oral absorption, first-pass effect, and bioavailability
@@ -108,6 +111,7 @@ Surrogate endpoints: a better number is not a healthier person
 Temporal motivation theory and procrastination
 The vocabulary spurt: acceleration without a switch
 Affinity maturation: how antibodies improve
+ATP synthase, a rotary motor
 The bystander effect and diffusion of responsibility
 The cost of chronic short sleep
 Co-regulation: the still face, mismatch and repair
@@ -141,6 +145,7 @@ Vaccine efficacy as relative risk reduction
 Vocabulary norms, variability and late talkers
 What causes allergies: IgE and mast cells
 Why antibiotics do not work on viruses
+How many ATP per glucose
 How much attachment predicts
 The Big Five: five continuous scales
 Appraisal: challenge or threat
@@ -186,6 +191,7 @@ Drawings as tests: weak for intelligence, no use for spotting abuse
 How adults respond to children's emotions: the evidence on emotion coaching
 Does attention training work? Near and far transfer
 The frontier of exercise science (2026)
+Fermentation and lactate: life without oxygen
 Goal setting: effects and side effects
 Changing a habit: friction, substitution and if-then plans
 The frontier of happiness research (2026)
@@ -219,6 +225,7 @@ The frontier of habit research (2026)
 The frontier of immunology (2026)
 The frontier of child language research (2026)
 Prebunking, discernment and AI (2026)
+Where mitochondria came from, and open questions
 The frontier of motivation research (2026)
 What a polygenic risk score can and cannot say
 The frontier of psychological testing (2026)

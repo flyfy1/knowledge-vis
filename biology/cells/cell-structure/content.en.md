@@ -70,7 +70,7 @@ nav2: 2 Workstations
 
 STEP 2 · WORKSTATIONS {#s2k .step-kicker i18n=text}
 
-This step answers: what does each structure do? Light up the mitochondrion, chloroplast, vacuole, and cytoplasm one by one; lit structures stay visible and the count accumulates. An **organelle** is a specialised structure inside a cell; cytoplasm is the internal setting where many activities happen. {#s2e .explain}
+This step answers: what does each structure do? Light up the mitochondrion, chloroplast, vacuole, and cytoplasm one by one; lit structures stay visible and the count accumulates. An **organelle** is a specialised structure inside a cell; cytoplasm is the internal setting where many activities happen. For the tiny machine that spins inside mitochondria, see [[how-cells-make-energy#ch6|Cellular Respiration Explained, chapter 6]]. {#s2e .explain}
 
 ::: html step2-1
 s2Svg: Plant cell cross-section: lit organelles are highlighted

@@ -79,7 +79,7 @@ const STRINGS = {
     s2readout: "做 {m} g 葡萄糖：用掉 {co2} g CO₂ 和 {w} g 水，放出 {o2} g 氧气。两边都是 {tot} g，质量守恒。糖里 {fc} g（{share}%）来自 CO₂，{fw} g 来自水。",
     s3t: "光越强，叶子就造糖越快吗？会一直快下去吗？",
     s3k: "第 3 步 · 光强",
-    s3e: "这一步要回答：光强和造糖速度到底是什么关系？用一个简化模型：在空气里的 CO₂ 浓度（约 420 ppm，ppm 表示每一百万份空气里有几份）下，造糖速率（<strong>总光合速率</strong>）先随光强成正比上升，等到 CO₂ 供应跟不上时就不再变快，这叫<strong>光饱和</strong>。另外，叶子细胞一直在做<strong>呼吸作用</strong>：用掉一部分糖来获取能量，白天黑夜都在进行。真正能攒下来的是<strong>净光合速率</strong> = 总光合速率 − 呼吸消耗。速率用示意单位，只比大小。",
+    s3e: "这一步要回答：光强和造糖速度到底是什么关系？用一个简化模型：在空气里的 CO₂ 浓度（约 420 ppm，ppm 表示每一百万份空气里有几份）下，造糖速率（<strong>总光合速率</strong>）先随光强成正比上升，等到 CO₂ 供应跟不上时就不再变快，这叫<strong>光饱和</strong>。另外，叶子细胞一直在做<strong>呼吸作用</strong>：用掉一部分糖来获取能量，白天黑夜都在进行。真正能攒下来的是<strong>净光合速率</strong> = 总光合速率 − 呼吸消耗。速率用示意单位，只比大小。呼吸作用怎样把糖变成 ATP，见<a href=\"../how-cells-make-energy/#ch1\">《细胞呼吸》第 1 章</a>。",
     c3a: "光强与光合速率的关系曲线",
     lgGross: "总光合速率",
     lgResp: "呼吸消耗",
@@ -150,10 +150,11 @@ const STRINGS = {
     "site.crumb.sub": "细胞与分子",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../cell-structure/\">细胞 · 生命的最小单位间</a>：<a href=\"../cell-structure/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.2": "<a href=\"../../ecology/energy-pyramid/\">能量金字塔 · 为什么顶级捕食者那么少</a>：<a href=\"../../ecology/energy-pyramid/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../../ecology/food-web/\">食物链和食物网：区别、箭头方向、营养级与能量传递</a>：<a href=\"../../ecology/food-web/#step0\">该课第 0 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../ecology/food-web/#step8\">该课第 8 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../ecology/food-web/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.4": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch8\">该文第 8 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.5": "<a href=\"../../../earth/climate/carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>：<a href=\"../../../earth/climate/carbon-cycle/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../earth/climate/carbon-cycle/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.2": "<a href=\"../how-cells-make-energy/\">细胞呼吸：食物是怎么变成 ATP 的</a>：<a href=\"../how-cells-make-energy/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>、<a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.3": "<a href=\"../../ecology/energy-pyramid/\">能量金字塔 · 为什么顶级捕食者那么少</a>：<a href=\"../../ecology/energy-pyramid/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.4": "<a href=\"../../ecology/food-web/\">食物链和食物网：区别、箭头方向、营养级与能量传递</a>：<a href=\"../../ecology/food-web/#step0\">该课第 0 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../ecology/food-web/#step8\">该课第 8 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../ecology/food-web/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.5": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch8\">该文第 8 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.6": "<a href=\"../../../earth/climate/carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>：<a href=\"../../../earth/climate/carbon-cycle/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../earth/climate/carbon-cycle/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     pageTitle: "Photosynthesis · A Sugar Factory Run by Light",
@@ -230,7 +231,7 @@ const STRINGS = {
     s2readout: "Making {m} g of glucose uses {co2} g of CO₂ and {w} g of water and releases {o2} g of oxygen. Both sides total {tot} g: mass is conserved. Of the sugar, {fc} g ({share}%) comes from CO₂ and {fw} g from water.",
     s3t: "Does stronger light always mean faster sugar-making, and does it keep speeding up?",
     s3k: "Step 3 · Light",
-    s3e: "The question here: how exactly does sugar-making speed depend on light? We use a simplified model. At the CO₂ level of ordinary air (about 420 ppm, meaning 420 parts in every million parts of air), the sugar-making rate (the <strong>gross photosynthesis rate</strong>) first rises in proportion to light, then stops rising once the CO₂ supply cannot keep up; this is called <strong>light saturation</strong>. Meanwhile the leaf cells are always carrying out <strong>respiration</strong>: they burn part of their sugar for energy, day and night. What the leaf actually banks is the <strong>net photosynthesis rate</strong> = gross rate − respiration. Rates are in illustrative units, for comparison only.",
+    s3e: "The question here: how exactly does sugar-making speed depend on light? We use a simplified model. At the CO₂ level of ordinary air (about 420 ppm, meaning 420 parts in every million parts of air), the sugar-making rate (the <strong>gross photosynthesis rate</strong>) first rises in proportion to light, then stops rising once the CO₂ supply cannot keep up; this is called <strong>light saturation</strong>. Meanwhile the leaf cells are always carrying out <strong>respiration</strong>: they burn part of their sugar for energy, day and night. What the leaf actually banks is the <strong>net photosynthesis rate</strong> = gross rate − respiration. Rates are in illustrative units, for comparison only. For how respiration turns sugar into ATP, see <a href=\"../how-cells-make-energy/#ch1\">Cellular Respiration Explained, chapter 1</a>.",
     c3a: "Photosynthesis rate against light intensity",
     lgGross: "gross photosynthesis",
     lgResp: "respiration",
@@ -301,10 +302,11 @@ const STRINGS = {
     "site.crumb.sub": "Cells & Molecules",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../cell-structure/\">The Cell · Life's Smallest Workshop</a>: <a href=\"../cell-structure/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.2": "<a href=\"../../ecology/energy-pyramid/\">The Energy Pyramid · Why Top Predators Are Rare</a>: <a href=\"../../ecology/energy-pyramid/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../../ecology/food-web/\">Food Chain vs Food Web: Arrows, Trophic Levels, Energy</a>: <a href=\"../../ecology/food-web/#step0\">its step 0</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../ecology/food-web/#step8\">its step 8</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../ecology/food-web/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.4": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch8\">its chapter 8</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.5": "<a href=\"../../../earth/climate/carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>: <a href=\"../../../earth/climate/carbon-cycle/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../earth/climate/carbon-cycle/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.2": "<a href=\"../how-cells-make-energy/\">Cellular Respiration Explained: How Cells Turn Food into ATP</a>: <a href=\"../how-cells-make-energy/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>, <a href=\"#step3\">this page step 3</a>",
+    "site.bl.3": "<a href=\"../../ecology/energy-pyramid/\">The Energy Pyramid · Why Top Predators Are Rare</a>: <a href=\"../../ecology/energy-pyramid/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.4": "<a href=\"../../ecology/food-web/\">Food Chain vs Food Web: Arrows, Trophic Levels, Energy</a>: <a href=\"../../ecology/food-web/#step0\">its step 0</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../ecology/food-web/#step8\">its step 8</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../ecology/food-web/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.5": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch8\">its chapter 8</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.6": "<a href=\"../../../earth/climate/carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>: <a href=\"../../../earth/climate/carbon-cycle/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../earth/climate/carbon-cycle/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 

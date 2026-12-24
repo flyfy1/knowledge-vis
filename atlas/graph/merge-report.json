@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2151,
-    "edges": 3711,
+    "nodes": 2158,
+    "edges": 3722,
     "trails": 14,
     "questions": 124,
-    "fragments": 411
+    "fragments": 412
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -4194,6 +4194,138 @@
         "heritability",
         "polygenic-score-limits",
         "genotype-phenotype-frontier"
+      ]
+    },
+    {
+      "concept": "cellular-respiration-overview",
+      "page": "photosynthesis",
+      "taughtBy": [
+        "photosynthesis"
+      ]
+    },
+    {
+      "concept": "cellular-respiration-overview",
+      "page": "cell-structure",
+      "taughtBy": [
+        "cell-structure"
+      ]
+    },
+    {
+      "concept": "cellular-respiration-overview",
+      "page": "blood-circulation",
+      "taughtBy": [
+        "blood-circulation"
+      ]
+    },
+    {
+      "concept": "glycolysis-krebs-carriers",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "glycolysis-krebs-carriers",
+      "page": "membrane-transport",
+      "taughtBy": [
+        "membrane-transport"
+      ]
+    },
+    {
+      "concept": "electron-transport-proton-gradient",
+      "page": "membrane-transport",
+      "taughtBy": [
+        "membrane-transport"
+      ]
+    },
+    {
+      "concept": "electron-transport-proton-gradient",
+      "page": "photosynthesis",
+      "taughtBy": [
+        "photosynthesis"
+      ]
+    },
+    {
+      "concept": "atp-synthase-rotary-motor",
+      "page": "why-atoms-stick-together",
+      "taughtBy": [
+        "confinement-kinetic-energy",
+        "h2-plus-lcao",
+        "bond-order-mo-filling",
+        "huckel-aromaticity",
+        "polar-to-ionic-bond",
+        "madelung-lattice-energy",
+        "energy-bands-band-gap",
+        "vsepr-hybridisation",
+        "intermolecular-forces",
+        "lennard-jones-md",
+        "structure-determines-properties",
+        "polymer-entropic-spring",
+        "protein-folding-hp",
+        "electronic-structure-frontier",
+        "four-questions-for-a-material"
+      ]
+    },
+    {
+      "concept": "atp-synthase-rotary-motor",
+      "page": "photosynthesis",
+      "taughtBy": [
+        "photosynthesis"
+      ]
+    },
+    {
+      "concept": "atp-yield-per-glucose",
+      "page": "which-way-reactions-go",
+      "taughtBy": [
+        "spontaneity-total-entropy",
+        "entropy-counting-microstates",
+        "boltzmann-factor",
+        "gibbs-free-energy",
+        "chemical-potential",
+        "reaction-quotient-equilibrium-constant",
+        "kinetics-vs-thermodynamics",
+        "coupled-reactions-ellingham",
+        "haber-bosch",
+        "phase-separation-regular-solution",
+        "thermodynamic-minimum-frontier"
+      ]
+    },
+    {
+      "concept": "fermentation-carrier-recycling",
+      "page": "what-exercise-changes",
+      "taughtBy": [
+        "energy-systems-critical-power",
+        "vo2max-oxygen-chain",
+        "fitness-fatigue-model",
+        "strength-neural-hypertrophy",
+        "exercise-dose-response",
+        "exercise-frontier"
+      ]
+    },
+    {
+      "concept": "fermentation-carrier-recycling",
+      "page": "how-bread-rises",
+      "taughtBy": [
+        "gluten-network",
+        "bakers-percentage-hydration",
+        "yeast-dough-fermentation",
+        "sourdough-yeast-lab-balance",
+        "oven-spring",
+        "starch-gelatinisation-crumb-set",
+        "bread-frontier"
+      ]
+    },
+    {
+      "concept": "mitochondria-frontier",
+      "page": "how-bacteria-beat-antibiotics",
+      "taughtBy": [
+        "bacterial-cell-vs-virus",
+        "luria-delbruck-fluctuation",
+        "resistance-mechanisms",
+        "horizontal-gene-transfer-plasmid",
+        "course-length-evidence",
+        "antibiotic-pipeline-economics",
+        "antimicrobial-resistance-frontier"
       ]
     },
     {
@@ -28453,10 +28585,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4482700,
+  "sizeBytes": 4494133,
   "questionsBytes": 173006,
-  "combinedBytes": 4655706,
-  "indexBytes": 84802,
+  "combinedBytes": 4667139,
+  "indexBytes": 85083,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 226705,
@@ -28474,10 +28606,10 @@
     "measurement.edges": 283435,
     "measurement.questions": 30126,
     "matter.nodes": 98515,
-    "matter.edges": 116292,
+    "matter.edges": 117441,
     "matter.questions": 7898,
-    "life.nodes": 196237,
-    "life.edges": 197706,
+    "life.nodes": 201642,
+    "life.edges": 201822,
     "life.questions": 2806,
     "earth.nodes": 107017,
     "earth.edges": 151347,
@@ -28498,7 +28630,7 @@
     "titles.zh.systems": 2894,
     "titles.zh.measurement": 3822,
     "titles.zh.matter": 4725,
-    "titles.zh.life": 9910,
+    "titles.zh.life": 10109,
     "titles.zh.earth": 4785,
     "titles.zh.computing": 24823,
     "titles.zh.society": 20384,
@@ -28509,7 +28641,7 @@
     "titles.en.systems": 3503,
     "titles.en.measurement": 4379,
     "titles.en.matter": 5698,
-    "titles.en.life": 11942,
+    "titles.en.life": 12210,
     "titles.en.earth": 5743,
     "titles.en.computing": 27455,
     "titles.en.society": 23685,
@@ -28522,7 +28654,7 @@
     "titles.zh.systems": 2894,
     "titles.zh.measurement": 3822,
     "titles.zh.matter": 4725,
-    "titles.zh.life": 9910,
+    "titles.zh.life": 10109,
     "titles.zh.earth": 4785,
     "titles.zh.computing": 24823,
     "titles.zh.society": 20384,
@@ -28533,7 +28665,7 @@
     "titles.en.systems": 3503,
     "titles.en.measurement": 4379,
     "titles.en.matter": 5698,
-    "titles.en.life": 11942,
+    "titles.en.life": 12210,
     "titles.en.earth": 5743,
     "titles.en.computing": 27455,
     "titles.en.society": 23685,
@@ -28543,5 +28675,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 112257
+  "upfrontBytes": 112538
 }

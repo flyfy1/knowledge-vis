@@ -149,6 +149,15 @@
    ]
   },
   {
+   "from": "how-cells-make-energy",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
    "from": "how-genes-become-traits",
    "links": [
     {

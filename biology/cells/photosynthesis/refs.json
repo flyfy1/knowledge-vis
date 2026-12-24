@@ -3,6 +3,11 @@
  "page": "photosynthesis",
  "refs": [
   {
+   "from": "s3e",
+   "to": "how-cells-make-energy",
+   "anchor": "ch1"
+  },
+  {
    "from": "s5e",
    "to": "carbon-cycle",
    "anchor": "step0"
@@ -15,6 +20,19 @@
     {
      "from": "step5",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-cells-make-energy",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step1"
+    },
+    {
+     "from": "ch1",
+     "to": "step3"
     }
    ]
   },

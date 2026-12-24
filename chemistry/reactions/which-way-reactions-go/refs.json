@@ -138,6 +138,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch8.limit",
+   "to": "how-cells-make-energy",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch10.p2",
    "to": "why-atoms-stick-together",
    "anchor": "ch7"
@@ -164,6 +169,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-cells-make-energy",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch8"
+    }
+   ]
+  },
   {
    "from": "why-atoms-stick-together",
    "links": [

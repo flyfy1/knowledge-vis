@@ -236,7 +236,7 @@ const STR = {
     s4readout: "ATP 供应 {s}%，漏进 ×{l}：细胞内停在 {ci} mM，膜外的 Na⁺ 是膜内的 {ratio} 倍。这时每分钟漏进 {flux} mM，也泵出这么多，要用 {atp} mM 的 ATP（每个 ATP 送 3 个 Na⁺）。曲线在 300 分钟里从 {c0} 走到 {c1} mM。",
     s4none: "ATP 供应 0%，漏进 ×{l}：泵不工作，要等细胞内和膜外一样咸（145 mM）才会平衡。曲线在 300 分钟里从 {c0} 走到 {c1} mM。",
     s4cut: "没有 ATP，泵停了，Na⁺ 只进不出：从 {c0} mM 开始，60 分钟后 {c60} mM，300 分钟后 {c1} mM。膜外是 145 mM，浓度差渐渐消失。",
-    x4p1: "这个浓度差值得花钱维持，因为它像一块充好的电池。神经细胞用它建立<a href=\"../../body/neuroscience-basics/#step0\">静息电位</a>、发出每一个信号；下一节里，细胞用它把糖拉进来。",
+    x4p1: "这个浓度差值得花钱维持，因为它像一块充好的电池。神经细胞用它建立<a href=\"../../body/neuroscience-basics/#step0\">静息电位</a>、发出每一个信号；下一节里，细胞用它把糖拉进来。泵花掉的 ATP 是怎么造出来的，见<a href=\"../how-cells-make-energy/#ch6\">《细胞呼吸》第 6 章</a>。",
     h10t: "继发性主动运输：小肠怎样逆着浓度差吸收葡萄糖？",
     nav10: "协同转运",
     k10: "协同转运",
@@ -308,13 +308,14 @@ const STR = {
     "site.crumb.cat": "生物",
     "site.crumb.sub": "细胞与分子",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../chemistry/reactions/why-batteries-hold-so-little/\">电池为什么就是装不下更多电</a>：<a href=\"../../../chemistry/reactions/why-batteries-hold-so-little/#ch4\">该文第 4 章</a>",
-    "site.bl.2": "<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/\">油和水为什么不相溶</a>：<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/#ch7\">该文第 7 章</a>",
-    "site.bl.3": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch4\">该文第 4 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
-    "site.bl.4": "<a href=\"../../../health/body/what-exercise-changes/\">运动到底改变了身体什么</a>：<a href=\"../../../health/body/what-exercise-changes/#ch4\">该文第 4 章</a>",
-    "site.bl.5": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../../probability/stochastic/random-walks/#ch3\">该文第 3 章</a>",
-    "site.bl.6": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>：<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch9\">该文第 9 章</a>",
-    "site.bl.7": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch8\">该文第 8 章</a>"
+    "site.bl.1": "<a href=\"../how-cells-make-energy/\">细胞呼吸：食物是怎么变成 ATP 的</a>：<a href=\"../how-cells-make-energy/#ch3\">该文第 3 章</a> → <a href=\"#step10\">本页第 10 步</a>；<a href=\"../how-cells-make-energy/#ch5\">该文第 5 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.2": "<a href=\"../../../chemistry/reactions/why-batteries-hold-so-little/\">电池为什么就是装不下更多电</a>：<a href=\"../../../chemistry/reactions/why-batteries-hold-so-little/#ch4\">该文第 4 章</a>",
+    "site.bl.3": "<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/\">油和水为什么不相溶</a>：<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/#ch7\">该文第 7 章</a>",
+    "site.bl.4": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch4\">该文第 4 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
+    "site.bl.5": "<a href=\"../../../health/body/what-exercise-changes/\">运动到底改变了身体什么</a>：<a href=\"../../../health/body/what-exercise-changes/#ch4\">该文第 4 章</a>",
+    "site.bl.6": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../../probability/stochastic/random-walks/#ch3\">该文第 3 章</a>",
+    "site.bl.7": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>：<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch9\">该文第 9 章</a>",
+    "site.bl.8": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch8\">该文第 8 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -551,7 +552,7 @@ const STR = {
     s4readout: "ATP supply {s}%, leak ×{l}: the inside settles at {ci} mM, so there is {ratio} times as much Na⁺ outside. There, {flux} mM leaks in and is pumped out every minute, for {atp} mM of ATP (3 Na⁺ per ATP). The curve runs from {c0} to {c1} mM in 300 minutes.",
     s4none: "ATP supply 0%, leak ×{l}: the pump does nothing, so there is no balance until the inside is as salty as the outside (145 mM). The curve runs from {c0} to {c1} mM in 300 minutes.",
     s4cut: "No ATP, so the pump has stopped and Na⁺ only comes in: from {c0} mM to {c60} mM after 60 minutes and {c1} mM after 300. The outside is at 145 mM, and the difference fades away.",
-    x4p1: "The difference is worth its price, because it works like a charged battery. Nerve cells use it for <a href=\"../../body/neuroscience-basics/#step0\">the resting voltage</a> and every signal; the next section uses it to pull in sugar.",
+    x4p1: "The difference is worth its price, because it works like a charged battery. Nerve cells use it for <a href=\"../../body/neuroscience-basics/#step0\">the resting voltage</a> and every signal; the next section uses it to pull in sugar. For how the ATP that the pump spends is made, see <a href=\"../how-cells-make-energy/#ch6\">Cellular Respiration Explained, chapter 6</a>.",
     h10t: "Secondary active transport: how does the gut pull in glucose against the difference?",
     nav10: "Cotransport",
     k10: "Cotransport",
@@ -623,13 +624,14 @@ const STR = {
     "site.crumb.cat": "Biology",
     "site.crumb.sub": "Cells & Molecules",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../chemistry/reactions/why-batteries-hold-so-little/\">Why Batteries Just Can't Hold More Charge</a>: <a href=\"../../../chemistry/reactions/why-batteries-hold-so-little/#ch4\">its chapter 4</a>",
-    "site.bl.2": "<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/\">Why Don't Oil and Water Mix?</a>: <a href=\"../../../food/cooking/why-oil-and-water-dont-mix/#ch7\">its chapter 7</a>",
-    "site.bl.3": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch4\">its chapter 4</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
-    "site.bl.4": "<a href=\"../../../health/body/what-exercise-changes/\">What Exercise Changes in the Body</a>: <a href=\"../../../health/body/what-exercise-changes/#ch4\">its chapter 4</a>",
-    "site.bl.5": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../../probability/stochastic/random-walks/#ch3\">its chapter 3</a>",
-    "site.bl.6": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch9\">its chapter 9</a>",
-    "site.bl.7": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch8\">its chapter 8</a>"
+    "site.bl.1": "<a href=\"../how-cells-make-energy/\">Cellular Respiration Explained: How Cells Turn Food into ATP</a>: <a href=\"../how-cells-make-energy/#ch3\">its chapter 3</a> → <a href=\"#step10\">this page step 10</a>; <a href=\"../how-cells-make-energy/#ch5\">its chapter 5</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.2": "<a href=\"../../../chemistry/reactions/why-batteries-hold-so-little/\">Why Batteries Just Can't Hold More Charge</a>: <a href=\"../../../chemistry/reactions/why-batteries-hold-so-little/#ch4\">its chapter 4</a>",
+    "site.bl.3": "<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/\">Why Don't Oil and Water Mix?</a>: <a href=\"../../../food/cooking/why-oil-and-water-dont-mix/#ch7\">its chapter 7</a>",
+    "site.bl.4": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch4\">its chapter 4</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
+    "site.bl.5": "<a href=\"../../../health/body/what-exercise-changes/\">What Exercise Changes in the Body</a>: <a href=\"../../../health/body/what-exercise-changes/#ch4\">its chapter 4</a>",
+    "site.bl.6": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../../probability/stochastic/random-walks/#ch3\">its chapter 3</a>",
+    "site.bl.7": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch9\">its chapter 9</a>",
+    "site.bl.8": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch8\">its chapter 8</a>"
   }
 };
 let currentLang = 'en';

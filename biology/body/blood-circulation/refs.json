@@ -32,6 +32,15 @@
    ]
   },
   {
+   "from": "how-cells-make-energy",
+   "links": [
+    {
+     "from": "ch1",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "membrane-transport",
    "links": [
     {

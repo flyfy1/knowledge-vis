@@ -107,6 +107,15 @@
    ]
   },
   {
+   "from": "how-cells-make-energy",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "membrane-transport",
    "links": [
     {

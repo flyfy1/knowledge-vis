@@ -45,6 +45,19 @@
  ],
  "backlinks": [
   {
+   "from": "how-cells-make-energy",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    },
+    {
+     "from": "ch9",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "how-the-pyramids-were-built",
    "links": [
     {
