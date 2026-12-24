@@ -259,7 +259,7 @@ cv.aria: Chart with enthalpy change on the horizontal axis and entropy change on
 cv.x: ΔH° (kJ/mol) →
 cv.y: ΔS° J/(mol·K)
 cv.line: ΔG° = 0
-cv.go: This side goes on its own
+cv.go: Goes on its own
 read.h: ΔH°
 read.s: ΔS°
 read.g: ΔG° at this temperature

@@ -179,7 +179,7 @@ window.ESSAY_COPY.en = {
   "ch4.cv.x": "ΔH° (kJ/mol) →",
   "ch4.cv.y": "ΔS° J/(mol·K)",
   "ch4.cv.line": "ΔG° = 0",
-  "ch4.cv.go": "This side goes on its own",
+  "ch4.cv.go": "Goes on its own",
   "ch4.read.h": "ΔH°",
   "ch4.read.s": "ΔS°",
   "ch4.read.g": "ΔG° at this temperature",
