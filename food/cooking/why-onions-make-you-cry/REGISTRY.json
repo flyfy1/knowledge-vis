@@ -13,95 +13,232 @@
     "en": "Cutting opens cells and lets an enzyme meet its raw material. How to cut onions without crying, tip by tip, and what keeps a cut apple from browning."
   },
   "tags": [
-    { "zh": "洋葱", "en": "Onions" },
-    { "zh": "酶", "en": "Enzymes" },
-    { "zh": "食品科学", "en": "Food Science" },
-    { "zh": "长文", "en": "Long-form Essay" }
+    {
+      "zh": "洋葱",
+      "en": "Onions"
+    },
+    {
+      "zh": "酶",
+      "en": "Enzymes"
+    },
+    {
+      "zh": "食品科学",
+      "en": "Food Science"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
   ],
   "concepts": [
     {
       "id": "enzyme-substrate-compartments",
       "anchor": "#ch2",
-      "title": { "zh": "酶和原料分开放：切开才反应", "en": "Enzyme and raw material kept apart until the cell is cut" },
+      "title": {
+        "zh": "酶和原料分开放：切开才反应",
+        "en": "Enzyme and raw material kept apart until the cell is cut"
+      },
       "desc": {
         "zh": "完整的细胞里两样东西碰不到；刀只打开它经过的那层细胞，切得越小、压得越狠，反应越多。",
         "en": "In an intact cell the two never meet; a knife opens only the cells it passes through, so smaller pieces and harder crushing give more reaction."
       },
       "aliases": {
-        "zh": ["细胞区隔", "切开以后才有味道", "大蒜为什么拍碎才香", "蒜素怎么产生", "黑芥子酶"],
-        "en": ["enzyme compartmentalisation", "why crush garlic", "alliinase", "how allicin forms", "mustard oil bomb"]
+        "zh": [
+          "细胞区隔",
+          "切开以后才有味道",
+          "大蒜为什么拍碎才香",
+          "蒜素怎么产生",
+          "黑芥子酶"
+        ],
+        "en": [
+          "enzyme compartmentalisation",
+          "why crush garlic",
+          "alliinase",
+          "how allicin forms",
+          "mustard oil bomb"
+        ]
       },
-      "relatedPages": ["enzymes", "cell-structure", "reaction-rates"]
+      "relatedPages": [
+        "enzymes",
+        "cell-structure",
+        "reaction-rates"
+      ]
     },
     {
       "id": "onion-lachrymatory-factor",
       "anchor": "#ch3",
-      "title": { "zh": "洋葱的催泪因子", "en": "The onion's tear-making molecule" },
+      "title": {
+        "zh": "洋葱的催泪因子",
+        "en": "The onion's tear-making molecule"
+      },
       "desc": {
         "zh": "丙硫醛-S-氧化物，由蒜氨酸酶和催泪因子合酶接力做成；第二种酶 2002 年才找到。",
         "en": "Propanethial S-oxide, made in relay by alliinase and lachrymatory-factor synthase; the second enzyme was found only in 2002."
       },
       "aliases": {
-        "zh": ["洋葱催泪因子", "切洋葱为什么会流泪", "丙硫醛-S-氧化物", "催泪因子合酶", "洋葱为什么辣眼睛"],
-        "en": ["lachrymatory factor", "syn-propanethial-S-oxide", "why do onions make you cry", "onion tear gas", "lachrymatory factor synthase"]
+        "zh": [
+          "洋葱催泪因子",
+          "丙硫醛-S-氧化物",
+          "催泪因子合酶",
+          "洋葱为什么辣眼睛"
+        ],
+        "en": [
+          "lachrymatory factor",
+          "syn-propanethial-S-oxide",
+          "onion tear gas",
+          "lachrymatory factor synthase"
+        ]
       },
-      "relatedPages": ["why-spicy-is-not-a-taste"]
+      "relatedPages": [
+        "why-spicy-is-not-a-taste"
+      ]
     },
     {
       "id": "cutting-droplet-spray",
       "anchor": "#ch5",
-      "title": { "zh": "切洋葱时喷出的小滴：快刀、慢切", "en": "Droplet spray from cutting: sharp knife, slow cut" },
+      "title": {
+        "zh": "切洋葱时喷出的小滴：快刀、慢切",
+        "en": "Droplet spray from cutting: sharp knife, slow cut"
+      },
       "desc": {
         "zh": "钝刀把表皮压得更深才破，里面压力更大，喷出的小滴更多更快；测的是小滴，不是眼泪。",
         "en": "A blunt blade presses deeper before the skin breaks, so pressure builds and more, faster droplets burst out. Droplets were measured, not tears."
       },
       "aliases": {
-        "zh": ["切洋葱不流泪的方法", "切洋葱用快刀", "洋葱汁飞溅", "怎么切洋葱不辣眼"],
-        "en": ["how to cut onions without crying", "sharp knife onions", "onion droplets", "onion cutting study"]
+        "zh": [
+          "切洋葱用快刀",
+          "洋葱汁飞溅"
+        ],
+        "en": [
+          "sharp knife onions",
+          "onion droplets",
+          "onion cutting study"
+        ]
       },
-      "relatedPages": ["how-fluids-flow", "how-tap-water-reaches-you"]
+      "relatedPages": [
+        "how-fluids-flow",
+        "how-tap-water-reaches-you"
+      ]
+    },
+    {
+      "id": "onion-tear-tips",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "切洋葱不流泪的方法：哪些有人试过",
+        "en": "How to cut onions without crying: which tips were tried"
+      },
+      "desc": {
+        "zh": "每个办法拦住一步：少切破细胞、让酶变慢、把气吹走、挡住眼睛；多数只有一两个人在自家厨房试过。",
+        "en": "Each tip blocks one step: break fewer cells, slow the enzyme, blow the gas away or shield the eyes. Most were tried by one or two people at home."
+      },
+      "aliases": {
+        "zh": [
+          "切洋葱不流泪的方法",
+          "怎么切洋葱不辣眼",
+          "怎么切洋葱不流泪"
+        ],
+        "en": [
+          "how to cut onions without crying",
+          "cut onions without tears"
+        ]
+      },
+      "relatedPages": [
+        "enzymes"
+      ]
     },
     {
       "id": "polyphenol-oxidase-browning",
       "anchor": "#ch7",
-      "title": { "zh": "酶促褐变：苹果为什么变黄", "en": "Enzymatic browning: why cut apples turn brown" },
+      "title": {
+        "zh": "酶促褐变：苹果为什么变黄",
+        "en": "Enzymatic browning: why cut apples turn brown"
+      },
       "desc": {
         "zh": "细胞破了，多酚氧化酶用氧气把多酚变成醌，再连成褐色大分子；和煎烤的褐变不是一回事。",
         "en": "In broken cells polyphenol oxidase uses oxygen to turn polyphenols into quinones, which join into brown molecules. It is not the browning of searing."
       },
       "aliases": {
-        "zh": ["果蔬褐变","苹果切开为什么会变色", "苹果氧化", "多酚氧化酶", "牛油果变黑"],
-        "en": ["fruit browning","why do apples turn brown", "polyphenol oxidase", "PPO browning", "avocado turning brown"]
+        "zh": [
+          "酶促褐变",
+          "果蔬褐变",
+          "苹果切开为什么会变色",
+          "苹果氧化",
+          "多酚氧化酶",
+          "牛油果变黑"
+        ],
+        "en": [
+          "enzymatic browning",
+          "fruit browning",
+          "why do apples turn brown",
+          "polyphenol oxidase",
+          "PPO browning",
+          "avocado turning brown"
+        ]
       },
-      "relatedPages": ["enzymes", "how-coffee-and-tea-extract"]
+      "relatedPages": [
+        "enzymes",
+        "how-coffee-and-tea-extract"
+      ]
     },
     {
       "id": "antioxidant-lag",
       "anchor": "#ch8",
-      "title": { "zh": "维生素 C 拖时间，酸和盐减速", "en": "Vitamin C buys time; acid and salt slow the enzyme" },
+      "title": {
+        "zh": "维生素 C 拖时间，酸和盐减速",
+        "en": "Vitamin C buys time; acid and salt slow the enzyme"
+      },
       "desc": {
         "zh": "维生素 C 把醌变回去，用完才开始变褐；酶越慢，同样多的维生素 C 撑得越久。",
         "en": "Vitamin C turns quinones back until it runs out, then browning starts; the slower the enzyme, the longer the same amount lasts."
       },
       "aliases": {
-        "zh": ["苹果怎么不变黄", "盐水泡苹果", "柠檬汁防苹果变色", "维生素C防褐变"],
-        "en": ["how to keep apples from turning brown", "lemon juice on apples", "salt water apples", "ascorbic acid browning"]
+        "zh": [
+          "苹果怎么不变黄",
+          "盐水泡苹果",
+          "柠檬汁防苹果变色",
+          "维生素C防褐变"
+        ],
+        "en": [
+          "how to keep apples from turning brown",
+          "lemon juice on apples",
+          "salt water apples",
+          "ascorbic acid browning"
+        ]
       },
-      "relatedPages": ["ph-scale", "enzymes"]
+      "relatedPages": [
+        "ph-scale",
+        "enzymes"
+      ]
     },
     {
       "id": "cut-plant-frontier",
       "anchor": "#ch10",
-      "title": { "zh": "不辣眼的洋葱、不变黄的苹果：前沿", "en": "Tearless onions and non-browning apples: the frontier" },
+      "title": {
+        "zh": "不辣眼的洋葱、不变黄的苹果：前沿",
+        "en": "Tearless onions and non-browning apples: the frontier"
+      },
       "desc": {
         "zh": "从接力里抽掉一种酶；基因编辑的洋葱 2026 年还长不好，不变褐的苹果和香蕉已在部分国家放行。",
         "en": "Take one enzyme out of the relay. Gene-edited onions still grew badly in 2026; non-browning apples and bananas are cleared in some countries."
       },
       "aliases": {
-        "zh": ["不流泪的洋葱", "不辣眼的洋葱", "不变黄的苹果", "基因编辑香蕉"],
-        "en": ["tearless onion", "Arctic apple", "non-browning apple", "gene edited banana", "CRISPR onion"]
+        "zh": [
+          "不流泪的洋葱",
+          "不辣眼的洋葱",
+          "不变黄的苹果",
+          "基因编辑香蕉"
+        ],
+        "en": [
+          "tearless onion",
+          "Arctic apple",
+          "non-browning apple",
+          "gene edited banana",
+          "CRISPR onion"
+        ]
       },
-      "relatedPages": ["how-genes-become-traits"]
+      "relatedPages": [
+        "how-genes-become-traits"
+      ]
     }
   ]
 }

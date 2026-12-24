@@ -2153,6 +2153,17 @@ chapters.push(
   ['爆米花玉米含水量', 'popcorn moisture content', POPCORN + '#ch7'],
   ['最早的爆米花', 'popcorn in space', POPCORN + '#ch10'],
 );
+// why-onions-make-you-cry (2026-12-24, food/cooking).
+const ONION = 'food/cooking/why-onions-make-you-cry/';
+chapters.push(
+  ['大蒜为什么拍碎才香', 'why crush garlic', ONION + '#ch2'],
+  ['洋葱催泪因子', 'lachrymatory factor', ONION + '#ch3'],
+  ['切洋葱用快刀', 'sharp knife onions', ONION + '#ch5'],
+  ['切洋葱不流泪的方法', 'how to cut onions without crying', ONION + '#ch6'],
+  ['酶促褐变', 'enzymatic browning', ONION + '#ch7'],
+  ['苹果怎么不变黄', 'how to keep apples from turning brown', ONION + '#ch8'],
+  ['不流泪的洋葱', 'tearless onion', ONION + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2539,6 +2550,11 @@ for (const q of ['颜料混合的原理', 'how paint colours mix']) {
 for (const q of ['爆米花为什么会爆', 'why does popcorn pop', 'how does popcorn work']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === POPCORN, `"${q}" opens the page ${POPCORN} itself (got ${hit && hit.href})`);
+}
+// why-onions-make-you-cry: the question of the whole page opens the page itself.
+for (const q of ['切洋葱为什么会流泪', 'why do onions make you cry']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === ONION, `"${q}" opens the page ${ONION} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

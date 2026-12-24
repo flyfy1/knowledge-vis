@@ -23,6 +23,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch3.limit",
+   "to": "why-onions-make-you-cry",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch4.p2",
    "to": "signal-detection",
    "anchor": "step2"
@@ -59,6 +64,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "why-onions-make-you-cry",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch2"
+    }
+   ]
+  },
   {
    "from": "how-coffee-and-tea-extract",
    "links": [

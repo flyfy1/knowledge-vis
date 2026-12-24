@@ -121,10 +121,11 @@ const STR = {
     "site.bl.2": "<a href=\"../titration-curves/\">酸碱滴定曲线：化学计量点、突跃范围、pKa 与指示剂选择</a>：<a href=\"../titration-curves/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.3": "<a href=\"../../../food/cooking/how-bread-rises/\">面团是怎么变成面包和馒头的</a>：<a href=\"../../../food/cooking/how-bread-rises/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.4": "<a href=\"../../../food/cooking/why-browning-tastes-good/\">为什么煎过烤过的更香</a>：<a href=\"../../../food/cooking/why-browning-tastes-good/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.5": "<a href=\"../../../food/drinks/how-coffee-and-tea-extract/\">咖啡和茶是怎么泡出味道的</a>：<a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.6": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
-    "site.bl.7": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch6\">该文第 6 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
-    "site.bl.8": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>：<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch4\">该文第 4 章</a>"
+    "site.bl.5": "<a href=\"../../../food/cooking/why-onions-make-you-cry/\">切洋葱为什么会流泪，苹果切开为什么会变黄</a>：<a href=\"../../../food/cooking/why-onions-make-you-cry/#ch8\">该文第 8 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.6": "<a href=\"../../../food/drinks/how-coffee-and-tea-extract/\">咖啡和茶是怎么泡出味道的</a>：<a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.7": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
+    "site.bl.8": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch6\">该文第 6 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
+    "site.bl.9": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>：<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch4\">该文第 4 章</a>"
   },
   en: {
     languageLabel: "Language",
@@ -246,10 +247,11 @@ const STR = {
     "site.bl.2": "<a href=\"../titration-curves/\">Titration Curve Explained: Equivalence Point, pKa, Indicator</a>: <a href=\"../titration-curves/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.3": "<a href=\"../../../food/cooking/how-bread-rises/\">How Dough Becomes Bread</a>: <a href=\"../../../food/cooking/how-bread-rises/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.4": "<a href=\"../../../food/cooking/why-browning-tastes-good/\">Why Browned Food Tastes Better</a>: <a href=\"../../../food/cooking/why-browning-tastes-good/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.5": "<a href=\"../../../food/drinks/how-coffee-and-tea-extract/\">How Coffee and Tea Give Up Their Flavour</a>: <a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.6": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
-    "site.bl.7": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch6\">its chapter 6</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
-    "site.bl.8": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch4\">its chapter 4</a>"
+    "site.bl.5": "<a href=\"../../../food/cooking/why-onions-make-you-cry/\">Why Do Onions Make You Cry and Apples Turn Brown?</a>: <a href=\"../../../food/cooking/why-onions-make-you-cry/#ch8\">its chapter 8</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.6": "<a href=\"../../../food/drinks/how-coffee-and-tea-extract/\">How Coffee and Tea Give Up Their Flavour</a>: <a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.7": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
+    "site.bl.8": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch6\">its chapter 6</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
+    "site.bl.9": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch4\">its chapter 4</a>"
   }
 };
 let currentLang = null;

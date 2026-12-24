@@ -53,15 +53,41 @@
    "anchor": "step1"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-browning-tastes-good",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-coffee-and-tea-extract",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-spicy-is-not-a-taste",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
  "related": [
   "enzymes",
   "cell-structure",
   "reaction-rates",
-  "why-spicy-is-not-a-taste",
   "how-fluids-flow",
   "how-tap-water-reaches-you",
-  "how-coffee-and-tea-extract",
   "ph-scale",
   "how-genes-become-traits"
  ],

@@ -344,14 +344,16 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Food & Flavor",
   "site.crumb.sub": "The Physics of Cooking",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../why-browning-tastes-good/\">Why Browned Food Tastes Better</a>: <a href=\"../why-browning-tastes-good/#ch1\">its chapter 1</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.2": "<a href=\"../../drinks/how-coffee-and-tea-extract/\">How Coffee and Tea Give Up Their Flavour</a>: <a href=\"../../drinks/how-coffee-and-tea-extract/#ch7\">its chapter 7</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.3": "<a href=\"../../flavor/why-spicy-is-not-a-taste/\">Why Spicy Is Not a Taste</a>: <a href=\"../../flavor/why-spicy-is-not-a-taste/#ch3\">its chapter 3</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../biology/cells/enzymes/\">Enzymes: How They Work, What Affects Them, Enzyme Units</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/cell-structure/\">The Cell · Life's Smallest Workshop</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/reaction-rates/\">Reaction Rates · Counting Successful Collisions</a>",
-  "site.rel.4": "<a href=\"../../flavor/why-spicy-is-not-a-taste/\">Why Spicy Is Not a Taste</a>",
-  "site.rel.5": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>",
-  "site.rel.6": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>",
-  "site.rel.7": "<a href=\"../../drinks/how-coffee-and-tea-extract/\">How Coffee and Tea Give Up Their Flavour</a>",
-  "site.rel.8": "<a href=\"../../../variants/claude-code/ph-scale/\">The pH Scale</a>",
-  "site.rel.9": "<a href=\"../../../biology/cells/how-genes-become-traits/\">How Genes Become Traits</a>"
+  "site.rel.4": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>",
+  "site.rel.5": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>",
+  "site.rel.6": "<a href=\"../../../variants/claude-code/ph-scale/\">The pH Scale</a>",
+  "site.rel.7": "<a href=\"../../../biology/cells/how-genes-become-traits/\">How Genes Become Traits</a>"
 };

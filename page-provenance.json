@@ -6458,6 +6458,21 @@
       "path": "food/cooking/why-popcorn-pops/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-onions-make-you-cry": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-onions-make-you-cry-20261224",
+      "kind": "original",
+      "sourceRevision": "df681d469a3eadfcfb4d79bdbae8d9c13e35a225",
+      "previousSourceRevision": "df681d469a3eadfcfb4d79bdbae8d9c13e35a225",
+      "scope": {
+        "zh": "整篇长文从零编写：没切的洋葱为什么不辣眼？；刀到底切开了多少细胞？；让人流泪的到底是什么？；它是怎么到眼睛里的：气体还是小滴？；刀快一点、切慢一点，有用吗？；切洋葱不流泪的方法，哪些真的有人试过？；苹果切开为什么会变黄？；苹果怎么不变黄：柠檬汁、盐水、保鲜膜，哪个真的管用？；大蒜为什么拍碎才香？；有没有不辣眼的洋葱、不变黄的苹果？；换一种菜，怎么猜它切开以后会怎样？",
+        "en": "Whole essay written from scratch: Why doesn't a whole onion make you cry?; How many cells does the knife really open?; What is the chemical in onions that makes you cry?; How does it reach your eyes: gas or droplets?; Does a sharper knife or a slower cut help?; How to cut onions without crying: which tips have been tested?; Why do apples turn brown when exposed to air?; How do you keep apples from turning brown: lemon juice, salt water or cling film?; Why does garlic smell only when crushed?; Are there tearless onions and apples that don't brown?; How can you guess what another vegetable will do when cut?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "food/cooking/why-onions-make-you-cry/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2254 个概念 · 3865 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2261 个概念 · 3875 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3239,6 +3239,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 厚一倍，时间四倍：热扩散时间 L²/α / Twice as thick, four times as long: the diffusion time L²/α | ../food/cooking/why-cooking-times-vary/#ch2 | why-cooking-times-vary |
 | 乳液怎样散掉：上浮、抱团、合并 / How emulsions break: creaming, clumping, merging | ../food/cooking/why-oil-and-water-dont-mix/#ch1 | why-oil-and-water-dont-mix |
 | 化学平衡 · 动态平衡与勒夏特列原理 / Chemical equilibrium · dynamic balance and Le Chatelier | ../chemistry/reactions/chemical-equilibrium/#step1 | chemical-equilibrium#step1 |
+| 酶和原料分开放：切开才反应 / Enzyme and raw material kept apart until the cell is cut | ../food/cooking/why-onions-make-you-cry/#ch2 | why-onions-make-you-cry |
 | 面筋：兜住气的网 / Gluten: the net that holds the gas | ../food/cooking/how-bread-rises/#ch2 | how-bread-rises |
 | 美拉德反应与焦糖化：厨房里的两条褐变路线 / Maillard vs caramelisation: two browning routes | ../food/cooking/why-browning-tastes-good/#ch1 | why-browning-tastes-good |
 | 聚合：小分子连成长短不一的链 / Polymerisation: small molecules joined into chains of uneven length | ../chemistry/matter/what-plastic-is/#ch2 | what-plastic-is |
@@ -3253,12 +3254,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 塑料的玻璃化转变和结晶 / Glass transition and crystals in plastics | ../chemistry/matter/what-plastic-is/#ch4 | what-plastic-is |
 | 疏水的代价：小分子付熵，大界面付能量 / The cost of oil in water: entropy when small, energy when large | ../food/cooking/why-oil-and-water-dont-mix/#ch2 | why-oil-and-water-dont-mix |
 | 制曲：先养一批酶 / Koji: growing a batch of enzymes | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch2 | how-soy-sauce-gets-its-flavor |
+| 洋葱的催泪因子 / The onion's tear-making molecule | ../food/cooking/why-onions-make-you-cry/#ch3 | why-onions-make-you-cry |
 | 爆米花多少度爆开 / What temperature does popcorn pop at | ../food/cooking/why-popcorn-pops/#ch3 | why-popcorn-pops |
 | 鸡蛋和肉：蛋白质在几度凝固 / Eggs and meat: the temperatures at which proteins set | ../food/cooking/why-cooking-times-vary/#ch3 | why-cooking-times-vary |
 | 花椒的麻 / The tingle of Sichuan pepper | ../food/flavor/why-spicy-is-not-a-taste/#ch3 | why-spicy-is-not-a-taste |
 | 100 °C 水墙：表面先干才开始上色 / The 100 °C water wall: dry first, brown second | ../food/cooking/why-browning-tastes-good/#ch3 | why-browning-tastes-good |
 | 酸碱度与小苏打：解放游离氨基 / pH and baking soda: freeing reactive amines | ../food/cooking/why-browning-tastes-good/#ch5 | why-browning-tastes-good |
 | 胶原变明胶：炖肉为什么要几个小时 / Collagen into gelatin: why a braise takes hours | ../food/cooking/why-cooking-times-vary/#ch4 | why-cooking-times-vary |
+| 切洋葱时喷出的小滴：快刀、慢切 / Droplet spray from cutting: sharp knife, slow cut | ../food/cooking/why-onions-make-you-cry/#ch5 | why-onions-make-you-cry |
 | 油滴的表面积与界面张力 / Droplet surface area and interfacial tension | ../food/cooking/why-oil-and-water-dont-mix/#ch3 | why-oil-and-water-dont-mix |
 | 意式咖啡的通道效应 / Channelling in espresso | ../food/drinks/how-coffee-and-tea-extract/#ch5 | how-coffee-and-tea-extract |
 | 油霜：可可脂跑到表面重新结晶 / Fat bloom: cocoa butter that set again at the surface | ../food/cooking/why-chocolate-turns-white/#ch7 | why-chocolate-turns-white |
@@ -3273,6 +3276,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 离火以后还在熟：余温和静置 / Still cooking off the heat: carry-over and resting | ../food/cooking/why-cooking-times-vary/#ch6 | why-cooking-times-vary |
 | 乳化剂：油滴外面的膜 / Emulsifiers: the film around a drop | ../food/cooking/why-oil-and-water-dont-mix/#ch4 | why-oil-and-water-dont-mix |
 | 盐水里的接力：乳酸菌和酵母 / The relay in brine: lactic bacteria then yeast | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch4 | how-soy-sauce-gets-its-flavor |
+| 切洋葱不流泪的方法：哪些有人试过 / How to cut onions without crying: which tips were tried | ../food/cooking/why-onions-make-you-cry/#ch6 | why-onions-make-you-cry |
 | 塑料能留多久，“450 年”从哪来 / How long plastic lasts, and where 450 years comes from | ../chemistry/matter/what-plastic-is/#ch7 | what-plastic-is |
 | 盐、水分活度和谁能活 / Salt, water activity and what can grow | ../food/flavor/why-fermented-tofu-tastes-good/#ch4 | why-fermented-tofu-tastes-good |
 | 六大茶类：差在哪一步 / The six types of tea, by deciding step | ../food/drinks/how-coffee-and-tea-extract/#ch7 | how-coffee-and-tea-extract |
@@ -3285,11 +3289,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 微塑料：怎么量，有没有害 / Microplastics: how they are measured and whether they do harm | ../chemistry/matter/what-plastic-is/#ch9 | what-plastic-is |
 | 气味活度值：闻到的不是最多的 / Odour activity value: what you smell is not what is most abundant | ../food/flavor/why-fermented-tofu-tastes-good/#ch5 | why-fermented-tofu-tastes-good |
 | 炉内膨胀：进炉后的最后一胀 / Oven spring | ../food/cooking/how-bread-rises/#ch7 | how-bread-rises |
+| 酶促褐变：苹果为什么变黄 / Enzymatic browning: why cut apples turn brown | ../food/cooking/why-onions-make-you-cry/#ch7 | why-onions-make-you-cry |
 | 爆米花玉米的含水量 / Popcorn moisture: too dry, too wet | ../food/cooking/why-popcorn-pops/#ch7 | why-popcorn-pops |
 | “锁住肉汁”是错的；先煎还是后煎 / Searing does not seal in juices; reverse searing | ../food/cooking/why-browning-tastes-good/#ch7 | why-browning-tastes-good |
 | 酱油为什么是黑的 / Why soy sauce is brown | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch5 | how-soy-sauce-gets-its-flavor |
 | 茶为什么会涩 / Why tea is astringent | ../food/drinks/how-coffee-and-tea-extract/#ch8 | how-coffee-and-tea-extract |
 | 杀菌是温度乘时间：D 值和 z 值 / Killing bacteria is temperature times time: D and z values | ../food/cooking/why-cooking-times-vary/#ch9 | why-cooking-times-vary |
+| 维生素 C 拖时间，酸和盐减速 / Vitamin C buys time; acid and salt slow the enzyme | ../food/cooking/why-onions-make-you-cry/#ch8 | why-onions-make-you-cry |
 | 褐变研究的前沿：天冬酰胺酶、脉冲电场与视觉控温 / The frontier of browning science: asparaginase, PEF and vision control | ../food/cooking/why-browning-tastes-good/#ch10 | why-browning-tastes-good |
 | 咖啡因：一杯有多少，留多久 / Caffeine: how much is in a cup and how long it stays | ../food/drinks/how-coffee-and-tea-extract/#ch9 | how-coffee-and-tea-extract |
 | 松花蛋：碱渗进蛋里 / Century egg: alkali soaking into an egg | ../food/flavor/why-fermented-tofu-tastes-good/#ch6 | why-fermented-tofu-tastes-good |
@@ -3304,6 +3310,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 氨基酸态氮：瓶子上的数字 / Amino-acid nitrogen: the number on the bottle | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch7 | how-soy-sauce-gets-its-flavor |
 | 面包科学的前沿与争议 / Open questions in bread science | ../food/cooking/how-bread-rises/#ch10 | how-bread-rises |
 | 咖啡和茶的前沿与争议 / Open questions about coffee and tea | ../food/drinks/how-coffee-and-tea-extract/#ch10 | how-coffee-and-tea-extract |
+| 不辣眼的洋葱、不变黄的苹果：前沿 / Tearless onions and non-browning apples: the frontier | ../food/cooking/why-onions-make-you-cry/#ch10 | why-onions-make-you-cry |
 | 乳液与疏水作用的前沿 / Open questions about oil and water | ../food/cooking/why-oil-and-water-dont-mix/#ch10 | why-oil-and-water-dont-mix |
 | 发酵食物是同一个原理吗 / Do fermented foods work by the same principle? | ../food/flavor/why-fermented-tofu-tastes-good/#ch7 | why-fermented-tofu-tastes-good |
 | 塑料的前沿：可降解塑料和酶法回收（2026） / The frontier of plastics: biodegradable plastics and enzyme recycling (2026) | ../chemistry/matter/what-plastic-is/#ch11 | what-plastic-is |
@@ -5021,7 +5028,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-455 个页面拥有 2251 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+456 个页面拥有 2258 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -9004,6 +9011,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 蛋黄酱为什么会散，怎么救 / Why mayonnaise splits, and how to fix it | `food/cooking/why-oil-and-water-dont-mix/#ch6` |
 | 肥皂与胶束 / Soap and micelles | `food/cooking/why-oil-and-water-dont-mix/#ch7` |
 | 乳液与疏水作用的前沿 / Open questions about oil and water | `food/cooking/why-oil-and-water-dont-mix/#ch10` |
+
+### 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown?
+
+`food/cooking/why-onions-make-you-cry/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 酶和原料分开放：切开才反应 / Enzyme and raw material kept apart until the cell is cut | `food/cooking/why-onions-make-you-cry/#ch2` |
+| 洋葱的催泪因子 / The onion's tear-making molecule | `food/cooking/why-onions-make-you-cry/#ch3` |
+| 切洋葱时喷出的小滴：快刀、慢切 / Droplet spray from cutting: sharp knife, slow cut | `food/cooking/why-onions-make-you-cry/#ch5` |
+| 切洋葱不流泪的方法：哪些有人试过 / How to cut onions without crying: which tips were tried | `food/cooking/why-onions-make-you-cry/#ch6` |
+| 酶促褐变：苹果为什么变黄 / Enzymatic browning: why cut apples turn brown | `food/cooking/why-onions-make-you-cry/#ch7` |
+| 维生素 C 拖时间，酸和盐减速 / Vitamin C buys time; acid and salt slow the enzyme | `food/cooking/why-onions-make-you-cry/#ch8` |
+| 不辣眼的洋葱、不变黄的苹果：前沿 / Tearless onions and non-browning apples: the frontier | `food/cooking/why-onions-make-you-cry/#ch10` |
 
 ### 爆米花为什么会爆开：一粒玉米里的高压锅 / Why Does Popcorn Pop? A Pressure Cooker in Every Kernel
 

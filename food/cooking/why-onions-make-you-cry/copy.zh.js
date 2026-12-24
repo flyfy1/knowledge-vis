@@ -344,14 +344,16 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "饮食与风味",
   "site.crumb.sub": "烹饪的物理",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../why-browning-tastes-good/\">为什么煎过烤过的更香</a>：<a href=\"../why-browning-tastes-good/#ch1\">该文第 1 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.2": "<a href=\"../../drinks/how-coffee-and-tea-extract/\">咖啡和茶是怎么泡出味道的</a>：<a href=\"../../drinks/how-coffee-and-tea-extract/#ch7\">该文第 7 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.3": "<a href=\"../../flavor/why-spicy-is-not-a-taste/\">辣为什么不是一种味道</a>：<a href=\"../../flavor/why-spicy-is-not-a-taste/#ch3\">该文第 3 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../biology/cells/enzymes/\">酶：怎样起作用，受什么影响，酶活力单位怎么算</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/cell-structure/\">细胞 · 生命的最小单位间</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/reaction-rates/\">反应速率 · 数一数成功碰撞</a>",
-  "site.rel.4": "<a href=\"../../flavor/why-spicy-is-not-a-taste/\">辣为什么不是一种味道</a>",
-  "site.rel.5": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>",
-  "site.rel.6": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>",
-  "site.rel.7": "<a href=\"../../drinks/how-coffee-and-tea-extract/\">咖啡和茶是怎么泡出味道的</a>",
-  "site.rel.8": "<a href=\"../../../variants/claude-code/ph-scale/\">pH 标度</a>",
-  "site.rel.9": "<a href=\"../../../biology/cells/how-genes-become-traits/\">基因是怎么决定性状的</a>"
+  "site.rel.4": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>",
+  "site.rel.5": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>",
+  "site.rel.6": "<a href=\"../../../variants/claude-code/ph-scale/\">pH 标度</a>",
+  "site.rel.7": "<a href=\"../../../biology/cells/how-genes-become-traits/\">基因是怎么决定性状的</a>"
 };

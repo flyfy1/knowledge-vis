@@ -475,6 +475,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-is-the-trolley-problem",
   "how-paint-colours-mix",
   "why-popcorn-pops",
+  "why-onions-make-you-cry",
   "scarcity-moves"
 ];
 
@@ -3146,6 +3147,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "油和水并不互相排斥，只是水分子彼此拉得更紧。从这一点出发，讲清沙拉汁为什么分层、蛋黄酱怎么做和怎么救、肥皂怎么去油，以及溢油分散剂的得失，附可动手的模型。", en: "Oil and water don't repel each other; water holds on to water more tightly. What that explains about mayonnaise, soap, butter and oil spills, with labs." },
     tags: [{ zh: "食品科学", en: "Food Science" }, { zh: "乳化", en: "Emulsions" }, { zh: "分子间作用", en: "Molecular Forces" }, { zh: "长文", en: "Long-form Essay" }],
     category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/why-oil-and-water-dont-mix/", created: "2026-12-24"
+  },
+  {
+    slug: "why-onions-make-you-cry",
+    title: { zh: "切洋葱为什么会流泪，苹果切开为什么会变黄", en: "Why Do Onions Make You Cry and Apples Turn Brown?" },
+    desc: { zh: "切洋葱为什么会流泪，苹果切开为什么会变黄？因为刀切破细胞，让平时分开放的东西碰了面。切洋葱不流泪的方法逐条说明谁测过、结果怎样，再讲柠檬汁、盐水哪个管用。配五个可以动手的模型。", en: "Cutting opens cells and lets an enzyme meet its raw material. How to cut onions without crying, tip by tip, and what keeps a cut apple from browning." },
+    tags: [{ zh: "洋葱", en: "Onions" }, { zh: "酶", en: "Enzymes" }, { zh: "食品科学", en: "Food Science" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/why-onions-make-you-cry/", created: "2026-12-24"
   },
   {
     slug: "why-popcorn-pops",

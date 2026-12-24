@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3803 linked page pairs · 2395 covered by an atlas edge · 14 with no concept on one side · **1394 to do**.
+3814 linked page pairs · 2401 covered by an atlas edge · 14 with no concept on one side · **1399 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -3859,6 +3859,22 @@ anchor; a link to the page top has no anchor).
 
 - `why-oil-and-water-dont-mix#ch4` → `why-cooking-times-vary#ch3`: emulsifier-film → protein-set-temperatures
 
+## 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown? → 辣为什么不是一种味道 / Why Spicy Is Not a Taste
+
+- `why-onions-make-you-cry#ch3` → `why-spicy-is-not-a-taste#ch2`: onion-lachrymatory-factor → capsaicin-trpv1
+
+## 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown? → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
+
+- `why-onions-make-you-cry#ch4` → `how-fluids-flow#ch8`
+
+## 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown? → 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour
+
+- `why-onions-make-you-cry#ch7` → `how-coffee-and-tea-extract#ch7`: polyphenol-oxidase-browning → six-tea-types-processing
+
+## 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown? → pH 标度 / The pH Scale
+
+- `why-onions-make-you-cry#ch8` → `ph-scale#step1`: antioxidant-lag → ph-scale
+
 ## 爆米花为什么会爆开：一粒玉米里的高压锅 / Why Does Popcorn Pop? A Pressure Cooker in Every Kernel → 一块肉要煮多久 / How Long Food Takes to Cook
 
 - `why-popcorn-pops#ch2` → `why-cooking-times-vary#ch7`: popcorn-hull-pressure-vessel → ?
@@ -3876,9 +3892,9 @@ anchor; a link to the page top has no anchor).
 
 - `why-popcorn-pops#ch5` → `sound-waves#step4`
 
-## 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour → 为什么煎过烤过的更香 / Why Browned Food Tastes Better
+## 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour → 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown?
 
-- `how-coffee-and-tea-extract#ch7` → `why-browning-tastes-good#ch1`: six-tea-types-processing → maillard-vs-caramelisation
+- `how-coffee-and-tea-extract#ch7` → `why-onions-make-you-cry#ch7`: six-tea-types-processing → polyphenol-oxidase-browning
 
 ## 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour → 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor
 
@@ -3891,6 +3907,10 @@ anchor; a link to the page top has no anchor).
 ## 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
 
 - `how-coffee-and-tea-extract#ch9` → `what-sleep-does`: caffeine-half-life → ?
+
+## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown?
+
+- `why-spicy-is-not-a-taste#ch3` → `why-onions-make-you-cry#ch3`: sichuan-pepper-tingle → onion-lachrymatory-factor
 
 ## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 钱能买到多少快乐 / How Much Happiness Money Buys
 
