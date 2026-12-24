@@ -2234,6 +2234,16 @@ chapters.push(
   ['甜菜汁融雪', 'road salt alternatives', SALT + '#ch10'],
   ['融雪盐最低温度', 'at what temperature does salt stop working', SALT + '#ch11'],
 );
+// how-tunnels-are-built-underwater (2026-12-24, engineering/tunnels).
+const TUNNEL = 'engineering/tunnels/how-tunnels-are-built-underwater/';
+chapters.push(
+  ['盾构机工作原理', 'how does a tunnel boring machine work', TUNNEL + '#ch3'],
+  ['掌子面压力', 'tunnel face pressure', TUNNEL + '#ch4'],
+  ['沉管隧道', 'immersed tube tunnel', TUNNEL + '#ch6'],
+  ['海底隧道里的水怎么排', 'how do undersea tunnels keep water out', TUNNEL + '#ch7'],
+  ['地铁施工地面沉降', 'does tunnelling damage houses', TUNNEL + '#ch8'],
+  ['世界最长海底隧道', 'longest undersea tunnel', TUNNEL + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2660,6 +2670,11 @@ for (const q of ['我们活在模拟世界里吗', 'are we living in a simulatio
 for (const q of ['撒盐为什么能化冰', 'why does salt melt ice', '盐为什么能融化冰', 'why does salt melt ice and make it colder']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === SALT, `"${q}" opens the page ${SALT} itself (got ${hit && hit.href})`);
+}
+// how-tunnels-are-built-underwater: the question of the whole page opens the page itself.
+for (const q of ['海底隧道是怎么建的', 'how are underwater tunnels built']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === TUNNEL, `"${q}" opens the page ${TUNNEL} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

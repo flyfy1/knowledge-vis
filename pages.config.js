@@ -95,6 +95,7 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "machines", name: { zh: "机械", en: "Machines" } },
     { id: "materials", name: { zh: "材料", en: "Materials" } },
     { id: "rail", name: { zh: "铁路", en: "Rail" } },
+    { id: "tunnels", name: { zh: "隧道", en: "Tunnels" } },
     { id: "making", name: { zh: "动手制造", en: "Making Things" } }
   ],
   "probability": [
@@ -483,6 +484,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-animation-works",
   "are-we-living-in-a-simulation",
   "why-salt-melts-ice",
+  "how-tunnels-are-built-underwater",
   "scarcity-moves"
 ];
 
@@ -3140,6 +3142,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一根钢梁自己都会弯，几万吨的桥怎么把重量送到地上？这篇从节点上的力平衡讲起：桁架里每根杆是拉还是压，梁为什么做成工字形，细长的柱子为什么是被压弯而不是被压碎，拱和悬索怎样让材料只受压或只受拉，桥为什么不能简单放大一倍，人群和风怎样让桥晃起来，以及安全系数和金属疲劳。九个可以动手的模型，最后是最长跨度、健康监测和近年垮塌调查的前沿。", en: "A steel beam sags under its own weight, so how does a bridge of tens of thousands of tonnes carry its load down to the ground? This essay starts from the balance of forces at a single joint: which truss members pull and which push, why beams are I-shaped, why slender columns fail by bending rather than crushing, how arches and cables keep their material only in compression or only in tension, why a bridge cannot simply be scaled up, how crowds and wind set bridges swaying, and what safety factors and metal fatigue mean. Nine hands-on models, ending with the frontier: record spans, health monitoring and recent collapse investigations." },
     tags: [{ zh: "结构力学", en: "Structural Mechanics" }, { zh: "桥梁", en: "Bridges" }, { zh: "材料与强度", en: "Strength of Materials" }, { zh: "工程安全", en: "Engineering Safety" }, { zh: "长文", en: "Long-form Essay" }],
     category: "engineering", subtopic: "structures", stage: "senior", status: "live", path: "engineering/structures/why-bridges-stand/", created: "2026-12-02"
+  },
+  {
+    slug: "how-tunnels-are-built-underwater",
+    title: { zh: "海底隧道是怎么建的，水为什么不灌进来", en: "How Are Underwater Tunnels Built, and Why Don't They Flood?" },
+    desc: { zh: "海底隧道大多不在水里，而在海床下面的岩石和泥土里。这篇讲清三种建法：钻爆、盾构机、沉管，盾构机的工作原理，管子在水下怎么接得不漏，隧道里的水怎么排，附五个可以动手的模型。", en: "Most underwater tunnels run through the ground below the sea. How they are blasted, bored or sunk, how joints are sealed, and where leaks go, with five models." },
+    tags: [{ zh: "隧道", en: "Tunnels" }, { zh: "土木工程", en: "Civil Engineering" }, { zh: "盾构机", en: "Tunnel Boring Machines" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "engineering", subtopic: "tunnels", stage: "senior", status: "live", path: "engineering/tunnels/how-tunnels-are-built-underwater/", created: "2026-12-24"
   },
   {
     slug: "how-bread-rises",

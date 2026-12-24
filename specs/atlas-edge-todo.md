@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3894 linked page pairs · 2456 covered by an atlas edge · 14 with no concept on one side · **1424 to do**.
+3905 linked page pairs · 2464 covered by an atlas edge · 14 with no concept on one side · **1427 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -3708,6 +3708,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-concrete-hardens#ch2` → `how-rocks-form#ch1`: ? → three-rock-types
 
+## 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack? → 海底隧道是怎么建的，水为什么不灌进来 / How Are Underwater Tunnels Built, and Why Don't They Flood?
+
+- `why-concrete-hardens#ch5` → `how-tunnels-are-built-underwater#ch5`: concrete-curing → ?
+
 ## 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack? → 高楼怎么抗震？ / How Do Buildings Withstand Earthquakes?
 
 - `why-concrete-hardens#ch6` → `how-buildings-survive-earthquakes#ch4`: reinforced-concrete-section → ductility-energy-dissipation
@@ -3783,6 +3787,10 @@ anchor; a link to the page top has no anchor).
 ## 桥为什么不塌 / Why Bridges Stand → 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger
 
 - `why-bridges-stand#ch6` → `mechanical-energy`: structural-dynamics-damping → ?
+
+## 海底隧道是怎么建的，水为什么不灌进来 / How Are Underwater Tunnels Built, and Why Don't They Flood? → 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack?
+
+- `how-tunnels-are-built-underwater#ch5` → `why-concrete-hardens#ch5`: ? → concrete-curing
 
 ## 奶酪是怎么做的，为什么有的会拉丝 / How Is Cheese Made, and Why Does It Melt? → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -6128,6 +6136,10 @@ anchor; a link to the page top has no anchor).
 ## 污水处理的流程和化粪池原理：马桶冲下去的水去哪了 / How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
 
 - `where-wastewater-goes#ch2` → `how-fluids-flow#ch6`: sewer-trap-gravity-flow → reynolds-number
+
+## 污水处理的流程和化粪池原理：马桶冲下去的水去哪了 / How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush → 海底隧道是怎么建的，水为什么不灌进来 / How Are Underwater Tunnels Built, and Why Don't They Flood?
+
+- `where-wastewater-goes#ch3` → `how-tunnels-are-built-underwater#ch3`: ? → tunnel-boring-shield
 
 ## 污水处理的流程和化粪池原理：马桶冲下去的水去哪了 / How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush → 碳循环 · 大气里的碳去了哪里 / The Carbon Cycle · Where the Atmosphere’s Carbon Goes
 

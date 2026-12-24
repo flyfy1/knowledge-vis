@@ -18,6 +18,11 @@
    "anchor": "step0"
   },
   {
+   "from": "ch5.limit",
+   "to": "how-tunnels-are-built-underwater",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch6.p2",
    "to": "why-bridges-stand",
    "anchor": "ch2"
@@ -115,6 +120,15 @@
     {
      "from": "ch2",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-tunnels-are-built-underwater",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
     }
    ]
   }

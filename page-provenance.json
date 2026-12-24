@@ -6578,6 +6578,21 @@
       "path": "chemistry/solutions/why-salt-melts-ice/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-tunnels-are-built-underwater": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-tunnels-are-built-underwater-20261224",
+      "kind": "original",
+      "sourceRevision": "709895c9b53ec2fd8f6a7b80cd746d7a3e4f428b",
+      "previousSourceRevision": "709895c9b53ec2fd8f6a7b80cd746d7a3e4f428b",
+      "scope": {
+        "zh": "整篇长文从零编写：海底隧道是在水里，还是在地里？；建隧道有哪三种办法？；盾构机怎么一边挖，一边挡住水？；前面要顶多大的力，才刚好？；沉管隧道是怎么造的？；两节管子在水下，怎么接得不漏？；海底隧道里的水从哪里来，怎么排？；在下面挖隧道，上面的房子会不会沉？；为什么有的选沉管，有的选盾构，有的炸石头？；现在正在建什么，什么还做不到？（2026 年 12 月）；看一条隧道，怎么猜它是怎么建的？",
+        "en": "Whole essay written from scratch: Is an underwater tunnel in the water or in the ground?; What are the three ways to build a tunnel?; How does a tunnel boring machine keep water out while it digs?; How hard should the machine push?; How is an immersed tunnel built?; How are two pieces of tunnel joined under water?; How do undersea tunnels get rid of the water that leaks in?; Do houses sink when a tunnel is dug below them?; Why are some tunnels sunk, others bored and others blasted?; Which undersea tunnels are being built now, and what is still impossible? (December 2026); How can you tell how a tunnel was built?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "engineering/tunnels/how-tunnels-are-built-underwater/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

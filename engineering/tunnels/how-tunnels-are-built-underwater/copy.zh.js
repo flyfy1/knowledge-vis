@@ -316,10 +316,14 @@ window.ESSAY_COPY.zh = {
   "site.crumb.aria": "页面位置",
   "site.crumb.home": "首页",
   "site.crumb.cat": "工程与控制",
+  "site.crumb.sub": "隧道",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../materials/why-concrete-hardens/\">混凝土为什么会变硬，为什么又会开裂？</a>：<a href=\"../../materials/why-concrete-hardens/#ch5\">该文第 5 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.2": "<a href=\"../../ships/why-ships-float/\">轮船为什么能浮在水面上，泰坦尼克号为什么会沉</a>：<a href=\"../../ships/why-ships-float/#ch2\">该文第 2 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.3": "<a href=\"../../structures/how-buildings-survive-earthquakes/\">高楼怎么抗震？</a>：<a href=\"../../structures/how-buildings-survive-earthquakes/#ch6\">该文第 6 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.4": "<a href=\"../../structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../structures/why-bridges-stand/#ch4\">该文第 4 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.5": "<a href=\"../../../physics/matter/pressure/\">压强</a>：<a href=\"../../../physics/matter/pressure/#step2\">该课第 2 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.6": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch3\">该文第 3 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../structures/why-bridges-stand/\">桥为什么不塌</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/pressure/\">压强</a>",
-  "site.rel.3": "<a href=\"../../ships/why-ships-float/\">轮船为什么能浮在水面上，泰坦尼克号为什么会沉</a>",
-  "site.rel.4": "<a href=\"../../structures/how-buildings-survive-earthquakes/\">高楼怎么抗震？</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/binomial-normal/\">二项分布到正态 · 钉板上长出的钟形</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/binomial-normal/\">二项分布到正态 · 钉板上长出的钟形</a>"
 };

@@ -228,7 +228,7 @@ The "28 days" are a convention, not a finish line. Nothing special happens on da
 
 If you ever handle wet cement, there is one thing to know. Britain's Health and Safety Executive warns that it harms the skin, and that "a serious burn or ulcer can rapidly develop if it is trapped against the skin", for instance inside a boot or a glove. The cause is the strong alkalinity from chapter 3. Its advice is to "wash off any cement on the skin as soon as possible", to use an emergency eyewash for cement in the eyes, and to wear trousers over the top of boots so that cement can't get in.
 
-**Limits of this chapter.** The model treats a whole piece of concrete as equally wet and equally warm. Real concrete is dry outside and moist inside, the surface and the middle can differ widely, and small samples dry faster than large members. At very low water–cement ratios hydration itself uses up the water, which is called self-desiccation. The model leaves that out. {.take}
+**Limits of this chapter.** The model treats a whole piece of concrete as equally wet and equally warm. Real concrete is dry outside and moist inside, the surface and the middle can differ widely, and small samples dry faster than large members. At very low water–cement ratios hydration itself uses up the water, which is called self-desiccation. The model leaves that out. Tunnel sections to be sunk in the sea must not crack as they set; see [[how-tunnels-are-built-underwater#ch5|How Are Underwater Tunnels Built?, chapter 5]]. {.take}
 
 ## Why is concrete strong in compression but weak in tension? {#ch6}
 

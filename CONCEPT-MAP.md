@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2305 个概念 · 3944 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2311 个概念 · 3953 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3041,6 +3041,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 切片与走线 / Slicing and the toolpath | ../engineering/making/why-3d-prints-fail/#ch1 | why-3d-prints-fail |
 | 节点平衡与桁架：每根杆是拉还是压 / Equilibrium at the joints: which truss members pull and which push | ../engineering/structures/why-bridges-stand/#ch1 | why-bridges-stand |
 | 二阶阶跃响应 · 阻尼比与固有频率 / Second-order step response · damping ratio and natural frequency | ../engineering/control/step-response/#step2 | step-response#step2 |
+| 盾构与隧道掘进机 / Tunnelling shields and boring machines | ../engineering/tunnels/how-tunnels-are-built-underwater/#ch3 | how-tunnels-are-built-underwater |
 | 弯矩、惯性矩与工字梁 / Bending moment, second moment of area and the I-beam | ../engineering/structures/why-bridges-stand/#ch2 | why-bridges-stand |
 | 环量与库塔条件：上表面为什么更快 / Circulation and the Kutta condition: why the top is faster | ../engineering/flight/why-planes-fly/#ch3 | why-planes-fly |
 | 延性耗能：小震不坏、中震可修、大震不倒 / Ductility: why codes allow damage but not collapse | ../engineering/structures/how-buildings-survive-earthquakes/#ch4 | how-buildings-survive-earthquakes |
@@ -3051,12 +3052,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 火箭分级 / Rocket staging | ../engineering/flight/how-rockets-reach-orbit/#ch4 | how-rockets-reach-orbit |
 | 拖曳距与前叉倾角 / Steering trail and fork angle | ../engineering/machines/why-bicycles-stay-upright/#ch3 | why-bicycles-stay-upright |
 | 曳引轮与绞盘公式：绳子为什么不打滑 / The traction sheave and the capstan equation | ../engineering/machines/how-elevators-work/#ch3 | how-elevators-work |
+| 掌子面压力 / Face pressure in tunnelling | ../engineering/tunnels/how-tunnels-are-built-underwater/#ch4 | how-tunnels-are-built-underwater |
 | 水灰比：多出来的水变成孔 / The water–cement ratio: spare water turns into pores | ../engineering/materials/why-concrete-hardens/#ch4 | why-concrete-hardens |
 | 混凝土养护：为什么要浇水 / Curing concrete: why it is kept wet | ../engineering/materials/why-concrete-hardens/#ch5 | why-concrete-hardens |
 | 反向转向：右转先向左 / Countersteering | ../engineering/machines/why-bicycles-stay-upright/#ch4 | why-bicycles-stay-upright |
 | 欧拉屈曲：细长的杆是被压弯的 / Euler buckling: slender struts bend before they crush | ../engineering/structures/why-bridges-stand/#ch3 | why-bridges-stand |
 | 脱轨与纳达尔界线 / Derailment and Nadal's limit | ../engineering/rail/how-trains-stay-on-track/#ch6 | how-trains-stay-on-track |
 | 重力转弯与上升损失 / Gravity turn and ascent losses | ../engineering/flight/how-rockets-reach-orbit/#ch5 | how-rockets-reach-orbit |
+| 沉管隧道与水压接头 / Immersed tubes and pressure-closed joints | ../engineering/tunnels/how-tunnels-are-built-underwater/#ch6 | how-tunnels-are-built-underwater |
 | 限速器与安全钳：绳子断了靠什么停 / Overspeed governor and safety gear: what stops a falling elevator | ../engineering/machines/how-elevators-work/#ch5 | how-elevators-work |
 | 打印件各方向强度不同 / Printed parts are weaker across layers | ../engineering/making/why-3d-prints-fail/#ch3 | why-3d-prints-fail |
 | 扫频脉冲、脉冲压缩和调频连续波 / Swept pulses, pulse compression and FMCW | ../signal/systems/how-radar-works/#ch4 | how-radar-works |
@@ -3074,6 +3077,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 砂土液化与软土：地先坏了 / Soil liquefaction and soft ground: when the ground fails first | ../engineering/structures/how-buildings-survive-earthquakes/#ch6 | how-buildings-survive-earthquakes |
 | 喷管与比冲 / Nozzles and specific impulse | ../engineering/flight/how-rockets-reach-orbit/#ch6 | how-rockets-reach-orbit |
 | 冷却收缩与翘边 / Cooling shrinkage and warping | ../engineering/making/why-3d-prints-fail/#ch4 | why-3d-prints-fail |
+| 隧道渗水与排水 / Water inflow and drainage in tunnels | ../engineering/tunnels/how-tunnels-are-built-underwater/#ch7 | how-tunnels-are-built-underwater |
 | 基础隔震：把楼放在软支座上 / Base isolation: a building on soft bearings | ../engineering/structures/how-buildings-survive-earthquakes/#ch8 | how-buildings-survive-earthquakes |
 | 碳化与钢筋锈蚀：锈把混凝土胀裂 / Carbonation and rusting steel: how rust splits concrete | ../engineering/materials/why-concrete-hardens/#ch8 | why-concrete-hardens |
 | 骑车的功率分配 / Where cycling power goes | ../engineering/machines/why-bicycles-stay-upright/#ch8 | why-bicycles-stay-upright |
@@ -3084,6 +3088,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 再入加热与钝头 / Re-entry heating and blunt bodies | ../engineering/flight/how-rockets-reach-orbit/#ch8 | how-rockets-reach-orbit |
 | 自重与跨度极限：平方立方用在桥上 / Self-weight and the limit on span: the square–cube law applied to bridges | ../engineering/structures/why-bridges-stand/#ch5 | why-bridges-stand |
 | 道砟与无砟轨道 / Track ballast and slab track | ../engineering/rail/how-trains-stay-on-track/#ch8 | how-trains-stay-on-track |
+| 隧道上方的地面沉降 / Ground settlement above tunnels | ../engineering/tunnels/how-tunnels-are-built-underwater/#ch8 | how-tunnels-are-built-underwater |
 | 水密隔舱 / Watertight compartments | ../engineering/ships/why-ships-float/#ch7 | why-ships-float |
 | 前刹与翻车 / Front brake and pitchover | ../engineering/machines/why-bicycles-stay-upright/#ch9 | why-bicycles-stay-upright |
 | 火箭回收的经济账 / The economics of reusable rockets | ../engineering/flight/how-rockets-reach-orbit/#ch9 | how-rockets-reach-orbit |
@@ -3096,6 +3101,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 光固化与粉末打印 / Resin and powder printing | ../engineering/making/why-3d-prints-fail/#ch9 | why-3d-prints-fail |
 | 古罗马混凝土与石灰块：能自己补裂缝吗 / Roman concrete and lime clasts: can it heal itself? | ../engineering/materials/why-concrete-hardens/#ch9 | why-concrete-hardens |
 | 桥的振动：阻尼、调谐质量阻尼器与负阻尼 / Bridge vibration: damping, tuned mass dampers and negative damping | ../engineering/structures/why-bridges-stand/#ch6 | why-bridges-stand |
+| 正在建的海底隧道（2026） / Undersea tunnels under construction (2026) | ../engineering/tunnels/how-tunnels-are-built-underwater/#ch10 | how-tunnels-are-built-underwater |
 | 3D 打印的前沿 / Open questions in 3D printing | ../engineering/making/why-3d-prints-fail/#ch11 | why-3d-prints-fail |
 | 自行车的未解问题（2026） / Open questions about bicycles (2026) | ../engineering/machines/why-bicycles-stay-upright/#ch10 | why-bicycles-stay-upright |
 | 低碳水泥的前沿（2026 年 12 月） / The frontier of low-carbon cement (December 2026) | ../engineering/materials/why-concrete-hardens/#ch10 | why-concrete-hardens |
@@ -5072,7 +5078,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-463 个页面拥有 2302 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+464 个页面拥有 2308 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -9028,6 +9034,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 桥的振动：阻尼、调谐质量阻尼器与负阻尼 / Bridge vibration: damping, tuned mass dampers and negative damping | `engineering/structures/why-bridges-stand/#ch6` |
 | 安全系数、失效概率与金属疲劳 / Safety factors, probability of failure and metal fatigue | `engineering/structures/why-bridges-stand/#ch7` |
 | 桥梁的前沿（2026 年 12 月）：最长跨度、健康监测与垮塌调查 / The bridge frontier (December 2026): record spans, health monitoring and collapse investigations | `engineering/structures/why-bridges-stand/#ch8` |
+
+### 海底隧道是怎么建的，水为什么不灌进来 / How Are Underwater Tunnels Built, and Why Don't They Flood?
+
+`engineering/tunnels/how-tunnels-are-built-underwater/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 盾构与隧道掘进机 / Tunnelling shields and boring machines | `engineering/tunnels/how-tunnels-are-built-underwater/#ch3` |
+| 掌子面压力 / Face pressure in tunnelling | `engineering/tunnels/how-tunnels-are-built-underwater/#ch4` |
+| 沉管隧道与水压接头 / Immersed tubes and pressure-closed joints | `engineering/tunnels/how-tunnels-are-built-underwater/#ch6` |
+| 隧道渗水与排水 / Water inflow and drainage in tunnels | `engineering/tunnels/how-tunnels-are-built-underwater/#ch7` |
+| 隧道上方的地面沉降 / Ground settlement above tunnels | `engineering/tunnels/how-tunnels-are-built-underwater/#ch8` |
+| 正在建的海底隧道（2026） / Undersea tunnels under construction (2026) | `engineering/tunnels/how-tunnels-are-built-underwater/#ch10` |
 
 ### 面团是怎么变成面包和馒头的 / How Dough Becomes Bread
 

@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2305,
-    "edges": 3944,
+    "nodes": 2311,
+    "edges": 3953,
     "trails": 14,
     "questions": 124,
-    "fragments": 434
+    "fragments": 435
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -14315,6 +14315,94 @@
         "vortex-shedding",
         "boundary-layer-drag",
         "turbulence-navier-stokes-frontier"
+      ]
+    },
+    {
+      "concept": "tunnel-boring-shield",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "tunnel-boring-shield",
+      "page": "pressure",
+      "taughtBy": [
+        "pressure"
+      ]
+    },
+    {
+      "concept": "tunnel-face-pressure",
+      "page": "pressure",
+      "taughtBy": [
+        "pressure"
+      ]
+    },
+    {
+      "concept": "immersed-tube-joint",
+      "page": "why-ships-float",
+      "taughtBy": [
+        "displacement-draught",
+        "metacentric-height",
+        "righting-arm-curve",
+        "free-surface-effect",
+        "watertight-subdivision",
+        "progressive-flooding",
+        "ship-stability-frontier"
+      ]
+    },
+    {
+      "concept": "immersed-tube-joint",
+      "page": "pressure",
+      "taughtBy": [
+        "pressure"
+      ]
+    },
+    {
+      "concept": "immersed-tube-joint",
+      "page": "how-buildings-survive-earthquakes",
+      "taughtBy": [
+        "earthquake-response-spectrum",
+        "ductility-energy-dissipation",
+        "soft-storey-mechanism",
+        "soil-liquefaction-amplification",
+        "base-isolation",
+        "damper-wind-vs-earthquake",
+        "earthquake-engineering-frontier"
+      ]
+    },
+    {
+      "concept": "tunnel-water-inflow",
+      "page": "pressure",
+      "taughtBy": [
+        "pressure"
+      ]
+    },
+    {
+      "concept": "tunnel-settlement-trough",
+      "page": "binomial-normal",
+      "taughtBy": [
+        "binomial-normal"
+      ]
+    },
+    {
+      "concept": "tunnel-frontier",
+      "page": "why-ships-float",
+      "taughtBy": [
+        "displacement-draught",
+        "metacentric-height",
+        "righting-arm-curve",
+        "free-surface-effect",
+        "watertight-subdivision",
+        "progressive-flooding",
+        "ship-stability-frontier"
       ]
     },
     {
@@ -30784,22 +30872,22 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4712589,
+  "sizeBytes": 4721975,
   "questionsBytes": 173006,
-  "combinedBytes": 4885595,
-  "indexBytes": 90198,
+  "combinedBytes": 4894981,
+  "indexBytes": 90410,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 231860,
     "math.questions": 36438,
     "waves.nodes": 143363,
-    "waves.edges": 248289,
+    "waves.edges": 249428,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
     "circuits.edges": 97283,
     "circuits.questions": 12351,
-    "systems.nodes": 82669,
-    "systems.edges": 175087,
+    "systems.nodes": 87153,
+    "systems.edges": 178543,
     "systems.questions": 21577,
     "measurement.nodes": 85834,
     "measurement.edges": 294592,
@@ -30826,7 +30914,7 @@
     "titles.zh.math": 3345,
     "titles.zh.waves": 5965,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 3832,
+    "titles.zh.systems": 3986,
     "titles.zh.measurement": 4357,
     "titles.zh.matter": 5782,
     "titles.zh.life": 10109,
@@ -30837,7 +30925,7 @@
     "titles.en.math": 3935,
     "titles.en.waves": 7106,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 4587,
+    "titles.en.systems": 4808,
     "titles.en.measurement": 4910,
     "titles.en.matter": 6954,
     "titles.en.life": 12210,
@@ -30850,7 +30938,7 @@
     "titles.zh.math": 3345,
     "titles.zh.waves": 5965,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 3832,
+    "titles.zh.systems": 3986,
     "titles.zh.measurement": 4357,
     "titles.zh.matter": 5782,
     "titles.zh.life": 10109,
@@ -30861,7 +30949,7 @@
     "titles.en.math": 3935,
     "titles.en.waves": 7106,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 4587,
+    "titles.en.systems": 4808,
     "titles.en.measurement": 4910,
     "titles.en.matter": 6954,
     "titles.en.life": 12210,
@@ -30874,5 +30962,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 117653
+  "upfrontBytes": 117865
 }

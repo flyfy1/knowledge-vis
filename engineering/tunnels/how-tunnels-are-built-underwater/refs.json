@@ -33,12 +33,63 @@
    "anchor": "ch6"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-concrete-hardens",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-ships-float",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-buildings-survive-earthquakes",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-bridges-stand",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "pressure",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "where-wastewater-goes",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
  "related": [
-  "why-bridges-stand",
-  "pressure",
-  "why-ships-float",
-  "how-buildings-survive-earthquakes",
   "binomial-normal"
  ],
  "bindings": [

@@ -316,10 +316,14 @@ window.ESSAY_COPY.en = {
   "site.crumb.aria": "Breadcrumb",
   "site.crumb.home": "Home",
   "site.crumb.cat": "Engineering & Control",
+  "site.crumb.sub": "Tunnels",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../materials/why-concrete-hardens/\">Why Does Concrete Harden, and Why Does It Crack?</a>: <a href=\"../../materials/why-concrete-hardens/#ch5\">its chapter 5</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.2": "<a href=\"../../ships/why-ships-float/\">Why Do Ships Float, and Why Did the Titanic Sink?</a>: <a href=\"../../ships/why-ships-float/#ch2\">its chapter 2</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.3": "<a href=\"../../structures/how-buildings-survive-earthquakes/\">How Do Buildings Withstand Earthquakes?</a>: <a href=\"../../structures/how-buildings-survive-earthquakes/#ch6\">its chapter 6</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.4": "<a href=\"../../structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../structures/why-bridges-stand/#ch4\">its chapter 4</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.5": "<a href=\"../../../physics/matter/pressure/\">Pressure</a>: <a href=\"../../../physics/matter/pressure/#step2\">its step 2</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.6": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch3\">its chapter 3</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../structures/why-bridges-stand/\">Why Bridges Stand</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/pressure/\">Pressure</a>",
-  "site.rel.3": "<a href=\"../../ships/why-ships-float/\">Why Do Ships Float, and Why Did the Titanic Sink?</a>",
-  "site.rel.4": "<a href=\"../../structures/how-buildings-survive-earthquakes/\">How Do Buildings Withstand Earthquakes?</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/binomial-normal/\">Binomial to Normal · The Bell Curve Growing on a Pegboard</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/binomial-normal/\">Binomial to Normal · The Bell Curve Growing on a Pegboard</a>"
 };

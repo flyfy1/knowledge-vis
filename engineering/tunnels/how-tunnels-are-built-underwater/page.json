@@ -1,6 +1,7 @@
 {
   "slug": "how-tunnels-are-built-underwater",
   "kind": "essay",
+  "status": "live",
   "created": "2026-12-24",
   "category": "engineering",
   "subtopic": "tunnels",
@@ -39,7 +40,7 @@
       ]
     }
   ],
-  "version": "20261224a",
+  "version": "20261224b",
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成；工程数据、事故人数和在建工程的进展在 2026-12-24 打开来源核对，转述的数字在正文或来源里注明。模型数字由页面代码算出并有测试钉住，渗水公式用有限差分检验。",
     "en": "Written by Claude Code (claude-opus-5-6). Engineering figures, deaths and the progress of current projects were checked against opened sources on 2026-12-24; second-hand figures are marked in the text or the source list. Model numbers come from the page's own code and are pinned by tests, and the leakage formula is checked with finite differences."

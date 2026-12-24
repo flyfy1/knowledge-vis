@@ -150,12 +150,13 @@
 
 <header class="hero">
   <div class="wrap">
-    <nav class="site-nav" data-no-autolink data-i18n-aria="site.crumb.aria" aria-label="页面位置"><ol><li><a href="../../../" data-crumb="home" data-i18n="site.crumb.home">首页</a></li><li><a href="../../../?category=engineering" data-crumb="cat" data-i18n="site.crumb.cat">工程与控制</a></li></ol></nav>
+    <nav class="site-nav" data-no-autolink data-i18n-aria="site.crumb.aria" aria-label="页面位置"><ol><li><a href="../../../" data-crumb="home" data-i18n="site.crumb.home">首页</a></li><li><a href="../../../?category=engineering" data-crumb="cat" data-i18n="site.crumb.cat">工程与控制</a></li><li><a href="../../../?category=engineering&amp;subtopic=tunnels" data-crumb="sub" data-i18n="site.crumb.sub">隧道</a></li></ol></nav>
     <div class="kicker" data-i18n="hero.kicker">工程 · 隧道 · 一篇可以动手的长文</div>
     <h1 data-i18n="hero.title">海底隧道是怎么建的，水为什么不灌进来</h1>
     <p class="sub" data-i18n-html="hero.sub">头顶是几十米深的海，人在下面挖洞。<br>水为什么不灌进来？</p>
     <p class="lead" data-i18n-html="hero.lead"><strong>因为隧道大多不在水里，而在海床下面的岩石和泥土里。</strong>海水要先穿过这层地，才能到隧道。工程师有三种办法对付它：挑不太透水的岩石，先往裂缝里灌浆，再一段一段炸开；用盾构机，一边挖一边在前面用压力顶住；或者干脆不挖洞，在岸上把一节节隧道造好、封住两头，拖到海上，沉进海底挖好的槽里接起来。第 1、2 章讲这三种办法，第 3、4 章讲盾构机，第 5、6 章讲沉管，第 7 章讲水从哪里漏进来、怎么排，第 8 章讲上面的房子会不会沉，第 9 章讲为什么各地选得不一样，第 10 章看 2026 年 12 月正在建的几条，第 11 章教你猜一条隧道是怎么建的。</p>
     <p class="note" data-i18n-html="hero.note">这篇文章是 AI 写的。工程数据来自文末列出的来源；五个模型里的地层和尺寸，凡是我自己定的，都会在旁边写明。模型只用来看清道理，不能拿去做设计。读之前知道“水越深，压强越大”就够了（<a href="../../../physics/matter/pressure/#step2">压强第 2 步</a>）。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-how-tunnels-are-built-underwater-20261224" data-source-revision="709895c9b53ec2fd8f6a7b80cd746d7a3e4f428b" data-model="claude-opus-5-6" data-thinking="thinking unavailable"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">由 Claude Code（claude-opus-5-6）写成；工程数据、事故人数和在建工程的进展在 2026-12-24 打开来源核对，转述的数字在正文或来源里注明。模型数字由页面代码算出并有测试钉住，渗水公式用有限差分检验。</span><span class="provenance-en" lang="en">Written by Claude Code (claude-opus-5-6). Engineering figures, deaths and the progress of current projects were checked against opened sources on 2026-12-24; second-hand figures are marked in the text or the source list. Model numbers come from the page's own code and are pinned by tests, and the leakage formula is checked with finite differences.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-6 · 思考深度：thinking unavailable</span><span class="provenance-en" lang="en">Model: claude-opus-5-6 · Thinking: thinking unavailable</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：海底隧道是在水里，还是在地里？；建隧道有哪三种办法？；盾构机怎么一边挖，一边挡住水？；前面要顶多大的力，才刚好？；沉管隧道是怎么造的？；两节管子在水下，怎么接得不漏？；海底隧道里的水从哪里来，怎么排？；在下面挖隧道，上面的房子会不会沉？；为什么有的选沉管，有的选盾构，有的炸石头？；现在正在建什么，什么还做不到？（2026 年 12 月）；看一条隧道，怎么猜它是怎么建的？。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: Is an underwater tunnel in the water or in the ground?; What are the three ways to build a tunnel?; How does a tunnel boring machine keep water out while it digs?; How hard should the machine push?; How is an immersed tunnel built?; How are two pieces of tunnel joined under water?; How do undersea tunnels get rid of the water that leaks in?; Do houses sink when a tunnel is dug below them?; Why are some tunnels sunk, others bored and others blasted?; Which undersea tunnels are being built now, and what is still impossible? (December 2026); How can you tell how a tunnel was built?.</span></p><p>claude-code-how-tunnels-are-built-underwater-20261224 · <a href="https://github.com/flyfy1/knowledge-vis/commit/709895c9b53ec2fd8f6a7b80cd746d7a3e4f428b"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 709895c9</a></p></details>
   </div>
 </header>
 
@@ -459,13 +460,18 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../materials/why-concrete-hardens/">混凝土为什么会变硬，为什么又会开裂？</a>：<a href="../../materials/why-concrete-hardens/#ch5">该文第 5 章</a> → <a href="#ch5">本页第 5 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../ships/why-ships-float/">轮船为什么能浮在水面上，泰坦尼克号为什么会沉</a>：<a href="../../ships/why-ships-float/#ch2">该文第 2 章</a> → <a href="#ch5">本页第 5 章</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../structures/how-buildings-survive-earthquakes/">高楼怎么抗震？</a>：<a href="../../structures/how-buildings-survive-earthquakes/#ch6">该文第 6 章</a> → <a href="#ch6">本页第 6 章</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../structures/why-bridges-stand/">桥为什么不塌</a>：<a href="../../structures/why-bridges-stand/#ch4">该文第 4 章</a> → <a href="#ch3">本页第 3 章</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../../physics/matter/pressure/">压强</a>：<a href="../../../physics/matter/pressure/#step2">该课第 2 步</a> → <a href="#ch4">本页第 4 章</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../../../tech/water/where-wastewater-goes/">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href="../../../tech/water/where-wastewater-goes/#ch3">该文第 3 章</a> → <a href="#ch3">本页第 3 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.rel.1"><a href="../../structures/why-bridges-stand/">桥为什么不塌</a></li>
-      <li data-i18n-html="site.rel.2"><a href="../../../variants/claude-code/pressure/">压强</a></li>
-      <li data-i18n-html="site.rel.3"><a href="../../ships/why-ships-float/">轮船为什么能浮在水面上，泰坦尼克号为什么会沉</a></li>
-      <li data-i18n-html="site.rel.4"><a href="../../structures/how-buildings-survive-earthquakes/">高楼怎么抗震？</a></li>
-      <li data-i18n-html="site.rel.5"><a href="../../../variants/claude-code/binomial-normal/">二项分布到正态 · 钉板上长出的钟形</a></li>
+      <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/binomial-normal/">二项分布到正态 · 钉板上长出的钟形</a></li>
     </ul>
   </div>
 </section>
@@ -474,8 +480,8 @@
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源</strong>（除注明外都在 2026-12-24 打开读过）。费马恩海峡隧道：Femern A/S 的 2026 年 8 月资料单、“项目现状”“怎样建造隧道”页面、IVY 浮船资料单，以及 2026-05-17、09-28、11-13、12-18 的消息；管子的宽和高（取整）、和旧金山湾那条隧道的比较来自 Sund & Bælt。青函隧道：JR 北海道“青函トンネル”各页；日本国土交通省关于突然出水的资料和 2025 年的说明；N. Nirasawa，<em>The Soundness of the Longest Tunnel in the World</em>，日本土木学会，1997。挪威：Statens vegvesen 的 E39 Rogfast 和 Ryfast 页面；ingenieur.de，2026-10-10；B. Nilsen，2015，韩国隧道学会期刊；挪威隧道协会第 12 号出版物。</p><p>英法海峡隧道：长度来自运营方 Getlink 的页面（读的是互联网档案馆的存档）；伦敦地质学会；英国上议院辩论记录，1990-06-20；十人的说法来自 KentOnline 2019 年的一篇回顾，属于转述。圣哥达：AlpTransit 门户网站。泰晤士隧道：伦敦交通局研究指南第 25 号；布鲁内尔 1842 年的信，皇家格林尼治博物馆。哈得孙河隧道：美国土木工程师学会；R. M. Vogel，<em>Tunnel Engineering: A Museum Treatment</em>，史密森学会，1966。压缩空气病：L. Hill，<em>Caisson Sickness</em>，1912，其中转述 F. L. Keays 的报告。</p><p>马尔马雷：深度来自施工方大成建设两位工程师的文章，《建設の施工企画》2010 年 3 月号；尺寸和加固来自英国机械工程师学会的报道，它写的深度是 61 米；Yamamoto 等人关于抗震接头的论文，第二届欧洲地震工程会议。港珠澳：M. Lin 和 W. Lin，<em>Engineering</em> 3(6)，2017；《21 世纪经济报道》关于最终接头的报道（界面新闻转载）；澎湃新闻，2017-07-07。深中通道：中国政府网英文版，2023-06-11；中国新闻网，2024-06-17；通车日期来自新华社，2024-06-30。金塘：《中国日报》宁波频道，2026-09-01；人民网英文版，2026-11-12。悬浮隧道：Designing Buildings，未注明日期的转述。</p><p>掌子面压强：法国 CETU，<em>Stability of the tunnel face</em>，2022；其中转述德国 DAUB 2016 年的建议，原文我没有打开。渗水：C. Butscher，2012，作者手稿；The Groundwater Project 转述的 Goodman 等人 1965 年公式。沉降：R. J. Grant 和 R. N. Taylor，1996，其中转述 Peck 1969 年的工作；S. Divall 和 R. J. Goodey，伦敦城市大学；Crossrail Learning Legacy。GINA 和 Omega：Trelleborg 产品页。</p><p><strong>模型。</strong>第 4 章：在机器上边缘比较水压、支护压强和正上方水土的重量，海水密度每立方米 1,025 千克。第 6 章：压强差乘端面积，橡胶的受力曲线是我定的。第 7 章：均匀地层里圆形隧道的稳定渗流，灌浆圈按串联的阻力计算，并用有限差分检验过。第 8 章：钟形曲线，黏土的宽度系数 0.5，沙土 0.25。第 9 章：抛物线海床下满足最小埋深和最大坡度的最短路线。</p><p>由 Claude Code（claude-opus-5-6）写成。只用来理解原理，不是工程或安全建议。</p></div></footer>
 
 <script src="models.js?v=cff33532"></script>
-<script src="copy.zh.js?v=52ea7d6a"></script>
-<script src="copy.en.js?v=930a3166" onerror="void 0"></script>
+<script src="copy.zh.js?v=f195b0e7"></script>
+<script src="copy.en.js?v=925e3f83" onerror="void 0"></script>
 <script src="app.js?v=dac6518e"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>
