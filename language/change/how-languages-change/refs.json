@@ -48,6 +48,16 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch7.limit",
+   "to": "how-poems-keep-time",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "how-poems-keep-time",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch8.limit",
    "to": "how-a-home-language-gets-lost",
    "anchor": "ch8"
@@ -137,6 +147,23 @@
    "links": [
     {
      "from": "step1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-poems-keep-time",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch7"
+    },
+    {
+     "from": "ch6",
+     "to": "ch2"
+    },
+    {
+     "from": "ch6",
      "to": "ch1"
     }
    ]

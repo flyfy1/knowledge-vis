@@ -201,6 +201,7 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "phonology", name: { zh: "语音与音系", en: "Phonetics & Phonology" } },
     { id: "statistics", name: { zh: "语言统计", en: "Language Statistics" } },
     { id: "writing", name: { zh: "文字", en: "Writing" } },
+    { id: "poetry", name: { zh: "诗歌", en: "Poetry" } },
     { id: "change", name: { zh: "语言变化", en: "Language Change" } },
     { id: "learning", name: { zh: "语言学习", en: "Learning a Language" } }
   ],
@@ -443,6 +444,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-hurricanes-form",
   "how-carbon-dating-works",
   "where-is-everybody",
+  "how-poems-keep-time",
   "scarcity-moves"
 ];
 
@@ -3262,6 +3264,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "美国外交官学法语约 30 周，学汉语约 88 周，而且是全天学。时间花在哪里：听不出的音、背不完的词、说不出口的句子。有没有年龄的门槛，哪些学法有对照研究。", en: "How long does it take to learn a language? About 30 weeks full time for French, 88 for Chinese. Where the hours go, what age changes, and what helps." },
     tags: [{ zh: "外语学习", en: "Language Learning" }, { zh: "记忆", en: "Memory" }, { zh: "语音", en: "Speech Sounds" }, { zh: "长文", en: "Long-form Essay" }],
     category: "language", subtopic: "learning", stage: "senior", status: "live", path: "language/learning/why-learning-a-language-is-hard/", created: "2026-12-24"
+  },
+  {
+    slug: "how-poems-keep-time",
+    title: { zh: "平仄怎么分：格律诗和英文诗的节奏是怎么来的", en: "What Is Iambic Pentameter? How Poems Keep Time in English and Chinese" },
+    desc: { zh: "平仄怎么分，入声字怎么办，“一三五不论”对不对，什么叫五步抑扬格。把唐诗和莎士比亚并排放，看两种诗各数什么。五个可以动手的模型。", en: "What iambic pentameter is, with examples, how to scan a poem for meter, and how Chinese verse does the same job with tones. Five models to try, from Shakespeare to Du Fu." },
+    tags: [{ zh: "平仄", en: "Chinese Tonal Verse" }, { zh: "五步抑扬格", en: "Iambic Pentameter" }, { zh: "格律诗", en: "Poetic Metre" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "language", subtopic: "poetry", stage: "senior", status: "live", path: "language/poetry/how-poems-keep-time/", created: "2026-12-24"
   },
   {
     slug: "why-a-few-words-do-most-of-the-work",

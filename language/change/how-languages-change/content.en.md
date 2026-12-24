@@ -372,7 +372,7 @@ f2: ending -h
 
 Is it happening anywhere now? Seoul Korean may be an example. Two sets of consonants used to differ mainly in how long a puff of air followed them. Among younger speakers that difference is shrinking, and the pitch of the following vowel is taking over. Whether this counts as growing tones is disputed. The effect appears mostly at the start of a phrase, and one analysis of everyday conversation argues against the label.
 
-Consonants are not the only route to tone, and the route is not inevitable. Many languages have merged voiced and voiceless consonants without growing tones. Haudricourt's model has been revised too: some argue that what matters is the state of the whole larynx rather than single consonants. {.take}
+Consonants are not the only route to tone, and the route is not inevitable. Many languages have merged voiced and voiceless consonants without growing tones. Haudricourt's model has been revised too: some argue that what matters is the state of the whole larynx rather than single consonants. For how tones became the metre of Chinese verse, see [[how-poems-keep-time#ch2|What Is Iambic Pentameter?, chapter 2]]; for Tang poems after a tone was lost, see [[how-poems-keep-time#ch6|What Is Iambic Pentameter?, chapter 6]]. {.take}
 
 ## What is the difference between a language and a dialect? {#ch8}
 

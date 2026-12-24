@@ -139,7 +139,7 @@ say.fast: The smallest part is only {d}, near the limit of what the ear can foll
 
 Grouping can happen in the mind alone. In one study people heard the same plain beat while imagining it as a march (in twos) or a waltz (in threes), and their brain waves showed an extra rhythm that matched the imagined grouping (Nozaradan and colleagues, 2011, abstract).
 
-A time signature is a way of writing music down, not a label attached to the sound. One person may write a song in 2/4 and another in 4/4, and both can make sense. {.take}
+A time signature is a way of writing music down, not a label attached to the sound. One person may write a song in 2/4 and another in 4/4, and both can make sense. Lines of verse have a metre too; see [[how-poems-keep-time#ch2|What Is Iambic Pentameter?, chapter 2]]. {.take}
 
 ## What is syncopation? {#ch4}
 

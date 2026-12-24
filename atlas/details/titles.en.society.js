@@ -37,6 +37,7 @@ Real-time bidding: an auction while the page loads
 Regular sound change: Grimm’s law
 Schelling's segregation model: mild preferences, strong patterns
 Counting signs: letters, syllables or words
+Ping and ze: level and oblique tones
 Total fertility rate and the replacement level of 2.1
 The veil of ignorance · average rule vs maximin
 Five counting rules
@@ -58,6 +59,7 @@ Comparing Gini coefficients by country
 The halo effect: one impression colours every rating
 Heaps' law: the more you read, the slower new words come
 High Wages, Cheap Energy and Induced Innovation (Allen)
+The iambic pentameter line
 Loans create deposits
 How Many People Died in the Black Death
 The planning fallacy: planning for the best case again
@@ -99,6 +101,7 @@ Population momentum: the people already born set the next decades
 Search ad slots: the generalized second-price auction
 Prosecutor's fallacy
 Regional examination quotas
+Regulated verse: opposition and adhesion
 Critical period for second language acquisition: cliff or slope?
 Small-world networks and six degrees
 How new forms spread: preference and drift
@@ -119,6 +122,7 @@ The demographic transition and why fertility falls
 The eight-legged essay
 Elite overproduction
 Emotion and sharing
+The entering tone and why Tang poems sound off
 Equal-principal versus equal-payment repayment
 Factory electrification and the J-curve
 First-offer effect: who opens, and how high
@@ -163,6 +167,7 @@ Intergenerational income mobility
 Charm pricing: the weight of the first digit
 The keju and social mobility debate
 Language competition model: must one language win?
+Metrical substitution, and how metrists disagree
 Prepaying: shorten the term or lower the payment
 The Farming Ratchet
 How much pro-natal policies achieve
@@ -180,6 +185,7 @@ The illusion in 'adoption is getting faster'
 Hidden limits: why good deals break down
 The bomb pulse
 Can you predict what will go viral?
+Metre by accident
 Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting
 The tragedy of the commons and how commons are governed
 Input and output: why you understand but can't speak
@@ -231,6 +237,7 @@ The frontier of project forecasting: what is not known
 Radiocarbon dating: open questions (2026)
 Open Questions About Religion and Society
 Learning a language with apps and AI: what is unknown
+Frontier: machine verse in metre (December 2026)
 Recommendation systems and spread: what is public (2026)
 Apportionment and the Alabama paradox
 Inflation, the real rate and the opportunity cost of prepaying

@@ -63,13 +63,50 @@
    "anchor": "ch2"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-rhythm-moves-us",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-the-keju-selected-officials",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-languages-change",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch2"
+    },
+    {
+     "from": "ch7",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-chinese-characters-work",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
  "related": [
-  "how-languages-change",
   "phonemes",
-  "why-rhythm-moves-us",
-  "how-the-keju-selected-officials",
-  "how-chinese-characters-work",
   "hypothesis-testing",
   "why-a-few-words-do-most-of-the-work"
  ],

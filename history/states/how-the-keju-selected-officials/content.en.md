@@ -311,7 +311,7 @@ end: Conclusion
 
 There is a third view. Perhaps the content mattered less than the difficulty. If learning the form is easier for quick and patient people, then having learnt it tells an employer something, even if the essay is useless in the job. Economists call this [[when-buyers-cant-see-quality#ch6|signalling]]. A signal can sort people well and still be a waste, if everyone spends twenty years sending it.
 
-These are not three rival facts. The form made papers comparable, invited cramming and tested persistence, all at once. How much each mattered in a given century is something nobody has measured. {.take}
+These are not three rival facts. The form made papers comparable, invited cramming and tested persistence, all at once. How much each mattered in a given century is something nobody has measured. Regulated verse has a form just as strict; see [[how-poems-keep-time#ch4|What Is Iambic Pentameter?, chapter 4]]. {.take}
 
 ## Who Could Take the Exam, and What Did It Cost? {#ch8}
 

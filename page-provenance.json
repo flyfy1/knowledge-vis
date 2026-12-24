@@ -6061,6 +6061,21 @@
       "path": "earth/astronomy/where-is-everybody/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-poems-keep-time": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-poems-keep-time-20261224",
+      "kind": "original",
+      "sourceRevision": "11cd0a18967c502b6b833a4fd75caa3976885378",
+      "previousSourceRevision": "11cd0a18967c502b6b833a4fd75caa3976885378",
+      "scope": {
+        "zh": "整篇长文从零编写：遮住意思，怎么听出一行是诗？；平仄怎么分，英文诗又在数什么？；什么是五步抑扬格？；四种句式怎么拼成一首律诗？；“一三五不论”对不对？；唐诗用普通话念，平仄为什么对不上？；好诗人为什么故意破格？；随便一句话，碰巧合格律的机会有多大？；念出声的时候，拍子真的一样长吗？；机器会写格律诗吗？（2026 年 12 月）；怎样自己量一首诗？",
+        "en": "Whole essay written from scratch: How can you hear that a line is verse without its meaning?; What does English verse count, and what does Chinese verse count?; What is iambic pentameter?; How do four line types make a Chinese regulated poem?; Which syllables are really free?; Why do Tang poems sound wrong in Mandarin?; Why do good poets break the metre?; How often does ordinary speech fall into metre by accident?; Is the beat really even when a poem is read aloud?; Can AI write poetry in metre? (December 2026); How do you scan a poem for meter?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "language/poetry/how-poems-keep-time/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

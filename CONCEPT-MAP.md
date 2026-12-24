@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2074 个概念 · 3583 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2081 个概念 · 3594 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -4244,6 +4244,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 音变是成规律的：格林定律 / Regular sound change: Grimm’s law | ../language/change/how-languages-change/#ch2 | how-languages-change |
 | 谢林隔离模型：温和偏好推出强烈格局 / Schelling's segregation model: mild preferences, strong patterns | ../society/networks/how-small-choices-become-big-patterns/#ch1 | how-small-choices-become-big-patterns |
 | 数符号：字母、音节还是一字一词 / Counting signs: letters, syllables or words | ../language/writing/how-lost-scripts-are-read/#ch2 | how-lost-scripts-are-read |
+| 平仄：平声和上、去、入 / Ping and ze: level and oblique tones | ../language/poetry/how-poems-keep-time/#ch2 | how-poems-keep-time |
 | 总和生育率与更替水平 2.1 / Total fertility rate and the replacement level of 2.1 | ../society/population/why-fewer-babies/#ch2 | why-fewer-babies |
 | 无知之幕 · 平均原则与最大最小原则 / The veil of ignorance · average rule vs maximin | ../psychology/ethics/veil-of-ignorance/#step0 | veil-of-ignorance#step0 |
 | 五种计票规则 / Five counting rules | ../society/civics/same-votes-different-winner/#ch1 | same-votes-different-winner |
@@ -4265,6 +4266,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 光环效应：总印象渗进每一项评分 / The halo effect: one impression colours every rating | ../society/work/why-performance-ratings-go-wrong/#ch2 | why-performance-ratings-go-wrong |
 | 希普斯定律：读得越多，新词来得越慢 / Heaps' law: the more you read, the slower new words come | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch2 | why-a-few-words-do-most-of-the-work |
 | 高工资、廉价能源与诱致性创新（Allen） / High Wages, Cheap Energy and Induced Innovation (Allen) | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch3 | why-the-industrial-revolution-started-in-britain |
+| 五步抑扬格 / Iambic pentameter | ../language/poetry/how-poems-keep-time/#ch3 | how-poems-keep-time |
 | 贷款创造存款 / Loans create deposits | ../economics/money/where-money-comes-from/#ch2 | where-money-comes-from |
 | 黑死病死了多少人 / How Many People Died in the Black Death | ../history/economy/what-the-black-death-changed/#ch4 | what-the-black-death-changed |
 | 规划谬误：知道以前拖，还是照顺利的样子估 / The planning fallacy: planning for the best case again | ../society/work/why-projects-run-late/#ch4 | why-projects-run-late |
@@ -4306,6 +4308,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 搜索广告的多个位置：广义第二价格 / Search ad slots: the generalized second-price auction | ../economics/markets/how-online-ads-pay-a-page/#ch5 | how-online-ads-pay-a-page |
 | 检察官谬误：吻合的概率不是无辜的概率 / Prosecutor's fallacy | ../society/law/how-courts-decide/#ch5 | how-courts-decide |
 | 考试的地区名额 / Regional examination quotas | ../history/states/how-the-keju-selected-officials/#ch6 | how-the-keju-selected-officials |
+| 律诗的平仄格式：对与粘 / Regulated verse: opposition and adhesion | ../language/poetry/how-poems-keep-time/#ch4 | how-poems-keep-time |
 | 第二语言的关键期：坎还是坡 / Critical period for second language acquisition: cliff or slope? | ../language/learning/why-learning-a-language-is-hard/#ch4 | why-learning-a-language-is-hard |
 | 小世界网络与六度分隔 / Small-world networks and six degrees | ../society/networks/how-small-choices-become-big-patterns/#ch3 | how-small-choices-become-big-patterns |
 | 新说法怎样普及：偏好与漂变 / How new forms spread: preference and drift | ../language/change/how-languages-change/#ch4 | how-languages-change |
@@ -4326,6 +4329,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 八股文 / The eight-legged essay | ../history/states/how-the-keju-selected-officials/#ch7 | how-the-keju-selected-officials |
 | 精英过剩 / Elite overproduction | ../history/states/why-dynasties-cycle/#ch4 | why-dynasties-cycle |
 | 情绪与转发 / Emotion and sharing | ../society/networks/why-some-things-go-viral/#ch6 | why-some-things-go-viral |
+| 入声字与唐诗的平仄 / The entering tone and why Tang poems sound off | ../language/poetry/how-poems-keep-time/#ch6 | how-poems-keep-time |
 | 等额本金与等额本息 / Equal-principal versus equal-payment repayment | ../economics/money/where-a-mortgage-payment-goes/#ch4 | where-a-mortgage-payment-goes |
 | 工厂电气化与 J 曲线 / Factory electrification and the J-curve | ../history/technology/why-inventions-spread-slowly/#ch7 | why-inventions-spread-slowly |
 | 先开价效应：谁先开口，开多高 / First-offer effect: who opens, and how high | ../society/work/how-negotiation-works/#ch5 | how-negotiation-works |
@@ -4370,6 +4374,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 9.99 元：第一个数字的重量 / Charm pricing: the weight of the first digit | ../economics/markets/how-prices-are-chosen/#ch8 | how-prices-are-chosen |
 | 科举与社会流动之争 / The keju and social mobility debate | ../history/states/how-the-keju-selected-officials/#ch9 | how-the-keju-selected-officials |
 | 语言竞争模型：一定有一种会赢吗 / Language competition model: must one language win? | ../language/change/how-a-home-language-gets-lost/#ch9 | how-a-home-language-gets-lost |
+| 破格：替换与诗律学者的分歧 / Metrical substitution, and how metrists disagree | ../language/poetry/how-poems-keep-time/#ch7 | how-poems-keep-time |
 | 提前还款：缩短年限还是减少月供 / Prepaying: shorten the term or lower the payment | ../economics/money/where-a-mortgage-payment-goes/#ch5 | where-a-mortgage-payment-goes |
 | 种地的棘轮 / The Farming Ratchet | ../history/economy/why-farming-began/#ch8 | why-farming-began |
 | 鼓励生育的政策效果有多大 / How much pro-natal policies achieve | ../society/population/why-fewer-babies/#ch7 | why-fewer-babies |
@@ -4387,6 +4392,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 藏着的底线：有得谈为什么还会谈崩 / Hidden limits: why good deals break down | ../society/work/how-negotiation-works/#ch7 | how-negotiation-works |
 | 核试验碳脉冲 / The bomb pulse | ../history/evidence/how-carbon-dating-works/#ch10 | how-carbon-dating-works |
 | 爆款能预测吗 / Can you predict what will go viral? | ../society/networks/why-some-things-go-viral/#ch9 | why-some-things-go-viral |
+| 碰巧合律的机会 / Metre by accident | ../language/poetry/how-poems-keep-time/#ch8 | how-poems-keep-time |
 | 前沿：释读甲骨文、收齐罕用字、书写在变 / Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting | ../language/writing/how-chinese-characters-work/#ch10 | how-chinese-characters-work |
 | 公地悲剧与公地治理 / The tragedy of the commons and how commons are governed | ../society/cooperation/why-strangers-cooperate/#ch8 | why-strangers-cooperate |
 | 看得懂却说不出：输入和输出 / Input and output: why you understand but can't speak | ../language/learning/why-learning-a-language-is-hard/#ch8 | why-learning-a-language-is-hard |
@@ -4438,6 +4444,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 碳 14 测年：还没有答案的（2026） / Radiocarbon dating: open questions (2026) | ../history/evidence/how-carbon-dating-works/#ch11 | how-carbon-dating-works |
 | 宗教研究里没定论的事 / Open Questions About Religion and Society | ../society/religion/how-religions-spread/#ch11 | how-religions-spread |
 | 用 App 和 AI 学外语：还不知道什么 / Learning a language with apps and AI: what is unknown | ../language/learning/why-learning-a-language-is-hard/#ch10 | why-learning-a-language-is-hard |
+| 前沿：机器写的格律诗（2026 年 12 月） / Frontier: machine verse in metre (December 2026) | ../language/poetry/how-poems-keep-time/#ch10 | how-poems-keep-time |
 | 推荐系统与传播：公开了什么（2026） / Recommendation systems and spread: what is public (2026) | ../society/networks/why-some-things-go-viral/#ch10 | why-some-things-go-viral |
 | 席位分配与阿拉巴马悖论 / Apportionment and the Alabama paradox | ../society/civics/same-votes-different-winner/#ch7 | same-votes-different-winner |
 | 通胀、实际利率与提前还贷的机会成本 / Inflation, the real rate and the opportunity cost of prepaying | ../economics/money/where-a-mortgage-payment-goes/#ch8 | where-a-mortgage-payment-goes |
@@ -4841,7 +4848,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-429 个页面拥有 2071 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+430 个页面拥有 2078 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -9120,6 +9127,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 语法要专门学，还是多听就会 / Explicit and implicit grammar learning | `language/learning/why-learning-a-language-is-hard/#ch7` |
 | 看得懂却说不出：输入和输出 / Input and output: why you understand but can't speak | `language/learning/why-learning-a-language-is-hard/#ch8` |
 | 用 App 和 AI 学外语：还不知道什么 / Learning a language with apps and AI: what is unknown | `language/learning/why-learning-a-language-is-hard/#ch10` |
+
+### 平仄怎么分：格律诗和英文诗的节奏是怎么来的 / What Is Iambic Pentameter? How Poems Keep Time in English and Chinese
+
+`language/poetry/how-poems-keep-time/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 平仄：平声和上、去、入 / Ping and ze: level and oblique tones | `language/poetry/how-poems-keep-time/#ch2` |
+| 五步抑扬格 / Iambic pentameter: five pairs of light and heavy beats | `language/poetry/how-poems-keep-time/#ch3` |
+| 律诗的平仄格式：对与粘 / Regulated verse: opposition and adhesion | `language/poetry/how-poems-keep-time/#ch4` |
+| 入声字与唐诗的平仄 / The entering tone and why Tang poems sound off | `language/poetry/how-poems-keep-time/#ch6` |
+| 破格：替换与诗律学者的分歧 / Metrical substitution, and how metrists disagree | `language/poetry/how-poems-keep-time/#ch7` |
+| 碰巧合律的机会 / Metre by accident | `language/poetry/how-poems-keep-time/#ch8` |
+| 前沿：机器写的格律诗（2026 年 12 月） / Frontier: machine verse in metre (December 2026) | `language/poetry/how-poems-keep-time/#ch10` |
 
 ### 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work
 

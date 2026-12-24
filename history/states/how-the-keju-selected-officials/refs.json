@@ -28,6 +28,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch7.limit",
+   "to": "how-poems-keep-time",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch8.p6",
    "to": "where-wages-come-from",
    "anchor": "ch4"
@@ -68,6 +73,15 @@
     {
      "from": "ch4",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-poems-keep-time",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch7"
     }
    ]
   },

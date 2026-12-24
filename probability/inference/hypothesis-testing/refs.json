@@ -83,6 +83,15 @@
    ]
   },
   {
+   "from": "how-poems-keep-time",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "how-lost-scripts-are-read",
    "links": [
     {

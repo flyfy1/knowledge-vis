@@ -1920,6 +1920,14 @@ chapters.push(
   ['大过滤器理论', 'great filter theory', FERMI + '#ch7'],
   ['人择原理', 'anthropic principle', FERMI + '#ch8'],
 );
+// how-poems-keep-time (2026-12-24, language/poetry).
+const POEM = 'language/poetry/how-poems-keep-time/';
+chapters.push(
+  ['平仄是什么意思', 'level and oblique tones', POEM + '#ch2'],
+  ['五步抑扬格', 'iambic pentameter examples', POEM + '#ch3'],
+  ['五律平仄', 'chinese regulated verse', POEM + '#ch4'],
+  ['入声字怎么判断', 'entering tone', POEM + '#ch6'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2176,6 +2184,11 @@ for (const q of ['碳 14 测年法的原理', 'how does carbon dating work', '�
 for (const q of ['费米悖论', 'fermi paradox', '外星人在哪里', 'where is everybody']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === FERMI, `"${q}" opens the page ${FERMI} itself (got ${hit && hit.href})`);
+}
+// how-poems-keep-time: the question of the whole page opens the page itself.
+for (const q of ['平仄怎么分', 'what is iambic pentameter', '平仄怎么看']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === POEM, `"${q}" opens the page ${POEM} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

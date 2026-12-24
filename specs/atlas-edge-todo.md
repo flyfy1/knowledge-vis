@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3392 linked page pairs · 2153 covered by an atlas edge · 14 with no concept on one side · **1225 to do**.
+3404 linked page pairs · 2164 covered by an atlas edge · 14 with no concept on one side · **1226 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -4237,6 +4237,10 @@ anchor; a link to the page top has no anchor).
 ## 学会一门外语要多久，成年人为什么学得慢 / How Long Does It Take to Learn a Language, and Why Is It Hard for Adults? → 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From
 
 - `why-learning-a-language-is-hard#ch9` → `what-keeps-us-going#ch4`: ? → goal-gradient-middle-slump
+
+## 平仄怎么分：格律诗和英文诗的节奏是怎么来的 / What Is Iambic Pentameter? How Poems Keep Time in English and Chinese → 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work
+
+- `how-poems-keep-time#ch8` → `why-a-few-words-do-most-of-the-work`: chance-metre-baseline → ?
 
 ## 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work → 语言为什么会变 / Why Languages Change
 

@@ -108,15 +108,16 @@ const STR = {
     "site.bl.4": "<a href=\"../../../investment/basics/index-or-active/\">指数基金还是主动基金：什么都不挑的基金为什么长期排在前面</a>：<a href=\"../../../investment/basics/index-or-active/#ch6\">该文第 6 章</a>",
     "site.bl.5": "<a href=\"../../../investment/basics/what-a-stock-is-worth/\">一只股票值多少钱</a>：<a href=\"../../../investment/basics/what-a-stock-is-worth/#ch7\">该文第 7 章</a>",
     "site.bl.6": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch4\">该文第 4 章</a>",
-    "site.bl.7": "<a href=\"../../../language/writing/how-lost-scripts-are-read/\">古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字</a>：<a href=\"../../../language/writing/how-lost-scripts-are-read/#ch11\">该文第 11 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.8": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>：<a href=\"../../../philosophy/reasoning/how-science-decides/#ch10\">该文第 10 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.9": "<a href=\"../../everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.10": "<a href=\"../bayes-diagnostics/\">贝叶斯诊断 · 阳性结果说明什么？</a>：<a href=\"../bayes-diagnostics/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.11": "<a href=\"../how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：→ <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.12": "<a href=\"../../statistics/what-standard-deviation-means/\">标准差和方差的区别：数据散得有多开</a>：<a href=\"../../statistics/what-standard-deviation-means/#ch8\">该文第 8 章</a>",
-    "site.bl.13": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>：<a href=\"../../../psychology/cognition/signal-detection/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.14": "<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/\">确认偏误和达克效应：聪明人为什么也会信错</a>：<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.15": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch9\">该文第 9 章</a>"
+    "site.bl.7": "<a href=\"../../../language/poetry/how-poems-keep-time/\">平仄怎么分：格律诗和英文诗的节奏是怎么来的</a>：<a href=\"../../../language/poetry/how-poems-keep-time/#ch8\">该文第 8 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.8": "<a href=\"../../../language/writing/how-lost-scripts-are-read/\">古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字</a>：<a href=\"../../../language/writing/how-lost-scripts-are-read/#ch11\">该文第 11 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.9": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>：<a href=\"../../../philosophy/reasoning/how-science-decides/#ch10\">该文第 10 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.10": "<a href=\"../../everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.11": "<a href=\"../bayes-diagnostics/\">贝叶斯诊断 · 阳性结果说明什么？</a>：<a href=\"../bayes-diagnostics/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.12": "<a href=\"../how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：→ <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.13": "<a href=\"../../statistics/what-standard-deviation-means/\">标准差和方差的区别：数据散得有多开</a>：<a href=\"../../statistics/what-standard-deviation-means/#ch8\">该文第 8 章</a>",
+    "site.bl.14": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>：<a href=\"../../../psychology/cognition/signal-detection/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.15": "<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/\">确认偏误和达克效应：聪明人为什么也会信错</a>：<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.16": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch9\">该文第 9 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -225,15 +226,16 @@ const STR = {
     "site.bl.4": "<a href=\"../../../investment/basics/index-or-active/\">Index Funds vs. Active Management: Why Choosing Nothing Beats Most Managers</a>: <a href=\"../../../investment/basics/index-or-active/#ch6\">its chapter 6</a>",
     "site.bl.5": "<a href=\"../../../investment/basics/what-a-stock-is-worth/\">What a Stock Is Worth</a>: <a href=\"../../../investment/basics/what-a-stock-is-worth/#ch7\">its chapter 7</a>",
     "site.bl.6": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>: <a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch4\">its chapter 4</a>",
-    "site.bl.7": "<a href=\"../../../language/writing/how-lost-scripts-are-read/\">How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read</a>: <a href=\"../../../language/writing/how-lost-scripts-are-read/#ch11\">its chapter 11</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.8": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>: <a href=\"../../../philosophy/reasoning/how-science-decides/#ch10\">its chapter 10</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.9": "<a href=\"../../everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#step2\">this page step 2</a>, <a href=\"#step1\">this page step 1</a>",
-    "site.bl.10": "<a href=\"../bayes-diagnostics/\">Bayes Diagnostics · What Does a Positive Mean?</a>: <a href=\"../bayes-diagnostics/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.11": "<a href=\"../how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>: → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.12": "<a href=\"../../statistics/what-standard-deviation-means/\">Standard Deviation vs Variance: What Spread Really Tells You</a>: <a href=\"../../statistics/what-standard-deviation-means/#ch8\">its chapter 8</a>",
-    "site.bl.13": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>: <a href=\"../../../psychology/cognition/signal-detection/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step3\">this page step 3</a>",
-    "site.bl.14": "<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/\">Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things</a>: <a href=\"../../../psychology/cognition/why-we-believe-wrong-things/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.15": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch9\">its chapter 9</a>"
+    "site.bl.7": "<a href=\"../../../language/poetry/how-poems-keep-time/\">What Is Iambic Pentameter? How Poems Keep Time in English and Chinese</a>: <a href=\"../../../language/poetry/how-poems-keep-time/#ch8\">its chapter 8</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.8": "<a href=\"../../../language/writing/how-lost-scripts-are-read/\">How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read</a>: <a href=\"../../../language/writing/how-lost-scripts-are-read/#ch11\">its chapter 11</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.9": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>: <a href=\"../../../philosophy/reasoning/how-science-decides/#ch10\">its chapter 10</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.10": "<a href=\"../../everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#step2\">this page step 2</a>, <a href=\"#step1\">this page step 1</a>",
+    "site.bl.11": "<a href=\"../bayes-diagnostics/\">Bayes Diagnostics · What Does a Positive Mean?</a>: <a href=\"../bayes-diagnostics/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.12": "<a href=\"../how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>: → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.13": "<a href=\"../../statistics/what-standard-deviation-means/\">Standard Deviation vs Variance: What Spread Really Tells You</a>: <a href=\"../../statistics/what-standard-deviation-means/#ch8\">its chapter 8</a>",
+    "site.bl.14": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>: <a href=\"../../../psychology/cognition/signal-detection/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step3\">this page step 3</a>",
+    "site.bl.15": "<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/\">Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things</a>: <a href=\"../../../psychology/cognition/why-we-believe-wrong-things/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.16": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch9\">its chapter 9</a>"
   }
 };
 let currentLang = 'en';
