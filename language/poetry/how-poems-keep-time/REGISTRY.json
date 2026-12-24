@@ -1,0 +1,237 @@
+{
+  "slug": "how-poems-keep-time",
+  "path": "language/poetry/how-poems-keep-time/",
+  "category": "language",
+  "subtopic": "poetry",
+  "stage": "senior",
+  "title": {
+    "zh": "平仄怎么分：格律诗和英文诗的节奏是怎么来的",
+    "en": "What Is Iambic Pentameter? How Poems Keep Time in English and Chinese"
+  },
+  "desc": {
+    "zh": "平仄怎么分，入声字怎么办，“一三五不论”对不对，什么叫五步抑扬格。把唐诗和莎士比亚并排放，看两种诗各数什么。五个可以动手的模型。",
+    "en": "What iambic pentameter is, with examples, how to scan a poem for meter, and how Chinese verse does the same job with tones. Five models to try, from Shakespeare to Du Fu."
+  },
+  "tags": [
+    {
+      "zh": "平仄",
+      "en": "Chinese Tonal Verse"
+    },
+    {
+      "zh": "五步抑扬格",
+      "en": "Iambic Pentameter"
+    },
+    {
+      "zh": "格律诗",
+      "en": "Poetic Metre"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "tonal-prosody-pingze",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "平仄：平声和上、去、入",
+        "en": "Ping and ze: level and oblique tones"
+      },
+      "desc": {
+        "zh": "平声为平，上、去、入为仄；用普通话分，一二声平、三四声仄，再把入声字改成仄。",
+        "en": "Level tones against the other three; in Mandarin, tones 1 and 2 against 3 and 4, with old entering-tone words moved to oblique."
+      },
+      "aliases": {
+        "zh": [
+          "平仄",
+          "平仄怎么区分",
+          "平仄分别是几声",
+          "普通话平仄怎么分",
+          "平仄是什么意思"
+        ],
+        "en": [
+          "pingze",
+          "chinese tonal prosody",
+          "level and oblique tones"
+        ]
+      },
+      "relatedPages": [
+        "how-languages-change",
+        "phonemes"
+      ]
+    },
+    {
+      "id": "iambic-pentameter",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "五步抑扬格",
+        "en": "Iambic pentameter"
+      },
+      "desc": {
+        "zh": "一行十个音节，轻重交替五次；真诗句常有变化。",
+        "en": "Ten syllables, weak and strong in turn five times, with frequent departures in real lines."
+      },
+      "aliases": {
+        "zh": [
+          "五步抑扬格",
+          "抑扬格",
+          "抑扬格五音步",
+          "莎士比亚十四行诗的格律"
+        ],
+        "en": [
+          "iambic pentameter",
+          "iambic pentameter examples",
+          "iambic pentameter checker",
+          "iamb",
+          "scansion",
+          "how to scan a poem for meter"
+        ]
+      },
+      "relatedPages": [
+        "why-rhythm-moves-us"
+      ]
+    },
+    {
+      "id": "regulated-verse-rules",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "律诗的平仄格式：对与粘",
+        "en": "Regulated verse: opposition and adhesion"
+      },
+      "desc": {
+        "zh": "四种句式加上对、粘两条规则，五律只有四种标准格式；孤平和拗救见第 5 章。",
+        "en": "Four line types and two linking rules give just four standard forms; lone level and rescue are in Chapter 5."
+      },
+      "aliases": {
+        "zh": [
+          "格律诗",
+          "律诗平仄格式",
+          "五律平仄",
+          "孤平",
+          "拗救",
+          "一三五不论二四六分明"
+        ],
+        "en": [
+          "chinese regulated verse",
+          "lushi",
+          "jueju rules",
+          "lone level tone"
+        ]
+      },
+      "relatedPages": [
+        "how-the-keju-selected-officials"
+      ]
+    },
+    {
+      "id": "entering-tone-loss-in-verse",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "入声字与唐诗的平仄",
+        "en": "The entering tone and why Tang poems sound off"
+      },
+      "desc": {
+        "zh": "入声在普通话里消失，部分字今天念一二声，用普通话念唐诗平仄就对不上。",
+        "en": "The entering tone is gone from Mandarin and some of its words now sound level, so tonal patterns break when read today."
+      },
+      "aliases": {
+        "zh": [
+          "入声字",
+          "入声字怎么判断",
+          "入声是什么",
+          "普通话没有入声"
+        ],
+        "en": [
+          "entering tone",
+          "checked tone in chinese poetry",
+          "why tang poems sound wrong in mandarin"
+        ]
+      },
+      "relatedPages": [
+        "how-languages-change",
+        "how-chinese-characters-work"
+      ]
+    },
+    {
+      "id": "metrical-substitution",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "破格：替换与诗律学者的分歧",
+        "en": "Metrical substitution, and how metrists disagree"
+      },
+      "desc": {
+        "zh": "真诗常偏离模子；音步、规则、拍子三派解释不同。",
+        "en": "Real lines depart from the pattern; foot, rule and beat theories explain that differently."
+      },
+      "aliases": {
+        "zh": [
+          "音步替换",
+          "诗律学",
+          "破格"
+        ],
+        "en": [
+          "metrical substitution",
+          "trochaic inversion",
+          "metrical foot",
+          "beat prosody"
+        ]
+      },
+      "relatedPages": [
+        "why-rhythm-moves-us"
+      ]
+    },
+    {
+      "id": "chance-metre-baseline",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "碰巧合律的机会",
+        "en": "Metre by accident"
+      },
+      "desc": {
+        "zh": "一行碰巧合律不稀奇，一整首几乎不可能。",
+        "en": "One line in metre by accident is common; a whole poem is close to impossible."
+      },
+      "aliases": {
+        "zh": [
+          "碰巧合律",
+          "散文里的诗行"
+        ],
+        "en": [
+          "accidental iambic pentameter",
+          "accidental verse"
+        ]
+      },
+      "relatedPages": [
+        "hypothesis-testing",
+        "why-a-few-words-do-most-of-the-work"
+      ]
+    },
+    {
+      "id": "verse-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "前沿：机器写的格律诗（2026 年 12 月）",
+        "en": "Frontier: machine verse in metre (December 2026)"
+      },
+      "desc": {
+        "zh": "模型能守住不少规矩，英文过于整齐，中文平仄还常错几个字。",
+        "en": "Models keep many rules; their English is too regular, and in Chinese they still get some tones wrong."
+      },
+      "aliases": {
+        "zh": [
+          "AI写格律诗",
+          "AI写诗",
+          "机器写诗"
+        ],
+        "en": [
+          "can AI write poetry",
+          "AI poetry meter",
+          "AI poems iambic pentameter"
+        ]
+      },
+      "relatedPages": [
+        "why-rhythm-moves-us"
+      ]
+    }
+  ]
+}
