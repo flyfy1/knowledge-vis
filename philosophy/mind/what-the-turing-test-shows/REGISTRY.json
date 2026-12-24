@@ -1,0 +1,69 @@
+{
+  "slug": "what-the-turing-test-shows",
+  "path": "philosophy/mind/what-the-turing-test-shows/",
+  "category": "philosophy",
+  "subtopic": "mind",
+  "stage": "senior",
+  "title": { "zh": "图灵测试是什么？AI 通过了吗？", "en": "Has Any AI Passed the Turing Test, and What Would That Show?" },
+  "desc": {
+    "zh": "图灵测试是什么，AI 通过了吗？看规则：2026 年两篇经同行评审的论文，结论正相反。这篇列出每次结果的时长、评判和对照，再讲 ELIZA、答案书和中文房间，附五个可以动手的实验。",
+    "en": "Has any AI passed the Turing test? Under some rules yes, under others no. Every result with its rules, then ELIZA, the Chinese room and five labs to try."
+  },
+  "tags": [
+    { "zh": "图灵测试", "en": "Turing Test" },
+    { "zh": "中文房间", "en": "Chinese Room" },
+    { "zh": "ELIZA", "en": "ELIZA" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "imitation-game", "anchor": "#ch1",
+      "title": { "zh": "模仿游戏：图灵 1950 年的提问方式", "en": "The imitation game: Turing's question of 1950" },
+      "desc": { "zh": "先有男人扮女人的一局，再让机器顶替他，比较评判猜错的次数。", "en": "First a man poses as a woman, then a machine takes his place; compare how often the judge is wrong." },
+      "aliases": { "zh": ["图灵测试", "图灵测试是什么", "图灵测试的规则", "机器能思考吗"], "en": ["Turing test", "what is the Turing test", "can machines think", "Computing Machinery and Intelligence"] },
+      "relatedPages": ["what-computers-cannot-compute", "what-consciousness-is"]
+    },
+    {
+      "id": "pass-rate-against-chance", "anchor": "#ch4",
+      "title": { "zh": "通过率要和什么比", "en": "What a pass rate is compared with" },
+      "desc": { "zh": "30%、扔硬币、男人扮女人：三条及格线，局数少时差别看不出来。", "en": "30%, a coin toss, or a man posing as a woman: three marks, and few games hide a difference." },
+      "aliases": { "zh": ["图灵测试的及格线", "图灵测试30%", "AI通过图灵测试了吗"], "en": ["Turing test pass rate", "Turing test 30 percent", "has any AI passed the Turing test"] },
+      "relatedPages": ["binomial-normal", "signal-detection"]
+    },
+    {
+      "id": "eliza-effect", "anchor": "#ch6",
+      "title": { "zh": "ELIZA 效应：意思是听的人补上的", "en": "The ELIZA effect: the listener supplies the meaning" },
+      "desc": { "zh": "找关键词、套模板就能让几句话像样，不需要懂。", "en": "Keywords and templates are enough for a few plausible lines, with no understanding." },
+      "aliases": { "zh": ["ELIZA", "伊莉莎效应", "第一个聊天机器人"], "en": ["ELIZA chatbot", "Weizenbaum", "first chatbot"] },
+      "relatedPages": ["how-a-chatbot-writes"]
+    },
+    {
+      "id": "lookup-table-mind", "anchor": "#ch7",
+      "title": { "zh": "答案书：只查表能不能算聪明", "en": "The answer book: is looking things up intelligence?" },
+      "desc": { "zh": "原则上能通过聊天测试，行数却随对话长度成倍地增长。", "en": "It would pass a chat test in principle, but its lines multiply with every word of the talk." },
+      "aliases": { "zh": ["布洛克的查表机器", "布洛克脑袋"], "en": ["Blockhead", "Block's lookup table", "psychologism and behaviorism"] },
+      "relatedPages": ["how-pretraining-works"]
+    },
+    {
+      "id": "chinese-room", "anchor": "#ch8",
+      "title": { "zh": "中文房间：照规则答对，算不算懂", "en": "The Chinese room: right answers without understanding" },
+      "desc": { "zh": "塞尔 1980 年的论证：光执行程序，不足以产生理解。", "en": "Searle's argument of 1980: carrying out a program is not enough for understanding." },
+      "aliases": { "zh": ["中文屋", "塞尔的中文房间", "中文房间论证"], "en": ["Chinese room argument", "Searle's Chinese room", "syntax is not semantics"] },
+      "relatedPages": ["what-consciousness-is"]
+    },
+    {
+      "id": "systems-reply", "anchor": "#ch9",
+      "title": { "zh": "对中文房间的反驳", "en": "Replies to the Chinese room" },
+      "desc": { "zh": "系统、机器人、大脑模拟、他心、直觉：各自到哪里去找理解。", "en": "Systems, robot, brain simulator, other minds, intuition: where each looks for understanding." },
+      "aliases": { "zh": ["系统反驳", "机器人反驳", "虚拟心智反驳"], "en": ["systems reply", "robot reply", "virtual mind reply", "brain simulator reply"] },
+      "relatedPages": ["what-consciousness-is", "how-arguments-work"]
+    },
+    {
+      "id": "turing-test-frontier", "anchor": "#ch10",
+      "title": { "zh": "图灵测试：还没有定论的问题", "en": "The Turing test: what is unsettled" },
+      "desc": { "zh": "截至 2026 年 12 月：两篇论文结论相反，争的是规则和它测的是什么。", "en": "As of December 2026: two papers disagree over the rules and over what the test measures." },
+      "aliases": { "zh": ["图灵测试2026", "图灵测试的争议"], "en": ["Turing test 2026", "Turing test criticism"] },
+      "relatedPages": ["what-consciousness-is", "do-animals-have-language"]
+    }
+  ]
+}

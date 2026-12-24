@@ -1,0 +1,77 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-the-turing-test-shows",
+ "refs": [
+  {
+   "from": "ch1.limit",
+   "to": "what-computers-cannot-compute",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "signal-detection",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "binomial-normal",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "how-arguments-work",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "how-a-chatbot-writes",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "how-pretraining-works",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "what-consciousness-is",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch10.p5",
+   "to": "what-consciousness-is",
+   "anchor": "ch11"
+  },
+  {
+   "from": "ch10.p5",
+   "to": "do-animals-have-language",
+   "anchor": "ch1"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "what-computers-cannot-compute",
+  "what-consciousness-is",
+  "binomial-normal",
+  "signal-detection",
+  "how-a-chatbot-writes",
+  "how-pretraining-works",
+  "how-arguments-work",
+  "do-animals-have-language"
+ ],
+ "bindings": [
+  "c.a30",
+  "c.b30",
+  "c.a100",
+  "c.b100",
+  "c.a1000",
+  "c.b1000",
+  "t.ep",
+  "t.eo",
+  "t.lp",
+  "t.lo",
+  "t.la",
+  "b.zeros",
+  "b.words"
+ ]
+}
