@@ -117,3 +117,9 @@ No doctor has reviewed this page. The first screen now says so in both languages
 - Emergency numbers: 911, 999, 112 (digital-strategy.ec.europa.eu/en/policies/112, updated 23 November 2026), 120. All opened on 2026-12-24.
 - Chapter 11: emergency signs during exercise have their own paragraph before "ask a doctor first": nhs.uk fainting (17 August 2026), heart palpitations (17 March 2026), chest pain; cdc.gov heart attack. "See a doctor before you exercise again" and "breathlessness that does not ease once you stop" are our wording.
 - Chapter 2, blood doping: usada.org/spirit-of-sport/blood-doping-epo-faq (banned at all times; quotes WADA on heart disease, stroke and embolism with erythropoietin). The page gives no risk for transfusion, so none is stated.
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. Ch11 explains where the features of a training plan come from; "ask a doctor first" is gone; chest pain in the words of the NHS (reviewed 8 August 2023).
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

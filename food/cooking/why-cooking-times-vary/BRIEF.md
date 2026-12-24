@@ -79,3 +79,9 @@ Brief changes: the brief's ch5 (sous vide) and ch9 (pasteurisation) are kept sep
 - **Remaining caveats:**
   - As noted in the essay and `BRIEF.md`, ch1's "pan" is an effective both-faces boundary (170 °C, h = 150), ch6's hard-seared 3 cm steak carry-over (~12 °C) is higher than real single-face pan searing (3–5 °C), and ch4's collagen Arrhenius anchors (2.5 h @ 95 °C, 48 h @ 60 °C) are cooks' rules of thumb rather than a single lab measurement; all three are explicitly disclosed in the `.take` blocks and `BRIEF.md`.
   - Exact numeric values in USDA-FSIS Appendix A (which vary by fat %) and the exact text of Charles Williams' 1998 press formula were not looked up via web search; the prose already marks them as illustrative/recalled and defers to official sources.
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. The note no longer sends the reader to an authority; it says what the times cannot show.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

@@ -490,7 +490,7 @@ More forgiveness is not always better either. In 2011 McNulty followed newlyweds
 
 Hitting, threatening, forcing sex, or controlling you by checking your phone, holding the money, keeping you from seeing people or making you afraid: **these are not communication problems, and they are not something for both sides to meet halfway on.** The World Health Organization counts physical aggression, sexual coercion, psychological abuse and controlling behaviour as intimate partner violence. It can happen to people of any gender, married or not.
 
-What this essay says about communicating, making up and seeing the other side **does not apply here**, and the two large course trials in the last chapter screened out couples with violence. Speaking more gently will not make another person stop, and stopping them is not your responsibility. Nor is going to couples therapy together the default first step: a review that pooled six studies considered it workable only in select situations.
+What this essay says about communicating, making up and seeing the other side **does not apply here**, and the two large course trials in the last chapter screened out couples with violence. Speaking more gently will not make another person stop, and stopping them is not your responsibility. For couples therapy the evidence here is still preliminary: a review that pooled six studies considered it workable only in select situations.
 
 Where to turn:
 

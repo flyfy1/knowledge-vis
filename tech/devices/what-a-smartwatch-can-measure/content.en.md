@@ -26,13 +26,13 @@ u.sdb: ±{v} bpm
 kicker: Technology · Everyday Devices · An Interactive Essay
 :::
 
-**An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#nodoc .note}
+**This is popular science, not medical advice; an AI wrote it, and no doctor has checked it.** It explains how things work and cannot judge anyone's own case. {#nodoc .note}
 
 Of all the numbers on your watch,<br>which are measured and which are guessed? {.sub}
 
 The short answer: a smartwatch measures only a few things, namely light bouncing back from your skin, the movement of your wrist and, on some models, a faint voltage. **Heart rate at rest is the closest to a measurement, with average errors of mostly a few beats a minute and sometimes about 10; once you move, it goes wrong more easily. Calories, sleep stages, stress scores and VO₂ max are estimates that software builds on those few signals, with much larger errors.** Cuffless blood pressure is not something European or American heart societies currently advise using for diagnosis or for changing medicines. Rhythm alerts do find real problems, but for a young, healthy wearer one alert does not mean illness. This essay takes the numbers one at a time: what was measured, what was guessed, and on whom and with which device it was tested. {.lead}
 
-This essay was written by an AI, which looked up its sources while writing; the end notes say which were read in full and which only as abstracts. Most devices in the studies are older models, and software keeps changing, so each figure comes with its model and year. None of them transfers directly to the watch on your wrist, and none is a brand ranking. Anything marked "my setting" is a value I chose, and you can drag it. This is about how things work and what the evidence says. It does not assess your health and is not medical advice. {.note}
+This essay was written by an AI, which looked up its sources while writing; the end notes say which were read in full and which only as abstracts. Most devices in the studies are older models, and software keeps changing, so each figure comes with its model and year. None of them transfers directly to the watch on your wrist, and none is a brand ranking. Anything marked "my setting" is a value I chose, and you can drag it. This is about how things work and what the evidence says. {.note}
 
 ## What sensors does a smartwatch have? {#ch1}
 
@@ -255,7 +255,7 @@ mix: 2: mixed results
 
 **Question two: medical oximeters.** Here the evidence is much clearer. A 2022 analysis of 32 studies and 6,505 people judged that readings are probably too high in people with dark skin, by 1.11 percentage points on average compared with a blood test (95% interval 0.29 to 1.93). The average gap is small but points in the dangerous direction: it makes low oxygen look less serious. A study the same year, in one US health system, looked at 1,216 COVID-19 patients who had a blood test and an oximeter reading at almost the same time. At least once, the blood test showed low oxygen while the oximeter looked normal in 28.5% of Black, 30.2% of Asian, 29.8% of Hispanic and 17.2% of White patients. Those groups are race and ethnicity as patients reported them, not measured skin tone, and the two are not the same thing. These were also hospital patients and medical devices, so the figures cannot simply be carried over to watches. Research on watches is thin. The 49-person study above found no statistically significant effect of skin tone, but only a few participants had the darkest skin and it did not test low oxygen, so it does not show that watches are free of the problem.
 
-For oximeters used at home, the US Food and Drug Administration (FDA) says not to rely on the oximeter alone and to keep track of symptoms as well. If the reading looks normal and you are struggling to breathe, believe the symptom: if breathing is very hard, call the emergency number at once (911 in the US, 999 in the UK, 112 in the EU, 120 in mainland China). For a watch, whose oxygen feature is usually labelled for fitness and wellness only, that applies all the more. {.take}
+For oximeters used at home, the US Food and Drug Administration (FDA) says not to rely on the oximeter alone and to keep track of symptoms as well. A normal reading does not prove that the oxygen level is normal. For a watch, whose oxygen feature is usually labelled for fitness and wellness only, that applies all the more. {.take}
 
 ## How accurate are smartwatches for calories burned? {#ch6}
 
@@ -442,7 +442,7 @@ What happens in the real world? The Apple Heart Study, published in 2019 and pai
 
 Thinking only "this watch is accurate" and forgetting "people like me rarely have this" is called [[numbers-lie#c6|base-rate neglect]]. And cutting false alarms means missing more real cases; you cannot have both, which is the old trade-off of [[signal-detection#step3|signal detection]].
 
-**Silence should not reassure anyone who has symptoms.** Everything above was worked out for people without symptoms. Someone who already feels unwell starts with a higher chance of a problem, and a quiet watch says little. Apple's own page says that if you are not feeling well you should talk to your doctor even without a notification.
+**Silence should not reassure anyone who has symptoms.** Everything above was worked out for people without symptoms. Someone who already feels unwell starts with a higher chance of a problem, and a quiet watch says little.
 
 Should people without symptoms be screened for AFib? In 2022 the US Preventive Services Task Force judged the evidence insufficient. A 2026 analysis of seven trials with 77,526 older adults found that screening with an ECG (not a watch) does find more AFib, but showed no clear reduction in strokes and other clots (relative risk 0.95, 95% interval 0.89 to 1.01). Finding more does not automatically mean better health. {.take}
 
@@ -465,13 +465,13 @@ New numbers appear faster than the studies that test them. By the time a study i
 
 There will be better answers, and some numbers will turn out to be of little use. The way to judge them stays the same: what was measured, what was guessed, and in whom was it tested? {.take}
 
-## How should you read smartwatch data, and when should you see a doctor? {#ch11}
+## What can smartwatch readings show, and what can't they? {#ch11}
 
 ::: strings
-toc: Reading the data; seeing a doctor
+toc: What the readings can show
 :::
 
-Same watch, same conditions, and look at the direction over weeks. Treat a single reading as a hint, not a verdict. {.law}
+With the same watch in the same conditions, the direction over weeks says more than any one reading. A single reading is a hint, not a verdict. {.law}
 
 Bathroom scales that always read 1 kg too much can still tell you whether you gained or lost weight this month. They cannot tell you your exact weight.
 
@@ -486,26 +486,20 @@ true: true value
 x: 28 days
 :::
 
-**Going by the evidence, roughly:**
+**Going by the evidence, the readings fall roughly into these groups:**
 
 - **Relatively reliable:** heart rate at rest, and how resting heart rate moves over weeks. {#e1}
-- **Compare only with yourself:** night-time HRV, how long you slept, the direction of VO₂ max. With a new watch, start again. {#e2}
-- **Treat as rough estimates:** calories, each night's sleep stages, stress scores. {#e3}
+- **Comparable only within one person:** night-time HRV, how long you slept, the direction of VO₂ max. A new watch breaks the comparison. {#e2}
+- **Rough estimates only:** calories, each night's sleep stages, stress scores. {#e3}
 - **Not enough evidence to decide anything by:** cuffless blood pressure readings (as the societies above say), or one strange number in the middle of exercise. {#e4}
 
-**On medicines:** Apple's page says not to change your medication without talking to your doctor, and the American Heart Association says cuffless devices should not be used at this time to treat high blood pressure. Both numbers have a more direct test: an upper-arm cuff for blood pressure, an ECG for rhythm.
+**Diagnosis rests on other measurements.** The American Heart Association says cuffless devices should not be used at this time to treat high blood pressure. The more direct tests are an upper-arm cuff for blood pressure and an ECG for rhythm.
 
-**When should you see a doctor?** Go by symptoms, not by the watch. The following comes from pages of the UK's NHS, which do not mention watches. Emergency numbers differ: 999 in the UK, 911 in the US, 112 in the EU, 120 in mainland China; elsewhere, look up the local one.
+**What makes palpitations an emergency is the symptoms, not the watch.** The UK's National Health Service (NHS), on its [page on heart palpitations](https://www.nhs.uk/symptoms/heart-palpitations/) (reviewed 17 March 2026), does not mention watches. It calls them “usually harmless”, but says to call 999 or go to A&E if you have them now and “they do not go away or you also have any of these symptoms”: “chest pain”; “shortness of breath”; “feeling faint or fainting”. Emergency numbers: 911 in the US, 999 in the UK, 112 in the EU, 120 in mainland China. {#p5}
 
-{.qs}
-- **Call an ambulance (911 in the US, 999 in the UK, 112 in the EU, 120 in mainland China) or go to an emergency department now, and do not drive yourself:** you have palpitations that do not go away; or you have a fast or irregular heartbeat now, with any of these: chest pain, shortness of breath, sweating, feeling or being sick, dizziness or fainting, a severe headache, weakness or numbness on one side of the face or body, blurred or lost vision, confusion or difficulty speaking. Chest pain that does not go away, severe trouble breathing, or sudden weakness on one side or trouble speaking is enough, whatever your heartbeat is doing. {#d3}
-- **See a doctor urgently:** you had palpitations with chest pain, shortness of breath or feeling faint, and they have now stopped. {#d4}
-- **Make an appointment with a doctor:** palpitations keep coming back, happen more often or last longer than a few minutes, or you have palpitations and a heart condition, or heart problems in your family. {#d1}
-- **Make an appointment with a doctor:** you think you have symptoms of AFib, such as an unsteady pulse, unusual tiredness or finding exercise harder. {#d2}
+Apple's own page says the watch is not constantly checking, that **no alert does not mean no AFib, and that it cannot detect heart attacks**. {.take}
 
-If a watch reports an irregular rhythm and you have never been diagnosed with AFib, Apple's own page says to talk to your doctor. Bringing the date and the record of the alert will help. If you feel unwell, go even without an alert. The same page says the watch is not constantly checking, that **no alert does not mean no AFib, and that it cannot detect heart attacks**; with chest pain or a suspected heart attack, it says to call emergency services immediately. {.take}
-
-In one sentence: a watch measures light and movement, and the rest is inference. Trust the numbers close to the sensor a little more, read the distant ones with their errors, check an alert when it comes, and do not take silence as a promise. {#sum .sum}
+In one sentence: a watch measures light and movement, and the rest is inference. Numbers close to the sensor carry small errors and distant ones large errors; an alert is not a diagnosis, and silence is not a promise. {#sum .sum}
 
 ::: footer
 **Data.** The real signals in chapters 3 and 4 come from PPG-DaLiA (Reiss, Indlekofer and Schmidt, 2019, UCI Machine Learning Repository, <a href="https://doi.org/10.24432/C53890">doi.org/10.24432/C53890</a>, <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0</a>); the paper is Reiss et al. 2019, Sensors 19(14):3079. Only one participant (S10) was used. Changes: light signal averaged from 64 to 32 samples a second, acceleration reduced to its size, means removed and values rounded; the gaps between beats come from the ECG while sitting. The device was an Empatica E4 research wristband, not a consumer watch.

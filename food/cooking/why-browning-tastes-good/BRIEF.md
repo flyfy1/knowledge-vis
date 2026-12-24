@@ -47,3 +47,9 @@
   - `content.zh.md` & `content.en.md` (Ch. 3): Refined the comparison between `ch3.filmPure` (18 s) and `ch3.wetDelay` (24 s) from "nearly identical / 差得几乎一模一样" to "a few seconds longer / 比纯蒸发多出几秒", accurately reflecting the 6 s difference caused by conductive heat leak into the cold interior during the longer 100 °C stall.
 - **Remaining caveats**:
   - As noted above, literature citations and specific empirical benchmarks (e.g., exact EU 2017/2158 wording, specific PEF/cold-plasma/smart-oven claims in Ch. 10) were reviewed from model knowledge without external web verification; toy model parameters (`GOLD.t150`, `MEAT`, `SEAR`, `AROMA`) are illustrative typical values rather than fits to a single experiment.
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. "Never refrigerate" became the finding behind it.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

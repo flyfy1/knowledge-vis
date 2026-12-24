@@ -24,7 +24,7 @@ kicker: Food · Cooking · A hands-on essay
 
 You left a bar in the car.<br>It came back with a white haze on it. {.sub}
 
-That haze is most often **bloom** (“most often” is my own judgement; none of the agency pages I read gives a figure). Bloom comes in two kinds. **Fat bloom** is usually cocoa butter, the fat of the cocoa bean, that melted, reached the surface and set again. **Sugar bloom** appears when the surface gets damp: sugar dissolves in the water, the water dries, and the sugar stays behind. The Canadian Food Inspection Agency is blunt about it: bloom may affect the taste, but it is “harmless and safe to eat”. That sentence is about bloom, not about mould, and this page cannot tell which one is on your bar. **If you can't tell either, don't eat it.** What the page can do is explain the more interesting part: why the same fat sets glossy and crisp one day, and pale and soft the next. {.lead}
+That haze is most often **bloom** (“most often” is my own judgement; none of the agency pages I read gives a figure). Bloom comes in two kinds. **Fat bloom** is usually cocoa butter, the fat of the cocoa bean, that melted, reached the surface and set again. **Sugar bloom** appears when the surface gets damp: sugar dissolves in the water, the water dries, and the sugar stays behind. The Canadian Food Inspection Agency is blunt about it: bloom may affect the taste, but it is “harmless and safe to eat”. That sentence is about bloom, not about mould, and this page cannot tell which one is on a given bar. What the page can do is explain the more interesting part: why the same fat sets glossy and crisp one day, and pale and soft the next. {.lead}
 
 You need no chemistry to read this; each term is explained before it is used. This essay was written by an AI. Its figures were traced to sources, and where I read only an abstract, or have a figure second-hand, the text says so on the spot. The models are simplified, and settings of my own are marked. {.note}
 
@@ -52,7 +52,7 @@ in: incoming light
 
 **And mould?** Here the advice is different. Hong Kong's Centre for Food Safety says that inspection by the naked eye cannot tell whether a mould in food is harmful, that “you should discard food when you see mould on it”, and that removing the part you can see does not make the rest safe, because the mould may already have grown deep into the food. The same page points out that mould can be hard to see on dark food.
 
-So you will find no picture guide to mould here. Later chapters explain how to tell fat bloom from sugar bloom, but those tests **only separate the two kinds of bloom. They do not show that a bar is free of mould.** If you can't be sure that it isn't mould, treat it as mould and throw the whole piece away. That last step is my own advice: the Centre says to discard food when you see mould, and I extend it to cases where you can't tell.
+So you will find no picture guide to mould here. Later chapters explain how to tell fat bloom from sugar bloom, but those tests **only separate the two kinds of bloom. They do not show that a bar is free of mould.**
 
 These pages come from Canada, England and Hong Kong, and advice gets updated. The food-safety agency where you live has the last word. {.take}
 
@@ -522,7 +522,7 @@ The model compares a surface temperature with a dew point. It doesn't say how lo
 {.ex}
 - Certainly fat bloom: the CFIA says that bloomed chocolate can be eaten or used for baking. To get the shine back you have to melt it and temper it again. {#u1}
 - Certainly sugar bloom: it may turn grainy or even seize as it melts, so it suits recipes that contain water or milk. (I infer this from chapter 9.) {#u2}
-- Not sure whether it is mould: treat it as mould and throw the whole piece away. Scraping off the white part is not enough. {#u3}
+- Mould or bloom: the signs above cannot tell. Hong Kong's Centre for Food Safety says to discard food when you see mould on it, and that removing the part you can see does not make the rest safe. {#u3}
 
 **Three cases. Think first, then read on.** {#try}
 
