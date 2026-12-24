@@ -22,8 +22,8 @@ c2bot: "Still source, you run at s toward it"
 c2strip: "When crests reach you (ms)"
 c3a: "Top view: car now vs. where the sound left it"
 c3b: "Heard frequency (Hz) vs time t (s)"
-c4b: "Sensor: crests sent"
-c4c: "Sensor: echo crests received"
+c4b: "Sensor: crests sent (µs)"
+c4c: "Sensor: echo crests received (µs)"
 :::
 
 ## What is the Doppler effect? {#step0 h2=h0t pre=1}
@@ -163,7 +163,7 @@ cA1: "White circle: the crest reaching you now, sent from the grey dot"
 cA2: "f′ ÷ f against the angle θ"
 sAlgS: "where the source is now (moving right)"
 sAlgL: "you"
-sAlgC: "crests sent later"
+sAlgC: "crests sent just before or after"
 sAth: "Angle θ"
 sAbe: "Speed of the source v"
 :::
@@ -215,7 +215,7 @@ t3Slider: "Now, t (s; at t = 0 the car is right in front of you)"
 drive: "Drive the car past"
 :::
 
-What to try: press “Drive the car past” and watch the graph trace an S: a flat high note in the distance, a slide as it nears, a flat low note as it leaves. Then drag only d from 5 to 100: the two dashed limits stay put (they depend on v alone) while the slide in the middle gets gentler; with a large d, the 6 seconds shown are too short for the curve to reach them. Finally drag only v: the ends move apart. The orange vertical line is t = 0, car right in front of you, and you are still hearing more than 440 Hz there. {#s3hint .hint i18n=text}
+What to try: press “Drive the car past” and watch the graph trace an S: a flat high note in the distance, a slide as it nears, a flat low note as it leaves. Then drag only d from 5 to 100: the two dashed limits stay put (they depend on v alone) while the slide in the middle gets gentler; with a large d, the 6 seconds shown are too short for the curve to reach them. Finally drag only v: the ends move apart. The orange vertical line is t = 0, car right in front of you, and you are still hearing more than 440 Hz there. The purple dashed line marks the moment you hear exactly 440 Hz. {#s3hint .hint i18n=text}
 
 ::: strings
 s3readout: "t = {t} s: the car is at x = {xc} m. The sound reaching you now left it at t = {te} s from x = {xe} m ({lag} s in flight), when its velocity made θ = {th}° with the line to you, so f′ = 440/(1 − v·cosθ/c) = {f} Hz. Far off it tends to {fmax} Hz on the way in and {fmin} Hz on the way out; you hear exactly 440 Hz at t = d/c = {tz} s, not at t = 0 when the car is in front of you."
@@ -248,6 +248,7 @@ uSlider: "Cart speed u (m/s)"
 What to try: start with u at 0, where the two tick rows match and Δf = 0. Raise u: the echo crests (orange) sit closer together than the outgoing ones (cyan), and the echo’s row of ticks gets denser. In the same time more crests come back than went out; the surplus per second is Δf. In the “Beat Δf vs cart speed u” chart, the dashed approximation hugs the solid exact curve at small u and falls behind as u grows. The strip uses the true speed ratio (u/c up to about 0.12); only time is slowed. {#s4hint .hint i18n=text}
 
 ::: strings
+s4still: "The cart is standing still: the echo has the same frequency, {fe} Hz."
 s4readout: "Echo {fe} Hz, Δf = {beat} Hz above what was sent; the approximation 2uf/c = {ap} Hz is {err}% low. Back from Δf: u = c·Δf/(2f + Δf) = {uback} m/s. At the same speed a traffic radar (24.15 GHz microwaves, wave speed now the speed of light, 3×10⁸ m/s) sees Δf = {rb} Hz, and the approximation is off by only {rerr}."
 :::
 

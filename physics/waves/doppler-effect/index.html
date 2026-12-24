@@ -88,7 +88,7 @@
     <h2 data-i18n="h2t">斜着运动时怎么算？只看连线方向的速度</h2>
     <p class="explain" data-i18n-html="x2p1">把速度乘以 cos θ，再代进公式：<strong>f′ = f ÷ (1 − (v/c) · cos θ)</strong>。θ 是发声那一刻，声源的运动方向和“声源指向听者”的连线之间的夹角。只有沿连线方向的速度会改变波峰间距：一个周期 T 里，声源朝你靠近了 v·cosθ·T。</p>
     <div class="stage twin"><canvas id="cA1" height="300" role="img" data-i18n-aria="cA1" aria-label="白圈是刚到达你耳朵的波峰，它从灰点发出"></canvas><canvas id="cA2" height="300" role="img" data-i18n-aria="cA2" aria-label="f′ ÷ f 随夹角 θ"></canvas></div>
-<p class="legend"><span class="lg"><span class="sw sw-orange"></span><span data-i18n="sAlgS">声源现在的位置（向右运动）</span></span><span class="lg"><span class="sw sw-green"></span><span data-i18n="sAlgL">你</span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="sAlgC">后来发出的波峰</span></span></p>
+<p class="legend"><span class="lg"><span class="sw sw-orange"></span><span data-i18n="sAlgS">声源现在的位置（向右运动）</span></span><span class="lg"><span class="sw sw-green"></span><span data-i18n="sAlgL">你</span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="sAlgC">前后几个波峰</span></span></p>
 <div class="controls"><label><span data-i18n="sAth">夹角 θ</span><output id="thAv"></output><input id="thA" data-step="2" type="range" min="0" max="180" step="5" value="60"></label><label><span data-i18n="sAbe">声源速度 v</span><output id="beAv"></output><input id="beA" data-step="2" type="range" min="0" max="0.6" step="0.05" value="0.3"></label></div>
 <p class="readout" id="rA" aria-live="polite"></p>
     <p class="hint" data-i18n="sAhint">先把 θ 从 0° 慢慢拖到 180°：你绕着声源走半圈，波峰从密到疏，音调从高一路降到低，只有在 90° 时不变。再加大 v：整条曲线变陡，90° 那一点不动。</p>
@@ -117,7 +117,7 @@
 </div>
 <div class="btn-row"><button class="btn primary" id="drive3" type="button" data-step="3" data-i18n="drive">让车开过去</button></div>
 <p class="readout" id="r3" aria-live="polite"></p>
-    <p class="hint" data-i18n="s3hint">观察顺序：按「让车开过去」，看曲线图描出一条 S 形曲线：远处平平的高音，靠近时滑下来，远去后平平的低音。再只把 d 从 5 拖到 100：两条虚线极限不变（只由 v 决定），中间的滑落变缓；d 大时，图上这 6 秒还不够曲线走到极限。最后只拖 v：两端拉开。橙色竖线是 t = 0（车正好在你面前），这时你听到的仍高于 440 Hz。</p>
+    <p class="hint" data-i18n="s3hint">观察顺序：按「让车开过去」，看曲线图描出一条 S 形曲线：远处平平的高音，靠近时滑下来，远去后平平的低音。再只把 d 从 5 拖到 100：两条虚线极限不变（只由 v 决定），中间的滑落变缓；d 大时，图上这 6 秒还不够曲线走到极限。最后只拖 v：两端拉开。橙色竖线是 t = 0（车正好在你面前），这时你听到的仍高于 440 Hz。紫色竖虚线是你正好听到 440 Hz 的时刻。</p>
   </div>
 </section>
 

@@ -12,7 +12,7 @@ const reduceMotion = () => window.matchMedia && window.matchMedia('(prefers-redu
 const num = id => Number($(id).value);
 const fmtRaw = (v, d = 2) => { if (!isFinite(v)) return '—'; if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; return v.toFixed(d).replace(/(\.\d*?)0+$/, '$1').replace(/\.$/, '') || '0'; };
 const fmt = (...a) => fmtRaw(...a).replace(/^-/, '−');
-const fx = (v, d) => (isFinite(v) ? (Math.abs(v) < 0.5 * Math.pow(10, -d) ? 0 : v).toFixed(d) : '—');
+const fx = (v, d) => (isFinite(v) ? (Math.abs(v) < 0.5 * Math.pow(10, -d) ? 0 : v).toFixed(d) : '—').replace(/^-/, '−');
 const c = M.C_AIR;
 
 function fitCanvas(canvas) {
@@ -198,7 +198,7 @@ function draw2() {
   const be = sp / c;
   dot(ctx, G.x(be), G.y(1 / (1 - be)), 5.5, C.orange); dot(ctx, G.x(be), G.y(1 + be), 5.5, C.green);
   const fa = M.heard(f, c, 0, sp), fb = M.heard(f, c, sp, 0);
-  $('r2').textContent = t('s2readout', { la: fx((c - sp) / f, 3), ma: fx(ma, 1), fa: fx(fa, 1), lb: fx(c / f, 3), mb: fx(mb, 1), fb: fx(fb, 1), diff: fx(fa - fb, 1) });
+  $('r2').textContent = t('s2readout', { la: fx((c - sp) / f, 3), ma: fx(ma, 1), fa: fx(fa, 1), lb: fx(c / f, 3), mb: fx(mb, 1), fb: fx(fb, 1), diff: fx(Number(fa.toFixed(1)) - Number(fb.toFixed(1)), 1) });
 }
 
 /* ---------- step 3: a car passes ---------- */
@@ -244,7 +244,7 @@ function draw3() {
   S3.visited.forEach((on, i) => { if (!on) { pen = false; return; } const q = T3.min + i * T3.d, Xq = G.x(q), Y = G.y(M.passBy(f, c, v, d, q).f); if (!pen) { ctx.moveTo(Xq, Y); pen = true; } else ctx.lineTo(Xq, Y); });
   ctx.stroke(); ctx.restore();
   dot(ctx, G.x(tr), G.y(pb.f), 5.5, C.text);
-  $('r3').textContent = t('s3readout', { t: tr.toFixed(2), xc: fx(v * tr, 1), te: fx(pb.te, 3), xe: fx(pb.xe, 1), lag: fx(tr - pb.te, 3), th: fx(pb.theta * 180 / Math.PI, 1), f: fx(pb.f, 1), fmax: fx(fmax, 1), fmin: fx(fmin, 1), tz: fx(d / c, 3) });
+  $('r3').textContent = t('s3readout', { t: fx(tr, 2), xc: fx(v * tr, 1), te: fx(pb.te, 3), xe: fx(pb.xe, 1), lag: fx(tr - pb.te, 3), th: fx(pb.theta * 180 / Math.PI, 1), f: fx(pb.f, 1), fmax: fx(fmax, 1), fmin: fx(fmin, 1), tz: fx(d / c, 3) });
 }
 
 /* ---------- step 4: echo from an approaching cart ---------- */
@@ -273,7 +273,7 @@ function draw4() {
   const r = M.reflect(S4.f, S4.c, u), rr = M.reflect(24.15e9, 3e8, u);
   dot(ctx, G.x(u), G.y(r.beat), 5.5, C.orange);
   const rerr = u > 0 ? rr.relErr.toExponential(1).replace(/e([+-])(\d+)/, (m0, sg, e) => '×10' + (sg === '-' ? '⁻' : '') + [...e].map(ch => '⁰¹²³⁴⁵⁶⁷⁸⁹'[ch]).join('')) : '0';
-  $('r4').textContent = t('s4readout', { fe: fx(r.echo, 0), beat: fx(r.beat, 0), ap: fx(r.approx, 0), err: u > 0 ? fx(100 * r.relErr, 1) : '0', uback: fx(M.speedFromBeat(S4.f, S4.c, r.beat), 2), rb: fx(rr.beat, 0), rerr });
+  $('r4').textContent = u === 0 ? t('s4still', { fe: fx(r.echo, 0) }) : t('s4readout', { fe: fx(r.echo, 0), beat: fx(r.beat, 0), ap: fx(r.approx, 0), err: u > 0 ? fx(100 * r.relErr, 1) : '0', uback: fx(M.speedFromBeat(S4.f, S4.c, r.beat), 2), rb: fx(rr.beat, 0), rerr });
 }
 
 /* ---------- step 5: Mach cone ---------- */
@@ -321,7 +321,7 @@ function drawAng() {
   const B = panel(ctx, W, { top: 30, bottom: H - 26, xMin: 0, xMax: 180, yMin: 0.5, yMax: 2.5, yTicks: [0.5, 1, 1.5, 2, 2.5], xTicks: true, xSteps: [30, 45, 60, 90], minPx: 34, xFmt: v => Math.round(v) + '°', title: t('cA2') });
   ctx.save(); ctx.strokeStyle = C.cyan; ctx.lineWidth = 2; ctx.beginPath(); for (let a = 0; a <= 180; a += 2) { const X = B.x(a), Y = B.y(M.angleRatio(be, a * Math.PI / 180)); a ? ctx.lineTo(X, Y) : ctx.moveTo(X, Y); } ctx.stroke(); ctx.restore();
   dot(ctx, B.x(th), B.y(ratio), 6, C.green);
-  $('rA').textContent = t('sAro', { th, be: fmt(be, 2), co: fmt(co, 3), r: fx(ratio, 3), kind: t(Math.abs(ratio - 1) < 5e-4 ? 'sAsame' : ratio > 1 ? 'sAhigh' : 'sAlow') });
+  $('rA').textContent = t('sAro', { th, be: fmt(be, 2), co: co < -5e-4 ? '(' + fmt(co, 3) + ')' : fmt(co, 3), r: fx(ratio, 3), kind: t(Math.abs(ratio - 1) < 5e-4 ? 'sAsame' : ratio > 1 ? 'sAhigh' : 'sAlow') });
 }
 function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); draw5(); drawAng(); }
 
