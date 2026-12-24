@@ -50,7 +50,7 @@
         "zh": "共振、频率响应与稳态边界说明",
         "en": "Resonance, frequency response and steady-state boundaries"
       },
-      "originalAuthorship": "not asserted; prior contributions retained; one sentence that links to how-noise-cancelling-works added by a Claude Code registrar session on 2026-12-23 (commit 8de1e78a7); one sentence that links to how-buildings-survive-earthquakes added by a Claude Code registrar session on 2026-12-24 (commit 85bd1ec79)",
+      "originalAuthorship": "not asserted; prior contributions retained; one sentence that links to how-noise-cancelling-works added by a Claude Code registrar session on 2026-12-23 (commit 8de1e78a7); one sentence that links to how-buildings-survive-earthquakes added by a Claude Code registrar session on 2026-12-24 (commit 85bd1ec79); one sentence that links to how-vinyl-records-work added by a Claude Code registrar session on 2026-12-25 (commit c0b0f9605)",
       "path": "signal/systems/frequency-response/index.html",
       "previousSourceRevision": "fb580dc3de868b48a73a6dc1d2333c8e6bea5103",
       "provenanceEvidence": "specs/reviews/frequency-response-search-rewrite-20261223.md",
