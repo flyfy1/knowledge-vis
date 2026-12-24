@@ -20,8 +20,9 @@ function sig(v, n = 3) {
   const a = Math.abs(v);
   if (a >= 1e6 || a < 1e-3) { const e = Math.floor(Math.log10(a)); const m = Number((v / Math.pow(10, e)).toPrecision(n)); return m >= 10 ? '1 × ' + pow10(e + 1) : m + ' × ' + pow10(e); }
   const s = Number(v.toPrecision(n));
-  return a >= 1000 ? s.toLocaleString('en-US') : String(s);
+  return tn(s);
 }
+function tn(v) { return Math.abs(v) >= 1000 && document.documentElement.lang === 'en' ? v.toLocaleString('en-US') : String(v); } // 10,000 in en, 10000 in zh
 const fmtLam = m => (m < 1e-6 ? sig(m * 1e9, 3) + ' nm' : sig(m * 1e6, 3) + ' μm');
 function fmtPow(w) { // W per m²
   const u = [[1e9, 'GW'], [1e6, 'MW'], [1e3, 'kW'], [1, 'W'], [1e-3, 'mW'], [1e-6, 'μW'], [1e-9, 'nW']];
@@ -135,7 +136,7 @@ const STRIP = { T0: 500, T1: 10000, cols: null };
 function stripCols() { if (!STRIP.cols) STRIP.cols = linspace(STRIP.T0, STRIP.T1, 120).map(T => rgb(M.colorOf(T).rgb)); return STRIP.cols; }
 let heating = null;
 function draw0() {
-  const T = num('T0'); $('T0v').textContent = T + ' K';
+  const T = num('T0'); $('T0v').textContent = tn(T) + ' K';
   const { ctx, W, H } = fitCanvas($('c0'));
   const col = M.colorOf(T).rgb;
   title(ctx, t('c0a'), 8, 17, W - 16);
@@ -164,14 +165,14 @@ function draw0() {
   curve(ctx, m, logspace(1e-7, 1e-4, 400), lam => M.planck(lam, T) / pk, C.text, { lw: 1.6 });
   vline(ctx, m.x(M.wienPeak(T)), m.P.t, m.P.b, C.text);
   const peak = M.wienPeak(T), where = peak < M.VIS[0] ? t('whereUv') : peak > M.VIS[1] ? t('whereIr') : t('whereVis');
-  const text = t('s0readout', { T, C: Math.round(T - 273.15), peak: fmtLam(peak), where, share: pct(M.visibleShare(T)), vis: fmtPowArea(M.visiblePower(T)) });
-  $('r0').textContent = heating !== null ? t('heatProgress', { T }) + ' ' + text : text;
+  const text = t('s0readout', { T: tn(T), C: tn(Math.round(T - 273.15)), peak: fmtLam(peak), where, share: pct(M.visibleShare(T)), vis: fmtPowArea(M.visiblePower(T)) });
+  $('r0').textContent = heating !== null ? t('heatProgress', { T: tn(T) }) + ' ' + text : text;
 }
 
 /* ---------- step 1: the Planck spectrum in real units ---------- */
 const s1 = { fixed: true };
 function draw1() {
-  const T = num('T1'); $('T1v').textContent = T + ' K';
+  const T = num('T1'); $('T1v').textContent = tn(T) + ' K';
   $('yFix1').setAttribute('aria-pressed', String(s1.fixed)); $('yAuto1').setAttribute('aria-pressed', String(!s1.fixed));
   const { ctx, W, H } = fitCanvas($('c1'));
   const pk = M.peakValue(T) / KW_NM, ymax = s1.fixed ? M.peakValue(6500) / KW_NM * 1.06 : pk * 1.15;
@@ -181,14 +182,14 @@ function draw1() {
   for (const Tr of [3000, 4500, 6000]) curve(ctx, m, nms, nm => M.planck(nm * 1e-9, Tr) / KW_NM, C.ghost, { lw: 1.3, dash: [5, 4] });
   curve(ctx, m, nms, nm => M.planck(nm * 1e-9, T) / KW_NM, C.cyan, { lw: 2.4 });
   const lp = M.wienPeak(T); dot(ctx, m.x(lp * 1e9), m.y(pk), C.text, 4.5);
-  $('r1').textContent = t('s1readout', { T, peak: fmtLam(lp), pv: sig(pk), r5: sig(M.peakValue(T) / M.peakValue(3000)), tot: fmtPowArea(M.total(T)), r4: sig(M.total(T) / M.total(3000)), share: pct(M.visibleShare(T)) });
+  $('r1').textContent = t('s1readout', { T: tn(T), peak: fmtLam(lp), pv: sig(pk), r5: sig(M.peakValue(T) / M.peakValue(3000)), tot: fmtPowArea(M.total(T)), r4: sig(M.total(T) / M.total(3000)), share: pct(M.visibleShare(T)) });
 }
 
 /* ---------- step 2: Wien's law ---------- */
 const s2 = { hist: [] };
 function record2(T) { s2.hist = s2.hist.filter(v => v !== T); s2.hist.push(T); if (s2.hist.length > 40) s2.hist.shift(); }
 function draw2() {
-  const T = num('T2'); $('T2v').textContent = T + ' K';
+  const T = num('T2'); $('T2v').textContent = tn(T) + ' K';
   const { ctx, W, H } = fitCanvas($('c2'));
   const top = panel(ctx, W, { top: 26, bottom: 168, x: { min: 1e-7, max: 1e-4, log: true }, y: { min: 0, max: 1.08 }, xt: umTicks, yt: [[0, '0'], [0.5, '0.5'], [1, '1']], title: t('c2a') });
   const lams = logspace(1e-7, 1e-4, 360);
@@ -204,7 +205,7 @@ function draw2() {
   for (const Th of s2.hist) dot(ctx, bot.x(Th), bot.y(M.peakNumeric(Th) * 1e6), C.text, 3.6);
   dot(ctx, bot.x(T), bot.y(M.peakNumeric(T) * 1e6), C.cyan, 6, true);
   const pn = M.peakNumeric(T), pw = M.wienPeak(T);
-  $('r2').textContent = t('s2readout', { T, num: fmtLam(pn), wien: fmtLam(pw), err: sig(Math.abs(pn / pw - 1), 2), prod: (pn * T * 1e3).toFixed(3), n: s2.hist.length });
+  $('r2').textContent = t('s2readout', { T: tn(T), num: fmtLam(pn), wien: fmtLam(pw), err: sig(Math.abs(pn / pw - 1), 2), prod: (pn * T * 1e3).toFixed(3), n: s2.hist.length });
 }
 
 /* ---------- step 3: Stefan–Boltzmann ---------- */
@@ -212,7 +213,7 @@ const s3 = { hist: [], prog: null };
 const TOT = new Map(); const totalNum = T => { if (!TOT.has(T)) TOT.set(T, M.totalNumeric(T)); return TOT.get(T); };
 const SWEEP3 = logspace(200, 5000, 25).map(v => Math.round(v / 10) * 10);
 function draw3() {
-  const T = num('T3'); $('T3v').textContent = T + ' K';
+  const T = num('T3'); $('T3v').textContent = tn(T) + ' K';
   const { ctx, W, H } = fitCanvas($('c3'));
   const yt = [1, 3, 5, 7, 9].map(e => [Math.pow(10, e), pow10(e)]);
   const top = panel(ctx, W, { top: 26, bottom: 216, x: { min: 150, max: 12000, log: true }, y: { min: 10, max: 3e9, log: true }, xt: [[200, '200'], [500, '500'], [1000, '1000'], [2000, '2000'], [5000, '5000'], [10000, '10000 K']], yt, title: t('c3a') });
@@ -233,13 +234,13 @@ function draw3() {
   }
   const law = M.total(T), nm = totalNum(T);
   const prog = s3.prog !== null ? t('s3progress', { k: s3.prog, N: SWEEP3.length }) : '';
-  $('r3').textContent = t('s3readout', { prog, T, law: fmtPowArea(law), num: fmtPowArea(nm), err: sig(Math.abs(nm / law - 1), 2), T2: 2 * T, law2: fmtPowArea(M.total(2 * T)), ratio: sig(M.total(2 * T) / law, 4) });
+  $('r3').textContent = t('s3readout', { prog, T: tn(T), law: fmtPowArea(law), num: fmtPowArea(nm), err: sig(Math.abs(nm / law - 1), 2), T2: tn(2 * T), law2: fmtPowArea(M.total(2 * T)), ratio: sig(M.total(2 * T) / law, 4) });
 }
 
 /* ---------- step 4: ultraviolet catastrophe ---------- */
 function draw4() {
   const T = num('T4'), lam = lamFromIdx(num('L4'));
-  $('T4v').textContent = T + ' K'; $('L4v').textContent = fmtLam(lam);
+  $('T4v').textContent = tn(T) + ' K'; $('L4v').textContent = fmtLam(lam);
   const { ctx, W, H } = fitCanvas($('c4'));
   const yt = [-8, -6, -4, -2, 0, 2, 4, 6].map(e => [Math.pow(10, e), pow10(e)]);
   const m = panel(ctx, W, { top: 26, bottom: H - 28, x: { min: 1e-7, max: 1e-4, log: true }, y: { min: 1e-8, max: 1e6, log: true }, xt: umTicks, yt, title: t('c4title') });
@@ -256,13 +257,13 @@ function draw4() {
   if (m.y(R(lam)) >= m.P.t) dot(ctx, m.x(lam), m.y(R(lam)), C.pink, 5);
   if (m.y(P(lam)) <= m.P.b) dot(ctx, m.x(lam), m.y(P(lam)), C.cyan, 5);
   const x = M.xOf(lam, T), ratio = x > 700 ? Infinity : Math.expm1(x) / x;
-  $('r4').textContent = t('s4readout', { T, lam: fmtLam(lam), ratio: sig(ratio, 3), valid: fmtLam(M.rjValidLambda(T)), tail: fmtPowArea(M.rjTail(lam, T)), mult: sig(M.rjTail(lam, T) / M.total(T), 3) });
+  $('r4').textContent = t(M.rjTail(lam, T) < M.total(T) ? 's4small' : 's4readout', { T: tn(T), lam: fmtLam(lam), ratio: sig(ratio, 3), valid: fmtLam(M.rjValidLambda(T)), tail: fmtPowArea(M.rjTail(lam, T)), mult: sig(M.rjTail(lam, T) / M.total(T), 3) });
 }
 
 /* ---------- step 5: energy in lumps ---------- */
 function draw5() {
   const T = num('T5'), lam = lamFromIdx(num('L5'));
-  $('T5v').textContent = T + ' K'; $('L5v').textContent = fmtLam(lam);
+  $('T5v').textContent = tn(T) + ' K'; $('L5v').textContent = fmtLam(lam);
   const x = M.xOf(lam, T), mean = M.meanEnergyRatio(x);
   const { ctx, W, H } = fitCanvas($('c5'));
   const top = panel(ctx, W, { top: 26, bottom: 220, x: { min: 0, max: 1 }, y: { min: 0, max: 6 }, xt: [[0, '0'], [0.25, '0.25'], [0.5, '0.5'], [0.75, '0.75'], [1, '1']], yt: [0, 1, 2, 3, 4, 5, 6].map(v => [v, v === 1 ? '1 kT' : String(v)]), title: t('c5a') });
@@ -279,7 +280,7 @@ function draw5() {
   curve(ctx, bot, logspace(0.01, 200, 300), M.meanEnergyRatio, C.orange, { lw: 2.4 });
   dot(ctx, bot.x(x), bot.y(mean), C.text, 5.5);
   const hv = M.h * M.c / lam / M.eV, kT = M.k * T / M.eV;
-  $('r5').textContent = t('s5readout', { lam: fmtLam(lam), T, hv: sig(hv, 3), kT: sig(kT, 3), x: sig(x, 3), p1: sig(Math.exp(-x), 3), mean: sig(mean, 3) });
+  $('r5').textContent = t('s5readout', { lam: fmtLam(lam), T: tn(T), hv: sig(hv, 3), kT: sig(kT, 3), x: sig(x, 3), p1: sig(Math.exp(-x), 3), mean: sig(mean, 3) });
 }
 
 function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); draw5(); }
@@ -292,7 +293,7 @@ function presetButtons(box, ids, onPick) {
     b.addEventListener('click', () => onPick(p.T)); el.appendChild(b);
   }
 }
-function labelPresets() { document.querySelectorAll('[data-preset]').forEach(b => { const p = M.PRESETS.find(q => q.id === b.dataset.preset); b.textContent = t('pre_' + p.id, { T: p.T }); }); }
+function labelPresets() { document.querySelectorAll('[data-preset]').forEach(b => { const p = M.PRESETS.find(q => q.id === b.dataset.preset); b.textContent = t('pre_' + p.id, { T: tn(p.T) }); }); }
 
 function setup() {
   presetButtons('pre0', ['ember', 'bulb', 'sun', 'sirius'], T => { stopHeat(); $('T0').value = T; draw0(); });

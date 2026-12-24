@@ -27,7 +27,7 @@
     <h3 class="sub" data-i18n="x0h3">拖动温度，看颜色和光谱</h3>
     <p class="explain" data-i18n-html="s0e">任何物体都在不停地向外辐射电磁波。<strong>可见光</strong>只是其中人眼看得见的一段，波长约 380–750 nm（1 nm = 十亿分之一米）；比它长的是<strong>红外线</strong>，比它短的是<strong>紫外线</strong>。恒星表面和烧热的铁大致接近黑体，钨丝差得多一些。温度用开尔文 K（= 摄氏度 + 273.15）。铁到约 1811 K（1538 °C）就熔化了，更高的温度属于灯丝和恒星。下图上排是这个温度下人眼看到的颜色（亮度已拉齐，只比颜色），右边色带把 500–10000 K 的颜色排成一行；下排是它的<strong>光谱</strong>：横轴是波长（对数刻度，每一大格大 10 倍），纵轴是这一波长上的辐射强度占最高点的比例。白色虚线标出辐射最强的波长，叫<strong>峰值波长</strong> λ峰。</p>
     <div class="stage"><canvas id="c0" height="330" role="img" data-i18n-aria="s0t" aria-label="同一块铁越烧越热，颜色为什么从暗红变成白？"></canvas></div>
-<p class="legend"><span class="lg"><span class="sw sw-rainbow"></span><span data-i18n="s0lgVis">可见光部分（按波长着色）</span></span><span class="lg"><span class="sw sw-ir"></span><span data-i18n="s0lgIr">红外部分（看不见）</span></span><span class="lg"><span class="sw sw-dash"></span><span data-i18n="s0lgPeak">峰值波长 λ峰</span></span></p>
+<p class="legend"><span class="lg"><span class="sw sw-rainbow"></span><span data-i18n="s0lgVis">可见光部分（按波长着色）</span></span><span class="lg"><span class="sw sw-uv"></span><span data-i18n="s0lgUv">紫外部分（看不见）</span></span><span class="lg"><span class="sw sw-ir"></span><span data-i18n="s0lgIr">红外部分（看不见）</span></span><span class="lg"><span class="sw sw-dash"></span><span data-i18n="s0lgPeak">峰值波长 λ峰</span></span></p>
 <div class="controls"><label><span data-i18n="tempLabel">温度 T</span><output id="T0v"></output><input id="T0" data-step="0" type="range" min="500" max="10000" step="2" value="1000"></label></div>
 <div class="btn-row" id="pre0"></div>
 <div class="btn-row"><button class="btn primary" id="heat0" type="button" data-step="0" data-i18n="heat">加热：从 500 K 升到 10000 K</button></div>
@@ -54,7 +54,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="k2">峰的位置</p>
     <h2 data-i18n="h2t">维恩位移定律：怎样由温度算出峰值波长？</h2>
-    <p class="explain" data-i18n-html="x2p1">用常数 b ≈ 2.898 × 10⁻³ m·K 除以开尔文温度。反过来，量出峰值波长，也能算出温度：一颗恒星的峰在 400 nm，表面约为 2.898 × 10⁻³ ÷ 4.00 × 10⁻⁷ ≈ <strong>7 200 K</strong>。天文学家怎样按颜色和亮度给恒星归类，见<a href="../../../earth/astronomy/how-stars-live-and-die/#ch4">恒星的一生</a>。</p>
+    <p class="explain" data-i18n-html="x2p1">用常数 b ≈ 2.898 × 10⁻³ m·K 除以开尔文温度。反过来，量出峰值波长，也能算出温度：一颗恒星的峰在 400 nm，表面约为 2.898 × 10⁻³ ÷ 4.00 × 10⁻⁷ ≈ <strong>7200 K</strong>。天文学家怎样按颜色和亮度给恒星归类，见<a href="../../../earth/astronomy/how-stars-live-and-die/#ch4">恒星的一生</a>。</p>
     <p class="explain" data-i18n-html="s2e"><strong>维恩位移定律</strong>：λ峰 = b / T，b ≈ 2.898 mm·K 是常数。λ峰与 T 成<strong>反比</strong>：两者乘积固定，温度翻倍，峰值波长减半（<a href="../../../math/algebra/inverse-proportion/#step2">反比例：乘积不变的两个量，图像是什么形状</a>）。下面这张图的上半部分把每条光谱除以它自己的最高点，画在对数波长轴上：不同温度的曲线形状完全一样，只是左右平移。下半部分横轴是温度 T（K），纵轴是峰值波长（μm，1 μm = 1000 nm），两条轴都是对数刻度，所以反比关系画出来是一条向右下的直线；彩色横带是可见光的波长范围。橙线是公式 b/T，白点是直接在光谱上用数值方法找最高点的结果，两者独立计算。</p>
     <div class="stage"><canvas id="c2" height="430" role="img" data-i18n-aria="s2t" aria-label="人体、灯丝、太阳、天狼星，各自在哪个波长辐射最强？"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s2lgNow">当前温度</span></span><span class="lg"><span class="sw sw-dim"></span><span data-i18n="s2lgHist">试过的温度</span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="s2lgCurve">维恩公式 b/T</span></span><span class="lg"><span class="sw sw-dot"></span><span data-i18n="s2lgDot">数值找到的峰</span></span></p>

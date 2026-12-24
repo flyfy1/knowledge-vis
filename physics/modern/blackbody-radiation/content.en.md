@@ -49,15 +49,16 @@ A **blackbody** is an ideal object that absorbs all the electromagnetic radiatio
 
 Drag the temperature and watch colour and spectrum {#x0h3 .sub tag=h3 i18n=text}
 
-Every object constantly radiates electromagnetic waves. **Visible light** is just the band our eyes detect, wavelengths of about 380–750 nm (1 nm is a billionth of a metre); longer waves are **infrared**, shorter ones **ultraviolet**. The surface of a star and hot iron come fairly close to a blackbody; a tungsten filament less so. Temperature is in kelvin (K = °C + 273.15). Iron melts at about 1811 K (1538 °C), so higher temperatures belong to filaments and stars. The top row shows the colour your eye would see (brightness equalised, so only colour is compared), with a strip lining up the colours from 500 to 10 000 K. The bottom row is the **spectrum**: wavelength across (log scale, each major division is ×10), and up the side the strength at that wavelength as a fraction of the highest point. The white dashed line marks the wavelength of strongest emission, the **peak wavelength** λpeak. {#s0e .explain}
+Every object constantly radiates electromagnetic waves. **Visible light** is just the band our eyes detect, wavelengths of about 380–750 nm (1 nm is a billionth of a metre); longer waves are **infrared**, shorter ones **ultraviolet**. The surface of a star and hot iron come fairly close to a blackbody; a tungsten filament less so. Temperature is in kelvin (K = °C + 273.15). Iron melts at about 1811 K (1538 °C), so higher temperatures belong to filaments and stars. The top row shows the colour your eye would see (brightness equalised, so only colour is compared), with a strip lining up the colours from 500 to 10,000 K. The bottom row is the **spectrum**: wavelength across (log scale, each major division is ×10), and up the side the strength at that wavelength as a fraction of the highest point. The white dashed line marks the wavelength of strongest emission, the **peak wavelength** λpeak. {#s0e .explain}
 
 ::: html step0-2
 s0t: "Why does iron go from dull red to white as it heats up?"
 s0lgVis: "Visible part (coloured by wavelength)"
+s0lgUv: "Ultraviolet part (invisible)"
 s0lgIr: "Infrared part (invisible)"
 s0lgPeak: "Peak wavelength λpeak"
 tempLabel: "Temperature T"
-heat: "Heat it: 500 K → 10 000 K"
+heat: "Heat it: 500 K → 10,000 K"
 :::
 
 What to watch: press “Heat it” or drag the temperature slowly to the right, and keep an eye on the white dashed line in the bottom row as it marches left, towards short waves. Now watch the coloured visible band. When it is cold, the band is a thin tail on the left of the curve and the eye only gets the red end, so the iron looks dull red. As it heats, the peak moves into the visible band, every colour is present and the glow looks white; hotter still, the blue-violet side wins and it turns bluish white. Finally compare the visible share in the readout at 1000 K and at 5772 K. The visible power differs far more: it grows tens of millions of times. The figure equalises brightness; real iron is much dimmer when it is cooler. {#s0hint .hint i18n=text}
@@ -223,6 +224,7 @@ lamLabel: "Wavelength λ"
 What to watch: drag the wavelength all the way right (long waves): classical ÷ Planck is close to 1 and the two lines touch. Then drag steadily left: the pink line keeps rising, the cyan curve turns over after its peak and falls, and the ratio climbs into the thousands and beyond. Change the temperature: both lines shift up and down, and the point where they part moves too — the cooler the body, the longer the wavelength at which classical physics breaks. {#s4hint .hint i18n=text}
 
 ::: strings
+s4small: "T = {T} K, λ = {lam}: classical ÷ Planck = {ratio}. The classical law is within 5% only for λ > {valid}. Adding the classical curve from λ out to infinitely long waves gives only {tail}, {mult} times Planck’s total σT⁴ — and every tenfold cut in λ multiplies that by another 1000."
 s4readout: "T = {T} K, λ = {lam}: classical ÷ Planck = {ratio}. The classical law is within 5% only for λ > {valid}. Adding the classical curve from λ out to infinitely long waves already gives {tail}, {mult} times Planck’s total σT⁴ — and every tenfold cut in λ multiplies that by another 1000."
 :::
 
