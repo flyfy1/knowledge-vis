@@ -249,10 +249,10 @@ fl5b: "40 000"
 账是平的：海洋蒸发的比降回来的多 40 000，这部分被风吹到陆地上变成雨雪，又由江河送回海里。把 486 000 立方千米的水平铺在地球表面，有 0.95 米深；<a class="xlink" href="https://www.noaa.gov/jetstream/atmosphere/hydro" rel="noopener">美国国家海洋和大气管理局</a>给出的平均年降水量是约 980 毫米，差不多。数字来自 Trenberth 等人 2007 年的估算，<a class="xlink" href="https://courses.ems.psu.edu/meteo7/book/export/html/2353" rel="noopener">宾夕法尼亚州立大学的教材</a>也用同一组数，不同研究会差百分之几到十几。 {#flp .explain}
 
 ::: strings
-c5b: "平均停留时间（每格 ×10）"
+c5b: "平均停留时间（对数刻度）"
 s5journey: "这滴水的旅程：{legs}。共 {total}。"
 s5stats: "已模拟 {n} 滴、{k} 段停留。空气：公式 {air}，模拟 {airSim}（{airN} 段）。所有水库都是流进 = 流出，所以每个水库的水量保持不变。"
-s5empty: "还没有放水滴。按上面的按钮开始。"
+s5empty: "按“放一滴水，走 10 段”，可以看到一滴水走过的路。"
 s5progress: "正在走第 {k}/10 段……"
 :::
 

@@ -249,10 +249,10 @@ fl5b: "40,000"
 The books balance: the ocean gives off 40,000 more than falls back on it. Wind carries that part over land, where it falls as rain and snow, and rivers bring it home. Spread over the whole Earth, 486,000 km³ of water would be 0.95 m deep; NOAA gives <a class="xlink" href="https://www.noaa.gov/jetstream/atmosphere/hydro" rel="noopener">about 980 mm</a> for the average yearly precipitation, close to that. The figures are from Trenberth and colleagues (2007), and <a class="xlink" href="https://courses.ems.psu.edu/meteo7/book/export/html/2353" rel="noopener">a Penn State course page</a> gives the same ones; other studies differ by a few to some ten percent. {#flp .explain}
 
 ::: strings
-c5b: "Average time spent (each grid ×10)"
+c5b: "Average time spent (log scale)"
 s5journey: "This drop’s journey: {legs}. Total {total}."
 s5stats: "Drops simulated: {n}; stays in all: {k}. Air: formula {air}, simulation {airSim} ({airN} stays). Every reservoir has inflow = outflow, so the amount in each one stays the same."
-s5empty: "No drops released yet. Press a button above to start."
+s5empty: "Press “Release one drop, 10 legs” to see the path of a single drop."
 s5progress: "Travelling leg {k}/10…"
 :::
 
