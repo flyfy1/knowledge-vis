@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3529 linked page pairs · 2232 covered by an atlas edge · 14 with no concept on one side · **1283 to do**.
+3540 linked page pairs · 2239 covered by an atlas edge · 14 with no concept on one side · **1287 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -721,6 +721,23 @@ anchor; a link to the page top has no anchor).
 ## 孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率） / Punnett Squares and Probability: Why 3:1 and 9:3:3:1? → 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour
 
 - `genetics-probability#step4` → `natural-selection#step4`
+
+## 物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用 / Membrane Transport and Osmosis: Passive vs Active Transport → 气体压强的微观图景 · 撞墙的账本 / The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits
+
+- `membrane-transport#step0` → `kinetic-theory#step1`
+
+## 物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用 / Membrane Transport and Osmosis: Passive vs Active Transport → 酶：怎样起作用，受什么影响，酶活力单位怎么算 / Enzymes: How They Work, What Affects Them, Enzyme Units
+
+- `membrane-transport#step1` → `enzymes#step1`: ? → enzymes
+- `membrane-transport#step5` → `enzymes#step1`: ? → enzymes
+
+## 物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用 / Membrane Transport and Osmosis: Passive vs Active Transport → 溶解与饱和 / Dissolution & Saturation
+
+- `membrane-transport#step11` → `dissolution-saturation#step2`: ? → dissolution-saturation
+
+## 物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用 / Membrane Transport and Osmosis: Passive vs Active Transport → 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works
+
+- `membrane-transport#step5` → `how-bacteria-beat-antibiotics#ch4`: ? → resistance-mechanisms
 
 ## 开普勒三定律：椭圆轨道、面积、周期公式与算例 / Kepler Orbits: Kepler’s Three Laws with Worked Examples → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
 
@@ -2020,7 +2037,7 @@ anchor; a link to the page top has no anchor).
 
 - `which-way-reactions-go#ch11` → `carbon-cycle#step2`: thermodynamic-minimum-frontier → carbon-cycle
 
-## 电池为什么就是装不下更多电 / Why Batteries Just Can't Hold More Charge → 膜运输 · 梯度如何变成通量 / Membrane Transport · From Gradient to Flux
+## 电池为什么就是装不下更多电 / Why Batteries Just Can't Hold More Charge → 物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用 / Membrane Transport and Osmosis: Passive vs Active Transport
 
 - `why-batteries-hold-so-little#ch4` → `membrane-transport`: solid-state-diffusion-particle → ?
 
@@ -3676,7 +3693,7 @@ anchor; a link to the page top has no anchor).
 
 - `what-exercise-changes#ch1` → `which-way-reactions-go#ch8`: energy-systems-critical-power → coupled-reactions-ellingham
 
-## 运动到底改变了身体什么 / What Exercise Changes in the Body → 膜运输 · 梯度如何变成通量 / Membrane Transport · From Gradient to Flux
+## 运动到底改变了身体什么 / What Exercise Changes in the Body → 物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用 / Membrane Transport and Osmosis: Passive vs Active Transport
 
 - `what-exercise-changes#ch4` → `membrane-transport`
 

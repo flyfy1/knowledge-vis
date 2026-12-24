@@ -255,7 +255,7 @@ window.ESSAY_COPY.en = {
   "ch7.p5": "<strong>Washing hands.</strong> The US Centers for Disease Control and Prevention (CDC) puts it plainly: “Handwashing with soap removes germs from hands.” It advises scrubbing for at least 20 seconds, and says: “The temperature of the water does not appear to affect germ removal”. Note the word: <em>removes</em>. This essay claims nothing beyond that.",
   "ch7.p6": "<strong>Why soap leaves a ring in the bath.</strong> Hard water contains calcium and magnesium. Soap forms an insoluble solid with them, the grey scum. Detergents form soluble products instead, which is one reason why they took over in washing-up liquid and laundry.",
   "ch7.p7": "One caution: use cleaning products one at a time and as the label says. Nothing in this essay calls for mixing them.",
-  "ch7.p8": "<strong>A look further.</strong> Molecules with two tails, like the lecithin in yolk, don't gather in balls but in sheets two molecules thick. Every living cell is wrapped in one. What gets through such a sheet, and what doesn't, is the subject of <a href=\"../../../variants/claude-code/membrane-transport/\">another lesson</a>.",
+  "ch7.p8": "<strong>A look further.</strong> Molecules with two tails, like the lecithin in yolk, don't gather in balls but in sheets two molecules thick. Every living cell is wrapped in one. What gets through such a sheet, and what doesn't, is the subject of <a href=\"../../../biology/cells/membrane-transport/\">another lesson</a>.",
   "ch7.limit": "The figure of 60 molecules per cluster is a round textbook-style number, not a measurement I checked; the real number shifts with temperature, salt and concentration. Real washing-up liquid is a blend with a threshold of its own. And grease doesn't always end up inside micelles: much of it leaves as larger coated drops, with help from warmth and rubbing.",
   "ch8.title": "How are milk, butter, ice cream and dressing different?",
   "toc.ch8": "Milk, butter, ice cream, dressing",
@@ -349,5 +349,5 @@ window.ESSAY_COPY.en = {
   "site.rel.1": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/dissolution-saturation/\">Dissolution & Saturation</a>",
   "site.rel.3": "<a href=\"../why-cooking-times-vary/\">How Long Food Takes to Cook</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/membrane-transport/\">Membrane Transport · From Gradient to Flux</a>"
+  "site.rel.4": "<a href=\"../../../biology/cells/membrane-transport/\">Membrane Transport and Osmosis: Passive vs Active Transport</a>"
 };

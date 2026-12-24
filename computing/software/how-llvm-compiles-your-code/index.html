@@ -608,10 +608,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源与工具。</strong>本页所有中端 IR 样本、Pass 结构顺序、ARM64 与 x86_64 汇编片段、以及 ThinLTO 实测均在宿主机 <code>/usr/bin/clang</code>（<code>Apple clang version 21.0.0 (clang-2100.4.1.1)</code>，目标 <code>arm64-apple-darwin27.2.0</code>，LLVM 21 底座）上通过 <code>-S -emit-llvm</code>、<code>-S</code>、<code>-mllvm -debug-pass=Structure</code>、<code>-mllvm -print-after=...</code>、<code>-Rpass=licm</code>、<code>-fwrapv</code> 与 <code>-flto=thin</code> 实测生成；<code>tools/crosscheck.cjs</code> 每次运行共核验 29 项指标全部通过。理论与前沿参考：Cytron 等，<em>Efficiently Computing Static Single Assignment Form and the Control Dependence Graph</em>，ACM TOPLAS 1991；Chaitin 等，<em>Register Allocation via Coloring</em>，1981；Briggs 等，<em>Improvements to Graph Coloring Register Allocation</em>，ACM TOPLAS 1994；Poletto &amp; Sarkar，<em>Linear Scan Register Allocation</em>，ACM TOPLAS 1999；Lattner &amp; Adve，<em>LLVM: A Compilation Framework for Lifelong Program Analysis &amp; Transformation</em>，CGO 2004；Johnson 等，<em>ThinLTO: Scalable and Incremental LTO</em>，CGO 2017；Panchenko 等，<em>BOLT: A Practical Binary Optimizer for Data Centers and Beyond</em>，CGO 2019；LLVM Project 官方发布说明（LLVM 21.1.0、22.1.0、23.1.x）、Opaque Pointers 文档、GlobalISel 文档及 Meta 生产性能报告。</p><p><strong>模型说明。</strong>页面不内嵌完整 Clang/LLVM 二进制。所有交互实验室中的 3 段式组件计数、<code>-O0</code>/<code>-O2</code> 访存模型、支配树与迭代支配边界 <code>phi</code> 引擎、固定点 Pass 步进器、别名与向量通道计算、<code>nsw</code> 有符号回绕验证器、SelectionDAG 贴片计数、Chaitin-Briggs / 线性扫描寄存器分配器与 ThinLTO 摘要模型均由 <code>models.js</code> 直接用纯算法实现，并在 <code>tests/models.cjs</code> 与 <code>tools/crosscheck.cjs</code> 中锁定数值。本文由 Antigravity AI 撰写，模型省略了复杂异常处理、全量 AliasSet 指针分析及真实硬件乱序端口调度细节。</p></div></footer>
 
-<script src="models.js?v=20261224a"></script>
-<script src="copy.zh.js?v=20261224a"></script>
-<script src="copy.en.js?v=20261224a" onerror="void 0"></script>
-<script src="app.js?v=20261224a"></script>
+<script src="models.js?v=dc47519f"></script>
+<script src="copy.zh.js?v=582ca2db"></script>
+<script src="copy.en.js?v=313dcaf7" onerror="void 0"></script>
+<script src="app.js?v=a1a48851"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>
 </html>

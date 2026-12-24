@@ -185,5 +185,5 @@ s5roAsk: This clock shows {time}. What is the smaller angle between the hands, i
 s5roOk: Correct: at {time} the angle is {ang}°.
 s5roNone: Enter a number of degrees first.
 s5roNo: Not yet: at {time} the hour hand is at {hb}° and the minute hand at {mb}°; take the difference, then the smaller angle. You entered {g}°.
-docTitle: Clocks & Angles · A Race Between Two Hands
+docTitle: Clock Angle Formula: Angle Between the Hour and Minute Hands
 :::
