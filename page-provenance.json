@@ -6010,8 +6010,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-carbon-dating-works-20261224",
       "kind": "original",
-      "sourceRevision": "362686c488b4245c8f95d764e52cb3b4798e193f",
-      "previousSourceRevision": "26efdabfab4e41735882a682fb2cfff8e5ce3726",
+      "sourceRevision": "71feb1f706c81341e016bd60389bdbad6d9c7f44",
+      "previousSourceRevision": "362686c488b4245c8f95d764e52cb3b4798e193f",
       "scope": {
         "zh": "整篇长文从零编写：碳 14 测年测的到底是什么？；碳 14 是从哪里来的？；碳 14 的半衰期是多少？怎么数出还剩多少？；为什么算出来的年份还要校准？；为什么一次测量会给出好几段年代？；夏商周断代工程是怎么测年的？几个样品放在一起为什么更准？；为什么吃鱼的人测出来更老？；混进一点新碳会差多少？都灵裹尸布测准了吗？；碳 14 能测恐龙和石头吗？最多能测多少年？；核试验和化石燃料怎样改变了碳 14？；怎么看懂“公元前 1200 ± 40 年”？",
         "en": "Whole essay written from scratch: What does carbon dating actually measure?; Where does carbon-14 come from?; What is the half-life of carbon-14, and how is it counted?; Why do carbon dates need calibrating?; Why does one carbon date give several date ranges?; Why are several samples better than one? The Shang and Zhou dates; Why do fish-eaters look older than they are?; How much does contamination matter, and was the Shroud of Turin dated correctly?; Can carbon dating be used on dinosaurs or rocks? How far back does it go?; How did nuclear tests and fossil fuels change carbon-14?; How do you read a date like “1200 ± 40 BC”?"
