@@ -398,11 +398,13 @@ window.ESSAY_COPY.en = {
   "site.crumb.aria": "Breadcrumb",
   "site.crumb.home": "Home",
   "site.crumb.cat": "Philosophy & Reasoning",
+  "site.crumb.sub": "Ethics",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../mind/what-consciousness-is/\">What Is Consciousness? The Hard Problem, the Main Theories, and AI</a>: <a href=\"../../mind/what-consciousness-is/#ch11\">its chapter 11</a> → <a href=\"#ch10\">this page chapter 10</a>",
+  "site.bl.2": "<a href=\"../../reasoning/how-arguments-work/\">Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself</a>: <a href=\"../../reasoning/how-arguments-work/#ch8\">its chapter 8</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.3": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>: <a href=\"../../../psychology/decision/why-we-choose-badly/#ch7\">its chapter 7</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/ethics-decisions/\">Ethical Decisions · Make the Trade-off Visible</a>",
   "site.rel.2": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/expected-value/\">Expected Value · Lotteries, Dice and Insurance on One Scale</a>",
-  "site.rel.4": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>",
-  "site.rel.5": "<a href=\"../../reasoning/how-arguments-work/\">Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself</a>",
-  "site.rel.6": "<a href=\"../../mind/what-consciousness-is/\">What Is Consciousness? The Hard Problem, the Main Theories, and AI</a>"
+  "site.rel.3": "<a href=\"../../../variants/claude-code/expected-value/\">Expected Value · Lotteries, Dice and Insurance on One Scale</a>"
 };

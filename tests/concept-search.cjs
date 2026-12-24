@@ -2124,6 +2124,16 @@ chapters.push(
   ['平行宇宙时间旅行', 'parallel worlds time travel', TIMETRAVEL + '#ch8'],
   ['因果循环', 'bootstrap paradox', TIMETRAVEL + '#ch10'],
 );
+// what-is-the-trolley-problem (2026-12-24, philosophy/ethics).
+const TROLLEY = 'philosophy/ethics/what-is-the-trolley-problem/';
+chapters.push(
+  ['功利主义', 'utilitarianism', TROLLEY + '#ch2'],
+  ['义务论', 'deontology', TROLLEY + '#ch3'],
+  ['天桥难题', 'trolley problem variations', TROLLEY + '#ch4'],
+  ['道德机器实验', 'moral intuitions', TROLLEY + '#ch5'],
+  ['思想实验', 'thought experiment', TROLLEY + '#ch9'],
+  ['自动驾驶伦理', 'self-driving car ethics', TROLLEY + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2495,6 +2505,11 @@ for (const q of ['动物有语言吗', 'do animals have language']) {
 for (const q of ['时间旅行可能吗', 'is time travel possible', '时间旅行在物理学上可能吗', 'time travel paradoxes']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === TIMETRAVEL, `"${q}" opens the page ${TIMETRAVEL} itself (got ${hit && hit.href})`);
+}
+// what-is-the-trolley-problem: the question of the whole page opens the page itself.
+for (const q of ['电车难题', 'trolley problem', '电车难题是什么', 'what is the trolley problem']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === TROLLEY, `"${q}" opens the page ${TROLLEY} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2235 个概念 · 3833 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2241 个概念 · 3846 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3128,9 +3128,11 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 回归与相关 / Regression & Correlation | ../probability/statistics/regression-correlation/#step1 | regression-correlation#step1 |
 | 均值回归 / Regression to the mean | ../probability/everyday/numbers-lie/#c1 | numbers-lie |
 | 滴定曲线与指示剂 / Titration curves and indicators | ../chemistry/solutions/titration-curves/#step2 | titration-curves#step2 |
+| 电车难题的几个版本：岔道、环形轨道、活板门、推人 / Trolley problem variations: switch, loop, trapdoor, push | ../philosophy/ethics/what-is-the-trolley-problem/#ch4 | what-is-the-trolley-problem |
 | 有效与可靠：真的是句子，有效的是关系 / Valid vs sound arguments: truth is about statements, validity about the link | ../philosophy/reasoning/how-arguments-work/#ch2 | how-arguments-work |
 | 方差 / Variance | ../probability/statistics/what-standard-deviation-means/#ch4 | what-standard-deviation-means, central-limit-theorem#step3 |
 | 阿喀琉斯与乌龟：无穷多步，有限的时间 / Achilles and the tortoise: infinitely many steps, finite time | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch2 | why-achilles-catches-the-tortoise |
+| 行为结果主义和规则结果主义 / Act and rule consequentialism | ../philosophy/ethics/what-is-the-trolley-problem/#ch2 | what-is-the-trolley-problem |
 | 为什么除以 n−1：贝塞尔校正 / Why divide by n − 1: Bessel's correction | ../probability/statistics/what-standard-deviation-means/#ch5 | what-standard-deviation-means |
 | “如果……那么”的四种推理：两种有效，两种无效 / Four conditional inferences: two valid, two invalid | ../philosophy/reasoning/how-arguments-work/#ch3 | how-arguments-work |
 | 消息是怎么来的：主持人知不知道 / How the news reached you: does the host know? | ../probability/basics/why-probability-fools-us/#ch2 | why-probability-fools-us |
@@ -3142,6 +3144,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 伯特兰箱子悖论 / Bertrand’s box paradox | ../probability/basics/why-probability-fools-us/#ch4 | why-probability-fools-us |
 | 68–95–99.7 法则和切比雪夫不等式 / The 68–95–99.7 rule and Chebyshev's inequality | ../probability/statistics/what-standard-deviation-means/#ch6 | what-standard-deviation-means |
 | 全局工作空间与点燃，以及和它竞争的理论 / Global workspace, ignition and its rivals | ../philosophy/mind/what-consciousness-is/#ch6 | what-consciousness-is |
+| 手段还是附带结果：双重效应和“不把人当工具” / Means or side effect: double effect and never merely using people | ../philosophy/ethics/what-is-the-trolley-problem/#ch3 | what-is-the-trolley-problem |
 | 沙堆悖论与模糊：三种理论 / The sorites paradox and vagueness: three theories | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch6 | why-achilles-catches-the-tortoise |
 | 幸存者偏差 / Survivorship bias | ../probability/everyday/numbers-lie/#c3 | numbers-lie |
 | 用三个圆圈检查三段论 / Testing a syllogism with a Venn diagram | ../philosophy/reasoning/how-arguments-work/#ch4 | how-arguments-work |
@@ -3149,6 +3152,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 忒修斯之船：变了以后还是同一个吗 / The Ship of Theseus: the same thing after change? | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch7 | why-achilles-catches-the-tortoise |
 | 常见逻辑谬误，以及什么时候不算错 / Common logical fallacies, and when they are not mistakes | ../philosophy/reasoning/how-arguments-work/#ch6 | how-arguments-work |
 | 整合信息理论与 Φ / Integrated information theory and Φ | ../philosophy/mind/what-consciousness-is/#ch7 | what-consciousness-is |
+| 人们实际上怎么选：道德直觉的调查和实验 / What people choose: surveys of moral intuitions | ../philosophy/ethics/what-is-the-trolley-problem/#ch5 | what-is-the-trolley-problem |
 | 多重比较 / Many comparisons | ../probability/everyday/numbers-lie/#c4 | numbers-lie |
 | 标准差和标准误的区别 / Standard deviation vs standard error | ../probability/statistics/what-standard-deviation-means/#ch8 | what-standard-deviation-means |
 | 简单性：贴合过去不等于猜中将来 / Simplicity: fitting the past is not predicting the future | ../philosophy/reasoning/how-science-decides/#ch5 | how-science-decides |
@@ -3159,8 +3163,10 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 范式转移：库恩和拉卡托斯 / Paradigm shift: Kuhn and Lakatos | ../philosophy/reasoning/how-science-decides/#ch6 | how-science-decides |
 | 辛普森悖论与混杂因素 / Simpson's paradox and confounding | ../probability/everyday/numbers-lie/#c5 | numbers-lie |
 | 稻草人与把对方说强 / Straw man and steelman | ../philosophy/reasoning/how-arguments-work/#ch7 | how-arguments-work |
+| 思想实验有没有用 / Are thought experiments any use? | ../philosophy/ethics/what-is-the-trolley-problem/#ch9 | what-is-the-trolley-problem |
 | 忽视基础比率 / Base-rate neglect | ../probability/everyday/numbers-lie/#c6 | numbers-lie |
 | 划界问题：科学和伪科学怎么区分 / The demarcation problem: science vs pseudoscience | ../philosophy/reasoning/how-science-decides/#ch7 | how-science-decides |
+| 前沿：谁来给机器定规则（2026 年 12 月） / Frontier: who writes the rules for machines (December 2026) | ../philosophy/ethics/what-is-the-trolley-problem/#ch10 | what-is-the-trolley-problem |
 | 极大数定律：巧合为什么常见 / The law of truly large numbers: why coincidences are common | ../probability/basics/why-probability-fools-us/#ch8 | why-probability-fools-us |
 | 动物和人工智能有没有意识：用什么标准判断 / Are animals or AI conscious? The criteria and why they disagree | ../philosophy/mind/what-consciousness-is/#ch11 | what-consciousness-is |
 | 解决一个悖论的代价 / What solving a paradox costs | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch9 | why-achilles-catches-the-tortoise |
@@ -5002,7 +5008,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-452 个页面拥有 2232 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+453 个页面拥有 2238 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -9643,6 +9649,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 矩阵分解与补全：推荐系统怎么猜分 / Matrix factorisation and completion: how recommenders guess | `math/linear-algebra/how-much-is-in-a-table/#ch5` |
 | 噪声的奇异值：马尔琴科–帕斯图尔带 / The singular values of noise: the Marchenko–Pastur band | `math/linear-algebra/how-much-is-in-a-table/#ch6` |
 | 低秩的前沿：随机化 SVD、LoRA 的秩、嵌入的维数（2026） / The low-rank frontier: randomised SVD, LoRA rank, embedding dimension (2026) | `math/linear-algebra/how-much-is-in-a-table/#ch7` |
+
+### 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose
+
+`philosophy/ethics/what-is-the-trolley-problem/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 电车难题的几个版本：岔道、环形轨道、活板门、推人 / Trolley problem variations: switch, loop, trapdoor, push | `philosophy/ethics/what-is-the-trolley-problem/#ch4` |
+| 行为结果主义和规则结果主义 / Act and rule consequentialism | `philosophy/ethics/what-is-the-trolley-problem/#ch2` |
+| 手段还是附带结果：双重效应和“不把人当工具” / Means or side effect: double effect and never merely using people | `philosophy/ethics/what-is-the-trolley-problem/#ch3` |
+| 人们实际上怎么选：道德直觉的调查和实验 / What people choose: surveys of moral intuitions | `philosophy/ethics/what-is-the-trolley-problem/#ch5` |
+| 思想实验有没有用 / Are thought experiments any use? | `philosophy/ethics/what-is-the-trolley-problem/#ch9` |
+| 前沿：谁来给机器定规则（2026 年 12 月） / Frontier: who writes the rules for machines (December 2026) | `philosophy/ethics/what-is-the-trolley-problem/#ch10` |
 
 ### 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI
 

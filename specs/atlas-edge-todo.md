@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3774 linked page pairs · 2382 covered by an atlas edge · 14 with no concept on one side · **1378 to do**.
+3785 linked page pairs · 2387 covered by an atlas edge · 14 with no concept on one side · **1384 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -4831,6 +4831,22 @@ anchor; a link to the page top has no anchor).
 
 - `how-much-is-in-a-table#ch6` → `diversification#step1`: random-matrix-noise-floor → diversification
 
+## 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
+
+- `what-is-the-trolley-problem#ch7` → `why-we-choose-badly#ch7`: ? → behavioural-replication-record
+
+## 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose → 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger
+
+- `what-is-the-trolley-problem#ch8` → `mechanical-energy#step5`
+
+## 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose → 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI
+
+- `what-is-the-trolley-problem#ch10` → `what-consciousness-is#ch11`: ethics-of-machines-frontier → machine-consciousness-question
+
+## 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose → 陌生人为什么能合作 / Why Strangers Cooperate
+
+- `what-is-the-trolley-problem#ch11` → `why-strangers-cooperate#ch6`: ? → public-goods-game
+
 ## 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
 
 - `what-consciousness-is#ch1` → `what-sleep-does#ch3`: ? → rem-vs-deep-sleep
@@ -4842,6 +4858,10 @@ anchor; a link to the page top has no anchor).
 ## 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI → 大脑是怎么分工的 / Parts of the Brain and What They Do
 
 - `what-consciousness-is#ch4` → `how-the-brain-divides-its-work#ch7`
+
+## 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI → 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose
+
+- `what-consciousness-is#ch11` → `what-is-the-trolley-problem#ch10`: machine-consciousness-question → ethics-of-machines-frontier
 
 ## 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself → 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit
 
@@ -5328,6 +5348,10 @@ anchor; a link to the page top has no anchor).
 ## 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably → 最小可行产品：做出来之前，怎么知道有没有人要 / Minimum Viable Products and A/B Tests: How to Tell If Anyone Wants Your Idea
 
 - `why-we-choose-badly#ch5` → `will-anyone-want-it#ch5`: overconfidence-calibration → ?
+
+## 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably → 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose
+
+- `why-we-choose-badly#ch7` → `what-is-the-trolley-problem#ch7`: behavioural-replication-record → ?
 
 ## 钱能买到多少快乐 / How Much Happiness Money Buys → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
 

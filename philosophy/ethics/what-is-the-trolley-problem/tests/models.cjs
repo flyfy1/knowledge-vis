@@ -75,7 +75,7 @@ let sd = 11; const rnd = () => (sd = (sd * 48271) % 2147483647) / 2147483647;   
   const app = fs.readFileSync(path.join(DIR, 'app.js'), 'utf8'); ok('only the language is stored; nothing is sent', (app.match(/setItem/g) || []).length === 1 && !/sessionStorage|fetch\(|sendBeacon|XMLHttp|dataLayer|gtag|integGtm|document\.cookie|location\.hash|indexedDB/.test(app));
   ok('no verdict on the reader', !/you are a|your morality|your type|personality/i.test(Object.values(E).join(' ')) && !/你是一个.{0,6}主义者|你的道德水平/.test(Object.values(Z).join(' ')));
   ok('held pages are not linked', !/how-cancer-starts|why-teeth-decay|what-blood-pressure-means|why-food-goes-bad|how-kidneys-clean-blood|how-digestion-works/.test(fs.readFileSync(path.join(DIR, 'index.html'), 'utf8')));
-  ok('no registrar field', !('status' in PJ)); for (const [l, L] of [['zh', Z], ['en', E]]) { ok(l + ' registry title is the heading', L['doc.title'].startsWith(REG.title[l]), L['doc.title']); ok(l + ' registry description', L['doc.desc'] === REG.desc[l]); }
+  ok('page is live', PJ.status === 'live'); for (const [l, L] of [['zh', Z], ['en', E]]) { ok(l + ' registry title is the heading', L['doc.title'].startsWith(REG.title[l]), L['doc.title']); ok(l + ' registry description', L['doc.desc'] === REG.desc[l]); }
   ok('six concepts, anchors in the page', REG.concepts.length === 6 && REG.concepts.every(c => /^#ch([1-9]|1[01])$/.test(c.anchor)));
 }
 console.log(`${n - fails}/${n} model checks passed`); process.exit(fails ? 1 : 0);

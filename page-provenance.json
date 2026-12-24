@@ -6413,6 +6413,21 @@
       "path": "physics/modern/is-time-travel-possible/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "what-is-the-trolley-problem": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-is-the-trolley-problem-20261224",
+      "kind": "original",
+      "sourceRevision": "cb7eabb94256e8abd51d16c3c14581ac24d52eca",
+      "previousSourceRevision": "cb7eabb94256e8abd51d16c3c14581ac24d52eca",
+      "scope": {
+        "zh": "整篇长文从零编写：电车难题说的是什么？；功利主义是什么意思？数人头够不够？；功利主义和义务论有什么区别？；为什么拉杆可以，推人不行？；人们实际上会怎么选？；各国的人选得一样吗？；直觉可靠吗？；自动驾驶汽车会遇到电车难题吗？；电车难题有用吗？批评者怎么说；前沿：谁来给机器定规则？（2026 年 12 月）；遇到真的两难，这道题能帮什么？",
+        "en": "Whole essay written from scratch: What is the trolley problem?; What is utilitarianism? Is counting heads enough?; Utilitarianism vs deontology: what is the difference?; Why is pulling the lever different from pushing the man?; What do people actually choose?; Does the answer depend on the country?; Can we trust our moral intuitions?; Will self-driving cars face the trolley problem?; Is the trolley problem useful? What do critics say?; Who writes the rules for machines? The frontier in December 2026; How can the trolley problem help with a real dilemma?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "philosophy/ethics/what-is-the-trolley-problem/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

@@ -78,6 +78,15 @@
    ]
   },
   {
+   "from": "what-is-the-trolley-problem",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step5"
+    }
+   ]
+  },
+  {
    "from": "how-fluids-flow",
    "links": [
     {

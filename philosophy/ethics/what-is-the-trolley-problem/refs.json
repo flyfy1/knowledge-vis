@@ -48,14 +48,39 @@
    "anchor": "ch6"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-consciousness-is",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "how-arguments-work",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-we-choose-badly",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
   "ethics-decisions",
   "veil-of-ignorance",
-  "expected-value",
-  "why-we-choose-badly",
-  "how-arguments-work",
-  "what-consciousness-is"
+  "expected-value"
  ],
  "bindings": [
   "ch2.even",

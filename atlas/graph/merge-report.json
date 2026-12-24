@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2235,
-    "edges": 3833,
+    "nodes": 2241,
+    "edges": 3846,
     "trails": 14,
     "questions": 124,
-    "fragments": 423
+    "fragments": 424
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -18700,6 +18700,74 @@
       ]
     },
     {
+      "concept": "act-rule-consequentialism",
+      "page": "ethics-decisions",
+      "taughtBy": [
+        "ethical-frameworks"
+      ]
+    },
+    {
+      "concept": "act-rule-consequentialism",
+      "page": "veil-of-ignorance",
+      "taughtBy": [
+        "veil-of-ignorance"
+      ]
+    },
+    {
+      "concept": "act-rule-consequentialism",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "means-side-effect-distinction",
+      "page": "ethics-decisions",
+      "taughtBy": [
+        "ethical-frameworks"
+      ]
+    },
+    {
+      "concept": "moral-intuition-surveys",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "thought-experiment-method",
+      "page": "how-arguments-work",
+      "taughtBy": [
+        "valid-vs-sound-argument",
+        "conditional-reasoning-forms",
+        "syllogism-venn-check",
+        "informal-fallacies",
+        "steelman-straw-man",
+        "slippery-slope-probability",
+        "argumentation-frontier"
+      ]
+    },
+    {
+      "concept": "ethics-of-machines-frontier",
+      "page": "what-consciousness-is",
+      "taughtBy": [
+        "hard-problem-of-consciousness",
+        "neural-correlates-of-consciousness",
+        "global-workspace-ignition",
+        "integrated-information",
+        "mind-body-positions",
+        "machine-consciousness-question",
+        "consciousness-frontier"
+      ]
+    },
+    {
       "concept": "intrinsic-extrinsic-motivation",
       "page": "how-habits-form",
       "taughtBy": [
@@ -29741,13 +29809,13 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4607681,
+  "sizeBytes": 4619215,
   "questionsBytes": 173006,
-  "combinedBytes": 4780687,
-  "indexBytes": 87710,
+  "combinedBytes": 4792221,
+  "indexBytes": 87969,
   "chunkBytes": {
     "math.nodes": 76353,
-    "math.edges": 229380,
+    "math.edges": 229778,
     "math.questions": 36438,
     "waves.nodes": 130804,
     "waves.edges": 236831,
@@ -29758,8 +29826,8 @@
     "systems.nodes": 82669,
     "systems.edges": 174072,
     "systems.questions": 21577,
-    "measurement.nodes": 77307,
-    "measurement.edges": 285976,
+    "measurement.nodes": 81707,
+    "measurement.edges": 291121,
     "measurement.questions": 30126,
     "matter.nodes": 102670,
     "matter.edges": 120449,
@@ -29773,8 +29841,8 @@
     "computing.nodes": 515667,
     "computing.edges": 495887,
     "computing.questions": 2766,
-    "society.nodes": 462209,
-    "society.edges": 618236,
+    "society.nodes": 462085,
+    "society.edges": 619748,
     "society.questions": 3743,
     "tech.nodes": 90041,
     "tech.edges": 149089,
@@ -29784,7 +29852,7 @@
     "titles.zh.waves": 5356,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 3832,
-    "titles.zh.measurement": 3822,
+    "titles.zh.measurement": 4140,
     "titles.zh.matter": 4923,
     "titles.zh.life": 10109,
     "titles.zh.earth": 5111,
@@ -29795,7 +29863,7 @@
     "titles.en.waves": 6413,
     "titles.en.circuits": 1871,
     "titles.en.systems": 4587,
-    "titles.en.measurement": 4379,
+    "titles.en.measurement": 4673,
     "titles.en.matter": 5955,
     "titles.en.life": 12210,
     "titles.en.earth": 6100,
@@ -29808,7 +29876,7 @@
     "titles.zh.waves": 5356,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 3832,
-    "titles.zh.measurement": 3822,
+    "titles.zh.measurement": 4140,
     "titles.zh.matter": 4923,
     "titles.zh.life": 10109,
     "titles.zh.earth": 5111,
@@ -29819,7 +29887,7 @@
     "titles.en.waves": 6413,
     "titles.en.circuits": 1871,
     "titles.en.systems": 4587,
-    "titles.en.measurement": 4379,
+    "titles.en.measurement": 4673,
     "titles.en.matter": 5955,
     "titles.en.life": 12210,
     "titles.en.earth": 6100,
@@ -29831,5 +29899,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 115165
+  "upfrontBytes": 115424
 }

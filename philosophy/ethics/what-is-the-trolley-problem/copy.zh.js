@@ -398,11 +398,13 @@ window.ESSAY_COPY.zh = {
   "site.crumb.aria": "页面位置",
   "site.crumb.home": "首页",
   "site.crumb.cat": "哲学与思辨",
+  "site.crumb.sub": "伦理学",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../mind/what-consciousness-is/\">意识是什么：几种理论，以及人工智能会不会有意识</a>：<a href=\"../../mind/what-consciousness-is/#ch11\">该文第 11 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
+  "site.bl.2": "<a href=\"../../reasoning/how-arguments-work/\">逻辑谬误有哪些：一个论证怎样才算成立</a>：<a href=\"../../reasoning/how-arguments-work/#ch8\">该文第 8 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.3": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：<a href=\"../../../psychology/decision/why-we-choose-badly/#ch7\">该文第 7 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/ethics-decisions/\">伦理决策 · 把取舍说清楚</a>",
   "site.rel.2": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">无知之幕 · 不知道自己会是谁时，你选哪种社会</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/expected-value/\">期望 · 彩票、骰子、保险放在同一台秤上</a>",
-  "site.rel.4": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>",
-  "site.rel.5": "<a href=\"../../reasoning/how-arguments-work/\">逻辑谬误有哪些：一个论证怎样才算成立</a>",
-  "site.rel.6": "<a href=\"../../mind/what-consciousness-is/\">意识是什么：几种理论，以及人工智能会不会有意识</a>"
+  "site.rel.3": "<a href=\"../../../variants/claude-code/expected-value/\">期望 · 彩票、骰子、保险放在同一台秤上</a>"
 };
