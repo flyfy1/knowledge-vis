@@ -6,8 +6,8 @@
     "en": "Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise"
   },
   "desc": {
-    "zh": "债券是一串未来现金流，利率升了、折现重了，老债券就必须降价才卖得掉。",
-    "en": "A bond is a stream of future cash; when rates rise, discounting gets heavier, so an old bond must drop in price to sell."
+    "zh": "债券是一串固定的未来现金流。市场利率升高，这些现金流折现得更重，现值就变小，旧债券只有降价才卖得掉。拖动利率看价格怎么走，算出利率到 8% 时这张债券值多少，并看清为什么期限越长跌得越多。",
+    "en": "A bond is a fixed stream of future cash. When market rates rise, that cash is discounted more heavily, its present value falls, and an older bond has to drop in price to sell. Drag the rate to watch the price move, work out what the bond is worth at 8%, and see why longer bonds fall further."
   },
   "tags": [
     {
@@ -53,5 +53,5 @@
       "end": ""
     }
   },
-  "version": "20261223u"
+  "version": "20261224t"
 }

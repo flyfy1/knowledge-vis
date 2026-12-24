@@ -1,7 +1,7 @@
 ---
 lang: en
-title: Why We Go Along with Others · A Hands-on Essay
-desc: In Asch's line experiment a third of the answers followed an obviously wrong majority; Milgram's shock studies and the Stanford Prison Experiment were later reread from their archives; the more people stand by, the less each one acts; everyone privately disagrees and assumes everyone else agrees. Starting from the two reasons people conform, with five hands-on models; then which classic experiments held up, the frontier of conformity online, and how to get a room to voice disagreement.
+title: Why People Conform: Asch, Milgram and the Bystander Effect
+desc: A third of the answers in Asch's line experiment followed an obviously wrong majority. This essay separates the two reasons people conform — information in other people's choices, and not wanting to stand out — with five hands-on models of group size, bystanders and pluralistic ignorance; then it rereads Milgram, explains why the Stanford Prison Experiment is not evidence, and shows how a committed minority flips a majority.
 ---
 
 ::: strings

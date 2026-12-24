@@ -8,10 +8,22 @@
   "status": "live",
   "path": "tech/water/how-tap-water-reaches-you/",
   "tags": [
-    { "zh": "自来水", "en": "Tap Water" },
-    { "zh": "水处理", "en": "Water Treatment" },
-    { "zh": "水塔", "en": "Water Towers" },
-    { "zh": "长文", "en": "Long-form Essay" }
+    {
+      "zh": "自来水",
+      "en": "Tap Water"
+    },
+    {
+      "zh": "水处理",
+      "en": "Water Treatment"
+    },
+    {
+      "zh": "水塔",
+      "en": "Water Towers"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
   ],
   "layout": "essay",
   "scripts": [
@@ -20,7 +32,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261224h2",
+  "version": "20261224t",
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成；标准限值、统计数字和事故经过在写作时对照过公开来源，清单见 BRIEF.md；模型数字由页面代码算出并有测试钉住。同日由另一个没有参与写作的 Claude 会话独立评审并改正。",
     "en": "Written by Claude Code (claude-opus-5-6). Limits, statistics and the accounts of incidents were checked against published sources while writing, listed in BRIEF.md. Model numbers come from the page’s own code and are pinned by tests. Reviewed and corrected the same day by a separate Claude session that took no part in the writing."
@@ -34,13 +46,59 @@
     }
   ],
   "dynamicKeys": {
-    "u": ["pd", "c", "um", "mm", "m", "km", "mms", "ms", "mh", "pct", "mgl", "ct", "min", "sec", "hour", "day", "m3", "bar", "floor", "kpa"],
-    "ch2.say": ["all", "part", "none"],
-    "ch3.say": ["stick", "weak", "good"],
-    "ch4.say": ["low", "mid", "high"],
-    "ch5.say": ["ok", "mid", "low"],
-    "ch6.say": ["short", "none", "pipe", "ok"],
-    "ch7.say": ["slam", "some", "calm"]
+    "u": [
+      "pd",
+      "c",
+      "um",
+      "mm",
+      "m",
+      "km",
+      "mms",
+      "ms",
+      "mh",
+      "pct",
+      "mgl",
+      "ct",
+      "min",
+      "sec",
+      "hour",
+      "day",
+      "m3",
+      "bar",
+      "floor",
+      "kpa"
+    ],
+    "ch2.say": [
+      "all",
+      "part",
+      "none"
+    ],
+    "ch3.say": [
+      "stick",
+      "weak",
+      "good"
+    ],
+    "ch4.say": [
+      "low",
+      "mid",
+      "high"
+    ],
+    "ch5.say": [
+      "ok",
+      "mid",
+      "low"
+    ],
+    "ch6.say": [
+      "short",
+      "none",
+      "pipe",
+      "ok"
+    ],
+    "ch7.say": [
+      "slam",
+      "some",
+      "calm"
+    ]
   },
   "urgent": ["hero.nodoc"]
 }

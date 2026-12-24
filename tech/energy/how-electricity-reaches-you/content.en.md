@@ -1,7 +1,7 @@
 ---
 lang: en
-title: Where the Power Comes From the Instant You Flip the Switch · a long read you can play with
-desc: Wires store no electricity, so every second the power generated must equal the power used. Nine models you can push: inertia and frequency, governors, a day as grid operator, high-voltage transmission, the transformer, three-phase power, the duck curve, storage and a blackout.
+title: How Electricity Gets to Your House: Grid, High Voltage, Blackouts
+desc: The grid stores no electricity: every second, what is generated has to equal what is used. Nine models you can push, from rotor inertia and frequency, governors and the dispatch queue, to why lines run at hundreds of thousands of volts, transformers and three-phase power, the evening duck curve, storage, and how a blackout spreads line by line.
 ---
 
 ::: strings

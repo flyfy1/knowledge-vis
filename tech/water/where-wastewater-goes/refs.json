@@ -80,6 +80,15 @@
  ],
  "backlinks": [
   {
+   "from": "membrane-transport",
+   "links": [
+    {
+     "from": "step11",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "food-web",
    "links": [
     {
@@ -139,8 +148,7 @@
   "enzymes",
   "carbon-cycle",
   "density",
-  "public-health",
-  "membrane-transport"
+  "public-health"
  ],
  "bindings": [
   "ch1.food",

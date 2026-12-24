@@ -138,8 +138,9 @@ const STR = {
     "site.crumb.sub": "人体与神经",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../body-in-balance/\">身体是怎么稳住的</a>：<a href=\"../body-in-balance/#ch7\">该文第 7 章</a> → <a href=\"#step4\">本页第 4 步</a>、<a href=\"#step3\">本页第 3 步</a>；<a href=\"../body-in-balance/#ch10\">该文第 10 章</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.2": "<a href=\"../../../health/body/what-exercise-changes/\">运动到底改变了身体什么</a>：→ <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：<a href=\"../../../physics/mechanics/how-fluids-flow/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../physics/mechanics/how-fluids-flow/#ch5\">该文第 5 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.2": "<a href=\"../../cells/membrane-transport/\">物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用</a>：<a href=\"../../cells/membrane-transport/#step0\">该课第 0 步</a>",
+    "site.bl.3": "<a href=\"../../../health/body/what-exercise-changes/\">运动到底改变了身体什么</a>：→ <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.4": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：<a href=\"../../../physics/mechanics/how-fluids-flow/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../physics/mechanics/how-fluids-flow/#ch5\">该文第 5 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     languageLabel: "Language",
@@ -278,8 +279,9 @@ const STR = {
     "site.crumb.sub": "Body & Nervous System",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../body-in-balance/\">How the Body Keeps Things Steady</a>: <a href=\"../body-in-balance/#ch7\">its chapter 7</a> → <a href=\"#step4\">this page step 4</a>, <a href=\"#step3\">this page step 3</a>; <a href=\"../body-in-balance/#ch10\">its chapter 10</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.2": "<a href=\"../../../health/body/what-exercise-changes/\">What Exercise Changes in the Body</a>: → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>: <a href=\"../../../physics/mechanics/how-fluids-flow/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../physics/mechanics/how-fluids-flow/#ch5\">its chapter 5</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.2": "<a href=\"../../cells/membrane-transport/\">Membrane Transport and Osmosis: Passive vs Active Transport</a>: <a href=\"../../cells/membrane-transport/#step0\">its step 0</a>",
+    "site.bl.3": "<a href=\"../../../health/body/what-exercise-changes/\">What Exercise Changes in the Body</a>: → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.4": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>: <a href=\"../../../physics/mechanics/how-fluids-flow/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../physics/mechanics/how-fluids-flow/#ch5\">its chapter 5</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = null;
