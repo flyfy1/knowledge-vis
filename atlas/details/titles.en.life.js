@@ -9,6 +9,7 @@ Anchoring and adjustment: the first number drags the estimate
 Asch's conformity experiment: unanimity matters more than numbers
 The attachment behavioural system: why children cling
 Bacteria vs viruses: what is the difference?
+The effect of birth order on personality
 Dynamic energy balance: weight approaches a new level instead of falling in a line
 Parts of the brain and their functions: lobes, cerebellum, brainstem
 The phases of the cell cycle
@@ -42,11 +43,14 @@ Where genetic variation comes from
 Statistical learning and word segmentation: finding words in speech without spaces
 Inflow, outflow and the set point
 Study designs and the healthy-user effect: why observational studies mislead
+Subitizing: seeing how many without counting
 The two parts of a tantrum: anger peaks first, distress lasts
 Task-switch cost: how much a change of rule slows you
 Working memory & attention
 Agonists, partial agonists, potency, and efficacy
+The approximate number system: ratios, not differences
 The inverted U: stress and performance, and how weak the evidence is
+Birth order and intelligence tests
 The coercion cycle: parent and child train each other
 Half-life and the dosing plateau
 Dual-task interference: two tasks, one bottleneck
@@ -79,6 +83,7 @@ How long and how often tantrums usually are
 Reliability, validity and the error on one score
 V(D)J recombination: billions of receptors from a few parts
 VO2max: the product of an oxygen chain
+Age posing as birth order
 Zero-order elimination of alcohol
 Allostatic load: the wear of chronic stress
 Antagonistic pleiotropy: early gain, late cost
@@ -96,6 +101,7 @@ Oral absorption, first-pass effect, and bioavailability
 The fitness–fatigue model: why training pays off late
 The g factor: a fact and a debate
 Genetic drift: evolution without selection
+The give-a-number task and subset-knowers
 How long a habit takes: the asymptotic curve and where "21 days" came from
 The illusory truth effect: repetition feels like truth
 Do babies have memories? Encoding in the infant hippocampus
@@ -116,6 +122,7 @@ The vocabulary spurt: acceleration without a switch
 Affinity maturation: how antibodies improve
 ATP synthase, a rotary motor
 The bystander effect and diffusion of responsibility
+The cardinal principle: the last number is the total
 The cost of chronic short sleep
 Co-regulation: the still face, mismatch and repair
 Controllability and learned helplessness: a conclusion rewritten
@@ -147,6 +154,7 @@ How new species form: reproductive isolation
 Strength training: nerves first, muscle later
 Vaccine efficacy as relative risk reduction
 Vocabulary norms, variability and late talkers
+Comparing within families
 What causes allergies: IgE and mast cells
 Why antibiotics do not work on viruses
 How many ATP per glucose
@@ -169,6 +177,8 @@ Language input: child-directed speech, conversational turns and the word gap
 Why life expectancy soared while maximum lifespan barely moved
 Meta-analysis and the forest plot: pooling trials, including the ones in the drawer
 New neurons in the hippocampus and forgetting
+Regular number words: ten-one and eleven
+The only-child stereotype
 Overconfidence and calibration: 90% intervals that are too narrow
 The overjustification effect and the dispute over rewards
 The peak–end rule and duration neglect: memory is not experience
@@ -189,6 +199,7 @@ Availability and representativeness: what comes to mind seems common
 The backfire effect: do corrections make it worse?
 Background extinction rate and the sixth extinction
 Bilingual children: each language follows its share of input, total vocabulary keeps pace
+The frontier of birth order research (2026)
 How complex organs evolve step by step: the eye
 The frontier of couples research: what is not known
 Brain networks and reverse inference: a lit area is not a label
@@ -197,6 +208,7 @@ How adults respond to children's emotions: the evidence on emotion coaching
 Does attention training work? Near and far transfer
 The frontier of exercise science (2026)
 Fermentation and lactate: life without oxygen
+Finger counting: holding numbers for the mind
 Goal setting: effects and side effects
 Changing a habit: friction, substitution and if-then plans
 The frontier of happiness research (2026)
@@ -225,6 +237,7 @@ The frontier of cell division (2026)
 Dinosaur extinction: open questions (2026)
 The frontier of discipline research (2026)
 The frontier of research on children's drawing (2026)
+The frontier of research on early number (2026)
 The frontier of research on young children's emotions (2026)
 The frontier of evolutionary biology (2026)
 The frontier of habit research (2026)

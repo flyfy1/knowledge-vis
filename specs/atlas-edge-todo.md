@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-4125 linked page pairs · 2559 covered by an atlas edge · 88 with no concept on one side · **1478 to do**.
+4125 linked page pairs · 2608 covered by an atlas edge · 14 with no concept on one side · **1503 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -763,6 +763,10 @@ anchor; a link to the page top has no anchor).
 
 - `kepler-orbits#step0` → `seasons-orbit#step0`: kepler-orbits → ?
 - `kepler-orbits#step6` → `seasons-orbit#step0`
+
+## 开普勒三定律：椭圆轨道、面积、周期公式与算例 / Kepler Orbits: Kepler’s Three Laws with Worked Examples → 数学是发明的还是发现的？ / Is Math Invented or Discovered?
+
+- `kepler-orbits#step3` → `is-math-invented-or-discovered#ch10`
 
 ## 开普勒三定律：椭圆轨道、面积、周期公式与算例 / Kepler Orbits: Kepler’s Three Laws with Worked Examples → 黑体辐射：普朗克定律、维恩位移定律与辐射曲线 / Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve
 
@@ -1795,6 +1799,18 @@ anchor; a link to the page top has no anchor).
 
 - `interest-rates-bonds#step5` → `supply-demand#step0`: ? → supply-demand
 
+## 圣母百花大教堂的穹顶是怎么建成的？ / How Was Brunelleschi's Dome Built? → 一张平的画，为什么看着有远近？ / How Does Perspective Work?
+
+- `how-brunelleschis-dome-was-built#ch1` → `how-perspective-works#ch1`: ? → picture-plane-projection
+
+## 圣母百花大教堂的穹顶是怎么建成的？ / How Was Brunelleschi's Dome Built? → 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour
+
+- `how-brunelleschis-dome-was-built#ch8` → `how-the-pyramids-were-built`
+
+## 圣母百花大教堂的穹顶是怎么建成的？ / How Was Brunelleschi's Dome Built? → 高楼怎么抗震？ / How Do Buildings Withstand Earthquakes?
+
+- `how-brunelleschis-dome-was-built#ch10` → `how-buildings-survive-earthquakes#ch5`: masonry-dome-frontier → soft-storey-mechanism
+
 ## 什么颜色加什么颜色等于紫色、棕色？ / What Colors Make Brown or Purple? → 一部手机里的十个道理 / Ten Ideas Inside One Phone
 
 - `how-paint-colours-mix#ch1` → `inside-a-phone#screen`: ? → metamerism-rgb-subpixels
@@ -1952,6 +1968,10 @@ anchor; a link to the page top has no anchor).
 ## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight
 
 - `how-perspective-works#ch1` → `eye-vision#step2`: picture-plane-projection → eye-vision
+
+## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 圣母百花大教堂的穹顶是怎么建成的？ / How Was Brunelleschi's Dome Built?
+
+- `how-perspective-works#ch1` → `how-brunelleschis-dome-was-built#ch1`: picture-plane-projection → ?
 
 ## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 线性变换（线性映射）：矩阵、行列式与算例 / Linear Map (Linear Transformation): Matrix and Examples
 
@@ -2272,6 +2292,28 @@ anchor; a link to the page top has no anchor).
 
 - `why-salt-melts-ice#ch9` → `why-concrete-hardens#ch8`: ? → concrete-carbonation-corrosion
 
+## 孩子是怎么学会数数的？ / How Do Children Learn to Count? → 孩子是怎么学会说话的 / How Children Learn to Talk
+
+- `how-children-learn-to-count` → `how-children-learn-to-talk`
+- `how-children-learn-to-count#ch4` → `how-children-learn-to-talk#ch3`: give-n-knower-levels → vocabulary-explosion-model
+
+## 孩子是怎么学会数数的？ / How Do Children Learn to Count? → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `how-children-learn-to-count#ch3` → `how-we-know-what-causes-what#ch1`: approximate-number-sense → confounding-causal-diagram
+- `how-children-learn-to-count#ch11` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
+
+## 孩子是怎么学会数数的？ / How Do Children Learn to Count? → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
+
+- `how-children-learn-to-count#ch4` → `probability-distribution#step0`: give-n-knower-levels → probability-distribution
+
+## 孩子是怎么学会数数的？ / How Do Children Learn to Count? → 管教：什么真的管用 / Discipline: What Actually Works
+
+- `how-children-learn-to-count#ch7` → `discipline-that-works#ch5`: finger-counting → effect-size-overlap
+
+## 孩子是怎么学会数数的？ / How Do Children Learn to Count? → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
+
+- `how-children-learn-to-count#ch9` → `exponents-logarithms`
+
 ## 孩子是怎么学会说话的 / How Children Learn to Talk → 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do
 
 - `how-children-learn-to-talk` → `why-children-melt-down`
@@ -2287,6 +2329,10 @@ anchor; a link to the page top has no anchor).
 ## 孩子是怎么学会说话的 / How Children Learn to Talk → 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure?
 
 - `how-children-learn-to-talk#ch4` → `what-tests-measure#ch1`: vocabulary-norms-variability → iq-score-norms
+
+## 孩子是怎么学会说话的 / How Children Learn to Talk → 孩子是怎么学会数数的？ / How Do Children Learn to Count?
+
+- `how-children-learn-to-talk#ch7` → `how-children-learn-to-count#ch6`: ? → number-word-regularity
 
 ## 孩子是怎么学会说话的 / How Children Learn to Talk → 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides
 
@@ -2352,6 +2398,18 @@ anchor; a link to the page top has no anchor).
 ## 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait? → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
 
 - `can-children-wait#ch11` → `what-sleep-does`
+
+## 老大、老二、老三，性格真的不一样吗？ / Does Birth Order Affect Personality? → 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong
+
+- `does-birth-order-shape-personality#ch4` → `numbers-lie#c5`: within-family-comparison → simpsons-paradox
+
+## 老大、老二、老三，性格真的不一样吗？ / Does Birth Order Affect Personality? → 基因是怎么决定性状的 / How Genes Become Traits
+
+- `does-birth-order-shape-personality#ch7` → `how-genes-become-traits#ch7`: ? → heritability
+
+## 老大、老二、老三，性格真的不一样吗？ / Does Birth Order Affect Personality? → 人口为什么会变少、变老 / Why Populations Shrink and Age
+
+- `does-birth-order-shape-personality#ch8` → `why-fewer-babies#ch6`: only-child-stereotype → ?
 
 ## 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides → 反馈控制 · 先看差多少，再决定推多少 / Feedback Control · See the Error, Then Act
 
@@ -4509,6 +4567,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-the-pyramids-were-built#ch9` → `why-dynasties-cycle#ch3`: pyramid-workforce-evidence → tax-base-erosion-spiral
 
+## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 圣母百花大教堂的穹顶是怎么建成的？ / How Was Brunelleschi's Dome Built?
+
+- `how-the-pyramids-were-built#ch9` → `how-brunelleschis-dome-was-built#ch8`: pyramid-workforce-evidence → ?
+
 ## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 体重为什么难减 / Why Weight Is Hard to Lose
 
 - `how-the-pyramids-were-built#ch10` → `why-weight-is-hard-to-lose#ch1`: pyramid-labour-arithmetic → ?
@@ -5220,6 +5282,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-arguments-work#ch9` → `which-came-first-chicken-or-egg#ch3`: ? → definition-dependent-answer
 
+## 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself → 数学是发明的还是发现的？ / Is Math Invented or Discovered?
+
+- `how-arguments-work#ch10` → `is-math-invented-or-discovered#ch11`: argumentation-frontier → philosophy-of-math-frontier
+
 ## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
 
 - `how-science-decides#ch2` → `how-arguments-work#ch5`: problem-of-induction → ?
@@ -5248,6 +5314,38 @@ anchor; a link to the page top has no anchor).
 ## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 价格可以离谱多久 / How Long Can a Price Stay Wrong?
 
 - `how-science-decides#ch8` → `why-markets-go-mad#ch5`: ? → information-cascade-herding
+
+## 数学是发明的还是发现的？ / Is Math Invented or Discovered? → 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight
+
+- `is-math-invented-or-discovered#ch3` → `a-secret-in-public#mod`: axioms-choice-consequence → modular-arithmetic-finite-fields
+
+## 数学是发明的还是发现的？ / Is Math Invented or Discovered? → 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1?
+
+- `is-math-invented-or-discovered#ch3` → `why-you-cannot-divide-by-zero#ch10`: axioms-choice-consequence → negative-times-negative, zero-to-the-zero
+
+## 数学是发明的还是发现的？ / Is Math Invented or Discovered? → 芝诺悖论错在哪里，忒修斯之船还是原来那艘吗 / Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained
+
+- `is-math-invented-or-discovered#ch8` → `why-achilles-catches-the-tortoise`: access-problem-mathematics → ?
+
+## 数学是发明的还是发现的？ / Is Math Invented or Discovered? → 复数 · 平面上的旋转 / Complex Numbers · Rotation on the Plane
+
+- `is-math-invented-or-discovered#ch9` → `complex-numbers#step0`: effectiveness-of-mathematics → ?
+
+## 数学是发明的还是发现的？ / Is Math Invented or Discovered? → 立体几何 · 转一转，再切一刀 / Solid Geometry · Turn It, Then Cut It
+
+- `is-math-invented-or-discovered#ch10` → `solid-geometry`
+
+## 数学是发明的还是发现的？ / Is Math Invented or Discovered? → 开普勒三定律：椭圆轨道、面积、周期公式与算例 / Kepler Orbits: Kepler’s Three Laws with Worked Examples
+
+- `is-math-invented-or-discovered#ch10` → `kepler-orbits#step3`
+
+## 数学是发明的还是发现的？ / Is Math Invented or Discovered? → 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth
+
+- `is-math-invented-or-discovered#ch10` → `is-the-golden-ratio-real`
+
+## 数学是发明的还是发现的？ / Is Math Invented or Discovered? → 我们是不是活在模拟世界里：缸中之脑和睡美人 / Are We Living in a Simulation? What the Argument Really Says
+
+- `is-math-invented-or-discovered#ch11` → `are-we-living-in-a-simulation#ch9`: philosophy-of-math-frontier → ?
 
 ## 先有鸡还是先有蛋？科学怎么回答 / Which Came First, the Chicken or the Egg? The Scientific Answer → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
 
@@ -6045,6 +6143,10 @@ anchor; a link to the page top has no anchor).
 ## 人口为什么会变少、变老 / Why Populations Shrink and Age → 房价为什么这么贵 / Why Housing Costs So Much
 
 - `why-fewer-babies#ch5` → `why-housing-costs-so-much#ch5`: demographic-transition → housing-demand-demographics
+
+## 人口为什么会变少、变老 / Why Populations Shrink and Age → 老大、老二、老三，性格真的不一样吗？ / Does Birth Order Affect Personality?
+
+- `why-fewer-babies#ch6` → `does-birth-order-shape-personality#ch8`: ? → only-child-stereotype
 
 ## 人口为什么会变少、变老 / Why Populations Shrink and Age → 国家会破产吗 / Can a Country Go Bankrupt?
 

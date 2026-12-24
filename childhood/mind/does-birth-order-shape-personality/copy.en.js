@@ -324,11 +324,13 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Childhood & Parenting",
   "site.crumb.sub": "How Children Think and Feel",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../parenting/discipline-that-works/\">Discipline: What Actually Works</a>: <a href=\"../../parenting/discipline-that-works/#ch5\">its chapter 5</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.2": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>: <a href=\"../../../philosophy/reasoning/how-science-decides/#ch1\">its chapter 1</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.3": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>: <a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch1\">its chapter 1</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.4": "<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/\">Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things</a>: <a href=\"../../../psychology/cognition/why-we-believe-wrong-things/#ch1\">its chapter 1</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.5": "<a href=\"../../../psychology/individual/what-tests-measure/\">What Do IQ, Big Five and MBTI Tests Actually Measure?</a>: <a href=\"../../../psychology/individual/what-tests-measure/#ch8\">its chapter 8</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.6": "<a href=\"../../../society/population/why-fewer-babies/\">Why Populations Shrink and Age</a>: <a href=\"../../../society/population/why-fewer-babies/#ch6\">its chapter 6</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../psychology/individual/what-tests-measure/\">What Do IQ, Big Five and MBTI Tests Actually Measure?</a>",
-  "site.rel.2": "<a href=\"../../parenting/discipline-that-works/\">Discipline: What Actually Works</a>",
-  "site.rel.3": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>",
-  "site.rel.4": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>",
-  "site.rel.5": "<a href=\"../../../society/population/why-fewer-babies/\">Why Populations Shrink and Age</a>",
-  "site.rel.6": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>"
+  "site.rel.1": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>"
 };

@@ -382,13 +382,15 @@ window.ESSAY_COPY.zh = {
   "site.crumb.aria": "页面位置",
   "site.crumb.home": "首页",
   "site.crumb.cat": "艺术",
+  "site.crumb.sub": "工艺",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../colour/how-paint-colours-mix/\">什么颜色加什么颜色等于紫色、棕色？</a>：<a href=\"../../colour/how-paint-colours-mix/#ch2\">该文第 2 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.2": "<a href=\"../../../chemistry/matter/what-plastic-is/\">塑料是什么做的，瓶底的数字是什么意思</a>：<a href=\"../../../chemistry/matter/what-plastic-is/#ch4\">该文第 4 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.3": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch8\">该文第 8 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.4": "<a href=\"../../../earth/geo/how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>：<a href=\"../../../earth/geo/how-rocks-form/#ch4\">该文第 4 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.5": "<a href=\"../../../engineering/materials/why-concrete-hardens/\">混凝土为什么会变硬，为什么又会开裂？</a>：<a href=\"../../../engineering/materials/why-concrete-hardens/#ch2\">该文第 2 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../earth/geo/how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>",
-  "site.rel.2": "<a href=\"../../../engineering/materials/why-concrete-hardens/\">混凝土为什么会变硬，为什么又会开裂？</a>",
-  "site.rel.3": "<a href=\"../../../chemistry/matter/what-plastic-is/\">塑料是什么做的，瓶底的数字是什么意思</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>",
-  "site.rel.5": "<a href=\"../../../physics/optics/why-the-sky-is-blue/\">天为什么是蓝的</a>",
-  "site.rel.6": "<a href=\"../../colour/how-paint-colours-mix/\">什么颜色加什么颜色等于紫色、棕色？</a>",
-  "site.rel.7": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>",
-  "site.rel.8": "<a href=\"../../../history/economy/how-money-changed-shape/\">货币的起源：从贝壳、金本位到今天的钱</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>",
+  "site.rel.2": "<a href=\"../../../physics/optics/why-the-sky-is-blue/\">天为什么是蓝的</a>",
+  "site.rel.3": "<a href=\"../../../history/economy/how-money-changed-shape/\">货币的起源：从贝壳、金本位到今天的钱</a>"
 };

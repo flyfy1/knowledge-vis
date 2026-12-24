@@ -38,15 +38,56 @@
    "anchor": "ch2"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-paint-colours-mix",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "what-plastic-is",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "which-way-reactions-go",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-rocks-form",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-concrete-hardens",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
  "related": [
-  "how-rocks-form",
-  "why-concrete-hardens",
-  "what-plastic-is",
   "materials-science",
   "why-the-sky-is-blue",
-  "how-paint-colours-mix",
-  "which-way-reactions-go",
   "how-money-changed-shape"
  ],
  "bindings": [

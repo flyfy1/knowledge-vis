@@ -13,6 +13,11 @@
    "anchor": "mod"
   },
   {
+   "from": "ch3.limit",
+   "to": "why-you-cannot-divide-by-zero",
+   "anchor": "ch10"
+  },
+  {
    "from": "ch4.p1",
    "to": "how-gravity-bends-time",
    "anchor": "ch6"
@@ -73,15 +78,64 @@
    "anchor": "ch9"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-computers-cannot-compute",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "kepler-orbits",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "polygon-angles",
+   "links": [
+    {
+     "from": "step6",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-arguments-work",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "how-science-decides",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "how-gravity-bends-time",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
  "related": [
-  "why-achilles-catches-the-tortoise",
-  "polygon-angles",
-  "how-gravity-bends-time",
-  "what-computers-cannot-compute",
-  "how-arguments-work",
-  "how-science-decides",
-  "kepler-orbits"
+  "why-achilles-catches-the-tortoise"
  ],
  "bindings": [
   "ch3.id",

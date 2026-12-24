@@ -356,6 +356,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.4": "<a href=\"../negative-numbers/\">负数 · 0 以下的世界</a>：<a href=\"../negative-numbers/#step3\">该课第 3 步</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.bl.5": "<a href=\"../../calculus/derivative/\">导数 · 把平均压成此刻</a>：<a href=\"../../calculus/derivative/#step1\">该课第 1 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.6": "<a href=\"../../geometry/trigonometry/\">单位圆：sin、cos、tan 的定义、数值表与图像</a>：<a href=\"../../geometry/trigonometry/#step4\">该课第 4 步</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.7": "<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/\">数学是发明的还是发现的？</a>：<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch3\">该文第 3 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/division-remainder/\">除法与余数 · 分不完的那一点</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/limits-epsilon/\">极限与 ε–δ · 你说多近，我就能多近</a>",

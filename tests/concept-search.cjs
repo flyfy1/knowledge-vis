@@ -2325,6 +2325,58 @@ chapters.push(
   ['书画鉴定', 'Chinese painting connoisseurship', FAKES + '#ch9'],
   ['AI 鉴定名画', 'can AI detect fake art', FAKES + '#ch10'],
 );
+// does-birth-order-shape-personality (2026-12-24, childhood/mind).
+const BIRTHORDER = 'childhood/mind/does-birth-order-shape-personality/';
+chapters.push(
+  ['年龄和排行混淆', 'are firstborns more responsible', BIRTHORDER + '#ch3'],
+  ['兄弟姐妹对照', 'sibling comparison design', BIRTHORDER + '#ch4'],
+  ['排行和性格', 'firstborn personality', BIRTHORDER + '#ch5'],
+  ['出生顺序和智商', 'are firstborns smarter', BIRTHORDER + '#ch6'],
+  ['独生子女自私吗', 'only child syndrome', BIRTHORDER + '#ch8'],
+  ['出生顺序 最新研究', 'birth order research 2026', BIRTHORDER + '#ch10'],
+);
+// how-porcelain-is-made (2026-12-24, arts/craft).
+const PORCELAIN = 'arts/craft/how-porcelain-is-made/';
+chapters.push(
+  ['泥烧了为什么变硬', 'what happens to clay in the kiln', PORCELAIN + '#ch4'],
+  ['长石的作用', 'what does feldspar do in porcelain', PORCELAIN + '#ch5'],
+  ['陶瓷收缩率', 'why does clay shrink when fired', PORCELAIN + '#ch6'],
+  ['瓷器为什么透光', 'why is porcelain translucent', PORCELAIN + '#ch7'],
+  ['开片', 'why does glaze crack', PORCELAIN + '#ch8'],
+  ['青瓷为什么是青色', 'why is celadon green', PORCELAIN + '#ch9'],
+  ['瓷器起源之争', 'origin of porcelain debate', PORCELAIN + '#ch12'],
+);
+// how-children-learn-to-count (2026-12-24, childhood/learning).
+const COUNTING = 'childhood/learning/how-children-learn-to-count/';
+chapters.push(
+  ['一眼看出几个', 'subitising', COUNTING + '#ch2'],
+  ['婴儿有数感吗', 'can babies count', COUNTING + '#ch3'],
+  ['给我几个任务', 'knower levels', COUNTING + '#ch4'],
+  ['基数原则', 'counting principles', COUNTING + '#ch5'],
+  ['中文数字好学吗', 'why is eleven not oneteen', COUNTING + '#ch6'],
+  ['孩子算数数手指', 'should kids count on their fingers', COUNTING + '#ch7'],
+  ['儿童数概念研究前沿', 'early number research', COUNTING + '#ch10'],
+);
+// how-brunelleschis-dome-was-built (2026-12-24, arts/architecture).
+const FLORENCEDOME = 'arts/architecture/how-brunelleschis-dome-was-built/';
+chapters.push(
+  ['无拱架施工', 'dome without centering', FLORENCEDOME + '#ch3'],
+  ['人字形砌砖', 'spinapesce', FLORENCEDOME + '#ch5'],
+  ['双层壳穹顶', 'double dome', FLORENCEDOME + '#ch6'],
+  ['穹顶推力', 'hoop tension', FLORENCEDOME + '#ch7'],
+  ['穹顶裂缝监测', 'florence dome cracks', FLORENCEDOME + '#ch10'],
+);
+// is-math-invented-or-discovered (2026-12-24, philosophy/reasoning).
+const MATHREAL = 'philosophy/reasoning/is-math-invented-or-discovered/';
+chapters.push(
+  ['公理和定理的区别', 'what is an axiom', MATHREAL + '#ch3'],
+  ['球面三角形内角和', 'triangle with angles more than 180 degrees', MATHREAL + '#ch4'],
+  ['连续统假设', 'continuum hypothesis', MATHREAL + '#ch5'],
+  ['数存在吗', 'do numbers exist', MATHREAL + '#ch7'],
+  ['不可或缺论证', 'Benacerraf problem', MATHREAL + '#ch8'],
+  ['数学为什么有用', 'why does math work', MATHREAL + '#ch9'],
+  ['机器证明算不算证明', 'computer-checked proof', MATHREAL + '#ch11'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2796,6 +2848,31 @@ for (const q of ['为什么记不得小时候的事', 'why can\'t we remember be
 for (const q of ['假画是怎么鉴定出来的', 'how are art forgeries detected', '假画', 'how are fake paintings caught']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === FAKES, `"${q}" opens the page ${FAKES} itself (got ${hit && hit.href})`);
+}
+// does-birth-order-shape-personality: the question of the whole page opens the page itself.
+for (const q of ['出生顺序影响性格吗', 'does birth order affect personality', '老大老二性格真的不一样吗', 'does birth order matter']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === BIRTHORDER, `"${q}" opens the page ${BIRTHORDER} itself (got ${hit && hit.href})`);
+}
+// how-porcelain-is-made: the question of the whole page opens the page itself.
+for (const q of ['瓷器是怎么做的', 'how is porcelain made', '陶和瓷的区别', 'difference between pottery and porcelain']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === PORCELAIN, `"${q}" opens the page ${PORCELAIN} itself (got ${hit && hit.href})`);
+}
+// how-children-learn-to-count: the question of the whole page opens the page itself.
+for (const q of ['孩子怎么学会数数', 'how do children learn to count', '怎么教孩子数数', 'how to teach a child to count']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === COUNTING, `"${q}" opens the page ${COUNTING} itself (got ${hit && hit.href})`);
+}
+// how-brunelleschis-dome-was-built: the question of the whole page opens the page itself.
+for (const q of ['佛罗伦萨大教堂穹顶是怎么建的', 'how was Brunelleschi\'s dome built', '圣母百花大教堂穹顶怎么建成的', 'how was the florence dome built']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === FLORENCEDOME, `"${q}" opens the page ${FLORENCEDOME} itself (got ${hit && hit.href})`);
+}
+// is-math-invented-or-discovered: the question of the whole page opens the page itself.
+for (const q of ['数学是发明的还是发现的', 'is math invented or discovered', '数学是发现还是发明', 'was math invented or discovered']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === MATHREAL, `"${q}" opens the page ${MATHREAL} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

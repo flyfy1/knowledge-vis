@@ -78,15 +78,48 @@
    "anchor": "ch1"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-children-learn-to-talk",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-children-draw-that-way",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "place-value",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "signal-detection",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
  "related": [
   "memory-attention",
-  "signal-detection",
   "binomial-normal",
-  "how-children-learn-to-talk",
   "bayes-updating",
-  "why-children-draw-that-way",
-  "place-value",
   "discipline-that-works"
  ],
  "bindings": [

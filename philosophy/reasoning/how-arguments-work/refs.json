@@ -78,6 +78,11 @@
    "anchor": "ch9"
   },
   {
+   "from": "ch10.limit",
+   "to": "is-math-invented-or-discovered",
+   "anchor": "ch11"
+  },
+  {
    "from": "ch11.q5",
    "to": "numbers-lie",
    "anchor": "c10"

@@ -13,6 +13,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch1.limit",
+   "to": "does-birth-order-shape-personality",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch2.limit",
    "to": "how-arguments-work",
    "anchor": "ch3"
@@ -109,6 +114,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "does-birth-order-shape-personality",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    }
+   ]
+  },
   {
    "from": "will-anyone-want-it",
    "links": [

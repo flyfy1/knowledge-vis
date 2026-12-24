@@ -344,13 +344,14 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "儿童成长与养育",
   "site.crumb.sub": "语言、画画与玩",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../how-children-learn-to-talk/\">孩子是怎么学会说话的</a>：<a href=\"../how-children-learn-to-talk/#ch7\">该文第 7 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.2": "<a href=\"../why-children-draw-that-way/\">孩子的画为什么是那个样子？</a>：<a href=\"../why-children-draw-that-way/#ch4\">该文第 4 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.3": "<a href=\"../../../math/arithmetic/place-value/\">位值与计数器 · 满十进一</a>：<a href=\"../../../math/arithmetic/place-value/#step1\">该课第 1 步</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.4": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>：<a href=\"../../../psychology/cognition/signal-detection/#step3\">该课第 3 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/memory-attention/\">心理与认知 · 注意、记忆与干扰</a>",
-  "site.rel.2": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/binomial-normal/\">二项分布到正态 · 钉板上长出的钟形</a>",
-  "site.rel.4": "<a href=\"../how-children-learn-to-talk/\">孩子是怎么学会说话的</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
-  "site.rel.6": "<a href=\"../why-children-draw-that-way/\">孩子的画为什么是那个样子？</a>",
-  "site.rel.7": "<a href=\"../../../variants/claude-code/place-value/\">位值与计数器 · 满十进一</a>",
-  "site.rel.8": "<a href=\"../../parenting/discipline-that-works/\">管教：什么真的管用</a>"
+  "site.rel.2": "<a href=\"../../../variants/claude-code/binomial-normal/\">二项分布到正态 · 钉板上长出的钟形</a>",
+  "site.rel.3": "<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
+  "site.rel.4": "<a href=\"../../parenting/discipline-that-works/\">管教：什么真的管用</a>"
 };

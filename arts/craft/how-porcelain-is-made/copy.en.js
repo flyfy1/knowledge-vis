@@ -382,13 +382,15 @@ window.ESSAY_COPY.en = {
   "site.crumb.aria": "Breadcrumb",
   "site.crumb.home": "Home",
   "site.crumb.cat": "Arts",
+  "site.crumb.sub": "Craft",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../colour/how-paint-colours-mix/\">What Colors Make Brown or Purple?</a>: <a href=\"../../colour/how-paint-colours-mix/#ch2\">its chapter 2</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.2": "<a href=\"../../../chemistry/matter/what-plastic-is/\">What Is Plastic Made Of, and What Do the Recycling Numbers Mean?</a>: <a href=\"../../../chemistry/matter/what-plastic-is/#ch4\">its chapter 4</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.3": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch8\">its chapter 8</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.4": "<a href=\"../../../earth/geo/how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>: <a href=\"../../../earth/geo/how-rocks-form/#ch4\">its chapter 4</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.5": "<a href=\"../../../engineering/materials/why-concrete-hardens/\">Why Does Concrete Harden, and Why Does It Crack?</a>: <a href=\"../../../engineering/materials/why-concrete-hardens/#ch2\">its chapter 2</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../earth/geo/how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>",
-  "site.rel.2": "<a href=\"../../../engineering/materials/why-concrete-hardens/\">Why Does Concrete Harden, and Why Does It Crack?</a>",
-  "site.rel.3": "<a href=\"../../../chemistry/matter/what-plastic-is/\">What Is Plastic Made Of, and What Do the Recycling Numbers Mean?</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/materials-science/\">Materials Science · When Stress Becomes Fracture</a>",
-  "site.rel.5": "<a href=\"../../../physics/optics/why-the-sky-is-blue/\">Why Is the Sky Blue?</a>",
-  "site.rel.6": "<a href=\"../../colour/how-paint-colours-mix/\">What Colors Make Brown or Purple?</a>",
-  "site.rel.7": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>",
-  "site.rel.8": "<a href=\"../../../history/economy/how-money-changed-shape/\">The History of Money: From Barter Myth to Gold Standard to Bank Money</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/materials-science/\">Materials Science · When Stress Becomes Fracture</a>",
+  "site.rel.2": "<a href=\"../../../physics/optics/why-the-sky-is-blue/\">Why Is the Sky Blue?</a>",
+  "site.rel.3": "<a href=\"../../../history/economy/how-money-changed-shape/\">The History of Money: From Barter Myth to Gold Standard to Bank Money</a>"
 };

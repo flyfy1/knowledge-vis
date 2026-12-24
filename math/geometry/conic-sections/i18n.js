@@ -211,7 +211,8 @@ const STR = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../arts/visual/how-paper-folds/\">一张纸最多能对折几次：折纸里的数学</a>：<a href=\"../../../arts/visual/how-paper-folds/#ch8\">该文第 8 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.2": "<a href=\"../../../earth/astronomy/kepler-orbits/\">开普勒三定律：椭圆轨道、面积、周期公式与算例</a>：<a href=\"../../../earth/astronomy/kepler-orbits/#step0\">该课第 0 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../earth/astronomy/kepler-orbits/#step9\">该课第 9 步</a>；<a href=\"../../../earth/astronomy/kepler-orbits/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.4": "<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/\">数学是发明的还是发现的？</a>：<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch9\">该文第 9 章</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -423,7 +424,8 @@ const STR = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../arts/visual/how-paper-folds/\">How Many Times Can You Fold a Piece of Paper? The Math of Origami</a>: <a href=\"../../../arts/visual/how-paper-folds/#ch8\">its chapter 8</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.2": "<a href=\"../../../earth/astronomy/kepler-orbits/\">Kepler Orbits: Kepler’s Three Laws with Worked Examples</a>: <a href=\"../../../earth/astronomy/kepler-orbits/#step0\">its step 0</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../earth/astronomy/kepler-orbits/#step9\">its step 9</a>; <a href=\"../../../earth/astronomy/kepler-orbits/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.4": "<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/\">Is Math Invented or Discovered?</a>: <a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch9\">its chapter 9</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let currentLang = 'en';

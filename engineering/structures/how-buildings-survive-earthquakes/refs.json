@@ -85,6 +85,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-brunelleschis-dome-was-built",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "seismic-waves",
    "links": [
     {

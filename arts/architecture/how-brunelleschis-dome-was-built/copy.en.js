@@ -294,8 +294,13 @@ window.ESSAY_COPY.en = {
   "site.crumb.aria": "Breadcrumb",
   "site.crumb.home": "Home",
   "site.crumb.cat": "Arts",
+  "site.crumb.sub": "Architecture",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../visual/how-perspective-works/\">How Does Perspective Work?</a>: <a href=\"../../visual/how-perspective-works/#ch1\">its chapter 1</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.2": "<a href=\"../../../engineering/materials/why-concrete-hardens/\">Why Does Concrete Harden, and Why Does It Crack?</a>: <a href=\"../../../engineering/materials/why-concrete-hardens/#ch9\">its chapter 9</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch4\">its chapter 4</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.4": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour</a>: <a href=\"../../../history/technology/how-the-pyramids-were-built/#ch9\">its chapter 9</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.5": "<a href=\"../../../physics/mechanics/lever-pulley/\">Levers & Pulleys · Move the Fulcrum, Feel the Trade</a>: <a href=\"../../../physics/mechanics/lever-pulley/#step2\">its step 2</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>",
-  "site.rel.2": "<a href=\"../../../engineering/materials/why-concrete-hardens/\">Why Does Concrete Harden, and Why Does It Crack?</a>",
-  "site.rel.3": "<a href=\"../../../engineering/structures/how-buildings-survive-earthquakes/\">How Do Buildings Withstand Earthquakes?</a>"
+  "site.rel.1": "<a href=\"../../../engineering/structures/how-buildings-survive-earthquakes/\">How Do Buildings Withstand Earthquakes?</a>"
 };

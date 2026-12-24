@@ -344,13 +344,14 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Childhood & Parenting",
   "site.crumb.sub": "Language, Drawing and Play",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../how-children-learn-to-talk/\">How Children Learn to Talk</a>: <a href=\"../how-children-learn-to-talk/#ch7\">its chapter 7</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.2": "<a href=\"../why-children-draw-that-way/\">Why Do Children Draw That Way?</a>: <a href=\"../why-children-draw-that-way/#ch4\">its chapter 4</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.3": "<a href=\"../../../math/arithmetic/place-value/\">Place Value & the Counting Frame · Ten Makes One</a>: <a href=\"../../../math/arithmetic/place-value/#step1\">its step 1</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.4": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>: <a href=\"../../../psychology/cognition/signal-detection/#step3\">its step 3</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/memory-attention/\">Psychology & Cognition · Attention, Memory & Interference</a>",
-  "site.rel.2": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/binomial-normal/\">Binomial to Normal · The Bell Curve Growing on a Pegboard</a>",
-  "site.rel.4": "<a href=\"../how-children-learn-to-talk/\">How Children Learn to Talk</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>",
-  "site.rel.6": "<a href=\"../why-children-draw-that-way/\">Why Do Children Draw That Way?</a>",
-  "site.rel.7": "<a href=\"../../../variants/claude-code/place-value/\">Place Value & the Counting Frame · Ten Makes One</a>",
-  "site.rel.8": "<a href=\"../../parenting/discipline-that-works/\">Discipline: What Actually Works</a>"
+  "site.rel.2": "<a href=\"../../../variants/claude-code/binomial-normal/\">Binomial to Normal · The Bell Curve Growing on a Pegboard</a>",
+  "site.rel.3": "<a href=\"../../../variants/claude-code/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>",
+  "site.rel.4": "<a href=\"../../parenting/discipline-that-works/\">Discipline: What Actually Works</a>"
 };
