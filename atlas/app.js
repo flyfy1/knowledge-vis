@@ -316,7 +316,8 @@
     document.documentElement.lang=lang==='zh'?'zh-CN':'en';
     document.querySelectorAll('[data-i18n]').forEach(e=>{const zh=e.dataset.i18nZh,en=e.dataset.i18nEn;e.textContent=(lang==='zh'&&zh)?zh:(lang==='en'&&en)?en:t(e.dataset.i18n);});
     const heroTitle=document.querySelector('[data-i18n="title"]'),heroEyebrow=document.querySelector('[data-i18n="eyebrow"]');
-    document.title=t('docTitle')||((heroTitle?heroTitle.textContent:t('title'))+' · '+(heroEyebrow?heroEyebrow.textContent:t('eyebrow')));
+    const ownDocTitle=lang==='zh'?document.documentElement.dataset.docTitleZh:document.documentElement.dataset.docTitleEn;
+    document.title=ownDocTitle||(document.documentElement.dataset.atlas==='main'?t('docTitle'):'')||((heroTitle?heroTitle.textContent:t('title'))+' · '+(heroEyebrow?heroEyebrow.textContent:t('eyebrow')));
     document.querySelectorAll('[data-lang]').forEach(e=>e.setAttribute('aria-pressed',String(e.dataset.lang===lang)));
     $('counts').textContent=t('counts').replace('{n}',D.nodes.length).replace('{e}',D.edges.length).replace('{g}',D.groups.length).replace('{p}',new Set(D.nodes.flatMap(n=>(n.lessons||[]).map(l=>l.slug))).size);
     const searchEl=$('search');searchEl.placeholder=(lang==='zh'&&searchEl.dataset.placeholderZh)?searchEl.dataset.placeholderZh:(lang==='en'&&searchEl.dataset.placeholderEn)?searchEl.dataset.placeholderEn:t('placeholder');$('search').value=state.q;$('group').value=state.group;

@@ -374,7 +374,7 @@ window.ESSAY_COPY.en = {
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../how-containers-isolate-a-process/\">How Containers Isolate a Process</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/distributed-systems/\">Distributed Systems · How Replicas Behave Like One Value</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>",
+  "site.rel.3": "<a href=\"../../../signal/control/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>",
   "site.rel.4": "<a href=\"../how-react-updates-the-dom/\">How React Updates the DOM</a>",
   "site.rel.5": "<a href=\"../how-nginx-handles-ten-thousand-connections/\">How Nginx Handles Ten Thousand Connections</a>"
 };

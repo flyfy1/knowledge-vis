@@ -1,6 +1,8 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-atlas="main">
 <head>
+  <!-- data-atlas="main" on <html>: app.js is shared with investment/atlas/, and only this map's title is the
+       searched one it carries (docTitle). Another map says its own in data-doc-title-zh / data-doc-title-en. -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Knowledge Map: Look Up a Concept and See How It Connects</title>
@@ -9,7 +11,7 @@
   <link rel="stylesheet" href="style.css?v=0ab068f6">
   <link rel="stylesheet" href="galaxy/entry.css?v=de5a24a2">
   <!-- Up-front index only; details/<region>.*.js load on demand (specs/atlas-search-index.md). data.js/questions.js are the complete graph for the galaxy and tools. -->
-  <script defer src="atlas-index.js?v=b87d570d"></script>
+  <script defer src="atlas-index.js?v=49537520"></script>
   <!-- Titles of the default concept's region in the reader's language, ordered right after the index (format v5). A link to another concept (?node=, ?lesson=, ?trail=) lets app.js load the regions it shows. Region and hashes are written by scripts/build-atlas-data.cjs. Language precedence as app.js: ?lang=, then localStorage, then navigator.language. -->
   <script>(function(){var h=/*atlas-title-hashes*/{"region":"waves","zh":"12a1b657b2","en":"b3d2a82621"},l=null,p=null,q=null;try{q=new URLSearchParams(location.search);p=q.get('lang')}catch(e){}if(q&&(q.get('node')||q.get('lesson')||q.get('trail')))return;try{l=localStorage.getItem('knowledge-lang')}catch(e){}if(p==='zh'||p==='en')l=p;if(l!=='zh'&&l!=='en')l=(navigator.language||'').toLowerCase().indexOf('zh')===0?'zh':'en';document.write('<script defer src="details/titles.'+l+'.'+h.region+'.js?v='+h[l]+'"><\/script>')})();</script>
   <script defer src="../search/concept-search.js?v=20261225-84149d3a1"></script>
@@ -19,7 +21,7 @@
   <link rel="stylesheet" href="response-bridge.css?v=5a2d53fa">
   <script defer src="response-model.js?v=1d82a3ef"></script>
   <script defer src="response-bridge.js?v=72d17ebf"></script>
-  <script defer src="app.js?v=4368e626"></script>
+  <script defer src="app.js?v=b8f8e364"></script>
 <link rel="stylesheet" href="../page-provenance.css?v=a0991b31aabc">
 <link rel="stylesheet" href="../site-nav.css?v=sn-20261224b">
 </head>

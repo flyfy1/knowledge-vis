@@ -82,6 +82,15 @@
    ]
   },
   {
+   "from": "inverted-pendulum",
+   "links": [
+    {
+     "from": "step4",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "kalman",
    "links": [
     {

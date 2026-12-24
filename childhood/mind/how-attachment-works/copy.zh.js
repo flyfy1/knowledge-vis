@@ -421,7 +421,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.5": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：<a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch6\">该文第 6 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/natural-selection/\">自然选择 · 胡椒蛾的颜色为什么翻转</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>",
+  "site.rel.2": "<a href=\"../../../signal/control/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/pid-control/\">反馈控制 · 先看差多少，再决定推多少</a>",
   "site.rel.4": "<a href=\"../../../biology/body/body-in-balance/\">身体是怎么稳住的</a>",
   "site.rel.5": "<a href=\"../../../variants/claude-code/regression-correlation/\">回归与相关 · 散点云里拉一条最贴的线</a>",

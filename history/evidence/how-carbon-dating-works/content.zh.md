@@ -504,16 +504,16 @@ toc: 核试验、煤和新曲线
 
 ::: diagram dg-bomb keys=dg.bomb
 cap: 图 10  空气里的碳 14 比工业化以前多出或少掉多少。蓝点是 2020 年一篇综述给出的数值，点与点之间的线是示意。
-aria: 曲线从 1850 年的 0 缓慢降到 1950 年的负 2%，然后猛升，1964 到 1965 年达到约正 84%，之后逐渐回落，2018 年约正 1.5%。
+aria: 曲线从 1850 年的 0 缓慢降到 1950 年的负 2%，然后猛升，1964 到 1965 年达到约正 84%，之后逐渐回落，2015 年约正 1.5%。
 y: 比工业化前多出
 peak: 1964–65 年：+84%
 coal: 煤：−2%
-now: 2018 年：+1.5%
+now: 2015 年：+1.5%
 :::
 
 这一上一下很有用。牙釉质长好之后不再换碳，里面的碳 14 就是长牙那年空气的样子。2005 年，瑞典的科斯蒂·斯波尔丁（Kirsty Spalding）等人用它推算人的出生年份，平均误差约 1.6 年 <span class="tag ob">量到的</span>，并提出可以帮法医辨认遗体。同一批人又用它问：心肌细胞是一辈子不换吗？答案是换，但很慢，25 岁时一年约 1%，75 岁时约 0.45% <span class="tag as">只读摘要</span>。它也能揭穿假古董：1960 年代以后的颜料或亚麻，碳 14 会高得藏不住。
 
-这个戳正在失效。到 2018 年，空气只比工业化前高大约 1.5%，还在往下掉。继续大量烧化石燃料的话，2020 年的一项推算说，到本世纪末会低 23% 以上，那时一件新衣服测出来会像 {=ch10.high} 年前的东西 <span class="tag mo">算出来的</span>。只看碳 14，将分不清新 T 恤和古罗马的袍子。
+这个戳正在失效。到 2015 年，空气只比工业化前高大约 1.5%；在瑞士的少女峰，从 2020 年起，年平均值已经低于标准 <span class="tag ob">量到的</span>。继续大量烧化石燃料的话，2020 年的一项推算说，到本世纪末会低 23% 以上，那时一件新衣服测出来会像 {=ch10.high} 年前的东西 <span class="tag mo">算出来的</span>。只看碳 14，将分不清新 T 恤和古罗马的袍子。
 
 **现在的前沿在哪。**公元 774 到 775 年，空气里的碳 14 一年里突然跳高，据认为是一次极强的太阳风暴；993 年还有一次小一些的。这种尖峰叫三宅事件，得名于最早报告它们的三宅芙沙（Fusa Miyake）等人的工作，它让第 6 章那样精确到年的断代成为可能，大家正在逐年重测树轮，找更多的尖峰。2026 年 9 月，编曲线的几位专家发表文章，讨论下一版 IntCal 该怎么做，并说计划在一年之内发布 <span class="tag as">只读摘要</span>。有一个老难题也在等更细的曲线：爱琴海锡拉岛的大火山是哪年喷发的，碳 14 和一部分考古证据长期对不上。逐年测过的树轮让两边近了一些，还没有定论 <span class="tag di">还在争</span>。
 
@@ -568,7 +568,7 @@ e2: 用哪条曲线、哪个程序
 下次有人告诉你某件东西“碳 14 测过，三千年”，可以先问一句：测的是它身上的哪一块？ {#sum .sum}
 
 ::: footer
-**来源。**方法与约定：W. Libby，诺贝尔演讲（1960）；E. Anderson、W. Libby、S. Weinhouse、A. Reid、A. Kirshenbaum、A. Grosse，《物理评论》（1947，摘要）；M. Stuiver 与 H. Polach（1977）；牛津大学放射性碳实验室；伍兹霍尔 NOSAMS 实验室；H. Godwin，《自然》（1962，摘要）；W. Kutschera（2019，摘要）。校准：P. Reimer 等，IntCal20（2020）；T. Heaton 等，Marine20（2020）与《科学》综述（2021）；P. Reimer，校准史（2022）；A. de Jong 等，《自然》（1979，摘要）；T. Heaton 等（2026，摘要）。奥茨：G. Bonani 等（1994，摘要）；W. Rom 等（1999，摘要）。中国：刘克新等（2020）；李润权（Yun Kuen Lee，2002，摘要）；夏含夷（E. Shaughnessy，2023，李学勤的话也引自这篇）；刘斌等（2017，摘要）；张海伟等，《科学进展》（2021）。维京人：M. Kuitems 等，《自然》（2021）；C. Jarman 等（2018）。淡水：M. Keith 与 G. Anderson（1963，摘要）；B. Philippsen（2013，摘要）。污染：R. Taylor 与 J. Southon（2012）。裹尸布：P. Damon 等，《自然》（1989）；R. Freer-Waters 与 A. Jull（2010，摘要）；T. Casabianca 等（2019，摘要）；L. De Caro 等（2022，摘要）；R. Freer-Waters 与 A. Jull，《npj 遗产科学》（2026）；英国都灵裹尸布学会 2026 年 4 月 22 日的帖文，见 shroud.com 2026 年春季汇编。恐龙骨：E. Saitta 等，《eLife》（2019）。别的钟：E. Rhodes（2011，摘要）；A. Murray 等（2021，摘要）；T. Pollard 等（2025）；D. Hoffmann 等与 L. Slimak 等（2018，摘要）。核试验与化石燃料：Q. Hua 等（2022）；H. Graven 等（2020）；K. Spalding 等，《自然》（2005）；O. Bergmann 等，《科学》（2009，摘要）。带链接的完整清单在本页源文件夹的 BRIEF.md 里。
+**来源。**方法与约定：W. Libby，诺贝尔演讲（1960）；E. Anderson、W. Libby、S. Weinhouse、A. Reid、A. Kirshenbaum、A. Grosse，《物理评论》（1947，摘要）；M. Stuiver 与 H. Polach（1977）；牛津大学放射性碳实验室；伍兹霍尔 NOSAMS 实验室；H. Godwin，《自然》（1962，摘要）；W. Kutschera（2019，摘要）。校准：P. Reimer 等，IntCal20（2020）；T. Heaton 等，Marine20（2020）与《科学》综述（2021）；P. Reimer，校准史（2022）；A. de Jong 等，《自然》（1979，摘要）；T. Heaton 等（2026，摘要）。奥茨：G. Bonani 等（1994，摘要）；W. Rom 等（1999，摘要）。中国：刘克新等（2020）；李润权（Yun Kuen Lee，2002，摘要）；夏含夷（E. Shaughnessy，2023，李学勤的话也引自这篇）；刘斌等（2017，摘要）；张海伟等，《科学进展》（2021）。维京人：M. Kuitems 等，《自然》（2021）；C. Jarman 等（2018）。淡水：M. Keith 与 G. Anderson（1963，摘要）；B. Philippsen（2013，摘要）。污染：R. Taylor 与 J. Southon（2012）。裹尸布：P. Damon 等，《自然》（1989）；R. Freer-Waters 与 A. Jull（2010，摘要）；T. Casabianca 等（2019，摘要）；L. De Caro 等（2022，摘要）；R. Freer-Waters 与 A. Jull，《npj 遗产科学》（2026）；英国都灵裹尸布学会 2026 年 4 月 22 日的帖文，见 shroud.com 2026 年春季汇编。恐龙骨：E. Saitta 等，《eLife》（2019）。别的钟：E. Rhodes（2011，摘要）；A. Murray 等（2021，摘要）；T. Pollard 等（2025）；D. Hoffmann 等与 L. Slimak 等（2018，摘要）。核试验与化石燃料：Q. Hua 等（2022）；H. Graven 等（2020）；少女峰的年平均值：T. Laemmel 等，EGUsphere 预印本（2026，表 2，ICOS 数据）；K. Spalding 等，《自然》（2005）；O. Bergmann 等，《科学》（2009，摘要）。带链接的完整清单在本页源文件夹的 BRIEF.md 里。
 
 **校准曲线。**模型和图 4、图 6 用的是 IntCal20（Reimer 等，2020，《Radiocarbon》62 卷 725–757 页，<a class="xlink" href="https://doi.org/10.1017/RDC.2020.41" rel="noopener">doi.org/10.1017/RDC.2020.41</a>），按<a class="xlink" href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">知识共享署名 4.0 许可（CC BY 4.0）</a>使用。本页作了改动：9,501 行全部保留，数值不变，只去掉碳 14 含量的两列，行与行之间按直线连接。显示时，相隔不到 5 年的几段并成一段，不到 0.5% 的不列出。
 

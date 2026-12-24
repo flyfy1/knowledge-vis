@@ -47,6 +47,19 @@
    ]
   },
   {
+   "from": "cosmology-expansion",
+   "links": [
+    {
+     "from": "step2",
+     "to": "step1"
+    },
+    {
+     "from": "step6",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "why-some-countries-got-rich",
    "links": [
     {
