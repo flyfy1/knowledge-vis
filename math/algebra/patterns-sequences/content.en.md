@@ -147,6 +147,7 @@ tot7l: "Backwards: how many sticks do I have?"
 :::
 
 ::: strings
+r7one: "n = 1: 1 stick on the far left, and the 1 shape brings {per}: 1 + {per} × 1 = {s} sticks."
 r7: "n = {n}: 1 stick on the far left, and each of the {n} shapes brings {per}: 1 + {per} × {n} = {s} sticks."
 r7ask: "Type a number of sticks to see how many shapes it makes."
 r7fit: "{t} sticks: ({t} − 1) ÷ {per} = {n}. That makes exactly {n} in a row, with none left over."

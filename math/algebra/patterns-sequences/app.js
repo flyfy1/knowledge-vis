@@ -72,7 +72,7 @@ function cross(ctx, v, seat, color, alpha = 1) {
 /* ---------- small bar chart with a "+k" row ---------- */
 // values: array for x = first..; shows bars, a row of increments above, ticks on the left.
 function barChart(ctx, rect, values, o) {
-  const P = { l: rect.L + 30, r: rect.R - 6, t: rect.T + 34, b: rect.B - 20 }, n = o.slots;
+  const P = { l: rect.L + 30, r: rect.R - 6, t: rect.T + 42, b: rect.B - 20 }, n = o.slots;
   const step = (P.r - P.l) / n, bw = Math.min(30, step * 0.56), yMax = o.yMax;
   const y = v => P.b - v / yMax * (P.b - P.t), x = i => P.l + step * (i + 0.5);
   ctx.save(); ctx.font = '11px system-ui,sans-serif'; ctx.fillStyle = C.muted; ctx.lineWidth = 1;
@@ -271,7 +271,7 @@ function draw7() {
     ctx.beginPath(); ctx.moveTo(v.X(A[0]), v.Y(A[1])); ctx.lineTo(v.X(B[0]), v.Y(B[1])); ctx.stroke();
   });
   ctx.restore();
-  $('r7').textContent = t('r7', { n, per, s: list.length });
+  $('r7').textContent = t(n === 1 ? 'r7one' : 'r7', { n, per, s: list.length });
   const raw = $('tot7').value.trim(), T = Math.round(Number(raw));
   if (raw === '' || !(T >= 1 && T <= 9999)) { $('r7b').textContent = t('r7ask'); return; }
   const b = M.shapesFrom(s7.shape, T);
