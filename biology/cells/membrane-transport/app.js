@@ -19,7 +19,7 @@ function update(){
   $('ciLabel').textContent=state.ci;$('coLabel').textContent=state.co;$('ciOut').textContent=state.ci;$('coOut').textContent=state.co;
   $('gradient').textContent=(g>0?'+':'')+g;$('soluteFlux').textContent=(flux>0?'+':'')+flux;$('waterFlux').textContent=(w>0?'+':'')+w;
   $('volume').textContent=vol.toFixed(2)+'×';
-  $('flux').style.transform=flux<0?'scaleX(-1)':'';$('flux').style.opacity=Math.min(1,.25+Math.abs(flux)/40);
+  $('flux').style.transform=flux>0?'scaleX(-1)':'';$('flux').style.opacity=flux?Math.min(1,.25+Math.abs(flux)/40):0;
   show($('mode'),state.pump?'mode.active':'mode.diffusion');
   show($('explain'),g===0?'explain.equal':!state.solute?'explain.blocked':state.pump?'explain.pump':'explain.flux',{g});
 }
@@ -35,7 +35,7 @@ function apply(){
 }
 for(const [id,[key,on,off]] of Object.entries(TOGGLES))$(id).onclick=()=>{state[key]=!state[key];$(id).classList.toggle('on',state[key]);show($(id),state[key]?on:off);update()};
 $('ci').oninput=update;$('co').oninput=update;
-$('tonicity').onchange=e=>{const v={hypo:[30,70],iso:[50,50],hyper:[70,30]}[e.target.value];if(v){$('ci').value=v[0];$('co').value=v[1]}update()};
+$('tonicity').onchange=e=>{const v={hypo:[70,30],iso:[50,50],hyper:[30,70]}[e.target.value];if(v){$('ci').value=v[0];$('co').value=v[1]}update()};
 $('lang').onclick=()=>{lang=lang==='zh'?'en':'zh';try{localStorage.setItem('knowledge-lang',lang)}catch(e){}apply()};
 renderParticles();apply();
 })();
