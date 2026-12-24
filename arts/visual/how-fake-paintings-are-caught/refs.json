@@ -1,0 +1,80 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-fake-paintings-are-caught",
+ "refs": [
+  {
+   "from": "ch3.p2",
+   "to": "how-a-reactor-stays-critical",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "how-carbon-dating-works",
+   "anchor": null
+  },
+  {
+   "from": "ch4.p3",
+   "to": "how-carbon-dating-works",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "how-carbon-dating-works",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "how-we-see-inside-the-body",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "what-colour-is",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "bayes-diagnostics",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "bayes-updating",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch10.p3",
+   "to": "overfitting",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch11.p3",
+   "to": "when-buyers-cant-see-quality",
+   "anchor": "ch3"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "how-perspective-works",
+  "how-a-camera-makes-a-picture",
+  "how-a-reactor-stays-critical",
+  "how-carbon-dating-works",
+  "how-we-see-inside-the-body",
+  "what-colour-is",
+  "bayes-updating",
+  "bayes-diagnostics",
+  "overfitting"
+ ],
+ "bindings": [
+  "ch3.r20",
+  "ch3.r100",
+  "ch3.r300",
+  "ch3.floor",
+  "ch7.p3",
+  "ch7.p8",
+  "ch7.roof",
+  "ch10.prox",
+  "ch10.imi",
+  "ch10.ref"
+ ]
+}
