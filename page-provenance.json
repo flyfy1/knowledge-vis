@@ -249,7 +249,7 @@
         "zh": "特征方向、带符号伸缩与数值共线边界",
         "en": "Eigendirections, signed scaling and numerical collinearity boundaries"
       },
-      "originalAuthorship": "Original course retained; this source records the bounded direction revision, not exclusive creation; one sentence that links to what-tests-measure added by a Claude Code registrar session on 2026-12-24 (commit 26c0eb14f)",
+      "originalAuthorship": "Original course retained; this source records the bounded direction revision, not exclusive creation; one sentence that links to what-tests-measure added by a Claude Code registrar session on 2026-12-24 (commit 26c0eb14f); one sentence that links to why-bicycles-stay-upright added by a Claude Code registrar session on 2026-12-24 (commit 1254b7e5b)",
       "path": "math/linear-algebra/eigenvectors/index.html",
       "previousSourceRevision": "3f6becac6445c60577ae5133c7c9742f36c5a21c",
       "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
