@@ -1,0 +1,174 @@
+{
+  "slug": "how-porcelain-is-made",
+  "kind": "essay",
+  "created": "2026-12-24",
+  "category": "arts",
+  "subtopic": "craft",
+  "stage": "senior",
+  "path": "arts/craft/how-porcelain-is-made/",
+  "tags": [
+    {
+      "zh": "陶瓷",
+      "en": "Ceramics"
+    },
+    {
+      "zh": "工艺",
+      "en": "Craft"
+    },
+    {
+      "zh": "材料",
+      "en": "Materials"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224a",
+  "generators": [
+    {
+      "run": "tools/figures.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；数字逐条查过来源（部分只读到摘要，见 BRIEF.md）。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; figures were checked against sources (some only in abstract, see BRIEF.md)."
+  },
+  "dynamicKeys": {
+    "u": [
+      "pct",
+      "c",
+      "mm",
+      "cm",
+      "g",
+      "mpa",
+      "ppm"
+    ],
+    "ch4.st": [
+      "dry",
+      "wait",
+      "bound",
+      "chalk",
+      "melt",
+      "dense",
+      "over"
+    ],
+    "ch4.say": [
+      "dry",
+      "wait",
+      "bound",
+      "chalk",
+      "melt",
+      "dense",
+      "over"
+    ],
+    "ch4.cv": [
+      "free",
+      "bound",
+      "quartz",
+      "melt",
+      "mullite",
+      "shrink",
+      "bloat"
+    ],
+    "ch6.say": [
+      "equal",
+      "zero",
+      "ware"
+    ],
+    "ch6.w": [
+      "equal",
+      "earthenware",
+      "hotel",
+      "bone",
+      "hard"
+    ],
+    "ch7.b": [
+      "a",
+      "b",
+      "c"
+    ],
+    "ch7.say": [
+      "a",
+      "b",
+      "c"
+    ],
+    "ch8.r": [
+      "craze",
+      "pull",
+      "even",
+      "press",
+      "hard"
+    ],
+    "ch8.say": [
+      "craze",
+      "pull",
+      "even",
+      "press",
+      "hard"
+    ],
+    "ch9.g": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "ch9.f": [
+      "fe3",
+      "fe2",
+      "cu2",
+      "cu1",
+      "cu0",
+      "co2"
+    ],
+    "ch9.cv": [
+      "fe3",
+      "fe2",
+      "cu2",
+      "cu1",
+      "cu0",
+      "co2"
+    ],
+    "ch9.c": [
+      "ox.low",
+      "ox.mid",
+      "ox.more",
+      "ox.high",
+      "red.low",
+      "red.mid",
+      "red.more",
+      "red.high",
+      "ox.copper",
+      "red.copper",
+      "cobalt",
+      "mid"
+    ],
+    "ch9.say": [
+      "ox",
+      "red",
+      "mid",
+      "cobalt",
+      "high"
+    ],
+    "ch9.m": [
+      "iron",
+      "copper",
+      "cobalt"
+    ]
+  }
+}
