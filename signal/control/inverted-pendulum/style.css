@@ -237,3 +237,11 @@ canvas#s5-photo,canvas#s5-data,canvas#s5-ir{width:100%}
 .preset-row .preset.active b{color:var(--accent)}
 .strip-stage{padding-top:6px}
 canvas{touch-action:pan-y}
+.tbl{overflow-x:auto;margin:10px 0 18px}
+.tbl table{border-collapse:collapse;width:100%;font-size:15px}
+.tbl th,.tbl td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.tbl th{background:var(--panel2)}
+@media(max-width:640px){.tbl table{font-size:13.5px}.tbl th,.tbl td{padding:6px 7px}}
+figure.fig-wrap{margin:14px 0 20px;padding:0}
+figure.fig-wrap .fig-svg{display:block;width:100%;max-width:640px;height:auto;margin:0 auto}
+figure.fig-wrap figcaption{margin-top:8px;font-size:14px;line-height:1.65;color:var(--mute)}

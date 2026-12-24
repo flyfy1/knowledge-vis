@@ -50,6 +50,15 @@
  ],
  "backlinks": [
   {
+   "from": "cosmology-expansion",
+   "links": [
+    {
+     "from": "step6",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "what-is-a-black-hole",
    "links": [
     {

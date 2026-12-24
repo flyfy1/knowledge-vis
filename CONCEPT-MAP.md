@@ -6530,7 +6530,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 静息电位 · 离子梯度的账本 / The resting potential · an ion-gradient ledger | `biology/body/neuroscience-basics/#step0` |
 
-### 宇宙膨胀 · 空间本身在变大 / Cosmic Expansion · Space Itself Gets Larger
+### 宇宙膨胀：哈勃定律、红移和宇宙年龄怎么算 / Cosmic Expansion: Hubble’s Law, Redshift and the Age of the Universe
 
 `earth/astronomy/cosmology-expansion/` · lesson
 

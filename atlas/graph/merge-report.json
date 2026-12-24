@@ -31768,9 +31768,9 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4806017,
+  "sizeBytes": 4806300,
   "questionsBytes": 173006,
-  "combinedBytes": 4979023,
+  "combinedBytes": 4979306,
   "indexBytes": 92313,
   "chunkBytes": {
     "math.nodes": 81985,
@@ -31782,7 +31782,7 @@
     "circuits.nodes": 31853,
     "circuits.edges": 98001,
     "circuits.questions": 12351,
-    "systems.nodes": 87153,
+    "systems.nodes": 87436,
     "systems.edges": 178918,
     "systems.questions": 21577,
     "measurement.nodes": 98247,

@@ -87,10 +87,11 @@ const STRINGS = {
     "site.bl.5": "<a href=\"../step-response/\">阶跃响应 · 阻尼比决定冲多远，固有频率决定多快</a>：<a href=\"../step-response/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.6": "<a href=\"../../making/why-3d-prints-fail/\">3D 打印是怎么打出来的，又为什么会失败</a>：<a href=\"../../making/why-3d-prints-fail/#ch2\">该文第 2 章</a>",
     "site.bl.7": "<a href=\"../../../psychology/emotion/what-stress-does/\">压力对身体和脑做了什么</a>：<a href=\"../../../psychology/emotion/what-stress-does/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.8": "<a href=\"../../../signal/control/kalman/\">卡尔曼滤波原理：预测、更新与算例，一步步看懂</a>：<a href=\"../../../signal/control/kalman/#step8\">该课第 8 步</a>；<a href=\"../../../signal/control/kalman/#step6\">该课第 6 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.9": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.10": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.11": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.8": "<a href=\"../../../signal/control/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>：<a href=\"../../../signal/control/inverted-pendulum/#step4\">该课第 4 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.9": "<a href=\"../../../signal/control/kalman/\">卡尔曼滤波原理：预测、更新与算例，一步步看懂</a>：<a href=\"../../../signal/control/kalman/#step8\">该课第 8 步</a>；<a href=\"../../../signal/control/kalman/#step6\">该课第 6 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.10": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.11": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.12": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     pageTitle: "Feedback Control · Measure the gap, then choose the push",
@@ -177,10 +178,11 @@ const STRINGS = {
     "site.bl.5": "<a href=\"../step-response/\">Step Response · Damping Sets the Overshoot, Natural Frequency Sets the Speed</a>: <a href=\"../step-response/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.6": "<a href=\"../../making/why-3d-prints-fail/\">How 3D Printing Works, and Why Prints Fail</a>: <a href=\"../../making/why-3d-prints-fail/#ch2\">its chapter 2</a>",
     "site.bl.7": "<a href=\"../../../psychology/emotion/what-stress-does/\">What Stress Does to Your Body and Brain</a>: <a href=\"../../../psychology/emotion/what-stress-does/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.8": "<a href=\"../../../signal/control/kalman/\">Kalman Filter Explained: Predict, Update and an Example</a>: <a href=\"../../../signal/control/kalman/#step8\">its step 8</a>; <a href=\"../../../signal/control/kalman/#step6\">its step 6</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.9": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.10": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.11": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: <a href=\"../../../tech/home/how-noise-cancelling-works/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.8": "<a href=\"../../../signal/control/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>: <a href=\"../../../signal/control/inverted-pendulum/#step4\">its step 4</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.9": "<a href=\"../../../signal/control/kalman/\">Kalman Filter Explained: Predict, Update and an Example</a>: <a href=\"../../../signal/control/kalman/#step8\">its step 8</a>; <a href=\"../../../signal/control/kalman/#step6\">its step 6</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.10": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.11": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.12": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: <a href=\"../../../tech/home/how-noise-cancelling-works/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 

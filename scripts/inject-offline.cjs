@@ -12,7 +12,7 @@ const zlib = require('node:zlib');
 const vm = require('node:vm');
 const path = require('node:path');
 const {omitted} = require('./lib/publish-omit.cjs');
-const START = '<!-- offline -->', END = '<!-- /offline -->';
+const {unesc, keepAt, offlineBlock, OFFLINE_BLOCK: BLOCK} = require('./lib/publish-page.cjs');
 const MAX_FILE = 5 * 1024 * 1024; // save-all skips any single file above this (none on 2026-12-08)
 const SKIP_FILE = /\.(md|py|cjs|sh|orig|bak)$|(^|\/)(page\.json|REGISTRY\.json|layout\.html)$|^atlas\/(data|questions)\.js$/i; // atlas/data.js + questions.js: for tools, no page loads them
 const SCHEMA = 2;
@@ -23,31 +23,6 @@ const SHARED = ['/site-nav.js', '/site-nav.css', '/site-nav-data.js', '/page-pro
   // Family bar (inject-family-bar.cjs, specs/family-bar.md): the modules static.js imports are not in any page's markup.
   '/family-bar.js', '/family-bar.css', '/vendor/integ-ui-0.8.2/static.js', '/vendor/integ-ui-0.8.2/labels.js',
   '/vendor/integ-ui-0.8.2/logos.js', '/vendor/integ-ui-0.8.2/icons.js', '/vendor/integ-ui-0.8.2/styles.css'];
-// Registers the worker on top-level https (or localhost) pages only; posts this page's URL and resources
-// so the worker can keep them even though this first load was not yet controlled by it.
-const LOADER = "<script>(function(){var n=navigator,l=location;if(!('serviceWorker' in n)||window.top!==window.self)return;" +
-  "if(l.protocol!=='https:'&&l.hostname!=='localhost'&&l.hostname!=='127.0.0.1')return;" +
-  "window.addEventListener('load',function(){n.serviceWorker.register('/sw.mjs',{scope:'/'}).then(function(){return n.serviceWorker.ready})" +
-  ".then(function(r){var u=[l.href.split('#')[0]];(performance.getEntriesByType?performance.getEntriesByType('resource'):[]).forEach(function(e){u.push(e.name)});" +
-  "var w=n.serviceWorker.controller||r.active;if(w)w.postMessage({type:'cache-urls',urls:u});" +
-  "if(!window.KGOffline){var s=document.createElement('script');s.src='/offline-sync.mjs';s.async=true;document.head.appendChild(s)}})['catch'](function(){})})})();</script>";
-// Cloudflare rewrites what looks like an e-mail address in the text of a page: react@19.3.1 became "[email protected]",
-// and the page no longer matched its hash in offline-pack.json. (Its email_off comments are no way out: it removes them,
-// which changes the page too.) Written as &#64; the text reads the same and is left alone. Scripts, styles, attributes and
-// comments stay as they are.
-function keepAt(html) {
-  const from = html.search(/<body\b/i);
-  if (from < 0) return html;
-  return html.slice(0, from) + html.slice(from).replace(/<!--[\s\S]*?-->|<(script|style|textarea)\b[\s\S]*?<\/\1\s*>|<[a-z\/!](?:"[^"]*"|'[^']*'|[^'">])*>|@/gi, m => m === '@' ? '&#64;' : m);
-}
-const BLOCK = START + '\n<link rel="manifest" href="/manifest.webmanifest">\n<meta name="theme-color" content="#0a0e14">\n' + LOADER + '\n' + END + '\n';
-
-function stripBlock(html) {
-  const i = html.indexOf(START); if (i < 0) return html;
-  const j = html.indexOf(END, i); if (j < 0) throw new Error('Unterminated ' + START);
-  return html.slice(0, i) + html.slice(j + END.length).replace(/^\n/, '');
-}
-function unesc(s) { return String(s).replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&'); }
 // Same-origin static references of a page (scripts, stylesheets, images, icons), resolved against its route.
 function references(html, route) {
   const out = [];
@@ -227,9 +202,7 @@ function inject(root, release) {
       if (isIndex) routes.set(route, {title, refs: [], redirect: true});
       continue;
     }
-    html = stripBlock(html).replace(/<\/head\s*>/i, BLOCK + '</head>');
-    if (!html.includes(BLOCK)) throw new Error('Missing head end: ' + relative);
-    html = keepAt(html);
+    html = offlineBlock(html, relative);
     fs.writeFileSync(file, html);
     stats.pages++;
     const template = /(^|\/)(layout|404)\.html$/.test(relative) || html.includes('{{title}}');

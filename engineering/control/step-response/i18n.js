@@ -94,7 +94,8 @@ const STRINGS = {
     "site.bl.4": "<a href=\"../../structures/how-buildings-survive-earthquakes/\">高楼怎么抗震？</a>：<a href=\"../../structures/how-buildings-survive-earthquakes/#ch9\">该文第 9 章</a>",
     "site.bl.5": "<a href=\"../../structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../structures/why-bridges-stand/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.6": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.7": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.7": "<a href=\"../../../signal/control/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>：<a href=\"../../../signal/control/inverted-pendulum/#step4\">该课第 4 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.8": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     pageTitle: "Step Response · Damping Sets the Overshoot, Natural Frequency Sets the Speed",
@@ -187,7 +188,8 @@ const STRINGS = {
     "site.bl.4": "<a href=\"../../structures/how-buildings-survive-earthquakes/\">How Do Buildings Withstand Earthquakes?</a>: <a href=\"../../structures/how-buildings-survive-earthquakes/#ch9\">its chapter 9</a>",
     "site.bl.5": "<a href=\"../../structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../structures/why-bridges-stand/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.6": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.7": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.7": "<a href=\"../../../signal/control/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>: <a href=\"../../../signal/control/inverted-pendulum/#step4\">its step 4</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.8": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 

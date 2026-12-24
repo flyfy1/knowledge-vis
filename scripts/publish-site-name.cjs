@@ -10,17 +10,7 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
-
-const RULES = [
-  [/(?<!LeetCode )知识索引/g, '知识图谱'],
-  [/(?<!LeetCode )Knowledge [Ii]ndex/g, 'Knowledge Graph'],
-];
-
-function rename(text) {
-  let out = text;
-  for (const [re, to] of RULES) out = out.replace(re, to);
-  return out;
-}
+const {rename} = require('./lib/publish-page.cjs');
 
 function run(root) {
   const stats = {files: 0, changed: 0};

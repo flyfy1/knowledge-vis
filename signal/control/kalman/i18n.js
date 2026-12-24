@@ -180,7 +180,7 @@ const STR = {
     x8h5: "运动不是线性的怎么办？",
     x8p6: "常用扩展卡尔曼滤波（EKF）：在当前估计附近把模型近似成直线，再套用同样的公式。也可以用无迹卡尔曼滤波（UKF），让几个采样点通过真实模型。<strong>粒子滤波</strong>同时跟踪许多个候选状态，与读数越吻合的，权重越大。三种都是近似，不再保证最优。",
     x8h7: "估计出来以后做什么？",
-    x8p8: "常常交给控制器：先估计位置和速度，再决定推多大力，例如<a href=\"../../../variants/claude-code/inverted-pendulum/\">倒立摆</a>和<a href=\"../../../variants/claude-code/pid-control/\">PID 控制</a>。",
+    x8p8: "常常交给控制器：先估计位置和速度，再决定推多大力，例如<a href=\"../inverted-pendulum/\">倒立摆</a>和<a href=\"../../../variants/claude-code/pid-control/\">PID 控制</a>。",
     h6t: "小结：卡尔曼滤波的五个公式",
     nav6: "小结与公式",
     kick6: "小结与公式",
@@ -201,7 +201,7 @@ const STR = {
     "site.bl.2": "<a href=\"../../../math/linear-algebra/eigenvectors/\">特征值与特征向量 · 矩阵不转的那些方向</a>：<a href=\"../../../math/linear-algebra/eigenvectors/#step5\">该课第 5 步</a> → <a href=\"#step5\">本页第 5 步</a>；<a href=\"../../../math/linear-algebra/eigenvectors/#step6\">该课第 6 步</a> → <a href=\"#step5\">本页第 5 步</a>",
     "site.bl.3": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.4": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>：<a href=\"../../../probability/inference/bayes-updating/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.5": "<a href=\"../inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>：<a href=\"../inverted-pendulum/#step6\">该课第 6 步</a> → <a href=\"#step6\">本页第 6 步</a>",
+    "site.bl.5": "<a href=\"../inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>：<a href=\"../inverted-pendulum/#step6\">该课第 7 步</a> → <a href=\"#step6\">本页第 6 步</a>",
     "site.bl.6": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.7": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch8\">该文第 8 章</a>"
   },
@@ -384,7 +384,7 @@ const STR = {
     x8h5: "What if the motion is not linear?",
     x8p6: "A common choice is the extended Kalman filter (EKF), which replaces the model with a straight-line approximation around the current estimate and then uses the same equations. The unscented version (UKF) sends a few sample points through the real model instead. A <strong>particle filter</strong> follows many candidate states at once and gives more weight to those that fit the readings. All three are approximations, so none is guaranteed to be optimal.",
     x8h7: "What happens after the estimate?",
-    x8p8: "Often it goes to a controller: estimate position and velocity first, then decide how hard to push, as in the <a href=\"../../../variants/claude-code/inverted-pendulum/\">inverted pendulum</a> and <a href=\"../../../variants/claude-code/pid-control/\">PID control</a>.",
+    x8p8: "Often it goes to a controller: estimate position and velocity first, then decide how hard to push, as in the <a href=\"../inverted-pendulum/\">inverted pendulum</a> and <a href=\"../../../variants/claude-code/pid-control/\">PID control</a>.",
     h6t: "Summary: the five Kalman filter equations",
     nav6: "Equations",
     kick6: "Equations",
@@ -405,7 +405,7 @@ const STR = {
     "site.bl.2": "<a href=\"../../../math/linear-algebra/eigenvectors/\">Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn</a>: <a href=\"../../../math/linear-algebra/eigenvectors/#step5\">its step 5</a> → <a href=\"#step5\">this page step 5</a>; <a href=\"../../../math/linear-algebra/eigenvectors/#step6\">its step 6</a> → <a href=\"#step5\">this page step 5</a>",
     "site.bl.3": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">How Much Is Really in a Big Table?</a>: <a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.4": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>: <a href=\"../../../probability/inference/bayes-updating/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.5": "<a href=\"../inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>: <a href=\"../inverted-pendulum/#step6\">its step 6</a> → <a href=\"#step6\">this page step 6</a>",
+    "site.bl.5": "<a href=\"../inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>: <a href=\"../inverted-pendulum/#step6\">its step 7</a> → <a href=\"#step6\">this page step 6</a>",
     "site.bl.6": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page step 2</a>",
     "site.bl.7": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch8\">its chapter 8</a>"
   }
