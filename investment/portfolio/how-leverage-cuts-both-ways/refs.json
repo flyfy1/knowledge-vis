@@ -1,0 +1,171 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-leverage-cuts-both-ways",
+ "refs": [
+  {
+   "from": "ch1.p1",
+   "to": "why-the-rich-get-richer",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch1.limit",
+   "to": "interest-rates-bonds",
+   "anchor": null
+  },
+  {
+   "from": "ch1.limit",
+   "to": "what-standard-deviation-means",
+   "anchor": null
+  },
+  {
+   "from": "ch1.limit",
+   "to": "what-volatility-is",
+   "anchor": null
+  },
+  {
+   "from": "ch1.limit",
+   "to": "why-banks-run",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "where-a-mortgage-payment-goes",
+   "anchor": null
+  },
+  {
+   "from": "ch4.p2",
+   "to": "random-walks",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "what-volatility-is",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "how-a-crisis-spreads",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "why-markets-go-mad",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "compound-interest",
+   "anchor": null
+  },
+  {
+   "from": "ch7.p2",
+   "to": "how-much-risk-is-worth-taking",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "how-much-risk-is-worth-taking",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch8.l.opt",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": null
+  },
+  {
+   "from": "ch8.l.opt",
+   "to": "how-option-strategies-pay",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch8.l.firm",
+   "to": "how-to-read-financial-statements",
+   "anchor": null
+  },
+  {
+   "from": "ch9.y29",
+   "to": "what-caused-the-great-depression",
+   "anchor": null
+  },
+  {
+   "from": "ch9.y98",
+   "to": "how-a-crisis-spreads",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch9.y08",
+   "to": "how-a-crisis-spreads",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "why-banks-run",
+  "where-a-mortgage-payment-goes",
+  "how-to-read-financial-statements",
+  "a-fair-price-for-a-bet",
+  "how-a-crisis-spreads",
+  "how-option-strategies-pay",
+  "random-walks",
+  "what-volatility-is",
+  "why-markets-go-mad",
+  "how-much-risk-is-worth-taking",
+  "compound-interest",
+  "index-or-active"
+ ],
+ "bindings": [
+  "ch1.w2",
+  "ch1.w10",
+  "ch1.w400",
+  "ch2.up",
+  "ch2.flat",
+  "ch2.down",
+  "ch2.be",
+  "ch3.p25",
+  "ch3.d25",
+  "ch3.e25",
+  "ch3.p40",
+  "ch3.d40",
+  "ch3.sp",
+  "ch3.short",
+  "ch3.fsell",
+  "ch3.cnloan",
+  "ch3.cn25",
+  "ch4.touch",
+  "ch4.below",
+  "ch4.gap30",
+  "ch4.touch30",
+  "ch5.fall",
+  "ch5.extra",
+  "ch5.sold",
+  "ch5.first",
+  "ch5.s8",
+  "ch5.f8",
+  "ch6.buy",
+  "ch6.zig",
+  "ch6.zig3",
+  "ch6.upi",
+  "ch6.upf",
+  "ch6.upt",
+  "ch6.upv",
+  "ch7.n1",
+  "ch7.g1",
+  "ch7.n2",
+  "ch7.g2",
+  "ch7.n3",
+  "ch7.g3",
+  "ch8.opt",
+  "ch8.el",
+  "ch9.l28",
+  "ch9.l0",
+  "ch9.l8",
+  "ch9.a1",
+  "ch9.a2",
+  "ch9.a3"
+ ]
+}

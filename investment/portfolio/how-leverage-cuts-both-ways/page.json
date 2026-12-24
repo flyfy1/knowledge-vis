@@ -1,0 +1,32 @@
+{
+  "slug": "how-leverage-cuts-both-ways",
+  "kind": "essay",
+  "created": "2026-12-24",
+  "category": "investment",
+  "subtopic": "portfolio",
+  "stage": "university",
+  "path": "investment/portfolio/how-leverage-cuts-both-ways/",
+  "tags": [
+    { "zh": "杠杆", "en": "Leverage" },
+    { "zh": "保证金", "en": "Margin" },
+    { "zh": "杠杆 ETF", "en": "Leveraged ETFs" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "由 Claude 于 2026-12-24 写成。规则和历史数字对照监管机构、官方调查报告和论文写作；部分论文只读了摘要，逐条见 BRIEF.md。",
+    "en": "Written by Claude on 2026-12-24. Rules and historical figures were written against regulators, official inquiry reports and papers; some papers were read only as abstracts, itemised in BRIEF.md."
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "dynamicKeys": {
+    "u": ["x", "mo", "day", "never", "none"],
+    "ch2.say": ["up", "flat", "down", "gone"],
+    "ch3.say": ["nil", "start", "ok", "call", "owe"],
+    "ch4.say": ["none", "ok", "thin"],
+    "ch5.say": ["none", "nob", "ok", "all"],
+    "ch6.say": ["less", "more", "same", "dead"],
+    "ch7.say": ["ok", "nj", "dead"]
+  }
+}
