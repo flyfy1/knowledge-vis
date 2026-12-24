@@ -1,0 +1,36 @@
+<figure class="lab" id="lab5">
+  <h3 data-i18n="ch5.model.title"></h3>
+  <p class="how" data-i18n="ch5.model.how"></p>
+  <div class="ctl">
+    <span class="seg" role="radiogroup" data-i18n-aria="ch5.ctl.cls"><span class="lbl" data-i18n="ch5.ctl.cls"></span>
+      <label><input type="radio" name="c5cls" value="slow"><span data-i18n="ch5.ctl.slow"></span></label>
+      <label><input type="radio" name="c5cls" value="mid" checked><span data-i18n="ch5.ctl.mid"></span></label>
+      <label><input type="radio" name="c5cls" value="fast"><span data-i18n="ch5.ctl.fast"></span></label>
+    </span>
+    <span class="seg" role="radiogroup" data-i18n-aria="ch5.ctl.n"><span class="lbl" data-i18n="ch5.ctl.n"></span>
+      <label><input type="radio" name="c5n" value="4"><span>4</span></label>
+      <label><input type="radio" name="c5n" value="6" checked><span>6</span></label>
+      <label><input type="radio" name="c5n" value="8"><span>8</span></label>
+      <label><input type="radio" name="c5n" value="10"><span>10</span></label>
+    </span>
+    <label class="rng"><span data-i18n="ch5.ctl.cut"></span><input type="range" id="c5Cut" min="0" max="6" step="1" value="0"><output id="c5Co" for="c5Cut"></output></label>
+    <span class="seg" role="radiogroup" data-i18n-aria="ch5.ctl.gear"><span class="lbl" data-i18n="ch5.ctl.gear"></span>
+      <label><input type="radio" name="c5gear" value="on" checked><span data-i18n="ch5.ctl.on"></span></label>
+      <label><input type="radio" name="c5gear" value="off"><span data-i18n="ch5.ctl.off"></span></label>
+    </span>
+    <label class="rng"><span data-i18n="ch5.ctl.b"></span><input type="range" id="c5B" min="35" max="100" step="5" value="60"><output id="c5Bo" for="c5B"></output></label>
+  </div>
+  <div class="duo">
+  <figure class="shot"><canvas class="cv" id="c5Cv1" role="img" data-i18n-aria="ch5.cv.aaria"></canvas><figcaption data-i18n="ch5.cv.a"></figcaption></figure>
+  <figure class="shot"><canvas class="cv" id="c5Cv2" role="img" data-i18n-aria="ch5.cv.baria"></canvas><figcaption data-i18n="ch5.cv.b"></figcaption></figure>
+  </div>
+  <div class="read">
+    <div><span data-i18n="ch5.read.f"></span><b id="c5F" class="g"></b></div>
+    <div><span data-i18n="ch5.read.v"></span><b id="c5V" class="r"></b></div>
+    <div><span data-i18n="ch5.read.d"></span><b id="c5D" class="c"></b></div>
+    <div><span data-i18n="ch5.read.t"></span><b id="c5T" class="v"></b></div>
+  </div>
+  <p class="say" id="c5Say" aria-live="polite"></p>
+  <p class="lim" data-i18n="ch5.model.limit"></p>
+  <p class="lim not" data-i18n="lab.not"></p>
+</figure>

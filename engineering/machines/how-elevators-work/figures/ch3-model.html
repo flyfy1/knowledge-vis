@@ -1,0 +1,30 @@
+<figure class="lab" id="lab3">
+  <h3 data-i18n="ch3.model.title"></h3>
+  <p class="how" data-i18n="ch3.model.how"></p>
+  <div class="ctl">
+    <span class="seg" role="radiogroup" data-i18n-aria="ch3.ctl.shape"><span class="lbl" data-i18n="ch3.ctl.shape"></span>
+      <label><input type="radio" name="c3shape" value="flat"><span data-i18n="ch3.ctl.flat"></span></label>
+      <label><input type="radio" name="c3shape" value="round"><span data-i18n="ch3.ctl.round"></span></label>
+      <label><input type="radio" name="c3shape" value="cut" checked><span data-i18n="ch3.ctl.cut"></span></label>
+    </span>
+    <span class="seg" role="radiogroup" data-i18n-aria="ch3.ctl.move"><span class="lbl" data-i18n="ch3.ctl.move"></span>
+      <label><input type="radio" name="c3move" value="still" checked><span data-i18n="ch3.ctl.still"></span></label>
+      <label><input type="radio" name="c3move" value="stop"><span data-i18n="ch3.ctl.stop"></span></label>
+    </span>
+    <label class="rng"><span data-i18n="ch3.ctl.load"></span><input type="range" id="c3Load" min="0" max="1000" step="50" value="0"><output id="c3Lo" for="c3Load"></output></label>
+    <label class="rng"><span data-i18n="ch3.ctl.wrap"></span><input type="range" id="c3Wrap" min="120" max="200" step="10" value="180"><output id="c3Wo" for="c3Wrap"></output></label>
+    <label class="rng"><span data-i18n="ch3.ctl.mu"></span><input type="range" id="c3Mu" min="5" max="15" step="1" value="8"><output id="c3Mo" for="c3Mu"></output></label>
+  </div>
+  <div class="duo">
+  <figure class="shot"><canvas class="cv" id="c3Cv1" role="img" data-i18n-aria="ch3.cv.aaria"></canvas><figcaption data-i18n="ch3.cv.a"></figcaption></figure>
+  <figure class="shot"><canvas class="cv" id="c3Cv2" role="img" data-i18n-aria="ch3.cv.baria"></canvas><figcaption data-i18n="ch3.cv.b"></figcaption></figure>
+  </div>
+  <div class="read">
+    <div><span data-i18n="ch3.read.ratio"></span><b id="c3R" class="r"></b></div>
+    <div><span data-i18n="ch3.read.limit"></span><b id="c3L" class="g"></b></div>
+    <div><span data-i18n="ch3.read.f"></span><b id="c3F" class="c"></b></div>
+    <div><span data-i18n="ch3.read.state"></span><b id="c3S" class="n"></b></div>
+  </div>
+  <p class="say" id="c3Say" aria-live="polite"></p>
+  <p class="lim" data-i18n="ch3.model.limit"></p>
+</figure>

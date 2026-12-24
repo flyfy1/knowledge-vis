@@ -1,0 +1,104 @@
+{
+  "slug": "how-elevators-work",
+  "path": "engineering/machines/how-elevators-work/",
+  "category": "engineering",
+  "subtopic": "machines",
+  "stage": "senior",
+  "title": { "zh": "电梯会突然坠落吗？", "en": "Can an Elevator Fall?" },
+  "desc": {
+    "zh": "钢丝绳断了，是什么把电梯停住的？从配重、曳引轮到限速器和安全钳，动手试六个模型，看清跳起来有没有用、为什么总要等，以及被困时官方怎么说。",
+    "en": "If the cable snaps, what stops an elevator? Try six models of counterweights, grip and safety brakes, see if jumping helps, and read what to do when stuck."
+  },
+  "tags": [
+    { "zh": "电梯", "en": "Elevators" },
+    { "zh": "机械", "en": "Machines" },
+    { "zh": "安全", "en": "Safety" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "elevator-counterweight",
+      "anchor": "#ch2",
+      "title": { "zh": "电梯配重：电动机只对付两边的差", "en": "Elevator counterweight: the motor lifts only the difference" },
+      "desc": {
+        "zh": "配重约等于轿厢加额定载重的 45% 到 50%，替电动机扛住大部分重量；空电梯因此会自己往上走。",
+        "en": "A counterweight equal to the car plus 45% to 50% of the rated load carries most of the weight, so an empty car tends to go up by itself."
+      },
+      "aliases": {
+        "zh": ["电梯配重", "电梯对重", "配重", "平衡系数", "电梯配重有什么用"],
+        "en": ["elevator counterweight", "lift counterweight", "why do elevators have counterweights"]
+      },
+      "relatedPages": ["lever-pulley", "mechanical-energy"]
+    },
+    {
+      "id": "traction-sheave-capstan",
+      "anchor": "#ch3",
+      "title": { "zh": "曳引轮与绞盘公式：绳子为什么不打滑", "en": "The traction sheave and the capstan equation" },
+      "desc": {
+        "zh": "绳子包住轮子一段弧，两边拉力之比不超过 e 的 fα 次方就不会滑；绳槽的形状能让摩擦加倍。",
+        "en": "A rope wrapped on a wheel holds while the ratio of its two pulls stays below e to the fα; the shape of the groove can double the friction."
+      },
+      "aliases": {
+        "zh": ["曳引轮", "曳引式电梯", "曳引力", "欧拉公式 绳子", "绞盘公式"],
+        "en": ["traction sheave", "traction elevator", "capstan equation", "Euler–Eytelwein equation", "belt friction"]
+      },
+      "relatedPages": ["lever-pulley"]
+    },
+    {
+      "id": "overspeed-governor-safety-gear",
+      "anchor": "#ch5",
+      "title": { "zh": "限速器与安全钳：绳子断了靠什么停", "en": "Overspeed governor and safety gear: what stops a falling elevator" },
+      "desc": {
+        "zh": "轿厢超速时，限速器卡住自己的绳子，带动楔块夹紧导轨，全程不用电；规范同时限定触发速度和停车距离。",
+        "en": "When the car goes too fast the governor grips its rope and the rope pulls wedges against the rails, without electricity; codes limit both the trip speed and the stopping distance."
+      },
+      "aliases": {
+        "zh": ["电梯安全钳", "安全钳", "电梯限速器", "电梯坠落怎么停住", "电梯钢丝绳断了"],
+        "en": ["elevator safety gear", "overspeed governor", "elevator safety brake", "what keeps elevators from falling", "what happens if an elevator cable breaks"]
+      },
+      "relatedPages": ["mechanical-energy", "why-bridges-stand"]
+    },
+    {
+      "id": "hoist-rope-length-limit",
+      "anchor": "#ch8",
+      "title": { "zh": "电梯能有多高：绳子先要吊住自己", "en": "How tall can an elevator be? A rope must hold itself first" },
+      "desc": {
+        "zh": "提升高度越大，绳子的强度花在自重上的越多；钢丝绳大约到 500 米就难以承受，碳纤维绳轻得多。",
+        "en": "The higher the lift, the more of a rope's strength goes into its own weight; steel gives out in practice near 500 metres, and carbon fibre is far lighter."
+      },
+      "aliases": {
+        "zh": ["电梯最高能到多少米", "高楼电梯", "电梯钢丝绳", "碳纤维电梯绳"],
+        "en": ["how do elevators work in tall buildings", "elevator rope length limit", "carbon fibre elevator rope", "elevator rope"]
+      },
+      "relatedPages": ["why-bridges-stand", "materials-science"]
+    },
+    {
+      "id": "elevator-dispatch",
+      "anchor": "#ch9",
+      "title": { "zh": "电梯调度：为什么等电梯总要这么久", "en": "Elevator dispatching: why the wait is so long" },
+      "desc": {
+        "zh": "早高峰的时间大多花在停站；把去同几层的人放在一起能少停、多运，代价是大厅里有时等得更久。",
+        "en": "In the morning rush most of the time goes on stopping; grouping people by floor cuts stops and carries more, sometimes at the price of a longer wait in the lobby."
+      },
+      "aliases": {
+        "zh": ["电梯调度", "目的楼层控制", "派梯系统", "等电梯为什么这么久"],
+        "en": ["elevator dispatching", "destination control", "destination dispatch", "why do elevators take so long"]
+      },
+      "relatedPages": ["poisson-process", "how-sata-works"]
+    },
+    {
+      "id": "elevator-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "电梯的前沿（2026 年 12 月）：超高层与无绳电梯", "en": "The elevator frontier (December 2026): supertall and ropeless" },
+      "desc": {
+        "zh": "碳纤维绳已有吉达塔的订单；直线电动机驱动的无绳电梯有样机，未查到装进普通大楼的报道。",
+        "en": "Carbon-fibre ropes are on order for Jeddah Tower; ropeless elevators driven by linear motors have a prototype, with no report found of one in an ordinary building."
+      },
+      "aliases": {
+        "zh": ["无绳电梯", "磁悬浮电梯", "吉达塔电梯"],
+        "en": ["ropeless elevator", "maglev elevator", "Jeddah Tower elevator"]
+      },
+      "relatedPages": ["why-bridges-stand"]
+    }
+  ]
+}

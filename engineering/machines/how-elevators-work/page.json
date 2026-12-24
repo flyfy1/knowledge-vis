@@ -1,0 +1,35 @@
+{
+  "slug": "how-elevators-work",
+  "kind": "essay",
+  "category": "engineering",
+  "subtopic": "machines",
+  "stage": "senior",
+  "path": "engineering/machines/how-elevators-work/",
+  "tags": [
+    { "zh": "电梯", "en": "Elevators" },
+    { "zh": "机械", "en": "Machines" },
+    { "zh": "安全", "en": "Safety" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-24",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224a",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；事实和数字在写作时打开来源核对，记录在 BRIEF.md；模型数字由页面代码算出并有测试钉住。2026-12-24 由另一个没有参与写作的 Claude Code 会话（同一模型）独立评审并修改；没有经过电梯工程师审阅。",
+    "en": "Written by Claude Code (claude-opus-5-6). Sources for the facts and figures were opened while writing and are logged in BRIEF.md; every model number comes from the page's own code and is pinned by tests. Independently reviewed and corrected on 2026-12-24 by a separate Claude Code session that took no part in the writing (same model); not reviewed by an elevator engineer."
+  },
+  "dynamicKeys": {
+    "u": ["kg", "kj", "deg", "gee", "x", "ms", "m", "cm", "s", "min", "pct"],
+    "ch2.say": ["car", "cw", "even"],
+    "ch3.say": ["hold", "slip"],
+    "ch3.state": ["hold", "slip"],
+    "ch5.say": ["whole", "hold", "stop", "stopfew", "pit", "pitfew"],
+    "ch5.cv": ["hangs", "gripped", "pit"],
+    "ch6.say": ["none", "early", "timed"],
+    "ch8.say": ["light", "heavy", "over"],
+    "ch9.say": ["under", "over", "wless", "wmore", "wsame", "jless", "jmore", "jsame"],
+    "ch9.cv": ["all", "group"]
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }]
+}
