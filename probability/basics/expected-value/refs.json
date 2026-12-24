@@ -6,6 +6,11 @@
    "from": "s3e",
    "to": "how-online-ads-pay-a-page",
    "anchor": "ch3"
+  },
+  {
+   "from": "s5e",
+   "to": "is-pascals-wager-a-good-bet",
+   "anchor": "ch5"
   }
  ],
  "backlinks": [
@@ -134,6 +139,23 @@
     {
      "from": "step6",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "is-pascals-wager-a-good-bet",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step0"
+    },
+    {
+     "from": "ch8",
+     "to": "step5"
+    },
+    {
+     "from": "ch9",
+     "to": "step4"
     }
    ]
   },

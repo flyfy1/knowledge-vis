@@ -19,6 +19,15 @@
    ]
   },
   {
+   "from": "why-you-cannot-divide-by-zero",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "what-is-eulers-number",
    "links": [
     {

@@ -1,0 +1,97 @@
+{
+  "slug": "why-an-hour-has-sixty-minutes",
+  "kind": "essay",
+  "status": "live",
+  "created": "2026-12-24",
+  "category": "history",
+  "subtopic": "technology",
+  "stage": "senior",
+  "path": "history/technology/why-an-hour-has-sixty-minutes/",
+  "tags": [
+    {
+      "zh": "计时",
+      "en": "Timekeeping"
+    },
+    {
+      "zh": "六十进制",
+      "en": "Base 60"
+    },
+    {
+      "zh": "数字史",
+      "en": "History of Numbers"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；说法对照过公开来源，其中一部分只读到摘要或转述，正文里标明，清单见 BRIEF.md；模型数字由页面代码算出并有测试钉住。还没有历史学者或计量学者审过。",
+    "en": "Written by Claude Code (claude-opus-5-6). Claims were checked against published sources, some of them only as abstracts or second-hand, which the text marks; the list is in BRIEF.md. Model numbers come from the page’s own code and are pinned by tests. No historian or metrologist has reviewed it yet."
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "dynamicKeys": {
+    "u": [
+      "min",
+      "sec",
+      "deg",
+      "parts",
+      "nth"
+    ],
+    "mon": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "ch2.say": [
+      "whole",
+      "rest",
+      "top",
+      "not"
+    ],
+    "ch3.say": [
+      "zero",
+      "one",
+      "many"
+    ],
+    "ch5.say": [
+      "long",
+      "short",
+      "same",
+      "noon"
+    ],
+    "ch11.say": [
+      "easy",
+      "mult"
+    ],
+    "ch11.row": [
+      "0",
+      "1",
+      "2"
+    ]
+  }
+}

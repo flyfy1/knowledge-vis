@@ -2224,6 +2224,56 @@ chapters.push(
   ['缸中之脑', 'brain in a vat', SIMULATION + '#ch7'],
   ['语义外在论', 'semantic externalism', SIMULATION + '#ch8'],
 );
+// why-salt-melts-ice (2026-12-24, chemistry/solutions).
+const SALT = 'chemistry/solutions/why-salt-melts-ice/';
+chapters.push(
+  ['盐水几度结冰', 'freezing point of salt water', SALT + '#ch3'],
+  ['共晶点', 'eutectic temperature of salt', SALT + '#ch4'],
+  ['冰加盐为什么更冷', 'why does salt make ice colder', SALT + '#ch5'],
+  ['冰淇淋为什么不硬', 'why is ice cream soft', SALT + '#ch7'],
+  ['甜菜汁融雪', 'road salt alternatives', SALT + '#ch10'],
+  ['融雪盐最低温度', 'at what temperature does salt stop working', SALT + '#ch11'],
+);
+// how-tunnels-are-built-underwater (2026-12-24, engineering/tunnels).
+const TUNNEL = 'engineering/tunnels/how-tunnels-are-built-underwater/';
+chapters.push(
+  ['盾构机工作原理', 'how does a tunnel boring machine work', TUNNEL + '#ch3'],
+  ['掌子面压力', 'tunnel face pressure', TUNNEL + '#ch4'],
+  ['沉管隧道', 'immersed tube tunnel', TUNNEL + '#ch6'],
+  ['海底隧道里的水怎么排', 'how do undersea tunnels keep water out', TUNNEL + '#ch7'],
+  ['地铁施工地面沉降', 'does tunnelling damage houses', TUNNEL + '#ch8'],
+  ['世界最长海底隧道', 'longest undersea tunnel', TUNNEL + '#ch10'],
+);
+// why-an-hour-has-sixty-minutes (2026-12-24, history/technology).
+const SIXTY = 'history/technology/why-an-hour-has-sixty-minutes/';
+chapters.push(
+  ['巴比伦六十进制', 'why did the Sumerians use base 60', SIXTY + '#ch1'],
+  ['巴比伦数字', 'Babylonian numerals', SIXTY + '#ch3'],
+  ['古埃及的小时', 'unequal hours', SIXTY + '#ch5'],
+  ['十二时辰', 'ancient Chinese timekeeping', SIXTY + '#ch6'],
+  ['法国十进制时间', 'French Revolutionary time', SIXTY + '#ch8'],
+  ['零的发明', 'origin of Arabic numerals', SIXTY + '#ch9'],
+  ['秒的重新定义', 'redefinition of the second', SIXTY + '#ch10'],
+);
+// why-you-cannot-divide-by-zero (2026-12-24, math/arithmetic).
+const DIVZERO = 'math/arithmetic/why-you-cannot-divide-by-zero/';
+chapters.push(
+  ['0 除以 0', '0 divided by 0', DIVZERO + '#ch2'],
+  ['黎曼球面', 'Riemann sphere', DIVZERO + '#ch6'],
+  ['除零错误', 'ZeroDivisionError', DIVZERO + '#ch7'],
+  ['约克敦号除以0', 'USS Yorktown divide by zero', DIVZERO + '#ch8'],
+  ['0.999循环等于1吗', 'is 0.9 repeating equal to 1', DIVZERO + '#ch9'],
+  ['负负得正', 'why is a negative times a negative a positive', DIVZERO + '#ch10'],
+);
+// is-pascals-wager-a-good-bet (2026-12-24, philosophy/ethics).
+const PASCAL = 'philosophy/ethics/is-pascals-wager-a-good-bet/';
+chapters.push(
+  ['混合策略反驳', 'mixed strategies objection', PASCAL + '#ch5'],
+  ['多神反驳', 'many gods objection', PASCAL + '#ch6'],
+  ['信念的伦理', 'doxastic voluntarism', PASCAL + '#ch7'],
+  ['帕斯卡打劫', 'pascal\'s mugging', PASCAL + '#ch8'],
+  ['极小概率 极大价值', 'fanaticism decision theory', PASCAL + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2645,6 +2695,31 @@ for (const q of ['动画的原理', 'how does animation work']) {
 for (const q of ['我们活在模拟世界里吗', 'are we living in a simulation']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === SIMULATION, `"${q}" opens the page ${SIMULATION} itself (got ${hit && hit.href})`);
+}
+// why-salt-melts-ice: the question of the whole page opens the page itself.
+for (const q of ['撒盐为什么能化冰', 'why does salt melt ice', '盐为什么能融化冰', 'why does salt melt ice and make it colder']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === SALT, `"${q}" opens the page ${SALT} itself (got ${hit && hit.href})`);
+}
+// how-tunnels-are-built-underwater: the question of the whole page opens the page itself.
+for (const q of ['海底隧道是怎么建的', 'how are underwater tunnels built']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === TUNNEL, `"${q}" opens the page ${TUNNEL} itself (got ${hit && hit.href})`);
+}
+// why-an-hour-has-sixty-minutes: the question of the whole page opens the page itself.
+for (const q of ['为什么一小时有60分钟', 'why are there 60 minutes in an hour']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === SIXTY, `"${q}" opens the page ${SIXTY} itself (got ${hit && hit.href})`);
+}
+// why-you-cannot-divide-by-zero: the question of the whole page opens the page itself.
+for (const q of ['为什么0不能做除数', 'why can\'t you divide by zero']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === DIVZERO, `"${q}" opens the page ${DIVZERO} itself (got ${hit && hit.href})`);
+}
+// is-pascals-wager-a-good-bet: the question of the whole page opens the page itself.
+for (const q of ['帕斯卡的赌注是什么', 'what is pascal\'s wager', '帕斯卡的赌注', 'pascal\'s wager']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === PASCAL, `"${q}" opens the page ${PASCAL} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

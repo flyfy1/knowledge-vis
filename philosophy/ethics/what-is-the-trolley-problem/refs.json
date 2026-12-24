@@ -50,6 +50,15 @@
  ],
  "backlinks": [
   {
+   "from": "is-pascals-wager-a-good-bet",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "what-consciousness-is",
    "links": [
     {
@@ -68,6 +77,15 @@
    ]
   },
   {
+   "from": "mechanical-energy",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "why-we-choose-badly",
    "links": [
     {
@@ -75,11 +93,19 @@
      "to": "ch7"
     }
    ]
+  },
+  {
+   "from": "veil-of-ignorance",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch2"
+    }
+   ]
   }
  ],
  "related": [
   "ethics-decisions",
-  "veil-of-ignorance",
   "expected-value"
  ],
  "bindings": [

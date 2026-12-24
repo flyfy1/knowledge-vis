@@ -36,7 +36,7 @@
         "zh": "变化率、有向速度与速率的说明",
         "en": "Explanations of rates of change, signed velocity and speed"
       },
-      "originalAuthorship": "not asserted; prior contributions retained; one sentence that links to why-achilles-catches-the-tortoise added by a Claude Code registrar session on 2026-12-24 (commit 15f4cef8f)",
+      "originalAuthorship": "not asserted; prior contributions retained; one sentence that links to why-achilles-catches-the-tortoise added by a Claude Code registrar session on 2026-12-24 (commit 15f4cef8f); one sentence that links to why-you-cannot-divide-by-zero added by a Claude Code registrar session on 2026-12-25 (commit 96564d89f)",
       "path": "math/calculus/derivative/index.html",
       "previousSourceRevision": "f60206b085b573f39957895900b60e7f92ba1a73",
       "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
@@ -70,20 +70,6 @@
       "path": "math/calculus/integral/index.html",
       "previousSourceRevision": "f60206b085b573f39957895900b60e7f92ba1a73",
       "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
-    },
-    "inverted-pendulum": {
-      "developer": "Claude Code",
-      "edition": "claude-code-inverted-pendulum-20261224",
-      "kind": "revised",
-      "sourceRevision": "50024305e760997964389d638b9d14d65ff3db8a",
-      "scope": {
-        "zh": "2026-12-24 由 claude-opus-5-6 并入已退役的 Claude Code 平行版（claude-opus-5-5，2026-11-09）：第 1 步的 τ = √(L/g)、翻倍时间与杆长平方根定律，第 4 步的特征方程、极点与阻尼比表，第 7 步电机极限的硬边界，以及新增的第 6 步「车也要回家」（位置回路、极点配置、非最小相位）；平行版的 model.js 改名 analysis.js 留在本页。原版七个实验与其余行文不在此列，作者未记录",
-        "en": "Merged on 2026-12-24 by claude-opus-5-6 from the retired Claude Code parallel edition (claude-opus-5-5, 2026-11-09): the time constant and doubling times in step 1, the characteristic equation with the pole and damping tables in step 4, the hard motor-limit bound in step 7, and the new step 6 on the cart running away (position loop, pole placement, non-minimum phase); the parallel edition’s model.js stayed as analysis.js. The original seven labs and the rest of the prose are not covered here, and their author is not recorded"
-      },
-      "originalAuthorship": "not asserted for the original lesson; prior contributions retained. The sections listed above were written from scratch by Claude Code (claude-opus-5-5) as a parallel edition and rewritten for this page by Claude Code (claude-opus-5-6), which recomputed every number with this page’s g = 9.8 and its own two engines; see that page’s BRIEF.md and specs/claude-code-editions.md",
-      "path": "signal/control/inverted-pendulum/index.html",
-      "model": "claude-opus-5-6 (2026-12-24 merge; the merged material by claude-opus-5-5)",
-      "thinking": "on, effort unavailable"
     },
     "laplace": {
       "developer": "Codex",
@@ -175,7 +161,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-trigonometry-20261223",
       "kind": "original",
-      "sourceRevision": "b6c8ce21c6880a568157eefbc9d14ca0aafc88d4",
+      "sourceRevision": "96564d89fb2b60718d7ae955a88be13b476780b4",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；单位圆数值表、象限符号表、弧度换算、摩天轮算例和问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the unit circle chart, the table of signs, the conversion of degrees, the Ferris wheel example and the questions are new, by claude-opus-5-6"
@@ -183,7 +169,8 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (e683043f1fc57bec5d5f30587d2434d491aa883c, variants/claude-code/trigonometry/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which put the unit circle and a full chart of values first and added a table of signs, conversions, a Ferris wheel example and questions; self-checked, no independent review yet",
       "path": "math/geometry/trigonometry/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
+      "previousSourceRevision": "b6c8ce21c6880a568157eefbc9d14ca0aafc88d4"
     },
     "velocity-vt": {
       "developer": "Claude Code",
@@ -425,7 +412,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-veil-of-ignorance-20261108",
       "kind": "original",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "015111d5f34aa9a813debc23a0df6bf3cc00c645",
       "scope": {
         "zh": "整课从零编写：无知之幕、平均原则、最大最小原则、风险态度与再分配代价",
         "en": "Whole lesson written from scratch: veil of ignorance, average rule, maximin, risk attitude and the cost of redistribution"
@@ -433,13 +420,13 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); independently reviewed 2026-11-09 by a separate Claude Code session (same model), see specs/reviews/claude-pages-review-20261109.md; cross-model review pending",
       "path": "psychology/ethics/veil-of-ignorance/index.html",
       "originalSourceRevision": "fe8cb63af518c22d187a1e8e8d27f542edbdadb0",
-      "previousSourceRevision": "3c0ba3f9f0525e832bb2ec380c3f8bb8800e0c1a"
+      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b"
     },
     "vowel-space": {
       "developer": "Claude Code",
       "edition": "claude-code-vowel-space-20261108",
       "kind": "original",
-      "sourceRevision": "852481852b499207633f629933936f04a9f87379",
+      "sourceRevision": "015111d5f34aa9a813debc23a0df6bf3cc00c645",
       "scope": {
         "zh": "整课从零编写：基频与共振峰、F1–F2 元音平面、三组说话人与说话人归一化",
         "en": "Whole lesson written from scratch: F0 and formants, the F1–F2 vowel plane, three speaker groups and speaker normalisation"
@@ -447,7 +434,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); independently reviewed 2026-11-09 by a separate Claude Code session (same model), see specs/reviews/claude-pages-review-20261109.md; cross-model review pending",
       "path": "language/phonology/vowel-space/index.html",
       "originalSourceRevision": "0b10e5531f5804abfccf9a7e52904693c7ee0e81",
-      "previousSourceRevision": "981b43c5901c00d955246a2ebe20bcff866c6758"
+      "previousSourceRevision": "852481852b499207633f629933936f04a9f87379"
     },
     "population-ecology": {
       "developer": "Codex",
@@ -1906,20 +1893,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/climate-feedback/index.html"
     },
-    "cosmology-expansion": {
-      "developer": "Claude Code",
-      "edition": "claude-code-cosmology-expansion-20261224",
-      "kind": "original",
-      "sourceRevision": "f49d6eb721a2505da1b4481924913726e984619c",
-      "scope": {
-        "zh": "尺度因子、哈勃定律、从带噪声的数据量 H₀、红移、膨胀史、三种距离六个实验及其模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；开头的直接回答与数值表、z = 0.1 的算例与三种距离对照表、问答由 claude-opus-5-6 新写",
-        "en": "The six labs on the scale factor, Hubble’s law, fitting H₀ to noisy data, redshift, the expansion history and the three distances, with their models, written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 they replace the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct answer and its table of values, the worked example at z = 0.1 with the three-distance table, and the questions are new, by claude-opus-5-6"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (variants/claude-code/cosmology-expansion/, commit c2d1cb6d); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added the direct answer, a worked example, two tables and the questions; the numbers were recomputed from the page’s own model, and the measured values of H₀ and the age of the universe were checked against the Planck 2018 and SH0ES papers",
-      "path": "earth/astronomy/cosmology-expansion/index.html",
-      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
-    },
     "cc-gravity-orbits": {
       "developer": "Claude Code",
       "edition": "claude-code-gravity-orbits-20261109",
@@ -2188,8 +2161,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-numbers-lie-20261111",
       "kind": "original",
-      "sourceRevision": "ac99c76bb2542d7e872bb8a74bdb8202b8314fef",
-      "previousSourceRevision": "2a881a7837977a1fc93673285445315363c26330",
+      "sourceRevision": "015111d5f34aa9a813debc23a0df6bf3cc00c645",
+      "previousSourceRevision": "ac99c76bb2542d7e872bb8a74bdb8202b8314fef",
       "scope": {
         "zh": "整篇长文从零编写：辛普森悖论、平均数与中位数、幸存者偏差、均值回归、基础比率、多重比较、相对风险与古德哈特定律",
         "en": "Whole essay written from scratch: Simpson’s paradox, mean versus median, survivorship bias, regression to the mean, base rates, multiple comparisons, relative risk and Goodhart’s law"
@@ -2216,8 +2189,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-inside-a-phone-20261111",
       "kind": "original",
-      "sourceRevision": "07c1342aa4e778fecaea7a37193a2fdb9dc90056",
-      "previousSourceRevision": "cf7d70e3672dead9e2754dc549663eee2ca9977a",
+      "sourceRevision": "015111d5f34aa9a813debc23a0df6bf3cc00c645",
+      "previousSourceRevision": "07c1342aa4e778fecaea7a37193a2fdb9dc90056",
       "scope": {
         "zh": "整篇长文从零编写：GPS 与钟差、电池内阻、三原色与子像素、加速度计、电容触摸、散粒噪声、纠错码与基站切换",
         "en": "Whole essay written from scratch: GPS and clock bias, battery internal resistance, RGB subpixels, the accelerometer, capacitive touch, shot noise, error-correcting codes and cell handover"
@@ -2314,7 +2287,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-the-sky-is-blue-20261111",
       "kind": "original",
-      "sourceRevision": "356576589a01a8ef88d8e839720daf118827f0ee",
+      "sourceRevision": "015111d5f34aa9a813debc23a0df6bf3cc00c645",
       "scope": {
         "zh": "整篇长文从零编写：瑞利散射与 1/λ⁴、天空光的光谱、眼睛为什么不认紫、落日与大气质量、天空的明暗分布、米氏散射与白云、火星的天空、多次散射与臭氧",
         "en": "Whole essay written from scratch: Rayleigh scattering and 1/λ⁴, the skylight spectrum, why the eye does not see violet, sunsets and air mass, the sky gradient, Mie scattering and white clouds, the Martian sky, multiple scattering and ozone"
@@ -2322,7 +2295,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-11 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "physics/optics/why-the-sky-is-blue/index.html",
       "originalSourceRevision": "e8ef5c4a120a6c00bc303ccf36d03c7e88e769b7",
-      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b"
+      "previousSourceRevision": "356576589a01a8ef88d8e839720daf118827f0ee"
     },
     "where-a-mortgage-payment-goes": {
       "developer": "Claude Code",
@@ -2342,9 +2315,9 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-fermented-tofu-tastes-good-20261112",
       "kind": "original",
-      "sourceRevision": "df392b3c25ed574c0a3bf252019c0a4f86d84b4b",
+      "sourceRevision": "015111d5f34aa9a813debc23a0df6bf3cc00c645",
       "originalSourceRevision": "5557dab515679e4e7fe8e3e321581334da8339ca",
-      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "previousSourceRevision": "df392b3c25ed574c0a3bf252019c0a4f86d84b4b",
       "scope": {
         "zh": "整篇长文从零编写：蛋白质随机断链、内切酶与外切酶、鲜味协同、盐与水分活度、气味活度值、碱向蛋内扩散、腐乳与松花蛋的比较、稀释分析",
         "en": "Whole essay written from scratch: random scission of protein chains, endo- and exo-peptidases, umami synergy, salt and water activity, odour activity values, alkali diffusing into an egg, sufu compared with century egg, dilution analysis"
@@ -2724,7 +2697,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-cpu-does-math-20261116",
       "kind": "original",
-      "sourceRevision": "554ec3ee107c1fdeed6db4cbd152d10773409f64",
+      "sourceRevision": "96564d89fb2b60718d7ae955a88be13b476780b4",
       "scope": {
         "zh": "整篇长文从零编写：binary32 的三段位、ulp、舍入模式、次正规数与 NaN、抵消与求和、FMA、FP16 与 BF16 与 8 位浮点、INT8 与块缩放格式、SIMD 与掩码、自动向量化、乘加的延迟吞吐与宽向量降频、SVE 与 SME 与 AMX、CPU 数值计算前沿",
         "en": "Whole essay written from scratch: the three fields of binary32, ulps, rounding modes, subnormals and NaN, cancellation and summation, FMA, FP16, BF16 and 8-bit floats, INT8 and block-scaled formats, SIMD and masks, auto-vectorisation, FMA latency, throughput and wide-vector downclocking, SVE, SME and AMX, the CPU numerics frontier"
@@ -2732,7 +2705,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as the first essay in the Markdown site template; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-16 by a separate Claude Code session (same model), see the page BRIEF.md and specs/reviews/how-a-cpu-does-math-review-20261116.md; cross-model review pending",
       "path": "computing/systems/how-a-cpu-does-math/index.html",
       "originalSourceRevision": "b6dcadc4caafebb54d52f0f70e5ffe1fe6c9677a",
-      "previousSourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7"
+      "previousSourceRevision": "554ec3ee107c1fdeed6db4cbd152d10773409f64"
     },
     "kepler-orbits": {
       "developer": "Claude Code",
@@ -2777,7 +2750,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-chatbot-writes-20261118",
       "kind": "original",
-      "sourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
+      "sourceRevision": "015111d5f34aa9a813debc23a0df6bf3cc00c645",
       "scope": {
         "zh": "整篇长文从零编写：把字切成 token、只看前一个 token 的计数、多看几个 token、词向量、注意力、温度与截断采样、用梯度下降训练、把各部分串成生成循环并对比真实模型的规模、用聊天 AI 时的三个问题",
         "en": "Whole essay written from scratch: cutting text into tokens, counting with one previous token, looking at more tokens, word vectors, attention, temperature and truncated sampling, training by gradient descent, the generation loop and the scale of real models, three questions for using a chat AI"
@@ -2785,7 +2758,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) and finished on 2026-11-18; the English copy was translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-11-18 by a separate Claude Code session (claude-opus-5-5) and revised accordingly, with the review completed by a third session (same model; cross-model review pending). See the page BRIEF.md and specs/reviews/how-a-chatbot-writes-review-20261118.md.",
       "path": "computing/ml/how-a-chatbot-writes/index.html",
       "originalSourceRevision": "5f65e9f30759267d9ea380bf8d4beb56fdee3d6a",
-      "previousSourceRevision": "dd0d1ac5f472ef22d8af13e4e9ffca1a20fff786"
+      "previousSourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531"
     },
     "what-a-frontier-model-takes": {
       "developer": "Claude Code",
@@ -3434,8 +3407,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-which-way-reactions-go-20261202",
       "kind": "original",
-      "sourceRevision": "b97ad6bc39b4b1f81b698fe2bb0041218459df28",
-      "previousSourceRevision": "ef956877aa3c6590ccce5234fd65c6b1cd6ec7e9",
+      "sourceRevision": "8163f8a028aa0fe6f0adf85f617f0f0bce8641e3",
+      "previousSourceRevision": "b97ad6bc39b4b1f81b698fe2bb0041218459df28",
       "scope": {
         "zh": "整篇长文从零编写：能量不是裁判；熵是在数排法；向周围借能量要付多少：玻尔兹曼因子；把总熵换成只看系统：吉布斯自由能；每种物质的那一份：化学势；Q、K 和平衡往哪边挪；多快是另一回事；把上坡的反应拖上去：耦合；合成氨：两头都不讨好；混还是不混：相分离；前沿在哪（2026 年 11 月）；收尾：看到一个反应，先问四件事",
         "en": "Whole essay written from scratch: Energy is not the judge; Entropy is counting arrangements; The cost of borrowing energy from the surroundings: the Boltzmann factor; Turning total entropy into a system-only quantity: Gibbs free energy ΔG; Each substance's share: chemical potential; Q, K and which way equilibrium shifts; How fast is a separate question; Pulling uphill reactions along: coupling; Ammonia synthesis: neither hot nor cold works; To mix or not: phase separation; Where the frontier is (November 2026); Closing: four questions to ask about any reaction"
@@ -3704,8 +3677,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-carbon-should-cost-20261202",
       "kind": "original",
-      "sourceRevision": "b97ad6bc39b4b1f81b698fe2bb0041218459df28",
-      "previousSourceRevision": "585b481a33eec406b10f05e80a2866226632b0ae",
+      "sourceRevision": "7554a37f89c3aa2973c66e20a6d95b4144f5c378",
+      "previousSourceRevision": "b97ad6bc39b4b1f81b698fe2bb0041218459df28",
       "scope": {
         "zh": "整篇长文从零编写：把外部成本放回价格里；定价格还是定数量；减排从便宜的做起；一吨碳的社会成本，以及折现率为什么决定一切；小概率的大灾难怎么计价；只有一些国家定价：泄漏与边境调节；前沿在哪（2026 年 12 月）：碳价的覆盖、水平和效果；收尾：看到一个碳价数字，先问三件事",
         "en": "Whole essay written from scratch: Putting the external cost back into the price; Fix the price or fix the quantity; Cut the cheapest first; The social cost of carbon, and why the discount rate decides it; How to price the small-probability catastrophe; When only some countries price: leakage and border adjustment; The frontier (December 2026): carbon prices, coverage and effects; Closing: three questions to ask of any carbon price"
@@ -3719,8 +3692,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-bridges-stand-20261202",
       "kind": "original",
-      "sourceRevision": "8cf00fe0bff8bfad13f67479ecd6204649f0f40d",
-      "previousSourceRevision": "85bd1ec79cb1e2ab1e662d745b666bb9d7583339",
+      "sourceRevision": "1ef6c3f2681aa13891542e3a9e2a885db0fd5bb7",
+      "previousSourceRevision": "8cf00fe0bff8bfad13f67479ecd6204649f0f40d",
       "scope": {
         "zh": "整篇长文从零编写：每个节点上，力都要抵消；梁怎么弯：弯矩和截面形状；细长的柱子不是被压碎的，是被压弯的；拱、悬索和斜拉：让材料只受拉或只受压；放大一倍为什么不行；风、人群和共振；留多少余量：安全系数与疲劳；前沿在哪（2026 年 12 月）：最长跨度、健康监测、垮塌调查",
         "en": "Whole essay written from scratch: Force balance at every joint; How a beam bends: bending moment and section shape; Slender columns are not crushed, they buckle; Arches, cables and cable-stays: keeping material in tension or compression; Why you cannot simply scale a bridge up; Wind, crowds and resonance; How much margin to leave: safety factors and fatigue; Where the frontier is (December 2026): record spans, health monitoring, collapse investigations"
@@ -4535,8 +4508,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-arguments-work-20261223",
       "kind": "original",
-      "sourceRevision": "0c00a736a4bd0857eb6d574f800bf83d24aa1aab",
-      "previousSourceRevision": "6cee51206fd3dd9df337fc59b89916b13c04281d",
+      "sourceRevision": "7554a37f89c3aa2973c66e20a6d95b4144f5c378",
+      "previousSourceRevision": "0c00a736a4bd0857eb6d574f800bf83d24aa1aab",
       "scope": {
         "zh": "整篇长文从零编写：什么是论证？前提、结论，和中间那一步；有效、真、可靠，有什么区别？；“如果……那么……”的四种用法，哪两种靠不住？；所有、有些、没有：怎么用三个圆圈检查？；演绎和归纳有什么区别？大多数论证是在加分；常见的逻辑谬误有哪些？什么时候它们不算错？；稻草人谬误是什么？先把对方的话说强；滑坡谬误是什么？什么时候真的会滑下去？；偷换概念和循环论证错在哪里？；机器会检查论证吗？2026 年的前沿；怎样分析一篇文章的论证？拆一份倡议书",
         "en": "Whole essay written from scratch: What is an argument? Premises, a conclusion, and the step between; Valid vs sound: what is the difference?; Which “if … then” arguments are valid?; All, some, none: how do you test a syllogism with a Venn diagram?; Deductive vs inductive: what if an argument only makes things likely?; What are the most common logical fallacies, and when are they not mistakes?; What is a straw man argument, and what is steelmanning?; Slippery slope fallacy: when does the slope really slip?; What is equivocation, and what is wrong with circular reasoning?; Can AI check an argument? The frontier in 2026; How do you analyse an argument in a text? Take a letter apart"
@@ -4640,7 +4613,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-latitude-longitude-20261223",
       "kind": "original",
-      "sourceRevision": "79f87f1735489ca378c22c666a7db8b6ca9a439d",
+      "sourceRevision": "2b7854fc11dccb93b60bf80bf25a2a589ea45f42",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；城市间大圆距离与地图直线的对比取自原版（Claude Sonnet）的内容，重新计算",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the comparison of real and flat-map distances between cities follows the earlier lesson (Claude Sonnet) and was recomputed"
@@ -4649,7 +4622,7 @@
       "path": "earth/geo/latitude-longitude/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "c9961ccdcc2c8dc21eee845ceb5a24ab692a70ba"
+      "previousSourceRevision": "79f87f1735489ca378c22c666a7db8b6ca9a439d"
     },
     "markov-chains": {
       "developer": "Claude Code",
@@ -4700,8 +4673,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-spicy-is-not-a-taste-20261223",
       "kind": "original",
-      "sourceRevision": "4f70aea49bdc0fe232e99428c3a0c24e0a75a30f",
-      "previousSourceRevision": "58dc74996194f75f90e9af00e2cc8042a6907a06",
+      "sourceRevision": "015111d5f34aa9a813debc23a0df6bf3cc00c645",
+      "previousSourceRevision": "4f70aea49bdc0fe232e99428c3a0c24e0a75a30f",
       "scope": {
         "zh": "整篇长文从零编写：辣是味觉吗？；辣椒素是什么，为什么吃着会觉得烫？；花椒的麻、薄荷的凉、芥末的冲，也是辣吗？；辣度是怎么量的？史高维尔单位是什么；辣椒加倍，辣会加倍吗？；太辣了，喝什么解辣？牛奶真的有用吗；能吃辣是练出来的吗？；明明是疼，为什么有人爱吃辣？中国人又是怎么吃上辣的；吃辣对身体好不好？会不会得胃溃疡；关于辣，还有什么没弄清？；怎么看懂辣度标签，把一道菜调到刚好？",
         "en": "Whole essay written from scratch: Is spicy a taste?; What is capsaicin, and why does it feel hot?; Are Sichuan pepper, mint and mustard spicy too?; What does the Scoville scale measure?; Does twice the chilli burn twice as much?; Does milk help with spicy food, or water, or sugar?; Can you build up a tolerance to spicy food?; Why do people like spicy food, and how did chillies reach China?; Is spicy food bad for you, or good?; What don't we know yet about spiciness?; How do you read a heat label and get a dish just right?"
@@ -4730,8 +4703,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-we-believe-wrong-things-20261223",
       "kind": "original",
-      "sourceRevision": "d96ce39544674d6f8fe38fd792aa07e1b666dd85",
-      "previousSourceRevision": "5aeb2fe75e4a20d19104aac0a977b250b4d22f43",
+      "sourceRevision": "7554a37f89c3aa2973c66e20a6d95b4144f5c378",
+      "previousSourceRevision": "d96ce39544674d6f8fe38fd792aa07e1b666dd85",
       "scope": {
         "zh": "整篇长文从零编写：确认偏误是什么？先玩一局 2-4-6；四张卡片：为什么想不到去翻那张能推翻的？；面对同一份证据，两边为什么还是谈不拢？；聪明人是不是更会骗自己？；为什么听多了就觉得是真的？；为什么事后总觉得“我早就知道”？；达克效应是什么？原论文里没有那座“愚昧之山”；达克效应是真的吗，还是统计造成的？；纠正错误信息，会适得其反吗？；能不能提前打预防针？AI 又带来了什么？；怎样克服确认偏误？什么办法有用，有多大用？",
         "en": "Whole essay written from scratch: What is confirmation bias? Start with a round of 2-4-6; The Wason card task: why don’t we turn the card that could prove us wrong?; Why do two sides read the same evidence and still disagree?; Are smart people better at fooling themselves?; Why does hearing something often make it feel true?; Hindsight bias: why does it feel as if we knew it all along?; What is the Dunning–Kruger effect? There is no “Mount Stupid” in the paper; Is the Dunning–Kruger effect real, or a statistical artifact?; Does correcting misinformation backfire?; Can prebunking protect us, and which side is AI on?; How to overcome confirmation bias: what works, and by how much?"
@@ -4775,8 +4748,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-calendars-keep-time-20261223",
       "kind": "original",
-      "sourceRevision": "94c3eb0c17b44767aed153acbc32cd1660f32f6f",
-      "previousSourceRevision": "73e95831e709ac6f479cef73f025c2661e769478",
+      "sourceRevision": "2b7854fc11dccb93b60bf80bf25a2a589ea45f42",
+      "previousSourceRevision": "94c3eb0c17b44767aed153acbc32cd1660f32f6f",
       "scope": {
         "zh": "整篇长文从零编写：为什么要有闰年？因为一年多出不到四分之一天；为什么 12 个月凑不成一年？；九月为什么叫 September？月份名字的来历；1582 年消失的十天是怎么回事？；伊斯兰历为什么每年提前十一天左右？；希伯来历怎样让逾越节总在春天？；农历的初一是怎么定的？大月小月谁说了算；二十四节气是怎么来的？它是太阳的刻度；为什么有闰月？闰几月是怎么定的；还有什么没定下来？闰秒、远日期和统一的伊斯兰历；农历生日怎么算？换算器和用法",
         "en": "Whole essay written from scratch: Why do we have leap years? Because a year has almost a quarter of a day left over; Why don’t 12 lunar months make a year?; Why is September the ninth month? How the months got their names; What happened to the ten lost days of 1582?; Why does Ramadan move about 11 days earlier each year?; How does the Hebrew calendar keep Passover in spring?; Is the Chinese calendar a lunar calendar? How its months begin; What are the 24 solar terms? Marks on the Sun’s path; How is the Chinese leap month chosen?; What is still unsettled? Leap seconds, far-off dates and a shared Islamic calendar; How do I find my Chinese calendar birthday? A converter"
@@ -4790,8 +4763,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-ocean-currents-work-20261223",
       "kind": "original",
-      "sourceRevision": "94c3eb0c17b44767aed153acbc32cd1660f32f6f",
-      "previousSourceRevision": "201d6edad19053cd1e5bf51820e02138a3de941f",
+      "sourceRevision": "8163f8a028aa0fe6f0adf85f617f0f0bce8641e3",
+      "previousSourceRevision": "94c3eb0c17b44767aed153acbc32cd1660f32f6f",
       "scope": {
         "zh": "整篇长文从零编写：洋流是怎么形成的？风往前推，水却往旁边走；大洋里为什么有五个大圈？；黑潮和湾流为什么又窄又急？；冷而咸的水为什么会往下沉？；海水走一圈要多久？湾流让欧洲变暖了吗？；上升流为什么能养出大渔场？；正常年份的太平洋是什么样？；厄尔尼诺是什么意思，和拉尼娜有什么区别？；北大西洋的环流会不会突然停下？；前沿：洋流和厄尔尼诺，还有哪些没弄清？；怎么看懂“今年有厄尔尼诺”的新闻？",
         "en": "Whole essay written from scratch: What causes ocean currents? The wind pushes, and the water goes sideways; Why does the ocean have five great circles?; Why are the Gulf Stream and the Kuroshio so narrow and fast?; Why does cold, salty water sink?; How long does the ocean conveyor take, and does the Gulf Stream warm Europe?; Why does upwelling make great fishing grounds?; What does the Pacific look like in a normal year?; What is El Niño, and how is it different from La Niña?; Could the Atlantic circulation suddenly stop?; The frontier: what is still unknown about currents and El Niño?; How do you read a headline that says “El Niño is here”?"
@@ -5414,7 +5387,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-polygon-angles-20261224",
       "kind": "original",
-      "sourceRevision": "8d0bceeece099b035808a2ce091c48d63fad6248",
+      "sourceRevision": "015111d5f34aa9a813debc23a0df6bf3cc00c645",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；公式的直接答案、四边形、正多边形角度表与反求边数、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct answer with the formula, the quadrilateral, the table of regular polygons with finding the number of sides, and the questions are new, by claude-opus-5-6"
@@ -5423,7 +5396,7 @@
       "path": "math/geometry/polygon-angles/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)",
-      "previousSourceRevision": "7566dbf250f910dd9a70b0574d928297d9834339"
+      "previousSourceRevision": "8d0bceeece099b035808a2ce091c48d63fad6248"
     },
     "doppler-effect": {
       "developer": "Claude Code",
@@ -5444,7 +5417,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-conic-sections-20261224",
       "kind": "original",
-      "sourceRevision": "b07aa120ffe4e7972887ee82704bdc719623f303",
+      "sourceRevision": "015111d5f34aa9a813debc23a0df6bf3cc00c645",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；四种曲线对照表、看方程认曲线（原版主题，新图与新模型）、例题、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the table of the four curves, naming a curve from its equation (a subject of the earlier lesson, with a new figure and model), the examples and the questions are new, by claude-opus-5-6"
@@ -5452,7 +5425,8 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (ffea5fbed19845085f629eaedb5840dece5a5bd9, variants/claude-code/conic-sections/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a table of the four curves, rebuilt the equation figure of the earlier lesson, and added worked examples and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
       "path": "math/geometry/conic-sections/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)",
+      "previousSourceRevision": "b07aa120ffe4e7972887ee82704bdc719623f303"
     },
     "food-web": {
       "developer": "Claude Code",
@@ -5662,8 +5636,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-where-wastewater-goes-20261224",
       "kind": "original",
-      "sourceRevision": "9a99367e389f41dda96d2fa8f055b815be2f025e",
-      "previousSourceRevision": "0c521eedd5545f31d7066c792dd330afbac8481a",
+      "sourceRevision": "1ef6c3f2681aa13891542e3a9e2a885db0fd5bb7",
+      "previousSourceRevision": "9a99367e389f41dda96d2fa8f055b815be2f025e",
       "scope": {
         "zh": "整篇长文从零编写：马桶冲下去的水去哪了？；下水道为什么不臭，又为什么不堵？；下大雨时，污水为什么会溢出来？；污水进了处理厂，先做什么？；活性污泥是什么？；为什么要一直吹气，又为什么要除氮除磷？；污水直接排进河里会怎样？；污泥去哪了，处理过的水能再用吗？；化粪池是什么原理？没有下水道的地方怎么办？；从污水里怎么看出疫情？；湿巾能冲马桶吗？哪些东西不能冲？",
         "en": "Whole essay written from scratch: Where does toilet water go?; Why don’t drains smell, and why don’t sewers clog?; Why do sewers overflow when it rains?; What happens first at a sewage treatment plant?; What is activated sludge?; Why do plants blow air, and why remove nitrogen and phosphorus?; What happens if sewage goes straight into a river?; Where does the sludge go, and can treated water be reused?; How does a septic tank work, and what if there is no sewer?; How can sewage reveal an epidemic?; Can you flush wet wipes? What should never go down the drain?"
@@ -5917,8 +5891,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-ships-float-20261224",
       "kind": "original",
-      "sourceRevision": "7c63988ddbf37302fdf5cb904bf2c88d6969dcb6",
-      "previousSourceRevision": "8eaf6958f0eb06d8c17311d4693d34e6c8e7cffd",
+      "sourceRevision": "1ef6c3f2681aa13891542e3a9e2a885db0fd5bb7",
+      "previousSourceRevision": "7c63988ddbf37302fdf5cb904bf2c88d6969dcb6",
       "scope": {
         "zh": "整篇长文从零编写：为什么钢块会沉，钢做的船却能浮？；船能装多少货？排水量、吃水和载重线；船为什么不会翻？重心、浮心和稳心；船歪到多少度就回不来了？；船为什么会晃，稳的船为什么反而晃得难受？；舱里一点水为什么能让船翻？自由液面；水密隔舱：为什么进水只淹一格？；泰坦尼克号为什么会沉？；渡轮和货船为什么会翻？进水、超载和装货；前沿：2026 年还没弄清楚的事；看一条船，先看哪三样？",
         "en": "Whole essay written from scratch: Why does a lump of steel sink but a steel ship float?; How much can a ship carry? Displacement, draught and the load line; Why don't ships tip over? Gravity, buoyancy and the metacentre; How far can a ship lean before she can't come back?; Why do ships roll, and why is a very stable ship uncomfortable?; How can a little loose water capsize a ship? The free surface effect; Watertight compartments: why does only one section flood?; Why did the Titanic sink?; Why do ferries and cargo ships capsize?; What is still not understood (2026); Three things to look at on any ship"
@@ -6095,8 +6069,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-oil-and-water-dont-mix-20261224",
       "kind": "original",
-      "sourceRevision": "be0181ae70b7542f2b9deae89f600f91571ed60b",
-      "previousSourceRevision": "5e8a4b158d18e24bc63150b62f0646d0de2a66c8",
+      "sourceRevision": "015111d5f34aa9a813debc23a0df6bf3cc00c645",
+      "previousSourceRevision": "be0181ae70b7542f2b9deae89f600f91571ed60b",
       "scope": {
         "zh": "整篇长文从零编写：沙拉汁摇匀了，为什么还会分层？；油和水到底为什么不相溶？；把油打成小滴，要付出什么？；蛋黄里有什么，能做成蛋黄酱？；一个蛋黄能留住多少油？；蛋黄酱为什么会散，怎么救？；肥皂为什么能去油？；牛奶、黄油、冰淇淋和沙拉汁有什么不同？；分散剂能清除海上的溢油吗？；还有哪些没有定论？（2026 年 12 月）；怎样做出不分层的酱？",
         "en": "Whole essay written from scratch: Why does salad dressing separate after you shake it?; So why don't oil and water mix in the first place?; What does it take to break oil into tiny drops?; What in egg yolk makes mayonnaise possible?; How much oil can one egg yolk hold?; Why does mayonnaise split, and how do you fix it?; How does soap work on grease?; How are milk, butter, ice cream and dressing different?; Do dispersants clean up an oil spill?; What is still being argued about? (December 2026); How do you make a sauce that doesn't separate?"
@@ -6140,8 +6114,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-buildings-survive-earthquakes-20261224",
       "kind": "original",
-      "sourceRevision": "b97ad6bc39b4b1f81b698fe2bb0041218459df28",
-      "previousSourceRevision": "85bd1ec79cb1e2ab1e662d745b666bb9d7583339",
+      "sourceRevision": "1ef6c3f2681aa13891542e3a9e2a885db0fd5bb7",
+      "previousSourceRevision": "b97ad6bc39b4b1f81b698fe2bb0041218459df28",
       "scope": {
         "zh": "整篇长文从零编写：地震是怎么把楼推倒的？；高楼和矮楼，哪个更怕地震？；什么是反应谱？；为什么抗震设计允许楼受损？；什么样的楼最容易在地震中倒塌？；软土和液化：为什么有时是地先坏了？；木头房子和斗拱真的更抗震吗？；隔震楼是什么？基础隔震怎么工作？；台北 101 的阻尼器有什么用？；抗震技术的前沿：震后马上能用的楼（截至 2026 年 12 月）；地震来了怎么办？“抗八级”又是什么意思？",
         "en": "Whole essay written from scratch: How do earthquakes make buildings collapse?; Are tall or short buildings safer in an earthquake?; What is an earthquake response spectrum?; Why do building codes allow earthquake damage?; Which buildings are most likely to collapse in an earthquake?; What are soil amplification and liquefaction?; Are wooden houses and dougong brackets really safer in earthquakes?; How does base isolation work?; What does the Taipei 101 tuned mass damper do?; What comes next: buildings you can use right after an earthquake (as of December 2026); What should you do during an earthquake, and what does \"resists magnitude 8\" mean?"
@@ -6305,8 +6279,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-concrete-hardens-20261224",
       "kind": "original",
-      "sourceRevision": "b97ad6bc39b4b1f81b698fe2bb0041218459df28",
-      "previousSourceRevision": "1983c6c4e2f66f77aeef075622e82fccd331d54f",
+      "sourceRevision": "1ef6c3f2681aa13891542e3a9e2a885db0fd5bb7",
+      "previousSourceRevision": "b97ad6bc39b4b1f81b698fe2bb0041218459df28",
       "scope": {
         "zh": "整篇长文从零编写：混凝土是晾干的吗？；水泥是怎么做的？；水泥遇到水发生了什么？；水加多了会怎样？；为什么要浇水养护，水下也能硬吗？；混凝土为什么怕拉不怕压？；混凝土为什么会开裂？；钢筋为什么会生锈，把混凝土胀裂？；古罗马混凝土为什么能用两千年？；怎样做少排碳的水泥？（截至 2026 年 12 月）；看到一条裂缝，能看出什么、不能看出什么？",
         "en": "Whole essay written from scratch: Does concrete harden by drying?; How is cement made?; What happens when cement meets water?; What happens if you add too much water to concrete?; Why does concrete need curing, and does it harden under water?; Why is concrete strong in compression but weak in tension?; Why does concrete crack?; Why does the steel in concrete rust and split it?; Why has Roman concrete lasted 2,000 years?; How can cement give off less carbon? (as of December 2026); What can a crack in concrete tell you, and what can't it?"
@@ -6570,6 +6544,109 @@
       "path": "philosophy/reasoning/are-we-living-in-a-simulation/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-salt-melts-ice": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-salt-melts-ice-20261224",
+      "kind": "original",
+      "sourceRevision": "8163f8a028aa0fe6f0adf85f617f0f0bce8641e3",
+      "previousSourceRevision": "b64d7b9ace9f28bf0c7947983eecf14d73b964ed",
+      "scope": {
+        "zh": "整篇长文从零编写：0 °C 的冰水里，冰在化还是在结？；加了盐，哪一边变慢了？；为什么盐水要更冷才结冰？；冷到多少度，盐就没用了？；化冰为什么会让它变得更冷？；桶里加冰和盐，怎么做出冰淇淋？；冰淇淋在冰箱里为什么不是冰块？；为什么自己做的冰淇淋有冰碴？；路上撒盐的代价是什么，除了盐还能撒什么？；还在找什么替代品？（2026 年 12 月）；看天气，能猜出撒盐有没有用吗？",
+        "en": "Whole essay written from scratch: In ice water at 0 °C, is the ice melting or freezing?; When you add salt, which side slows down?; Why does salt water freeze at a lower temperature?; How cold is too cold for salt?; Why does melting make it colder?; How do ice and salt make ice cream?; Why isn't ice cream a block of ice?; Why is my homemade ice cream icy and not creamy?; What does road salt cost, and what else can you use?; What is replacing road salt? (December 2026); Can you tell from the weather whether salt will work?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "chemistry/solutions/why-salt-melts-ice/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-tunnels-are-built-underwater": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-tunnels-are-built-underwater-20261224",
+      "kind": "original",
+      "sourceRevision": "1ef6c3f2681aa13891542e3a9e2a885db0fd5bb7",
+      "previousSourceRevision": "709895c9b53ec2fd8f6a7b80cd746d7a3e4f428b",
+      "scope": {
+        "zh": "整篇长文从零编写：海底隧道是在水里，还是在地里？；建隧道有哪三种办法？；盾构机怎么一边挖，一边挡住水？；前面要顶多大的力，才刚好？；沉管隧道是怎么造的？；两节管子在水下，怎么接得不漏？；海底隧道里的水从哪里来，怎么排？；在下面挖隧道，上面的房子会不会沉？；为什么有的选沉管，有的选盾构，有的炸石头？；现在正在建什么，什么还做不到？（2026 年 12 月）；看一条隧道，怎么猜它是怎么建的？",
+        "en": "Whole essay written from scratch: Is an underwater tunnel in the water or in the ground?; What are the three ways to build a tunnel?; How does a tunnel boring machine keep water out while it digs?; How hard should the machine push?; How is an immersed tunnel built?; How are two pieces of tunnel joined under water?; How do undersea tunnels get rid of the water that leaks in?; Do houses sink when a tunnel is dug below them?; Why are some tunnels sunk, others bored and others blasted?; Which undersea tunnels are being built now, and what is still impossible? (December 2026); How can you tell how a tunnel was built?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "engineering/tunnels/how-tunnels-are-built-underwater/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "why-an-hour-has-sixty-minutes": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-an-hour-has-sixty-minutes-20261224",
+      "kind": "original",
+      "sourceRevision": "2b7854fc11dccb93b60bf80bf25a2a589ea45f42",
+      "previousSourceRevision": "dc8f78b8c1692e94a6a8f050f3465d60240a001b",
+      "scope": {
+        "zh": "整篇长文从零编写：60 从哪里来：我们知道什么，不知道什么；60 有什么好处？为什么不用 100？；巴比伦人怎么写数字？没有 0，怎么分清 1 和 60？；一天为什么是 24 小时？；古人的一小时，为什么夏天长、冬天短？；十二时辰和一百刻：中国人怎么分一天？；“分”和“秒”是什么时候上钟表的？；法国试过一天 10 小时，为什么没成？；0 是谁发明的？阿拉伯数字是阿拉伯人发明的吗？；一秒现在怎么定？闰秒要取消了吗？（2026 年 12 月）；如果让你重新设计时间，你会怎么分？",
+        "en": "Whole essay written from scratch: Where does 60 come from? What we know and what we don’t; Why 60 and not 100? What is 60 good for?; How did the Babylonians write numbers without a zero?; Why are there 24 hours in a day?; Why were hours longer in summer than in winter?; How did ancient China divide the day? Twelve shichen and a hundred ke; When did clocks start showing minutes and seconds?; Why did decimal time fail in France?; Who invented zero, and are Arabic numerals really Arabic?; What is a second now, and are leap seconds ending? (December 2026); How would you design time from scratch?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "history/technology/why-an-hour-has-sixty-minutes/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "why-you-cannot-divide-by-zero": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-you-cannot-divide-by-zero-20261224",
+      "kind": "original",
+      "sourceRevision": "96564d89fb2b60718d7ae955a88be13b476780b4",
+      "previousSourceRevision": "adc9be19692e61928ff7022eca296f1656d09b46",
+      "scope": {
+        "zh": "整篇长文从零编写：0 为什么不能做除数？；0 ÷ 0 等于几？；1 ÷ 0 等于无穷大吗？；规定 1 ÷ 0 等于一个数，行不行？；古印度的数学家怎么除以 0？；有没有一种数学真的能除以 0？；电脑除以 0 会怎样？；除以 0 让一艘军舰停下来了吗？；0.999… 等于 1 吗？；负负为什么得正，0 的 0 次方是多少？；“1 = 2”的证明错在哪里？",
+        "en": "Whole essay written from scratch: Why can’t you divide by zero?; What is 0 divided by 0?; Is 1 divided by 0 infinity?; Why can’t we just invent an answer for 1 ÷ 0?; What did Brahmagupta, Mahavira and Bhaskara say about dividing by zero?; Is there any maths where you can divide by zero?; What happens when a computer divides by zero?; Did dividing by zero stop a warship?; Does 0.999… equal 1?; Why is a negative times a negative a positive, and what is 0 to the power of 0?; Where is the mistake in the proof that 1 = 2?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "math/arithmetic/why-you-cannot-divide-by-zero/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "is-pascals-wager-a-good-bet": {
+      "developer": "Claude Code",
+      "edition": "claude-code-is-pascals-wager-a-good-bet-20261224",
+      "kind": "original",
+      "sourceRevision": "7554a37f89c3aa2973c66e20a6d95b4144f5c378",
+      "previousSourceRevision": "33781fe9b995358e2f580cb45432d8d9d40315f1",
+      "scope": {
+        "zh": "整篇长文从零编写：帕斯卡的赌注是什么意思？；怎么把“信不信”写成一张表？；期望值怎么算？两条命、三条命；奖赏变成无穷大，会发生什么？；为什么抛硬币决定信不信，也是无穷大？；世界上有这么多宗教，该押哪一个？；人能决定自己相信什么吗？；有人许诺天大的好处，概率该给多少？；现实中哪些决定长得像帕斯卡的赌注？；截至 2026 年 12 月，哲学家还在争什么？；下次有人说“万一是真的呢”，怎么想？",
+        "en": "Whole essay written from scratch: What does Pascal’s Wager actually say?; How do you turn belief into a table?; How does expected value work? Two lives, three lives; What happens when the prize is infinite?; Why does tossing a coin score just as well?; What is the many-gods objection?; Can you choose what to believe?; What is Pascal’s mugging?; Which real decisions look like Pascal’s Wager?; What are philosophers still arguing about? The frontier in December 2026; What should you ask when someone says “but what if it’s true?”"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "philosophy/ethics/is-pascals-wager-a-good-bet/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "inverted-pendulum": {
+      "developer": "Claude Code",
+      "edition": "claude-code-inverted-pendulum-20261224",
+      "kind": "revised",
+      "sourceRevision": "50024305e760997964389d638b9d14d65ff3db8a",
+      "scope": {
+        "zh": "2026-12-24 由 claude-opus-5-6 并入已退役的 Claude Code 平行版（claude-opus-5-5，2026-11-09）：第 1 步的 τ = √(L/g)、翻倍时间与杆长平方根定律，第 4 步的特征方程、极点与阻尼比表，第 7 步电机极限的硬边界，以及新增的第 6 步「车也要回家」（位置回路、极点配置、非最小相位）；平行版的 model.js 改名 analysis.js 留在本页。原版七个实验与其余行文不在此列，作者未记录",
+        "en": "Merged on 2026-12-24 by claude-opus-5-6 from the retired Claude Code parallel edition (claude-opus-5-5, 2026-11-09): the time constant and doubling times in step 1, the characteristic equation with the pole and damping tables in step 4, the hard motor-limit bound in step 7, and the new step 6 on the cart running away (position loop, pole placement, non-minimum phase); the parallel edition’s model.js stayed as analysis.js. The original seven labs and the rest of the prose are not covered here, and their author is not recorded"
+      },
+      "originalAuthorship": "not asserted for the original lesson; prior contributions retained. The sections listed above were written from scratch by Claude Code (claude-opus-5-5) as a parallel edition and rewritten for this page by Claude Code (claude-opus-5-6), which recomputed every number with this page’s g = 9.8 and its own two engines; see that page’s BRIEF.md and specs/claude-code-editions.md",
+      "path": "signal/control/inverted-pendulum/index.html",
+      "model": "claude-opus-5-6 (2026-12-24 merge; the merged material by claude-opus-5-5)",
+      "thinking": "on, effort unavailable"
+    },
+    "cosmology-expansion": {
+      "developer": "Claude Code",
+      "edition": "claude-code-cosmology-expansion-20261224",
+      "kind": "original",
+      "sourceRevision": "f49d6eb721a2505da1b4481924913726e984619c",
+      "scope": {
+        "zh": "尺度因子、哈勃定律、从带噪声的数据量 H₀、红移、膨胀史、三种距离六个实验及其模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；开头的直接回答与数值表、z = 0.1 的算例与三种距离对照表、问答由 claude-opus-5-6 新写",
+        "en": "The six labs on the scale factor, Hubble’s law, fitting H₀ to noisy data, redshift, the expansion history and the three distances, with their models, written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 they replace the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct answer and its table of values, the worked example at z = 0.1 with the three-distance table, and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (variants/claude-code/cosmology-expansion/, commit c2d1cb6d); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added the direct answer, a worked example, two tables and the questions; the numbers were recomputed from the page’s own model, and the measured values of H₀ and the age of the universe were checked against the Planck 2018 and SH0ES papers",
+      "path": "earth/astronomy/cosmology-expansion/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
     }
   },
   "exceptions": {

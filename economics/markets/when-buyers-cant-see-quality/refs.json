@@ -280,6 +280,15 @@
    ]
   },
   {
+   "from": "is-pascals-wager-a-good-bet",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "why-we-choose-badly",
    "links": [
     {

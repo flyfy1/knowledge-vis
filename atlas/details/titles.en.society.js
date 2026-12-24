@@ -41,6 +41,7 @@ The radiocarbon clock
 Real-time bidding: an auction while the page loads
 Regular sound change: Grimm’s law
 Schelling's segregation model: mild preferences, strong patterns
+Base 60 (sexagesimal)
 Counting signs: letters, syllables or words
 Silent letters
 Ping and ze: level and oblique tones
@@ -71,6 +72,7 @@ The iambic pentameter line
 Loans create deposits
 How Many People Died in the Black Death
 The intelligibility cut-off: no single line works
+Place value without a zero
 The planning fallacy: planning for the best case again
 Versioning: basic, standard and pro
 The Rosetta Stone: names as the first key
@@ -120,6 +122,7 @@ Pyramid ramp designs
 Referential alarm calls
 Regional examination quotas
 Regulated verse: opposition and adhesion
+Seasonal hours
 Critical period for second language acquisition: cliff or slope?
 Small-world networks and six degrees
 How new forms spread: preference and drift
@@ -136,6 +139,7 @@ The Atlantic Slave Trade
 BLEU score: likeness, not correctness
 How Buddhism Took Root in China
 Character frequency and coverage: a few thousand characters cover a book
+Chinese shichen and ke
 Common law vs civil law
 The long tail of overruns: the middle project is on budget, the average is not
 The grid method: how Linear B was read
@@ -178,6 +182,7 @@ Paper Money in Song, Yuan and Ming China
 The Condorcet paradox (majority cycles)
 What congestion charges have achieved
 Costly punishment and cooperation
+French decimal time
 Dialect continuum: language or dialect
 Diminishing returns on complexity (Tainter)
 Many rough tests or one good one
@@ -226,6 +231,7 @@ Epidemics and Scapegoats
 How Farming Spread
 Floating rates: what a rate change does to the payment
 Glottochronology: why the word clock fails
+History of zero
 Explaining the Industrial Revolution: A Ledger and the Frontier
 The dispute over measuring inequality (2026)
 Interest as the price of time
@@ -277,6 +283,7 @@ What is still unknown about the pyramids (2026)
 Radiocarbon dating: open questions (2026)
 Open Questions About Religion and Society
 Learning a language with apps and AI: what is unknown
+Redefining the second (2026)
 Frontier: machine verse in metre (December 2026)
 Recommendation systems and spread: what is public (2026)
 Apportionment and the Alabama paradox

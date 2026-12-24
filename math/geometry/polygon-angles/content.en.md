@@ -29,7 +29,7 @@ k2: "Sum formula"
 
 **The interior angles of an n-sided polygon add up to (n − 2) × 180°**, and the exterior angles add up to 360° (<a class="xlink" href="https://en.wikipedia.org/wiki/Internal_and_external_angles" rel="noopener">Wikipedia</a>). From one corner you can cut an n-gon into n − 2 triangles, and each triangle’s angles add up to 180°. {#x2p1 .explain}
 
-**Example:** the angles of a hexagon add up to (6 − 2) × 180° = 4 × 180° = **720°**. In a regular hexagon each one is 720° ÷ 6 = **120°**. {#x2p2 .explain}
+**Example:** the angles of a hexagon add up to (6 − 2) × 180° = 4 × 180° = **720°**. In a regular hexagon each one is 720° ÷ 6 = **120°**. The angles round a single point decide whether a crease pattern folds flat; see [[how-paper-folds#ch6|How Many Times Can You Fold a Piece of Paper?, chapter 6]]. {#x2p2 .explain}
 
 Cut one up and see where the formula comes from {#x2h3 .sub tag=h3 i18n=text}
 

@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2299 个概念 · 3934 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2332 个概念 · 3990 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2724,6 +2724,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 位值与计数器 · 满十进一 / Place Value & the Counting Frame · Ten Makes One | ../math/arithmetic/place-value/#step2 | place-value#step2 |
 | 轴对称与旋转对称 / Line symmetry & rotational symmetry | ../math/geometry/symmetry-rotation/#step0 | symmetry-rotation#step0 |
 | 平面直角坐标系 · 点的地址 / The coordinate plane · addresses for points | ../math/algebra/coordinate-plane/#step2 | coordinate-plane#step2 |
+| 0 为什么不能做除数 / Why you can’t divide by zero | ../math/arithmetic/why-you-cannot-divide-by-zero/#ch1 | why-you-cannot-divide-by-zero |
 | 最大公因数与辗转相除法 / Greatest common divisor & Euclid’s algorithm | ../math/arithmetic/number-combinatorics/#step1 | number-combinatorics#step1 |
 | 不等式 · 天平倾斜，答案是一整段 / Inequalities · A Tilted Scale Has a Whole Range of Answers | ../math/algebra/inequalities/#step3 | inequalities#step3 |
 | 圆周角定理 · 恰好一半 / The inscribed angle theorem · exactly half | ../math/geometry/circle-angles/#step1 | circle-angles#step1 |
@@ -2739,6 +2740,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 立体几何 / Solid Geometry | ../math/geometry/solid-geometry/#step2 | solid-geometry#step2 |
 | 长方体的空间对角线 / The space diagonal of a box | ../math/geometry/space-diagonal/#step1 | space-diagonal#step1 |
 | 三视图 · 三张影子拼回立体 / Three Views · Three Shadows Rebuild a Solid | ../math/geometry/three-views/#step3 | three-views#step3 |
+| 0 ÷ 0：每个数都是答案 / 0 ÷ 0: every number is an answer | ../math/arithmetic/why-you-cannot-divide-by-zero/#ch2 | why-you-cannot-divide-by-zero |
+| 电脑除以 0：Infinity、NaN 与报错 / Dividing by zero on a computer: Infinity, NaN and errors | ../math/arithmetic/why-you-cannot-divide-by-zero/#ch7 | why-you-cannot-divide-by-zero |
+| “约克敦”号与除以 0（1997） / USS Yorktown and the division by zero (1997) | ../math/arithmetic/why-you-cannot-divide-by-zero/#ch8 | why-you-cannot-divide-by-zero |
+| 0.999… 等于 1 / 0.999… equals 1 | ../math/arithmetic/why-you-cannot-divide-by-zero/#ch9 | why-you-cannot-divide-by-zero |
+| 负负为什么得正 / Why a negative times a negative is positive | ../math/arithmetic/why-you-cannot-divide-by-zero/#ch10 | why-you-cannot-divide-by-zero |
+| 0 的 0 次方 / 0 to the power of 0 | ../math/arithmetic/why-you-cannot-divide-by-zero/#ch10 | why-you-cannot-divide-by-zero |
+| 能除以 0 的数系：射影直线、黎曼球面和轮 / Systems where you can divide by zero: projective line, Riemann sphere, wheels | ../math/arithmetic/why-you-cannot-divide-by-zero/#ch6 | why-you-cannot-divide-by-zero |
 | 复数与旋转 / Complex rotation | ../math/algebra/complex-numbers/#step4 | complex-numbers#step4 |
 | 复利与贴现 / Compound interest & discounting | ../investment/rates/compound-interest/#step1 | compound-interest#step1 |
 | 圆锥曲线 / Conic sections | ../math/geometry/conic-sections/#step1 | conic-sections#step1 |
@@ -3041,6 +3049,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 切片与走线 / Slicing and the toolpath | ../engineering/making/why-3d-prints-fail/#ch1 | why-3d-prints-fail |
 | 节点平衡与桁架：每根杆是拉还是压 / Equilibrium at the joints: which truss members pull and which push | ../engineering/structures/why-bridges-stand/#ch1 | why-bridges-stand |
 | 二阶阶跃响应 · 阻尼比与固有频率 / Second-order step response · damping ratio and natural frequency | ../engineering/control/step-response/#step2 | step-response#step2 |
+| 盾构与隧道掘进机 / Tunnelling shields and boring machines | ../engineering/tunnels/how-tunnels-are-built-underwater/#ch3 | how-tunnels-are-built-underwater |
 | 弯矩、惯性矩与工字梁 / Bending moment, second moment of area and the I-beam | ../engineering/structures/why-bridges-stand/#ch2 | why-bridges-stand |
 | 环量与库塔条件：上表面为什么更快 / Circulation and the Kutta condition: why the top is faster | ../engineering/flight/why-planes-fly/#ch3 | why-planes-fly |
 | 延性耗能：小震不坏、中震可修、大震不倒 / Ductility: why codes allow damage but not collapse | ../engineering/structures/how-buildings-survive-earthquakes/#ch4 | how-buildings-survive-earthquakes |
@@ -3051,12 +3060,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 火箭分级 / Rocket staging | ../engineering/flight/how-rockets-reach-orbit/#ch4 | how-rockets-reach-orbit |
 | 拖曳距与前叉倾角 / Steering trail and fork angle | ../engineering/machines/why-bicycles-stay-upright/#ch3 | why-bicycles-stay-upright |
 | 曳引轮与绞盘公式：绳子为什么不打滑 / The traction sheave and the capstan equation | ../engineering/machines/how-elevators-work/#ch3 | how-elevators-work |
+| 掌子面压力 / Face pressure in tunnelling | ../engineering/tunnels/how-tunnels-are-built-underwater/#ch4 | how-tunnels-are-built-underwater |
 | 水灰比：多出来的水变成孔 / The water–cement ratio: spare water turns into pores | ../engineering/materials/why-concrete-hardens/#ch4 | why-concrete-hardens |
 | 混凝土养护：为什么要浇水 / Curing concrete: why it is kept wet | ../engineering/materials/why-concrete-hardens/#ch5 | why-concrete-hardens |
 | 反向转向：右转先向左 / Countersteering | ../engineering/machines/why-bicycles-stay-upright/#ch4 | why-bicycles-stay-upright |
 | 欧拉屈曲：细长的杆是被压弯的 / Euler buckling: slender struts bend before they crush | ../engineering/structures/why-bridges-stand/#ch3 | why-bridges-stand |
 | 脱轨与纳达尔界线 / Derailment and Nadal's limit | ../engineering/rail/how-trains-stay-on-track/#ch6 | how-trains-stay-on-track |
 | 重力转弯与上升损失 / Gravity turn and ascent losses | ../engineering/flight/how-rockets-reach-orbit/#ch5 | how-rockets-reach-orbit |
+| 沉管隧道与水压接头 / Immersed tubes and pressure-closed joints | ../engineering/tunnels/how-tunnels-are-built-underwater/#ch6 | how-tunnels-are-built-underwater |
 | 限速器与安全钳：绳子断了靠什么停 / Overspeed governor and safety gear: what stops a falling elevator | ../engineering/machines/how-elevators-work/#ch5 | how-elevators-work |
 | 打印件各方向强度不同 / Printed parts are weaker across layers | ../engineering/making/why-3d-prints-fail/#ch3 | why-3d-prints-fail |
 | 扫频脉冲、脉冲压缩和调频连续波 / Swept pulses, pulse compression and FMCW | ../signal/systems/how-radar-works/#ch4 | how-radar-works |
@@ -3074,6 +3085,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 砂土液化与软土：地先坏了 / Soil liquefaction and soft ground: when the ground fails first | ../engineering/structures/how-buildings-survive-earthquakes/#ch6 | how-buildings-survive-earthquakes |
 | 喷管与比冲 / Nozzles and specific impulse | ../engineering/flight/how-rockets-reach-orbit/#ch6 | how-rockets-reach-orbit |
 | 冷却收缩与翘边 / Cooling shrinkage and warping | ../engineering/making/why-3d-prints-fail/#ch4 | why-3d-prints-fail |
+| 隧道渗水与排水 / Water inflow and drainage in tunnels | ../engineering/tunnels/how-tunnels-are-built-underwater/#ch7 | how-tunnels-are-built-underwater |
 | 基础隔震：把楼放在软支座上 / Base isolation: a building on soft bearings | ../engineering/structures/how-buildings-survive-earthquakes/#ch8 | how-buildings-survive-earthquakes |
 | 碳化与钢筋锈蚀：锈把混凝土胀裂 / Carbonation and rusting steel: how rust splits concrete | ../engineering/materials/why-concrete-hardens/#ch8 | why-concrete-hardens |
 | 骑车的功率分配 / Where cycling power goes | ../engineering/machines/why-bicycles-stay-upright/#ch8 | why-bicycles-stay-upright |
@@ -3084,6 +3096,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 再入加热与钝头 / Re-entry heating and blunt bodies | ../engineering/flight/how-rockets-reach-orbit/#ch8 | how-rockets-reach-orbit |
 | 自重与跨度极限：平方立方用在桥上 / Self-weight and the limit on span: the square–cube law applied to bridges | ../engineering/structures/why-bridges-stand/#ch5 | why-bridges-stand |
 | 道砟与无砟轨道 / Track ballast and slab track | ../engineering/rail/how-trains-stay-on-track/#ch8 | how-trains-stay-on-track |
+| 隧道上方的地面沉降 / Ground settlement above tunnels | ../engineering/tunnels/how-tunnels-are-built-underwater/#ch8 | how-tunnels-are-built-underwater |
 | 水密隔舱 / Watertight compartments | ../engineering/ships/why-ships-float/#ch7 | why-ships-float |
 | 前刹与翻车 / Front brake and pitchover | ../engineering/machines/why-bicycles-stay-upright/#ch9 | why-bicycles-stay-upright |
 | 火箭回收的经济账 / The economics of reusable rockets | ../engineering/flight/how-rockets-reach-orbit/#ch9 | how-rockets-reach-orbit |
@@ -3096,6 +3109,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 光固化与粉末打印 / Resin and powder printing | ../engineering/making/why-3d-prints-fail/#ch9 | why-3d-prints-fail |
 | 古罗马混凝土与石灰块：能自己补裂缝吗 / Roman concrete and lime clasts: can it heal itself? | ../engineering/materials/why-concrete-hardens/#ch9 | why-concrete-hardens |
 | 桥的振动：阻尼、调谐质量阻尼器与负阻尼 / Bridge vibration: damping, tuned mass dampers and negative damping | ../engineering/structures/why-bridges-stand/#ch6 | why-bridges-stand |
+| 正在建的海底隧道（2026） / Undersea tunnels under construction (2026) | ../engineering/tunnels/how-tunnels-are-built-underwater/#ch10 | how-tunnels-are-built-underwater |
 | 3D 打印的前沿 / Open questions in 3D printing | ../engineering/making/why-3d-prints-fail/#ch11 | why-3d-prints-fail |
 | 自行车的未解问题（2026） / Open questions about bicycles (2026) | ../engineering/machines/why-bicycles-stay-upright/#ch10 | why-bicycles-stay-upright |
 | 低碳水泥的前沿（2026 年 12 月） / The frontier of low-carbon cement (December 2026) | ../engineering/materials/why-concrete-hardens/#ch10 | why-concrete-hardens |
@@ -3143,6 +3157,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 孟德尔遗传的概率 · Punnett 方格 / Mendelian inheritance as probability · the Punnett square | ../probability/basics/genetics-probability/#step1 | genetics-probability#step1 |
 | 三门问题：换门赢 2/3 / The Monty Hall problem: switching wins 2/3 | ../probability/basics/why-probability-fools-us/#ch1 | why-probability-fools-us |
 | 自然选择 / Natural selection | ../biology/ecology/natural-selection/#step2 | natural-selection#step2 |
+| 赌注的收益表和占优 / The wager as a decision table, and dominance | ../philosophy/ethics/is-pascals-wager-a-good-bet/#ch2 | is-pascals-wager-a-good-bet |
 | 阳性预测值 · 检测阳性说明什么 / Positive predictive value · what a positive test means | ../probability/inference/bayes-diagnostics/#step3 | bayes-diagnostics#step3, public-health#step1 |
 | 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape | ../probability/basics/probability-distribution/#step0 | probability-distribution#step0 |
 | 回归与相关 / Regression & Correlation | ../probability/statistics/regression-correlation/#step1 | regression-correlation#step1 |
@@ -3157,6 +3172,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 为什么除以 n−1：贝塞尔校正 / Why divide by n − 1: Bessel's correction | ../probability/statistics/what-standard-deviation-means/#ch5 | what-standard-deviation-means |
 | 平淡的无差别原则：从“大多数”到“我” / The bland principle of indifference: from “most” to “me” | ../philosophy/reasoning/are-we-living-in-a-simulation/#ch3 | are-we-living-in-a-simulation |
 | “如果……那么”的四种推理：两种有效，两种无效 / Four conditional inferences: two valid, two invalid | ../philosophy/reasoning/how-arguments-work/#ch3 | how-arguments-work |
+| 期望值无穷大：抛硬币也得满分 / Infinite expected value: the coin toss ties | ../philosophy/ethics/is-pascals-wager-a-good-bet/#ch5 | is-pascals-wager-a-good-bet |
 | 消息是怎么来的：主持人知不知道 / How the news reached you: does the host know? | ../probability/basics/why-probability-fools-us/#ch2 | why-probability-fools-us |
 | 意识的神经相关物：双眼竞争、掩蔽和盲视 / Neural correlates of consciousness: rivalry, masking and blindsight | ../philosophy/mind/what-consciousness-is/#ch3 | what-consciousness-is |
 | 归纳问题：理论为什么不能被证明 / The problem of induction: why theories cannot be proved | ../philosophy/reasoning/how-science-decides/#ch2 | how-science-decides |
@@ -3166,11 +3182,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 伯特兰箱子悖论 / Bertrand’s box paradox | ../probability/basics/why-probability-fools-us/#ch4 | why-probability-fools-us |
 | 68–95–99.7 法则和切比雪夫不等式 / The 68–95–99.7 rule and Chebyshev's inequality | ../probability/statistics/what-standard-deviation-means/#ch6 | what-standard-deviation-means |
 | 全局工作空间与点燃，以及和它竞争的理论 / Global workspace, ignition and its rivals | ../philosophy/mind/what-consciousness-is/#ch6 | what-consciousness-is |
+| 多神反驳：同样的推理也支持别的宗教 / The many-gods objection | ../philosophy/ethics/is-pascals-wager-a-good-bet/#ch6 | is-pascals-wager-a-good-bet |
 | 手段还是附带结果：双重效应和“不把人当工具” / Means or side effect: double effect and never merely using people | ../philosophy/ethics/what-is-the-trolley-problem/#ch3 | what-is-the-trolley-problem |
 | 睡美人问题 / The Sleeping Beauty problem | ../philosophy/reasoning/are-we-living-in-a-simulation/#ch4 | are-we-living-in-a-simulation |
 | 沙堆悖论与模糊：三种理论 / The sorites paradox and vagueness: three theories | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch6 | why-achilles-catches-the-tortoise |
 | 幸存者偏差 / Survivorship bias | ../probability/everyday/numbers-lie/#c3 | numbers-lie |
 | 用三个圆圈检查三段论 / Testing a syllogism with a Venn diagram | ../philosophy/reasoning/how-arguments-work/#ch4 | how-arguments-work |
+| 人能不能决定自己信什么 / Can you choose what to believe? | ../philosophy/ethics/is-pascals-wager-a-good-bet/#ch7 | is-pascals-wager-a-good-bet |
 | 男孩女孩悖论 / The boy or girl paradox | ../probability/basics/why-probability-fools-us/#ch5 | why-probability-fools-us |
 | 缸中之脑 / The brain in a vat | ../philosophy/reasoning/are-we-living-in-a-simulation/#ch7 | are-we-living-in-a-simulation |
 | 忒修斯之船：变了以后还是同一个吗 / The Ship of Theseus: the same thing after change? | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch7 | why-achilles-catches-the-tortoise |
@@ -3185,6 +3203,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 说谎者悖论与互相指着的句子 / The liar paradox and sentences that point at each other | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch8 | why-achilles-catches-the-tortoise |
 | 身心问题：物理主义、二元论、泛心论和错觉论 / The mind–body problem: physicalism, dualism, panpsychism, illusionism | ../philosophy/mind/what-consciousness-is/#ch9 | what-consciousness-is |
 | 范式转移：库恩和拉卡托斯 / Paradigm shift: Kuhn and Lakatos | ../philosophy/reasoning/how-science-decides/#ch6 | how-science-decides |
+| 帕斯卡的打劫：许诺大到离谱时概率该给多少 / Pascal’s mugging: how far to trust a huge promise | ../philosophy/ethics/is-pascals-wager-a-good-bet/#ch8 | is-pascals-wager-a-good-bet |
 | 普特南的回答：这句话驳倒了自己 / Putnam’s reply: a sentence that refutes itself | ../philosophy/reasoning/are-we-living-in-a-simulation/#ch8 | are-we-living-in-a-simulation |
 | 辛普森悖论与混杂因素 / Simpson's paradox and confounding | ../probability/everyday/numbers-lie/#c5 | numbers-lie |
 | 稻草人与把对方说强 / Straw man and steelman | ../philosophy/reasoning/how-arguments-work/#ch7 | how-arguments-work |
@@ -3198,6 +3217,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 异常值和稳健的散布量：MAD / Outliers and robust spread: the MAD | ../probability/statistics/what-standard-deviation-means/#ch10 | what-standard-deviation-means |
 | 模拟论证的争论现状（2026） / The simulation debate (2026) | ../philosophy/reasoning/are-we-living-in-a-simulation/#ch10 | are-we-living-in-a-simulation |
 | 滑坡：一条链的可能性 / Slippery slope: the probability of a chain | ../philosophy/reasoning/how-arguments-work/#ch8 | how-arguments-work |
+| 前沿：无穷大和极小的机会该怎么算（2026 年 12 月） / Frontier: infinite values and tiny chances (December 2026) | ../philosophy/ethics/is-pascals-wager-a-good-bet/#ch10 | is-pascals-wager-a-good-bet |
 | 机器与论证的前沿（2026 年 12 月） / Machines and arguments: the frontier (December 2026) | ../philosophy/reasoning/how-arguments-work/#ch10 | how-arguments-work |
 | 意识研究的前沿：对手一起设计的实验（2026 年 12 月） / The frontier: rival theories tested together (December 2026) | ../philosophy/mind/what-consciousness-is/#ch8 | what-consciousness-is |
 | 悖论的前沿（2026 年 12 月） / Paradoxes: what is still open (December 2026) | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch10 | why-achilles-catches-the-tortoise |
@@ -3260,6 +3280,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 乳液怎样散掉：上浮、抱团、合并 / How emulsions break: creaming, clumping, merging | ../food/cooking/why-oil-and-water-dont-mix/#ch1 | why-oil-and-water-dont-mix |
 | 化学平衡 · 动态平衡与勒夏特列原理 / Chemical equilibrium · dynamic balance and Le Chatelier | ../chemistry/reactions/chemical-equilibrium/#step1 | chemical-equilibrium#step1 |
 | 酶和原料分开放：切开才反应 / Enzyme and raw material kept apart until the cell is cut | ../food/cooking/why-onions-make-you-cry/#ch2 | why-onions-make-you-cry |
+| 凝固点降低 / Freezing-point depression | ../chemistry/solutions/why-salt-melts-ice/#ch3 | why-salt-melts-ice |
 | 面筋：兜住气的网 / Gluten: the net that holds the gas | ../food/cooking/how-bread-rises/#ch2 | how-bread-rises |
 | 美拉德反应与焦糖化：厨房里的两条褐变路线 / Maillard vs caramelisation: two browning routes | ../food/cooking/why-browning-tastes-good/#ch1 | why-browning-tastes-good |
 | 聚合：小分子连成长短不一的链 / Polymerisation: small molecules joined into chains of uneven length | ../chemistry/matter/what-plastic-is/#ch2 | what-plastic-is |
@@ -3271,6 +3292,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 巧克力调温 / Tempering chocolate | ../food/cooking/why-chocolate-turns-white/#ch4 | why-chocolate-turns-white |
 | 快冲洗、慢扩散：咖啡是怎么溶出来的 / Fast rinse, slow diffusion: how coffee dissolves | ../food/drinks/how-coffee-and-tea-extract/#ch2 | how-coffee-and-tea-extract |
 | 内切酶和外切酶的配合 / Endopeptidases and exopeptidases working together | ../food/flavor/why-fermented-tofu-tastes-good/#ch2 | why-fermented-tofu-tastes-good |
+| 盐水的共晶点 / The eutectic point of brine | ../chemistry/solutions/why-salt-melts-ice/#ch4 | why-salt-melts-ice |
 | 塑料的玻璃化转变和结晶 / Glass transition and crystals in plastics | ../chemistry/matter/what-plastic-is/#ch4 | what-plastic-is |
 | 疏水的代价：小分子付熵，大界面付能量 / The cost of oil in water: entropy when small, energy when large | ../food/cooking/why-oil-and-water-dont-mix/#ch2 | why-oil-and-water-dont-mix |
 | 制曲：先养一批酶 / Koji: growing a batch of enzymes | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch2 | how-soy-sauce-gets-its-flavor |
@@ -3288,6 +3310,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 意式咖啡的通道效应 / Channelling in espresso | ../food/drinks/how-coffee-and-tea-extract/#ch5 | how-coffee-and-tea-extract |
 | 油霜：可可脂跑到表面重新结晶 / Fat bloom: cocoa butter that set again at the surface | ../food/cooking/why-chocolate-turns-white/#ch7 | why-chocolate-turns-white |
 | 瓶底三角里的塑料编号 / The recycling numbers on plastic | ../chemistry/matter/what-plastic-is/#ch6 | what-plastic-is |
+| 冰加盐为什么更冷 / Why ice and salt get colder | ../chemistry/solutions/why-salt-melts-ice/#ch5 | why-salt-melts-ice |
 | 史高维尔辣度单位 / The Scoville scale | ../food/flavor/why-spicy-is-not-a-taste/#ch4 | why-spicy-is-not-a-taste |
 | 为什么酱油要加小麦 / Why soy sauce uses wheat | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch3 | how-soy-sauce-gets-its-flavor |
 | 淀粉泡沫：硬粒怎样变成白花 / Starch foam: from hard kernel to white flake | ../food/cooking/why-popcorn-pops/#ch4 | why-popcorn-pops |
@@ -3298,6 +3321,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 离火以后还在熟：余温和静置 / Still cooking off the heat: carry-over and resting | ../food/cooking/why-cooking-times-vary/#ch6 | why-cooking-times-vary |
 | 奶酪为什么会拉丝：钙和酸度 / Why cheese melts and stretches: calcium and acidity | ../food/cooking/how-cheese-is-made/#ch5 | how-cheese-is-made |
 | 乳化剂：油滴外面的膜 / Emulsifiers: the film around a drop | ../food/cooking/why-oil-and-water-dont-mix/#ch4 | why-oil-and-water-dont-mix |
+| 冰淇淋里有多少水结了冰 / How much of the water in ice cream is frozen | ../chemistry/solutions/why-salt-melts-ice/#ch7 | why-salt-melts-ice |
 | 盐水里的接力：乳酸菌和酵母 / The relay in brine: lactic bacteria then yeast | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch4 | how-soy-sauce-gets-its-flavor |
 | 切洋葱不流泪的方法：哪些有人试过 / How to cut onions without crying: which tips were tried | ../food/cooking/why-onions-make-you-cry/#ch6 | why-onions-make-you-cry |
 | 塑料能留多久，“450 年”从哪来 / How long plastic lasts, and where 450 years comes from | ../chemistry/matter/what-plastic-is/#ch7 | what-plastic-is |
@@ -3309,6 +3333,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 吃辣的敏化和脱敏 / Building tolerance to spicy food | ../food/flavor/why-spicy-is-not-a-taste/#ch7 | why-spicy-is-not-a-taste |
 | 瑞士奶酪的洞从哪里来 / Why Swiss cheese has holes | ../food/cooking/how-cheese-is-made/#ch7 | how-cheese-is-made |
 | 巧克力遇水结块 / Why water makes chocolate seize | ../food/cooking/why-chocolate-turns-white/#ch9 | why-chocolate-turns-white |
+| 路盐冷到几度就不管用 / How cold is too cold for road salt | ../chemistry/solutions/why-salt-melts-ice/#ch11 | why-salt-melts-ice |
 | 蛋黄酱为什么会散，怎么救 / Why mayonnaise splits, and how to fix it | ../food/cooking/why-oil-and-water-dont-mix/#ch6 | why-oil-and-water-dont-mix |
 | 微塑料：怎么量，有没有害 / Microplastics: how they are measured and whether they do harm | ../chemistry/matter/what-plastic-is/#ch9 | what-plastic-is |
 | 气味活度值：闻到的不是最多的 / Odour activity value: what you smell is not what is most abundant | ../food/flavor/why-fermented-tofu-tastes-good/#ch5 | why-fermented-tofu-tastes-good |
@@ -3326,6 +3351,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 不用牛的奶酪和没弄清的问题 / Cheese without cows, and open questions | ../food/cooking/how-cheese-is-made/#ch10 | how-cheese-is-made |
 | 不用调温的巧克力：前沿 / Chocolate without tempering: the frontier | ../food/cooking/why-chocolate-turns-white/#ch10 | why-chocolate-turns-white |
 | 烹饪物理的前沿：周期加热、射频烤箱和会预测的温度计 / The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers | ../food/cooking/why-cooking-times-vary/#ch10 | why-cooking-times-vary |
+| 路盐的替代品：前沿 / Alternatives to road salt: the frontier | ../chemistry/solutions/why-salt-melts-ice/#ch10 | why-salt-melts-ice |
 | 爆米花还没弄清的问题 / Open questions about popcorn | ../food/cooking/why-popcorn-pops/#ch10 | why-popcorn-pops |
 | 回收的逐圈损失和降级回收 / Recycling losses and downcycling | ../chemistry/matter/what-plastic-is/#ch10 | what-plastic-is |
 | 肥皂与胶束 / Soap and micelles | ../food/cooking/why-oil-and-water-dont-mix/#ch7 | why-oil-and-water-dont-mix |
@@ -4426,6 +4452,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 实时竞价：网页加载时的拍卖 / Real-time bidding: an auction while the page loads | ../economics/markets/how-online-ads-pay-a-page/#ch1 | how-online-ads-pay-a-page |
 | 音变是成规律的：格林定律 / Regular sound change: Grimm’s law | ../language/change/how-languages-change/#ch2 | how-languages-change |
 | 谢林隔离模型：温和偏好推出强烈格局 / Schelling's segregation model: mild preferences, strong patterns | ../society/networks/how-small-choices-become-big-patterns/#ch1 | how-small-choices-become-big-patterns |
+| 六十进制 / Base 60 (sexagesimal) | ../history/technology/why-an-hour-has-sixty-minutes/#ch1 | why-an-hour-has-sixty-minutes |
 | 数符号：字母、音节还是一字一词 / Counting signs: letters, syllables or words | ../language/writing/how-lost-scripts-are-read/#ch2 | how-lost-scripts-are-read |
 | 不发音的字母 / Silent letters | ../language/writing/why-english-spelling-is-strange/#ch2 | why-english-spelling-is-strange |
 | 平仄：平声和上、去、入 / Ping and ze: level and oblique tones | ../language/poetry/how-poems-keep-time/#ch2 | how-poems-keep-time |
@@ -4456,6 +4483,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 贷款创造存款 / Loans create deposits | ../economics/money/where-money-comes-from/#ch2 | where-money-comes-from |
 | 黑死病死了多少人 / How Many People Died in the Black Death | ../history/economy/what-the-black-death-changed/#ch4 | what-the-black-death-changed |
 | 互通的界线：一条线切不准 / The intelligibility cut-off: no single line works | ../language/change/how-many-languages-are-there/#ch3 | how-many-languages-are-there |
+| 没有 0 的位值制 / Place value without a zero | ../history/technology/why-an-hour-has-sixty-minutes/#ch3 | why-an-hour-has-sixty-minutes |
 | 规划谬误：知道以前拖，还是照顺利的样子估 / The planning fallacy: planning for the best case again | ../society/work/why-projects-run-late/#ch4 | why-projects-run-late |
 | 分档卖：基础版、标准版、专业版 / Versioning: basic, standard and pro | ../economics/markets/how-prices-are-chosen/#ch3 | how-prices-are-chosen |
 | 罗塞塔石碑：名字是第一把钥匙 / The Rosetta Stone: names as the first key | ../language/writing/how-lost-scripts-are-read/#ch3 | how-lost-scripts-are-read |
@@ -4505,6 +4533,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 有所指的报警声 / Referential alarm calls | ../language/origins/do-animals-have-language/#ch4 | do-animals-have-language |
 | 考试的地区名额 / Regional examination quotas | ../history/states/how-the-keju-selected-officials/#ch6 | how-the-keju-selected-officials |
 | 律诗的平仄格式：对与粘 / Regulated verse: opposition and adhesion | ../language/poetry/how-poems-keep-time/#ch4 | how-poems-keep-time |
+| 随季节伸缩的小时 / Seasonal hours | ../history/technology/why-an-hour-has-sixty-minutes/#ch5 | why-an-hour-has-sixty-minutes |
 | 第二语言的关键期：坎还是坡 / Critical period for second language acquisition: cliff or slope? | ../language/learning/why-learning-a-language-is-hard/#ch4 | why-learning-a-language-is-hard |
 | 小世界网络与六度分隔 / Small-world networks and six degrees | ../society/networks/how-small-choices-become-big-patterns/#ch3 | how-small-choices-become-big-patterns |
 | 新说法怎样普及：偏好与漂变 / How new forms spread: preference and drift | ../language/change/how-languages-change/#ch4 | how-languages-change |
@@ -4521,6 +4550,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | BLEU 分数：量的是像不像 / BLEU score: likeness, not correctness | ../language/statistics/how-machine-translation-works/#ch6 | how-machine-translation-works |
 | 佛教传入中国与译经 / How Buddhism Took Root in China | ../society/religion/how-religions-spread/#ch6 | how-religions-spread |
 | 字频与覆盖率：几千个字覆盖一本书 / Character frequency and coverage: a few thousand characters cover a book | ../language/writing/how-chinese-characters-work/#ch7 | how-chinese-characters-work |
+| 十二时辰与百刻 / Chinese shichen and ke | ../history/technology/why-an-hour-has-sixty-minutes/#ch6 | why-an-hour-has-sixty-minutes |
 | 大陆法系和英美法系的区别 / Common law vs civil law | ../society/law/how-courts-decide/#ch6 | how-courts-decide |
 | 超支的长尾：中间的项目不超，平均却超 80% / The long tail of overruns: the middle project is on budget, the average is not | ../society/work/why-projects-run-late/#ch6 | why-projects-run-late |
 | 格子法：线形文字 B 的破译 / The grid method: how Linear B was read | ../language/writing/how-lost-scripts-are-read/#ch5 | how-lost-scripts-are-read |
@@ -4563,6 +4593,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 孔多塞悖论（多数循环） / The Condorcet paradox (majority cycles) | ../society/civics/same-votes-different-winner/#ch4 | same-votes-different-winner |
 | 拥堵费的实测效果 / What congestion charges have achieved | ../society/cities/why-cities-grow/#ch8 | why-cities-grow |
 | 花钱罚人：惩罚能不能保住合作 / Costly punishment and cooperation | ../society/cooperation/why-strangers-cooperate/#ch7 | why-strangers-cooperate |
+| 法国的十进制时间 / French decimal time | ../history/technology/why-an-hour-has-sixty-minutes/#ch8 | why-an-hour-has-sixty-minutes |
 | 方言连续体：语言和方言的界线 / Dialect continuum: language or dialect | ../language/change/how-languages-change/#ch8 | how-languages-change |
 | 复杂性的回报递减（泰恩特） / Diminishing returns on complexity (Tainter) | ../history/states/why-dynasties-cycle/#ch5 | why-dynasties-cycle |
 | 试很多想法，还是试准一个 / Many rough tests or one good one | ../economics/markets/will-anyone-want-it/#ch7 | will-anyone-want-it |
@@ -4611,6 +4642,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 农业怎么传开 / How Farming Spread | ../history/economy/why-farming-began/#ch9 | why-farming-began |
 | 浮动利率：利率变了月供怎么变 / Floating rates: what a rate change does to the payment | ../economics/money/where-a-mortgage-payment-goes/#ch6 | where-a-mortgage-payment-goes |
 | 语言年代学：词汇时钟为什么不准 / Glottochronology: why the word clock fails | ../language/change/how-languages-change/#ch9 | how-languages-change |
+| 0 的历史 / History of zero | ../history/technology/why-an-hour-has-sixty-minutes/#ch9 | why-an-hour-has-sixty-minutes |
 | 工业革命的几种解释：一张账与前沿 / Explaining the Industrial Revolution: A Ledger and the Frontier | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch10 | why-the-industrial-revolution-started-in-britain |
 | 不平等测量的争论（2026） / The dispute over measuring inequality (2026) | ../society/inequality/why-the-rich-get-richer/#ch10 | why-the-rich-get-richer |
 | 利息是时间的价格 / Interest as the price of time | ../economics/money/where-money-comes-from/#ch6 | where-money-comes-from |
@@ -4662,6 +4694,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 碳 14 测年：还没有答案的（2026） / Radiocarbon dating: open questions (2026) | ../history/evidence/how-carbon-dating-works/#ch11 | how-carbon-dating-works |
 | 宗教研究里没定论的事 / Open Questions About Religion and Society | ../society/religion/how-religions-spread/#ch11 | how-religions-spread |
 | 用 App 和 AI 学外语：还不知道什么 / Learning a language with apps and AI: what is unknown | ../language/learning/why-learning-a-language-is-hard/#ch10 | why-learning-a-language-is-hard |
+| 秒的新定义（2026） / Redefining the second (2026) | ../history/technology/why-an-hour-has-sixty-minutes/#ch10 | why-an-hour-has-sixty-minutes |
 | 前沿：机器写的格律诗（2026 年 12 月） / Frontier: machine verse in metre (December 2026) | ../language/poetry/how-poems-keep-time/#ch10 | how-poems-keep-time |
 | 推荐系统与传播：公开了什么（2026） / Recommendation systems and spread: what is public (2026) | ../society/networks/why-some-things-go-viral/#ch10 | why-some-things-go-viral |
 | 席位分配与阿拉巴马悖论 / Apportionment and the Alabama paradox | ../society/civics/same-votes-different-winner/#ch7 | same-votes-different-winner |
@@ -5066,7 +5099,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-462 个页面拥有 2296 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+467 个页面拥有 2329 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -7746,6 +7779,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 电池价格的学习曲线 / The learning curve of battery prices | `chemistry/reactions/why-batteries-hold-so-little/#ch8` |
 | 电池前沿（2026）：固态、硅负极、钠离子、快充 / The battery frontier (2026): solid-state, silicon, sodium-ion, fast charging | `chemistry/reactions/why-batteries-hold-so-little/#ch9` |
 
+### 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream?
+
+`chemistry/solutions/why-salt-melts-ice/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 凝固点降低 / Freezing-point depression | `chemistry/solutions/why-salt-melts-ice/#ch3` |
+| 盐水的共晶点 / The eutectic point of brine | `chemistry/solutions/why-salt-melts-ice/#ch4` |
+| 冰加盐为什么更冷 / Why ice and salt get colder | `chemistry/solutions/why-salt-melts-ice/#ch5` |
+| 冰淇淋里有多少水结了冰 / How much of the water in ice cream is frozen | `chemistry/solutions/why-salt-melts-ice/#ch7` |
+| 路盐冷到几度就不管用 / How cold is too cold for road salt | `chemistry/solutions/why-salt-melts-ice/#ch11` |
+| 路盐的替代品：前沿 / Alternatives to road salt: the frontier | `chemistry/solutions/why-salt-melts-ice/#ch10` |
+
 ### 孩子是怎么学会说话的 / How Children Learn to Talk
 
 `childhood/learning/how-children-learn-to-talk/` · essay
@@ -9010,6 +9056,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 安全系数、失效概率与金属疲劳 / Safety factors, probability of failure and metal fatigue | `engineering/structures/why-bridges-stand/#ch7` |
 | 桥梁的前沿（2026 年 12 月）：最长跨度、健康监测与垮塌调查 / The bridge frontier (December 2026): record spans, health monitoring and collapse investigations | `engineering/structures/why-bridges-stand/#ch8` |
 
+### 海底隧道是怎么建的，水为什么不灌进来 / How Are Underwater Tunnels Built, and Why Don't They Flood?
+
+`engineering/tunnels/how-tunnels-are-built-underwater/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 盾构与隧道掘进机 / Tunnelling shields and boring machines | `engineering/tunnels/how-tunnels-are-built-underwater/#ch3` |
+| 掌子面压力 / Face pressure in tunnelling | `engineering/tunnels/how-tunnels-are-built-underwater/#ch4` |
+| 沉管隧道与水压接头 / Immersed tubes and pressure-closed joints | `engineering/tunnels/how-tunnels-are-built-underwater/#ch6` |
+| 隧道渗水与排水 / Water inflow and drainage in tunnels | `engineering/tunnels/how-tunnels-are-built-underwater/#ch7` |
+| 隧道上方的地面沉降 / Ground settlement above tunnels | `engineering/tunnels/how-tunnels-are-built-underwater/#ch8` |
+| 正在建的海底隧道（2026） / Undersea tunnels under construction (2026) | `engineering/tunnels/how-tunnels-are-built-underwater/#ch10` |
+
 ### 面团是怎么变成面包和馒头的 / How Dough Becomes Bread
 
 `food/cooking/how-bread-rises/` · essay
@@ -9388,6 +9447,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 建金字塔的是什么人 / Who built the pyramids | `history/technology/how-the-pyramids-were-built/#ch9` |
 | 建金字塔要多少人 / How many people built the pyramids | `history/technology/how-the-pyramids-were-built/#ch10` |
 | 金字塔未解之处（2026） / What is still unknown about the pyramids (2026) | `history/technology/how-the-pyramids-were-built/#ch11` |
+
+### 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero
+
+`history/technology/why-an-hour-has-sixty-minutes/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 六十进制 / Base 60 (sexagesimal) | `history/technology/why-an-hour-has-sixty-minutes/#ch1` |
+| 没有 0 的位值制 / Place value without a zero | `history/technology/why-an-hour-has-sixty-minutes/#ch3` |
+| 随季节伸缩的小时 / Seasonal hours | `history/technology/why-an-hour-has-sixty-minutes/#ch5` |
+| 十二时辰与百刻 / Chinese shichen and ke | `history/technology/why-an-hour-has-sixty-minutes/#ch6` |
+| 法国的十进制时间 / French decimal time | `history/technology/why-an-hour-has-sixty-minutes/#ch8` |
+| 0 的历史 / History of zero | `history/technology/why-an-hour-has-sixty-minutes/#ch9` |
+| 秒的新定义（2026） / Redefining the second (2026) | `history/technology/why-an-hour-has-sixty-minutes/#ch10` |
 
 ### 创新扩散曲线：好发明为什么要几十年才普及 / The Technology Adoption Curve: Why Good Inventions Spread Slowly
 
@@ -9773,6 +9846,21 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 黄金分割的传说：帕特农、金字塔、脸和审美 / Golden ratio myths: Parthenon, pyramids, faces and beauty | `math/arithmetic/is-the-golden-ratio-real/#ch8` |
 | 前沿：花盘怎样长出斐波那契数，这种排列有多古老 / Frontier: how flower heads make Fibonacci numbers, and how old the pattern is | `math/arithmetic/is-the-golden-ratio-real/#ch10` |
 
+### 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1?
+
+`math/arithmetic/why-you-cannot-divide-by-zero/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 0 为什么不能做除数 / Why you can’t divide by zero | `math/arithmetic/why-you-cannot-divide-by-zero/#ch1` |
+| 0 ÷ 0：每个数都是答案 / 0 ÷ 0: every number is an answer | `math/arithmetic/why-you-cannot-divide-by-zero/#ch2` |
+| 电脑除以 0：Infinity、NaN 与报错 / Dividing by zero on a computer: Infinity, NaN and errors | `math/arithmetic/why-you-cannot-divide-by-zero/#ch7` |
+| “约克敦”号与除以 0（1997） / USS Yorktown and the division by zero (1997) | `math/arithmetic/why-you-cannot-divide-by-zero/#ch8` |
+| 0.999… 等于 1 / 0.999… equals 1 | `math/arithmetic/why-you-cannot-divide-by-zero/#ch9` |
+| 负负为什么得正 / Why a negative times a negative is positive | `math/arithmetic/why-you-cannot-divide-by-zero/#ch10` |
+| 0 的 0 次方 / 0 to the power of 0 | `math/arithmetic/why-you-cannot-divide-by-zero/#ch10` |
+| 能除以 0 的数系：射影直线、黎曼球面和轮 / Systems where you can divide by zero: projective line, Riemann sphere, wheels | `math/arithmetic/why-you-cannot-divide-by-zero/#ch6` |
+
 ### 有限制的时候，怎么找到最好的 / The Best You Can Do Under Constraints
 
 `math/calculus/the-best-under-constraints/` · essay
@@ -9815,6 +9903,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 矩阵分解与补全：推荐系统怎么猜分 / Matrix factorisation and completion: how recommenders guess | `math/linear-algebra/how-much-is-in-a-table/#ch5` |
 | 噪声的奇异值：马尔琴科–帕斯图尔带 / The singular values of noise: the Marchenko–Pastur band | `math/linear-algebra/how-much-is-in-a-table/#ch6` |
 | 低秩的前沿：随机化 SVD、LoRA 的秩、嵌入的维数（2026） / The low-rank frontier: randomised SVD, LoRA rank, embedding dimension (2026) | `math/linear-algebra/how-much-is-in-a-table/#ch7` |
+
+### 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet?
+
+`philosophy/ethics/is-pascals-wager-a-good-bet/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 赌注的收益表和占优 / The wager as a decision table, and dominance | `philosophy/ethics/is-pascals-wager-a-good-bet/#ch2` |
+| 期望值无穷大：抛硬币也得满分 / Infinite expected value: the coin toss ties | `philosophy/ethics/is-pascals-wager-a-good-bet/#ch5` |
+| 多神反驳：同样的推理也支持别的宗教 / The many-gods objection | `philosophy/ethics/is-pascals-wager-a-good-bet/#ch6` |
+| 人能不能决定自己信什么 / Can you choose what to believe? | `philosophy/ethics/is-pascals-wager-a-good-bet/#ch7` |
+| 帕斯卡的打劫：许诺大到离谱时概率该给多少 / Pascal’s mugging: how far to trust a huge promise | `philosophy/ethics/is-pascals-wager-a-good-bet/#ch8` |
+| 前沿：无穷大和极小的机会该怎么算（2026 年 12 月） / Frontier: infinite values and tiny chances (December 2026) | `philosophy/ethics/is-pascals-wager-a-good-bet/#ch10` |
 
 ### 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose
 

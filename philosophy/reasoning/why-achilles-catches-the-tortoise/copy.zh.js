@@ -445,11 +445,12 @@ window.ESSAY_COPY.zh = {
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../computing/foundations/what-computers-cannot-compute/\">什么是“计算”，有什么是永远算不出来的</a>：<a href=\"../../../computing/foundations/what-computers-cannot-compute/#ch6\">该文第 6 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.2": "<a href=\"../../../math/algebra/sequences-series/\">数列与求和 · 叠砖与棋盘麦粒</a>：<a href=\"../../../math/algebra/sequences-series/#step3\">该课第 3 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
-  "site.bl.3": "<a href=\"../../../math/calculus/derivative/\">导数 · 把平均压成此刻</a>：<a href=\"../../../math/calculus/derivative/#step0\">该课第 0 步</a> → <a href=\"#ch5\">本页第 5 章</a>",
-  "site.bl.4": "<a href=\"../../../math/calculus/limits-epsilon/\">极限与 ε–δ · 你说多近，我就能多近</a>：<a href=\"../../../math/calculus/limits-epsilon/#step1\">该课第 1 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
-  "site.bl.5": "<a href=\"../how-arguments-work/\">逻辑谬误有哪些：一个论证怎样才算成立</a>：<a href=\"../how-arguments-work/#ch8\">该文第 8 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
-  "site.bl.6": "<a href=\"../how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>：<a href=\"../how-science-decides/#ch7\">该文第 7 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
-  "site.bl.7": "<a href=\"../../../physics/modern/is-time-travel-possible/\">时间旅行可能吗：祖父悖论怎么破解</a>：<a href=\"../../../physics/modern/is-time-travel-possible/#ch6\">该文第 6 章</a> → <a href=\"#ch8\">本页第 8 章</a>；<a href=\"../../../physics/modern/is-time-travel-possible/#ch8\">该文第 8 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.3": "<a href=\"../../../math/arithmetic/why-you-cannot-divide-by-zero/\">0 为什么不能做除数，0.999… 等于 1 吗</a>：<a href=\"../../../math/arithmetic/why-you-cannot-divide-by-zero/#ch9\">该文第 9 章</a> → <a href=\"#ch2\">本页第 2 章</a>；<a href=\"../../../math/arithmetic/why-you-cannot-divide-by-zero/#ch11\">该文第 11 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.4": "<a href=\"../../../math/calculus/derivative/\">导数 · 把平均压成此刻</a>：<a href=\"../../../math/calculus/derivative/#step0\">该课第 0 步</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.5": "<a href=\"../../../math/calculus/limits-epsilon/\">极限与 ε–δ · 你说多近，我就能多近</a>：<a href=\"../../../math/calculus/limits-epsilon/#step1\">该课第 1 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.6": "<a href=\"../how-arguments-work/\">逻辑谬误有哪些：一个论证怎样才算成立</a>：<a href=\"../how-arguments-work/#ch8\">该文第 8 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.7": "<a href=\"../how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>：<a href=\"../how-science-decides/#ch7\">该文第 7 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.8": "<a href=\"../../../physics/modern/is-time-travel-possible/\">时间旅行可能吗：祖父悖论怎么破解</a>：<a href=\"../../../physics/modern/is-time-travel-possible/#ch6\">该文第 6 章</a> → <a href=\"#ch8\">本页第 8 章</a>；<a href=\"../../../physics/modern/is-time-travel-possible/#ch8\">该文第 8 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../mind/what-consciousness-is/\">意识是什么：几种理论，以及人工智能会不会有意识</a>"
 };

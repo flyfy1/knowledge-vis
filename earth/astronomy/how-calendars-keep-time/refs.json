@@ -43,6 +43,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch10.e1",
+   "to": "why-an-hour-has-sixty-minutes",
+   "anchor": "ch10"
+  },
+  {
    "from": "ch10.o2",
    "to": "what-causes-tides",
    "anchor": "ch9"
@@ -100,6 +105,19 @@
     {
      "from": "ch3",
      "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "why-an-hour-has-sixty-minutes",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch8"
+    },
+    {
+     "from": "ch10",
+     "to": "ch10"
     }
    ]
   },

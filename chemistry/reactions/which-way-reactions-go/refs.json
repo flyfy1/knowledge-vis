@@ -103,6 +103,11 @@
    "anchor": "step0"
   },
   {
+   "from": "ch5.limit",
+   "to": "why-salt-melts-ice",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch6.p9",
    "to": "acid-base-equilibrium",
    "anchor": null
@@ -215,6 +220,19 @@
     {
      "from": "step7",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-salt-melts-ice",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch2"
+    },
+    {
+     "from": "ch3",
+     "to": "ch5"
     }
    ]
   },

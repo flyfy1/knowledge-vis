@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "place-value",
- "refs": [],
+ "refs": [
+  {
+   "from": "s3e",
+   "to": "why-an-hour-has-sixty-minutes",
+   "anchor": "ch3"
+  }
+ ],
  "backlinks": [
   {
    "from": "switches-that-compute",
@@ -13,6 +19,15 @@
     {
      "from": "ch11",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-an-hour-has-sixty-minutes",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step3"
     }
    ]
   }

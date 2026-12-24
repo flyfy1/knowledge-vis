@@ -127,7 +127,7 @@ const STR = {
     dm1: "纬度：40 + 41 ÷ 60 + 21 ÷ 3600 = 40 + 0.6833 + 0.0058 ≈ <b>40.689° N</b>",
     dm2: "经度：74 + 2 ÷ 60 + 40 ÷ 3600 = 74 + 0.0333 + 0.0111 ≈ <b>74.044° W</b>",
     dm3: "西经写成负数，在地图里搜索：<b>40.689, -74.044</b>",
-    dmq: "先输纬度，再输经度；小数点用英文句点，不能用逗号（<a class=\"xlink\" href=\"https://support.google.com/maps/answer/18539\" rel=\"noopener\">谷歌地图的说明</a>）。",
+    dmq: "先输纬度，再输经度；小数点用英文句点，不能用逗号（<a class=\"xlink\" href=\"https://support.google.com/maps/answer/18539\" rel=\"noopener\">谷歌地图的说明</a>）。角度为什么也按 60 分，见<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch7\">《为什么一小时有 60 分钟》第 7 章</a>。",
     s1before: "第 {round} 题。目前估计：{lat}，{lon}。估好了就按「检查」。",
     s1after: "第 {round} 题：它是{city}，{lat}，{lon}。你的估计离它 {km} 千米——{grade}",
     s1far: "（你的十字在地球背面，所以显示得很暗。）",
@@ -313,9 +313,10 @@ const STR = {
     "site.bl.1": "<a href=\"../../astronomy/day-night-rotation/\">为什么有白天和黑夜？地球自转与昼夜交替的原因</a>：<a href=\"../../astronomy/day-night-rotation/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.2": "<a href=\"../../climate/atmospheric-circulation/\">大气环流与季风 · 风从哪里来</a>：<a href=\"../../climate/atmospheric-circulation/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.3": "<a href=\"../../climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../climate/how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.4": "<a href=\"../../../math/geometry/trigonometry/\">单位圆：sin、cos、tan 的定义、数值表与图像</a>：<a href=\"../../../math/geometry/trigonometry/#step3\">该课第 3 步</a>",
-    "site.bl.5": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">一块硅片怎么把阳光变成电</a>：<a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.6": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.4": "<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/\">为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历</a>：<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch7\">该文第 7 章</a> → <a href=\"#step6\">本页第 6 步</a>",
+    "site.bl.5": "<a href=\"../../../math/geometry/trigonometry/\">单位圆：sin、cos、tan 的定义、数值表与图像</a>：<a href=\"../../../math/geometry/trigonometry/#step3\">该课第 3 步</a>",
+    "site.bl.6": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">一块硅片怎么把阳光变成电</a>：<a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.7": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -443,7 +444,7 @@ const STR = {
     dm1: "Latitude: 40 + 41 ÷ 60 + 21 ÷ 3600 = 40 + 0.6833 + 0.0058 ≈ <b>40.689° N</b>",
     dm2: "Longitude: 74 + 2 ÷ 60 + 40 ÷ 3600 = 74 + 0.0333 + 0.0111 ≈ <b>74.044° W</b>",
     dm3: "West is negative, so in a map search you type <b>40.689, -74.044</b>",
-    dmq: "Enter latitude first, then longitude, and use a point, not a comma, for the decimals (<a class=\"xlink\" href=\"https://support.google.com/maps/answer/18539\" rel=\"noopener\">Google Maps help</a>).",
+    dmq: "Enter latitude first, then longitude, and use a point, not a comma, for the decimals (<a class=\"xlink\" href=\"https://support.google.com/maps/answer/18539\" rel=\"noopener\">Google Maps help</a>). For why angles are cut into sixties too, see <a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch7\">Why Are There 60 Minutes in an Hour?, chapter 7</a>.",
     s1before: "Round {round}. Current estimate: {lat}, {lon}. Press \"Check\" when you are happy with it.",
     s1after: "Round {round}: it is {city}, {lat}, {lon}. Your estimate is {km} km away — {grade}",
     s1far: " (Your cross is on the far side of the globe and shows dimly.)",
@@ -629,9 +630,10 @@ const STR = {
     "site.bl.1": "<a href=\"../../astronomy/day-night-rotation/\">What Causes Day and Night? The Earth’s Rotation Explained</a>: <a href=\"../../astronomy/day-night-rotation/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.2": "<a href=\"../../climate/atmospheric-circulation/\">Atmospheric Circulation & Monsoons · Where Winds Come From</a>: <a href=\"../../climate/atmospheric-circulation/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.3": "<a href=\"../../climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../climate/how-weather-is-forecast/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.4": "<a href=\"../../../math/geometry/trigonometry/\">Unit Circle Explained: Sin, Cos, Tan Chart and Graphs</a>: <a href=\"../../../math/geometry/trigonometry/#step3\">its step 3</a>",
-    "site.bl.5": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">How a Solar Cell Turns Light into Current</a>: <a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.6": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.4": "<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/\">Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero</a>: <a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch7\">its chapter 7</a> → <a href=\"#step6\">this page step 6</a>",
+    "site.bl.5": "<a href=\"../../../math/geometry/trigonometry/\">Unit Circle Explained: Sin, Cos, Tan Chart and Graphs</a>: <a href=\"../../../math/geometry/trigonometry/#step3\">its step 3</a>",
+    "site.bl.6": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">How a Solar Cell Turns Light into Current</a>: <a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.7": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let currentLang = 'en';

@@ -8,6 +8,11 @@
    "anchor": "step3"
   },
   {
+   "from": "s0e",
+   "to": "how-animation-works",
+   "anchor": "ch3"
+  },
+  {
    "from": "s3e",
    "to": "how-trains-stay-on-track",
    "anchor": "ch4"

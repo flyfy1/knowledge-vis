@@ -25,7 +25,7 @@ s0shapeLab: Choose a shape:
 s0lineLab: Click a candidate fold line to try it:
 :::
 
-There is only one test: **fold and coincide**. A line that merely looks central proves nothing until the fold is tried — worth checking every candidate on the square by hand. {#s0hint .hint}
+There is only one test: **fold and coincide**. A line that merely looks central proves nothing until the fold is tried — worth checking every candidate on the square by hand. A crease is a mirror, and with it you can fold lengths that ruler and compass cannot draw; see [[how-paper-folds#ch8|How Many Times Can You Fold a Piece of Paper?, chapter 8]]. {#s0hint .hint}
 
 ::: html step0-2
 start: Start exploring ↓

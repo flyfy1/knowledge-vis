@@ -13,6 +13,11 @@
    "anchor": "step2"
   },
   {
+   "from": "s3e",
+   "to": "how-paper-folds",
+   "anchor": "ch8"
+  },
+  {
    "from": "s4e",
    "to": "reflection-refraction",
    "anchor": "step0"

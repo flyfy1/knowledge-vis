@@ -89,7 +89,7 @@ const STR = {
     s3uStart: "先演示：从 2 向左走 3 步",
     s3uUndo: "撤回这 3 步左走",
     s3uRedo: "再来一次",
-    s3hint: "同样的事换到温度上：预报说今晚降温 −2 度（先当成一句口语：要往下掉 2 度的意思），后来取消降温——「取消一次下降」就是回升。撤回一次反方向的动作，等于顺着正方向做同样多。至于把它写成算式法则，是初中才立的规矩，这一页只看现象、不背法则。",
+    s3hint: "同样的事换到温度上：预报说今晚降温 −2 度（先当成一句口语：要往下掉 2 度的意思），后来取消降温——「取消一次下降」就是回升。撤回一次反方向的动作，等于顺着正方向做同样多。至于把它写成算式法则，是初中才立的规矩，这一页只看现象、不背法则。想知道负数乘负数为什么得正数，见<a href=\"../why-you-cannot-divide-by-zero/#ch10\">《0 为什么不能做除数》第 10 章</a>。",
     s3roIdle: "设好起点、方向和步数，点「走 →」。算式会在走完后自己补全——先猜猜落点，再看小人走给你看。",
     s3roQ: "算式：<b>{eq} = ?</b> 小人正在走……",
     s3roDoneR: "算式：<b>{eq} = {fr}</b>。从 {fs} 向右走 {n} 步，落在 <b>{fr}</b>。",
@@ -142,7 +142,8 @@ const STR = {
     "site.bl.1": "<a href=\"../../../computing/systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>：<a href=\"../../../computing/systems/switches-that-compute/#ch5\">该文第 5 章</a>；<a href=\"../../../computing/systems/switches-that-compute/#ch11\">该文第 11 章</a>",
     "site.bl.2": "<a href=\"../../algebra/equation-scale/\">方程天平 · 两边同做一件事</a>：<a href=\"../../algebra/equation-scale/#step4\">该课第 4 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../algebra/equation-scale/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.3": "<a href=\"../../algebra/inequalities/\">不等式 · 天平倾斜，答案是一整段</a>：<a href=\"../../algebra/inequalities/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.4": "<a href=\"../real-number-line/\">实数与数轴 · √2 落在哪一点</a>：<a href=\"../real-number-line/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.4": "<a href=\"../real-number-line/\">实数与数轴 · √2 落在哪一点</a>：<a href=\"../real-number-line/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.5": "<a href=\"../why-you-cannot-divide-by-zero/\">0 为什么不能做除数，0.999… 等于 1 吗</a>：<a href=\"../why-you-cannot-divide-by-zero/#ch10\">该文第 10 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     docTitle: "Negative Numbers · The World Below Zero — One Interaction at a Time",
@@ -225,7 +226,7 @@ const STR = {
     s3uStart: "First: walk 3 steps left from 2",
     s3uUndo: "Take back those 3 leftward steps",
     s3uRedo: "Once more",
-    s3hint: "The same story in weather language: the forecast says tonight will drop by −2 degrees (say it loosely for now: it means the temperature is to fall 2 degrees); later the drop is cancelled — and “cancelling a drop” is a rise. Taking back a move in the opposite direction is doing the same amount in the forward direction. Turning this into a written rule for equations is a middle-school matter; this page shows the phenomenon only, no rules to memorise.",
+    s3hint: "The same story in weather language: the forecast says tonight will drop by −2 degrees (say it loosely for now: it means the temperature is to fall 2 degrees); later the drop is cancelled — and “cancelling a drop” is a rise. Taking back a move in the opposite direction is doing the same amount in the forward direction. Turning this into a written rule for equations is a middle-school matter; this page shows the phenomenon only, no rules to memorise. For why a negative times a negative is positive, see <a href=\"../why-you-cannot-divide-by-zero/#ch10\">Why Can’t You Divide by Zero?, chapter 10</a>.",
     s3roIdle: "Set the start, direction and steps, then press “Walk →”. The equation completes itself after the walk — guess the landing point first, then let the walker show you.",
     s3roQ: "Equation: <b>{eq} = ?</b> The walker is on the way…",
     s3roDoneR: "Equation: <b>{eq} = {fr}</b>. From {fs}, walking {n} steps right lands on <b>{fr}</b>.",
@@ -278,7 +279,8 @@ const STR = {
     "site.bl.1": "<a href=\"../../../computing/systems/switches-that-compute/\">How a Pile of Switches Learned to Do Arithmetic</a>: <a href=\"../../../computing/systems/switches-that-compute/#ch5\">its chapter 5</a>; <a href=\"../../../computing/systems/switches-that-compute/#ch11\">its chapter 11</a>",
     "site.bl.2": "<a href=\"../../algebra/equation-scale/\">Equations on a Balance · Do the Same to Both Sides</a>: <a href=\"../../algebra/equation-scale/#step4\">its step 4</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../algebra/equation-scale/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.3": "<a href=\"../../algebra/inequalities/\">Inequalities · A Tilted Scale Has a Whole Range of Answers</a>: <a href=\"../../algebra/inequalities/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.4": "<a href=\"../real-number-line/\">Real Numbers & the Number Line · Where √2 Lands</a>: <a href=\"../real-number-line/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.4": "<a href=\"../real-number-line/\">Real Numbers & the Number Line · Where √2 Lands</a>: <a href=\"../real-number-line/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.5": "<a href=\"../why-you-cannot-divide-by-zero/\">Why Can’t You Divide by Zero, and Does 0.999… Equal 1?</a>: <a href=\"../why-you-cannot-divide-by-zero/#ch10\">its chapter 10</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 

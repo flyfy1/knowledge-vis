@@ -3,6 +3,11 @@
  "page": "clock-angles",
  "refs": [
   {
+   "from": "s0e",
+   "to": "why-an-hour-has-sixty-minutes",
+   "anchor": "ch2"
+  },
+  {
    "from": "s1x",
    "to": "day-night-rotation",
    "anchor": "step4"
@@ -14,6 +19,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "why-an-hour-has-sixty-minutes",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step1"
+    }
+   ]
+  },
   {
    "from": "polygon-angles",
    "links": [

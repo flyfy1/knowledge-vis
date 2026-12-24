@@ -332,11 +332,14 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "饮食与风味",
   "site.crumb.sub": "烹饪的物理",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../biology/cells/enzymes/\">酶：怎样起作用，受什么影响，酶活力单位怎么算</a>：<a href=\"../../../biology/cells/enzymes/#step1\">该课第 1 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.2": "<a href=\"../why-oil-and-water-dont-mix/\">油和水为什么不相溶</a>：<a href=\"../why-oil-and-water-dont-mix/#ch8\">该文第 8 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.3": "<a href=\"../../flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../flavor/why-fermented-tofu-tastes-good/#ch7\">该文第 7 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.4": "<a href=\"../../flavor/why-spicy-is-not-a-taste/\">辣为什么不是一种味道</a>：<a href=\"../../flavor/why-spicy-is-not-a-taste/#ch6\">该文第 6 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.5": "<a href=\"../../../physics/optics/why-the-sky-is-blue/\">天为什么是蓝的</a>：<a href=\"../../../physics/optics/why-the-sky-is-blue/#ch7\">该文第 7 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../physics/optics/why-the-sky-is-blue/\">天为什么是蓝的</a>",
-  "site.rel.2": "<a href=\"../why-oil-and-water-dont-mix/\">油和水为什么不相溶</a>",
-  "site.rel.3": "<a href=\"../../../biology/cells/enzymes/\">酶：怎样起作用，受什么影响，酶活力单位怎么算</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/ph-scale/\">pH 标度</a>",
-  "site.rel.5": "<a href=\"../why-cooking-times-vary/\">一块肉要煮多久</a>",
-  "site.rel.6": "<a href=\"../how-bread-rises/\">面团是怎么变成面包和馒头的</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/ph-scale/\">pH 标度</a>",
+  "site.rel.2": "<a href=\"../why-cooking-times-vary/\">一块肉要煮多久</a>",
+  "site.rel.3": "<a href=\"../how-bread-rises/\">面团是怎么变成面包和馒头的</a>"
 };

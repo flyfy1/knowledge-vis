@@ -88,6 +88,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch4.limit",
+   "to": "how-tunnels-are-built-underwater",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch5.p1",
    "to": "similarity-scaling",
    "anchor": "step2"
@@ -273,6 +278,15 @@
     {
      "from": "ch9",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-tunnels-are-built-underwater",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch4"
     }
    ]
   },

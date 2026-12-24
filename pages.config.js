@@ -95,6 +95,7 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "machines", name: { zh: "机械", en: "Machines" } },
     { id: "materials", name: { zh: "材料", en: "Materials" } },
     { id: "rail", name: { zh: "铁路", en: "Rail" } },
+    { id: "tunnels", name: { zh: "隧道", en: "Tunnels" } },
     { id: "making", name: { zh: "动手制造", en: "Making Things" } }
   ],
   "probability": [
@@ -482,6 +483,11 @@ window.KNOWLEDGE_ESSAYS = [
   "why-english-spelling-is-strange",
   "how-animation-works",
   "are-we-living-in-a-simulation",
+  "why-salt-melts-ice",
+  "how-tunnels-are-built-underwater",
+  "why-an-hour-has-sixty-minutes",
+  "why-you-cannot-divide-by-zero",
+  "is-pascals-wager-a-good-bet",
   "scarcity-moves"
 ];
 
@@ -2537,6 +2543,13 @@ window.KNOWLEDGE_PAGES = [
     category: "chemistry", subtopic: "reactions", stage: "university", status: "live", path: "chemistry/reactions/why-batteries-hold-so-little/", created: "2026-11-18"
   },
   {
+    slug: "why-salt-melts-ice",
+    title: { zh: "盐为什么能融化冰，又为什么能做冰淇淋", en: "Why Does Salt Melt Ice, and How Does It Make Ice Cream?" },
+    desc: { zh: "盐不是把冰烤化的，它让水更难冻回去。撒盐融雪的原理、为什么冰加盐反而更冷、氯化钠和氯化钙冷到几度就不管用、冰淇淋为什么有冰碴，以及路上的盐最后去了哪里。配五个可以动手的模型。", en: "Salt does not heat ice; it stops meltwater freezing back. Why ice and salt get colder, when road salt stops working, and why homemade ice cream turns icy." },
+    tags: [{ zh: "溶液", en: "Solutions" }, { zh: "凝固点", en: "Freezing Point" }, { zh: "冰淇淋", en: "Ice Cream" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "chemistry", subtopic: "solutions", stage: "senior", status: "live", path: "chemistry/solutions/why-salt-melts-ice/", created: "2026-12-24"
+  },
+  {
     slug: "how-children-learn-to-talk",
     title: { zh: "孩子是怎么学会说话的", en: "How Children Learn to Talk" },
     desc: { zh: "没人教语法，也没人告诉孩子一串声音里哪里是词的边界，他却在三年里学会一门语言，有时候是两门。这篇从婴儿怎样在没有空格的语音里找出词、怎样把耳朵调成母语的形状讲起，看词汇为什么先慢后快、同龄孩子的差别有多大、“三千万词差距”经过重新检验还剩多少、双语孩子的词该怎么数、汉语孩子有什么不同、学语言的窗口什么时候关，六个可以动手的模型，最后是哪些说法站住了、前沿在哪，以及在家里能做什么。", en: "Nobody teaches a toddler grammar or tells them where one word ends and the next begins, yet within three years they learn a language, sometimes two. How babies find words in speech that has no spaces, how their ears tune to the home language, why vocabulary grows slowly and then fast, how far apart children of the same age are, what is left of the \"30-million-word gap\" after re-examination, how to count a bilingual child's words, what is different for children learning Chinese, and when the window for language closes. Six hands-on models, then which claims held up, where the frontier is, and what all this means at home." },
@@ -3132,6 +3145,13 @@ window.KNOWLEDGE_PAGES = [
     category: "engineering", subtopic: "structures", stage: "senior", status: "live", path: "engineering/structures/why-bridges-stand/", created: "2026-12-02"
   },
   {
+    slug: "how-tunnels-are-built-underwater",
+    title: { zh: "海底隧道是怎么建的，水为什么不灌进来", en: "How Are Underwater Tunnels Built, and Why Don't They Flood?" },
+    desc: { zh: "海底隧道大多不在水里，而在海床下面的岩石和泥土里。这篇讲清三种建法：钻爆、盾构机、沉管，盾构机的工作原理，管子在水下怎么接得不漏，隧道里的水怎么排，附五个可以动手的模型。", en: "Most underwater tunnels run through the ground below the sea. How they are blasted, bored or sunk, how joints are sealed, and where leaks go, with five models." },
+    tags: [{ zh: "隧道", en: "Tunnels" }, { zh: "土木工程", en: "Civil Engineering" }, { zh: "盾构机", en: "Tunnel Boring Machines" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "engineering", subtopic: "tunnels", stage: "senior", status: "live", path: "engineering/tunnels/how-tunnels-are-built-underwater/", created: "2026-12-24"
+  },
+  {
     slug: "how-bread-rises",
     title: { zh: "面团是怎么变成面包和馒头的", en: "How Dough Becomes Bread" },
     desc: { zh: "面团为什么会发起来，又为什么有时发不起来？从面筋、含水量、酵母和温度讲到老面、进炉膨胀、蒸和烤的差别，最后给出一套查失败原因的办法。", en: "Yeast makes gas and gluten holds it. How bread rises, why dough sometimes won't, what hydration and sourdough do, and how to find out why a loaf failed." },
@@ -3328,6 +3348,13 @@ window.KNOWLEDGE_PAGES = [
     category: "history", subtopic: "technology", stage: "senior", status: "live", path: "history/technology/how-the-pyramids-were-built/", created: "2026-12-24"
   },
   {
+    slug: "why-an-hour-has-sixty-minutes",
+    title: { zh: "为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历", en: "Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero" },
+    desc: { zh: "为什么一小时有 60 分钟、一天有 24 小时？60 来自两河流域的计数法，24 来自古埃及的 12 加 12。讲清哪些有文物作证、哪些只是猜测，还有十二时辰与百刻、法国的十进制时间、0 是谁发明的，配五个能动手的模型。", en: "Why are there 60 minutes in an hour and 24 hours in a day? Babylon’s sixties, Egypt’s twelves, who invented zero, and why decimal time failed in France." },
+    tags: [{ zh: "计时", en: "Timekeeping" }, { zh: "六十进制", en: "Base 60" }, { zh: "数字史", en: "History of Numbers" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "history", subtopic: "technology", stage: "senior", status: "live", path: "history/technology/why-an-hour-has-sixty-minutes/", created: "2026-12-24"
+  },
+  {
     slug: "why-inventions-spread-slowly",
     title: { zh: "创新扩散曲线：好发明为什么要几十年才普及", en: "The Technology Adoption Curve: Why Good Inventions Spread Slowly" },
     desc: { zh: "好发明为什么普及得这么慢？从杂交玉米、工厂电动机、集装箱到活字印刷和手机支付，一条一条讲清原因，再看 S 形扩散曲线能说明什么、不能预测什么，附六个可以动手的模型。", en: "Why do good inventions spread so slowly? Hybrid corn, factory motors, containers and mobile money, and what the technology adoption S-curve cannot predict." },
@@ -3517,6 +3544,13 @@ window.KNOWLEDGE_PAGES = [
     category: "math", subtopic: "arithmetic", stage: "senior", status: "live", path: "math/arithmetic/is-the-golden-ratio-real/", created: "2026-12-23"
   },
   {
+    slug: "why-you-cannot-divide-by-zero",
+    title: { zh: "0 为什么不能做除数，0.999… 等于 1 吗", en: "Why Can’t You Divide by Zero, and Does 0.999… Equal 1?" },
+    desc: { zh: "0 为什么不能做除数？6÷0 一个答案都没有，0÷0 每个数都是答案。动手试试把它定成无穷大或别的数会坏掉哪条规则，看电脑怎么除以 0，再弄清 0.999… 为什么等于 1。", en: "Why can’t you divide by zero? 6 ÷ 0 has no answer and 0 ÷ 0 has every answer. Try infinity, see what computers do, and find out why 0.999… equals 1." },
+    tags: [{ zh: "除以 0", en: "Division by Zero" }, { zh: "无穷", en: "Infinity" }, { zh: "0.999…", en: "0.999…" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "math", subtopic: "arithmetic", stage: "junior", status: "live", path: "math/arithmetic/why-you-cannot-divide-by-zero/", created: "2026-12-24"
+  },
+  {
     slug: "the-best-under-constraints",
     title: { zh: "有限制的时候，怎么找到最好的", en: "The Best You Can Do Under Constraints" },
     desc: { zh: "预算、产能、时间都有上限，「最好」在哪里，放宽一点上限又值多少？这篇从碗和山地讲起：凸的问题只有一个谷底，所以好解；约束和等高线相切的地方就是最优，拉格朗日乘数是多一块钱能换来多少；不等式约束只有贴住的那几条才算数；线性规划的答案总在角上，每个问题都有一个给资源定价的影子问题，电力市场的出清价就是它的解；只看一小批数据也能下山，批量大到一定程度就不再省步数；整数一进来，问题就难得多。最后是求解器的规模、内点法和学习出来的启发式。八个可以动手的模型，其中一个是四台机组的电网。", en: "Budgets, capacity and time all have limits. Where is the best point, and what is it worth to loosen a limit a little? Starting from bowls and hills: convex problems have a single valley, which is why they are easy; the optimum sits where a constraint touches a contour, and the Lagrange multiplier says what one more yuan buys; with inequality constraints only the ones you press against count; a linear program's answer is always at a corner, and every such problem has a shadow problem that prices the resources, whose solution is the clearing price of an electricity market; a small batch of data is enough to walk downhill, until a larger batch stops saving steps; and once answers must be whole numbers, the problem gets much harder. Then the frontier: solver scale, interior-point methods and learned heuristics. Eight hands-on models, one of them a four-plant power grid." },
@@ -3536,6 +3570,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一千行一千列的表，为什么常常只用几十个数就能说清楚？这篇从奇异值分解讲起：任何矩阵都是旋转、拉伸、再旋转；砍掉小的拉伸就是最好的低秩近似；主成分分析、最小二乘和伪逆是同一把刀的不同用法；推荐系统用它给一张填不满的表补空；纯噪声自己也有奇异值，分不清的时候要先知道噪声的地板在哪。最后是随机化 SVD、LoRA 选多大的秩、嵌入到底用了几维。七个可以动手的模型，其中一个是蒙娜丽莎。", en: "A table with a thousand rows and a thousand columns can often be described with a few dozen numbers. Why? Starting from the singular value decomposition: every matrix is a rotation, a stretch and another rotation; dropping the small stretches gives the best low-rank approximation; principal components, least squares and the pseudoinverse are the same tool used three ways; recommender systems use it to fill in a table that is mostly blank; and pure noise has singular values of its own, so you need to know where the noise floor is. Then the frontier: randomised SVD, how large a rank LoRA needs, and how many dimensions embeddings really use. Seven hands-on models, one of them the Mona Lisa." },
     tags: [{ zh: "线性代数", en: "Linear Algebra" }, { zh: "奇异值分解", en: "SVD" }, { zh: "主成分分析", en: "PCA" }, { zh: "长文", en: "Long-form Essay" }],
     category: "math", subtopic: "linear-algebra", stage: "university", status: "live", path: "math/linear-algebra/how-much-is-in-a-table/", created: "2026-12-02"
+  },
+  {
+    slug: "is-pascals-wager-a-good-bet",
+    title: { zh: "帕斯卡的赌注：赌上帝存在，划算吗？", en: "Pascal’s Wager Explained: Is It a Good Bet?" },
+    desc: { zh: "帕斯卡的赌注是什么意思？他说，赌上帝存在，赢了得到一切，输了不失去什么。本文按他写下的顺序讲清几层论证，再看奖赏变成无穷大时哪一步出了问题、有很多种宗教时怎么办，以及人能不能决定自己信什么。", en: "Pascal’s Wager explained simply: his arguments in his own words and order, what infinity does to the table, the many-gods objection, and whether belief is a choice." },
+    tags: [{ zh: "帕斯卡的赌注", en: "Pascal’s Wager" }, { zh: "决策理论", en: "Decision Theory" }, { zh: "宗教哲学", en: "Philosophy of Religion" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "ethics", stage: "senior", status: "live", path: "philosophy/ethics/is-pascals-wager-a-good-bet/", created: "2026-12-24"
   },
   {
     slug: "what-is-the-trolley-problem",

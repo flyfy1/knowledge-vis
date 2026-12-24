@@ -75,12 +75,27 @@
      "to": "ch4"
     }
    ]
+  },
+  {
+   "from": "projectile-circular",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "resonance",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch6"
+    }
+   ]
   }
  ],
- "related": [
-  "projectile-circular",
-  "resonance"
- ],
+ "related": [],
  "bindings": [
   "ch1.t",
   "ch3.p1",

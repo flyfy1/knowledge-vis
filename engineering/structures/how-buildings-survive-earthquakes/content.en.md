@@ -319,7 +319,7 @@ The other effect is **amplification**. The lake mud of chapter 2 is an example. 
 
 Engineers have three answers. Build somewhere else. Improve the ground, for example by compacting loose sand or adding drains. Or drive piles through the bad soil down to something firm. Drilling to look at the soil before building is far cheaper than repairing afterwards.
 
-**Limits of this chapter.** "Soft soil is always worse" is wrong. In the 2016 Kumamoto earthquakes, the collapsed houses in Mashiki were mostly on the river terrace, while many spots on the low ground by the river lost none. The report notes that this differs from the usual view and needs more study. The model in chapter 3 also shows that soft ground can be gentler to short buildings. What a site will do has to be surveyed. {.take}
+**Limits of this chapter.** "Soft soil is always worse" is wrong. In the 2016 Kumamoto earthquakes, the collapsed houses in Mashiki were mostly on the river terrace, while many spots on the low ground by the river lost none. The report notes that this differs from the usual view and needs more study. The model in chapter 3 also shows that soft ground can be gentler to short buildings. What a site will do has to be surveyed. For an undersea tunnel in ground that can liquefy, see [[how-tunnels-are-built-underwater#ch6|How Are Underwater Tunnels Built?, chapter 6]]. {.take}
 
 ## Are wooden houses and dougong brackets really safer in earthquakes? {#ch7}
 

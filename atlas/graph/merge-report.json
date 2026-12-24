@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2299,
-    "edges": 3934,
+    "nodes": 2332,
+    "edges": 3990,
     "trails": 14,
     "questions": 124,
-    "fragments": 433
+    "fragments": 438
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -14318,6 +14318,94 @@
       ]
     },
     {
+      "concept": "tunnel-boring-shield",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "tunnel-boring-shield",
+      "page": "pressure",
+      "taughtBy": [
+        "pressure"
+      ]
+    },
+    {
+      "concept": "tunnel-face-pressure",
+      "page": "pressure",
+      "taughtBy": [
+        "pressure"
+      ]
+    },
+    {
+      "concept": "immersed-tube-joint",
+      "page": "why-ships-float",
+      "taughtBy": [
+        "displacement-draught",
+        "metacentric-height",
+        "righting-arm-curve",
+        "free-surface-effect",
+        "watertight-subdivision",
+        "progressive-flooding",
+        "ship-stability-frontier"
+      ]
+    },
+    {
+      "concept": "immersed-tube-joint",
+      "page": "pressure",
+      "taughtBy": [
+        "pressure"
+      ]
+    },
+    {
+      "concept": "immersed-tube-joint",
+      "page": "how-buildings-survive-earthquakes",
+      "taughtBy": [
+        "earthquake-response-spectrum",
+        "ductility-energy-dissipation",
+        "soft-storey-mechanism",
+        "soil-liquefaction-amplification",
+        "base-isolation",
+        "damper-wind-vs-earthquake",
+        "earthquake-engineering-frontier"
+      ]
+    },
+    {
+      "concept": "tunnel-water-inflow",
+      "page": "pressure",
+      "taughtBy": [
+        "pressure"
+      ]
+    },
+    {
+      "concept": "tunnel-settlement-trough",
+      "page": "binomial-normal",
+      "taughtBy": [
+        "binomial-normal"
+      ]
+    },
+    {
+      "concept": "tunnel-frontier",
+      "page": "why-ships-float",
+      "taughtBy": [
+        "displacement-draught",
+        "metacentric-height",
+        "righting-arm-curve",
+        "free-surface-effect",
+        "watertight-subdivision",
+        "progressive-flooding",
+        "ship-stability-frontier"
+      ]
+    },
+    {
       "concept": "usb-storage-layers",
       "page": "what-a-drive-is-made-of",
       "taughtBy": [
@@ -15526,6 +15614,112 @@
       "page": "electrochemistry",
       "taughtBy": [
         "electrochemistry"
+      ]
+    },
+    {
+      "concept": "pascals-wager",
+      "page": "game-theory",
+      "taughtBy": [
+        "game-theory"
+      ]
+    },
+    {
+      "concept": "pascals-wager",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "infinite-expected-value",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "infinite-expected-value",
+      "page": "what-computers-cannot-compute",
+      "taughtBy": [
+        "turing-machine",
+        "universal-turing-machine",
+        "diagonal-argument",
+        "halting-problem",
+        "rice-theorem-undecidability",
+        "computability-frontier-2026"
+      ]
+    },
+    {
+      "concept": "many-gods-objection",
+      "page": "how-religions-spread",
+      "taughtBy": [
+        "counting-religious-affiliation",
+        "religious-growth-compounding",
+        "trade-route-diffusion-of-belief",
+        "buddhism-translation-china",
+        "state-and-conversion",
+        "religious-switching-retention",
+        "religion-demography-frontier"
+      ]
+    },
+    {
+      "concept": "belief-at-will",
+      "page": "how-habits-form",
+      "taughtBy": [
+        "habit-vs-goal-directed",
+        "striatum-dopamine-prediction-error",
+        "habit-formation-time",
+        "reinforcement-schedules-variable-reward",
+        "habit-context-discontinuity",
+        "habit-change-friction-if-then",
+        "habit-research-frontier"
+      ]
+    },
+    {
+      "concept": "belief-at-will",
+      "page": "why-we-believe-wrong-things",
+      "taughtBy": [
+        "confirmation-bias",
+        "motivated-reasoning",
+        "illusory-truth-effect",
+        "hindsight-bias",
+        "dunning-kruger-effect",
+        "backfire-effect",
+        "misinformation-frontier"
+      ]
+    },
+    {
+      "concept": "pascals-mugging",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "pascals-mugging",
+      "page": "what-carbon-should-cost",
+      "taughtBy": [
+        "pigouvian-carbon-tax",
+        "cap-and-trade-prices-vs-quantities",
+        "marginal-abatement-cost",
+        "social-cost-of-carbon-discounting",
+        "climate-tail-risk-pricing",
+        "carbon-leakage-border-adjustment",
+        "carbon-pricing-frontier"
+      ]
+    },
+    {
+      "concept": "wager-frontier",
+      "page": "how-arguments-work",
+      "taughtBy": [
+        "valid-vs-sound-argument",
+        "conditional-reasoning-forms",
+        "syllogism-venn-check",
+        "informal-fallacies",
+        "steelman-straw-man",
+        "slippery-slope-probability",
+        "argumentation-frontier"
       ]
     },
     {
@@ -24215,6 +24409,137 @@
       ]
     },
     {
+      "concept": "sexagesimal-system",
+      "page": "place-value",
+      "taughtBy": [
+        "place-value"
+      ]
+    },
+    {
+      "concept": "sexagesimal-system",
+      "page": "division-remainder",
+      "taughtBy": [
+        "division-remainder"
+      ]
+    },
+    {
+      "concept": "place-value-without-zero",
+      "page": "place-value",
+      "taughtBy": [
+        "place-value"
+      ]
+    },
+    {
+      "concept": "place-value-without-zero",
+      "page": "switches-that-compute",
+      "taughtBy": [
+        "relay-logic-gates",
+        "nand-universality",
+        "binary-numbers",
+        "ripple-carry-adder",
+        "twos-complement-overflow",
+        "latch-metastability",
+        "clock-counter",
+        "mux-alu",
+        "stored-program-machine",
+        "floating-point-rounding",
+        "real-processor-scale"
+      ]
+    },
+    {
+      "concept": "seasonal-hours",
+      "page": "seasons-orbit",
+      "taughtBy": [
+        "seasons-orbit"
+      ]
+    },
+    {
+      "concept": "seasonal-hours",
+      "page": "day-night-rotation",
+      "taughtBy": [
+        "earth-rotation-day-night"
+      ]
+    },
+    {
+      "concept": "chinese-shichen-ke",
+      "page": "how-calendars-keep-time",
+      "taughtBy": [
+        "leap-year-rule",
+        "lunisolar-calendar",
+        "gregorian-reform-1582",
+        "islamic-lunar-calendar",
+        "twenty-four-solar-terms",
+        "chinese-leap-month",
+        "calendar-frontier"
+      ]
+    },
+    {
+      "concept": "decimal-time-1793",
+      "page": "what-caused-the-french-revolution",
+      "taughtBy": [
+        "fiscal-crisis-old-regime",
+        "bread-price-real-wage-1789",
+        "estates-voting-order-or-head",
+        "great-fear-rumour-spread",
+        "revolution-threshold-surprise",
+        "revolution-historiography",
+        "french-revolution-frontier"
+      ]
+    },
+    {
+      "concept": "decimal-time-1793",
+      "page": "clock-angles",
+      "taughtBy": [
+        "clock-angles"
+      ]
+    },
+    {
+      "concept": "history-of-zero",
+      "page": "place-value",
+      "taughtBy": [
+        "place-value"
+      ]
+    },
+    {
+      "concept": "history-of-zero",
+      "page": "how-carbon-dating-works",
+      "taughtBy": [
+        "radiocarbon-exchange-clock",
+        "radiocarbon-calibration",
+        "calibration-plateau-ambiguity",
+        "reservoir-effect",
+        "carbon-contamination-limit",
+        "bomb-carbon-pulse",
+        "radiocarbon-frontier"
+      ]
+    },
+    {
+      "concept": "time-division-frontier",
+      "page": "how-calendars-keep-time",
+      "taughtBy": [
+        "leap-year-rule",
+        "lunisolar-calendar",
+        "gregorian-reform-1582",
+        "islamic-lunar-calendar",
+        "twenty-four-solar-terms",
+        "chinese-leap-month",
+        "calendar-frontier"
+      ]
+    },
+    {
+      "concept": "time-division-frontier",
+      "page": "why-things-keep-spinning",
+      "taughtBy": [
+        "moment-of-inertia",
+        "angular-momentum-conservation",
+        "torque-angular-acceleration",
+        "rolling-without-slipping",
+        "gyroscope-precession",
+        "turning-without-torque",
+        "rotation-frontier"
+      ]
+    },
+    {
       "concept": "confinement-kinetic-energy",
       "page": "quantum-basics",
       "taughtBy": [
@@ -28426,6 +28751,89 @@
       ]
     },
     {
+      "concept": "freezing-point-depression",
+      "page": "dissolution-saturation",
+      "taughtBy": [
+        "dissolution-saturation"
+      ]
+    },
+    {
+      "concept": "freezing-point-depression",
+      "page": "which-way-reactions-go",
+      "taughtBy": [
+        "spontaneity-total-entropy",
+        "entropy-counting-microstates",
+        "boltzmann-factor",
+        "gibbs-free-energy",
+        "chemical-potential",
+        "reaction-quotient-equilibrium-constant",
+        "kinetics-vs-thermodynamics",
+        "coupled-reactions-ellingham",
+        "haber-bosch",
+        "phase-separation-regular-solution",
+        "thermodynamic-minimum-frontier"
+      ]
+    },
+    {
+      "concept": "freezing-point-depression",
+      "page": "how-ocean-currents-work",
+      "taughtBy": [
+        "ekman-transport",
+        "ocean-gyres-western-boundary",
+        "thermohaline-circulation",
+        "coastal-upwelling",
+        "el-nino-bjerknes-feedback",
+        "overturning-tipping-point",
+        "ocean-circulation-frontier"
+      ]
+    },
+    {
+      "concept": "salt-ice-freezing-mixture",
+      "page": "particles-states",
+      "taughtBy": [
+        "particles-states"
+      ]
+    },
+    {
+      "concept": "ice-cream-frozen-fraction",
+      "page": "why-oil-and-water-dont-mix",
+      "taughtBy": [
+        "droplet-creaming-coalescence",
+        "hydrophobic-hydration-cost",
+        "emulsion-droplet-surface-area",
+        "emulsifier-film",
+        "mayonnaise-droplet-packing",
+        "soap-micelle",
+        "emulsion-frontier"
+      ]
+    },
+    {
+      "concept": "ice-cream-frozen-fraction",
+      "page": "how-rocks-form",
+      "taughtBy": [
+        "three-rock-types",
+        "cooling-rate-crystal-size",
+        "rock-cycle-paths",
+        "stratigraphy-relative-age",
+        "radiometric-dating-uranium-lead",
+        "geological-time-scale",
+        "geochronology-frontier"
+      ]
+    },
+    {
+      "concept": "deicing-salt-limits",
+      "page": "why-concrete-hardens",
+      "taughtBy": [
+        "cement-hydration",
+        "water-cement-ratio",
+        "concrete-curing",
+        "reinforced-concrete-section",
+        "concrete-carbonation-corrosion",
+        "roman-concrete-lime-clasts",
+        "concrete-frontier"
+      ]
+    },
+    {
       "concept": "displacement-draught",
       "page": "buoyancy-archimedes",
       "taughtBy": [
@@ -30583,6 +30991,122 @@
       ]
     },
     {
+      "concept": "division-by-zero",
+      "page": "division-remainder",
+      "taughtBy": [
+        "division-remainder"
+      ]
+    },
+    {
+      "concept": "division-by-zero",
+      "page": "inverse-proportion",
+      "taughtBy": [
+        "inverse-proportion"
+      ]
+    },
+    {
+      "concept": "zero-over-zero-indeterminate",
+      "page": "limits-epsilon",
+      "taughtBy": [
+        "limit-epsilon-delta"
+      ]
+    },
+    {
+      "concept": "zero-over-zero-indeterminate",
+      "page": "derivative",
+      "taughtBy": [
+        "derivative"
+      ]
+    },
+    {
+      "concept": "division-by-zero-in-computers",
+      "page": "how-a-cpu-does-math",
+      "taughtBy": [
+        "ieee754-bit-layout",
+        "ulp-spacing",
+        "rounding-modes",
+        "subnormals-nan-inf",
+        "cancellation-summation",
+        "fused-multiply-add",
+        "low-precision-formats",
+        "block-scaled-formats",
+        "simd-masks",
+        "auto-vectorization",
+        "latency-throughput-frequency",
+        "sve-sme-amx",
+        "cpu-math-frontier-2026"
+      ]
+    },
+    {
+      "concept": "uss-yorktown-divide-by-zero",
+      "page": "how-a-cpu-does-math",
+      "taughtBy": [
+        "ieee754-bit-layout",
+        "ulp-spacing",
+        "rounding-modes",
+        "subnormals-nan-inf",
+        "cancellation-summation",
+        "fused-multiply-add",
+        "low-precision-formats",
+        "block-scaled-formats",
+        "simd-masks",
+        "auto-vectorization",
+        "latency-throughput-frequency",
+        "sve-sme-amx",
+        "cpu-math-frontier-2026"
+      ]
+    },
+    {
+      "concept": "repeating-nines-equal-one",
+      "page": "real-number-line",
+      "taughtBy": [
+        "real-number-line"
+      ]
+    },
+    {
+      "concept": "repeating-nines-equal-one",
+      "page": "sequences-series",
+      "taughtBy": [
+        "sequences-series"
+      ]
+    },
+    {
+      "concept": "repeating-nines-equal-one",
+      "page": "limits-epsilon",
+      "taughtBy": [
+        "limit-epsilon-delta"
+      ]
+    },
+    {
+      "concept": "negative-times-negative",
+      "page": "negative-numbers",
+      "taughtBy": [
+        "negative-numbers"
+      ]
+    },
+    {
+      "concept": "zero-to-the-zero",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "extended-number-systems",
+      "page": "complex-numbers",
+      "taughtBy": [
+        "complex"
+      ]
+    },
+    {
+      "concept": "extended-number-systems",
+      "page": "trigonometry",
+      "taughtBy": [
+        "sine",
+        "unit-circle"
+      ]
+    },
+    {
       "concept": "hypothetical-bias",
       "page": "why-we-choose-badly",
       "taughtBy": [
@@ -30701,95 +31225,95 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4703646,
+  "sizeBytes": 4756184,
   "questionsBytes": 173006,
-  "combinedBytes": 4876652,
-  "indexBytes": 89989,
+  "combinedBytes": 4929190,
+  "indexBytes": 91148,
   "chunkBytes": {
-    "math.nodes": 76353,
-    "math.edges": 231860,
+    "math.nodes": 81985,
+    "math.edges": 238973,
     "math.questions": 36438,
     "waves.nodes": 143363,
-    "waves.edges": 248289,
+    "waves.edges": 249428,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
     "circuits.edges": 97283,
     "circuits.questions": 12351,
-    "systems.nodes": 82952,
-    "systems.edges": 175087,
+    "systems.nodes": 87436,
+    "systems.edges": 178543,
     "systems.questions": 21577,
-    "measurement.nodes": 85834,
-    "measurement.edges": 294592,
+    "measurement.nodes": 89886,
+    "measurement.edges": 299339,
     "measurement.questions": 30126,
-    "matter.nodes": 115005,
-    "matter.edges": 131163,
+    "matter.nodes": 119030,
+    "matter.edges": 134809,
     "matter.questions": 7898,
     "life.nodes": 201642,
-    "life.edges": 202181,
+    "life.edges": 202537,
     "life.questions": 2806,
     "earth.nodes": 112655,
-    "earth.edges": 157322,
+    "earth.edges": 159158,
     "earth.questions": 6822,
     "computing.nodes": 515667,
-    "computing.edges": 497788,
+    "computing.edges": 498569,
     "computing.questions": 2766,
-    "society.nodes": 470145,
-    "society.edges": 627256,
+    "society.nodes": 475074,
+    "society.edges": 631694,
     "society.questions": 3743,
     "tech.nodes": 90041,
-    "tech.edges": 149822,
+    "tech.edges": 150210,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh.math": 3345,
+    "titles.zh.math": 3598,
     "titles.zh.waves": 5965,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 3832,
-    "titles.zh.measurement": 4357,
-    "titles.zh.matter": 5629,
+    "titles.zh.systems": 3986,
+    "titles.zh.measurement": 4645,
+    "titles.zh.matter": 5782,
     "titles.zh.life": 10109,
     "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 21369,
+    "titles.zh.society": 21514,
     "titles.zh.tech": 4325,
-    "titles.en.math": 3935,
+    "titles.en.math": 4262,
     "titles.en.waves": 7106,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 4587,
-    "titles.en.measurement": 4910,
-    "titles.en.matter": 6752,
+    "titles.en.systems": 4808,
+    "titles.en.measurement": 5166,
+    "titles.en.matter": 6954,
     "titles.en.life": 12210,
     "titles.en.earth": 6100,
     "titles.en.computing": 27455,
-    "titles.en.society": 24712,
+    "titles.en.society": 24864,
     "titles.en.tech": 5175
   },
   "titleBytes": {
-    "titles.zh.math": 3345,
+    "titles.zh.math": 3598,
     "titles.zh.waves": 5965,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 3832,
-    "titles.zh.measurement": 4357,
-    "titles.zh.matter": 5629,
+    "titles.zh.systems": 3986,
+    "titles.zh.measurement": 4645,
+    "titles.zh.matter": 5782,
     "titles.zh.life": 10109,
     "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 21369,
+    "titles.zh.society": 21514,
     "titles.zh.tech": 4325,
-    "titles.en.math": 3935,
+    "titles.en.math": 4262,
     "titles.en.waves": 7106,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 4587,
-    "titles.en.measurement": 4910,
-    "titles.en.matter": 6752,
+    "titles.en.systems": 4808,
+    "titles.en.measurement": 5166,
+    "titles.en.matter": 6954,
     "titles.en.life": 12210,
     "titles.en.earth": 6100,
     "titles.en.computing": 27455,
-    "titles.en.society": 24712,
+    "titles.en.society": 24864,
     "titles.en.tech": 5175
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 117444
+  "upfrontBytes": 118603
 }
