@@ -1,0 +1,87 @@
+{
+  "slug": "how-instruments-make-sound",
+  "kind": "essay",
+  "created": "2026-12-24",
+  "tags": [
+    {
+      "zh": "乐器",
+      "en": "Musical Instruments"
+    },
+    {
+      "zh": "声学",
+      "en": "Acoustics"
+    },
+    {
+      "zh": "音色",
+      "en": "Timbre"
+    },
+    {
+      "zh": "声音合成",
+      "en": "Sound Synthesis"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "category": "arts",
+  "subtopic": "music",
+  "stage": "senior",
+  "path": "arts/music/how-instruments-make-sound/",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224a",
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写；外部事实逐条打开来源核对（不少论文只读到摘要，文中或文末注明），模型数字由页面代码算出并有测试钉住；所有声音都由浏览器合成。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6); outside facts were checked against sources that were opened (for many papers only the abstract, as noted in the text or at the end), model numbers come from the page's own code and are pinned by tests, and every sound is synthesised in the browser."
+  },
+  "dynamicKeys": {
+    "ch2.say": [
+      "flat",
+      "first",
+      "up"
+    ],
+    "ch3.say": [
+      "zero",
+      "run"
+    ],
+    "ch6.say": [
+      "open",
+      "closed",
+      "oct",
+      "near"
+    ],
+    "ch8.say": [
+      "dead",
+      "one",
+      "circ",
+      "off",
+      "fit"
+    ],
+    "ch9.say": [
+      "none",
+      "same",
+      "swap",
+      "back"
+    ],
+    "ch9.ctl": [
+      "pluck",
+      "blow",
+      "bar",
+      "none"
+    ]
+  }
+}
