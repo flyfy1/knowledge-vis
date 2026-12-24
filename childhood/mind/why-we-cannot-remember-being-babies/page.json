@@ -1,0 +1,46 @@
+{
+  "slug": "why-we-cannot-remember-being-babies",
+  "kind": "essay",
+  "created": "2026-12-24",
+  "category": "childhood",
+  "subtopic": "mind",
+  "stage": "senior",
+  "path": "childhood/mind/why-we-cannot-remember-being-babies/",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224b",
+  "dynamicKeys": {
+    "ch2.say": [
+      "clear",
+      "not"
+    ],
+    "ch4.say": [
+      "fast",
+      "never",
+      "same",
+      "none"
+    ],
+    "ch5.say": [
+      "gap",
+      "ok",
+      "low"
+    ],
+    "ch9.say": [
+      "apart",
+      "full",
+      "near"
+    ],
+    "ch1.cv": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e"
+    ]
+  }
+}
