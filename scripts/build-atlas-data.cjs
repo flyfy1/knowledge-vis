@@ -731,15 +731,21 @@ if (args.has('--bump-versions') && !graphArg) {
   const vStyle = vOf('atlas/style.css');
   for (const htmlFile of [path.join(root, 'atlas', 'index.html'), path.join(root, 'investment', 'atlas', 'index.html')]) {
     if (!fs.existsSync(htmlFile)) continue;
+    const dir = path.dirname(htmlFile);
+    const rel = f => path.relative(root, path.join(dir, f));
     let html = fs.readFileSync(htmlFile, 'utf8');
-    html = html.replace(/src="data\.js\?v=[^"]*"/g, `src="data.js?v=${vData}"`);
-    html = html.replace(/src="questions\.js\?v=[^"]*"/g, `src="questions.js?v=${vQuestions}"`);
-    html = html.replace(/src="atlas-index\.js\?v=[^"]*"/g, `src="atlas-index.js?v=${vIndex}"`);
-    html = html.replace(/src="app\.js\?v=[^"]*"/g, `src="app.js?v=${vApp}"`);
+    // A file the page loads from its own folder is hashed from that folder: the investment map has a data.js
+    // of its own, which is not this map's.
+    for (const own of ['data.js', 'questions.js', 'atlas-index.js', 'app.js']) {
+      const v = vOf(rel(own));
+      if (!v) continue;
+      html = html.replace(new RegExp('src="' + own.replace('.', '\\.') + '\\?v=[^"]*"', 'g'), `src="${own}?v=${v}"`);
+    }
+    // …and the two files the investment map borrows from this one.
     html = html.replace(/src="\.\.\/\.\.\/atlas\/app\.js\?v=[^"]*"/g, `src="../../atlas/app.js?v=${vApp}"`);
     html = html.replace(/href="\.\.\/\.\.\/atlas\/style\.css\?v=[^"]*"/g, `href="../../atlas/style.css?v=${vStyle}"`);
     fs.writeFileSync(htmlFile, html);
-    console.log(`BUMPED ${path.relative(root, htmlFile)} data=${vData} index=${vIndex} app=${vApp} questions=${vQuestions} style=${vStyle}`);
+    console.log(`BUMPED ${path.relative(root, htmlFile)} own=[${['data.js', 'questions.js', 'atlas-index.js', 'app.js'].map(f => f + ':' + (vOf(rel(f)) || '—')).join(' ')}] atlas/app.js=${vApp} atlas/style.css=${vStyle}`);
   }
 }
 if (args.has('--bump-versions') && graphArg) console.log('NOTE: --bump-versions skipped for --graph (main atlas only).');
