@@ -36,7 +36,7 @@
         "zh": "变化率、有向速度与速率的说明",
         "en": "Explanations of rates of change, signed velocity and speed"
       },
-      "originalAuthorship": "not asserted; prior contributions retained; one sentence that links to why-achilles-catches-the-tortoise added by a Claude Code registrar session on 2026-12-24 (commit 15f4cef8f)",
+      "originalAuthorship": "not asserted; prior contributions retained; one sentence that links to why-achilles-catches-the-tortoise added by a Claude Code registrar session on 2026-12-24 (commit 15f4cef8f); one sentence that links to why-you-cannot-divide-by-zero added by a Claude Code registrar session on 2026-12-25 (commit 96564d89f)",
       "path": "math/calculus/derivative/index.html",
       "previousSourceRevision": "f60206b085b573f39957895900b60e7f92ba1a73",
       "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
