@@ -25,6 +25,11 @@ function build(root) {
     }
   })('');
   const there = new Set(all), pack = new Map();
+  // A text file that a page lists itself (a licence notice that must travel with its data) belongs to the copy too.
+  for (const pg of m.pages) for (const [u] of pg.f) {
+    const f = decodeURIComponent(new URL(u, 'https://x' + pg.p).pathname).slice(1);
+    if (f.endsWith('.txt') && fs.existsSync(path.join(root, f))) there.add(f);
+  }
   const put = url => {
     let p = new URL(url, 'https://x/').pathname;
     if (!/(\/|\.html)$/.test(p)) p = p.replace(/^\/en\//, '/');
