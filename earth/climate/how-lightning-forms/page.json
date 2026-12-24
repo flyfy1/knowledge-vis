@@ -4,6 +4,17 @@
   "category": "earth",
   "subtopic": "climate",
   "stage": "senior",
+  "status": "live",
+  "path": "earth/climate/how-lightning-forms/",
+  "tags": [
+    { "zh": "闪电", "en": "Lightning" },
+    { "zh": "天气", "en": "Weather" },
+    { "zh": "电", "en": "Electricity" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "category": "earth",
+  "subtopic": "climate",
+  "stage": "senior",
   "path": "earth/climate/how-lightning-forms/",
   "tags": [
     {
@@ -31,13 +42,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261224a",
-  "urgent": [
-    "hero.n.now",
-    "hero.note",
-    "ch11.p.hit",
-    "ch11.p.call"
-  ],
+  "version": "20261224b",
   "generators": [
     {
       "run": "tools/diagrams.cjs",
@@ -120,5 +125,6 @@
       "yes",
       "no"
     ]
-  }
+  },
+  "urgent": ["hero.n.now", "hero.note", "ch6.law", "ch11.law", "ch11.u1", "ch11.u2", "ch11.u3", "ch11.u4", "ch11.u5", "ch11.g1", "ch11.g2", "ch11.g3", "ch11.z1", "ch11.z2", "ch11.p.hit", "ch11.p.call", "ch11.d1", "ch11.p4"]
 }

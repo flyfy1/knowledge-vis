@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3725 linked page pairs · 2354 covered by an atlas edge · 14 with no concept on one side · **1357 to do**.
+3742 linked page pairs · 2365 covered by an atlas edge · 14 with no concept on one side · **1363 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -3149,6 +3149,10 @@ anchor; a link to the page top has no anchor).
 - `where-is-everybody#ch9` → `how-science-decides#ch4`
 - `where-is-everybody#ch11` → `how-science-decides#ch11`
 
+## 台风是怎么形成的，和飓风有什么区别 / How Do Hurricanes Form? Hurricane vs Typhoon vs Cyclone → 闪电是怎么形成的？雷声又是怎么来的 / How Does Lightning Form, and What Causes Thunder?
+
+- `how-hurricanes-form#ch2` → `how-lightning-forms#ch1`: tropical-cyclone-ingredients → thundercloud-charging
+
 ## 台风是怎么形成的，和飓风有什么区别 / How Do Hurricanes Form? Hurricane vs Typhoon vs Cyclone → 大气环流与季风 · 风从哪里来 / Atmospheric Circulation & Monsoons · Where Winds Come From
 
 - `how-hurricanes-form#ch4` → `atmospheric-circulation#step2`: eyewall-angular-momentum → atmospheric-circulation
@@ -3156,6 +3160,22 @@ anchor; a link to the page top has no anchor).
 ## 台风是怎么形成的，和飓风有什么区别 / How Do Hurricanes Form? Hurricane vs Typhoon vs Cyclone → 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ
 
 - `how-hurricanes-form#ch7` → `how-ocean-currents-work#ch1`: wind-shear-cold-wake → ekman-transport
+
+## 闪电是怎么形成的？雷声又是怎么来的 / How Does Lightning Form, and What Causes Thunder? → 大气环流与季风 · 风从哪里来 / Atmospheric Circulation & Monsoons · Where Winds Come From
+
+- `how-lightning-forms#ch1` → `atmospheric-circulation`: thundercloud-charging → ?
+
+## 闪电是怎么形成的？雷声又是怎么来的 / How Does Lightning Form, and What Causes Thunder? → 台风是怎么形成的，和飓风有什么区别 / How Do Hurricanes Form? Hurricane vs Typhoon vs Cyclone
+
+- `how-lightning-forms#ch1` → `how-hurricanes-form#ch2`: thundercloud-charging → tropical-cyclone-ingredients
+
+## 闪电是怎么形成的？雷声又是怎么来的 / How Does Lightning Form, and What Causes Thunder? → Mandelbrot 分形 · 无限放大 / The Mandelbrot Set · Zoom Without End
+
+- `how-lightning-forms#ch2` → `mandelbrot`
+
+## 闪电是怎么形成的？雷声又是怎么来的 / How Does Lightning Form, and What Causes Thunder? → X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body
+
+- `how-lightning-forms#ch10` → `how-we-see-inside-the-body#ch1`: lightning-frontier → xray-attenuation
 
 ## 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ → 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day?
 
@@ -5646,6 +5666,10 @@ anchor; a link to the page top has no anchor).
 ## 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch → 阶跃响应 · 阻尼比决定冲多远，固有频率决定多快 / Step Response · Damping Sets the Overshoot, Natural Frequency Sets the Speed
 
 - `how-electricity-reaches-you#ch2` → `step-response#step2`: governor-droop-agc → step-response
+
+## 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch → 闪电是怎么形成的？雷声又是怎么来的 / How Does Lightning Form, and What Causes Thunder?
+
+- `how-electricity-reaches-you#ch2` → `how-lightning-forms#ch8`: governor-droop-agc → rolling-sphere-protection
 
 ## 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch → 串联与并联 · 电流的分与合 / Series & Parallel · Splitting and Merging Current
 

@@ -94,7 +94,7 @@ Water that is warm and warm to some depth, cold air high up, moist air in betwee
 A campfire needs wood, air and a spark; leave one out and nothing happens. Hurricanes have a list like that. Most clusters of tropical thunderstorms never complete it, and in a day or two they are gone.
 
 - **Warm sea water.** At least about 27 °C (80 °F), and warm down to about 50 m (150 ft). Sources differ a little on the threshold; 26.5 °C is common. It is a rule of thumb, not a hard line. {#i1}
-- **Air that gets cold quickly with height.** Then moist air can keep rising and build tall thunderclouds. {#i2}
+- **Air that gets cold quickly with height.** Then moist air can keep rising and build tall thunderclouds. For how a thundercloud becomes charged, see [[how-lightning-forms#ch1|How Does Lightning Form?, chapter 1]]. {#i2}
 - **Moist air in the middle.** If the air around 5 km up is dry, it mixes into the clouds, evaporates the droplets, and the storms die out. {#i3}
 - **Distance from the equator.** Generally at least about 500 km. Chapter 4 explains why. {#i4}
 - **Winds that agree.** A big difference between the winds high up and low down is called **wind shear**. More than about 37 km/h (23 mph) tends to tear the storm apart. {#i5}

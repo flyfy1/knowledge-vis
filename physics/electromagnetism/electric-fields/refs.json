@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "electric-fields",
- "refs": [],
+ "refs": [
+  {
+   "from": "s1e",
+   "to": "how-lightning-forms",
+   "anchor": "ch1"
+  }
+ ],
  "backlinks": [
   {
    "from": "molecular-shapes",
@@ -31,6 +37,15 @@
     {
      "from": "step5",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "how-lightning-forms",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step1"
     }
    ]
   },

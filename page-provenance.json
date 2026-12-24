@@ -6368,6 +6368,21 @@
       "path": "engineering/machines/why-bicycles-stay-upright/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-lightning-forms": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-lightning-forms-20261224",
+      "kind": "original",
+      "sourceRevision": "837779a2165b5e39392971329edd2e180b0e23c8",
+      "previousSourceRevision": "837779a2165b5e39392971329edd2e180b0e23c8",
+      "scope": {
+        "zh": "整篇长文从零编写：云里的电是怎么分开的？；空气不导电，闪电是怎么过来的？；闪电是从上往下，还是从下往上？；闪电为什么总打高的东西？；雷声是怎么来的，为什么会隆隆响？；打雷离你有多远，怎么算？；一道闪电有多少电，能拿来用吗？；避雷针在做什么？；打雷时，车里为什么比较安全？；前沿：最长的闪电，和还没解开的开头；听到雷声该怎么办？",
+        "en": "Whole essay written from scratch: How does lightning form in clouds?; Air doesn't conduct, so how does lightning get through?; Does lightning go up or down?; Why does lightning strike tall objects?; What causes thunder, and why does it rumble?; How far away is lightning when you hear thunder?; How much energy is in a lightning bolt?; What does a lightning rod do?; Why is a car safer in a thunderstorm?; The frontier: the longest lightning, and how a flash begins; What should you do when you hear thunder?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "earth/climate/how-lightning-forms/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

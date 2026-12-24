@@ -324,13 +324,15 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "地球与太空",
   "site.crumb.sub": "大气与气候",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../how-hurricanes-form/\">台风是怎么形成的，和飓风有什么区别</a>：<a href=\"../how-hurricanes-form/#ch2\">该文第 2 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.2": "<a href=\"../../../physics/circuits/simple-circuits/\">简单电路 · 电流要走一圈</a>：<a href=\"../../../physics/circuits/simple-circuits/#step3\">该课第 3 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.3": "<a href=\"../../../physics/electromagnetism/electric-fields/\">电场 · 看不见的力画成图</a>：<a href=\"../../../physics/electromagnetism/electric-fields/#step1\">该课第 1 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.4": "<a href=\"../../../physics/waves/sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../../../physics/waves/sound-waves/#step4\">该课第 4 步</a> → <a href=\"#ch6\">本页第 6 章</a>、<a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.5": "<a href=\"../../../probability/stochastic/poisson-process/\">泊松过程：定义、公式和算例</a>：<a href=\"../../../probability/stochastic/poisson-process/#step3\">该课第 3 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.6": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">该文第 2 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/electric-fields/\">电场 · 看不见的力画成图</a>",
-  "site.rel.2": "<a href=\"../water-cycle/\">水循环：蒸发、凝结、降水、径流的过程和顺序</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/simple-circuits/\">简单电路 · 电流要走一圈</a>",
-  "site.rel.4": "<a href=\"../../../physics/waves/sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>",
-  "site.rel.5": "<a href=\"../../../probability/stochastic/poisson-process/\">泊松过程：定义、公式和算例</a>",
-  "site.rel.6": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>",
-  "site.rel.7": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">一块硅片怎么把阳光变成电</a>",
-  "site.rel.8": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>"
+  "site.rel.1": "<a href=\"../water-cycle/\">水循环：蒸发、凝结、降水、径流的过程和顺序</a>",
+  "site.rel.2": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">一块硅片怎么把阳光变成电</a>",
+  "site.rel.3": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>"
 };

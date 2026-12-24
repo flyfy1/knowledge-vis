@@ -331,7 +331,7 @@ th2: "这里只走单程，不用除以 2：d = v × Δt。看到闪电 6 秒后
 th3: "心算：秒数除以 3，得到公里数。"
 :::
 
-<a class="xlink" href="https://www.weather.gov/safety/lightning-science-thunder" rel="noopener">美国国家气象局</a>用的是英里版：秒数除以 5。它同时提醒：能听见雷声，就已经在可能遭雷击的范围内，先进屋再数。 {#thp .explain}
+<a class="xlink" href="https://www.weather.gov/safety/lightning-science-thunder" rel="noopener">美国国家气象局</a>用的是英里版：秒数除以 5。它同时提醒：能听见雷声，就已经在可能遭雷击的范围内，先进屋再数。为什么数出来的只是上一道闪电的距离，见[[how-lightning-forms#ch6|《闪电是怎么形成的》第 6 章]]；雷声为什么隆隆响，见[[how-lightning-forms#ch5|《闪电是怎么形成的》第 5 章]]。 {#thp .explain}
 
 ::: strings
 c5a: "你和墙（横轴：距离，单位 m）"

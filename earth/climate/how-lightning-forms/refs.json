@@ -63,14 +63,68 @@
    "anchor": "ch1"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-hurricanes-form",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "simple-circuits",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "electric-fields",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "sound-waves",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch6"
+    },
+    {
+     "from": "step4",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "poisson-process",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-electricity-reaches-you",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
  "related": [
-  "electric-fields",
   "water-cycle",
-  "simple-circuits",
-  "sound-waves",
-  "poisson-process",
-  "how-electricity-reaches-you",
   "how-a-solar-cell-works",
   "how-we-see-inside-the-body"
  ],

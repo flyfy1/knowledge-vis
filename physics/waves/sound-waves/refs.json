@@ -48,6 +48,16 @@
    "anchor": "ch3"
   },
   {
+   "from": "thp",
+   "to": "how-lightning-forms",
+   "anchor": "ch6"
+  },
+  {
+   "from": "thp",
+   "to": "how-lightning-forms",
+   "anchor": "ch5"
+  },
+  {
    "from": "fa2",
    "to": "seismic-waves",
    "anchor": null
@@ -73,6 +83,19 @@
     {
      "from": "ch5",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-lightning-forms",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step1"
+    },
+    {
+     "from": "ch6",
+     "to": "step4"
     }
    ]
   },

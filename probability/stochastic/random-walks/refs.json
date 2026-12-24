@@ -220,6 +220,15 @@
    ]
   },
   {
+   "from": "how-lightning-forms",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "what-magnitude-means",
    "links": [
     {

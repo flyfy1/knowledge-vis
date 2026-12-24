@@ -77,20 +77,44 @@
           "梯级先导",
           "回击",
           "闪电是从上往下还是从下往上",
-          "闪电为什么总打高的东西",
           "晴天霹雳"
         ],
         "en": [
           "stepped leader",
           "return stroke",
           "does lightning go up or down",
-          "why does lightning strike tall objects",
           "bolt from the blue"
         ]
       },
       "relatedPages": [
         "electric-fields",
         "simple-circuits"
+      ]
+    },
+    {
+      "id": "lightning-striking-distance",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "闪电为什么总打高的东西",
+        "en": "Why lightning strikes tall objects"
+      },
+      "desc": {
+        "zh": "高处能先伸出一道放电去迎接先导；但先导只“感觉”得到大约 50 米以内的东西。",
+        "en": "A high point can reach up and meet the leader first, but the leader only “feels” what is within about 50 m."
+      },
+      "aliases": {
+        "zh": [
+          "闪电会不会两次打在同一个地方",
+          "闪电击距"
+        ],
+        "en": [
+          "why does lightning strike tall objects",
+          "does lightning strike twice",
+          "striking distance"
+        ]
+      },
+      "relatedPages": [
+        "poisson-process"
       ]
     },
     {

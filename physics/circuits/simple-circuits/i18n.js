@@ -64,7 +64,7 @@ const STR = {
     nav3: "3 短路",
     s3step: "第 3 步 · ",
     s3k: "短路",
-    s3e: "这一步要回答：为什么短路危险？两节电池（3 V），电池自身有 1 Ω 的内阻，灯泡电阻 6 Ω。接上一根“短路线”后，电流有了一条几乎没有阻碍的近路，不再经过灯泡：灯灭了，但电流变得非常大，电池和导线发热得更厉害。图中导线越粗表示电流越大。",
+    s3e: "这一步要回答：为什么短路危险？两节电池（3 V），电池自身有 1 Ω 的内阻，灯泡电阻 6 Ω。接上一根“短路线”后，电流有了一条几乎没有阻碍的近路，不再经过灯泡：灯灭了，但电流变得非常大，电池和导线发热得更厉害。图中导线越粗表示电流越大。空气本来不导电，闪电怎样过去，见<a href=\"../../../earth/climate/how-lightning-forms/#ch2\">《闪电是怎么形成的》第 2 章</a>。",
     s3cv: "短路线让电流绕过灯泡",
     shortOn: "接上短路线",
     shortOff: "拆掉短路线",
@@ -118,9 +118,10 @@ const STR = {
     "site.crumb.cat": "物理与电路",
     "site.crumb.sub": "电路",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">电价是怎么定出来的</a>：<a href=\"../../../economics/markets/how-electricity-is-priced/#ch9\">该文第 9 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.2": "<a href=\"../ohms-law/\">欧姆定律 · 电流是调出来的</a>：<a href=\"../ohms-law/#step0\">该课第 0 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../ohms-law/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.3": "<a href=\"../series-parallel/\">串联与并联 · 电流的分与合</a>：<a href=\"../series-parallel/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.1": "<a href=\"../../../earth/climate/how-lightning-forms/\">闪电是怎么形成的？雷声又是怎么来的</a>：<a href=\"../../../earth/climate/how-lightning-forms/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.2": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">电价是怎么定出来的</a>：<a href=\"../../../economics/markets/how-electricity-is-priced/#ch9\">该文第 9 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.3": "<a href=\"../ohms-law/\">欧姆定律 · 电流是调出来的</a>：<a href=\"../ohms-law/#step0\">该课第 0 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../ohms-law/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.4": "<a href=\"../series-parallel/\">串联与并联 · 电流的分与合</a>：<a href=\"../series-parallel/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -185,7 +186,7 @@ const STR = {
     nav3: "3 Short circuit",
     s3step: "STEP 3 · ",
     s3k: "SHORT CIRCUIT",
-    s3e: "This step answers: why is a short circuit dangerous? Two cells (3 V) with 1 Ω of internal resistance in total, and a 6 Ω bulb. A “shorting wire” gives the current an almost resistance-free shortcut around the bulb: the bulb goes dark but the current becomes very large, and the battery and wires heat up much more. A thicker wire in the picture means more current.",
+    s3e: "This step answers: why is a short circuit dangerous? Two cells (3 V) with 1 Ω of internal resistance in total, and a 6 Ω bulb. A “shorting wire” gives the current an almost resistance-free shortcut around the bulb: the bulb goes dark but the current becomes very large, and the battery and wires heat up much more. A thicker wire in the picture means more current. For how lightning gets through air, which normally does not conduct, see <a href=\"../../../earth/climate/how-lightning-forms/#ch2\">How Does Lightning Form?, chapter 2</a>.",
     s3cv: "A shorting wire lets current bypass the bulb",
     shortOn: "Add the shorting wire",
     shortOff: "Remove the shorting wire",
@@ -239,9 +240,10 @@ const STR = {
     "site.crumb.cat": "Physics & Circuits",
     "site.crumb.sub": "Circuits",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">How Electricity Is Priced</a>: <a href=\"../../../economics/markets/how-electricity-is-priced/#ch9\">its chapter 9</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.2": "<a href=\"../ohms-law/\">Ohm’s Law · Current You Tune by Hand</a>: <a href=\"../ohms-law/#step0\">its step 0</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../ohms-law/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.3": "<a href=\"../series-parallel/\">Series & Parallel · Splitting and Merging Current</a>: <a href=\"../series-parallel/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.1": "<a href=\"../../../earth/climate/how-lightning-forms/\">How Does Lightning Form, and What Causes Thunder?</a>: <a href=\"../../../earth/climate/how-lightning-forms/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.2": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">How Electricity Is Priced</a>: <a href=\"../../../economics/markets/how-electricity-is-priced/#ch9\">its chapter 9</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.3": "<a href=\"../ohms-law/\">Ohm’s Law · Current You Tune by Hand</a>: <a href=\"../ohms-law/#step0\">its step 0</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../ohms-law/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.4": "<a href=\"../series-parallel/\">Series & Parallel · Splitting and Merging Current</a>: <a href=\"../series-parallel/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let currentLang = 'en';

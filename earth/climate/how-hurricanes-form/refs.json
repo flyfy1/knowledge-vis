@@ -3,6 +3,11 @@
  "page": "how-hurricanes-form",
  "refs": [
   {
+   "from": "ch2.i2",
+   "to": "how-lightning-forms",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch3.p1",
    "to": "how-a-heat-pump-moves-heat",
    "anchor": "ch1"
@@ -69,6 +74,15 @@
     {
      "from": "step2",
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-lightning-forms",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
     }
    ]
   },

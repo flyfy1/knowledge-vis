@@ -467,6 +467,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-elevators-work",
   "how-many-languages-are-there",
   "why-bicycles-stay-upright",
+  "how-lightning-forms",
   "scarcity-moves"
 ];
 
@@ -2837,6 +2838,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "台风、飓风、气旋是同一种风暴。一团雷雨怎样借温暖的海水长成旋涡，为什么会转，强度有没有上限，预测锥是什么意思，为什么水常常比风更危险。五个能动手的模型。", en: "Hurricanes, typhoons and cyclones are the same storm. How they form step by step, why they spin, what limits them, and what the forecast cone really means." },
     tags: [{ zh: "台风", en: "Hurricanes" }, { zh: "天气", en: "Weather" }, { zh: "气候", en: "Climate" }, { zh: "长文", en: "Long-form Essay" }],
     category: "earth", subtopic: "climate", stage: "senior", status: "live", path: "earth/climate/how-hurricanes-form/", created: "2026-12-24"
+  },
+  {
+    slug: "how-lightning-forms",
+    title: { zh: "闪电是怎么形成的？雷声又是怎么来的", en: "How Does Lightning Form, and What Causes Thunder?" },
+    desc: { zh: "云里的冰粒互相碰撞，把正负电分开，空气被击穿，就有了闪电；通道里的空气猛然受热膨胀，就有了雷声。打雷离你多远，为什么总打高的东西，车里为什么比较安全。六个能动手的模型。", en: "How lightning forms in clouds, step by step: how charge builds up, whether it strikes up or down, why thunder rumbles, and how far away lightning is." },
+    tags: [{ zh: "闪电", en: "Lightning" }, { zh: "天气", en: "Weather" }, { zh: "电", en: "Electricity" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "climate", stage: "senior", status: "live", path: "earth/climate/how-lightning-forms/", created: "2026-12-24"
   },
   {
     slug: "how-ocean-currents-work",

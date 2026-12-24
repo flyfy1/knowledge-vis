@@ -2094,6 +2094,17 @@ chapters.push(
   ['骑车风阻', 'cycling power', BIKE + '#ch8'],
   ['刹前轮会翻车吗', 'will front brake flip bike', BIKE + '#ch9'],
 );
+// how-lightning-forms (2026-12-24, earth/climate).
+const BOLT = 'earth/climate/how-lightning-forms/';
+chapters.push(
+  ['雷雨云', 'how do clouds become charged', BOLT + '#ch1'],
+  ['梯级先导', 'does lightning go up or down', BOLT + '#ch3'],
+  ['闪电为什么总打高的东西', 'why does lightning strike tall objects', BOLT + '#ch4'],
+  ['雷声是怎么产生的', 'what causes thunder', BOLT + '#ch5'],
+  ['闪电距离怎么算', 'how far away is lightning', BOLT + '#ch6'],
+  ['闪电能发电吗', 'how much energy is in a lightning bolt', BOLT + '#ch7'],
+  ['避雷针原理', 'how do lightning rods work', BOLT + '#ch8'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2450,6 +2461,11 @@ for (const q of ['世界上有多少种语言', 'how many languages are there in
 for (const q of ['自行车为什么不会倒', 'how do bicycles stay upright']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === BIKE, `"${q}" opens the page ${BIKE} itself (got ${hit && hit.href})`);
+}
+// how-lightning-forms: the question of the whole page opens the page itself.
+for (const q of ['闪电是怎么形成的', 'how does lightning form', '雷电', 'how does lightning form in clouds']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === BOLT, `"${q}" opens the page ${BOLT} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

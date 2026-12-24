@@ -331,7 +331,7 @@ th2: "This is a one-way trip, so there is no halving: d = v × Δt. Thunder 6 se
 th3: "Quick rule: divide the seconds by 3 for kilometres, or by 5 for miles."
 :::
 
-The <a class="xlink" href="https://www.weather.gov/safety/lightning-science-thunder" rel="noopener">US National Weather Service</a> gives the mile version, and adds a warning: if you can hear thunder, you are close enough to be struck. Get indoors first, then count. {#thp .explain}
+The <a class="xlink" href="https://www.weather.gov/safety/lightning-science-thunder" rel="noopener">US National Weather Service</a> gives the mile version, and adds a warning: if you can hear thunder, you are close enough to be struck. Get indoors first, then count. For why the count gives only the distance of the last flash, see [[how-lightning-forms#ch6|How Does Lightning Form?, chapter 6]]; for why thunder rumbles, see [[how-lightning-forms#ch5|How Does Lightning Form?, chapter 5]]. {#thp .explain}
 
 ::: strings
 c5a: "You and the wall (across: distance in m)"

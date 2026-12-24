@@ -226,7 +226,7 @@
   </figure></div>
   <div class="wrap">
     <p data-i18n-html="ch2.p3">默认情况下（缺口 1000 兆瓦，下垂 5%，备用 1500 兆瓦），频率在约 3.9 秒时到最低点 49.75 赫兹，然后停在 49.92 赫兹，机组一共多发了约 952 兆瓦。比较一下第 1 章没有调速器时的 48.33 赫兹。下垂调到 10%，机组反应变“懒”，最后停在 49.85 赫兹。最后那 0.08 赫兹的偏差，由<strong>自动发电控制</strong>（AGC，也叫二次调频）补上：调度中心的计算机按偏差持续给机组加目标，本模型里约 85 秒回到 49.99 赫兹（这个速度是我调出来的，真实电网通常要几分钟）。用控制的语言说，下垂是比例项，只要偏差还在才出力，所以总会剩一点；自动发电控制是积分项，把偏差累加起来，直到它归零（<a href="../../../engineering/control/pid-control/#step1">PID 控制</a>讲的正是这两项的分工）。频率先跌过头（49.75）、再回升到 49.92 的形状，就是一个带阻尼的系统对一次“台阶”的响应（<a href="../../../engineering/control/step-response/#step2">阶跃响应</a>）。</p>
-    <p data-i18n-html="ch2.p4">备用是关键。把备用拖到 250 兆瓦，缺口 1000 兆瓦时频率会停在 48.75 赫兹，已经碰线。这正是 2019 年 8 月 9 日英国大停电的情形：据英国能源监管机构 Ofgem 的调查报告，一次雷击后约 1 秒内损失了超过 1130 兆瓦发电，随后又有机组掉线，频率跌破 48.8 赫兹，触发了第一级低频切负荷，断开了 892 兆瓦净负荷（约占当时全国需求的 4%；第一级按冬季高峰需求的 5% 设定），约 115 万用户停电；频率 5 分钟内回到 50 赫兹，45 分钟内全部恢复供电。</p>
+    <p data-i18n-html="ch2.p4">备用是关键。把备用拖到 250 兆瓦，缺口 1000 兆瓦时频率会停在 48.75 赫兹，已经碰线。这正是 2019 年 8 月 9 日英国大停电的情形：据英国能源监管机构 Ofgem 的调查报告，一次雷击后约 1 秒内损失了超过 1130 兆瓦发电，随后又有机组掉线，频率跌破 48.8 赫兹，触发了第一级低频切负荷，断开了 892 兆瓦净负荷（约占当时全国需求的 4%；第一级按冬季高峰需求的 5% 设定），约 115 万用户停电；频率 5 分钟内回到 50 赫兹，45 分钟内全部恢复供电。雷击和避雷针，见<a href="../../../earth/climate/how-lightning-forms/#ch8">《闪电是怎么形成的》第 8 章</a>。</p>
     <p class="take" data-i18n-html="ch2.limit">调速器加汽轮机用的是教科书里的再热汽轮机模型（调速器 0.2 秒、再热 7 秒，高压缸占 30%，Kundur 的典型参数）；水电、燃气轮机的反应各不相同。自动发电控制的快慢是我调的。真实调速器还有死区（频率偏差很小时不动作），这里没有。</p>
   </div>
 </section>
@@ -570,8 +570,8 @@
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>关于这一页。</strong>由 Claude Code（claude-opus-5-5）编写，2026 年 11 月；2026 年 12 月由另一个 Claude Code（claude-opus-5-5）会话转成站点模板、核对来源、补示意图，并把价格一章让给<a href="../../../economics/markets/how-electricity-is-priced/">电价是怎么定出来的</a>。所有模型都在页面的 models.js 里，可以逐行核对。文中凡是“模型里”的数，都由这些模型算出，并由页面目录下的测试固定；凡是查来的数，出处如下。</p><p><strong>模型来源。</strong>摇摆方程、下垂调速器、再热汽轮机和自动发电控制：P. Kundur, <em>Power System Stability and Control</em>（1994），第 9、11 章；A. Bergen &amp; V. Vittal, <em>Power Systems Analysis</em>。线损 P²R/V²、理想变压器、三相恒等式：电工教材的标准结果。储能：按功率、能量和往返效率的调度。连锁故障：直流潮流近似加单母线频率模型。</p><p><strong>查到的数据。</strong></p><p>转动惯量 H 2–7 秒、负荷让步 1–2、美国低频减载 59.5 赫兹（得州 59.3）：P. Denholm 等，<em>Inertia and the Power Grid: A Guide Without the Spin</em>，NREL/TP-6A20-73856，2020 年 5 月。</p><p>下垂不超过 5%（联合循环燃气轮机不超过 4%）：NERC, <em>Reliability Guideline: Primary Frequency Control</em>，2023 年 9 月版，表 4.2。</p><p>中国电网频率偏差限值 ±0.2 赫兹（系统容量较小时可放宽到 ±0.5）：GB/T 15945-2008（只见到标准网站的摘录，未打开标准原文）。低压 220/380 伏：GB/T 156-2017（同样只见到摘录）。</p><p>2019 年 8 月 9 日英国停电：Ofgem, <em>9 August 2019 power outage report</em>，2020 年 1 月 3 日。</p><p>美国输配电损耗约 5%（2018–2022）：EIA，常见问题“How much electricity is lost in transmission and distribution in the United States?”，2023 年 11 月更新。输电电压 110 千伏以上、长距离 115–1200 千伏：维基百科 Electric power transmission 条目。</p><p>导线电阻：Southwire 产品规格表（Drake 795 千圆密耳级）。</p><p>电流之战、尼亚加拉、高压直流：美国能源部，<em>The War of the Currents: AC vs. DC Power</em>。</p><p>用电、太阳能、风电曲线：CAISO Today's Outlook 历史数据，2024 年 7 月 16 日和 4 月 14 日，每 5 分钟值取小时平均；“用电”不含正在充电的电池和抽水蓄能水泵（CAISO Today's Outlook 页面说明）。</p><p>储能往返效率 82%（电池）、79%（抽水蓄能），2019 年；加州电池 4.9 吉瓦（2023 年 4 月）：EIA Today in Energy，2021 年 2 月 12 日和 2023 年 6 月 21 日。加州电池 21,112 兆瓦：加州能源委员会（CEC）新闻稿，2026 年 8 月 7 日。</p><p>全网规模、备用、爬坡速度、小电网的参数都是示意值，正文里已标明。本页不讨论能源政策。</p></div></footer>
 
 <script src="models.js?v=d1100b6b"></script>
-<script src="copy.zh.js?v=ee64cd78"></script>
-<script src="copy.en.js?v=7d9c77f8" onerror="void 0"></script>
+<script src="copy.zh.js?v=68b6cef0"></script>
+<script src="copy.en.js?v=b622ee60" onerror="void 0"></script>
 <script src="app.js?v=94900044"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>

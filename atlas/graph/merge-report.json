@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2214,
-    "edges": 3801,
+    "nodes": 2222,
+    "edges": 3814,
     "trails": 14,
     "questions": 124,
-    "fragments": 420
+    "fragments": 421
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -7523,6 +7523,109 @@
         "securitisation-shadow-banking",
         "dash-for-cash-2020",
         "non-bank-intermediation-leverage"
+      ]
+    },
+    {
+      "concept": "thundercloud-charging",
+      "page": "electric-fields",
+      "taughtBy": [
+        "electric-fields"
+      ]
+    },
+    {
+      "concept": "thundercloud-charging",
+      "page": "water-cycle",
+      "taughtBy": [
+        "water-cycle"
+      ]
+    },
+    {
+      "concept": "stepped-leader-return-stroke",
+      "page": "electric-fields",
+      "taughtBy": [
+        "electric-fields"
+      ]
+    },
+    {
+      "concept": "stepped-leader-return-stroke",
+      "page": "simple-circuits",
+      "taughtBy": [
+        "simple-circuits"
+      ]
+    },
+    {
+      "concept": "lightning-striking-distance",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "thunder-rumble-geometry",
+      "page": "sound-waves",
+      "taughtBy": [
+        "sound-waves"
+      ]
+    },
+    {
+      "concept": "flash-to-bang",
+      "page": "sound-waves",
+      "taughtBy": [
+        "sound-waves"
+      ]
+    },
+    {
+      "concept": "flash-to-bang",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "rolling-sphere-protection",
+      "page": "electric-fields",
+      "taughtBy": [
+        "electric-fields"
+      ]
+    },
+    {
+      "concept": "rolling-sphere-protection",
+      "page": "how-electricity-reaches-you",
+      "taughtBy": [
+        "grid-inertia-swing-equation",
+        "governor-droop-agc",
+        "load-following-dispatch",
+        "high-voltage-line-loss",
+        "transformer-ac-dc",
+        "three-phase-power",
+        "duck-curve-net-load",
+        "grid-storage-round-trip",
+        "cascading-blackout-ufls"
+      ]
+    },
+    {
+      "concept": "lightning-energy",
+      "page": "how-a-solar-cell-works",
+      "taughtBy": [
+        "photovoltaic-effect",
+        "solar-cell-iv-curve",
+        "shockley-queisser-limit",
+        "module-system-losses",
+        "capacity-factor-insolation",
+        "tandem-perovskite",
+        "pv-frontier"
+      ]
+    },
+    {
+      "concept": "lightning-frontier",
+      "page": "how-we-see-inside-the-body",
+      "taughtBy": [
+        "xray-attenuation",
+        "ct-filtered-back-projection",
+        "ultrasound-echo-doppler",
+        "mri-spin-k-space",
+        "radiation-dose-sievert",
+        "medical-imaging-frontier"
       ]
     },
     {
@@ -29413,25 +29516,25 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4576228,
+  "sizeBytes": 4588897,
   "questionsBytes": 173006,
-  "combinedBytes": 4749234,
-  "indexBytes": 86975,
+  "combinedBytes": 4761903,
+  "indexBytes": 87252,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 228977,
     "math.questions": 36438,
     "waves.nodes": 126101,
-    "waves.edges": 231549,
+    "waves.edges": 232289,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
-    "circuits.edges": 96513,
+    "circuits.edges": 97283,
     "circuits.questions": 12351,
     "systems.nodes": 82669,
-    "systems.edges": 173701,
+    "systems.edges": 174072,
     "systems.questions": 21577,
     "measurement.nodes": 77307,
-    "measurement.edges": 283782,
+    "measurement.edges": 284495,
     "measurement.questions": 30126,
     "matter.nodes": 102670,
     "matter.edges": 120449,
@@ -29439,17 +29542,17 @@
     "life.nodes": 201642,
     "life.edges": 201822,
     "life.questions": 2806,
-    "earth.nodes": 107017,
-    "earth.edges": 151701,
+    "earth.nodes": 112655,
+    "earth.edges": 156519,
     "earth.questions": 6822,
-    "computing.nodes": 515676,
+    "computing.nodes": 515667,
     "computing.edges": 495113,
     "computing.questions": 2766,
     "society.nodes": 458667,
     "society.edges": 615581,
     "society.questions": 3743,
     "tech.nodes": 90041,
-    "tech.edges": 148730,
+    "tech.edges": 149089,
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3345,
@@ -29459,7 +29562,7 @@
     "titles.zh.measurement": 3822,
     "titles.zh.matter": 4923,
     "titles.zh.life": 10109,
-    "titles.zh.earth": 4785,
+    "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
     "titles.zh.society": 20637,
     "titles.zh.tech": 4325,
@@ -29470,7 +29573,7 @@
     "titles.en.measurement": 4379,
     "titles.en.matter": 5955,
     "titles.en.life": 12210,
-    "titles.en.earth": 5743,
+    "titles.en.earth": 6100,
     "titles.en.computing": 27455,
     "titles.en.society": 23966,
     "titles.en.tech": 5175
@@ -29483,7 +29586,7 @@
     "titles.zh.measurement": 3822,
     "titles.zh.matter": 4923,
     "titles.zh.life": 10109,
-    "titles.zh.earth": 4785,
+    "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
     "titles.zh.society": 20637,
     "titles.zh.tech": 4325,
@@ -29494,7 +29597,7 @@
     "titles.en.measurement": 4379,
     "titles.en.matter": 5955,
     "titles.en.life": 12210,
-    "titles.en.earth": 5743,
+    "titles.en.earth": 6100,
     "titles.en.computing": 27455,
     "titles.en.society": 23966,
     "titles.en.tech": 5175
@@ -29503,5 +29606,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 114430
+  "upfrontBytes": 114707
 }

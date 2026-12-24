@@ -221,11 +221,12 @@ const STR = {
     "site.bl.1": "<a href=\"../../astronomy/seasons-orbit/\">地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度</a>：<a href=\"../../astronomy/seasons-orbit/#step6\">该课第 6 步</a> → <a href=\"#step5\">本页第 5 步</a>",
     "site.bl.2": "<a href=\"../climate-energy/\">气候能量账本 · 太阳光如何变成温度</a>：<a href=\"../climate-energy/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.3": "<a href=\"../how-hurricanes-form/\">台风是怎么形成的，和飓风有什么区别</a>：<a href=\"../how-hurricanes-form/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../how-ocean-currents-work/\">洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别</a>：<a href=\"../how-ocean-currents-work/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../how-ocean-currents-work/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.5": "<a href=\"../how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.6": "<a href=\"../../geo/why-volcanoes-erupt/\">火山为什么会喷发，为什么有的流、有的炸</a>：<a href=\"../../geo/why-volcanoes-erupt/#ch6\">该文第 6 章</a>",
-    "site.bl.7": "<a href=\"../../../engineering/flight/why-planes-fly/\">飞机为什么能飞</a>：<a href=\"../../../engineering/flight/why-planes-fly/#ch9\">该文第 9 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.8": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：<a href=\"../../../physics/mechanics/how-fluids-flow/#ch7\">该文第 7 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.4": "<a href=\"../how-lightning-forms/\">闪电是怎么形成的？雷声又是怎么来的</a>：<a href=\"../how-lightning-forms/#ch1\">该文第 1 章</a>",
+    "site.bl.5": "<a href=\"../how-ocean-currents-work/\">洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别</a>：<a href=\"../how-ocean-currents-work/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../how-ocean-currents-work/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.6": "<a href=\"../how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.7": "<a href=\"../../geo/why-volcanoes-erupt/\">火山为什么会喷发，为什么有的流、有的炸</a>：<a href=\"../../geo/why-volcanoes-erupt/#ch6\">该文第 6 章</a>",
+    "site.bl.8": "<a href=\"../../../engineering/flight/why-planes-fly/\">飞机为什么能飞</a>：<a href=\"../../../engineering/flight/why-planes-fly/#ch9\">该文第 9 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.9": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：<a href=\"../../../physics/mechanics/how-fluids-flow/#ch7\">该文第 7 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -447,11 +448,12 @@ const STR = {
     "site.bl.1": "<a href=\"../../astronomy/seasons-orbit/\">Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons</a>: <a href=\"../../astronomy/seasons-orbit/#step6\">its step 6</a> → <a href=\"#step5\">this page step 5</a>",
     "site.bl.2": "<a href=\"../climate-energy/\">Climate Energy Ledger · How Sunlight Becomes Temperature</a>: <a href=\"../climate-energy/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.3": "<a href=\"../how-hurricanes-form/\">How Do Hurricanes Form? Hurricane vs Typhoon vs Cyclone</a>: <a href=\"../how-hurricanes-form/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../how-ocean-currents-work/\">What Causes Ocean Currents? And How El Niño and La Niña Differ</a>: <a href=\"../how-ocean-currents-work/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../how-ocean-currents-work/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.5": "<a href=\"../how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../how-weather-is-forecast/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.6": "<a href=\"../../geo/why-volcanoes-erupt/\">Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes</a>: <a href=\"../../geo/why-volcanoes-erupt/#ch6\">its chapter 6</a>",
-    "site.bl.7": "<a href=\"../../../engineering/flight/why-planes-fly/\">How Do Planes Fly?</a>: <a href=\"../../../engineering/flight/why-planes-fly/#ch9\">its chapter 9</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.8": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>: <a href=\"../../../physics/mechanics/how-fluids-flow/#ch7\">its chapter 7</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.4": "<a href=\"../how-lightning-forms/\">How Does Lightning Form, and What Causes Thunder?</a>: <a href=\"../how-lightning-forms/#ch1\">its chapter 1</a>",
+    "site.bl.5": "<a href=\"../how-ocean-currents-work/\">What Causes Ocean Currents? And How El Niño and La Niña Differ</a>: <a href=\"../how-ocean-currents-work/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../how-ocean-currents-work/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.6": "<a href=\"../how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../how-weather-is-forecast/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.7": "<a href=\"../../geo/why-volcanoes-erupt/\">Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes</a>: <a href=\"../../geo/why-volcanoes-erupt/#ch6\">its chapter 6</a>",
+    "site.bl.8": "<a href=\"../../../engineering/flight/why-planes-fly/\">How Do Planes Fly?</a>: <a href=\"../../../engineering/flight/why-planes-fly/#ch9\">its chapter 9</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.9": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>: <a href=\"../../../physics/mechanics/how-fluids-flow/#ch7\">its chapter 7</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = 'en';

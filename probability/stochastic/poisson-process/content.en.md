@@ -153,7 +153,7 @@ s3k: No memory
 
 This step asks: if you have waited s seconds with nothing arriving, how much longer must you wait? The orange bars keep only the samples whose gap exceeds s, subtract the s seconds already waited, and show the distribution of the **remaining wait**; the cyan outline is the distribution of all gaps. **Memorylessness** means the two have the same shape and the remaining wait still averages 1/λ — how long you have waited tells you nothing about the future. **What to do:** drag s: the orange sample shrinks (the readout gives the count and the theoretical survival chance e<sup>−λs</sup>) but its shape keeps tracking the cyan line. This is special to the exponential; it is not true of waiting times in general. {#s3e .explain}
 
-For contrast, choose “Uniform gaps”: every length between 0 and 2/λ is equally likely, so they also average 1/λ. Take λ = 1. After 1 second with nothing, at most 1 second is left, and 0.5 second on average, so now the time already waited does count. {#s3d .explain}
+For contrast, choose “Uniform gaps”: every length between 0 and 2/λ is equally likely, so they also average 1/λ. Take λ = 1. After 1 second with nothing, at most 1 second is left, and 0.5 second on average, so now the time already waited does count. For why “lightning never strikes twice” is wrong, see [[how-lightning-forms#ch4|How Does Lightning Form?, chapter 4]]. {#s3d .explain}
 
 ::: html step3-2
 s3cv: All gaps (cyan outline) and the remaining wait after s seconds (orange bars)

@@ -23,6 +23,7 @@ Plate tectonics · three kinds of boundary
 Escape speed and the Schwarzschild radius
 Stick–slip and elastic rebound
 The three types of rock
+How a thundercloud becomes charged
 Tide-raising force: a difference in gravity
 Six conditions a hurricane needs to form
 Black hole size and 'density'
@@ -37,6 +38,7 @@ Main-sequence lifetime: heavy stars die young
 Moment magnitude
 Ocean gyres and western jets: the Gulf Stream and the Kuroshio
 The snow line: where ice can form
+Stepped leader and return stroke: does lightning go up or down?
 Summer sunlight: whether the snow at 65° north melts
 Why there are two high tides a day
 Gas coming out of magma
@@ -49,6 +51,7 @@ The Gregorian calendar reform
 The Hertzsprung–Russell diagram and cluster ages
 Ice cores, sea-floor mud, loess and caves: four records of past climate
 Intensity and attenuation
+Why lightning strikes tall objects
 The magnetic tail and substorms: load, then release
 A storm’s income and spending: why wind speed has a limit
 From dust to planets: planetesimals and accretion
@@ -67,6 +70,7 @@ Planetary migration: the giants moved
 SETI: how much we have searched
 S−P location and earthquake early warning
 Rock layers and relative age
+What causes thunder, and why it rumbles
 Types of volcanoes
 White dwarfs, degeneracy pressure and the Chandrasekhar limit
 Land, wind shear and the cold wake: what weakens a hurricane
@@ -76,6 +80,7 @@ Solar wind and coronal mass ejections: when they arrive
 Core-collapse supernovae and neutron stars
 El Niño and La Niña
 Ash columns and pyroclastic flows
+How far away is lightning
 What the forecast cone means
 The giant impact: how the Moon formed
 The great filter
@@ -95,6 +100,7 @@ Gutenberg–Richter law
 Dating meteorites: the age of the Solar System
 Observation selection effects
 Could the Atlantic overturning suddenly stop?
+Lightning rods and the rolling sphere method
 Why the climate sensitivity range is so wide
 Stellar nucleosynthesis: where elements come from
 Storm surge: wind pushes the sea ashore
@@ -108,6 +114,7 @@ The frontier of eruption forecasting (2026)
 The frontier of dating rocks (2026)
 The frontier of ice age research (2026)
 The search for life beyond Earth (2026)
+How much energy is in a lightning bolt
 The frontier of ocean circulation and El Niño (2026)
 Ocean lag and the time constant
 Omori's law and aftershock probability
@@ -116,6 +123,7 @@ Open questions about stars (2026)
 The frontier of tide research (2026)
 Climate change, hurricanes and rapid intensification (2026)
 Why earthquakes can't be predicted
+The lightning frontier: longest flash, X-rays and the first spark (2026)
 Weighing Sgr A* with the star S2
 Gravitational waves from merging black holes
 What a black hole is: Hawking radiation and the limits

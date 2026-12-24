@@ -40,7 +40,7 @@ nav1: 1 Superposition
 ::: html step1-1
 :::
 
-This step answers: with several charges, how do you find the field at one point? **Superposition**: the total field is the vector sum of the fields each charge would make alone (place the arrows head to tail). The orange arrow is q₁'s field at the probe, pink is q₂'s, and cyan is their sum E. Arrows are scaled to fit the largest one; the ratios between them are true. {#s1e .explain}
+This step answers: with several charges, how do you find the field at one point? **Superposition**: the total field is the vector sum of the fields each charge would make alone (place the arrows head to tail). The orange arrow is q₁'s field at the probe, pink is q₂'s, and cyan is their sum E. Arrows are scaled to fit the largest one; the ratios between them are true. For how the charges in a thundercloud add up to a strong field, see [[how-lightning-forms#ch1|How Does Lightning Form?, chapter 1]]. {#s1e .explain}
 
 ::: html step1-2
 s1o: Keep the probe fixed, set q₁ and q₂ to the same sign and then to opposite signs, and watch how the cyan total is built from the orange and pink arrows. Then move the probe to the midpoint and compare the two cases.

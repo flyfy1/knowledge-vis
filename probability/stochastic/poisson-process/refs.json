@@ -33,6 +33,11 @@
    "anchor": "step2"
   },
   {
+   "from": "s3d",
+   "to": "how-lightning-forms",
+   "anchor": "ch4"
+  },
+  {
    "from": "s5e",
    "to": "why-projects-run-late",
    "anchor": "ch5"
@@ -117,6 +122,15 @@
     {
      "from": "ch6",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-lightning-forms",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step3"
     }
    ]
   },

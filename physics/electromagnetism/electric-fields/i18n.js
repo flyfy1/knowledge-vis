@@ -15,7 +15,7 @@ const STR={
     r0: "q = {q}，探测点 r = {r}：E = kq/r² = {e}，方向：{dir}。r 加倍后 E = {e2}，是现在的 {ratio} 倍。",
     s1t: "两个电荷：每个电荷的场在每一点相加",
     nav1: "1 叠加",
-    s1e: "这一步要回答：有多个电荷时，某一点的电场怎么求？<strong>叠加原理</strong>：总场 = 每个电荷单独产生的场的矢量和（把箭头首尾相接）。橙色箭头是 q₁ 在探测点的场，粉色是 q₂ 的，青色是它们的和 E。箭头按最大者缩放，彼此长度比例是真实的。",
+    s1e: "这一步要回答：有多个电荷时，某一点的电场怎么求？<strong>叠加原理</strong>：总场 = 每个电荷单独产生的场的矢量和（把箭头首尾相接）。橙色箭头是 q₁ 在探测点的场，粉色是 q₂ 的，青色是它们的和 E。箭头按最大者缩放，彼此长度比例是真实的。雷雨云里的几团电荷怎样加出一个强电场，见<a href=\"../../../earth/climate/how-lightning-forms/#ch1\">《闪电是怎么形成的》第 1 章</a>。",
     s1o: "保持探测点不动，把 q₁、q₂ 设成同号、再设成异号，看青色总箭头怎样由橙、粉两个箭头拼出来；再把探测点移到两电荷正中间，比较两种情形。",
     lQ1: "电荷 q₁（左）",
     lQ2: "电荷 q₂（右）",
@@ -67,11 +67,12 @@ const STR={
     "site.bl.1": "<a href=\"../../../chemistry/matter/molecular-shapes/\">VSEPR 模型与分子的空间构型：形状表、键角与判断方法</a>：<a href=\"../../../chemistry/matter/molecular-shapes/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../chemistry/matter/molecular-shapes/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.2": "<a href=\"../../../chemistry/matter/periodic-trends/\">元素周期律：原子半径、电离能、电负性的变化规律</a>：<a href=\"../../../chemistry/matter/periodic-trends/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.3": "<a href=\"../../../chemistry/reactions/electrochemistry/\">电化学 · 电子沿导线跑，还是被电推着跑</a>：<a href=\"../../../chemistry/reactions/electrochemistry/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.4": "<a href=\"../../circuits/ohms-law/\">欧姆定律 · 电流是调出来的</a>：<a href=\"../../circuits/ohms-law/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.5": "<a href=\"../magnetic-force/\">洛伦兹力：公式、左手定则、圆周运动半径与周期</a>：<a href=\"../magnetic-force/#step6\">该课第 6 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../magnetic-force/#step8\">该课第 8 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../magnetic-force/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.6": "<a href=\"../what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../what-travels-through-empty-space/#ch1\">该文第 1 章</a>；<a href=\"../what-travels-through-empty-space/#ch13\">该文第 13 章</a>",
-    "site.bl.7": "<a href=\"../../modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../modern/why-fusion-is-hard/#ch2\">该文第 2 章</a>；<a href=\"../../modern/why-fusion-is-hard/#ch11\">该文第 11 章</a>",
-    "site.bl.8": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">芯片为什么越来越难做</a>：<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch2\">该文第 2 章</a>"
+    "site.bl.4": "<a href=\"../../../earth/climate/how-lightning-forms/\">闪电是怎么形成的？雷声又是怎么来的</a>：<a href=\"../../../earth/climate/how-lightning-forms/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.5": "<a href=\"../../circuits/ohms-law/\">欧姆定律 · 电流是调出来的</a>：<a href=\"../../circuits/ohms-law/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.6": "<a href=\"../magnetic-force/\">洛伦兹力：公式、左手定则、圆周运动半径与周期</a>：<a href=\"../magnetic-force/#step6\">该课第 6 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../magnetic-force/#step8\">该课第 8 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../magnetic-force/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.7": "<a href=\"../what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../what-travels-through-empty-space/#ch1\">该文第 1 章</a>；<a href=\"../what-travels-through-empty-space/#ch13\">该文第 13 章</a>",
+    "site.bl.8": "<a href=\"../../modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../modern/why-fusion-is-hard/#ch2\">该文第 2 章</a>；<a href=\"../../modern/why-fusion-is-hard/#ch11\">该文第 11 章</a>",
+    "site.bl.9": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">芯片为什么越来越难做</a>：<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch2\">该文第 2 章</a>"
   },
   en: {
     pageTitle: "Electric Fields · Drawing an Invisible Force",
@@ -88,7 +89,7 @@ const STR={
     r0: "q = {q}, probe at r = {r}: E = kq/r² = {e}, direction: {dir}. At 2r, E = {e2}, which is {ratio}× the current value.",
     s1t: "Two charges: each one's field adds at every point",
     nav1: "1 Superposition",
-    s1e: "This step answers: with several charges, how do you find the field at one point? <strong>Superposition</strong>: the total field is the vector sum of the fields each charge would make alone (place the arrows head to tail). The orange arrow is q₁'s field at the probe, pink is q₂'s, and cyan is their sum E. Arrows are scaled to fit the largest one; the ratios between them are true.",
+    s1e: "This step answers: with several charges, how do you find the field at one point? <strong>Superposition</strong>: the total field is the vector sum of the fields each charge would make alone (place the arrows head to tail). The orange arrow is q₁'s field at the probe, pink is q₂'s, and cyan is their sum E. Arrows are scaled to fit the largest one; the ratios between them are true. For how the charges in a thundercloud add up to a strong field, see <a href=\"../../../earth/climate/how-lightning-forms/#ch1\">How Does Lightning Form?, chapter 1</a>.",
     s1o: "Keep the probe fixed, set q₁ and q₂ to the same sign and then to opposite signs, and watch how the cyan total is built from the orange and pink arrows. Then move the probe to the midpoint and compare the two cases.",
     lQ1: "Charge q₁ (left)",
     lQ2: "Charge q₂ (right)",
@@ -140,11 +141,12 @@ const STR={
     "site.bl.1": "<a href=\"../../../chemistry/matter/molecular-shapes/\">Molecular Geometry: VSEPR Chart, Shapes and Bond Angles</a>: <a href=\"../../../chemistry/matter/molecular-shapes/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../chemistry/matter/molecular-shapes/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.2": "<a href=\"../../../chemistry/matter/periodic-trends/\">Periodic Trends: Atomic Radius, Ionization, Electronegativity</a>: <a href=\"../../../chemistry/matter/periodic-trends/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.3": "<a href=\"../../../chemistry/reactions/electrochemistry/\">Electrochemistry · Electrons Running Down the Wire, or Pushed Along</a>: <a href=\"../../../chemistry/reactions/electrochemistry/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.4": "<a href=\"../../circuits/ohms-law/\">Ohm’s Law · Current You Tune by Hand</a>: <a href=\"../../circuits/ohms-law/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.5": "<a href=\"../magnetic-force/\">Magnetic Force on a Moving Charge: F = qvB and r = mv/qB</a>: <a href=\"../magnetic-force/#step6\">its step 6</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../magnetic-force/#step8\">its step 8</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../magnetic-force/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.6": "<a href=\"../what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../what-travels-through-empty-space/#ch1\">its chapter 1</a>; <a href=\"../what-travels-through-empty-space/#ch13\">its chapter 13</a>",
-    "site.bl.7": "<a href=\"../../modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../modern/why-fusion-is-hard/#ch2\">its chapter 2</a>; <a href=\"../../modern/why-fusion-is-hard/#ch11\">its chapter 11</a>",
-    "site.bl.8": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">Why Chips Are Getting Harder to Make</a>: <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch2\">its chapter 2</a>"
+    "site.bl.4": "<a href=\"../../../earth/climate/how-lightning-forms/\">How Does Lightning Form, and What Causes Thunder?</a>: <a href=\"../../../earth/climate/how-lightning-forms/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.5": "<a href=\"../../circuits/ohms-law/\">Ohm’s Law · Current You Tune by Hand</a>: <a href=\"../../circuits/ohms-law/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.6": "<a href=\"../magnetic-force/\">Magnetic Force on a Moving Charge: F = qvB and r = mv/qB</a>: <a href=\"../magnetic-force/#step6\">its step 6</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../magnetic-force/#step8\">its step 8</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../magnetic-force/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.7": "<a href=\"../what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../what-travels-through-empty-space/#ch1\">its chapter 1</a>; <a href=\"../what-travels-through-empty-space/#ch13\">its chapter 13</a>",
+    "site.bl.8": "<a href=\"../../modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../modern/why-fusion-is-hard/#ch2\">its chapter 2</a>; <a href=\"../../modern/why-fusion-is-hard/#ch11\">its chapter 11</a>",
+    "site.bl.9": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">Why Chips Are Getting Harder to Make</a>: <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch2\">its chapter 2</a>"
   }
 };
 
