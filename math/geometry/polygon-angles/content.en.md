@@ -187,7 +187,7 @@ nav1: "Quadrilateral"
 k1: "Quadrilateral"
 :::
 
-**360°.** One diagonal splits a quadrilateral into two triangles, and 2 × 180° = 360°. A rectangle shows it at a glance: four right angles, 4 × 90° = 360°. Set n to 4 in <a href="#step2">the cutting figure</a> to see one diagonal make two triangles. {#x1p1 .explain}
+**360°.** One diagonal splits a quadrilateral into two triangles, and 2 × 180° = 360°. A rectangle shows it at a glance: four right angles, 4 × 90° = 360°. Set n to 4 in <a href="#step2">the cutting figure of “Sum formula”</a> to see one diagonal make two triangles. {#x1p1 .explain}
 
 ::: html step1-2
 x1l2i0: "<strong>The fourth angle:</strong> if three angles are 80°, 95° and 110°, the fourth is 360° − 285° = <strong>75°</strong>."

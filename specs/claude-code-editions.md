@@ -413,7 +413,9 @@ power-converters 保留 Codex 原版。理由见 [reviews/lesson-version-choice-
    `variants/claude-code/editions.js` 的那一行（同时换 `index.html` 里它的 `?v=`）。
 4. 重新生成注册表、site-nav、页面、搜索索引、首页、pagefind。`scripts/lib/editions.cjs` 的 `detect()` 不把跳转页算作一个版本，
    所以各处默认链接自动回到原版。
-5. `tests/default-edition.cjs` 从 `scripts/lib/retired-editions.cjs` 读退役名单：检查跳转页与生成脚本的输出一致、映射到的步骤都存在、目录里只剩跳转页、目标正确、没有钉住、原版不再链接它、汇总页与实际存在的版本一致。
+5. 改标题以后，检查别的页面怎么称呼这一课：用旧标题写的链接（「课名 · 副标题」那种）要换成现在的标题，zh、en 都要，
+   由 `tests/link-titles.cjs` 把关（2026-12-25 加；当时 42 条链接还在用合并前的旧标题）。描述性的链接文字（「酶那一页」）不在此列。
+6. `tests/default-edition.cjs` 从 `scripts/lib/retired-editions.cjs` 读退役名单：检查跳转页与生成脚本的输出一致、映射到的步骤都存在、目录里只剩跳转页、目标正确、没有钉住、原版不再链接它、汇总页与实际存在的版本一致。
 
 | 课 | 并进原版的内容 |
 | --- | --- |

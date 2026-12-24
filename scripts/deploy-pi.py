@@ -161,7 +161,10 @@ def main():
                  # generator's own reader, which once agreed with the generator about 1,300 wrong labels.
                  ('tests/step-labels.cjs',),
                  # Docs, specs and briefs name "the owner", never a person, and write home directories as ~/.
-                 ('tests/no-owner-name.cjs',)]:
+                 ('tests/no-owner-name.cjs',),
+                 # A link that names another page names it by a title that page has today. Retitling a merged
+                 # lesson left 42 links reading "Population Growth · Where the S-Curve Comes From" (2026-12-25).
+                 ('tests/link-titles.cjs',)]:
         run('node', *args)
     # Home page data (specs/home.md): a warning, never a stop. A registration that did not re-run build-home.cjs still
     # publishes; the home page then shows the fallback picture for the new page and slightly older map numbers.

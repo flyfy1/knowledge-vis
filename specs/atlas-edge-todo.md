@@ -3286,7 +3286,7 @@ anchor; a link to the page top has no anchor).
 
 ## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
 
-- `what-magnitude-means#ch3` → `sound-waves#step1`: intensity-attenuation → sound-waves
+- `what-magnitude-means#ch3` → `sound-waves#step7`: intensity-attenuation → ?
 - `what-magnitude-means#ch4` → `sound-waves#step1`: sp-location-early-warning → sound-waves
 
 ## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 一部手机里的十个道理 / Ten Ideas Inside One Phone
