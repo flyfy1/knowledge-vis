@@ -113,13 +113,14 @@ const STR = {
     "site.crumb.cat": "化学",
     "site.crumb.sub": "溶液与酸碱",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../reactions/which-way-reactions-go/#ch6\">该文第 6 章</a>",
-    "site.bl.2": "<a href=\"../../../earth/climate/carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>：<a href=\"../../../earth/climate/carbon-cycle/#step3\">该课第 3 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/\">油和水为什么不相溶</a>：<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.4": "<a href=\"../../../food/drinks/how-coffee-and-tea-extract/\">咖啡和茶是怎么泡出味道的</a>：<a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.5": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
-    "site.bl.6": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch4\">该文第 4 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
-    "site.bl.7": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch6\">该文第 6 章</a>"
+    "site.bl.1": "<a href=\"../../../biology/cells/membrane-transport/\">物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用</a>：<a href=\"../../../biology/cells/membrane-transport/#step11\">该课第 11 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.2": "<a href=\"../../reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../reactions/which-way-reactions-go/#ch6\">该文第 6 章</a>",
+    "site.bl.3": "<a href=\"../../../earth/climate/carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>：<a href=\"../../../earth/climate/carbon-cycle/#step3\">该课第 3 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/\">油和水为什么不相溶</a>：<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.5": "<a href=\"../../../food/drinks/how-coffee-and-tea-extract/\">咖啡和茶是怎么泡出味道的</a>：<a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.6": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
+    "site.bl.7": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch4\">该文第 4 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
+    "site.bl.8": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch6\">该文第 6 章</a>"
   },
   en: {
     languageLabel: "Language",
@@ -233,13 +234,14 @@ const STR = {
     "site.crumb.cat": "Chemistry",
     "site.crumb.sub": "Solutions, Acids & Bases",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../reactions/which-way-reactions-go/#ch6\">its chapter 6</a>",
-    "site.bl.2": "<a href=\"../../../earth/climate/carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>: <a href=\"../../../earth/climate/carbon-cycle/#step3\">its step 3</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/\">Why Don't Oil and Water Mix?</a>: <a href=\"../../../food/cooking/why-oil-and-water-dont-mix/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.4": "<a href=\"../../../food/drinks/how-coffee-and-tea-extract/\">How Coffee and Tea Give Up Their Flavour</a>: <a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.5": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
-    "site.bl.6": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch4\">its chapter 4</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
-    "site.bl.7": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch6\">its chapter 6</a>"
+    "site.bl.1": "<a href=\"../../../biology/cells/membrane-transport/\">Membrane Transport and Osmosis: Passive vs Active Transport</a>: <a href=\"../../../biology/cells/membrane-transport/#step11\">its step 11</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.2": "<a href=\"../../reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../reactions/which-way-reactions-go/#ch6\">its chapter 6</a>",
+    "site.bl.3": "<a href=\"../../../earth/climate/carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>: <a href=\"../../../earth/climate/carbon-cycle/#step3\">its step 3</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/\">Why Don't Oil and Water Mix?</a>: <a href=\"../../../food/cooking/why-oil-and-water-dont-mix/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.5": "<a href=\"../../../food/drinks/how-coffee-and-tea-extract/\">How Coffee and Tea Give Up Their Flavour</a>: <a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.6": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
+    "site.bl.7": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch4\">its chapter 4</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
+    "site.bl.8": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch6\">its chapter 6</a>"
   }
 };
 let currentLang = null;

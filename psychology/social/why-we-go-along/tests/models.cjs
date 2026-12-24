@@ -131,7 +131,15 @@ const Phi = x => { // independent: Simpson integration of the normal density
   const SR = JSON.parse(fs.readFileSync(path.join(ROOT, 'site-registry.json'), 'utf8'));
   const taken = new Map();
   for (const [id, c] of Object.entries(SR.concepts || {})) { if (id.startsWith && REG.concepts.some(x => x.id === id)) continue; for (const l of ['zh', 'en']) for (const a of (c.aliases && c.aliases[l]) || []) taken.set(a.toLowerCase(), id); }
-  for (const c of REG.concepts) { ok('id free ' + c.id, !(c.id in (SR.concepts || {}))); for (const l of ['zh', 'en']) for (const a of c.aliases[l]) ok(`alias free "${a}"`, !taken.has(a.toLowerCase()), taken.get(a.toLowerCase())); }
+  // Written while the page was still unregistered, when every id had to be free. The page is registered now, so
+  // each id must instead belong to this page and to no other, at the anchor the page gives it.
+  const slug = path.basename(DIR);
+  for (const c of REG.concepts) {
+    const live = (SR.concepts || {})[c.id];
+    ok('id registered ' + c.id, !!live);
+    if (live) { ok('id owned by this page ' + c.id, live.page === slug, live.page); ok('id at its anchor ' + c.id, '#' + live.anchor === c.anchor, live.anchor); }
+    for (const l of ['zh', 'en']) for (const a of c.aliases[l]) ok(`alias free "${a}"`, !taken.has(a.toLowerCase()), taken.get(a.toLowerCase()));
+  }
   // titles match the hero
   ok('zh title matches hero', ZMD.includes('# ' + REG.title.zh + ' {#hero}')); ok('en title matches hero', EMD.includes('# ' + REG.title.en + ' {#hero}'));
 }

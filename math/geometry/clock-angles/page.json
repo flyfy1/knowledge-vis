@@ -6,8 +6,8 @@
     "en": "Clocks & Angles · A Race Between Two Hands"
   },
   "desc": {
-    "zh": "时针慢、分针快：知道它们各转多快，就能算出任意时刻两针的夹角，也能找到它们重合的时刻。",
-    "en": "The hour hand is slow and the minute hand is fast: know how fast each turns and you can find the angle between them at any time, and when they overlap."
+    "zh": "分针每分钟转 6°，时针每分钟转 0.5°，两者之差就是夹角公式。从两针的转速算起：任意时刻的夹角、12 小时里成直角和重合各多少次、已知夹角反推是几点几分，附例题和可以拖动的钟面。",
+    "en": "The minute hand turns 6° a minute and the hour hand 0.5°, and the difference between them gives the formula. Starting from those two speeds: the angle at any time, how often the hands make a right angle or overlap in twelve hours, and how to find the time from a given angle, with worked examples and a clock you can drag."
   },
   "tags": [
     {
@@ -55,5 +55,5 @@
       "end": ""
     }
   },
-  "version": "20261223u"
+  "version": "20261224t"
 }

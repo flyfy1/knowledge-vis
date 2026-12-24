@@ -126,9 +126,11 @@ assert.strictEqual(B['ch1.abs100'], '7.96'); assert.strictEqual(B['ch1.ratio'], 
   assert(M.durationTimid(10, 10000, 0.5) > 50 * M.durationTimid(10, 20, 0.5)); ok();
   // Hill alpha between 2 and 4: variance finite, fourth moment (kurtosis) infinite under the power law (ch5 wording)
   for (const a of [D.tail.a1, D.tail.a25]) assert(a > 2 && a < 4, 'alpha ' + a);
-  // markov-chains #step5 is its nav item "5"
+  // the link to markov-chains must land on its gambler's-ruin step, whatever that step is numbered
   const mzh = fs.readFileSync(path.join(dir, '../markov-chains/content.zh.md'), 'utf8');
-  assert(/nav5: 5 /.test(mzh)); assert(fs.readFileSync(path.join(dir, 'content.zh.md'), 'utf8').includes('[[markov-chains#step5|「马尔可夫链」第 5 步]]')); ok();
+  const step = (mzh.match(/^##\s*[^\n{]*赌徒[^\n{]*\{#(step\d+)/m) || [])[1];
+  assert(step, 'markov-chains has a 赌徒破产 step');
+  assert(fs.readFileSync(path.join(dir, 'content.zh.md'), 'utf8').includes('[[markov-chains#' + step + '|'), 'random-walks links to markov-chains#' + step); ok();
 }
 
 /* language hygiene: no CJK in code or English copy; no advice wording */

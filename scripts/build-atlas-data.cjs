@@ -710,30 +710,42 @@ if (indexJS !== null) {
   if (report.upfrontBytes > UPFRONT_LIMIT) { console.log(`ERROR: atlas-index.js + the largest region title file exceed the ${UPFRONT_LIMIT}-byte up-front limit (${report.upfrontBytes} bytes).`); gateFailed = true; }
 }
 if (args.has('--bump-versions') && !graphArg) {
-  // SGT date (repo convention) + per-file short sha of the last commit that
-  // touched each referenced file, so re-running the bump is stable AND a
-  // change to app.js alone still invalidates its cache key (a single shared
-  // sha missed the P1 app.js change: data.js was untouched, so its sha did
-  // not move and browsers kept the stale app.js).
-  const date = new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10).replace(/-/g, '');
-  const lastSha = (f) => {
-    try { return execSync(`git log -1 --format=%h -- ${f}`, { cwd: root }).toString().trim(); } catch (_) {}
-    try { return execSync('git rev-parse --short HEAD', { cwd: root }).toString().trim(); } catch (_) {}
-    return '';
+  // The key of each referenced file is the first eight hex digits of the sha-256 of that file, the same
+  // key scripts/lib/template.cjs writes for a built page (specs/site-template.md 「缓存键」) and the same
+  // one tests/cache-keys.cjs expects. The same content always gives the same key, so re-running the bump
+  // changes nothing, a change to app.js alone still invalidates app.js, and no date or commit is needed.
+  // (Before 2026-12-24 this was an SGT date plus the short sha of the last commit touching each file,
+  // which went stale whenever a file changed without a commit of its own.)
+  const vOf = (f) => {
+    const p = path.join(root, f);
+    if (!fs.existsSync(p)) return '';
+    return require('node:crypto').createHash('sha256').update(fs.readFileSync(p)).digest('hex').slice(0, 8);
   };
-  const vData = `${date}-${lastSha('atlas/data.js')}`;
-  const vApp = `${date}-${lastSha('atlas/app.js')}`;
-  const vQuestions = `${date}-${lastSha('atlas/questions.js')}`;
-  const vIndex = `${date}-${lastSha('atlas/atlas-index.js')}`;
-  for (const htmlFile of [path.join(root, 'atlas', 'index.html')]) {
+  const vData = vOf('atlas/data.js');
+  const vApp = vOf('atlas/app.js');
+  const vQuestions = vOf('atlas/questions.js');
+  const vIndex = vOf('atlas/atlas-index.js');
+  // investment/atlas/ loads this map's app.js and style.css from here, with a key of its own; it is bumped in
+  // the same pass, or an old app.js stays on that page (it did, from the title change of 2026-12-24 until the
+  // key batch). Nothing else keeps those two references current.
+  const vStyle = vOf('atlas/style.css');
+  for (const htmlFile of [path.join(root, 'atlas', 'index.html'), path.join(root, 'investment', 'atlas', 'index.html')]) {
     if (!fs.existsSync(htmlFile)) continue;
+    const dir = path.dirname(htmlFile);
+    const rel = f => path.relative(root, path.join(dir, f));
     let html = fs.readFileSync(htmlFile, 'utf8');
-    html = html.replace(/src="data\.js\?v=[^"]*"/g, `src="data.js?v=${vData}"`);
-    html = html.replace(/src="questions\.js\?v=[^"]*"/g, `src="questions.js?v=${vQuestions}"`);
-    html = html.replace(/src="atlas-index\.js\?v=[^"]*"/g, `src="atlas-index.js?v=${vIndex}"`);
-    html = html.replace(/src="app\.js\?v=[^"]*"/g, `src="app.js?v=${vApp}"`);
+    // A file the page loads from its own folder is hashed from that folder: the investment map has a data.js
+    // of its own, which is not this map's.
+    for (const own of ['data.js', 'questions.js', 'atlas-index.js', 'app.js']) {
+      const v = vOf(rel(own));
+      if (!v) continue;
+      html = html.replace(new RegExp('src="' + own.replace('.', '\\.') + '\\?v=[^"]*"', 'g'), `src="${own}?v=${v}"`);
+    }
+    // …and the two files the investment map borrows from this one.
+    html = html.replace(/src="\.\.\/\.\.\/atlas\/app\.js\?v=[^"]*"/g, `src="../../atlas/app.js?v=${vApp}"`);
+    html = html.replace(/href="\.\.\/\.\.\/atlas\/style\.css\?v=[^"]*"/g, `href="../../atlas/style.css?v=${vStyle}"`);
     fs.writeFileSync(htmlFile, html);
-    console.log(`BUMPED ${path.relative(root, htmlFile)} data=${vData} index=${vIndex} app=${vApp} questions=${vQuestions}`);
+    console.log(`BUMPED ${path.relative(root, htmlFile)} own=[${['data.js', 'questions.js', 'atlas-index.js', 'app.js'].map(f => f + ':' + (vOf(rel(f)) || '—')).join(' ')}] atlas/app.js=${vApp} atlas/style.css=${vStyle}`);
   }
 }
 if (args.has('--bump-versions') && graphArg) console.log('NOTE: --bump-versions skipped for --graph (main atlas only).');

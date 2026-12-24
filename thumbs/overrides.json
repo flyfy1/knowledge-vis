@@ -4,5 +4,6 @@
   "why-planes-fly": { "selector": "#dg-forces svg" },
   "how-the-solar-system-formed": { "selector": "#dg-rings svg" },
   "how-rockets-reach-orbit": { "selector": "#dg-stage svg" },
+  "how-qr-codes-work": { "selector": "#dg-parts svg" },
   "why-oil-and-water-dont-mix": { "selector": "#dg-yolk svg" }
 }

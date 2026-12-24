@@ -3,8 +3,8 @@ lang: en
 ---
 
 ::: strings
-doc.title: How Soy Sauce Gets Its Flavor · a long essay you can play with
-doc.desc: Soybeans, wheat, salt and water are each bland, pale and odourless, yet half a year together turns them into soy sauce; some soy sauce is made in days. Six models you can push: a heating koji bed, the sugar wheat brings, the hand-over from lactic bacteria to yeast in brine, colour and temperature, the amino-nitrogen number on the label, and the sodium in a spoonful.
+doc.title: How Soy Sauce Is Made: Koji, Fermentation and Flavor
+doc.desc: Soybeans, wheat, salt and water are each bland, pale and odourless, yet half a year together turns them into soy sauce. Three stages: two or three days of koji to grow the enzymes, months in brine as lactic bacteria hand over to yeast, and a final heating. Six models you can push, plus what the amino-acid nitrogen number on the label grades and how much sodium is in a spoonful.
 nav.back: ← Knowledge index
 nav.lang: Language
 :::
