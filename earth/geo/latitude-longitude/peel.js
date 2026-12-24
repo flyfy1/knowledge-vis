@@ -27,7 +27,7 @@
     const ka = $('cta').value, kb = $('ctb2').value, a = M.CITIES[ka], b = M.CITIES[kb], [x, P] = fit('ct'); world(x, P, 1); const p = P(a.lon, a.lat, 1), q = P(b.lon, b.lat, 1);
     if (ka !== kb) { poly(x, [p, q], C.orange, null, 2, [6, 5]); let run = [], last = null; const flush = () => { if (run.length > 1) poly(x, run, C.blue, null, 3); run = []; }; M.greatCirclePoints(a.lat, a.lon, b.lat, b.lon, 240).forEach(g => { if (last !== null && Math.abs(g.lon - last) > 180) flush(); run.push(P(g.lon, g.lat, 1)); last = g.lon; }); flush(); }
     [p, q].forEach(e => { x.fillStyle = C.dot; x.beginPath(); x.arc(e[0], e[1], 5, 0, 7); x.fill(); }); const g = M.distance(a.lat, a.lon, b.lat, b.lon), f = flatKm(M, a, b);
-    $('ctr').textContent = ka === kb ? t('ctSame') : t('ctRo', { a: name(ka), b: name(kb), g: km(g), f: km(f), p: f / g < 1.005 ? '<1' : Math.round((f / g - 1) * 100) }) + (Math.abs(a.lon - b.lon) > 180 ? ' ' + t('ctWrap') : '');
+    $('ctr').textContent = ka === kb ? t('ctSame') : t(f / g < 1.005 ? 'ctRoSmall' : 'ctRo', { a: name(ka), b: name(kb), g: km(g), f: km(f), p: Math.round((f / g - 1) * 100) }) + (Math.abs(a.lon - b.lon) > 180 ? (document.documentElement.lang === 'en' ? ' ' : '') + t('ctWrap') : '');
   }
   function options() { [['cta', 'tokyo'], ['ctb2', 'madrid']].forEach(([id, first]) => { const s = $(id), keep = s.value || first; s.replaceChildren(...LIST.map(k => new Option(name(k), k))); s.value = keep; }); }
   const all = () => { options(); peel(); cities(); }; ['plu', 'pll'].forEach(i => $(i).addEventListener('input', peel)); ['cta', 'ctb2'].forEach(i => $(i).addEventListener('change', cities));

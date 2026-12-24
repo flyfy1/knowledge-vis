@@ -13,7 +13,7 @@ category: "Earth & Space"
 stage: "Junior High"
 langLabel: "Language"
 gradeGreat: "spot on (within 300 km)."
-gradeClose: "close (within 1000 km); check how many degrees it sits from the nearest grid line."
+gradeClose: "close (within 1,000 km); check how many degrees it sits from the nearest grid line."
 gradeFar: "quite far off: first make sure it is north or south of the equator, east or west of the prime meridian."
 cCairo: "Cairo"
 cNewyork: "New York"
@@ -133,6 +133,8 @@ s0lonW: "its meridian is {v}° west of the prime meridian."
 s0lon0: "it sits on the prime meridian (longitude 0°)."
 s0lon180: "it is on the 180° meridian — 180° whether you count east or west."
 s0pole: "at a pole every meridian meets, so any longitude names the same point; a pole needs only its latitude."
+s0noLon: "no longitude needed"
+s0hidden: " (This globe is always seen from slightly north of the equator, so the South Pole stays hidden and shows as a dim dot.)"
 s0back: " (The point has turned to the far side of the globe and shows as a dim dot. Drag \"Turn the globe\" to bring it back.)"
 :::
 
@@ -150,7 +152,7 @@ The globe above went from coordinates to a point — can you go from a point to 
 
 ::: html step6-2
 c1: "Globe: which city is the star? (grid every 15°)"
-s1lgStar: "the city to read"
+s1lgStar: "star = the city to read"
 s1lgGuess: "your estimate"
 s1lgErr: "ground distance between them"
 guessLat: "Your latitude reading"
@@ -176,7 +178,8 @@ Enter latitude first, then longitude, and use a point, not a comma, for the deci
 ::: strings
 s1before: "Round {round}. Current estimate: {lat}, {lon}. Press \"Check\" when you are happy with it."
 s1after: "Round {round}: it is {city}, {lat}, {lon}. Your estimate is {km} km away — {grade}"
-s1hist: "{n} rounds done, errors: {list} km."
+s1far: " (Your cross is on the far side of the globe and shows dimly.)"
+s1hist: "Rounds done: {n}. Errors: {list} km."
 s1histNone: "Nothing checked yet."
 f180: "180° longitude"
 :::
@@ -281,7 +284,7 @@ s3hint: "What to watch: with \"Plate carrée\" drag the latitude from 0° to 70�
 
 Peel the Earth like an orange {#plh .sub tag=h3 i18n=text}
 
-Start on the left: the peel keeps every parallel at its true length, so its sides are curved. Now pull it into a rectangle. The three orange circles are equally large on the ground. What happens to each of them? {#plb .explain}
+Start with the slider at the left end: the peel keeps every parallel at its true length, so its sides are curved. Now pull it into a rectangle. The three orange circles are equally large on the ground. What happens to each of them? {#plb .explain}
 
 ::: html step2-3
 plAlt: "The Earth's grid changing from an orange-peel shape to a rectangle, with three circles of equal ground size"
@@ -332,20 +335,20 @@ ds0b: "Great-circle distance"
 ds0c: "Straight line on a plate carrée map"
 ds0d: "Too long by"
 ds1a: "London–New York"
-ds1b: "5573 km"
-ds1c: "8305 km"
+ds1b: "5,573 km"
+ds1c: "8,305 km"
 ds1d: "49%"
 ds2a: "Beijing–New York"
 ds2b: "10,991 km"
 ds2c: "21,172 km"
 ds2d: "93%"
 ds3a: "Singapore–Sydney"
-ds3b: "6305 km"
-ds3c: "6565 km"
+ds3b: "6,305 km"
+ds3c: "6,565 km"
 ds3d: "4%"
 ds4a: "Cape Town–Rio de Janeiro"
-ds4b: "6060 km"
-ds4c: "6958 km"
+ds4b: "6,060 km"
+ds4c: "6,958 km"
 ds4d: "15%"
 :::
 
@@ -364,6 +367,7 @@ ctL2: "straight line on this map"
 :::
 
 ::: strings
+ctRoSmall: "{a} → {b}: {g} km along the great circle. The straight line on the map would measure {f} km, less than 1% too much."
 ctRo: "{a} → {b}: {g} km along the great circle. The straight line on the map would measure {f} km, {p}% too much."
 ctWrap: "The real route leaves this map on one side and comes back on the other; the straight line goes the long way round."
 ctSame: "Both cities are the same: the distance is 0 km."
@@ -372,6 +376,7 @@ cHarbin: "Harbin"
 :::
 
 ::: strings
+s4pole: " On the flat map the pole is stretched into the whole top edge, so the route leaves at the top and comes back above the other city."
 s4readout: "Latitude {lat}° N, {dl}° of longitude apart: along the parallel ≈ {along} km, along the great circle ≈ {great} km, saving {saved}%. The great circle bulges as far north as {top}° N."
 s4zero: "Longitude difference 0°: the two points coincide, distance 0."
 s4eq: "On the equator (φ = 0°) the parallel is itself a great circle; the two routes coincide and the saving is 0%."
@@ -451,7 +456,7 @@ s6k: "Summary"
 ::: html step5-2
 s6fin: "<strong>Latitude</strong> is the angle from the equator and <strong>longitude</strong> the angle from the prime meridian, both seen from Earth's centre; together they pin down one point on the surface (a pole needs only its latitude). Because a parallel has radius R·cos φ, 1° of longitude shrinks with latitude while 1° of latitude stays about 111.2 km; that is also why flattening the globe into a rectangle must stretch high latitudes, and why the shortest route (a great circle) looks bent on a grid map. Earth turns 15° an hour, so every 15° of longitude is one hour of local solar time."
 formula: "1° of longitude ≈ 111.2 × cos φ km\n1° of latitude ≈ 111.2 km\nlocal solar time = UT + longitude ÷ 15"
-boundary: "Honest model notes: Earth is treated as a perfect sphere of radius 6371 km (the real one is slightly flattened; its equatorial radius is about 21 km longer than its polar radius); city coordinates are given to about 0.1°; continent outlines are rough hand drawings for orientation only and never enter a calculation; the day–night map is drawn for an equinox only — on other days the boundary curves; time zones and daylight saving are human rules, not local solar time."
+boundary: "Honest model notes: Earth is treated as a perfect sphere of radius 6,371 km (the real one is slightly flattened; its equatorial radius is about 21 km longer than its polar radius); city coordinates are given to about 0.1°; continent outlines are rough hand drawings for orientation only and never enter a calculation; the day–night map is drawn for an equinox only — on other days the boundary curves; time zones and daylight saving are human rules, not local solar time."
 linksTitle: "Keep going"
 lk1: "Coordinate plane: two numbers locate a point on a plane →"
 lk2: "Trigonometry: why cos is \"the horizontal part\" →"
