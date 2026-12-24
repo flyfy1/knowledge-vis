@@ -367,6 +367,7 @@ window.ESSAY_COPY.en = {
   "site.bl.3": "<a href=\"../what-sets-an-exchange-rate/\">What Sets an Exchange Rate</a>: <a href=\"../what-sets-an-exchange-rate/#ch8\">its chapter 8</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.4": "<a href=\"../why-banks-run/\">Why Banks Run</a>: <a href=\"../why-banks-run/#ch8\">its chapter 8</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.5": "<a href=\"../../../history/economy/how-money-changed-shape/\">The History of Money: From Barter Myth to Gold Standard to Bank Money</a>: <a href=\"../../../history/economy/how-money-changed-shape/#ch10\">its chapter 10</a> → <a href=\"#ch1\">this page chapter 1</a>, <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.6": "<a href=\"../../../investment/basics/how-a-trade-gets-done/\">How the Stock Market Works: Order Books and the Bid–Ask Spread</a>: <a href=\"../../../investment/basics/how-a-trade-gets-done/#ch8\">its chapter 8</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../where-money-comes-from/\">Where Money Comes From</a>",
   "site.rel.2": "<a href=\"../why-one-rate-moves-everything/\">Why One Central-Bank Rate Moves the Price of Everything</a>",

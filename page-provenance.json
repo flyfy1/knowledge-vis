@@ -5908,6 +5908,21 @@
       "path": "investment/portfolio/how-leverage-cuts-both-ways/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-a-trade-gets-done": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-a-trade-gets-done-20261224",
+      "kind": "original",
+      "sourceRevision": "45cac46b41ea3a94eb01c610d6e9d7ab4f7d9a94",
+      "previousSourceRevision": "45cac46b41ea3a94eb01c610d6e9d7ab4f7d9a94",
+      "scope": {
+        "zh": "整篇长文从零编写：买卖价差是什么？先看两个人和一个价格；订单簿怎么看？价格优先，时间优先；市价单和限价单有什么区别？；大单为什么会推动价格？；集合竞价是什么？开盘价和收盘价怎么来的？；做市商是谁？价差为什么存在？；订单送去了哪里？暗池和订单流付款；成交以后股票就是我的了吗？清算、交收和 T+1；高频交易在做什么？2010 年闪崩是怎么回事？；买卖一次股票要花多少钱？看得见的和看不见的；还有哪些事没有定论？怎样读懂一笔成交？",
+        "en": "Whole essay written from scratch: What is the bid–ask spread? Start with two people and one price; How do you read an order book? Best price first, then first come; Market order vs limit order: what is the difference?; Why do large orders move the price?; How are opening and closing prices set? Call auctions; What does a market maker do, and why is there a spread?; Where does your order go? Dark pools and payment for order flow; When do you actually own the stock? Clearing, settlement and T+1; What is high-frequency trading, and what caused the 2010 flash crash?; What does it cost to buy and sell a stock? The seen and the unseen; What is still disputed, and how do you read a trade?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "investment/basics/how-a-trade-gets-done/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

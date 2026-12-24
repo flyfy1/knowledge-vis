@@ -337,7 +337,7 @@ The other bias is **trading too much**. Barber and Odean (2000) studied 66,465 h
 
 Individually these biases are small, but added together they affect prices. If many people refuse to sell at a loss, bad news enters the price slowly rather than all at once. This is one explanation for momentum (stocks that have done well in the past tend to do a little better for some time afterward).
 
-The model's limits: explaining the disposition effect with prospect theory is less solid than it looks. Barberis and Xiong (2009) found that if one measures the total annual gains and losses rather than each trade, the same preferences sometimes predict the opposite behaviour. Another explanation is "realisation utility": people get pleasure or pain from the act of "locking in" a gain or loss by selling. {.take}
+The model's limits: explaining the disposition effect with prospect theory is less solid than it looks. Barberis and Xiong (2009) found that if one measures the total annual gains and losses rather than each trade, the same preferences sometimes predict the opposite behaviour. Another explanation is "realisation utility": people get pleasure or pain from the act of "locking in" a gain or loss by selling. For what each trade costs, see [[how-a-trade-gets-done#ch10|How the Stock Market Works, chapter 10]]. {.take}
 
 ## Bubbles in the laboratory: everyone knows the value {#ch8}
 

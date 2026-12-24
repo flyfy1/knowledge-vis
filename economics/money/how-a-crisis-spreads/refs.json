@@ -177,6 +177,15 @@
    ]
   },
   {
+   "from": "how-a-trade-gets-done",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "why-markets-go-mad",
    "links": [
     {

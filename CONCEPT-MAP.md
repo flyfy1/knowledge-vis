@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2011 个概念 · 3489 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2018 个概念 · 3500 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -4413,6 +4413,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 房价是地价加造价：区位与竞租曲线 / House price = land + construction: location and the bid-rent curve | ../economics/markets/why-housing-costs-so-much/#ch1 | why-housing-costs-so-much |
 | 杠杆倍数：盈亏怎样被放大 / Leverage ratio: how gains and losses are multiplied | ../investment/portfolio/how-leverage-cuts-both-ways/#ch1 | how-leverage-cuts-both-ways |
 | 一生的预算与储蓄率 / The lifetime budget and the saving rate | ../investment/planning/how-long-will-the-money-last/#ch1 | how-long-will-the-money-last |
+| 限价订单簿：价格优先、时间优先 / The limit order book: price first, then time | ../investment/basics/how-a-trade-gets-done/#ch2 | how-a-trade-gets-done |
 | 期限转换、流动性与偿付能力 / Maturity transformation, liquidity and solvency | ../economics/money/why-banks-run/#ch1 | why-banks-run |
 | 均值–方差与有效前沿 / The mean–variance efficient frontier | ../investment/portfolio/how-much-risk-is-worth-taking/#ch2 | how-much-risk-is-worth-taking |
 | 机制设计与拍卖 · 报价如何改变结果 / Mechanism Design & Auctions · How Bids Change Outcomes | ../math/applied/mechanism-design/#s1 | mechanism-design |
@@ -4461,6 +4462,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 股票回报右偏与少数大赢家 / Right-skewed stock returns and the handful of winners | ../investment/basics/index-or-active/#ch4 | index-or-active |
 | 稀缺电价：需求几乎不动时的价格 / Scarcity pricing with near-vertical demand | ../economics/markets/how-electricity-is-priced/#ch4 | how-electricity-is-priced |
 | 夏普比率与资本市场线 / Sharpe ratio and the capital market line | ../investment/portfolio/how-much-risk-is-worth-taking/#ch3 | how-much-risk-is-worth-taking |
+| 价格冲击的平方根规律 / Price impact and the square-root rule | ../investment/basics/how-a-trade-gets-done/#ch4 | how-a-trade-gets-done |
 | 关税福利账本与最优关税 / Tariff welfare and the optimal tariff | ../economics/trade/who-pays-a-tariff/#ch3 | who-pays-a-tariff |
 | 市盈率与反向 DCF / The P/E ratio and reverse DCF | ../investment/basics/what-a-stock-is-worth/#ch4 | what-a-stock-is-worth |
 | 波动聚集与 GARCH(1,1) / Volatility clustering and GARCH(1,1) | ../investment/derivatives/what-volatility-is/#ch3 | what-volatility-is |
@@ -4469,6 +4471,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 一步二叉树：复制与风险中性概率 / One-step binomial: replication and risk-neutral probability | ../investment/derivatives/a-fair-price-for-a-bet/#ch3 | a-fair-price-for-a-bet |
 | 比特币是货币吗：记账单位的检验 / Is bitcoin money? The unit-of-account test | ../economics/money/what-makes-a-stablecoin-stable/#ch3 | what-makes-a-stablecoin-stable |
 | 日历价差与对角价差：赌时间与期限结构 / Calendar and diagonal spreads: betting on time and term structure | ../investment/derivatives/how-option-strategies-pay/#ch5 | how-option-strategies-pay |
+| 集合竞价：一个价格成交最多 / The call auction: one price, the most shares | ../investment/basics/how-a-trade-gets-done/#ch5 | how-a-trade-gets-done |
 | 席勒市盈率（CAPE） / Shiller's cyclically adjusted P/E (CAPE) | ../investment/basics/what-a-stock-is-worth/#ch5 | what-a-stock-is-worth |
 | 现金转换周期与自给增速 / The cash conversion cycle and self-funded growth | ../investment/basics/how-to-read-financial-statements/#ch6 | how-to-read-financial-statements |
 | 寡头竞争：古诺、伯特兰与 HHI / Oligopoly: Cournot, Bertrand and the HHI | ../economics/markets/why-a-few-firms-win/#ch3 | why-a-few-firms-win |
@@ -4497,6 +4500,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 从一排期权到 30 天的方差（VIX 算法） / From a strip of options to 30-day variance (how the VIX is computed) | ../investment/derivatives/what-volatility-is/#ch4 | what-volatility-is |
 | 赖特定律：累计产量翻倍，成本降一截 / Wright's Law: Each Doubling of Output Cuts Cost | ../economics/growth/why-some-countries-got-rich/#ch7 | why-some-countries-got-rich |
 | 收益率曲线、即期利率与远期利率 / Yield curve, spot and forward rates | ../economics/money/why-one-rate-moves-everything/#ch3 | why-one-rate-moves-everything |
+| 逆向选择与买卖价差 / Adverse selection and the bid–ask spread | ../investment/basics/how-a-trade-gets-done/#ch6 | how-a-trade-gets-done |
 | 共同持仓与甩卖传染 / Common holdings and fire-sale contagion | ../economics/money/how-a-crisis-spreads/#ch5 | how-a-crisis-spreads |
 | 交换与比较优势 / Trade and comparative advantage | ../demos/scarcity-moves/#c3 | scarcity-moves |
 | CRR 二叉树与美式期权 / The CRR binomial tree and American options | ../investment/derivatives/a-fair-price-for-a-bet/#ch4 | a-fair-price-for-a-bet |
@@ -4548,6 +4552,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 缺失的钱与容量电价 / The missing money and capacity payments | ../economics/markets/how-electricity-is-priced/#ch8 | how-electricity-is-priced |
 | 网络效应与临界规模 / Network effects and critical mass | ../economics/markets/why-a-few-firms-win/#ch5 | why-a-few-firms-win |
 | 期权保证金与资金效率：定义风险与裸卖 / Option margin and buying power: defined risk vs naked shorts | ../investment/derivatives/how-option-strategies-pay/#ch7 | how-option-strategies-pay |
+| 订单送去哪里：暗池与订单流付款 / Order routing: dark pools and payment for order flow | ../investment/basics/how-a-trade-gets-done/#ch7 | how-a-trade-gets-done |
 | 购买力平价 PPP、均值与中位数及基尼系数 / Purchasing Power Parity, Mean vs Median & Gini Coefficient | ../economics/macro/how-an-economy-is-measured/#ch5 | how-an-economy-is-measured |
 | 权利金不等于利润：净值 = 现金 + 股票 − 期权负债 / Premium is not profit: equity = cash + stock − option liability | ../investment/derivatives/what-the-wheel-earns/#ch5 | what-the-wheel-earns |
 | 限价、短缺与排队 / Price controls and shortages | ../economics/public-finance/where-taxes-fall/#ch8 | where-taxes-fall |
@@ -4590,6 +4595,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 期权策略的前沿（2026 年 12 月） / Option strategies: the frontier (December 2026) | ../investment/derivatives/how-option-strategies-pay/#ch10 | how-option-strategies-pay |
 | 组合的希腊字母：把策略读成净 Delta、Gamma、Theta、Vega / Position Greeks: reading a strategy as net delta, gamma, theta and vega | ../investment/derivatives/what-the-greeks-measure/#ch8 | what-the-greeks-measure |
 | 人民币中间价与有管理的浮动 / The renminbi fixing and the managed float | ../economics/money/what-sets-an-exchange-rate/#ch10 | what-sets-an-exchange-rate |
+| 股票交收周期：T+1 的两种意思 / The stock settlement cycle: what T+1 means | ../investment/basics/how-a-trade-gets-done/#ch8 | how-a-trade-gets-done |
 | 合成杠杆：没有借款的杠杆 / Synthetic leverage: leverage without a loan | ../investment/portfolio/how-leverage-cuts-both-ways/#ch8 | how-leverage-cuts-both-ways |
 | 泰勒规则与自然利率 r* / The Taylor rule and the neutral rate r* | ../economics/money/why-one-rate-moves-everything/#ch6 | why-one-rate-moves-everything |
 | 波动率研究的前沿（2026 年 12 月） / Volatility research: the frontier (December 2026) | ../investment/derivatives/what-volatility-is/#ch10 | what-volatility-is |
@@ -4606,6 +4612,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 领先指标与衰退预测的记录 / Leading indicators and the forecasting record | ../economics/macro/why-recessions-happen/#ch8 | why-recessions-happen |
 | 杠杆研究的争论（2026） / Disputes about leverage (2026) | ../investment/portfolio/how-leverage-cuts-both-ways/#ch10 | how-leverage-cuts-both-ways |
 | 市场会失灵 / Markets can fail | ../demos/scarcity-moves/#c6 | scarcity-moves |
+| 交易制度的争论（2026） / Market structure: what is disputed (2026) | ../investment/basics/how-a-trade-gets-done/#ch11 | how-a-trade-gets-done |
 | 新凯恩斯模型与菲利普斯曲线 / The New Keynesian model and the Phillips curve | ../economics/money/why-one-rate-moves-everything/#ch7 | why-one-rate-moves-everything |
 | 期权希腊字母的前沿（2026 年 12 月） / Option Greeks: the frontier (December 2026) | ../investment/derivatives/what-the-greeks-measure/#ch10 | what-the-greeks-measure |
 | 组合研究的前沿（2026） / Portfolio research frontier (2026) | ../investment/portfolio/how-much-risk-is-worth-taking/#ch10 | how-much-risk-is-worth-taking |
@@ -4778,7 +4785,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-420 个页面拥有 2008 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+421 个页面拥有 2015 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -8738,6 +8745,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | S 形曲线猜不出顶 / An S-curve cannot tell you its ceiling | `history/technology/why-inventions-spread-slowly/#ch9` |
 | “普及越来越快”里的错觉 / The illusion in 'adoption is getting faster' | `history/technology/why-inventions-spread-slowly/#ch10` |
 | 未解：用的人多了，为什么还看不见效果 / Open: many users, few visible results | `history/technology/why-inventions-spread-slowly/#ch11` |
+
+### 股票是怎么成交的：订单簿和买卖价差 / How the Stock Market Works: Order Books and the Bid–Ask Spread
+
+`investment/basics/how-a-trade-gets-done/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 限价订单簿：价格优先、时间优先 / The limit order book: price first, then time | `investment/basics/how-a-trade-gets-done/#ch2` |
+| 价格冲击的平方根规律 / Price impact and the square-root rule | `investment/basics/how-a-trade-gets-done/#ch4` |
+| 集合竞价：一个价格成交最多 / The call auction: one price, the most shares | `investment/basics/how-a-trade-gets-done/#ch5` |
+| 逆向选择与买卖价差 / Adverse selection and the bid–ask spread | `investment/basics/how-a-trade-gets-done/#ch6` |
+| 订单送去哪里：暗池与订单流付款 / Order routing: dark pools and payment for order flow | `investment/basics/how-a-trade-gets-done/#ch7` |
+| 股票交收周期：T+1 的两种意思 / The stock settlement cycle: what T+1 means | `investment/basics/how-a-trade-gets-done/#ch8` |
+| 交易制度的争论（2026） / Market structure: what is disputed (2026) | `investment/basics/how-a-trade-gets-done/#ch11` |
 
 ### 三张财务报表是怎么连在一起的 / How to Read Financial Statements
 

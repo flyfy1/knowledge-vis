@@ -16,7 +16,7 @@
     { "id": "limit-order-book", "anchor": "#ch2",
       "title": { "zh": "限价订单簿：价格优先、时间优先", "en": "The limit order book: price first, then time" },
       "desc": { "zh": "等着成交的限价单按价格、再按到达先后排队；新来的市价单从最好的一档吃起，成交在挂单者的价格上。", "en": "Waiting limit orders queue by price, then by arrival. An incoming market order takes the best level first and trades at the waiting order’s price." },
-      "aliases": { "zh": ["订单簿是什么", "市价单和限价单的区别", "价格优先时间优先", "股票是怎么成交的"], "en": ["what is an order book", "market order vs limit order", "price-time priority", "how do stock trades work"] },
+      "aliases": { "zh": ["订单簿是什么", "市价单和限价单的区别", "价格优先时间优先"], "en": ["what is an order book", "market order vs limit order", "price-time priority"] },
       "relatedPages": ["supply-demand", "how-prices-are-chosen"] },
     { "id": "square-root-price-impact", "anchor": "#ch4",
       "title": { "zh": "价格冲击的平方根规律", "en": "Price impact and the square-root rule" },

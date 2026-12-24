@@ -154,6 +154,7 @@
     <p class="sub" data-i18n-html="hero.sub">按下“买入”以后，是谁把股票卖给了我，价格是谁定的？</p>
     <p class="lead" data-i18n-html="hero.lead">卖给你的，是一个已经把卖价挂在那里等着的人，或者一家靠买卖报价为生的公司。价格不由某个人决定：交易所把所有等着的买价和卖价排成一张表，叫<strong>订单簿</strong>；你的订单一到，就和表上最好的那个价格成交。最高的买价和最低的卖价之间总有一道缝，叫<strong>买卖价差</strong>，它是立刻成交要付的代价。</p>
     <p class="note" data-i18n-html="hero.note">这篇文章只解释机制，<strong>不是投资建议</strong>：不劝人交易，不说哪种订单“最好”，也不推荐券商或产品。实验里的价格都是虚构的，历史数字注明出处和年份。各市场规则不同，也常常修改，文中写到的以 2026 年 12 月 24 日查到的为准。文章由 AI 写成。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-how-a-trade-gets-done-20261224" data-source-revision="45cac46b41ea3a94eb01c610d6e9d7ab4f7d9a94" data-model="claude-opus-5-6" data-thinking="thinking unavailable"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">由 Claude 于 2026-12-24 写成。交易规则、收费和历史数字对照交易所规则、监管机构文件和论文写作；部分论文只读了摘要，逐条见 BRIEF.md。</span><span class="provenance-en" lang="en">Written by Claude on 2026-12-24. Trading rules, fees and historical figures were written against exchange rule books, regulators’ documents and papers; some papers were read only as abstracts, itemised in BRIEF.md.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-6 · 思考深度：thinking unavailable</span><span class="provenance-en" lang="en">Model: claude-opus-5-6 · Thinking: thinking unavailable</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：买卖价差是什么？先看两个人和一个价格；订单簿怎么看？价格优先，时间优先；市价单和限价单有什么区别？；大单为什么会推动价格？；集合竞价是什么？开盘价和收盘价怎么来的？；做市商是谁？价差为什么存在？；订单送去了哪里？暗池和订单流付款；成交以后股票就是我的了吗？清算、交收和 T+1；高频交易在做什么？2010 年闪崩是怎么回事？；买卖一次股票要花多少钱？看得见的和看不见的；还有哪些事没有定论？怎样读懂一笔成交？。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: What is the bid–ask spread? Start with two people and one price; How do you read an order book? Best price first, then first come; Market order vs limit order: what is the difference?; Why do large orders move the price?; How are opening and closing prices set? Call auctions; What does a market maker do, and why is there a spread?; Where does your order go? Dark pools and payment for order flow; When do you actually own the stock? Clearing, settlement and T+1; What is high-frequency trading, and what caused the 2010 flash crash?; What does it cost to buy and sell a stock? The seen and the unseen; What is still disputed, and how do you read a trade?.</span></p><p>claude-code-how-a-trade-gets-done-20261224 · <a href="https://github.com/flyfy1/knowledge-vis/commit/45cac46b41ea3a94eb01c610d6e9d7ab4f7d9a94"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 45cac46b</a></p></details>
   </div>
 </header>
 
@@ -459,7 +460,7 @@
   <div class="wrap">
     <p data-i18n-html="ch10.p3">默认的例子是 2,000 元：佣金 10 元，印花税 1 元，价差 2 元，一共 13 元，占 0.65%。换成 50,000 元，同样的费率只占 0.21%，因为每笔 5 元的最低收费只在金额低于约 16,667 元时才起作用。</p>
     <p data-i18n-html="ch10.p4">期权的价差要宽得多。一只股票有许多不同到期日和行权价的合约，每一份都要单独报价，成交却稀少。有研究测得，美国散户买卖的每周到期期权，价差平均占价格的 12.6%，见<a href="../../derivatives/a-fair-price-for-a-bet/#ch10">《对未来的一个赌注》第 10 章</a>。</p>
-    <p data-i18n-html="ch10.p5">一次千分之几并不起眼，次数多了就不同。成本怎样拖累交易最频繁的账户，见<a href="../why-markets-go-mad/#ch7">《价格可以离谱多久》第 7 章</a>。用借来的钱交易还要另加利息，也会改变盈亏的倍数，那是另一篇《杠杆和爆仓是什么意思》要讲的。</p>
+    <p data-i18n-html="ch10.p5">一次千分之几并不起眼，次数多了就不同。成本怎样拖累交易最频繁的账户，见<a href="../why-markets-go-mad/#ch7">《价格可以离谱多久》第 7 章</a>。用借来的钱交易还要另加利息，也会改变盈亏的倍数，见<a href="../../portfolio/how-leverage-cuts-both-ways/">《杠杆和爆仓是什么意思》</a>。</p>
     <p class="take" data-i18n-html="ch10.limit">实验没有算大单冲击，也没有算券商或交易所可能另收的零星费用，例如登记和结算环节的费用。它只算来回一次的成本，不能告诉你该不该交易。</p>
   </div>
 </section>
@@ -495,20 +496,24 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../../economics/markets/when-buyers-cant-see-quality/">看不清质量的时候：柠檬市场与保险</a>：<a href="../../../economics/markets/when-buyers-cant-see-quality/#ch3">该文第 3 章</a> → <a href="#ch6">本页第 6 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../index-or-active/">指数基金还是主动基金：什么都不挑的基金为什么长期排在前面</a>：<a href="../index-or-active/#ch8">该文第 8 章</a> → <a href="#ch4">本页第 4 章</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../why-markets-go-mad/">价格可以离谱多久</a>：<a href="../why-markets-go-mad/#ch7">该文第 7 章</a> → <a href="#ch10">本页第 10 章</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../portfolio/how-leverage-cuts-both-ways/">杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF</a>：<a href="../../portfolio/how-leverage-cuts-both-ways/#ch5">该文第 5 章</a> → <a href="#ch4">本页第 4 章</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../../math/applied/auction-basics/">维克里拍卖（第二价格拍卖）：为什么报真实价格最划算</a>：<a href="../../../math/applied/auction-basics/#step5">该课第 5 步</a> → <a href="#ch5">本页第 5 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/supply-demand/">供需与市场均衡 · 价格线如何相交</a></li>
       <li data-i18n-html="site.rel.2"><a href="../../../economics/markets/how-prices-are-chosen/">商家是怎么定价的：分档、捆绑、浮动价和 9.9 元</a></li>
       <li data-i18n-html="site.rel.3"><a href="../../derivatives/what-volatility-is/">波动率是什么，能不能拿来交易</a></li>
-      <li data-i18n-html="site.rel.4"><a href="../../../math/applied/auction-basics/">维克里拍卖（第二价格拍卖）：为什么报真实价格最划算</a></li>
-      <li data-i18n-html="site.rel.5"><a href="../../../economics/markets/when-buyers-cant-see-quality/">看不清质量的时候：柠檬市场与保险</a></li>
-      <li data-i18n-html="site.rel.6"><a href="../../../variants/claude-code/bayes-updating/">贝叶斯 · 先查底子，再看证据</a></li>
-      <li data-i18n-html="site.rel.7"><a href="../index-or-active/">指数基金还是主动基金：什么都不挑的基金为什么长期排在前面</a></li>
-      <li data-i18n-html="site.rel.8"><a href="../../../economics/markets/how-online-ads-pay-a-page/">网站广告是怎么赚钱的：一次展示背后的竞价</a></li>
-      <li data-i18n-html="site.rel.9"><a href="../../derivatives/a-fair-price-for-a-bet/">对未来的一个赌注，怎么可能有“公道价”</a></li>
-      <li data-i18n-html="site.rel.10"><a href="../../../economics/money/what-makes-a-stablecoin-stable/">稳定币、数字人民币和“新钱”</a></li>
-      <li data-i18n-html="site.rel.11"><a href="../why-markets-go-mad/">价格可以离谱多久</a></li>
-      <li data-i18n-html="site.rel.12"><a href="../../../economics/money/how-a-crisis-spreads/">一家出事，为什么全市场一起缺钱</a></li>
+      <li data-i18n-html="site.rel.4"><a href="../../../variants/claude-code/bayes-updating/">贝叶斯 · 先查底子，再看证据</a></li>
+      <li data-i18n-html="site.rel.5"><a href="../../../economics/markets/how-online-ads-pay-a-page/">网站广告是怎么赚钱的：一次展示背后的竞价</a></li>
+      <li data-i18n-html="site.rel.6"><a href="../../derivatives/a-fair-price-for-a-bet/">对未来的一个赌注，怎么可能有“公道价”</a></li>
+      <li data-i18n-html="site.rel.7"><a href="../../../economics/money/what-makes-a-stablecoin-stable/">稳定币、数字人民币和“新钱”</a></li>
+      <li data-i18n-html="site.rel.8"><a href="../../../economics/money/how-a-crisis-spreads/">一家出事，为什么全市场一起缺钱</a></li>
     </ul>
   </div>
 </section>
@@ -516,10 +521,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>交易规则和官方文件（2026 年 12 月 24 日查阅）。</strong>上海证券交易所交易规则（2026 年修订）、程序化交易管理实施细则（2025）、收费标准（2026 年修订）；深圳证券交易所交易规则（2026 年修订）；中国证监会等关于佣金的通知（证监发〔2002〕21 号）和 2016 年关于熔断的说明；印花税法和 2023 年减半公告；中国结算《金融市场基础设施原则》披露文件（2022 年版）；香港交易所关于交易时间、收市竞价、最小变动单位、手数、收费和 T+1 的网页；纽约证券交易所交易时间和竞价说明；纳斯达克开收盘交叉问答（无日期）和《联邦公报》2021 年 3 月 3 日引用的规则 4754；美国涨跌停板计划网站；美国证监会 2023-29 号公告、《2021 年初股票和期权市场结构状况》（2021）、2026 年 6 月 17 日的提案、12 月 18 日的 2026-136 号公告和 12 月 23 日刊出的最终规则；MiFIR 第 39a 条；欧盟委员会关于 T+1 的公告；美国商品期货交易委员会与证监会工作人员《2010 年 5 月 6 日市场事件的调查结果》（2010）；商品期货交易委员会第 7156-15 号和第 7486-16 号公告；中国证监会上海监管局网站 2026 年 7 月关于 A 股交易新规的转载。</p><p><strong>论文和分析。</strong>读了相关部分：Almgren、Thum、Hauptmann 与 Li 2005；Tóth 等 2011；Nanex 2010。读了开头几页：Sato 与 Kanazawa（arXiv 2411.13965）；Kirilenko、Kyle、Samadi 与 Tuzun（2014 年稿）。只读了摘要：Hendershott、Jones 与 Menkveld 2011；Brogaard、Hendershott 与 Riordan 2014；Budish、Cramton 与 Shim 2015；Menkveld 与 Yueshen 2019；Aldrich、Grundfest 与 Laughlin 2016 年稿；Aquilina、Budish 与 O’Neill 2022；Ernst 与 Spatt 2022；Huang、Jorion、Lee 与 Schwarz 2024；Schwarz、Barber、Huang、Jorion 与 Odean 2025。转引：Dyhrberg 等 2025（见证监会提案）。没有读到，只见于证监会 2021 年报告的引注：Glosten 与 Milgrom 1985。网址逐条列在本页目录的 BRIEF.md 里。</p><p><strong>模型。</strong>订单簿里的随机下单、做市商的两种价值和各处默认参数是本页自己设的；冲击公式和系数来自 2005 年的论文；集合竞价按上海规则。代码在 models.js，tests/models.cjs 用另外写的程序核对。本文由 AI（Claude）写成，只解释机制，不是投资建议。</p></div></footer>
 
-<script src="models.js?v=20261224a"></script>
-<script src="copy.zh.js?v=20261224a"></script>
-<script src="copy.en.js?v=20261224a" onerror="void 0"></script>
-<script src="app.js?v=20261224a"></script>
+<script src="models.js?v=20261224b"></script>
+<script src="copy.zh.js?v=20261224b"></script>
+<script src="copy.en.js?v=20261224b" onerror="void 0"></script>
+<script src="app.js?v=20261224b"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224a"></script>
 </body>
 </html>

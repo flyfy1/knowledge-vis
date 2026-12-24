@@ -432,6 +432,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-blood-pressure-means",
   "how-gravity-bends-time",
   "how-leverage-cuts-both-ways",
+  "how-a-trade-gets-done",
   "scarcity-moves"
 ];
 
@@ -3099,6 +3100,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "好发明为什么普及得这么慢？从杂交玉米、工厂电动机、集装箱到活字印刷和手机支付，一条一条讲清原因，再看 S 形扩散曲线能说明什么、不能预测什么，附六个可以动手的模型。", en: "Why do good inventions spread so slowly? Hybrid corn, factory motors, containers and mobile money, and what the technology adoption S-curve cannot predict." },
     tags: [{ zh: "技术史", en: "History of Technology" }, { zh: "创新", en: "Innovation" }, { zh: "扩散", en: "Diffusion" }, { zh: "长文", en: "Long-form Essay" }],
     category: "history", subtopic: "technology", stage: "senior", status: "live", path: "history/technology/why-inventions-spread-slowly/", created: "2026-12-24"
+  },
+  {
+    slug: "how-a-trade-gets-done",
+    title: { zh: "股票是怎么成交的：订单簿和买卖价差", en: "How the Stock Market Works: Order Books and the Bid–Ask Spread" },
+    desc: { zh: "按下“买入”以后，是谁把股票卖给了你，价格又是谁定的？从两个人和一个价格讲起，动手玩订单簿、集合竞价和做市商，再看订单送去哪里、T+1 交收、2010 年闪崩和一笔小额买卖的真实成本。只讲机制，不是投资建议。", en: "Who sells you the stock when you press Buy, and who sets the price? Order books, spreads, auctions, market makers, T+1 settlement and the flash crash." },
+    tags: [{ zh: "订单簿", en: "Order Book" }, { zh: "买卖价差", en: "Bid–Ask Spread" }, { zh: "做市商", en: "Market Makers" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "investment", subtopic: "basics", stage: "university", status: "live", path: "investment/basics/how-a-trade-gets-done/", created: "2026-12-24"
   },
   {
     slug: "how-to-read-financial-statements",

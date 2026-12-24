@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3241 linked page pairs · 2058 covered by an atlas edge · 14 with no concept on one side · **1169 to do**.
+3258 linked page pairs · 2068 covered by an atlas edge · 14 with no concept on one side · **1176 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -3719,6 +3719,27 @@ anchor; a link to the page top has no anchor).
 
 - `why-inventions-spread-slowly#ch11` → `why-farming-began`: adoption-without-results → ?
 
+## 股票是怎么成交的：订单簿和买卖价差 / How the Stock Market Works: Order Books and the Bid–Ask Spread → 商家是怎么定价的：分档、捆绑、浮动价和 9.9 元 / How Do Companies Set Prices? Dynamic Pricing, Versions, Bundles and $9.99
+
+- `how-a-trade-gets-done#ch1` → `how-prices-are-chosen#ch1`: ? → willingness-to-pay-distribution
+
+## 股票是怎么成交的：订单簿和买卖价差 / How the Stock Market Works: Order Books and the Bid–Ask Spread → 波动率是什么，能不能拿来交易 / What Volatility Is, and Whether It Can Be Traded
+
+- `how-a-trade-gets-done#ch4` → `what-volatility-is`: square-root-price-impact → ?
+
+## 股票是怎么成交的：订单簿和买卖价差 / How the Stock Market Works: Order Books and the Bid–Ask Spread → 稳定币、数字人民币和“新钱” / Stablecoins, CBDCs and New Kinds of Money
+
+- `how-a-trade-gets-done#ch8` → `what-makes-a-stablecoin-stable#ch2`: stock-settlement-cycle → payment-rails-settlement-finality
+
+## 股票是怎么成交的：订单簿和买卖价差 / How the Stock Market Works: Order Books and the Bid–Ask Spread → 价格可以离谱多久 / How Long Can a Price Stay Wrong?
+
+- `how-a-trade-gets-done#ch8` → `why-markets-go-mad#ch4`: stock-settlement-cycle → short-selling-squeeze
+- `how-a-trade-gets-done#ch10` → `why-markets-go-mad#ch7`: ? → disposition-effect-overtrading
+
+## 股票是怎么成交的：订单簿和买卖价差 / How the Stock Market Works: Order Books and the Bid–Ask Spread → 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out
+
+- `how-a-trade-gets-done#ch10` → `how-leverage-cuts-both-ways`
+
 ## 指数基金还是主动基金：什么都不挑的基金为什么长期排在前面 / Index Funds vs. Active Management: Why Choosing Nothing Beats Most Managers → 一只股票值多少钱 / What a Stock Is Worth
 
 - `index-or-active` → `what-a-stock-is-worth#ch9`: ? → active-management-arithmetic
@@ -3772,6 +3793,10 @@ anchor; a link to the page top has no anchor).
 ## 价格可以离谱多久 / How Long Can a Price Stay Wrong? → 多臂老虎机 · 探索还是利用 / Multi-Armed Bandits · Explore or Exploit
 
 - `why-markets-go-mad#ch5` → `bandit-arms#step1`: information-cascade-herding → ?
+
+## 价格可以离谱多久 / How Long Can a Price Stay Wrong? → 股票是怎么成交的：订单簿和买卖价差 / How the Stock Market Works: Order Books and the Bid–Ask Spread
+
+- `why-markets-go-mad#ch7` → `how-a-trade-gets-done#ch10`: disposition-effect-overtrading → ?
 
 ## 价格可以离谱多久 / How Long Can a Price Stay Wrong? → 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong
 
@@ -3932,6 +3957,10 @@ anchor; a link to the page top has no anchor).
 ## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 价格可以离谱多久 / How Long Can a Price Stay Wrong?
 
 - `how-leverage-cuts-both-ways#ch5` → `why-markets-go-mad#ch4`: forced-liquidation-cascade → short-selling-squeeze
+
+## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 股票是怎么成交的：订单簿和买卖价差 / How the Stock Market Works: Order Books and the Bid–Ask Spread
+
+- `how-leverage-cuts-both-ways#ch5` → `how-a-trade-gets-done#ch4`: forced-liquidation-cascade → square-root-price-impact
 
 ## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money
 

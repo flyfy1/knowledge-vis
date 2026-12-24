@@ -58,6 +58,11 @@
    "anchor": "ch4"
   },
   {
+   "from": "ch5.limit",
+   "to": "how-a-trade-gets-done",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch6.p4",
    "to": "compound-interest",
    "anchor": null
@@ -119,6 +124,15 @@
     {
      "from": "ch2",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-a-trade-gets-done",
+   "links": [
+    {
+     "from": "ch10",
+     "to": null
     }
    ]
   },

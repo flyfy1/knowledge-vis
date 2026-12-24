@@ -66,21 +66,68 @@
    "from": "ch10.p5",
    "to": "why-markets-go-mad",
    "anchor": "ch7"
+  },
+  {
+   "from": "ch10.p5",
+   "to": "how-leverage-cuts-both-ways",
+   "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "when-buyers-cant-see-quality",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "index-or-active",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-markets-go-mad",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "how-leverage-cuts-both-ways",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "auction-basics",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch5"
+    }
+   ]
+  }
+ ],
  "related": [
   "supply-demand",
   "how-prices-are-chosen",
   "what-volatility-is",
-  "auction-basics",
-  "when-buyers-cant-see-quality",
   "bayes-updating",
-  "index-or-active",
   "how-online-ads-pay-a-page",
   "a-fair-price-for-a-bet",
   "what-makes-a-stablecoin-stable",
-  "why-markets-go-mad",
   "how-a-crisis-spreads"
  ],
  "bindings": [

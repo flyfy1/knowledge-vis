@@ -181,6 +181,19 @@
    ]
   },
   {
+   "from": "how-a-trade-gets-done",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch9"
+    },
+    {
+     "from": "ch10",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
    "from": "what-a-stock-is-worth",
    "links": [
     {

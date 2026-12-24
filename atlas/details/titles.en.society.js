@@ -234,6 +234,7 @@ GDP Three Ways & Value Added
 House price = land + construction: location and the bid-rent curve
 Leverage ratio: how gains and losses are multiplied
 The lifetime budget and the saving rate
+The limit order book: price first, then time
 Maturity transformation, liquidity and solvency
 The mean–variance efficient frontier
 Mechanism Design & Auctions · How Bids Change Outcomes
@@ -282,6 +283,7 @@ Own-currency vs foreign-currency debt
 Right-skewed stock returns and the handful of winners
 Scarcity pricing with near-vertical demand
 Sharpe ratio and the capital market line
+Price impact and the square-root rule
 Tariff welfare and the optimal tariff
 The P/E ratio and reverse DCF
 Volatility clustering and GARCH(1,1)
@@ -290,6 +292,7 @@ The Diamond–Dybvig run game: two equilibria
 One-step binomial: replication and risk-neutral probability
 Is bitcoin money? The unit-of-account test
 Calendar and diagonal spreads: betting on time and term structure
+The call auction: one price, the most shares
 Shiller's cyclically adjusted P/E (CAPE)
 The cash conversion cycle and self-funded growth
 Oligopoly: Cournot, Bertrand and the HHI
@@ -318,6 +321,7 @@ The user cost of housing and the price-to-rent ratio
 From a strip of options to 30-day variance (how the VIX is computed)
 Wright's Law: Each Doubling of Output Cuts Cost
 Yield curve, spot and forward rates
+Adverse selection and the bid–ask spread
 Common holdings and fire-sale contagion
 Trade and comparative advantage
 The CRR binomial tree and American options
@@ -369,6 +373,7 @@ Longevity risk and annuities
 The missing money and capacity payments
 Network effects and critical mass
 Option margin and buying power: defined risk vs naked shorts
+Order routing: dark pools and payment for order flow
 Purchasing Power Parity, Mean vs Median & Gini Coefficient
 Premium is not profit: equity = cash + stock − option liability
 Price controls and shortages
@@ -411,6 +416,7 @@ Moral hazard, co-payment and principal–agent
 Option strategies: the frontier (December 2026)
 Position Greeks: reading a strategy as net delta, gamma, theta and vega
 The renminbi fixing and the managed float
+The stock settlement cycle: what T+1 means
 Synthetic leverage: leverage without a loan
 The Taylor rule and the neutral rate r*
 Volatility research: the frontier (December 2026)
@@ -427,6 +433,7 @@ Decomposing the 2021–2026 inflations
 Leading indicators and the forecasting record
 Disputes about leverage (2026)
 Markets can fail
+Market structure: what is disputed (2026)
 The New Keynesian model and the Phillips curve
 Option Greeks: the frontier (December 2026)
 Portfolio research frontier (2026)

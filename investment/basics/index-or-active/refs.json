@@ -43,12 +43,27 @@
    "anchor": null
   },
   {
+   "from": "ch8.limit",
+   "to": "how-a-trade-gets-done",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch10.p4",
    "to": "what-a-stock-is-worth",
    "anchor": "ch11"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-a-trade-gets-done",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
  "related": [
   "what-a-stock-is-worth",
   "diversification",

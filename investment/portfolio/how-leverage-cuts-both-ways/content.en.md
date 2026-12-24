@@ -260,7 +260,7 @@ This also explains why blow-ups come at the worst moment to sell. The trigger is
 
 How lenders’ haircuts squeeze a single dealer, and how a fire sale hurts people who had nothing to do with it, is the subject of [[how-a-crisis-spreads#ch3|chapter 3 of Why the Whole Market Runs Short of Cash]]. Short sellers forced to buy back run the same loop in reverse: see [[why-markets-go-mad#ch4|chapter 4 of How Long Can a Price Stay Wrong?]].
 
-Limits of the model: there are no bargain hunters, and nobody sells early or adds money. All the numbers are assumptions. The model shows why there is a threshold and why falls are amplified; it cannot predict how far a price will fall. {.take}
+Limits of the model: there are no bargain hunters, and nobody sells early or adds money. All the numbers are assumptions. The model shows why there is a threshold and why falls are amplified; it cannot predict how far a price will fall. For why a large order pushes the price down, see [[how-a-trade-gets-done#ch4|How the Stock Market Works, chapter 4]]. {.take}
 
 ## Why Do Leveraged ETFs Drift Away From Their Index? {#ch6}
 

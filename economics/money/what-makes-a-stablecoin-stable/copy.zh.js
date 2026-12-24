@@ -367,6 +367,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.3": "<a href=\"../what-sets-an-exchange-rate/\">汇率是谁定的</a>：<a href=\"../what-sets-an-exchange-rate/#ch8\">该文第 8 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.4": "<a href=\"../why-banks-run/\">银行为什么会挤兑</a>：<a href=\"../why-banks-run/#ch8\">该文第 8 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.5": "<a href=\"../../../history/economy/how-money-changed-shape/\">货币的起源：从贝壳、金本位到今天的钱</a>：<a href=\"../../../history/economy/how-money-changed-shape/#ch10\">该文第 10 章</a> → <a href=\"#ch1\">本页第 1 章</a>、<a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.6": "<a href=\"../../../investment/basics/how-a-trade-gets-done/\">股票是怎么成交的：订单簿和买卖价差</a>：<a href=\"../../../investment/basics/how-a-trade-gets-done/#ch8\">该文第 8 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../where-money-comes-from/\">钱是从哪里来的</a>",
   "site.rel.2": "<a href=\"../why-one-rate-moves-everything/\">央行调一个利率，为什么所有东西的价格都跟着动</a>",

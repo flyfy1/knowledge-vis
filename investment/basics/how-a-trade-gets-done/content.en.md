@@ -483,7 +483,7 @@ The default is a trade of 2,000 yuan: {=ch10.c} yuan of commission, {=ch10.x} of
 
 Options have much wider spreads. One stock has many contracts, with different expiry dates and strike prices. Each needs its own quote, and few of them trade often. One study found that the spread on the weekly options that US retail investors trade averages 12.6% of the price; see [[a-fair-price-for-a-bet#ch10|chapter 10 of How Can a Bet on the Future Have a Fair Price?]].
 
-A few tenths of a percent look like nothing, until they are repeated. What costs did to the accounts that traded most is told in [[why-markets-go-mad#ch7|chapter 7 of How Long Can a Price Stay Wrong?]]. Trading with borrowed money adds interest and multiplies gains and losses. That belongs to another essay, Leverage and Margin Calls Explained.
+A few tenths of a percent look like nothing, until they are repeated. What costs did to the accounts that traded most is told in [[why-markets-go-mad#ch7|chapter 7 of How Long Can a Price Stay Wrong?]]. Trading with borrowed money adds interest and multiplies gains and losses. See [[how-leverage-cuts-both-ways|Leverage and Margin Calls Explained]].
 
 The lab leaves out the impact of large orders and any small extra charges by brokers or exchanges, such as those for registration and settlement. It gives the cost of one round trip and cannot tell you whether to make it. {.take}
 

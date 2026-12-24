@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2011,
-    "edges": 3489,
+    "nodes": 2018,
+    "edges": 3500,
     "trails": 14,
     "questions": 124,
-    "fragments": 391
+    "fragments": 392
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -2627,6 +2627,161 @@
         "missing-money-capacity-payment",
         "lcoe-capture-price",
         "electricity-markets-frontier-2026"
+      ]
+    },
+    {
+      "concept": "limit-order-book",
+      "page": "supply-demand",
+      "taughtBy": [
+        "supply-demand"
+      ]
+    },
+    {
+      "concept": "limit-order-book",
+      "page": "how-prices-are-chosen",
+      "taughtBy": [
+        "willingness-to-pay-distribution",
+        "product-versioning-menu",
+        "bundling-taste-correlation",
+        "revenue-management-seats",
+        "just-below-pricing",
+        "subscription-inertia",
+        "pricing-frontier"
+      ]
+    },
+    {
+      "concept": "square-root-price-impact",
+      "page": "what-volatility-is",
+      "taughtBy": [
+        "realized-volatility-estimators",
+        "volatility-clustering-garch",
+        "vix-from-option-strip",
+        "variance-risk-premium",
+        "vix-futures-term-structure-roll",
+        "volatility-trading-frontier-2026"
+      ]
+    },
+    {
+      "concept": "call-auction-single-price",
+      "page": "auction-basics",
+      "taughtBy": [
+        "auctions"
+      ]
+    },
+    {
+      "concept": "call-auction-single-price",
+      "page": "supply-demand",
+      "taughtBy": [
+        "supply-demand"
+      ]
+    },
+    {
+      "concept": "adverse-selection-spread",
+      "page": "when-buyers-cant-see-quality",
+      "taughtBy": [
+        "certainty-equivalent-insurance",
+        "lemons-market",
+        "insurance-death-spiral",
+        "deductible-screening",
+        "signaling",
+        "moral-hazard",
+        "credit-rationing",
+        "credit-score",
+        "information-pricing-frontier"
+      ]
+    },
+    {
+      "concept": "adverse-selection-spread",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "adverse-selection-spread",
+      "page": "index-or-active",
+      "taughtBy": [
+        "cap-weighted-index-construction",
+        "return-skewness-bessembinder",
+        "luck-vs-skill-persistence",
+        "etf-creation-redemption-arbitrage",
+        "grossman-stiglitz-passive-equilibrium",
+        "index-or-active-frontier-2026"
+      ]
+    },
+    {
+      "concept": "order-routing-payment-for-order-flow",
+      "page": "how-online-ads-pay-a-page",
+      "taughtBy": [
+        "real-time-bidding",
+        "first-price-bid-shading",
+        "position-auction-gsp",
+        "ad-reserve-price",
+        "publisher-revenue-chain",
+        "ad-tracking-value",
+        "online-ads-frontier"
+      ]
+    },
+    {
+      "concept": "stock-settlement-cycle",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
+      "concept": "stock-settlement-cycle",
+      "page": "what-makes-a-stablecoin-stable",
+      "taughtBy": [
+        "money-hierarchy-settlement",
+        "payment-rails-settlement-finality",
+        "bitcoin-unit-of-account",
+        "stablecoin-peg-reserves",
+        "stablecoin-run-depeg",
+        "cbdc-design",
+        "stablecoin-regulation-2025",
+        "stablecoin-frontier-2026"
+      ]
+    },
+    {
+      "concept": "stock-settlement-cycle",
+      "page": "why-markets-go-mad",
+      "taughtBy": [
+        "bubbles-limits-to-arbitrage",
+        "limits-to-arbitrage",
+        "short-selling-squeeze",
+        "information-cascade-herding",
+        "prospect-theory-loss-aversion",
+        "disposition-effect-overtrading",
+        "reflexivity-price-feedback",
+        "behavioural-finance-frontier-2026"
+      ]
+    },
+    {
+      "concept": "market-structure-disputes-2026",
+      "page": "how-a-crisis-spreads",
+      "taughtBy": [
+        "collateral-haircut-repo",
+        "fire-sales-liquidity-spiral",
+        "procyclical-leverage",
+        "common-holdings-contagion",
+        "contagion-financial-network",
+        "credit-cycle-minsky",
+        "securitisation-shadow-banking",
+        "dash-for-cash-2020",
+        "non-bank-intermediation-leverage"
       ]
     },
     {
@@ -25824,10 +25979,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4255216,
+  "sizeBytes": 4267123,
   "questionsBytes": 173006,
-  "combinedBytes": 4428222,
-  "indexBytes": 79799,
+  "combinedBytes": 4440129,
+  "indexBytes": 80072,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 224237,
@@ -25842,7 +25997,7 @@
     "systems.edges": 145211,
     "systems.questions": 21577,
     "measurement.nodes": 71900,
-    "measurement.edges": 270640,
+    "measurement.edges": 271062,
     "measurement.questions": 30126,
     "matter.nodes": 93680,
     "matter.edges": 111720,
@@ -25856,8 +26011,8 @@
     "computing.nodes": 515757,
     "computing.edges": 491548,
     "computing.questions": 2766,
-    "society.nodes": 421584,
-    "society.edges": 579925,
+    "society.nodes": 426721,
+    "society.edges": 584707,
     "society.questions": 3743,
     "tech.nodes": 85387,
     "tech.edges": 142222,
@@ -25872,7 +26027,7 @@
     "titles.zh.life": 9941,
     "titles.zh.earth": 3591,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 18594,
+    "titles.zh.society": 18858,
     "titles.zh.tech": 4093,
     "titles.en.math": 3935,
     "titles.en.waves": 5105,
@@ -25883,7 +26038,7 @@
     "titles.en.life": 12038,
     "titles.en.earth": 4325,
     "titles.en.computing": 27455,
-    "titles.en.society": 21684,
+    "titles.en.society": 21993,
     "titles.en.tech": 4894
   },
   "titleBytes": {
@@ -25896,7 +26051,7 @@
     "titles.zh.life": 9941,
     "titles.zh.earth": 3591,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 18594,
+    "titles.zh.society": 18858,
     "titles.zh.tech": 4093,
     "titles.en.math": 3935,
     "titles.en.waves": 5105,
@@ -25907,12 +26062,12 @@
     "titles.en.life": 12038,
     "titles.en.earth": 4325,
     "titles.en.computing": 27455,
-    "titles.en.society": 21684,
+    "titles.en.society": 21993,
     "titles.en.tech": 4894
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 107254
+  "upfrontBytes": 107527
 }

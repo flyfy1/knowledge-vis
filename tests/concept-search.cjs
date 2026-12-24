@@ -1812,6 +1812,16 @@ chapters.push(
   ['每日重置', 'inverse etf', LEVER + '#ch6'],
   ['隐含杠杆', 'total return swap', LEVER + '#ch8'],
 );
+// how-a-trade-gets-done (2026-12-24, investment/basics).
+const TRADE = 'investment/basics/how-a-trade-gets-done/';
+chapters.push(
+  ['订单簿是什么', 'market order vs limit order', TRADE + '#ch2'],
+  ['价格冲击', 'market impact cost', TRADE + '#ch4'],
+  ['集合竞价是什么', 'closing auction', TRADE + '#ch5'],
+  ['做市商靠什么赚钱', 'what is the bid-ask spread', TRADE + '#ch6'],
+  ['暗池是什么', 'payment for order flow', TRADE + '#ch7'],
+  ['T+1是什么意思', 'what does t+1 mean', TRADE + '#ch8'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2023,6 +2033,11 @@ for (const q of ['广义相对论', 'general relativity', '广义相对论是什
 for (const q of ['leverage', 'how does leverage work']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === LEVER, `"${q}" opens the page ${LEVER} itself (got ${hit && hit.href})`);
+}
+// how-a-trade-gets-done: the question of the whole page opens the page itself.
+for (const q of ['股票是怎么成交的', 'how the stock market works']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === TRADE, `"${q}" opens the page ${TRADE} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

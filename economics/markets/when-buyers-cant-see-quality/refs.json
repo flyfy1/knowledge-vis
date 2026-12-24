@@ -48,6 +48,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch3.limit",
+   "to": "how-a-trade-gets-done",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch4.p5",
    "to": "veil-of-ignorance",
    "anchor": "step0"
@@ -253,6 +258,15 @@
     {
      "from": "ch7",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-a-trade-gets-done",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch3"
     }
    ]
   },

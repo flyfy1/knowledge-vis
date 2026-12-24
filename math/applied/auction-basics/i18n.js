@@ -153,7 +153,7 @@ const STR = {
     h5t: "赢家诅咒：为什么赢下拍卖反而亏钱？",
     nav5: "赢家诅咒",
     k5: "赢家诅咒",
-    s5e: "如果拍品对每个人价值一样，只是谁都不确定值多少，按自己的估计去报价会怎样？这叫<strong>共同价值</strong>拍卖，例如一块油田的开采权：油量是多少，对每家公司都一样。这里真实价值 V = 50 元（竞拍者不知道），每人拿到一个估计 = V + 误差，误差在 −σ 到 +σ 之间均匀、彼此独立，平均来说没有偏差。规则是第一价格，每人都报「自己的估计 − 压价 s」。报价最高的，就是估计最高、也就是误差最大的那个人：赢下拍卖这件事本身，就在挑选最乐观的人。赢家付的价比真实价值高，就是<strong>赢家诅咒</strong>。上图是最近一场：灰点是各人的估计，橙点是赢家，空心橙圈是他实际付的价。下图累计每场赢家的利润 = V − 付的价。",
+    s5e: "如果拍品对每个人价值一样，只是谁都不确定值多少，按自己的估计去报价会怎样？这叫<strong>共同价值</strong>拍卖，例如一块油田的开采权：油量是多少，对每家公司都一样。这里真实价值 V = 50 元（竞拍者不知道），每人拿到一个估计 = V + 误差，误差在 −σ 到 +σ 之间均匀、彼此独立，平均来说没有偏差。规则是第一价格，每人都报「自己的估计 − 压价 s」。报价最高的，就是估计最高、也就是误差最大的那个人：赢下拍卖这件事本身，就在挑选最乐观的人。赢家付的价比真实价值高，就是<strong>赢家诅咒</strong>。上图是最近一场：灰点是各人的估计，橙点是赢家，空心橙圈是他实际付的价。下图累计每场赢家的利润 = V − 付的价。股市开盘和收盘时，也用一种拍卖定出一个价格，见<a href=\"../../../investment/basics/how-a-trade-gets-done/#ch5\">《股票是怎么成交的》第 5 章</a>。",
     c5: "一场共同价值拍卖与赢家利润分布",
     s5lgEst: "各人的估计",
     s5lgWin: "赢家的估计 → 付的价（空心）",
@@ -200,9 +200,10 @@ const STR = {
     "site.bl.3": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">看不清质量的时候：柠檬市场与保险</a>：<a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.4": "<a href=\"../../../economics/markets/why-a-few-firms-win/\">为什么总是少数几家公司拿走整个市场</a>：<a href=\"../../../economics/markets/why-a-few-firms-win/#ch13\">该文第 13 章</a>",
     "site.bl.5": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.6": "<a href=\"../../calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../../calculus/the-best-under-constraints/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.7": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../society/civics/same-votes-different-winner/#ch10\">该文第 10 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.8": "<a href=\"../../../society/work/how-negotiation-works/\">谈判技巧背后的道理：底线、BATNA 和先开价</a>：<a href=\"../../../society/work/how-negotiation-works/#ch7\">该文第 7 章</a>"
+    "site.bl.6": "<a href=\"../../../investment/basics/how-a-trade-gets-done/\">股票是怎么成交的：订单簿和买卖价差</a>：<a href=\"../../../investment/basics/how-a-trade-gets-done/#ch5\">该文第 5 章</a>",
+    "site.bl.7": "<a href=\"../../calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../../calculus/the-best-under-constraints/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.8": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../society/civics/same-votes-different-winner/#ch10\">该文第 10 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.9": "<a href=\"../../../society/work/how-negotiation-works/\">谈判技巧背后的道理：底线、BATNA 和先开价</a>：<a href=\"../../../society/work/how-negotiation-works/#ch7\">该文第 7 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -356,7 +357,7 @@ const STR = {
     h5t: "The winner’s curse: why does winning so often lose money?",
     nav5: "Winner’s curse",
     k5: "Winner’s curse",
-    s5e: "When the item is worth the same to everyone but nobody knows exactly how much, what happens if you bid on your estimate? This is a <strong>common-value</strong> auction, like drilling rights to an oil field: the oil in the ground is the same for every company. Here the true value is V = 50 (unknown to bidders), and each bidder sees an estimate = V + error, with errors uniform between −σ and +σ, independent of each other, and unbiased on average. The rule is first price and everyone bids “my estimate − shade s”. The highest bid comes from the highest estimate, which is the largest error: winning picks out the most optimistic bidder. When the winner pays more than the true value, that is the <strong>winner’s curse</strong>. The top panel is the latest auction: grey dots are estimates, the orange dot is the winner, the hollow orange ring is what they pay. The bottom panel collects every winner’s profit = V − price paid.",
+    s5e: "When the item is worth the same to everyone but nobody knows exactly how much, what happens if you bid on your estimate? This is a <strong>common-value</strong> auction, like drilling rights to an oil field: the oil in the ground is the same for every company. Here the true value is V = 50 (unknown to bidders), and each bidder sees an estimate = V + error, with errors uniform between −σ and +σ, independent of each other, and unbiased on average. The rule is first price and everyone bids “my estimate − shade s”. The highest bid comes from the highest estimate, which is the largest error: winning picks out the most optimistic bidder. When the winner pays more than the true value, that is the <strong>winner’s curse</strong>. The top panel is the latest auction: grey dots are estimates, the orange dot is the winner, the hollow orange ring is what they pay. The bottom panel collects every winner’s profit = V − price paid. Stock markets open and close with an auction that sets a single price; see <a href=\"../../../investment/basics/how-a-trade-gets-done/#ch5\">How the Stock Market Works, chapter 5</a>.",
     c5: "A common-value auction and the distribution of the winner’s profit",
     s5lgEst: "estimates",
     s5lgWin: "winner’s estimate → price paid (hollow)",
@@ -403,9 +404,10 @@ const STR = {
     "site.bl.3": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">When Buyers Can't See Quality: Lemons and Insurance</a>: <a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.4": "<a href=\"../../../economics/markets/why-a-few-firms-win/\">Why Do a Few Companies End Up Owning Whole Markets?</a>: <a href=\"../../../economics/markets/why-a-few-firms-win/#ch13\">its chapter 13</a>",
     "site.bl.5": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">What a Tonne of Carbon Should Cost</a>: <a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.6": "<a href=\"../../calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../../calculus/the-best-under-constraints/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.7": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../society/civics/same-votes-different-winner/#ch10\">its chapter 10</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.8": "<a href=\"../../../society/work/how-negotiation-works/\">How Negotiation Works: BATNA, First Offers and Fair Splits</a>: <a href=\"../../../society/work/how-negotiation-works/#ch7\">its chapter 7</a>"
+    "site.bl.6": "<a href=\"../../../investment/basics/how-a-trade-gets-done/\">How the Stock Market Works: Order Books and the Bid–Ask Spread</a>: <a href=\"../../../investment/basics/how-a-trade-gets-done/#ch5\">its chapter 5</a>",
+    "site.bl.7": "<a href=\"../../calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../../calculus/the-best-under-constraints/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.8": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../society/civics/same-votes-different-winner/#ch10\">its chapter 10</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.9": "<a href=\"../../../society/work/how-negotiation-works/\">How Negotiation Works: BATNA, First Offers and Fair Splits</a>: <a href=\"../../../society/work/how-negotiation-works/#ch7\">its chapter 7</a>"
   }
 };
 let currentLang = 'en';
