@@ -1,0 +1,278 @@
+{
+  "slug": "how-radar-works",
+  "path": "signal/systems/how-radar-works/",
+  "category": "signal",
+  "subtopic": "systems",
+  "stage": "senior",
+  "title": {
+    "zh": "雷达原理：一声回波怎么说出距离、速度和雨量",
+    "en": "How Does Radar Work? Echoes, Range, Speed and Rain"
+  },
+  "desc": {
+    "zh": "雷达发出一小段无线电波，再听回波：回来得多晚说明多远，音调变了多少说明多快。从雨量雷达、汽车跟车到卫星测地面，六个能动手的模型讲清雷达工作原理和它会错在哪里。",
+    "en": "Radar sends a short burst of radio waves and listens. The delay gives distance, the change in pitch gives speed. Weather, car and satellite radar, with 6 labs."
+  },
+  "tags": [
+    {
+      "zh": "雷达",
+      "en": "Radar"
+    },
+    {
+      "zh": "信号处理",
+      "en": "Signal Processing"
+    },
+    {
+      "zh": "天气",
+      "en": "Weather"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "radar-pulse-ranging",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "脉冲测距：等回波，算距离",
+        "en": "Pulse ranging: time the echo, get the distance"
+      },
+      "desc": {
+        "zh": "无线电一微秒来回走 150 米；雷达一小时只发射几秒，其余时间都在听。机场的二次雷达靠飞机上的应答机回答。",
+        "en": "Radio covers 150 m there and back in a microsecond. A radar sends for seconds in an hour and listens the rest. Secondary radar at airports relies on the aircraft’s transponder."
+      },
+      "aliases": {
+        "zh": [
+          "脉冲雷达",
+          "雷达怎么测距离",
+          "雷达测距原理",
+          "一次雷达和二次雷达",
+          "空管雷达"
+        ],
+        "en": [
+          "pulse radar",
+          "how does radar measure distance",
+          "primary and secondary radar",
+          "air traffic control radar"
+        ]
+      },
+      "relatedPages": [
+        "sound-waves",
+        "what-travels-through-empty-space",
+        "how-gps-finds-you"
+      ]
+    },
+    {
+      "id": "radar-equation-fourth-power",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "雷达方程和四次方定律",
+        "en": "The radar equation and the fourth-power law"
+      },
+      "desc": {
+        "zh": "波去和回各摊开一次，小目标的回波随距离四次方减弱，填满波束的雨是二次方；多个脉冲相加能把弱回波捞出来。",
+        "en": "Waves spread out each way, so a small target’s echo falls with the fourth power of distance, rain that fills the beam with the second. Adding many pulses recovers weak echoes."
+      },
+      "aliases": {
+        "zh": [
+          "雷达方程",
+          "四次方定律 雷达",
+          "雷达截面",
+          "雷达散射截面",
+          "脉冲积累",
+          "雷达能看多远"
+        ],
+        "en": [
+          "radar equation",
+          "radar range equation",
+          "radar cross section",
+          "pulse integration",
+          "how far can radar see"
+        ]
+      },
+      "relatedPages": [
+        "what-travels-through-empty-space",
+        "signal-detection",
+        "how-gps-finds-you"
+      ]
+    },
+    {
+      "id": "pulse-compression-chirp",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "扫频脉冲、脉冲压缩和调频连续波",
+        "en": "Swept pulses, pulse compression and FMCW"
+      },
+      "desc": {
+        "zh": "分辨率等于光速除以两倍带宽；扫频让长脉冲又响亮又分得细，汽车雷达用的是连续的扫频波。",
+        "en": "Resolution is the speed of light over twice the bandwidth. Sweeping the frequency makes a long pulse both loud and sharp; car radar uses a continuous sweep."
+      },
+      "aliases": {
+        "zh": [
+          "脉冲压缩",
+          "线性调频脉冲",
+          "雷达距离分辨率",
+          "匹配滤波",
+          "调频连续波",
+          "毫米波雷达",
+          "毫米波雷达原理",
+          "汽车雷达"
+        ],
+        "en": [
+          "pulse compression",
+          "chirp radar",
+          "radar range resolution",
+          "matched filter",
+          "FMCW radar",
+          "automotive radar",
+          "how does radar work in cars",
+          "adaptive cruise control radar"
+        ]
+      },
+      "relatedPages": [
+        "convolution",
+        "fourier",
+        "sound-waves"
+      ]
+    },
+    {
+      "id": "range-velocity-ambiguity",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "看得远还是测得快：多普勒两难",
+        "en": "Far or fast: the Doppler dilemma"
+      },
+      "desc": {
+        "zh": "一种脉冲频率下，最远距离乘最快速度等于光速乘波长除以 8；超出的部分被折叠，显示成错的距离或速度。",
+        "en": "At one pulse rate, greatest range times greatest speed equals the speed of light times wavelength over 8. Anything beyond folds back to a wrong distance or speed."
+      },
+      "aliases": {
+        "zh": [
+          "多普勒两难",
+          "多普勒雷达",
+          "多普勒雷达工作原理",
+          "距离模糊",
+          "速度模糊",
+          "脉冲重复频率"
+        ],
+        "en": [
+          "Doppler dilemma",
+          "Doppler radar",
+          "how does Doppler radar work",
+          "range folding",
+          "velocity aliasing",
+          "pulse repetition frequency"
+        ]
+      },
+      "relatedPages": [
+        "doppler-effect",
+        "sampling",
+        "how-weather-is-forecast"
+      ]
+    },
+    {
+      "id": "radar-rain-rate",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "天气雷达怎么估雨量，波束为什么越远越高",
+        "en": "How weather radar estimates rain, and why the beam climbs"
+      },
+      "desc": {
+        "zh": "回波随雨滴直径的六次方增长，同一 dBZ 可以差几倍的雨；地面弯曲，远处的波束从低云上方掠过。",
+        "en": "Echoes grow with the sixth power of drop diameter, so one dBZ can mean very different rain; the Earth curves, and far away the beam passes over low clouds."
+      },
+      "aliases": {
+        "zh": [
+          "天气雷达",
+          "气象雷达",
+          "雨量雷达",
+          "dBZ",
+          "雷达反射率",
+          "雷达估测降水",
+          "亮带",
+          "天气雷达图怎么看"
+        ],
+        "en": [
+          "weather radar",
+          "how does weather radar work",
+          "dBZ",
+          "radar reflectivity",
+          "Z-R relationship",
+          "Marshall-Palmer",
+          "bright band",
+          "radar beam height",
+          "how to read weather radar"
+        ]
+      },
+      "relatedPages": [
+        "how-weather-is-forecast",
+        "water-cycle"
+      ]
+    },
+    {
+      "id": "insar-ground-motion",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "合成孔径雷达和 InSAR：从太空量地面移动",
+        "en": "Synthetic aperture radar and InSAR: measuring ground movement from space"
+      },
+      "desc": {
+        "zh": "沿途的回波拼成一根长天线；两次拍摄的相位差每转一圈，地面沿视线移动半个波长。附真实的里奇克莱斯特地震干涉图。",
+        "en": "Echoes along the flight make one long antenna; each full turn of phase between two pictures is half a wavelength of movement along the line of sight. With real data from the Ridgecrest earthquakes."
+      },
+      "aliases": {
+        "zh": [
+          "合成孔径雷达",
+          "SAR 卫星",
+          "InSAR",
+          "干涉图",
+          "雷达干涉测量",
+          "哨兵一号",
+          "地面沉降监测"
+        ],
+        "en": [
+          "synthetic aperture radar",
+          "SAR satellite",
+          "InSAR",
+          "interferogram",
+          "Sentinel-1",
+          "ground deformation from satellite"
+        ]
+      },
+      "relatedPages": [
+        "plate-tectonics",
+        "seismic-waves",
+        "interference"
+      ]
+    },
+    {
+      "id": "radar-frontier",
+      "anchor": "#ch11",
+      "title": {
+        "zh": "雷达的前沿：相控阵、新卫星、通感一体（2026）",
+        "en": "The radar frontier: phased arrays, new satellites, sensing networks (2026)"
+      },
+      "desc": {
+        "zh": "相控阵天气雷达一分钟内扫完天空，仍在试验；哨兵 1D 和 NISAR 已提供数据；6G 框架把感知列为用途，效果和隐私都未定。",
+        "en": "Phased-array weather radar scans the sky in under a minute and is still on trial; Sentinel-1D and NISAR now deliver data; the 6G framework lists sensing, with performance and privacy still open."
+      },
+      "aliases": {
+        "zh": [
+          "相控阵雷达",
+          "相控阵天气雷达",
+          "通感一体化"
+        ],
+        "en": [
+          "phased array radar",
+          "phased array weather radar",
+          "integrated sensing and communication"
+        ]
+      },
+      "relatedPages": [
+        "what-travels-through-empty-space",
+        "how-weather-is-forecast"
+      ]
+    }
+  ]
+}

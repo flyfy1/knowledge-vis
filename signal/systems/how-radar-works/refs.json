@@ -1,0 +1,137 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-radar-works",
+ "refs": [
+  {
+   "from": "ch1.p1",
+   "to": "sound-waves",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "what-travels-through-empty-space",
+   "anchor": "ch11"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "what-travels-through-empty-space",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "signal-detection",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "how-gps-finds-you",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "convolution",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "frequency-response",
+   "anchor": null
+  },
+  {
+   "from": "ch5.p1",
+   "to": "doppler-effect",
+   "anchor": "step7"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "sampling",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch6.p7",
+   "to": "how-weather-is-forecast",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "fourier",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch7.p7",
+   "to": "how-we-see-inside-the-body",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch8.l5",
+   "to": "plate-tectonics",
+   "anchor": null
+  },
+  {
+   "from": "ch10.p2",
+   "to": "what-travels-through-empty-space",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch11.p1",
+   "to": "what-travels-through-empty-space",
+   "anchor": "ch11"
+  },
+  {
+   "from": "ch11.p1",
+   "to": "how-noise-cancelling-works",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch11.p2",
+   "to": "how-hurricanes-form",
+   "anchor": "ch9"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "sound-waves",
+  "what-travels-through-empty-space",
+  "how-gps-finds-you",
+  "signal-detection",
+  "convolution",
+  "fourier",
+  "doppler-effect",
+  "sampling",
+  "how-weather-is-forecast",
+  "water-cycle",
+  "plate-tectonics",
+  "seismic-waves",
+  "interference"
+ ],
+ "bindings": [
+  "ch1.us",
+  "ch2.reach",
+  "ch2.reach16",
+  "ch2.one",
+  "ch2.dwell",
+  "ch3.p64",
+  "ch4.r5",
+  "ch4.nws",
+  "ch5.lowr",
+  "ch5.lowv",
+  "ch5.highr",
+  "ch5.highv",
+  "ch6.a40",
+  "ch6.b40",
+  "ch6.c40",
+  "ch6.a50",
+  "ch6.b50",
+  "ch6.c50",
+  "ch6.h100",
+  "ch6.h200",
+  "ch7.tone",
+  "ch7.res",
+  "ch7.lam",
+  "ch7.v",
+  "ch8.real",
+  "ch8.half",
+  "ch8.n",
+  "ch8.mm"
+ ]
+}
