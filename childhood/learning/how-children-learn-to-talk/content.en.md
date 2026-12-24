@@ -197,7 +197,7 @@ The model's "difficulty" is abstract; a large part of real difficulty is simply 
 
 On this model an "early" or "late" word spurt is not a switch that flips sooner or later but a faster or slower build-up; a child who says little at 18 months has not "failed to click". How big the differences between children of the same age are is the subject of Chapter 4.
 
-The model has one average child; every word gains exposure at the same rate and words do not help one another. In real children common words get more exposure, words already known help with new ones ("this is a red ball"), and longer sentences speed word learning. And the top of the curve flattens partly because the form has only 680 words, not because the child stops. McMurray's model shows that "acceleration needs no special mechanism", not that "children have no new learning strategies". {.take}
+The model has one average child; every word gains exposure at the same rate and words do not help one another. In real children common words get more exposure, words already known help with new ones ("this is a red ball"), and longer sentences speed word learning. And the top of the curve flattens partly because the form has only 680 words, not because the child stops. McMurray's model shows that "acceleration needs no special mechanism", not that "children have no new learning strategies". For whether things remembered before the first words can be told later, see [[why-we-cannot-remember-being-babies#ch6|Why Can’t We Remember Being Babies?, chapter 6]]. {.take}
 
 ## How Much Variation Is Normal? {#ch4}
 

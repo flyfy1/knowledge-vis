@@ -491,6 +491,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-the-turing-test-shows",
   "which-came-first-chicken-or-egg",
   "how-vinyl-records-work",
+  "why-we-cannot-remember-being-babies",
   "scarcity-moves"
 ];
 
@@ -2595,6 +2596,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一个两三岁的孩子为了一块切错的面包哭二十分钟，是脾气坏，还是这个年纪的脑子本来就这样运转？这篇从一次发脾气的常见形状讲起：怒气在开头最高、委屈一直拖到最后，大多数只有几分钟但尾巴很长；再看情绪调节怎样从靠大人慢慢变成靠自己、静止脸实验、失配与修复、天生的气质、大人的回应方式，五个可以动手的模型，最后是哪些说法站住了、前沿在哪，以及在家里这意味着什么。", en: "A two-year-old cries for twenty minutes because the bread was cut the wrong way. Is that a bad temper, or simply how a mind that age works? This essay starts from the typical shape of a tantrum: anger peaks at the start, distress lasts to the end, and most are over in minutes but the tail is long. Then how regulating emotion moves from the adult to the child, the still-face experiment, mismatch and repair, inborn temperament and how adults respond, with five hands-on models; then which popular claims held up, the research frontier, and what it means at home." },
     tags: [{ zh: "儿童发展", en: "Child Development" }, { zh: "情绪", en: "Emotion" }, { zh: "养育", en: "Parenting" }, { zh: "长文", en: "Long-form Essay" }],
     category: "childhood", subtopic: "mind", stage: "senior", status: "live", path: "childhood/mind/why-children-melt-down/", created: "2026-12-10"
+  },
+  {
+    slug: "why-we-cannot-remember-being-babies",
+    title: { zh: "为什么人不记得三岁以前的事？", en: "Why Can't We Remember Being Babies? Childhood Amnesia Explained" },
+    desc: { zh: "为什么不记得三岁以前的事？婴儿其实会记，小孩也记得去年的事，可是三岁时的事，到八九岁大半讲不出来了。这篇讲最早的记忆是几岁、怎么量、海马体在做什么、语言和文化的影响，以及记忆是没了还是找不到了。五个可以动手的模型。", en: "Why can't we remember being a baby? Babies do form memories, and small children recall last year. When recall fades, why, and what is still unknown." },
+    tags: [{ zh: "儿童发展", en: "Child Development" }, { zh: "记忆", en: "Memory" }, { zh: "大脑", en: "Brain" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "childhood", subtopic: "mind", stage: "senior", status: "live", path: "childhood/mind/why-we-cannot-remember-being-babies/", created: "2026-12-24"
   },
   {
     slug: "discipline-that-works",

@@ -1,6 +1,13 @@
 {
   "slug": "why-we-cannot-remember-being-babies",
   "kind": "essay",
+  "status": "live",
+  "tags": [
+    { "zh": "儿童发展", "en": "Child Development" },
+    { "zh": "记忆", "en": "Memory" },
+    { "zh": "大脑", "en": "Brain" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "created": "2026-12-24",
   "category": "childhood",
   "subtopic": "mind",

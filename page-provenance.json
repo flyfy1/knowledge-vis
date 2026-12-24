@@ -6685,6 +6685,21 @@
       "path": "arts/music/how-vinyl-records-work/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-we-cannot-remember-being-babies": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-we-cannot-remember-being-babies-20261224",
+      "kind": "original",
+      "sourceRevision": "7e0fb11f6e49a862e214c0efc64b771b2cb3fc0e",
+      "previousSourceRevision": "7e0fb11f6e49a862e214c0efc64b771b2cb3fc0e",
+      "scope": {
+        "zh": "整篇长文从零编写：人最早的记忆是几岁？；婴儿有记忆吗？；小孩记得去年的事吗？；三岁以前的记忆是什么时候丢的？；小时候，大脑里的海马体在做什么？；不会说话的时候，能存下一件事吗？；为什么有些文化里的人记得更早？；你的最早记忆，是真的记得还是听来的？；早年的记忆是没了，还是找不到了？；截至 2026 年 12 月，科学家还在争什么？；怎样帮孩子留住今天？",
+        "en": "Whole essay written from scratch: How old are our earliest memories?; Do babies have memories?; Can small children remember last year?; At what age do we lose our baby memories?; What is the hippocampus doing in early childhood?; Can you remember something from before you could talk?; Why do people in some cultures remember earlier?; Do you really remember it, or were you told?; Are baby memories gone, or just out of reach?; What do scientists still disagree about? (December 2026); How can you help a child hold on to today?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "childhood/mind/why-we-cannot-remember-being-babies/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {
