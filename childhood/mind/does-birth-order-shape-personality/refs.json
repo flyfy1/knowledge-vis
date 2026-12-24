@@ -1,0 +1,101 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "does-birth-order-shape-personality",
+ "refs": [
+  {
+   "from": "ch2.p4",
+   "to": "why-we-believe-wrong-things",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "why-we-believe-wrong-things",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch4.p6",
+   "to": "numbers-lie",
+   "anchor": "c5"
+  },
+  {
+   "from": "ch5.p1",
+   "to": "what-tests-measure",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "discipline-that-works",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "what-tests-measure",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch6.p8",
+   "to": "what-tests-measure",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch7.r1",
+   "to": "how-genes-become-traits",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "why-fewer-babies",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "how-science-decides",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch10.n2",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch6"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "what-tests-measure",
+  "discipline-that-works",
+  "how-we-know-what-causes-what",
+  "numbers-lie",
+  "why-fewer-babies",
+  "how-science-decides"
+ ],
+ "bindings": [
+  "ch2.all",
+  "ch2.half",
+  "ch2.one",
+  "ch3.kid",
+  "ch3.old",
+  "ch4.pool",
+  "ch4.raw",
+  "ch4.same",
+  "ch4.f2",
+  "ch4.f3",
+  "ch4.f4",
+  "ch5.r02",
+  "ch5.same",
+  "ch5.only",
+  "ch5.six",
+  "ch5.swe",
+  "ch5.b10",
+  "ch5.b36",
+  "ch6.ov",
+  "ch6.gap",
+  "ch6.str",
+  "ch6.sib",
+  "ch6.pgap",
+  "ch6.pair"
+ ]
+}

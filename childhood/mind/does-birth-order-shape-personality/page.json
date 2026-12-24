@@ -1,0 +1,59 @@
+{
+  "slug": "does-birth-order-shape-personality",
+  "kind": "essay",
+  "created": "2026-12-24",
+  "category": "childhood",
+  "subtopic": "mind",
+  "stage": "senior",
+  "path": "childhood/mind/does-birth-order-shape-personality/",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224a",
+  "dynamicKeys": {
+    "ch2.say": [
+      "half",
+      "all",
+      "one"
+    ],
+    "ch3.say": [
+      "day",
+      "flat",
+      "age"
+    ],
+    "ch4.say": [
+      "pool",
+      "low",
+      "home",
+      "none"
+    ],
+    "ch5.say": [
+      "start",
+      "run",
+      "rule"
+    ],
+    "ch5.r": [
+      "ok",
+      "no"
+    ],
+    "ch5.p": [
+      "first",
+      "later"
+    ],
+    "ch5.tr": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e"
+    ],
+    "ch6.say": [
+      "zero",
+      "gap"
+    ]
+  }
+}
