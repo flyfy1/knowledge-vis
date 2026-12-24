@@ -132,7 +132,7 @@ swap1: "Crossing over"
 reroll1: "New line-up and crossover points"
 :::
 
-What to watch: under “Meiosis”, drag the stage from 0 to 8 and follow the green line: it halves at stage 5 (end of division I), doubles briefly at stage 7 as the chromatids part, and is back at 3 once the cells have split. The orange line doubles at stage 1 and halves at stages 5 and 8. Then switch “Crossing over” off and see how many kinds of gamete there are at the end. Switch to “Mitosis”: the green line doubles at anaphase, then returns to 6. {#s1hint .hint i18n=text}
+What to watch: under “Meiosis”, drag the stage from 0 to 8 and follow the green line: it halves at stage 5 (end of division I), doubles briefly at stage 7 as the chromatids part, and is back at 3 once the cells have split. The orange line doubles at stage 1 and halves at stages 5 and 8. Then switch “Crossing over” off and see how many kinds of gamete there are at the end. Switch to “Compare: mitosis”: the green line doubles at anaphase, then returns to 6. {#s1hint .hint i18n=text}
 
 ::: strings
 s1readout: "{mode} · stage {s} “{name}”: cells: {cells}; in each cell: {chr} chromosomes, {dna} DNA molecules."
@@ -175,7 +175,7 @@ x4t1r6b: "usually all different (identical in twos if no crossing over)"
 x4t1r6c: "identical to each other and to the parent cell"
 :::
 
-The comparison follows <a class="xlink" href="https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis" rel="noopener">OpenStax</a>. Switch the animation above to “Mitosis” to see its chromosome number end where it began, at 6. For the cell around it all, see [[cell-structure|cell structure]]. {#x4p2 .explain}
+The comparison follows <a class="xlink" href="https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis" rel="noopener">OpenStax</a>. Switch the animation above to “Compare: mitosis” to see its chromosome number end where it began, at 6. For the cell around it all, see [[cell-structure|cell structure]]. {#x4p2 .explain}
 
 ## Independent assortment: how many kinds of gamete? {#step2 h2=h2t pre=1}
 
@@ -240,9 +240,8 @@ clear3: "Clear"
 ::: strings
 s3readout: "Distance {d}: meioses: {runs}; gametes: {total}, of which AB {AB}, ab {ab}, Ab {Ab}, aB {aB}. Measured recombination frequency {rf}%, theory {exp}%."
 s3empty: "Distance {d}: theory says recombination frequency = distance ÷ 2 = {exp}%. Press “Run 1 meiosis” to see where a swap lands."
-s3last: "Latest crossover at {c}: {where}"
-s3between: "between A and B, so 2 recombinant gametes."
-s3outside: "not between A and B, so all 4 gametes are parental."
+s3between: "The latest crossover fell between A and B, so 2 gametes are recombinant."
+s3outside: "The latest crossover did not fall between A and B, so all 4 gametes are parental."
 s3hint: "What to watch: at the default distance press “Run 100 more” and see the dot land near the line. Then measure a short and a long distance. Even at the largest distance the frequency only gets close to {max}%, because each swap involves just half of the chromatids."
 :::
 
@@ -276,6 +275,7 @@ clear4: "Clear"
 What to watch: with n = 23 press “200 more pairs” a few times; the spread piles up around 50%. Drag n down to 2: the spread is wide, and siblings matching on all 4 is no longer rare. The more pairs, the more reliably the share sits near one half. {#s4hint .hint i18n=text}
 
 ::: strings
+s4one: "This pair shares {k}/{two} chromosomes ({pct}%). One pair says little about the spread; make more. Theory: 50%, with a standard deviation of {sdT} points. The chance that all {two} match is 1/2{ts} = 1/{inv}."
 s4readout: "The latest pair shares {k}/{two} chromosomes ({pct}%). Pairs so far: {runs}; their mean is {mean}% with a standard deviation of {sd} points (theory: 50% and {sdT} points). The chance that all {two} match is 1/2{ts} = 1/{inv}."
 s4empty: "n = {n}: on average siblings share 50%, standard deviation {sdT} points; the chance that all {two} match is 1/{inv}. Press “One pair of siblings”."
 :::
