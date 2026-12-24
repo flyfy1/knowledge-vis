@@ -12,6 +12,8 @@ for (const c of dirs(root)) for (const s of dirs(c)) for (const d of dirs(s)) {
   for (const k in tags) if (tags[k].includes('p') && tags[k].some(x => /^(span|button|option|label)$/.test(x))) bad.push(`${path.relative(root, d)} ${k}: used for ${tags[k].join(' and ')}`);
   for (const l of ['en', 'zh']) for (const line of fs.readFileSync(path.join(d, `content.${l}.md`), 'utf8').split('\n')) {
     const k = (line.match(/\{#([\w-]+)[^}]*\}\s*$/) || line.match(/^([\w-]+): /) || [])[1];
+    // the build turns only [[slug|text]] into a link; [text](https://...) reaches the reader as it is
+    if (/\]\(https?:\/\//.test(line)) bad.push(`${path.relative(root, d)} ${l}: Markdown link, write <a href="..." rel="noopener">: ${line.slice(0, 90)}`);
     if (k && keys.has(k) && RAW.some(r => r.test(line))) bad.push(`${path.relative(root, d)} ${l} ${k}: ${line.slice(0, 90)}`);
   }
 }

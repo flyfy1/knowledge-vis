@@ -495,7 +495,7 @@ x: 28 days
 
 **Diagnosis rests on other measurements.** The American Heart Association says cuffless devices should not be used at this time to treat high blood pressure. The more direct tests are an upper-arm cuff for blood pressure and an ECG for rhythm.
 
-**What makes palpitations an emergency is the symptoms, not the watch.** The UK's National Health Service (NHS), on its [page on heart palpitations](https://www.nhs.uk/symptoms/heart-palpitations/) (reviewed 17 March 2026), does not mention watches. It calls them “usually harmless”, but says to call 999 or go to A&E if you have them now and “they do not go away or you also have any of these symptoms”: “chest pain”; “shortness of breath”; “feeling faint or fainting”. Emergency numbers: 911 in the US, 999 in the UK, 112 in the EU, 120 in mainland China. {#p5}
+**What makes palpitations an emergency is the symptoms, not the watch.** The UK's National Health Service (NHS), on its <a href="https://www.nhs.uk/symptoms/heart-palpitations/" rel="noopener">page on heart palpitations</a> (reviewed 17 March 2026), does not mention watches. It calls them “usually harmless”, but says to call 999 or go to A&E if you have them now and “they do not go away or you also have any of these symptoms”: “chest pain”; “shortness of breath”; “feeling faint or fainting”. Emergency numbers: 911 in the US, 999 in the UK, 112 in the EU, 120 in mainland China. {#p5}
 
 Apple's own page says the watch is not constantly checking, that **no alert does not mean no AFib, and that it cannot detect heart attacks**. {.take}
 
