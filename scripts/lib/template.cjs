@@ -584,8 +584,18 @@ const OWN_FILE = /\b(src|href)="(?!https?:|data:|mailto:|\/|\.\.\/)([^"?#]+\.(?:
 function cacheKeyFor(body) {
   return require('crypto').createHash('sha256').update(body).digest('hex').slice(0, 8);
 }
+/* page-provenance.css lives at the repo root and every page links it with ../ steps, so OWN_FILE skips it and
+   411 of the 425 pages that load it had no key at all. It is hashed here, from the root file's bytes. */
+const ROOT_SHARED = /\bhref="((?:\.\.\/)+)(page-provenance\.css)(?:\?[^"]*)?"/g;
+function keyRootShared(html) {
+  const f = path.join(REPO_ROOT, 'page-provenance.css');
+  if (!fs.existsSync(f)) return html;
+  const v = cacheKeyFor(fs.readFileSync(f));
+  return html.replace(ROOT_SHARED, (all, up, file) => `href="${up}${file}?v=${v}"`);
+}
 function keyOwnFiles(dir, html, outputs) {
   const seen = new Map();
+  html = keyRootShared(html);
   return html.replace(OWN_FILE, (all, attr, file) => {
     if (!seen.has(file)) {
       let body = outputs && Object.prototype.hasOwnProperty.call(outputs, file) ? outputs[file] : null;

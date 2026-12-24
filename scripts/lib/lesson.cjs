@@ -793,7 +793,10 @@ function convertLesson(dir, opts = {}) {
   if (!res.errors.length) {
     // Cache keys aside: the build writes the ?v= of a page's own files from their content (template.cjs
     // keyOwnFiles, specs/site-template.md 「缓存键」), so a converted lesson's own scripts get new keys once.
-    const noKeys = s => s.replace(/(src|href)="([^"\/:?#]+\.(?:js|mjs|css))\?v=[^"&]*/g, '$1="$2?v=');
+    const noKeys = s => s.replace(/(src|href)="([^"\/:?#]+\.(?:js|mjs|css))\?v=[^"&]*/g, '$1="$2?v=')
+      // page-provenance.css gets its key for the first time here, so a live page may have no query at all:
+      // drop the whole query on both sides (scripts/lib/template.cjs keyRootShared).
+      .replace(/(href)="((?:\.\.\/)+page-provenance\.css)(?:\?v=[^"&]*)?/g, '$1="$2');
     const a = noKeys(res.outputs['index.html']), Hk = noKeys(H);
     if (a !== Hk) {
       const i = [...a].findIndex((c, j) => c !== Hk[j]);

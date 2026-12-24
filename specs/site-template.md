@@ -291,7 +291,13 @@ editions under `variants/claude-code/`, the LeetCode lane (whose own publisher w
 the two atlases, `demos/scarcity-moves/` and the unregistered drafts — must carry a key of some form, in whatever
 form its builder uses; those keys were written once, from the files' content, on 2026-12-24, and their author
 keeps them. Shared files (`../../../site-nav.js`, `search/concept-search.js`, …) keep the key their own builder
-gives them; `i18n.shell.js` and `page.css` carry none, which is a gap this check does not cover.
+gives them. `page-provenance.css` sits at the repo root and every page links it with `../` steps, which the
+own-file pattern skips, so 411 of the 425 pages that load it carried no key at all (measured 2026-12-24, on the
+built pages and live). `keyRootShared` in `scripts/lib/template.cjs` now hashes it from the root file, and
+`tests/cache-keys.cjs` checks that key exactly on every page this build owns, by presence elsewhere. (An
+earlier version of this paragraph named `i18n.shell.js` and `page.css` as the unkeyed files. That was wrong:
+`i18n.shell.js` is a build source, named in the GENERATED comment of 184 pages and loaded by none, and no page
+loads a `page.css` either — the layout inlines it.)
 
 Why: an address without a key is kept by Cloudflare and by browsers for hours. On 2026-12-24 the live
 `chemistry/matter/molecules-atoms/` threw `Cannot read properties of undefined` in Chinese, because the edge still
