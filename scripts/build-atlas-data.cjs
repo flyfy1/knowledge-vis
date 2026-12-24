@@ -710,21 +710,21 @@ if (indexJS !== null) {
   if (report.upfrontBytes > UPFRONT_LIMIT) { console.log(`ERROR: atlas-index.js + the largest region title file exceed the ${UPFRONT_LIMIT}-byte up-front limit (${report.upfrontBytes} bytes).`); gateFailed = true; }
 }
 if (args.has('--bump-versions') && !graphArg) {
-  // SGT date (repo convention) + per-file short sha of the last commit that
-  // touched each referenced file, so re-running the bump is stable AND a
-  // change to app.js alone still invalidates its cache key (a single shared
-  // sha missed the P1 app.js change: data.js was untouched, so its sha did
-  // not move and browsers kept the stale app.js).
-  const date = new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10).replace(/-/g, '');
-  const lastSha = (f) => {
-    try { return execSync(`git log -1 --format=%h -- ${f}`, { cwd: root }).toString().trim(); } catch (_) {}
-    try { return execSync('git rev-parse --short HEAD', { cwd: root }).toString().trim(); } catch (_) {}
-    return '';
+  // The key of each referenced file is the first eight hex digits of the sha-256 of that file, the same
+  // key scripts/lib/template.cjs writes for a built page (specs/site-template.md 「缓存键」) and the same
+  // one tests/cache-keys.cjs expects. The same content always gives the same key, so re-running the bump
+  // changes nothing, a change to app.js alone still invalidates app.js, and no date or commit is needed.
+  // (Before 2026-12-24 this was an SGT date plus the short sha of the last commit touching each file,
+  // which went stale whenever a file changed without a commit of its own.)
+  const vOf = (f) => {
+    const p = path.join(root, f);
+    if (!fs.existsSync(p)) return '';
+    return require('node:crypto').createHash('sha256').update(fs.readFileSync(p)).digest('hex').slice(0, 8);
   };
-  const vData = `${date}-${lastSha('atlas/data.js')}`;
-  const vApp = `${date}-${lastSha('atlas/app.js')}`;
-  const vQuestions = `${date}-${lastSha('atlas/questions.js')}`;
-  const vIndex = `${date}-${lastSha('atlas/atlas-index.js')}`;
+  const vData = vOf('atlas/data.js');
+  const vApp = vOf('atlas/app.js');
+  const vQuestions = vOf('atlas/questions.js');
+  const vIndex = vOf('atlas/atlas-index.js');
   for (const htmlFile of [path.join(root, 'atlas', 'index.html')]) {
     if (!fs.existsSync(htmlFile)) continue;
     let html = fs.readFileSync(htmlFile, 'utf8');

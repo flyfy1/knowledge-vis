@@ -145,7 +145,11 @@ def main():
                  ('tests/page-provenance-core.cjs',), ('tests/google-analytics.cjs',), ('tests/site-meta.cjs',),
                  ('tests/seo.cjs',), ('tests/lang-pages.cjs',), ('tests/offline.cjs',), ('tests/family-bar.cjs',),
                  ('tests/reader-core.cjs',), ('tests/reader-anchor.cjs',),
-                 ('tests/framed.cjs',), ('tests/markdown-sources.cjs',), ('tests/head-tags.cjs',)]:
+                 ('tests/framed.cjs',), ('tests/markdown-sources.cjs',), ('tests/head-tags.cjs',),
+                 # Every file a page loads from its own folder carries ?v=<content key> (specs/site-template.md
+                 # 「缓存键」). Without one, the edge pairs an old script with a new table: molecules-atoms threw
+                 # a script error in Chinese on 2026-12-24 for four hours.
+                 ('tests/cache-keys.cjs',)]:
         run('node', *args)
     # Home page data (specs/home.md): a warning, never a stop. A registration that did not re-run build-home.cjs still
     # publishes; the home page then shows the fallback picture for the new page and slightly older map numbers.

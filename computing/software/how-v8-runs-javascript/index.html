@@ -560,10 +560,10 @@ Promise.resolve(total).then(v =&gt; console.log(v));</pre>
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>宿主机实测版本：Node.js v26.12.1 内置 <strong>V8 14.6.202.34-node.40</strong>（macOS arm64，2026 年 11 月 21 日运行 <code>--help --v8-options</code>、<code>--allow-natives-syntax</code>、<code>--print-bytecode</code>、<code>--trace-opt</code>、<code>--trace-deopt</code>、<code>--trace-gc</code> 与 <code>v8.getHeapStatistics()</code> 核对）。编译器与运行时公开技术说明：V8 官方博客 <em>Ignition: An Interpreter for V8</em>（2016）、<em>Pointer Compression in V8</em>（2020）、<em>Sparkplug — a non-optimizing JavaScript compiler</em>（2021）、<em>Maglev — V8's Fastest Optimizing JIT</em>（2023）、<em>The V8 Sandbox</em>（2024-04-04）、<em>Land ahoy: leaving the Sea of Nodes</em>（2025）、<em>JavaScript Promise Integration (JSPI)</em>；Orinoco 垃圾回收设计文档（v8.dev/blog/trash-talk）；ECMA-262 规范（Jobs and HostEnqueuePromiseJob）与 Node.js / libuv 事件循环文档。</p><p><strong>模型。</strong>页面不加载外部库也不内嵌 V8。第 1–9 章的管线阶梯、标签字编码、隐藏类转换树、内联缓存状态机、Ignition 反汇编字节码步进、去优化轨迹、ElementsKind 单向格、Orinoco 分代水位与事件循环接缝全部在 <code>models.js</code> 里重写；仓库内的 <code>tools/crosscheck.cjs</code> 直接调起 <code>/opt/homebrew/bin/node</code> 验证了 47 项真实行为边界与调试输出并记录在 <code>BRIEF.md</code>。第 1、4、7 章里的单次纳秒延迟是在宿主机 Apple arm64 上测得的基准，仅用作可观测的参数默认值。这篇文章由 Antigravity 编写。</p></div></footer>
 
-<script src="models.js?v=20261223a"></script>
-<script src="copy.zh.js?v=20261223a"></script>
-<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
-<script src="app.js?v=20261223a"></script>
+<script src="models.js?v=fe2a48e7"></script>
+<script src="copy.zh.js?v=a9d28fbf"></script>
+<script src="copy.en.js?v=dce0903f" onerror="void 0"></script>
+<script src="app.js?v=210b274b"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>
 </html>
