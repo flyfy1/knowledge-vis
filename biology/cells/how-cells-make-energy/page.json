@@ -1,0 +1,35 @@
+{
+  "slug": "how-cells-make-energy",
+  "kind": "essay",
+  "created": "2026-12-24",
+  "category": "biology",
+  "subtopic": "cells",
+  "stage": "senior",
+  "path": "biology/cells/how-cells-make-energy/",
+  "tags": [
+    { "zh": "细胞呼吸", "en": "Cellular Respiration" },
+    { "zh": "线粒体", "en": "Mitochondria" },
+    { "zh": "生物化学", "en": "Biochemistry" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成，没有医生审阅过；数字逐条查过来源（部分只读到摘要或转述，见 BRIEF.md），模型拿已发表的数值检验过。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; no doctor has reviewed it. Figures were checked against sources (some only in abstract or second-hand, see BRIEF.md) and the models were tested against published values."
+  },
+  "dynamicKeys": {
+    "u": ["pct", "mv", "kj", "kjg", "times"],
+    "ch5.say": ["back", "even", "make", "high", "bath"],
+    "ch6.say": ["zero", "make", "split"],
+    "ch6.btn": ["run", "pause"],
+    "ch7.say": ["old", "book", "ring8", "leak"],
+    "ch7.route": ["full", "cheap"],
+    "ch7.cv": ["glyc2", "cycle2", "eGlyc", "eLink", "eCycle", "eLow"],
+    "ch8.say": ["full", "mixed", "ferm", "short", "stuck"],
+    "ch8.w": ["none", "lac", "alc"],
+    "ch9.say": ["sugar", "fat", "alcohol", "rich", "mid", "poor", "spent", "none"],
+    "ch9.cv": ["yours", "fat", "alcohol", "sugar"]
+  }
+}
