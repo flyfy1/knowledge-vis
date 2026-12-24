@@ -4126,7 +4126,7 @@
         "zh": "整篇长文从零编写：为什么煎过烤过的更香",
         "en": "Whole essay written from scratch: Why Browned Food Tastes Better"
       },
-      "originalAuthorship": "written in zh and en (gemini-4-hydrogen) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md; one sentence that links to how-bread-rises added by a Claude Code registrar session on 2026-12-23 (commit 49cb613b8); one sentence that links to why-chocolate-turns-white added by a Claude Code registrar session on 2026-12-24 (commit 755625884)",
+      "originalAuthorship": "written in zh and en (gemini-4-hydrogen) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md; one sentence that links to how-bread-rises added by a Claude Code registrar session on 2026-12-23 (commit 49cb613b8); one sentence that links to why-chocolate-turns-white added by a Claude Code registrar session on 2026-12-24 (commit 755625884); one passage corrected, with a link to why-onions-make-you-cry, by a Claude Code registrar session on 2026-12-24 (commit 4f70aea49)",
       "path": "food/cooking/why-browning-tastes-good/index.html",
       "model": "gemini-4-hydrogen",
       "thinking": "thinking medium"
