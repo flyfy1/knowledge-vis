@@ -1,0 +1,83 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-onions-make-you-cry",
+ "refs": [
+  {
+   "from": "ch1.p2",
+   "to": "cell-structure",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "reaction-rates",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "why-spicy-is-not-a-taste",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "how-tap-water-reaches-you",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "how-fluids-flow",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch6.k3",
+   "to": "enzymes",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "how-coffee-and-tea-extract",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "why-browning-tastes-good",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "enzymes",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "ph-scale",
+   "anchor": "step1"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "enzymes",
+  "cell-structure",
+  "reaction-rates",
+  "why-spicy-is-not-a-taste",
+  "how-fluids-flow",
+  "how-tap-water-reaches-you",
+  "how-coffee-and-tea-extract",
+  "ph-scale",
+  "how-genes-become-traits"
+ ],
+ "bindings": [
+  "ch2.dice",
+  "ch2.mince",
+  "ch2.blunt",
+  "ch4.small",
+  "ch4.mid",
+  "ch4.big",
+  "ch4.diff",
+  "ch6.side",
+  "ch7.base",
+  "ch7.fast",
+  "ch7.film",
+  "ch8.w1",
+  "ch8.w3"
+ ]
+}

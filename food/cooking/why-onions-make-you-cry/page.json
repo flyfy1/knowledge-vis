@@ -1,0 +1,19 @@
+{
+  "slug": "why-onions-make-you-cry",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224a",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；数字逐条查过来源（部分只读到摘要，见 BRIEF.md），模型的设定和检验也写在那里。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; figures were checked against sources (some only in abstract, see BRIEF.md), which also records the models' settings and tests."
+  },
+  "dynamicKeys": {
+    "u": ["pct", "mm", "um", "ms", "cm", "s", "min", "deg", "dose", "use"],
+    "ch2.say": ["few", "some", "most", "all"],
+    "ch4.say": ["eye", "fall", "float"],
+    "ch6.say": ["still", "at", "part", "off"],
+    "ch7.say": ["air", "low", "rich", "film"],
+    "ch8.say": ["none", "c", "e", "ce"]
+  }
+}
