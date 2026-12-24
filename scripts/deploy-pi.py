@@ -150,6 +150,10 @@ def main():
                  # 「缓存键」). Without one, the edge pairs an old script with a new table: molecules-atoms threw
                  # a script error in Chinese on 2026-12-24 for four hours.
                  ('tests/cache-keys.cjs',),
+                 # A concept's anchor has to land on the section about that concept. Nothing else notices when
+                 # a page is rewritten and its sections move: the merged statistical-inference lesson sent
+                 # three essays and an atlas question to the wrong step for a day (2026-12-24).
+                 ('tests/concept-anchors.cjs',),
                  # A block with an emergency number is listed in page.json "urgent", so no button floats over it.
                  ('tests/urgent-signs.cjs',)]:
         run('node', *args)
