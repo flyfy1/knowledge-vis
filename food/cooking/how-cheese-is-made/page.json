@@ -1,0 +1,90 @@
+{
+  "slug": "how-cheese-is-made",
+  "kind": "essay",
+  "category": "food",
+  "subtopic": "cooking",
+  "stage": "senior",
+  "path": "food/cooking/how-cheese-is-made/",
+  "tags": [
+    {
+      "zh": "食品科学",
+      "en": "Food Science"
+    },
+    {
+      "zh": "奶酪",
+      "en": "Cheese"
+    },
+    {
+      "zh": "蛋白质",
+      "en": "Proteins"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；数字逐条查过来源（部分只读到摘要或转述，见 BRIEF.md），模型拿已发表的数值检验过。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; figures were checked against sources (some only in abstract or second-hand, see BRIEF.md) and the models were tested against published values."
+  },
+  "dynamicKeys": {
+    "u": [
+      "pct",
+      "min",
+      "dose",
+      "kg",
+      "cm",
+      "ph",
+      "ca",
+      "ml",
+      "n"
+    ],
+    "ch2.say": [
+      "cut",
+      "stick",
+      "set",
+      "milk",
+      "way",
+      "curd",
+      "past"
+    ],
+    "ch2.cv": [
+      "milk",
+      "curd"
+    ],
+    "ch4.say": [
+      "dry",
+      "mid",
+      "wet"
+    ],
+    "ch4.cv": [
+      "milk",
+      "split",
+      "zoom"
+    ],
+    "ch5.say": [
+      "in",
+      "sweet",
+      "sour"
+    ],
+    "ch5.near": [
+      "h",
+      "n"
+    ],
+    "ch7.say": [
+      "nogas",
+      "blind",
+      "small",
+      "good",
+      "big"
+    ]
+  }
+}
