@@ -260,7 +260,7 @@ Many processors can be set to treat subnormals as 0: x86 has the FTZ and DAZ con
 
 Now the large end. An all-ones exponent with an all-zero mantissa is **infinity**: 1/0 = +∞, −1/0 = −∞, and the largest number doubled is +∞ (overflow). A mantissa that is not all zeros is **NaN** (not a number): 0/0, ∞ − ∞, and the square root of −1 all give NaN. NaN has a notorious property: it equals no number, not even itself, so x != x is the oldest test for NaN. NaN also propagates: in addition, subtraction, multiplication, division and square root, if any operand is NaN, the result is NaN (comparisons are the exception: they return false). After a long chain of computation, you need only look at the final result to know whether something went wrong along the way. The standard also has +0 and −0: they compare equal, but 1/(+0) = +∞ and 1/(−0) = −∞.
 
-On real hardware, flush-to-zero comes in two kinds: FTZ turns subnormal results into 0, and DAZ treats subnormal inputs as 0; the model simulates only the former. How much slower subnormals are depends on the specific chip and operation; it was not measured here, so no numbers are given. {.take}
+On real hardware, flush-to-zero comes in two kinds: FTZ turns subnormal results into 0, and DAZ treats subnormal inputs as 0; the model simulates only the former. How much slower subnormals are depends on the specific chip and operation; it was not measured here, so no numbers are given. For what a computer does when a whole number is divided by 0, see [[why-you-cannot-divide-by-zero#ch7|Why Can’t You Divide by Zero?, chapter 7]]. {.take}
 
 ## How Errors Get Amplified: Cancellation and Summation {#ch5}
 

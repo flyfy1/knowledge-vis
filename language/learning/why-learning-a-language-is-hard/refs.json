@@ -38,6 +38,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch2.limit",
+   "to": "why-english-spelling-is-strange",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch3.p5",
    "to": "how-children-learn-to-talk",
    "anchor": "ch8"
@@ -135,11 +140,29 @@
    ]
   },
   {
+   "from": "how-machine-translation-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "why-a-few-words-do-most-of-the-work",
    "links": [
     {
      "from": "ch1",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-english-spelling-is-strange",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch2"
     }
    ]
   },

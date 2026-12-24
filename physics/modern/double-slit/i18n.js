@@ -102,10 +102,11 @@ const STR = {
     "site.crumb.sub": "近代物理",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../computing/quantum/what-quantum-computers-do/\">量子计算机到底能做什么</a>：<a href=\"../../../computing/quantum/what-quantum-computers-do/#ch2\">该文第 2 章</a>；<a href=\"../../../computing/quantum/what-quantum-computers-do/#ch12\">该文第 12 章</a>",
-    "site.bl.2": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch11\">该文第 11 章</a>",
-    "site.bl.3": "<a href=\"../photoelectric-effect/\">光电效应 · 光是一份一份的</a>：<a href=\"../photoelectric-effect/#step7\">该课「7 问答」</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../../waves/interference/\">波的干涉：加强与抵消的条件、公式和算例</a>：<a href=\"../../waves/interference/#step7\">该课第 7 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.5": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">芯片为什么越来越难做</a>：<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch5\">该文第 5 章</a>"
+    "site.bl.2": "<a href=\"../../../philosophy/reasoning/are-we-living-in-a-simulation/\">我们是不是活在模拟世界里：缸中之脑和睡美人</a>：<a href=\"../../../philosophy/reasoning/are-we-living-in-a-simulation/#ch6\">该文第 6 章</a>",
+    "site.bl.3": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch11\">该文第 11 章</a>",
+    "site.bl.4": "<a href=\"../photoelectric-effect/\">光电效应 · 光是一份一份的</a>：<a href=\"../photoelectric-effect/#step7\">该课「7 问答」</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../../waves/interference/\">波的干涉：加强与抵消的条件、公式和算例</a>：<a href=\"../../waves/interference/#step7\">该课第 7 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.6": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">芯片为什么越来越难做</a>：<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch5\">该文第 5 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -208,10 +209,11 @@ const STR = {
     "site.crumb.sub": "Modern Physics",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../computing/quantum/what-quantum-computers-do/\">What Quantum Computers Can Actually Do</a>: <a href=\"../../../computing/quantum/what-quantum-computers-do/#ch2\">its chapter 2</a>; <a href=\"../../../computing/quantum/what-quantum-computers-do/#ch12\">its chapter 12</a>",
-    "site.bl.2": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch11\">its chapter 11</a>",
-    "site.bl.3": "<a href=\"../photoelectric-effect/\">The Photoelectric Effect · Light Comes in Packets</a>: <a href=\"../photoelectric-effect/#step7\">its “7 Q&A”</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../../waves/interference/\">Wave Interference: Constructive vs Destructive, with Examples</a>: <a href=\"../../waves/interference/#step7\">its step 7</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.5": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">Why Chips Are Getting Harder to Make</a>: <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch5\">its chapter 5</a>"
+    "site.bl.2": "<a href=\"../../../philosophy/reasoning/are-we-living-in-a-simulation/\">Are We Living in a Simulation? What the Argument Really Says</a>: <a href=\"../../../philosophy/reasoning/are-we-living-in-a-simulation/#ch6\">its chapter 6</a>",
+    "site.bl.3": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch11\">its chapter 11</a>",
+    "site.bl.4": "<a href=\"../photoelectric-effect/\">The Photoelectric Effect · Light Comes in Packets</a>: <a href=\"../photoelectric-effect/#step7\">its “7 Q&A”</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../../waves/interference/\">Wave Interference: Constructive vs Destructive, with Examples</a>: <a href=\"../../waves/interference/#step7\">its step 7</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.6": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">Why Chips Are Getting Harder to Make</a>: <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch5\">its chapter 5</a>"
   }
 };
 let currentLang = 'en';

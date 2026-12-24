@@ -23,6 +23,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch3.limit",
+   "to": "why-english-spelling-is-strange",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch4.limit",
    "to": "how-lost-scripts-are-read",
    "anchor": "ch4"
@@ -91,6 +96,27 @@
     {
      "from": "ch8",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-english-spelling-is-strange",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch3"
+    },
+    {
+     "from": "ch7",
+     "to": "ch1"
+    },
+    {
+     "from": "ch8",
+     "to": "ch3"
+    },
+    {
+     "from": "ch9",
+     "to": "ch1"
     }
    ]
   }

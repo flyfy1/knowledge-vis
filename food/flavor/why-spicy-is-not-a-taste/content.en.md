@@ -165,7 +165,7 @@ Mint is the mirror image of chilli. Menthol acts on TRPM8, a gate that normally 
 
 **Alcohol burns too.** In cells, alcohol lowered the threshold of TRPV1 from about 42 °C to about 34 °C, which is cooler than the inside of your mouth. That was measured in 2002. With spicy food and strong liquor, two burns meet.
 
-The figure of 50 comes from Sichuan pepper dabbed on lips in a laboratory, with few people. Nobody promises that the pepper in your bowl runs at exactly 50. {.take}
+The figure of 50 comes from Sichuan pepper dabbed on lips in a laboratory, with few people. Nobody promises that the pepper in your bowl runs at exactly 50. The sting of an onion is no taste either: it comes from a molecule that drifts into the eyes; see [[why-onions-make-you-cry#ch3|Why Do Onions Make You Cry?, chapter 3]]. {.take}
 
 ## What does the Scoville scale measure? {#ch4}
 
@@ -303,7 +303,7 @@ I put this calculation together myself. How capsaicin splits between oil and wat
 
 **Is it the protein, then?** Possibly, but it isn't settled.
 
-- For: in 2023 researchers added milk proteins to 5 ppm capsaicin in water. The more protein, the less free capsaicin, and casein worked better than whey. Used as a rinse, only 5% casein clearly beat water. {#why1}
+- For: in 2023 researchers added milk proteins to 5 ppm capsaicin in water. The more protein, the less free capsaicin, and casein worked better than whey. Used as a rinse, only 5% casein clearly beat water. For what casein looks like in milk, see [[how-cheese-is-made#ch1|How Is Cheese Made?, chapter 1]]. {#why1}
 - Against: another experiment that year, with 24 people, compared casein, whey, lactose and skim milk at room temperature and found no overall difference; only casein did slightly better than lactose, and only early on. {#why2}
 - Other routes: in an experiment from 1990, 10% sugar water at room temperature worked as well as cold whole milk, and cold rinses beat room-temperature ones. In a 2024 comparison ice cream and lassi, a yogurt drink, did best, plain yogurt did worse than cold water, and the authors credit fat, protein and cold together. {#why3}
 

@@ -1,0 +1,163 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-an-hour-has-sixty-minutes",
+ "refs": [
+  {
+   "from": "ch2.p2",
+   "to": "division-remainder",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "place-value",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "switches-that-compute",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch4.p7",
+   "to": "day-night-rotation",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "seasons-orbit",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch6.p7",
+   "to": "why-an-hour-has-sixty-minutes",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch6.p9",
+   "to": "how-calendars-keep-time",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "circle-angles",
+   "anchor": "step7"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "latitude-longitude",
+   "anchor": "step6"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "clock-angles",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "what-caused-the-french-revolution",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch9.p6",
+   "to": "how-carbon-dating-works",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch10.e2",
+   "to": "how-calendars-keep-time",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch10.e2",
+   "to": "why-things-keep-spinning",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch10.p2",
+   "to": "how-gps-finds-you",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch10.p2",
+   "to": "how-gravity-bends-time",
+   "anchor": "ch3"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "how-calendars-keep-time",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "latitude-longitude",
+   "links": [
+    {
+     "from": "step6",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "division-remainder",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "place-value",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "clock-angles",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch2"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "switches-that-compute",
+  "seasons-orbit",
+  "day-night-rotation",
+  "what-caused-the-french-revolution",
+  "how-carbon-dating-works",
+  "why-things-keep-spinning"
+ ],
+ "bindings": [
+  "ch2.d60",
+  "ch2.d100",
+  "ch2.men",
+  "ch2.left",
+  "ch5.s30",
+  "ch5.w30",
+  "ch5.s51",
+  "ch5.w51",
+  "ch6.ke100",
+  "ch6.ke96",
+  "ch6.shift",
+  "ch6.s34",
+  "ch6.w34",
+  "ch8.hour",
+  "ch8.min",
+  "ch8.sec",
+  "ch8.days",
+  "ch8.film",
+  "ch11.ours",
+  "ch11.fr"
+ ]
+}

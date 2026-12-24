@@ -1,0 +1,167 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-machine-translation-works",
+ "refs": [
+  {
+   "from": "ch1.p4",
+   "to": "why-learning-a-language-is-hard",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "how-lost-scripts-are-read",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "do-animals-have-language",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "how-a-chatbot-writes",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "counting-permutations",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "what-a-neural-network-is",
+   "anchor": null
+  },
+  {
+   "from": "ch5.p2",
+   "to": "how-a-chatbot-writes",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "how-a-chatbot-writes",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "attention-mechanism",
+   "anchor": null
+  },
+  {
+   "from": "ch5.p5",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch6.p5",
+   "to": "why-performance-ratings-go-wrong",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "numbers-lie",
+   "anchor": "c9"
+  },
+  {
+   "from": "ch8.p1",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "how-many-languages-are-there",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch10.limit",
+   "to": "what-a-frontier-model-takes",
+   "anchor": "ch7"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "how-a-chatbot-writes",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch4"
+    },
+    {
+     "from": "ch5",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-many-languages-are-there",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "do-animals-have-language",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-words-do-most-of-the-work",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-lost-scripts-are-read",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "numbers-lie",
+   "links": [
+    {
+     "from": null,
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "what-a-neural-network-is",
+  "counting-permutations",
+  "why-performance-ratings-go-wrong",
+  "what-a-frontier-model-takes"
+ ],
+ "bindings": [
+  "w.1",
+  "w.2",
+  "w.3",
+  "w.10",
+  "o.top",
+  "o.right",
+  "o.eat",
+  "o.ten",
+  "b.swap",
+  "b.lost",
+  "b.pass",
+  "r.p",
+  "r.he",
+  "r.right",
+  "r.draw",
+  "d.now",
+  "d.clean",
+  "g.closed"
+ ]
+}

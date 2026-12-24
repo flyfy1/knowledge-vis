@@ -8,6 +8,11 @@
    "anchor": "step3"
   },
   {
+   "from": "s1e",
+   "to": "how-cheese-is-made",
+   "anchor": "ch2"
+  },
+  {
    "from": "s2e",
    "to": "how-bread-rises",
    "anchor": "ch4"
@@ -16,6 +21,11 @@
    "from": "s2e",
    "to": "what-plastic-is",
    "anchor": "ch7"
+  },
+  {
+   "from": "s3e",
+   "to": "why-onions-make-you-cry",
+   "anchor": "ch8"
   }
  ],
  "backlinks": [
@@ -96,6 +106,28 @@
     {
      "from": "ch4",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-cheese-is-made",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "why-onions-make-you-cry",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step2"
+    },
+    {
+     "from": "ch8",
+     "to": "step3"
     }
    ]
   },

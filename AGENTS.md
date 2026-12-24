@@ -79,6 +79,7 @@ HOME_TEST_URL=http://127.0.0.1:18871/ node tests/home-redesign.cjs   # 浏览器
 # 站点模板（改了 scripts/build-pages.cjs、scripts/lib/template.cjs、scripts/convert-essay.cjs、templates/ 或任何带 "layout" 的 page.json 的页面时跑）
 node scripts/build-pages.cjs --all --check        # 已迁移页面的生成物与源文件一致 + 双语对齐 + [[引用]] + 数字绑定
 node tests/site-template.cjs                      # 夹具构建、失败模式、转换器 round trip
+node tests/render-pages.cjs <发布包> --dates <文件>    # 页面生成器：由 Markdown 重新生成的页面与发布包逐字节一致（specs/page-renderer.md；发布脚本会跑）
 node tests/framed.cjs                             # "layout": "framed" 页面的内容格式
 node tests/markdown-sources.cjs                   # 登记的课和文章都要有 content.zh.md / content.en.md（例外按名字列出）
 node tests/urgent-signs.cjs                       # 含急救电话的段落都要列在 page.json 的 "urgent" 里（specs/site-navigation.md "Urgent signs"）

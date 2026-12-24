@@ -95,6 +95,7 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "machines", name: { zh: "机械", en: "Machines" } },
     { id: "materials", name: { zh: "材料", en: "Materials" } },
     { id: "rail", name: { zh: "铁路", en: "Rail" } },
+    { id: "tunnels", name: { zh: "隧道", en: "Tunnels" } },
     { id: "making", name: { zh: "动手制造", en: "Making Things" } }
   ],
   "probability": [
@@ -193,7 +194,8 @@ window.KNOWLEDGE_SUBTOPICS = {
   ],
   "philosophy": [
     { id: "reasoning", name: { zh: "推理与论证", en: "Reasoning" } },
-    { id: "mind", name: { zh: "心智", en: "Mind" } }
+    { id: "mind", name: { zh: "心智", en: "Mind" } },
+    { id: "ethics", name: { zh: "伦理学", en: "Ethics" } }
   ],
   "childhood": [
     { id: "mind", name: { zh: "孩子的心智", en: "How Children Think and Feel" } },
@@ -471,6 +473,21 @@ window.KNOWLEDGE_ESSAYS = [
   "how-lightning-forms",
   "do-animals-have-language",
   "is-time-travel-possible",
+  "what-is-the-trolley-problem",
+  "how-paint-colours-mix",
+  "why-popcorn-pops",
+  "why-onions-make-you-cry",
+  "how-cheese-is-made",
+  "how-paper-folds",
+  "how-machine-translation-works",
+  "why-english-spelling-is-strange",
+  "how-animation-works",
+  "are-we-living-in-a-simulation",
+  "why-salt-melts-ice",
+  "how-tunnels-are-built-underwater",
+  "why-an-hour-has-sixty-minutes",
+  "why-you-cannot-divide-by-zero",
+  "is-pascals-wager-a-good-bet",
   "scarcity-moves"
 ];
 
@@ -2378,11 +2395,25 @@ window.KNOWLEDGE_PAGES = [
     category: "investment", stage: "university", status: "live", path: "investment/atlas/", created: "2026-10-30"
   },
   {
+    slug: "how-paint-colours-mix",
+    title: { zh: "什么颜色加什么颜色等于紫色、棕色？", en: "What Colors Make Brown or Purple?" },
+    desc: { zh: "偏蓝的红加蓝，再加白，才调得出紫；棕色其实是暗下去的橙。为什么黄颜料加蓝颜料变绿，黄光加蓝光却不会？用实测的油画颜料光谱讲清混色，附六个可动手的模型和一张调色对照表。", en: "Purple needs a bluish red and a blue, plus white. Brown is a dark orange. Why yellow and blue paint give green when lights don't, with six labs to try." },
+    tags: [{ zh: "色彩", en: "Colour" }, { zh: "颜料", en: "Paint" }, { zh: "光学", en: "Optics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "colour", stage: "senior", status: "live", path: "arts/colour/how-paint-colours-mix/", created: "2026-12-24"
+  },
+  {
     slug: "what-colour-is",
     title: { zh: "颜色到底是什么", en: "What Colour Is" },
     desc: { zh: "光只有波长，可“品红”没有对应的波长，那它是什么？这篇从眼睛里的三种视锥讲起：一整条光谱怎样被压成三个数，所有颜色怎样画进一张图，光为什么越加越亮、颜料为什么越混越暗，屏幕和打印机各能显示多少，亮度为什么不是线性的，同一条裙子为什么有人看成白金、有人看成蓝黑，以及颜料和肥皂泡的颜色从哪来。七个可以动手的模型，最后是广色域显示、色觉矫正和量子点的前沿。", en: "Light has only wavelengths, yet magenta has no wavelength of its own, so what is it? This essay starts from the three kinds of cone cell in the eye: how a whole spectrum is squeezed into three numbers, how every colour fits on one chart, why lights get brighter as you add them while paints get darker, how much a screen or a printer can show, why brightness is not linear, why the same dress looks white and gold to some people and blue and black to others, and where the colours of pigments and soap bubbles come from. Seven hands-on models, ending with the frontier: wide-gamut displays, correcting colour blindness and quantum dots." },
     tags: [{ zh: "色彩", en: "Colour" }, { zh: "色觉", en: "Colour Vision" }, { zh: "色度学", en: "Colorimetry" }, { zh: "显示与印刷", en: "Displays & Print" }, { zh: "长文", en: "Long-form Essay" }],
     category: "arts", subtopic: "colour", stage: "senior", status: "live", path: "arts/colour/what-colour-is/", created: "2026-12-02"
+  },
+  {
+    slug: "how-animation-works",
+    title: { zh: "动画的原理：静止的画为什么会动得像活的", en: "How Does Animation Work? The 12 Principles, Tried Out" },
+    desc: { zh: "同一个圆，为什么有的动法像皮球，有的像铁球？从小球的间距讲到动画十二法则、压扁拉长、关键画和中间画、一拍二、定格与动作捕捉，再看 2026 年机器画中间画到了哪一步。六个可以动手的模型。", en: "How still drawings come to look alive: try the 12 principles of animation, with examples, then see keyframes, stop motion, motion capture and AI." },
+    tags: [{ zh: "动画", en: "Animation" }, { zh: "动画十二法则", en: "12 Principles of Animation" }, { zh: "定格动画", en: "Stop Motion" }, { zh: "电影", en: "Film" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "film", stage: "senior", status: "live", path: "arts/film/how-animation-works/", created: "2026-12-24"
   },
   {
     slug: "how-film-editing-works",
@@ -2418,6 +2449,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "光圈、快门决定有多少光进来，ISO 只决定这些光显示得多亮。从一个小孔讲起：对焦、景深、运动模糊、噪点、颜色、手机的计算摄影，以及算出来的照片还算不算记录。", en: "Aperture and shutter speed set how much light gets in; ISO only sets how bright it looks. Built up from a pinhole: focus, depth of field, blur, noise, colour, phones." },
     tags: [{ zh: "摄影", en: "Photography" }, { zh: "光学", en: "Optics" }, { zh: "图像", en: "Images" }, { zh: "长文", en: "Long-form Essay" }],
     category: "arts", subtopic: "visual", stage: "senior", status: "live", path: "arts/visual/how-a-camera-makes-a-picture/", created: "2026-12-24"
+  },
+  {
+    slug: "how-paper-folds",
+    title: { zh: "一张纸最多能对折几次：折纸里的数学", en: "How Many Times Can You Fold a Piece of Paper? The Math of Origami" },
+    desc: { zh: "一张纸最多能对折几次？为什么常说七次，世界纪录十二次是怎么折出来的，对折 42 次真能到月亮吗。再看折纸的数学原理：哪些折痕能压平，地图怎么一拉就开。五个可以动手的模型。", en: "How many times can you fold a piece of paper? Why seven feels like the limit, how twelve was done, whether 42 folds reach the Moon, and the math of origami." },
+    tags: [{ zh: "折纸", en: "Origami" }, { zh: "几何", en: "Geometry" }, { zh: "翻倍", en: "Doubling" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "visual", stage: "senior", status: "live", path: "arts/visual/how-paper-folds/", created: "2026-12-24"
   },
   {
     slug: "how-perspective-works",
@@ -2502,6 +2540,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "从半反应、法拉第常数和能斯特方程出发，一路算到电芯的能量密度、快充、热失控、衰老和成本，最后看 2026 年的前沿：每一步都有可以推动的模型。", en: "Starting from half-reactions, the Faraday constant and the Nernst equation, we work all the way through a cell's energy density, fast charging, thermal runaway, aging and cost, and end with the 2026 frontier: every step has a model you can push around." },
     tags: [{ zh: "锂离子电池", en: "Lithium-ion Battery" }, { zh: "电化学", en: "Electrochemistry" }, { zh: "能量密度", en: "Energy Density" }, { zh: "长文", en: "Long-form Essay" }],
     category: "chemistry", subtopic: "reactions", stage: "university", status: "live", path: "chemistry/reactions/why-batteries-hold-so-little/", created: "2026-11-18"
+  },
+  {
+    slug: "why-salt-melts-ice",
+    title: { zh: "盐为什么能融化冰，又为什么能做冰淇淋", en: "Why Does Salt Melt Ice, and How Does It Make Ice Cream?" },
+    desc: { zh: "盐不是把冰烤化的，它让水更难冻回去。撒盐融雪的原理、为什么冰加盐反而更冷、氯化钠和氯化钙冷到几度就不管用、冰淇淋为什么有冰碴，以及路上的盐最后去了哪里。配五个可以动手的模型。", en: "Salt does not heat ice; it stops meltwater freezing back. Why ice and salt get colder, when road salt stops working, and why homemade ice cream turns icy." },
+    tags: [{ zh: "溶液", en: "Solutions" }, { zh: "凝固点", en: "Freezing Point" }, { zh: "冰淇淋", en: "Ice Cream" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "chemistry", subtopic: "solutions", stage: "senior", status: "live", path: "chemistry/solutions/why-salt-melts-ice/", created: "2026-12-24"
   },
   {
     slug: "how-children-learn-to-talk",
@@ -3099,11 +3144,25 @@ window.KNOWLEDGE_PAGES = [
     category: "engineering", subtopic: "structures", stage: "senior", status: "live", path: "engineering/structures/why-bridges-stand/", created: "2026-12-02"
   },
   {
+    slug: "how-tunnels-are-built-underwater",
+    title: { zh: "海底隧道是怎么建的，水为什么不灌进来", en: "How Are Underwater Tunnels Built, and Why Don't They Flood?" },
+    desc: { zh: "海底隧道大多不在水里，而在海床下面的岩石和泥土里。这篇讲清三种建法：钻爆、盾构机、沉管，盾构机的工作原理，管子在水下怎么接得不漏，隧道里的水怎么排，附五个可以动手的模型。", en: "Most underwater tunnels run through the ground below the sea. How they are blasted, bored or sunk, how joints are sealed, and where leaks go, with five models." },
+    tags: [{ zh: "隧道", en: "Tunnels" }, { zh: "土木工程", en: "Civil Engineering" }, { zh: "盾构机", en: "Tunnel Boring Machines" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "engineering", subtopic: "tunnels", stage: "senior", status: "live", path: "engineering/tunnels/how-tunnels-are-built-underwater/", created: "2026-12-24"
+  },
+  {
     slug: "how-bread-rises",
     title: { zh: "面团是怎么变成面包和馒头的", en: "How Dough Becomes Bread" },
     desc: { zh: "面团为什么会发起来，又为什么有时发不起来？从面筋、含水量、酵母和温度讲到老面、进炉膨胀、蒸和烤的差别，最后给出一套查失败原因的办法。", en: "Yeast makes gas and gluten holds it. How bread rises, why dough sometimes won't, what hydration and sourdough do, and how to find out why a loaf failed." },
     tags: [{ zh: "烘焙", en: "Baking" }, { zh: "食品科学", en: "Food Science" }, { zh: "面包", en: "Bread" }, { zh: "长文", en: "Long-form Essay" }],
     category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/how-bread-rises/", created: "2026-12-23"
+  },
+  {
+    slug: "how-cheese-is-made",
+    title: { zh: "奶酪是怎么做的，为什么有的会拉丝", en: "How Is Cheese Made, and Why Does It Melt?" },
+    desc: { zh: "奶酪是怎么做的：用酸或凝乳酶让牛奶凝住，再排掉乳清。为什么马苏里拉会拉丝，印度奶豆腐和哈罗米煎不化，瑞士奶酪的洞从哪里来，附可动手的模型。", en: "Cheese is milk set by acid or rennet and drained of its whey. Why mozzarella stretches, why paneer and halloumi won't melt, and where Swiss holes come from." },
+    tags: [{ zh: "食品科学", en: "Food Science" }, { zh: "奶酪", en: "Cheese" }, { zh: "蛋白质", en: "Proteins" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/how-cheese-is-made/", created: "2026-12-24"
   },
   {
     slug: "why-browning-tastes-good",
@@ -3132,6 +3191,20 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "油和水并不互相排斥，只是水分子彼此拉得更紧。从这一点出发，讲清沙拉汁为什么分层、蛋黄酱怎么做和怎么救、肥皂怎么去油，以及溢油分散剂的得失，附可动手的模型。", en: "Oil and water don't repel each other; water holds on to water more tightly. What that explains about mayonnaise, soap, butter and oil spills, with labs." },
     tags: [{ zh: "食品科学", en: "Food Science" }, { zh: "乳化", en: "Emulsions" }, { zh: "分子间作用", en: "Molecular Forces" }, { zh: "长文", en: "Long-form Essay" }],
     category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/why-oil-and-water-dont-mix/", created: "2026-12-24"
+  },
+  {
+    slug: "why-onions-make-you-cry",
+    title: { zh: "切洋葱为什么会流泪，苹果切开为什么会变黄", en: "Why Do Onions Make You Cry and Apples Turn Brown?" },
+    desc: { zh: "切洋葱为什么会流泪，苹果切开为什么会变黄？因为刀切破细胞，让平时分开放的东西碰了面。切洋葱不流泪的方法逐条说明谁测过、结果怎样，再讲柠檬汁、盐水哪个管用。配五个可以动手的模型。", en: "Cutting opens cells and lets an enzyme meet its raw material. How to cut onions without crying, tip by tip, and what keeps a cut apple from browning." },
+    tags: [{ zh: "洋葱", en: "Onions" }, { zh: "酶", en: "Enzymes" }, { zh: "食品科学", en: "Food Science" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/why-onions-make-you-cry/", created: "2026-12-24"
+  },
+  {
+    slug: "why-popcorn-pops",
+    title: { zh: "爆米花为什么会爆开：一粒玉米里的高压锅", en: "Why Does Popcorn Pop? A Pressure Cooker in Every Kernel" },
+    desc: { zh: "爆米花的原理不是热胀冷缩，而是关在硬壳里的水变成蒸汽，约 180 °C 时把壳撑破，软掉的淀粉胀成泡沫。讲清为什么有的爆不开、太干太湿为什么不行，附可动手的模型。", en: "Popcorn pops when water sealed inside the hull turns to steam and bursts it at about 180 °C. Why some kernels never pop, and what sets the shape, with labs." },
+    tags: [{ zh: "食品科学", en: "Food Science" }, { zh: "蒸汽与压力", en: "Steam and Pressure" }, { zh: "淀粉", en: "Starch" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/why-popcorn-pops/", created: "2026-12-24"
   },
   {
     slug: "how-coffee-and-tea-extract",
@@ -3272,6 +3345,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "胡夫金字塔是怎么建成的？就近采石、尼罗河运石、雪橇和坡道，加上几千到几万名轮班的工人。讲清哪些有实物和日记作证，哪些还不知道，配五个能动手的模型，自己算坡道和人数。", en: "How were the pyramids built? What a foreman’s diary, a workers’ town and wet sand tell us, what is still unknown about the ramps, and five models to try." },
     tags: [{ zh: "古埃及", en: "Ancient Egypt" }, { zh: "金字塔", en: "Pyramids" }, { zh: "考古", en: "Archaeology" }, { zh: "长文", en: "Long-form Essay" }],
     category: "history", subtopic: "technology", stage: "senior", status: "live", path: "history/technology/how-the-pyramids-were-built/", created: "2026-12-24"
+  },
+  {
+    slug: "why-an-hour-has-sixty-minutes",
+    title: { zh: "为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历", en: "Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero" },
+    desc: { zh: "为什么一小时有 60 分钟、一天有 24 小时？60 来自两河流域的计数法，24 来自古埃及的 12 加 12。讲清哪些有文物作证、哪些只是猜测，还有十二时辰与百刻、法国的十进制时间、0 是谁发明的，配五个能动手的模型。", en: "Why are there 60 minutes in an hour and 24 hours in a day? Babylon’s sixties, Egypt’s twelves, who invented zero, and why decimal time failed in France." },
+    tags: [{ zh: "计时", en: "Timekeeping" }, { zh: "六十进制", en: "Base 60" }, { zh: "数字史", en: "History of Numbers" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "history", subtopic: "technology", stage: "senior", status: "live", path: "history/technology/why-an-hour-has-sixty-minutes/", created: "2026-12-24"
   },
   {
     slug: "why-inventions-spread-slowly",
@@ -3421,6 +3501,13 @@ window.KNOWLEDGE_PAGES = [
     category: "language", subtopic: "poetry", stage: "senior", status: "live", path: "language/poetry/how-poems-keep-time/", created: "2026-12-24"
   },
   {
+    slug: "how-machine-translation-works",
+    title: { zh: "机器翻译的原理：翻译软件为什么还会翻错", en: "How Does Google Translate Work, and How Accurate Is It?" },
+    desc: { zh: "机器翻译的原理是从大量对照的句子里学，再逐词写出译文。它准不准，看语言、看文章。从规则、统计到神经网络三个阶段讲起，附五个可以动手的小模型。", en: "How does Google Translate work? It learns from human translations, then writes word by word. How accurate it is depends on the languages. Five models to try." },
+    tags: [{ zh: "机器翻译", en: "Machine Translation" }, { zh: "神经网络", en: "Neural Networks" }, { zh: "翻译", en: "Translation" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "language", subtopic: "statistics", stage: "senior", status: "live", path: "language/statistics/how-machine-translation-works/", created: "2026-12-24"
+  },
+  {
     slug: "why-a-few-words-do-most-of-the-work",
     title: { zh: "为什么一百个词就占了一半的话", en: "Why a Few Words Do Most of the Work" },
     desc: { zh: "最常用的词又短又少，少得很有规律：第二名出现的次数约是第一名的一半，一百个词就占了一半的话。这篇从一本书里数词讲起：齐夫定律、读得越多新词越少的希普斯定律、常用词为什么短、一句话里有多少是多余的、猴子打字也有齐夫律时什么才算解释、大模型怎样把词切成词元，六个可以动手的模型，最后是各种语言的信息速率和语言模型的每字比特数。", en: "The most common words are short and few, and few in a regular way: the second most common word turns up about half as often as the first, and a hundred words make up half of what we say. Starting from counting the words in one book: Zipf's law, Heaps' law of ever-slower new words, why common words are short, how much of a sentence is redundant, what counts as an explanation when random typing also gives Zipf's law, and how language models cut words into tokens, with six hands-on models, ending with the information rate of languages and the bits per character of language models." },
@@ -3442,11 +3529,25 @@ window.KNOWLEDGE_PAGES = [
     category: "language", subtopic: "writing", stage: "senior", status: "live", path: "language/writing/how-lost-scripts-are-read/", created: "2026-12-24"
   },
   {
+    slug: "why-english-spelling-is-strange",
+    title: { zh: "英语单词为什么不按发音拼写", en: "Why Is English Spelling So Weird? Silent Letters and the Great Vowel Shift" },
+    desc: { zh: "英语单词为什么不按发音拼写？多数字母记的是六百年前的读音，后来元音整排挪了位，拼法却定住了；还有些字母是照着拉丁文添的，从来没人读过。五个可以动手的模型，看规则到底管得住多少词。", en: "Why is English spelling so weird? Most of it records how words sounded 600 years ago. Silent letters, the Great Vowel Shift, and what the rules still cover." },
+    tags: [{ zh: "英语拼写", en: "English Spelling" }, { zh: "不发音的字母", en: "Silent Letters" }, { zh: "元音大推移", en: "Great Vowel Shift" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "language", subtopic: "writing", stage: "senior", status: "live", path: "language/writing/why-english-spelling-is-strange/", created: "2026-12-24"
+  },
+  {
     slug: "is-the-golden-ratio-real",
     title: { zh: "黄金分割和斐波那契数列：哪些是真的，哪些是传说", en: "Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth" },
     desc: { zh: "黄金分割比例约 1.618，怎么算出来的？它和斐波那契数列是什么关系？向日葵里真有它，鹦鹉螺、帕特农神庙和“完美脸型”多半没有。逐条看证据，自己动手量。", en: "The golden ratio, about 1.618: how to calculate it, how the Fibonacci sequence leads to it, and what holds up in sunflowers, shells, temples and faces." },
     tags: [{ zh: "黄金分割", en: "Golden Ratio" }, { zh: "斐波那契数列", en: "Fibonacci Sequence" }, { zh: "自然中的数学", en: "Mathematics in Nature" }, { zh: "长文", en: "Long-form Essay" }],
     category: "math", subtopic: "arithmetic", stage: "senior", status: "live", path: "math/arithmetic/is-the-golden-ratio-real/", created: "2026-12-23"
+  },
+  {
+    slug: "why-you-cannot-divide-by-zero",
+    title: { zh: "0 为什么不能做除数，0.999… 等于 1 吗", en: "Why Can’t You Divide by Zero, and Does 0.999… Equal 1?" },
+    desc: { zh: "0 为什么不能做除数？6÷0 一个答案都没有，0÷0 每个数都是答案。动手试试把它定成无穷大或别的数会坏掉哪条规则，看电脑怎么除以 0，再弄清 0.999… 为什么等于 1。", en: "Why can’t you divide by zero? 6 ÷ 0 has no answer and 0 ÷ 0 has every answer. Try infinity, see what computers do, and find out why 0.999… equals 1." },
+    tags: [{ zh: "除以 0", en: "Division by Zero" }, { zh: "无穷", en: "Infinity" }, { zh: "0.999…", en: "0.999…" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "math", subtopic: "arithmetic", stage: "junior", status: "live", path: "math/arithmetic/why-you-cannot-divide-by-zero/", created: "2026-12-24"
   },
   {
     slug: "the-best-under-constraints",
@@ -3470,11 +3571,32 @@ window.KNOWLEDGE_PAGES = [
     category: "math", subtopic: "linear-algebra", stage: "university", status: "live", path: "math/linear-algebra/how-much-is-in-a-table/", created: "2026-12-02"
   },
   {
+    slug: "is-pascals-wager-a-good-bet",
+    title: { zh: "帕斯卡的赌注：赌上帝存在，划算吗？", en: "Pascal’s Wager Explained: Is It a Good Bet?" },
+    desc: { zh: "帕斯卡的赌注是什么意思？他说，赌上帝存在，赢了得到一切，输了不失去什么。本文按他写下的顺序讲清几层论证，再看奖赏变成无穷大时哪一步出了问题、有很多种宗教时怎么办，以及人能不能决定自己信什么。", en: "Pascal’s Wager explained simply: his arguments in his own words and order, what infinity does to the table, the many-gods objection, and whether belief is a choice." },
+    tags: [{ zh: "帕斯卡的赌注", en: "Pascal’s Wager" }, { zh: "决策理论", en: "Decision Theory" }, { zh: "宗教哲学", en: "Philosophy of Religion" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "ethics", stage: "senior", status: "live", path: "philosophy/ethics/is-pascals-wager-a-good-bet/", created: "2026-12-24"
+  },
+  {
+    slug: "what-is-the-trolley-problem",
+    title: { zh: "电车难题：为什么五比一还不够", en: "The Trolley Problem Explained: Utilitarianism, Rules and What People Choose" },
+    desc: { zh: "电车难题问的是：牺牲一个人去救五个人，什么时候可以？从拉杆、推人到环形轨道，看功利主义、义务论等几种看法各自的理由，再看七万人的回答，以及自动驾驶汽车到底会不会遇到它。", en: "The trolley problem explained: when may you sacrifice one to save five? Compare utilitarianism and deontology, see 70,000 answers, and ask about driverless cars." },
+    tags: [{ zh: "伦理学", en: "Ethics" }, { zh: "思想实验", en: "Thought Experiments" }, { zh: "道德心理学", en: "Moral Psychology" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "ethics", stage: "senior", status: "live", path: "philosophy/ethics/what-is-the-trolley-problem/", created: "2026-12-24"
+  },
+  {
     slug: "what-consciousness-is",
     title: { zh: "意识是什么：几种理论，以及人工智能会不会有意识", en: "What Is Consciousness? The Hard Problem, the Main Theories, and AI" },
     desc: { zh: "意识是什么，目前没有公认的答案。从难问题讲到全局工作空间和整合信息，看盲视、里贝特实验和对没有反应的病人的研究查明了什么，再看动物和人工智能该用什么标准判断。", en: "What is consciousness? Nobody has an agreed answer. Try the experiments, compare the main views fairly, and see how people judge patients, animals and AI." },
     tags: [{ zh: "心灵哲学", en: "Philosophy of Mind" }, { zh: "神经科学", en: "Neuroscience" }, { zh: "人工智能", en: "Artificial Intelligence" }, { zh: "长文", en: "Long-form Essay" }],
     category: "philosophy", subtopic: "mind", stage: "senior", status: "live", path: "philosophy/mind/what-consciousness-is/", created: "2026-12-23"
+  },
+  {
+    slug: "are-we-living-in-a-simulation",
+    title: { zh: "我们是不是活在模拟世界里：缸中之脑和睡美人", en: "Are We Living in a Simulation? What the Argument Really Says" },
+    desc: { zh: "我们是不是活在模拟世界里？模拟世界理论目前没有证据，也没有人能否定。著名的模拟论证说的是三件事里至少有一件为真，不是“我们被模拟了”。讲清它的算式、前提、批评、检验方法，以及缸中之脑和睡美人问题。", en: "Are we living in a simulation? Nobody knows, and there is no evidence. What Bostrom’s argument claims, its critics, the tests, and the brain in a vat." },
+    tags: [{ zh: "模拟假说", en: "Simulation Hypothesis" }, { zh: "思想实验", en: "Thought Experiments" }, { zh: "哲学", en: "Philosophy" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/are-we-living-in-a-simulation/", created: "2026-12-24"
   },
   {
     slug: "how-arguments-work",

@@ -44,7 +44,7 @@ const STR = {
     s1divLab: "分给几个人（除数）",
     s1perLab: "每人先分几颗（商）",
     s1fix: "一键补分到分完",
-    s1hint: "所以「余数 &lt; 除数」不是老师定的规矩，而是<strong>「分完了」的判据</strong>：余数一旦大于或等于除数，就说明还能再分一轮，商就该再加 1。验算任何除法，先看这一条。",
+    s1hint: "所以「余数 &lt; 除数」不是老师定的规矩，而是<strong>「分完了」的判据</strong>：余数一旦大于或等于除数，就说明还能再分一轮，商就该再加 1。验算任何除法，先看这一条。60 有个好处：平分的时候很少有余数，见<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch2\">《为什么一小时有 60 分钟》第 2 章</a>。",
     s1roMore: "账本：<b>{n} = {d} × {per} + {r}</b>。余数 <b>{r}</b> 比除数 <b>{d}</b> 还大——托盘里还够给每人再发 1 颗，<b>还没分完！</b>把商往上拖，或点「一键补分」。",
     s1roEqual: "账本：<b>{n} = {d} × {per} + {r}</b>。余数 <b>{r}</b> 正好等于除数 <b>{d}</b>——没有比除数小，托盘里还够给每人再发 1 颗，<b>还没分完！</b>把商往上拖，或点「一键补分」。",
     s1roDone: "账本：<b>{n} = {d} × {q} + {r}</b>。余数 <b>{r}</b> &lt; 除数 <b>{d}</b>：剩下的不够每人再发 1 颗了，这才叫分完。",
@@ -114,10 +114,12 @@ const STR = {
     "site.crumb.sub": "数与运算",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../computing/systems/rsa-encryption/\">RSA 公钥加密 · 乘起来容易，拆开来难</a>：<a href=\"../../../computing/systems/rsa-encryption/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.2": "<a href=\"../intervals-fences/\">间隔与植树 · 段数和点数差一</a>：<a href=\"../intervals-fences/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.3": "<a href=\"../negative-numbers/\">负数 · 0 以下的世界</a>：<a href=\"../negative-numbers/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.4": "<a href=\"../place-value/\">位值与计数器 · 满十进一</a>：<a href=\"../place-value/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.5": "<a href=\"../../geometry/clock-angles/\">时钟与角度 · 两根针的赛跑</a>：<a href=\"../../geometry/clock-angles/#step3\">该课第 3 步</a>"
+    "site.bl.2": "<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/\">为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历</a>：<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.3": "<a href=\"../intervals-fences/\">间隔与植树 · 段数和点数差一</a>：<a href=\"../intervals-fences/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.4": "<a href=\"../negative-numbers/\">负数 · 0 以下的世界</a>：<a href=\"../negative-numbers/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.5": "<a href=\"../place-value/\">位值与计数器 · 满十进一</a>：<a href=\"../place-value/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.6": "<a href=\"../why-you-cannot-divide-by-zero/\">0 为什么不能做除数，0.999… 等于 1 吗</a>：<a href=\"../why-you-cannot-divide-by-zero/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.7": "<a href=\"../../geometry/clock-angles/\">时钟与角度 · 两根针的赛跑</a>：<a href=\"../../geometry/clock-angles/#step3\">该课第 3 步</a>"
   },
   en: {
     docTitle: "Division & Remainders · Share Fairly, Name What Is Left — One Interaction at a Time",
@@ -155,7 +157,7 @@ const STR = {
     s1divLab: "Share among how many children (divisor)",
     s1perLab: "Each child first gets (quotient)",
     s1fix: "Top up until done",
-    s1hint: "So “remainder &lt; divisor” is not a rule teachers invented — it is the <strong>test for being done</strong>: the moment the remainder reaches the divisor, one more round is possible and the quotient should go up by 1. Check this line first whenever you verify a division.",
+    s1hint: "So “remainder &lt; divisor” is not a rule teachers invented — it is the <strong>test for being done</strong>: the moment the remainder reaches the divisor, one more round is possible and the quotient should go up by 1. Check this line first whenever you verify a division. One good thing about 60 is that sharing it out rarely leaves a remainder; see <a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch2\">Why Are There 60 Minutes in an Hour?, chapter 2</a>.",
     s1roMore: "The ledger: <b>{n} = {d} × {per} + {r}</b>. The remainder <b>{r}</b> is bigger than the divisor <b>{d}</b> — the tray still holds enough to give everyone 1 more. <b>Not done yet!</b> Drag the quotient up, or press “Top up until done”.",
     s1roEqual: "The ledger: <b>{n} = {d} × {per} + {r}</b>. The remainder <b>{r}</b> is exactly equal to the divisor <b>{d}</b> — it is not smaller than the divisor, and the tray still holds enough to give everyone 1 more. <b>Not done yet!</b> Drag the quotient up, or press “Top up until done”.",
     s1roDone: "The ledger: <b>{n} = {d} × {q} + {r}</b>. The remainder <b>{r}</b> &lt; the divisor <b>{d}</b>: what is left cannot give everyone another one — now it is truly done.",
@@ -225,10 +227,12 @@ const STR = {
     "site.crumb.sub": "Numbers & Operations",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../computing/systems/rsa-encryption/\">RSA Public-Key Encryption · Easy to Multiply, Hard to Split</a>: <a href=\"../../../computing/systems/rsa-encryption/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.2": "<a href=\"../intervals-fences/\">Intervals & Fences · Gaps and Posts Differ by One</a>: <a href=\"../intervals-fences/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.3": "<a href=\"../negative-numbers/\">Negative Numbers · The World Below Zero</a>: <a href=\"../negative-numbers/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.4": "<a href=\"../place-value/\">Place Value & the Counting Frame · Ten Makes One</a>: <a href=\"../place-value/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.5": "<a href=\"../../geometry/clock-angles/\">Clocks & Angles · A Race Between Two Hands</a>: <a href=\"../../geometry/clock-angles/#step3\">its step 3</a>"
+    "site.bl.2": "<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/\">Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero</a>: <a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.3": "<a href=\"../intervals-fences/\">Intervals & Fences · Gaps and Posts Differ by One</a>: <a href=\"../intervals-fences/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.4": "<a href=\"../negative-numbers/\">Negative Numbers · The World Below Zero</a>: <a href=\"../negative-numbers/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.5": "<a href=\"../place-value/\">Place Value & the Counting Frame · Ten Makes One</a>: <a href=\"../place-value/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.6": "<a href=\"../why-you-cannot-divide-by-zero/\">Why Can’t You Divide by Zero, and Does 0.999… Equal 1?</a>: <a href=\"../why-you-cannot-divide-by-zero/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.7": "<a href=\"../../geometry/clock-angles/\">Clocks & Angles · A Race Between Two Hands</a>: <a href=\"../../geometry/clock-angles/#step3\">its step 3</a>"
   }
 };
 

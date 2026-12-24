@@ -108,7 +108,7 @@ s2roOff: （y 超出图上范围 10，点在图外）
 
 k 或 x 是负数时呢？ {#s2h2 .sub tag=h3 i18n=text}
 
-完整的双曲线 y = k/x 有分开的两支。两条坐标轴把平面分成四个**象限**（[[coordinate-plane#step4|各象限的正负号]]），从右上角起逆时针编号 I 到 IV。k > 0 时，两支在第 I、III 象限；k < 0 时，在第 II、IV 象限。把 x 拖过 0，点会从一支跳到另一支：任何数都不能除以 0，所以图像在那里断开。 {#s2br .explain}
+完整的双曲线 y = k/x 有分开的两支。两条坐标轴把平面分成四个**象限**（[[coordinate-plane#step4|各象限的正负号]]），从右上角起逆时针编号 I 到 IV。k > 0 时，两支在第 I、III 象限；k < 0 时，在第 II、IV 象限。把 x 拖过 0，点会从一支跳到另一支：任何数都不能除以 0，所以图像在那里断开。为什么不能除以 0，见[[why-you-cannot-divide-by-zero#ch1|《0 为什么不能做除数》第 1 章]]。 {#s2br .explain}
 
 ::: html step2-3
 brAria: "y = k/x 的两支，以及从原点到该点的长方形"

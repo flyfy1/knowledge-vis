@@ -1,0 +1,123 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-paint-colours-mix",
+ "refs": [
+  {
+   "from": "ch1.p2",
+   "to": "inside-a-phone",
+   "anchor": "screen"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "what-colour-is",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch3.p4",
+   "to": "how-a-camera-makes-a-picture",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "what-colour-is",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "exponents-logarithms",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch8.p1",
+   "to": "what-colour-is",
+   "anchor": "ch4"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "what-colour-is",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch2"
+    },
+    {
+     "from": "ch6",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-a-camera-makes-a-picture",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "inside-a-phone",
+   "links": [
+    {
+     "from": null,
+     "to": "ch1"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "exponents-logarithms",
+  "how-pixels-reach-a-screen"
+ ],
+ "bindings": [
+  "ch1.g",
+  "ch1.d",
+  "ch1.y530",
+  "ch1.b530",
+  "ch1.m530",
+  "ch1.m450",
+  "ch1.m600",
+  "ch2.lo",
+  "ch2.hi",
+  "ch2.alo",
+  "ch2.ahi",
+  "ch2.g2",
+  "ch2.ultra",
+  "ch3.no",
+  "ch3.vC",
+  "ch3.pC",
+  "ch3.tint",
+  "ch4.o",
+  "ch4.b",
+  "ch5.e",
+  "ch5.v",
+  "ch6.pru",
+  "ch6.coc",
+  "ch6.ult",
+  "ch6.ver",
+  "ch6.x",
+  "ch6.w0",
+  "ch6.w1",
+  "ch6.k1",
+  "ch6.k0",
+  "ch7.c0",
+  "ch7.c2",
+  "ch8.set",
+  "ch8.g0",
+  "ch8.g1",
+  "ch8.v0",
+  "ch8.v1",
+  "ch8.p0",
+  "ch8.p1",
+  "ch8.nw",
+  "ch9.zinc",
+  "ch9.em",
+  "ch9.ver",
+  "ch9.pru",
+  "ch9.ult",
+  "ch9.um",
+  "ch9.co",
+  "ch9.ratio"
+ ]
+}

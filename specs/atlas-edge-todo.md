@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3788 linked page pairs · 2390 covered by an atlas edge · 14 with no concept on one side · **1384 to do**.
+3995 linked page pairs · 2520 covered by an atlas edge · 14 with no concept on one side · **1461 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -36,6 +36,10 @@ anchor; a link to the page top has no anchor).
 ## 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
 - `numbers-lie` → `central-limit-theorem`
+
+## 一部手机里的十个道理 / Ten Ideas Inside One Phone → 什么颜色加什么颜色等于紫色、棕色？ / What Colors Make Brown or Purple?
+
+- `inside-a-phone` → `how-paint-colours-mix#ch1`
 
 ## 钱是从哪里来的 / Where Money Comes From → 股票与债券 · 买到的到底是什么 / Stocks & Bonds · What Do You Actually Buy
 
@@ -420,6 +424,10 @@ anchor; a link to the page top has no anchor).
 
 - `sampling#step6` → `convolution#step4`
 
+## 单位圆：sin、cos、tan 的定义、数值表与图像 / Unit Circle Explained: Sin, Cos, Tan Chart and Graphs → 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1?
+
+- `trigonometry#step4` → `why-you-cannot-divide-by-zero#ch6`: ? → extended-number-systems
+
 ## 单位圆：sin、cos、tan 的定义、数值表与图像 / Unit Circle Explained: Sin, Cos, Tan Chart and Graphs → 声音从振动来 · 米粒会跳的鼓 / Sound from Vibration · A Drum with Jumping Rice
 
 - `trigonometry#step5` → `sound-vibration#step2`: ? → sound-vibration
@@ -580,6 +588,10 @@ anchor; a link to the page top has no anchor).
 ## 定积分 · 把小条加回整体 / The Definite Integral · Adding the Strips Back Up → 导数 · 把平均压成此刻 / The Derivative · Squeezing the Average into the Instant
 
 - `integral#step5` → `derivative#step2`: ? → derivative
+
+## 导数 · 把平均压成此刻 / The Derivative · Squeezing the Average into the Instant → 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1?
+
+- `derivative#step1` → `why-you-cannot-divide-by-zero#ch3`
 
 ## 导数 · 把平均压成此刻 / The Derivative · Squeezing the Average into the Instant → 抛物线 · 投篮的弧线 / Parabolas · The Arc of a Shot
 
@@ -1103,6 +1115,10 @@ anchor; a link to the page top has no anchor).
 
 - `resonance#step1` → `why-3d-prints-fail#ch8`
 
+## 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way → 动画的原理：静止的画为什么会动得像活的 / How Does Animation Work? The 12 Principles, Tried Out
+
+- `resonance#step1` → `how-animation-works#ch6`: ? → overlapping-action
+
 ## 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
 
 - `resonance#step5` → `interference#step3`
@@ -1184,6 +1200,10 @@ anchor; a link to the page top has no anchor).
 ## 圆的认识 · 圆规、半径与 π / The Circle · Compass, Radius and π → 乘法是面积 · 点阵铺成一块地 / Multiplication Is Area · Arrays Become a Tiled Floor
 
 - `circle-intro#step5` → `area-model#step1`: ? → area-model-multiplication
+
+## 时钟与角度 · 两根针的赛跑 / Clocks & Angles · A Race Between Two Hands → 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero
+
+- `clock-angles#step0` → `why-an-hour-has-sixty-minutes#ch2`
 
 ## 时钟与角度 · 两根针的赛跑 / Clocks & Angles · A Race Between Two Hands → 为什么有白天和黑夜？地球自转与昼夜交替的原因 / What Causes Day and Night? The Earth’s Rotation Explained
 
@@ -1563,6 +1583,10 @@ anchor; a link to the page top has no anchor).
 
 - `markov-chains#step8` → `probability-frequency#step4`
 
+## 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger → 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose
+
+- `mechanical-energy#step5` → `what-is-the-trolley-problem#ch8`
+
 ## 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger → 杠杆与滑轮 · 支点挪一挪，省力见分晓 / Levers & Pulleys · Move the Fulcrum, Feel the Trade
 
 - `mechanical-energy#step5` → `lever-pulley#step3`
@@ -1691,6 +1715,10 @@ anchor; a link to the page top has no anchor).
 
 - `sequences-series#step3` → `why-achilles-catches-the-tortoise#ch2`: ? → zeno-dichotomy-achilles
 
+## 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains → 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1?
+
+- `sequences-series#step3` → `why-you-cannot-divide-by-zero#ch9`: ? → repeating-nines-equal-one
+
 ## 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains → 找规律：怎样找出规律、算出第 n 个（图解和例题） / Number Patterns: How to Find the Rule and the nth Term
 
 - `sequences-series#step5` → `patterns-sequences#step0`
@@ -1792,6 +1820,18 @@ anchor; a link to the page top has no anchor).
 
 - `interest-rates-bonds#step5` → `supply-demand#step0`: ? → supply-demand
 
+## 什么颜色加什么颜色等于紫色、棕色？ / What Colors Make Brown or Purple? → 一部手机里的十个道理 / Ten Ideas Inside One Phone
+
+- `how-paint-colours-mix#ch1` → `inside-a-phone#screen`: ? → metamerism-rgb-subpixels
+
+## 什么颜色加什么颜色等于紫色、棕色？ / What Colors Make Brown or Purple? → 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture?
+
+- `how-paint-colours-mix#ch3` → `how-a-camera-makes-a-picture#ch8`: mixing-purple-paint → bayer-demosaicing
+
+## 什么颜色加什么颜色等于紫色、棕色？ / What Colors Make Brown or Purple? → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
+
+- `how-paint-colours-mix#ch6` → `exponents-logarithms#step2`: tinting-strength → exp-log
+
 ## 颜色到底是什么 / What Colour Is → 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space
 
 - `what-colour-is#ch1` → `what-travels-through-empty-space#ch7`: cone-response-trichromacy → em-spectrum-photon-energy
@@ -1803,6 +1843,18 @@ anchor; a link to the page top has no anchor).
 ## 颜色到底是什么 / What Colour Is → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
 - `what-colour-is#ch7` → `reflection-refraction#step2`: pigment-structural-colour → ?
+
+## 动画的原理：静止的画为什么会动得像活的 / How Does Animation Work? The 12 Principles, Tried Out → 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger
+
+- `how-animation-works#ch1` → `mechanical-energy#step2`
+
+## 动画的原理：静止的画为什么会动得像活的 / How Does Animation Work? The 12 Principles, Tried Out → 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way
+
+- `how-animation-works#ch6` → `resonance#step1`: overlapping-action → ?
+
+## 动画的原理：静止的画为什么会动得像活的 / How Does Animation Work? The 12 Principles, Tried Out → Three.js 是怎么把一个场景画出来的 / How Three.js Draws a Scene
+
+- `how-animation-works#ch7` → `how-threejs-draws-a-scene#ch12`: keyframes-inbetweening → raycaster-picking, quaternion-slerp
 
 ## 蒙太奇是什么：剪辑为什么看着不跳 / Types of Cuts and the Kuleshov Effect: How Film Editing Works → 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture?
 
@@ -1896,6 +1948,10 @@ anchor; a link to the page top has no anchor).
 ## 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture? → 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight
 
 - `how-a-camera-makes-a-picture#ch3` → `eye-vision#step4`: aperture-depth-of-field → ?
+
+## 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture? → 什么颜色加什么颜色等于紫色、棕色？ / What Colors Make Brown or Purple?
+
+- `how-a-camera-makes-a-picture#ch8` → `how-paint-colours-mix#ch3`: bayer-demosaicing → mixing-purple-paint
 
 ## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight
 
@@ -2199,6 +2255,26 @@ anchor; a link to the page top has no anchor).
 ## 电池为什么就是装不下更多电 / Why Batteries Just Can't Hold More Charge → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
 
 - `why-batteries-hold-so-little#ch10` → `exponents-logarithms`
+
+## 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream? → 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
+
+- `why-salt-melts-ice#ch1` → `frozen-bubble#step0`: ? → frozen-bubble
+
+## 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream? → 原子为什么会粘在一起 / Why Atoms Stick Together
+
+- `why-salt-melts-ice#ch2` → `why-atoms-stick-together#ch7`: ? → intermolecular-forces, lennard-jones-md
+
+## 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream? → 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ
+
+- `why-salt-melts-ice#ch3` → `how-ocean-currents-work#ch4`: freezing-point-depression → thermohaline-circulation
+
+## 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream? → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
+
+- `why-salt-melts-ice#ch7` → `why-oil-and-water-dont-mix#ch8`: ice-cream-frozen-fraction → ?
+
+## 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream? → 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack?
+
+- `why-salt-melts-ice#ch9` → `why-concrete-hardens#ch8`: ? → concrete-carbonation-corrosion
 
 ## 孩子是怎么学会说话的 / How Children Learn to Talk → 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do
 
@@ -2830,6 +2906,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-threejs-draws-a-scene#ch4` → `how-perspective-works#ch2`: projection-depth-precision → vanishing-point-horizon
 
+## Three.js 是怎么把一个场景画出来的 / How Three.js Draws a Scene → 动画的原理：静止的画为什么会动得像活的 / How Does Animation Work? The 12 Principles, Tried Out
+
+- `how-threejs-draws-a-scene#ch12` → `how-animation-works#ch7`: raycaster-picking, quaternion-slerp → keyframes-inbetweening
+
 ## Three.js 是怎么把一个场景画出来的 / How Three.js Draws a Scene → 高阶机器人学 · 从角度到末端 / Advanced Robotics · From Angles to the End Effector
 
 - `how-threejs-draws-a-scene#ch14` → `robot-kinematics`
@@ -3219,6 +3299,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-ocean-currents-work#ch2` → `how-fluids-flow#ch10`: ? → turbulence-navier-stokes-frontier
 
+## 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ → 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream?
+
+- `how-ocean-currents-work#ch4` → `why-salt-melts-ice#ch3`: thermohaline-circulation → freezing-point-depression
+
 ## 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ → 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It?
 
 - `how-ocean-currents-work#ch5` → `how-carbon-dating-works#ch7`: ? → reservoir-effect
@@ -3312,6 +3396,10 @@ anchor; a link to the page top has no anchor).
 ## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 风险池化与保险 · 一万人各摊一点 / Risk Pooling & Insurance · Ten Thousand People Each Chip In
 
 - `what-magnitude-means#ch8` → `risk-pooling#step1`: earthquake-prediction → risk-pooling
+
+## 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes → 爆米花为什么会爆开：一粒玉米里的高压锅 / Why Does Popcorn Pop? A Pressure Cooker in Every Kernel
+
+- `why-volcanoes-erupt#ch2` → `why-popcorn-pops#ch4`: volatile-exsolution → starch-foam-expansion
 
 ## 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes → 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age
 
@@ -3673,6 +3761,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-concrete-hardens#ch2` → `how-rocks-form#ch1`: ? → three-rock-types
 
+## 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack? → 海底隧道是怎么建的，水为什么不灌进来 / How Are Underwater Tunnels Built, and Why Don't They Flood?
+
+- `why-concrete-hardens#ch5` → `how-tunnels-are-built-underwater#ch5`: concrete-curing → ?
+
 ## 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack? → 高楼怎么抗震？ / How Do Buildings Withstand Earthquakes?
 
 - `why-concrete-hardens#ch6` → `how-buildings-survive-earthquakes#ch4`: reinforced-concrete-section → ductility-energy-dissipation
@@ -3684,6 +3776,10 @@ anchor; a link to the page top has no anchor).
 ## 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack? → 随机游走与布朗运动 / Random Walks and Brownian Motion
 
 - `why-concrete-hardens#ch8` → `random-walks#ch3`: concrete-carbonation-corrosion → brownian-motion-diffusion
+
+## 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack? → 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream?
+
+- `why-concrete-hardens#ch8` → `why-salt-melts-ice#ch9`: concrete-carbonation-corrosion → ?
 
 ## 火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮 / How Do Trains Stay on the Track? Wheels, Curves, Rails and Maglev → 发动机和电动机的工作原理：油车和电车差在哪 / How Car Engines and Electric Motors Work: Gas vs Electric
 
@@ -3744,6 +3840,18 @@ anchor; a link to the page top has no anchor).
 ## 桥为什么不塌 / Why Bridges Stand → 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger
 
 - `why-bridges-stand#ch6` → `mechanical-energy`: structural-dynamics-damping → ?
+
+## 海底隧道是怎么建的，水为什么不灌进来 / How Are Underwater Tunnels Built, and Why Don't They Flood? → 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack?
+
+- `how-tunnels-are-built-underwater#ch5` → `why-concrete-hardens#ch5`: ? → concrete-curing
+
+## 奶酪是怎么做的，为什么有的会拉丝 / How Is Cheese Made, and Why Does It Melt? → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
+
+- `how-cheese-is-made#ch1` → `why-oil-and-water-dont-mix#ch8`: casein-micelle → ?
+
+## 奶酪是怎么做的，为什么有的会拉丝 / How Is Cheese Made, and Why Does It Melt? → 为什么煎过烤过的更香 / Why Browned Food Tastes Better
+
+- `how-cheese-is-made#ch11` → `why-browning-tastes-good#ch1`: ? → maillard-vs-caramelisation
 
 ## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor
 
@@ -3836,6 +3944,10 @@ anchor; a link to the page top has no anchor).
 - `why-cooking-times-vary#ch4` → `activation-energy#step2`: collagen-gelatin-time → activation-energy
 - `why-cooking-times-vary#ch9` → `activation-energy#step2`: time-temperature-pasteurisation → activation-energy
 
+## 一块肉要煮多久 / How Long Food Takes to Cook → 爆米花为什么会爆开：一粒玉米里的高压锅 / Why Does Popcorn Pop? A Pressure Cooker in Every Kernel
+
+- `why-cooking-times-vary#ch7` → `why-popcorn-pops#ch2`: ? → popcorn-hull-pressure-vessel
+
 ## 一块肉要煮多久 / How Long Food Takes to Cook → 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space
 
 - `why-cooking-times-vary#ch8` → `what-travels-through-empty-space#ch7`: ? → em-spectrum-photon-energy
@@ -3860,9 +3972,50 @@ anchor; a link to the page top has no anchor).
 
 - `why-oil-and-water-dont-mix#ch4` → `why-cooking-times-vary#ch3`: emulsifier-film → protein-set-temperatures
 
-## 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour → 为什么煎过烤过的更香 / Why Browned Food Tastes Better
+## 油和水为什么不相溶 / Why Don't Oil and Water Mix? → 奶酪是怎么做的，为什么有的会拉丝 / How Is Cheese Made, and Why Does It Melt?
 
-- `how-coffee-and-tea-extract#ch7` → `why-browning-tastes-good#ch1`: six-tea-types-processing → maillard-vs-caramelisation
+- `why-oil-and-water-dont-mix#ch8` → `how-cheese-is-made#ch2`: ? → rennet-clotting
+
+## 油和水为什么不相溶 / Why Don't Oil and Water Mix? → 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream?
+
+- `why-oil-and-water-dont-mix#ch8` → `why-salt-melts-ice#ch7`: ? → ice-cream-frozen-fraction
+
+## 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown? → 辣为什么不是一种味道 / Why Spicy Is Not a Taste
+
+- `why-onions-make-you-cry#ch3` → `why-spicy-is-not-a-taste#ch2`: onion-lachrymatory-factor → capsaicin-trpv1
+
+## 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown? → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
+
+- `why-onions-make-you-cry#ch4` → `how-fluids-flow#ch8`
+
+## 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown? → 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour
+
+- `why-onions-make-you-cry#ch7` → `how-coffee-and-tea-extract#ch7`: polyphenol-oxidase-browning → six-tea-types-processing
+
+## 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown? → pH 标度 / The pH Scale
+
+- `why-onions-make-you-cry#ch8` → `ph-scale#step1`: antioxidant-lag → ph-scale
+
+## 爆米花为什么会爆开：一粒玉米里的高压锅 / Why Does Popcorn Pop? A Pressure Cooker in Every Kernel → 一块肉要煮多久 / How Long Food Takes to Cook
+
+- `why-popcorn-pops#ch2` → `why-cooking-times-vary#ch7`: popcorn-hull-pressure-vessel → ?
+- `why-popcorn-pops#ch11` → `why-cooking-times-vary#ch8`
+
+## 爆米花为什么会爆开：一粒玉米里的高压锅 / Why Does Popcorn Pop? A Pressure Cooker in Every Kernel → 压强 / Pressure
+
+- `why-popcorn-pops#ch2` → `pressure#step0`: popcorn-hull-pressure-vessel → pressure
+
+## 爆米花为什么会爆开：一粒玉米里的高压锅 / Why Does Popcorn Pop? A Pressure Cooker in Every Kernel → 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes
+
+- `why-popcorn-pops#ch4` → `why-volcanoes-erupt#ch2`: starch-foam-expansion → volatile-exsolution
+
+## 爆米花为什么会爆开：一粒玉米里的高压锅 / Why Does Popcorn Pop? A Pressure Cooker in Every Kernel → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
+
+- `why-popcorn-pops#ch5` → `sound-waves#step4`
+
+## 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour → 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown?
+
+- `how-coffee-and-tea-extract#ch7` → `why-onions-make-you-cry#ch7`: six-tea-types-processing → polyphenol-oxidase-browning
 
 ## 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour → 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor
 
@@ -3875,6 +4028,14 @@ anchor; a link to the page top has no anchor).
 ## 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
 
 - `how-coffee-and-tea-extract#ch9` → `what-sleep-does`: caffeine-half-life → ?
+
+## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown?
+
+- `why-spicy-is-not-a-taste#ch3` → `why-onions-make-you-cry#ch3`: sichuan-pepper-tingle → onion-lachrymatory-factor
+
+## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 奶酪是怎么做的，为什么有的会拉丝 / How Is Cheese Made, and Why Does It Melt?
+
+- `why-spicy-is-not-a-taste#ch6` → `how-cheese-is-made#ch1`: ? → casein-micelle
 
 ## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 钱能买到多少快乐 / How Much Happiness Money Buys
 
@@ -4337,6 +4498,34 @@ anchor; a link to the page top has no anchor).
 
 - `how-the-pyramids-were-built#ch10` → `why-farming-began#ch8`: pyramid-labour-arithmetic → population-ratchet-farming
 
+## 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero → 为什么有白天和黑夜？地球自转与昼夜交替的原因 / What Causes Day and Night? The Earth’s Rotation Explained
+
+- `why-an-hour-has-sixty-minutes#ch4` → `day-night-rotation#step4`
+
+## 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero → 圆周角定理：定义、证明、推论和算例 / Inscribed Angle Theorem: Definition, Proof and Examples
+
+- `why-an-hour-has-sixty-minutes#ch7` → `circle-angles#step7`
+
+## 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero → 时钟与角度 · 两根针的赛跑 / Clocks & Angles · A Race Between Two Hands
+
+- `why-an-hour-has-sixty-minutes#ch7` → `clock-angles#step1`: ? → clock-angles
+
+## 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero → 法国大革命的原因：债务、面包和一张选票 / What Caused the French Revolution? Debt, Bread and How Votes Were Counted
+
+- `why-an-hour-has-sixty-minutes#ch8` → `what-caused-the-french-revolution#ch1`: decimal-time-1793 → ?
+
+## 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero → 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained
+
+- `why-an-hour-has-sixty-minutes#ch10` → `why-things-keep-spinning#ch10`: time-division-frontier → ?
+
+## 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero → 北斗和 GPS 的定位原理，为什么在高楼间会漂移 / How Does GPS Work, and Why Does It Fail Between Tall Buildings?
+
+- `why-an-hour-has-sixty-minutes#ch10` → `how-gps-finds-you#ch2`: time-division-frontier → ?
+
+## 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero → 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time
+
+- `why-an-hour-has-sixty-minutes#ch10` → `how-gravity-bends-time#ch3`: time-division-frontier → ?
+
 ## 创新扩散曲线：好发明为什么要几十年才普及 / The Technology Adoption Curve: Why Good Inventions Spread Slowly → 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain
 
 - `why-inventions-spread-slowly#ch3` → `why-the-industrial-revolution-started-in-britain#ch3`: adoption-depends-on-payoff → high-wage-induced-innovation
@@ -4716,6 +4905,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-learning-a-language-is-hard#ch2` → `phonemes#step1`: foreign-accent-perception → phonemes
 
+## 学会一门外语要多久，成年人为什么学得慢 / How Long Does It Take to Learn a Language, and Why Is It Hard for Adults? → 英语单词为什么不按发音拼写 / Why Is English Spelling So Weird? Silent Letters and the Great Vowel Shift
+
+- `why-learning-a-language-is-hard#ch2` → `why-english-spelling-is-strange#ch8`: foreign-accent-perception → deep-orthography
+
 ## 学会一门外语要多久，成年人为什么学得慢 / How Long Does It Take to Learn a Language, and Why Is It Hard for Adults? → 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From
 
 - `why-learning-a-language-is-hard#ch9` → `what-keeps-us-going#ch4`: ? → goal-gradient-middle-slump
@@ -4748,9 +4941,33 @@ anchor; a link to the page top has no anchor).
 
 - `how-poems-keep-time#ch8` → `why-a-few-words-do-most-of-the-work`: chance-metre-baseline → ?
 
+## 机器翻译的原理：翻译软件为什么还会翻错 / How Does Google Translate Work, and How Accurate Is It? → 学会一门外语要多久，成年人为什么学得慢 / How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?
+
+- `how-machine-translation-works#ch1` → `why-learning-a-language-is-hard#ch1`: ? → language-distance-hours
+
+## 机器翻译的原理：翻译软件为什么还会翻错 / How Does Google Translate Work, and How Accurate Is It? → 神经网络到底是什么 / What Is a Neural Network?
+
+- `how-machine-translation-works#ch5` → `what-a-neural-network-is`
+
+## 机器翻译的原理：翻译软件为什么还会翻错 / How Does Google Translate Work, and How Accurate Is It? → 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look
+
+- `how-machine-translation-works#ch5` → `attention-mechanism`
+
+## 机器翻译的原理：翻译软件为什么还会翻错 / How Does Google Translate Work, and How Accurate Is It? → 绩效考核为什么常常不准：评分者、强制分布和彼得原理 / Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle
+
+- `how-machine-translation-works#ch6` → `why-performance-ratings-go-wrong#ch3`: bleu-score → interrater-reliability-ratings
+
+## 机器翻译的原理：翻译软件为什么还会翻错 / How Does Google Translate Work, and How Accurate Is It? → 造出并运行一个最前沿的大语言模型，需要什么 / What It Takes to Build and Run a Frontier Large Language Model
+
+- `how-machine-translation-works#ch10` → `what-a-frontier-model-takes#ch7`: machine-translation-frontier → lora-finetuning, benchmark-noise
+
 ## 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work → 语言为什么会变 / Why Languages Change
 
 - `why-a-few-words-do-most-of-the-work#ch3` → `how-languages-change#ch9`: word-length-efficient-coding → glottochronology
+
+## 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work → 英语单词为什么不按发音拼写 / Why Is English Spelling So Weird? Silent Letters and the Great Vowel Shift
+
+- `why-a-few-words-do-most-of-the-work#ch3` → `why-english-spelling-is-strange#ch8`: word-length-efficient-coding → deep-orthography
 
 ## 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work → 词向量 · 把词摆成地图 / Word Embeddings · Words as a Map
 
@@ -4798,6 +5015,14 @@ anchor; a link to the page top has no anchor).
 
 - `how-lost-scripts-are-read#ch10` → `do-animals-have-language#ch10`: decipherment-frontier → animal-communication-frontier
 
+## 英语单词为什么不按发音拼写 / Why Is English Spelling So Weird? Silent Letters and the Great Vowel Shift → 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work
+
+- `why-english-spelling-is-strange#ch8` → `why-a-few-words-do-most-of-the-work#ch3`: deep-orthography → word-length-efficient-coding
+
+## 英语单词为什么不按发音拼写 / Why Is English Spelling So Weird? Silent Letters and the Great Vowel Shift → 学会一门外语要多久，成年人为什么学得慢 / How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?
+
+- `why-english-spelling-is-strange#ch11` → `why-learning-a-language-is-hard#ch2`: ? → foreign-accent-perception
+
 ## 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth → 抛物线 · 投篮的弧线 / Parabolas · The Arc of a Shot
 
 - `is-the-golden-ratio-real#ch1` → `parabola#step2`: golden-ratio → parabola
@@ -4817,6 +5042,26 @@ anchor; a link to the page top has no anchor).
 ## 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
 
 - `is-the-golden-ratio-real#ch9` → `why-we-choose-badly#ch7`: ? → behavioural-replication-record
+
+## 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1? → 导数 · 把平均压成此刻 / The Derivative · Squeezing the Average into the Instant
+
+- `why-you-cannot-divide-by-zero#ch3` → `derivative#step1`
+
+## 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1? → 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight
+
+- `why-you-cannot-divide-by-zero#ch4` → `a-secret-in-public#mod`: ? → modular-arithmetic-finite-fields
+
+## 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1? → 单位圆：sin、cos、tan 的定义、数值表与图像 / Unit Circle Explained: Sin, Cos, Tan Chart and Graphs
+
+- `why-you-cannot-divide-by-zero#ch6` → `trigonometry#step4`: extended-number-systems → ?
+
+## 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1? → 实数与数轴 · √2 落在哪一点 / Real Numbers & the Number Line · Where √2 Lands
+
+- `why-you-cannot-divide-by-zero#ch9` → `real-number-line#step2`: repeating-nines-equal-one → real-number-line
+
+## 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1? → 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains
+
+- `why-you-cannot-divide-by-zero#ch9` → `sequences-series#step3`: repeating-nines-equal-one → ?
 
 ## 有限制的时候，怎么找到最好的 / The Best You Can Do Under Constraints → 回归与相关 · 散点云里拉一条最贴的线 / Regression & Correlation · The Best Line Through a Cloud
 
@@ -4856,6 +5101,46 @@ anchor; a link to the page top has no anchor).
 
 - `how-much-is-in-a-table#ch6` → `diversification#step1`: random-matrix-noise-floor → diversification
 
+## 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet? → 看不清质量的时候：柠檬市场与保险 / When Buyers Can't See Quality: Lemons and Insurance
+
+- `is-pascals-wager-a-good-bet#ch3` → `when-buyers-cant-see-quality#ch1`: ? → certainty-equivalent-insurance
+
+## 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet? → 什么是“计算”，有什么是永远算不出来的 / What Computing Is, and What Can Never Be Computed
+
+- `is-pascals-wager-a-good-bet#ch4` → `what-computers-cannot-compute#ch5`: ? → diagonal-argument
+
+## 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet? → 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes
+
+- `is-pascals-wager-a-good-bet#ch7` → `how-habits-form#ch3`: belief-at-will → habit-formation-time
+
+## 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet? → 我们是不是活在模拟世界里：缸中之脑和睡美人 / Are We Living in a Simulation? What the Argument Really Says
+
+- `is-pascals-wager-a-good-bet#ch8` → `are-we-living-in-a-simulation#ch3`: pascals-mugging → bland-indifference
+
+## 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet? → 博弈论 · 先看对手会怎么选 / Game Theory · Look at the Other Choice First
+
+- `is-pascals-wager-a-good-bet#ch9` → `game-theory#step0`: ? → game-theory
+
+## 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet? → 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose
+
+- `is-pascals-wager-a-good-bet#ch9` → `what-is-the-trolley-problem#ch2`: ? → act-rule-consequentialism
+
+## 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
+
+- `what-is-the-trolley-problem#ch7` → `why-we-choose-badly#ch7`: ? → behavioural-replication-record
+
+## 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose → 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger
+
+- `what-is-the-trolley-problem#ch8` → `mechanical-energy#step5`
+
+## 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose → 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI
+
+- `what-is-the-trolley-problem#ch10` → `what-consciousness-is#ch11`: ethics-of-machines-frontier → machine-consciousness-question
+
+## 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose → 陌生人为什么能合作 / Why Strangers Cooperate
+
+- `what-is-the-trolley-problem#ch11` → `why-strangers-cooperate#ch6`: ? → public-goods-game
+
 ## 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
 
 - `what-consciousness-is#ch1` → `what-sleep-does#ch3`: ? → rem-vs-deep-sleep
@@ -4867,6 +5152,22 @@ anchor; a link to the page top has no anchor).
 ## 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI → 大脑是怎么分工的 / Parts of the Brain and What They Do
 
 - `what-consciousness-is#ch4` → `how-the-brain-divides-its-work#ch7`
+
+## 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI → 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose
+
+- `what-consciousness-is#ch11` → `what-is-the-trolley-problem#ch10`: machine-consciousness-question → ethics-of-machines-frontier
+
+## 我们是不是活在模拟世界里：缸中之脑和睡美人 / Are We Living in a Simulation? What the Argument Really Says → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
+
+- `are-we-living-in-a-simulation#ch1` → `how-arguments-work#ch2`: simulation-trilemma → valid-vs-sound-argument
+
+## 我们是不是活在模拟世界里：缸中之脑和睡美人 / Are We Living in a Simulation? What the Argument Really Says → 双缝实验 · 一颗一颗的粒子，也走出干涉条纹 / The Double-Slit Experiment · Single Particles Still Build Fringes
+
+- `are-we-living-in-a-simulation#ch6` → `double-slit`
+
+## 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself → 我们是不是活在模拟世界里：缸中之脑和睡美人 / Are We Living in a Simulation? What the Argument Really Says
+
+- `how-arguments-work#ch2` → `are-we-living-in-a-simulation#ch1`: valid-vs-sound-argument → simulation-trilemma
 
 ## 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself → 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit
 
@@ -5353,6 +5654,10 @@ anchor; a link to the page top has no anchor).
 ## 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably → 最小可行产品：做出来之前，怎么知道有没有人要 / Minimum Viable Products and A/B Tests: How to Tell If Anyone Wants Your Idea
 
 - `why-we-choose-badly#ch5` → `will-anyone-want-it#ch5`: overconfidence-calibration → ?
+
+## 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably → 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose
+
+- `why-we-choose-badly#ch7` → `what-is-the-trolley-problem#ch7`: behavioural-replication-record → ?
 
 ## 钱能买到多少快乐 / How Much Happiness Money Buys → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
 
@@ -5968,6 +6273,10 @@ anchor; a link to the page top has no anchor).
 ## 污水处理的流程和化粪池原理：马桶冲下去的水去哪了 / How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
 
 - `where-wastewater-goes#ch2` → `how-fluids-flow#ch6`: sewer-trap-gravity-flow → reynolds-number
+
+## 污水处理的流程和化粪池原理：马桶冲下去的水去哪了 / How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush → 海底隧道是怎么建的，水为什么不灌进来 / How Are Underwater Tunnels Built, and Why Don't They Flood?
+
+- `where-wastewater-goes#ch3` → `how-tunnels-are-built-underwater#ch3`: ? → tunnel-boring-shield
 
 ## 污水处理的流程和化粪池原理：马桶冲下去的水去哪了 / How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush → 碳循环 · 大气里的碳去了哪里 / The Carbon Cycle · Where the Atmosphere’s Carbon Goes
 

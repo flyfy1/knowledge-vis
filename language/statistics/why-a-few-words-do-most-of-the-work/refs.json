@@ -78,6 +78,11 @@
    "anchor": "ch9"
   },
   {
+   "from": "ch3.limit",
+   "to": "why-english-spelling-is-strange",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch4.p1",
    "to": "entropy",
    "anchor": "step2"
@@ -156,6 +161,11 @@
    "from": "ch6.p3",
    "to": "embeddings",
    "anchor": "step1"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "how-machine-translation-works",
+   "anchor": "ch8"
   }
  ],
  "backlinks": [
@@ -247,6 +257,19 @@
    ]
   },
   {
+   "from": "how-machine-translation-works",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch6"
+    },
+    {
+     "from": "ch8",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "how-chinese-characters-work",
    "links": [
     {
@@ -269,6 +292,15 @@
     {
      "from": "ch6",
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-english-spelling-is-strange",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch3"
     }
    ]
   },

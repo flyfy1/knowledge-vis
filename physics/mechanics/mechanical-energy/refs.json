@@ -11,9 +11,23 @@
    "from": "s5e",
    "to": "how-an-engine-moves-a-car",
    "anchor": "ch7"
+  },
+  {
+   "from": "s5e",
+   "to": "what-is-the-trolley-problem",
+   "anchor": "ch8"
   }
  ],
  "backlinks": [
+  {
+   "from": "how-animation-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
+    }
+   ]
+  },
   {
    "from": "what-killed-the-dinosaurs",
    "links": [
@@ -74,6 +88,15 @@
     {
      "from": "ch10",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "what-is-the-trolley-problem",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step5"
     }
    ]
   },

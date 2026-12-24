@@ -1,0 +1,196 @@
+{
+  "slug": "why-english-spelling-is-strange",
+  "path": "language/writing/why-english-spelling-is-strange/",
+  "category": "language",
+  "subtopic": "writing",
+  "stage": "senior",
+  "title": {
+    "zh": "英语单词为什么不按发音拼写",
+    "en": "Why Is English Spelling So Weird? Silent Letters and the Great Vowel Shift"
+  },
+  "desc": {
+    "zh": "英语单词为什么不按发音拼写？多数字母记的是六百年前的读音，后来元音整排挪了位，拼法却定住了；还有些字母是照着拉丁文添的，从来没人读过。五个可以动手的模型，看规则到底管得住多少词。",
+    "en": "Why is English spelling so weird? Most of it records how words sounded 600 years ago. Silent letters, the Great Vowel Shift, and what the rules still cover."
+  },
+  "tags": [
+    {
+      "zh": "英语拼写",
+      "en": "English Spelling"
+    },
+    {
+      "zh": "不发音的字母",
+      "en": "Silent Letters"
+    },
+    {
+      "zh": "元音大推移",
+      "en": "Great Vowel Shift"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "silent-letters",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "不发音的字母",
+        "en": "Silent letters"
+      },
+      "desc": {
+        "zh": "knight 的 k 和 gh 从前都读；字母留着，音丢了。",
+        "en": "The k and gh of knight were once heard; the letters stayed when the sounds went."
+      },
+      "aliases": {
+        "zh": [
+          "哑字母",
+          "英语为什么有不发音的字母",
+          "knight 为什么不读 k"
+        ],
+        "en": [
+          "why are there silent letters in English",
+          "silent k",
+          "why is the k silent in knight",
+          "ghoti"
+        ]
+      },
+      "relatedPages": [
+        "how-languages-change"
+      ]
+    },
+    {
+      "id": "great-vowel-shift",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "元音大推移",
+        "en": "The Great Vowel Shift"
+      },
+      "desc": {
+        "zh": "1400 到 1700 年，英语长元音整排升高，最高的两个变成双元音，没有撞车。",
+        "en": "From about 1400 to 1700 the long vowels of English rose in step and the top two became gliding vowels, with no collisions."
+      },
+      "aliases": {
+        "zh": [
+          "英语元音大转移",
+          "元音大换位",
+          "长元音推移"
+        ],
+        "en": [
+          "great vowel shift explained",
+          "English long vowels shift",
+          "vowel shift English"
+        ]
+      },
+      "relatedPages": [
+        "how-languages-change",
+        "vowel-space"
+      ]
+    },
+    {
+      "id": "etymological-respelling",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "词源改写",
+        "en": "Etymological respelling"
+      },
+      "desc": {
+        "zh": "debt 的 b 照拉丁文添上，从来没人读过；island 的 s 是认错了祖先。",
+        "en": "The b of debt was added to match Latin and never spoken; the s of island came from a mistaken ancestor."
+      },
+      "aliases": {
+        "zh": [
+          "debt 为什么有 b",
+          "照拉丁文改拼写"
+        ],
+        "en": [
+          "why is there a b in debt",
+          "why is there an s in island",
+          "inserted silent letters"
+        ]
+      },
+      "relatedPages": [
+        "how-chinese-characters-work"
+      ]
+    },
+    {
+      "id": "deep-orthography",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "拼写的深浅：读和写各能猜对多少",
+        "en": "Deep and shallow spelling systems"
+      },
+      "desc": {
+        "zh": "七条规则读对 200 个常用词里的 151 个；同一张表里，少见些的词更守规矩。",
+        "en": "Seven rules read 151 of the 200 commonest short words, and the rarer words on the list obey better."
+      },
+      "aliases": {
+        "zh": [
+          "正字法深度",
+          "英语拼写规则",
+          "拼写透明度"
+        ],
+        "en": [
+          "orthographic depth",
+          "orthographic transparency",
+          "English spelling rules",
+          "is English phonetic"
+        ]
+      },
+      "relatedPages": [
+        "how-chinese-characters-work",
+        "why-a-few-words-do-most-of-the-work"
+      ]
+    },
+    {
+      "id": "spelling-reform-tradeoff",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "拼写改革的难处",
+        "en": "The trade-off in spelling reform"
+      },
+      "desc": {
+        "zh": "一音一形要先选口音，同音词还会合并。",
+        "en": "One spelling per sound means choosing an accent and merging words that sound alike."
+      },
+      "aliases": {
+        "zh": [
+          "英语拼写改革",
+          "简化拼写"
+        ],
+        "en": [
+          "English spelling reform",
+          "why don’t we fix English spelling",
+          "simplified spelling"
+        ]
+      },
+      "relatedPages": [
+        "why-a-few-firms-win"
+      ]
+    },
+    {
+      "id": "english-spelling-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "前沿：自动改错和语言模型（2026 年 12 月）",
+        "en": "Frontier: autocorrect and language models (December 2026)"
+      },
+      "desc": {
+        "zh": "机器让标准拼法更稳，美式更占上风；会不会改变拼写还不知道。",
+        "en": "Machines hold the standard in place and favour American forms; whether they will change spelling is unknown."
+      },
+      "aliases": {
+        "zh": [
+          "自动改错会改变拼写吗"
+        ],
+        "en": [
+          "will autocorrect change spelling",
+          "AI and British spelling"
+        ]
+      },
+      "relatedPages": [
+        "how-languages-change"
+      ]
+    }
+  ]
+}

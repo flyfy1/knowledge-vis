@@ -18,6 +18,11 @@
    "anchor": "step1"
   },
   {
+   "from": "dmq",
+   "to": "why-an-hour-has-sixty-minutes",
+   "anchor": "ch7"
+  },
+  {
    "from": "s2e",
    "to": "trigonometry",
    "anchor": "step3"
@@ -53,6 +58,15 @@
     {
      "from": "ch1",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "why-an-hour-has-sixty-minutes",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step6"
     }
    ]
   },

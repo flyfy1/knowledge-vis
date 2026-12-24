@@ -8,6 +8,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "s1e",
+   "to": "are-we-living-in-a-simulation",
+   "anchor": "ch4"
+  },
+  {
    "from": "s2e",
    "to": "why-probability-fools-us",
    "anchor": "ch2"
@@ -190,6 +195,24 @@
     {
      "from": "ch1",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "is-pascals-wager-a-good-bet",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "are-we-living-in-a-simulation",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step1"
     }
    ]
   },

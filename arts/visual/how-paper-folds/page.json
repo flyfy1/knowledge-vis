@@ -1,0 +1,103 @@
+{
+  "slug": "how-paper-folds",
+  "kind": "essay",
+  "status": "live",
+  "category": "arts",
+  "subtopic": "visual",
+  "stage": "senior",
+  "path": "arts/visual/how-paper-folds/",
+  "tags": [
+    {
+      "zh": "折纸",
+      "en": "Origami"
+    },
+    {
+      "zh": "几何",
+      "en": "Geometry"
+    },
+    {
+      "zh": "翻倍",
+      "en": "Doubling"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "created": "2026-12-24",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224b",
+  "dynamicKeys": {
+    "u": [
+      "mm",
+      "cm",
+      "m",
+      "km",
+      "deg",
+      "pct"
+    ],
+    "ch2": [
+      "times"
+    ],
+    "ch2.say": [
+      "start",
+      "go",
+      "stop",
+      "none"
+    ],
+    "ch4": [
+      "times"
+    ],
+    "ch4.say": [
+      "none",
+      "part",
+      "sharp"
+    ],
+    "ch6": [
+      "wayn"
+    ],
+    "ch6.f": [
+      "name"
+    ],
+    "ch6.h": [
+      "aria"
+    ],
+    "ch6.kind": [
+      "0",
+      "1"
+    ],
+    "ch6.say": [
+      "flat",
+      "angles",
+      "count",
+      "order"
+    ],
+    "ch7.say": [
+      "flat",
+      "slow",
+      "go",
+      "shut",
+      "grid"
+    ],
+    "ch8.say": [
+      "low",
+      "high",
+      "near",
+      "hit"
+    ]
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ]
+}

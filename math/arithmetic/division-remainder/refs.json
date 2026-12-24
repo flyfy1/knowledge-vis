@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "division-remainder",
- "refs": [],
+ "refs": [
+  {
+   "from": "s1hint",
+   "to": "why-an-hour-has-sixty-minutes",
+   "anchor": "ch2"
+  }
+ ],
  "backlinks": [
   {
    "from": "rsa-encryption",
@@ -9,6 +15,15 @@
     {
      "from": "step5",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "why-an-hour-has-sixty-minutes",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
     }
    ]
   },
@@ -36,6 +51,15 @@
     {
      "from": "step5",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "why-you-cannot-divide-by-zero",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step1"
     }
    ]
   },

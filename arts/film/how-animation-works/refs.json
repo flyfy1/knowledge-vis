@@ -1,0 +1,112 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-animation-works",
+ "refs": [
+  {
+   "from": "ch1.p2",
+   "to": "projectile-circular",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "mechanical-energy",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch1.limit",
+   "to": "how-film-editing-works",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p4",
+   "to": "how-perspective-works",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "how-pixels-reach-a-screen",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "how-film-editing-works",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "resonance",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "how-threejs-draws-a-scene",
+   "anchor": "ch12"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "how-film-editing-works",
+   "anchor": "ch1"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "how-film-editing-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-threejs-draws-a-scene",
+   "links": [
+    {
+     "from": "ch12",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-pixels-reach-a-screen",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "projectile-circular",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "resonance",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
+ "related": [],
+ "bindings": [
+  "ch1.t",
+  "ch3.p1",
+  "ch3.p10",
+  "ch3.s1",
+  "ch3.s10",
+  "ch3.x",
+  "ch8.ones",
+  "ch8.twos",
+  "ch9.poses",
+  "ch11.m",
+  "ch10.x"
+ ]
+}

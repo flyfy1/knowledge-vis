@@ -18,6 +18,11 @@
    "anchor": "step0"
   },
   {
+   "from": "ch5.limit",
+   "to": "how-tunnels-are-built-underwater",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch6.p2",
    "to": "why-bridges-stand",
    "anchor": "ch2"
@@ -46,6 +51,11 @@
    "from": "ch8.p5",
    "to": "random-walks",
    "anchor": "ch3"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "why-salt-melts-ice",
+   "anchor": "ch9"
   },
   {
    "from": "ch9.p1",
@@ -78,6 +88,15 @@
    ]
   },
   {
+   "from": "why-salt-melts-ice",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "what-carbon-should-cost",
    "links": [
     {
@@ -101,6 +120,15 @@
     {
      "from": "ch2",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-tunnels-are-built-underwater",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
     }
    ]
   }

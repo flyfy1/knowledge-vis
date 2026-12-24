@@ -8,6 +8,16 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch2.limit",
+   "to": "are-we-living-in-a-simulation",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "is-pascals-wager-a-good-bet",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch3.p3",
    "to": "switches-that-compute",
    "anchor": "ch1"
@@ -53,6 +63,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch8.limit",
+   "to": "what-is-the-trolley-problem",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch10.p2",
    "to": "how-a-chatbot-writes",
    "anchor": "ch9"
@@ -92,10 +107,41 @@
    ]
   },
   {
+   "from": "is-pascals-wager-a-good-bet",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "what-is-the-trolley-problem",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch8"
+    },
+    {
+     "from": "ch4",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "what-consciousness-is",
    "links": [
     {
      "from": "ch2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "are-we-living-in-a-simulation",
+   "links": [
+    {
+     "from": "ch1",
      "to": "ch2"
     }
    ]

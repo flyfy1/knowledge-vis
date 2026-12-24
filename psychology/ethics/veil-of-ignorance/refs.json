@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "veil-of-ignorance",
- "refs": [],
+ "refs": [
+  {
+   "from": "s1e",
+   "to": "what-is-the-trolley-problem",
+   "anchor": "ch2"
+  }
+ ],
  "backlinks": [
   {
    "from": "when-buyers-cant-see-quality",
@@ -27,6 +33,15 @@
     {
      "from": "ch3",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "what-is-the-trolley-problem",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
     }
    ]
   },

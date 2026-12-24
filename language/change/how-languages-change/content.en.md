@@ -153,7 +153,7 @@ The next year Hermann Osthoff and Karl Brugmann turned the conviction into a slo
 
 The Beijing list has an exception of its own. By these rules "palace" should begin with *j*, yet it is *gōng*. An exception does not always sink a rule. Often it means the rule needs refining, or that the word was borrowed from a neighbour.
 
-My rule engine handles consonants only, not vowels or tones, and the words were picked to show the rules clearly. "No exceptions" works in practice more as a method than as a law of nature. Some changes do creep through the vocabulary word by word, which is called lexical diffusion, and how common each kind is remains under debate. {.take}
+My rule engine handles consonants only, not vowels or tones, and the words were picked to show the rules clearly. "No exceptions" works in practice more as a method than as a law of nature. Some changes do creep through the vocabulary word by word, which is called lexical diffusion, and how common each kind is remains under debate. Sounds moved while the spelling stayed, which is why knight still has its k and gh; see [[why-english-spelling-is-strange#ch2|Why Is English Spelling So Weird?, chapter 2]]. {.take}
 
 ## How do we know how people spoke before recordings? {#ch3}
 

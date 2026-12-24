@@ -244,7 +244,8 @@ const STR = {
     "site.bl.6": "<a href=\"../../climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../climate/how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页「转一圈」</a>",
     "site.bl.7": "<a href=\"../../geo/latitude-longitude/\">经度和纬度：怎么读、怎么写，一度有多少千米</a>：<a href=\"../../geo/latitude-longitude/#step4\">该课「经度与时间」</a> → <a href=\"#step2\">本页「转一圈」</a>；<a href=\"../../geo/latitude-longitude/#step5\">该课「小结」</a> → <a href=\"#step2\">本页「转一圈」</a>",
     "site.bl.8": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">金字塔是怎么建成的：石头、坡道和人力的账</a>：<a href=\"../../../history/technology/how-the-pyramids-were-built/#ch8\">该文第 8 章</a> → <a href=\"#step4\">本页「方向和时间」</a>",
-    "site.bl.9": "<a href=\"../../../math/geometry/clock-angles/\">时钟与角度 · 两根针的赛跑</a>：<a href=\"../../../math/geometry/clock-angles/#step1\">该课第 1 步</a> → <a href=\"#step4\">本页「方向和时间」</a>"
+    "site.bl.9": "<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/\">为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历</a>：<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch4\">该文第 4 章</a> → <a href=\"#step4\">本页「方向和时间」</a>",
+    "site.bl.10": "<a href=\"../../../math/geometry/clock-angles/\">时钟与角度 · 两根针的赛跑</a>：<a href=\"../../../math/geometry/clock-angles/#step1\">该课第 1 步</a> → <a href=\"#step4\">本页「方向和时间」</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -489,7 +490,8 @@ const STR = {
     "site.bl.6": "<a href=\"../../climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../climate/how-weather-is-forecast/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page’s “One turn”</a>",
     "site.bl.7": "<a href=\"../../geo/latitude-longitude/\">Latitude and Longitude: How to Read and Write Coordinates</a>: <a href=\"../../geo/latitude-longitude/#step4\">its “Longitude & time”</a> → <a href=\"#step2\">this page’s “One turn”</a>; <a href=\"../../geo/latitude-longitude/#step5\">its “Summary”</a> → <a href=\"#step2\">this page’s “One turn”</a>",
     "site.bl.8": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour</a>: <a href=\"../../../history/technology/how-the-pyramids-were-built/#ch8\">its chapter 8</a> → <a href=\"#step4\">this page’s “Direction and time”</a>",
-    "site.bl.9": "<a href=\"../../../math/geometry/clock-angles/\">Clocks & Angles · A Race Between Two Hands</a>: <a href=\"../../../math/geometry/clock-angles/#step1\">its step 1</a> → <a href=\"#step4\">this page’s “Direction and time”</a>"
+    "site.bl.9": "<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/\">Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero</a>: <a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch4\">its chapter 4</a> → <a href=\"#step4\">this page’s “Direction and time”</a>",
+    "site.bl.10": "<a href=\"../../../math/geometry/clock-angles/\">Clocks & Angles · A Race Between Two Hands</a>: <a href=\"../../../math/geometry/clock-angles/#step1\">its step 1</a> → <a href=\"#step4\">this page’s “Direction and time”</a>"
   }
 };
 let currentLang = 'en';

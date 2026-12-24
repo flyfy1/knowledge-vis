@@ -192,6 +192,15 @@
    ]
   },
   {
+   "from": "why-english-spelling-is-strange",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "the-best-under-constraints",
    "links": [
     {

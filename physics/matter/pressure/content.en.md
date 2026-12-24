@@ -68,7 +68,7 @@ nav2: 2 Deeper, harder
 
 Step 2 · Deeper, harder {#s2k .step-kicker i18n=text}
 
-This step asks: why does a hole lower on a tank wall spray harder? In a liquid at **depth h** (vertical distance below the surface) the pressure is p = ρgh, where ρ is the liquid’s density (see the [[density#step0|density page]]) and g = 9.8 N/kg. Drag the water level, pick a liquid, and watch each hole’s pressure arrow and jet. This is also why water towers are built high; see [[how-tap-water-reaches-you#ch6|How Water Treatment and Water Towers Work, chapter 6]]. {#s2e .explain}
+This step asks: why does a hole lower on a tank wall spray harder? In a liquid at **depth h** (vertical distance below the surface) the pressure is p = ρgh, where ρ is the liquid’s density (see the [[density#step0|density page]]) and g = 9.8 N/kg. Drag the water level, pick a liquid, and watch each hole’s pressure arrow and jet. This is also why water towers are built high; see [[how-tap-water-reaches-you#ch6|How Water Treatment and Water Towers Work, chapter 6]]. For how much water pressure a machine must hold back under the sea bed, see [[how-tunnels-are-built-underwater#ch4|How Are Underwater Tunnels Built?, chapter 4]]. {#s2e .explain}
 
 ::: html step2-1
 s2stage: Tank: four small holes; arrow length = pressure at the hole; jet paths are drawn for ideal outflow

@@ -1,0 +1,214 @@
+{
+  "slug": "how-cheese-is-made",
+  "path": "food/cooking/how-cheese-is-made/",
+  "category": "food",
+  "subtopic": "cooking",
+  "stage": "senior",
+  "title": {
+    "zh": "奶酪是怎么做的，为什么有的会拉丝",
+    "en": "How Is Cheese Made, and Why Does It Melt?"
+  },
+  "desc": {
+    "zh": "奶酪是怎么做的：用酸或凝乳酶让牛奶凝住，再排掉乳清。为什么马苏里拉会拉丝，印度奶豆腐和哈罗米煎不化，瑞士奶酪的洞从哪里来，附可动手的模型。",
+    "en": "Cheese is milk set by acid or rennet and drained of its whey. Why mozzarella stretches, why paneer and halloumi won't melt, and where Swiss holes come from."
+  },
+  "tags": [
+    {
+      "zh": "食品科学",
+      "en": "Food Science"
+    },
+    {
+      "zh": "奶酪",
+      "en": "Cheese"
+    },
+    {
+      "zh": "蛋白质",
+      "en": "Proteins"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "casein-micelle",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "酪蛋白胶束：牛奶里的带毛小球",
+        "en": "Casein micelles: the hairy balls in milk"
+      },
+      "desc": {
+        "zh": "酪蛋白抱成 50 到 250 纳米的小球，里面有磷酸钙，外面一层毛让它们互相推开。",
+        "en": "Casein forms balls 50 to 250 nm wide, held by calcium phosphate and kept apart by a hairy layer."
+      },
+      "aliases": {
+        "zh": [
+          "酪蛋白",
+          "酪蛋白胶束",
+          "牛奶里的蛋白质",
+          "乳清蛋白和酪蛋白"
+        ],
+        "en": [
+          "casein",
+          "casein micelle",
+          "what is casein",
+          "whey and casein"
+        ]
+      },
+      "relatedPages": [
+        "why-the-sky-is-blue",
+        "why-oil-and-water-dont-mix"
+      ]
+    },
+    {
+      "id": "rennet-clotting",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "凝乳酶和酸：牛奶怎样凝住",
+        "en": "Rennet and acid: how milk sets"
+      },
+      "desc": {
+        "zh": "凝乳酶剪掉小球的毛，钙留在网里；酸让小球不再相推，钙溶走。",
+        "en": "Rennet cuts the hairs and leaves the calcium in; acid ends the repulsion and washes the calcium out."
+      },
+      "aliases": {
+        "zh": [
+          "凝乳酶",
+          "牛奶凝固",
+          "凝乳酶从哪里来",
+          "不加凝乳酶怎么做奶酪",
+          "牛奶加酸为什么会结块"
+        ],
+        "en": [
+          "rennet",
+          "what is rennet",
+          "how is cheese made without rennet",
+          "milk coagulation",
+          "why does milk curdle with acid"
+        ]
+      },
+      "relatedPages": [
+        "enzymes",
+        "ph-scale"
+      ]
+    },
+    {
+      "id": "cheese-yield-balance",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "多少奶做一斤奶酪",
+        "en": "How much milk makes a kilo of cheese"
+      },
+      "desc": {
+        "zh": "硬一点的奶酪约是奶重的十分之一；留的水越多越重。",
+        "en": "A firm cheese weighs about a tenth of its milk; the more water it keeps, the heavier it is."
+      },
+      "aliases": {
+        "zh": [
+          "十斤奶做多少奶酪",
+          "奶酪出品率",
+          "乳清是什么"
+        ],
+        "en": [
+          "cheese yield",
+          "how much milk to make cheese",
+          "Van Slyke formula",
+          "what is whey"
+        ]
+      },
+      "relatedPages": [
+        "why-oil-and-water-dont-mix"
+      ]
+    },
+    {
+      "id": "cheese-stretch-calcium",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "奶酪为什么会拉丝：钙和酸度",
+        "en": "Why cheese melts and stretches: calcium and acidity"
+      },
+      "desc": {
+        "zh": "钙桥太多松不开，太酸又会脆；中间一小段，热了能滑动又不断。",
+        "en": "Too many calcium bridges won’t let go and too much acid is brittle; in between, hot cheese slides without breaking."
+      },
+      "aliases": {
+        "zh": [
+          "奶酪拉丝",
+          "奶酪为什么会拉丝的原因",
+          "马苏里拉为什么会拉丝",
+          "奶酪为什么煎不化",
+          "哈罗米为什么不化"
+        ],
+        "en": [
+          "why does cheese melt",
+          "why does mozzarella stretch",
+          "cheese pull",
+          "why does cheese melt but not paneer",
+          "why doesn't halloumi melt"
+        ]
+      },
+      "relatedPages": [
+        "ph-scale",
+        "why-cooking-times-vary"
+      ]
+    },
+    {
+      "id": "cheese-eye-formation",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "瑞士奶酪的洞从哪里来",
+        "en": "Why Swiss cheese has holes"
+      },
+      "desc": {
+        "zh": "丙酸菌放出二氧化碳，干草屑里的小气泡给它起点。",
+        "en": "Propionic bacteria give off carbon dioxide, and tiny air bubbles in crumbs of hay give it a place to start."
+      },
+      "aliases": {
+        "zh": [
+          "奶酪为什么有洞",
+          "瑞士奶酪为什么有洞",
+          "大孔奶酪",
+          "埃曼塔尔"
+        ],
+        "en": [
+          "why does cheese have holes",
+          "why does swiss cheese have holes",
+          "cheese eyes",
+          "holes in swiss cheese",
+          "Emmentaler holes"
+        ]
+      },
+      "relatedPages": [
+        "how-bread-rises"
+      ]
+    },
+    {
+      "id": "cheese-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "不用牛的奶酪和没弄清的问题",
+        "en": "Cheese without cows, and open questions"
+      },
+      "desc": {
+        "zh": "微生物造的酪蛋白到了哪一步，胶束内部和热凝奶酪还有什么没弄清。",
+        "en": "How far casein from microbes has come, and what is still unknown about micelles and heat-set curd."
+      },
+      "aliases": {
+        "zh": [
+          "不用牛的奶酪",
+          "精密发酵酪蛋白",
+          "植物奶酪为什么不拉丝"
+        ],
+        "en": [
+          "animal-free cheese",
+          "precision fermentation casein",
+          "why vegan cheese does not melt"
+        ]
+      },
+      "relatedPages": [
+        "enzymes"
+      ]
+    }
+  ]
+}

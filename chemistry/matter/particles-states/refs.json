@@ -3,6 +3,11 @@
  "page": "particles-states",
  "refs": [
   {
+   "from": "s2e",
+   "to": "why-salt-melts-ice",
+   "anchor": "ch5"
+  },
+  {
    "from": "s4e",
    "to": "molecules-atoms",
    "anchor": null
@@ -89,6 +94,15 @@
    ]
   },
   {
+   "from": "why-salt-melts-ice",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "how-the-solar-system-formed",
    "links": [
     {
@@ -116,6 +130,15 @@
     {
      "from": "ch3",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "why-popcorn-pops",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step4"
     }
    ]
   },

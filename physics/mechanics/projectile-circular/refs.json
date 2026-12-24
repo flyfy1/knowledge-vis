@@ -8,6 +8,11 @@
    "anchor": "step3"
   },
   {
+   "from": "s0e",
+   "to": "how-animation-works",
+   "anchor": "ch3"
+  },
+  {
    "from": "s3e",
    "to": "how-trains-stay-on-track",
    "anchor": "ch4"
@@ -19,6 +24,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-animation-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step0"
+    }
+   ]
+  },
   {
    "from": "why-bicycles-stay-upright",
    "links": [

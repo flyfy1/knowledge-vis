@@ -51,6 +51,16 @@
    "from": "ch11.p6",
    "to": "how-a-chatbot-writes",
    "anchor": null
+  },
+  {
+   "from": "ch11.limit",
+   "to": "what-is-the-trolley-problem",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch11.limit",
+   "to": "are-we-living-in-a-simulation",
+   "anchor": "ch2"
   }
  ],
  "backlinks": [
@@ -69,6 +79,28 @@
     {
      "from": "ch3",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "what-is-the-trolley-problem",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "are-we-living-in-a-simulation",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch11"
+    },
+    {
+     "from": "ch10",
+     "to": "ch2"
     }
    ]
   },

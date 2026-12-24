@@ -43,6 +43,11 @@
    "anchor": "ch9"
   },
   {
+   "from": "ch7.limit",
+   "to": "why-popcorn-pops",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch8.p2",
    "to": "why-cooking-times-vary",
    "anchor": "ch3"
@@ -87,6 +92,15 @@
    ]
   },
   {
+   "from": "how-cheese-is-made",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "why-browning-tastes-good",
    "links": [
     {
@@ -101,6 +115,19 @@
     {
      "from": "ch2",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-popcorn-pops",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch8"
+    },
+    {
+     "from": "ch4",
+     "to": "ch7"
     }
    ]
   },

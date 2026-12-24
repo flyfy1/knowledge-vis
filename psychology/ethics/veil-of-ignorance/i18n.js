@@ -33,7 +33,7 @@ const STRINGS = {
     s0ready: "你选了 {soc}。按「揭开幕布」看你落在哪。",
     s1t: "平均原则：既然谁都可能是，就算平均",
     s1k: "第 1 步 · 第一种规则",
-    s1e: "这一步要回答：如果你落在每个位置的机会一样大，该怎么比较？经济学家海萨尼（John Harsanyi，1975 年批评罗尔斯的论文）主张：完全不知道时，就假设落在每个位置的<strong>概率相等</strong>，于是该选<strong>平均福祉</strong>最高的社会（<a class=\"xlink\" href=\"../../../probability/basics/expected-value/#step0\">→ 期望值第 0 步：随机游戏「平均」能拿多少</a>）。按这个规则，B（平均 45）胜出。下图是从所选社会里反复抽取时，<strong>累计平均</strong>（抽到的分数之和 ÷ 次数）怎样走向这个平均值。",
+    s1e: "这一步要回答：如果你落在每个位置的机会一样大，该怎么比较？经济学家海萨尼（John Harsanyi，1975 年批评罗尔斯的论文）主张：完全不知道时，就假设落在每个位置的<strong>概率相等</strong>，于是该选<strong>平均福祉</strong>最高的社会（<a class=\"xlink\" href=\"../../../probability/basics/expected-value/#step0\">→ 期望值第 0 步：随机游戏「平均」能拿多少</a>）。按这个规则，B（平均 45）胜出。下图是从所选社会里反复抽取时，<strong>累计平均</strong>（抽到的分数之和 ÷ 次数）怎样走向这个平均值。“每个人都一样重要”还没有说清楚怎么分，见<a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/#ch2\">《电车难题》第 2 章</a>。",
     draw100: "再抽 100 次",
     s1hint: "观察顺序：选 B，连按几次「再抽 100 次」，看折线怎样越来越贴近虚线（平均值）。再换成 A、C 比较。平均原则只看这条虚线，不看折线一路上抽到过多低的分数。",
     s1readout: "{soc}：平均 {mean} · 已抽 {n} 次，累计平均 {run}",
@@ -89,9 +89,10 @@ const STRINGS = {
     "site.bl.1": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">看不清质量的时候：柠檬市场与保险</a>：<a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch4\">该文第 4 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.2": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch4\">该文第 4 章</a>",
     "site.bl.3": "<a href=\"../../../economics/public-finance/where-taxes-fall/\">税和限价：写在谁头上，落在谁头上</a>：<a href=\"../../../economics/public-finance/where-taxes-fall/#ch3\">该文第 3 章</a>",
-    "site.bl.4": "<a href=\"../../decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：<a href=\"../../decision/why-we-choose-badly/#ch3\">该文第 3 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.5": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch10\">该文第 10 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.6": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">基尼系数是什么意思：贫富差距是怎么拉开的</a>：<a href=\"../../../society/inequality/why-the-rich-get-richer/#ch9\">该文第 9 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.4": "<a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/\">电车难题：为什么五比一还不够</a>：<a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.5": "<a href=\"../../decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：<a href=\"../../decision/why-we-choose-badly/#ch3\">该文第 3 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.6": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch10\">该文第 10 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.7": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">基尼系数是什么意思：贫富差距是怎么拉开的</a>：<a href=\"../../../society/inequality/why-the-rich-get-richer/#ch9\">该文第 9 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     pageTitle: "The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be",
@@ -123,7 +124,7 @@ const STRINGS = {
     s0ready: "You chose {soc}. Press “Lift the veil” to see where you land.",
     s1t: "The average rule: you could be anyone, so take the average",
     s1k: "Step 1 · The first rule",
-    s1e: "This step asks: if every position is equally likely to be yours, how should you compare? The economist John Harsanyi (in a 1975 critique of Rawls) argued that under complete ignorance you should assume an <strong>equal probability</strong> of occupying each position, and so choose the society with the highest <strong>average well-being</strong> (<a class=\"xlink\" href=\"../../../probability/basics/expected-value/#step0\">→ Expected value, step 0: what a random game pays “on average”</a>). By this rule B (average 45) wins. The chart shows how the <strong>running average</strong> (sum of scores drawn ÷ number of draws) approaches that average when you draw repeatedly from your chosen society.",
+    s1e: "This step asks: if every position is equally likely to be yours, how should you compare? The economist John Harsanyi (in a 1975 critique of Rawls) argued that under complete ignorance you should assume an <strong>equal probability</strong> of occupying each position, and so choose the society with the highest <strong>average well-being</strong> (<a class=\"xlink\" href=\"../../../probability/basics/expected-value/#step0\">→ Expected value, step 0: what a random game pays “on average”</a>). By this rule B (average 45) wins. The chart shows how the <strong>running average</strong> (sum of scores drawn ÷ number of draws) approaches that average when you draw repeatedly from your chosen society. “Everyone counts equally” does not yet say how to share; see <a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/#ch2\">The Trolley Problem Explained, chapter 2</a>.",
     draw100: "Draw 100 more",
     s1hint: "What to do: choose B and press “Draw 100 more” a few times; watch the line settle onto the dashed average. Then switch to A or C. The average rule looks only at the dashed line, not at how low some of the individual draws were.",
     s1readout: "{soc}: average {mean} · draws: {n}, running average {run}",
@@ -179,9 +180,10 @@ const STRINGS = {
     "site.bl.1": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">When Buyers Can't See Quality: Lemons and Insurance</a>: <a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch4\">its chapter 4</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.2": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">What a Tonne of Carbon Should Cost</a>: <a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch4\">its chapter 4</a>",
     "site.bl.3": "<a href=\"../../../economics/public-finance/where-taxes-fall/\">Where Taxes and Price Caps Really Fall</a>: <a href=\"../../../economics/public-finance/where-taxes-fall/#ch3\">its chapter 3</a>",
-    "site.bl.4": "<a href=\"../../decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>: <a href=\"../../decision/why-we-choose-badly/#ch3\">its chapter 3</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.5": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch10\">its chapter 10</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.6": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer</a>: <a href=\"../../../society/inequality/why-the-rich-get-richer/#ch9\">its chapter 9</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.4": "<a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/\">The Trolley Problem Explained: Utilitarianism, Rules and What People Choose</a>: <a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.5": "<a href=\"../../decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>: <a href=\"../../decision/why-we-choose-badly/#ch3\">its chapter 3</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.6": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch10\">its chapter 10</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.7": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer</a>: <a href=\"../../../society/inequality/why-the-rich-get-richer/#ch9\">its chapter 9</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 

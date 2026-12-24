@@ -3,6 +3,11 @@
  "page": "polygon-angles",
  "refs": [
   {
+   "from": "x2p2",
+   "to": "how-paper-folds",
+   "anchor": "ch6"
+  },
+  {
    "from": "x5p5",
    "to": "is-the-golden-ratio-real",
    "anchor": "ch4"
@@ -24,6 +29,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-paper-folds",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step2"
+    }
+   ]
+  },
   {
    "from": "which-shapes-tile-a-floor",
    "links": [

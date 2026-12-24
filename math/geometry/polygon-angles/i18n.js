@@ -18,7 +18,7 @@ const STR = {
     nav2: "内角和公式",
     k2: "内角和公式",
     x2p1: "<strong>n 边形的内角和 = (n − 2) × 180°</strong>，外角和 = 360°（<a class=\"xlink\" href=\"https://en.wikipedia.org/wiki/Internal_and_external_angles\" rel=\"noopener\">维基百科</a>）。因为从一个顶点可以把 n 边形切成 n − 2 个三角形，每个三角形的内角和是 180°。",
-    x2p2: "<strong>例子：</strong> 六边形的内角和 = (6 − 2) × 180° = 4 × 180° = <strong>720°</strong>。如果是正六边形，每个内角 = 720° ÷ 6 = <strong>120°</strong>。",
+    x2p2: "<strong>例子：</strong> 六边形的内角和 = (6 − 2) × 180° = 4 × 180° = <strong>720°</strong>。如果是正六边形，每个内角 = 720° ÷ 6 = <strong>120°</strong>。换成绕一个点的角，就能判断折痕能不能压平，见<a href=\"../../../arts/visual/how-paper-folds/#ch6\">《一张纸最多能对折几次》第 6 章</a>。",
     x2h3: "切一切，看公式从哪来",
     s2e: "<strong>n 边形</strong>是 n 条边、n 个顶点围成的封闭图形。思路是把它切成三角形，因为<a href=\"#step0\">三角形的内角和</a>是 180°。这里的多边形都是<strong>凸</strong>的：每个内角都小于 180°，没有凹进去的地方。切法一：从一个顶点出发画<strong>对角线</strong>（连接两个不相邻顶点的线段）。n 边形从一个顶点能画 n − 3 条，切出 n − 2 个三角形；这些三角形的角拼起来恰好是多边形的全部内角，所以内角和 = (n − 2) × 180°。切法二：从内部一点连向每个顶点，切出 n 个三角形；但这些角里多了中间那一整圈 360°，它不是多边形的内角，要减掉：n × 180° − 360°。两种切法化简后是同一个式子。",
     s2t: "n 条边的多边形，内角和是多少？",
@@ -186,8 +186,9 @@ const STR = {
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "几何",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../arts/visual/which-shapes-tile-a-floor/\">密铺：哪些图形能铺满地面，为什么只有 17 种花纹</a>：<a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch1\">该文第 1 章</a> → <a href=\"#step7\">本页「铺地砖」</a>；<a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页「内角和公式」</a>",
-    "site.bl.2": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">黄金分割和斐波那契数列：哪些是真的，哪些是传说</a>：<a href=\"../../arithmetic/is-the-golden-ratio-real/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页「内角和公式」</a>"
+    "site.bl.1": "<a href=\"../../../arts/visual/how-paper-folds/\">一张纸最多能对折几次：折纸里的数学</a>：<a href=\"../../../arts/visual/how-paper-folds/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页「内角和公式」</a>",
+    "site.bl.2": "<a href=\"../../../arts/visual/which-shapes-tile-a-floor/\">密铺：哪些图形能铺满地面，为什么只有 17 种花纹</a>：<a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch1\">该文第 1 章</a> → <a href=\"#step7\">本页「铺地砖」</a>；<a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页「内角和公式」</a>",
+    "site.bl.3": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">黄金分割和斐波那契数列：哪些是真的，哪些是传说</a>：<a href=\"../../arithmetic/is-the-golden-ratio-real/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页「内角和公式」</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -206,7 +207,7 @@ const STR = {
     nav2: "Sum formula",
     k2: "Sum formula",
     x2p1: "<strong>The interior angles of an n-sided polygon add up to (n − 2) × 180°</strong>, and the exterior angles add up to 360° (<a class=\"xlink\" href=\"https://en.wikipedia.org/wiki/Internal_and_external_angles\" rel=\"noopener\">Wikipedia</a>). From one corner you can cut an n-gon into n − 2 triangles, and each triangle’s angles add up to 180°.",
-    x2p2: "<strong>Example:</strong> the angles of a hexagon add up to (6 − 2) × 180° = 4 × 180° = <strong>720°</strong>. In a regular hexagon each one is 720° ÷ 6 = <strong>120°</strong>.",
+    x2p2: "<strong>Example:</strong> the angles of a hexagon add up to (6 − 2) × 180° = 4 × 180° = <strong>720°</strong>. In a regular hexagon each one is 720° ÷ 6 = <strong>120°</strong>. The angles round a single point decide whether a crease pattern folds flat; see <a href=\"../../../arts/visual/how-paper-folds/#ch6\">How Many Times Can You Fold a Piece of Paper?, chapter 6</a>.",
     x2h3: "Cut one up and see where the formula comes from",
     s2e: "An <strong>n-gon</strong> is a closed shape with n sides and n corners. The idea is to cut it into triangles, because <a href=\"#step0\">a triangle’s angles</a> add up to 180°. Every polygon in this figure is <strong>convex</strong>: every interior angle is below 180°, so nothing is dented inwards. Cut one: from a single corner, draw the <strong>diagonals</strong> (segments joining two corners that are not neighbours). An n-gon has n − 3 of them from one corner, which cut it into n − 2 triangles; together the triangles’ angles make up exactly the polygon’s angles, so the sum is (n − 2) × 180°. Cut two: join one inside point to every corner, giving n triangles. Their angles include the full turn of 360° around that inside point, which is not part of any polygon angle, so subtract it: n × 180° − 360°. Simplify either one and you get the same expression.",
     s2t: "What do the interior angles of an n-sided polygon add up to?",
@@ -374,8 +375,9 @@ const STR = {
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Geometry",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../arts/visual/which-shapes-tile-a-floor/\">What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats</a>: <a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch1\">its chapter 1</a> → <a href=\"#step7\">this page’s “Tiling”</a>; <a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page’s “Sum formula”</a>",
-    "site.bl.2": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth</a>: <a href=\"../../arithmetic/is-the-golden-ratio-real/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page’s “Sum formula”</a>"
+    "site.bl.1": "<a href=\"../../../arts/visual/how-paper-folds/\">How Many Times Can You Fold a Piece of Paper? The Math of Origami</a>: <a href=\"../../../arts/visual/how-paper-folds/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page’s “Sum formula”</a>",
+    "site.bl.2": "<a href=\"../../../arts/visual/which-shapes-tile-a-floor/\">What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats</a>: <a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch1\">its chapter 1</a> → <a href=\"#step7\">this page’s “Tiling”</a>; <a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page’s “Sum formula”</a>",
+    "site.bl.3": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth</a>: <a href=\"../../arithmetic/is-the-golden-ratio-real/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page’s “Sum formula”</a>"
   }
 };
 let currentLang = 'en';

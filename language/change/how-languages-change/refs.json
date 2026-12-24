@@ -23,6 +23,11 @@
    "anchor": "step3"
   },
   {
+   "from": "ch2.limit",
+   "to": "why-english-spelling-is-strange",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch3.limit",
    "to": "how-lost-scripts-are-read",
    "anchor": "ch8"
@@ -218,6 +223,23 @@
     {
      "from": "ch8",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-english-spelling-is-strange",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    },
+    {
+     "from": "ch3",
+     "to": "ch1"
+    },
+    {
+     "from": "ch3",
+     "to": "ch2"
     }
    ]
   },

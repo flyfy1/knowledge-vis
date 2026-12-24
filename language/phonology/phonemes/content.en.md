@@ -83,7 +83,7 @@ nav3: 3 Context
 
 Step 3 · Contextual Variant {#s3k .step-kicker i18n=text}
 
-Choose the root-final sound and watch English plural suffix **assimilation**. The underlying suffix can be written /s/ or /z/; after a voiced sound, voicing spreads and it surfaces as [z], while after a voiceless sound it surfaces as [s]. Over a long time, neighbouring sounds pulling on each other like this can change a whole language in a regular way; see [[how-languages-change#ch2|Why Languages Change, chapter 2]]. {#s3e .explain}
+Choose the root-final sound and watch English plural suffix **assimilation**. The underlying suffix can be written /s/ or /z/; after a voiced sound, voicing spreads and it surfaces as [z], while after a voiceless sound it surfaces as [s]. Over a long time, neighbouring sounds pulling on each other like this can change a whole language in a regular way; see [[how-languages-change#ch2|Why Languages Change, chapter 2]]. English plurals sound two ways, yet both are written s; see [[why-english-spelling-is-strange#ch7|Why Is English Spelling So Weird?, chapter 7]]. {#s3e .explain}
 
 ::: html step3-1
 rootLabel: Root-final sound

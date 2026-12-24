@@ -48,6 +48,11 @@
    "anchor": null
   },
   {
+   "from": "ch12.limit",
+   "to": "how-animation-works",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch14.links",
    "to": "computer-graphics",
    "anchor": null
@@ -89,6 +94,15 @@
     {
      "from": "ch6",
      "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-animation-works",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch12"
     }
    ]
   },

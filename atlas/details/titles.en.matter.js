@@ -12,15 +12,19 @@ Particles & States · Temperature Is How Wildly They Move
 The pH scale
 Buffer solutions & buffer capacity
 Capsaicin and TRPV1: a false heat alarm
+Casein micelles: the hairy balls in milk
 The six crystal forms of cocoa butter
 Extraction yield and strength: the two numbers of a cup
 Reaction rates & collision theory
 Twice as thick, four times as long: the diffusion time L²/α
 How emulsions break: creaming, clumping, merging
 Chemical equilibrium · dynamic balance and Le Chatelier
+Enzyme and raw material kept apart until the cell is cut
+Freezing-point depression
 Gluten: the net that holds the gas
 Maillard vs caramelisation: two browning routes
 Polymerisation: small molecules joined into chains of uneven length
+How popcorn works: the hull as a pressure vessel
 Protein has to be cut into amino acids before you taste it
 Soy sauce in three stages: koji, moromi, heating
 Weak-acid equilibrium · Ka
@@ -28,47 +32,67 @@ Dough hydration and baker's percentage
 Tempering chocolate
 Fast rinse, slow diffusion: how coffee dissolves
 Endopeptidases and exopeptidases working together
+The eutectic point of brine
 Glass transition and crystals in plastics
 The cost of oil in water: entropy when small, energy when large
 Koji: growing a batch of enzymes
+The onion's tear-making molecule
+What temperature does popcorn pop at
 Eggs and meat: the temperatures at which proteins set
+Rennet and acid: how milk sets
 The tingle of Sichuan pepper
 The 100 °C water wall: dry first, brown second
 pH and baking soda: freeing reactive amines
+How much milk makes a kilo of cheese
 Collagen into gelatin: why a braise takes hours
+Droplet spray from cutting: sharp knife, slow cut
 Droplet surface area and interfacial tension
 Channelling in espresso
 Fat bloom: cocoa butter that set again at the surface
 The recycling numbers on plastic
+Why ice and salt get colder
 The Scoville scale
 Why soy sauce uses wheat
+Starch foam: from hard kernel to white flake
 Umami and umami synergy
 How yeast makes dough rise
 The aroma window: why too much heat burns aroma
 Burn grows with the log of the dose
 Still cooking off the heat: carry-over and resting
+Why cheese melts and stretches: calcium and acidity
 Emulsifiers: the film around a drop
+How much of the water in ice cream is frozen
 The relay in brine: lactic bacteria then yeast
+How to cut onions without crying: which tips were tried
 How long plastic lasts, and where 450 years comes from
 Salt, water activity and what can grow
 The six types of tea, by deciding step
 Sourdough: the balance of yeast and lactic bacteria
 Sugar bloom and the dew point: why to warm chocolate before unwrapping
+Why some kernels never pop
 Building tolerance to spicy food
+Why Swiss cheese has holes
 Why water makes chocolate seize
+How cold is too cold for road salt
 Why mayonnaise splits, and how to fix it
 Microplastics: how they are measured and whether they do harm
 Odour activity value: what you smell is not what is most abundant
 Oven spring
+Enzymatic browning: why cut apples turn brown
+Popcorn moisture: too dry, too wet
 Searing does not seal in juices; reverse searing
 Why soy sauce is brown
 Why tea is astringent
 Killing bacteria is temperature times time: D and z values
+Vitamin C buys time; acid and salt slow the enzyme
 The frontier of browning science: asparaginase, PEF and vision control
 Caffeine: how much is in a cup and how long it stays
 Century egg: alkali soaking into an egg
+Cheese without cows, and open questions
 Chocolate without tempering: the frontier
 The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers
+Alternatives to road salt: the frontier
+Open questions about popcorn
 Recycling losses and downcycling
 Soap and micelles
 Where soy sauce aroma comes from
@@ -77,6 +101,7 @@ Starch gelatinisation, crumb setting and staling
 Amino-acid nitrogen: the number on the bottle
 Open questions in bread science
 Open questions about coffee and tea
+Tearless onions and non-browning apples: the frontier
 Open questions about oil and water
 Do fermented foods work by the same principle?
 The frontier of plastics: biodegradable plastics and enzyme recycling (2026)

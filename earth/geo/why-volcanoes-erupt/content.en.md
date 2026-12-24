@@ -116,7 +116,7 @@ The amount dissolved comes from a formula published in 2005, copied from a 2012 
 
 Now the swelling. In magma with 4% water, the first bubbles appear at about {=ch2.b4} km. Over the last 200 metres its volume goes from {=ch2.v200} times the volume deep down to several hundred times. The most violent part happens close to the surface.
 
-Limits: only water is counted, the temperature stays at 850 °C, no gas leaks, and bubbles are assumed to grow as fast as they like. The formula was made mainly for silica-rich melt, so for basalt it is only approximate. {.take}
+Limits: only water is counted, the temperature stays at 850 °C, no gas leaks, and bubbles are assumed to grow as fast as they like. The formula was made mainly for silica-rich melt, so for basalt it is only approximate. The kitchen has a small case of bubbles growing when the pressure drops; see [[why-popcorn-pops#ch4|Why Does Popcorn Pop?, chapter 4]]. {.take}
 
 ## Why is some magma runny and some sticky? {#ch3}
 

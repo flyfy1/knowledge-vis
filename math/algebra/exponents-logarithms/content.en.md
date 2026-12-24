@@ -18,7 +18,7 @@ nav0: 0 Doubling World
 
 Step 0 · The Doubling World {#s0k .step-kicker i18n=text}
 
-This step answers one question: **what does growth look like when each step multiplies by the same factor instead of adding the same amount?** A bacterium doubles every hour (×2): 1 becomes 2, 2 becomes 4… The cyan curve is the bacterium; the orange line lives differently: starting at 1, it adds +2 every hour (1, 3, 5, 7…). Same axes, same scale — play the animation or drag the probe and compare the two columns of numbers all the way to hour 10. And here is the opening question, stated plainly: **starting from a single bacterium that doubles every hour, how many are there after 24 hours?** By the end of this step you will be able to finish that count. {#s0e .explain}
+This step answers one question: **what does growth look like when each step multiplies by the same factor instead of adding the same amount?** A bacterium doubles every hour (×2): 1 becomes 2, 2 becomes 4… The cyan curve is the bacterium; the orange line lives differently: starting at 1, it adds +2 every hour (1, 3, 5, 7…). Same axes, same scale — play the animation or drag the probe and compare the two columns of numbers all the way to hour 10. And here is the opening question, stated plainly: **starting from a single bacterium that doubles every hour, how many are there after 24 hours?** By the end of this step you will be able to finish that count. A sheet folded 42 times would be thicker than the distance to the Moon, yet a real sheet stops after a few folds; see [[how-paper-folds#ch3|How Many Times Can You Fold a Piece of Paper?, chapter 3]]. {#s0e .explain}
 
 ::: html step0-1
 s0play: Play ▶

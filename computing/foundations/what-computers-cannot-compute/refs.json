@@ -43,12 +43,26 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch9.limit",
+   "to": "are-we-living-in-a-simulation",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch10.f10",
    "to": "which-shapes-tile-a-floor",
    "anchor": "ch10"
   }
  ],
  "backlinks": [
+  {
+   "from": "how-paper-folds",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch6"
+    }
+   ]
+  },
   {
    "from": "which-shapes-tile-a-floor",
    "links": [
@@ -77,6 +91,28 @@
     {
      "from": "ch9",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "is-pascals-wager-a-good-bet",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "are-we-living-in-a-simulation",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch3"
+    },
+    {
+     "from": "ch6",
+     "to": "ch9"
     }
    ]
   },

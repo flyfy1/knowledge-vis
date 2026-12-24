@@ -1,0 +1,44 @@
+{
+  "slug": "what-is-the-trolley-problem",
+  "kind": "essay",
+  "status": "live",
+  "created": "2026-12-24",
+  "category": "philosophy",
+  "subtopic": "ethics",
+  "stage": "senior",
+  "path": "philosophy/ethics/what-is-the-trolley-problem/",
+  "tags": [
+    { "zh": "伦理学", "en": "Ethics" },
+    { "zh": "思想实验", "en": "Thought Experiments" },
+    { "zh": "道德心理学", "en": "Moral Psychology" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；各派观点、调查数字和法规在写作时对照过公开来源，清单见 BRIEF.md，只读到摘要或转述的都有标明；七万人调查只用论文印出的三个平均值；规则表和其他模型由页面代码计算，并另行核对。没有经过真人专家审阅。",
+    "en": "Written by Claude Code (claude-opus-5-6). Philosophical views, survey figures and regulations were checked against public sources while writing, listed in BRIEF.md, which says where only an abstract or a second-hand account was read. From the survey of 70,000 people the page uses only the three averages printed in the paper. The rule table and the other models are computed by the page’s own code and checked separately. No human expert has reviewed it."
+  },
+  "generators": [
+    { "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }
+  ],
+  "dynamicKeys": {
+    "u": ["pct", "pts", "m", "kmh", "sec", "people", "sep", "yes", "no"],
+    "ch2.say": ["loss", "gain", "even", "secret"],
+    "ch2.even": ["never", "over"],
+    "ch4.case": ["driver", "switch", "loop", "fumes", "drop", "push"],
+    "ch4.desc": ["driver", "switch", "loop", "fumes", "drop", "push"],
+    "ch4.feat": ["agent", "threat", "body", "touch", "number"],
+    "ch4.r": ["count", "foot", "dde", "means", "t85", "t08"],
+    "ch4.v": ["must", "may", "ok", "big", "split", "either", "no", "open"],
+    "ch4.y": ["count.must", "count.either", "foot.must", "foot.either", "foot.no", "foot.open", "dde.big", "dde.split", "dde.either", "dde.small", "dde.no", "means.ok", "means.no", "t85.may", "t85.either", "t85.small", "t85.new", "t85.no", "t08.must", "t08.either", "t08.no"],
+    "ch4.say": ["start", "changed", "none", "touch", "big"],
+    "ch5.say": ["none", "one", "some"],
+    "ch6.cv": ["a", "b", "same", "diff"],
+    "ch6.say": ["zero", "small", "big"],
+    "ch7.g": ["lang.a", "lang.b", "lang2.a", "lang2.b", "langS.a", "langS.b"],
+    "ch7.say": ["clear", "strong", "none"],
+    "ch8.say": ["stop", "choice", "neither", "late"]
+  }
+}

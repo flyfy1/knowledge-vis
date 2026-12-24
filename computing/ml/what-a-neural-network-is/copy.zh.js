@@ -319,6 +319,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.7": "<a href=\"../how-a-chatbot-writes/\">聊天 AI 是怎么“写”出一句话的</a>：<a href=\"../how-a-chatbot-writes/#ch7\">该文第 7 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.8": "<a href=\"../overfitting/\">过拟合</a>：<a href=\"../overfitting/#step1\">该课第 1 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.9": "<a href=\"../../systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>：<a href=\"../../systems/switches-that-compute/#ch2\">该文第 2 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.10": "<a href=\"../../../language/statistics/how-machine-translation-works/\">机器翻译的原理：翻译软件为什么还会翻错</a>：<a href=\"../../../language/statistics/how-machine-translation-works/#ch5\">该文第 5 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/regression-correlation/\">回归与相关 · 散点云里拉一条最贴的线</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/action-potential/\">神经动作电位 · 一次脉冲如何跑过神经元</a>",

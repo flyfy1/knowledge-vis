@@ -693,7 +693,7 @@ read.euler: 欧拉角插值走过的
 say: 两个朝向之间只差 {a}。slerp 在 t = {t} 时转过 {s}，一路匀速，总共走 {a}；三个欧拉角分别插值，一路上一共转了 <em>{e}</em>，绕了远路，速度也忽快忽慢。
 :::
 
-模型省掉了：`Raycaster` 的 `near`、`far`、`layers` 和对线、点、精灵的拾取；双面和背面材质（页面只测正面）；`AnimationMixer` 的混合、权重和时间缩放。 {.take}
+模型省掉了：`Raycaster` 的 `near`、`far`、`layers` 和对线、点、精灵的拾取；双面和背面材质（页面只测正面）；`AnimationMixer` 的混合、权重和时间缩放。关键帧之间那几张由谁来画，见[[how-animation-works#ch7|《动画的原理》第 7 章]]。 {.take}
 
 ## 前沿在哪（2026 年 11 月） {#ch13}
 

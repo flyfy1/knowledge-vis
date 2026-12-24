@@ -13,6 +13,11 @@
    "anchor": "step2"
   },
   {
+   "from": "s3e",
+   "to": "how-paper-folds",
+   "anchor": "ch8"
+  },
+  {
    "from": "s4e",
    "to": "reflection-refraction",
    "anchor": "step0"
@@ -34,6 +39,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-paper-folds",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step0"
+    }
+   ]
+  },
   {
    "from": "kepler-orbits",
    "links": [

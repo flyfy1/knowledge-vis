@@ -319,6 +319,7 @@ window.ESSAY_COPY.en = {
   "site.bl.7": "<a href=\"../how-a-chatbot-writes/\">How a Chatbot Writes a Sentence</a>: <a href=\"../how-a-chatbot-writes/#ch7\">its chapter 7</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.bl.8": "<a href=\"../overfitting/\">Overfitting</a>: <a href=\"../overfitting/#step1\">its step 1</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.9": "<a href=\"../../systems/switches-that-compute/\">How a Pile of Switches Learned to Do Arithmetic</a>: <a href=\"../../systems/switches-that-compute/#ch2\">its chapter 2</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.10": "<a href=\"../../../language/statistics/how-machine-translation-works/\">How Does Google Translate Work, and How Accurate Is It?</a>: <a href=\"../../../language/statistics/how-machine-translation-works/#ch5\">its chapter 5</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/regression-correlation/\">Regression & Correlation · The Best Line Through a Cloud</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/action-potential/\">Action Potentials · How One Pulse Travels</a>",

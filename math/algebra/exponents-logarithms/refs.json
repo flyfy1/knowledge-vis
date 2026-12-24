@@ -3,6 +3,11 @@
  "page": "exponents-logarithms",
  "refs": [
   {
+   "from": "s0e",
+   "to": "how-paper-folds",
+   "anchor": "ch3"
+  },
+  {
    "from": "s3e",
    "to": "what-is-eulers-number",
    "anchor": "ch4"
@@ -14,6 +19,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-paint-colours-mix",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step2"
+    }
+   ]
+  },
   {
    "from": "what-colour-is",
    "links": [
@@ -33,6 +47,15 @@
     {
      "from": "ch10",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-paper-folds",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step0"
     }
    ]
   },

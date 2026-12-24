@@ -8,6 +8,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "s1e",
+   "to": "why-english-spelling-is-strange",
+   "anchor": "ch3"
+  },
+  {
    "from": "s1a",
    "to": "how-instruments-make-sound",
    "anchor": "ch7"
@@ -66,6 +71,15 @@
   },
   {
    "from": "why-a-few-words-do-most-of-the-work",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "why-english-spelling-is-strange",
    "links": [
     {
      "from": "ch3",

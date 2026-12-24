@@ -176,6 +176,19 @@
    ]
   },
   {
+   "from": "are-we-living-in-a-simulation",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch1"
+    },
+    {
+     "from": "ch11",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "why-achilles-catches-the-tortoise",
    "links": [
     {

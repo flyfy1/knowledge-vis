@@ -15,6 +15,15 @@
  ],
  "backlinks": [
   {
+   "from": "why-an-hour-has-sixty-minutes",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step7"
+    }
+   ]
+  },
+  {
    "from": "circle-intro",
    "links": [
     {

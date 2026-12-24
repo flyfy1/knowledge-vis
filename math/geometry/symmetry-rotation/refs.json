@@ -3,12 +3,26 @@
  "page": "symmetry-rotation",
  "refs": [
   {
+   "from": "s0hint",
+   "to": "how-paper-folds",
+   "anchor": "ch8"
+  },
+  {
    "from": "s3e",
    "to": "which-shapes-tile-a-floor",
    "anchor": "ch5"
   }
  ],
  "backlinks": [
+  {
+   "from": "how-paper-folds",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step0"
+    }
+   ]
+  },
   {
    "from": "which-shapes-tile-a-floor",
    "links": [

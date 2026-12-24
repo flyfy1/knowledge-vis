@@ -134,6 +134,15 @@
    ]
   },
   {
+   "from": "why-popcorn-pops",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step4"
+    }
+   ]
+  },
+  {
    "from": "do-animals-have-language",
    "links": [
     {

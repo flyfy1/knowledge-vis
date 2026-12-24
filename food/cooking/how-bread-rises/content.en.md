@@ -371,7 +371,7 @@ With the default settings the bubbles grow to {=ch7.all} times their size and th
 
 **Does yeast really die at 60 °C (140 °F)?** Not quite. The same group counted living cells. At 9 minutes, with the dough at 59 °C, the yeast had hardly begun to die. At 12 minutes and 77 °C, between 5 and 42 percent were left. Killing microbes takes temperature and time together, not one magic number; see [[why-cooking-times-vary#ch9|chapter 9 of How Long Food Takes to Cook]]. The strains that lived longer also gave taller bread, so yeast is probably still helping in those first minutes. How much is still being studied.
 
-The model assumes constant pressure and bubbles filled only with carbon dioxide. It leaves out the gas that yeast makes in the oven and the vapour from alcohol, both of which would add more, and the gas that leaks out, which would take some away. At high altitude the air pressure is lower, so bubbles grow more easily and dough rises faster. Colorado State University Extension advises less yeast, and stopping as soon as the dough has doubled. {.take}
+The model assumes constant pressure and bubbles filled only with carbon dioxide. It leaves out the gas that yeast makes in the oven and the vapour from alcohol, both of which would add more, and the gas that leaks out, which would take some away. At high altitude the air pressure is lower, so bubbles grow more easily and dough rises faster. Colorado State University Extension advises less yeast, and stopping as soon as the dough has doubled. Popcorn is a starch foam blown up by steam as well; see [[why-popcorn-pops#ch4|Why Does Popcorn Pop?, chapter 4]]. {.take}
 
 ## At what temperature does dough turn into bread? {#ch8}
 

@@ -13,6 +13,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "s2e",
+   "to": "how-tunnels-are-built-underwater",
+   "anchor": "ch4"
+  },
+  {
    "from": "s3e",
    "to": "why-planes-fly",
    "anchor": "ch2"
@@ -91,6 +96,28 @@
    "links": [
     {
      "from": "ch5",
+     "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-tunnels-are-built-underwater",
+   "links": [
+    {
+     "from": null,
+     "to": "step2"
+    },
+    {
+     "from": "ch6",
+     "to": "step4"
+    }
+   ]
+  },
+  {
+   "from": "why-popcorn-pops",
+   "links": [
+    {
+     "from": "ch2",
      "to": "step0"
     }
    ]

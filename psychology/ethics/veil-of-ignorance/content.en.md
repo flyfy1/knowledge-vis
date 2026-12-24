@@ -46,7 +46,7 @@ s0ready: You chose {soc}. Press “Lift the veil” to see where you land.
 
 Step 1 · The first rule {#s1k .step-kicker i18n=text}
 
-This step asks: if every position is equally likely to be yours, how should you compare? The economist John Harsanyi (in a 1975 critique of Rawls) argued that under complete ignorance you should assume an **equal probability** of occupying each position, and so choose the society with the highest **average well-being** (<a class="xlink" href="../../../probability/basics/expected-value/#step0">→ Expected value, step 0: what a random game pays “on average”</a>). By this rule B (average 45) wins. The chart shows how the **running average** (sum of scores drawn ÷ number of draws) approaches that average when you draw repeatedly from your chosen society. {#s1e .explain}
+This step asks: if every position is equally likely to be yours, how should you compare? The economist John Harsanyi (in a 1975 critique of Rawls) argued that under complete ignorance you should assume an **equal probability** of occupying each position, and so choose the society with the highest **average well-being** (<a class="xlink" href="../../../probability/basics/expected-value/#step0">→ Expected value, step 0: what a random game pays “on average”</a>). By this rule B (average 45) wins. The chart shows how the **running average** (sum of scores drawn ÷ number of draws) approaches that average when you draw repeatedly from your chosen society. “Everyone counts equally” does not yet say how to share; see [[what-is-the-trolley-problem#ch2|The Trolley Problem Explained, chapter 2]]. {#s1e .explain}
 
 ::: html step1-1
 draw100: Draw 100 more

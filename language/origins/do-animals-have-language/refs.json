@@ -61,6 +61,11 @@
    "from": "ch10.limit",
    "to": "how-lost-scripts-are-read",
    "anchor": null
+  },
+  {
+   "from": "ch10.limit",
+   "to": "how-machine-translation-works",
+   "anchor": "ch3"
   }
  ],
  "backlinks": [
@@ -79,6 +84,15 @@
     {
      "from": "ch1",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-machine-translation-works",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch10"
     }
    ]
   },

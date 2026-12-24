@@ -140,7 +140,7 @@ s3uUndo: Take back those 3 leftward steps
 s3uRedo: Once more
 :::
 
-The same story in weather language: the forecast says tonight will drop by −2 degrees (say it loosely for now: it means the temperature is to fall 2 degrees); later the drop is cancelled — and “cancelling a drop” is a rise. Taking back a move in the opposite direction is doing the same amount in the forward direction. Turning this into a written rule for equations is a middle-school matter; this page shows the phenomenon only, no rules to memorise. {#s3hint .hint}
+The same story in weather language: the forecast says tonight will drop by −2 degrees (say it loosely for now: it means the temperature is to fall 2 degrees); later the drop is cancelled — and “cancelling a drop” is a rise. Taking back a move in the opposite direction is doing the same amount in the forward direction. Turning this into a written rule for equations is a middle-school matter; this page shows the phenomenon only, no rules to memorise. For why a negative times a negative is positive, see [[why-you-cannot-divide-by-zero#ch10|Why Can’t You Divide by Zero?, chapter 10]]. {#s3hint .hint}
 
 ::: strings
 s3roIdle: Set the start, direction and steps, then press “Walk →”. The equation completes itself after the walk — guess the landing point first, then let the walker show you.

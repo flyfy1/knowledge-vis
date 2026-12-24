@@ -173,7 +173,7 @@ dm2: "Longitude: 74 + 2 ÷ 60 + 40 ÷ 3600 = 74 + 0.0333 + 0.0111 ≈ <b>74.044�
 dm3: "West is negative, so in a map search you type <b>40.689, -74.044</b>"
 :::
 
-Enter latitude first, then longitude, and use a point, not a comma, for the decimals (<a class="xlink" href="https://support.google.com/maps/answer/18539" rel="noopener">Google Maps help</a>). {#dmq .explain}
+Enter latitude first, then longitude, and use a point, not a comma, for the decimals (<a class="xlink" href="https://support.google.com/maps/answer/18539" rel="noopener">Google Maps help</a>). For why angles are cut into sixties too, see [[why-an-hour-has-sixty-minutes#ch7|Why Are There 60 Minutes in an Hour?, chapter 7]]. {#dmq .explain}
 
 ::: strings
 s1before: "Round {round}. Current estimate: {lat}, {lon}. Press \"Check\" when you are happy with it."

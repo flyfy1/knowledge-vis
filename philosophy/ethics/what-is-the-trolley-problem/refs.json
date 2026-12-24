@@ -1,0 +1,130 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-is-the-trolley-problem",
+ "refs": [
+  {
+   "from": "ch1.limit",
+   "to": "ethics-decisions",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch2.p8",
+   "to": "veil-of-ignorance",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch2.p8",
+   "to": "expected-value",
+   "anchor": null
+  },
+  {
+   "from": "ch2.limit",
+   "to": "how-arguments-work",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "how-arguments-work",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch7.p6",
+   "to": "why-we-choose-badly",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch8.p6",
+   "to": "mechanical-energy",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch10.limit",
+   "to": "what-consciousness-is",
+   "anchor": "ch11"
+  },
+  {
+   "from": "ch11.p2",
+   "to": "why-strangers-cooperate",
+   "anchor": "ch6"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "is-pascals-wager-a-good-bet",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "what-consciousness-is",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "how-arguments-work",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "mechanical-energy",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "why-we-choose-badly",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "veil-of-ignorance",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch2"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "ethics-decisions",
+  "expected-value"
+ ],
+ "bindings": [
+  "ch2.even",
+  "ch2.lost",
+  "ch5.ms",
+  "ch5.ml",
+  "ch5.mf",
+  "ch5.gap",
+  "ch5.lo",
+  "ch5.hi",
+  "ch6.gap",
+  "ch6.same",
+  "ch6.diff",
+  "ch7.lo",
+  "ch7.hi",
+  "ch7.pw",
+  "ch8.stop50",
+  "ch8.stop30",
+  "ch8.cross"
+ ]
+}

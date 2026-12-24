@@ -568,7 +568,7 @@ The rules can be written down exactly, but the sky does not deal in whole number
 
 ### Settled {#h.est .sub3}
 
-- **Leap seconds are ending.** In October 2026 the 28th General Conference on Weights and Measures decided that Coordinated Universal Time will run without breaks from 20 May 2027, and that it may differ from the Earth’s rotation by up to 3,600 seconds. No leap second should be needed for several centuries. Beijing time is Coordinated Universal Time plus 8 hours, so it too becomes a clock that no longer waits for the Earth. {#e1}
+- **Leap seconds are ending.** In October 2026 the 28th General Conference on Weights and Measures decided that Coordinated Universal Time will run without breaks from 20 May 2027, and that it may differ from the Earth’s rotation by up to 3,600 seconds. No leap second should be needed for several centuries. Beijing time is Coordinated Universal Time plus 8 hours, so it too becomes a clock that no longer waits for the Earth. For how a second is defined now, see [[why-an-hour-has-sixty-minutes#ch10|Why Are There 60 Minutes in an Hour?, chapter 10]]. {#e1}
 - **The Chinese calendar has a national standard.** It took effect in 2017 and was confirmed after a review in 2023. When a date depends on it, the time of a new Moon or solar term must be calculated to one second. {#e2}
 
 ### Not yet possible to fix {#h.open .sub3}

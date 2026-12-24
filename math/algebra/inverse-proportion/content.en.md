@@ -108,7 +108,7 @@ s2roOff: (y is beyond 10, the top of the graph, so the point is off the picture.
 
 What if k or x is negative? {#s2h2 .sub tag=h3 i18n=text}
 
-The full hyperbola y = k/x has two separate branches. The axes divide the plane into four **quadrants** ([[coordinate-plane#step4|the signs in each]]), numbered I to IV anticlockwise from the top right. For k > 0 the branches lie in quadrants I and III; for k < 0, in II and IV. Move x through 0 and the point jumps from one branch to the other: nothing can be divided by 0, so the graph has a gap there. {#s2br .explain}
+The full hyperbola y = k/x has two separate branches. The axes divide the plane into four **quadrants** ([[coordinate-plane#step4|the signs in each]]), numbered I to IV anticlockwise from the top right. For k > 0 the branches lie in quadrants I and III; for k < 0, in II and IV. Move x through 0 and the point jumps from one branch to the other: nothing can be divided by 0, so the graph has a gap there. For why nothing can be divided by 0, see [[why-you-cannot-divide-by-zero#ch1|Why Can’t You Divide by Zero?, chapter 1]]. {#s2br .explain}
 
 ::: html step2-3
 brAria: "Both branches of y = k/x, with the rectangle from the origin to the point"

@@ -203,7 +203,7 @@ window.ESSAY_COPY.zh = {
   "ch6.p2": "美国地质调查局的解释是：松散、含水的沉积物在强烈晃动下失去强度。1964 年日本新潟和 1989 年美国洛马普列塔地震都有著名的例子。2023 年土耳其的伊斯肯德伦和戈尔巴舍也有，有的楼没有散架，却整栋歪倒。",
   "ch6.p3": "另一件事是<strong>放大</strong>。第 2 章的湖泥就是例子：地下 10 米处，KTP 的横波每秒走 700 米以上，TVU 不到 200 米。波进到软土里走慢了，又被困在盆地里来回反射，晃得更大、更久。Takai 等人估计，谷地里慢的水平晃动比岩石上大约十倍。",
   "ch6.p4": "工程师对付它们的办法有三种：换地方；把地改好，例如把松沙振实、打排水桩；或者用桩穿过坏土，站到下面的硬层上。建之前先钻孔看土，比建成后补救便宜得多。",
-  "ch6.limit": "<strong>这一章的局限。</strong>“软土一定更糟”并不对。2016 年熊本地震中，益城町倒塌的房屋多在河岸的台地上，靠河的低地反而有许多地方一栋没倒。报告说这和通常的看法不同，还要继续研究。第 3 章的模型也说明，软土可能对矮楼更温和。一块地会怎样，要靠勘察，不能靠“听说”。",
+  "ch6.limit": "<strong>这一章的局限。</strong>“软土一定更糟”并不对。2016 年熊本地震中，益城町倒塌的房屋多在河岸的台地上，靠河的低地反而有许多地方一栋没倒。报告说这和通常的看法不同，还要继续研究。第 3 章的模型也说明，软土可能对矮楼更温和。一块地会怎样，要靠勘察，不能靠“听说”。海底隧道遇上会液化的地基怎么办，见<a href=\"../../tunnels/how-tunnels-are-built-underwater/#ch6\">《海底隧道是怎么建的》第 6 章</a>。",
   "ch7.title": "木头房子和斗拱真的更抗震吗？",
   "toc.ch7": "木房子和斗拱真的更抗震吗",
   "ch7.law": "木头轻，节点能转动、能摩擦，这些是真本事。但“千年不倒”是幸存下来的那些，古建筑在地震里同样会坏、会倒。",
@@ -342,8 +342,9 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../../../earth/geo/what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../../../earth/geo/what-magnitude-means/#ch3\">该文第 3 章</a> → <a href=\"#ch2\">本页第 2 章</a>；<a href=\"../../../earth/geo/what-magnitude-means/#ch4\">该文第 4 章</a> → <a href=\"#ch11\">本页第 11 章</a>",
   "site.bl.3": "<a href=\"../../materials/why-concrete-hardens/\">混凝土为什么会变硬，为什么又会开裂？</a>：<a href=\"../../materials/why-concrete-hardens/#ch6\">该文第 6 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.4": "<a href=\"../why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../why-bridges-stand/#ch6\">该文第 6 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
-  "site.bl.5": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../../../physics/waves/resonance/#step3\">该课第 3 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
-  "site.bl.6": "<a href=\"../../../signal/systems/frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>：<a href=\"../../../signal/systems/frequency-response/#step5\">该课第 5 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.5": "<a href=\"../../tunnels/how-tunnels-are-built-underwater/\">海底隧道是怎么建的，水为什么不灌进来</a>：<a href=\"../../tunnels/how-tunnels-are-built-underwater/#ch6\">该文第 6 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.6": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../../../physics/waves/resonance/#step3\">该课第 3 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.7": "<a href=\"../../../signal/systems/frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>：<a href=\"../../../signal/systems/frequency-response/#step5\">该课第 5 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>"
 };

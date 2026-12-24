@@ -1,0 +1,113 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-cheese-is-made",
+ "refs": [
+  {
+   "from": "ch1.p4",
+   "to": "why-the-sky-is-blue",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "why-oil-and-water-dont-mix",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "how-bread-rises",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "ph-scale",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "enzymes",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "why-cooking-times-vary",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch8.p1",
+   "to": "why-fermented-tofu-tastes-good",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch11.p2",
+   "to": "why-browning-tastes-good",
+   "anchor": "ch1"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "enzymes",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-oil-and-water-dont-mix",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-fermented-tofu-tastes-good",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "why-spicy-is-not-a-taste",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-the-sky-is-blue",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch1"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "ph-scale",
+  "why-cooking-times-vary",
+  "how-bread-rises"
+ ],
+ "bindings": [
+  "ch2.need",
+  "ch2.t1",
+  "ch2.t2",
+  "ch2.c1",
+  "ch2.c2",
+  "ch4.y",
+  "ch4.book",
+  "ch4.step",
+  "ch5.hi",
+  "ch5.mid",
+  "ch5.lo",
+  "ch7.d8",
+  "ch7.d64"
+ ]
+}

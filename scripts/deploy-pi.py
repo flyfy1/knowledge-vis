@@ -114,6 +114,9 @@ def build_package(directory, revision):
         run('node', 'scripts/build-sitemap.cjs', directory, '--dates', str(dates))
         # Offline reading / PWA: manifest link + worker loader on every page, sw.mjs stamped, offline-pages.json (specs/offline.md).
         run('node', 'scripts/inject-offline.cjs', directory, revision)
+        # Every registered page again from its Markdown, in a sandbox without files or clock: the bytes must be the same
+        # (specs/page-renderer.md). This renderer will make the pages on a reader's device.
+        run('node', 'tests/render-pages.cjs', directory, '--dates', str(dates))
         pathlib.Path(directory, 'analytics-release.json').write_text(json.dumps({'revision': revision, 'measurementId': 'G-LPRZ9XLGWX'}) + '\n')
     # Last step, so no publication step can depend on them: drop internal notes and dev tooling (BRIEF.md, REGISTRY.json,
     # *.cjs, ...; rules and reasons in scripts/publish_filter.py). The steps above already skip them in the manifests.

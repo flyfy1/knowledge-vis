@@ -1,0 +1,28 @@
+{
+  "slug": "how-machine-translation-works",
+  "kind": "essay",
+  "status": "live",
+  "category": "language",
+  "subtopic": "statistics",
+  "stage": "senior",
+  "path": "language/statistics/how-machine-translation-works/",
+  "tags": [
+    { "zh": "机器翻译", "en": "Machine Translation" },
+    { "zh": "神经网络", "en": "Neural Networks" },
+    { "zh": "翻译", "en": "Translation" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-24",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224b",
+  "dynamicKeys": {
+    "u": ["pct", "of", "sep"],
+    "ch3.say": ["none", "zero", "more", "done", "stuck", "allstuck"],
+    "ch4.say": ["flat", "good", "turned"],
+    "ch6": ["ok", "no", "how", "whyzero"],
+    "ch7.say": ["major", "draw", "both", "full"],
+    "ch8.say": ["never", "wrong", "all", "clean"]
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }]
+}

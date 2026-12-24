@@ -28,6 +28,7 @@ The rater effect: part of the rating is the rater
 The imperial examination system (keju)
 Interest rates & bond prices · rates up, prices down
 How many hours it takes to learn a language
+Three stages of machine translation
 The Malthusian Trap: Progress Turned into More People
 Money as an IOU everyone accepts
 Chinese is a morphosyllabic script: neither pictures nor ideographs
@@ -40,7 +41,9 @@ The radiocarbon clock
 Real-time bidding: an auction while the page loads
 Regular sound change: Grimm’s law
 Schelling's segregation model: mild preferences, strong patterns
+Base 60 (sexagesimal)
 Counting signs: letters, syllables or words
+Silent letters
 Ping and ze: level and oblique tones
 Total fertility rate and the replacement level of 2.1
 The veil of ignorance · average rule vs maximin
@@ -61,6 +64,7 @@ Why Diseases Mostly Went One Way
 Bid shading: from second price to first price
 Why adults can't hear some foreign sounds
 Comparing Gini coefficients by country
+The Great Vowel Shift
 The halo effect: one impression colours every rating
 Heaps' law: the more you read, the slower new words come
 High Wages, Cheap Energy and Induced Innovation (Allen)
@@ -68,6 +72,7 @@ The iambic pentameter line
 Loans create deposits
 How Many People Died in the Black Death
 The intelligibility cut-off: no single line works
+Place value without a zero
 The planning fallacy: planning for the best case again
 Versioning: basic, standard and pro
 The Rosetta Stone: names as the first key
@@ -85,6 +90,7 @@ Threshold models: how many must go first
 Urban scaling laws and their critics
 The waggle dance: angle for direction, time for distance
 The Wall Street crash of 1929
+Word alignment from sentence pairs
 Zone of possible agreement (ZOPA)
 The amortisation schedule: why early payments are mostly interest
 Bank runs and deposit insurance
@@ -96,6 +102,7 @@ How Many Indigenous People Died After 1492
 Luck in hits: the parallel-worlds music experiment
 Duverger's tendency
 The Estates-General: voting by order or by head
+Etymological respelling
 Fake doors and minimum viable products
 Heritage language loss after school starts
 Independent Origins of Agriculture
@@ -106,6 +113,7 @@ Labour Scarcity and Real Wages
 Where languages are densest
 Hieroglyphs: signs for sounds, words and kinds of word
 Nash bargaining solution: how to split the extra
+Statistical machine translation: meaning times fluency
 Phono-semantic compounds: a meaning class and a worn sound hint
 Population momentum: the people already born set the next decades
 Search ad slots: the generalized second-price auction
@@ -114,6 +122,7 @@ Pyramid ramp designs
 Referential alarm calls
 Regional examination quotas
 Regulated verse: opposition and adhesion
+Seasonal hours
 Critical period for second language acquisition: cliff or slope?
 Small-world networks and six degrees
 How new forms spread: preference and drift
@@ -127,11 +136,14 @@ The yard-sale model: fair trades that concentrate wealth
 Floor prices for ads
 Do animal call combinations count as syntax?
 The Atlantic Slave Trade
+BLEU score: likeness, not correctness
 How Buddhism Took Root in China
 Character frequency and coverage: a few thousand characters cover a book
+Chinese shichen and ke
 Common law vs civil law
 The long tail of overruns: the middle project is on budget, the average is not
 The grid method: how Linear B was read
+Deep and shallow spelling systems
 The demographic transition and why fertility falls
 The eight-legged essay
 Elite overproduction
@@ -170,6 +182,7 @@ Paper Money in Song, Yuan and Ming China
 The Condorcet paradox (majority cycles)
 What congestion charges have achieved
 Costly punishment and cooperation
+French decimal time
 Dialect continuum: language or dialect
 Diminishing returns on complexity (Tainter)
 Many rough tests or one good one
@@ -196,8 +209,10 @@ Why revolutions take everyone by surprise (Kuran)
 An S-curve cannot tell you its ceiling
 The Black Death and Serfdom: Two Paths
 Plea bargains and settlements: how most cases end
+The trade-off in spelling reform
 States and Conversion
 Steam Engine Efficiency: From Newcomen to Cornwall
+What the original leaves out: he or she
 Unicity distance: how much text is enough
 Monkeys typing obey Zipf too: what counts as an explanation
 What ad tracking is worth, and who pays
@@ -211,10 +226,12 @@ Frontier: deciphering oracle bones, encoding rare characters, the future of hand
 The tragedy of the commons and how commons are governed
 Input and output: why you understand but can't speak
 Open questions about testing demand (2026)
+Frontier: autocorrect and language models (December 2026)
 Epidemics and Scapegoats
 How Farming Spread
 Floating rates: what a rate change does to the payment
 Glottochronology: why the word clock fails
+History of zero
 Explaining the Industrial Revolution: A Ledger and the Frontier
 The dispute over measuring inequality (2026)
 Interest as the price of time
@@ -223,6 +240,7 @@ The frontier of research on the keju (2026)
 The rate at which languages fall silent
 Keeping a home language: what has evidence, and what is unknown
 Frontier: bits per second, bits per character
+Why small languages are translated worse
 Monoculture Risk and the Irish Potato Famine
 Spreading on networks: thresholds, hubs and complex contagion
 The Peter principle: the best worker may not be the best manager
@@ -253,6 +271,7 @@ What ended the Great Depression: open debates (2026)
 The frontier of language change (2026)
 Frontier: records, revival and AI (December 2026)
 Loan amortisation and extra payments
+Frontier: has machine translation caught up with people? (December 2026)
 Money after Gold: Open Questions (2026)
 The frontier of negotiation research: what is not known
 Open questions about online ads (2026)
@@ -264,6 +283,7 @@ What is still unknown about the pyramids (2026)
 Radiocarbon dating: open questions (2026)
 Open Questions About Religion and Society
 Learning a language with apps and AI: what is unknown
+Redefining the second (2026)
 Frontier: machine verse in metre (December 2026)
 Recommendation systems and spread: what is public (2026)
 Apportionment and the Alabama paradox

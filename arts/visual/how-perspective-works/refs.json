@@ -70,6 +70,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-animation-works",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
    "from": "how-film-editing-works",
    "links": [
     {

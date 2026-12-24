@@ -63,6 +63,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch9.p2",
+   "to": "are-we-living-in-a-simulation",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch9.p3",
    "to": "how-science-decides",
    "anchor": "ch4"
@@ -94,6 +99,19 @@
     {
      "from": "ch10",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "are-we-living-in-a-simulation",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch8"
+    },
+    {
+     "from": "ch10",
+     "to": null
     }
    ]
   },

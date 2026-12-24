@@ -28,6 +28,15 @@
    ]
   },
   {
+   "from": "why-you-cannot-divide-by-zero",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "taylor-series",
    "links": [
     {

@@ -399,7 +399,7 @@ A rice cooker on the plains is also working against the boiling point: a tempera
 
 The pressure itself does not "crush" the meat tender: one atmosphere is a small force for meat, and the water in it is almost incompressible. Only the temperature acts. For the same reason a pressure cooker is no use for steak: a steak wants a centre at 57 °C, and chasing it with 120 °C only toughens the outside more; it helps with things rich in collagen or needing long heating, such as brisket, trotters, dried beans and brown rice.
 
-The pressure is from the International Standard Atmosphere; real weather moves it by a per cent or two from day to day, and the boiling point by a few tenths of a degree; pressure-cooker valves vary by brand. The Antoine equation holds only for pure water; a broth with salt and sugar boils a little higher. {.take}
+The pressure is from the International Standard Atmosphere; real weather moves it by a per cent or two from day to day, and the boiling point by a few tenths of a degree; pressure-cooker valves vary by brand. The Antoine equation holds only for pure water; a broth with salt and sugar boils a little higher. A kernel of popcorn is a small pressure cooker of its own; see [[why-popcorn-pops#ch2|Why Does Popcorn Pop?, chapter 2]]. {.take}
 
 ## Does a microwave heat from the inside? {#ch8}
 

@@ -16,6 +16,11 @@
    "from": "s3e",
    "to": "how-languages-change",
    "anchor": "ch2"
+  },
+  {
+   "from": "s3e",
+   "to": "why-english-spelling-is-strange",
+   "anchor": "ch7"
   }
  ],
  "backlinks": [
@@ -109,6 +114,15 @@
     {
      "from": "ch2",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "why-english-spelling-is-strange",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step3"
     }
    ]
   }

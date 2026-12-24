@@ -24,7 +24,7 @@ s0step: "STEP 0 · "
 s0k: WHO IS FASTER
 :::
 
-This step answers: how fast does each hand turn? A full dial is 360°. Drag the slider to let time pass (minutes after 12:00): the minute hand turns once in 60 minutes, so 360° ÷ 60 = 6° per minute; the hour hand turns once in 12 hours = 720 minutes, so 360° ÷ 720 = 0.5° per minute. The arcs show how far each hand has turned from the 12 position. {#s0e .explain}
+This step answers: how fast does each hand turn? A full dial is 360°. Drag the slider to let time pass (minutes after 12:00): the minute hand turns once in 60 minutes, so 360° ÷ 60 = 6° per minute; the hour hand turns once in 12 hours = 720 minutes, so 360° ÷ 720 = 0.5° per minute. The arcs show how far each hand has turned from the 12 position. For why it is 60 minutes round and not 100, see [[why-an-hour-has-sixty-minutes#ch2|Why Are There 60 Minutes in an Hour?, chapter 2]]. {#s0e .explain}
 
 ::: html step0-2
 s0cv: Clock face and the angle each hand has turned

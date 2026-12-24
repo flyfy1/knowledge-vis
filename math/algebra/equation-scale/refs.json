@@ -53,6 +53,15 @@
    ]
   },
   {
+   "from": "why-you-cannot-divide-by-zero",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "averaging-leveling",
    "links": [
     {

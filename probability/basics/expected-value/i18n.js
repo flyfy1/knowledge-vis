@@ -84,7 +84,7 @@ const STR = {
     nav5: "5 圣彼得堡",
     s5step: "第 5 步 · ",
     s5k: "终章 · 圣彼得堡悖论",
-    s5e: "<b>这一步回答：期望很大就一定值得重金参加吗？</b>反复抛硬币直到出现正面；第 k 次才出现，奖金 2ᵏ。每个 k 对期望贡献 2ᵏ × 2⁻ᵏ = 1，所以期望无穷大。但庄家的钱有限：奖金封顶 2ᴹ 时期望只有 M + 1，随银行规模只按对数增长。实际玩一玩：平均数被偶然的大奖拉高，而中位数永远很小。期望只回答“长期平均”，不回答“你这一次会拿到什么”。",
+    s5e: "<b>这一步回答：期望很大就一定值得重金参加吗？</b>反复抛硬币直到出现正面；第 k 次才出现，奖金 2ᵏ。每个 k 对期望贡献 2ᵏ × 2⁻ᵏ = 1，所以期望无穷大。但庄家的钱有限：奖金封顶 2ᴹ 时期望只有 M + 1，随银行规模只按对数增长。实际玩一玩：平均数被偶然的大奖拉高，而中位数永远很小。期望只回答“长期平均”，不回答“你这一次会拿到什么”。奖金如果真的无穷大，抛硬币决定也得满分，见<a href=\"../../../philosophy/ethics/is-pascals-wager-a-good-bet/#ch5\">《帕斯卡的赌注》第 5 章</a>。",
     s5cv: "奖金封顶后的公平价随银行规模（M）近似线性增长",
     lblBank: "奖金上限 2^M 中的 M",
     st100: "玩 100 次",
@@ -116,11 +116,13 @@ const STR = {
     "site.bl.10": "<a href=\"../../../investment/planning/how-long-will-the-money-last/\">存的钱够花多少年</a>：<a href=\"../../../investment/planning/how-long-will-the-money-last/#ch9\">该文第 9 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.11": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch9\">该文第 9 章</a>",
     "site.bl.12": "<a href=\"../../../math/applied/auction-basics/\">维克里拍卖（第二价格拍卖）：为什么报真实价格最划算</a>：<a href=\"../../../math/applied/auction-basics/#step0\">该课「第一价格」</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../math/applied/auction-basics/#step6\">该课「小结」</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.13": "<a href=\"../why-probability-fools-us/\">三门问题和生日悖论：概率为什么总骗人</a>：<a href=\"../why-probability-fools-us/#ch11\">该文第 11 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.14": "<a href=\"../../stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../stochastic/random-walks/#ch6\">该文第 6 章</a>",
-    "site.bl.15": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：→ <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.16": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">无知之幕 · 不知道自己会是谁时，你选哪种社会</a>：<a href=\"../../../psychology/ethics/veil-of-ignorance/#step1\">该课第 1 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../psychology/ethics/veil-of-ignorance/#step3\">该课第 3 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">该课「5 收束」</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.17": "<a href=\"../../../society/work/how-negotiation-works/\">谈判技巧背后的道理：底线、BATNA 和先开价</a>：<a href=\"../../../society/work/how-negotiation-works/#ch4\">该文第 4 章</a>"
+    "site.bl.13": "<a href=\"../../../philosophy/ethics/is-pascals-wager-a-good-bet/\">帕斯卡的赌注：赌上帝存在，划算吗？</a>：<a href=\"../../../philosophy/ethics/is-pascals-wager-a-good-bet/#ch3\">该文第 3 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../philosophy/ethics/is-pascals-wager-a-good-bet/#ch8\">该文第 8 章</a> → <a href=\"#step5\">本页第 5 步</a>；<a href=\"../../../philosophy/ethics/is-pascals-wager-a-good-bet/#ch9\">该文第 9 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.14": "<a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/\">电车难题：为什么五比一还不够</a>：<a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/#ch2\">该文第 2 章</a>",
+    "site.bl.15": "<a href=\"../why-probability-fools-us/\">三门问题和生日悖论：概率为什么总骗人</a>：<a href=\"../why-probability-fools-us/#ch11\">该文第 11 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.16": "<a href=\"../../stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../stochastic/random-walks/#ch6\">该文第 6 章</a>",
+    "site.bl.17": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：→ <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.18": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">无知之幕 · 不知道自己会是谁时，你选哪种社会</a>：<a href=\"../../../psychology/ethics/veil-of-ignorance/#step1\">该课第 1 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../psychology/ethics/veil-of-ignorance/#step3\">该课第 3 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">该课「5 收束」</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.19": "<a href=\"../../../society/work/how-negotiation-works/\">谈判技巧背后的道理：底线、BATNA 和先开价</a>：<a href=\"../../../society/work/how-negotiation-works/#ch4\">该文第 4 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -205,7 +207,7 @@ const STR = {
     nav5: "5 St. Petersburg",
     s5step: "Step 5 · ",
     s5k: "Finale · the St. Petersburg paradox",
-    s5e: "<b>This step answers: does a huge expectation always justify a huge price?</b> Flip a coin until the first head; if it comes on flip k the prize is 2ᵏ. Each k contributes 2ᵏ × 2⁻ᵏ = 1, so the expectation is infinite. But the bank is finite: with prizes capped at 2ᴹ the expectation is only M + 1, growing just logarithmically with the bank. Play a few: the average is dragged up by rare big wins while the median stays tiny. Expectation answers “the long-run average”, not “what you will get this time”.",
+    s5e: "<b>This step answers: does a huge expectation always justify a huge price?</b> Flip a coin until the first head; if it comes on flip k the prize is 2ᵏ. Each k contributes 2ᵏ × 2⁻ᵏ = 1, so the expectation is infinite. But the bank is finite: with prizes capped at 2ᴹ the expectation is only M + 1, growing just logarithmically with the bank. Play a few: the average is dragged up by rare big wins while the median stays tiny. Expectation answers “the long-run average”, not “what you will get this time”. If the prize really were infinite, tossing a coin to decide would score just as well; see <a href=\"../../../philosophy/ethics/is-pascals-wager-a-good-bet/#ch5\">Pascal’s Wager Explained, chapter 5</a>.",
     s5cv: "The fair price with capped prizes growing about linearly with the bank exponent M",
     lblBank: "Prize cap 2^M, exponent M",
     st100: "Play 100",
@@ -237,11 +239,13 @@ const STR = {
     "site.bl.10": "<a href=\"../../../investment/planning/how-long-will-the-money-last/\">How Long Will the Money Last?</a>: <a href=\"../../../investment/planning/how-long-will-the-money-last/#ch9\">its chapter 9</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.11": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>: <a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch9\">its chapter 9</a>",
     "site.bl.12": "<a href=\"../../../math/applied/auction-basics/\">Vickrey Auction Explained: Second-Price vs First-Price Bids</a>: <a href=\"../../../math/applied/auction-basics/#step0\">its “First price”</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../math/applied/auction-basics/#step6\">its “Summary”</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.13": "<a href=\"../why-probability-fools-us/\">Monty Hall Problem and Birthday Paradox: Why Probability Fools Us</a>: <a href=\"../why-probability-fools-us/#ch11\">its chapter 11</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.14": "<a href=\"../../stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../stochastic/random-walks/#ch6\">its chapter 6</a>",
-    "site.bl.15": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>: → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.16": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be</a>: <a href=\"../../../psychology/ethics/veil-of-ignorance/#step1\">its step 1</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../psychology/ethics/veil-of-ignorance/#step3\">its step 3</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">its “5 Wrap-up”</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.17": "<a href=\"../../../society/work/how-negotiation-works/\">How Negotiation Works: BATNA, First Offers and Fair Splits</a>: <a href=\"../../../society/work/how-negotiation-works/#ch4\">its chapter 4</a>"
+    "site.bl.13": "<a href=\"../../../philosophy/ethics/is-pascals-wager-a-good-bet/\">Pascal’s Wager Explained: Is It a Good Bet?</a>: <a href=\"../../../philosophy/ethics/is-pascals-wager-a-good-bet/#ch3\">its chapter 3</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../philosophy/ethics/is-pascals-wager-a-good-bet/#ch8\">its chapter 8</a> → <a href=\"#step5\">this page step 5</a>; <a href=\"../../../philosophy/ethics/is-pascals-wager-a-good-bet/#ch9\">its chapter 9</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.14": "<a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/\">The Trolley Problem Explained: Utilitarianism, Rules and What People Choose</a>: <a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/#ch2\">its chapter 2</a>",
+    "site.bl.15": "<a href=\"../why-probability-fools-us/\">Monty Hall Problem and Birthday Paradox: Why Probability Fools Us</a>: <a href=\"../why-probability-fools-us/#ch11\">its chapter 11</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.16": "<a href=\"../../stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../stochastic/random-walks/#ch6\">its chapter 6</a>",
+    "site.bl.17": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>: → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.18": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be</a>: <a href=\"../../../psychology/ethics/veil-of-ignorance/#step1\">its step 1</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../psychology/ethics/veil-of-ignorance/#step3\">its step 3</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">its “5 Wrap-up”</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.19": "<a href=\"../../../society/work/how-negotiation-works/\">How Negotiation Works: BATNA, First Offers and Fair Splits</a>: <a href=\"../../../society/work/how-negotiation-works/#ch4\">its chapter 4</a>"
   }
 };
 let currentLang = 'en';

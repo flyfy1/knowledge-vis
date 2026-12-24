@@ -6,6 +6,11 @@
    "from": "ch9.limit",
    "to": "how-film-editing-works",
    "anchor": "ch1"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "how-animation-works",
+   "anchor": "ch4"
   }
  ],
  "backlinks": [
@@ -31,6 +36,15 @@
     {
      "from": "ch5",
      "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "how-animation-works",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch9"
     }
    ]
   },

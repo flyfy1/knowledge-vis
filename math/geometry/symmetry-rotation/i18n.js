@@ -20,7 +20,7 @@ const STR = {
     s0e: "这一步要回答：<strong>一条线凭什么叫「对称轴」？</strong>先把词说清：把图形沿一条线对折，如果两边<strong>完全重合</strong>（重合 = 一点不差地叠在一起，边角都不多不少），这条线就叫<strong>对称轴</strong>；有对称轴的图形叫<strong>轴对称</strong>图形。下面每个图形都摆了几条候选线，真假混在里面——点一条，亲眼看半边翻过去：对得齐才是，差一丁点都不算。",
     s0shapeLab: "选一个图形：",
     s0lineLab: "点一条候选折线试一试：",
-    s0hint: "判据只有一条：<strong>对折后完全重合</strong>。看着像中线的线，翻过去才知道真假——正方形的每条候选线都值得亲手验一遍。",
+    s0hint: "判据只有一条：<strong>对折后完全重合</strong>。看着像中线的线，翻过去才知道真假——正方形的每条候选线都值得亲手验一遍。折痕就是一面镜子，靠它能折出尺规画不出的长度，见<a href=\"../../../arts/visual/how-paper-folds/#ch8\">《一张纸最多能对折几次》第 8 章</a>。",
     start: "开始探索 ↓",
     shIso: "等腰三角形",
     shSquare: "正方形",
@@ -150,12 +150,13 @@ const STR = {
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "几何",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../arts/visual/which-shapes-tile-a-floor/\">密铺：哪些图形能铺满地面，为什么只有 17 种花纹</a>：<a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.2": "<a href=\"../circle-angles/\">圆周角定理：定义、证明、推论和算例</a>：<a href=\"../circle-angles/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../circle-intro/\">圆的认识 · 圆规、半径与 π</a>：<a href=\"../circle-intro/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../clock-angles/\">时钟与角度 · 两根针的赛跑</a>：<a href=\"../clock-angles/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.5": "<a href=\"../polygon-angles/\">多边形内角和公式：(n − 2) × 180°，推导、例题与角度表</a>：<a href=\"../polygon-angles/#step3\">该课「外角和」</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../polygon-angles/#step9\">该课「小结」</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.6": "<a href=\"../three-views/\">三视图 · 三张影子拼回立体</a>：<a href=\"../three-views/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.1": "<a href=\"../../../arts/visual/how-paper-folds/\">一张纸最多能对折几次：折纸里的数学</a>：<a href=\"../../../arts/visual/how-paper-folds/#ch8\">该文第 8 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.2": "<a href=\"../../../arts/visual/which-shapes-tile-a-floor/\">密铺：哪些图形能铺满地面，为什么只有 17 种花纹</a>：<a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.3": "<a href=\"../circle-angles/\">圆周角定理：定义、证明、推论和算例</a>：<a href=\"../circle-angles/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../circle-intro/\">圆的认识 · 圆规、半径与 π</a>：<a href=\"../circle-intro/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../clock-angles/\">时钟与角度 · 两根针的赛跑</a>：<a href=\"../clock-angles/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.6": "<a href=\"../polygon-angles/\">多边形内角和公式：(n − 2) × 180°，推导、例题与角度表</a>：<a href=\"../polygon-angles/#step3\">该课「外角和」</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../polygon-angles/#step9\">该课「小结」</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.7": "<a href=\"../three-views/\">三视图 · 三张影子拼回立体</a>：<a href=\"../three-views/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     docTitle: "Symmetry & Rotation · Flip It, Spin It — One Interaction at a Time",
@@ -169,7 +170,7 @@ const STR = {
     s0e: "This step answers: <strong>what earns a line the name “axis of symmetry”?</strong> The words first: fold a shape along a line; if the two halves <strong>coincide</strong> — land exactly on each other, no corner sticking out, nothing missing — that line is an <strong>axis of symmetry</strong>, and the shape has <strong>axial symmetry</strong>. Each shape below offers several candidate lines, real ones mixed with fakes. Pick one and watch the half fold over: matching counts, almost-matching does not.",
     s0shapeLab: "Choose a shape:",
     s0lineLab: "Click a candidate fold line to try it:",
-    s0hint: "There is only one test: <strong>fold and coincide</strong>. A line that merely looks central proves nothing until the fold is tried — worth checking every candidate on the square by hand.",
+    s0hint: "There is only one test: <strong>fold and coincide</strong>. A line that merely looks central proves nothing until the fold is tried — worth checking every candidate on the square by hand. A crease is a mirror, and with it you can fold lengths that ruler and compass cannot draw; see <a href=\"../../../arts/visual/how-paper-folds/#ch8\">How Many Times Can You Fold a Piece of Paper?, chapter 8</a>.",
     start: "Start exploring ↓",
     shIso: "Isosceles triangle",
     shSquare: "Square",
@@ -299,12 +300,13 @@ const STR = {
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Geometry",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../arts/visual/which-shapes-tile-a-floor/\">What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats</a>: <a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step0\">this page step 0</a>",
-    "site.bl.2": "<a href=\"../circle-angles/\">Inscribed Angle Theorem: Definition, Proof and Examples</a>: <a href=\"../circle-angles/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../circle-intro/\">The Circle · Compass, Radius and π</a>: <a href=\"../circle-intro/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../clock-angles/\">Clocks & Angles · A Race Between Two Hands</a>: <a href=\"../clock-angles/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.5": "<a href=\"../polygon-angles/\">Interior Angles of a Polygon: Sum Formula, Table, Examples</a>: <a href=\"../polygon-angles/#step3\">its “Exterior angles”</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../polygon-angles/#step9\">its “Summary”</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.6": "<a href=\"../three-views/\">Three Views · Three Shadows Rebuild a Solid</a>: <a href=\"../three-views/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.1": "<a href=\"../../../arts/visual/how-paper-folds/\">How Many Times Can You Fold a Piece of Paper? The Math of Origami</a>: <a href=\"../../../arts/visual/how-paper-folds/#ch8\">its chapter 8</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.2": "<a href=\"../../../arts/visual/which-shapes-tile-a-floor/\">What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats</a>: <a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step0\">this page step 0</a>",
+    "site.bl.3": "<a href=\"../circle-angles/\">Inscribed Angle Theorem: Definition, Proof and Examples</a>: <a href=\"../circle-angles/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../circle-intro/\">The Circle · Compass, Radius and π</a>: <a href=\"../circle-intro/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../clock-angles/\">Clocks & Angles · A Race Between Two Hands</a>: <a href=\"../clock-angles/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.6": "<a href=\"../polygon-angles/\">Interior Angles of a Polygon: Sum Formula, Table, Examples</a>: <a href=\"../polygon-angles/#step3\">its “Exterior angles”</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../polygon-angles/#step9\">its “Summary”</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.7": "<a href=\"../three-views/\">Three Views · Three Shadows Rebuild a Solid</a>: <a href=\"../three-views/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 

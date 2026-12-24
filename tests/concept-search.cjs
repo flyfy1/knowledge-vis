@@ -2124,6 +2124,156 @@ chapters.push(
   ['平行宇宙时间旅行', 'parallel worlds time travel', TIMETRAVEL + '#ch8'],
   ['因果循环', 'bootstrap paradox', TIMETRAVEL + '#ch10'],
 );
+// what-is-the-trolley-problem (2026-12-24, philosophy/ethics).
+const TROLLEY = 'philosophy/ethics/what-is-the-trolley-problem/';
+chapters.push(
+  ['功利主义', 'utilitarianism', TROLLEY + '#ch2'],
+  ['义务论', 'deontology', TROLLEY + '#ch3'],
+  ['天桥难题', 'trolley problem variations', TROLLEY + '#ch4'],
+  ['道德机器实验', 'moral intuitions', TROLLEY + '#ch5'],
+  ['思想实验', 'thought experiment', TROLLEY + '#ch9'],
+  ['自动驾驶伦理', 'self-driving car ethics', TROLLEY + '#ch10'],
+);
+// how-paint-colours-mix (2026-12-24, arts/colour).
+const PAINT = 'arts/colour/how-paint-colours-mix/';
+chapters.push(
+  ['黄色加蓝色为什么等于绿色', 'Kubelka-Munk theory', PAINT + '#ch2'],
+  ['紫色怎么调', 'what colors make purple', PAINT + '#ch3'],
+  ['棕色怎么调', 'what colors make brown', PAINT + '#ch4'],
+  ['着色力', 'tinting strength', PAINT + '#ch6'],
+  ['颜料三原色', 'are red yellow and blue the primary colors', PAINT + '#ch8'],
+  ['遮盖力', 'glazing in painting', PAINT + '#ch9'],
+);
+// why-popcorn-pops (2026-12-24, food/cooking).
+const POPCORN = 'food/cooking/why-popcorn-pops/';
+chapters.push(
+  ['爆米花多少度爆开', 'what temperature does popcorn pop', POPCORN + '#ch3'],
+  ['淀粉膨化', 'puffed starch', POPCORN + '#ch4'],
+  ['玉米粒爆不开', 'why do some popcorn kernels not pop', POPCORN + '#ch6'],
+  ['爆米花玉米含水量', 'popcorn moisture content', POPCORN + '#ch7'],
+  ['最早的爆米花', 'popcorn in space', POPCORN + '#ch10'],
+);
+// why-onions-make-you-cry (2026-12-24, food/cooking).
+const ONION = 'food/cooking/why-onions-make-you-cry/';
+chapters.push(
+  ['大蒜为什么拍碎才香', 'why crush garlic', ONION + '#ch2'],
+  ['洋葱催泪因子', 'lachrymatory factor', ONION + '#ch3'],
+  ['切洋葱用快刀', 'sharp knife onions', ONION + '#ch5'],
+  ['切洋葱不流泪的方法', 'how to cut onions without crying', ONION + '#ch6'],
+  ['酶促褐变', 'enzymatic browning', ONION + '#ch7'],
+  ['苹果怎么不变黄', 'how to keep apples from turning brown', ONION + '#ch8'],
+  ['不流泪的洋葱', 'tearless onion', ONION + '#ch10'],
+);
+// how-cheese-is-made (2026-12-24, food/cooking).
+const CHEESE = 'food/cooking/how-cheese-is-made/';
+chapters.push(
+  ['酪蛋白胶束', 'what is casein', CHEESE + '#ch1'],
+  ['凝乳酶', 'what is rennet', CHEESE + '#ch2'],
+  ['奶酪出品率', 'how much milk to make cheese', CHEESE + '#ch4'],
+  ['马苏里拉为什么会拉丝', 'why does mozzarella stretch', CHEESE + '#ch5'],
+  ['奶酪为什么有洞', 'why does cheese have holes', CHEESE + '#ch7'],
+  ['植物奶酪为什么不拉丝', 'animal-free cheese', CHEESE + '#ch10'],
+);
+// how-paper-folds (2026-12-24, arts/visual).
+const PAPER = 'arts/visual/how-paper-folds/';
+chapters.push(
+  ['对折极限公式', 'paper folding theorem', PAPER + '#ch2'],
+  ['纸为什么会有折痕', 'why paper creases', PAPER + '#ch4'],
+  ['川崎定理', 'maekawa’s theorem', PAPER + '#ch6'],
+  ['三浦折叠', 'miura fold', PAPER + '#ch7'],
+  ['折纸公理', 'doubling the cube', PAPER + '#ch8'],
+  ['地图折叠问题', 'map folding problem', PAPER + '#ch10'],
+);
+// how-machine-translation-works (2026-12-24, language/statistics).
+const TRANSLATE = 'language/statistics/how-machine-translation-works/';
+chapters.push(
+  ['神经机器翻译', 'rule-based machine translation', TRANSLATE + '#ch2'],
+  ['词对齐', 'word alignment', TRANSLATE + '#ch3'],
+  ['统计机器翻译', 'statistical machine translation', TRANSLATE + '#ch4'],
+  ['BLEU值', 'what is a good BLEU score', TRANSLATE + '#ch6'],
+  ['机器翻译的性别偏见', 'gender bias in machine translation', TRANSLATE + '#ch7'],
+  ['小语种翻译', 'low-resource languages', TRANSLATE + '#ch8'],
+  ['谷歌翻译准确吗', 'is google translate accurate for japanese', TRANSLATE + '#ch10'],
+);
+// why-english-spelling-is-strange (2026-12-24, language/writing).
+const SPELLING = 'language/writing/why-english-spelling-is-strange/';
+chapters.push(
+  ['哑字母', 'why are there silent letters in English', SPELLING + '#ch2'],
+  ['元音大推移', 'great vowel shift explained', SPELLING + '#ch3'],
+  ['debt 为什么有 b', 'why is there a b in debt', SPELLING + '#ch5'],
+  ['正字法深度', 'is English phonetic', SPELLING + '#ch8'],
+  ['英语拼写改革', 'English spelling reform', SPELLING + '#ch9'],
+);
+// how-animation-works (2026-12-24, arts/film).
+const ANIMATION = 'arts/film/how-animation-works/';
+chapters.push(
+  ['动画十二法则', '12 principles of animation', ANIMATION + '#ch2'],
+  ['动画间距', 'animation timing', ANIMATION + '#ch3'],
+  ['压扁与拉长', 'squash and stretch', ANIMATION + '#ch4'],
+  ['重叠动作', 'follow through animation', ANIMATION + '#ch6'],
+  ['中间画', 'keyframe animation', ANIMATION + '#ch7'],
+  ['定格动画', 'what is stop motion', ANIMATION + '#ch9'],
+  ['AI 动画', 'AI animation', ANIMATION + '#ch10'],
+);
+// are-we-living-in-a-simulation (2026-12-24, philosophy/reasoning).
+const SIMULATION = 'philosophy/reasoning/are-we-living-in-a-simulation/';
+chapters.push(
+  ['模拟论证', 'simulation argument', SIMULATION + '#ch1'],
+  ['无差别原则', 'probability we live in a simulation', SIMULATION + '#ch3'],
+  ['睡美人悖论', 'sleeping beauty paradox', SIMULATION + '#ch4'],
+  ['缸中之脑', 'brain in a vat', SIMULATION + '#ch7'],
+  ['语义外在论', 'semantic externalism', SIMULATION + '#ch8'],
+);
+// why-salt-melts-ice (2026-12-24, chemistry/solutions).
+const SALT = 'chemistry/solutions/why-salt-melts-ice/';
+chapters.push(
+  ['盐水几度结冰', 'freezing point of salt water', SALT + '#ch3'],
+  ['共晶点', 'eutectic temperature of salt', SALT + '#ch4'],
+  ['冰加盐为什么更冷', 'why does salt make ice colder', SALT + '#ch5'],
+  ['冰淇淋为什么不硬', 'why is ice cream soft', SALT + '#ch7'],
+  ['甜菜汁融雪', 'road salt alternatives', SALT + '#ch10'],
+  ['融雪盐最低温度', 'at what temperature does salt stop working', SALT + '#ch11'],
+);
+// how-tunnels-are-built-underwater (2026-12-24, engineering/tunnels).
+const TUNNEL = 'engineering/tunnels/how-tunnels-are-built-underwater/';
+chapters.push(
+  ['盾构机工作原理', 'how does a tunnel boring machine work', TUNNEL + '#ch3'],
+  ['掌子面压力', 'tunnel face pressure', TUNNEL + '#ch4'],
+  ['沉管隧道', 'immersed tube tunnel', TUNNEL + '#ch6'],
+  ['海底隧道里的水怎么排', 'how do undersea tunnels keep water out', TUNNEL + '#ch7'],
+  ['地铁施工地面沉降', 'does tunnelling damage houses', TUNNEL + '#ch8'],
+  ['世界最长海底隧道', 'longest undersea tunnel', TUNNEL + '#ch10'],
+);
+// why-an-hour-has-sixty-minutes (2026-12-24, history/technology).
+const SIXTY = 'history/technology/why-an-hour-has-sixty-minutes/';
+chapters.push(
+  ['巴比伦六十进制', 'why did the Sumerians use base 60', SIXTY + '#ch1'],
+  ['巴比伦数字', 'Babylonian numerals', SIXTY + '#ch3'],
+  ['古埃及的小时', 'unequal hours', SIXTY + '#ch5'],
+  ['十二时辰', 'ancient Chinese timekeeping', SIXTY + '#ch6'],
+  ['法国十进制时间', 'French Revolutionary time', SIXTY + '#ch8'],
+  ['零的发明', 'origin of Arabic numerals', SIXTY + '#ch9'],
+  ['秒的重新定义', 'redefinition of the second', SIXTY + '#ch10'],
+);
+// why-you-cannot-divide-by-zero (2026-12-24, math/arithmetic).
+const DIVZERO = 'math/arithmetic/why-you-cannot-divide-by-zero/';
+chapters.push(
+  ['0 除以 0', '0 divided by 0', DIVZERO + '#ch2'],
+  ['黎曼球面', 'Riemann sphere', DIVZERO + '#ch6'],
+  ['除零错误', 'ZeroDivisionError', DIVZERO + '#ch7'],
+  ['约克敦号除以0', 'USS Yorktown divide by zero', DIVZERO + '#ch8'],
+  ['0.999循环等于1吗', 'is 0.9 repeating equal to 1', DIVZERO + '#ch9'],
+  ['负负得正', 'why is a negative times a negative a positive', DIVZERO + '#ch10'],
+);
+// is-pascals-wager-a-good-bet (2026-12-24, philosophy/ethics).
+const PASCAL = 'philosophy/ethics/is-pascals-wager-a-good-bet/';
+chapters.push(
+  ['混合策略反驳', 'mixed strategies objection', PASCAL + '#ch5'],
+  ['多神反驳', 'many gods objection', PASCAL + '#ch6'],
+  ['信念的伦理', 'doxastic voluntarism', PASCAL + '#ch7'],
+  ['帕斯卡打劫', 'pascal\'s mugging', PASCAL + '#ch8'],
+  ['极小概率 极大价值', 'fanaticism decision theory', PASCAL + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2495,6 +2645,81 @@ for (const q of ['动物有语言吗', 'do animals have language']) {
 for (const q of ['时间旅行可能吗', 'is time travel possible', '时间旅行在物理学上可能吗', 'time travel paradoxes']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === TIMETRAVEL, `"${q}" opens the page ${TIMETRAVEL} itself (got ${hit && hit.href})`);
+}
+// what-is-the-trolley-problem: the question of the whole page opens the page itself.
+for (const q of ['电车难题', 'trolley problem', '电车难题是什么', 'what is the trolley problem']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === TROLLEY, `"${q}" opens the page ${TROLLEY} itself (got ${hit && hit.href})`);
+}
+// how-paint-colours-mix: the question of the whole page opens the page itself.
+for (const q of ['颜料混合的原理', 'how paint colours mix']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === PAINT, `"${q}" opens the page ${PAINT} itself (got ${hit && hit.href})`);
+}
+// why-popcorn-pops: the question of the whole page opens the page itself.
+for (const q of ['爆米花为什么会爆', 'why does popcorn pop', 'how does popcorn work']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === POPCORN, `"${q}" opens the page ${POPCORN} itself (got ${hit && hit.href})`);
+}
+// why-onions-make-you-cry: the question of the whole page opens the page itself.
+for (const q of ['切洋葱为什么会流泪', 'why do onions make you cry']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === ONION, `"${q}" opens the page ${ONION} itself (got ${hit && hit.href})`);
+}
+// how-cheese-is-made: the question of the whole page opens the page itself.
+for (const q of ['奶酪是怎么做的', 'how is cheese made']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === CHEESE, `"${q}" opens the page ${CHEESE} itself (got ${hit && hit.href})`);
+}
+// how-paper-folds: the question of the whole page opens the page itself.
+for (const q of ['一张纸能对折几次', 'how many times can you fold paper', '一张纸最多能对折几次', 'how many times can you fold a piece of paper']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === PAPER, `"${q}" opens the page ${PAPER} itself (got ${hit && hit.href})`);
+}
+// how-machine-translation-works: the question of the whole page opens the page itself.
+for (const q of ['机器翻译的原理', 'how does google translate work']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === TRANSLATE, `"${q}" opens the page ${TRANSLATE} itself (got ${hit && hit.href})`);
+}
+// why-english-spelling-is-strange: the question of the whole page opens the page itself.
+for (const q of ['英语拼写为什么不规则', 'why is english spelling so weird']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === SPELLING, `"${q}" opens the page ${SPELLING} itself (got ${hit && hit.href})`);
+}
+// how-animation-works: the question of the whole page opens the page itself.
+for (const q of ['动画的原理', 'how does animation work']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === ANIMATION, `"${q}" opens the page ${ANIMATION} itself (got ${hit && hit.href})`);
+}
+// are-we-living-in-a-simulation: the question of the whole page opens the page itself.
+for (const q of ['我们活在模拟世界里吗', 'are we living in a simulation']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === SIMULATION, `"${q}" opens the page ${SIMULATION} itself (got ${hit && hit.href})`);
+}
+// why-salt-melts-ice: the question of the whole page opens the page itself.
+for (const q of ['撒盐为什么能化冰', 'why does salt melt ice', '盐为什么能融化冰', 'why does salt melt ice and make it colder']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === SALT, `"${q}" opens the page ${SALT} itself (got ${hit && hit.href})`);
+}
+// how-tunnels-are-built-underwater: the question of the whole page opens the page itself.
+for (const q of ['海底隧道是怎么建的', 'how are underwater tunnels built']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === TUNNEL, `"${q}" opens the page ${TUNNEL} itself (got ${hit && hit.href})`);
+}
+// why-an-hour-has-sixty-minutes: the question of the whole page opens the page itself.
+for (const q of ['为什么一小时有60分钟', 'why are there 60 minutes in an hour']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === SIXTY, `"${q}" opens the page ${SIXTY} itself (got ${hit && hit.href})`);
+}
+// why-you-cannot-divide-by-zero: the question of the whole page opens the page itself.
+for (const q of ['为什么0不能做除数', 'why can\'t you divide by zero']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === DIVZERO, `"${q}" opens the page ${DIVZERO} itself (got ${hit && hit.href})`);
+}
+// is-pascals-wager-a-good-bet: the question of the whole page opens the page itself.
+for (const q of ['帕斯卡的赌注是什么', 'what is pascal\'s wager', '帕斯卡的赌注', 'pascal\'s wager']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === PASCAL, `"${q}" opens the page ${PASCAL} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

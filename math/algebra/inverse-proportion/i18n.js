@@ -57,7 +57,7 @@ const STR = {
     s2ro: "k = {k}，x = {x}：y = {k} ÷ {x} {eq} {y}；阴影面积 x × y = {A}。",
     s2roOff: "（y 超出图上范围 10，点在图外）",
     s2h2: "k 或 x 是负数时呢？",
-    s2br: "完整的双曲线 y = k/x 有分开的两支。两条坐标轴把平面分成四个<strong>象限</strong>（<a href=\"../coordinate-plane/#step4\">各象限的正负号</a>），从右上角起逆时针编号 I 到 IV。k > 0 时，两支在第 I、III 象限；k < 0 时，在第 II、IV 象限。把 x 拖过 0，点会从一支跳到另一支：任何数都不能除以 0，所以图像在那里断开。",
+    s2br: "完整的双曲线 y = k/x 有分开的两支。两条坐标轴把平面分成四个<strong>象限</strong>（<a href=\"../coordinate-plane/#step4\">各象限的正负号</a>），从右上角起逆时针编号 I 到 IV。k > 0 时，两支在第 I、III 象限；k < 0 时，在第 II、IV 象限。把 x 拖过 0，点会从一支跳到另一支：任何数都不能除以 0，所以图像在那里断开。为什么不能除以 0，见<a href=\"../../arithmetic/why-you-cannot-divide-by-zero/#ch1\">《0 为什么不能做除数》第 1 章</a>。",
     brAria: "y = k/x 的两支，以及从原点到该点的长方形",
     brK: "常数 k（可以是负数）",
     brRo: "k = {k}，x = {x}：y = {k} ÷ {d} {eq} {y}，在第 {q} 象限。阴影面积是 {a}，也就是 k 去掉正负号的大小。",
@@ -168,8 +168,9 @@ const STR = {
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "代数与函数",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../physics/matter/density/\">密度是什么？公式、单位换算与常见物质密度表</a>：<a href=\"../../../physics/matter/density/#step5\">该课「小结」</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.2": "<a href=\"../../../physics/modern/blackbody-radiation/\">黑体辐射：普朗克定律、维恩位移定律与辐射曲线</a>：<a href=\"../../../physics/modern/blackbody-radiation/#step2\">该课「峰的位置」</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../physics/modern/blackbody-radiation/#step6\">该课「小结」</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.1": "<a href=\"../../arithmetic/why-you-cannot-divide-by-zero/\">0 为什么不能做除数，0.999… 等于 1 吗</a>：<a href=\"../../arithmetic/why-you-cannot-divide-by-zero/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.2": "<a href=\"../../../physics/matter/density/\">密度是什么？公式、单位换算与常见物质密度表</a>：<a href=\"../../../physics/matter/density/#step5\">该课「小结」</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.3": "<a href=\"../../../physics/modern/blackbody-radiation/\">黑体辐射：普朗克定律、维恩位移定律与辐射曲线</a>：<a href=\"../../../physics/modern/blackbody-radiation/#step2\">该课「峰的位置」</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../physics/modern/blackbody-radiation/#step6\">该课「小结」</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -227,7 +228,7 @@ const STR = {
     s2ro: "k = {k}, x = {x}: y = {k} ÷ {x} {eq} {y}; shaded area x × y = {A}.",
     s2roOff: "(y is beyond 10, the top of the graph, so the point is off the picture.)",
     s2h2: "What if k or x is negative?",
-    s2br: "The full hyperbola y = k/x has two separate branches. The axes divide the plane into four <strong>quadrants</strong> (<a href=\"../coordinate-plane/#step4\">the signs in each</a>), numbered I to IV anticlockwise from the top right. For k > 0 the branches lie in quadrants I and III; for k < 0, in II and IV. Move x through 0 and the point jumps from one branch to the other: nothing can be divided by 0, so the graph has a gap there.",
+    s2br: "The full hyperbola y = k/x has two separate branches. The axes divide the plane into four <strong>quadrants</strong> (<a href=\"../coordinate-plane/#step4\">the signs in each</a>), numbered I to IV anticlockwise from the top right. For k > 0 the branches lie in quadrants I and III; for k < 0, in II and IV. Move x through 0 and the point jumps from one branch to the other: nothing can be divided by 0, so the graph has a gap there. For why nothing can be divided by 0, see <a href=\"../../arithmetic/why-you-cannot-divide-by-zero/#ch1\">Why Can’t You Divide by Zero?, chapter 1</a>.",
     brAria: "Both branches of y = k/x, with the rectangle from the origin to the point",
     brK: "Constant k (may be negative)",
     brRo: "k = {k}, x = {x}: y = {k} ÷ {d} {eq} {y}, in quadrant {q}. The shaded area is {a}, the size of k without its sign.",
@@ -338,8 +339,9 @@ const STR = {
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Algebra & Functions",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../physics/matter/density/\">Density: Formula, Units, Table and How to Calculate It</a>: <a href=\"../../../physics/matter/density/#step5\">its “Summary”</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.2": "<a href=\"../../../physics/modern/blackbody-radiation/\">Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve</a>: <a href=\"../../../physics/modern/blackbody-radiation/#step2\">its “The peak”</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../physics/modern/blackbody-radiation/#step6\">its “Summary”</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.1": "<a href=\"../../arithmetic/why-you-cannot-divide-by-zero/\">Why Can’t You Divide by Zero, and Does 0.999… Equal 1?</a>: <a href=\"../../arithmetic/why-you-cannot-divide-by-zero/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.2": "<a href=\"../../../physics/matter/density/\">Density: Formula, Units, Table and How to Calculate It</a>: <a href=\"../../../physics/matter/density/#step5\">its “Summary”</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.3": "<a href=\"../../../physics/modern/blackbody-radiation/\">Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve</a>: <a href=\"../../../physics/modern/blackbody-radiation/#step2\">its “The peak”</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../physics/modern/blackbody-radiation/#step6\">its “Summary”</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

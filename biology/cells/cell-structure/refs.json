@@ -11,6 +11,11 @@
    "from": "s2e",
    "to": "how-cells-make-energy",
    "anchor": "ch6"
+  },
+  {
+   "from": "s3e",
+   "to": "why-onions-make-you-cry",
+   "anchor": "ch1"
   }
  ],
  "backlinks": [
@@ -83,6 +88,15 @@
     {
      "from": "step6",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "why-onions-make-you-cry",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step3"
     }
    ]
   }

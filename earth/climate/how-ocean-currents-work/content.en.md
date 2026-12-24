@@ -227,7 +227,7 @@ When seawater freezes there is one more step. Ice holds almost no salt, so the s
 
 Why is the North Pacific fresher? Researchers have proposed several reasons: less evaporation there, little salty subtropical water carried north, relatively more rain and snow. How much each one counts is not settled.
 
-The figure gives densities at surface pressure; at depth, pressure squeezes water further. Nor does the thermohaline circulation simply run by itself once water has sunk. Water that goes down needs a way back up, which is the subject of the next chapter. {.take}
+The figure gives densities at surface pressure; at depth, pressure squeezes water further. Nor does the thermohaline circulation simply run by itself once water has sunk. Water that goes down needs a way back up, which is the subject of the next chapter. For why salt is pushed out when the sea freezes, see [[why-salt-melts-ice#ch3|Why Does Salt Melt Ice?, chapter 3]]. {.take}
 
 ## How long does the ocean conveyor take, and does the Gulf Stream warm Europe? {#ch5}
 

@@ -30,7 +30,7 @@ nav3: 3 收束
 ## 同一情境，换一套框架会问不同的问题 {#s0t}
 
 ::: prose step0-2
-结果主义问“总后果如何”，权利框架问“有没有越过不可侵犯的边界”，公平框架问“代价和收益是否被某一群人单独承担”。先拖动证据和风险，再切换镜头。从“是这样”推不出“应该这样”，见<a href="../../../philosophy/reasoning/how-arguments-work/#ch11">《逻辑谬误有哪些》第 11 章</a>。 {#s0e .explain}
+结果主义问“总后果如何”，权利框架问“有没有越过不可侵犯的边界”，公平框架问“代价和收益是否被某一群人单独承担”。先拖动证据和风险，再切换镜头。从“是这样”推不出“应该这样”，见<a href="../../../philosophy/reasoning/how-arguments-work/#ch11">《逻辑谬误有哪些》第 11 章</a>。只看后果够不够，见[[what-is-the-trolley-problem#ch2|《电车难题》第 2 章]]；为什么有些事结果再好也不能对人做，见[[what-is-the-trolley-problem#ch3|《电车难题》第 3 章]]。 {#s0e .explain}
 :::
 
 ::: strings

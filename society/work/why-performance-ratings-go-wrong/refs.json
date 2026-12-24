@@ -75,6 +75,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-machine-translation-works",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "numbers-lie",
    "links": [
     {

@@ -1,0 +1,125 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-onions-make-you-cry",
+ "refs": [
+  {
+   "from": "ch1.p2",
+   "to": "cell-structure",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "reaction-rates",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "why-spicy-is-not-a-taste",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "how-tap-water-reaches-you",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "how-fluids-flow",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch6.k3",
+   "to": "enzymes",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "how-coffee-and-tea-extract",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "why-browning-tastes-good",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "enzymes",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "ph-scale",
+   "anchor": "step1"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "cell-structure",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "enzymes",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "why-browning-tastes-good",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-coffee-and-tea-extract",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-spicy-is-not-a-taste",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "reaction-rates",
+  "how-fluids-flow",
+  "how-tap-water-reaches-you",
+  "ph-scale",
+  "how-genes-become-traits"
+ ],
+ "bindings": [
+  "ch2.dice",
+  "ch2.mince",
+  "ch2.blunt",
+  "ch4.small",
+  "ch4.mid",
+  "ch4.big",
+  "ch4.diff",
+  "ch6.side",
+  "ch7.base",
+  "ch7.fast",
+  "ch7.film",
+  "ch8.w1",
+  "ch8.w3"
+ ]
+}

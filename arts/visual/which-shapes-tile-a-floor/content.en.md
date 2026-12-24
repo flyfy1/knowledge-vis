@@ -113,7 +113,7 @@ one: one triangle
 two: turned by half
 :::
 
-The angles alone don't prove it. The proof also needs the sides to match, and they do, because a side turned about its own middle lands on itself. The page on [[perimeter-area|perimeter and area]] uses the same cut-and-turn idea to find areas. {.take}
+The angles alone don't prove it. The proof also needs the sides to match, and they do, because a side turned about its own middle lands on itself. The page on [[perimeter-area|perimeter and area]] uses the same cut-and-turn idea to find areas. Creases in a sheet of parallelograms let a map open in one pull; see [[how-paper-folds#ch7|How Many Times Can You Fold a Piece of Paper?, chapter 7]]. {.take}
 
 ## Which pentagons tile, and who found them? {#ch3}
 

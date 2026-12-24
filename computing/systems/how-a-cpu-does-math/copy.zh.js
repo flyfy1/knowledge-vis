@@ -182,7 +182,7 @@ window.ESSAY_COPY.zh = {
   "ch4.p4": "从 2⁻¹²⁷ 往下，每除一次 2 丢一位有效数字：1.7 × 2⁻¹⁴⁰ 只剩 10 位，相对误差 4.6 × 10⁻⁴；到 k = 149 只剩 2 位。把 1 一直除以 2，binary32 要除 150 次才变成 0。",
   "ch4.p5": "很多处理器可以设成把次正规数当 0：x86 有 FTZ 和 DAZ 两个控制位，Arm 有 FZ 位。原因是在一些芯片上，次正规数要走慢路径，一次运算会慢很多。打开冲零后，1 只除 127 次就到 0，上面那个 a − b 也变成了 0，接着 1/(a − b) 是无穷大。图形和音频程序常这么做，科学计算一般不这么做。AI 的低精度格式里，次正规数的取舍各不相同（第 7 章）。",
   "ch4.p6": "再看大的一头。指数全 1、尾数全 0 是<strong>无穷大</strong>：1/0 = +∞，−1/0 = −∞，最大的数再乘 2 也是 +∞（溢出）。尾数不全是 0 就是 <strong>NaN</strong>（not a number）：0/0、∞ − ∞、−1 开平方，结果都是 NaN。NaN 有一个出名的性质：它不等于任何数，包括它自己，所以 x != x 是检查 NaN 最老的办法。NaN 还会传下去：加减乘除和开平方，只要有一个操作数是 NaN，结果就是 NaN（比较运算例外，它给出\"假\"）。一长串计算做完，只要看最后的结果，就知道中间有没有出过问题。标准里还有 +0 和 −0：它们相等，但 1/(+0) = +∞，1/(−0) = −∞。",
-  "ch4.limit": "冲零在真实硬件上分两种：FTZ 把结果里的次正规数冲成 0，DAZ 把输入里的次正规数当成 0；模型只模拟了前一种。次正规数到底慢多少，取决于具体的芯片和运算，这里没有测，也不给数字。",
+  "ch4.limit": "冲零在真实硬件上分两种：FTZ 把结果里的次正规数冲成 0，DAZ 把输入里的次正规数当成 0；模型只模拟了前一种。次正规数到底慢多少，取决于具体的芯片和运算，这里没有测，也不给数字。换成整数除以 0，电脑会怎么样，见<a href=\"../../../math/arithmetic/why-you-cannot-divide-by-zero/#ch7\">《0 为什么不能做除数》第 7 章</a>。",
   "ch5.title": "误差怎么被放大：抵消与求和",
   "toc.ch5": "误差怎么被放大：抵消与求和",
   "ch5.law": "两个很接近的数相减，前面相同的位全部抵消，原来藏在最后一位的误差被推到了最前面。一长串数相加，误差随次数增长；换一种相加的顺序，就能把它压下去。",
@@ -541,5 +541,6 @@ window.ESSAY_COPY.zh = {
   "site.bl.6": "<a href=\"../how-a-cpu-runs-a-program/\">CPU 是怎么运行一个程序的</a>：<a href=\"../how-a-cpu-runs-a-program/#ch11\">该文第 11 章</a> → <a href=\"#ch9\">本页第 9 章</a>；<a href=\"../how-a-cpu-runs-a-program/#ch12\">该文第 12 章</a>",
   "site.bl.7": "<a href=\"../how-a-gpu-computes/\">GPU 是怎么算的</a>：<a href=\"../how-a-gpu-computes/#ch1\">该文第 1 章</a> → <a href=\"#ch9\">本页第 9 章</a>；<a href=\"../how-a-gpu-computes/#ch8\">该文第 8 章</a> → <a href=\"#ch7\">本页第 7 章</a>、<a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.8": "<a href=\"../switches-that-compute/\">一堆开关是怎么学会算数的</a>：<a href=\"../switches-that-compute/#ch10\">该文第 10 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
-  "site.bl.9": "<a href=\"../../../probability/statistics/what-standard-deviation-means/\">标准差和方差的区别：数据散得有多开</a>：<a href=\"../../../probability/statistics/what-standard-deviation-means/#ch2\">该文第 2 章</a> → <a href=\"#ch5\">本页第 5 章</a>"
+  "site.bl.9": "<a href=\"../../../math/arithmetic/why-you-cannot-divide-by-zero/\">0 为什么不能做除数，0.999… 等于 1 吗</a>：<a href=\"../../../math/arithmetic/why-you-cannot-divide-by-zero/#ch7\">该文第 7 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.10": "<a href=\"../../../probability/statistics/what-standard-deviation-means/\">标准差和方差的区别：数据散得有多开</a>：<a href=\"../../../probability/statistics/what-standard-deviation-means/#ch2\">该文第 2 章</a> → <a href=\"#ch5\">本页第 5 章</a>"
 };
