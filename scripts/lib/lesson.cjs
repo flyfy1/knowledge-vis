@@ -425,6 +425,8 @@ function buildLesson(dir, opts = {}) {
       shell.replace(MARK, () => serializeTables({ zh: C.zh.copy, en: C.en.copy }, { zh: C.zh.order, en: C.zh.order }));
   }
   const refs = C.zh.refs.map(r => ({ from: r.key, to: r.to, anchor: r.anchor }));
+  // the page's own scripts and stylesheets get a key taken from their content (template.cjs 「cache keys」)
+  html = t.keyOwnFiles(dir, html, { 'i18n.js': i18n });
   const outputs = { 'index.html': html, 'i18n.js': i18n };
   if (CHROME) outputs['refs.json'] = JSON.stringify({
     _generated: 'by scripts/build-pages.cjs; do not edit',
@@ -788,10 +790,13 @@ function convertLesson(dir, opts = {}) {
   const res = buildLesson(dir, { root, chrome: false, prefill: false });
   const problems = [...res.errors];
   if (!res.errors.length) {
-    const a = res.outputs['index.html'];
-    if (a !== H) {
-      const i = [...a].findIndex((c, j) => c !== H[j]);
-      problems.push(`index.html differs from the live page at char ${i}: built ${JSON.stringify(a.slice(Math.max(0, i - 50), i + 70))} vs live ${JSON.stringify(H.slice(Math.max(0, i - 50), i + 70))}`);
+    // Cache keys aside: the build writes the ?v= of a page's own files from their content (template.cjs
+    // keyOwnFiles, specs/site-template.md 「缓存键」), so a converted lesson's own scripts get new keys once.
+    const noKeys = s => s.replace(/(src|href)="([^"\/:?#]+\.(?:js|mjs|css))\?v=[^"&]*/g, '$1="$2?v=');
+    const a = noKeys(res.outputs['index.html']), Hk = noKeys(H);
+    if (a !== Hk) {
+      const i = [...a].findIndex((c, j) => c !== Hk[j]);
+      problems.push(`index.html differs from the live page at char ${i} (cache keys aside): built ${JSON.stringify(a.slice(Math.max(0, i - 50), i + 70))} vs live ${JSON.stringify(Hk.slice(Math.max(0, i - 50), i + 70))}`);
     }
     const b = splitI18n(res.outputs['i18n.js']);
     if (!b) problems.push('the built i18n.js has no string table');

@@ -220,6 +220,8 @@ function buildFramed(dir, opts = {}) {
 
   let outputs;
   try { outputs = { 'index.html': html, ...tableOutputs(dir, meta, copy) }; } catch (e) { errors.push(e.message); return fail(); }
+  // the page's own scripts and stylesheets get a key taken from their content (template.cjs 「cache keys」)
+  outputs['index.html'] = html = T.keyOwnFiles(dir, html, outputs);
   return {
     errors, warnings, outputs, src, copy, bindings: {},
     stats: { keys: Object.keys(copy.zh).length, chapters: (html.match(/<section\b/g) || []).length, refs, backlinks: 0, related: 0, bindings: 0 },
@@ -473,11 +475,14 @@ function convertFramed(dir, { root = T.REPO_ROOT } = {}) {
   const res = buildFramed(dir, { root });
   const problems = [...res.errors];
   if (!problems.length) {
-    const built = res.outputs['index.html'].replace(GENERATED, '');
-    if (built !== html) {
+    // Cache keys aside: the build writes the ?v= of a page's own files from their content (template.cjs
+    // keyOwnFiles, specs/site-template.md 「缓存键」), so a converted page's own scripts get new keys once.
+    const noKeys = s => s.replace(/(src|href)="([^"\/:?#]+\.(?:js|mjs|css))\?v=[^"&]*/g, '$1="$2?v=');
+    const built = noKeys(res.outputs['index.html'].replace(GENERATED, '')), live = noKeys(html);
+    if (built !== live) {
       let i = 0;
-      while (built[i] === html[i]) i++;
-      problems.push(`index.html differs at byte ${i}: built ${JSON.stringify(built.slice(i - 40, i + 60))} vs live ${JSON.stringify(html.slice(i - 40, i + 60))}`);
+      while (built[i] === live[i]) i++;
+      problems.push(`index.html differs at byte ${i} (cache keys aside): built ${JSON.stringify(built.slice(i - 40, i + 60))} vs live ${JSON.stringify(live.slice(i - 40, i + 60))}`);
     }
     const spec = tables.spec || { type: 'copy' };
     for (const l of LANGS) {
