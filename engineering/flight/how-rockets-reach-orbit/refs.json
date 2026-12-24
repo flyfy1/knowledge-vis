@@ -149,6 +149,15 @@
    ]
   },
   {
+   "from": "why-things-keep-spinning",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "inverted-pendulum",
    "links": [
     {

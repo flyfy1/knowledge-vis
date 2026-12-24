@@ -8,6 +8,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch2.p1",
+   "to": "why-things-keep-spinning",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch2.p2",
    "to": "how-stars-live-and-die",
    "anchor": "ch1"
@@ -180,6 +185,15 @@
     {
      "from": "ch9",
      "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "why-things-keep-spinning",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
     }
    ]
   },

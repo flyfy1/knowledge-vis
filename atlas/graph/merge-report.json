@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2102,
-    "edges": 3633,
+    "nodes": 2109,
+    "edges": 3645,
     "trails": 14,
     "questions": 124,
-    "fragments": 404
+    "fragments": 405
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -26305,6 +26305,154 @@
       ]
     },
     {
+      "concept": "moment-of-inertia",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "moment-of-inertia",
+      "page": "how-electricity-reaches-you",
+      "taughtBy": [
+        "grid-inertia-swing-equation",
+        "governor-droop-agc",
+        "load-following-dispatch",
+        "high-voltage-line-loss",
+        "transformer-ac-dc",
+        "three-phase-power",
+        "duck-curve-net-load",
+        "grid-storage-round-trip",
+        "cascading-blackout-ufls"
+      ]
+    },
+    {
+      "concept": "angular-momentum-conservation",
+      "page": "kepler-orbits",
+      "taughtBy": [
+        "kepler-orbits"
+      ]
+    },
+    {
+      "concept": "angular-momentum-conservation",
+      "page": "how-the-solar-system-formed",
+      "taughtBy": [
+        "nebular-hypothesis-disc",
+        "snow-line-condensation",
+        "planetesimal-accretion",
+        "planetary-migration",
+        "giant-impact-moon",
+        "meteorite-age-solar-system",
+        "planet-formation-frontier"
+      ]
+    },
+    {
+      "concept": "angular-momentum-conservation",
+      "page": "momentum-collision",
+      "taughtBy": [
+        "momentum-collision"
+      ]
+    },
+    {
+      "concept": "torque-angular-acceleration",
+      "page": "lever-pulley",
+      "taughtBy": [
+        "lever-pulley"
+      ]
+    },
+    {
+      "concept": "torque-angular-acceleration",
+      "page": "newton-laws",
+      "taughtBy": [
+        "newton-laws"
+      ]
+    },
+    {
+      "concept": "torque-angular-acceleration",
+      "page": "how-an-engine-moves-a-car",
+      "taughtBy": [
+        "otto-cycle-compression-ratio",
+        "gearbox-torque-wheel-force",
+        "motor-torque-speed-curve",
+        "car-energy-ledger",
+        "regenerative-braking",
+        "well-to-wheel-emissions",
+        "car-powertrain-frontier-2026"
+      ]
+    },
+    {
+      "concept": "rolling-without-slipping",
+      "page": "mechanical-energy",
+      "taughtBy": [
+        "mechanical-energy"
+      ]
+    },
+    {
+      "concept": "rolling-without-slipping",
+      "page": "newton-laws",
+      "taughtBy": [
+        "newton-laws"
+      ]
+    },
+    {
+      "concept": "gyroscope-precession",
+      "page": "how-we-see-inside-the-body",
+      "taughtBy": [
+        "xray-attenuation",
+        "ct-filtered-back-projection",
+        "ultrasound-echo-doppler",
+        "mri-spin-k-space",
+        "radiation-dose-sievert",
+        "medical-imaging-frontier"
+      ]
+    },
+    {
+      "concept": "gyroscope-precession",
+      "page": "how-calendars-keep-time",
+      "taughtBy": [
+        "leap-year-rule",
+        "lunisolar-calendar",
+        "gregorian-reform-1582",
+        "islamic-lunar-calendar",
+        "twenty-four-solar-terms",
+        "chinese-leap-month",
+        "calendar-frontier"
+      ]
+    },
+    {
+      "concept": "turning-without-torque",
+      "page": "how-rockets-reach-orbit",
+      "taughtBy": [
+        "rocket-equation-delta-v",
+        "staging-mass-ratio",
+        "gravity-turn-ascent-losses",
+        "specific-impulse-nozzle",
+        "reentry-heating",
+        "booster-reuse-economics",
+        "spaceflight-frontier"
+      ]
+    },
+    {
+      "concept": "rotation-frontier",
+      "page": "how-stars-live-and-die",
+      "taughtBy": [
+        "hydrostatic-equilibrium-star",
+        "main-sequence-lifetime",
+        "hertzsprung-russell-diagram",
+        "white-dwarf-degeneracy",
+        "core-collapse-supernova",
+        "stellar-nucleosynthesis",
+        "stellar-frontier"
+      ]
+    },
+    {
       "concept": "magma-generation-ascent",
       "page": "plate-tectonics",
       "taughtBy": [
@@ -27419,22 +27567,22 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4403044,
+  "sizeBytes": 4415455,
   "questionsBytes": 173006,
-  "combinedBytes": 4576050,
-  "indexBytes": 83026,
+  "combinedBytes": 4588461,
+  "indexBytes": 83280,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 225934,
     "math.questions": 36438,
-    "waves.nodes": 105453,
-    "waves.edges": 206896,
+    "waves.nodes": 111170,
+    "waves.edges": 211614,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
     "circuits.edges": 95361,
     "circuits.questions": 12351,
     "systems.nodes": 51817,
-    "systems.edges": 148922,
+    "systems.edges": 149321,
     "systems.questions": 21577,
     "measurement.nodes": 77307,
     "measurement.edges": 281151,
@@ -27446,7 +27594,7 @@
     "life.edges": 191996,
     "life.questions": 2806,
     "earth.nodes": 107017,
-    "earth.edges": 149388,
+    "earth.edges": 150128,
     "earth.questions": 6822,
     "computing.nodes": 515786,
     "computing.edges": 493245,
@@ -27454,12 +27602,12 @@
     "society.nodes": 444773,
     "society.edges": 602530,
     "society.questions": 3743,
-    "tech.nodes": 90056,
-    "tech.edges": 147179,
+    "tech.nodes": 90041,
+    "tech.edges": 147590,
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3345,
-    "titles.zh.waves": 4187,
+    "titles.zh.waves": 4447,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2205,
     "titles.zh.measurement": 3822,
@@ -27470,7 +27618,7 @@
     "titles.zh.society": 19937,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
-    "titles.en.waves": 5105,
+    "titles.en.waves": 5402,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2711,
     "titles.en.measurement": 4379,
@@ -27483,7 +27631,7 @@
   },
   "titleBytes": {
     "titles.zh.math": 3345,
-    "titles.zh.waves": 4187,
+    "titles.zh.waves": 4447,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2205,
     "titles.zh.measurement": 3822,
@@ -27494,7 +27642,7 @@
     "titles.zh.society": 19937,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
-    "titles.en.waves": 5105,
+    "titles.en.waves": 5402,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2711,
     "titles.en.measurement": 4379,
@@ -27509,5 +27657,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 110481
+  "upfrontBytes": 110735
 }

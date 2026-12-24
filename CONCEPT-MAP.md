@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2102 个概念 · 3633 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2109 个概念 · 3645 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2820,6 +2820,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 曝光三要素：光圈、快门、ISO 按档互换 / The exposure triangle: trading aperture, shutter and ISO in stops | ../arts/visual/how-a-camera-makes-a-picture/#ch7 | how-a-camera-makes-a-picture |
 | 泛音与音色 / Harmonics and timbre | ../arts/music/why-notes-sound-good-together/#ch1 | why-notes-sound-good-together |
 | 叠加与干涉 / Superposition & interference | ../physics/waves/interference/#step1 | interference#step1 |
+| 转动惯量的物理意义 / Moment of inertia | ../physics/mechanics/why-things-keep-spinning/#ch2 | why-things-keep-spinning |
 | 净力与牛顿第二定律 / Net force & Newton’s second law | https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law | — |
 | 牛顿运动定律 / Newton’s Laws of Motion | ../physics/mechanics/newton-laws/#step2 | newton-laws#step2 |
 | 简谐振动 / Harmonic motion | https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion | — |
@@ -2831,6 +2832,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 驻波 · 波节与波腹 / Standing waves · nodes and antinodes | ../physics/waves/standing-wave/#step1 | standing-wave#step1 |
 | 黏度与切应力 / Viscosity and shear stress | ../physics/mechanics/how-fluids-flow/#ch1 | how-fluids-flow |
 | 功与能量变化 / Work & energy changes | https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem | — |
+| 角动量守恒 / Conservation of angular momentum | ../physics/mechanics/why-things-keep-spinning/#ch3 | why-things-keep-spinning |
 | 景深：多小的光斑算清楚 / Depth of field: how small a disc counts as sharp | ../arts/visual/how-a-camera-makes-a-picture/#ch3 | how-a-camera-makes-a-picture |
 | 伯努利原理及其适用条件 / Bernoulli's principle and its conditions | ../physics/mechanics/how-fluids-flow/#ch3 | how-fluids-flow |
 | 色度图与颜色空间：品红为什么不在彩虹里 / The chromaticity diagram and colour spaces: why magenta is not in the rainbow | ../arts/colour/what-colour-is/#ch2 | what-colour-is |
@@ -2849,6 +2851,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 快门速度与运动模糊 / Shutter speed and motion blur | ../arts/visual/how-a-camera-makes-a-picture/#ch4 | how-a-camera-makes-a-picture |
 | 天空光的光谱峰在紫外 / The skylight spectrum peaks in the ultraviolet | ../physics/optics/why-the-sky-is-blue/#ch3 | why-the-sky-is-blue |
 | 时空弯曲 / Curved spacetime | ../physics/modern/how-gravity-bends-time/#ch6 | how-gravity-bends-time |
+| 力矩改变转动：力矩 = 转动惯量 × 角加速度 / Torque = moment of inertia × angular acceleration | ../physics/mechanics/why-things-keep-spinning/#ch4 | why-things-keep-spinning |
 | 设备色域：sRGB、P3、Rec. 2020 和 RGB 到 XYZ 的矩阵 / Device gamuts: sRGB, P3, Rec. 2020 and the RGB-to-XYZ matrix | ../arts/colour/what-colour-is/#ch4 | what-colour-is |
 | 不协和曲线 / The dissonance curve | ../arts/music/why-notes-sound-good-together/#ch4 | why-notes-sound-good-together |
 | 剪辑盲与变化盲 / Edit blindness and change blindness | ../arts/film/how-film-editing-works/#ch7 | how-film-editing-works |
@@ -2856,11 +2859,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | ISO 是放大，不是更敏感 / ISO is gain, not sensitivity | ../arts/visual/how-a-camera-makes-a-picture/#ch6 | how-a-camera-makes-a-picture |
 | 长卷与平行画法：不用一个视点 / Handscrolls and parallel projection: no single viewpoint | ../arts/visual/how-perspective-works/#ch5 | how-perspective-works |
 | 雷诺数：层流还是湍流 / Reynolds number: laminar or turbulent | ../physics/mechanics/how-fluids-flow/#ch6 | how-fluids-flow |
+| 滚动：圈和盘谁先到底 / Rolling without slipping: ring against disc | ../physics/mechanics/why-things-keep-spinning/#ch5 | why-things-keep-spinning |
 | 摇摆比与微小时间差 / Swing ratio and microtiming | ../arts/music/why-rhythm-moves-us/#ch6 | why-rhythm-moves-us |
 | 为什么天不是紫的：眼睛的三种视锥 / Why the sky isn't violet: the eye's three cones | ../physics/optics/why-the-sky-is-blue/#ch4 | why-the-sky-is-blue |
 | 拜耳滤镜、去马赛克与白平衡 / Bayer filter, demosaicing and white balance | ../arts/visual/how-a-camera-makes-a-picture/#ch8 | how-a-camera-makes-a-picture |
 | 焦距不改变透视，距离才改变：滑动变焦 / Distance, not focal length, sets perspective: the dolly zoom | ../arts/visual/how-perspective-works/#ch6 | how-perspective-works |
 | 伽马与感知亮度：为什么一半亮的灰只反射 18% / Gamma and perceived lightness: why mid-grey reflects only 18 percent | ../arts/colour/what-colour-is/#ch5 | what-colour-is |
+| 陀螺为什么不倒：进动 / Why a spinning top does not fall: precession | ../physics/mechanics/why-things-keep-spinning/#ch6 | why-things-keep-spinning |
 | 光线偏折的两半 / The two halves of light bending | ../physics/modern/how-gravity-bends-time/#ch8 | how-gravity-bends-time |
 | 蒙太奇与库里肖夫效应 / Montage and the Kuleshov effect | ../arts/film/how-film-editing-works/#ch8 | how-film-editing-works |
 | 跟拍子：预测与误差修正 / Tapping in time: prediction and error correction | ../arts/music/why-rhythm-moves-us/#ch7 | why-rhythm-moves-us |
@@ -2876,6 +2881,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 五度相生律与毕达哥拉斯音差 / Pythagorean tuning and the comma | ../arts/music/why-notes-sound-good-together/#ch6 | why-notes-sound-good-together |
 | 大小恒常、透视错觉与歪像 / Size constancy, perspective illusions and anamorphosis | ../arts/visual/how-perspective-works/#ch9 | how-perspective-works |
 | 头顶最蓝、地平线发白 / Deepest blue overhead, white at the horizon | ../physics/optics/why-the-sky-is-blue/#ch6 | why-the-sky-is-blue |
+| 没有力矩也能转身：猫和反作用轮 / Turning with zero angular momentum: cats and reaction wheels | ../physics/mechanics/why-things-keep-spinning/#ch8 | why-things-keep-spinning |
 | 剪辑的前沿 / Open questions about film editing | ../arts/film/how-film-editing-works/#ch10 | how-film-editing-works |
 | 广义相对论的边界（2026） / The limits of general relativity (2026) | ../physics/modern/how-gravity-bends-time/#ch11 | how-gravity-bends-time |
 | 米氏散射：云为什么是白的 / Mie scattering: why clouds are white | ../physics/optics/why-the-sky-is-blue/#ch7 | why-the-sky-is-blue |
@@ -2883,6 +2889,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 从图片倒推三维：前沿（2026） / From pictures back to three dimensions: the frontier (2026) | ../arts/visual/how-perspective-works/#ch10 | how-perspective-works |
 | 颜料色与结构色：吸收，还是干涉 / Pigment and structural colour: absorption or interference | ../arts/colour/what-colour-is/#ch7 | what-colour-is |
 | 节奏的前沿，和怎么给一首歌数拍子 / Open questions about rhythm, and how to count a song | ../arts/music/why-rhythm-moves-us/#ch11 | why-rhythm-moves-us |
+| 转动的前沿：脉冲星为什么突然加速 / The frontier of rotation: why pulsars glitch | ../physics/mechanics/why-things-keep-spinning/#ch11 | why-things-keep-spinning |
 | 前沿：湍流与纳维–斯托克斯问题 / Frontier: turbulence and the Navier–Stokes problem | ../physics/mechanics/how-fluids-flow/#ch10 | how-fluids-flow |
 | 为什么一个八度是十二个音 / Why twelve notes to the octave | ../arts/music/why-notes-sound-good-together/#ch7 | why-notes-sound-good-together |
 | 颜色的前沿：量子点、色觉基因治疗与新颜色 / The colour frontier: quantum dots, gene therapy for colour vision and a new colour | ../arts/colour/what-colour-is/#ch8 | what-colour-is |
@@ -4869,7 +4876,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-433 个页面拥有 2099 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+434 个页面拥有 2106 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -9389,6 +9396,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 卡门涡街与斯特劳哈尔数 / Kármán vortex street and Strouhal number | `physics/mechanics/how-fluids-flow/#ch7` |
 | 边界层与阻力 / Boundary layer and drag | `physics/mechanics/how-fluids-flow/#ch9` |
 | 前沿：湍流与纳维–斯托克斯问题 / Frontier: turbulence and the Navier–Stokes problem | `physics/mechanics/how-fluids-flow/#ch10` |
+
+### 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained
+
+`physics/mechanics/why-things-keep-spinning/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 转动惯量的物理意义 / Moment of inertia | `physics/mechanics/why-things-keep-spinning/#ch2` |
+| 角动量守恒 / Conservation of angular momentum | `physics/mechanics/why-things-keep-spinning/#ch3` |
+| 力矩改变转动：力矩 = 转动惯量 × 角加速度 / Torque = moment of inertia × angular acceleration | `physics/mechanics/why-things-keep-spinning/#ch4` |
+| 滚动：圈和盘谁先到底 / Rolling without slipping: ring against disc | `physics/mechanics/why-things-keep-spinning/#ch5` |
+| 陀螺为什么不倒：进动 / Why a spinning top does not fall: precession | `physics/mechanics/why-things-keep-spinning/#ch6` |
+| 没有力矩也能转身：猫和反作用轮 / Turning with zero angular momentum: cats and reaction wheels | `physics/mechanics/why-things-keep-spinning/#ch8` |
+| 转动的前沿：脉冲星为什么突然加速 / The frontier of rotation: why pulsars glitch | `physics/mechanics/why-things-keep-spinning/#ch11` |
 
 ### 核反应堆怎么做到既不灭也不炸 / How a Reactor Stays Critical
 

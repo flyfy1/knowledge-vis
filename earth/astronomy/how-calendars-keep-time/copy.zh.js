@@ -464,7 +464,8 @@ window.ESSAY_COPY.zh = {
   "site.bl.4": "<a href=\"../seasons-orbit/\">地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度</a>：<a href=\"../seasons-orbit/#step1\">该课第 1 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.5": "<a href=\"../what-causes-tides/\">潮汐是怎么形成的，为什么一天涨两次</a>：<a href=\"../what-causes-tides/#ch4\">该文第 4 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.6": "<a href=\"../../climate/what-causes-ice-ages/\">冰河时期是怎么来的：米兰科维奇循环</a>：<a href=\"../../climate/what-causes-ice-ages/#ch3\">该文第 3 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
-  "site.bl.7": "<a href=\"../../../society/religion/how-religions-spread/\">世界主要宗教是怎么传开的，各有多少人</a>：<a href=\"../../../society/religion/how-religions-spread/#ch11\">该文第 11 章</a> → <a href=\"#ch4\">本页第 4 章</a>、<a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.7": "<a href=\"../../../physics/mechanics/why-things-keep-spinning/\">转动惯量、力矩和角动量：转起来的东西为什么停不下来</a>：<a href=\"../../../physics/mechanics/why-things-keep-spinning/#ch7\">该文第 7 章</a> → <a href=\"#ch8\">本页第 8 章</a>；<a href=\"../../../physics/mechanics/why-things-keep-spinning/#ch10\">该文第 10 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
+  "site.bl.8": "<a href=\"../../../society/religion/how-religions-spread/\">世界主要宗教是怎么传开的，各有多少人</a>：<a href=\"../../../society/religion/how-religions-spread/#ch11\">该文第 11 章</a> → <a href=\"#ch4\">本页第 4 章</a>、<a href=\"#ch5\">本页第 5 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../kepler-orbits/\">开普勒三定律：椭圆轨道、面积、周期公式与算例</a>"
 };

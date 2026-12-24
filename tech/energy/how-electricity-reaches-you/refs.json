@@ -281,6 +281,15 @@
    ]
   },
   {
+   "from": "why-things-keep-spinning",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "how-a-solar-cell-works",
    "links": [
     {

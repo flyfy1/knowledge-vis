@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3459 linked page pairs · 2195 covered by an atlas edge · 14 with no concept on one side · **1250 to do**.
+3481 linked page pairs · 2205 covered by an atlas edge · 14 with no concept on one side · **1262 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -2964,6 +2964,10 @@ anchor; a link to the page top has no anchor).
 
 - `what-causes-tides#ch9` → `how-the-solar-system-formed#ch7`: ? → giant-impact-moon
 
+## 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day? → 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained
+
+- `what-causes-tides#ch9` → `why-things-keep-spinning#ch10`
+
 ## 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy → 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience
 
 - `what-dark-matter-is#ch1` → `how-science-decides#ch3`: ? → auxiliary-hypotheses-duhem
@@ -3469,6 +3473,10 @@ anchor; a link to the page top has no anchor).
 ## 桥为什么不塌 / Why Bridges Stand → 牛顿运动定律 · F = ma 是调出来的 / Newton’s Laws of Motion · F = ma, Tuned by Hand
 
 - `why-bridges-stand#ch1` → `newton-laws#step2`: static-equilibrium-truss → newton-laws
+
+## 桥为什么不塌 / Why Bridges Stand → 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained
+
+- `why-bridges-stand#ch2` → `why-things-keep-spinning#ch2`: bending-moment-section → moment-of-inertia
 
 ## 桥为什么不塌 / Why Bridges Stand → 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink?
 
@@ -4600,6 +4608,43 @@ anchor; a link to the page top has no anchor).
 
 - `how-fluids-flow#ch10` → `how-ocean-currents-work#ch2`: turbulence-navier-stokes-frontier → ?
 
+## 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained → 桥为什么不塌 / Why Bridges Stand
+
+- `why-things-keep-spinning#ch2` → `why-bridges-stand#ch2`: moment-of-inertia → bending-moment-section
+
+## 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained → 动量与碰撞 · 速度不是全部 / Momentum & Collisions · Speed Is Not the Whole Story
+
+- `why-things-keep-spinning#ch4` → `momentum-collision#step1`: torque-angular-acceleration → ?
+
+## 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained → 发动机和电动机的工作原理：油车和电车差在哪 / How Car Engines and Electric Motors Work: Gas vs Electric
+
+- `why-things-keep-spinning#ch4` → `how-an-engine-moves-a-car#ch4`: torque-angular-acceleration → gearbox-torque-wheel-force
+
+## 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained → 农历是怎么算的：闰年、闰月和二十四节气 / Why Do We Have Leap Years? How Solar and Lunar Calendars Work
+
+- `why-things-keep-spinning#ch7` → `how-calendars-keep-time#ch8`: ? → twenty-four-solar-terms
+- `why-things-keep-spinning#ch10` → `how-calendars-keep-time#ch10`: ? → calendar-frontier
+
+## 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained → X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body
+
+- `why-things-keep-spinning#ch7` → `how-we-see-inside-the-body#ch5`: ? → mri-spin-k-space
+
+## 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained → 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit
+
+- `why-things-keep-spinning#ch8` → `how-rockets-reach-orbit#ch1`: turning-without-torque → ?
+
+## 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained → 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls
+
+- `why-things-keep-spinning#ch9` → `inverted-pendulum`
+
+## 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained → 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day?
+
+- `why-things-keep-spinning#ch10` → `what-causes-tides#ch9`
+
+## 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained → 恒星的一生 / The Life Cycle of a Star: How Stars Live and Die
+
+- `why-things-keep-spinning#ch11` → `how-stars-live-and-die#ch8`: rotation-frontier → core-collapse-supernova
+
 ## 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time → 万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走 / Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape
 
 - `how-gravity-bends-time#ch1` → `gravity-orbits#step4`: ? → gravity-orbits
@@ -5299,6 +5344,10 @@ anchor; a link to the page top has no anchor).
 ## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 采样定理与混叠：奈奎斯特频率、算例与频谱图解 / Nyquist Sampling Theorem and Aliasing, with Examples
 
 - `how-we-see-inside-the-body#ch4` → `sampling#step3`: ? → sampling
+
+## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained
+
+- `how-we-see-inside-the-body#ch5` → `why-things-keep-spinning#ch7`: mri-spin-k-space → ?
 
 ## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way
 

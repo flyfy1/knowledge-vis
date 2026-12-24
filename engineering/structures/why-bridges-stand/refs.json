@@ -53,6 +53,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch2.p3",
+   "to": "why-things-keep-spinning",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch2.limit",
    "to": "why-3d-prints-fail",
    "anchor": "ch4"
@@ -173,6 +178,15 @@
     {
      "from": "ch2",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-things-keep-spinning",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
     }
    ]
   }

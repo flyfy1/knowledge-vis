@@ -464,7 +464,8 @@ window.ESSAY_COPY.en = {
   "site.bl.4": "<a href=\"../seasons-orbit/\">Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons</a>: <a href=\"../seasons-orbit/#step1\">its step 1</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.5": "<a href=\"../what-causes-tides/\">What Causes Tides, and Why Are There Two High Tides a Day?</a>: <a href=\"../what-causes-tides/#ch4\">its chapter 4</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.6": "<a href=\"../../climate/what-causes-ice-ages/\">What Caused the Ice Ages? Milankovitch Cycles Explained</a>: <a href=\"../../climate/what-causes-ice-ages/#ch3\">its chapter 3</a> → <a href=\"#ch8\">this page chapter 8</a>",
-  "site.bl.7": "<a href=\"../../../society/religion/how-religions-spread/\">Major World Religions: How They Spread, and How Many Follow Each</a>: <a href=\"../../../society/religion/how-religions-spread/#ch11\">its chapter 11</a> → <a href=\"#ch4\">this page chapter 4</a>, <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.7": "<a href=\"../../../physics/mechanics/why-things-keep-spinning/\">Torque, Moment of Inertia and Angular Momentum Explained</a>: <a href=\"../../../physics/mechanics/why-things-keep-spinning/#ch7\">its chapter 7</a> → <a href=\"#ch8\">this page chapter 8</a>; <a href=\"../../../physics/mechanics/why-things-keep-spinning/#ch10\">its chapter 10</a> → <a href=\"#ch10\">this page chapter 10</a>",
+  "site.bl.8": "<a href=\"../../../society/religion/how-religions-spread/\">Major World Religions: How They Spread, and How Many Follow Each</a>: <a href=\"../../../society/religion/how-religions-spread/#ch11\">its chapter 11</a> → <a href=\"#ch4\">this page chapter 4</a>, <a href=\"#ch5\">this page chapter 5</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../kepler-orbits/\">Kepler Orbits: Kepler’s Three Laws with Worked Examples</a>"
 };

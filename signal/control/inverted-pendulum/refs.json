@@ -145,6 +145,15 @@
    ]
   },
   {
+   "from": "why-things-keep-spinning",
+   "links": [
+    {
+     "from": "ch9",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "how-a-reactor-stays-critical",
    "links": [
     {

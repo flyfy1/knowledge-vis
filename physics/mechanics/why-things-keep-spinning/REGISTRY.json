@@ -21,7 +21,7 @@
       "anchor": "#ch2",
       "title": { "zh": "转动惯量的物理意义", "en": "Moment of inertia" },
       "desc": { "zh": "每一小块的质量乘以它离轴距离的平方，全部加起来：说的是一样东西绕某根轴有多难转起来、有多难停下。圆圈 MR²，圆盘 ½MR²，细杆绕中点 ML²/12。", "en": "Add up mass times distance from the axis squared. The sum says how hard a body is to set turning or to stop. A ring has MR², a disc ½MR², a rod about its middle ML²/12." },
-      "aliases": { "zh": ["转动惯量是什么意思", "转动惯量公式", "圆盘的转动惯量", "为什么远一倍要算四倍"], "en": ["moment of inertia formula", "moment of inertia of a disk", "moment of inertia of a rod", "rotational inertia"] },
+      "aliases": { "zh": ["转动惯量", "转动惯量是什么意思", "转动惯量公式", "圆盘的转动惯量", "为什么远一倍要算四倍"], "en": ["moment of inertia formula", "moment of inertia of a disk", "moment of inertia of a rod", "rotational inertia"] },
       "relatedPages": ["why-bridges-stand", "how-electricity-reaches-you"]
     },
     {

@@ -27,7 +27,7 @@ s0aLab: Adult position (distance to fulcrum)
 s0kLab: Child position (distance to fulcrum)
 :::
 
-Conclusion: **turning is decided by torque, not by force alone; equal torques on the two sides mean balance.** One note: the board’s tilt angle on screen is **schematic** (a bigger torque gap tilts it more), while every torque number is truly computed at g = 10 N/kg. Conditions: forces vertical (gravity), and with the board level the arm is the horizontal distance to the fulcrum. {#s0hint .hint}
+Conclusion: **turning is decided by torque, not by force alone; equal torques on the two sides mean balance.** One note: the board’s tilt angle on screen is **schematic** (a bigger torque gap tilts it more), while every torque number is truly computed at g = 10 N/kg. Conditions: forces vertical (gravity), and with the board level the arm is the horizontal distance to the fulcrum. When the torques do not cancel, the turning speeds up; see [[why-things-keep-spinning#ch4|Torque, Moment of Inertia and Angular Momentum, chapter 4]]. {#s0hint .hint}
 
 ::: html step0-2
 start: Start exploring ↓

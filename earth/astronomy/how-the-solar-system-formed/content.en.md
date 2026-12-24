@@ -97,7 +97,7 @@ toc: Why a flat disc?
 
 Shrink and you spin faster. Spin can stop gas falling towards the axis, but not from being squashed along it, so the cloud collapses into a disc. {.law}
 
-Sit on a swivel chair, start turning with your arms out, then pull them in. You suddenly spin faster, though nobody pushed you. What stays the same is **angular momentum**: mass times distance from the axis times the speed around it. When the distance drops, the speed has to rise. The same rule makes [[kepler-orbits#step1|a planet speed up when it comes close to the Sun]].
+Sit on a swivel chair, start turning with your arms out, then pull them in. You suddenly spin faster, though nobody pushed you. What stays the same is **angular momentum**: mass times distance from the axis times the speed around it. When the distance drops, the speed has to rise. The same rule makes [[kepler-orbits#step1|a planet speed up when it comes close to the Sun]]. For where the extra energy comes from when the arms go in, see [[why-things-keep-spinning#ch3|Torque, Moment of Inertia and Angular Momentum, chapter 3]].
 
 Stars are born in cold, dense cloud cores about a third of a light-year across. [[how-stars-live-and-die#ch1|Which clouds collapse]] is the subject of another essay. Cores turn extremely slowly: on average the energy of their rotation is only a few per cent of the energy of their gravity <span class="tag ob">Measured</span>, and in some it is far less. At first that hardly matters. But a core has to shrink a few million times over to become a Sun, and along the way the spin takes charge.
 

@@ -83,18 +83,68 @@
    "anchor": "ch8"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-the-solar-system-formed",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "kepler-orbits",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "what-causes-tides",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "why-bridges-stand",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "lever-pulley",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-we-see-inside-the-body",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
-  "why-bridges-stand",
   "how-electricity-reaches-you",
-  "kepler-orbits",
-  "how-the-solar-system-formed",
   "momentum-collision",
-  "lever-pulley",
   "newton-laws",
   "how-an-engine-moves-a-car",
   "mechanical-energy",
-  "how-we-see-inside-the-body",
   "how-calendars-keep-time",
   "how-rockets-reach-orbit",
   "how-stars-live-and-die"

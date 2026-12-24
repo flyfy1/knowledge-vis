@@ -21,7 +21,7 @@
       "id": "grid-inertia-swing-equation",
       "title": { "zh": "转动惯量与电网频率", "en": "Inertia and grid frequency" },
       "desc": { "zh": "发电少于用电时，差额从发电机转子的动能里出，频率按摇摆方程下降；惯量越小掉得越快。", "en": "When generation falls short, the gap is drawn from the spinning rotors and frequency falls by the swing equation; less inertia means a faster fall." },
-      "aliases": { "zh": ["摇摆方程", "转动惯量", "电网频率", "50赫兹", "为什么电网频率是50赫兹", "电从哪里来", "电是怎么来的", "频率变化率"], "en": ["swing equation", "grid inertia", "grid frequency", "50 Hz", "RoCoF", "rate of change of frequency", "where does electricity come from"] },
+      "aliases": { "zh": ["摇摆方程", "电网频率", "50赫兹", "为什么电网频率是50赫兹", "电从哪里来", "电是怎么来的", "频率变化率"], "en": ["swing equation", "grid inertia", "grid frequency", "50 Hz", "RoCoF", "rate of change of frequency", "where does electricity come from"] },
       "anchor": "#ch1",
       "relatedPages": ["electromagnetic-induction", "mechanical-energy", "resonance"]
     },

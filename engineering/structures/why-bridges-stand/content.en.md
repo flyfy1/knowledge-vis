@@ -126,7 +126,7 @@ t: stretched
 same: all three sections have area 100 cm²
 :::
 
-What makes a section resist bending is its **second moment of area** I: multiply each small piece of area by the square of its distance from the neutral axis, then add everything up. This is an integral (see [[integral#step2|The Definite Integral, Step 2]]). Because distance enters squared, material far from the axis counts much more. The maximum bending stress is σ = M·y/I, where y is the distance from the neutral axis to the outer face. Deflection comes from dividing the bending moment by EI and integrating twice: curvature is the second derivative of the deflection (see [[derivative#step2|The Derivative, Step 2]]). E is the elastic modulus of steel, and EI together is called the flexural rigidity.
+What makes a section resist bending is its **second moment of area** I: multiply each small piece of area by the square of its distance from the neutral axis, then add everything up. This is an integral (see [[integral#step2|The Definite Integral, Step 2]]). Because distance enters squared, material far from the axis counts much more. The maximum bending stress is σ = M·y/I, where y is the distance from the neutral axis to the outer face. Deflection comes from dividing the bending moment by EI and integrating twice: curvature is the second derivative of the deflection (see [[derivative#step2|The Derivative, Step 2]]). E is the elastic modulus of steel, and EI together is called the flexural rigidity. Rotation has a quantity with a similar name, the moment of inertia; see [[why-things-keep-spinning#ch2|Torque, Moment of Inertia and Angular Momentum, chapter 2]].
 
 ::: lab ch2-model
 model.title: A 6 m steel beam, three sections

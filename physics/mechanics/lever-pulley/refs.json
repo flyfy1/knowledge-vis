@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "lever-pulley",
- "refs": [],
+ "refs": [
+  {
+   "from": "s0hint",
+   "to": "why-things-keep-spinning",
+   "anchor": "ch4"
+  }
+ ],
  "backlinks": [
   {
    "from": "why-ships-float",
@@ -45,6 +51,15 @@
     {
      "from": "step5",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "why-things-keep-spinning",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step0"
     }
    ]
   },

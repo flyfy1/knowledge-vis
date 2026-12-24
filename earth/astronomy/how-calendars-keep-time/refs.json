@@ -104,6 +104,19 @@
    ]
   },
   {
+   "from": "why-things-keep-spinning",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch8"
+    },
+    {
+     "from": "ch10",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
    "from": "how-religions-spread",
    "links": [
     {

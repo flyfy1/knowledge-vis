@@ -120,6 +120,15 @@
    ]
   },
   {
+   "from": "why-things-keep-spinning",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "carnot-cycle",
    "links": [
     {

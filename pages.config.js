@@ -448,6 +448,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-causes-ice-ages",
   "why-oil-and-water-dont-mix",
   "why-volcanoes-erupt",
+  "why-things-keep-spinning",
   "scarcity-moves"
 ];
 
@@ -3386,6 +3387,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "从蜂蜜、水龙头和烟讲到黏度、连续性、伯努利原理的适用条件、雷诺数、层流和湍流、阻力与边界层。带六个可以拖动的模型，并讲清三个常见的伯努利误用。", en: "Bernoulli's principle and when it fails, laminar vs turbulent flow, the Reynolds number, viscosity, drag and the boundary layer, with six models to try." },
     tags: [{ zh: "流体", en: "Fluids" }, { zh: "伯努利原理", en: "Bernoulli's principle" }, { zh: "湍流", en: "Turbulence" }, { zh: "长文", en: "Long-form Essay" }],
     category: "physics", subtopic: "mechanics", stage: "senior", status: "live", path: "physics/mechanics/how-fluids-flow/", created: "2026-12-23"
+  },
+  {
+    slug: "why-things-keep-spinning",
+    title: { zh: "转动惯量、力矩和角动量：转起来的东西为什么停不下来", en: "Torque, Moment of Inertia and Angular Momentum Explained" },
+    desc: { zh: "陀螺为什么不会倒？花样滑冰收手为什么越转越快？用六个可以动手的模型讲清转动惯量是什么意思、转动惯量与力矩的关系、角动量守恒，从落下的猫、自行车一直讲到脉冲星。", en: "Why does a spinning top not fall over? Why does a skater speed up? Torque, moment of inertia and angular momentum explained with six labs, from cats to pulsars." },
+    tags: [{ zh: "力学", en: "Mechanics" }, { zh: "转动", en: "Rotation" }, { zh: "角动量", en: "Angular Momentum" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "physics", subtopic: "mechanics", stage: "senior", status: "live", path: "physics/mechanics/why-things-keep-spinning/", created: "2026-12-24"
   },
   {
     slug: "how-a-reactor-stays-critical",

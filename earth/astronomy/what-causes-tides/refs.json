@@ -71,6 +71,11 @@
    "from": "ch9.limit",
    "to": "how-the-solar-system-formed",
    "anchor": "ch7"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "why-things-keep-spinning",
+   "anchor": "ch10"
   }
  ],
  "backlinks": [
@@ -151,6 +156,15 @@
     {
      "from": "ch8",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-things-keep-spinning",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch9"
     }
    ]
   },

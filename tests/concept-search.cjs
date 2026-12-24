@@ -1953,6 +1953,14 @@ chapters.push(
   ['火山碎屑流', 'pyroclastic flow', VOLCANO + '#ch7'],
   ['火山爆发指数', 'volcanic explosivity index', VOLCANO + '#ch8'],
 );
+// why-things-keep-spinning (2026-12-24, physics/mechanics).
+const SPIN = 'physics/mechanics/why-things-keep-spinning/';
+chapters.push(
+  ['转动惯量', 'moment of inertia formula', SPIN + '#ch2'],
+  ['角动量守恒', 'angular momentum', SPIN + '#ch3'],
+  ['陀螺为什么不会倒', 'why do gyroscopes stay upright', SPIN + '#ch6'],
+  ['猫为什么能翻身', 'falling cat problem', SPIN + '#ch8'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2229,6 +2237,11 @@ for (const q of ['油和水为什么不相溶', 'why don\'t oil and water mix'])
 for (const q of ['火山为什么会喷发', 'why do volcanoes erupt']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === VOLCANO, `"${q}" opens the page ${VOLCANO} itself (got ${hit && hit.href})`);
+}
+// why-things-keep-spinning: the question of the whole page opens the page itself.
+for (const q of ['转起来的东西为什么停不下来', 'why do spinning things keep spinning']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === SPIN, `"${q}" opens the page ${SPIN} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

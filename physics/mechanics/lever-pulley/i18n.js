@@ -23,7 +23,7 @@ const STR = {
     viewBtn: "回到默认视角",
     s0aLab: "大人位置（距支点）",
     s0kLab: "小孩位置（距支点）",
-    s0hint: "结论：<strong>决定转动的是力矩，不是力本身；两边力矩相等，杠杆就平衡。</strong>一个说明：图上板的倾斜角度是<strong>示意</strong>（力矩差越大、倾得越多），力矩数值是按 g = 10 N/kg 实算的。适用条件：力竖直向下（重力）、板水平时力臂就是到支点的水平距离。",
+    s0hint: "结论：<strong>决定转动的是力矩，不是力本身；两边力矩相等，杠杆就平衡。</strong>一个说明：图上板的倾斜角度是<strong>示意</strong>（力矩差越大、倾得越多），力矩数值是按 g = 10 N/kg 实算的。适用条件：力竖直向下（重力）、板水平时力臂就是到支点的水平距离。力矩没有抵消时，东西会越转越快，见<a href=\"../why-things-keep-spinning/#ch4\">《转起来的东西为什么停不下来》第 4 章</a>。",
     start: "开始探索 ↓",
     glFail: "三维场景没能加载（浏览器未启用 WebGL，或三维库文件缺失），本页暂时无法完整显示。请换用支持 WebGL 的现代浏览器重试。",
     s0ro: "左边：{fa} N × {da} m = <span>{ml} N·m</span>；右边：{fk} N × {dk} m = <span>{mr} N·m</span>。{verdict}",
@@ -143,7 +143,8 @@ const STR = {
     "site.bl.3": "<a href=\"../../matter/float-sink/\">浮与沉 · 排开的水托住了谁</a>：<a href=\"../../matter/float-sink/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.4": "<a href=\"../../matter/pressure/\">压强</a>：<a href=\"../../matter/pressure/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.5": "<a href=\"../mechanical-energy/\">机械能守恒 · 过山车的能量账本</a>：<a href=\"../mechanical-energy/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.6": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">发动机和电动机的工作原理：油车和电车差在哪</a>：<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.6": "<a href=\"../why-things-keep-spinning/\">转动惯量、力矩和角动量：转起来的东西为什么停不下来</a>：<a href=\"../why-things-keep-spinning/#ch4\">该文第 4 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.7": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">发动机和电动机的工作原理：油车和电车差在哪</a>：<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     docTitle: "Levers & Pulleys · Move the Fulcrum, Feel the Trade — One Interaction per Step",
@@ -159,7 +160,7 @@ const STR = {
     viewBtn: "Reset view",
     s0aLab: "Adult position (distance to fulcrum)",
     s0kLab: "Child position (distance to fulcrum)",
-    s0hint: "Conclusion: <strong>turning is decided by torque, not by force alone; equal torques on the two sides mean balance.</strong> One note: the board’s tilt angle on screen is <strong>schematic</strong> (a bigger torque gap tilts it more), while every torque number is truly computed at g = 10 N/kg. Conditions: forces vertical (gravity), and with the board level the arm is the horizontal distance to the fulcrum.",
+    s0hint: "Conclusion: <strong>turning is decided by torque, not by force alone; equal torques on the two sides mean balance.</strong> One note: the board’s tilt angle on screen is <strong>schematic</strong> (a bigger torque gap tilts it more), while every torque number is truly computed at g = 10 N/kg. Conditions: forces vertical (gravity), and with the board level the arm is the horizontal distance to the fulcrum. When the torques do not cancel, the turning speeds up; see <a href=\"../why-things-keep-spinning/#ch4\">Torque, Moment of Inertia and Angular Momentum, chapter 4</a>.",
     start: "Start exploring ↓",
     glFail: "The 3D scenes could not load (WebGL is unavailable, or the library files are missing), so this page cannot display in full. Please retry in a modern WebGL-capable browser.",
     s0ro: "Left: {fa} N × {da} m = <span>{ml} N·m</span>; right: {fk} N × {dk} m = <span>{mr} N·m</span>. {verdict}",
@@ -279,7 +280,8 @@ const STR = {
     "site.bl.3": "<a href=\"../../matter/float-sink/\">Float & Sink · What the Displaced Water Holds Up</a>: <a href=\"../../matter/float-sink/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.4": "<a href=\"../../matter/pressure/\">Pressure</a>: <a href=\"../../matter/pressure/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.5": "<a href=\"../mechanical-energy/\">Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger</a>: <a href=\"../mechanical-energy/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.6": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">How Car Engines and Electric Motors Work: Gas vs Electric</a>: <a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.6": "<a href=\"../why-things-keep-spinning/\">Torque, Moment of Inertia and Angular Momentum Explained</a>: <a href=\"../why-things-keep-spinning/#ch4\">its chapter 4</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.7": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">How Car Engines and Electric Motors Work: Gas vs Electric</a>: <a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 

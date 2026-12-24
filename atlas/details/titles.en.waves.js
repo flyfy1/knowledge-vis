@@ -19,6 +19,7 @@ The equivalence principle
 The exposure triangle: trading aperture, shutter and ISO in stops
 Harmonics and timbre
 Superposition & interference
+Moment of inertia
 Net force & Newton’s second law
 Newton’s Laws of Motion
 Harmonic motion
@@ -30,6 +31,7 @@ Skylight is sunlight scattered by air
 Standing waves · nodes and antinodes
 Viscosity and shear stress
 Work & energy changes
+Conservation of angular momentum
 Depth of field: how small a disc counts as sharp
 Bernoulli's principle and its conditions
 The chromaticity diagram and colour spaces: why magenta is not in the rainbow
@@ -48,6 +50,7 @@ Polyrhythm
 Shutter speed and motion blur
 The skylight spectrum peaks in the ultraviolet
 Curved spacetime
+Torque = moment of inertia × angular acceleration
 Device gamuts: sRGB, P3, Rec. 2020 and the RGB-to-XYZ matrix
 The dissonance curve
 Edit blindness and change blindness
@@ -55,11 +58,13 @@ Einstein’s field equation
 ISO is gain, not sensitivity
 Handscrolls and parallel projection: no single viewpoint
 Reynolds number: laminar or turbulent
+Rolling without slipping: ring against disc
 Swing ratio and microtiming
 Why the sky isn't violet: the eye's three cones
 Bayer filter, demosaicing and white balance
 Distance, not focal length, sets perspective: the dolly zoom
 Gamma and perceived lightness: why mid-grey reflects only 18 percent
+Why a spinning top does not fall: precession
 The two halves of light bending
 Montage and the Kuleshov effect
 Tapping in time: prediction and error correction
@@ -75,6 +80,7 @@ How traditions count beats
 Pythagorean tuning and the comma
 Size constancy, perspective illusions and anamorphosis
 Deepest blue overhead, white at the horizon
+Turning with zero angular momentum: cats and reaction wheels
 Open questions about film editing
 The limits of general relativity (2026)
 Mie scattering: why clouds are white
@@ -82,6 +88,7 @@ When is a photo still a record: rules and the frontier (2026)
 From pictures back to three dimensions: the frontier (2026)
 Pigment and structural colour: absorption or interference
 Open questions about rhythm, and how to count a song
+The frontier of rotation: why pulsars glitch
 Frontier: turbulence and the Navier–Stokes problem
 Why twelve notes to the octave
 The colour frontier: quantum dots, gene therapy for colour vision and a new colour

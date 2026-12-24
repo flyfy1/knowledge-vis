@@ -149,6 +149,15 @@
    ]
   },
   {
+   "from": "why-things-keep-spinning",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "blackbody-radiation",
    "links": [
     {

@@ -18,6 +18,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "s1e",
+   "to": "why-things-keep-spinning",
+   "anchor": "ch1"
+  },
+  {
    "from": "s2e",
    "to": "gravity-orbits",
    "anchor": "step3"
@@ -113,6 +118,15 @@
     {
      "from": "step8",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-things-keep-spinning",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step1"
     }
    ]
   },

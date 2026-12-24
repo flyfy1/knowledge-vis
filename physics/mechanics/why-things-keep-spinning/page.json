@@ -1,10 +1,21 @@
 {
   "slug": "why-things-keep-spinning",
   "kind": "essay",
+  "category": "physics",
+  "subtopic": "mechanics",
+  "stage": "senior",
+  "status": "live",
+  "path": "physics/mechanics/why-things-keep-spinning/",
+  "tags": [
+    { "zh": "力学", "en": "Mechanics" },
+    { "zh": "转动", "en": "Rotation" },
+    { "zh": "角动量", "en": "Angular Momentum" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
   "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
-  "version": "20261224a",
+  "version": "20261224b",
   "created": "2026-12-24",
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成。引用的论文、课本和数据于 2026-12-24 打开核对，只读摘要的已在文末标明；六个模型由测试对照公开数据和独立计算。",

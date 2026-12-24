@@ -6121,6 +6121,21 @@
       "path": "earth/geo/why-volcanoes-erupt/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-things-keep-spinning": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-things-keep-spinning-20261224",
+      "kind": "original",
+      "sourceRevision": "09956069d6d4a8cfa9e203cc6b7d88c610c6e259",
+      "previousSourceRevision": "09956069d6d4a8cfa9e203cc6b7d88c610c6e259",
+      "scope": {
+        "zh": "整篇长文从零编写：转起来的东西为什么会一直转？；转动惯量是什么意思？；花样滑冰收手，为什么越转越快？；力矩是什么，它怎样改变转动？；一样重的圈和盘，谁先滚到底？；陀螺为什么不会倒？；陀螺往哪边绕圈，绕多快？；猫从高处落下，没有东西可推，怎么翻身？；自行车不倒，是因为轮子在转吗？；地球自转在变慢吗？；有些死去的恒星，为什么会突然转快？；看到一个转着的东西，先问哪三件事？",
+        "en": "Whole essay written from scratch: Why does a spinning thing keep spinning?; What is moment of inertia?; Why does a skater spin faster with the arms pulled in?; What is torque, and how does it change a spin?; Which rolls downhill faster, a ring or a disc?; Why does a spinning top not fall over?; Which way does a gyroscope circle, and how fast?; How does a falling cat turn over with nothing to push against?; Do spinning wheels keep a bicycle upright?; Is the Earth’s spin slowing down?; Why do some dead stars suddenly spin faster?; What should you ask about anything that spins?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "physics/mechanics/why-things-keep-spinning/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {
