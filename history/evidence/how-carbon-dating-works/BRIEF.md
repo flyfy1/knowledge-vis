@@ -72,8 +72,9 @@ The bomb curve of Hua and others 2022 showed no open licence, so it is NOT embed
 | Black Death gravestones, deep-water age, 66 million years | live pages what-the-black-death-changed, how-ocean-currents-work, how-rocks-form | own site |
 | Spanish cave paintings and reply | Hoffmann and others 2018, https://doi.org/10.1126/science.aap7778; Slimak and others 2018, https://doi.org/10.1126/science.aau1371; reply aau1736 | A |
 | bomb peak years | Hua and others 2022, https://doi.org/10.1017/RDC.2021.95 | F (parts) |
-| air at 1850, 1950, 1964–65, 2018; −230‰ by 2100 | Graven and others 2020, https://doi.org/10.1029/2019GB006170 (author copy, https://pure.iiasa.ac.at/id/eprint/16895/) | F (parts) |
+| air at 1850, 1950, 1964–65, 2015 (the 15‰ is the global mean of 2015, caption of Figure 2; this page said 2018 until 24 December 2026); −230‰ by 2100 | Graven and others 2020, https://doi.org/10.1029/2019GB006170 (author copy, https://pure.iiasa.ac.at/id/eprint/16895/) | F (parts) |
 | −250‰ equals over 2,000 years (test only) | Graven 2015, https://doi.org/10.1073/pnas.1504467112 | A |
+| air at the Jungfraujoch, below the standard since 2020 | Laemmel and others, EGUsphere preprint 2026-265, Table 2 | F (table, read by the reviewer of how-fake-paintings-are-caught) |
 | teeth | Spalding and others 2005, https://doi.org/10.1038/437333a | F (preprint) |
 | heart cells | Bergmann and others 2009, https://doi.org/10.1126/science.1164680 | A |
 | next curves | Heaton and others 2026, https://doi.org/10.1098/rsta.2025.0265 | A |
