@@ -16,9 +16,27 @@
    "from": "s3e",
    "to": "symmetry-rotation",
    "anchor": "step2"
+  },
+  {
+   "from": "x7p1",
+   "to": "which-shapes-tile-a-floor",
+   "anchor": "ch2"
   }
  ],
  "backlinks": [
+  {
+   "from": "which-shapes-tile-a-floor",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step7"
+    },
+    {
+     "from": "ch2",
+     "to": "step2"
+    }
+   ]
+  },
   {
    "from": "is-the-golden-ratio-real",
    "links": [

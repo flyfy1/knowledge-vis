@@ -143,7 +143,7 @@ const STR = {
     h7t: "哪些正多边形能铺满地面？",
     nav7: "铺地砖",
     k7: "铺地砖",
-    x7p1: "只用一种正多边形时，<strong>只有正三角形、正方形和正六边形</strong>可以。围在一个点的几个角必须正好凑成 360°，而 60°、90°、120° 能整除 360°，正五边形的 108° 不能。",
+    x7p1: "只用一种正多边形时，<strong>只有正三角形、正方形和正六边形</strong>可以。围在一个点的几个角必须正好凑成 360°，而 60°、90°、120° 能整除 360°，正五边形的 108° 不能。随便画一个四边形，也能铺满吗？见<a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch2\">《密铺：哪些图形能铺满地面》第 2 章</a>。",
     s5e: "几块砖的角围在同一个点，要恰好合拢，「360° ÷ 每个内角」必须是整数。图中以中间一点为公共顶点一块接一块放砖，放到再放一块就会重叠为止；粉色扇形是剩下的缝，虚线是放不下的下一块。",
     s5t: "只用一种正多边形地砖，能把地面铺满不留缝吗？",
     nRegular: "正 n 边形的 n",
@@ -186,7 +186,8 @@ const STR = {
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "几何",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">黄金分割和斐波那契数列：哪些是真的，哪些是传说</a>：<a href=\"../../arithmetic/is-the-golden-ratio-real/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.1": "<a href=\"../../../arts/visual/which-shapes-tile-a-floor/\">密铺：哪些图形能铺满地面，为什么只有 17 种花纹</a>：<a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch1\">该文第 1 章</a> → <a href=\"#step7\">本页第 7 步</a>；<a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.2": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">黄金分割和斐波那契数列：哪些是真的，哪些是传说</a>：<a href=\"../../arithmetic/is-the-golden-ratio-real/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -330,7 +331,7 @@ const STR = {
     h7t: "Which regular polygons can tile a floor?",
     nav7: "Tiling",
     k7: "Tiling",
-    x7p1: "With one kind of regular polygon, <strong>only triangles, squares and hexagons</strong> can. The angles that meet at a point must make exactly 360°. 60°, 90° and 120° divide 360° evenly; the pentagon’s 108° does not.",
+    x7p1: "With one kind of regular polygon, <strong>only triangles, squares and hexagons</strong> can. The angles that meet at a point must make exactly 360°. 60°, 90° and 120° divide 360° evenly; the pentagon’s 108° does not. Would any four-sided shape do? See <a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch2\">What Is a Tessellation?, chapter 2</a>.",
     s5e: "For tiles meeting at one point to close up, “360° ÷ one interior angle” has to be a whole number. The picture puts tile after tile round the middle point until one more would overlap; the pink wedge is the gap that is left, and the dashed outline is the next tile that does not fit.",
     s5t: "Can tiles of one regular polygon cover a floor without gaps?",
     nRegular: "n of the regular n-gon",
@@ -373,7 +374,8 @@ const STR = {
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Geometry",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth</a>: <a href=\"../../arithmetic/is-the-golden-ratio-real/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.1": "<a href=\"../../../arts/visual/which-shapes-tile-a-floor/\">What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats</a>: <a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch1\">its chapter 1</a> → <a href=\"#step7\">this page step 7</a>; <a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.2": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth</a>: <a href=\"../../arithmetic/is-the-golden-ratio-real/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

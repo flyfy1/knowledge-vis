@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3617 linked page pairs · 2278 covered by an atlas edge · 14 with no concept on one side · **1325 to do**.
+3629 linked page pairs · 2287 covered by an atlas edge · 14 with no concept on one side · **1328 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -1868,6 +1868,14 @@ anchor; a link to the page top has no anchor).
 
 - `how-perspective-works#ch8` → `why-the-sky-is-blue#ch6`: ? → sky-gradient-horizon-white
 
+## 密铺：哪些图形能铺满地面，为什么只有 17 种花纹 / What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats → 线性变换（线性映射）：矩阵、行列式与算例 / Linear Map (Linear Transformation): Matrix and Examples
+
+- `which-shapes-tile-a-floor#ch5` → `linear-transform#step0`: wallpaper-groups → matrix-transform
+
+## 密铺：哪些图形能铺满地面，为什么只有 17 种花纹 / What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats → 原子为什么会粘在一起 / Why Atoms Stick Together
+
+- `which-shapes-tile-a-floor#ch6` → `why-atoms-stick-together#ch4`: crystallographic-restriction → polar-to-ionic-bond, madelung-lattice-energy
+
 ## 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
 
 - `how-bacteria-beat-antibiotics#ch1` → `exponents-logarithms#step2`: bacterial-cell-vs-virus → exp-log
@@ -2053,6 +2061,10 @@ anchor; a link to the page top has no anchor).
 ## 塑料是什么做的，瓶底的数字是什么意思 / What Is Plastic Made Of, and What Do the Recycling Numbers Mean? → 碳循环 · 大气里的碳去了哪里 / The Carbon Cycle · Where the Atmosphere’s Carbon Goes
 
 - `what-plastic-is#ch11` → `carbon-cycle#step2`: plastics-frontier → carbon-cycle
+
+## 原子为什么会粘在一起 / Why Atoms Stick Together → 密铺：哪些图形能铺满地面，为什么只有 17 种花纹 / What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats
+
+- `why-atoms-stick-together#ch4` → `which-shapes-tile-a-floor#ch6`: polar-to-ionic-bond, madelung-lattice-energy → crystallographic-restriction
 
 ## 原子为什么会粘在一起 / Why Atoms Stick Together → 同分异构体：定义、类型、判断方法与数目（附例题） / Isomers: Definition, Types, Examples and How to Count
 

@@ -595,7 +595,7 @@ Each entry below is dated and graded: <span class="gr gr1">Established</span> me
 ### Particular open problems {#h.open .sub3}
 
 - <span class="gr gr2">Demonstrated</span> The Collatz conjecture has been checked by computer up to roughly 2 to the power 68 (reports from around 2020); in 2019 Terence Tao proved that the orbits of "almost all" starting values dip below any slowly growing bound. The full conjecture remains open. {#f9}
-- <span class="gr gr1">Established</span> Hilbert's tenth problem (does an arbitrary polynomial equation with integer coefficients have a whole-number solution?) was proved undecidable in 1970 (Yuri Matiyasevich, building on work by Martin Davis, Hilary Putnam and Julia Robinson). It is the best-known example of an undecidable problem that looks nothing to do with computers. {#f10}
+- <span class="gr gr1">Established</span> Hilbert's tenth problem (does an arbitrary polynomial equation with integer coefficients have a whole-number solution?) was proved undecidable in 1970 (Yuri Matiyasevich, building on work by Martin Davis, Hilary Putnam and Julia Robinson). It is the best-known example of an undecidable problem that looks nothing to do with computers. Whether a given set of tiles can cover the plane has no general algorithm either; see [[which-shapes-tile-a-floor#ch10|What Is a Tessellation?, chapter 10]]. {#f10}
 
 The frontier list is a list of facts, with no model. Computability theory has much more that this essay does not touch: undecidable problems have degrees of difficulty among themselves (Turing degrees), there are machines that may consult an oracle, and there is computation that only has to guess right in the limit. All of it rests on the cornerstones laid here. {.take}
 

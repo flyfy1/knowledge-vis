@@ -456,6 +456,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-radar-works",
   "how-cells-divide",
   "how-cells-make-energy",
+  "which-shapes-tile-a-floor",
   "scarcity-moves"
 ];
 
@@ -2406,6 +2407,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "画面是平的，远近靠一条规则：离眼睛远一倍，画出来就小一半。这篇讲清消失点从哪来、一点两点三点透视有什么区别、长卷为什么不用一个视点、焦距改不改透视。", en: "Perspective works by one rule: twice as far from the eye, half the size. Where vanishing points come from, 1-, 2- and 3-point perspective, and focal length." },
     tags: [{ zh: "透视", en: "Perspective" }, { zh: "绘画", en: "Drawing" }, { zh: "摄影", en: "Photography" }, { zh: "长文", en: "Long-form Essay" }],
     category: "arts", subtopic: "visual", stage: "senior", status: "live", path: "arts/visual/how-perspective-works/", created: "2026-12-23"
+  },
+  {
+    slug: "which-shapes-tile-a-floor",
+    title: { zh: "密铺：哪些图形能铺满地面，为什么只有 17 种花纹", en: "What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats" },
+    desc: { zh: "密铺是什么意思？哪些图形能铺满地面，为什么正五边形不行、任意四边形都行，花纹为什么只有 17 种，还有一块永远铺不出重复的砖。六个可以动手的模型。", en: "What a tessellation is, with examples: which shapes tile a floor, why there are 17 wallpaper patterns, and the hat, a single tile that never repeats. Six models to try." },
+    tags: [{ zh: "密铺", en: "Tessellation" }, { zh: "对称", en: "Symmetry" }, { zh: "非周期铺砌", en: "Aperiodic Tiling" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "visual", stage: "senior", status: "live", path: "arts/visual/which-shapes-tile-a-floor/", created: "2026-12-24"
   },
   {
     slug: "how-bacteria-beat-antibiotics",

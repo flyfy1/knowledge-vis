@@ -300,7 +300,7 @@ The lattice energy worked out from measured values is {=ch4.bh} kJ/mol; the pure
 
 Ionic bonds have no direction: each ion only wants as many oppositely charged neighbours as it can get, as close as possible. Covalent bonds have direction: electron clouds overlap only along particular directions. This difference becomes, in chapter 8, the contrast between "salt shatters when struck" and "diamond is the hardest".
 
-The two-atom model does not count the repulsion between electrons, and Δ and β are not fitted to any real molecule. The n in the lattice-energy formula is an empirical value taken from the compressibility of the crystal. The remaining gap of {=ch4.blErr} is mainly dispersion forces and a small covalent contribution, which are not included. {.take}
+The two-atom model does not count the repulsion between electrons, and Δ and β are not fitted to any real molecule. The n in the lattice-energy formula is an empirical value taken from the compressibility of the crystal. The remaining gap of {=ch4.blErr} is mainly dispersion forces and a small covalent contribution, which are not included. For why a repeating crystal cannot have fivefold symmetry, see [[which-shapes-tile-a-floor#ch6|What Is a Tessellation?, chapter 6]]. {.take}
 
 ## From Molecules to Solids: Levels Become Bands {#ch5}
 

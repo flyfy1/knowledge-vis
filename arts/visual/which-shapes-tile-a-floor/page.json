@@ -1,6 +1,17 @@
 {
   "slug": "which-shapes-tile-a-floor",
   "kind": "essay",
+  "category": "arts",
+  "subtopic": "visual",
+  "stage": "senior",
+  "status": "live",
+  "path": "arts/visual/which-shapes-tile-a-floor/",
+  "tags": [
+    { "zh": "密铺", "en": "Tessellation" },
+    { "zh": "对称", "en": "Symmetry" },
+    { "zh": "非周期铺砌", "en": "Aperiodic Tiling" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "created": "2026-12-24",
   "category": "arts",
   "subtopic": "visual",
@@ -14,7 +25,7 @@
   ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261224a",
+  "version": "20261224b",
   "dynamicKeys": {
     "u": ["deg", "pct"],
     "ch1": ["add", "closed"],

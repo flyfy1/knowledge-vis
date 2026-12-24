@@ -41,9 +41,27 @@
    "from": "ch9.p6",
    "to": "what-quantum-computers-do",
    "anchor": "ch8"
+  },
+  {
+   "from": "ch10.f10",
+   "to": "which-shapes-tile-a-floor",
+   "anchor": "ch10"
   }
  ],
  "backlinks": [
+  {
+   "from": "which-shapes-tile-a-floor",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch6"
+    },
+    {
+     "from": "ch10",
+     "to": "ch9"
+    }
+   ]
+  },
   {
    "from": "from-truth-tables-to-an-alu",
    "links": [

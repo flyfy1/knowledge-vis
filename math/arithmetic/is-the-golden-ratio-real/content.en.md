@@ -190,7 +190,7 @@ k2: green BCP: CP = CB = 1
 
 Multiply across: d(d − 1) = 1, or d² = d + 1. This is the equation from Chapter 1 again, so d = φ. As a bonus, P divides the diagonal AC into 1 and φ − 1, which is a golden cut as well. Trigonometry gives an independent check: the diagonal is 2 × cos 36° ≈ {=ch4.cos}, which agrees.
 
-This is what Euclid needed the ratio for: with it you can construct a regular pentagon with ruler and compass. Wherever a shape has fivefold symmetry, φ turns up. It is in the regular dodecahedron and icosahedron, and in Penrose tilings. The first quasicrystals to be found had the symmetry of the icosahedron and were explained by comparison with Penrose tilings; the discovery of quasicrystals won the 2011 Nobel Prize in Chemistry. All of these follow from geometry.
+This is what Euclid needed the ratio for: with it you can construct a regular pentagon with ruler and compass. Wherever a shape has fivefold symmetry, φ turns up. It is in the regular dodecahedron and icosahedron, and in Penrose tilings. The first quasicrystals to be found had the symmetry of the icosahedron and were explained by comparison with Penrose tilings; the discovery of quasicrystals won the 2011 Nobel Prize in Chemistry. All of these follow from geometry. For how a Penrose tiling is laid, see [[which-shapes-tile-a-floor#ch7|What Is a Tessellation?, chapter 7]].
 
 This also clears something up. Five-petalled flowers, starfish and the star inside a sliced apple have rough fivefold symmetry, so you can measure a rough φ in them. It comes from the five, and is not a separate law. Nor are real petals ever exactly equal. {.take}
 

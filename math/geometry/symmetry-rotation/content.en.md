@@ -132,7 +132,7 @@ nav3: 3 Kaleidoscope
 
 Step 3 · Kaleidoscope {#s3k .step-kicker i18n=text}
 
-This step answers: **a kaleidoscope holds one tiny piece of coloured glass, so why is the pattern huge?** Two tricks conspire: a **mirror image** (a mirror copy is a flipped twin, exactly the fold from Step 0) adds a flipped copy inside every sector, and rotation then carries the sectors around the full circle. The glowing sector below is the “original zone”: put a motif in it and watch it grow across the whole disc. {#s3e .explain}
+This step answers: **a kaleidoscope holds one tiny piece of coloured glass, so why is the pattern huge?** Two tricks conspire: a **mirror image** (a mirror copy is a flipped twin, exactly the fold from Step 0) adds a flipped copy inside every sector, and rotation then carries the sectors around the full circle. The glowing sector below is the “original zone”: put a motif in it and watch it grow across the whole disc. For why patterns that repeat in two directions come in only 17 kinds, see [[which-shapes-tile-a-floor#ch5|What Is a Tessellation?, chapter 5]]. {#s3e .explain}
 
 ::: html step3-1
 s3secLab: Number of sectors:

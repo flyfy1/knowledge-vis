@@ -30,6 +30,7 @@ Rhythm, beat, metre and time signatures
 Seismic Waves Probing the Earth’s Core
 Skylight is sunlight scattered by air
 Standing waves · nodes and antinodes
+Tessellation and the 360° condition
 Viscosity and shear stress
 Work & energy changes
 Conservation of angular momentum
@@ -39,6 +40,7 @@ The chromaticity diagram and colour spaces: why magenta is not in the rainbow
 Continuity editing and types of cuts
 Free fall as the path of most own time
 Hidden variables: the note each particle might carry
+Pentagons that tile: 15 families
 Rayleigh's 1/λ⁴ law
 Simple ratios share harmonics
 Syncopation and groove
@@ -54,7 +56,9 @@ Shutter speed and motion blur
 The skylight spectrum peaks in the ultraviolet
 Curved spacetime
 Torque = moment of inertia × angular acceleration
+The 17 wallpaper groups
 Bell tests and their loopholes
+The crystallographic restriction
 Device gamuts: sRGB, P3, Rec. 2020 and the RGB-to-XYZ matrix
 The dissonance curve
 Edit blindness and change blindness
@@ -72,6 +76,7 @@ Gamma and perceived lightness: why mid-grey reflects only 18 percent
 Why a spinning top does not fall: precession
 The two halves of light bending
 Montage and the Kuleshov effect
+Penrose tilings
 Tapping in time: prediction and error correction
 Why sunsets are red: air mass
 Timbre decides which intervals are smooth
@@ -84,9 +89,11 @@ Using entanglement: keys and teleportation
 Mercury’s extra 43 arcseconds
 How traditions count beats
 Pythagorean tuning and the comma
+Quasicrystals and girih patterns
 Size constancy, perspective illusions and anamorphosis
 Deepest blue overhead, white at the horizon
 Turning with zero angular momentum: cats and reaction wheels
+The hat: an aperiodic monotile
 The entanglement frontier (2026)
 Open questions about film editing
 The limits of general relativity (2026)
@@ -101,6 +108,7 @@ Why twelve notes to the octave
 The colour frontier: quantum dots, gene therapy for colour vision and a new colour
 Equal temperament and just intonation
 The Martian sky: butterscotch by day, blue at sunset
+Frontier: open tiling questions (December 2026)
 Consonance preference and culture
 Multiple scattering and ozone: what the simple model misses
 The double-slit experiment

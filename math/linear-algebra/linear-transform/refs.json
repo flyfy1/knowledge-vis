@@ -48,6 +48,15 @@
    ]
   },
   {
+   "from": "which-shapes-tile-a-floor",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "attention-mechanism",
    "links": [
     {

@@ -58,15 +58,56 @@
    "anchor": "ch9"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-atoms-stick-together",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "what-computers-cannot-compute",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "is-the-golden-ratio-real",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "polygon-angles",
+   "links": [
+    {
+     "from": "step7",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "symmetry-rotation",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch5"
+    }
+   ]
+  }
+ ],
  "related": [
-  "polygon-angles",
   "perimeter-area",
-  "symmetry-rotation",
-  "linear-transform",
-  "why-atoms-stick-together",
-  "is-the-golden-ratio-real",
-  "what-computers-cannot-compute"
+  "linear-transform"
  ],
  "bindings": [
   "c.sets",

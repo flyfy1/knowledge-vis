@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2158,
-    "edges": 3722,
+    "nodes": 2166,
+    "edges": 3732,
     "trails": 14,
     "questions": 124,
-    "fragments": 412
+    "fragments": 413
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -21892,6 +21892,139 @@
       ]
     },
     {
+      "concept": "tessellation-angle-condition",
+      "page": "polygon-angles",
+      "taughtBy": [
+        "polygon-angles"
+      ]
+    },
+    {
+      "concept": "tessellation-angle-condition",
+      "page": "perimeter-area",
+      "taughtBy": [
+        "perimeter-vs-area"
+      ]
+    },
+    {
+      "concept": "pentagon-tilings",
+      "page": "polygon-angles",
+      "taughtBy": [
+        "polygon-angles"
+      ]
+    },
+    {
+      "concept": "wallpaper-groups",
+      "page": "symmetry-rotation",
+      "taughtBy": [
+        "symmetry"
+      ]
+    },
+    {
+      "concept": "wallpaper-groups",
+      "page": "linear-transform",
+      "taughtBy": [
+        "determinant",
+        "matrix-transform"
+      ]
+    },
+    {
+      "concept": "crystallographic-restriction",
+      "page": "symmetry-rotation",
+      "taughtBy": [
+        "symmetry"
+      ]
+    },
+    {
+      "concept": "crystallographic-restriction",
+      "page": "why-atoms-stick-together",
+      "taughtBy": [
+        "confinement-kinetic-energy",
+        "h2-plus-lcao",
+        "bond-order-mo-filling",
+        "huckel-aromaticity",
+        "polar-to-ionic-bond",
+        "madelung-lattice-energy",
+        "energy-bands-band-gap",
+        "vsepr-hybridisation",
+        "intermolecular-forces",
+        "lennard-jones-md",
+        "structure-determines-properties",
+        "polymer-entropic-spring",
+        "protein-folding-hp",
+        "electronic-structure-frontier",
+        "four-questions-for-a-material"
+      ]
+    },
+    {
+      "concept": "penrose-tiling-aperiodic",
+      "page": "is-the-golden-ratio-real",
+      "taughtBy": [
+        "golden-ratio",
+        "fibonacci-ratio-limit",
+        "phyllotaxis-golden-angle",
+        "logarithmic-spiral-nautilus",
+        "golden-ratio-myths",
+        "phyllotaxis-open-questions"
+      ]
+    },
+    {
+      "concept": "quasicrystals-girih",
+      "page": "why-atoms-stick-together",
+      "taughtBy": [
+        "confinement-kinetic-energy",
+        "h2-plus-lcao",
+        "bond-order-mo-filling",
+        "huckel-aromaticity",
+        "polar-to-ionic-bond",
+        "madelung-lattice-energy",
+        "energy-bands-band-gap",
+        "vsepr-hybridisation",
+        "intermolecular-forces",
+        "lennard-jones-md",
+        "structure-determines-properties",
+        "polymer-entropic-spring",
+        "protein-folding-hp",
+        "electronic-structure-frontier",
+        "four-questions-for-a-material"
+      ]
+    },
+    {
+      "concept": "quasicrystals-girih",
+      "page": "is-the-golden-ratio-real",
+      "taughtBy": [
+        "golden-ratio",
+        "fibonacci-ratio-limit",
+        "phyllotaxis-golden-angle",
+        "logarithmic-spiral-nautilus",
+        "golden-ratio-myths",
+        "phyllotaxis-open-questions"
+      ]
+    },
+    {
+      "concept": "aperiodic-monotile",
+      "page": "is-the-golden-ratio-real",
+      "taughtBy": [
+        "golden-ratio",
+        "fibonacci-ratio-limit",
+        "phyllotaxis-golden-angle",
+        "logarithmic-spiral-nautilus",
+        "golden-ratio-myths",
+        "phyllotaxis-open-questions"
+      ]
+    },
+    {
+      "concept": "tiling-frontier",
+      "page": "what-computers-cannot-compute",
+      "taughtBy": [
+        "turing-machine",
+        "universal-turing-machine",
+        "diagonal-argument",
+        "halting-problem",
+        "rice-theorem-undecidability",
+        "computability-frontier-2026"
+      ]
+    },
+    {
       "concept": "spontaneity-total-entropy",
       "page": "thermodynamics",
       "taughtBy": [
@@ -28585,16 +28718,16 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4494133,
+  "sizeBytes": 4504477,
   "questionsBytes": 173006,
-  "combinedBytes": 4667139,
-  "indexBytes": 85083,
+  "combinedBytes": 4677483,
+  "indexBytes": 85340,
   "chunkBytes": {
     "math.nodes": 76353,
-    "math.edges": 226705,
+    "math.edges": 228235,
     "math.questions": 36438,
-    "waves.nodes": 115962,
-    "waves.edges": 219137,
+    "waves.nodes": 120586,
+    "waves.edges": 222980,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
     "circuits.edges": 95361,
@@ -28615,7 +28748,7 @@
     "earth.edges": 151347,
     "earth.questions": 6822,
     "computing.nodes": 515663,
-    "computing.edges": 494359,
+    "computing.edges": 494730,
     "computing.questions": 2766,
     "society.nodes": 454275,
     "society.edges": 611286,
@@ -28625,7 +28758,7 @@
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3345,
-    "titles.zh.waves": 4635,
+    "titles.zh.waves": 4938,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2894,
     "titles.zh.measurement": 3822,
@@ -28636,7 +28769,7 @@
     "titles.zh.society": 20384,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
-    "titles.en.waves": 5633,
+    "titles.en.waves": 5888,
     "titles.en.circuits": 1871,
     "titles.en.systems": 3503,
     "titles.en.measurement": 4379,
@@ -28649,7 +28782,7 @@
   },
   "titleBytes": {
     "titles.zh.math": 3345,
-    "titles.zh.waves": 4635,
+    "titles.zh.waves": 4938,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2894,
     "titles.zh.measurement": 3822,
@@ -28660,7 +28793,7 @@
     "titles.zh.society": 20384,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
-    "titles.en.waves": 5633,
+    "titles.en.waves": 5888,
     "titles.en.circuits": 1871,
     "titles.en.systems": 3503,
     "titles.en.measurement": 4379,
@@ -28675,5 +28808,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 112538
+  "upfrontBytes": 112795
 }

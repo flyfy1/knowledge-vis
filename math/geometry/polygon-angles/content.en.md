@@ -273,7 +273,7 @@ nav7: "Tiling"
 k7: "Tiling"
 :::
 
-With one kind of regular polygon, **only triangles, squares and hexagons** can. The angles that meet at a point must make exactly 360°. 60°, 90° and 120° divide 360° evenly; the pentagon’s 108° does not. {#x7p1 .explain}
+With one kind of regular polygon, **only triangles, squares and hexagons** can. The angles that meet at a point must make exactly 360°. 60°, 90° and 120° divide 360° evenly; the pentagon’s 108° does not. Would any four-sided shape do? See [[which-shapes-tile-a-floor#ch2|What Is a Tessellation?, chapter 2]]. {#x7p1 .explain}
 
 For tiles meeting at one point to close up, “360° ÷ one interior angle” has to be a whole number. The picture puts tile after tile round the middle point until one more would overlap; the pink wedge is the gap that is left, and the dashed outline is the next tile that does not fit. {#s5e .explain}
 

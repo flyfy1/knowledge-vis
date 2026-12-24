@@ -2021,6 +2021,15 @@ chapters.push(
   ['一个葡萄糖产生多少 ATP', 'how many ATP per glucose', RESPIRE + '#ch7'],
   ['内共生学说', 'endosymbiotic theory', RESPIRE + '#ch10'],
 );
+// which-shapes-tile-a-floor (2026-12-24, arts/visual).
+const TILES = 'arts/visual/which-shapes-tile-a-floor/';
+chapters.push(
+  ['五边形密铺', 'pentagon tiling', TILES + '#ch3'],
+  ['墙纸群', 'wallpaper group', TILES + '#ch5'],
+  ['彭罗斯密铺', 'penrose tiling', TILES + '#ch7'],
+  ['准晶体', 'quasicrystal', TILES + '#ch8'],
+  ['帽子瓷砖', 'einstein tile', TILES + '#ch9'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2337,6 +2346,11 @@ for (const q of ['有丝分裂', 'mitosis', '细胞为什么要分裂', 'what is
 for (const q of ['细胞呼吸', 'cellular respiration']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === RESPIRE, `"${q}" opens the page ${RESPIRE} itself (got ${hit && hit.href})`);
+}
+// which-shapes-tile-a-floor: the question of the whole page opens the page itself.
+for (const q of ['密铺', 'what is a tessellation', '密铺是什么意思', 'tessellation']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === TILES, `"${q}" opens the page ${TILES} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);
