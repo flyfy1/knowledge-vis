@@ -1998,18 +1998,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/action-potential/index.html"
     },
-    "cc-membrane-transport": {
-      "developer": "Claude Code",
-      "edition": "claude-code-membrane-transport-20261109",
-      "kind": "original",
-      "sourceRevision": "9a17380e7278123ec9a93f708f2d28ecaf750c77",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《膜运输 · 梯度如何变成通量》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Membrane Transport · From Gradient to Flux"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/membrane-transport/index.html"
-    },
     "cc-neuroscience-basics": {
       "developer": "Claude Code",
       "edition": "claude-code-neuroscience-basics-20261109",

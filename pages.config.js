@@ -1237,11 +1237,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "membrane-transport",
-    title: { zh: "膜运输 · 梯度如何变成通量", en: "Membrane Transport · From Gradient to Flux" },
-    desc: { zh: "拖动内外浓度、通透性和 ATP 泵，追踪梯度如何变成净通量、渗透压和细胞体积变化。", en: "Tune inside/outside concentration, permeability and ATP pumping to trace gradients into net flux, osmosis and cell-volume change." },
+    title: { zh: "物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用", en: "Membrane Transport and Osmosis: Passive vs Active Transport" },
+    desc: { zh: "物质怎样进出细胞：自由扩散、协助扩散、主动运输的区别（对比表），什么是渗透作用，红细胞为什么涨破，质壁分离怎样发生，生理盐水为什么是 0.9%。附八个可操作的模型。", en: "Passive vs active transport in one table, what osmosis is, why red blood cells burst and lettuce wilts, and how pumps and cotransport work. Eight labs, two worked examples." },
     tags: [{ zh: "扩散", en: "Diffusion" }, { zh: "渗透", en: "Osmosis" }, { zh: "主动运输", en: "Active Transport" }],
-    category: "biology", subtopic: "cells", stage: "senior", status: "live", path: "biology/cells/membrane-transport/", created: "2026-10-29",
-    editions: { "claude-code": "variants/claude-code/membrane-transport/" }
+    category: "biology", subtopic: "cells", stage: "senior", status: "live", path: "biology/cells/membrane-transport/", created: "2026-10-29"
   },
   {
     slug: "action-potential",

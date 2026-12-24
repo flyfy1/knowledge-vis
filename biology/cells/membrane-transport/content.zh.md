@@ -3,7 +3,6 @@ lang: zh
 ---
 
 ::: strings
-compare: "这一课的旧平行版本 →"
 back: "← 知识索引"
 navLabel: "膜运输步骤导航"
 pageTitle: "物质跨膜运输与渗透作用"

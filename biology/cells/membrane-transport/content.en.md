@@ -3,7 +3,6 @@ lang: en
 ---
 
 ::: strings
-compare: "Older parallel edition of this lesson →"
 back: "← Knowledge Index"
 navLabel: "Membrane transport lesson steps"
 pageTitle: "Membrane Transport and Osmosis"

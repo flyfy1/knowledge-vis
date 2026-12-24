@@ -2,7 +2,6 @@
 /* membrane-transport: one dictionary, zh/en keys identical. All page text goes through t(). */
 const STR = {
   zh: {
-    compare: "这一课的旧平行版本 →",
     back: "← 知识索引",
     navLabel: "膜运输步骤导航",
     pageTitle: "物质跨膜运输与渗透作用",
@@ -317,7 +316,6 @@ const STR = {
     "site.bl.6": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch8\">该文第 8 章</a>"
   },
   en: {
-    compare: "Older parallel edition of this lesson →",
     back: "← Knowledge Index",
     navLabel: "Membrane transport lesson steps",
     pageTitle: "Membrane Transport and Osmosis",

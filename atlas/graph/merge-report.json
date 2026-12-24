@@ -24248,9 +24248,9 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4113957,
+  "sizeBytes": 4114218,
   "questionsBytes": 173006,
-  "combinedBytes": 4286963,
+  "combinedBytes": 4287224,
   "indexBytes": 76801,
   "chunkBytes": {
     "math.nodes": 72088,
@@ -24271,7 +24271,7 @@
     "matter.nodes": 83336,
     "matter.edges": 101291,
     "matter.questions": 7898,
-    "life.nodes": 186635,
+    "life.nodes": 186896,
     "life.edges": 185124,
     "life.questions": 2806,
     "earth.nodes": 75375,
