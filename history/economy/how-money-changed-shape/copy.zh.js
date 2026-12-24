@@ -230,7 +230,7 @@ window.ESSAY_COPY.zh = {
   "ch8.p3": "中国要银子的时候，正好有两处新的来源。日本的银矿从 1530 年代起迅速发展。安第斯山的波托西银矿 1545 年开采。1567 年，明朝解除了民间出海贸易的禁令（对日本除外）；1571 年，西班牙人占据了早已是贸易港的马尼拉，美洲的白银此后就在那里碰上中国的丝绸。按万志英的估计，到 1640 年为止的一百年里，约有 7,500 吨白银流进中国，日本和美洲大约各占一半；也有学者认为日本占得更多。波托西的白银，一部分由殖民当局按“米塔”制度从安第斯村社强制征派的人挖出，他们的工钱较低；一部分由自愿受雇的矿工挖出。有时两种活是同一批人在干。",
   "ch8.p4": "吸引白银的，一部分是价钱。同样一两银子，在中国能买到的黄金比在欧洲多；1609 年，西班牙官员佩德罗·德·巴埃萨算过，把中国的黄金运到卡斯蒂利亚可以赚 75% 到 80%。不过经济学家雅克·梅利茨指出，差价变大的时候，流进来的白银并没有跟着变多，所以“来买便宜黄金”不能解释全部。中国人本来就要拿白银当钱用，欧洲人则想要丝绸和瓷器。物价、汇率和贸易怎样连在一起，见<a href=\"../../../economics/money/what-sets-an-exchange-rate/\">《汇率是谁定的》</a>。",
   "ch8.p5": "明朝 1644 年灭亡，是不是因为白银突然断了？威廉·阿特韦尔这样主张过。万志英用数字回应：1641 到 1645 年，每年的流入量确实从最高时的 115 吨降到约 50 吨，但国内积累的总量很大，而且那几年银子对黄金的价钱在下跌，不像是缺银的样子。照他的看法，主要原因在别处。争论还没有结束，但天平不在那个简单的故事一边。饥荒、疫病、民变和战争，用不着马尼拉来帮忙。",
-  "ch8.limit": "用银也有自己的弱点：国内有多少钱，要看外面。1827 年以后的大约三十年，中国的白银总体上是流出的。鸦片进口是一大原因，但按万志英的计算，不超过一半。北京没有人决定过这件事，也没有人能靠一道命令把它扭转过来。",
+  "ch8.limit": "用银也有自己的弱点：国内有多少钱，要看外面。1827 年以后的大约三十年，中国的白银总体上是流出的。鸦片进口是一大原因，但按万志英的计算，不超过一半。北京没有人决定过这件事，也没有人能靠一道命令把它扭转过来。除了白银，那几百年里还有什么跨过了大洋，见<a href=\"../what-the-columbian-exchange-changed/#ch2\">《哥伦布大交换》第 2 章</a>。",
   "ch9.title": "金本位是怎么运作的？",
   "toc.ch9": "金本位是怎么运作的？",
   "ch9.law": "按设想，黄金会自动把贸易拉平：丢了黄金的国家东西变便宜，卖得多了，黄金又会回来。",
@@ -336,7 +336,8 @@ window.ESSAY_COPY.zh = {
   "site.bl.3": "<a href=\"../../../economics/money/what-makes-a-stablecoin-stable/\">稳定币、数字人民币和“新钱”</a>：<a href=\"../../../economics/money/what-makes-a-stablecoin-stable/#ch1\">该文第 1 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.bl.4": "<a href=\"../../../economics/money/what-sets-an-exchange-rate/\">汇率是谁定的</a>：<a href=\"../../../economics/money/what-sets-an-exchange-rate/#ch7\">该文第 7 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.5": "<a href=\"../../../economics/money/where-money-comes-from/\">钱是从哪里来的</a>：<a href=\"../../../economics/money/where-money-comes-from/#ch1\">该文第 1 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
-  "site.bl.6": "<a href=\"../../states/what-caused-the-french-revolution/\">法国大革命的原因：债务、面包和一张选票</a>：<a href=\"../../states/what-caused-the-french-revolution/#ch11\">该文第 11 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.6": "<a href=\"../what-the-columbian-exchange-changed/\">哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界</a>：<a href=\"../what-the-columbian-exchange-changed/#ch2\">该文第 2 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.7": "<a href=\"../../states/what-caused-the-french-revolution/\">法国大革命的原因：债务、面包和一张选票</a>：<a href=\"../../states/what-caused-the-french-revolution/#ch11\">该文第 11 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../computing/systems/how-a-blockchain-agrees/\">没有人管账，账本怎么对得上</a>",
   "site.rel.2": "<a href=\"../../../economics/money/why-banks-run/\">银行为什么会挤兑</a>"

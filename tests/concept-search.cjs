@@ -1986,6 +1986,14 @@ chapters.push(
   ['金字塔是奴隶建的吗', 'did slaves build the pyramids', PYRAMID + '#ch9'],
   ['金字塔大空腔', 'ScanPyramids', PYRAMID + '#ch11'],
 );
+// what-the-columbian-exchange-changed (2026-12-24, history/economy).
+const COLUMBUS = 'history/economy/what-the-columbian-exchange-changed/';
+chapters.push(
+  ['大西洋奴隶贸易', 'atlantic slave trade', COLUMBUS + '#ch6'],
+  ['红薯什么时候传入中国', 'when did sweet potato reach china', COLUMBUS + '#ch8'],
+  ['爱尔兰大饥荒', 'irish potato famine causes', COLUMBUS + '#ch9'],
+  ['梅毒起源', 'origin of syphilis', COLUMBUS + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2282,6 +2290,11 @@ for (const q of ['量子纠缠是什么意思', 'quantum entanglement explained'
 for (const q of ['金字塔是怎么建成的', 'how were the pyramids built']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === PYRAMID, `"${q}" opens the page ${PYRAMID} itself (got ${hit && hit.href})`);
+}
+// what-the-columbian-exchange-changed: the question of the whole page opens the page itself.
+for (const q of ['哥伦布大交换', 'columbian exchange', '哥伦布大交换是什么', 'what was the columbian exchange']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === COLUMBUS, `"${q}" opens the page ${COLUMBUS} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2130,
-    "edges": 3678,
+    "nodes": 2137,
+    "edges": 3688,
     "trails": 14,
     "questions": 124,
-    "fragments": 408
+    "fragments": 409
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -19503,6 +19503,153 @@
       ]
     },
     {
+      "concept": "columbian-exchange",
+      "page": "why-farming-began",
+      "taughtBy": [
+        "foraging-return-rates",
+        "domestication-syndrome",
+        "independent-origins-agriculture",
+        "neolithic-health-cost",
+        "population-ratchet-farming",
+        "farming-spread-wave",
+        "agriculture-origins-frontier"
+      ]
+    },
+    {
+      "concept": "columbian-exchange",
+      "page": "how-money-changed-shape",
+      "taughtBy": [
+        "origin-of-money-ledgers",
+        "first-coins",
+        "coin-debasement",
+        "greshams-law",
+        "chinese-paper-money",
+        "price-specie-flow",
+        "money-history-frontier"
+      ]
+    },
+    {
+      "concept": "first-exposure-epidemics",
+      "page": "public-health",
+      "taughtBy": [
+        "positive-predictive-value",
+        "epidemic-r0"
+      ]
+    },
+    {
+      "concept": "first-exposure-epidemics",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "contact-population-estimates",
+      "page": "what-the-black-death-changed",
+      "taughtBy": [
+        "plague-transmission-routes",
+        "medieval-mortality-estimates",
+        "labour-scarcity-real-wages",
+        "statute-of-labourers",
+        "second-serfdom-divergence",
+        "epidemic-scapegoating",
+        "plague-history-frontier"
+      ]
+    },
+    {
+      "concept": "contact-population-estimates",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "atlantic-slave-trade",
+      "page": "why-the-industrial-revolution-started-in-britain",
+      "taughtBy": [
+        "malthusian-trap",
+        "high-wage-induced-innovation",
+        "industrial-enlightenment",
+        "great-divergence-britain-china",
+        "steam-engine-duty-efficiency",
+        "industrial-revolution-explanations"
+      ]
+    },
+    {
+      "concept": "new-world-crops-population",
+      "page": "why-dynasties-cycle",
+      "taughtBy": [
+        "dynastic-cycle",
+        "demographic-fiscal-model",
+        "tax-base-erosion-spiral",
+        "elite-overproduction",
+        "diminishing-returns-complexity",
+        "state-collapse-frontier-2026"
+      ]
+    },
+    {
+      "concept": "new-world-crops-population",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "new-world-crops-population",
+      "page": "why-the-industrial-revolution-started-in-britain",
+      "taughtBy": [
+        "malthusian-trap",
+        "high-wage-induced-innovation",
+        "industrial-enlightenment",
+        "great-divergence-britain-china",
+        "steam-engine-duty-efficiency",
+        "industrial-revolution-explanations"
+      ]
+    },
+    {
+      "concept": "monoculture-blight-risk",
+      "page": "food-web",
+      "taughtBy": [
+        "food-web"
+      ]
+    },
+    {
+      "concept": "columbian-exchange-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
       "concept": "option-price-inputs-time-value",
       "page": "a-fair-price-for-a-bet",
       "taughtBy": [
@@ -27952,10 +28099,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4449079,
+  "sizeBytes": 4459962,
   "questionsBytes": 173006,
-  "combinedBytes": 4622085,
-  "indexBytes": 84072,
+  "combinedBytes": 4632968,
+  "indexBytes": 84344,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 226705,
@@ -27970,13 +28117,13 @@
     "systems.edges": 153954,
     "systems.questions": 21577,
     "measurement.nodes": 77307,
-    "measurement.edges": 281521,
+    "measurement.edges": 281948,
     "measurement.questions": 30126,
     "matter.nodes": 98515,
     "matter.edges": 116292,
     "matter.questions": 7898,
     "life.nodes": 191560,
-    "life.edges": 191996,
+    "life.edges": 193205,
     "life.questions": 2806,
     "earth.nodes": 107017,
     "earth.edges": 151347,
@@ -27984,8 +28131,8 @@
     "computing.nodes": 515663,
     "computing.edges": 494359,
     "computing.questions": 2766,
-    "society.nodes": 449376,
-    "society.edges": 607150,
+    "society.nodes": 454275,
+    "society.edges": 611286,
     "society.questions": 3743,
     "tech.nodes": 90041,
     "tech.edges": 147974,
@@ -28000,7 +28147,7 @@
     "titles.zh.life": 9715,
     "titles.zh.earth": 4785,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 20125,
+    "titles.zh.society": 20384,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
     "titles.en.waves": 5633,
@@ -28011,7 +28158,7 @@
     "titles.en.life": 11732,
     "titles.en.earth": 5743,
     "titles.en.computing": 27455,
-    "titles.en.society": 23394,
+    "titles.en.society": 23685,
     "titles.en.tech": 5175
   },
   "titleBytes": {
@@ -28024,7 +28171,7 @@
     "titles.zh.life": 9715,
     "titles.zh.earth": 4785,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 20125,
+    "titles.zh.society": 20384,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
     "titles.en.waves": 5633,
@@ -28035,12 +28182,12 @@
     "titles.en.life": 11732,
     "titles.en.earth": 5743,
     "titles.en.computing": 27455,
-    "titles.en.society": 23394,
+    "titles.en.society": 23685,
     "titles.en.tech": 5175
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 111527
+  "upfrontBytes": 111799
 }

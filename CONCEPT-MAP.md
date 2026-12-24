@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2130 个概念 · 3678 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2137 个概念 · 3688 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -4258,6 +4258,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | BATNA 和底线：谈不成时的退路 / BATNA and reservation price: your fallback and your limit | ../society/work/how-negotiation-works/#ch1 | how-negotiation-works |
 | 分支过程：平均传不开，偶尔也会爆 / Branching processes: fizzling on average, exploding now and then | ../society/networks/why-some-things-go-viral/#ch3 | why-some-things-go-viral |
 | 举证责任与疑罪从无 / Burden of proof and the presumption of innocence | ../society/law/how-courts-decide/#ch2 | how-courts-decide |
+| 哥伦布大交换交换了什么 / What Was Exchanged in the Columbian Exchange | ../history/economy/what-the-columbian-exchange-changed/#ch2 | what-the-columbian-exchange-changed |
 | 宗教人数怎么数 / Counting Religious Affiliation | ../society/religion/how-religions-spread/#ch1 | how-religions-spread |
 | 关键路径法与汇合偏差：最长的线会换人 / The critical path method and merge bias: why the path moves | ../society/work/why-projects-run-late/#ch3 | why-projects-run-late |
 | 以牙还牙与直接回报 / Tit for tat and direct reciprocity | ../society/cooperation/why-strangers-cooperate/#ch3 | why-strangers-cooperate |
@@ -4303,6 +4304,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 野草怎么变成庄稼 / The Domestication Syndrome | ../history/economy/why-farming-began/#ch4 | why-farming-began |
 | 进度效应：推迟生育让时期生育率偏低 / The tempo effect: postponement lowers period fertility | ../society/population/why-fewer-babies/#ch3 | why-fewer-babies |
 | 最早的铸币 / The First Coins | ../history/economy/how-money-changed-shape/#ch3 | how-money-changed-shape |
+| 为什么疾病主要传向美洲 / Why Diseases Mostly Went One Way | ../history/economy/what-the-columbian-exchange-changed/#ch3 | what-the-columbian-exchange-changed |
 | 压价：第二价格换成第一价格以后 / Bid shading: from second price to first price | ../economics/markets/how-online-ads-pay-a-page/#ch4 | how-online-ads-pay-a-page |
 | 为什么听不出外语里的音 / Why adults can't hear some foreign sounds | ../language/learning/why-learning-a-language-is-hard/#ch2 | why-learning-a-language-is-hard |
 | 各国基尼系数能不能直接比 / Comparing Gini coefficients by country | ../society/inequality/why-the-rich-get-richer/#ch3 | why-the-rich-get-richer |
@@ -4335,6 +4337,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 校准平台与多段年代 / Calibration plateaus and multiple date ranges | ../history/evidence/how-carbon-dating-works/#ch5 | how-carbon-dating-works |
 | 城市大小的位序规则 / The rank-size rule for cities | ../society/cities/why-cities-grow/#ch5 | why-cities-grow |
 | 减成色：同样的银，更多的钱 / Debasement: More Coins from the Same Silver | ../history/economy/how-money-changed-shape/#ch4 | how-money-changed-shape |
+| 1492 年以后美洲原住民死了多少人 / How Many Indigenous People Died After 1492 | ../history/economy/what-the-columbian-exchange-changed/#ch4 | what-the-columbian-exchange-changed |
 | 走红里的运气：平行世界的音乐实验 / Luck in hits: the parallel-worlds music experiment | ../society/networks/why-some-things-go-viral/#ch5 | why-some-things-go-viral |
 | 迪韦尔热倾向 / Duverger's tendency | ../society/civics/same-votes-different-winner/#ch2 | same-votes-different-winner |
 | 三级会议：按等级投票还是按人头投票 / The Estates-General: voting by order or by head | ../history/states/what-caused-the-french-revolution/#ch6 | what-caused-the-french-revolution |
@@ -4365,6 +4368,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 工作交接要排队：一天的活等一周 / Hand-offs queue up: a day of work takes a week | ../society/work/why-projects-run-late/#ch5 | why-projects-run-late |
 | 庭院旧货模型：公平交易也会集中 / The yard-sale model: fair trades that concentrate wealth | ../society/inequality/why-the-rich-get-richer/#ch5 | why-the-rich-get-richer |
 | 广告底价 / Floor prices for ads | ../economics/markets/how-online-ads-pay-a-page/#ch6 | how-online-ads-pay-a-page |
+| 大西洋奴隶贸易 / The Atlantic Slave Trade | ../history/economy/what-the-columbian-exchange-changed/#ch6 | what-the-columbian-exchange-changed |
 | 佛教传入中国与译经 / How Buddhism Took Root in China | ../society/religion/how-religions-spread/#ch6 | how-religions-spread |
 | 字频与覆盖率：几千个字覆盖一本书 / Character frequency and coverage: a few thousand characters cover a book | ../language/writing/how-chinese-characters-work/#ch7 | how-chinese-characters-work |
 | 大陆法系和英美法系的区别 / Common law vs civil law | ../society/law/how-courts-decide/#ch6 | how-courts-decide |
@@ -4422,6 +4426,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 语言竞争模型：一定有一种会赢吗 / Language competition model: must one language win? | ../language/change/how-a-home-language-gets-lost/#ch9 | how-a-home-language-gets-lost |
 | 破格：替换与诗律学者的分歧 / Metrical substitution, and how metrists disagree | ../language/poetry/how-poems-keep-time/#ch7 | how-poems-keep-time |
 | 提前还款：缩短年限还是减少月供 / Prepaying: shorten the term or lower the payment | ../economics/money/where-a-mortgage-payment-goes/#ch5 | where-a-mortgage-payment-goes |
+| 美洲作物与人口增长 / American Crops and Population Growth | ../history/economy/what-the-columbian-exchange-changed/#ch8 | what-the-columbian-exchange-changed |
 | 种地的棘轮 / The Farming Ratchet | ../history/economy/why-farming-began/#ch8 | why-farming-began |
 | 鼓励生育的政策效果有多大 / How much pro-natal policies achieve | ../society/population/why-fewer-babies/#ch7 | why-fewer-babies |
 | 从广告主的钱到网站的收入 / From advertiser spend to page income | ../economics/markets/how-online-ads-pay-a-page/#ch7 | how-online-ads-pay-a-page |
@@ -4455,6 +4460,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 科举研究的前沿（2026） / The frontier of research on the keju (2026) | ../history/states/how-the-keju-selected-officials/#ch11 | how-the-keju-selected-officials |
 | 保住家庭语言，什么做法有证据 / Keeping a home language: what has evidence, and what is unknown | ../language/change/how-a-home-language-gets-lost/#ch10 | how-a-home-language-gets-lost |
 | 前沿：每秒多少比特，每字多少比特 / Frontier: bits per second, bits per character | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch7 | why-a-few-words-do-most-of-the-work |
+| 单一品种的风险与爱尔兰大饥荒 / Monoculture Risk and the Irish Potato Famine | ../history/economy/what-the-columbian-exchange-changed/#ch9 | what-the-columbian-exchange-changed |
 | 网络上的传播：门槛、枢纽和复杂传染 / Spreading on networks: thresholds, hubs and complex contagion | ../society/networks/how-small-choices-become-big-patterns/#ch6 | how-small-choices-become-big-patterns |
 | 彼得原理：最好的员工不一定是好经理 / The Peter principle: the best worker may not be the best manager | ../society/work/why-performance-ratings-go-wrong/#ch9 | why-performance-ratings-go-wrong |
 | 幽灵堵车 / Phantom traffic jams | ../society/cities/why-cities-grow/#ch9 | why-cities-grow |
@@ -4475,6 +4481,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 阿罗不可能定理 / Arrow's impossibility theorem | ../society/civics/same-votes-different-winner/#ch6 | same-votes-different-winner |
 | 在家上班以后的城市（2026） / Cities after working from home (2026) | ../society/cities/why-cities-grow/#ch10 | why-cities-grow |
 | 前沿：真实社交网络上的大规模实验 / Frontier: large-scale experiments on real social networks | ../society/networks/how-small-choices-become-big-patterns/#ch7 | how-small-choices-become-big-patterns |
+| 梅毒起源与小冰期：前沿与争论（2026） / Syphilis Origins and the Little Ice Age: Open Questions (2026) | ../history/economy/what-the-columbian-exchange-changed/#ch10 | what-the-columbian-exchange-changed |
 | 合作研究的前沿（2026） / The frontier of cooperation research (2026) | ../society/cooperation/why-strangers-cooperate/#ch10 | why-strangers-cooperate |
 | 错判率和法院研究的前沿 / Wrongful conviction rates and what is not known | ../society/law/how-courts-decide/#ch11 | how-courts-decide |
 | 前沿：AI 与古文字破译（2026 年 12 月） / Frontier: AI and decipherment (December 2026) | ../language/writing/how-lost-scripts-are-read/#ch10 | how-lost-scripts-are-read |
@@ -4897,7 +4904,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-437 个页面拥有 2127 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+438 个页面拥有 2134 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -8888,6 +8895,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 黑死病与农奴制：西欧瓦解，东欧加强 / The Black Death and Serfdom: Two Paths | `history/economy/what-the-black-death-changed/#ch8` |
 | 瘟疫与替罪羊 / Epidemics and Scapegoats | `history/economy/what-the-black-death-changed/#ch9` |
 | 古 DNA 与黑死病：前沿与争论（2026） / Ancient DNA and the Black Death: Open Questions (2026) | `history/economy/what-the-black-death-changed/#ch11` |
+
+### 哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界 / What Was the Columbian Exchange? Crops, Diseases and People After 1492
+
+`history/economy/what-the-columbian-exchange-changed/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 哥伦布大交换交换了什么 / What Was Exchanged in the Columbian Exchange | `history/economy/what-the-columbian-exchange-changed/#ch2` |
+| 为什么疾病主要传向美洲 / Why Diseases Mostly Went One Way | `history/economy/what-the-columbian-exchange-changed/#ch3` |
+| 1492 年以后美洲原住民死了多少人 / How Many Indigenous People Died After 1492 | `history/economy/what-the-columbian-exchange-changed/#ch4` |
+| 大西洋奴隶贸易 / The Atlantic Slave Trade | `history/economy/what-the-columbian-exchange-changed/#ch6` |
+| 美洲作物与人口增长 / American Crops and Population Growth | `history/economy/what-the-columbian-exchange-changed/#ch8` |
+| 单一品种的风险与爱尔兰大饥荒 / Monoculture Risk and the Irish Potato Famine | `history/economy/what-the-columbian-exchange-changed/#ch9` |
+| 梅毒起源与小冰期：前沿与争论（2026） / Syphilis Origins and the Little Ice Age: Open Questions (2026) | `history/economy/what-the-columbian-exchange-changed/#ch10` |
 
 ### 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming?
 

@@ -9,6 +9,7 @@ The Bass diffusion model: arriving alone or brought along
 BATNA and reservation price: your fallback and your limit
 Branching processes: fizzling on average, exploding now and then
 Burden of proof and the presumption of innocence
+What Was Exchanged in the Columbian Exchange
 Counting Religious Affiliation
 The critical path method and merge bias: why the path moves
 Tit for tat and direct reciprocity
@@ -54,6 +55,7 @@ The demographic-fiscal model (Turchin)
 The Domestication Syndrome
 The tempo effect: postponement lowers period fertility
 The First Coins
+Why Diseases Mostly Went One Way
 Bid shading: from second price to first price
 Why adults can't hear some foreign sounds
 Comparing Gini coefficients by country
@@ -86,6 +88,7 @@ Why bundling can earn more
 Calibration plateaus and multiple date ranges
 The rank-size rule for cities
 Debasement: More Coins from the Same Silver
+How Many Indigenous People Died After 1492
 Luck in hits: the parallel-worlds music experiment
 Duverger's tendency
 The Estates-General: voting by order or by head
@@ -116,6 +119,7 @@ Why common words are short: Zipf's law of abbreviation and efficient coding
 Hand-offs queue up: a day of work takes a week
 The yard-sale model: fair trades that concentrate wealth
 Floor prices for ads
+The Atlantic Slave Trade
 How Buddhism Took Root in China
 Character frequency and coverage: a few thousand characters cover a book
 Common law vs civil law
@@ -173,6 +177,7 @@ The keju and social mobility debate
 Language competition model: must one language win?
 Metrical substitution, and how metrists disagree
 Prepaying: shorten the term or lower the payment
+American Crops and Population Growth
 The Farming Ratchet
 How much pro-natal policies achieve
 From advertiser spend to page income
@@ -206,6 +211,7 @@ Hungry judges and judicial consistency
 The frontier of research on the keju (2026)
 Keeping a home language: what has evidence, and what is unknown
 Frontier: bits per second, bits per character
+Monoculture Risk and the Irish Potato Famine
 Spreading on networks: thresholds, hubs and complex contagion
 The Peter principle: the best worker may not be the best manager
 Phantom traffic jams
@@ -226,6 +232,7 @@ The true annual rate: IRR and flat-fee instalments
 Arrow's impossibility theorem
 Cities after working from home (2026)
 Frontier: large-scale experiments on real social networks
+Syphilis Origins and the Little Ice Age: Open Questions (2026)
 The frontier of cooperation research (2026)
 Wrongful conviction rates and what is not known
 Frontier: AI and decipherment (December 2026)

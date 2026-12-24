@@ -33,6 +33,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch2.limit",
+   "to": "what-the-columbian-exchange-changed",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch3.limit",
    "to": "what-caused-the-french-revolution",
    "anchor": "ch3"
@@ -111,6 +116,15 @@
     {
      "from": "ch10",
      "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "what-the-columbian-exchange-changed",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch2"
     }
    ]
   },

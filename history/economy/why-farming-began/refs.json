@@ -38,6 +38,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch4.limit",
+   "to": "what-the-columbian-exchange-changed",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch5.p3",
    "to": "energy-pyramid",
    "anchor": "step1"
@@ -118,6 +123,23 @@
     {
      "from": "ch1",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "what-the-columbian-exchange-changed",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch4"
+    },
+    {
+     "from": "ch3",
+     "to": "ch7"
+    },
+    {
+     "from": "ch7",
+     "to": "ch8"
     }
    ]
   },

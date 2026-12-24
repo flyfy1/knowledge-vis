@@ -452,6 +452,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-buildings-survive-earthquakes",
   "what-entanglement-is",
   "how-the-pyramids-were-built",
+  "what-the-columbian-exchange-changed",
   "scarcity-moves"
 ];
 
@@ -3130,6 +3131,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "黑死病死了多少人，怎么传开，怎么结束，是不是它终结了封建制度？用六个可以动手的模型，对照古 DNA、工资记录和各国档案，把定论和争论分开讲。", en: "How many people died in the Black Death, how it spread, how it ended, and whether it ended feudalism: six hands-on models set against DNA and wage records." },
     tags: [{ zh: "黑死病", en: "Black Death" }, { zh: "鼠疫", en: "plague" }, { zh: "中世纪", en: "Middle Ages" }, { zh: "劳工法", en: "Statute of Labourers" }, { zh: "农奴制", en: "serfdom" }, { zh: "古 DNA", en: "ancient DNA" }],
     category: "history", subtopic: "economy", stage: "senior", status: "live", path: "history/economy/what-the-black-death-changed/", created: "2026-12-23"
+  },
+  {
+    slug: "what-the-columbian-exchange-changed",
+    title: { zh: "哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界", en: "What Was the Columbian Exchange? Crops, Diseases and People After 1492" },
+    desc: { zh: "哥伦布大交换是什么，哪些作物、动物和疾病过了海？美洲原住民死了多少人，为什么数字差这么多，奴隶贸易、土豆和玉米又改变了什么？三个可以动手的模型。", en: "The Columbian Exchange explained: which foods, animals and diseases crossed the Atlantic after 1492, how many Indigenous people died, and what potatoes changed." },
+    tags: [{ zh: "哥伦布大交换", en: "Columbian Exchange" }, { zh: "地理大发现", en: "Age of Exploration" }, { zh: "美洲原住民", en: "Indigenous Americas" }, { zh: "大西洋奴隶贸易", en: "Atlantic slave trade" }, { zh: "土豆", en: "potato" }, { zh: "玉米", en: "maize" }],
+    category: "history", subtopic: "economy", stage: "senior", status: "live", path: "history/economy/what-the-columbian-exchange-changed/", created: "2026-12-24"
   },
   {
     slug: "why-farming-began",

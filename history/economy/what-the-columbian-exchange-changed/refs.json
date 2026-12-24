@@ -88,16 +88,66 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-spicy-is-not-a-taste",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-money-changed-shape",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "what-the-black-death-changed",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-farming-began",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-the-industrial-revolution-started-in-britain",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-dynasties-cycle",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
  "related": [
-  "why-farming-began",
-  "how-money-changed-shape",
   "public-health",
   "body-in-balance",
-  "what-the-black-death-changed",
   "numbers-lie",
-  "why-the-industrial-revolution-started-in-britain",
-  "why-dynasties-cycle",
   "how-we-know-what-causes-what",
   "food-web"
  ],

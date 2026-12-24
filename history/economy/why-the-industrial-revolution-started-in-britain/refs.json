@@ -58,6 +58,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch6.limit",
+   "to": "what-the-columbian-exchange-changed",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch7.p6",
    "to": "why-some-countries-got-rich",
    "anchor": "ch7"
@@ -89,6 +94,19 @@
     {
      "from": "ch10",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "what-the-columbian-exchange-changed",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch6"
+    },
+    {
+     "from": "ch7",
+     "to": "ch1"
     }
    ]
   },

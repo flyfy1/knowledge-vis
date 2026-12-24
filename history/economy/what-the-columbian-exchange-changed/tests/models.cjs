@@ -69,7 +69,7 @@ near('ch8 maize share of growth', 0.0462 / 0.2462, 0.1877, 0.0002); near('ch8 19
   const miss = [...app.matchAll(/\b[tu]\('([a-z0-9.]+)'[,)]/gi)].map(m => m[1]).filter(k => !k.endsWith('.')).filter(k => Z[k] == null && Z['u.' + k] == null);
   ok('every key app.js uses exists', miss.length === 0, miss.join());
   for (const [p, ks] of Object.entries(PJ.dynamicKeys)) for (const k of ks) ok(`dynamic key ${p}.${k}`, Z[p + '.' + k] != null);
-  ok('page.json: essay layout, not registered yet', PJ.layout === 'essay' && !('status' in PJ));
+  ok('page.json: essay layout, page is live', PJ.layout === 'essay' && PJ.status === 'live');
   const R = json(path.join(DIR, 'REGISTRY.json')), SR = json(path.join(ROOT, 'site-registry.json')), taken = new Map();
   ok('six concepts plus the frontier', R.concepts.length === 7);
   for (const l of ['zh', 'en']) ok(`registry title and description match ${l}`, md(l).includes(`# ${R.title[l]} {#hero}`) && md(l).includes(`desc: ${R.desc[l]}\n`));

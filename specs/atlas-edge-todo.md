@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3540 linked page pairs · 2239 covered by an atlas edge · 14 with no concept on one side · **1287 to do**.
+3559 linked page pairs · 2249 covered by an atlas edge · 14 with no concept on one side · **1296 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -3646,6 +3646,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-spicy-is-not-a-taste#ch8` → `what-makes-people-happy#ch5`: ? → hedonic-adaptation
 
+## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界 / What Was the Columbian Exchange? Crops, Diseases and People After 1492
+
+- `why-spicy-is-not-a-taste#ch8` → `what-the-columbian-exchange-changed#ch2`: ? → columbian-exchange
+
 ## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 
 - `why-spicy-is-not-a-taste#ch9` → `how-we-know-what-causes-what#ch1`: spicy-food-health-evidence → confounding-causal-diagram
@@ -3858,6 +3862,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-drugs-work#ch7` → `how-the-immune-system-decides#ch7`: antibiotics-vs-viruses-trials → ?
 
+## 货币的起源：从贝壳、金本位到今天的钱 / The History of Money: From Barter Myth to Gold Standard to Bank Money → 哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界 / What Was the Columbian Exchange? Crops, Diseases and People After 1492
+
+- `how-money-changed-shape#ch8` → `what-the-columbian-exchange-changed#ch2`: ? → columbian-exchange
+
 ## 货币的起源：从贝壳、金本位到今天的钱 / The History of Money: From Barter Myth to Gold Standard to Bank Money → 没有人管账，账本怎么对得上 / How a Blockchain Agrees
 
 - `how-money-changed-shape#ch10` → `how-a-blockchain-agrees`: money-history-frontier → ?
@@ -3893,6 +3901,30 @@ anchor; a link to the page top has no anchor).
 ## 黑死病是怎么传播、怎么结束的，改变了欧洲什么 / The Black Death: How It Spread, How It Ended and What It Changed → 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle
 
 - `what-the-black-death-changed#ch10` → `why-dynasties-cycle#ch7`
+
+## 哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界 / What Was the Columbian Exchange? Crops, Diseases and People After 1492 → 货币的起源：从贝壳、金本位到今天的钱 / The History of Money: From Barter Myth to Gold Standard to Bank Money
+
+- `what-the-columbian-exchange-changed#ch2` → `how-money-changed-shape#ch8`: columbian-exchange → ?
+
+## 哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界 / What Was the Columbian Exchange? Crops, Diseases and People After 1492 → 法国大革命的原因：债务、面包和一张选票 / What Caused the French Revolution? Debt, Bread and How Votes Were Counted
+
+- `what-the-columbian-exchange-changed#ch6` → `what-caused-the-french-revolution#ch9`: atlantic-slave-trade → revolution-historiography
+
+## 哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界 / What Was the Columbian Exchange? Crops, Diseases and People After 1492 → 人口为什么会变少、变老 / Why Populations Shrink and Age
+
+- `what-the-columbian-exchange-changed#ch7` → `why-fewer-babies#ch5`: ? → demographic-transition
+
+## 哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界 / What Was the Columbian Exchange? Crops, Diseases and People After 1492 → 辣为什么不是一种味道 / Why Spicy Is Not a Taste
+
+- `what-the-columbian-exchange-changed#ch8` → `why-spicy-is-not-a-taste#ch8`: new-world-crops-population → ?
+
+## 哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界 / What Was the Columbian Exchange? Crops, Diseases and People After 1492 → 创新扩散曲线：好发明为什么要几十年才普及 / The Technology Adoption Curve: Why Good Inventions Spread Slowly
+
+- `what-the-columbian-exchange-changed#ch8` → `why-inventions-spread-slowly`: new-world-crops-population → ?
+
+## 哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界 / What Was the Columbian Exchange? Crops, Diseases and People After 1492 → 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle
+
+- `what-the-columbian-exchange-changed#ch8` → `why-dynasties-cycle#ch2`: new-world-crops-population → demographic-fiscal-model
 
 ## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 核反应堆怎么做到既不灭也不炸 / How a Reactor Stays Critical
 
@@ -4009,6 +4041,10 @@ anchor; a link to the page top has no anchor).
 ## 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle → 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming?
 
 - `why-dynasties-cycle#ch2` → `why-farming-began#ch8`: demographic-fiscal-model → population-ratchet-farming
+
+## 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle → 哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界 / What Was the Columbian Exchange? Crops, Diseases and People After 1492
+
+- `why-dynasties-cycle#ch2` → `what-the-columbian-exchange-changed#ch8`: demographic-fiscal-model → new-world-crops-population
 
 ## 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle → 稀缺会搬家 / Scarcity Moves
 
