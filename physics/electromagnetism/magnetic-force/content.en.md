@@ -92,6 +92,8 @@ play1: "Play from t = 0"
 What to try: choose “Magnetic field” and play. The particle draws a circle and the cyan kinetic-energy line below stays flat. Then choose “Electric field” and play: the path bends into a parabola and the pink energy line climbs. Watch the angle in the readout: always 90° in the magnetic field, starting at 90° and shrinking in the electric field. Both traces stay on the chart for comparison. {#s1hint .hint i18n=text}
 
 ::: strings
+s1lgF: "arrow: force on the particle (magnetic or electric, as chosen)"
+s1lgV: "arrow: velocity v"
 s1readout: "{field}, t = {t}: speed {v}, kinetic energy {ke}; angle between force and velocity {ang}°; work done by the force so far {w} (change in kinetic energy {dke})."
 s1nameB: "Magnetic field"
 s1nameE: "Electric field"
@@ -206,7 +208,7 @@ Set v to the E/B in the readout and the path becomes straight. Go above and belo
 selOk: "the forces balance and it goes straight"
 selHigh: "too fast, the magnetic force is larger and it first bends up"
 selLow: "too slow, the electric force is larger and it first bends down"
-selRead: "The speed that passes straight is E/B = {vs}. Now v = {v}: {kind}. After 8 units sideways it is {y} off the straight line."
+selRead: "The speed that passes straight is E/B = {vs}. Now v = {v}: {kind}. On the way it strays up to {d} from the straight line."
 :::
 
 ## How does a mass spectrometer weigh atoms? {#step3 h2=h3t pre=1}
@@ -271,7 +273,7 @@ What to try: play with δ = 0 first. The path spirals outward lap by lap and the
 correct: "Right. T = 2πm/(qB): double the mass, double the period, half the cyclotron frequency. Keeping the books with the cyclotron’s default settings above, a deuteron is sped up at one crossing and slowed down at the next, and never gets past {peak} MeV (one crossing’s worth, eU). To accelerate deuterons, halve the frequency or double B."
 wrong: "Look again: which quantity ignores speed but depends on mass? With twice the mass, which way does the voltage point when the deuteron gets back to the gap?"
 s5progress: "Playing: crossing {k}/{n}, {e} MeV."
-s5readout: "f_c = {fc} MHz, gap voltage at {frf} MHz (δ = {d}%). {status}\nE_max = e²B²R²/(2m) = {emax} MeV; in step it takes {need} crossings. With these settings |δ| must stay within about {tol}% for extraction. By relativity a {emax} MeV proton is {g}% heavier, and its cyclotron period is {g}% longer."
+s5readout: "f_c = {fc} MHz, gap voltage at {frf} MHz (δ = {d}%). {status}\nE_max = e²B²R²/(2m) = {emax} MeV; in step it takes {need} crossings. With these settings |δ| must stay within about {tol}% for extraction. By relativity a proton of {emax} MeV is {g}% heavier, and its cyclotron period is {g}% longer."
 :::
 
 ## Common questions about the magnetic force {#step8 h2=h8t pre=1}
@@ -294,7 +296,7 @@ Yes. The forces on all the moving charges in the wire add up to F = BIL·sinθ, 
 
 What if the velocity is not perpendicular to the field? {#x8h5 .sub tag=h3 i18n=text}
 
-It follows a helix: the part of the velocity across the field makes it circle, and the part along the field carries it steadily forward. Charged particles spiral along the Earth’s field lines into the upper atmosphere this way and cause auroras (<a class="xlink" href="https://openstax.org/books/university-physics-volume-2/pages/11-3-motion-of-a-charged-particle-in-a-magnetic-field" rel="noopener">OpenStax</a>). {#x8p6 .explain}
+It follows a helix: the part of the velocity across the field makes it circle, and the part along the field carries it steadily forward. Charged particles from the Sun spiral along the Earth’s field lines into the upper atmosphere this way and cause auroras (<a class="xlink" href="https://openstax.org/books/university-physics-volume-2/pages/11-3-motion-of-a-charged-particle-in-a-magnetic-field" rel="noopener">OpenStax</a>). {#x8p6 .explain}
 
 How does the magnetic force differ from the electric force? {#x8h7 .sub tag=h3 i18n=text}
 

@@ -314,7 +314,7 @@ function draw6() {
   arrow(ctx, V.X(0), V.Y(0), V.X(0), V.Y(0) - 38 * v * B, C.orange); arrow(ctx, V.X(0), V.Y(0), V.X(0), V.Y(0) + 38 * Ef, C.pink);
   dot(ctx, V.X(0), V.Y(0), 5, C.text); dot(ctx, V.X(end.x), V.Y(end.y), 5, C.cyan);
   const d = v - Ef / B, kind = Math.abs(d) < 1e-9 ? 'selOk' : d > 0 ? 'selHigh' : 'selLow';
-  $('r6').textContent = t('selRead', { vs: (Ef / B).toFixed(2), v: v.toFixed(2), kind: t(kind), y: fmt(end.y, 2) });
+  $('r6').textContent = t('selRead', { vs: (Ef / B).toFixed(2), v: v.toFixed(2), kind: t(kind), d: Math.max(...path.map(p => Math.abs(p.y))).toFixed(2) });
 }
 
 function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); draw5(); draw6(); }
