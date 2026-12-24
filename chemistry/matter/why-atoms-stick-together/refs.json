@@ -33,9 +33,19 @@
    "anchor": null
   },
   {
+   "from": "ch5.p4",
+   "to": "which-way-reactions-go",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch5.p6",
    "to": "why-chips-are-hard",
    "anchor": "ch1"
+  },
+  {
+   "from": "ch5.p6",
+   "to": "how-a-solar-cell-works",
+   "anchor": null
   },
   {
    "from": "ch6.p1",
@@ -46,6 +56,11 @@
    "from": "ch7.p10",
    "to": "particles-states",
    "anchor": null
+  },
+  {
+   "from": "ch7.p14",
+   "to": "which-way-reactions-go",
+   "anchor": "ch10"
   },
   {
    "from": "ch8.p1",
@@ -95,6 +110,11 @@
   {
    "from": "ch11.links",
    "to": "why-batteries-hold-so-little",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "which-way-reactions-go",
    "anchor": null
   }
  ],
