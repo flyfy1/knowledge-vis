@@ -11,9 +11,9 @@ Progressive download added 2026-12-10. Yangyu: 「我希望它可以渐进式地
 | 0 | App shell: `/`, `/offline/`, manifest, icons, shared runtime (`site-nav.*`, `lesson-shell.*`, `site-nav-data.js`, …), the home's data (`pages.config.js`, `home-data.js`, `home-map.svg`), `offline-pages.json` (pages manifest + graph) and `offline-sync.mjs` | worker install, every release | measured at publication: `shellBytes` in the step's output (about 1.2 MB raw on 2026-12-10, see "Numbers") |
 | 1 | Every page the reader opens, **with its whole file list** from `offline-pages.json` (scripts, models, figures, other-language copy, images, the page's search fragment), not only what the first view loaded | on every visit, at once (no idle wait); pages over 3 MB in total (the atlas) keep only what the visit loaded and leave the rest to tier 2 | median page 0.1 MB |
 | 2 | Progressive prefetch driven by use: neighbours of read pages in the link graph, the offline search pack, then the rest of the categories the reader reads | idle time, online, not Save-Data, not 2g / cellular, under budget, one tab at a time | budget, default 200 MB and never above 50 % of the quota |
-| manual | `/offline/`: per category, "read + neighbours", or everything | button | the whole site about 100 MB |
+| manual | `/offline/`: one button, everything ("The pack") | button | see "The pack" |
 
-Tiers 1 and 2 and the manual downloads all run in `offline-sync.mjs` (page side). The worker keeps its job: route,
+Tiers 1 and 2 run in `offline-sync.mjs` (page side). The worker keeps its job: route,
 store, revalidate. Everything is fetched **through** the worker, which stores what passes, so there is one storage
 path and one cache layout.
 
@@ -45,7 +45,7 @@ first (so pages never revalidate 0.5 MB on each view and a page always sees the 
   set, `effectiveType` is not `slow-2g`/`2g`, and `connection.type` is not `cellular` (where the browser tells;
   iOS Safari and Firefox expose no `connection`, so there only Save-Data-free online state counts).
 - **Budget**: stop when `navigator.storage.estimate().usage` reaches min(limit, 50 % of `quota`). The limit is
-  chosen on `/offline/`: off / 50 / 200 (default) / 500 MB. Checked before each page.
+  200 MB; a limit chosen earlier, when `/offline/` had that setting, still counts. Checked before each page.
 - **Order** (each step only pages not yet complete; read pages most recent first; at most 60 recent reads):
   1. files of read pages that were deferred (pages over 3 MB);
   2. neighbours of read pages;
@@ -58,7 +58,7 @@ first (so pages never revalidate 0.5 MB on each view and a page always sees the 
 - **Rate**: 2 requests at a time; each waits for `requestIdleCallback` (2 s timeout); any scroll, key, pointer or
   touch pauses the queue for 4 s. `navigator.locks` (`kg-offline-auto`) keeps it to one tab.
 - **Language**: a reader on `/en/…` gets `/en/<route>` pages; shared files are the same either way (below).
-- **Persistent storage**: `navigator.storage.persist()` once the reader has read 3 pages, or on any manual download.
+- **Persistent storage**: `navigator.storage.persist()` once the reader has read 3 pages.
 - **Bookkeeping** in `localStorage['kg-offline']`: read pages (route, language, time), completed pages per release,
   the limit, whether persist was asked. "Clear offline data" clears it with the caches.
 
@@ -80,26 +80,27 @@ keeps one copy per path anyway. Byte counts are deduplicated by path.
 
 ## UI
 
-- `/offline/` (zh + en): online state and release; what is stored (pages, MB, persisted or not) and a row per
-  category (stored / total pages, MB, 「下载这一类 / Download」); 「下载读过的和相邻的 / Download what I've read +
-  neighbours」; 「保存全部 / Save all」; one progress bar with 「暂停 / Pause」 / 「继续 / Resume」; the automatic
-  download limit; the saved-page list (collapsed); 「清除离线数据 / Clear offline data」.
+- `/offline/` (zh + en, also at `/en/offline/`; reduced to one choice on 2026-12-24, because several download buttons
+  confused the owner): one sentence that neither login nor installing is needed, online state and release, the panel of
+  "The pack" (save everything, progress, pause, fill gaps, check again), the storage figure, one sentence on the quiet
+  saving of opened pages, the saved-page list (collapsed), 「清除离线数据 / Clear offline data」. No other download
+  button and no setting. Nothing a reader has stored was deleted by this.
+- **Ways in** (2026-12-24): the home page has a line under the search box, 「存到本机，没网也能看 / Save for offline」,
+  of fixed height, whose words `offline-pack.mjs` changes to the state (percent, 「已全部存好 ✓」); every page has the
+  same line in the site menu (behind the logo, `family-bar.js`), with and without a login; the account menu has 「离线阅读」.
+  No pop-up.
 - Essay pages: a small pill 「已可离线阅读 / Available offline」 bottom-left (72 px up, above the chapter rail button) for 4 s, only when the page has just
   become complete offline (never again for the same page, nothing when it was already stored).
 - Search: the home and the site-nav search modal drop a result whose Pagefind fragment cannot load instead of
   dropping the whole list, and offline they try the top 40 results instead of 10 (to find stored pages). Offline, with the search pack stored, search works over every stored page.
-- Hooks for tests: `window.KGOffline` (`stats()`, `idle()`, `download()`, `state()`).
+- Hooks for tests: `window.KGOffline` (`stats()`, `idle()`, `state()`).
 
 ## What a reader gets
 
 - **Open once, works offline.** Every page opened on knowledge.integ.life is kept in that browser (page, scripts,
   styles, figures), so it opens and stays interactive without a network. The very first visit counts too.
 - **Grows with reading** (2026-12-10): related pages download in idle time, see "Tiers".
-- **Save all / by category / read + neighbours.** `/offline/` (linked from the index header: 「离线阅读」) has
-  buttons 「保存全部 N 页（约 X MB）」 (810 pages + search pack, about 108 MB on 2026-12-10; 720 pages, 90 MB on
-  2026-12-08), one per category, and one for what was read plus neighbours. There is progress, Pause / Resume, Stop,
-  and pressing again resumes (stored files are skipped). It asks for persistent storage and warns if the browser
-  quota is too small.
+- **Save everything.** One button on `/offline/`, see "The pack".
 - **Install.** The site has a web app manifest and icons, so Chrome/Edge/Android offer “Install app” and iOS
   “Add to Home Screen”. The installed app starts at `/?utm_source=pwa&utm_medium=installed` (GA sees installs).
 - **Offline fallback.** An unsaved page opened offline shows `/offline/` with 「这一页还没有保存」 and the list
@@ -114,11 +115,11 @@ keeps one copy per path anyway. Byte counts are deduplicated by path.
 | `sw.mjs` | The service worker (classic script; `.mjs` only for caching, see below). |
 | `manifest.webmanifest` | Name, colours, `start_url`, icons (192, 512, maskable 512, SVG), `/offline/` shortcut. |
 | `icons/icon-*.png` | Rendered from `favicon.svg` (maskable: logo at 72 % on the `#0a0e14` background). |
-| `offline/index.html` | Offline page and fallback (`noindex`, so not in the sitemap and no site-meta tags); stats, downloads, limit. |
-| `offline-sync.mjs` | Page side: tier 1 and 2, manual downloads, stats, the pill (`window.KGOffline`). Classic script, `.mjs` for the same Cloudflare reason as the worker. |
+| `offline/index.html` | Offline page and fallback (`noindex`, so not in the sitemap and no site-meta tags). |
+| `offline-sync.mjs` | Page side: tier 1 and 2, storage figure, clearing, the pill (`window.KGOffline`). Classic script, `.mjs` for the same Cloudflare reason as the worker. |
 | `scripts/inject-offline.cjs` | Publication step, below. |
 | `tests/offline.cjs` | Manifest, publication step (graph, categories, fragments, search pack), worker routing in a VM with fake caches, `offline-sync.mjs` rules (connection, budget, plan order). Run by `deploy-pi.py`. |
-| `tests/offline-browser.cjs` | Real Chrome: home, two essays, tier 2, a third (English) and fourth read, a category download, then offline: essays and their labs, a prefetched neighbour, `/offline/` stats, offline search, fallback; update flow. Prints the numbers. |
+| `tests/offline-browser.cjs` | Real Chrome: home, two essays, tier 2, a third (English) and fourth read, then offline: essays and their labs, a prefetched neighbour, `/offline/`, offline search, fallback; update flow. Prints the numbers. |
 
 ## Publication step
 

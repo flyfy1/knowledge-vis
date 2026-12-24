@@ -78,3 +78,10 @@ adrenaline half-life "a few minutes".
 Status 2026-12-23 (registrar): registered as psychology/emotion, stage senior. All 7 proposed links added, with atlas types and directions
 chosen from the chapters (ref/seeAlso are not atlas edge types). Back-links added on body-in-balance (ch4), what-makes-people-happy (ch6),
 why-we-choose-badly (ch7), how-we-know-what-causes-what (ch1), what-exercise-changes (ch8) and why-children-melt-down (ch4).
+
+## Safety reading, 2026-12-24
+
+No doctor has reviewed this page. The first screen now says so in both languages (key `hero.nodoc`, the same sentence on every medical page).
+- Emergency numbers: 911, 999, 112 (digital-strategy.ec.europa.eu/en/policies/112, updated 23 November 2026), 120. All opened on 2026-12-24.
+- Crisis lines: 12356 (news.cn, 8 May 2025: in use in all 31 provinces since 1 May 2025; beijing.gov.cn, 26 December 2024: at least 18 hours a day; no later national statement of the hours was found), 988 by call or text (nimh.nih.gov/health/find-help), 116 123 at any hour (samaritans.org) and 111 (nhs.uk, help for suicidal thoughts).
+- Chapter 11 emergency list: cdc.gov heart attack (24 October 2024) and stroke signs (15 December 2026), nhs.uk chest pain and shortness of breath, medlineplus.gov/ency/article/000195.htm.

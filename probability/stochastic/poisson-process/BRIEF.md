@@ -78,3 +78,28 @@ Not borrowed: the call-log, bus-stop and changing-rate simulations. They would d
 ## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
 
 One wording: 37% is “a little over a third”. Recomputed and unchanged: 6.25 minutes, 20 minutes, variance 14 and ratio 2.8, remaining wait 0.5 minute for evenly spread gaps.
+
+## 2026-12-24 what the edition merge had dropped (Claude Code, claude-opus-5-6; self-check only)
+
+The retired edition (`variants/claude-code/poisson-process/` at a1ba43d2c) was compared with this page again. This replaces the "Not borrowed" line of 2026-12-23.
+
+| Loss | Outcome |
+|---|---|
+| Lab: bus stop | restored at the end of step 3, with the guess before it; the explanation comes after the lab |
+| Lab: changing rate | restored in step 5 before the recap; pooled numbers in the paragraph under it |
+| Its strip of day 1 calls and "another 500 days" button | left out: the bars already show the counts, and one set of 500 days makes the point |
+| Lab: slicing time | restored in step 2, where the Poisson formula first appears |
+| Its chart of total-variation distance | left out: the largest difference between a bar and its dot says the same without a new term |
+| Lab: uniform gaps | restored as a second button on the step 3 lab; not called "even", because step 5 uses that for nearly equal gaps |
+| Its chart of mean remaining wait against time waited | left out: the readout gives that mean for every slider position |
+| Text: which stream an event came from | restored in `s4d` |
+| Text: real causes of departure | restored in `modelText` |
+| Text: insurance claims as Poisson | restored in `s2e`; the link says what Risk Pooling step 1 shows, because that page never mentions Poisson |
+| Weaker: `s0a` and `s0e` both defined the process | definition cut from `s0e` |
+| Weaker: table names distributions before they are explained | `s0a` now says which step explains which row |
+
+- Old error on this page: with λ = 3 and s = 4 no sample was left and the step 3 readout printed NaN. With fewer than 30 samples left it now says there are too few for an average. Small shares no longer round to 0.
+- Old error not copied: a window that ran past closing time was shortened without a word. The start slider now stops early enough.
+- `fa3`, `fa4` and `fa5` point to the labs instead of repeating them.
+- Source: claims arriving as a Poisson process is the classical model of ruin theory (en.wikipedia.org/wiki/Ruin_theory, opened).
+- New: `model.js` and `tests/core.cjs`.

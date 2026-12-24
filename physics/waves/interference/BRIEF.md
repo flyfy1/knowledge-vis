@@ -52,3 +52,13 @@ Not borrowed: the amplitude map, the detector line and the unequal-frequency ani
 
 The loudspeaker example now says that the two play in step; otherwise the centre need not be loud. Recomputed and unchanged: x₁ = 2.594 m (path difference exactly 0.5 m), λ estimate 0.52 m.
 tests/phase-core.cjs no longer needs commit 2fdb47b2, which clones of main do not have. The original displacement functions are copied into the test from that commit (read on GitHub); besides the text comparison, all 23,040 displacement values are now compared with them. The fixed graph size 39/51/14 became a lower bound, because the graph has grown.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+| Loss or fault | Now |
+|---|---|
+| Two slightly different frequencies: the bands sweep, P swells and fades | restored in step 2 (spread.js) |
+| Distance between the sources, with a count of the lines | the same map |
+| Why the path difference decides | restored in step 1 |
+| The wave formula y = A sin(2πt/T − 2πr/λ) | left out: the sine page covers it, and no figure here needs it |
+| Interference defined twice; λ and A used in the table before they were explained | one definition; both explained under the table |

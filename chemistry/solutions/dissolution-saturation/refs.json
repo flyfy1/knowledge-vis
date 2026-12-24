@@ -24,6 +24,15 @@
    ]
   },
   {
+   "from": "carbon-cycle",
+   "links": [
+    {
+     "from": "step3",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "how-coffee-and-tea-extract",
    "links": [
     {

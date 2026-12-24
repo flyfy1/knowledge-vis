@@ -287,7 +287,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.sub": "线性代数",
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../../calculus/the-best-under-constraints/#ch1\">该文第 1 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
-  "site.bl.2": "<a href=\"../linear-transform/\">二维线性变换 · 矩阵如何挪动平面</a>：<a href=\"../linear-transform/#step6\">该课第 6 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.2": "<a href=\"../linear-transform/\">线性变换（线性映射）：矩阵、行列式与算例</a>：<a href=\"../linear-transform/#step6\">该课第 6 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.3": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch2\">该文第 2 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/eigenvectors/\">特征值与特征向量 · 矩阵不转的那些方向</a>",

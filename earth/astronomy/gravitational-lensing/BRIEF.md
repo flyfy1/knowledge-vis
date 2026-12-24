@@ -40,3 +40,15 @@ Examples 1 to 3 and the solar focal distance recomputed and confirmed. Fixed: st
 ## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
 
 Step 4 at beta = rho joined the two crescents with a straight line through the lens. The outline is now sampled more densely near the axis, lifts the pen at the point on the axis and draws the Einstein ring there; the readout names the case.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with both old editions (a1ba43d2c).
+
+| Loss or fault | Now |
+|---|---|
+| Question about the inner image | restored after the step 1 figure |
+| Where the lens equation comes from | restored in step 1 |
+| Infinite magnification, meaning of t_E, signs of a lensing event, length of the arcs | restored in steps 1, 3 and 4 |
+| Example 2 used step 5 before it comes | the example now gives the formula itself |
+| The 1919 eclipse told twice | kept once, in example 1 |

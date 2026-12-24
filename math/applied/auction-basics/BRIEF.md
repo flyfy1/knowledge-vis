@@ -27,3 +27,15 @@ Kept from the earlier lesson: the four formats side by side, now a table with on
 New: Vickrey first, because that is what people search; a payoff table for a value of 60; eBay, Google Ad Manager and the New Zealand spectrum sale; questions.
 Anchors: 0 first price, 1 second price, 2 revenue, 3 clocks, 4 four types, 5 winner's curse, 6 summary, 7 questions. Shown in the order 1, 4, 0, 2, 3, 5, 7, 6 without step numbers. Ids in app.js keep the numbers of the old edition.
 Sources opened: McAfee, Introduction to Economic Analysis 20.4 (dominant strategy, New Zealand 110 against 11 million), eBay help on automatic bidding, Google's 2019 post on first-price auctions. Not opened: a source for the reasons why Vickrey auctions are rare; the page gives the usual textbook arguments.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with both old editions (a1ba43d2c).
+
+| Loss or fault | Now |
+|---|---|
+| First price with a known rival bid | restored at the start of #step0, with the best reply in the readout (the earlier note that the payoff table replaces it was wrong: that table is second-price) |
+| Why half the value is still best when the rival also shades | restored after the lab |
+| Quiz used the numbers of the table above it | now value 40, bid 65 |
+| Equilibrium bid used before it is explained | reworded, with a link; the word is explained where it first stands |
+| Same sentence in the opening and in the lab text | second copy cut |

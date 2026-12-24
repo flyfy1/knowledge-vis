@@ -27,3 +27,15 @@ New: a direct answer and the Sun worked out, a table from the cosmic microwave b
 Changed: a lamp filament is less like a blackbody than the old text said; the slider now stops exactly on 5772 K and 9940 K when a button sets them; "every second" next to W/m² removed.
 Anchors 0 to 6 unchanged; 7 table, 8 questions.
 Sources opened: OpenStax University Physics 3, 6.1; Wikipedia: Ultraviolet catastrophe, Cosmic microwave background, Sun, Sirius.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with the earlier lesson at this address (0c43b0a30) and the retired edition.
+
+| Loss or fault | Now |
+|---|---|
+| Why the net loss, not the emission, cools a body | explained after the law |
+| Constants in the worked example without names | named |
+| Blackbody defined twice; quiz answered above it | defined once; hint before the quiz |
+| Link to quantum basics | restored |
+| How much brighter a hotter body looks | one sentence: visible power grows 8.2 × 10⁷ times from 1000 K to 5772 K (computed) |

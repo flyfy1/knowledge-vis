@@ -79,7 +79,7 @@
   // A drawing = the molecule plus a choice of which leaf-to-leaf path is drawn as the horizontal chain, and mirroring.
   function drawing(g, r) { const L = leaves(g), a = L[Math.floor(r() * L.length)]; let b = a; while (b === a && L.length > 1) b = L[Math.floor(r() * L.length)]; const path = pathBetween(g, a, b), bend = path.length >= 4 && r() < 0.6 ? 1 + Math.floor(r() * (path.length - 2)) : -1;
     return { g, path, bend, flipX: r() < 0.5, flipY: r() < 0.5 }; }
-  function question(n, k, seed = 2026) {
+  function question(n, k, seed = n === 6 ? 2029 : 2026) { // the seeds give about as many "same" as "different"
     const r = rng(seed * 1000 + n * 100 + k), S = skeletons(n), i = Math.floor(r() * S.length);
     const same = r() < 0.5 || S.length === 1; let j = i; if (!same) while (j === i) j = Math.floor(r() * S.length);
     // What the eye sees: which atoms form the horizontal chain and where it bends (mirror images count as the same look).

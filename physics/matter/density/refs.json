@@ -48,6 +48,15 @@
    ]
   },
   {
+   "from": "plate-tectonics",
+   "links": [
+    {
+     "from": "step5",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "why-bridges-stand",
    "links": [
     {
@@ -66,6 +75,10 @@
     {
      "from": "step5",
      "to": "step3"
+    },
+    {
+     "from": "step5",
+     "to": "step4"
     }
    ]
   },

@@ -47,3 +47,12 @@ Fire safety, checked against sources opened today: US Fire Administration pictog
 Corrected: the English page did not say that Class C means burning gas in Europe and China, which makes the US advice "Class C for electrical" dangerous elsewhere (now a table of classes by country); dry chemical works mainly by breaking the chain reaction, not by removing oxygen; quiz and table gave lid and burner in opposite orders; the lid must stay on until the pan is cold; "bigger than a wastebasket" was not what OSHA says; services disagree on tackling a pan fire, now said.
 Also corrected: copper at 20 °C was called hot; oxygen under a lid was "used up" (the page itself shows it is not); Chinese "多了 n³ 倍" for n³ times; "1 pieces".
 Recomputed without a difference: the 3.3 s match, 388 °C, 16% line, burn-out times, ignition points against the Engineering Toolbox table.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+| Loss or fault | Now |
+|---|---|
+| Choose a fire and a way to fight it | restored in step 3 (fires.js), with the outcomes rewritten. The old lab called CO2 on burning oil and on a campfire a success; OSHA warns against CO2 on fryer fires, and embers reignite |
+| Definition of burning | restored in step 0 |
+| Fire class letters and "chain reaction" before they were explained | the table now says what the label must cover |
+| Ignition-point heater, ventilation slider | covered by the phosphorus lab and the oxygen switch |

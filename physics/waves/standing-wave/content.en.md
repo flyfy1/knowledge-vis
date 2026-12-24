@@ -6,7 +6,7 @@ lang: en
 back: "← Knowledge Index"
 navLabel: "Standing wave steps"
 pageTitle: "Standing Waves"
-tagline: "Two identical waves run into each other and the shape stops travelling. It rises and falls in place: some points never move, others swing the most. Fix the ends and only a ladder of whole-number patterns remains, which is where the notes of strings and pipes come from."
+tagline: "Two identical waves run into each other and the shape stops travelling. Fix the ends and only a ladder of whole-number patterns remains, which is where the notes of strings and pipes come from."
 foot: "Standing Waves · Built with Claude Code (written by claude-opus-5-5, merged and revised by claude-opus-5-6)"
 docTitle: "Standing Waves: Nodes, Antinodes, Equations and Examples"
 category: "Physics & Circuits"
@@ -17,7 +17,7 @@ pause: "❚❚ Pause"
 kindNode: "P is on a node: right now y₁ = {y1} cm and y₂ = {y2} cm, equal and opposite — at every instant — so the sum stays 0. "
 kindAnti: "P is on an antinode: its amplitude is the maximum, 2A = 2 cm. "
 kindBetween: "P is between a node and an antinode. "
-phSame: "It moves in step with the antinode at x = 0: top together, bottom together (an even number of nodes lies between them)."
+phSame: "It moves in step with the antinode at x = 0: top together, bottom together (an even number of nodes, or none, lies between them)."
 phOpp: "It moves opposite to the antinode at x = 0: one is at the top while the other is at the bottom (an odd number of nodes lies between them)."
 phNone: "A node does not vibrate, so it has no rhythm to compare."
 modeN: "n = {n}"
@@ -49,7 +49,7 @@ viewBoth: "Both, added"
 tSlider: "Time t (s)"
 :::
 
-What to watch: press “Right-moving only” and play — the cyan triangle runs right and the stripes below lean one way. Switch to “Left-moving only” and they lean the other way. Then “Both, added”: the white peaks stop drifting and just grow, shrink and flip below the line. A pattern whose shape does not travel, with every point vibrating in place, is a **standing wave**. Pause and drag “Time t” to step through frame by frame. {#s0hint .hint}
+What to watch: press “Right-moving only” and play — the cyan triangle runs right and the stripes below lean one way. Switch to “Left-moving only” and they lean the other way. Then “Both, added”: the white peaks stop drifting and just grow, shrink and flip below the line. That is the standing wave. Pause and drag “Time t” to step through frame by frame. {#s0hint .hint}
 
 Examples of standing waves {#exh .sub tag=h3 i18n=text}
 
@@ -74,7 +74,7 @@ ex5b: "The water surface"
 ex5c: "Reflection between the sides; in a lake it is called a seiche"
 :::
 
-A microwave oven usually runs at 2.45 GHz, so its wavelength is about 3 × 10⁸ ÷ 2.45 × 10⁹ ≈ 12.2 cm and the hot spots are roughly 6 cm apart. Take out the turntable, warm a plate of chocolate, measure between the melted spots, and you get a rough value for the speed of light (method in <a class="xlink" href="https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo49/demo49.html" rel="noopener">a TU Delft demonstration</a>). Waves in the oven bounce in every direction, so real spacings vary. {#exp .explain}
+A microwave oven usually runs at 2.45 GHz, so its wavelength is about 3 × 10⁸ ÷ 2.45 × 10⁹ ≈ 12.2 cm and the hot spots are roughly 6 cm apart. Take out the turntable, warm a plate of chocolate, measure between the melted spots, and you get a rough value for the speed of light (done with papadums in <a class="xlink" href="https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo49/demo49.html" rel="noopener">a TU Delft demonstration</a>). Waves in the oven bounce in every direction, so real spacings vary. {#exp .explain}
 
 ::: strings
 c0a: "The rope now (cm up, m across)"
@@ -110,7 +110,7 @@ toAnti: "Move P to the nearest antinode"
 envToggle: "Show envelope"
 :::
 
-What to watch: keep λ fixed and drag P slowly. The height of the cyan curve below follows the envelope’s height at P. Put P on a node and the curve flattens to a line; every time P crosses a node, cyan and grey switch from together to opposite. Then drag λ: all nodes and antinodes slide in proportion, and neighbouring nodes stay exactly λ/2 apart. Apart from the nodes, every point reaches its top at the same moment — they just reach different heights. {#s1hint .hint i18n=text}
+What to watch: keep λ fixed and drag P slowly. The height of the cyan curve below follows the envelope’s height at P. Put P on a node and the curve flattens to a line; every time P crosses a node, cyan and grey switch from together to opposite. Then drag λ: all nodes and antinodes slide in proportion, and neighbouring nodes stay exactly λ/2 apart. Apart from the nodes, all points reach their top or bottom at the same moment — they just swing by different amounts. {#s1hint .hint i18n=text}
 
 Standing wave equations {#eqh .sub tag=h3 i18n=text}
 
@@ -156,6 +156,7 @@ A guitar string is fixed at both ends, so the ends never move. Which wavelengths
 ::: html step2-2
 s2lgE: "Envelope for this λ"
 s2lgS: "Shape now (dashed = a shape that cannot fit)"
+s2lgFit: "Green = this wavelength fits"
 s2lgBad: "Red bar = swing demanded at the right end"
 s2lgDot: "Wavelengths tried"
 LSlider: "String length L (m)"
@@ -269,7 +270,7 @@ c4a: "Settled string (slowed; amplification up)"
 c4b: "Amplification vs push frequency (Hz, log, schematic)"
 s4readout: "{prog}f = {f} Hz · amplification {g} (schematic model) · nearest natural frequency f{n} = {fn} Hz, {df} Hz away · the shape now matches mode {m} with similarity {like} (1 = identical). {note}"
 s4hit: "Landed on rung {n} (f is within this peak’s half-width ζ·fₙ = {hw} Hz): resonance — the string swings hard in the shape of mode {n}."
-s4miss: "Between rungs (further than the half-width ζ·fₙ = {hw} Hz from the nearest peak): the vibration stays far smaller than on a peak."
+s4miss: "Off the rungs (further than the half-width ζ·fₙ = {hw} Hz from the nearest peak): the vibration is smaller than on the peak, and well away from it far smaller."
 s4prog: "Sweeping {c}/{N} · "
 q4ok: "Right. f₁ = v/(2L); halving L multiplies f₁ by {r}: {f0} Hz → {f1} Hz, one octave higher."
 q4no: "Back to step 3: f₁ = v/(2L) has L in the denominator. Does a shorter L make f₁ bigger or smaller?"
@@ -307,14 +308,14 @@ q4c: "4 ×"
 ## Common questions about standing waves {#step7 h2=s7t}
 
 ::: strings
-nav7: "7 Q&A"
+nav7: "6 Q&A"
 :::
 
 Questions {#s7k .step-kicker i18n=text}
 
 How does a standing wave differ from a travelling wave? {#fq1 .sub tag=h3 i18n=text}
 
-In a travelling wave the crests move along, every point has the same amplitude, the points peak one after another, and energy is carried along. In a standing wave the crests stay put, amplitudes differ from point to point, all points except the nodes peak together, and the energy carried by the two opposite waves cancels, so there is no net flow. {#fa1 .explain}
+In a travelling wave the crests move along, every point has the same amplitude, the points peak one after another, and energy is carried along. In a standing wave the crests stay put, amplitudes differ from point to point, all points except the nodes reach their largest displacement together, up or down, and the energy carried by the two opposite waves cancels, so there is no net flow. {#fa1 .explain}
 
 Do nodes stay still because no wave reaches them? {#fq2 .sub tag=h3 i18n=text}
 
@@ -335,11 +336,11 @@ No, only two matching waves going opposite ways, for example two people shaking 
 ## Summary {#step6 h2=s6t pre=1}
 
 ::: strings
-nav6: "6 Wrap-up"
+nav6: "7 Wrap-up"
 :::
 
 ::: html step6-1
-s6k: "STEP 6 · WRAP-UP"
+s6k: "STEP 7 · WRAP-UP"
 :::
 
 ::: html step6-2

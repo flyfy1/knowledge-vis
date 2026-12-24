@@ -21,11 +21,12 @@ ok(M.zygoteCount(46, 6, false) === 2944, '46 × 64');
 const n = 3;
 const mei = [...Array(M.STAGES.meiosis).keys()].map(s => M.counts('meiosis', s, n));
 const mit = [...Array(M.STAGES.mitosis).keys()].map(s => M.counts('mitosis', s, n));
-ok(mei.map(c => c.chr).join() === '6,6,6,6,6,3,3,3', 'meiosis chromosomes: halves only at stage 5');
-ok(mei.map(c => c.dna).join() === '6,12,12,12,12,6,6,3', 'meiosis DNA: doubles at 1, halves at 5 and 7');
+for (const o of [[true, false, true], [false, false, false]]) { ok(M.kindsOf(M.meiosis(3, o, [0.4, 0.5, 0.6]).gametes) === 4, 'crossing over: four kinds'); ok(M.kindsOf(M.meiosis(3, o, [null, null, null]).gametes) === 2, 'no crossing over: two kinds'); }
+ok(mei.map(c => c.chr).join() === '6,6,6,6,6,3,3,6,3', 'meiosis chromosomes: halves at stage 5, doubles for a moment in anaphase II');
+ok(mei.map(c => c.dna).join() === '6,12,12,12,12,6,6,6,3', 'meiosis DNA: doubles at 1, halves at 5 and 8');
 ok(mit.map(c => c.chr).join() === '6,6,6,6,12,6', 'mitosis chromosomes: doubles at anaphase then back to 6');
 ok(mit.map(c => c.dna).join() === '6,12,12,12,12,6', 'mitosis DNA');
-ok(mei[7].cells === 4 && mit[5].cells === 2, 'cell counts');
+ok(mei[8].cells === 4 && mit[5].cells === 2, 'cell counts');
 // conservation: total DNA molecules across cells after S = 4n
 ok(mei.slice(1).every(c => c.cells * c.dna === 12) && mit.slice(1).every(c => c.cells * c.dna === 12), 'total DNA conserved after S');
 const r = M.rng(5);
@@ -118,8 +119,8 @@ for (let i = 0; i <= 8; i++) ok(html.includes(`id="step${i}"`) && html.includes(
 { const f = fs.readdirSync(path.join(dir, 'figures')).map(x => fs.readFileSync(path.join(dir, 'figures', x), 'utf8')).find(x => x.includes('<td>92</td>'));
   const rows = [...f.matchAll(/<td>(\d)<\/td><td>(\d+)<\/td><td>(\d+)<\/td><\/tr>/g)].map(r => r.slice(1).map(Number)); ok(rows.length === 8, 'eight stages');
   // after S, prophase I, metaphase I, anaphase I, after I, metaphase II, (anaphase II), gametes
-  [1, 2, 3, 4, 5, 6].forEach((s, i) => { const c = M.counts('meiosis', s, 23); ok(rows[i].join() === [c.cells, c.chr, c.dna].join(), 'row ' + i); });
-  ok(rows[6].join() === '2,46,46', 'anaphase II: separated chromatids count as chromosomes'); { const c = M.counts('meiosis', 7, 23); ok(rows[7].join() === [c.cells, c.chr, c.dna].join(), 'gametes'); }
+  [1, 2, 3, 4, 5, 6, 7].forEach((s, i) => { const c = M.counts('meiosis', s, 23); ok(rows[i].join() === [c.cells, c.chr, c.dna].join(), 'row ' + i); });
+  ok(rows[6].join() === '2,46,46', 'anaphase II: separated chromatids count as chromosomes'); { const c = M.counts('meiosis', 8, 23); ok(rows[7].join() === [c.cells, c.chr, c.dna].join(), 'gametes'); }
   ok(rows.every(r => r[0] * r[2] === 92), 'DNA conserved'); }
 near(M.nTypes(23) ** 2 / 1e12, 70, 0.5, '70 trillion'); ok(M.zygoteCount(46, 1, false) === 92 && M.zygoteCount(46, 2, false) === 184, '92, 184');
 

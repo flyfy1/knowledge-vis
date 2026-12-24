@@ -43,17 +43,7 @@
    "anchor": "c1"
   }
  ],
- "backlinks": [
-  {
-   "from": "what-blood-pressure-means",
-   "links": [
-    {
-     "from": "ch9",
-     "to": "ch9"
-    }
-   ]
-  }
- ],
+ "backlinks": [],
  "related": [
   "body-in-balance",
   "thermodynamics",

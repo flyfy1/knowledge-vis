@@ -4,13 +4,13 @@
  "refs": [
   {
    "from": "s0e",
-   "to": "how-science-decides",
-   "anchor": "ch4"
-  },
-  {
-   "from": "s0e",
    "to": "how-gravity-bends-time",
    "anchor": "ch8"
+  },
+  {
+   "from": "s6b",
+   "to": "how-science-decides",
+   "anchor": "ch4"
   },
   {
    "from": "a1",

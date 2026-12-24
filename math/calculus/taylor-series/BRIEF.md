@@ -66,3 +66,17 @@ New: a direct answer, sin 0.5 worked out with its error bound, a table of seven 
 Changed: the text no longer says "left" and "right" plot, because the plots stand one above the other on phones; degrees in the readouts are real superscripts and subscripts.
 Anchors: 0 term by term, 1 common series, 2 radius of convergence, 3 coefficients, 4 computing, 5 against Fourier, 6 error bound, 7 order of the error, 8 questions, 9 summary. Ids in app.js keep the numbers of the old edition.
 Sources opened: OpenStax Calculus 2, 6.3 and 6.4.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with the earlier lesson at this address (0c43b0a30) and the retired edition.
+
+| Loss or fault | Now |
+|---|---|
+| Taylor against Fourier | restored as a lab in step 5 |
+| Choosing a function and the centre; error curve on a log scale | restored as one lab in step 2 |
+| Value of the polynomial at a point | restored in the readout of step 0 (x = 1.5) |
+| Quiz answered just above it | a new question about another centre, after the hint |
+| "Converges" and k! used before they are explained | explained at first use |
+| Link to exponents and logarithms | restored |
+| Coefficient bars with a cut-off degree; bars for eˣ from −3 to 3 | covered by steps 3 and 4 |

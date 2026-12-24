@@ -96,9 +96,11 @@ for (const h of new Set(hrefs)) {
 for (let i = 0; i <= 7; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
 
 // ---- table and worked examples added at this address ----
-{ const f = fs.readdirSync(path.join(dir, 'figures')).map(x => fs.readFileSync(path.join(dir, 'figures', x), 'utf8')).find(x => x.includes('ρ<sub>1</sub>'));
+{ const f = fs.readdirSync(path.join(dir, 'figures')).map(x => fs.readFileSync(path.join(dir, 'figures', x), 'utf8')).find(x => x.includes('x3t2r0b'));
   const rows = [...f.matchAll(/<tr><td data-i18n="[^"]+"><\/td><td>([\d.]+)<\/td><td>([\d.]+)<\/td><td data-i18n="([^"]+)"/g)]; ok(rows.length === 6, 'six pairs');
   for (const r of rows) for (const l of ['zh', 'en']) { const x = +r[1] / +r[2], s = STRINGS[l][r[3]]; if (x > 1) ok(/沉$|sinks/.test(s), 'sinks'); else ok(s.includes(Math.round(x * 100) + '%'), s + ' vs ' + x); } }
+for (const k of Object.keys(M.MATS)) for (let q = 1; q <= 10; q++) { const o = M.overflow(k, 200, 1, q / 10); near(o.W - o.reading, o.spilledWeight, 1e-12, 'partly under: loss of reading = weight of the water'); near(o.spilledMass, 20 * q, 1e-9, 'only the part under water counts'); }
+ok(M.faces(20, M.LIQ.brine).Fbot < 6, 'forces fit the axis in brine');
 near(M.lowered(10).Fb, 1.96, 0.001, 'example buoyancy'); near(M.lowered(10).reading, 3.33, 0.005, 'example reading'); near(1.2 * M.G, 12, 0.3, 'balloon');
 
 console.log(`PASS buoyancy-archimedes core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);

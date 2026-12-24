@@ -33,3 +33,13 @@ Source opened: Pishro-Nik, Introduction to Probability, 11.2.1 and 11.2.6 (defin
 Read: both languages against each other and against the model, and every readout of every control on the live site at 1280 and 390 px (no console errors, no overflow; the same text at both widths).
 Corrected: the Chinese text called every example a simplification, but snakes and ladders is exactly a Markov chain; "starting at Metro Metro 31%"; "1 days walked"; a hyphen for a minus sign.
 Recomputed without a difference: 13/42, 17/42, 12/42; eigenvalues 0.4 and 0.3; 0.72 and 2/3; ruin 50, 57, 73 and 88%; waits 6, 4, 14 and 10.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with both old editions (a1ba43d2c).
+
+| Loss or fault | Now |
+|---|---|
+| One long random run whose share of sunny days settles | restored in step 1, with the same a and b as the figure above it |
+| Where the number 1 − a − b comes from | restored in step 1 |
+| Transition matrix defined twice in the opening; absorbing state defined twice | second definitions cut |

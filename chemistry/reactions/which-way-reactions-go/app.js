@@ -105,6 +105,22 @@ function bind(ids, fn) {
 function bindRadio(name, fn) { $$(`input[name="${name}"]`).forEach(e => e.addEventListener('change', fn)); }
 
 /* chart helpers */
+/* All canvas text goes through say(): a label is kept inside the canvas, narrowed if it is wider than the canvas, and moved
+   a line up or down when it would cover text already drawn on the same canvas in the same pass. Axis numbers stay where they are. */
+let sayTurn = 0, sayTick = false;
+function say(c, s, x, y, fixed) {
+  if (!sayTick) { sayTick = true; queueMicrotask(() => { sayTurn++; sayTick = false; }); }
+  const cv = c.canvas; if (cv._sayTurn !== sayTurn) { cv._sayTurn = sayTurn; cv._says = []; }
+  const T = c.getTransform(), W = cv.width / T.a, H = cv.height / T.d, m = c.measureText(s), q = Math.min(1, (W - 4) / (m.width || 1));
+  const b = { l: x - m.actualBoundingBoxLeft * q, r: x + m.actualBoundingBoxRight * q, t: y - m.actualBoundingBoxAscent, b: y + m.actualBoundingBoxDescent };
+  const move = (dx, dy) => { x += dx; y += dy; b.l += dx; b.r += dx; b.t += dy; b.b += dy; };
+  move(b.l < 1 ? 1 - b.l : b.r > W - 1 ? W - 1 - b.r : 0, b.t < 1 ? 1 - b.t : b.b > H - 1 ? H - 1 - b.b : 0);
+  if (!fixed) {
+    const lh = b.b - b.t + 4, hit = e => cv._says.some(k => Math.min(k.r, b.r) - Math.max(k.l, b.l) > 0 && Math.min(k.b, b.b + e) - Math.max(k.t, b.t + e) > 0);
+    move(0, [0, 0.5, -0.5, 1, -1, 1.5, -1.5, 2, -2, 3, -3].map(k => k * lh).find(e => b.t + e >= 1 && b.b + e <= H - 1 && !hit(e)) || 0);
+  }
+  cv._says.push({ ...b }); if (c._back) { const f = c.fillStyle; c.fillStyle = 'rgba(15,18,25,0.88)'; c.fillRect(b.l - 3, b.t - 2, b.r - b.l + 6, b.b - b.t + 4); c.fillStyle = f; } if (q < 1) c.fillText(s, x, y, W - 4); else c.fillText(s, x, y);
+}
 function frame(w, h, m, x0, x1, y0, y1) {
   const L = m[3], R = w - m[1], T = m[0], B = h - m[2];
   return { L, R, T, B, x0, x1, y0, y1, X: x => L + (R - L) * (x - x0) / (x1 - x0 || 1), Y: y => B - (B - T) * (y - y0) / (y1 - y0 || 1) };
@@ -118,13 +134,14 @@ function axes(c, F, opts = {}) {
   c.strokeStyle = C.grid; c.lineWidth = 1; c.fillStyle = C.mute; c.textAlign = 'right';
   for (let v = Math.ceil(F.y0 / st - 1e-9) * st; v <= F.y1 + 1e-9; v += st) {
     const y = F.Y(v); c.beginPath(); c.moveTo(F.L, y); c.lineTo(F.R, y); c.stroke();
-    c.fillText(opts.yf ? opts.yf(v) : fmt(v, dec), F.L - 6, y);
+    say(c, opts.yf ? opts.yf(v) : fmt(v, dec), F.L - 6, y, true);
   }
   c.strokeStyle = C.axis; c.beginPath(); c.moveTo(F.L, F.T); c.lineTo(F.L, F.B); c.lineTo(F.R, F.B); c.stroke();
 }
 function xTicks(c, F, vals, f) {
   c.fillStyle = C.mute; c.textAlign = 'center'; c.textBaseline = 'top';
-  vals.forEach(v => c.fillText(f ? f(v) : fmt(v, 0), F.X(v), F.B + 5));
+  let end = -1e9; // on narrow screens a number that would touch the one before it is left out
+  vals.forEach(v => { const s = f ? f(v) : fmt(v, 0), x = F.X(v), w = c.measureText(s).width / 2; if (Math.max(x, w + 1) - w < end + 4) return; end = Math.max(x, w + 1) + w; say(c, s, x, F.B + 5, true); });
   c.textBaseline = 'middle';
 }
 function autoTicks(F, n) { const st = niceStep(F.x1 - F.x0, n), out = []; for (let v = Math.ceil(F.x0 / st - 1e-9) * st; v <= F.x1 + 1e-9; v += st) out.push(v); return out; }
@@ -132,7 +149,9 @@ function line(c, pts, color, w = 2.5, dash) {
   c.strokeStyle = color; c.lineWidth = w; c.setLineDash(dash || []); c.beginPath();
   pts.forEach(([x, y], i) => (i ? c.lineTo(x, y) : c.moveTo(x, y))); c.stroke(); c.setLineDash([]);
 }
-function label(c, s, x, y, color, align) { c.fillStyle = color || C.mute; c.textAlign = align || 'left'; c.fillText(s, x, y); }
+function label(c, s, x, y, color, align) { c.fillStyle = color || C.mute; c.textAlign = align || 'left'; say(c, s, x, y); }
+// a label on a dark ground, for places where lines or dots pass behind it
+function tag(c, s, x, y, color, align) { c._back = true; label(c, s, x, y, color, align); c._back = false; }
 function dot(c, x, y, r, color) { c.fillStyle = color; c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); }
 function clip(c, F) { c.save(); c.beginPath(); c.rect(F.L, F.T - 2, F.R - F.L, F.B - F.T + 4); c.clip(); }
 function titles(c, F, w, h, xs, ys) {
@@ -264,9 +283,9 @@ const ML = w => (narrow(w) ? 42 : 52);
   const sim = reg(cv, () => {
     if (!st) return;
     const { c, w, h } = fit(cv);
-    const E = st.E, lo = Math.max(-40, Math.floor(Math.log10(M.upperFrac(E, T0))));
-    const F = frame(w, h, [22, 14, 40, ML(w) + 6], T0, T1, Math.min(lo, -1), Math.log10(0.5) + 0.05);
-    axes(c, F, { n: 4, yf: v => '10' + M.supStr(Math.round(v)) });
+    const E = st.E, l0 = Math.min(-1, Math.max(-40, Math.floor(Math.log10(M.upperFrac(E, T0))))), lo = l0 >= -5 ? l0 : 4 * Math.floor(l0 / 4);
+    const F = frame(w, h, [22, 14, 40, ML(w) + 6], T0, T1, lo, 0);
+    axes(c, F, { n: 4, yf: v => Math.abs(v - Math.round(v)) < 1e-6 ? '10' + M.supStr(Math.round(v)) : '' });
     xTicks(c, F, narrow(w) ? [500, 1500, 2500] : [500, 1000, 1500, 2000, 2500, 3000]);
     clip(c, F);
     const pts = []; for (let i = 0; i <= 160; i++) { const T = T0 + (T1 - T0) * i / 160; pts.push([F.X(T), F.Y(Math.log10(M.upperFrac(E, T)))]); }
@@ -308,14 +327,15 @@ const ML = w => (narrow(w) ? 42 : 52);
     clip(c, F);
     line(c, [[F.X(xl(F.y0)), F.Y(F.y0)], [F.X(xl(F.y1)), F.Y(F.y1)]], C.green, 2);
     c.restore();
-    label(c, t('ch4.cv.go'), F.L + 8, F.T + 10, C.green);
-    const ly = Math.min(F.y1 - 20, Math.max(F.y0 + 20, 150)), lx = F.X(xl(ly));
-    if (lx > F.L + 40 && lx < F.R - 10) label(c, t('ch4.cv.line'), lx + 6, F.Y(ly), C.green);
     R.forEach((r, i) => {
       const sel = IDS[i] === st.id, x = F.X(r.dH), y = F.Y(r.dS), ok = M.dG(r, T) < 0;
       dot(c, x, y, sel ? 8 : 5.5, sel ? C.gold : ok ? C.green : C.red);
-      label(c, String(i + 1), x + (sel ? 11 : 8), y - 8, sel ? C.gold : C.mute);
     });
+    // names after all dots, so that no dot covers a number
+    R.forEach((r, i) => { const sel = IDS[i] === st.id; const lf = i === 2; label(c, String(i + 1), F.X(r.dH) + (sel ? 11 : 8) * (lf ? -1 : 1), F.Y(r.dS) - 8, sel ? C.gold : C.mute, lf ? 'right' : 'left'); });
+    tag(c, t('ch4.cv.go'), F.L + 8, F.T + 10, C.green);
+    const ly = Math.min(F.y1 - 20, Math.max(F.y0 + 20, -50)), lx = F.X(xl(ly));
+    if (lx > F.L + 40 && lx < F.R - 10) tag(c, t('ch4.cv.line'), lx + 6, F.Y(ly), C.green);
     titles(c, F, w, h, t('ch4.cv.x'), t('ch4.cv.y'));
   });
   const upd = () => {
@@ -353,7 +373,7 @@ const ML = w => (narrow(w) ? 42 : 52);
     line(c, [[F.X(xi - dx), F.Y(y - s * dx)], [F.X(xi + dx), F.Y(y + s * dx)]], C.cyan, 2);
     c.restore();
     dot(c, F.X(xi), F.Y(y), 6, C.cyan);
-    label(c, t('ch5.cv.you'), F.X(xi) + (xi > 0.7 ? -8 : 8), F.Y(y) + 16, C.cyan, xi > 0.7 ? 'right' : 'left');
+    tag(c, t('ch5.cv.you'), F.X(xi) + (xi > 0.7 ? -8 : 8), F.Y(y) + 16, C.cyan, xi > 0.7 ? 'right' : 'left');
     dot(c, F.X(d.xiEq), F.Y(d.Gmin), 6, C.green);
     label(c, t('ch5.cv.eq'), F.X(d.xiEq), F.Y(d.Gmin) + 16, C.green, 'center');
     titles(c, F, w, h, t('ch5.cv.x'), t('ch5.cv.y'));
@@ -382,7 +402,6 @@ const ML = w => (narrow(w) ? 42 : 52);
     const F = frame(w, h, [22, 14, 40, ML(w) + 4], 1000 / TMAX, 1000 / TMIN, -30, 12);
     axes(c, F, { n: 6 }); xTicks(c, F, [1, 2, 3, 4], v => fmt(v, 0));
     line(c, [[F.L, F.Y(0)], [F.R, F.Y(0)]], C.dim, 1.2, [4, 4]);
-    label(c, t('ch6.cv.k1'), F.L + 6, F.Y(0) - 9, C.dim);
     clip(c, F);
     IDS.forEach(id => {
       const r = M.rxn(id), pts = [];
@@ -391,15 +410,16 @@ const ML = w => (narrow(w) ? 42 : 52);
     });
     for (let T = 300; T <= 1400; T += 100) dot(c, F.X(1000 / T), F.Y(Math.log10(M.ammoniaK(T))), 3.5, C.ink);
     c.restore();
-    // line names near their left (hot) ends, inside the frame
-    IDS.forEach(id => {
-      const r = M.rxn(id), T = 1000 / (F.x0 + (F.x1 - F.x0) * 0.04), y = Math.max(F.T + 10, Math.min(F.B - 10, F.Y(M.lnK(r, T) / Math.LN10) - 10));
-      label(c, NAME[id], F.X(1000 / T), y, id === st.id ? COL[id] : C.dim);
-    });
-    label(c, '● ' + t('ch6.cv.full'), F.R - 4, F.B - 12, C.ink, 'right');
     const r = M.rxn(st.id), x = F.X(1000 / st.T), y = M.lnK(r, st.T) / Math.LN10;
     line(c, [[x, F.T], [x, F.B]], C.gold, 1, [4, 4]);
     if (y >= F.y0 && y <= F.y1) dot(c, x, F.Y(y), 6, C.gold);
+    // names last, each beside its line at a cold place where the three lines are far apart
+    [['n2o4', 0.62, -16], ['nh3', 0.4, -18], ['lime', 0.42, 18]].forEach(([id, u, dy]) => {
+      const X1 = F.x0 + (F.x1 - F.x0) * u, r2 = M.rxn(id);
+      tag(c, NAME[id], F.X(X1), Math.max(F.T + 10, Math.min(F.B - 28, F.Y(M.lnK(r2, 1000 / X1) / Math.LN10) + dy)), COL[id]);
+    });
+    tag(c, t('ch6.cv.k1'), F.L + 34, F.Y(0) - 10, C.dim);
+    tag(c, '● ' + t('ch6.cv.full'), F.R - 4, F.B - 12, C.ink, 'right');
     titles(c, F, w, h, t('ch6.cv.x'), t('ch6.cv.y'));
   });
   const upd = () => {
@@ -477,7 +497,7 @@ const ML = w => (narrow(w) ? 42 : 52);
     if (!st) return;
     const { c, w, h } = fit(cv);
     // right margin fits the longest line label in the current language (English names are wider than 铜/铁/硅/铝)
-    const mr = Math.max(narrow(w) ? 40 : 56, 8 + Math.max(...M.ELLINGHAM.map(id => c.measureText(t('ch8.m.' + id)).width)));
+    const mr = Math.max(narrow(w) ? 40 : 56, 14 + Math.max(...M.ELLINGHAM.map(id => c.measureText(t('ch8.m.' + id)).width)));
     const F = frame(w, h, [22, mr, 40, ML(w) + 10], T0, T1, -1150, 100);
     axes(c, F, { n: 5 }); xTicks(c, F, narrow(w) ? [500, 1500, 2500] : [500, 1000, 1500, 2000, 2500]);
     line(c, [[F.L, F.Y(0)], [F.R, F.Y(0)]], C.dim, 1);
@@ -486,8 +506,8 @@ const ML = w => (narrow(w) ? 42 : 52);
     line(c, seg(M.CO_LINE), C.mute, 2.5);
     M.ELLINGHAM.forEach(id => line(c, seg(M.rxn(id)), COL[id], id === st.id ? 3.5 : 1.5));
     c.restore();
-    M.ELLINGHAM.forEach(id => label(c, t('ch8.m.' + id), F.R + 4, F.Y(M.dG(M.rxn(id), T1)), id === st.id ? COL[id] : C.dim));
-    label(c, 'CO', F.R + 4, Math.min(F.B - 6, F.Y(M.dG(M.CO_LINE, T1))), C.mute);
+    M.ELLINGHAM.forEach(id => label(c, t('ch8.m.' + id), F.R + 10, F.Y(M.dG(M.rxn(id), T1)), id === st.id ? COL[id] : C.dim));
+    label(c, 'CO', F.R + 10, Math.min(F.B - 6, F.Y(M.dG(M.CO_LINE, T1))), C.mute);
     const e = st.e;
     if (e.Tx > T0 && e.Tx < T1) dot(c, F.X(e.Tx), F.Y(M.dG(M.CO_LINE, e.Tx)), 5, C.ink);
     const x = F.X(st.T);

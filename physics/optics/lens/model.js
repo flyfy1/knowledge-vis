@@ -4,7 +4,7 @@
 // principal axis y = 0; a real object stands on the left at x = −u (u > 0) with its tip at height h.
 // Every ray, image and readout on the page is computed here; tests/core.cjs pins the claims.
 (function (root) {
-  const F = 10;           // focal length used in steps 1–3 and the quiz (cm)
+  const F = 10;           // focal length used in steps 1–3 (cm)
   const H = 3;            // candle height (cm)
   const APERTURE = 4;     // lens diameter used for the screen blur in step 3 (cm)
 
@@ -75,9 +75,9 @@
   };
 
   // Step 5: self-test answers.
-  function quiz() {
-    const a = image(3 * F, F), b0 = image(3 * F, F), b1 = image(1.5 * F, F);
-    return { q1: { v: a.v, M: a.M, d: describe(a.M), zone: zone(3 * F, F) }, q2: { v0: b0.v, v1: b1.v, M0: b0.M, M1: b1.M }, q3: zone(0.6 * F, F) };
+  function quiz() { // another lens than the one on the page: f = 8 cm, candle at 20 cm, then at 12 cm
+    const f = 8, a = image(20, f), b1 = image(12, f);
+    return { q1: { v: a.v, M: a.M, d: describe(a.M), zone: zone(20, f) }, q2: { v0: a.v, v1: b1.v, M0: a.M, M1: b1.M }, q3: zone(12, f) };
   }
 
   const api = { F, H, APERTURE, image, zone, describe, rays, meet, beamCross, blur, DEVICES, quiz };

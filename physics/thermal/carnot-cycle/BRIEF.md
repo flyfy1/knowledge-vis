@@ -36,3 +36,16 @@ Ideal gas, reversible, infinitely slow cycle; nR = 1 J/K for readable numbers (m
 
 ## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
 - Read in both languages, example numbers and the entropy lab recomputed, slider ranges tried: no error on the page. This brief had said the T_c slider reaches nearly 0 K; it stops at 100 K.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with both old editions (a1ba43d2c).
+
+| Loss or fault | Now |
+|---|---|
+| Number of strips under the curve | restored in step 0 (1 to 40 strips) |
+| Volume ratio against efficiency | restored as a slider in step 3 |
+| Why work is an area, why Q_h equals the work on an isotherm, what an entropy change is, COP above 1 | restored in steps 0, 3, 6 and 5 |
+| Net-work curve over the cycle | left out: the shaded area and the bars show the same number |
+| Heat-pump mode | covered by the answer on heat pumps and its link |
+| Four steps listed twice; isothermal and adiabatic used before they are explained | second list replaced; the explanation now stands before the table |

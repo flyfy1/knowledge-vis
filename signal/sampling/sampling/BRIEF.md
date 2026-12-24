@@ -21,3 +21,16 @@ Owner's decision: one edition per topic. The edition written in November by clau
 New: a direct answer, a table of where a 5 kHz tone lands at five sampling rates, questions. The sound and moiré demonstrations were subjects of the earlier lesson; their code and model are new and tested.
 Anchors: 0 to 5 as in the old edition, 6 summary, 7 hear it and see it, 8 choosing a rate, 9 questions. Shown in the order 0, 1, 2, 3, 8, 4, 5, 7, 9, 6. Ids in app.js keep the numbers of the old edition.
 Sources opened: Wikipedia: Nyquist–Shannon sampling theorem, Sampling (signal processing), 44,100 Hz, Anti-aliasing filter, Moiré pattern, Wagon-wheel effect.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with the earlier lesson at this address (0c43b0a30) and the retired edition.
+
+| Loss or fault | Now |
+|---|---|
+| Choosing the number of spokes; the reader’s own wheel | restored: slider in step 5 with the readout for the chosen wheel |
+| Straight lines against moiré | restored as a button |
+| Phase, RMS | explained at first use |
+| Quiz answered above it | hint first, then the quiz |
+| 24.1 kHz against 22.05 kHz | explained |
+| Frame rate slider | left out: the rate can be chosen in step 2, and the wheel shows the same folding |

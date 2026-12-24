@@ -25,3 +25,17 @@ Owner's decision: one edition per topic. The edition written in November by clau
 New: the formula first, the quadrilateral, a table of regular polygons, finding the number of sides from an angle, questions.
 Anchors: 1 quadrilateral, 5 regular polygons, 8 questions are new; the steps of the old edition are at 0, 6, 2, 3, 4, 7 and 9. Shown in the order 2, 5, 0, 6, 1, 3, 4, 7, 8, 9. Ids in app.js keep the numbers of the old edition.
 Sources opened: OpenStax Prealgebra 2e, 9.3; Wikipedia: Internal and external angles.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with the earlier lesson at this address (0c43b0a30) and the retired edition.
+
+| Loss or fault | Now |
+|---|---|
+| From an interior angle to the number of sides | restored as a lab in step 5; it now draws the walk that fails to close when the number is not whole |
+| The general rule for the number of sides | stated before the examples |
+| Single angles of the quadrilateral | restored in the readout of step 2 for up to five sides |
+| Regular polygon in the exterior angle walk | restored as a button in step 3 |
+| Exterior angle and regular polygon used before their definition | defined at the start of step 5 |
+| Quiz value printed in the table and on the slider | another angle (162°), moved to step 5 |
+| Join and walk sliders of the earlier lesson | left out: the buttons play the same movement |

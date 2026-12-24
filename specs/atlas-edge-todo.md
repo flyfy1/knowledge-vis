@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3285 linked page pairs · 2082 covered by an atlas edge · 14 with no concept on one side · **1189 to do**.
+3290 linked page pairs · 2086 covered by an atlas edge · 14 with no concept on one side · **1190 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -32,10 +32,6 @@ anchor; a link to the page top has no anchor).
 ## 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
 - `numbers-lie` → `central-limit-theorem`
-
-## 身体是怎么稳住的 / How the Body Keeps Things Steady → 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained
-
-- `body-in-balance#ch7` → `what-blood-pressure-means#ch3`: cardiac-output-budget → blood-pressure-regulation
 
 ## 钱是从哪里来的 / Where Money Comes From → 股票与债券 · 买到的到底是什么 / Stocks & Bonds · What Do You Actually Buy
 
@@ -85,7 +81,7 @@ anchor; a link to the page top has no anchor).
 
 - `why-the-sky-is-blue#ch6` → `how-perspective-works#ch8`: sky-gradient-horizon-white → ?
 
-## 天为什么是蓝的 / Why Is the Sky Blue? → 眼睛与眼镜 · 为什么近视要戴凹透镜 / The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens
+## 天为什么是蓝的 / Why Is the Sky Blue? → 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight
 
 - `why-the-sky-is-blue#ch10` → `eye-vision`
 
@@ -396,6 +392,10 @@ anchor; a link to the page top has no anchor).
 
 - `inverted-pendulum#step6` → `laplace#step4`: ? → poles
 
+## 采样定理与混叠：奈奎斯特频率、算例与频谱图解 / Nyquist Sampling Theorem and Aliasing, with Examples → 频率响应与滤波 · 按频率挑食的盒子 / Frequency Response & Filters · A Box That Eats by Frequency
+
+- `sampling#step5` → `frequency-response#step2`
+
 ## 采样定理与混叠：奈奎斯特频率、算例与频谱图解 / Nyquist Sampling Theorem and Aliasing, with Examples → 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones
 
 - `sampling#step8` → `how-everything-becomes-bits`
@@ -404,13 +404,13 @@ anchor; a link to the page top has no anchor).
 
 - `sampling#step8` → `how-much-a-wire-can-carry`
 
-## 采样定理与混叠：奈奎斯特频率、算例与频谱图解 / Nyquist Sampling Theorem and Aliasing, with Examples → 频率响应与滤波 · 按频率挑食的盒子 / Frequency Response & Filters · A Box That Eats by Frequency
-
-- `sampling#step5` → `frequency-response#step2`
-
 ## 采样定理与混叠：奈奎斯特频率、算例与频谱图解 / Nyquist Sampling Theorem and Aliasing, with Examples → 卷积 · 一步一交互 / Convolution · One Interaction at a Time
 
 - `sampling#step6` → `convolution#step4`
+
+## 单位圆：sin、cos、tan 的定义、数值表与图像 / Unit Circle Explained: Sin, Cos, Tan Chart and Graphs → 声音从振动来 · 米粒会跳的鼓 / Sound from Vibration · A Drum with Jumping Rice
+
+- `trigonometry#step5` → `sound-vibration#step2`: ? → sound-vibration
 
 ## 单位圆：sin、cos、tan 的定义、数值表与图像 / Unit Circle Explained: Sin, Cos, Tan Chart and Graphs → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
 
@@ -485,6 +485,10 @@ anchor; a link to the page top has no anchor).
 - `frequency-response#step8` → `z-transform#step6`
 - `frequency-response#step6` → `z-transform#step6`
 
+## 频率响应与滤波 · 按频率挑食的盒子 / Frequency Response & Filters · A Box That Eats by Frequency → 采样定理与混叠：奈奎斯特频率、算例与频谱图解 / Nyquist Sampling Theorem and Aliasing, with Examples
+
+- `frequency-response#step6` → `sampling#step6`
+
 ## 调制与频移 · 把信号搬上高频运走 / Modulation · Shipping Signals on a Carrier → 频率响应与滤波 · 按频率挑食的盒子 / Frequency Response & Filters · A Box That Eats by Frequency
 
 - `modulation#step3` → `frequency-response#step2`
@@ -556,6 +560,10 @@ anchor; a link to the page top has no anchor).
 
 - `velocity-vt#step0` → `linear-functions#step0`
 - `velocity-vt#step5` → `linear-functions#step0`
+
+## v-t 图像怎么看？斜率是加速度，面积是位移 / Velocity–Time Graph: Slope, Area, Distance and Examples → 乘法是面积 · 点阵铺成一块地 / Multiplication Is Area · Arrays Become a Tiled Floor
+
+- `velocity-vt#step5` → `area-model`
 
 ## 定积分 · 把小条加回整体 / The Definite Integral · Adding the Strips Back Up → 导数 · 把平均压成此刻 / The Derivative · Squeezing the Average into the Instant
 
@@ -673,7 +681,7 @@ anchor; a link to the page top has no anchor).
 
 - `acid-base-equilibrium#step4` → `reaction-rates#step0`: ? → collision-theory
 
-## 酸碱平衡 · 分子在两边来回走 / Acid–Base Equilibrium · Molecules Move Both Ways → 活化能 · 反应要翻过的那座山 / Activation Energy · The Hill a Reaction Has to Climb
+## 酸碱平衡 · 分子在两边来回走 / Acid–Base Equilibrium · Molecules Move Both Ways → 活化能是什么？定义、能量图与阿伦尼乌斯公式计算 / Activation Energy: Definition, Diagram and Arrhenius Equation
 
 - `acid-base-equilibrium#step4` → `activation-energy#step3`
 
@@ -698,6 +706,14 @@ anchor; a link to the page top has no anchor).
 
 - `step-response#step3` → `why-3d-prints-fail#ch8`
 
+## 孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率） / Punnett Squares and Probability: Why 3:1 and 9:3:3:1? → 三门问题和生日悖论：概率为什么总骗人 / Monty Hall Problem and Birthday Paradox: Why Probability Fools Us
+
+- `genetics-probability#step3` → `why-probability-fools-us#ch5`: ? → boy-or-girl-paradox
+
+## 孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率） / Punnett Squares and Probability: Why 3:1 and 9:3:3:1? → 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour
+
+- `genetics-probability#step4` → `natural-selection#step4`
+
 ## 开普勒三定律：椭圆轨道、面积、周期公式与算例 / Kepler Orbits: Kepler’s Three Laws with Worked Examples → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
 
 - `kepler-orbits#step0` → `seasons-orbit#step0`: kepler-orbits → ?
@@ -707,6 +723,10 @@ anchor; a link to the page top has no anchor).
 
 - `kepler-orbits#step6` → `blackbody-radiation#step2`
 
+## 板块构造 · 三种边界与证据 / Plate Tectonics · Boundaries, Causes and Evidence → 密度是什么？公式、单位换算与常见物质密度表 / Density: Formula, Units, Table and How to Calculate It
+
+- `plate-tectonics#step5` → `density#step3`
+
 ## 语音与音位 · 从口腔到对立 / Speech Sounds & Phonemes · From Mouth to Contrast → 母语会忘吗：孩子为什么慢慢不说家里的语言了 / Can You Forget Your Native Language? How Families Lose or Keep a Home Language
 
 - `phonemes#step1` → `how-a-home-language-gets-lost#ch1`: phonemes → first-language-attrition
@@ -715,7 +735,7 @@ anchor; a link to the page top has no anchor).
 
 - `phonemes#step2` → `why-learning-a-language-is-hard#ch2`: ? → foreign-accent-perception
 
-## 二维线性变换 · 矩阵如何挪动平面 / 2D Linear Transformations · How Matrices Move the Plane → 一张平的画，为什么看着有远近？ / How Does Perspective Work?
+## 线性变换（线性映射）：矩阵、行列式与算例 / Linear Map (Linear Transformation): Matrix and Examples → 一张平的画，为什么看着有远近？ / How Does Perspective Work?
 
 - `linear-transform#step0` → `how-perspective-works#ch4`: matrix-transform → ?
 
@@ -753,6 +773,7 @@ anchor; a link to the page top has no anchor).
 
 - `buoyancy-archimedes#step3` → `density#step7`
 - `buoyancy-archimedes#step5` → `density#step3`
+- `buoyancy-archimedes#step5` → `density#step4`
 
 ## 浮力与阿基米德原理：公式、算例与浮沉条件 / Buoyancy and Archimedes’ Principle: Formula and Examples → 一点点二氧化碳 · 地球为什么会变暖 / A Little CO₂ · Why the Planet Warms
 
@@ -811,7 +832,7 @@ anchor; a link to the page top has no anchor).
 
 - `dna-replication#step4` → `how-evolution-works#ch2`: ? → sources-of-genetic-variation
 
-## DNA 复制与翻译 · 拉链、抄写和流水线 / DNA Replication and Translation · A Zipper, a Copy and an Assembly Line → 遗传与概率 · 从配子到表型 / Genetics & Probability · From Gametes to Phenotypes
+## DNA 复制与翻译 · 拉链、抄写和流水线 / DNA Replication and Translation · A Zipper, a Copy and an Assembly Line → 孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率） / Punnett Squares and Probability: Why 3:1 and 9:3:3:1?
 
 - `dna-replication#step5` → `genetics-probability#step0`
 
@@ -828,7 +849,7 @@ anchor; a link to the page top has no anchor).
 
 ## 多普勒效应：公式、原理、例题与救护车警笛 / Doppler Effect: Formula, Examples and Why Sirens Drop → X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body
 
-- `doppler-effect#step2` → `how-we-see-inside-the-body#ch4`: doppler-effect → ?
+- `doppler-effect#step7` → `how-we-see-inside-the-body#ch4`
 
 ## 多普勒效应：公式、原理、例题与救护车警笛 / Doppler Effect: Formula, Examples and Why Sirens Drop → 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually
 
@@ -854,7 +875,7 @@ anchor; a link to the page top has no anchor).
 
 - `electrochemistry#step5` → `chemical-equilibrium#step0`
 
-## 电化学 · 电子沿导线跑，还是被电推着跑 / Electrochemistry · Electrons Running Down the Wire, or Pushed Along → 活化能 · 反应要翻过的那座山 / Activation Energy · The Hill a Reaction Has to Climb
+## 电化学 · 电子沿导线跑，还是被电推着跑 / Electrochemistry · Electrons Running Down the Wire, or Pushed Along → 活化能是什么？定义、能量图与阿伦尼乌斯公式计算 / Activation Energy: Definition, Diagram and Arrhenius Equation
 
 - `electrochemistry#step5` → `activation-energy#step4`
 
@@ -866,7 +887,7 @@ anchor; a link to the page top has no anchor).
 
 - `enzymes#step5` → `acid-base-equilibrium#step0`
 
-## 化学方程式配平：方法、步骤与例题 / How to Balance Chemical Equations: Steps and Examples → 活化能 · 反应要翻过的那座山 / Activation Energy · The Hill a Reaction Has to Climb
+## 化学方程式配平：方法、步骤与例题 / How to Balance Chemical Equations: Steps and Examples → 活化能是什么？定义、能量图与阿伦尼乌斯公式计算 / Activation Energy: Definition, Diagram and Arrhenius Equation
 
 - `equation-balancing#step7` → `activation-energy`
 
@@ -887,6 +908,10 @@ anchor; a link to the page top has no anchor).
 ## 食物链和食物网：区别、箭头方向、营养级与能量传递 / Food Chain vs Food Web: Arrows, Trophic Levels, Energy → 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour
 
 - `food-web#step5` → `natural-selection#step0`
+
+## 同分异构体：定义、类型、判断方法与数目（附例题） / Isomers: Definition, Types, Examples and How to Count → 分子与原子 / Atoms and Molecules
+
+- `isomers#step0` → `molecules-atoms#step0`
 
 ## 同分异构体：定义、类型、判断方法与数目（附例题） / Isomers: Definition, Types, Examples and How to Count → 粒子与物态 · 热闹程度即温度 / Particles & States · Temperature Is How Wildly They Move
 
@@ -957,7 +982,7 @@ anchor; a link to the page top has no anchor).
 
 - `natural-selection#step5` → `dna-replication#step4`
 
-## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → 遗传与概率 · 从配子到表型 / Genetics & Probability · From Gametes to Phenotypes
+## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → 孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率） / Punnett Squares and Probability: Why 3:1 and 9:3:3:1?
 
 - `natural-selection#step5` → `genetics-probability#step0`
 
@@ -1034,6 +1059,10 @@ anchor; a link to the page top has no anchor).
 
 - `titration-curves#step5` → `ph-scale#step1`: ? → ph-scale
 
+## 酸碱滴定曲线：化学计量点、突跃范围、pKa 与指示剂选择 / Titration Curve Explained: Equivalence Point, pKa, Indicator → 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance
+
+- `titration-curves#step5` → `chemical-equilibrium#step0`
+
 ## 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look → 神经网络到底是什么 / What Is a Neural Network?
 
 - `attention-mechanism#step1` → `what-a-neural-network-is#ch5`: ? → softmax-loss
@@ -1042,7 +1071,7 @@ anchor; a link to the page top has no anchor).
 
 - `attention-mechanism#step5` → `entropy#step1`
 
-## 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look → 二维线性变换 · 矩阵如何挪动平面 / 2D Linear Transformations · How Matrices Move the Plane
+## 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look → 线性变换（线性映射）：矩阵、行列式与算例 / Linear Map (Linear Transformation): Matrix and Examples
 
 - `attention-mechanism#step5` → `linear-transform#step1`
 
@@ -1094,6 +1123,10 @@ anchor; a link to the page top has no anchor).
 
 - `clock-angles#step1` → `day-night-rotation#step4`: clock-angles → ?
 
+## 时钟与角度 · 两根针的赛跑 / Clocks & Angles · A Race Between Two Hands → 除法与余数 · 分不完的那一点 / Division & Remainders · What Is Left Over
+
+- `clock-angles#step3` → `division-remainder`
+
 ## 时钟与角度 · 两根针的赛跑 / Clocks & Angles · A Race Between Two Hands → 对称与旋转 · 对折与转圈 / Symmetry & Rotation · Folding and Turning
 
 - `clock-angles#step5` → `symmetry-rotation#step2`
@@ -1114,7 +1147,7 @@ anchor; a link to the page top has no anchor).
 
 - `decision-trees#step5` → `binary-search#step1`
 
-## 词向量 · 把词摆成地图 / Word Embeddings · Words as a Map → 二维线性变换 · 矩阵如何挪动平面 / 2D Linear Transformations · How Matrices Move the Plane
+## 词向量 · 把词摆成地图 / Word Embeddings · Words as a Map → 线性变换（线性映射）：矩阵、行列式与算例 / Linear Map (Linear Transformation): Matrix and Examples
 
 - `embeddings#step5` → `linear-transform#step1`
 
@@ -1306,6 +1339,10 @@ anchor; a link to the page top has no anchor).
 
 - `hashing#step5` → `monte-carlo#step1`
 
+## 大气环流与季风 · 风从哪里来 / Atmospheric Circulation & Monsoons · Where Winds Come From → 为什么有白天和黑夜？地球自转与昼夜交替的原因 / What Causes Day and Night? The Earth’s Rotation Explained
+
+- `atmospheric-circulation#step2` → `day-night-rotation#step4`: atmospheric-circulation → ?
+
 ## 大气环流与季风 · 风从哪里来 / Atmospheric Circulation & Monsoons · Where Winds Come From → 经度和纬度：怎么读、怎么写，一度有多少千米 / Latitude and Longitude: How to Read and Write Coordinates
 
 - `atmospheric-circulation#step5` → `latitude-longitude#step0`
@@ -1332,6 +1369,10 @@ anchor; a link to the page top has no anchor).
 - `blackbody-radiation#step2` → `inverse-proportion#step2`: ? → inverse-proportion
 - `blackbody-radiation#step6` → `inverse-proportion#step2`: ? → inverse-proportion
 
+## 黑体辐射：普朗克定律、维恩位移定律与辐射曲线 / Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve → 量子基础 · 可能性先于结果 / Quantum Basics · Possibility Before Outcome
+
+- `blackbody-radiation#step6` → `quantum-basics`
+
 ## 黑体辐射：普朗克定律、维恩位移定律与辐射曲线 / Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve → 气候能量账本 · 太阳光如何变成温度 / Climate Energy Ledger · How Sunlight Becomes Temperature
 
 - `blackbody-radiation#step6` → `climate-energy#step2`: ? → climate-energy
@@ -1339,6 +1380,14 @@ anchor; a link to the page top has no anchor).
 ## 碳循环 · 大气里的碳去了哪里 / The Carbon Cycle · Where the Atmosphere’s Carbon Goes → 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age
 
 - `carbon-cycle#step3` → `how-rocks-form#ch4`
+
+## 碳循环 · 大气里的碳去了哪里 / The Carbon Cycle · Where the Atmosphere’s Carbon Goes → 缓冲溶液：原理、pH 计算公式和算例 / Buffer Solutions: How They Work, pH Formula and Examples
+
+- `carbon-cycle#step3` → `buffer-capacity#step0`
+
+## 碳循环 · 大气里的碳去了哪里 / The Carbon Cycle · Where the Atmosphere’s Carbon Goes → 溶解与饱和 / Dissolution & Saturation
+
+- `carbon-cycle#step3` → `dissolution-saturation#step2`: ? → dissolution-saturation
 
 ## 碳循环 · 大气里的碳去了哪里 / The Carbon Cycle · Where the Atmosphere’s Carbon Goes → 能量金字塔 · 为什么顶级捕食者那么少 / The Energy Pyramid · Why Top Predators Are Rare
 
@@ -1398,9 +1447,13 @@ anchor; a link to the page top has no anchor).
 
 - `externalities#step5` → `climate-feedback#step0`
 
+## 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight → 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture?
+
+- `eye-vision#step6` → `how-a-camera-makes-a-picture#ch3`: ? → aperture-depth-of-field
+
 ## 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens → 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience
 
-- `gravitational-lensing#step0` → `how-science-decides#ch4`
+- `gravitational-lensing#step6` → `how-science-decides#ch4`
 
 ## 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens → 凸透镜成像规律：表格、光路图、公式与例题 / Convex Lens Images: Ray Diagrams, Table and Lens Formula
 
@@ -1461,9 +1514,13 @@ anchor; a link to the page top has no anchor).
 - `poisson-process#step2` → `probability-distribution#step2`: poisson-process → ?
 - `poisson-process#step5` → `probability-distribution#step2`
 
+## 泊松过程：定义、公式和算例 / Poisson Process: Definition, Formulas and Worked Examples → 风险池化与保险 · 一万人各摊一点 / Risk Pooling & Insurance · Ten Thousand People Each Chip In
+
+- `poisson-process#step2` → `risk-pooling#step1`: poisson-process → risk-pooling
+
 ## 泊松过程：定义、公式和算例 / Poisson Process: Definition, Formulas and Worked Examples → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
 
-- `poisson-process#step7` → `binomial-normal#step2`
+- `poisson-process#step2` → `binomial-normal#step2`: poisson-process → ?
 
 ## 泊松过程：定义、公式和算例 / Poisson Process: Definition, Formulas and Worked Examples → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
@@ -1552,10 +1609,6 @@ anchor; a link to the page top has no anchor).
 
 - `solid-geometry#step7` → `similarity-scaling#step2`: ? → similarity-scaling
 
-## 立体几何 · 转一转，再切一刀 / Solid Geometry · Turn It, Then Cut It → 勾股定理 · 一步一交互 / The Pythagorean Theorem · One Interaction at a Time
-
-- `solid-geometry#step5` → `pythagoras#step0`
-
 ## 立体几何 · 转一转，再切一刀 / Solid Geometry · Turn It, Then Cut It → 周长 vs 面积 · 一根绳子两种账 / Perimeter vs Area · One Rope, Two Ledgers
 
 - `solid-geometry#step5` → `perimeter-area#step0`
@@ -1566,14 +1619,14 @@ anchor; a link to the page top has no anchor).
 - `sound-waves#step5` → `sound-vibration#step2`: ? → sound-vibration
 - `sound-waves#step7` → `sound-vibration#step1`
 
-## 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness → X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body
-
-- `sound-waves#step5` → `how-we-see-inside-the-body`
-
 ## 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness → 多普勒效应：公式、原理、例题与救护车警笛 / Doppler Effect: Formula, Examples and Why Sirens Drop
 
 - `sound-waves#step1` → `doppler-effect#step1`: sound-waves → ?
 - `sound-waves#step6` → `doppler-effect#step1`
+
+## 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness → X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body
+
+- `sound-waves#step1` → `how-we-see-inside-the-body`: sound-waves → ?
 
 ## 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness → 驻波：形成、波节与波腹、公式和常见例子 / Standing Waves: Nodes, Antinodes, Equations and Examples
 
@@ -1595,6 +1648,10 @@ anchor; a link to the page top has no anchor).
 ## 泰勒级数（泰勒展开）：公式、常用展开式与误差 / Taylor Series Formula: Examples, Common Series and Error → 极限与 ε–δ · 你说多近，我就能多近 / Limits and ε–δ · Name How Close, and I Can Get That Close
 
 - `taylor-series#step9` → `limits-epsilon#step4`
+
+## 泰勒级数（泰勒展开）：公式、常用展开式与误差 / Taylor Series Formula: Examples, Common Series and Error → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
+
+- `taylor-series#step9` → `exponents-logarithms`
 
 ## 向量 · 有方向的量 / Vectors · Quantities With a Direction → 牛顿运动定律 · F = ma 是调出来的 / Newton’s Laws of Motion · F = ma, Tuned by Hand
 
@@ -1726,15 +1783,15 @@ anchor; a link to the page top has no anchor).
 
 - `how-a-camera-makes-a-picture#ch2` → `reflection-refraction`
 
-## 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture? → 眼睛与眼镜 · 为什么近视要戴凹透镜 / The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens
+## 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture? → 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight
 
 - `how-a-camera-makes-a-picture#ch3` → `eye-vision#step4`: aperture-depth-of-field → ?
 
-## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 眼睛与眼镜 · 为什么近视要戴凹透镜 / The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens
+## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight
 
 - `how-perspective-works#ch1` → `eye-vision#step2`: picture-plane-projection → eye-vision
 
-## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 二维线性变换 · 矩阵如何挪动平面 / 2D Linear Transformations · How Matrices Move the Plane
+## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 线性变换（线性映射）：矩阵、行列式与算例 / Linear Map (Linear Transformation): Matrix and Examples
 
 - `how-perspective-works#ch4` → `linear-transform#step0`: ? → matrix-transform
 
@@ -1963,7 +2020,7 @@ anchor; a link to the page top has no anchor).
 - `why-children-draw-that-way#ch4` → `how-children-learn-to-talk#ch3`: dual-representation-symbols → vocabulary-explosion-model
 - `why-children-draw-that-way#ch10` → `how-children-learn-to-talk#ch5`: ? → language-input-quantity-quality
 
-## 孩子的画为什么是那个样子？ / Why Do Children Draw That Way? → 眼睛与眼镜 · 为什么近视要戴凹透镜 / The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens
+## 孩子的画为什么是那个样子？ / Why Do Children Draw That Way? → 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight
 
 - `why-children-draw-that-way#ch3` → `eye-vision#step2`: intellectual-visual-realism → eye-vision
 
@@ -2025,7 +2082,7 @@ anchor; a link to the page top has no anchor).
 
 - `how-attachment-works#ch2` → `body-in-balance#ch1`: secure-base-control-loop → steady-state-set-point
 
-## 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides → 遗传与概率 · 从配子到表型 / Genetics & Probability · From Gametes to Phenotypes
+## 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides → 孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率） / Punnett Squares and Probability: Why 3:1 and 9:3:3:1?
 
 - `how-attachment-works#ch5` → `genetics-probability#step1`: sensitivity-transmission-gap → mendelian-inheritance
 
@@ -2055,7 +2112,7 @@ anchor; a link to the page top has no anchor).
 
 - `discipline-that-works#ch5` → `can-children-wait#ch8`: effect-size-overlap → executive-function-training-transfer
 
-## 管教：什么真的管用 / Discipline: What Actually Works → 遗传与概率 · 从配子到表型 / Genetics & Probability · From Gametes to Phenotypes
+## 管教：什么真的管用 / Discipline: What Actually Works → 孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率） / Punnett Squares and Probability: Why 3:1 and 9:3:3:1?
 
 - `discipline-that-works#ch6` → `genetics-probability#step1`: physical-punishment-evidence → mendelian-inheritance
 
@@ -2325,7 +2382,7 @@ anchor; a link to the page top has no anchor).
 
 - `what-quantum-computers-do#ch1` → `probability-frequency`: qubit-born-rule → ?
 
-## 量子计算机到底能做什么 / What Quantum Computers Can Actually Do → 二维线性变换 · 矩阵如何挪动平面 / 2D Linear Transformations · How Matrices Move the Plane
+## 量子计算机到底能做什么 / What Quantum Computers Can Actually Do → 线性变换（线性映射）：矩阵、行列式与算例 / Linear Map (Linear Transformation): Matrix and Examples
 
 - `what-quantum-computers-do#ch2` → `linear-transform`: mach-zehnder-interference → ?
 - `what-quantum-computers-do#ch12` → `linear-transform`: reading-quantum-news → ?
@@ -3290,7 +3347,7 @@ anchor; a link to the page top has no anchor).
 
 - `why-browning-tastes-good#ch2` → `thermodynamics#step1`: ? → first-law-thermodynamics
 
-## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → 活化能 · 反应要翻过的那座山 / Activation Energy · The Hill a Reaction Has to Climb
+## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → 活化能是什么？定义、能量图与阿伦尼乌斯公式计算 / Activation Energy: Definition, Diagram and Arrhenius Equation
 
 - `why-browning-tastes-good#ch4` → `activation-energy#step2`: ? → activation-energy
 
@@ -3344,7 +3401,7 @@ anchor; a link to the page top has no anchor).
 
 - `why-cooking-times-vary#ch3` → `why-fermented-tofu-tastes-good#ch6`: protein-set-temperatures → century-egg-alkali
 
-## 一块肉要煮多久 / How Long Food Takes to Cook → 活化能 · 反应要翻过的那座山 / Activation Energy · The Hill a Reaction Has to Climb
+## 一块肉要煮多久 / How Long Food Takes to Cook → 活化能是什么？定义、能量图与阿伦尼乌斯公式计算 / Activation Energy: Definition, Diagram and Arrhenius Equation
 
 - `why-cooking-times-vary#ch4` → `activation-energy#step2`: collagen-gelatin-time → activation-energy
 - `why-cooking-times-vary#ch9` → `activation-energy#step2`: time-temperature-pasteurisation → activation-energy
@@ -3401,51 +3458,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-the-immune-system-decides#ch7` → `how-drugs-work#ch7`: ? → antibiotics-vs-viruses-trials
 
-## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 压强 / Pressure
-
-- `what-blood-pressure-means#ch1` → `pressure#step0`: systolic-diastolic-waveform → pressure
-
-## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 欧姆定律 · 电流是调出来的 / Ohm’s Law · Current You Tune by Hand
-
-- `what-blood-pressure-means#ch2` → `ohms-law#step0`: arterial-stiffness-windkessel → ohms-law
-
-## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 身体是怎么稳住的 / How the Body Keeps Things Steady
-
-- `what-blood-pressure-means#ch2` → `body-in-balance#ch7`: arterial-stiffness-windkessel → cardiac-output-budget
-
-## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
-
-- `what-blood-pressure-means#ch3` → `what-stress-does`: blood-pressure-regulation → ?
-
-## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 人为什么会变老 / Why We Age
-
-- `what-blood-pressure-means#ch4` → `why-we-age#ch1`: ? → gompertz-makeham-mortality
-
-## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 智能手表准吗：心率、血压、睡眠和卡路里是怎么测的 / How Accurate Are Smartwatches? What They Measure and What They Guess
-
-- `what-blood-pressure-means#ch6` → `what-a-smartwatch-can-measure#ch8`: white-coat-masked-hypertension → ?
-- `what-blood-pressure-means#ch10` → `what-a-smartwatch-can-measure#ch8`: cardiovascular-frontier → ?
-
-## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 信号检测论 · 分得清，和愿意说“有”，是两回事 / Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”
-
-- `what-blood-pressure-means#ch6` → `signal-detection#step3`: white-coat-masked-hypertension → signal-detection-theory
-
-## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience
-
-- `what-blood-pressure-means#ch7` → `how-science-decides#ch8`: blood-pressure-thresholds-trials → ?
-
-## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 药是怎么起作用的 / How Drugs Work
-
-- `what-blood-pressure-means#ch8` → `how-drugs-work#ch11`
-
-## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 体重为什么难减 / Why Weight Is Hard to Lose
-
-- `what-blood-pressure-means#ch9` → `why-weight-is-hard-to-lose#ch9`
-
-## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 运动到底改变了身体什么 / What Exercise Changes in the Body
-
-- `what-blood-pressure-means#ch9` → `what-exercise-changes#ch8`: ? → exercise-dose-response
-
 ## 运动到底改变了身体什么 / What Exercise Changes in the Body → 身体是怎么稳住的 / How the Body Keeps Things Steady
 
 - `what-exercise-changes` → `body-in-balance#ch7`: ? → cardiac-output-budget
@@ -3480,10 +3492,6 @@ anchor; a link to the page top has no anchor).
 ## 运动到底改变了身体什么 / What Exercise Changes in the Body → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
 
 - `what-exercise-changes#ch8` → `what-stress-does#ch9`: exercise-dose-response → ?
-
-## 运动到底改变了身体什么 / What Exercise Changes in the Body → 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained
-
-- `what-exercise-changes#ch8` → `what-blood-pressure-means#ch9`: exercise-dose-response → ?
 
 ## 运动到底改变了身体什么 / What Exercise Changes in the Body → 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls
 
@@ -4379,7 +4387,7 @@ anchor; a link to the page top has no anchor).
 - `why-fusion-is-hard#ch8` → `carnot-cycle`: fusion-gain-definitions → ?
 - `why-fusion-is-hard#ch11` → `carnot-cycle`: fusion-thirty-years → ?
 
-## 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away” → 活化能 · 反应要翻过的那座山 / Activation Energy · The Hill a Reaction Has to Climb
+## 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away” → 活化能是什么？定义、能量图与阿伦尼乌斯公式计算 / Activation Energy: Definition, Diagram and Arrhenius Equation
 
 - `why-fusion-is-hard#ch11` → `activation-energy`: fusion-thirty-years → ?
 
@@ -4505,7 +4513,7 @@ anchor; a link to the page top has no anchor).
 
 - `how-habits-form#ch8` → `why-children-melt-down#ch7`: ? → emotion-coaching-evidence
 
-## 大脑是怎么分工的 / Parts of the Brain and What They Do → 眼睛与眼镜 · 为什么近视要戴凹透镜 / The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens
+## 大脑是怎么分工的 / Parts of the Brain and What They Do → 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight
 
 - `how-the-brain-divides-its-work#ch1` → `eye-vision#step2`: brain-regions-overview → eye-vision
 
@@ -4944,10 +4952,6 @@ anchor; a link to the page top has no anchor).
 ## 智能手表准吗：心率、血压、睡眠和卡路里是怎么测的 / How Accurate Are Smartwatches? What They Measure and What They Guess → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
 
 - `what-a-smartwatch-can-measure#ch7` → `what-stress-does#ch10`: ? → stress-research-frontier
-
-## 智能手表准吗：心率、血压、睡眠和卡路里是怎么测的 / How Accurate Are Smartwatches? What They Measure and What They Guess → 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained
-
-- `what-a-smartwatch-can-measure#ch8` → `what-blood-pressure-means#ch6`: ? → white-coat-masked-hypertension
 
 ## 智能手表准吗：心率、血压、睡眠和卡路里是怎么测的 / How Accurate Are Smartwatches? What They Measure and What They Guess → 卷积 · 一步一交互 / Convolution · One Interaction at a Time
 

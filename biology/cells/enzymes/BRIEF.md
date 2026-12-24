@@ -34,3 +34,14 @@ Not borrowed: the barrier sliders (activation-energy has them), the single enzym
 
 Corrected: at 20 °C the new readout said "Heated to 20 °C at most, then cooled"; a tube kept at or below 37 °C now has its own message, and the button says what it does at any temperature. The page did not say that heat damage grows with time and repetition (the model keeps only the highest temperature), nor that some enzymes refold (ribonuclease A) or tolerate heat (Taq polymerase); it does now.
 Recomputed and unchanged: 5.9 kJ/mol per factor of 10 and 5.4 million for 40 kJ/mol at 37 °C, optimum 46 °C, 3.5% left after 60 °C, 16.67 nkat, 2.4 U/mL, 12 U/mg.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+| Loss or fault | Now |
+|---|---|
+| 20 enzyme molecules with an inhibitor, and the substrate needed to recover 90% of the rate | restored in step 4 under the curves |
+| Enzyme-substrate complex, specificity; what Ki means; why there is an optimum pH; pH of the organs | restored in steps 0, 3 and 4 |
+| Sense of scale of the barrier (2.7 days against 0.04 s) | restored in step 0; the sliders stay on the activation energy page |
+| Turnover of carbonic anhydrase | left out: a single fact with no figure here |
+| Quiz answered by the recap just above it | asks for a number the reader has to work out |
+| Activation energy, R and T not explained | explained where they first appear |

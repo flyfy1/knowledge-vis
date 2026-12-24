@@ -24,7 +24,7 @@ body{background:var(--bg);color:var(--text);font-family:"PingFang SC","Hiragino 
 .step h2{font-size:clamp(22px,4vw,32px);margin-bottom:12px;line-height:1.3}
 .explain{color:#c9d4e2;font-size:16px;margin-bottom:16px}
 .explain strong,.hint strong{color:var(--accent2);font-weight:600}
-.explain a,.finale a,.hint a{color:var(--accent)}
+.explain a,.finale a,.hint a,.readout a{color:var(--accent)}
 .stage{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px;margin-bottom:14px}
 .stage canvas{display:block;width:100%;border-radius:8px;background:radial-gradient(ellipse at 50% 55%,#1c2c3c,#101720 78%)}
 .stage-title{color:var(--muted);font-size:13.5px;padding:2px 4px 6px}

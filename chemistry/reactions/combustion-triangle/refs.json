@@ -15,6 +15,15 @@
  ],
  "backlinks": [
   {
+   "from": "activation-energy",
+   "links": [
+    {
+     "from": "step8",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "equation-balancing",
    "links": [
     {

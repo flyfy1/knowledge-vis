@@ -306,11 +306,11 @@ window.ESSAY_COPY.en = {
   "site.bl.5": "<a href=\"../../../math/arithmetic/is-the-golden-ratio-real/\">Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth</a>: <a href=\"../../../math/arithmetic/is-the-golden-ratio-real/#ch8\">its chapter 8</a>",
   "site.bl.6": "<a href=\"../../../math/geometry/similarity-scaling/\">Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently</a>: <a href=\"../../../math/geometry/similarity-scaling/#step3\">its step 3</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.7": "<a href=\"../../../math/geometry/three-views/\">Three Views · Three Shadows Rebuild a Solid</a>: <a href=\"../../../math/geometry/three-views/#step2\">its step 2</a> → <a href=\"#ch5\">this page chapter 5</a>",
-  "site.bl.8": "<a href=\"../../../math/linear-algebra/linear-transform/\">2D Linear Transformations · How Matrices Move the Plane</a>: <a href=\"../../../math/linear-algebra/linear-transform/#step0\">its step 0</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.8": "<a href=\"../../../math/linear-algebra/linear-transform/\">Linear Map (Linear Transformation): Matrix and Examples</a>: <a href=\"../../../math/linear-algebra/linear-transform/#step0\">its step 0</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.9": "<a href=\"../../../physics/optics/pinhole-camera/\">Pinhole Camera · A Camera With One Tiny Hole</a>: <a href=\"../../../physics/optics/pinhole-camera/#step2\">its step 2</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.10": "<a href=\"../../../physics/optics/why-the-sky-is-blue/\">Why Is the Sky Blue?</a>: <a href=\"../../../physics/optics/why-the-sky-is-blue/#ch6\">its chapter 6</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/eye-vision/\">The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens</a>",
+  "site.rel.1": "<a href=\"../../../physics/optics/eye-vision/\">Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight</a>",
   "site.rel.2": "<a href=\"../../../physics/optics/lens/\">Convex Lens Images: Ray Diagrams, Table and Lens Formula</a>",
   "site.rel.3": "<a href=\"../../colour/what-colour-is/\">What Colour Is</a>",
   "site.rel.4": "<a href=\"../../../computing/ml/noise-into-pictures/\">How a Machine Turns Noise into a Picture</a>"

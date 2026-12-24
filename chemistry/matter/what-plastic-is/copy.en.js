@@ -372,6 +372,6 @@ window.ESSAY_COPY.en = {
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../molecules-atoms/\">Atoms and Molecules</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/materials-science/\">Materials Science · When Stress Becomes Fracture</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/activation-energy/\">Activation Energy · The Hill a Reaction Has to Climb</a>",
+  "site.rel.3": "<a href=\"../../reactions/activation-energy/\">Activation Energy: Definition, Diagram and Arrhenius Equation</a>",
   "site.rel.4": "<a href=\"../../../earth/climate/carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>"
 };

@@ -13,7 +13,7 @@
 .sw{display:inline-block;width:14px;height:10px;border-radius:2px;flex:0 0 auto}.sw-cyan{background:#67d7f9}.sw-orange{background:#ffb454}.sw-white{background:#e8edf4}.sw-raw{background:#55657a}
 .sw-ghost{background:transparent;border:1.5px dashed #8696aa}.sw-dot{background:#e8edf4;border-radius:50%;width:9px;height:9px}
 .sw-ring{background:transparent;border:2.5px solid #ffb454;border-radius:50%;width:11px;height:11px}.sw-ringc{background:transparent;border:2.5px solid #67d7f9;border-radius:50%;width:11px;height:11px}
-.sw-eq{width:2px;height:14px;background:repeating-linear-gradient(#ff7a93 0 3px,transparent 3px 5px)}.sw-frame{background:transparent;border:1.5px solid #e8edf4}
+.sw-flask{background:linear-gradient(90deg,#8d97a3 50%,#de288c 50%)}.sw-eq{width:2px;height:14px;background:repeating-linear-gradient(#ff7a93 0 3px,transparent 3px 5px)}.sw-frame{background:transparent;border:1.5px solid #e8edf4}
 .sw-band{background:rgba(255,180,84,.35);border:1px solid #ffb454}.sw-ind{background:linear-gradient(90deg,#dc3232,#f0c83c)}
 .pick-label{color:var(--muted);font-size:14px;margin:4px 0 -4px}
 .btn.toggle[aria-pressed="true"]{border-color:var(--cyan);color:var(--cyan);font-weight:700}

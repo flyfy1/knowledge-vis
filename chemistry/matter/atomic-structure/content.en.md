@@ -14,11 +14,12 @@ stage: "Junior High"
 langLabel: "Language"
 c0title: "True scale · carbon atom · view {view} wide"
 c0tiny: "The nucleus is at the cross: {d} px across, too small to draw"
+c0balls: " (inside, as a sketch: 6 protons, 6 neutrons)"
 c0seen: "The orange disc is the nucleus: {d} px across"
 c0edge: "Edge of the pale cloud = atomic radius 77 pm"
 c0inside: "The whole frame is inside the atom"
 c1nuc: "Sketch: the nucleus (hugely enlarged)"
-c1p: "{Z} protons"
+c1p: "Protons: {Z}"
 c1n: "{N} neutrons"
 c1strip: "Element tiles: Z = 1 to 20 (outline = visited)"
 isoCommon: "This is the most common kind of {name} atom."
@@ -31,7 +32,7 @@ c2table: "Seats in each shell (filled = taken)"
 c2row: "Shell {L}  {n}/{cap}"
 c3chart: "Outer electrons (up) against atomic number Z (across)"
 c3atom: "{sym}: outer shell (bright ring) {c}/{cap}"
-c4atom: "{label}: {Z} protons, {e} electrons (sketch)"
+c4atom: "{label}: protons {Z}, electrons {e} (sketch)"
 c4out: "Electrons taken away"
 fullYes: ", full, the same arrangement as {noble}."
 fullNo: ", not full."
@@ -62,7 +63,7 @@ x0t2r1b: "nucleus"
 x0t2r1e: "which element it is"
 x0t2r2a: "Neutron"
 x0t2r2b: "nucleus"
-x0t2r2e: "which isotope it is"
+x0t2r2e: "how heavy the atom is"
 x0t2r3a: "Electron"
 x0t2r3b: "shells"
 x0t2r3e: "chemistry and charge"
@@ -102,7 +103,7 @@ k1: "Protons"
 
 The **number of protons**. Six protons make carbon and seven make nitrogen, however many neutrons or electrons there are. Atoms of one element with different numbers of neutrons are **isotopes**: carbon-12 has 6 neutrons and makes up about 98.9% of natural carbon, carbon-13 has 7 (about 1.1%), and carbon-14 has 8 and occurs only in traces (<a class="xlink" href="https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism" rel="noopener">OpenStax</a>). {#x1p1 .explain}
 
-The nucleus holds two kinds of particle: **protons** carry one unit of positive charge, **neutrons** carry none, and the two weigh about the same. The electrons outside carry one unit of negative charge each and weigh only 1/1836 of a proton. The number of protons is the **atomic number** Z; the nucleus carries Z units of positive charge (the **nuclear charge**). Protons plus neutrons is the **mass number** A. The top picture draws the nucleus as a cluster of balls, a sketch, trillions of times larger than a real nucleus. The 20 tiles below are the elements Z = 1 to 20; tiles with a bright outline are ones you have visited. Atoms that are struck can give off light, which is where the colours of the aurora come from; see [[what-causes-the-northern-lights#ch2|What Causes the Northern Lights?, chapter 2]]. {#s1e .explain}
+The nucleus holds two kinds of particle: **protons** carry one unit of positive charge, **neutrons** carry none, and the two weigh about the same. The electrons outside carry one unit of negative charge each and weigh only 1/1836 of a proton. The number of protons is the **atomic number** Z; the nucleus carries Z units of positive charge (the **nuclear charge**). Protons plus neutrons is the **mass number** A. The upper part of the picture below draws the nucleus as a cluster of balls: a sketch, trillions of times larger than a real nucleus. The 20 tiles under it are the elements Z = 1 to 20; tiles with a bright outline are ones you have visited. Atoms that are struck can give off light, which is where the colours of the aurora come from; see [[what-causes-the-northern-lights#ch2|What Causes the Northern Lights?, chapter 2]]. {#s1e .explain}
 
 ::: html step1-2
 s1t: "What separates a carbon atom from a nitrogen atom? What makes an atom “be” carbon?"
@@ -117,10 +118,10 @@ nPlus: "+1 neutron"
 nReset: "Usual neutron count"
 :::
 
-What to watch: press “+1 proton” once, the lit tile jumps from carbon to nitrogen and the nucleus gains an orange ball. Then press “+1 neutron”: the lit tile stays put and only A goes up by 1. Neutrons can range from one below to two above the usual count; whether each combination is stable in nature is not judged here. {#s1hint .hint i18n=text}
+What to watch: press “+1 proton” once: the lit tile jumps from carbon to nitrogen and the nucleus gains an orange ball. Then press “+1 neutron”: the lit tile stays put and only A goes up by 1. Neutrons can range from one below to two above the usual count; whether each combination is stable in nature is not judged here. {#s1hint .hint i18n=text}
 
 ::: strings
-s1readout: "Z = {Z} protons → this is {name} ({sym}). {N} neutrons, so mass number A = {Z} + {N} = {A}. For a neutral atom the electrons match the protons: {Z}. {iso}"
+s1readout: "Z = {Z} → this is {name} ({sym}). {N} neutrons, so mass number A = {Z} + {N} = {A}. For a neutral atom the electrons match the protons: {Z}. {iso}"
 :::
 
 ## How are the electrons arranged? {#step2 h2=h2t pre=1}
@@ -133,7 +134,7 @@ nav2: "Shells"
 k2: "Shells"
 :::
 
-A neutral atom has Z electrons. Electrons sit in **shells** by distance from the nucleus, shell 1 being the closest. The school rule is a simplification: shell 1 holds at most 2, shell 2 at most 8, shell 3 takes 8 first, and only then does shell 4 start; an inner shell fills before the next one opens. The count in each shell, listed in order, is the **electron arrangement**, sodium is 2, 8, 1. **Diagram convention**: the rings mark roughly which layer an electron belongs to, not a track it runs on, and their sizes are not to scale. Real arrangements are subtler and come later in chemistry; this page stops at calcium (Z = 20). {#s2e .explain}
+A neutral atom has Z electrons. Electrons sit in **shells** by distance from the nucleus, shell 1 being the closest. The school rule is a simplification: shell 1 holds at most 2, shell 2 at most 8, shell 3 takes 8 first, and only then does shell 4 start; an inner shell fills before the next one opens. The count in each shell, listed in order, is the **electron arrangement**: sodium is 2, 8, 1. **Diagram convention**: the rings mark roughly which layer an electron belongs to, not a track it runs on, and their sizes are not to scale. Real arrangements are subtler and come later in chemistry; this page stops at calcium (Z = 20). {#s2e .explain}
 
 ::: html step2-2
 s2t: "Do the electrons crowd around the nucleus anyhow, or do they follow a rule?"
@@ -206,7 +207,7 @@ nav3: "Outer shell"
 k3: "Outer shell"
 :::
 
-The last number of the arrangement sets an atom’s “temperament”. The last shell in the arrangement is the **outer shell**, and its electrons are the outer electrons. An outer shell holds at most 8 (at most 2 if it is shell 1). A full outer shell makes an atom fairly **stable**: it neither gains nor loses electrons easily, which is why helium, neon and argon hardly react. Atoms with an unfilled outer shell tend to gain or lose electrons in reactions until the outer shell is full: as a rule of thumb, those with **fewer than 4** tend to **lose** them (sodium, magnesium), those with **more than 4** tend to **gain** the missing ones (oxygen, chlorine), and those with exactly 4 (carbon, silicon) do neither easily and usually share electrons instead. It is a rule of thumb about tendencies, not a promise that a reaction happens, and hydrogen and boron are exceptions. Top chart: atomic number Z across, outer-electron count up; bottom: the shells of the chosen atom. {#s3e .explain}
+The last number of the arrangement sets an atom’s “temperament”. The last shell in the arrangement is the **outer shell**, and its electrons are the outer electrons. An outer shell holds at most 8 (at most 2 if it is shell 1). A full outer shell makes an atom fairly **stable**: it neither gains nor loses electrons easily, which is why helium, neon and argon hardly react. Atoms with an unfilled outer shell tend to gain or lose electrons in reactions until the outer shell is full: as a rule of thumb, those with **fewer than 4** tend to **lose** them (sodium, magnesium), those with **more than 4** tend to **gain** the missing ones (oxygen, chlorine), and those with exactly 4 (carbon, silicon) do neither easily and usually share electrons instead. It is a rule of thumb about tendencies, not a promise that a reaction happens, and hydrogen and boron are exceptions. The bar chart has atomic number Z across and the outer-electron count up; the drawing shows the shells of the chosen atom. {#s3e .explain}
 
 ::: html step3-2
 s3t: "Why does neon barely react with anything, while sodium reacts violently with water?"
@@ -216,7 +217,7 @@ s3lgGain: "More than 4: tends to gain"
 s3lgShare: "Exactly 4: usually shares"
 :::
 
-What to watch: drag Z slowly from 1 to 20. The bars climb one step at a time, hit full, then drop back to 1, every drop is a new shell opening. The cyan (full) bars sit exactly at Z = 2, 10 and 18: helium, neon, argon. {#s3hint .hint i18n=text}
+What to watch: drag Z slowly from 1 to 20. The bars climb one step at a time, hit full, then drop back to 1; every drop is a new shell opening. The cyan (full) bars sit exactly at Z = 2, 10 and 18: helium, neon, argon. {#s3hint .hint i18n=text}
 
 ::: strings
 vLoseH: "This is its only electron: losing it leaves a bare proton (H⁺), gaining one fills the shell; most often hydrogen shares electrons with another atom."
@@ -238,9 +239,9 @@ nav4: "Ions"
 k4: "Ions"
 :::
 
-**Charge = protons − electrons.** Sodium has 11 protons; after losing one electron it has 10, so 11 − 10 = +1, written Na⁺. It is still sodium, because the number of protons has not changed. {#x4p1 .explain}
+**Charge = protons − electrons.** Potassium has 19 protons. After losing one electron it has 18 left, so the charge is 19 − 18 = +1, written K⁺. It is still potassium, because the number of protons has not changed. {#x4p1 .explain}
 
-Gaining or losing electrons leaves Z unchanged, so it is still the same element, but the electrons no longer match the protons, so the particle carries a charge. A charged particle like this is an **ion**. Its **net charge** = protons − electrons: positive ions are cations, negative ones anions, and the charge goes top right of the symbol, Na⁺ (one unit of positive charge), Mg²⁺, Cl⁻, O²⁻. Pick an element, then use the buttons to take electrons away or add them: at most 3 either way, and never past the neighbouring noble-gas arrangement (helium, neon, argon). {#s4e .explain}
+A particle whose electrons do not match its protons carries a charge and is called an **ion**. Positive ions are cations, negative ones anions, and the charge goes top right of the symbol, K⁺ (one unit of positive charge) or Cl⁻ (one unit of negative charge). Pick an element, then use the buttons to take electrons away or add them: at most 3 either way, and never past the neighbouring noble-gas arrangement (helium, neon, argon). {#s4e .explain}
 
 ::: html step4-2
 s4t: "After sodium loses one electron, is it still sodium? What charge does it carry?"
@@ -257,11 +258,12 @@ quiz2B: "Mg²⁻ (gains 2 electrons)"
 quiz2C: "Mg⁶⁻ (gains 6 electrons)"
 :::
 
-What to watch: pick sodium (Z = 11) and press “Take 1 electron away” once, the single shell-3 electron flies off, and shell 2, already full, becomes the outer shell. Then pick chlorine (Z = 17) and press “Add 1 electron” once. How many presses, and which button, for magnesium and for oxygen? Guess from the outer-shell rule before pressing. {#s4hint .hint i18n=text}
+What to watch: pick sodium (Z = 11) and press “Take 1 electron away” once: the single shell-3 electron flies off, and shell 2, already full, becomes the outer shell. Then pick chlorine (Z = 17) and press “Add 1 electron” once. How many presses, and which button, for magnesium and for oxygen? Guess from the outer-shell rule before pressing. {#s4hint .hint i18n=text}
 
 ::: strings
 correct2: "Right: only 2 outer electrons; losing them uncovers the full shell 2. 12 protons, 10 electrons: net charge +2."
 wrong2: "Not quite: 2 outer electrons is fewer than 4. Which fills the outer shell more easily, losing 2 or gaining 6?"
+s4bare: "Protons: {Z} (still {name}), electrons: 0, net charge {Z} − 0 = {q} → {label}. No electrons are left, only the bare nucleus: for ordinary hydrogen a single proton."
 s4readout: "Protons: {Z} (still {name}), electrons: {e}, net charge {Z} − {e} = {q} → {label}. Arrangement {arr}, outer shell {c}/{cap}{full}"
 :::
 
@@ -274,6 +276,28 @@ nav5: "Examples"
 ::: html step5-1
 k5: "Examples"
 :::
+
+First try these two {#x5h4 .sub tag=h3 i18n=text}
+
+::: html step5-4
+quiz3Prompt: "An atom has Z = 9. Which element is it?"
+quiz3A: "Oxygen (O)"
+quiz3B: "Fluorine (F)"
+quiz3C: "Neon (Ne)"
+quiz4Prompt: "A particle has 8 protons and 10 electrons. What is it?"
+quiz4A: "An oxygen atom with no charge"
+quiz4B: "An oxygen ion with charge +2"
+quiz4C: "An oxygen ion with charge −2"
+:::
+
+::: strings
+correct3: "Right. The number of protons alone decides the element: 9 is fluorine, whatever its electrons or neutrons."
+wrong3: "Not quite. Oxygen has 8 protons and neon 10. Look for the element with exactly 9 in the table of the first 20."
+correct4: "Right. Charge = 8 − 10 = −2, written O²⁻."
+wrong4: "Look again: 8 protons and 10 electrons. Which is more, and by how many?"
+:::
+
+Four worked examples {#x5h5 .sub tag=h3 i18n=text}
 
 ::: html step5-2
 x5t1r0a: "Atom or ion"

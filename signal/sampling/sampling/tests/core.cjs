@@ -23,6 +23,7 @@ near(M.wheel(24).appHz, 0, 1e-12, 'f = 24 stands still'); ok(!M.wheel(24).edge, 
 near(M.wheel(23).appHz, -1, 1e-12, 'f = 23 looks like −1 rev/s (backwards)');
 near(M.wheel(23).step, 345, 1e-12, '345° per frame'); near(M.wheel(23).app, -15, 1e-12, '−15° per frame'); assert.equal(M.wheel(23).turns, 1); checks++;
 near(M.wheel(25).appHz, 1, 1e-12, 'f = 25 looks like +1 rev/s');
+{ const w = M.wheelN(4.6, 5); near(w.rate, 23, 1e-9, '23 spokes a second'); near(w.appHz, -0.2, 1e-9, 'worked example in the lab'); for (const f of [3, 17.3, 41]) near(M.wheelN(f, 1).appHz, M.wheel(f).appHz, 1e-12, 'one spoke is the old wheel'); ok(M.reconRun(3, 0).eLine > 10 * M.reconRun(3, 0).eOrig, 'straight lines miss the wave'); }
 ok(M.wheel(12).edge && M.wheel(36).edge, 'half a turn per frame is ambiguous');
 for (let f = 0; f <= 50; f += 0.5) {
   const w = M.wheel(f);
@@ -111,7 +112,7 @@ for (const l of ['zh', 'en']) for (const [k, v] of Object.entries(STRINGS[l])) o
 const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8'), app = fs.readFileSync(path.join(dir, 'app.js'), 'utf8');
 for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRINGS.zh[m[1]] !== undefined, 'missing key ' + m[1]);
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
-for (const id of ['f0', 'play0', 'reset0', 'f1', 'k1', 'all1', 'fs2', 'f2', 'checkQuiz', 'f3', 'p3', 'b4', 'fs4', 'fc5', 'n5']) ok(html.includes(`id="${id}"`), 'control ' + id);
+for (const id of ['f0', 'n0', 'lines3', 'play0', 'reset0', 'f1', 'k1', 'all1', 'fs2', 'f2', 'checkQuiz', 'f3', 'p3', 'b4', 'fs4', 'fc5', 'n5']) ok(html.includes(`id="${id}"`), 'control ' + id);
 
 // ---- deep links land on existing step anchors ----
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);

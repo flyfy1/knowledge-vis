@@ -37,3 +37,13 @@ Dropped from the earlier lesson: the bars for six frequencies and the exact-agai
 ## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
 
 Recomputed: flat-rate loan (319.44, 299.71, 790, 9.3%), interest overtaking deposits in year 27 at 5% and year 18 at 8%, the two crossings of the three prizes, the 0.03-point gain from monthly to daily at 8%. Corrected: going from 7% to 14% multiplies the interest on interest after 30 years by about ten ($4,512 to $45,750), not "several times". Links to #step0 to #step6 from other pages checked against the subjects of the steps.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with both old editions (a1ba43d2c).
+
+| Loss or fault | Now |
+|---|---|
+| Years slider in the frequency lab | restored in step 1, with a second readout line in money for $10,000 |
+| Formula for many years, P(1 + r/m)^(mt), and its ceiling | restored in step 1 |
+| Flat-rate block used equal payments on a falling balance before they are explained | moved to the end of step 5 (anchor s0h2 kept) |

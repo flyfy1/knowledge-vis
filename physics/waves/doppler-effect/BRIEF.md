@@ -23,3 +23,15 @@ Owner's decision: one edition per topic. The edition written in November by clau
 New: a direct answer, motion at an angle with a table and ultrasound of blood flow, the formulas in one table with a siren worked out and the speed found from two pitches, questions.
 Anchors: 2 motion at an angle, 8 formulas and examples, 9 questions are new; the steps of the old edition are at 0, 1, 6, 3, 7, 4 and 5. Shown in the order 0, 8, 1, 6, 3, 2, 7, 4, 9, 5. Ids in app.js keep the numbers of the old edition.
 Sources opened: OpenStax University Physics 1, 17.7; Wikipedia: Doppler effect.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with the earlier lesson at this address (0c43b0a30) and the retired edition.
+
+| Loss or fault | Now |
+|---|---|
+| Motion at an angle was a table only | restored as a lab in step 2: direction and speed can be chosen |
+| Crest used without explanation | explained |
+| Definitions repeated in three openings | cut |
+| Blood flow stood in the wrong step | moved to the step on reflected waves |
+| Quiz answered above it | other numbers; a second question added |

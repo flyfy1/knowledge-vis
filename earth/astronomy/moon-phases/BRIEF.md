@@ -25,3 +25,12 @@ Owner's decision: one edition per topic. The edition written in November by clau
 New: a direct answer, a table of the eight phases with dates and rise and set times, questions. The side that always faces us was a subject of the earlier lesson; its figure is new.
 Anchors 0 to 5 keep the subjects of the earlier lesson; 6 moonrise, 7 table, 8 questions, 9 summary.
 Sources opened: NASA: Moon phases, Tidal locking, Eclipses; Wikipedia: Lunar phase. Opened by the fact-check agent: NASA: Top Moon questions; Wikipedia: Libration, Lunar eclipse. Ids in app.js keep the numbers of the old edition.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with the earlier lesson at this address (0c43b0a30) and the retired edition.
+
+| Loss | Now |
+|---|---|
+| Slider for the tilt of the orbit | restored in step 3: at 0° every full moon is a total eclipse |
+| Angle from the node | covered by the choice of full moon and year |

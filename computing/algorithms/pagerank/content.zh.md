@@ -162,7 +162,7 @@ nav5: 5 终章
 
 第 5 步 · 终章 {#s5k .step-kicker i18n=text}
 
-PageRank 把「重要」定义成随机冲浪者长期停留的概率：它既可以模拟，也可以迭代算出；入链数多不一定重要，来自重要页面的链接分量更重。链接只是搜索排名的一部分，其余见[[how-search-engines-rank-pages#ch7|《搜索引擎怎样给网页排名》第 7 章]]。 {#s5e .explain i18n=text}
+PageRank 把「重要」定义成随机冲浪者长期停留的概率：它既可以模拟，也可以迭代算出；入链数多不一定重要，来自重要页面的链接分量更重。链接只是搜索排名的一部分，其余见[[how-search-engines-rank-pages#ch7|《搜索引擎怎样给网页排名》第 7 章]]。 {#s5e .explain}
 
 ::: html step5-1
 c1t: 入链数会误导

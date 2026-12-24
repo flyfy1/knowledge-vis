@@ -42,6 +42,15 @@
    ]
   },
   {
+   "from": "activation-energy",
+   "links": [
+    {
+     "from": "step3",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "which-way-reactions-go",
    "links": [
     {

@@ -39,7 +39,7 @@ fo2b: "40° and 40°"
 fo3: "The arc is a semicircle"
 fo3a: "Always 90° (Thales’ theorem)"
 fo3b: "½ × 180° = 90°"
-fo4: "Opposite corners of a quadrilateral drawn in a circle"
+fo4: "Opposite corners of a quadrilateral drawn in a circle (a cyclic quadrilateral)"
 fo4a: "They add up to 180°"
 fo4b: "40° and 140°"
 :::
@@ -49,7 +49,7 @@ Steps 1 to 4 test the four rows one by one, and step 2 shows why the factor is o
 Meet the parts: two angles, two different vertices {#s0h .sub tag=h3 i18n=text}
 
 ::: html step0-2
-s0e: Question: what exactly separates a central angle from an inscribed angle? Circle O carries chord AB and a point P on the circumference. The **central angle** ∠AOB has its vertex at the centre and its sides are the radii OA and OB; the **inscribed angle** ∠APB has its vertex on the circumference and its sides are the chords PA and PB. A **chord** joins two points of the circle, and a chord through the centre is a diameter; the curve between A and B is an **arc**, and the one shorter than a semicircle is the **minor arc**. Drag P around the circle (or use the position-angle slider) and watch the name tags follow; the readout only reports the two angles as computed from coordinates — no conclusion yet. P may not coincide with A or B (the two chords degenerate and the angle is undefined), so near them it is stopped at least 2° away. This page treats plane circles only; real protractors have error, but these readings are exact geometry, not measurements.
+s0e: Question: what exactly separates a central angle from an inscribed angle? Circle O carries chord AB and a point P on the circumference. The **central angle** ∠AOB has its vertex at the centre and its sides are the radii OA and OB; the **inscribed angle** ∠APB has its vertex on the circumference and its sides are the chords PA and PB. A **chord** joins two points of the circle, and a chord through the centre is a diameter; the curve between A and B is an **arc**, and the one shorter than a semicircle is the **minor arc**. Drag P around the circle (or use the position-angle slider) and watch the name tags follow; the readout reports the two angles as computed from coordinates. P may not coincide with A or B (the two chords degenerate and the angle is undefined), so near them it is stopped at least 2° away. This page treats plane circles only; real protractors have error, but these readings are exact geometry, not measurements.
 canvasLabel: Interactive geometry for this step; instructions appear above
 posLab: Position angle of P (keyboard alternative)
 reset: Reset this step
@@ -74,6 +74,7 @@ lbMinor: minor arc
 lbMajor: major arc
 lbRadius: radius
 lbDiameter: diameter
+s0roMinor: Central angle ∠AOB = {aob}°; inscribed angle ∠APB = {apb}°. P is now on the minor arc, so the two angles face different arcs, ∠AOB the minor arc and ∠APB the long arc on the other side. Step 4 looks at this case.
 s0ro: Central angle ∠AOB = {aob}° (computed from coordinates); inscribed angle ∠APB = {apb}° (computed from coordinates). Both angles face the same arc AB: one vertex sits at the centre, the other on the circumference.
 s1ro: Central angle ∠AOB = {aob}°; inscribed angle ∠APB = {apb}° (computed geometrically, never by halving the central angle); half of the central angle = {half}°; difference = {diff}°.
 s1ledgerIdle: Nothing recorded yet. Drag P somewhere new and press “Record it”.
@@ -84,17 +85,21 @@ s1entry: Entry {i}: P at position angle {pos}°, ∠AOB = {aob}°, ∠APB = {apb
 
 ::: html step2-1
 s2k: Step 2
-s2e: Question: where does the factor 'one half' come from — can we draw it? First, recall two tools: in an **isosceles triangle**, equal sides face equal base angles; an **exterior angle** of a triangle is the supplement of one interior angle and equals the sum of the two non-adjacent interior angles (it will be marked on the figure). Press “Auxiliary line” one move at a time — never all at once: ①join OP and extend it into a diameter; ②spot the two isosceles triangles; ③the exterior angles enter; ④combine. Every number beside an equation is computed from coordinates, and dragging the central-angle slider recomputes all of them. This proof covers the main case, with the centre O inside the inscribed angle; when P stays on the major arc but comes close to A or B, O falls outside the angle and the same cut gives a subtraction. The Q&A in step 8 lists every case.
-centralLab2: Central angle ∠AOB (60°–160°)
-s2fixNote: Note: P is deliberately pinned in this step — only the central angle moves. The proof watches one fixed configuration: change the central angle and watch the whole chain of equalities recompute. Moving P close to A or B would switch to a different configuration (O falls outside the angle, and the two parts are subtracted). The central angle also stops at 60°: any smaller and B slides onto D, the end of the diameter, squashing the pink isosceles triangle into a line segment — there would be no second triangle left to split.
+s2e: Question: where does the factor 'one half' come from — can we draw it? First, recall two tools: in an **isosceles triangle**, equal sides face equal base angles; an **exterior angle** of a triangle is the supplement of one interior angle and equals the sum of the two non-adjacent interior angles (it will be marked on the figure). Press “Auxiliary line” one move at a time: ①join OP and extend it into a diameter; ②spot the two isosceles triangles; ③the exterior angles enter; ④combine. Every number beside an equation is computed from coordinates, and dragging the central-angle slider recomputes all of them. When you reach the end, press “O outside the angle” and go through the last line again. P now sits close to A, the diameter PD no longer runs between the two chords, and one sign in the equation changes. Is the result still one half?
+centralLab2: Central angle ∠AOB
+caseIn: O inside the angle
+caseOut: O outside the angle
+s2fixNote: P stays put in each of the two cases; only the central angle moves. Its range is limited so that B never slides onto D, the end of the diameter: there the pink triangle would be squashed into a line segment.
 proofNext: Auxiliary line: next move
 :::
 
 ::: strings
 s2stage0: Construction 0/4. Look first: P is on the major arc, and ∠APB and ∠AOB face the same arc AB. Press “Auxiliary line: next move” and split the angle one cut at a time.
 s2stage1: Construction 1/4. ①Join OP and extend it to meet the circle at D: PD is a diameter through the centre. OA, OB and OP are all radii, hence equally long (tick marks on the drawing).
+s2stage2out: Construction 2/4. ②Two isosceles triangles appear, partly overlapping. In △OAP, OA = OP, so the base angles ∠OAP = ∠OPA = {opa}° (cyan); in △OBP, OB = OP, so ∠OBP = ∠OPB = {opb}° (pink). All values computed from coordinates.
 s2stage2: Construction 2/4. ②The figure splits into two isosceles triangles: in △OAP, OA = OP, so the base angles ∠OAP = ∠OPA = {opa}° (cyan); in △OBP, OB = OP, so ∠OBP = ∠OPB = {opb}° (pink). All values computed from coordinates.
 s2stage3: Construction 3/4. ③Enter the exterior angle: ∠AOD is an exterior angle of △OAP, and ∠AOD = ∠OAP + ∠OPA = {opa} + {opa} = {aod}°; likewise ∠BOD = ∠OBP + ∠OPB = {opb} + {opb} = {bod}°. Both sides are computed, and they match.
+s2outNote: O lies outside ∠APB, so the diameter PD is not between the two chords. The parts are subtracted, and the result is still one half.
 s2stage4: Construction 4/4. ④Combine (click an angle in the equation below and the matching angle lights up in the figure):
 :::
 
@@ -102,14 +107,14 @@ s2stage4: Construction 4/4. ④Combine (click an angle in the equation below and
 
 ::: html step3-1
 s3k: Step 3
-s3e: Question: when AB itself is a diameter (central angle = a straight 180°), what is the inscribed angle? Drag P anywhere on the circle — try both semicircles — and the readout is computed from coordinates. Half of 180° is 90°, so this needs no new theorem: it is step 1's conclusion applied directly. It has a name of its own, **Thales' theorem**: the angle in a semicircle is a right angle. Now the counterexample slot: use the slider below to pull chord AB away from the centre (d > 0). AB becomes a long chord that misses the centre, and the angle immediately stops being 90° — only a chord through the centre counts as a diameter.
+s3e: Question: when AB itself is a diameter (central angle = a straight 180°), what is the inscribed angle? Drag P anywhere on the circle — try both semicircles — and the readout is computed from coordinates. Half of 180° is 90°, so this needs no new theorem: it is step 1's conclusion applied directly. It has a name of its own, **Thales' theorem**: the angle in a semicircle is a right angle. Now a counterexample: use the slider below to pull chord AB away from the centre (d > 0). AB becomes a long chord that misses the centre, and the angle immediately stops being 90° — only a chord through the centre counts as a diameter.
 s3bridge: At d = 0 the central angle is 180°. Move P around either semicircle: 90° is not a new rule, only half of the central angle.
 offsetLab: Distance d of chord AB from the centre (0 = through the centre)
 s3ledgerT: Ledger: positions of P in the diameter case
 :::
 
 ::: strings
-s3ro: ∠APB = {apb}° (computed from coordinates); chord AB sits at distance d = {d} from the centre.
+s3ro: ∠APB = {apb}° (computed from coordinates); chord AB is d = {d} × the radius away from the centre.
 s3right: AB passes through the centre — it is a diameter: wherever P stands on the circle (other than A or B), the computed angle is 90°.
 s3not: AB misses the centre — it is not a diameter: the angle is immediately no longer 90°. A merely 'long' chord cannot impersonate a diameter.
 s3ledgerIdle: Nothing recorded yet. Set d back to 0, drag P somewhere new and press “Record it”.
@@ -124,7 +129,7 @@ arcNameMinor: minor arc
 
 ::: html step4-1
 s4k: Step 4
-s4e: Question: if P moves onto the other arc (the minor arc), is it still the same angle? Keep A and B fixed and drag P across A or B. At the crossing instant, the arc P 'faces' switches to the other one, and the highlight in the figure swaps with it; a shadow point P′ stays on the opposite arc and shows its angle at the same time. Terms, where they first appear: the arc longer than a semicircle is the **major arc**; an angle greater than 180° is a **reflex angle**; two angles summing to 180° are **supplementary**. Expect the angle to jump from 40° to 140° — while the two angles always sum to 180°. The proof in step 2 still works here: with P on the minor arc the centre is always inside the angle, so the diameter PD again splits it into two parts that add up, and at the centre they add up to the reflex angle: reflex ∠AOB = 2∠APB.
+s4e: Question: if P moves onto the other arc (the minor arc), is it still the same angle? Keep A and B fixed and drag P across A or B. At the crossing instant, the arc P 'faces' switches to the other one, and the highlight in the figure swaps with it; a shadow point P′ stays on the opposite arc and shows its angle at the same time. Two more terms: an angle greater than 180° is a **reflex angle**; two angles summing to 180° are **supplementary**. Expect the angle to jump from 40° to 140° — while the two angles always sum to 180°. Why 180°: ∠APB + ∠AP′B = ½∠AOB + ½(360° − ∠AOB) = 180°. Change the central angle and watch one angle rise as the other falls. The proof in step 2 still works here: with P on the minor arc the centre is always inside the angle, so the diameter PD again splits it into two parts that add up, and at the centre they add up to the reflex angle: reflex ∠AOB = 2∠APB.
 s4bridge: Start with the angle on the major arc, then drag P across A/B to the minor arc: the chord stays fixed, but the two arc angles become supplementary.
 :::
 
@@ -132,8 +137,8 @@ s4bridge: Start with the angle on the major arc, then drag P across A/B to the m
 
 ::: html step5-1
 s5k: Step 5
-s5e: Question: can you use the last four steps' conclusions yourself? For ①②③, click an option — a correct answer locks the question, a wrong one lets you think again. ④ is hands-on; the pass rule is written under the figure: the computed angle must lie within 45° ± 1° and P must be on the major arc — half of the preset 90° central angle is 45°, and it is 45° everywhere on the major arc, so the real test is whether you put P on the right arc. Get all four right and a cleared message lights up at the end of this step.
-q1t: ①The central angle ∠AOB = 80°, and P is on the major arc. What is the inscribed angle ∠APB?
+s5e: Question: can you use the last four steps' conclusions yourself? For ①②③, click an option — a correct answer locks the question, a wrong one lets you think again. ④ is hands-on; the pass rule is written under the figure: the computed angle must lie within 45° ± 1° and P must be on the major arc. The central angle is preset to 90°. Get all four right and a cleared message lights up at the end of this step.
+q1t: ①The central angle ∠AOB = 110°, and P is on the major arc. What is the inscribed angle ∠APB?
 q2t: ②True or false: AB is a diameter and P is anywhere on the circle (P ≠ A, B). Then ∠APB is always 90°.
 optTrue: True
 optFalse: False
@@ -232,7 +237,7 @@ The vertex. A central angle has its vertex at the centre and radii as sides. An 
 
 How do you prove the theorem in every case? {#fq2 .sub tag=h3 i18n=text}
 
-There are three cases. If the centre lies on one side of the angle, one isosceles triangle and its exterior angle give the half at once. If the centre lies inside the angle, a diameter through the vertex cuts it into two such angles, and you add them, as in step 2. If the centre lies outside, you subtract them. {#fa2 .explain}
+There are three cases. If the centre lies on one side of the angle, one isosceles triangle and its exterior angle give the half at once. If the centre lies inside the angle, a diameter through the vertex cuts it into two such angles, and you add them, as in step 2. If the centre lies outside, you subtract them; press “O outside the angle” in step 2 to see it. {#fa2 .explain}
 
 Why is the angle sometimes 140° instead of 40°? {#fq3 .sub tag=h3 i18n=text}
 
@@ -240,7 +245,7 @@ Because the vertex has moved to the other arc. The angle now stands on the longe
 
 Is a 90° angle on the circle always on a diameter? {#fq4 .sub tag=h3 i18n=text}
 
-Yes. If ∠APB = 90° and A, B and P are on a circle, the central angle on that arc is 180°, so AB passes through the centre. ([[pythagoras#step4|Pythagoras, step 4]] tests for a right angle from the sides alone.) That gives a way to find the centre of a plate: put the corner of a sheet of paper on the rim, mark where its two edges cross the rim, and join the marks. Do it twice; the two diameters cross at the centre. You can try it at the end of step 7. {#fa4 .explain}
+Yes. If ∠APB = 90° and A, B and P are on a circle, the central angle on that arc is 180°, so AB passes through the centre. ([[pythagoras#step4|Pythagoras, step 4]] tests for a right angle from the sides alone.) That gives a way to find the centre of a plate with the corner of a sheet of paper; try it at the end of step 7. {#fa4 .explain}
 
 What about the angle between a tangent and a chord? {#fq5 .sub tag=h3 i18n=text}
 
