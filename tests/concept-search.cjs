@@ -2274,6 +2274,57 @@ chapters.push(
   ['帕斯卡打劫', 'pascal\'s mugging', PASCAL + '#ch8'],
   ['极小概率 极大价值', 'fanaticism decision theory', PASCAL + '#ch10'],
 );
+// what-the-turing-test-shows (2026-12-24, philosophy/mind).
+const TURING = 'philosophy/mind/what-the-turing-test-shows/';
+chapters.push(
+  ['图灵测试的规则', 'can machines think', TURING + '#ch1'],
+  ['图灵测试30%', 'Turing test pass rate', TURING + '#ch4'],
+  ['第一个聊天机器人', 'ELIZA chatbot', TURING + '#ch6'],
+  ['布洛克脑袋', 'Blockhead', TURING + '#ch7'],
+  ['中文房间论证', 'Chinese room argument', TURING + '#ch8'],
+  ['系统反驳', 'systems reply', TURING + '#ch9'],
+  ['图灵测试的争议', 'Turing test criticism', TURING + '#ch10'],
+);
+// which-came-first-chicken-or-egg (2026-12-24, philosophy/reasoning).
+const EGG = 'philosophy/reasoning/which-came-first-chicken-or-egg/';
+chapters.push(
+  ['鸡蛋的定义', 'what is a chicken egg', EGG + '#ch3'],
+  ['第一只鸡是怎么来的', 'was there a first chicken', EGG + '#ch4'],
+  ['红原鸡', 'red junglefowl', EGG + '#ch6'],
+  ['互相依赖', 'circular dependency', EGG + '#ch8'],
+  ['蛋壳蛋白证明先有鸡', 'ovocleidin-17', EGG + '#ch10'],
+);
+// how-vinyl-records-work (2026-12-24, arts/music).
+const VINYL = 'arts/music/how-vinyl-records-work/';
+chapters.push(
+  ['唱片怎么分左右声道', 'how do records play stereo', VINYL + '#ch3'],
+  ['内圈失真', 'inner groove distortion', VINYL + '#ch5'],
+  ['RIAA 曲线', 'why do turntables need a preamp', VINYL + '#ch6'],
+  ['黑胶唱片怎么做的', 'how are vinyl records made', VINYL + '#ch8'],
+  ['黑胶和CD哪个音质好', 'does vinyl sound better', VINYL + '#ch9'],
+  ['黑胶复兴', 'vinyl revival', VINYL + '#ch10'],
+);
+// why-we-cannot-remember-being-babies (2026-12-24, childhood/mind).
+const BABY = 'childhood/mind/why-we-cannot-remember-being-babies/';
+chapters.push(
+  ['人几岁开始记事', 'age of first memory', BABY + '#ch1'],
+  ['婴儿有记忆吗', 'do babies have memories', BABY + '#ch2'],
+  ['童年失忆', 'infantile amnesia', BABY + '#ch3'],
+  ['记忆什么时候丢的', 'when do we lose our baby memories', BABY + '#ch4'],
+  ['新生神经元与遗忘', 'new neurons and forgetting', BABY + '#ch5'],
+  ['真的记得还是听来的', 'remembering or being told', BABY + '#ch8'],
+);
+// how-fake-paintings-are-caught (2026-12-24, arts/visual).
+const FAKES = 'arts/visual/how-fake-paintings-are-caught/';
+chapters.push(
+  ['范梅赫伦', 'Han van Meegeren', FAKES + '#ch2'],
+  ['铅白测年', 'lead white dating', FAKES + '#ch3'],
+  ['旧画布', 'tree-ring dating of panels', FAKES + '#ch6'],
+  ['颜料断代', 'pigment dating', FAKES + '#ch6'],
+  ['归属鉴定', 'art attribution', FAKES + '#ch8'],
+  ['书画鉴定', 'Chinese painting connoisseurship', FAKES + '#ch9'],
+  ['AI 鉴定名画', 'can AI detect fake art', FAKES + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2720,6 +2771,31 @@ for (const q of ['为什么0不能做除数', 'why can\'t you divide by zero']) 
 for (const q of ['帕斯卡的赌注是什么', 'what is pascal\'s wager', '帕斯卡的赌注', 'pascal\'s wager']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === PASCAL, `"${q}" opens the page ${PASCAL} itself (got ${hit && hit.href})`);
+}
+// what-the-turing-test-shows: the question of the whole page opens the page itself.
+for (const q of ['图灵测试是什么', 'what is the turing test', 'AI通过图灵测试了吗', 'has any AI passed the Turing test']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === TURING, `"${q}" opens the page ${TURING} itself (got ${hit && hit.href})`);
+}
+// which-came-first-chicken-or-egg: the question of the whole page opens the page itself.
+for (const q of ['先有鸡还是先有蛋', 'which came first the chicken or the egg']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === EGG, `"${q}" opens the page ${EGG} itself (got ${hit && hit.href})`);
+}
+// how-vinyl-records-work: the question of the whole page opens the page itself.
+for (const q of ['黑胶唱片是怎么发声的', 'how do vinyl records work', '黑胶唱片原理', 'how does a vinyl record work']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === VINYL, `"${q}" opens the page ${VINYL} itself (got ${hit && hit.href})`);
+}
+// why-we-cannot-remember-being-babies: the question of the whole page opens the page itself.
+for (const q of ['为什么记不得小时候的事', 'why can\'t we remember being babies', '为什么不记得三岁以前的事', 'why don\'t we remember being babies']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === BABY, `"${q}" opens the page ${BABY} itself (got ${hit && hit.href})`);
+}
+// how-fake-paintings-are-caught: the question of the whole page opens the page itself.
+for (const q of ['假画是怎么鉴定出来的', 'how are art forgeries detected', '假画', 'how are fake paintings caught']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === FAKES, `"${q}" opens the page ${FAKES} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

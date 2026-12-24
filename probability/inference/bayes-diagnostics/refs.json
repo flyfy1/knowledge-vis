@@ -16,9 +16,23 @@
    "from": "s3e",
    "to": "will-anyone-want-it",
    "anchor": "ch5"
+  },
+  {
+   "from": "s3e",
+   "to": "how-fake-paintings-are-caught",
+   "anchor": "ch7"
   }
  ],
  "backlinks": [
+  {
+   "from": "how-fake-paintings-are-caught",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step3"
+    }
+   ]
+  },
   {
    "from": "how-vaccines-work",
    "links": [

@@ -58,6 +58,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch5.limit",
+   "to": "why-we-cannot-remember-being-babies",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch9.p2",
    "to": "how-we-know-what-causes-what",
    "anchor": "ch1"
@@ -95,6 +100,15 @@
     {
      "from": "ch11",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-we-cannot-remember-being-babies",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
     }
    ]
   },

@@ -231,8 +231,8 @@
       "stage": "senior",
       "order": 56,
       "title": {
-        "zh": "图灵测试：还没有定论的问题",
-        "en": "The Turing test: what is unsettled"
+        "zh": "图灵测试里没定论的事",
+        "en": "Open Questions About the Turing Test"
       },
       "description": {
         "zh": "截至 2026 年 12 月：两篇论文结论相反，争的是规则和它测的是什么。",

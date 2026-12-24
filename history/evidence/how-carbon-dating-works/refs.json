@@ -63,6 +63,11 @@
    "anchor": "ch9"
   },
   {
+   "from": "ch10.limit",
+   "to": "how-fake-paintings-are-caught",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch11.p5",
    "to": "what-the-black-death-changed",
    "anchor": null
@@ -79,6 +84,23 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-fake-paintings-are-caught",
+   "links": [
+    {
+     "from": "ch4",
+     "to": null
+    },
+    {
+     "from": "ch4",
+     "to": "ch5"
+    },
+    {
+     "from": "ch4",
+     "to": "ch10"
+    }
+   ]
+  },
   {
    "from": "what-killed-the-dinosaurs",
    "links": [
@@ -130,6 +152,15 @@
     {
      "from": "ch9",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "which-came-first-chicken-or-egg",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch1"
     }
    ]
   },

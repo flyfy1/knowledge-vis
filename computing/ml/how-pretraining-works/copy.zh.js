@@ -425,6 +425,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.sub": "机器学习",
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../what-a-neural-network-is/\">神经网络到底是什么</a>：<a href=\"../what-a-neural-network-is/#ch11\">该文第 11 章</a>",
+  "site.bl.2": "<a href=\"../../../philosophy/mind/what-the-turing-test-shows/\">图灵测试是什么？AI 通过了吗？</a>：<a href=\"../../../philosophy/mind/what-the-turing-test-shows/#ch7\">该文第 7 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../how-a-chatbot-writes/\">聊天 AI 是怎么“写”出一句话的</a>",
   "site.rel.2": "<a href=\"../what-a-frontier-model-takes/\">造出并运行一个最前沿的大语言模型，需要什么</a>",

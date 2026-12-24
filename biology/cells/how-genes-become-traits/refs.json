@@ -118,6 +118,15 @@
    ]
   },
   {
+   "from": "which-came-first-chicken-or-egg",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "binomial-normal",
    "links": [
     {

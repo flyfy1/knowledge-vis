@@ -48,6 +48,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch5.limit",
+   "to": "which-came-first-chicken-or-egg",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch7.p4",
    "to": "numbers-lie",
    "anchor": "c3"
@@ -190,6 +195,15 @@
     {
      "from": "ch5",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "which-came-first-chicken-or-egg",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch5"
     }
    ]
   },

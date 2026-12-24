@@ -33,6 +33,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch8.limit",
+   "to": "how-machine-translation-works",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch9.p2",
    "to": "what-consciousness-is",
    "anchor": "ch2"
@@ -48,16 +53,57 @@
    "anchor": "ch1"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-computers-cannot-compute",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-a-chatbot-writes",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "do-animals-have-language",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "what-consciousness-is",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "signal-detection",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch2"
+    }
+   ]
+  }
+ ],
  "related": [
-  "what-computers-cannot-compute",
-  "what-consciousness-is",
   "binomial-normal",
-  "signal-detection",
-  "how-a-chatbot-writes",
   "how-pretraining-works",
-  "how-arguments-work",
-  "do-animals-have-language"
+  "how-arguments-work"
  ],
  "bindings": [
   "c.a30",

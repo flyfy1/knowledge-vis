@@ -73,6 +73,11 @@
    "anchor": "step3"
   },
   {
+   "from": "ch7.limit",
+   "to": "how-vinyl-records-work",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch8.p7",
    "to": "switches-that-compute",
    "anchor": "ch9"
@@ -109,6 +114,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-vinyl-records-work",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch7"
+    }
+   ]
+  },
   {
    "from": "from-truth-tables-to-an-alu",
    "links": [

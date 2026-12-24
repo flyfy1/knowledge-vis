@@ -415,7 +415,7 @@
     <p data-i18n-html="ch7.p4">于是 CD 每秒要存 1,411,200 位，一分钟 10,584,000 字节，大约 10 MB，一张专辑几百兆字节。电话的要求低得多：固定电话的数字线路每秒采样 8,000 次，每次 8 位（还用了一条压扩曲线，让小声音分到更多台阶），每秒 64,000 位，所以电话里的声音闷闷的，高音都没了。今天的音乐 App 播放的多是有损压缩的音频，每秒一两百千比特，比 CD 小将近十倍，这又是第 9 章的事。</p>
     <p data-i18n-html="ch7.p5">把这一章和上一章放在一起看，会发现它们是同一件事：<strong>图是在空间上采样、在亮度上量化；声音是在时间上采样、在气压上量化。</strong>宽 × 高对应采样率 × 时长，每通道位深对应每样本位深，颜色通道对应声道。所以本文把它们当作同一个想法的两种用法。</p>
     <p data-i18n-html="ch7.p6">视频就是把两者叠起来：一秒几十张图，再配一条声音。用第 6 章的那笔账算一下，1920 × 1080 的画面每秒 30 帧、每像素 24 位，不压缩每秒要 1,492,992,000 位，将近 1.5 Gbit/s，多数家庭宽带都送不动。可网上看一部高清电影，每秒只要几 Mbit。差出来的几百倍，一部分来自“相邻两帧几乎一样”，一部分来自“人眼看不出的细节可以扔掉”，这是第 9 章的事。</p>
-    <p class="take" data-i18n-html="ch7.limit">这个模型只做均匀量化，没有做“抖动”（量化前加一点噪声，让底噪听起来更自然），也没有做压扩。实测的信噪比是对一个满幅正弦波、二十万个样本算出来的；位数很少时，公式 6.02n + 1.76 不再准确，你在 1 位、2 位时能看到实测和公式差得较多。</p>
+    <p class="take" data-i18n-html="ch7.limit">这个模型只做均匀量化，没有做“抖动”（量化前加一点噪声，让底噪听起来更自然），也没有做压扩。实测的信噪比是对一个满幅正弦波、二十万个样本算出来的；位数很少时，公式 6.02n + 1.76 不再准确，你在 1 位、2 位时能看到实测和公式差得较多。数字声音和黑胶唱片比起来怎么样，见<a href="../../../arts/music/how-vinyl-records-work/#ch9">《黑胶唱片为什么能发出声音》第 9 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch8">
@@ -511,9 +511,10 @@
   <div class="wrap">
     <h2 data-i18n="site.bl.title">被这些页面引用</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.bl.1"><a href="../from-truth-tables-to-an-alu/">从一张真值表到一台运算器</a></li>
-      <li data-i18n-html="site.bl.2"><a href="../../../signal/sampling/sampling/">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>：<a href="../../../signal/sampling/sampling/#step8">该课第 8 步</a></li>
-      <li data-i18n-html="site.bl.3"><a href="../../../tech/devices/how-qr-codes-work/">二维码原理：为什么脏了一块还能扫出来</a>：<a href="../../../tech/devices/how-qr-codes-work/#ch4">该文第 4 章</a> → <a href="#ch5">本页第 5 章</a>、<a href="#ch6">本页第 6 章</a></li>
+      <li data-i18n-html="site.bl.1"><a href="../../../arts/music/how-vinyl-records-work/">黑胶唱片原理：唱片为什么能发出声音？</a>：<a href="../../../arts/music/how-vinyl-records-work/#ch9">该文第 9 章</a> → <a href="#ch7">本页第 7 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../from-truth-tables-to-an-alu/">从一张真值表到一台运算器</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../../signal/sampling/sampling/">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>：<a href="../../../signal/sampling/sampling/#step8">该课第 8 步</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../../tech/devices/how-qr-codes-work/">二维码原理：为什么脏了一块还能扫出来</a>：<a href="../../../tech/devices/how-qr-codes-work/#ch4">该文第 4 章</a> → <a href="#ch5">本页第 5 章</a>、<a href="#ch6">本页第 6 章</a></li>
     </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
@@ -529,8 +530,8 @@
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>C. E. Shannon，A Mathematical Theory of Communication，Bell System Technical Journal 27，1948。ASA X3.4-1963 及 USAS X3.4-1967（ASCII）。GB 2312-1980《信息交换用汉字编码字符集 基本集》；《汉字内码扩展规范（GBK）》1.0 版，1995；GB 18030-2022《信息技术 中文编码字符集》。The Unicode Standard（Unicode Consortium，各版本说明）。F. Yergeau，UTF-8, a transformation format of ISO 10646，RFC 3629，2003。IEEE 754-2019，Standard for Floating-Point Arithmetic。WHATWG Encoding Standard（浏览器里 GBK、Windows-1252 和 UTF-16 的解码表）。W3C/IETF，PNG (Portable Network Graphics) Specification（RFC 2083，1997）。Microsoft，BMP 文件格式文档（BITMAPINFOHEADER）。Microsoft/IBM，RIFF WAVE 格式。IEC 60908（CD 数字音频，“红皮书”）。ITU-T G.711（电话的 64 kbit/s 脉冲编码调制）。W3Techs，Usage statistics of character encodings for websites。Python PEP 686。来源清单和每条事实的核对情况见本页目录下的 BRIEF.md。</p><p><strong>模型。</strong>第 1 章：对半查找，每一步问“是否 ≥ 中点”。第 2 章：任意整数按 2ᵂ 取模存入 W 位，再分别按无符号和补码读出。第 5 章：UTF-8 按 RFC 3629 手写；GBK、Windows-1252、UTF-16 用浏览器的 TextDecoder，GBK 和 Windows-1252 的写入由解码表反查得到。第 6 章：把 0–255 的值重新量化到 2ⁿ 级。第 7 章：中升型均匀量化器，信噪比对满幅正弦波的 20 万个样本实测。第 8 章：五个文件按 PNG、BMP、WAV 规范逐字节生成，PNG 的 CRC 和 Adler-32 校验由页面计算。这篇文章由 Claude（Anthropic 的 AI）写成，尚未经过人工评审。</p></div></footer>
 
 <script src="models.js?v=47ac7ed2"></script>
-<script src="copy.zh.js?v=84dcb88f"></script>
-<script src="copy.en.js?v=05f95033" onerror="void 0"></script>
+<script src="copy.zh.js?v=d840e502"></script>
+<script src="copy.en.js?v=5ade9d8d" onerror="void 0"></script>
 <script src="app.js?v=5377f905"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>

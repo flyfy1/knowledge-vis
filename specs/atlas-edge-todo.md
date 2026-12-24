@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-4049 linked page pairs · 2512 covered by an atlas edge · 82 with no concept on one side · **1455 to do**.
+4051 linked page pairs · 2559 covered by an atlas edge · 14 with no concept on one side · **1478 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -1851,9 +1851,22 @@ anchor; a link to the page top has no anchor).
 
 - `how-film-editing-works#ch10` → `what-switching-tasks-costs#ch8`: film-editing-frontier → media-multitasking-evidence
 
+## 乐器发声原理：琴弦、笛子和鼓怎么发出声音 / How Do Instruments Make Sound? Strings, Pipes and Drums → 黑胶唱片原理：唱片为什么能发出声音？ / How Do Vinyl Records Work? One Groove, a Whole Band
+
+- `how-instruments-make-sound#ch1` → `how-vinyl-records-work#ch2`: ? → groove-modulation
+
 ## 乐器发声原理：琴弦、笛子和鼓怎么发出声音 / How Do Instruments Make Sound? Strings, Pipes and Drums → 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move
 
 - `how-instruments-make-sound#ch8` → `why-rhythm-moves-us`: drum-membrane-modes → ?
+
+## 黑胶唱片原理：唱片为什么能发出声音？ / How Do Vinyl Records Work? One Groove, a Whole Band → 为什么有些音放在一起好听 / Why Some Notes Sound Good Together
+
+- `how-vinyl-records-work#ch2` → `why-notes-sound-good-together#ch1`: groove-modulation → harmonics-and-timbre
+- `how-vinyl-records-work#ch8` → `why-notes-sound-good-together#ch8`: record-pressing → equal-temperament
+
+## 黑胶唱片原理：唱片为什么能发出声音？ / How Do Vinyl Records Work? One Groove, a Whole Band → 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones
+
+- `how-vinyl-records-work#ch9` → `how-everything-becomes-bits#ch7`: vinyl-versus-digital → ?
 
 ## 为什么有些音放在一起好听 / Why Some Notes Sound Good Together → 采样定理与混叠：奈奎斯特频率、算例与频谱图解 / Nyquist Sampling Theorem and Aliasing, with Examples
 
@@ -1927,6 +1940,14 @@ anchor; a link to the page top has no anchor).
 ## 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture? → 什么颜色加什么颜色等于紫色、棕色？ / What Colors Make Brown or Purple?
 
 - `how-a-camera-makes-a-picture#ch8` → `how-paint-colours-mix#ch3`: bayer-demosaicing → mixing-purple-paint
+
+## 名画造假是怎么被识破的？ / How Are Fake Paintings Caught? → 什么颜色加什么颜色等于紫色、棕色？ / What Colors Make Brown or Purple?
+
+- `how-fake-paintings-are-caught#ch6` → `how-paint-colours-mix#ch1`: terminus-post-quem, anachronistic-pigment → ?
+
+## 名画造假是怎么被识破的？ / How Are Fake Paintings Caught? → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
+
+- `how-fake-paintings-are-caught#ch7` → `bayes-updating#step3`
 
 ## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight
 
@@ -2344,6 +2365,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-attachment-works#ch5` → `genetics-probability#step1`: sensitivity-transmission-gap → mendelian-inheritance
 
+## 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides → 为什么人不记得三岁以前的事？ / Why Can't We Remember Being Babies? Childhood Amnesia Explained
+
+- `how-attachment-works#ch7` → `why-we-cannot-remember-being-babies#ch11`: attachment-stability-prototype → ?
+
 ## 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides → 孩子是怎么学会说话的 / How Children Learn to Talk
 
 - `how-attachment-works#ch10` → `how-children-learn-to-talk`: attachment-frontier → ?
@@ -2361,6 +2386,21 @@ anchor; a link to the page top has no anchor).
 ## 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
 
 - `why-children-melt-down#ch4` → `what-stress-does#ch9`: co-regulation-mismatch-repair → ?
+
+## 为什么人不记得三岁以前的事？ / Why Can't We Remember Being Babies? Childhood Amnesia Explained → 大脑是怎么分工的 / Parts of the Brain and What They Do
+
+- `why-we-cannot-remember-being-babies#ch2` → `how-the-brain-divides-its-work#ch1`: infant-episodic-encoding → brain-regions-overview
+- `why-we-cannot-remember-being-babies#ch2` → `how-the-brain-divides-its-work#ch8`: infant-episodic-encoding → fmri-bold-signal
+
+## 为什么人不记得三岁以前的事？ / Why Can't We Remember Being Babies? Childhood Amnesia Explained → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `why-we-cannot-remember-being-babies#ch2` → `how-we-know-what-causes-what#ch6`: infant-episodic-encoding → statistical-power-replication
+- `why-we-cannot-remember-being-babies#ch7` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
+
+## 为什么人不记得三岁以前的事？ / Why Can't We Remember Being Babies? Childhood Amnesia Explained → 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides
+
+- `why-we-cannot-remember-being-babies#ch11` → `how-attachment-works#ch8`
+- `why-we-cannot-remember-being-babies#ch11` → `how-attachment-works#ch7`: ? → attachment-stability-prototype
 
 ## 管教：什么真的管用 / Discipline: What Actually Works → 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From
 
@@ -2481,6 +2521,10 @@ anchor; a link to the page top has no anchor).
 ## 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones → 像素是怎么到屏幕上的 / How Pixels Reach a Screen
 
 - `how-everything-becomes-bits#ch6` → `how-pixels-reach-a-screen`: bitmap-pixels-channels → ?
+
+## 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones → 黑胶唱片原理：唱片为什么能发出声音？ / How Do Vinyl Records Work? One Groove, a Whole Band
+
+- `how-everything-becomes-bits#ch7` → `how-vinyl-records-work#ch9`: ? → vinyl-versus-digital
 
 ## 什么是“计算”，有什么是永远算不出来的 / What Computing Is, and What Can Never Be Computed → 一堆开关是怎么学会算数的 / How a Pile of Switches Learned to Do Arithmetic
 
@@ -4892,6 +4936,10 @@ anchor; a link to the page top has no anchor).
 
 - `do-animals-have-language#ch1` → `how-many-languages-are-there#ch1`: design-features-of-language → ?
 
+## 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say → 图灵测试是什么？AI 通过了吗？ / Has Any AI Passed the Turing Test, and What Would That Show?
+
+- `do-animals-have-language#ch1` → `what-the-turing-test-shows#ch1`: design-features-of-language → imitation-game
+
 ## 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
 
 - `do-animals-have-language#ch4` → `bayes-updating#step4`: referential-alarm-calls → ?
@@ -5132,6 +5180,22 @@ anchor; a link to the page top has no anchor).
 
 - `what-consciousness-is#ch11` → `what-is-the-trolley-problem#ch10`: machine-consciousness-question → ethics-of-machines-frontier
 
+## 图灵测试是什么？AI 通过了吗？ / Has Any AI Passed the Turing Test, and What Would That Show? → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
+
+- `what-the-turing-test-shows#ch5` → `how-arguments-work#ch5`
+
+## 图灵测试是什么？AI 通过了吗？ / Has Any AI Passed the Turing Test, and What Would That Show? → 大模型的预训练：它到底在学什么，为什么学完就“知道”东西 / What Pretraining Teaches a Language Model
+
+- `what-the-turing-test-shows#ch7` → `how-pretraining-works#ch3`: lookup-table-mind → prediction-is-compression
+
+## 图灵测试是什么？AI 通过了吗？ / Has Any AI Passed the Turing Test, and What Would That Show? → 机器翻译的原理：翻译软件为什么还会翻错 / How Does Google Translate Work, and How Accurate Is It?
+
+- `what-the-turing-test-shows#ch8` → `how-machine-translation-works#ch3`: chinese-room → word-alignment-em
+
+## 图灵测试是什么？AI 通过了吗？ / Has Any AI Passed the Turing Test, and What Would That Show? → 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say
+
+- `what-the-turing-test-shows#ch10` → `do-animals-have-language#ch1`: turing-test-frontier → design-features-of-language
+
 ## 我们是不是活在模拟世界里：缸中之脑和睡美人 / Are We Living in a Simulation? What the Argument Really Says → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
 
 - `are-we-living-in-a-simulation#ch1` → `how-arguments-work#ch2`: simulation-trilemma → valid-vs-sound-argument
@@ -5151,6 +5215,10 @@ anchor; a link to the page top has no anchor).
 ## 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself → 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things
 
 - `how-arguments-work#ch3` → `why-we-believe-wrong-things#ch2`: conditional-reasoning-forms → ?
+
+## 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself → 先有鸡还是先有蛋？科学怎么回答 / Which Came First, the Chicken or the Egg? The Scientific Answer
+
+- `how-arguments-work#ch9` → `which-came-first-chicken-or-egg#ch3`: ? → definition-dependent-answer
 
 ## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
 
@@ -5180,6 +5248,31 @@ anchor; a link to the page top has no anchor).
 ## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 价格可以离谱多久 / How Long Can a Price Stay Wrong?
 
 - `how-science-decides#ch8` → `why-markets-go-mad#ch5`: ? → information-cascade-herding
+
+## 先有鸡还是先有蛋？科学怎么回答 / Which Came First, the Chicken or the Egg? The Scientific Answer → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
+
+- `which-came-first-chicken-or-egg#ch3` → `how-arguments-work#ch9`: definition-dependent-answer → ?
+- `which-came-first-chicken-or-egg#ch8` → `how-arguments-work#ch9`: circular-dependence → ?
+
+## 先有鸡还是先有蛋？科学怎么回答 / Which Came First, the Chicken or the Egg? The Scientific Answer → 基因是怎么决定性状的 / How Genes Become Traits
+
+- `which-came-first-chicken-or-egg#ch4` → `how-genes-become-traits#ch5`: no-first-member → polygenic-trait-bell-curve
+
+## 先有鸡还是先有蛋？科学怎么回答 / Which Came First, the Chicken or the Egg? The Scientific Answer → 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You
+
+- `which-came-first-chicken-or-egg#ch4` → `what-standard-deviation-means`: no-first-member → ?
+
+## 先有鸡还是先有蛋？科学怎么回答 / Which Came First, the Chicken or the Egg? The Scientific Answer → 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It?
+
+- `which-came-first-chicken-or-egg#ch6` → `how-carbon-dating-works#ch1`: chicken-domestication → radiocarbon-exchange-clock
+
+## 先有鸡还是先有蛋？科学怎么回答 / Which Came First, the Chicken or the Egg? The Scientific Answer → 项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律 / Why Projects Run Late: The Planning Fallacy, Critical Path and Brooks's Law
+
+- `which-came-first-chicken-or-egg#ch9` → `why-projects-run-late#ch8`: ? → brooks-law
+
+## 先有鸡还是先有蛋？科学怎么回答 / Which Came First, the Chicken or the Egg? The Scientific Answer → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `which-came-first-chicken-or-egg#ch9` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
 
 ## 芝诺悖论错在哪里，忒修斯之船还是原来那艘吗 / Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained → 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually
 
@@ -5531,6 +5624,10 @@ anchor; a link to the page top has no anchor).
 ## 大脑是怎么分工的 / Parts of the Brain and What They Do → 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight
 
 - `how-the-brain-divides-its-work#ch1` → `eye-vision#step2`: brain-regions-overview → eye-vision
+
+## 大脑是怎么分工的 / Parts of the Brain and What They Do → 为什么人不记得三岁以前的事？ / Why Can't We Remember Being Babies? Childhood Amnesia Explained
+
+- `how-the-brain-divides-its-work#ch1` → `why-we-cannot-remember-being-babies#ch2`: brain-regions-overview → infant-episodic-encoding
 
 ## 大脑是怎么分工的 / Parts of the Brain and What They Do → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 

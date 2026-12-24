@@ -155,6 +155,15 @@
    ]
   },
   {
+   "from": "which-came-first-chicken-or-egg",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "genetics-probability",
    "links": [
     {

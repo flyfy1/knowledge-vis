@@ -53,6 +53,11 @@
    "anchor": null
   },
   {
+   "from": "ch11.p6",
+   "to": "what-the-turing-test-shows",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch11.limit",
    "to": "what-is-the-trolley-problem",
    "anchor": "ch10"
@@ -85,6 +90,19 @@
   {
    "from": "what-is-the-trolley-problem",
    "links": [
+    {
+     "from": "ch10",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "what-the-turing-test-shows",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch2"
+    },
     {
      "from": "ch10",
      "to": "ch11"

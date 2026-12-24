@@ -68,6 +68,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch9.limit",
+   "to": "which-came-first-chicken-or-egg",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch10.p2",
    "to": "how-a-chatbot-writes",
    "anchor": "ch9"
@@ -138,6 +143,15 @@
    ]
   },
   {
+   "from": "what-the-turing-test-shows",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "are-we-living-in-a-simulation",
    "links": [
     {
@@ -156,6 +170,19 @@
     {
      "from": "ch11",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "which-came-first-chicken-or-egg",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch9"
+    },
+    {
+     "from": "ch8",
+     "to": "ch9"
     }
    ]
   },

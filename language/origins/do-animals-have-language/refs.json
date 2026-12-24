@@ -8,6 +8,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch1.limit",
+   "to": "what-the-turing-test-shows",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch3.p5",
    "to": "entropy",
    "anchor": "step2"
@@ -111,6 +116,15 @@
     {
      "from": "ch10",
      "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "what-the-turing-test-shows",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch1"
     }
    ]
   },

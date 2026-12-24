@@ -33,6 +33,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "s3e",
+   "to": "what-the-turing-test-shows",
+   "anchor": "ch2"
+  },
+  {
    "from": "s5hint",
    "to": "do-animals-have-language",
    "anchor": "ch4"
@@ -130,6 +135,15 @@
     {
      "from": "ch4",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "what-the-turing-test-shows",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step3"
     }
    ]
   },

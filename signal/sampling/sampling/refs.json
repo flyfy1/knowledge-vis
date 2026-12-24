@@ -3,6 +3,11 @@
  "page": "sampling",
  "refs": [
   {
+   "from": "s3e",
+   "to": "how-vinyl-records-work",
+   "anchor": "ch9"
+  },
+  {
    "from": "s4e",
    "to": "fourier",
    "anchor": "step5"
@@ -35,6 +40,15 @@
     {
      "from": "ch1",
      "to": "step7"
+    }
+   ]
+  },
+  {
+   "from": "how-vinyl-records-work",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "step3"
     }
    ]
   },

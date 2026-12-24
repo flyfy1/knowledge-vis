@@ -78,15 +78,65 @@
    "anchor": "ch1"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-evolution-works",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-firms-win",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "why-farming-began",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-arguments-work",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-achilles-catches-the-tortoise",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "is-time-travel-possible",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
  "related": [
   "what-killed-the-dinosaurs",
-  "how-arguments-work",
-  "how-evolution-works",
-  "why-achilles-catches-the-tortoise",
-  "why-farming-began",
   "how-carbon-dating-works",
-  "why-a-few-firms-win",
   "why-inventions-spread-slowly",
   "how-science-decides"
  ],

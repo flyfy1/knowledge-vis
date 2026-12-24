@@ -68,15 +68,57 @@
    "anchor": "ch7"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-children-learn-to-talk",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-attachment-works",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "what-sleep-does",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-the-brain-divides-its-work",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-we-forget",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
  "related": [
-  "why-we-forget",
-  "how-attachment-works",
   "regression-correlation",
-  "how-the-brain-divides-its-work",
   "neuroscience-basics",
-  "memory-attention",
-  "what-sleep-does"
+  "memory-attention"
  ],
  "bindings": [
   "ch1.a",

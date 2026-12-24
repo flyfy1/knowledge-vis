@@ -304,12 +304,14 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Childhood & Parenting",
   "site.crumb.sub": "How Children Think and Feel",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../learning/how-children-learn-to-talk/\">How Children Learn to Talk</a>: <a href=\"../../learning/how-children-learn-to-talk/#ch3\">its chapter 3</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.2": "<a href=\"../how-attachment-works/\">Attachment in Children: How It Works, and How Much It Decides</a>: <a href=\"../how-attachment-works/#ch7\">its chapter 7</a> → <a href=\"#ch11\">this page chapter 11</a>",
+  "site.bl.3": "<a href=\"../../../health/body/what-sleep-does/\">Stages of Sleep: What Deep Sleep and REM Do</a>: <a href=\"../../../health/body/what-sleep-does/#ch5\">its chapter 5</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.4": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">Parts of the Brain and What They Do</a>: <a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch1\">its chapter 1</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.5": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch1\">its chapter 1</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>",
-  "site.rel.2": "<a href=\"../how-attachment-works/\">Attachment in Children: How It Works, and How Much It Decides</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/regression-correlation/\">Regression & Correlation · The Best Line Through a Cloud</a>",
-  "site.rel.4": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">Parts of the Brain and What They Do</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/neuroscience-basics/\">Neuroscience Basics · From Rest to Spike</a>",
-  "site.rel.6": "<a href=\"../../../variants/claude-code/memory-attention/\">Psychology & Cognition · Attention, Memory & Interference</a>",
-  "site.rel.7": "<a href=\"../../../health/body/what-sleep-does/\">Stages of Sleep: What Deep Sleep and REM Do</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/regression-correlation/\">Regression & Correlation · The Best Line Through a Cloud</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/neuroscience-basics/\">Neuroscience Basics · From Rest to Spike</a>",
+  "site.rel.3": "<a href=\"../../../variants/claude-code/memory-attention/\">Psychology & Cognition · Attention, Memory & Interference</a>"
 };

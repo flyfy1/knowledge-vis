@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>频率响应与滤波器：波特图、截止频率与算例</title>
 <link rel="stylesheet" href="style.css?v=3f346da9">
-<script src="i18n.js?v=8ba3361a"></script>
+<script src="i18n.js?v=67f5664d"></script>
 <link rel="stylesheet" href="../../../lesson-shell.css?v=20261116">
 <link rel="stylesheet" href="../../../page-provenance.css?v=a0991b31aabc">
 
@@ -108,7 +108,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="s2k">第 2 步 · 波特图</p>
     <h2 data-i18n="s2t">波特图：工程师的读法</h2>
-    <p class="explain" data-i18n-html="s2e">把第 1 步量出来的两条曲线换上<strong>对数频率轴</strong>、幅值改用<strong>分贝</strong>（dB = 20·log₁₀|H|)，就是工程师天天看的<strong>波特图</strong>。拖动 R、C，截止频率 ωc = 1/(RC) 跟着跑：−3 dB 点（|H| = 1/√2 处）标在幅值图上，高频段的渐近线以 <strong>−20 dB/dec</strong>（频率每涨 10 倍，幅值掉 20 dB）贴着曲线，相位图上 φ(ωc) = −45° 的点也标出来——三处标注全由当前 R、C 现场算。</p>
+    <p class="explain" data-i18n-html="s2e">把第 1 步量出来的两条曲线换上<strong>对数频率轴</strong>、幅值改用<strong>分贝</strong>（dB = 20·log₁₀|H|)，就是工程师天天看的<strong>波特图</strong>。拖动 R、C，截止频率 ωc = 1/(RC) 跟着跑：−3 dB 点（|H| = 1/√2 处）标在幅值图上，高频段的渐近线以 <strong>−20 dB/dec</strong>（频率每涨 10 倍，幅值掉 20 dB）贴着曲线，相位图上 φ(ωc) = −45° 的点也标出来——三处标注全由当前 R、C 现场算。刻唱片时先把低音压小、放的时候再加回来，用的就是两条相反的曲线，见<a href="../../../arts/music/how-vinyl-records-work/#ch6">《黑胶唱片为什么能发出声音》第 6 章</a>。</p>
     <div class="controls">
       <label><span><span data-i18n="s2rLab">电阻 R</span> <span class="val" id="s2-r-val">1.0</span></span>
         <input type="range" id="s2-r" min="-0.7" max="0.7" step="0.01" value="0"></label>
@@ -311,19 +311,20 @@
     <h2 data-i18n="site.bl.title">被这些页面引用</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.bl.1"><a href="../../../arts/music/how-instruments-make-sound/">乐器发声原理：琴弦、笛子和鼓怎么发出声音</a>：<a href="../../../arts/music/how-instruments-make-sound/#ch2">该文第 2 章</a> → <a href="#step5">本页第 5 步</a></li>
-      <li data-i18n-html="site.bl.2"><a href="../../../arts/music/why-notes-sound-good-together/">为什么有些音放在一起好听</a>：<a href="../../../arts/music/why-notes-sound-good-together/#ch1">该文第 1 章</a> → <a href="#step5">本页第 5 步</a></li>
-      <li data-i18n-html="site.bl.3"><a href="../../../atlas/">知识地图 · 概念与联系</a>：→ <a href="#step5">本页第 5 步</a></li>
-      <li data-i18n-html="site.bl.4"><a href="../../../computing/systems/how-pcie-works/">PCIe 为什么能一代一代翻倍</a>：<a href="../../../computing/systems/how-pcie-works/#ch8">该文第 8 章</a></li>
-      <li data-i18n-html="site.bl.5"><a href="../../../engineering/structures/how-buildings-survive-earthquakes/">高楼怎么抗震？</a>：<a href="../../../engineering/structures/how-buildings-survive-earthquakes/#ch2">该文第 2 章</a> → <a href="#step5">本页第 5 步</a>；<a href="../../../engineering/structures/how-buildings-survive-earthquakes/#ch8">该文第 8 章</a></li>
-      <li data-i18n-html="site.bl.6"><a href="../../../engineering/structures/why-bridges-stand/">桥为什么不塌</a>：<a href="../../../engineering/structures/why-bridges-stand/#ch6">该文第 6 章</a> → <a href="#step5">本页第 5 步</a></li>
-      <li data-i18n-html="site.bl.7"><a href="../../../health/body/what-sleep-does/">睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么</a>：<a href="../../../health/body/what-sleep-does/#ch4">该文第 4 章</a> → <a href="#step5">本页第 5 步</a></li>
-      <li data-i18n-html="site.bl.8"><a href="../../../physics/waves/resonance/">共振 · 踩中节拍，小推也能荡高</a>：<a href="../../../physics/waves/resonance/#step3">该课第 3 步</a> → <a href="#step5">本页第 5 步</a>；<a href="../../../physics/waves/resonance/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
-      <li data-i18n-html="site.bl.9"><a href="../../sampling/modulation/">调制与频移 · 把信号搬上高频运走</a>：<a href="../../sampling/modulation/#step3">该课第 3 步</a> → <a href="#step2">本页第 2 步</a>；<a href="../../sampling/modulation/#step6">该课第 6 步</a> → <a href="#step5">本页第 5 步</a></li>
-      <li data-i18n-html="site.bl.10"><a href="../../sampling/sampling/">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>：<a href="../../sampling/sampling/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
-      <li data-i18n-html="site.bl.11"><a href="../how-radar-works/">雷达原理：一声回波怎么说出距离、速度和雨量</a>：<a href="../how-radar-works/#ch4">该文第 4 章</a></li>
-      <li data-i18n-html="site.bl.12"><a href="../../transforms/fourier/">傅里叶变换 · 一步一交互</a>：<a href="../../transforms/fourier/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
-      <li data-i18n-html="site.bl.13"><a href="../../../tech/energy/how-electricity-reaches-you/">按下开关的那一刻，电是从哪儿来的</a>：<a href="../../../tech/energy/how-electricity-reaches-you/#ch1">该文第 1 章</a> → <a href="#step5">本页第 5 步</a></li>
-      <li data-i18n-html="site.bl.14"><a href="../../../tech/home/how-noise-cancelling-works/">降噪耳机原理：声音是怎么被抵消的</a>：<a href="../../../tech/home/how-noise-cancelling-works/#ch5">该文第 5 章</a> → <a href="#step4">本页第 4 步</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../../arts/music/how-vinyl-records-work/">黑胶唱片原理：唱片为什么能发出声音？</a>：<a href="../../../arts/music/how-vinyl-records-work/#ch6">该文第 6 章</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../../arts/music/why-notes-sound-good-together/">为什么有些音放在一起好听</a>：<a href="../../../arts/music/why-notes-sound-good-together/#ch1">该文第 1 章</a> → <a href="#step5">本页第 5 步</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../../atlas/">知识地图 · 概念与联系</a>：→ <a href="#step5">本页第 5 步</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../../computing/systems/how-pcie-works/">PCIe 为什么能一代一代翻倍</a>：<a href="../../../computing/systems/how-pcie-works/#ch8">该文第 8 章</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../../../engineering/structures/how-buildings-survive-earthquakes/">高楼怎么抗震？</a>：<a href="../../../engineering/structures/how-buildings-survive-earthquakes/#ch2">该文第 2 章</a> → <a href="#step5">本页第 5 步</a>；<a href="../../../engineering/structures/how-buildings-survive-earthquakes/#ch8">该文第 8 章</a></li>
+      <li data-i18n-html="site.bl.7"><a href="../../../engineering/structures/why-bridges-stand/">桥为什么不塌</a>：<a href="../../../engineering/structures/why-bridges-stand/#ch6">该文第 6 章</a> → <a href="#step5">本页第 5 步</a></li>
+      <li data-i18n-html="site.bl.8"><a href="../../../health/body/what-sleep-does/">睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么</a>：<a href="../../../health/body/what-sleep-does/#ch4">该文第 4 章</a> → <a href="#step5">本页第 5 步</a></li>
+      <li data-i18n-html="site.bl.9"><a href="../../../physics/waves/resonance/">共振 · 踩中节拍，小推也能荡高</a>：<a href="../../../physics/waves/resonance/#step3">该课第 3 步</a> → <a href="#step5">本页第 5 步</a>；<a href="../../../physics/waves/resonance/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
+      <li data-i18n-html="site.bl.10"><a href="../../sampling/modulation/">调制与频移 · 把信号搬上高频运走</a>：<a href="../../sampling/modulation/#step3">该课第 3 步</a> → <a href="#step2">本页第 2 步</a>；<a href="../../sampling/modulation/#step6">该课第 6 步</a> → <a href="#step5">本页第 5 步</a></li>
+      <li data-i18n-html="site.bl.11"><a href="../../sampling/sampling/">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>：<a href="../../sampling/sampling/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.12"><a href="../how-radar-works/">雷达原理：一声回波怎么说出距离、速度和雨量</a>：<a href="../how-radar-works/#ch4">该文第 4 章</a></li>
+      <li data-i18n-html="site.bl.13"><a href="../../transforms/fourier/">傅里叶变换 · 一步一交互</a>：<a href="../../transforms/fourier/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
+      <li data-i18n-html="site.bl.14"><a href="../../../tech/energy/how-electricity-reaches-you/">按下开关的那一刻，电是从哪儿来的</a>：<a href="../../../tech/energy/how-electricity-reaches-you/#ch1">该文第 1 章</a> → <a href="#step5">本页第 5 步</a></li>
+      <li data-i18n-html="site.bl.15"><a href="../../../tech/home/how-noise-cancelling-works/">降噪耳机原理：声音是怎么被抵消的</a>：<a href="../../../tech/home/how-noise-cancelling-works/#ch5">该文第 5 章</a> → <a href="#step4">本页第 4 步</a></li>
     </ul>
   </div>
 </section>

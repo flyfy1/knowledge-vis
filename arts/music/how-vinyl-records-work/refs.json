@@ -48,16 +48,57 @@
    "anchor": "ch2"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-instruments-make-sound",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-everything-becomes-bits",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "electromagnetic-induction",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "sampling",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "frequency-response",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
  "related": [
   "fourier",
-  "electromagnetic-induction",
-  "how-instruments-make-sound",
   "projectile-circular",
-  "frequency-response",
-  "why-notes-sound-good-together",
-  "sampling",
-  "how-everything-becomes-bits"
+  "why-notes-sound-good-together"
  ],
  "bindings": [
   "ch1.rout",

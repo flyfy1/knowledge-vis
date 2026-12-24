@@ -304,12 +304,14 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "儿童成长与养育",
   "site.crumb.sub": "孩子的心智",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../learning/how-children-learn-to-talk/\">孩子是怎么学会说话的</a>：<a href=\"../../learning/how-children-learn-to-talk/#ch3\">该文第 3 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.2": "<a href=\"../how-attachment-works/\">依恋是怎么回事，它到底决定多少</a>：<a href=\"../how-attachment-works/#ch7\">该文第 7 章</a> → <a href=\"#ch11\">本页第 11 章</a>",
+  "site.bl.3": "<a href=\"../../../health/body/what-sleep-does/\">睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么</a>：<a href=\"../../../health/body/what-sleep-does/#ch5\">该文第 5 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.4": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">大脑是怎么分工的</a>：<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch1\">该文第 1 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.5": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch1\">该文第 1 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>",
-  "site.rel.2": "<a href=\"../how-attachment-works/\">依恋是怎么回事，它到底决定多少</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/regression-correlation/\">回归与相关 · 散点云里拉一条最贴的线</a>",
-  "site.rel.4": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">大脑是怎么分工的</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/neuroscience-basics/\">神经科学基础 · 从静息到脉冲</a>",
-  "site.rel.6": "<a href=\"../../../variants/claude-code/memory-attention/\">心理与认知 · 注意、记忆与干扰</a>",
-  "site.rel.7": "<a href=\"../../../health/body/what-sleep-does/\">睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/regression-correlation/\">回归与相关 · 散点云里拉一条最贴的线</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/neuroscience-basics/\">神经科学基础 · 从静息到脉冲</a>",
+  "site.rel.3": "<a href=\"../../../variants/claude-code/memory-attention/\">心理与认知 · 注意、记忆与干扰</a>"
 };

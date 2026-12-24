@@ -33,6 +33,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch6.limit",
+   "to": "how-paint-colours-mix",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch7.p4",
    "to": "bayes-diagnostics",
    "anchor": "step3"
@@ -53,16 +58,58 @@
    "anchor": "ch3"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-colour-is",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "when-buyers-cant-see-quality",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "how-carbon-dating-works",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-a-reactor-stays-critical",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "bayes-diagnostics",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
   "how-perspective-works",
   "how-a-camera-makes-a-picture",
-  "how-a-reactor-stays-critical",
-  "how-carbon-dating-works",
   "how-we-see-inside-the-body",
-  "what-colour-is",
   "bayes-updating",
-  "bayes-diagnostics",
   "overfitting"
  ],
  "bindings": [
