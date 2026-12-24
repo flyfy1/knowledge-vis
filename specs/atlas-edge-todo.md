@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3629 linked page pairs · 2287 covered by an atlas edge · 14 with no concept on one side · **1328 to do**.
+3643 linked page pairs · 2298 covered by an atlas edge · 14 with no concept on one side · **1331 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -3572,6 +3572,14 @@ anchor; a link to the page top has no anchor).
 
 - `why-3d-prints-fail#ch8` → `step-response`
 
+## 火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮 / How Do Trains Stay on the Track? Wheels, Curves, Rails and Maglev → 发动机和电动机的工作原理：油车和电车差在哪 / How Car Engines and Electric Motors Work: Gas vs Electric
+
+- `how-trains-stay-on-track#ch3` → `how-an-engine-moves-a-car#ch4`: ? → gearbox-torque-wheel-force
+
+## 火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮 / How Do Trains Stay on the Track? Wheels, Curves, Rails and Maglev → 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way
+
+- `how-trains-stay-on-track#ch5` → `resonance#step3`: hunting-oscillation → resonance
+
 ## 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink? → 压强 / Pressure
 
 - `why-ships-float#ch1` → `pressure#step2`
@@ -5729,6 +5737,10 @@ anchor; a link to the page top has no anchor).
 ## 芯片为什么越来越难做 / Why Chips Are Getting Harder to Make → 一部手机里的十个道理 / Ten Ideas Inside One Phone
 
 - `why-chips-are-hard#ch12` → `inside-a-phone`
+
+## 发动机和电动机的工作原理：油车和电车差在哪 / How Car Engines and Electric Motors Work: Gas vs Electric → 火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮 / How Do Trains Stay on the Track? Wheels, Curves, Rails and Maglev
+
+- `how-an-engine-moves-a-car#ch4` → `how-trains-stay-on-track#ch3`: gearbox-torque-wheel-force → ?
 
 ## 自来水是怎么来的，能直接喝吗 / How Water Treatment and Water Towers Work: From River to Tap → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
 

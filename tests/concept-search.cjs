@@ -2030,6 +2030,15 @@ chapters.push(
   ['准晶体', 'quasicrystal', TILES + '#ch8'],
   ['帽子瓷砖', 'einstein tile', TILES + '#ch9'],
 );
+// how-trains-stay-on-track (2026-12-24, engineering/rail).
+const RAIL = 'engineering/rail/how-trains-stay-on-track/';
+chapters.push(
+  ['火车没有差速器', 'how do trains turn', RAIL + '#ch2'],
+  ['蛇行运动', 'why do trains sway', RAIL + '#ch5'],
+  ['火车脱轨的原因', 'why do trains derail', RAIL + '#ch6'],
+  ['铁轨下面为什么铺石子', 'why are there rocks on train tracks', RAIL + '#ch8'],
+  ['磁浮', 'maglev', RAIL + '#ch9'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2351,6 +2360,11 @@ for (const q of ['细胞呼吸', 'cellular respiration']) {
 for (const q of ['密铺', 'what is a tessellation', '密铺是什么意思', 'tessellation']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === TILES, `"${q}" opens the page ${TILES} itself (got ${hit && hit.href})`);
+}
+// how-trains-stay-on-track: the question of the whole page opens the page itself.
+for (const q of ['火车为什么不会脱轨', 'how do trains stay on the track']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === RAIL, `"${q}" opens the page ${RAIL} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

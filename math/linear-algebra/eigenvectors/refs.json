@@ -76,6 +76,15 @@
    ]
   },
   {
+   "from": "how-trains-stay-on-track",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "why-bridges-stand",
    "links": [
     {

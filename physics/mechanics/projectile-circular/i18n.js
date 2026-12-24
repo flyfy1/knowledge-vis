@@ -44,7 +44,7 @@ const STR = {
     nav3: "3 圆周运动",
     s3step: "第 3 步 · ",
     s3k: "圆周运动",
-    s3e: "这一步要回答：小球绕圈匀速转动，为什么说它在“加速”？<strong>加速度</strong>描述的是速度（含方向）的变化。小球速率不变，但速度方向每时每刻在转，所以必须有一个指向圆心的加速度 a = v²/r（绿箭头），也就是<strong>向心加速度</strong>；速度方向沿圆的切线（橙箭头）。<strong>观察：</strong>改半径 r 与速率 v：绿箭头随 v² 增长、随 r 减小；周期 T = 2πr/v。点「剪断绳子」：向心的“拽”消失后，球沿着切线飞出去，不再转圈——这正是惯性。画面是 ¼ 倍速的慢放示意，可以暂停。",
+    s3e: "这一步要回答：小球绕圈匀速转动，为什么说它在“加速”？<strong>加速度</strong>描述的是速度（含方向）的变化。小球速率不变，但速度方向每时每刻在转，所以必须有一个指向圆心的加速度 a = v²/r（绿箭头），也就是<strong>向心加速度</strong>；速度方向沿圆的切线（橙箭头）。<strong>观察：</strong>改半径 r 与速率 v：绿箭头随 v² 增长、随 r 减小；周期 T = 2πr/v。点「剪断绳子」：向心的“拽”消失后，球沿着切线飞出去，不再转圈——这正是惯性。画面是 ¼ 倍速的慢放示意，可以暂停。铁路转弯处为什么把外侧的轨垫高，见<a href=\"../../../engineering/rail/how-trains-stay-on-track/#ch4\">《火车为什么不会脱轨》第 4 章</a>。",
     s3cv: "小球绕圈：橙色为速度（切线方向），绿色为指向圆心的加速度",
     pause: "暂停",
     cut: "剪断绳子",
@@ -103,9 +103,10 @@ const STR = {
     "site.crumb.cat": "物理与电路",
     "site.crumb.sub": "力学",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../math/linear-algebra/vectors/\">向量 · 有方向的量</a>：<a href=\"../../../math/linear-algebra/vectors/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../../electromagnetism/magnetic-force/\">洛伦兹力：公式、左手定则、圆周运动半径与周期</a>：<a href=\"../../electromagnetism/magnetic-force/#step1\">该课第 1 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../electromagnetism/magnetic-force/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.3": "<a href=\"../../modern/relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../../modern/relativity/#step7\">该课第 7 步</a> → <a href=\"#step5\">本页第 5 步</a>"
+    "site.bl.1": "<a href=\"../../../engineering/rail/how-trains-stay-on-track/\">火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮</a>：→ <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../engineering/rail/how-trains-stay-on-track/#ch4\">该文第 4 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.2": "<a href=\"../../../math/linear-algebra/vectors/\">向量 · 有方向的量</a>：<a href=\"../../../math/linear-algebra/vectors/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.3": "<a href=\"../../electromagnetism/magnetic-force/\">洛伦兹力：公式、左手定则、圆周运动半径与周期</a>：<a href=\"../../electromagnetism/magnetic-force/#step1\">该课第 1 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../electromagnetism/magnetic-force/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.4": "<a href=\"../../modern/relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../../modern/relativity/#step7\">该课第 7 步</a> → <a href=\"#step5\">本页第 5 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -150,7 +151,7 @@ const STR = {
     nav3: "3 Circular motion",
     s3step: "STEP 3 · ",
     s3k: "Circular motion",
-    s3e: "This step asks: a ball circles at constant speed — why call that “accelerating”? <strong>Acceleration</strong> measures change of velocity, direction included. The speed stays put, but the direction turns at every instant, so there must be an acceleration pointing to the centre, a = v²/r (green arrow): the <strong>centripetal acceleration</strong>; the velocity lies along the circle’s tangent (orange arrow). <strong>What to do:</strong> change the radius r and speed v: the green arrow grows with v² and shrinks with r; the period is T = 2πr/v. Press “Cut the string”: once the inward pull is gone the ball flies off along the tangent and stops circling — that is inertia. The picture is a ¼-speed slow-motion sketch and can be paused.",
+    s3e: "This step asks: a ball circles at constant speed — why call that “accelerating”? <strong>Acceleration</strong> measures change of velocity, direction included. The speed stays put, but the direction turns at every instant, so there must be an acceleration pointing to the centre, a = v²/r (green arrow): the <strong>centripetal acceleration</strong>; the velocity lies along the circle’s tangent (orange arrow). <strong>What to do:</strong> change the radius r and speed v: the green arrow grows with v² and shrinks with r; the period is T = 2πr/v. Press “Cut the string”: once the inward pull is gone the ball flies off along the tangent and stops circling — that is inertia. The picture is a ¼-speed slow-motion sketch and can be paused. For why the outer rail is raised on a railway curve, see <a href=\"../../../engineering/rail/how-trains-stay-on-track/#ch4\">How Do Trains Stay on the Track?, chapter 4</a>.",
     s3cv: "A ball on a circle: orange is velocity (tangent), green is the acceleration toward the centre",
     pause: "Pause",
     cut: "Cut the string",
@@ -209,9 +210,10 @@ const STR = {
     "site.crumb.cat": "Physics & Circuits",
     "site.crumb.sub": "Mechanics",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../math/linear-algebra/vectors/\">Vectors · Quantities With a Direction</a>: <a href=\"../../../math/linear-algebra/vectors/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../../electromagnetism/magnetic-force/\">Magnetic Force on a Moving Charge: F = qvB and r = mv/qB</a>: <a href=\"../../electromagnetism/magnetic-force/#step1\">its step 1</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../electromagnetism/magnetic-force/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.3": "<a href=\"../../modern/relativity/\">Special Relativity and Time Dilation, Explained Visually</a>: <a href=\"../../modern/relativity/#step7\">its step 7</a> → <a href=\"#step5\">this page step 5</a>"
+    "site.bl.1": "<a href=\"../../../engineering/rail/how-trains-stay-on-track/\">How Do Trains Stay on the Track? Wheels, Curves, Rails and Maglev</a>: → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../engineering/rail/how-trains-stay-on-track/#ch4\">its chapter 4</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.2": "<a href=\"../../../math/linear-algebra/vectors/\">Vectors · Quantities With a Direction</a>: <a href=\"../../../math/linear-algebra/vectors/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.3": "<a href=\"../../electromagnetism/magnetic-force/\">Magnetic Force on a Moving Charge: F = qvB and r = mv/qB</a>: <a href=\"../../electromagnetism/magnetic-force/#step1\">its step 1</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../electromagnetism/magnetic-force/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.4": "<a href=\"../../modern/relativity/\">Special Relativity and Time Dilation, Explained Visually</a>: <a href=\"../../modern/relativity/#step7\">its step 7</a> → <a href=\"#step5\">this page step 5</a>"
   }
 };
 let currentLang = 'en';

@@ -63,6 +63,11 @@
    "anchor": "ch4"
   },
   {
+   "from": "ch3.limit",
+   "to": "how-trains-stay-on-track",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch4.p2",
    "to": "parabola",
    "anchor": "step2"
@@ -143,6 +148,11 @@
    "anchor": "ch9"
   },
   {
+   "from": "ch6.limit",
+   "to": "how-trains-stay-on-track",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch7.p2",
    "to": "random-walks",
    "anchor": "ch5"
@@ -183,6 +193,19 @@
     {
      "from": "ch4",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-trains-stay-on-track",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch6"
+    },
+    {
+     "from": "ch7",
+     "to": "ch3"
     }
    ]
   },

@@ -170,7 +170,7 @@ nav5: 5 I & disturbances
 
 Step 5 · Adding I, and a disturbance {#s5k .step-kicker i18n=text}
 
-Drive the robot onto a slope: PD keeps it up, but forever **leaning at one fixed angle** — steady-state error. P only pushes as hard as the leftover error demands, the way a spring only pushes while it stays compressed. Now switch on **Ki**: it keeps a running ledger of the error, and once the ledger grows, it pushes that extra bit until the error is eaten and the robot stands truly vertical. But crank Ki too far (try past 250) and it over-corrects: the ledger overflows, and the body sinks into a slow, wide, endless sway. {#s5e .explain}
+Drive the robot onto a slope: PD keeps it up, but forever **leaning at one fixed angle** — steady-state error. P only pushes as hard as the leftover error demands, the way a spring only pushes while it stays compressed. Now switch on **Ki**: it keeps a running ledger of the error, and once the ledger grows, it pushes that extra bit until the error is eaten and the robot stands truly vertical. But crank Ki too far (try past 250) and it over-corrects: the ledger overflows, and the body sinks into a slow, wide, endless sway. Some maglev trains also float only because the current is adjusted every instant; see [[how-trains-stay-on-track#ch9|How Do Trains Stay on the Track?, chapter 9]]. {#s5e .explain}
 
 ::: html step5-1
 s5slope: Slope

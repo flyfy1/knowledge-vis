@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2166,
-    "edges": 3732,
+    "nodes": 2173,
+    "edges": 3743,
     "trails": 14,
     "questions": 124,
-    "fragments": 413
+    "fragments": 414
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -13115,6 +13115,131 @@
         "efficient-markets-random-walk",
         "active-management-arithmetic",
         "stock-market-frontier-2026"
+      ]
+    },
+    {
+      "concept": "conical-wheelset-steering",
+      "page": "projectile-circular",
+      "taughtBy": [
+        "projectile-circular"
+      ]
+    },
+    {
+      "concept": "conical-wheelset-steering",
+      "page": "how-an-engine-moves-a-car",
+      "taughtBy": [
+        "otto-cycle-compression-ratio",
+        "gearbox-torque-wheel-force",
+        "motor-torque-speed-curve",
+        "car-energy-ledger",
+        "regenerative-braking",
+        "well-to-wheel-emissions",
+        "car-powertrain-frontier-2026"
+      ]
+    },
+    {
+      "concept": "hunting-oscillation",
+      "page": "resonance",
+      "taughtBy": [
+        "resonance"
+      ]
+    },
+    {
+      "concept": "hunting-oscillation",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "hunting-oscillation",
+      "page": "eigenvectors",
+      "taughtBy": [
+        "eigen",
+        "vectors"
+      ]
+    },
+    {
+      "concept": "hunting-oscillation",
+      "page": "inverted-pendulum",
+      "taughtBy": [
+        "feedback"
+      ]
+    },
+    {
+      "concept": "flange-climb-derailment",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "continuous-welded-rail",
+      "page": "materials-science",
+      "taughtBy": [
+        "stress-strain"
+      ]
+    },
+    {
+      "concept": "continuous-welded-rail",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "magnetic-levitation",
+      "page": "electromagnetic-induction",
+      "taughtBy": [
+        "electromagnetic-induction"
+      ]
+    },
+    {
+      "concept": "magnetic-levitation",
+      "page": "magnets",
+      "taughtBy": [
+        "magnets"
+      ]
+    },
+    {
+      "concept": "magnetic-levitation",
+      "page": "inverted-pendulum",
+      "taughtBy": [
+        "feedback"
+      ]
+    },
+    {
+      "concept": "rail-frontier",
+      "page": "how-fluids-flow",
+      "taughtBy": [
+        "viscosity-shear-stress",
+        "bernoulli-principle",
+        "hagen-poiseuille-law",
+        "reynolds-number",
+        "vortex-shedding",
+        "boundary-layer-drag",
+        "turbulence-navier-stokes-frontier"
       ]
     },
     {
@@ -28718,22 +28843,22 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4504477,
+  "sizeBytes": 4515627,
   "questionsBytes": 173006,
-  "combinedBytes": 4677483,
-  "indexBytes": 85340,
+  "combinedBytes": 4688633,
+  "indexBytes": 85573,
   "chunkBytes": {
     "math.nodes": 76353,
-    "math.edges": 228235,
+    "math.edges": 228592,
     "math.questions": 36438,
     "waves.nodes": 120586,
-    "waves.edges": 222980,
+    "waves.edges": 223746,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
-    "circuits.edges": 95361,
+    "circuits.edges": 96124,
     "circuits.questions": 12351,
-    "systems.nodes": 62920,
-    "systems.edges": 158776,
+    "systems.nodes": 68299,
+    "systems.edges": 162911,
     "systems.questions": 21577,
     "measurement.nodes": 77307,
     "measurement.edges": 283435,
@@ -28747,7 +28872,7 @@
     "earth.nodes": 107017,
     "earth.edges": 151347,
     "earth.questions": 6822,
-    "computing.nodes": 515663,
+    "computing.nodes": 515676,
     "computing.edges": 494730,
     "computing.questions": 2766,
     "society.nodes": 454275,
@@ -28760,7 +28885,7 @@
     "titles.zh.math": 3345,
     "titles.zh.waves": 4938,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 2894,
+    "titles.zh.systems": 3040,
     "titles.zh.measurement": 3822,
     "titles.zh.matter": 4725,
     "titles.zh.life": 10109,
@@ -28771,7 +28896,7 @@
     "titles.en.math": 3935,
     "titles.en.waves": 5888,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 3503,
+    "titles.en.systems": 3703,
     "titles.en.measurement": 4379,
     "titles.en.matter": 5698,
     "titles.en.life": 12210,
@@ -28784,7 +28909,7 @@
     "titles.zh.math": 3345,
     "titles.zh.waves": 4938,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 2894,
+    "titles.zh.systems": 3040,
     "titles.zh.measurement": 3822,
     "titles.zh.matter": 4725,
     "titles.zh.life": 10109,
@@ -28795,7 +28920,7 @@
     "titles.en.math": 3935,
     "titles.en.waves": 5888,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 3503,
+    "titles.en.systems": 3703,
     "titles.en.measurement": 4379,
     "titles.en.matter": 5698,
     "titles.en.life": 12210,
@@ -28808,5 +28933,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 112795
+  "upfrontBytes": 113028
 }

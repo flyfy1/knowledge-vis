@@ -4,6 +4,7 @@
 The energy pyramid and trophic levels
 Conservation of mechanical energy
 Activation energy and the Arrhenius law
+Coned wheelsets and self-steering
 Displacement, draught and the load line
 DNA replication, transcription and translation
 Earthquake response spectrum: the force on every building period
@@ -19,11 +20,13 @@ Second-order step response · damping ratio and natural frequency
 Bending moment, second moment of area and the I-beam
 Circulation and the Kutta condition: why the top is faster
 Ductility: why codes allow damage but not collapse
+Hunting oscillation and critical speed
 Layer bonding: chains cross the boundary
 Metacentre and metacentric height
 The radar equation and the fourth-power law
 Rocket staging
 Euler buckling: slender struts bend before they crush
+Derailment and Nadal's limit
 Gravity turn and ascent losses
 Printed parts are weaker across layers
 Swept pulses, pulse compression and FMCW
@@ -31,6 +34,7 @@ Righting arm curve and angle of loll
 The soft storey: when all the sway gathers in one floor
 Angle of attack and stall
 Arches, cables and cable-stays: shapes in pure compression or pure tension
+Continuous welded rail
 Free surface effect
 Lift-to-drag ratio, two kinds of drag and glide ratio
 Far or fast: the Doppler dilemma
@@ -43,11 +47,13 @@ Melt flow limit
 How weather radar estimates rain, and why the beam climbs
 Re-entry heating and blunt bodies
 Self-weight and the limit on span: the square–cube law applied to bridges
+Track ballast and slab track
 Watertight compartments
 The economics of reusable rockets
 The Breguet range equation
 The Taipei 101 damper: strong against wind, limited in earthquakes
 Synthetic aperture radar and InSAR: measuring ground movement from space
+Magnetic levitation
 Progressive flooding: how the Titanic sank
 Resin and powder printing
 Bridge vibration: damping, tuned mass dampers and negative damping
@@ -55,6 +61,7 @@ Open questions in 3D printing
 The frontier of earthquake engineering (December 2026): usable right after
 The future of aircraft (2026)
 The radar frontier: phased arrays, new satellites, sensing networks (2026)
+The fastest trains (2026)
 Safety factors, probability of failure and metal fatigue
 Frontier: ship stability in waves
 The spaceflight frontier (2026)

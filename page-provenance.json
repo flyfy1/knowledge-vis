@@ -6262,6 +6262,21 @@
       "path": "arts/visual/which-shapes-tile-a-floor/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-trains-stay-on-track": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-trains-stay-on-track-20261224",
+      "kind": "original",
+      "sourceRevision": "82f18861cf8e73fed5d06a698ca9ac25701da3d0",
+      "previousSourceRevision": "82f18861cf8e73fed5d06a698ca9ac25701da3d0",
+      "scope": {
+        "zh": "整篇长文从零编写：火车是被轮缘卡在铁轨上的吗？；火车的车轮为什么是斜的？；火车没有差速器，怎么转弯？；铁路弯道为什么外侧高？；火车为什么会左右晃？；什么情况下火车会脱轨？；铁轨为什么有缝隙，高铁为什么没有？；铁轨下面为什么铺石子？；磁悬浮列车是怎么浮起来的？；现在最快的列车有多快？（2026 年 12 月）；坐火车时，能听到和感到什么？",
+        "en": "Whole essay written from scratch: Do flanges hold a train on the track?; Why are train wheels cone-shaped?; How do trains turn without a differential?; Why are railway curves banked?; Why do trains sway from side to side?; Why do trains derail?; Why do train tracks have gaps, and high-speed lines none?; Why are there rocks on train tracks?; How do maglev trains work?; What is the fastest train in the world? (December 2026); What can you hear and feel on a train?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "engineering/rail/how-trains-stay-on-track/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

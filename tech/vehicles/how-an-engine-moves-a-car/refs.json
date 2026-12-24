@@ -33,6 +33,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch4.limit",
+   "to": "how-trains-stay-on-track",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch5.p2",
    "to": "magnetic-force",
    "anchor": "step0"
@@ -94,6 +99,15 @@
     {
      "from": "ch5",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-trains-stay-on-track",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch4"
     }
    ]
   },

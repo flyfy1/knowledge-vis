@@ -248,7 +248,7 @@ What, then, are third to eighth for? Saving fuel. At a steady 110 km/h on the fl
 
 Since an engine cannot start from zero, there also has to be a clutch or a torque converter ahead of the gears, so that the engine can run while the wheels catch up. The model simplifies that stage by using the torque at 1,500 rpm.
 
-Applied to a real 160 kW electric car, with a test weight of about 1.9 tonnes, the same calculation gives {=ch4.leaf} seconds; the maker quotes 6.9. The model is about half a second slow. So use these times to compare one set-up with another, not to check an advertisement. Real electric cars are usually heavier too, so comparing at equal weight flatters them. {.take}
+Applied to a real 160 kW electric car, with a test weight of about 1.9 tonnes, the same calculation gives {=ch4.leaf} seconds; the maker quotes 6.9. The model is about half a second slow. So use these times to compare one set-up with another, not to check an advertisement. Real electric cars are usually heavier too, so comparing at equal weight flatters them. A train’s wheels are fixed in pairs to one axle, with no differential; for how it turns, see [[how-trains-stay-on-track#ch3|How Do Trains Stay on the Track?, chapter 3]]. {.take}
 
 ## How does an electric motor work, and why is its torque instant? {#ch5}
 

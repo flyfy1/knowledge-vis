@@ -44,7 +44,6 @@
       },
       "aliases": {
         "zh": [
-          "火车为什么不会脱轨",
           "火车怎么转弯",
           "火车轮子为什么是斜的",
           "火车没有差速器",
@@ -52,7 +51,6 @@
           "轮对"
         ],
         "en": [
-          "how do trains stay on the track",
           "how do trains turn",
           "why are train wheels conical",
           "wheelset",
@@ -199,12 +197,14 @@
       },
       "aliases": {
         "zh": [
+          "磁浮",
           "磁悬浮列车原理",
           "磁悬浮列车怎么浮起来",
           "超导磁悬浮",
           "直线电动机"
         ],
         "en": [
+          "maglev",
           "how do maglev trains work",
           "maglev train",
           "electromagnetic suspension",

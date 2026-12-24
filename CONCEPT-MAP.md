@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2166 个概念 · 3732 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2173 个概念 · 3743 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2990,6 +2990,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 能量金字塔与营养级 / The energy pyramid and trophic levels | ../biology/ecology/energy-pyramid/#step1 | energy-pyramid#step1 |
 | 机械能守恒 / Conservation of mechanical energy | ../physics/mechanics/mechanical-energy/#step1 | mechanical-energy#step1 |
 | 活化能与阿伦尼乌斯 / Activation energy and the Arrhenius law | ../chemistry/reactions/activation-energy/#step2 | activation-energy#step2 |
+| 锥形轮对与自动导向 / Coned wheelsets and self-steering | ../engineering/rail/how-trains-stay-on-track/#ch2 | how-trains-stay-on-track |
 | 排水量、吃水与载重线 / Displacement, draught and the load line | ../engineering/ships/why-ships-float/#ch2 | why-ships-float |
 | DNA 复制、转录与翻译 / DNA replication, transcription and translation | ../biology/cells/dna-replication/#step3 | dna-replication#step3 |
 | 地震反应谱：每种周期的楼各受多大的力 / Earthquake response spectrum: the force on every building period | ../engineering/structures/how-buildings-survive-earthquakes/#ch3 | how-buildings-survive-earthquakes |
@@ -3005,11 +3006,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 弯矩、惯性矩与工字梁 / Bending moment, second moment of area and the I-beam | ../engineering/structures/why-bridges-stand/#ch2 | why-bridges-stand |
 | 环量与库塔条件：上表面为什么更快 / Circulation and the Kutta condition: why the top is faster | ../engineering/flight/why-planes-fly/#ch3 | why-planes-fly |
 | 延性耗能：小震不坏、中震可修、大震不倒 / Ductility: why codes allow damage but not collapse | ../engineering/structures/how-buildings-survive-earthquakes/#ch4 | how-buildings-survive-earthquakes |
+| 蛇行与临界速度 / Hunting oscillation and critical speed | ../engineering/rail/how-trains-stay-on-track/#ch5 | how-trains-stay-on-track |
 | 层间粘合：分子链钻过界面 / Layer bonding: chains cross the boundary | ../engineering/making/why-3d-prints-fail/#ch2 | why-3d-prints-fail |
 | 稳心与稳心高 GM / Metacentre and metacentric height | ../engineering/ships/why-ships-float/#ch3 | why-ships-float |
 | 雷达方程和四次方定律 / The radar equation and the fourth-power law | ../signal/systems/how-radar-works/#ch2 | how-radar-works |
 | 火箭分级 / Rocket staging | ../engineering/flight/how-rockets-reach-orbit/#ch4 | how-rockets-reach-orbit |
 | 欧拉屈曲：细长的杆是被压弯的 / Euler buckling: slender struts bend before they crush | ../engineering/structures/why-bridges-stand/#ch3 | why-bridges-stand |
+| 脱轨与纳达尔界线 / Derailment and Nadal's limit | ../engineering/rail/how-trains-stay-on-track/#ch6 | how-trains-stay-on-track |
 | 重力转弯与上升损失 / Gravity turn and ascent losses | ../engineering/flight/how-rockets-reach-orbit/#ch5 | how-rockets-reach-orbit |
 | 打印件各方向强度不同 / Printed parts are weaker across layers | ../engineering/making/why-3d-prints-fail/#ch3 | why-3d-prints-fail |
 | 扫频脉冲、脉冲压缩和调频连续波 / Swept pulses, pulse compression and FMCW | ../signal/systems/how-radar-works/#ch4 | how-radar-works |
@@ -3017,6 +3020,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 软弱层：变形挤到一层，整层塌掉 / The soft storey: when all the sway gathers in one floor | ../engineering/structures/how-buildings-survive-earthquakes/#ch5 | how-buildings-survive-earthquakes |
 | 迎角与失速 / Angle of attack and stall | ../engineering/flight/why-planes-fly/#ch4 | why-planes-fly |
 | 拱、悬索与斜拉：只受压或只受拉的形状 / Arches, cables and cable-stays: shapes in pure compression or pure tension | ../engineering/structures/why-bridges-stand/#ch4 | why-bridges-stand |
+| 无缝线路 / Continuous welded rail | ../engineering/rail/how-trains-stay-on-track/#ch7 | how-trains-stay-on-track |
 | 自由液面效应 / Free surface effect | ../engineering/ships/why-ships-float/#ch6 | why-ships-float |
 | 升阻比、两种阻力与滑翔比 / Lift-to-drag ratio, two kinds of drag and glide ratio | ../engineering/flight/why-planes-fly/#ch5 | why-planes-fly |
 | 看得远还是测得快：多普勒两难 / Far or fast: the Doppler dilemma | ../signal/systems/how-radar-works/#ch5 | how-radar-works |
@@ -3029,11 +3033,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 天气雷达怎么估雨量，波束为什么越远越高 / How weather radar estimates rain, and why the beam climbs | ../signal/systems/how-radar-works/#ch6 | how-radar-works |
 | 再入加热与钝头 / Re-entry heating and blunt bodies | ../engineering/flight/how-rockets-reach-orbit/#ch8 | how-rockets-reach-orbit |
 | 自重与跨度极限：平方立方用在桥上 / Self-weight and the limit on span: the square–cube law applied to bridges | ../engineering/structures/why-bridges-stand/#ch5 | why-bridges-stand |
+| 道砟与无砟轨道 / Track ballast and slab track | ../engineering/rail/how-trains-stay-on-track/#ch8 | how-trains-stay-on-track |
 | 水密隔舱 / Watertight compartments | ../engineering/ships/why-ships-float/#ch7 | why-ships-float |
 | 火箭回收的经济账 / The economics of reusable rockets | ../engineering/flight/how-rockets-reach-orbit/#ch9 | how-rockets-reach-orbit |
 | 布雷盖航程公式 / The Breguet range equation | ../engineering/flight/why-planes-fly/#ch9 | why-planes-fly |
 | 台北 101 的阻尼器：抗风很灵，抗震有限 / The Taipei 101 damper: strong against wind, limited in earthquakes | ../engineering/structures/how-buildings-survive-earthquakes/#ch9 | how-buildings-survive-earthquakes |
 | 合成孔径雷达和 InSAR：从太空量地面移动 / Synthetic aperture radar and InSAR: measuring ground movement from space | ../signal/systems/how-radar-works/#ch8 | how-radar-works |
+| 磁悬浮 / Magnetic levitation | ../engineering/rail/how-trains-stay-on-track/#ch9 | how-trains-stay-on-track |
 | 渐进进水：泰坦尼克号怎样沉没 / Progressive flooding: how the Titanic sank | ../engineering/ships/why-ships-float/#ch8 | why-ships-float |
 | 光固化与粉末打印 / Resin and powder printing | ../engineering/making/why-3d-prints-fail/#ch9 | why-3d-prints-fail |
 | 桥的振动：阻尼、调谐质量阻尼器与负阻尼 / Bridge vibration: damping, tuned mass dampers and negative damping | ../engineering/structures/why-bridges-stand/#ch6 | why-bridges-stand |
@@ -3041,6 +3047,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 抗震的前沿（2026 年 12 月）：震后马上能用的楼 / The frontier of earthquake engineering (December 2026): usable right after | ../engineering/structures/how-buildings-survive-earthquakes/#ch10 | how-buildings-survive-earthquakes |
 | 未来的飞机（2026） / The future of aircraft (2026) | ../engineering/flight/why-planes-fly/#ch10 | why-planes-fly |
 | 雷达的前沿：相控阵、新卫星、通感一体（2026） / The radar frontier: phased arrays, new satellites, sensing networks (2026) | ../signal/systems/how-radar-works/#ch11 | how-radar-works |
+| 最快的列车（2026） / The fastest trains (2026) | ../engineering/rail/how-trains-stay-on-track/#ch10 | how-trains-stay-on-track |
 | 安全系数、失效概率与金属疲劳 / Safety factors, probability of failure and metal fatigue | ../engineering/structures/why-bridges-stand/#ch7 | why-bridges-stand |
 | 前沿：大浪里的船舶稳性 / Frontier: ship stability in waves | ../engineering/ships/why-ships-float/#ch10 | why-ships-float |
 | 航天前沿（2026） / The spaceflight frontier (2026) | ../engineering/flight/how-rockets-reach-orbit/#ch10 | how-rockets-reach-orbit |
@@ -4933,7 +4940,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-442 个页面拥有 2163 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+443 个页面拥有 2170 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -8707,6 +8714,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 熔化流量上限 / Melt flow limit | `engineering/making/why-3d-prints-fail/#ch7` |
 | 光固化与粉末打印 / Resin and powder printing | `engineering/making/why-3d-prints-fail/#ch9` |
 | 3D 打印的前沿 / Open questions in 3D printing | `engineering/making/why-3d-prints-fail/#ch11` |
+
+### 火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮 / How Do Trains Stay on the Track? Wheels, Curves, Rails and Maglev
+
+`engineering/rail/how-trains-stay-on-track/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 锥形轮对与自动导向 / Coned wheelsets and self-steering | `engineering/rail/how-trains-stay-on-track/#ch2` |
+| 蛇行与临界速度 / Hunting oscillation and critical speed | `engineering/rail/how-trains-stay-on-track/#ch5` |
+| 脱轨与纳达尔界线 / Derailment and Nadal's limit | `engineering/rail/how-trains-stay-on-track/#ch6` |
+| 无缝线路 / Continuous welded rail | `engineering/rail/how-trains-stay-on-track/#ch7` |
+| 道砟与无砟轨道 / Track ballast and slab track | `engineering/rail/how-trains-stay-on-track/#ch8` |
+| 磁悬浮 / Magnetic levitation | `engineering/rail/how-trains-stay-on-track/#ch9` |
+| 最快的列车（2026） / The fastest trains (2026) | `engineering/rail/how-trains-stay-on-track/#ch10` |
 
 ### 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink?
 

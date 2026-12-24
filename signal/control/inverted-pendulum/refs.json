@@ -8,6 +8,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "s5e",
+   "to": "how-trains-stay-on-track",
+   "anchor": "ch9"
+  },
+  {
    "from": "s6e",
    "to": "how-rockets-reach-orbit",
    "anchor": "ch9"
@@ -96,6 +101,15 @@
     {
      "from": "ch9",
      "to": "step6"
+    }
+   ]
+  },
+  {
+   "from": "how-trains-stay-on-track",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "step4"
     }
    ]
   },

@@ -35,7 +35,7 @@
           "V8 引擎",
           "Ignition",
           "Sparkplug",
-          "Maglev",
+          "V8 Maglev 编译器",
           "TurboFan",
           "懒解析",
           "即时编译"

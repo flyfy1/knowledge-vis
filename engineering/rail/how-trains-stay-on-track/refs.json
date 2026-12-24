@@ -58,16 +58,61 @@
    "anchor": "step2"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-bridges-stand",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch7"
+    },
+    {
+     "from": "ch6",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "electromagnetic-induction",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "projectile-circular",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "inverted-pendulum",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-an-engine-moves-a-car",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
  "related": [
-  "projectile-circular",
-  "how-an-engine-moves-a-car",
   "resonance",
-  "why-bridges-stand",
   "eigenvectors",
-  "inverted-pendulum",
   "materials-science",
-  "electromagnetic-induction",
   "magnets",
   "how-fluids-flow"
  ],

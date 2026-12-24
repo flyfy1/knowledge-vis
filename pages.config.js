@@ -92,6 +92,7 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "structures", name: { zh: "结构工程", en: "Structural Engineering" } },
     { id: "flight", name: { zh: "飞行", en: "Flight" } },
     { id: "ships", name: { zh: "船舶", en: "Ships" } },
+    { id: "rail", name: { zh: "铁路", en: "Rail" } },
     { id: "making", name: { zh: "动手制造", en: "Making Things" } }
   ],
   "probability": [
@@ -457,6 +458,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-cells-divide",
   "how-cells-make-energy",
   "which-shapes-tile-a-floor",
+  "how-trains-stay-on-track",
   "scarcity-moves"
 ];
 
@@ -3023,6 +3025,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "3D 打印件为什么会翘边、拉丝、从平台上脱落、沿着层断开？从塑料受热、冷却和收缩讲起，分清哪些有测量、哪些是经验，最后给出每种毛病该先改的一件事。", en: "Why do 3D prints warp, string, come loose or split between layers? The physics of heat, shrinkage and flow, and the one thing to change first for each fault." },
     tags: [{ zh: "3D 打印", en: "3D Printing" }, { zh: "制造", en: "Making" }, { zh: "材料", en: "Materials" }, { zh: "长文", en: "Long-form Essay" }],
     category: "engineering", subtopic: "making", stage: "senior", status: "live", path: "engineering/making/why-3d-prints-fail/", created: "2026-12-23"
+  },
+  {
+    slug: "how-trains-stay-on-track",
+    title: { zh: "火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮", en: "How Do Trains Stay on the Track? Wheels, Curves, Rails and Maglev" },
+    desc: { zh: "火车不是靠轮缘卡在铁轨上的。车轮有一点斜，两个轮子固定在一根轴上，偏了会自己滚回来。这篇讲清火车怎么转弯、为什么会晃、什么情况会脱轨、铁轨为什么有缝隙、下面为什么铺石子，以及磁悬浮的原理。", en: "Train wheels are slightly cone-shaped, so they steer themselves. How trains turn, why they sway or derail, why tracks have gaps and rocks, and how maglev works." },
+    tags: [{ zh: "铁路", en: "Railways" }, { zh: "高铁", en: "High-speed Rail" }, { zh: "磁悬浮", en: "Maglev" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "engineering", subtopic: "rail", stage: "senior", status: "live", path: "engineering/rail/how-trains-stay-on-track/", created: "2026-12-24"
   },
   {
     slug: "why-ships-float",
