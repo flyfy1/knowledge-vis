@@ -1,6 +1,7 @@
 {
   "slug": "how-porcelain-is-made",
   "kind": "essay",
+  "status": "live",
   "created": "2026-12-24",
   "category": "arts",
   "subtopic": "craft",
@@ -31,7 +32,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261224a",
+  "version": "20261224b",
   "generators": [
     {
       "run": "tools/figures.cjs",

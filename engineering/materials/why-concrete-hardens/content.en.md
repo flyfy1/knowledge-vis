@@ -88,7 +88,7 @@ cement: cement
 
 Today's cement was not one person's invention. People had burned lime for thousands of years. The English engineer John Smeaton, building the Eddystone lighthouse between 1755 and 1759, studied which kinds of lime harden under water. On 21 October 1824 Joseph Aspdin, a bricklayer in Leeds, was granted a patent for a material he called "Portland cement", because it looked like the stone from Portland. The American Cement Association says he burned it on his kitchen stove. Hotter kilns, turning kilns and the gypsum were added step by step by many others.
 
-**Limits of this chapter.** This is only the most common kind of cement. Many cements also contain slag, fly ash, ground limestone or calcined clay. Chapter 10 explains why. {.take}
+**Limits of this chapter.** This is only the most common kind of cement. Many cements also contain slag, fly ash, ground limestone or calcined clay. Chapter 10 explains why. For what happens to clay in a porcelain kiln, see [[how-porcelain-is-made#ch4|How Is Porcelain Made?, chapter 4]]. {.take}
 
 ## What happens when cement meets water? {#ch3}
 

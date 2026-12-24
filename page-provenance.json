@@ -6731,6 +6731,21 @@
       "path": "childhood/mind/does-birth-order-shape-personality/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-porcelain-is-made": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-porcelain-is-made-20261224",
+      "kind": "original",
+      "sourceRevision": "472f2877448e3a23800357da467c92ef92accd60",
+      "previousSourceRevision": "472f2877448e3a23800357da467c92ef92accd60",
+      "scope": {
+        "zh": "整篇长文从零编写：陶和瓷到底差在哪里？；瓷器是用什么做的？；泥巴为什么能捏成形，晾干时又为什么会裂？；泥进了窑，先跑掉的是什么水？；长石怎样变成“胶水”？；为什么烧完会小一圈？；光为什么能透过瓷？；釉面为什么会裂出细纹？；青瓷的青、釉里红和青花的蓝从哪里来？；瓷器最早是谁烧出来的？；欧洲人为什么花了几百年才烧出来？；关于瓷器，还在研究什么？；怎样自己分辨陶和瓷？",
+        "en": "Whole essay written from scratch: What is the difference between pottery and porcelain?; What is porcelain made of?; Why can clay be shaped, and why does it crack as it dries?; What happens to clay in the kiln?; What does feldspar do in porcelain?; Why does porcelain shrink in the kiln?; Why can light pass through porcelain?; Why does glaze crack into fine lines?; Where do celadon green, copper red and cobalt blue come from?; Who made the first porcelain?; Why did Europe take so long to make porcelain?; What are researchers still working out about porcelain?; How can you tell pottery from porcelain?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "arts/craft/how-porcelain-is-made/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

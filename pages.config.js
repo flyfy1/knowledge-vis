@@ -215,7 +215,8 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "film", name: { zh: "电影", en: "Film" } },
     { id: "music", name: { zh: "音乐", en: "Music" } },
     { id: "colour", name: { zh: "色彩", en: "Colour" } },
-    { id: "visual", name: { zh: "绘画与图像", en: "Pictures & Drawing" } }
+    { id: "visual", name: { zh: "绘画与图像", en: "Pictures & Drawing" } },
+    { id: "craft", name: { zh: "工艺", en: "Craft" } }
   ]
 };
 
@@ -494,6 +495,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-we-cannot-remember-being-babies",
   "how-fake-paintings-are-caught",
   "does-birth-order-shape-personality",
+  "how-porcelain-is-made",
   "scarcity-moves"
 ];
 
@@ -2416,6 +2418,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "光只有波长，可“品红”没有对应的波长，那它是什么？这篇从眼睛里的三种视锥讲起：一整条光谱怎样被压成三个数，所有颜色怎样画进一张图，光为什么越加越亮、颜料为什么越混越暗，屏幕和打印机各能显示多少，亮度为什么不是线性的，同一条裙子为什么有人看成白金、有人看成蓝黑，以及颜料和肥皂泡的颜色从哪来。七个可以动手的模型，最后是广色域显示、色觉矫正和量子点的前沿。", en: "Light has only wavelengths, yet magenta has no wavelength of its own, so what is it? This essay starts from the three kinds of cone cell in the eye: how a whole spectrum is squeezed into three numbers, how every colour fits on one chart, why lights get brighter as you add them while paints get darker, how much a screen or a printer can show, why brightness is not linear, why the same dress looks white and gold to some people and blue and black to others, and where the colours of pigments and soap bubbles come from. Seven hands-on models, ending with the frontier: wide-gamut displays, correcting colour blindness and quantum dots." },
     tags: [{ zh: "色彩", en: "Colour" }, { zh: "色觉", en: "Colour Vision" }, { zh: "色度学", en: "Colorimetry" }, { zh: "显示与印刷", en: "Displays & Print" }, { zh: "长文", en: "Long-form Essay" }],
     category: "arts", subtopic: "colour", stage: "senior", status: "live", path: "arts/colour/what-colour-is/", created: "2026-12-02"
+  },
+  {
+    slug: "how-porcelain-is-made",
+    title: { zh: "瓷器是怎么烧成的？陶和瓷有什么区别？", en: "How Is Porcelain Made, and How Is It Different from Pottery?" },
+    desc: { zh: "陶的泥坯烧完仍有孔，会吸水；瓷里的长石化成玻璃，把孔填满，所以不吸水，薄处还透光。从高岭土、窑里每一段温度讲到青花、开片和迈森，附五个可以动手的模型。", en: "Fired pottery is still full of pores. In porcelain, melted feldspar fills them with glass, so it holds water and lets light through. Five labs to try." },
+    tags: [{ zh: "陶瓷", en: "Ceramics" }, { zh: "工艺", en: "Craft" }, { zh: "材料", en: "Materials" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "craft", stage: "senior", status: "live", path: "arts/craft/how-porcelain-is-made/", created: "2026-12-24"
   },
   {
     slug: "how-animation-works",
