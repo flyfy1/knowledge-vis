@@ -50,7 +50,7 @@
   {
    "from": "ch7.p8",
    "to": "membrane-transport",
-   "anchor": null
+   "anchor": "step7"
   }
  ],
  "backlinks": [
