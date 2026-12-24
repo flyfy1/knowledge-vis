@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 'use strict';
 /* The page renderer in Chrome's service worker against the published files (specs/page-renderer.md, "In a browser"):
-     RENDER_DATA=DATA.json python3 scripts/deploy-pi.py --package PACKAGE_DIR
-     node tests/render-worker.cjs PACKAGE_DIR DATA.json [--slow N]
+     python3 scripts/deploy-pi.py --package PACKAGE_DIR
+     node tests/render-worker.cjs PACKAGE_DIR [--slow N]
    The worker gets the siteData and the sources of a page, renders it, and the page's bytes must equal the package's, for every
    page in zh and en. --slow N also times the 12 longest pages with the processor N times slower. Needs playwright; port 18951. */
 const fs = require('node:fs'), path = require('node:path'), http = require('node:http');
@@ -10,7 +10,7 @@ const { chromium } = require('playwright');
 const { bundle } = require('../scripts/build-renderer.cjs');
 const D = require('../scripts/lib/render-data.cjs');
 const ROOT = path.resolve(__dirname, '..'), args = process.argv.slice(2), i = args.indexOf('--slow'), slow = i < 0 ? 0 : +args.splice(i, 2)[1];
-const PACK = path.resolve(args[0]), json = fs.readFileSync(args[1]), pages = Object.keys(JSON.parse(json).pages);
+const PACK = path.resolve(args[0]), json = fs.readFileSync(path.join(PACK, 'offline-src/site.json')), pages = Object.keys(JSON.parse(json).pages);
 const WORKER = `import {render} from '/renderer.mjs';
 let data;
 self.addEventListener('install', e => e.waitUntil(self.skipWaiting()));

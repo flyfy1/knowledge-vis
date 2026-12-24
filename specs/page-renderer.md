@@ -25,6 +25,7 @@ build(path, sources, siteData)        -> the committed files, as scripts/build-p
 | `scripts/lib/publish-page.cjs` | what publication does to one page: site name, analytics tag, language, search data, head tags, family bar, offline block. The `inject-*` scripts walk the package and call it |
 | `scripts/lib/render-data.cjs` | collects `siteData` from the repository. Uses files |
 | `scripts/build-renderer.cjs` | packs the renderer into one file for a browser. Node's modules are absent there; using one throws |
+| `scripts/build-offline-src.cjs` | writes the renderer, siteData and each page's sources per language into the package (`offline-src/`) |
 | `tests/render-pages.cjs` | the proof, in every deploy |
 | `tests/render-worker.cjs` | the same proof in a browser's service worker, run by hand |
 
@@ -51,7 +52,7 @@ renderer never runs page code.
 
 ## The proof
 
-`node tests/render-pages.cjs PACKAGE_DIR --dates FILE`, called by `scripts/deploy-pi.py` on the finished package. Every
+`node tests/render-pages.cjs PACKAGE_DIR`, called by `scripts/deploy-pi.py` on the finished package. Every
 registered page, and every parallel edition that has Markdown, in both languages: the renderer's files must equal the
 package's. Three times: in a fresh renderer, in another in reverse order, and again in that one, so nothing may depend on what was rendered
 before. It runs the browser file in a sandbox where `require`, `process`, `fetch` and `console` don't exist and `Date`,
@@ -69,12 +70,12 @@ renders fails the check (converting a page and removing its entry belong in one 
 
 ## In a browser
 
-`tests/render-worker.cjs PACKAGE_DIR DATA.json` starts Chromium with a module service worker that imports the packed renderer,
+`tests/render-worker.cjs PACKAGE_DIR` starts Chromium with a module service worker that imports the packed renderer,
 gets siteData and one page's sources, and answers with the rendered page. Every page in both languages must have the
 published bytes. `/rendered/` never reaches the server, so an answer can only come from the worker. Run it when
 `scripts/build-renderer.cjs` or something the renderer reaches changes in more than wording:
 
 ```
-RENDER_DATA=DATA.json python3 scripts/deploy-pi.py --package DIR     # the proof keeps its siteData there
-node tests/render-worker.cjs DIR DATA.json --slow 6
+python3 scripts/deploy-pi.py --package DIR
+node tests/render-worker.cjs DIR --slow 6
 ```
