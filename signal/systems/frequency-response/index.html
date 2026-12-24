@@ -99,7 +99,7 @@
     </div>
     <p class="readout" id="s1-readout"></p>
     <div class="stage"><canvas id="s1-mag" height="250" style="height:250px"></canvas></div>
-    <p class="hint" data-i18n-html="s1hint">特别看一眼 ω = ωc = 1：|H| 恰好是 1/√2 ≈ 0.707，φ 恰好是 −45°——这个频率叫<strong>截止频率</strong>，下一页整张波特图都围着它转。还有一个口径要说清：所谓「实测」，测的是<strong>稳态</strong>——刚接通那一小段暂态不算数，本页仿真先让电路跑过 6τ + 若干周期再量（方法写在实测牌下方）。</p>
+    <p class="hint" data-i18n-html="s1hint">特别看一眼 ω = ωc = 1：|H| 恰好是 1/√2 ≈ 0.707，φ 恰好是 −45°——这个频率叫<strong>截止频率</strong>，下一页整张波特图都围着它转。还有一个口径要说清：所谓「实测」，测的是<strong>稳态</strong>——刚接通那一小段暂态不算数，本页仿真先让电路跑过 6τ + 若干周期再量。</p>
   </div>
 </section>
 
@@ -192,7 +192,7 @@
     <h2 data-i18n="s5t">高通、带通与共振：同一套数学的三种挑食</h2>
     <p class="explain" data-i18n-html="s5e">还是 R 和 C，只把输出改取<strong>电阻两端</strong>的电压，低通当场变<strong>高通</strong>：|H(jω)| = ωτ/√(1+(ωτ)²)——低频被拦、高频放行，−3 dB 点还在同一个 ωc = 1/τ。拖 τ 看截止点左右跑，和第 2 步的低通波特图对照着记：一对镜像。</p>
     <div class="controls">
-      <label><span><span data-i18n="s5tauLab">RC 高通的 τ（ωc = 1/τ）</span> <span class="val" id="s5-tau-val">1.00 s（ωc = 1.00）</span></span>
+      <label><span><span data-i18n="s5tauLab">RC 高通的 τ（ωc = 1/τ）</span> <span class="val" id="s5-tau-val">1.00 s · ωc = 1.00</span></span>
         <input type="range" id="s5-tau" min="-0.7" max="0.7" step="0.01" value="0"></label>
     </div>
     <div class="stage"><canvas id="s5-hp" height="240" style="height:240px"></canvas></div>
@@ -241,7 +241,7 @@
     </div>
     <p class="readout" id="s6-verdict"></p>
     <p class="explain" data-i18n-html="s6ord">级数越多，斜坡越陡。如果 50 Hz 信号正好允许损失 1 dB，一级能把 500 Hz 干扰压低约 14 dB，两级约 22 dB，四级约 34 dB。代价是每多一级，有用的波就晚出来一些，看上面第二张图的波形就知道。</p>
-    <p class="hint" data-i18n-html="s6note">两句口径：一，两级和四级选项是<strong>理想级联</strong>——各级 RC 之间假定有缓冲放大器隔离，|H| 就是一阶的平方或四次方；真实无源级联有负载效应，后级会拖累前级，曲线形状会变（做硬件时要么加缓冲，要么按整体网络重算）。二，移动平均的衰减由 Dirichlet 公式按 Fs = 4000 Hz 折算数字频率 ω = 2πf/Fs 后真算；500 Hz 恰在零点上时衰减是数值零，读数以「＞120 dB」封顶显示。</p>
+    <p class="hint" data-i18n-html="s6note">两句口径：一，两级和四级选项是<strong>理想级联</strong>——各级 RC 之间假定有缓冲放大器隔离，|H| 就是一阶的平方或四次方；真实无源级联有负载效应，后级会拖累前级，曲线形状会变（做硬件时要么加缓冲，要么按整体网络重算）。二，移动平均的衰减由 Dirichlet 公式按 Fs = 4000 Hz 折算数字频率 ω = 2πf/Fs 后真算；500 Hz 恰在零点上时，|H| 算出来就是零，衰减没有上限，读数以「＞120 dB」封顶显示。</p>
     <div class="app-cards">
       <div class="app-card">
         <h3 data-i18n="s6card1T">均衡器</h3>

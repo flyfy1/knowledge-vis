@@ -65,7 +65,7 @@ start: Start exploring ↓
 :::
 
 ::: strings
-s0ro: f = <span>{f} Hz</span> · measured pass rate |H| = <span>{g}</span> (steady-state amplitude ratio from a time-domain simulation) · <span>{n}</span> frequency points measured so far
+s0ro: f = <span>{f} Hz</span> · measured pass rate |H| = <span>{g}</span> (steady-state amplitude ratio from a time-domain simulation) · frequency points measured so far: <span>{n}</span>
 cv0In: Input: 0.5 Hz sine + 7 Hz noise
 cv0Out: Output: slow wave kept, most noise gone
 cv0InTone: Probe sine (input)
@@ -95,12 +95,12 @@ s1cardA: Analytic card · from the formula
 s1cardB: Measured card · from the waveform
 :::
 
-Look closely at ω = ωc = 1: |H| is exactly 1/√2 ≈ 0.707 and φ is exactly −45°. This frequency is the **cutoff**, and the next step’s whole Bode plot revolves around it. One definition, stated plainly: “measured” means **steady state** — the brief switch-on transient does not count. The simulation lets the circuit run for 6τ plus several periods before measuring (the method is printed under the measured card). {#s1hint .hint}
+Look closely at ω = ωc = 1: |H| is exactly 1/√2 ≈ 0.707 and φ is exactly −45°. This frequency is the **cutoff**, and the next step’s whole Bode plot revolves around it. One definition, stated plainly: “measured” means **steady state** — the brief switch-on transient does not count. The simulation lets the circuit run for 6τ plus several periods before measuring. {#s1hint .hint}
 
 ::: strings
 s1anaSub: |H| = 1/√(1+(ωτ)²), φ = −atan(ωτ)
 s1meaSub: RK4 integration of the circuit ODE (step = period/240); amplitude & phase projected over 2 steady periods
-s1ro: ω = <span>{w} rad/s</span> · gap between the two routes: |Δ|H|| = <span>{dm}</span>, |Δφ| = <span>{dp}°</span> · <span>{n}</span> frequency points lit so far
+s1ro: ω = <span>{w} rad/s</span> · gap between the two routes: |Δ|H|| = <span>{dm}</span>, |Δφ| = <span>{dp}°</span> · frequency points lit so far: <span>{n}</span>
 cv1In: Input cos(ωt)
 cv1Out: Output (steady, same frequency)
 cvMag: |H(ω)|
@@ -230,6 +230,7 @@ s4pAlt: "Input, real output and an output with equal delays, over two periods of
 :::
 
 ::: strings
+s3round: 0 (to rounding)
 s4pro: "f₁ = {f} Hz arrives {a} ms late, 3f₁ arrives {b} ms late. Difference between the two curves: {m} of the output’s own size."
 cv4pRef: "Both equally late"
 cv4pOut: "Real output"
@@ -275,6 +276,7 @@ Tuning a radio is band-pass work: the peak aims at the station, and Q decides wh
 s5hpro: τ = <span>{tau} s</span> · ωc = <span>{wc} rad/s</span> · at ωc, |H| = <span>0.7071</span> and φ = <span>+45.0°</span> (the high-pass leads where the low-pass lags — same magnitude, opposite sign) · at ω = 0.1ωc, |H| = <span>{lo}</span> (lows cut to about a tenth)
 s5bpro: f₀ = <span>{f0} Hz</span> · Q set = <span>{q}</span> · measured half-power points f₁ = <span>{f1} Hz</span>, f₂ = <span>{f2} Hz</span>, Δf = <span>{bw} Hz</span> · Q recovered from the measurement, f₀/Δf = <span>{qchk}</span> (audited against the setting)
 cv5hp: RC high-pass |H(ω)|
+cv5lp: RC low-pass (for comparison)
 cv5bp: Second-order band-pass |H(f)|
 cv5bpPh: Band-pass phase φ(f)
 cv5cut: −3 dB point ωc
@@ -307,7 +309,7 @@ s6judge: Verify →
 
 More stages buy a steeper slope. If the 50 Hz signal may lose exactly 1 dB, one stage weakens the 500 Hz interference by about 14 dB, two stages by 22 dB and four by 34 dB. The price: the wanted wave comes out later with every stage, as the waveform in the second chart above shows. {#s6ord .explain}
 
-Two conventions, stated plainly. First, the options with two and four stages are **ideal cascades**: the RC stages are assumed isolated by buffer amplifiers, so |H| is the first-order one squared, or raised to the fourth power; a real passive cascade suffers loading — the second stage drags on the first and the curve changes shape (in hardware you either add the buffer or re-derive the network as a whole). Second, the moving average’s attenuation is computed from the Dirichlet formula with the digital frequency ω = 2πf/Fs at Fs = 4000 Hz; when 500 Hz lands exactly on a zero the attenuation is a numerical zero, displayed capped as “>120 dB”. {#s6note .hint}
+Two conventions, stated plainly. First, the options with two and four stages are **ideal cascades**: the RC stages are assumed isolated by buffer amplifiers, so |H| is the first-order one squared, or raised to the fourth power; a real passive cascade suffers loading — the second stage drags on the first and the curve changes shape (in hardware you either add the buffer or re-derive the network as a whole). Second, the moving average’s attenuation is computed from the Dirichlet formula with the digital frequency ω = 2πf/Fs at Fs = 4000 Hz; when 500 Hz lands exactly on a zero, |H| works out as zero and the attenuation has no limit, displayed capped as “>120 dB”. {#s6note .hint}
 
 ::: html step6-2
 s6card1T: The equalizer
