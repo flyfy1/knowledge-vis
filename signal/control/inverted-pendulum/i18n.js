@@ -9,7 +9,7 @@
    ============================================================ */
 const STR = {
   zh: {
-    docTitle: "反馈与控制 · 一步一交互",
+    docTitle: "PID 控制入门：自平衡机器人（倒立摆）怎么用反馈站住，P、I、D 各做什么",
     back: "← 知识索引",
     pageTitle: "反馈与控制",
     tagline: "一辆双轮车，天生站不住。让它站住的不是更大的电机，而是一个每秒转几百圈的圈：量一下、算一下、推一下。这一页把这个圈一层层拆开——先让你亲手当一回控制器。",
@@ -60,7 +60,7 @@ const STR = {
     s1score: "本次存活",
     s1best: "最好成绩",
     s1idle: "点「开始挑战」，从 3° 的小倾斜开始。",
-    s2t: "传感器 → 控制器 → 电机 → 再回到传感器",
+    s2t: "机器人是怎么用反馈的？传感器 → 控制器 → 电机 → 再回到传感器",
     nav2: "2 闭环",
     s2k: "第 2 步 · 把圈闭上",
     s2e: "看上面的回路图：信号沿着圈跑——传感器量到角度，控制器算出该出多大的力，电机驱动轮子，车身角度改变，又被传感器量到……周而复始。下面这辆车装的正是这个圈，只是控制器里只有一条最朴素的规则：<strong>往哪边倾，就往哪边开；倾得越狠，开得越猛。</strong>拖动增益，让它先站住再说（晃，是意料之中的）。 <a class=\"fourier-link\" href=\"../../systems/lti-systems/#step2\">回路里每个盒子都有自己的 h：先看系统对一记冲激的回答 →</a>",
@@ -162,7 +162,7 @@ const STR = {
     "site.bl.21": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
-    docTitle: "Feedback & Control · One Interaction at a Time",
+    docTitle: "PID Control Explained: How a Self-Balancing Robot Uses Feedback",
     back: "← Knowledge Index",
     pageTitle: "Feedback & Control",
     tagline: "A two-wheeled robot is born unable to stand. What keeps it up is not a bigger motor but a loop spinning hundreds of times a second: measure, compute, push. This page takes that loop apart, layer by layer — and first, it lets you be the controller.",
@@ -213,7 +213,7 @@ const STR = {
     s1score: "You survived",
     s1best: "Best",
     s1idle: "Press “Start the challenge” — you begin from a gentle 3° lean.",
-    s2t: "Sensor → controller → motor → back to sensor",
+    s2t: "How do robots use feedback? Sensor → controller → motor → back to sensor",
     nav2: "2 Closing the loop",
     s2k: "Step 2 · Closing the loop",
     s2e: "Watch the loop diagram above: the signal runs around the ring — the sensor measures the tilt, the controller computes how much force is needed, the motor drives the wheels, the tilt changes, and the sensor measures again… forever. The robot below runs exactly this loop, with the simplest rule a controller can have: <strong>lean one way, drive that way; the harder the lean, the harder the drive.</strong> Drag the gain and get it standing first (swaying is expected). <a class=\"fourier-link\" href=\"../../systems/lti-systems/#step2\">Every box in the loop has its own h: start with the answer to one impulse →</a>",

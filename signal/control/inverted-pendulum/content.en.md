@@ -3,7 +3,7 @@ lang: en
 ---
 
 ::: strings
-docTitle: Feedback & Control · One Interaction at a Time
+docTitle: "PID Control Explained: How a Self-Balancing Robot Uses Feedback"
 back: ← Knowledge Index
 pageTitle: Feedback & Control
 tagline: A two-wheeled robot is born unable to stand. What keeps it up is not a bigger motor but a loop spinning hundreds of times a second: measure, compute, push. This page takes that loop apart, layer by layer — and first, it lets you be the controller.
@@ -90,7 +90,7 @@ s1best: Best
 s1idle: Press “Start the challenge” — you begin from a gentle 3° lean.
 :::
 
-## Sensor → controller → motor → back to sensor {#step2 h2=s2t}
+## How do robots use feedback? Sensor → controller → motor → back to sensor {#step2 h2=s2t}
 
 ::: strings
 nav2: 2 Closing the loop
