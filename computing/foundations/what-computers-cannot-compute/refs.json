@@ -43,6 +43,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch9.limit",
+   "to": "are-we-living-in-a-simulation",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch10.f10",
    "to": "which-shapes-tile-a-floor",
    "anchor": "ch10"
@@ -86,6 +91,19 @@
     {
      "from": "ch9",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "are-we-living-in-a-simulation",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch3"
+    },
+    {
+     "from": "ch6",
+     "to": "ch9"
     }
    ]
   },

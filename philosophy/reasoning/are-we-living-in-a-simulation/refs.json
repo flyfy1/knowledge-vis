@@ -58,13 +58,46 @@
    "anchor": "ch5"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-computers-cannot-compute",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "where-is-everybody",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "what-consciousness-is",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-arguments-work",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    }
+   ]
+  }
+ ],
  "related": [
-  "how-arguments-work",
-  "where-is-everybody",
-  "bayes-updating",
-  "what-consciousness-is",
-  "what-computers-cannot-compute"
+  "bayes-updating"
  ],
  "bindings": [
   "ch2.f",

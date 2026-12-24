@@ -481,6 +481,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-machine-translation-works",
   "why-english-spelling-is-strange",
   "how-animation-works",
+  "are-we-living-in-a-simulation",
   "scarcity-moves"
 ];
 
@@ -3551,6 +3552,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "意识是什么，目前没有公认的答案。从难问题讲到全局工作空间和整合信息，看盲视、里贝特实验和对没有反应的病人的研究查明了什么，再看动物和人工智能该用什么标准判断。", en: "What is consciousness? Nobody has an agreed answer. Try the experiments, compare the main views fairly, and see how people judge patients, animals and AI." },
     tags: [{ zh: "心灵哲学", en: "Philosophy of Mind" }, { zh: "神经科学", en: "Neuroscience" }, { zh: "人工智能", en: "Artificial Intelligence" }, { zh: "长文", en: "Long-form Essay" }],
     category: "philosophy", subtopic: "mind", stage: "senior", status: "live", path: "philosophy/mind/what-consciousness-is/", created: "2026-12-23"
+  },
+  {
+    slug: "are-we-living-in-a-simulation",
+    title: { zh: "我们是不是活在模拟世界里：缸中之脑和睡美人", en: "Are We Living in a Simulation? What the Argument Really Says" },
+    desc: { zh: "我们是不是活在模拟世界里？模拟世界理论目前没有证据，也没有人能否定。著名的模拟论证说的是三件事里至少有一件为真，不是“我们被模拟了”。讲清它的算式、前提、批评、检验方法，以及缸中之脑和睡美人问题。", en: "Are we living in a simulation? Nobody knows, and there is no evidence. What Bostrom’s argument claims, its critics, the tests, and the brain in a vat." },
+    tags: [{ zh: "模拟假说", en: "Simulation Hypothesis" }, { zh: "思想实验", en: "Thought Experiments" }, { zh: "哲学", en: "Philosophy" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/are-we-living-in-a-simulation/", created: "2026-12-24"
   },
   {
     slug: "how-arguments-work",

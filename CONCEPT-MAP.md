@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2293 个概念 · 3926 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2299 个概念 · 3934 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3147,6 +3147,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape | ../probability/basics/probability-distribution/#step0 | probability-distribution#step0 |
 | 回归与相关 / Regression & Correlation | ../probability/statistics/regression-correlation/#step1 | regression-correlation#step1 |
 | 均值回归 / Regression to the mean | ../probability/everyday/numbers-lie/#c1 | numbers-lie |
+| 模拟论证：三句话里至少一句为真 / The simulation argument: at least one of three | ../philosophy/reasoning/are-we-living-in-a-simulation/#ch1 | are-we-living-in-a-simulation |
 | 滴定曲线与指示剂 / Titration curves and indicators | ../chemistry/solutions/titration-curves/#step2 | titration-curves#step2 |
 | 电车难题的几个版本：岔道、环形轨道、活板门、推人 / Trolley problem variations: switch, loop, trapdoor, push | ../philosophy/ethics/what-is-the-trolley-problem/#ch4 | what-is-the-trolley-problem |
 | 有效与可靠：真的是句子，有效的是关系 / Valid vs sound arguments: truth is about statements, validity about the link | ../philosophy/reasoning/how-arguments-work/#ch2 | how-arguments-work |
@@ -3154,6 +3155,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 阿喀琉斯与乌龟：无穷多步，有限的时间 / Achilles and the tortoise: infinitely many steps, finite time | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch2 | why-achilles-catches-the-tortoise |
 | 行为结果主义和规则结果主义 / Act and rule consequentialism | ../philosophy/ethics/what-is-the-trolley-problem/#ch2 | what-is-the-trolley-problem |
 | 为什么除以 n−1：贝塞尔校正 / Why divide by n − 1: Bessel's correction | ../probability/statistics/what-standard-deviation-means/#ch5 | what-standard-deviation-means |
+| 平淡的无差别原则：从“大多数”到“我” / The bland principle of indifference: from “most” to “me” | ../philosophy/reasoning/are-we-living-in-a-simulation/#ch3 | are-we-living-in-a-simulation |
 | “如果……那么”的四种推理：两种有效，两种无效 / Four conditional inferences: two valid, two invalid | ../philosophy/reasoning/how-arguments-work/#ch3 | how-arguments-work |
 | 消息是怎么来的：主持人知不知道 / How the news reached you: does the host know? | ../probability/basics/why-probability-fools-us/#ch2 | why-probability-fools-us |
 | 意识的神经相关物：双眼竞争、掩蔽和盲视 / Neural correlates of consciousness: rivalry, masking and blindsight | ../philosophy/mind/what-consciousness-is/#ch3 | what-consciousness-is |
@@ -3165,10 +3167,12 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 68–95–99.7 法则和切比雪夫不等式 / The 68–95–99.7 rule and Chebyshev's inequality | ../probability/statistics/what-standard-deviation-means/#ch6 | what-standard-deviation-means |
 | 全局工作空间与点燃，以及和它竞争的理论 / Global workspace, ignition and its rivals | ../philosophy/mind/what-consciousness-is/#ch6 | what-consciousness-is |
 | 手段还是附带结果：双重效应和“不把人当工具” / Means or side effect: double effect and never merely using people | ../philosophy/ethics/what-is-the-trolley-problem/#ch3 | what-is-the-trolley-problem |
+| 睡美人问题 / The Sleeping Beauty problem | ../philosophy/reasoning/are-we-living-in-a-simulation/#ch4 | are-we-living-in-a-simulation |
 | 沙堆悖论与模糊：三种理论 / The sorites paradox and vagueness: three theories | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch6 | why-achilles-catches-the-tortoise |
 | 幸存者偏差 / Survivorship bias | ../probability/everyday/numbers-lie/#c3 | numbers-lie |
 | 用三个圆圈检查三段论 / Testing a syllogism with a Venn diagram | ../philosophy/reasoning/how-arguments-work/#ch4 | how-arguments-work |
 | 男孩女孩悖论 / The boy or girl paradox | ../probability/basics/why-probability-fools-us/#ch5 | why-probability-fools-us |
+| 缸中之脑 / The brain in a vat | ../philosophy/reasoning/are-we-living-in-a-simulation/#ch7 | are-we-living-in-a-simulation |
 | 忒修斯之船：变了以后还是同一个吗 / The Ship of Theseus: the same thing after change? | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch7 | why-achilles-catches-the-tortoise |
 | 常见逻辑谬误，以及什么时候不算错 / Common logical fallacies, and when they are not mistakes | ../philosophy/reasoning/how-arguments-work/#ch6 | how-arguments-work |
 | 整合信息理论与 Φ / Integrated information theory and Φ | ../philosophy/mind/what-consciousness-is/#ch7 | what-consciousness-is |
@@ -3181,6 +3185,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 说谎者悖论与互相指着的句子 / The liar paradox and sentences that point at each other | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch8 | why-achilles-catches-the-tortoise |
 | 身心问题：物理主义、二元论、泛心论和错觉论 / The mind–body problem: physicalism, dualism, panpsychism, illusionism | ../philosophy/mind/what-consciousness-is/#ch9 | what-consciousness-is |
 | 范式转移：库恩和拉卡托斯 / Paradigm shift: Kuhn and Lakatos | ../philosophy/reasoning/how-science-decides/#ch6 | how-science-decides |
+| 普特南的回答：这句话驳倒了自己 / Putnam’s reply: a sentence that refutes itself | ../philosophy/reasoning/are-we-living-in-a-simulation/#ch8 | are-we-living-in-a-simulation |
 | 辛普森悖论与混杂因素 / Simpson's paradox and confounding | ../probability/everyday/numbers-lie/#c5 | numbers-lie |
 | 稻草人与把对方说强 / Straw man and steelman | ../philosophy/reasoning/how-arguments-work/#ch7 | how-arguments-work |
 | 思想实验有没有用 / Are thought experiments any use? | ../philosophy/ethics/what-is-the-trolley-problem/#ch9 | what-is-the-trolley-problem |
@@ -3191,6 +3196,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 动物和人工智能有没有意识：用什么标准判断 / Are animals or AI conscious? The criteria and why they disagree | ../philosophy/mind/what-consciousness-is/#ch11 | what-consciousness-is |
 | 解决一个悖论的代价 / What solving a paradox costs | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch9 | why-achilles-catches-the-tortoise |
 | 异常值和稳健的散布量：MAD / Outliers and robust spread: the MAD | ../probability/statistics/what-standard-deviation-means/#ch10 | what-standard-deviation-means |
+| 模拟论证的争论现状（2026） / The simulation debate (2026) | ../philosophy/reasoning/are-we-living-in-a-simulation/#ch10 | are-we-living-in-a-simulation |
 | 滑坡：一条链的可能性 / Slippery slope: the probability of a chain | ../philosophy/reasoning/how-arguments-work/#ch8 | how-arguments-work |
 | 机器与论证的前沿（2026 年 12 月） / Machines and arguments: the frontier (December 2026) | ../philosophy/reasoning/how-arguments-work/#ch10 | how-arguments-work |
 | 意识研究的前沿：对手一起设计的实验（2026 年 12 月） / The frontier: rival theories tested together (December 2026) | ../philosophy/mind/what-consciousness-is/#ch8 | what-consciousness-is |
@@ -5060,7 +5066,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-461 个页面拥有 2290 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+462 个页面拥有 2296 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -9836,6 +9842,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 身心问题：物理主义、二元论、泛心论和错觉论 / The mind–body problem: physicalism, dualism, panpsychism, illusionism | `philosophy/mind/what-consciousness-is/#ch9` |
 | 动物和人工智能有没有意识：用什么标准判断 / Are animals or AI conscious? The criteria and why they disagree | `philosophy/mind/what-consciousness-is/#ch11` |
 | 意识研究的前沿：对手一起设计的实验（2026 年 12 月） / The frontier: rival theories tested together (December 2026) | `philosophy/mind/what-consciousness-is/#ch8` |
+
+### 我们是不是活在模拟世界里：缸中之脑和睡美人 / Are We Living in a Simulation? What the Argument Really Says
+
+`philosophy/reasoning/are-we-living-in-a-simulation/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 模拟论证：三句话里至少一句为真 / The simulation argument: at least one of three | `philosophy/reasoning/are-we-living-in-a-simulation/#ch1` |
+| 平淡的无差别原则：从“大多数”到“我” / The bland principle of indifference: from “most” to “me” | `philosophy/reasoning/are-we-living-in-a-simulation/#ch3` |
+| 睡美人问题 / The Sleeping Beauty problem | `philosophy/reasoning/are-we-living-in-a-simulation/#ch4` |
+| 缸中之脑 / The brain in a vat | `philosophy/reasoning/are-we-living-in-a-simulation/#ch7` |
+| 普特南的回答：这句话驳倒了自己 / Putnam’s reply: a sentence that refutes itself | `philosophy/reasoning/are-we-living-in-a-simulation/#ch8` |
+| 模拟论证的争论现状（2026） / The simulation debate (2026) | `philosophy/reasoning/are-we-living-in-a-simulation/#ch10` |
 
 ### 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
 

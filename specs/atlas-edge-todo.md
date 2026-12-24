@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3868 linked page pairs · 2440 covered by an atlas edge · 14 with no concept on one side · **1414 to do**.
+3879 linked page pairs · 2448 covered by an atlas edge · 14 with no concept on one side · **1417 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -4983,6 +4983,18 @@ anchor; a link to the page top has no anchor).
 ## 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI → 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose
 
 - `what-consciousness-is#ch11` → `what-is-the-trolley-problem#ch10`: machine-consciousness-question → ethics-of-machines-frontier
+
+## 我们是不是活在模拟世界里：缸中之脑和睡美人 / Are We Living in a Simulation? What the Argument Really Says → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
+
+- `are-we-living-in-a-simulation#ch1` → `how-arguments-work#ch2`: simulation-trilemma → valid-vs-sound-argument
+
+## 我们是不是活在模拟世界里：缸中之脑和睡美人 / Are We Living in a Simulation? What the Argument Really Says → 双缝实验 · 一颗一颗的粒子，也走出干涉条纹 / The Double-Slit Experiment · Single Particles Still Build Fringes
+
+- `are-we-living-in-a-simulation#ch6` → `double-slit`
+
+## 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself → 我们是不是活在模拟世界里：缸中之脑和睡美人 / Are We Living in a Simulation? What the Argument Really Says
+
+- `how-arguments-work#ch2` → `are-we-living-in-a-simulation#ch1`: valid-vs-sound-argument → simulation-trilemma
 
 ## 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself → 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit
 

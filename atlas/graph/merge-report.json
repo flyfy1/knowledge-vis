@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2293,
-    "edges": 3926,
+    "nodes": 2299,
+    "edges": 3934,
     "trails": 14,
     "questions": 124,
-    "fragments": 432
+    "fragments": 433
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -198,6 +198,112 @@
       "page": "quantum-basics",
       "taughtBy": [
         "quantum-amplitude"
+      ]
+    },
+    {
+      "concept": "simulation-trilemma",
+      "page": "how-arguments-work",
+      "taughtBy": [
+        "valid-vs-sound-argument",
+        "conditional-reasoning-forms",
+        "syllogism-venn-check",
+        "informal-fallacies",
+        "steelman-straw-man",
+        "slippery-slope-probability",
+        "argumentation-frontier"
+      ]
+    },
+    {
+      "concept": "simulation-trilemma",
+      "page": "where-is-everybody",
+      "taughtBy": [
+        "drake-equation",
+        "fermi-paradox-uncertainty",
+        "galactic-settlement-time",
+        "seti-search-volume",
+        "great-filter",
+        "observation-selection-effect",
+        "life-elsewhere-frontier"
+      ]
+    },
+    {
+      "concept": "bland-indifference",
+      "page": "where-is-everybody",
+      "taughtBy": [
+        "drake-equation",
+        "fermi-paradox-uncertainty",
+        "galactic-settlement-time",
+        "seti-search-volume",
+        "great-filter",
+        "observation-selection-effect",
+        "life-elsewhere-frontier"
+      ]
+    },
+    {
+      "concept": "bland-indifference",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "sleeping-beauty-problem",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "brain-in-a-vat",
+      "page": "what-consciousness-is",
+      "taughtBy": [
+        "hard-problem-of-consciousness",
+        "neural-correlates-of-consciousness",
+        "global-workspace-ignition",
+        "integrated-information",
+        "mind-body-positions",
+        "machine-consciousness-question",
+        "consciousness-frontier"
+      ]
+    },
+    {
+      "concept": "semantic-externalism-reply",
+      "page": "how-arguments-work",
+      "taughtBy": [
+        "valid-vs-sound-argument",
+        "conditional-reasoning-forms",
+        "syllogism-venn-check",
+        "informal-fallacies",
+        "steelman-straw-man",
+        "slippery-slope-probability",
+        "argumentation-frontier"
+      ]
+    },
+    {
+      "concept": "simulation-frontier",
+      "page": "what-consciousness-is",
+      "taughtBy": [
+        "hard-problem-of-consciousness",
+        "neural-correlates-of-consciousness",
+        "global-workspace-ignition",
+        "integrated-information",
+        "mind-body-positions",
+        "machine-consciousness-question",
+        "consciousness-frontier"
+      ]
+    },
+    {
+      "concept": "simulation-frontier",
+      "page": "what-computers-cannot-compute",
+      "taughtBy": [
+        "turing-machine",
+        "universal-turing-machine",
+        "diagonal-argument",
+        "halting-problem",
+        "rice-theorem-undecidability",
+        "computability-frontier-2026"
       ]
     },
     {
@@ -30595,10 +30701,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4694609,
+  "sizeBytes": 4703363,
   "questionsBytes": 173006,
-  "combinedBytes": 4867615,
-  "indexBytes": 89782,
+  "combinedBytes": 4876369,
+  "indexBytes": 89989,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 231860,
@@ -30612,8 +30718,8 @@
     "systems.nodes": 82669,
     "systems.edges": 175087,
     "systems.questions": 21577,
-    "measurement.nodes": 81707,
-    "measurement.edges": 291475,
+    "measurement.nodes": 85834,
+    "measurement.edges": 294592,
     "measurement.questions": 30126,
     "matter.nodes": 115005,
     "matter.edges": 131163,
@@ -30622,10 +30728,10 @@
     "life.edges": 202181,
     "life.questions": 2806,
     "earth.nodes": 112655,
-    "earth.edges": 156921,
+    "earth.edges": 157322,
     "earth.questions": 6822,
     "computing.nodes": 515667,
-    "computing.edges": 497377,
+    "computing.edges": 497788,
     "computing.questions": 2766,
     "society.nodes": 470145,
     "society.edges": 627256,
@@ -30638,7 +30744,7 @@
     "titles.zh.waves": 5965,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 3832,
-    "titles.zh.measurement": 4140,
+    "titles.zh.measurement": 4357,
     "titles.zh.matter": 5629,
     "titles.zh.life": 10109,
     "titles.zh.earth": 5111,
@@ -30649,7 +30755,7 @@
     "titles.en.waves": 7106,
     "titles.en.circuits": 1871,
     "titles.en.systems": 4587,
-    "titles.en.measurement": 4673,
+    "titles.en.measurement": 4910,
     "titles.en.matter": 6752,
     "titles.en.life": 12210,
     "titles.en.earth": 6100,
@@ -30662,7 +30768,7 @@
     "titles.zh.waves": 5965,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 3832,
-    "titles.zh.measurement": 4140,
+    "titles.zh.measurement": 4357,
     "titles.zh.matter": 5629,
     "titles.zh.life": 10109,
     "titles.zh.earth": 5111,
@@ -30673,7 +30779,7 @@
     "titles.en.waves": 7106,
     "titles.en.circuits": 1871,
     "titles.en.systems": 4587,
-    "titles.en.measurement": 4673,
+    "titles.en.measurement": 4910,
     "titles.en.matter": 6752,
     "titles.en.life": 12210,
     "titles.en.earth": 6100,
@@ -30685,5 +30791,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 117237
+  "upfrontBytes": 117444
 }

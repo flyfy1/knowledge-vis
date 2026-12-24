@@ -8,6 +8,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch2.limit",
+   "to": "are-we-living-in-a-simulation",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch3.p3",
    "to": "switches-that-compute",
    "anchor": "ch1"
@@ -114,6 +119,15 @@
    "links": [
     {
      "from": "ch2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "are-we-living-in-a-simulation",
+   "links": [
+    {
+     "from": "ch1",
      "to": "ch2"
     }
    ]

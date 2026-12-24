@@ -2215,6 +2215,15 @@ chapters.push(
   ['定格动画', 'what is stop motion', ANIMATION + '#ch9'],
   ['AI 动画', 'AI animation', ANIMATION + '#ch10'],
 );
+// are-we-living-in-a-simulation (2026-12-24, philosophy/reasoning).
+const SIMULATION = 'philosophy/reasoning/are-we-living-in-a-simulation/';
+chapters.push(
+  ['模拟论证', 'simulation argument', SIMULATION + '#ch1'],
+  ['无差别原则', 'probability we live in a simulation', SIMULATION + '#ch3'],
+  ['睡美人悖论', 'sleeping beauty paradox', SIMULATION + '#ch4'],
+  ['缸中之脑', 'brain in a vat', SIMULATION + '#ch7'],
+  ['语义外在论', 'semantic externalism', SIMULATION + '#ch8'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2631,6 +2640,11 @@ for (const q of ['英语拼写为什么不规则', 'why is english spelling so w
 for (const q of ['动画的原理', 'how does animation work']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === ANIMATION, `"${q}" opens the page ${ANIMATION} itself (got ${hit && hit.href})`);
+}
+// are-we-living-in-a-simulation: the question of the whole page opens the page itself.
+for (const q of ['我们活在模拟世界里吗', 'are we living in a simulation']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === SIMULATION, `"${q}" opens the page ${SIMULATION} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

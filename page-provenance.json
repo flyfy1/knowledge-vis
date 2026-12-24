@@ -6548,6 +6548,21 @@
       "path": "arts/film/how-animation-works/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "are-we-living-in-a-simulation": {
+      "developer": "Claude Code",
+      "edition": "claude-code-are-we-living-in-a-simulation-20261224",
+      "kind": "original",
+      "sourceRevision": "f2d38fc1f024440f6340e7c86301bc170487b3d3",
+      "previousSourceRevision": "f2d38fc1f024440f6340e7c86301bc170487b3d3",
+      "scope": {
+        "zh": "整篇长文从零编写：“我们活在模拟里”是结论，还是三选一？；把数字填进去，会得到什么？；多数头脑是模拟的，“我”就多半是吗？；睡美人醒来时，该信几分之几？；算出一个世界，要多少计算？；有没有办法测出来？模拟世界理论有哪些证据？；庄周梦蝶和缸中之脑，问的是同一件事吗？；有人说，“我是缸中之脑”这句话自己就不成立？；如果是真的，有什么会不同？；争论到哪一步了？（2026 年 12 月）；看到“科学家证明世界是模拟的”，先问哪几句？",
+        "en": "Whole essay written from scratch: Is “we live in a simulation” the conclusion?; What comes out when you put numbers in?; If most minds are simulated, am I probably one?; What should Sleeping Beauty believe?; How much computing would a world take?; Is there any evidence, or a way to test it?; Are the butterfly dream and the brain in a vat the same question?; Does “I am a brain in a vat” refute itself?; If it were true, what would be different?; Where does the debate stand? (December 2026); “Scientists prove we live in a simulation”: what should you ask?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "philosophy/reasoning/are-we-living-in-a-simulation/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

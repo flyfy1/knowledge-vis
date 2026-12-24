@@ -1,6 +1,7 @@
 {
   "slug": "are-we-living-in-a-simulation",
   "kind": "essay",
+  "status": "live",
   "category": "philosophy",
   "subtopic": "reasoning",
   "stage": "senior",
@@ -15,7 +16,7 @@
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
   "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
-  "version": "20261224a",
+  "version": "20261224b",
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成；论证、批评、观测和前沿在 2026-12-24 打开来源核对，只读了摘要的和二手的在文中或文末注明。页面里的模型由代码计算，用独立的算法和已发表的数检验。没有经过真人专家审阅。",
     "en": "Written by Claude Code (claude-opus-5-6). The argument, its critics, observations and recent work were checked against opened sources on 2026-12-24; the text or the source list marks what was read only as an abstract or second-hand. The models are computed on the page and tested by independent calculation and published figures. No human expert has reviewed it."
