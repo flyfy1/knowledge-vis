@@ -1,0 +1,240 @@
+{
+  "slug": "how-hurricanes-form",
+  "path": "earth/climate/how-hurricanes-form/",
+  "category": "earth",
+  "subtopic": "climate",
+  "stage": "senior",
+  "title": {
+    "zh": "台风是怎么形成的，和飓风有什么区别",
+    "en": "How Do Hurricanes Form? Hurricane vs Typhoon vs Cyclone"
+  },
+  "desc": {
+    "zh": "台风、飓风、气旋是同一种风暴。一团雷雨怎样借温暖的海水长成旋涡，为什么会转，强度有没有上限，预测锥是什么意思，为什么水常常比风更危险。五个能动手的模型。",
+    "en": "Hurricanes, typhoons and cyclones are the same storm. How they form step by step, why they spin, what limits them, and what the forecast cone really means."
+  },
+  "tags": [
+    {
+      "zh": "台风",
+      "en": "Hurricanes"
+    },
+    {
+      "zh": "天气",
+      "en": "Weather"
+    },
+    {
+      "zh": "气候",
+      "en": "Climate"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "tropical-cyclone-ingredients",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "台风形成的六个条件",
+        "en": "Six conditions a hurricane needs to form"
+      },
+      "desc": {
+        "zh": "暖而深的海水、上冷下暖的大气、潮湿的中层、离赤道足够远、小的风切变、现成的扰动。凑齐了也只是有可能。",
+        "en": "Warm water to some depth, air that cools with height, a moist middle layer, distance from the equator, low wind shear and a disturbance to start from. Even then a storm only may form."
+      },
+      "aliases": {
+        "zh": [
+          "台风形成的条件",
+          "台风的形成条件",
+          "热带气旋"
+        ],
+        "en": [
+          "hurricane formation stages",
+          "what conditions does a hurricane need",
+          "tropical cyclone formation"
+        ]
+      },
+      "relatedPages": [
+        "how-weather-is-forecast",
+        "water-cycle"
+      ]
+    },
+    {
+      "id": "eyewall-angular-momentum",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "角动量、眼和眼墙：台风为什么会转",
+        "en": "Angular momentum, the eye and the eyewall: why hurricanes spin"
+      },
+      "desc": {
+        "zh": "空气带着地球自转给的一点旋转往中心收，越收越快；海面摩擦拿走一部分；转得太快进不了中心，就在眼墙里上升。",
+        "en": "Air drawn inwards carries a little of the Earth’s spin and turns faster and faster. Friction takes a share. Too fast to reach the centre, it rises in the eyewall."
+      },
+      "aliases": {
+        "zh": [
+          "台风眼",
+          "台风眼为什么风平浪静",
+          "眼墙",
+          "台风为什么会旋转",
+          "赤道为什么没有台风"
+        ],
+        "en": [
+          "eye of a hurricane",
+          "eyewall",
+          "why do hurricanes spin",
+          "why are there no hurricanes at the equator",
+          "why is the eye of a hurricane calm"
+        ]
+      },
+      "relatedPages": [
+        "atmospheric-circulation",
+        "how-weather-is-forecast"
+      ]
+    },
+    {
+      "id": "maximum-potential-intensity",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "台风的收支：风速为什么有上限",
+        "en": "A storm’s income and spending: why wind speed has a limit"
+      },
+      "desc": {
+        "zh": "从海面得到的热随风速成正比，摩擦开支随风速三次方增长，两者相等处就是上限；暖海上与真实大气算出的数值接近，凉海上简化式子明显偏高。",
+        "en": "Heat from the sea grows with the wind, friction with its cube; they meet at the limit. Over warm seas the simple formula is close to values from real air, over cooler seas far too high."
+      },
+      "aliases": {
+        "zh": [
+          "台风最强能有多强",
+          "台风强度上限",
+          "最大潜在强度"
+        ],
+        "en": [
+          "how strong can a hurricane get",
+          "maximum potential intensity",
+          "hurricane wind speed limit"
+        ]
+      },
+      "relatedPages": [
+        "carnot-cycle",
+        "how-weather-is-forecast"
+      ]
+    },
+    {
+      "id": "wind-shear-cold-wake",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "登陆、风切变和冷尾迹：什么让台风减弱",
+        "en": "Land, wind shear and the cold wake: what weakens a hurricane"
+      },
+      "desc": {
+        "zh": "登陆断了水汽，切变把暖心吹歪，台风自己把深处凉水搅上来，海面降 1 到 4 °C。",
+        "en": "Land cuts off the vapour, shear pushes the warm core aside, and the storm stirs up cold water that cools the surface by 1 to 4 °C."
+      },
+      "aliases": {
+        "zh": [
+          "台风为什么登陆后会减弱",
+          "风切变",
+          "垂直风切变",
+          "台风冷尾迹"
+        ],
+        "en": [
+          "why do hurricanes weaken over land",
+          "wind shear",
+          "vertical wind shear",
+          "hurricane cold wake"
+        ]
+      },
+      "relatedPages": [
+        "how-ocean-currents-work",
+        "how-weather-is-forecast"
+      ]
+    },
+    {
+      "id": "forecast-cone-meaning",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "预测锥和预报圆是什么意思",
+        "en": "What the forecast cone means"
+      },
+      "desc": {
+        "zh": "圆和锥只说中心可能到哪里，按过去的误差画：美国每个圆装下三分之二，日本和香港七成。它不表示风暴大小，也不表示哪里受影响。",
+        "en": "The cone says only where the centre may go, and is sized from past errors: two-thirds per circle in the US, 70% in Japan and Hong Kong. It does not show the storm’s size or who is affected."
+      },
+      "aliases": {
+        "zh": [
+          "台风路径图",
+          "台风路径图怎么看",
+          "台风预报圆圈是什么意思",
+          "预测锥"
+        ],
+        "en": [
+          "hurricane cone meaning",
+          "cone of uncertainty",
+          "forecast cone",
+          "how to read a hurricane map"
+        ]
+      },
+      "relatedPages": [
+        "how-weather-is-forecast"
+      ]
+    },
+    {
+      "id": "storm-surge-setup",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "风暴潮：风把海水推上岸",
+        "en": "Storm surge: wind pushes the sea ashore"
+      },
+      "desc": {
+        "zh": "风在又宽又浅的近海把水堆起来，低气压每百帕再抬约 1 厘米。美国 1963–2012 年的直接死亡约九成与水有关。",
+        "en": "Wind piles water up over wide, shallow seas, and low pressure adds about 1 cm per hPa. In the US from 1963 to 2012, about nine in ten direct deaths were due to water."
+      },
+      "aliases": {
+        "zh": [
+          "风暴潮",
+          "风暴潮是怎么形成的",
+          "台风为什么会引起海水倒灌",
+          "台风死亡人数"
+        ],
+        "en": [
+          "storm surge",
+          "what causes storm surge",
+          "most dangerous part of a hurricane",
+          "deadliest hurricanes"
+        ]
+      },
+      "relatedPages": [
+        "what-causes-tides",
+        "how-ocean-currents-work"
+      ]
+    },
+    {
+      "id": "tropical-cyclone-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "气候变暖与台风，快速增强（2026）",
+        "en": "Climate change, hurricanes and rapid intensification (2026)"
+      },
+      "desc": {
+        "zh": "较有把握：雨更大，最强的更强。总数多半不增。过去的变化有多少归因于人、近岸快速增强变多了多少，仍有争议。",
+        "en": "Fairly sure: heavier rain and a stronger top end. The total probably will not rise. How much of the change so far is caused by people, and how far rapid intensification has changed near coasts, is still debated."
+      },
+      "aliases": {
+        "zh": [
+          "气候变暖会让台风更强吗",
+          "全球变暖和台风",
+          "台风快速增强"
+        ],
+        "en": [
+          "climate change and hurricanes",
+          "are hurricanes getting stronger",
+          "rapid intensification"
+        ]
+      },
+      "relatedPages": [
+        "why-the-planet-warms",
+        "how-weather-is-forecast"
+      ]
+    }
+  ]
+}

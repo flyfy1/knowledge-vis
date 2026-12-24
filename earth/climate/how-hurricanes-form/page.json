@@ -1,0 +1,89 @@
+{
+  "slug": "how-hurricanes-form",
+  "kind": "essay",
+  "created": "2026-12-24",
+  "category": "earth",
+  "subtopic": "climate",
+  "stage": "senior",
+  "path": "earth/climate/how-hurricanes-form/",
+  "tags": [
+    {
+      "zh": "台风",
+      "en": "Hurricanes"
+    },
+    {
+      "zh": "天气",
+      "en": "Weather"
+    },
+    {
+      "zh": "气候",
+      "en": "Climate"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224a",
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；写作时对照过公开来源，清单见 BRIEF.md。美国国家飓风中心和 IPCC 的网页拒绝自动读取，相关内容取自官方存档、同一机构的其他网页或转引，转引的地方正文注明。模型数字由页面代码算出并有测试钉住。另一个 Claude 会话（claude-opus-5-6）于 2026-12-24 做过独立评审，没有气象学家审过。",
+    "en": "Written by Claude Code (claude-opus-5-6). Claims were checked against public sources, listed in BRIEF.md. The sites of the US National Hurricane Center and the IPCC refuse automated reading, so material from them comes from official archives, other pages of the same agencies, or second-hand; the text marks what is second-hand. Model numbers come from the page’s own code and are pinned by tests. A separate Claude session (claude-opus-5-6) reviewed it independently on 24 December 2026; no meteorologist has checked it."
+  },
+  "dynamicKeys": {
+    "u": [
+      "ms",
+      "kmh",
+      "km",
+      "m",
+      "pct",
+      "deg",
+      "c",
+      "wm2",
+      "hpa",
+      "min",
+      "hour",
+      "of"
+    ],
+    "ch4.say": [
+      "eq",
+      "free",
+      "drag",
+      "huge"
+    ],
+    "ch6.say": [
+      "up",
+      "down",
+      "even"
+    ],
+    "ch7.say": [
+      "cold",
+      "mild",
+      "shelf"
+    ],
+    "ch8.say": [
+      "a",
+      "b"
+    ],
+    "ch9.say": [
+      "push",
+      "lift",
+      "even",
+      "huge"
+    ]
+  }
+}
