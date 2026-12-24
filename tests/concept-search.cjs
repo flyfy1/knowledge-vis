@@ -2244,6 +2244,17 @@ chapters.push(
   ['地铁施工地面沉降', 'does tunnelling damage houses', TUNNEL + '#ch8'],
   ['世界最长海底隧道', 'longest undersea tunnel', TUNNEL + '#ch10'],
 );
+// why-an-hour-has-sixty-minutes (2026-12-24, history/technology).
+const SIXTY = 'history/technology/why-an-hour-has-sixty-minutes/';
+chapters.push(
+  ['巴比伦六十进制', 'why did the Sumerians use base 60', SIXTY + '#ch1'],
+  ['巴比伦数字', 'Babylonian numerals', SIXTY + '#ch3'],
+  ['古埃及的小时', 'unequal hours', SIXTY + '#ch5'],
+  ['十二时辰', 'ancient Chinese timekeeping', SIXTY + '#ch6'],
+  ['法国十进制时间', 'French Revolutionary time', SIXTY + '#ch8'],
+  ['零的发明', 'origin of Arabic numerals', SIXTY + '#ch9'],
+  ['秒的重新定义', 'redefinition of the second', SIXTY + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2675,6 +2686,11 @@ for (const q of ['撒盐为什么能化冰', 'why does salt melt ice', '盐为�
 for (const q of ['海底隧道是怎么建的', 'how are underwater tunnels built']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === TUNNEL, `"${q}" opens the page ${TUNNEL} itself (got ${hit && hit.href})`);
+}
+// why-an-hour-has-sixty-minutes: the question of the whole page opens the page itself.
+for (const q of ['为什么一小时有60分钟', 'why are there 60 minutes in an hour']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === SIXTY, `"${q}" opens the page ${SIXTY} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

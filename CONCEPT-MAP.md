@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2311 个概念 · 3953 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2318 个概念 · 3964 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -4438,6 +4438,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 实时竞价：网页加载时的拍卖 / Real-time bidding: an auction while the page loads | ../economics/markets/how-online-ads-pay-a-page/#ch1 | how-online-ads-pay-a-page |
 | 音变是成规律的：格林定律 / Regular sound change: Grimm’s law | ../language/change/how-languages-change/#ch2 | how-languages-change |
 | 谢林隔离模型：温和偏好推出强烈格局 / Schelling's segregation model: mild preferences, strong patterns | ../society/networks/how-small-choices-become-big-patterns/#ch1 | how-small-choices-become-big-patterns |
+| 六十进制 / Base 60 (sexagesimal) | ../history/technology/why-an-hour-has-sixty-minutes/#ch1 | why-an-hour-has-sixty-minutes |
 | 数符号：字母、音节还是一字一词 / Counting signs: letters, syllables or words | ../language/writing/how-lost-scripts-are-read/#ch2 | how-lost-scripts-are-read |
 | 不发音的字母 / Silent letters | ../language/writing/why-english-spelling-is-strange/#ch2 | why-english-spelling-is-strange |
 | 平仄：平声和上、去、入 / Ping and ze: level and oblique tones | ../language/poetry/how-poems-keep-time/#ch2 | how-poems-keep-time |
@@ -4468,6 +4469,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 贷款创造存款 / Loans create deposits | ../economics/money/where-money-comes-from/#ch2 | where-money-comes-from |
 | 黑死病死了多少人 / How Many People Died in the Black Death | ../history/economy/what-the-black-death-changed/#ch4 | what-the-black-death-changed |
 | 互通的界线：一条线切不准 / The intelligibility cut-off: no single line works | ../language/change/how-many-languages-are-there/#ch3 | how-many-languages-are-there |
+| 没有 0 的位值制 / Place value without a zero | ../history/technology/why-an-hour-has-sixty-minutes/#ch3 | why-an-hour-has-sixty-minutes |
 | 规划谬误：知道以前拖，还是照顺利的样子估 / The planning fallacy: planning for the best case again | ../society/work/why-projects-run-late/#ch4 | why-projects-run-late |
 | 分档卖：基础版、标准版、专业版 / Versioning: basic, standard and pro | ../economics/markets/how-prices-are-chosen/#ch3 | how-prices-are-chosen |
 | 罗塞塔石碑：名字是第一把钥匙 / The Rosetta Stone: names as the first key | ../language/writing/how-lost-scripts-are-read/#ch3 | how-lost-scripts-are-read |
@@ -4517,6 +4519,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 有所指的报警声 / Referential alarm calls | ../language/origins/do-animals-have-language/#ch4 | do-animals-have-language |
 | 考试的地区名额 / Regional examination quotas | ../history/states/how-the-keju-selected-officials/#ch6 | how-the-keju-selected-officials |
 | 律诗的平仄格式：对与粘 / Regulated verse: opposition and adhesion | ../language/poetry/how-poems-keep-time/#ch4 | how-poems-keep-time |
+| 随季节伸缩的小时 / Seasonal hours | ../history/technology/why-an-hour-has-sixty-minutes/#ch5 | why-an-hour-has-sixty-minutes |
 | 第二语言的关键期：坎还是坡 / Critical period for second language acquisition: cliff or slope? | ../language/learning/why-learning-a-language-is-hard/#ch4 | why-learning-a-language-is-hard |
 | 小世界网络与六度分隔 / Small-world networks and six degrees | ../society/networks/how-small-choices-become-big-patterns/#ch3 | how-small-choices-become-big-patterns |
 | 新说法怎样普及：偏好与漂变 / How new forms spread: preference and drift | ../language/change/how-languages-change/#ch4 | how-languages-change |
@@ -4533,6 +4536,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | BLEU 分数：量的是像不像 / BLEU score: likeness, not correctness | ../language/statistics/how-machine-translation-works/#ch6 | how-machine-translation-works |
 | 佛教传入中国与译经 / How Buddhism Took Root in China | ../society/religion/how-religions-spread/#ch6 | how-religions-spread |
 | 字频与覆盖率：几千个字覆盖一本书 / Character frequency and coverage: a few thousand characters cover a book | ../language/writing/how-chinese-characters-work/#ch7 | how-chinese-characters-work |
+| 十二时辰与百刻 / Chinese shichen and ke | ../history/technology/why-an-hour-has-sixty-minutes/#ch6 | why-an-hour-has-sixty-minutes |
 | 大陆法系和英美法系的区别 / Common law vs civil law | ../society/law/how-courts-decide/#ch6 | how-courts-decide |
 | 超支的长尾：中间的项目不超，平均却超 80% / The long tail of overruns: the middle project is on budget, the average is not | ../society/work/why-projects-run-late/#ch6 | why-projects-run-late |
 | 格子法：线形文字 B 的破译 / The grid method: how Linear B was read | ../language/writing/how-lost-scripts-are-read/#ch5 | how-lost-scripts-are-read |
@@ -4575,6 +4579,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 孔多塞悖论（多数循环） / The Condorcet paradox (majority cycles) | ../society/civics/same-votes-different-winner/#ch4 | same-votes-different-winner |
 | 拥堵费的实测效果 / What congestion charges have achieved | ../society/cities/why-cities-grow/#ch8 | why-cities-grow |
 | 花钱罚人：惩罚能不能保住合作 / Costly punishment and cooperation | ../society/cooperation/why-strangers-cooperate/#ch7 | why-strangers-cooperate |
+| 法国的十进制时间 / French decimal time | ../history/technology/why-an-hour-has-sixty-minutes/#ch8 | why-an-hour-has-sixty-minutes |
 | 方言连续体：语言和方言的界线 / Dialect continuum: language or dialect | ../language/change/how-languages-change/#ch8 | how-languages-change |
 | 复杂性的回报递减（泰恩特） / Diminishing returns on complexity (Tainter) | ../history/states/why-dynasties-cycle/#ch5 | why-dynasties-cycle |
 | 试很多想法，还是试准一个 / Many rough tests or one good one | ../economics/markets/will-anyone-want-it/#ch7 | will-anyone-want-it |
@@ -4623,6 +4628,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 农业怎么传开 / How Farming Spread | ../history/economy/why-farming-began/#ch9 | why-farming-began |
 | 浮动利率：利率变了月供怎么变 / Floating rates: what a rate change does to the payment | ../economics/money/where-a-mortgage-payment-goes/#ch6 | where-a-mortgage-payment-goes |
 | 语言年代学：词汇时钟为什么不准 / Glottochronology: why the word clock fails | ../language/change/how-languages-change/#ch9 | how-languages-change |
+| 0 的历史 / History of zero | ../history/technology/why-an-hour-has-sixty-minutes/#ch9 | why-an-hour-has-sixty-minutes |
 | 工业革命的几种解释：一张账与前沿 / Explaining the Industrial Revolution: A Ledger and the Frontier | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch10 | why-the-industrial-revolution-started-in-britain |
 | 不平等测量的争论（2026） / The dispute over measuring inequality (2026) | ../society/inequality/why-the-rich-get-richer/#ch10 | why-the-rich-get-richer |
 | 利息是时间的价格 / Interest as the price of time | ../economics/money/where-money-comes-from/#ch6 | where-money-comes-from |
@@ -4674,6 +4680,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 碳 14 测年：还没有答案的（2026） / Radiocarbon dating: open questions (2026) | ../history/evidence/how-carbon-dating-works/#ch11 | how-carbon-dating-works |
 | 宗教研究里没定论的事 / Open Questions About Religion and Society | ../society/religion/how-religions-spread/#ch11 | how-religions-spread |
 | 用 App 和 AI 学外语：还不知道什么 / Learning a language with apps and AI: what is unknown | ../language/learning/why-learning-a-language-is-hard/#ch10 | why-learning-a-language-is-hard |
+| 秒的新定义（2026） / Redefining the second (2026) | ../history/technology/why-an-hour-has-sixty-minutes/#ch10 | why-an-hour-has-sixty-minutes |
 | 前沿：机器写的格律诗（2026 年 12 月） / Frontier: machine verse in metre (December 2026) | ../language/poetry/how-poems-keep-time/#ch10 | how-poems-keep-time |
 | 推荐系统与传播：公开了什么（2026） / Recommendation systems and spread: what is public (2026) | ../society/networks/why-some-things-go-viral/#ch10 | why-some-things-go-viral |
 | 席位分配与阿拉巴马悖论 / Apportionment and the Alabama paradox | ../society/civics/same-votes-different-winner/#ch7 | same-votes-different-winner |
@@ -5078,7 +5085,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-464 个页面拥有 2308 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+465 个页面拥有 2315 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -9426,6 +9433,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 建金字塔的是什么人 / Who built the pyramids | `history/technology/how-the-pyramids-were-built/#ch9` |
 | 建金字塔要多少人 / How many people built the pyramids | `history/technology/how-the-pyramids-were-built/#ch10` |
 | 金字塔未解之处（2026） / What is still unknown about the pyramids (2026) | `history/technology/how-the-pyramids-were-built/#ch11` |
+
+### 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero
+
+`history/technology/why-an-hour-has-sixty-minutes/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 六十进制 / Base 60 (sexagesimal) | `history/technology/why-an-hour-has-sixty-minutes/#ch1` |
+| 没有 0 的位值制 / Place value without a zero | `history/technology/why-an-hour-has-sixty-minutes/#ch3` |
+| 随季节伸缩的小时 / Seasonal hours | `history/technology/why-an-hour-has-sixty-minutes/#ch5` |
+| 十二时辰与百刻 / Chinese shichen and ke | `history/technology/why-an-hour-has-sixty-minutes/#ch6` |
+| 法国的十进制时间 / French decimal time | `history/technology/why-an-hour-has-sixty-minutes/#ch8` |
+| 0 的历史 / History of zero | `history/technology/why-an-hour-has-sixty-minutes/#ch9` |
+| 秒的新定义（2026） / Redefining the second (2026) | `history/technology/why-an-hour-has-sixty-minutes/#ch10` |
 
 ### 创新扩散曲线：好发明为什么要几十年才普及 / The Technology Adoption Curve: Why Good Inventions Spread Slowly
 

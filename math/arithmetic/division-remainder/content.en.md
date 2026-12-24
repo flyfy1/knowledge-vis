@@ -65,7 +65,7 @@ s1perLab: Each child first gets (quotient)
 s1fix: Top up until done
 :::
 
-So “remainder &lt; divisor” is not a rule teachers invented — it is the **test for being done**: the moment the remainder reaches the divisor, one more round is possible and the quotient should go up by 1. Check this line first whenever you verify a division. {#s1hint .hint}
+So “remainder &lt; divisor” is not a rule teachers invented — it is the **test for being done**: the moment the remainder reaches the divisor, one more round is possible and the quotient should go up by 1. Check this line first whenever you verify a division. One good thing about 60 is that sharing it out rarely leaves a remainder; see [[why-an-hour-has-sixty-minutes#ch2|Why Are There 60 Minutes in an Hour?, chapter 2]]. {#s1hint .hint}
 
 ::: strings
 s1roMore: The ledger: <b>{n} = {d} × {per} + {r}</b>. The remainder <b>{r}</b> is bigger than the divisor <b>{d}</b> — the tray still holds enough to give everyone 1 more. <b>Not done yet!</b> Drag the quotient up, or press “Top up until done”.

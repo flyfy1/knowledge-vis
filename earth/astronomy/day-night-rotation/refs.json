@@ -117,6 +117,15 @@
    ]
   },
   {
+   "from": "why-an-hour-has-sixty-minutes",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step4"
+    }
+   ]
+  },
+  {
    "from": "clock-angles",
    "links": [
     {

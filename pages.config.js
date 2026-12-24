@@ -485,6 +485,7 @@ window.KNOWLEDGE_ESSAYS = [
   "are-we-living-in-a-simulation",
   "why-salt-melts-ice",
   "how-tunnels-are-built-underwater",
+  "why-an-hour-has-sixty-minutes",
   "scarcity-moves"
 ];
 
@@ -3345,6 +3346,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "胡夫金字塔是怎么建成的？就近采石、尼罗河运石、雪橇和坡道，加上几千到几万名轮班的工人。讲清哪些有实物和日记作证，哪些还不知道，配五个能动手的模型，自己算坡道和人数。", en: "How were the pyramids built? What a foreman’s diary, a workers’ town and wet sand tell us, what is still unknown about the ramps, and five models to try." },
     tags: [{ zh: "古埃及", en: "Ancient Egypt" }, { zh: "金字塔", en: "Pyramids" }, { zh: "考古", en: "Archaeology" }, { zh: "长文", en: "Long-form Essay" }],
     category: "history", subtopic: "technology", stage: "senior", status: "live", path: "history/technology/how-the-pyramids-were-built/", created: "2026-12-24"
+  },
+  {
+    slug: "why-an-hour-has-sixty-minutes",
+    title: { zh: "为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历", en: "Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero" },
+    desc: { zh: "为什么一小时有 60 分钟、一天有 24 小时？60 来自两河流域的计数法，24 来自古埃及的 12 加 12。讲清哪些有文物作证、哪些只是猜测，还有十二时辰与百刻、法国的十进制时间、0 是谁发明的，配五个能动手的模型。", en: "Why are there 60 minutes in an hour and 24 hours in a day? Babylon’s sixties, Egypt’s twelves, who invented zero, and why decimal time failed in France." },
+    tags: [{ zh: "计时", en: "Timekeeping" }, { zh: "六十进制", en: "Base 60" }, { zh: "数字史", en: "History of Numbers" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "history", subtopic: "technology", stage: "senior", status: "live", path: "history/technology/why-an-hour-has-sixty-minutes/", created: "2026-12-24"
   },
   {
     slug: "why-inventions-spread-slowly",

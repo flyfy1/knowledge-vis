@@ -48,7 +48,7 @@ const STR = {
     nav3: "3 零占位",
     s3step: "第 3 步 · ",
     s3k: "零占位",
-    s3e: "这一步要回答：0 起什么作用？它占住那一列的位置，让左边的数字留在原来的位置上。拖动百、十、个位滑杆，把十位设为 0；再按“去掉十位的 0”，看右边的 3 和 5 并拢后，数变成多少。",
+    s3e: "这一步要回答：0 起什么作用？它占住那一列的位置，让左边的数字留在原来的位置上。拖动百、十、个位滑杆，把十位设为 0；再按“去掉十位的 0”，看右边的 3 和 5 并拢后，数变成多少。没有 0 的时候，人们怎么写数，见<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch3\">《为什么一小时有 60 分钟》第 3 章</a>。",
     s3cv: "有 0 占位与去掉 0 之后的计数器",
     h: "百位",
     te: "十位",
@@ -99,7 +99,8 @@ const STR = {
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "数与运算",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../computing/systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>：<a href=\"../../../computing/systems/switches-that-compute/#ch3\">该文第 3 章</a>；<a href=\"../../../computing/systems/switches-that-compute/#ch11\">该文第 11 章</a>"
+    "site.bl.1": "<a href=\"../../../computing/systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>：<a href=\"../../../computing/systems/switches-that-compute/#ch3\">该文第 3 章</a>；<a href=\"../../../computing/systems/switches-that-compute/#ch11\">该文第 11 章</a>",
+    "site.bl.2": "<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/\">为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历</a>：<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch3\">该文第 3 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -148,7 +149,7 @@ const STR = {
     nav3: "3 Zero holds a place",
     s3step: "STEP 3 · ",
     s3k: "ZERO HOLDS A PLACE",
-    s3e: "This step answers: what does 0 do? It holds the place of an empty column so the digits on its left stay where they are. Set the hundreds, tens and ones sliders with tens = 0, then press “Remove the 0 in tens” and see what number the 3 and 5 make when they close up.",
+    s3e: "This step answers: what does 0 do? It holds the place of an empty column so the digits on its left stay where they are. Set the hundreds, tens and ones sliders with tens = 0, then press “Remove the 0 in tens” and see what number the 3 and 5 make when they close up. For how people wrote numbers before there was a zero, see <a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch3\">Why Are There 60 Minutes in an Hour?, chapter 3</a>.",
     s3cv: "The frame with the 0 held, and with the 0 removed",
     h: "Hundreds",
     te: "Tens",
@@ -199,7 +200,8 @@ const STR = {
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Numbers & Operations",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../computing/systems/switches-that-compute/\">How a Pile of Switches Learned to Do Arithmetic</a>: <a href=\"../../../computing/systems/switches-that-compute/#ch3\">its chapter 3</a>; <a href=\"../../../computing/systems/switches-that-compute/#ch11\">its chapter 11</a>"
+    "site.bl.1": "<a href=\"../../../computing/systems/switches-that-compute/\">How a Pile of Switches Learned to Do Arithmetic</a>: <a href=\"../../../computing/systems/switches-that-compute/#ch3\">its chapter 3</a>; <a href=\"../../../computing/systems/switches-that-compute/#ch11\">its chapter 11</a>",
+    "site.bl.2": "<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/\">Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero</a>: <a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch3\">its chapter 3</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = 'en';

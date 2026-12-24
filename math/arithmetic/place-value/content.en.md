@@ -100,7 +100,7 @@ s3step: "STEP 3 · "
 s3k: ZERO HOLDS A PLACE
 :::
 
-This step answers: what does 0 do? It holds the place of an empty column so the digits on its left stay where they are. Set the hundreds, tens and ones sliders with tens = 0, then press “Remove the 0 in tens” and see what number the 3 and 5 make when they close up. {#s3e .explain}
+This step answers: what does 0 do? It holds the place of an empty column so the digits on its left stay where they are. Set the hundreds, tens and ones sliders with tens = 0, then press “Remove the 0 in tens” and see what number the 3 and 5 make when they close up. For how people wrote numbers before there was a zero, see [[why-an-hour-has-sixty-minutes#ch3|Why Are There 60 Minutes in an Hour?, chapter 3]]. {#s3e .explain}
 
 ::: html step3-2
 s3cv: The frame with the 0 held, and with the 0 removed

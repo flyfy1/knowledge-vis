@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3905 linked page pairs · 2464 covered by an atlas edge · 14 with no concept on one side · **1427 to do**.
+3924 linked page pairs · 2475 covered by an atlas edge · 14 with no concept on one side · **1435 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -1159,6 +1159,10 @@ anchor; a link to the page top has no anchor).
 ## 圆的认识 · 圆规、半径与 π / The Circle · Compass, Radius and π → 乘法是面积 · 点阵铺成一块地 / Multiplication Is Area · Arrays Become a Tiled Floor
 
 - `circle-intro#step5` → `area-model#step1`: ? → area-model-multiplication
+
+## 时钟与角度 · 两根针的赛跑 / Clocks & Angles · A Race Between Two Hands → 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero
+
+- `clock-angles#step0` → `why-an-hour-has-sixty-minutes#ch2`
 
 ## 时钟与角度 · 两根针的赛跑 / Clocks & Angles · A Race Between Two Hands → 为什么有白天和黑夜？地球自转与昼夜交替的原因 / What Causes Day and Night? The Earth’s Rotation Explained
 
@@ -4432,6 +4436,34 @@ anchor; a link to the page top has no anchor).
 ## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming?
 
 - `how-the-pyramids-were-built#ch10` → `why-farming-began#ch8`: pyramid-labour-arithmetic → population-ratchet-farming
+
+## 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero → 为什么有白天和黑夜？地球自转与昼夜交替的原因 / What Causes Day and Night? The Earth’s Rotation Explained
+
+- `why-an-hour-has-sixty-minutes#ch4` → `day-night-rotation#step4`
+
+## 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero → 圆周角定理：定义、证明、推论和算例 / Inscribed Angle Theorem: Definition, Proof and Examples
+
+- `why-an-hour-has-sixty-minutes#ch7` → `circle-angles#step7`
+
+## 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero → 时钟与角度 · 两根针的赛跑 / Clocks & Angles · A Race Between Two Hands
+
+- `why-an-hour-has-sixty-minutes#ch7` → `clock-angles#step1`: ? → clock-angles
+
+## 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero → 法国大革命的原因：债务、面包和一张选票 / What Caused the French Revolution? Debt, Bread and How Votes Were Counted
+
+- `why-an-hour-has-sixty-minutes#ch8` → `what-caused-the-french-revolution#ch1`: decimal-time-1793 → ?
+
+## 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero → 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained
+
+- `why-an-hour-has-sixty-minutes#ch10` → `why-things-keep-spinning#ch10`: time-division-frontier → ?
+
+## 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero → 北斗和 GPS 的定位原理，为什么在高楼间会漂移 / How Does GPS Work, and Why Does It Fail Between Tall Buildings?
+
+- `why-an-hour-has-sixty-minutes#ch10` → `how-gps-finds-you#ch2`: time-division-frontier → ?
+
+## 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero → 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time
+
+- `why-an-hour-has-sixty-minutes#ch10` → `how-gravity-bends-time#ch3`: time-division-frontier → ?
 
 ## 创新扩散曲线：好发明为什么要几十年才普及 / The Technology Adoption Curve: Why Good Inventions Spread Slowly → 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain
 

@@ -6593,6 +6593,21 @@
       "path": "engineering/tunnels/how-tunnels-are-built-underwater/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-an-hour-has-sixty-minutes": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-an-hour-has-sixty-minutes-20261224",
+      "kind": "original",
+      "sourceRevision": "dc8f78b8c1692e94a6a8f050f3465d60240a001b",
+      "previousSourceRevision": "dc8f78b8c1692e94a6a8f050f3465d60240a001b",
+      "scope": {
+        "zh": "整篇长文从零编写：60 从哪里来：我们知道什么，不知道什么；60 有什么好处？为什么不用 100？；巴比伦人怎么写数字？没有 0，怎么分清 1 和 60？；一天为什么是 24 小时？；古人的一小时，为什么夏天长、冬天短？；十二时辰和一百刻：中国人怎么分一天？；“分”和“秒”是什么时候上钟表的？；法国试过一天 10 小时，为什么没成？；0 是谁发明的？阿拉伯数字是阿拉伯人发明的吗？；一秒现在怎么定？闰秒要取消了吗？（2026 年 12 月）；如果让你重新设计时间，你会怎么分？",
+        "en": "Whole essay written from scratch: Where does 60 come from? What we know and what we don’t; Why 60 and not 100? What is 60 good for?; How did the Babylonians write numbers without a zero?; Why are there 24 hours in a day?; Why were hours longer in summer than in winter?; How did ancient China divide the day? Twelve shichen and a hundred ke; When did clocks start showing minutes and seconds?; Why did decimal time fail in France?; Who invented zero, and are Arabic numerals really Arabic?; What is a second now, and are leap seconds ending? (December 2026); How would you design time from scratch?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "history/technology/why-an-hour-has-sixty-minutes/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

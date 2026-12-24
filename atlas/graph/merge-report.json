@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2311,
-    "edges": 3953,
+    "nodes": 2318,
+    "edges": 3964,
     "trails": 14,
     "questions": 124,
-    "fragments": 435
+    "fragments": 436
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -24303,6 +24303,137 @@
       ]
     },
     {
+      "concept": "sexagesimal-system",
+      "page": "place-value",
+      "taughtBy": [
+        "place-value"
+      ]
+    },
+    {
+      "concept": "sexagesimal-system",
+      "page": "division-remainder",
+      "taughtBy": [
+        "division-remainder"
+      ]
+    },
+    {
+      "concept": "place-value-without-zero",
+      "page": "place-value",
+      "taughtBy": [
+        "place-value"
+      ]
+    },
+    {
+      "concept": "place-value-without-zero",
+      "page": "switches-that-compute",
+      "taughtBy": [
+        "relay-logic-gates",
+        "nand-universality",
+        "binary-numbers",
+        "ripple-carry-adder",
+        "twos-complement-overflow",
+        "latch-metastability",
+        "clock-counter",
+        "mux-alu",
+        "stored-program-machine",
+        "floating-point-rounding",
+        "real-processor-scale"
+      ]
+    },
+    {
+      "concept": "seasonal-hours",
+      "page": "seasons-orbit",
+      "taughtBy": [
+        "seasons-orbit"
+      ]
+    },
+    {
+      "concept": "seasonal-hours",
+      "page": "day-night-rotation",
+      "taughtBy": [
+        "earth-rotation-day-night"
+      ]
+    },
+    {
+      "concept": "chinese-shichen-ke",
+      "page": "how-calendars-keep-time",
+      "taughtBy": [
+        "leap-year-rule",
+        "lunisolar-calendar",
+        "gregorian-reform-1582",
+        "islamic-lunar-calendar",
+        "twenty-four-solar-terms",
+        "chinese-leap-month",
+        "calendar-frontier"
+      ]
+    },
+    {
+      "concept": "decimal-time-1793",
+      "page": "what-caused-the-french-revolution",
+      "taughtBy": [
+        "fiscal-crisis-old-regime",
+        "bread-price-real-wage-1789",
+        "estates-voting-order-or-head",
+        "great-fear-rumour-spread",
+        "revolution-threshold-surprise",
+        "revolution-historiography",
+        "french-revolution-frontier"
+      ]
+    },
+    {
+      "concept": "decimal-time-1793",
+      "page": "clock-angles",
+      "taughtBy": [
+        "clock-angles"
+      ]
+    },
+    {
+      "concept": "history-of-zero",
+      "page": "place-value",
+      "taughtBy": [
+        "place-value"
+      ]
+    },
+    {
+      "concept": "history-of-zero",
+      "page": "how-carbon-dating-works",
+      "taughtBy": [
+        "radiocarbon-exchange-clock",
+        "radiocarbon-calibration",
+        "calibration-plateau-ambiguity",
+        "reservoir-effect",
+        "carbon-contamination-limit",
+        "bomb-carbon-pulse",
+        "radiocarbon-frontier"
+      ]
+    },
+    {
+      "concept": "time-division-frontier",
+      "page": "how-calendars-keep-time",
+      "taughtBy": [
+        "leap-year-rule",
+        "lunisolar-calendar",
+        "gregorian-reform-1582",
+        "islamic-lunar-calendar",
+        "twenty-four-solar-terms",
+        "chinese-leap-month",
+        "calendar-frontier"
+      ]
+    },
+    {
+      "concept": "time-division-frontier",
+      "page": "why-things-keep-spinning",
+      "taughtBy": [
+        "moment-of-inertia",
+        "angular-momentum-conservation",
+        "torque-angular-acceleration",
+        "rolling-without-slipping",
+        "gyroscope-precession",
+        "turning-without-torque",
+        "rotation-frontier"
+      ]
+    },
+    {
       "concept": "confinement-kinetic-energy",
       "page": "quantum-basics",
       "taughtBy": [
@@ -30872,13 +31003,13 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4721975,
+  "sizeBytes": 4732567,
   "questionsBytes": 173006,
-  "combinedBytes": 4894981,
-  "indexBytes": 90410,
+  "combinedBytes": 4905573,
+  "indexBytes": 90642,
   "chunkBytes": {
     "math.nodes": 76353,
-    "math.edges": 231860,
+    "math.edges": 232613,
     "math.questions": 36438,
     "waves.nodes": 143363,
     "waves.edges": 249428,
@@ -30899,13 +31030,13 @@
     "life.edges": 202181,
     "life.questions": 2806,
     "earth.nodes": 112655,
-    "earth.edges": 157671,
+    "earth.edges": 159158,
     "earth.questions": 6822,
     "computing.nodes": 515667,
-    "computing.edges": 497788,
+    "computing.edges": 498147,
     "computing.questions": 2766,
-    "society.nodes": 470145,
-    "society.edges": 627256,
+    "society.nodes": 475074,
+    "society.edges": 631327,
     "society.questions": 3743,
     "tech.nodes": 90041,
     "tech.edges": 150210,
@@ -30920,7 +31051,7 @@
     "titles.zh.life": 10109,
     "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 21369,
+    "titles.zh.society": 21514,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
     "titles.en.waves": 7106,
@@ -30931,7 +31062,7 @@
     "titles.en.life": 12210,
     "titles.en.earth": 6100,
     "titles.en.computing": 27455,
-    "titles.en.society": 24712,
+    "titles.en.society": 24864,
     "titles.en.tech": 5175
   },
   "titleBytes": {
@@ -30944,7 +31075,7 @@
     "titles.zh.life": 10109,
     "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 21369,
+    "titles.zh.society": 21514,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
     "titles.en.waves": 7106,
@@ -30955,12 +31086,12 @@
     "titles.en.life": 12210,
     "titles.en.earth": 6100,
     "titles.en.computing": 27455,
-    "titles.en.society": 24712,
+    "titles.en.society": 24864,
     "titles.en.tech": 5175
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 117865
+  "upfrontBytes": 118097
 }
