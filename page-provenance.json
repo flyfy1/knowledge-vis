@@ -6716,6 +6716,21 @@
       "path": "arts/visual/how-fake-paintings-are-caught/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "does-birth-order-shape-personality": {
+      "developer": "Claude Code",
+      "edition": "claude-code-does-birth-order-shape-personality-20261224",
+      "kind": "original",
+      "sourceRevision": "9ceb414f0829ad51e6a838a9ee9faccc54c5f215",
+      "previousSourceRevision": "9ceb414f0829ad51e6a838a9ee9faccc54c5f215",
+      "scope": {
+        "zh": "整篇长文从零编写：出生顺序的说法是从哪来的？；为什么在自己家里看着特别准？；老大总是比老二大，这会骗到我们吗？；为什么不能拿别人家的老大比？；几万人的研究发现了什么？；智力上的小差别有多小？；差别是生出来的，还是排位带来的？；独生子女真的不一样吗？；为什么这个说法怎么也打不死？；截至 2026 年 12 月，还有什么在争？；听到“老大就是这样”，可以怎么想？",
+        "en": "Whole essay written from scratch: Where does birth order theory come from?; Why do birth order stereotypes seem so accurate?; Are firstborns more responsible, or just older?; Why can't you compare firstborns from different families?; What do the big birth order studies show?; Does birth order affect intelligence?; Is it being born first, or being raised first?; Are only children really different?; Why won't the birth order myth die?; What is still debated about birth order in December 2026?; What should you make of “typical firstborn”?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "childhood/mind/does-birth-order-shape-personality/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

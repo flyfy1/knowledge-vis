@@ -493,6 +493,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-vinyl-records-work",
   "why-we-cannot-remember-being-babies",
   "how-fake-paintings-are-caught",
+  "does-birth-order-shape-personality",
   "scarcity-moves"
 ];
 
@@ -2590,6 +2591,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "四岁时能不能忍住不吃那块棉花糖，预测得了一生吗？这篇从斯坦福的棉花糖实验讲起，看后来更大的研究重做出了什么、为什么有时候不等才合理、大人说话算不算数有多要紧、等待的本事怎样随年龄长、练习能不能迁移，以及在家里什么真的帮得上忙。五个可以动手的模型。", en: "What did the marshmallow test really show? Larger replications, trust, age, culture, training, and what helps a young child wait. With five interactive models." },
     tags: [{ zh: "儿童发展", en: "Child Development" }, { zh: "自控力", en: "Self-Control" }, { zh: "养育", en: "Parenting" }, { zh: "长文", en: "Long-form Essay" }],
     category: "childhood", subtopic: "mind", stage: "senior", status: "live", path: "childhood/mind/can-children-wait/", created: "2026-12-23"
+  },
+  {
+    slug: "does-birth-order-shape-personality",
+    title: { zh: "老大、老二、老三，性格真的不一样吗？", en: "Does Birth Order Affect Personality?" },
+    desc: { zh: "出生顺序对性格的影响有多大？几项大研究几乎找不到，可在自己家里看着总是特别准。这篇讲年龄和家庭大小怎样造出这种错觉、智力测验上的小差别有多小、独生子女是不是真的不一样，以及到 2026 年还在争什么。五个可以动手的模型。", en: "Does birth order affect personality? Large studies find almost no link. Why it still looks true at home, and how small the gap in test scores really is." },
+    tags: [{ zh: "儿童发展", en: "Child Development" }, { zh: "性格", en: "Personality" }, { zh: "研究方法", en: "Research Methods" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "childhood", subtopic: "mind", stage: "senior", status: "live", path: "childhood/mind/does-birth-order-shape-personality/", created: "2026-12-24"
   },
   {
     slug: "how-attachment-works",

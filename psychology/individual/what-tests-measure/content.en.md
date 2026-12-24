@@ -435,7 +435,7 @@ What is the evidence?
 
 There are clear weaknesses as well. The Big Five **describe** differences and do not explain them. “He is late because he is low in conscientiousness” only says the same thing twice. They rely on people filling in a form about themselves, and people can pretend or simply not know. And they may not fit everyone. When researchers gave a similar questionnaire to 632 Tsimane adults, who live by foraging and farming in the Bolivian Amazon, they found no solid support for the five groups (abstract only). Whether there should be five or six is also disputed.
 
-**The limit of this chapter.** The Big Five give you five numbers, not a kind of person. If a report measures the Big Five and then tells you that you are a “blue leader type”, it has thrown away more than half of what it measured. That is the subject of the next chapter. {.take}
+**The limit of this chapter.** The Big Five give you five numbers, not a kind of person. If a report measures the Big Five and then tells you that you are a “blue leader type”, it has thrown away more than half of what it measured. That is the subject of the next chapter. For whether birth order changes these five numbers, see [[does-birth-order-shape-personality#ch5|Does Birth Order Affect Personality?, chapter 5]]. {.take}
 
 ## How accurate is the MBTI, and why does your type change? {#ch9}
 
