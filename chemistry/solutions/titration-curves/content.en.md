@@ -185,6 +185,8 @@ What to try: start with hydrochloric acid at 0.100 mol/L and cycle through the f
 
 ::: strings
 s4readout: "{kind}, {c} mol/L, {ind}: change point pH {m}; end point V = {v} mL, {dv} mL {dir} than the equivalence point ({rel})."
+s4near: "{kind}, {c} mol/L, {ind}: change point pH {m}; end point V = {v} mL, less than 0.001 mL from the equivalence point (under 0.01%)."
+s4edge: "The change point is right at the edge of the jump range {a}–{b}: the error is about 0.1%."
 s4ok: "The change point lies inside the jump range {a}–{b}, so the error is within ±0.1%."
 s4bad: "The change point lies outside the jump range {a}–{b}, so the error exceeds 0.1%."
 s4start: "{kind}, {c} mol/L, {ind}: before any base is added the pH is already {p0}, past the change point {m}; the indicator shows its alkaline colour from the start and is useless here."

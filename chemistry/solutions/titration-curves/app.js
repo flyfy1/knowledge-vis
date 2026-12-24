@@ -156,7 +156,8 @@ function draw1() {
   const p0 = M.pH(s1.kind, pK1(), 0.1, V), p1 = M.pH(s1.kind, pK1(), 0.1, V + M.DROP), inv = M.inventory(0.1, V);
   const total = s1.visited.reduce((s, v) => s + v, 0);
   const prog = s1.auto ? t('s1progress', { k: total }) : '';
-  const base = { prog, v: V.toFixed(2), p0: p0.toFixed(2), p1: p1.toFixed(2), d: (p1 - p0).toFixed(2) };
+  const dg = p1 - p0 < 0.1 ? 3 : 2; // small steps need a third decimal
+  const base = { prog, v: V.toFixed(2), p0: p0.toFixed(dg), p1: p1.toFixed(dg), d: (p1 - p0).toFixed(dg) };
   let text;
   if (Math.abs(V - M.VEQ) < 1e-9) text = t('s1eq', base);
   else if (V < M.VEQ) {
@@ -237,7 +238,8 @@ function draw4() {
   const base = { kind: kindName(s4.kind), c: cText(c), ind: t('ind_' + ind.id), m: mid.toFixed(2) };
   if (!e || e.V === 0) { $('r4').textContent = t('s4start', { ...base, p0: M.pH(s4.kind, pk, c, 0).toFixed(2) }); return; }
   const inside = M.inJump(s4.kind, pk, c, ind);
-  $('r4').textContent = t('s4readout', { ...base, v: e.V.toFixed(3), dir: t(e.err < 0 ? 'dirEarly' : 'dirLate'), dv: Math.abs(e.err).toFixed(3), rel: signedPct(e.rel) }) + ' ' + t(inside ? 's4ok' : 's4bad', { a: j.a.toFixed(2), b: j.b.toFixed(2) });
+  const tiny = Math.abs(e.err) < 0.0005, edge = !inside && Math.abs(Math.abs(e.rel) - 0.001) < 5e-5;
+  $('r4').textContent = t(tiny ? 's4near' : 's4readout', { ...base, v: e.V.toFixed(3), dir: t(e.err < 0 ? 'dirEarly' : 'dirLate'), dv: Math.abs(e.err).toFixed(3), rel: signedPct(e.rel) }) + (document.documentElement.lang === 'en' ? ' ' : '') + t(inside ? 's4ok' : edge ? 's4edge' : 's4bad', { a: j.a.toFixed(2), b: j.b.toFixed(2) });
 }
 
 function quizText(ok) { return t(ok ? 'correct' : 'wrong'); }
@@ -245,7 +247,7 @@ function quizText(ok) { return t(ok ? 'correct' : 'wrong'); }
 /* ---------- unknown concentration (rebuilt from the original page by claude-opus-5-6, 2026-12-24) ---------- */
 const s9 = { seed: 1, read: false };
 function drawUnknown() {
-  const V = num('v9'), ca = M.unknownAcid(s9.seed), p = M.pHUnknown(ca, V), pp = M.indicator('pp'), f = Math.max(0, Math.min(1, (p - pp.lo) / (pp.hi - pp.lo)));
+  const V = num('v9'), ca = M.unknownAcid(s9.seed), p = M.pHUnknown(ca, V), pp = M.indicator('pp'), faint = V - M.unknownEnd(ca) < 0.1, f = faint ? 0 : Math.max(0, Math.min(1, (p - pp.lo) / (pp.hi - pp.lo))); // the first drops past the end point look pale
   $('v9v').textContent = V.toFixed(2) + ' mL';
   const { ctx, W, H } = fitCanvas($('c9'));
   fitText(ctx, t('c9'), 8, 18, W - 16);
@@ -271,7 +273,6 @@ function drawUnknown() {
     const c = 0.1 * V / M.VA, e = (c - ca) / ca;
     $('r9').textContent = t('r9done', { v: V.toFixed(2), c: c.toFixed(4), ct: ca.toFixed(4), err: signedPct(e), note: t(Math.abs(e) <= 0.01 ? 'n9good' : 'n9bad') }); return;
   }
-  const faint = V - M.unknownEnd(ca) < 0.1;
   $('r9').textContent = t('r9', { v: V.toFixed(2), p: p.toFixed(2), col: t(p < pp.lo ? 'colNone' : faint ? 'colFaint' : 'colPink'), note: t(p < pp.lo ? 'n9go' : faint ? 'n9near' : 'n9over') });
 }
 function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); drawUnknown(); }

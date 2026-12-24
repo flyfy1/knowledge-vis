@@ -185,6 +185,8 @@ ind_pp: "酚酞 8.2–10.0"
 
 ::: strings
 s4readout: "{kind}，{c} mol/L，{ind}：变色点 pH {m}，终点 V = {v} mL，比化学计量点{dir} {dv} mL（{rel}）。"
+s4near: "{kind}，{c} mol/L，{ind}：变色点 pH {m}，终点 V = {v} mL，和化学计量点相差不到 0.001 mL（小于 0.01%）。"
+s4edge: "变色点正好在突跃范围 {a}–{b} 的边上，误差约 0.1%。"
 s4ok: "变色点在突跃范围 {a}–{b} 内，误差在 ±0.1% 以内。"
 s4bad: "变色点不在突跃范围 {a}–{b} 内，误差超过 0.1%。"
 s4start: "{kind}，{c} mol/L，{ind}：还没开始滴，溶液的 pH {p0} 已经越过变色点 {m}，指示剂一开始就显碱色，完全不能用。"
@@ -223,10 +225,10 @@ b9new: "换一瓶未知的盐酸"
 :::
 
 ::: strings
-r9: "V = {v} mL，pH = {p}，溶液是{col}。{note}"
+r9: "V = {v} mL，pH = {p}，溶液{col}。{note}"
 colNone: "无色"
-colFaint: "浅粉色"
-colPink: "明显的粉红色"
+colFaint: "呈浅粉色"
+colPink: "呈明显的粉红色"
 n9go: "继续加。"
 n9near: "这就是终点，按「看到终点了，读数」。"
 n9over: "可能已经加过头了，往回拖一点看看。"
