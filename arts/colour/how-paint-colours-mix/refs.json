@@ -33,11 +33,32 @@
    "anchor": "ch4"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-colour-is",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch2"
+    },
+    {
+     "from": "ch6",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-a-camera-makes-a-picture",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
  "related": [
-  "what-colour-is",
   "inside-a-phone",
-  "how-a-camera-makes-a-picture",
   "exponents-logarithms",
   "how-pixels-reach-a-screen"
  ],

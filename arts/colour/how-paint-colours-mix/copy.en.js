@@ -342,10 +342,11 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Arts",
   "site.crumb.sub": "Colour",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../what-colour-is/\">What Colour Is</a>: <a href=\"../what-colour-is/#ch3\">its chapter 3</a> → <a href=\"#ch2\">this page chapter 2</a>; <a href=\"../what-colour-is/#ch6\">its chapter 6</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.2": "<a href=\"../../visual/how-a-camera-makes-a-picture/\">How Does a Camera Make a Picture?</a>: <a href=\"../../visual/how-a-camera-makes-a-picture/#ch8\">its chapter 8</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../what-colour-is/\">What Colour Is</a>",
-  "site.rel.2": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>",
-  "site.rel.3": "<a href=\"../../visual/how-a-camera-makes-a-picture/\">How Does a Camera Make a Picture?</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>",
-  "site.rel.5": "<a href=\"../../../computing/systems/how-pixels-reach-a-screen/\">How Pixels Reach a Screen</a>"
+  "site.rel.1": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>",
+  "site.rel.3": "<a href=\"../../../computing/systems/how-pixels-reach-a-screen/\">How Pixels Reach a Screen</a>"
 };

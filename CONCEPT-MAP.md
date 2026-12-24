@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2241 个概念 · 3846 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2248 个概念 · 3855 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2822,6 +2822,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 泛音与音色 / Harmonics and timbre | ../arts/music/why-notes-sound-good-together/#ch1 | why-notes-sound-good-together |
 | 琴身怎样把弦的振动变成声音 / How a body turns string vibration into sound | ../arts/music/how-instruments-make-sound/#ch2 | how-instruments-make-sound |
 | 叠加与干涉 / Superposition & interference | ../physics/waves/interference/#step1 | interference#step1 |
+| 颜料混合的库贝尔卡–蒙克理论 / Kubelka–Munk theory of paint mixing | ../arts/colour/how-paint-colours-mix/#ch2 | how-paint-colours-mix |
 | 转动惯量的物理意义 / Moment of inertia | ../physics/mechanics/why-things-keep-spinning/#ch2 | why-things-keep-spinning |
 | 净力与牛顿第二定律 / Net force & Newton’s second law | https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law | — |
 | 牛顿运动定律 / Newton’s Laws of Motion | ../physics/mechanics/newton-laws/#step2 | newton-laws#step2 |
@@ -2844,6 +2845,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 连贯剪辑与切的种类 / Continuity editing and types of cuts | ../arts/film/how-film-editing-works/#ch3 | how-film-editing-works |
 | 下落是自己的钟走得最多的路 / Free fall as the path of most own time | ../physics/modern/how-gravity-bends-time/#ch5 | how-gravity-bends-time |
 | 隐变量：每个粒子自带的纸条 / Hidden variables: the note each particle might carry | ../physics/modern/what-entanglement-is/#ch4 | what-entanglement-is |
+| 紫色怎么调：要偏蓝的红 / Mixing purple: it takes a bluish red | ../arts/colour/how-paint-colours-mix/#ch3 | how-paint-colours-mix |
 | 能密铺的五边形：15 个家族 / Pentagons that tile: 15 families | ../arts/visual/which-shapes-tile-a-floor/#ch3 | which-shapes-tile-a-floor |
 | 拨弦与绕圈算法 / Plucked strings and the Karplus–Strong loop | ../arts/music/how-instruments-make-sound/#ch3 | how-instruments-make-sound |
 | 瑞利散射的 1/λ⁴ 定律 / Rayleigh's 1/λ⁴ law | ../physics/optics/why-the-sky-is-blue/#ch2 | why-the-sky-is-blue |
@@ -2854,6 +2856,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 180 度轴线 / The 180-degree rule | ../arts/film/how-film-editing-works/#ch4 | how-film-editing-works |
 | 拍与粗糙度 / Beats and roughness | ../arts/music/why-notes-sound-good-together/#ch3 | why-notes-sound-good-together |
 | 贝尔定理 / Bell’s theorem | ../physics/modern/what-entanglement-is/#ch5 | what-entanglement-is |
+| 棕色是暗下去的橙色 / Brown is dark orange | ../arts/colour/how-paint-colours-mix/#ch4 | how-paint-colours-mix |
 | 祖父悖论 / The grandfather paradox | ../physics/modern/is-time-travel-possible/#ch6 | is-time-travel-possible |
 | 泊肃叶定律：流量与半径的四次方 / Poiseuille's law: flow and the fourth power of radius | ../physics/mechanics/how-fluids-flow/#ch5 | how-fluids-flow |
 | 一点、两点、三点透视：同一种投影 / One-, two- and three-point perspective: one projection | ../arts/visual/how-perspective-works/#ch3 | how-perspective-works |
@@ -2877,6 +2880,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 滚动：圈和盘谁先到底 / Rolling without slipping: ring against disc | ../physics/mechanics/why-things-keep-spinning/#ch5 | why-things-keep-spinning |
 | 自洽的历史与不动点 / Self-consistent histories and fixed points | ../physics/modern/is-time-travel-possible/#ch7 | is-time-travel-possible |
 | 摇摆比与微小时间差 / Swing ratio and microtiming | ../arts/music/why-rhythm-moves-us/#ch6 | why-rhythm-moves-us |
+| 着色力与加白加黑的色偏 / Tinting strength | ../arts/colour/how-paint-colours-mix/#ch6 | how-paint-colours-mix |
 | 为什么天不是紫的：眼睛的三种视锥 / Why the sky isn't violet: the eye's three cones | ../physics/optics/why-the-sky-is-blue/#ch4 | why-the-sky-is-blue |
 | 拜耳滤镜、去马赛克与白平衡 / Bayer filter, demosaicing and white balance | ../arts/visual/how-a-camera-makes-a-picture/#ch8 | how-a-camera-makes-a-picture |
 | 焦距不改变透视，距离才改变：滑动变焦 / Distance, not focal length, sets perspective: the dolly zoom | ../arts/visual/how-perspective-works/#ch6 | how-perspective-works |
@@ -2887,6 +2891,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 光线偏折的两半 / The two halves of light bending | ../physics/modern/how-gravity-bends-time/#ch8 | how-gravity-bends-time |
 | 蒙太奇与库里肖夫效应 / Montage and the Kuleshov effect | ../arts/film/how-film-editing-works/#ch8 | how-film-editing-works |
 | 开管与闭管 / Open and closed pipes | ../arts/music/how-instruments-make-sound/#ch6 | how-instruments-make-sound |
+| 三种颜料能调出多少颜色 / How far three paints reach | ../arts/colour/how-paint-colours-mix/#ch8 | how-paint-colours-mix |
 | 彭罗斯密铺 / Penrose tilings | ../arts/visual/which-shapes-tile-a-floor/#ch7 | which-shapes-tile-a-floor |
 | 跟拍子：预测与误差修正 / Tapping in time: prediction and error correction | ../arts/music/why-rhythm-moves-us/#ch7 | why-rhythm-moves-us |
 | 落日为什么是红的：大气质量 / Why sunsets are red: air mass | ../physics/optics/why-the-sky-is-blue/#ch5 | why-the-sky-is-blue |
@@ -2901,6 +2906,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 纠缠的用处：密钥与隐形传态 / Using entanglement: keys and teleportation | ../physics/modern/what-entanglement-is/#ch10 | what-entanglement-is |
 | 水星多转的 43 角秒 / Mercury’s extra 43 arcseconds | ../physics/modern/how-gravity-bends-time/#ch9 | how-gravity-bends-time |
 | 各地怎么数拍子 / How traditions count beats | ../arts/music/why-rhythm-moves-us/#ch10 | why-rhythm-moves-us |
+| 颜料的遮盖力与罩染 / Hiding power and glazes | ../arts/colour/how-paint-colours-mix/#ch9 | how-paint-colours-mix |
 | 五度相生律与毕达哥拉斯音差 / Pythagorean tuning and the comma | ../arts/music/why-notes-sound-good-together/#ch6 | why-notes-sound-good-together |
 | 准晶体与伊斯兰几何花纹 / Quasicrystals and girih patterns | ../arts/visual/which-shapes-tile-a-floor/#ch8 | which-shapes-tile-a-floor |
 | 大小恒常、透视错觉与歪像 / Size constancy, perspective illusions and anamorphosis | ../arts/visual/how-perspective-works/#ch9 | how-perspective-works |
@@ -2912,6 +2918,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 剪辑的前沿 / Open questions about film editing | ../arts/film/how-film-editing-works/#ch10 | how-film-editing-works |
 | 广义相对论的边界（2026） / The limits of general relativity (2026) | ../physics/modern/how-gravity-bends-time/#ch11 | how-gravity-bends-time |
 | 米氏散射：云为什么是白的 / Mie scattering: why clouds are white | ../physics/optics/why-the-sky-is-blue/#ch7 | why-the-sky-is-blue |
+| 混色研究的前沿 / Open questions about mixing paint | ../arts/colour/how-paint-colours-mix/#ch10 | how-paint-colours-mix |
 | 照片还是不是记录：规则与前沿（2026） / When is a photo still a record: rules and the frontier (2026) | ../arts/visual/how-a-camera-makes-a-picture/#ch10 | how-a-camera-makes-a-picture |
 | 从图片倒推三维：前沿（2026） / From pictures back to three dimensions: the frontier (2026) | ../arts/visual/how-perspective-works/#ch10 | how-perspective-works |
 | 颜料色与结构色：吸收，还是干涉 / Pigment and structural colour: absorption or interference | ../arts/colour/what-colour-is/#ch7 | what-colour-is |
@@ -5008,7 +5015,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-453 个页面拥有 2238 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+454 个页面拥有 2245 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -7374,6 +7381,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 概念 | 深链 |
 | --- | --- |
 | 利率与债券价格 · 利率升，债价跌 / Interest rates & bond prices · rates up, prices down | `investment/rates/interest-rates-bonds/#step3` |
+
+### 什么颜色加什么颜色等于紫色、棕色？ / What Colors Make Brown or Purple?
+
+`arts/colour/how-paint-colours-mix/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 颜料混合的库贝尔卡–蒙克理论 / Kubelka–Munk theory of paint mixing | `arts/colour/how-paint-colours-mix/#ch2` |
+| 紫色怎么调：要偏蓝的红 / Mixing purple: it takes a bluish red | `arts/colour/how-paint-colours-mix/#ch3` |
+| 棕色是暗下去的橙色 / Brown is dark orange | `arts/colour/how-paint-colours-mix/#ch4` |
+| 着色力与加白加黑的色偏 / Tinting strength | `arts/colour/how-paint-colours-mix/#ch6` |
+| 三种颜料能调出多少颜色 / How far three paints reach | `arts/colour/how-paint-colours-mix/#ch8` |
+| 颜料的遮盖力与罩染 / Hiding power and glazes | `arts/colour/how-paint-colours-mix/#ch9` |
+| 混色研究的前沿 / Open questions about mixing paint | `arts/colour/how-paint-colours-mix/#ch10` |
 
 ### 颜色到底是什么 / What Colour Is
 

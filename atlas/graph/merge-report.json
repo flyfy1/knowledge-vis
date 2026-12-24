@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2241,
-    "edges": 3846,
+    "nodes": 2248,
+    "edges": 3855,
     "trails": 14,
     "questions": 124,
-    "fragments": 424
+    "fragments": 425
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -9780,6 +9780,133 @@
         "honest-option-backtest",
         "early-exercise-before-dividend",
         "put-write-index-evidence"
+      ]
+    },
+    {
+      "concept": "kubelka-munk-mixing",
+      "page": "what-colour-is",
+      "taughtBy": [
+        "cone-response-trichromacy",
+        "chromaticity-diagram-colour-space",
+        "additive-subtractive-mixing",
+        "device-gamut-colour-management",
+        "gamma-perceptual-lightness",
+        "colour-constancy",
+        "pigment-structural-colour",
+        "colour-frontier"
+      ]
+    },
+    {
+      "concept": "kubelka-munk-mixing",
+      "page": "inside-a-phone",
+      "taughtBy": [
+        "gps-pseudorange-clock-bias",
+        "accelerometer-proof-mass",
+        "dead-reckoning-drift",
+        "capacitive-touch-interpolation",
+        "shot-noise-frame-stacking",
+        "metamerism-rgb-subpixels",
+        "predictive-compression-entropy",
+        "path-loss-shannon-capacity",
+        "hamming-code",
+        "handover-hysteresis",
+        "battery-internal-resistance",
+        "measurement-signal-noise-method"
+      ]
+    },
+    {
+      "concept": "mixing-purple-paint",
+      "page": "what-colour-is",
+      "taughtBy": [
+        "cone-response-trichromacy",
+        "chromaticity-diagram-colour-space",
+        "additive-subtractive-mixing",
+        "device-gamut-colour-management",
+        "gamma-perceptual-lightness",
+        "colour-constancy",
+        "pigment-structural-colour",
+        "colour-frontier"
+      ]
+    },
+    {
+      "concept": "mixing-purple-paint",
+      "page": "how-a-camera-makes-a-picture",
+      "taughtBy": [
+        "exposure-stops",
+        "aperture-depth-of-field",
+        "shutter-motion-blur",
+        "iso-gain-noise",
+        "bayer-demosaicing",
+        "computational-photography",
+        "photography-frontier"
+      ]
+    },
+    {
+      "concept": "brown-as-dark-orange",
+      "page": "what-colour-is",
+      "taughtBy": [
+        "cone-response-trichromacy",
+        "chromaticity-diagram-colour-space",
+        "additive-subtractive-mixing",
+        "device-gamut-colour-management",
+        "gamma-perceptual-lightness",
+        "colour-constancy",
+        "pigment-structural-colour",
+        "colour-frontier"
+      ]
+    },
+    {
+      "concept": "tinting-strength",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "paint-primaries-gamut",
+      "page": "what-colour-is",
+      "taughtBy": [
+        "cone-response-trichromacy",
+        "chromaticity-diagram-colour-space",
+        "additive-subtractive-mixing",
+        "device-gamut-colour-management",
+        "gamma-perceptual-lightness",
+        "colour-constancy",
+        "pigment-structural-colour",
+        "colour-frontier"
+      ]
+    },
+    {
+      "concept": "paint-layer-opacity",
+      "page": "what-colour-is",
+      "taughtBy": [
+        "cone-response-trichromacy",
+        "chromaticity-diagram-colour-space",
+        "additive-subtractive-mixing",
+        "device-gamut-colour-management",
+        "gamma-perceptual-lightness",
+        "colour-constancy",
+        "pigment-structural-colour",
+        "colour-frontier"
+      ]
+    },
+    {
+      "concept": "paint-mixing-frontier",
+      "page": "how-pixels-reach-a-screen",
+      "taughtBy": [
+        "framebuffer",
+        "pixel-clock",
+        "tearing-vsync",
+        "variable-refresh",
+        "display-engine",
+        "display-link",
+        "dsc-chroma",
+        "panel-rows",
+        "motion-blur",
+        "hdr-pq",
+        "display-latency",
+        "display-frontier",
+        "display-troubleshoot"
       ]
     },
     {
@@ -29809,16 +29936,16 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4619215,
+  "sizeBytes": 4628513,
   "questionsBytes": 173006,
-  "combinedBytes": 4792221,
-  "indexBytes": 87969,
+  "combinedBytes": 4801519,
+  "indexBytes": 88193,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 229778,
     "math.questions": 36438,
-    "waves.nodes": 130804,
-    "waves.edges": 236831,
+    "waves.nodes": 135258,
+    "waves.edges": 240077,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
     "circuits.edges": 97283,
@@ -29849,7 +29976,7 @@
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3345,
-    "titles.zh.waves": 5356,
+    "titles.zh.waves": 5579,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 3832,
     "titles.zh.measurement": 4140,
@@ -29860,7 +29987,7 @@
     "titles.zh.society": 20886,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
-    "titles.en.waves": 6413,
+    "titles.en.waves": 6611,
     "titles.en.circuits": 1871,
     "titles.en.systems": 4587,
     "titles.en.measurement": 4673,
@@ -29873,7 +30000,7 @@
   },
   "titleBytes": {
     "titles.zh.math": 3345,
-    "titles.zh.waves": 5356,
+    "titles.zh.waves": 5579,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 3832,
     "titles.zh.measurement": 4140,
@@ -29884,7 +30011,7 @@
     "titles.zh.society": 20886,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
-    "titles.en.waves": 6413,
+    "titles.en.waves": 6611,
     "titles.en.circuits": 1871,
     "titles.en.systems": 4587,
     "titles.en.measurement": 4673,
@@ -29899,5 +30026,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 115424
+  "upfrontBytes": 115648
 }

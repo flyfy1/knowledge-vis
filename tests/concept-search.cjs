@@ -2134,6 +2134,16 @@ chapters.push(
   ['思想实验', 'thought experiment', TROLLEY + '#ch9'],
   ['自动驾驶伦理', 'self-driving car ethics', TROLLEY + '#ch10'],
 );
+// how-paint-colours-mix (2026-12-24, arts/colour).
+const PAINT = 'arts/colour/how-paint-colours-mix/';
+chapters.push(
+  ['黄色加蓝色为什么等于绿色', 'Kubelka-Munk theory', PAINT + '#ch2'],
+  ['紫色怎么调', 'what colors make purple', PAINT + '#ch3'],
+  ['棕色怎么调', 'what colors make brown', PAINT + '#ch4'],
+  ['着色力', 'tinting strength', PAINT + '#ch6'],
+  ['颜料三原色', 'are red yellow and blue the primary colors', PAINT + '#ch8'],
+  ['遮盖力', 'glazing in painting', PAINT + '#ch9'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2510,6 +2520,11 @@ for (const q of ['时间旅行可能吗', 'is time travel possible', '时间旅�
 for (const q of ['电车难题', 'trolley problem', '电车难题是什么', 'what is the trolley problem']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === TROLLEY, `"${q}" opens the page ${TROLLEY} itself (got ${hit && hit.href})`);
+}
+// how-paint-colours-mix: the question of the whole page opens the page itself.
+for (const q of ['颜料混合的原理', 'how paint colours mix']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === PAINT, `"${q}" opens the page ${PAINT} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

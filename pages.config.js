@@ -473,6 +473,7 @@ window.KNOWLEDGE_ESSAYS = [
   "do-animals-have-language",
   "is-time-travel-possible",
   "what-is-the-trolley-problem",
+  "how-paint-colours-mix",
   "scarcity-moves"
 ];
 
@@ -2381,6 +2382,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "投资的 12 个概念、22 条联系、5 条问题路线：从基础概念、市场与工具、风险、估值到行为，沿问题链走进对应的交互讲解。", en: "12 investment concepts, 22 connections, 5 question routes across foundations, markets, risk, valuation, and behavior — follow a question into its interactive lesson." },
     tags: [{ zh: "概念关系", en: "Concept Connections" }, { zh: "探索路线", en: "Exploration Routes" }],
     category: "investment", stage: "university", status: "live", path: "investment/atlas/", created: "2026-10-30"
+  },
+  {
+    slug: "how-paint-colours-mix",
+    title: { zh: "什么颜色加什么颜色等于紫色、棕色？", en: "What Colors Make Brown or Purple?" },
+    desc: { zh: "偏蓝的红加蓝，再加白，才调得出紫；棕色其实是暗下去的橙。为什么黄颜料加蓝颜料变绿，黄光加蓝光却不会？用实测的油画颜料光谱讲清混色，附六个可动手的模型和一张调色对照表。", en: "Purple needs a bluish red and a blue, plus white. Brown is a dark orange. Why yellow and blue paint give green when lights don't, with six labs to try." },
+    tags: [{ zh: "色彩", en: "Colour" }, { zh: "颜料", en: "Paint" }, { zh: "光学", en: "Optics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "colour", stage: "senior", status: "live", path: "arts/colour/how-paint-colours-mix/", created: "2026-12-24"
   },
   {
     slug: "what-colour-is",

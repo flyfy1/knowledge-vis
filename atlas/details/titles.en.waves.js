@@ -21,6 +21,7 @@ The exposure triangle: trading aperture, shutter and ISO in stops
 Harmonics and timbre
 How a body turns string vibration into sound
 Superposition & interference
+Kubelka–Munk theory of paint mixing
 Moment of inertia
 Net force & Newton’s second law
 Newton’s Laws of Motion
@@ -43,6 +44,7 @@ The chronology protection conjecture
 Continuity editing and types of cuts
 Free fall as the path of most own time
 Hidden variables: the note each particle might carry
+Mixing purple: it takes a bluish red
 Pentagons that tile: 15 families
 Plucked strings and the Karplus–Strong loop
 Rayleigh's 1/λ⁴ law
@@ -53,6 +55,7 @@ Additive and subtractive mixing: lights add up, inks multiply down
 The 180-degree rule
 Beats and roughness
 Bell’s theorem
+Brown is dark orange
 The grandfather paradox
 Poiseuille's law: flow and the fourth power of radius
 One-, two- and three-point perspective: one projection
@@ -76,6 +79,7 @@ Reynolds number: laminar or turbulent
 Rolling without slipping: ring against disc
 Self-consistent histories and fixed points
 Swing ratio and microtiming
+Tinting strength
 Why the sky isn't violet: the eye's three cones
 Bayer filter, demosaicing and white balance
 Distance, not focal length, sets perspective: the dolly zoom
@@ -86,6 +90,7 @@ Why a spinning top does not fall: precession
 The two halves of light bending
 Montage and the Kuleshov effect
 Open and closed pipes
+How far three paints reach
 Penrose tilings
 Tapping in time: prediction and error correction
 Why sunsets are red: air mass
@@ -100,6 +105,7 @@ How a drumhead vibrates
 Using entanglement: keys and teleportation
 Mercury’s extra 43 arcseconds
 How traditions count beats
+Hiding power and glazes
 Pythagorean tuning and the comma
 Quasicrystals and girih patterns
 Size constancy, perspective illusions and anamorphosis
@@ -111,6 +117,7 @@ The entanglement frontier (2026)
 Open questions about film editing
 The limits of general relativity (2026)
 Mie scattering: why clouds are white
+Open questions about mixing paint
 When is a photo still a record: rules and the frontier (2026)
 From pictures back to three dimensions: the frontier (2026)
 Pigment and structural colour: absorption or interference

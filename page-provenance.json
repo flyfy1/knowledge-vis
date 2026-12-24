@@ -6428,6 +6428,21 @@
       "path": "philosophy/ethics/what-is-the-trolley-problem/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-paint-colours-mix": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-paint-colours-mix-20261224",
+      "kind": "original",
+      "sourceRevision": "3d2b80e9a0dcab839debf44cd644a3efcad7b3f6",
+      "previousSourceRevision": "3d2b80e9a0dcab839debf44cd644a3efcad7b3f6",
+      "scope": {
+        "zh": "整篇长文从零编写：为什么黄颜料加蓝颜料变绿，屏幕上却不会？；光进了颜料，去了哪里？；什么颜色加什么颜色等于紫色？；棕色怎么调？棕色到底是什么颜色？；红加绿为什么会变成一团泥？；为什么一点点蓝就能盖过一大堆白？；为什么加白或加黑，颜色会跑偏？；三原色真的是红黄蓝吗？；为什么颜料涂薄和涂厚，颜色不一样？；关于混色，还有什么没弄清楚？（2026 年 12 月）；调色对照表，以及怎么用",
+        "en": "Whole essay written from scratch: Why do yellow and blue make green in paint but not on a screen?; Where does the light go inside paint?; What colours make purple?; What colours make brown, and what is brown anyway?; Why do red and green paint turn muddy?; Why does a little blue take over all the white?; Why does adding white or black change the hue?; Are red, yellow and blue really the primary colours?; Why does thin paint look different from thick paint?; What is still open about mixing colours? (December 2026); A mixing chart, and how to use it"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "arts/colour/how-paint-colours-mix/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

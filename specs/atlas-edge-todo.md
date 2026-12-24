@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3785 linked page pairs · 2387 covered by an atlas edge · 14 with no concept on one side · **1384 to do**.
+3791 linked page pairs · 2389 covered by an atlas edge · 14 with no concept on one side · **1388 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -1767,6 +1767,18 @@ anchor; a link to the page top has no anchor).
 
 - `interest-rates-bonds#step5` → `supply-demand#step0`: ? → supply-demand
 
+## 什么颜色加什么颜色等于紫色、棕色？ / What Colors Make Brown or Purple? → 一部手机里的十个道理 / Ten Ideas Inside One Phone
+
+- `how-paint-colours-mix#ch1` → `inside-a-phone#screen`: ? → metamerism-rgb-subpixels
+
+## 什么颜色加什么颜色等于紫色、棕色？ / What Colors Make Brown or Purple? → 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture?
+
+- `how-paint-colours-mix#ch3` → `how-a-camera-makes-a-picture#ch8`: mixing-purple-paint → bayer-demosaicing
+
+## 什么颜色加什么颜色等于紫色、棕色？ / What Colors Make Brown or Purple? → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
+
+- `how-paint-colours-mix#ch6` → `exponents-logarithms#step2`: tinting-strength → exp-log
+
 ## 颜色到底是什么 / What Colour Is → 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space
 
 - `what-colour-is#ch1` → `what-travels-through-empty-space#ch7`: cone-response-trichromacy → em-spectrum-photon-energy
@@ -1871,6 +1883,10 @@ anchor; a link to the page top has no anchor).
 ## 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture? → 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight
 
 - `how-a-camera-makes-a-picture#ch3` → `eye-vision#step4`: aperture-depth-of-field → ?
+
+## 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture? → 什么颜色加什么颜色等于紫色、棕色？ / What Colors Make Brown or Purple?
+
+- `how-a-camera-makes-a-picture#ch8` → `how-paint-colours-mix#ch3`: bayer-demosaicing → mixing-purple-paint
 
 ## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight
 
