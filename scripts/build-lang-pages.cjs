@@ -125,7 +125,7 @@ function literalDicts(source) {
   }
   return found;
 }
-function loadDict(dir, html) {
+function loadDict(dir, html, root) {
   const found = [];
   const has = name => fs.existsSync(path.join(dir, name));
   const files = ['copy.js', 'copy.zh.js', 'copy.en.js', 'i18n.js'].filter(has).map(name => path.join(dir, name));
@@ -133,8 +133,13 @@ function loadDict(dir, html) {
   if (!found.length) {
     for (const m of html.matchAll(/<script\b(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/gi)) if (m[1].length > 400) found.push(...literalDicts(m[1]));
     for (const m of html.matchAll(/<script\b[^>]*\bsrc=["']([^"'?#]+)[^"']*["']/gi)) {
-      if (/^(?:[a-z]+:)?\/\//i.test(m[1]) || m[1].startsWith('/') || m[1].includes('..')) continue;
-      const file = path.join(dir, m[1]);
+      // A page may keep its strings in a script of another folder: investment/atlas/ loads the main atlas's
+      // app.js, whose STR table is its dictionary. Such a path is read as long as it stays inside the tree
+      // (the same guard readsPin uses); before 2026-12-24 any "../" was skipped, which left that page without
+      // an English URL.
+      if (/^(?:[a-z]+:)?\/\//i.test(m[1])) continue;
+      const file = m[1].startsWith('/') ? path.join(root, m[1]) : path.resolve(dir, m[1]);
+      if (root && !file.startsWith(root + path.sep)) continue;
       if (fs.existsSync(file) && fs.statSync(file).size < 2e6) found.push(...literalDicts(fs.readFileSync(file, 'utf8')));
     }
   }
@@ -345,7 +350,7 @@ function build(root) {
       if (!/^[a-zA-Z0-9/_\.\-]+$/.test(rel)) throw new Error('Unsupported public path: ' + rel);
       const route = routeOf(rel);
       result.pages++;
-      const dict = loadDict(dir, html);
+      const dict = loadDict(dir, html, root);
       if (!dict) { result.single.push({route, reason: 'no dictionary found'}); continue; }
       // The pin works through localStorage['knowledge-lang']; a page whose scripts never read it would keep
       // following the browser language on both URLs.
@@ -360,7 +365,10 @@ function build(root) {
         const strings = dict[lang];
         let {html: text, stats} = localize(html, strings);
         if (stats.missing.length > Math.max(1, total * MAX_MISSING)) { reason = lang + ': ' + stats.missing.length + ' of ' + total + ' elements have no ' + lang + ' text (' + stats.missing.slice(0, 3).join(', ') + ')'; break; }
-        const title = strings.docTitle || strings['doc.title'] || (pg ? two(pg.title)[lang] : '');
+        // A page that borrows another page's dictionary says its own <title> in data-doc-title-zh/en on <html>
+        // (investment/atlas/ loads the main atlas's app.js, whose docTitle is the main map's).
+        const own = (html.match(new RegExp('<html\\b[^>]*\\bdata-doc-title-' + lang + '="([^"]*)"', 'i')) || [])[1];
+        const title = own || strings.docTitle || strings['doc.title'] || (pg ? two(pg.title)[lang] : '');
         if (title) text = setTitle(text, title);
         // Description: the page's own, else the registry's. inject-site-meta.cjs fills LeetCode lessons from
         // problems.config.js. A page that none of these describe (the home page) uses its intro line.

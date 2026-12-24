@@ -2739,7 +2739,7 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition in 51e9f8bf8f92b58cc94540bfc552913d3b6d9192 (variants/claude-code/kepler-orbits/); promoted to this address in 408201ac6ddbe3007df7b669cbeaf4cbb4a3601c after the comparison in specs/reviews/lesson-version-choice-20261117.md; self-checked, then independently reviewed 2026-11-17 by a separate Claude Code session (same model), specs/reviews/site-template-phase3c-review-20261117.md; no human or cross-model review yet; revised 2026-12-23 by Claude Code (claude-opus-5-6), self-checked, that revision has had no independent review yet",
       "path": "earth/astronomy/kepler-orbits/index.html",
-      "previousSourceRevision": "3832bc8d85190be2cb90f215ab7c3820b05f0014"
+      "previousSourceRevision": "00125566bac9b0c38dab00dfcab8c465045392ed"
     },
     "acid-base-equilibrium": {
       "developer": "Claude Code",
@@ -4274,8 +4274,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-the-immune-system-decides-20261223",
       "kind": "original",
-      "sourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
-      "previousSourceRevision": "1ca5bc852171a69e3b3edff9851bea7b20b41f86",
+      "sourceRevision": "74d0ee6d6189a3d2c9260ae29c0cf529d9996c6b",
+      "previousSourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
       "scope": {
         "zh": "整篇长文从零编写：免疫系统是怎么工作的？；没见过的病毒，免疫系统怎么认得出？；一百多段基因，怎么造得出上亿种抗体？；免疫系统为什么不攻击自己的身体？；生病时，为什么淋巴结会肿？；抗体为什么会越打越准？；发炎和发烧到底在干什么？；为什么会过敏？；自身免疫病是怎么来的？；免疫学的前沿在做什么？；血常规里的白细胞各在数什么？",
         "en": "Whole essay written from scratch: How does the immune system work?; How does the immune system recognise a new virus?; How can a few genes make billions of antibodies?; Why doesn’t the immune system attack your own body?; Why do lymph nodes swell when you are sick?; Why do antibodies get better over time?; What are inflammation and fever for?; What causes allergies?; What causes autoimmune disease?; What is new in immunology?; What do white blood cell counts measure?"
@@ -5063,7 +5063,7 @@
       "path": "physics/modern/relativity/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "4e054c8668ce9a7ae7eb1b7c464dbc6a060b166e"
+      "previousSourceRevision": "f89671b749a032da9677f0fe61b5e22f336745d5"
     },
     "logistic-growth": {
       "developer": "Claude Code",
@@ -5084,7 +5084,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-auction-basics-20261223",
       "kind": "original",
-      "sourceRevision": "5193198f9e96ab6aa58a94b5d32f9438a20351b5",
+      "sourceRevision": "97fc8a0c7fbff41f4146170e3ebbfd2162413748",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；四种拍卖对照表、五人算例、现实例子和问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the table of four auction types, the five-bidder example, the real cases and the questions are new, by claude-opus-5-6"
@@ -5092,7 +5092,8 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (2e03726da1c7878ba3fc4a6e1914e6df0f8e4309, variants/claude-code/auction-basics/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which put second price first, dropped its opening step with a known rival bid, and added a payoff table, a table of the four types, real cases and questions; self-checked, no independent review yet",
       "path": "math/applied/auction-basics/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
+      "previousSourceRevision": "5193198f9e96ab6aa58a94b5d32f9438a20351b5"
     },
     "equation-balancing": {
       "developer": "Claude Code",
@@ -5421,7 +5422,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-doppler-effect-20261224",
       "kind": "original",
-      "sourceRevision": "e265b4808607c7317be603db26eb38f9c7e492f5",
+      "sourceRevision": "00125566bac9b0c38dab00dfcab8c465045392ed",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；直接答案、斜向运动与血流测速算例、公式表与例题、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct answer, motion at an angle with the blood-flow example, the table of formulas with examples, and the questions are new, by claude-opus-5-6"
@@ -6087,8 +6088,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-oil-and-water-dont-mix-20261224",
       "kind": "original",
-      "sourceRevision": "5e8a4b158d18e24bc63150b62f0646d0de2a66c8",
-      "previousSourceRevision": "140c5851bea7e0e6a3c8d2914fab2a00e9082f41",
+      "sourceRevision": "be0181ae70b7542f2b9deae89f600f91571ed60b",
+      "previousSourceRevision": "5e8a4b158d18e24bc63150b62f0646d0de2a66c8",
       "scope": {
         "zh": "整篇长文从零编写：沙拉汁摇匀了，为什么还会分层？；油和水到底为什么不相溶？；把油打成小滴，要付出什么？；蛋黄里有什么，能做成蛋黄酱？；一个蛋黄能留住多少油？；蛋黄酱为什么会散，怎么救？；肥皂为什么能去油？；牛奶、黄油、冰淇淋和沙拉汁有什么不同？；分散剂能清除海上的溢油吗？；还有哪些没有定论？（2026 年 12 月）；怎样做出不分层的酱？",
         "en": "Whole essay written from scratch: Why does salad dressing separate after you shake it?; So why don't oil and water mix in the first place?; What does it take to break oil into tiny drops?; What in egg yolk makes mayonnaise possible?; How much oil can one egg yolk hold?; Why does mayonnaise split, and how do you fix it?; How does soap work on grease?; How are milk, butter, ice cream and dressing different?; Do dispersants clean up an oil spill?; What is still being argued about? (December 2026); How do you make a sauce that doesn't separate?"
