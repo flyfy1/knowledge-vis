@@ -2208,8 +2208,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-body-in-balance-20261111",
       "kind": "original",
-      "sourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
-      "previousSourceRevision": "21c5ad7c46261c3c42637b2c7c02b67ad0dd1229",
+      "sourceRevision": "36660f2a956f876b387dbf51406171f8d812e9e1",
+      "previousSourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
       "scope": {
         "zh": "整篇长文从零编写：负反馈与调定点、发烧、药物半衰期与稳态、酒精的零级代谢、治疗窗、抗生素选择与群体免疫",
         "en": "Whole essay written from scratch: negative feedback and set points, fever, drug half-life and plateaus, zero-order alcohol clearance, the therapeutic window, antibiotic selection and herd immunity"
@@ -4064,7 +4064,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-exercise-changes-20261210",
       "kind": "original",
-      "sourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
+      "sourceRevision": "36660f2a956f876b387dbf51406171f8d812e9e1",
       "scope": {
         "zh": "整篇长文从零编写：运动到底改变了身体什么",
         "en": "Whole essay written from scratch: What Exercise Changes in the Body"
@@ -4073,13 +4073,13 @@
       "path": "health/body/what-exercise-changes/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "1ca5bc852171a69e3b3edff9851bea7b20b41f86"
+      "previousSourceRevision": "005592486453eb52f06cc23d53867dac5749f293"
     },
     "how-to-read-a-medical-study": {
       "developer": "Claude Code",
       "edition": "claude-code-how-to-read-a-medical-study-20261210",
       "kind": "original",
-      "sourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
+      "sourceRevision": "36660f2a956f876b387dbf51406171f8d812e9e1",
       "scope": {
         "zh": "整篇长文从零编写：一条健康新闻该信几分",
         "en": "Whole essay written from scratch: How to Read a Medical Study"
@@ -4088,7 +4088,7 @@
       "path": "health/evidence/how-to-read-a-medical-study/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "21c5ad7c46261c3c42637b2c7c02b67ad0dd1229"
+      "previousSourceRevision": "005592486453eb52f06cc23d53867dac5749f293"
     },
     "how-we-see-inside-the-body": {
       "developer": "Claude Code",
@@ -4929,8 +4929,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-a-smartwatch-can-measure-20261223",
       "kind": "original",
-      "sourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
-      "previousSourceRevision": "21c5ad7c46261c3c42637b2c7c02b67ad0dd1229",
+      "sourceRevision": "36660f2a956f876b387dbf51406171f8d812e9e1",
+      "previousSourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
       "scope": {
         "zh": "整篇长文从零编写：手表里到底有哪些传感器？；手表背面的绿光是怎么数心跳的？；运动时手表测的心率准吗？；心率变异性是什么，为什么少一拍就全乱了？；手表怎么测血氧？肤色会影响准确度吗？；手表算的卡路里准吗？；手表怎么知道我的压力、睡眠和最大摄氧量？；手表测血压准吗？；手表提醒房颤或高血压，有几成是真的？；还有哪些问题没有答案？；手表的数据该怎么看，什么时候该看医生？",
         "en": "Whole essay written from scratch: What sensors does a smartwatch have?; How does the green light on a watch count heartbeats?; Are smartwatch heart rates accurate during exercise?; What is heart rate variability, and why does one missed beat ruin it?; How does a watch measure blood oxygen, and does skin tone matter?; How accurate are smartwatches for calories burned?; How does a smartwatch measure stress, sleep and VO₂ max?; How does a smartwatch measure blood pressure, and is it accurate?; If a watch warns of AFib or high blood pressure, how often is it right?; What do we still not know about smartwatch data?; How should you read smartwatch data, and when should you see a doctor?"
@@ -5630,8 +5630,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-fluids-flow-20261223",
       "kind": "original",
-      "sourceRevision": "3e90b4bf0dba3326346fe739be61600e3d08c95d",
-      "previousSourceRevision": "201d6edad19053cd1e5bf51820e02138a3de941f",
+      "sourceRevision": "36660f2a956f876b387dbf51406171f8d812e9e1",
+      "previousSourceRevision": "3e90b4bf0dba3326346fe739be61600e3d08c95d",
       "scope": {
         "zh": "整篇长文从零编写：黏度是什么？蜂蜜为什么流得慢；为什么捏住水管，水就喷得更快；伯努利原理怎么理解？为什么流得快的地方压强低；伯努利原理的三个常见误用；管子细一半，流量为什么只剩十六分之一；层流和湍流的区别：雷诺数是什么；卡门涡街：障碍物后面为什么会甩出漩涡；阻力是怎么来的？雨滴为什么砸不伤人；边界层是什么？高尔夫球为什么有小坑；湍流：哪些已经知道，哪些还不知道（2026）；回家就能看的几件事",
         "en": "Whole essay written from scratch: What is viscosity, and why does honey pour so slowly?; Why does water speed up when you pinch a hose?; Bernoulli's principle explained: why is pressure lower where fluid moves faster?; Three common Bernoulli misconceptions; Halve a pipe's width: why does only a sixteenth of the flow get through?; Laminar vs turbulent flow: what is the Reynolds number?; The Kármán vortex street: why do obstacles shed vortices?; What causes drag, and why don't raindrops hurt?; What is a boundary layer, and why do golf balls have dimples?; Turbulence: what is known and what is not (2026); Fluid dynamics you can see at home"
