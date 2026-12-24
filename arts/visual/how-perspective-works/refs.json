@@ -18,6 +18,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-qr-codes-work",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch4.p7",
    "to": "linear-transform",
    "anchor": "step0"
@@ -159,6 +164,15 @@
     {
      "from": "ch6",
      "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-qr-codes-work",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch1"
     }
    ]
   }

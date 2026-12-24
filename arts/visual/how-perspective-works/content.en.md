@@ -83,7 +83,7 @@ say.high: The eye is above the posts now, so every post top falls <em>below</em>
 
 Two things are easy to mix up here. **Move the glass**, and the whole picture is enlarged or reduced: at 2 metres the two posts become {=ch1.near2} and {=ch1.far2} cm, still a factor of {=ch1.ratio2}. **Move the eye**, and the proportions inside the picture change: step back 5 metres and the factor drops from {=ch1.ratio} to {=ch1.ratioB}. Keep that difference in mind. Chapter 6 rests on it.
 
-This chapter treats the eye as a single point, uses only one, and keeps it still. Real people have two eyes and turn their heads, so the drawing on the pane matches the view outside only when you go back to the same spot and shut one eye. {.take}
+This chapter treats the eye as a single point, uses only one, and keeps it still. Real people have two eyes and turn their heads, so the drawing on the pane matches the view outside only when you go back to the same spot and shut one eye. For how a phone straightens a QR code seen at an angle, see [[how-qr-codes-work#ch3|How Do QR Codes Work?, chapter 3]]. {.take}
 
 ## Why do parallel lines meet at a vanishing point? {#ch2}
 

@@ -141,6 +141,15 @@
    ]
   },
   {
+   "from": "how-qr-codes-work",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "what-a-smartwatch-can-measure",
    "links": [
     {

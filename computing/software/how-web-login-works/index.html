@@ -422,7 +422,7 @@
   <div class="wrap">
     <p data-i18n-html="ch8.p5">仿冒网站那一格最值得留意：攻击在<strong>浏览器</strong>那一步就结束了，用户的警觉性不再是防线的一部分。数据库被偷那一格，攻击者拿到的是第 3 章的破解实验无从下手的东西。</p>
     <p data-i18n-html="ch8.p6">这里的名字：<strong>挑战与应答</strong>；<strong>RP ID 与源绑定</strong>，防钓鱼的根源；<strong>用户验证</strong>（UV，指纹或 PIN 在设备本地完成，生物特征不离开设备）；<strong>可同步的通行密钥</strong>：2022 年起，苹果和谷歌先后让通行密钥经各自账户同步到你的多台设备，微软和各家密码管理器随后跟进，解决了“手机丢了就登不上”，代价是信任边界扩大到了你的云账户。</p>
-    <p class="take" data-i18n-html="ch8.limit">模型的边界：真实的认证器数据是紧凑的二进制格式，这里用可读的文本代替；没有模型化注册时的证明（attestation）、跨设备登录（用手机扫电脑上的二维码，通过蓝牙确认两台设备在一起）、计数器在同步通行密钥上常常恒为零的情况，以及账户恢复：当所有设备都丢了，网站最终还得退回邮箱或人工流程，而那往往就是新的薄弱环节。</p>
+    <p class="take" data-i18n-html="ch8.limit">模型的边界：真实的认证器数据是紧凑的二进制格式，这里用可读的文本代替；没有模型化注册时的证明（attestation）、跨设备登录（用手机扫电脑上的二维码，通过蓝牙确认两台设备在一起）、计数器在同步通行密钥上常常恒为零的情况，以及账户恢复：当所有设备都丢了，网站最终还得退回邮箱或人工流程，而那往往就是新的薄弱环节。扫码之前该看什么，见<a href="../../../tech/devices/how-qr-codes-work/#ch11">《二维码原理》第 11 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch9">
@@ -504,6 +504,7 @@
     <h2 data-i18n="site.bl.title">被这些页面引用</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.bl.1"><a href="../../../economics/markets/how-online-ads-pay-a-page/">网站广告是怎么赚钱的：一次展示背后的竞价</a>：<a href="../../../economics/markets/how-online-ads-pay-a-page/#ch9">该文第 9 章</a> → <a href="#ch2">本页第 2 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../../tech/devices/how-qr-codes-work/">二维码原理：为什么脏了一块还能扫出来</a>：<a href="../../../tech/devices/how-qr-codes-work/#ch11">该文第 11 章</a> → <a href="#ch8">本页第 8 章</a></li>
     </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
@@ -517,10 +518,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>RFC 6265 与 RFC 6265bis 草案（Cookie、SameSite）；RFC 6749（OAuth 2.0）、RFC 7636（PKCE，附录 B 示例值由本页复算）、RFC 9700（OAuth 安全最佳实践）；OpenID Connect Core 1.0 第 3.1.3.7 节与 RFC 7519（ID Token、JWT）；W3C WebAuthn Level 2（通行密钥）；OWASP 的密码存储、会话管理、认证与 CSRF 防护备忘单；NIST SP 800-63B。第 7 章的例子来自本站作者自己的登录服务的设计文档与源代码，只描述架构。未逐条核查的内容列在本页 BRIEF.md。</p><p><strong>模型。</strong>六个模型都由本页 <code>models.js</code> 实现，无外部依赖：Cookie 匹配按 RFC 6265 的规则；破解时间是精确的密码空间除以读者可调的假设速度；SHA-256 为自行实现，用 RFC 7636 示例值交叉核对；JWT 与通行密钥的签名用浏览器自带的 WebCrypto（P-256 ECDSA）真实生成与验证，密钥只在你的浏览器里。本文由 Claude（AI）写成。</p></div></footer>
 
-<script src="models.js?v=20261223a"></script>
-<script src="copy.zh.js?v=20261223a"></script>
-<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
-<script src="app.js?v=20261223a"></script>
+<script src="models.js?v=20261224a"></script>
+<script src="copy.zh.js?v=20261224a"></script>
+<script src="copy.en.js?v=20261224a" onerror="void 0"></script>
+<script src="app.js?v=20261224a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224a"></script>
 </body>
 </html>

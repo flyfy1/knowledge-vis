@@ -48,6 +48,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch8.limit",
+   "to": "how-qr-codes-work",
+   "anchor": "ch11"
+  },
+  {
    "from": "ch11.links",
    "to": "hashing",
    "anchor": null
@@ -75,6 +80,15 @@
     {
      "from": "ch9",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-qr-codes-work",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch8"
     }
    ]
   }

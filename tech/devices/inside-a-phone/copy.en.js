@@ -243,7 +243,7 @@ window.ESSAY_COPY.en = {
   "ecc.title": "Three extra bits fix one error",
   "ecc.law": "By sending a few carefully arranged check bits, the receiver can find and fix flipped bits without asking the sender to retransmit.",
   "ecc.p1": "At the cell edge in the last chapter, noise occasionally makes a 0 sound like a 1. Asking for a resend means waiting a round trip, which is intolerable on a phone call. In 1950, Hamming came up with a method: add 3 check bits to 4 data bits, where each check bit covers a group of overlapping bits.",
-  "ecc.p2": "The clearest way to see it is as three circles. Each circle must contain an even number of 1s; the check bits exist to make each count even. If one bit flips in transit, each of the circles that contain it will show an odd count. Which circles fail is a pattern that points uniquely to that one bit.",
+  "ecc.p2": "The clearest way to see it is as three circles. Each circle must contain an even number of 1s; the check bits exist to make each count even. If one bit flips in transit, each of the circles that contain it will show an odd count. Which circles fail is a pattern that points uniquely to that one bit. Dirt often spoils a whole patch at once; for how a QR code copes, see <a href=\"../how-qr-codes-work/#ch7\">How Do QR Codes Work?, chapter 7</a>.",
   "ecc.fig": "Hamming (7,4) code: three circles",
   "ecc.how": "The top row is the 4 data bits to send; click to change them. The second row is the 7 bits actually transmitted on the channel; click to flip one in transit. Watch which circles turn red, and how the receiver uses that to find and fix the bit. Then try flipping two bits at once.",
   "ecc.cvAria": "Three-circle diagram for the Hamming code, marking each bit and whether each check passes",

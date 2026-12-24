@@ -583,7 +583,7 @@ The look-alike case deserves the closest look: the attack ends at the **browser*
 
 The names here: **challenge-response**; **RP ID and origin binding**, the root of phishing resistance; **user verification** (UV: the fingerprint or PIN check happens on the device, and biometrics never leave it); and **synced passkeys**: from 2022 Apple and then Google let passkeys sync across your devices through their accounts, with Microsoft and the password managers following, which solves "lost my phone, can't sign in" at the cost of widening the trust boundary to your cloud account.
 
-Limits of the model: real authenticator data is a compact binary format, shown here as readable text. The model leaves out attestation at registration, cross-device sign-in (scanning a QR code on a computer with your phone, with Bluetooth confirming the two are near each other), the fact that synced passkeys often keep the counter at zero, and account recovery: when every device is lost, the site eventually falls back to email or a manual process, and that is often the new weak spot. {.take}
+Limits of the model: real authenticator data is a compact binary format, shown here as readable text. The model leaves out attestation at registration, cross-device sign-in (scanning a QR code on a computer with your phone, with Bluetooth confirming the two are near each other), the fact that synced passkeys often keep the counter at zero, and account recovery: when every device is lost, the site eventually falls back to email or a manual process, and that is often the new weak spot. For what to check before you scan a code, see [[how-qr-codes-work#ch11|How Do QR Codes Work?, chapter 11]]. {.take}
 
 ## Sign-out, Expiry and Four Common Attacks {#ch9}
 

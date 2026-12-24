@@ -1,6 +1,17 @@
 {
   "slug": "how-qr-codes-work",
   "kind": "essay",
+  "category": "tech",
+  "subtopic": "devices",
+  "stage": "senior",
+  "status": "live",
+  "path": "tech/devices/how-qr-codes-work/",
+  "tags": [
+    { "zh": "二维码", "en": "QR Codes" },
+    { "zh": "纠错码", "en": "Error Correction" },
+    { "zh": "条码", "en": "Barcodes" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "created": "2026-12-24",
   "category": "tech",
   "subtopic": "devices",
@@ -31,7 +42,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261224d",
+  "version": "20261224b",
   "generators": [
     {
       "run": "tools/diagrams.cjs",

@@ -1890,6 +1890,14 @@ chapters.push(
   ['忒修斯之船', 'ship of theseus', ZENO + '#ch7'],
   ['说谎者悖论', 'liar paradox', ZENO + '#ch8'],
 );
+// how-qr-codes-work (2026-12-24, tech/devices).
+const QRCODE = 'tech/devices/how-qr-codes-work/';
+chapters.push(
+  ['二维码为什么有三个大方块', 'what are the three squares in a QR code', QRCODE + '#ch2'],
+  ['透视校正', 'homography', QRCODE + '#ch3'],
+  ['二维码容错率', 'QR code error correction level', QRCODE + '#ch6'],
+  ['扫二维码安全吗', 'are QR codes safe', QRCODE + '#ch11'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2126,6 +2134,11 @@ for (const q of ['船为什么不会沉', 'why do ships float', '船为什么能
 for (const q of ['什么是悖论', 'what is a paradox', '一尺之棰', 'famous paradoxes explained']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === ZENO, `"${q}" opens the page ${ZENO} itself (got ${hit && hit.href})`);
+}
+// how-qr-codes-work: the question of the whole page opens the page itself.
+for (const q of ['二维码原理', 'how do qr codes work']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === QRCODE, `"${q}" opens the page ${QRCODE} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

@@ -438,6 +438,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-lost-scripts-are-read",
   "why-ships-float",
   "why-achilles-catches-the-tortoise",
+  "how-qr-codes-work",
   "scarcity-moves"
 ];
 
@@ -3539,6 +3540,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "每一步的估计都不离谱，项目为什么还是晚？从偏斜的工期、互相等待和排队讲到规划谬误、关键路径、布鲁克斯定律，以及哪些办法真有证据。", en: "Why do projects run late even when every estimate is fair? Skewed tasks, waiting on other teams, the planning fallacy, Brooks's law, and what helps." },
     tags: [{ zh: "项目管理", en: "Project Management" }, { zh: "估时", en: "Estimation" }, { zh: "概率", en: "Probability" }, { zh: "长文", en: "Long-form Essay" }],
     category: "society", subtopic: "work", stage: "senior", status: "live", path: "society/work/why-projects-run-late/", created: "2026-12-23"
+  },
+  {
+    slug: "how-qr-codes-work",
+    title: { zh: "二维码原理：为什么脏了一块还能扫出来", en: "How Do QR Codes Work, and How Much Can Be Damaged?" },
+    desc: { zh: "二维码靠三个大方框定位，把文字写成黑白格，再多写一些备用的格子，所以脏了一块还能读。六个能动手的模型：生成真的二维码、弄脏它、摆正它，讲清 L、M、Q、H 四个等级，以及扫码前看什么。", en: "How QR codes work: three corner squares to find it, text turned into dots, and spare dots that repair damage. Make a real code, dirty it, see when it fails." },
+    tags: [{ zh: "二维码", en: "QR Codes" }, { zh: "纠错码", en: "Error Correction" }, { zh: "条码", en: "Barcodes" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "tech", subtopic: "devices", stage: "senior", status: "live", path: "tech/devices/how-qr-codes-work/", created: "2026-12-24"
   },
   {
     slug: "what-a-smartwatch-can-measure",

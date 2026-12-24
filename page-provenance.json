@@ -5985,6 +5985,21 @@
       "path": "philosophy/reasoning/why-achilles-catches-the-tortoise/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-qr-codes-work": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-qr-codes-work-20261224",
+      "kind": "original",
+      "sourceRevision": "81c954c33b2d9408e82ec8186ebc7b4d82130e04",
+      "previousSourceRevision": "81c954c33b2d9408e82ec8186ebc7b4d82130e04",
+      "scope": {
+        "zh": "整篇长文从零编写：二维码是谁发明的，比条码强在哪里？；三个角上的大方框是干什么用的？；斜着拍、贴在瓶子上，为什么也能扫？；一句话是怎么变成二维码的？；多写几个数，怎么就能找出错在哪里？；二维码能弄脏多少？L、M、Q、H 是什么意思？；同样大的污渍，落在哪里差别有多大？；二维码为什么看起来总是乱糟糟的？；二维码中间放图标，为什么还能扫？；二维码接下来会变成什么样？；扫二维码安全吗？扫之前看什么？；选读：里德–所罗门码怎么算",
+        "en": "Whole essay written from scratch: Who invented the QR code, and why is it better than a barcode?; What are the three big squares in a QR code for?; Why can you scan a QR code at an angle, or on a bottle?; How does text become a QR code, step by step?; How does error correction find the mistake?; How much of a QR code can be damaged? Levels L, M, Q and H; Does it matter where a QR code is damaged?; Why do QR codes always look so random?; Why does a QR code with a logo in the middle still work?; What is next for QR codes?; Are QR codes safe? What to check before you scan; Optional: the algebra of Reed–Solomon codes"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "tech/devices/how-qr-codes-work/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

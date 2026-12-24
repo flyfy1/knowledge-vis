@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2046 个概念 · 3541 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2053 个概念 · 3551 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -4709,6 +4709,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 蒸发吸热、凝结放热：制冷剂与沸点 / Evaporation absorbs heat, condensation releases it: refrigerants and boiling point | ../tech/home/how-a-heat-pump-moves-heat/#ch1 | how-a-heat-pump-moves-heat |
 | 奥托循环与压缩比 / The Otto cycle and compression ratio | ../tech/vehicles/how-an-engine-moves-a-car/#ch2 | how-an-engine-moves-a-car |
 | 光电容积脉搏波：用光数心跳 / Photoplethysmography: counting heartbeats with light | ../tech/devices/what-a-smartwatch-can-measure/#ch2 | what-a-smartwatch-can-measure |
+| 二维码的三个大方框：1:1:3:1:1 / QR finder patterns: the 1:1:3:1:1 squares | ../tech/devices/how-qr-codes-work/#ch2 | how-qr-codes-work |
 | 存水弯与下水道坡度 / Traps and sewer slopes | ../tech/water/where-wastewater-goes/#ch2 | where-wastewater-goes |
 | 扩频码与相关接收 / Spreading codes and correlation | ../tech/networks/how-gps-finds-you/#ch3 | how-gps-finds-you |
 | X 光衰减：骨头为什么是白的 / X-ray attenuation: why bone shows up white | ../tech/medical/how-we-see-inside-the-body/#ch1 | how-we-see-inside-the-body |
@@ -4719,6 +4720,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 扭矩、功率与变速箱 / Torque, power and the gearbox | ../tech/vehicles/how-an-engine-moves-a-car/#ch4 | how-an-engine-moves-a-car |
 | 调速器下垂与自动发电控制 / Governor droop and automatic generation control | ../tech/energy/how-electricity-reaches-you/#ch2 | how-electricity-reaches-you |
 | 运动伪影与节奏锁定 / Motion artefacts and cadence lock | ../tech/devices/what-a-smartwatch-can-measure/#ch3 | what-a-smartwatch-can-measure |
+| 歪着拍的二维码怎么摆正 / Straightening a tilted QR code: the homography | ../tech/devices/how-qr-codes-work/#ch3 | how-qr-codes-work |
 | 卫星几何与误差放大 / Satellite geometry and error magnification | ../tech/networks/how-gps-finds-you/#ch4 | how-gps-finds-you |
 | 斯托克斯沉降：越小沉得越慢 / Stokes settling: smaller sinks far more slowly | ../tech/water/how-tap-water-reaches-you/#ch2 | how-tap-water-reaches-you |
 | 蒸气压缩循环：压缩、冷凝、节流、蒸发 / The vapour-compression cycle: compress, condense, throttle, evaporate | ../tech/home/how-a-heat-pump-moves-heat/#ch2 | how-a-heat-pump-moves-heat |
@@ -4731,6 +4733,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 跟着负荷曲线调度 / Following the load curve | ../tech/energy/how-electricity-reaches-you/#ch3 | how-electricity-reaches-you |
 | 电动机怎么产生扭矩 / How an electric motor makes torque | ../tech/vehicles/how-an-engine-moves-a-car/#ch5 | how-an-engine-moves-a-car |
 | 除氮除磷与富营养化 / Removing nitrogen and phosphorus: eutrophication | ../tech/water/where-wastewater-goes/#ch6 | where-wastewater-goes |
+| 二维码怎样把文字写成格子 / How text becomes a QR code | ../tech/devices/how-qr-codes-work/#ch4 | how-qr-codes-work |
 | B 超：回声时间、声阻抗和多普勒 / Ultrasound: echo timing, acoustic impedance and Doppler | ../tech/medical/how-we-see-inside-the-body/#ch3 | how-we-see-inside-the-body |
 | 自适应滤波与 LMS / Adaptive filters and LMS | ../tech/home/how-noise-cancelling-works/#ch7 | how-noise-cancelling-works |
 | 电容触摸屏与插值定位 / Capacitive touch and interpolation | ../tech/devices/inside-a-phone/#touch | inside-a-phone |
@@ -4740,12 +4743,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 核磁共振成像：进动、T1/T2 和 k 空间 / MRI: precession, T1/T2 and k-space | ../tech/medical/how-we-see-inside-the-body/#ch5 | how-we-see-inside-the-body |
 | 多径与城市峡谷 / Multipath and urban canyons | ../tech/networks/how-gps-finds-you/#ch6 | how-gps-finds-you |
 | 血氧仪：两种颜色的光与肤色证据 / Pulse oximetry: two colours of light, and the evidence on skin tone | ../tech/devices/what-a-smartwatch-can-measure/#ch5 | what-a-smartwatch-can-measure |
+| 二维码纠错等级 L、M、Q、H / QR code error correction levels L, M, Q and H | ../tech/devices/how-qr-codes-work/#ch6 | how-qr-codes-work |
 | 余氯：自来水为什么有氯味 / Chlorine residual: why tap water smells | ../tech/water/how-tap-water-reaches-you/#ch5 | how-tap-water-reaches-you |
 | 河流的氧垂曲线与生化需氧量 / The oxygen sag and biochemical oxygen demand | ../tech/water/where-wastewater-goes/#ch7 | where-wastewater-goes |
 | 房子漏多少热：UA、度日数和采暖费 / How much heat a house loses: UA, degree days and the heating bill | ../tech/home/how-a-heat-pump-moves-heat/#ch5 | how-a-heat-pump-moves-heat |
 | 载波相位与厘米级定位 / Carrier phase and centimetre positioning | ../tech/networks/how-gps-finds-you/#ch10 | how-gps-finds-you |
 | 手表卡路里为什么误差大 / Why calories on a watch are far off | ../tech/devices/what-a-smartwatch-can-measure/#ch6 | what-a-smartwatch-can-measure |
 | 被动隔音，以及为什么还听得见人声 / Passive isolation, and why voices still get through | ../tech/home/how-noise-cancelling-works/#ch8 | how-noise-cancelling-works |
+| 二维码的花纹（掩码） / QR code masking and penalty scores | ../tech/devices/how-qr-codes-work/#ch8 | how-qr-codes-work |
 | 辐射剂量：毫希沃特、本底和各种检查 / Radiation dose: millisieverts, background and common scans | ../tech/medical/how-we-see-inside-the-body/#ch9 | how-we-see-inside-the-body |
 | 动能回收与高速风阻 / Regenerative braking and motorway drag | ../tech/vehicles/how-an-engine-moves-a-car/#ch7 | how-an-engine-moves-a-car |
 | 化粪池原理与安全的厕所 / Septic tanks and safe sanitation | ../tech/water/where-wastewater-goes/#ch9 | where-wastewater-goes |
@@ -4756,6 +4761,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 医学影像的前沿：光子计数 CT、全身 PET、便携和超高场核磁 / The medical imaging frontier: photon-counting CT, total-body PET, portable and ultra-high-field MRI | ../tech/medical/how-we-see-inside-the-body/#ch10 | how-we-see-inside-the-body |
 | 同色异谱：屏幕怎样骗过眼睛 / Metamerism: how a screen fools the eye | ../tech/devices/inside-a-phone/#screen | inside-a-phone |
 | 管网漏损与水锤 / Leaking mains and water hammer | ../tech/water/how-tap-water-reaches-you/#ch7 | how-tap-water-reaches-you |
+| 扫码诈骗与看网址 / QR code scams and checking the address | ../tech/devices/how-qr-codes-work/#ch11 | how-qr-codes-work |
 | 制冷剂的账：臭氧层和全球变暖潜能值 / The refrigerant bill: ozone and global warming potential | ../tech/home/how-a-heat-pump-moves-heat/#ch6 | how-a-heat-pump-moves-heat |
 | 三相电 / Three-phase power | ../tech/energy/how-electricity-reaches-you/#ch6 | how-electricity-reaches-you |
 | 通透模式 / Transparency mode | ../tech/home/how-noise-cancelling-works/#ch9 | how-noise-cancelling-works |
@@ -4769,6 +4775,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 降噪的前沿：更早听到、适应每个人、挑着消 / The noise-cancelling frontier: hear earlier, fit each wearer, choose what to remove | ../tech/home/how-noise-cancelling-works/#ch11 | how-noise-cancelling-works |
 | 压缩：只存猜不中的部分 / Compression: store only the surprise | ../tech/devices/inside-a-phone/#compress | inside-a-phone |
 | 卫星导航前沿（2026） / The satellite navigation frontier (2026) | ../tech/networks/how-gps-finds-you/#ch10 | how-gps-finds-you |
+| 二维码的前沿（2026） / The frontier of two-dimensional codes (2026) | ../tech/devices/how-qr-codes-work/#ch10 | how-qr-codes-work |
 | 污水的前沿（2026） / The frontier of wastewater (2026) | ../tech/water/where-wastewater-goes/#ch10 | where-wastewater-goes |
 | 可穿戴健康监测：未解的问题（2026） / Wearable health monitoring: open questions (2026) | ../tech/devices/what-a-smartwatch-can-measure/#ch10 | what-a-smartwatch-can-measure |
 | 储能与往返效率 / Grid storage and round-trip efficiency | ../tech/energy/how-electricity-reaches-you/#ch9 | how-electricity-reaches-you |
@@ -4813,7 +4820,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-425 个页面拥有 2043 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+426 个页面拥有 2050 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -9655,6 +9662,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 布鲁克斯定律：给延期的项目加人 / Brooks's law: adding people to a late project | `society/work/why-projects-run-late/#ch8` |
 | 参考类预测：同类的项目最后用了计划的几倍 / Reference class forecasting: how similar projects turned out | `society/work/why-projects-run-late/#ch9` |
 | 项目预测的前沿：还不知道什么 / The frontier of project forecasting: what is not known | `society/work/why-projects-run-late/#ch10` |
+
+### 二维码原理：为什么脏了一块还能扫出来 / How Do QR Codes Work, and How Much Can Be Damaged?
+
+`tech/devices/how-qr-codes-work/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 二维码的三个大方框：1:1:3:1:1 / QR finder patterns: the 1:1:3:1:1 squares | `tech/devices/how-qr-codes-work/#ch2` |
+| 歪着拍的二维码怎么摆正 / Straightening a tilted QR code: the homography | `tech/devices/how-qr-codes-work/#ch3` |
+| 二维码怎样把文字写成格子 / How text becomes a QR code | `tech/devices/how-qr-codes-work/#ch4` |
+| 二维码纠错等级 L、M、Q、H / QR code error correction levels L, M, Q and H | `tech/devices/how-qr-codes-work/#ch6` |
+| 二维码的花纹（掩码） / QR code masking and penalty scores | `tech/devices/how-qr-codes-work/#ch8` |
+| 扫码诈骗与看网址 / QR code scams and checking the address | `tech/devices/how-qr-codes-work/#ch11` |
+| 二维码的前沿（2026） / The frontier of two-dimensional codes (2026) | `tech/devices/how-qr-codes-work/#ch10` |
 
 ### 智能手表准吗：心率、血压、睡眠和卡路里是怎么测的 / How Accurate Are Smartwatches? What They Measure and What They Guess
 

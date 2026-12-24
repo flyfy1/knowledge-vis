@@ -63,15 +63,56 @@
    "anchor": "ch8"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-perspective-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-everything-becomes-bits",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-web-login-works",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "inside-a-phone",
+   "links": [
+    {
+     "from": null,
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-much-a-wire-can-carry",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
  "related": [
-  "how-everything-becomes-bits",
-  "how-perspective-works",
   "linear-transform",
-  "sampling",
-  "how-much-a-wire-can-carry",
-  "inside-a-phone",
-  "how-web-login-works"
+  "sampling"
  ],
  "bindings": [
   "ch6.tot",

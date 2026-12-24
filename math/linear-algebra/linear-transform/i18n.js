@@ -142,7 +142,8 @@ const STR={
     "site.bl.7": "<a href=\"../../../computing/software/how-threejs-draws-a-scene/\">Three.js 是怎么把一个场景画出来的</a>：<a href=\"../../../computing/software/how-threejs-draws-a-scene/#ch14\">该文第 14 章</a>",
     "site.bl.8": "<a href=\"../../algebra/simultaneous-equations/\">二元一次方程组 · 两条直线的交点</a>：<a href=\"../../algebra/simultaneous-equations/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.9": "<a href=\"../how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：→ <a href=\"#step0\">本页第 0 步</a>、<a href=\"#step2\">本页第 2 步</a>；<a href=\"../how-much-is-in-a-table/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>、<a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.10": "<a href=\"../vectors/\">向量 · 有方向的量</a>：<a href=\"../vectors/#step2\">该课第 2 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../vectors/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.10": "<a href=\"../vectors/\">向量 · 有方向的量</a>：<a href=\"../vectors/#step2\">该课第 2 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../vectors/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.11": "<a href=\"../../../tech/devices/how-qr-codes-work/\">二维码原理：为什么脏了一块还能扫出来</a>：<a href=\"../../../tech/devices/how-qr-codes-work/#ch3\">该文第 3 章</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     docTitle: "Linear Map (Linear Transformation): Matrix and Examples",
@@ -285,7 +286,8 @@ const STR={
     "site.bl.7": "<a href=\"../../../computing/software/how-threejs-draws-a-scene/\">How Three.js Draws a Scene</a>: <a href=\"../../../computing/software/how-threejs-draws-a-scene/#ch14\">its chapter 14</a>",
     "site.bl.8": "<a href=\"../../algebra/simultaneous-equations/\">Simultaneous Equations · Where Two Lines Meet</a>: <a href=\"../../algebra/simultaneous-equations/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.9": "<a href=\"../how-much-is-in-a-table/\">How Much Is Really in a Big Table?</a>: → <a href=\"#step0\">this page step 0</a>, <a href=\"#step2\">this page step 2</a>; <a href=\"../how-much-is-in-a-table/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>, <a href=\"#step2\">this page step 2</a>",
-    "site.bl.10": "<a href=\"../vectors/\">Vectors · Quantities With a Direction</a>: <a href=\"../vectors/#step2\">its step 2</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../vectors/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.10": "<a href=\"../vectors/\">Vectors · Quantities With a Direction</a>: <a href=\"../vectors/#step2\">its step 2</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../vectors/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.11": "<a href=\"../../../tech/devices/how-qr-codes-work/\">How Do QR Codes Work, and How Much Can Be Damaged?</a>: <a href=\"../../../tech/devices/how-qr-codes-work/#ch3\">its chapter 3</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let lang=(typeof localStorage!=='undefined'&&localStorage.getItem('knowledge-lang'))||((navigator.language||'zh').toLowerCase().startsWith('zh')?'zh':'en');

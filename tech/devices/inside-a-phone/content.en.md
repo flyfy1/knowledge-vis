@@ -448,7 +448,7 @@ By sending a few carefully arranged check bits, the receiver can find and fix fl
 
 At the cell edge in the last chapter, noise occasionally makes a 0 sound like a 1. Asking for a resend means waiting a round trip, which is intolerable on a phone call. In 1950, Hamming came up with a method: add 3 check bits to 4 data bits, where each check bit covers a group of overlapping bits. {#ecc.p1}
 
-The clearest way to see it is as three circles. Each circle must contain an even number of 1s; the check bits exist to make each count even. If one bit flips in transit, each of the circles that contain it will show an odd count. Which circles fail is a pattern that points uniquely to that one bit. {#ecc.p2}
+The clearest way to see it is as three circles. Each circle must contain an even number of 1s; the check bits exist to make each count even. If one bit flips in transit, each of the circles that contain it will show an odd count. Which circles fail is a pattern that points uniquely to that one bit. Dirt often spoils a whole patch at once; for how a QR code copes, see [[how-qr-codes-work#ch7|How Do QR Codes Work?, chapter 7]]. {#ecc.p2}
 :::
 
 ::: prose ecc-2

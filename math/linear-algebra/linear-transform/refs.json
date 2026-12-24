@@ -142,6 +142,15 @@
      "to": "step0"
     }
    ]
+  },
+  {
+   "from": "how-qr-codes-work",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step0"
+    }
+   ]
   }
  ],
  "related": [],
