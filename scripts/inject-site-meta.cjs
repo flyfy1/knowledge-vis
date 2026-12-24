@@ -5,42 +5,9 @@
 'use strict';
 const fs = require('node:fs');
 const path = require('node:path');
-const ORIGIN = 'https://knowledge.integ.life';
 const {omitted} = require('./lib/publish-omit.cjs');
-// ?v= busts Cloudflare's 4 h cache of the card and social scrapers' caches; bump it whenever og-image.png changes.
-const OG_IMAGE = {url: ORIGIN + '/og-image.png?v=kg-261210', width: 1200, height: 630};
-const HEAD_START = '<!-- site-meta -->', HEAD_END = '<!-- /site-meta -->';
-const FOOT_START = '<!-- site-sisters -->', FOOT_END = '<!-- /site-sisters -->';
-const ICONS = '<link rel="icon" href="/favicon.ico" sizes="32x32">\n<link rel="icon" href="/favicon.svg" type="image/svg+xml">\n<link rel="apple-touch-icon" href="/apple-touch-icon.png">\n';
-// Cross-site footer on explainer pages. Only the lab link carries ?from=visual (common brief).
-// Both languages are in the markup; CSS shows the one matching <html lang>, which the pages' own toggles update.
-const SISTERS = [
-  {url: 'https://lab.integ.life/?from=visual', en: 'Lab: new experiments', zh: '实验室：新玩意儿'},
-  {url: 'https://elements.integ.life/', en: 'Elements: hear the periodic table', zh: '元素周期表：点一下听读音'},
-  {url: 'https://tools.integ.life/', en: 'Tools: quick browser utilities', zh: '在线小工具'},
-  {url: 'https://games.integ.life/', en: 'Games & tiny toys', zh: '小游戏和解压玩具'},
-];
-const FOOTER = FOOT_START + '\n<footer class="integ-sisters" aria-label="Integ Life">' +
-  '<style>.integ-sisters{box-sizing:border-box;max-width:960px;margin:48px auto 0;padding:14px 16px calc(84px + env(safe-area-inset-bottom,0px));border-top:1px solid rgba(128,128,128,.3);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;text-align:center;opacity:.85;clear:both}' +
-  '.integ-sisters p{margin:0 0 4px;font-size:13px;opacity:.8}.integ-sisters ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:0 8px}' +
-  '.integ-sisters a{display:inline-flex;align-items:center;min-height:44px;padding:0 8px;color:inherit;text-decoration:underline;text-underline-offset:3px}' +
-  'html[lang^="zh"] .integ-sisters [lang="en"],html:not([lang^="zh"]) .integ-sisters [lang="zh-CN"]{display:none}</style>' +
-  '<p><span lang="en">More from Integ Life</span><span lang="zh-CN">Integ Life 的其他作品</span></p><ul>' +
-  SISTERS.map(s => '<li><a href="' + s.url + '"><span lang="en">' + s.en + '</span><span lang="zh-CN">' + s.zh + '</span></a></li>').join('') +
-  '</ul></footer>\n' + FOOT_END + '\n';
-// A page with one URL per language (build-lang-pages.cjs, <html data-lang-url>) gets the footer in its language only.
-const footerFor = only => !only ? FOOTER : FOOTER
-  .replace(only === 'en' ? /<span lang="zh-CN">[^<]*<\/span>/g : /<span lang="en">[^<]*<\/span>/g, '')
-  .replace(/html\[lang\^="zh"\] \.integ-sisters \[lang="en"\],html:not\(\[lang\^="zh"\]\) \.integ-sisters \[lang="zh-CN"\]\{display:none\}/, '');
-const EN = '/en/';
-
-function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
-function unesc(s) { return String(s).replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&'); }
-function stripBlock(html, start, end) {
-  const i = html.indexOf(start); if (i < 0) return html;
-  const j = html.indexOf(end, i); if (j < 0) throw new Error('Unterminated ' + start);
-  return html.slice(0, i) + html.slice(j + end.length).replace(/^\n/, '');
-}
+const P = require('./lib/publish-page.cjs');
+const {FOOTER} = P;
 // Registered pages: dir route -> {canonical route, description}. Alternate editions point at the original
 // path, as build-sitemap.cjs lists only originals.
 function registryRoutes(root) {
@@ -90,55 +57,11 @@ function inject(root) {
       const relative = path.relative(root, file).split(path.sep).join('/');
       if (!/^[a-zA-Z0-9/_\.\-]+$/.test(relative)) throw new Error('Unsupported public path: ' + relative);
       const route = '/' + relative.replace(/index\.html$/, '');
-      html = stripBlock(stripBlock(html, HEAD_START, HEAD_END), FOOT_START, FOOT_END);
-      // Placeholder icons (href="data:...") only silenced the /favicon.ico request; replace them.
-      html = html.replace(/<link\b[^>]*\brel=["'](?:shortcut )?icon["'][^>]*\bhref=["']data:[^"']*["'][^>]*>\s*/gi, '');
-      const hasIcon = /<link\b[^>]*\brel=["'](?:shortcut )?icon["']/i.test(html);
-      let head = hasIcon ? '' : ICONS;
-      const template = entry.name === 'layout.html' || entry.name === '404.html' || html.includes('{{title}}');
-      const noindex = /<meta\b[^>]*name=["']robots["'][^>]*noindex/i.test(html);
       // English tree (build-lang-pages.cjs): /en/<path> is registered as <path>; its canonical stays inside /en/
       // when the canonical page has an English version of its own.
-      const inEn = route.startsWith(EN), site = inEn ? route.slice(EN.length - 1) : route;
-      const reg = registry.get(site);
+      const site = route.startsWith('/en/') ? route.slice(3) : route;
       const isPage = r => { try { const f = path.join(realRoot, r.slice(1) + (r.endsWith('/') ? 'index.html' : '')); return fs.realpathSync(f) === f; } catch (_) { return false; } };
-      const only = (html.match(/<html\b[^>]*\bdata-lang-url="(zh|en)"/i) || [])[1] || '';
-      if (!template && !noindex) {
-        const lang = ((html.match(/<html\b[^>]*\blang=["']([^"']+)/i) || [])[1] || 'en');
-        const title = unesc(((html.match(/<title[^>]*>([^<]*)<\/title>/i) || [])[1] || '').trim()) || (/^zh/i.test(lang) ? '知识图谱' : 'Knowledge Graph');
-        const descTag = html.match(/<meta\b[^>]*\bname=["']description["'][^>]*>/i);
-        let desc = descTag ? unesc(((descTag[0].match(/\bcontent=["']([^"']*)["']/i) || [])[1] || '').trim()) : '';
-        const source = reg ? reg.desc : leetcode.get(site);
-        if (!desc && source) {
-          desc = (/^zh/i.test(lang) ? source.zh || source.en : source.en || source.zh) || '';
-          if (desc && descTag) html = html.replace(descTag[0], descTag[0].replace(/\bcontent=["'][^"']*["']/i, 'content="' + esc(desc) + '"'));
-          else if (desc) head += '<meta name="description" content="' + esc(desc) + '">\n';
-        }
-        if (desc) stats.described++; else stats.undescribed.push(route);
-        const target = reg ? reg.canonical : site;
-        const url = ORIGIN + (inEn && isPage('/en' + target) ? '/en' + target : target);
-        if (!/<link\b[^>]*\brel=["']canonical["']/i.test(html)) head += '<link rel="canonical" href="' + esc(url) + '">\n';
-        if (!/<meta\b[^>]*property=["']og:/i.test(html)) {
-          const tags = [['og:type', reg ? 'article' : 'website'], ['og:site_name', /^zh/i.test(lang) ? '知识图谱 · Knowledge Graph' : 'Knowledge Graph'], ['og:title', title], ['og:url', url]];
-          if (desc) tags.push(['og:description', desc]);
-          tags.push(['og:image', OG_IMAGE.url], ['og:image:width', OG_IMAGE.width], ['og:image:height', OG_IMAGE.height]);
-          head += tags.map(([k, v]) => '<meta property="' + k + '" content="' + esc(v) + '">\n').join('');
-          const tw = [['twitter:card', 'summary_large_image'], ['twitter:title', title]];
-          if (desc) tw.push(['twitter:description', desc]);
-          tw.push(['twitter:image', OG_IMAGE.url]);
-          head += tw.map(([k, v]) => '<meta name="' + k + '" content="' + esc(v) + '">\n').join('');
-        }
-        stats.meta++;
-      }
-      if (head) {
-        html = html.replace(/<\/head\s*>/i, HEAD_START + '\n' + head + HEAD_END + '\n</head>');
-        if (!html.includes(HEAD_START)) throw new Error('Missing head end: ' + relative);
-      }
-      if (reg && reg.footer && !template && !noindex && /<\/body\s*>/i.test(html)) {
-        const at = html.search(/<\/body\s*>(?![\s\S]*<\/body\s*>)/i);
-        html = html.slice(0, at) + footerFor(only) + html.slice(at);
-        stats.footers++;
-      }
+      html = P.siteMeta(html, {relative, reg: registry.get(site), leetcode: leetcode.get(site), hasEnglish: target => isPage('/en' + target)}, stats);
       fs.writeFileSync(file, html);
       stats.pages++;
     }
