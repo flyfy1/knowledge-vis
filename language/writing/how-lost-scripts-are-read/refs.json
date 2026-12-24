@@ -1,0 +1,84 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-lost-scripts-are-read",
+ "refs": [
+  {
+   "from": "ch2.p1",
+   "to": "phonemes",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "how-chinese-characters-work",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "how-chinese-characters-work",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "entropy",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch8.p1",
+   "to": "how-the-keju-selected-officials",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch8.p7",
+   "to": "how-chinese-characters-work",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "how-languages-change",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch9.p6",
+   "to": "overfitting",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch11.q4",
+   "to": "hypothesis-testing",
+   "anchor": "step0"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "how-chinese-characters-work",
+  "phonemes",
+  "a-secret-in-public",
+  "how-languages-change",
+  "entropy",
+  "why-a-few-words-do-most-of-the-work",
+  "overfitting",
+  "hypothesis-testing"
+ ],
+ "bindings": [
+  "kana100",
+  "kana100r",
+  "kana100e",
+  "kanaAll",
+  "keybits",
+  "uni",
+  "key87",
+  "key87x",
+  "p200",
+  "c200"
+ ]
+}

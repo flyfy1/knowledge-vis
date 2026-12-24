@@ -1,0 +1,73 @@
+{
+  "slug": "how-lost-scripts-are-read",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": [
+    "data.js",
+    "signs.js",
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224a",
+  "dynamicKeys": {
+    "u": [
+      "pct"
+    ],
+    "ch2.say": [
+      "short",
+      "flat",
+      "rise"
+    ],
+    "ch2.ans": [
+      "none",
+      "right",
+      "wrong"
+    ],
+    "ch2.src": [
+      "kana",
+      "latin",
+      "han"
+    ],
+    "ch3.say": [
+      "start",
+      "long",
+      "clash",
+      "done",
+      "two",
+      "one",
+      "loose"
+    ],
+    "ch5.say": [
+      "start",
+      "part",
+      "bad",
+      "grid",
+      "yes",
+      "len",
+      "clash"
+    ],
+    "ch6.say": [
+      "under",
+      "count",
+      "read",
+      "part",
+      "low"
+    ],
+    "ch9.say": [
+      "none",
+      "many",
+      "one",
+      "false"
+    ]
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ]
+}

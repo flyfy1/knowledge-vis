@@ -1,0 +1,239 @@
+{
+  "slug": "how-lost-scripts-are-read",
+  "path": "language/writing/how-lost-scripts-are-read/",
+  "category": "language",
+  "subtopic": "writing",
+  "stage": "senior",
+  "title": {
+    "zh": "古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字",
+    "en": "How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read"
+  },
+  "desc": {
+    "zh": "没有人会读的文字，第一个字是怎么认出来的？罗塞塔石碑上写了什么，线形文字 B、玛雅文字和甲骨文怎样被读懂，哪些还没有，AI 能帮多少忙。五个可以动手的模型。",
+    "en": "How hieroglyphs were deciphered, what the Rosetta Stone says, how Linear B, Maya and Chinese oracle bones were read, and what AI can do with the rest."
+  },
+  "tags": [
+    {
+      "zh": "古文字破译",
+      "en": "Decipherment"
+    },
+    {
+      "zh": "圣书字",
+      "en": "Hieroglyphs"
+    },
+    {
+      "zh": "甲骨文",
+      "en": "Oracle Bone Script"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "sign-inventory-script-type",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "数符号：字母、音节还是一字一词",
+        "en": "Counting signs: letters, syllables or words"
+      },
+      "desc": {
+        "zh": "不同符号的种数大致说明文字的类型：二三十种是字母，几十到一百多种是音节，更多就含有词义符号。",
+        "en": "The number of different signs tells the type of script: 20 to 30 for letters, dozens to a hundred or more for syllables, more for words."
+      },
+      "aliases": {
+        "zh": [
+          "音节文字",
+          "符号种数",
+          "文字类型怎么判断"
+        ],
+        "en": [
+          "syllabary",
+          "alphabet vs syllabary",
+          "how many signs in a syllabary"
+        ]
+      },
+      "relatedPages": [
+        "how-chinese-characters-work",
+        "phonemes"
+      ]
+    },
+    {
+      "id": "proper-name-crib",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "罗塞塔石碑：名字是第一把钥匙",
+        "en": "The Rosetta Stone: names as the first key"
+      },
+      "desc": {
+        "zh": "已知的国王名字给出头几个符号的音，再用别的名字检验。",
+        "en": "A known royal name gives the first few sounds, and other names test them."
+      },
+      "aliases": {
+        "zh": [
+          "罗塞塔石碑",
+          "罗塞塔石碑上写了什么",
+          "罗塞塔石碑破解",
+          "商博良",
+          "王名圈"
+        ],
+        "en": [
+          "rosetta stone",
+          "what does the rosetta stone say",
+          "who first deciphered hieroglyphics",
+          "Champollion",
+          "cartouche"
+        ]
+      },
+      "relatedPages": [
+        "a-secret-in-public"
+      ]
+    },
+    {
+      "id": "mixed-logographic-phonetic-script",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "象形文字：记音、记词、提示类别",
+        "en": "Hieroglyphs: signs for sounds, words and kinds of word"
+      },
+      "desc": {
+        "zh": "圣书字的同一个图形可以记词、借音，或只提示词义类别。",
+        "en": "One hieroglyph may stand for a word, lend its sound, or only hint at the kind of word."
+      },
+      "aliases": {
+        "zh": [
+          "圣书字",
+          "埃及象形文字",
+          "限定符号",
+          "象形文字是图画吗"
+        ],
+        "en": [
+          "egyptian hieroglyphs",
+          "determinative",
+          "are hieroglyphs letters or pictures"
+        ]
+      },
+      "relatedPages": [
+        "how-chinese-characters-work"
+      ]
+    },
+    {
+      "id": "decipherment-grid-method",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "格子法：线形文字 B 的破译",
+        "en": "The grid method: how Linear B was read"
+      },
+      "desc": {
+        "zh": "不知道读音，先排出哪些符号共用辅音、哪些共用元音，再用地名带出所有的音。",
+        "en": "Without any sounds, sort signs by shared consonant and shared vowel, then let place names supply the sounds."
+      },
+      "aliases": {
+        "zh": [
+          "线形文字B",
+          "线形文字B破译",
+          "科伯",
+          "文特里斯"
+        ],
+        "en": [
+          "linear b",
+          "linear b decipherment",
+          "Alice Kober",
+          "Michael Ventris"
+        ]
+      },
+      "relatedPages": [
+        "how-languages-change"
+      ]
+    },
+    {
+      "id": "unicity-distance-decipherment",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "唯一解距离：要多少文字才够",
+        "en": "Unicity distance: how much text is enough"
+      },
+      "desc": {
+        "zh": "钥匙的信息量除以每个字母的冗余，得到只剩一种读法所需的长度。",
+        "en": "Key information divided by redundancy per letter gives the length at which one reading is left."
+      },
+      "aliases": {
+        "zh": [
+          "唯一解距离",
+          "替换密码",
+          "频率分析"
+        ],
+        "en": [
+          "unicity distance",
+          "substitution cipher",
+          "frequency analysis"
+        ]
+      },
+      "relatedPages": [
+        "entropy",
+        "why-a-few-words-do-most-of-the-work",
+        "a-secret-in-public"
+      ]
+    },
+    {
+      "id": "undeciphered-scripts",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "还没破译的文字：线形文字 A、印度河、朗格朗格",
+        "en": "Undeciphered scripts: Linear A, Indus, rongorongo"
+      },
+      "desc": {
+        "zh": "材料少、句子短、没有认得的语言，所以宣称的读法很难检验。",
+        "en": "Little text, short pieces and no known language, so claimed readings are hard to test."
+      },
+      "aliases": {
+        "zh": [
+          "未破译的文字",
+          "还没破译的文字",
+          "线形文字A",
+          "印度河文字",
+          "朗格朗格"
+        ],
+        "en": [
+          "undeciphered scripts",
+          "undeciphered writing systems",
+          "linear a",
+          "indus script",
+          "rongorongo"
+        ]
+      },
+      "relatedPages": [
+        "overfitting",
+        "hypothesis-testing"
+      ]
+    },
+    {
+      "id": "decipherment-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "前沿：AI 与古文字破译（2026 年 12 月）",
+        "en": "Frontier: AI and decipherment (December 2026)"
+      },
+      "desc": {
+        "zh": "机器在已读懂的文字上能对上词和字形，还没有独自读懂一种失传的文字。",
+        "en": "Machines match words and forms in scripts already read; none has yet read a lost script alone."
+      },
+      "aliases": {
+        "zh": [
+          "AI破译古文字",
+          "AI能破译古文字吗"
+        ],
+        "en": [
+          "AI decipherment",
+          "can AI decipher ancient scripts",
+          "AI ancient languages"
+        ]
+      },
+      "relatedPages": [
+        "how-chinese-characters-work",
+        "overfitting"
+      ]
+    }
+  ]
+}
