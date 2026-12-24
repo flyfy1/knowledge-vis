@@ -166,7 +166,7 @@ solve: "Set a = 1 and solve in turn"
 reduce: "Reduce to simplest"
 :::
 
-What to try: press “Set a = 1 and solve in turn” and watch the coefficients fill in the order a → c → d → b, each one ticking its equation. Then press “Multiply every coefficient by 2”: 2, 10, 6, 8 also satisfies all three equations, and the readout shows a common factor of 2. “Reduce to simplest” takes you back to 1, 5, 3, 4. This page had a computer try every combination from 1 to 12: only 1, 5, 3, 4 and 2, 10, 6, 8 balance propane burning, the simplest ratio and its double. {#s4hint .hint i18n=text}
+What to try: press “Set a = 1 and solve in turn” and watch the coefficients fill in the order a → c → d → b, each one after a ticking its equation. Then press “Multiply every coefficient by 2”: 2, 10, 6, 8 also satisfies all three equations, and the readout shows a common factor of 2. “Reduce to simplest” takes you back to 1, 5, 3, 4. This page had a computer try every combination from 1 to 12: only 1, 5, 3, 4 and 2, 10, 6, 8 balance propane burning, the simplest ratio and its double. {#s4hint .hint i18n=text}
 
 ::: strings
 solveA: "set a = 1"
