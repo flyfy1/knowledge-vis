@@ -10,6 +10,15 @@
  ],
  "backlinks": [
   {
+   "from": "membrane-transport",
+   "links": [
+    {
+     "from": "step11",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "which-way-reactions-go",
    "links": [
     {
