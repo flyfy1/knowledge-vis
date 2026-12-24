@@ -69,6 +69,15 @@
    ]
   },
   {
+   "from": "why-ships-float",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "why-bridges-stand",
    "links": [
     {

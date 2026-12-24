@@ -91,6 +91,7 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "control", name: { zh: "控制工程", en: "Control Engineering" } },
     { id: "structures", name: { zh: "结构工程", en: "Structural Engineering" } },
     { id: "flight", name: { zh: "飞行", en: "Flight" } },
+    { id: "ships", name: { zh: "船舶", en: "Ships" } },
     { id: "making", name: { zh: "动手制造", en: "Making Things" } }
   ],
   "probability": [
@@ -435,6 +436,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-a-trade-gets-done",
   "what-dark-matter-is",
   "how-lost-scripts-are-read",
+  "why-ships-float",
   "scarcity-moves"
 ];
 
@@ -2955,6 +2957,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "3D 打印件为什么会翘边、拉丝、从平台上脱落、沿着层断开？从塑料受热、冷却和收缩讲起，分清哪些有测量、哪些是经验，最后给出每种毛病该先改的一件事。", en: "Why do 3D prints warp, string, come loose or split between layers? The physics of heat, shrinkage and flow, and the one thing to change first for each fault." },
     tags: [{ zh: "3D 打印", en: "3D Printing" }, { zh: "制造", en: "Making" }, { zh: "材料", en: "Materials" }, { zh: "长文", en: "Long-form Essay" }],
     category: "engineering", subtopic: "making", stage: "senior", status: "live", path: "engineering/making/why-3d-prints-fail/", created: "2026-12-23"
+  },
+  {
+    slug: "why-ships-float",
+    title: { zh: "轮船为什么能浮在水面上，泰坦尼克号为什么会沉", en: "Why Do Ships Float, and Why Did the Titanic Sink?" },
+    desc: { zh: "轮船为什么能浮在水面上又不翻？从排水量、载重线、重心和浮心讲到自由液面与水密隔舱，再用 1912 年的调查记录解释泰坦尼克号为什么沉没。带六个可以动手的模型。", en: "Why ships float and don't tip over: displacement, load lines, centre of gravity, free surface and watertight compartments, then why the Titanic sank." },
+    tags: [{ zh: "船舶", en: "Ships" }, { zh: "稳性", en: "Stability" }, { zh: "泰坦尼克号", en: "Titanic" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "engineering", subtopic: "ships", stage: "senior", status: "live", path: "engineering/ships/why-ships-float/", created: "2026-12-24"
   },
   {
     slug: "why-bridges-stand",

@@ -98,6 +98,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch5.limit",
+   "to": "why-ships-float",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch6.p1",
    "to": "resonance",
    "anchor": null
@@ -159,6 +164,15 @@
     {
      "from": "ch4",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-ships-float",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch5"
     }
    ]
   }

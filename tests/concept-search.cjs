@@ -1876,6 +1876,11 @@ chapters.push(
   ['还没破译的文字', 'undeciphered scripts', SCRIPTS + '#ch9'],
   ['AI能破译古文字吗', 'can AI decipher ancient scripts', SCRIPTS + '#ch10'],
 );
+// why-ships-float (2026-12-24, engineering/ships).
+const SHIPS = 'engineering/ships/why-ships-float/';
+chapters.push(
+  ['自由液面', 'free surface effect', SHIPS + '#ch6'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2102,6 +2107,11 @@ for (const q of ['暗物质', 'dark matter', '暗物质是什么', 'what is dark
 for (const q of ['古文字是怎么破译的', 'how were hieroglyphs deciphered']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === SCRIPTS, `"${q}" opens the page ${SCRIPTS} itself (got ${hit && hit.href})`);
+}
+// why-ships-float: the question of the whole page opens the page itself.
+for (const q of ['船为什么不会沉', 'why do ships float', '船为什么能浮起来']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === SHIPS, `"${q}" opens the page ${SHIPS} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

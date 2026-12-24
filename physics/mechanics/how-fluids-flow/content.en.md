@@ -515,7 +515,7 @@ Now comes a twist. A turbulent boundary layer has more friction. But it keeps st
 
 A golf ball never goes that fast. Off the driver its Reynolds number is about 200,000, where a smooth ball is still on the high-drag side. The dimples turn the layer turbulent early, and at that speed they bring the drag coefficient down to about half that of a smooth ball.
 
-The plate formula comes from Blasius's exact solution, which this page solves again numerically and which matches the standard values. Where a layer turns turbulent varies a great deal; I take a Reynolds number of 300,000 as the point up to which laminar flow can be relied on. Turbulent friction uses the ITTC 1957 formula from ship model testing, an empirical line that is only approximate for a flat plate. The ship example assumes fresh water at 20 °C and 7 metres per second, values I chose. {.take}
+The plate formula comes from Blasius's exact solution, which this page solves again numerically and which matches the standard values. Where a layer turns turbulent varies a great deal; I take a Reynolds number of 300,000 as the point up to which laminar flow can be relied on. Turbulent friction uses the ITTC 1957 formula from ship model testing, an empirical line that is only approximate for a flat plate. The ship example assumes fresh water at 20 °C and 7 metres per second, values I chose. For why ships float and stay upright, see [[why-ships-float|Why Do Ships Float?]] {.take}
 
 ## Turbulence: what is known and what is not (2026) {#ch10}
 

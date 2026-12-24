@@ -3,6 +3,11 @@
  "page": "inverted-pendulum",
  "refs": [
   {
+   "from": "s1e",
+   "to": "why-ships-float",
+   "anchor": "ch3"
+  },
+  {
    "from": "s6e",
    "to": "how-rockets-reach-orbit",
    "anchor": "ch9"
@@ -91,6 +96,15 @@
     {
      "from": "ch9",
      "to": "step6"
+    }
+   ]
+  },
+  {
+   "from": "why-ships-float",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step1"
     }
    ]
   },

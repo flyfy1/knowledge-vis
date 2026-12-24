@@ -368,12 +368,15 @@ window.ESSAY_COPY.zh = {
   "site.crumb.aria": "页面位置",
   "site.crumb.home": "首页",
   "site.crumb.cat": "工程与控制",
+  "site.crumb.sub": "船舶",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.2": "<a href=\"../../../physics/matter/buoyancy-archimedes/\">浮力与阿基米德原理：公式、算例与浮沉条件</a>：<a href=\"../../../physics/matter/buoyancy-archimedes/#step4\">该课第 4 步</a> → <a href=\"#ch1\">本页第 1 章</a>、<a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.3": "<a href=\"../../../physics/matter/float-sink/\">浮与沉 · 排开的水托住了谁</a>：<a href=\"../../../physics/matter/float-sink/#step1\">该课第 1 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.4": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：<a href=\"../../../physics/mechanics/how-fluids-flow/#ch9\">该文第 9 章</a>",
+  "site.bl.5": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../../../physics/waves/resonance/#step1\">该课第 1 步</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.6": "<a href=\"../../../signal/control/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>：<a href=\"../../../signal/control/inverted-pendulum/#step1\">该课第 1 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../physics/matter/buoyancy-archimedes/\">浮力与阿基米德原理：公式、算例与浮沉条件</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/float-sink/\">浮与沉 · 排开的水托住了谁</a>",
-  "site.rel.3": "<a href=\"../../../physics/matter/density/\">密度是什么？公式、单位换算与常见物质密度表</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/lever-pulley/\">杠杆与滑轮 · 支点挪一挪，省力见分晓</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>",
-  "site.rel.6": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>",
-  "site.rel.7": "<a href=\"../../../variants/claude-code/resonance/\">共振 · 踩中节拍，小推也能荡高</a>"
+  "site.rel.1": "<a href=\"../../../physics/matter/density/\">密度是什么？公式、单位换算与常见物质密度表</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/lever-pulley/\">杠杆与滑轮 · 支点挪一挪，省力见分晓</a>"
 };

@@ -8,6 +8,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "s1e",
+   "to": "why-ships-float",
+   "anchor": "ch5"
+  },
+  {
    "from": "s2e",
    "to": "how-the-solar-system-formed",
    "anchor": "ch6"
@@ -101,6 +106,15 @@
     {
      "from": "ch8",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "why-ships-float",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step2"
     }
    ]
   },

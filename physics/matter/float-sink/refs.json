@@ -1,8 +1,23 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "float-sink",
- "refs": [],
+ "refs": [
+  {
+   "from": "s1e",
+   "to": "why-ships-float",
+   "anchor": "ch2"
+  }
+ ],
  "backlinks": [
+  {
+   "from": "why-ships-float",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step3"
+    }
+   ]
+  },
   {
    "from": "buoyancy-archimedes",
    "links": [

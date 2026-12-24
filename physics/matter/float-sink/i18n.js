@@ -29,7 +29,7 @@ const STR = {
     nav1: "1 排开的水",
     s1step: "第 1 步 · ",
     s1k: "排开的水",
-    s1e: "这一步要回答：浮力和排开的水有什么关系？木块（体积 40 cm³、密度 0.6）被你一点点按进水里：浸入的体积越大，排开的水越多，水面上升，浮力 = 排开水的重量（1 cm³ 水重 1 gf）。图右侧曲线横轴是浸入比例，纵轴是浮力，横线是木块自身重量 24 gf，两线相交处就是自己浮着的位置。",
+    s1e: "这一步要回答：浮力和排开的水有什么关系？木块（体积 40 cm³、密度 0.6）被你一点点按进水里：浸入的体积越大，排开的水越多，水面上升，浮力 = 排开水的重量（1 cm³ 水重 1 gf）。图右侧曲线横轴是浸入比例，纵轴是浮力，横线是木块自身重量 24 gf，两线相交处就是自己浮着的位置。一艘船装了货会沉多深，见<a href=\"../../../engineering/ships/why-ships-float/#ch2\">《轮船为什么能浮在水面上》第 2 章</a>。",
     s1cv: "左：按入木块时的水面；右：浮力随浸入比例",
     sub: "浸入比例（0 = 刚碰到水，1 = 全部在水下）",
     s1ro: "浸入 {pct}%：排开 {v} cm³ 水，浮力 = {b} gf；木块重 {w} gf，{cmp}。",
@@ -95,7 +95,8 @@ const STR = {
     "site.crumb.cat": "物理与电路",
     "site.crumb.sub": "物质与流体",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../buoyancy-archimedes/\">浮力与阿基米德原理：公式、算例与浮沉条件</a>：<a href=\"../buoyancy-archimedes/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.1": "<a href=\"../../../engineering/ships/why-ships-float/\">轮船为什么能浮在水面上，泰坦尼克号为什么会沉</a>：<a href=\"../../../engineering/ships/why-ships-float/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.2": "<a href=\"../buoyancy-archimedes/\">浮力与阿基米德原理：公式、算例与浮沉条件</a>：<a href=\"../buoyancy-archimedes/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -125,7 +126,7 @@ const STR = {
     nav1: "1 Displaced water",
     s1step: "STEP 1 · ",
     s1k: "DISPLACED WATER",
-    s1e: "This step answers: how is the buoyant force related to displaced water? You push a wooden block (40 cm³, density 0.6) into the water bit by bit: the more of it is under water, the more water it displaces, the higher the water level rises, and buoyant force = weight of the displaced water (1 cm³ of water weighs 1 gf). On the right the x-axis is the fraction submerged and the y-axis is the buoyant force; the flat line is the block’s own weight, 24 gf, and where they cross is where it floats by itself.",
+    s1e: "This step answers: how is the buoyant force related to displaced water? You push a wooden block (40 cm³, density 0.6) into the water bit by bit: the more of it is under water, the more water it displaces, the higher the water level rises, and buoyant force = weight of the displaced water (1 cm³ of water weighs 1 gf). On the right the x-axis is the fraction submerged and the y-axis is the buoyant force; the flat line is the block’s own weight, 24 gf, and where they cross is where it floats by itself. For how much deeper a ship sits when she is loaded, see <a href=\"../../../engineering/ships/why-ships-float/#ch2\">Why Do Ships Float?, chapter 2</a>.",
     s1cv: "Left: water level as the block is pushed in; right: buoyant force against fraction submerged",
     sub: "Fraction submerged (0 = just touching, 1 = fully under)",
     s1ro: "{pct}% submerged: {v} cm³ of water displaced, buoyant force = {b} gf; the block weighs {w} gf, {cmp}.",
@@ -191,7 +192,8 @@ const STR = {
     "site.crumb.cat": "Physics & Circuits",
     "site.crumb.sub": "Matter & Fluids",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../buoyancy-archimedes/\">Buoyancy and Archimedes’ Principle: Formula and Examples</a>: <a href=\"../buoyancy-archimedes/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.1": "<a href=\"../../../engineering/ships/why-ships-float/\">Why Do Ships Float, and Why Did the Titanic Sink?</a>: <a href=\"../../../engineering/ships/why-ships-float/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.2": "<a href=\"../buoyancy-archimedes/\">Buoyancy and Archimedes’ Principle: Formula and Examples</a>: <a href=\"../buoyancy-archimedes/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

@@ -4,6 +4,7 @@
 The energy pyramid and trophic levels
 Conservation of mechanical energy
 Activation energy and the Arrhenius law
+Displacement, draught and the load line
 DNA replication, transcription and translation
 Enzymes: biological catalysts
 Gravity and orbits
@@ -16,12 +17,15 @@ Second-order step response · damping ratio and natural frequency
 Bending moment, second moment of area and the I-beam
 Circulation and the Kutta condition: why the top is faster
 Layer bonding: chains cross the boundary
+Metacentre and metacentric height
 Rocket staging
 Euler buckling: slender struts bend before they crush
 Gravity turn and ascent losses
 Printed parts are weaker across layers
+Righting arm curve and angle of loll
 Angle of attack and stall
 Arches, cables and cable-stays: shapes in pure compression or pure tension
+Free surface effect
 Lift-to-drag ratio, two kinds of drag and glide ratio
 Nozzles and specific impulse
 Cooling shrinkage and warping
@@ -29,13 +33,16 @@ Induced drag, wingtip vortices and aspect ratio
 Melt flow limit
 Re-entry heating and blunt bodies
 Self-weight and the limit on span: the square–cube law applied to bridges
+Watertight compartments
 The economics of reusable rockets
 The Breguet range equation
+Progressive flooding: how the Titanic sank
 Resin and powder printing
 Bridge vibration: damping, tuned mass dampers and negative damping
 Open questions in 3D printing
 The future of aircraft (2026)
 Safety factors, probability of failure and metal fatigue
+Frontier: ship stability in waves
 The spaceflight frontier (2026)
 The bridge frontier (December 2026): record spans, health monitoring and collapse investigations
 Attention mechanism

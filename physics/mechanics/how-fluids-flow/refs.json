@@ -63,6 +63,11 @@
    "anchor": "ch4"
   },
   {
+   "from": "ch9.limit",
+   "to": "why-ships-float",
+   "anchor": null
+  },
+  {
    "from": "ch10.k1",
    "to": "mechanical-energy",
    "anchor": "step2"
@@ -129,6 +134,15 @@
     },
     {
      "from": "ch4",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-ships-float",
+   "links": [
+    {
+     "from": "ch11",
      "to": "ch9"
     }
    ]

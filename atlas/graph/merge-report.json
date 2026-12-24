@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2032,
-    "edges": 3520,
+    "nodes": 2039,
+    "edges": 3529,
     "trails": 14,
     "questions": 124,
-    "fragments": 394
+    "fragments": 395
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -24307,6 +24307,82 @@
       ]
     },
     {
+      "concept": "displacement-draught",
+      "page": "buoyancy-archimedes",
+      "taughtBy": [
+        "buoyancy-archimedes"
+      ]
+    },
+    {
+      "concept": "displacement-draught",
+      "page": "float-sink",
+      "taughtBy": [
+        "float-sink"
+      ]
+    },
+    {
+      "concept": "displacement-draught",
+      "page": "density",
+      "taughtBy": [
+        "density"
+      ]
+    },
+    {
+      "concept": "metacentric-height",
+      "page": "lever-pulley",
+      "taughtBy": [
+        "lever-pulley"
+      ]
+    },
+    {
+      "concept": "metacentric-height",
+      "page": "inverted-pendulum",
+      "taughtBy": [
+        "feedback"
+      ]
+    },
+    {
+      "concept": "righting-arm-curve",
+      "page": "lever-pulley",
+      "taughtBy": [
+        "lever-pulley"
+      ]
+    },
+    {
+      "concept": "free-surface-effect",
+      "page": "how-fluids-flow",
+      "taughtBy": [
+        "viscosity-shear-stress",
+        "bernoulli-principle",
+        "hagen-poiseuille-law",
+        "reynolds-number",
+        "vortex-shedding",
+        "boundary-layer-drag",
+        "turbulence-navier-stokes-frontier"
+      ]
+    },
+    {
+      "concept": "watertight-subdivision",
+      "page": "buoyancy-archimedes",
+      "taughtBy": [
+        "buoyancy-archimedes"
+      ]
+    },
+    {
+      "concept": "progressive-flooding",
+      "page": "buoyancy-archimedes",
+      "taughtBy": [
+        "buoyancy-archimedes"
+      ]
+    },
+    {
+      "concept": "ship-stability-frontier",
+      "page": "resonance",
+      "taughtBy": [
+        "resonance"
+      ]
+    },
+    {
       "concept": "solow-steady-state-convergence",
       "page": "how-an-economy-is-measured",
       "taughtBy": [
@@ -26221,25 +26297,25 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4289296,
+  "sizeBytes": 4300353,
   "questionsBytes": 173006,
-  "combinedBytes": 4462302,
-  "indexBytes": 80558,
+  "combinedBytes": 4473359,
+  "indexBytes": 80780,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 224237,
     "math.questions": 36438,
-    "waves.nodes": 105524,
-    "waves.edges": 202283,
+    "waves.nodes": 105453,
+    "waves.edges": 203482,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
     "circuits.edges": 94951,
     "circuits.questions": 12351,
-    "systems.nodes": 45956,
-    "systems.edges": 145211,
+    "systems.nodes": 51817,
+    "systems.edges": 148899,
     "systems.questions": 21577,
     "measurement.nodes": 71873,
-    "measurement.edges": 272406,
+    "measurement.edges": 272787,
     "measurement.questions": 30126,
     "matter.nodes": 93708,
     "matter.edges": 111720,
@@ -26263,7 +26339,7 @@
     "titles.zh.math": 3345,
     "titles.zh.waves": 4187,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 2012,
+    "titles.zh.systems": 2205,
     "titles.zh.measurement": 3536,
     "titles.zh.matter": 4475,
     "titles.zh.life": 9941,
@@ -26274,7 +26350,7 @@
     "titles.en.math": 3935,
     "titles.en.waves": 5105,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 2479,
+    "titles.en.systems": 2711,
     "titles.en.measurement": 4034,
     "titles.en.matter": 5410,
     "titles.en.life": 12038,
@@ -26287,7 +26363,7 @@
     "titles.zh.math": 3345,
     "titles.zh.waves": 4187,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 2012,
+    "titles.zh.systems": 2205,
     "titles.zh.measurement": 3536,
     "titles.zh.matter": 4475,
     "titles.zh.life": 9941,
@@ -26298,7 +26374,7 @@
     "titles.en.math": 3935,
     "titles.en.waves": 5105,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 2479,
+    "titles.en.systems": 2711,
     "titles.en.measurement": 4034,
     "titles.en.matter": 5410,
     "titles.en.life": 12038,
@@ -26311,5 +26387,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 108013
+  "upfrontBytes": 108235
 }

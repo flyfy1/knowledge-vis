@@ -317,7 +317,7 @@ Suspension cables win this race by a wide margin. A cable is only in tension, so
 
 Another approach is to hand the weight to water. A pontoon bridge's floats displace water equal in weight to the bridge and its traffic (see [[buoyancy-archimedes#step1|Buoyancy and Archimedes’ Principle]]), so its length is nearly unlimited by self-weight. What limits it is wind, waves and the need for ships to pass.
 
-The model treats the beam as a solid rectangle and the cable as a parabola, and compares only self-weight. In a real long-span bridge, the share of deck, traffic and wind load changes with span, and the limit of a suspension bridge also depends on tower height, anchorages and aerodynamic stability (Chapter 6). The carbon-fibre parameters are chosen for the model and are not data for any product. {.take}
+The model treats the beam as a solid rectangle and the cable as a parabola, and compares only self-weight. In a real long-span bridge, the share of deck, traffic and wind load changes with span, and the limit of a suspension bridge also depends on tower height, anchorages and aerodynamic stability (Chapter 6). The carbon-fibre parameters are chosen for the model and are not data for any product. Ships have their own problem of scale; see [[why-ships-float#ch2|Why Do Ships Float?, chapter 2]]. {.take}
 
 ## Wind, crowds and resonance {#ch6}
 

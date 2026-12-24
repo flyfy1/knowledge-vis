@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3285 linked page pairs · 2082 covered by an atlas edge · 14 with no concept on one side · **1189 to do**.
+3300 linked page pairs · 2088 covered by an atlas edge · 14 with no concept on one side · **1198 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -382,6 +382,10 @@ anchor; a link to the page top has no anchor).
 ## 傅里叶变换 · 一步一交互 / The Fourier Transform · One Interaction at a Time → 频率响应与滤波 · 按频率挑食的盒子 / Frequency Response & Filters · A Box That Eats by Frequency
 
 - `fourier#step5` → `frequency-response#step0`: fourier, spectrum → freqresp
+
+## 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls → 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink?
+
+- `inverted-pendulum#step1` → `why-ships-float#ch3`: ? → metacentric-height
 
 ## 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls → 冲激与 LTI · 给系统一巴掌 / Impulse & LTI · Slap the System
 
@@ -1117,6 +1121,10 @@ anchor; a link to the page top has no anchor).
 ## 词向量 · 把词摆成地图 / Word Embeddings · Words as a Map → 二维线性变换 · 矩阵如何挪动平面 / 2D Linear Transformations · How Matrices Move the Plane
 
 - `embeddings#step5` → `linear-transform#step1`
+
+## 浮与沉 · 排开的水托住了谁 / Float & Sink · What the Displaced Water Holds Up → 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink?
+
+- `float-sink#step1` → `why-ships-float#ch2`: float-sink → displacement-draught
 
 ## 浮与沉 · 排开的水托住了谁 / Float & Sink · What the Displaced Water Holds Up → 杠杆与滑轮 · 支点挪一挪，省力见分晓 / Levers & Pulleys · Move the Fulcrum, Feel the Trade
 
@@ -3270,9 +3278,33 @@ anchor; a link to the page top has no anchor).
 
 - `why-3d-prints-fail#ch8` → `step-response`
 
+## 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink? → 压强 / Pressure
+
+- `why-ships-float#ch1` → `pressure#step2`
+
+## 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink? → 桥为什么不塌 / Why Bridges Stand
+
+- `why-ships-float#ch2` → `why-bridges-stand#ch5`: displacement-draught → square-cube-structural-scaling
+
+## 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink? → 浮与沉 · 排开的水托住了谁 / Float & Sink · What the Displaced Water Holds Up
+
+- `why-ships-float#ch2` → `float-sink#step3`: displacement-draught → ?
+
+## 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink? → 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls
+
+- `why-ships-float#ch3` → `inverted-pendulum#step1`: metacentric-height → ?
+
+## 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink? → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
+
+- `why-ships-float#ch11` → `how-fluids-flow#ch9`: ? → boundary-layer-drag
+
 ## 桥为什么不塌 / Why Bridges Stand → 牛顿运动定律 · F = ma 是调出来的 / Newton’s Laws of Motion · F = ma, Tuned by Hand
 
 - `why-bridges-stand#ch1` → `newton-laws#step2`: static-equilibrium-truss → newton-laws
+
+## 桥为什么不塌 / Why Bridges Stand → 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink?
+
+- `why-bridges-stand#ch5` → `why-ships-float#ch2`: square-cube-structural-scaling → displacement-draught
 
 ## 桥为什么不塌 / Why Bridges Stand → 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger
 
@@ -4342,6 +4374,10 @@ anchor; a link to the page top has no anchor).
 ## 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow → 相似与缩放 · 长度、面积、体积各变几倍 / Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently
 
 - `how-fluids-flow#ch8` → `similarity-scaling#step2`: ? → similarity-scaling
+
+## 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow → 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink?
+
+- `how-fluids-flow#ch9` → `why-ships-float`: boundary-layer-drag → ?
 
 ## 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow → 天气预报是怎么算出来的 / How Weather Is Forecast
 

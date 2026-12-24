@@ -1,6 +1,17 @@
 {
   "slug": "why-ships-float",
   "kind": "essay",
+  "category": "engineering",
+  "subtopic": "ships",
+  "stage": "senior",
+  "status": "live",
+  "path": "engineering/ships/why-ships-float/",
+  "tags": [
+    { "zh": "船舶", "en": "Ships" },
+    { "zh": "稳性", "en": "Stability" },
+    { "zh": "泰坦尼克号", "en": "Titanic" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "created": "2026-12-24",
   "category": "engineering",
   "subtopic": "ships",
@@ -20,7 +31,7 @@
     "app.js"
   ],
   "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
-  "version": "20261224a",
+  "version": "20261224b",
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成；1912 年调查报告、事故调查报告、规则和近期数字在 2026-12-23 和 24 日打开来源核对。模型数字由页面代码算出并有测试钉住，稳性模型用美国海军学院讲义的例题检验，进水模型用手算公式和另一种算法检验。",
     "en": "Written by Claude Code (claude-opus-5-6). The 1912 inquiry, accident reports, rules and recent figures were checked against opened sources on 23 and 24 December 2026. Model numbers come from the page's own code and are pinned by tests; the stability model is checked against worked examples in US Naval Academy notes, and the flooding model against hand formulas and a second method."
