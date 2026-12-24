@@ -6,8 +6,8 @@
     "en": "How Soy Sauce Gets Its Flavor"
   },
   "desc": {
-    "zh": "黄豆、小麦、盐和水，单独都不鲜、不香、不黑，放在一起半年却成了酱油；也有的酱油几天就做出来。六个可以拖动的模型：曲床发热、小麦带来的糖、盐水里乳酸菌和酵母的接力、颜色和温度、瓶子上的氨基酸态氮、一勺里的钠。",
-    "en": "Soybeans, wheat, salt and water are each bland, pale and odourless, yet half a year together turns them into soy sauce; some soy sauce is made in days. Six models you can push: a heating koji bed, the sugar wheat brings, the hand-over from lactic bacteria to yeast in brine, colour and temperature, the amino-nitrogen number on the label, and the sodium in a spoonful."
+    "zh": "黄豆、小麦、盐和水单独都不鲜、不香、不黑，放在一起半年却成了酱油。三关：两三天制曲养出酶、几个月盐水里乳酸菌和酵母接力、最后几十分钟加热。六个可以拖动的模型，还讲清瓶子上的氨基酸态氮怎么分等级、一勺里有多少钠。",
+    "en": "Soybeans, wheat, salt and water are each bland, pale and odourless, yet half a year together turns them into soy sauce. Three stages: two or three days of koji to grow the enzymes, months in brine as lactic bacteria hand over to yeast, and a final heating. Six models you can push, plus what the amino-acid nitrogen number on the label grades and how much sodium is in a spoonful."
   },
   "tags": [
     {
@@ -38,5 +38,6 @@
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写；英文稿由 Claude Code（claude-haiku-5-5）起草；2026-11-12 经另一个 Claude Code 会话独立评审并按评审修订（同一模型；跨模型评审待做）。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-5); the English copy was drafted with Claude Code (claude-haiku-5-5); independently reviewed on 2026-11-12 by a separate Claude Code session and revised accordingly (same model; cross-model review pending)."
   },
-  "layout": "framed"
+  "layout": "framed",
+  "version": "20261224t"
 }

@@ -7,8 +7,8 @@
   "stage": "senior",
   "title": { "zh": "按下开关的那一刻，电是从哪儿来的", "en": "Where the Power Comes From the Instant You Flip the Switch" },
   "desc": {
-    "zh": "电线里不存电，每一秒发的电都要等于用的电。九个可以拖动的模型：转动惯量与频率、调速器、当一天调度员、高压输电、变压器、三相电、鸭子曲线、储能和大停电。",
-    "en": "Wires store no electricity, so every second the power generated must equal the power used. Nine models you can push: inertia and frequency, governors, a day as grid operator, high-voltage transmission, the transformer, three-phase power, the duck curve, storage and a blackout."
+    "zh": "电网里不存电：每一秒发出来的电，必须等于这一秒用掉的电。九个可以拖动的模型，从转子的转动惯量与频率、调速器、调度排队，讲到为什么要升到几十万伏、变压器和三相电、傍晚的鸭子曲线、储能，以及一次大停电怎样一根线接一根线地扩散。",
+    "en": "The grid stores no electricity: every second, what is generated has to equal what is used. Nine models you can push, from rotor inertia and frequency, governors and the dispatch queue, to why lines run at hundreds of thousands of volts, transformers and three-phase power, the evening duck curve, storage, and how a blackout spreads line by line."
   },
   "tags": [
     { "zh": "电网", "en": "Power Grid" },

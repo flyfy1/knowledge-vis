@@ -40,6 +40,15 @@
    ]
   },
   {
+   "from": "membrane-transport",
+   "links": [
+    {
+     "from": "step5",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "photosynthesis",
    "links": [
     {

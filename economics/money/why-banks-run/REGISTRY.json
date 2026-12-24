@@ -9,8 +9,8 @@
   "en": "Why Banks Run"
  },
  "desc": {
-  "zh": "银行会倒闭吗？存款保险的 50 万是怎么回事？硅谷银行没做坏账，为什么两天就倒了？从银行的资产负债表、短借长贷和杠杆的算术出发，经过“缺现金”与“资不抵债”的区别、Diamond–Dybvig 挤兑博弈、利率上升怎样掏空债券组合、甩卖与传染、影子银行与 2008 年，走到存款保险、最后贷款人和巴塞尔 III，以及 2026 年底的私募信贷与稳定币。四个可以拖动的模型，九张示意图。",
-  "en": "Can a bank fail? What does the 500,000-yuan deposit insurance limit mean? Why did Silicon Valley Bank die in two days without making a single bad loan? Starting from a bank's balance sheet, the mismatch between short funding and long lending, and the arithmetic of leverage, the essay separates a shortage of cash from insolvency, works through the Diamond–Dybvig bank-run game, shows how rising rates hollow out a bond portfolio, then covers fire sales, contagion, shadow banks and 2008, and ends with deposit insurance, the lender of last resort and Basel III, plus private credit and stablecoins at the end of 2026. Four draggable models and nine diagrams."
+  "zh": "银行借短贷长：存款随时可以取走，贷款和债券却要很多年才收得回。从资产负债表和杠杆的算术讲起，分清「缺现金」和「资不抵债」，用 Diamond–Dybvig 模型看挤兑为什么是一场关于预期的博弈，再看利率上升怎样掏空硅谷银行的债券、甩卖与传染、2008 年的影子银行，以及存款保险、最后贷款人和资本规则这三道防线。",
+  "en": "Banks borrow short and lend long: deposits can leave at any moment, while loans and bonds take years to come back. From the balance sheet and the arithmetic of leverage, the essay separates a shortage of cash from insolvency, uses the Diamond–Dybvig model to show why a run turns on what everyone expects, then follows how rising rates hollowed out Silicon Valley Bank's bonds, fire sales and contagion, the shadow banks of 2008, and the three defences: deposit insurance, the lender of last resort and capital rules."
  },
  "tags": [
   {

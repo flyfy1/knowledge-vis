@@ -145,6 +145,19 @@
  ],
  "backlinks": [
   {
+   "from": "membrane-transport",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch2"
+    },
+    {
+     "from": "step5",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "how-evolution-works",
    "links": [
     {
@@ -426,7 +439,6 @@
   "binomial-normal",
   "central-limit-theorem",
   "risk-return",
-  "membrane-transport",
   "kinetic-theory",
   "numbers-lie",
   "expected-value",
