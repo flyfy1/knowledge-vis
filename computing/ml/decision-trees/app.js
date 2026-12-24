@@ -114,7 +114,8 @@ function draw0() {
   const cs = M.cutStats(TRAIN, f, thr);
   const { ctx, W, H } = fitCanvas($('c0'));
   scatter(ctx, W, 30, H - 26, TRAIN, { rects: halfRects(f, thr, cs.majL, cs.majR), cut: { f, thr }, ttl: t('c0') });
-  $('r0').textContent = t('s0readout', { feat: t(FKEY[f]), thr: fmt(thr, 2), nl: cs.left.n, kl: cs.left.k, gl: cls(cs.majL), nr: cs.right.n, kr: cs.right.k, gr: cls(cs.majR), e: cs.errors, acc: pct(cs.acc) });
+  const side = (g, maj) => (g.n ? t('s0side', { n: g.n, w: t(g.n === 1 ? 'student1' : 'studentN'), k: g.k, g: cls(maj) }) : t('s0empty'));
+  $('r0').textContent = t('s0readout', { feat: t(FKEY[f]), thr: fmt(thr, 2), yes: side(cs.left, cs.majL), no: side(cs.right, cs.majR), e: cs.errors, acc: pct(cs.acc) });
 }
 
 /* ---------- step 1: impurity measures ---------- */
@@ -159,7 +160,7 @@ function draw1() {
   dot(ctx, F.x(p0), F.y(d.after), 5, C.orange);
   ctx.restore();
   const dE = M.decrease('error', N1, K1, nL, kL).gain, dG = M.decrease('gini', N1, K1, nL, kL).gain, dH = M.decrease('entropy', N1, K1, nL, kL).gain;
-  const note = Math.abs(pL - p0) < 1e-12 ? t('s1none') : dE < 1e-12 ? t('s1flat') : t('s1allup');
+  const note = Math.abs(pL - p0) < 1e-12 ? t('s1none') : dE < 1e-12 ? t('s1flat', { why: t(pL === 0 || pL === 1 ? 'whyL' : pR === 0 || pR === 1 ? 'whyR' : 'whyN') }) : t('s1allup');
   $('r1').textContent = t('s1readout', { kl: kL, nl: nL, kr: kR, nr: nR, de: fixed(dE, 3), dg: fixed(dG, 3), dh: fixed(dH, 3), note });
 }
 

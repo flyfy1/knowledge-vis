@@ -61,7 +61,11 @@ thrSlider: "Dividing line"
 What to try: keep “study” and drag the line from 0 to 12; the number sorted wrongly first falls, then rises. Then switch to “sleep” and try again. The fewest mistakes you can find is the limit of a single question. A machine does not choose its question by counting mistakes. The section on entropy and Gini explains why. {#s0hint .hint i18n=text}
 
 ::: strings
-s0readout: "Question: “{feat} below {thr}?” Yes → {nl} students ({kl} passed), guess “{gl}”; no → {nr} students ({kr} passed), guess “{gr}”. {e} sorted wrongly, accuracy {acc}%."
+s0side: "{n} {w} ({k} passed), guess “{g}”"
+s0empty: "nobody"
+student1: "student"
+studentN: "students"
+s0readout: "Question: “{feat} below {thr}?” Yes → {yes}; no → {no}. {e} sorted wrongly, accuracy {acc}%."
 :::
 
 ## Entropy and Gini: how mixed is a group? {#step0 h2=h0t pre=1}
@@ -103,7 +107,10 @@ What to try: keep the default (12 students on the left, all passed) and switch b
 
 ::: strings
 s1readout: "Left group {kl}/{nl} passed, right group {kr}/{nr}. Impurity decrease: error rate {de}, Gini index {dg}, entropy (information gain) {dh} bits. {note}"
-s1flat: "The error rate did not move at all: both groups still have a pass majority, so the guesses and the number of mistakes stay the same. Gini and entropy both dropped: they can tell that the left group became pure."
+s1flat: "The error rate did not move at all: neither group has a fail majority, so guessing “pass” everywhere makes as many mistakes as before. Gini and entropy both dropped: {why}"
+whyL: "they can tell that the left group became pure."
+whyR: "they can tell that the right group became pure."
+whyN: "they can tell that the two groups now have different pass shares."
 s1allup: "All three measures decreased."
 s1none: "Both groups have the same pass share as before (0.7), so no measure decreases: this cut carries no information."
 :::
@@ -264,7 +271,7 @@ noise4: "Share of flipped labels"
 What to try: keep 8% flipped and drag the depth from 0 to 10. The white line climbs to 100%, while the cyan line reaches 92% at depth 3 (touching the ceiling) and then falls to 84%; thin slivers that fence in single points appear in the cut map. Then set the flips to 0: the cyan line no longer falls, and extra depth does no harm. Raise the flips and the peak mostly gets lower. Growing too deep still loses accuracy on new data, by an amount that varies. {#s4hint .hint i18n=text}
 
 ::: strings
-s4readout: "Flipped {nz}%, depth {d}: {leaves} leaves, training {tr}%, test {te}%. Test accuracy peaks at depth {bd} ({bt}%); ceiling {ceil}%."
+s4readout: "Flipped {nz}%, depth {d}: leaves {leaves}, training {tr}%, test {te}%. Test accuracy peaks at depth {bd} ({bt}%); ceiling {ceil}%."
 :::
 
 ## What can a greedy decision tree miss? The XOR case {#step7 h2=h7t pre=1}
@@ -283,6 +290,8 @@ A new simulated data set: two features a and b, both between 0 and 1, and the ru
 
 ::: html step7-2
 s5t: "If every single cut looks useless and only two cuts together help, can greedy find them?"
+lgWrong: "sorted wrongly"
+s5lgPts: "class of each point"
 s5lgA: "cut along a"
 s5lgB: "cut along b"
 s5lgPick: "the first cut used"
@@ -291,10 +300,10 @@ modeForce: "First cut: forced a < 0.5"
 depth5: "Maximum depth"
 :::
 
-What to try: look at the gain plot first: both lines hug the floor, and greedy picks the tallest little spike, near an edge. Keep “greedy” and drag the depth from 1 to 4: new-data accuracy stays between 47% and 58%, hardly better than guessing. Then press “forced a < 0.5”: at depth 2 every training point is right and new data reach 99%. Greedy is not wrong; it simply cannot see that “this cut is useless by itself but sets up the next one”. {#s5hint .hint i18n=text}
+What to try: look at the gain plot first: its scale ends at 0.05 bits, so every peak is tiny (the best first cut in the student data gains 0.558), and greedy picks the tallest little spike, near an edge. Keep “greedy” and drag the depth from 1 to 4: new-data accuracy stays between 47% and 58%, hardly better than guessing. Then press “forced a < 0.5”: at depth 2 every training point is right and new data reach 99%. Greedy is not wrong; it simply cannot see that “this cut is useless by itself but sets up the next one”. {#s5hint .hint i18n=text}
 
 ::: strings
-s5readout: "First cut “{feat} below {thr}”, gain {g} bits. Depth {d}: {leaves} leaves, training accuracy {tr}%, new-data accuracy {te}%."
+s5readout: "First cut “{feat} below {thr}”, gain {g} bits. Depth {d}: leaves {leaves}, training accuracy {tr}%, new-data accuracy {te}%."
 :::
 
 ## Common questions about decision trees {#step9 h2=h9t pre=1}
