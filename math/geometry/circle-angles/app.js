@@ -140,12 +140,13 @@ function render0() {
   line(ctx, g.A, g.B, green, 2);                               // 弦 AB
   line(ctx, g.P, g.A, orange, 1.6); line(ctx, g.P, g.B, orange, 1.6);
   angArcC(ctx, O, g.A, g.B, 30, cyan, 2.2);
-  angLabel(ctx, O, g.A, g.B, 52, '∠AOB · ' + t('lbCentral'), cyan, 12);
+  ctx.font = '12px system-ui,sans-serif'; const nmO = '∠AOB · ' + t('lbCentral');
+  angLabel(ctx, O, g.A, g.B, 52, ctx.measureText(nmO).width > 90 ? '∠AOB' : nmO, cyan, 12);
   angArcC(ctx, g.P, g.A, g.B, 24, orange, 2.2);
   pLabel(ctx, g, '∠APB · ' + t('lbInscribed'), 12);
   if (Math.abs(S.s0.pos - 90) > 40) text(ctx, t('lbMinor'), ...ptAt(90, R + 17), cyan, 12); else text(ctx, t('lbMinor'), ...ptAt(S.s0.pos >= 90 ? 53 : 127, R + 20), cyan, 12);
   const midOA = [(O[0]+g.A[0])/2, (O[1]+g.A[1])/2];
-  text(ctx, t('lbRadius'), midOA[0] - 20, midOA[1] - 6, muted, 12);
+  { const s = t('lbRadius'), tw = ctx.measureText(s).width; ctx.fillStyle = 'rgba(13,20,30,.9)'; ctx.fillRect(midOA[0] - 20 - tw / 2 - 3, midOA[1] - 14, tw + 6, 16); text(ctx, s, midOA[0] - 20, midOA[1] - 6, muted, 12); }
   const midAB = [(g.A[0]+g.B[0])/2, (g.A[1]+g.B[1])/2];
   text(ctx, t('lbChord') + ' AB', midAB[0], midAB[1] - 14, green, 12);
   dot(ctx, g.A, cyan); dot(ctx, g.B, pink); dot(ctx, g.P, orange);
