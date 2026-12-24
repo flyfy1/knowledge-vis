@@ -1898,6 +1898,14 @@ chapters.push(
   ['二维码容错率', 'QR code error correction level', QRCODE + '#ch6'],
   ['扫二维码安全吗', 'are QR codes safe', QRCODE + '#ch11'],
 );
+// what-caused-the-french-revolution (2026-12-24, history/states).
+const FRENCHREV = 'history/states/what-caused-the-french-revolution/';
+chapters.push(
+  ['路易十六的债务', 'why was france in debt in 1789', FRENCHREV + '#ch2'],
+  ['让他们吃蛋糕', 'let them eat cake', FRENCHREV + '#ch4'],
+  ['三级会议', 'estates general', FRENCHREV + '#ch6'],
+  ['攻占巴士底狱', 'storming of the bastille', FRENCHREV + '#ch7'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2139,6 +2147,11 @@ for (const q of ['什么是悖论', 'what is a paradox', '一尺之棰', 'famous
 for (const q of ['二维码原理', 'how do qr codes work']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === QRCODE, `"${q}" opens the page ${QRCODE} itself (got ${hit && hit.href})`);
+}
+// what-caused-the-french-revolution: the question of the whole page opens the page itself.
+for (const q of ['法国大革命的原因', 'what caused the french revolution']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === FRENCHREV, `"${q}" opens the page ${FRENCHREV} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

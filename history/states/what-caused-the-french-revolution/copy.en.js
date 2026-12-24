@@ -384,13 +384,14 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "History",
   "site.crumb.sub": "States and Dynasties",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../computing/algorithms/shortest-path/\">Shortest Path · Flooding Out From the Start</a>: <a href=\"../../../computing/algorithms/shortest-path/#step1\">its step 1</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.2": "<a href=\"../../../economics/public-finance/can-a-country-go-bankrupt/\">Can a Country Go Bankrupt?</a>: <a href=\"../../../economics/public-finance/can-a-country-go-bankrupt/#ch5\">its chapter 5</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.3": "<a href=\"../why-dynasties-cycle/\">Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle</a>: <a href=\"../why-dynasties-cycle/#ch3\">its chapter 3</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.4": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch1\">its chapter 1</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.5": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">its chapter 2</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../economics/public-finance/can-a-country-go-bankrupt/\">Can a Country Go Bankrupt?</a>",
-  "site.rel.2": "<a href=\"../why-dynasties-cycle/\">Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle</a>",
-  "site.rel.3": "<a href=\"../../economy/what-the-black-death-changed/\">The Black Death: How It Spread, How It Ended and What It Changed</a>",
-  "site.rel.4": "<a href=\"../../../economics/public-finance/where-taxes-fall/\">Where Taxes and Price Caps Really Fall</a>",
-  "site.rel.5": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>",
-  "site.rel.6": "<a href=\"../../../variants/claude-code/shortest-path/\">Shortest Path · Flooding Out From the Start</a>",
-  "site.rel.7": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>",
-  "site.rel.8": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>"
+  "site.rel.1": "<a href=\"../../economy/what-the-black-death-changed/\">The Black Death: How It Spread, How It Ended and What It Changed</a>",
+  "site.rel.2": "<a href=\"../../../economics/public-finance/where-taxes-fall/\">Where Taxes and Price Caps Really Fall</a>",
+  "site.rel.3": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>"
 };

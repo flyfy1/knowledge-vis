@@ -439,6 +439,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-ships-float",
   "why-achilles-catches-the-tortoise",
   "how-qr-codes-work",
+  "what-caused-the-french-revolution",
   "scarcity-moves"
 ];
 
@@ -3106,6 +3107,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "科举一共要考几级？秀才、举人、贡士、进士各是什么？录取率到底是百分之几？讲清每个数字的分母，再看糊名誊录、分省名额、八股文、作弊、花费，以及寒门究竟上去了多少。五个可以动手的模型，十张示意图。", en: "How China's imperial examination worked, stage by stage: who could sit it, real pass rates and what they count, cheating, the eight-legged essay, and who rose." },
     tags: [{ zh: "中国历史", en: "Chinese History" }, { zh: "科举", en: "Imperial Examination" }, { zh: "社会流动", en: "Social Mobility" }, { zh: "长文", en: "Long-form Essay" }],
     category: "history", subtopic: "states", stage: "senior", status: "live", path: "history/states/how-the-keju-selected-officials/", created: "2026-12-23"
+  },
+  {
+    slug: "what-caused-the-french-revolution",
+    title: { zh: "法国大革命的原因：债务、面包和一张选票", en: "What Caused the French Revolution? Debt, Bread and How Votes Were Counted" },
+    desc: { zh: "国王缺钱，加不了税，只好召开停了 175 年的三级会议；同一个春天，面包贵到顶点；而会议卡在怎么数票上。六个可以动手的模型，带你走过债务、面包账、投票规则和大恐慌，再听几派史学家各自怎么说。", en: "What caused the French Revolution of 1789? War debt, dear bread and a quarrel over how to count votes, with six hands-on models and what historians dispute." },
+    tags: [{ zh: "法国大革命", en: "French Revolution" }, { zh: "国家兴衰", en: "Rise and Fall of States" }, { zh: "三级会议", en: "Estates-General" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "history", subtopic: "states", stage: "senior", status: "live", path: "history/states/what-caused-the-french-revolution/", created: "2026-12-24"
   },
   {
     slug: "why-dynasties-cycle",

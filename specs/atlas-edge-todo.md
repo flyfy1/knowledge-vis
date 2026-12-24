@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3329 linked page pairs · 2114 covered by an atlas edge · 14 with no concept on one side · **1201 to do**.
+3344 linked page pairs · 2124 covered by an atlas edge · 14 with no concept on one side · **1206 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -3201,6 +3201,10 @@ anchor; a link to the page top has no anchor).
 - `can-a-country-go-bankrupt#ch4` → `what-makes-prices-rise#ch6`: public-debt-holders-currency → ?
 - `can-a-country-go-bankrupt#ch4` → `what-makes-prices-rise#ch9`: public-debt-holders-currency → hyperinflation-seigniorage
 
+## 国家会破产吗 / Can a Country Go Bankrupt? → 法国大革命的原因：债务、面包和一张选票 / What Caused the French Revolution? Debt, Bread and How Votes Were Counted
+
+- `can-a-country-go-bankrupt#ch5` → `what-caused-the-french-revolution#ch2`: sovereign-default-restructuring → fiscal-crisis-old-regime
+
 ## 国家会破产吗 / Can a Country Go Bankrupt? → 同一批选票，不同的赢家 · 投票规则与公平 / Same Ballots, Different Winner · Voting Rules and Fairness
 
 - `can-a-country-go-bankrupt#ch10` → `same-votes-different-winner#ch3`: ? → median-voter
@@ -3764,6 +3768,22 @@ anchor; a link to the page top has no anchor).
 ## 科举制度：考试流程、录取率和谁考得上 / The Chinese Imperial Examination (Keju): How It Worked and Who Passed → 语言为什么会变 / Why Languages Change
 
 - `how-the-keju-selected-officials#ch3` → `how-languages-change`
+
+## 法国大革命的原因：债务、面包和一张选票 / What Caused the French Revolution? Debt, Bread and How Votes Were Counted → 国家会破产吗 / Can a Country Go Bankrupt?
+
+- `what-caused-the-french-revolution#ch2` → `can-a-country-go-bankrupt#ch3`: fiscal-crisis-old-regime → ?
+
+## 法国大革命的原因：债务、面包和一张选票 / What Caused the French Revolution? Debt, Bread and How Votes Were Counted → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `what-caused-the-french-revolution#ch10` → `how-we-know-what-causes-what#ch1`: french-revolution-frontier → confounding-causal-diagram
+
+## 法国大革命的原因：债务、面包和一张选票 / What Caused the French Revolution? Debt, Bread and How Votes Were Counted → 货币的起源：从贝壳、金本位到今天的钱 / The History of Money: From Barter Myth to Gold Standard to Bank Money
+
+- `what-caused-the-french-revolution#ch11` → `how-money-changed-shape#ch7`
+
+## 法国大革命的原因：债务、面包和一张选票 / What Caused the French Revolution? Debt, Bread and How Votes Were Counted → 基尼系数是什么意思：贫富差距是怎么拉开的 / Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer
+
+- `what-caused-the-french-revolution#ch11` → `why-the-rich-get-richer#ch1`: ? → gini-calculation
 
 ## 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle → 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming?
 

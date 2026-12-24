@@ -6000,6 +6000,21 @@
       "path": "tech/devices/how-qr-codes-work/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "what-caused-the-french-revolution": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-caused-the-french-revolution-20261224",
+      "kind": "original",
+      "sourceRevision": "5174888a552eaa29b1d4912f7484ff91e518a6f4",
+      "previousSourceRevision": "5174888a552eaa29b1d4912f7484ff91e518a6f4",
+      "scope": {
+        "zh": "整篇长文从零编写：法国大革命是怎么发生的？先看一串事；国王欠了多少钱，钱花到哪里去了？；国王为什么不能直接加税？；1789 年，一家人的面包要花掉多少工钱？；是坏天气引发了法国大革命吗？；三级会议为什么卡在怎么数票上？；为什么从会场到了街头？巴士底狱和大恐慌；为什么没有人料到？谁先走一步；史学家怎么解释法国大革命？；用数据重看 1789：新近的研究知道了什么？；听到“某件事导致了法国大革命”，可以怎么问？",
+        "en": "Whole essay written from scratch: How Did the French Revolution Start? The Chain of Events; How Much Debt Was France In Before the Revolution?; Why Couldn't the King Simply Raise Taxes?; How Much of a Family's Wages Went on Bread in 1789?; Did Bad Weather Cause the French Revolution?; The Estates-General of 1789: Why Fight Over How to Count Votes?; From the Bastille to the Great Fear: Why Did the Revolution Leave the Assembly?; Why Did Nobody See It Coming? Who Goes First; How Do Historians Explain the French Revolution?; What Does New Data Say About 1789?; How to Question Any Claim About What Caused the Revolution"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "history/states/what-caused-the-french-revolution/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

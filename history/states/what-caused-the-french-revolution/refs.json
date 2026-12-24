@@ -58,15 +58,56 @@
    "anchor": "ch1"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "shortest-path",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "can-a-country-go-bankrupt",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-dynasties-cycle",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "same-votes-different-winner",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-small-choices-become-big-patterns",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
  "related": [
-  "can-a-country-go-bankrupt",
-  "why-dynasties-cycle",
   "what-the-black-death-changed",
   "where-taxes-fall",
-  "same-votes-different-winner",
-  "shortest-path",
-  "how-small-choices-become-big-patterns",
   "how-we-know-what-causes-what"
  ],
  "bindings": [

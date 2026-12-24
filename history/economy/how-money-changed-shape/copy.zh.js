@@ -336,6 +336,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.3": "<a href=\"../../../economics/money/what-makes-a-stablecoin-stable/\">稳定币、数字人民币和“新钱”</a>：<a href=\"../../../economics/money/what-makes-a-stablecoin-stable/#ch1\">该文第 1 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.bl.4": "<a href=\"../../../economics/money/what-sets-an-exchange-rate/\">汇率是谁定的</a>：<a href=\"../../../economics/money/what-sets-an-exchange-rate/#ch7\">该文第 7 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.5": "<a href=\"../../../economics/money/where-money-comes-from/\">钱是从哪里来的</a>：<a href=\"../../../economics/money/where-money-comes-from/#ch1\">该文第 1 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.6": "<a href=\"../../states/what-caused-the-french-revolution/\">法国大革命的原因：债务、面包和一张选票</a>：<a href=\"../../states/what-caused-the-french-revolution/#ch11\">该文第 11 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../computing/systems/how-a-blockchain-agrees/\">没有人管账，账本怎么对得上</a>",
   "site.rel.2": "<a href=\"../../../economics/money/why-banks-run/\">银行为什么会挤兑</a>"

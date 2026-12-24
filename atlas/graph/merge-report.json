@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2053,
-    "edges": 3551,
+    "nodes": 2060,
+    "edges": 3561,
     "trails": 14,
     "questions": 124,
-    "fragments": 397
+    "fragments": 398
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -15249,6 +15249,132 @@
       ]
     },
     {
+      "concept": "fiscal-crisis-old-regime",
+      "page": "can-a-country-go-bankrupt",
+      "taughtBy": [
+        "deficit-primary-balance",
+        "public-debt-holders-currency",
+        "sovereign-default-restructuring",
+        "pension-paygo-dependency",
+        "retirement-age-levers",
+        "fiscal-multiplier",
+        "public-debt-2026-frontier"
+      ]
+    },
+    {
+      "concept": "fiscal-crisis-old-regime",
+      "page": "why-dynasties-cycle",
+      "taughtBy": [
+        "dynastic-cycle",
+        "demographic-fiscal-model",
+        "tax-base-erosion-spiral",
+        "elite-overproduction",
+        "diminishing-returns-complexity",
+        "state-collapse-frontier-2026"
+      ]
+    },
+    {
+      "concept": "bread-price-real-wage-1789",
+      "page": "what-the-black-death-changed",
+      "taughtBy": [
+        "plague-transmission-routes",
+        "medieval-mortality-estimates",
+        "labour-scarcity-real-wages",
+        "statute-of-labourers",
+        "second-serfdom-divergence",
+        "epidemic-scapegoating",
+        "plague-history-frontier"
+      ]
+    },
+    {
+      "concept": "bread-price-real-wage-1789",
+      "page": "where-taxes-fall",
+      "taughtBy": [
+        "tax-incidence-elasticity-shares",
+        "deadweight-loss-revenue-hump",
+        "marginal-average-tax-rate",
+        "vat-value-added-chain",
+        "price-controls-shortage",
+        "land-tax-inelastic-base",
+        "tax-frontier-2026"
+      ]
+    },
+    {
+      "concept": "estates-voting-order-or-head",
+      "page": "same-votes-different-winner",
+      "taughtBy": [
+        "voting-rules-disagree",
+        "spoiler-effect",
+        "duverger-tendency",
+        "median-voter",
+        "condorcet-paradox",
+        "strategic-voting",
+        "arrow-impossibility",
+        "apportionment-alabama-paradox",
+        "gerrymandering",
+        "condorcet-jury-theorem",
+        "reading-fairness-claims"
+      ]
+    },
+    {
+      "concept": "great-fear-rumour-spread",
+      "page": "shortest-path",
+      "taughtBy": [
+        "shortest-path"
+      ]
+    },
+    {
+      "concept": "great-fear-rumour-spread",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "revolution-threshold-surprise",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "revolution-historiography",
+      "page": "why-dynasties-cycle",
+      "taughtBy": [
+        "dynastic-cycle",
+        "demographic-fiscal-model",
+        "tax-base-erosion-spiral",
+        "elite-overproduction",
+        "diminishing-returns-complexity",
+        "state-collapse-frontier-2026"
+      ]
+    },
+    {
+      "concept": "french-revolution-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
       "concept": "great-depression-causes",
       "page": "why-recessions-happen",
       "taughtBy": [
@@ -26512,10 +26638,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4323748,
+  "sizeBytes": 4335570,
   "questionsBytes": 173006,
-  "combinedBytes": 4496754,
-  "indexBytes": 81253,
+  "combinedBytes": 4508576,
+  "indexBytes": 81539,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 225572,
@@ -26527,7 +26653,7 @@
     "circuits.edges": 94951,
     "circuits.questions": 12351,
     "systems.nodes": 51817,
-    "systems.edges": 148899,
+    "systems.edges": 149349,
     "systems.questions": 21577,
     "measurement.nodes": 77307,
     "measurement.edges": 278511,
@@ -26544,8 +26670,8 @@
     "computing.nodes": 515786,
     "computing.edges": 493245,
     "computing.questions": 2766,
-    "society.nodes": 431096,
-    "society.edges": 589294,
+    "society.nodes": 436408,
+    "society.edges": 593759,
     "society.questions": 3743,
     "tech.nodes": 90056,
     "tech.edges": 146387,
@@ -26560,7 +26686,7 @@
     "titles.zh.life": 9941,
     "titles.zh.earth": 3802,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 19188,
+    "titles.zh.society": 19525,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
     "titles.en.waves": 5105,
@@ -26571,7 +26697,7 @@
     "titles.en.life": 12038,
     "titles.en.earth": 4582,
     "titles.en.computing": 27455,
-    "titles.en.society": 22311,
+    "titles.en.society": 22691,
     "titles.en.tech": 5175
   },
   "titleBytes": {
@@ -26584,7 +26710,7 @@
     "titles.zh.life": 9941,
     "titles.zh.earth": 3802,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 19188,
+    "titles.zh.society": 19525,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
     "titles.en.waves": 5105,
@@ -26595,12 +26721,12 @@
     "titles.en.life": 12038,
     "titles.en.earth": 4582,
     "titles.en.computing": 27455,
-    "titles.en.society": 22311,
+    "titles.en.society": 22691,
     "titles.en.tech": 5175
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 108708
+  "upfrontBytes": 108994
 }

@@ -336,6 +336,7 @@ window.ESSAY_COPY.en = {
   "site.bl.3": "<a href=\"../../../economics/money/what-makes-a-stablecoin-stable/\">Stablecoins, CBDCs and New Kinds of Money</a>: <a href=\"../../../economics/money/what-makes-a-stablecoin-stable/#ch1\">its chapter 1</a> → <a href=\"#ch10\">this page chapter 10</a>",
   "site.bl.4": "<a href=\"../../../economics/money/what-sets-an-exchange-rate/\">What Sets an Exchange Rate</a>: <a href=\"../../../economics/money/what-sets-an-exchange-rate/#ch7\">its chapter 7</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.5": "<a href=\"../../../economics/money/where-money-comes-from/\">Where Money Comes From</a>: <a href=\"../../../economics/money/where-money-comes-from/#ch1\">its chapter 1</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.6": "<a href=\"../../states/what-caused-the-french-revolution/\">What Caused the French Revolution? Debt, Bread and How Votes Were Counted</a>: <a href=\"../../states/what-caused-the-french-revolution/#ch11\">its chapter 11</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../computing/systems/how-a-blockchain-agrees/\">How a Blockchain Agrees</a>",
   "site.rel.2": "<a href=\"../../../economics/money/why-banks-run/\">Why Banks Run</a>"

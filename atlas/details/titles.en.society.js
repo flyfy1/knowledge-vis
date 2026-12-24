@@ -16,6 +16,7 @@ The dynastic cycle: a contested idea
 Ethical frameworks · consequences, rights, fairness and consent
 Fees & compounding · what 1% really costs
 First language attrition: can you forget your native language?
+The Old Regime's fiscal crisis: war loans, interest and blocked taxes
 Foraging Return Rates
 The Gini coefficient: meaning and calculation
 Explanations of the Great Depression
@@ -44,6 +45,7 @@ Zipf's law: the second is half the first
 Who it pays for: hybrid corn and the tractor
 The level-payment (annuity) formula
 Anonymous marking
+The bread bill of 1789: wages, the price of a loaf and what was left
 The comparative method: reconstructing an ancestor
 The demographic-fiscal model (Turchin)
 The Domestication Syndrome
@@ -79,6 +81,7 @@ The rank-size rule for cities
 Debasement: More Coins from the Same Silver
 Luck in hits: the parallel-worlds music experiment
 Duverger's tendency
+The Estates-General: voting by order or by head
 Fake doors and minimum viable products
 Heritage language loss after school starts
 Independent Origins of Agriculture
@@ -117,6 +120,7 @@ Equal-principal versus equal-payment repayment
 Factory electrification and the J-curve
 First-offer effect: who opens, and how high
 The Great Divergence: Britain and the Yangzi Delta
+The Great Fear of 1789: how a rumour travelled by road
 Gresham's Law
 Induced demand and Braess's paradox
 Language shift across three generations
@@ -158,6 +162,7 @@ Prepaying: shorten the term or lower the payment
 The Farming Ratchet
 How much pro-natal policies achieve
 From advertiser spend to page income
+Why revolutions take everyone by surprise (Kuran)
 An S-curve cannot tell you its ceiling
 The Black Death and Serfdom: Two Paths
 Plea bargains and settlements: how most cases end
@@ -191,6 +196,7 @@ The population frontier (December 2026)
 Price–Specie Flow and the Classical Gold Standard
 Reference class forecasting: how similar projects turned out
 Religious Switching and Retention
+How historians explain the French Revolution
 The Smoot-Hawley tariff
 The frontier of research on state collapse (2026)
 Strategic voting and the Gibbard–Satterthwaite theorem
@@ -205,6 +211,7 @@ Frontier: large-scale experiments on real social networks
 The frontier of cooperation research (2026)
 Wrongful conviction rates and what is not known
 Frontier: AI and decipherment (December 2026)
+At the frontier: re-reading 1789 with data
 What ended the Great Depression: open debates (2026)
 The frontier of language change (2026)
 Loan amortisation and extra payments

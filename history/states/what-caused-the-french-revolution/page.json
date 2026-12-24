@@ -1,10 +1,21 @@
 {
   "slug": "what-caused-the-french-revolution",
   "kind": "essay",
+  "category": "history",
+  "subtopic": "states",
+  "stage": "senior",
+  "status": "live",
+  "path": "history/states/what-caused-the-french-revolution/",
+  "tags": [
+    { "zh": "法国大革命", "en": "French Revolution" },
+    { "zh": "国家兴衰", "en": "Rise and Fall of States" },
+    { "zh": "三级会议", "en": "Estates-General" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "created": "2026-12-24",
   "layout": "essay",
   "scripts": ["data.js", "models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261224a",
+  "version": "20261224b",
   "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
   "dynamicKeys": {
     "u": ["bn", "mn", "sou", "jul", "aug", "kmd", "days"],

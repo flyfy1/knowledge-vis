@@ -73,6 +73,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch2.limit",
+   "to": "what-caused-the-french-revolution",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch3.p3",
    "to": "shortest-path",
    "anchor": "step1"
@@ -185,6 +190,15 @@
      "from": "ch3",
      "to": "ch5"
     },
+    {
+     "from": "ch8",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "what-caused-the-french-revolution",
+   "links": [
     {
      "from": "ch8",
      "to": "ch2"

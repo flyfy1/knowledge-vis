@@ -384,13 +384,14 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "历史",
   "site.crumb.sub": "国家与王朝",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../computing/algorithms/shortest-path/\">最短路 · 从起点像洪水一样漫开</a>：<a href=\"../../../computing/algorithms/shortest-path/#step1\">该课第 1 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.2": "<a href=\"../../../economics/public-finance/can-a-country-go-bankrupt/\">国家会破产吗</a>：<a href=\"../../../economics/public-finance/can-a-country-go-bankrupt/#ch5\">该文第 5 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.3": "<a href=\"../why-dynasties-cycle/\">王朝为什么兴衰：“周期”是真的吗</a>：<a href=\"../why-dynasties-cycle/#ch3\">该文第 3 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.4": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch1\">该文第 1 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.5": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">该文第 2 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../economics/public-finance/can-a-country-go-bankrupt/\">国家会破产吗</a>",
-  "site.rel.2": "<a href=\"../why-dynasties-cycle/\">王朝为什么兴衰：“周期”是真的吗</a>",
-  "site.rel.3": "<a href=\"../../economy/what-the-black-death-changed/\">黑死病是怎么传播、怎么结束的，改变了欧洲什么</a>",
-  "site.rel.4": "<a href=\"../../../economics/public-finance/where-taxes-fall/\">税和限价：写在谁头上，落在谁头上</a>",
-  "site.rel.5": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>",
-  "site.rel.6": "<a href=\"../../../variants/claude-code/shortest-path/\">最短路 · 从起点像洪水一样漫开</a>",
-  "site.rel.7": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>",
-  "site.rel.8": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>"
+  "site.rel.1": "<a href=\"../../economy/what-the-black-death-changed/\">黑死病是怎么传播、怎么结束的，改变了欧洲什么</a>",
+  "site.rel.2": "<a href=\"../../../economics/public-finance/where-taxes-fall/\">税和限价：写在谁头上，落在谁头上</a>",
+  "site.rel.3": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>"
 };

@@ -29,7 +29,7 @@ const STR = {
     nav1: "1 洪水式确认",
     s1step: "第 1 步 · ",
     s1k: "迪杰斯特拉算法",
-    s1e: "这一步要回答：怎样系统地求出起点到每个点的最短距离？每个节点维护一个<strong>暂定距离</strong>（当前已知的最短距离，初始为 ∞，起点为 0）。每一轮：在尚未确认的节点中，选暂定距离最小的那个，把它<strong>确认</strong>（红圈）——此时它的距离已经是最终最短距离；然后检查它的每个邻居，若经过它更近，就更新邻居的暂定距离（橙色）。就像水从起点向外漫开，最先漫到的点距离最小。<strong>观察：</strong>点「走一步」或「连续走」（可暂停），盯住每个节点下方的数字。绿色是已确认的点，橙色是候选，确认顺序始终是距离由小到大。",
+    s1e: "这一步要回答：怎样系统地求出起点到每个点的最短距离？每个节点维护一个<strong>暂定距离</strong>（当前已知的最短距离，初始为 ∞，起点为 0）。每一轮：在尚未确认的节点中，选暂定距离最小的那个，把它<strong>确认</strong>（红圈）——此时它的距离已经是最终最短距离；然后检查它的每个邻居，若经过它更近，就更新邻居的暂定距离（橙色）。就像水从起点向外漫开，最先漫到的点距离最小。<strong>观察：</strong>点「走一步」或「连续走」（可暂停），盯住每个节点下方的数字。绿色是已确认的点，橙色是候选，确认顺序始终是距离由小到大。1789 年的谣言也是沿着最近的路传开的，见<a href=\"../../../history/states/what-caused-the-french-revolution/#ch7\">《法国大革命的原因》第 7 章</a>。",
     s1cv: "起点 A 开始的确认过程：绿=已确认，橙=候选（数字为暂定距离），红=刚确认",
     stepBtn: "走一步",
     run: "连续走",
@@ -103,8 +103,9 @@ const STR = {
     "site.crumb.cat": "计算与智能",
     "site.crumb.sub": "算法",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../math/calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../../../math/calculus/the-best-under-constraints/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.2": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.1": "<a href=\"../../../history/states/what-caused-the-french-revolution/\">法国大革命的原因：债务、面包和一张选票</a>：<a href=\"../../../history/states/what-caused-the-french-revolution/#ch7\">该文第 7 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.2": "<a href=\"../../../math/calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../../../math/calculus/the-best-under-constraints/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.3": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -134,7 +135,7 @@ const STR = {
     nav1: "1 Settling like a flood",
     s1step: "STEP 1 · ",
     s1k: "Dijkstra’s algorithm",
-    s1e: "This step asks: how can we systematically get the shortest distance from the start to every node? Each node keeps a <strong>tentative distance</strong> (the shortest distance found so far, initially ∞, and 0 for the start). Each round: among the nodes not yet settled, pick the one with the smallest tentative distance and <strong>settle</strong> it (red ring) — its distance is now final; then check each neighbour and, if going through it is shorter, update the neighbour’s tentative distance (orange). It is like water flooding outwards from the start: what the flood reaches first is the nearest. <strong>What to do:</strong> press “Step” or “Run” (pausable) and watch the number under each node. Green nodes are settled, orange are candidates; settling always goes in order of increasing distance.",
+    s1e: "This step asks: how can we systematically get the shortest distance from the start to every node? Each node keeps a <strong>tentative distance</strong> (the shortest distance found so far, initially ∞, and 0 for the start). Each round: among the nodes not yet settled, pick the one with the smallest tentative distance and <strong>settle</strong> it (red ring) — its distance is now final; then check each neighbour and, if going through it is shorter, update the neighbour’s tentative distance (orange). It is like water flooding outwards from the start: what the flood reaches first is the nearest. <strong>What to do:</strong> press “Step” or “Run” (pausable) and watch the number under each node. Green nodes are settled, orange are candidates; settling always goes in order of increasing distance. The rumours of 1789 also spread along the shortest roads; see <a href=\"../../../history/states/what-caused-the-french-revolution/#ch7\">What Caused the French Revolution?, chapter 7</a>.",
     s1cv: "Settling from start A: green = settled, orange = candidate (number = tentative distance), red = just settled",
     stepBtn: "Step",
     run: "Run",
@@ -208,8 +209,9 @@ const STR = {
     "site.crumb.cat": "Computing & AI",
     "site.crumb.sub": "Algorithms",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../math/calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../../../math/calculus/the-best-under-constraints/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.2": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.1": "<a href=\"../../../history/states/what-caused-the-french-revolution/\">What Caused the French Revolution? Debt, Bread and How Votes Were Counted</a>: <a href=\"../../../history/states/what-caused-the-french-revolution/#ch7\">its chapter 7</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.2": "<a href=\"../../../math/calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../../../math/calculus/the-best-under-constraints/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.3": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';

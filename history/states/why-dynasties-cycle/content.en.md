@@ -206,7 +206,7 @@ I built this model and chose its numbers to make a point. Starting from a loss o
 
 There is strong evidence on the other side. Deng calculates that by the mid-nineteenth century the official tax per person came to only about one to three days' pay for an unskilled city worker. He also argues that the revolts that began in 1627 and ended the Ming were caused not by heavy taxes but by repeated crop failure. Sng's argument connects the two pictures. The empire was too large for the emperor to watch his own collectors, so official rates were kept low, while unofficial extortion fell on people with no protector. An empty treasury and hard-pressed farmers can both be true.
 
-This chapter's model contains land and tax, but no harvests and no wars. It shows why an eroding tax base can turn bad suddenly. It does not show that any particular dynasty died of it. {.take}
+This chapter's model contains land and tax, but no harvests and no wars. It shows why an eroding tax base can turn bad suddenly. It does not show that any particular dynasty died of it. For why the king of France could not raise taxes either, see [[what-caused-the-french-revolution#ch3|What Caused the French Revolution?, chapter 3]]. {.take}
 
 ## What Is Elite Overproduction? {#ch4}
 

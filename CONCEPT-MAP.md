@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2053 个概念 · 3551 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2060 个概念 · 3561 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -4216,6 +4216,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 伦理框架 · 后果、权利、公平与同意 / Ethical frameworks · consequences, rights, fairness and consent | ../psychology/ethics/ethics-decisions/#step0 | ethics-decisions#step0 |
 | 费率与复利 · 1% 吃掉多少 / Fees & compounding · what 1% really costs | ../investment/rates/fees-compounding/#step1 | fees-compounding#step1 |
 | 母语会忘吗：离开得越早，忘得越干净 / First language attrition: can you forget your native language? | ../language/change/how-a-home-language-gets-lost/#ch1 | how-a-home-language-gets-lost |
+| 旧制度的财政危机：战争借款、利息和加不上去的税 / The Old Regime's fiscal crisis: war loans, interest and blocked taxes | ../history/states/what-caused-the-french-revolution/#ch2 | what-caused-the-french-revolution |
 | 采集一小时换多少 / Foraging Return Rates | ../history/economy/why-farming-began/#ch2 | why-farming-began |
 | 基尼系数：意思和算法 / The Gini coefficient: meaning and calculation | ../society/inequality/why-the-rich-get-richer/#ch1 | why-the-rich-get-richer |
 | 大萧条的几种解释 / Explanations of the Great Depression | ../history/economy/what-caused-the-great-depression/#ch11 | what-caused-the-great-depression |
@@ -4244,6 +4245,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 对谁划算：杂交玉米和拖拉机 / Who it pays for: hybrid corn and the tractor | ../history/technology/why-inventions-spread-slowly/#ch3 | why-inventions-spread-slowly |
 | 月供公式（等额本息） / The level-payment (annuity) formula | ../economics/money/where-a-mortgage-payment-goes/#ch2 | where-a-mortgage-payment-goes |
 | 糊名与誊录（匿名阅卷） / Anonymous marking | ../history/states/how-the-keju-selected-officials/#ch4 | how-the-keju-selected-officials |
+| 1789 年的面包账：工钱、面包价和剩下的钱 / The bread bill of 1789: wages, the price of a loaf and what was left | ../history/states/what-caused-the-french-revolution/#ch4 | what-caused-the-french-revolution |
 | 比较法：倒推祖先语言 / The comparative method: reconstructing an ancestor | ../language/change/how-languages-change/#ch3 | how-languages-change |
 | 人口—财政模型（图尔钦） / The demographic-fiscal model (Turchin) | ../history/states/why-dynasties-cycle/#ch2 | why-dynasties-cycle |
 | 野草怎么变成庄稼 / The Domestication Syndrome | ../history/economy/why-farming-began/#ch4 | why-farming-began |
@@ -4279,6 +4281,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 减成色：同样的银，更多的钱 / Debasement: More Coins from the Same Silver | ../history/economy/how-money-changed-shape/#ch4 | how-money-changed-shape |
 | 走红里的运气：平行世界的音乐实验 / Luck in hits: the parallel-worlds music experiment | ../society/networks/why-some-things-go-viral/#ch5 | why-some-things-go-viral |
 | 迪韦尔热倾向 / Duverger's tendency | ../society/civics/same-votes-different-winner/#ch2 | same-votes-different-winner |
+| 三级会议：按等级投票还是按人头投票 / The Estates-General: voting by order or by head | ../history/states/what-caused-the-french-revolution/#ch6 | what-caused-the-french-revolution |
 | 假门测试和最小可行产品 / Fake doors and minimum viable products | ../economics/markets/will-anyone-want-it/#ch4 | will-anyone-want-it |
 | 一上学，家里的语言为什么变少 / Heritage language loss after school starts | ../language/change/how-a-home-language-gets-lost/#ch3 | how-a-home-language-gets-lost |
 | 农业的几个起点 / Independent Origins of Agriculture | ../history/economy/why-farming-began/#ch6 | why-farming-began |
@@ -4317,6 +4320,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 工厂电气化与 J 曲线 / Factory electrification and the J-curve | ../history/technology/why-inventions-spread-slowly/#ch7 | why-inventions-spread-slowly |
 | 先开价效应：谁先开口，开多高 / First-offer effect: who opens, and how high | ../society/work/how-negotiation-works/#ch5 | how-negotiation-works |
 | 大分流：英国与江南 / The Great Divergence: Britain and the Yangzi Delta | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch6 | why-the-industrial-revolution-started-in-britain |
+| 1789 年大恐慌：谣言怎样沿路传开 / The Great Fear of 1789: how a rumour travelled by road | ../history/states/what-caused-the-french-revolution/#ch7 | what-caused-the-french-revolution |
 | 劣币驱逐良币（格雷欣法则） / Gresham's Law | ../history/economy/how-money-changed-shape/#ch5 | how-money-changed-shape |
 | 诱导需求与布雷斯悖论 / Induced demand and Braess's paradox | ../society/cities/why-cities-grow/#ch7 | why-cities-grow |
 | 三代人之间，语言丢掉多少 / Language shift across three generations | ../language/change/how-a-home-language-gets-lost/#ch7 | how-a-home-language-gets-lost |
@@ -4358,6 +4362,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 种地的棘轮 / The Farming Ratchet | ../history/economy/why-farming-began/#ch8 | why-farming-began |
 | 鼓励生育的政策效果有多大 / How much pro-natal policies achieve | ../society/population/why-fewer-babies/#ch7 | why-fewer-babies |
 | 从广告主的钱到网站的收入 / From advertiser spend to page income | ../economics/markets/how-online-ads-pay-a-page/#ch7 | how-online-ads-pay-a-page |
+| 革命为什么总是出人意料（库兰） / Why revolutions take everyone by surprise (Kuran) | ../history/states/what-caused-the-french-revolution/#ch8 | what-caused-the-french-revolution |
 | S 形曲线猜不出顶 / An S-curve cannot tell you its ceiling | ../history/technology/why-inventions-spread-slowly/#ch9 | why-inventions-spread-slowly |
 | 黑死病与农奴制：西欧瓦解，东欧加强 / The Black Death and Serfdom: Two Paths | ../history/economy/what-the-black-death-changed/#ch8 | what-the-black-death-changed |
 | 认罪认罚与和解：多数案子怎样结束 / Plea bargains and settlements: how most cases end | ../society/law/how-courts-decide/#ch9 | how-courts-decide |
@@ -4391,6 +4396,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 金本位的自动调节 / Price–Specie Flow and the Classical Gold Standard | ../history/economy/how-money-changed-shape/#ch9 | how-money-changed-shape |
 | 参考类预测：同类的项目最后用了计划的几倍 / Reference class forecasting: how similar projects turned out | ../society/work/why-projects-run-late/#ch9 | why-projects-run-late |
 | 留下、离开与加入 / Religious Switching and Retention | ../society/religion/how-religions-spread/#ch10 | how-religions-spread |
+| 史学家怎样解释法国大革命 / How historians explain the French Revolution | ../history/states/what-caused-the-french-revolution/#ch9 | what-caused-the-french-revolution |
 | 斯穆特—霍利关税法 / The Smoot-Hawley tariff | ../history/economy/what-caused-the-great-depression/#ch9 | what-caused-the-great-depression |
 | 国家兴亡研究的前沿（2026） / The frontier of research on state collapse (2026) | ../history/states/why-dynasties-cycle/#ch10 | why-dynasties-cycle |
 | 策略投票与吉巴德–萨特斯韦特定理 / Strategic voting and the Gibbard–Satterthwaite theorem | ../society/civics/same-votes-different-winner/#ch5 | same-votes-different-winner |
@@ -4405,6 +4411,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 合作研究的前沿（2026） / The frontier of cooperation research (2026) | ../society/cooperation/why-strangers-cooperate/#ch10 | why-strangers-cooperate |
 | 错判率和法院研究的前沿 / Wrongful conviction rates and what is not known | ../society/law/how-courts-decide/#ch11 | how-courts-decide |
 | 前沿：AI 与古文字破译（2026 年 12 月） / Frontier: AI and decipherment (December 2026) | ../language/writing/how-lost-scripts-are-read/#ch10 | how-lost-scripts-are-read |
+| 前沿：用数据重看 1789 / At the frontier: re-reading 1789 with data | ../history/states/what-caused-the-french-revolution/#ch10 | what-caused-the-french-revolution |
 | 大萧条怎么结束：还在争的问题（2026） / What ended the Great Depression: open debates (2026) | ../history/economy/what-caused-the-great-depression/#ch10 | what-caused-the-great-depression |
 | 语言变化的前沿（2026） / The frontier of language change (2026) | ../language/change/how-languages-change/#ch10 | how-languages-change |
 | 等额本息与提前还款 / Loan amortisation and extra payments | ../economics/money/where-money-comes-from/#ch7 | where-money-comes-from |
@@ -4820,7 +4827,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-426 个页面拥有 2050 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+427 个页面拥有 2057 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -8781,6 +8788,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 八股文 / The eight-legged essay | `history/states/how-the-keju-selected-officials/#ch7` |
 | 科举与社会流动之争 / The keju and social mobility debate | `history/states/how-the-keju-selected-officials/#ch9` |
 | 科举研究的前沿（2026） / The frontier of research on the keju (2026) | `history/states/how-the-keju-selected-officials/#ch11` |
+
+### 法国大革命的原因：债务、面包和一张选票 / What Caused the French Revolution? Debt, Bread and How Votes Were Counted
+
+`history/states/what-caused-the-french-revolution/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 旧制度的财政危机：战争借款、利息和加不上去的税 / The Old Regime's fiscal crisis: war loans, interest and blocked taxes | `history/states/what-caused-the-french-revolution/#ch2` |
+| 1789 年的面包账：工钱、面包价和剩下的钱 / The bread bill of 1789: wages, the price of a loaf and what was left | `history/states/what-caused-the-french-revolution/#ch4` |
+| 三级会议：按等级投票还是按人头投票 / The Estates-General: voting by order or by head | `history/states/what-caused-the-french-revolution/#ch6` |
+| 1789 年大恐慌：谣言怎样沿路传开 / The Great Fear of 1789: how a rumour travelled by road | `history/states/what-caused-the-french-revolution/#ch7` |
+| 革命为什么总是出人意料（库兰） / Why revolutions take everyone by surprise (Kuran) | `history/states/what-caused-the-french-revolution/#ch8` |
+| 史学家怎样解释法国大革命 / How historians explain the French Revolution | `history/states/what-caused-the-french-revolution/#ch9` |
+| 前沿：用数据重看 1789 / At the frontier: re-reading 1789 with data | `history/states/what-caused-the-french-revolution/#ch10` |
 
 ### 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle
 

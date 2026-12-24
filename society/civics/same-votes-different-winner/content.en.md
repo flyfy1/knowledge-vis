@@ -92,7 +92,7 @@ In the default setup, B has the most first-place votes (35), because the group i
 
 Notice that the runoff and the instant runoff differ only in whether the field is cut down to two in one step or one candidate at a time. With this group of voters, that single difference changes the winner. {#ch1.after2}
 
-The voters in this model rank purely by distance, everyone tells the truth, and ties are broken alphabetically. Real people weigh issues differently, abstain, and act strategically. The following chapters bring these back one at a time. {#ch1.limit .take}
+The voters in this model rank purely by distance, everyone tells the truth, and ties are broken alphabetically. Real people weigh issues differently, abstain, and act strategically. The following chapters bring these back one at a time. In 1789 the French first quarrelled for weeks over how to count votes; see [[what-caused-the-french-revolution#ch6|What Caused the French Revolution?, chapter 6]]. {#ch1.limit .take}
 :::
 
 ::: strings

@@ -113,6 +113,11 @@
    "anchor": null
   },
   {
+   "from": "ch5.limit",
+   "to": "what-caused-the-french-revolution",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch6.p1",
    "to": "risk-pooling",
    "anchor": null
@@ -232,6 +237,15 @@
     {
      "from": "ch9",
      "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "what-caused-the-french-revolution",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch3"
     }
    ]
   },
