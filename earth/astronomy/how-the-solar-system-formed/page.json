@@ -15,7 +15,7 @@
   ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261224d",
+  "version": "20261224e",
   "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成；日期、质量、温度和年龄在写作时对照过公开来源，清单见 BRIEF.md，其中不少论文只读了摘要；模型数字由页面代码算出并有测试钉住。2026-12-24 由另一个没有参与写作的 Claude Code Agent（claude-opus-5-6）独立评审并修改；还没有天文学家审过。",
