@@ -95,6 +95,19 @@
    ]
   },
   {
+   "from": "why-achilles-catches-the-tortoise",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch9"
+    },
+    {
+     "from": "ch9",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
    "from": "how-the-brain-divides-its-work",
    "links": [
     {

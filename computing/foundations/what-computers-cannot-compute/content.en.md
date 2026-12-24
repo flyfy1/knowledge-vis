@@ -370,7 +370,7 @@ Second, the problem is lopsided. If P does halt on x, run it and sooner or later
 
 Third, what Turing proved in 1936 was an equivalent problem (that no machine can decide whether an arbitrary machine will go on printing digits for ever); the name "halting problem" and today's phrasing came later, usually credited to Martin Davis's textbook of the 1950s. Church proved a similar result with the λ-calculus the same year. Both thereby answered Hilbert's decision problem: no such mechanical method exists.
 
-Because the proof works by contradiction and self-reference, some people find it a word game, as if the trouble came from D being too "devious". But D is not devious: it is built from H with a few extra lines that anyone could write. What is devious is the demand to be right about every program. The next chapter shows that once the halting problem is undecidable, a long list of seemingly unrelated and very practical problems becomes undecidable with it. {.take}
+Because the proof works by contradiction and self-reference, some people find it a word game, as if the trouble came from D being too "devious". But D is not devious: it is built from H with a few extra lines that anyone could write. What is devious is the demand to be right about every program. The next chapter shows that once the halting problem is undecidable, a long list of seemingly unrelated and very practical problems becomes undecidable with it. For how a sentence about itself goes round in a circle, see [[why-achilles-catches-the-tortoise#ch8|Zeno’s Paradox and Other Famous Paradoxes, chapter 8]]. {.take}
 
 ## Consequences: why there is no perfect virus scanner {#ch7}
 

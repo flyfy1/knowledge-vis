@@ -43,7 +43,7 @@ nav1: 1 The ε–δ game
 ::: html step1-1
 :::
 
-This step answers: how can "arbitrarily close" be stated rigorously? The **ε–δ definition**: lim(x→a) f(x) = L means that for every error ε &gt; 0 there is a δ &gt; 0 such that whenever 0 &lt; |x − a| &lt; δ we have |f(x) − L| &lt; ε. In the figure the orange horizontal band is L ± ε (the opponent's demand) and the vertical cyan window is a ± δ (your choice); wherever the curve leaves the band inside the window it is drawn red, meaning that δ fails. The readout checks the whole window and tells you the largest workable δ. {#s1e .explain}
+This step answers: how can "arbitrarily close" be stated rigorously? The **ε–δ definition**: lim(x→a) f(x) = L means that for every error ε &gt; 0 there is a δ &gt; 0 such that whenever 0 &lt; |x − a| &lt; δ we have |f(x) − L| &lt; ε. In the figure the orange horizontal band is L ± ε (the opponent's demand) and the vertical cyan window is a ± δ (your choice); wherever the curve leaves the band inside the window it is drawn red, meaning that δ fails. The readout checks the whole window and tells you the largest workable δ. For why “infinitely many steps” does not mean “never”, see [[why-achilles-catches-the-tortoise#ch2|Zeno’s Paradox and Other Famous Paradoxes, chapter 2]]. {#s1e .explain}
 
 ::: html step1-2
 s1o: Choose f(x) = 3x + 1 and set ε to 0.5: slide δ from large to small and find the threshold where the red part vanishes (it should be ε/3); then try f(x) = x² and 1/x and find their thresholds; press "find the largest δ" to check.

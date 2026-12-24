@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3300 linked page pairs · 2088 covered by an atlas edge · 14 with no concept on one side · **1198 to do**.
+3316 linked page pairs · 2101 covered by an atlas edge · 14 with no concept on one side · **1201 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -1543,6 +1543,10 @@ anchor; a link to the page top has no anchor).
 ## RSA 公钥加密 · 乘起来容易，拆开来难 / RSA Public-Key Encryption · Easy to Multiply, Hard to Split → 除法与余数 · 分不完的那一点 / Division & Remainders · What Is Left Over
 
 - `rsa-encryption#step5` → `division-remainder#step3`
+
+## 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains → 芝诺悖论错在哪里，忒修斯之船还是原来那艘吗 / Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained
+
+- `sequences-series#step3` → `why-achilles-catches-the-tortoise#ch2`: ? → zeno-dichotomy-achilles
 
 ## 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains → 找规律：怎样找出规律、算出第 n 个（图解和例题） / Number Patterns: How to Find the Rule and the nth Term
 
@@ -4280,6 +4284,14 @@ anchor; a link to the page top has no anchor).
 ## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 价格可以离谱多久 / How Long Can a Price Stay Wrong?
 
 - `how-science-decides#ch8` → `why-markets-go-mad#ch5`: ? → information-cascade-herding
+
+## 芝诺悖论错在哪里，忒修斯之船还是原来那艘吗 / Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained → 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually
+
+- `why-achilles-catches-the-tortoise#ch1` → `relativity#step6`
+
+## 芝诺悖论错在哪里，忒修斯之船还是原来那艘吗 / Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained → 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains
+
+- `why-achilles-catches-the-tortoise#ch2` → `sequences-series#step3`: zeno-dichotomy-achilles → ?
 
 ## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 磁铁 · 铁屑显出看不见的线 / Magnets · Iron Filings Reveal Unseen Lines
 

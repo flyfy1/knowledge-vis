@@ -5970,6 +5970,21 @@
       "path": "engineering/ships/why-ships-float/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-achilles-catches-the-tortoise": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-achilles-catches-the-tortoise-20261224",
+      "kind": "original",
+      "sourceRevision": "973afd8add3cf00dccef754ff45c59d5dd3aa669",
+      "previousSourceRevision": "973afd8add3cf00dccef754ff45c59d5dd3aa669",
+      "scope": {
+        "zh": "整篇长文从零编写：悖论是什么意思？；芝诺悖论：阿喀琉斯为什么追得上乌龟？；一尺之棰，日取其半，为什么万世不竭？；级数求和解决芝诺悖论了吗？；飞矢不动：一瞬间有没有速度？；沙堆悖论：一堆沙少了哪一粒就不是堆了？；忒修斯之船：木板全换过了，还是原来那艘吗？；“这句话是假的”：说谎者悖论怎么解？；解决一个悖论要付什么代价？；前沿：哪些问题还开着？（2026 年 12 月）；遇到一个悖论，先查哪四样？",
+        "en": "Whole essay written from scratch: What is a paradox?; Zeno’s paradox explained: why does Achilles catch the tortoise?; Halve a stick every day: why does it never run out?; Does an infinite series solve Zeno’s paradox?; Zeno’s arrow: is there speed at an instant?; The sorites paradox: which grain ends the heap?; The Ship of Theseus: is it still the same ship?; “This sentence is false”: can the liar paradox be solved?; What does it cost to solve a paradox?; What is still unsolved? (December 2026); How do you find the flaw in a paradox?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "philosophy/reasoning/why-achilles-catches-the-tortoise/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

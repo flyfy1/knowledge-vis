@@ -25,7 +25,7 @@ var STR = {
     s0t: "平均速度不够用：它答的是「一段」，不是「此刻」",
     nav0: "0 平均速度",
     s0k: "第 0 步 · 平均速度不够用",
-    s0e: "一辆车沿直线跑，位移随时间是 s = t²（t 秒时走了 t² 米）。平均速度你早会算：一段位移除以这段时间。可教练问的是另一件事——「<b>第 1 秒这一刻</b>，它到底有多快？」先拖时刻探针看它每一刻在哪，再点下面三个区间：右端从 3 秒一路收到 1.5 秒，看平均速度怎么变。",
+    s0e: "一辆车沿直线跑，位移随时间是 s = t²（t 秒时走了 t² 米）。平均速度你早会算：一段位移除以这段时间。可教练问的是另一件事——「<b>第 1 秒这一刻</b>，它到底有多快？」先拖时刻探针看它每一刻在哪，再点下面三个区间：右端从 3 秒一路收到 1.5 秒，看平均速度怎么变。一瞬间里没有动，为什么还能有速度，见<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch5\">《芝诺悖论错在哪里》第 5 章</a>。",
     s0play: "播放 ▶",
     s0tLab: "时刻探针 t（秒）",
     s0intLab: "选一段区间，算它的平均速度：",
@@ -135,9 +135,10 @@ var STR = {
     "site.bl.13": "<a href=\"../taylor-series/\">泰勒级数（泰勒展开）：公式、常用展开式与误差</a>：<a href=\"../taylor-series/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../taylor-series/#step9\">该课第 9 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.14": "<a href=\"../the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：→ <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.15": "<a href=\"../what-is-eulers-number/\">自然常数 e 是怎么来的：从复利到欧拉公式</a>：<a href=\"../what-is-eulers-number/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.16": "<a href=\"../../../physics/electromagnetism/electromagnetic-induction/\">电磁感应 · 磁通量一变，电压就来</a>：<a href=\"../../../physics/electromagnetism/electromagnetic-induction/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.17": "<a href=\"../../../physics/mechanics/newton-laws/\">牛顿运动定律 · F = ma 是调出来的</a>：<a href=\"../../../physics/mechanics/newton-laws/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.18": "<a href=\"../../../physics/mechanics/velocity-vt/\">v-t 图像怎么看？斜率是加速度，面积是位移</a>：<a href=\"../../../physics/mechanics/velocity-vt/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.16": "<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/\">芝诺悖论错在哪里，忒修斯之船还是原来那艘吗</a>：<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch5\">该文第 5 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.17": "<a href=\"../../../physics/electromagnetism/electromagnetic-induction/\">电磁感应 · 磁通量一变，电压就来</a>：<a href=\"../../../physics/electromagnetism/electromagnetic-induction/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.18": "<a href=\"../../../physics/mechanics/newton-laws/\">牛顿运动定律 · F = ma 是调出来的</a>：<a href=\"../../../physics/mechanics/newton-laws/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.19": "<a href=\"../../../physics/mechanics/velocity-vt/\">v-t 图像怎么看？斜率是加速度，面积是位移</a>：<a href=\"../../../physics/mechanics/velocity-vt/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     docTitle: "The Derivative · Squeezing an Interval into a Point — One Interaction per Step",
@@ -154,7 +155,7 @@ var STR = {
     s0t: "Average velocity is not enough: it answers for an interval, not for an instant",
     nav0: "0 Average velocity",
     s0k: "Step 0 · Average velocity is not enough",
-    s0e: "A car moves along a line with displacement s = t² (after t seconds it has gone t² metres). Average velocity is easy: displacement over a stretch divided by the time that stretch took. But the coach asks something else — “<b>at the instant t = 1 s</b>, exactly how fast is it?” Drag the time probe to see where it is at each moment, then try the three intervals: the right end pulls in from 3 s to 1.5 s — watch what the average velocity does.",
+    s0e: "A car moves along a line with displacement s = t² (after t seconds it has gone t² metres). Average velocity is easy: displacement over a stretch divided by the time that stretch took. But the coach asks something else — “<b>at the instant t = 1 s</b>, exactly how fast is it?” Drag the time probe to see where it is at each moment, then try the three intervals: the right end pulls in from 3 s to 1.5 s — watch what the average velocity does. For how something can have a speed at an instant in which it does not move, see <a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch5\">Zeno’s Paradox and Other Famous Paradoxes, chapter 5</a>.",
     s0play: "Play ▶",
     s0tLab: "Time probe t (seconds)",
     s0intLab: "Pick an interval and compute its average velocity:",
@@ -264,9 +265,10 @@ var STR = {
     "site.bl.13": "<a href=\"../taylor-series/\">Taylor Series Formula: Examples, Common Series and Error</a>: <a href=\"../taylor-series/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../taylor-series/#step9\">its step 9</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.14": "<a href=\"../the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: → <a href=\"#step2\">this page step 2</a>",
     "site.bl.15": "<a href=\"../what-is-eulers-number/\">What Is Euler's Number (e)? From Compound Interest to Euler's Identity</a>: <a href=\"../what-is-eulers-number/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.16": "<a href=\"../../../physics/electromagnetism/electromagnetic-induction/\">Electromagnetic Induction · Change the Flux, Get a Voltage</a>: <a href=\"../../../physics/electromagnetism/electromagnetic-induction/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.17": "<a href=\"../../../physics/mechanics/newton-laws/\">Newton’s Laws of Motion · F = ma, Tuned by Hand</a>: <a href=\"../../../physics/mechanics/newton-laws/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.18": "<a href=\"../../../physics/mechanics/velocity-vt/\">Velocity–Time Graph: Slope, Area, Distance and Examples</a>: <a href=\"../../../physics/mechanics/velocity-vt/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.16": "<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/\">Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained</a>: <a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch5\">its chapter 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.17": "<a href=\"../../../physics/electromagnetism/electromagnetic-induction/\">Electromagnetic Induction · Change the Flux, Get a Voltage</a>: <a href=\"../../../physics/electromagnetism/electromagnetic-induction/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.18": "<a href=\"../../../physics/mechanics/newton-laws/\">Newton’s Laws of Motion · F = ma, Tuned by Hand</a>: <a href=\"../../../physics/mechanics/newton-laws/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.19": "<a href=\"../../../physics/mechanics/velocity-vt/\">Velocity–Time Graph: Slope, Area, Distance and Examples</a>: <a href=\"../../../physics/mechanics/velocity-vt/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 function t(key, params){

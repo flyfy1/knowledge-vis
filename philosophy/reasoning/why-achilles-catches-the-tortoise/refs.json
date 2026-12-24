@@ -63,15 +63,65 @@
    "anchor": "ch9"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-computers-cannot-compute",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "sequences-series",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "derivative",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "limits-epsilon",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-arguments-work",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-science-decides",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
  "related": [
-  "sequences-series",
-  "limits-epsilon",
-  "how-arguments-work",
   "what-blood-pressure-means",
-  "what-consciousness-is",
-  "what-computers-cannot-compute",
-  "how-science-decides"
+  "what-consciousness-is"
  ],
  "bindings": [
   "ch2.T",

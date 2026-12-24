@@ -53,6 +53,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch7.limit",
+   "to": "why-achilles-catches-the-tortoise",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch8.p2",
    "to": "bayes-updating",
    "anchor": "step3"
@@ -158,6 +163,15 @@
     {
      "from": "ch8",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-achilles-catches-the-tortoise",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch3"
     }
    ]
   },

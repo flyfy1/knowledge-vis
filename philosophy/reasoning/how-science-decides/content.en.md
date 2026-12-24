@@ -409,7 +409,7 @@ When a claim makes you suspicious, look for these signs:
 
 One sign alone settles nothing, and serious research is sometimes guilty of one. Several together are a warning.
 
-Not being science does not make something worthless. Ethics, mathematics and literature do not rest on experiments, and they do not pretend to. The list is only for claims that say they have scientific evidence. Why people come to believe things that do not hold up is not covered here. [[why-we-believe-wrong-things#ch1|Another essay, on confirmation bias and the Dunning–Kruger effect]], is about that. For what is at stake when more than a hundred researchers call a theory of consciousness pseudoscience, see [[what-consciousness-is#ch7|What Is Consciousness?, chapter 7]]. {.take}
+Not being science does not make something worthless. Ethics, mathematics and literature do not rest on experiments, and they do not pretend to. The list is only for claims that say they have scientific evidence. Why people come to believe things that do not hold up is not covered here. [[why-we-believe-wrong-things#ch1|Another essay, on confirmation bias and the Dunning–Kruger effect]], is about that. For what is at stake when more than a hundred researchers call a theory of consciousness pseudoscience, see [[what-consciousness-is#ch7|What Is Consciousness?, chapter 7]]. For how to use a word that has no sharp edge, see [[why-achilles-catches-the-tortoise#ch6|Zeno’s Paradox and Other Famous Paradoxes, chapter 6]]. {.take}
 
 ## Does scientific consensus count as evidence? {#ch8}
 

@@ -141,6 +141,15 @@
    ]
   },
   {
+   "from": "why-achilles-catches-the-tortoise",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
    "from": "how-fluids-flow",
    "links": [
     {

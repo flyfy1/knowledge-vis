@@ -33,6 +33,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch6.limit",
+   "to": "why-achilles-catches-the-tortoise",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch9.p6",
    "to": "what-quantum-computers-do",
    "anchor": "ch8"
@@ -45,6 +50,15 @@
     {
      "from": "ch10",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-achilles-catches-the-tortoise",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch6"
     }
    ]
   }

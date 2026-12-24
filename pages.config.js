@@ -437,6 +437,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-dark-matter-is",
   "how-lost-scripts-are-read",
   "why-ships-float",
+  "why-achilles-catches-the-tortoise",
   "scarcity-moves"
 ];
 
@@ -3307,6 +3308,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "可证伪性是说，一个说法得讲清什么结果会证明它错了。从波普尔讲到库恩和拉卡托斯，用水星、1919 年日食、大陆漂移的真实历史，看科学怎样在理论之间做选择，又怎样和伪科学分开。", en: "Falsifiability means a claim must say what would prove it wrong. From Popper to Kuhn, with real cases, see how science picks theories and how it differs from pseudoscience." },
     tags: [{ zh: "科学哲学", en: "Philosophy of Science" }, { zh: "科学史", en: "History of Science" }, { zh: "证据", en: "Evidence" }, { zh: "长文", en: "Long-form Essay" }],
     category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/how-science-decides/", created: "2026-12-23"
+  },
+  {
+    slug: "why-achilles-catches-the-tortoise",
+    title: { zh: "芝诺悖论错在哪里，忒修斯之船还是原来那艘吗", en: "Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained" },
+    desc: { zh: "阿喀琉斯为什么追得上乌龟？飞矢为什么会动？一堆沙、忒修斯之船和“这句话是假的”又该怎么解？动手拆开五个著名悖论，看每种解法放弃了什么，也看哪些至今没有定论。", en: "Zeno’s paradox explained, with the Ship of Theseus, the sorites paradox and the liar: choose which claim to give up, and see what each solution costs." },
+    tags: [{ zh: "悖论", en: "Paradoxes" }, { zh: "哲学", en: "Philosophy" }, { zh: "逻辑", en: "Logic" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/why-achilles-catches-the-tortoise/", created: "2026-12-24"
   },
   {
     slug: "what-travels-through-empty-space",

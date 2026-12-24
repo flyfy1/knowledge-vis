@@ -442,12 +442,14 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Philosophy & Reasoning",
   "site.crumb.sub": "Reasoning",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../computing/foundations/what-computers-cannot-compute/\">What Computing Is, and What Can Never Be Computed</a>: <a href=\"../../../computing/foundations/what-computers-cannot-compute/#ch6\">its chapter 6</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.2": "<a href=\"../../../math/algebra/sequences-series/\">Sequences & Series · Stacked Bricks and Chessboard Grains</a>: <a href=\"../../../math/algebra/sequences-series/#step3\">its step 3</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.3": "<a href=\"../../../math/calculus/derivative/\">The Derivative · Squeezing the Average into the Instant</a>: <a href=\"../../../math/calculus/derivative/#step0\">its step 0</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.4": "<a href=\"../../../math/calculus/limits-epsilon/\">Limits and ε–δ · Name How Close, and I Can Get That Close</a>: <a href=\"../../../math/calculus/limits-epsilon/#step1\">its step 1</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.5": "<a href=\"../how-arguments-work/\">Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself</a>: <a href=\"../how-arguments-work/#ch8\">its chapter 8</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.6": "<a href=\"../how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>: <a href=\"../how-science-decides/#ch7\">its chapter 7</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/sequences-series/\">Sequences & Series · Stacked Bricks and Chessboard Grains</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/limits-epsilon/\">Limits and ε–δ · Name How Close, and I Can Get That Close</a>",
-  "site.rel.3": "<a href=\"../how-arguments-work/\">Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself</a>",
-  "site.rel.4": "<a href=\"../../../health/body/what-blood-pressure-means/\">What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained</a>",
-  "site.rel.5": "<a href=\"../../mind/what-consciousness-is/\">What Is Consciousness? The Hard Problem, the Main Theories, and AI</a>",
-  "site.rel.6": "<a href=\"../../../computing/foundations/what-computers-cannot-compute/\">What Computing Is, and What Can Never Be Computed</a>",
-  "site.rel.7": "<a href=\"../how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>"
+  "site.rel.1": "<a href=\"../../../health/body/what-blood-pressure-means/\">What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained</a>",
+  "site.rel.2": "<a href=\"../../mind/what-consciousness-is/\">What Is Consciousness? The Hard Problem, the Main Theories, and AI</a>"
 };

@@ -24,7 +24,7 @@ nav0: 0 Average velocity
 
 Step 0 · Average velocity is not enough {#s0k .step-kicker i18n=text}
 
-A car moves along a line with displacement s = t² (after t seconds it has gone t² metres). Average velocity is easy: displacement over a stretch divided by the time that stretch took. But the coach asks something else — “<b>at the instant t = 1 s</b>, exactly how fast is it?” Drag the time probe to see where it is at each moment, then try the three intervals: the right end pulls in from 3 s to 1.5 s — watch what the average velocity does. {#s0e .explain}
+A car moves along a line with displacement s = t² (after t seconds it has gone t² metres). Average velocity is easy: displacement over a stretch divided by the time that stretch took. But the coach asks something else — “<b>at the instant t = 1 s</b>, exactly how fast is it?” Drag the time probe to see where it is at each moment, then try the three intervals: the right end pulls in from 3 s to 1.5 s — watch what the average velocity does. For how something can have a speed at an instant in which it does not move, see [[why-achilles-catches-the-tortoise#ch5|Zeno’s Paradox and Other Famous Paradoxes, chapter 5]]. {#s0e .explain}
 
 ::: html step0-1
 s0play: Play ▶

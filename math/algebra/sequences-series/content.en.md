@@ -94,7 +94,7 @@ s3step: "STEP 3 · "
 s3k: Can infinitely many terms add up?
 :::
 
-This step asks: what happens when a geometric sequence is added for ever? The sum of the first n terms is **Sₙ = a₁(1 − rⁿ)/(1 − r)** (r ≠ 1). When |r| &lt; 1, rⁿ keeps shrinking and Sₙ approaches a₁/(1 − r), called the **limit** (green dashes); when |r| ≥ 1, Sₙ approaches no number and is said to **diverge**. The bars are the partial sums Sₙ at each step (a₁ = 1). At r = 1/2 the sum 1 + 1/2 + 1/4 + … creeps up to 2. **What to do:** drag r: the closer |r| is to 1 the slower the convergence; for negative r the bars leap above and below the limit as they approach; beyond 1 they shoot up. Increase the number of terms n and watch whether the gap (last item in the readout) shrinks. {#s3e .explain}
+This step asks: what happens when a geometric sequence is added for ever? The sum of the first n terms is **Sₙ = a₁(1 − rⁿ)/(1 − r)** (r ≠ 1). When |r| &lt; 1, rⁿ keeps shrinking and Sₙ approaches a₁/(1 − r), called the **limit** (green dashes); when |r| ≥ 1, Sₙ approaches no number and is said to **diverge**. The bars are the partial sums Sₙ at each step (a₁ = 1). At r = 1/2 the sum 1 + 1/2 + 1/4 + … creeps up to 2. **What to do:** drag r: the closer |r| is to 1 the slower the convergence; for negative r the bars leap above and below the limit as they approach; beyond 1 they shoot up. Increase the number of terms n and watch whether the gap (last item in the readout) shrinks. Achilles catching the tortoise is this same sum; see [[why-achilles-catches-the-tortoise#ch2|Zeno’s Paradox and Other Famous Paradoxes, chapter 2]]. {#s3e .explain}
 
 ::: html step3-2
 s3cv: Partial sums Sₙ of a geometric sequence (cyan bars) and the limit (green dashes)

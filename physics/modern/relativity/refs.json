@@ -53,6 +53,15 @@
    ]
   },
   {
+   "from": "why-achilles-catches-the-tortoise",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step6"
+    }
+   ]
+  },
+  {
    "from": "magnetic-force",
    "links": [
     {

@@ -1881,6 +1881,15 @@ const SHIPS = 'engineering/ships/why-ships-float/';
 chapters.push(
   ['自由液面', 'free surface effect', SHIPS + '#ch6'],
 );
+// why-achilles-catches-the-tortoise (2026-12-24, philosophy/reasoning).
+const ZENO = 'philosophy/reasoning/why-achilles-catches-the-tortoise/';
+chapters.push(
+  ['芝诺悖论', 'zeno\'s paradox', ZENO + '#ch2'],
+  ['超任务', 'supertask', ZENO + '#ch4'],
+  ['沙堆悖论', 'sorites paradox', ZENO + '#ch6'],
+  ['忒修斯之船', 'ship of theseus', ZENO + '#ch7'],
+  ['说谎者悖论', 'liar paradox', ZENO + '#ch8'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2112,6 +2121,11 @@ for (const q of ['古文字是怎么破译的', 'how were hieroglyphs deciphered
 for (const q of ['船为什么不会沉', 'why do ships float', '船为什么能浮起来']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === SHIPS, `"${q}" opens the page ${SHIPS} itself (got ${hit && hit.href})`);
+}
+// why-achilles-catches-the-tortoise: the question of the whole page opens the page itself.
+for (const q of ['什么是悖论', 'what is a paradox', '一尺之棰', 'famous paradoxes explained']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === ZENO, `"${q}" opens the page ${ZENO} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

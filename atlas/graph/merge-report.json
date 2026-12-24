@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2039,
-    "edges": 3529,
+    "nodes": 2046,
+    "edges": 3541,
     "trails": 14,
     "questions": 124,
-    "fragments": 395
+    "fragments": 396
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -20827,6 +20827,117 @@
       ]
     },
     {
+      "concept": "zeno-dichotomy-achilles",
+      "page": "sequences-series",
+      "taughtBy": [
+        "sequences-series"
+      ]
+    },
+    {
+      "concept": "zeno-dichotomy-achilles",
+      "page": "limits-epsilon",
+      "taughtBy": [
+        "limit-epsilon-delta"
+      ]
+    },
+    {
+      "concept": "supertask",
+      "page": "sequences-series",
+      "taughtBy": [
+        "sequences-series"
+      ]
+    },
+    {
+      "concept": "sorites-vagueness",
+      "page": "how-arguments-work",
+      "taughtBy": [
+        "valid-vs-sound-argument",
+        "conditional-reasoning-forms",
+        "syllogism-venn-check",
+        "informal-fallacies",
+        "steelman-straw-man",
+        "slippery-slope-probability",
+        "argumentation-frontier"
+      ]
+    },
+    {
+      "concept": "sorites-vagueness",
+      "page": "what-blood-pressure-means",
+      "taughtBy": [
+        "systolic-diastolic-waveform",
+        "arterial-stiffness-windkessel",
+        "blood-pressure-regulation",
+        "atherosclerosis-plaque-rupture",
+        "white-coat-masked-hypertension",
+        "blood-pressure-thresholds-trials",
+        "cardiovascular-frontier"
+      ]
+    },
+    {
+      "concept": "identity-over-time",
+      "page": "what-consciousness-is",
+      "taughtBy": [
+        "hard-problem-of-consciousness",
+        "neural-correlates-of-consciousness",
+        "global-workspace-ignition",
+        "integrated-information",
+        "mind-body-positions",
+        "machine-consciousness-question",
+        "consciousness-frontier"
+      ]
+    },
+    {
+      "concept": "liar-self-reference",
+      "page": "what-computers-cannot-compute",
+      "taughtBy": [
+        "turing-machine",
+        "universal-turing-machine",
+        "diagonal-argument",
+        "halting-problem",
+        "rice-theorem-undecidability",
+        "computability-frontier-2026"
+      ]
+    },
+    {
+      "concept": "paradox-resolution-cost",
+      "page": "how-arguments-work",
+      "taughtBy": [
+        "valid-vs-sound-argument",
+        "conditional-reasoning-forms",
+        "syllogism-venn-check",
+        "informal-fallacies",
+        "steelman-straw-man",
+        "slippery-slope-probability",
+        "argumentation-frontier"
+      ]
+    },
+    {
+      "concept": "paradox-resolution-cost",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
+      "concept": "paradox-frontier",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
       "concept": "confinement-kinetic-energy",
       "page": "quantum-basics",
       "taughtBy": [
@@ -26297,16 +26408,16 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4300353,
+  "sizeBytes": 4313164,
   "questionsBytes": 173006,
-  "combinedBytes": 4473359,
-  "indexBytes": 80780,
+  "combinedBytes": 4486170,
+  "indexBytes": 81017,
   "chunkBytes": {
     "math.nodes": 76353,
-    "math.edges": 224237,
+    "math.edges": 225133,
     "math.questions": 36438,
     "waves.nodes": 105453,
-    "waves.edges": 203482,
+    "waves.edges": 203907,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
     "circuits.edges": 94951,
@@ -26314,20 +26425,20 @@
     "systems.nodes": 51817,
     "systems.edges": 148899,
     "systems.questions": 21577,
-    "measurement.nodes": 71873,
-    "measurement.edges": 272787,
+    "measurement.nodes": 77307,
+    "measurement.edges": 278105,
     "measurement.questions": 30126,
     "matter.nodes": 93708,
     "matter.edges": 111720,
     "matter.questions": 7898,
     "life.nodes": 196973,
-    "life.edges": 195237,
+    "life.edges": 195689,
     "life.questions": 2806,
     "earth.nodes": 86484,
     "earth.edges": 128656,
     "earth.questions": 6822,
     "computing.nodes": 515786,
-    "computing.edges": 491548,
+    "computing.edges": 491989,
     "computing.questions": 2766,
     "society.nodes": 431096,
     "society.edges": 589294,
@@ -26340,7 +26451,7 @@
     "titles.zh.waves": 4187,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2205,
-    "titles.zh.measurement": 3536,
+    "titles.zh.measurement": 3822,
     "titles.zh.matter": 4475,
     "titles.zh.life": 9941,
     "titles.zh.earth": 3802,
@@ -26351,7 +26462,7 @@
     "titles.en.waves": 5105,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2711,
-    "titles.en.measurement": 4034,
+    "titles.en.measurement": 4379,
     "titles.en.matter": 5410,
     "titles.en.life": 12038,
     "titles.en.earth": 4582,
@@ -26364,7 +26475,7 @@
     "titles.zh.waves": 4187,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2205,
-    "titles.zh.measurement": 3536,
+    "titles.zh.measurement": 3822,
     "titles.zh.matter": 4475,
     "titles.zh.life": 9941,
     "titles.zh.earth": 3802,
@@ -26375,7 +26486,7 @@
     "titles.en.waves": 5105,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2711,
-    "titles.en.measurement": 4034,
+    "titles.en.measurement": 4379,
     "titles.en.matter": 5410,
     "titles.en.life": 12038,
     "titles.en.earth": 4582,
@@ -26387,5 +26498,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 108235
+  "upfrontBytes": 108472
 }
