@@ -107,11 +107,13 @@ const STR={
     "site.bl.6": "<a href=\"../../../chemistry/reactions/activation-energy/\">活化能是什么？定义、能量图与阿伦尼乌斯公式计算</a>：<a href=\"../../../chemistry/reactions/activation-energy/#step3\">该课第 3 步</a>",
     "site.bl.7": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch7\">该文第 7 章</a>",
     "site.bl.8": "<a href=\"../../../food/cooking/how-bread-rises/\">面团是怎么变成面包和馒头的</a>：<a href=\"../../../food/cooking/how-bread-rises/#ch4\">该文第 4 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.9": "<a href=\"../../../food/drinks/how-coffee-and-tea-extract/\">咖啡和茶是怎么泡出味道的</a>：<a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch7\">该文第 7 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.10": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
-    "site.bl.11": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch2\">该文第 2 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
-    "site.bl.12": "<a href=\"../../../health/medicine/how-drugs-work/\">药是怎么起作用的</a>：→ <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../health/medicine/how-drugs-work/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.13": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch5\">该文第 5 章</a>"
+    "site.bl.9": "<a href=\"../../../food/cooking/how-cheese-is-made/\">奶酪是怎么做的，为什么有的会拉丝</a>：<a href=\"../../../food/cooking/how-cheese-is-made/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.10": "<a href=\"../../../food/cooking/why-onions-make-you-cry/\">切洋葱为什么会流泪，苹果切开为什么会变黄</a>：<a href=\"../../../food/cooking/why-onions-make-you-cry/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../food/cooking/why-onions-make-you-cry/#ch8\">该文第 8 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.11": "<a href=\"../../../food/drinks/how-coffee-and-tea-extract/\">咖啡和茶是怎么泡出味道的</a>：<a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch7\">该文第 7 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.12": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
+    "site.bl.13": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch2\">该文第 2 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
+    "site.bl.14": "<a href=\"../../../health/medicine/how-drugs-work/\">药是怎么起作用的</a>：→ <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../health/medicine/how-drugs-work/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.15": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch5\">该文第 5 章</a>"
   },
   en: {
     docTitle: "Enzymes: How They Work, What Affects Them, Enzyme Units",
@@ -220,11 +222,13 @@ const STR={
     "site.bl.6": "<a href=\"../../../chemistry/reactions/activation-energy/\">Activation Energy: Definition, Diagram and Arrhenius Equation</a>: <a href=\"../../../chemistry/reactions/activation-energy/#step3\">its step 3</a>",
     "site.bl.7": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch7\">its chapter 7</a>",
     "site.bl.8": "<a href=\"../../../food/cooking/how-bread-rises/\">How Dough Becomes Bread</a>: <a href=\"../../../food/cooking/how-bread-rises/#ch4\">its chapter 4</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.9": "<a href=\"../../../food/drinks/how-coffee-and-tea-extract/\">How Coffee and Tea Give Up Their Flavour</a>: <a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch7\">its chapter 7</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.10": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
-    "site.bl.11": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch2\">its chapter 2</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
-    "site.bl.12": "<a href=\"../../../health/medicine/how-drugs-work/\">How Drugs Work</a>: → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../health/medicine/how-drugs-work/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.13": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch5\">its chapter 5</a>"
+    "site.bl.9": "<a href=\"../../../food/cooking/how-cheese-is-made/\">How Is Cheese Made, and Why Does It Melt?</a>: <a href=\"../../../food/cooking/how-cheese-is-made/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.10": "<a href=\"../../../food/cooking/why-onions-make-you-cry/\">Why Do Onions Make You Cry and Apples Turn Brown?</a>: <a href=\"../../../food/cooking/why-onions-make-you-cry/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../food/cooking/why-onions-make-you-cry/#ch8\">its chapter 8</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.11": "<a href=\"../../../food/drinks/how-coffee-and-tea-extract/\">How Coffee and Tea Give Up Their Flavour</a>: <a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch7\">its chapter 7</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.12": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
+    "site.bl.13": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch2\">its chapter 2</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
+    "site.bl.14": "<a href=\"../../../health/medicine/how-drugs-work/\">How Drugs Work</a>: → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../health/medicine/how-drugs-work/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.15": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch5\">its chapter 5</a>"
   }
 };
 

@@ -21,9 +21,11 @@ Probability Distributions · Randomness Has a Shape
 Regression & Correlation
 Regression to the mean
 Titration curves and indicators
+Trolley problem variations: switch, loop, trapdoor, push
 Valid vs sound arguments: truth is about statements, validity about the link
 Variance
 Achilles and the tortoise: infinitely many steps, finite time
+Act and rule consequentialism
 Why divide by n − 1: Bessel's correction
 Four conditional inferences: two valid, two invalid
 How the news reached you: does the host know?
@@ -35,6 +37,7 @@ Auxiliary hypotheses: when a prediction fails, what is wrong?
 Bertrand’s box paradox
 The 68–95–99.7 rule and Chebyshev's inequality
 Global workspace, ignition and its rivals
+Means or side effect: double effect and never merely using people
 The sorites paradox and vagueness: three theories
 Survivorship bias
 Testing a syllogism with a Venn diagram
@@ -42,6 +45,7 @@ The boy or girl paradox
 The Ship of Theseus: the same thing after change?
 Common logical fallacies, and when they are not mistakes
 Integrated information theory and Φ
+What people choose: surveys of moral intuitions
 Many comparisons
 Standard deviation vs standard error
 Simplicity: fitting the past is not predicting the future
@@ -52,8 +56,10 @@ The mind–body problem: physicalism, dualism, panpsychism, illusionism
 Paradigm shift: Kuhn and Lakatos
 Simpson's paradox and confounding
 Straw man and steelman
+Are thought experiments any use?
 Base-rate neglect
 The demarcation problem: science vs pseudoscience
+Frontier: who writes the rules for machines (December 2026)
 The law of truly large numbers: why coincidences are common
 Are animals or AI conscious? The criteria and why they disagree
 What solving a paradox costs

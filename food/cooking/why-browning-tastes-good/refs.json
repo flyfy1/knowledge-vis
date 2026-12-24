@@ -8,6 +8,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch1.p4",
+   "to": "why-onions-make-you-cry",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch1.limit",
    "to": "why-chocolate-turns-white",
    "anchor": "ch2"
@@ -63,6 +68,15 @@
    ]
   },
   {
+   "from": "how-cheese-is-made",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "why-chocolate-turns-white",
    "links": [
     {
@@ -72,7 +86,7 @@
    ]
   },
   {
-   "from": "how-coffee-and-tea-extract",
+   "from": "why-onions-make-you-cry",
    "links": [
     {
      "from": "ch7",

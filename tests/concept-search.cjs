@@ -2124,6 +2124,56 @@ chapters.push(
   ['平行宇宙时间旅行', 'parallel worlds time travel', TIMETRAVEL + '#ch8'],
   ['因果循环', 'bootstrap paradox', TIMETRAVEL + '#ch10'],
 );
+// what-is-the-trolley-problem (2026-12-24, philosophy/ethics).
+const TROLLEY = 'philosophy/ethics/what-is-the-trolley-problem/';
+chapters.push(
+  ['功利主义', 'utilitarianism', TROLLEY + '#ch2'],
+  ['义务论', 'deontology', TROLLEY + '#ch3'],
+  ['天桥难题', 'trolley problem variations', TROLLEY + '#ch4'],
+  ['道德机器实验', 'moral intuitions', TROLLEY + '#ch5'],
+  ['思想实验', 'thought experiment', TROLLEY + '#ch9'],
+  ['自动驾驶伦理', 'self-driving car ethics', TROLLEY + '#ch10'],
+);
+// how-paint-colours-mix (2026-12-24, arts/colour).
+const PAINT = 'arts/colour/how-paint-colours-mix/';
+chapters.push(
+  ['黄色加蓝色为什么等于绿色', 'Kubelka-Munk theory', PAINT + '#ch2'],
+  ['紫色怎么调', 'what colors make purple', PAINT + '#ch3'],
+  ['棕色怎么调', 'what colors make brown', PAINT + '#ch4'],
+  ['着色力', 'tinting strength', PAINT + '#ch6'],
+  ['颜料三原色', 'are red yellow and blue the primary colors', PAINT + '#ch8'],
+  ['遮盖力', 'glazing in painting', PAINT + '#ch9'],
+);
+// why-popcorn-pops (2026-12-24, food/cooking).
+const POPCORN = 'food/cooking/why-popcorn-pops/';
+chapters.push(
+  ['爆米花多少度爆开', 'what temperature does popcorn pop', POPCORN + '#ch3'],
+  ['淀粉膨化', 'puffed starch', POPCORN + '#ch4'],
+  ['玉米粒爆不开', 'why do some popcorn kernels not pop', POPCORN + '#ch6'],
+  ['爆米花玉米含水量', 'popcorn moisture content', POPCORN + '#ch7'],
+  ['最早的爆米花', 'popcorn in space', POPCORN + '#ch10'],
+);
+// why-onions-make-you-cry (2026-12-24, food/cooking).
+const ONION = 'food/cooking/why-onions-make-you-cry/';
+chapters.push(
+  ['大蒜为什么拍碎才香', 'why crush garlic', ONION + '#ch2'],
+  ['洋葱催泪因子', 'lachrymatory factor', ONION + '#ch3'],
+  ['切洋葱用快刀', 'sharp knife onions', ONION + '#ch5'],
+  ['切洋葱不流泪的方法', 'how to cut onions without crying', ONION + '#ch6'],
+  ['酶促褐变', 'enzymatic browning', ONION + '#ch7'],
+  ['苹果怎么不变黄', 'how to keep apples from turning brown', ONION + '#ch8'],
+  ['不流泪的洋葱', 'tearless onion', ONION + '#ch10'],
+);
+// how-cheese-is-made (2026-12-24, food/cooking).
+const CHEESE = 'food/cooking/how-cheese-is-made/';
+chapters.push(
+  ['酪蛋白胶束', 'what is casein', CHEESE + '#ch1'],
+  ['凝乳酶', 'what is rennet', CHEESE + '#ch2'],
+  ['奶酪出品率', 'how much milk to make cheese', CHEESE + '#ch4'],
+  ['马苏里拉为什么会拉丝', 'why does mozzarella stretch', CHEESE + '#ch5'],
+  ['奶酪为什么有洞', 'why does cheese have holes', CHEESE + '#ch7'],
+  ['植物奶酪为什么不拉丝', 'animal-free cheese', CHEESE + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2495,6 +2545,31 @@ for (const q of ['动物有语言吗', 'do animals have language']) {
 for (const q of ['时间旅行可能吗', 'is time travel possible', '时间旅行在物理学上可能吗', 'time travel paradoxes']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === TIMETRAVEL, `"${q}" opens the page ${TIMETRAVEL} itself (got ${hit && hit.href})`);
+}
+// what-is-the-trolley-problem: the question of the whole page opens the page itself.
+for (const q of ['电车难题', 'trolley problem', '电车难题是什么', 'what is the trolley problem']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === TROLLEY, `"${q}" opens the page ${TROLLEY} itself (got ${hit && hit.href})`);
+}
+// how-paint-colours-mix: the question of the whole page opens the page itself.
+for (const q of ['颜料混合的原理', 'how paint colours mix']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === PAINT, `"${q}" opens the page ${PAINT} itself (got ${hit && hit.href})`);
+}
+// why-popcorn-pops: the question of the whole page opens the page itself.
+for (const q of ['爆米花为什么会爆', 'why does popcorn pop', 'how does popcorn work']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === POPCORN, `"${q}" opens the page ${POPCORN} itself (got ${hit && hit.href})`);
+}
+// why-onions-make-you-cry: the question of the whole page opens the page itself.
+for (const q of ['切洋葱为什么会流泪', 'why do onions make you cry']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === ONION, `"${q}" opens the page ${ONION} itself (got ${hit && hit.href})`);
+}
+// how-cheese-is-made: the question of the whole page opens the page itself.
+for (const q of ['奶酪是怎么做的', 'how is cheese made']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === CHEESE, `"${q}" opens the page ${CHEESE} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

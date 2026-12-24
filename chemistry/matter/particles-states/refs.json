@@ -120,6 +120,15 @@
    ]
   },
   {
+   "from": "why-popcorn-pops",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step4"
+    }
+   ]
+  },
+  {
    "from": "simple-circuits",
    "links": [
     {

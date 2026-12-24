@@ -29,8 +29,8 @@
   },
   {
    "from": "ch7.p1",
-   "to": "why-browning-tastes-good",
-   "anchor": "ch1"
+   "to": "why-onions-make-you-cry",
+   "anchor": "ch7"
   },
   {
    "from": "ch7.p1",
@@ -97,6 +97,15 @@
     {
      "from": "ch2",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-onions-make-you-cry",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch7"
     }
    ]
   },

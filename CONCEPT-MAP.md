@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2235 个概念 · 3833 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2267 个概念 · 3885 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2822,6 +2822,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 泛音与音色 / Harmonics and timbre | ../arts/music/why-notes-sound-good-together/#ch1 | why-notes-sound-good-together |
 | 琴身怎样把弦的振动变成声音 / How a body turns string vibration into sound | ../arts/music/how-instruments-make-sound/#ch2 | how-instruments-make-sound |
 | 叠加与干涉 / Superposition & interference | ../physics/waves/interference/#step1 | interference#step1 |
+| 颜料混合的库贝尔卡–蒙克理论 / Kubelka–Munk theory of paint mixing | ../arts/colour/how-paint-colours-mix/#ch2 | how-paint-colours-mix |
 | 转动惯量的物理意义 / Moment of inertia | ../physics/mechanics/why-things-keep-spinning/#ch2 | why-things-keep-spinning |
 | 净力与牛顿第二定律 / Net force & Newton’s second law | https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law | — |
 | 牛顿运动定律 / Newton’s Laws of Motion | ../physics/mechanics/newton-laws/#step2 | newton-laws#step2 |
@@ -2844,6 +2845,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 连贯剪辑与切的种类 / Continuity editing and types of cuts | ../arts/film/how-film-editing-works/#ch3 | how-film-editing-works |
 | 下落是自己的钟走得最多的路 / Free fall as the path of most own time | ../physics/modern/how-gravity-bends-time/#ch5 | how-gravity-bends-time |
 | 隐变量：每个粒子自带的纸条 / Hidden variables: the note each particle might carry | ../physics/modern/what-entanglement-is/#ch4 | what-entanglement-is |
+| 紫色怎么调：要偏蓝的红 / Mixing purple: it takes a bluish red | ../arts/colour/how-paint-colours-mix/#ch3 | how-paint-colours-mix |
 | 能密铺的五边形：15 个家族 / Pentagons that tile: 15 families | ../arts/visual/which-shapes-tile-a-floor/#ch3 | which-shapes-tile-a-floor |
 | 拨弦与绕圈算法 / Plucked strings and the Karplus–Strong loop | ../arts/music/how-instruments-make-sound/#ch3 | how-instruments-make-sound |
 | 瑞利散射的 1/λ⁴ 定律 / Rayleigh's 1/λ⁴ law | ../physics/optics/why-the-sky-is-blue/#ch2 | why-the-sky-is-blue |
@@ -2854,6 +2856,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 180 度轴线 / The 180-degree rule | ../arts/film/how-film-editing-works/#ch4 | how-film-editing-works |
 | 拍与粗糙度 / Beats and roughness | ../arts/music/why-notes-sound-good-together/#ch3 | why-notes-sound-good-together |
 | 贝尔定理 / Bell’s theorem | ../physics/modern/what-entanglement-is/#ch5 | what-entanglement-is |
+| 棕色是暗下去的橙色 / Brown is dark orange | ../arts/colour/how-paint-colours-mix/#ch4 | how-paint-colours-mix |
 | 祖父悖论 / The grandfather paradox | ../physics/modern/is-time-travel-possible/#ch6 | is-time-travel-possible |
 | 泊肃叶定律：流量与半径的四次方 / Poiseuille's law: flow and the fourth power of radius | ../physics/mechanics/how-fluids-flow/#ch5 | how-fluids-flow |
 | 一点、两点、三点透视：同一种投影 / One-, two- and three-point perspective: one projection | ../arts/visual/how-perspective-works/#ch3 | how-perspective-works |
@@ -2877,6 +2880,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 滚动：圈和盘谁先到底 / Rolling without slipping: ring against disc | ../physics/mechanics/why-things-keep-spinning/#ch5 | why-things-keep-spinning |
 | 自洽的历史与不动点 / Self-consistent histories and fixed points | ../physics/modern/is-time-travel-possible/#ch7 | is-time-travel-possible |
 | 摇摆比与微小时间差 / Swing ratio and microtiming | ../arts/music/why-rhythm-moves-us/#ch6 | why-rhythm-moves-us |
+| 着色力与加白加黑的色偏 / Tinting strength | ../arts/colour/how-paint-colours-mix/#ch6 | how-paint-colours-mix |
 | 为什么天不是紫的：眼睛的三种视锥 / Why the sky isn't violet: the eye's three cones | ../physics/optics/why-the-sky-is-blue/#ch4 | why-the-sky-is-blue |
 | 拜耳滤镜、去马赛克与白平衡 / Bayer filter, demosaicing and white balance | ../arts/visual/how-a-camera-makes-a-picture/#ch8 | how-a-camera-makes-a-picture |
 | 焦距不改变透视，距离才改变：滑动变焦 / Distance, not focal length, sets perspective: the dolly zoom | ../arts/visual/how-perspective-works/#ch6 | how-perspective-works |
@@ -2887,6 +2891,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 光线偏折的两半 / The two halves of light bending | ../physics/modern/how-gravity-bends-time/#ch8 | how-gravity-bends-time |
 | 蒙太奇与库里肖夫效应 / Montage and the Kuleshov effect | ../arts/film/how-film-editing-works/#ch8 | how-film-editing-works |
 | 开管与闭管 / Open and closed pipes | ../arts/music/how-instruments-make-sound/#ch6 | how-instruments-make-sound |
+| 三种颜料能调出多少颜色 / How far three paints reach | ../arts/colour/how-paint-colours-mix/#ch8 | how-paint-colours-mix |
 | 彭罗斯密铺 / Penrose tilings | ../arts/visual/which-shapes-tile-a-floor/#ch7 | which-shapes-tile-a-floor |
 | 跟拍子：预测与误差修正 / Tapping in time: prediction and error correction | ../arts/music/why-rhythm-moves-us/#ch7 | why-rhythm-moves-us |
 | 落日为什么是红的：大气质量 / Why sunsets are red: air mass | ../physics/optics/why-the-sky-is-blue/#ch5 | why-the-sky-is-blue |
@@ -2901,6 +2906,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 纠缠的用处：密钥与隐形传态 / Using entanglement: keys and teleportation | ../physics/modern/what-entanglement-is/#ch10 | what-entanglement-is |
 | 水星多转的 43 角秒 / Mercury’s extra 43 arcseconds | ../physics/modern/how-gravity-bends-time/#ch9 | how-gravity-bends-time |
 | 各地怎么数拍子 / How traditions count beats | ../arts/music/why-rhythm-moves-us/#ch10 | why-rhythm-moves-us |
+| 颜料的遮盖力与罩染 / Hiding power and glazes | ../arts/colour/how-paint-colours-mix/#ch9 | how-paint-colours-mix |
 | 五度相生律与毕达哥拉斯音差 / Pythagorean tuning and the comma | ../arts/music/why-notes-sound-good-together/#ch6 | why-notes-sound-good-together |
 | 准晶体与伊斯兰几何花纹 / Quasicrystals and girih patterns | ../arts/visual/which-shapes-tile-a-floor/#ch8 | which-shapes-tile-a-floor |
 | 大小恒常、透视错觉与歪像 / Size constancy, perspective illusions and anamorphosis | ../arts/visual/how-perspective-works/#ch9 | how-perspective-works |
@@ -2912,6 +2918,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 剪辑的前沿 / Open questions about film editing | ../arts/film/how-film-editing-works/#ch10 | how-film-editing-works |
 | 广义相对论的边界（2026） / The limits of general relativity (2026) | ../physics/modern/how-gravity-bends-time/#ch11 | how-gravity-bends-time |
 | 米氏散射：云为什么是白的 / Mie scattering: why clouds are white | ../physics/optics/why-the-sky-is-blue/#ch7 | why-the-sky-is-blue |
+| 混色研究的前沿 / Open questions about mixing paint | ../arts/colour/how-paint-colours-mix/#ch10 | how-paint-colours-mix |
 | 照片还是不是记录：规则与前沿（2026） / When is a photo still a record: rules and the frontier (2026) | ../arts/visual/how-a-camera-makes-a-picture/#ch10 | how-a-camera-makes-a-picture |
 | 从图片倒推三维：前沿（2026） / From pictures back to three dimensions: the frontier (2026) | ../arts/visual/how-perspective-works/#ch10 | how-perspective-works |
 | 颜料色与结构色：吸收，还是干涉 / Pigment and structural colour: absorption or interference | ../arts/colour/what-colour-is/#ch7 | what-colour-is |
@@ -3128,9 +3135,11 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 回归与相关 / Regression & Correlation | ../probability/statistics/regression-correlation/#step1 | regression-correlation#step1 |
 | 均值回归 / Regression to the mean | ../probability/everyday/numbers-lie/#c1 | numbers-lie |
 | 滴定曲线与指示剂 / Titration curves and indicators | ../chemistry/solutions/titration-curves/#step2 | titration-curves#step2 |
+| 电车难题的几个版本：岔道、环形轨道、活板门、推人 / Trolley problem variations: switch, loop, trapdoor, push | ../philosophy/ethics/what-is-the-trolley-problem/#ch4 | what-is-the-trolley-problem |
 | 有效与可靠：真的是句子，有效的是关系 / Valid vs sound arguments: truth is about statements, validity about the link | ../philosophy/reasoning/how-arguments-work/#ch2 | how-arguments-work |
 | 方差 / Variance | ../probability/statistics/what-standard-deviation-means/#ch4 | what-standard-deviation-means, central-limit-theorem#step3 |
 | 阿喀琉斯与乌龟：无穷多步，有限的时间 / Achilles and the tortoise: infinitely many steps, finite time | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch2 | why-achilles-catches-the-tortoise |
+| 行为结果主义和规则结果主义 / Act and rule consequentialism | ../philosophy/ethics/what-is-the-trolley-problem/#ch2 | what-is-the-trolley-problem |
 | 为什么除以 n−1：贝塞尔校正 / Why divide by n − 1: Bessel's correction | ../probability/statistics/what-standard-deviation-means/#ch5 | what-standard-deviation-means |
 | “如果……那么”的四种推理：两种有效，两种无效 / Four conditional inferences: two valid, two invalid | ../philosophy/reasoning/how-arguments-work/#ch3 | how-arguments-work |
 | 消息是怎么来的：主持人知不知道 / How the news reached you: does the host know? | ../probability/basics/why-probability-fools-us/#ch2 | why-probability-fools-us |
@@ -3142,6 +3151,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 伯特兰箱子悖论 / Bertrand’s box paradox | ../probability/basics/why-probability-fools-us/#ch4 | why-probability-fools-us |
 | 68–95–99.7 法则和切比雪夫不等式 / The 68–95–99.7 rule and Chebyshev's inequality | ../probability/statistics/what-standard-deviation-means/#ch6 | what-standard-deviation-means |
 | 全局工作空间与点燃，以及和它竞争的理论 / Global workspace, ignition and its rivals | ../philosophy/mind/what-consciousness-is/#ch6 | what-consciousness-is |
+| 手段还是附带结果：双重效应和“不把人当工具” / Means or side effect: double effect and never merely using people | ../philosophy/ethics/what-is-the-trolley-problem/#ch3 | what-is-the-trolley-problem |
 | 沙堆悖论与模糊：三种理论 / The sorites paradox and vagueness: three theories | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch6 | why-achilles-catches-the-tortoise |
 | 幸存者偏差 / Survivorship bias | ../probability/everyday/numbers-lie/#c3 | numbers-lie |
 | 用三个圆圈检查三段论 / Testing a syllogism with a Venn diagram | ../philosophy/reasoning/how-arguments-work/#ch4 | how-arguments-work |
@@ -3149,6 +3159,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 忒修斯之船：变了以后还是同一个吗 / The Ship of Theseus: the same thing after change? | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch7 | why-achilles-catches-the-tortoise |
 | 常见逻辑谬误，以及什么时候不算错 / Common logical fallacies, and when they are not mistakes | ../philosophy/reasoning/how-arguments-work/#ch6 | how-arguments-work |
 | 整合信息理论与 Φ / Integrated information theory and Φ | ../philosophy/mind/what-consciousness-is/#ch7 | what-consciousness-is |
+| 人们实际上怎么选：道德直觉的调查和实验 / What people choose: surveys of moral intuitions | ../philosophy/ethics/what-is-the-trolley-problem/#ch5 | what-is-the-trolley-problem |
 | 多重比较 / Many comparisons | ../probability/everyday/numbers-lie/#c4 | numbers-lie |
 | 标准差和标准误的区别 / Standard deviation vs standard error | ../probability/statistics/what-standard-deviation-means/#ch8 | what-standard-deviation-means |
 | 简单性：贴合过去不等于猜中将来 / Simplicity: fitting the past is not predicting the future | ../philosophy/reasoning/how-science-decides/#ch5 | how-science-decides |
@@ -3159,8 +3170,10 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 范式转移：库恩和拉卡托斯 / Paradigm shift: Kuhn and Lakatos | ../philosophy/reasoning/how-science-decides/#ch6 | how-science-decides |
 | 辛普森悖论与混杂因素 / Simpson's paradox and confounding | ../probability/everyday/numbers-lie/#c5 | numbers-lie |
 | 稻草人与把对方说强 / Straw man and steelman | ../philosophy/reasoning/how-arguments-work/#ch7 | how-arguments-work |
+| 思想实验有没有用 / Are thought experiments any use? | ../philosophy/ethics/what-is-the-trolley-problem/#ch9 | what-is-the-trolley-problem |
 | 忽视基础比率 / Base-rate neglect | ../probability/everyday/numbers-lie/#c6 | numbers-lie |
 | 划界问题：科学和伪科学怎么区分 / The demarcation problem: science vs pseudoscience | ../philosophy/reasoning/how-science-decides/#ch7 | how-science-decides |
+| 前沿：谁来给机器定规则（2026 年 12 月） / Frontier: who writes the rules for machines (December 2026) | ../philosophy/ethics/what-is-the-trolley-problem/#ch10 | what-is-the-trolley-problem |
 | 极大数定律：巧合为什么常见 / The law of truly large numbers: why coincidences are common | ../probability/basics/why-probability-fools-us/#ch8 | why-probability-fools-us |
 | 动物和人工智能有没有意识：用什么标准判断 / Are animals or AI conscious? The criteria and why they disagree | ../philosophy/mind/what-consciousness-is/#ch11 | what-consciousness-is |
 | 解决一个悖论的代价 / What solving a paradox costs | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch9 | why-achilles-catches-the-tortoise |
@@ -3220,15 +3233,18 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | pH 标度 / The pH scale | ../chemistry/solutions/ph-scale/#step1 | ph-scale#step1 |
 | 缓冲溶液与缓冲容量 / Buffer solutions & buffer capacity | ../chemistry/solutions/buffer-capacity/#step1 | buffer-capacity#step1 |
 | 辣椒素和 TRPV1：烫的假警报 / Capsaicin and TRPV1: a false heat alarm | ../food/flavor/why-spicy-is-not-a-taste/#ch2 | why-spicy-is-not-a-taste |
+| 酪蛋白胶束：牛奶里的带毛小球 / Casein micelles: the hairy balls in milk | ../food/cooking/how-cheese-is-made/#ch1 | how-cheese-is-made |
 | 可可脂的六种晶型 / The six crystal forms of cocoa butter | ../food/cooking/why-chocolate-turns-white/#ch3 | why-chocolate-turns-white |
 | 萃取率和浓度：一杯咖啡的两个数 / Extraction yield and strength: the two numbers of a cup | ../food/drinks/how-coffee-and-tea-extract/#ch1 | how-coffee-and-tea-extract |
 | 反应速率与碰撞理论 / Reaction rates & collision theory | ../chemistry/reactions/reaction-rates/#step0 | reaction-rates#step0 |
 | 厚一倍，时间四倍：热扩散时间 L²/α / Twice as thick, four times as long: the diffusion time L²/α | ../food/cooking/why-cooking-times-vary/#ch2 | why-cooking-times-vary |
 | 乳液怎样散掉：上浮、抱团、合并 / How emulsions break: creaming, clumping, merging | ../food/cooking/why-oil-and-water-dont-mix/#ch1 | why-oil-and-water-dont-mix |
 | 化学平衡 · 动态平衡与勒夏特列原理 / Chemical equilibrium · dynamic balance and Le Chatelier | ../chemistry/reactions/chemical-equilibrium/#step1 | chemical-equilibrium#step1 |
+| 酶和原料分开放：切开才反应 / Enzyme and raw material kept apart until the cell is cut | ../food/cooking/why-onions-make-you-cry/#ch2 | why-onions-make-you-cry |
 | 面筋：兜住气的网 / Gluten: the net that holds the gas | ../food/cooking/how-bread-rises/#ch2 | how-bread-rises |
 | 美拉德反应与焦糖化：厨房里的两条褐变路线 / Maillard vs caramelisation: two browning routes | ../food/cooking/why-browning-tastes-good/#ch1 | why-browning-tastes-good |
 | 聚合：小分子连成长短不一的链 / Polymerisation: small molecules joined into chains of uneven length | ../chemistry/matter/what-plastic-is/#ch2 | what-plastic-is |
+| 爆米花的原理：玉米壳是一口小高压锅 / How popcorn works: the hull as a pressure vessel | ../food/cooking/why-popcorn-pops/#ch2 | why-popcorn-pops |
 | 蛋白质切成氨基酸才有味道 / Protein has to be cut into amino acids before you taste it | ../food/flavor/why-fermented-tofu-tastes-good/#ch1 | why-fermented-tofu-tastes-good |
 | 酱油的三段：制曲、酱醪、加热 / Soy sauce in three stages: koji, moromi, heating | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch1 | how-soy-sauce-gets-its-flavor |
 | 弱酸电离平衡 · Ka / Weak-acid equilibrium · Ka | ../chemistry/solutions/acid-base-equilibrium/#step1 | acid-base-equilibrium#step1 |
@@ -3239,44 +3255,59 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 塑料的玻璃化转变和结晶 / Glass transition and crystals in plastics | ../chemistry/matter/what-plastic-is/#ch4 | what-plastic-is |
 | 疏水的代价：小分子付熵，大界面付能量 / The cost of oil in water: entropy when small, energy when large | ../food/cooking/why-oil-and-water-dont-mix/#ch2 | why-oil-and-water-dont-mix |
 | 制曲：先养一批酶 / Koji: growing a batch of enzymes | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch2 | how-soy-sauce-gets-its-flavor |
+| 洋葱的催泪因子 / The onion's tear-making molecule | ../food/cooking/why-onions-make-you-cry/#ch3 | why-onions-make-you-cry |
+| 爆米花多少度爆开 / What temperature does popcorn pop at | ../food/cooking/why-popcorn-pops/#ch3 | why-popcorn-pops |
 | 鸡蛋和肉：蛋白质在几度凝固 / Eggs and meat: the temperatures at which proteins set | ../food/cooking/why-cooking-times-vary/#ch3 | why-cooking-times-vary |
+| 凝乳酶和酸：牛奶怎样凝住 / Rennet and acid: how milk sets | ../food/cooking/how-cheese-is-made/#ch2 | how-cheese-is-made |
 | 花椒的麻 / The tingle of Sichuan pepper | ../food/flavor/why-spicy-is-not-a-taste/#ch3 | why-spicy-is-not-a-taste |
 | 100 °C 水墙：表面先干才开始上色 / The 100 °C water wall: dry first, brown second | ../food/cooking/why-browning-tastes-good/#ch3 | why-browning-tastes-good |
 | 酸碱度与小苏打：解放游离氨基 / pH and baking soda: freeing reactive amines | ../food/cooking/why-browning-tastes-good/#ch5 | why-browning-tastes-good |
+| 多少奶做一斤奶酪 / How much milk makes a kilo of cheese | ../food/cooking/how-cheese-is-made/#ch4 | how-cheese-is-made |
 | 胶原变明胶：炖肉为什么要几个小时 / Collagen into gelatin: why a braise takes hours | ../food/cooking/why-cooking-times-vary/#ch4 | why-cooking-times-vary |
+| 切洋葱时喷出的小滴：快刀、慢切 / Droplet spray from cutting: sharp knife, slow cut | ../food/cooking/why-onions-make-you-cry/#ch5 | why-onions-make-you-cry |
 | 油滴的表面积与界面张力 / Droplet surface area and interfacial tension | ../food/cooking/why-oil-and-water-dont-mix/#ch3 | why-oil-and-water-dont-mix |
 | 意式咖啡的通道效应 / Channelling in espresso | ../food/drinks/how-coffee-and-tea-extract/#ch5 | how-coffee-and-tea-extract |
 | 油霜：可可脂跑到表面重新结晶 / Fat bloom: cocoa butter that set again at the surface | ../food/cooking/why-chocolate-turns-white/#ch7 | why-chocolate-turns-white |
 | 瓶底三角里的塑料编号 / The recycling numbers on plastic | ../chemistry/matter/what-plastic-is/#ch6 | what-plastic-is |
 | 史高维尔辣度单位 / The Scoville scale | ../food/flavor/why-spicy-is-not-a-taste/#ch4 | why-spicy-is-not-a-taste |
 | 为什么酱油要加小麦 / Why soy sauce uses wheat | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch3 | how-soy-sauce-gets-its-flavor |
+| 淀粉泡沫：硬粒怎样变成白花 / Starch foam: from hard kernel to white flake | ../food/cooking/why-popcorn-pops/#ch4 | why-popcorn-pops |
 | 鲜味与鲜味相乘 / Umami and umami synergy | ../food/flavor/why-fermented-tofu-tastes-good/#ch3 | why-fermented-tofu-tastes-good |
 | 酵母发面：糖变成气 / How yeast makes dough rise | ../food/cooking/how-bread-rises/#ch4 | how-bread-rises |
 | 香气窗口：为什么火太大反而没那么香 / The aroma window: why too much heat burns aroma | ../food/cooking/why-browning-tastes-good/#ch6 | why-browning-tastes-good |
 | 辣感随浓度的对数增长 / Burn grows with the log of the dose | ../food/flavor/why-spicy-is-not-a-taste/#ch5 | why-spicy-is-not-a-taste |
 | 离火以后还在熟：余温和静置 / Still cooking off the heat: carry-over and resting | ../food/cooking/why-cooking-times-vary/#ch6 | why-cooking-times-vary |
+| 奶酪为什么会拉丝：钙和酸度 / Why cheese melts and stretches: calcium and acidity | ../food/cooking/how-cheese-is-made/#ch5 | how-cheese-is-made |
 | 乳化剂：油滴外面的膜 / Emulsifiers: the film around a drop | ../food/cooking/why-oil-and-water-dont-mix/#ch4 | why-oil-and-water-dont-mix |
 | 盐水里的接力：乳酸菌和酵母 / The relay in brine: lactic bacteria then yeast | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch4 | how-soy-sauce-gets-its-flavor |
+| 切洋葱不流泪的方法：哪些有人试过 / How to cut onions without crying: which tips were tried | ../food/cooking/why-onions-make-you-cry/#ch6 | why-onions-make-you-cry |
 | 塑料能留多久，“450 年”从哪来 / How long plastic lasts, and where 450 years comes from | ../chemistry/matter/what-plastic-is/#ch7 | what-plastic-is |
 | 盐、水分活度和谁能活 / Salt, water activity and what can grow | ../food/flavor/why-fermented-tofu-tastes-good/#ch4 | why-fermented-tofu-tastes-good |
 | 六大茶类：差在哪一步 / The six types of tea, by deciding step | ../food/drinks/how-coffee-and-tea-extract/#ch7 | how-coffee-and-tea-extract |
 | 酸面种：酵母和乳酸菌谁长得快 / Sourdough: the balance of yeast and lactic bacteria | ../food/cooking/how-bread-rises/#ch6 | how-bread-rises |
 | 糖霜和露点：巧克力出冰箱为什么要先回温 / Sugar bloom and the dew point: why to warm chocolate before unwrapping | ../food/cooking/why-chocolate-turns-white/#ch11 | why-chocolate-turns-white |
+| 为什么有的玉米爆不开 / Why some kernels never pop | ../food/cooking/why-popcorn-pops/#ch6 | why-popcorn-pops |
 | 吃辣的敏化和脱敏 / Building tolerance to spicy food | ../food/flavor/why-spicy-is-not-a-taste/#ch7 | why-spicy-is-not-a-taste |
+| 瑞士奶酪的洞从哪里来 / Why Swiss cheese has holes | ../food/cooking/how-cheese-is-made/#ch7 | how-cheese-is-made |
 | 巧克力遇水结块 / Why water makes chocolate seize | ../food/cooking/why-chocolate-turns-white/#ch9 | why-chocolate-turns-white |
 | 蛋黄酱为什么会散，怎么救 / Why mayonnaise splits, and how to fix it | ../food/cooking/why-oil-and-water-dont-mix/#ch6 | why-oil-and-water-dont-mix |
 | 微塑料：怎么量，有没有害 / Microplastics: how they are measured and whether they do harm | ../chemistry/matter/what-plastic-is/#ch9 | what-plastic-is |
 | 气味活度值：闻到的不是最多的 / Odour activity value: what you smell is not what is most abundant | ../food/flavor/why-fermented-tofu-tastes-good/#ch5 | why-fermented-tofu-tastes-good |
 | 炉内膨胀：进炉后的最后一胀 / Oven spring | ../food/cooking/how-bread-rises/#ch7 | how-bread-rises |
+| 酶促褐变：苹果为什么变黄 / Enzymatic browning: why cut apples turn brown | ../food/cooking/why-onions-make-you-cry/#ch7 | why-onions-make-you-cry |
+| 爆米花玉米的含水量 / Popcorn moisture: too dry, too wet | ../food/cooking/why-popcorn-pops/#ch7 | why-popcorn-pops |
 | “锁住肉汁”是错的；先煎还是后煎 / Searing does not seal in juices; reverse searing | ../food/cooking/why-browning-tastes-good/#ch7 | why-browning-tastes-good |
 | 酱油为什么是黑的 / Why soy sauce is brown | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch5 | how-soy-sauce-gets-its-flavor |
 | 茶为什么会涩 / Why tea is astringent | ../food/drinks/how-coffee-and-tea-extract/#ch8 | how-coffee-and-tea-extract |
 | 杀菌是温度乘时间：D 值和 z 值 / Killing bacteria is temperature times time: D and z values | ../food/cooking/why-cooking-times-vary/#ch9 | why-cooking-times-vary |
+| 维生素 C 拖时间，酸和盐减速 / Vitamin C buys time; acid and salt slow the enzyme | ../food/cooking/why-onions-make-you-cry/#ch8 | why-onions-make-you-cry |
 | 褐变研究的前沿：天冬酰胺酶、脉冲电场与视觉控温 / The frontier of browning science: asparaginase, PEF and vision control | ../food/cooking/why-browning-tastes-good/#ch10 | why-browning-tastes-good |
 | 咖啡因：一杯有多少，留多久 / Caffeine: how much is in a cup and how long it stays | ../food/drinks/how-coffee-and-tea-extract/#ch9 | how-coffee-and-tea-extract |
 | 松花蛋：碱渗进蛋里 / Century egg: alkali soaking into an egg | ../food/flavor/why-fermented-tofu-tastes-good/#ch6 | why-fermented-tofu-tastes-good |
+| 不用牛的奶酪和没弄清的问题 / Cheese without cows, and open questions | ../food/cooking/how-cheese-is-made/#ch10 | how-cheese-is-made |
 | 不用调温的巧克力：前沿 / Chocolate without tempering: the frontier | ../food/cooking/why-chocolate-turns-white/#ch10 | why-chocolate-turns-white |
 | 烹饪物理的前沿：周期加热、射频烤箱和会预测的温度计 / The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers | ../food/cooking/why-cooking-times-vary/#ch10 | why-cooking-times-vary |
+| 爆米花还没弄清的问题 / Open questions about popcorn | ../food/cooking/why-popcorn-pops/#ch10 | why-popcorn-pops |
 | 回收的逐圈损失和降级回收 / Recycling losses and downcycling | ../chemistry/matter/what-plastic-is/#ch10 | what-plastic-is |
 | 肥皂与胶束 / Soap and micelles | ../food/cooking/why-oil-and-water-dont-mix/#ch7 | why-oil-and-water-dont-mix |
 | 酱油的香从哪来 / Where soy sauce aroma comes from | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch6 | how-soy-sauce-gets-its-flavor |
@@ -3285,6 +3316,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 氨基酸态氮：瓶子上的数字 / Amino-acid nitrogen: the number on the bottle | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch7 | how-soy-sauce-gets-its-flavor |
 | 面包科学的前沿与争议 / Open questions in bread science | ../food/cooking/how-bread-rises/#ch10 | how-bread-rises |
 | 咖啡和茶的前沿与争议 / Open questions about coffee and tea | ../food/drinks/how-coffee-and-tea-extract/#ch10 | how-coffee-and-tea-extract |
+| 不辣眼的洋葱、不变黄的苹果：前沿 / Tearless onions and non-browning apples: the frontier | ../food/cooking/why-onions-make-you-cry/#ch10 | why-onions-make-you-cry |
 | 乳液与疏水作用的前沿 / Open questions about oil and water | ../food/cooking/why-oil-and-water-dont-mix/#ch10 | why-oil-and-water-dont-mix |
 | 发酵食物是同一个原理吗 / Do fermented foods work by the same principle? | ../food/flavor/why-fermented-tofu-tastes-good/#ch7 | why-fermented-tofu-tastes-good |
 | 塑料的前沿：可降解塑料和酶法回收（2026） / The frontier of plastics: biodegradable plastics and enzyme recycling (2026) | ../chemistry/matter/what-plastic-is/#ch11 | what-plastic-is |
@@ -5002,7 +5034,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-452 个页面拥有 2232 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+457 个页面拥有 2264 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -7369,6 +7401,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 利率与债券价格 · 利率升，债价跌 / Interest rates & bond prices · rates up, prices down | `investment/rates/interest-rates-bonds/#step3` |
 
+### 什么颜色加什么颜色等于紫色、棕色？ / What Colors Make Brown or Purple?
+
+`arts/colour/how-paint-colours-mix/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 颜料混合的库贝尔卡–蒙克理论 / Kubelka–Munk theory of paint mixing | `arts/colour/how-paint-colours-mix/#ch2` |
+| 紫色怎么调：要偏蓝的红 / Mixing purple: it takes a bluish red | `arts/colour/how-paint-colours-mix/#ch3` |
+| 棕色是暗下去的橙色 / Brown is dark orange | `arts/colour/how-paint-colours-mix/#ch4` |
+| 着色力与加白加黑的色偏 / Tinting strength | `arts/colour/how-paint-colours-mix/#ch6` |
+| 三种颜料能调出多少颜色 / How far three paints reach | `arts/colour/how-paint-colours-mix/#ch8` |
+| 颜料的遮盖力与罩染 / Hiding power and glazes | `arts/colour/how-paint-colours-mix/#ch9` |
+| 混色研究的前沿 / Open questions about mixing paint | `arts/colour/how-paint-colours-mix/#ch10` |
+
 ### 颜色到底是什么 / What Colour Is
 
 `arts/colour/what-colour-is/` · essay
@@ -8919,6 +8965,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 淀粉糊化与面包定型、回生 / Starch gelatinisation, crumb setting and staling | `food/cooking/how-bread-rises/#ch8` |
 | 面包科学的前沿与争议 / Open questions in bread science | `food/cooking/how-bread-rises/#ch10` |
 
+### 奶酪是怎么做的，为什么有的会拉丝 / How Is Cheese Made, and Why Does It Melt?
+
+`food/cooking/how-cheese-is-made/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 酪蛋白胶束：牛奶里的带毛小球 / Casein micelles: the hairy balls in milk | `food/cooking/how-cheese-is-made/#ch1` |
+| 凝乳酶和酸：牛奶怎样凝住 / Rennet and acid: how milk sets | `food/cooking/how-cheese-is-made/#ch2` |
+| 多少奶做一斤奶酪 / How much milk makes a kilo of cheese | `food/cooking/how-cheese-is-made/#ch4` |
+| 奶酪为什么会拉丝：钙和酸度 / Why cheese melts and stretches: calcium and acidity | `food/cooking/how-cheese-is-made/#ch5` |
+| 瑞士奶酪的洞从哪里来 / Why Swiss cheese has holes | `food/cooking/how-cheese-is-made/#ch7` |
+| 不用牛的奶酪和没弄清的问题 / Cheese without cows, and open questions | `food/cooking/how-cheese-is-made/#ch10` |
+
 ### 为什么煎过烤过的更香 / Why Browned Food Tastes Better
 
 `food/cooking/why-browning-tastes-good/` · essay
@@ -8971,6 +9030,33 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 蛋黄酱为什么会散，怎么救 / Why mayonnaise splits, and how to fix it | `food/cooking/why-oil-and-water-dont-mix/#ch6` |
 | 肥皂与胶束 / Soap and micelles | `food/cooking/why-oil-and-water-dont-mix/#ch7` |
 | 乳液与疏水作用的前沿 / Open questions about oil and water | `food/cooking/why-oil-and-water-dont-mix/#ch10` |
+
+### 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown?
+
+`food/cooking/why-onions-make-you-cry/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 酶和原料分开放：切开才反应 / Enzyme and raw material kept apart until the cell is cut | `food/cooking/why-onions-make-you-cry/#ch2` |
+| 洋葱的催泪因子 / The onion's tear-making molecule | `food/cooking/why-onions-make-you-cry/#ch3` |
+| 切洋葱时喷出的小滴：快刀、慢切 / Droplet spray from cutting: sharp knife, slow cut | `food/cooking/why-onions-make-you-cry/#ch5` |
+| 切洋葱不流泪的方法：哪些有人试过 / How to cut onions without crying: which tips were tried | `food/cooking/why-onions-make-you-cry/#ch6` |
+| 酶促褐变：苹果为什么变黄 / Enzymatic browning: why cut apples turn brown | `food/cooking/why-onions-make-you-cry/#ch7` |
+| 维生素 C 拖时间，酸和盐减速 / Vitamin C buys time; acid and salt slow the enzyme | `food/cooking/why-onions-make-you-cry/#ch8` |
+| 不辣眼的洋葱、不变黄的苹果：前沿 / Tearless onions and non-browning apples: the frontier | `food/cooking/why-onions-make-you-cry/#ch10` |
+
+### 爆米花为什么会爆开：一粒玉米里的高压锅 / Why Does Popcorn Pop? A Pressure Cooker in Every Kernel
+
+`food/cooking/why-popcorn-pops/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 爆米花的原理：玉米壳是一口小高压锅 / How popcorn works: the hull as a pressure vessel | `food/cooking/why-popcorn-pops/#ch2` |
+| 爆米花多少度爆开 / What temperature does popcorn pop at | `food/cooking/why-popcorn-pops/#ch3` |
+| 淀粉泡沫：硬粒怎样变成白花 / Starch foam: from hard kernel to white flake | `food/cooking/why-popcorn-pops/#ch4` |
+| 为什么有的玉米爆不开 / Why some kernels never pop | `food/cooking/why-popcorn-pops/#ch6` |
+| 爆米花玉米的含水量 / Popcorn moisture: too dry, too wet | `food/cooking/why-popcorn-pops/#ch7` |
+| 爆米花还没弄清的问题 / Open questions about popcorn | `food/cooking/why-popcorn-pops/#ch10` |
 
 ### 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour
 
@@ -9643,6 +9729,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 矩阵分解与补全：推荐系统怎么猜分 / Matrix factorisation and completion: how recommenders guess | `math/linear-algebra/how-much-is-in-a-table/#ch5` |
 | 噪声的奇异值：马尔琴科–帕斯图尔带 / The singular values of noise: the Marchenko–Pastur band | `math/linear-algebra/how-much-is-in-a-table/#ch6` |
 | 低秩的前沿：随机化 SVD、LoRA 的秩、嵌入的维数（2026） / The low-rank frontier: randomised SVD, LoRA rank, embedding dimension (2026) | `math/linear-algebra/how-much-is-in-a-table/#ch7` |
+
+### 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose
+
+`philosophy/ethics/what-is-the-trolley-problem/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 电车难题的几个版本：岔道、环形轨道、活板门、推人 / Trolley problem variations: switch, loop, trapdoor, push | `philosophy/ethics/what-is-the-trolley-problem/#ch4` |
+| 行为结果主义和规则结果主义 / Act and rule consequentialism | `philosophy/ethics/what-is-the-trolley-problem/#ch2` |
+| 手段还是附带结果：双重效应和“不把人当工具” / Means or side effect: double effect and never merely using people | `philosophy/ethics/what-is-the-trolley-problem/#ch3` |
+| 人们实际上怎么选：道德直觉的调查和实验 / What people choose: surveys of moral intuitions | `philosophy/ethics/what-is-the-trolley-problem/#ch5` |
+| 思想实验有没有用 / Are thought experiments any use? | `philosophy/ethics/what-is-the-trolley-problem/#ch9` |
+| 前沿：谁来给机器定规则（2026 年 12 月） / Frontier: who writes the rules for machines (December 2026) | `philosophy/ethics/what-is-the-trolley-problem/#ch10` |
 
 ### 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI
 

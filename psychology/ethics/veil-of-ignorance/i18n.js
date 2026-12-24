@@ -89,9 +89,10 @@ const STRINGS = {
     "site.bl.1": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">看不清质量的时候：柠檬市场与保险</a>：<a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch4\">该文第 4 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.2": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch4\">该文第 4 章</a>",
     "site.bl.3": "<a href=\"../../../economics/public-finance/where-taxes-fall/\">税和限价：写在谁头上，落在谁头上</a>：<a href=\"../../../economics/public-finance/where-taxes-fall/#ch3\">该文第 3 章</a>",
-    "site.bl.4": "<a href=\"../../decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：<a href=\"../../decision/why-we-choose-badly/#ch3\">该文第 3 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.5": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch10\">该文第 10 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.6": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">基尼系数是什么意思：贫富差距是怎么拉开的</a>：<a href=\"../../../society/inequality/why-the-rich-get-richer/#ch9\">该文第 9 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.4": "<a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/\">电车难题：为什么五比一还不够</a>：<a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.5": "<a href=\"../../decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：<a href=\"../../decision/why-we-choose-badly/#ch3\">该文第 3 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.6": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch10\">该文第 10 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.7": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">基尼系数是什么意思：贫富差距是怎么拉开的</a>：<a href=\"../../../society/inequality/why-the-rich-get-richer/#ch9\">该文第 9 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     pageTitle: "The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be",
@@ -179,9 +180,10 @@ const STRINGS = {
     "site.bl.1": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">When Buyers Can't See Quality: Lemons and Insurance</a>: <a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch4\">its chapter 4</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.2": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">What a Tonne of Carbon Should Cost</a>: <a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch4\">its chapter 4</a>",
     "site.bl.3": "<a href=\"../../../economics/public-finance/where-taxes-fall/\">Where Taxes and Price Caps Really Fall</a>: <a href=\"../../../economics/public-finance/where-taxes-fall/#ch3\">its chapter 3</a>",
-    "site.bl.4": "<a href=\"../../decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>: <a href=\"../../decision/why-we-choose-badly/#ch3\">its chapter 3</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.5": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch10\">its chapter 10</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.6": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer</a>: <a href=\"../../../society/inequality/why-the-rich-get-richer/#ch9\">its chapter 9</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.4": "<a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/\">The Trolley Problem Explained: Utilitarianism, Rules and What People Choose</a>: <a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.5": "<a href=\"../../decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>: <a href=\"../../decision/why-we-choose-badly/#ch3\">its chapter 3</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.6": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch10\">its chapter 10</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.7": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer</a>: <a href=\"../../../society/inequality/why-the-rich-get-richer/#ch9\">its chapter 9</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 

@@ -138,6 +138,15 @@
    ]
   },
   {
+   "from": "what-is-the-trolley-problem",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "why-we-go-along",
    "links": [
     {

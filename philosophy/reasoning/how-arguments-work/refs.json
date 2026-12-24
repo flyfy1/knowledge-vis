@@ -53,6 +53,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch8.limit",
+   "to": "what-is-the-trolley-problem",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch10.p2",
    "to": "how-a-chatbot-writes",
    "anchor": "ch9"
@@ -88,6 +93,19 @@
     {
      "from": "ch1",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "what-is-the-trolley-problem",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch8"
+    },
+    {
+     "from": "ch4",
+     "to": "ch2"
     }
    ]
   },

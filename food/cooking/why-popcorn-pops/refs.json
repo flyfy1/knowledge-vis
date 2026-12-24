@@ -1,0 +1,123 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-popcorn-pops",
+ "refs": [
+  {
+   "from": "ch1.p2",
+   "to": "particles-states",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "why-cooking-times-vary",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "how-a-heat-pump-moves-heat",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "pressure",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "what-plastic-is",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "how-bread-rises",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "how-bread-rises",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "why-volcanoes-erupt",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "sound-waves",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "materials-science",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch11.limit",
+   "to": "why-cooking-times-vary",
+   "anchor": "ch8"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "why-volcanoes-erupt",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-bread-rises",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-cooking-times-vary",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch2"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "pressure",
+  "materials-science"
+ ],
+ "bindings": [
+  "ch1.wet",
+  "ch1.lost",
+  "ch2.p170",
+  "ch2.p180",
+  "ch2.lo",
+  "ch2.hi",
+  "ch2.dlo",
+  "ch2.dhi",
+  "ch2.model",
+  "ch2.fit",
+  "ch2.alo",
+  "ch2.ahi",
+  "ch2.acurve",
+  "ch2.tlo",
+  "ch2.thi",
+  "ch3.gap",
+  "ch3.diff",
+  "ch4.stretch",
+  "ch4.need",
+  "ch4.hold",
+  "ch4.vac",
+  "ch5.air",
+  "ch7.a",
+  "ch7.b",
+  "ch7.dry",
+  "ch7.mid",
+  "ch11.add"
+ ]
+}

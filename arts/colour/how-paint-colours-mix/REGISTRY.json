@@ -1,0 +1,228 @@
+{
+  "slug": "how-paint-colours-mix",
+  "path": "arts/colour/how-paint-colours-mix/",
+  "category": "arts",
+  "subtopic": "colour",
+  "stage": "senior",
+  "title": {
+    "zh": "什么颜色加什么颜色等于紫色、棕色？",
+    "en": "What Colors Make Brown or Purple?"
+  },
+  "desc": {
+    "zh": "偏蓝的红加蓝，再加白，才调得出紫；棕色其实是暗下去的橙。为什么黄颜料加蓝颜料变绿，黄光加蓝光却不会？用实测的油画颜料光谱讲清混色，附六个可动手的模型和一张调色对照表。",
+    "en": "Purple needs a bluish red and a blue, plus white. Brown is a dark orange. Why yellow and blue paint give green when lights don't, with six labs to try."
+  },
+  "tags": [
+    {
+      "zh": "色彩",
+      "en": "Colour"
+    },
+    {
+      "zh": "颜料",
+      "en": "Paint"
+    },
+    {
+      "zh": "光学",
+      "en": "Optics"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "kubelka-munk-mixing",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "颜料混合的库贝尔卡–蒙克理论",
+        "en": "Kubelka–Munk theory of paint mixing"
+      },
+      "desc": {
+        "zh": "每种颜料在每个波长有吸收和散射两个数；混合时两者按份量相加，再算颜色。",
+        "en": "Each paint has an absorption and a scattering at every wavelength; a mixture adds both by share, and the colour follows."
+      },
+      "aliases": {
+        "zh": [
+          "库贝尔卡-蒙克理论",
+          "黄色加蓝色为什么等于绿色",
+          "颜料混合原理"
+        ],
+        "en": [
+          "Kubelka-Munk theory",
+          "why do yellow and blue make green",
+          "how does paint mixing work"
+        ]
+      },
+      "relatedPages": [
+        "what-colour-is",
+        "inside-a-phone"
+      ]
+    },
+    {
+      "id": "mixing-purple-paint",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "紫色怎么调：要偏蓝的红",
+        "en": "Mixing purple: it takes a bluish red"
+      },
+      "desc": {
+        "zh": "偏蓝的红加蓝和白得到紫；偏橙的红吞掉蓝光，只能得到发灰的蓝紫。",
+        "en": "A bluish red with blue and white gives purple; an orange-red swallows the blue light and gives a greyish violet."
+      },
+      "aliases": {
+        "zh": [
+          "什么颜色加什么颜色等于紫色",
+          "紫色怎么调",
+          "红色加蓝色等于什么颜色"
+        ],
+        "en": [
+          "what colors make purple",
+          "how to make purple paint",
+          "what does red and blue make"
+        ]
+      },
+      "relatedPages": [
+        "what-colour-is",
+        "how-a-camera-makes-a-picture"
+      ]
+    },
+    {
+      "id": "brown-as-dark-orange",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "棕色是暗下去的橙色",
+        "en": "Brown is dark orange"
+      },
+      "desc": {
+        "zh": "同一块颜色，周围暗时是橙，周围亮时是棕；调棕可用橙加黑或蓝，也可用红加绿。",
+        "en": "The same patch looks orange in dark surroundings and brown in bright ones; mix it from orange with black or blue, or from red and green."
+      },
+      "aliases": {
+        "zh": [
+          "什么颜色加什么颜色等于棕色",
+          "棕色怎么调",
+          "红色加绿色等于什么颜色",
+          "咖啡色怎么调"
+        ],
+        "en": [
+          "what colors make brown",
+          "how to make brown paint",
+          "is brown dark orange",
+          "what does red and green make"
+        ]
+      },
+      "relatedPages": [
+        "what-colour-is"
+      ]
+    },
+    {
+      "id": "tinting-strength",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "着色力与加白加黑的色偏",
+        "en": "Tinting strength"
+      },
+      "desc": {
+        "zh": "颜料把白改变多少的能力，相差可达二十倍以上；加白或加黑还会让色相移动。",
+        "en": "How much a paint changes white; paints differ by a factor of twenty or more, and adding white or black also shifts the hue."
+      },
+      "aliases": {
+        "zh": [
+          "着色力",
+          "黄色加黑色等于什么颜色",
+          "加白为什么会变色"
+        ],
+        "en": [
+          "tinting strength",
+          "what does yellow and black make",
+          "why does adding white change the hue"
+        ]
+      },
+      "relatedPages": [
+        "exponents-logarithms"
+      ]
+    },
+    {
+      "id": "paint-primaries-gamut",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "三种颜料能调出多少颜色",
+        "en": "How far three paints reach"
+      },
+      "desc": {
+        "zh": "没有哪三种颜料能调出所有颜色；换一种黄或蓝，绿和紫的范围就变了。",
+        "en": "No three paints mix every colour; changing the yellow or the blue changes which greens and purples you can reach."
+      },
+      "aliases": {
+        "zh": [
+          "红黄蓝三原色",
+          "三原色怎么调色",
+          "颜料三原色"
+        ],
+        "en": [
+          "are red yellow and blue the primary colors",
+          "primary colors of paint",
+          "paint gamut"
+        ]
+      },
+      "relatedPages": [
+        "what-colour-is"
+      ]
+    },
+    {
+      "id": "paint-layer-opacity",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "颜料的遮盖力与罩染",
+        "en": "Hiding power and glazes"
+      },
+      "desc": {
+        "zh": "涂层薄时底色也参与；厚到黑底白底看着一样，才算盖住。",
+        "en": "A thin layer shows paint and ground together; it hides once black and white grounds look alike."
+      },
+      "aliases": {
+        "zh": [
+          "遮盖力",
+          "罩染",
+          "颜料透明和不透明"
+        ],
+        "en": [
+          "hiding power of paint",
+          "glazing in painting",
+          "opaque vs transparent paint"
+        ]
+      },
+      "relatedPages": [
+        "what-colour-is"
+      ]
+    },
+    {
+      "id": "paint-mixing-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "混色研究的前沿",
+        "en": "Open questions about mixing paint"
+      },
+      "desc": {
+        "zh": "让软件像颜料那样混色，更大的实测数据，群青的反常和褪色画作的复原。",
+        "en": "Software that mixes like paint, larger measured sets, the oddity of ultramarine and the colours of faded paintings."
+      },
+      "aliases": {
+        "zh": [
+          "Mixbox",
+          "绘画软件混色",
+          "梵高褪色的颜色"
+        ],
+        "en": [
+          "Mixbox pigment mixing",
+          "digital paint mixing",
+          "faded colors of Van Gogh"
+        ]
+      },
+      "relatedPages": [
+        "how-pixels-reach-a-screen"
+      ]
+    }
+  ]
+}

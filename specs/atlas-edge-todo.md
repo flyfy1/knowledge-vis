@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3782 linked page pairs · 2386 covered by an atlas edge · 14 with no concept on one side · **1382 to do**.
+3830 linked page pairs · 2411 covered by an atlas edge · 14 with no concept on one side · **1405 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -1784,6 +1784,18 @@ anchor; a link to the page top has no anchor).
 
 - `interest-rates-bonds#step5` → `supply-demand#step0`: ? → supply-demand
 
+## 什么颜色加什么颜色等于紫色、棕色？ / What Colors Make Brown or Purple? → 一部手机里的十个道理 / Ten Ideas Inside One Phone
+
+- `how-paint-colours-mix#ch1` → `inside-a-phone#screen`: ? → metamerism-rgb-subpixels
+
+## 什么颜色加什么颜色等于紫色、棕色？ / What Colors Make Brown or Purple? → 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture?
+
+- `how-paint-colours-mix#ch3` → `how-a-camera-makes-a-picture#ch8`: mixing-purple-paint → bayer-demosaicing
+
+## 什么颜色加什么颜色等于紫色、棕色？ / What Colors Make Brown or Purple? → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
+
+- `how-paint-colours-mix#ch6` → `exponents-logarithms#step2`: tinting-strength → exp-log
+
 ## 颜色到底是什么 / What Colour Is → 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space
 
 - `what-colour-is#ch1` → `what-travels-through-empty-space#ch7`: cone-response-trichromacy → em-spectrum-photon-energy
@@ -1888,6 +1900,10 @@ anchor; a link to the page top has no anchor).
 ## 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture? → 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight
 
 - `how-a-camera-makes-a-picture#ch3` → `eye-vision#step4`: aperture-depth-of-field → ?
+
+## 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture? → 什么颜色加什么颜色等于紫色、棕色？ / What Colors Make Brown or Purple?
+
+- `how-a-camera-makes-a-picture#ch8` → `how-paint-colours-mix#ch3`: bayer-demosaicing → mixing-purple-paint
 
 ## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight
 
@@ -3305,6 +3321,10 @@ anchor; a link to the page top has no anchor).
 
 - `what-magnitude-means#ch8` → `risk-pooling#step1`: earthquake-prediction → risk-pooling
 
+## 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes → 爆米花为什么会爆开：一粒玉米里的高压锅 / Why Does Popcorn Pop? A Pressure Cooker in Every Kernel
+
+- `why-volcanoes-erupt#ch2` → `why-popcorn-pops#ch4`: volatile-exsolution → starch-foam-expansion
+
 ## 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes → 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age
 
 - `why-volcanoes-erupt#ch3` → `how-rocks-form#ch3`: ? → cooling-rate-crystal-size
@@ -3737,6 +3757,14 @@ anchor; a link to the page top has no anchor).
 
 - `why-bridges-stand#ch6` → `mechanical-energy`: structural-dynamics-damping → ?
 
+## 奶酪是怎么做的，为什么有的会拉丝 / How Is Cheese Made, and Why Does It Melt? → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
+
+- `how-cheese-is-made#ch1` → `why-oil-and-water-dont-mix#ch8`: casein-micelle → ?
+
+## 奶酪是怎么做的，为什么有的会拉丝 / How Is Cheese Made, and Why Does It Melt? → 为什么煎过烤过的更香 / Why Browned Food Tastes Better
+
+- `how-cheese-is-made#ch11` → `why-browning-tastes-good#ch1`: ? → maillard-vs-caramelisation
+
 ## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor
 
 - `why-browning-tastes-good#ch1` → `how-soy-sauce-gets-its-flavor#ch5`: maillard-vs-caramelisation → soy-sauce-browning
@@ -3828,6 +3856,10 @@ anchor; a link to the page top has no anchor).
 - `why-cooking-times-vary#ch4` → `activation-energy#step2`: collagen-gelatin-time → activation-energy
 - `why-cooking-times-vary#ch9` → `activation-energy#step2`: time-temperature-pasteurisation → activation-energy
 
+## 一块肉要煮多久 / How Long Food Takes to Cook → 爆米花为什么会爆开：一粒玉米里的高压锅 / Why Does Popcorn Pop? A Pressure Cooker in Every Kernel
+
+- `why-cooking-times-vary#ch7` → `why-popcorn-pops#ch2`: ? → popcorn-hull-pressure-vessel
+
 ## 一块肉要煮多久 / How Long Food Takes to Cook → 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space
 
 - `why-cooking-times-vary#ch8` → `what-travels-through-empty-space#ch7`: ? → em-spectrum-photon-energy
@@ -3852,9 +3884,42 @@ anchor; a link to the page top has no anchor).
 
 - `why-oil-and-water-dont-mix#ch4` → `why-cooking-times-vary#ch3`: emulsifier-film → protein-set-temperatures
 
-## 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour → 为什么煎过烤过的更香 / Why Browned Food Tastes Better
+## 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown? → 辣为什么不是一种味道 / Why Spicy Is Not a Taste
 
-- `how-coffee-and-tea-extract#ch7` → `why-browning-tastes-good#ch1`: six-tea-types-processing → maillard-vs-caramelisation
+- `why-onions-make-you-cry#ch3` → `why-spicy-is-not-a-taste#ch2`: onion-lachrymatory-factor → capsaicin-trpv1
+
+## 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown? → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
+
+- `why-onions-make-you-cry#ch4` → `how-fluids-flow#ch8`
+
+## 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown? → 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour
+
+- `why-onions-make-you-cry#ch7` → `how-coffee-and-tea-extract#ch7`: polyphenol-oxidase-browning → six-tea-types-processing
+
+## 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown? → pH 标度 / The pH Scale
+
+- `why-onions-make-you-cry#ch8` → `ph-scale#step1`: antioxidant-lag → ph-scale
+
+## 爆米花为什么会爆开：一粒玉米里的高压锅 / Why Does Popcorn Pop? A Pressure Cooker in Every Kernel → 一块肉要煮多久 / How Long Food Takes to Cook
+
+- `why-popcorn-pops#ch2` → `why-cooking-times-vary#ch7`: popcorn-hull-pressure-vessel → ?
+- `why-popcorn-pops#ch11` → `why-cooking-times-vary#ch8`
+
+## 爆米花为什么会爆开：一粒玉米里的高压锅 / Why Does Popcorn Pop? A Pressure Cooker in Every Kernel → 压强 / Pressure
+
+- `why-popcorn-pops#ch2` → `pressure#step0`: popcorn-hull-pressure-vessel → pressure
+
+## 爆米花为什么会爆开：一粒玉米里的高压锅 / Why Does Popcorn Pop? A Pressure Cooker in Every Kernel → 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes
+
+- `why-popcorn-pops#ch4` → `why-volcanoes-erupt#ch2`: starch-foam-expansion → volatile-exsolution
+
+## 爆米花为什么会爆开：一粒玉米里的高压锅 / Why Does Popcorn Pop? A Pressure Cooker in Every Kernel → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
+
+- `why-popcorn-pops#ch5` → `sound-waves#step4`
+
+## 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour → 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown?
+
+- `how-coffee-and-tea-extract#ch7` → `why-onions-make-you-cry#ch7`: six-tea-types-processing → polyphenol-oxidase-browning
 
 ## 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour → 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor
 
@@ -3867,6 +3932,10 @@ anchor; a link to the page top has no anchor).
 ## 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
 
 - `how-coffee-and-tea-extract#ch9` → `what-sleep-does`: caffeine-half-life → ?
+
+## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown?
+
+- `why-spicy-is-not-a-taste#ch3` → `why-onions-make-you-cry#ch3`: sichuan-pepper-tingle → onion-lachrymatory-factor
 
 ## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 钱能买到多少快乐 / How Much Happiness Money Buys
 
@@ -4848,6 +4917,22 @@ anchor; a link to the page top has no anchor).
 
 - `how-much-is-in-a-table#ch6` → `diversification#step1`: random-matrix-noise-floor → diversification
 
+## 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
+
+- `what-is-the-trolley-problem#ch7` → `why-we-choose-badly#ch7`: ? → behavioural-replication-record
+
+## 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose → 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger
+
+- `what-is-the-trolley-problem#ch8` → `mechanical-energy#step5`
+
+## 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose → 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI
+
+- `what-is-the-trolley-problem#ch10` → `what-consciousness-is#ch11`: ethics-of-machines-frontier → machine-consciousness-question
+
+## 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose → 陌生人为什么能合作 / Why Strangers Cooperate
+
+- `what-is-the-trolley-problem#ch11` → `why-strangers-cooperate#ch6`: ? → public-goods-game
+
 ## 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
 
 - `what-consciousness-is#ch1` → `what-sleep-does#ch3`: ? → rem-vs-deep-sleep
@@ -4859,6 +4944,10 @@ anchor; a link to the page top has no anchor).
 ## 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI → 大脑是怎么分工的 / Parts of the Brain and What They Do
 
 - `what-consciousness-is#ch4` → `how-the-brain-divides-its-work#ch7`
+
+## 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI → 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose
+
+- `what-consciousness-is#ch11` → `what-is-the-trolley-problem#ch10`: machine-consciousness-question → ethics-of-machines-frontier
 
 ## 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself → 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit
 
@@ -5345,6 +5434,10 @@ anchor; a link to the page top has no anchor).
 ## 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably → 最小可行产品：做出来之前，怎么知道有没有人要 / Minimum Viable Products and A/B Tests: How to Tell If Anyone Wants Your Idea
 
 - `why-we-choose-badly#ch5` → `will-anyone-want-it#ch5`: overconfidence-calibration → ?
+
+## 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably → 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose
+
+- `why-we-choose-badly#ch7` → `what-is-the-trolley-problem#ch7`: behavioural-replication-record → ?
 
 ## 钱能买到多少快乐 / How Much Happiness Money Buys → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
 

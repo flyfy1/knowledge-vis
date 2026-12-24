@@ -193,7 +193,8 @@ window.KNOWLEDGE_SUBTOPICS = {
   ],
   "philosophy": [
     { id: "reasoning", name: { zh: "推理与论证", en: "Reasoning" } },
-    { id: "mind", name: { zh: "心智", en: "Mind" } }
+    { id: "mind", name: { zh: "心智", en: "Mind" } },
+    { id: "ethics", name: { zh: "伦理学", en: "Ethics" } }
   ],
   "childhood": [
     { id: "mind", name: { zh: "孩子的心智", en: "How Children Think and Feel" } },
@@ -471,6 +472,11 @@ window.KNOWLEDGE_ESSAYS = [
   "how-lightning-forms",
   "do-animals-have-language",
   "is-time-travel-possible",
+  "what-is-the-trolley-problem",
+  "how-paint-colours-mix",
+  "why-popcorn-pops",
+  "why-onions-make-you-cry",
+  "how-cheese-is-made",
   "scarcity-moves"
 ];
 
@@ -2379,6 +2385,13 @@ window.KNOWLEDGE_PAGES = [
     category: "investment", stage: "university", status: "live", path: "investment/atlas/", created: "2026-10-30"
   },
   {
+    slug: "how-paint-colours-mix",
+    title: { zh: "什么颜色加什么颜色等于紫色、棕色？", en: "What Colors Make Brown or Purple?" },
+    desc: { zh: "偏蓝的红加蓝，再加白，才调得出紫；棕色其实是暗下去的橙。为什么黄颜料加蓝颜料变绿，黄光加蓝光却不会？用实测的油画颜料光谱讲清混色，附六个可动手的模型和一张调色对照表。", en: "Purple needs a bluish red and a blue, plus white. Brown is a dark orange. Why yellow and blue paint give green when lights don't, with six labs to try." },
+    tags: [{ zh: "色彩", en: "Colour" }, { zh: "颜料", en: "Paint" }, { zh: "光学", en: "Optics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "colour", stage: "senior", status: "live", path: "arts/colour/how-paint-colours-mix/", created: "2026-12-24"
+  },
+  {
     slug: "what-colour-is",
     title: { zh: "颜色到底是什么", en: "What Colour Is" },
     desc: { zh: "光只有波长，可“品红”没有对应的波长，那它是什么？这篇从眼睛里的三种视锥讲起：一整条光谱怎样被压成三个数，所有颜色怎样画进一张图，光为什么越加越亮、颜料为什么越混越暗，屏幕和打印机各能显示多少，亮度为什么不是线性的，同一条裙子为什么有人看成白金、有人看成蓝黑，以及颜料和肥皂泡的颜色从哪来。七个可以动手的模型，最后是广色域显示、色觉矫正和量子点的前沿。", en: "Light has only wavelengths, yet magenta has no wavelength of its own, so what is it? This essay starts from the three kinds of cone cell in the eye: how a whole spectrum is squeezed into three numbers, how every colour fits on one chart, why lights get brighter as you add them while paints get darker, how much a screen or a printer can show, why brightness is not linear, why the same dress looks white and gold to some people and blue and black to others, and where the colours of pigments and soap bubbles come from. Seven hands-on models, ending with the frontier: wide-gamut displays, correcting colour blindness and quantum dots." },
@@ -3107,6 +3120,13 @@ window.KNOWLEDGE_PAGES = [
     category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/how-bread-rises/", created: "2026-12-23"
   },
   {
+    slug: "how-cheese-is-made",
+    title: { zh: "奶酪是怎么做的，为什么有的会拉丝", en: "How Is Cheese Made, and Why Does It Melt?" },
+    desc: { zh: "奶酪是怎么做的：用酸或凝乳酶让牛奶凝住，再排掉乳清。为什么马苏里拉会拉丝，印度奶豆腐和哈罗米煎不化，瑞士奶酪的洞从哪里来，附可动手的模型。", en: "Cheese is milk set by acid or rennet and drained of its whey. Why mozzarella stretches, why paneer and halloumi won't melt, and where Swiss holes come from." },
+    tags: [{ zh: "食品科学", en: "Food Science" }, { zh: "奶酪", en: "Cheese" }, { zh: "蛋白质", en: "Proteins" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/how-cheese-is-made/", created: "2026-12-24"
+  },
+  {
     slug: "why-browning-tastes-good",
     title: { zh: "为什么煎过烤过的更香", en: "Why Browned Food Tastes Better" },
     desc: { zh: "同一块肉，水煮和油煎为什么是两种味道？这篇从美拉德反应和焦糖化讲起：为什么有水的地方过不了 100 °C，表面必须先干才开始上色，温度每升十度快多少，小苏打为什么让洋葱更快变棕，香味分子从哪来、为什么火太大反而没那么香，“锁住肉汁”为什么是错的、先煎还是后煎，爆炒里的锅气怎么来的，丙烯酰胺和焦煳的风险，最后是前沿和让任何东西更香的四个旋钮。", en: "Why do boiled meat and seared meat taste like two completely different foods? Starting from Maillard browning and caramelisation: why liquid water pins the surface at 100 °C, why the surface must dry before it browns, how much faster browning runs for every ten degrees, why baking soda speeds up caramelising onions, where the aroma molecules come from and why too much heat makes them sparser, why \"searing seals in juices\" is wrong and whether to sear first or last, how wok hei happens in fractions of a second, acrylamide and charring risks, and finally the frontier and four knobs to brown anything better." },
@@ -3133,6 +3153,20 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "油和水并不互相排斥，只是水分子彼此拉得更紧。从这一点出发，讲清沙拉汁为什么分层、蛋黄酱怎么做和怎么救、肥皂怎么去油，以及溢油分散剂的得失，附可动手的模型。", en: "Oil and water don't repel each other; water holds on to water more tightly. What that explains about mayonnaise, soap, butter and oil spills, with labs." },
     tags: [{ zh: "食品科学", en: "Food Science" }, { zh: "乳化", en: "Emulsions" }, { zh: "分子间作用", en: "Molecular Forces" }, { zh: "长文", en: "Long-form Essay" }],
     category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/why-oil-and-water-dont-mix/", created: "2026-12-24"
+  },
+  {
+    slug: "why-onions-make-you-cry",
+    title: { zh: "切洋葱为什么会流泪，苹果切开为什么会变黄", en: "Why Do Onions Make You Cry and Apples Turn Brown?" },
+    desc: { zh: "切洋葱为什么会流泪，苹果切开为什么会变黄？因为刀切破细胞，让平时分开放的东西碰了面。切洋葱不流泪的方法逐条说明谁测过、结果怎样，再讲柠檬汁、盐水哪个管用。配五个可以动手的模型。", en: "Cutting opens cells and lets an enzyme meet its raw material. How to cut onions without crying, tip by tip, and what keeps a cut apple from browning." },
+    tags: [{ zh: "洋葱", en: "Onions" }, { zh: "酶", en: "Enzymes" }, { zh: "食品科学", en: "Food Science" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/why-onions-make-you-cry/", created: "2026-12-24"
+  },
+  {
+    slug: "why-popcorn-pops",
+    title: { zh: "爆米花为什么会爆开：一粒玉米里的高压锅", en: "Why Does Popcorn Pop? A Pressure Cooker in Every Kernel" },
+    desc: { zh: "爆米花的原理不是热胀冷缩，而是关在硬壳里的水变成蒸汽，约 180 °C 时把壳撑破，软掉的淀粉胀成泡沫。讲清为什么有的爆不开、太干太湿为什么不行，附可动手的模型。", en: "Popcorn pops when water sealed inside the hull turns to steam and bursts it at about 180 °C. Why some kernels never pop, and what sets the shape, with labs." },
+    tags: [{ zh: "食品科学", en: "Food Science" }, { zh: "蒸汽与压力", en: "Steam and Pressure" }, { zh: "淀粉", en: "Starch" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/why-popcorn-pops/", created: "2026-12-24"
   },
   {
     slug: "how-coffee-and-tea-extract",
@@ -3469,6 +3503,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一千行一千列的表，为什么常常只用几十个数就能说清楚？这篇从奇异值分解讲起：任何矩阵都是旋转、拉伸、再旋转；砍掉小的拉伸就是最好的低秩近似；主成分分析、最小二乘和伪逆是同一把刀的不同用法；推荐系统用它给一张填不满的表补空；纯噪声自己也有奇异值，分不清的时候要先知道噪声的地板在哪。最后是随机化 SVD、LoRA 选多大的秩、嵌入到底用了几维。七个可以动手的模型，其中一个是蒙娜丽莎。", en: "A table with a thousand rows and a thousand columns can often be described with a few dozen numbers. Why? Starting from the singular value decomposition: every matrix is a rotation, a stretch and another rotation; dropping the small stretches gives the best low-rank approximation; principal components, least squares and the pseudoinverse are the same tool used three ways; recommender systems use it to fill in a table that is mostly blank; and pure noise has singular values of its own, so you need to know where the noise floor is. Then the frontier: randomised SVD, how large a rank LoRA needs, and how many dimensions embeddings really use. Seven hands-on models, one of them the Mona Lisa." },
     tags: [{ zh: "线性代数", en: "Linear Algebra" }, { zh: "奇异值分解", en: "SVD" }, { zh: "主成分分析", en: "PCA" }, { zh: "长文", en: "Long-form Essay" }],
     category: "math", subtopic: "linear-algebra", stage: "university", status: "live", path: "math/linear-algebra/how-much-is-in-a-table/", created: "2026-12-02"
+  },
+  {
+    slug: "what-is-the-trolley-problem",
+    title: { zh: "电车难题：为什么五比一还不够", en: "The Trolley Problem Explained: Utilitarianism, Rules and What People Choose" },
+    desc: { zh: "电车难题问的是：牺牲一个人去救五个人，什么时候可以？从拉杆、推人到环形轨道，看功利主义、义务论等几种看法各自的理由，再看七万人的回答，以及自动驾驶汽车到底会不会遇到它。", en: "The trolley problem explained: when may you sacrifice one to save five? Compare utilitarianism and deontology, see 70,000 answers, and ask about driverless cars." },
+    tags: [{ zh: "伦理学", en: "Ethics" }, { zh: "思想实验", en: "Thought Experiments" }, { zh: "道德心理学", en: "Moral Psychology" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "ethics", stage: "senior", status: "live", path: "philosophy/ethics/what-is-the-trolley-problem/", created: "2026-12-24"
   },
   {
     slug: "what-consciousness-is",

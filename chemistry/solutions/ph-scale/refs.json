@@ -46,10 +46,28 @@
    ]
   },
   {
+   "from": "how-cheese-is-made",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "why-browning-tastes-good",
    "links": [
     {
      "from": "ch5",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "why-onions-make-you-cry",
+   "links": [
+    {
+     "from": "ch8",
      "to": "step1"
     }
    ]

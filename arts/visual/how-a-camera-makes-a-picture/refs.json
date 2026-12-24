@@ -58,6 +58,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch8.limit",
+   "to": "how-paint-colours-mix",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch10.m2",
    "to": "noise-into-pictures",
    "anchor": "ch1"
@@ -69,6 +74,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-paint-colours-mix",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch8"
+    }
+   ]
+  },
   {
    "from": "what-colour-is",
    "links": [

@@ -85,6 +85,15 @@
      "to": "step2"
     }
    ]
+  },
+  {
+   "from": "why-onions-make-you-cry",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step3"
+    }
+   ]
   }
  ],
  "related": [],

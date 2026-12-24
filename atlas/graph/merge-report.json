@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2235,
-    "edges": 3833,
+    "nodes": 2267,
+    "edges": 3885,
     "trails": 14,
     "questions": 124,
-    "fragments": 423
+    "fragments": 428
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -4413,6 +4413,100 @@
         "course-length-evidence",
         "antibiotic-pipeline-economics",
         "antimicrobial-resistance-frontier"
+      ]
+    },
+    {
+      "concept": "casein-micelle",
+      "page": "why-the-sky-is-blue",
+      "taughtBy": [
+        "skylight-is-scattered-sunlight",
+        "rayleigh-inverse-fourth-power",
+        "skylight-spectrum-peaks-in-uv",
+        "why-the-sky-is-not-violet",
+        "sunset-red-air-mass",
+        "sky-gradient-horizon-white",
+        "mie-scattering-white-clouds",
+        "mars-sky-dust",
+        "multiple-scattering-ozone"
+      ]
+    },
+    {
+      "concept": "casein-micelle",
+      "page": "why-oil-and-water-dont-mix",
+      "taughtBy": [
+        "droplet-creaming-coalescence",
+        "hydrophobic-hydration-cost",
+        "emulsion-droplet-surface-area",
+        "emulsifier-film",
+        "mayonnaise-droplet-packing",
+        "soap-micelle",
+        "emulsion-frontier"
+      ]
+    },
+    {
+      "concept": "rennet-clotting",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "rennet-clotting",
+      "page": "ph-scale",
+      "taughtBy": [
+        "ph-scale"
+      ]
+    },
+    {
+      "concept": "cheese-yield-balance",
+      "page": "why-oil-and-water-dont-mix",
+      "taughtBy": [
+        "droplet-creaming-coalescence",
+        "hydrophobic-hydration-cost",
+        "emulsion-droplet-surface-area",
+        "emulsifier-film",
+        "mayonnaise-droplet-packing",
+        "soap-micelle",
+        "emulsion-frontier"
+      ]
+    },
+    {
+      "concept": "cheese-stretch-calcium",
+      "page": "ph-scale",
+      "taughtBy": [
+        "ph-scale"
+      ]
+    },
+    {
+      "concept": "cheese-stretch-calcium",
+      "page": "why-cooking-times-vary",
+      "taughtBy": [
+        "cooking-time-thickness",
+        "protein-set-temperatures",
+        "collagen-gelatin-time",
+        "carry-over-cooking",
+        "time-temperature-pasteurisation",
+        "cooking-frontier"
+      ]
+    },
+    {
+      "concept": "cheese-eye-formation",
+      "page": "how-bread-rises",
+      "taughtBy": [
+        "gluten-network",
+        "bakers-percentage-hydration",
+        "yeast-dough-fermentation",
+        "sourdough-yeast-lab-balance",
+        "oven-spring",
+        "starch-gelatinisation-crumb-set",
+        "bread-frontier"
+      ]
+    },
+    {
+      "concept": "cheese-frontier",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
       ]
     },
     {
@@ -9780,6 +9874,133 @@
         "honest-option-backtest",
         "early-exercise-before-dividend",
         "put-write-index-evidence"
+      ]
+    },
+    {
+      "concept": "kubelka-munk-mixing",
+      "page": "what-colour-is",
+      "taughtBy": [
+        "cone-response-trichromacy",
+        "chromaticity-diagram-colour-space",
+        "additive-subtractive-mixing",
+        "device-gamut-colour-management",
+        "gamma-perceptual-lightness",
+        "colour-constancy",
+        "pigment-structural-colour",
+        "colour-frontier"
+      ]
+    },
+    {
+      "concept": "kubelka-munk-mixing",
+      "page": "inside-a-phone",
+      "taughtBy": [
+        "gps-pseudorange-clock-bias",
+        "accelerometer-proof-mass",
+        "dead-reckoning-drift",
+        "capacitive-touch-interpolation",
+        "shot-noise-frame-stacking",
+        "metamerism-rgb-subpixels",
+        "predictive-compression-entropy",
+        "path-loss-shannon-capacity",
+        "hamming-code",
+        "handover-hysteresis",
+        "battery-internal-resistance",
+        "measurement-signal-noise-method"
+      ]
+    },
+    {
+      "concept": "mixing-purple-paint",
+      "page": "what-colour-is",
+      "taughtBy": [
+        "cone-response-trichromacy",
+        "chromaticity-diagram-colour-space",
+        "additive-subtractive-mixing",
+        "device-gamut-colour-management",
+        "gamma-perceptual-lightness",
+        "colour-constancy",
+        "pigment-structural-colour",
+        "colour-frontier"
+      ]
+    },
+    {
+      "concept": "mixing-purple-paint",
+      "page": "how-a-camera-makes-a-picture",
+      "taughtBy": [
+        "exposure-stops",
+        "aperture-depth-of-field",
+        "shutter-motion-blur",
+        "iso-gain-noise",
+        "bayer-demosaicing",
+        "computational-photography",
+        "photography-frontier"
+      ]
+    },
+    {
+      "concept": "brown-as-dark-orange",
+      "page": "what-colour-is",
+      "taughtBy": [
+        "cone-response-trichromacy",
+        "chromaticity-diagram-colour-space",
+        "additive-subtractive-mixing",
+        "device-gamut-colour-management",
+        "gamma-perceptual-lightness",
+        "colour-constancy",
+        "pigment-structural-colour",
+        "colour-frontier"
+      ]
+    },
+    {
+      "concept": "tinting-strength",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "paint-primaries-gamut",
+      "page": "what-colour-is",
+      "taughtBy": [
+        "cone-response-trichromacy",
+        "chromaticity-diagram-colour-space",
+        "additive-subtractive-mixing",
+        "device-gamut-colour-management",
+        "gamma-perceptual-lightness",
+        "colour-constancy",
+        "pigment-structural-colour",
+        "colour-frontier"
+      ]
+    },
+    {
+      "concept": "paint-layer-opacity",
+      "page": "what-colour-is",
+      "taughtBy": [
+        "cone-response-trichromacy",
+        "chromaticity-diagram-colour-space",
+        "additive-subtractive-mixing",
+        "device-gamut-colour-management",
+        "gamma-perceptual-lightness",
+        "colour-constancy",
+        "pigment-structural-colour",
+        "colour-frontier"
+      ]
+    },
+    {
+      "concept": "paint-mixing-frontier",
+      "page": "how-pixels-reach-a-screen",
+      "taughtBy": [
+        "framebuffer",
+        "pixel-clock",
+        "tearing-vsync",
+        "variable-refresh",
+        "display-engine",
+        "display-link",
+        "dsc-chroma",
+        "panel-rows",
+        "motion-blur",
+        "hdr-pq",
+        "display-latency",
+        "display-frontier",
+        "display-troubleshoot"
       ]
     },
     {
@@ -18700,6 +18921,74 @@
       ]
     },
     {
+      "concept": "act-rule-consequentialism",
+      "page": "ethics-decisions",
+      "taughtBy": [
+        "ethical-frameworks"
+      ]
+    },
+    {
+      "concept": "act-rule-consequentialism",
+      "page": "veil-of-ignorance",
+      "taughtBy": [
+        "veil-of-ignorance"
+      ]
+    },
+    {
+      "concept": "act-rule-consequentialism",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "means-side-effect-distinction",
+      "page": "ethics-decisions",
+      "taughtBy": [
+        "ethical-frameworks"
+      ]
+    },
+    {
+      "concept": "moral-intuition-surveys",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "thought-experiment-method",
+      "page": "how-arguments-work",
+      "taughtBy": [
+        "valid-vs-sound-argument",
+        "conditional-reasoning-forms",
+        "syllogism-venn-check",
+        "informal-fallacies",
+        "steelman-straw-man",
+        "slippery-slope-probability",
+        "argumentation-frontier"
+      ]
+    },
+    {
+      "concept": "ethics-of-machines-frontier",
+      "page": "what-consciousness-is",
+      "taughtBy": [
+        "hard-problem-of-consciousness",
+        "neural-correlates-of-consciousness",
+        "global-workspace-ignition",
+        "integrated-information",
+        "mind-body-positions",
+        "machine-consciousness-question",
+        "consciousness-frontier"
+      ]
+    },
+    {
       "concept": "intrinsic-extrinsic-motivation",
       "page": "how-habits-form",
       "taughtBy": [
@@ -26803,6 +27092,121 @@
       ]
     },
     {
+      "concept": "enzyme-substrate-compartments",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "enzyme-substrate-compartments",
+      "page": "cell-structure",
+      "taughtBy": [
+        "cell-structure"
+      ]
+    },
+    {
+      "concept": "enzyme-substrate-compartments",
+      "page": "reaction-rates",
+      "taughtBy": [
+        "collision-theory"
+      ]
+    },
+    {
+      "concept": "onion-lachrymatory-factor",
+      "page": "why-spicy-is-not-a-taste",
+      "taughtBy": [
+        "capsaicin-trpv1",
+        "sichuan-pepper-tingle",
+        "scoville-scale",
+        "burn-log-dose",
+        "capsaicin-desensitisation",
+        "spicy-food-health-evidence",
+        "spicy-frontier"
+      ]
+    },
+    {
+      "concept": "cutting-droplet-spray",
+      "page": "how-fluids-flow",
+      "taughtBy": [
+        "viscosity-shear-stress",
+        "bernoulli-principle",
+        "hagen-poiseuille-law",
+        "reynolds-number",
+        "vortex-shedding",
+        "boundary-layer-drag",
+        "turbulence-navier-stokes-frontier"
+      ]
+    },
+    {
+      "concept": "cutting-droplet-spray",
+      "page": "how-tap-water-reaches-you",
+      "taughtBy": [
+        "coagulation-flocculation",
+        "settling-velocity-stokes",
+        "disinfection-ct-value",
+        "residual-chlorine",
+        "water-tower-pressure-head",
+        "pipe-network-leakage",
+        "drinking-water-frontier"
+      ]
+    },
+    {
+      "concept": "onion-tear-tips",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "polyphenol-oxidase-browning",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "polyphenol-oxidase-browning",
+      "page": "how-coffee-and-tea-extract",
+      "taughtBy": [
+        "coffee-extraction-yield-strength",
+        "coffee-extraction-kinetics",
+        "espresso-channelling",
+        "six-tea-types-processing",
+        "tea-astringency",
+        "caffeine-half-life",
+        "coffee-tea-frontier"
+      ]
+    },
+    {
+      "concept": "antioxidant-lag",
+      "page": "ph-scale",
+      "taughtBy": [
+        "ph-scale"
+      ]
+    },
+    {
+      "concept": "antioxidant-lag",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "cut-plant-frontier",
+      "page": "how-genes-become-traits",
+      "taughtBy": [
+        "cell-differentiation-same-genome",
+        "gene-regulation-switch",
+        "epistasis-gene-interaction",
+        "polygenic-trait-bell-curve",
+        "genome-wide-association",
+        "heritability",
+        "polygenic-score-limits",
+        "genotype-phenotype-frontier"
+      ]
+    },
+    {
       "concept": "idiosyncratic-rater-effect",
       "page": "signal-detection",
       "taughtBy": [
@@ -27026,6 +27430,107 @@
         "structural-dynamics-damping",
         "safety-factor-fatigue",
         "structures-frontier"
+      ]
+    },
+    {
+      "concept": "popcorn-hull-pressure-vessel",
+      "page": "why-cooking-times-vary",
+      "taughtBy": [
+        "cooking-time-thickness",
+        "protein-set-temperatures",
+        "collagen-gelatin-time",
+        "carry-over-cooking",
+        "time-temperature-pasteurisation",
+        "cooking-frontier"
+      ]
+    },
+    {
+      "concept": "popcorn-hull-pressure-vessel",
+      "page": "pressure",
+      "taughtBy": [
+        "pressure"
+      ]
+    },
+    {
+      "concept": "popcorn-hull-pressure-vessel",
+      "page": "materials-science",
+      "taughtBy": [
+        "stress-strain"
+      ]
+    },
+    {
+      "concept": "popcorn-critical-temperature",
+      "page": "why-cooking-times-vary",
+      "taughtBy": [
+        "cooking-time-thickness",
+        "protein-set-temperatures",
+        "collagen-gelatin-time",
+        "carry-over-cooking",
+        "time-temperature-pasteurisation",
+        "cooking-frontier"
+      ]
+    },
+    {
+      "concept": "starch-foam-expansion",
+      "page": "how-bread-rises",
+      "taughtBy": [
+        "gluten-network",
+        "bakers-percentage-hydration",
+        "yeast-dough-fermentation",
+        "sourdough-yeast-lab-balance",
+        "oven-spring",
+        "starch-gelatinisation-crumb-set",
+        "bread-frontier"
+      ]
+    },
+    {
+      "concept": "starch-foam-expansion",
+      "page": "why-volcanoes-erupt",
+      "taughtBy": [
+        "magma-generation-ascent",
+        "volatile-exsolution",
+        "effusive-explosive-switch",
+        "volcano-types-shape",
+        "eruption-column-pyroclastic-flow",
+        "volcanic-explosivity-index",
+        "eruption-forecast-frontier"
+      ]
+    },
+    {
+      "concept": "unpopped-kernel-leak",
+      "page": "why-cooking-times-vary",
+      "taughtBy": [
+        "cooking-time-thickness",
+        "protein-set-temperatures",
+        "collagen-gelatin-time",
+        "carry-over-cooking",
+        "time-temperature-pasteurisation",
+        "cooking-frontier"
+      ]
+    },
+    {
+      "concept": "popcorn-moisture-optimum",
+      "page": "why-cooking-times-vary",
+      "taughtBy": [
+        "cooking-time-thickness",
+        "protein-set-temperatures",
+        "collagen-gelatin-time",
+        "carry-over-cooking",
+        "time-temperature-pasteurisation",
+        "cooking-frontier"
+      ]
+    },
+    {
+      "concept": "popcorn-frontier",
+      "page": "how-bread-rises",
+      "taughtBy": [
+        "gluten-network",
+        "bakers-percentage-hydration",
+        "yeast-dough-fermentation",
+        "sourdough-yeast-lab-balance",
+        "oven-spring",
+        "starch-gelatinisation-crumb-set",
+        "bread-frontier"
       ]
     },
     {
@@ -29741,31 +30246,31 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4607964,
+  "sizeBytes": 4656980,
   "questionsBytes": 173006,
-  "combinedBytes": 4780970,
-  "indexBytes": 87710,
+  "combinedBytes": 4829986,
+  "indexBytes": 88848,
   "chunkBytes": {
     "math.nodes": 76353,
-    "math.edges": 229380,
+    "math.edges": 229778,
     "math.questions": 36438,
-    "waves.nodes": 130804,
-    "waves.edges": 236831,
+    "waves.nodes": 135258,
+    "waves.edges": 240791,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
     "circuits.edges": 97283,
     "circuits.questions": 12351,
     "systems.nodes": 82952,
-    "systems.edges": 174072,
+    "systems.edges": 175087,
     "systems.questions": 21577,
-    "measurement.nodes": 77307,
-    "measurement.edges": 285976,
+    "measurement.nodes": 81707,
+    "measurement.edges": 291121,
     "measurement.questions": 30126,
-    "matter.nodes": 102670,
-    "matter.edges": 120449,
+    "matter.nodes": 115005,
+    "matter.edges": 131163,
     "matter.questions": 7898,
     "life.nodes": 201642,
-    "life.edges": 201822,
+    "life.edges": 202181,
     "life.questions": 2806,
     "earth.nodes": 112655,
     "earth.edges": 156921,
@@ -29773,30 +30278,30 @@
     "computing.nodes": 515667,
     "computing.edges": 495887,
     "computing.questions": 2766,
-    "society.nodes": 462209,
-    "society.edges": 618236,
+    "society.nodes": 462085,
+    "society.edges": 619748,
     "society.questions": 3743,
     "tech.nodes": 90041,
-    "tech.edges": 149089,
+    "tech.edges": 149822,
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3345,
-    "titles.zh.waves": 5356,
+    "titles.zh.waves": 5579,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 3832,
-    "titles.zh.measurement": 3822,
-    "titles.zh.matter": 4923,
+    "titles.zh.measurement": 4140,
+    "titles.zh.matter": 5629,
     "titles.zh.life": 10109,
     "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
     "titles.zh.society": 20886,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
-    "titles.en.waves": 6413,
+    "titles.en.waves": 6611,
     "titles.en.circuits": 1871,
     "titles.en.systems": 4587,
-    "titles.en.measurement": 4379,
-    "titles.en.matter": 5955,
+    "titles.en.measurement": 4673,
+    "titles.en.matter": 6752,
     "titles.en.life": 12210,
     "titles.en.earth": 6100,
     "titles.en.computing": 27455,
@@ -29805,22 +30310,22 @@
   },
   "titleBytes": {
     "titles.zh.math": 3345,
-    "titles.zh.waves": 5356,
+    "titles.zh.waves": 5579,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 3832,
-    "titles.zh.measurement": 3822,
-    "titles.zh.matter": 4923,
+    "titles.zh.measurement": 4140,
+    "titles.zh.matter": 5629,
     "titles.zh.life": 10109,
     "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
     "titles.zh.society": 20886,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
-    "titles.en.waves": 6413,
+    "titles.en.waves": 6611,
     "titles.en.circuits": 1871,
     "titles.en.systems": 4587,
-    "titles.en.measurement": 4379,
-    "titles.en.matter": 5955,
+    "titles.en.measurement": 4673,
+    "titles.en.matter": 6752,
     "titles.en.life": 12210,
     "titles.en.earth": 6100,
     "titles.en.computing": 27455,
@@ -29831,5 +30336,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 115165
+  "upfrontBytes": 116303
 }

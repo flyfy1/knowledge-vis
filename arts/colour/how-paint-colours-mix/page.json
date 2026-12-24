@@ -1,0 +1,37 @@
+{
+  "slug": "how-paint-colours-mix",
+  "kind": "essay",
+  "created": "2026-12-24",
+  "status": "live",
+  "category": "arts",
+  "subtopic": "colour",
+  "stage": "senior",
+  "path": "arts/colour/how-paint-colours-mix/",
+  "tags": [
+    { "zh": "色彩", "en": "Colour" },
+    { "zh": "颜料", "en": "Paint" },
+    { "zh": "光学", "en": "Optics" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["data.js", "reach.js", "models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224b",
+  "generators": [{ "run": "tools/figures.cjs", "writes": ["figures/dg-*.html"] }],
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；数字逐条查过来源（部分只读到摘要，见 BRIEF.md），模型用没有参与拟合的实测样片检验过。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; figures were checked against sources (some only in abstract, see BRIEF.md) and the model was tested on measured films kept out of the fit."
+  },
+  "dynamicKeys": {
+    "u": ["pct", "um"],
+    "p": ["ChromeYellowOtero", "ChromeYellow", "Minium", "Vermillion", "Cochineal", "EmeraldGreen", "ViridianGreen", "CobaltBlue", "UltramarineBlue", "PrussianBlue", "ZincWhite", "BoneBlack"],
+    "w": ["purple", "pink", "orange", "brown", "olive", "tan", "crimson", "red", "yellow", "yellowgreen", "green", "bluegreen", "blue", "nearblack", "nearwhite", "grey"],
+    "ch1.say": ["one", "pred", "grey"],
+    "ch1.kind": ["one", "fit", "pred", "grey"],
+    "ch3.say": ["hit", "near", "far"],
+    "ch4.say": ["glow", "orange", "brown"],
+    "ch4.w": ["glow", "orange", "brown"],
+    "ch6.say": ["same", "more"],
+    "ch8.say": ["same", "more", "less", "even"],
+    "ch9.say": ["hide", "near", "thin", "ultra"]
+  }
+}

@@ -165,7 +165,7 @@ Mint is the mirror image of chilli. Menthol acts on TRPM8, a gate that normally 
 
 **Alcohol burns too.** In cells, alcohol lowered the threshold of TRPV1 from about 42 °C to about 34 °C, which is cooler than the inside of your mouth. That was measured in 2002. With spicy food and strong liquor, two burns meet.
 
-The figure of 50 comes from Sichuan pepper dabbed on lips in a laboratory, with few people. Nobody promises that the pepper in your bowl runs at exactly 50. {.take}
+The figure of 50 comes from Sichuan pepper dabbed on lips in a laboratory, with few people. Nobody promises that the pepper in your bowl runs at exactly 50. The sting of an onion is no taste either: it comes from a molecule that drifts into the eyes; see [[why-onions-make-you-cry#ch3|Why Do Onions Make You Cry?, chapter 3]]. {.take}
 
 ## What does the Scoville scale measure? {#ch4}
 

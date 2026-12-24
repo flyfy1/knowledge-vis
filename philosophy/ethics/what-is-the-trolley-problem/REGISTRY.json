@@ -1,0 +1,33 @@
+{
+  "slug": "what-is-the-trolley-problem",
+  "path": "philosophy/ethics/what-is-the-trolley-problem/",
+  "category": "philosophy",
+  "subtopic": "ethics",
+  "stage": "senior",
+  "title": { "zh": "电车难题：为什么五比一还不够", "en": "The Trolley Problem Explained: Utilitarianism, Rules and What People Choose" },
+  "desc": {
+    "zh": "电车难题问的是：牺牲一个人去救五个人，什么时候可以？从拉杆、推人到环形轨道，看功利主义、义务论等几种看法各自的理由，再看七万人的回答，以及自动驾驶汽车到底会不会遇到它。",
+    "en": "The trolley problem explained: when may you sacrifice one to save five? Compare utilitarianism and deontology, see 70,000 answers, and ask about driverless cars."
+  },
+  "tags": [ { "zh": "伦理学", "en": "Ethics" }, { "zh": "思想实验", "en": "Thought Experiments" }, { "zh": "道德心理学", "en": "Moral Psychology" }, { "zh": "长文", "en": "Long-form Essay" } ],
+  "concepts": [
+    { "id": "trolley-problem-variants", "anchor": "#ch4", "title": { "zh": "电车难题的几个版本：岔道、环形轨道、活板门、推人", "en": "Trolley problem variations: switch, loop, trapdoor, push" },
+      "desc": { "zh": "一次只改一处，看哪条规则改口：谁在动手、危险是不是新造的、那个人的身体是不是手段。", "en": "Change one thing at a time and see which rule changes its answer: who acts, whether the danger is new, whether a body is the means." },
+      "aliases": { "zh": ["天桥难题", "电车难题的变体", "环形轨道"], "en": ["trolley problem variations", "footbridge dilemma", "fat man trolley problem", "bystander at the switch", "loop case"] }, "relatedPages": [] },
+    { "id": "act-rule-consequentialism", "anchor": "#ch2", "title": { "zh": "行为结果主义和规则结果主义", "en": "Act and rule consequentialism" },
+      "desc": { "zh": "该算这一次的后果，还是算一条规则的后果？一个允许破例的小镇，单次划算，变成规则后可能多死人。", "en": "Count the results of one act, or of a rule? In a town that allows an exception, an act that pays once can cost lives as a rule." },
+      "aliases": { "zh": ["功利主义", "结果主义", "规则功利主义", "行为功利主义", "规则结果主义"], "en": ["utilitarianism", "consequentialism", "rule utilitarianism", "act utilitarianism", "rule consequentialism", "act vs rule utilitarianism"] }, "relatedPages": ["ethics-decisions", "veil-of-ignorance", "expected-value"] },
+    { "id": "means-side-effect-distinction", "anchor": "#ch3", "title": { "zh": "手段还是附带结果：双重效应和“不把人当工具”", "en": "Means or side effect: double effect and never merely using people" },
+      "desc": { "zh": "同样的坏结果，是达到目的的手段，还是预见到的附带结果？还有不伤害和去帮助这两种义务的轻重。", "en": "Is the same bad result a means to the aim or a foreseen side effect? And does the duty not to injure outrank the duty to aid?" },
+      "aliases": { "zh": ["义务论", "双重效应", "双重效果原则", "人是目的", "消极义务和积极义务"], "en": ["deontology", "doctrine of double effect", "double effect", "merely as a means", "negative and positive duties", "killing vs letting die"] }, "relatedPages": ["ethics-decisions"] },
+    { "id": "moral-intuition-surveys", "anchor": "#ch5", "title": { "zh": "人们实际上怎么选：道德直觉的调查和实验", "en": "What people choose: surveys of moral intuitions" },
+      "desc": { "zh": "七万人的回答次序处处相同，程度各处不同；讲故事的顺序和语言也会改变回答。", "en": "Seventy thousand people put the stories in the same order everywhere, at different levels. The order and the language of the stories also shift answers." },
+      "aliases": { "zh": ["道德直觉", "道德机器实验", "实验哲学"], "en": ["moral intuitions", "moral machine experiment", "experimental philosophy", "trolley problem statistics"] }, "relatedPages": ["why-we-choose-badly"] },
+    { "id": "thought-experiment-method", "anchor": "#ch9", "title": { "zh": "思想实验有没有用", "en": "Are thought experiments any use?" },
+      "desc": { "zh": "把两个故事做得只差一处，好看清理由。批评者说故事太薄、直觉不稳，也预测不了真实行为。", "en": "Make two stories differ in one respect to see the reasons. Critics say they are thin, rest on shaky intuitions and do not predict behaviour." },
+      "aliases": { "zh": ["思想实验", "思想实验的作用"], "en": ["thought experiment", "thought experiments in ethics", "criticism of the trolley problem"] }, "relatedPages": ["how-arguments-work"] },
+    { "id": "ethics-of-machines-frontier", "anchor": "#ch10", "title": { "zh": "前沿：谁来给机器定规则（2026 年 12 月）", "en": "Frontier: who writes the rules for machines (December 2026)" },
+      "desc": { "zh": "除了“该撞谁”，还要回答多大的风险可以接受、由谁决定。德国法律和联合国法规草案走到了哪一步。", "en": "Besides whom a driverless car should hit, the rules must say how much risk is acceptable and who decides. Where German law and the draft UN regulation stand." },
+      "aliases": { "zh": ["自动驾驶伦理", "机器伦理", "自动驾驶电车难题"], "en": ["self-driving car ethics", "machine ethics", "autonomous vehicle ethics", "self-driving car trolley problem"] }, "relatedPages": ["what-consciousness-is"] }
+  ]
+}

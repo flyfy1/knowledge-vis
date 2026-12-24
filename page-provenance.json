@@ -3659,8 +3659,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-colour-is-20261202",
       "kind": "original",
-      "sourceRevision": "cf7d70e3672dead9e2754dc549663eee2ca9977a",
-      "previousSourceRevision": "0f9d520f1acfcd19940a7d4c39b8e244904f7590",
+      "sourceRevision": "2d1b42bd0c746879f8753fbab9abfe140f4210d2",
+      "previousSourceRevision": "cf7d70e3672dead9e2754dc549663eee2ca9977a",
       "scope": {
         "zh": "整篇长文从零编写：三种视锥，三个数；把所有颜色画在一张图上；光相加，颜料相减；屏幕、打印机各能显示多少；亮度不是线性的；同一条裙子，两种颜色：大脑在猜光源；颜料和结构色从哪来；前沿在哪（2026 年 12 月）：广色域、色觉缺陷矫正、量子点",
         "en": "Whole essay written from scratch: Three cones, three numbers; Plotting every colour on one chart; Adding light, subtracting paint; Screens and printers: how much they can show; Brightness is not linear; The same dress, two colours: the brain is guessing the light; Where pigment and structural colour come from; Where the frontier is (December 2026): wide gamuts, correcting colour blindness, quantum dots"
@@ -3689,8 +3689,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-we-choose-badly-20261202",
       "kind": "original",
-      "sourceRevision": "2a881a7837977a1fc93673285445315363c26330",
-      "previousSourceRevision": "bc22e841454c67292b6ee389f29b2b87b3e0308a",
+      "sourceRevision": "6cee51206fd3dd9df337fc59b89916b13c04281d",
+      "previousSourceRevision": "2a881a7837977a1fc93673285445315363c26330",
       "scope": {
         "zh": "整篇长文从零编写：第一个数字会拖住后面的估计；今天的一块钱和明天的一块钱：不一致的耐心；不选也是一种选；钱在心里分了账户；觉得自己有九成把握的时候；容易想到的就觉得常见；哪些结论站住了：重复实验之后；前沿在哪；收尾：下次做选择之前",
         "en": "Whole essay written from scratch: The first number drags the estimate; Today's money and tomorrow's money: inconsistent patience; Not choosing is also a choice; Money gets split into mental accounts; Feeling 90% sure; What comes to mind easily feels common; Which findings survived: after the replications; Where the frontier is; Wrap-up: before your next choice"
@@ -4105,7 +4105,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-cooking-times-vary-20261210",
       "kind": "original",
-      "sourceRevision": "5e8a4b158d18e24bc63150b62f0646d0de2a66c8",
+      "sourceRevision": "a047229c5acd3725694a84968f9fcbcd7b06a3e3",
       "scope": {
         "zh": "整篇长文从零编写：一块肉要煮多久",
         "en": "Whole essay written from scratch: How Long Food Takes to Cook"
@@ -4114,7 +4114,7 @@
       "path": "food/cooking/why-cooking-times-vary/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "70b87727949b671137857e5f12f0e04ab4926c48"
+      "previousSourceRevision": "5e8a4b158d18e24bc63150b62f0646d0de2a66c8"
     },
     "how-machines-agree": {
       "developer": "Claude Code",
@@ -4140,7 +4140,7 @@
         "zh": "整篇长文从零编写：为什么煎过烤过的更香",
         "en": "Whole essay written from scratch: Why Browned Food Tastes Better"
       },
-      "originalAuthorship": "written in zh and en (gemini-4-hydrogen) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md; one sentence that links to how-bread-rises added by a Claude Code registrar session on 2026-12-23 (commit 49cb613b8); one sentence that links to why-chocolate-turns-white added by a Claude Code registrar session on 2026-12-24 (commit 755625884)",
+      "originalAuthorship": "written in zh and en (gemini-4-hydrogen) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md; one sentence that links to how-bread-rises added by a Claude Code registrar session on 2026-12-23 (commit 49cb613b8); one sentence that links to why-chocolate-turns-white added by a Claude Code registrar session on 2026-12-24 (commit 755625884); one passage corrected, with a link to why-onions-make-you-cry, by a Claude Code registrar session on 2026-12-24 (commit 4f70aea49)",
       "path": "food/cooking/why-browning-tastes-good/index.html",
       "model": "gemini-4-hydrogen",
       "thinking": "thinking medium"
@@ -4520,8 +4520,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-bread-rises-20261223",
       "kind": "original",
-      "sourceRevision": "ef956877aa3c6590ccce5234fd65c6b1cd6ec7e9",
-      "previousSourceRevision": "49cb613b85826475ec329958bb6b86b85c07cd67",
+      "sourceRevision": "a047229c5acd3725694a84968f9fcbcd7b06a3e3",
+      "previousSourceRevision": "ef956877aa3c6590ccce5234fd65c6b1cd6ec7e9",
       "scope": {
         "zh": "整篇长文从零编写：一团面从和面到出锅，经过了什么？；面筋是什么，非揉不可吗？；含水量是什么意思，该加多少水？；酵母是怎么让面团发起来的？；为什么我的面团发不起来？；酸面种和老面靠什么发？；进炉以后，面团为什么还会再胀一截？；面团是在几度变成面包的？；蒸和烤差在哪，馒头为什么没有脆皮？；还有什么没弄清，什么其实有争议？；这次失败了，怎么查原因？",
         "en": "Whole essay written from scratch: What happens to dough on its way to the table?; What is gluten, and do you have to knead?; What does dough hydration mean, and how much water do you need?; How does yeast make bread rise?; Why is my dough not rising?; How does sourdough rise without added yeast?; What is oven spring? Why does bread jump up in the oven?; At what temperature does dough turn into bread?; Steaming or baking: why do steamed buns have no crust?; What is still unknown, and what do bakers argue about?; Why did my bread fail?"
@@ -4535,8 +4535,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-arguments-work-20261223",
       "kind": "original",
-      "sourceRevision": "15f4cef8f189c779f58bccda5f49b07ac1536066",
-      "previousSourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
+      "sourceRevision": "6cee51206fd3dd9df337fc59b89916b13c04281d",
+      "previousSourceRevision": "15f4cef8f189c779f58bccda5f49b07ac1536066",
       "scope": {
         "zh": "整篇长文从零编写：什么是论证？前提、结论，和中间那一步；有效、真、可靠，有什么区别？；“如果……那么……”的四种用法，哪两种靠不住？；所有、有些、没有：怎么用三个圆圈检查？；演绎和归纳有什么区别？大多数论证是在加分；常见的逻辑谬误有哪些？什么时候它们不算错？；稻草人谬误是什么？先把对方的话说强；滑坡谬误是什么？什么时候真的会滑下去？；偷换概念和循环论证错在哪里？；机器会检查论证吗？2026 年的前沿；怎样分析一篇文章的论证？拆一份倡议书",
         "en": "Whole essay written from scratch: What is an argument? Premises, a conclusion, and the step between; Valid vs sound: what is the difference?; Which “if … then” arguments are valid?; All, some, none: how do you test a syllogism with a Venn diagram?; Deductive vs inductive: what if an argument only makes things likely?; What are the most common logical fallacies, and when are they not mistakes?; What is a straw man argument, and what is steelmanning?; Slippery slope fallacy: when does the slope really slip?; What is equivocation, and what is wrong with circular reasoning?; Can AI check an argument? The frontier in 2026; How do you analyse an argument in a text? Take a letter apart"
@@ -4700,8 +4700,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-spicy-is-not-a-taste-20261223",
       "kind": "original",
-      "sourceRevision": "58dc74996194f75f90e9af00e2cc8042a6907a06",
-      "previousSourceRevision": "df392b3c25ed574c0a3bf252019c0a4f86d84b4b",
+      "sourceRevision": "4f70aea49bdc0fe232e99428c3a0c24e0a75a30f",
+      "previousSourceRevision": "58dc74996194f75f90e9af00e2cc8042a6907a06",
       "scope": {
         "zh": "整篇长文从零编写：辣是味觉吗？；辣椒素是什么，为什么吃着会觉得烫？；花椒的麻、薄荷的凉、芥末的冲，也是辣吗？；辣度是怎么量的？史高维尔单位是什么；辣椒加倍，辣会加倍吗？；太辣了，喝什么解辣？牛奶真的有用吗；能吃辣是练出来的吗？；明明是疼，为什么有人爱吃辣？中国人又是怎么吃上辣的；吃辣对身体好不好？会不会得胃溃疡；关于辣，还有什么没弄清？；怎么看懂辣度标签，把一道菜调到刚好？",
         "en": "Whole essay written from scratch: Is spicy a taste?; What is capsaicin, and why does it feel hot?; Are Sichuan pepper, mint and mustard spicy too?; What does the Scoville scale measure?; Does twice the chilli burn twice as much?; Does milk help with spicy food, or water, or sugar?; Can you build up a tolerance to spicy food?; Why do people like spicy food, and how did chillies reach China?; Is spicy food bad for you, or good?; What don't we know yet about spiciness?; How do you read a heat label and get a dish just right?"
@@ -5178,8 +5178,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-consciousness-is-20261223",
       "kind": "original",
-      "sourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
-      "previousSourceRevision": "4a43bf9bc1e304be64f88fd22eaf80c67c62188f",
+      "sourceRevision": "6cee51206fd3dd9df337fc59b89916b13c04281d",
+      "previousSourceRevision": "66c25a10ce61ee84e93c83d3d897eb05db8eb531",
       "scope": {
         "zh": "整篇长文从零编写：“意识”这个词是什么意思？；什么是意识的难问题？；怎么用实验研究意识？；没看见的东西，也会影响你吗？盲视和掩蔽；大脑比你先做决定吗？里贝特实验；意识的主要理论有哪些？；整合信息理论是什么？Φ 怎么算；两个对手理论面对面检验，结果怎样？；意识只是大脑活动吗？二元论、泛心论和错觉论；没有反应的病人，会不会还有意识？；动物有意识吗？人工智能会有意识吗？；看到“科学家解开意识之谜”，该问哪五个问题？",
         "en": "Whole essay written from scratch: What does “consciousness” mean?; What is the hard problem of consciousness?; How can you study consciousness in an experiment?; Can you respond to something you never saw? Blindsight and masking; Does your brain decide before you do? The Libet experiment; What are the main theories of consciousness?; What is integrated information theory? Computing Φ; Two rival theories, one experiment: who won?; Is consciousness just brain activity? Dualism, panpsychism, illusionism; Can an unresponsive patient be aware?; Are animals conscious? Can AI be conscious?; “Scientists solve the mystery of consciousness”: five questions to ask"
@@ -5722,8 +5722,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-coffee-and-tea-extract-20261224",
       "kind": "original",
-      "sourceRevision": "3f9944f19934f4da2a36b7ff5b4402b23b47795f",
-      "previousSourceRevision": "70b87727949b671137857e5f12f0e04ab4926c48",
+      "sourceRevision": "4f70aea49bdc0fe232e99428c3a0c24e0a75a30f",
+      "previousSourceRevision": "3f9944f19934f4da2a36b7ff5b4402b23b47795f",
       "scope": {
         "zh": "整篇长文从零编写：一杯咖啡的浓淡和萃取，怎么算？；真的是先出酸、后出甜、最后出苦吗？；为什么磨得越细，出味越快？；萃取率 18% 到 22% 真是“黄金区”吗？；意式为什么要加压，为什么会又酸又苦？；水温要多高，冷萃真的不酸吗？；六大茶类差在哪里，只是氧化程度吗？；茶为什么会涩、会苦，怎么泡才不会？；一杯有多少咖啡因，在身体里留多久？；还有哪些问题没有定论？；一杯不好喝，先调哪个？",
         "en": "Whole essay written from scratch: How do you work out extraction yield and strength?; Does sour really come out first, then sweet, then bitter?; Why does a finer grind brew faster?; Is an extraction yield of 18% to 22% really ideal?; Why does espresso need pressure, and why can it be sour and bitter at once?; How hot should the water be, and is cold brew really less acidic?; Are the six types of tea just degrees of oxidation?; Why does tea taste bitter and dry, and how do you avoid it?; How much caffeine is in a cup, and how long does it stay?; What is still unsettled?; My cup tastes bad. What should I change first?"
@@ -5737,8 +5737,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-camera-makes-a-picture-20261224",
       "kind": "original",
-      "sourceRevision": "cf7d70e3672dead9e2754dc549663eee2ca9977a",
-      "previousSourceRevision": "0cea3744bc8f0f4b6fae66ce4f6bc8829ba7e859",
+      "sourceRevision": "2d1b42bd0c746879f8753fbab9abfe140f4210d2",
+      "previousSourceRevision": "cf7d70e3672dead9e2754dc549663eee2ca9977a",
       "scope": {
         "zh": "整篇长文从零编写：一个小孔为什么能成像？；镜头比小孔多做了什么？光圈值又是什么意思？；景深是什么？光圈怎么让背景变糊？；快门速度怎么冻住动作，又怎么拍出拖影？；照片为什么有噪点？像素越多越好吗？；ISO 是什么？它真的让传感器更敏感吗？；曝光三要素怎么配合？光圈、快门、ISO 一起动；相机怎么看见颜色？白平衡在平衡什么？；手机没有大镜头，靠什么拍夜景和虚化？；算出来的照片还算照片吗？（截至 2026 年 12 月）；拍照时先动哪个旋钮？五种场面",
         "en": "Whole essay written from scratch: Why does a small hole make an image?; What does a lens add, and what is an f-number?; What is depth of field, and why does a wide aperture blur the background?; How does shutter speed freeze or smear motion?; Why are photos noisy, and are more megapixels better?; What is ISO, and does it make the sensor more sensitive?; How do aperture, shutter speed and ISO work together?; How does a camera see colour, and what does white balance do?; How do phones manage night shots and blurred backgrounds without a big lens?; Is a computed photo still a photo? (as of December 2026); Which setting should you change first? Five situations"
@@ -6110,8 +6110,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-volcanoes-erupt-20261224",
       "kind": "original",
-      "sourceRevision": "02ef269ce0880e410dc738c275235e3a8df3b9bd",
-      "previousSourceRevision": "4bb1b71564ca108fdb7a701fb885839689069be0",
+      "sourceRevision": "a047229c5acd3725694a84968f9fcbcd7b06a3e3",
+      "previousSourceRevision": "02ef269ce0880e410dc738c275235e3a8df3b9bd",
       "scope": {
         "zh": "整篇长文从零编写：地下的石头为什么会熔化？；是什么把岩浆推出地面？；岩浆为什么有的稀、有的稠？；为什么有的火山流，有的火山炸？；火山有哪几种类型，是怎么堆出来的？；火山灰能冲多高？；火山最危险的是熔岩吗？；火山喷发怎么分级？黄石会不会喷？；火山喷发会让全球变冷吗？；火山喷发能预测吗？；去火山旅行之前，该看什么？",
         "en": "Whole essay written from scratch: Why does rock melt underground?; What pushes magma out of the ground?; Why is some magma runny and some sticky?; Why do some volcanoes explode while others flow?; What are the main types of volcanoes, and how do they form?; How high can volcanic ash go?; Is lava the most dangerous part of a volcano?; How are eruptions measured, and will Yellowstone erupt?; Do volcanoes cool the climate?; Can volcanic eruptions be predicted?; What should you check before visiting a volcano?"
@@ -6418,6 +6418,81 @@
       },
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
       "path": "physics/modern/is-time-travel-possible/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "what-is-the-trolley-problem": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-is-the-trolley-problem-20261224",
+      "kind": "original",
+      "sourceRevision": "6cee51206fd3dd9df337fc59b89916b13c04281d",
+      "previousSourceRevision": "cb7eabb94256e8abd51d16c3c14581ac24d52eca",
+      "scope": {
+        "zh": "整篇长文从零编写：电车难题说的是什么？；功利主义是什么意思？数人头够不够？；功利主义和义务论有什么区别？；为什么拉杆可以，推人不行？；人们实际上会怎么选？；各国的人选得一样吗？；直觉可靠吗？；自动驾驶汽车会遇到电车难题吗？；电车难题有用吗？批评者怎么说；前沿：谁来给机器定规则？（2026 年 12 月）；遇到真的两难，这道题能帮什么？",
+        "en": "Whole essay written from scratch: What is the trolley problem?; What is utilitarianism? Is counting heads enough?; Utilitarianism vs deontology: what is the difference?; Why is pulling the lever different from pushing the man?; What do people actually choose?; Does the answer depend on the country?; Can we trust our moral intuitions?; Will self-driving cars face the trolley problem?; Is the trolley problem useful? What do critics say?; Who writes the rules for machines? The frontier in December 2026; How can the trolley problem help with a real dilemma?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "philosophy/ethics/what-is-the-trolley-problem/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-paint-colours-mix": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-paint-colours-mix-20261224",
+      "kind": "original",
+      "sourceRevision": "2d1b42bd0c746879f8753fbab9abfe140f4210d2",
+      "previousSourceRevision": "3d2b80e9a0dcab839debf44cd644a3efcad7b3f6",
+      "scope": {
+        "zh": "整篇长文从零编写：为什么黄颜料加蓝颜料变绿，屏幕上却不会？；光进了颜料，去了哪里？；什么颜色加什么颜色等于紫色？；棕色怎么调？棕色到底是什么颜色？；红加绿为什么会变成一团泥？；为什么一点点蓝就能盖过一大堆白？；为什么加白或加黑，颜色会跑偏？；三原色真的是红黄蓝吗？；为什么颜料涂薄和涂厚，颜色不一样？；关于混色，还有什么没弄清楚？（2026 年 12 月）；调色对照表，以及怎么用",
+        "en": "Whole essay written from scratch: Why do yellow and blue make green in paint but not on a screen?; Where does the light go inside paint?; What colours make purple?; What colours make brown, and what is brown anyway?; Why do red and green paint turn muddy?; Why does a little blue take over all the white?; Why does adding white or black change the hue?; Are red, yellow and blue really the primary colours?; Why does thin paint look different from thick paint?; What is still open about mixing colours? (December 2026); A mixing chart, and how to use it"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "arts/colour/how-paint-colours-mix/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "why-popcorn-pops": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-popcorn-pops-20261224",
+      "kind": "original",
+      "sourceRevision": "a047229c5acd3725694a84968f9fcbcd7b06a3e3",
+      "previousSourceRevision": "713fc0c550b0c5edd6d04419f0c94fa70e311763",
+      "scope": {
+        "zh": "整篇长文从零编写：爆米花的原理是热胀冷缩吗？；水被关在壳里，会怎样？；为什么差不多都在 180 °C 爆？；从硬粒到白花，那一瞬间发生了什么？；“砰”的一声从哪里来，为什么会跳？；为什么有的玉米怎么也爆不开？；太干、太湿，为什么都不行？；蝴蝶形和蘑菇形是怎么来的？；普通玉米为什么爆不成？爆米花机又怎么做到的？；还有什么没弄清？（2026 年 12 月）；想少剩几粒，先看哪三样？",
+        "en": "Whole essay written from scratch: Does popcorn pop because heat makes it expand?; What happens to water sealed inside the hull?; Why do nearly all kernels pop at about 180 °C?; What happens in the instant a kernel turns inside out?; Where does the “pop” sound come from, and why does popcorn jump?; Why do some popcorn kernels not pop?; Why is popcorn that is too dry or too wet no good?; Why does popcorn come in different shapes?; Why won't ordinary corn pop, and how does a popcorn cannon do it?; What is still not known about popcorn? (December 2026); How do you get fewer unpopped kernels?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "food/cooking/why-popcorn-pops/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "why-onions-make-you-cry": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-onions-make-you-cry-20261224",
+      "kind": "original",
+      "sourceRevision": "4f70aea49bdc0fe232e99428c3a0c24e0a75a30f",
+      "previousSourceRevision": "df681d469a3eadfcfb4d79bdbae8d9c13e35a225",
+      "scope": {
+        "zh": "整篇长文从零编写：没切的洋葱为什么不辣眼？；刀到底切开了多少细胞？；让人流泪的到底是什么？；它是怎么到眼睛里的：气体还是小滴？；刀快一点、切慢一点，有用吗？；切洋葱不流泪的方法，哪些真的有人试过？；苹果切开为什么会变黄？；苹果怎么不变黄：柠檬汁、盐水、保鲜膜，哪个真的管用？；大蒜为什么拍碎才香？；有没有不辣眼的洋葱、不变黄的苹果？；换一种菜，怎么猜它切开以后会怎样？",
+        "en": "Whole essay written from scratch: Why doesn't a whole onion make you cry?; How many cells does the knife really open?; What is the chemical in onions that makes you cry?; How does it reach your eyes: gas or droplets?; Does a sharper knife or a slower cut help?; How to cut onions without crying: which tips have been tested?; Why do apples turn brown when exposed to air?; How do you keep apples from turning brown: lemon juice, salt water or cling film?; Why does garlic smell only when crushed?; Are there tearless onions and apples that don't brown?; How can you guess what another vegetable will do when cut?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "food/cooking/why-onions-make-you-cry/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-cheese-is-made": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-cheese-is-made-20261224",
+      "kind": "original",
+      "sourceRevision": "d677617b35c4e7ba4466f9860fdc378a876b84a5",
+      "previousSourceRevision": "0241e4df86b8633e46fd109fd337518c4d4177c3",
+      "scope": {
+        "zh": "整篇长文从零编写：牛奶里有什么？；牛奶怎么凝住：酸和凝乳酶；酸奶、奶豆腐和奶酪差在哪里？；十斤奶能做多少奶酪？；奶酪为什么会拉丝？；为什么有的奶酪怎么煎都不化？；瑞士奶酪为什么有洞？；放几个月，味道从哪里来？；蓝纹、白皮和洗皮：谁住在上面？；不用牛也能做奶酪吗？（2026 年 12 月）；看一块奶酪，猜它会不会化",
+        "en": "Whole essay written from scratch: What is in milk?; How does milk set? Acid and rennet; What separates yogurt, paneer and other cheeses?; How much cheese does milk make?; Why does cheese melt and stretch?; Why doesn't paneer melt?; Why does Swiss cheese have holes?; Where does the flavour of aged cheese come from?; Blue, white and washed rinds: who lives there?; Can cheese be made without cows? (December 2026); Look at a cheese and guess whether it will melt"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "food/cooking/how-cheese-is-made/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
     }

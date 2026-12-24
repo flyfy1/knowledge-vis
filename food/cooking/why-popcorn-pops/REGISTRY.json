@@ -1,0 +1,200 @@
+{
+  "slug": "why-popcorn-pops",
+  "path": "food/cooking/why-popcorn-pops/",
+  "category": "food",
+  "subtopic": "cooking",
+  "stage": "senior",
+  "title": {
+    "zh": "爆米花为什么会爆开：一粒玉米里的高压锅",
+    "en": "Why Does Popcorn Pop? A Pressure Cooker in Every Kernel"
+  },
+  "desc": {
+    "zh": "爆米花的原理不是热胀冷缩，而是关在硬壳里的水变成蒸汽，约 180 °C 时把壳撑破，软掉的淀粉胀成泡沫。讲清为什么有的爆不开、太干太湿为什么不行，附可动手的模型。",
+    "en": "Popcorn pops when water sealed inside the hull turns to steam and bursts it at about 180 °C. Why some kernels never pop, and what sets the shape, with labs."
+  },
+  "tags": [
+    {
+      "zh": "食品科学",
+      "en": "Food Science"
+    },
+    {
+      "zh": "蒸汽与压力",
+      "en": "Steam and Pressure"
+    },
+    {
+      "zh": "淀粉",
+      "en": "Starch"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "popcorn-hull-pressure-vessel",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "爆米花的原理：玉米壳是一口小高压锅",
+        "en": "How popcorn works: the hull as a pressure vessel"
+      },
+      "desc": {
+        "zh": "壳把水关住，加热到远超 100 °C，压力涨到约 8 巴，壳才裂开。",
+        "en": "The hull seals the water in; it heats far beyond 100 °C, and at roughly 8 bar the hull splits."
+      },
+      "aliases": {
+        "zh": [
+          "玉米壳承受的压力",
+          "爆米花里的压力",
+          "爆米花是高压锅吗"
+        ],
+        "en": [
+          "pressure inside a popcorn kernel",
+          "popcorn hull pressure",
+          "superheated water in popcorn"
+        ]
+      },
+      "relatedPages": [
+        "why-cooking-times-vary",
+        "pressure",
+        "materials-science"
+      ]
+    },
+    {
+      "id": "popcorn-critical-temperature",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "爆米花多少度爆开",
+        "en": "What temperature does popcorn pop at"
+      },
+      "desc": {
+        "zh": "各项研究测到 171 到 187 °C；常说的 180 °C 指几乎全部爆开时烤箱的温度，不是一条分界线。",
+        "en": "Studies measured 171 to 187 °C; the usual 180 °C is the oven setting at which nearly all had popped, not a sharp line."
+      },
+      "aliases": {
+        "zh": [
+          "爆米花的温度",
+          "爆米花多少度",
+          "玉米多少度爆开"
+        ],
+        "en": [
+          "what temperature does popcorn pop",
+          "popcorn popping temperature",
+          "popcorn 180 degrees"
+        ]
+      },
+      "relatedPages": [
+        "why-cooking-times-vary"
+      ]
+    },
+    {
+      "id": "starch-foam-expansion",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "淀粉泡沫：硬粒怎样变成白花",
+        "en": "Starch foam: from hard kernel to white flake"
+      },
+      "desc": {
+        "zh": "每颗软化的淀粉粒被自己的蒸汽吹成一个小泡；一大部分蒸汽漏掉了，剩下的已经够。",
+        "en": "Each softened starch grain is blown into a bubble by its own steam; a large part of the steam escapes, and the rest is enough."
+      },
+      "aliases": {
+        "zh": [
+          "爆米花的泡沫结构",
+          "淀粉膨化"
+        ],
+        "en": [
+          "popcorn foam structure",
+          "puffed starch",
+          "how much does popcorn expand"
+        ]
+      },
+      "relatedPages": [
+        "how-bread-rises",
+        "why-volcanoes-erupt"
+      ]
+    },
+    {
+      "id": "unpopped-kernel-leak",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "为什么有的玉米爆不开",
+        "en": "Why some kernels never pop"
+      },
+      "desc": {
+        "zh": "壳破、壳不密或加热太慢，水在压力攒够之前就跑掉了。",
+        "en": "With a cracked or leaky hull, or slow heating, the water is gone before the pressure builds."
+      },
+      "aliases": {
+        "zh": [
+          "爆米花为什么有的爆不开",
+          "玉米粒爆不开",
+          "爆米花哑炮",
+          "怎样让爆米花都爆开"
+        ],
+        "en": [
+          "why do some popcorn kernels not pop",
+          "what makes popcorn not pop",
+          "unpopped kernels",
+          "old maids popcorn"
+        ]
+      },
+      "relatedPages": [
+        "why-cooking-times-vary"
+      ]
+    },
+    {
+      "id": "popcorn-moisture-optimum",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "爆米花玉米的含水量",
+        "en": "Popcorn moisture: too dry, too wet"
+      },
+      "desc": {
+        "zh": "含水 12.5% 到 14% 时，一碗装得最满；太干没推力，太湿兜不住。",
+        "en": "The bowl is fullest at 12.5% to 14% water; drier corn lacks push, wetter corn can’t hold the steam."
+      },
+      "aliases": {
+        "zh": [
+          "爆米花玉米含水量",
+          "玉米太干爆不开",
+          "玉米放久了爆不开"
+        ],
+        "en": [
+          "popcorn moisture content",
+          "how to rehydrate popcorn kernels",
+          "does popcorn go stale unpopped"
+        ]
+      },
+      "relatedPages": [
+        "why-cooking-times-vary"
+      ]
+    },
+    {
+      "id": "popcorn-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "爆米花还没弄清的问题",
+        "en": "Open questions about popcorn"
+      },
+      "desc": {
+        "zh": "壳是不是必需，爆开时的压力有多高，声音从哪里来，形状由什么决定。",
+        "en": "Whether the hull is essential, how high the pressure gets, what makes the sound and what sets the shape."
+      },
+      "aliases": {
+        "zh": [
+          "太空爆米花",
+          "最早的爆米花"
+        ],
+        "en": [
+          "popcorn in space",
+          "oldest popcorn",
+          "popcorn research"
+        ]
+      },
+      "relatedPages": [
+        "how-bread-rises"
+      ]
+    }
+  ]
+}

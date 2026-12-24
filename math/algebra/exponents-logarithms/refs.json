@@ -15,6 +15,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-paint-colours-mix",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "what-colour-is",
    "links": [
     {

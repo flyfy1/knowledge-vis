@@ -1,0 +1,96 @@
+{
+  "slug": "why-popcorn-pops",
+  "kind": "essay",
+  "created": "2026-12-24",
+  "status": "live",
+  "category": "food",
+  "subtopic": "cooking",
+  "stage": "senior",
+  "path": "food/cooking/why-popcorn-pops/",
+  "tags": [
+    {
+      "zh": "食品科学",
+      "en": "Food Science"
+    },
+    {
+      "zh": "蒸汽与压力",
+      "en": "Steam and Pressure"
+    },
+    {
+      "zh": "淀粉",
+      "en": "Starch"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；数字逐条查过来源（部分只读到摘要或转述，见 BRIEF.md），模型拿已发表的数值检验过。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; figures were checked against sources (some only in abstract or second-hand, see BRIEF.md) and the models were tested against published values."
+  },
+  "dynamicKeys": {
+    "u": [
+      "pct",
+      "c",
+      "s",
+      "ms",
+      "m",
+      "um",
+      "bar",
+      "x",
+      "of"
+    ],
+    "ch2.say": [
+      "low",
+      "build",
+      "near",
+      "burst"
+    ],
+    "ch3.say": [
+      "none",
+      "low",
+      "high",
+      "all"
+    ],
+    "ch4.say": [
+      "low",
+      "near",
+      "high"
+    ],
+    "ch5.say": [
+      "start",
+      "crack",
+      "leg",
+      "jump",
+      "land",
+      "second",
+      "sound",
+      "done"
+    ],
+    "ch5.cv": [
+      "see",
+      "see2",
+      "hear",
+      "crack",
+      "leg",
+      "jump",
+      "land",
+      "first",
+      "second"
+    ],
+    "ch6.say": [
+      "whole",
+      "pop",
+      "none"
+    ]
+  }
+}
