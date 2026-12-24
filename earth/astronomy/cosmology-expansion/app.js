@@ -309,6 +309,21 @@ function draw5() {
 
 function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); draw5(); }
 
+/* ---------- 收束里的三选一小测（原版有，合并时丢了，2026-12-24 补回） ---------- */
+function bindQuiz() {
+  const btn = $('checkQuiz'), fb = $('quizFeedback');
+  if (!btn || !fb) return;
+  const show = key => { fb.dataset.key = key; fb.textContent = t(key); fb.style.color = key === 'quizOk' ? C.green : key === 'quizPick' ? C.muted : C.orange; };
+  btn.addEventListener('click', () => {
+    const picked = document.querySelector('input[name="quiz"]:checked');
+    if (!picked) return show('quizPick');
+    show(picked.value === 'b' ? 'quizOk' : picked.value === 'a' ? 'quizBadA' : 'quizBadC');
+  });
+  // the shell calls window.refreshLesson() after a language switch; keep the feedback line in step
+  const prev = window.refreshLesson;
+  window.refreshLesson = () => { if (typeof prev === 'function') prev(); if (fb.dataset.key) fb.textContent = t(fb.dataset.key); };
+}
+
 function setup() {
   $('a0').addEventListener('input', draw0);
   const nextHome = () => { map.hi = (map.hi + 1) % HOMES.length; map.home = HOMES[map.hi].slice(); draw0(); draw1(); };
@@ -339,6 +354,7 @@ function setup() {
   window.addEventListener('resize', () => { cancelAnimationFrame(rz); rz = requestAnimationFrame(refresh); });
   document.addEventListener('visibilitychange', () => { if (document.hidden) finishAll(); });
   window.refreshLesson = refresh;
+  bindQuiz();   // after refreshLesson exists, so the quiz can wrap it
   refresh();
 }
 

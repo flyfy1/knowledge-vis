@@ -3,7 +3,7 @@
 - **页面**：`earth/astronomy/cosmology-expansion/`，lesson，category `earth`、subtopic `astronomy`、stage `university`。
 - **正文来源**：`content.zh.md` / `content.en.md`，由 `node scripts/build-pages.cjs earth/astronomy/cosmology-expansion` 生成 `index.html` 与 `i18n.js`。页面文字只改 Markdown。
 - **模型**：`model.js`（尺度因子与共动坐标、哈勃定律、带本动速度的模拟星表与过原点最小二乘、弗里德曼方程 H² = H₀²(Ωm/a³ + ΩΛ) 的数值积分、共动距离与回看时间、红移）。教学参数：H₀ = 70 km/s/Mpc、Ωm = 0.3、ΩΛ = 0.7、空间平直、忽略辐射。
-- **测试**：`node earth/astronomy/cosmology-expansion/tests/core.cjs`（2026-12-24 共 56,234 项）。每个印在页面上的数都在这里按 `model.js` 重算，并检查双语键一致、占位符一致、页面引用的每个键都存在、每条深链的锚点确实存在。
+- **测试**：`node earth/astronomy/cosmology-expansion/tests/core.cjs`（2026-12-24 共 56,348 项）。每个印在页面上的数都在这里按 `model.js` 重算，并检查双语键一致、占位符一致、页面引用的每个键都存在、每条深链的锚点确实存在。
 
 ## 2026-12-24：两版合并，平行版退役
 
@@ -65,3 +65,19 @@
 > 
 > The page under /en/ showed Chinese to every visitor: its script started in Chinese and ignored the address. It now starts in the language of `data-lang-url`, which scripts/build-lang-pages.cjs writes on `<html>`.
 
+## 2026-12-24 第二位 agent 的独立比对之后改了什么
+
+比对报告：`.agent/kg-1222/round-4/COSMOLOGY-COMPARISON.md`（不在本仓库）。每一条都由本页作者自己复核过：数字用本页 `model.js` 重算，论文逐篇打开摘要。
+
+- **哈勃时间不是年龄的上限**（`t7r2c`、`s9a4`）：有暗能量时年龄可以超过 1/H₀。本页模型里，Ωm 低于 0.263 年龄就超过哈勃时间（Ωm = 0.05 时 1.490 × 哈勃时间，正是第 4 步实验显示的）。同时补上：换成普朗克的 H₀ = 67.4、Ωm = 0.315，同一个公式给出 13.80 Gyr。
+- **最老恒星的年龄**（`s9a4`）：2013 年那个 145 ± 8 亿年比宇宙还老，容易引起误会。现在两个数都写：2013 年用哈勃距离算的 145 ± 8 亿年，2021 年 Tang & Joyce（Res. Notes AAS 5, 117）重算的 120 ± 5 亿年（摘要写的是 12.01 ± 0.05 Gyr，含模型系统误差 12 ± 0.5 Gyr）。论证不受影响：12 > 9.3。
+- **H₀ 的现状**（`s7n`）：原来只写到 2022 年，和站内《引力与时间》那页给的 73.5 ± 0.8 对不上。现在写明普朗克的值依赖标准宇宙模型，补上 H0DN 的多团队综合 73.50 ± 0.81（A&A 708, A166，2026）和 Freedman 等用红巨星得到的约 70.4（70.39 ± 1.22 统计 ± 1.33 系统 ± 0.70，合起来约 ±1.9）。
+- **暗能量不变只是假设**（`s9a5`）：补上 DESI DR2（arXiv 2503.14738）的 3.1σ（BAO + 微波背景）与加超新星后的 2.8–4.2σ，并说明物理学界通常要 5σ。
+- **v = cz 的反对理由**（`s8n`、第 3 步读数）：原文说「z 大时这个式子根本不成立」，可下面的问答又说超光速退行很正常。现在直接给数：z = 1 时 cz 给出 c，本页模型是 0.77c；z = 3 时 3c 对 1.48c。
+- **两个最常被问的问题**（新增 `s9q7`/`s9a7`、`s9q8`/`s9a8`）：「膨胀到哪里去、外面是什么」和「气球比喻错在哪里」。两版都没有，但新的问答正是读者会找的地方。
+- **两条收尾链接**（`s6links`）：《引力透镜》第 2 步讲的是「环有多大、能不能看见」，《狭义相对论》第 0 步讲的是光速对谁都一样——标签照目标页的实际内容重写。
+- **小改**：超光速退行的星系看得见（Davis & Lineweaver, astro-ph/0310808 摘要原话「we can observe galaxies that have, and always have had, recession velocities greater than the speed of light」）；束缚系统不是「被拉住」而是内部根本没有东西在远离；星系团尺度中英文统一；第一张表前补上 Mpc / Gyr / Gly 的说明。
+- **原版的三选一小测补回来了**（`figures/step6-2.html`，收束一节）：三个选项正是本页针对的三种误解，答错时给出对应的解释，并指回第 0 步和第 3 步。语言切换时反馈文字跟着换。
+- **测试加强**（56,348 项）：表格的中文一侧也逐格核对（原来只看中英拼接的字符串，中文错了也能过）、算例的 429 Mpc 与 13.0/13.6/12.4 亿光年、0.77c 与 1.48c、13.80 Gyr、Ωm 0.26 这条分界、z = 10 的 2.2c、新增的两个问答和小测。报告里列出的三种「改了数字还能过」的情况，我逐一改过再跑，现在都会失败。
+
+**仍然没有写的**：可观测宇宙的半径（常引的约 465 亿光年；本页模型含辐射给 45.3 Gly）。两版都没有，等以后作为问答补。

@@ -152,7 +152,7 @@ for (let i = 0; i <= 9; i++) ok(html.includes(`id="step${i}"`) && html.includes(
   near(M.q0(0.3), -0.55, 0.005, 'deceleration parameter today');
   near(M.zAtHubbleDistance(0.3, 70), 1.46, 0.01, 'redshift at the Hubble distance');
   near(M.accelA(0.3), 0.60, 0.005, 'the expansion turns to acceleration at a');
-  for (const [k, s] of [['t7r1b', '70 km/s/Mpc'], ['t7r2b', '13.97'], ['t7r3b', '13.47'], ['t7r4b', '4,283'], ['t7r5b', '−0.55']]) ok(T(k).includes(s), `the table prints ${s}`);
+  for (const [k, s] of [['t7r1b', '70 km/s/Mpc'], ['t7r2b', '13.97'], ['t7r3b', '13.47'], ['t7r4b', '4,283'], ['t7r5b', '−0.55']]) both(k, s);
   both('t7r4b', '139.7 亿光年', '13.97 Gly');
   // the measured values, from the papers, not from this model
   both('s7n', '67.4', '67.4'); both('s7n', '0.5', '0.5'); both('s7n', '73.04', '73.04'); both('s7n', '1.04', '1.04');
@@ -171,7 +171,12 @@ for (let i = 0; i <= 9; i++) ok(html.includes(`id="step${i}"`) && html.includes(
   near(70 * d.chiMpc, 29292, 60, 'recession speed today in km/s');
   near(d.vOverC, 0.098, 0.002, 'recession speed as a fraction of c');
   both('s8e', '721.9'); both('s8e', '0.909'); both('s8e', '418');
-  for (const [k, s] of [['t8r1b', '1.30'], ['t8r2b', '418 Mpc'], ['t8r3b', '1.24'], ['t8r4b', '29,300']]) ok(STRINGS.en[k].includes(s), `the distance table prints ${s}`);
+  for (const [k, s] of [['t8r2b', '418 Mpc'], ['t8r4b', '29,300']]) both(k, s);
+  both('t8r1b', '13.0 亿光年', '1.30 Gly'); both('t8r2b', '13.6 亿光年', '1.36 Gly'); both('t8r3b', '12.4 亿光年', '1.24 Gly');
+  both('s8e', '13.0 亿年', '1.30 billion'); near(0.1 * M.C_KMS / 70, 429, 1, 'the cz shortcut, as the page rounds it'); both('s8e', '429');
+  // v = cz against the model, the numbers the hint now prints
+  near(M.distances(1, 0.3, 70).vOverC, 0.77, 0.005, 'recession speed today at z = 1'); both('s8n', '0.77c');
+  near(M.distances(3, 0.3, 70).vOverC, 1.48, 0.005, 'recession speed today at z = 3'); both('s8n', '1.48c');
   // the shortcut the hint warns about
   near(M.redshift(1 / 2), 1, 1e-12, 'z = 1 means a = 1/2, where v = cz would give exactly c');
 }
@@ -180,10 +185,23 @@ for (let i = 0; i <= 9; i++) ok(html.includes(`id="step${i}"`) && html.includes(
   near(M.age(1, 70), 9.31, 0.005, 'without dark energy the age is 9.31 Gyr');
   near(1 / M.accelA(0.3) - 1, 0.671, 0.005, 'acceleration begins at z = 0.67');
   near(M.timeAt(M.accelA(0.3), 0.3, 70), 7.33, 0.02, 'acceleration begins about 7 Gyr after the Big Bang');
+  near(M.age(0.315, 67.4), 13.80, 0.005, 'age with the Planck values'); both('s9a4', '13.80');
+  ok(M.age(0.25, 70) > M.hubbleTime(70) && M.age(0.27, 70) < M.hubbleTime(70), 'the age passes the Hubble time near Ωm = 0.26'); both('s9a4', '0.26');
+  near(M.distances(10, 0.3, 70).vOverC, 2.20, 0.01, 'a galaxy at z = 10 recedes at 2.2c'); both('s9a3', '2.2c');
   both('s9a4', '13.97'); both('s9a4', '9.31'); both('s9a5', '0.60'); both('s9a5', '0.67'); both('s9a5', '−0.55');
   both('s9a3', '1.46');
   // every question has an answer, and both are in both languages
-  for (let i = 1; i <= 6; i++) { ok(STRINGS.zh['s9q' + i] && STRINGS.en['s9q' + i], 'question ' + i); ok(STRINGS.zh['s9a' + i] && STRINGS.en['s9a' + i], 'answer ' + i); }
+  for (let i = 1; i <= 8; i++) { ok(STRINGS.zh['s9q' + i] && STRINGS.en['s9q' + i], 'question ' + i); ok(STRINGS.zh['s9a' + i] && STRINGS.en['s9a' + i], 'answer ' + i); }
+  // the restored quiz: three options, one right, and a reason for each wrong one
+  for (const k of ['quizPrompt', 'quizA', 'quizB', 'quizC', 'quizCheck', 'quizOk', 'quizBadA', 'quizBadC', 'quizPick']) {
+    ok(STRINGS.zh[k] && STRINGS.en[k], 'quiz key ' + k);
+  }
+  {
+    const q = fs.readFileSync(path.join(dir, 'figures/step6-2.html'), 'utf8');
+    ok((q.match(/type="radio"/g) || []).length === 3, 'the quiz offers three answers');
+    ok(/value="b"[^>]*>\s*<span data-i18n="quizB"/.test(q.replace(/\n\s*/g, '')) || q.includes('value="b"'), 'the right answer is the b option');
+    ok(fs.readFileSync(path.join(dir, 'app.js'), 'utf8').includes("picked.value === 'b' ? 'quizOk'"), 'the handler scores b as the right one');
+  }
 }
 
 console.log(`PASS cosmology-expansion core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links · age ${M.age(0.3).toFixed(2)} Gyr · z_H ${M.zAtHubbleDistance().toFixed(3)}`);

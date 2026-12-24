@@ -24,7 +24,7 @@ The answer first {#s7k .step-kicker i18n=text}
 
 Cosmic expansion means that **the distance between any two galaxies grows by the same factor**, not that galaxies are flying away from some centre. That factor is the **scale factor** a(t), set to a = 1 today. Three formulas tie the observations together: distance **d = a·χ** (χ is the “comoving coordinate”, a label that travels with the expansion), recession speed **v = H₀·d** (Hubble’s law) and wavelength **1 + z = 1/a_emit** (redshift). So the more distant a galaxy, the faster it recedes and the more its light is stretched — and the expansion has no centre: from every galaxy it looks as though everyone else is moving away. {#s7e .explain}
 
-The numbers in one place (this page teaches with H₀ = 70 km/s/Mpc, matter fraction Ωm = 0.3, dark energy ΩΛ = 0.7 and flat space): {#s7f .explain}
+The numbers in one place (this page teaches with H₀ = 70 km/s/Mpc, matter fraction Ωm = 0.3, dark energy ΩΛ = 0.7 and flat space; Mpc is a megaparsec, Gyr a billion years, Gly a billion light-years): {#s7f .explain}
 
 ::: html step7-1
 t7r0a: "Quantity"
@@ -35,7 +35,7 @@ t7r1b: "70 km/s/Mpc"
 t7r1c: "Every extra megaparsec (3.26 million light-years) adds 70 km/s of recession"
 t7r2a: "Hubble time 1/H₀"
 t7r2b: "13.97 Gyr"
-t7r2c: "The age the universe would have at a constant rate — a rough upper bound"
+t7r2c: "The age the universe would have at a constant rate; the real age can be smaller or larger, depending on the history (step 4)"
 t7r3a: "Age of the universe"
 t7r3b: "13.47 Gyr"
 t7r3c: "From integrating the Ωm = 0.3 history (measured: about 13.8 billion years)"
@@ -47,7 +47,7 @@ t7r5b: "−0.55"
 t7r5c: "Negative means accelerating today; the turn is at a ≈ 0.60 (z ≈ 0.67)"
 :::
 
-Measurements of H₀ still disagree: from the cosmic microwave background the Planck satellite gets 67.4 ± 0.5 km/s/Mpc (Planck 2018 results VI, A&A 641, A6), while the SH0ES team, measuring nearby distances directly with Cepheids and supernovae, gets 73.04 ± 1.04 km/s/Mpc — a 5-sigma difference (Riess et al., 2021–2022). The round 70 on this page is for teaching, not a best fit. {#s7n .hint}
+Measurements of H₀ still disagree: from the cosmic microwave background, and assuming the standard model of cosmology, the Planck satellite gets 67.4 ± 0.5 km/s/Mpc (Planck 2018 results VI, A&A 641, A6). The SH0ES team, measuring outwards step by step with Cepheids and supernovae, gets 73.04 ± 1.04, about 5 sigma away (Riess et al., 2022); a combination by many teams, published in 2026, gives 73.50 ± 0.81 (H0DN, A&A 708, A166). Some results fall in between: Freedman et al. (2025), using red giant stars instead, get about 70.4, with a combined error of about ±1.9. Whether the trouble lies in the measurements or in the model is not known. The round 70 on this page is for teaching, not a best fit. {#s7n .hint}
 
 ## If every distance is multiplied by the same number, does the view depend on which galaxy you stand on? {#step0 h2=s0t}
 
@@ -142,7 +142,7 @@ aEmit: "Scale factor when the light left, a_emit"
 play3: "Follow the light home"
 c3a: "Light in transit (ticks: comoving grid)"
 c3b: "Hα line position (nm, log scale)"
-s3readout: "a_emit = {ae} → 1 + z = {opz}, z = {z}. The hydrogen-alpha line at 656.3 nm arrives at {lobs} nm{vis}. In the Ωm = 0.3 model (step 4) this light spent {tl} Gyr in transit. Forcing v = cz would give {cz}c, a formula that stops meaning anything once z is not small."
+s3readout: "a_emit = {ae} → 1 + z = {opz}, z = {z}. The hydrogen-alpha line at 656.3 nm arrives at {lobs} nm{vis}. In the Ωm = 0.3 model (step 4) this light spent {tl} Gyr in transit. Forcing v = cz would give {cz}c, which is a fair estimate only while z is small."
 s3prog: "Light in transit: a = {a} now, wavelength already {l} nm · "
 visIn: ", still visible"
 visOut: ", now infrared and invisible to the eye"
@@ -229,7 +229,7 @@ t8r4b: "0.10c ≈ 29,300 km/s"
 t8r4c: "v = H₀ × comoving distance"
 :::
 
-At small z the three distances are nearly equal and the cz shortcut is good enough. Past about z = 0.1 they separate, and v = cz stops meaning anything at all (it would give c at z = 1 and 3c at z = 3). Steps 3 to 5 are about exactly that. {#s8n .hint}
+At small z the three distances are nearly equal and the cz shortcut is good enough. Past about z = 0.1 they separate more and more, and v = cz drifts off: at z = 1 it gives c, while the recession speed today in this page’s model is 0.77c; at z = 3 it gives 3c against 1.48c. Steps 3 to 5 are about exactly that. {#s8n .hint}
 
 ## Common questions about cosmic expansion {#step9 h2=s9t}
 
@@ -241,23 +241,31 @@ Q&A {#s9k .step-kicker i18n=text}
 
 Where is the centre of the expansion? {#s9q1 .sub tag=h3 i18n=text}
 
-There is none. Step 0 lets you check it: switch the reference galaxy and the view is still “everything is moving away from me”, with all three distances growing by the same a. The picture shows one patch; the grid runs on in every direction, with no edge and no outside. {#s9a1 .explain}
+There is none. Nor was the Big Bang an explosion at one point in space: it happened everywhere at once. Step 0 lets you check it: switch the reference galaxy and the view is still “everything is moving away from me”, with all three distances growing by the same a. The picture shows one patch; the grid runs on in every direction, with no edge and no outside. {#s9a1 .explain}
+
+What is the universe expanding into? {#s9q7 .sub tag=h3 i18n=text}
+
+It does not need anything to expand into. Expansion means that distances inside get longer: you can tell that a has grown by measuring inside the universe alone, and general relativity describes it without any larger space around it. The universe may be infinite; double every gap in an infinite grid and it has expanded without taking anyone else’s room. Whether there is anything else, no observation can say at present. {#s9a7 .explain}
+
+What does the balloon picture get wrong? {#s9q8 .sub tag=h3 i18n=text}
+
+In that picture only the **surface** of the balloon is the universe: the surface has no centre, and every dot sees the others move away. Three things mislead. First, a balloon has a middle inside it and a room around it; neither counts in the picture. Second, dots drawn on it swell too, and real galaxies do not; coins glued to the balloon are closer. Third, its surface is curved and finite, while space as measured is flat within the errors and may be infinite. {#s9a8 .explain}
 
 If the universe grows, do the Earth, the Solar System and atoms grow too? {#s9q2 .sub tag=h3 i18n=text}
 
-No. Galaxies, stars and atoms are held together by their own gravity or by electromagnetic forces, far stronger than the expansion, and their size is set by that balance. Expansion shows up only above the scale of galaxy clusters: a cluster itself spans a few million to some tens of millions of light-years, and only beyond that does gravity stop holding the expansion down. {#s9a2 .explain}
+No. Galaxies, stars and atoms are held together by their own gravity or by electromagnetic forces, and their size is set by that balance. Nothing inside them is moving apart; it is not that they expand and are held back. Expansion shows up only above the scale of galaxy clusters: a cluster itself spans a few million to ten million light-years or more, and only beyond that do galaxies move apart with the expansion. {#s9a2 .explain}
 
 Can galaxies recede faster than light? Doesn’t that break relativity? {#s9q3 .sub tag=h3 i18n=text}
 
-They can, and it does not. v = H₀·χ grows with distance, so beyond the Hubble distance c/H₀ (13.97 billion light-years in this page’s model, redshift z ≈ 1.46) today’s recession speed exceeds c. What relativity forbids is overtaking light where you are: those galaxies pass no light locally; the space between us and them is getting longer. Step 5 shows that line. {#s9a3 .explain}
+They can, and it does not. v = H₀·χ grows with distance, so beyond the Hubble distance c/H₀ (13.97 billion light-years in this page’s model, redshift z ≈ 1.46) today’s recession speed exceeds c. What relativity forbids is overtaking light where you are: those galaxies pass no light locally; the space between us and them is getting longer. We can still see such galaxies: one at z = 10 recedes at 2.2c today. Its light was at first carried away from us by the expansion, then reached a region receding slower than light, and only from there got closer to us. The dashed line in step 5 is the Hubble distance. {#s9a3 .explain}
 
 How old is the universe, and how does expansion give an age? {#s9q4 .sub tag=h3 i18n=text}
 
-The Hubble time 1/H₀ is the rough upper bound: 13.97 Gyr for H₀ = 70. The real age depends on the expansion history — matter slows it, dark energy speeds it up. This page’s model (Ωm = 0.3) gives 13.47 Gyr, the same ballpark as the measured 13.8 billion years. Without dark energy (Ωm = 1) the age would be 9.31 Gyr, younger than the oldest known stars — Hubble dates HD 140283 at 14.5 ± 0.8 billion years — one of the reasons dark energy is taken seriously. Step 4 lets you drag that parameter. {#s9a4 .explain}
+The Hubble time 1/H₀ gives the rough figure: 13.97 Gyr for H₀ = 70. The real age depends on the expansion history: matter slows the expansion, which makes the age smaller than that; dark energy speeds it up, which makes the age larger, and below about Ωm = 0.26 it even exceeds the Hubble time. This page’s model (Ωm = 0.3) gives 13.47 Gyr; put in Planck’s H₀ = 67.4 and Ωm = 0.315 and the same formula gives 13.80 Gyr, the usual 13.8 billion years. Without dark energy (Ωm = 1) the age would be 9.31 Gyr, younger than the oldest known stars (HD 140283, for example: 14.5 ± 0.8 billion years in a 2013 study using a Hubble distance, 12 ± 0.5 when it was worked out again in 2021), one of the reasons dark energy is taken seriously. Step 4 lets you drag that parameter. {#s9a4 .explain}
 
 Is the expansion speeding up or slowing down? {#s9q5 .sub tag=h3 i18n=text}
 
-It slowed down first and speeds up now. Matter is thinned out by the expansion (its density falls as 1/a³) while dark energy’s density stays constant, so dark energy wins in the end. In this page’s model (Ωm = 0.3) the turn happens at a scale factor a ≈ 0.60, that is redshift z ≈ 0.67, some 7 billion years after the Big Bang; today’s deceleration parameter is q₀ = −0.55, and a negative value means acceleration. {#s9a5 .explain}
+It slowed down first and speeds up now. Matter is thinned out by the expansion (its density falls as 1/a³) while dark energy, if it is a cosmological constant, keeps the same density, so it wins in the end. In this page’s model (Ωm = 0.3) the turn happens at a scale factor a ≈ 0.60, that is redshift z ≈ 0.67, some 7 billion years after the Big Bang; today’s deceleration parameter is q₀ = −0.55, and a negative value means acceleration. Whether dark energy really is constant is not settled: in March 2025 the DESI galaxy survey, combined with the microwave background, preferred a dark energy that changes with time, at 3.1σ, or 2.8 to 4.2σ with supernovae added, depending on the sample. Physicists usually wait for 5σ before they say “discovery”. The page linked in step 4 has what happened next. {#s9a5 .explain}
 
 Is cosmological redshift the same as the Doppler effect? {#s9q6 .sub tag=h3 i18n=text}
 
@@ -277,6 +285,18 @@ The thread, step by step. **Step 0**: uniform expansion multiplies every distanc
 formula: "d = a · χ\nv = H₀ · d,  H = (da/dt)/a\n1 + z = 1 / a_emit\nH² = H₀² (Ωm/a³ + ΩΛ)"
 :::
 
+::: html step6-2
+quizPrompt: "Quiz: which description of cosmic expansion is the accurate one?"
+quizA: All galaxies blew out of one centre, with the debris flying in every direction
+quizB: On large scales every distance between galaxies stretches by the same a(t)
+quizC: Distant galaxies look red only because they themselves move fast
+quizCheck: Check
+quizOk: Right. a(t) multiplies every distance: there is no centre, and nothing has to fly through space.
+quizBadA: No. An explosion would have a centre and an edge; in step 0, switch the galaxy you watch from — each one finds itself at the centre.
+quizBadC: No. Cosmological redshift comes from space stretching on the way, 1 + z = 1/a at emission, whatever the galaxy was doing at the time. See step 3 and the Q&A.
+quizPick: Pick an answer first.
+:::
+
 Scope: the universe on this page is homogeneous, isotropic and spatially flat, holding only matter and a cosmological constant; radiation is neglected (for z ≤ 10 it changes distances and ages by less than 0.1%). Galaxies, stars and atoms are held together by their own gravity or electromagnetism and do not grow with the expansion, which shows up only on scales beyond galaxy clusters. Step 2 uses simulated data with exact distances; real measurements also fight distance errors, and different methods still disagree on H₀ (about 67 versus about 73). The round values H₀ = 70 and Ωm = 0.3 are for explanation, not the latest precise fit. {#s6bound .hint}
 
-Where to next: [[doppler-effect#step1|the Doppler effect]] (redshift from motion), [[regression-correlation#step1|regression and correlation, step 1]] (how least squares fixes a line), [[gravitational-lensing#step2|gravitational lensing, step 2]] (another way to weigh the distant universe), [[relativity#step0|special relativity]] (why faster-than-light recession is allowed). {#s6links .explain}
+Where to next: [[doppler-effect#step1|the Doppler effect]] (redshift from motion), [[regression-correlation#step1|regression and correlation, step 1]] (how least squares fixes a line), [[gravitational-lensing#step2|gravitational lensing, step 2]] (sizing an Einstein ring with cosmological distances), [[relativity#step0|special relativity]] (what it means that every observer measures the same speed of light). {#s6links .explain}
