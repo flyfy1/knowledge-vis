@@ -266,6 +266,24 @@ xpCap: Called back from 0.5 m to zero. Every curve first rises — the cart driv
 
 The most counter-intuitive line of the lesson is in that table: **to come home, the cart must first drive away.** To return to the left, the rod has to lean left first, and the only way to make it lean left is to **drive right** — otherwise the moment the cart moves left, the rod tips right and the rescue makes things worse. The larger p is, the more obvious that first step backwards: 0.7 cm at p = 2, but 10.4 cm and a 13.7° lean at p = 6. Control theory calls a system that must move the wrong way first **non-minimum phase**; for an inverted pendulum with a position loop it is a trait, not a tuning mistake. {#s7n .hint}
 
+::: html step7-3
+xlAria: Position-loop lab: tilt and cart position against time
+xlLoopOff: Position loop: off
+xlLoopOn: Position loop: on
+xlKick: Scene: kick the rod 5°
+xlMove: Scene: move the cart 0.5 m
+xlP: How fast it comes back, p (1/s)
+xlTheta: Tilt θ (degrees)
+xlX: Cart position x (m)
+xlTime: Time (seconds)
+xlOffKick: The position loop is off: only PD holds the rod (Kp = 19.6, Kd = 3.10). The rod is upright after {ts} s, but the cart has run out to {x} m and is still rolling at {v} m/s after 8 s.
+xlOffMove: The position loop is off: only PD holds the rod. Nothing tells the cart to come home, so it stays where it was moved to.
+xlOnKick: The position loop is on, p = {p}: Kp = {kp}, Kd = {kd}, Kx = {kx}, Kv = {kv}. After the kick the cart runs out to {xm} m and is back at {x} m after 8 s.
+xlOnMove: The position loop is on, p = {p}: Kp = {kp}, Kd = {kd}, Kx = {kx}, Kv = {kv}. The cart first goes {dx} cm the wrong way (the rod tilts to {th}°) and then returns to {x} m.
+:::
+
+Try the switch above: with the loop off the rod stands perfectly while the cart drives away; with it on the cart is called home, and the larger p is, the faster it returns — and **the bigger its first step in the wrong direction**. {#s7lab .hint}
+
 The numbers and the figure in this section come from a second model of the same bot: the same equations (point mass on a light rod, the motor delivering an acceleration directly), but tracking the cart's position and velocity as well, and with no force limit: p = 6 starts by asking for 33 m/s², more than the 25 m/s² the motor has in the labs above. The simulator behind the interactive labs above treats the cart's left-right motion as an illustration of the force and does not feed it back into the dynamics, which is exactly the blind spot this step is about. {#s7src .hint i18n=text}
 
 ## The real world, picking on your tuned parameters {#step6 h2=s6t}

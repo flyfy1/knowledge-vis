@@ -259,6 +259,33 @@ const ok = (cond, what) => { assert.ok(cond, what); checks++; };
   });
 }
 
+/* ── the position lab of the chapter shown as step 6 ── */
+{
+  const fig = fs.readFileSync(path.join(dir, 'figures/step7-3.html'), 'utf8');
+  const app = fs.readFileSync(path.join(dir, 'app.js'), 'utf8');
+  const lay = fs.readFileSync(path.join(dir, 'layout.html'), 'utf8');
+  for (const id of ['s7-canvas', 's7-loop', 's7-kick', 's7-move', 's7-p', 's7-p-val', 's7-readout']) {
+    ok(fig.includes(`id="${id}"`), `the lab has ${id}`);
+  }
+  ok(/min="1.5"[^>]*max="6"/.test(fig), 'the p slider runs from 1.5 to 6');
+  ok(lay.includes('analysis.js'), 'the page loads analysis.js, which the lab computes with');
+  ok(app.includes("window.PENDULUM_ANALYSIS"), 'the lab uses the same module the tests use');
+  const i18n = fs.readFileSync(path.join(dir, 'i18n.js'), 'utf8');
+  for (const k of ['xlAria', 'xlLoopOff', 'xlLoopOn', 'xlKick', 'xlMove', 'xlP', 'xlTheta', 'xlX', 'xlTime',
+    'xlOffKick', 'xlOffMove', 'xlOnKick', 'xlOnMove']) {
+    ok((i18n.match(new RegExp('\\b' + k + ':', 'g')) || []).length === 2, `${k} is defined in zh and en`);
+  }
+  // the numbers the lab prints: the same model the table uses, so the two agree
+  const pd = A.simulate(A.PD4, { L, th0: 5 * D2R, T: 8 });
+  near(A.settleTime(pd, 5 * D2R), 1.35, 0.02, 'lab, loop off: the rod is upright in 1.35 s');
+  near(pd.x[pd.x.length - 1], 2.18, 0.03, 'lab, loop off: the cart has run to 2.18 m');
+  const on = A.simulate(A.placeGains(3, L), { L, x0: 0.5, th0: 0, T: 8 });
+  near((Math.max(...on.x) - 0.5) * 100, 2.0, 0.15, 'lab, loop on at p = 3: 2.0 cm the wrong way, as in the table');
+  near(A.maxAbs(on.th) / D2R, 3.4, 0.15, 'lab, loop on at p = 3: the rod tilts to 3.4°, as in the table');
+  ok(Math.abs(on.x[on.x.length - 1]) < 0.005, 'lab, loop on at p = 3: the cart is home after 8 s');
+  checks += 5;
+}
+
 /* ── the drawn curves themselves: every point of figures/step7-2.html against the model ── */
 {
   const svg = fs.readFileSync(path.join(dir, 'figures/step7-2.html'), 'utf8');

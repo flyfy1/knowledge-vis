@@ -907,6 +907,107 @@ function roHTML(sim, extra) {
   onLangRefresh(() => { upd6(); drawS6(); });
 })();
 
+/* ---------- 第 6 步（锚点 #step7）：位置回路实验 ----------
+   平行版退役前，这一章有一个可动的实验：位置回路开关、两个场景、p 滑块。合并时丢了，
+   2026-12-24 用 analysis.js 的同一套方程补回来（它比 sim-core 多跟踪车的位置与速度）。
+   曲线是一次算好的 8 秒仿真，不是逐帧动画：拖滑块就重算重画。 */
+(function () {
+  const A = window.PENDULUM_ANALYSIS;
+  const sec = document.getElementById('step7');
+  if (!A || !sec || !$('s7-canvas')) return;
+  const state = { loop: false, scene: 'kick' };
+  const COL = { theta: '#ffb454', x: '#6ee7ff', grid: '#22303f', axis: '#43566d', muted: '#9aaabd' };
+
+  function panel(ctx, W, o) {                       // one plot box with ticks and a title line
+    const P = { l: 52, r: W - 12, t: o.top, b: o.bottom };
+    const x = v => P.l + (v - o.xMin) / (o.xMax - o.xMin) * (P.r - P.l);
+    const y = v => P.b - (v - o.yMin) / (o.yMax - o.yMin) * (P.b - P.t);
+    ctx.save();
+    ctx.lineWidth = 1; ctx.font = '11px system-ui, sans-serif'; ctx.fillStyle = COL.muted;
+    ctx.strokeStyle = COL.grid; ctx.strokeRect(P.l + 0.5, P.t + 0.5, P.r - P.l - 1, P.b - P.t - 1);
+    ctx.textAlign = 'right';
+    for (const v of o.yTicks) {
+      ctx.strokeStyle = v === 0 ? COL.axis : COL.grid;
+      ctx.beginPath(); ctx.moveTo(P.l, y(v)); ctx.lineTo(P.r, y(v)); ctx.stroke();
+      ctx.fillText(o.yLabel(v), P.l - 6, y(v) + 4);
+    }
+    ctx.textAlign = 'center';
+    for (let s = 0; s <= o.xMax; s += 2) {
+      ctx.strokeStyle = COL.grid; ctx.beginPath(); ctx.moveTo(x(s), P.b); ctx.lineTo(x(s), P.b + 4); ctx.stroke();
+      if (o.xText) ctx.fillText(String(s), x(s), P.b + 15);
+    }
+    ctx.textAlign = 'left'; ctx.fillStyle = COL.muted; ctx.font = '600 12px system-ui, sans-serif';
+    ctx.fillText(o.title, 6, P.t - 7);
+    ctx.restore();
+    return { x, y, P };
+  }
+  function trace(ctx, m, ts, vs, color) {
+    ctx.save();
+    ctx.beginPath(); ctx.rect(m.P.l, m.P.t, m.P.r - m.P.l, m.P.b - m.P.t); ctx.clip();
+    ctx.strokeStyle = color; ctx.lineWidth = 2.2; ctx.lineJoin = 'round'; ctx.beginPath();
+    for (let i = 0; i < ts.length; i += 4) { const px = m.x(ts[i]), py = m.y(vs[i]); i ? ctx.lineTo(px, py) : ctx.moveTo(px, py); }
+    ctx.stroke(); ctx.restore();
+  }
+  const nice = (lo, hi, minSpan) => {              // round axis limits outwards, at least minSpan wide
+    const span = Math.max(minSpan, hi - lo), step = span > 2 ? 1 : span > 1 ? 0.5 : span > 0.4 ? 0.2 : 0.1;
+    return { lo: Math.floor(lo / step) * step, hi: Math.ceil(hi / step) * step, step };
+  };
+
+  const gains = () => state.loop ? A.placeGains(Number($('s7-p').value), A.L0) : A.PD4;
+  const run = () => A.simulate(gains(), state.scene === 'kick'
+    ? { L: A.L0, th0: 5 * D2R, T: 8 } : { L: A.L0, x0: 0.5, T: 8 });
+
+  function draw() {
+    const cv = $('s7-canvas'), ctx = fitCanvas(cv), W = cv._w, H = cv._h;
+    const r = run();
+    ctx.clearRect(0, 0, W, H);
+    const thMax = Math.max(5, Math.ceil(A.maxAbs(r.th) * R2D / 5) * 5);
+    const pa = panel(ctx, W, { top: 24, bottom: Math.round(H * 0.45), xMin: 0, xMax: 8, yMin: -thMax * 1.1, yMax: thMax * 1.1,
+      yTicks: [-thMax, 0, thMax], yLabel: v => fmt(v, 0) + '°', title: t('xlTheta'), xText: false });
+    trace(ctx, pa, r.t, r.th.map(v => v * R2D), COL.theta);
+    const xr = nice(Math.min(0, ...r.x), Math.max(0, ...r.x), 0.6);
+    const ticks = [];
+    for (let v = xr.lo; v <= xr.hi + 1e-9; v += xr.step) ticks.push(Math.round(v * 1e6) / 1e6);
+    const pb = panel(ctx, W, { top: Math.round(H * 0.45) + 40, bottom: H - 26, xMin: 0, xMax: 8, yMin: xr.lo, yMax: xr.hi,
+      yTicks: ticks.length > 5 ? ticks.filter((_, i) => i % 2 === 0) : ticks, yLabel: v => fmt(v, xr.step < 1 ? 1 : 0),
+      title: t('xlX'), xText: true });
+    trace(ctx, pb, r.t, r.x, COL.x);
+    ctx.save(); ctx.fillStyle = COL.muted; ctx.font = '11px system-ui, sans-serif'; ctx.textAlign = 'right';
+    // the time label shares the lower panel's title row: under the axis it would sit on the "8 s" tick
+    ctx.fillText(t('xlTime'), W - 12, pb.P.t - 7); ctx.restore();
+    return r;
+  }
+
+  function upd() {
+    const r = draw(), g = gains(), p = Number($('s7-p').value);
+    $('s7-p-val').textContent = fmt(p, 1);
+    $('s7-loop').textContent = t(state.loop ? 'xlLoopOn' : 'xlLoopOff');
+    $('s7-loop').setAttribute('aria-pressed', state.loop ? 'true' : 'false');
+    $('s7-kick').setAttribute('aria-pressed', state.scene === 'kick' ? 'true' : 'false');
+    $('s7-move').setAttribute('aria-pressed', state.scene === 'move' ? 'true' : 'false');
+    const xEnd = r.x[r.x.length - 1], xm = Math.max(...r.x);
+    let key, par;
+    if (!state.loop) {
+      key = state.scene === 'kick' ? 'xlOffKick' : 'xlOffMove';
+      par = { ts: fmt(A.settleTime(r, 5 * D2R) || 0, 2), x: fmt(xEnd, 2), v: fmt(r.vEnd, 2) };
+    } else {
+      key = state.scene === 'kick' ? 'xlOnKick' : 'xlOnMove';
+      par = { p: fmt(p, 1), kp: fmt(g.Kp, 1), kd: fmt(g.Kd, 2), kx: fmt(g.Kx, 2), kv: fmt(g.Kv, 2),
+        x: fmt(xEnd, 3), xm: fmt(xm, 3), dx: fmt((xm - 0.5) * 100, 1), th: fmt(A.maxAbs(r.th) * R2D, 1) };
+    }
+    $('s7-readout').textContent = t(key, par);
+  }
+
+  $('s7-loop').addEventListener('click', () => { state.loop = !state.loop; upd(); });
+  $('s7-kick').addEventListener('click', () => { state.scene = 'kick'; upd(); });
+  $('s7-move').addEventListener('click', () => { state.scene = 'move'; upd(); });
+  $('s7-p').addEventListener('input', upd);
+  allCanvases.push($('s7-canvas'));
+  onRedraw(upd);
+  onLangRefresh(upd);
+  upd();
+})();
+
 /* ---------- resize：重适配全部画布并重绘一帧 ---------- */
 let resizeTimer = 0;
 window.addEventListener('resize', () => {

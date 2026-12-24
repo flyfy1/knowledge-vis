@@ -8,7 +8,8 @@
 <link rel="stylesheet" href="style.css?v=c93a56c8">
 <script src="../../../canvas-label-guard.js"></script>
 <script src="sim-core.js?v=21e23664"></script>
-<script src="i18n.js?v=769a3f5e"></script>
+<script src="analysis.js?v=e684bbfc"></script>
+<script src="i18n.js?v=9cce6f65"></script>
 <link rel="stylesheet" href="../../../lesson-shell.css?v=20261116">
 <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261224b">
 </head>
@@ -326,6 +327,21 @@
   <figcaption data-i18n="xpCap">从 0.5 m 处被叫回原点。每条曲线都是先往上走——小车得先开离原点，才能把杆压向该倒的方向——而回得越快（p 越大），这一步反向走得越远：p = 6 时在 0.18 s 处多走出 10.4 cm。p = 2 过了 4 秒还差 1.9 cm 没回到位；p = 3 及以上都已经回到原点。</figcaption>
 </figure>
     <p class="hint" data-i18n-html="s7n">最反直觉的一行就在表里：<strong>要回家，车得先往外走一步。</strong>想往左回原点，就得先让杆向左倒一点，而让杆向左倒的办法是<strong>先往右开</strong>——否则车一往左走，杆就向右倒，越救越糟。p 越大，这一步反向走得越明显：p = 2 时只多走 0.7 cm，p = 6 时要多走 10.4 cm、杆要倾到 13.7°。控制理论把这种「先朝反方向动一下」的系统叫<strong>非最小相位</strong>，它是倒立摆位置回路绕不开的性格，不是没调好。</p>
+    <div class="stage">
+      <canvas id="s7-canvas" height="320" style="height:320px" role="img" data-i18n-aria="xlAria"></canvas>
+    </div>
+    <div class="btn-row">
+      <button class="btn toggle" id="s7-loop" type="button" aria-pressed="false" data-i18n="xlLoopOff">位置回路：关</button>
+      <button class="btn toggle" id="s7-kick" type="button" aria-pressed="true" data-i18n="xlKick">场景：踢杆 5°</button>
+      <button class="btn toggle" id="s7-move" type="button" aria-pressed="false" data-i18n="xlMove">场景：把车挪开 0.5 m</button>
+    </div>
+    <div class="controls">
+      <label><span><span data-i18n="xlP">回正快慢 p（1/s）</span> <span class="val" id="s7-p-val">3.0</span></span>
+        <input type="range" id="s7-p" min="1.5" max="6" step="0.1" value="3">
+      </label>
+    </div>
+    <p class="readout" id="s7-readout" aria-live="polite"></p>
+    <p class="hint" data-i18n-html="s7lab">打开上面的开关自己看一遍：关着的时候杆站得笔直，车却一路开走；打开以后车被叫回原点，而且 p 调得越大，回得越快、<strong>先朝反方向走的那一步也越大</strong>。</p>
     <p class="hint" data-i18n="s7src">本节的数字和上图出自同一辆车的第二套模型：方程一样（点质量 + 轻杆，电机直接给加速度），但额外跟踪车的位置与速度，而且没有推力上限：p = 6 一开始就要 33 m/s²，已经超过上面实验里电机的 25 m/s²。上面那些可交互实验背后的仿真把车身的左右移动只当作出力示意，不反馈进动力学——这正是本步要补的那块盲区。</p>
   </div>
 </section>
@@ -425,7 +441,7 @@
 
 <footer class="site-foot" data-i18n="foot">knowledge.integ.life · 反馈与控制 Feedback & Control —— 一步一交互系列</footer>
 
-<script src="app.js?v=55094b3b"></script>
+<script src="app.js?v=4e13db8d"></script>
 <script src="../../../lesson-shell.js?v=20261116"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>
