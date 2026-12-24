@@ -1,0 +1,99 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-entanglement-is",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "quantum-basics",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "what-quantum-computers-do",
+   "anchor": null
+  },
+  {
+   "from": "ch2.p5",
+   "to": "probability-frequency",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "what-quantum-computers-do",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "what-travels-through-empty-space",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch3.p4",
+   "to": "quantum-basics",
+   "anchor": null
+  },
+  {
+   "from": "ch3.p5",
+   "to": "what-quantum-computers-do",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "binomial-normal",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "hypothesis-testing",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "relativity",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "relativity",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch10.p3",
+   "to": "a-secret-in-public",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch10.p6",
+   "to": "what-quantum-computers-do",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "quantum-basics",
+  "what-quantum-computers-do",
+  "what-travels-through-empty-space",
+  "hypothesis-testing",
+  "binomial-normal",
+  "relativity",
+  "a-secret-in-public"
+ ],
+ "bindings": [
+  "q.rate",
+  "q.diff",
+  "ch2.luck20",
+  "ch2.below20",
+  "ch2.luck500",
+  "ch5.max",
+  "ch5.real",
+  "ch5.vmin",
+  "ch6.s2",
+  "ch7.delft",
+  "ch7.p",
+  "ch7.t",
+  "ch7.eta",
+  "ch7.light",
+  "ch10.eve",
+  "ch10.min"
+ ]
+}
