@@ -1,0 +1,79 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "is-pascals-wager-a-good-bet",
+ "refs": [
+  {
+   "from": "ch3.p4",
+   "to": "expected-value",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch3.p4",
+   "to": "when-buyers-cant-see-quality",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "what-computers-cannot-compute",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch7.p7",
+   "to": "how-habits-form",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch7.p7",
+   "to": "why-we-believe-wrong-things",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "expected-value",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "bayes-updating",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "expected-value",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "what-carbon-should-cost",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "game-theory",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch11.p1",
+   "to": "how-arguments-work",
+   "anchor": "ch2"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "game-theory",
+  "expected-value",
+  "what-computers-cannot-compute",
+  "how-religions-spread",
+  "how-habits-form",
+  "why-we-believe-wrong-things",
+  "bayes-updating",
+  "what-carbon-should-cost",
+  "how-arguments-work"
+ ],
+ "bindings": [
+  "ch3.queue",
+  "ch3.queueEven",
+  "ch3.two",
+  "ch3.three"
+ ]
+}
