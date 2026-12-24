@@ -207,7 +207,7 @@ lblWhere: cyan: stays in the air · green: land · blue: ocean
 s3ro0: No emissions means nothing to track.
 s3ro: E = {E}, year {yr}: cumulative emissions {cum} GtC = air {a} + land {l} + ocean {o} = {sum} GtC.
 lblStop: stop
-s4ro: Stop at year {ys}: air at {pk} ppm at that moment; 100 years later {later} ppm, still {rem}% of the original excess; at year 300 {end} ppm.
+s4ro: Stop at year {ys}: air at {pk} ppm at that moment; 100 years later {later} ppm, still {rem}% of the original excess; in year 300 of the chart, {end} ppm.
 :::
 
 ## How do you do the sums of the carbon cycle? {#step6 h2=s6t pre=1}

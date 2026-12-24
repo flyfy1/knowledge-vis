@@ -85,6 +85,8 @@ function boxInfo(id) { const f = fluxes({ A: P.A0, L: P.L0, S: P.S0, D: P.D0 });
   return Object.assign({ turn: B.stock / B.out }, B); }
 const netLand = pct => P.phot * pct / 100;                       // GtC/yr drawn out of the air when photosynthesis exceeds respiration by pct %
 const f1 = v => (Math.round(v * 10) / 10).toFixed(1).replace('-', '−'), f0 = v => String(Math.round(v)), f2 = v => (Math.round(v * 100) / 100).toFixed(2);
+/* rounded parts that add up to the rounded total: the largest part takes the rounding error */
+const parts = (vals, total) => { const r = vals.map(Math.round), i = vals.indexOf(Math.max(...vals)); r[i] += Math.round(total) - r.reduce((a, b) => a + b, 0); return r; };
 const S = { box: 'A', imb: 3, E2: 10, yr2: 100, E3: 10, t3: 100, stop4: 50, sc: 0, t6: 10, rev: 10, fert: 0.15, hold: 450 };
 const BOXES = ['A', 'L', 'S', 'D', 'F'], BCOL = { A: '#67d7f9', L: '#74dfaa', S: '#4e83aa', D: '#2b5a85', F: '#b6644e' };
 function boxPos(w, h) { return { F: [w * 0.5, h * 0.15], A: [w * 0.5, h * 0.44], L: [w * 0.16, h * 0.6], S: [w * 0.84, h * 0.52], D: [w * 0.84, h * 0.86] }; }
@@ -114,23 +116,24 @@ function render2() {
   const { ctx, w, h } = setup($('cv2')), L = { x: 44, y: 14, w: w - 60, h: h - 46 }, tr = simulate(constE(S.E2), 100), st = tr[S.yr2];
   const hi = Math.max(560, Math.ceil(toPpm(tr[100].A) / 20) * 20 + 20), P2 = curvePlot(ctx, L, [{ data: tr, col: COL.orange, lw: 3 }], 100, 260, hi);
   line(ctx, P2.X(S.yr2), L.y, P2.X(S.yr2), L.y + L.h, COL.cyan, 1.5, [4, 3]); dot(ctx, P2.X(S.yr2), P2.Y(toPpm(st.A)), 6, COL.cyan);
-  [0, 25, 50, 75, 100].forEach(yy => text(ctx, yy + '', P2.X(yy), L.y + L.h + 14, { align: 'center', size: 10 })); [300, 400, 500].filter(v => v < hi).forEach(pp => text(ctx, pp + '', L.x - 4, P2.Y(pp) + 3, { align: 'right', size: 10 }));
+  [0, 25, 50, 75, 100].forEach(yy => text(ctx, yy + '', P2.X(yy), L.y + L.h + 14, { align: 'center', size: 10 })); [300, 400, 500, 600].filter(v => v < hi).forEach(pp => text(ctx, pp + '', L.x - 4, P2.Y(pp) + 3, { align: 'right', size: 10 }));
   text(ctx, t('axYear'), L.x + L.w, L.y + L.h + 28, { align: 'right', size: 11 }); text(ctx, t('axPpm'), L.x + 4, L.y + 10, { size: 11 });
   $('ro2').textContent = S.E2 === 0 ? t('s2ro0', { yr: S.yr2, ppm: f0(toPpm(st.A)) }) : t('s2ro', { E: S.E2, yr: S.yr2, ppm: f0(toPpm(st.A)), cum: f0(st.cum), af: f0(airborne(st) * 100) });
 }
 function render3() {
   const { ctx, w, h } = setup($('cv3')), st = simulate(constE(S.E3), S.t3)[S.t3], cum = st.cum, dA = st.A - P.A0, dL = st.L - P.L0, dO = (st.S - P.S0) + (st.D - P.D0), L = { x: 14, y: h * 0.28, w: w - 28, h: h * 0.28 };
+  const pg = parts([dA, dL, dO], cum), pc = cum > 0 ? parts([dA, dL, dO].map(v => v / cum * 100), 100) : [0, 0, 0];
   axes(ctx, { x: L.x, y: L.y, w: L.w, h: L.h });
-  if (cum > 0) { let x = L.x; [[dA, COL.cyan, 'lblAtm'], [dL, COL.green, 'lblLand'], [dO, '#4e83aa', 'lblOcean']].forEach(([v, c, k]) => { const ww = v / cum * L.w; ctx.fillStyle = c; ctx.fillRect(x, L.y, Math.max(0, ww), L.h); if (ww > 40) text(ctx, t(k) + ' ' + f0(v / cum * 100) + '%', x + ww / 2, L.y + L.h / 2 + 4, { align: 'center', size: 11, color: '#0a0e14', bold: true }); x += ww; }); }
+  if (cum > 0) { let x = L.x; [[dA, COL.cyan, 'lblAtm'], [dL, COL.green, 'lblLand'], [dO, '#4e83aa', 'lblOcean']].forEach(([v, c, k], i) => { const ww = v / cum * L.w; ctx.fillStyle = c; ctx.fillRect(x, L.y, Math.max(0, ww), L.h); if (ww > 40) text(ctx, t(k) + ' ' + pc[i] + '%', x + ww / 2, L.y + L.h / 2 + 4, { align: 'center', size: 11, color: '#0a0e14', bold: true }); x += ww; }); }
   text(ctx, t('lblEmitted', { c: f0(cum) }), L.x, L.y - 10, { size: 12, color: COL.red, bold: true });
   text(ctx, t('lblWhere'), L.x, L.y + L.h + 22, { size: 11 });
-  $('ro3').textContent = cum > 0 ? t('s3ro', { E: S.E3, yr: S.t3, cum: f0(cum), a: f0(dA), l: f0(dL), o: f0(dO), sum: f0(dA + dL + dO) }) : t('s3ro0');
+  $('ro3').textContent = cum > 0 ? t('s3ro', { E: S.E3, yr: S.t3, cum: f0(cum), a: pg[0], l: pg[1], o: pg[2], sum: f0(cum) }) : t('s3ro0');
 }
 function render4() {
   const { ctx, w, h } = setup($('cv4')), L = { x: 44, y: 14, w: w - 60, h: h - 46 }, ys = S.stop4, tr = simulate(stopAt(10, ys), 300), hi = Math.max(400, Math.ceil(toPpm(Math.max.apply(null, tr.map(s => s.A))) / 20) * 20 + 20);
   const P4 = curvePlot(ctx, L, [{ data: tr, col: COL.orange, lw: 3 }], 300, 260, hi); line(ctx, P4.X(ys), L.y, P4.X(ys), L.y + L.h, COL.red, 1.5, [4, 3]); text(ctx, t('lblStop'), P4.X(ys) + 4, L.y + 12, { size: 11, color: COL.red });
   [300, 350, 400, 450, 500].filter(v => v < hi).forEach(pp => text(ctx, pp + '', L.x - 4, P4.Y(pp) + 3, { align: 'right', size: 10 }));
-  [0, 100, 200, 300].forEach(yy => text(ctx, yy + '', P4.X(yy), L.y + L.h + 14, { align: 'center', size: 10 })); text(ctx, t('axYear'), L.x + L.w, L.y + L.h + 28, { align: 'right', size: 11 }); text(ctx, t('axPpm'), L.x + 4, L.y + 10, { size: 11 });
+  [0, 100, 200, 300].forEach(yy => text(ctx, yy + '', P4.X(yy), L.y + L.h + 14, { align: 'center', size: 10 })); text(ctx, t('axYear'), L.x + L.w, L.y + L.h + 28, { align: 'right', size: 11 }); text(ctx, t('axPpm'), 8, L.y - 4, { size: 11 });
   const pk = tr[ys].A - P.A0, later = tr[Math.min(300, ys + 100)].A - P.A0; dot(ctx, P4.X(Math.min(300, ys + 100)), P4.Y(toPpm(tr[Math.min(300, ys + 100)].A)), 5, COL.cyan);
   $('ro4').textContent = t('s4ro', { ys: ys, pk: f0(toPpm(pk + P.A0)), later: f0(toPpm(later + P.A0)), rem: f0(later / pk * 100), end: f0(toPpm(tr[300].A)) });
 }
@@ -139,9 +142,10 @@ function render5() {
   const P5 = curvePlot(ctx, L, trs.map((d, i) => ({ data: d, col: cols[i], lw: i === S.sc ? 3.5 : 1.2 })), 150, 260, 620);
   [300, 400, 500, 600].forEach(pp => text(ctx, pp + '', L.x - 4, P5.Y(pp) + 3, { align: 'right', size: 10 }));
   [0, 50, 100, 150].forEach(yy => text(ctx, yy + '', P5.X(yy), L.y + L.h + 14, { align: 'center', size: 10 })); text(ctx, t('axYear'), L.x + L.w, L.y + L.h + 28, { align: 'right', size: 11 }); text(ctx, t('axPpm'), L.x + 4, L.y + 10, { size: 11 });
+  scenName.forEach((k, i) => text(ctx, t(k), L.x + L.w - 2, P5.Y(toPpm(trs[i][150].A)) + [-8, -8, -18, -6][i], { align: 'right', size: 11, color: cols[i], bold: i === S.sc }));
   scenName.forEach((k, i) => { const b = $('sc' + i); b.classList.toggle('active', i === S.sc); b.setAttribute('aria-pressed', i === S.sc ? 'true' : 'false'); });
   const tr = trs[S.sc], pk = Math.max.apply(null, tr.map(s => s.A));
-  $('ro5').textContent = t('s5ro', { name: t(scenName[S.sc]), pk: f0(toPpm(pk)), end: f0(toPpm(tr[150].A)), cum: f0(tr[150].cum) });
+  $('ro5').textContent = t('s5ro', { name: t(scenName[S.sc]), pk: f0(toPpm(pk)), end: f0(toPpm(tr[150].A)), cum: f0(tr[150].cum / 10) * 10 }); // the quarter-year sum of the falling path is 1 GtC high
 }
 function render6() {
   const { ctx, w, h } = setup($('cv6')), L = { x: 44, y: 28, w: w - 60, h: h - 60 }, tr = pulseRun(100, 200), X = y => L.x + y / 200 * L.w, Y = v => L.y + L.h - v * L.h, st = tr[S.t6];
@@ -157,8 +161,8 @@ function render6() {
 const sinks = (revelle, beta) => { const st = simulate(constE(10), 100, { revelle, beta })[100]; return { a: (st.A - P.A0) / st.cum, l: (st.L - P.L0) / st.cum, o: (st.S - P.S0 + st.D - P.D0) / st.cum }; };
 function render7() {
   const { ctx, w, h } = setup($('cv7')), L = { x: 14, w: w - 28 }, now = sinks(S.rev, S.fert), ref = sinks(P.revelle, P.beta);
-  [[ref, 'sk0', 0.18, 0.55], [now, 'sk1', 0.62, 1]].forEach(([v, k, y, al]) => { text(ctx, t(k), L.x, h * y - 6, { size: 12 }); let x = L.x; [[v.a, COL.cyan, 'lblAtm'], [v.l, COL.green, 'lblLand'], [v.o, '#4e83aa', 'lblOcean']].forEach(([q, c, n]) => { const ww = q * L.w; ctx.globalAlpha = al; ctx.fillStyle = c; ctx.fillRect(x, h * y, Math.max(0, ww), h * 0.22); ctx.globalAlpha = 1; if (ww > 76) text(ctx, t(n) + ' ' + f0(q * 100) + '%', x + ww / 2, h * (y + 0.11) + 4, { align: 'center', size: 12, color: '#0a0e14', bold: true }); x += ww; }); });
-  $('ro7').textContent = t('skRo', { a: f0(now.a * 100), l: f0(now.l * 100), o: f0(now.o * 100) });
+  [[ref, 'sk0', 0.18, 0.55], [now, 'sk1', 0.62, 1]].forEach(([v, k, y, al]) => { text(ctx, t(k), L.x, h * y - 6, { size: 12 }); let x = L.x; [[v.a, COL.cyan, 'lblAtm'], [v.l, COL.green, 'lblLand'], [v.o, '#4e83aa', 'lblOcean']].forEach(([q, c, n], i) => { const ww = q * L.w; ctx.globalAlpha = al; ctx.fillStyle = c; ctx.fillRect(x, h * y, Math.max(0, ww), h * 0.22); ctx.globalAlpha = 1; if (ww > 76) text(ctx, t(n) + ' ' + parts([v.a * 100, v.l * 100, v.o * 100], 100)[i] + '%', x + ww / 2, h * (y + 0.11) + 4, { align: 'center', size: 12, color: '#0a0e14', bold: true }); x += ww; }); });
+  const pn = parts([now.a * 100, now.l * 100, now.o * 100], 100); $('ro7').textContent = t('skRo', { a: pn[0], l: pn[1], o: pn[2] });
 }
 function render8() {
   const { ctx, w, h } = setup($('cv8')), L = { x: 36, y: 28, w: w - 50, h: h - 62 }, H = holdRun(S.hold, 200), X = y => L.x + y / 400 * L.w, Y = v => L.y + L.h - v / 11 * L.h, pts = [[0, 10], [H.held, 10]];

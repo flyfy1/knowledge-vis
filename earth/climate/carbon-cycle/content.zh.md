@@ -207,7 +207,7 @@ lblWhere: 青：留在空气里 · 绿：陆地吸收 · 蓝：海洋吸收
 s3ro0: 没有排放就没有累计量。
 s3ro: E = {E}，第 {yr} 年：累计排放 {cum} GtC = 大气 {a} + 陆地 {l} + 海洋 {o} = {sum} GtC。
 lblStop: 停排
-s4ro: 第 {ys} 年停排：此时大气 {pk} ppm；停排后第 100 年 {later} ppm，仍剩原来超出量的 {rem}%；第 300 年 {end} ppm。
+s4ro: 第 {ys} 年停排：此时大气 {pk} ppm；停排后第 100 年 {later} ppm，仍剩原来超出量的 {rem}%；从开始排放算起的第 300 年 {end} ppm。
 :::
 
 ## 碳循环的账怎么算？ {#step6 h2=s6t pre=1}
