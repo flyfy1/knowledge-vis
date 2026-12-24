@@ -86,9 +86,15 @@ function arcStroke(ctx, from, to, color, width = 3) {
   for (let i = 0; i <= steps; i++) { const p = ptAt(from + len*i/steps); i ? ctx.lineTo(...p) : ctx.moveTo(...p); }
   ctx.strokeStyle = color; ctx.lineWidth = width; ctx.stroke();
 }
-function circleBase(ctx) {
+/* the size of the angle at P: above P when AB lies below it, otherwise below P; never over the chords or outside the picture */
+function pLabel(ctx, g, str, size) {
+  const [x, y] = g.P, up = y < (g.A[1] + g.B[1]) / 2; ctx.font = `${size}px system-ui,sans-serif`;
+  const w = ctx.measureText(str).width, X = Math.max(w/2 + 4, Math.min(316 - w/2, x)), Y = y + (up ? -20 : 20);
+  ctx.fillStyle = '#161b22'; ctx.fillRect(X - w/2 - 3, Y - 8, w + 6, 16); text(ctx, str, X, Y, orange, size);
+}
+function circleBase(ctx, P) {
   ctx.beginPath(); ctx.arc(O[0], O[1], R, 0, 2*Math.PI); ctx.strokeStyle = '#455568'; ctx.lineWidth = 1.5; ctx.stroke();
-  dot(ctx, O, ink, 3.5); text(ctx, 'O', O[0] + 13, O[1] + 15, ink, 13);
+  dot(ctx, O, ink, 3.5); text(ctx, 'O', O[0] + (P && P[0] < O[0] ? -13 : 13), O[1] + 15, ink, 13);
 }
 /* 顶点 V 处 X、Y 之间的角弧（就近一侧）+ 可选数值标签 */
 function angArcC(ctx, V, X, Y, r, color, width = 2) {
@@ -128,7 +134,7 @@ function geom0() {
 }
 function render0() {
   const g = geom0(), ctx = scene('s0-canvas');
-  circleBase(ctx);
+  circleBase(ctx, g.P);
   arcStroke(ctx, g.fb, g.fa, cyan, 3.5);                       // 劣弧高亮
   line(ctx, O, g.A, muted); line(ctx, O, g.B, muted);          // 半径
   line(ctx, g.A, g.B, green, 2);                               // 弦 AB
@@ -136,8 +142,7 @@ function render0() {
   angArcC(ctx, O, g.A, g.B, 30, cyan, 2.2);
   angLabel(ctx, O, g.A, g.B, 52, '∠AOB · ' + t('lbCentral'), cyan, 12);
   angArcC(ctx, g.P, g.A, g.B, 24, orange, 2.2);
-  const lp = ptAt(S.s0.pos, R + 20);
-  text(ctx, '∠APB · ' + t('lbInscribed'), lp[0], lp[1], orange, 12);
+  pLabel(ctx, g, '∠APB · ' + t('lbInscribed'), 12);
   if (Math.abs(S.s0.pos - 90) > 40) text(ctx, t('lbMinor'), ...ptAt(90, R + 17), cyan, 12); else text(ctx, t('lbMinor'), ...ptAt(S.s0.pos >= 90 ? 53 : 127, R + 20), cyan, 12);
   const midOA = [(O[0]+g.A[0])/2, (O[1]+g.A[1])/2];
   text(ctx, t('lbRadius'), midOA[0] - 20, midOA[1] - 6, muted, 12);
@@ -159,7 +164,7 @@ function geom1() {
 function set1Pos(pos) { const [fa, fb] = AB1(S.s1.central); S.s1.pos = clampArcInterior(pos, fa, fb + 360, 2); render1(); }
 function render1() {
   const g = geom1(), ctx = scene('s1-canvas');
-  circleBase(ctx);
+  circleBase(ctx, g.P);
   arcStroke(ctx, g.fb, g.fa, cyan, 3.5);
   line(ctx, O, g.A, muted); line(ctx, O, g.B, muted);
   line(ctx, g.A, g.B, green, 2);
@@ -167,8 +172,7 @@ function render1() {
   angArcC(ctx, O, g.A, g.B, 30, cyan, 2.2);
   angLabel(ctx, O, g.A, g.B, 50, '∠AOB', cyan, 12);
   angArcC(ctx, g.P, g.A, g.B, 24, orange, 2.2);
-  const lp = ptAt(S.s1.pos, R + 20);
-  text(ctx, '∠APB ' + fmt1(g.apb) + '°', lp[0], lp[1], orange, 12.5);
+  pLabel(ctx, g, '∠APB ' + fmt1(g.apb) + '°', 12.5);
   dot(ctx, g.A, cyan); dot(ctx, g.B, pink); dot(ctx, g.P, orange);
   ptLetter(ctx, g.A, 'A', cyan); ptLetter(ctx, g.B, 'B', pink);
   ctx.restore();
@@ -259,7 +263,7 @@ function geom3() {
 function set3Pos(pos) { const g = geom3(); S.s3.pos = clampOffPoints(pos, [g.fa, g.fb]); render3(); }
 function render3() {
   const g = geom3(), ctx = scene('s3-canvas'), d = S.s3.d;
-  circleBase(ctx);
+  circleBase(ctx, g.P);
   line(ctx, g.A, g.B, green, 2.2);
   const midAB = [(g.A[0]+g.B[0])/2, (g.A[1]+g.B[1])/2];
   text(ctx, (d === 0 ? t('lbDiameter') : t('lbChord')) + ' AB', midAB[0], midAB[1] - 16, green, 12);
@@ -272,8 +276,7 @@ function render3() {
     const U = [u[0]/lu*s, u[1]/lu*s], V = [v[0]/lv*s, v[1]/lv*s];
     poly(ctx, [[g.P[0]+U[0], g.P[1]+U[1]], [g.P[0]+U[0]+V[0], g.P[1]+U[1]+V[1]], [g.P[0]+V[0], g.P[1]+V[1]]], null, orange);
   }
-  const lp = ptAt(S.s3.pos, R + 20);
-  text(ctx, '∠APB ' + fmt1(g.apb) + '°', lp[0], lp[1], orange, 12.5);
+  pLabel(ctx, g, '∠APB ' + fmt1(g.apb) + '°', 12.5);
   dot(ctx, g.A, cyan); dot(ctx, g.B, pink); dot(ctx, g.P, orange);
   ptLetter(ctx, g.A, 'A', cyan); ptLetter(ctx, g.B, 'B', pink);
   ctx.restore();
@@ -303,9 +306,9 @@ function geom4() {
 }
 function render4() {
   const g = geom4(), ctx = scene('s4-canvas');
-  circleBase(ctx);
+  circleBase(ctx, g.onMinor ? g.Pp : g.P);
   if (g.onMinor) arcStroke(ctx, g.fa, g.fb + 360, orange, 4); else arcStroke(ctx, g.fb, g.fa, cyan, 4);
-  text(ctx, t('lbMinor'), ...ptAt(90, R + 17), g.onMinor ? muted : cyan, 12);
+  if (g.onMinor) text(ctx, t('lbMinor'), g.P[0] + (g.P[0] >= O[0] ? -80 : 80), O[1] - R - 17, muted, 12); else text(ctx, t('lbMinor'), O[0] + (g.Pp[0] >= O[0] ? -28 : 28), O[1] - R - 17, cyan, 12);
   text(ctx, t('lbMajor'), ...ptAt(285, R + 17), g.onMinor ? orange : muted, 12);
   line(ctx, O, g.A, muted); line(ctx, O, g.B, muted);
   line(ctx, g.A, g.B, green, 2);
@@ -313,8 +316,7 @@ function render4() {
   line(ctx, g.P, g.A, orange, 1.8); line(ctx, g.P, g.B, orange, 1.8);
   angArcC(ctx, g.P, g.A, g.B, 24, orange, 2.2);
   angArcC(ctx, g.Pp, g.A, g.B, 20, muted, 1.6);
-  const lp = ptAt(S.s4.pos, R + 20);
-  text(ctx, '∠APB ' + fmt1(g.apb) + '°', lp[0], lp[1], orange, 12.5);
+  pLabel(ctx, g, '∠APB ' + fmt1(g.apb) + '°', 12.5);
   dot(ctx, g.A, cyan); dot(ctx, g.B, pink); dot(ctx, g.P, orange); ring(ctx, g.Pp, muted, 6);
   ptLetter(ctx, g.A, 'A', cyan); ptLetter(ctx, g.B, 'B', pink);
   const pa = (g.onMinor ? 250 : 90) * Math.PI/180;
@@ -334,15 +336,14 @@ function geom5() {
 }
 function render5() {
   const s = S.s5, g = geom5(), ctx = scene('s5-canvas');
-  circleBase(ctx);
+  circleBase(ctx, g.P);
   arcStroke(ctx, g.fb, g.fa, cyan, 3);
   line(ctx, O, g.A, muted); line(ctx, O, g.B, muted);
   line(ctx, g.A, g.B, green, 2);
   line(ctx, g.P, g.A, orange, 1.6); line(ctx, g.P, g.B, orange, 1.6);
   angArcC(ctx, g.P, g.A, g.B, 24, orange, 2.2);
   angLabel(ctx, O, g.A, g.B, 50, '∠AOB ' + fmt1(g.aob) + '°', cyan, 12);
-  const lp = ptAt(s.q4pos, R + 20);
-  text(ctx, '∠APB ' + fmt1(g.apb) + '°', lp[0], lp[1], orange, 12.5);
+  pLabel(ctx, g, '∠APB ' + fmt1(g.apb) + '°', 12.5);
   dot(ctx, g.A, cyan); dot(ctx, g.B, pink); dot(ctx, g.P, orange);
   ptLetter(ctx, g.A, 'A', cyan); ptLetter(ctx, g.B, 'B', pink);
   ctx.restore();
