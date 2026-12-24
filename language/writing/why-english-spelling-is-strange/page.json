@@ -1,0 +1,91 @@
+{
+  "slug": "why-english-spelling-is-strange",
+  "kind": "essay",
+  "category": "language",
+  "subtopic": "writing",
+  "stage": "senior",
+  "path": "language/writing/why-english-spelling-is-strange/",
+  "tags": [
+    {
+      "zh": "英语拼写",
+      "en": "English Spelling"
+    },
+    {
+      "zh": "不发音的字母",
+      "en": "Silent Letters"
+    },
+    {
+      "zh": "元音大推移",
+      "en": "Great Vowel Shift"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "created": "2026-12-24",
+  "layout": "essay",
+  "scripts": [
+    "data.js",
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224a",
+  "dynamicKeys": {
+    "u": [
+      "pct",
+      "ways",
+      "of200",
+      "pairs",
+      "words",
+      "year",
+      "of7",
+      "groups",
+      "letters"
+    ],
+    "ch1.say": [
+      "s",
+      "v"
+    ],
+    "ch3.say": [
+      "none",
+      "clash",
+      "gap",
+      "step",
+      "late"
+    ],
+    "ch5.st": [
+      "none",
+      "on",
+      "lost",
+      "never",
+      "back"
+    ],
+    "ch5.say": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "ch8.say": [
+      "none",
+      "some",
+      "all",
+      "heart"
+    ],
+    "ch9.say": [
+      "us",
+      "gb"
+    ]
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ]
+}

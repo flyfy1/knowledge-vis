@@ -1,0 +1,96 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-english-spelling-is-strange",
+ "refs": [
+  {
+   "from": "ch2.p4",
+   "to": "how-languages-change",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "vowel-space",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch3.p4",
+   "to": "how-languages-change",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p6",
+   "to": "how-languages-change",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "how-chinese-characters-work",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "how-chinese-characters-work",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "phonemes",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch8.limit2",
+   "to": "how-chinese-characters-work",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "how-chinese-characters-work",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch9.p5",
+   "to": "why-a-few-firms-win",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch11.p4",
+   "to": "why-learning-a-language-is-hard",
+   "anchor": "ch2"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "how-languages-change",
+  "vowel-space",
+  "how-chinese-characters-work",
+  "why-a-few-words-do-most-of-the-work",
+  "why-a-few-firms-win"
+ ],
+ "bindings": [
+  "n.all",
+  "n.spell",
+  "n.read",
+  "ee.ways",
+  "ea.ways",
+  "ea.n",
+  "ea.top",
+  "r.n",
+  "r.miss",
+  "r.miss1",
+  "r.first",
+  "r.all",
+  "r.last",
+  "v.pairs",
+  "v.late",
+  "f.chg",
+  "f.diff9",
+  "h.n",
+  "h.right",
+  "h.near"
+ ]
+}
