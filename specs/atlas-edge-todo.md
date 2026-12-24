@@ -11,7 +11,11 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3309 linked page pairs · 2097 covered by an atlas edge · 14 with no concept on one side · **1198 to do**.
+3782 linked page pairs · 2386 covered by an atlas edge · 14 with no concept on one side · **1382 to do**.
+
+## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
+
+- `frozen-bubble#step0` → `why-oil-and-water-dont-mix#ch7`: frozen-bubble → soap-micelle
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -5071,7 +5075,7 @@ anchor; a link to the page top has no anchor).
 
 - `is-time-travel-possible#ch2` → `how-gps-finds-you#ch7`
 
-## 时间旅行可能吗：祖父悖论怎么破解 / Is Time Travel Possible? The Grandfather Paradox Explained → 宇宙膨胀 · 空间本身在变大 / Cosmic Expansion · Space Itself Gets Larger
+## 时间旅行可能吗：祖父悖论怎么破解 / Is Time Travel Possible? The Grandfather Paradox Explained → 宇宙膨胀：哈勃定律、红移和宇宙年龄怎么算 / Cosmic Expansion: Hubble’s Law, Redshift and the Age of the Universe
 
 - `is-time-travel-possible#ch3` → `cosmology-expansion#step1`: closed-timelike-curve → cosmic-expansion
 

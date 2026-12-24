@@ -9,7 +9,7 @@
 <script src="../../../canvas-label-guard.js"></script>
 <script src="sim-core.js?v=21e23664"></script>
 <script src="analysis.js?v=e684bbfc"></script>
-<script src="i18n.js?v=9cce6f65"></script>
+<script src="i18n.js?v=50fb6897"></script>
 <link rel="stylesheet" href="../../../lesson-shell.css?v=20261116">
 <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261224b">
 </head>
@@ -131,7 +131,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="s2k">第 2 步 · 把圈闭上</p>
     <h2 data-i18n="s2t">机器人是怎么用反馈的？传感器 → 控制器 → 电机 → 再回到传感器</h2>
-    <p class="explain" data-i18n-html="s2e">看上面的回路图：信号沿着圈跑——传感器量到角度，控制器算出该出多大的力，电机驱动轮子，车身角度改变，又被传感器量到……周而复始。下面这辆车装的正是这个圈，只是控制器里只有一条最朴素的规则：<strong>往哪边倾，就往哪边开；倾得越狠，开得越猛。</strong>拖动增益，让它先站住再说（晃，是意料之中的）。 <a class="fourier-link" href="../../systems/lti-systems/#step2">回路里每个盒子都有自己的 h：先看系统对一记冲激的回答 →</a></p>
+    <p class="explain" data-i18n-html="s2e">看上面的回路图：信号沿着圈跑——传感器量到角度，控制器算出该出多大的力，电机驱动轮子，车身角度改变，又被传感器量到……周而复始。下面这辆车装的正是这个圈，只是控制器里只有一条最朴素的规则：<strong>往哪边倾，就往哪边开；倾得越狠，开得越猛。</strong>拖动增益，让它先站住再说（晃，是意料之中的）。 <a class="fourier-link" href="../../systems/lti-systems/#step2">回路里每个盒子都有自己的 h：先看系统对一记冲激的回答 →</a>人骑车也是这样：往哪边倒，就往哪边拐一点，见<a href="../../../engineering/machines/why-bicycles-stay-upright/#ch6">《自行车为什么不会倒》第 6 章</a>。</p>
     <div class="stage">
       <canvas id="s2-loop" height="180" style="height:180px"></canvas>
     </div>
@@ -423,18 +423,22 @@
       <li data-i18n-html="site.bl.7"><a href="../../../economics/money/how-a-crisis-spreads/">一家出事，为什么全市场一起缺钱</a>：<a href="../../../economics/money/how-a-crisis-spreads/#ch4">该文第 4 章</a> → <a href="#step2">本页第 2 步</a></li>
       <li data-i18n-html="site.bl.8"><a href="../../../engineering/control/pid-control/">反馈控制 · 先看差多少，再决定推多少</a>：<a href="../../../engineering/control/pid-control/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
       <li data-i18n-html="site.bl.9"><a href="../../../engineering/flight/how-rockets-reach-orbit/">火箭原理：在太空怎么加速，为什么要分级</a>：<a href="../../../engineering/flight/how-rockets-reach-orbit/#ch9">该文第 9 章</a> → <a href="#step6">本页第 7 步</a></li>
-      <li data-i18n-html="site.bl.10"><a href="../../../engineering/structures/why-bridges-stand/">桥为什么不塌</a>：<a href="../../../engineering/structures/why-bridges-stand/#ch6">该文第 6 章</a> → <a href="#step2">本页第 2 步</a></li>
-      <li data-i18n-html="site.bl.11"><a href="../../../health/body/what-exercise-changes/">运动到底改变了身体什么</a>：<a href="../../../health/body/what-exercise-changes/#ch11">该文第 11 章</a> → <a href="#step2">本页第 2 步</a></li>
-      <li data-i18n-html="site.bl.12"><a href="../../../physics/circuits/power-converters/">升压与降压 · 能量去哪了？</a>：<a href="../../../physics/circuits/power-converters/#step6">该课第 6 步</a> → <a href="#step2">本页第 2 步</a></li>
-      <li data-i18n-html="site.bl.13"><a href="../../../physics/mechanics/chaos-threebody/">混沌与三体 · 初始差一丝，结果天壤</a>：<a href="../../../physics/mechanics/chaos-threebody/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
-      <li data-i18n-html="site.bl.14"><a href="../../../physics/modern/how-a-reactor-stays-critical/">核反应堆怎么做到既不灭也不炸</a>：<a href="../../../physics/modern/how-a-reactor-stays-critical/#ch4">该文第 4 章</a> → <a href="#step2">本页第 2 步</a></li>
-      <li data-i18n-html="site.bl.15"><a href="../../../psychology/emotion/what-stress-does/">压力对身体和脑做了什么</a>：→ <a href="#step2">本页第 2 步</a>；<a href="../../../psychology/emotion/what-stress-does/#ch2">该文第 2 章</a> → <a href="#step2">本页第 2 步</a></li>
-      <li data-i18n-html="site.bl.16"><a href="../kalman/">卡尔曼滤波原理：预测、更新与算例，一步步看懂</a>：<a href="../kalman/#step8">该课第 8 步</a></li>
-      <li data-i18n-html="site.bl.17"><a href="../../systems/lti-systems/">冲激与 LTI · 给系统一巴掌</a>：<a href="../../systems/lti-systems/#step6">该课第 6 步</a> → <a href="#step2">本页第 2 步</a></li>
-      <li data-i18n-html="site.bl.18"><a href="../../transforms/laplace/">拉普拉斯与 ROC · 给频率配一个寿命</a>：<a href="../../transforms/laplace/#step4">该课第 4 步</a> → <a href="#step2">本页第 2 步</a>；<a href="../../transforms/laplace/#step6">该课第 6 步</a> → <a href="#step3">本页第 3 步</a></li>
-      <li data-i18n-html="site.bl.19"><a href="../../../tech/energy/how-electricity-reaches-you/">按下开关的那一刻，电是从哪儿来的</a>：<a href="../../../tech/energy/how-electricity-reaches-you/#ch2">该文第 2 章</a> → <a href="#step2">本页第 2 步</a></li>
-      <li data-i18n-html="site.bl.20"><a href="../../../tech/home/how-a-heat-pump-moves-heat/">冰箱和空调是怎么把热「搬」走的</a>：<a href="../../../tech/home/how-a-heat-pump-moves-heat/#ch4">该文第 4 章</a> → <a href="#step2">本页第 2 步</a></li>
-      <li data-i18n-html="site.bl.21"><a href="../../../tech/home/how-noise-cancelling-works/">降噪耳机原理：声音是怎么被抵消的</a>：<a href="../../../tech/home/how-noise-cancelling-works/#ch6">该文第 6 章</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.10"><a href="../../../engineering/machines/why-bicycles-stay-upright/">自行车为什么骑起来不会倒：平衡、转弯、变速和刹车</a>：<a href="../../../engineering/machines/why-bicycles-stay-upright/#ch6">该文第 6 章</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.11"><a href="../../../engineering/rail/how-trains-stay-on-track/">火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮</a>：<a href="../../../engineering/rail/how-trains-stay-on-track/#ch9">该文第 9 章</a> → <a href="#step4">本页第 4 步</a></li>
+      <li data-i18n-html="site.bl.12"><a href="../../../engineering/ships/why-ships-float/">轮船为什么能浮在水面上，泰坦尼克号为什么会沉</a>：<a href="../../../engineering/ships/why-ships-float/#ch3">该文第 3 章</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.13"><a href="../../../engineering/structures/why-bridges-stand/">桥为什么不塌</a>：<a href="../../../engineering/structures/why-bridges-stand/#ch6">该文第 6 章</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.14"><a href="../../../health/body/what-exercise-changes/">运动到底改变了身体什么</a>：<a href="../../../health/body/what-exercise-changes/#ch11">该文第 11 章</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.15"><a href="../../../physics/circuits/power-converters/">升压与降压 · 能量去哪了？</a>：<a href="../../../physics/circuits/power-converters/#step6">该课第 6 步</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.16"><a href="../../../physics/mechanics/chaos-threebody/">混沌与三体 · 初始差一丝，结果天壤</a>：<a href="../../../physics/mechanics/chaos-threebody/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
+      <li data-i18n-html="site.bl.17"><a href="../../../physics/mechanics/why-things-keep-spinning/">转动惯量、力矩和角动量：转起来的东西为什么停不下来</a>：<a href="../../../physics/mechanics/why-things-keep-spinning/#ch9">该文第 9 章</a></li>
+      <li data-i18n-html="site.bl.18"><a href="../../../physics/modern/how-a-reactor-stays-critical/">核反应堆怎么做到既不灭也不炸</a>：<a href="../../../physics/modern/how-a-reactor-stays-critical/#ch4">该文第 4 章</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.19"><a href="../../../psychology/emotion/what-stress-does/">压力对身体和脑做了什么</a>：→ <a href="#step2">本页第 2 步</a>；<a href="../../../psychology/emotion/what-stress-does/#ch2">该文第 2 章</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.20"><a href="../kalman/">卡尔曼滤波原理：预测、更新与算例，一步步看懂</a>：<a href="../kalman/#step8">该课第 8 步</a></li>
+      <li data-i18n-html="site.bl.21"><a href="../../systems/lti-systems/">冲激与 LTI · 给系统一巴掌</a>：<a href="../../systems/lti-systems/#step6">该课第 6 步</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.22"><a href="../../transforms/laplace/">拉普拉斯与 ROC · 给频率配一个寿命</a>：<a href="../../transforms/laplace/#step4">该课第 4 步</a> → <a href="#step2">本页第 2 步</a>；<a href="../../transforms/laplace/#step6">该课第 6 步</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.23"><a href="../../../tech/energy/how-electricity-reaches-you/">按下开关的那一刻，电是从哪儿来的</a>：<a href="../../../tech/energy/how-electricity-reaches-you/#ch2">该文第 2 章</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.24"><a href="../../../tech/home/how-a-heat-pump-moves-heat/">冰箱和空调是怎么把热「搬」走的</a>：<a href="../../../tech/home/how-a-heat-pump-moves-heat/#ch4">该文第 4 章</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.25"><a href="../../../tech/home/how-noise-cancelling-works/">降噪耳机原理：声音是怎么被抵消的</a>：<a href="../../../tech/home/how-noise-cancelling-works/#ch6">该文第 6 章</a> → <a href="#step3">本页第 3 步</a></li>
     </ul>
   </div>
 </section>

@@ -236,11 +236,12 @@ const STR = {
     "site.bl.5": "<a href=\"../../reactions/mass-conservation/\">质量守恒定律：内容、原因、计算与敞口实验</a>：<a href=\"../../reactions/mass-conservation/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.6": "<a href=\"../../../earth/astronomy/how-stars-live-and-die/\">恒星的一生</a>：<a href=\"../../../earth/astronomy/how-stars-live-and-die/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.7": "<a href=\"../../../earth/astronomy/what-causes-the-northern-lights/\">极光是怎么形成的，太阳风暴有多危险</a>：<a href=\"../../../earth/astronomy/what-causes-the-northern-lights/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.8": "<a href=\"../../../physics/circuits/simple-circuits/\">简单电路 · 电流要走一圈</a>：<a href=\"../../../physics/circuits/simple-circuits/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.9": "<a href=\"../../../physics/electromagnetism/magnetic-force/\">洛伦兹力：公式、左手定则、圆周运动半径与周期</a>：<a href=\"../../../physics/electromagnetism/magnetic-force/#step3\">该课第 3 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.10": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.11": "<a href=\"../../../physics/modern/photoelectric-effect/\">光电效应 · 光是一份一份的</a>：<a href=\"../../../physics/modern/photoelectric-effect/#step5\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.12": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../../physics/modern/why-fusion-is-hard/#ch11\">该文第 11 章</a>"
+    "site.bl.8": "<a href=\"../../../history/evidence/how-carbon-dating-works/\">碳 14 测年法的原理：能测多老，误差有多大</a>：<a href=\"../../../history/evidence/how-carbon-dating-works/#ch2\">该文第 2 章</a>",
+    "site.bl.9": "<a href=\"../../../physics/circuits/simple-circuits/\">简单电路 · 电流要走一圈</a>：<a href=\"../../../physics/circuits/simple-circuits/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.10": "<a href=\"../../../physics/electromagnetism/magnetic-force/\">洛伦兹力：公式、左手定则、圆周运动半径与周期</a>：<a href=\"../../../physics/electromagnetism/magnetic-force/#step3\">该课第 3 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.11": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.12": "<a href=\"../../../physics/modern/photoelectric-effect/\">光电效应 · 光是一份一份的</a>：<a href=\"../../../physics/modern/photoelectric-effect/#step5\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.13": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../../physics/modern/why-fusion-is-hard/#ch11\">该文第 11 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -477,11 +478,12 @@ const STR = {
     "site.bl.5": "<a href=\"../../reactions/mass-conservation/\">Law of Conservation of Mass: Definition, Examples and Math</a>: <a href=\"../../reactions/mass-conservation/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.6": "<a href=\"../../../earth/astronomy/how-stars-live-and-die/\">The Life Cycle of a Star: How Stars Live and Die</a>: <a href=\"../../../earth/astronomy/how-stars-live-and-die/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.7": "<a href=\"../../../earth/astronomy/what-causes-the-northern-lights/\">What Causes the Northern Lights? Solar Storms and Earth's Magnetic Field</a>: <a href=\"../../../earth/astronomy/what-causes-the-northern-lights/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.8": "<a href=\"../../../physics/circuits/simple-circuits/\">Simple Circuits · Current Must Go Round</a>: <a href=\"../../../physics/circuits/simple-circuits/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.9": "<a href=\"../../../physics/electromagnetism/magnetic-force/\">Magnetic Force on a Moving Charge: F = qvB and r = mv/qB</a>: <a href=\"../../../physics/electromagnetism/magnetic-force/#step3\">its step 3</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.10": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.11": "<a href=\"../../../physics/modern/photoelectric-effect/\">The Photoelectric Effect · Light Comes in Packets</a>: <a href=\"../../../physics/modern/photoelectric-effect/#step5\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.12": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../../physics/modern/why-fusion-is-hard/#ch11\">its chapter 11</a>"
+    "site.bl.8": "<a href=\"../../../history/evidence/how-carbon-dating-works/\">How Does Carbon Dating Work, and How Accurate Is It?</a>: <a href=\"../../../history/evidence/how-carbon-dating-works/#ch2\">its chapter 2</a>",
+    "site.bl.9": "<a href=\"../../../physics/circuits/simple-circuits/\">Simple Circuits · Current Must Go Round</a>: <a href=\"../../../physics/circuits/simple-circuits/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.10": "<a href=\"../../../physics/electromagnetism/magnetic-force/\">Magnetic Force on a Moving Charge: F = qvB and r = mv/qB</a>: <a href=\"../../../physics/electromagnetism/magnetic-force/#step3\">its step 3</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.11": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.12": "<a href=\"../../../physics/modern/photoelectric-effect/\">The Photoelectric Effect · Light Comes in Packets</a>: <a href=\"../../../physics/modern/photoelectric-effect/#step5\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.13": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../../physics/modern/why-fusion-is-hard/#ch11\">its chapter 11</a>"
   }
 };
 let currentLang = 'en';

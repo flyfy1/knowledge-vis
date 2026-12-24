@@ -177,14 +177,17 @@ const STR = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../earth/astronomy/cosmology-expansion/\">宇宙膨胀：哈勃定律、红移和宇宙年龄怎么算</a>：<a href=\"../../../earth/astronomy/cosmology-expansion/#step6\">该课第 6 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.2": "<a href=\"../../../earth/astronomy/what-is-a-black-hole/\">黑洞到底是什么</a>：<a href=\"../../../earth/astronomy/what-is-a-black-hole/#ch6\">该文第 6 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../earth/astronomy/what-is-a-black-hole/#ch10\">该文第 10 章</a>",
-    "site.bl.3": "<a href=\"../../electromagnetism/magnetic-force/\">洛伦兹力：公式、左手定则、圆周运动半径与周期</a>：<a href=\"../../electromagnetism/magnetic-force/#step5\">该课第 5 步</a> → <a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.4": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch3\">该文第 3 章</a>；<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch13\">该文第 13 章</a>",
-    "site.bl.5": "<a href=\"../how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../how-a-reactor-stays-critical/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.6": "<a href=\"../how-gravity-bends-time/\">广义相对论：质量怎么让时间变慢、让空间弯曲</a>：<a href=\"../how-gravity-bends-time/#ch3\">该文第 3 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../how-gravity-bends-time/#ch4\">该文第 4 章</a> → <a href=\"#step6\">本页第 6 步</a>",
-    "site.bl.7": "<a href=\"../why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../why-fusion-is-hard/#ch1\">该文第 1 章</a>；<a href=\"../why-fusion-is-hard/#ch11\">该文第 11 章</a>",
-    "site.bl.8": "<a href=\"../../waves/doppler-effect/\">多普勒效应：公式、原理、例题与救护车警笛</a>：<a href=\"../../waves/doppler-effect/#step9\">该课第 9 步</a>",
-    "site.bl.9": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.10": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch7\">该文第 7 章</a>"
+    "site.bl.3": "<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/\">芝诺悖论错在哪里，忒修斯之船还是原来那艘吗</a>：<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch1\">该文第 1 章</a> → <a href=\"#step6\">本页第 6 步</a>",
+    "site.bl.4": "<a href=\"../../electromagnetism/magnetic-force/\">洛伦兹力：公式、左手定则、圆周运动半径与周期</a>：<a href=\"../../electromagnetism/magnetic-force/#step5\">该课第 5 步</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.5": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch3\">该文第 3 章</a>；<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch13\">该文第 13 章</a>",
+    "site.bl.6": "<a href=\"../how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../how-a-reactor-stays-critical/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.7": "<a href=\"../how-gravity-bends-time/\">广义相对论：质量怎么让时间变慢、让空间弯曲</a>：<a href=\"../how-gravity-bends-time/#ch3\">该文第 3 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../how-gravity-bends-time/#ch4\">该文第 4 章</a> → <a href=\"#step6\">本页第 6 步</a>",
+    "site.bl.8": "<a href=\"../is-time-travel-possible/\">时间旅行可能吗：祖父悖论怎么破解</a>：<a href=\"../is-time-travel-possible/#ch2\">该文第 2 章</a> → <a href=\"#step6\">本页第 6 步</a>、<a href=\"#step3\">本页第 3 步</a>；<a href=\"../is-time-travel-possible/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../is-time-travel-possible/#ch4\">该文第 4 章</a> → <a href=\"#step6\">本页第 6 步</a>",
+    "site.bl.9": "<a href=\"../what-entanglement-is/\">量子纠缠是什么意思：两个粒子是不是事先商量好的</a>：<a href=\"../what-entanglement-is/#ch8\">该文第 8 章</a> → <a href=\"#step5\">本页第 5 步</a>、<a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.10": "<a href=\"../why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../why-fusion-is-hard/#ch1\">该文第 1 章</a>；<a href=\"../why-fusion-is-hard/#ch11\">该文第 11 章</a>",
+    "site.bl.11": "<a href=\"../../waves/doppler-effect/\">多普勒效应：公式、原理、例题与救护车警笛</a>：<a href=\"../../waves/doppler-effect/#step9\">该课第 9 步</a>",
+    "site.bl.12": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.13": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch7\">该文第 7 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -362,14 +365,17 @@ const STR = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../earth/astronomy/cosmology-expansion/\">Cosmic Expansion: Hubble’s Law, Redshift and the Age of the Universe</a>: <a href=\"../../../earth/astronomy/cosmology-expansion/#step6\">its step 6</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.2": "<a href=\"../../../earth/astronomy/what-is-a-black-hole/\">What Is a Black Hole, Really?</a>: <a href=\"../../../earth/astronomy/what-is-a-black-hole/#ch6\">its chapter 6</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../earth/astronomy/what-is-a-black-hole/#ch10\">its chapter 10</a>",
-    "site.bl.3": "<a href=\"../../electromagnetism/magnetic-force/\">Magnetic Force on a Moving Charge: F = qvB and r = mv/qB</a>: <a href=\"../../electromagnetism/magnetic-force/#step5\">its step 5</a> → <a href=\"#step5\">this page step 5</a>",
-    "site.bl.4": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch3\">its chapter 3</a>; <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch13\">its chapter 13</a>",
-    "site.bl.5": "<a href=\"../how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../how-a-reactor-stays-critical/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.6": "<a href=\"../how-gravity-bends-time/\">General Relativity Explained: How Mass Bends Space and Time</a>: <a href=\"../how-gravity-bends-time/#ch3\">its chapter 3</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../how-gravity-bends-time/#ch4\">its chapter 4</a> → <a href=\"#step6\">this page step 6</a>",
-    "site.bl.7": "<a href=\"../why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../why-fusion-is-hard/#ch1\">its chapter 1</a>; <a href=\"../why-fusion-is-hard/#ch11\">its chapter 11</a>",
-    "site.bl.8": "<a href=\"../../waves/doppler-effect/\">Doppler Effect: Formula, Examples and Why Sirens Drop</a>: <a href=\"../../waves/doppler-effect/#step9\">its step 9</a>",
-    "site.bl.9": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.10": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch7\">its chapter 7</a>"
+    "site.bl.3": "<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/\">Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained</a>: <a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch1\">its chapter 1</a> → <a href=\"#step6\">this page step 6</a>",
+    "site.bl.4": "<a href=\"../../electromagnetism/magnetic-force/\">Magnetic Force on a Moving Charge: F = qvB and r = mv/qB</a>: <a href=\"../../electromagnetism/magnetic-force/#step5\">its step 5</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.5": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch3\">its chapter 3</a>; <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch13\">its chapter 13</a>",
+    "site.bl.6": "<a href=\"../how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../how-a-reactor-stays-critical/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.7": "<a href=\"../how-gravity-bends-time/\">General Relativity Explained: How Mass Bends Space and Time</a>: <a href=\"../how-gravity-bends-time/#ch3\">its chapter 3</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../how-gravity-bends-time/#ch4\">its chapter 4</a> → <a href=\"#step6\">this page step 6</a>",
+    "site.bl.8": "<a href=\"../is-time-travel-possible/\">Is Time Travel Possible? The Grandfather Paradox Explained</a>: <a href=\"../is-time-travel-possible/#ch2\">its chapter 2</a> → <a href=\"#step6\">this page step 6</a>, <a href=\"#step3\">this page step 3</a>; <a href=\"../is-time-travel-possible/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../is-time-travel-possible/#ch4\">its chapter 4</a> → <a href=\"#step6\">this page step 6</a>",
+    "site.bl.9": "<a href=\"../what-entanglement-is/\">Quantum Entanglement Explained: Did the Two Particles Agree in Advance?</a>: <a href=\"../what-entanglement-is/#ch8\">its chapter 8</a> → <a href=\"#step5\">this page step 5</a>, <a href=\"#step2\">this page step 2</a>",
+    "site.bl.10": "<a href=\"../why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../why-fusion-is-hard/#ch1\">its chapter 1</a>; <a href=\"../why-fusion-is-hard/#ch11\">its chapter 11</a>",
+    "site.bl.11": "<a href=\"../../waves/doppler-effect/\">Doppler Effect: Formula, Examples and Why Sirens Drop</a>: <a href=\"../../waves/doppler-effect/#step9\">its step 9</a>",
+    "site.bl.12": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.13": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch7\">its chapter 7</a>"
   }
 };
 let currentLang = 'en';

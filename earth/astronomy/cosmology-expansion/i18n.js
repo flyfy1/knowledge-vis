@@ -193,7 +193,8 @@ const STRINGS = {
     "site.bl.2": "<a href=\"../gravity-orbits/\">万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走</a>：<a href=\"../gravity-orbits/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.3": "<a href=\"../how-stars-live-and-die/\">恒星的一生</a>：<a href=\"../how-stars-live-and-die/#ch8\">该文第 8 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.4": "<a href=\"../what-dark-matter-is/\">暗物质是什么，和暗能量有什么区别</a>：<a href=\"../what-dark-matter-is/#ch11\">该文第 11 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.5": "<a href=\"../../../physics/modern/how-gravity-bends-time/\">广义相对论：质量怎么让时间变慢、让空间弯曲</a>：<a href=\"../../../physics/modern/how-gravity-bends-time/#ch11\">该文第 11 章</a>"
+    "site.bl.5": "<a href=\"../../../physics/modern/how-gravity-bends-time/\">广义相对论：质量怎么让时间变慢、让空间弯曲</a>：<a href=\"../../../physics/modern/how-gravity-bends-time/#ch11\">该文第 11 章</a>",
+    "site.bl.6": "<a href=\"../../../physics/modern/is-time-travel-possible/\">时间旅行可能吗：祖父悖论怎么破解</a>：<a href=\"../../../physics/modern/is-time-travel-possible/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -384,7 +385,8 @@ const STRINGS = {
     "site.bl.2": "<a href=\"../gravity-orbits/\">Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape</a>: <a href=\"../gravity-orbits/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.3": "<a href=\"../how-stars-live-and-die/\">The Life Cycle of a Star: How Stars Live and Die</a>: <a href=\"../how-stars-live-and-die/#ch8\">its chapter 8</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.4": "<a href=\"../what-dark-matter-is/\">What Is Dark Matter? Dark Matter vs Dark Energy</a>: <a href=\"../what-dark-matter-is/#ch11\">its chapter 11</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.5": "<a href=\"../../../physics/modern/how-gravity-bends-time/\">General Relativity Explained: How Mass Bends Space and Time</a>: <a href=\"../../../physics/modern/how-gravity-bends-time/#ch11\">its chapter 11</a>"
+    "site.bl.5": "<a href=\"../../../physics/modern/how-gravity-bends-time/\">General Relativity Explained: How Mass Bends Space and Time</a>: <a href=\"../../../physics/modern/how-gravity-bends-time/#ch11\">its chapter 11</a>",
+    "site.bl.6": "<a href=\"../../../physics/modern/is-time-travel-possible/\">Is Time Travel Possible? The Grandfather Paradox Explained</a>: <a href=\"../../../physics/modern/is-time-travel-possible/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 const STR = STRINGS;
