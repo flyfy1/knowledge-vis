@@ -18,7 +18,7 @@ const STR = {
     cool: "较冷的上部膜",
     noCanvas: "无法绘图；请阅读本步正文与下方动态读数。",
     s0title: "冻住的，究竟是什么？",
-    s0body: "肥皂泡像一个装着空气的薄袋子，袋壁是<strong>含水薄膜</strong>。冷下来后，膜里的水可以结成冰，留下白色晶纹；泡泡里的空气仍是气体。先把视线停在一小块膜上：一粒小冰会怎样长大？",
+    s0body: "肥皂泡像一个装着空气的薄袋子，袋壁是<strong>含水薄膜</strong>。冷下来后，膜里的水可以结成冰，留下白色晶纹；泡泡里的空气仍是气体。先把视线停在一小块膜上：一粒小冰会怎样长大？肥皂怎样去油，见<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/#ch7\">《油和水为什么不相溶》第 7 章</a>。",
     s0task: "① 放入一粒小冰 → ② 播放，看枝条从哪里长出 → ③ 暂停，再比较更冷的情况。圆面画的是朝向你的膜面；本步先不让冰晶移动。",
     growthAlt: "泡泡朝向观察者的膜面：橙点标出冰的起点，浅色枝条向外生长；不是空气里飘雪。",
     projection: "膜面正面投影：橙点是小冰的起点，浅色枝条是后来长出的冰。点膜面或按钮都能放入小冰。",
@@ -164,7 +164,8 @@ const STR = {
     "site.crumb.sub": "热学",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">颜色到底是什么</a>：<a href=\"../../../arts/colour/what-colour-is/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.2": "<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/\">油和水为什么不相溶</a>：<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.3": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     docTitle: "How to Make Frozen Soap Bubbles, and Why They Freeze",
@@ -184,7 +185,7 @@ const STR = {
     cool: "Colder upper film",
     noCanvas: "Drawing unavailable. Read the explanation and dynamic values below.",
     s0title: "What actually freezes?",
-    s0body: "A soap bubble is like a thin bag holding air. Its wall is a <strong>water-containing liquid film</strong>. When it cools, water in the film can become ice, leaving visible crystal patterns; the air inside stays a gas. Focus on one patch of film first: how does a small piece of ice grow?",
+    s0body: "A soap bubble is like a thin bag holding air. Its wall is a <strong>water-containing liquid film</strong>. When it cools, water in the film can become ice, leaving visible crystal patterns; the air inside stays a gas. Focus on one patch of film first: how does a small piece of ice grow? For how soap works on grease, see <a href=\"../../../food/cooking/why-oil-and-water-dont-mix/#ch7\">Why Don't Oil and Water Mix?, chapter 7</a>.",
     s0task: "① Add a small ice seed → ② Play and watch branches grow from it → ③ Pause, then compare a colder film. The disk shows the film facing you. In this first experiment, crystals stay in place.",
     growthAlt: "Film facing the viewer: orange dots mark ice starting points and pale branches grow outward. This is not snow inside the bubble.",
     projection: "Front view of the film: orange dots mark ice starting points; pale branches mark new ice. Click the film or use the button to add a seed.",
@@ -330,6 +331,7 @@ const STR = {
     "site.crumb.sub": "Heat",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">What Colour Is</a>: <a href=\"../../../arts/colour/what-colour-is/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.2": "<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/\">Why Don't Oil and Water Mix?</a>: <a href=\"../../../food/cooking/why-oil-and-water-dont-mix/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.3": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };

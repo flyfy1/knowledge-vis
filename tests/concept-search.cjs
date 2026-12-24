@@ -1937,6 +1937,14 @@ chapters.push(
   ['冰期是怎么结束的', 'what ended the last ice age', ICEAGE + '#ch7'],
   ['中更新世转型', 'mid-Pleistocene transition', ICEAGE + '#ch8'],
 );
+// why-oil-and-water-dont-mix (2026-12-24, food/cooking).
+const OILWATER = 'food/cooking/why-oil-and-water-dont-mix/';
+chapters.push(
+  ['疏水效应', 'hydrophobic effect', OILWATER + '#ch2'],
+  ['乳化剂的作用', 'how do emulsifiers work', OILWATER + '#ch4'],
+  ['蛋黄酱油水分离怎么救', 'how to fix broken mayonnaise', OILWATER + '#ch6'],
+  ['肥皂去污原理', 'how does soap work', OILWATER + '#ch7'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2203,6 +2211,11 @@ for (const q of ['平仄怎么分', 'what is iambic pentameter']) {
 for (const q of ['冰河时期是怎么来的', 'what caused the ice ages']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === ICEAGE, `"${q}" opens the page ${ICEAGE} itself (got ${hit && hit.href})`);
+}
+// why-oil-and-water-dont-mix: the question of the whole page opens the page itself.
+for (const q of ['油和水为什么不相溶', 'why don\'t oil and water mix']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === OILWATER, `"${q}" opens the page ${OILWATER} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

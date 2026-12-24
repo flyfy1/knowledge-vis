@@ -3,6 +3,11 @@
  "page": "frozen-bubble",
  "refs": [
   {
+   "from": "s0body",
+   "to": "why-oil-and-water-dont-mix",
+   "anchor": "ch7"
+  },
+  {
    "from": "filmBody",
    "to": "interference",
    "anchor": "step1"
@@ -20,6 +25,15 @@
     {
      "from": "ch7",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "why-oil-and-water-dont-mix",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step1"
     }
    ]
   },

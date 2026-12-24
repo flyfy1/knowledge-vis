@@ -446,6 +446,7 @@ window.KNOWLEDGE_ESSAYS = [
   "where-is-everybody",
   "how-poems-keep-time",
   "what-causes-ice-ages",
+  "why-oil-and-water-dont-mix",
   "scarcity-moves"
 ];
 
@@ -3020,6 +3021,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "厚一倍的肉，为什么要煮四倍的时间？这篇从热怎样一层层传进食物讲起：水、蒸汽、烤箱和锅为什么快慢不同，扩散时间为什么和厚度的平方成正比，鸡蛋和肉里的蛋白质在几度凝固，胶原为什么要炖几个小时，低温慢煮怎样把温度和时间拆开，离火以后为什么还在熟，高原和高压锅改的是哪个数，微波是不是从里面加热，杀菌为什么是温度乘时间。六个可以动手的模型，最后是前沿和一套给新食材估时间的办法。", en: "Why does a piece of meat twice as thick take four times as long? Starting from how heat works its way into food layer by layer: why water, steam, an oven and a pan differ, why the diffusion time grows with the square of the thickness, at what temperatures the proteins in eggs and meat set, why collagen needs hours of braising, how sous vide separates temperature from time, why food keeps cooking off the heat, what altitude and a pressure cooker change, whether a microwave heats from the inside, and why killing bacteria is temperature times time; six hands-on models, ending at the frontier and a way to estimate the time for a food you have never cooked." },
     tags: [{ zh: "烹饪", en: "Cooking" }, { zh: "热传导", en: "Heat Conduction" }, { zh: "食品科学", en: "Food Science" }, { zh: "物理", en: "Physics" }, { zh: "长文", en: "Long-form Essay" }],
     category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/why-cooking-times-vary/", created: "2026-12-10"
+  },
+  {
+    slug: "why-oil-and-water-dont-mix",
+    title: { zh: "油和水为什么不相溶", en: "Why Don't Oil and Water Mix?" },
+    desc: { zh: "油和水并不互相排斥，只是水分子彼此拉得更紧。从这一点出发，讲清沙拉汁为什么分层、蛋黄酱怎么做和怎么救、肥皂怎么去油，以及溢油分散剂的得失，附可动手的模型。", en: "Oil and water don't repel each other; water holds on to water more tightly. What that explains about mayonnaise, soap, butter and oil spills, with labs." },
+    tags: [{ zh: "食品科学", en: "Food Science" }, { zh: "乳化", en: "Emulsions" }, { zh: "分子间作用", en: "Molecular Forces" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/why-oil-and-water-dont-mix/", created: "2026-12-24"
   },
   {
     slug: "how-coffee-and-tea-extract",

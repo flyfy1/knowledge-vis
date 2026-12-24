@@ -18,6 +18,11 @@
    "anchor": "step3"
   },
   {
+   "from": "s5e",
+   "to": "why-oil-and-water-dont-mix",
+   "anchor": "ch2"
+  },
+  {
    "from": "x8p2",
    "to": "buoyancy-archimedes",
    "anchor": "step4"
@@ -71,6 +76,15 @@
     {
      "from": "ch5",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "why-oil-and-water-dont-mix",
+   "links": [
+    {
+     "from": "ch1",
+     "to": null
     }
    ]
   },

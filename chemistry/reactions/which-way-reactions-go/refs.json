@@ -153,6 +153,11 @@
    "anchor": "ch9"
   },
   {
+   "from": "ch10.limit",
+   "to": "why-oil-and-water-dont-mix",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch11.p2",
    "to": "carbon-cycle",
    "anchor": "step2"
@@ -191,6 +196,15 @@
     {
      "from": "step7",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-oil-and-water-dont-mix",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch10"
     }
    ]
   },

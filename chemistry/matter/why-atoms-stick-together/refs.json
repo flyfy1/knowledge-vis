@@ -68,6 +68,11 @@
    "anchor": "ch10"
   },
   {
+   "from": "ch7.limit",
+   "to": "why-oil-and-water-dont-mix",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch8.p1",
    "to": "isomers",
    "anchor": null
@@ -258,6 +263,19 @@
    "links": [
     {
      "from": "ch3",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-oil-and-water-dont-mix",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch7"
+    },
+    {
+     "from": "ch4",
      "to": "ch9"
     }
    ]

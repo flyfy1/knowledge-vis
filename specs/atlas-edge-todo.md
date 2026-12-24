@@ -11,7 +11,11 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3424 linked page pairs · 2175 covered by an atlas edge · 14 with no concept on one side · **1235 to do**.
+3439 linked page pairs · 2184 covered by an atlas edge · 14 with no concept on one side · **1241 to do**.
+
+## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
+
+- `frozen-bubble#step0` → `why-oil-and-water-dont-mix#ch7`: frozen-bubble → soap-micelle
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -815,6 +819,10 @@ anchor; a link to the page top has no anchor).
 - `density#step3` → `buoyancy-archimedes#step3`
 - `density#step8` → `buoyancy-archimedes#step4`
 - `density#step5` → `buoyancy-archimedes#step3`
+
+## 密度是什么？公式、单位换算与常见物质密度表 / Density: Formula, Units, Table and How to Calculate It → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
+
+- `density#step3` → `why-oil-and-water-dont-mix#ch2`: ? → hydrophobic-hydration-cost
 
 ## 密度是什么？公式、单位换算与常见物质密度表 / Density: Formula, Units, Table and How to Calculate It → 分子与原子 / Atoms and Molecules
 
@@ -3515,6 +3523,22 @@ anchor; a link to the page top has no anchor).
 ## 一块肉要煮多久 / How Long Food Takes to Cook → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
 
 - `why-cooking-times-vary#ch9` → `exponents-logarithms`: time-temperature-pasteurisation → ?
+
+## 油和水为什么不相溶 / Why Don't Oil and Water Mix? → 密度是什么？公式、单位换算与常见物质密度表 / Density: Formula, Units, Table and How to Calculate It
+
+- `why-oil-and-water-dont-mix#ch1` → `density`: droplet-creaming-coalescence → ?
+
+## 油和水为什么不相溶 / Why Don't Oil and Water Mix? → 溶解与饱和 / Dissolution & Saturation
+
+- `why-oil-and-water-dont-mix#ch2` → `dissolution-saturation#step1`: hydrophobic-hydration-cost → ?
+
+## 油和水为什么不相溶 / Why Don't Oil and Water Mix? → 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
+
+- `why-oil-and-water-dont-mix#ch3` → `frozen-bubble#step1`: emulsion-droplet-surface-area → ?
+
+## 油和水为什么不相溶 / Why Don't Oil and Water Mix? → 一块肉要煮多久 / How Long Food Takes to Cook
+
+- `why-oil-and-water-dont-mix#ch4` → `why-cooking-times-vary#ch3`: emulsifier-film → protein-set-temperatures
 
 ## 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour → 为什么煎过烤过的更香 / Why Browned Food Tastes Better
 

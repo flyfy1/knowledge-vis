@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2088,
-    "edges": 3608,
+    "nodes": 2095,
+    "edges": 3619,
     "trails": 14,
     "questions": 124,
-    "fragments": 402
+    "fragments": 403
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -24409,6 +24409,160 @@
       ]
     },
     {
+      "concept": "droplet-creaming-coalescence",
+      "page": "how-tap-water-reaches-you",
+      "taughtBy": [
+        "coagulation-flocculation",
+        "settling-velocity-stokes",
+        "disinfection-ct-value",
+        "residual-chlorine",
+        "water-tower-pressure-head",
+        "pipe-network-leakage",
+        "drinking-water-frontier"
+      ]
+    },
+    {
+      "concept": "droplet-creaming-coalescence",
+      "page": "density",
+      "taughtBy": [
+        "density"
+      ]
+    },
+    {
+      "concept": "droplet-creaming-coalescence",
+      "page": "how-fluids-flow",
+      "taughtBy": [
+        "viscosity-shear-stress",
+        "bernoulli-principle",
+        "hagen-poiseuille-law",
+        "reynolds-number",
+        "vortex-shedding",
+        "boundary-layer-drag",
+        "turbulence-navier-stokes-frontier"
+      ]
+    },
+    {
+      "concept": "hydrophobic-hydration-cost",
+      "page": "why-atoms-stick-together",
+      "taughtBy": [
+        "confinement-kinetic-energy",
+        "h2-plus-lcao",
+        "bond-order-mo-filling",
+        "huckel-aromaticity",
+        "polar-to-ionic-bond",
+        "madelung-lattice-energy",
+        "energy-bands-band-gap",
+        "vsepr-hybridisation",
+        "intermolecular-forces",
+        "lennard-jones-md",
+        "structure-determines-properties",
+        "polymer-entropic-spring",
+        "protein-folding-hp",
+        "electronic-structure-frontier",
+        "four-questions-for-a-material"
+      ]
+    },
+    {
+      "concept": "hydrophobic-hydration-cost",
+      "page": "which-way-reactions-go",
+      "taughtBy": [
+        "spontaneity-total-entropy",
+        "entropy-counting-microstates",
+        "boltzmann-factor",
+        "gibbs-free-energy",
+        "chemical-potential",
+        "reaction-quotient-equilibrium-constant",
+        "kinetics-vs-thermodynamics",
+        "coupled-reactions-ellingham",
+        "haber-bosch",
+        "phase-separation-regular-solution",
+        "thermodynamic-minimum-frontier"
+      ]
+    },
+    {
+      "concept": "hydrophobic-hydration-cost",
+      "page": "dissolution-saturation",
+      "taughtBy": [
+        "dissolution-saturation"
+      ]
+    },
+    {
+      "concept": "emulsion-droplet-surface-area",
+      "page": "frozen-bubble",
+      "taughtBy": [
+        "frozen-bubble"
+      ]
+    },
+    {
+      "concept": "emulsifier-film",
+      "page": "why-atoms-stick-together",
+      "taughtBy": [
+        "confinement-kinetic-energy",
+        "h2-plus-lcao",
+        "bond-order-mo-filling",
+        "huckel-aromaticity",
+        "polar-to-ionic-bond",
+        "madelung-lattice-energy",
+        "energy-bands-band-gap",
+        "vsepr-hybridisation",
+        "intermolecular-forces",
+        "lennard-jones-md",
+        "structure-determines-properties",
+        "polymer-entropic-spring",
+        "protein-folding-hp",
+        "electronic-structure-frontier",
+        "four-questions-for-a-material"
+      ]
+    },
+    {
+      "concept": "emulsifier-film",
+      "page": "why-cooking-times-vary",
+      "taughtBy": [
+        "cooking-time-thickness",
+        "protein-set-temperatures",
+        "collagen-gelatin-time",
+        "carry-over-cooking",
+        "time-temperature-pasteurisation",
+        "cooking-frontier"
+      ]
+    },
+    {
+      "concept": "mayonnaise-droplet-packing",
+      "page": "why-cooking-times-vary",
+      "taughtBy": [
+        "cooking-time-thickness",
+        "protein-set-temperatures",
+        "collagen-gelatin-time",
+        "carry-over-cooking",
+        "time-temperature-pasteurisation",
+        "cooking-frontier"
+      ]
+    },
+    {
+      "concept": "soap-micelle",
+      "page": "membrane-transport",
+      "taughtBy": [
+        "membrane-transport"
+      ]
+    },
+    {
+      "concept": "emulsion-frontier",
+      "page": "which-way-reactions-go",
+      "taughtBy": [
+        "spontaneity-total-entropy",
+        "entropy-counting-microstates",
+        "boltzmann-factor",
+        "gibbs-free-energy",
+        "chemical-potential",
+        "reaction-quotient-equilibrium-constant",
+        "kinetics-vs-thermodynamics",
+        "coupled-reactions-ellingham",
+        "haber-bosch",
+        "phase-separation-regular-solution",
+        "thermodynamic-minimum-frontier"
+      ]
+    },
+    {
       "concept": "present-value-discounting",
       "page": "compound-interest",
       "taughtBy": [
@@ -27128,16 +27282,16 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4380241,
+  "sizeBytes": 4391148,
   "questionsBytes": 173006,
-  "combinedBytes": 4553247,
-  "indexBytes": 82496,
+  "combinedBytes": 4564154,
+  "indexBytes": 82750,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 225572,
     "math.questions": 36438,
     "waves.nodes": 105453,
-    "waves.edges": 205462,
+    "waves.edges": 205832,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
     "circuits.edges": 95361,
@@ -27148,11 +27302,11 @@
     "measurement.nodes": 77307,
     "measurement.edges": 280460,
     "measurement.questions": 30126,
-    "matter.nodes": 93708,
-    "matter.edges": 111720,
+    "matter.nodes": 98515,
+    "matter.edges": 115922,
     "matter.questions": 7898,
     "life.nodes": 191299,
-    "life.edges": 191634,
+    "life.edges": 191996,
     "life.questions": 2806,
     "earth.nodes": 102253,
     "earth.edges": 144170,
@@ -27164,7 +27318,7 @@
     "society.edges": 602530,
     "society.questions": 3743,
     "tech.nodes": 90056,
-    "tech.edges": 146813,
+    "tech.edges": 147179,
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3345,
@@ -27172,7 +27326,7 @@
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2205,
     "titles.zh.measurement": 3822,
-    "titles.zh.matter": 4475,
+    "titles.zh.matter": 4725,
     "titles.zh.life": 9715,
     "titles.zh.earth": 4615,
     "titles.zh.computing": 24823,
@@ -27183,7 +27337,7 @@
     "titles.en.circuits": 1871,
     "titles.en.systems": 2711,
     "titles.en.measurement": 4379,
-    "titles.en.matter": 5410,
+    "titles.en.matter": 5698,
     "titles.en.life": 11732,
     "titles.en.earth": 5538,
     "titles.en.computing": 27455,
@@ -27196,7 +27350,7 @@
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2205,
     "titles.zh.measurement": 3822,
-    "titles.zh.matter": 4475,
+    "titles.zh.matter": 4725,
     "titles.zh.life": 9715,
     "titles.zh.earth": 4615,
     "titles.zh.computing": 24823,
@@ -27207,7 +27361,7 @@
     "titles.en.circuits": 1871,
     "titles.en.systems": 2711,
     "titles.en.measurement": 4379,
-    "titles.en.matter": 5410,
+    "titles.en.matter": 5698,
     "titles.en.life": 11732,
     "titles.en.earth": 5538,
     "titles.en.computing": 27455,
@@ -27218,5 +27372,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 109951
+  "upfrontBytes": 110205
 }
