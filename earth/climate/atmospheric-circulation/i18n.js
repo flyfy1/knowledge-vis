@@ -69,7 +69,7 @@ const STR = {
     nav2: "2 地转偏向",
     s2step: "第 2 步 · ",
     s2k: "科里奥利偏向",
-    s2e: "<b>这一步回答：地球自转怎样把风“拧”弯？</b>自转让运动的空气在北半球向右偏、南半球向左偏，偏转强度正比于 f = 2Ω sin φ（Ω 为自转角速度，约 7.292×10⁻⁵ s⁻¹）。赤道上 f = 0，没有偏转。青色是只受气压推动的方向，橙色是偏转后的风向。在 30° 以内和 60° 以上，地面的推动指向赤道；两者之间则指向极地，原因见第 3 步。",
+    s2e: "<b>这一步回答：地球自转怎样把风“拧”弯？</b>自转让运动的空气在北半球向右偏、南半球向左偏，偏转强度正比于 f = 2Ω sin φ（Ω 为自转角速度，约 7.292×10⁻⁵ s⁻¹）。赤道上 f = 0，没有偏转。青色是只受气压推动的方向，橙色是偏转后的风向。在 30° 以内和 60° 以上，地面的推动指向赤道；两者之间则指向极地，原因见第 3 步。台风为什么会转，赤道上又为什么没有，见<a href=\"../how-hurricanes-form/#ch4\">《台风是怎么形成的》第 4 章</a>。",
     s2cv: "在所选纬度上，气压推动方向与偏转后风向的箭头图",
     s3t: "每个纬度带的地面风吹向哪里？",
     nav3: "3 三圈环流",
@@ -187,10 +187,11 @@ const STR = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../astronomy/seasons-orbit/\">地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度</a>：<a href=\"../../astronomy/seasons-orbit/#step6\">该课第 6 步</a> → <a href=\"#step5\">本页第 5 步</a>",
     "site.bl.2": "<a href=\"../climate-energy/\">气候能量账本 · 太阳光如何变成温度</a>：<a href=\"../climate-energy/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.3": "<a href=\"../how-ocean-currents-work/\">洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别</a>：<a href=\"../how-ocean-currents-work/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../how-ocean-currents-work/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.4": "<a href=\"../how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.5": "<a href=\"../../../engineering/flight/why-planes-fly/\">飞机为什么能飞</a>：<a href=\"../../../engineering/flight/why-planes-fly/#ch9\">该文第 9 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.6": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：<a href=\"../../../physics/mechanics/how-fluids-flow/#ch7\">该文第 7 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.3": "<a href=\"../how-hurricanes-form/\">台风是怎么形成的，和飓风有什么区别</a>：<a href=\"../how-hurricanes-form/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../how-ocean-currents-work/\">洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别</a>：<a href=\"../how-ocean-currents-work/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../how-ocean-currents-work/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.5": "<a href=\"../how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.6": "<a href=\"../../../engineering/flight/why-planes-fly/\">飞机为什么能飞</a>：<a href=\"../../../engineering/flight/why-planes-fly/#ch9\">该文第 9 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.7": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：<a href=\"../../../physics/mechanics/how-fluids-flow/#ch7\">该文第 7 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -260,7 +261,7 @@ const STR = {
     nav2: "2 Coriolis",
     s2step: "Step 2 · ",
     s2k: "Coriolis deflection",
-    s2e: "<b>This step answers: how does Earth’s spin bend the wind?</b> Spin deflects moving air to the right in the northern hemisphere and to the left in the southern, with strength proportional to f = 2Ω sin φ (Ω ≈ 7.292×10⁻⁵ s⁻¹ is the spin rate). At the equator f = 0, so there is no deflection. Cyan is the direction the pressure push alone would give; orange is the deflected wind. Below 30° and above 60° the push along the ground is toward the equator; between them it is toward the pole, for the reason step 3 gives.",
+    s2e: "<b>This step answers: how does Earth’s spin bend the wind?</b> Spin deflects moving air to the right in the northern hemisphere and to the left in the southern, with strength proportional to f = 2Ω sin φ (Ω ≈ 7.292×10⁻⁵ s⁻¹ is the spin rate). At the equator f = 0, so there is no deflection. Cyan is the direction the pressure push alone would give; orange is the deflected wind. Below 30° and above 60° the push along the ground is toward the equator; between them it is toward the pole, for the reason step 3 gives. For why hurricanes spin, and why there are none at the equator, see <a href=\"../how-hurricanes-form/#ch4\">How Do Hurricanes Form?, chapter 4</a>.",
     s2cv: "Arrows showing the pressure-driven direction and the deflected wind at the chosen latitude",
     s3t: "Which way does the surface wind blow in each latitude band?",
     nav3: "3 Three cells",
@@ -378,10 +379,11 @@ const STR = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../astronomy/seasons-orbit/\">Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons</a>: <a href=\"../../astronomy/seasons-orbit/#step6\">its step 6</a> → <a href=\"#step5\">this page step 5</a>",
     "site.bl.2": "<a href=\"../climate-energy/\">Climate Energy Ledger · How Sunlight Becomes Temperature</a>: <a href=\"../climate-energy/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.3": "<a href=\"../how-ocean-currents-work/\">What Causes Ocean Currents? And How El Niño and La Niña Differ</a>: <a href=\"../how-ocean-currents-work/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../how-ocean-currents-work/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.4": "<a href=\"../how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../how-weather-is-forecast/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.5": "<a href=\"../../../engineering/flight/why-planes-fly/\">How Do Planes Fly?</a>: <a href=\"../../../engineering/flight/why-planes-fly/#ch9\">its chapter 9</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.6": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>: <a href=\"../../../physics/mechanics/how-fluids-flow/#ch7\">its chapter 7</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.3": "<a href=\"../how-hurricanes-form/\">How Do Hurricanes Form? Hurricane vs Typhoon vs Cyclone</a>: <a href=\"../how-hurricanes-form/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../how-ocean-currents-work/\">What Causes Ocean Currents? And How El Niño and La Niña Differ</a>: <a href=\"../how-ocean-currents-work/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../how-ocean-currents-work/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.5": "<a href=\"../how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../how-weather-is-forecast/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.6": "<a href=\"../../../engineering/flight/why-planes-fly/\">How Do Planes Fly?</a>: <a href=\"../../../engineering/flight/why-planes-fly/#ch9\">its chapter 9</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.7": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>: <a href=\"../../../physics/mechanics/how-fluids-flow/#ch7\">its chapter 7</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = 'en';

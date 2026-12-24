@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2060 个概念 · 3561 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2067 个概念 · 3571 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3501,8 +3501,10 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 粘滑与弹性回跳 / Stick–slip and elastic rebound | ../earth/geo/what-magnitude-means/#ch1 | what-magnitude-means |
 | 三大类岩石 / The three types of rock | ../earth/geo/how-rocks-form/#ch1 | how-rocks-form |
 | 引潮力：两处引力的差 / Tide-raising force: a difference in gravity | ../earth/astronomy/what-causes-tides/#ch1 | what-causes-tides |
+| 台风形成的六个条件 / Six conditions a hurricane needs to form | ../earth/climate/how-hurricanes-form/#ch2 | how-hurricanes-form |
 | 黑洞的大小与“密度” / Black hole size and 'density' | ../earth/astronomy/what-is-a-black-hole/#ch2 | what-is-a-black-hole |
 | 冷却快慢与晶体大小 / Cooling rate and crystal size | ../earth/geo/how-rocks-form/#ch3 | how-rocks-form |
+| 角动量、眼和眼墙：台风为什么会转 / Angular momentum, the eye and the eyewall: why hurricanes spin | ../earth/climate/how-hurricanes-form/#ch4 | how-hurricanes-form |
 | 星系的旋转曲线 / Galaxy rotation curves | ../earth/astronomy/what-dark-matter-is/#ch2 | what-dark-matter-is |
 | 温室效应：一层只挡红外的大气 / Greenhouse effect: one infrared-absorbing layer | ../earth/climate/why-the-planet-warms/#ch2 | why-the-planet-warms |
 | 阳历、阴历和阴阳合历 / Solar, lunar and lunisolar calendars | ../earth/astronomy/how-calendars-keep-time/#ch2 | how-calendars-keep-time |
@@ -3519,6 +3521,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 赫罗图与星团定年 / The Hertzsprung–Russell diagram and cluster ages | ../earth/astronomy/how-stars-live-and-die/#ch4 | how-stars-live-and-die |
 | 烈度与衰减 / Intensity and attenuation | ../earth/geo/what-magnitude-means/#ch3 | what-magnitude-means |
 | 磁尾与亚暴：攒够了才放 / The magnetic tail and substorms: load, then release | ../earth/astronomy/what-causes-the-northern-lights/#ch5 | what-causes-the-northern-lights |
+| 台风的收支：风速为什么有上限 / A storm’s income and spending: why wind speed has a limit | ../earth/climate/how-hurricanes-form/#ch6 | how-hurricanes-form |
 | 从尘埃到行星：星子与吸积 / From dust to planets: planetesimals and accretion | ../earth/astronomy/how-the-solar-system-formed/#ch4 | how-the-solar-system-formed |
 | 岩石循环的多条路径 / Paths through the rock cycle | ../earth/geo/how-rocks-form/#ch6 | how-rocks-form |
 | 大潮和小潮 / Spring and neap tides | ../earth/astronomy/what-causes-tides/#ch4 | what-causes-tides |
@@ -3534,11 +3537,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | S−P 定位与地震预警 / S−P location and earthquake early warning | ../earth/geo/what-magnitude-means/#ch4 | what-magnitude-means |
 | 地层与相对年龄 / Rock layers and relative age | ../earth/geo/how-rocks-form/#ch7 | how-rocks-form |
 | 白矮星、简并压与钱德拉塞卡极限 / White dwarfs, degeneracy pressure and the Chandrasekhar limit | ../earth/astronomy/how-stars-live-and-die/#ch6 | how-stars-live-and-die |
+| 登陆、风切变和冷尾迹：什么让台风减弱 / Land, wind shear and the cold wake: what weakens a hurricane | ../earth/climate/how-hurricanes-form/#ch7 | how-hurricanes-form |
 | 弹簧木块网格（Burridge–Knopoff / OFC） / Spring-block sheet (Burridge–Knopoff / OFC) | ../earth/geo/what-magnitude-means/#ch5 | what-magnitude-means |
 | 气候反馈：一度变三度 / Climate feedbacks: one degree becomes three | ../earth/climate/why-the-planet-warms/#ch5 | why-the-planet-warms |
 | 太阳风与日冕物质抛射：多久到，准不准 / Solar wind and coronal mass ejections: when they arrive | ../earth/astronomy/what-causes-the-northern-lights/#ch7 | what-causes-the-northern-lights |
 | 核心塌缩超新星与中子星 / Core-collapse supernovae and neutron stars | ../earth/astronomy/how-stars-live-and-die/#ch8 | how-stars-live-and-die |
 | 厄尔尼诺和拉尼娜 / El Niño and La Niña | ../earth/climate/how-ocean-currents-work/#ch8 | how-ocean-currents-work |
+| 预测锥和预报圆是什么意思 / What the forecast cone means | ../earth/climate/how-hurricanes-form/#ch8 | how-hurricanes-form |
 | 大碰撞：月球的来历 / The giant impact: how the Moon formed | ../earth/astronomy/how-the-solar-system-formed/#ch7 | how-the-solar-system-formed |
 | 修正引力 MOND / Modified gravity (MOND) | ../earth/astronomy/what-dark-matter-is/#ch10 | what-dark-matter-is |
 | 铀铅法测年 / Uranium–lead dating | ../earth/geo/how-rocks-form/#ch8 | how-rocks-form |
@@ -3555,6 +3560,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 大西洋翻转环流会不会突然停下 / Could the Atlantic overturning suddenly stop? | ../earth/climate/how-ocean-currents-work/#ch9 | how-ocean-currents-work |
 | 为什么敏感度的区间这么宽 / Why the climate sensitivity range is so wide | ../earth/climate/why-the-planet-warms/#ch6 | why-the-planet-warms |
 | 恒星核合成：元素从哪来 / Stellar nucleosynthesis: where elements come from | ../earth/astronomy/how-stars-live-and-die/#ch9 | how-stars-live-and-die |
+| 风暴潮：风把海水推上岸 / Storm surge: wind pushes the sea ashore | ../earth/climate/how-hurricanes-form/#ch9 | how-hurricanes-form |
 | 分潮与潮汐表 / Tidal constituents and tide tables | ../earth/astronomy/what-causes-tides/#ch8 | what-causes-tides |
 | 别的行星的极光与没弄懂的事（2026） / Auroras elsewhere and open questions (2026) | ../earth/astronomy/what-causes-the-northern-lights/#ch10 | what-causes-the-northern-lights |
 | 黑洞的影子 / The black hole shadow | ../earth/astronomy/what-is-a-black-hole/#ch7 | what-is-a-black-hole |
@@ -3567,6 +3573,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 行星形成的前沿（2026） / Open questions about planet formation (2026) | ../earth/astronomy/how-the-solar-system-formed/#ch10 | how-the-solar-system-formed |
 | 恒星研究的前沿（2026） / Open questions about stars (2026) | ../earth/astronomy/how-stars-live-and-die/#ch10 | how-stars-live-and-die |
 | 潮汐研究的前沿（2026） / The frontier of tide research (2026) | ../earth/astronomy/what-causes-tides/#ch10 | what-causes-tides |
+| 气候变暖与台风，快速增强（2026） / Climate change, hurricanes and rapid intensification (2026) | ../earth/climate/how-hurricanes-form/#ch10 | how-hurricanes-form |
 | 为什么地震报不准 / Why earthquakes can't be predicted | ../earth/geo/what-magnitude-means/#ch8 | what-magnitude-means |
 | 恒星 S2 称出人马座 A* / Weighing Sgr A* with the star S2 | ../earth/astronomy/what-is-a-black-hole/#ch8 | what-is-a-black-hole |
 | 引力波与黑洞合并 / Gravitational waves from merging black holes | ../earth/astronomy/what-is-a-black-hole/#ch9 | what-is-a-black-hole |
@@ -4827,7 +4834,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-427 个页面拥有 2057 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+428 个页面拥有 2064 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -8109,6 +8116,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 修正引力 MOND / Modified gravity (MOND) | `earth/astronomy/what-dark-matter-is/#ch10` |
 | 暗能量，和暗物质的区别 / Dark energy, and how it differs from dark matter | `earth/astronomy/what-dark-matter-is/#ch11` |
 | 暗物质搜寻到了哪一步（2026） / The search for dark matter (2026) | `earth/astronomy/what-dark-matter-is/#ch9` |
+
+### 台风是怎么形成的，和飓风有什么区别 / How Do Hurricanes Form? Hurricane vs Typhoon vs Cyclone
+
+`earth/climate/how-hurricanes-form/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 台风形成的六个条件 / Six conditions a hurricane needs to form | `earth/climate/how-hurricanes-form/#ch2` |
+| 角动量、眼和眼墙：台风为什么会转 / Angular momentum, the eye and the eyewall: why hurricanes spin | `earth/climate/how-hurricanes-form/#ch4` |
+| 台风的收支：风速为什么有上限 / A storm’s income and spending: why wind speed has a limit | `earth/climate/how-hurricanes-form/#ch6` |
+| 登陆、风切变和冷尾迹：什么让台风减弱 / Land, wind shear and the cold wake: what weakens a hurricane | `earth/climate/how-hurricanes-form/#ch7` |
+| 预测锥和预报圆是什么意思 / What the forecast cone means | `earth/climate/how-hurricanes-form/#ch8` |
+| 风暴潮：风把海水推上岸 / Storm surge: wind pushes the sea ashore | `earth/climate/how-hurricanes-form/#ch9` |
+| 气候变暖与台风，快速增强（2026） / Climate change, hurricanes and rapid intensification (2026) | `earth/climate/how-hurricanes-form/#ch10` |
 
 ### 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ
 

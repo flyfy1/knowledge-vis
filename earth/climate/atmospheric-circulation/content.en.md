@@ -116,7 +116,7 @@ s2step: "Step 2 · "
 s2k: Coriolis deflection
 :::
 
-<b>This step answers: how does Earth’s spin bend the wind?</b> Spin deflects moving air to the right in the northern hemisphere and to the left in the southern, with strength proportional to f = 2Ω sin φ (Ω ≈ 7.292×10⁻⁵ s⁻¹ is the spin rate). At the equator f = 0, so there is no deflection. Cyan is the direction the pressure push alone would give; orange is the deflected wind. Below 30° and above 60° the push along the ground is toward the equator; between them it is toward the pole, for the reason step 3 gives. {#s2e .explain}
+<b>This step answers: how does Earth’s spin bend the wind?</b> Spin deflects moving air to the right in the northern hemisphere and to the left in the southern, with strength proportional to f = 2Ω sin φ (Ω ≈ 7.292×10⁻⁵ s⁻¹ is the spin rate). At the equator f = 0, so there is no deflection. Cyan is the direction the pressure push alone would give; orange is the deflected wind. Below 30° and above 60° the push along the ground is toward the equator; between them it is toward the pole, for the reason step 3 gives. For why hurricanes spin, and why there are none at the equator, see [[how-hurricanes-form#ch4|How Do Hurricanes Form?, chapter 4]]. {#s2e .explain}
 
 ::: html step2-2
 s2cv: Arrows showing the pressure-driven direction and the deflected wind at the chosen latitude

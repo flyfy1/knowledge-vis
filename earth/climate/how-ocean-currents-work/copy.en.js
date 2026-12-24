@@ -383,9 +383,10 @@ window.ESSAY_COPY.en = {
   "site.bl.2": "<a href=\"../atmospheric-circulation/\">Atmospheric Circulation & Monsoons · Where Winds Come From</a>: <a href=\"../atmospheric-circulation/#step3\">its step 3</a> → <a href=\"#ch2\">this page chapter 2</a>, <a href=\"#ch8\">this page chapter 8</a>",
   "site.bl.3": "<a href=\"../carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>: <a href=\"../carbon-cycle/#step3\">its step 3</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.4": "<a href=\"../climate-feedback/\">Climate Feedback · Balance the Energy Ledger</a>: → <a href=\"#ch8\">this page chapter 8</a>, <a href=\"#ch9\">this page chapter 9</a>",
-  "site.bl.5": "<a href=\"../how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../how-weather-is-forecast/#ch1\">its chapter 1</a> → <a href=\"#ch1\">this page chapter 1</a>; <a href=\"../how-weather-is-forecast/#ch5\">its chapter 5</a> → <a href=\"#ch8\">this page chapter 8</a>",
-  "site.bl.6": "<a href=\"../why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>: <a href=\"../why-the-planet-warms/#ch7\">its chapter 7</a> → <a href=\"#ch5\">this page chapter 5</a>",
-  "site.bl.7": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>: <a href=\"../../../physics/mechanics/how-fluids-flow/#ch10\">its chapter 10</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.5": "<a href=\"../how-hurricanes-form/\">How Do Hurricanes Form? Hurricane vs Typhoon vs Cyclone</a>: <a href=\"../how-hurricanes-form/#ch7\">its chapter 7</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.6": "<a href=\"../how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../how-weather-is-forecast/#ch1\">its chapter 1</a> → <a href=\"#ch1\">this page chapter 1</a>; <a href=\"../how-weather-is-forecast/#ch5\">its chapter 5</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.7": "<a href=\"../why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>: <a href=\"../why-the-planet-warms/#ch7\">its chapter 7</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.8": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>: <a href=\"../../../physics/mechanics/how-fluids-flow/#ch10\">its chapter 10</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../physics/matter/density/\">Density: Formula, Units, Table and How to Calculate It</a>"
 };

@@ -53,15 +53,56 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-causes-tides",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "atmospheric-circulation",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-weather-is-forecast",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch8"
+    },
+    {
+     "from": "ch7",
+     "to": "ch2"
+    },
+    {
+     "from": "ch7",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-the-planet-warms",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch10"
+    }
+   ]
+  }
+ ],
  "related": [
-  "how-weather-is-forecast",
   "water-cycle",
-  "atmospheric-circulation",
   "carnot-cycle",
-  "how-ocean-currents-work",
-  "what-causes-tides",
-  "why-the-planet-warms"
+  "how-ocean-currents-work"
  ],
  "bindings": [
   "ch1.k",

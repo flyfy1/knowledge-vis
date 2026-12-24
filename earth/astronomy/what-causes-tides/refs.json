@@ -38,6 +38,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch4.limit",
+   "to": "how-hurricanes-form",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch5.p3",
    "to": "resonance",
    "anchor": "step4"
@@ -124,6 +129,15 @@
     {
      "from": "ch5",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-hurricanes-form",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch4"
     }
    ]
   },

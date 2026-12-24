@@ -334,12 +334,13 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "地球与太空",
   "site.crumb.sub": "大气与气候",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../astronomy/what-causes-tides/\">潮汐是怎么形成的，为什么一天涨两次</a>：<a href=\"../../astronomy/what-causes-tides/#ch4\">该文第 4 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.2": "<a href=\"../atmospheric-circulation/\">大气环流与季风 · 风从哪里来</a>：<a href=\"../atmospheric-circulation/#step2\">该课第 2 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.3": "<a href=\"../how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../how-weather-is-forecast/#ch6\">该文第 6 章</a> → <a href=\"#ch8\">本页第 8 章</a>；<a href=\"../how-weather-is-forecast/#ch7\">该文第 7 章</a> → <a href=\"#ch2\">本页第 2 章</a>、<a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.4": "<a href=\"../why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>：<a href=\"../why-the-planet-warms/#ch8\">该文第 8 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../how-weather-is-forecast/\">天气预报是怎么算出来的</a>",
-  "site.rel.2": "<a href=\"../water-cycle/\">水循环：蒸发、凝结、降水、径流的过程和顺序</a>",
-  "site.rel.3": "<a href=\"../atmospheric-circulation/\">大气环流与季风 · 风从哪里来</a>",
-  "site.rel.4": "<a href=\"../../../physics/thermal/carnot-cycle/\">卡诺循环 · 热机的效率上限</a>",
-  "site.rel.5": "<a href=\"../how-ocean-currents-work/\">洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别</a>",
-  "site.rel.6": "<a href=\"../../astronomy/what-causes-tides/\">潮汐是怎么形成的，为什么一天涨两次</a>",
-  "site.rel.7": "<a href=\"../why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>"
+  "site.rel.1": "<a href=\"../water-cycle/\">水循环：蒸发、凝结、降水、径流的过程和顺序</a>",
+  "site.rel.2": "<a href=\"../../../physics/thermal/carnot-cycle/\">卡诺循环 · 热机的效率上限</a>",
+  "site.rel.3": "<a href=\"../how-ocean-currents-work/\">洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别</a>"
 };

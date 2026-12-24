@@ -426,7 +426,7 @@ With these three questions in hand, you can now work out for yourself: {#ch8.p2}
 - Why estimates of warming from doubling CO₂ range from 2 ℃ to 5 ℃, and why the range stretches further toward the high end. {#ch8.c3}
 - Why, after CO₂ concentration stops rising, the temperature in the one-pot model keeps climbing for a while. {#ch8.c4}
 
-What these models leave out matters just as much. They do not predict what will happen in a given year or place, they do not deal with gases and aerosols other than CO₂, and they do not discuss what to do. Regional changes, extreme weather and sea level need to be answered with full climate models and observations. {#ch8.p3}
+What these models leave out matters just as much. They do not predict what will happen in a given year or place, they do not deal with gases and aerosols other than CO₂, and they do not discuss what to do. Regional changes, extreme weather and sea level need to be answered with full climate models and observations. For whether warming makes hurricanes stronger, see [[how-hurricanes-form#ch10|How Do Hurricanes Form?, chapter 10]]. {#ch8.p3}
 
 In one line: the Earth’s temperature settles where *energy in and out are equal*; CO₂ makes the Earth shed heat from *higher, colder* places, and each *doubling* blocks one more share; *feedbacks* amplify that share by about 2.8 times; and the *ocean* decides how long it takes. {#ch8.sum .sum tag=div}
 

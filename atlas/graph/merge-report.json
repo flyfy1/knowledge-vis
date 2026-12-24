@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2060,
-    "edges": 3561,
+    "nodes": 2067,
+    "edges": 3571,
     "trails": 14,
     "questions": 124,
-    "fragments": 398
+    "fragments": 399
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -6054,6 +6054,163 @@
         "availability-representativeness",
         "behavioural-replication-record",
         "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "tropical-cyclone-ingredients",
+      "page": "how-weather-is-forecast",
+      "taughtBy": [
+        "coriolis-geostrophic-wind",
+        "fronts-midlatitude-cyclones",
+        "numerical-weather-prediction",
+        "data-assimilation",
+        "predictability-limit-lorenz",
+        "ensemble-probability-forecast",
+        "tropical-cyclone-heat-engine",
+        "weather-forecast-frontier"
+      ]
+    },
+    {
+      "concept": "tropical-cyclone-ingredients",
+      "page": "water-cycle",
+      "taughtBy": [
+        "water-cycle"
+      ]
+    },
+    {
+      "concept": "eyewall-angular-momentum",
+      "page": "atmospheric-circulation",
+      "taughtBy": [
+        "atmospheric-circulation"
+      ]
+    },
+    {
+      "concept": "eyewall-angular-momentum",
+      "page": "how-weather-is-forecast",
+      "taughtBy": [
+        "coriolis-geostrophic-wind",
+        "fronts-midlatitude-cyclones",
+        "numerical-weather-prediction",
+        "data-assimilation",
+        "predictability-limit-lorenz",
+        "ensemble-probability-forecast",
+        "tropical-cyclone-heat-engine",
+        "weather-forecast-frontier"
+      ]
+    },
+    {
+      "concept": "maximum-potential-intensity",
+      "page": "carnot-cycle",
+      "taughtBy": [
+        "carnot-cycle"
+      ]
+    },
+    {
+      "concept": "maximum-potential-intensity",
+      "page": "how-weather-is-forecast",
+      "taughtBy": [
+        "coriolis-geostrophic-wind",
+        "fronts-midlatitude-cyclones",
+        "numerical-weather-prediction",
+        "data-assimilation",
+        "predictability-limit-lorenz",
+        "ensemble-probability-forecast",
+        "tropical-cyclone-heat-engine",
+        "weather-forecast-frontier"
+      ]
+    },
+    {
+      "concept": "wind-shear-cold-wake",
+      "page": "how-ocean-currents-work",
+      "taughtBy": [
+        "ekman-transport",
+        "ocean-gyres-western-boundary",
+        "thermohaline-circulation",
+        "coastal-upwelling",
+        "el-nino-bjerknes-feedback",
+        "overturning-tipping-point",
+        "ocean-circulation-frontier"
+      ]
+    },
+    {
+      "concept": "wind-shear-cold-wake",
+      "page": "how-weather-is-forecast",
+      "taughtBy": [
+        "coriolis-geostrophic-wind",
+        "fronts-midlatitude-cyclones",
+        "numerical-weather-prediction",
+        "data-assimilation",
+        "predictability-limit-lorenz",
+        "ensemble-probability-forecast",
+        "tropical-cyclone-heat-engine",
+        "weather-forecast-frontier"
+      ]
+    },
+    {
+      "concept": "forecast-cone-meaning",
+      "page": "how-weather-is-forecast",
+      "taughtBy": [
+        "coriolis-geostrophic-wind",
+        "fronts-midlatitude-cyclones",
+        "numerical-weather-prediction",
+        "data-assimilation",
+        "predictability-limit-lorenz",
+        "ensemble-probability-forecast",
+        "tropical-cyclone-heat-engine",
+        "weather-forecast-frontier"
+      ]
+    },
+    {
+      "concept": "storm-surge-setup",
+      "page": "what-causes-tides",
+      "taughtBy": [
+        "tidal-force-differential",
+        "two-tidal-bulges",
+        "spring-neap-tides",
+        "amphidromic-rotating-tides",
+        "tidal-resonance-bay",
+        "tidal-constituents-prediction",
+        "tide-frontier"
+      ]
+    },
+    {
+      "concept": "storm-surge-setup",
+      "page": "how-ocean-currents-work",
+      "taughtBy": [
+        "ekman-transport",
+        "ocean-gyres-western-boundary",
+        "thermohaline-circulation",
+        "coastal-upwelling",
+        "el-nino-bjerknes-feedback",
+        "overturning-tipping-point",
+        "ocean-circulation-frontier"
+      ]
+    },
+    {
+      "concept": "tropical-cyclone-frontier",
+      "page": "why-the-planet-warms",
+      "taughtBy": [
+        "planetary-energy-balance",
+        "greenhouse-one-layer",
+        "emission-height",
+        "co2-saturation-log-forcing",
+        "climate-feedbacks",
+        "sensitivity-uncertainty",
+        "ocean-lag"
+      ]
+    },
+    {
+      "concept": "tropical-cyclone-frontier",
+      "page": "how-weather-is-forecast",
+      "taughtBy": [
+        "coriolis-geostrophic-wind",
+        "fronts-midlatitude-cyclones",
+        "numerical-weather-prediction",
+        "data-assimilation",
+        "predictability-limit-lorenz",
+        "ensemble-probability-forecast",
+        "tropical-cyclone-heat-engine",
+        "weather-forecast-frontier"
       ]
     },
     {
@@ -26638,10 +26795,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4335570,
+  "sizeBytes": 4347182,
   "questionsBytes": 173006,
-  "combinedBytes": 4508576,
-  "indexBytes": 81539,
+  "combinedBytes": 4520188,
+  "indexBytes": 81791,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 225572,
@@ -26650,7 +26807,7 @@
     "waves.edges": 204748,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
-    "circuits.edges": 94951,
+    "circuits.edges": 95388,
     "circuits.questions": 12351,
     "systems.nodes": 51817,
     "systems.edges": 149349,
@@ -26664,8 +26821,8 @@
     "life.nodes": 196973,
     "life.edges": 195689,
     "life.questions": 2806,
-    "earth.nodes": 86484,
-    "earth.edges": 128656,
+    "earth.nodes": 91859,
+    "earth.edges": 132932,
     "earth.questions": 6822,
     "computing.nodes": 515786,
     "computing.edges": 493245,
@@ -26674,7 +26831,7 @@
     "society.edges": 593759,
     "society.questions": 3743,
     "tech.nodes": 90056,
-    "tech.edges": 146387,
+    "tech.edges": 146813,
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3345,
@@ -26684,7 +26841,7 @@
     "titles.zh.measurement": 3822,
     "titles.zh.matter": 4475,
     "titles.zh.life": 9941,
-    "titles.zh.earth": 3802,
+    "titles.zh.earth": 4095,
     "titles.zh.computing": 24823,
     "titles.zh.society": 19525,
     "titles.zh.tech": 4325,
@@ -26695,7 +26852,7 @@
     "titles.en.measurement": 4379,
     "titles.en.matter": 5410,
     "titles.en.life": 12038,
-    "titles.en.earth": 4582,
+    "titles.en.earth": 4936,
     "titles.en.computing": 27455,
     "titles.en.society": 22691,
     "titles.en.tech": 5175
@@ -26708,7 +26865,7 @@
     "titles.zh.measurement": 3822,
     "titles.zh.matter": 4475,
     "titles.zh.life": 9941,
-    "titles.zh.earth": 3802,
+    "titles.zh.earth": 4095,
     "titles.zh.computing": 24823,
     "titles.zh.society": 19525,
     "titles.zh.tech": 4325,
@@ -26719,7 +26876,7 @@
     "titles.en.measurement": 4379,
     "titles.en.matter": 5410,
     "titles.en.life": 12038,
-    "titles.en.earth": 4582,
+    "titles.en.earth": 4936,
     "titles.en.computing": 27455,
     "titles.en.society": 22691,
     "titles.en.tech": 5175
@@ -26728,5 +26885,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 108994
+  "upfrontBytes": 109246
 }

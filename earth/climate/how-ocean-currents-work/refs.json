@@ -114,6 +114,15 @@
    ]
   },
   {
+   "from": "how-hurricanes-form",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "how-weather-is-forecast",
    "links": [
     {

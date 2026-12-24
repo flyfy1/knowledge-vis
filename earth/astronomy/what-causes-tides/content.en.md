@@ -228,7 +228,7 @@ np: neap
 
 Two more things help. First, spring tides often come **a day or two after** the full Moon, not on the day. Water needs time to respond. Boston’s data give a delay of about {=ch4.lag} hours. It is also one reason why the famous bore on China’s Qiantang River is celebrated on the 18th of the lunar month and not on the 15th, the day of the full Moon. Second, the Moon’s orbit is not a circle. At its closest, its tidal force is {=ch4.peri} times that at its farthest. When a spring tide meets a close Moon, the range is especially large.
 
-Fig. 5 uses two parts of the tide. A real tide has dozens, and Chapter 8 adds the main ones. For the days of the Chinese month on which new and full Moon fall, see [[how-calendars-keep-time#ch7|Why Do We Have Leap Years?, chapter 7]]. {.take}
+Fig. 5 uses two parts of the tide. A real tide has dozens, and Chapter 8 adds the main ones. For the days of the Chinese month on which new and full Moon fall, see [[how-calendars-keep-time#ch7|Why Do We Have Leap Years?, chapter 7]]. For what happens when a storm surge meets a spring tide, see [[how-hurricanes-form#ch9|How Do Hurricanes Form?, chapter 9]]. {.take}
 
 ## Are there really two tidal bulges in the ocean? {#ch5}
 

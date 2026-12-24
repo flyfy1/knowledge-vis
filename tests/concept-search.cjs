@@ -1906,6 +1906,15 @@ chapters.push(
   ['三级会议', 'estates general', FRENCHREV + '#ch6'],
   ['攻占巴士底狱', 'storming of the bastille', FRENCHREV + '#ch7'],
 );
+// how-hurricanes-form (2026-12-24, earth/climate).
+const STORM = 'earth/climate/how-hurricanes-form/';
+chapters.push(
+  ['台风形成的条件', 'what conditions does a hurricane need', STORM + '#ch2'],
+  ['台风眼', 'eye of a hurricane', STORM + '#ch4'],
+  ['台风强度上限', 'maximum potential intensity', STORM + '#ch6'],
+  ['台风路径图怎么看', 'cone of uncertainty', STORM + '#ch8'],
+  ['风暴潮', 'storm surge', STORM + '#ch9'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2152,6 +2161,11 @@ for (const q of ['二维码原理', 'how do qr codes work']) {
 for (const q of ['法国大革命的原因', 'what caused the french revolution']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === FRENCHREV, `"${q}" opens the page ${FRENCHREV} itself (got ${hit && hit.href})`);
+}
+// how-hurricanes-form: the question of the whole page opens the page itself.
+for (const q of ['台风怎么形成', 'how hurricanes form', '飓风怎么形成', 'how typhoons form', '台风和飓风的区别', 'hurricane vs typhoon']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === STORM, `"${q}" opens the page ${STORM} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

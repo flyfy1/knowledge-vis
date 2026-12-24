@@ -44,6 +44,15 @@
    ]
   },
   {
+   "from": "how-hurricanes-form",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step4"
+    }
+   ]
+  },
+  {
    "from": "how-weather-is-forecast",
    "links": [
     {

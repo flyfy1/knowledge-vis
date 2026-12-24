@@ -6015,6 +6015,21 @@
       "path": "history/states/what-caused-the-french-revolution/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-hurricanes-form": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-hurricanes-form-20261224",
+      "kind": "original",
+      "sourceRevision": "e7a172f59c9d8a090e8073ba69b285b22186eaec",
+      "previousSourceRevision": "e7a172f59c9d8a090e8073ba69b285b22186eaec",
+      "scope": {
+        "zh": "整篇长文从零编写：台风、飓风和气旋有什么区别？；台风形成要凑齐哪些条件？；海水的热怎么变成风？；台风为什么会转，赤道上为什么没有台风？；台风眼为什么是平静的？；台风最强能有多强？；台风为什么登陆后会减弱？；台风路径图上的圆圈和预测锥是什么意思？；风暴潮、暴雨和大风，哪个更危险？；气候变暖会让台风更强、更多吗？（2026）；怎么看懂一张台风路径图？",
+        "en": "Whole essay written from scratch: Hurricane vs typhoon vs cyclone: what's the difference?; What conditions does a hurricane need to form?; How does heat from the sea turn into wind?; Why do hurricanes spin, and why are there none at the equator?; Why is the eye of a hurricane calm?; How strong can a hurricane get?; Why do hurricanes weaken over land?; What does the hurricane forecast cone mean?; Storm surge, rain or wind: which is the most dangerous?; Is climate change making hurricanes stronger? (2026); How do you read a hurricane track map?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "earth/climate/how-hurricanes-form/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

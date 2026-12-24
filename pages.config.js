@@ -440,6 +440,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-achilles-catches-the-tortoise",
   "how-qr-codes-work",
   "what-caused-the-french-revolution",
+  "how-hurricanes-form",
   "scarcity-moves"
 ];
 
@@ -2771,6 +2772,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "看不见也摸不着，凭什么说暗物质在那里？六个能动手的模型，从称星系、称星系团讲到地下探测器和修正引力，分清哪些是定论、哪些在争、哪些没人知道，也讲清暗能量为什么是另一回事。", en: "What is dark matter made of, and how do we know it is there if nobody can see it? Six models you can run, what the searches rule out, and why dark energy differs." },
     tags: [{ zh: "暗物质", en: "Dark Matter" }, { zh: "暗能量", en: "Dark Energy" }, { zh: "天文", en: "Astronomy" }, { zh: "长文", en: "Long-form Essay" }],
     category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/what-dark-matter-is/", created: "2026-12-24"
+  },
+  {
+    slug: "how-hurricanes-form",
+    title: { zh: "台风是怎么形成的，和飓风有什么区别", en: "How Do Hurricanes Form? Hurricane vs Typhoon vs Cyclone" },
+    desc: { zh: "台风、飓风、气旋是同一种风暴。一团雷雨怎样借温暖的海水长成旋涡，为什么会转，强度有没有上限，预测锥是什么意思，为什么水常常比风更危险。五个能动手的模型。", en: "Hurricanes, typhoons and cyclones are the same storm. How they form step by step, why they spin, what limits them, and what the forecast cone really means." },
+    tags: [{ zh: "台风", en: "Hurricanes" }, { zh: "天气", en: "Weather" }, { zh: "气候", en: "Climate" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "climate", stage: "senior", status: "live", path: "earth/climate/how-hurricanes-form/", created: "2026-12-24"
   },
   {
     slug: "how-ocean-currents-work",

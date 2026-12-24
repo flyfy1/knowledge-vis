@@ -385,7 +385,7 @@ dry: Dry
 sum: 7 of 10 ≈ 70%: reliable
 :::
 
-In the toy, the analysis error is known and the members and the truth come from the same perfect model, so the "just right" spread gives reliable probabilities. Real ensemble forecasts are usually still overconfident: the spread is smaller than the actual error, the spread–skill mismatch that is most pronounced near the ground. Operational centres correct this by statistical calibration against past forecasts and observations. Fifty members are also only a sample. For very rare extreme events, the difference of a few members can make the probability jump. {.take}
+In the toy, the analysis error is known and the members and the truth come from the same perfect model, so the "just right" spread gives reliable probabilities. Real ensemble forecasts are usually still overconfident: the spread is smaller than the actual error, the spread–skill mismatch that is most pronounced near the ground. Operational centres correct this by statistical calibration against past forecasts and observations. Fifty members are also only a sample. For very rare extreme events, the difference of a few members can make the probability jump. For how to read the cone on a hurricane map, see [[how-hurricanes-form#ch8|How Do Hurricanes Form?, chapter 8]]. {.take}
 
 ## Where a typhoon gets its energy {#ch7}
 
@@ -436,7 +436,7 @@ A few rules of thumb are explained here. The sea surface must be warmer than abo
 
 For forecasting, a typhoon's track is mainly steered by the surrounding large-scale flow, which has been forecast better and better over recent decades. Its intensity is much harder, especially "rapid intensification", in which the wind speed surges within a day or two. That depends on convection on scales of a few kilometres in the eyewall and on the heat in the upper ocean, exactly the places the grid sees least clearly (chapter 3).
 
-The model takes the outflow temperature, the relative humidity and the ratio Ck/Cd (set to 0.9) as given. It sets the air temperature equal to the sea-surface temperature, and it does not account for the cooling of the ocean by the stirring of the wind. Real potential intensity is calculated from full temperature and humidity profiles. The model gives the ceiling for a steady-state storm, not how strong any particular typhoon will be. {.take}
+The model takes the outflow temperature, the relative humidity and the ratio Ck/Cd (set to 0.9) as given. It sets the air temperature equal to the sea-surface temperature, and it does not account for the cooling of the ocean by the stirring of the wind. Real potential intensity is calculated from full temperature and humidity profiles. The model gives the ceiling for a steady-state storm, not how strong any particular typhoon will be. For the conditions a hurricane needs, see [[how-hurricanes-form#ch2|How Do Hurricanes Form?, chapter 2]]; for how its limit is worked out, see [[how-hurricanes-form#ch6|How Do Hurricanes Form?, chapter 6]]. {.take}
 
 ## Where the frontier is (December 2026): machine-learning weather models and traditional ones {#ch8}
 

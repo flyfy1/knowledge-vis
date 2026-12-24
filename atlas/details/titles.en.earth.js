@@ -21,8 +21,10 @@ Escape speed and the Schwarzschild radius
 Stick–slip and elastic rebound
 The three types of rock
 Tide-raising force: a difference in gravity
+Six conditions a hurricane needs to form
 Black hole size and 'density'
 Cooling rate and crystal size
+Angular momentum, the eye and the eyewall: why hurricanes spin
 Galaxy rotation curves
 Greenhouse effect: one infrared-absorbing layer
 Solar, lunar and lunisolar calendars
@@ -39,6 +41,7 @@ The Gregorian calendar reform
 The Hertzsprung–Russell diagram and cluster ages
 Intensity and attenuation
 The magnetic tail and substorms: load, then release
+A storm’s income and spending: why wind speed has a limit
 From dust to planets: planetesimals and accretion
 Paths through the rock cycle
 Spring and neap tides
@@ -54,11 +57,13 @@ Planetary migration: the giants moved
 S−P location and earthquake early warning
 Rock layers and relative age
 White dwarfs, degeneracy pressure and the Chandrasekhar limit
+Land, wind shear and the cold wake: what weakens a hurricane
 Spring-block sheet (Burridge–Knopoff / OFC)
 Climate feedbacks: one degree becomes three
 Solar wind and coronal mass ejections: when they arrive
 Core-collapse supernovae and neutron stars
 El Niño and La Niña
+What the forecast cone means
 The giant impact: how the Moon formed
 Modified gravity (MOND)
 Uranium–lead dating
@@ -75,6 +80,7 @@ Dating meteorites: the age of the Solar System
 Could the Atlantic overturning suddenly stop?
 Why the climate sensitivity range is so wide
 Stellar nucleosynthesis: where elements come from
+Storm surge: wind pushes the sea ashore
 Tidal constituents and tide tables
 Auroras elsewhere and open questions (2026)
 The black hole shadow
@@ -87,6 +93,7 @@ Omori's law and aftershock probability
 Open questions about planet formation (2026)
 Open questions about stars (2026)
 The frontier of tide research (2026)
+Climate change, hurricanes and rapid intensification (2026)
 Why earthquakes can't be predicted
 Weighing Sgr A* with the star S2
 Gravitational waves from merging black holes
