@@ -145,6 +145,15 @@
    ]
   },
   {
+   "from": "statistical-inference",
+   "links": [
+    {
+     "from": "step2",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "what-standard-deviation-means",
    "links": [
     {

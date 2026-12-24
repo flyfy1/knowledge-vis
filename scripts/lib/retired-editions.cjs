@@ -42,6 +42,8 @@ module.exports = {
     'eye-vision': { 0: 0, 1: 1, 2: 2, 3: 3, 4: 6, 5: 5 },
     'food-web': { 0: 0, 1: 6, 2: 1, 3: 3, 4: 2, 5: 4, 6: 5 },
     'frequency-response': { 0: 1, 1: 2, 2: 4, 3: 6, 4: 5, 5: 6 },
+    // the merged lesson is this edition's seven steps in their own order, so every number still fits
+    'statistical-inference': SAME,
     'frozen-bubble': { 0: 0, 1: 1, 2: 1, 3: 1, 4: 1, 5: 1 },
     'genetics-probability': { 0: 0, 1: 1, 2: 5, 3: 2, 4: 7, 5: 3, 6: 4 },
     'gravitational-lensing': { 0: 0, 1: 1, 2: 2, 3: 3, 4: 4, 5: 5 },

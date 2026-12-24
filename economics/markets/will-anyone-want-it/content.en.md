@@ -169,7 +169,7 @@ say.common: You saw {rate}, but the true share could be anywhere from <em>{lo} t
 say.rare: You saw {rate}. If the true share were {r}, a result this low or lower would happen only <em>{few}</em> of the time, so {r} looks <em>too optimistic</em>.
 :::
 
-Suppose 5% of passers-by really would buy a vegetable box, which would be respectable. After 30 people, there is still a {=ch3.miss}% chance of not one sale. Or suppose 3 of 30 buy. That looks like 10%, but the true share could be anywhere from {=ch3.lo}% to {=ch3.hi}%. Ordering stock on that basis is close to guessing. There are more examples in [[numbers-lie#c2|the section on small samples]], and [[statistical-inference#step1|confidence intervals]] explains where these ranges come from.
+Suppose 5% of passers-by really would buy a vegetable box, which would be respectable. After 30 people, there is still a {=ch3.miss}% chance of not one sale. Or suppose 3 of 30 buy. That looks like 10%, but the true share could be anywhere from {=ch3.lo}% to {=ch3.hi}%. Ordering stock on that basis is close to guessing. There are more examples in [[numbers-lie#c2|the section on small samples]], and [[statistical-inference#step4|confidence intervals]] explains where these ranges come from.
 
 The 95% describes the method, not this one result. Draw samples over and over, work out the interval the same way each time, and at least 95% of the intervals will contain the true share. It does not mean “there is a 95% chance that the true share is in here”. To say that, you would also need to know how many ideas like this one succeed, which is the subject of Chapter 5.
 

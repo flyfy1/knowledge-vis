@@ -6456,7 +6456,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 无知之幕 · 平均原则与最大最小原则 / The veil of ignorance · average rule vs maximin | `psychology/ethics/veil-of-ignorance/#step0` |
 
-### 统计推断 · 从样本到判断 / Statistical Inference · From Sample to Judgment
+### 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values
 
 `probability/inference/statistical-inference/` · lesson
 

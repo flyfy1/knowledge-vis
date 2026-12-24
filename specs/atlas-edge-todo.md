@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3782 linked page pairs · 2386 covered by an atlas edge · 14 with no concept on one side · **1382 to do**.
+3788 linked page pairs · 2390 covered by an atlas edge · 14 with no concept on one side · **1384 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -813,6 +813,14 @@ anchor; a link to the page top has no anchor).
 ## 无知之幕 · 不知道自己会是谁时，你选哪种社会 / The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be → 风险池化与保险 · 一万人各摊一点 / Risk Pooling & Insurance · Ten Thousand People Each Chip In
 
 - `veil-of-ignorance#step5` → `risk-pooling#step1`: ? → risk-pooling
+
+## 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
+
+- `statistical-inference#step2` → `binomial-normal#step3`: hypothesis-testing → binomial-normal
+
+## 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values → 蒙特卡洛 · 撒豆子算 π / Monte Carlo · Counting π with Scattered Beans
+
+- `statistical-inference#step6` → `monte-carlo#step2`
 
 ## 血液循环 / Blood Circulation → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
 
@@ -1628,7 +1636,7 @@ anchor; a link to the page top has no anchor).
 
 - `regression-correlation#step5` → `mean-median-mode#step0`
 
-## 回归与相关 · 散点云里拉一条最贴的线 / Regression & Correlation · The Best Line Through a Cloud → 统计推断 · 从样本到判断 / Statistical Inference · From Sample to Judgment
+## 回归与相关 · 散点云里拉一条最贴的线 / Regression & Correlation · The Best Line Through a Cloud → 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values
 
 - `regression-correlation#step5` → `statistical-inference#step1`: ? → confidence-interval
 
@@ -4048,7 +4056,7 @@ anchor; a link to the page top has no anchor).
 
 - `how-to-read-a-medical-study#ch1` → `why-spicy-is-not-a-taste#ch9`: study-designs-healthy-user → spicy-food-health-evidence
 
-## 一条健康新闻该信几分 / How to Read a Medical Study → 统计推断 · 从样本到判断 / Statistical Inference · From Sample to Judgment
+## 一条健康新闻该信几分 / How to Read a Medical Study → 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values
 
 - `how-to-read-a-medical-study#ch6` → `statistical-inference#step1`: ? → confidence-interval
 
@@ -4227,7 +4235,7 @@ anchor; a link to the page top has no anchor).
 
 - `how-carbon-dating-works#ch3` → `exponents-logarithms#step2`: ? → exp-log
 
-## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 统计推断 · 从样本到判断 / Statistical Inference · From Sample to Judgment
+## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values
 
 - `how-carbon-dating-works#ch5` → `statistical-inference`: calibration-plateau-ambiguity → ?
 

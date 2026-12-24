@@ -99,12 +99,13 @@ const STR = {
     "site.bl.11": "<a href=\"../../../math/calculus/what-is-eulers-number/\">自然常数 e 是怎么来的：从复利到欧拉公式</a>：<a href=\"../../../math/calculus/what-is-eulers-number/#ch9\">该文第 9 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.12": "<a href=\"../../../physics/modern/what-entanglement-is/\">量子纠缠是什么意思：两个粒子是不是事先商量好的</a>：<a href=\"../../../physics/modern/what-entanglement-is/#ch7\">该文第 7 章</a> → <a href=\"#step5\">本页第 5 步</a>",
     "site.bl.13": "<a href=\"../../inference/hypothesis-testing/\">假设检验与 p 值 · 法庭模型判硬币冤不冤</a>：<a href=\"../../inference/hypothesis-testing/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.14": "<a href=\"../../statistics/what-standard-deviation-means/\">标准差和方差的区别：数据散得有多开</a>：<a href=\"../../statistics/what-standard-deviation-means/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.15": "<a href=\"../../stochastic/poisson-process/\">泊松过程：定义、公式和算例</a>：<a href=\"../../stochastic/poisson-process/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.16": "<a href=\"../../stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../stochastic/random-walks/#ch2\">该文第 2 章</a>",
-    "site.bl.17": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>：<a href=\"../../../psychology/cognition/signal-detection/#step1\">该课第 1 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.18": "<a href=\"../../../psychology/individual/what-tests-measure/\">智商测试和 MBTI 准吗：它们量的到底是什么</a>：<a href=\"../../../psychology/individual/what-tests-measure/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.19": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch9\">该文第 9 章</a> → <a href=\"#step5\">本页第 5 步</a>"
+    "site.bl.14": "<a href=\"../../inference/statistical-inference/\">统计推断：标准误、置信区间和 p 值怎么算（附例题）</a>：<a href=\"../../inference/statistical-inference/#step2\">该课第 2 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.15": "<a href=\"../../statistics/what-standard-deviation-means/\">标准差和方差的区别：数据散得有多开</a>：<a href=\"../../statistics/what-standard-deviation-means/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.16": "<a href=\"../../stochastic/poisson-process/\">泊松过程：定义、公式和算例</a>：<a href=\"../../stochastic/poisson-process/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.17": "<a href=\"../../stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../stochastic/random-walks/#ch2\">该文第 2 章</a>",
+    "site.bl.18": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>：<a href=\"../../../psychology/cognition/signal-detection/#step1\">该课第 1 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.19": "<a href=\"../../../psychology/individual/what-tests-measure/\">智商测试和 MBTI 准吗：它们量的到底是什么</a>：<a href=\"../../../psychology/individual/what-tests-measure/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.20": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch9\">该文第 9 章</a> → <a href=\"#step5\">本页第 5 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -204,12 +205,13 @@ const STR = {
     "site.bl.11": "<a href=\"../../../math/calculus/what-is-eulers-number/\">What Is Euler's Number (e)? From Compound Interest to Euler's Identity</a>: <a href=\"../../../math/calculus/what-is-eulers-number/#ch9\">its chapter 9</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.12": "<a href=\"../../../physics/modern/what-entanglement-is/\">Quantum Entanglement Explained: Did the Two Particles Agree in Advance?</a>: <a href=\"../../../physics/modern/what-entanglement-is/#ch7\">its chapter 7</a> → <a href=\"#step5\">this page step 5</a>",
     "site.bl.13": "<a href=\"../../inference/hypothesis-testing/\">Hypothesis Testing & p-Values · A Courtroom for a Coin</a>: <a href=\"../../inference/hypothesis-testing/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.14": "<a href=\"../../statistics/what-standard-deviation-means/\">Standard Deviation vs Variance: What Spread Really Tells You</a>: <a href=\"../../statistics/what-standard-deviation-means/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.15": "<a href=\"../../stochastic/poisson-process/\">Poisson Process: Definition, Formulas and Worked Examples</a>: <a href=\"../../stochastic/poisson-process/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.16": "<a href=\"../../stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../stochastic/random-walks/#ch2\">its chapter 2</a>",
-    "site.bl.17": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>: <a href=\"../../../psychology/cognition/signal-detection/#step1\">its step 1</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.18": "<a href=\"../../../psychology/individual/what-tests-measure/\">What Do IQ, Big Five and MBTI Tests Actually Measure?</a>: <a href=\"../../../psychology/individual/what-tests-measure/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.19": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch9\">its chapter 9</a> → <a href=\"#step5\">this page step 5</a>"
+    "site.bl.14": "<a href=\"../../inference/statistical-inference/\">Statistical Inference: Standard Error, Confidence Intervals and p-Values</a>: <a href=\"../../inference/statistical-inference/#step2\">its step 2</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.15": "<a href=\"../../statistics/what-standard-deviation-means/\">Standard Deviation vs Variance: What Spread Really Tells You</a>: <a href=\"../../statistics/what-standard-deviation-means/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.16": "<a href=\"../../stochastic/poisson-process/\">Poisson Process: Definition, Formulas and Worked Examples</a>: <a href=\"../../stochastic/poisson-process/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.17": "<a href=\"../../stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../stochastic/random-walks/#ch2\">its chapter 2</a>",
+    "site.bl.18": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>: <a href=\"../../../psychology/cognition/signal-detection/#step1\">its step 1</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.19": "<a href=\"../../../psychology/individual/what-tests-measure/\">What Do IQ, Big Five and MBTI Tests Actually Measure?</a>: <a href=\"../../../psychology/individual/what-tests-measure/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.20": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch9\">its chapter 9</a> → <a href=\"#step5\">this page step 5</a>"
   }
 };
 let currentLang = 'en';
