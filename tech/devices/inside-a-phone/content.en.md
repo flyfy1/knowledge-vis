@@ -297,7 +297,7 @@ Your eye measures color with only three numbers. A screen does not need to make 
 
 Look at a phone screen through a magnifier and you will see only tiny red, green and blue dots. Yellow on the screen is red and green dots lit at the same time. The retina has three kinds of cone cells that handle color, most sensitive at wavelengths of about 420, 534 and 563 nm (short, medium and long, labeled S, M and L). Light comes in, and each type of cone reports just one number: how strongly it was stimulated. {#scr.p1}
 
-This means the eye compresses an entire spectrum into three numbers. Two lights with completely different spectra look identical to you as long as those three numbers match. This is called **metamerism**. The whole capability of a screen rests on it. {#scr.p2}
+This means the eye compresses an entire spectrum into three numbers. Two lights with completely different spectra look identical to you as long as those three numbers match. This is called **metamerism**. The whole capability of a screen rests on it. For why yellow and blue make green in paint but not on a screen, see [[how-paint-colours-mix#ch1|How Paint Really Mixes, chapter 1]]. {#scr.p2}
 :::
 
 ::: prose screen-2

@@ -130,7 +130,7 @@ s5step: "Step 5 · "
 s5k: Finale · braking distance
 :::
 
-<b>This step answers: an everyday use of the energy ledger.</b> When a car brakes, friction μmg does work over a distance d and turns all of the kinetic energy ½mv² into heat: ½mv² = μmg·d, so d = v²/(2μg). The mass cancels and the distance grows with the square of the speed: double the speed, four times the distance. The slipperier the road (the smaller μ), the longer it is. Pick a dry, wet or icy road and drag the speed to see the white curve climb. An electric car can recover part of this energy; see [[how-an-engine-moves-a-car#ch7|How Car Engines and Electric Motors Work, chapter 7]]. {#s5e .explain}
+<b>This step answers: an everyday use of the energy ledger.</b> When a car brakes, friction μmg does work over a distance d and turns all of the kinetic energy ½mv² into heat: ½mv² = μmg·d, so d = v²/(2μg). The mass cancels and the distance grows with the square of the speed: double the speed, four times the distance. The slipperier the road (the smaller μ), the longer it is. Pick a dry, wet or icy road and drag the speed to see the white curve climb. An electric car can recover part of this energy; see [[how-an-engine-moves-a-car#ch7|How Car Engines and Electric Motors Work, chapter 7]]. For whether a self-driving car should brake or swerve, see [[what-is-the-trolley-problem#ch8|The Trolley Problem Explained, chapter 8]]. {#s5e .explain}
 
 ::: html step5-2
 s5cv: Braking distance growing with the square of the speed; thin lines for dry, wet and icy roads, the thick line for the chosen one

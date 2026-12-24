@@ -481,7 +481,7 @@ c8.say.rich: 一个人搬进来，平均数涨到 <em>{m}</em>，中位数几乎
 
 一家客服中心想知道谁干得好，就看「每小时结单数」。起初这个数挺准：干得好的人确实结单多。后来公司按它发奖金，排在末尾的人开始学排在前面的人。有人学到的是：不等客户确认就关单。问题没解决，客户会再开一张新单，又多算一单。 {#c9.p1}
 
-经济学家 Charles Goodhart 1975 年谈货币政策时写过：任何被观察到的统计规律，一旦被用来施加控制，就会趋于失效。人类学家 Marilyn Strathern 1997 年的说法流传更广：当一个度量变成目标，它就不再是好的度量。公司的利润数字也是这样：奖金和股价都挂在它上面，它就会被修饰，见<a href="../../../investment/basics/how-to-read-financial-statements/#ch9">三张财务报表是怎么连在一起的，第 9 章</a>。考试也会这样走样，八股文的例子见<a href="../../../history/states/how-the-keju-selected-officials/#ch7">《科举制度》第 7 章</a>。 {#c9.p2}
+经济学家 Charles Goodhart 1975 年谈货币政策时写过：任何被观察到的统计规律，一旦被用来施加控制，就会趋于失效。人类学家 Marilyn Strathern 1997 年的说法流传更广：当一个度量变成目标，它就不再是好的度量。公司的利润数字也是这样：奖金和股价都挂在它上面，它就会被修饰，见<a href="../../../investment/basics/how-to-read-financial-statements/#ch9">三张财务报表是怎么连在一起的，第 9 章</a>。考试也会这样走样，八股文的例子见<a href="../../../history/states/how-the-keju-selected-officials/#ch7">《科举制度》第 7 章</a>。翻译软件的分数也有这个毛病，见[[how-machine-translation-works#ch6|《机器翻译的原理》第 6 章]]。 {#c9.p2}
 :::
 
 ::: prose c9-2

@@ -30,7 +30,7 @@ Step 0 · Choose a lens {#s0k .step-kicker i18n=text}
 ## The same case asks different questions under different frameworks {#s0t}
 
 ::: prose step0-2
-Consequentialism asks “what are the total effects?”, a rights lens asks “did we cross a protected boundary?”, and a fairness lens asks “who carries the cost and benefit?”. Tune the evidence and risk, then switch lenses. “It is so” does not give “it should be so”; see <a href="../../../philosophy/reasoning/how-arguments-work/#ch11">Logical Fallacies and Valid vs Sound Arguments, chapter 11</a>. {#s0e .explain}
+Consequentialism asks “what are the total effects?”, a rights lens asks “did we cross a protected boundary?”, and a fairness lens asks “who carries the cost and benefit?”. Tune the evidence and risk, then switch lenses. “It is so” does not give “it should be so”; see <a href="../../../philosophy/reasoning/how-arguments-work/#ch11">Logical Fallacies and Valid vs Sound Arguments, chapter 11</a>. For whether consequences alone are enough, see [[what-is-the-trolley-problem#ch2|The Trolley Problem Explained, chapter 2]]; for why some things may not be done to a person however good the result, see [[what-is-the-trolley-problem#ch3|The Trolley Problem Explained, chapter 3]]. {#s0e .explain}
 :::
 
 ::: strings
