@@ -152,7 +152,7 @@ The default is a 50 kN load pressed at the centre of a 6 m beam, giving a maximu
 
 That is why the steel beams you see on bridges are I-shaped or box-shaped, and why reinforced concrete beams put their steel bars on the tension side below, since concrete is strong in compression and weak in tension. The truss of the last chapter goes further: it removes the web entirely and keeps only the top and bottom chords and the diagonals in between.
 
-The model assumes a slender beam with small deflections, and that plane sections stay plane after bending, with the material always elastic. A thin I-beam web can wrinkle, and a narrow compression flange can let the whole beam twist sideways. Neither of those instabilities is calculated in the model, and a real design has to check them. For why a 3D print bends by itself as it cools, see [[why-3d-prints-fail#ch4|How 3D Printing Works, and Why Prints Fail, chapter 4]]. {.take}
+The model assumes a slender beam with small deflections, and that plane sections stay plane after bending, with the material always elastic. A thin I-beam web can wrinkle, and a narrow compression flange can let the whole beam twist sideways. Neither of those instabilities is calculated in the model, and a real design has to check them. For why a 3D print bends by itself as it cools, see [[why-3d-prints-fail#ch4|How 3D Printing Works, and Why Prints Fail, chapter 4]]. For why steel bars go on the side that is stretched, see [[why-concrete-hardens#ch6|Why Does Concrete Harden?, chapter 6]]. {.take}
 
 ## Slender columns are not crushed, they buckle {#ch3}
 

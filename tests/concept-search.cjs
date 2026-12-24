@@ -2048,6 +2048,15 @@ chapters.push(
   ['巧克力进水', 'seized chocolate', CHOCO + '#ch9'],
   ['糖霜', 'sugar bloom', CHOCO + '#ch11'],
 );
+// why-concrete-hardens (2026-12-24, engineering/materials).
+const CONCRETE = 'engineering/materials/why-concrete-hardens/';
+chapters.push(
+  ['水灰比', 'water-cement ratio', CONCRETE + '#ch4'],
+  ['混凝土养护', 'concrete curing', CONCRETE + '#ch5'],
+  ['钢筋混凝土', 'reinforced concrete', CONCRETE + '#ch6'],
+  ['混凝土碳化', 'concrete spalling', CONCRETE + '#ch8'],
+  ['古罗马混凝土', 'roman concrete', CONCRETE + '#ch9'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2379,6 +2388,11 @@ for (const q of ['火车为什么不会脱轨', 'how do trains stay on the track
 for (const q of ['巧克力为什么会变白', 'why does chocolate turn white']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === CHOCO, `"${q}" opens the page ${CHOCO} itself (got ${hit && hit.href})`);
+}
+// why-concrete-hardens: the question of the whole page opens the page itself.
+for (const q of ['混凝土为什么会变硬', 'why does concrete harden']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === CONCRETE, `"${q}" opens the page ${CONCRETE} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2179,
-    "edges": 3750,
+    "nodes": 2186,
+    "edges": 3758,
     "trails": 14,
     "questions": 124,
-    "fragments": 415
+    "fragments": 416
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -24226,6 +24226,123 @@
       ]
     },
     {
+      "concept": "cement-hydration",
+      "page": "reaction-rates",
+      "taughtBy": [
+        "collision-theory"
+      ]
+    },
+    {
+      "concept": "cement-hydration",
+      "page": "which-way-reactions-go",
+      "taughtBy": [
+        "spontaneity-total-entropy",
+        "entropy-counting-microstates",
+        "boltzmann-factor",
+        "gibbs-free-energy",
+        "chemical-potential",
+        "reaction-quotient-equilibrium-constant",
+        "kinetics-vs-thermodynamics",
+        "coupled-reactions-ellingham",
+        "haber-bosch",
+        "phase-separation-regular-solution",
+        "thermodynamic-minimum-frontier"
+      ]
+    },
+    {
+      "concept": "water-cement-ratio",
+      "page": "reaction-rates",
+      "taughtBy": [
+        "collision-theory"
+      ]
+    },
+    {
+      "concept": "concrete-curing",
+      "page": "reaction-rates",
+      "taughtBy": [
+        "collision-theory"
+      ]
+    },
+    {
+      "concept": "reinforced-concrete-section",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "reinforced-concrete-section",
+      "page": "materials-science",
+      "taughtBy": [
+        "stress-strain"
+      ]
+    },
+    {
+      "concept": "concrete-carbonation-corrosion",
+      "page": "electrochemistry",
+      "taughtBy": [
+        "electrochemistry"
+      ]
+    },
+    {
+      "concept": "concrete-carbonation-corrosion",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "roman-concrete-lime-clasts",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "concrete-frontier",
+      "page": "what-carbon-should-cost",
+      "taughtBy": [
+        "pigouvian-carbon-tax",
+        "cap-and-trade-prices-vs-quantities",
+        "marginal-abatement-cost",
+        "social-cost-of-carbon-discounting",
+        "climate-tail-risk-pricing",
+        "carbon-leakage-border-adjustment",
+        "carbon-pricing-frontier"
+      ]
+    },
+    {
+      "concept": "concrete-frontier",
+      "page": "why-the-planet-warms",
+      "taughtBy": [
+        "planetary-energy-balance",
+        "greenhouse-one-layer",
+        "emission-height",
+        "co2-saturation-log-forcing",
+        "climate-feedbacks",
+        "sensitivity-uncertainty",
+        "ocean-lag"
+      ]
+    },
+    {
       "concept": "thread-interleaving-count",
       "page": "how-cores-share-memory",
       "taughtBy": [
@@ -28911,28 +29028,28 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4523807,
+  "sizeBytes": 4533758,
   "questionsBytes": 173006,
-  "combinedBytes": 4696813,
-  "indexBytes": 85760,
+  "combinedBytes": 4706764,
+  "indexBytes": 85992,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 228592,
     "math.questions": 36438,
     "waves.nodes": 120586,
-    "waves.edges": 223746,
+    "waves.edges": 224117,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
-    "circuits.edges": 96124,
+    "circuits.edges": 96513,
     "circuits.questions": 12351,
-    "systems.nodes": 68299,
-    "systems.edges": 163273,
+    "systems.nodes": 73437,
+    "systems.edges": 166276,
     "systems.questions": 21577,
     "measurement.nodes": 77307,
     "measurement.edges": 283435,
     "measurement.questions": 30126,
     "matter.nodes": 102670,
-    "matter.edges": 120049,
+    "matter.edges": 120449,
     "matter.questions": 7898,
     "life.nodes": 201642,
     "life.edges": 201822,
@@ -28944,7 +29061,7 @@
     "computing.edges": 494730,
     "computing.questions": 2766,
     "society.nodes": 454275,
-    "society.edges": 611286,
+    "society.edges": 611657,
     "society.questions": 3743,
     "tech.nodes": 90041,
     "tech.edges": 148370,
@@ -28953,7 +29070,7 @@
     "titles.zh.math": 3345,
     "titles.zh.waves": 4938,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 3040,
+    "titles.zh.systems": 3362,
     "titles.zh.measurement": 3822,
     "titles.zh.matter": 4923,
     "titles.zh.life": 10109,
@@ -28964,7 +29081,7 @@
     "titles.en.math": 3935,
     "titles.en.waves": 5888,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 3703,
+    "titles.en.systems": 4078,
     "titles.en.measurement": 4379,
     "titles.en.matter": 5955,
     "titles.en.life": 12210,
@@ -28977,7 +29094,7 @@
     "titles.zh.math": 3345,
     "titles.zh.waves": 4938,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 3040,
+    "titles.zh.systems": 3362,
     "titles.zh.measurement": 3822,
     "titles.zh.matter": 4923,
     "titles.zh.life": 10109,
@@ -28988,7 +29105,7 @@
     "titles.en.math": 3935,
     "titles.en.waves": 5888,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 3703,
+    "titles.en.systems": 4078,
     "titles.en.measurement": 4379,
     "titles.en.matter": 5955,
     "titles.en.life": 12210,
@@ -29001,5 +29118,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 113215
+  "upfrontBytes": 113447
 }

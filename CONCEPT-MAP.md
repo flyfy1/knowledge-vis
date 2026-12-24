@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2179 个概念 · 3750 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2186 个概念 · 3758 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2990,6 +2990,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 能量金字塔与营养级 / The energy pyramid and trophic levels | ../biology/ecology/energy-pyramid/#step1 | energy-pyramid#step1 |
 | 机械能守恒 / Conservation of mechanical energy | ../physics/mechanics/mechanical-energy/#step1 | mechanical-energy#step1 |
 | 活化能与阿伦尼乌斯 / Activation energy and the Arrhenius law | ../chemistry/reactions/activation-energy/#step2 | activation-energy#step2 |
+| 水泥水化：混凝土变硬靠反应，不靠晾干 / Cement hydration: concrete hardens by reaction, not by drying | ../engineering/materials/why-concrete-hardens/#ch3 | why-concrete-hardens |
 | 锥形轮对与自动导向 / Coned wheelsets and self-steering | ../engineering/rail/how-trains-stay-on-track/#ch2 | how-trains-stay-on-track |
 | 排水量、吃水与载重线 / Displacement, draught and the load line | ../engineering/ships/why-ships-float/#ch2 | why-ships-float |
 | DNA 复制、转录与翻译 / DNA replication, transcription and translation | ../biology/cells/dna-replication/#step3 | dna-replication#step3 |
@@ -3011,6 +3012,8 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 稳心与稳心高 GM / Metacentre and metacentric height | ../engineering/ships/why-ships-float/#ch3 | why-ships-float |
 | 雷达方程和四次方定律 / The radar equation and the fourth-power law | ../signal/systems/how-radar-works/#ch2 | how-radar-works |
 | 火箭分级 / Rocket staging | ../engineering/flight/how-rockets-reach-orbit/#ch4 | how-rockets-reach-orbit |
+| 水灰比：多出来的水变成孔 / The water–cement ratio: spare water turns into pores | ../engineering/materials/why-concrete-hardens/#ch4 | why-concrete-hardens |
+| 混凝土养护：为什么要浇水 / Curing concrete: why it is kept wet | ../engineering/materials/why-concrete-hardens/#ch5 | why-concrete-hardens |
 | 欧拉屈曲：细长的杆是被压弯的 / Euler buckling: slender struts bend before they crush | ../engineering/structures/why-bridges-stand/#ch3 | why-bridges-stand |
 | 脱轨与纳达尔界线 / Derailment and Nadal's limit | ../engineering/rail/how-trains-stay-on-track/#ch6 | how-trains-stay-on-track |
 | 重力转弯与上升损失 / Gravity turn and ascent losses | ../engineering/flight/how-rockets-reach-orbit/#ch5 | how-rockets-reach-orbit |
@@ -3024,10 +3027,12 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 自由液面效应 / Free surface effect | ../engineering/ships/why-ships-float/#ch6 | why-ships-float |
 | 升阻比、两种阻力与滑翔比 / Lift-to-drag ratio, two kinds of drag and glide ratio | ../engineering/flight/why-planes-fly/#ch5 | why-planes-fly |
 | 看得远还是测得快：多普勒两难 / Far or fast: the Doppler dilemma | ../signal/systems/how-radar-works/#ch5 | how-radar-works |
+| 钢筋混凝土：混凝土管压，钢筋管拉 / Reinforced concrete: concrete takes the squeeze, steel the pull | ../engineering/materials/why-concrete-hardens/#ch6 | why-concrete-hardens |
 | 砂土液化与软土：地先坏了 / Soil liquefaction and soft ground: when the ground fails first | ../engineering/structures/how-buildings-survive-earthquakes/#ch6 | how-buildings-survive-earthquakes |
 | 喷管与比冲 / Nozzles and specific impulse | ../engineering/flight/how-rockets-reach-orbit/#ch6 | how-rockets-reach-orbit |
 | 冷却收缩与翘边 / Cooling shrinkage and warping | ../engineering/making/why-3d-prints-fail/#ch4 | why-3d-prints-fail |
 | 基础隔震：把楼放在软支座上 / Base isolation: a building on soft bearings | ../engineering/structures/how-buildings-survive-earthquakes/#ch8 | how-buildings-survive-earthquakes |
+| 碳化与钢筋锈蚀：锈把混凝土胀裂 / Carbonation and rusting steel: how rust splits concrete | ../engineering/materials/why-concrete-hardens/#ch8 | why-concrete-hardens |
 | 诱导阻力、翼尖涡与展弦比 / Induced drag, wingtip vortices and aspect ratio | ../engineering/flight/why-planes-fly/#ch6 | why-planes-fly |
 | 熔化流量上限 / Melt flow limit | ../engineering/making/why-3d-prints-fail/#ch7 | why-3d-prints-fail |
 | 天气雷达怎么估雨量，波束为什么越远越高 / How weather radar estimates rain, and why the beam climbs | ../signal/systems/how-radar-works/#ch6 | how-radar-works |
@@ -3042,8 +3047,10 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 磁悬浮 / Magnetic levitation | ../engineering/rail/how-trains-stay-on-track/#ch9 | how-trains-stay-on-track |
 | 渐进进水：泰坦尼克号怎样沉没 / Progressive flooding: how the Titanic sank | ../engineering/ships/why-ships-float/#ch8 | why-ships-float |
 | 光固化与粉末打印 / Resin and powder printing | ../engineering/making/why-3d-prints-fail/#ch9 | why-3d-prints-fail |
+| 古罗马混凝土与石灰块：能自己补裂缝吗 / Roman concrete and lime clasts: can it heal itself? | ../engineering/materials/why-concrete-hardens/#ch9 | why-concrete-hardens |
 | 桥的振动：阻尼、调谐质量阻尼器与负阻尼 / Bridge vibration: damping, tuned mass dampers and negative damping | ../engineering/structures/why-bridges-stand/#ch6 | why-bridges-stand |
 | 3D 打印的前沿 / Open questions in 3D printing | ../engineering/making/why-3d-prints-fail/#ch11 | why-3d-prints-fail |
+| 低碳水泥的前沿（2026 年 12 月） / The frontier of low-carbon cement (December 2026) | ../engineering/materials/why-concrete-hardens/#ch10 | why-concrete-hardens |
 | 抗震的前沿（2026 年 12 月）：震后马上能用的楼 / The frontier of earthquake engineering (December 2026): usable right after | ../engineering/structures/how-buildings-survive-earthquakes/#ch10 | how-buildings-survive-earthquakes |
 | 未来的飞机（2026） / The future of aircraft (2026) | ../engineering/flight/why-planes-fly/#ch10 | why-planes-fly |
 | 雷达的前沿：相控阵、新卫星、通感一体（2026） / The radar frontier: phased arrays, new satellites, sensing networks (2026) | ../signal/systems/how-radar-works/#ch11 | how-radar-works |
@@ -4946,7 +4953,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-444 个页面拥有 2176 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+445 个页面拥有 2183 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -8720,6 +8727,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 熔化流量上限 / Melt flow limit | `engineering/making/why-3d-prints-fail/#ch7` |
 | 光固化与粉末打印 / Resin and powder printing | `engineering/making/why-3d-prints-fail/#ch9` |
 | 3D 打印的前沿 / Open questions in 3D printing | `engineering/making/why-3d-prints-fail/#ch11` |
+
+### 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack?
+
+`engineering/materials/why-concrete-hardens/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 水泥水化：混凝土变硬靠反应，不靠晾干 / Cement hydration: concrete hardens by reaction, not by drying | `engineering/materials/why-concrete-hardens/#ch3` |
+| 水灰比：多出来的水变成孔 / The water–cement ratio: spare water turns into pores | `engineering/materials/why-concrete-hardens/#ch4` |
+| 混凝土养护：为什么要浇水 / Curing concrete: why it is kept wet | `engineering/materials/why-concrete-hardens/#ch5` |
+| 钢筋混凝土：混凝土管压，钢筋管拉 / Reinforced concrete: concrete takes the squeeze, steel the pull | `engineering/materials/why-concrete-hardens/#ch6` |
+| 碳化与钢筋锈蚀：锈把混凝土胀裂 / Carbonation and rusting steel: how rust splits concrete | `engineering/materials/why-concrete-hardens/#ch8` |
+| 古罗马混凝土与石灰块：能自己补裂缝吗 / Roman concrete and lime clasts: can it heal itself? | `engineering/materials/why-concrete-hardens/#ch9` |
+| 低碳水泥的前沿（2026 年 12 月） / The frontier of low-carbon cement (December 2026) | `engineering/materials/why-concrete-hardens/#ch10` |
 
 ### 火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮 / How Do Trains Stay on the Track? Wheels, Curves, Rails and Maglev
 

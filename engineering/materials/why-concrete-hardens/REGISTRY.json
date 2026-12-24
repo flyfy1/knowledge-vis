@@ -21,7 +21,7 @@
       "anchor": "#ch3",
       "title": { "zh": "水泥水化：混凝土变硬靠反应，不靠晾干", "en": "Cement hydration: concrete hardens by reaction, not by drying" },
       "desc": { "zh": "水泥颗粒溶解，在周围长出水化硅酸钙凝胶，占掉水的空间并连成骨架，同时放热；水下也能进行。", "en": "Cement grains dissolve and grow a gel of calcium silicate hydrate that takes over the water's space and joins up, giving off heat; it works under water too." },
-      "aliases": { "zh": ["水泥水化", "水化热", "水化硅酸钙", "混凝土为什么会变硬", "混凝土是晾干的吗"], "en": ["cement hydration", "how does concrete harden", "how does cement harden", "heat of hydration", "calcium silicate hydrate"] },
+      "aliases": { "zh": ["水泥水化", "水化热", "水化硅酸钙", "混凝土是晾干的吗"], "en": ["cement hydration", "how does concrete harden", "how does cement harden", "heat of hydration", "calcium silicate hydrate"] },
       "relatedPages": ["reaction-rates", "which-way-reactions-go"]
     },
     {

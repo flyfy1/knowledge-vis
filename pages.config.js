@@ -92,6 +92,7 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "structures", name: { zh: "结构工程", en: "Structural Engineering" } },
     { id: "flight", name: { zh: "飞行", en: "Flight" } },
     { id: "ships", name: { zh: "船舶", en: "Ships" } },
+    { id: "materials", name: { zh: "材料", en: "Materials" } },
     { id: "rail", name: { zh: "铁路", en: "Rail" } },
     { id: "making", name: { zh: "动手制造", en: "Making Things" } }
   ],
@@ -460,6 +461,7 @@ window.KNOWLEDGE_ESSAYS = [
   "which-shapes-tile-a-floor",
   "how-trains-stay-on-track",
   "why-chocolate-turns-white",
+  "why-concrete-hardens",
   "scarcity-moves"
 ];
 
@@ -3026,6 +3028,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "3D 打印件为什么会翘边、拉丝、从平台上脱落、沿着层断开？从塑料受热、冷却和收缩讲起，分清哪些有测量、哪些是经验，最后给出每种毛病该先改的一件事。", en: "Why do 3D prints warp, string, come loose or split between layers? The physics of heat, shrinkage and flow, and the one thing to change first for each fault." },
     tags: [{ zh: "3D 打印", en: "3D Printing" }, { zh: "制造", en: "Making" }, { zh: "材料", en: "Materials" }, { zh: "长文", en: "Long-form Essay" }],
     category: "engineering", subtopic: "making", stage: "senior", status: "live", path: "engineering/making/why-3d-prints-fail/", created: "2026-12-23"
+  },
+  {
+    slug: "why-concrete-hardens",
+    title: { zh: "混凝土为什么会变硬，为什么又会开裂？", en: "Why Does Concrete Harden, and Why Does It Crack?" },
+    desc: { zh: "混凝土不是晾干的，是水泥和水反应长出了新的固体，所以在水下也能变硬。动手试水灰比、养护、钢筋、收缩和碳化，看懂它为什么开裂，古罗马混凝土又为什么留到今天。", en: "Concrete doesn't dry hard. Cement reacts with water and grows a new solid, even under water. Six labs on curing, steel and cracks, and why Roman concrete lasted." },
+    tags: [{ zh: "混凝土", en: "Concrete" }, { zh: "材料", en: "Materials" }, { zh: "结构工程", en: "Structural Engineering" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "engineering", subtopic: "materials", stage: "senior", status: "live", path: "engineering/materials/why-concrete-hardens/", created: "2026-12-24"
   },
   {
     slug: "how-trains-stay-on-track",

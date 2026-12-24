@@ -33,6 +33,11 @@
    "anchor": null
   },
   {
+   "from": "ch1.limit",
+   "to": "why-concrete-hardens",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch2.p1",
    "to": "counting-permutations",
    "anchor": "step3"
@@ -210,6 +215,15 @@
     {
      "from": "step7",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-concrete-hardens",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
     }
    ]
   },

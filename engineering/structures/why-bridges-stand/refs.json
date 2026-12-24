@@ -63,6 +63,11 @@
    "anchor": "ch4"
   },
   {
+   "from": "ch2.limit",
+   "to": "why-concrete-hardens",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch3.limit",
    "to": "how-trains-stay-on-track",
    "anchor": "ch7"
@@ -193,6 +198,19 @@
     {
      "from": "ch4",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-concrete-hardens",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch2"
+    },
+    {
+     "from": "ch9",
+     "to": "ch4"
     }
    ]
   },

@@ -6292,6 +6292,21 @@
       "path": "food/cooking/why-chocolate-turns-white/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-concrete-hardens": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-concrete-hardens-20261224",
+      "kind": "original",
+      "sourceRevision": "1983c6c4e2f66f77aeef075622e82fccd331d54f",
+      "previousSourceRevision": "1983c6c4e2f66f77aeef075622e82fccd331d54f",
+      "scope": {
+        "zh": "整篇长文从零编写：混凝土是晾干的吗？；水泥是怎么做的？；水泥遇到水发生了什么？；水加多了会怎样？；为什么要浇水养护，水下也能硬吗？；混凝土为什么怕拉不怕压？；混凝土为什么会开裂？；钢筋为什么会生锈，把混凝土胀裂？；古罗马混凝土为什么能用两千年？；怎样做少排碳的水泥？（截至 2026 年 12 月）；看到一条裂缝，能看出什么、不能看出什么？",
+        "en": "Whole essay written from scratch: Does concrete harden by drying?; How is cement made?; What happens when cement meets water?; What happens if you add too much water to concrete?; Why does concrete need curing, and does it harden under water?; Why is concrete strong in compression but weak in tension?; Why does concrete crack?; Why does the steel in concrete rust and split it?; Why has Roman concrete lasted 2,000 years?; How can cement give off less carbon? (as of December 2026); What can a crack in concrete tell you, and what can't it?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "engineering/materials/why-concrete-hardens/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

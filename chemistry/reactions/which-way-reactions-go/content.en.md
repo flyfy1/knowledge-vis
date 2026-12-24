@@ -102,7 +102,7 @@ Drag the ice temperature to −10 °C: the surroundings lose {=ch1.iceSurrCold} 
 
 Why exothermic processes often happen is clear now too: they hand heat to the surroundings, which raises the surroundings' entropy. Releasing heat is one way to increase the total entropy, not the only way.
 
-This model treats ΔH and ΔS as constants taken from table values at 298 K (for ice, at its melting point). So the calculated dividing point for evaporating water is {=ch1.vapT} K, not the measured 373.15 K; for limestone the calculation gives {=ch1.limeC} °C, while the industrial decomposition temperature is around 900 °C. The gap comes from heat capacity, which chapter 9 adds back. {.take}
+This model treats ΔH and ΔS as constants taken from table values at 298 K (for ice, at its melting point). So the calculated dividing point for evaporating water is {=ch1.vapT} K, not the measured 373.15 K; for limestone the calculation gives {=ch1.limeC} °C, while the industrial decomposition temperature is around 900 °C. The gap comes from heat capacity, which chapter 9 adds back. For how limestone becomes cement after it breaks down in a kiln, see [[why-concrete-hardens#ch2|Why Does Concrete Harden?, chapter 2]]. {.take}
 
 ## Entropy is counting arrangements {#ch2}
 

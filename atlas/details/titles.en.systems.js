@@ -4,6 +4,7 @@
 The energy pyramid and trophic levels
 Conservation of mechanical energy
 Activation energy and the Arrhenius law
+Cement hydration: concrete hardens by reaction, not by drying
 Coned wheelsets and self-steering
 Displacement, draught and the load line
 DNA replication, transcription and translation
@@ -25,6 +26,8 @@ Layer bonding: chains cross the boundary
 Metacentre and metacentric height
 The radar equation and the fourth-power law
 Rocket staging
+The water–cement ratio: spare water turns into pores
+Curing concrete: why it is kept wet
 Euler buckling: slender struts bend before they crush
 Derailment and Nadal's limit
 Gravity turn and ascent losses
@@ -38,10 +41,12 @@ Continuous welded rail
 Free surface effect
 Lift-to-drag ratio, two kinds of drag and glide ratio
 Far or fast: the Doppler dilemma
+Reinforced concrete: concrete takes the squeeze, steel the pull
 Soil liquefaction and soft ground: when the ground fails first
 Nozzles and specific impulse
 Cooling shrinkage and warping
 Base isolation: a building on soft bearings
+Carbonation and rusting steel: how rust splits concrete
 Induced drag, wingtip vortices and aspect ratio
 Melt flow limit
 How weather radar estimates rain, and why the beam climbs
@@ -56,8 +61,10 @@ Synthetic aperture radar and InSAR: measuring ground movement from space
 Magnetic levitation
 Progressive flooding: how the Titanic sank
 Resin and powder printing
+Roman concrete and lime clasts: can it heal itself?
 Bridge vibration: damping, tuned mass dampers and negative damping
 Open questions in 3D printing
+The frontier of low-carbon cement (December 2026)
 The frontier of earthquake engineering (December 2026): usable right after
 The future of aircraft (2026)
 The radar frontier: phased arrays, new satellites, sensing networks (2026)

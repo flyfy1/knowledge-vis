@@ -284,7 +284,7 @@ say.over: <em>Broken in bending.</em> The steel stretched first, and in the end 
 
 In this made-up beam, without steel, the first crack breaks it. With "a little" steel the first crack comes at the same load as before, but the beam doesn't break until about {=ch6.p12} times that load. **The steel doesn't prevent cracking. It changes what happens afterwards.** Fine cracks in reinforced concrete are often just a sign that it is doing its work.
 
-The other gain is a warning. Chalk breaks without notice. Steel stretches a long way first, like the part of a [[materials-science#step1|stress–strain curve]] beyond the yield point. Designers make sure that the steel yields first, so that people can see the beam sag.
+The other gain is a warning. Chalk breaks without notice. Steel stretches a long way first, like the part of a [[materials-science#step1|stress–strain curve]] beyond the yield point. Designers make sure that the steel yields first, so that people can see the beam sag. Earthquake design takes this idea furthest; see [[how-buildings-survive-earthquakes#ch4|How Do Buildings Withstand Earthquakes?, chapter 4]].
 
 There is also some luck in the partnership. Steel and concrete expand by nearly the same amount, about 10 to 12 millionths for every degree Celsius. If they differed much, one summer would tear them apart.
 

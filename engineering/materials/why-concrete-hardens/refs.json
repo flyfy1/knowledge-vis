@@ -28,6 +28,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch6.p4",
+   "to": "how-buildings-survive-earthquakes",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch7.p7",
    "to": "why-3d-prints-fail",
    "anchor": "ch4"
@@ -53,15 +58,58 @@
    "anchor": "ch3"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "mass-conservation",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "which-way-reactions-go",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "what-carbon-should-cost",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "how-buildings-survive-earthquakes",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-bridges-stand",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
  "related": [
   "reaction-rates",
-  "which-way-reactions-go",
-  "why-bridges-stand",
   "materials-science",
   "electrochemistry",
   "random-walks",
-  "what-carbon-should-cost",
   "why-the-planet-warms"
  ],
  "bindings": [

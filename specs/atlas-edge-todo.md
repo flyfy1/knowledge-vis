@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3655 linked page pairs · 2305 covered by an atlas edge · 14 with no concept on one side · **1336 to do**.
+3670 linked page pairs · 2312 covered by an atlas edge · 14 with no concept on one side · **1344 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -643,6 +643,10 @@ anchor; a link to the page top has no anchor).
 ## 方程天平 · 两边同做一件事 / Equations on a Balance · Do the Same to Both Sides → 一次函数 · 斜率是陡缓，截距是起点 / Linear Functions · Slope Is Steepness, Intercept Is the Start
 
 - `equation-scale#step6` → `linear-functions#step2`: ? → slope
+
+## 质量守恒定律：内容、原因、计算与敞口实验 / Law of Conservation of Mass: Definition, Examples and Math → 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack?
+
+- `mass-conservation#step4` → `why-concrete-hardens#ch8`: ? → concrete-carbonation-corrosion
 
 ## 质量守恒定律：内容、原因、计算与敞口实验 / Law of Conservation of Mass: Definition, Examples and Math → 浮力与阿基米德原理：公式、算例与浮沉条件 / Buoyancy and Archimedes’ Principle: Formula and Examples
 
@@ -2088,6 +2092,10 @@ anchor; a link to the page top has no anchor).
 
 - `which-way-reactions-go` → `electrochemistry`
 - `which-way-reactions-go#ch8` → `electrochemistry`: coupled-reactions-ellingham → ?
+
+## 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far → 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack?
+
+- `which-way-reactions-go#ch1` → `why-concrete-hardens#ch2`: spontaneity-total-entropy → ?
 
 ## 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
 
@@ -3572,6 +3580,26 @@ anchor; a link to the page top has no anchor).
 
 - `why-3d-prints-fail#ch8` → `step-response`
 
+## 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack? → 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far
+
+- `why-concrete-hardens#ch2` → `which-way-reactions-go#ch1`: ? → spontaneity-total-entropy
+
+## 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack? → 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age
+
+- `why-concrete-hardens#ch2` → `how-rocks-form#ch1`: ? → three-rock-types
+
+## 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack? → 高楼怎么抗震？ / How Do Buildings Withstand Earthquakes?
+
+- `why-concrete-hardens#ch6` → `how-buildings-survive-earthquakes#ch4`: reinforced-concrete-section → ductility-energy-dissipation
+
+## 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack? → 3D 打印是怎么打出来的，又为什么会失败 / How 3D Printing Works, and Why Prints Fail
+
+- `why-concrete-hardens#ch7` → `why-3d-prints-fail#ch4`: ? → thermal-shrinkage-warping
+
+## 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack? → 随机游走与布朗运动 / Random Walks and Brownian Motion
+
+- `why-concrete-hardens#ch8` → `random-walks#ch3`: concrete-carbonation-corrosion → brownian-motion-diffusion
+
 ## 火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮 / How Do Trains Stay on the Track? Wheels, Curves, Rails and Maglev → 发动机和电动机的工作原理：油车和电车差在哪 / How Car Engines and Electric Motors Work: Gas vs Electric
 
 - `how-trains-stay-on-track#ch3` → `how-an-engine-moves-a-car#ch4`: ? → gearbox-torque-wheel-force
@@ -3599,6 +3627,10 @@ anchor; a link to the page top has no anchor).
 ## 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink? → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
 
 - `why-ships-float#ch11` → `how-fluids-flow#ch9`: ? → boundary-layer-drag
+
+## 高楼怎么抗震？ / How Do Buildings Withstand Earthquakes? → 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack?
+
+- `how-buildings-survive-earthquakes#ch4` → `why-concrete-hardens#ch6`: ductility-energy-dissipation → reinforced-concrete-section
 
 ## 高楼怎么抗震？ / How Do Buildings Withstand Earthquakes? → 阶跃响应 · 阻尼比决定冲多远，固有频率决定多快 / Step Response · Damping Sets the Overshoot, Natural Frequency Sets the Speed
 

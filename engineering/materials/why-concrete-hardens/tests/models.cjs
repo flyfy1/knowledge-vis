@@ -102,7 +102,7 @@ near('ch3 582 miles', 582 * 1.609344, 937, 0.5); near('ch2 2,700 °F', (2700 - 3
   ok('every literal key exists', miss.length === 0, miss.join());
   for (const m of raw.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) if (Z[m[1]] == null) ok(`key in the page exists: ${m[1]}`, false);
   for (const [pre, keys] of Object.entries(PJ.dynamicKeys)) for (const k of keys) ok(`dynamic key ${pre}.${k}`, Z[pre + '.' + k] != null);
-  ok('page.json: essay layout, no status before registration', PJ.layout === 'essay' && PJ.status === undefined);
+  ok('page.json: essay layout, page is live', PJ.layout === 'essay' && PJ.status === 'live');
   for (const l of [Z, E]) ok('every lab says it cannot judge a real structure or mix', (raw.match(/data-i18n="lab\.not"/g) || []).length === 6 && l['lab.not'].length > 30);
   ok('no link to a held page', !/how-cancer-starts|why-teeth-decay|what-blood-pressure-means|why-food-goes-bad/.test(raw));
   const REG = JSON.parse(fs.readFileSync(path.join(DIR, 'REGISTRY.json'), 'utf8')), SR = JSON.parse(fs.readFileSync(path.join(ROOT, 'site-registry.json'), 'utf8'));

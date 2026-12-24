@@ -223,7 +223,7 @@ It isn't always a good bargain. Still on mud, take a short building of 0.5 secon
 
 Designers also choose where the damage goes. "Strong column, weak beam" means that the beams bend first. If a beam bends, the floor is still there. If a column breaks, everything above comes down.
 
-**Limits of this chapter.** Ductility is made on the building site, not in the calculation. Leave out a few hoops or make a poor weld, and the ductility on the drawing doesn't exist. A code is a minimum as well. Meeting it is no guarantee ([[why-bridges-stand#ch7|why a safety factor never brings the chance of failure to zero]]), and shaking beyond the design level has happened. {.take}
+**Limits of this chapter.** Ductility is made on the building site, not in the calculation. Leave out a few hoops or make a poor weld, and the ductility on the drawing doesn't exist. A code is a minimum as well. Meeting it is no guarantee ([[why-bridges-stand#ch7|why a safety factor never brings the chance of failure to zero]]), and shaking beyond the design level has happened. Concrete is weak when pulled; for how steel takes the pull, see [[why-concrete-hardens#ch6|Why Does Concrete Harden?, chapter 6]]. {.take}
 
 ## Which buildings are most likely to collapse in an earthquake? {#ch5}
 

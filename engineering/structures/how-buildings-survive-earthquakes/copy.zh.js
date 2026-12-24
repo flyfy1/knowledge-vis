@@ -148,7 +148,7 @@ window.ESSAY_COPY.zh = {
   "ch4.p6": "在湖泥上，周期 2 秒，强度砍掉一半：最大偏移只变成 1.05 倍，但停下来时歪了 23 厘米。这就是抗震设计的一笔交易：<strong>少扛一半的力，换来一栋可能要拆的楼。</strong>",
   "ch4.p7": "交易不总是划算。还是在湖泥上，换成 0.5 秒的矮楼，强度降到 35%，要的延性一下子跳到 12 倍，几乎没有构件做得到。所以矮而硬的楼不能靠“软一点”过关，它们首先要有强度。",
   "ch4.p8": "设计者还会挑坏的位置。常说的“强柱弱梁”，就是让梁先弯。梁弯了，楼板还在；柱子断了，上面全下来。",
-  "ch4.limit": "<strong>这一章的局限。</strong>延性是造出来的，不是算出来的。箍筋少绑几道，焊缝差一点，图纸上的延性就不存在。规范也只是最低要求，达到它不等于保证不倒（<a href=\"../why-bridges-stand/#ch7\">安全系数为什么不能把失效概率变成零</a>）。晃动超过设计水准的事确实发生过。",
+  "ch4.limit": "<strong>这一章的局限。</strong>延性是造出来的，不是算出来的。箍筋少绑几道，焊缝差一点，图纸上的延性就不存在。规范也只是最低要求，达到它不等于保证不倒（<a href=\"../why-bridges-stand/#ch7\">安全系数为什么不能把失效概率变成零</a>）。晃动超过设计水准的事确实发生过。混凝土怕拉，钢筋怎样替它承担，见<a href=\"../../materials/why-concrete-hardens/#ch6\">《混凝土为什么会变硬》第 6 章</a>。",
   "ch5.title": "什么样的楼最容易在地震中倒塌？",
   "toc.ch5": "哪种楼容易倒：底层空旷与四次地震",
   "ch5.law": "最危险的是变形全挤到一层去的楼。一层被挤垮，上面几层哪怕完好，也会整个砸下来。",
@@ -340,9 +340,10 @@ window.ESSAY_COPY.zh = {
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../earth/geo/seismic-waves/\">地震波：P 波、S 波、面波（L 波）和地核影区</a>：<a href=\"../../../earth/geo/seismic-waves/#step5\">该课第 5 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.2": "<a href=\"../../../earth/geo/what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../../../earth/geo/what-magnitude-means/#ch3\">该文第 3 章</a> → <a href=\"#ch2\">本页第 2 章</a>；<a href=\"../../../earth/geo/what-magnitude-means/#ch4\">该文第 4 章</a> → <a href=\"#ch11\">本页第 11 章</a>",
-  "site.bl.3": "<a href=\"../why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../why-bridges-stand/#ch6\">该文第 6 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
-  "site.bl.4": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../../../physics/waves/resonance/#step3\">该课第 3 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
-  "site.bl.5": "<a href=\"../../../signal/systems/frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>：<a href=\"../../../signal/systems/frequency-response/#step5\">该课第 5 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.3": "<a href=\"../../materials/why-concrete-hardens/\">混凝土为什么会变硬，为什么又会开裂？</a>：<a href=\"../../materials/why-concrete-hardens/#ch6\">该文第 6 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.4": "<a href=\"../why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../why-bridges-stand/#ch6\">该文第 6 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.5": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../../../physics/waves/resonance/#step3\">该课第 3 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.6": "<a href=\"../../../signal/systems/frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>：<a href=\"../../../signal/systems/frequency-response/#step5\">该课第 5 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>"
 };

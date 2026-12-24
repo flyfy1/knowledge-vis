@@ -208,7 +208,7 @@ nav4: "Heavier"
 k4: "Heavier"
 :::
 
-Because oxygen from the air joins the solid. The gain equals the oxygen taken in: 2.4 g of magnesium combines with 1.6 g of oxygen to give 4.0 g of magnesium oxide. Rusting iron does the same, much more slowly. It also needs water, so real rust contains water as well. {#x4p1 .explain}
+Because oxygen from the air joins the solid. The gain equals the oxygen taken in: 2.4 g of magnesium combines with 1.6 g of oxygen to give 4.0 g of magnesium oxide. Rusting iron does the same, much more slowly. It also needs water, so real rust contains water as well. Rust takes up more room than iron and can split concrete; see [[why-concrete-hardens#ch8|Why Does Concrete Harden?, chapter 8]]. {#x4p1 .explain}
 
 A 2.4 g ribbon of magnesium sits in a 20 g crucible and is lit in air: 2Mg + O₂ → 2MgO, giving white magnesium oxide. The oxygen that reacts comes from the air and was never on the balance. Model assumption: all the magnesium oxide stays in the crucible (in a real experiment some escapes as white smoke, so the result can even read low). The lower chart (beside the scene on wide screens) plots mass in grams against reaction progress — the fraction of magnesium burnt: the orange line is the solid in the crucible, the dashed cyan line is “solid + the oxygen still in the air that is about to react”. {#s4e .explain}
 

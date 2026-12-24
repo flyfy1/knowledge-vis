@@ -34,6 +34,15 @@
    ]
   },
   {
+   "from": "why-concrete-hardens",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "ohms-law",
    "links": [
     {

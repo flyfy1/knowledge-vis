@@ -18,6 +18,11 @@
    "anchor": "step1"
   },
   {
+   "from": "x4p1",
+   "to": "why-concrete-hardens",
+   "anchor": "ch8"
+  },
+  {
    "from": "x7p8",
    "to": "buoyancy-archimedes",
    "anchor": null
