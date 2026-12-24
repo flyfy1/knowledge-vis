@@ -1,0 +1,111 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-trains-stay-on-track",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "projectile-circular",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "how-an-engine-moves-a-car",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "projectile-circular",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch5.p7",
+   "to": "resonance",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch5.p7",
+   "to": "why-bridges-stand",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch5.p7",
+   "to": "eigenvectors",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "materials-science",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "why-bridges-stand",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch9.p1",
+   "to": "magnets",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "inverted-pendulum",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "electromagnetic-induction",
+   "anchor": "step2"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "projectile-circular",
+  "how-an-engine-moves-a-car",
+  "resonance",
+  "why-bridges-stand",
+  "eigenvectors",
+  "inverted-pendulum",
+  "materials-science",
+  "electromagnetic-induction",
+  "magnets",
+  "how-fluids-flow"
+ ],
+ "bindings": [
+  "ch1.p",
+  "ch1.atm",
+  "ch2.w20",
+  "ch2.w40",
+  "ch3.ex",
+  "ch3.y",
+  "ch3.dr",
+  "ch3.min",
+  "ch3.min10",
+  "ch4.n300",
+  "ch4.n350",
+  "ch4.six",
+  "ch4.tip",
+  "ch5.f100",
+  "ch5.f300",
+  "ch5.a300",
+  "ch5.crit",
+  "ch5.hit",
+  "ch5.k4",
+  "ch5.k05",
+  "ch6.n70",
+  "ch6.n60",
+  "ch6.n62",
+  "ch6.oil",
+  "ch6.drop",
+  "ch6.ratio",
+  "ch7.gap",
+  "ch7.s",
+  "ch7.area",
+  "ch7.f",
+  "ch7.t",
+  "ch7.km",
+  "ch9.dbl",
+  "ch10.drag",
+  "ch10.pow"
+ ]
+}
