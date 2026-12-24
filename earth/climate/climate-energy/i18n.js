@@ -57,10 +57,11 @@
     "site.bl.2": "<a href=\"../atmospheric-circulation/\">大气环流与季风 · 风从哪里来</a>：<a href=\"../atmospheric-circulation/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.3": "<a href=\"../carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>：<a href=\"../carbon-cycle/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../carbon-cycle/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.4": "<a href=\"../water-cycle/\">水循环：蒸发、凝结、降水、径流的过程和顺序</a>：<a href=\"../water-cycle/#step8\">该课第 8 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.5": "<a href=\"../why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>：<a href=\"../why-the-planet-warms/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../why-the-planet-warms/#ch8\">该文第 8 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.6": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">电价是怎么定出来的</a>：<a href=\"../../../economics/markets/how-electricity-is-priced/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.7": "<a href=\"../../../physics/modern/blackbody-radiation/\">黑体辐射：普朗克定律、维恩位移定律与辐射曲线</a>：<a href=\"../../../physics/modern/blackbody-radiation/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.8": "<a href=\"../../../physics/optics/why-the-sky-is-blue/\">天为什么是蓝的</a>：<a href=\"../../../physics/optics/why-the-sky-is-blue/#ch10\">该文第 10 章</a>"
+    "site.bl.5": "<a href=\"../what-causes-ice-ages/\">冰河时期是怎么来的：米兰科维奇循环</a>：<a href=\"../what-causes-ice-ages/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.6": "<a href=\"../why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>：<a href=\"../why-the-planet-warms/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../why-the-planet-warms/#ch8\">该文第 8 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.7": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">电价是怎么定出来的</a>：<a href=\"../../../economics/markets/how-electricity-is-priced/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.8": "<a href=\"../../../physics/modern/blackbody-radiation/\">黑体辐射：普朗克定律、维恩位移定律与辐射曲线</a>：<a href=\"../../../physics/modern/blackbody-radiation/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.9": "<a href=\"../../../physics/optics/why-the-sky-is-blue/\">天为什么是蓝的</a>：<a href=\"../../../physics/optics/why-the-sky-is-blue/#ch10\">该文第 10 章</a>"
   },
   en: {
     latOverhead: "nearly overhead",
@@ -118,10 +119,11 @@
     "site.bl.2": "<a href=\"../atmospheric-circulation/\">Atmospheric Circulation & Monsoons · Where Winds Come From</a>: <a href=\"../atmospheric-circulation/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.3": "<a href=\"../carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>: <a href=\"../carbon-cycle/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../carbon-cycle/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.4": "<a href=\"../water-cycle/\">The Water Cycle: Steps in Order, From Evaporation to Runoff</a>: <a href=\"../water-cycle/#step8\">its step 8</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.5": "<a href=\"../why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>: <a href=\"../why-the-planet-warms/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../why-the-planet-warms/#ch8\">its chapter 8</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.6": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">How Electricity Is Priced</a>: <a href=\"../../../economics/markets/how-electricity-is-priced/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.7": "<a href=\"../../../physics/modern/blackbody-radiation/\">Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve</a>: <a href=\"../../../physics/modern/blackbody-radiation/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.8": "<a href=\"../../../physics/optics/why-the-sky-is-blue/\">Why Is the Sky Blue?</a>: <a href=\"../../../physics/optics/why-the-sky-is-blue/#ch10\">its chapter 10</a>"
+    "site.bl.5": "<a href=\"../what-causes-ice-ages/\">What Caused the Ice Ages? Milankovitch Cycles Explained</a>: <a href=\"../what-causes-ice-ages/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.6": "<a href=\"../why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>: <a href=\"../why-the-planet-warms/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../why-the-planet-warms/#ch8\">its chapter 8</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.7": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">How Electricity Is Priced</a>: <a href=\"../../../economics/markets/how-electricity-is-priced/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.8": "<a href=\"../../../physics/modern/blackbody-radiation/\">Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve</a>: <a href=\"../../../physics/modern/blackbody-radiation/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.9": "<a href=\"../../../physics/optics/why-the-sky-is-blue/\">Why Is the Sky Blue?</a>: <a href=\"../../../physics/optics/why-the-sky-is-blue/#ch10\">its chapter 10</a>"
   }
 };
   let lang=localStorage.getItem('knowledge-lang')||((navigator.language||'').startsWith('zh')?'zh':'en');

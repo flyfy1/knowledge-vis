@@ -68,6 +68,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch9.limit",
+   "to": "what-causes-ice-ages",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch11.q1",
    "to": "how-weather-is-forecast",
    "anchor": "ch6"
@@ -137,6 +142,19 @@
     {
      "from": "ch5",
      "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "what-causes-ice-ages",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch9"
+    },
+    {
+     "from": "ch7",
+     "to": "ch5"
     }
    ]
   },

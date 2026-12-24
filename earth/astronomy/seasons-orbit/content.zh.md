@@ -297,7 +297,7 @@ pl5b: "97.8°"
 pl5c: "几乎躺着转，极点连续约 42 年白天"
 :::
 
-倾角取自<a class="xlink" href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/" rel="noopener">美国航天局行星数据表</a>。地球的倾角也在慢慢变：大约每 41 000 年在 22.1° 到 24.5° 之间摆动一个来回，现在正在变小（<a class="xlink" href="https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/" rel="noopener">美国航天局</a>）。 {#plp .explain}
+倾角取自<a class="xlink" href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/" rel="noopener">美国航天局行星数据表</a>。地球的倾角也在慢慢变：大约每 41 000 年在 22.1° 到 24.5° 之间摆动一个来回，现在正在变小（<a class="xlink" href="https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/" rel="noopener">美国航天局</a>）。轨道和倾角的这些慢变化怎样带来冰河时期，见[[what-causes-ice-ages#ch3|《冰河时期是怎么来的》第 3 章]]。 {#plp .explain}
 
 ::: strings
 m4: "5月"

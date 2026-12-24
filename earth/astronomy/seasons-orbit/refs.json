@@ -18,6 +18,11 @@
    "anchor": "step1"
   },
   {
+   "from": "plp",
+   "to": "what-causes-ice-ages",
+   "anchor": "ch3"
+  },
+  {
    "from": "fa2",
    "to": "how-the-solar-system-formed",
    "anchor": "ch7"
@@ -122,6 +127,15 @@
     {
      "from": "ch2",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "what-causes-ice-ages",
+   "links": [
+    {
+     "from": "ch3",
+     "to": null
     }
    ]
   },

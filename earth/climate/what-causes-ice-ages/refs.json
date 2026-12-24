@@ -93,19 +93,78 @@
    "anchor": "ch6"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-killed-the-dinosaurs",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-calendars-keep-time",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "seasons-orbit",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "carbon-cycle",
+   "links": [
+    {
+     "from": "step7",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-ocean-currents-work",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-the-planet-warms",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-farming-began",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
-  "seasons-orbit",
   "kepler-orbits",
-  "how-calendars-keep-time",
   "climate-energy",
   "how-rocks-form",
-  "how-ocean-currents-work",
   "fourier",
   "resonance",
-  "climate-feedback",
-  "carbon-cycle",
-  "why-the-planet-warms"
+  "climate-feedback"
  ],
  "bindings": [
   "ch3.emin",

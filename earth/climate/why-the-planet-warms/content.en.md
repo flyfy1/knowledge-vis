@@ -284,7 +284,7 @@ With all three feedbacks set at AR6’s central values, f = 0.64, and the warmin
 
 The most uncertain part is clouds. AR6 gives a “likely” range for cloud feedback (at least a two-in-three probability) of 0.12–0.72 W/m²/K; dragging through that range, sensitivity changes from 2.69 K to 4.57 K. The “very likely” range (at least a nine-in-ten probability) is −0.10–0.94, and sensitivity then changes from 2.34 K to 6.14 K <span class="tag mo">Model</span>. A feedback that is a little uncertain turns into several degrees in the result. The next chapter looks at this more closely. {#ch5.p4}
 
-This is a linear feedback analysis: each feedback is treated as a fixed number, unrelated to the others. AR6 points out that as the Earth warms, the net feedback tends to weaken and sensitivity grows accordingly; and for the same forcing, a different pattern of sea surface temperature gives different feedbacks. Slow feedbacks, such as ice sheets and vegetation, which take centuries or longer to appear, are not included here either. {#ch5.limit .take}
+This is a linear feedback analysis: each feedback is treated as a fixed number, unrelated to the others. AR6 points out that as the Earth warms, the net feedback tends to weaken and sensitivity grows accordingly; and for the same forcing, a different pattern of sea surface temperature gives different feedbacks. Slow feedbacks, such as ice sheets and vegetation, which take centuries or longer to appear, are not included here either. For how an ice sheet feeds its own growth, one of these slow feedbacks, see [[what-causes-ice-ages#ch5|What Caused the Ice Ages?, chapter 5]]. {#ch5.limit .take}
 :::
 
 ::: strings

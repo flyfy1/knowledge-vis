@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3404 linked page pairs · 2164 covered by an atlas edge · 14 with no concept on one side · **1226 to do**.
+3424 linked page pairs · 2175 covered by an atlas edge · 14 with no concept on one side · **1235 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -1912,6 +1912,10 @@ anchor; a link to the page top has no anchor).
 
 - `what-killed-the-dinosaurs#ch7` → `energy-pyramid#step1`: ? → energy-pyramid
 
+## 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions → 冰河时期是怎么来的：米兰科维奇循环 / What Caused the Ice Ages? Milankovitch Cycles Explained
+
+- `what-killed-the-dinosaurs#ch9` → `what-causes-ice-ages#ch1`: five-mass-extinctions → ?
+
 ## 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions → 动量与碰撞 · 速度不是全部 / Momentum & Collisions · Speed Is Not the Whole Story
 
 - `what-killed-the-dinosaurs#ch11` → `momentum-collision#step2`: dinosaur-extinction-frontier → momentum-collision
@@ -2884,6 +2888,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-calendars-keep-time#ch5` → `how-religions-spread#ch2`: islamic-lunar-calendar → ?
 
+## 农历是怎么算的：闰年、闰月和二十四节气 / Why Do We Have Leap Years? How Solar and Lunar Calendars Work → 冰河时期是怎么来的：米兰科维奇循环 / What Caused the Ice Ages? Milankovitch Cycles Explained
+
+- `how-calendars-keep-time#ch8` → `what-causes-ice-ages#ch3`: twenty-four-solar-terms → milankovitch-orbital-cycles
+
 ## 农历是怎么算的：闰年、闰月和二十四节气 / Why Do We Have Leap Years? How Solar and Lunar Calendars Work → 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day?
 
 - `how-calendars-keep-time#ch10` → `what-causes-tides#ch9`: calendar-frontier → ?
@@ -3003,6 +3011,31 @@ anchor; a link to the page top has no anchor).
 ## 天气预报是怎么算出来的 / How Weather Is Forecast → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
 
 - `how-weather-is-forecast#ch3` → `how-fluids-flow#ch10`: numerical-weather-prediction → turbulence-navier-stokes-frontier
+
+## 冰河时期是怎么来的：米兰科维奇循环 / What Caused the Ice Ages? Milankovitch Cycles Explained → 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions
+
+- `what-causes-ice-ages#ch1` → `what-killed-the-dinosaurs#ch9`: ? → five-mass-extinctions
+- `what-causes-ice-ages#ch11` → `what-killed-the-dinosaurs#ch6`: ? → impact-winter
+
+## 冰河时期是怎么来的：米兰科维奇循环 / What Caused the Ice Ages? Milankovitch Cycles Explained → 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming?
+
+- `what-causes-ice-ages#ch1` → `why-farming-began#ch3`
+
+## 冰河时期是怎么来的：米兰科维奇循环 / What Caused the Ice Ages? Milankovitch Cycles Explained → 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age
+
+- `what-causes-ice-ages#ch2` → `how-rocks-form#ch8`: ice-core-sediment-record → radiometric-dating-uranium-lead
+
+## 冰河时期是怎么来的：米兰科维奇循环 / What Caused the Ice Ages? Milankovitch Cycles Explained → 农历是怎么算的：闰年、闰月和二十四节气 / Why Do We Have Leap Years? How Solar and Lunar Calendars Work
+
+- `what-causes-ice-ages#ch3` → `how-calendars-keep-time#ch8`: milankovitch-orbital-cycles → twenty-four-solar-terms
+
+## 冰河时期是怎么来的：米兰科维奇循环 / What Caused the Ice Ages? Milankovitch Cycles Explained → 气候能量账本 · 太阳光如何变成温度 / Climate Energy Ledger · How Sunlight Becomes Temperature
+
+- `what-causes-ice-ages#ch5` → `climate-energy#step1`
+
+## 冰河时期是怎么来的：米兰科维奇循环 / What Caused the Ice Ages? Milankovitch Cycles Explained → 气候反馈 · 一笔一笔对上能量账 / Climate Feedback · Balance the Energy Ledger
+
+- `what-causes-ice-ages#ch5` → `climate-feedback#step2`: ? → climate-feedback
 
 ## 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age → 密度是什么？公式、单位换算与常见物质密度表 / Density: Formula, Units, Table and How to Calculate It
 
@@ -3762,6 +3795,10 @@ anchor; a link to the page top has no anchor).
 ## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 碳循环 · 大气里的碳去了哪里 / The Carbon Cycle · Where the Atmosphere’s Carbon Goes
 
 - `why-farming-began#ch3` → `carbon-cycle#step2`: ? → carbon-cycle
+
+## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 冰河时期是怎么来的：米兰科维奇循环 / What Caused the Ice Ages? Milankovitch Cycles Explained
+
+- `why-farming-began#ch3` → `what-causes-ice-ages#ch7`: ? → ice-sheet-asymmetry
 
 ## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 进化是怎么发生的 / How Evolution Works
 

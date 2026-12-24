@@ -445,6 +445,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-carbon-dating-works",
   "where-is-everybody",
   "how-poems-keep-time",
+  "what-causes-ice-ages",
   "scarcity-moves"
 ];
 
@@ -2802,6 +2803,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "三天后的雨能报准，三十天后的为什么永远报不准？这篇从风为什么绕着低压转讲起：冷暖空气相遇怎样长出温带气旋，怎样把大气切成格子一步步往前算，怎样把上千万个观测揉进模型得到“现在”，为什么初始误差两天翻一倍、预报推不过两周，五十个成员的集合预报怎样给出“降水概率 70%”，以及台风这台热机的能量从哪来。七个可以动手的模型，最后是机器学习预报模型和传统模型的成绩对比。", en: "Rain three days out can be forecast well, so why will rain thirty days out never be? This essay starts with why wind circles a low: how cyclones grow where warm and cold air meet, how the atmosphere is cut into grid cells and stepped forward, how tens of millions of observations are blended into the model to find out what 'now' is, why initial errors double in about two days so that forecasts cannot reach past two weeks, how a fifty-member ensemble produces '70% chance of rain', and where a typhoon's heat engine gets its energy. Seven hands-on models, ending with how machine-learning forecast models score against traditional ones." },
     tags: [{ zh: "天气", en: "Weather" }, { zh: "数值预报", en: "Numerical Prediction" }, { zh: "混沌与可预报性", en: "Chaos & Predictability" }, { zh: "概率预报", en: "Probabilistic Forecasting" }, { zh: "长文", en: "Long-form Essay" }],
     category: "earth", subtopic: "climate", stage: "university", status: "live", path: "earth/climate/how-weather-is-forecast/", created: "2026-12-02"
+  },
+  {
+    slug: "what-causes-ice-ages",
+    title: { zh: "冰河时期是怎么来的：米兰科维奇循环", en: "What Caused the Ice Ages? Milankovitch Cycles Explained" },
+    desc: { zh: "冰河时期形成的原因是什么，多少年一次，下一次什么时候来？从地球轨道的三种摇晃讲起，看冰、海洋和二氧化碳怎样把它放大，配六个能动手的模型。", en: "What caused the ice ages, what ended the last one, and is another coming? Milankovitch cycles explained step by step, with ice, oceans, CO2 and six models to try." },
+    tags: [{ zh: "冰期", en: "Ice Ages" }, { zh: "米兰科维奇循环", en: "Milankovitch Cycles" }, { zh: "古气候", en: "Past Climate" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "climate", stage: "senior", status: "live", path: "earth/climate/what-causes-ice-ages/", created: "2026-12-24"
   },
   {
     slug: "how-rocks-form",

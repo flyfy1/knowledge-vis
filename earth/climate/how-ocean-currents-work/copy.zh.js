@@ -312,7 +312,7 @@ window.ESSAY_COPY.zh = {
   "ch9.k4": "<strong>更放心的研究。</strong> 2025 年 2 月，一项用 34 个模型的研究把温室气体和淡水推到极端，南大洋的风仍然维持着一个变弱的 AMOC，作者认为本世纪崩溃不太可能。另一项 2025 年用观测约束的估算，得到本世纪末减弱约 3 到 6 Sv，也就是 18% 到 43%，和排放多少关系不大；它从 1981 到 2010 年算起，不能和上面的 51% 直接相减。2026 年的一项估算认为，格陵兰融冰到 2100 年只再多减弱约 0.6 Sv。",
   "ch9.k5": "<strong>为什么同样用观测，答案差这么多？</strong> 2026 年 10 月的一份预印本检验了这类方法：直接观测的年头太短，结果对自然起伏很敏感。它自己得到减弱约 47%，范围宽到 27% 至 67%。试过的各种算法都指向大约减半的明显减弱，但没有一种显示 2100 年以前会崩溃（它把崩溃定义为减弱 80%）。",
   "ch9.p5": "如果它减弱，欧洲会变冷吗？2026 年 12 月的一项研究认为，在同时变暖的世界里，欧洲大部分地区不太会因此变得比工业化以前更冷；减弱达到 35% 到 50% 时，爱尔兰和英国是可能的例外。结论也取决于变暖有多少：另一项 2025 年的模型研究发现，如果环流变得极弱而全球只是中等程度变暖，欧洲西北部的冬天会明显变冷。",
-  "ch9.limit": "本章没有给出“哪一年崩溃”，因为没有可靠的办法算出来。看到带着具体年份的标题，先看它的误差范围，再看它用的是直接测量，还是从海面温度倒推的替代指标。例如 2023 年的一项研究从海面温度倒推，估计本世纪中叶前后崩溃；2025 年分析北纬 26.5° 仪器记录的研究者则说，直接测到的变化与此不符。",
+  "ch9.limit": "本章没有给出“哪一年崩溃”，因为没有可靠的办法算出来。看到带着具体年份的标题，先看它的误差范围，再看它用的是直接测量，还是从海面温度倒推的替代指标。例如 2023 年的一项研究从海面温度倒推，估计本世纪中叶前后崩溃；2025 年分析北纬 26.5° 仪器记录的研究者则说，直接测到的变化与此不符。大量融冰灌进北大西洋，冰期结束时真的发生过，见<a href=\"../what-causes-ice-ages/#ch7\">《冰河时期是怎么来的》第 7 章</a>。",
   "ch10.title": "前沿：洋流和厄尔尼诺，还有哪些没弄清？",
   "toc.ch10": "前沿：还有哪些没弄清？",
   "ch10.law": "风怎样推水、盐怎样让水下沉，早已清楚。还在争的是：在变暖的世界里，它们会变多少。",
@@ -385,9 +385,10 @@ window.ESSAY_COPY.zh = {
   "site.bl.4": "<a href=\"../climate-feedback/\">气候反馈 · 一笔一笔对上能量账</a>：→ <a href=\"#ch8\">本页第 8 章</a>、<a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.5": "<a href=\"../how-hurricanes-form/\">台风是怎么形成的，和飓风有什么区别</a>：<a href=\"../how-hurricanes-form/#ch7\">该文第 7 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.6": "<a href=\"../how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#ch1\">本页第 1 章</a>；<a href=\"../how-weather-is-forecast/#ch5\">该文第 5 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
-  "site.bl.7": "<a href=\"../why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>：<a href=\"../why-the-planet-warms/#ch7\">该文第 7 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
-  "site.bl.8": "<a href=\"../../../history/evidence/how-carbon-dating-works/\">碳 14 测年法的原理：能测多老，误差有多大</a>：<a href=\"../../../history/evidence/how-carbon-dating-works/#ch7\">该文第 7 章</a>",
-  "site.bl.9": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：<a href=\"../../../physics/mechanics/how-fluids-flow/#ch10\">该文第 10 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.7": "<a href=\"../what-causes-ice-ages/\">冰河时期是怎么来的：米兰科维奇循环</a>：<a href=\"../what-causes-ice-ages/#ch5\">该文第 5 章</a> → <a href=\"#ch9\">本页第 9 章</a>；<a href=\"../what-causes-ice-ages/#ch7\">该文第 7 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.8": "<a href=\"../why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>：<a href=\"../why-the-planet-warms/#ch7\">该文第 7 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.9": "<a href=\"../../../history/evidence/how-carbon-dating-works/\">碳 14 测年法的原理：能测多老，误差有多大</a>：<a href=\"../../../history/evidence/how-carbon-dating-works/#ch7\">该文第 7 章</a>",
+  "site.bl.10": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：<a href=\"../../../physics/mechanics/how-fluids-flow/#ch10\">该文第 10 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../physics/matter/density/\">密度是什么？公式、单位换算与常见物质密度表</a>"
 };

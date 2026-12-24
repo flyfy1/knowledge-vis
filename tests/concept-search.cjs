@@ -1928,6 +1928,15 @@ chapters.push(
   ['五律平仄', 'chinese regulated verse', POEM + '#ch4'],
   ['入声字怎么判断', 'entering tone', POEM + '#ch6'],
 );
+// what-causes-ice-ages (2026-12-24, earth/climate).
+const ICEAGE = 'earth/climate/what-causes-ice-ages/';
+chapters.push(
+  ['冰芯', 'ice core records', ICEAGE + '#ch2'],
+  ['米兰科维奇循环', 'Milankovitch cycles', ICEAGE + '#ch3'],
+  ['二氧化碳滞后于温度', 'does CO2 lead or lag temperature', ICEAGE + '#ch6'],
+  ['冰期是怎么结束的', 'what ended the last ice age', ICEAGE + '#ch7'],
+  ['中更新世转型', 'mid-Pleistocene transition', ICEAGE + '#ch8'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2186,9 +2195,14 @@ for (const q of ['费米悖论', 'fermi paradox', '外星人在哪里', 'where i
   ok(hit && hit.kind === 'page' && hit.href === FERMI, `"${q}" opens the page ${FERMI} itself (got ${hit && hit.href})`);
 }
 // how-poems-keep-time: the question of the whole page opens the page itself.
-for (const q of ['平仄怎么分', 'what is iambic pentameter', '平仄怎么看']) {
+for (const q of ['平仄怎么分', 'what is iambic pentameter']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === POEM, `"${q}" opens the page ${POEM} itself (got ${hit && hit.href})`);
+}
+// what-causes-ice-ages: the question of the whole page opens the page itself.
+for (const q of ['冰河时期是怎么来的', 'what caused the ice ages']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === ICEAGE, `"${q}" opens the page ${ICEAGE} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

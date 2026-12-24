@@ -331,7 +331,7 @@ nav7: 问答
 
 多出来的 CO₂ 有什么影响？ {#q7 .sub tag=h3 i18n=text}
 
-在空气里，它加强温室效应：[[climate-energy#step2|气候能量账本第 2 步]]讲机制，[[why-the-planet-warms#ch1|地球为什么变暖]]一章章讲证据。在海水里，它生成碳酸，工业化以来已让表层海水的 pH 下降约 0.1。 {#a7 .explain}
+在空气里，它加强温室效应：[[climate-energy#step2|气候能量账本第 2 步]]讲机制，[[why-the-planet-warms#ch1|地球为什么变暖]]一章章讲证据。在海水里，它生成碳酸，工业化以来已让表层海水的 pH 下降约 0.1。冰期里，二氧化碳是原因还是结果，见[[what-causes-ice-ages#ch6|《冰河时期是怎么来的》第 6 章]]。 {#a7 .explain}
 
 要让 CO₂ 浓度停在某个水平，排放要降到多少？ {#q8 .sub tag=h3 i18n=text}
 

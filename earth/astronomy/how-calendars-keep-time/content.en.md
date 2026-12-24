@@ -473,7 +473,7 @@ ch8.tb.d: Dates
 
 The solar terms began in the Yellow River region, and their names describe the weather and farm work there. In 2016 UNESCO added them to its list of intangible cultural heritage. In subtropical Guangzhou you will usually see no snow at Major Snow, and in the southern hemisphere the “Winter Solstice” is the longest day. The terms mark the Sun’s position, not the local forecast.
 
-Before 1645 Chinese calendars simply divided the year into 24 equal lengths of time, about 15.2 days each. The reform of 1645 switched to the Sun’s true position, as in the model above. In older records a term can be a little over two days away from where today’s method puts it. {.take}
+Before 1645 Chinese calendars simply divided the year into 24 equal lengths of time, about 15.2 days each. The reform of 1645 switched to the Sun’s true position, as in the model above. In older records a term can be a little over two days away from where today’s method puts it. The direction of the Earth’s axis slowly turns as well; see [[what-causes-ice-ages#ch3|What Caused the Ice Ages?, chapter 3]]. {.take}
 
 ## How is the Chinese leap month chosen? {#ch9}
 

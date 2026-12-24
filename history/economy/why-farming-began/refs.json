@@ -23,6 +23,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch3.limit",
+   "to": "what-causes-ice-ages",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch4.p2",
    "to": "natural-selection",
    "anchor": "step2"
@@ -104,6 +109,15 @@
     {
      "from": "step0",
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "what-causes-ice-ages",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch3"
     }
    ]
   },

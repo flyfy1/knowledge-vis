@@ -6076,6 +6076,21 @@
       "path": "language/poetry/how-poems-keep-time/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "what-causes-ice-ages": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-causes-ice-ages-20261224",
+      "kind": "original",
+      "sourceRevision": "afcc7b64973f9380580e8cf73d0c2ecd661876b5",
+      "previousSourceRevision": "afcc7b64973f9380580e8cf73d0c2ecd661876b5",
+      "scope": {
+        "zh": "整篇长文从零编写：冰曾经盖到哪里？冰河时期多少年一次？；怎么知道几十万年前有多冷？；地球的轨道怎么摇晃？米兰科维奇循环的三部分；为什么要紧的是夏天？北纬 65° 的阳光；冰为什么会越长越多？越白，越反光，越冷；二氧化碳是原因还是结果？先后和放大；冰期是怎么结束的？长得慢，化得快；为什么是十万年？最大的未解之谜；今天的变暖是轨道造成的吗？下一次冰期什么时候来？；前沿：冰期还有哪些没弄清？；怎么看懂一张八十万年的曲线？",
+        "en": "Whole essay written from scratch: Where did the ice reach, and how often do ice ages happen?; How do we know how cold it was hundreds of thousands of years ago?; How does the Earth’s orbit wobble? The three Milankovitch cycles; Why does summer matter most? Sunlight at 65° north; Why does ice make more ice?; Is CO2 a cause or an effect? Lag and amplification; What caused the ice age to end? Slow to grow, quick to melt; Why every 100,000 years? The biggest unsolved puzzle; Is today’s warming caused by the orbit? And when is the next ice age?; The frontier: what don’t we know about ice ages?; How do you read an 800,000-year climate curve?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "earth/climate/what-causes-ice-ages/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

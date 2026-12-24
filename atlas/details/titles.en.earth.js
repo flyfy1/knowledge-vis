@@ -15,6 +15,7 @@ The Drake equation
 Ekman transport: wind pushes, water goes sideways
 Hydrostatic equilibrium: why stars are stable
 Leap years
+Milankovitch cycles: the three wobbles of the orbit
 The nebular hypothesis: a turning cloud becomes a disc
 Planetary energy balance and effective temperature
 Plate tectonics · three kinds of boundary
@@ -35,6 +36,7 @@ Main-sequence lifetime: heavy stars die young
 Moment magnitude
 Ocean gyres and western jets: the Gulf Stream and the Kuroshio
 The snow line: where ice can form
+Summer sunlight: whether the snow at 65° north melts
 Why there are two high tides a day
 Black holes don't suck
 Missing mass in clusters and the Bullet Cluster
@@ -42,6 +44,7 @@ Emission height: cooler air higher up radiates to space
 How long it takes to cross the galaxy
 The Gregorian calendar reform
 The Hertzsprung–Russell diagram and cluster ages
+Ice cores, sea-floor mud, loess and caves: four records of past climate
 Intensity and attenuation
 The magnetic tail and substorms: load, then release
 A storm’s income and spending: why wind speed has a limit
@@ -54,6 +57,7 @@ The auroral oval and the Kp index
 The peaks in the cosmic microwave background
 "Already saturated" and logarithmic forcing
 Upwelling and fishing grounds
+Slow to grow, quick to melt: how glacials end
 Innermost stable orbit and the photon sphere
 The Islamic calendar
 Planetary migration: the giants moved
@@ -70,6 +74,7 @@ El Niño and La Niña
 What the forecast cone means
 The giant impact: how the Moon formed
 The great filter
+The 100,000-year problem and the mid-Pleistocene transition
 Modified gravity (MOND)
 Uranium–lead dating
 Tides and spaghettification
@@ -79,6 +84,7 @@ The Chinese leap month
 Dark energy, and how it differs from dark matter
 The geological time scale
 Solar storm risk: grids, satellites and GPS
+Carbon dioxide in the glacial cycles: an amplifier, not the trigger
 Gravitational time dilation and redshift
 Gutenberg–Richter law
 Dating meteorites: the age of the Solar System
@@ -93,6 +99,7 @@ The black hole shadow
 What is still unsettled in calendars (2026)
 The search for dark matter (2026)
 The frontier of dating rocks (2026)
+The frontier of ice age research (2026)
 The search for life beyond Earth (2026)
 The frontier of ocean circulation and El Niño (2026)
 Ocean lag and the time constant

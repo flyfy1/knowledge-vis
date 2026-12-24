@@ -335,7 +335,7 @@ window.ESSAY_COPY.en = {
   "ch8.tb.l": "Longitude",
   "ch8.tb.d": "Dates",
   "ch8.p5": "The solar terms began in the Yellow River region, and their names describe the weather and farm work there. In 2016 UNESCO added them to its list of intangible cultural heritage. In subtropical Guangzhou you will usually see no snow at Major Snow, and in the southern hemisphere the “Winter Solstice” is the longest day. The terms mark the Sun’s position, not the local forecast.",
-  "ch8.limit": "Before 1645 Chinese calendars simply divided the year into 24 equal lengths of time, about 15.2 days each. The reform of 1645 switched to the Sun’s true position, as in the model above. In older records a term can be a little over two days away from where today’s method puts it.",
+  "ch8.limit": "Before 1645 Chinese calendars simply divided the year into 24 equal lengths of time, about 15.2 days each. The reform of 1645 switched to the Sun’s true position, as in the model above. In older records a term can be a little over two days away from where today’s method puts it. The direction of the Earth’s axis slowly turns as well; see <a href=\"../../climate/what-causes-ice-ages/#ch3\">What Caused the Ice Ages?, chapter 3</a>.",
   "ch9.title": "How is the Chinese leap month chosen?",
   "toc.ch9": "How is the leap month chosen?",
   "ch9.law": "Start with the month that holds one winter solstice and count up to, but not including, the month that holds the next. If there are 13 months, one is a leap month: the first that contains no major solar term.",
@@ -463,7 +463,8 @@ window.ESSAY_COPY.en = {
   "site.bl.3": "<a href=\"../moon-phases/\">Moon Phases: The 8 Phases in Order, Names and Causes</a>: <a href=\"../moon-phases/#step2\">its step 2</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.4": "<a href=\"../seasons-orbit/\">Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons</a>: <a href=\"../seasons-orbit/#step1\">its step 1</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.5": "<a href=\"../what-causes-tides/\">What Causes Tides, and Why Are There Two High Tides a Day?</a>: <a href=\"../what-causes-tides/#ch4\">its chapter 4</a> → <a href=\"#ch7\">this page chapter 7</a>",
-  "site.bl.6": "<a href=\"../../../society/religion/how-religions-spread/\">Major World Religions: How They Spread, and How Many Follow Each</a>: <a href=\"../../../society/religion/how-religions-spread/#ch11\">its chapter 11</a> → <a href=\"#ch4\">this page chapter 4</a>, <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.6": "<a href=\"../../climate/what-causes-ice-ages/\">What Caused the Ice Ages? Milankovitch Cycles Explained</a>: <a href=\"../../climate/what-causes-ice-ages/#ch3\">its chapter 3</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.7": "<a href=\"../../../society/religion/how-religions-spread/\">Major World Religions: How They Spread, and How Many Follow Each</a>: <a href=\"../../../society/religion/how-religions-spread/#ch11\">its chapter 11</a> → <a href=\"#ch4\">this page chapter 4</a>, <a href=\"#ch5\">this page chapter 5</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../kepler-orbits/\">Kepler Orbits: Kepler’s Three Laws with Worked Examples</a>"
 };

@@ -331,7 +331,7 @@ Only in part. A growing forest stores carbon, but a mature one takes up and rele
 
 What does the extra CO₂ do? {#q7 .sub tag=h3 i18n=text}
 
-In the air it strengthens the greenhouse effect: [[climate-energy#step2|Climate Energy Ledger, step 2]] shows the mechanism, and [[why-the-planet-warms#ch1|Why the Planet Warms]] works through the evidence. In the sea it forms carbonic acid, which has lowered the pH of surface water by about 0.1 since before industry. {#a7 .explain}
+In the air it strengthens the greenhouse effect: [[climate-energy#step2|Climate Energy Ledger, step 2]] shows the mechanism, and [[why-the-planet-warms#ch1|Why the Planet Warms]] works through the evidence. In the sea it forms carbonic acid, which has lowered the pH of surface water by about 0.1 since before industry. For whether carbon dioxide was a cause or an effect in the ice ages, see [[what-causes-ice-ages#ch6|What Caused the Ice Ages?, chapter 6]]. {#a7 .explain}
 
 How far must emissions fall to hold CO₂ at a fixed level? {#q8 .sub tag=h3 i18n=text}
 

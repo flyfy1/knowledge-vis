@@ -455,7 +455,7 @@ k2: 2016
 axis: Genera lost (%)
 :::
 
-- **End-Ordovician, about 443 million years ago.** An ice age came and went, and sea level fell and rose with it. {#x1}
+- **End-Ordovician, about 443 million years ago.** An ice age came and went, and sea level fell and rose with it. For how often ice ages come, see [[what-causes-ice-ages#ch1|What Caused the Ice Ages?, chapter 1]]. {#x1}
 - **Late Devonian, about 360 to 370 million years ago.** Long drawn out. Cooling and seas short of oxygen both played a part; its causes are the least clear. In Figure 8 the gold and blue bars cover two different pulses, so their lengths cannot be compared directly. {#x2}
 - **End-Permian, 251.9 million years ago.** Vast eruptions in Siberia, at least about 3 million cubic kilometres of magma, some of it forced into layers with coal and salt, which baked and gave off huge amounts of gas. The seas grew hot, acid and short of oxygen. The main phase lasted only about 60,000 years (give or take 48,000) <span class="tag as">Abstract only</span>. A model of 2018 finds that warming and loss of oxygen can explain more than half of the losses at sea <span class="tag as">Abstract only</span>. {#x3}
 - **End-Triassic, about 201 million years ago.** Volcanoes along the split that became the Atlantic. It set the stage for the dinosaurs’ long rule <span class="tag as">Abstract only</span>. {#x4}

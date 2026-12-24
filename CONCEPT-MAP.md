@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2081 个概念 · 3594 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2088 个概念 · 3608 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3488,6 +3488,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 埃克曼输送：风推水，水往旁边走 / Ekman transport: wind pushes, water goes sideways | ../earth/climate/how-ocean-currents-work/#ch1 | how-ocean-currents-work |
 | 流体静力平衡：恒星为什么稳 / Hydrostatic equilibrium: why stars are stable | ../earth/astronomy/how-stars-live-and-die/#ch2 | how-stars-live-and-die |
 | 闰年：为什么四年多一天 / Leap years | ../earth/astronomy/how-calendars-keep-time/#ch1 | how-calendars-keep-time |
+| 米兰科维奇循环：轨道的三种摇晃 / Milankovitch cycles: the three wobbles of the orbit | ../earth/climate/what-causes-ice-ages/#ch3 | what-causes-ice-ages |
 | 星云假说：旋转的云塌成盘 / The nebular hypothesis: a turning cloud becomes a disc | ../earth/astronomy/how-the-solar-system-formed/#ch2 | how-the-solar-system-formed |
 | 行星能量平衡与有效温度 / Planetary energy balance and effective temperature | ../earth/climate/why-the-planet-warms/#ch1 | why-the-planet-warms |
 | 板块构造 · 三种边界 / Plate tectonics · three kinds of boundary | ../earth/geo/plate-tectonics/#step1 | plate-tectonics#step1 |
@@ -3508,6 +3509,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 矩震级 / Moment magnitude | ../earth/geo/what-magnitude-means/#ch2 | what-magnitude-means |
 | 副热带环流与西边界急流：黑潮和湾流 / Ocean gyres and western jets: the Gulf Stream and the Kuroshio | ../earth/climate/how-ocean-currents-work/#ch3 | how-ocean-currents-work |
 | 雪线：哪里能结冰 / The snow line: where ice can form | ../earth/astronomy/how-the-solar-system-formed/#ch3 | how-the-solar-system-formed |
+| 夏季阳光：北纬 65° 的雪化不化得完 / Summer sunlight: whether the snow at 65° north melts | ../earth/climate/what-causes-ice-ages/#ch4 | what-causes-ice-ages |
 | 为什么一天涨两次潮 / Why there are two high tides a day | ../earth/astronomy/what-causes-tides/#ch2 | what-causes-tides |
 | 黑洞不会“吸” / Black holes don't suck | ../earth/astronomy/what-is-a-black-hole/#ch3 | what-is-a-black-hole |
 | 星系团缺的质量与子弹星系团 / Missing mass in clusters and the Bullet Cluster | ../earth/astronomy/what-dark-matter-is/#ch5 | what-dark-matter-is |
@@ -3515,6 +3517,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 走遍银河要多久 / How long it takes to cross the galaxy | ../earth/astronomy/where-is-everybody/#ch5 | where-is-everybody |
 | 格里高利历改革 / The Gregorian calendar reform | ../earth/astronomy/how-calendars-keep-time/#ch4 | how-calendars-keep-time |
 | 赫罗图与星团定年 / The Hertzsprung–Russell diagram and cluster ages | ../earth/astronomy/how-stars-live-and-die/#ch4 | how-stars-live-and-die |
+| 冰芯、海底沉积、黄土与石笋：过去气候的四种记录 / Ice cores, sea-floor mud, loess and caves: four records of past climate | ../earth/climate/what-causes-ice-ages/#ch2 | what-causes-ice-ages |
 | 烈度与衰减 / Intensity and attenuation | ../earth/geo/what-magnitude-means/#ch3 | what-magnitude-means |
 | 磁尾与亚暴：攒够了才放 / The magnetic tail and substorms: load, then release | ../earth/astronomy/what-causes-the-northern-lights/#ch5 | what-causes-the-northern-lights |
 | 台风的收支：风速为什么有上限 / A storm’s income and spending: why wind speed has a limit | ../earth/climate/how-hurricanes-form/#ch6 | how-hurricanes-form |
@@ -3527,6 +3530,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 宇宙微波背景的声波峰 / The peaks in the cosmic microwave background | ../earth/astronomy/what-dark-matter-is/#ch6 | what-dark-matter-is |
 | “已经饱和”与对数强迫 / "Already saturated" and logarithmic forcing | ../earth/climate/why-the-planet-warms/#ch4 | why-the-planet-warms |
 | 上升流与渔场 / Upwelling and fishing grounds | ../earth/climate/how-ocean-currents-work/#ch6 | how-ocean-currents-work |
+| 长得慢，化得快：冰期是怎么结束的 / Slow to grow, quick to melt: how glacials end | ../earth/climate/what-causes-ice-ages/#ch7 | what-causes-ice-ages |
 | 最内稳定圆轨道与光子球 / Innermost stable orbit and the photon sphere | ../earth/astronomy/what-is-a-black-hole/#ch4 | what-is-a-black-hole |
 | 伊斯兰历：只跟月亮的历法 / The Islamic calendar | ../earth/astronomy/how-calendars-keep-time/#ch5 | how-calendars-keep-time |
 | 行星迁移：巨行星搬过家 / Planetary migration: the giants moved | ../earth/astronomy/how-the-solar-system-formed/#ch6 | how-the-solar-system-formed |
@@ -3543,6 +3547,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 预测锥和预报圆是什么意思 / What the forecast cone means | ../earth/climate/how-hurricanes-form/#ch8 | how-hurricanes-form |
 | 大碰撞：月球的来历 / The giant impact: how the Moon formed | ../earth/astronomy/how-the-solar-system-formed/#ch7 | how-the-solar-system-formed |
 | 大过滤器 / The great filter | ../earth/astronomy/where-is-everybody/#ch7 | where-is-everybody |
+| 十万年难题与中更新世转型 / The 100,000-year problem and the mid-Pleistocene transition | ../earth/climate/what-causes-ice-ages/#ch8 | what-causes-ice-ages |
 | 修正引力 MOND / Modified gravity (MOND) | ../earth/astronomy/what-dark-matter-is/#ch10 | what-dark-matter-is |
 | 铀铅法测年 / Uranium–lead dating | ../earth/geo/how-rocks-form/#ch8 | how-rocks-form |
 | 潮汐力与面条化 / Tides and spaghettification | ../earth/astronomy/what-is-a-black-hole/#ch5 | what-is-a-black-hole |
@@ -3552,6 +3557,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 暗能量，和暗物质的区别 / Dark energy, and how it differs from dark matter | ../earth/astronomy/what-dark-matter-is/#ch11 | what-dark-matter-is |
 | 地质年代表 / The geological time scale | ../earth/geo/how-rocks-form/#ch9 | how-rocks-form |
 | 太阳风暴的风险：电网、卫星、导航 / Solar storm risk: grids, satellites and GPS | ../earth/astronomy/what-causes-the-northern-lights/#ch8 | what-causes-the-northern-lights |
+| 冰期里的二氧化碳：放大器，不是发令枪 / Carbon dioxide in the glacial cycles: an amplifier, not the trigger | ../earth/climate/what-causes-ice-ages/#ch6 | what-causes-ice-ages |
 | 引力时间膨胀与引力红移 / Gravitational time dilation and redshift | ../earth/astronomy/what-is-a-black-hole/#ch6 | what-is-a-black-hole |
 | 古登堡—里克特定律 / Gutenberg–Richter law | ../earth/geo/what-magnitude-means/#ch6 | what-magnitude-means |
 | 陨石定年：太阳系的年龄 / Dating meteorites: the age of the Solar System | ../earth/astronomy/how-the-solar-system-formed/#ch8 | how-the-solar-system-formed |
@@ -3566,6 +3572,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 历法里还没定下来的事（2026） / What is still unsettled in calendars (2026) | ../earth/astronomy/how-calendars-keep-time/#ch10 | how-calendars-keep-time |
 | 暗物质搜寻到了哪一步（2026） / The search for dark matter (2026) | ../earth/astronomy/what-dark-matter-is/#ch9 | what-dark-matter-is |
 | 测年前沿（2026） / The frontier of dating rocks (2026) | ../earth/geo/how-rocks-form/#ch10 | how-rocks-form |
+| 冰期研究的前沿（2026） / The frontier of ice age research (2026) | ../earth/climate/what-causes-ice-ages/#ch10 | what-causes-ice-ages |
 | 寻找外星生命到了哪一步（2026） / The search for life beyond Earth (2026) | ../earth/astronomy/where-is-everybody/#ch10 | where-is-everybody |
 | 洋流与厄尔尼诺研究的前沿（2026） / The frontier of ocean circulation and El Niño (2026) | ../earth/climate/how-ocean-currents-work/#ch10 | how-ocean-currents-work |
 | 海洋的拖延与时间常数 / Ocean lag and the time constant | ../earth/climate/why-the-planet-warms/#ch7 | why-the-planet-warms |
@@ -4266,7 +4273,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 光环效应：总印象渗进每一项评分 / The halo effect: one impression colours every rating | ../society/work/why-performance-ratings-go-wrong/#ch2 | why-performance-ratings-go-wrong |
 | 希普斯定律：读得越多，新词来得越慢 / Heaps' law: the more you read, the slower new words come | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch2 | why-a-few-words-do-most-of-the-work |
 | 高工资、廉价能源与诱致性创新（Allen） / High Wages, Cheap Energy and Induced Innovation (Allen) | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch3 | why-the-industrial-revolution-started-in-britain |
-| 五步抑扬格 / Iambic pentameter | ../language/poetry/how-poems-keep-time/#ch3 | how-poems-keep-time |
+| 五步抑扬格 / The iambic pentameter line | ../language/poetry/how-poems-keep-time/#ch3 | how-poems-keep-time |
 | 贷款创造存款 / Loans create deposits | ../economics/money/where-money-comes-from/#ch2 | where-money-comes-from |
 | 黑死病死了多少人 / How Many People Died in the Black Death | ../history/economy/what-the-black-death-changed/#ch4 | what-the-black-death-changed |
 | 规划谬误：知道以前拖，还是照顺利的样子估 / The planning fallacy: planning for the best case again | ../society/work/why-projects-run-late/#ch4 | why-projects-run-late |
@@ -4848,7 +4855,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-430 个页面拥有 2078 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+431 个页面拥有 2085 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -8188,6 +8195,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 台风是一台热机：潜在强度 / A tropical cyclone is a heat engine: potential intensity | `earth/climate/how-weather-is-forecast/#ch7` |
 | 天气预报的前沿（2026）：机器学习模型和物理模型 / The weather-forecasting frontier (2026): machine-learning and physics models | `earth/climate/how-weather-is-forecast/#ch8` |
 
+### 冰河时期是怎么来的：米兰科维奇循环 / What Caused the Ice Ages? Milankovitch Cycles Explained
+
+`earth/climate/what-causes-ice-ages/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 米兰科维奇循环：轨道的三种摇晃 / Milankovitch cycles: the three wobbles of the orbit | `earth/climate/what-causes-ice-ages/#ch3` |
+| 夏季阳光：北纬 65° 的雪化不化得完 / Summer sunlight: whether the snow at 65° north melts | `earth/climate/what-causes-ice-ages/#ch4` |
+| 冰芯、海底沉积、黄土与石笋：过去气候的四种记录 / Ice cores, sea-floor mud, loess and caves: four records of past climate | `earth/climate/what-causes-ice-ages/#ch2` |
+| 长得慢，化得快：冰期是怎么结束的 / Slow to grow, quick to melt: how glacials end | `earth/climate/what-causes-ice-ages/#ch7` |
+| 十万年难题与中更新世转型 / The 100,000-year problem and the mid-Pleistocene transition | `earth/climate/what-causes-ice-ages/#ch8` |
+| 冰期里的二氧化碳：放大器，不是发令枪 / Carbon dioxide in the glacial cycles: an amplifier, not the trigger | `earth/climate/what-causes-ice-ages/#ch6` |
+| 冰期研究的前沿（2026） / The frontier of ice age research (2026) | `earth/climate/what-causes-ice-ages/#ch10` |
+
 ### 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age
 
 `earth/geo/how-rocks-form/` · essay
@@ -9135,7 +9156,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 概念 | 深链 |
 | --- | --- |
 | 平仄：平声和上、去、入 / Ping and ze: level and oblique tones | `language/poetry/how-poems-keep-time/#ch2` |
-| 五步抑扬格 / Iambic pentameter: five pairs of light and heavy beats | `language/poetry/how-poems-keep-time/#ch3` |
+| 五步抑扬格 / The iambic pentameter line | `language/poetry/how-poems-keep-time/#ch3` |
 | 律诗的平仄格式：对与粘 / Regulated verse: opposition and adhesion | `language/poetry/how-poems-keep-time/#ch4` |
 | 入声字与唐诗的平仄 / The entering tone and why Tang poems sound off | `language/poetry/how-poems-keep-time/#ch6` |
 | 破格：替换与诗律学者的分歧 / Metrical substitution, and how metrists disagree | `language/poetry/how-poems-keep-time/#ch7` |

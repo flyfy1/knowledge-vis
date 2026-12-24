@@ -38,6 +38,11 @@
    "anchor": "step3"
   },
   {
+   "from": "ch8.limit",
+   "to": "what-causes-ice-ages",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch10.o2",
    "to": "what-causes-tides",
    "anchor": "ch9"
@@ -86,6 +91,15 @@
     {
      "from": "ch4",
      "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "what-causes-ice-ages",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch8"
     }
    ]
   },

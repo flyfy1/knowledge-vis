@@ -41,6 +41,11 @@
    "from": "a7",
    "to": "why-the-planet-warms",
    "anchor": "ch1"
+  },
+  {
+   "from": "a7",
+   "to": "what-causes-ice-ages",
+   "anchor": "ch6"
   }
  ],
  "backlinks": [
@@ -90,6 +95,19 @@
     {
      "from": "ch5",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "what-causes-ice-ages",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step3"
+    },
+    {
+     "from": "ch9",
+     "to": "step4"
     }
    ]
   },

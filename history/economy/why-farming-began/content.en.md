@@ -173,7 +173,7 @@ Another account has climate **forcing** people into it. From about 12,900 to 11,
 
 The two accounts predict opposite things. In 2018 Kavanagh and colleagues used 220 foraging societies to estimate how many people past environments could have supported. In every known centre of origin, conditions were getting better, and could support more people, during the period when domestication arose. Two sites in north-eastern China fit this too: settled life there followed a turn to wetter weather between about 8,100 and 7,900 years ago. This supports "it began in good times" over "it was forced by hardship".
 
-Even so, climate only opened a door. In California, Australia and many other places the Holocene was just as mild, and people went on living well without farming. Who went through the door, and why, is left for the chapters that follow. {.take}
+Even so, climate only opened a door. In California, Australia and many other places the Holocene was just as mild, and people went on living well without farming. Who went through the door, and why, is left for the chapters that follow. For why the ice age ended, see [[what-causes-ice-ages#ch7|What Caused the Ice Ages?, chapter 7]]. {.take}
 
 ## How Did Wild Plants Become Crops? {#ch4}
 

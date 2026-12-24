@@ -204,7 +204,7 @@ const STR = {
     pl5a: "天王星",
     pl5b: "97.8°",
     pl5c: "几乎躺着转，极点连续约 42 年白天",
-    plp: "倾角取自<a class=\"xlink\" href=\"https://nssdc.gsfc.nasa.gov/planetary/factsheet/\" rel=\"noopener\">美国航天局行星数据表</a>。地球的倾角也在慢慢变：大约每 41 000 年在 22.1° 到 24.5° 之间摆动一个来回，现在正在变小（<a class=\"xlink\" href=\"https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/\" rel=\"noopener\">美国航天局</a>）。",
+    plp: "倾角取自<a class=\"xlink\" href=\"https://nssdc.gsfc.nasa.gov/planetary/factsheet/\" rel=\"noopener\">美国航天局行星数据表</a>。地球的倾角也在慢慢变：大约每 41 000 年在 22.1° 到 24.5° 之间摆动一个来回，现在正在变小（<a class=\"xlink\" href=\"https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/\" rel=\"noopener\">美国航天局</a>）。轨道和倾角的这些慢变化怎样带来冰河时期，见<a href=\"../../climate/what-causes-ice-ages/#ch3\">《冰河时期是怎么来的》第 3 章</a>。",
     m4: "5月",
     s4readout: "倾角 {eps}°：北纬 40° 正午太阳高度在 {hmin}° 到 {hmax}° 之间（相差 {swing}°），昼长在 {dmin}到 {dmax}之间；南纬 40° 的起伏一样大，只是季节相反。回归线在 ±{eps}°，极圈在 ±{polar}°。",
     s4zero: "倾角 0°：直射点全年停在赤道，北纬 40° 每天正午太阳高度都是 {h}°、昼长都是 12 小时——不再有四季。（不倾斜时没有回归线和极圈。）",
@@ -244,10 +244,11 @@ const STR = {
     "site.bl.6": "<a href=\"../moon-phases/\">月相变化图解：八种月相的名称、顺序、时间和成因</a>：<a href=\"../moon-phases/#step9\">该课第 9 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.7": "<a href=\"../../climate/atmospheric-circulation/\">大气环流与季风 · 风从哪里来</a>：<a href=\"../../climate/atmospheric-circulation/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../climate/atmospheric-circulation/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.8": "<a href=\"../../climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../climate/how-weather-is-forecast/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.9": "<a href=\"../../climate/why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>：<a href=\"../../climate/why-the-planet-warms/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.10": "<a href=\"../../geo/latitude-longitude/\">经度和纬度：怎么读、怎么写，一度有多少千米</a>：<a href=\"../../geo/latitude-longitude/#step0\">该课第 0 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../geo/latitude-longitude/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.11": "<a href=\"../../../physics/mechanics/projectile-circular/\">抛体与圆周 · 一直在掉，但总掉不到地上</a>：<a href=\"../../../physics/mechanics/projectile-circular/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.12": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">一块硅片怎么把阳光变成电</a>：<a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.9": "<a href=\"../../climate/what-causes-ice-ages/\">冰河时期是怎么来的：米兰科维奇循环</a>：<a href=\"../../climate/what-causes-ice-ages/#ch3\">该文第 3 章</a>",
+    "site.bl.10": "<a href=\"../../climate/why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>：<a href=\"../../climate/why-the-planet-warms/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.11": "<a href=\"../../geo/latitude-longitude/\">经度和纬度：怎么读、怎么写，一度有多少千米</a>：<a href=\"../../geo/latitude-longitude/#step0\">该课第 0 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../geo/latitude-longitude/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.12": "<a href=\"../../../physics/mechanics/projectile-circular/\">抛体与圆周 · 一直在掉，但总掉不到地上</a>：<a href=\"../../../physics/mechanics/projectile-circular/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.13": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">一块硅片怎么把阳光变成电</a>：<a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -452,7 +453,7 @@ const STR = {
     pl5a: "Uranus",
     pl5b: "97.8°",
     pl5c: "spins on its side; about 42 years of daylight at a pole",
-    plp: "Tilts are from <a class=\"xlink\" href=\"https://nssdc.gsfc.nasa.gov/planetary/factsheet/\" rel=\"noopener\">the NASA planetary fact sheet</a>. Earth’s own tilt changes slowly too: it swings between 22.1° and 24.5° about every 41,000 years and is now decreasing (<a class=\"xlink\" href=\"https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/\" rel=\"noopener\">NASA</a>).",
+    plp: "Tilts are from <a class=\"xlink\" href=\"https://nssdc.gsfc.nasa.gov/planetary/factsheet/\" rel=\"noopener\">the NASA planetary fact sheet</a>. Earth’s own tilt changes slowly too: it swings between 22.1° and 24.5° about every 41,000 years and is now decreasing (<a class=\"xlink\" href=\"https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/\" rel=\"noopener\">NASA</a>). For how these slow changes in orbit and tilt bring on ice ages, see <a href=\"../../climate/what-causes-ice-ages/#ch3\">What Caused the Ice Ages?, chapter 3</a>.",
     m4: "May",
     s4readout: "Tilt {eps}°: at 40° N the noon Sun height runs from {hmin}° to {hmax}° (a swing of {swing}°) and day length from {dmin} to {dmax}; 40° S swings just as much, with the seasons reversed. Tropics at ±{eps}°, polar circles at ±{polar}°.",
     s4zero: "Tilt 0°: the subsolar point stays on the equator all year; at 40° N the noon Sun height is {h}° and the day is 12 hours long every day — no more seasons. (With no tilt there are no tropics or polar circles.)",
@@ -492,10 +493,11 @@ const STR = {
     "site.bl.6": "<a href=\"../moon-phases/\">Moon Phases: The 8 Phases in Order, Names and Causes</a>: <a href=\"../moon-phases/#step9\">its step 9</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.7": "<a href=\"../../climate/atmospheric-circulation/\">Atmospheric Circulation & Monsoons · Where Winds Come From</a>: <a href=\"../../climate/atmospheric-circulation/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../climate/atmospheric-circulation/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.8": "<a href=\"../../climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../climate/how-weather-is-forecast/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.9": "<a href=\"../../climate/why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>: <a href=\"../../climate/why-the-planet-warms/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.10": "<a href=\"../../geo/latitude-longitude/\">Latitude and Longitude: How to Read and Write Coordinates</a>: <a href=\"../../geo/latitude-longitude/#step0\">its step 0</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../geo/latitude-longitude/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.11": "<a href=\"../../../physics/mechanics/projectile-circular/\">Projectiles & Circular Motion · Always Falling, Never Landing</a>: <a href=\"../../../physics/mechanics/projectile-circular/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.12": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">How a Solar Cell Turns Light into Current</a>: <a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.9": "<a href=\"../../climate/what-causes-ice-ages/\">What Caused the Ice Ages? Milankovitch Cycles Explained</a>: <a href=\"../../climate/what-causes-ice-ages/#ch3\">its chapter 3</a>",
+    "site.bl.10": "<a href=\"../../climate/why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>: <a href=\"../../climate/why-the-planet-warms/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.11": "<a href=\"../../geo/latitude-longitude/\">Latitude and Longitude: How to Read and Write Coordinates</a>: <a href=\"../../geo/latitude-longitude/#step0\">its step 0</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../geo/latitude-longitude/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.12": "<a href=\"../../../physics/mechanics/projectile-circular/\">Projectiles & Circular Motion · Always Falling, Never Landing</a>: <a href=\"../../../physics/mechanics/projectile-circular/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.13": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">How a Solar Cell Turns Light into Current</a>: <a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';
