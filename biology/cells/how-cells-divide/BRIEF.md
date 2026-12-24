@@ -128,3 +128,9 @@ Phrases: 有丝分裂, 细胞周期, 细胞为什么要分裂, "mitosis", "stage
 Built-By: Claude Code (claude-opus-5-6, thinking unavailable)
 Verified-By: Claude Code (claude-opus-5-6) as independent reviewer: facts, both languages, models, browser at 1280, 390 and 320, canvas sweep
 Authorship-Impact: authored
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. The common note is used; "ask your doctor or midwife" is gone.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

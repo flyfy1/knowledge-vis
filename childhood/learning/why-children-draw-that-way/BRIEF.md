@@ -166,3 +166,9 @@ Checks on the final build: build `--check` OK (three warnings about how-perspect
 For the registrar: new link to discipline-that-works#ch8; new dynamic key ch8.say.most; 24 bindings.
 
 Verified-By: Claude Code (claude-opus-5-6); independent review of facts, sources, models, both languages, all labs at 320 px
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. The CDC milestone page is reported without our own advice. The child-protection passage stays: it is safety, in official words.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

@@ -177,3 +177,9 @@ Checks on the final build:
 - `tests/google-analytics.cjs`: passed
 
 Verified-By: Claude Code (claude-opus-5-6), separate session from the writer: claims against papers or abstracts as listed, models recomputed, zh and en text, browser at 1280, 390 and 320, all labs at 320 px in both languages
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. The NHS advice on separation anxiety is reported as its own.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

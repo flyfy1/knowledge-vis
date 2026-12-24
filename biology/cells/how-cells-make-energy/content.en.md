@@ -22,7 +22,7 @@ u.times: {v} times
 kicker: Biology · Cells · A hands-on essay
 :::
 
-**An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#nodoc .note}
+**This is popular science, not medical advice; an AI wrote it, and no doctor has checked it.** It explains how things work and cannot judge anyone's own case. {#nodoc .note}
 
 You eat sugar.<br>Your muscles spend a different molecule. What happens in between? {.sub}
 
@@ -571,7 +571,7 @@ Try the map on three questions. Think first, then read on. {#try}
 - **Products that “activate mitochondria”.** A 2022 review searched the databases for randomised trials in healthy older people and found 6, with 201 participants in all. Some measurements improved, but the authors themselves say that there are too few studies. {#m3}
 - **“Fire up your metabolism.”** Your body makes ATP as it is needed; making more isn't better, and you can hardly store any. What does give muscles more mitochondria, with good evidence, is [[what-exercise-changes#ch4|exercise]]. {#m4}
 
-No evidence doesn't mean that something has been shown not to work. It means that the people who say it works can't yet show it. **Tiredness that lasts and has no clear reason can have many causes. This essay can't tell you which, so please see a doctor.**
+No evidence doesn't mean that something has been shown not to work. It means that the people who say it works can't yet show it. **Tiredness that lasts and has no clear reason can have many causes, and this essay can't tell which.**
 
 I picked just four claims and report what I found in December 2026. Nor does the map fit all living things: some bacteria hand their electrons to nitrate or sulfate in the end and use no oxygen. {.take}
 

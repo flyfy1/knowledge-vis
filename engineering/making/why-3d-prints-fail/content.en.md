@@ -479,7 +479,7 @@ What follows comes from safety guidance by the US National Institute for Occupat
 
 Don't assume that a printed part is fit for food, either. The grooves are hard to clean, and the plastic may not have been made for it. This is cautious reasoning on my part: I didn't find enough measurements.
 
-This is general safety information. Read the instructions for your own machine and material first. If you get symptoms, stop and see a doctor. {.take}
+This is general safety information. Read the instructions for your own machine and material first. {.take}
 
 ## What can't 3D printing do well yet? {#ch11}
 

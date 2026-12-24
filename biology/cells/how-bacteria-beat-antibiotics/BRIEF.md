@@ -139,3 +139,9 @@ Verified-By: Claude Code (claude-opus-5-6), independent review, 2026-12-24
 No doctor has reviewed this page. The first screen now says so in both languages (key `hero.nodoc`, the same sentence on every medical page).
 - Emergency numbers: 911, 999, 112 (digital-strategy.ec.europa.eu/en/policies/112, updated 23 November 2026), 120. All opened on 2026-12-24.
 - Chapter 11, question 4: nhs.uk antibiotics, sepsis and C. difficile (24 July 2025: diarrhoea during or after recent antibiotics, or with blood, needs urgent advice); cdc.gov/c-diff/about (13 May 2026).
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. Ch11 asked what to ask a doctor; it now explains what a prescription weighs up. The signs of a severe allergic reaction are linked in the immune system essay, where they are quoted.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

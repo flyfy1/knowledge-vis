@@ -619,7 +619,7 @@ toc: What it means at home
 - **Give the adults someone to lean on too.** Too little sleep, long stretches alone and money worries make it hard for anyone to be sensitive. An hour off, or another pair of hands, is also a way of caring for the child. Sensitivity varies with circumstances; this piece of advice is my own inference from that. {#q6}
 - **Do not classify your child at home.** What you see is a goodbye, not a Strange Situation, and even a real one says little about a single child (chapters 3 and 6). {#test}
 
-**When is it worth asking someone?** The NHS suggests talking to a health visitor if separation anxiety is causing your child a lot of distress, if they stay upset for a long time after you have left, or if it has gone on for more than a few weeks. Elsewhere, that means a paediatrician or child health clinic. {#pro}
+**What does the NHS say?** It suggests talking to a health visitor if separation anxiety is causing a child a lot of distress, if they stay upset for a long time after the parent has left, or if it has gone on for more than a few weeks. {#pro}
 
 In one sentence: a child does not need someone who never gets it wrong, but a few people who can be found when things are bad, and who come back after they go. {#sum .sum}
 

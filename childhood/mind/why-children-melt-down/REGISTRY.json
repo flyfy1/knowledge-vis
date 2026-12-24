@@ -36,7 +36,7 @@
       "title": { "zh": "发脾气多长、多频繁算常见", "en": "How long and how often tantrums usually are" },
       "desc": { "zh": "最常见的发脾气只有半分钟到一分钟，四分之三在 5 分钟以内，分布有长尾；3 到 5 岁几乎人人有时发脾气，每天发的不到十分之一。", "en": "The most common tantrum lasts half a minute to a minute and three in four end within 5 minutes, with a long tail; nearly every 3-to-5-year-old has tantrums sometimes, but fewer than one in ten has them daily." },
       "aliases": {
-        "zh": ["发脾气多久算正常", "可怕的两岁", "每天发脾气", "发脾气持续多久", "什么时候该带孩子看医生"],
+        "zh": ["发脾气多久算正常", "可怕的两岁", "每天发脾气", "发脾气持续多久", "发脾气的次数和时长"],
         "en": ["terrible twos", "how long do tantrums last", "daily tantrums", "tantrum frequency"]
       },
       "relatedPages": ["mean-median-mode", "numbers-lie"]

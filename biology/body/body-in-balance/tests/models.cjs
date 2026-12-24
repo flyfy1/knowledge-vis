@@ -236,7 +236,8 @@ const f = (x, d) => x.toFixed(d);
   const ce = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'copy.en.js'), 'utf8'), ce);
   const E = ce.window.ESSAY_COPY.en;
   n++; if (JSON.stringify(Object.keys(Z)) !== JSON.stringify(Object.keys(E))) { fails++; console.error('FAIL copy.en.js keys differ from copy.zh.js'); }
-  const nums = s => (s.replace(/<[^>]+>/g, '').match(/\d+(\.\d+)?/g) || []);
+  const MONTHS = 'January February March April May June July August September October November December'.split(' '); // zh writes months as numbers
+  const nums = s => (s.replace(/<[^>]+>/g, '').replace(/\d+ ([A-Z][a-z]+) (?=20\d\d)/g, (m, w) => m + (MONTHS.indexOf(w) + 1) + ' ').match(/\d+(\.\d+)?/g) || []);
   for (const k of Object.keys(Z)) {
     if (E[k] == null) continue;
     for (const x of nums(Z[k])) { n++; if (!nums(E[k]).includes(x)) { fails++; console.error(`FAIL en ${k} lacks the number ${x} that zh states`); } }

@@ -336,7 +336,7 @@ k8: "常见问题"
 
 为什么高龄孕妇更容易怀上染色体异常的胎儿？ {#x8h7 .sub tag=h3 i18n=text}
 
-卵母细胞在前期 I 停留几十年，年龄越大，染色体分错的机会越高，过了 35 岁上升得更快（<a class="xlink" href="https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders" rel="noopener">OpenStax</a>）。具体风险和产前筛查请咨询医生。等了几十年的染色体为什么更容易分错，见[[how-cells-divide#ch9|《有丝分裂的过程》第 9 章]]。 {#x8p8 .explain}
+卵母细胞在前期 I 停留几十年，年龄越大，染色体分错的机会越高，过了 35 岁上升得更快（<a class="xlink" href="https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders" rel="noopener">OpenStax</a>）。等了几十年的染色体为什么更容易分错，见[[how-cells-divide#ch9|《有丝分裂的过程》第 9 章]]。 {#x8p8 .explain}
 
 减数分裂会产生新的基因吗？ {#x8h9 .sub tag=h3 i18n=text}
 

@@ -24,13 +24,13 @@ long: over 40 years
 kicker: Biology · Cells · A hands-on essay
 :::
 
-**An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#nodoc .note}
+**This is popular science, not medical advice; an AI wrote it, and no doctor has checked it.** It explains how things work and cannot judge anyone's own case. {#nodoc .note}
 
 The drug has not changed.<br>So why does it cure less and less? {.sub}
 
 Because the list of bacteria has changed. In a large crowd of bacteria there are often a very few that happen not to be harmed by a given drug. **The drug kills those it can harm, leaves the others, and the others multiply.** Next time you are facing a different crowd. Bacteria can also copy a resistance gene straight to a neighbour, even one of another species. The more a drug is used, the faster the list changes. No bacterium has “learned” to resist, and no human body has “got used to” the drug. What changed is who is still alive. A superbug is simply a bacterium that several drugs no longer harm. It is not necessarily nastier, only harder to treat. {.lead}
 
-An AI wrote this essay. It explains how things work and is not medical advice: whether to take an antibiotic, and for how long, is a question for whoever prescribes it. The models are small toys with rates and units I made up, and I say so where they appear. Real-world numbers were checked against sources, and the notes at the end say where I read only an abstract. Drug levels, doses and the “window” are covered in [[body-in-balance#ch8|How the Body Keeps Things Steady, chapter 8]]. The general story of variation and selection is in [[how-evolution-works|How Evolution Works]]. This page stays with bacteria. {.note}
+An AI wrote this essay. The models are small toys with rates and units I made up, and I say so where they appear. Real-world numbers were checked against sources, and the notes at the end say where I read only an abstract. Drug levels, doses and the “window” are covered in [[body-in-balance#ch8|How the Body Keeps Things Steady, chapter 8]]. The general story of variation and selection is in [[how-evolution-works|How Evolution Works]]. This page stays with bacteria. {.note}
 
 ## What is the difference between bacteria and viruses? {#ch1}
 
@@ -488,28 +488,28 @@ There is a famous demonstration from 2016. On a plate more than a metre long the
 
 This chapter will date fastest. When you read about “the end of superbugs”, check first whether it was in a test tube, in mice, or in people with a comparison group. [[how-to-read-a-medical-study|How to Read a Medical Study]] shows how. {.take}
 
-## What should you ask when you are prescribed antibiotics? {#ch11}
+## What does an antibiotic prescription weigh up? {#ch11}
 
 ::: strings
-toc: Questions for a prescription
+toc: What a prescription weighs up
 :::
 
-Get three things clear: whether it is bacterial, how to take it and until which day, and what should bring you back. Then do as you were told. {.law}
+Behind every prescription are a few questions: is it bacterial, how long is long enough, and what harm can the drug do? The chapters above show where the answers come from. {.law}
 
 {.qs}
-- **“Is this a bacterial infection? Do I need a test?”** Sometimes it is obvious and sometimes the answer has to wait for a result. “Let's hold off and watch for two days” is a treatment plan as well, not a brush-off. {#q1}
-- **“How much, how often, and which day do I stop?”** Write it down. Ask what to do if you miss a dose. {#q2}
-- **“What should I do if I'm better very soon, or if it makes me feel bad?”** This one question can save you from stopping early on your own. {#q3}
-- **“What should make me come straight back?”** For example getting steadily worse, a rash, or severe or bloody diarrhoea, even after the course has ended. **For trouble breathing, confusion, swelling of the lips, face, tongue or throat, or a blistering or peeling rash, do not wait to go back: call the emergency number at once (911 in the US, 999 in the UK, 112 in the EU, 120 in mainland China).** More emergency signs are listed in [[how-the-immune-system-decides#ch7|How the Immune System Works, chapter 7]]. {#q4}
-- **Tell them, without being asked,** about any drug allergy and any antibiotics you took recently. It affects which one they choose. {#q5}
+- **Is it bacterial?** Most colds are viral, and antibiotics do nothing to a virus. Sometimes the answer is obvious and sometimes it has to wait for a test, which is why “let's hold off and watch for two days” is a treatment plan as well. {#q1}
+- **Why does it say how much, how often and until which day?** The dose and the interval decide whether the drug level keeps holding the bacteria down ([[body-in-balance#ch8|How the Body Keeps Things Steady, chapter 8]]). How long it has to do so depends on the infection (chapter 7). {#q2}
+- **Why is feeling better not the same as being cured?** In chapter 7's model some infections are long since beaten and more drug brings nothing, while others feel better with some bacteria left, and return. The feeling alone cannot tell the two apart. {#q3}
+- **What harm can the drug do?** Some people get a rash and some get diarrhoea, which may start after the course has ended. A few have a severe allergic reaction. That is an emergency, and its signs are given in official words in [[how-the-immune-system-decides#ch8|How the Immune System Works, chapter 8]]. {#q4}
+- **Why are allergies and recent antibiotics asked about?** An allergy to one drug rules out some of the choices, and a recent antibiotic has already put the residents through a round of selection (chapter 6). {#q5}
 
-The question to leave out is “could I have some antibiotics just to be safe?” Against a virus they do not make you safer. They only put your residents through a round of selection. Do not keep leftovers for next time or give them to anyone else. Ask a pharmacy what to do with them.
+“Some antibiotics just to be safe” are not safer: against a virus they only put the residents through a round of selection.
 
-If you don't fall ill, nothing is selected. Wash your hands, get the vaccines you are due, keep raw and cooked food apart, and wash before and after caring for someone who is ill. None of this looks impressive, yet in the chapter 8 model it brings the line down without any new drug.
+Where nobody falls ill, nothing is selected. Clean hands, vaccines, raw and cooked food kept apart: none of this looks impressive, yet in the chapter 8 model it brings the line down without any new drug.
 
-These questions are there to help you get clear answers, not to bargain with the doctor. If what you read here differs from what the person treating you says, go with them. {.take}
+These are general reasons. Which drug a particular infection needs, and for how long, depends on where it is, on the bacteria and on the patient, and this page cannot answer it. {.take}
 
-In one sentence: among any crowd of bacteria a few are miscopied, a drug clears away the others until those few are the majority, and they copy their notes to the neighbours; so antibiotics are like a shared pool of water, to be used where it matters and not left running. When you do need one, follow the person who prescribed it, and never stop, share or save medicine on the basis of this page. {#sum .sum}
+In one sentence: among any crowd of bacteria a few are miscopied, a drug clears away the others until those few are the majority, and they copy their notes to the neighbours; so antibiotics are like a shared pool of water, to be used where it matters and not left running. {#sum .sum}
 
 ::: footer
 **Sources.** Basic facts in chapters 1, 2 and 4 are from the open textbook OpenStax Microbiology; the counts of bacteria and human cells are from Sender et al. 2016 (abstract only). The history of penicillin follows the American Chemical Society's landmark page, Fleming's 1945 Nobel lecture and the Nobel Prize website; the 1940 enzyme is from the abstract of a review by Frère et al. 2016. Chapter 3: Luria and Delbrück 1943 (Genetics 28), with the counts of Tables 1 and 2 read from page images of the original and the variance calculated by me (the paper prints 694, after correcting for sampling); D'Costa et al. 2011 (Nature) and Bhullar et al. 2012 (PLoS One), abstracts. Chapter 5: the early Japanese findings are from accounts of Watanabe's 1963 review, which I did not read itself; Liu et al. 2016 (Lancet Infectious Diseases) and Shen et al. 2020 (Lancet Microbe), abstracts. Chapter 6: Seppälä et al. 1997 (NEJM), Enne et al. 2001 (Lancet), Sundqvist et al. 2010, Goossens et al. 2005 (Lancet), Costelloe et al. 2010 (BMJ), and Andersson and Hughes 2010, all in abstract only. Chapter 7: Llewelyn et al. 2017 (BMJ 358), in the authors' accepted manuscript; BALANCE 2024 and Hoberman et al. 2016 (both NEJM) and Tedijanto et al. 2018 (PNAS), abstracts; web pages of the WHO, the US CDC, the UK's NHS and Health Security Agency, and Australia's Healthdirect, and a Huanqiu news report of the Chinese press conference. Chapter 8: GRAM collaborators 2024 (Lancet 404), of which I read the summary and key points; the WHO's news release on its 2025 surveillance report; the UK Health Security Agency's 2025–26 annual report, with the first year of compulsory reporting from its 2020 data quality statement; the World Organisation for Animal Health's report of November 2026; Tang et al. 2017, Collignon et al. 2018, Wilkinson et al. 2022 (PNAS) and Lewnard et al. 2024 (Lancet), abstracts. Chapter 9: the WHO's review of the pipeline, October 2025; reporting by CIDRAP at the University of Minnesota; NHS England's description of the subscription contracts. Chapter 10: the WHO's news release on vaccines, 2024; Jault et al. 2019, Pirnay et al. 2024, Zampaloni et al. 2024, Stokes et al. 2020, Baym et al. 2016 and a 2025 paper in Nature Microbiology, abstracts. BRIEF.md in this page's directory lists every address, country and year, and how much of each source was read.

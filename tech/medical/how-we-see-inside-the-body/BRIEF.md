@@ -61,3 +61,9 @@ No doctor has reviewed this page. The first screen now says so (key `hero.nodoc`
   - FDG: PMC9908780 (2023) quotes 0.019 mSv/MBq from ICRP 128 and recalculates 0.017.
   - Background 2.4 mSv: cnsc-ccsn.gc.ca (2020), citing UNSCEAR 2008. UNVERIFIED and not on the page: UNSCEAR may have raised its estimate to about 3.0 in 2026 (search extract of unis.unvienna.org/unis/en/pressrels/2026/unisous453.html; the page refused the fetcher).
   - Not opened: the ICRP 103 text for 5% per sievert. UKHSA's 1 in 2,000 for 10 mSv agrees with it.
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. Four sentences on whether to have a scan now say what the physics cannot answer.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

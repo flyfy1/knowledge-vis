@@ -132,7 +132,7 @@ Here I only report; I do not judge. From their data, Belden and colleagues propo
 
 The American Academy of Pediatrics' parent website (HealthyChildren.org, "Top Tips for Surviving Tantrums", updated 21 April 2021) says tantrums happen most between ages 1 and 3 and tend to get better after 3, and that parents who are concerned about some behaviours can talk with their paediatrician. China's Ministry of Education guide for ages 3 to 6 (2012) lists "emotionally stable and cheerful" as a goal in its health domain. For ages 3 to 4 it says the child "is fairly stable emotionally and seldom cries endlessly over small things" and "when reacting strongly, can gradually calm down with an adult's comforting". Note the words "seldom" and "with an adult's comforting": the guide describes most children of that age, and it accepts that at this age calming down takes an adult.
 
-If a child's tantrums match the descriptions above, or you simply cannot stop worrying, take concrete notes (how often, how long, where, whether anyone got hurt) to your child's doctor or a child mental-health professional. That is worth more than any "normal range" online.
+These descriptions count how often and how long a group of children had tantrums. The same count can have quite different causes, and no "normal range" online, this one included, can judge one child.
 
 The model describes one thing, the length of tantrums, and it pools many children and many tantrums; each child has their own distribution, and high-intensity tantrums thin out with age. The log-normal is my choice of shape, not the paper's. The frequency data come from American parent questionnaires; I found no comparable large sample from China. {.take}
 
@@ -556,7 +556,7 @@ What follows is not a list of what you should do. It is how far the evidence rea
 
 What can the evidence not settle? How much protest you tolerate in public, whether rules are looser or tighter, how to reconcile grandparents' and parents' ways when they differ: these depend on what your family values, and research cannot give one answer. In many Chinese families, keeping a child in line and caring for the child tenderly are felt as one and the same thing, and the research split between "supportive" and "punitive" may not capture it fully. {#values}
 
-**When to see a professional.** The researchers in chapter 2 mention these patterns: tantrums every day, often long, hurting the child or others, also happening often with adults other than the parents, or coming out of nowhere. If that matches, or if you simply cannot stop worrying, take a week or two of notes (time, length, what happened, how it ended) to your child's doctor or a child mental-health professional. The researchers' cut-offs in chapter 2 are a reference, not diagnostic criteria; judging a particular child takes someone who sees that child. {#pro}
+**The signs researchers looked for.** The researchers in chapter 2 mention these patterns: tantrums every day, often long, hurting the child or others, also happening often with adults other than the parents, or coming out of nowhere. These cut-offs are a reference, not diagnostic criteria; judging a particular child takes someone who sees that child. {#pro}
 
 In one sentence: a tantrum is what a two- or three-year-old commonly looks like between "feelings come fast" and "the brakes haven't grown yet"; the adult's job is not to stop it from happening but to be someone to lean on as it passes, and to lighten the load a little before the next one. {#sum .sum}
 

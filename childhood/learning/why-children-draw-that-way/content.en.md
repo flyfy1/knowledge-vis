@@ -489,7 +489,7 @@ So what follows is practice that fits the evidence, not a set of rules.
 - **If the child wants to learn, show one way of doing it.** Break it into steps, or put something beside them to look at. It is fine if the result differs from yours (Chapter 6). By Chapter 5's model, a bigger target and more time make it easier for the hand to be accurate; that is what the model implies, and nobody has tested it as a way of teaching drawing. {#q5}
 - **Keep dates, not rankings.** Write the date and what the child said on the back. Two drawings six months apart show more than a comparison with someone else's child. {#q6}
 
-When is it worth asking a doctor? Not because a drawing doesn't look right. The US CDC's milestone page (reviewed 15 December 2026) says to talk with the child's doctor and ask about developmental screening if the child is not meeting one or more milestones, has lost skills they once had, or you have other concerns. The red triangles in Figure 2 are three of those milestones. That is a question, not a diagnosis.
+Whether a drawing looks right is not on the list for developmental screening. The US CDC's milestone page (reviewed 15 December 2026) says to talk with the child's doctor and ask about developmental screening if the child is not meeting one or more milestones, has lost skills they once had, or you have other concerns. The red triangles in Figure 2 are three of those milestones. That is a question, not a diagnosis.
 
 Here is something to try today. Ask a child to draw a person, and watch without saying anything. What comes first? Once the head is there, how much paper is left? Where do the arms end up? After that you will see more than a big head: you will have seen how the child put a person on paper, one step at a time.
 

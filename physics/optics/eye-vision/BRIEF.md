@@ -39,3 +39,9 @@ Compared with the earlier lesson at this address (0c43b0a30) and the retired edi
 | What each eye sees with and without glasses | restored as a table in step 7, from the model (glasses 12 mm in front of the lens) |
 | Why half the pupil gives half the blur | restored as a sentence in step 4 |
 | Openings of steps 1 and 6 repeated below | shortened |
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. The scope note no longer sends the reader to an optometrist.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.
