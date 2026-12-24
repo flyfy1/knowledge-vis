@@ -1,0 +1,87 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-bicycles-stay-upright",
+ "refs": [
+  {
+   "from": "ch4.p2",
+   "to": "projectile-circular",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "eigenvectors",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "inverted-pendulum",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "lever-pulley",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "how-an-engine-moves-a-car",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "how-fluids-flow",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "mechanical-energy",
+   "anchor": "step1"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "inverted-pendulum",
+  "eigenvectors",
+  "projectile-circular",
+  "lever-pulley",
+  "how-an-engine-moves-a-car",
+  "how-fluids-flow",
+  "mechanical-energy"
+ ],
+ "bindings": [
+  "ch1.vw",
+  "ch1.vc",
+  "ch1.mw",
+  "ch1.mc",
+  "ch1.head",
+  "ch2.tms",
+  "ch3.r8",
+  "ch3.r12",
+  "ch4.lean",
+  "ch4.wrong",
+  "ch4.steer",
+  "ch5.d2",
+  "ch5.d8",
+  "ch6.s2",
+  "ch6.s6",
+  "ch7.ratio",
+  "ch7.dev",
+  "ch7.low",
+  "ch7.hr",
+  "ch7.hf",
+  "ch7.lr",
+  "ch7.lf",
+  "ch7.p",
+  "ch8.v100",
+  "ch8.air",
+  "ch8.v200",
+  "ch8.hill",
+  "ch8.wind",
+  "ch8.race",
+  "ch8.kona0",
+  "ch8.kona",
+  "ch9.over",
+  "ch9.rear",
+  "ch9.times"
+ ]
+}
