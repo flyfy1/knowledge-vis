@@ -1,0 +1,75 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-paper-folds",
+ "refs": [
+  {
+   "from": "ch2.p4",
+   "to": "sequences-series",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "exponents-logarithms",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "materials-science",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "polygon-angles",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "which-shapes-tile-a-floor",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "symmetry-rotation",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "conic-sections",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch10.p5",
+   "to": "what-computers-cannot-compute",
+   "anchor": "ch6"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "exponents-logarithms",
+  "sequences-series",
+  "materials-science",
+  "polygon-angles",
+  "symmetry-rotation",
+  "which-shapes-tile-a-floor",
+  "conic-sections",
+  "what-computers-cannot-compute"
+ ],
+ "bindings": [
+  "p.s7",
+  "p.s8",
+  "p.s12",
+  "p.s13",
+  "p.q7",
+  "p.last",
+  "m.10",
+  "m.20",
+  "m.27",
+  "m.41",
+  "m.42",
+  "c.sq",
+  "c.gen",
+  "s.4",
+  "s.7",
+  "k.off"
+ ]
+}
