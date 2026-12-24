@@ -3,7 +3,7 @@
    block and offline-pages.json exist only there) served at OFFLINE_BASE_URL, e.g. https://knowledge.integ.life/
    after a deploy, or a local package: python3 -m http.server 18871 --bind 127.0.0.1 --directory <package>.
    Flow: home → two essays (tier 1) → wait for tier 2 (neighbours) → an English essay (third read: engaged →
-   search pack + category fill) → a category download on /offline/ → offline: the essays render, their labs
+   search pack + category fill) → offline: the essays render, their labs
    respond, a prefetched neighbour opens, /offline/ shows stats, search finds a stored page, an unsaved page shows
    the fallback. With OFFLINE_PKG_DIR=<that package> it also checks the update flow (new release takes over).
    Prints the numbers (tier 0, tier 2 requests and MB). Run with NODE_PATH pointing at a Playwright install;
@@ -158,15 +158,10 @@ async function labsRespond(page) {
     assert.ok(storedIn(catOf(FOURTH)) > before4 + 10, 'category fill after a second read in it');
     assert.ok(r4.job && r4.job.newItems <= 41, 'at most 40 new items per page view (+1 still in flight: 2 workers)');
 
-    // 4. /offline/: a category download from its button.
+    // 4. /offline/ offers one download and no setting.
     await page.goto(BASE + 'offline/', {waitUntil: 'load'});
-    const row = page.locator('tr[data-cat="' + CATEGORY + '"]');
-    await row.waitFor({timeout: 15000});
-    if (await row.locator('button').count()) {
-      await row.locator('button').click();
-      await page.waitForFunction(c => { const r = document.querySelector('tr[data-cat="' + c + '"]'); return r && r.querySelector('.done'); }, CATEGORY, {timeout: 180000});
-    }
-    console.log('category download OK:', CATEGORY, '|', (await row.innerText()).replace(/\s+/g, ' '));
+    assert.equal(await page.locator('#packGo:visible').count(), 1);
+    assert.equal(await page.locator('select:visible:not([data-il-language]), table').count(), 0);
 
     // 5. Offline.
     await context.setOffline(true);
@@ -207,12 +202,10 @@ async function labsRespond(page) {
     assert.ok(cards.some(h => h.includes(ESSAYS[0].split('/').slice(-2)[0])), 'home search shows the stored essay offline');
     // /offline/ shows the stats offline.
     await page.goto(BASE + 'offline/', {waitUntil: 'load'});
-    await page.waitForFunction(() => /\d+ \/ \d+/.test(document.getElementById('summary').textContent), null, {timeout: 10000});
-    const summary = await page.locator('#summary').innerText();
-    const catRows = await page.locator('#cats tr').count();
-    const storage = await page.locator('#storage').innerText();
-    console.log('offline /offline/:', summary, '|', storage, '| category rows:', catRows);
-    assert.ok(+summary.match(/(\d+)/)[1] >= ESSAYS.length + 2 && catRows > 5);
+    await page.waitForFunction(() => /\d/.test(document.getElementById('savedSummary').textContent), null, {timeout: 10000});
+    const saved = await page.locator('#savedSummary').innerText();
+    console.log('offline /offline/:', saved, '|', await page.locator('#storage').innerText());
+    assert.ok(+saved.match(/(\d+)/)[1] >= ESSAYS.length + 2);
     // An unsaved page shows the fallback.
     await page.goto(BASE + UNVISITED, {waitUntil: 'load'});
     await page.waitForSelector('#missing:not([hidden])', {timeout: 5000});

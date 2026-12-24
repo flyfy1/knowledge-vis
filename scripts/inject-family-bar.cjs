@@ -14,7 +14,7 @@ const path = require('node:path');
 const {omitted} = require('./lib/publish-omit.cjs');
 const UI = '/vendor/integ-ui-0.8.2/';
 // Bump when family-bar.js or family-bar.css change (Cloudflare caches JS/CSS for 4 h, HTML not at all).
-const VERSION = 'fb-a9ed4325ef';
+const VERSION = 'fb-ae80713c18';
 const HEAD_START = '<!-- family-bar -->', HEAD_END = '<!-- /family-bar -->';
 const BODY_START = '<!-- family-bar-el -->', BODY_END = '<!-- /family-bar-el -->';
 const HEAD = HEAD_START + '\n<link rel="stylesheet" href="' + UI + 'styles.css">\n<link rel="stylesheet" href="/family-bar.css?v=' + VERSION + '">\n' +

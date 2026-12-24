@@ -38,6 +38,8 @@ none: none
 kicker: Technology · Water supply · A hands-on essay
 :::
 
+**An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#nodoc .note}
+
 You turn the tap and water comes.<br>Who made it clean, and who pushes it? {.sub}
 
 **Tap water usually comes from a river, a reservoir or a well. A treatment plant makes the dirt clump, lets it settle, filters the rest through sand and disinfects the water. Pumps then send it into the pipes, and a water tower or a high reservoir holds some of it up in the air, so that gravity keeps the pressure on and water climbs to your floor by itself.** Is it safe to drink? That depends on two stretches. From the plant to your street, national standards and the utility are in charge, and there are test reports you can read. Inside the building, the pipes and tanks are different in every house. In the Netherlands people usually drink it straight; in China most families boil it first. Chapters 1 to 4 show how water is cleaned, chapter 5 explains the smell of chlorine, chapters 6 and 7 cover towers, pumps and pipes, chapter 8 looks at what can go wrong between the plant and the tap, chapter 9 answers the safety question, chapter 10 visits the frontier, and chapter 11 helps when your water is cloudy, brown or smelly. {.lead}
@@ -503,7 +505,7 @@ What happened in Flint, Michigan, is set out in a 2018 report by the EPA’s ins
 
 **Try it once.** Ten metres of pipe from the street to your kitchen, 15 mm wide inside, holds {=ch8.litres} litres. At 6 litres a minute it is replaced in about {=ch8.sec} seconds. That is the water that stood in your pipe overnight.
 
-So before the first glass in the morning, or after a few days away, letting the cold tap run for a moment is a cheap habit. Use the water to mop the floor or water the plants. The EPA also advises flushing, but says the time depends on your service pipe, so ask your utility. If you do have lead pipes, flushing is a stopgap. Replacing them is the cure.
+So before the first glass in the morning, or after a few days away, letting the cold tap run for a moment is a cheap habit. Use the water to mop the floor or water the plants. The EPA also advises flushing, but says the time depends on your service pipe, so ask your utility. If you do have lead pipes, flushing is a stopgap. Replacing them is the cure. Use only water from the cold tap for drinking, cooking and baby formula; boiling does not remove lead. If someone at home is pregnant or a baby drinks formula, ask your utility or health department first, and until then use bottled water or a filter certified to remove lead: lead does most harm to unborn babies and young children.
 
 ### What about the tank in the building? {#h.tank2 .sub3}
 

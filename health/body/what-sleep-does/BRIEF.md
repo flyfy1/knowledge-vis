@@ -132,3 +132,10 @@ Registered as health/body, stage senior. All 8 proposed edges added after checki
 that "brain" / 脑 still open how-the-brain-divides-its-work; "dream" / 梦 became search names of rem-vs-deep-sleep. Back-links added on why-we-forget
 (ch1), how-to-read-a-medical-study (ch2), bayes-diagnostics (step 3), what-stress-does (ch4), how-habits-form (ch8) and markov-chains (step 3).
 health/body/why-we-age #q5 was corrected with the wording above, a link to #ch9 and the two sources; see the note in its BRIEF.md.
+
+## Safety reading, 2026-12-24
+
+No doctor has reviewed this page. The first screen now says so in both languages (key `hero.nodoc`, the same sentence on every medical page).
+- Emergency numbers: 911, 999, 112 (digital-strategy.ec.europa.eu/en/policies/112, updated 23 November 2026), 120. All opened on 2026-12-24.
+- Crisis lines: 12356 (news.cn, 8 May 2025: in use in all 31 provinces since 1 May 2025; beijing.gov.cn, 26 December 2024: at least 18 hours a day; no later national statement of the hours was found), 988 by call or text (nimh.nih.gov/health/find-help), 116 123 at any hour (samaritans.org) and 111 (nhs.uk, help for suicidal thoughts).
+- Chapter 11: danger to life now comes first, then the crisis lines. The sleep apnoea signs are credited to the NHS in Chinese too.
