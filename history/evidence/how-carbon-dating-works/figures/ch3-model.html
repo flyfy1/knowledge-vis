@@ -1,0 +1,18 @@
+<figure class="lab" id="lab3">
+  <h3 data-i18n="ch3.model.title"></h3>
+  <p class="how" data-i18n="ch3.model.how"></p>
+  <div class="seg" role="radiogroup" data-i18n-aria="ch3.how.lbl"><span class="lbl" data-i18n="ch3.how.lbl"></span><label><input type="radio" name="c3h" value="atoms" checked><span data-i18n="ch3.how.atoms"></span></label><label><input type="radio" name="c3h" value="decay"><span data-i18n="ch3.how.decay"></span></label></div>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch3.ctl.t"></span><input type="range" id="c3T" min="0" max="60000" step="100" value="5000"><output id="c3To" for="c3T"></output></label>
+    <label class="rng"><span data-i18n="ch3.ctl.mg"></span><input type="range" id="c3M" min="-1" max="4" step="0.1" value="0"><output id="c3Mo" for="c3M"></output></label>
+  </div>
+  <div class="btns"><button type="button" class="btn" id="c3New" data-i18n="ch3.btn.again"></button></div>
+  <canvas class="cv map" id="c3Cv" role="img" data-i18n-aria="ch3.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch3.read.left"></span><b id="c3L" class="c"></b></div>
+    <div><span data-i18n="ch3.read.seen"></span><b id="c3N" class="c"></b></div>
+    <div><span data-i18n="ch3.read.libby"></span><b id="c3A" class="g"></b></div>
+    <div><span data-i18n="ch3.read.now"></span><b id="c3B" class="n"></b></div>
+  </div>
+  <p class="say" id="c3Say" aria-live="polite"></p>
+</figure>

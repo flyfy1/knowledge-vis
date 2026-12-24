@@ -1,0 +1,146 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-many-languages-are-there",
+ "refs": [
+  {
+   "from": "ch1.limit",
+   "to": "do-animals-have-language",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "how-languages-change",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch5.p1",
+   "to": "how-languages-change",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch5.p1",
+   "to": "how-languages-change",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "how-a-reactor-stays-critical",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "why-farming-began",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "how-lost-scripts-are-read",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "how-languages-change",
+   "anchor": null
+  },
+  {
+   "from": "ch7.p4",
+   "to": "how-languages-change",
+   "anchor": null
+  },
+  {
+   "from": "ch8.p5",
+   "to": "how-a-home-language-gets-lost",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "how-a-home-language-gets-lost",
+   "anchor": "ch9"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "why-farming-began",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-a-home-language-gets-lost",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-languages-change",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "do-animals-have-language",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-words-do-most-of-the-work",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-lost-scripts-are-read",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "why-learning-a-language-is-hard"
+ ],
+ "bindings": [
+  "g.sign",
+  "o.gap",
+  "o.dis",
+  "c.vu",
+  "c.pg",
+  "l.trop",
+  "v.dbl",
+  "b.mean",
+  "b.gone",
+  "b.top",
+  "f.n",
+  "f.single",
+  "f.top",
+  "s.small",
+  "h.other",
+  "x.elcat",
+  "x.simons",
+  "x.slogan",
+  "a.asr"
+ ]
+}

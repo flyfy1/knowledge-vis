@@ -284,7 +284,7 @@ With all three feedbacks set at AR6’s central values, f = 0.64, and the warmin
 
 The most uncertain part is clouds. AR6 gives a “likely” range for cloud feedback (at least a two-in-three probability) of 0.12–0.72 W/m²/K; dragging through that range, sensitivity changes from 2.69 K to 4.57 K. The “very likely” range (at least a nine-in-ten probability) is −0.10–0.94, and sensitivity then changes from 2.34 K to 6.14 K <span class="tag mo">Model</span>. A feedback that is a little uncertain turns into several degrees in the result. The next chapter looks at this more closely. {#ch5.p4}
 
-This is a linear feedback analysis: each feedback is treated as a fixed number, unrelated to the others. AR6 points out that as the Earth warms, the net feedback tends to weaken and sensitivity grows accordingly; and for the same forcing, a different pattern of sea surface temperature gives different feedbacks. Slow feedbacks, such as ice sheets and vegetation, which take centuries or longer to appear, are not included here either. {#ch5.limit .take}
+This is a linear feedback analysis: each feedback is treated as a fixed number, unrelated to the others. AR6 points out that as the Earth warms, the net feedback tends to weaken and sensitivity grows accordingly; and for the same forcing, a different pattern of sea surface temperature gives different feedbacks. Slow feedbacks, such as ice sheets and vegetation, which take centuries or longer to appear, are not included here either. For how an ice sheet feeds its own growth, one of these slow feedbacks, see [[what-causes-ice-ages#ch5|What Caused the Ice Ages?, chapter 5]]. {#ch5.limit .take}
 :::
 
 ::: strings
@@ -426,7 +426,7 @@ With these three questions in hand, you can now work out for yourself: {#ch8.p2}
 - Why estimates of warming from doubling CO₂ range from 2 ℃ to 5 ℃, and why the range stretches further toward the high end. {#ch8.c3}
 - Why, after CO₂ concentration stops rising, the temperature in the one-pot model keeps climbing for a while. {#ch8.c4}
 
-What these models leave out matters just as much. They do not predict what will happen in a given year or place, they do not deal with gases and aerosols other than CO₂, and they do not discuss what to do. Regional changes, extreme weather and sea level need to be answered with full climate models and observations. {#ch8.p3}
+What these models leave out matters just as much. They do not predict what will happen in a given year or place, they do not deal with gases and aerosols other than CO₂, and they do not discuss what to do. Regional changes, extreme weather and sea level need to be answered with full climate models and observations. For whether warming makes hurricanes stronger, see [[how-hurricanes-form#ch10|How Do Hurricanes Form?, chapter 10]]. {#ch8.p3}
 
 In one line: the Earth’s temperature settles where *energy in and out are equal*; CO₂ makes the Earth shed heat from *higher, colder* places, and each *doubling* blocks one more share; *feedbacks* amplify that share by about 2.8 times; and the *ocean* decides how long it takes. {#ch8.sum .sum tag=div}
 

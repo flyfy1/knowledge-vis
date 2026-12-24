@@ -105,6 +105,33 @@
    ]
   },
   {
+   "from": "why-bicycles-stay-upright",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-trains-stay-on-track",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "step4"
+    }
+   ]
+  },
+  {
+   "from": "why-ships-float",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "why-bridges-stand",
    "links": [
     {
@@ -137,6 +164,15 @@
     {
      "from": "step5",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "why-things-keep-spinning",
+   "links": [
+    {
+     "from": "ch9",
+     "to": null
     }
    ]
   },

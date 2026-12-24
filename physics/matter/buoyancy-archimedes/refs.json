@@ -13,6 +13,16 @@
    "anchor": "step7"
   },
   {
+   "from": "s4e",
+   "to": "why-ships-float",
+   "anchor": "ch1"
+  },
+  {
+   "from": "s4e",
+   "to": "why-ships-float",
+   "anchor": "ch3"
+  },
+  {
    "from": "x7p8",
    "to": "why-the-planet-warms",
    "anchor": null
@@ -37,6 +47,19 @@
     },
     {
      "from": "ch7",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "why-ships-float",
+   "links": [
+    {
+     "from": null,
+     "to": "step1"
+    },
+    {
+     "from": "ch1",
      "to": "step1"
     }
    ]

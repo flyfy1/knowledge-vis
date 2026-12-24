@@ -1,0 +1,46 @@
+{
+  "slug": "why-concrete-hardens",
+  "kind": "essay",
+  "category": "engineering",
+  "subtopic": "materials",
+  "stage": "senior",
+  "status": "live",
+  "path": "engineering/materials/why-concrete-hardens/",
+  "tags": [
+    { "zh": "混凝土", "en": "Concrete" },
+    { "zh": "材料", "en": "Materials" },
+    { "zh": "结构工程", "en": "Structural Engineering" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "category": "engineering",
+  "subtopic": "materials",
+  "stage": "senior",
+  "path": "engineering/materials/why-concrete-hardens/",
+  "tags": [
+    { "zh": "混凝土", "en": "Concrete" },
+    { "zh": "材料", "en": "Materials" },
+    { "zh": "结构工程", "en": "Structural Engineering" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-24",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；事实和数字在写作时打开来源核对，记录在 BRIEF.md；模型数字由页面代码算出并有测试钉住。没有经过结构工程师或材料专家审阅。",
+    "en": "Written by Claude Code (claude-opus-5-6). Sources for the facts and figures were opened while writing and are logged in BRIEF.md; every model number comes from the page's own code and is pinned by tests. Not reviewed by a structural engineer or a materials scientist."
+  },
+  "dynamicKeys": {
+    "u": ["pct", "deg", "jg", "mpa", "times", "mil", "yr", "mm", "kg"],
+    "ch4.say": ["start", "mid", "done", "open", "full", "exact"],
+    "ch5.wet": ["one", "n"],
+    "ch5.say": ["ref", "cold", "hot", "stop", "near"],
+    "ch6.say": ["whole", "snap", "thin", "cracked", "yield", "over"],
+    "ch7.say": ["none", "wild", "some", "held"],
+    "ch8.say": ["zero", "few", "part", "most"],
+    "ch10.say": ["plain", "nofire", "less", "catch"]
+  },
+  "generators": [
+    { "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }
+  ]
+}

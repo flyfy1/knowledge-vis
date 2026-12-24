@@ -33,6 +33,11 @@
    "anchor": null
   },
   {
+   "from": "ch1.limit",
+   "to": "why-concrete-hardens",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch2.p1",
    "to": "counting-permutations",
    "anchor": "step3"
@@ -138,6 +143,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch8.limit",
+   "to": "how-cells-make-energy",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch10.p2",
    "to": "why-atoms-stick-together",
    "anchor": "ch7"
@@ -153,12 +163,26 @@
    "anchor": "ch9"
   },
   {
+   "from": "ch10.limit",
+   "to": "why-oil-and-water-dont-mix",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch11.p2",
    "to": "carbon-cycle",
    "anchor": "step2"
   }
  ],
  "backlinks": [
+  {
+   "from": "how-cells-make-energy",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch8"
+    }
+   ]
+  },
   {
    "from": "why-atoms-stick-together",
    "links": [
@@ -191,6 +215,33 @@
     {
      "from": "step7",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-concrete-hardens",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-chocolate-turns-white",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "why-oil-and-water-dont-mix",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch10"
     }
    ]
   },

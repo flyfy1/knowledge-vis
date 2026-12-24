@@ -175,7 +175,7 @@ x4t1r6b: "一般各不相同（没有交换时两两相同）"
 x4t1r6c: "彼此相同，也和原来的细胞相同"
 :::
 
-对比来自<a class="xlink" href="https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis" rel="noopener">OpenStax</a>。在上面的动画里切到「对照：有丝分裂」，可以看到它的染色体数最后又回到 6 条。细胞里还有哪些结构，见[[cell-structure|细胞结构]]。 {#x4p2 .explain}
+对比来自<a class="xlink" href="https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis" rel="noopener">OpenStax</a>。在上面的动画里切到「对照：有丝分裂」，可以看到它的染色体数最后又回到 6 条。细胞里还有哪些结构，见[[cell-structure|细胞结构]]。有丝分裂每一步在解决什么问题，见[[how-cells-divide#ch6|《有丝分裂的过程》第 6 章]]。 {#x4p2 .explain}
 
 ## 自由组合（独立分配）：一个人能产生多少种配子？ {#step2 h2=h2t pre=1}
 
@@ -336,7 +336,7 @@ k8: "常见问题"
 
 为什么高龄孕妇更容易怀上染色体异常的胎儿？ {#x8h7 .sub tag=h3 i18n=text}
 
-卵母细胞在前期 I 停留几十年，年龄越大，染色体分错的机会越高，过了 35 岁上升得更快（<a class="xlink" href="https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders" rel="noopener">OpenStax</a>）。具体风险和产前筛查请咨询医生。 {#x8p8 .explain}
+卵母细胞在前期 I 停留几十年，年龄越大，染色体分错的机会越高，过了 35 岁上升得更快（<a class="xlink" href="https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders" rel="noopener">OpenStax</a>）。具体风险和产前筛查请咨询医生。等了几十年的染色体为什么更容易分错，见[[how-cells-divide#ch9|《有丝分裂的过程》第 9 章]]。 {#x8p8 .explain}
 
 减数分裂会产生新的基因吗？ {#x8h9 .sub tag=h3 i18n=text}
 

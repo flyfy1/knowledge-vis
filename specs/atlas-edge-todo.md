@@ -379,6 +379,10 @@ anchor; a link to the page top has no anchor).
 
 - `fourier#step5` → `frequency-response#step0`: fourier, spectrum → freqresp
 
+## 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls → 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink?
+
+- `inverted-pendulum#step1` → `why-ships-float#ch3`: ? → metacentric-height
+
 ## 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls → 冲激与 LTI · 给系统一巴掌 / Impulse & LTI · Slap the System
 
 - `inverted-pendulum#step2` → `lti-systems#step2`: feedback → impulse
@@ -640,6 +644,10 @@ anchor; a link to the page top has no anchor).
 
 - `equation-scale#step6` → `linear-functions#step2`: ? → slope
 
+## 质量守恒定律：内容、原因、计算与敞口实验 / Law of Conservation of Mass: Definition, Examples and Math → 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack?
+
+- `mass-conservation#step4` → `why-concrete-hardens#ch8`: ? → concrete-carbonation-corrosion
+
 ## 质量守恒定律：内容、原因、计算与敞口实验 / Law of Conservation of Mass: Definition, Examples and Math → 浮力与阿基米德原理：公式、算例与浮沉条件 / Buoyancy and Archimedes’ Principle: Formula and Examples
 
 - `mass-conservation#step7` → `buoyancy-archimedes`
@@ -651,6 +659,10 @@ anchor; a link to the page top has no anchor).
 ## 质量守恒定律：内容、原因、计算与敞口实验 / Law of Conservation of Mass: Definition, Examples and Math → 燃烧三要素（火三角）：可燃物、氧气、温度与灭火原理 / The Fire Triangle: Fuel, Oxygen, Heat, and How to Break It
 
 - `mass-conservation#step5` → `combustion-triangle#step1`
+
+## 细胞 · 生命的最小单位间 / The Cell · Life's Smallest Workshop → 细胞呼吸：食物是怎么变成 ATP 的 / Cellular Respiration Explained: How Cells Turn Food into ATP
+
+- `cell-structure#step2` → `how-cells-make-energy#ch6`: ? → atp-synthase-rotary-motor
 
 ## 细胞 · 生命的最小单位间 / The Cell · Life's Smallest Workshop → 粒子与物态 · 热闹程度即温度 / Particles & States · Temperature Is How Wildly They Move
 
@@ -743,6 +755,10 @@ anchor; a link to the page top has no anchor).
 ## 开普勒三定律：椭圆轨道、面积、周期公式与算例 / Kepler Orbits: Kepler’s Three Laws with Worked Examples → 黑体辐射：普朗克定律、维恩位移定律与辐射曲线 / Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve
 
 - `kepler-orbits#step6` → `blackbody-radiation#step2`
+
+## 板块构造 · 三种边界与证据 / Plate Tectonics · Boundaries, Causes and Evidence → 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain
+
+- `plate-tectonics#step3` → `how-radar-works#ch8`: ? → insar-ground-motion
 
 ## 板块构造 · 三种边界与证据 / Plate Tectonics · Boundaries, Causes and Evidence → 密度是什么？公式、单位换算与常见物质密度表 / Density: Formula, Units, Table and How to Calculate It
 
@@ -845,6 +861,10 @@ anchor; a link to the page top has no anchor).
 - `density#step3` → `buoyancy-archimedes#step3`
 - `density#step8` → `buoyancy-archimedes#step4`
 - `density#step5` → `buoyancy-archimedes#step3`
+
+## 密度是什么？公式、单位换算与常见物质密度表 / Density: Formula, Units, Table and How to Calculate It → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
+
+- `density#step3` → `why-oil-and-water-dont-mix#ch2`: ? → hydrophobic-hydration-cost
 
 ## 密度是什么？公式、单位换算与常见物质密度表 / Density: Formula, Units, Table and How to Calculate It → 分子与原子 / Atoms and Molecules
 
@@ -1185,6 +1205,10 @@ anchor; a link to the page top has no anchor).
 
 - `embeddings#step5` → `linear-transform#step1`
 
+## 浮与沉 · 排开的水托住了谁 / Float & Sink · What the Displaced Water Holds Up → 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink?
+
+- `float-sink#step1` → `why-ships-float#ch2`: float-sink → displacement-draught
+
 ## 浮与沉 · 排开的水托住了谁 / Float & Sink · What the Displaced Water Holds Up → 杠杆与滑轮 · 支点挪一挪，省力见分晓 / Levers & Pulleys · Move the Fulcrum, Feel the Trade
 
 - `float-sink#step5` → `lever-pulley#step0`
@@ -1377,6 +1401,10 @@ anchor; a link to the page top has no anchor).
 
 - `atmospheric-circulation#step2` → `day-night-rotation#step4`: atmospheric-circulation → ?
 
+## 大气环流与季风 · 风从哪里来 / Atmospheric Circulation & Monsoons · Where Winds Come From → 台风是怎么形成的，和飓风有什么区别 / How Do Hurricanes Form? Hurricane vs Typhoon vs Cyclone
+
+- `atmospheric-circulation#step2` → `how-hurricanes-form#ch4`: atmospheric-circulation → eyewall-angular-momentum
+
 ## 大气环流与季风 · 风从哪里来 / Atmospheric Circulation & Monsoons · Where Winds Come From → 经度和纬度：怎么读、怎么写，一度有多少千米 / Latitude and Longitude: How to Read and Write Coordinates
 
 - `atmospheric-circulation#step5` → `latitude-longitude#step0`
@@ -1511,6 +1539,10 @@ anchor; a link to the page top has no anchor).
 
 - `gravity-orbits#step5` → `cosmology-expansion#step0`
 
+## 假设检验与 p 值 · 法庭模型判硬币冤不冤 / Hypothesis Testing & p-Values · A Courtroom for a Coin → 量子纠缠是什么意思：两个粒子是不是事先商量好的 / Quantum Entanglement Explained: Did the Two Particles Agree in Advance?
+
+- `hypothesis-testing#step0` → `what-entanglement-is#ch7`: hypothesis-testing → bell-test-loopholes
+
 ## 假设检验与 p 值 · 法庭模型判硬币冤不冤 / Hypothesis Testing & p-Values · A Courtroom for a Coin → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
 
 - `hypothesis-testing#step5` → `binomial-normal#step0`
@@ -1526,6 +1558,10 @@ anchor; a link to the page top has no anchor).
 ## 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger → v-t 图像怎么看？斜率是加速度，面积是位移 / Velocity–Time Graph: Slope, Area, Distance and Examples
 
 - `mechanical-energy#step5` → `velocity-vt#step3`
+
+## 牛顿运动定律 · F = ma 是调出来的 / Newton’s Laws of Motion · F = ma, Tuned by Hand → 电梯会突然坠落吗？ / Can an Elevator Fall?
+
+- `newton-laws#step5` → `how-elevators-work#ch6`
 
 ## 牛顿法求根 · 沿切线一刀跳向零点 / Newton’s Method · Leap to the Root Along a Tangent → 梯度下降 · 摸黑下山 / Gradient Descent · Feeling Your Way Downhill
 
@@ -1564,6 +1600,10 @@ anchor; a link to the page top has no anchor).
 
 - `prisoners-dilemma#step5` → `logistic-growth#step2`: ? → logistic-growth
 
+## 抛体与圆周 · 一直在掉，但总掉不到地上 / Projectiles & Circular Motion · Always Falling, Never Landing → 自行车为什么骑起来不会倒：平衡、转弯、变速和刹车 / How Do Bicycles Stay Upright, and How Do Gears Work?
+
+- `projectile-circular#step3` → `why-bicycles-stay-upright#ch4`: ? → countersteering
+
 ## 抛体与圆周 · 一直在掉，但总掉不到地上 / Projectiles & Circular Motion · Always Falling, Never Landing → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
 
 - `projectile-circular#step5` → `seasons-orbit#step0`
@@ -1598,6 +1638,10 @@ anchor; a link to the page top has no anchor).
 - `relativity#step4` → `doppler-effect#step1`
 - `relativity#step7` → `doppler-effect#step1`
 
+## 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually → 量子纠缠是什么意思：两个粒子是不是事先商量好的 / Quantum Entanglement Explained: Did the Two Particles Agree in Advance?
+
+- `relativity#step4` → `what-entanglement-is#ch8`
+
 ## 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually → 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger
 
 - `relativity#step5` → `mechanical-energy#step5`
@@ -1626,6 +1670,14 @@ anchor; a link to the page top has no anchor).
 ## RSA 公钥加密 · 乘起来容易，拆开来难 / RSA Public-Key Encryption · Easy to Multiply, Hard to Split → 除法与余数 · 分不完的那一点 / Division & Remainders · What Is Left Over
 
 - `rsa-encryption#step5` → `division-remainder#step3`
+
+## 地震波：P 波、S 波、面波（L 波）和地核影区 / Seismic Waves: P, S and L Waves, and What They Reveal → 高楼怎么抗震？ / How Do Buildings Withstand Earthquakes?
+
+- `seismic-waves#step5` → `how-buildings-survive-earthquakes#ch1`
+
+## 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains → 芝诺悖论错在哪里，忒修斯之船还是原来那艘吗 / Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained
+
+- `sequences-series#step3` → `why-achilles-catches-the-tortoise#ch2`: ? → zeno-dichotomy-achilles
 
 ## 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains → 找规律：怎样找出规律、算出第 n 个（图解和例题） / Number Patterns: How to Find the Rule and the nth Term
 
@@ -1661,6 +1713,10 @@ anchor; a link to the page top has no anchor).
 ## 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness → X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body
 
 - `sound-waves#step1` → `how-we-see-inside-the-body`: sound-waves → ?
+
+## 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness → 乐器发声原理：琴弦、笛子和鼓怎么发出声音 / How Do Instruments Make Sound? Strings, Pipes and Drums
+
+- `sound-waves#step3` → `how-instruments-make-sound#ch9`: ? → attack-transient-recognition
 
 ## 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness → 驻波：形成、波节与波腹、公式和常见例子 / Standing Waves: Nodes, Antinodes, Equations and Examples
 
@@ -1756,6 +1812,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-film-editing-works#ch10` → `what-switching-tasks-costs#ch8`: film-editing-frontier → media-multitasking-evidence
 
+## 乐器发声原理：琴弦、笛子和鼓怎么发出声音 / How Do Instruments Make Sound? Strings, Pipes and Drums → 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move
+
+- `how-instruments-make-sound#ch8` → `why-rhythm-moves-us`: drum-membrane-modes → ?
+
 ## 为什么有些音放在一起好听 / Why Some Notes Sound Good Together → 采样定理与混叠：奈奎斯特频率、算例与频谱图解 / Nyquist Sampling Theorem and Aliasing, with Examples
 
 - `why-notes-sound-good-together` → `sampling#step3`: ? → sampling
@@ -1813,6 +1873,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-rhythm-moves-us#ch9` → `how-to-read-a-medical-study`
 
+## 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move → 乐器发声原理：琴弦、笛子和鼓怎么发出声音 / How Do Instruments Make Sound? Strings, Pipes and Drums
+
+- `why-rhythm-moves-us#ch10` → `how-instruments-make-sound#ch8`: metre-across-cultures → drum-membrane-modes
+
 ## 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture? → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
 - `how-a-camera-makes-a-picture#ch2` → `reflection-refraction`
@@ -1841,6 +1905,14 @@ anchor; a link to the page top has no anchor).
 
 - `how-perspective-works#ch8` → `why-the-sky-is-blue#ch6`: ? → sky-gradient-horizon-white
 
+## 密铺：哪些图形能铺满地面，为什么只有 17 种花纹 / What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats → 线性变换（线性映射）：矩阵、行列式与算例 / Linear Map (Linear Transformation): Matrix and Examples
+
+- `which-shapes-tile-a-floor#ch5` → `linear-transform#step0`: wallpaper-groups → matrix-transform
+
+## 密铺：哪些图形能铺满地面，为什么只有 17 种花纹 / What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats → 原子为什么会粘在一起 / Why Atoms Stick Together
+
+- `which-shapes-tile-a-floor#ch6` → `why-atoms-stick-together#ch4`: crystallographic-restriction → polar-to-ionic-bond, madelung-lattice-energy
+
 ## 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
 
 - `how-bacteria-beat-antibiotics#ch1` → `exponents-logarithms#step2`: bacterial-cell-vs-virus → exp-log
@@ -1848,6 +1920,10 @@ anchor; a link to the page top has no anchor).
 ## 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
 
 - `how-bacteria-beat-antibiotics#ch1` → `logistic-growth#step2`: bacterial-cell-vs-virus → logistic-growth
+
+## 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works → 细胞是怎么分裂的 / How Cells Divide
+
+- `how-bacteria-beat-antibiotics#ch1` → `how-cells-divide#ch2`: bacterial-cell-vs-virus → cell-cycle-phases
 
 ## 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works → 疫苗是怎么保护人的 / How Vaccines Protect You and the People Around You
 
@@ -1861,9 +1937,70 @@ anchor; a link to the page top has no anchor).
 
 - `how-bacteria-beat-antibiotics#ch11` → `how-the-immune-system-decides#ch7`
 
+## 细胞是怎么分裂的 / How Cells Divide → 桥为什么不塌 / Why Bridges Stand
+
+- `how-cells-divide#ch1` → `why-bridges-stand#ch5`: ? → square-cube-structural-scaling
+
+## 细胞是怎么分裂的 / How Cells Divide → 基因是怎么决定性状的 / How Genes Become Traits
+
+- `how-cells-divide#ch2` → `how-genes-become-traits#ch2`: cell-cycle-phases → cell-differentiation-same-genome
+
+## 细胞是怎么分裂的 / How Cells Divide → 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works
+
+- `how-cells-divide#ch2` → `how-bacteria-beat-antibiotics#ch1`: cell-cycle-phases → bacterial-cell-vs-virus
+
+## 细胞是怎么分裂的 / How Cells Divide → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
+
+- `how-cells-divide#ch6` → `exponents-logarithms#step0`: mitosis-stages → ?
+
+## 细胞是怎么分裂的 / How Cells Divide → 进化是怎么发生的 / How Evolution Works
+
+- `how-cells-divide#ch9` → `how-evolution-works#ch2`: ? → sources-of-genetic-variation
+
+## 细胞是怎么分裂的 / How Cells Divide → 人为什么会变老 / Why We Age
+
+- `how-cells-divide#ch10` → `why-we-age#ch5`: tissue-renewal-balance → ?
+
+## 细胞呼吸：食物是怎么变成 ATP 的 / Cellular Respiration Explained: How Cells Turn Food into ATP → 血液循环 / Blood Circulation
+
+- `how-cells-make-energy#ch1` → `blood-circulation`: cellular-respiration-overview → ?
+
+## 细胞呼吸：食物是怎么变成 ATP 的 / Cellular Respiration Explained: How Cells Turn Food into ATP → 细胞 · 生命的最小单位间 / The Cell · Life's Smallest Workshop
+
+- `how-cells-make-energy#ch1` → `cell-structure#step2`: cellular-respiration-overview → ?
+
+## 细胞呼吸：食物是怎么变成 ATP 的 / Cellular Respiration Explained: How Cells Turn Food into ATP → 发动机和电动机的工作原理：油车和电车差在哪 / How Car Engines and Electric Motors Work: Gas vs Electric
+
+- `how-cells-make-energy#ch2` → `how-an-engine-moves-a-car#ch2`: ? → otto-cycle-compression-ratio
+
+## 细胞呼吸：食物是怎么变成 ATP 的 / Cellular Respiration Explained: How Cells Turn Food into ATP → 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency
+
+- `how-cells-make-energy#ch2` → `carnot-cycle#step4`: ? → carnot-cycle
+
+## 细胞呼吸：食物是怎么变成 ATP 的 / Cellular Respiration Explained: How Cells Turn Food into ATP → 酶：怎样起作用，受什么影响，酶活力单位怎么算 / Enzymes: How They Work, What Affects Them, Enzyme Units
+
+- `how-cells-make-energy#ch2` → `enzymes#step0`
+
+## 细胞呼吸：食物是怎么变成 ATP 的 / Cellular Respiration Explained: How Cells Turn Food into ATP → 体重为什么难减 / Why Weight Is Hard to Lose
+
+- `how-cells-make-energy#ch2` → `why-weight-is-hard-to-lose#ch1`
+- `how-cells-make-energy#ch9` → `why-weight-is-hard-to-lose#ch3`: ? → metabolic-adaptation
+
+## 细胞呼吸：食物是怎么变成 ATP 的 / Cellular Respiration Explained: How Cells Turn Food into ATP → 身体是怎么稳住的 / How the Body Keeps Things Steady
+
+- `how-cells-make-energy#ch9` → `body-in-balance#ch3`: ? → alcohol-zero-order
+
+## 细胞呼吸：食物是怎么变成 ATP 的 / Cellular Respiration Explained: How Cells Turn Food into ATP → 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works
+
+- `how-cells-make-energy#ch10` → `how-bacteria-beat-antibiotics#ch2`: mitochondria-frontier → ?
+
 ## 基因是怎么决定性状的 / How Genes Become Traits → 原子为什么会粘在一起 / Why Atoms Stick Together
 
 - `how-genes-become-traits#ch1` → `why-atoms-stick-together#ch9`: ? → protein-folding-hp
+
+## 基因是怎么决定性状的 / How Genes Become Traits → 细胞是怎么分裂的 / How Cells Divide
+
+- `how-genes-become-traits#ch2` → `how-cells-divide#ch3`: cell-differentiation-same-genome → ?
 
 ## 基因是怎么决定性状的 / How Genes Become Traits → 进化是怎么发生的 / How Evolution Works
 
@@ -1910,6 +2047,10 @@ anchor; a link to the page top has no anchor).
 
 - `what-killed-the-dinosaurs#ch1` → `how-evolution-works#ch6`: ? → common-ancestry-phylogeny
 
+## 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions → 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It?
+
+- `what-killed-the-dinosaurs#ch4` → `how-carbon-dating-works#ch9`: chicxulub-impact → ?
+
 ## 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions → 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets
 
 - `what-killed-the-dinosaurs#ch4` → `how-the-solar-system-formed#ch9`: chicxulub-impact → ?
@@ -1925,6 +2066,14 @@ anchor; a link to the page top has no anchor).
 ## 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions → 能量金字塔 · 为什么顶级捕食者那么少 / The Energy Pyramid · Why Top Predators Are Rare
 
 - `what-killed-the-dinosaurs#ch7` → `energy-pyramid#step1`: ? → energy-pyramid
+
+## 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions → 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes
+
+- `what-killed-the-dinosaurs#ch8` → `why-volcanoes-erupt#ch9`
+
+## 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions → 冰河时期是怎么来的：米兰科维奇循环 / What Caused the Ice Ages? Milankovitch Cycles Explained
+
+- `what-killed-the-dinosaurs#ch9` → `what-causes-ice-ages#ch1`: five-mass-extinctions → ?
 
 ## 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions → 动量与碰撞 · 速度不是全部 / Momentum & Collisions · Speed Is Not the Whole Story
 
@@ -1950,6 +2099,10 @@ anchor; a link to the page top has no anchor).
 
 - `what-plastic-is#ch11` → `carbon-cycle#step2`: plastics-frontier → carbon-cycle
 
+## 原子为什么会粘在一起 / Why Atoms Stick Together → 密铺：哪些图形能铺满地面，为什么只有 17 种花纹 / What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats
+
+- `why-atoms-stick-together#ch4` → `which-shapes-tile-a-floor#ch6`: polar-to-ionic-bond, madelung-lattice-energy → crystallographic-restriction
+
 ## 原子为什么会粘在一起 / Why Atoms Stick Together → 同分异构体：定义、类型、判断方法与数目（附例题） / Isomers: Definition, Types, Examples and How to Count
 
 - `why-atoms-stick-together#ch8` → `isomers`: structure-determines-properties, polymer-entropic-spring → ?
@@ -1972,6 +2125,10 @@ anchor; a link to the page top has no anchor).
 
 - `which-way-reactions-go` → `electrochemistry`
 - `which-way-reactions-go#ch8` → `electrochemistry`: coupled-reactions-ellingham → ?
+
+## 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far → 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack?
+
+- `which-way-reactions-go#ch1` → `why-concrete-hardens#ch2`: spontaneity-total-entropy → ?
 
 ## 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
 
@@ -2034,6 +2191,10 @@ anchor; a link to the page top has no anchor).
 ## 孩子是怎么学会说话的 / How Children Learn to Talk → 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do
 
 - `how-children-learn-to-talk` → `why-children-melt-down`
+
+## 孩子是怎么学会说话的 / How Children Learn to Talk → 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say
+
+- `how-children-learn-to-talk#ch1` → `do-animals-have-language#ch9`: statistical-word-segmentation → recursion-in-language
 
 ## 孩子是怎么学会说话的 / How Children Learn to Talk → 孩子的画为什么是那个样子？ / Why Do Children Draw That Way?
 
@@ -2716,6 +2877,10 @@ anchor; a link to the page top has no anchor).
 - `how-web-login-works` → `how-chromium-renders-a-web-page`
 - `how-web-login-works#ch11` → `how-chromium-renders-a-web-page`
 
+## 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight → 量子纠缠是什么意思：两个粒子是不是事先商量好的 / Quantum Entanglement Explained: Did the Two Particles Agree in Advance?
+
+- `a-secret-in-public#ch9` → `what-entanglement-is#ch10`: lattices-lwe-ml-kem → entanglement-uses
+
 ## 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight → 量子基础 · 可能性先于结果 / Quantum Basics · Possibility Before Outcome
 
 - `a-secret-in-public#ch11` → `quantum-basics`
@@ -2898,6 +3063,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-calendars-keep-time#ch5` → `how-religions-spread#ch2`: islamic-lunar-calendar → ?
 
+## 农历是怎么算的：闰年、闰月和二十四节气 / Why Do We Have Leap Years? How Solar and Lunar Calendars Work → 冰河时期是怎么来的：米兰科维奇循环 / What Caused the Ice Ages? Milankovitch Cycles Explained
+
+- `how-calendars-keep-time#ch8` → `what-causes-ice-ages#ch3`: twenty-four-solar-terms → milankovitch-orbital-cycles
+
 ## 农历是怎么算的：闰年、闰月和二十四节气 / Why Do We Have Leap Years? How Solar and Lunar Calendars Work → 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day?
 
 - `how-calendars-keep-time#ch10` → `what-causes-tides#ch9`: calendar-frontier → ?
@@ -2958,6 +3127,10 @@ anchor; a link to the page top has no anchor).
 
 - `what-causes-tides#ch9` → `how-the-solar-system-formed#ch7`: ? → giant-impact-moon
 
+## 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day? → 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained
+
+- `what-causes-tides#ch9` → `why-things-keep-spinning#ch10`
+
 ## 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy → 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience
 
 - `what-dark-matter-is#ch1` → `how-science-decides#ch3`: ? → auxiliary-hypotheses-duhem
@@ -2984,6 +3157,47 @@ anchor; a link to the page top has no anchor).
 
 - `what-dark-matter-is#ch12` → `how-the-solar-system-formed`
 
+## 费米悖论：宇宙这么大，外星人在哪里 / The Fermi Paradox Explained: The Drake Equation and Where Everybody Is → 时间旅行可能吗：祖父悖论怎么破解 / Is Time Travel Possible? The Grandfather Paradox Explained
+
+- `where-is-everybody#ch1` → `is-time-travel-possible#ch5`: ? → chronology-protection
+
+## 费米悖论：宇宙这么大，外星人在哪里 / The Fermi Paradox Explained: The Drake Equation and Where Everybody Is → 恒星的一生 / The Life Cycle of a Star: How Stars Live and Die
+
+- `where-is-everybody#ch3` → `how-stars-live-and-die#ch3`: ? → main-sequence-lifetime
+
+## 费米悖论：宇宙这么大，外星人在哪里 / The Fermi Paradox Explained: The Drake Equation and Where Everybody Is → 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience
+
+- `where-is-everybody#ch9` → `how-science-decides#ch4`
+- `where-is-everybody#ch11` → `how-science-decides#ch11`
+
+## 台风是怎么形成的，和飓风有什么区别 / How Do Hurricanes Form? Hurricane vs Typhoon vs Cyclone → 闪电是怎么形成的？雷声又是怎么来的 / How Does Lightning Form, and What Causes Thunder?
+
+- `how-hurricanes-form#ch2` → `how-lightning-forms#ch1`: tropical-cyclone-ingredients → thundercloud-charging
+
+## 台风是怎么形成的，和飓风有什么区别 / How Do Hurricanes Form? Hurricane vs Typhoon vs Cyclone → 大气环流与季风 · 风从哪里来 / Atmospheric Circulation & Monsoons · Where Winds Come From
+
+- `how-hurricanes-form#ch4` → `atmospheric-circulation#step2`: eyewall-angular-momentum → atmospheric-circulation
+
+## 台风是怎么形成的，和飓风有什么区别 / How Do Hurricanes Form? Hurricane vs Typhoon vs Cyclone → 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ
+
+- `how-hurricanes-form#ch7` → `how-ocean-currents-work#ch1`: wind-shear-cold-wake → ekman-transport
+
+## 闪电是怎么形成的？雷声又是怎么来的 / How Does Lightning Form, and What Causes Thunder? → 大气环流与季风 · 风从哪里来 / Atmospheric Circulation & Monsoons · Where Winds Come From
+
+- `how-lightning-forms#ch1` → `atmospheric-circulation`: thundercloud-charging → ?
+
+## 闪电是怎么形成的？雷声又是怎么来的 / How Does Lightning Form, and What Causes Thunder? → 台风是怎么形成的，和飓风有什么区别 / How Do Hurricanes Form? Hurricane vs Typhoon vs Cyclone
+
+- `how-lightning-forms#ch1` → `how-hurricanes-form#ch2`: thundercloud-charging → tropical-cyclone-ingredients
+
+## 闪电是怎么形成的？雷声又是怎么来的 / How Does Lightning Form, and What Causes Thunder? → Mandelbrot 分形 · 无限放大 / The Mandelbrot Set · Zoom Without End
+
+- `how-lightning-forms#ch2` → `mandelbrot`
+
+## 闪电是怎么形成的？雷声又是怎么来的 / How Does Lightning Form, and What Causes Thunder? → X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body
+
+- `how-lightning-forms#ch10` → `how-we-see-inside-the-body#ch1`: lightning-frontier → xray-attenuation
+
 ## 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ → 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day?
 
 - `how-ocean-currents-work` → `what-causes-tides`
@@ -2993,13 +3207,50 @@ anchor; a link to the page top has no anchor).
 
 - `how-ocean-currents-work#ch2` → `how-fluids-flow#ch10`: ? → turbulence-navier-stokes-frontier
 
+## 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ → 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It?
+
+- `how-ocean-currents-work#ch5` → `how-carbon-dating-works#ch7`: ? → reservoir-effect
+
 ## 天气预报是怎么算出来的 / How Weather Is Forecast → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
 
 - `how-weather-is-forecast#ch3` → `how-fluids-flow#ch10`: numerical-weather-prediction → turbulence-navier-stokes-frontier
 
+## 天气预报是怎么算出来的 / How Weather Is Forecast → 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain
+
+- `how-weather-is-forecast#ch4` → `how-radar-works#ch6`: data-assimilation → radar-rain-rate
+
+## 冰河时期是怎么来的：米兰科维奇循环 / What Caused the Ice Ages? Milankovitch Cycles Explained → 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions
+
+- `what-causes-ice-ages#ch1` → `what-killed-the-dinosaurs#ch9`: ? → five-mass-extinctions
+- `what-causes-ice-ages#ch11` → `what-killed-the-dinosaurs#ch6`: ? → impact-winter
+
+## 冰河时期是怎么来的：米兰科维奇循环 / What Caused the Ice Ages? Milankovitch Cycles Explained → 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming?
+
+- `what-causes-ice-ages#ch1` → `why-farming-began#ch3`
+
+## 冰河时期是怎么来的：米兰科维奇循环 / What Caused the Ice Ages? Milankovitch Cycles Explained → 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age
+
+- `what-causes-ice-ages#ch2` → `how-rocks-form#ch8`: ice-core-sediment-record → radiometric-dating-uranium-lead
+
+## 冰河时期是怎么来的：米兰科维奇循环 / What Caused the Ice Ages? Milankovitch Cycles Explained → 农历是怎么算的：闰年、闰月和二十四节气 / Why Do We Have Leap Years? How Solar and Lunar Calendars Work
+
+- `what-causes-ice-ages#ch3` → `how-calendars-keep-time#ch8`: milankovitch-orbital-cycles → twenty-four-solar-terms
+
+## 冰河时期是怎么来的：米兰科维奇循环 / What Caused the Ice Ages? Milankovitch Cycles Explained → 气候能量账本 · 太阳光如何变成温度 / Climate Energy Ledger · How Sunlight Becomes Temperature
+
+- `what-causes-ice-ages#ch5` → `climate-energy#step1`
+
+## 冰河时期是怎么来的：米兰科维奇循环 / What Caused the Ice Ages? Milankovitch Cycles Explained → 气候反馈 · 一笔一笔对上能量账 / Climate Feedback · Balance the Energy Ledger
+
+- `what-causes-ice-ages#ch5` → `climate-feedback#step2`: ? → climate-feedback
+
 ## 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age → 密度是什么？公式、单位换算与常见物质密度表 / Density: Formula, Units, Table and How to Calculate It
 
 - `how-rocks-form#ch3` → `density#step2`: cooling-rate-crystal-size → density
+
+## 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age → 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes
+
+- `how-rocks-form#ch3` → `why-volcanoes-erupt#ch3`: cooling-rate-crystal-size → ?
 
 ## 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age → 碳循环 · 大气里的碳去了哪里 / The Carbon Cycle · Where the Atmosphere’s Carbon Goes
 
@@ -3049,6 +3300,31 @@ anchor; a link to the page top has no anchor).
 ## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 风险池化与保险 · 一万人各摊一点 / Risk Pooling & Insurance · Ten Thousand People Each Chip In
 
 - `what-magnitude-means#ch8` → `risk-pooling#step1`: earthquake-prediction → risk-pooling
+
+## 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes → 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age
+
+- `why-volcanoes-erupt#ch3` → `how-rocks-form#ch3`: ? → cooling-rate-crystal-size
+
+## 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes → 大气环流与季风 · 风从哪里来 / Atmospheric Circulation & Monsoons · Where Winds Come From
+
+- `why-volcanoes-erupt#ch6` → `atmospheric-circulation`
+
+## 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes → 碳循环 · 大气里的碳去了哪里 / The Carbon Cycle · Where the Atmosphere’s Carbon Goes
+
+- `why-volcanoes-erupt#ch9` → `carbon-cycle`
+
+## 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes → 一点点二氧化碳 · 地球为什么会变暖 / A Little CO₂ · Why the Planet Warms
+
+- `why-volcanoes-erupt#ch9` → `why-the-planet-warms#ch7`: ? → ocean-lag
+
+## 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes → 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions
+
+- `why-volcanoes-erupt#ch9` → `what-killed-the-dinosaurs#ch8`
+- `why-volcanoes-erupt#ch9` → `what-killed-the-dinosaurs#ch9`: ? → five-mass-extinctions
+
+## 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes → 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle
+
+- `why-volcanoes-erupt#ch9` → `why-dynasties-cycle#ch7`
 
 ## 为什么有的国家富 / Why Some Countries Got Rich → 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money
 
@@ -3280,6 +3556,10 @@ anchor; a link to the page top has no anchor).
 - `can-a-country-go-bankrupt#ch4` → `what-makes-prices-rise#ch6`: public-debt-holders-currency → ?
 - `can-a-country-go-bankrupt#ch4` → `what-makes-prices-rise#ch9`: public-debt-holders-currency → hyperinflation-seigniorage
 
+## 国家会破产吗 / Can a Country Go Bankrupt? → 法国大革命的原因：债务、面包和一张选票 / What Caused the French Revolution? Debt, Bread and How Votes Were Counted
+
+- `can-a-country-go-bankrupt#ch5` → `what-caused-the-french-revolution#ch2`: sovereign-default-restructuring → fiscal-crisis-old-regime
+
 ## 国家会破产吗 / Can a Country Go Bankrupt? → 同一批选票，不同的赢家 · 投票规则与公平 / Same Ballots, Different Winner · Voting Rules and Fairness
 
 - `can-a-country-go-bankrupt#ch10` → `same-votes-different-winner#ch3`: ? → median-voter
@@ -3348,6 +3628,18 @@ anchor; a link to the page top has no anchor).
 
 - `why-planes-fly#ch11` → `why-we-choose-badly#ch6`: ? → availability-representativeness
 
+## 电梯会突然坠落吗？ / Can an Elevator Fall? → 牛顿运动定律 · F = ma 是调出来的 / Newton’s Laws of Motion · F = ma, Tuned by Hand
+
+- `how-elevators-work#ch6` → `newton-laws#step5`
+
+## 自行车为什么骑起来不会倒：平衡、转弯、变速和刹车 / How Do Bicycles Stay Upright, and How Do Gears Work? → 抛体与圆周 · 一直在掉，但总掉不到地上 / Projectiles & Circular Motion · Always Falling, Never Landing
+
+- `why-bicycles-stay-upright#ch4` → `projectile-circular#step3`: countersteering → ?
+
+## 自行车为什么骑起来不会倒：平衡、转弯、变速和刹车 / How Do Bicycles Stay Upright, and How Do Gears Work? → 火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮 / How Do Trains Stay on the Track? Wheels, Curves, Rails and Maglev
+
+- `why-bicycles-stay-upright#ch5` → `how-trains-stay-on-track#ch5`: ? → hunting-oscillation
+
 ## 3D 打印是怎么打出来的，又为什么会失败 / How 3D Printing Works, and Why Prints Fail → 气体压强的微观图景 · 撞墙的账本 / The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits
 
 - `why-3d-prints-fail#ch2` → `kinetic-theory#step3`: layer-weld-interdiffusion → ?
@@ -3361,9 +3653,81 @@ anchor; a link to the page top has no anchor).
 
 - `why-3d-prints-fail#ch8` → `step-response`
 
+## 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack? → 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far
+
+- `why-concrete-hardens#ch2` → `which-way-reactions-go#ch1`: ? → spontaneity-total-entropy
+
+## 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack? → 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age
+
+- `why-concrete-hardens#ch2` → `how-rocks-form#ch1`: ? → three-rock-types
+
+## 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack? → 高楼怎么抗震？ / How Do Buildings Withstand Earthquakes?
+
+- `why-concrete-hardens#ch6` → `how-buildings-survive-earthquakes#ch4`: reinforced-concrete-section → ductility-energy-dissipation
+
+## 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack? → 3D 打印是怎么打出来的，又为什么会失败 / How 3D Printing Works, and Why Prints Fail
+
+- `why-concrete-hardens#ch7` → `why-3d-prints-fail#ch4`: ? → thermal-shrinkage-warping
+
+## 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack? → 随机游走与布朗运动 / Random Walks and Brownian Motion
+
+- `why-concrete-hardens#ch8` → `random-walks#ch3`: concrete-carbonation-corrosion → brownian-motion-diffusion
+
+## 火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮 / How Do Trains Stay on the Track? Wheels, Curves, Rails and Maglev → 发动机和电动机的工作原理：油车和电车差在哪 / How Car Engines and Electric Motors Work: Gas vs Electric
+
+- `how-trains-stay-on-track#ch3` → `how-an-engine-moves-a-car#ch4`: ? → gearbox-torque-wheel-force
+
+## 火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮 / How Do Trains Stay on the Track? Wheels, Curves, Rails and Maglev → 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way
+
+- `how-trains-stay-on-track#ch5` → `resonance#step3`: hunting-oscillation → resonance
+
+## 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink? → 压强 / Pressure
+
+- `why-ships-float#ch1` → `pressure#step2`
+
+## 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink? → 桥为什么不塌 / Why Bridges Stand
+
+- `why-ships-float#ch2` → `why-bridges-stand#ch5`: displacement-draught → square-cube-structural-scaling
+
+## 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink? → 浮与沉 · 排开的水托住了谁 / Float & Sink · What the Displaced Water Holds Up
+
+- `why-ships-float#ch2` → `float-sink#step3`: displacement-draught → ?
+
+## 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink? → 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls
+
+- `why-ships-float#ch3` → `inverted-pendulum#step1`: metacentric-height → ?
+
+## 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink? → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
+
+- `why-ships-float#ch11` → `how-fluids-flow#ch9`: ? → boundary-layer-drag
+
+## 高楼怎么抗震？ / How Do Buildings Withstand Earthquakes? → 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack?
+
+- `how-buildings-survive-earthquakes#ch4` → `why-concrete-hardens#ch6`: ductility-energy-dissipation → reinforced-concrete-section
+
+## 高楼怎么抗震？ / How Do Buildings Withstand Earthquakes? → 阶跃响应 · 阻尼比决定冲多远，固有频率决定多快 / Step Response · Damping Sets the Overshoot, Natural Frequency Sets the Speed
+
+- `how-buildings-survive-earthquakes#ch9` → `step-response`: damper-wind-vs-earthquake → ?
+
+## 高楼怎么抗震？ / How Do Buildings Withstand Earthquakes? → 地震波：P 波、S 波、面波（L 波）和地核影区 / Seismic Waves: P, S and L Waves, and What They Reveal
+
+- `how-buildings-survive-earthquakes#ch11` → `seismic-waves`
+
+## 高楼怎么抗震？ / How Do Buildings Withstand Earthquakes? → 板块构造 · 三种边界与证据 / Plate Tectonics · Boundaries, Causes and Evidence
+
+- `how-buildings-survive-earthquakes#ch11` → `plate-tectonics`
+
 ## 桥为什么不塌 / Why Bridges Stand → 牛顿运动定律 · F = ma 是调出来的 / Newton’s Laws of Motion · F = ma, Tuned by Hand
 
 - `why-bridges-stand#ch1` → `newton-laws#step2`: static-equilibrium-truss → newton-laws
+
+## 桥为什么不塌 / Why Bridges Stand → 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained
+
+- `why-bridges-stand#ch2` → `why-things-keep-spinning#ch2`: bending-moment-section → moment-of-inertia
+
+## 桥为什么不塌 / Why Bridges Stand → 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink?
+
+- `why-bridges-stand#ch5` → `why-ships-float#ch2`: square-cube-structural-scaling → displacement-draught
 
 ## 桥为什么不塌 / Why Bridges Stand → 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger
 
@@ -3372,6 +3736,10 @@ anchor; a link to the page top has no anchor).
 ## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor
 
 - `why-browning-tastes-good#ch1` → `how-soy-sauce-gets-its-flavor#ch5`: maillard-vs-caramelisation → soy-sauce-browning
+
+## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → 巧克力为什么会变白 / Why Does Chocolate Turn White?
+
+- `why-browning-tastes-good#ch1` → `why-chocolate-turns-white#ch2`: maillard-vs-caramelisation → ?
 
 ## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → 冰箱和空调是怎么把热「搬」走的 / How a Heat Pump Moves Heat
 
@@ -3396,6 +3764,22 @@ anchor; a link to the page top has no anchor).
 ## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → 酱豆腐为什么好吃 / Why Fermented Tofu Tastes Good
 
 - `why-browning-tastes-good#ch6` → `why-fermented-tofu-tastes-good#ch5`: aroma-window-overcooking → odour-activity-value
+
+## 巧克力为什么会变白 / Why Does Chocolate Turn White? → 为什么煎过烤过的更香 / Why Browned Food Tastes Better
+
+- `why-chocolate-turns-white#ch2` → `why-browning-tastes-good#ch1`: ? → maillard-vs-caramelisation
+
+## 巧克力为什么会变白 / Why Does Chocolate Turn White? → 原子为什么会粘在一起 / Why Atoms Stick Together
+
+- `why-chocolate-turns-white#ch3` → `why-atoms-stick-together#ch7`: cocoa-butter-polymorphs → intermolecular-forces, lennard-jones-md
+
+## 巧克力为什么会变白 / Why Does Chocolate Turn White? → 活化能是什么？定义、能量图与阿伦尼乌斯公式计算 / Activation Energy: Definition, Diagram and Arrhenius Equation
+
+- `why-chocolate-turns-white#ch3` → `activation-energy#step0`: cocoa-butter-polymorphs → ?
+
+## 巧克力为什么会变白 / Why Does Chocolate Turn White? → 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far
+
+- `why-chocolate-turns-white#ch8` → `which-way-reactions-go#ch10`: ? → phase-separation-regular-solution
 
 ## 一块肉要煮多久 / How Long Food Takes to Cook → 气体压强的微观图景 · 撞墙的账本 / The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits
 
@@ -3448,6 +3832,22 @@ anchor; a link to the page top has no anchor).
 
 - `why-cooking-times-vary#ch9` → `exponents-logarithms`: time-temperature-pasteurisation → ?
 
+## 油和水为什么不相溶 / Why Don't Oil and Water Mix? → 密度是什么？公式、单位换算与常见物质密度表 / Density: Formula, Units, Table and How to Calculate It
+
+- `why-oil-and-water-dont-mix#ch1` → `density`: droplet-creaming-coalescence → ?
+
+## 油和水为什么不相溶 / Why Don't Oil and Water Mix? → 溶解与饱和 / Dissolution & Saturation
+
+- `why-oil-and-water-dont-mix#ch2` → `dissolution-saturation#step1`: hydrophobic-hydration-cost → ?
+
+## 油和水为什么不相溶 / Why Don't Oil and Water Mix? → 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
+
+- `why-oil-and-water-dont-mix#ch3` → `frozen-bubble#step1`: emulsion-droplet-surface-area → ?
+
+## 油和水为什么不相溶 / Why Don't Oil and Water Mix? → 一块肉要煮多久 / How Long Food Takes to Cook
+
+- `why-oil-and-water-dont-mix#ch4` → `why-cooking-times-vary#ch3`: emulsifier-film → protein-set-temperatures
+
 ## 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour → 为什么煎过烤过的更香 / Why Browned Food Tastes Better
 
 - `how-coffee-and-tea-extract#ch7` → `why-browning-tastes-good#ch1`: six-tea-types-processing → maillard-vs-caramelisation
@@ -3467,6 +3867,10 @@ anchor; a link to the page top has no anchor).
 ## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 钱能买到多少快乐 / How Much Happiness Money Buys
 
 - `why-spicy-is-not-a-taste#ch8` → `what-makes-people-happy#ch5`: ? → hedonic-adaptation
+
+## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界 / What Was the Columbian Exchange? Crops, Diseases and People After 1492
+
+- `why-spicy-is-not-a-taste#ch8` → `what-the-columbian-exchange-changed#ch2`: ? → columbian-exchange
 
 ## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 
@@ -3581,6 +3985,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-we-age#ch3` → `how-evolution-works#ch3`: antagonistic-pleiotropy → selection-coefficient-fixation
 
+## 人为什么会变老 / Why We Age → 细胞是怎么分裂的 / How Cells Divide
+
+- `why-we-age#ch5` → `how-cells-divide#ch10`: ? → tissue-renewal-balance
+
 ## 人为什么会变老 / Why We Age → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
 
 - `why-we-age#ch11` → `what-sleep-does#ch9`
@@ -3680,6 +4088,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-drugs-work#ch7` → `how-the-immune-system-decides#ch7`: antibiotics-vs-viruses-trials → ?
 
+## 货币的起源：从贝壳、金本位到今天的钱 / The History of Money: From Barter Myth to Gold Standard to Bank Money → 哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界 / What Was the Columbian Exchange? Crops, Diseases and People After 1492
+
+- `how-money-changed-shape#ch8` → `what-the-columbian-exchange-changed#ch2`: ? → columbian-exchange
+
 ## 货币的起源：从贝壳、金本位到今天的钱 / The History of Money: From Barter Myth to Gold Standard to Bank Money → 没有人管账，账本怎么对得上 / How a Blockchain Agrees
 
 - `how-money-changed-shape#ch10` → `how-a-blockchain-agrees`: money-history-frontier → ?
@@ -3716,13 +4128,45 @@ anchor; a link to the page top has no anchor).
 
 - `what-the-black-death-changed#ch10` → `why-dynasties-cycle#ch7`
 
+## 哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界 / What Was the Columbian Exchange? Crops, Diseases and People After 1492 → 货币的起源：从贝壳、金本位到今天的钱 / The History of Money: From Barter Myth to Gold Standard to Bank Money
+
+- `what-the-columbian-exchange-changed#ch2` → `how-money-changed-shape#ch8`: columbian-exchange → ?
+
+## 哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界 / What Was the Columbian Exchange? Crops, Diseases and People After 1492 → 法国大革命的原因：债务、面包和一张选票 / What Caused the French Revolution? Debt, Bread and How Votes Were Counted
+
+- `what-the-columbian-exchange-changed#ch6` → `what-caused-the-french-revolution#ch9`: atlantic-slave-trade → revolution-historiography
+
+## 哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界 / What Was the Columbian Exchange? Crops, Diseases and People After 1492 → 人口为什么会变少、变老 / Why Populations Shrink and Age
+
+- `what-the-columbian-exchange-changed#ch7` → `why-fewer-babies#ch5`: ? → demographic-transition
+
+## 哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界 / What Was the Columbian Exchange? Crops, Diseases and People After 1492 → 辣为什么不是一种味道 / Why Spicy Is Not a Taste
+
+- `what-the-columbian-exchange-changed#ch8` → `why-spicy-is-not-a-taste#ch8`: new-world-crops-population → ?
+
+## 哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界 / What Was the Columbian Exchange? Crops, Diseases and People After 1492 → 创新扩散曲线：好发明为什么要几十年才普及 / The Technology Adoption Curve: Why Good Inventions Spread Slowly
+
+- `what-the-columbian-exchange-changed#ch8` → `why-inventions-spread-slowly`: new-world-crops-population → ?
+
+## 哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界 / What Was the Columbian Exchange? Crops, Diseases and People After 1492 → 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle
+
+- `what-the-columbian-exchange-changed#ch8` → `why-dynasties-cycle#ch2`: new-world-crops-population → demographic-fiscal-model
+
 ## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 核反应堆怎么做到既不灭也不炸 / How a Reactor Stays Critical
 
 - `why-farming-began#ch1` → `how-a-reactor-stays-critical#ch1`: ? → radioactive-decay-half-life
 
+## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It?
+
+- `why-farming-began#ch1` → `how-carbon-dating-works#ch4`: ? → radiocarbon-calibration
+
 ## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 碳循环 · 大气里的碳去了哪里 / The Carbon Cycle · Where the Atmosphere’s Carbon Goes
 
 - `why-farming-began#ch3` → `carbon-cycle#step2`: ? → carbon-cycle
+
+## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 冰河时期是怎么来的：米兰科维奇循环 / What Caused the Ice Ages? Milankovitch Cycles Explained
+
+- `why-farming-began#ch3` → `what-causes-ice-ages#ch7`: ? → ice-sheet-asymmetry
 
 ## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 进化是怎么发生的 / How Evolution Works
 
@@ -3743,6 +4187,10 @@ anchor; a link to the page top has no anchor).
 ## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 创新扩散曲线：好发明为什么要几十年才普及 / The Technology Adoption Curve: Why Good Inventions Spread Slowly
 
 - `why-farming-began#ch9` → `why-inventions-spread-slowly#ch1`: farming-spread-wave → ?
+
+## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 世界上有多少种语言？为什么各家数字不一样 / How Many Languages Are There in the World? Why the Counts Differ
+
+- `why-farming-began#ch9` → `how-many-languages-are-there#ch5`: farming-spread-wave → ?
 
 ## 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain → 为什么有的国家富 / Why Some Countries Got Rich
 
@@ -3767,13 +4215,66 @@ anchor; a link to the page top has no anchor).
 
 - `why-the-industrial-revolution-started-in-britain#ch7` → `thermodynamics#step3`: steam-engine-duty-efficiency → ?
 
+## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 原子结构：质子、中子、电子和电子层排布 / Atomic Structure: Protons, Neutrons, Electrons, Shells
+
+- `how-carbon-dating-works#ch2` → `atomic-structure`
+
+## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
+
+- `how-carbon-dating-works#ch3` → `exponents-logarithms#step2`: ? → exp-log
+
+## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 统计推断 · 从样本到判断 / Statistical Inference · From Sample to Judgment
+
+- `how-carbon-dating-works#ch5` → `statistical-inference`: calibration-plateau-ambiguity → ?
+
+## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You
+
+- `how-carbon-dating-works#ch5` → `what-standard-deviation-means#ch6`: calibration-plateau-ambiguity → empirical-rule-chebyshev
+- `how-carbon-dating-works#ch11` → `what-standard-deviation-means#ch9`: radiocarbon-frontier → independent-errors-in-quadrature
+
+## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ
+
+- `how-carbon-dating-works#ch7` → `how-ocean-currents-work`: reservoir-effect → ?
+
+## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions
+
+- `how-carbon-dating-works#ch9` → `what-killed-the-dinosaurs`
+
+## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 黑死病是怎么传播、怎么结束的，改变了欧洲什么 / The Black Death: How It Spread, How It Ended and What It Changed
+
+- `how-carbon-dating-works#ch11` → `what-the-black-death-changed`: radiocarbon-frontier → ?
+
+## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 语言为什么会变 / Why Languages Change
+
+- `how-carbon-dating-works#ch11` → `how-languages-change#ch9`: radiocarbon-frontier → glottochronology
+
 ## 科举制度：考试流程、录取率和谁考得上 / The Chinese Imperial Examination (Keju): How It Worked and Who Passed → 语言为什么会变 / Why Languages Change
 
 - `how-the-keju-selected-officials#ch3` → `how-languages-change`
 
+## 法国大革命的原因：债务、面包和一张选票 / What Caused the French Revolution? Debt, Bread and How Votes Were Counted → 国家会破产吗 / Can a Country Go Bankrupt?
+
+- `what-caused-the-french-revolution#ch2` → `can-a-country-go-bankrupt#ch3`: fiscal-crisis-old-regime → ?
+
+## 法国大革命的原因：债务、面包和一张选票 / What Caused the French Revolution? Debt, Bread and How Votes Were Counted → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `what-caused-the-french-revolution#ch10` → `how-we-know-what-causes-what#ch1`: french-revolution-frontier → confounding-causal-diagram
+
+## 法国大革命的原因：债务、面包和一张选票 / What Caused the French Revolution? Debt, Bread and How Votes Were Counted → 货币的起源：从贝壳、金本位到今天的钱 / The History of Money: From Barter Myth to Gold Standard to Bank Money
+
+- `what-caused-the-french-revolution#ch11` → `how-money-changed-shape#ch7`
+
+## 法国大革命的原因：债务、面包和一张选票 / What Caused the French Revolution? Debt, Bread and How Votes Were Counted → 基尼系数是什么意思：贫富差距是怎么拉开的 / Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer
+
+- `what-caused-the-french-revolution#ch11` → `why-the-rich-get-richer#ch1`: ? → gini-calculation
+
 ## 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle → 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming?
 
 - `why-dynasties-cycle#ch2` → `why-farming-began#ch8`: demographic-fiscal-model → population-ratchet-farming
+
+## 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle → 哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界 / What Was the Columbian Exchange? Crops, Diseases and People After 1492
+
+- `why-dynasties-cycle#ch2` → `what-the-columbian-exchange-changed#ch8`: demographic-fiscal-model → new-world-crops-population
 
 ## 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle → 稀缺会搬家 / Scarcity Moves
 
@@ -3782,6 +4283,47 @@ anchor; a link to the page top has no anchor).
 ## 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 
 - `why-dynasties-cycle#ch7` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
+
+## 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle → 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes
+
+- `why-dynasties-cycle#ch10` → `why-volcanoes-erupt#ch9`: state-collapse-frontier-2026 → ?
+
+## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth
+
+- `how-the-pyramids-were-built#ch1` → `is-the-golden-ratio-real#ch8`: ? → golden-ratio-myths
+
+## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It?
+
+- `how-the-pyramids-were-built#ch2` → `how-carbon-dating-works#ch5`: ? → calibration-plateau-ambiguity
+
+## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age
+
+- `how-the-pyramids-were-built#ch3` → `how-rocks-form#ch3`: ? → cooling-rate-crystal-size
+- `how-the-pyramids-were-built#ch3` → `how-rocks-form#ch4`
+
+## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 泊松过程：定义、公式和算例 / Poisson Process: Definition, Formulas and Worked Examples
+
+- `how-the-pyramids-were-built#ch7` → `poisson-process#step1`
+
+## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
+
+- `how-the-pyramids-were-built#ch8` → `seasons-orbit#step2`: pyramid-alignment-levelling → seasons-orbit
+
+## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You
+
+- `how-the-pyramids-were-built#ch8` → `what-standard-deviation-means#ch9`: pyramid-alignment-levelling → independent-errors-in-quadrature
+
+## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle
+
+- `how-the-pyramids-were-built#ch9` → `why-dynasties-cycle#ch3`: pyramid-workforce-evidence → tax-base-erosion-spiral
+
+## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 体重为什么难减 / Why Weight Is Hard to Lose
+
+- `how-the-pyramids-were-built#ch10` → `why-weight-is-hard-to-lose#ch1`: pyramid-labour-arithmetic → ?
+
+## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming?
+
+- `how-the-pyramids-were-built#ch10` → `why-farming-began#ch8`: pyramid-labour-arithmetic → population-ratchet-farming
 
 ## 创新扩散曲线：好发明为什么要几十年才普及 / The Technology Adoption Curve: Why Good Inventions Spread Slowly → 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain
 
@@ -4134,6 +4676,22 @@ anchor; a link to the page top has no anchor).
 
 - `how-languages-change#ch10` → `how-children-learn-to-talk#ch2`: language-change-frontier → perceptual-narrowing-speech
 
+## 世界上有多少种语言？为什么各家数字不一样 / How Many Languages Are There in the World? Why the Counts Differ → 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say
+
+- `how-many-languages-are-there#ch1` → `do-animals-have-language#ch1`: ? → design-features-of-language
+
+## 世界上有多少种语言？为什么各家数字不一样 / How Many Languages Are There in the World? Why the Counts Differ → 核反应堆怎么做到既不灭也不炸 / How a Reactor Stays Critical
+
+- `how-many-languages-are-there#ch5` → `how-a-reactor-stays-critical#ch2`: ? → fission-chain-reaction-k
+
+## 世界上有多少种语言？为什么各家数字不一样 / How Many Languages Are There in the World? Why the Counts Differ → 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming?
+
+- `how-many-languages-are-there#ch5` → `why-farming-began#ch9`: ? → farming-spread-wave
+
+## 世界上有多少种语言？为什么各家数字不一样 / How Many Languages Are There in the World? Why the Counts Differ → 古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字 / How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read
+
+- `how-many-languages-are-there#ch7` → `how-lost-scripts-are-read#ch8`: oldest-language-question → ?
+
 ## 学会一门外语要多久，成年人为什么学得慢 / How Long Does It Take to Learn a Language, and Why Is It Hard for Adults? → 母语会忘吗：孩子为什么慢慢不说家里的语言了 / Can You Forget Your Native Language? How Families Lose or Keep a Home Language
 
 - `why-learning-a-language-is-hard` → `how-a-home-language-gets-lost`
@@ -4149,6 +4707,34 @@ anchor; a link to the page top has no anchor).
 ## 学会一门外语要多久，成年人为什么学得慢 / How Long Does It Take to Learn a Language, and Why Is It Hard for Adults? → 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From
 
 - `why-learning-a-language-is-hard#ch9` → `what-keeps-us-going#ch4`: ? → goal-gradient-middle-slump
+
+## 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say → 世界上有多少种语言？为什么各家数字不一样 / How Many Languages Are There in the World? Why the Counts Differ
+
+- `do-animals-have-language#ch1` → `how-many-languages-are-there#ch1`: design-features-of-language → ?
+
+## 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
+
+- `do-animals-have-language#ch4` → `bayes-updating#step4`: referential-alarm-calls → ?
+
+## 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say → 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour
+
+- `do-animals-have-language#ch4` → `natural-selection#step2`: referential-alarm-calls → natural-selection
+
+## 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
+
+- `do-animals-have-language#ch6` → `sound-waves#step1`: ? → sound-waves
+
+## 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say → 孩子是怎么学会说话的 / How Children Learn to Talk
+
+- `do-animals-have-language#ch9` → `how-children-learn-to-talk#ch1`: recursion-in-language → statistical-word-segmentation
+
+## 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say → 古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字 / How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read
+
+- `do-animals-have-language#ch10` → `how-lost-scripts-are-read`: animal-communication-frontier → ?
+
+## 平仄怎么分：格律诗和英文诗的节奏是怎么来的 / What Is Iambic Pentameter? How Poems Keep Time in English and Chinese → 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work
+
+- `how-poems-keep-time#ch8` → `why-a-few-words-do-most-of-the-work`: chance-metre-baseline → ?
 
 ## 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work → 语言为什么会变 / Why Languages Change
 
@@ -4192,6 +4778,14 @@ anchor; a link to the page top has no anchor).
 
 - `how-lost-scripts-are-read#ch8` → `how-languages-change#ch3`: ? → comparative-method
 
+## 古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字 / How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read → 世界上有多少种语言？为什么各家数字不一样 / How Many Languages Are There in the World? Why the Counts Differ
+
+- `how-lost-scripts-are-read#ch8` → `how-many-languages-are-there#ch7`: ? → oldest-language-question
+
+## 古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字 / How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read → 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say
+
+- `how-lost-scripts-are-read#ch10` → `do-animals-have-language#ch10`: decipherment-frontier → animal-communication-frontier
+
 ## 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth → 抛物线 · 投篮的弧线 / Parabolas · The Arc of a Shot
 
 - `is-the-golden-ratio-real#ch1` → `parabola#step2`: golden-ratio → parabola
@@ -4203,6 +4797,10 @@ anchor; a link to the page top has no anchor).
 ## 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth → 一张平的画，为什么看着有远近？ / How Does Perspective Work?
 
 - `is-the-golden-ratio-real#ch8` → `how-perspective-works`: golden-ratio-myths → ?
+
+## 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth → 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour
+
+- `is-the-golden-ratio-real#ch8` → `how-the-pyramids-were-built#ch1`: golden-ratio-myths → ?
 
 ## 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
 
@@ -4279,6 +4877,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-science-decides#ch3` → `what-dark-matter-is#ch10`: auxiliary-hypotheses-duhem → modified-gravity-mond
 
+## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 费米悖论：宇宙这么大，外星人在哪里 / The Fermi Paradox Explained: The Drake Equation and Where Everybody Is
+
+- `how-science-decides#ch4` → `where-is-everybody#ch9`
+
 ## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens
 
 - `how-science-decides#ch4` → `gravitational-lensing#step0`
@@ -4290,6 +4892,14 @@ anchor; a link to the page top has no anchor).
 ## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 价格可以离谱多久 / How Long Can a Price Stay Wrong?
 
 - `how-science-decides#ch8` → `why-markets-go-mad#ch5`: ? → information-cascade-herding
+
+## 芝诺悖论错在哪里，忒修斯之船还是原来那艘吗 / Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained → 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually
+
+- `why-achilles-catches-the-tortoise#ch1` → `relativity#step6`
+
+## 芝诺悖论错在哪里，忒修斯之船还是原来那艘吗 / Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained → 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains
+
+- `why-achilles-catches-the-tortoise#ch2` → `sequences-series#step3`: zeno-dichotomy-achilles → ?
 
 ## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 磁铁 · 铁屑显出看不见的线 / Magnets · Iron Filings Reveal Unseen Lines
 
@@ -4385,6 +4995,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-fluids-flow#ch8` → `similarity-scaling#step2`: ? → similarity-scaling
 
+## 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow → 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink?
+
+- `how-fluids-flow#ch9` → `why-ships-float`: boundary-layer-drag → ?
+
 ## 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow → 天气预报是怎么算出来的 / How Weather Is Forecast
 
 - `how-fluids-flow#ch10` → `how-weather-is-forecast#ch3`: turbulence-navier-stokes-frontier → numerical-weather-prediction
@@ -4393,6 +5007,43 @@ anchor; a link to the page top has no anchor).
 ## 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow → 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ
 
 - `how-fluids-flow#ch10` → `how-ocean-currents-work#ch2`: turbulence-navier-stokes-frontier → ?
+
+## 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained → 桥为什么不塌 / Why Bridges Stand
+
+- `why-things-keep-spinning#ch2` → `why-bridges-stand#ch2`: moment-of-inertia → bending-moment-section
+
+## 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained → 动量与碰撞 · 速度不是全部 / Momentum & Collisions · Speed Is Not the Whole Story
+
+- `why-things-keep-spinning#ch4` → `momentum-collision#step1`: torque-angular-acceleration → ?
+
+## 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained → 发动机和电动机的工作原理：油车和电车差在哪 / How Car Engines and Electric Motors Work: Gas vs Electric
+
+- `why-things-keep-spinning#ch4` → `how-an-engine-moves-a-car#ch4`: torque-angular-acceleration → gearbox-torque-wheel-force
+
+## 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained → 农历是怎么算的：闰年、闰月和二十四节气 / Why Do We Have Leap Years? How Solar and Lunar Calendars Work
+
+- `why-things-keep-spinning#ch7` → `how-calendars-keep-time#ch8`: ? → twenty-four-solar-terms
+- `why-things-keep-spinning#ch10` → `how-calendars-keep-time#ch10`: ? → calendar-frontier
+
+## 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained → X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body
+
+- `why-things-keep-spinning#ch7` → `how-we-see-inside-the-body#ch5`: ? → mri-spin-k-space
+
+## 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained → 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit
+
+- `why-things-keep-spinning#ch8` → `how-rockets-reach-orbit#ch1`: turning-without-torque → ?
+
+## 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained → 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls
+
+- `why-things-keep-spinning#ch9` → `inverted-pendulum`
+
+## 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained → 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day?
+
+- `why-things-keep-spinning#ch10` → `what-causes-tides#ch9`
+
+## 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained → 恒星的一生 / The Life Cycle of a Star: How Stars Live and Die
+
+- `why-things-keep-spinning#ch11` → `how-stars-live-and-die#ch8`: rotation-frontier → core-collapse-supernova
 
 ## 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time → 万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走 / Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape
 
@@ -4415,6 +5066,44 @@ anchor; a link to the page top has no anchor).
 ## 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time → 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy
 
 - `how-gravity-bends-time#ch11` → `what-dark-matter-is#ch11`: general-relativity-frontier → dark-energy
+
+## 时间旅行可能吗：祖父悖论怎么破解 / Is Time Travel Possible? The Grandfather Paradox Explained → 北斗和 GPS 的定位原理，为什么在高楼间会漂移 / How Does GPS Work, and Why Does It Fail Between Tall Buildings?
+
+- `is-time-travel-possible#ch2` → `how-gps-finds-you#ch7`
+
+## 时间旅行可能吗：祖父悖论怎么破解 / Is Time Travel Possible? The Grandfather Paradox Explained → 宇宙膨胀 · 空间本身在变大 / Cosmic Expansion · Space Itself Gets Larger
+
+- `is-time-travel-possible#ch3` → `cosmology-expansion#step1`: closed-timelike-curve → cosmic-expansion
+
+## 时间旅行可能吗：祖父悖论怎么破解 / Is Time Travel Possible? The Grandfather Paradox Explained → 费米悖论：宇宙这么大，外星人在哪里 / The Fermi Paradox Explained: The Drake Equation and Where Everybody Is
+
+- `is-time-travel-possible#ch5` → `where-is-everybody#ch1`: chronology-protection → ?
+
+## 时间旅行可能吗：祖父悖论怎么破解 / Is Time Travel Possible? The Grandfather Paradox Explained → 量子纠缠是什么意思：两个粒子是不是事先商量好的 / Quantum Entanglement Explained: Did the Two Particles Agree in Advance?
+
+- `is-time-travel-possible#ch8` → `what-entanglement-is#ch9`: deutsch-time-loop → entanglement-interpretations
+- `is-time-travel-possible#ch9` → `what-entanglement-is#ch10`: ? → entanglement-uses
+
+## 时间旅行可能吗：祖父悖论怎么破解 / Is Time Travel Possible? The Grandfather Paradox Explained → 量子计算机到底能做什么 / What Quantum Computers Can Actually Do
+
+- `is-time-travel-possible#ch8` → `what-quantum-computers-do#ch1`: deutsch-time-loop → qubit-born-rule
+
+## 量子纠缠是什么意思：两个粒子是不是事先商量好的 / Quantum Entanglement Explained: Did the Two Particles Agree in Advance? → 概率与频率 · 转得越多，越贴近概率 / Probability & Frequency · The More Spins, the Closer to the Probability
+
+- `what-entanglement-is#ch2` → `probability-frequency#step2`
+
+## 量子纠缠是什么意思：两个粒子是不是事先商量好的 / Quantum Entanglement Explained: Did the Two Particles Agree in Advance? → 假设检验与 p 值 · 法庭模型判硬币冤不冤 / Hypothesis Testing & p-Values · A Courtroom for a Coin
+
+- `what-entanglement-is#ch7` → `hypothesis-testing#step0`: bell-test-loopholes → hypothesis-testing
+
+## 量子纠缠是什么意思：两个粒子是不是事先商量好的 / Quantum Entanglement Explained: Did the Two Particles Agree in Advance? → 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually
+
+- `what-entanglement-is#ch8` → `relativity#step5`
+- `what-entanglement-is#ch8` → `relativity#step2`
+
+## 量子纠缠是什么意思：两个粒子是不是事先商量好的 / Quantum Entanglement Explained: Did the Two Particles Agree in Advance? → 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight
+
+- `what-entanglement-is#ch10` → `a-secret-in-public#ch9`: entanglement-uses → lattices-lwe-ml-kem
 
 ## 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away” → 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency
 
@@ -4448,6 +5137,10 @@ anchor; a link to the page top has no anchor).
 ## 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You → 三门问题和生日悖论：概率为什么总骗人 / Monty Hall Problem and Birthday Paradox: Why Probability Fools Us
 
 - `what-standard-deviation-means#ch6` → `why-probability-fools-us#ch8`: empirical-rule-chebyshev → law-of-truly-large-numbers
+
+## 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You → 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It?
+
+- `what-standard-deviation-means#ch6` → `how-carbon-dating-works#ch5`: empirical-rule-chebyshev → calibration-plateau-ambiguity
 
 ## 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You → 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure?
 
@@ -4824,6 +5517,38 @@ anchor; a link to the page top has no anchor).
 
 - `why-we-go-along#ch9` → `what-couples-arguments-predict#ch3`: ? → divorce-prediction-crossvalidation
 
+## 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
+
+- `how-radar-works#ch1` → `sound-waves#step4`: radar-pulse-ranging → ?
+
+## 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain → 频率响应与滤波 · 按频率挑食的盒子 / Frequency Response & Filters · A Box That Eats by Frequency
+
+- `how-radar-works#ch4` → `frequency-response`: pulse-compression-chirp → ?
+
+## 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain → 天气预报是怎么算出来的 / How Weather Is Forecast
+
+- `how-radar-works#ch6` → `how-weather-is-forecast#ch4`: radar-rain-rate → data-assimilation
+
+## 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain → 傅里叶变换 · 一步一交互 / The Fourier Transform · One Interaction at a Time
+
+- `how-radar-works#ch7` → `fourier#step5`: ? → fourier, spectrum
+
+## 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain → X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body
+
+- `how-radar-works#ch7` → `how-we-see-inside-the-body#ch3`: ? → ultrasound-echo-doppler
+
+## 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain → 板块构造 · 三种边界与证据 / Plate Tectonics · Boundaries, Causes and Evidence
+
+- `how-radar-works#ch8` → `plate-tectonics`: insar-ground-motion → ?
+
+## 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain → 降噪耳机原理：声音是怎么被抵消的 / How Does Noise Cancelling Work? Headphones That Subtract Sound
+
+- `how-radar-works#ch11` → `how-noise-cancelling-works#ch1`: radar-frontier → active-noise-cancellation
+
+## 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain → 台风是怎么形成的，和飓风有什么区别 / How Do Hurricanes Form? Hurricane vs Typhoon vs Cyclone
+
+- `how-radar-works#ch11` → `how-hurricanes-form#ch9`: radar-frontier → storm-surge-setup
+
 ## 城市为什么越来越大，为什么会莫名堵车 / Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason? → 基尼系数是什么意思：贫富差距是怎么拉开的 / Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer
 
 - `why-cities-grow#ch5` → `why-the-rich-get-richer#ch5`: city-size-rank-rule → yard-sale-wealth-condensation
@@ -5016,6 +5741,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-electricity-reaches-you#ch2` → `step-response#step2`: governor-droop-agc → step-response
 
+## 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch → 闪电是怎么形成的？雷声又是怎么来的 / How Does Lightning Form, and What Causes Thunder?
+
+- `how-electricity-reaches-you#ch2` → `how-lightning-forms#ch8`: governor-droop-agc → rolling-sphere-protection
+
 ## 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch → 串联与并联 · 电流的分与合 / Series & Parallel · Splitting and Merging Current
 
 - `how-electricity-reaches-you#ch4` → `series-parallel#step2`: high-voltage-line-loss → series-parallel
@@ -5082,6 +5811,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-we-see-inside-the-body#ch3` → `interference#step0`: ultrasound-echo-doppler → ?
 
+## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain
+
+- `how-we-see-inside-the-body#ch3` → `how-radar-works#ch1`: ultrasound-echo-doppler → radar-pulse-ranging
+
 ## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 多普勒效应：公式、原理、例题与救护车警笛 / Doppler Effect: Formula, Examples and Why Sirens Drop
 
 - `how-we-see-inside-the-body#ch4` → `doppler-effect#step2`: ? → doppler-effect
@@ -5089,6 +5822,10 @@ anchor; a link to the page top has no anchor).
 ## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 采样定理与混叠：奈奎斯特频率、算例与频谱图解 / Nyquist Sampling Theorem and Aliasing, with Examples
 
 - `how-we-see-inside-the-body#ch4` → `sampling#step3`: ? → sampling
+
+## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained
+
+- `how-we-see-inside-the-body#ch5` → `why-things-keep-spinning#ch7`: mri-spin-k-space → ?
 
 ## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way
 
@@ -5202,6 +5939,10 @@ anchor; a link to the page top has no anchor).
 ## 芯片为什么越来越难做 / Why Chips Are Getting Harder to Make → 一部手机里的十个道理 / Ten Ideas Inside One Phone
 
 - `why-chips-are-hard#ch12` → `inside-a-phone`
+
+## 发动机和电动机的工作原理：油车和电车差在哪 / How Car Engines and Electric Motors Work: Gas vs Electric → 火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮 / How Do Trains Stay on the Track? Wheels, Curves, Rails and Maglev
+
+- `how-an-engine-moves-a-car#ch4` → `how-trains-stay-on-track#ch3`: gearbox-torque-wheel-force → ?
 
 ## 自来水是怎么来的，能直接喝吗 / How Water Treatment and Water Towers Work: From River to Tap → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
 

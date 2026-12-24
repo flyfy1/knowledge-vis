@@ -109,8 +109,8 @@
         "en": "A tropical cyclone takes in latent heat from a warm sea and gives off heat aloft near −70 °C; Emanuel treated it as a Carnot engine, so the enthalpy the sea supplies times the efficiency balances frictional dissipation, setting an upper bound on wind speed (potential intensity) that rises a few m/s per degree of sea warming; forming one also needs rotation, weak shear and a deep warm layer."
       },
       "aliases": {
-        "zh": ["台风怎么形成", "台风的能量从哪来", "飓风怎么形成", "潜在强度", "台风热机", "飓风等级"],
-        "en": ["how hurricanes form", "how typhoons form", "potential intensity", "hurricane heat engine", "Saffir-Simpson scale"]
+        "zh": ["台风的能量从哪来", "潜在强度", "台风热机", "飓风等级"],
+        "en": ["potential intensity", "hurricane heat engine", "Saffir-Simpson scale"]
       },
       "anchor": "#ch7",
       "relatedPages": ["carnot-cycle", "thermodynamics", "water-cycle"]

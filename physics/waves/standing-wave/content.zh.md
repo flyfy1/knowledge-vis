@@ -229,7 +229,7 @@ pi3c: "λ = 4L/n，n 为奇数"
 pi3d: "f₁, 3f₁, 5f₁ …（f₁ = v/4L）"
 :::
 
-表中管子的波节、波腹指空气的位移。封住一端，同样长的管子基频低一半，而且少了偶数次谐波，所以音色不同（<a class="xlink" href="https://openstax.org/books/university-physics-volume-1/pages/17-4-normal-modes-of-a-standing-sound-wave" rel="noopener">17.4 节</a>）。例如 0.5 m 长的管，声速取 343 m/s：两端开口时 f₁ = 343 ÷ 1 = 343 Hz，封住一端时 343 ÷ 2 ≈ 172 Hz。 {#pip .explain}
+表中管子的波节、波腹指空气的位移。封住一端，同样长的管子基频低一半，而且少了偶数次谐波，所以音色不同（<a class="xlink" href="https://openstax.org/books/university-physics-volume-1/pages/17-4-normal-modes-of-a-standing-sound-wave" rel="noopener">17.4 节</a>）。例如 0.5 m 长的管，声速取 343 m/s：两端开口时 f₁ = 343 ÷ 1 = 343 Hz，封住一端时 343 ÷ 2 ≈ 172 Hz。单簧管为什么比差不多长的长笛低，见[[how-instruments-make-sound#ch6|《乐器发声原理》第 6 章]]。 {#pip .explain}
 
 ::: strings
 c3a: "模式 n 的形状（慢放，快慢比例真实）"

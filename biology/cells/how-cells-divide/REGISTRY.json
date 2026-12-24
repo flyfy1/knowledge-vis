@@ -1,0 +1,251 @@
+{
+  "slug": "how-cells-divide",
+  "path": "biology/cells/how-cells-divide/",
+  "category": "biology",
+  "subtopic": "cells",
+  "stage": "senior",
+  "title": {
+    "zh": "细胞是怎么分裂的",
+    "en": "How Cells Divide"
+  },
+  "desc": {
+    "zh": "有丝分裂分哪几个时期？细胞为什么要分裂，而不是一直长大？46 条染色体怎样一条不多、一条不少地分到两边？用五个可以动手的模型讲清细胞周期、纺锤体和检查点，再讲减数分裂为什么会出错。",
+    "en": "The stages of mitosis in order, the phases of the cell cycle, why cells divide instead of growing, and how 46 chromosomes are shared without losing one."
+  },
+  "tags": [
+    {
+      "zh": "生物",
+      "en": "Biology"
+    },
+    {
+      "zh": "细胞",
+      "en": "The Cell"
+    },
+    {
+      "zh": "有丝分裂",
+      "en": "Mitosis"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "cell-cycle-phases",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "细胞周期的几个时期",
+        "en": "The phases of the cell cycle"
+      },
+      "desc": {
+        "zh": "G1 长大，S 复制 DNA，G2 检查，M 分裂；必须先抄完整套，再分到两边。",
+        "en": "G1 grows, S copies the DNA, G2 checks and M divides; the whole set must be copied before it is shared."
+      },
+      "aliases": {
+        "zh": [
+          "细胞周期",
+          "细胞周期分为哪几个时期",
+          "G1期 S期 G2期",
+          "分裂间期",
+          "G0期",
+          "为什么要先复制再分裂"
+        ],
+        "en": [
+          "cell cycle",
+          "cell cycle phases",
+          "G1 S G2 M",
+          "interphase",
+          "G0 phase",
+          "why is DNA copied before cell division"
+        ]
+      },
+      "relatedPages": [
+        "dna-replication",
+        "cell-structure",
+        "how-bacteria-beat-antibiotics"
+      ]
+    },
+    {
+      "id": "spindle-search-capture",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "纺锤体的搜索与捕捉",
+        "en": "Spindle search and capture"
+      },
+      "desc": {
+        "zh": "微管反复伸缩，碰到动粒才停；没有帮手时，对 46 条染色体来说太慢。",
+        "en": "Microtubules grow and shrink until they hit a kinetochore; without help this is too slow for 46 chromosomes."
+      },
+      "aliases": {
+        "zh": [
+          "纺锤体",
+          "纺锤丝",
+          "微管",
+          "动粒",
+          "纺锤体怎么形成"
+        ],
+        "en": [
+          "mitotic spindle",
+          "search and capture",
+          "microtubules",
+          "kinetochore",
+          "how does the spindle form"
+        ]
+      },
+      "relatedPages": [
+        "random-walks",
+        "poisson-process"
+      ]
+    },
+    {
+      "id": "spindle-checkpoint",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "纺锤体检查点",
+        "en": "The spindle checkpoint"
+      },
+      "desc": {
+        "zh": "只要还有一个动粒空着，姐妹染色单体就不分开；最后一个挂上后约 23 分钟才分。",
+        "en": "As long as one kinetochore is empty the sister chromatids stay together; they part about 23 minutes after the last one attaches."
+      },
+      "aliases": {
+        "zh": [
+          "细胞周期检查点",
+          "纺锤体组装检查点",
+          "检查点是什么",
+          "姐妹染色单体什么时候分开"
+        ],
+        "en": [
+          "spindle assembly checkpoint",
+          "cell cycle checkpoints",
+          "M checkpoint",
+          "what is a cell cycle checkpoint"
+        ]
+      },
+      "relatedPages": [
+        "poisson-process",
+        "meiosis"
+      ]
+    },
+    {
+      "id": "mitosis-stages",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "有丝分裂的各个时期",
+        "en": "The stages of mitosis"
+      },
+      "desc": {
+        "zh": "前期收紧、前中期摸索、中期等齐、后期剪断、末期收尾；照片里各时期的比例能换算成时长。",
+        "en": "Prophase packs, prometaphase searches, metaphase waits, anaphase cuts and telophase finishes; shares in a snapshot can be turned into times."
+      },
+      "aliases": {
+        "zh": [
+          "有丝分裂各时期特点",
+          "有丝分裂过程图",
+          "前期中期后期末期",
+          "有丝分裂的过程"
+        ],
+        "en": [
+          "mitosis stages in order",
+          "stages of mitosis",
+          "prophase metaphase anaphase telophase",
+          "prometaphase"
+        ]
+      },
+      "relatedPages": [
+        "meiosis",
+        "cell-structure",
+        "exponents-logarithms"
+      ]
+    },
+    {
+      "id": "cyclin-cdk-switch",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "周期蛋白与 CDK：分裂的开关",
+        "en": "Cyclins and CDKs: the switch for division"
+      },
+      "desc": {
+        "zh": "CDK 一直在，周期蛋白慢慢攒、突然毁掉，细胞周期因此一圈圈往前走。",
+        "en": "CDK is always present while cyclin builds up and is suddenly destroyed, which drives the cell cycle round."
+      },
+      "aliases": {
+        "zh": [
+          "周期蛋白",
+          "周期蛋白依赖性激酶",
+          "CDK 是什么",
+          "谁控制细胞分裂"
+        ],
+        "en": [
+          "cyclin",
+          "cyclin-dependent kinase",
+          "CDK",
+          "what controls cell division"
+        ]
+      },
+      "relatedPages": [
+        "enzymes",
+        "body-in-balance"
+      ]
+    },
+    {
+      "id": "tissue-renewal-balance",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "组织更新的平衡",
+        "en": "The balance of tissue renewal"
+      },
+      "desc": {
+        "zh": "平均每次分裂留下一个会分裂的细胞，总数就不变；家族却会因为运气越来越少。",
+        "en": "If each division leaves one dividing cell on average the total holds steady, while luck makes families fewer."
+      },
+      "aliases": {
+        "zh": [
+          "细胞更新",
+          "人体细胞多久换一遍",
+          "每天换掉多少细胞",
+          "全身细胞七年换一遍吗"
+        ],
+        "en": [
+          "tissue homeostasis",
+          "cell turnover",
+          "how many cells are replaced each day",
+          "is every cell replaced every seven years"
+        ]
+      },
+      "relatedPages": [
+        "why-we-age",
+        "how-evolution-works"
+      ]
+    },
+    {
+      "id": "cell-division-frontier",
+      "anchor": "#ch11",
+      "title": {
+        "zh": "细胞分裂的前沿（2026）",
+        "en": "The frontier of cell division (2026)"
+      },
+      "desc": {
+        "zh": "细胞怎么知道自己够大、怎么记住分裂拖了多久、培养皿里的出错率能不能代表身体。",
+        "en": "How a cell knows it is big enough, how it remembers a slow division, and whether errors in a dish stand for the body."
+      },
+      "aliases": {
+        "zh": [
+          "细胞分裂 前沿",
+          "有丝分裂秒表",
+          "细胞怎么知道自己多大"
+        ],
+        "en": [
+          "cell division research 2026",
+          "mitotic stopwatch",
+          "how do cells know their size"
+        ]
+      },
+      "relatedPages": [
+        "why-we-age",
+        "how-genes-become-traits"
+      ]
+    }
+  ]
+}

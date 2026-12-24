@@ -23,12 +23,30 @@
    "anchor": "step3"
   },
   {
+   "from": "pip",
+   "to": "how-instruments-make-sound",
+   "anchor": "ch6"
+  },
+  {
    "from": "s4e",
    "to": "resonance",
    "anchor": "step3"
   }
  ],
  "backlinks": [
+  {
+   "from": "how-instruments-make-sound",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step3"
+    },
+    {
+     "from": "ch6",
+     "to": "step3"
+    }
+   ]
+  },
   {
    "from": "why-notes-sound-good-together",
    "links": [

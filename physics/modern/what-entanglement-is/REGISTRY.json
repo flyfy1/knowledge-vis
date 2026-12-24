@@ -1,0 +1,76 @@
+{
+  "slug": "what-entanglement-is",
+  "path": "physics/modern/what-entanglement-is/",
+  "category": "physics",
+  "subtopic": "modern",
+  "stage": "senior",
+  "title": { "zh": "量子纠缠是什么意思：两个粒子是不是事先商量好的", "en": "Quantum Entanglement Explained: Did the Two Particles Agree in Advance?" },
+  "desc": {
+    "zh": "量子纠缠的通俗解释：从一个可以自己玩的纸牌游戏开始，看事先商量为什么最多赢 75%，纠缠的粒子为什么能赢 85%，贝尔定理排除了什么，为什么仍然不能超光速传信，以及它现在有什么用。",
+    "en": "Quantum entanglement explained with a card game you can play. Why no agreed plan beats 75%, why entangled pairs win 85%, and why they still can’t send a message."
+  },
+  "tags": [
+    { "zh": "量子力学", "en": "Quantum Mechanics" },
+    { "zh": "贝尔定理", "en": "Bell’s Theorem" },
+    { "zh": "概率", "en": "Probability" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "quantum-entangled-state",
+      "anchor": "#ch3",
+      "title": { "zh": "纠缠态", "en": "The entangled state" },
+      "desc": { "zh": "一对粒子合在一起有确定的状态，分开看各自没有；两边在任何相同的角度都一致，手套式的混合做不到。", "en": "A pair has a definite state as a whole and none for each member. The two agree at any shared angle, which a glove-like mixture can’t do." },
+      "aliases": { "zh": ["纠缠态是什么", "纠缠和手套的区别", "纠缠光子对"], "en": ["entangled state", "entangled photon pair", "entanglement vs gloves", "what is an entangled state"] },
+      "relatedPages": ["quantum-basics", "what-quantum-computers-do"]
+    },
+    {
+      "id": "hidden-variables-instruction-sets",
+      "anchor": "#ch4",
+      "title": { "zh": "隐变量：每个粒子自带的纸条", "en": "Hidden variables: the note each particle might carry" },
+      "desc": { "zh": "1935 年爱因斯坦等人认为量子理论没有写全；隐变量就是假想中写好答案的纸条。", "en": "In 1935 Einstein and colleagues argued that quantum theory is incomplete. Hidden variables are the imagined note with the answers on it." },
+      "aliases": { "zh": ["隐变量", "隐变量理论", "EPR 佯谬", "EPR 悖论"], "en": ["hidden variables", "local hidden variables", "EPR paradox", "was Einstein wrong about entanglement"] },
+      "relatedPages": ["quantum-basics"]
+    },
+    {
+      "id": "bell-theorem",
+      "anchor": "#ch5",
+      "title": { "zh": "贝尔定理", "en": "Bell’s theorem" },
+      "desc": { "zh": "答案若写在纸条上，67.5° 时的不一致不会超过三倍的 22.5°；纠缠光子是 85.4% 对 43.9%。", "en": "If answers were on a note, disagreement at 67.5° could be at most three times that at 22.5°. Entangled photons give 85.4% against 43.9%." },
+      "aliases": { "zh": ["贝尔不等式", "贝尔定理", "贝尔不等式不成立意味着什么", "贝尔不等式是什么意思"], "en": ["Bell inequality", "Bell's theorem", "Bell's theorem explained", "Bell's theorem for dummies"] },
+      "relatedPages": ["what-quantum-computers-do", "what-travels-through-empty-space"]
+    },
+    {
+      "id": "bell-test-loopholes",
+      "anchor": "#ch7",
+      "title": { "zh": "贝尔实验的漏洞", "en": "Bell tests and their loopholes" },
+      "desc": { "zh": "装哑巴、通气、提前知道牌：三种骗过实验的办法；2015 年三个实验同时堵上了前两种。", "en": "Playing dumb, whispering, knowing the cards: three ways to fool a Bell test. Three experiments of 2015 shut out the first two together." },
+      "aliases": { "zh": ["贝尔实验", "无漏洞贝尔实验", "探测漏洞"], "en": ["Bell test", "loophole-free Bell test", "detection loophole", "locality loophole"] },
+      "relatedPages": ["hypothesis-testing", "binomial-normal"]
+    },
+    {
+      "id": "entanglement-interpretations",
+      "anchor": "#ch9",
+      "title": { "zh": "贝尔定理之后还剩哪些解释", "en": "What Bell’s theorem leaves open" },
+      "desc": { "zh": "局域的原因、选择独立、结果唯一，三条至少放弃一条；各种量子解释的差别就在这里。", "en": "Local causes, independent choices, single results: at least one has to go. Interpretations of quantum theory differ in which." },
+      "aliases": { "zh": ["定域实在论", "超决定论", "量子力学的诠释", "测量独立性"], "en": ["local realism", "superdeterminism", "measurement independence", "interpretations of quantum mechanics"] },
+      "relatedPages": ["quantum-basics", "relativity"]
+    },
+    {
+      "id": "entanglement-uses",
+      "anchor": "#ch10",
+      "title": { "zh": "纠缠的用处：密钥与隐形传态", "en": "Using entanglement: keys and teleportation" },
+      "desc": { "zh": "纠缠有排他性，可用来发现偷听；隐形传态搬的是状态，不是物质，还要等一次普通通信。", "en": "Entanglement is exclusive, which exposes an eavesdropper. Teleportation moves a state, not matter, and waits for an ordinary message." },
+      "aliases": { "zh": ["量子隐形传态", "量子密钥分发", "量子通信", "纠缠的单配性"], "en": ["quantum teleportation", "quantum key distribution", "QKD", "monogamy of entanglement", "what is quantum entanglement used for"] },
+      "relatedPages": ["a-secret-in-public", "what-quantum-computers-do"]
+    },
+    {
+      "id": "entanglement-frontier",
+      "anchor": "#ch11",
+      "title": { "zh": "纠缠的前沿（2026）", "en": "The entanglement frontier (2026)" },
+      "desc": { "zh": "截至 2026 年 12 月：存得比造得久、设备无关密钥走过 10 公里光纤；长距离中继网络还没有。", "en": "As of December 2026: pairs stored for longer than they take to make, and device-independent keys over 10 km of fibre. A long repeater network doesn’t exist yet." },
+      "aliases": { "zh": ["量子中继", "量子网络", "量子互联网"], "en": ["quantum repeater", "quantum internet", "quantum network"] },
+      "relatedPages": ["what-quantum-computers-do", "a-secret-in-public"]
+    }
+  ]
+}

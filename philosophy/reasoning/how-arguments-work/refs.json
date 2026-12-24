@@ -48,6 +48,11 @@
    "anchor": "step0"
   },
   {
+   "from": "ch8.limit",
+   "to": "why-achilles-catches-the-tortoise",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch10.p2",
    "to": "how-a-chatbot-writes",
    "anchor": "ch9"
@@ -105,6 +110,19 @@
     {
      "from": "ch11",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-achilles-catches-the-tortoise",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    },
+    {
+     "from": "ch6",
+     "to": "ch8"
     }
    ]
   },

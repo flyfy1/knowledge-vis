@@ -115,7 +115,7 @@ const STR = {
     nav4: "钢船",
     k4: "钢船",
     x4p1: "因为船是空心的，能排开比钢块多得多的水。船沉到排开的水和整条船一样重时，就停在那里。换个说法，船连同里面空气的平均密度小于水。",
-    s4e: "一块 600 g 的钢板，揉成实心一团体积只有约 76 cm³，全部浸没也只排开约 76 g 水，浮力远小于重力，沉。把它做成底面 20 cm × 10 cm、高 H 的敞口船，船能压进水里的体积变成 200 cm² × H，最多能排开很多水。船漂浮时排开的水和船（加货物）一样重，所以吃水深度 = 总质量 ÷（水的密度 × 底面积）。整条船的<strong>平均密度</strong> = 总质量 ÷ 船壳围出的总体积；它小于水的密度时才能浮。货物太多，吃水超过船高，水就从船舷灌进去。",
+    s4e: "一块 600 g 的钢板，揉成实心一团体积只有约 76 cm³，全部浸没也只排开约 76 g 水，浮力远小于重力，沉。把它做成底面 20 cm × 10 cm、高 H 的敞口船，船能压进水里的体积变成 200 cm² × H，最多能排开很多水。船漂浮时排开的水和船（加货物）一样重，所以吃水深度 = 总质量 ÷（水的密度 × 底面积）。整条船的<strong>平均密度</strong> = 总质量 ÷ 船壳围出的总体积；它小于水的密度时才能浮。货物太多，吃水超过船高，水就从船舷灌进去。真的钢船怎么浮起来，见<a href=\"../../../engineering/ships/why-ships-float/#ch1\">《轮船为什么能浮在水面上》第 1 章</a>；它为什么不会翻，见<a href=\"../../../engineering/ships/why-ships-float/#ch3\">《轮船为什么能浮在水面上》第 3 章</a>。",
     s4t: "钢船",
     s4lgLine: "吃水深度随货物的变化（到船舷为止）",
     s4lgTrail: "试过的货物",
@@ -166,8 +166,9 @@ const STR = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../chemistry/reactions/mass-conservation/\">质量守恒定律：内容、原因、计算与敞口实验</a>：<a href=\"../../../chemistry/reactions/mass-conservation/#step7\">该课第 7 步</a>",
     "site.bl.2": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../earth/climate/how-weather-is-forecast/#ch7\">该文第 7 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.4": "<a href=\"../density/\">密度是什么？公式、单位换算与常见物质密度表</a>：<a href=\"../density/#step3\">该课第 3 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../density/#step8\">该课第 8 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../density/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.3": "<a href=\"../../../engineering/ships/why-ships-float/\">轮船为什么能浮在水面上，泰坦尼克号为什么会沉</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../engineering/ships/why-ships-float/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.4": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.5": "<a href=\"../density/\">密度是什么？公式、单位换算与常见物质密度表</a>：<a href=\"../density/#step3\">该课第 3 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../density/#step8\">该课第 8 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../density/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -283,7 +284,7 @@ const STR = {
     nav4: "Steel ships",
     k4: "Steel ships",
     x4p1: "Because a ship is hollow and pushes aside far more water than a solid lump would. It settles until the water it displaces weighs as much as the whole ship. Put another way, the average density of the ship with its air is less than water’s.",
-    s4e: "A 600 g steel sheet crushed into a solid lump has a volume of only about 76 cm³; fully under, it displaces only about 76 g of water, so the buoyant force is far less than its weight and it sinks. Fold it into an open box 20 cm × 10 cm with sides H high, and the volume the boat can push under water becomes 200 cm² × H — room to displace a lot of water. A floating boat displaces exactly its own weight (plus cargo) of water, so its depth in the water, the <strong>draught</strong>, is total mass ÷ (density of water × base area). The boat’s <strong>average density</strong> is its total mass ÷ the whole volume its hull encloses; it floats only while that is less than water’s. Load too much and the draught exceeds the side height: water pours over the side.",
+    s4e: "A 600 g steel sheet crushed into a solid lump has a volume of only about 76 cm³; fully under, it displaces only about 76 g of water, so the buoyant force is far less than its weight and it sinks. Fold it into an open box 20 cm × 10 cm with sides H high, and the volume the boat can push under water becomes 200 cm² × H — room to displace a lot of water. A floating boat displaces exactly its own weight (plus cargo) of water, so its depth in the water, the <strong>draught</strong>, is total mass ÷ (density of water × base area). The boat’s <strong>average density</strong> is its total mass ÷ the whole volume its hull encloses; it floats only while that is less than water’s. Load too much and the draught exceeds the side height: water pours over the side. For how a real steel ship floats, see <a href=\"../../../engineering/ships/why-ships-float/#ch1\">Why Do Ships Float?, chapter 1</a>; for why she does not tip over, see <a href=\"../../../engineering/ships/why-ships-float/#ch3\">Why Do Ships Float?, chapter 3</a>.",
     s4t: "A steel boat",
     s4lgLine: "draught as cargo is added (up to the side height)",
     s4lgTrail: "cargo you tried",
@@ -334,8 +335,9 @@ const STR = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../chemistry/reactions/mass-conservation/\">Law of Conservation of Mass: Definition, Examples and Math</a>: <a href=\"../../../chemistry/reactions/mass-conservation/#step7\">its step 7</a>",
     "site.bl.2": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../../earth/climate/how-weather-is-forecast/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../earth/climate/how-weather-is-forecast/#ch7\">its chapter 7</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.4": "<a href=\"../density/\">Density: Formula, Units, Table and How to Calculate It</a>: <a href=\"../density/#step3\">its step 3</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../density/#step8\">its step 8</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../density/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.3": "<a href=\"../../../engineering/ships/why-ships-float/\">Why Do Ships Float, and Why Did the Titanic Sink?</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../engineering/ships/why-ships-float/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.4": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.5": "<a href=\"../density/\">Density: Formula, Units, Table and How to Calculate It</a>: <a href=\"../density/#step3\">its step 3</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../density/#step8\">its step 8</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../density/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = 'en';

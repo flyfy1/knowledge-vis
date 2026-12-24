@@ -1,0 +1,119 @@
+{
+  "slug": "how-radar-works",
+  "kind": "essay",
+  "category": "signal",
+  "subtopic": "systems",
+  "stage": "senior",
+  "status": "live",
+  "path": "signal/systems/how-radar-works/",
+  "tags": [
+    { "zh": "雷达", "en": "Radar" },
+    { "zh": "信号处理", "en": "Signal Processing" },
+    { "zh": "天气", "en": "Weather" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-24",
+  "category": "signal",
+  "subtopic": "systems",
+  "stage": "senior",
+  "path": "signal/systems/how-radar-works/",
+  "tags": [
+    {
+      "zh": "雷达",
+      "en": "Radar"
+    },
+    {
+      "zh": "信号处理",
+      "en": "Signal Processing"
+    },
+    {
+      "zh": "天气",
+      "en": "Weather"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "data.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224b",
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；写作时对照过公开来源，清单见 BRIEF.md。少数网页已经打不开或拒绝自动读取，相关内容取自存档副本，正文或来源表注明。第 8 章的地面位移是哥白尼哨兵 1 号的真实数据，由 COMET 处理。模型数字由页面代码算出并有测试钉住。没有雷达工程师、气象学家或医生审过。",
+    "en": "Written by Claude Code (claude-opus-5-6). Claims were checked against public sources, listed in BRIEF.md. A few pages no longer open or refuse automated reading, so material from them comes from archive copies, as marked in the text or the source list. The ground movement in Chapter 8 is real Copernicus Sentinel-1 data, processed by COMET. Model numbers come from the page’s own code and are pinned by tests. No radar engineer, meteorologist or physician has checked it."
+  },
+  "dynamicKeys": {
+    "ch2.say": [
+      "pt",
+      "ptno",
+      "rain",
+      "rainno"
+    ],
+    "ch3.say": [
+      "hit",
+      "hitw",
+      "miss",
+      "missw"
+    ],
+    "ch4.say": [
+      "merged",
+      "just",
+      "clear",
+      "side"
+    ],
+    "ch5.say": [
+      "ok",
+      "far",
+      "fast",
+      "fastflip",
+      "both"
+    ],
+    "ch6.say": [
+      "plain",
+      "bright",
+      "hail"
+    ],
+    "ch6.cv": [
+      "mp",
+      "conv",
+      "trop"
+    ],
+    "ch8.say": [
+      "up",
+      "down",
+      "flat",
+      "none",
+      "across"
+    ],
+    "u": [
+      "km",
+      "m",
+      "ms",
+      "mmh",
+      "dbz",
+      "db",
+      "pct",
+      "per",
+      "times",
+      "x",
+      "pulses",
+      "mhz",
+      "cm",
+      "one"
+    ]
+  }
+}

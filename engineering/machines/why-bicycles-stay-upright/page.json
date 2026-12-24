@@ -1,0 +1,44 @@
+{
+  "slug": "why-bicycles-stay-upright",
+  "kind": "essay",
+  "category": "engineering",
+  "subtopic": "machines",
+  "stage": "senior",
+  "status": "live",
+  "path": "engineering/machines/why-bicycles-stay-upright/",
+  "tags": [
+    { "zh": "自行车", "en": "Bicycles" },
+    { "zh": "力学", "en": "Mechanics" },
+    { "zh": "机械", "en": "Machines" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-24",
+  "category": "engineering",
+  "subtopic": "machines",
+  "stage": "senior",
+  "path": "engineering/machines/why-bicycles-stay-upright/",
+  "tags": [
+    { "zh": "自行车", "en": "Bicycles" },
+    { "zh": "力学", "en": "Mechanics" },
+    { "zh": "机械", "en": "Machines" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；事实和数字在 2026-12-24 打开来源核对，只读到摘要的来源在页面上注明。模型数字由页面代码算出并有测试钉住，自行车模型的矩阵、特征值和自稳速度与 2007 年论文印出的数字一致。2026-12-24 由另一个没有参与写作的 Claude Code 会话（同一模型）独立评审并修改；没有经过自行车工程师审阅。",
+    "en": "Written by Claude Code (claude-opus-5-6). Facts and figures were checked against sources opened on 2026-12-24, and the page says where only an abstract was read. Model numbers come from the page's own code and are pinned by tests; the bicycle model's matrices, eigenvalues and self-stable speeds match those printed in the 2007 paper. Independently reviewed and corrected on 2026-12-24 by a separate Claude Code session that took no part in the writing (same model); not reviewed by a bicycle engineer."
+  },
+  "dynamicKeys": {
+    "u": ["kmh", "deg", "dps", "ps", "s", "m", "cm", "pct", "teeth", "rpm", "n", "w", "g", "mps"],
+    "ch1.say": ["topple", "over", "weave", "growing", "edge", "settle", "capsize", "coastfell", "coaston"],
+    "ch2.say": ["base", "some", "open", "none", "tms"],
+    "ch4.say": ["plan", "tiny", "slip", "far", "fall", "nofall"],
+    "ch7.say": ["ok", "spin", "slow", "heavy"],
+    "ch8.say": ["air", "tyre", "hill"],
+    "ch8.cv": ["air", "tyre", "hill", "drive"],
+    "ch9.say": ["none", "grip", "rear", "front", "both", "flip"]
+  }
+}

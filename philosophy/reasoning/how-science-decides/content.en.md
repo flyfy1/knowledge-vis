@@ -274,7 +274,7 @@ With the Sobral result and a limit of 5 seconds of arc, “exactly 1.75” is ah
 
 Now look at the blurred set again. If you believe that its error is small, it all but “refutes” Einstein. But when an instrument misbehaves, the true error is much more than the scatter between measurements. This is the last chapter’s question once more: is the theory wrong, or the instrument?
 
-People who score theories this way are called Bayesians. The strength of the approach is that it can say *how much* the evidence supports something, which is the piece missing from Popper. Its difficulties are where the starting confidence comes from, and how to list every rival when the theory is something as large as general relativity. {.take}
+People who score theories this way are called Bayesians. The strength of the approach is that it can say *how much* the evidence supports something, which is the piece missing from Popper. Its difficulties are where the starting confidence comes from, and how to list every rival when the theory is something as large as general relativity. For comparing ideas that are hard to test, see [[where-is-everybody#ch9|The Fermi Paradox Explained, chapter 9]]. {.take}
 
 For why light bends at all, see [[gravitational-lensing#step0|gravitational lensing]]. The error of 0.15 arcsec for the blurred set covers only the scatter between plates. It is an upper limit that I converted from a letter in which Eddington guessed a “probable error” below 0.1 arcsec. It leaves out the error from the faulty instrument, which matters more and for which the report gave no figure. {#h.src .take}
 
@@ -409,7 +409,7 @@ When a claim makes you suspicious, look for these signs:
 
 One sign alone settles nothing, and serious research is sometimes guilty of one. Several together are a warning.
 
-Not being science does not make something worthless. Ethics, mathematics and literature do not rest on experiments, and they do not pretend to. The list is only for claims that say they have scientific evidence. Why people come to believe things that do not hold up is not covered here. [[why-we-believe-wrong-things#ch1|Another essay, on confirmation bias and the Dunning–Kruger effect]], is about that. For what is at stake when more than a hundred researchers call a theory of consciousness pseudoscience, see [[what-consciousness-is#ch7|What Is Consciousness?, chapter 7]]. {.take}
+Not being science does not make something worthless. Ethics, mathematics and literature do not rest on experiments, and they do not pretend to. The list is only for claims that say they have scientific evidence. Why people come to believe things that do not hold up is not covered here. [[why-we-believe-wrong-things#ch1|Another essay, on confirmation bias and the Dunning–Kruger effect]], is about that. For what is at stake when more than a hundred researchers call a theory of consciousness pseudoscience, see [[what-consciousness-is#ch7|What Is Consciousness?, chapter 7]]. For how to use a word that has no sharp edge, see [[why-achilles-catches-the-tortoise#ch6|Zeno’s Paradox and Other Famous Paradoxes, chapter 6]]. {.take}
 
 ## Does scientific consensus count as evidence? {#ch8}
 

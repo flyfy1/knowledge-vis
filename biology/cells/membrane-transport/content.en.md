@@ -374,7 +374,7 @@ s4none: "ATP supply 0%, leak ×{l}: the pump does nothing, so there is no balanc
 s4cut: "No ATP, so the pump has stopped and Na⁺ only comes in: from {c0} mM to {c60} mM after 60 minutes and {c1} mM after 300. The outside is at 145 mM, and the difference fades away."
 :::
 
-The difference is worth its price, because it works like a charged battery. Nerve cells use it for [[neuroscience-basics#step0|the resting voltage]] and every signal; the next section uses it to pull in sugar. {#x4p1 .explain}
+The difference is worth its price, because it works like a charged battery. Nerve cells use it for [[neuroscience-basics#step0|the resting voltage]] and every signal; the next section uses it to pull in sugar. For how the ATP that the pump spends is made, see [[how-cells-make-energy#ch6|Cellular Respiration Explained, chapter 6]]. {#x4p1 .explain}
 
 ## Secondary active transport: how does the gut pull in glucose against the difference? {#step10 h2=h10t pre=1}
 

@@ -70,7 +70,7 @@ s2step: "STEP 2 · "
 s2k: SPEED AND PITCH
 :::
 
-This step answers: how is **frequency** (vibrations per second, in hertz, Hz) related to pitch? Drag the frequency: in a 20 ms (0.02 s) window the number of full vibrations on the curve = frequency × 0.02. Higher frequency means a higher note. “Listen” plays a quiet pure tone (only when you press, and it stops itself after 1.2 s). {#s2e .explain}
+This step answers: how is **frequency** (vibrations per second, in hertz, Hz) related to pitch? Drag the frequency: in a 20 ms (0.02 s) window the number of full vibrations on the curve = frequency × 0.02. Higher frequency means a higher note. “Listen” plays a quiet pure tone (only when you press, and it stops itself after 1.2 s). For how such a thin string can be heard at all, see [[how-instruments-make-sound#ch2|How Do Instruments Make Sound?, chapter 2]]. {#s2e .explain}
 
 ::: html step2-2
 s2cv: The vibration curve over 20 ms

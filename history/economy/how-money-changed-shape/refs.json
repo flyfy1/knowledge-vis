@@ -33,6 +33,11 @@
    "anchor": null
   },
   {
+   "from": "ch8.limit",
+   "to": "what-the-columbian-exchange-changed",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch9.limit",
    "to": "what-sets-an-exchange-rate",
    "anchor": "ch7"
@@ -111,6 +116,24 @@
     {
      "from": "ch1",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "what-the-columbian-exchange-changed",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "what-caused-the-french-revolution",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch7"
     }
    ]
   }

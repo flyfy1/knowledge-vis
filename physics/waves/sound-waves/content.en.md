@@ -246,7 +246,7 @@ nav3: "Timbre"
 s4k: "Timbre"
 :::
 
-What gives a sound its particular character at a given pitch is its **timbre**. Instruments and voices rarely produce a pure sine wave. They produce a sum of sine waves: a **fundamental** at frequency f₀ plus **harmonics** at 2f₀, 3f₀, … (the nth harmonic is n times the fundamental frequency). Below, f₀ = 220 Hz and the sliders set the amplitude of each harmonic. The first plot is the summed waveform (across: time in ms; the grey dashed line is the fundamental alone, a pure tone). The second is the **spectrum**: one bar per component, placed at its frequency, as tall as its amplitude. Point an oscilloscope-style phone app at yourself and say “aah” and you will see the same kind of repeating, angular waveform. {#s4e .explain}
+What gives a sound its particular character at a given pitch is its **timbre**. Instruments and voices rarely produce a pure sine wave. They produce a sum of sine waves: a **fundamental** at frequency f₀ plus **harmonics** at 2f₀, 3f₀, … (the nth harmonic is n times the fundamental frequency). Below, f₀ = 220 Hz and the sliders set the amplitude of each harmonic. The first plot is the summed waveform (across: time in ms; the grey dashed line is the fundamental alone, a pure tone). The second is the **spectrum**: one bar per component, placed at its frequency, as tall as its amplitude. Point an oscilloscope-style phone app at yourself and say “aah” and you will see the same kind of repeating, angular waveform. The first moment of a sound also helps us recognise an instrument; see [[how-instruments-make-sound#ch9|How Do Instruments Make Sound?, chapter 9]]. {#s4e .explain}
 
 ::: html step3-2
 lg4Wave: "Cyan: all components added up"
@@ -331,7 +331,7 @@ th2: "This is a one-way trip, so there is no halving: d = v × Δt. Thunder 6 se
 th3: "Quick rule: divide the seconds by 3 for kilometres, or by 5 for miles."
 :::
 
-The <a class="xlink" href="https://www.weather.gov/safety/lightning-science-thunder" rel="noopener">US National Weather Service</a> gives the mile version, and adds a warning: if you can hear thunder, you are close enough to be struck. Get indoors first, then count. {#thp .explain}
+The <a class="xlink" href="https://www.weather.gov/safety/lightning-science-thunder" rel="noopener">US National Weather Service</a> gives the mile version, and adds a warning: if you can hear thunder, you are close enough to be struck. Get indoors first, then count. For why the count gives only the distance of the last flash, see [[how-lightning-forms#ch6|How Does Lightning Form?, chapter 6]]; for why thunder rumbles, see [[how-lightning-forms#ch5|How Does Lightning Form?, chapter 5]]. {#thp .explain}
 
 ::: strings
 c5a: "You and the wall (across: distance in m)"

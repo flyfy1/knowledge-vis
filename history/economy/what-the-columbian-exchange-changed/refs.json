@@ -1,0 +1,174 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-the-columbian-exchange-changed",
+ "refs": [
+  {
+   "from": "ch1.p2",
+   "to": "why-farming-began",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "how-money-changed-shape",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "why-farming-began",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "public-health",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "body-in-balance",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "what-the-black-death-changed",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "what-the-black-death-changed",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "what-caused-the-french-revolution",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "why-the-industrial-revolution-started-in-britain",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "why-the-industrial-revolution-started-in-britain",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "why-fewer-babies",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "why-farming-began",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "why-spicy-is-not-a-taste",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "why-inventions-spread-slowly",
+   "anchor": null
+  },
+  {
+   "from": "ch8.p6",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "why-dynasties-cycle",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "food-web",
+   "anchor": null
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "why-spicy-is-not-a-taste",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-money-changed-shape",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "what-the-black-death-changed",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-farming-began",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-the-industrial-revolution-started-in-britain",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-dynasties-cycle",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "public-health",
+  "body-in-balance",
+  "numbers-lie",
+  "how-we-know-what-causes-what",
+  "food-web"
+ ],
+ "bindings": [
+  "ch3.a",
+  "ch3.apk",
+  "ch3.b",
+  "ch3.bpk",
+  "ch4.s80",
+  "ch4.s90",
+  "ch4.s95",
+  "ch6.after",
+  "ch6.central",
+  "ch7.pot",
+  "ch7.best",
+  "ch7.wheat",
+  "ch7.ratio",
+  "ch7.even",
+  "ch7.half",
+  "ch9.one",
+  "ch9.eight",
+  "ch9.mean"
+ ]
+}

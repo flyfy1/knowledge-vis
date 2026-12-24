@@ -137,6 +137,15 @@
    ]
   },
   {
+   "from": "do-animals-have-language",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "prisoners-dilemma",
    "links": [
     {

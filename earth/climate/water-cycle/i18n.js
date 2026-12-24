@@ -73,7 +73,7 @@ const STR = {
     s2t: "凝结：云是怎么形成的？",
     nav1: "成云",
     s2k: "成云",
-    s2e: "看不见的水汽，在哪个高度、为什么变成看得见的云？空气能装下的水汽有上限，叫作<strong>饱和</strong>；这个上限随温度降低而变小。本页用「每千克空气最多装多少克水汽」来量它。风把空气推上山坡，或者热空气自己往上升，高处的气压更低（<a href=\"../../../physics/matter/pressure/#step3\">压强页：为什么高处气压小</a>），空气就膨胀、变冷；还没有云时，大约每升高 1 千米冷 9.8 ℃。空气带着的水汽不变，上限却越来越小。两者相等的高度叫<strong>云底</strong>。如果山脚的空气已经饱和，云就从地面开始，叫作<strong>雾</strong>。空气里的水汽开始凝结的温度叫<strong>露点</strong>，每升高 1 千米只降约 1.8 ℃，所以变冷的空气会追上它。从云底再往上，多出来的水汽就<strong>凝结</strong>成很小的水滴，这就是云。凝结会放出热，所以在云里上升时降温变慢。「每千克空气里的水汽」那张图：纵轴是高度，横轴是每千克空气里的水汽克数。",
+    s2e: "看不见的水汽，在哪个高度、为什么变成看得见的云？空气能装下的水汽有上限，叫作<strong>饱和</strong>；这个上限随温度降低而变小。本页用「每千克空气最多装多少克水汽」来量它。风把空气推上山坡，或者热空气自己往上升，高处的气压更低（<a href=\"../../../physics/matter/pressure/#step3\">压强页：为什么高处气压小</a>），空气就膨胀、变冷；还没有云时，大约每升高 1 千米冷 9.8 ℃。空气带着的水汽不变，上限却越来越小。两者相等的高度叫<strong>云底</strong>。如果山脚的空气已经饱和，云就从地面开始，叫作<strong>雾</strong>。空气里的水汽开始凝结的温度叫<strong>露点</strong>，每升高 1 千米只降约 1.8 ℃，所以变冷的空气会追上它。从云底再往上，多出来的水汽就<strong>凝结</strong>成很小的水滴，这就是云。凝结会放出热，所以在云里上升时降温变慢。「每千克空气里的水汽」那张图：纵轴是高度，横轴是每千克空气里的水汽克数。巧克力从冰箱里拿出来为什么会起水珠，见<a href=\"../../../food/cooking/why-chocolate-turns-white/#ch11\">《巧克力为什么会变白》第 11 章</a>。",
     c2a: "山坡上的一团空气",
     c2b: "每千克空气里的水汽 / 克　（纵轴：高度 千米）",
     s2lgCap: "最多能装（饱和上限）",
@@ -256,10 +256,12 @@ const STR = {
     "site.crumb.sub": "大气与气候",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../atmospheric-circulation/\">大气环流与季风 · 风从哪里来</a>：<a href=\"../atmospheric-circulation/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.2": "<a href=\"../how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../how-weather-is-forecast/#ch7\">该文第 7 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.3": "<a href=\"../../geo/how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>：<a href=\"../../geo/how-rocks-form/#ch4\">该文第 4 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.4": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>：<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch1\">该文第 1 章</a>",
-    "site.bl.5": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch8\">该文第 8 章</a>"
+    "site.bl.2": "<a href=\"../how-lightning-forms/\">闪电是怎么形成的？雷声又是怎么来的</a>：<a href=\"../how-lightning-forms/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.3": "<a href=\"../how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../how-weather-is-forecast/#ch7\">该文第 7 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.4": "<a href=\"../../geo/how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>：<a href=\"../../geo/how-rocks-form/#ch4\">该文第 4 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.5": "<a href=\"../../../food/cooking/why-chocolate-turns-white/\">巧克力为什么会变白</a>：<a href=\"../../../food/cooking/why-chocolate-turns-white/#ch11\">该文第 11 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.6": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>：<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch1\">该文第 1 章</a>",
+    "site.bl.7": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch8\">该文第 8 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -333,7 +335,7 @@ const STR = {
     s2t: "Condensation: how do clouds form?",
     nav1: "Clouds",
     s2k: "Clouds",
-    s2e: "At what height, and why, does invisible vapour turn into a visible cloud? Air can only hold so much water vapour; holding the most it can is called being <strong>saturated</strong>, and that limit shrinks as the air gets colder. Here we measure it as the most grams of vapour one kilogram of air can hold. When wind pushes air up a slope, or warm air rises on its own, the pressure higher up is lower (<a href=\"../../../physics/matter/pressure/#step3\">Pressure: why the air pressure drops with height</a>), so the air expands and cools; before any cloud forms it cools about 9.8 °C for every kilometre it rises. The vapour it carries stays the same while the limit keeps shrinking. The height where they meet is the <strong>cloud base</strong>. If the air at the foot is already saturated, the cloud starts at the ground, and we call it <strong>fog</strong>. The temperature at which vapour in the air starts to condense is its <strong>dew point</strong>; it falls by only about 1.8 °C per kilometre, so the cooling air catches up with it. Above the cloud base the extra vapour <strong>condenses</strong> into tiny droplets, and that is a cloud. Condensing releases heat, so rising air cools more slowly inside a cloud. In the “Vapour per kg of air” chart height runs up the side and grams of vapour per kilogram of air run across.",
+    s2e: "At what height, and why, does invisible vapour turn into a visible cloud? Air can only hold so much water vapour; holding the most it can is called being <strong>saturated</strong>, and that limit shrinks as the air gets colder. Here we measure it as the most grams of vapour one kilogram of air can hold. When wind pushes air up a slope, or warm air rises on its own, the pressure higher up is lower (<a href=\"../../../physics/matter/pressure/#step3\">Pressure: why the air pressure drops with height</a>), so the air expands and cools; before any cloud forms it cools about 9.8 °C for every kilometre it rises. The vapour it carries stays the same while the limit keeps shrinking. The height where they meet is the <strong>cloud base</strong>. If the air at the foot is already saturated, the cloud starts at the ground, and we call it <strong>fog</strong>. The temperature at which vapour in the air starts to condense is its <strong>dew point</strong>; it falls by only about 1.8 °C per kilometre, so the cooling air catches up with it. Above the cloud base the extra vapour <strong>condenses</strong> into tiny droplets, and that is a cloud. Condensing releases heat, so rising air cools more slowly inside a cloud. In the “Vapour per kg of air” chart height runs up the side and grams of vapour per kilogram of air run across. For why chocolate gets wet when it comes out of the fridge, see <a href=\"../../../food/cooking/why-chocolate-turns-white/#ch11\">Why Does Chocolate Turn White?, chapter 11</a>.",
     c2a: "A parcel of air on the slope",
     c2b: "Vapour per kg of air / g   (up: height, km)",
     s2lgCap: "Most it can hold (saturation)",
@@ -516,10 +518,12 @@ const STR = {
     "site.crumb.sub": "Atmosphere & Climate",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../atmospheric-circulation/\">Atmospheric Circulation & Monsoons · Where Winds Come From</a>: <a href=\"../atmospheric-circulation/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.2": "<a href=\"../how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../how-weather-is-forecast/#ch7\">its chapter 7</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.3": "<a href=\"../../geo/how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>: <a href=\"../../geo/how-rocks-form/#ch4\">its chapter 4</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.4": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch1\">its chapter 1</a>",
-    "site.bl.5": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch8\">its chapter 8</a>"
+    "site.bl.2": "<a href=\"../how-lightning-forms/\">How Does Lightning Form, and What Causes Thunder?</a>: <a href=\"../how-lightning-forms/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.3": "<a href=\"../how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../how-weather-is-forecast/#ch7\">its chapter 7</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.4": "<a href=\"../../geo/how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>: <a href=\"../../geo/how-rocks-form/#ch4\">its chapter 4</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.5": "<a href=\"../../../food/cooking/why-chocolate-turns-white/\">Why Does Chocolate Turn White?</a>: <a href=\"../../../food/cooking/why-chocolate-turns-white/#ch11\">its chapter 11</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.6": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch1\">its chapter 1</a>",
+    "site.bl.7": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch8\">its chapter 8</a>"
   }
 };
 let currentLang = 'en';

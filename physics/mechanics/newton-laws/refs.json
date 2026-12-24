@@ -8,6 +8,11 @@
    "anchor": "step1"
   },
   {
+   "from": "s2e",
+   "to": "how-the-pyramids-were-built",
+   "anchor": "ch5"
+  },
+  {
    "from": "s4e",
    "to": "momentum-collision",
    "anchor": "step1"
@@ -21,6 +26,11 @@
    "from": "s5e",
    "to": "how-rockets-reach-orbit",
    "anchor": "ch3"
+  },
+  {
+   "from": "s5e",
+   "to": "how-elevators-work",
+   "anchor": "ch6"
   }
  ],
  "backlinks": [
@@ -56,11 +66,33 @@
    ]
   },
   {
+   "from": "how-elevators-work",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step5"
+    }
+   ]
+  },
+  {
    "from": "why-bridges-stand",
    "links": [
     {
      "from": "ch1",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-the-pyramids-were-built",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step2"
+    },
+    {
+     "from": "ch5",
+     "to": "step3"
     }
    ]
   },
@@ -105,6 +137,15 @@
     {
      "from": "step5",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "why-things-keep-spinning",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step2"
     }
    ]
   },

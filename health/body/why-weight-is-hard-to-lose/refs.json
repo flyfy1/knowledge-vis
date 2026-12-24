@@ -43,7 +43,30 @@
    "anchor": "c1"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-cells-make-energy",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    },
+    {
+     "from": "ch9",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-the-pyramids-were-built",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch1"
+    }
+   ]
+  }
+ ],
  "related": [
   "body-in-balance",
   "thermodynamics",

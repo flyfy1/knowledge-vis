@@ -27,7 +27,7 @@ s0aLab: Adult position (distance to fulcrum)
 s0kLab: Child position (distance to fulcrum)
 :::
 
-Conclusion: **turning is decided by torque, not by force alone; equal torques on the two sides mean balance.** One note: the board’s tilt angle on screen is **schematic** (a bigger torque gap tilts it more), while every torque number is truly computed at g = 10 N/kg. Conditions: forces vertical (gravity), and with the board level the arm is the horizontal distance to the fulcrum. {#s0hint .hint}
+Conclusion: **turning is decided by torque, not by force alone; equal torques on the two sides mean balance.** One note: the board’s tilt angle on screen is **schematic** (a bigger torque gap tilts it more), while every torque number is truly computed at g = 10 N/kg. Conditions: forces vertical (gravity), and with the board level the arm is the horizontal distance to the fulcrum. When the torques do not cancel, the turning speeds up; see [[why-things-keep-spinning#ch4|Torque, Moment of Inertia and Angular Momentum, chapter 4]]. {#s0hint .hint}
 
 ::: html step0-2
 start: Start exploring ↓
@@ -83,7 +83,7 @@ nav2: 2 The Work Ledger
 
 Step 2 · Saving Force Costs Distance: The Work Ledger {#s2k .step-kicker i18n=text}
 
-This step answers: **the part of the force that vanished — did it really disappear for free?** First, a new ledger entry: **work = force × distance moved along the force**, measured in joules (J). Same pry bar (stone G = 600 N): pick an arm ratio, then press “Pry”. The bar turns through one fixed angle; the distance s your hand travels along its arc and the arc length h the stone is lifted are both computed live as “arm × angle”. Below, two “work ledger” bars grow together: the work you put in, Win = F × s, and the work the stone gains, Wout = G × h — watch whether they end up exactly the same length. {#s2e .explain}
+This step answers: **the part of the force that vanished — did it really disappear for free?** First, a new ledger entry: **work = force × distance moved along the force**, measured in joules (J). Same pry bar (stone G = 600 N): pick an arm ratio, then press “Pry”. The bar turns through one fixed angle; the distance s your hand travels along its arc and the arc length h the stone is lifted are both computed live as “arm × angle”. Below, two “work ledger” bars grow together: the work you put in, Win = F × s, and the work the stone gains, Wout = G × h — watch whether they end up exactly the same length. A ramp saves force but not work in the same way; see [[how-the-pyramids-were-built#ch6|How Were the Pyramids Built?, chapter 6]]. {#s2e .explain}
 
 ::: html step2-1
 s2ratioLab: Arm ratio (effort arm : resistance arm)
@@ -92,7 +92,7 @@ s2ledgerIn: Work in Win = F × s
 s2ledgerOut: Work out Wout = G × h
 :::
 
-Conclusion: **saving force always costs distance — save N× the force and your hand travels N× as far; Win = Wout, the work ledger never runs a deficit.** Why it must balance: for one shared angle, arc length = arm × angle, so the arc ratio is the arm ratio — exactly the inverse of the force ratio. It is geometry, not approximation. Conditions: the ideal ledger (no friction, no bar weight). {#s2hint .hint}
+Conclusion: **saving force always costs distance — save N× the force and your hand travels N× as far; Win = Wout, the work ledger never runs a deficit.** Why it must balance: for one shared angle, arc length = arm × angle, so the arc ratio is the arm ratio — exactly the inverse of the force ratio. It is geometry, not approximation. Conditions: the ideal ledger (no friction, no bar weight). Bicycle gears follow the same rule; see [[why-bicycles-stay-upright#ch7|How Do Bicycles Stay Upright?, chapter 7]]. {#s2hint .hint}
 
 ::: strings
 s2replay: Pry again
@@ -118,7 +118,7 @@ s3diag: Pull at an angle
 s3sLab: Rope pulled out, s
 :::
 
-Conclusion: **a fixed pulley saves neither force nor distance — it only changes the direction of the force.** That direction is exactly what it is worth: you can stand on the ground and pull down, lending your own body weight, instead of climbing up to hug the load. Conditions: ideal pulley (no friction, no rope weight); the pull may point along the rope in any direction, its size never changes. {#s3hint .hint}
+Conclusion: **a fixed pulley saves neither force nor distance — it only changes the direction of the force.** That direction is exactly what it is worth: you can stand on the ground and pull down, lending your own body weight, instead of climbing up to hug the load. Conditions: ideal pulley (no friction, no rope weight); the pull may point along the rope in any direction, its size never changes. A fixed pulley saves no force, yet an elevator gets by with a modest motor, thanks to the weight on the other side; see [[how-elevators-work#ch2|Can an Elevator Fall?, chapter 2]]. {#s3hint .hint}
 
 ::: strings
 s3ro: With the fixed pulley: pull force F = <span>{f} N</span>, rope pulled s = {s} m, load rises h = {h} m.<br>Baseline for comparison — lifting directly by hand, no pulley: F is still 200 N, and the load rises exactly as far as your hand lifts it; s and h match to the digit.

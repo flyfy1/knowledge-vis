@@ -8,6 +8,11 @@
    "anchor": "step0"
   },
   {
+   "from": "x6p1",
+   "to": "is-time-travel-possible",
+   "anchor": "ch3"
+  },
+  {
    "from": "s5e",
    "to": "doppler-effect",
    "anchor": "step1"
@@ -16,6 +21,11 @@
    "from": "s5e",
    "to": "how-gravity-bends-time",
    "anchor": "ch3"
+  },
+  {
+   "from": "s5e",
+   "to": "what-entanglement-is",
+   "anchor": "ch8"
   },
   {
    "from": "s6e",
@@ -58,6 +68,15 @@
     {
      "from": "ch10",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-achilles-catches-the-tortoise",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step6"
     }
    ]
   },
@@ -106,6 +125,40 @@
     {
      "from": "ch4",
      "to": "step6"
+    }
+   ]
+  },
+  {
+   "from": "is-time-travel-possible",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step6"
+    },
+    {
+     "from": "ch2",
+     "to": "step3"
+    },
+    {
+     "from": "ch3",
+     "to": "step1"
+    },
+    {
+     "from": "ch4",
+     "to": "step6"
+    }
+   ]
+  },
+  {
+   "from": "what-entanglement-is",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step5"
+    },
+    {
+     "from": "ch8",
+     "to": "step2"
     }
    ]
   },

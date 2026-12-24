@@ -87,6 +87,15 @@
    ]
   },
   {
+   "from": "how-radar-works",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "lti-systems",
    "links": [
     {

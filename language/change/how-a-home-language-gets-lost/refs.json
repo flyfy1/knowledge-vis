@@ -38,6 +38,11 @@
    "anchor": null
   },
   {
+   "from": "ch9.limit",
+   "to": "how-many-languages-are-there",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch10.p1",
    "to": "how-we-know-what-causes-what",
    "anchor": "ch2"
@@ -72,6 +77,19 @@
     {
      "from": "ch8",
      "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-many-languages-are-there",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch7"
+    },
+    {
+     "from": "ch8",
+     "to": "ch9"
     }
    ]
   },

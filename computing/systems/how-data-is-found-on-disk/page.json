@@ -21,7 +21,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261223b",
+  "version": "20261224a",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；六个模型在页面上运行，文中的模型数字由它们算出并有测试钉住。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; the six models run on the page, and the model numbers in the text come from them and are pinned by tests."

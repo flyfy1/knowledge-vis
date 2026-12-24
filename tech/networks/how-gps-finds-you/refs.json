@@ -53,6 +53,11 @@
    "anchor": null
   },
   {
+   "from": "ch3.limit",
+   "to": "how-radar-works",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch5.limit",
    "to": "what-causes-the-northern-lights",
    "anchor": "ch8"
@@ -134,6 +139,15 @@
    ]
   },
   {
+   "from": "is-time-travel-possible",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
    "from": "relativity",
    "links": [
     {
@@ -156,6 +170,15 @@
    "links": [
     {
      "from": "step3",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-radar-works",
+   "links": [
+    {
+     "from": "ch3",
      "to": "ch3"
     }
    ]

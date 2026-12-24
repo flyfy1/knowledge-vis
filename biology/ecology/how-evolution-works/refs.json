@@ -78,6 +78,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch7.limit",
+   "to": "where-is-everybody",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch9.m3",
    "to": "why-we-age",
    "anchor": "ch3"
@@ -102,6 +107,15 @@
     },
     {
      "from": "ch3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-cells-divide",
+   "links": [
+    {
+     "from": "ch9",
      "to": "ch2"
     }
    ]
@@ -139,6 +153,19 @@
     {
      "from": "ch1",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "where-is-everybody",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch7"
+    },
+    {
+     "from": "ch7",
+     "to": "ch10"
     }
    ]
   },

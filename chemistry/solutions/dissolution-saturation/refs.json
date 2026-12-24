@@ -42,6 +42,24 @@
    ]
   },
   {
+   "from": "why-volcanoes-erupt",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "why-oil-and-water-dont-mix",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "how-coffee-and-tea-extract",
    "links": [
     {

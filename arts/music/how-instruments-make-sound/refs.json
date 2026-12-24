@@ -1,0 +1,151 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-instruments-make-sound",
+ "refs": [
+  {
+   "from": "ch1.p2",
+   "to": "fourier",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "why-notes-sound-good-together",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "frequency-response",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "resonance",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "fourier",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "standing-wave",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "why-notes-sound-good-together",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p8",
+   "to": "why-notes-sound-good-together",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "standing-wave",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "vowel-space",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "sound-vibration",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "why-rhythm-moves-us",
+   "anchor": null
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "why-notes-sound-good-together",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    },
+    {
+     "from": "ch5",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "why-rhythm-moves-us",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "vowel-space",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "sound-vibration",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "sound-waves",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "standing-wave",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "resonance",
+  "frequency-response",
+  "fourier"
+ ],
+ "bindings": [
+  "ch2.flat",
+  "ch2.guitar",
+  "ch2.pipa",
+  "ch3.mid5",
+  "ch3.edge5",
+  "ch3.need",
+  "ch3.f100",
+  "ch3.c100",
+  "ch3.f99",
+  "ch3.c99",
+  "ch4.c4",
+  "ch6.o50",
+  "ch6.c50",
+  "ch6.o60",
+  "ch6.c60",
+  "ch6.oe",
+  "ch6.ce",
+  "ch8.best"
+ ]
+}

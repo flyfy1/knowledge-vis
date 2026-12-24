@@ -97,7 +97,7 @@ toc: Why a flat disc?
 
 Shrink and you spin faster. Spin can stop gas falling towards the axis, but not from being squashed along it, so the cloud collapses into a disc. {.law}
 
-Sit on a swivel chair, start turning with your arms out, then pull them in. You suddenly spin faster, though nobody pushed you. What stays the same is **angular momentum**: mass times distance from the axis times the speed around it. When the distance drops, the speed has to rise. The same rule makes [[kepler-orbits#step1|a planet speed up when it comes close to the Sun]].
+Sit on a swivel chair, start turning with your arms out, then pull them in. You suddenly spin faster, though nobody pushed you. What stays the same is **angular momentum**: mass times distance from the axis times the speed around it. When the distance drops, the speed has to rise. The same rule makes [[kepler-orbits#step1|a planet speed up when it comes close to the Sun]]. For where the extra energy comes from when the arms go in, see [[why-things-keep-spinning#ch3|Torque, Moment of Inertia and Angular Momentum, chapter 3]].
 
 Stars are born in cold, dense cloud cores about a third of a light-year across. [[how-stars-live-and-die#ch1|Which clouds collapse]] is the subject of another essay. Cores turn extremely slowly: on average the energy of their rotation is only a few per cent of the energy of their gravity <span class="tag ob">Measured</span>, and in some it is far less. At first that hardly matters. But a core has to shrink a few million times over to become a Sun, and along the way the spin takes charge.
 
@@ -514,7 +514,7 @@ Until 1995 we knew of only one planetary system around a Sun-like star, and it w
 
 By 24 December 2026 NASA's Exoplanet Archive listed {=ch10.count} confirmed planets. On orbits close to the star, the commonest kind is one the Solar System does not have: bigger than the Earth and smaller than Neptune. A 2018 study estimated that about 30% of Sun-like stars have planets of the Earth's size or larger on orbits of up to a little over a year, usually more than one.
 
-But take care. [[kepler-orbits#step5|Most planets never pass in front of their star]], and big, close-in ones are the easiest to find. We are still poor at seeing planets like the Earth and Jupiter, so nobody can yet say how unusual the Solar System is.
+But take care. [[kepler-orbits#step5|Most planets never pass in front of their star]], and big, close-in ones are the easiest to find. We are still poor at seeing planets like the Earth and Jupiter, so nobody can yet say how unusual the Solar System is. For how many planets in the galaxy might suit life, see [[where-is-everybody#ch3|The Fermi Paradox Explained, chapter 3]].
 
 ### Systems being born {#h.disc .sub3}
 

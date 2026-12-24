@@ -203,13 +203,13 @@ ch3.read.bob: Bob on his own: share answering 1 (Alice uses angle one / angle tw
 :::
 
 ::: prose ch3-3
-The best angles are Alice 0° and 45°, Bob 22.5° and −22.5°, giving a win rate of cos²22.5° ≈ 85.4%. Written as correlations, the sum of the correlation coefficients over the four combinations is S = 2√2 ≈ 2.83, above the classical limit of 2. This is a **violation of Bell's inequality**: the answers of the two players are correlated in a way that no “pre-written table of answers” can reproduce. The 2022 Nobel Prize in Physics went to researchers who tested this in experiments. {#ch3.p3}
+The best angles are Alice 0° and 45°, Bob 22.5° and −22.5°, giving a win rate of cos²22.5° ≈ 85.4%. Written as correlations, add the correlation coefficients of the other three combinations and subtract the one for x = y = 1: this gives S = 2√2 ≈ 2.83, above the classical limit of 2. This is a **violation of Bell's inequality**: the answers of the two players are correlated in a way that no “pre-written table of answers” can reproduce. The 2022 Nobel Prize in Physics went to researchers who tested this in experiments. For what exactly this rules out, see [[what-entanglement-is#ch9|Quantum Entanglement Explained, chapter 9]]. {#ch3.p3}
 
 Can Alice use this to send a message to Bob? Look at the last reading: whichever angle Alice uses, Bob on his own sees 50% answering 1. The simulator computes exactly 50%; the deviation you see is just sampling noise. The correlation becomes visible only when the two compare answers afterwards, and comparing answers needs ordinary communication. So entanglement **cannot send messages faster than light**. {#ch3.p4}
 
 Why does entanglement matter for computing? A Bell state cannot be split into “the state of the first qubit” times “the state of the second qubit”. As the number of qubits grows, describing the whole system means giving every combination its own amplitude. The next chapter counts those amplitudes. {#ch3.p5}
 
-The entanglement and measurement here are ideal. Real Bell experiments must close loopholes, such as detectors that miss some of the particles, or distances too short to rule out the two sides communicating in time. {#ch3.limit .take}
+The entanglement and measurement here are ideal. Real Bell experiments must close loopholes, such as detectors that miss some of the particles, or distances too short to rule out the two sides communicating in time. For how these loopholes were closed one by one, see [[what-entanglement-is#ch7|Quantum Entanglement Explained, chapter 7]]. {#ch3.limit .take}
 :::
 
 ::: strings

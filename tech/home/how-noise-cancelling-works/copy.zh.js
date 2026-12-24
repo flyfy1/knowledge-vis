@@ -306,7 +306,8 @@ window.ESSAY_COPY.zh = {
   "site.bl.5": "<a href=\"../../../physics/waves/sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../../../physics/waves/sound-waves/#step2\">该课第 2 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.6": "<a href=\"../../../signal/systems/convolution/\">卷积 · 一步一交互</a>：<a href=\"../../../signal/systems/convolution/#step5\">该课第 5 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.7": "<a href=\"../../../signal/systems/frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>：<a href=\"../../../signal/systems/frequency-response/#step4\">该课第 4 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
-  "site.bl.8": "<a href=\"../../../signal/systems/lti-systems/\">冲激与 LTI · 给系统一巴掌</a>：<a href=\"../../../signal/systems/lti-systems/#step2\">该课第 2 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.8": "<a href=\"../../../signal/systems/how-radar-works/\">雷达原理：一声回波怎么说出距离、速度和雨量</a>：<a href=\"../../../signal/systems/how-radar-works/#ch11\">该文第 11 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.9": "<a href=\"../../../signal/systems/lti-systems/\">冲激与 LTI · 给系统一巴掌</a>：<a href=\"../../../signal/systems/lti-systems/#step2\">该课第 2 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../signal/control/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>"
 };

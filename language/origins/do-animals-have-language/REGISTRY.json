@@ -1,0 +1,62 @@
+{
+  "slug": "do-animals-have-language",
+  "path": "language/origins/do-animals-have-language/",
+  "category": "language",
+  "subtopic": "origins",
+  "stage": "senior",
+  "title": { "zh": "动物有语言吗：从蜜蜂的舞蹈说起", "en": "Do Animals Have Language? What Bees, Birds and Whales Can Say" },
+  "desc": {
+    "zh": "动物有语言吗？动物会交流，有些叫声确实在说外面的事；算不算语言，要看怎么定义。蜜蜂跳舞、猴子报警、鲸的咔嗒声、学手语的猩猩，附六个可以动手的模型。",
+    "en": "Do animals have language? They communicate, and some calls carry news about the world. Whether that is language depends on the definition. Six models to try."
+  },
+  "tags": [
+    { "zh": "动物交流", "en": "Animal Communication" },
+    { "zh": "语言的定义", "en": "What Counts as Language" },
+    { "zh": "蜜蜂舞蹈", "en": "Waggle Dance" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "design-features-of-language", "anchor": "#ch1",
+      "title": { "zh": "语言的设计特征：把“有没有语言”拆开", "en": "Design features of language" },
+      "desc": { "zh": "有所指、说不在眼前的事、说新的、靠学习、两层结构：一样一样查。", "en": "Reference, displacement, novelty, learning, two layers: check them one at a time." },
+      "aliases": { "zh": ["霍凯特的设计特征", "人类语言的特点", "动物语言和人类语言的区别"], "en": ["Hockett's design features", "characteristics of human language", "animal communication vs human language"] },
+      "relatedPages": ["how-children-learn-to-talk"]
+    },
+    {
+      "id": "waggle-dance-code", "anchor": "#ch2",
+      "title": { "zh": "蜜蜂的 8 字舞：角度是方向，时间是距离", "en": "The waggle dance: angle for direction, time for distance" },
+      "desc": { "zh": "竖直向上代表太阳；摇得越久，花越远。一支舞约 7 比特。", "en": "Straight up stands for the Sun, and a longer waggle means farther. About 7 bits a dance." },
+      "aliases": { "zh": ["蜜蜂舞蹈", "蜜蜂怎么交流", "8字舞和圆圈舞的区别", "摇摆舞"], "en": ["waggle dance", "bee dance", "how do bees communicate", "round dance"] },
+      "relatedPages": ["entropy"]
+    },
+    {
+      "id": "referential-alarm-calls", "anchor": "#ch4",
+      "title": { "zh": "有所指的报警声", "en": "Referential alarm calls" },
+      "desc": { "zh": "长尾黑颚猴对豹、鹰、蛇叫法不同，听者反应也不同；像不像词仍有争论。", "en": "Vervets call differently for leopard, eagle and snake, and listeners respond to match; whether that makes words is disputed." },
+      "aliases": { "zh": ["长尾黑颚猴的报警叫声", "动物报警声"], "en": ["vervet monkey alarm calls", "functionally referential signals"] },
+      "relatedPages": ["signal-detection", "natural-selection"]
+    },
+    {
+      "id": "animal-syntax-evidence", "anchor": "#ch5",
+      "title": { "zh": "动物的叫声组合算不算句法", "en": "Do animal call combinations count as syntax?" },
+      "desc": { "zh": "山雀在乎两种叫声的顺序；这算不算句法，两边各有道理。", "en": "Tits care about the order of two calls; whether to call that syntax is argued both ways." },
+      "aliases": { "zh": ["鸟类句法", "山雀的叫声组合"], "en": ["bird syntax", "compositional syntax in animals", "Japanese tit calls"] },
+      "relatedPages": []
+    },
+    {
+      "id": "recursion-in-language", "anchor": "#ch9",
+      "title": { "zh": "语言里的嵌套与记性", "en": "Nesting in language, and its limits" },
+      "desc": { "zh": "一层套一层要记住没合上的有几个；记性有限的听者总有一层会失败。", "en": "Nesting means remembering what is still open, and any listener with a limited memory fails at some depth." },
+      "aliases": { "zh": ["语言的递归", "中心嵌套"], "en": ["recursion in human language", "centre embedding", "center embedding"] },
+      "relatedPages": ["what-computers-cannot-compute"]
+    },
+    {
+      "id": "animal-communication-frontier", "anchor": "#ch10",
+      "title": { "zh": "前沿：AI 能翻译动物吗（2026 年 12 月）", "en": "Frontier: can AI translate animals? (December 2026)" },
+      "desc": { "zh": "AI 会分类、找规律、猜下一声；还没有哪个系统能翻译动物的话。", "en": "AI sorts, finds patterns and predicts the next sound; no system yet translates an animal." },
+      "aliases": { "zh": ["AI 翻译动物语言", "破译鲸语"], "en": ["AI animal translation", "can AI decode animal language", "DolphinGemma"] },
+      "relatedPages": ["how-a-chatbot-writes", "why-a-few-words-do-most-of-the-work", "how-lost-scripts-are-read"]
+    }
+  ]
+}

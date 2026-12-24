@@ -228,7 +228,7 @@ np: neap
 
 Two more things help. First, spring tides often come **a day or two after** the full Moon, not on the day. Water needs time to respond. Boston’s data give a delay of about {=ch4.lag} hours. It is also one reason why the famous bore on China’s Qiantang River is celebrated on the 18th of the lunar month and not on the 15th, the day of the full Moon. Second, the Moon’s orbit is not a circle. At its closest, its tidal force is {=ch4.peri} times that at its farthest. When a spring tide meets a close Moon, the range is especially large.
 
-Fig. 5 uses two parts of the tide. A real tide has dozens, and Chapter 8 adds the main ones. For the days of the Chinese month on which new and full Moon fall, see [[how-calendars-keep-time#ch7|Why Do We Have Leap Years?, chapter 7]]. {.take}
+Fig. 5 uses two parts of the tide. A real tide has dozens, and Chapter 8 adds the main ones. For the days of the Chinese month on which new and full Moon fall, see [[how-calendars-keep-time#ch7|Why Do We Have Leap Years?, chapter 7]]. For what happens when a storm surge meets a spring tide, see [[how-hurricanes-form#ch9|How Do Hurricanes Form?, chapter 9]]. {.take}
 
 ## Are there really two tidal bulges in the ocean? {#ch5}
 
@@ -482,7 +482,7 @@ Older records are in the rocks. In South Australia, layers laid down by tides ab
 
 The Moon itself finished this journey long ago. The Earth raises much stronger tides in the Moon, and they slowed its spin until it matched its orbit. That is why [[moon-phases#step4|the same face always looks our way]].
 
-You cannot run today’s brake backwards for ever. A closer Moon raises stronger tides and so moves away faster. If friction had always worked as it does today, the Moon would have been next to the Earth about {=ch9.back} billion years ago, yet it is over four billion years old. Friction depends on the shape of the ocean basins. Model studies suggest that today’s oceans are close to resonance, so the brake is stronger now than for most of the past. For how the Moon came to be, see [[how-the-solar-system-formed#ch7|How Did the Solar System Form?, chapter 7]]. {.take}
+You cannot run today’s brake backwards for ever. A closer Moon raises stronger tides and so moves away faster. If friction had always worked as it does today, the Moon would have been next to the Earth about {=ch9.back} billion years ago, yet it is over four billion years old. Friction depends on the shape of the ocean basins. Model studies suggest that today’s oceans are close to resonance, so the brake is stronger now than for most of the past. For how the Moon came to be, see [[how-the-solar-system-formed#ch7|How Did the Solar System Form?, chapter 7]]. For how the length of the day has changed in recent decades, see [[why-things-keep-spinning#ch10|Torque, Moment of Inertia and Angular Momentum, chapter 10]]. {.take}
 
 ## Tidal energy and open questions: what is still being worked out? {#ch10}
 

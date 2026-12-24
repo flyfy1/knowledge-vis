@@ -88,6 +88,11 @@
    "anchor": "step5"
   },
   {
+   "from": "ch4.limit",
+   "to": "how-radar-works",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch5.p1",
    "to": "chaos-threebody",
    "anchor": "step3"
@@ -148,6 +153,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch6.limit",
+   "to": "how-hurricanes-form",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch7.p1",
    "to": "water-cycle",
    "anchor": "step0"
@@ -166,6 +176,16 @@
    "from": "ch7.p2",
    "to": "thermodynamics",
    "anchor": "step1"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "how-hurricanes-form",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "how-hurricanes-form",
+   "anchor": "ch6"
   },
   {
    "from": "ch8.p1",
@@ -208,6 +228,23 @@
     {
      "from": "step7",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-hurricanes-form",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch7"
+    },
+    {
+     "from": "ch4",
+     "to": "ch1"
+    },
+    {
+     "from": "ch8",
+     "to": "ch6"
     }
    ]
   },
@@ -255,6 +292,15 @@
    "links": [
     {
      "from": "step8",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-radar-works",
+   "links": [
+    {
+     "from": "ch6",
      "to": "ch4"
     }
    ]

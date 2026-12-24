@@ -53,6 +53,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch2.p4",
+   "to": "how-lightning-forms",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch3.p3",
    "to": "how-electricity-is-priced",
    "anchor": "ch4"
@@ -277,6 +282,15 @@
     {
      "from": null,
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-things-keep-spinning",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
     }
    ]
   },

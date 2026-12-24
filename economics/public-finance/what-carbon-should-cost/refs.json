@@ -8,6 +8,11 @@
    "anchor": "step3"
   },
   {
+   "from": "ch1.p1",
+   "to": "why-concrete-hardens",
+   "anchor": "ch10"
+  },
+  {
    "from": "ch1.p2",
    "to": "scarcity-moves",
    "anchor": "c4"
@@ -159,6 +164,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "why-concrete-hardens",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch3"
+    }
+   ]
+  },
   {
    "from": "how-an-engine-moves-a-car",
    "links": [

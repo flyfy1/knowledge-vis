@@ -1,0 +1,232 @@
+{
+  "slug": "why-bicycles-stay-upright",
+  "path": "engineering/machines/why-bicycles-stay-upright/",
+  "category": "engineering",
+  "subtopic": "machines",
+  "stage": "senior",
+  "title": {
+    "zh": "自行车为什么骑起来不会倒：平衡、转弯、变速和刹车",
+    "en": "How Do Bicycles Stay Upright, and How Do Gears Work?"
+  },
+  "desc": {
+    "zh": "自行车往哪边倒，前轮就往哪边拐，让轮子回到重心下面。不全靠陀螺效应，也不是未解之谜。这篇讲清没人骑的车为什么也能跑一段、右转为什么要先向左一点、变速怎么省力、力气花在哪里，以及刹前轮会不会翻。",
+    "en": "A bicycle stays up by steering into each fall, and it is not only the gyroscope. Why riderless bikes balance, how gears save effort, and will the front brake flip you?"
+  },
+  "tags": [
+    {
+      "zh": "自行车",
+      "en": "Bicycles"
+    },
+    {
+      "zh": "力学",
+      "en": "Mechanics"
+    },
+    {
+      "zh": "机械",
+      "en": "Machines"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "bicycle-self-stability",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "自行车的自稳",
+        "en": "Bicycle self-stability"
+      },
+      "desc": {
+        "zh": "车往哪边倒，前轮就自己往哪边拐，把轮子送回重量下面。只在一段速度里，偏差才会自己变小。",
+        "en": "A bicycle that falls to one side steers that way by itself and brings its wheels back under the weight. Errors shrink on their own only within a range of speeds."
+      },
+      "aliases": {
+        "zh": [
+          "自行车为什么能自己走",
+          "无人骑的自行车",
+          "自行车自稳",
+          "惠普尔自行车模型"
+        ],
+        "en": [
+          "riderless bicycle",
+          "self-stable bicycle",
+          "Whipple bicycle model",
+          "why does a bicycle balance itself",
+          "bicycle weave and capsize"
+        ]
+      },
+      "relatedPages": [
+        "inverted-pendulum",
+        "eigenvectors"
+      ]
+    },
+    {
+      "id": "steering-trail",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "拖曳距与前叉倾角",
+        "en": "Steering trail and fork angle"
+      },
+      "desc": {
+        "zh": "斜的转向轴线碰到地面的地方在前轮着地点前面，车一歪，地面就帮着把前轮推向倒的一边。",
+        "en": "The tilted steering axis meets the ground ahead of the front wheel’s contact point, so the ground helps turn the wheel towards a fall."
+      },
+      "aliases": {
+        "zh": [
+          "拖曳距",
+          "自行车前叉为什么是斜的",
+          "前叉倾角"
+        ],
+        "en": [
+          "bicycle trail",
+          "why is a bicycle fork angled",
+          "head angle",
+          "caster effect"
+        ]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "countersteering",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "反向转向：右转先向左",
+        "en": "Countersteering"
+      },
+      "desc": {
+        "zh": "转弯要先向里倾斜；要让车向右倾斜，轮子得先往左跑开一点。",
+        "en": "A turn needs a lean, and to lean right the wheels must first move a little to the left."
+      },
+      "aliases": {
+        "zh": [
+          "反向转向",
+          "反推车把",
+          "自行车转弯为什么要倾斜"
+        ],
+        "en": [
+          "counter steering",
+          "why do bikes lean in turns",
+          "steer left to turn right"
+        ]
+      },
+      "relatedPages": [
+        "projectile-circular"
+      ]
+    },
+    {
+      "id": "bicycle-gear-development",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "自行车变速",
+        "en": "Bicycle gears"
+      },
+      "desc": {
+        "zh": "踏一圈走的距离等于前齿数除以后齿数再乘车轮周长；走得近就省力，功不变。",
+        "en": "Distance per pedal turn is front teeth over rear teeth times the wheel’s circumference. A shorter distance needs less force for the same work."
+      },
+      "aliases": {
+        "zh": [
+          "自行车变速原理",
+          "自行车变速怎么用",
+          "自行车齿比",
+          "前后齿轮"
+        ],
+        "en": [
+          "how do bike gears work",
+          "bicycle gear ratio",
+          "low gear and high gear",
+          "gear development"
+        ]
+      },
+      "relatedPages": [
+        "lever-pulley",
+        "how-an-engine-moves-a-car"
+      ]
+    },
+    {
+      "id": "cycling-power-balance",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "骑车的功率分配",
+        "en": "Where cycling power goes"
+      },
+      "desc": {
+        "zh": "空气的功率随速度的立方增长，轮胎随速度增长，上坡随重量增长。",
+        "en": "Power against air grows with the cube of speed, power in the tyres with speed, and power for climbing with weight."
+      },
+      "aliases": {
+        "zh": [
+          "骑自行车的阻力",
+          "骑车功率",
+          "骑车风阻"
+        ],
+        "en": [
+          "cycling power",
+          "cycling air resistance",
+          "rolling resistance of a bicycle",
+          "watts and cycling speed"
+        ]
+      },
+      "relatedPages": [
+        "how-fluids-flow",
+        "mechanical-energy"
+      ]
+    },
+    {
+      "id": "bicycle-pitchover",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "前刹与翻车",
+        "en": "Front brake and pitchover"
+      },
+      "desc": {
+        "zh": "减速把重量移到前轮；减速超过重心的水平距离与高度之比，后轮就离地。",
+        "en": "Slowing down moves weight to the front wheel. Beyond the ratio of the centre of mass’s distance to its height, the rear wheel lifts."
+      },
+      "aliases": {
+        "zh": [
+          "刹前轮会翻车吗",
+          "自行车前刹还是后刹",
+          "自行车刹车"
+        ],
+        "en": [
+          "will front brake flip bike",
+          "front brake or rear brake",
+          "going over the handlebars",
+          "weight transfer when braking"
+        ]
+      },
+      "relatedPages": [
+        "mechanical-energy"
+      ]
+    },
+    {
+      "id": "bicycle-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "自行车的未解问题（2026）",
+        "en": "Open questions about bicycles (2026)"
+      },
+      "desc": {
+        "zh": "方程早已清楚；没有解决的是有没有简单规则、人怎样控制，以及怎样算好骑。",
+        "en": "The equations are settled. Still open: whether a simple rule exists, how people control a bicycle, and what makes one handle well."
+      },
+      "aliases": {
+        "zh": [
+          "自行车为什么不会倒至今仍是个谜",
+          "自行车未解之谜"
+        ],
+        "en": [
+          "nobody knows how bicycles work",
+          "bicycle stability mystery",
+          "balance assist bicycle"
+        ]
+      },
+      "relatedPages": [
+        "inverted-pendulum"
+      ]
+    }
+  ]
+}

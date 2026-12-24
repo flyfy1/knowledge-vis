@@ -1,0 +1,31 @@
+{
+  "slug": "why-chocolate-turns-white",
+  "kind": "essay",
+  "created": "2026-12-24",
+  "category": "food",
+  "subtopic": "cooking",
+  "stage": "senior",
+  "status": "live",
+  "path": "food/cooking/why-chocolate-turns-white/",
+  "tags": [
+    { "zh": "巧克力", "en": "Chocolate" },
+    { "zh": "结晶", "en": "Crystallisation" },
+    { "zh": "食品科学", "en": "Food Science" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；数字逐条查过来源（部分只读到摘要，见 BRIEF.md），模型的设定和检验也写在那里。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; figures were checked against sources (some only in abstract, see BRIEF.md), which also records the models' settings and tests."
+  },
+  "dynamicKeys": {
+    "u": ["pct", "c", "min", "um", "none"],
+    "ch3.say": ["all", "same", "differ", "none"],
+    "ch4.say": ["good", "few", "many", "mixed", "thick", "lost", "old"],
+    "ch5.say": ["none", "slow", "fast"],
+    "ch7.say": ["still", "small", "big", "gone"],
+    "ch11.say": ["wet", "edge", "dry"]
+  }
+}

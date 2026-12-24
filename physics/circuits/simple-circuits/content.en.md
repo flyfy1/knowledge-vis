@@ -116,7 +116,7 @@ s3step: "STEP 3 · "
 s3k: SHORT CIRCUIT
 :::
 
-This step answers: why is a short circuit dangerous? Two cells (3 V) with 1 Ω of internal resistance in total, and a 6 Ω bulb. A “shorting wire” gives the current an almost resistance-free shortcut around the bulb: the bulb goes dark but the current becomes very large, and the battery and wires heat up much more. A thicker wire in the picture means more current. {#s3e .explain}
+This step answers: why is a short circuit dangerous? Two cells (3 V) with 1 Ω of internal resistance in total, and a 6 Ω bulb. A “shorting wire” gives the current an almost resistance-free shortcut around the bulb: the bulb goes dark but the current becomes very large, and the battery and wires heat up much more. A thicker wire in the picture means more current. For how lightning gets through air, which normally does not conduct, see [[how-lightning-forms#ch2|How Does Lightning Form?, chapter 2]]. {#s3e .explain}
 
 ::: html step3-2
 s3cv: A shorting wire lets current bypass the bulb

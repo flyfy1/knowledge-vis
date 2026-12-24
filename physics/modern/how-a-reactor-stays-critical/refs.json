@@ -43,6 +43,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-carbon-dating-works",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch2.p1",
    "to": "public-health",
    "anchor": "step0"
@@ -193,11 +198,29 @@
    ]
   },
   {
+   "from": "how-carbon-dating-works",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "how-languages-change",
    "links": [
     {
      "from": "ch9",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-many-languages-are-there",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch2"
     }
    ]
   },

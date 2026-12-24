@@ -100,7 +100,7 @@ sampleRun: Auto-sample
 resetSamples: Reset samples
 :::
 
-The uniform distribution gives H = 2 bits, the maximum for four symbols: every symbol is equally surprising, so you cannot help being surprised. Squash the distribution to nearly a single symbol and H nears 0: the source has almost no suspense. The sampling curve jitters early and hugs the line as samples pile up — the law of large numbers at work (the star of the Central Limit Theorem page). {#s2hint .hint}
+The uniform distribution gives H = 2 bits, the maximum for four symbols: every symbol is equally surprising, so you cannot help being surprised. Squash the distribution to nearly a single symbol and H nears 0: the source has almost no suspense. The sampling curve jitters early and hugs the line as samples pile up — the law of large numbers at work (the star of the Central Limit Theorem page). For how many bits of news a bee’s dance holds, see [[do-animals-have-language#ch3|Do Animals Have Language?, chapter 3]]. {#s2hint .hint}
 
 ::: strings
 sampleStop: Stop

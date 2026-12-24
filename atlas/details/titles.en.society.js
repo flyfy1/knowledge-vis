@@ -9,13 +9,17 @@ The Bass diffusion model: arriving alone or brought along
 BATNA and reservation price: your fallback and your limit
 Branching processes: fizzling on average, exploding now and then
 Burden of proof and the presumption of innocence
+What Was Exchanged in the Columbian Exchange
+Counting languages: what a catalogue includes
 Counting Religious Affiliation
 The critical path method and merge bias: why the path moves
+Design features of language
 Tit for tat and direct reciprocity
 The dynastic cycle: a contested idea
 Ethical frameworks · consequences, rights, fairness and consent
 Fees & compounding · what 1% really costs
 First language attrition: can you forget your native language?
+The Old Regime's fiscal crisis: war loans, interest and blocked taxes
 Foraging Return Rates
 The Gini coefficient: meaning and calculation
 Explanations of the Great Depression
@@ -31,10 +35,13 @@ Nominal rate, periodic rate and effective annual rate
 The Origin of Money: Barter or Bookkeeping
 Phonemes & minimal pairs
 How Plague Spreads: Rats, Fleas and Lungs
+River transport and the diary of Merer
+The radiocarbon clock
 Real-time bidding: an auction while the page loads
 Regular sound change: Grimm’s law
 Schelling's segregation model: mild preferences, strong patterns
 Counting signs: letters, syllables or words
+Ping and ze: level and oblique tones
 Total fertility rate and the replacement level of 2.1
 The veil of ignorance · average rule vs maximin
 Five counting rules
@@ -44,41 +51,51 @@ Zipf's law: the second is half the first
 Who it pays for: hybrid corn and the tractor
 The level-payment (annuity) formula
 Anonymous marking
+The bread bill of 1789: wages, the price of a loaf and what was left
 The comparative method: reconstructing an ancestor
 The demographic-fiscal model (Turchin)
 The Domestication Syndrome
 The tempo effect: postponement lowers period fertility
 The First Coins
+Why Diseases Mostly Went One Way
 Bid shading: from second price to first price
 Why adults can't hear some foreign sounds
 Comparing Gini coefficients by country
 The halo effect: one impression colours every rating
 Heaps' law: the more you read, the slower new words come
 High Wages, Cheap Energy and Induced Innovation (Allen)
+The iambic pentameter line
 Loans create deposits
 How Many People Died in the Black Death
+The intelligibility cut-off: no single line works
 The planning fallacy: planning for the best case again
 Versioning: basic, standard and pro
 The Rosetta Stone: names as the first key
+Radiocarbon calibration
 Receptive bilingualism: understands but does not speak
 Forgiving mistakes: generous tit for tat
 Compound Growth of a Religion
 The rule of three: when nobody buys
 The six categories and the three: how characters are classified
+Sledges on wet sand
 The spoiler effect and independence of irrelevant alternatives
 Standard of proof: beyond a reasonable doubt
 Structural virality: broadcast or relay
 Threshold models: how many must go first
 Urban scaling laws and their critics
+The waggle dance: angle for direction, time for distance
 The Wall Street crash of 1929
 Zone of possible agreement (ZOPA)
 The amortisation schedule: why early payments are mostly interest
 Bank runs and deposit insurance
 Why bundling can earn more
+Calibration plateaus and multiple date ranges
 The rank-size rule for cities
 Debasement: More Coins from the Same Silver
+How Many Indigenous People Died After 1492
 Luck in hits: the parallel-worlds music experiment
 Duverger's tendency
+The Estates-General: voting by order or by head
 Fake doors and minimum viable products
 Heritage language loss after school starts
 Independent Origins of Agriculture
@@ -86,13 +103,17 @@ Indirect reciprocity: how reputation supports cooperation
 The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr)
 Inter-rater reliability: how far two managers agree
 Labour Scarcity and Real Wages
+Where languages are densest
 Hieroglyphs: signs for sounds, words and kinds of word
 Nash bargaining solution: how to split the extra
 Phono-semantic compounds: a meaning class and a worn sound hint
 Population momentum: the people already born set the next decades
 Search ad slots: the generalized second-price auction
 Prosecutor's fallacy
+Pyramid ramp designs
+Referential alarm calls
 Regional examination quotas
+Regulated verse: opposition and adhesion
 Critical period for second language acquisition: cliff or slope?
 Small-world networks and six degrees
 How new forms spread: preference and drift
@@ -104,6 +125,8 @@ Why common words are short: Zipf's law of abbreviation and efficient coding
 Hand-offs queue up: a day of work takes a week
 The yard-sale model: fair trades that concentrate wealth
 Floor prices for ads
+Do animal call combinations count as syntax?
+The Atlantic Slave Trade
 How Buddhism Took Root in China
 Character frequency and coverage: a few thousand characters cover a book
 Common law vs civil law
@@ -113,10 +136,12 @@ The demographic transition and why fertility falls
 The eight-legged essay
 Elite overproduction
 Emotion and sharing
+The entering tone and why Tang poems sound off
 Equal-principal versus equal-payment repayment
 Factory electrification and the J-curve
 First-offer effect: who opens, and how high
 The Great Divergence: Britain and the Yangzi Delta
+The Great Fear of 1789: how a rumour travelled by road
 Gresham's Law
 Induced demand and Braess's paradox
 Language shift across three generations
@@ -128,13 +153,17 @@ Peeking: stopping at the first win
 Employee performance: bell curve or long tail
 Preferential attachment and hubs: scale-free networks
 The public goods game: why contributions decline
+How the pyramids were aligned north
 Money growth and inflation
 r > g and the tail of the wealth distribution
+The reservoir effect
 Dynamic pricing and the last seats
+Speakers by rank and share
 The Statute of Labourers: Capping Wages by Law
 Tonogenesis: where tones come from
 Vocabulary coverage: how many words you need to understand
 Brooks's law: adding people to a late project
+Contamination and the limit of radiocarbon
 China's silver standard in the 1930s
 Pinyin input and Unicode: guessing characters, numbering them once
 Paper Money in Song, Yuan and Ming China
@@ -154,10 +183,16 @@ Intergenerational income mobility
 Charm pricing: the weight of the first digit
 The keju and social mobility debate
 Language competition model: must one language win?
+Metrical substitution, and how metrists disagree
 Prepaying: shorten the term or lower the payment
+American Crops and Population Growth
+The oldest language: writing is not age
 The Farming Ratchet
 How much pro-natal policies achieve
 From advertiser spend to page income
+Who built the pyramids
+Nesting in language, and its limits
+Why revolutions take everyone by surprise (Kuran)
 An S-curve cannot tell you its ceiling
 The Black Death and Serfdom: Two Paths
 Plea bargains and settlements: how most cases end
@@ -167,8 +202,11 @@ Unicity distance: how much text is enough
 Monkeys typing obey Zipf too: what counts as an explanation
 What ad tracking is worth, and who pays
 The illusion in 'adoption is getting faster'
+Frontier: can AI translate animals? (December 2026)
 Hidden limits: why good deals break down
+The bomb pulse
 Can you predict what will go viral?
+Metre by accident
 Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting
 The tragedy of the commons and how commons are governed
 Input and output: why you understand but can't speak
@@ -182,15 +220,19 @@ The dispute over measuring inequality (2026)
 Interest as the price of time
 Hungry judges and judicial consistency
 The frontier of research on the keju (2026)
+The rate at which languages fall silent
 Keeping a home language: what has evidence, and what is unknown
 Frontier: bits per second, bits per character
+Monoculture Risk and the Irish Potato Famine
 Spreading on networks: thresholds, hubs and complex contagion
 The Peter principle: the best worker may not be the best manager
 Phantom traffic jams
 The population frontier (December 2026)
 Price–Specie Flow and the Classical Gold Standard
+How many people built the pyramids
 Reference class forecasting: how similar projects turned out
 Religious Switching and Retention
+How historians explain the French Revolution
 The Smoot-Hawley tariff
 The frontier of research on state collapse (2026)
 Strategic voting and the Gibbard–Satterthwaite theorem
@@ -202,11 +244,14 @@ The true annual rate: IRR and flat-fee instalments
 Arrow's impossibility theorem
 Cities after working from home (2026)
 Frontier: large-scale experiments on real social networks
+Syphilis Origins and the Little Ice Age: Open Questions (2026)
 The frontier of cooperation research (2026)
 Wrongful conviction rates and what is not known
 Frontier: AI and decipherment (December 2026)
+At the frontier: re-reading 1789 with data
 What ended the Great Depression: open debates (2026)
 The frontier of language change (2026)
+Frontier: records, revival and AI (December 2026)
 Loan amortisation and extra payments
 Money after Gold: Open Questions (2026)
 The frontier of negotiation research: what is not known
@@ -215,8 +260,11 @@ The frontier of performance appraisal: what is not known
 Ancient DNA and the Black Death: Open Questions (2026)
 Personalized pricing: what has been measured (2026)
 The frontier of project forecasting: what is not known
+What is still unknown about the pyramids (2026)
+Radiocarbon dating: open questions (2026)
 Open Questions About Religion and Society
 Learning a language with apps and AI: what is unknown
+Frontier: machine verse in metre (December 2026)
 Recommendation systems and spread: what is public (2026)
 Apportionment and the Alabama paradox
 Inflation, the real rate and the opportunity cost of prepaying

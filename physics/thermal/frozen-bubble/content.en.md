@@ -26,7 +26,7 @@ noCanvas: Drawing unavailable. Read the explanation and dynamic values below.
 ::: html step0-1
 :::
 
-A soap bubble is like a thin bag holding air. Its wall is a **water-containing liquid film**. When it cools, water in the film can become ice, leaving visible crystal patterns; the air inside stays a gas. Focus on one patch of film first: how does a small piece of ice grow? {#s0body .explain}
+A soap bubble is like a thin bag holding air. Its wall is a **water-containing liquid film**. When it cools, water in the film can become ice, leaving visible crystal patterns; the air inside stays a gas. Focus on one patch of film first: how does a small piece of ice grow? For how soap works on grease, see [[why-oil-and-water-dont-mix#ch7|Why Don't Oil and Water Mix?, chapter 7]]. {#s0body .explain}
 
 ① Add a small ice seed → ② Play and watch branches grow from it → ③ Pause, then compare a colder film. The disk shows the film facing you. In this first experiment, crystals stay in place. {#s0task .hint i18n=text}
 

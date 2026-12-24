@@ -18,6 +18,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch3.limit",
+   "to": "how-poems-keep-time",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch4.limit",
    "to": "how-lost-scripts-are-read",
    "anchor": "ch4"
@@ -59,6 +64,15 @@
    "links": [
     {
      "from": "ch1",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-poems-keep-time",
+   "links": [
+    {
+     "from": "ch6",
      "to": "ch3"
     }
    ]

@@ -23,6 +23,11 @@
    "anchor": "ch9"
   },
   {
+   "from": "ch4.p3",
+   "to": "how-carbon-dating-works",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch4.p4",
    "to": "how-the-solar-system-formed",
    "anchor": "ch9"
@@ -46,6 +51,16 @@
    "from": "ch7.p2",
    "to": "food-web",
    "anchor": "step2"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "why-volcanoes-erupt",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch9.x1",
+   "to": "what-causes-ice-ages",
+   "anchor": "ch1"
   },
   {
    "from": "ch11.p3",
@@ -91,6 +106,19 @@
    ]
   },
   {
+   "from": "what-causes-ice-ages",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch9"
+    },
+    {
+     "from": "ch11",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "why-the-planet-warms",
    "links": [
     {
@@ -105,6 +133,28 @@
     {
      "from": "ch9",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-volcanoes-erupt",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch8"
+    },
+    {
+     "from": "ch9",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-carbon-dating-works",
+   "links": [
+    {
+     "from": "ch9",
+     "to": null
     }
    ]
   }

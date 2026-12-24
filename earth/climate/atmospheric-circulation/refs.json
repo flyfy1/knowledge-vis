@@ -8,6 +8,11 @@
    "anchor": "step4"
   },
   {
+   "from": "s2e",
+   "to": "how-hurricanes-form",
+   "anchor": "ch4"
+  },
+  {
    "from": "s3e",
    "to": "how-ocean-currents-work",
    "anchor": "ch2"
@@ -53,6 +58,24 @@
    ]
   },
   {
+   "from": "how-hurricanes-form",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-lightning-forms",
+   "links": [
+    {
+     "from": "ch1",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "how-ocean-currents-work",
    "links": [
     {
@@ -71,6 +94,15 @@
     {
      "from": "ch1",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "why-volcanoes-erupt",
+   "links": [
+    {
+     "from": "ch6",
+     "to": null
     }
    ]
   },

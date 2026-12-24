@@ -30,7 +30,7 @@ const STRINGS = {
     s1readout: "{word} /{ipa}/：F1 {f1} Hz · F2 {f2} Hz · F3 {f3} Hz",
     s1er: "注意 heard /ɝ/ 的 F3 只有 {f3} Hz，明显低于其他 9 个元音（都 ≥ {min} Hz）：讲义只说「/ɝ/ 不能只靠 F1、F2 解释」，没提 F3；把两者联系起来是本页的推断。",
     s1h: "表：十个美式英语元音的 F1 和 F2",
-    s1a: "数据是 Peterson 和 Barney 1952 年录音的平均值，共 33 名男性、28 名女性、15 名儿童。粗略地说，嘴张得越开、舌头越低，F1 越高；舌头越靠前，F2 越高。",
+    s1a: "数据是 Peterson 和 Barney 1952 年录音的平均值，共 33 名男性、28 名女性、15 名儿童。粗略地说，嘴张得越开、舌头越低，F1 越高；舌头越靠前，F2 越高。嗓子和小号有什么相同、有什么不同，见<a href=\"../../../arts/music/how-instruments-make-sound/#ch7\">《乐器发声原理》第 7 章</a>。",
     fvH1: "元音",
     fvH2: "男声 F1 / F2（Hz）",
     fvH3: "女声 F1 / F2（Hz）",
@@ -118,11 +118,12 @@ const STRINGS = {
     "site.crumb.cat": "语言与语言学",
     "site.crumb.sub": "语音与音系",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：<a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.2": "<a href=\"../../../childhood/learning/how-children-learn-to-talk/\">孩子是怎么学会说话的</a>",
-    "site.bl.3": "<a href=\"../../change/how-languages-change/\">语言为什么会变</a>：<a href=\"../../change/how-languages-change/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.4": "<a href=\"../../learning/why-learning-a-language-is-hard/\">学会一门外语要多久，成年人为什么学得慢</a>：<a href=\"../../learning/why-learning-a-language-is-hard/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.5": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.1": "<a href=\"../../../arts/music/how-instruments-make-sound/\">乐器发声原理：琴弦、笛子和鼓怎么发出声音</a>：<a href=\"../../../arts/music/how-instruments-make-sound/#ch7\">该文第 7 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.2": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：<a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.3": "<a href=\"../../../childhood/learning/how-children-learn-to-talk/\">孩子是怎么学会说话的</a>",
+    "site.bl.4": "<a href=\"../../change/how-languages-change/\">语言为什么会变</a>：<a href=\"../../change/how-languages-change/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.5": "<a href=\"../../learning/why-learning-a-language-is-hard/\">学会一门外语要多久，成年人为什么学得慢</a>：<a href=\"../../learning/why-learning-a-language-is-hard/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.6": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     docTitle: "Vowel Formants: F1 and F2 Chart for American English Vowels",
@@ -151,7 +152,7 @@ const STRINGS = {
     s1readout: "{word} /{ipa}/: F1 {f1} Hz · F2 {f2} Hz · F3 {f3} Hz",
     s1er: "Note that the F3 of “heard” /ɝ/ is only {f3} Hz, clearly below the other nine vowels (all ≥ {min} Hz): the handout below only says /ɝ/ is the exception to “F1 and F2 explain the vowels” and does not mention F3; linking the two is this page’s inference.",
     s1h: "Table: F1 and F2 of ten American English vowels",
-    s1a: "Averages from Peterson and Barney’s 1952 recordings of 33 men, 28 women and 15 children. As a rough guide, F1 rises as the mouth opens and the tongue drops, and F2 rises as the tongue moves forward.",
+    s1a: "Averages from Peterson and Barney’s 1952 recordings of 33 men, 28 women and 15 children. As a rough guide, F1 rises as the mouth opens and the tongue drops, and F2 rises as the tongue moves forward. For what a voice and a trumpet have in common, and what they do not, see <a href=\"../../../arts/music/how-instruments-make-sound/#ch7\">How Do Instruments Make Sound?, chapter 7</a>.",
     fvH1: "Vowel",
     fvH2: "Men F1 / F2 (Hz)",
     fvH3: "Women F1 / F2 (Hz)",
@@ -239,11 +240,12 @@ const STRINGS = {
     "site.crumb.cat": "Language & Linguistics",
     "site.crumb.sub": "Phonetics & Phonology",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>: <a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.2": "<a href=\"../../../childhood/learning/how-children-learn-to-talk/\">How Children Learn to Talk</a>",
-    "site.bl.3": "<a href=\"../../change/how-languages-change/\">Why Languages Change</a>: <a href=\"../../change/how-languages-change/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.4": "<a href=\"../../learning/why-learning-a-language-is-hard/\">How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?</a>: <a href=\"../../learning/why-learning-a-language-is-hard/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.5": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.1": "<a href=\"../../../arts/music/how-instruments-make-sound/\">How Do Instruments Make Sound? Strings, Pipes and Drums</a>: <a href=\"../../../arts/music/how-instruments-make-sound/#ch7\">its chapter 7</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.2": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>: <a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.3": "<a href=\"../../../childhood/learning/how-children-learn-to-talk/\">How Children Learn to Talk</a>",
+    "site.bl.4": "<a href=\"../../change/how-languages-change/\">Why Languages Change</a>: <a href=\"../../change/how-languages-change/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.5": "<a href=\"../../learning/why-learning-a-language-is-hard/\">How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?</a>: <a href=\"../../learning/why-learning-a-language-is-hard/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.6": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 

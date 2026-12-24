@@ -123,7 +123,7 @@ How do we know that the unread pages have not been torn out? The most direct ans
 
 A calico cat wears the same lesson on its coat. Female cats have two X chromosomes, and early in development each cell shuts one of them down at random. All its descendants keep the same one shut. If one X carries the orange version and the other does not, the cat ends up with orange patches and black patches. **Two neighbouring patches have the same DNA. They differ in which copy is switched off.** In 2025 two research groups finally found the orange change: about five thousand letters are missing from the X chromosome, and as a result a gene is switched on in pigment cells where it should be off. Orange is not a broken protein. It is a changed switch.
 
-“The same DNA in every cell” is a very good approximation with exceptions. Mature red blood cells throw out their whole nucleus. Immune cells that make antibodies cut and rejoin their own DNA. And cells pick up a few new copying errors as they divide. {.take}
+“The same DNA in every cell” is a very good approximation with exceptions. Mature red blood cells throw out their whole nucleus. Immune cells that make antibodies cut and rejoin their own DNA. And cells pick up a few new copying errors as they divide. For how each new cell gets a full set of DNA, see [[how-cells-divide#ch3|What Is Mitosis?, chapter 3]]. {.take}
 
 ## How are genes turned on and off? {#ch3}
 

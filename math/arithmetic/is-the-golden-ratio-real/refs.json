@@ -38,6 +38,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch4.p4",
+   "to": "which-shapes-tile-a-floor",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch6.p8",
    "to": "how-small-choices-become-big-patterns",
    "anchor": "ch1"
@@ -46,6 +51,11 @@
    "from": "ch8.p2",
    "to": "how-perspective-works",
    "anchor": null
+  },
+  {
+   "from": "ch8.p3",
+   "to": "how-the-pyramids-were-built",
+   "anchor": "ch1"
   },
   {
    "from": "ch8.p9",
@@ -65,6 +75,28 @@
     {
      "from": "ch7",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "which-shapes-tile-a-floor",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch3"
+    },
+    {
+     "from": "ch8",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-the-pyramids-were-built",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch8"
     }
    ]
   },

@@ -1,0 +1,38 @@
+{
+  "slug": "why-things-keep-spinning",
+  "kind": "essay",
+  "category": "physics",
+  "subtopic": "mechanics",
+  "stage": "senior",
+  "status": "live",
+  "path": "physics/mechanics/why-things-keep-spinning/",
+  "tags": [
+    { "zh": "力学", "en": "Mechanics" },
+    { "zh": "转动", "en": "Rotation" },
+    { "zh": "角动量", "en": "Angular Momentum" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "version": "20261224b",
+  "created": "2026-12-24",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成。引用的论文、课本和数据于 2026-12-24 打开核对，只读摘要的已在文末标明；六个模型由测试对照公开数据和独立计算。",
+    "en": "Written by Claude Code (claude-opus-5-6). The papers, textbook and data cited were opened on 2026-12-24; those read only as abstracts are marked at the end. The six models are tested against published figures and independent calculations."
+  },
+  "dynamicKeys": {
+    "u": ["kgm2", "rev", "s", "nm", "rad2", "j", "kg", "cm", "deg", "degs", "pct", "x", "yr", "mhz", "uhz", "uhzyr"],
+    "btn": ["go", "pause"],
+    "ch3.say": ["wait", "out", "close", "in", "back", "drop"],
+    "ch3.bar": ["i", "l", "e"],
+    "ch4.say": ["ring", "few", "many"],
+    "ch5.say": ["wait", "run", "zero", "first", "tieball", "tiedisc", "mid", "tiering"],
+    "ch5.lane": ["ball", "disc", "hollow", "ring", "own"],
+    "ch6.say": ["wait", "run", "fall", "none", "nod", "steady", "nosteady"],
+    "ch6.dir": ["a", "b"],
+    "ch8.cv": ["front", "back"],
+    "ch8.say": ["start", "same", "twisted", "gain", "done"],
+    "ch11.say": ["low", "high", "near", "small", "large", "right", "whole"]
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "slug": "why-oil-and-water-dont-mix",
+  "path": "food/cooking/why-oil-and-water-dont-mix/",
+  "category": "food",
+  "subtopic": "cooking",
+  "stage": "senior",
+  "title": {
+    "zh": "油和水为什么不相溶",
+    "en": "Why Don't Oil and Water Mix?"
+  },
+  "desc": {
+    "zh": "油和水并不互相排斥，只是水分子彼此拉得更紧。从这一点出发，讲清沙拉汁为什么分层、蛋黄酱怎么做和怎么救、肥皂怎么去油，以及溢油分散剂的得失，附可动手的模型。",
+    "en": "Oil and water don't repel each other; water holds on to water more tightly. What that explains about mayonnaise, soap, butter and oil spills, with labs."
+  },
+  "tags": [
+    {
+      "zh": "食品科学",
+      "en": "Food Science"
+    },
+    {
+      "zh": "乳化",
+      "en": "Emulsions"
+    },
+    {
+      "zh": "分子间作用",
+      "en": "Molecular Forces"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "droplet-creaming-coalescence",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "乳液怎样散掉：上浮、抱团、合并",
+        "en": "How emulsions break: creaming, clumping, merging"
+      },
+      "desc": {
+        "zh": "油滴上浮、抱团、合并；上浮速度跟半径的平方走，半径减半，速度剩四分之一。",
+        "en": "Drops rise, clump and merge; rising speed goes with the square of the radius, so half the size means a quarter of the speed."
+      },
+      "aliases": {
+        "zh": [
+          "沙拉汁为什么分层",
+          "油醋汁分层",
+          "乳液分层",
+          "油滴合并"
+        ],
+        "en": [
+          "why does salad dressing separate",
+          "why does vinaigrette separate",
+          "creaming of emulsions",
+          "droplet coalescence"
+        ]
+      },
+      "relatedPages": [
+        "how-tap-water-reaches-you",
+        "density",
+        "how-fluids-flow"
+      ]
+    },
+    {
+      "id": "hydrophobic-hydration-cost",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "疏水的代价：小分子付熵，大界面付能量",
+        "en": "The cost of oil in water: entropy when small, energy when large"
+      },
+      "desc": {
+        "zh": "室温附近，小油性分子让水的转法变少；水很热或界面很大时，主要是失去氢键的能量。",
+        "en": "Near room temperature a small oily molecule leaves water fewer ways to turn; in hot water or along a large surface the cost is mostly the energy of lost hydrogen bonds."
+      },
+      "aliases": {
+        "zh": [
+          "疏水效应",
+          "油水分层的原因",
+          "水分子为什么排斥油",
+          "冰山模型",
+          "相似相溶为什么"
+        ],
+        "en": [
+          "hydrophobic effect",
+          "why is oil insoluble in water",
+          "hydrophobic hydration",
+          "iceberg model of water",
+          "does oil repel water"
+        ]
+      },
+      "relatedPages": [
+        "why-atoms-stick-together",
+        "which-way-reactions-go",
+        "dissolution-saturation"
+      ]
+    },
+    {
+      "id": "emulsion-droplet-surface-area",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "油滴的表面积与界面张力",
+        "en": "Droplet surface area and interfacial tension"
+      },
+      "desc": {
+        "zh": "油滴每小一半，总表面翻倍；乳化剂不够时，油滴合并到盖得住为止。",
+        "en": "Halving the drop size doubles the total surface; with too little emulsifier, drops merge until it can cover them."
+      },
+      "aliases": {
+        "zh": [
+          "界面张力",
+          "油滴表面积",
+          "奥斯特瓦尔德熟化"
+        ],
+        "en": [
+          "interfacial tension",
+          "Ostwald ripening",
+          "emulsion droplet size"
+        ]
+      },
+      "relatedPages": [
+        "frozen-bubble"
+      ]
+    },
+    {
+      "id": "emulsifier-film",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "乳化剂：油滴外面的膜",
+        "en": "Emulsifiers: the film around a drop"
+      },
+      "desc": {
+        "zh": "一部分亲油、一部分亲水的分子停在交界面上，降低张力，更要紧的是不让油滴合并。",
+        "en": "Molecules that suit both oil and water settle at the border, lower its tension and, above all, keep drops from merging."
+      },
+      "aliases": {
+        "zh": [
+          "乳化剂是什么",
+          "乳化剂的作用",
+          "卵磷脂",
+          "蛋黄为什么能乳化"
+        ],
+        "en": [
+          "what is an emulsifier",
+          "how do emulsifiers work",
+          "lecithin in egg yolk",
+          "why egg yolk emulsifies"
+        ]
+      },
+      "relatedPages": [
+        "why-atoms-stick-together",
+        "why-cooking-times-vary"
+      ]
+    },
+    {
+      "id": "mayonnaise-droplet-packing",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "蛋黄酱为什么会散，怎么救",
+        "en": "Why mayonnaise splits, and how to fix it"
+      },
+      "desc": {
+        "zh": "油加得太快，或油滴之间的水太少，蛋黄酱就会散；换一只干净的碗，把散掉的酱一点点打回去。",
+        "en": "Mayonnaise splits when oil goes in too fast or too little water is left between the drops; beat the split sauce back in, bit by bit, in a clean bowl."
+      },
+      "aliases": {
+        "zh": [
+          "蛋黄酱原理",
+          "蛋黄酱为什么会散",
+          "蛋黄酱油水分离怎么救",
+          "一个蛋黄能加多少油"
+        ],
+        "en": [
+          "why does mayonnaise split",
+          "how to fix broken mayonnaise",
+          "how does mayonnaise work",
+          "how much oil per egg yolk"
+        ]
+      },
+      "relatedPages": [
+        "why-cooking-times-vary"
+      ]
+    },
+    {
+      "id": "soap-micelle",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "肥皂与胶束",
+        "en": "Soap and micelles"
+      },
+      "desc": {
+        "zh": "肥皂分子尾巴扎进油、头留在水里；多到一定浓度，就抱成尾巴朝里的小球。",
+        "en": "Soap puts its tail in grease and its head in water; above a threshold concentration it gathers into balls with the tails inside."
+      },
+      "aliases": {
+        "zh": [
+          "肥皂去污原理",
+          "洗洁精为什么能去油",
+          "胶束",
+          "临界胶束浓度",
+          "表面活性剂"
+        ],
+        "en": [
+          "how does soap work",
+          "how does dish soap remove grease",
+          "micelle",
+          "critical micelle concentration",
+          "surfactant"
+        ]
+      },
+      "relatedPages": [
+        "membrane-transport"
+      ]
+    },
+    {
+      "id": "emulsion-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "乳液与疏水作用的前沿",
+        "en": "Open questions about oil and water"
+      },
+      "desc": {
+        "zh": "油性分子旁的水有多整齐，裸油滴为什么带负电，用颗粒代替乳化剂。",
+        "en": "How ordered water is next to oily molecules, why bare oil drops are negatively charged, and particles in place of emulsifiers."
+      },
+      "aliases": {
+        "zh": [
+          "皮克林乳液",
+          "油滴为什么带负电",
+          "无蛋蛋黄酱"
+        ],
+        "en": [
+          "Pickering emulsion",
+          "why are oil droplets negatively charged",
+          "egg-free mayonnaise science"
+        ]
+      },
+      "relatedPages": [
+        "which-way-reactions-go"
+      ]
+    }
+  ]
+}

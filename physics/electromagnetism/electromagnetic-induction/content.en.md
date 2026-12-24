@@ -59,7 +59,7 @@ nav2: 2 Lenz's law
 ::: html step2-1
 :::
 
-This step answers: which way does the induced current circulate? **Lenz's law**: the field made by the induced current opposes the change in flux (it weakens an increase and compensates a decrease). Seen from the right (+z side), a counter-clockwise current makes a field pointing right (+z). The magnet sits left of the coil at z = −1.5; a positive velocity v means approaching. Green is the induced current and the pink arrow is the field it makes. An electric car slows when you lift off the pedal because of this opposition; see [[how-an-engine-moves-a-car#ch7|How Car Engines and Electric Motors Work, chapter 7]]. {#s2e .explain}
+This step answers: which way does the induced current circulate? **Lenz's law**: the field made by the induced current opposes the change in flux (it weakens an increase and compensates a decrease). Seen from the right (+z side), a counter-clockwise current makes a field pointing right (+z). The magnet sits left of the coil at z = −1.5; a positive velocity v means approaching. Green is the induced current and the pink arrow is the field it makes. An electric car slows when you lift off the pedal because of this opposition; see [[how-an-engine-moves-a-car#ch7|How Car Engines and Electric Motors Work, chapter 7]]. One kind of maglev train is held up by induced currents; see [[how-trains-stay-on-track#ch9|How Do Trains Stay on the Track?, chapter 9]]. {#s2e .explain}
 
 ::: html step2-2
 s2o: Swing v from positive to negative (approach to retreat): the current reverses; press flip: it reverses again; at v = 0 there is no current.

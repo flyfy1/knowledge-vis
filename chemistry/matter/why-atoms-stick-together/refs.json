@@ -38,6 +38,11 @@
    "anchor": null
   },
   {
+   "from": "ch4.limit",
+   "to": "which-shapes-tile-a-floor",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch5.p4",
    "to": "which-way-reactions-go",
    "anchor": "ch3"
@@ -66,6 +71,11 @@
    "from": "ch7.p14",
    "to": "which-way-reactions-go",
    "anchor": "ch10"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "why-oil-and-water-dont-mix",
+   "anchor": "ch4"
   },
   {
    "from": "ch8.p1",
@@ -140,6 +150,24 @@
     {
      "from": "ch7",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "which-shapes-tile-a-floor",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-cells-make-energy",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch9"
     }
    ]
   },
@@ -254,10 +282,32 @@
    ]
   },
   {
+   "from": "why-chocolate-turns-white",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
    "from": "why-cooking-times-vary",
    "links": [
     {
      "from": "ch3",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-oil-and-water-dont-mix",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch7"
+    },
+    {
+     "from": "ch4",
      "to": "ch9"
     }
    ]

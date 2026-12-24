@@ -18,6 +18,11 @@
    "anchor": "step1"
   },
   {
+   "from": "plp",
+   "to": "what-causes-ice-ages",
+   "anchor": "ch3"
+  },
+  {
    "from": "fa2",
    "to": "how-the-solar-system-formed",
    "anchor": "ch7"
@@ -126,6 +131,15 @@
    ]
   },
   {
+   "from": "what-causes-ice-ages",
+   "links": [
+    {
+     "from": "ch3",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "why-the-planet-warms",
    "links": [
     {
@@ -144,6 +158,15 @@
     {
      "from": "step5",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-the-pyramids-were-built",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step2"
     }
    ]
   },

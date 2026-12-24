@@ -1,0 +1,46 @@
+{
+  "slug": "what-entanglement-is",
+  "kind": "essay",
+  "category": "physics",
+  "subtopic": "modern",
+  "stage": "senior",
+  "status": "live",
+  "path": "physics/modern/what-entanglement-is/",
+  "tags": [
+    { "zh": "量子力学", "en": "Quantum Mechanics" },
+    { "zh": "贝尔定理", "en": "Bell\u2019s Theorem" },
+    { "zh": "概率", "en": "Probability" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-24",
+  "category": "physics",
+  "subtopic": "modern",
+  "stage": "senior",
+  "path": "physics/modern/what-entanglement-is/",
+  "tags": [
+    { "zh": "量子力学", "en": "Quantum Mechanics" },
+    { "zh": "贝尔定理", "en": "Bell’s Theorem" },
+    { "zh": "概率", "en": "Probability" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；实验数字、历史和前沿在 2026-12-24 打开来源核对，只读了摘要的和二手的在文末注明。页面里的量子统计由代码按公式模拟，用枚举、独立计算和论文里的数检验。",
+    "en": "Written by Claude Code (claude-opus-5-6). Experimental figures, history and recent results were checked against opened sources on 2026-12-24; the source list marks what was read only as an abstract or second-hand. The quantum statistics on the page are simulated from the formula and tested by enumeration, independent calculation and published figures."
+  },
+  "dynamicKeys": {
+    "u": ["pct", "deg"],
+    "ch1.say": ["three", "one"],
+    "ch2.say": ["none", "open", "some", "clear"],
+    "ch5.say": ["more", "less", "same"],
+    "ch5.g": ["proof", "lost"],
+    "ch7.say": ["none", "some", "fake", "yes"],
+    "ch7.cv": ["win", "lose", "hush"],
+    "ch7.bar": ["plan", "pair"],
+    "ch8.say": ["alone", "clear", "rough"],
+    "ch8.cv": ["src", "alone", "after"]
+  }
+}

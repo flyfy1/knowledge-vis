@@ -87,7 +87,7 @@ Step 3 · Synthesis {#s3k .step-kicker i18n=text}
 ## Turn quantum intuition into three rules {#s3t}
 
 ::: prose step3-2
-Write amplitudes first, square them for probabilities, sample one result on measurement, and use phase to describe how paths add. Scope: no decoherence, noise or multi-particle entanglement. {#s3e .explain}
+Write amplitudes first, square them for probabilities, sample one result on measurement, and use phase to describe how paths add. Scope: no decoherence, noise or multi-particle entanglement. For two entangled particles, see [[what-entanglement-is#ch3|Quantum Entanglement Explained, chapter 3]]. {#s3e .explain}
 :::
 
 ::: strings

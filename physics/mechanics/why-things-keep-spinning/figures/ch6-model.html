@@ -1,0 +1,21 @@
+<figure class="lab" id="lab6">
+  <h3 data-i18n="ch6.model.title"></h3>
+  <p class="how" data-i18n="ch6.model.how"></p>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch6.ctl.w"></span><input type="range" id="c6W" min="0" max="22" step="1" value="20"><output id="c6Wo" for="c6W"></output></label>
+    <label class="rng"><span data-i18n="ch6.ctl.a"></span><input type="range" id="c6A" min="10" max="60" step="5" value="30"><output id="c6Ao" for="c6A"></output></label>
+  </div>
+  <div class="seg" role="radiogroup" data-i18n-aria="ch6.rel.lbl"><span class="lbl" data-i18n="ch6.rel.lbl"></span><label><input type="radio" name="c6r" value="rest" checked><span data-i18n="ch6.rel.rest"></span></label><label><input type="radio" name="c6r" value="push"><span data-i18n="ch6.rel.push"></span></label></div>
+  <div class="seg" role="radiogroup" data-i18n-aria="ch6.dir.lbl"><span class="lbl" data-i18n="ch6.dir.lbl"></span><label><input type="radio" name="c6d" value="ccw" checked><span data-i18n="ch6.dir.ccw"></span></label><label><input type="radio" name="c6d" value="cw"><span data-i18n="ch6.dir.cw"></span></label></div>
+  <div class="btns"><button type="button" class="btn" id="c6Go" data-i18n="btn.go"></button><button type="button" class="btn" id="c6Re" data-i18n="btn.reset"></button></div>
+  <div class="pair"><canvas class="cv" id="c6Cv" role="img" data-i18n-aria="ch6.cv.aria"></canvas><canvas class="cv" id="c6Map" role="img" data-i18n-aria="ch6.map.aria"></canvas></div>
+  <div class="read">
+    <div><span data-i18n="ch6.read.p"></span><b id="c6P" class="g"></b></div>
+    <div><span data-i18n="ch6.read.f"></span><b id="c6F"></b></div>
+    <div><span data-i18n="ch6.read.t"></span><b id="c6T"></b></div>
+    <div><span data-i18n="ch6.read.r"></span><b id="c6Ra"></b></div>
+    <div><span data-i18n="ch6.read.n"></span><b id="c6N" class="r"></b></div>
+    <div><span data-i18n="ch6.read.d"></span><b id="c6D"></b></div>
+  </div>
+  <p class="say" id="c6Say" aria-live="polite"></p>
+</figure>

@@ -23,9 +23,19 @@
    "anchor": "ch6"
   },
   {
+   "from": "s2e",
+   "to": "how-elevators-work",
+   "anchor": "ch9"
+  },
+  {
    "from": "s2f",
    "to": "binomial-normal",
    "anchor": "step2"
+  },
+  {
+   "from": "s3d",
+   "to": "how-lightning-forms",
+   "anchor": "ch4"
   },
   {
    "from": "s5e",
@@ -49,6 +59,15 @@
     {
      "from": "ch3",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-cells-divide",
+   "links": [
+    {
+     "from": "ch5",
+     "to": null
     }
    ]
   },
@@ -98,6 +117,24 @@
    ]
   },
   {
+   "from": "where-is-everybody",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-lightning-forms",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "what-magnitude-means",
    "links": [
     {
@@ -116,11 +153,29 @@
    ]
   },
   {
+   "from": "how-elevators-work",
+   "links": [
+    {
+     "from": "ch9",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "why-bridges-stand",
    "links": [
     {
      "from": "ch7",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-the-pyramids-were-built",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step1"
     }
    ]
   },

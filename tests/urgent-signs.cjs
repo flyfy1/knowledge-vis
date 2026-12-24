@@ -8,6 +8,7 @@ const ROOT = path.resolve(__dirname, '..');
 const ONLY_MENTIONS = {
   'psychology/social/why-we-go-along/': ['ch11.q5'], // how to ask a bystander for help
   'tech/networks/how-gps-finds-you/': ['ch9.v3'], // how such a call is located
+  'engineering/structures/how-buildings-survive-earthquakes/': ['hero.lead'], // says that chapter 11 lists the numbers
 };
 function unmarked() {
   const number = /\b911\b[^]*\b(?:999|112)\b|\b988\b[^.]{0,20}(?:the US|text)|美国 988|(?:call|ring)[^.]{0,40}(?:ambulance|emergency (?:number|services))|(?:急救|报警|火警)电话|心理危机热线/i, out = [];

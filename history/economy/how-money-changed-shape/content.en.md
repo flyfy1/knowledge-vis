@@ -364,7 +364,7 @@ What drew it was partly price. Silver bought more gold in China than in Europe, 
 
 Did a sudden shortage of silver bring down the Ming in 1644? William Atwell made this case. Von Glahn's figures answer that imports in 1641–45 fell to about 50 tonnes a year from a peak of 115, that the total stock was large, and that the falling value of silver against gold in those years does not look like a shortage. Most of the blame, on his reading, lies elsewhere. It is an open debate with the balance leaning against the simple story. Famine, disease, rebellion and war need no help from Manila.
 
-A silver standard has its own weakness: the money supply depends on foreigners. From 1827 silver flowed out of China on balance for about three decades. Opium imports were a large part of the reason, though by von Glahn's reckoning not more than half. Nobody in Beijing had decided on that, and nobody there could reverse it with a decree. {.take}
+A silver standard has its own weakness: the money supply depends on foreigners. From 1827 silver flowed out of China on balance for about three decades. Opium imports were a large part of the reason, though by von Glahn's reckoning not more than half. Nobody in Beijing had decided on that, and nobody there could reverse it with a decree. For what else crossed the oceans in those centuries besides silver, see [[what-the-columbian-exchange-changed#ch2|What Was the Columbian Exchange?, chapter 2]]. {.take}
 
 ## How Did the Gold Standard Work? {#ch9}
 

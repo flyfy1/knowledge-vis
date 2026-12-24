@@ -28,6 +28,15 @@
    ]
   },
   {
+   "from": "what-entanglement-is",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "binomial-normal",
    "links": [
     {

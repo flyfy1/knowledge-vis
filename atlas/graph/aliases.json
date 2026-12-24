@@ -120,8 +120,8 @@
     "en": ["magnetism", "why do magnets attract iron"]
   },
   "buoyancy-archimedes": {
-    "zh": ["船为什么不会沉", "船为什么能浮起来"],
-    "en": ["why do ships float", "why do boats float"]
+    "zh": [],
+    "en": ["why do boats float"]
   },
   "oscillation": {
     "zh": ["单摆", "单摆周期", "简谐运动", "弹簧振子"],

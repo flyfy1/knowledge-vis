@@ -1865,6 +1865,265 @@ chapters.push(
   ['还没破译的文字', 'undeciphered scripts', SCRIPTS + '#ch9'],
   ['AI能破译古文字吗', 'can AI decipher ancient scripts', SCRIPTS + '#ch10'],
 );
+// why-ships-float (2026-12-24, engineering/ships).
+const SHIPS = 'engineering/ships/why-ships-float/';
+chapters.push(
+  ['自由液面', 'free surface effect', SHIPS + '#ch6'],
+);
+// why-achilles-catches-the-tortoise (2026-12-24, philosophy/reasoning).
+const ZENO = 'philosophy/reasoning/why-achilles-catches-the-tortoise/';
+chapters.push(
+  ['芝诺悖论', 'zeno\'s paradox', ZENO + '#ch2'],
+  ['超任务', 'supertask', ZENO + '#ch4'],
+  ['沙堆悖论', 'sorites paradox', ZENO + '#ch6'],
+  ['忒修斯之船', 'ship of theseus', ZENO + '#ch7'],
+  ['说谎者悖论', 'liar paradox', ZENO + '#ch8'],
+);
+// how-qr-codes-work (2026-12-24, tech/devices).
+const QRCODE = 'tech/devices/how-qr-codes-work/';
+chapters.push(
+  ['二维码为什么有三个大方块', 'what are the three squares in a QR code', QRCODE + '#ch2'],
+  ['透视校正', 'homography', QRCODE + '#ch3'],
+  ['二维码容错率', 'QR code error correction level', QRCODE + '#ch6'],
+  ['扫二维码安全吗', 'are QR codes safe', QRCODE + '#ch11'],
+);
+// what-caused-the-french-revolution (2026-12-24, history/states).
+const FRENCHREV = 'history/states/what-caused-the-french-revolution/';
+chapters.push(
+  ['路易十六的债务', 'why was france in debt in 1789', FRENCHREV + '#ch2'],
+  ['让他们吃蛋糕', 'let them eat cake', FRENCHREV + '#ch4'],
+  ['三级会议', 'estates general', FRENCHREV + '#ch6'],
+  ['攻占巴士底狱', 'storming of the bastille', FRENCHREV + '#ch7'],
+);
+// how-hurricanes-form (2026-12-24, earth/climate).
+const STORM = 'earth/climate/how-hurricanes-form/';
+chapters.push(
+  ['台风形成的条件', 'what conditions does a hurricane need', STORM + '#ch2'],
+  ['台风眼', 'eye of a hurricane', STORM + '#ch4'],
+  ['台风强度上限', 'maximum potential intensity', STORM + '#ch6'],
+  ['台风路径图怎么看', 'cone of uncertainty', STORM + '#ch8'],
+  ['风暴潮', 'storm surge', STORM + '#ch9'],
+);
+// how-carbon-dating-works (2026-12-24, history/evidence).
+const CARBON14 = 'history/evidence/how-carbon-dating-works/';
+chapters.push(
+  ['树轮校准', 'radiocarbon calibration curve', CARBON14 + '#ch4'],
+  ['海洋储库效应', 'marine reservoir effect', CARBON14 + '#ch7'],
+  ['都灵裹尸布碳 14', 'Shroud of Turin carbon dating', CARBON14 + '#ch8'],
+  ['核弹碳 14', 'bomb pulse dating', CARBON14 + '#ch10'],
+);
+// where-is-everybody (2026-12-24, earth/astronomy).
+const FERMI = 'earth/astronomy/where-is-everybody/';
+chapters.push(
+  ['德雷克方程', 'drake equation explained', FERMI + '#ch2'],
+  ['银河系殖民', 'galactic colonization', FERMI + '#ch5'],
+  ['大过滤器理论', 'great filter theory', FERMI + '#ch7'],
+  ['人择原理', 'anthropic principle', FERMI + '#ch8'],
+);
+// how-poems-keep-time (2026-12-24, language/poetry).
+const POEM = 'language/poetry/how-poems-keep-time/';
+chapters.push(
+  ['平仄是什么意思', 'level and oblique tones', POEM + '#ch2'],
+  ['五步抑扬格', 'iambic pentameter examples', POEM + '#ch3'],
+  ['五律平仄', 'chinese regulated verse', POEM + '#ch4'],
+  ['入声字怎么判断', 'entering tone', POEM + '#ch6'],
+);
+// what-causes-ice-ages (2026-12-24, earth/climate).
+const ICEAGE = 'earth/climate/what-causes-ice-ages/';
+chapters.push(
+  ['冰芯', 'ice core records', ICEAGE + '#ch2'],
+  ['米兰科维奇循环', 'Milankovitch cycles', ICEAGE + '#ch3'],
+  ['二氧化碳滞后于温度', 'does CO2 lead or lag temperature', ICEAGE + '#ch6'],
+  ['冰期是怎么结束的', 'what ended the last ice age', ICEAGE + '#ch7'],
+  ['中更新世转型', 'mid-Pleistocene transition', ICEAGE + '#ch8'],
+);
+// why-oil-and-water-dont-mix (2026-12-24, food/cooking).
+const OILWATER = 'food/cooking/why-oil-and-water-dont-mix/';
+chapters.push(
+  ['疏水效应', 'hydrophobic effect', OILWATER + '#ch2'],
+  ['乳化剂的作用', 'how do emulsifiers work', OILWATER + '#ch4'],
+  ['蛋黄酱油水分离怎么救', 'how to fix broken mayonnaise', OILWATER + '#ch6'],
+  ['肥皂去污原理', 'how does soap work', OILWATER + '#ch7'],
+);
+// why-volcanoes-erupt (2026-12-24, earth/geo).
+const VOLCANO = 'earth/geo/why-volcanoes-erupt/';
+chapters.push(
+  ['岩浆房', 'magma chamber', VOLCANO + '#ch1'],
+  ['盾状火山', 'types of volcanoes', VOLCANO + '#ch5'],
+  ['火山碎屑流', 'pyroclastic flow', VOLCANO + '#ch7'],
+  ['火山爆发指数', 'volcanic explosivity index', VOLCANO + '#ch8'],
+);
+// why-things-keep-spinning (2026-12-24, physics/mechanics).
+const SPIN = 'physics/mechanics/why-things-keep-spinning/';
+chapters.push(
+  ['转动惯量', 'moment of inertia formula', SPIN + '#ch2'],
+  ['角动量守恒', 'angular momentum', SPIN + '#ch3'],
+  ['陀螺为什么不会倒', 'why do gyroscopes stay upright', SPIN + '#ch6'],
+  ['猫为什么能翻身', 'falling cat problem', SPIN + '#ch8'],
+);
+// how-buildings-survive-earthquakes (2026-12-24, engineering/structures).
+const QUAKE = 'engineering/structures/how-buildings-survive-earthquakes/';
+chapters.push(
+  ['反应谱', 'response spectrum', QUAKE + '#ch3'],
+  ['软弱层', 'soft story building', QUAKE + '#ch5'],
+  ['砂土液化', 'soil liquefaction', QUAKE + '#ch6'],
+  ['基础隔震', 'base isolation', QUAKE + '#ch8'],
+  ['台北101阻尼器', 'Taipei 101 damper', QUAKE + '#ch9'],
+);
+// what-entanglement-is (2026-12-24, physics/modern).
+const ENTANGLE = 'physics/modern/what-entanglement-is/';
+chapters.push(
+  ['隐变量', 'hidden variables', ENTANGLE + '#ch4'],
+  ['贝尔不等式', 'Bell inequality', ENTANGLE + '#ch5'],
+  ['贝尔实验', 'loophole-free Bell test', ENTANGLE + '#ch7'],
+  ['量子隐形传态', 'quantum teleportation', ENTANGLE + '#ch10'],
+);
+// how-the-pyramids-were-built (2026-12-24, history/technology).
+const PYRAMID = 'history/technology/how-the-pyramids-were-built/';
+chapters.push(
+  ['梅勒日记', 'diary of Merer', PYRAMID + '#ch4'],
+  ['金字塔坡道', 'pyramid ramps', PYRAMID + '#ch6'],
+  ['金字塔是奴隶建的吗', 'did slaves build the pyramids', PYRAMID + '#ch9'],
+  ['金字塔大空腔', 'ScanPyramids', PYRAMID + '#ch11'],
+);
+// what-the-columbian-exchange-changed (2026-12-24, history/economy).
+const COLUMBUS = 'history/economy/what-the-columbian-exchange-changed/';
+chapters.push(
+  ['大西洋奴隶贸易', 'atlantic slave trade', COLUMBUS + '#ch6'],
+  ['红薯什么时候传入中国', 'when did sweet potato reach china', COLUMBUS + '#ch8'],
+  ['爱尔兰大饥荒', 'irish potato famine causes', COLUMBUS + '#ch9'],
+  ['梅毒起源', 'origin of syphilis', COLUMBUS + '#ch10'],
+);
+// how-radar-works (2026-12-24, signal/systems).
+const RADAR = 'signal/systems/how-radar-works/';
+chapters.push(
+  ['雷达方程', 'radar equation', RADAR + '#ch2'],
+  ['脉冲压缩', 'pulse compression', RADAR + '#ch4'],
+  ['多普勒雷达', 'Doppler radar', RADAR + '#ch5'],
+  ['天气雷达', 'weather radar', RADAR + '#ch6'],
+  ['合成孔径雷达', 'synthetic aperture radar', RADAR + '#ch8'],
+);
+// how-cells-divide (2026-12-24, biology/cells).
+const DIVIDE = 'biology/cells/how-cells-divide/';
+chapters.push(
+  ['细胞周期', 'cell cycle', DIVIDE + '#ch2'],
+  ['细胞周期分为哪几个时期', 'cell cycle phases', DIVIDE + '#ch2'],
+  ['纺锤体', 'mitotic spindle', DIVIDE + '#ch4'],
+  ['有丝分裂各时期特点', 'mitosis stages in order', DIVIDE + '#ch6'],
+  ['周期蛋白', 'cyclin', DIVIDE + '#ch8'],
+);
+// how-cells-make-energy (2026-12-24, biology/cells).
+const RESPIRE = 'biology/cells/how-cells-make-energy/';
+chapters.push(
+  ['糖酵解', 'glycolysis', RESPIRE + '#ch3'],
+  ['电子传递链', 'electron transport chain', RESPIRE + '#ch5'],
+  ['ATP 合酶', 'ATP synthase', RESPIRE + '#ch6'],
+  ['一个葡萄糖产生多少 ATP', 'how many ATP per glucose', RESPIRE + '#ch7'],
+  ['内共生学说', 'endosymbiotic theory', RESPIRE + '#ch10'],
+);
+// which-shapes-tile-a-floor (2026-12-24, arts/visual).
+const TILES = 'arts/visual/which-shapes-tile-a-floor/';
+chapters.push(
+  ['五边形密铺', 'pentagon tiling', TILES + '#ch3'],
+  ['墙纸群', 'wallpaper group', TILES + '#ch5'],
+  ['彭罗斯密铺', 'penrose tiling', TILES + '#ch7'],
+  ['准晶体', 'quasicrystal', TILES + '#ch8'],
+  ['帽子瓷砖', 'einstein tile', TILES + '#ch9'],
+);
+// how-trains-stay-on-track (2026-12-24, engineering/rail).
+const RAIL = 'engineering/rail/how-trains-stay-on-track/';
+chapters.push(
+  ['火车没有差速器', 'how do trains turn', RAIL + '#ch2'],
+  ['蛇行运动', 'why do trains sway', RAIL + '#ch5'],
+  ['火车脱轨的原因', 'why do trains derail', RAIL + '#ch6'],
+  ['铁轨下面为什么铺石子', 'why are there rocks on train tracks', RAIL + '#ch8'],
+  ['磁浮', 'maglev', RAIL + '#ch9'],
+);
+// why-chocolate-turns-white (2026-12-24, food/cooking).
+const CHOCO = 'food/cooking/why-chocolate-turns-white/';
+chapters.push(
+  ['可可脂熔点', 'cocoa butter melting point', CHOCO + '#ch3'],
+  ['巧克力怎么调温', 'how to temper chocolate', CHOCO + '#ch4'],
+  ['油霜', 'fat bloom', CHOCO + '#ch7'],
+  ['巧克力进水', 'seized chocolate', CHOCO + '#ch9'],
+  ['糖霜', 'sugar bloom', CHOCO + '#ch11'],
+);
+// why-concrete-hardens (2026-12-24, engineering/materials).
+const CONCRETE = 'engineering/materials/why-concrete-hardens/';
+chapters.push(
+  ['水灰比', 'water-cement ratio', CONCRETE + '#ch4'],
+  ['混凝土养护', 'concrete curing', CONCRETE + '#ch5'],
+  ['钢筋混凝土', 'reinforced concrete', CONCRETE + '#ch6'],
+  ['混凝土碳化', 'concrete spalling', CONCRETE + '#ch8'],
+  ['古罗马混凝土', 'roman concrete', CONCRETE + '#ch9'],
+);
+// how-instruments-make-sound (2026-12-24, arts/music).
+const INSTR = 'arts/music/how-instruments-make-sound/';
+chapters.push(
+  ['吉他发声原理', 'how does a guitar make sound', INSTR + '#ch2'],
+  ['钢琴发声原理', 'how does a piano work', INSTR + '#ch4'],
+  ['笛子的发声原理', 'how does a flute make sound', INSTR + '#ch5'],
+  ['单簧管为什么比长笛低', 'why is a clarinet lower than a flute', INSTR + '#ch6'],
+  ['鼓为什么没有音高', 'why drums have no pitch', INSTR + '#ch8'],
+);
+// how-elevators-work (2026-12-24, engineering/machines).
+const LIFT = 'engineering/machines/how-elevators-work/';
+chapters.push(
+  ['电梯配重', 'elevator counterweight', LIFT + '#ch2'],
+  ['曳引轮', 'traction sheave', LIFT + '#ch3'],
+  ['电梯安全钳', 'overspeed governor', LIFT + '#ch5'],
+  ['高楼电梯', 'how do elevators work in tall buildings', LIFT + '#ch8'],
+  ['电梯调度', 'elevator dispatching', LIFT + '#ch9'],
+);
+// how-many-languages-are-there (2026-12-24, language/change).
+const LANGCOUNT = 'language/change/how-many-languages-are-there/';
+chapters.push(
+  ['语言目录', 'number of living languages', LANGCOUNT + '#ch2'],
+  ['宏语言', 'macrolanguage', LANGCOUNT + '#ch3'],
+  ['巴布亚新几内亚有多少种语言', 'why are there so many languages', LANGCOUNT + '#ch4'],
+  ['说的人最多的语言', 'most spoken languages', LANGCOUNT + '#ch6'],
+  ['最古老的语言', 'oldest language in the world', LANGCOUNT + '#ch7'],
+  ['每两周消失一种语言', 'a language dies every two weeks', LANGCOUNT + '#ch8'],
+);
+// why-bicycles-stay-upright (2026-12-24, engineering/machines).
+const BIKE = 'engineering/machines/why-bicycles-stay-upright/';
+chapters.push(
+  ['自行车前叉为什么是斜的', 'why is a bicycle fork angled', BIKE + '#ch3'],
+  ['反向转向', 'countersteering', BIKE + '#ch4'],
+  ['自行车变速原理', 'how do bike gears work', BIKE + '#ch7'],
+  ['骑车风阻', 'cycling power', BIKE + '#ch8'],
+  ['刹前轮会翻车吗', 'will front brake flip bike', BIKE + '#ch9'],
+);
+// how-lightning-forms (2026-12-24, earth/climate).
+const BOLT = 'earth/climate/how-lightning-forms/';
+chapters.push(
+  ['雷雨云', 'how do clouds become charged', BOLT + '#ch1'],
+  ['梯级先导', 'does lightning go up or down', BOLT + '#ch3'],
+  ['闪电为什么总打高的东西', 'why does lightning strike tall objects', BOLT + '#ch4'],
+  ['雷声是怎么产生的', 'what causes thunder', BOLT + '#ch5'],
+  ['闪电距离怎么算', 'how far away is lightning', BOLT + '#ch6'],
+  ['闪电能发电吗', 'how much energy is in a lightning bolt', BOLT + '#ch7'],
+  ['避雷针原理', 'how do lightning rods work', BOLT + '#ch8'],
+);
+// do-animals-have-language (2026-12-24, language/origins).
+const ANIMAL = 'language/origins/do-animals-have-language/';
+chapters.push(
+  ['蜜蜂怎么交流', 'waggle dance', ANIMAL + '#ch2'],
+  ['动物报警声', 'vervet monkey alarm calls', ANIMAL + '#ch4'],
+  ['鸟类句法', 'bird syntax', ANIMAL + '#ch5'],
+  ['中心嵌套', 'recursion in human language', ANIMAL + '#ch9'],
+  ['AI 翻译动物语言', 'can AI decode animal language', ANIMAL + '#ch10'],
+);
+// is-time-travel-possible (2026-12-24, physics/modern).
+const TIMETRAVEL = 'physics/modern/is-time-travel-possible/';
+chapters.push(
+  ['闭合类时曲线', 'wormhole time machine', TIMETRAVEL + '#ch3'],
+  ['霍金的时间旅行者派对', 'chronology protection', TIMETRAVEL + '#ch5'],
+  ['祖父悖论', 'grandfather paradox explained', TIMETRAVEL + '#ch6'],
+  ['自洽性原理', 'Novikov self-consistency principle', TIMETRAVEL + '#ch7'],
+  ['平行宇宙时间旅行', 'parallel worlds time travel', TIMETRAVEL + '#ch8'],
+  ['因果循环', 'bootstrap paradox', TIMETRAVEL + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2086,6 +2345,156 @@ for (const q of ['暗物质', 'dark matter', '暗物质是什么', 'what is dark
 for (const q of ['古文字是怎么破译的', 'how were hieroglyphs deciphered']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === SCRIPTS, `"${q}" opens the page ${SCRIPTS} itself (got ${hit && hit.href})`);
+}
+// why-ships-float: the question of the whole page opens the page itself.
+for (const q of ['船为什么不会沉', 'why do ships float', '船为什么能浮起来']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === SHIPS, `"${q}" opens the page ${SHIPS} itself (got ${hit && hit.href})`);
+}
+// why-achilles-catches-the-tortoise: the question of the whole page opens the page itself.
+for (const q of ['什么是悖论', 'what is a paradox', '一尺之棰', 'famous paradoxes explained']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === ZENO, `"${q}" opens the page ${ZENO} itself (got ${hit && hit.href})`);
+}
+// how-qr-codes-work: the question of the whole page opens the page itself.
+for (const q of ['二维码原理', 'how do qr codes work']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === QRCODE, `"${q}" opens the page ${QRCODE} itself (got ${hit && hit.href})`);
+}
+// what-caused-the-french-revolution: the question of the whole page opens the page itself.
+for (const q of ['法国大革命的原因', 'what caused the french revolution']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === FRENCHREV, `"${q}" opens the page ${FRENCHREV} itself (got ${hit && hit.href})`);
+}
+// how-hurricanes-form: the question of the whole page opens the page itself.
+for (const q of ['台风怎么形成', 'how hurricanes form', '飓风怎么形成', 'how typhoons form', '台风和飓风的区别', 'hurricane vs typhoon']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === STORM, `"${q}" opens the page ${STORM} itself (got ${hit && hit.href})`);
+}
+// how-carbon-dating-works: the question of the whole page opens the page itself.
+for (const q of ['碳 14 测年法的原理', 'how does carbon dating work', '碳 14 测年准吗', 'how accurate is carbon dating']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === CARBON14, `"${q}" opens the page ${CARBON14} itself (got ${hit && hit.href})`);
+}
+// where-is-everybody: the question of the whole page opens the page itself.
+for (const q of ['费米悖论', 'fermi paradox', '外星人在哪里', 'where is everybody']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === FERMI, `"${q}" opens the page ${FERMI} itself (got ${hit && hit.href})`);
+}
+// how-poems-keep-time: the question of the whole page opens the page itself.
+for (const q of ['平仄怎么分', 'what is iambic pentameter']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === POEM, `"${q}" opens the page ${POEM} itself (got ${hit && hit.href})`);
+}
+// what-causes-ice-ages: the question of the whole page opens the page itself.
+for (const q of ['冰河时期是怎么来的', 'what caused the ice ages']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === ICEAGE, `"${q}" opens the page ${ICEAGE} itself (got ${hit && hit.href})`);
+}
+// why-oil-and-water-dont-mix: the question of the whole page opens the page itself.
+for (const q of ['油和水为什么不相溶', 'why don\'t oil and water mix']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === OILWATER, `"${q}" opens the page ${OILWATER} itself (got ${hit && hit.href})`);
+}
+// why-volcanoes-erupt: the question of the whole page opens the page itself.
+for (const q of ['火山为什么会喷发', 'why do volcanoes erupt']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === VOLCANO, `"${q}" opens the page ${VOLCANO} itself (got ${hit && hit.href})`);
+}
+// why-things-keep-spinning: the question of the whole page opens the page itself.
+for (const q of ['转起来的东西为什么停不下来', 'why do spinning things keep spinning']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === SPIN, `"${q}" opens the page ${SPIN} itself (got ${hit && hit.href})`);
+}
+// how-buildings-survive-earthquakes: the question of the whole page opens the page itself.
+for (const q of ['高楼怎么抗震', 'how do buildings withstand earthquakes']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === QUAKE, `"${q}" opens the page ${QUAKE} itself (got ${hit && hit.href})`);
+}
+// what-entanglement-is: the question of the whole page opens the page itself.
+for (const q of ['量子纠缠是什么意思', 'quantum entanglement explained', '量子纠缠', 'entanglement', '鬼魅般的超距作用', 'spooky action at a distance']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === ENTANGLE, `"${q}" opens the page ${ENTANGLE} itself (got ${hit && hit.href})`);
+}
+// how-the-pyramids-were-built: the question of the whole page opens the page itself.
+for (const q of ['金字塔是怎么建成的', 'how were the pyramids built']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === PYRAMID, `"${q}" opens the page ${PYRAMID} itself (got ${hit && hit.href})`);
+}
+// what-the-columbian-exchange-changed: the question of the whole page opens the page itself.
+for (const q of ['哥伦布大交换', 'columbian exchange', '哥伦布大交换是什么', 'what was the columbian exchange']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === COLUMBUS, `"${q}" opens the page ${COLUMBUS} itself (got ${hit && hit.href})`);
+}
+// how-radar-works: the question of the whole page opens the page itself.
+for (const q of ['雷达原理', 'how does radar work']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === RADAR, `"${q}" opens the page ${RADAR} itself (got ${hit && hit.href})`);
+}
+// how-cells-divide: the question of the whole page opens the page itself.
+for (const q of ['有丝分裂', 'mitosis', '细胞为什么要分裂', 'what is mitosis']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === DIVIDE, `"${q}" opens the page ${DIVIDE} itself (got ${hit && hit.href})`);
+}
+// how-cells-make-energy: the question of the whole page opens the page itself.
+for (const q of ['细胞呼吸', 'cellular respiration']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === RESPIRE, `"${q}" opens the page ${RESPIRE} itself (got ${hit && hit.href})`);
+}
+// which-shapes-tile-a-floor: the question of the whole page opens the page itself.
+for (const q of ['密铺', 'what is a tessellation', '密铺是什么意思', 'tessellation']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === TILES, `"${q}" opens the page ${TILES} itself (got ${hit && hit.href})`);
+}
+// how-trains-stay-on-track: the question of the whole page opens the page itself.
+for (const q of ['火车为什么不会脱轨', 'how do trains stay on the track']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === RAIL, `"${q}" opens the page ${RAIL} itself (got ${hit && hit.href})`);
+}
+// why-chocolate-turns-white: the question of the whole page opens the page itself.
+for (const q of ['巧克力为什么会变白', 'why does chocolate turn white']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === CHOCO, `"${q}" opens the page ${CHOCO} itself (got ${hit && hit.href})`);
+}
+// why-concrete-hardens: the question of the whole page opens the page itself.
+for (const q of ['混凝土为什么会变硬', 'why does concrete harden']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === CONCRETE, `"${q}" opens the page ${CONCRETE} itself (got ${hit && hit.href})`);
+}
+// how-instruments-make-sound: the question of the whole page opens the page itself.
+for (const q of ['乐器发声原理', 'how do instruments make sound']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === INSTR, `"${q}" opens the page ${INSTR} itself (got ${hit && hit.href})`);
+}
+// how-elevators-work: the question of the whole page opens the page itself.
+for (const q of ['电梯会掉下来吗', 'can an elevator fall']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === LIFT, `"${q}" opens the page ${LIFT} itself (got ${hit && hit.href})`);
+}
+// how-many-languages-are-there: the question of the whole page opens the page itself.
+for (const q of ['世界上有多少种语言', 'how many languages are there in the world']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === LANGCOUNT, `"${q}" opens the page ${LANGCOUNT} itself (got ${hit && hit.href})`);
+}
+// why-bicycles-stay-upright: the question of the whole page opens the page itself.
+for (const q of ['自行车为什么不会倒', 'how do bicycles stay upright']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === BIKE, `"${q}" opens the page ${BIKE} itself (got ${hit && hit.href})`);
+}
+// how-lightning-forms: the question of the whole page opens the page itself.
+for (const q of ['闪电是怎么形成的', 'how does lightning form', '雷电', 'how does lightning form in clouds']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === BOLT, `"${q}" opens the page ${BOLT} itself (got ${hit && hit.href})`);
+}
+// do-animals-have-language: the question of the whole page opens the page itself.
+for (const q of ['动物有语言吗', 'do animals have language']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === ANIMAL, `"${q}" opens the page ${ANIMAL} itself (got ${hit && hit.href})`);
+}
+// is-time-travel-possible: the question of the whole page opens the page itself.
+for (const q of ['时间旅行可能吗', 'is time travel possible', '时间旅行在物理学上可能吗', 'time travel paradoxes']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === TIMETRAVEL, `"${q}" opens the page ${TIMETRAVEL} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

@@ -1,0 +1,19 @@
+<figure class="lab" id="lab5">
+  <h3 data-i18n="ch5.model.title"></h3>
+  <p class="how" data-i18n="ch5.model.how"></p>
+  <div class="seg" role="radiogroup" data-i18n-aria="ch5.lev.lbl"><span class="lbl" data-i18n="ch5.lev.lbl"></span><label><input type="radio" name="c5p" value="95" checked><span data-i18n="ch5.lev.95"></span></label><label><input type="radio" name="c5p" value="68"><span data-i18n="ch5.lev.68"></span></label></div>
+  <div class="ctl">
+    <label class="numf"><span data-i18n="ch5.ctl.typed"></span><input type="number" id="c5T" min="0" max="50000" step="1" value="4550" inputmode="numeric"></label>
+    <label class="rng"><span data-i18n="ch5.ctl.m"></span><input type="range" id="c5M" min="0" max="12000" step="5" value="4550"><output id="c5Mo" for="c5M"></output></label>
+    <label class="rng"><span data-i18n="ch5.ctl.s"></span><input type="range" id="c5S" min="10" max="150" step="1" value="27"><output id="c5So" for="c5S"></output></label>
+  </div>
+  <div class="btns"><button type="button" class="btn" id="c5O" data-i18n="ch5.btn.otzi"></button><button type="button" class="btn" id="c5H" data-i18n="ch5.btn.steep"></button><button type="button" class="btn" id="c5F" data-i18n="ch5.btn.flat"></button><button type="button" class="btn" id="c5L" data-i18n="ch5.btn.late"></button></div>
+  <canvas class="cv map" id="c5Cv" role="img" data-i18n-aria="ch5.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch5.read.plain"></span><b id="c5R" class="r"></b></div>
+    <div><span data-i18n="ch5.read.n"></span><b id="c5N" class="c"></b></div>
+    <div><span data-i18n="ch5.read.wide"></span><b id="c5W" class="c"></b></div>
+    <div class="full"><span data-i18n="ch5.read.list"></span><b id="c5Q" class="g"></b></div>
+  </div>
+  <p class="say" id="c5Say" aria-live="polite"></p>
+</figure>

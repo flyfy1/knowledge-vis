@@ -131,7 +131,7 @@
     volcL: "火山",
     slabRo: "板块设为 {dip}°；穿过地震点的直线给出 {est}°。最深的一次在 {max} 公里。火山离海沟 100 公里 ÷ tan {dip}° ≈ {arc} 公里。",
     s3d: "<strong>化石与海岸线。</strong>南美洲和非洲的轮廓能像拼图一样拼上，两边都发现了同一种小型爬行动物中龙（<em>Mesosaurus</em>）的化石，而它不太可能游过大洋。",
-    s3f: "<strong>直接测量。</strong>固定在不同板块上的 GPS 台站，每年彼此远离或靠近几厘米，速度与从海底推算出来的接近。",
+    s3f: "<strong>直接测量。</strong>固定在不同板块上的 GPS 台站，每年彼此远离或靠近几厘米，速度与从海底推算出来的接近。雷达卫星也能量出地面几厘米的移动，见<a href=\"../../../signal/systems/how-radar-works/#ch8\">《雷达原理》第 8 章</a>。",
     s3uh: "三处未知的边界，各是哪一种？",
     s3u: "每一处都有 140 次模拟地震的记录和一段野外笔记。先看深度，再读笔记。给每处选一种类型，然后检查。",
     shuffle: "打乱重来",
@@ -161,7 +161,7 @@
     q1: "大陆漂移说和板块构造有什么区别？",
     a1: "大陆漂移说更早，由魏格纳在 1912 年提出：各大陆曾经连在一起，后来分开了。但他没能令人信服地说明是什么推动了大陆。板块构造理论成形于 20 世纪 60 年代，它认为移动的是整个板块，海底也包括在内，并指出了地壳在哪里新生、在哪里消亡。大陆漂移等了大约五十年才被接受。常有人说这是因为讲不出动力，实际上没这么简单，见<a href=\"../../../philosophy/reasoning/how-science-decides/#ch9\">《可证伪性是什么意思》第 9 章</a>。",
     q2: "板块是漂在液态岩浆上的吗？",
-    a2: "不是。板块下面的地幔几乎全是固体，只有在极长的时间里才显出流动。证据是 S 波：它不能穿过液体，却能穿过地幔，到了<a href=\"../seismic-waves/#step3\">液态的外核</a>才停下。岩浆只在少数地方形成，主要是洋脊下方、俯冲带上方和热点。",
+    a2: "不是。板块下面的地幔几乎全是固体，只有在极长的时间里才显出流动。证据是 S 波：它不能穿过液体，却能穿过地幔，到了<a href=\"../seismic-waves/#step3\">液态的外核</a>才停下。岩浆只在少数地方形成，主要是洋脊下方、俯冲带上方和热点。固体的石头怎么会化成岩浆，见<a href=\"../why-volcanoes-erupt/#ch1\">《火山为什么会喷发》第 1 章</a>。",
     q3: "板块就是大陆吗？",
     a3: "不是。多数大板块既有大陆也有海底：南美板块从安第斯山脉一直延伸到大西洋中央。太平洋板块则几乎全是海底。",
     q4: "地震和火山都发生在板块边界吗？",
@@ -181,7 +181,10 @@
     "site.bl.2": "<a href=\"../how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>：→ <a href=\"#step0\">本页第 0 步</a>；<a href=\"../how-rocks-form/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.3": "<a href=\"../seismic-waves/\">地震波：P 波、S 波、面波（L 波）和地核影区</a>：<a href=\"../seismic-waves/#step8\">该课第 8 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.4": "<a href=\"../what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../what-magnitude-means/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../what-magnitude-means/#ch9\">该文第 9 章</a>",
-    "site.bl.5": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>：<a href=\"../../../philosophy/reasoning/how-science-decides/#ch9\">该文第 9 章</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.5": "<a href=\"../why-volcanoes-erupt/\">火山为什么会喷发，为什么有的流、有的炸</a>：→ <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.6": "<a href=\"../../../engineering/structures/how-buildings-survive-earthquakes/\">高楼怎么抗震？</a>：<a href=\"../../../engineering/structures/how-buildings-survive-earthquakes/#ch11\">该文第 11 章</a>",
+    "site.bl.7": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>：<a href=\"../../../philosophy/reasoning/how-science-decides/#ch9\">该文第 9 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.8": "<a href=\"../../../signal/systems/how-radar-works/\">雷达原理：一声回波怎么说出距离、速度和雨量</a>：<a href=\"../../../signal/systems/how-radar-works/#ch8\">该文第 8 章</a>"
   },
   en: {
     back: "← Knowledge index",
@@ -314,7 +317,7 @@
     volcL: "volcanoes",
     slabRo: "Plate set at {dip}°; the line through the earthquakes gives {est}°. Deepest one: {max} km. The volcanoes stand 100 km ÷ tan {dip}° ≈ {arc} km from the trench.",
     s3d: "<strong>Fossils and coastlines.</strong> South America and Africa fit together like puzzle pieces, and fossils of the same small reptile, <em>Mesosaurus</em>, which could hardly have swum across an ocean, are found on both.",
-    s3f: "<strong>Direct measurement.</strong> GPS stations fixed to the ground on different plates drift apart or together by centimetres a year, at rates close to those worked out from the sea floor.",
+    s3f: "<strong>Direct measurement.</strong> GPS stations fixed to the ground on different plates drift apart or together by centimetres a year, at rates close to those worked out from the sea floor. Radar satellites can also measure ground movements of centimetres; see <a href=\"../../../signal/systems/how-radar-works/#ch8\">How Does Radar Work?, chapter 8</a>.",
     s3uh: "Three unknown boundaries: which type is each?",
     s3u: "Each site has a simulated record of 140 earthquakes and a line of field notes. Start with the depths, then read the notes. Choose a type for each and check.",
     shuffle: "Shuffle and start again",
@@ -344,7 +347,7 @@
     q1: "What is the difference between continental drift and plate tectonics?",
     a1: "Continental drift is the older idea, put forward by Alfred Wegener in 1912: the continents were once joined and have moved apart. He could not say convincingly what moved them. Plate tectonics, worked out in the 1960s, says that whole plates move, sea floor included, and shows where crust is made and where it is destroyed. Continental drift waited some fifty years to be accepted. The missing driving force is often given as the reason, but the story is not that simple; see <a href=\"../../../philosophy/reasoning/how-science-decides/#ch9\">What Is Falsifiability?, chapter 9</a>.",
     q2: "Do the plates float on liquid magma?",
-    a2: "No. The mantle under the plates is almost entirely solid and flows only over very long times. We know because S waves, which cannot cross a liquid, travel through it; they stop only at the <a href=\"../seismic-waves/#step3\">liquid outer core</a>. Magma forms in limited places, mainly under ridges, above subduction zones and at hotspots.",
+    a2: "No. The mantle under the plates is almost entirely solid and flows only over very long times. We know because S waves, which cannot cross a liquid, travel through it; they stop only at the <a href=\"../seismic-waves/#step3\">liquid outer core</a>. Magma forms in limited places, mainly under ridges, above subduction zones and at hotspots. For how solid rock turns into magma, see <a href=\"../why-volcanoes-erupt/#ch1\">Why Do Volcanoes Erupt?, chapter 1</a>.",
     q3: "Is a plate the same as a continent?",
     a3: "No. Most large plates carry both continent and sea floor: the South American plate reaches from the Andes to the middle of the Atlantic. The Pacific plate is almost all sea floor.",
     q4: "Do all earthquakes and volcanoes happen at plate boundaries?",
@@ -364,6 +367,9 @@
     "site.bl.2": "<a href=\"../how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>: → <a href=\"#step0\">this page step 0</a>; <a href=\"../how-rocks-form/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.3": "<a href=\"../seismic-waves/\">Seismic Waves: P, S and L Waves, and What They Reveal</a>: <a href=\"../seismic-waves/#step8\">its step 8</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.4": "<a href=\"../what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../what-magnitude-means/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../what-magnitude-means/#ch9\">its chapter 9</a>",
-    "site.bl.5": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>: <a href=\"../../../philosophy/reasoning/how-science-decides/#ch9\">its chapter 9</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.5": "<a href=\"../why-volcanoes-erupt/\">Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes</a>: → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.6": "<a href=\"../../../engineering/structures/how-buildings-survive-earthquakes/\">How Do Buildings Withstand Earthquakes?</a>: <a href=\"../../../engineering/structures/how-buildings-survive-earthquakes/#ch11\">its chapter 11</a>",
+    "site.bl.7": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>: <a href=\"../../../philosophy/reasoning/how-science-decides/#ch9\">its chapter 9</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.8": "<a href=\"../../../signal/systems/how-radar-works/\">How Does Radar Work? Echoes, Range, Speed and Rain</a>: <a href=\"../../../signal/systems/how-radar-works/#ch8\">its chapter 8</a>"
   }
 };let lang=localStorage.getItem('knowledge-lang')||((navigator.language||'').startsWith('zh')?'zh':'en');window.t=k=>D[lang][k]||D.zh[k]||k;window.tr=window.t;window.setLang=l=>{lang=l;localStorage.setItem('knowledge-lang',l);document.documentElement.lang=l==='zh'?'zh-CN':'en';document.querySelectorAll('[data-i18n]').forEach(e=>e.textContent=t(e.dataset.i18n));document.querySelectorAll('[data-i18n-html]').forEach(e=>e.innerHTML=t(e.dataset.i18nHtml));document.querySelectorAll('[data-i18n-aria]').forEach(e=>e.setAttribute('aria-label',t(e.dataset.i18nAria)));document.querySelectorAll('[data-lang]').forEach(e=>e.classList.toggle('on',e.dataset.lang===lang));window.dispatchEvent(new Event('langchange'))};document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>setLang(b.dataset.lang));setLang(lang)});})();

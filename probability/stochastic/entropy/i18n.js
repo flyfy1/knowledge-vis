@@ -62,7 +62,7 @@ const STR = {
     sample20: "采样 20 个",
     sampleRun: "连发采样",
     resetSamples: "重置采样",
-    s2hint: "均匀分布时 H = 2 bits 达到四符号的最大值：每个符号都一样意外，没法不惊讶。把分布压到几乎单一，H 贴近 0：源几乎没悬念。采样曲线早期会乱跳，样本越多越贴线——这是大数定律在干活（中心极限页的主角）。",
+    s2hint: "均匀分布时 H = 2 bits 达到四符号的最大值：每个符号都一样意外，没法不惊讶。把分布压到几乎单一，H 贴近 0：源几乎没悬念。采样曲线早期会乱跳，样本越多越贴线——这是大数定律在干活（中心极限页的主角）。一支蜜蜂舞里有多少比特的消息，见<a href=\"../../../language/origins/do-animals-have-language/#ch3\">《动物有语言吗》第 3 章</a>。",
     sampleStop: "停",
     cDistT: "当前分布（柱高 = 概率，柱顶数字 = 该符号的惊讶 I）",
     cRunT: "运行平均惊讶 → H（纵轴按已见运行均值的最大值自动扩程，曲线不出框）",
@@ -195,11 +195,13 @@ const STR = {
     "site.bl.10": "<a href=\"../../../computing/ml/llm-sampling/\">大语言模型如何逐词生成</a>：<a href=\"../../../computing/ml/llm-sampling/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.11": "<a href=\"../../../computing/ml/what-a-neural-network-is/\">神经网络到底是什么</a>：<a href=\"../../../computing/ml/what-a-neural-network-is/#ch5\">该文第 5 章</a> → <a href=\"#step5\">本页第 5 步</a>",
     "site.bl.12": "<a href=\"../../../computing/systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>：<a href=\"../../../computing/systems/switches-that-compute/#ch11\">该文第 11 章</a>",
-    "site.bl.13": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.14": "<a href=\"../../../language/writing/how-chinese-characters-work/\">汉字是怎么造出来、又怎么被认出来的</a>：<a href=\"../../../language/writing/how-chinese-characters-work/#ch8\">该文第 8 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.15": "<a href=\"../../../language/writing/how-lost-scripts-are-read/\">古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字</a>：<a href=\"../../../language/writing/how-lost-scripts-are-read/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.16": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.17": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch3\">该文第 3 章</a> → <a href=\"#step5\">本页第 5 步</a>；<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch14\">该文第 14 章</a>"
+    "site.bl.13": "<a href=\"../../../language/origins/do-animals-have-language/\">动物有语言吗：从蜜蜂的舞蹈说起</a>：<a href=\"../../../language/origins/do-animals-have-language/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.14": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.15": "<a href=\"../../../language/writing/how-chinese-characters-work/\">汉字是怎么造出来、又怎么被认出来的</a>：<a href=\"../../../language/writing/how-chinese-characters-work/#ch8\">该文第 8 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.16": "<a href=\"../../../language/writing/how-lost-scripts-are-read/\">古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字</a>：<a href=\"../../../language/writing/how-lost-scripts-are-read/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.17": "<a href=\"../../../tech/devices/how-qr-codes-work/\">二维码原理：为什么脏了一块还能扫出来</a>：<a href=\"../../../tech/devices/how-qr-codes-work/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.18": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.19": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch3\">该文第 3 章</a> → <a href=\"#step5\">本页第 5 步</a>；<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch14\">该文第 14 章</a>"
   },
   en: {
     docTitle: "Entropy · The Average Surprise · One Interaction per Step",
@@ -254,7 +256,7 @@ const STR = {
     sample20: "Sample 20",
     sampleRun: "Auto-sample",
     resetSamples: "Reset samples",
-    s2hint: "The uniform distribution gives H = 2 bits, the maximum for four symbols: every symbol is equally surprising, so you cannot help being surprised. Squash the distribution to nearly a single symbol and H nears 0: the source has almost no suspense. The sampling curve jitters early and hugs the line as samples pile up — the law of large numbers at work (the star of the Central Limit Theorem page).",
+    s2hint: "The uniform distribution gives H = 2 bits, the maximum for four symbols: every symbol is equally surprising, so you cannot help being surprised. Squash the distribution to nearly a single symbol and H nears 0: the source has almost no suspense. The sampling curve jitters early and hugs the line as samples pile up — the law of large numbers at work (the star of the Central Limit Theorem page). For how many bits of news a bee’s dance holds, see <a href=\"../../../language/origins/do-animals-have-language/#ch3\">Do Animals Have Language?, chapter 3</a>.",
     sampleStop: "Stop",
     cDistT: "Distribution (bar = probability, top number = surprise I)",
     cRunT: "Running average surprise → H (y-axis auto-expands to the largest running average seen)",
@@ -387,11 +389,13 @@ const STR = {
     "site.bl.10": "<a href=\"../../../computing/ml/llm-sampling/\">How an LLM Writes Word by Word</a>: <a href=\"../../../computing/ml/llm-sampling/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.11": "<a href=\"../../../computing/ml/what-a-neural-network-is/\">What Is a Neural Network?</a>: <a href=\"../../../computing/ml/what-a-neural-network-is/#ch5\">its chapter 5</a> → <a href=\"#step5\">this page step 5</a>",
     "site.bl.12": "<a href=\"../../../computing/systems/switches-that-compute/\">How a Pile of Switches Learned to Do Arithmetic</a>: <a href=\"../../../computing/systems/switches-that-compute/#ch11\">its chapter 11</a>",
-    "site.bl.13": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step5\">this page step 5</a>",
-    "site.bl.14": "<a href=\"../../../language/writing/how-chinese-characters-work/\">How Chinese Characters Are Built and Read</a>: <a href=\"../../../language/writing/how-chinese-characters-work/#ch8\">its chapter 8</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.15": "<a href=\"../../../language/writing/how-lost-scripts-are-read/\">How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read</a>: <a href=\"../../../language/writing/how-lost-scripts-are-read/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.16": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page step 2</a>, <a href=\"#step4\">this page step 4</a>",
-    "site.bl.17": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch3\">its chapter 3</a> → <a href=\"#step5\">this page step 5</a>; <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch14\">its chapter 14</a>"
+    "site.bl.13": "<a href=\"../../../language/origins/do-animals-have-language/\">Do Animals Have Language? What Bees, Birds and Whales Can Say</a>: <a href=\"../../../language/origins/do-animals-have-language/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.14": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step5\">this page step 5</a>",
+    "site.bl.15": "<a href=\"../../../language/writing/how-chinese-characters-work/\">How Chinese Characters Are Built and Read</a>: <a href=\"../../../language/writing/how-chinese-characters-work/#ch8\">its chapter 8</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.16": "<a href=\"../../../language/writing/how-lost-scripts-are-read/\">How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read</a>: <a href=\"../../../language/writing/how-lost-scripts-are-read/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.17": "<a href=\"../../../tech/devices/how-qr-codes-work/\">How Do QR Codes Work, and How Much Can Be Damaged?</a>: <a href=\"../../../tech/devices/how-qr-codes-work/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.18": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page step 2</a>, <a href=\"#step4\">this page step 4</a>",
+    "site.bl.19": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch3\">its chapter 3</a> → <a href=\"#step5\">this page step 5</a>; <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch14\">its chapter 14</a>"
   }
 };
 

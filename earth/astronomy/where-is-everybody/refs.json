@@ -1,0 +1,173 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "where-is-everybody",
+ "refs": [
+  {
+   "from": "ch1.limit",
+   "to": "is-time-travel-possible",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "how-the-solar-system-formed",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "how-stars-live-and-die",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "how-the-solar-system-formed",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch3.p6",
+   "to": "how-evolution-works",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "monte-carlo",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "bayes-updating",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "what-travels-through-empty-space",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "poisson-process",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "how-evolution-works",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "numbers-lie",
+   "anchor": "c3"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "bayes-updating",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "how-science-decides",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch11.q3",
+   "to": "bayes-updating",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch11.q5",
+   "to": "how-science-decides",
+   "anchor": "ch11"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "how-evolution-works",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-the-solar-system-formed",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-science-decides",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "what-travels-through-empty-space",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "is-time-travel-possible",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "numbers-lie",
+   "links": [
+    {
+     "from": null,
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "monte-carlo",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "how-stars-live-and-die",
+  "bayes-updating",
+  "poisson-process"
+ ],
+ "bindings": [
+  "ch2.eg",
+  "ch3.count",
+  "ch4.mean",
+  "ch4.med",
+  "ch4.p",
+  "ch4.f7",
+  "ch5.def",
+  "ch5.slow",
+  "ch6.cube",
+  "ch6.sea",
+  "ch8.a",
+  "ch8.b",
+  "ch8.r",
+  "ch8.r2",
+  "ch8.r3",
+  "ch8.post",
+  "ch8.t",
+  "ch8.t1",
+  "ch8.t4",
+  "ch8.r4"
+ ]
+}

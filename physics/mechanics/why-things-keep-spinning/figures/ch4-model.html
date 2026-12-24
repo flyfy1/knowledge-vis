@@ -1,0 +1,21 @@
+<figure class="lab" id="lab4">
+  <h3 data-i18n="ch4.model.title"></h3>
+  <p class="how" data-i18n="ch4.model.how"></p>
+  <div class="seg" role="radiogroup" data-i18n-aria="ch4.shape.lbl"><span class="lbl" data-i18n="ch4.shape.lbl"></span><label><input type="radio" name="c4s" value="ring" checked><span data-i18n="ch4.shape.ring"></span></label><label><input type="radio" name="c4s" value="disc"><span data-i18n="ch4.shape.disc"></span></label><label><input type="radio" name="c4s" value="rod"><span data-i18n="ch4.shape.rod"></span></label></div>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch4.ctl.k"></span><input type="range" id="c4K" min="1" max="12" step="1" value="3"><output id="c4Ko" for="c4K"></output></label>
+    <label class="rng"><span data-i18n="ch4.ctl.m"></span><input type="range" id="c4M" min="0.2" max="1" step="0.1" value="0.5"><output id="c4Mo" for="c4M"></output></label>
+    <label class="rng"><span data-i18n="ch4.ctl.h"></span><input type="range" id="c4H" min="4" max="10" step="1" value="6"><output id="c4Ho" for="c4H"></output></label>
+  </div>
+  <div class="btns"><button type="button" class="btn" id="c4Go" data-i18n="btn.go"></button><button type="button" class="btn" id="c4Re" data-i18n="btn.reset"></button></div>
+  <canvas class="cv tall" id="c4Cv" role="img" data-i18n-aria="ch4.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch4.read.i"></span><b id="c4I" class="c"></b></div>
+    <div><span data-i18n="ch4.read.f"></span><b id="c4F"></b></div>
+    <div><span data-i18n="ch4.read.t"></span><b id="c4T" class="g"></b></div>
+    <div><span data-i18n="ch4.read.a"></span><b id="c4A" class="g"></b></div>
+    <div><span data-i18n="ch4.read.time"></span><b id="c4Ti"></b></div>
+    <div><span data-i18n="ch4.read.w"></span><b id="c4W"></b></div>
+  </div>
+  <p class="say" id="c4Say" aria-live="polite"></p>
+</figure>

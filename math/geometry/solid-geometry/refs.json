@@ -3,6 +3,11 @@
  "page": "solid-geometry",
  "refs": [
   {
+   "from": "s4e",
+   "to": "how-the-pyramids-were-built",
+   "anchor": "ch1"
+  },
+  {
    "from": "a3",
    "to": "similarity-scaling",
    "anchor": "step2"
@@ -19,6 +24,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-the-pyramids-were-built",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step4"
+    }
+   ]
+  },
   {
    "from": "similarity-scaling",
    "links": [

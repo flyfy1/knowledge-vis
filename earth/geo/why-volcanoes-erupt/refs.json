@@ -1,0 +1,183 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-volcanoes-erupt",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "plate-tectonics",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p1",
+   "to": "seismic-waves",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch1.p5",
+   "to": "density",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "dissolution-saturation",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "pressure",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "how-fluids-flow",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "how-rocks-form",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "atmospheric-circulation",
+   "anchor": null
+  },
+  {
+   "from": "ch8.p1",
+   "to": "exponents-logarithms",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "what-magnitude-means",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "carbon-cycle",
+   "anchor": null
+  },
+  {
+   "from": "ch9.p3",
+   "to": "why-the-planet-warms",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "what-killed-the-dinosaurs",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "what-killed-the-dinosaurs",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "why-dynasties-cycle",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch10.p1",
+   "to": "what-magnitude-means",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch10.p7",
+   "to": "bayes-diagnostics",
+   "anchor": "step6"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "what-killed-the-dinosaurs",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-rocks-form",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "plate-tectonics",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "what-magnitude-means",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "why-dynasties-cycle",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-fluids-flow",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "density",
+  "seismic-waves",
+  "dissolution-saturation",
+  "pressure",
+  "atmospheric-circulation",
+  "exponents-logarithms",
+  "bayes-diagnostics"
+ ],
+ "bindings": [
+  "ch1.s0",
+  "ch1.s100",
+  "ch1.r100",
+  "ch1.km",
+  "ch2.pin",
+  "ch2.b4",
+  "ch2.v200",
+  "ch3.wet",
+  "ch3.dry",
+  "ch3.ratio",
+  "ch4.uflow",
+  "ch4.hfoun",
+  "ch4.fblast",
+  "ch4.ublast",
+  "ch4.ddome",
+  "ch4.fwide",
+  "ch4.sio2",
+  "ch5.sh",
+  "ch5.ci",
+  "ch6.n",
+  "ch6.v",
+  "ch6.x20",
+  "ch7.all",
+  "ch8.gap",
+  "ch8.odds"
+ ]
+}

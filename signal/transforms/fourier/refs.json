@@ -19,6 +19,19 @@
    ]
   },
   {
+   "from": "how-instruments-make-sound",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step5"
+    },
+    {
+     "from": "ch3",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "why-notes-sound-good-together",
    "links": [
     {
@@ -72,6 +85,15 @@
     {
      "from": "ch4",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "what-causes-ice-ages",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step5"
     }
    ]
   },
@@ -212,6 +234,15 @@
    "links": [
     {
      "from": "step0",
+     "to": "step5"
+    }
+   ]
+  },
+  {
+   "from": "how-radar-works",
+   "links": [
+    {
+     "from": "ch7",
      "to": "step5"
     }
    ]

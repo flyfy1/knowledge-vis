@@ -408,7 +408,7 @@ The estimate has soft spots of its own. It assumes that inherited variation is t
 
 Parts are often old things put to new use. The doubled stretches of chapter 2 supply spare copies, and spares can change jobs. Two of the tiny bones in our own middle ear were once jaw bones in our ancestors.
 
-The geometry here follows only the single deepest spot. It ignores diffraction, the number of light-sensing cells and whether a brain can use the image. “Every step is better” is a property of this route, not a law; some traits may really need drift or a change of job to get across. {.take}
+The geometry here follows only the single deepest spot. It ignores diffraction, the number of light-sensing cells and whether a brain can use the image. “Every step is better” is a property of this route, not a law; some traits may really need drift or a change of job to get across. For which step from lifeless matter to telescopes was the hardest, see [[where-is-everybody#ch7|The Fermi Paradox Explained, chapter 7]]. {.take}
 
 ## What is the evidence for evolution? {#ch8}
 

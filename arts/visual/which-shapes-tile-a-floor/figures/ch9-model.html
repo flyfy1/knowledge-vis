@@ -1,0 +1,18 @@
+<figure class="lab" id="lab9">
+  <h3 data-i18n="ch9.model.title"></h3>
+  <p class="how" data-i18n="ch9.model.how"></p>
+  <div class="ctl">
+    <span class="seg" role="radiogroup" data-i18n-aria="ch9.ctl.mode"><span class="lbl" data-i18n="ch9.ctl.mode"></span><label><input type="radio" name="c9m" value="grow" checked><span data-i18n="ch9.opt.grow"></span></label><label><input type="radio" name="c9m" value="shift"><span data-i18n="ch9.opt.shift"></span></label><label><input type="radio" name="c9m" value="bend"><span data-i18n="ch9.opt.bend"></span></label></span>
+    <label class="rng" data-m="grow"><span data-i18n="ch9.ctl.n"></span><input type="range" id="c9N" min="0" max="3" step="1" value="1"><output id="c9No" for="c9N"></output></label>
+    <label class="rng" data-m="bend" hidden><span data-i18n="ch9.ctl.a"></span><input type="range" id="c9A" min="3" max="87" step="3" value="60"><output id="c9Ao" for="c9A"></output></label>
+    <button type="button" class="btn" id="c9Next" data-m="shift" data-i18n="ch9.btn.next" hidden></button>
+  </div>
+  <canvas class="cv tall" id="c9Cv" role="img" data-i18n-aria="ch9.cv.aria"></canvas>
+  <div class="legend"><span data-m="grow bend"><i class="sq" style="background:#b8923a"></i><span data-i18n="ch9.lg.mir"></span></span><span data-m="shift" hidden><i class="sq" style="background:#4f9b74"></i><span data-i18n="ch9.lg.same"></span></span><span data-m="shift" hidden><i class="sq" style="background:#a8504a"></i><span data-i18n="ch9.lg.diff"></span></span></div>
+  <div class="read">
+    <div><span id="c9L0"></span><b id="c9V0"></b></div>
+    <div><span id="c9L1"></span><b id="c9V1" class="g"></b></div>
+    <div><span id="c9L2"></span><b id="c9V2"></b></div>
+  </div>
+  <p class="say" id="c9Say" aria-live="polite"></p>
+</figure>

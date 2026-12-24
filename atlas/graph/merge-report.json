@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2025,
-    "edges": 3511,
+    "nodes": 2235,
+    "edges": 3833,
     "trails": 14,
     "questions": 124,
-    "fragments": 393
+    "fragments": 423
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -608,6 +608,93 @@
       "page": "genetics-probability",
       "taughtBy": [
         "mendelian-inheritance"
+      ]
+    },
+    {
+      "concept": "design-features-of-language",
+      "page": "how-children-learn-to-talk",
+      "taughtBy": [
+        "statistical-word-segmentation",
+        "perceptual-narrowing-speech",
+        "vocabulary-explosion-model",
+        "vocabulary-norms-variability",
+        "language-input-quantity-quality",
+        "bilingual-first-language-acquisition",
+        "language-acquisition-frontier"
+      ]
+    },
+    {
+      "concept": "waggle-dance-code",
+      "page": "entropy",
+      "taughtBy": [
+        "cross-entropy",
+        "information-entropy"
+      ]
+    },
+    {
+      "concept": "referential-alarm-calls",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "referential-alarm-calls",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "recursion-in-language",
+      "page": "what-computers-cannot-compute",
+      "taughtBy": [
+        "turing-machine",
+        "universal-turing-machine",
+        "diagonal-argument",
+        "halting-problem",
+        "rice-theorem-undecidability",
+        "computability-frontier-2026"
+      ]
+    },
+    {
+      "concept": "animal-communication-frontier",
+      "page": "how-a-chatbot-writes",
+      "taughtBy": [
+        "tokens-bpe",
+        "next-token-bigram",
+        "ngram-sparsity",
+        "word-vectors",
+        "attention-head",
+        "temperature-top-p",
+        "training-cross-entropy",
+        "generation-loop-scale",
+        "using-chatbots-wisely"
+      ]
+    },
+    {
+      "concept": "animal-communication-frontier",
+      "page": "why-a-few-words-do-most-of-the-work",
+      "taughtBy": [
+        "zipf-law",
+        "heaps-law-vocabulary-growth",
+        "word-length-efficient-coding",
+        "language-redundancy-entropy-rate",
+        "zipf-explanations",
+        "language-statistics-frontier"
+      ]
+    },
+    {
+      "concept": "animal-communication-frontier",
+      "page": "how-lost-scripts-are-read",
+      "taughtBy": [
+        "sign-inventory-script-type",
+        "proper-name-crib",
+        "mixed-logographic-phonetic-script",
+        "decipherment-grid-method",
+        "unicity-distance-decipherment",
+        "undeciphered-scripts",
+        "decipherment-frontier"
       ]
     },
     {
@@ -3677,6 +3764,120 @@
       ]
     },
     {
+      "concept": "earthquake-response-spectrum",
+      "page": "frequency-response",
+      "taughtBy": [
+        "resonance",
+        "freqresp"
+      ]
+    },
+    {
+      "concept": "earthquake-response-spectrum",
+      "page": "what-magnitude-means",
+      "taughtBy": [
+        "stick-slip-elastic-rebound",
+        "moment-magnitude",
+        "intensity-attenuation",
+        "sp-location-early-warning",
+        "burridge-knopoff-ofc",
+        "gutenberg-richter",
+        "omori-aftershocks",
+        "earthquake-prediction"
+      ]
+    },
+    {
+      "concept": "ductility-energy-dissipation",
+      "page": "materials-science",
+      "taughtBy": [
+        "stress-strain"
+      ]
+    },
+    {
+      "concept": "ductility-energy-dissipation",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "soft-storey-mechanism",
+      "page": "what-magnitude-means",
+      "taughtBy": [
+        "stick-slip-elastic-rebound",
+        "moment-magnitude",
+        "intensity-attenuation",
+        "sp-location-early-warning",
+        "burridge-knopoff-ofc",
+        "gutenberg-richter",
+        "omori-aftershocks",
+        "earthquake-prediction"
+      ]
+    },
+    {
+      "concept": "soil-liquefaction-amplification",
+      "page": "what-magnitude-means",
+      "taughtBy": [
+        "stick-slip-elastic-rebound",
+        "moment-magnitude",
+        "intensity-attenuation",
+        "sp-location-early-warning",
+        "burridge-knopoff-ofc",
+        "gutenberg-richter",
+        "omori-aftershocks",
+        "earthquake-prediction"
+      ]
+    },
+    {
+      "concept": "soil-liquefaction-amplification",
+      "page": "seismic-waves",
+      "taughtBy": [
+        "seismic-waves"
+      ]
+    },
+    {
+      "concept": "base-isolation",
+      "page": "frequency-response",
+      "taughtBy": [
+        "resonance",
+        "freqresp"
+      ]
+    },
+    {
+      "concept": "damper-wind-vs-earthquake",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "earthquake-engineering-frontier",
+      "page": "what-magnitude-means",
+      "taughtBy": [
+        "stick-slip-elastic-rebound",
+        "moment-magnitude",
+        "intensity-attenuation",
+        "sp-location-early-warning",
+        "burridge-knopoff-ofc",
+        "gutenberg-richter",
+        "omori-aftershocks",
+        "earthquake-prediction"
+      ]
+    },
+    {
       "concept": "leap-year-rule",
       "page": "seasons-orbit",
       "taughtBy": [
@@ -3765,6 +3966,453 @@
       "page": "moon-phases",
       "taughtBy": [
         "moon-phases"
+      ]
+    },
+    {
+      "concept": "radiocarbon-exchange-clock",
+      "page": "how-a-reactor-stays-critical",
+      "taughtBy": [
+        "radioactive-decay-half-life",
+        "fission-chain-reaction-k",
+        "neutron-moderation-cross-section",
+        "delayed-neutrons-reactor-control",
+        "negative-temperature-coefficient",
+        "decay-heat",
+        "spent-fuel-waste",
+        "fission-frontier"
+      ]
+    },
+    {
+      "concept": "radiocarbon-exchange-clock",
+      "page": "carbon-cycle",
+      "taughtBy": [
+        "carbon-cycle"
+      ]
+    },
+    {
+      "concept": "radiocarbon-calibration",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "radiocarbon-calibration",
+      "page": "why-farming-began",
+      "taughtBy": [
+        "foraging-return-rates",
+        "domestication-syndrome",
+        "independent-origins-agriculture",
+        "neolithic-health-cost",
+        "population-ratchet-farming",
+        "farming-spread-wave",
+        "agriculture-origins-frontier"
+      ]
+    },
+    {
+      "concept": "calibration-plateau-ambiguity",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "calibration-plateau-ambiguity",
+      "page": "what-standard-deviation-means",
+      "taughtBy": [
+        "calculate-standard-deviation",
+        "variance",
+        "bessel-correction",
+        "empirical-rule-chebyshev",
+        "sd-vs-standard-error",
+        "independent-errors-in-quadrature",
+        "robust-spread-mad"
+      ]
+    },
+    {
+      "concept": "reservoir-effect",
+      "page": "how-ocean-currents-work",
+      "taughtBy": [
+        "ekman-transport",
+        "ocean-gyres-western-boundary",
+        "thermohaline-circulation",
+        "coastal-upwelling",
+        "el-nino-bjerknes-feedback",
+        "overturning-tipping-point",
+        "ocean-circulation-frontier"
+      ]
+    },
+    {
+      "concept": "reservoir-effect",
+      "page": "carbon-cycle",
+      "taughtBy": [
+        "carbon-cycle"
+      ]
+    },
+    {
+      "concept": "carbon-contamination-limit",
+      "page": "how-rocks-form",
+      "taughtBy": [
+        "three-rock-types",
+        "cooling-rate-crystal-size",
+        "rock-cycle-paths",
+        "stratigraphy-relative-age",
+        "radiometric-dating-uranium-lead",
+        "geological-time-scale",
+        "geochronology-frontier"
+      ]
+    },
+    {
+      "concept": "carbon-contamination-limit",
+      "page": "what-killed-the-dinosaurs",
+      "taughtBy": [
+        "signor-lipps-effect",
+        "iridium-layer",
+        "chicxulub-impact",
+        "impact-winter",
+        "five-mass-extinctions",
+        "background-extinction-rate",
+        "dinosaur-extinction-frontier"
+      ]
+    },
+    {
+      "concept": "bomb-carbon-pulse",
+      "page": "how-a-reactor-stays-critical",
+      "taughtBy": [
+        "radioactive-decay-half-life",
+        "fission-chain-reaction-k",
+        "neutron-moderation-cross-section",
+        "delayed-neutrons-reactor-control",
+        "negative-temperature-coefficient",
+        "decay-heat",
+        "spent-fuel-waste",
+        "fission-frontier"
+      ]
+    },
+    {
+      "concept": "bomb-carbon-pulse",
+      "page": "why-the-planet-warms",
+      "taughtBy": [
+        "planetary-energy-balance",
+        "greenhouse-one-layer",
+        "emission-height",
+        "co2-saturation-log-forcing",
+        "climate-feedbacks",
+        "sensitivity-uncertainty",
+        "ocean-lag"
+      ]
+    },
+    {
+      "concept": "radiocarbon-frontier",
+      "page": "why-farming-began",
+      "taughtBy": [
+        "foraging-return-rates",
+        "domestication-syndrome",
+        "independent-origins-agriculture",
+        "neolithic-health-cost",
+        "population-ratchet-farming",
+        "farming-spread-wave",
+        "agriculture-origins-frontier"
+      ]
+    },
+    {
+      "concept": "radiocarbon-frontier",
+      "page": "how-languages-change",
+      "taughtBy": [
+        "regular-sound-change",
+        "comparative-method",
+        "spread-of-linguistic-forms",
+        "tonogenesis",
+        "dialect-continuum",
+        "glottochronology",
+        "language-change-frontier"
+      ]
+    },
+    {
+      "concept": "cell-cycle-phases",
+      "page": "dna-replication",
+      "taughtBy": [
+        "dna-replication"
+      ]
+    },
+    {
+      "concept": "cell-cycle-phases",
+      "page": "cell-structure",
+      "taughtBy": [
+        "cell-structure"
+      ]
+    },
+    {
+      "concept": "cell-cycle-phases",
+      "page": "how-bacteria-beat-antibiotics",
+      "taughtBy": [
+        "bacterial-cell-vs-virus",
+        "luria-delbruck-fluctuation",
+        "resistance-mechanisms",
+        "horizontal-gene-transfer-plasmid",
+        "course-length-evidence",
+        "antibiotic-pipeline-economics",
+        "antimicrobial-resistance-frontier"
+      ]
+    },
+    {
+      "concept": "spindle-search-capture",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "spindle-search-capture",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "spindle-checkpoint",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "spindle-checkpoint",
+      "page": "meiosis",
+      "taughtBy": [
+        "meiosis"
+      ]
+    },
+    {
+      "concept": "mitosis-stages",
+      "page": "meiosis",
+      "taughtBy": [
+        "meiosis"
+      ]
+    },
+    {
+      "concept": "mitosis-stages",
+      "page": "cell-structure",
+      "taughtBy": [
+        "cell-structure"
+      ]
+    },
+    {
+      "concept": "mitosis-stages",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "cyclin-cdk-switch",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "cyclin-cdk-switch",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "tissue-renewal-balance",
+      "page": "why-we-age",
+      "taughtBy": [
+        "gompertz-makeham-mortality",
+        "hamilton-selection-shadow",
+        "antagonistic-pleiotropy",
+        "reliability-theory-ageing",
+        "life-expectancy-vs-lifespan",
+        "ageing-frontier"
+      ]
+    },
+    {
+      "concept": "tissue-renewal-balance",
+      "page": "how-evolution-works",
+      "taughtBy": [
+        "sources-of-genetic-variation",
+        "selection-coefficient-fixation",
+        "genetic-drift",
+        "speciation-reproductive-isolation",
+        "common-ancestry-phylogeny",
+        "complex-trait-stepwise-evolution",
+        "evolution-frontier"
+      ]
+    },
+    {
+      "concept": "cell-division-frontier",
+      "page": "why-we-age",
+      "taughtBy": [
+        "gompertz-makeham-mortality",
+        "hamilton-selection-shadow",
+        "antagonistic-pleiotropy",
+        "reliability-theory-ageing",
+        "life-expectancy-vs-lifespan",
+        "ageing-frontier"
+      ]
+    },
+    {
+      "concept": "cell-division-frontier",
+      "page": "how-genes-become-traits",
+      "taughtBy": [
+        "cell-differentiation-same-genome",
+        "gene-regulation-switch",
+        "epistasis-gene-interaction",
+        "polygenic-trait-bell-curve",
+        "genome-wide-association",
+        "heritability",
+        "polygenic-score-limits",
+        "genotype-phenotype-frontier"
+      ]
+    },
+    {
+      "concept": "cellular-respiration-overview",
+      "page": "photosynthesis",
+      "taughtBy": [
+        "photosynthesis"
+      ]
+    },
+    {
+      "concept": "cellular-respiration-overview",
+      "page": "cell-structure",
+      "taughtBy": [
+        "cell-structure"
+      ]
+    },
+    {
+      "concept": "cellular-respiration-overview",
+      "page": "blood-circulation",
+      "taughtBy": [
+        "blood-circulation"
+      ]
+    },
+    {
+      "concept": "glycolysis-krebs-carriers",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "glycolysis-krebs-carriers",
+      "page": "membrane-transport",
+      "taughtBy": [
+        "membrane-transport"
+      ]
+    },
+    {
+      "concept": "electron-transport-proton-gradient",
+      "page": "membrane-transport",
+      "taughtBy": [
+        "membrane-transport"
+      ]
+    },
+    {
+      "concept": "electron-transport-proton-gradient",
+      "page": "photosynthesis",
+      "taughtBy": [
+        "photosynthesis"
+      ]
+    },
+    {
+      "concept": "atp-synthase-rotary-motor",
+      "page": "why-atoms-stick-together",
+      "taughtBy": [
+        "confinement-kinetic-energy",
+        "h2-plus-lcao",
+        "bond-order-mo-filling",
+        "huckel-aromaticity",
+        "polar-to-ionic-bond",
+        "madelung-lattice-energy",
+        "energy-bands-band-gap",
+        "vsepr-hybridisation",
+        "intermolecular-forces",
+        "lennard-jones-md",
+        "structure-determines-properties",
+        "polymer-entropic-spring",
+        "protein-folding-hp",
+        "electronic-structure-frontier",
+        "four-questions-for-a-material"
+      ]
+    },
+    {
+      "concept": "atp-synthase-rotary-motor",
+      "page": "photosynthesis",
+      "taughtBy": [
+        "photosynthesis"
+      ]
+    },
+    {
+      "concept": "atp-yield-per-glucose",
+      "page": "which-way-reactions-go",
+      "taughtBy": [
+        "spontaneity-total-entropy",
+        "entropy-counting-microstates",
+        "boltzmann-factor",
+        "gibbs-free-energy",
+        "chemical-potential",
+        "reaction-quotient-equilibrium-constant",
+        "kinetics-vs-thermodynamics",
+        "coupled-reactions-ellingham",
+        "haber-bosch",
+        "phase-separation-regular-solution",
+        "thermodynamic-minimum-frontier"
+      ]
+    },
+    {
+      "concept": "fermentation-carrier-recycling",
+      "page": "what-exercise-changes",
+      "taughtBy": [
+        "energy-systems-critical-power",
+        "vo2max-oxygen-chain",
+        "fitness-fatigue-model",
+        "strength-neural-hypertrophy",
+        "exercise-dose-response",
+        "exercise-frontier"
+      ]
+    },
+    {
+      "concept": "fermentation-carrier-recycling",
+      "page": "how-bread-rises",
+      "taughtBy": [
+        "gluten-network",
+        "bakers-percentage-hydration",
+        "yeast-dough-fermentation",
+        "sourdough-yeast-lab-balance",
+        "oven-spring",
+        "starch-gelatinisation-crumb-set",
+        "bread-frontier"
+      ]
+    },
+    {
+      "concept": "mitochondria-frontier",
+      "page": "how-bacteria-beat-antibiotics",
+      "taughtBy": [
+        "bacterial-cell-vs-virus",
+        "luria-delbruck-fluctuation",
+        "resistance-mechanisms",
+        "horizontal-gene-transfer-plasmid",
+        "course-length-evidence",
+        "antibiotic-pipeline-economics",
+        "antimicrobial-resistance-frontier"
       ]
     },
     {
@@ -5086,6 +5734,106 @@
       ]
     },
     {
+      "concept": "elevator-counterweight",
+      "page": "lever-pulley",
+      "taughtBy": [
+        "lever-pulley"
+      ]
+    },
+    {
+      "concept": "elevator-counterweight",
+      "page": "mechanical-energy",
+      "taughtBy": [
+        "mechanical-energy"
+      ]
+    },
+    {
+      "concept": "traction-sheave-capstan",
+      "page": "lever-pulley",
+      "taughtBy": [
+        "lever-pulley"
+      ]
+    },
+    {
+      "concept": "overspeed-governor-safety-gear",
+      "page": "mechanical-energy",
+      "taughtBy": [
+        "mechanical-energy"
+      ]
+    },
+    {
+      "concept": "overspeed-governor-safety-gear",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "hoist-rope-length-limit",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "hoist-rope-length-limit",
+      "page": "materials-science",
+      "taughtBy": [
+        "stress-strain"
+      ]
+    },
+    {
+      "concept": "elevator-dispatch",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "elevator-dispatch",
+      "page": "how-sata-works",
+      "taughtBy": [
+        "sata-protocol-layers",
+        "parallel-ata-timing-skew",
+        "8b10b-encoding",
+        "sata-fis-frames",
+        "ncq-rotational-scheduling",
+        "sata-link-power-hotplug",
+        "port-multiplier-esata-msata",
+        "why-sata-stopped-at-6g",
+        "sata-frontier-2026",
+        "reading-a-drive-spec-sheet"
+      ]
+    },
+    {
+      "concept": "elevator-frontier",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
       "concept": "bits-name-things",
       "page": "entropy",
       "taughtBy": [
@@ -6057,6 +6805,163 @@
       ]
     },
     {
+      "concept": "tropical-cyclone-ingredients",
+      "page": "how-weather-is-forecast",
+      "taughtBy": [
+        "coriolis-geostrophic-wind",
+        "fronts-midlatitude-cyclones",
+        "numerical-weather-prediction",
+        "data-assimilation",
+        "predictability-limit-lorenz",
+        "ensemble-probability-forecast",
+        "tropical-cyclone-heat-engine",
+        "weather-forecast-frontier"
+      ]
+    },
+    {
+      "concept": "tropical-cyclone-ingredients",
+      "page": "water-cycle",
+      "taughtBy": [
+        "water-cycle"
+      ]
+    },
+    {
+      "concept": "eyewall-angular-momentum",
+      "page": "atmospheric-circulation",
+      "taughtBy": [
+        "atmospheric-circulation"
+      ]
+    },
+    {
+      "concept": "eyewall-angular-momentum",
+      "page": "how-weather-is-forecast",
+      "taughtBy": [
+        "coriolis-geostrophic-wind",
+        "fronts-midlatitude-cyclones",
+        "numerical-weather-prediction",
+        "data-assimilation",
+        "predictability-limit-lorenz",
+        "ensemble-probability-forecast",
+        "tropical-cyclone-heat-engine",
+        "weather-forecast-frontier"
+      ]
+    },
+    {
+      "concept": "maximum-potential-intensity",
+      "page": "carnot-cycle",
+      "taughtBy": [
+        "carnot-cycle"
+      ]
+    },
+    {
+      "concept": "maximum-potential-intensity",
+      "page": "how-weather-is-forecast",
+      "taughtBy": [
+        "coriolis-geostrophic-wind",
+        "fronts-midlatitude-cyclones",
+        "numerical-weather-prediction",
+        "data-assimilation",
+        "predictability-limit-lorenz",
+        "ensemble-probability-forecast",
+        "tropical-cyclone-heat-engine",
+        "weather-forecast-frontier"
+      ]
+    },
+    {
+      "concept": "wind-shear-cold-wake",
+      "page": "how-ocean-currents-work",
+      "taughtBy": [
+        "ekman-transport",
+        "ocean-gyres-western-boundary",
+        "thermohaline-circulation",
+        "coastal-upwelling",
+        "el-nino-bjerknes-feedback",
+        "overturning-tipping-point",
+        "ocean-circulation-frontier"
+      ]
+    },
+    {
+      "concept": "wind-shear-cold-wake",
+      "page": "how-weather-is-forecast",
+      "taughtBy": [
+        "coriolis-geostrophic-wind",
+        "fronts-midlatitude-cyclones",
+        "numerical-weather-prediction",
+        "data-assimilation",
+        "predictability-limit-lorenz",
+        "ensemble-probability-forecast",
+        "tropical-cyclone-heat-engine",
+        "weather-forecast-frontier"
+      ]
+    },
+    {
+      "concept": "forecast-cone-meaning",
+      "page": "how-weather-is-forecast",
+      "taughtBy": [
+        "coriolis-geostrophic-wind",
+        "fronts-midlatitude-cyclones",
+        "numerical-weather-prediction",
+        "data-assimilation",
+        "predictability-limit-lorenz",
+        "ensemble-probability-forecast",
+        "tropical-cyclone-heat-engine",
+        "weather-forecast-frontier"
+      ]
+    },
+    {
+      "concept": "storm-surge-setup",
+      "page": "what-causes-tides",
+      "taughtBy": [
+        "tidal-force-differential",
+        "two-tidal-bulges",
+        "spring-neap-tides",
+        "amphidromic-rotating-tides",
+        "tidal-resonance-bay",
+        "tidal-constituents-prediction",
+        "tide-frontier"
+      ]
+    },
+    {
+      "concept": "storm-surge-setup",
+      "page": "how-ocean-currents-work",
+      "taughtBy": [
+        "ekman-transport",
+        "ocean-gyres-western-boundary",
+        "thermohaline-circulation",
+        "coastal-upwelling",
+        "el-nino-bjerknes-feedback",
+        "overturning-tipping-point",
+        "ocean-circulation-frontier"
+      ]
+    },
+    {
+      "concept": "tropical-cyclone-frontier",
+      "page": "why-the-planet-warms",
+      "taughtBy": [
+        "planetary-energy-balance",
+        "greenhouse-one-layer",
+        "emission-height",
+        "co2-saturation-log-forcing",
+        "climate-feedbacks",
+        "sensitivity-uncertainty",
+        "ocean-lag"
+      ]
+    },
+    {
+      "concept": "tropical-cyclone-frontier",
+      "page": "how-weather-is-forecast",
+      "taughtBy": [
+        "coriolis-geostrophic-wind",
+        "fronts-midlatitude-cyclones",
+        "numerical-weather-prediction",
+        "data-assimilation",
+        "predictability-limit-lorenz",
+        "ensemble-probability-forecast",
+        "tropical-cyclone-heat-engine",
+        "weather-forecast-frontier"
+      ]
+    },
+    {
       "concept": "kv-cache-vs-fixed-state",
       "page": "attention-mechanism",
       "taughtBy": [
@@ -6089,6 +6994,101 @@
       "page": "llm-sampling",
       "taughtBy": [
         "llm-sampling"
+      ]
+    },
+    {
+      "concept": "instrument-body-radiation",
+      "page": "resonance",
+      "taughtBy": [
+        "resonance"
+      ]
+    },
+    {
+      "concept": "instrument-body-radiation",
+      "page": "frequency-response",
+      "taughtBy": [
+        "resonance",
+        "freqresp"
+      ]
+    },
+    {
+      "concept": "plucked-string-model",
+      "page": "standing-wave",
+      "taughtBy": [
+        "standing-wave"
+      ]
+    },
+    {
+      "concept": "plucked-string-model",
+      "page": "why-notes-sound-good-together",
+      "taughtBy": [
+        "harmonics-and-timbre",
+        "simple-ratios-shared-harmonics",
+        "beats-and-roughness",
+        "dissonance-curve",
+        "timbre-moves-consonance",
+        "pythagorean-tuning-comma",
+        "why-twelve-notes",
+        "equal-temperament",
+        "consonance-culture"
+      ]
+    },
+    {
+      "concept": "piano-hammer-action",
+      "page": "why-notes-sound-good-together",
+      "taughtBy": [
+        "harmonics-and-timbre",
+        "simple-ratios-shared-harmonics",
+        "beats-and-roughness",
+        "dissonance-curve",
+        "timbre-moves-consonance",
+        "pythagorean-tuning-comma",
+        "why-twelve-notes",
+        "equal-temperament",
+        "consonance-culture"
+      ]
+    },
+    {
+      "concept": "flute-air-jet",
+      "page": "standing-wave",
+      "taughtBy": [
+        "standing-wave"
+      ]
+    },
+    {
+      "concept": "open-closed-pipe",
+      "page": "standing-wave",
+      "taughtBy": [
+        "standing-wave"
+      ]
+    },
+    {
+      "concept": "drum-membrane-modes",
+      "page": "sound-vibration",
+      "taughtBy": [
+        "sound-vibration"
+      ]
+    },
+    {
+      "concept": "drum-membrane-modes",
+      "page": "why-rhythm-moves-us",
+      "taughtBy": [
+        "rhythm-beat-metre",
+        "syncopation-groove",
+        "polyrhythm-lcm",
+        "swing-microtiming",
+        "sensorimotor-synchronisation",
+        "metre-across-cultures",
+        "rhythm-frontier"
+      ]
+    },
+    {
+      "concept": "attack-transient-recognition",
+      "page": "fourier",
+      "taughtBy": [
+        "fourier",
+        "spectrum",
+        "superposition"
       ]
     },
     {
@@ -6613,6 +7613,109 @@
       ]
     },
     {
+      "concept": "thundercloud-charging",
+      "page": "electric-fields",
+      "taughtBy": [
+        "electric-fields"
+      ]
+    },
+    {
+      "concept": "thundercloud-charging",
+      "page": "water-cycle",
+      "taughtBy": [
+        "water-cycle"
+      ]
+    },
+    {
+      "concept": "stepped-leader-return-stroke",
+      "page": "electric-fields",
+      "taughtBy": [
+        "electric-fields"
+      ]
+    },
+    {
+      "concept": "stepped-leader-return-stroke",
+      "page": "simple-circuits",
+      "taughtBy": [
+        "simple-circuits"
+      ]
+    },
+    {
+      "concept": "lightning-striking-distance",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "thunder-rumble-geometry",
+      "page": "sound-waves",
+      "taughtBy": [
+        "sound-waves"
+      ]
+    },
+    {
+      "concept": "flash-to-bang",
+      "page": "sound-waves",
+      "taughtBy": [
+        "sound-waves"
+      ]
+    },
+    {
+      "concept": "flash-to-bang",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "rolling-sphere-protection",
+      "page": "electric-fields",
+      "taughtBy": [
+        "electric-fields"
+      ]
+    },
+    {
+      "concept": "rolling-sphere-protection",
+      "page": "how-electricity-reaches-you",
+      "taughtBy": [
+        "grid-inertia-swing-equation",
+        "governor-droop-agc",
+        "load-following-dispatch",
+        "high-voltage-line-loss",
+        "transformer-ac-dc",
+        "three-phase-power",
+        "duck-curve-net-load",
+        "grid-storage-round-trip",
+        "cascading-blackout-ufls"
+      ]
+    },
+    {
+      "concept": "lightning-energy",
+      "page": "how-a-solar-cell-works",
+      "taughtBy": [
+        "photovoltaic-effect",
+        "solar-cell-iv-curve",
+        "shockley-queisser-limit",
+        "module-system-losses",
+        "capacity-factor-insolation",
+        "tandem-perovskite",
+        "pv-frontier"
+      ]
+    },
+    {
+      "concept": "lightning-frontier",
+      "page": "how-we-see-inside-the-body",
+      "taughtBy": [
+        "xray-attenuation",
+        "ct-filtered-back-projection",
+        "ultrasound-echo-doppler",
+        "mri-spin-k-space",
+        "radiation-dose-sievert",
+        "medical-imaging-frontier"
+      ]
+    },
+    {
       "concept": "llvm-three-phase-ir",
       "page": "how-a-cpu-runs-a-program",
       "taughtBy": [
@@ -7121,6 +8224,120 @@
         "replication-vs-erasure-coding",
         "network-storage-frontier",
         "network-storage-checklist"
+      ]
+    },
+    {
+      "concept": "counting-languages",
+      "page": "how-languages-change",
+      "taughtBy": [
+        "regular-sound-change",
+        "comparative-method",
+        "spread-of-linguistic-forms",
+        "tonogenesis",
+        "dialect-continuum",
+        "glottochronology",
+        "language-change-frontier"
+      ]
+    },
+    {
+      "concept": "mutual-intelligibility-threshold",
+      "page": "how-languages-change",
+      "taughtBy": [
+        "regular-sound-change",
+        "comparative-method",
+        "spread-of-linguistic-forms",
+        "tonogenesis",
+        "dialect-continuum",
+        "glottochronology",
+        "language-change-frontier"
+      ]
+    },
+    {
+      "concept": "mutual-intelligibility-threshold",
+      "page": "why-learning-a-language-is-hard",
+      "taughtBy": [
+        "language-distance-hours",
+        "foreign-accent-perception",
+        "second-language-critical-period",
+        "vocabulary-coverage-comprehension",
+        "explicit-implicit-grammar",
+        "comprehensible-input-output",
+        "second-language-frontier"
+      ]
+    },
+    {
+      "concept": "language-density-geography",
+      "page": "why-farming-began",
+      "taughtBy": [
+        "foraging-return-rates",
+        "domestication-syndrome",
+        "independent-origins-agriculture",
+        "neolithic-health-cost",
+        "population-ratchet-farming",
+        "farming-spread-wave",
+        "agriculture-origins-frontier"
+      ]
+    },
+    {
+      "concept": "speakers-rank-share",
+      "page": "why-a-few-words-do-most-of-the-work",
+      "taughtBy": [
+        "zipf-law",
+        "heaps-law-vocabulary-growth",
+        "word-length-efficient-coding",
+        "language-redundancy-entropy-rate",
+        "zipf-explanations",
+        "language-statistics-frontier"
+      ]
+    },
+    {
+      "concept": "oldest-language-question",
+      "page": "how-lost-scripts-are-read",
+      "taughtBy": [
+        "sign-inventory-script-type",
+        "proper-name-crib",
+        "mixed-logographic-phonetic-script",
+        "decipherment-grid-method",
+        "unicity-distance-decipherment",
+        "undeciphered-scripts",
+        "decipherment-frontier"
+      ]
+    },
+    {
+      "concept": "oldest-language-question",
+      "page": "how-languages-change",
+      "taughtBy": [
+        "regular-sound-change",
+        "comparative-method",
+        "spread-of-linguistic-forms",
+        "tonogenesis",
+        "dialect-continuum",
+        "glottochronology",
+        "language-change-frontier"
+      ]
+    },
+    {
+      "concept": "language-extinction-rate",
+      "page": "how-a-home-language-gets-lost",
+      "taughtBy": [
+        "first-language-attrition",
+        "receptive-bilingualism",
+        "heritage-language-school-age",
+        "intergenerational-language-shift",
+        "language-competition-model",
+        "language-maintenance-frontier"
+      ]
+    },
+    {
+      "concept": "language-count-frontier",
+      "page": "how-a-home-language-gets-lost",
+      "taughtBy": [
+        "first-language-attrition",
+        "receptive-bilingualism",
+        "heritage-language-school-age",
+        "intergenerational-language-shift",
+        "language-competition-model",
+        "language-maintenance-frontier"
       ]
     },
     {
@@ -8772,6 +9989,121 @@
       ]
     },
     {
+      "concept": "tonal-prosody-pingze",
+      "page": "how-languages-change",
+      "taughtBy": [
+        "regular-sound-change",
+        "comparative-method",
+        "spread-of-linguistic-forms",
+        "tonogenesis",
+        "dialect-continuum",
+        "glottochronology",
+        "language-change-frontier"
+      ]
+    },
+    {
+      "concept": "tonal-prosody-pingze",
+      "page": "phonemes",
+      "taughtBy": [
+        "phonemes"
+      ]
+    },
+    {
+      "concept": "iambic-pentameter",
+      "page": "why-rhythm-moves-us",
+      "taughtBy": [
+        "rhythm-beat-metre",
+        "syncopation-groove",
+        "polyrhythm-lcm",
+        "swing-microtiming",
+        "sensorimotor-synchronisation",
+        "metre-across-cultures",
+        "rhythm-frontier"
+      ]
+    },
+    {
+      "concept": "regulated-verse-rules",
+      "page": "how-the-keju-selected-officials",
+      "taughtBy": [
+        "imperial-examination-system",
+        "anonymous-marking",
+        "regional-exam-quota",
+        "eight-legged-essay",
+        "keju-social-mobility",
+        "keju-research-frontier-2026"
+      ]
+    },
+    {
+      "concept": "entering-tone-loss-in-verse",
+      "page": "how-languages-change",
+      "taughtBy": [
+        "regular-sound-change",
+        "comparative-method",
+        "spread-of-linguistic-forms",
+        "tonogenesis",
+        "dialect-continuum",
+        "glottochronology",
+        "language-change-frontier"
+      ]
+    },
+    {
+      "concept": "entering-tone-loss-in-verse",
+      "page": "how-chinese-characters-work",
+      "taughtBy": [
+        "morphosyllabic-writing",
+        "six-categories-of-characters",
+        "phono-semantic-compounds",
+        "character-frequency-coverage",
+        "chinese-input-unicode",
+        "chinese-characters-frontier"
+      ]
+    },
+    {
+      "concept": "metrical-substitution",
+      "page": "why-rhythm-moves-us",
+      "taughtBy": [
+        "rhythm-beat-metre",
+        "syncopation-groove",
+        "polyrhythm-lcm",
+        "swing-microtiming",
+        "sensorimotor-synchronisation",
+        "metre-across-cultures",
+        "rhythm-frontier"
+      ]
+    },
+    {
+      "concept": "chance-metre-baseline",
+      "page": "hypothesis-testing",
+      "taughtBy": [
+        "hypothesis-testing"
+      ]
+    },
+    {
+      "concept": "chance-metre-baseline",
+      "page": "why-a-few-words-do-most-of-the-work",
+      "taughtBy": [
+        "zipf-law",
+        "heaps-law-vocabulary-growth",
+        "word-length-efficient-coding",
+        "language-redundancy-entropy-rate",
+        "zipf-explanations",
+        "language-statistics-frontier"
+      ]
+    },
+    {
+      "concept": "verse-frontier",
+      "page": "why-rhythm-moves-us",
+      "taughtBy": [
+        "rhythm-beat-metre",
+        "syncopation-groove",
+        "polyrhythm-lcm",
+        "swing-microtiming",
+        "sensorimotor-synchronisation",
+        "metre-across-cultures",
+        "rhythm-frontier"
+      ]
+    },
+    {
       "concept": "pg-shared-buffers-clock",
       "page": "how-the-os-talks-to-hardware",
       "taughtBy": [
@@ -9244,6 +10576,311 @@
         "regression-discontinuity",
         "statistical-power-replication",
         "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "qr-finder-timing-patterns",
+      "page": "how-everything-becomes-bits",
+      "taughtBy": [
+        "bits-name-things",
+        "hexadecimal-notation",
+        "character-encoding-mojibake",
+        "unicode-utf8",
+        "bitmap-pixels-channels",
+        "bits-need-interpretation",
+        "encoding-frontier-2026"
+      ]
+    },
+    {
+      "concept": "qr-perspective-sampling",
+      "page": "how-perspective-works",
+      "taughtBy": [
+        "picture-plane-projection",
+        "vanishing-point-horizon",
+        "one-two-three-point-perspective",
+        "parallel-projection-scroll",
+        "camera-distance-perspective",
+        "size-constancy-anamorphosis",
+        "picture-to-3d-frontier"
+      ]
+    },
+    {
+      "concept": "qr-perspective-sampling",
+      "page": "linear-transform",
+      "taughtBy": [
+        "determinant",
+        "matrix-transform"
+      ]
+    },
+    {
+      "concept": "qr-perspective-sampling",
+      "page": "sampling",
+      "taughtBy": [
+        "sampling"
+      ]
+    },
+    {
+      "concept": "qr-data-encoding-modes",
+      "page": "how-everything-becomes-bits",
+      "taughtBy": [
+        "bits-name-things",
+        "hexadecimal-notation",
+        "character-encoding-mojibake",
+        "unicode-utf8",
+        "bitmap-pixels-channels",
+        "bits-need-interpretation",
+        "encoding-frontier-2026"
+      ]
+    },
+    {
+      "concept": "qr-error-correction-levels",
+      "page": "how-much-a-wire-can-carry",
+      "taughtBy": [
+        "information-entropy",
+        "hamming-code",
+        "source-coding-huffman-arithmetic",
+        "compression-is-prediction",
+        "binary-symmetric-channel-capacity",
+        "shannon-hartley",
+        "noisy-channel-coding-theorem",
+        "reed-solomon",
+        "ldpc-belief-propagation",
+        "polar-codes",
+        "qam-adaptive-modulation",
+        "mimo-capacity",
+        "capacity-frontier"
+      ]
+    },
+    {
+      "concept": "qr-error-correction-levels",
+      "page": "inside-a-phone",
+      "taughtBy": [
+        "gps-pseudorange-clock-bias",
+        "accelerometer-proof-mass",
+        "dead-reckoning-drift",
+        "capacitive-touch-interpolation",
+        "shot-noise-frame-stacking",
+        "metamerism-rgb-subpixels",
+        "predictive-compression-entropy",
+        "path-loss-shannon-capacity",
+        "hamming-code",
+        "handover-hysteresis",
+        "battery-internal-resistance",
+        "measurement-signal-noise-method"
+      ]
+    },
+    {
+      "concept": "qr-link-fraud",
+      "page": "how-web-login-works",
+      "taughtBy": [
+        "http-cookie-session",
+        "password-hashing-salting",
+        "oauth-oidc-authorization-code",
+        "jwt-id-token",
+        "web-single-sign-on",
+        "passkeys-webauthn",
+        "web-login-frontier-2026"
+      ]
+    },
+    {
+      "concept": "radar-pulse-ranging",
+      "page": "sound-waves",
+      "taughtBy": [
+        "sound-waves"
+      ]
+    },
+    {
+      "concept": "radar-pulse-ranging",
+      "page": "what-travels-through-empty-space",
+      "taughtBy": [
+        "em-field-as-real-thing",
+        "maxwell-equations-integral",
+        "em-wave-equation",
+        "refractive-index-fresnel",
+        "radiation-accelerating-charge",
+        "poynting-inverse-square-pressure",
+        "em-spectrum-photon-energy",
+        "atmospheric-windows",
+        "friis-link-budget",
+        "optical-fibre-loss-1550",
+        "diffraction-limit-rayleigh",
+        "em-frontier-2026"
+      ]
+    },
+    {
+      "concept": "radar-pulse-ranging",
+      "page": "how-gps-finds-you",
+      "taughtBy": [
+        "spread-spectrum-correlation",
+        "satellite-geometry-dilution",
+        "ionospheric-delay-correction",
+        "multipath-urban-canyon",
+        "carrier-phase-rtk",
+        "indoor-positioning-fusion",
+        "satellite-navigation-frontier"
+      ]
+    },
+    {
+      "concept": "radar-equation-fourth-power",
+      "page": "what-travels-through-empty-space",
+      "taughtBy": [
+        "em-field-as-real-thing",
+        "maxwell-equations-integral",
+        "em-wave-equation",
+        "refractive-index-fresnel",
+        "radiation-accelerating-charge",
+        "poynting-inverse-square-pressure",
+        "em-spectrum-photon-energy",
+        "atmospheric-windows",
+        "friis-link-budget",
+        "optical-fibre-loss-1550",
+        "diffraction-limit-rayleigh",
+        "em-frontier-2026"
+      ]
+    },
+    {
+      "concept": "radar-equation-fourth-power",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "radar-equation-fourth-power",
+      "page": "how-gps-finds-you",
+      "taughtBy": [
+        "spread-spectrum-correlation",
+        "satellite-geometry-dilution",
+        "ionospheric-delay-correction",
+        "multipath-urban-canyon",
+        "carrier-phase-rtk",
+        "indoor-positioning-fusion",
+        "satellite-navigation-frontier"
+      ]
+    },
+    {
+      "concept": "pulse-compression-chirp",
+      "page": "convolution",
+      "taughtBy": [
+        "convolution"
+      ]
+    },
+    {
+      "concept": "pulse-compression-chirp",
+      "page": "fourier",
+      "taughtBy": [
+        "fourier",
+        "spectrum",
+        "superposition"
+      ]
+    },
+    {
+      "concept": "pulse-compression-chirp",
+      "page": "sound-waves",
+      "taughtBy": [
+        "sound-waves"
+      ]
+    },
+    {
+      "concept": "range-velocity-ambiguity",
+      "page": "doppler-effect",
+      "taughtBy": [
+        "doppler-effect"
+      ]
+    },
+    {
+      "concept": "range-velocity-ambiguity",
+      "page": "sampling",
+      "taughtBy": [
+        "sampling"
+      ]
+    },
+    {
+      "concept": "range-velocity-ambiguity",
+      "page": "how-weather-is-forecast",
+      "taughtBy": [
+        "coriolis-geostrophic-wind",
+        "fronts-midlatitude-cyclones",
+        "numerical-weather-prediction",
+        "data-assimilation",
+        "predictability-limit-lorenz",
+        "ensemble-probability-forecast",
+        "tropical-cyclone-heat-engine",
+        "weather-forecast-frontier"
+      ]
+    },
+    {
+      "concept": "radar-rain-rate",
+      "page": "how-weather-is-forecast",
+      "taughtBy": [
+        "coriolis-geostrophic-wind",
+        "fronts-midlatitude-cyclones",
+        "numerical-weather-prediction",
+        "data-assimilation",
+        "predictability-limit-lorenz",
+        "ensemble-probability-forecast",
+        "tropical-cyclone-heat-engine",
+        "weather-forecast-frontier"
+      ]
+    },
+    {
+      "concept": "radar-rain-rate",
+      "page": "water-cycle",
+      "taughtBy": [
+        "water-cycle"
+      ]
+    },
+    {
+      "concept": "insar-ground-motion",
+      "page": "plate-tectonics",
+      "taughtBy": [
+        "plate-tectonics"
+      ]
+    },
+    {
+      "concept": "insar-ground-motion",
+      "page": "seismic-waves",
+      "taughtBy": [
+        "seismic-waves"
+      ]
+    },
+    {
+      "concept": "insar-ground-motion",
+      "page": "interference",
+      "taughtBy": [
+        "interference"
+      ]
+    },
+    {
+      "concept": "radar-frontier",
+      "page": "what-travels-through-empty-space",
+      "taughtBy": [
+        "em-field-as-real-thing",
+        "maxwell-equations-integral",
+        "em-wave-equation",
+        "refractive-index-fresnel",
+        "radiation-accelerating-charge",
+        "poynting-inverse-square-pressure",
+        "em-spectrum-photon-energy",
+        "atmospheric-windows",
+        "friis-link-budget",
+        "optical-fibre-loss-1550",
+        "diffraction-limit-rayleigh",
+        "em-frontier-2026"
+      ]
+    },
+    {
+      "concept": "radar-frontier",
+      "page": "how-weather-is-forecast",
+      "taughtBy": [
+        "coriolis-geostrophic-wind",
+        "fronts-midlatitude-cyclones",
+        "numerical-weather-prediction",
+        "data-assimilation",
+        "predictability-limit-lorenz",
+        "ensemble-probability-forecast",
+        "tropical-cyclone-heat-engine",
+        "weather-forecast-frontier"
       ]
     },
     {
@@ -11163,6 +12800,111 @@
       ]
     },
     {
+      "concept": "pyramid-river-logistics",
+      "page": "how-rocks-form",
+      "taughtBy": [
+        "three-rock-types",
+        "cooling-rate-crystal-size",
+        "rock-cycle-paths",
+        "stratigraphy-relative-age",
+        "radiometric-dating-uranium-lead",
+        "geological-time-scale",
+        "geochronology-frontier"
+      ]
+    },
+    {
+      "concept": "sledge-wet-sand-friction",
+      "page": "newton-laws",
+      "taughtBy": [
+        "newton-laws"
+      ]
+    },
+    {
+      "concept": "sledge-wet-sand-friction",
+      "page": "mechanical-energy",
+      "taughtBy": [
+        "mechanical-energy"
+      ]
+    },
+    {
+      "concept": "pyramid-ramp-designs",
+      "page": "lever-pulley",
+      "taughtBy": [
+        "lever-pulley"
+      ]
+    },
+    {
+      "concept": "pyramid-ramp-designs",
+      "page": "solid-geometry",
+      "taughtBy": [
+        "solid-geometry"
+      ]
+    },
+    {
+      "concept": "pyramid-alignment-levelling",
+      "page": "what-standard-deviation-means",
+      "taughtBy": [
+        "calculate-standard-deviation",
+        "variance",
+        "bessel-correction",
+        "empirical-rule-chebyshev",
+        "sd-vs-standard-error",
+        "independent-errors-in-quadrature",
+        "robust-spread-mad"
+      ]
+    },
+    {
+      "concept": "pyramid-alignment-levelling",
+      "page": "seasons-orbit",
+      "taughtBy": [
+        "seasons-orbit"
+      ]
+    },
+    {
+      "concept": "pyramid-workforce-evidence",
+      "page": "why-dynasties-cycle",
+      "taughtBy": [
+        "dynastic-cycle",
+        "demographic-fiscal-model",
+        "tax-base-erosion-spiral",
+        "elite-overproduction",
+        "diminishing-returns-complexity",
+        "state-collapse-frontier-2026"
+      ]
+    },
+    {
+      "concept": "pyramid-labour-arithmetic",
+      "page": "mechanical-energy",
+      "taughtBy": [
+        "mechanical-energy"
+      ]
+    },
+    {
+      "concept": "pyramid-labour-arithmetic",
+      "page": "why-projects-run-late",
+      "taughtBy": [
+        "critical-path-method",
+        "planning-fallacy",
+        "work-handoff-queues",
+        "cost-overrun-long-tail",
+        "brooks-law",
+        "reference-class-forecasting",
+        "project-forecasting-frontier"
+      ]
+    },
+    {
+      "concept": "pyramid-frontier",
+      "page": "how-we-see-inside-the-body",
+      "taughtBy": [
+        "xray-attenuation",
+        "ct-filtered-back-projection",
+        "ultrasound-echo-doppler",
+        "mri-spin-k-space",
+        "radiation-dose-sievert",
+        "medical-imaging-frontier"
+      ]
+    },
+    {
       "concept": "nebular-hypothesis-disc",
       "page": "kepler-orbits",
       "taughtBy": [
@@ -11872,6 +13614,131 @@
         "efficient-markets-random-walk",
         "active-management-arithmetic",
         "stock-market-frontier-2026"
+      ]
+    },
+    {
+      "concept": "conical-wheelset-steering",
+      "page": "projectile-circular",
+      "taughtBy": [
+        "projectile-circular"
+      ]
+    },
+    {
+      "concept": "conical-wheelset-steering",
+      "page": "how-an-engine-moves-a-car",
+      "taughtBy": [
+        "otto-cycle-compression-ratio",
+        "gearbox-torque-wheel-force",
+        "motor-torque-speed-curve",
+        "car-energy-ledger",
+        "regenerative-braking",
+        "well-to-wheel-emissions",
+        "car-powertrain-frontier-2026"
+      ]
+    },
+    {
+      "concept": "hunting-oscillation",
+      "page": "resonance",
+      "taughtBy": [
+        "resonance"
+      ]
+    },
+    {
+      "concept": "hunting-oscillation",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "hunting-oscillation",
+      "page": "eigenvectors",
+      "taughtBy": [
+        "eigen",
+        "vectors"
+      ]
+    },
+    {
+      "concept": "hunting-oscillation",
+      "page": "inverted-pendulum",
+      "taughtBy": [
+        "feedback"
+      ]
+    },
+    {
+      "concept": "flange-climb-derailment",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "continuous-welded-rail",
+      "page": "materials-science",
+      "taughtBy": [
+        "stress-strain"
+      ]
+    },
+    {
+      "concept": "continuous-welded-rail",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "magnetic-levitation",
+      "page": "electromagnetic-induction",
+      "taughtBy": [
+        "electromagnetic-induction"
+      ]
+    },
+    {
+      "concept": "magnetic-levitation",
+      "page": "magnets",
+      "taughtBy": [
+        "magnets"
+      ]
+    },
+    {
+      "concept": "magnetic-levitation",
+      "page": "inverted-pendulum",
+      "taughtBy": [
+        "feedback"
+      ]
+    },
+    {
+      "concept": "rail-frontier",
+      "page": "how-fluids-flow",
+      "taughtBy": [
+        "viscosity-shear-stress",
+        "bernoulli-principle",
+        "hagen-poiseuille-law",
+        "reynolds-number",
+        "vortex-shedding",
+        "boundary-layer-drag",
+        "turbulence-navier-stokes-frontier"
       ]
     },
     {
@@ -13188,6 +15055,144 @@
         "friendship-paradox",
         "network-contagion-threshold",
         "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "closed-timelike-curve",
+      "page": "relativity",
+      "taughtBy": [
+        "relativity"
+      ]
+    },
+    {
+      "concept": "closed-timelike-curve",
+      "page": "how-gravity-bends-time",
+      "taughtBy": [
+        "equivalence-principle",
+        "free-fall-longest-own-time",
+        "spacetime-curvature",
+        "einstein-field-equation",
+        "light-bending-two-halves",
+        "mercury-perihelion-43",
+        "general-relativity-frontier"
+      ]
+    },
+    {
+      "concept": "closed-timelike-curve",
+      "page": "what-is-a-black-hole",
+      "taughtBy": [
+        "schwarzschild-radius",
+        "black-hole-size-density",
+        "black-holes-dont-suck",
+        "isco-photon-sphere",
+        "spaghettification",
+        "gravitational-time-dilation",
+        "black-hole-shadow",
+        "sgr-a-star-s2",
+        "gravitational-wave-chirp",
+        "hawking-radiation-limits"
+      ]
+    },
+    {
+      "concept": "chronology-protection",
+      "page": "how-gravity-bends-time",
+      "taughtBy": [
+        "equivalence-principle",
+        "free-fall-longest-own-time",
+        "spacetime-curvature",
+        "einstein-field-equation",
+        "light-bending-two-halves",
+        "mercury-perihelion-43",
+        "general-relativity-frontier"
+      ]
+    },
+    {
+      "concept": "chronology-protection",
+      "page": "where-is-everybody",
+      "taughtBy": [
+        "drake-equation",
+        "fermi-paradox-uncertainty",
+        "galactic-settlement-time",
+        "seti-search-volume",
+        "great-filter",
+        "observation-selection-effect",
+        "life-elsewhere-frontier"
+      ]
+    },
+    {
+      "concept": "grandfather-paradox",
+      "page": "why-achilles-catches-the-tortoise",
+      "taughtBy": [
+        "zeno-dichotomy-achilles",
+        "supertask",
+        "sorites-vagueness",
+        "identity-over-time",
+        "liar-self-reference",
+        "paradox-resolution-cost",
+        "paradox-frontier"
+      ]
+    },
+    {
+      "concept": "self-consistent-history",
+      "page": "limits-epsilon",
+      "taughtBy": [
+        "limit-epsilon-delta"
+      ]
+    },
+    {
+      "concept": "deutsch-time-loop",
+      "page": "what-entanglement-is",
+      "taughtBy": [
+        "quantum-entangled-state",
+        "hidden-variables-instruction-sets",
+        "bell-theorem",
+        "bell-test-loopholes",
+        "entanglement-interpretations",
+        "entanglement-uses",
+        "entanglement-frontier"
+      ]
+    },
+    {
+      "concept": "deutsch-time-loop",
+      "page": "what-quantum-computers-do",
+      "taughtBy": [
+        "qubit-born-rule",
+        "mach-zehnder-interference",
+        "entanglement-chsh",
+        "exponential-amplitudes-holevo",
+        "deutsch-jozsa",
+        "grover-search",
+        "shor-factoring",
+        "quantum-speedup-limits",
+        "decoherence-noise",
+        "quantum-error-correction",
+        "quantum-frontier-2026",
+        "reading-quantum-news"
+      ]
+    },
+    {
+      "concept": "bootstrap-paradox",
+      "page": "what-computers-cannot-compute",
+      "taughtBy": [
+        "turing-machine",
+        "universal-turing-machine",
+        "diagonal-argument",
+        "halting-problem",
+        "rice-theorem-undecidability",
+        "computability-frontier-2026"
+      ]
+    },
+    {
+      "concept": "time-travel-frontier",
+      "page": "how-gravity-bends-time",
+      "taughtBy": [
+        "equivalence-principle",
+        "free-fall-longest-own-time",
+        "spacetime-curvature",
+        "einstein-field-equation",
+        "light-bending-two-halves",
+        "mercury-perihelion-43",
+        "general-relativity-frontier"
       ]
     },
     {
@@ -14968,6 +16973,132 @@
       ]
     },
     {
+      "concept": "fiscal-crisis-old-regime",
+      "page": "can-a-country-go-bankrupt",
+      "taughtBy": [
+        "deficit-primary-balance",
+        "public-debt-holders-currency",
+        "sovereign-default-restructuring",
+        "pension-paygo-dependency",
+        "retirement-age-levers",
+        "fiscal-multiplier",
+        "public-debt-2026-frontier"
+      ]
+    },
+    {
+      "concept": "fiscal-crisis-old-regime",
+      "page": "why-dynasties-cycle",
+      "taughtBy": [
+        "dynastic-cycle",
+        "demographic-fiscal-model",
+        "tax-base-erosion-spiral",
+        "elite-overproduction",
+        "diminishing-returns-complexity",
+        "state-collapse-frontier-2026"
+      ]
+    },
+    {
+      "concept": "bread-price-real-wage-1789",
+      "page": "what-the-black-death-changed",
+      "taughtBy": [
+        "plague-transmission-routes",
+        "medieval-mortality-estimates",
+        "labour-scarcity-real-wages",
+        "statute-of-labourers",
+        "second-serfdom-divergence",
+        "epidemic-scapegoating",
+        "plague-history-frontier"
+      ]
+    },
+    {
+      "concept": "bread-price-real-wage-1789",
+      "page": "where-taxes-fall",
+      "taughtBy": [
+        "tax-incidence-elasticity-shares",
+        "deadweight-loss-revenue-hump",
+        "marginal-average-tax-rate",
+        "vat-value-added-chain",
+        "price-controls-shortage",
+        "land-tax-inelastic-base",
+        "tax-frontier-2026"
+      ]
+    },
+    {
+      "concept": "estates-voting-order-or-head",
+      "page": "same-votes-different-winner",
+      "taughtBy": [
+        "voting-rules-disagree",
+        "spoiler-effect",
+        "duverger-tendency",
+        "median-voter",
+        "condorcet-paradox",
+        "strategic-voting",
+        "arrow-impossibility",
+        "apportionment-alabama-paradox",
+        "gerrymandering",
+        "condorcet-jury-theorem",
+        "reading-fairness-claims"
+      ]
+    },
+    {
+      "concept": "great-fear-rumour-spread",
+      "page": "shortest-path",
+      "taughtBy": [
+        "shortest-path"
+      ]
+    },
+    {
+      "concept": "great-fear-rumour-spread",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "revolution-threshold-surprise",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "revolution-historiography",
+      "page": "why-dynasties-cycle",
+      "taughtBy": [
+        "dynastic-cycle",
+        "demographic-fiscal-model",
+        "tax-base-erosion-spiral",
+        "elite-overproduction",
+        "diminishing-returns-complexity",
+        "state-collapse-frontier-2026"
+      ]
+    },
+    {
+      "concept": "french-revolution-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
       "concept": "great-depression-causes",
       "page": "why-recessions-happen",
       "taughtBy": [
@@ -15106,6 +17237,123 @@
         "regression-discontinuity",
         "statistical-power-replication",
         "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "milankovitch-orbital-cycles",
+      "page": "seasons-orbit",
+      "taughtBy": [
+        "seasons-orbit"
+      ]
+    },
+    {
+      "concept": "milankovitch-orbital-cycles",
+      "page": "kepler-orbits",
+      "taughtBy": [
+        "kepler-orbits"
+      ]
+    },
+    {
+      "concept": "milankovitch-orbital-cycles",
+      "page": "how-calendars-keep-time",
+      "taughtBy": [
+        "leap-year-rule",
+        "lunisolar-calendar",
+        "gregorian-reform-1582",
+        "islamic-lunar-calendar",
+        "twenty-four-solar-terms",
+        "chinese-leap-month",
+        "calendar-frontier"
+      ]
+    },
+    {
+      "concept": "summer-insolation-threshold",
+      "page": "seasons-orbit",
+      "taughtBy": [
+        "seasons-orbit"
+      ]
+    },
+    {
+      "concept": "summer-insolation-threshold",
+      "page": "climate-energy",
+      "taughtBy": [
+        "climate-energy"
+      ]
+    },
+    {
+      "concept": "ice-core-sediment-record",
+      "page": "how-rocks-form",
+      "taughtBy": [
+        "three-rock-types",
+        "cooling-rate-crystal-size",
+        "rock-cycle-paths",
+        "stratigraphy-relative-age",
+        "radiometric-dating-uranium-lead",
+        "geological-time-scale",
+        "geochronology-frontier"
+      ]
+    },
+    {
+      "concept": "ice-sheet-asymmetry",
+      "page": "how-ocean-currents-work",
+      "taughtBy": [
+        "ekman-transport",
+        "ocean-gyres-western-boundary",
+        "thermohaline-circulation",
+        "coastal-upwelling",
+        "el-nino-bjerknes-feedback",
+        "overturning-tipping-point",
+        "ocean-circulation-frontier"
+      ]
+    },
+    {
+      "concept": "hundred-thousand-year-problem",
+      "page": "fourier",
+      "taughtBy": [
+        "fourier",
+        "spectrum",
+        "superposition"
+      ]
+    },
+    {
+      "concept": "hundred-thousand-year-problem",
+      "page": "resonance",
+      "taughtBy": [
+        "resonance"
+      ]
+    },
+    {
+      "concept": "glacial-co2-amplifier",
+      "page": "climate-feedback",
+      "taughtBy": [
+        "climate-feedback"
+      ]
+    },
+    {
+      "concept": "glacial-co2-amplifier",
+      "page": "carbon-cycle",
+      "taughtBy": [
+        "carbon-cycle"
+      ]
+    },
+    {
+      "concept": "glacial-co2-amplifier",
+      "page": "why-the-planet-warms",
+      "taughtBy": [
+        "planetary-energy-balance",
+        "greenhouse-one-layer",
+        "emission-height",
+        "co2-saturation-log-forcing",
+        "climate-feedbacks",
+        "sensitivity-uncertainty",
+        "ocean-lag"
+      ]
+    },
+    {
+      "concept": "ice-age-frontier",
+      "page": "climate-feedback",
+      "taughtBy": [
+        "climate-feedback"
       ]
     },
     {
@@ -15972,6 +18220,172 @@
       "page": "hypothesis-testing",
       "taughtBy": [
         "hypothesis-testing"
+      ]
+    },
+    {
+      "concept": "quantum-entangled-state",
+      "page": "quantum-basics",
+      "taughtBy": [
+        "quantum-amplitude"
+      ]
+    },
+    {
+      "concept": "quantum-entangled-state",
+      "page": "what-quantum-computers-do",
+      "taughtBy": [
+        "qubit-born-rule",
+        "mach-zehnder-interference",
+        "entanglement-chsh",
+        "exponential-amplitudes-holevo",
+        "deutsch-jozsa",
+        "grover-search",
+        "shor-factoring",
+        "quantum-speedup-limits",
+        "decoherence-noise",
+        "quantum-error-correction",
+        "quantum-frontier-2026",
+        "reading-quantum-news"
+      ]
+    },
+    {
+      "concept": "hidden-variables-instruction-sets",
+      "page": "quantum-basics",
+      "taughtBy": [
+        "quantum-amplitude"
+      ]
+    },
+    {
+      "concept": "bell-theorem",
+      "page": "what-quantum-computers-do",
+      "taughtBy": [
+        "qubit-born-rule",
+        "mach-zehnder-interference",
+        "entanglement-chsh",
+        "exponential-amplitudes-holevo",
+        "deutsch-jozsa",
+        "grover-search",
+        "shor-factoring",
+        "quantum-speedup-limits",
+        "decoherence-noise",
+        "quantum-error-correction",
+        "quantum-frontier-2026",
+        "reading-quantum-news"
+      ]
+    },
+    {
+      "concept": "bell-theorem",
+      "page": "what-travels-through-empty-space",
+      "taughtBy": [
+        "em-field-as-real-thing",
+        "maxwell-equations-integral",
+        "em-wave-equation",
+        "refractive-index-fresnel",
+        "radiation-accelerating-charge",
+        "poynting-inverse-square-pressure",
+        "em-spectrum-photon-energy",
+        "atmospheric-windows",
+        "friis-link-budget",
+        "optical-fibre-loss-1550",
+        "diffraction-limit-rayleigh",
+        "em-frontier-2026"
+      ]
+    },
+    {
+      "concept": "bell-test-loopholes",
+      "page": "hypothesis-testing",
+      "taughtBy": [
+        "hypothesis-testing"
+      ]
+    },
+    {
+      "concept": "bell-test-loopholes",
+      "page": "binomial-normal",
+      "taughtBy": [
+        "binomial-normal"
+      ]
+    },
+    {
+      "concept": "entanglement-interpretations",
+      "page": "quantum-basics",
+      "taughtBy": [
+        "quantum-amplitude"
+      ]
+    },
+    {
+      "concept": "entanglement-interpretations",
+      "page": "relativity",
+      "taughtBy": [
+        "relativity"
+      ]
+    },
+    {
+      "concept": "entanglement-uses",
+      "page": "a-secret-in-public",
+      "taughtBy": [
+        "key-distribution-problem",
+        "modular-arithmetic-finite-fields",
+        "one-way-function-discrete-log",
+        "diffie-hellman-key-exchange",
+        "rsa-signatures-padding",
+        "elliptic-curve-cryptography",
+        "certificates-chain-of-trust",
+        "bits-of-security",
+        "quantum-threat-shor-grover",
+        "lattices-lwe-ml-kem",
+        "post-quantum-frontier-2026"
+      ]
+    },
+    {
+      "concept": "entanglement-uses",
+      "page": "what-quantum-computers-do",
+      "taughtBy": [
+        "qubit-born-rule",
+        "mach-zehnder-interference",
+        "entanglement-chsh",
+        "exponential-amplitudes-holevo",
+        "deutsch-jozsa",
+        "grover-search",
+        "shor-factoring",
+        "quantum-speedup-limits",
+        "decoherence-noise",
+        "quantum-error-correction",
+        "quantum-frontier-2026",
+        "reading-quantum-news"
+      ]
+    },
+    {
+      "concept": "entanglement-frontier",
+      "page": "what-quantum-computers-do",
+      "taughtBy": [
+        "qubit-born-rule",
+        "mach-zehnder-interference",
+        "entanglement-chsh",
+        "exponential-amplitudes-holevo",
+        "deutsch-jozsa",
+        "grover-search",
+        "shor-factoring",
+        "quantum-speedup-limits",
+        "decoherence-noise",
+        "quantum-error-correction",
+        "quantum-frontier-2026",
+        "reading-quantum-news"
+      ]
+    },
+    {
+      "concept": "entanglement-frontier",
+      "page": "a-secret-in-public",
+      "taughtBy": [
+        "key-distribution-problem",
+        "modular-arithmetic-finite-fields",
+        "one-way-function-discrete-log",
+        "diffie-hellman-key-exchange",
+        "rsa-signatures-padding",
+        "elliptic-curve-cryptography",
+        "certificates-chain-of-trust",
+        "bits-of-security",
+        "quantum-threat-shor-grover",
+        "lattices-lwe-ml-kem",
+        "post-quantum-frontier-2026"
       ]
     },
     {
@@ -18337,6 +20751,153 @@
       ]
     },
     {
+      "concept": "columbian-exchange",
+      "page": "why-farming-began",
+      "taughtBy": [
+        "foraging-return-rates",
+        "domestication-syndrome",
+        "independent-origins-agriculture",
+        "neolithic-health-cost",
+        "population-ratchet-farming",
+        "farming-spread-wave",
+        "agriculture-origins-frontier"
+      ]
+    },
+    {
+      "concept": "columbian-exchange",
+      "page": "how-money-changed-shape",
+      "taughtBy": [
+        "origin-of-money-ledgers",
+        "first-coins",
+        "coin-debasement",
+        "greshams-law",
+        "chinese-paper-money",
+        "price-specie-flow",
+        "money-history-frontier"
+      ]
+    },
+    {
+      "concept": "first-exposure-epidemics",
+      "page": "public-health",
+      "taughtBy": [
+        "positive-predictive-value",
+        "epidemic-r0"
+      ]
+    },
+    {
+      "concept": "first-exposure-epidemics",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "contact-population-estimates",
+      "page": "what-the-black-death-changed",
+      "taughtBy": [
+        "plague-transmission-routes",
+        "medieval-mortality-estimates",
+        "labour-scarcity-real-wages",
+        "statute-of-labourers",
+        "second-serfdom-divergence",
+        "epidemic-scapegoating",
+        "plague-history-frontier"
+      ]
+    },
+    {
+      "concept": "contact-population-estimates",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "atlantic-slave-trade",
+      "page": "why-the-industrial-revolution-started-in-britain",
+      "taughtBy": [
+        "malthusian-trap",
+        "high-wage-induced-innovation",
+        "industrial-enlightenment",
+        "great-divergence-britain-china",
+        "steam-engine-duty-efficiency",
+        "industrial-revolution-explanations"
+      ]
+    },
+    {
+      "concept": "new-world-crops-population",
+      "page": "why-dynasties-cycle",
+      "taughtBy": [
+        "dynastic-cycle",
+        "demographic-fiscal-model",
+        "tax-base-erosion-spiral",
+        "elite-overproduction",
+        "diminishing-returns-complexity",
+        "state-collapse-frontier-2026"
+      ]
+    },
+    {
+      "concept": "new-world-crops-population",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "new-world-crops-population",
+      "page": "why-the-industrial-revolution-started-in-britain",
+      "taughtBy": [
+        "malthusian-trap",
+        "high-wage-induced-innovation",
+        "industrial-enlightenment",
+        "great-divergence-britain-china",
+        "steam-engine-duty-efficiency",
+        "industrial-revolution-explanations"
+      ]
+    },
+    {
+      "concept": "monoculture-blight-risk",
+      "page": "food-web",
+      "taughtBy": [
+        "food-web"
+      ]
+    },
+    {
+      "concept": "columbian-exchange-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
       "concept": "option-price-inputs-time-value",
       "page": "a-fair-price-for-a-bet",
       "taughtBy": [
@@ -19503,6 +22064,135 @@
       ]
     },
     {
+      "concept": "drake-equation",
+      "page": "how-the-solar-system-formed",
+      "taughtBy": [
+        "nebular-hypothesis-disc",
+        "snow-line-condensation",
+        "planetesimal-accretion",
+        "planetary-migration",
+        "giant-impact-moon",
+        "meteorite-age-solar-system",
+        "planet-formation-frontier"
+      ]
+    },
+    {
+      "concept": "drake-equation",
+      "page": "how-stars-live-and-die",
+      "taughtBy": [
+        "hydrostatic-equilibrium-star",
+        "main-sequence-lifetime",
+        "hertzsprung-russell-diagram",
+        "white-dwarf-degeneracy",
+        "core-collapse-supernova",
+        "stellar-nucleosynthesis",
+        "stellar-frontier"
+      ]
+    },
+    {
+      "concept": "fermi-paradox-uncertainty",
+      "page": "monte-carlo",
+      "taughtBy": [
+        "montecarlo"
+      ]
+    },
+    {
+      "concept": "fermi-paradox-uncertainty",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "galactic-settlement-time",
+      "page": "how-the-solar-system-formed",
+      "taughtBy": [
+        "nebular-hypothesis-disc",
+        "snow-line-condensation",
+        "planetesimal-accretion",
+        "planetary-migration",
+        "giant-impact-moon",
+        "meteorite-age-solar-system",
+        "planet-formation-frontier"
+      ]
+    },
+    {
+      "concept": "seti-search-volume",
+      "page": "what-travels-through-empty-space",
+      "taughtBy": [
+        "em-field-as-real-thing",
+        "maxwell-equations-integral",
+        "em-wave-equation",
+        "refractive-index-fresnel",
+        "radiation-accelerating-charge",
+        "poynting-inverse-square-pressure",
+        "em-spectrum-photon-energy",
+        "atmospheric-windows",
+        "friis-link-budget",
+        "optical-fibre-loss-1550",
+        "diffraction-limit-rayleigh",
+        "em-frontier-2026"
+      ]
+    },
+    {
+      "concept": "seti-search-volume",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "great-filter",
+      "page": "how-evolution-works",
+      "taughtBy": [
+        "sources-of-genetic-variation",
+        "selection-coefficient-fixation",
+        "genetic-drift",
+        "speciation-reproductive-isolation",
+        "common-ancestry-phylogeny",
+        "complex-trait-stepwise-evolution",
+        "evolution-frontier"
+      ]
+    },
+    {
+      "concept": "observation-selection-effect",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "observation-selection-effect",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "life-elsewhere-frontier",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
       "concept": "money-as-iou",
       "page": "scarcity-moves",
       "taughtBy": [
@@ -19961,6 +22651,139 @@
       "page": "water-cycle",
       "taughtBy": [
         "water-cycle"
+      ]
+    },
+    {
+      "concept": "tessellation-angle-condition",
+      "page": "polygon-angles",
+      "taughtBy": [
+        "polygon-angles"
+      ]
+    },
+    {
+      "concept": "tessellation-angle-condition",
+      "page": "perimeter-area",
+      "taughtBy": [
+        "perimeter-vs-area"
+      ]
+    },
+    {
+      "concept": "pentagon-tilings",
+      "page": "polygon-angles",
+      "taughtBy": [
+        "polygon-angles"
+      ]
+    },
+    {
+      "concept": "wallpaper-groups",
+      "page": "symmetry-rotation",
+      "taughtBy": [
+        "symmetry"
+      ]
+    },
+    {
+      "concept": "wallpaper-groups",
+      "page": "linear-transform",
+      "taughtBy": [
+        "determinant",
+        "matrix-transform"
+      ]
+    },
+    {
+      "concept": "crystallographic-restriction",
+      "page": "symmetry-rotation",
+      "taughtBy": [
+        "symmetry"
+      ]
+    },
+    {
+      "concept": "crystallographic-restriction",
+      "page": "why-atoms-stick-together",
+      "taughtBy": [
+        "confinement-kinetic-energy",
+        "h2-plus-lcao",
+        "bond-order-mo-filling",
+        "huckel-aromaticity",
+        "polar-to-ionic-bond",
+        "madelung-lattice-energy",
+        "energy-bands-band-gap",
+        "vsepr-hybridisation",
+        "intermolecular-forces",
+        "lennard-jones-md",
+        "structure-determines-properties",
+        "polymer-entropic-spring",
+        "protein-folding-hp",
+        "electronic-structure-frontier",
+        "four-questions-for-a-material"
+      ]
+    },
+    {
+      "concept": "penrose-tiling-aperiodic",
+      "page": "is-the-golden-ratio-real",
+      "taughtBy": [
+        "golden-ratio",
+        "fibonacci-ratio-limit",
+        "phyllotaxis-golden-angle",
+        "logarithmic-spiral-nautilus",
+        "golden-ratio-myths",
+        "phyllotaxis-open-questions"
+      ]
+    },
+    {
+      "concept": "quasicrystals-girih",
+      "page": "why-atoms-stick-together",
+      "taughtBy": [
+        "confinement-kinetic-energy",
+        "h2-plus-lcao",
+        "bond-order-mo-filling",
+        "huckel-aromaticity",
+        "polar-to-ionic-bond",
+        "madelung-lattice-energy",
+        "energy-bands-band-gap",
+        "vsepr-hybridisation",
+        "intermolecular-forces",
+        "lennard-jones-md",
+        "structure-determines-properties",
+        "polymer-entropic-spring",
+        "protein-folding-hp",
+        "electronic-structure-frontier",
+        "four-questions-for-a-material"
+      ]
+    },
+    {
+      "concept": "quasicrystals-girih",
+      "page": "is-the-golden-ratio-real",
+      "taughtBy": [
+        "golden-ratio",
+        "fibonacci-ratio-limit",
+        "phyllotaxis-golden-angle",
+        "logarithmic-spiral-nautilus",
+        "golden-ratio-myths",
+        "phyllotaxis-open-questions"
+      ]
+    },
+    {
+      "concept": "aperiodic-monotile",
+      "page": "is-the-golden-ratio-real",
+      "taughtBy": [
+        "golden-ratio",
+        "fibonacci-ratio-limit",
+        "phyllotaxis-golden-angle",
+        "logarithmic-spiral-nautilus",
+        "golden-ratio-myths",
+        "phyllotaxis-open-questions"
+      ]
+    },
+    {
+      "concept": "tiling-frontier",
+      "page": "what-computers-cannot-compute",
+      "taughtBy": [
+        "turing-machine",
+        "universal-turing-machine",
+        "diagonal-argument",
+        "halting-problem",
+        "rice-theorem-undecidability",
+        "computability-frontier-2026"
       ]
     },
     {
@@ -20650,6 +23473,104 @@
       ]
     },
     {
+      "concept": "zeno-dichotomy-achilles",
+      "page": "sequences-series",
+      "taughtBy": [
+        "sequences-series"
+      ]
+    },
+    {
+      "concept": "zeno-dichotomy-achilles",
+      "page": "limits-epsilon",
+      "taughtBy": [
+        "limit-epsilon-delta"
+      ]
+    },
+    {
+      "concept": "supertask",
+      "page": "sequences-series",
+      "taughtBy": [
+        "sequences-series"
+      ]
+    },
+    {
+      "concept": "sorites-vagueness",
+      "page": "how-arguments-work",
+      "taughtBy": [
+        "valid-vs-sound-argument",
+        "conditional-reasoning-forms",
+        "syllogism-venn-check",
+        "informal-fallacies",
+        "steelman-straw-man",
+        "slippery-slope-probability",
+        "argumentation-frontier"
+      ]
+    },
+    {
+      "concept": "identity-over-time",
+      "page": "what-consciousness-is",
+      "taughtBy": [
+        "hard-problem-of-consciousness",
+        "neural-correlates-of-consciousness",
+        "global-workspace-ignition",
+        "integrated-information",
+        "mind-body-positions",
+        "machine-consciousness-question",
+        "consciousness-frontier"
+      ]
+    },
+    {
+      "concept": "liar-self-reference",
+      "page": "what-computers-cannot-compute",
+      "taughtBy": [
+        "turing-machine",
+        "universal-turing-machine",
+        "diagonal-argument",
+        "halting-problem",
+        "rice-theorem-undecidability",
+        "computability-frontier-2026"
+      ]
+    },
+    {
+      "concept": "paradox-resolution-cost",
+      "page": "how-arguments-work",
+      "taughtBy": [
+        "valid-vs-sound-argument",
+        "conditional-reasoning-forms",
+        "syllogism-venn-check",
+        "informal-fallacies",
+        "steelman-straw-man",
+        "slippery-slope-probability",
+        "argumentation-frontier"
+      ]
+    },
+    {
+      "concept": "paradox-resolution-cost",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
+      "concept": "paradox-frontier",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
       "concept": "confinement-kinetic-energy",
       "page": "quantum-basics",
       "taughtBy": [
@@ -21047,6 +23968,82 @@
       "page": "electrochemistry",
       "taughtBy": [
         "electrochemistry"
+      ]
+    },
+    {
+      "concept": "bicycle-self-stability",
+      "page": "inverted-pendulum",
+      "taughtBy": [
+        "feedback"
+      ]
+    },
+    {
+      "concept": "bicycle-self-stability",
+      "page": "eigenvectors",
+      "taughtBy": [
+        "eigen",
+        "vectors"
+      ]
+    },
+    {
+      "concept": "countersteering",
+      "page": "projectile-circular",
+      "taughtBy": [
+        "projectile-circular"
+      ]
+    },
+    {
+      "concept": "bicycle-gear-development",
+      "page": "lever-pulley",
+      "taughtBy": [
+        "lever-pulley"
+      ]
+    },
+    {
+      "concept": "bicycle-gear-development",
+      "page": "how-an-engine-moves-a-car",
+      "taughtBy": [
+        "otto-cycle-compression-ratio",
+        "gearbox-torque-wheel-force",
+        "motor-torque-speed-curve",
+        "car-energy-ledger",
+        "regenerative-braking",
+        "well-to-wheel-emissions",
+        "car-powertrain-frontier-2026"
+      ]
+    },
+    {
+      "concept": "cycling-power-balance",
+      "page": "how-fluids-flow",
+      "taughtBy": [
+        "viscosity-shear-stress",
+        "bernoulli-principle",
+        "hagen-poiseuille-law",
+        "reynolds-number",
+        "vortex-shedding",
+        "boundary-layer-drag",
+        "turbulence-navier-stokes-frontier"
+      ]
+    },
+    {
+      "concept": "cycling-power-balance",
+      "page": "mechanical-energy",
+      "taughtBy": [
+        "mechanical-energy"
+      ]
+    },
+    {
+      "concept": "bicycle-pitchover",
+      "page": "mechanical-energy",
+      "taughtBy": [
+        "mechanical-energy"
+      ]
+    },
+    {
+      "concept": "bicycle-frontier",
+      "page": "inverted-pendulum",
+      "taughtBy": [
+        "feedback"
       ]
     },
     {
@@ -21669,6 +24666,74 @@
       ]
     },
     {
+      "concept": "cocoa-butter-polymorphs",
+      "page": "particles-states",
+      "taughtBy": [
+        "particles-states"
+      ]
+    },
+    {
+      "concept": "cocoa-butter-polymorphs",
+      "page": "why-atoms-stick-together",
+      "taughtBy": [
+        "confinement-kinetic-energy",
+        "h2-plus-lcao",
+        "bond-order-mo-filling",
+        "huckel-aromaticity",
+        "polar-to-ionic-bond",
+        "madelung-lattice-energy",
+        "energy-bands-band-gap",
+        "vsepr-hybridisation",
+        "intermolecular-forces",
+        "lennard-jones-md",
+        "structure-determines-properties",
+        "polymer-entropic-spring",
+        "protein-folding-hp",
+        "electronic-structure-frontier",
+        "four-questions-for-a-material"
+      ]
+    },
+    {
+      "concept": "cocoa-butter-polymorphs",
+      "page": "what-plastic-is",
+      "taughtBy": [
+        "polymerisation-chain-growth",
+        "glass-transition-crystallinity",
+        "resin-identification-code",
+        "plastic-persistence",
+        "microplastics-measurement-health",
+        "recycling-yield-downcycling",
+        "plastics-frontier"
+      ]
+    },
+    {
+      "concept": "chocolate-tempering",
+      "page": "how-rocks-form",
+      "taughtBy": [
+        "three-rock-types",
+        "cooling-rate-crystal-size",
+        "rock-cycle-paths",
+        "stratigraphy-relative-age",
+        "radiometric-dating-uranium-lead",
+        "geological-time-scale",
+        "geochronology-frontier"
+      ]
+    },
+    {
+      "concept": "chocolate-tempering",
+      "page": "activation-energy",
+      "taughtBy": [
+        "activation-energy"
+      ]
+    },
+    {
+      "concept": "sugar-bloom-dew-point",
+      "page": "water-cycle",
+      "taughtBy": [
+        "water-cycle"
+      ]
+    },
+    {
       "concept": "agglomeration-economies",
       "page": "why-a-few-firms-win",
       "taughtBy": [
@@ -21871,6 +24936,123 @@
         "stored-program-machine",
         "floating-point-rounding",
         "real-processor-scale"
+      ]
+    },
+    {
+      "concept": "cement-hydration",
+      "page": "reaction-rates",
+      "taughtBy": [
+        "collision-theory"
+      ]
+    },
+    {
+      "concept": "cement-hydration",
+      "page": "which-way-reactions-go",
+      "taughtBy": [
+        "spontaneity-total-entropy",
+        "entropy-counting-microstates",
+        "boltzmann-factor",
+        "gibbs-free-energy",
+        "chemical-potential",
+        "reaction-quotient-equilibrium-constant",
+        "kinetics-vs-thermodynamics",
+        "coupled-reactions-ellingham",
+        "haber-bosch",
+        "phase-separation-regular-solution",
+        "thermodynamic-minimum-frontier"
+      ]
+    },
+    {
+      "concept": "water-cement-ratio",
+      "page": "reaction-rates",
+      "taughtBy": [
+        "collision-theory"
+      ]
+    },
+    {
+      "concept": "concrete-curing",
+      "page": "reaction-rates",
+      "taughtBy": [
+        "collision-theory"
+      ]
+    },
+    {
+      "concept": "reinforced-concrete-section",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "reinforced-concrete-section",
+      "page": "materials-science",
+      "taughtBy": [
+        "stress-strain"
+      ]
+    },
+    {
+      "concept": "concrete-carbonation-corrosion",
+      "page": "electrochemistry",
+      "taughtBy": [
+        "electrochemistry"
+      ]
+    },
+    {
+      "concept": "concrete-carbonation-corrosion",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "roman-concrete-lime-clasts",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "concrete-frontier",
+      "page": "what-carbon-should-cost",
+      "taughtBy": [
+        "pigouvian-carbon-tax",
+        "cap-and-trade-prices-vs-quantities",
+        "marginal-abatement-cost",
+        "social-cost-of-carbon-discounting",
+        "climate-tail-risk-pricing",
+        "carbon-leakage-border-adjustment",
+        "carbon-pricing-frontier"
+      ]
+    },
+    {
+      "concept": "concrete-frontier",
+      "page": "why-the-planet-warms",
+      "taughtBy": [
+        "planetary-energy-balance",
+        "greenhouse-one-layer",
+        "emission-height",
+        "co2-saturation-log-forcing",
+        "climate-feedbacks",
+        "sensitivity-uncertainty",
+        "ocean-lag"
       ]
     },
     {
@@ -23401,6 +26583,160 @@
       ]
     },
     {
+      "concept": "droplet-creaming-coalescence",
+      "page": "how-tap-water-reaches-you",
+      "taughtBy": [
+        "coagulation-flocculation",
+        "settling-velocity-stokes",
+        "disinfection-ct-value",
+        "residual-chlorine",
+        "water-tower-pressure-head",
+        "pipe-network-leakage",
+        "drinking-water-frontier"
+      ]
+    },
+    {
+      "concept": "droplet-creaming-coalescence",
+      "page": "density",
+      "taughtBy": [
+        "density"
+      ]
+    },
+    {
+      "concept": "droplet-creaming-coalescence",
+      "page": "how-fluids-flow",
+      "taughtBy": [
+        "viscosity-shear-stress",
+        "bernoulli-principle",
+        "hagen-poiseuille-law",
+        "reynolds-number",
+        "vortex-shedding",
+        "boundary-layer-drag",
+        "turbulence-navier-stokes-frontier"
+      ]
+    },
+    {
+      "concept": "hydrophobic-hydration-cost",
+      "page": "why-atoms-stick-together",
+      "taughtBy": [
+        "confinement-kinetic-energy",
+        "h2-plus-lcao",
+        "bond-order-mo-filling",
+        "huckel-aromaticity",
+        "polar-to-ionic-bond",
+        "madelung-lattice-energy",
+        "energy-bands-band-gap",
+        "vsepr-hybridisation",
+        "intermolecular-forces",
+        "lennard-jones-md",
+        "structure-determines-properties",
+        "polymer-entropic-spring",
+        "protein-folding-hp",
+        "electronic-structure-frontier",
+        "four-questions-for-a-material"
+      ]
+    },
+    {
+      "concept": "hydrophobic-hydration-cost",
+      "page": "which-way-reactions-go",
+      "taughtBy": [
+        "spontaneity-total-entropy",
+        "entropy-counting-microstates",
+        "boltzmann-factor",
+        "gibbs-free-energy",
+        "chemical-potential",
+        "reaction-quotient-equilibrium-constant",
+        "kinetics-vs-thermodynamics",
+        "coupled-reactions-ellingham",
+        "haber-bosch",
+        "phase-separation-regular-solution",
+        "thermodynamic-minimum-frontier"
+      ]
+    },
+    {
+      "concept": "hydrophobic-hydration-cost",
+      "page": "dissolution-saturation",
+      "taughtBy": [
+        "dissolution-saturation"
+      ]
+    },
+    {
+      "concept": "emulsion-droplet-surface-area",
+      "page": "frozen-bubble",
+      "taughtBy": [
+        "frozen-bubble"
+      ]
+    },
+    {
+      "concept": "emulsifier-film",
+      "page": "why-atoms-stick-together",
+      "taughtBy": [
+        "confinement-kinetic-energy",
+        "h2-plus-lcao",
+        "bond-order-mo-filling",
+        "huckel-aromaticity",
+        "polar-to-ionic-bond",
+        "madelung-lattice-energy",
+        "energy-bands-band-gap",
+        "vsepr-hybridisation",
+        "intermolecular-forces",
+        "lennard-jones-md",
+        "structure-determines-properties",
+        "polymer-entropic-spring",
+        "protein-folding-hp",
+        "electronic-structure-frontier",
+        "four-questions-for-a-material"
+      ]
+    },
+    {
+      "concept": "emulsifier-film",
+      "page": "why-cooking-times-vary",
+      "taughtBy": [
+        "cooking-time-thickness",
+        "protein-set-temperatures",
+        "collagen-gelatin-time",
+        "carry-over-cooking",
+        "time-temperature-pasteurisation",
+        "cooking-frontier"
+      ]
+    },
+    {
+      "concept": "mayonnaise-droplet-packing",
+      "page": "why-cooking-times-vary",
+      "taughtBy": [
+        "cooking-time-thickness",
+        "protein-set-temperatures",
+        "collagen-gelatin-time",
+        "carry-over-cooking",
+        "time-temperature-pasteurisation",
+        "cooking-frontier"
+      ]
+    },
+    {
+      "concept": "soap-micelle",
+      "page": "membrane-transport",
+      "taughtBy": [
+        "membrane-transport"
+      ]
+    },
+    {
+      "concept": "emulsion-frontier",
+      "page": "which-way-reactions-go",
+      "taughtBy": [
+        "spontaneity-total-entropy",
+        "entropy-counting-microstates",
+        "boltzmann-factor",
+        "gibbs-free-energy",
+        "chemical-potential",
+        "reaction-quotient-equilibrium-constant",
+        "kinetics-vs-thermodynamics",
+        "coupled-reactions-ellingham",
+        "haber-bosch",
+        "phase-separation-regular-solution",
+        "thermodynamic-minimum-frontier"
+      ]
+    },
+    {
       "concept": "present-value-discounting",
       "page": "compound-interest",
       "taughtBy": [
@@ -24124,6 +27460,82 @@
     },
     {
       "concept": "sensorimotor-synchronisation",
+      "page": "resonance",
+      "taughtBy": [
+        "resonance"
+      ]
+    },
+    {
+      "concept": "displacement-draught",
+      "page": "buoyancy-archimedes",
+      "taughtBy": [
+        "buoyancy-archimedes"
+      ]
+    },
+    {
+      "concept": "displacement-draught",
+      "page": "float-sink",
+      "taughtBy": [
+        "float-sink"
+      ]
+    },
+    {
+      "concept": "displacement-draught",
+      "page": "density",
+      "taughtBy": [
+        "density"
+      ]
+    },
+    {
+      "concept": "metacentric-height",
+      "page": "lever-pulley",
+      "taughtBy": [
+        "lever-pulley"
+      ]
+    },
+    {
+      "concept": "metacentric-height",
+      "page": "inverted-pendulum",
+      "taughtBy": [
+        "feedback"
+      ]
+    },
+    {
+      "concept": "righting-arm-curve",
+      "page": "lever-pulley",
+      "taughtBy": [
+        "lever-pulley"
+      ]
+    },
+    {
+      "concept": "free-surface-effect",
+      "page": "how-fluids-flow",
+      "taughtBy": [
+        "viscosity-shear-stress",
+        "bernoulli-principle",
+        "hagen-poiseuille-law",
+        "reynolds-number",
+        "vortex-shedding",
+        "boundary-layer-drag",
+        "turbulence-navier-stokes-frontier"
+      ]
+    },
+    {
+      "concept": "watertight-subdivision",
+      "page": "buoyancy-archimedes",
+      "taughtBy": [
+        "buoyancy-archimedes"
+      ]
+    },
+    {
+      "concept": "progressive-flooding",
+      "page": "buoyancy-archimedes",
+      "taughtBy": [
+        "buoyancy-archimedes"
+      ]
+    },
+    {
+      "concept": "ship-stability-frontier",
       "page": "resonance",
       "taughtBy": [
         "resonance"
@@ -25064,6 +28476,291 @@
       "page": "climate-energy",
       "taughtBy": [
         "climate-energy"
+      ]
+    },
+    {
+      "concept": "moment-of-inertia",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "moment-of-inertia",
+      "page": "how-electricity-reaches-you",
+      "taughtBy": [
+        "grid-inertia-swing-equation",
+        "governor-droop-agc",
+        "load-following-dispatch",
+        "high-voltage-line-loss",
+        "transformer-ac-dc",
+        "three-phase-power",
+        "duck-curve-net-load",
+        "grid-storage-round-trip",
+        "cascading-blackout-ufls"
+      ]
+    },
+    {
+      "concept": "angular-momentum-conservation",
+      "page": "kepler-orbits",
+      "taughtBy": [
+        "kepler-orbits"
+      ]
+    },
+    {
+      "concept": "angular-momentum-conservation",
+      "page": "how-the-solar-system-formed",
+      "taughtBy": [
+        "nebular-hypothesis-disc",
+        "snow-line-condensation",
+        "planetesimal-accretion",
+        "planetary-migration",
+        "giant-impact-moon",
+        "meteorite-age-solar-system",
+        "planet-formation-frontier"
+      ]
+    },
+    {
+      "concept": "angular-momentum-conservation",
+      "page": "momentum-collision",
+      "taughtBy": [
+        "momentum-collision"
+      ]
+    },
+    {
+      "concept": "torque-angular-acceleration",
+      "page": "lever-pulley",
+      "taughtBy": [
+        "lever-pulley"
+      ]
+    },
+    {
+      "concept": "torque-angular-acceleration",
+      "page": "newton-laws",
+      "taughtBy": [
+        "newton-laws"
+      ]
+    },
+    {
+      "concept": "torque-angular-acceleration",
+      "page": "how-an-engine-moves-a-car",
+      "taughtBy": [
+        "otto-cycle-compression-ratio",
+        "gearbox-torque-wheel-force",
+        "motor-torque-speed-curve",
+        "car-energy-ledger",
+        "regenerative-braking",
+        "well-to-wheel-emissions",
+        "car-powertrain-frontier-2026"
+      ]
+    },
+    {
+      "concept": "rolling-without-slipping",
+      "page": "mechanical-energy",
+      "taughtBy": [
+        "mechanical-energy"
+      ]
+    },
+    {
+      "concept": "rolling-without-slipping",
+      "page": "newton-laws",
+      "taughtBy": [
+        "newton-laws"
+      ]
+    },
+    {
+      "concept": "gyroscope-precession",
+      "page": "how-we-see-inside-the-body",
+      "taughtBy": [
+        "xray-attenuation",
+        "ct-filtered-back-projection",
+        "ultrasound-echo-doppler",
+        "mri-spin-k-space",
+        "radiation-dose-sievert",
+        "medical-imaging-frontier"
+      ]
+    },
+    {
+      "concept": "gyroscope-precession",
+      "page": "how-calendars-keep-time",
+      "taughtBy": [
+        "leap-year-rule",
+        "lunisolar-calendar",
+        "gregorian-reform-1582",
+        "islamic-lunar-calendar",
+        "twenty-four-solar-terms",
+        "chinese-leap-month",
+        "calendar-frontier"
+      ]
+    },
+    {
+      "concept": "turning-without-torque",
+      "page": "how-rockets-reach-orbit",
+      "taughtBy": [
+        "rocket-equation-delta-v",
+        "staging-mass-ratio",
+        "gravity-turn-ascent-losses",
+        "specific-impulse-nozzle",
+        "reentry-heating",
+        "booster-reuse-economics",
+        "spaceflight-frontier"
+      ]
+    },
+    {
+      "concept": "rotation-frontier",
+      "page": "how-stars-live-and-die",
+      "taughtBy": [
+        "hydrostatic-equilibrium-star",
+        "main-sequence-lifetime",
+        "hertzsprung-russell-diagram",
+        "white-dwarf-degeneracy",
+        "core-collapse-supernova",
+        "stellar-nucleosynthesis",
+        "stellar-frontier"
+      ]
+    },
+    {
+      "concept": "magma-generation-ascent",
+      "page": "plate-tectonics",
+      "taughtBy": [
+        "plate-tectonics"
+      ]
+    },
+    {
+      "concept": "magma-generation-ascent",
+      "page": "density",
+      "taughtBy": [
+        "density"
+      ]
+    },
+    {
+      "concept": "magma-generation-ascent",
+      "page": "seismic-waves",
+      "taughtBy": [
+        "seismic-waves"
+      ]
+    },
+    {
+      "concept": "volatile-exsolution",
+      "page": "dissolution-saturation",
+      "taughtBy": [
+        "dissolution-saturation"
+      ]
+    },
+    {
+      "concept": "volatile-exsolution",
+      "page": "pressure",
+      "taughtBy": [
+        "pressure"
+      ]
+    },
+    {
+      "concept": "effusive-explosive-switch",
+      "page": "how-fluids-flow",
+      "taughtBy": [
+        "viscosity-shear-stress",
+        "bernoulli-principle",
+        "hagen-poiseuille-law",
+        "reynolds-number",
+        "vortex-shedding",
+        "boundary-layer-drag",
+        "turbulence-navier-stokes-frontier"
+      ]
+    },
+    {
+      "concept": "effusive-explosive-switch",
+      "page": "how-rocks-form",
+      "taughtBy": [
+        "three-rock-types",
+        "cooling-rate-crystal-size",
+        "rock-cycle-paths",
+        "stratigraphy-relative-age",
+        "radiometric-dating-uranium-lead",
+        "geological-time-scale",
+        "geochronology-frontier"
+      ]
+    },
+    {
+      "concept": "volcano-types-shape",
+      "page": "plate-tectonics",
+      "taughtBy": [
+        "plate-tectonics"
+      ]
+    },
+    {
+      "concept": "volcano-types-shape",
+      "page": "how-rocks-form",
+      "taughtBy": [
+        "three-rock-types",
+        "cooling-rate-crystal-size",
+        "rock-cycle-paths",
+        "stratigraphy-relative-age",
+        "radiometric-dating-uranium-lead",
+        "geological-time-scale",
+        "geochronology-frontier"
+      ]
+    },
+    {
+      "concept": "eruption-column-pyroclastic-flow",
+      "page": "atmospheric-circulation",
+      "taughtBy": [
+        "atmospheric-circulation"
+      ]
+    },
+    {
+      "concept": "eruption-column-pyroclastic-flow",
+      "page": "density",
+      "taughtBy": [
+        "density"
+      ]
+    },
+    {
+      "concept": "volcanic-explosivity-index",
+      "page": "what-magnitude-means",
+      "taughtBy": [
+        "stick-slip-elastic-rebound",
+        "moment-magnitude",
+        "intensity-attenuation",
+        "sp-location-early-warning",
+        "burridge-knopoff-ofc",
+        "gutenberg-richter",
+        "omori-aftershocks",
+        "earthquake-prediction"
+      ]
+    },
+    {
+      "concept": "volcanic-explosivity-index",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "eruption-forecast-frontier",
+      "page": "what-magnitude-means",
+      "taughtBy": [
+        "stick-slip-elastic-rebound",
+        "moment-magnitude",
+        "intensity-attenuation",
+        "sp-location-early-warning",
+        "burridge-knopoff-ofc",
+        "gutenberg-richter",
+        "omori-aftershocks",
+        "earthquake-prediction"
+      ]
+    },
+    {
+      "concept": "eruption-forecast-frontier",
+      "page": "bayes-diagnostics",
+      "taughtBy": [
+        "positive-predictive-value"
       ]
     },
     {
@@ -26050,89 +29747,89 @@
   "indexBytes": 80270,
   "chunkBytes": {
     "math.nodes": 76353,
-    "math.edges": 224237,
+    "math.edges": 229380,
     "math.questions": 36438,
-    "waves.nodes": 105524,
-    "waves.edges": 201353,
+    "waves.nodes": 130804,
+    "waves.edges": 236831,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
-    "circuits.edges": 94534,
+    "circuits.edges": 97283,
     "circuits.questions": 12351,
     "systems.nodes": 46239,
     "systems.edges": 144784,
     "systems.questions": 21577,
-    "measurement.nodes": 71873,
-    "measurement.edges": 271977,
+    "measurement.nodes": 77307,
+    "measurement.edges": 285976,
     "measurement.questions": 30126,
-    "matter.nodes": 93708,
-    "matter.edges": 111720,
+    "matter.nodes": 102670,
+    "matter.edges": 120449,
     "matter.questions": 7898,
-    "life.nodes": 191560,
-    "life.edges": 191205,
+    "life.nodes": 201642,
+    "life.edges": 201822,
     "life.questions": 2806,
-    "earth.nodes": 86484,
-    "earth.edges": 128656,
+    "earth.nodes": 112655,
+    "earth.edges": 156921,
     "earth.questions": 6822,
-    "computing.nodes": 515786,
-    "computing.edges": 491548,
+    "computing.nodes": 515667,
+    "computing.edges": 495887,
     "computing.questions": 2766,
-    "society.nodes": 431096,
-    "society.edges": 589294,
+    "society.nodes": 462209,
+    "society.edges": 618236,
     "society.questions": 3743,
-    "tech.nodes": 85387,
-    "tech.edges": 142222,
+    "tech.nodes": 90041,
+    "tech.edges": 149089,
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3345,
-    "titles.zh.waves": 4187,
+    "titles.zh.waves": 5356,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 2012,
-    "titles.zh.measurement": 3536,
-    "titles.zh.matter": 4475,
-    "titles.zh.life": 9715,
-    "titles.zh.earth": 3802,
+    "titles.zh.systems": 3832,
+    "titles.zh.measurement": 3822,
+    "titles.zh.matter": 4923,
+    "titles.zh.life": 10109,
+    "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 19188,
-    "titles.zh.tech": 4093,
+    "titles.zh.society": 20886,
+    "titles.zh.tech": 4325,
     "titles.en.math": 3935,
-    "titles.en.waves": 5105,
+    "titles.en.waves": 6413,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 2479,
-    "titles.en.measurement": 4034,
-    "titles.en.matter": 5410,
-    "titles.en.life": 11732,
-    "titles.en.earth": 4582,
+    "titles.en.systems": 4587,
+    "titles.en.measurement": 4379,
+    "titles.en.matter": 5955,
+    "titles.en.life": 12210,
+    "titles.en.earth": 6100,
     "titles.en.computing": 27455,
-    "titles.en.society": 22311,
-    "titles.en.tech": 4894
+    "titles.en.society": 24208,
+    "titles.en.tech": 5175
   },
   "titleBytes": {
     "titles.zh.math": 3345,
-    "titles.zh.waves": 4187,
+    "titles.zh.waves": 5356,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 2012,
-    "titles.zh.measurement": 3536,
-    "titles.zh.matter": 4475,
-    "titles.zh.life": 9715,
-    "titles.zh.earth": 3802,
+    "titles.zh.systems": 3832,
+    "titles.zh.measurement": 3822,
+    "titles.zh.matter": 4923,
+    "titles.zh.life": 10109,
+    "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 19188,
-    "titles.zh.tech": 4093,
+    "titles.zh.society": 20886,
+    "titles.zh.tech": 4325,
     "titles.en.math": 3935,
-    "titles.en.waves": 5105,
+    "titles.en.waves": 6413,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 2479,
-    "titles.en.measurement": 4034,
-    "titles.en.matter": 5410,
-    "titles.en.life": 11732,
-    "titles.en.earth": 4582,
+    "titles.en.systems": 4587,
+    "titles.en.measurement": 4379,
+    "titles.en.matter": 5955,
+    "titles.en.life": 12210,
+    "titles.en.earth": 6100,
     "titles.en.computing": 27455,
-    "titles.en.society": 22311,
-    "titles.en.tech": 4894
+    "titles.en.society": 24208,
+    "titles.en.tech": 5175
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 107725
+  "upfrontBytes": 115165
 }

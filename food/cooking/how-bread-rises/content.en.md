@@ -187,7 +187,7 @@ This is also why nothing seems to happen at first. For the first half hour or so
 
 What if the yeast kept doubling? [[logistic-growth#step2|The lesson on population growth]] shows how food and space bend such a curve. In an hour or two of rising the yeast has no time to double often, so most of the gas comes from the cells you put in. Use fewer and you simply wait longer for the same size.
 
-Besides alcohol and carbon dioxide, yeast and bacteria leave behind many small molecules with a smell. Slow dough is often tastier because these have had time to build up. Most of the alcohol escapes during cooking. {.take}
+Besides alcohol and carbon dioxide, yeast and bacteria leave behind many small molecules with a smell. Slow dough is often tastier because these have had time to build up. Most of the alcohol escapes during cooking. For why yeast makes alcohol at all, see [[how-cells-make-energy#ch8|Cellular Respiration Explained, chapter 8]]. {.take}
 
 ## Why is my dough not rising? {#ch5}
 

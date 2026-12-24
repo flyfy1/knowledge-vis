@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "entropy",
- "refs": [],
+ "refs": [
+  {
+   "from": "s2hint",
+   "to": "do-animals-have-language",
+   "anchor": "ch3"
+  }
+ ],
  "backlinks": [
   {
    "from": "which-way-reactions-go",
@@ -124,6 +130,15 @@
    ]
   },
   {
+   "from": "do-animals-have-language",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "why-a-few-words-do-most-of-the-work",
    "links": [
     {
@@ -150,6 +165,15 @@
    "links": [
     {
      "from": "ch6",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-qr-codes-work",
+   "links": [
+    {
+     "from": "ch4",
      "to": "step2"
     }
    ]

@@ -11,18 +11,25 @@ The carbon cycle
 Climate energy budget
 Climate feedbacks · amplifying or damping the first warming
 What dark matter could be made of
+The Drake equation
 Ekman transport: wind pushes, water goes sideways
 Hydrostatic equilibrium: why stars are stable
 Leap years
+How magma forms and rises
+Milankovitch cycles: the three wobbles of the orbit
 The nebular hypothesis: a turning cloud becomes a disc
 Planetary energy balance and effective temperature
 Plate tectonics · three kinds of boundary
 Escape speed and the Schwarzschild radius
 Stick–slip and elastic rebound
 The three types of rock
+How a thundercloud becomes charged
 Tide-raising force: a difference in gravity
+Six conditions a hurricane needs to form
 Black hole size and 'density'
 Cooling rate and crystal size
+Angular momentum, the eye and the eyewall: why hurricanes spin
+The Fermi paradox and uncertainty
 Galaxy rotation curves
 Greenhouse effect: one infrared-absorbing layer
 Solar, lunar and lunisolar calendars
@@ -31,14 +38,22 @@ Main-sequence lifetime: heavy stars die young
 Moment magnitude
 Ocean gyres and western jets: the Gulf Stream and the Kuroshio
 The snow line: where ice can form
+Stepped leader and return stroke: does lightning go up or down?
+Summer sunlight: whether the snow at 65° north melts
 Why there are two high tides a day
+Gas coming out of magma
 Black holes don't suck
 Missing mass in clusters and the Bullet Cluster
+Effusive or explosive eruption
 Emission height: cooler air higher up radiates to space
+How long it takes to cross the galaxy
 The Gregorian calendar reform
 The Hertzsprung–Russell diagram and cluster ages
+Ice cores, sea-floor mud, loess and caves: four records of past climate
 Intensity and attenuation
+Why lightning strikes tall objects
 The magnetic tail and substorms: load, then release
+A storm’s income and spending: why wind speed has a limit
 From dust to planets: planetesimals and accretion
 Paths through the rock cycle
 Spring and neap tides
@@ -48,18 +63,28 @@ The auroral oval and the Kp index
 The peaks in the cosmic microwave background
 "Already saturated" and logarithmic forcing
 Upwelling and fishing grounds
+Slow to grow, quick to melt: how glacials end
 Innermost stable orbit and the photon sphere
 The Islamic calendar
 Planetary migration: the giants moved
+SETI: how much we have searched
 S−P location and earthquake early warning
 Rock layers and relative age
+What causes thunder, and why it rumbles
+Types of volcanoes
 White dwarfs, degeneracy pressure and the Chandrasekhar limit
+Land, wind shear and the cold wake: what weakens a hurricane
 Spring-block sheet (Burridge–Knopoff / OFC)
 Climate feedbacks: one degree becomes three
 Solar wind and coronal mass ejections: when they arrive
 Core-collapse supernovae and neutron stars
 El Niño and La Niña
+Ash columns and pyroclastic flows
+How far away is lightning
+What the forecast cone means
 The giant impact: how the Moon formed
+The great filter
+The 100,000-year problem and the mid-Pleistocene transition
 Modified gravity (MOND)
 Uranium–lead dating
 Tides and spaghettification
@@ -69,25 +94,36 @@ The Chinese leap month
 Dark energy, and how it differs from dark matter
 The geological time scale
 Solar storm risk: grids, satellites and GPS
+Carbon dioxide in the glacial cycles: an amplifier, not the trigger
 Gravitational time dilation and redshift
 Gutenberg–Richter law
 Dating meteorites: the age of the Solar System
+Observation selection effects
 Could the Atlantic overturning suddenly stop?
+Lightning rods and the rolling sphere method
 Why the climate sensitivity range is so wide
 Stellar nucleosynthesis: where elements come from
+Storm surge: wind pushes the sea ashore
 Tidal constituents and tide tables
+Volcanic Explosivity Index
 Auroras elsewhere and open questions (2026)
 The black hole shadow
 What is still unsettled in calendars (2026)
 The search for dark matter (2026)
+The frontier of eruption forecasting (2026)
 The frontier of dating rocks (2026)
+The frontier of ice age research (2026)
+The search for life beyond Earth (2026)
+How much energy is in a lightning bolt
 The frontier of ocean circulation and El Niño (2026)
 Ocean lag and the time constant
 Omori's law and aftershock probability
 Open questions about planet formation (2026)
 Open questions about stars (2026)
 The frontier of tide research (2026)
+Climate change, hurricanes and rapid intensification (2026)
 Why earthquakes can't be predicted
+The lightning frontier: longest flash, X-rays and the first spark (2026)
 Weighing Sgr A* with the star S2
 Gravitational waves from merging black holes
 What a black hole is: Hawking radiation and the limits

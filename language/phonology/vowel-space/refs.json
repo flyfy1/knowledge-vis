@@ -8,12 +8,26 @@
    "anchor": "ch1"
   },
   {
+   "from": "s1a",
+   "to": "how-instruments-make-sound",
+   "anchor": "ch7"
+  },
+  {
    "from": "s3e",
    "to": "why-learning-a-language-is-hard",
    "anchor": "ch2"
   }
  ],
  "backlinks": [
+  {
+   "from": "how-instruments-make-sound",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step1"
+    }
+   ]
+  },
   {
    "from": "why-notes-sound-good-together",
    "links": [

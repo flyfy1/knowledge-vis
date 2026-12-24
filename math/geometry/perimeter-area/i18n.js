@@ -96,10 +96,11 @@ const STR = {
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "几何",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../similarity-scaling/\">相似与缩放 · 长度、面积、体积各变几倍</a>：<a href=\"../similarity-scaling/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.2": "<a href=\"../solid-geometry/\">立体几何 · 转一转，再切一刀</a>：<a href=\"../solid-geometry/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.3": "<a href=\"../symmetry-rotation/\">对称与旋转 · 对折与转圈</a>：<a href=\"../symmetry-rotation/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.4": "<a href=\"../three-views/\">三视图 · 三张影子拼回立体</a>：<a href=\"../three-views/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.1": "<a href=\"../../../arts/visual/which-shapes-tile-a-floor/\">密铺：哪些图形能铺满地面，为什么只有 17 种花纹</a>：<a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch2\">该文第 2 章</a>",
+    "site.bl.2": "<a href=\"../similarity-scaling/\">相似与缩放 · 长度、面积、体积各变几倍</a>：<a href=\"../similarity-scaling/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.3": "<a href=\"../solid-geometry/\">立体几何 · 转一转，再切一刀</a>：<a href=\"../solid-geometry/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.4": "<a href=\"../symmetry-rotation/\">对称与旋转 · 对折与转圈</a>：<a href=\"../symmetry-rotation/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.5": "<a href=\"../three-views/\">三视图 · 三张影子拼回立体</a>：<a href=\"../three-views/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     docTitle: "Perimeter vs Area · The Rope and the Tiles — One Interaction at a Time",
@@ -189,10 +190,11 @@ const STR = {
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Geometry",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../similarity-scaling/\">Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently</a>: <a href=\"../similarity-scaling/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.2": "<a href=\"../solid-geometry/\">Solid Geometry · Turn It, Then Cut It</a>: <a href=\"../solid-geometry/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.3": "<a href=\"../symmetry-rotation/\">Symmetry & Rotation · Folding and Turning</a>: <a href=\"../symmetry-rotation/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.4": "<a href=\"../three-views/\">Three Views · Three Shadows Rebuild a Solid</a>: <a href=\"../three-views/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.1": "<a href=\"../../../arts/visual/which-shapes-tile-a-floor/\">What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats</a>: <a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch2\">its chapter 2</a>",
+    "site.bl.2": "<a href=\"../similarity-scaling/\">Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently</a>: <a href=\"../similarity-scaling/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.3": "<a href=\"../solid-geometry/\">Solid Geometry · Turn It, Then Cut It</a>: <a href=\"../solid-geometry/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.4": "<a href=\"../symmetry-rotation/\">Symmetry & Rotation · Folding and Turning</a>: <a href=\"../symmetry-rotation/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.5": "<a href=\"../three-views/\">Three Views · Three Shadows Rebuild a Solid</a>: <a href=\"../three-views/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 

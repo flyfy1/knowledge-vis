@@ -252,7 +252,7 @@ s4still: "The cart is standing still: the echo has the same frequency, {fe} Hz."
 s4readout: "Echo {fe} Hz, Δf = {beat} Hz above what was sent; the approximation 2uf/c = {ap} Hz is {err}% low. Back from Δf: u = c·Δf/(2f + Δf) = {uback} m/s. At the same speed a traffic radar (24.15 GHz microwaves, wave speed now the speed of light, 3×10⁸ m/s) sees Δf = {rb} Hz, and the approximation is off by only {rerr}."
 :::
 
-**Doctors measure blood flow this way.** A probe sends 5 MHz ultrasound, blood flows at 0.5 m/s at 60° to the beam, and sound travels at about 1540 m/s in tissue. The echo makes a round trip, so the shift doubles: 2 × 5,000,000 × 0.5 × cos 60° ÷ 1540 ≈ **1620 Hz**, a sound you can hear. At right angles to the flow, cos 90° = 0 and nothing is measured. See [[how-we-see-inside-the-body#ch4|how we see inside the body]]; weather radar finds [[how-weather-is-forecast#ch4|the speed of raindrops]] the same way. {#x2p3 .explain}
+**Doctors measure blood flow this way.** A probe sends 5 MHz ultrasound, blood flows at 0.5 m/s at 60° to the beam, and sound travels at about 1540 m/s in tissue. The echo makes a round trip, so the shift doubles: 2 × 5,000,000 × 0.5 × cos 60° ÷ 1540 ≈ **1620 Hz**, a sound you can hear. At right angles to the flow, cos 90° = 0 and nothing is measured. See [[how-we-see-inside-the-body#ch4|how we see inside the body]]; weather radar finds [[how-weather-is-forecast#ch4|the speed of raindrops]] the same way. For why radar struggles to see far and measure high speeds at once, see [[how-radar-works#ch5|How Does Radar Work?, chapter 5]]. {#x2p3 .explain}
 
 ## What if the source is faster than sound? Mach cones and sonic booms {#step4 h2=h4t pre=1}
 

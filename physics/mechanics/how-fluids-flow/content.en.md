@@ -104,7 +104,7 @@ Setting a layer moving depends on two things: how hard it is dragged (viscosity)
 
 Where does viscosity come from? In a gas, molecules wander between layers carrying their speed with them, which evens out fast and slow; you can watch such molecules in [[kinetic-theory#step0|the lesson on gas pressure]]. In a liquid it has more to do with molecules attracting one another.
 
-The model is the exact solution for two very large plates and assumes a viscosity that does not depend on how fast the layers slide. Such a fluid is called **Newtonian**. Water, air and most honeys qualify. Ketchup, blood and paint do not: the faster you stir them, the thinner they get. Real honeys also differ severalfold with variety and water content; the table shows just one. {.take}
+The model is the exact solution for two very large plates and assumes a viscosity that does not depend on how fast the layers slide. Such a fluid is called **Newtonian**. Water, air and most honeys qualify. Ketchup, blood and paint do not: the faster you stir them, the thinner they get. Real honeys also differ severalfold with variety and water content; the table shows just one. The thickest magma is over a hundred million times thicker than the runniest; see [[why-volcanoes-erupt#ch3|Why Do Volcanoes Erupt?, chapter 3]]. {.take}
 
 ## Why does water speed up when you pinch a hose? {#ch2}
 
@@ -456,7 +456,7 @@ Both are drops of water. Go from 10 micrometres across to 1 millimetre, 100 time
 
 Bacteria live far beyond the lower left corner of the graph. The physicist Edward Purcell worked out that a bacterium a micrometre in size, once it stops swimming, coasts for only about 0.1 ångström, less than the width of an atom. Inertia hardly exists for it: stop swimming and it stops. A person in water has a Reynolds number of about ten thousand, and one push off the wall of a pool carries them a good way.
 
-The drag coefficients are fits to experiments on smooth, hard balls. Against the raindrops measured in 1949 the model is within 4% from 0.2 to 1.4 mm, and {=ch8.over}% too fast at 4.8 mm, because large drops are not round. Air is taken at 20 °C and sea level. High up, where it is thinner, things fall faster. {.take}
+The drag coefficients are fits to experiments on smooth, hard balls. Against the raindrops measured in 1949 the model is within 4% from 0.2 to 1.4 mm, and {=ch8.over}% too fast at 4.8 mm, because large drops are not round. Air is taken at 20 °C and sea level. High up, where it is thinner, things fall faster. For how much of a cyclist’s effort goes into pushing air aside, see [[why-bicycles-stay-upright#ch8|How Do Bicycles Stay Upright?, chapter 8]]. {.take}
 
 ## What is a boundary layer, and why do golf balls have dimples? {#ch9}
 
@@ -515,7 +515,7 @@ Now comes a twist. A turbulent boundary layer has more friction. But it keeps st
 
 A golf ball never goes that fast. Off the driver its Reynolds number is about 200,000, where a smooth ball is still on the high-drag side. The dimples turn the layer turbulent early, and at that speed they bring the drag coefficient down to about half that of a smooth ball.
 
-The plate formula comes from Blasius's exact solution, which this page solves again numerically and which matches the standard values. Where a layer turns turbulent varies a great deal; I take a Reynolds number of 300,000 as the point up to which laminar flow can be relied on. Turbulent friction uses the ITTC 1957 formula from ship model testing, an empirical line that is only approximate for a flat plate. The ship example assumes fresh water at 20 °C and 7 metres per second, values I chose. {.take}
+The plate formula comes from Blasius's exact solution, which this page solves again numerically and which matches the standard values. Where a layer turns turbulent varies a great deal; I take a Reynolds number of 300,000 as the point up to which laminar flow can be relied on. Turbulent friction uses the ITTC 1957 formula from ship model testing, an empirical line that is only approximate for a flat plate. The ship example assumes fresh water at 20 °C and 7 metres per second, values I chose. For why ships float and stay upright, see [[why-ships-float|Why Do Ships Float?]] {.take}
 
 ## Turbulence: what is known and what is not (2026) {#ch10}
 

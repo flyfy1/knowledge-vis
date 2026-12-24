@@ -297,7 +297,7 @@ pl5b: "97.8°"
 pl5c: "spins on its side; about 42 years of daylight at a pole"
 :::
 
-Tilts are from <a class="xlink" href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/" rel="noopener">the NASA planetary fact sheet</a>. Earth’s own tilt changes slowly too: it swings between 22.1° and 24.5° about every 41,000 years and is now decreasing (<a class="xlink" href="https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/" rel="noopener">NASA</a>). {#plp .explain}
+Tilts are from <a class="xlink" href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/" rel="noopener">the NASA planetary fact sheet</a>. Earth’s own tilt changes slowly too: it swings between 22.1° and 24.5° about every 41,000 years and is now decreasing (<a class="xlink" href="https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/" rel="noopener">NASA</a>). For how these slow changes in orbit and tilt bring on ice ages, see [[what-causes-ice-ages#ch3|What Caused the Ice Ages?, chapter 3]]. {#plp .explain}
 
 ::: strings
 m4: "May"

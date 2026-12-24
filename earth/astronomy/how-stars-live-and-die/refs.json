@@ -140,11 +140,29 @@
    ]
   },
   {
+   "from": "where-is-everybody",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "how-rocks-form",
    "links": [
     {
      "from": "ch8",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-things-keep-spinning",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch8"
     }
    ]
   },

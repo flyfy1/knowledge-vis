@@ -38,6 +38,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch4.limit",
+   "to": "how-hurricanes-form",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch5.p3",
    "to": "resonance",
    "anchor": "step4"
@@ -66,6 +71,11 @@
    "from": "ch9.limit",
    "to": "how-the-solar-system-formed",
    "anchor": "ch7"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "why-things-keep-spinning",
+   "anchor": "ch10"
   }
  ],
  "backlinks": [
@@ -128,6 +138,15 @@
    ]
   },
   {
+   "from": "how-hurricanes-form",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "how-ocean-currents-work",
    "links": [
     {
@@ -137,6 +156,15 @@
     {
      "from": "ch8",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-things-keep-spinning",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch9"
     }
    ]
   },

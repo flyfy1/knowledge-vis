@@ -372,7 +372,7 @@ f2: ending -h
 
 Is it happening anywhere now? Seoul Korean may be an example. Two sets of consonants used to differ mainly in how long a puff of air followed them. Among younger speakers that difference is shrinking, and the pitch of the following vowel is taking over. Whether this counts as growing tones is disputed. The effect appears mostly at the start of a phrase, and one analysis of everyday conversation argues against the label.
 
-Consonants are not the only route to tone, and the route is not inevitable. Many languages have merged voiced and voiceless consonants without growing tones. Haudricourt's model has been revised too: some argue that what matters is the state of the whole larynx rather than single consonants. {.take}
+Consonants are not the only route to tone, and the route is not inevitable. Many languages have merged voiced and voiceless consonants without growing tones. Haudricourt's model has been revised too: some argue that what matters is the state of the whole larynx rather than single consonants. For how tones became the metre of Chinese verse, see [[how-poems-keep-time#ch2|What Is Iambic Pentameter?, chapter 2]]; for Tang poems after a tone was lost, see [[how-poems-keep-time#ch6|What Is Iambic Pentameter?, chapter 6]]. {.take}
 
 ## What is the difference between a language and a dialect? {#ch8}
 
@@ -418,7 +418,7 @@ In real life the line is seldom drawn by linguistics. In 1945 the Yiddish schola
 
 Most varieties of Chinese can be derived from the categories of Middle Chinese. The Min group, in and around Fujian, is the exception. It keeps distinctions that the medieval dictionaries had already lost, which suggests that it branched off earlier.
 
-The model's villages stand in a line and its words are unrelated to each other. Real understanding also depends on pronunciation, grammar and exposure, and it is often lopsided: A may follow B better than B follows A. For how many people still speak Chinese dialects or Welsh, see [[how-a-home-language-gets-lost#ch8|Can You Forget Your Native Language?, chapter 8]]. {.take}
+The model's villages stand in a line and its words are unrelated to each other. Real understanding also depends on pronunciation, grammar and exposure, and it is often lopsided: A may follow B better than B follows A. For how many people still speak Chinese dialects or Welsh, see [[how-a-home-language-gets-lost#ch8|Can You Forget Your Native Language?, chapter 8]]. Language catalogues have to draw this line somewhere; for how they do it, see [[how-many-languages-are-there#ch3|How Many Languages Are There?, chapter 3]]. {.take}
 
 ## Can words tell us when two languages split? {#ch9}
 

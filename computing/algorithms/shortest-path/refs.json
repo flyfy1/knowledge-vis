@@ -1,8 +1,23 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "shortest-path",
- "refs": [],
+ "refs": [
+  {
+   "from": "s1e",
+   "to": "what-caused-the-french-revolution",
+   "anchor": "ch7"
+  }
+ ],
  "backlinks": [
+  {
+   "from": "what-caused-the-french-revolution",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step1"
+    }
+   ]
+  },
   {
    "from": "the-best-under-constraints",
    "links": [

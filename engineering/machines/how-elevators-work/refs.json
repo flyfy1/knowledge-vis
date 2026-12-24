@@ -1,0 +1,166 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-elevators-work",
+ "refs": [
+  {
+   "from": "ch1.p4",
+   "to": "lever-pulley",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "lever-pulley",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "why-bridges-stand",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "mechanical-energy",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "how-gravity-bends-time",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "how-gravity-bends-time",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "newton-laws",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "materials-science",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "why-bridges-stand",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch9.p5",
+   "to": "poisson-process",
+   "anchor": null
+  },
+  {
+   "from": "ch9.p6",
+   "to": "how-sata-works",
+   "anchor": "ch5"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "how-sata-works",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-bridges-stand",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch8"
+    },
+    {
+     "from": "ch7",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "lever-pulley",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "newton-laws",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-gravity-bends-time",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "poisson-process",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch9"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "mechanical-energy",
+  "materials-science"
+ ],
+ "bindings": [
+  "ch2.e0",
+  "ch2.e1",
+  "ch3.flat",
+  "ch3.round",
+  "ch3.cut",
+  "ch3.empty",
+  "ch3.full",
+  "ch3.stop",
+  "ch4.one6",
+  "ch4.one10",
+  "ch5.dmin",
+  "ch5.dmax",
+  "ch5.gmin",
+  "ch5.gmax",
+  "ch5.vp",
+  "ch5.d",
+  "ch5.vpit",
+  "ch5.q",
+  "ch6.v",
+  "ch6.land",
+  "ch6.same",
+  "ch6.win",
+  "ch6.push",
+  "ch6.land2",
+  "ch8.bl",
+  "ch8.blw",
+  "ch8.max",
+  "ch8.n500",
+  "ch8.m500",
+  "ch8.n1000",
+  "ch8.m1000",
+  "ch9.run",
+  "ch9.stop",
+  "ch9.wa60",
+  "ch9.wg60",
+  "ch9.ja60",
+  "ch9.jg60",
+  "ch9.wa120",
+  "ch9.wg120"
+ ]
+}

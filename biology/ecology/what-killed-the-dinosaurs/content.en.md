@@ -175,7 +175,7 @@ drill: 2016 borehole
 wide: about 180 to 200 km
 :::
 
-Do the dates match? In 2013 both were dated again using argon. Impact and extinction lie within 32,000 years of each other, which means the method cannot tell them apart, at about 66.04 million years ago <span class="tag as">Abstract only</span>. ([[how-rocks-form#ch9|How we know the dinosaurs died out 66 million years ago]] explains how these clocks work.) In 2021 four laboratories found the same iridium layer in a core from the crater itself <span class="tag as">Abstract only</span>. Clay and crater were joined at last.
+Do the dates match? In 2013 both were dated again using argon. Impact and extinction lie within 32,000 years of each other, which means the method cannot tell them apart, at about 66.04 million years ago <span class="tag as">Abstract only</span>. ([[how-rocks-form#ch9|How we know the dinosaurs died out 66 million years ago]] explains how these clocks work.) In 2021 four laboratories found the same iridium layer in a core from the crater itself <span class="tag as">Abstract only</span>. Clay and crater were joined at last. For why dinosaur bones cannot be carbon dated, see [[how-carbon-dating-works#ch9|How Does Carbon Dating Work?, chapter 9]].
 
 What sort of rock was it? In 2024 measurements of ruthenium pointed to a carbonaceous asteroid from beyond the orbit of Jupiter, and not to a comet <span class="tag as">Abstract only</span>. In 2026 measurements of nickel narrowed it down to one class of carbonaceous meteorite, the CO chondrites, and a few unclassified ones <span class="tag as">Abstract only</span>. That it was an asteroid is now well supported. Which class it belonged to is a fresh result that other laboratories still have to repeat. (Where such rocks come from: [[how-the-solar-system-formed#ch9|the leftovers of the Solar System]].)
 
@@ -431,7 +431,7 @@ In 2010 a panel of 41 specialists reviewed twenty years of research and conclude
 
 This is the old question from chapter 2: fewer fossils, or fewer dinosaurs? In 2024 a team tested this kind of statistics and found that the answer depends heavily on what the model assumes at the start <span class="tag as">Abstract only</span>.
 
-A careful summary: without the impact there is no sign that dinosaurs would all have disappeared at that moment. The volcanoes are the background, and how much they added is not settled. {.take}
+A careful summary: without the impact there is no sign that dinosaurs would all have disappeared at that moment. The volcanoes are the background, and how much they added is not settled. For how one large eruption can cool the globe, see [[why-volcanoes-erupt#ch9|Why Do Volcanoes Erupt?, chapter 9]]. {.take}
 
 ## What were the five mass extinctions, and which was the worst? {#ch9}
 
@@ -455,7 +455,7 @@ k2: 2016
 axis: Genera lost (%)
 :::
 
-- **End-Ordovician, about 443 million years ago.** An ice age came and went, and sea level fell and rose with it. {#x1}
+- **End-Ordovician, about 443 million years ago.** An ice age came and went, and sea level fell and rose with it. For how often ice ages come, see [[what-causes-ice-ages#ch1|What Caused the Ice Ages?, chapter 1]]. {#x1}
 - **Late Devonian, about 360 to 370 million years ago.** Long drawn out. Cooling and seas short of oxygen both played a part; its causes are the least clear. In Figure 8 the gold and blue bars cover two different pulses, so their lengths cannot be compared directly. {#x2}
 - **End-Permian, 251.9 million years ago.** Vast eruptions in Siberia, at least about 3 million cubic kilometres of magma, some of it forced into layers with coal and salt, which baked and gave off huge amounts of gas. The seas grew hot, acid and short of oxygen. The main phase lasted only about 60,000 years (give or take 48,000) <span class="tag as">Abstract only</span>. A model of 2018 finds that warming and loss of oxygen can explain more than half of the losses at sea <span class="tag as">Abstract only</span>. {#x3}
 - **End-Triassic, about 201 million years ago.** Volcanoes along the split that became the Atlantic. It set the stage for the dinosaurs’ long rule <span class="tag as">Abstract only</span>. {#x4}

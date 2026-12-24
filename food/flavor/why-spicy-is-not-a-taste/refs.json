@@ -33,6 +33,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch8.limit",
+   "to": "what-the-columbian-exchange-changed",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch9.p2",
    "to": "how-we-know-what-causes-what",
    "anchor": "ch1"
@@ -96,6 +101,15 @@
     {
      "from": "ch1",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "what-the-columbian-exchange-changed",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch8"
     }
    ]
   }

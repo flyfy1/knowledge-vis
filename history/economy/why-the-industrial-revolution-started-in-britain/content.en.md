@@ -292,7 +292,7 @@ The criticism again falls in three places. First, the data of Chapter 2: most ne
 
 Philip Huang's notion of "involution" offers another reading: with limited land, Jiangnan households kept adding family labour, raising total output while output per working day fell. The path resembles what the Japanese historian Hayami Akira called an "industrious revolution": raising output with more labour rather than more capital and energy. In the language of Chapter 3, it is the most sensible choice at relative prices where labour is cheap and capital and energy are dear.
 
-The Jiangnan comparison shows that "why Britain" cannot be answered by looking at Britain alone. Several explanations meet here: Allen's prices (low wages and dear fuel in Jiangnan), Pomeranz's coal and land, and the institutionalists' emphasis on state support for overseas trade and sea lanes. They need not exclude each other, but how much weight each carries is still argued over. {.take}
+The Jiangnan comparison shows that "why Britain" cannot be answered by looking at Britain alone. Several explanations meet here: Allen's prices (low wages and dear fuel in Jiangnan), Pomeranz's coal and land, and the institutionalists' emphasis on state support for overseas trade and sea lanes. They need not exclude each other, but how much weight each carries is still argued over. For the people who were bought and sold in the Atlantic trade, see [[what-the-columbian-exchange-changed#ch6|What Was the Columbian Exchange?, chapter 6]]. {.take}
 
 ## The steam engine's efficiency was ground out step by step {#ch7}
 

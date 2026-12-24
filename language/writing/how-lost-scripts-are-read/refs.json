@@ -48,9 +48,19 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch8.limit",
+   "to": "how-many-languages-are-there",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch9.p6",
    "to": "overfitting",
    "anchor": "step1"
+  },
+  {
+   "from": "ch10.limit",
+   "to": "do-animals-have-language",
+   "anchor": "ch10"
   },
   {
    "from": "ch11.q4",
@@ -69,11 +79,38 @@
    ]
   },
   {
+   "from": "how-the-pyramids-were-built",
+   "links": [
+    {
+     "from": "ch4",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "how-languages-change",
    "links": [
     {
      "from": "ch3",
      "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-many-languages-are-there",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "do-animals-have-language",
+   "links": [
+    {
+     "from": "ch10",
+     "to": null
     }
    ]
   },

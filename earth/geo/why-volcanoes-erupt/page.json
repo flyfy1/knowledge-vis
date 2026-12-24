@@ -1,0 +1,133 @@
+{
+  "slug": "why-volcanoes-erupt",
+  "kind": "essay",
+  "category": "earth",
+  "subtopic": "geo",
+  "stage": "senior",
+  "status": "live",
+  "path": "earth/geo/why-volcanoes-erupt/",
+  "tags": [
+    { "zh": "火山", "en": "Volcanoes" },
+    { "zh": "岩浆", "en": "Magma" },
+    { "zh": "自然灾害", "en": "Natural hazards" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-24",
+  "category": "earth",
+  "subtopic": "geo",
+  "stage": "senior",
+  "path": "earth/geo/why-volcanoes-erupt/",
+  "tags": [
+    {
+      "zh": "火山",
+      "en": "Volcanoes"
+    },
+    {
+      "zh": "岩浆",
+      "en": "Magma"
+    },
+    {
+      "zh": "自然灾害",
+      "en": "Natural hazards"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "columns.js",
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；数值对照过公开来源，其中一部分只读到摘要，清单见 BRIEF.md；模型数字由页面代码算出并有测试钉住。同一天由另一个 Claude Code 会话独立评审并修改；还没有火山学家审过。",
+    "en": "Written by Claude Code (claude-opus-5-6). Numbers were checked against published sources, some of them only as abstracts, listed in BRIEF.md. Model numbers come from the page’s own code and are pinned by tests. Reviewed and corrected by a separate Claude Code session on the same day; no volcanologist has checked it."
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "dynamicKeys": {
+    "u": [
+      "pct",
+      "deg",
+      "m",
+      "km",
+      "mpa",
+      "ms",
+      "mmd",
+      "kgs",
+      "tkgs",
+      "pas",
+      "x",
+      "layer",
+      "km3"
+    ],
+    "ch2.say": [
+      "none",
+      "some",
+      "foam",
+      "top"
+    ],
+    "ch3.say": [
+      "thin",
+      "mid",
+      "thick",
+      "stiff",
+      "dry"
+    ],
+    "ch4.out": [
+      "flow",
+      "fountain",
+      "dome",
+      "puff",
+      "blast"
+    ],
+    "ch4.say": [
+      "flow",
+      "fountain",
+      "dome",
+      "puff",
+      "blast"
+    ],
+    "ch5": [
+      "soft",
+      "mid",
+      "hard"
+    ],
+    "ch5.say": [
+      "flat",
+      "mid",
+      "ash",
+      "steep",
+      "one"
+    ],
+    "ch6.say": [
+      "low",
+      "mid",
+      "top"
+    ],
+    "ch10.dv": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "ch10.say": [
+      "low",
+      "high",
+      "mid",
+      "steam"
+    ]
+  },
+  "urgent": ["ch11.a1", "ch11.a2"]
+}

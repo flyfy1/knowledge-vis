@@ -60,11 +60,29 @@
    ]
   },
   {
+   "from": "why-volcanoes-erupt",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "why-planes-fly",
    "links": [
     {
      "from": null,
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "why-ships-float",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
     }
    ]
   },

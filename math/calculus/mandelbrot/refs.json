@@ -2,7 +2,17 @@
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "mandelbrot",
  "refs": [],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-lightning-forms",
+   "links": [
+    {
+     "from": "ch2",
+     "to": null
+    }
+   ]
+  }
+ ],
  "related": [],
  "bindings": []
 }

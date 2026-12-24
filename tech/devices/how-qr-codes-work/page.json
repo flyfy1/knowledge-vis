@@ -1,0 +1,138 @@
+{
+  "slug": "how-qr-codes-work",
+  "kind": "essay",
+  "category": "tech",
+  "subtopic": "devices",
+  "stage": "senior",
+  "status": "live",
+  "path": "tech/devices/how-qr-codes-work/",
+  "tags": [
+    { "zh": "二维码", "en": "QR Codes" },
+    { "zh": "纠错码", "en": "Error Correction" },
+    { "zh": "条码", "en": "Barcodes" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-24",
+  "category": "tech",
+  "subtopic": "devices",
+  "stage": "senior",
+  "path": "tech/devices/how-qr-codes-work/",
+  "tags": [
+    {
+      "zh": "二维码",
+      "en": "QR Codes"
+    },
+    {
+      "zh": "纠错码",
+      "en": "Error Correction"
+    },
+    {
+      "zh": "条码",
+      "en": "Barcodes"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224b",
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；写作时对照了 ISO/IEC 18004 的 2006 年版和公开来源，清单见 BRIEF.md；生成二维码的代码为本页所写，用独立的生成程序和读码程序核对过。",
+    "en": "Written by Claude Code (claude-opus-5-6), checked while writing against the 2006 edition of ISO/IEC 18004 and public sources listed in BRIEF.md. The code that makes the QR codes was written for this page and checked with an independent generator and independent readers."
+  },
+  "dynamicKeys": {
+    "u": [
+      "pct",
+      "deg",
+      "sq",
+      "of",
+      "ver",
+      "none"
+    ],
+    "ch2.say": [
+      "off",
+      "none",
+      "pass",
+      "fail",
+      "trick"
+    ],
+    "ch3": [
+      "yes",
+      "no"
+    ],
+    "ch3.say": [
+      "zero",
+      "mend",
+      "fail"
+    ],
+    "ch4.mode": [
+      "num",
+      "alnum",
+      "byte"
+    ],
+    "ch4.say": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "ch5": [
+      "right",
+      "wrong"
+    ],
+    "ch5.res": [
+      "clean",
+      "check",
+      "fixed",
+      "stuck"
+    ],
+    "ch5.c": [
+      "clean",
+      "check",
+      "fixed"
+    ],
+    "ch5.say": [
+      "clean",
+      "check",
+      "fixed",
+      "stuck",
+      "fool"
+    ],
+    "ch7.res": [
+      "ok",
+      "corner",
+      "format",
+      "words"
+    ],
+    "ch7.say": [
+      "zero",
+      "ok",
+      "corner",
+      "format",
+      "words"
+    ],
+    "ch8.say": [
+      "best",
+      "more",
+      "less",
+      "even"
+    ]
+  }
+}

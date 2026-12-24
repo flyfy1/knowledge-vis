@@ -273,7 +273,7 @@ The default settings copy Greece's structure, with the new bonds simplified to a
 
 The three examples share a common feature: each defaulted on money that the country itself could not print. That is also what "a country going bankrupt" really looks like: no auction, no closing of doors, only a forced renegotiation of the price, and the hardship ordinary people endured in the years before and during the talks.
 
-The model covers one bond and one discount rate. It ignores the GDP-linked warrants in the Greek exchange, the different coupons and step-ups on the various new bonds, and the loss of output that a default itself causes to the country; research on that last point reaches very different conclusions. {.take}
+The model covers one bond and one discount rate. It ignores the GDP-linked warrants in the Greek exchange, the different coupons and step-ups on the various new bonds, and the loss of output that a default itself causes to the country; research on that last point reaches very different conclusions. For a king weighed down by interest before 1789, see [[what-caused-the-french-revolution#ch2|What Caused the French Revolution?, chapter 2]]. {.take}
 
 ## Pensions: one multiplication {#ch6}
 

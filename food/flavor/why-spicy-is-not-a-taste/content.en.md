@@ -392,7 +392,7 @@ Where they landed isn't settled either. Cao Yu, Yu Weijie and others say they ca
 
 So in the *mala* that now seems ancient, the tingle is old and the burn is young. Some scholars add that a dish doesn't need ancient ingredients to be the real thing.
 
-I haven't seen the gazetteer itself; the line comes from scholars who quote it, and how much the salt shortage explains is still discussed. Some scholars also name the damp, sunless climate of the southwest as a reason, but I found no data that test the idea. {.take}
+I haven't seen the gazetteer itself; the line comes from scholars who quote it, and how much the salt shortage explains is still discussed. Some scholars also name the damp, sunless climate of the southwest as a reason, but I found no data that test the idea. For the other crops that left the Americas along with chillies, see [[what-the-columbian-exchange-changed#ch2|What Was the Columbian Exchange?, chapter 2]]. {.take}
 
 ## Is spicy food bad for you, or good? {#ch9}
 

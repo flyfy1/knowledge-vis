@@ -498,7 +498,7 @@ The other direction is **error correction**. Wires pick up interference, flash c
 
 Then one last layer: bits finally have to become a physical signal. A network cable does not simply carry "high voltage for 1, low for 0"; it uses several voltage levels with clocking and coding rules to send several bits at a time, and one cell of flash memory may hold 3 or 4 bits as different amounts of charge. All of that belongs to the next rung, starting from [[how-much-a-wire-can-carry]] and the next essay in this series, on transistors.
 
-This chapter has no model; it only puts the uncompressed sizes back into the real world. Compression ratios vary widely with content, and "about a tenth" is only the rough order for phone photos, not a fixed ratio. {.take}
+This chapter has no model; it only puts the uncompressed sizes back into the real world. Compression ratios vary widely with content, and "about a tenth" is only the rough order for phone photos, not a fixed ratio. For how a QR code finds its own mistakes, see [[how-qr-codes-work#ch5|How Do QR Codes Work?, chapter 5]]. {.take}
 
 ## The frontier: encoding is still changing (December 2026) {#ch10}
 

@@ -44,7 +44,7 @@ const STR = {
     h1t: "第二定律：为什么相等时间扫过相等面积？",
     nav1: "面积",
     k1: "面积",
-    s1e: "把一圈的时间平均切成 12 段，看每段里行星走了多远、连线扫过多大面积。开普勒第二定律说：这条连线在相等时间里扫过<strong>相等面积</strong>。原因是引力始终指向恒星，没有横向的拉力，改变不了行星的角动量（质量 × 距离 × 横向速度），这叫<strong>角动量守恒</strong>：距离变小，横向速度就相应变大。单位时间扫过的面积正好等于角动量的一半除以行星质量，所以它是常数。本页按<strong>开普勒方程</strong> M = E − e·sin E 由时间求位置（它就是第二定律写成的式子）：M 是平均近点角 = 2π × 已过时间 ÷ 周期，E 是<a href=\"#step0\">椭圆图</a>里点 P 的参数角。阴影面积则另外用多边形逐块实测。同样是角动量守恒，让一团气体塌成了扁盘，见<a href=\"../how-the-solar-system-formed/#ch2\">《太阳系是怎么形成的》第 2 章</a>。",
+    s1e: "把一圈的时间平均切成 12 段，看每段里行星走了多远、连线扫过多大面积。开普勒第二定律说：这条连线在相等时间里扫过<strong>相等面积</strong>。原因是引力始终指向恒星，没有横向的拉力，改变不了行星的角动量（质量 × 距离 × 横向速度），这叫<strong>角动量守恒</strong>：距离变小，横向速度就相应变大。单位时间扫过的面积正好等于角动量的一半除以行星质量，所以它是常数。本页按<strong>开普勒方程</strong> M = E − e·sin E 由时间求位置（它就是第二定律写成的式子）：M 是平均近点角 = 2π × 已过时间 ÷ 周期，E 是<a href=\"#step0\">椭圆图</a>里点 P 的参数角。阴影面积则另外用多边形逐块实测。同样是角动量守恒，让一团气体塌成了扁盘，见<a href=\"../how-the-solar-system-formed/#ch2\">《太阳系是怎么形成的》第 2 章</a>。这条规则放到陀螺和滑冰上，见<a href=\"../../../physics/mechanics/why-things-keep-spinning/#ch1\">《转起来的东西为什么停不下来》第 1 章</a>。",
     c1: "每段时间相同：1/12 周期",
     s1lgSlice: "扫过的扇形（两色交替）",
     s1lgDot: "每 1/12 周期的位置",
@@ -183,10 +183,12 @@ const STR = {
     "site.bl.1": "<a href=\"../how-the-solar-system-formed/\">太阳系是怎么形成的：从一团气体到八颗行星</a>：<a href=\"../how-the-solar-system-formed/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../how-the-solar-system-formed/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../how-the-solar-system-formed/#ch10\">该文第 10 章</a> → <a href=\"#step5\">本页第 5 步</a>",
     "site.bl.2": "<a href=\"../what-dark-matter-is/\">暗物质是什么，和暗能量有什么区别</a>：<a href=\"../what-dark-matter-is/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.3": "<a href=\"../what-is-a-black-hole/\">黑洞到底是什么</a>：<a href=\"../what-is-a-black-hole/#ch10\">该文第 10 章</a>",
-    "site.bl.4": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">火箭原理：在太空怎么加速，为什么要分级</a>：<a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.5": "<a href=\"../../../math/geometry/conic-sections/\">圆锥曲线：椭圆、抛物线、双曲线的定义、方程与离心率</a>：<a href=\"../../../math/geometry/conic-sections/#step8\">该课第 8 步</a>",
-    "site.bl.6": "<a href=\"../../../physics/modern/how-gravity-bends-time/\">广义相对论：质量怎么让时间变慢、让空间弯曲</a>：<a href=\"../../../physics/modern/how-gravity-bends-time/#ch9\">该文第 9 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.7": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch1\">该文第 1 章</a>"
+    "site.bl.4": "<a href=\"../../climate/what-causes-ice-ages/\">冰河时期是怎么来的：米兰科维奇循环</a>：<a href=\"../../climate/what-causes-ice-ages/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.5": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">火箭原理：在太空怎么加速，为什么要分级</a>：<a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.6": "<a href=\"../../../math/geometry/conic-sections/\">圆锥曲线：椭圆、抛物线、双曲线的定义、方程与离心率</a>：<a href=\"../../../math/geometry/conic-sections/#step8\">该课第 8 步</a>",
+    "site.bl.7": "<a href=\"../../../physics/mechanics/why-things-keep-spinning/\">转动惯量、力矩和角动量：转起来的东西为什么停不下来</a>：<a href=\"../../../physics/mechanics/why-things-keep-spinning/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.8": "<a href=\"../../../physics/modern/how-gravity-bends-time/\">广义相对论：质量怎么让时间变慢、让空间弯曲</a>：<a href=\"../../../physics/modern/how-gravity-bends-time/#ch9\">该文第 9 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.9": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch1\">该文第 1 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -231,7 +233,7 @@ const STR = {
     h1t: "Second law: why equal areas in equal times?",
     nav1: "Areas",
     k1: "Areas",
-    s1e: "Cut one lap into 12 equal stretches of time, and see how far the planet moves in each and how much area the star–planet line sweeps. Kepler’s second law says the line sweeps <strong>equal areas in equal times</strong>. The reason: gravity always points straight at the star, so it has no sideways pull that could change the planet’s angular momentum (mass × distance × sideways speed). This is called <strong>conservation of angular momentum</strong>: when the distance shrinks, the sideways speed grows to match. The area swept per unit time is exactly half the angular momentum divided by the planet’s mass, so it stays constant. The page finds the position at each time from <strong>Kepler’s equation</strong> M = E − e·sin E (the second law written as a formula): M, the mean anomaly, is 2π × time elapsed ÷ period, and E is the parameter angle of P in the <a href=\"#step0\">ellipse plot</a>. The shaded areas are then measured separately, polygon by polygon. The same conservation of angular momentum made a cloud of gas collapse into a flat disc; see <a href=\"../how-the-solar-system-formed/#ch2\">How Did the Solar System Form?, chapter 2</a>.",
+    s1e: "Cut one lap into 12 equal stretches of time, and see how far the planet moves in each and how much area the star–planet line sweeps. Kepler’s second law says the line sweeps <strong>equal areas in equal times</strong>. The reason: gravity always points straight at the star, so it has no sideways pull that could change the planet’s angular momentum (mass × distance × sideways speed). This is called <strong>conservation of angular momentum</strong>: when the distance shrinks, the sideways speed grows to match. The area swept per unit time is exactly half the angular momentum divided by the planet’s mass, so it stays constant. The page finds the position at each time from <strong>Kepler’s equation</strong> M = E − e·sin E (the second law written as a formula): M, the mean anomaly, is 2π × time elapsed ÷ period, and E is the parameter angle of P in the <a href=\"#step0\">ellipse plot</a>. The shaded areas are then measured separately, polygon by polygon. The same conservation of angular momentum made a cloud of gas collapse into a flat disc; see <a href=\"../how-the-solar-system-formed/#ch2\">How Did the Solar System Form?, chapter 2</a>. For the same rule in spinning tops and skaters, see <a href=\"../../../physics/mechanics/why-things-keep-spinning/#ch1\">Torque, Moment of Inertia and Angular Momentum, chapter 1</a>.",
     c1: "Every slice takes the same time: 1/12 of a period",
     s1lgSlice: "Swept sector (alternating colours)",
     s1lgDot: "Position every 1/12 period",
@@ -370,10 +372,12 @@ const STR = {
     "site.bl.1": "<a href=\"../how-the-solar-system-formed/\">How Did the Solar System Form? From Gas Cloud to Planets</a>: <a href=\"../how-the-solar-system-formed/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../how-the-solar-system-formed/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../how-the-solar-system-formed/#ch10\">its chapter 10</a> → <a href=\"#step5\">this page step 5</a>",
     "site.bl.2": "<a href=\"../what-dark-matter-is/\">What Is Dark Matter? Dark Matter vs Dark Energy</a>: <a href=\"../what-dark-matter-is/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.3": "<a href=\"../what-is-a-black-hole/\">What Is a Black Hole, Really?</a>: <a href=\"../what-is-a-black-hole/#ch10\">its chapter 10</a>",
-    "site.bl.4": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit</a>: <a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.5": "<a href=\"../../../math/geometry/conic-sections/\">Conic Sections: Ellipse, Parabola, Hyperbola, Equations</a>: <a href=\"../../../math/geometry/conic-sections/#step8\">its step 8</a>",
-    "site.bl.6": "<a href=\"../../../physics/modern/how-gravity-bends-time/\">General Relativity Explained: How Mass Bends Space and Time</a>: <a href=\"../../../physics/modern/how-gravity-bends-time/#ch9\">its chapter 9</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.7": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch1\">its chapter 1</a>"
+    "site.bl.4": "<a href=\"../../climate/what-causes-ice-ages/\">What Caused the Ice Ages? Milankovitch Cycles Explained</a>: <a href=\"../../climate/what-causes-ice-ages/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.5": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit</a>: <a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.6": "<a href=\"../../../math/geometry/conic-sections/\">Conic Sections: Ellipse, Parabola, Hyperbola, Equations</a>: <a href=\"../../../math/geometry/conic-sections/#step8\">its step 8</a>",
+    "site.bl.7": "<a href=\"../../../physics/mechanics/why-things-keep-spinning/\">Torque, Moment of Inertia and Angular Momentum Explained</a>: <a href=\"../../../physics/mechanics/why-things-keep-spinning/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.8": "<a href=\"../../../physics/modern/how-gravity-bends-time/\">General Relativity Explained: How Mass Bends Space and Time</a>: <a href=\"../../../physics/modern/how-gravity-bends-time/#ch9\">its chapter 9</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.9": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch1\">its chapter 1</a>"
   }
 };
 let currentLang = 'en';

@@ -13,28 +13,38 @@ Snell relation & total internal reflection
 Sound Is a Wave
 Velocity–time graphs
 Apparent motion and flicker fusion
+Closed timelike curves: paths into your own past
 Three cones, three numbers: trichromacy and colour blindness
 The Doppler effect
 The equivalence principle
 The exposure triangle: trading aperture, shutter and ISO in stops
 Harmonics and timbre
+How a body turns string vibration into sound
 Superposition & interference
+Moment of inertia
 Net force & Newton’s second law
 Newton’s Laws of Motion
 Harmonic motion
 Projection onto a picture plane: one window, one eye
 Projectiles & Circular Motion
+The entangled state
 Rhythm, beat, metre and time signatures
 Seismic Waves Probing the Earth’s Core
 Skylight is sunlight scattered by air
 Standing waves · nodes and antinodes
+Tessellation and the 360° condition
 Viscosity and shear stress
 Work & energy changes
+Conservation of angular momentum
 Depth of field: how small a disc counts as sharp
 Bernoulli's principle and its conditions
 The chromaticity diagram and colour spaces: why magenta is not in the rainbow
+The chronology protection conjecture
 Continuity editing and types of cuts
 Free fall as the path of most own time
+Hidden variables: the note each particle might carry
+Pentagons that tile: 15 families
+Plucked strings and the Karplus–Strong loop
 Rayleigh's 1/λ⁴ law
 Simple ratios share harmonics
 Syncopation and groove
@@ -42,39 +52,62 @@ Vanishing points and the horizon: why parallel lines meet
 Additive and subtractive mixing: lights add up, inks multiply down
 The 180-degree rule
 Beats and roughness
+Bell’s theorem
+The grandfather paradox
 Poiseuille's law: flow and the fourth power of radius
 One-, two- and three-point perspective: one projection
+How a piano makes sound
 Polyrhythm
 Shutter speed and motion blur
 The skylight spectrum peaks in the ultraviolet
 Curved spacetime
+Torque = moment of inertia × angular acceleration
+The 17 wallpaper groups
+Bell tests and their loopholes
+The crystallographic restriction
 Device gamuts: sRGB, P3, Rec. 2020 and the RGB-to-XYZ matrix
 The dissonance curve
 Edit blindness and change blindness
 Einstein’s field equation
+How a flute makes sound
 ISO is gain, not sensitivity
 Handscrolls and parallel projection: no single viewpoint
 Reynolds number: laminar or turbulent
+Rolling without slipping: ring against disc
+Self-consistent histories and fixed points
 Swing ratio and microtiming
 Why the sky isn't violet: the eye's three cones
 Bayer filter, demosaicing and white balance
 Distance, not focal length, sets perspective: the dolly zoom
+Deutsch’s rule: time loops with parallel worlds
+What Bell’s theorem leaves open
 Gamma and perceived lightness: why mid-grey reflects only 18 percent
+Why a spinning top does not fall: precession
 The two halves of light bending
 Montage and the Kuleshov effect
+Open and closed pipes
+Penrose tilings
 Tapping in time: prediction and error correction
 Why sunsets are red: air mass
 Timbre decides which intervals are smooth
 Kármán vortex street and Strouhal number
 Average shot length
+The bootstrap paradox
 Boundary layer and drag
 Colour temperature and colour constancy: why one dress has two colours
 Computational photography: merged bursts and synthetic blur
+How a drumhead vibrates
+Using entanglement: keys and teleportation
 Mercury’s extra 43 arcseconds
 How traditions count beats
 Pythagorean tuning and the comma
+Quasicrystals and girih patterns
 Size constancy, perspective illusions and anamorphosis
 Deepest blue overhead, white at the horizon
+Turning with zero angular momentum: cats and reaction wheels
+The hat: an aperiodic monotile
+The attack and recognising instruments
+The entanglement frontier (2026)
 Open questions about film editing
 The limits of general relativity (2026)
 Mie scattering: why clouds are white
@@ -82,11 +115,15 @@ When is a photo still a record: rules and the frontier (2026)
 From pictures back to three dimensions: the frontier (2026)
 Pigment and structural colour: absorption or interference
 Open questions about rhythm, and how to count a song
+The frontier of rotation: why pulsars glitch
+The time travel frontier (2026)
 Frontier: turbulence and the Navier–Stokes problem
 Why twelve notes to the octave
 The colour frontier: quantum dots, gene therapy for colour vision and a new colour
 Equal temperament and just intonation
+Frontier: building instruments by algorithm
 The Martian sky: butterscotch by day, blue at sunset
+Frontier: open tiling questions (December 2026)
 Consonance preference and culture
 Multiple scattering and ozone: what the simple model misses
 The double-slit experiment

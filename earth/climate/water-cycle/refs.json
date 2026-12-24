@@ -13,6 +13,11 @@
    "anchor": "step3"
   },
   {
+   "from": "s2e",
+   "to": "why-chocolate-turns-white",
+   "anchor": "ch11"
+  },
+  {
    "from": "s4e",
    "to": "how-tap-water-reaches-you",
    "anchor": "ch1"
@@ -39,6 +44,15 @@
    ]
   },
   {
+   "from": "how-lightning-forms",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "how-weather-is-forecast",
    "links": [
     {
@@ -53,6 +67,15 @@
     {
      "from": "ch4",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "why-chocolate-turns-white",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "step1"
     }
    ]
   },

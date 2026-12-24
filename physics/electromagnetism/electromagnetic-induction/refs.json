@@ -11,6 +11,11 @@
    "from": "s2e",
    "to": "how-an-engine-moves-a-car",
    "anchor": "ch7"
+  },
+  {
+   "from": "s2e",
+   "to": "how-trains-stay-on-track",
+   "anchor": "ch9"
   }
  ],
  "backlinks": [
@@ -29,6 +34,15 @@
     {
      "from": "ch1",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-trains-stay-on-track",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "step2"
     }
    ]
   },

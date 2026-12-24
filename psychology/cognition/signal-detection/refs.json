@@ -31,6 +31,11 @@
    "from": "s3e",
    "to": "how-courts-decide",
    "anchor": "ch3"
+  },
+  {
+   "from": "s5hint",
+   "to": "do-animals-have-language",
+   "anchor": "ch4"
   }
  ],
  "backlinks": [
@@ -107,6 +112,15 @@
    ]
   },
   {
+   "from": "do-animals-have-language",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step5"
+    }
+   ]
+  },
+  {
    "from": "what-consciousness-is",
    "links": [
     {
@@ -165,6 +179,15 @@
     {
      "from": "ch2",
      "to": "step5"
+    }
+   ]
+  },
+  {
+   "from": "how-radar-works",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step3"
     }
    ]
   },

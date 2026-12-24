@@ -12,9 +12,11 @@ Particles & States · Temperature Is How Wildly They Move
 The pH scale
 Buffer solutions & buffer capacity
 Capsaicin and TRPV1: a false heat alarm
+The six crystal forms of cocoa butter
 Extraction yield and strength: the two numbers of a cup
 Reaction rates & collision theory
 Twice as thick, four times as long: the diffusion time L²/α
+How emulsions break: creaming, clumping, merging
 Chemical equilibrium · dynamic balance and Le Chatelier
 Gluten: the net that holds the gas
 Maillard vs caramelisation: two browning routes
@@ -23,16 +25,20 @@ Protein has to be cut into amino acids before you taste it
 Soy sauce in three stages: koji, moromi, heating
 Weak-acid equilibrium · Ka
 Dough hydration and baker's percentage
+Tempering chocolate
 Fast rinse, slow diffusion: how coffee dissolves
 Endopeptidases and exopeptidases working together
 Glass transition and crystals in plastics
+The cost of oil in water: entropy when small, energy when large
 Koji: growing a batch of enzymes
 Eggs and meat: the temperatures at which proteins set
 The tingle of Sichuan pepper
 The 100 °C water wall: dry first, brown second
 pH and baking soda: freeing reactive amines
 Collagen into gelatin: why a braise takes hours
+Droplet surface area and interfacial tension
 Channelling in espresso
+Fat bloom: cocoa butter that set again at the surface
 The recycling numbers on plastic
 The Scoville scale
 Why soy sauce uses wheat
@@ -41,12 +47,16 @@ How yeast makes dough rise
 The aroma window: why too much heat burns aroma
 Burn grows with the log of the dose
 Still cooking off the heat: carry-over and resting
+Emulsifiers: the film around a drop
 The relay in brine: lactic bacteria then yeast
 How long plastic lasts, and where 450 years comes from
 Salt, water activity and what can grow
 The six types of tea, by deciding step
 Sourdough: the balance of yeast and lactic bacteria
+Sugar bloom and the dew point: why to warm chocolate before unwrapping
 Building tolerance to spicy food
+Why water makes chocolate seize
+Why mayonnaise splits, and how to fix it
 Microplastics: how they are measured and whether they do harm
 Odour activity value: what you smell is not what is most abundant
 Oven spring
@@ -57,14 +67,17 @@ Killing bacteria is temperature times time: D and z values
 The frontier of browning science: asparaginase, PEF and vision control
 Caffeine: how much is in a cup and how long it stays
 Century egg: alkali soaking into an egg
+Chocolate without tempering: the frontier
 The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers
 Recycling losses and downcycling
+Soap and micelles
 Where soy sauce aroma comes from
 Spicy food and health: what the evidence shows
 Starch gelatinisation, crumb setting and staling
 Amino-acid nitrogen: the number on the bottle
 Open questions in bread science
 Open questions about coffee and tea
+Open questions about oil and water
 Do fermented foods work by the same principle?
 The frontier of plastics: biodegradable plastics and enzyme recycling (2026)
 Spiciness: open questions

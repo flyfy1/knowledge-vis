@@ -1,14 +1,75 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "lever-pulley",
- "refs": [],
+ "refs": [
+  {
+   "from": "s0hint",
+   "to": "why-things-keep-spinning",
+   "anchor": "ch4"
+  },
+  {
+   "from": "s2e",
+   "to": "how-the-pyramids-were-built",
+   "anchor": "ch6"
+  },
+  {
+   "from": "s2hint",
+   "to": "why-bicycles-stay-upright",
+   "anchor": "ch7"
+  },
+  {
+   "from": "s3hint",
+   "to": "how-elevators-work",
+   "anchor": "ch2"
+  }
+ ],
  "backlinks": [
+  {
+   "from": "how-elevators-work",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step4"
+    },
+    {
+     "from": "ch2",
+     "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "why-bicycles-stay-upright",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "why-ships-float",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step1"
+    }
+   ]
+  },
   {
    "from": "why-bridges-stand",
    "links": [
     {
      "from": "ch2",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-the-pyramids-were-built",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step2"
     }
    ]
   },
@@ -36,6 +97,15 @@
     {
      "from": "step5",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "why-things-keep-spinning",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step0"
     }
    ]
   },

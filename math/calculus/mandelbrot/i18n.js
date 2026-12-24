@@ -108,7 +108,9 @@ const STR = {
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "数学基础",
-    "site.crumb.sub": "微积分与分析"
+    "site.crumb.sub": "微积分与分析",
+    "site.bl.title": "被这些页面引用",
+    "site.bl.1": "<a href=\"../../../earth/climate/how-lightning-forms/\">闪电是怎么形成的？雷声又是怎么来的</a>：<a href=\"../../../earth/climate/how-lightning-forms/#ch2\">该文第 2 章</a>"
   },
   en: {
     docTitle: "The Mandelbrot Set · Zoom Forever",
@@ -210,7 +212,9 @@ const STR = {
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Mathematical Foundations",
-    "site.crumb.sub": "Calculus & Analysis"
+    "site.crumb.sub": "Calculus & Analysis",
+    "site.bl.title": "Linked from",
+    "site.bl.1": "<a href=\"../../../earth/climate/how-lightning-forms/\">How Does Lightning Form, and What Causes Thunder?</a>: <a href=\"../../../earth/climate/how-lightning-forms/#ch2\">its chapter 2</a>"
   }
 };
 

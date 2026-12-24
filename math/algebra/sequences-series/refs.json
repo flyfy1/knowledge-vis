@@ -3,6 +3,11 @@
  "page": "sequences-series",
  "refs": [
   {
+   "from": "s3e",
+   "to": "why-achilles-catches-the-tortoise",
+   "anchor": "ch2"
+  },
+  {
    "from": "s5e",
    "to": "is-the-golden-ratio-real",
    "anchor": "ch3"
@@ -54,6 +59,15 @@
     {
      "from": "ch3",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-achilles-catches-the-tortoise",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step3"
     }
    ]
   }

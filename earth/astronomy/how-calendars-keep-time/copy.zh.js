@@ -335,7 +335,7 @@ window.ESSAY_COPY.zh = {
   "ch8.tb.l": "黄经",
   "ch8.tb.d": "日期",
   "ch8.p5": "节气起源于黄河流域，名字描写的也是那里的天气和农事。2016 年，它列入联合国教科文组织的人类非物质文化遗产代表作名录。在广州，“大雪”那天通常看不到雪；到了南半球，“冬至”正是白天最长的时候。节气标的是太阳的位置，不是当地的天气预报。",
-  "ch8.limit": "1645 年以前，历书把一年的时间平均分成 24 份，叫<strong>平气</strong>，每份都是 15.2 天左右。1645 年的《时宪历》改用太阳真实的位置，叫<strong>定气</strong>，就是上面模型里的样子。读更早的史书时，节气日期最多会和今天的算法差两天多。",
+  "ch8.limit": "1645 年以前，历书把一年的时间平均分成 24 份，叫<strong>平气</strong>，每份都是 15.2 天左右。1645 年的《时宪历》改用太阳真实的位置，叫<strong>定气</strong>，就是上面模型里的样子。读更早的史书时，节气日期最多会和今天的算法差两天多。地轴的方向也在慢慢转，见<a href=\"../../climate/what-causes-ice-ages/#ch3\">《冰河时期是怎么来的》第 3 章</a>。",
   "ch9.title": "为什么有闰月？闰几月是怎么定的",
   "toc.ch9": "为什么有闰月？",
   "ch9.law": "从这个冬至所在的月数起，数到下一个冬至所在的月之前。如果有 13 个月，其中就有一个闰月：第一个没有中气的月。",
@@ -463,7 +463,9 @@ window.ESSAY_COPY.zh = {
   "site.bl.3": "<a href=\"../moon-phases/\">月相变化图解：八种月相的名称、顺序、时间和成因</a>：<a href=\"../moon-phases/#step2\">该课第 2 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.4": "<a href=\"../seasons-orbit/\">地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度</a>：<a href=\"../seasons-orbit/#step1\">该课第 1 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.5": "<a href=\"../what-causes-tides/\">潮汐是怎么形成的，为什么一天涨两次</a>：<a href=\"../what-causes-tides/#ch4\">该文第 4 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
-  "site.bl.6": "<a href=\"../../../society/religion/how-religions-spread/\">世界主要宗教是怎么传开的，各有多少人</a>：<a href=\"../../../society/religion/how-religions-spread/#ch11\">该文第 11 章</a> → <a href=\"#ch4\">本页第 4 章</a>、<a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.6": "<a href=\"../../climate/what-causes-ice-ages/\">冰河时期是怎么来的：米兰科维奇循环</a>：<a href=\"../../climate/what-causes-ice-ages/#ch3\">该文第 3 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.7": "<a href=\"../../../physics/mechanics/why-things-keep-spinning/\">转动惯量、力矩和角动量：转起来的东西为什么停不下来</a>：<a href=\"../../../physics/mechanics/why-things-keep-spinning/#ch7\">该文第 7 章</a> → <a href=\"#ch8\">本页第 8 章</a>；<a href=\"../../../physics/mechanics/why-things-keep-spinning/#ch10\">该文第 10 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
+  "site.bl.8": "<a href=\"../../../society/religion/how-religions-spread/\">世界主要宗教是怎么传开的，各有多少人</a>：<a href=\"../../../society/religion/how-religions-spread/#ch11\">该文第 11 章</a> → <a href=\"#ch4\">本页第 4 章</a>、<a href=\"#ch5\">本页第 5 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../kepler-orbits/\">开普勒三定律：椭圆轨道、面积、周期公式与算例</a>"
 };

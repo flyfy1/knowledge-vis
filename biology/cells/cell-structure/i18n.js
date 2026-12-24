@@ -24,7 +24,7 @@ const STR = {
     s1t: "谁管进出？谁保存指令？",
     nav1: "1 边界与指挥",
     s1k: "第 1 步 · 边界与指挥中心",
-    s1e: "这一步要回答：细胞怎样把“里面”和“外面”分开，又怎样保存遗传信息？点击图中结构或下方按钮。<strong>细胞膜</strong>是选择性进出的边界；<strong>细胞核</strong>保存遗传信息并协调活动。其余结构会变暗，帮助你只看当前问题。",
+    s1e: "这一步要回答：细胞怎样把“里面”和“外面”分开，又怎样保存遗传信息？点击图中结构或下方按钮。<strong>细胞膜</strong>是选择性进出的边界；<strong>细胞核</strong>保存遗传信息并协调活动。其余结构会变暗，帮助你只看当前问题。一个细胞怎样把这些信息平分给两个细胞，见<a href=\"../how-cells-divide/#ch3\">《有丝分裂的过程》第 3 章</a>。",
     s1Svg: "动物细胞示意剖面：细胞膜与细胞核",
     selectStructure: "点选结构",
     membrane: "细胞膜",
@@ -37,7 +37,7 @@ const STR = {
     s2t: "细胞器各有工位，合作才让细胞运转",
     nav2: "2 工位巡游",
     s2k: "第 2 步 · 工位巡游",
-    s2e: "这一步要回答：不同结构分别做什么？逐个点亮线粒体、叶绿体、液泡和细胞质；已点亮的会保留颜色，累计计数。<strong>细胞器</strong>就是细胞里的专门结构；细胞质是这些工位所在的内部环境。",
+    s2e: "这一步要回答：不同结构分别做什么？逐个点亮线粒体、叶绿体、液泡和细胞质；已点亮的会保留颜色，累计计数。<strong>细胞器</strong>就是细胞里的专门结构；细胞质是这些工位所在的内部环境。线粒体里那台会转的小机器，见<a href=\"../how-cells-make-energy/#ch6\">《细胞呼吸》第 6 章</a>。",
     s2Svg: "植物细胞示意剖面：点亮的细胞器会高亮",
     tapHint: "点击一个结构，看它的职责；已点亮的结构会留下。",
     organelleCount: "已点亮 {n}/{total}",
@@ -104,9 +104,11 @@ const STR = {
     "site.bl.1": "<a href=\"../../body/blood-circulation/\">血液循环</a>：<a href=\"../../body/blood-circulation/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.2": "<a href=\"../dna-replication/\">DNA 复制与翻译 · 拉链、抄写和流水线</a>：<a href=\"../dna-replication/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.3": "<a href=\"../how-bacteria-beat-antibiotics/\">细菌耐药性是怎么产生的</a>：<a href=\"../how-bacteria-beat-antibiotics/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.4": "<a href=\"../meiosis/\">减数分裂：过程图解、各时期特点、与有丝分裂的区别</a>：<a href=\"../meiosis/#step4\">该课第 4 步</a>",
-    "site.bl.5": "<a href=\"../membrane-transport/\">物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用</a>：<a href=\"../membrane-transport/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.6": "<a href=\"../photosynthesis/\">光合作用 · 用光开工的糖厂</a>：<a href=\"../photosynthesis/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.4": "<a href=\"../how-cells-divide/\">细胞是怎么分裂的</a>：<a href=\"../how-cells-divide/#ch7\">该文第 7 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.5": "<a href=\"../how-cells-make-energy/\">细胞呼吸：食物是怎么变成 ATP 的</a>：<a href=\"../how-cells-make-energy/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.6": "<a href=\"../meiosis/\">减数分裂：过程图解、各时期特点、与有丝分裂的区别</a>：<a href=\"../meiosis/#step4\">该课第 4 步</a>",
+    "site.bl.7": "<a href=\"../membrane-transport/\">物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用</a>：<a href=\"../membrane-transport/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.8": "<a href=\"../photosynthesis/\">光合作用 · 用光开工的糖厂</a>：<a href=\"../photosynthesis/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     docTitle: "The Cell · Life's Smallest Workshop",
@@ -132,7 +134,7 @@ const STR = {
     s1t: "What controls entry? Where are the instructions?",
     nav1: "1 Border & command",
     s1k: "STEP 1 · BORDER & COMMAND",
-    s1e: "This step answers: how does a cell separate inside from outside, and where does it keep genetic information? Click a structure in the diagram or a button below. The <strong>cell membrane</strong> is the selective border; the <strong>nucleus</strong> stores genetic information and coordinates activity. The others dim so the current question stays visible.",
+    s1e: "This step answers: how does a cell separate inside from outside, and where does it keep genetic information? Click a structure in the diagram or a button below. The <strong>cell membrane</strong> is the selective border; the <strong>nucleus</strong> stores genetic information and coordinates activity. The others dim so the current question stays visible. For how one cell shares this information equally between two, see <a href=\"../how-cells-divide/#ch3\">What Is Mitosis?, chapter 3</a>.",
     s1Svg: "Animal cell cross-section: membrane and nucleus",
     selectStructure: "Choose a structure",
     membrane: "Cell membrane",
@@ -145,7 +147,7 @@ const STR = {
     s2t: "Each organelle has a job; cooperation keeps the cell running",
     nav2: "2 Workstations",
     s2k: "STEP 2 · WORKSTATIONS",
-    s2e: "This step answers: what does each structure do? Light up the mitochondrion, chloroplast, vacuole, and cytoplasm one by one; lit structures stay visible and the count accumulates. An <strong>organelle</strong> is a specialised structure inside a cell; cytoplasm is the internal setting where many activities happen.",
+    s2e: "This step answers: what does each structure do? Light up the mitochondrion, chloroplast, vacuole, and cytoplasm one by one; lit structures stay visible and the count accumulates. An <strong>organelle</strong> is a specialised structure inside a cell; cytoplasm is the internal setting where many activities happen. For the tiny machine that spins inside mitochondria, see <a href=\"../how-cells-make-energy/#ch6\">Cellular Respiration Explained, chapter 6</a>.",
     s2Svg: "Plant cell cross-section: lit organelles are highlighted",
     tapHint: "Click a structure to see its job; lit structures stay lit.",
     organelleCount: "Lit {n}/{total}",
@@ -212,9 +214,11 @@ const STR = {
     "site.bl.1": "<a href=\"../../body/blood-circulation/\">Blood Circulation</a>: <a href=\"../../body/blood-circulation/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.2": "<a href=\"../dna-replication/\">DNA Replication and Translation · A Zipper, a Copy and an Assembly Line</a>: <a href=\"../dna-replication/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.3": "<a href=\"../how-bacteria-beat-antibiotics/\">How Antibiotic Resistance Works</a>: <a href=\"../how-bacteria-beat-antibiotics/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.4": "<a href=\"../meiosis/\">Meiosis: Stages, Diagram and How It Differs from Mitosis</a>: <a href=\"../meiosis/#step4\">its step 4</a>",
-    "site.bl.5": "<a href=\"../membrane-transport/\">Membrane Transport and Osmosis: Passive vs Active Transport</a>: <a href=\"../membrane-transport/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.6": "<a href=\"../photosynthesis/\">Photosynthesis · A Sugar Factory Run by Light</a>: <a href=\"../photosynthesis/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.4": "<a href=\"../how-cells-divide/\">How Cells Divide</a>: <a href=\"../how-cells-divide/#ch7\">its chapter 7</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.5": "<a href=\"../how-cells-make-energy/\">Cellular Respiration Explained: How Cells Turn Food into ATP</a>: <a href=\"../how-cells-make-energy/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.6": "<a href=\"../meiosis/\">Meiosis: Stages, Diagram and How It Differs from Mitosis</a>: <a href=\"../meiosis/#step4\">its step 4</a>",
+    "site.bl.7": "<a href=\"../membrane-transport/\">Membrane Transport and Osmosis: Passive vs Active Transport</a>: <a href=\"../membrane-transport/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.8": "<a href=\"../photosynthesis/\">Photosynthesis · A Sugar Factory Run by Light</a>: <a href=\"../photosynthesis/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

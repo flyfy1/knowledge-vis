@@ -3,6 +3,11 @@
  "page": "dna-replication",
  "refs": [
   {
+   "from": "s1e",
+   "to": "how-cells-divide",
+   "anchor": "ch2"
+  },
+  {
    "from": "s2e",
    "to": "how-genes-become-traits",
    "anchor": "ch2"
@@ -19,6 +24,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-cells-divide",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
+    }
+   ]
+  },
   {
    "from": "how-genes-become-traits",
    "links": [

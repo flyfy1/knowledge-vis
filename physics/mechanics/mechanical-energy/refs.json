@@ -42,11 +42,38 @@
    ]
   },
   {
+   "from": "how-elevators-work",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step5"
+    }
+   ]
+  },
+  {
+   "from": "why-bicycles-stay-upright",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "why-bridges-stand",
    "links": [
     {
      "from": "ch6",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-the-pyramids-were-built",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "step1"
     }
    ]
   },
@@ -60,6 +87,15 @@
     {
      "from": "ch10",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "why-things-keep-spinning",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step1"
     }
    ]
   },

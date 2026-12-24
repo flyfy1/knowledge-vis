@@ -8,6 +8,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "s1e",
+   "to": "why-ships-float",
+   "anchor": "ch5"
+  },
+  {
    "from": "s2e",
    "to": "how-the-solar-system-formed",
    "anchor": "ch6"
@@ -26,9 +31,23 @@
    "from": "s3e",
    "to": "what-causes-tides",
    "anchor": "ch7"
+  },
+  {
+   "from": "s3e",
+   "to": "how-buildings-survive-earthquakes",
+   "anchor": "ch2"
   }
  ],
  "backlinks": [
+  {
+   "from": "how-instruments-make-sound",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step3"
+    }
+   ]
+  },
   {
    "from": "why-notes-sound-good-together",
    "links": [
@@ -79,6 +98,15 @@
    ]
   },
   {
+   "from": "what-causes-ice-ages",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "step-response",
    "links": [
     {
@@ -101,6 +129,33 @@
     {
      "from": "ch8",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-trains-stay-on-track",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "why-ships-float",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-buildings-survive-earthquakes",
+   "links": [
+    {
+     "from": "ch2",
+     "to": null
     }
    ]
   },

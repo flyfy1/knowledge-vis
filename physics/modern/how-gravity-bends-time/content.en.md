@@ -56,7 +56,7 @@ toc: Why falling feels weightless
 
 What you feel all day is not the Earth pulling you. It is the floor pushing you. Take the floor away and the feeling of weight goes with it. {.law}
 
-Stand on bathroom scales in a lift. For the second or two when it starts upwards, the reading rises. When it slows down near the top, the reading drops. Your body hasn’t changed; what has changed is how hard the scales push on you. For a person of 60 kg in a lift speeding up at 2 m/s², they show 60 × (9.8 + 2) ÷ 9.8 ≈ {=ch1.up} kg. If the cable snapped, you and the scales would fall together, neither pressing on the other, and they would read 0.
+Stand on bathroom scales in a lift. For the second or two when it starts upwards, the reading rises. When it slows down near the top, the reading drops. Your body hasn’t changed; what has changed is how hard the scales push on you. For a person of 60 kg in a lift speeding up at 2 m/s², they show 60 × (9.8 + 2) ÷ 9.8 ≈ {=ch1.up} kg. If the cable snapped, you and the scales would fall together, neither pressing on the other, and they would read 0. Real elevators have safety gear meant to stop exactly this kind of fall; see [[how-elevators-work#ch5|Can an Elevator Fall?, chapter 5]].
 
 ::: diagram dg-rooms keys=dg.rooms
 cap: Fig. 1  Four rooms without windows. In the two on the left the scales read normally; in the two on the right they read zero. From inside, you cannot tell the rooms of a pair apart. Schematic, not to scale.
@@ -600,7 +600,7 @@ It still can’t be joined to quantum theory, and we know where it must break do
 
 These do not all weigh the same. The first two are the theory’s own limits, and we know of them without any new data. The next two are disagreements between data and a **whole** model of the universe, in which general relativity is only one part. Headlines often turn them into “Was Einstein wrong?”, which blames one brick for a crack somewhere in the wall.
 
-The numbers in this chapter will date. For the points on cosmology I read only the abstracts of the papers. {.take}
+The numbers in this chapter will date. For the points on cosmology I read only the abstracts of the papers. For whether the equations allow a way into the past, see [[is-time-travel-possible#ch3|Is Time Travel Possible?, chapter 3]]. {.take}
 
 ## What is wrong with the rubber sheet picture of gravity? {#ch12}
 

@@ -18,7 +18,7 @@ const STR={
     vMid: "窗口还偏大，继续把 δ 调小再看。",
     s1t: "ε–δ 博弈：对方给 ε，你找 δ",
     nav1: "1 ε–δ 博弈",
-    s1e: "这一步要回答：怎样把“无限接近”写成严格的说法？<strong>ε–δ 定义</strong>：说 lim(x→a) f(x) = L，意思是对任意给定的误差 ε &gt; 0，都能找到一个 δ &gt; 0，使得只要 0 &lt; |x − a| &lt; δ，就有 |f(x) − L| &lt; ε。图中橙色横带是 L ± ε（对方的要求），竖直的青色窗口是 a ± δ（你的选择）；窗口内曲线若冲出了横带，那一段画成红色——说明这个 δ 不行。读数会检查整个窗口，并告诉你可行的最大 δ。",
+    s1e: "这一步要回答：怎样把“无限接近”写成严格的说法？<strong>ε–δ 定义</strong>：说 lim(x→a) f(x) = L，意思是对任意给定的误差 ε &gt; 0，都能找到一个 δ &gt; 0，使得只要 0 &lt; |x − a| &lt; δ，就有 |f(x) − L| &lt; ε。图中橙色横带是 L ± ε（对方的要求），竖直的青色窗口是 a ± δ（你的选择）；窗口内曲线若冲出了横带，那一段画成红色——说明这个 δ 不行。读数会检查整个窗口，并告诉你可行的最大 δ。“无穷多步”为什么不等于“永远”，见<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch2\">《芝诺悖论错在哪里》第 2 章</a>。",
     s1o: "选 f(x) = 3x + 1，把 ε 设为 0.5：把 δ 从大拉到小，看红色部分消失的临界点（应是 ε/3）；再换成 f(x) = x²、1/x，找出各自的临界 δ；点“帮我找出最大的 δ”核对。",
     lEps: "对方给的误差 ε",
     lDelta: "你选的 δ",
@@ -72,7 +72,9 @@ const STR={
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../algebra/sequences-series/\">数列与求和 · 叠砖与棋盘麦粒</a>：<a href=\"../../algebra/sequences-series/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.2": "<a href=\"../taylor-series/\">泰勒级数（泰勒展开）：公式、常用展开式与误差</a>：<a href=\"../taylor-series/#step9\">该课第 9 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.3": "<a href=\"../what-is-eulers-number/\">自然常数 e 是怎么来的：从复利到欧拉公式</a>：<a href=\"../what-is-eulers-number/#ch2\">该文第 2 章</a> → <a href=\"#step4\">本页第 4 步</a>"
+    "site.bl.3": "<a href=\"../what-is-eulers-number/\">自然常数 e 是怎么来的：从复利到欧拉公式</a>：<a href=\"../what-is-eulers-number/#ch2\">该文第 2 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.4": "<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/\">芝诺悖论错在哪里，忒修斯之船还是原来那艘吗</a>：<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch2\">该文第 2 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.5": "<a href=\"../../../physics/modern/is-time-travel-possible/\">时间旅行可能吗：祖父悖论怎么破解</a>：<a href=\"../../../physics/modern/is-time-travel-possible/#ch7\">该文第 7 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     pageTitle: "Limits and ε–δ · Name How Close, and I Can Get That Close",
@@ -92,7 +94,7 @@ const STR={
     vMid: "the window is still fairly large; shrink δ further and look again.",
     s1t: "The ε–δ game: the opponent gives ε, you find δ",
     nav1: "1 The ε–δ game",
-    s1e: "This step answers: how can \"arbitrarily close\" be stated rigorously? The <strong>ε–δ definition</strong>: lim(x→a) f(x) = L means that for every error ε &gt; 0 there is a δ &gt; 0 such that whenever 0 &lt; |x − a| &lt; δ we have |f(x) − L| &lt; ε. In the figure the orange horizontal band is L ± ε (the opponent's demand) and the vertical cyan window is a ± δ (your choice); wherever the curve leaves the band inside the window it is drawn red, meaning that δ fails. The readout checks the whole window and tells you the largest workable δ.",
+    s1e: "This step answers: how can \"arbitrarily close\" be stated rigorously? The <strong>ε–δ definition</strong>: lim(x→a) f(x) = L means that for every error ε &gt; 0 there is a δ &gt; 0 such that whenever 0 &lt; |x − a| &lt; δ we have |f(x) − L| &lt; ε. In the figure the orange horizontal band is L ± ε (the opponent's demand) and the vertical cyan window is a ± δ (your choice); wherever the curve leaves the band inside the window it is drawn red, meaning that δ fails. The readout checks the whole window and tells you the largest workable δ. For why “infinitely many steps” does not mean “never”, see <a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch2\">Zeno’s Paradox and Other Famous Paradoxes, chapter 2</a>.",
     s1o: "Choose f(x) = 3x + 1 and set ε to 0.5: slide δ from large to small and find the threshold where the red part vanishes (it should be ε/3); then try f(x) = x² and 1/x and find their thresholds; press \"find the largest δ\" to check.",
     lEps: "The error ε you are given",
     lDelta: "The δ you choose",
@@ -146,7 +148,9 @@ const STR={
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../algebra/sequences-series/\">Sequences & Series · Stacked Bricks and Chessboard Grains</a>: <a href=\"../../algebra/sequences-series/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.2": "<a href=\"../taylor-series/\">Taylor Series Formula: Examples, Common Series and Error</a>: <a href=\"../taylor-series/#step9\">its step 9</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.3": "<a href=\"../what-is-eulers-number/\">What Is Euler's Number (e)? From Compound Interest to Euler's Identity</a>: <a href=\"../what-is-eulers-number/#ch2\">its chapter 2</a> → <a href=\"#step4\">this page step 4</a>"
+    "site.bl.3": "<a href=\"../what-is-eulers-number/\">What Is Euler's Number (e)? From Compound Interest to Euler's Identity</a>: <a href=\"../what-is-eulers-number/#ch2\">its chapter 2</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.4": "<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/\">Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained</a>: <a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch2\">its chapter 2</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.5": "<a href=\"../../../physics/modern/is-time-travel-possible/\">Is Time Travel Possible? The Grandfather Paradox Explained</a>: <a href=\"../../../physics/modern/is-time-travel-possible/#ch7\">its chapter 7</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 

@@ -65,7 +65,7 @@ s2step: "STEP 2 · "
 s2k: Only the net force counts
 :::
 
-This step asks: with a rough floor, does the whole push go into accelerating? **Friction** resists sliding and cannot exceed μmg (μ is the friction coefficient; this page uses one μ for both static and sliding friction). The **net force** is the vector sum of all forces, and it alone sets the acceleration: a = net force / m. The box is 3 kg. **What to do:** fix μ and raise F slowly. While F ≤ μmg the box does not move (friction equals the push); only above that does a net force appear and the ghosts spread out. Red is friction, orange the push. {#s2e .explain}
+This step asks: with a rough floor, does the whole push go into accelerating? **Friction** resists sliding and cannot exceed μmg (μ is the friction coefficient; this page uses one μ for both static and sliding friction). The **net force** is the vector sum of all forces, and it alone sets the acceleration: a = net force / m. The box is 3 kg. **What to do:** fix μ and raise F slowly. While F ≤ μmg the box does not move (friction equals the push); only above that does a net force appear and the ghosts spread out. Red is friction, orange the push. The ancient Egyptians wetted the sand to cut friction; see [[how-the-pyramids-were-built#ch5|How Were the Pyramids Built?, chapter 5]]. {#s2e .explain}
 
 ::: html step2-2
 s2cv: Stroboscopic picture with push (orange) and friction (red) arrows; the net force decides whether the box accelerates
@@ -143,7 +143,7 @@ s5step: "STEP 5 · "
 s5k: F = ma explains “feeling heavy”
 :::
 
-This step asks: what does the scale actually read? It reads the support force N it exerts on you. If the lift accelerates upward at a (negative for downward), you feel gravity mg down and N up, so the net force is N − mg = ma and N = m(g + a). **What to do:** fix your mass and drag the lift’s acceleration: upward → reading above the weight line; downward → below it; a = −9.8 m/s² (free fall) → reading 0. The slider changes the lift’s motion, not your mass. Astronauts float in a space station for the same reason; see [[how-rockets-reach-orbit#ch3|How Do Rockets Work in Space?, chapter 3]]. {#s5e .explain}
+This step asks: what does the scale actually read? It reads the support force N it exerts on you. If the lift accelerates upward at a (negative for downward), you feel gravity mg down and N up, so the net force is N − mg = ma and N = m(g + a). **What to do:** fix your mass and drag the lift’s acceleration: upward → reading above the weight line; downward → below it; a = −9.8 m/s² (free fall) → reading 0. The slider changes the lift’s motion, not your mass. Astronauts float in a space station for the same reason; see [[how-rockets-reach-orbit#ch3|How Do Rockets Work in Space?, chapter 3]]. For whether jumping helps in a falling elevator, see [[how-elevators-work#ch6|Can an Elevator Fall?, chapter 6]]. {#s5e .explain}
 
 ::: html step5-2
 s5cv: Lift and scale: acceleration arrow and a reading bar against the weight line

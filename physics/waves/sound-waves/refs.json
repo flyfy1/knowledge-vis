@@ -28,6 +28,11 @@
    "anchor": "step1"
   },
   {
+   "from": "s4e",
+   "to": "how-instruments-make-sound",
+   "anchor": "ch9"
+  },
+  {
    "from": "s8e",
    "to": "standing-wave",
    "anchor": "step0"
@@ -41,6 +46,16 @@
    "from": "s8e",
    "to": "how-noise-cancelling-works",
    "anchor": "ch3"
+  },
+  {
+   "from": "thp",
+   "to": "how-lightning-forms",
+   "anchor": "ch6"
+  },
+  {
+   "from": "thp",
+   "to": "how-lightning-forms",
+   "anchor": "ch5"
   },
   {
    "from": "fa2",
@@ -68,6 +83,19 @@
     {
      "from": "ch5",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-lightning-forms",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step1"
+    },
+    {
+     "from": "ch6",
+     "to": "step4"
     }
    ]
   },
@@ -101,6 +129,15 @@
     },
     {
      "from": "ch4",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "do-animals-have-language",
+   "links": [
+    {
+     "from": "ch6",
      "to": "step1"
     }
    ]
@@ -158,6 +195,15 @@
     {
      "from": "step6",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "how-radar-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step4"
     }
    ]
   },

@@ -89,7 +89,7 @@ const STR = {
     s3t: "只画一小块，图案自己长出来",
     nav3: "3 万花筒",
     s3k: "第 3 步 · 万花筒",
-    s3e: "这一步要回答：<strong>万花筒只放一小块彩色玻璃，花纹为什么满满一整幅？</strong>靠的是两种办法合谋：<strong>镜像</strong>（镜像 = 像照镜子一样翻出一个左右相反的副本，就是第 0 步的对折）把原件在每个扇区里再翻一份，旋转再把扇区转满一圈。下面发亮的扇区是「原件区」：往里放图案，看它怎么自己长满整幅画。",
+    s3e: "这一步要回答：<strong>万花筒只放一小块彩色玻璃，花纹为什么满满一整幅？</strong>靠的是两种办法合谋：<strong>镜像</strong>（镜像 = 像照镜子一样翻出一个左右相反的副本，就是第 0 步的对折）把原件在每个扇区里再翻一份，旋转再把扇区转满一圈。下面发亮的扇区是「原件区」：往里放图案，看它怎么自己长满整幅画。花纹如果朝两个方向一直重复下去，为什么只有 17 种，见<a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch5\">《密铺：哪些图形能铺满地面》第 5 章</a>。",
     s3secLab: "扇区数：",
     sec4: "4 个扇区",
     sec6: "6 个扇区",
@@ -150,11 +150,12 @@ const STR = {
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "几何",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../circle-angles/\">圆周角定理：定义、证明、推论和算例</a>：<a href=\"../circle-angles/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../circle-intro/\">圆的认识 · 圆规、半径与 π</a>：<a href=\"../circle-intro/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../clock-angles/\">时钟与角度 · 两根针的赛跑</a>：<a href=\"../clock-angles/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../polygon-angles/\">多边形内角和公式：(n − 2) × 180°，推导、例题与角度表</a>：<a href=\"../polygon-angles/#step3\">该课第 3 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../polygon-angles/#step9\">该课第 9 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.5": "<a href=\"../three-views/\">三视图 · 三张影子拼回立体</a>：<a href=\"../three-views/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.1": "<a href=\"../../../arts/visual/which-shapes-tile-a-floor/\">密铺：哪些图形能铺满地面，为什么只有 17 种花纹</a>：<a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.2": "<a href=\"../circle-angles/\">圆周角定理：定义、证明、推论和算例</a>：<a href=\"../circle-angles/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.3": "<a href=\"../circle-intro/\">圆的认识 · 圆规、半径与 π</a>：<a href=\"../circle-intro/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../clock-angles/\">时钟与角度 · 两根针的赛跑</a>：<a href=\"../clock-angles/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../polygon-angles/\">多边形内角和公式：(n − 2) × 180°，推导、例题与角度表</a>：<a href=\"../polygon-angles/#step3\">该课第 3 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../polygon-angles/#step9\">该课第 9 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.6": "<a href=\"../three-views/\">三视图 · 三张影子拼回立体</a>：<a href=\"../three-views/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     docTitle: "Symmetry & Rotation · Flip It, Spin It — One Interaction at a Time",
@@ -237,7 +238,7 @@ const STR = {
     s3t: "Draw One Small Piece — the Pattern Grows Itself",
     nav3: "3 Kaleidoscope",
     s3k: "Step 3 · Kaleidoscope",
-    s3e: "This step answers: <strong>a kaleidoscope holds one tiny piece of coloured glass, so why is the pattern huge?</strong> Two tricks conspire: a <strong>mirror image</strong> (a mirror copy is a flipped twin, exactly the fold from Step 0) adds a flipped copy inside every sector, and rotation then carries the sectors around the full circle. The glowing sector below is the “original zone”: put a motif in it and watch it grow across the whole disc.",
+    s3e: "This step answers: <strong>a kaleidoscope holds one tiny piece of coloured glass, so why is the pattern huge?</strong> Two tricks conspire: a <strong>mirror image</strong> (a mirror copy is a flipped twin, exactly the fold from Step 0) adds a flipped copy inside every sector, and rotation then carries the sectors around the full circle. The glowing sector below is the “original zone”: put a motif in it and watch it grow across the whole disc. For why patterns that repeat in two directions come in only 17 kinds, see <a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch5\">What Is a Tessellation?, chapter 5</a>.",
     s3secLab: "Number of sectors:",
     sec4: "4 sectors",
     sec6: "6 sectors",
@@ -298,11 +299,12 @@ const STR = {
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Geometry",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../circle-angles/\">Inscribed Angle Theorem: Definition, Proof and Examples</a>: <a href=\"../circle-angles/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../circle-intro/\">The Circle · Compass, Radius and π</a>: <a href=\"../circle-intro/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../clock-angles/\">Clocks & Angles · A Race Between Two Hands</a>: <a href=\"../clock-angles/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../polygon-angles/\">Interior Angles of a Polygon: Sum Formula, Table, Examples</a>: <a href=\"../polygon-angles/#step3\">its step 3</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../polygon-angles/#step9\">its step 9</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.5": "<a href=\"../three-views/\">Three Views · Three Shadows Rebuild a Solid</a>: <a href=\"../three-views/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.1": "<a href=\"../../../arts/visual/which-shapes-tile-a-floor/\">What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats</a>: <a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step0\">this page step 0</a>",
+    "site.bl.2": "<a href=\"../circle-angles/\">Inscribed Angle Theorem: Definition, Proof and Examples</a>: <a href=\"../circle-angles/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.3": "<a href=\"../circle-intro/\">The Circle · Compass, Radius and π</a>: <a href=\"../circle-intro/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../clock-angles/\">Clocks & Angles · A Race Between Two Hands</a>: <a href=\"../clock-angles/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../polygon-angles/\">Interior Angles of a Polygon: Sum Formula, Table, Examples</a>: <a href=\"../polygon-angles/#step3\">its step 3</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../polygon-angles/#step9\">its step 9</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.6": "<a href=\"../three-views/\">Three Views · Three Shadows Rebuild a Solid</a>: <a href=\"../three-views/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 

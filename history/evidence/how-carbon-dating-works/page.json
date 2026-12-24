@@ -1,0 +1,49 @@
+{
+  "slug": "how-carbon-dating-works",
+  "kind": "essay",
+  "category": "history",
+  "subtopic": "evidence",
+  "stage": "senior",
+  "status": "live",
+  "path": "history/evidence/how-carbon-dating-works/",
+  "tags": [
+    { "zh": "碳 14", "en": "Radiocarbon" },
+    { "zh": "断代", "en": "Dating methods" },
+    { "zh": "考古", "en": "Archaeology" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-24",
+  "category": "history",
+  "subtopic": "evidence",
+  "stage": "senior",
+  "path": "history/evidence/how-carbon-dating-works/",
+  "tags": [
+    { "zh": "碳 14", "en": "Radiocarbon" },
+    { "zh": "断代", "en": "Dating methods" },
+    { "zh": "考古", "en": "Archaeology" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["curve.js", "models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224c",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；年代、误差和百分比对照过公开来源，其中一部分只读到摘要，正文里标明，清单见 BRIEF.md；校准曲线是 IntCal20（CC BY 4.0）；模型数字由页面代码算出并有测试钉住。还没有放射性碳或考古专家审过。",
+    "en": "Written by Claude Code (claude-opus-5-6). Dates, errors and percentages were checked against published sources, some of them only as abstracts, which the text marks; the list is in BRIEF.md. The calibration curve is IntCal20 (CC BY 4.0). Model numbers come from the page’s own code and are pinned by tests. No radiocarbon specialist or archaeologist has reviewed it yet."
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "dynamicKeys": {
+    "u": ["pct", "y", "n", "mg", "g", "bp", "bc", "ad", "bcs", "ads", "bcr", "adr", "mix"],
+    "ch3": ["over"],
+    "ch3.say": ["fresh", "fine", "few", "beyond"],
+    "ch3.cv": ["dots", "x", "y"],
+    "ch5.cv": ["x", "y", "meas", "curve", "post"],
+    "ch5.say": ["one", "wide", "many", "coarse", "young", "old"],
+    "ch6.cv": ["x", "true", "range"],
+    "ch6.say": ["single", "order", "rings", "miss", "push"],
+    "ch7.cv": ["x", "raw", "fixed", "true"],
+    "ch7.say": ["none", "in", "out"],
+    "ch8": ["post"],
+    "ch8.cv": ["x", "y", "clean", "dirty"],
+    "ch8.say": ["tiny", "pull", "dead", "post"]
+  }
+}

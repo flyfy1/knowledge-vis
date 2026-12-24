@@ -18,6 +18,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "s3f",
+   "to": "how-radar-works",
+   "anchor": "ch8"
+  },
+  {
    "from": "a1",
    "to": "how-science-decides",
    "anchor": "ch9"
@@ -26,6 +31,11 @@
    "from": "a2",
    "to": "seismic-waves",
    "anchor": "step3"
+  },
+  {
+   "from": "a2",
+   "to": "why-volcanoes-erupt",
+   "anchor": "ch1"
   },
   {
    "from": "a7",
@@ -79,11 +89,38 @@
    ]
   },
   {
+   "from": "why-volcanoes-erupt",
+   "links": [
+    {
+     "from": null,
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-buildings-survive-earthquakes",
+   "links": [
+    {
+     "from": "ch11",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "how-science-decides",
    "links": [
     {
      "from": "ch9",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-radar-works",
+   "links": [
+    {
+     "from": "ch8",
+     "to": null
     }
    ]
   }

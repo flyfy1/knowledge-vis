@@ -1,0 +1,192 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-cells-divide",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "meiosis",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p2",
+   "to": "why-bridges-stand",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "random-walks",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "dna-replication",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch2.p5",
+   "to": "how-genes-become-traits",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "how-bacteria-beat-antibiotics",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "poisson-process",
+   "anchor": null
+  },
+  {
+   "from": "ch6.p3",
+   "to": "meiosis",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch6.p5",
+   "to": "exponents-logarithms",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "cell-structure",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "enzymes",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch9.p1",
+   "to": "meiosis",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "meiosis",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "meiosis",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "meiosis",
+   "anchor": "step7"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "how-evolution-works",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch10.limit",
+   "to": "why-we-age",
+   "anchor": "ch5"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "cell-structure",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "dna-replication",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-bacteria-beat-antibiotics",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-genes-become-traits",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "meiosis",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch6"
+    },
+    {
+     "from": "step8",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-we-age",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch10"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "random-walks",
+  "poisson-process",
+  "exponents-logarithms",
+  "enzymes",
+  "body-in-balance",
+  "how-evolution-works"
+ ],
+ "bindings": [
+  "ch1.sec",
+  "ch1.max",
+  "ch2.dna",
+  "ch3.odds",
+  "ch4.slow",
+  "ch4.six",
+  "ch4.thirteen",
+  "ch4.last",
+  "ch5.h",
+  "ch5.need",
+  "ch5.cut",
+  "ch5.slow",
+  "ch6.share",
+  "ch9.w",
+  "age.p40",
+  "age.p45",
+  "age.ratio",
+  "ch10.alive",
+  "ch10.size",
+  "age.w20",
+  "age.n20",
+  "age.w25",
+  "age.n25",
+  "age.w30",
+  "age.n30",
+  "age.w35",
+  "age.n35",
+  "age.w40",
+  "age.n40",
+  "age.w45",
+  "age.n45"
+ ]
+}

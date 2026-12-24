@@ -1,0 +1,240 @@
+{
+  "slug": "how-buildings-survive-earthquakes",
+  "path": "engineering/structures/how-buildings-survive-earthquakes/",
+  "category": "engineering",
+  "subtopic": "structures",
+  "stage": "senior",
+  "title": {
+    "zh": "高楼怎么抗震？",
+    "en": "How Do Buildings Withstand Earthquakes?"
+  },
+  "desc": {
+    "zh": "地震推楼，靠的是楼自己的重量。高楼怕慢晃，矮楼怕快晃；规范先保人命，允许楼受损。用真实地震记录试反应谱、底层空旷、隔震垫和台北 101 的阻尼器，并列出官方避震建议。",
+    "en": "Shaking pushes a building through its own weight. See why height matters, why codes allow damage, and what base isolation and the Taipei 101 damper really do."
+  },
+  "tags": [
+    {
+      "zh": "抗震",
+      "en": "Earthquake Engineering"
+    },
+    {
+      "zh": "结构工程",
+      "en": "Structural Engineering"
+    },
+    {
+      "zh": "振动",
+      "en": "Vibration"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "earthquake-response-spectrum",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "地震反应谱：每种周期的楼各受多大的力",
+        "en": "Earthquake response spectrum: the force on every building period"
+      },
+      "desc": {
+        "zh": "同一段地面晃动，对每一种自振周期各算一次最大反应，连成一条线；硬地对矮楼狠，软土对高楼狠。",
+        "en": "One ground motion, its greatest response worked out for every natural period; firm ground is hard on short buildings and soft ground on tall ones."
+      },
+      "aliases": {
+        "zh": [
+          "反应谱",
+          "地震反应谱",
+          "楼的自振周期",
+          "高楼抗震还是矮楼抗震",
+          "每层0.1秒"
+        ],
+        "en": [
+          "response spectrum",
+          "building natural period",
+          "tall vs short buildings in earthquakes",
+          "spectral acceleration"
+        ]
+      },
+      "relatedPages": [
+        "frequency-response",
+        "what-magnitude-means"
+      ]
+    },
+    {
+      "id": "ductility-energy-dissipation",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "延性耗能：小震不坏、中震可修、大震不倒",
+        "en": "Ductility: why codes allow damage but not collapse"
+      },
+      "desc": {
+        "zh": "让选好的构件弯而不断，用屈服耗掉能量，以较小的强度换来不倒塌；代价是残留的歪斜和损坏。",
+        "en": "Chosen members bend without breaking and use up energy by yielding, so a building of lower strength can stay standing; the price is damage and a lean that remains."
+      },
+      "aliases": {
+        "zh": [
+          "延性",
+          "延性设计",
+          "小震不坏中震可修大震不倒",
+          "强柱弱梁",
+          "抗震设计为什么允许损坏"
+        ],
+        "en": [
+          "ductility in earthquake design",
+          "ductile detailing",
+          "strong column weak beam",
+          "life safety building code"
+        ]
+      },
+      "relatedPages": [
+        "materials-science",
+        "why-bridges-stand"
+      ]
+    },
+    {
+      "id": "soft-storey-mechanism",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "软弱层：变形挤到一层，整层塌掉",
+        "en": "The soft storey: when all the sway gathers in one floor"
+      },
+      "desc": {
+        "zh": "底层拆墙开店或停车，变形几乎全挤到那一层；唐山、阪神、汶川、土耳其的震害说明薄弱处如何叠加。",
+        "en": "A ground floor opened up for shops or parking takes nearly all of the movement; Tangshan, Kobe, Wenchuan and Türkiye show how weaknesses add up."
+      },
+      "aliases": {
+        "zh": [
+          "软弱层",
+          "薄弱层",
+          "底层空旷",
+          "底商楼抗震",
+          "什么样的楼地震容易倒"
+        ],
+        "en": [
+          "soft storey",
+          "soft story building",
+          "pancake collapse",
+          "why do buildings collapse in earthquakes"
+        ]
+      },
+      "relatedPages": [
+        "what-magnitude-means"
+      ]
+    },
+    {
+      "id": "soil-liquefaction-amplification",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "砂土液化与软土：地先坏了",
+        "en": "Soil liquefaction and soft ground: when the ground fails first"
+      },
+      "desc": {
+        "zh": "浸水的松沙在晃动中失去强度，楼会下沉或倒伏；软土还会留住并放大慢的晃动。",
+        "en": "Loose sand full of water loses its strength when shaken, so buildings sink or tip; soft ground also traps and amplifies slow shaking."
+      },
+      "aliases": {
+        "zh": [
+          "砂土液化",
+          "地基液化",
+          "地震液化"
+        ],
+        "en": [
+          "soil liquefaction",
+          "liquefaction",
+          "what is liquefaction in an earthquake"
+        ]
+      },
+      "relatedPages": [
+        "what-magnitude-means",
+        "seismic-waves"
+      ]
+    },
+    {
+      "id": "base-isolation",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "基础隔震：把楼放在软支座上",
+        "en": "Base isolation: a building on soft bearings"
+      },
+      "desc": {
+        "zh": "横向很软的支座把楼的周期拉长，快的晃动传不上去；代价是楼要滑动几十厘米，地面本来就慢晃时帮助不大。",
+        "en": "Bearings that are soft sideways stretch the building's period so quick shaking doesn't get through; the price is tens of centimetres of travel, and little help where the ground itself moves slowly."
+      },
+      "aliases": {
+        "zh": [
+          "基础隔震",
+          "隔震支座",
+          "隔震垫",
+          "叠层橡胶支座",
+          "隔震楼"
+        ],
+        "en": [
+          "base isolation",
+          "seismic isolation",
+          "lead rubber bearing",
+          "base isolated building"
+        ]
+      },
+      "relatedPages": [
+        "frequency-response"
+      ]
+    },
+    {
+      "id": "damper-wind-vs-earthquake",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "台北 101 的阻尼器：抗风很灵，抗震有限",
+        "en": "The Taipei 101 damper: strong against wind, limited in earthquakes"
+      },
+      "desc": {
+        "zh": "调谐的重球要先跟着楼晃起来才能出力，长时间的风给它时间，地震往往没有，而且会激起它管不了的快振型。",
+        "en": "A tuned ball must be set swinging before it can help; long winds give it time, earthquakes often don't, and they excite quicker modes it can't touch."
+      },
+      "aliases": {
+        "zh": [
+          "台北101阻尼器",
+          "台北101大球",
+          "高楼阻尼器",
+          "高楼抗震阻尼器"
+        ],
+        "en": [
+          "Taipei 101 damper",
+          "skyscraper damper",
+          "how do skyscrapers withstand earthquakes"
+        ]
+      },
+      "relatedPages": [
+        "why-bridges-stand"
+      ]
+    },
+    {
+      "id": "earthquake-engineering-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "抗震的前沿（2026 年 12 月）：震后马上能用的楼",
+        "en": "The frontier of earthquake engineering (December 2026): usable right after"
+      },
+      "desc": {
+        "zh": "目标从\"不倒\"走向\"几天或几周恢复使用\"：功能恢复、能回正的墙、可更换部件；旧楼加固和超长周期仍是难题。",
+        "en": "The aim is moving from not collapsing to being back in use within days or weeks: functional recovery, self-righting walls, replaceable parts; old buildings and very slow shaking remain hard."
+      },
+      "aliases": {
+        "zh": [
+          "功能恢复",
+          "震后恢复使用",
+          "自复位结构"
+        ],
+        "en": [
+          "functional recovery",
+          "self-centering structure",
+          "earthquake resilient building"
+        ]
+      },
+      "relatedPages": [
+        "what-magnitude-means"
+      ]
+    }
+  ]
+}

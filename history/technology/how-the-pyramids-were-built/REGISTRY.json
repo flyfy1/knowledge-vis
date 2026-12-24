@@ -1,0 +1,236 @@
+{
+  "slug": "how-the-pyramids-were-built",
+  "path": "history/technology/how-the-pyramids-were-built/",
+  "category": "history",
+  "subtopic": "technology",
+  "stage": "senior",
+  "title": {
+    "zh": "金字塔是怎么建成的：石头、坡道和人力的账",
+    "en": "How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour"
+  },
+  "desc": {
+    "zh": "胡夫金字塔是怎么建成的？就近采石、尼罗河运石、雪橇和坡道，加上几千到几万名轮班的工人。讲清哪些有实物和日记作证，哪些还不知道，配五个能动手的模型，自己算坡道和人数。",
+    "en": "How were the pyramids built? What a foreman’s diary, a workers’ town and wet sand tell us, what is still unknown about the ramps, and five models to try."
+  },
+  "tags": [
+    {
+      "zh": "古埃及",
+      "en": "Ancient Egypt"
+    },
+    {
+      "zh": "金字塔",
+      "en": "Pyramids"
+    },
+    {
+      "zh": "考古",
+      "en": "Archaeology"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "pyramid-river-logistics",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "尼罗河运石与梅勒日记",
+        "en": "River transport and the diary of Merer"
+      },
+      "desc": {
+        "zh": "一队约四十人的船工，十天往返两三趟，把图拉的石灰岩运到吉萨。",
+        "en": "A crew of about forty boatmen made two or three round trips every ten days, bringing limestone from Tura to Giza."
+      },
+      "aliases": {
+        "zh": [
+          "梅勒日记",
+          "梅勒纸莎草",
+          "尼罗河运石",
+          "胡夫支流",
+          "红海纸莎草"
+        ],
+        "en": [
+          "diary of Merer",
+          "Merer papyri",
+          "Khufu branch",
+          "Wadi el-Jarf papyri"
+        ]
+      },
+      "relatedPages": [
+        "how-rocks-form"
+      ]
+    },
+    {
+      "id": "sledge-wet-sand-friction",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "湿沙上的雪橇",
+        "en": "Sledges on wet sand"
+      },
+      "desc": {
+        "zh": "沙里加一点水，拖雪橇的力能小一成到四成；水太多又变难。",
+        "en": "A little water in the sand cuts the force needed to pull a sledge by 10 to 40 per cent; too much makes it harder again."
+      },
+      "aliases": {
+        "zh": [
+          "湿沙摩擦",
+          "埃及人往沙上浇水",
+          "雪橇运石"
+        ],
+        "en": [
+          "wet sand friction",
+          "Egyptian sledge",
+          "pouring water on sand"
+        ]
+      },
+      "relatedPages": [
+        "newton-laws",
+        "mechanical-energy"
+      ]
+    },
+    {
+      "id": "pyramid-ramp-designs",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "金字塔的坡道方案",
+        "en": "Pyramid ramp designs"
+      },
+      "desc": {
+        "zh": "直坡道、绕塔坡道、塔内坡道和缺层坡道，各有证据，也各有难处，还没有定论。",
+        "en": "Straight, wrapped, internal and left-out-course ramps each have some evidence and some objections; none is settled."
+      },
+      "aliases": {
+        "zh": [
+          "金字塔坡道",
+          "螺旋坡道",
+          "内部坡道",
+          "内坡道理论"
+        ],
+        "en": [
+          "pyramid ramps",
+          "spiral ramp",
+          "internal ramp theory",
+          "Houdin ramp"
+        ]
+      },
+      "relatedPages": [
+        "lever-pulley",
+        "solid-geometry"
+      ]
+    },
+    {
+      "id": "pyramid-alignment-levelling",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "金字塔怎么对准正北",
+        "en": "How the pyramids were aligned north"
+      },
+      "desc": {
+        "zh": "大金字塔平均只偏 3.6 角分；太阳影子和星星两类办法都够用，用的是哪一种不知道。",
+        "en": "The Great Pyramid is off by 3.6 arcminutes on average; shadow and star methods could both do it, and nobody knows which was used."
+      },
+      "aliases": {
+        "zh": [
+          "金字塔朝向",
+          "金字塔对准正北",
+          "日影定北"
+        ],
+        "en": [
+          "pyramid alignment",
+          "pyramid true north",
+          "gnomon method"
+        ]
+      },
+      "relatedPages": [
+        "what-standard-deviation-means",
+        "seasons-orbit"
+      ]
+    },
+    {
+      "id": "pyramid-workforce-evidence",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "建金字塔的是什么人",
+        "en": "Who built the pyramids"
+      },
+      "desc": {
+        "zh": "工人镇、墓葬和队名说明是轮班的征役劳力加长驻工匠，既不是大批买来的奴隶，也不都是自愿。",
+        "en": "A town, graves and team names point to rotating conscripts and permanent craftsmen: not a mass of bought slaves, and not simply volunteers."
+      },
+      "aliases": {
+        "zh": [
+          "金字塔是奴隶建的吗",
+          "工人村",
+          "金字塔工匠墓",
+          "徭役"
+        ],
+        "en": [
+          "did slaves build the pyramids",
+          "pyramid workers’ town",
+          "corvée labour"
+        ]
+      },
+      "relatedPages": [
+        "why-dynasties-cycle"
+      ]
+    },
+    {
+      "id": "pyramid-labour-arithmetic",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "建金字塔要多少人",
+        "en": "How many people built the pyramids"
+      },
+      "desc": {
+        "zh": "用体积、重力、摩擦和一天能做的功，把人数估成一个范围，看它随假设怎么变。",
+        "en": "Volume, gravity, friction and a day’s useful work give the workforce as a range that moves with the assumptions."
+      },
+      "aliases": {
+        "zh": [
+          "金字塔用了多少人",
+          "金字塔人数估计",
+          "金字塔多少块石头"
+        ],
+        "en": [
+          "how many workers built the pyramids",
+          "pyramid workforce estimate",
+          "how many blocks in the Great Pyramid"
+        ]
+      },
+      "relatedPages": [
+        "mechanical-energy",
+        "why-projects-run-late"
+      ]
+    },
+    {
+      "id": "pyramid-frontier",
+      "anchor": "#ch11",
+      "title": {
+        "zh": "金字塔未解之处（2026）",
+        "en": "What is still unknown about the pyramids (2026)"
+      },
+      "desc": {
+        "zh": "缪子看见的空腔、没有定论的坡道、消失的河汊，以及没有经过同行评审的地下结构说法。",
+        "en": "Voids seen by muons, undecided ramps, a vanished river branch, and unreviewed claims of buried structures."
+      },
+      "aliases": {
+        "zh": [
+          "缪子成像金字塔",
+          "金字塔大空腔",
+          "卡夫拉金字塔地下结构",
+          "金字塔外星人"
+        ],
+        "en": [
+          "ScanPyramids",
+          "Big Void",
+          "structures under Khafre",
+          "ancient aliens pyramids"
+        ]
+      },
+      "relatedPages": [
+        "how-we-see-inside-the-body"
+      ]
+    }
+  ]
+}

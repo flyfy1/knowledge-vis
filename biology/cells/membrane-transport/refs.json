@@ -33,6 +33,11 @@
    "anchor": "step0"
   },
   {
+   "from": "x4p1",
+   "to": "how-cells-make-energy",
+   "anchor": "ch6"
+  },
+  {
    "from": "x11p3",
    "to": "dissolution-saturation",
    "anchor": "step2"
@@ -50,11 +55,33 @@
  ],
  "backlinks": [
   {
+   "from": "how-cells-make-energy",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step10"
+    },
+    {
+     "from": "ch5",
+     "to": "step4"
+    }
+   ]
+  },
+  {
    "from": "why-batteries-hold-so-little",
    "links": [
     {
      "from": "ch4",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-oil-and-water-dont-mix",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step7"
     }
    ]
   },

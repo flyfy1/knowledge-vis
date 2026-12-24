@@ -181,7 +181,7 @@ How slowly do real crystals grow? Katharine Cashman studied drill cores from Haw
 
 Do not mistake columns for crystals. The six-sided rock columns of Sai Kung in Hong Kong are about 1.2 metres across on average. They are cracks that opened as volcanic material about 140 million years old cooled and shrank. The grains inside each column are still very small.
 
-The rates at which seeds appear and crystals grow are this page’s own settings, tuned so that the sizes look like common rocks. Real magma also holds water. Most igneous minerals take in no water, so the last part to freeze is often rich in it. The water lets the atoms that crystals need move faster, and crystals can reach centimetres or more; such rock is called pegmatite. So large crystals do not always mean very slow cooling. Some rocks have large crystals set in fine grains: they began to cool slowly underground and were then erupted. {.take}
+The rates at which seeds appear and crystals grow are this page’s own settings, tuned so that the sizes look like common rocks. Real magma also holds water. Most igneous minerals take in no water, so the last part to freeze is often rich in it. The water lets the atoms that crystals need move faster, and crystals can reach centimetres or more; such rock is called pegmatite. So large crystals do not always mean very slow cooling. Some rocks have large crystals set in fine grains: they began to cool slowly underground and were then erupted. For why some magma is runny and some sticky, see [[why-volcanoes-erupt#ch3|Why Do Volcanoes Erupt?, chapter 3]]. Chocolate makers add seed crystals to get the kind they want; see [[why-chocolate-turns-white#ch5|Why Does Chocolate Turn White?, chapter 5]]. {.take}
 
 ## How do sand and mud turn into stone? {#ch4}
 
@@ -475,7 +475,7 @@ In the starting settings the crystals are 3 billion years old and lost up to 60%
 
 Potassium and argon are another common pair. Potassium-40 has a half-life of about 1.3 billion years and suits volcanic rock. Carbon-14 has a half-life of only about 5,700 years, so after some tens of thousands of years too little is left, and it cannot date dinosaurs or granite.
 
-Always ask which event the age belongs to. A zircon’s age is the time that crystal grew. A zircon found among the sand grains of a sandstone is older than the sandstone. Marble and gneiss can have more than one age, one for the original rock and one for the change. The model also assumes that there was no lead to begin with and only one episode of damage; for real samples both often have to be shown first. Uranium itself was made in violent events among the stars; see [[how-stars-live-and-die#ch9|How Stars Live and Die, chapter 9]]. {.take}
+Always ask which event the age belongs to. A zircon’s age is the time that crystal grew. A zircon found among the sand grains of a sandstone is older than the sandstone. Marble and gneiss can have more than one age, one for the original rock and one for the change. The model also assumes that there was no lead to begin with and only one episode of damage; for real samples both often have to be shown first. Uranium itself was made in violent events among the stars; see [[how-stars-live-and-die#ch9|How Stars Live and Die, chapter 9]]. For why carbon-14 cannot date a rock, see [[how-carbon-dating-works#ch9|How Does Carbon Dating Work?, chapter 9]]. {.take}
 
 ## How do we know the dinosaurs died out 66 million years ago? {#ch9}
 

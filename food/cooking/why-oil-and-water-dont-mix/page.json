@@ -1,0 +1,110 @@
+{
+  "slug": "why-oil-and-water-dont-mix",
+  "kind": "essay",
+  "category": "food",
+  "subtopic": "cooking",
+  "stage": "senior",
+  "status": "live",
+  "path": "food/cooking/why-oil-and-water-dont-mix/",
+  "tags": [
+    { "zh": "食品科学", "en": "Food Science" },
+    { "zh": "乳化", "en": "Emulsions" },
+    { "zh": "分子间作用", "en": "Molecular Forces" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-24",
+  "category": "food",
+  "subtopic": "cooking",
+  "stage": "senior",
+  "path": "food/cooking/why-oil-and-water-dont-mix/",
+  "tags": [
+    {
+      "zh": "食品科学",
+      "en": "Food Science"
+    },
+    {
+      "zh": "乳化",
+      "en": "Emulsions"
+    },
+    {
+      "zh": "分子间作用",
+      "en": "Molecular Forces"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；数字逐条查过来源（部分只读到摘要或转述，见 BRIEF.md），模型拿已发表的数值检验过。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; figures were checked against sources (some only in abstract or second-hand, see BRIEF.md) and the models were tested against published values."
+  },
+  "dynamicKeys": {
+    "u": [
+      "pct",
+      "g",
+      "c",
+      "s",
+      "min",
+      "h",
+      "d",
+      "um",
+      "ml",
+      "m2",
+      "j",
+      "kj",
+      "umps",
+      "mmps",
+      "mm_",
+      "load",
+      "gl"
+    ],
+    "ch1.say": [
+      "early",
+      "part",
+      "half",
+      "done"
+    ],
+    "ch2.say": [
+      "cold",
+      "cool",
+      "hot",
+      "ext"
+    ],
+    "ch3.say": [
+      "ok",
+      "tight",
+      "short"
+    ],
+    "ch5.say": [
+      "free",
+      "crowd",
+      "jam",
+      "press"
+    ],
+    "ch5.cv": [
+      "loose",
+      "rand",
+      "best"
+    ],
+    "ch1.cv": [
+      "left",
+      "right"
+    ],
+    "ch7.say": [
+      "below",
+      "near",
+      "above",
+      "mid",
+      "soft"
+    ]
+  }
+}

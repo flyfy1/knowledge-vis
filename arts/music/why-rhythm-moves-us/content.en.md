@@ -139,7 +139,7 @@ say.fast: The smallest part is only {d}, near the limit of what the ear can foll
 
 Grouping can happen in the mind alone. In one study people heard the same plain beat while imagining it as a march (in twos) or a waltz (in threes), and their brain waves showed an extra rhythm that matched the imagined grouping (Nozaradan and colleagues, 2011, abstract).
 
-A time signature is a way of writing music down, not a label attached to the sound. One person may write a song in 2/4 and another in 4/4, and both can make sense. {.take}
+A time signature is a way of writing music down, not a label attached to the sound. One person may write a song in 2/4 and another in 4/4, and both can make sense. Lines of verse have a metre too; see [[how-poems-keep-time#ch2|What Is Iambic Pentameter?, chapter 2]]. {.take}
 
 ## What is syncopation? {#ch4}
 
@@ -555,7 +555,7 @@ What sounds natural is partly learnt, as it is with [[why-notes-sound-good-toget
 
 There is common ground too. In 2024 a study tested 39 groups of people in 15 countries. They copied random rhythms over and over, to see what the rhythms would slide towards. Every group slid towards some simple whole-number ratios, but which ones they favoured differed from place to place, often in line with the local music.
 
-One tradition holds many people and many ways of playing. I took one cycle from each and drew it at its tidiest. Some of what I read was written by scholars from inside a tradition and some by outsiders. To really learn one, listen, and find a teacher. {.take}
+One tradition holds many people and many ways of playing. I took one cycle from each and drew it at its tidiest. Some of what I read was written by scholars from inside a tradition and some by outsiders. To really learn one, listen, and find a teacher. For why some drums can play a pitch, see [[how-instruments-make-sound#ch8|How Do Instruments Make Sound?, chapter 8]]. {.take}
 
 ## What is still unknown, and how do you count a song? {#ch11}
 

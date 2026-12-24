@@ -1,0 +1,148 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-ships-float",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "buoyancy-archimedes",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "buoyancy-archimedes",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "pressure",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "density",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch2.p7",
+   "to": "why-bridges-stand",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "float-sink",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "lever-pulley",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch3.p4",
+   "to": "inverted-pendulum",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "resonance",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch11.p2",
+   "to": "how-fluids-flow",
+   "anchor": "ch9"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "why-bridges-stand",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "buoyancy-archimedes",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch1"
+    },
+    {
+     "from": "step4",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "float-sink",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-fluids-flow",
+   "links": [
+    {
+     "from": "ch9",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "resonance",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "inverted-pendulum",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "density",
+  "lever-pulley"
+ ],
+ "bindings": [
+  "ch1.edge",
+  "ch1.push",
+  "ch1.plate",
+  "ch1.T",
+  "ch2.sea",
+  "ch2.river",
+  "ch2.diff",
+  "ch2.wedge",
+  "ch3.km",
+  "ch4.loll",
+  "ch4.gm20",
+  "ch4.gm26",
+  "ch5.t1",
+  "ch5.t4",
+  "ch6.f1",
+  "ch6.f3",
+  "ch6.gm",
+  "ch6.rain",
+  "ch6.lcu1",
+  "ch8.area",
+  "ch8.rate",
+  "ch8.pumps",
+  "ch8.tons",
+  "ch8.two",
+  "ch8.m4",
+  "ch8.m5"
+ ]
+}

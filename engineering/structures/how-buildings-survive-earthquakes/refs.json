@@ -1,0 +1,173 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-buildings-survive-earthquakes",
+ "refs": [
+  {
+   "from": "ch1.p2",
+   "to": "why-bridges-stand",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "what-magnitude-means",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "what-magnitude-means",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "resonance",
+   "anchor": null
+  },
+  {
+   "from": "ch2.p2",
+   "to": "frequency-response",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "materials-science",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "why-bridges-stand",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "why-concrete-hardens",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "frequency-response",
+   "anchor": null
+  },
+  {
+   "from": "ch9.p1",
+   "to": "why-bridges-stand",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "step-response",
+   "anchor": null
+  },
+  {
+   "from": "ch10.o3",
+   "to": "what-magnitude-means",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch11.p5",
+   "to": "what-magnitude-means",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch11.p5",
+   "to": "seismic-waves",
+   "anchor": null
+  },
+  {
+   "from": "ch11.sum",
+   "to": "plate-tectonics",
+   "anchor": null
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "seismic-waves",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "what-magnitude-means",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch2"
+    },
+    {
+     "from": "ch4",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "why-concrete-hardens",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-bridges-stand",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "resonance",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "frequency-response",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "materials-science"
+ ],
+ "bindings": [
+  "ch2.pgak",
+  "ch2.pga",
+  "ch2.k02",
+  "ch2.t02",
+  "ch2.k3",
+  "ch2.t3",
+  "ch2.r3",
+  "ch4.r2",
+  "ch4.left",
+  "ch4.mu05",
+  "ch5.s100",
+  "ch5.s50",
+  "ch5.d100",
+  "ch5.d50",
+  "ch8.rk",
+  "ch8.dk",
+  "ch8.rt",
+  "ch8.dt",
+  "ch9.fr",
+  "ch9.z",
+  "ch9.peak",
+  "ch9.pw",
+  "ch9.pk",
+  "ch9.pt",
+  "ch9.wlo",
+  "ch9.whi",
+  "ch9.wmid"
+ ]
+}

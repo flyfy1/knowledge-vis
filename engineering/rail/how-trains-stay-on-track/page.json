@@ -1,0 +1,49 @@
+{
+  "slug": "how-trains-stay-on-track",
+  "kind": "essay",
+  "category": "engineering",
+  "subtopic": "rail",
+  "stage": "senior",
+  "status": "live",
+  "path": "engineering/rail/how-trains-stay-on-track/",
+  "tags": [
+    { "zh": "铁路", "en": "Railways" },
+    { "zh": "高铁", "en": "High-speed Rail" },
+    { "zh": "磁悬浮", "en": "Maglev" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-24",
+  "category": "engineering",
+  "subtopic": "rail",
+  "stage": "senior",
+  "path": "engineering/rail/how-trains-stay-on-track/",
+  "tags": [
+    { "zh": "铁路", "en": "Railways" },
+    { "zh": "高铁", "en": "High-speed Rail" },
+    { "zh": "磁悬浮", "en": "Maglev" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；工程数据、事故经过和近期事件在 2026-12-24 打开来源核对，事故以官方调查报告为准，厂家自称的数字在正文注明。模型数字由页面代码算出并有测试钉住，车轴的临界速度用一篇 1999 年论文的结果检验。",
+    "en": "Written by Claude Code (claude-opus-5-6). Engineering figures, accidents and recent events were checked against opened sources on 2026-12-24. Accidents follow the official investigation reports, and the text says which figures are a maker's own claims. Model numbers come from the page's own code and are pinned by tests, and the axle's critical speed is checked against a paper from 1999."
+  },
+  "dynamicKeys": {
+    "u": ["mm", "m", "mr", "kmh", "deg", "mrad", "one", "g", "hz", "ps", "ms", "mn", "pct"],
+    "ch2.say": ["zero", "cone", "conehit", "cyl", "cylok", "cylpar", "rev", "revok"],
+    "ch3.cv": ["in", "out"],
+    "ch3.say": ["free", "flange"],
+    "ch4.say": ["in", "bal", "out", "much", "over"],
+    "ch5.say": ["settle", "edge", "grow", "growlong", "loose"],
+    "ch6.say": ["below", "near", "above"],
+    "ch9.say": ["still", "stick", "fall", "hold", "move"]
+  }
+}

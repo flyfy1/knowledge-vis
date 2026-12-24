@@ -110,6 +110,15 @@
    ]
   },
   {
+   "from": "how-radar-works",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "fourier",
    "links": [
     {
@@ -146,6 +155,15 @@
     {
      "from": "step6",
      "to": "step4"
+    }
+   ]
+  },
+  {
+   "from": "how-qr-codes-work",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step3"
     }
    ]
   },

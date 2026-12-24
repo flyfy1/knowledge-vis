@@ -150,6 +150,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-cells-divide",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "membrane-transport",
    "links": [
     {
@@ -211,6 +220,15 @@
    ]
   },
   {
+   "from": "how-lightning-forms",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "what-magnitude-means",
    "links": [
     {
@@ -233,6 +251,15 @@
    "links": [
     {
      "from": "ch2",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-concrete-hardens",
+   "links": [
+    {
+     "from": "ch8",
      "to": "ch3"
     }
    ]

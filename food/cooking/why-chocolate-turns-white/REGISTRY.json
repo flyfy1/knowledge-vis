@@ -1,0 +1,107 @@
+{
+  "slug": "why-chocolate-turns-white",
+  "path": "food/cooking/why-chocolate-turns-white/",
+  "category": "food",
+  "subtopic": "cooking",
+  "stage": "senior",
+  "title": {
+    "zh": "巧克力为什么会变白",
+    "en": "Why Does Chocolate Turn White?"
+  },
+  "desc": {
+    "zh": "巧克力变白是发霉吗？常见的是油霜或糖霜，但光看外表不能排除发霉。从可可脂的六种晶型讲到调温、清脆的一声“啪”、水为什么让巧克力结块，以及怎么存放。配五个可以动手的模型。",
+    "en": "The white coating is often fat or sugar that has moved, but looks alone cannot rule out mould. How tempering works, why water ruins it, how to store it."
+  },
+  "tags": [
+    { "zh": "巧克力", "en": "Chocolate" },
+    { "zh": "结晶", "en": "Crystallisation" },
+    { "zh": "食品科学", "en": "Food Science" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "cocoa-butter-polymorphs",
+      "anchor": "#ch3",
+      "title": { "zh": "可可脂的六种晶型", "en": "The six crystal forms of cocoa butter" },
+      "desc": {
+        "zh": "同样的分子，码得越紧密熔点越高；V 型手里不化、嘴里化。到底是不是六种，仍有争论。",
+        "en": "The same molecules melt at a higher temperature when packed more tightly; form V is solid in the hand and melts in the mouth. Whether there are really six is still argued over."
+      },
+      "aliases": {
+        "zh": ["可可脂晶型", "可可脂熔点", "巧克力 V 型晶体", "多晶型", "可可脂 beta 晶型"],
+        "en": ["cocoa butter crystals", "form V cocoa butter", "cocoa butter melting point", "beta crystals in chocolate", "chocolate polymorphism"]
+      },
+      "relatedPages": ["particles-states", "why-atoms-stick-together", "what-plastic-is"]
+    },
+    {
+      "id": "chocolate-tempering",
+      "anchor": "#ch4",
+      "title": { "zh": "巧克力调温", "en": "Tempering chocolate" },
+      "desc": {
+        "zh": "化透、降温、回温，留下 2% 到 5% 的 V 型晶体当榜样；也可以直接加种子。",
+        "en": "Melt, cool and rewarm so that 2% to 5% form V crystals are left to set the pattern; or add them as seeds."
+      },
+      "aliases": {
+        "zh": ["巧克力调温", "巧克力怎么调温", "调温温度", "巧克力种子法", "大理石调温"],
+        "en": ["how to temper chocolate", "tempering temperatures", "seeding method chocolate", "tabling chocolate", "why temper chocolate"]
+      },
+      "relatedPages": ["how-rocks-form", "activation-energy"]
+    },
+    {
+      "id": "fat-bloom",
+      "anchor": "#ch7",
+      "title": { "zh": "油霜：可可脂跑到表面重新结晶", "en": "Fat bloom: cocoa butter that set again at the surface" },
+      "desc": {
+        "zh": "温度升高让一部分油脂化开、挪动，再重新凝固；晶型变化常和起霜同行，却不一定是原因。",
+        "en": "Warmth melts part of the fat, which moves and sets again; a change of crystal form often travels with bloom but need not cause it."
+      },
+      "aliases": {
+        "zh": ["油霜", "巧克力起霜", "巧克力发白", "巧克力变白还能吃吗", "脂霜"],
+        "en": ["fat bloom", "chocolate bloom", "white stuff on chocolate", "chocolate bloom vs mold"]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "sugar-bloom-dew-point",
+      "anchor": "#ch11",
+      "title": { "zh": "糖霜和露点：巧克力出冰箱为什么要先回温", "en": "Sugar bloom and the dew point: why to warm chocolate before unwrapping" },
+      "desc": {
+        "zh": "表面低于露点就会结水珠，糖溶进去，水干后留下糖霜；包着回到室温再拆。",
+        "en": "Below the dew point water condenses, sugar dissolves in it and stays when it dries; let the bar warm up before you unwrap it."
+      },
+      "aliases": {
+        "zh": ["糖霜", "巧克力能放冰箱吗", "巧克力怎么保存", "巧克力出水珠"],
+        "en": ["sugar bloom", "can you put chocolate in the fridge", "how to store chocolate", "chocolate condensation"]
+      },
+      "relatedPages": ["water-cycle"]
+    },
+    {
+      "id": "chocolate-seizing",
+      "anchor": "#ch9",
+      "title": { "zh": "巧克力遇水结块", "en": "Why water makes chocolate seize" },
+      "desc": {
+        "zh": "一点点水在颗粒之间搭起小桥，把它们粘成网；水足够多时又能流动。",
+        "en": "A little water bridges the particles and locks them into a network; with enough water the mixture flows again."
+      },
+      "aliases": {
+        "zh": ["巧克力结块", "巧克力进水", "巧克力化了变硬", "巧克力油水分离", "毛细悬浮液"],
+        "en": ["seized chocolate", "chocolate seizing", "how to fix seized chocolate", "water in melted chocolate", "capillary suspension"]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "chocolate-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "不用调温的巧克力：前沿", "en": "Chocolate without tempering: the frontier" },
+      "desc": {
+        "zh": "磷脂、等离子体、超声和电场都有人试；晶型对了，仍可能起霜。",
+        "en": "Phospholipids, plasma, ultrasound and electric fields have been tried; the right crystal form can still bloom."
+      },
+      "aliases": {
+        "zh": ["不用调温的巧克力", "巧克力科学前沿", "磷脂调温"],
+        "en": ["no temper chocolate", "chocolate without tempering", "DMPC chocolate", "chocolate science research"]
+      },
+      "relatedPages": []
+    }
+  ]
+}

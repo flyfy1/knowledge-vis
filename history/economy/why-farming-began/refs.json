@@ -8,6 +8,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch1.p5",
+   "to": "how-carbon-dating-works",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch2.limit",
    "to": "scarcity-moves",
    "anchor": "c1"
@@ -18,6 +23,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch3.limit",
+   "to": "what-causes-ice-ages",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch4.p2",
    "to": "natural-selection",
    "anchor": "step2"
@@ -26,6 +36,11 @@
    "from": "ch4.p2",
    "to": "how-evolution-works",
    "anchor": "ch3"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "what-the-columbian-exchange-changed",
+   "anchor": "ch2"
   },
   {
    "from": "ch5.p3",
@@ -78,6 +93,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch9.limit",
+   "to": "how-many-languages-are-there",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch10.p2",
    "to": "why-some-countries-got-rich",
    "anchor": "ch8"
@@ -103,6 +123,32 @@
    ]
   },
   {
+   "from": "what-causes-ice-ages",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "what-the-columbian-exchange-changed",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch4"
+    },
+    {
+     "from": "ch3",
+     "to": "ch7"
+    },
+    {
+     "from": "ch7",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "why-the-industrial-revolution-started-in-britain",
    "links": [
     {
@@ -121,11 +167,29 @@
    ]
   },
   {
+   "from": "how-the-pyramids-were-built",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "why-inventions-spread-slowly",
    "links": [
     {
      "from": "ch11",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-many-languages-are-there",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch9"
     }
    ]
   },

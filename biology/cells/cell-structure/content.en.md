@@ -45,7 +45,7 @@ nav1: 1 Border & command
 
 STEP 1 · BORDER & COMMAND {#s1k .step-kicker i18n=text}
 
-This step answers: how does a cell separate inside from outside, and where does it keep genetic information? Click a structure in the diagram or a button below. The **cell membrane** is the selective border; the **nucleus** stores genetic information and coordinates activity. The others dim so the current question stays visible. {#s1e .explain}
+This step answers: how does a cell separate inside from outside, and where does it keep genetic information? Click a structure in the diagram or a button below. The **cell membrane** is the selective border; the **nucleus** stores genetic information and coordinates activity. The others dim so the current question stays visible. For how one cell shares this information equally between two, see [[how-cells-divide#ch3|What Is Mitosis?, chapter 3]]. {#s1e .explain}
 
 ::: html step1-1
 s1Svg: Animal cell cross-section: membrane and nucleus
@@ -70,7 +70,7 @@ nav2: 2 Workstations
 
 STEP 2 · WORKSTATIONS {#s2k .step-kicker i18n=text}
 
-This step answers: what does each structure do? Light up the mitochondrion, chloroplast, vacuole, and cytoplasm one by one; lit structures stay visible and the count accumulates. An **organelle** is a specialised structure inside a cell; cytoplasm is the internal setting where many activities happen. {#s2e .explain}
+This step answers: what does each structure do? Light up the mitochondrion, chloroplast, vacuole, and cytoplasm one by one; lit structures stay visible and the count accumulates. An **organelle** is a specialised structure inside a cell; cytoplasm is the internal setting where many activities happen. For the tiny machine that spins inside mitochondria, see [[how-cells-make-energy#ch6|Cellular Respiration Explained, chapter 6]]. {#s2e .explain}
 
 ::: html step2-1
 s2Svg: Plant cell cross-section: lit organelles are highlighted

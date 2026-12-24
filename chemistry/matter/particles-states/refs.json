@@ -111,6 +111,15 @@
    ]
   },
   {
+   "from": "why-chocolate-turns-white",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "simple-circuits",
    "links": [
     {

@@ -1,0 +1,64 @@
+{
+  "slug": "where-is-everybody",
+  "path": "earth/astronomy/where-is-everybody/",
+  "category": "earth",
+  "subtopic": "astronomy",
+  "stage": "senior",
+  "title": { "zh": "费米悖论：宇宙这么大，外星人在哪里", "en": "The Fermi Paradox Explained: The Drake Equation and Where Everybody Is" },
+  "desc": {
+    "zh": "费米悖论的简单解释：星星那么多，为什么一个邻居都没听见？五个能动手的模型，讲清德雷克公式、大过滤器、黑暗森林各说了什么，哪些数量过，哪些只是猜。",
+    "en": "The Fermi paradox explained simply: so many stars, so why no neighbours? Five models you can run on the Drake equation, the great filter and how little we have searched."
+  },
+  "tags": [{ "zh": "费米悖论", "en": "Fermi Paradox" }, { "zh": "德雷克公式", "en": "Drake Equation" }, { "zh": "天文", "en": "Astronomy" }, { "zh": "长文", "en": "Long-form Essay" }],
+  "concepts": [
+    {
+      "id": "drake-equation", "anchor": "#ch2",
+      "title": { "zh": "德雷克公式", "en": "The Drake equation" },
+      "desc": { "zh": "把“银河系里有几个能察觉的文明”拆成七个数相乘。前两个量过，第三个靠外推，后四个没人知道；它整理的是无知，不是答案。", "en": "Seven numbers multiplied to ask how many detectable civilizations share the galaxy. Two are measured, one is extrapolated, four are unknown: it sorts ignorance and gives no answer." },
+      "aliases": { "zh": ["德雷克方程", "德雷克公式是什么", "格林班克公式", "绿岸公式"], "en": ["drake equation explained", "fermi paradox equation", "how many alien civilizations"] },
+      "relatedPages": ["how-the-solar-system-formed", "how-stars-live-and-die"]
+    },
+    {
+      "id": "fermi-paradox-uncertainty", "anchor": "#ch4",
+      "title": { "zh": "费米悖论与不确定性", "en": "The Fermi paradox and uncertainty" },
+      "desc": { "zh": "几个范围很宽的数相乘，得到一大片可能，不是一个数。把不确定留到最后，空荡荡的银河就不奇怪了；结论取决于“生命出现”的范围取多宽。", "en": "Multiply wide ranges and you get a spread, not a number. Keep the uncertainty and an empty galaxy is no surprise; how wide you make the range for life starting decides the result." },
+      "aliases": { "zh": ["费米悖论被解决了吗", "费米悖论的概率", "我们是银河系里唯一的文明吗"], "en": ["dissolving the fermi paradox", "fermi paradox probability", "are we alone in the galaxy"] },
+      "relatedPages": ["monte-carlo", "bayes-updating"]
+    },
+    {
+      "id": "galactic-settlement-time", "anchor": "#ch5",
+      "title": { "zh": "走遍银河要多久", "en": "How long it takes to cross the galaxy" },
+      "desc": { "zh": "一站一站地走，平均速度等于每跳距离除以路上加停留的时间。多数设定下比地球年龄短得多，但“来得及”不等于“一定会来”。", "en": "Star by star, average speed is hop length over travel plus waiting time. Most settings beat the Earth's age by far, but time enough does not mean anyone would come." },
+      "aliases": { "zh": ["星际殖民", "银河系殖民", "哈特蒂普勒论证"], "en": ["galactic colonization", "interstellar settlement", "Hart-Tipler argument"] },
+      "relatedPages": ["how-the-solar-system-formed"]
+    },
+    {
+      "id": "seti-search-volume", "anchor": "#ch6",
+      "title": { "zh": "寻找外星信号：我们听了多少", "en": "SETI: how much we have searched" },
+      "desc": { "zh": "方向、距离、频率、时刻等八个维度乘起来，2018 年估计只查了约一百亿亿分之六，相当于从全部海水里舀了一个热水浴池。", "en": "Direction, distance, frequency, timing and more: by a 2018 count we have covered 6 parts in a billion billion, a hot tub out of all the oceans." },
+      "aliases": { "zh": ["地外文明搜寻", "寻找外星文明", "技术特征", "为什么没有收到外星信号"], "en": ["SETI", "technosignature", "search for extraterrestrial intelligence", "cosmic haystack"] },
+      "relatedPages": ["what-travels-through-empty-space", "poisson-process"]
+    },
+    {
+      "id": "great-filter", "anchor": "#ch7",
+      "title": { "zh": "大过滤器", "en": "The great filter" },
+      "desc": { "zh": "从无生命的石头到走遍群星，总有一步极难，问题是在我们身后还是前面。这是一个论证，不是发现，九步中没有一步的概率被量过。", "en": "Between lifeless rock and crossing the stars some step must be very hard; is it behind us or ahead? This is an argument, not a finding, and no step's odds have been measured." },
+      "aliases": { "zh": ["费米悖论大过滤器", "大过滤器理论", "大筛选"], "en": ["great filter theory", "fermi paradox great filter", "is the great filter ahead of us"] },
+      "relatedPages": ["how-evolution-works"]
+    },
+    {
+      "id": "observation-selection-effect", "anchor": "#ch8",
+      "title": { "zh": "观测选择效应", "en": "Observation selection effects" },
+      "desc": { "zh": "能发问的人脚下必定有生命，所以“地球有生命”说明不了生命常见。生命出现得早有一点分量，上限等于期限除以实际出现的时间。", "en": "Anyone who can ask stands on a living planet, so life here says little about life elsewhere. An early start carries some weight, at most the deadline divided by the actual delay." },
+      "aliases": { "zh": ["人择原理", "观察者选择效应", "只有一个样本"], "en": ["anthropic principle", "observer selection effect", "early life on Earth argument"] },
+      "relatedPages": ["bayes-updating", "numbers-lie"]
+    },
+    {
+      "id": "life-elsewhere-frontier", "anchor": "#ch10",
+      "title": { "zh": "寻找外星生命到了哪一步（2026）", "en": "The search for life beyond Earth (2026)" },
+      "desc": { "zh": "到 2026 年底没有公认的发现。K2-18 b 上的迹象还有争论，TRAPPIST-1 e 有没有大气不清楚，火星岩芯等着送回地球。", "en": "No accepted detection by the end of 2026. The hint on K2-18 b is disputed, air on TRAPPIST-1 e is undecided, and the Mars core has no ride home." },
+      "aliases": { "zh": ["生物标志", "外星生命", "发现外星生命了吗"], "en": ["biosignature", "K2-18 b", "have we found alien life", "TRAPPIST-1 e"] },
+      "relatedPages": ["how-science-decides"]
+    }
+  ]
+}

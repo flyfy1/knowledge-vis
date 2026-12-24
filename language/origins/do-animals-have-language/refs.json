@@ -1,0 +1,143 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "do-animals-have-language",
+ "refs": [
+  {
+   "from": "ch1.limit",
+   "to": "how-many-languages-are-there",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "entropy",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "signal-detection",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "bayes-updating",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "natural-selection",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "sound-waves",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch9.p6",
+   "to": "what-computers-cannot-compute",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "how-children-learn-to-talk",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch10.p1",
+   "to": "how-a-chatbot-writes",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch10.p2",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch10.p2",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch10.limit",
+   "to": "how-lost-scripts-are-read",
+   "anchor": null
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "how-children-learn-to-talk",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-many-languages-are-there",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-words-do-most-of-the-work",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "how-lost-scripts-are-read",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "entropy",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "signal-detection",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "natural-selection",
+  "what-computers-cannot-compute",
+  "how-a-chatbot-writes"
+ ],
+ "bindings": [
+  "d.vf",
+  "d.sch",
+  "d.new",
+  "e.vf",
+  "e.sch",
+  "e.new",
+  "b.dir",
+  "b.dist",
+  "l.list",
+  "l.rule",
+  "c.box",
+  "c.bits",
+  "c.old",
+  "k.right"
+ ]
+}

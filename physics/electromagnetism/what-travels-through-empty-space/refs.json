@@ -148,6 +148,16 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch9.limit",
+   "to": "where-is-everybody",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "how-radar-works",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch10.p2",
    "to": "reflection-refraction",
    "anchor": null
@@ -181,6 +191,11 @@
    "from": "ch11.p5",
    "to": "why-chips-are-hard",
    "anchor": "ch6"
+  },
+  {
+   "from": "ch11.limit",
+   "to": "how-radar-works",
+   "anchor": "ch11"
   },
   {
    "from": "ch12.d8",
@@ -306,11 +321,50 @@
    ]
   },
   {
+   "from": "where-is-everybody",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
    "from": "why-cooking-times-vary",
    "links": [
     {
      "from": "ch8",
      "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "what-entanglement-is",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-radar-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch11"
+    },
+    {
+     "from": "ch2",
+     "to": "ch9"
+    },
+    {
+     "from": "ch10",
+     "to": "ch7"
+    },
+    {
+     "from": "ch11",
+     "to": "ch11"
     }
    ]
   },

@@ -91,6 +91,10 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "control", name: { zh: "控制工程", en: "Control Engineering" } },
     { id: "structures", name: { zh: "结构工程", en: "Structural Engineering" } },
     { id: "flight", name: { zh: "飞行", en: "Flight" } },
+    { id: "ships", name: { zh: "船舶", en: "Ships" } },
+    { id: "machines", name: { zh: "机械", en: "Machines" } },
+    { id: "materials", name: { zh: "材料", en: "Materials" } },
+    { id: "rail", name: { zh: "铁路", en: "Rail" } },
     { id: "making", name: { zh: "动手制造", en: "Making Things" } }
   ],
   "probability": [
@@ -184,7 +188,8 @@ window.KNOWLEDGE_SUBTOPICS = {
   "history": [
     { id: "economy", name: { zh: "经济史", en: "Economic History" } },
     { id: "states", name: { zh: "国家与王朝", en: "States and Dynasties" } },
-    { id: "technology", name: { zh: "技术史", en: "Technology" } }
+    { id: "technology", name: { zh: "技术史", en: "Technology" } },
+    { id: "evidence", name: { zh: "史料与断代", en: "Evidence and Dating" } }
   ],
   "philosophy": [
     { id: "reasoning", name: { zh: "推理与论证", en: "Reasoning" } },
@@ -199,7 +204,9 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "phonology", name: { zh: "语音与音系", en: "Phonetics & Phonology" } },
     { id: "statistics", name: { zh: "语言统计", en: "Language Statistics" } },
     { id: "writing", name: { zh: "文字", en: "Writing" } },
+    { id: "poetry", name: { zh: "诗歌", en: "Poetry" } },
     { id: "change", name: { zh: "语言变化", en: "Language Change" } },
+    { id: "origins", name: { zh: "语言的本质与起源", en: "Nature & Origins of Language" } },
     { id: "learning", name: { zh: "语言学习", en: "Learning a Language" } }
   ],
   "arts": [
@@ -434,6 +441,36 @@ window.KNOWLEDGE_ESSAYS = [
   "how-a-trade-gets-done",
   "what-dark-matter-is",
   "how-lost-scripts-are-read",
+  "why-ships-float",
+  "why-achilles-catches-the-tortoise",
+  "how-qr-codes-work",
+  "what-caused-the-french-revolution",
+  "how-hurricanes-form",
+  "how-carbon-dating-works",
+  "where-is-everybody",
+  "how-poems-keep-time",
+  "what-causes-ice-ages",
+  "why-oil-and-water-dont-mix",
+  "why-volcanoes-erupt",
+  "why-things-keep-spinning",
+  "how-buildings-survive-earthquakes",
+  "what-entanglement-is",
+  "how-the-pyramids-were-built",
+  "what-the-columbian-exchange-changed",
+  "how-radar-works",
+  "how-cells-divide",
+  "how-cells-make-energy",
+  "which-shapes-tile-a-floor",
+  "how-trains-stay-on-track",
+  "why-chocolate-turns-white",
+  "why-concrete-hardens",
+  "how-instruments-make-sound",
+  "how-elevators-work",
+  "how-many-languages-are-there",
+  "why-bicycles-stay-upright",
+  "how-lightning-forms",
+  "do-animals-have-language",
+  "is-time-travel-possible",
   "scarcity-moves"
 ];
 
@@ -2356,6 +2393,13 @@ window.KNOWLEDGE_PAGES = [
     category: "arts", subtopic: "film", stage: "senior", status: "live", path: "arts/film/how-film-editing-works/", created: "2026-12-24"
   },
   {
+    slug: "how-instruments-make-sound",
+    title: { zh: "乐器发声原理：琴弦、笛子和鼓怎么发出声音", en: "How Do Instruments Make Sound? Strings, Pipes and Drums" },
+    desc: { zh: "琴弦自己几乎不出声，笛子里振动的是空气，普通的鼓皮没有明确音高。从吉他、琵琶、钢琴讲到笛子、单簧管、小号和鼓，说清乐器怎么发声、音色为什么不同。五个可以动手、按了才响的模型，声音都由浏览器现场合成。", en: "A string alone is almost silent, a flute vibrates only its air, and most drums have no clear pitch. Hear how guitars, pianos, flutes and drums make sound." },
+    tags: [{ zh: "乐器", en: "Musical Instruments" }, { zh: "声学", en: "Acoustics" }, { zh: "音色", en: "Timbre" }, { zh: "声音合成", en: "Sound Synthesis" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "music", stage: "senior", status: "live", path: "arts/music/how-instruments-make-sound/", created: "2026-12-24"
+  },
+  {
     slug: "why-notes-sound-good-together",
     title: { zh: "为什么有些音放在一起好听", en: "Why Some Notes Sound Good Together" },
     desc: { zh: "一个音其实是一叠泛音；两个音的泛音撞在一起会拍、会发糙。把粗糙加起来，简单的频率比自己冒出来；再把五度一个个叠上去，就明白钢琴为什么一个八度是十二个键。八个可以听、可以拖动的模型。", en: "A note is really a stack of harmonics, and when two notes' harmonics collide they beat and turn rough. Add up the roughness and the simple frequency ratios appear on their own; stack fifths one by one and you see why a piano has twelve keys to the octave. Eight models you can hear and drag." },
@@ -2384,11 +2428,32 @@ window.KNOWLEDGE_PAGES = [
     category: "arts", subtopic: "visual", stage: "senior", status: "live", path: "arts/visual/how-perspective-works/", created: "2026-12-23"
   },
   {
+    slug: "which-shapes-tile-a-floor",
+    title: { zh: "密铺：哪些图形能铺满地面，为什么只有 17 种花纹", en: "What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats" },
+    desc: { zh: "密铺是什么意思？哪些图形能铺满地面，为什么正五边形不行、任意四边形都行，花纹为什么只有 17 种，还有一块永远铺不出重复的砖。六个可以动手的模型。", en: "What a tessellation is, with examples: which shapes tile a floor, why there are 17 wallpaper patterns, and the hat, a single tile that never repeats. Six models to try." },
+    tags: [{ zh: "密铺", en: "Tessellation" }, { zh: "对称", en: "Symmetry" }, { zh: "非周期铺砌", en: "Aperiodic Tiling" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "visual", stage: "senior", status: "live", path: "arts/visual/which-shapes-tile-a-floor/", created: "2026-12-24"
+  },
+  {
     slug: "how-bacteria-beat-antibiotics",
     title: { zh: "细菌耐药性是怎么产生的", en: "How Antibiotic Resistance Works" },
     desc: { zh: "细菌耐药性是怎么产生的？超级细菌是什么？抗生素要不要吃完一个疗程？从细菌和病毒的区别讲到基因传抄、医院与农场、新药和噬菌体，配五个可以动手的模型。", en: "How do bacteria become resistant to antibiotics, and what is a superbug? Selection, shared genes, finishing the course, hospitals, farms and new drugs." },
     tags: [{ zh: "生物", en: "Biology" }, { zh: "细菌", en: "Bacteria" }, { zh: "抗生素", en: "Antibiotics" }, { zh: "长文", en: "Long-form Essay" }],
     category: "biology", subtopic: "cells", stage: "senior", status: "live", path: "biology/cells/how-bacteria-beat-antibiotics/", created: "2026-12-24"
+  },
+  {
+    slug: "how-cells-divide",
+    title: { zh: "细胞是怎么分裂的", en: "How Cells Divide" },
+    desc: { zh: "有丝分裂分哪几个时期？细胞为什么要分裂，而不是一直长大？46 条染色体怎样一条不多、一条不少地分到两边？用五个可以动手的模型讲清细胞周期、纺锤体和检查点，再讲减数分裂为什么会出错。", en: "The stages of mitosis in order, the phases of the cell cycle, why cells divide instead of growing, and how 46 chromosomes are shared without losing one." },
+    tags: [{ zh: "生物", en: "Biology" }, { zh: "细胞", en: "The Cell" }, { zh: "有丝分裂", en: "Mitosis" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "biology", subtopic: "cells", stage: "senior", status: "live", path: "biology/cells/how-cells-divide/", created: "2026-12-24"
+  },
+  {
+    slug: "how-cells-make-energy",
+    title: { zh: "细胞呼吸：食物是怎么变成 ATP 的", en: "Cellular Respiration Explained: How Cells Turn Food into ATP" },
+    desc: { zh: "吃下去的糖怎么变成肌肉能用的 ATP？从糖酵解、三羧酸循环、电子传递到会转的 ATP 合酶，讲清一个葡萄糖换几个 ATP、没有氧怎么办，以及“ATP 的能量存在键里”错在哪，附五个可动手的模型。", en: "Cellular respiration step by step: glycolysis, the Krebs cycle, electron transport and the spinning ATP synthase, and why books say 38, 32 or 30 ATP." },
+    tags: [{ zh: "细胞呼吸", en: "Cellular Respiration" }, { zh: "线粒体", en: "Mitochondria" }, { zh: "生物化学", en: "Biochemistry" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "biology", subtopic: "cells", stage: "senior", status: "live", path: "biology/cells/how-cells-make-energy/", created: "2026-12-24"
   },
   {
     slug: "how-genes-become-traits",
@@ -2762,6 +2827,27 @@ window.KNOWLEDGE_PAGES = [
     category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/what-dark-matter-is/", created: "2026-12-24"
   },
   {
+    slug: "where-is-everybody",
+    title: { zh: "费米悖论：宇宙这么大，外星人在哪里", en: "The Fermi Paradox Explained: The Drake Equation and Where Everybody Is" },
+    desc: { zh: "费米悖论的简单解释：星星那么多，为什么一个邻居都没听见？五个能动手的模型，讲清德雷克公式、大过滤器、黑暗森林各说了什么，哪些数量过，哪些只是猜。", en: "The Fermi paradox explained simply: so many stars, so why no neighbours? Five models you can run on the Drake equation, the great filter and how little we have searched." },
+    tags: [{ zh: "费米悖论", en: "Fermi Paradox" }, { zh: "德雷克公式", en: "Drake Equation" }, { zh: "天文", en: "Astronomy" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/where-is-everybody/", created: "2026-12-24"
+  },
+  {
+    slug: "how-hurricanes-form",
+    title: { zh: "台风是怎么形成的，和飓风有什么区别", en: "How Do Hurricanes Form? Hurricane vs Typhoon vs Cyclone" },
+    desc: { zh: "台风、飓风、气旋是同一种风暴。一团雷雨怎样借温暖的海水长成旋涡，为什么会转，强度有没有上限，预测锥是什么意思，为什么水常常比风更危险。五个能动手的模型。", en: "Hurricanes, typhoons and cyclones are the same storm. How they form step by step, why they spin, what limits them, and what the forecast cone really means." },
+    tags: [{ zh: "台风", en: "Hurricanes" }, { zh: "天气", en: "Weather" }, { zh: "气候", en: "Climate" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "climate", stage: "senior", status: "live", path: "earth/climate/how-hurricanes-form/", created: "2026-12-24"
+  },
+  {
+    slug: "how-lightning-forms",
+    title: { zh: "闪电是怎么形成的？雷声又是怎么来的", en: "How Does Lightning Form, and What Causes Thunder?" },
+    desc: { zh: "云里的冰粒互相碰撞，把正负电分开，空气被击穿，就有了闪电；通道里的空气猛然受热膨胀，就有了雷声。打雷离你多远，为什么总打高的东西，车里为什么比较安全。六个能动手的模型。", en: "How lightning forms in clouds, step by step: how charge builds up, whether it strikes up or down, why thunder rumbles, and how far away lightning is." },
+    tags: [{ zh: "闪电", en: "Lightning" }, { zh: "天气", en: "Weather" }, { zh: "电", en: "Electricity" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "climate", stage: "senior", status: "live", path: "earth/climate/how-lightning-forms/", created: "2026-12-24"
+  },
+  {
     slug: "how-ocean-currents-work",
     title: { zh: "洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别", en: "What Causes Ocean Currents? And How El Niño and La Niña Differ" },
     desc: { zh: "风拖着海面走，地球自转让水偏到一旁，冷而咸的水沉进深海。从黑潮、温盐环流讲到厄尔尼诺和拉尼娜的区别，配六个能动手的模型。", en: "What causes ocean currents? Wind, the Earth’s spin, and cold salty water that sinks. Then how El Niño and La Niña differ, with six models you can try." },
@@ -2776,6 +2862,13 @@ window.KNOWLEDGE_PAGES = [
     category: "earth", subtopic: "climate", stage: "university", status: "live", path: "earth/climate/how-weather-is-forecast/", created: "2026-12-02"
   },
   {
+    slug: "what-causes-ice-ages",
+    title: { zh: "冰河时期是怎么来的：米兰科维奇循环", en: "What Caused the Ice Ages? Milankovitch Cycles Explained" },
+    desc: { zh: "冰河时期形成的原因是什么，多少年一次，下一次什么时候来？从地球轨道的三种摇晃讲起，看冰、海洋和二氧化碳怎样把它放大，配六个能动手的模型。", en: "What caused the ice ages, what ended the last one, and is another coming? Milankovitch cycles explained step by step, with ice, oceans, CO2 and six models to try." },
+    tags: [{ zh: "冰期", en: "Ice Ages" }, { zh: "米兰科维奇循环", en: "Milankovitch Cycles" }, { zh: "古气候", en: "Past Climate" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "climate", stage: "senior", status: "live", path: "earth/climate/what-causes-ice-ages/", created: "2026-12-24"
+  },
+  {
     slug: "how-rocks-form",
     title: { zh: "三大类岩石是怎么形成的，又怎么知道它几岁", en: "The Rock Cycle: Three Types of Rock and How We Know Their Age" },
     desc: { zh: "岩浆岩、沉积岩、变质岩各是怎么来的，花岗岩和玄武岩有什么区别，岩石循环为什么不是一个圈，又怎么用铀和铅算出石头的年龄。配六个能动手的模型。", en: "How igneous, sedimentary and metamorphic rocks form, why the rock cycle is not a circle, and how uranium and lead tell us how old a rock is." },
@@ -2788,6 +2881,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "新闻里的“7 级”量的是断层滑了多大一块、滑了多远；你家晃得多厉害要看距离、深度和地基；地震可以算概率，却报不出日子。八个可以拖动的模型：弹簧木块、矩震级、烈度衰减、预警秒数、木块网格、古登堡—里克特定律、余震概率和一场预测游戏。", en: "The “7” in the news measures how much fault slipped and how far; how hard your home shakes depends on distance, depth and ground; earthquakes have probabilities but no dates. Eight models you can push: a spring and block, moment magnitude, intensity fall-off, warning seconds, a sheet of blocks, the Gutenberg–Richter law, aftershock odds and a prediction game." },
     tags: [{ zh: "地震", en: "Earthquakes" }, { zh: "震级", en: "Magnitude" }, { zh: "地震预测", en: "Earthquake Forecasting" }, { zh: "长文", en: "Long-form Essay" }],
     category: "earth", subtopic: "geo", stage: "senior", status: "live", path: "earth/geo/what-magnitude-means/", created: "2026-11-18"
+  },
+  {
+    slug: "why-volcanoes-erupt",
+    title: { zh: "火山为什么会喷发，为什么有的流、有的炸", en: "Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes" },
+    desc: { zh: "岩浆从哪来，为什么会喷；同样是岩浆，为什么夏威夷的慢慢流，皮纳图博却炸了。讲清气体、黏稠度、火山类型、喷发指数，以及科学家能提前多久知道。配六个能动手的模型。", en: "Why volcanoes erupt, why some flow and others explode, the types of volcanoes, how eruptions are measured, and how far ahead scientists can warn." },
+    tags: [{ zh: "火山", en: "Volcanoes" }, { zh: "岩浆", en: "Magma" }, { zh: "自然灾害", en: "Natural hazards" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "geo", stage: "senior", status: "live", path: "earth/geo/why-volcanoes-erupt/", created: "2026-12-24"
   },
   {
     slug: "why-some-countries-got-rich",
@@ -2944,11 +3044,53 @@ window.KNOWLEDGE_PAGES = [
     category: "engineering", subtopic: "flight", stage: "senior", status: "live", path: "engineering/flight/why-planes-fly/", created: "2026-12-22"
   },
   {
+    slug: "how-elevators-work",
+    title: { zh: "电梯会突然坠落吗？", en: "Can an Elevator Fall?" },
+    desc: { zh: "钢丝绳断了，是什么把电梯停住的？从配重、曳引轮到限速器和安全钳，动手试六个模型，看清跳起来有没有用、为什么总要等，以及被困时官方怎么说。", en: "If the cable snaps, what stops an elevator? Try six models of counterweights, grip and safety brakes, see if jumping helps, and read what to do when stuck." },
+    tags: [{ zh: "电梯", en: "Elevators" }, { zh: "机械", en: "Machines" }, { zh: "安全", en: "Safety" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "engineering", subtopic: "machines", stage: "senior", status: "live", path: "engineering/machines/how-elevators-work/", created: "2026-12-24"
+  },
+  {
+    slug: "why-bicycles-stay-upright",
+    title: { zh: "自行车为什么骑起来不会倒：平衡、转弯、变速和刹车", en: "How Do Bicycles Stay Upright, and How Do Gears Work?" },
+    desc: { zh: "自行车往哪边倒，前轮就往哪边拐，让轮子回到重心下面。不全靠陀螺效应，也不是未解之谜。这篇讲清没人骑的车为什么也能跑一段、右转为什么要先向左一点、变速怎么省力、力气花在哪里，以及刹前轮会不会翻。", en: "A bicycle stays up by steering into each fall, and it is not only the gyroscope. Why riderless bikes balance, how gears save effort, and will the front brake flip you?" },
+    tags: [{ zh: "自行车", en: "Bicycles" }, { zh: "力学", en: "Mechanics" }, { zh: "机械", en: "Machines" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "engineering", subtopic: "machines", stage: "senior", status: "live", path: "engineering/machines/why-bicycles-stay-upright/", created: "2026-12-24"
+  },
+  {
     slug: "why-3d-prints-fail",
     title: { zh: "3D 打印是怎么打出来的，又为什么会失败", en: "How 3D Printing Works, and Why Prints Fail" },
     desc: { zh: "3D 打印件为什么会翘边、拉丝、从平台上脱落、沿着层断开？从塑料受热、冷却和收缩讲起，分清哪些有测量、哪些是经验，最后给出每种毛病该先改的一件事。", en: "Why do 3D prints warp, string, come loose or split between layers? The physics of heat, shrinkage and flow, and the one thing to change first for each fault." },
     tags: [{ zh: "3D 打印", en: "3D Printing" }, { zh: "制造", en: "Making" }, { zh: "材料", en: "Materials" }, { zh: "长文", en: "Long-form Essay" }],
     category: "engineering", subtopic: "making", stage: "senior", status: "live", path: "engineering/making/why-3d-prints-fail/", created: "2026-12-23"
+  },
+  {
+    slug: "why-concrete-hardens",
+    title: { zh: "混凝土为什么会变硬，为什么又会开裂？", en: "Why Does Concrete Harden, and Why Does It Crack?" },
+    desc: { zh: "混凝土不是晾干的，是水泥和水反应长出了新的固体，所以在水下也能变硬。动手试水灰比、养护、钢筋、收缩和碳化，看懂它为什么开裂，古罗马混凝土又为什么留到今天。", en: "Concrete doesn't dry hard. Cement reacts with water and grows a new solid, even under water. Six labs on curing, steel and cracks, and why Roman concrete lasted." },
+    tags: [{ zh: "混凝土", en: "Concrete" }, { zh: "材料", en: "Materials" }, { zh: "结构工程", en: "Structural Engineering" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "engineering", subtopic: "materials", stage: "senior", status: "live", path: "engineering/materials/why-concrete-hardens/", created: "2026-12-24"
+  },
+  {
+    slug: "how-trains-stay-on-track",
+    title: { zh: "火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮", en: "How Do Trains Stay on the Track? Wheels, Curves, Rails and Maglev" },
+    desc: { zh: "火车不是靠轮缘卡在铁轨上的。车轮有一点斜，两个轮子固定在一根轴上，偏了会自己滚回来。这篇讲清火车怎么转弯、为什么会晃、什么情况会脱轨、铁轨为什么有缝隙、下面为什么铺石子，以及磁悬浮的原理。", en: "Train wheels are slightly cone-shaped, so they steer themselves. How trains turn, why they sway or derail, why tracks have gaps and rocks, and how maglev works." },
+    tags: [{ zh: "铁路", en: "Railways" }, { zh: "高铁", en: "High-speed Rail" }, { zh: "磁悬浮", en: "Maglev" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "engineering", subtopic: "rail", stage: "senior", status: "live", path: "engineering/rail/how-trains-stay-on-track/", created: "2026-12-24"
+  },
+  {
+    slug: "why-ships-float",
+    title: { zh: "轮船为什么能浮在水面上，泰坦尼克号为什么会沉", en: "Why Do Ships Float, and Why Did the Titanic Sink?" },
+    desc: { zh: "轮船为什么能浮在水面上又不翻？从排水量、载重线、重心和浮心讲到自由液面与水密隔舱，再用 1912 年的调查记录解释泰坦尼克号为什么沉没。带六个可以动手的模型。", en: "Why ships float and don't tip over: displacement, load lines, centre of gravity, free surface and watertight compartments, then why the Titanic sank." },
+    tags: [{ zh: "船舶", en: "Ships" }, { zh: "稳性", en: "Stability" }, { zh: "泰坦尼克号", en: "Titanic" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "engineering", subtopic: "ships", stage: "senior", status: "live", path: "engineering/ships/why-ships-float/", created: "2026-12-24"
+  },
+  {
+    slug: "how-buildings-survive-earthquakes",
+    title: { zh: "高楼怎么抗震？", en: "How Do Buildings Withstand Earthquakes?" },
+    desc: { zh: "地震推楼，靠的是楼自己的重量。高楼怕慢晃，矮楼怕快晃；规范先保人命，允许楼受损。用真实地震记录试反应谱、底层空旷、隔震垫和台北 101 的阻尼器，并列出官方避震建议。", en: "Shaking pushes a building through its own weight. See why height matters, why codes allow damage, and what base isolation and the Taipei 101 damper really do." },
+    tags: [{ zh: "抗震", en: "Earthquake Engineering" }, { zh: "结构工程", en: "Structural Engineering" }, { zh: "振动", en: "Vibration" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "engineering", subtopic: "structures", stage: "senior", status: "live", path: "engineering/structures/how-buildings-survive-earthquakes/", created: "2026-12-24"
   },
   {
     slug: "why-bridges-stand",
@@ -2972,11 +3114,25 @@ window.KNOWLEDGE_PAGES = [
     category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/why-browning-tastes-good/", created: "2026-12-10"
   },
   {
+    slug: "why-chocolate-turns-white",
+    title: { zh: "巧克力为什么会变白", en: "Why Does Chocolate Turn White?" },
+    desc: { zh: "巧克力变白是发霉吗？常见的是油霜或糖霜，但光看外表不能排除发霉。从可可脂的六种晶型讲到调温、清脆的一声“啪”、水为什么让巧克力结块，以及怎么存放。配五个可以动手的模型。", en: "The white coating is often fat or sugar that has moved, but looks alone cannot rule out mould. How tempering works, why water ruins it, how to store it." },
+    tags: [{ zh: "巧克力", en: "Chocolate" }, { zh: "结晶", en: "Crystallisation" }, { zh: "食品科学", en: "Food Science" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/why-chocolate-turns-white/", created: "2026-12-24"
+  },
+  {
     slug: "why-cooking-times-vary",
     title: { zh: "一块肉要煮多久", en: "How Long Food Takes to Cook" },
     desc: { zh: "厚一倍的肉，为什么要煮四倍的时间？这篇从热怎样一层层传进食物讲起：水、蒸汽、烤箱和锅为什么快慢不同，扩散时间为什么和厚度的平方成正比，鸡蛋和肉里的蛋白质在几度凝固，胶原为什么要炖几个小时，低温慢煮怎样把温度和时间拆开，离火以后为什么还在熟，高原和高压锅改的是哪个数，微波是不是从里面加热，杀菌为什么是温度乘时间。六个可以动手的模型，最后是前沿和一套给新食材估时间的办法。", en: "Why does a piece of meat twice as thick take four times as long? Starting from how heat works its way into food layer by layer: why water, steam, an oven and a pan differ, why the diffusion time grows with the square of the thickness, at what temperatures the proteins in eggs and meat set, why collagen needs hours of braising, how sous vide separates temperature from time, why food keeps cooking off the heat, what altitude and a pressure cooker change, whether a microwave heats from the inside, and why killing bacteria is temperature times time; six hands-on models, ending at the frontier and a way to estimate the time for a food you have never cooked." },
     tags: [{ zh: "烹饪", en: "Cooking" }, { zh: "热传导", en: "Heat Conduction" }, { zh: "食品科学", en: "Food Science" }, { zh: "物理", en: "Physics" }, { zh: "长文", en: "Long-form Essay" }],
     category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/why-cooking-times-vary/", created: "2026-12-10"
+  },
+  {
+    slug: "why-oil-and-water-dont-mix",
+    title: { zh: "油和水为什么不相溶", en: "Why Don't Oil and Water Mix?" },
+    desc: { zh: "油和水并不互相排斥，只是水分子彼此拉得更紧。从这一点出发，讲清沙拉汁为什么分层、蛋黄酱怎么做和怎么救、肥皂怎么去油，以及溢油分散剂的得失，附可动手的模型。", en: "Oil and water don't repel each other; water holds on to water more tightly. What that explains about mayonnaise, soap, butter and oil spills, with labs." },
+    tags: [{ zh: "食品科学", en: "Food Science" }, { zh: "乳化", en: "Emulsions" }, { zh: "分子间作用", en: "Molecular Forces" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/why-oil-and-water-dont-mix/", created: "2026-12-24"
   },
   {
     slug: "how-coffee-and-tea-extract",
@@ -3063,6 +3219,13 @@ window.KNOWLEDGE_PAGES = [
     category: "history", subtopic: "economy", stage: "senior", status: "live", path: "history/economy/what-the-black-death-changed/", created: "2026-12-23"
   },
   {
+    slug: "what-the-columbian-exchange-changed",
+    title: { zh: "哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界", en: "What Was the Columbian Exchange? Crops, Diseases and People After 1492" },
+    desc: { zh: "哥伦布大交换是什么，哪些作物、动物和疾病过了海？美洲原住民死了多少人，为什么数字差这么多，奴隶贸易、土豆和玉米又改变了什么？三个可以动手的模型。", en: "The Columbian Exchange explained: which foods, animals and diseases crossed the Atlantic after 1492, how many Indigenous people died, and what potatoes changed." },
+    tags: [{ zh: "哥伦布大交换", en: "Columbian Exchange" }, { zh: "地理大发现", en: "Age of Exploration" }, { zh: "美洲原住民", en: "Indigenous Americas" }, { zh: "大西洋奴隶贸易", en: "Atlantic slave trade" }, { zh: "土豆", en: "potato" }, { zh: "玉米", en: "maize" }],
+    category: "history", subtopic: "economy", stage: "senior", status: "live", path: "history/economy/what-the-columbian-exchange-changed/", created: "2026-12-24"
+  },
+  {
     slug: "why-farming-began",
     title: { zh: "新石器革命：人类为什么开始种地", en: "The Neolithic Revolution: Why Did Humans Start Farming?" },
     desc: { zh: "人类为什么开始种地，农业是怎么起源的，水稻起源于哪里？用五个可以动手的模型，把气候、人口、宴会等几种解释和谷粒、骨头、古 DNA 的证据放在一起看。", en: "Why did humans start farming, and was agriculture a mistake? Five hands-on models test the causes of the Neolithic Revolution against seeds, bones and DNA." },
@@ -3077,6 +3240,13 @@ window.KNOWLEDGE_PAGES = [
     category: "history", subtopic: "economy", stage: "senior", status: "live", path: "history/economy/why-the-industrial-revolution-started-in-britain/", created: "2026-12-10"
   },
   {
+    slug: "how-carbon-dating-works",
+    title: { zh: "碳 14 测年法的原理：能测多老，误差有多大", en: "How Does Carbon Dating Work, and How Accurate Is It?" },
+    desc: { zh: "碳 14 测年数的是死后还剩多少碳 14。最多测到约五万年，测不了恐龙、石头和金属；算出的年份要用树轮校准，常常给出好几段。配五个能动手的模型，讲清误差、污染、海鲜效应、裹尸布和夏商周断代。", en: "Carbon dating measures how much carbon-14 is left since something died. How far back it goes, how accurate it is, and why it cannot date dinosaurs or rocks." },
+    tags: [{ zh: "碳 14", en: "Radiocarbon" }, { zh: "断代", en: "Dating methods" }, { zh: "考古", en: "Archaeology" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "history", subtopic: "evidence", stage: "senior", status: "live", path: "history/evidence/how-carbon-dating-works/", created: "2026-12-24"
+  },
+  {
     slug: "how-the-keju-selected-officials",
     title: { zh: "科举制度：考试流程、录取率和谁考得上", en: "The Chinese Imperial Examination (Keju): How It Worked and Who Passed" },
     desc: { zh: "科举一共要考几级？秀才、举人、贡士、进士各是什么？录取率到底是百分之几？讲清每个数字的分母，再看糊名誊录、分省名额、八股文、作弊、花费，以及寒门究竟上去了多少。五个可以动手的模型，十张示意图。", en: "How China's imperial examination worked, stage by stage: who could sit it, real pass rates and what they count, cheating, the eight-legged essay, and who rose." },
@@ -3084,11 +3254,25 @@ window.KNOWLEDGE_PAGES = [
     category: "history", subtopic: "states", stage: "senior", status: "live", path: "history/states/how-the-keju-selected-officials/", created: "2026-12-23"
   },
   {
+    slug: "what-caused-the-french-revolution",
+    title: { zh: "法国大革命的原因：债务、面包和一张选票", en: "What Caused the French Revolution? Debt, Bread and How Votes Were Counted" },
+    desc: { zh: "国王缺钱，加不了税，只好召开停了 175 年的三级会议；同一个春天，面包贵到顶点；而会议卡在怎么数票上。六个可以动手的模型，带你走过债务、面包账、投票规则和大恐慌，再听几派史学家各自怎么说。", en: "What caused the French Revolution of 1789? War debt, dear bread and a quarrel over how to count votes, with six hands-on models and what historians dispute." },
+    tags: [{ zh: "法国大革命", en: "French Revolution" }, { zh: "国家兴衰", en: "Rise and Fall of States" }, { zh: "三级会议", en: "Estates-General" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "history", subtopic: "states", stage: "senior", status: "live", path: "history/states/what-caused-the-french-revolution/", created: "2026-12-24"
+  },
+  {
     slug: "why-dynasties-cycle",
     title: { zh: "王朝为什么兴衰：“周期”是真的吗", en: "Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle" },
     desc: { zh: "一个运转了两百年的国家，是被外面打垮的，还是自己先空了？从 64 个政权的寿命讲起，逐个检验人口与财政、土地逃税、精英过剩、复杂性、团结消退、气候瘟疫和外敌这几种解释，再认真看一遍对“王朝周期”本身的反驳。六个可以动手的模型，九张示意图。", en: "Was a two-hundred-year-old state broken from outside, or already hollow? The dynastic cycle tested against 64 regimes, money, elites, climate and war." },
     tags: [{ zh: "中国历史", en: "Chinese History" }, { zh: "国家兴衰", en: "Rise and Fall of States" }, { zh: "王朝周期", en: "Dynastic Cycle" }, { zh: "长文", en: "Long-form Essay" }],
     category: "history", subtopic: "states", stage: "senior", status: "live", path: "history/states/why-dynasties-cycle/", created: "2026-12-23"
+  },
+  {
+    slug: "how-the-pyramids-were-built",
+    title: { zh: "金字塔是怎么建成的：石头、坡道和人力的账", en: "How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour" },
+    desc: { zh: "胡夫金字塔是怎么建成的？就近采石、尼罗河运石、雪橇和坡道，加上几千到几万名轮班的工人。讲清哪些有实物和日记作证，哪些还不知道，配五个能动手的模型，自己算坡道和人数。", en: "How were the pyramids built? What a foreman’s diary, a workers’ town and wet sand tell us, what is still unknown about the ramps, and five models to try." },
+    tags: [{ zh: "古埃及", en: "Ancient Egypt" }, { zh: "金字塔", en: "Pyramids" }, { zh: "考古", en: "Archaeology" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "history", subtopic: "technology", stage: "senior", status: "live", path: "history/technology/how-the-pyramids-were-built/", created: "2026-12-24"
   },
   {
     slug: "why-inventions-spread-slowly",
@@ -3210,11 +3394,32 @@ window.KNOWLEDGE_PAGES = [
     category: "language", subtopic: "change", stage: "senior", status: "live", path: "language/change/how-languages-change/", created: "2026-12-23"
   },
   {
+    slug: "how-many-languages-are-there",
+    title: { zh: "世界上有多少种语言？为什么各家数字不一样", en: "How Many Languages Are There in the World? Why the Counts Differ" },
+    desc: { zh: "世界上有多少种语言？大约 7000 种，可两本权威目录有八百多个条目对不上。语言和方言怎么分，最古老的语言是哪一种，语言消失得有多快。六个可以动手的模型。", en: "How many languages are there in the world? About 7,000, yet the two main catalogues disagree on over 800. Language or dialect, the oldest, how fast they go." },
+    tags: [{ zh: "语言数量", en: "Counting Languages" }, { zh: "语言与方言", en: "Language or Dialect" }, { zh: "语言多样性", en: "Language Diversity" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "language", subtopic: "change", stage: "senior", status: "live", path: "language/change/how-many-languages-are-there/", created: "2026-12-24"
+  },
+  {
     slug: "why-learning-a-language-is-hard",
     title: { zh: "学会一门外语要多久，成年人为什么学得慢", en: "How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?" },
     desc: { zh: "美国外交官学法语约 30 周，学汉语约 88 周，而且是全天学。时间花在哪里：听不出的音、背不完的词、说不出口的句子。有没有年龄的门槛，哪些学法有对照研究。", en: "How long does it take to learn a language? About 30 weeks full time for French, 88 for Chinese. Where the hours go, what age changes, and what helps." },
     tags: [{ zh: "外语学习", en: "Language Learning" }, { zh: "记忆", en: "Memory" }, { zh: "语音", en: "Speech Sounds" }, { zh: "长文", en: "Long-form Essay" }],
     category: "language", subtopic: "learning", stage: "senior", status: "live", path: "language/learning/why-learning-a-language-is-hard/", created: "2026-12-24"
+  },
+  {
+    slug: "do-animals-have-language",
+    title: { zh: "动物有语言吗：从蜜蜂的舞蹈说起", en: "Do Animals Have Language? What Bees, Birds and Whales Can Say" },
+    desc: { zh: "动物有语言吗？动物会交流，有些叫声确实在说外面的事；算不算语言，要看怎么定义。蜜蜂跳舞、猴子报警、鲸的咔嗒声、学手语的猩猩，附六个可以动手的模型。", en: "Do animals have language? They communicate, and some calls carry news about the world. Whether that is language depends on the definition. Six models to try." },
+    tags: [{ zh: "动物交流", en: "Animal Communication" }, { zh: "语言的定义", en: "What Counts as Language" }, { zh: "蜜蜂舞蹈", en: "Waggle Dance" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "language", subtopic: "origins", stage: "senior", status: "live", path: "language/origins/do-animals-have-language/", created: "2026-12-24"
+  },
+  {
+    slug: "how-poems-keep-time",
+    title: { zh: "平仄怎么分：格律诗和英文诗的节奏是怎么来的", en: "What Is Iambic Pentameter? How Poems Keep Time in English and Chinese" },
+    desc: { zh: "平仄怎么分，入声字怎么办，“一三五不论”对不对，什么叫五步抑扬格。把唐诗和莎士比亚并排放，看两种诗各数什么。五个可以动手的模型。", en: "What iambic pentameter is, with examples, how to scan a poem for meter, and how Chinese verse does the same job with tones. Five models to try, from Shakespeare to Du Fu." },
+    tags: [{ zh: "平仄", en: "Chinese Tonal Verse" }, { zh: "五步抑扬格", en: "Iambic Pentameter" }, { zh: "格律诗", en: "Poetic Metre" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "language", subtopic: "poetry", stage: "senior", status: "live", path: "language/poetry/how-poems-keep-time/", created: "2026-12-24"
   },
   {
     slug: "why-a-few-words-do-most-of-the-work",
@@ -3287,6 +3492,13 @@ window.KNOWLEDGE_PAGES = [
     category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/how-science-decides/", created: "2026-12-23"
   },
   {
+    slug: "why-achilles-catches-the-tortoise",
+    title: { zh: "芝诺悖论错在哪里，忒修斯之船还是原来那艘吗", en: "Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained" },
+    desc: { zh: "阿喀琉斯为什么追得上乌龟？飞矢为什么会动？一堆沙、忒修斯之船和“这句话是假的”又该怎么解？动手拆开五个著名悖论，看每种解法放弃了什么，也看哪些至今没有定论。", en: "Zeno’s paradox explained, with the Ship of Theseus, the sorites paradox and the liar: choose which claim to give up, and see what each solution costs." },
+    tags: [{ zh: "悖论", en: "Paradoxes" }, { zh: "哲学", en: "Philosophy" }, { zh: "逻辑", en: "Logic" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/why-achilles-catches-the-tortoise/", created: "2026-12-24"
+  },
+  {
     slug: "what-travels-through-empty-space",
     title: { zh: "信号穿过真空的时候，到底是什么在传", en: "What Is Actually Travelling When a Signal Crosses Empty Space" },
     desc: { zh: "旅行者 1 号离我们一光日，中间什么都没有，信号还是到了。这篇从电场和磁场讲起：麦克斯韦的四条定律怎么让波自己跑起来，光速从哪两个常数里算出来，波怎么被甩出来、带着什么、遇到物质和大气会怎样，再到调制、链路预算、光纤、衍射极限和相控阵，最后是 2026 年的前沿。十四个可以动手的模型，每个都是真方程的缩小版。", en: "Voyager 1 is one light-day away with nothing in between, and its signal still arrives. This essay starts from electric and magnetic fields: how Maxwell's four laws make a wave that carries itself, how the speed of light falls out of two bench-top constants, how waves are radiated, what they carry, and what matter and the atmosphere do to them; then modulation, link budgets, optical fibre, the diffraction limit and phased arrays, and the frontier as of 2026. Fourteen hands-on models, each the real equation at small scale." },
@@ -3301,6 +3513,13 @@ window.KNOWLEDGE_PAGES = [
     category: "physics", subtopic: "mechanics", stage: "senior", status: "live", path: "physics/mechanics/how-fluids-flow/", created: "2026-12-23"
   },
   {
+    slug: "why-things-keep-spinning",
+    title: { zh: "转动惯量、力矩和角动量：转起来的东西为什么停不下来", en: "Torque, Moment of Inertia and Angular Momentum Explained" },
+    desc: { zh: "陀螺为什么不会倒？花样滑冰收手为什么越转越快？用六个可以动手的模型讲清转动惯量是什么意思、转动惯量与力矩的关系、角动量守恒，从落下的猫、自行车一直讲到脉冲星。", en: "Why does a spinning top not fall over? Why does a skater speed up? Torque, moment of inertia and angular momentum explained with six labs, from cats to pulsars." },
+    tags: [{ zh: "力学", en: "Mechanics" }, { zh: "转动", en: "Rotation" }, { zh: "角动量", en: "Angular Momentum" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "physics", subtopic: "mechanics", stage: "senior", status: "live", path: "physics/mechanics/why-things-keep-spinning/", created: "2026-12-24"
+  },
+  {
     slug: "how-a-reactor-stays-critical",
     title: { zh: "核反应堆怎么做到既不灭也不炸", en: "How a Reactor Stays Critical" },
     desc: { zh: "链式反应每一代都在翻倍，反应堆凭什么能稳稳停在“正好一倍”？这篇从原子核的衰变与半衰期讲起：一个中子换两三个、中子为什么要先慢下来、不到百分之一的缓发中子怎样留出操作余地、温度系数为什么决定稳不稳、停堆后的衰变热和乏燃料的时间尺度，八个可以动手的模型，最后是小型堆、第四代堆和建设成本的前沿。", en: "A chain reaction can double every generation, so how does a reactor sit at exactly one for decades? Starting from radioactive decay and half-life: two or three neutrons per neutron, why neutrons must be slowed down, how delayed neutrons (under one per cent) give all the room for control, why the sign of the temperature coefficient decides stability, decay heat after shutdown and the time scales of spent fuel; eight hands-on models, ending at the frontier of small modular reactors, Generation IV designs and construction cost." },
@@ -3313,6 +3532,20 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "广义相对论的通俗解释：高处的钟为什么走得快、快多少，为什么这一点点时间差就足以让苹果落地，时空弯曲是什么意思，爱因斯坦方程说了什么，以及水星、1919 年日食和原子钟怎样检验它。", en: "General relativity explained simply. How much faster clocks run higher up, why slow time makes an apple fall, what curved spacetime means, and how it was tested." },
     tags: [{ zh: "广义相对论", en: "General Relativity" }, { zh: "引力", en: "Gravity" }, { zh: "时间膨胀", en: "Time Dilation" }, { zh: "长文", en: "Long-form Essay" }],
     category: "physics", subtopic: "modern", stage: "senior", status: "live", path: "physics/modern/how-gravity-bends-time/", created: "2026-12-24"
+  },
+  {
+    slug: "is-time-travel-possible",
+    title: { zh: "时间旅行可能吗：祖父悖论怎么破解", en: "Is Time Travel Possible? The Grandfather Paradox Explained" },
+    desc: { zh: "时间旅行可能吗？去未来可以，而且已经用钟量过；回到过去没有人知道办法。讲清楚虫洞、祖父悖论、平行宇宙各说了什么，以及“量子计算机让时间倒流”的新闻错在哪里。", en: "Is time travel possible? To the future, yes: clocks have measured it. To the past, nobody knows a way. Wormholes, paradoxes and parallel worlds explained." },
+    tags: [{ zh: "悖论", en: "Paradoxes" }, { zh: "时间旅行", en: "Time Travel" }, { zh: "哲学", en: "Philosophy" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "physics", subtopic: "modern", stage: "senior", status: "live", path: "physics/modern/is-time-travel-possible/", created: "2026-12-24"
+  },
+  {
+    slug: "what-entanglement-is",
+    title: { zh: "量子纠缠是什么意思：两个粒子是不是事先商量好的", en: "Quantum Entanglement Explained: Did the Two Particles Agree in Advance?" },
+    desc: { zh: "量子纠缠的通俗解释：从一个可以自己玩的纸牌游戏开始，看事先商量为什么最多赢 75%，纠缠的粒子为什么能赢 85%，贝尔定理排除了什么，为什么仍然不能超光速传信，以及它现在有什么用。", en: "Quantum entanglement explained with a card game you can play. Why no agreed plan beats 75%, why entangled pairs win 85%, and why they still can’t send a message." },
+    tags: [{ zh: "量子力学", en: "Quantum Mechanics" }, { zh: "贝尔定理", en: "Bell’s Theorem" }, { zh: "概率", en: "Probability" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "physics", subtopic: "modern", stage: "senior", status: "live", path: "physics/modern/what-entanglement-is/", created: "2026-12-24"
   },
   {
     slug: "why-fusion-is-hard",
@@ -3434,6 +3667,13 @@ window.KNOWLEDGE_PAGES = [
     category: "psychology", subtopic: "social", stage: "senior", status: "live", path: "psychology/social/why-we-go-along/", created: "2026-12-10"
   },
   {
+    slug: "how-radar-works",
+    title: { zh: "雷达原理：一声回波怎么说出距离、速度和雨量", en: "How Does Radar Work? Echoes, Range, Speed and Rain" },
+    desc: { zh: "雷达发出一小段无线电波，再听回波：回来得多晚说明多远，音调变了多少说明多快。从雨量雷达、汽车跟车到卫星测地面，六个能动手的模型讲清雷达工作原理和它会错在哪里。", en: "Radar sends a short burst of radio waves and listens. The delay gives distance, the change in pitch gives speed. Weather, car and satellite radar, with 6 labs." },
+    tags: [{ zh: "雷达", en: "Radar" }, { zh: "信号处理", en: "Signal Processing" }, { zh: "天气", en: "Weather" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "signal", subtopic: "systems", stage: "senior", status: "live", path: "signal/systems/how-radar-works/", created: "2026-12-24"
+  },
+  {
     slug: "why-cities-grow",
     title: { zh: "城市为什么越来越大，为什么会莫名堵车", en: "Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason?" },
     desc: { zh: "大城市又贵又堵，人和公司为什么还往里挤？从共享、匹配、学习讲到城市规模的规律、修路为什么不解堵、拥堵费的实测效果，再亲手造一场没有原因的堵车。", en: "Why do cities keep growing when they are expensive and crowded? Zipf's law, induced demand, congestion pricing and phantom traffic jams, explained." },
@@ -3509,6 +3749,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "每一步的估计都不离谱，项目为什么还是晚？从偏斜的工期、互相等待和排队讲到规划谬误、关键路径、布鲁克斯定律，以及哪些办法真有证据。", en: "Why do projects run late even when every estimate is fair? Skewed tasks, waiting on other teams, the planning fallacy, Brooks's law, and what helps." },
     tags: [{ zh: "项目管理", en: "Project Management" }, { zh: "估时", en: "Estimation" }, { zh: "概率", en: "Probability" }, { zh: "长文", en: "Long-form Essay" }],
     category: "society", subtopic: "work", stage: "senior", status: "live", path: "society/work/why-projects-run-late/", created: "2026-12-23"
+  },
+  {
+    slug: "how-qr-codes-work",
+    title: { zh: "二维码原理：为什么脏了一块还能扫出来", en: "How Do QR Codes Work, and How Much Can Be Damaged?" },
+    desc: { zh: "二维码靠三个大方框定位，把文字写成黑白格，再多写一些备用的格子，所以脏了一块还能读。六个能动手的模型：生成真的二维码、弄脏它、摆正它，讲清 L、M、Q、H 四个等级，以及扫码前看什么。", en: "How QR codes work: three corner squares to find it, text turned into dots, and spare dots that repair damage. Make a real code, dirty it, see when it fails." },
+    tags: [{ zh: "二维码", en: "QR Codes" }, { zh: "纠错码", en: "Error Correction" }, { zh: "条码", en: "Barcodes" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "tech", subtopic: "devices", stage: "senior", status: "live", path: "tech/devices/how-qr-codes-work/", created: "2026-12-24"
   },
   {
     slug: "what-a-smartwatch-can-measure",

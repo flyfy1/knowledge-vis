@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2025 个概念 · 3511 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2235 个概念 · 3833 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2814,28 +2814,38 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 声音是波 / Sound Is a Wave | ../physics/waves/sound-waves/#step1 | sound-waves#step1 |
 | 速度–时间图 / Velocity–time graphs | ../physics/mechanics/velocity-vt/#step1 | velocity-vt#step1 |
 | 似动与闪烁融合 / Apparent motion and flicker fusion | ../arts/film/how-film-editing-works/#ch1 | how-film-editing-works |
+| 闭合类时曲线：绕回自己过去的路 / Closed timelike curves: paths into your own past | ../physics/modern/is-time-travel-possible/#ch3 | is-time-travel-possible |
 | 三种视锥，三个数：三色视觉与色盲 / Three cones, three numbers: trichromacy and colour blindness | ../arts/colour/what-colour-is/#ch1 | what-colour-is |
 | 多普勒效应 / The Doppler effect | ../physics/waves/doppler-effect/#step2 | doppler-effect#step2 |
 | 等效原理 / The equivalence principle | ../physics/modern/how-gravity-bends-time/#ch2 | how-gravity-bends-time |
 | 曝光三要素：光圈、快门、ISO 按档互换 / The exposure triangle: trading aperture, shutter and ISO in stops | ../arts/visual/how-a-camera-makes-a-picture/#ch7 | how-a-camera-makes-a-picture |
 | 泛音与音色 / Harmonics and timbre | ../arts/music/why-notes-sound-good-together/#ch1 | why-notes-sound-good-together |
+| 琴身怎样把弦的振动变成声音 / How a body turns string vibration into sound | ../arts/music/how-instruments-make-sound/#ch2 | how-instruments-make-sound |
 | 叠加与干涉 / Superposition & interference | ../physics/waves/interference/#step1 | interference#step1 |
+| 转动惯量的物理意义 / Moment of inertia | ../physics/mechanics/why-things-keep-spinning/#ch2 | why-things-keep-spinning |
 | 净力与牛顿第二定律 / Net force & Newton’s second law | https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law | — |
 | 牛顿运动定律 / Newton’s Laws of Motion | ../physics/mechanics/newton-laws/#step2 | newton-laws#step2 |
 | 简谐振动 / Harmonic motion | https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion | — |
 | 画面投影：隔着一扇窗，用一只眼看 / Projection onto a picture plane: one window, one eye | ../arts/visual/how-perspective-works/#ch1 | how-perspective-works |
 | 抛体与圆周 / Projectiles & Circular Motion | ../physics/mechanics/projectile-circular/#step4 | projectile-circular#step4 |
+| 纠缠态 / The entangled state | ../physics/modern/what-entanglement-is/#ch3 | what-entanglement-is |
 | 节奏、节拍与拍号 / Rhythm, beat, metre and time signatures | ../arts/music/why-rhythm-moves-us/#ch3 | why-rhythm-moves-us |
 | 地震波探地心 / Seismic Waves Probing the Earth’s Core | ../earth/geo/seismic-waves/#step3 | seismic-waves#step3 |
 | 天空光是被空气拐弯的阳光 / Skylight is sunlight scattered by air | ../physics/optics/why-the-sky-is-blue/#ch1 | why-the-sky-is-blue |
 | 驻波 · 波节与波腹 / Standing waves · nodes and antinodes | ../physics/waves/standing-wave/#step1 | standing-wave#step1 |
+| 密铺与 360° 条件 / Tessellation and the 360° condition | ../arts/visual/which-shapes-tile-a-floor/#ch1 | which-shapes-tile-a-floor |
 | 黏度与切应力 / Viscosity and shear stress | ../physics/mechanics/how-fluids-flow/#ch1 | how-fluids-flow |
 | 功与能量变化 / Work & energy changes | https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem | — |
+| 角动量守恒 / Conservation of angular momentum | ../physics/mechanics/why-things-keep-spinning/#ch3 | why-things-keep-spinning |
 | 景深：多小的光斑算清楚 / Depth of field: how small a disc counts as sharp | ../arts/visual/how-a-camera-makes-a-picture/#ch3 | how-a-camera-makes-a-picture |
 | 伯努利原理及其适用条件 / Bernoulli's principle and its conditions | ../physics/mechanics/how-fluids-flow/#ch3 | how-fluids-flow |
 | 色度图与颜色空间：品红为什么不在彩虹里 / The chromaticity diagram and colour spaces: why magenta is not in the rainbow | ../arts/colour/what-colour-is/#ch2 | what-colour-is |
+| 时序保护猜想 / The chronology protection conjecture | ../physics/modern/is-time-travel-possible/#ch5 | is-time-travel-possible |
 | 连贯剪辑与切的种类 / Continuity editing and types of cuts | ../arts/film/how-film-editing-works/#ch3 | how-film-editing-works |
 | 下落是自己的钟走得最多的路 / Free fall as the path of most own time | ../physics/modern/how-gravity-bends-time/#ch5 | how-gravity-bends-time |
+| 隐变量：每个粒子自带的纸条 / Hidden variables: the note each particle might carry | ../physics/modern/what-entanglement-is/#ch4 | what-entanglement-is |
+| 能密铺的五边形：15 个家族 / Pentagons that tile: 15 families | ../arts/visual/which-shapes-tile-a-floor/#ch3 | which-shapes-tile-a-floor |
+| 拨弦与绕圈算法 / Plucked strings and the Karplus–Strong loop | ../arts/music/how-instruments-make-sound/#ch3 | how-instruments-make-sound |
 | 瑞利散射的 1/λ⁴ 定律 / Rayleigh's 1/λ⁴ law | ../physics/optics/why-the-sky-is-blue/#ch2 | why-the-sky-is-blue |
 | 简单整数比与重合的泛音 / Simple ratios share harmonics | ../arts/music/why-notes-sound-good-together/#ch2 | why-notes-sound-good-together |
 | 切分音与想动的感觉 / Syncopation and groove | ../arts/music/why-rhythm-moves-us/#ch4 | why-rhythm-moves-us |
@@ -2843,39 +2853,62 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 加色混合与减色混合：灯越加越亮，墨越叠越暗 / Additive and subtractive mixing: lights add up, inks multiply down | ../arts/colour/what-colour-is/#ch3 | what-colour-is |
 | 180 度轴线 / The 180-degree rule | ../arts/film/how-film-editing-works/#ch4 | how-film-editing-works |
 | 拍与粗糙度 / Beats and roughness | ../arts/music/why-notes-sound-good-together/#ch3 | why-notes-sound-good-together |
+| 贝尔定理 / Bell’s theorem | ../physics/modern/what-entanglement-is/#ch5 | what-entanglement-is |
+| 祖父悖论 / The grandfather paradox | ../physics/modern/is-time-travel-possible/#ch6 | is-time-travel-possible |
 | 泊肃叶定律：流量与半径的四次方 / Poiseuille's law: flow and the fourth power of radius | ../physics/mechanics/how-fluids-flow/#ch5 | how-fluids-flow |
 | 一点、两点、三点透视：同一种投影 / One-, two- and three-point perspective: one projection | ../arts/visual/how-perspective-works/#ch3 | how-perspective-works |
+| 钢琴的发声原理 / How a piano makes sound | ../arts/music/how-instruments-make-sound/#ch4 | how-instruments-make-sound |
 | 复节奏 / Polyrhythm | ../arts/music/why-rhythm-moves-us/#ch5 | why-rhythm-moves-us |
 | 快门速度与运动模糊 / Shutter speed and motion blur | ../arts/visual/how-a-camera-makes-a-picture/#ch4 | how-a-camera-makes-a-picture |
 | 天空光的光谱峰在紫外 / The skylight spectrum peaks in the ultraviolet | ../physics/optics/why-the-sky-is-blue/#ch3 | why-the-sky-is-blue |
 | 时空弯曲 / Curved spacetime | ../physics/modern/how-gravity-bends-time/#ch6 | how-gravity-bends-time |
+| 力矩改变转动：力矩 = 转动惯量 × 角加速度 / Torque = moment of inertia × angular acceleration | ../physics/mechanics/why-things-keep-spinning/#ch4 | why-things-keep-spinning |
+| 17 种墙纸花纹（平面对称群） / The 17 wallpaper groups | ../arts/visual/which-shapes-tile-a-floor/#ch5 | which-shapes-tile-a-floor |
+| 贝尔实验的漏洞 / Bell tests and their loopholes | ../physics/modern/what-entanglement-is/#ch7 | what-entanglement-is |
+| 晶体学限制：重复花纹没有五重对称 / The crystallographic restriction | ../arts/visual/which-shapes-tile-a-floor/#ch6 | which-shapes-tile-a-floor |
 | 设备色域：sRGB、P3、Rec. 2020 和 RGB 到 XYZ 的矩阵 / Device gamuts: sRGB, P3, Rec. 2020 and the RGB-to-XYZ matrix | ../arts/colour/what-colour-is/#ch4 | what-colour-is |
 | 不协和曲线 / The dissonance curve | ../arts/music/why-notes-sound-good-together/#ch4 | why-notes-sound-good-together |
 | 剪辑盲与变化盲 / Edit blindness and change blindness | ../arts/film/how-film-editing-works/#ch7 | how-film-editing-works |
 | 爱因斯坦场方程 / Einstein’s field equation | ../physics/modern/how-gravity-bends-time/#ch7 | how-gravity-bends-time |
+| 笛子的发声原理 / How a flute makes sound | ../arts/music/how-instruments-make-sound/#ch5 | how-instruments-make-sound |
 | ISO 是放大，不是更敏感 / ISO is gain, not sensitivity | ../arts/visual/how-a-camera-makes-a-picture/#ch6 | how-a-camera-makes-a-picture |
 | 长卷与平行画法：不用一个视点 / Handscrolls and parallel projection: no single viewpoint | ../arts/visual/how-perspective-works/#ch5 | how-perspective-works |
 | 雷诺数：层流还是湍流 / Reynolds number: laminar or turbulent | ../physics/mechanics/how-fluids-flow/#ch6 | how-fluids-flow |
+| 滚动：圈和盘谁先到底 / Rolling without slipping: ring against disc | ../physics/mechanics/why-things-keep-spinning/#ch5 | why-things-keep-spinning |
+| 自洽的历史与不动点 / Self-consistent histories and fixed points | ../physics/modern/is-time-travel-possible/#ch7 | is-time-travel-possible |
 | 摇摆比与微小时间差 / Swing ratio and microtiming | ../arts/music/why-rhythm-moves-us/#ch6 | why-rhythm-moves-us |
 | 为什么天不是紫的：眼睛的三种视锥 / Why the sky isn't violet: the eye's three cones | ../physics/optics/why-the-sky-is-blue/#ch4 | why-the-sky-is-blue |
 | 拜耳滤镜、去马赛克与白平衡 / Bayer filter, demosaicing and white balance | ../arts/visual/how-a-camera-makes-a-picture/#ch8 | how-a-camera-makes-a-picture |
 | 焦距不改变透视，距离才改变：滑动变焦 / Distance, not focal length, sets perspective: the dolly zoom | ../arts/visual/how-perspective-works/#ch6 | how-perspective-works |
+| 多伊奇的规则：平行世界里的时间回路 / Deutsch’s rule: time loops with parallel worlds | ../physics/modern/is-time-travel-possible/#ch8 | is-time-travel-possible |
+| 贝尔定理之后还剩哪些解释 / What Bell’s theorem leaves open | ../physics/modern/what-entanglement-is/#ch9 | what-entanglement-is |
 | 伽马与感知亮度：为什么一半亮的灰只反射 18% / Gamma and perceived lightness: why mid-grey reflects only 18 percent | ../arts/colour/what-colour-is/#ch5 | what-colour-is |
+| 陀螺为什么不倒：进动 / Why a spinning top does not fall: precession | ../physics/mechanics/why-things-keep-spinning/#ch6 | why-things-keep-spinning |
 | 光线偏折的两半 / The two halves of light bending | ../physics/modern/how-gravity-bends-time/#ch8 | how-gravity-bends-time |
 | 蒙太奇与库里肖夫效应 / Montage and the Kuleshov effect | ../arts/film/how-film-editing-works/#ch8 | how-film-editing-works |
+| 开管与闭管 / Open and closed pipes | ../arts/music/how-instruments-make-sound/#ch6 | how-instruments-make-sound |
+| 彭罗斯密铺 / Penrose tilings | ../arts/visual/which-shapes-tile-a-floor/#ch7 | which-shapes-tile-a-floor |
 | 跟拍子：预测与误差修正 / Tapping in time: prediction and error correction | ../arts/music/why-rhythm-moves-us/#ch7 | why-rhythm-moves-us |
 | 落日为什么是红的：大气质量 / Why sunsets are red: air mass | ../physics/optics/why-the-sky-is-blue/#ch5 | why-the-sky-is-blue |
 | 音色决定哪些音程平滑 / Timbre decides which intervals are smooth | ../arts/music/why-notes-sound-good-together/#ch5 | why-notes-sound-good-together |
 | 卡门涡街与斯特劳哈尔数 / Kármán vortex street and Strouhal number | ../physics/mechanics/how-fluids-flow/#ch7 | how-fluids-flow |
 | 平均镜头长度 / Average shot length | ../arts/film/how-film-editing-works/#ch9 | how-film-editing-works |
+| 没有作者的书：信息悖论 / The bootstrap paradox | ../physics/modern/is-time-travel-possible/#ch10 | is-time-travel-possible |
 | 边界层与阻力 / Boundary layer and drag | ../physics/mechanics/how-fluids-flow/#ch9 | how-fluids-flow |
 | 色温与色彩恒常：同一条裙子为什么有两种颜色 / Colour temperature and colour constancy: why one dress has two colours | ../arts/colour/what-colour-is/#ch6 | what-colour-is |
 | 计算摄影：连拍叠加与算出来的虚化 / Computational photography: merged bursts and synthetic blur | ../arts/visual/how-a-camera-makes-a-picture/#ch9 | how-a-camera-makes-a-picture |
+| 鼓皮的振动方式 / How a drumhead vibrates | ../arts/music/how-instruments-make-sound/#ch8 | how-instruments-make-sound |
+| 纠缠的用处：密钥与隐形传态 / Using entanglement: keys and teleportation | ../physics/modern/what-entanglement-is/#ch10 | what-entanglement-is |
 | 水星多转的 43 角秒 / Mercury’s extra 43 arcseconds | ../physics/modern/how-gravity-bends-time/#ch9 | how-gravity-bends-time |
 | 各地怎么数拍子 / How traditions count beats | ../arts/music/why-rhythm-moves-us/#ch10 | why-rhythm-moves-us |
 | 五度相生律与毕达哥拉斯音差 / Pythagorean tuning and the comma | ../arts/music/why-notes-sound-good-together/#ch6 | why-notes-sound-good-together |
+| 准晶体与伊斯兰几何花纹 / Quasicrystals and girih patterns | ../arts/visual/which-shapes-tile-a-floor/#ch8 | which-shapes-tile-a-floor |
 | 大小恒常、透视错觉与歪像 / Size constancy, perspective illusions and anamorphosis | ../arts/visual/how-perspective-works/#ch9 | how-perspective-works |
 | 头顶最蓝、地平线发白 / Deepest blue overhead, white at the horizon | ../physics/optics/why-the-sky-is-blue/#ch6 | why-the-sky-is-blue |
+| 没有力矩也能转身：猫和反作用轮 / Turning with zero angular momentum: cats and reaction wheels | ../physics/mechanics/why-things-keep-spinning/#ch8 | why-things-keep-spinning |
+| “帽子”：一块铺不出重复的砖 / The hat: an aperiodic monotile | ../arts/visual/which-shapes-tile-a-floor/#ch9 | which-shapes-tile-a-floor |
+| 起音与认出乐器 / The attack and recognising instruments | ../arts/music/how-instruments-make-sound/#ch9 | how-instruments-make-sound |
+| 纠缠的前沿（2026） / The entanglement frontier (2026) | ../physics/modern/what-entanglement-is/#ch11 | what-entanglement-is |
 | 剪辑的前沿 / Open questions about film editing | ../arts/film/how-film-editing-works/#ch10 | how-film-editing-works |
 | 广义相对论的边界（2026） / The limits of general relativity (2026) | ../physics/modern/how-gravity-bends-time/#ch11 | how-gravity-bends-time |
 | 米氏散射：云为什么是白的 / Mie scattering: why clouds are white | ../physics/optics/why-the-sky-is-blue/#ch7 | why-the-sky-is-blue |
@@ -2883,11 +2916,15 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 从图片倒推三维：前沿（2026） / From pictures back to three dimensions: the frontier (2026) | ../arts/visual/how-perspective-works/#ch10 | how-perspective-works |
 | 颜料色与结构色：吸收，还是干涉 / Pigment and structural colour: absorption or interference | ../arts/colour/what-colour-is/#ch7 | what-colour-is |
 | 节奏的前沿，和怎么给一首歌数拍子 / Open questions about rhythm, and how to count a song | ../arts/music/why-rhythm-moves-us/#ch11 | why-rhythm-moves-us |
+| 转动的前沿：脉冲星为什么突然加速 / The frontier of rotation: why pulsars glitch | ../physics/mechanics/why-things-keep-spinning/#ch11 | why-things-keep-spinning |
+| 时间旅行的前沿（2026） / The time travel frontier (2026) | ../physics/modern/is-time-travel-possible/#ch11 | is-time-travel-possible |
 | 前沿：湍流与纳维–斯托克斯问题 / Frontier: turbulence and the Navier–Stokes problem | ../physics/mechanics/how-fluids-flow/#ch10 | how-fluids-flow |
 | 为什么一个八度是十二个音 / Why twelve notes to the octave | ../arts/music/why-notes-sound-good-together/#ch7 | why-notes-sound-good-together |
 | 颜色的前沿：量子点、色觉基因治疗与新颜色 / The colour frontier: quantum dots, gene therapy for colour vision and a new colour | ../arts/colour/what-colour-is/#ch8 | what-colour-is |
 | 十二平均律与纯律 / Equal temperament and just intonation | ../arts/music/why-notes-sound-good-together/#ch8 | why-notes-sound-good-together |
+| 前沿：用算法造乐器 / Frontier: building instruments by algorithm | ../arts/music/how-instruments-make-sound/#ch10 | how-instruments-make-sound |
 | 火星的天空：黄褐的白天、蓝色的日落 / The Martian sky: butterscotch by day, blue at sunset | ../physics/optics/why-the-sky-is-blue/#ch8 | why-the-sky-is-blue |
+| 前沿：密铺里没有解决的问题（2026 年 12 月） / Frontier: open tiling questions (December 2026) | ../arts/visual/which-shapes-tile-a-floor/#ch10 | which-shapes-tile-a-floor |
 | 协和偏好与文化 / Consonance preference and culture | ../arts/music/why-notes-sound-good-together/#ch9 | why-notes-sound-good-together |
 | 多次散射与臭氧：简单模型漏掉的 / Multiple scattering and ozone: what the simple model misses | ../physics/optics/why-the-sky-is-blue/#ch9 | why-the-sky-is-blue |
 | 双缝实验 / The double-slit experiment | ../physics/modern/double-slit/#step2 | double-slit#step2 |
@@ -2968,38 +3005,86 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 能量金字塔与营养级 / The energy pyramid and trophic levels | ../biology/ecology/energy-pyramid/#step1 | energy-pyramid#step1 |
 | 机械能守恒 / Conservation of mechanical energy | ../physics/mechanics/mechanical-energy/#step1 | mechanical-energy#step1 |
 | 活化能与阿伦尼乌斯 / Activation energy and the Arrhenius law | ../chemistry/reactions/activation-energy/#step2 | activation-energy#step2 |
+| 自行车的自稳 / Bicycle self-stability | ../engineering/machines/why-bicycles-stay-upright/#ch1 | why-bicycles-stay-upright |
+| 水泥水化：混凝土变硬靠反应，不靠晾干 / Cement hydration: concrete hardens by reaction, not by drying | ../engineering/materials/why-concrete-hardens/#ch3 | why-concrete-hardens |
+| 锥形轮对与自动导向 / Coned wheelsets and self-steering | ../engineering/rail/how-trains-stay-on-track/#ch2 | how-trains-stay-on-track |
+| 排水量、吃水与载重线 / Displacement, draught and the load line | ../engineering/ships/why-ships-float/#ch2 | why-ships-float |
 | DNA 复制、转录与翻译 / DNA replication, transcription and translation | ../biology/cells/dna-replication/#step3 | dna-replication#step3 |
+| 地震反应谱：每种周期的楼各受多大的力 / Earthquake response spectrum: the force on every building period | ../engineering/structures/how-buildings-survive-earthquakes/#ch3 | how-buildings-survive-earthquakes |
+| 电梯配重：电动机只对付两边的差 / Elevator counterweight: the motor lifts only the difference | ../engineering/machines/how-elevators-work/#ch2 | how-elevators-work |
 | 酶：生物催化剂 / Enzymes: biological catalysts | ../biology/cells/enzymes/#step1 | enzymes#step1 |
 | 万有引力与轨道 / Gravity and orbits | ../earth/astronomy/gravity-orbits/#step4 | gravity-orbits#step4 |
 | 升力的两本账：压强差与向下的动量 / Two accounts of lift: pressure difference and downward momentum | ../engineering/flight/why-planes-fly/#ch2 | why-planes-fly |
 | PID 控制 · 现在、过去与趋势 / PID control · present, past and trend | ../engineering/control/pid-control/#step1 | pid-control#step1 |
+| 脉冲测距：等回波，算距离 / Pulse ranging: time the echo, get the distance | ../signal/systems/how-radar-works/#ch1 | how-radar-works |
 | 火箭方程与速度增量 / The rocket equation and delta-v | ../engineering/flight/how-rockets-reach-orbit/#ch2 | how-rockets-reach-orbit |
 | 切片与走线 / Slicing and the toolpath | ../engineering/making/why-3d-prints-fail/#ch1 | why-3d-prints-fail |
 | 节点平衡与桁架：每根杆是拉还是压 / Equilibrium at the joints: which truss members pull and which push | ../engineering/structures/why-bridges-stand/#ch1 | why-bridges-stand |
 | 二阶阶跃响应 · 阻尼比与固有频率 / Second-order step response · damping ratio and natural frequency | ../engineering/control/step-response/#step2 | step-response#step2 |
 | 弯矩、惯性矩与工字梁 / Bending moment, second moment of area and the I-beam | ../engineering/structures/why-bridges-stand/#ch2 | why-bridges-stand |
 | 环量与库塔条件：上表面为什么更快 / Circulation and the Kutta condition: why the top is faster | ../engineering/flight/why-planes-fly/#ch3 | why-planes-fly |
+| 延性耗能：小震不坏、中震可修、大震不倒 / Ductility: why codes allow damage but not collapse | ../engineering/structures/how-buildings-survive-earthquakes/#ch4 | how-buildings-survive-earthquakes |
+| 蛇行与临界速度 / Hunting oscillation and critical speed | ../engineering/rail/how-trains-stay-on-track/#ch5 | how-trains-stay-on-track |
 | 层间粘合：分子链钻过界面 / Layer bonding: chains cross the boundary | ../engineering/making/why-3d-prints-fail/#ch2 | why-3d-prints-fail |
+| 稳心与稳心高 GM / Metacentre and metacentric height | ../engineering/ships/why-ships-float/#ch3 | why-ships-float |
+| 雷达方程和四次方定律 / The radar equation and the fourth-power law | ../signal/systems/how-radar-works/#ch2 | how-radar-works |
 | 火箭分级 / Rocket staging | ../engineering/flight/how-rockets-reach-orbit/#ch4 | how-rockets-reach-orbit |
+| 拖曳距与前叉倾角 / Steering trail and fork angle | ../engineering/machines/why-bicycles-stay-upright/#ch3 | why-bicycles-stay-upright |
+| 曳引轮与绞盘公式：绳子为什么不打滑 / The traction sheave and the capstan equation | ../engineering/machines/how-elevators-work/#ch3 | how-elevators-work |
+| 水灰比：多出来的水变成孔 / The water–cement ratio: spare water turns into pores | ../engineering/materials/why-concrete-hardens/#ch4 | why-concrete-hardens |
+| 混凝土养护：为什么要浇水 / Curing concrete: why it is kept wet | ../engineering/materials/why-concrete-hardens/#ch5 | why-concrete-hardens |
+| 反向转向：右转先向左 / Countersteering | ../engineering/machines/why-bicycles-stay-upright/#ch4 | why-bicycles-stay-upright |
 | 欧拉屈曲：细长的杆是被压弯的 / Euler buckling: slender struts bend before they crush | ../engineering/structures/why-bridges-stand/#ch3 | why-bridges-stand |
+| 脱轨与纳达尔界线 / Derailment and Nadal's limit | ../engineering/rail/how-trains-stay-on-track/#ch6 | how-trains-stay-on-track |
 | 重力转弯与上升损失 / Gravity turn and ascent losses | ../engineering/flight/how-rockets-reach-orbit/#ch5 | how-rockets-reach-orbit |
+| 限速器与安全钳：绳子断了靠什么停 / Overspeed governor and safety gear: what stops a falling elevator | ../engineering/machines/how-elevators-work/#ch5 | how-elevators-work |
 | 打印件各方向强度不同 / Printed parts are weaker across layers | ../engineering/making/why-3d-prints-fail/#ch3 | why-3d-prints-fail |
+| 扫频脉冲、脉冲压缩和调频连续波 / Swept pulses, pulse compression and FMCW | ../signal/systems/how-radar-works/#ch4 | how-radar-works |
+| 复原力臂曲线与永倾角 / Righting arm curve and angle of loll | ../engineering/ships/why-ships-float/#ch4 | why-ships-float |
+| 软弱层：变形挤到一层，整层塌掉 / The soft storey: when all the sway gathers in one floor | ../engineering/structures/how-buildings-survive-earthquakes/#ch5 | how-buildings-survive-earthquakes |
 | 迎角与失速 / Angle of attack and stall | ../engineering/flight/why-planes-fly/#ch4 | why-planes-fly |
 | 拱、悬索与斜拉：只受压或只受拉的形状 / Arches, cables and cable-stays: shapes in pure compression or pure tension | ../engineering/structures/why-bridges-stand/#ch4 | why-bridges-stand |
+| 自行车变速 / Bicycle gears | ../engineering/machines/why-bicycles-stay-upright/#ch7 | why-bicycles-stay-upright |
+| 无缝线路 / Continuous welded rail | ../engineering/rail/how-trains-stay-on-track/#ch7 | how-trains-stay-on-track |
+| 自由液面效应 / Free surface effect | ../engineering/ships/why-ships-float/#ch6 | why-ships-float |
+| 电梯能有多高：绳子先要吊住自己 / How tall can an elevator be? A rope must hold itself first | ../engineering/machines/how-elevators-work/#ch8 | how-elevators-work |
 | 升阻比、两种阻力与滑翔比 / Lift-to-drag ratio, two kinds of drag and glide ratio | ../engineering/flight/why-planes-fly/#ch5 | why-planes-fly |
+| 看得远还是测得快：多普勒两难 / Far or fast: the Doppler dilemma | ../signal/systems/how-radar-works/#ch5 | how-radar-works |
+| 钢筋混凝土：混凝土管压，钢筋管拉 / Reinforced concrete: concrete takes the squeeze, steel the pull | ../engineering/materials/why-concrete-hardens/#ch6 | why-concrete-hardens |
+| 砂土液化与软土：地先坏了 / Soil liquefaction and soft ground: when the ground fails first | ../engineering/structures/how-buildings-survive-earthquakes/#ch6 | how-buildings-survive-earthquakes |
 | 喷管与比冲 / Nozzles and specific impulse | ../engineering/flight/how-rockets-reach-orbit/#ch6 | how-rockets-reach-orbit |
 | 冷却收缩与翘边 / Cooling shrinkage and warping | ../engineering/making/why-3d-prints-fail/#ch4 | why-3d-prints-fail |
+| 基础隔震：把楼放在软支座上 / Base isolation: a building on soft bearings | ../engineering/structures/how-buildings-survive-earthquakes/#ch8 | how-buildings-survive-earthquakes |
+| 碳化与钢筋锈蚀：锈把混凝土胀裂 / Carbonation and rusting steel: how rust splits concrete | ../engineering/materials/why-concrete-hardens/#ch8 | why-concrete-hardens |
+| 骑车的功率分配 / Where cycling power goes | ../engineering/machines/why-bicycles-stay-upright/#ch8 | why-bicycles-stay-upright |
+| 电梯调度：为什么等电梯总要这么久 / Elevator dispatching: why the wait is so long | ../engineering/machines/how-elevators-work/#ch9 | how-elevators-work |
 | 诱导阻力、翼尖涡与展弦比 / Induced drag, wingtip vortices and aspect ratio | ../engineering/flight/why-planes-fly/#ch6 | why-planes-fly |
 | 熔化流量上限 / Melt flow limit | ../engineering/making/why-3d-prints-fail/#ch7 | why-3d-prints-fail |
+| 天气雷达怎么估雨量，波束为什么越远越高 / How weather radar estimates rain, and why the beam climbs | ../signal/systems/how-radar-works/#ch6 | how-radar-works |
 | 再入加热与钝头 / Re-entry heating and blunt bodies | ../engineering/flight/how-rockets-reach-orbit/#ch8 | how-rockets-reach-orbit |
 | 自重与跨度极限：平方立方用在桥上 / Self-weight and the limit on span: the square–cube law applied to bridges | ../engineering/structures/why-bridges-stand/#ch5 | why-bridges-stand |
+| 道砟与无砟轨道 / Track ballast and slab track | ../engineering/rail/how-trains-stay-on-track/#ch8 | how-trains-stay-on-track |
+| 水密隔舱 / Watertight compartments | ../engineering/ships/why-ships-float/#ch7 | why-ships-float |
+| 前刹与翻车 / Front brake and pitchover | ../engineering/machines/why-bicycles-stay-upright/#ch9 | why-bicycles-stay-upright |
 | 火箭回收的经济账 / The economics of reusable rockets | ../engineering/flight/how-rockets-reach-orbit/#ch9 | how-rockets-reach-orbit |
 | 布雷盖航程公式 / The Breguet range equation | ../engineering/flight/why-planes-fly/#ch9 | why-planes-fly |
+| 台北 101 的阻尼器：抗风很灵，抗震有限 / The Taipei 101 damper: strong against wind, limited in earthquakes | ../engineering/structures/how-buildings-survive-earthquakes/#ch9 | how-buildings-survive-earthquakes |
+| 电梯的前沿（2026 年 12 月）：超高层与无绳电梯 / The elevator frontier (December 2026): supertall and ropeless | ../engineering/machines/how-elevators-work/#ch10 | how-elevators-work |
+| 合成孔径雷达和 InSAR：从太空量地面移动 / Synthetic aperture radar and InSAR: measuring ground movement from space | ../signal/systems/how-radar-works/#ch8 | how-radar-works |
+| 磁悬浮 / Magnetic levitation | ../engineering/rail/how-trains-stay-on-track/#ch9 | how-trains-stay-on-track |
+| 渐进进水：泰坦尼克号怎样沉没 / Progressive flooding: how the Titanic sank | ../engineering/ships/why-ships-float/#ch8 | why-ships-float |
 | 光固化与粉末打印 / Resin and powder printing | ../engineering/making/why-3d-prints-fail/#ch9 | why-3d-prints-fail |
+| 古罗马混凝土与石灰块：能自己补裂缝吗 / Roman concrete and lime clasts: can it heal itself? | ../engineering/materials/why-concrete-hardens/#ch9 | why-concrete-hardens |
 | 桥的振动：阻尼、调谐质量阻尼器与负阻尼 / Bridge vibration: damping, tuned mass dampers and negative damping | ../engineering/structures/why-bridges-stand/#ch6 | why-bridges-stand |
 | 3D 打印的前沿 / Open questions in 3D printing | ../engineering/making/why-3d-prints-fail/#ch11 | why-3d-prints-fail |
+| 自行车的未解问题（2026） / Open questions about bicycles (2026) | ../engineering/machines/why-bicycles-stay-upright/#ch10 | why-bicycles-stay-upright |
+| 低碳水泥的前沿（2026 年 12 月） / The frontier of low-carbon cement (December 2026) | ../engineering/materials/why-concrete-hardens/#ch10 | why-concrete-hardens |
+| 抗震的前沿（2026 年 12 月）：震后马上能用的楼 / The frontier of earthquake engineering (December 2026): usable right after | ../engineering/structures/how-buildings-survive-earthquakes/#ch10 | how-buildings-survive-earthquakes |
 | 未来的飞机（2026） / The future of aircraft (2026) | ../engineering/flight/why-planes-fly/#ch10 | why-planes-fly |
+| 雷达的前沿：相控阵、新卫星、通感一体（2026） / The radar frontier: phased arrays, new satellites, sensing networks (2026) | ../signal/systems/how-radar-works/#ch11 | how-radar-works |
+| 最快的列车（2026） / The fastest trains (2026) | ../engineering/rail/how-trains-stay-on-track/#ch10 | how-trains-stay-on-track |
 | 安全系数、失效概率与金属疲劳 / Safety factors, probability of failure and metal fatigue | ../engineering/structures/why-bridges-stand/#ch7 | why-bridges-stand |
+| 前沿：大浪里的船舶稳性 / Frontier: ship stability in waves | ../engineering/ships/why-ships-float/#ch10 | why-ships-float |
 | 航天前沿（2026） / The spaceflight frontier (2026) | ../engineering/flight/how-rockets-reach-orbit/#ch10 | how-rockets-reach-orbit |
 | 桥梁的前沿（2026 年 12 月）：最长跨度、健康监测与垮塌调查 / The bridge frontier (December 2026): record spans, health monitoring and collapse investigations | ../engineering/structures/why-bridges-stand/#ch8 | why-bridges-stand |
 | 注意力机制 / Attention mechanism | ../computing/ml/attention-mechanism/#step2 | attention-mechanism#step2 |
@@ -3045,19 +3130,23 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 滴定曲线与指示剂 / Titration curves and indicators | ../chemistry/solutions/titration-curves/#step2 | titration-curves#step2 |
 | 有效与可靠：真的是句子，有效的是关系 / Valid vs sound arguments: truth is about statements, validity about the link | ../philosophy/reasoning/how-arguments-work/#ch2 | how-arguments-work |
 | 方差 / Variance | ../probability/statistics/what-standard-deviation-means/#ch4 | what-standard-deviation-means, central-limit-theorem#step3 |
+| 阿喀琉斯与乌龟：无穷多步，有限的时间 / Achilles and the tortoise: infinitely many steps, finite time | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch2 | why-achilles-catches-the-tortoise |
 | 为什么除以 n−1：贝塞尔校正 / Why divide by n − 1: Bessel's correction | ../probability/statistics/what-standard-deviation-means/#ch5 | what-standard-deviation-means |
 | “如果……那么”的四种推理：两种有效，两种无效 / Four conditional inferences: two valid, two invalid | ../philosophy/reasoning/how-arguments-work/#ch3 | how-arguments-work |
 | 消息是怎么来的：主持人知不知道 / How the news reached you: does the host know? | ../probability/basics/why-probability-fools-us/#ch2 | why-probability-fools-us |
 | 意识的神经相关物：双眼竞争、掩蔽和盲视 / Neural correlates of consciousness: rivalry, masking and blindsight | ../philosophy/mind/what-consciousness-is/#ch3 | what-consciousness-is |
 | 归纳问题：理论为什么不能被证明 / The problem of induction: why theories cannot be proved | ../philosophy/reasoning/how-science-decides/#ch2 | how-science-decides |
 | 小样本波动更大 / Small samples swing more | ../probability/everyday/numbers-lie/#c2 | numbers-lie |
+| 超任务：无穷多件事能做完吗 / Supertasks: can infinitely many things be finished? | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch4 | why-achilles-catches-the-tortoise |
 | 辅助假设：预测错了，错在哪一环 / Auxiliary hypotheses: when a prediction fails, what is wrong? | ../philosophy/reasoning/how-science-decides/#ch3 | how-science-decides |
 | 伯特兰箱子悖论 / Bertrand’s box paradox | ../probability/basics/why-probability-fools-us/#ch4 | why-probability-fools-us |
 | 68–95–99.7 法则和切比雪夫不等式 / The 68–95–99.7 rule and Chebyshev's inequality | ../probability/statistics/what-standard-deviation-means/#ch6 | what-standard-deviation-means |
 | 全局工作空间与点燃，以及和它竞争的理论 / Global workspace, ignition and its rivals | ../philosophy/mind/what-consciousness-is/#ch6 | what-consciousness-is |
+| 沙堆悖论与模糊：三种理论 / The sorites paradox and vagueness: three theories | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch6 | why-achilles-catches-the-tortoise |
 | 幸存者偏差 / Survivorship bias | ../probability/everyday/numbers-lie/#c3 | numbers-lie |
 | 用三个圆圈检查三段论 / Testing a syllogism with a Venn diagram | ../philosophy/reasoning/how-arguments-work/#ch4 | how-arguments-work |
 | 男孩女孩悖论 / The boy or girl paradox | ../probability/basics/why-probability-fools-us/#ch5 | why-probability-fools-us |
+| 忒修斯之船：变了以后还是同一个吗 / The Ship of Theseus: the same thing after change? | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch7 | why-achilles-catches-the-tortoise |
 | 常见逻辑谬误，以及什么时候不算错 / Common logical fallacies, and when they are not mistakes | ../philosophy/reasoning/how-arguments-work/#ch6 | how-arguments-work |
 | 整合信息理论与 Φ / Integrated information theory and Φ | ../philosophy/mind/what-consciousness-is/#ch7 | what-consciousness-is |
 | 多重比较 / Many comparisons | ../probability/everyday/numbers-lie/#c4 | numbers-lie |
@@ -3065,6 +3154,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 简单性：贴合过去不等于猜中将来 / Simplicity: fitting the past is not predicting the future | ../philosophy/reasoning/how-science-decides/#ch5 | how-science-decides |
 | 生日悖论：23 个人就过半 / The birthday paradox: 23 people are enough | ../probability/basics/why-probability-fools-us/#ch6 | why-probability-fools-us |
 | 两份误差合起来：互不相干时按平方相加 / Combining two errors: squares add when they are unrelated | ../probability/statistics/what-standard-deviation-means/#ch9 | what-standard-deviation-means |
+| 说谎者悖论与互相指着的句子 / The liar paradox and sentences that point at each other | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch8 | why-achilles-catches-the-tortoise |
 | 身心问题：物理主义、二元论、泛心论和错觉论 / The mind–body problem: physicalism, dualism, panpsychism, illusionism | ../philosophy/mind/what-consciousness-is/#ch9 | what-consciousness-is |
 | 范式转移：库恩和拉卡托斯 / Paradigm shift: Kuhn and Lakatos | ../philosophy/reasoning/how-science-decides/#ch6 | how-science-decides |
 | 辛普森悖论与混杂因素 / Simpson's paradox and confounding | ../probability/everyday/numbers-lie/#c5 | numbers-lie |
@@ -3073,10 +3163,12 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 划界问题：科学和伪科学怎么区分 / The demarcation problem: science vs pseudoscience | ../philosophy/reasoning/how-science-decides/#ch7 | how-science-decides |
 | 极大数定律：巧合为什么常见 / The law of truly large numbers: why coincidences are common | ../probability/basics/why-probability-fools-us/#ch8 | why-probability-fools-us |
 | 动物和人工智能有没有意识：用什么标准判断 / Are animals or AI conscious? The criteria and why they disagree | ../philosophy/mind/what-consciousness-is/#ch11 | what-consciousness-is |
+| 解决一个悖论的代价 / What solving a paradox costs | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch9 | why-achilles-catches-the-tortoise |
 | 异常值和稳健的散布量：MAD / Outliers and robust spread: the MAD | ../probability/statistics/what-standard-deviation-means/#ch10 | what-standard-deviation-means |
 | 滑坡：一条链的可能性 / Slippery slope: the probability of a chain | ../philosophy/reasoning/how-arguments-work/#ch8 | how-arguments-work |
 | 机器与论证的前沿（2026 年 12 月） / Machines and arguments: the frontier (December 2026) | ../philosophy/reasoning/how-arguments-work/#ch10 | how-arguments-work |
 | 意识研究的前沿：对手一起设计的实验（2026 年 12 月） / The frontier: rival theories tested together (December 2026) | ../philosophy/mind/what-consciousness-is/#ch8 | what-consciousness-is |
+| 悖论的前沿（2026 年 12 月） / Paradoxes: what is still open (December 2026) | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch10 | why-achilles-catches-the-tortoise |
 | 科学方法的前沿（2026 年 12 月） / How science works: the frontier (December 2026) | ../philosophy/reasoning/how-science-decides/#ch10 | how-science-decides |
 | 人真的不擅长概率吗（2026） / Are people bad at probability? (2026) | ../probability/basics/why-probability-fools-us/#ch10 | why-probability-fools-us |
 | 相对风险与绝对风险 / Relative versus absolute risk | ../probability/everyday/numbers-lie/#c7 | numbers-lie |
@@ -3128,9 +3220,11 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | pH 标度 / The pH scale | ../chemistry/solutions/ph-scale/#step1 | ph-scale#step1 |
 | 缓冲溶液与缓冲容量 / Buffer solutions & buffer capacity | ../chemistry/solutions/buffer-capacity/#step1 | buffer-capacity#step1 |
 | 辣椒素和 TRPV1：烫的假警报 / Capsaicin and TRPV1: a false heat alarm | ../food/flavor/why-spicy-is-not-a-taste/#ch2 | why-spicy-is-not-a-taste |
+| 可可脂的六种晶型 / The six crystal forms of cocoa butter | ../food/cooking/why-chocolate-turns-white/#ch3 | why-chocolate-turns-white |
 | 萃取率和浓度：一杯咖啡的两个数 / Extraction yield and strength: the two numbers of a cup | ../food/drinks/how-coffee-and-tea-extract/#ch1 | how-coffee-and-tea-extract |
 | 反应速率与碰撞理论 / Reaction rates & collision theory | ../chemistry/reactions/reaction-rates/#step0 | reaction-rates#step0 |
 | 厚一倍，时间四倍：热扩散时间 L²/α / Twice as thick, four times as long: the diffusion time L²/α | ../food/cooking/why-cooking-times-vary/#ch2 | why-cooking-times-vary |
+| 乳液怎样散掉：上浮、抱团、合并 / How emulsions break: creaming, clumping, merging | ../food/cooking/why-oil-and-water-dont-mix/#ch1 | why-oil-and-water-dont-mix |
 | 化学平衡 · 动态平衡与勒夏特列原理 / Chemical equilibrium · dynamic balance and Le Chatelier | ../chemistry/reactions/chemical-equilibrium/#step1 | chemical-equilibrium#step1 |
 | 面筋：兜住气的网 / Gluten: the net that holds the gas | ../food/cooking/how-bread-rises/#ch2 | how-bread-rises |
 | 美拉德反应与焦糖化：厨房里的两条褐变路线 / Maillard vs caramelisation: two browning routes | ../food/cooking/why-browning-tastes-good/#ch1 | why-browning-tastes-good |
@@ -3139,16 +3233,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 酱油的三段：制曲、酱醪、加热 / Soy sauce in three stages: koji, moromi, heating | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch1 | how-soy-sauce-gets-its-flavor |
 | 弱酸电离平衡 · Ka / Weak-acid equilibrium · Ka | ../chemistry/solutions/acid-base-equilibrium/#step1 | acid-base-equilibrium#step1 |
 | 含水量与烘焙百分比 / Dough hydration and baker's percentage | ../food/cooking/how-bread-rises/#ch3 | how-bread-rises |
+| 巧克力调温 / Tempering chocolate | ../food/cooking/why-chocolate-turns-white/#ch4 | why-chocolate-turns-white |
 | 快冲洗、慢扩散：咖啡是怎么溶出来的 / Fast rinse, slow diffusion: how coffee dissolves | ../food/drinks/how-coffee-and-tea-extract/#ch2 | how-coffee-and-tea-extract |
 | 内切酶和外切酶的配合 / Endopeptidases and exopeptidases working together | ../food/flavor/why-fermented-tofu-tastes-good/#ch2 | why-fermented-tofu-tastes-good |
 | 塑料的玻璃化转变和结晶 / Glass transition and crystals in plastics | ../chemistry/matter/what-plastic-is/#ch4 | what-plastic-is |
+| 疏水的代价：小分子付熵，大界面付能量 / The cost of oil in water: entropy when small, energy when large | ../food/cooking/why-oil-and-water-dont-mix/#ch2 | why-oil-and-water-dont-mix |
 | 制曲：先养一批酶 / Koji: growing a batch of enzymes | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch2 | how-soy-sauce-gets-its-flavor |
 | 鸡蛋和肉：蛋白质在几度凝固 / Eggs and meat: the temperatures at which proteins set | ../food/cooking/why-cooking-times-vary/#ch3 | why-cooking-times-vary |
 | 花椒的麻 / The tingle of Sichuan pepper | ../food/flavor/why-spicy-is-not-a-taste/#ch3 | why-spicy-is-not-a-taste |
 | 100 °C 水墙：表面先干才开始上色 / The 100 °C water wall: dry first, brown second | ../food/cooking/why-browning-tastes-good/#ch3 | why-browning-tastes-good |
 | 酸碱度与小苏打：解放游离氨基 / pH and baking soda: freeing reactive amines | ../food/cooking/why-browning-tastes-good/#ch5 | why-browning-tastes-good |
 | 胶原变明胶：炖肉为什么要几个小时 / Collagen into gelatin: why a braise takes hours | ../food/cooking/why-cooking-times-vary/#ch4 | why-cooking-times-vary |
+| 油滴的表面积与界面张力 / Droplet surface area and interfacial tension | ../food/cooking/why-oil-and-water-dont-mix/#ch3 | why-oil-and-water-dont-mix |
 | 意式咖啡的通道效应 / Channelling in espresso | ../food/drinks/how-coffee-and-tea-extract/#ch5 | how-coffee-and-tea-extract |
+| 油霜：可可脂跑到表面重新结晶 / Fat bloom: cocoa butter that set again at the surface | ../food/cooking/why-chocolate-turns-white/#ch7 | why-chocolate-turns-white |
 | 瓶底三角里的塑料编号 / The recycling numbers on plastic | ../chemistry/matter/what-plastic-is/#ch6 | what-plastic-is |
 | 史高维尔辣度单位 / The Scoville scale | ../food/flavor/why-spicy-is-not-a-taste/#ch4 | why-spicy-is-not-a-taste |
 | 为什么酱油要加小麦 / Why soy sauce uses wheat | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch3 | how-soy-sauce-gets-its-flavor |
@@ -3157,12 +3255,16 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 香气窗口：为什么火太大反而没那么香 / The aroma window: why too much heat burns aroma | ../food/cooking/why-browning-tastes-good/#ch6 | why-browning-tastes-good |
 | 辣感随浓度的对数增长 / Burn grows with the log of the dose | ../food/flavor/why-spicy-is-not-a-taste/#ch5 | why-spicy-is-not-a-taste |
 | 离火以后还在熟：余温和静置 / Still cooking off the heat: carry-over and resting | ../food/cooking/why-cooking-times-vary/#ch6 | why-cooking-times-vary |
+| 乳化剂：油滴外面的膜 / Emulsifiers: the film around a drop | ../food/cooking/why-oil-and-water-dont-mix/#ch4 | why-oil-and-water-dont-mix |
 | 盐水里的接力：乳酸菌和酵母 / The relay in brine: lactic bacteria then yeast | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch4 | how-soy-sauce-gets-its-flavor |
 | 塑料能留多久，“450 年”从哪来 / How long plastic lasts, and where 450 years comes from | ../chemistry/matter/what-plastic-is/#ch7 | what-plastic-is |
 | 盐、水分活度和谁能活 / Salt, water activity and what can grow | ../food/flavor/why-fermented-tofu-tastes-good/#ch4 | why-fermented-tofu-tastes-good |
 | 六大茶类：差在哪一步 / The six types of tea, by deciding step | ../food/drinks/how-coffee-and-tea-extract/#ch7 | how-coffee-and-tea-extract |
 | 酸面种：酵母和乳酸菌谁长得快 / Sourdough: the balance of yeast and lactic bacteria | ../food/cooking/how-bread-rises/#ch6 | how-bread-rises |
+| 糖霜和露点：巧克力出冰箱为什么要先回温 / Sugar bloom and the dew point: why to warm chocolate before unwrapping | ../food/cooking/why-chocolate-turns-white/#ch11 | why-chocolate-turns-white |
 | 吃辣的敏化和脱敏 / Building tolerance to spicy food | ../food/flavor/why-spicy-is-not-a-taste/#ch7 | why-spicy-is-not-a-taste |
+| 巧克力遇水结块 / Why water makes chocolate seize | ../food/cooking/why-chocolate-turns-white/#ch9 | why-chocolate-turns-white |
+| 蛋黄酱为什么会散，怎么救 / Why mayonnaise splits, and how to fix it | ../food/cooking/why-oil-and-water-dont-mix/#ch6 | why-oil-and-water-dont-mix |
 | 微塑料：怎么量，有没有害 / Microplastics: how they are measured and whether they do harm | ../chemistry/matter/what-plastic-is/#ch9 | what-plastic-is |
 | 气味活度值：闻到的不是最多的 / Odour activity value: what you smell is not what is most abundant | ../food/flavor/why-fermented-tofu-tastes-good/#ch5 | why-fermented-tofu-tastes-good |
 | 炉内膨胀：进炉后的最后一胀 / Oven spring | ../food/cooking/how-bread-rises/#ch7 | how-bread-rises |
@@ -3173,14 +3275,17 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 褐变研究的前沿：天冬酰胺酶、脉冲电场与视觉控温 / The frontier of browning science: asparaginase, PEF and vision control | ../food/cooking/why-browning-tastes-good/#ch10 | why-browning-tastes-good |
 | 咖啡因：一杯有多少，留多久 / Caffeine: how much is in a cup and how long it stays | ../food/drinks/how-coffee-and-tea-extract/#ch9 | how-coffee-and-tea-extract |
 | 松花蛋：碱渗进蛋里 / Century egg: alkali soaking into an egg | ../food/flavor/why-fermented-tofu-tastes-good/#ch6 | why-fermented-tofu-tastes-good |
+| 不用调温的巧克力：前沿 / Chocolate without tempering: the frontier | ../food/cooking/why-chocolate-turns-white/#ch10 | why-chocolate-turns-white |
 | 烹饪物理的前沿：周期加热、射频烤箱和会预测的温度计 / The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers | ../food/cooking/why-cooking-times-vary/#ch10 | why-cooking-times-vary |
 | 回收的逐圈损失和降级回收 / Recycling losses and downcycling | ../chemistry/matter/what-plastic-is/#ch10 | what-plastic-is |
+| 肥皂与胶束 / Soap and micelles | ../food/cooking/why-oil-and-water-dont-mix/#ch7 | why-oil-and-water-dont-mix |
 | 酱油的香从哪来 / Where soy sauce aroma comes from | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch6 | how-soy-sauce-gets-its-flavor |
 | 吃辣和健康：证据到哪一步 / Spicy food and health: what the evidence shows | ../food/flavor/why-spicy-is-not-a-taste/#ch9 | why-spicy-is-not-a-taste |
 | 淀粉糊化与面包定型、回生 / Starch gelatinisation, crumb setting and staling | ../food/cooking/how-bread-rises/#ch8 | how-bread-rises |
 | 氨基酸态氮：瓶子上的数字 / Amino-acid nitrogen: the number on the bottle | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch7 | how-soy-sauce-gets-its-flavor |
 | 面包科学的前沿与争议 / Open questions in bread science | ../food/cooking/how-bread-rises/#ch10 | how-bread-rises |
 | 咖啡和茶的前沿与争议 / Open questions about coffee and tea | ../food/drinks/how-coffee-and-tea-extract/#ch10 | how-coffee-and-tea-extract |
+| 乳液与疏水作用的前沿 / Open questions about oil and water | ../food/cooking/why-oil-and-water-dont-mix/#ch10 | why-oil-and-water-dont-mix |
 | 发酵食物是同一个原理吗 / Do fermented foods work by the same principle? | ../food/flavor/why-fermented-tofu-tastes-good/#ch7 | why-fermented-tofu-tastes-good |
 | 塑料的前沿：可降解塑料和酶法回收（2026） / The frontier of plastics: biodegradable plastics and enzyme recycling (2026) | ../chemistry/matter/what-plastic-is/#ch11 | what-plastic-is |
 | 关于辣，没弄清和还在争的 / Spiciness: open questions | ../food/flavor/why-spicy-is-not-a-taste/#ch10 | why-spicy-is-not-a-taste |
@@ -3239,7 +3344,9 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 细菌和病毒的区别 / Bacteria vs viruses: what is the difference? | ../biology/cells/how-bacteria-beat-antibiotics/#ch1 | how-bacteria-beat-antibiotics |
 | 体重的动态能量平衡：靠近新平衡，而不是直线下降 / Dynamic energy balance: weight approaches a new level instead of falling in a line | ../health/body/why-weight-is-hard-to-lose/#ch2 | why-weight-is-hard-to-lose |
 | 大脑各个区域的功能：四个叶、小脑和脑干 / Parts of the brain and their functions: lobes, cerebellum, brainstem | ../psychology/cognition/how-the-brain-divides-its-work/#ch1 | how-the-brain-divides-its-work |
+| 细胞周期的几个时期 / The phases of the cell cycle | ../biology/cells/how-cells-divide/#ch2 | how-cells-divide |
 | 同样的 DNA，不同的细胞 / Same DNA, different cells | ../biology/cells/how-genes-become-traits/#ch2 | how-genes-become-traits |
+| 细胞呼吸的全过程 / The stages of cellular respiration | ../biology/cells/how-cells-make-energy/#ch1 | how-cells-make-energy |
 | 确认偏误：只试会说“对”的 / Confirmation bias: testing only what will say yes | ../psychology/cognition/why-we-believe-wrong-things/#ch1 | why-we-believe-wrong-things |
 | 棉花糖实验：延迟满足怎么测 / The marshmallow test: how delay of gratification is measured | ../childhood/mind/can-children-wait/#ch1 | can-children-wait |
 | 离婚预测换一批人就不灵：同一批人出题又阅卷 / Divorce prediction on new couples: why the 90% falls | ../psychology/social/what-couples-arguments-predict/#ch3 | what-couples-arguments-predict |
@@ -3277,6 +3384,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 双任务干扰：两件事抢同一个环节 / Dual-task interference: two tasks, one bottleneck | ../psychology/cognition/what-switching-tasks-costs/#ch3 | what-switching-tasks-costs |
 | 时间的机会成本与出力快慢 / Response vigour and the opportunity cost of time | ../psychology/motivation/what-keeps-us-going/#ch2 | what-keeps-us-going |
 | 基因开关：阻遏、激活与记忆 / Gene switches: repressors, activators and memory | ../biology/cells/how-genes-become-traits/#ch3 | how-genes-become-traits |
+| 糖酵解与三羧酸循环 / Glycolysis and the Krebs cycle | ../biology/cells/how-cells-make-energy/#ch3 | how-cells-make-energy |
 | 四骑士与五比一：平均差别，不是规则 / The four horsemen and the 5 to 1 ratio: averages, not rules | ../psychology/social/what-couples-arguments-predict/#ch2 | what-couples-arguments-predict |
 | 选择阴影：自然选择为什么不管老年 / The selection shadow: why natural selection fades with age | ../health/body/why-we-age/#ch2 | why-we-age |
 | 收入与幸福感：对数曲线和封顶之争 / Income and well-being: the log curve and the plateau dispute | ../psychology/emotion/what-makes-people-happy/#ch2 | what-makes-people-happy |
@@ -3295,6 +3403,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 二次免疫应答与记忆细胞 / Secondary response and memory cells | ../biology/body/how-vaccines-work/#ch2 | how-vaccines-work |
 | 安全基地：安慰和独立的循环 / The secure base: a loop of comfort and exploring | ../childhood/mind/how-attachment-works/#ch2 | how-attachment-works |
 | 选择系数与固定概率 / The selection coefficient and the chance of fixation | ../biology/ecology/how-evolution-works/#ch3 | how-evolution-works |
+| 纺锤体的搜索与捕捉 / Spindle search and capture | ../biology/cells/how-cells-divide/#ch4 | how-cells-divide |
 | 纹状体与多巴胺：预测误差怎样把动作刻进去 / Striatum and dopamine: how prediction errors stamp in an action | ../psychology/behaviour/how-habits-form/#ch2 | how-habits-form |
 | 蝌蚪人：一个头直接长出腿 / The tadpole figure: a head with legs | ../childhood/learning/why-children-draw-that-way/#ch2 | why-children-draw-that-way |
 | 发脾气多长、多频繁算常见 / How long and how often tantrums usually are | ../childhood/mind/why-children-melt-down/#ch2 | why-children-melt-down |
@@ -3311,6 +3420,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 争吵和满意度，谁影响谁 / Do arguments cause unhappiness, or the reverse? | ../psychology/social/what-couples-arguments-predict/#ch6 | what-couples-arguments-predict |
 | 默认选项与选择架构：不选也是一种选 / Defaults and choice architecture: not choosing is a choice | ../psychology/decision/why-we-choose-badly/#ch3 | why-we-choose-badly |
 | 伊斯特林悖论与相对收入：和别人比 / The Easterlin paradox and relative income: comparing with others | ../psychology/emotion/what-makes-people-happy/#ch4 | what-makes-people-happy |
+| 电子传递链与质子梯度 / The electron transport chain and the proton gradient | ../biology/cells/how-cells-make-energy/#ch5 | how-cells-make-energy |
 | 情绪调节的发展：从靠大人到靠自己 / How emotion regulation develops: from the adult to the child | ../childhood/mind/why-children-melt-down/#ch3 | why-children-melt-down |
 | 上位效应与“一个基因一个性状”的错例 / Epistasis, and traits wrongly blamed on one gene | ../biology/cells/how-genes-become-traits/#ch4 | how-genes-become-traits |
 | 口服吸收、首过效应与生物利用度 / Oral absorption, first-pass effect, and bioavailability | ../health/medicine/how-drugs-work/#ch5 | how-drugs-work |
@@ -3328,11 +3438,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 细菌的四类耐药机制 / Four ways bacteria resist antibiotics | ../biology/cells/how-bacteria-beat-antibiotics/#ch4 | how-bacteria-beat-antibiotics |
 | 睡眠与记忆巩固 / Sleep and memory consolidation | ../health/body/what-sleep-does/#ch5 | what-sleep-does |
 | 间隔效应 / The spacing effect | ../psychology/cognition/why-we-forget/#ch3 | why-we-forget |
+| 纺锤体检查点 / The spindle checkpoint | ../biology/cells/how-cells-divide/#ch5 | how-cells-divide |
 | 陌生情境和四种依恋类型 / The Strange Situation and the four patterns | ../childhood/mind/how-attachment-works/#ch3 | how-attachment-works |
 | 替代终点：指标好了，人未必好 / Surrogate endpoints: a better number is not a healthier person | ../health/evidence/how-to-read-a-medical-study/#ch4 | how-to-read-a-medical-study |
 | 时间动机理论与拖延 / Temporal motivation theory and procrastination | ../psychology/motivation/what-keeps-us-going/#ch3 | what-keeps-us-going |
 | 词汇爆发：不需要开关的加速 / The vocabulary spurt: acceleration without a switch | ../childhood/learning/how-children-learn-to-talk/#ch3 | how-children-learn-to-talk |
 | 亲和力成熟：抗体越打越准 / Affinity maturation: how antibodies improve | ../health/body/how-the-immune-system-decides/#ch6 | how-the-immune-system-decides |
+| 会转的 ATP 合酶 / ATP synthase, a rotary motor | ../biology/cells/how-cells-make-energy/#ch6 | how-cells-make-energy |
 | 旁观者效应与责任分散 / The bystander effect and diffusion of responsibility | ../psychology/social/why-we-go-along/#ch5 | why-we-go-along |
 | 连续少睡的代价 / The cost of chronic short sleep | ../health/body/what-sleep-does/#ch7 | what-sleep-does |
 | 共同调节：静止脸、失配与修复 / Co-regulation: the still face, mismatch and repair | ../childhood/mind/why-children-melt-down/#ch4 | why-children-melt-down |
@@ -3354,6 +3466,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | “23 分钟才能重新专心”与注意力残留 / The “23 minutes to refocus” claim and attention residue | ../psychology/cognition/what-switching-tasks-costs/#ch5 | what-switching-tasks-costs |
 | 领先时间与过度诊断：筛查的错觉 / Lead time and overdiagnosis: the illusions of screening | ../health/evidence/how-to-read-a-medical-study/#ch5 | how-to-read-a-medical-study |
 | 心理账户：钱在心里分了账 / Mental accounting: money in separate mental jars | ../psychology/decision/why-we-choose-badly/#ch4 | why-we-choose-badly |
+| 有丝分裂的各个时期 / The stages of mitosis | ../biology/cells/how-cells-divide/#ch6 | how-cells-divide |
 | 最优复习间隔 / The optimal gap between study sessions | ../psychology/cognition/why-we-forget/#ch4 | why-we-forget |
 | 多基因遗传与钟形曲线 / Polygenic traits and the bell curve | ../biology/cells/how-genes-become-traits/#ch5 | how-genes-become-traits |
 | 强化程序与不确定的奖励：为什么可变比率最难停 / Schedules of reinforcement: why variable rewards are the hardest to quit | ../psychology/behaviour/how-habits-form/#ch4 | how-habits-form |
@@ -3365,11 +3478,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 词汇量的分布与说话晚 / Vocabulary norms, variability and late talkers | ../childhood/learning/how-children-learn-to-talk/#ch4 | how-children-learn-to-talk |
 | 为什么会过敏：IgE 和肥大细胞 / What causes allergies: IgE and mast cells | ../health/body/how-the-immune-system-decides/#ch8 | how-the-immune-system-decides |
 | 抗生素为什么对病毒没用 / Why antibiotics do not work on viruses | ../health/medicine/how-drugs-work/#ch7 | how-drugs-work |
+| 一个葡萄糖换几个 ATP / How many ATP per glucose | ../biology/cells/how-cells-make-energy/#ch7 | how-cells-make-energy |
 | 依恋能预测多少 / How much attachment predicts | ../childhood/mind/how-attachment-works/#ch6 | how-attachment-works |
 | 大五人格：五个连续的刻度 / The Big Five: five continuous scales | ../psychology/individual/what-tests-measure/#ch8 | what-tests-measure |
 | 评估：挑战还是威胁 / Appraisal: challenge or threat | ../psychology/emotion/what-stress-does/#ch7 | what-stress-does |
 | 生命树：人是猴子变的吗 / The tree of life: did humans evolve from monkeys? | ../biology/ecology/how-evolution-works/#ch6 | how-evolution-works |
 | 抗生素疗程该多长：证据 / How long should an antibiotic course be? The evidence | ../biology/cells/how-bacteria-beat-antibiotics/#ch7 | how-bacteria-beat-antibiotics |
+| 周期蛋白与 CDK：分裂的开关 / Cyclins and CDKs: the switch for division | ../biology/cells/how-cells-divide/#ch8 | how-cells-divide |
 | 达克效应：那张图有多少是统计 / The Dunning–Kruger effect: how much of the chart is statistics | ../psychology/cognition/why-we-believe-wrong-things/#ch7 | why-we-believe-wrong-things |
 | 运动量和寿命的剂量曲线 / The dose curve of exercise and lifespan | ../health/body/what-exercise-changes/#ch8 | what-exercise-changes |
 | 发烧是设定点上调 / Fever as a raised set point | ../biology/body/body-in-balance/#ch5 | body-in-balance |
@@ -3409,6 +3524,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 大人怎么回应孩子的情绪：情绪引导的证据 / How adults respond to children's emotions: the evidence on emotion coaching | ../childhood/mind/why-children-melt-down/#ch7 | why-children-melt-down |
 | 专注力训练有用吗：近迁移和远迁移 / Does attention training work? Near and far transfer | ../childhood/mind/can-children-wait/#ch8 | can-children-wait |
 | 运动科学的前沿（2026） / The frontier of exercise science (2026) | ../health/body/what-exercise-changes/#ch10 | what-exercise-changes |
+| 发酵与乳酸：没有氧的时候 / Fermentation and lactate: life without oxygen | ../biology/cells/how-cells-make-energy/#ch8 | how-cells-make-energy |
 | 目标设定的效果与副作用 / Goal setting: effects and side effects | ../psychology/motivation/what-keeps-us-going/#ch7 | what-keeps-us-going |
 | 改习惯：摩擦、替代和“如果—那么”计划 / Changing a habit: friction, substitution and if-then plans | ../psychology/behaviour/how-habits-form/#ch6 | how-habits-form |
 | 幸福研究的前沿（2026） / The frontier of happiness research (2026) | ../psychology/emotion/what-makes-people-happy/#ch10 | what-makes-people-happy |
@@ -3423,6 +3539,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 白厅研究：职位与健康的梯度 / The Whitehall studies: the gradient between rank and health | ../psychology/emotion/what-stress-does/#ch8 | what-stress-does |
 | 从众研究的前沿：线上的从众（2026） / The frontier of conformity research: conformity online (2026) | ../psychology/social/why-we-go-along/#ch10 | why-we-go-along |
 | 剂量—反应与治疗窗 / Dose–response and the therapeutic window | ../biology/body/body-in-balance/#ch6 | body-in-balance |
+| 组织更新的平衡 / The balance of tissue renewal | ../biology/cells/how-cells-divide/#ch10 | how-cells-divide |
 | 需要的接种率：阈值 ÷ 效力 / Coverage needed: threshold ÷ efficacy | ../biology/body/how-vaccines-work/#ch6 | how-vaccines-work |
 | 减重研究的前沿（2026） / The frontier of weight-loss research (2026) | ../health/body/why-weight-is-hard-to-lose/#ch10 | why-weight-is-hard-to-lose |
 | 对付耐药菌的前沿（2026） / The frontier against resistant bacteria (2026) | ../biology/cells/how-bacteria-beat-antibiotics/#ch10 | how-bacteria-beat-antibiotics |
@@ -3431,6 +3548,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 行为科学的重复记录：哪些结论站住了 / The replication record of behavioural science: what held up | ../psychology/decision/why-we-choose-badly/#ch7 | why-we-choose-badly |
 | 脑图谱与脑机接口的前沿（2026） / The frontier of brain mapping and brain–computer interfaces (2026) | ../psychology/cognition/how-the-brain-divides-its-work/#ch10 | how-the-brain-divides-its-work |
 | 心输出量 = 心率 × 每搏量 / Cardiac output = heart rate × stroke volume | ../biology/body/body-in-balance/#ch7 | body-in-balance |
+| 细胞分裂的前沿（2026） / The frontier of cell division (2026) | ../biology/cells/how-cells-divide/#ch11 | how-cells-divide |
 | 恐龙灭绝：还没有答案的（2026） / Dinosaur extinction: open questions (2026) | ../biology/ecology/what-killed-the-dinosaurs/#ch11 | what-killed-the-dinosaurs |
 | 管教研究的前沿（2026） / The frontier of discipline research (2026) | ../childhood/parenting/discipline-that-works/#ch10 | discipline-that-works |
 | 儿童画研究的前沿（2026） / The frontier of research on children's drawing (2026) | ../childhood/learning/why-children-draw-that-way/#ch9 | why-children-draw-that-way |
@@ -3440,6 +3558,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 免疫学的前沿（2026） / The frontier of immunology (2026) | ../health/body/how-the-immune-system-decides/#ch10 | how-the-immune-system-decides |
 | 儿童语言研究的前沿（2026） / The frontier of child language research (2026) | ../childhood/learning/how-children-learn-to-talk/#ch10 | how-children-learn-to-talk |
 | 预防针、眼力与 AI（2026） / Prebunking, discernment and AI (2026) | ../psychology/cognition/why-we-believe-wrong-things/#ch10 | why-we-believe-wrong-things |
+| 线粒体的起源与前沿 / Where mitochondria came from, and open questions | ../biology/cells/how-cells-make-energy/#ch10 | how-cells-make-energy |
 | 动机研究的前沿（2026） / The frontier of motivation research (2026) | ../psychology/motivation/what-keeps-us-going/#ch10 | what-keeps-us-going |
 | 多基因风险分能说多少 / What a polygenic risk score can and cannot say | ../biology/cells/how-genes-become-traits/#ch9 | how-genes-become-traits |
 | 心理测验的前沿（2026） / The frontier of psychological testing (2026) | ../psychology/individual/what-tests-measure/#ch11 | what-tests-measure |
@@ -3470,18 +3589,25 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 气候能量账本 / Climate energy budget | ../earth/climate/climate-energy/#step2 | climate-energy#step2 |
 | 气候反馈 · 放大或削弱初始升温 / Climate feedbacks · amplifying or damping the first warming | ../earth/climate/climate-feedback/#step2 | climate-feedback#step2 |
 | 暗物质可能是什么 / What dark matter could be made of | ../earth/astronomy/what-dark-matter-is/#ch8 | what-dark-matter-is |
+| 德雷克公式 / The Drake equation | ../earth/astronomy/where-is-everybody/#ch2 | where-is-everybody |
 | 埃克曼输送：风推水，水往旁边走 / Ekman transport: wind pushes, water goes sideways | ../earth/climate/how-ocean-currents-work/#ch1 | how-ocean-currents-work |
 | 流体静力平衡：恒星为什么稳 / Hydrostatic equilibrium: why stars are stable | ../earth/astronomy/how-stars-live-and-die/#ch2 | how-stars-live-and-die |
 | 闰年：为什么四年多一天 / Leap years | ../earth/astronomy/how-calendars-keep-time/#ch1 | how-calendars-keep-time |
+| 岩浆的生成与上升 / How magma forms and rises | ../earth/geo/why-volcanoes-erupt/#ch1 | why-volcanoes-erupt |
+| 米兰科维奇循环：轨道的三种摇晃 / Milankovitch cycles: the three wobbles of the orbit | ../earth/climate/what-causes-ice-ages/#ch3 | what-causes-ice-ages |
 | 星云假说：旋转的云塌成盘 / The nebular hypothesis: a turning cloud becomes a disc | ../earth/astronomy/how-the-solar-system-formed/#ch2 | how-the-solar-system-formed |
 | 行星能量平衡与有效温度 / Planetary energy balance and effective temperature | ../earth/climate/why-the-planet-warms/#ch1 | why-the-planet-warms |
 | 板块构造 · 三种边界 / Plate tectonics · three kinds of boundary | ../earth/geo/plate-tectonics/#step1 | plate-tectonics#step1 |
 | 逃逸速度与史瓦西半径 / Escape speed and the Schwarzschild radius | ../earth/astronomy/what-is-a-black-hole/#ch1 | what-is-a-black-hole |
 | 粘滑与弹性回跳 / Stick–slip and elastic rebound | ../earth/geo/what-magnitude-means/#ch1 | what-magnitude-means |
 | 三大类岩石 / The three types of rock | ../earth/geo/how-rocks-form/#ch1 | how-rocks-form |
+| 雷雨云怎样带电 / How a thundercloud becomes charged | ../earth/climate/how-lightning-forms/#ch1 | how-lightning-forms |
 | 引潮力：两处引力的差 / Tide-raising force: a difference in gravity | ../earth/astronomy/what-causes-tides/#ch1 | what-causes-tides |
+| 台风形成的六个条件 / Six conditions a hurricane needs to form | ../earth/climate/how-hurricanes-form/#ch2 | how-hurricanes-form |
 | 黑洞的大小与“密度” / Black hole size and 'density' | ../earth/astronomy/what-is-a-black-hole/#ch2 | what-is-a-black-hole |
 | 冷却快慢与晶体大小 / Cooling rate and crystal size | ../earth/geo/how-rocks-form/#ch3 | how-rocks-form |
+| 角动量、眼和眼墙：台风为什么会转 / Angular momentum, the eye and the eyewall: why hurricanes spin | ../earth/climate/how-hurricanes-form/#ch4 | how-hurricanes-form |
+| 费米悖论与不确定性 / The Fermi paradox and uncertainty | ../earth/astronomy/where-is-everybody/#ch4 | where-is-everybody |
 | 星系的旋转曲线 / Galaxy rotation curves | ../earth/astronomy/what-dark-matter-is/#ch2 | what-dark-matter-is |
 | 温室效应：一层只挡红外的大气 / Greenhouse effect: one infrared-absorbing layer | ../earth/climate/why-the-planet-warms/#ch2 | why-the-planet-warms |
 | 阳历、阴历和阴阳合历 / Solar, lunar and lunisolar calendars | ../earth/astronomy/how-calendars-keep-time/#ch2 | how-calendars-keep-time |
@@ -3490,14 +3616,22 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 矩震级 / Moment magnitude | ../earth/geo/what-magnitude-means/#ch2 | what-magnitude-means |
 | 副热带环流与西边界急流：黑潮和湾流 / Ocean gyres and western jets: the Gulf Stream and the Kuroshio | ../earth/climate/how-ocean-currents-work/#ch3 | how-ocean-currents-work |
 | 雪线：哪里能结冰 / The snow line: where ice can form | ../earth/astronomy/how-the-solar-system-formed/#ch3 | how-the-solar-system-formed |
+| 梯级先导和回击：闪电从上往下还是从下往上 / Stepped leader and return stroke: does lightning go up or down? | ../earth/climate/how-lightning-forms/#ch3 | how-lightning-forms |
+| 夏季阳光：北纬 65° 的雪化不化得完 / Summer sunlight: whether the snow at 65° north melts | ../earth/climate/what-causes-ice-ages/#ch4 | what-causes-ice-ages |
 | 为什么一天涨两次潮 / Why there are two high tides a day | ../earth/astronomy/what-causes-tides/#ch2 | what-causes-tides |
+| 岩浆里的气体析出 / Gas coming out of magma | ../earth/geo/why-volcanoes-erupt/#ch2 | why-volcanoes-erupt |
 | 黑洞不会“吸” / Black holes don't suck | ../earth/astronomy/what-is-a-black-hole/#ch3 | what-is-a-black-hole |
 | 星系团缺的质量与子弹星系团 / Missing mass in clusters and the Bullet Cluster | ../earth/astronomy/what-dark-matter-is/#ch5 | what-dark-matter-is |
+| 溢流还是爆发 / Effusive or explosive eruption | ../earth/geo/why-volcanoes-erupt/#ch4 | why-volcanoes-erupt |
 | 排放高度：越高越冷，从高处散热 / Emission height: cooler air higher up radiates to space | ../earth/climate/why-the-planet-warms/#ch3 | why-the-planet-warms |
+| 走遍银河要多久 / How long it takes to cross the galaxy | ../earth/astronomy/where-is-everybody/#ch5 | where-is-everybody |
 | 格里高利历改革 / The Gregorian calendar reform | ../earth/astronomy/how-calendars-keep-time/#ch4 | how-calendars-keep-time |
 | 赫罗图与星团定年 / The Hertzsprung–Russell diagram and cluster ages | ../earth/astronomy/how-stars-live-and-die/#ch4 | how-stars-live-and-die |
+| 冰芯、海底沉积、黄土与石笋：过去气候的四种记录 / Ice cores, sea-floor mud, loess and caves: four records of past climate | ../earth/climate/what-causes-ice-ages/#ch2 | what-causes-ice-ages |
 | 烈度与衰减 / Intensity and attenuation | ../earth/geo/what-magnitude-means/#ch3 | what-magnitude-means |
+| 闪电为什么总打高的东西 / Why lightning strikes tall objects | ../earth/climate/how-lightning-forms/#ch4 | how-lightning-forms |
 | 磁尾与亚暴：攒够了才放 / The magnetic tail and substorms: load, then release | ../earth/astronomy/what-causes-the-northern-lights/#ch5 | what-causes-the-northern-lights |
+| 台风的收支：风速为什么有上限 / A storm’s income and spending: why wind speed has a limit | ../earth/climate/how-hurricanes-form/#ch6 | how-hurricanes-form |
 | 从尘埃到行星：星子与吸积 / From dust to planets: planetesimals and accretion | ../earth/astronomy/how-the-solar-system-formed/#ch4 | how-the-solar-system-formed |
 | 岩石循环的多条路径 / Paths through the rock cycle | ../earth/geo/how-rocks-form/#ch6 | how-rocks-form |
 | 大潮和小潮 / Spring and neap tides | ../earth/astronomy/what-causes-tides/#ch4 | what-causes-tides |
@@ -3507,18 +3641,28 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 宇宙微波背景的声波峰 / The peaks in the cosmic microwave background | ../earth/astronomy/what-dark-matter-is/#ch6 | what-dark-matter-is |
 | “已经饱和”与对数强迫 / "Already saturated" and logarithmic forcing | ../earth/climate/why-the-planet-warms/#ch4 | why-the-planet-warms |
 | 上升流与渔场 / Upwelling and fishing grounds | ../earth/climate/how-ocean-currents-work/#ch6 | how-ocean-currents-work |
+| 长得慢，化得快：冰期是怎么结束的 / Slow to grow, quick to melt: how glacials end | ../earth/climate/what-causes-ice-ages/#ch7 | what-causes-ice-ages |
 | 最内稳定圆轨道与光子球 / Innermost stable orbit and the photon sphere | ../earth/astronomy/what-is-a-black-hole/#ch4 | what-is-a-black-hole |
 | 伊斯兰历：只跟月亮的历法 / The Islamic calendar | ../earth/astronomy/how-calendars-keep-time/#ch5 | how-calendars-keep-time |
 | 行星迁移：巨行星搬过家 / Planetary migration: the giants moved | ../earth/astronomy/how-the-solar-system-formed/#ch6 | how-the-solar-system-formed |
+| 寻找外星信号：我们听了多少 / SETI: how much we have searched | ../earth/astronomy/where-is-everybody/#ch6 | where-is-everybody |
 | S−P 定位与地震预警 / S−P location and earthquake early warning | ../earth/geo/what-magnitude-means/#ch4 | what-magnitude-means |
 | 地层与相对年龄 / Rock layers and relative age | ../earth/geo/how-rocks-form/#ch7 | how-rocks-form |
+| 雷声是怎么来的，为什么隆隆响 / What causes thunder, and why it rumbles | ../earth/climate/how-lightning-forms/#ch5 | how-lightning-forms |
+| 火山的类型与形状 / Types of volcanoes | ../earth/geo/why-volcanoes-erupt/#ch5 | why-volcanoes-erupt |
 | 白矮星、简并压与钱德拉塞卡极限 / White dwarfs, degeneracy pressure and the Chandrasekhar limit | ../earth/astronomy/how-stars-live-and-die/#ch6 | how-stars-live-and-die |
+| 登陆、风切变和冷尾迹：什么让台风减弱 / Land, wind shear and the cold wake: what weakens a hurricane | ../earth/climate/how-hurricanes-form/#ch7 | how-hurricanes-form |
 | 弹簧木块网格（Burridge–Knopoff / OFC） / Spring-block sheet (Burridge–Knopoff / OFC) | ../earth/geo/what-magnitude-means/#ch5 | what-magnitude-means |
 | 气候反馈：一度变三度 / Climate feedbacks: one degree becomes three | ../earth/climate/why-the-planet-warms/#ch5 | why-the-planet-warms |
 | 太阳风与日冕物质抛射：多久到，准不准 / Solar wind and coronal mass ejections: when they arrive | ../earth/astronomy/what-causes-the-northern-lights/#ch7 | what-causes-the-northern-lights |
 | 核心塌缩超新星与中子星 / Core-collapse supernovae and neutron stars | ../earth/astronomy/how-stars-live-and-die/#ch8 | how-stars-live-and-die |
 | 厄尔尼诺和拉尼娜 / El Niño and La Niña | ../earth/climate/how-ocean-currents-work/#ch8 | how-ocean-currents-work |
+| 灰柱与碎屑流 / Ash columns and pyroclastic flows | ../earth/geo/why-volcanoes-erupt/#ch7 | why-volcanoes-erupt |
+| 打雷离你有多远 / How far away is lightning | ../earth/climate/how-lightning-forms/#ch6 | how-lightning-forms |
+| 预测锥和预报圆是什么意思 / What the forecast cone means | ../earth/climate/how-hurricanes-form/#ch8 | how-hurricanes-form |
 | 大碰撞：月球的来历 / The giant impact: how the Moon formed | ../earth/astronomy/how-the-solar-system-formed/#ch7 | how-the-solar-system-formed |
+| 大过滤器 / The great filter | ../earth/astronomy/where-is-everybody/#ch7 | where-is-everybody |
+| 十万年难题与中更新世转型 / The 100,000-year problem and the mid-Pleistocene transition | ../earth/climate/what-causes-ice-ages/#ch8 | what-causes-ice-ages |
 | 修正引力 MOND / Modified gravity (MOND) | ../earth/astronomy/what-dark-matter-is/#ch10 | what-dark-matter-is |
 | 铀铅法测年 / Uranium–lead dating | ../earth/geo/how-rocks-form/#ch8 | how-rocks-form |
 | 潮汐力与面条化 / Tides and spaghettification | ../earth/astronomy/what-is-a-black-hole/#ch5 | what-is-a-black-hole |
@@ -3528,25 +3672,36 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 暗能量，和暗物质的区别 / Dark energy, and how it differs from dark matter | ../earth/astronomy/what-dark-matter-is/#ch11 | what-dark-matter-is |
 | 地质年代表 / The geological time scale | ../earth/geo/how-rocks-form/#ch9 | how-rocks-form |
 | 太阳风暴的风险：电网、卫星、导航 / Solar storm risk: grids, satellites and GPS | ../earth/astronomy/what-causes-the-northern-lights/#ch8 | what-causes-the-northern-lights |
+| 冰期里的二氧化碳：放大器，不是发令枪 / Carbon dioxide in the glacial cycles: an amplifier, not the trigger | ../earth/climate/what-causes-ice-ages/#ch6 | what-causes-ice-ages |
 | 引力时间膨胀与引力红移 / Gravitational time dilation and redshift | ../earth/astronomy/what-is-a-black-hole/#ch6 | what-is-a-black-hole |
 | 古登堡—里克特定律 / Gutenberg–Richter law | ../earth/geo/what-magnitude-means/#ch6 | what-magnitude-means |
 | 陨石定年：太阳系的年龄 / Dating meteorites: the age of the Solar System | ../earth/astronomy/how-the-solar-system-formed/#ch8 | how-the-solar-system-formed |
+| 观测选择效应 / Observation selection effects | ../earth/astronomy/where-is-everybody/#ch8 | where-is-everybody |
 | 大西洋翻转环流会不会突然停下 / Could the Atlantic overturning suddenly stop? | ../earth/climate/how-ocean-currents-work/#ch9 | how-ocean-currents-work |
+| 避雷针的原理和滚球法 / Lightning rods and the rolling sphere method | ../earth/climate/how-lightning-forms/#ch8 | how-lightning-forms |
 | 为什么敏感度的区间这么宽 / Why the climate sensitivity range is so wide | ../earth/climate/why-the-planet-warms/#ch6 | why-the-planet-warms |
 | 恒星核合成：元素从哪来 / Stellar nucleosynthesis: where elements come from | ../earth/astronomy/how-stars-live-and-die/#ch9 | how-stars-live-and-die |
+| 风暴潮：风把海水推上岸 / Storm surge: wind pushes the sea ashore | ../earth/climate/how-hurricanes-form/#ch9 | how-hurricanes-form |
 | 分潮与潮汐表 / Tidal constituents and tide tables | ../earth/astronomy/what-causes-tides/#ch8 | what-causes-tides |
+| 火山爆发指数 / Volcanic Explosivity Index | ../earth/geo/why-volcanoes-erupt/#ch8 | why-volcanoes-erupt |
 | 别的行星的极光与没弄懂的事（2026） / Auroras elsewhere and open questions (2026) | ../earth/astronomy/what-causes-the-northern-lights/#ch10 | what-causes-the-northern-lights |
 | 黑洞的影子 / The black hole shadow | ../earth/astronomy/what-is-a-black-hole/#ch7 | what-is-a-black-hole |
 | 历法里还没定下来的事（2026） / What is still unsettled in calendars (2026) | ../earth/astronomy/how-calendars-keep-time/#ch10 | how-calendars-keep-time |
 | 暗物质搜寻到了哪一步（2026） / The search for dark matter (2026) | ../earth/astronomy/what-dark-matter-is/#ch9 | what-dark-matter-is |
+| 火山喷发预报的前沿（2026） / The frontier of eruption forecasting (2026) | ../earth/geo/why-volcanoes-erupt/#ch10 | why-volcanoes-erupt |
 | 测年前沿（2026） / The frontier of dating rocks (2026) | ../earth/geo/how-rocks-form/#ch10 | how-rocks-form |
+| 冰期研究的前沿（2026） / The frontier of ice age research (2026) | ../earth/climate/what-causes-ice-ages/#ch10 | what-causes-ice-ages |
+| 寻找外星生命到了哪一步（2026） / The search for life beyond Earth (2026) | ../earth/astronomy/where-is-everybody/#ch10 | where-is-everybody |
+| 一道闪电有多少电，能发电吗 / How much energy is in a lightning bolt | ../earth/climate/how-lightning-forms/#ch7 | how-lightning-forms |
 | 洋流与厄尔尼诺研究的前沿（2026） / The frontier of ocean circulation and El Niño (2026) | ../earth/climate/how-ocean-currents-work/#ch10 | how-ocean-currents-work |
 | 海洋的拖延与时间常数 / Ocean lag and the time constant | ../earth/climate/why-the-planet-warms/#ch7 | why-the-planet-warms |
 | 大森定律与余震概率 / Omori's law and aftershock probability | ../earth/geo/what-magnitude-means/#ch7 | what-magnitude-means |
 | 行星形成的前沿（2026） / Open questions about planet formation (2026) | ../earth/astronomy/how-the-solar-system-formed/#ch10 | how-the-solar-system-formed |
 | 恒星研究的前沿（2026） / Open questions about stars (2026) | ../earth/astronomy/how-stars-live-and-die/#ch10 | how-stars-live-and-die |
 | 潮汐研究的前沿（2026） / The frontier of tide research (2026) | ../earth/astronomy/what-causes-tides/#ch10 | what-causes-tides |
+| 气候变暖与台风，快速增强（2026） / Climate change, hurricanes and rapid intensification (2026) | ../earth/climate/how-hurricanes-form/#ch10 | how-hurricanes-form |
 | 为什么地震报不准 / Why earthquakes can't be predicted | ../earth/geo/what-magnitude-means/#ch8 | what-magnitude-means |
+| 闪电的前沿：最长的闪电、X 射线和第一个火花（2026） / The lightning frontier: longest flash, X-rays and the first spark (2026) | ../earth/climate/how-lightning-forms/#ch10 | how-lightning-forms |
 | 恒星 S2 称出人马座 A* / Weighing Sgr A* with the star S2 | ../earth/astronomy/what-is-a-black-hole/#ch8 | what-is-a-black-hole |
 | 引力波与黑洞合并 / Gravitational waves from merging black holes | ../earth/astronomy/what-is-a-black-hole/#ch9 | what-is-a-black-hole |
 | 黑洞到底是什么：霍金辐射与本页的边界 / What a black hole is: Hawking radiation and the limits | ../earth/astronomy/what-is-a-black-hole/#ch10 | what-is-a-black-hole |
@@ -4188,13 +4343,17 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | BATNA 和底线：谈不成时的退路 / BATNA and reservation price: your fallback and your limit | ../society/work/how-negotiation-works/#ch1 | how-negotiation-works |
 | 分支过程：平均传不开，偶尔也会爆 / Branching processes: fizzling on average, exploding now and then | ../society/networks/why-some-things-go-viral/#ch3 | why-some-things-go-viral |
 | 举证责任与疑罪从无 / Burden of proof and the presumption of innocence | ../society/law/how-courts-decide/#ch2 | how-courts-decide |
+| 哥伦布大交换交换了什么 / What Was Exchanged in the Columbian Exchange | ../history/economy/what-the-columbian-exchange-changed/#ch2 | what-the-columbian-exchange-changed |
+| 怎么数语言：目录的规矩 / Counting languages: what a catalogue includes | ../language/change/how-many-languages-are-there/#ch2 | how-many-languages-are-there |
 | 宗教人数怎么数 / Counting Religious Affiliation | ../society/religion/how-religions-spread/#ch1 | how-religions-spread |
 | 关键路径法与汇合偏差：最长的线会换人 / The critical path method and merge bias: why the path moves | ../society/work/why-projects-run-late/#ch3 | why-projects-run-late |
+| 语言的设计特征：把“有没有语言”拆开 / Design features of language | ../language/origins/do-animals-have-language/#ch1 | do-animals-have-language |
 | 以牙还牙与直接回报 / Tit for tat and direct reciprocity | ../society/cooperation/why-strangers-cooperate/#ch3 | why-strangers-cooperate |
 | 王朝周期：一种有争议的说法 / The dynastic cycle: a contested idea | ../history/states/why-dynasties-cycle/#ch9 | why-dynasties-cycle |
 | 伦理框架 · 后果、权利、公平与同意 / Ethical frameworks · consequences, rights, fairness and consent | ../psychology/ethics/ethics-decisions/#step0 | ethics-decisions#step0 |
 | 费率与复利 · 1% 吃掉多少 / Fees & compounding · what 1% really costs | ../investment/rates/fees-compounding/#step1 | fees-compounding#step1 |
 | 母语会忘吗：离开得越早，忘得越干净 / First language attrition: can you forget your native language? | ../language/change/how-a-home-language-gets-lost/#ch1 | how-a-home-language-gets-lost |
+| 旧制度的财政危机：战争借款、利息和加不上去的税 / The Old Regime's fiscal crisis: war loans, interest and blocked taxes | ../history/states/what-caused-the-french-revolution/#ch2 | what-caused-the-french-revolution |
 | 采集一小时换多少 / Foraging Return Rates | ../history/economy/why-farming-began/#ch2 | why-farming-began |
 | 基尼系数：意思和算法 / The Gini coefficient: meaning and calculation | ../society/inequality/why-the-rich-get-richer/#ch1 | why-the-rich-get-richer |
 | 大萧条的几种解释 / Explanations of the Great Depression | ../history/economy/what-caused-the-great-depression/#ch11 | what-caused-the-great-depression |
@@ -4210,10 +4369,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 货币的起源：以物易物，还是记账 / The Origin of Money: Barter or Bookkeeping | ../history/economy/how-money-changed-shape/#ch1 | how-money-changed-shape |
 | 音位与最小对立 / Phonemes & minimal pairs | ../language/phonology/phonemes/#step1 | phonemes#step1 |
 | 鼠疫的三条传播途径 / How Plague Spreads: Rats, Fleas and Lungs | ../history/economy/what-the-black-death-changed/#ch2 | what-the-black-death-changed |
+| 尼罗河运石与梅勒日记 / River transport and the diary of Merer | ../history/technology/how-the-pyramids-were-built/#ch4 | how-the-pyramids-were-built |
+| 碳 14 时钟：死了就停表 / The radiocarbon clock | ../history/evidence/how-carbon-dating-works/#ch1 | how-carbon-dating-works |
 | 实时竞价：网页加载时的拍卖 / Real-time bidding: an auction while the page loads | ../economics/markets/how-online-ads-pay-a-page/#ch1 | how-online-ads-pay-a-page |
 | 音变是成规律的：格林定律 / Regular sound change: Grimm’s law | ../language/change/how-languages-change/#ch2 | how-languages-change |
 | 谢林隔离模型：温和偏好推出强烈格局 / Schelling's segregation model: mild preferences, strong patterns | ../society/networks/how-small-choices-become-big-patterns/#ch1 | how-small-choices-become-big-patterns |
 | 数符号：字母、音节还是一字一词 / Counting signs: letters, syllables or words | ../language/writing/how-lost-scripts-are-read/#ch2 | how-lost-scripts-are-read |
+| 平仄：平声和上、去、入 / Ping and ze: level and oblique tones | ../language/poetry/how-poems-keep-time/#ch2 | how-poems-keep-time |
 | 总和生育率与更替水平 2.1 / Total fertility rate and the replacement level of 2.1 | ../society/population/why-fewer-babies/#ch2 | why-fewer-babies |
 | 无知之幕 · 平均原则与最大最小原则 / The veil of ignorance · average rule vs maximin | ../psychology/ethics/veil-of-ignorance/#step0 | veil-of-ignorance#step0 |
 | 五种计票规则 / Five counting rules | ../society/civics/same-votes-different-winner/#ch1 | same-votes-different-winner |
@@ -4223,41 +4385,51 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 对谁划算：杂交玉米和拖拉机 / Who it pays for: hybrid corn and the tractor | ../history/technology/why-inventions-spread-slowly/#ch3 | why-inventions-spread-slowly |
 | 月供公式（等额本息） / The level-payment (annuity) formula | ../economics/money/where-a-mortgage-payment-goes/#ch2 | where-a-mortgage-payment-goes |
 | 糊名与誊录（匿名阅卷） / Anonymous marking | ../history/states/how-the-keju-selected-officials/#ch4 | how-the-keju-selected-officials |
+| 1789 年的面包账：工钱、面包价和剩下的钱 / The bread bill of 1789: wages, the price of a loaf and what was left | ../history/states/what-caused-the-french-revolution/#ch4 | what-caused-the-french-revolution |
 | 比较法：倒推祖先语言 / The comparative method: reconstructing an ancestor | ../language/change/how-languages-change/#ch3 | how-languages-change |
 | 人口—财政模型（图尔钦） / The demographic-fiscal model (Turchin) | ../history/states/why-dynasties-cycle/#ch2 | why-dynasties-cycle |
 | 野草怎么变成庄稼 / The Domestication Syndrome | ../history/economy/why-farming-began/#ch4 | why-farming-began |
 | 进度效应：推迟生育让时期生育率偏低 / The tempo effect: postponement lowers period fertility | ../society/population/why-fewer-babies/#ch3 | why-fewer-babies |
 | 最早的铸币 / The First Coins | ../history/economy/how-money-changed-shape/#ch3 | how-money-changed-shape |
+| 为什么疾病主要传向美洲 / Why Diseases Mostly Went One Way | ../history/economy/what-the-columbian-exchange-changed/#ch3 | what-the-columbian-exchange-changed |
 | 压价：第二价格换成第一价格以后 / Bid shading: from second price to first price | ../economics/markets/how-online-ads-pay-a-page/#ch4 | how-online-ads-pay-a-page |
 | 为什么听不出外语里的音 / Why adults can't hear some foreign sounds | ../language/learning/why-learning-a-language-is-hard/#ch2 | why-learning-a-language-is-hard |
 | 各国基尼系数能不能直接比 / Comparing Gini coefficients by country | ../society/inequality/why-the-rich-get-richer/#ch3 | why-the-rich-get-richer |
 | 光环效应：总印象渗进每一项评分 / The halo effect: one impression colours every rating | ../society/work/why-performance-ratings-go-wrong/#ch2 | why-performance-ratings-go-wrong |
 | 希普斯定律：读得越多，新词来得越慢 / Heaps' law: the more you read, the slower new words come | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch2 | why-a-few-words-do-most-of-the-work |
 | 高工资、廉价能源与诱致性创新（Allen） / High Wages, Cheap Energy and Induced Innovation (Allen) | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch3 | why-the-industrial-revolution-started-in-britain |
+| 五步抑扬格 / The iambic pentameter line | ../language/poetry/how-poems-keep-time/#ch3 | how-poems-keep-time |
 | 贷款创造存款 / Loans create deposits | ../economics/money/where-money-comes-from/#ch2 | where-money-comes-from |
 | 黑死病死了多少人 / How Many People Died in the Black Death | ../history/economy/what-the-black-death-changed/#ch4 | what-the-black-death-changed |
+| 互通的界线：一条线切不准 / The intelligibility cut-off: no single line works | ../language/change/how-many-languages-are-there/#ch3 | how-many-languages-are-there |
 | 规划谬误：知道以前拖，还是照顺利的样子估 / The planning fallacy: planning for the best case again | ../society/work/why-projects-run-late/#ch4 | why-projects-run-late |
 | 分档卖：基础版、标准版、专业版 / Versioning: basic, standard and pro | ../economics/markets/how-prices-are-chosen/#ch3 | how-prices-are-chosen |
 | 罗塞塔石碑：名字是第一把钥匙 / The Rosetta Stone: names as the first key | ../language/writing/how-lost-scripts-are-read/#ch3 | how-lost-scripts-are-read |
+| 碳 14 校准曲线 / Radiocarbon calibration | ../history/evidence/how-carbon-dating-works/#ch4 | how-carbon-dating-works |
 | 听得懂却不肯说：接受型双语 / Receptive bilingualism: understands but does not speak | ../language/change/how-a-home-language-gets-lost/#ch2 | how-a-home-language-gets-lost |
 | 有失误时要宽容：宽容版以牙还牙 / Forgiving mistakes: generous tit for tat | ../society/cooperation/why-strangers-cooperate/#ch4 | why-strangers-cooperate |
 | 信徒人数的复利增长 / Compound Growth of a Religion | ../society/religion/how-religions-spread/#ch3 | how-religions-spread |
 | 三分法则：一个都没有时的上限 / The rule of three: when nobody buys | ../economics/markets/will-anyone-want-it/#ch3 | will-anyone-want-it |
 | 六书与三书：汉字怎样分类 / The six categories and the three: how characters are classified | ../language/writing/how-chinese-characters-work/#ch2 | how-chinese-characters-work |
+| 湿沙上的雪橇 / Sledges on wet sand | ../history/technology/how-the-pyramids-were-built/#ch5 | how-the-pyramids-were-built |
 | 搅局者与无关选项独立 / The spoiler effect and independence of irrelevant alternatives | ../society/civics/same-votes-different-winner/#ch2 | same-votes-different-winner |
 | 证明标准：排除合理怀疑和高度盖然性 / Standard of proof: beyond a reasonable doubt | ../society/law/how-courts-decide/#ch3 | how-courts-decide |
 | 结构性传播度：广播还是接力 / Structural virality: broadcast or relay | ../society/networks/why-some-things-go-viral/#ch4 | why-some-things-go-viral |
 | 阈值模型：多少人先动我才跟 / Threshold models: how many must go first | ../society/networks/how-small-choices-become-big-patterns/#ch2 | how-small-choices-become-big-patterns |
 | 城市标度律和它的批评者 / Urban scaling laws and their critics | ../society/cities/why-cities-grow/#ch4 | why-cities-grow |
+| 蜜蜂的 8 字舞：角度是方向，时间是距离 / The waggle dance: angle for direction, time for distance | ../language/origins/do-animals-have-language/#ch2 | do-animals-have-language |
 | 1929 年股市崩盘 / The Wall Street crash of 1929 | ../history/economy/what-caused-the-great-depression/#ch2 | what-caused-the-great-depression |
 | 可能成交的区间（ZOPA） / Zone of possible agreement (ZOPA) | ../society/work/how-negotiation-works/#ch2 | how-negotiation-works |
 | 还款表：为什么前几年主要还利息 / The amortisation schedule: why early payments are mostly interest | ../economics/money/where-a-mortgage-payment-goes/#ch3 | where-a-mortgage-payment-goes |
 | 银行挤兑与存款保险 / Bank runs and deposit insurance | ../economics/money/where-money-comes-from/#ch3 | where-money-comes-from |
 | 打包为什么能多赚 / Why bundling can earn more | ../economics/markets/how-prices-are-chosen/#ch5 | how-prices-are-chosen |
+| 校准平台与多段年代 / Calibration plateaus and multiple date ranges | ../history/evidence/how-carbon-dating-works/#ch5 | how-carbon-dating-works |
 | 城市大小的位序规则 / The rank-size rule for cities | ../society/cities/why-cities-grow/#ch5 | why-cities-grow |
 | 减成色：同样的银，更多的钱 / Debasement: More Coins from the Same Silver | ../history/economy/how-money-changed-shape/#ch4 | how-money-changed-shape |
+| 1492 年以后美洲原住民死了多少人 / How Many Indigenous People Died After 1492 | ../history/economy/what-the-columbian-exchange-changed/#ch4 | what-the-columbian-exchange-changed |
 | 走红里的运气：平行世界的音乐实验 / Luck in hits: the parallel-worlds music experiment | ../society/networks/why-some-things-go-viral/#ch5 | why-some-things-go-viral |
 | 迪韦尔热倾向 / Duverger's tendency | ../society/civics/same-votes-different-winner/#ch2 | same-votes-different-winner |
+| 三级会议：按等级投票还是按人头投票 / The Estates-General: voting by order or by head | ../history/states/what-caused-the-french-revolution/#ch6 | what-caused-the-french-revolution |
 | 假门测试和最小可行产品 / Fake doors and minimum viable products | ../economics/markets/will-anyone-want-it/#ch4 | will-anyone-want-it |
 | 一上学，家里的语言为什么变少 / Heritage language loss after school starts | ../language/change/how-a-home-language-gets-lost/#ch3 | how-a-home-language-gets-lost |
 | 农业的几个起点 / Independent Origins of Agriculture | ../history/economy/why-farming-began/#ch6 | why-farming-began |
@@ -4265,13 +4437,17 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 工业启蒙：知识和手艺之间的桥（Mokyr） / The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr) | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch5 | why-the-industrial-revolution-started-in-britain |
 | 评分者间信度：两个主管有多一致 / Inter-rater reliability: how far two managers agree | ../society/work/why-performance-ratings-go-wrong/#ch3 | why-performance-ratings-go-wrong |
 | 人少了，工资为什么涨 / Labour Scarcity and Real Wages | ../history/economy/what-the-black-death-changed/#ch6 | what-the-black-death-changed |
+| 语言密度的地理 / Where languages are densest | ../language/change/how-many-languages-are-there/#ch4 | how-many-languages-are-there |
 | 象形文字：记音、记词、提示类别 / Hieroglyphs: signs for sounds, words and kinds of word | ../language/writing/how-lost-scripts-are-read/#ch4 | how-lost-scripts-are-read |
 | 纳什讨价还价解：多出来的怎么分 / Nash bargaining solution: how to split the extra | ../society/work/how-negotiation-works/#ch3 | how-negotiation-works |
 | 形声字：形旁给类别，声旁给一个被磨模糊的读音 / Phono-semantic compounds: a meaning class and a worn sound hint | ../language/writing/how-chinese-characters-work/#ch3 | how-chinese-characters-work |
 | 人口惯性：已经出生的人决定未来几十年 / Population momentum: the people already born set the next decades | ../society/population/why-fewer-babies/#ch4 | why-fewer-babies |
 | 搜索广告的多个位置：广义第二价格 / Search ad slots: the generalized second-price auction | ../economics/markets/how-online-ads-pay-a-page/#ch5 | how-online-ads-pay-a-page |
 | 检察官谬误：吻合的概率不是无辜的概率 / Prosecutor's fallacy | ../society/law/how-courts-decide/#ch5 | how-courts-decide |
+| 金字塔的坡道方案 / Pyramid ramp designs | ../history/technology/how-the-pyramids-were-built/#ch6 | how-the-pyramids-were-built |
+| 有所指的报警声 / Referential alarm calls | ../language/origins/do-animals-have-language/#ch4 | do-animals-have-language |
 | 考试的地区名额 / Regional examination quotas | ../history/states/how-the-keju-selected-officials/#ch6 | how-the-keju-selected-officials |
+| 律诗的平仄格式：对与粘 / Regulated verse: opposition and adhesion | ../language/poetry/how-poems-keep-time/#ch4 | how-poems-keep-time |
 | 第二语言的关键期：坎还是坡 / Critical period for second language acquisition: cliff or slope? | ../language/learning/why-learning-a-language-is-hard/#ch4 | why-learning-a-language-is-hard |
 | 小世界网络与六度分隔 / Small-world networks and six degrees | ../society/networks/how-small-choices-become-big-patterns/#ch3 | how-small-choices-become-big-patterns |
 | 新说法怎样普及：偏好与漂变 / How new forms spread: preference and drift | ../language/change/how-languages-change/#ch4 | how-languages-change |
@@ -4283,6 +4459,8 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 工作交接要排队：一天的活等一周 / Hand-offs queue up: a day of work takes a week | ../society/work/why-projects-run-late/#ch5 | why-projects-run-late |
 | 庭院旧货模型：公平交易也会集中 / The yard-sale model: fair trades that concentrate wealth | ../society/inequality/why-the-rich-get-richer/#ch5 | why-the-rich-get-richer |
 | 广告底价 / Floor prices for ads | ../economics/markets/how-online-ads-pay-a-page/#ch6 | how-online-ads-pay-a-page |
+| 动物的叫声组合算不算句法 / Do animal call combinations count as syntax? | ../language/origins/do-animals-have-language/#ch5 | do-animals-have-language |
+| 大西洋奴隶贸易 / The Atlantic Slave Trade | ../history/economy/what-the-columbian-exchange-changed/#ch6 | what-the-columbian-exchange-changed |
 | 佛教传入中国与译经 / How Buddhism Took Root in China | ../society/religion/how-religions-spread/#ch6 | how-religions-spread |
 | 字频与覆盖率：几千个字覆盖一本书 / Character frequency and coverage: a few thousand characters cover a book | ../language/writing/how-chinese-characters-work/#ch7 | how-chinese-characters-work |
 | 大陆法系和英美法系的区别 / Common law vs civil law | ../society/law/how-courts-decide/#ch6 | how-courts-decide |
@@ -4292,10 +4470,12 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 八股文 / The eight-legged essay | ../history/states/how-the-keju-selected-officials/#ch7 | how-the-keju-selected-officials |
 | 精英过剩 / Elite overproduction | ../history/states/why-dynasties-cycle/#ch4 | why-dynasties-cycle |
 | 情绪与转发 / Emotion and sharing | ../society/networks/why-some-things-go-viral/#ch6 | why-some-things-go-viral |
+| 入声字与唐诗的平仄 / The entering tone and why Tang poems sound off | ../language/poetry/how-poems-keep-time/#ch6 | how-poems-keep-time |
 | 等额本金与等额本息 / Equal-principal versus equal-payment repayment | ../economics/money/where-a-mortgage-payment-goes/#ch4 | where-a-mortgage-payment-goes |
 | 工厂电气化与 J 曲线 / Factory electrification and the J-curve | ../history/technology/why-inventions-spread-slowly/#ch7 | why-inventions-spread-slowly |
 | 先开价效应：谁先开口，开多高 / First-offer effect: who opens, and how high | ../society/work/how-negotiation-works/#ch5 | how-negotiation-works |
 | 大分流：英国与江南 / The Great Divergence: Britain and the Yangzi Delta | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch6 | why-the-industrial-revolution-started-in-britain |
+| 1789 年大恐慌：谣言怎样沿路传开 / The Great Fear of 1789: how a rumour travelled by road | ../history/states/what-caused-the-french-revolution/#ch7 | what-caused-the-french-revolution |
 | 劣币驱逐良币（格雷欣法则） / Gresham's Law | ../history/economy/how-money-changed-shape/#ch5 | how-money-changed-shape |
 | 诱导需求与布雷斯悖论 / Induced demand and Braess's paradox | ../society/cities/why-cities-grow/#ch7 | why-cities-grow |
 | 三代人之间，语言丢掉多少 / Language shift across three generations | ../language/change/how-a-home-language-gets-lost/#ch7 | how-a-home-language-gets-lost |
@@ -4307,13 +4487,17 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 员工表现：钟形还是长尾 / Employee performance: bell curve or long tail | ../society/work/why-performance-ratings-go-wrong/#ch5 | why-performance-ratings-go-wrong |
 | 优先连接与枢纽：无标度网络 / Preferential attachment and hubs: scale-free networks | ../society/networks/how-small-choices-become-big-patterns/#ch4 | how-small-choices-become-big-patterns |
 | 公共品实验：贡献为什么越来越少 / The public goods game: why contributions decline | ../society/cooperation/why-strangers-cooperate/#ch6 | why-strangers-cooperate |
+| 金字塔怎么对准正北 / How the pyramids were aligned north | ../history/technology/how-the-pyramids-were-built/#ch8 | how-the-pyramids-were-built |
 | 货币数量与通胀 / Money growth and inflation | ../economics/money/where-money-comes-from/#ch4 | where-money-comes-from |
 | r 大于 g 与财富的长尾 / r > g and the tail of the wealth distribution | ../society/inequality/why-the-rich-get-richer/#ch6 | why-the-rich-get-richer |
+| 储库效应 / The reservoir effect | ../history/evidence/how-carbon-dating-works/#ch7 | how-carbon-dating-works |
 | 浮动价与最后几个座位 / Dynamic pricing and the last seats | ../economics/markets/how-prices-are-chosen/#ch7 | how-prices-are-chosen |
+| 说话人数的排名与份额 / Speakers by rank and share | ../language/change/how-many-languages-are-there/#ch6 | how-many-languages-are-there |
 | 《劳工法》：用法律压工资 / The Statute of Labourers: Capping Wages by Law | ../history/economy/what-the-black-death-changed/#ch7 | what-the-black-death-changed |
 | 声调的产生 / Tonogenesis: where tones come from | ../language/change/how-languages-change/#ch7 | how-languages-change |
 | 多少词汇量才能看懂英文 / Vocabulary coverage: how many words you need to understand | ../language/learning/why-learning-a-language-is-hard/#ch5 | why-learning-a-language-is-hard |
 | 布鲁克斯定律：给延期的项目加人 / Brooks's law: adding people to a late project | ../society/work/why-projects-run-late/#ch8 | why-projects-run-late |
+| 碳 14 污染与测年上限 / Contamination and the limit of radiocarbon | ../history/evidence/how-carbon-dating-works/#ch8 | how-carbon-dating-works |
 | 中国的银本位与 1930 年代 / China's silver standard in the 1930s | ../history/economy/what-caused-the-great-depression/#ch8 | what-caused-the-great-depression |
 | 拼音输入法与 Unicode：猜字和统一编号 / Pinyin input and Unicode: guessing characters, numbering them once | ../language/writing/how-chinese-characters-work/#ch9 | how-chinese-characters-work |
 | 交子、会子和宝钞 / Paper Money in Song, Yuan and Ming China | ../history/economy/how-money-changed-shape/#ch6 | how-money-changed-shape |
@@ -4333,10 +4517,16 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 9.99 元：第一个数字的重量 / Charm pricing: the weight of the first digit | ../economics/markets/how-prices-are-chosen/#ch8 | how-prices-are-chosen |
 | 科举与社会流动之争 / The keju and social mobility debate | ../history/states/how-the-keju-selected-officials/#ch9 | how-the-keju-selected-officials |
 | 语言竞争模型：一定有一种会赢吗 / Language competition model: must one language win? | ../language/change/how-a-home-language-gets-lost/#ch9 | how-a-home-language-gets-lost |
+| 破格：替换与诗律学者的分歧 / Metrical substitution, and how metrists disagree | ../language/poetry/how-poems-keep-time/#ch7 | how-poems-keep-time |
 | 提前还款：缩短年限还是减少月供 / Prepaying: shorten the term or lower the payment | ../economics/money/where-a-mortgage-payment-goes/#ch5 | where-a-mortgage-payment-goes |
+| 美洲作物与人口增长 / American Crops and Population Growth | ../history/economy/what-the-columbian-exchange-changed/#ch8 | what-the-columbian-exchange-changed |
+| 最古老的语言：文字的年代不是话的年代 / The oldest language: writing is not age | ../language/change/how-many-languages-are-there/#ch7 | how-many-languages-are-there |
 | 种地的棘轮 / The Farming Ratchet | ../history/economy/why-farming-began/#ch8 | why-farming-began |
 | 鼓励生育的政策效果有多大 / How much pro-natal policies achieve | ../society/population/why-fewer-babies/#ch7 | why-fewer-babies |
 | 从广告主的钱到网站的收入 / From advertiser spend to page income | ../economics/markets/how-online-ads-pay-a-page/#ch7 | how-online-ads-pay-a-page |
+| 建金字塔的是什么人 / Who built the pyramids | ../history/technology/how-the-pyramids-were-built/#ch9 | how-the-pyramids-were-built |
+| 语言里的嵌套与记性 / Nesting in language, and its limits | ../language/origins/do-animals-have-language/#ch9 | do-animals-have-language |
+| 革命为什么总是出人意料（库兰） / Why revolutions take everyone by surprise (Kuran) | ../history/states/what-caused-the-french-revolution/#ch8 | what-caused-the-french-revolution |
 | S 形曲线猜不出顶 / An S-curve cannot tell you its ceiling | ../history/technology/why-inventions-spread-slowly/#ch9 | why-inventions-spread-slowly |
 | 黑死病与农奴制：西欧瓦解，东欧加强 / The Black Death and Serfdom: Two Paths | ../history/economy/what-the-black-death-changed/#ch8 | what-the-black-death-changed |
 | 认罪认罚与和解：多数案子怎样结束 / Plea bargains and settlements: how most cases end | ../society/law/how-courts-decide/#ch9 | how-courts-decide |
@@ -4346,8 +4536,11 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 猴子打字也有齐夫律：什么解释才算解释 / Monkeys typing obey Zipf too: what counts as an explanation | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch5 | why-a-few-words-do-most-of-the-work |
 | 跟踪值多少钱，谁付代价 / What ad tracking is worth, and who pays | ../economics/markets/how-online-ads-pay-a-page/#ch9 | how-online-ads-pay-a-page |
 | “普及越来越快”里的错觉 / The illusion in 'adoption is getting faster' | ../history/technology/why-inventions-spread-slowly/#ch10 | why-inventions-spread-slowly |
+| 前沿：AI 能翻译动物吗（2026 年 12 月） / Frontier: can AI translate animals? (December 2026) | ../language/origins/do-animals-have-language/#ch10 | do-animals-have-language |
 | 藏着的底线：有得谈为什么还会谈崩 / Hidden limits: why good deals break down | ../society/work/how-negotiation-works/#ch7 | how-negotiation-works |
+| 核试验碳脉冲 / The bomb pulse | ../history/evidence/how-carbon-dating-works/#ch10 | how-carbon-dating-works |
 | 爆款能预测吗 / Can you predict what will go viral? | ../society/networks/why-some-things-go-viral/#ch9 | why-some-things-go-viral |
+| 碰巧合律的机会 / Metre by accident | ../language/poetry/how-poems-keep-time/#ch8 | how-poems-keep-time |
 | 前沿：释读甲骨文、收齐罕用字、书写在变 / Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting | ../language/writing/how-chinese-characters-work/#ch10 | how-chinese-characters-work |
 | 公地悲剧与公地治理 / The tragedy of the commons and how commons are governed | ../society/cooperation/why-strangers-cooperate/#ch8 | why-strangers-cooperate |
 | 看得懂却说不出：输入和输出 / Input and output: why you understand but can't speak | ../language/learning/why-learning-a-language-is-hard/#ch8 | why-learning-a-language-is-hard |
@@ -4361,15 +4554,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 利息是时间的价格 / Interest as the price of time | ../economics/money/where-money-comes-from/#ch6 | where-money-comes-from |
 | 饥饿的法官与裁判的一致性 / Hungry judges and judicial consistency | ../society/law/how-courts-decide/#ch10 | how-courts-decide |
 | 科举研究的前沿（2026） / The frontier of research on the keju (2026) | ../history/states/how-the-keju-selected-officials/#ch11 | how-the-keju-selected-officials |
+| 语言停用的速度 / The rate at which languages fall silent | ../language/change/how-many-languages-are-there/#ch8 | how-many-languages-are-there |
 | 保住家庭语言，什么做法有证据 / Keeping a home language: what has evidence, and what is unknown | ../language/change/how-a-home-language-gets-lost/#ch10 | how-a-home-language-gets-lost |
 | 前沿：每秒多少比特，每字多少比特 / Frontier: bits per second, bits per character | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch7 | why-a-few-words-do-most-of-the-work |
+| 单一品种的风险与爱尔兰大饥荒 / Monoculture Risk and the Irish Potato Famine | ../history/economy/what-the-columbian-exchange-changed/#ch9 | what-the-columbian-exchange-changed |
 | 网络上的传播：门槛、枢纽和复杂传染 / Spreading on networks: thresholds, hubs and complex contagion | ../society/networks/how-small-choices-become-big-patterns/#ch6 | how-small-choices-become-big-patterns |
 | 彼得原理：最好的员工不一定是好经理 / The Peter principle: the best worker may not be the best manager | ../society/work/why-performance-ratings-go-wrong/#ch9 | why-performance-ratings-go-wrong |
 | 幽灵堵车 / Phantom traffic jams | ../society/cities/why-cities-grow/#ch9 | why-cities-grow |
 | 人口前沿（2026 年 12 月） / The population frontier (December 2026) | ../society/population/why-fewer-babies/#ch10 | why-fewer-babies |
 | 金本位的自动调节 / Price–Specie Flow and the Classical Gold Standard | ../history/economy/how-money-changed-shape/#ch9 | how-money-changed-shape |
+| 建金字塔要多少人 / How many people built the pyramids | ../history/technology/how-the-pyramids-were-built/#ch10 | how-the-pyramids-were-built |
 | 参考类预测：同类的项目最后用了计划的几倍 / Reference class forecasting: how similar projects turned out | ../society/work/why-projects-run-late/#ch9 | why-projects-run-late |
 | 留下、离开与加入 / Religious Switching and Retention | ../society/religion/how-religions-spread/#ch10 | how-religions-spread |
+| 史学家怎样解释法国大革命 / How historians explain the French Revolution | ../history/states/what-caused-the-french-revolution/#ch9 | what-caused-the-french-revolution |
 | 斯穆特—霍利关税法 / The Smoot-Hawley tariff | ../history/economy/what-caused-the-great-depression/#ch9 | what-caused-the-great-depression |
 | 国家兴亡研究的前沿（2026） / The frontier of research on state collapse (2026) | ../history/states/why-dynasties-cycle/#ch10 | why-dynasties-cycle |
 | 策略投票与吉巴德–萨特斯韦特定理 / Strategic voting and the Gibbard–Satterthwaite theorem | ../society/civics/same-votes-different-winner/#ch5 | same-votes-different-winner |
@@ -4381,11 +4578,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 阿罗不可能定理 / Arrow's impossibility theorem | ../society/civics/same-votes-different-winner/#ch6 | same-votes-different-winner |
 | 在家上班以后的城市（2026） / Cities after working from home (2026) | ../society/cities/why-cities-grow/#ch10 | why-cities-grow |
 | 前沿：真实社交网络上的大规模实验 / Frontier: large-scale experiments on real social networks | ../society/networks/how-small-choices-become-big-patterns/#ch7 | how-small-choices-become-big-patterns |
+| 梅毒起源与小冰期：前沿与争论（2026） / Syphilis Origins and the Little Ice Age: Open Questions (2026) | ../history/economy/what-the-columbian-exchange-changed/#ch10 | what-the-columbian-exchange-changed |
 | 合作研究的前沿（2026） / The frontier of cooperation research (2026) | ../society/cooperation/why-strangers-cooperate/#ch10 | why-strangers-cooperate |
 | 错判率和法院研究的前沿 / Wrongful conviction rates and what is not known | ../society/law/how-courts-decide/#ch11 | how-courts-decide |
 | 前沿：AI 与古文字破译（2026 年 12 月） / Frontier: AI and decipherment (December 2026) | ../language/writing/how-lost-scripts-are-read/#ch10 | how-lost-scripts-are-read |
+| 前沿：用数据重看 1789 / At the frontier: re-reading 1789 with data | ../history/states/what-caused-the-french-revolution/#ch10 | what-caused-the-french-revolution |
 | 大萧条怎么结束：还在争的问题（2026） / What ended the Great Depression: open debates (2026) | ../history/economy/what-caused-the-great-depression/#ch10 | what-caused-the-great-depression |
 | 语言变化的前沿（2026） / The frontier of language change (2026) | ../language/change/how-languages-change/#ch10 | how-languages-change |
+| 前沿：记录、复兴和 AI（2026 年 12 月） / Frontier: records, revival and AI (December 2026) | ../language/change/how-many-languages-are-there/#ch10 | how-many-languages-are-there |
 | 等额本息与提前还款 / Loan amortisation and extra payments | ../economics/money/where-money-comes-from/#ch7 | where-money-comes-from |
 | 没有黄金以后的钱：前沿与争论（2026） / Money after Gold: Open Questions (2026) | ../history/economy/how-money-changed-shape/#ch10 | how-money-changed-shape |
 | 谈判研究的前沿：还不知道什么 / The frontier of negotiation research: what is not known | ../society/work/how-negotiation-works/#ch11 | how-negotiation-works |
@@ -4394,8 +4594,11 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 古 DNA 与黑死病：前沿与争论（2026） / Ancient DNA and the Black Death: Open Questions (2026) | ../history/economy/what-the-black-death-changed/#ch11 | what-the-black-death-changed |
 | 个人定价：量到了什么（2026） / Personalized pricing: what has been measured (2026) | ../economics/markets/how-prices-are-chosen/#ch10 | how-prices-are-chosen |
 | 项目预测的前沿：还不知道什么 / The frontier of project forecasting: what is not known | ../society/work/why-projects-run-late/#ch10 | why-projects-run-late |
+| 金字塔未解之处（2026） / What is still unknown about the pyramids (2026) | ../history/technology/how-the-pyramids-were-built/#ch11 | how-the-pyramids-were-built |
+| 碳 14 测年：还没有答案的（2026） / Radiocarbon dating: open questions (2026) | ../history/evidence/how-carbon-dating-works/#ch11 | how-carbon-dating-works |
 | 宗教研究里没定论的事 / Open Questions About Religion and Society | ../society/religion/how-religions-spread/#ch11 | how-religions-spread |
 | 用 App 和 AI 学外语：还不知道什么 / Learning a language with apps and AI: what is unknown | ../language/learning/why-learning-a-language-is-hard/#ch10 | why-learning-a-language-is-hard |
+| 前沿：机器写的格律诗（2026 年 12 月） / Frontier: machine verse in metre (December 2026) | ../language/poetry/how-poems-keep-time/#ch10 | how-poems-keep-time |
 | 推荐系统与传播：公开了什么（2026） / Recommendation systems and spread: what is public (2026) | ../society/networks/why-some-things-go-viral/#ch10 | why-some-things-go-viral |
 | 席位分配与阿拉巴马悖论 / Apportionment and the Alabama paradox | ../society/civics/same-votes-different-winner/#ch7 | same-votes-different-winner |
 | 通胀、实际利率与提前还贷的机会成本 / Inflation, the real rate and the opportunity cost of prepaying | ../economics/money/where-a-mortgage-payment-goes/#ch8 | where-a-mortgage-payment-goes |
@@ -4688,6 +4891,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 蒸发吸热、凝结放热：制冷剂与沸点 / Evaporation absorbs heat, condensation releases it: refrigerants and boiling point | ../tech/home/how-a-heat-pump-moves-heat/#ch1 | how-a-heat-pump-moves-heat |
 | 奥托循环与压缩比 / The Otto cycle and compression ratio | ../tech/vehicles/how-an-engine-moves-a-car/#ch2 | how-an-engine-moves-a-car |
 | 光电容积脉搏波：用光数心跳 / Photoplethysmography: counting heartbeats with light | ../tech/devices/what-a-smartwatch-can-measure/#ch2 | what-a-smartwatch-can-measure |
+| 二维码的三个大方框：1:1:3:1:1 / QR finder patterns: the 1:1:3:1:1 squares | ../tech/devices/how-qr-codes-work/#ch2 | how-qr-codes-work |
 | 存水弯与下水道坡度 / Traps and sewer slopes | ../tech/water/where-wastewater-goes/#ch2 | where-wastewater-goes |
 | 扩频码与相关接收 / Spreading codes and correlation | ../tech/networks/how-gps-finds-you/#ch3 | how-gps-finds-you |
 | X 光衰减：骨头为什么是白的 / X-ray attenuation: why bone shows up white | ../tech/medical/how-we-see-inside-the-body/#ch1 | how-we-see-inside-the-body |
@@ -4698,6 +4902,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 扭矩、功率与变速箱 / Torque, power and the gearbox | ../tech/vehicles/how-an-engine-moves-a-car/#ch4 | how-an-engine-moves-a-car |
 | 调速器下垂与自动发电控制 / Governor droop and automatic generation control | ../tech/energy/how-electricity-reaches-you/#ch2 | how-electricity-reaches-you |
 | 运动伪影与节奏锁定 / Motion artefacts and cadence lock | ../tech/devices/what-a-smartwatch-can-measure/#ch3 | what-a-smartwatch-can-measure |
+| 歪着拍的二维码怎么摆正 / Straightening a tilted QR code: the homography | ../tech/devices/how-qr-codes-work/#ch3 | how-qr-codes-work |
 | 卫星几何与误差放大 / Satellite geometry and error magnification | ../tech/networks/how-gps-finds-you/#ch4 | how-gps-finds-you |
 | 斯托克斯沉降：越小沉得越慢 / Stokes settling: smaller sinks far more slowly | ../tech/water/how-tap-water-reaches-you/#ch2 | how-tap-water-reaches-you |
 | 蒸气压缩循环：压缩、冷凝、节流、蒸发 / The vapour-compression cycle: compress, condense, throttle, evaporate | ../tech/home/how-a-heat-pump-moves-heat/#ch2 | how-a-heat-pump-moves-heat |
@@ -4710,6 +4915,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 跟着负荷曲线调度 / Following the load curve | ../tech/energy/how-electricity-reaches-you/#ch3 | how-electricity-reaches-you |
 | 电动机怎么产生扭矩 / How an electric motor makes torque | ../tech/vehicles/how-an-engine-moves-a-car/#ch5 | how-an-engine-moves-a-car |
 | 除氮除磷与富营养化 / Removing nitrogen and phosphorus: eutrophication | ../tech/water/where-wastewater-goes/#ch6 | where-wastewater-goes |
+| 二维码怎样把文字写成格子 / How text becomes a QR code | ../tech/devices/how-qr-codes-work/#ch4 | how-qr-codes-work |
 | B 超：回声时间、声阻抗和多普勒 / Ultrasound: echo timing, acoustic impedance and Doppler | ../tech/medical/how-we-see-inside-the-body/#ch3 | how-we-see-inside-the-body |
 | 自适应滤波与 LMS / Adaptive filters and LMS | ../tech/home/how-noise-cancelling-works/#ch7 | how-noise-cancelling-works |
 | 电容触摸屏与插值定位 / Capacitive touch and interpolation | ../tech/devices/inside-a-phone/#touch | inside-a-phone |
@@ -4719,12 +4925,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 核磁共振成像：进动、T1/T2 和 k 空间 / MRI: precession, T1/T2 and k-space | ../tech/medical/how-we-see-inside-the-body/#ch5 | how-we-see-inside-the-body |
 | 多径与城市峡谷 / Multipath and urban canyons | ../tech/networks/how-gps-finds-you/#ch6 | how-gps-finds-you |
 | 血氧仪：两种颜色的光与肤色证据 / Pulse oximetry: two colours of light, and the evidence on skin tone | ../tech/devices/what-a-smartwatch-can-measure/#ch5 | what-a-smartwatch-can-measure |
+| 二维码纠错等级 L、M、Q、H / QR code error correction levels L, M, Q and H | ../tech/devices/how-qr-codes-work/#ch6 | how-qr-codes-work |
 | 余氯：自来水为什么有氯味 / Chlorine residual: why tap water smells | ../tech/water/how-tap-water-reaches-you/#ch5 | how-tap-water-reaches-you |
 | 河流的氧垂曲线与生化需氧量 / The oxygen sag and biochemical oxygen demand | ../tech/water/where-wastewater-goes/#ch7 | where-wastewater-goes |
 | 房子漏多少热：UA、度日数和采暖费 / How much heat a house loses: UA, degree days and the heating bill | ../tech/home/how-a-heat-pump-moves-heat/#ch5 | how-a-heat-pump-moves-heat |
 | 载波相位与厘米级定位 / Carrier phase and centimetre positioning | ../tech/networks/how-gps-finds-you/#ch10 | how-gps-finds-you |
 | 手表卡路里为什么误差大 / Why calories on a watch are far off | ../tech/devices/what-a-smartwatch-can-measure/#ch6 | what-a-smartwatch-can-measure |
 | 被动隔音，以及为什么还听得见人声 / Passive isolation, and why voices still get through | ../tech/home/how-noise-cancelling-works/#ch8 | how-noise-cancelling-works |
+| 二维码的花纹（掩码） / QR code masking and penalty scores | ../tech/devices/how-qr-codes-work/#ch8 | how-qr-codes-work |
 | 辐射剂量：毫希沃特、本底和各种检查 / Radiation dose: millisieverts, background and common scans | ../tech/medical/how-we-see-inside-the-body/#ch9 | how-we-see-inside-the-body |
 | 动能回收与高速风阻 / Regenerative braking and motorway drag | ../tech/vehicles/how-an-engine-moves-a-car/#ch7 | how-an-engine-moves-a-car |
 | 化粪池原理与安全的厕所 / Septic tanks and safe sanitation | ../tech/water/where-wastewater-goes/#ch9 | where-wastewater-goes |
@@ -4735,6 +4943,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 医学影像的前沿：光子计数 CT、全身 PET、便携和超高场核磁 / The medical imaging frontier: photon-counting CT, total-body PET, portable and ultra-high-field MRI | ../tech/medical/how-we-see-inside-the-body/#ch10 | how-we-see-inside-the-body |
 | 同色异谱：屏幕怎样骗过眼睛 / Metamerism: how a screen fools the eye | ../tech/devices/inside-a-phone/#screen | inside-a-phone |
 | 管网漏损与水锤 / Leaking mains and water hammer | ../tech/water/how-tap-water-reaches-you/#ch7 | how-tap-water-reaches-you |
+| 扫码诈骗与看网址 / QR code scams and checking the address | ../tech/devices/how-qr-codes-work/#ch11 | how-qr-codes-work |
 | 制冷剂的账：臭氧层和全球变暖潜能值 / The refrigerant bill: ozone and global warming potential | ../tech/home/how-a-heat-pump-moves-heat/#ch6 | how-a-heat-pump-moves-heat |
 | 三相电 / Three-phase power | ../tech/energy/how-electricity-reaches-you/#ch6 | how-electricity-reaches-you |
 | 通透模式 / Transparency mode | ../tech/home/how-noise-cancelling-works/#ch9 | how-noise-cancelling-works |
@@ -4748,6 +4957,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 降噪的前沿：更早听到、适应每个人、挑着消 / The noise-cancelling frontier: hear earlier, fit each wearer, choose what to remove | ../tech/home/how-noise-cancelling-works/#ch11 | how-noise-cancelling-works |
 | 压缩：只存猜不中的部分 / Compression: store only the surprise | ../tech/devices/inside-a-phone/#compress | inside-a-phone |
 | 卫星导航前沿（2026） / The satellite navigation frontier (2026) | ../tech/networks/how-gps-finds-you/#ch10 | how-gps-finds-you |
+| 二维码的前沿（2026） / The frontier of two-dimensional codes (2026) | ../tech/devices/how-qr-codes-work/#ch10 | how-qr-codes-work |
 | 污水的前沿（2026） / The frontier of wastewater (2026) | ../tech/water/where-wastewater-goes/#ch10 | where-wastewater-goes |
 | 可穿戴健康监测：未解的问题（2026） / Wearable health monitoring: open questions (2026) | ../tech/devices/what-a-smartwatch-can-measure/#ch10 | what-a-smartwatch-can-measure |
 | 储能与往返效率 / Grid storage and round-trip efficiency | ../tech/energy/how-electricity-reaches-you/#ch9 | how-electricity-reaches-you |
@@ -4792,7 +5002,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-422 个页面拥有 2022 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+452 个页面拥有 2232 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -7188,6 +7398,21 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 平均镜头长度 / Average shot length | `arts/film/how-film-editing-works/#ch9` |
 | 剪辑的前沿 / Open questions about film editing | `arts/film/how-film-editing-works/#ch10` |
 
+### 乐器发声原理：琴弦、笛子和鼓怎么发出声音 / How Do Instruments Make Sound? Strings, Pipes and Drums
+
+`arts/music/how-instruments-make-sound/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 琴身怎样把弦的振动变成声音 / How a body turns string vibration into sound | `arts/music/how-instruments-make-sound/#ch2` |
+| 拨弦与绕圈算法 / Plucked strings and the Karplus–Strong loop | `arts/music/how-instruments-make-sound/#ch3` |
+| 钢琴的发声原理 / How a piano makes sound | `arts/music/how-instruments-make-sound/#ch4` |
+| 笛子的发声原理 / How a flute makes sound | `arts/music/how-instruments-make-sound/#ch5` |
+| 开管与闭管 / Open and closed pipes | `arts/music/how-instruments-make-sound/#ch6` |
+| 鼓皮的振动方式 / How a drumhead vibrates | `arts/music/how-instruments-make-sound/#ch8` |
+| 起音与认出乐器 / The attack and recognising instruments | `arts/music/how-instruments-make-sound/#ch9` |
+| 前沿：用算法造乐器 / Frontier: building instruments by algorithm | `arts/music/how-instruments-make-sound/#ch10` |
+
 ### 为什么有些音放在一起好听 / Why Some Notes Sound Good Together
 
 `arts/music/why-notes-sound-good-together/` · essay
@@ -7246,6 +7471,21 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 大小恒常、透视错觉与歪像 / Size constancy, perspective illusions and anamorphosis | `arts/visual/how-perspective-works/#ch9` |
 | 从图片倒推三维：前沿（2026） / From pictures back to three dimensions: the frontier (2026) | `arts/visual/how-perspective-works/#ch10` |
 
+### 密铺：哪些图形能铺满地面，为什么只有 17 种花纹 / What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats
+
+`arts/visual/which-shapes-tile-a-floor/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 密铺与 360° 条件 / Tessellation and the 360° condition | `arts/visual/which-shapes-tile-a-floor/#ch1` |
+| 能密铺的五边形：15 个家族 / Pentagons that tile: 15 families | `arts/visual/which-shapes-tile-a-floor/#ch3` |
+| 17 种墙纸花纹（平面对称群） / The 17 wallpaper groups | `arts/visual/which-shapes-tile-a-floor/#ch5` |
+| 晶体学限制：重复花纹没有五重对称 / The crystallographic restriction | `arts/visual/which-shapes-tile-a-floor/#ch6` |
+| 彭罗斯密铺 / Penrose tilings | `arts/visual/which-shapes-tile-a-floor/#ch7` |
+| 准晶体与伊斯兰几何花纹 / Quasicrystals and girih patterns | `arts/visual/which-shapes-tile-a-floor/#ch8` |
+| “帽子”：一块铺不出重复的砖 / The hat: an aperiodic monotile | `arts/visual/which-shapes-tile-a-floor/#ch9` |
+| 前沿：密铺里没有解决的问题（2026 年 12 月） / Frontier: open tiling questions (December 2026) | `arts/visual/which-shapes-tile-a-floor/#ch10` |
+
 ### 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works
 
 `biology/cells/how-bacteria-beat-antibiotics/` · essay
@@ -7259,6 +7499,34 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 抗生素疗程该多长：证据 / How long should an antibiotic course be? The evidence | `biology/cells/how-bacteria-beat-antibiotics/#ch7` |
 | 为什么新抗生素这么少 / Why are there so few new antibiotics? | `biology/cells/how-bacteria-beat-antibiotics/#ch9` |
 | 对付耐药菌的前沿（2026） / The frontier against resistant bacteria (2026) | `biology/cells/how-bacteria-beat-antibiotics/#ch10` |
+
+### 细胞是怎么分裂的 / How Cells Divide
+
+`biology/cells/how-cells-divide/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 细胞周期的几个时期 / The phases of the cell cycle | `biology/cells/how-cells-divide/#ch2` |
+| 纺锤体的搜索与捕捉 / Spindle search and capture | `biology/cells/how-cells-divide/#ch4` |
+| 纺锤体检查点 / The spindle checkpoint | `biology/cells/how-cells-divide/#ch5` |
+| 有丝分裂的各个时期 / The stages of mitosis | `biology/cells/how-cells-divide/#ch6` |
+| 周期蛋白与 CDK：分裂的开关 / Cyclins and CDKs: the switch for division | `biology/cells/how-cells-divide/#ch8` |
+| 组织更新的平衡 / The balance of tissue renewal | `biology/cells/how-cells-divide/#ch10` |
+| 细胞分裂的前沿（2026） / The frontier of cell division (2026) | `biology/cells/how-cells-divide/#ch11` |
+
+### 细胞呼吸：食物是怎么变成 ATP 的 / Cellular Respiration Explained: How Cells Turn Food into ATP
+
+`biology/cells/how-cells-make-energy/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 细胞呼吸的全过程 / The stages of cellular respiration | `biology/cells/how-cells-make-energy/#ch1` |
+| 糖酵解与三羧酸循环 / Glycolysis and the Krebs cycle | `biology/cells/how-cells-make-energy/#ch3` |
+| 电子传递链与质子梯度 / The electron transport chain and the proton gradient | `biology/cells/how-cells-make-energy/#ch5` |
+| 会转的 ATP 合酶 / ATP synthase, a rotary motor | `biology/cells/how-cells-make-energy/#ch6` |
+| 一个葡萄糖换几个 ATP / How many ATP per glucose | `biology/cells/how-cells-make-energy/#ch7` |
+| 发酵与乳酸：没有氧的时候 / Fermentation and lactate: life without oxygen | `biology/cells/how-cells-make-energy/#ch8` |
+| 线粒体的起源与前沿 / Where mitochondria came from, and open questions | `biology/cells/how-cells-make-energy/#ch10` |
 
 ### 基因是怎么决定性状的 / How Genes Become Traits
 
@@ -8075,6 +8343,49 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 暗能量，和暗物质的区别 / Dark energy, and how it differs from dark matter | `earth/astronomy/what-dark-matter-is/#ch11` |
 | 暗物质搜寻到了哪一步（2026） / The search for dark matter (2026) | `earth/astronomy/what-dark-matter-is/#ch9` |
 
+### 费米悖论：宇宙这么大，外星人在哪里 / The Fermi Paradox Explained: The Drake Equation and Where Everybody Is
+
+`earth/astronomy/where-is-everybody/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 德雷克公式 / The Drake equation | `earth/astronomy/where-is-everybody/#ch2` |
+| 费米悖论与不确定性 / The Fermi paradox and uncertainty | `earth/astronomy/where-is-everybody/#ch4` |
+| 走遍银河要多久 / How long it takes to cross the galaxy | `earth/astronomy/where-is-everybody/#ch5` |
+| 寻找外星信号：我们听了多少 / SETI: how much we have searched | `earth/astronomy/where-is-everybody/#ch6` |
+| 大过滤器 / The great filter | `earth/astronomy/where-is-everybody/#ch7` |
+| 观测选择效应 / Observation selection effects | `earth/astronomy/where-is-everybody/#ch8` |
+| 寻找外星生命到了哪一步（2026） / The search for life beyond Earth (2026) | `earth/astronomy/where-is-everybody/#ch10` |
+
+### 台风是怎么形成的，和飓风有什么区别 / How Do Hurricanes Form? Hurricane vs Typhoon vs Cyclone
+
+`earth/climate/how-hurricanes-form/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 台风形成的六个条件 / Six conditions a hurricane needs to form | `earth/climate/how-hurricanes-form/#ch2` |
+| 角动量、眼和眼墙：台风为什么会转 / Angular momentum, the eye and the eyewall: why hurricanes spin | `earth/climate/how-hurricanes-form/#ch4` |
+| 台风的收支：风速为什么有上限 / A storm’s income and spending: why wind speed has a limit | `earth/climate/how-hurricanes-form/#ch6` |
+| 登陆、风切变和冷尾迹：什么让台风减弱 / Land, wind shear and the cold wake: what weakens a hurricane | `earth/climate/how-hurricanes-form/#ch7` |
+| 预测锥和预报圆是什么意思 / What the forecast cone means | `earth/climate/how-hurricanes-form/#ch8` |
+| 风暴潮：风把海水推上岸 / Storm surge: wind pushes the sea ashore | `earth/climate/how-hurricanes-form/#ch9` |
+| 气候变暖与台风，快速增强（2026） / Climate change, hurricanes and rapid intensification (2026) | `earth/climate/how-hurricanes-form/#ch10` |
+
+### 闪电是怎么形成的？雷声又是怎么来的 / How Does Lightning Form, and What Causes Thunder?
+
+`earth/climate/how-lightning-forms/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 雷雨云怎样带电 / How a thundercloud becomes charged | `earth/climate/how-lightning-forms/#ch1` |
+| 梯级先导和回击：闪电从上往下还是从下往上 / Stepped leader and return stroke: does lightning go up or down? | `earth/climate/how-lightning-forms/#ch3` |
+| 闪电为什么总打高的东西 / Why lightning strikes tall objects | `earth/climate/how-lightning-forms/#ch4` |
+| 雷声是怎么来的，为什么隆隆响 / What causes thunder, and why it rumbles | `earth/climate/how-lightning-forms/#ch5` |
+| 打雷离你有多远 / How far away is lightning | `earth/climate/how-lightning-forms/#ch6` |
+| 避雷针的原理和滚球法 / Lightning rods and the rolling sphere method | `earth/climate/how-lightning-forms/#ch8` |
+| 一道闪电有多少电，能发电吗 / How much energy is in a lightning bolt | `earth/climate/how-lightning-forms/#ch7` |
+| 闪电的前沿：最长的闪电、X 射线和第一个火花（2026） / The lightning frontier: longest flash, X-rays and the first spark (2026) | `earth/climate/how-lightning-forms/#ch10` |
+
 ### 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ
 
 `earth/climate/how-ocean-currents-work/` · essay
@@ -8104,6 +8415,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 台风是一台热机：潜在强度 / A tropical cyclone is a heat engine: potential intensity | `earth/climate/how-weather-is-forecast/#ch7` |
 | 天气预报的前沿（2026）：机器学习模型和物理模型 / The weather-forecasting frontier (2026): machine-learning and physics models | `earth/climate/how-weather-is-forecast/#ch8` |
 
+### 冰河时期是怎么来的：米兰科维奇循环 / What Caused the Ice Ages? Milankovitch Cycles Explained
+
+`earth/climate/what-causes-ice-ages/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 米兰科维奇循环：轨道的三种摇晃 / Milankovitch cycles: the three wobbles of the orbit | `earth/climate/what-causes-ice-ages/#ch3` |
+| 夏季阳光：北纬 65° 的雪化不化得完 / Summer sunlight: whether the snow at 65° north melts | `earth/climate/what-causes-ice-ages/#ch4` |
+| 冰芯、海底沉积、黄土与石笋：过去气候的四种记录 / Ice cores, sea-floor mud, loess and caves: four records of past climate | `earth/climate/what-causes-ice-ages/#ch2` |
+| 长得慢，化得快：冰期是怎么结束的 / Slow to grow, quick to melt: how glacials end | `earth/climate/what-causes-ice-ages/#ch7` |
+| 十万年难题与中更新世转型 / The 100,000-year problem and the mid-Pleistocene transition | `earth/climate/what-causes-ice-ages/#ch8` |
+| 冰期里的二氧化碳：放大器，不是发令枪 / Carbon dioxide in the glacial cycles: an amplifier, not the trigger | `earth/climate/what-causes-ice-ages/#ch6` |
+| 冰期研究的前沿（2026） / The frontier of ice age research (2026) | `earth/climate/what-causes-ice-ages/#ch10` |
+
 ### 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age
 
 `earth/geo/how-rocks-form/` · essay
@@ -8132,6 +8457,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 古登堡—里克特定律 / Gutenberg–Richter law | `earth/geo/what-magnitude-means/#ch6` |
 | 大森定律与余震概率 / Omori's law and aftershock probability | `earth/geo/what-magnitude-means/#ch7` |
 | 为什么地震报不准 / Why earthquakes can't be predicted | `earth/geo/what-magnitude-means/#ch8` |
+
+### 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes
+
+`earth/geo/why-volcanoes-erupt/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 岩浆的生成与上升 / How magma forms and rises | `earth/geo/why-volcanoes-erupt/#ch1` |
+| 岩浆里的气体析出 / Gas coming out of magma | `earth/geo/why-volcanoes-erupt/#ch2` |
+| 溢流还是爆发 / Effusive or explosive eruption | `earth/geo/why-volcanoes-erupt/#ch4` |
+| 火山的类型与形状 / Types of volcanoes | `earth/geo/why-volcanoes-erupt/#ch5` |
+| 灰柱与碎屑流 / Ash columns and pyroclastic flows | `earth/geo/why-volcanoes-erupt/#ch7` |
+| 火山爆发指数 / Volcanic Explosivity Index | `earth/geo/why-volcanoes-erupt/#ch8` |
+| 火山喷发预报的前沿（2026） / The frontier of eruption forecasting (2026) | `earth/geo/why-volcanoes-erupt/#ch10` |
 
 ### 为什么有的国家富 / Why Some Countries Got Rich
 
@@ -8454,6 +8793,33 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 布雷盖航程公式 / The Breguet range equation | `engineering/flight/why-planes-fly/#ch9` |
 | 未来的飞机（2026） / The future of aircraft (2026) | `engineering/flight/why-planes-fly/#ch10` |
 
+### 电梯会突然坠落吗？ / Can an Elevator Fall?
+
+`engineering/machines/how-elevators-work/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 电梯配重：电动机只对付两边的差 / Elevator counterweight: the motor lifts only the difference | `engineering/machines/how-elevators-work/#ch2` |
+| 曳引轮与绞盘公式：绳子为什么不打滑 / The traction sheave and the capstan equation | `engineering/machines/how-elevators-work/#ch3` |
+| 限速器与安全钳：绳子断了靠什么停 / Overspeed governor and safety gear: what stops a falling elevator | `engineering/machines/how-elevators-work/#ch5` |
+| 电梯能有多高：绳子先要吊住自己 / How tall can an elevator be? A rope must hold itself first | `engineering/machines/how-elevators-work/#ch8` |
+| 电梯调度：为什么等电梯总要这么久 / Elevator dispatching: why the wait is so long | `engineering/machines/how-elevators-work/#ch9` |
+| 电梯的前沿（2026 年 12 月）：超高层与无绳电梯 / The elevator frontier (December 2026): supertall and ropeless | `engineering/machines/how-elevators-work/#ch10` |
+
+### 自行车为什么骑起来不会倒：平衡、转弯、变速和刹车 / How Do Bicycles Stay Upright, and How Do Gears Work?
+
+`engineering/machines/why-bicycles-stay-upright/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 自行车的自稳 / Bicycle self-stability | `engineering/machines/why-bicycles-stay-upright/#ch1` |
+| 拖曳距与前叉倾角 / Steering trail and fork angle | `engineering/machines/why-bicycles-stay-upright/#ch3` |
+| 反向转向：右转先向左 / Countersteering | `engineering/machines/why-bicycles-stay-upright/#ch4` |
+| 自行车变速 / Bicycle gears | `engineering/machines/why-bicycles-stay-upright/#ch7` |
+| 骑车的功率分配 / Where cycling power goes | `engineering/machines/why-bicycles-stay-upright/#ch8` |
+| 前刹与翻车 / Front brake and pitchover | `engineering/machines/why-bicycles-stay-upright/#ch9` |
+| 自行车的未解问题（2026） / Open questions about bicycles (2026) | `engineering/machines/why-bicycles-stay-upright/#ch10` |
+
 ### 3D 打印是怎么打出来的，又为什么会失败 / How 3D Printing Works, and Why Prints Fail
 
 `engineering/making/why-3d-prints-fail/` · essay
@@ -8467,6 +8833,62 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 熔化流量上限 / Melt flow limit | `engineering/making/why-3d-prints-fail/#ch7` |
 | 光固化与粉末打印 / Resin and powder printing | `engineering/making/why-3d-prints-fail/#ch9` |
 | 3D 打印的前沿 / Open questions in 3D printing | `engineering/making/why-3d-prints-fail/#ch11` |
+
+### 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack?
+
+`engineering/materials/why-concrete-hardens/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 水泥水化：混凝土变硬靠反应，不靠晾干 / Cement hydration: concrete hardens by reaction, not by drying | `engineering/materials/why-concrete-hardens/#ch3` |
+| 水灰比：多出来的水变成孔 / The water–cement ratio: spare water turns into pores | `engineering/materials/why-concrete-hardens/#ch4` |
+| 混凝土养护：为什么要浇水 / Curing concrete: why it is kept wet | `engineering/materials/why-concrete-hardens/#ch5` |
+| 钢筋混凝土：混凝土管压，钢筋管拉 / Reinforced concrete: concrete takes the squeeze, steel the pull | `engineering/materials/why-concrete-hardens/#ch6` |
+| 碳化与钢筋锈蚀：锈把混凝土胀裂 / Carbonation and rusting steel: how rust splits concrete | `engineering/materials/why-concrete-hardens/#ch8` |
+| 古罗马混凝土与石灰块：能自己补裂缝吗 / Roman concrete and lime clasts: can it heal itself? | `engineering/materials/why-concrete-hardens/#ch9` |
+| 低碳水泥的前沿（2026 年 12 月） / The frontier of low-carbon cement (December 2026) | `engineering/materials/why-concrete-hardens/#ch10` |
+
+### 火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮 / How Do Trains Stay on the Track? Wheels, Curves, Rails and Maglev
+
+`engineering/rail/how-trains-stay-on-track/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 锥形轮对与自动导向 / Coned wheelsets and self-steering | `engineering/rail/how-trains-stay-on-track/#ch2` |
+| 蛇行与临界速度 / Hunting oscillation and critical speed | `engineering/rail/how-trains-stay-on-track/#ch5` |
+| 脱轨与纳达尔界线 / Derailment and Nadal's limit | `engineering/rail/how-trains-stay-on-track/#ch6` |
+| 无缝线路 / Continuous welded rail | `engineering/rail/how-trains-stay-on-track/#ch7` |
+| 道砟与无砟轨道 / Track ballast and slab track | `engineering/rail/how-trains-stay-on-track/#ch8` |
+| 磁悬浮 / Magnetic levitation | `engineering/rail/how-trains-stay-on-track/#ch9` |
+| 最快的列车（2026） / The fastest trains (2026) | `engineering/rail/how-trains-stay-on-track/#ch10` |
+
+### 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink?
+
+`engineering/ships/why-ships-float/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 排水量、吃水与载重线 / Displacement, draught and the load line | `engineering/ships/why-ships-float/#ch2` |
+| 稳心与稳心高 GM / Metacentre and metacentric height | `engineering/ships/why-ships-float/#ch3` |
+| 复原力臂曲线与永倾角 / Righting arm curve and angle of loll | `engineering/ships/why-ships-float/#ch4` |
+| 自由液面效应 / Free surface effect | `engineering/ships/why-ships-float/#ch6` |
+| 水密隔舱 / Watertight compartments | `engineering/ships/why-ships-float/#ch7` |
+| 渐进进水：泰坦尼克号怎样沉没 / Progressive flooding: how the Titanic sank | `engineering/ships/why-ships-float/#ch8` |
+| 前沿：大浪里的船舶稳性 / Frontier: ship stability in waves | `engineering/ships/why-ships-float/#ch10` |
+
+### 高楼怎么抗震？ / How Do Buildings Withstand Earthquakes?
+
+`engineering/structures/how-buildings-survive-earthquakes/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 地震反应谱：每种周期的楼各受多大的力 / Earthquake response spectrum: the force on every building period | `engineering/structures/how-buildings-survive-earthquakes/#ch3` |
+| 延性耗能：小震不坏、中震可修、大震不倒 / Ductility: why codes allow damage but not collapse | `engineering/structures/how-buildings-survive-earthquakes/#ch4` |
+| 软弱层：变形挤到一层，整层塌掉 / The soft storey: when all the sway gathers in one floor | `engineering/structures/how-buildings-survive-earthquakes/#ch5` |
+| 砂土液化与软土：地先坏了 / Soil liquefaction and soft ground: when the ground fails first | `engineering/structures/how-buildings-survive-earthquakes/#ch6` |
+| 基础隔震：把楼放在软支座上 / Base isolation: a building on soft bearings | `engineering/structures/how-buildings-survive-earthquakes/#ch8` |
+| 台北 101 的阻尼器：抗风很灵，抗震有限 / The Taipei 101 damper: strong against wind, limited in earthquakes | `engineering/structures/how-buildings-survive-earthquakes/#ch9` |
+| 抗震的前沿（2026 年 12 月）：震后马上能用的楼 / The frontier of earthquake engineering (December 2026): usable right after | `engineering/structures/how-buildings-survive-earthquakes/#ch10` |
 
 ### 桥为什么不塌 / Why Bridges Stand
 
@@ -8510,6 +8932,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | “锁住肉汁”是错的；先煎还是后煎 / Searing does not seal in juices; reverse searing | `food/cooking/why-browning-tastes-good/#ch7` |
 | 褐变研究的前沿：天冬酰胺酶、脉冲电场与视觉控温 / The frontier of browning science: asparaginase, PEF and vision control | `food/cooking/why-browning-tastes-good/#ch10` |
 
+### 巧克力为什么会变白 / Why Does Chocolate Turn White?
+
+`food/cooking/why-chocolate-turns-white/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 可可脂的六种晶型 / The six crystal forms of cocoa butter | `food/cooking/why-chocolate-turns-white/#ch3` |
+| 巧克力调温 / Tempering chocolate | `food/cooking/why-chocolate-turns-white/#ch4` |
+| 油霜：可可脂跑到表面重新结晶 / Fat bloom: cocoa butter that set again at the surface | `food/cooking/why-chocolate-turns-white/#ch7` |
+| 糖霜和露点：巧克力出冰箱为什么要先回温 / Sugar bloom and the dew point: why to warm chocolate before unwrapping | `food/cooking/why-chocolate-turns-white/#ch11` |
+| 巧克力遇水结块 / Why water makes chocolate seize | `food/cooking/why-chocolate-turns-white/#ch9` |
+| 不用调温的巧克力：前沿 / Chocolate without tempering: the frontier | `food/cooking/why-chocolate-turns-white/#ch10` |
+
 ### 一块肉要煮多久 / How Long Food Takes to Cook
 
 `food/cooking/why-cooking-times-vary/` · essay
@@ -8522,6 +8957,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 离火以后还在熟：余温和静置 / Still cooking off the heat: carry-over and resting | `food/cooking/why-cooking-times-vary/#ch6` |
 | 杀菌是温度乘时间：D 值和 z 值 / Killing bacteria is temperature times time: D and z values | `food/cooking/why-cooking-times-vary/#ch9` |
 | 烹饪物理的前沿：周期加热、射频烤箱和会预测的温度计 / The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers | `food/cooking/why-cooking-times-vary/#ch10` |
+
+### 油和水为什么不相溶 / Why Don't Oil and Water Mix?
+
+`food/cooking/why-oil-and-water-dont-mix/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 乳液怎样散掉：上浮、抱团、合并 / How emulsions break: creaming, clumping, merging | `food/cooking/why-oil-and-water-dont-mix/#ch1` |
+| 疏水的代价：小分子付熵，大界面付能量 / The cost of oil in water: entropy when small, energy when large | `food/cooking/why-oil-and-water-dont-mix/#ch2` |
+| 油滴的表面积与界面张力 / Droplet surface area and interfacial tension | `food/cooking/why-oil-and-water-dont-mix/#ch3` |
+| 乳化剂：油滴外面的膜 / Emulsifiers: the film around a drop | `food/cooking/why-oil-and-water-dont-mix/#ch4` |
+| 蛋黄酱为什么会散，怎么救 / Why mayonnaise splits, and how to fix it | `food/cooking/why-oil-and-water-dont-mix/#ch6` |
+| 肥皂与胶束 / Soap and micelles | `food/cooking/why-oil-and-water-dont-mix/#ch7` |
+| 乳液与疏水作用的前沿 / Open questions about oil and water | `food/cooking/why-oil-and-water-dont-mix/#ch10` |
 
 ### 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour
 
@@ -8686,6 +9135,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 瘟疫与替罪羊 / Epidemics and Scapegoats | `history/economy/what-the-black-death-changed/#ch9` |
 | 古 DNA 与黑死病：前沿与争论（2026） / Ancient DNA and the Black Death: Open Questions (2026) | `history/economy/what-the-black-death-changed/#ch11` |
 
+### 哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界 / What Was the Columbian Exchange? Crops, Diseases and People After 1492
+
+`history/economy/what-the-columbian-exchange-changed/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 哥伦布大交换交换了什么 / What Was Exchanged in the Columbian Exchange | `history/economy/what-the-columbian-exchange-changed/#ch2` |
+| 为什么疾病主要传向美洲 / Why Diseases Mostly Went One Way | `history/economy/what-the-columbian-exchange-changed/#ch3` |
+| 1492 年以后美洲原住民死了多少人 / How Many Indigenous People Died After 1492 | `history/economy/what-the-columbian-exchange-changed/#ch4` |
+| 大西洋奴隶贸易 / The Atlantic Slave Trade | `history/economy/what-the-columbian-exchange-changed/#ch6` |
+| 美洲作物与人口增长 / American Crops and Population Growth | `history/economy/what-the-columbian-exchange-changed/#ch8` |
+| 单一品种的风险与爱尔兰大饥荒 / Monoculture Risk and the Irish Potato Famine | `history/economy/what-the-columbian-exchange-changed/#ch9` |
+| 梅毒起源与小冰期：前沿与争论（2026） / Syphilis Origins and the Little Ice Age: Open Questions (2026) | `history/economy/what-the-columbian-exchange-changed/#ch10` |
+
 ### 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming?
 
 `history/economy/why-farming-began/` · essay
@@ -8713,6 +9176,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 蒸汽机的效率：从纽科门到康沃尔 / Steam Engine Efficiency: From Newcomen to Cornwall | `history/economy/why-the-industrial-revolution-started-in-britain/#ch7` |
 | 工业革命的几种解释：一张账与前沿 / Explaining the Industrial Revolution: A Ledger and the Frontier | `history/economy/why-the-industrial-revolution-started-in-britain/#ch10` |
 
+### 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It?
+
+`history/evidence/how-carbon-dating-works/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 碳 14 时钟：死了就停表 / The radiocarbon clock | `history/evidence/how-carbon-dating-works/#ch1` |
+| 碳 14 校准曲线 / Radiocarbon calibration | `history/evidence/how-carbon-dating-works/#ch4` |
+| 校准平台与多段年代 / Calibration plateaus and multiple date ranges | `history/evidence/how-carbon-dating-works/#ch5` |
+| 储库效应 / The reservoir effect | `history/evidence/how-carbon-dating-works/#ch7` |
+| 碳 14 污染与测年上限 / Contamination and the limit of radiocarbon | `history/evidence/how-carbon-dating-works/#ch8` |
+| 核试验碳脉冲 / The bomb pulse | `history/evidence/how-carbon-dating-works/#ch10` |
+| 碳 14 测年：还没有答案的（2026） / Radiocarbon dating: open questions (2026) | `history/evidence/how-carbon-dating-works/#ch11` |
+
 ### 科举制度：考试流程、录取率和谁考得上 / The Chinese Imperial Examination (Keju): How It Worked and Who Passed
 
 `history/states/how-the-keju-selected-officials/` · essay
@@ -8726,6 +9203,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 科举与社会流动之争 / The keju and social mobility debate | `history/states/how-the-keju-selected-officials/#ch9` |
 | 科举研究的前沿（2026） / The frontier of research on the keju (2026) | `history/states/how-the-keju-selected-officials/#ch11` |
 
+### 法国大革命的原因：债务、面包和一张选票 / What Caused the French Revolution? Debt, Bread and How Votes Were Counted
+
+`history/states/what-caused-the-french-revolution/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 旧制度的财政危机：战争借款、利息和加不上去的税 / The Old Regime's fiscal crisis: war loans, interest and blocked taxes | `history/states/what-caused-the-french-revolution/#ch2` |
+| 1789 年的面包账：工钱、面包价和剩下的钱 / The bread bill of 1789: wages, the price of a loaf and what was left | `history/states/what-caused-the-french-revolution/#ch4` |
+| 三级会议：按等级投票还是按人头投票 / The Estates-General: voting by order or by head | `history/states/what-caused-the-french-revolution/#ch6` |
+| 1789 年大恐慌：谣言怎样沿路传开 / The Great Fear of 1789: how a rumour travelled by road | `history/states/what-caused-the-french-revolution/#ch7` |
+| 革命为什么总是出人意料（库兰） / Why revolutions take everyone by surprise (Kuran) | `history/states/what-caused-the-french-revolution/#ch8` |
+| 史学家怎样解释法国大革命 / How historians explain the French Revolution | `history/states/what-caused-the-french-revolution/#ch9` |
+| 前沿：用数据重看 1789 / At the frontier: re-reading 1789 with data | `history/states/what-caused-the-french-revolution/#ch10` |
+
 ### 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle
 
 `history/states/why-dynasties-cycle/` · essay
@@ -8738,6 +9229,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 精英过剩 / Elite overproduction | `history/states/why-dynasties-cycle/#ch4` |
 | 复杂性的回报递减（泰恩特） / Diminishing returns on complexity (Tainter) | `history/states/why-dynasties-cycle/#ch5` |
 | 国家兴亡研究的前沿（2026） / The frontier of research on state collapse (2026) | `history/states/why-dynasties-cycle/#ch10` |
+
+### 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour
+
+`history/technology/how-the-pyramids-were-built/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 尼罗河运石与梅勒日记 / River transport and the diary of Merer | `history/technology/how-the-pyramids-were-built/#ch4` |
+| 湿沙上的雪橇 / Sledges on wet sand | `history/technology/how-the-pyramids-were-built/#ch5` |
+| 金字塔的坡道方案 / Pyramid ramp designs | `history/technology/how-the-pyramids-were-built/#ch6` |
+| 金字塔怎么对准正北 / How the pyramids were aligned north | `history/technology/how-the-pyramids-were-built/#ch8` |
+| 建金字塔的是什么人 / Who built the pyramids | `history/technology/how-the-pyramids-were-built/#ch9` |
+| 建金字塔要多少人 / How many people built the pyramids | `history/technology/how-the-pyramids-were-built/#ch10` |
+| 金字塔未解之处（2026） / What is still unknown about the pyramids (2026) | `history/technology/how-the-pyramids-were-built/#ch11` |
 
 ### 创新扩散曲线：好发明为什么要几十年才普及 / The Technology Adoption Curve: Why Good Inventions Spread Slowly
 
@@ -8988,6 +9493,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 语言年代学：词汇时钟为什么不准 / Glottochronology: why the word clock fails | `language/change/how-languages-change/#ch9` |
 | 语言变化的前沿（2026） / The frontier of language change (2026) | `language/change/how-languages-change/#ch10` |
 
+### 世界上有多少种语言？为什么各家数字不一样 / How Many Languages Are There in the World? Why the Counts Differ
+
+`language/change/how-many-languages-are-there/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 怎么数语言：目录的规矩 / Counting languages: what a catalogue includes | `language/change/how-many-languages-are-there/#ch2` |
+| 互通的界线：一条线切不准 / The intelligibility cut-off: no single line works | `language/change/how-many-languages-are-there/#ch3` |
+| 语言密度的地理 / Where languages are densest | `language/change/how-many-languages-are-there/#ch4` |
+| 说话人数的排名与份额 / Speakers by rank and share | `language/change/how-many-languages-are-there/#ch6` |
+| 最古老的语言：文字的年代不是话的年代 / The oldest language: writing is not age | `language/change/how-many-languages-are-there/#ch7` |
+| 语言停用的速度 / The rate at which languages fall silent | `language/change/how-many-languages-are-there/#ch8` |
+| 前沿：记录、复兴和 AI（2026 年 12 月） / Frontier: records, revival and AI (December 2026) | `language/change/how-many-languages-are-there/#ch10` |
+
 ### 学会一门外语要多久，成年人为什么学得慢 / How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?
 
 `language/learning/why-learning-a-language-is-hard/` · essay
@@ -9001,6 +9520,33 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 语法要专门学，还是多听就会 / Explicit and implicit grammar learning | `language/learning/why-learning-a-language-is-hard/#ch7` |
 | 看得懂却说不出：输入和输出 / Input and output: why you understand but can't speak | `language/learning/why-learning-a-language-is-hard/#ch8` |
 | 用 App 和 AI 学外语：还不知道什么 / Learning a language with apps and AI: what is unknown | `language/learning/why-learning-a-language-is-hard/#ch10` |
+
+### 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say
+
+`language/origins/do-animals-have-language/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 语言的设计特征：把“有没有语言”拆开 / Design features of language | `language/origins/do-animals-have-language/#ch1` |
+| 蜜蜂的 8 字舞：角度是方向，时间是距离 / The waggle dance: angle for direction, time for distance | `language/origins/do-animals-have-language/#ch2` |
+| 有所指的报警声 / Referential alarm calls | `language/origins/do-animals-have-language/#ch4` |
+| 动物的叫声组合算不算句法 / Do animal call combinations count as syntax? | `language/origins/do-animals-have-language/#ch5` |
+| 语言里的嵌套与记性 / Nesting in language, and its limits | `language/origins/do-animals-have-language/#ch9` |
+| 前沿：AI 能翻译动物吗（2026 年 12 月） / Frontier: can AI translate animals? (December 2026) | `language/origins/do-animals-have-language/#ch10` |
+
+### 平仄怎么分：格律诗和英文诗的节奏是怎么来的 / What Is Iambic Pentameter? How Poems Keep Time in English and Chinese
+
+`language/poetry/how-poems-keep-time/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 平仄：平声和上、去、入 / Ping and ze: level and oblique tones | `language/poetry/how-poems-keep-time/#ch2` |
+| 五步抑扬格 / The iambic pentameter line | `language/poetry/how-poems-keep-time/#ch3` |
+| 律诗的平仄格式：对与粘 / Regulated verse: opposition and adhesion | `language/poetry/how-poems-keep-time/#ch4` |
+| 入声字与唐诗的平仄 / The entering tone and why Tang poems sound off | `language/poetry/how-poems-keep-time/#ch6` |
+| 破格：替换与诗律学者的分歧 / Metrical substitution, and how metrists disagree | `language/poetry/how-poems-keep-time/#ch7` |
+| 碰巧合律的机会 / Metre by accident | `language/poetry/how-poems-keep-time/#ch8` |
+| 前沿：机器写的格律诗（2026 年 12 月） / Frontier: machine verse in metre (December 2026) | `language/poetry/how-poems-keep-time/#ch10` |
 
 ### 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work
 
@@ -9140,6 +9686,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 划界问题：科学和伪科学怎么区分 / The demarcation problem: science vs pseudoscience | `philosophy/reasoning/how-science-decides/#ch7` |
 | 科学方法的前沿（2026 年 12 月） / How science works: the frontier (December 2026) | `philosophy/reasoning/how-science-decides/#ch10` |
 
+### 芝诺悖论错在哪里，忒修斯之船还是原来那艘吗 / Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained
+
+`philosophy/reasoning/why-achilles-catches-the-tortoise/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 阿喀琉斯与乌龟：无穷多步，有限的时间 / Achilles and the tortoise: infinitely many steps, finite time | `philosophy/reasoning/why-achilles-catches-the-tortoise/#ch2` |
+| 超任务：无穷多件事能做完吗 / Supertasks: can infinitely many things be finished? | `philosophy/reasoning/why-achilles-catches-the-tortoise/#ch4` |
+| 沙堆悖论与模糊：三种理论 / The sorites paradox and vagueness: three theories | `philosophy/reasoning/why-achilles-catches-the-tortoise/#ch6` |
+| 忒修斯之船：变了以后还是同一个吗 / The Ship of Theseus: the same thing after change? | `philosophy/reasoning/why-achilles-catches-the-tortoise/#ch7` |
+| 说谎者悖论与互相指着的句子 / The liar paradox and sentences that point at each other | `philosophy/reasoning/why-achilles-catches-the-tortoise/#ch8` |
+| 解决一个悖论的代价 / What solving a paradox costs | `philosophy/reasoning/why-achilles-catches-the-tortoise/#ch9` |
+| 悖论的前沿（2026 年 12 月） / Paradoxes: what is still open (December 2026) | `philosophy/reasoning/why-achilles-catches-the-tortoise/#ch10` |
+
 ### 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space
 
 `physics/electromagnetism/what-travels-through-empty-space/` · essay
@@ -9173,6 +9733,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 边界层与阻力 / Boundary layer and drag | `physics/mechanics/how-fluids-flow/#ch9` |
 | 前沿：湍流与纳维–斯托克斯问题 / Frontier: turbulence and the Navier–Stokes problem | `physics/mechanics/how-fluids-flow/#ch10` |
 
+### 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained
+
+`physics/mechanics/why-things-keep-spinning/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 转动惯量的物理意义 / Moment of inertia | `physics/mechanics/why-things-keep-spinning/#ch2` |
+| 角动量守恒 / Conservation of angular momentum | `physics/mechanics/why-things-keep-spinning/#ch3` |
+| 力矩改变转动：力矩 = 转动惯量 × 角加速度 / Torque = moment of inertia × angular acceleration | `physics/mechanics/why-things-keep-spinning/#ch4` |
+| 滚动：圈和盘谁先到底 / Rolling without slipping: ring against disc | `physics/mechanics/why-things-keep-spinning/#ch5` |
+| 陀螺为什么不倒：进动 / Why a spinning top does not fall: precession | `physics/mechanics/why-things-keep-spinning/#ch6` |
+| 没有力矩也能转身：猫和反作用轮 / Turning with zero angular momentum: cats and reaction wheels | `physics/mechanics/why-things-keep-spinning/#ch8` |
+| 转动的前沿：脉冲星为什么突然加速 / The frontier of rotation: why pulsars glitch | `physics/mechanics/why-things-keep-spinning/#ch11` |
+
 ### 核反应堆怎么做到既不灭也不炸 / How a Reactor Stays Critical
 
 `physics/modern/how-a-reactor-stays-critical/` · essay
@@ -9201,6 +9775,34 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 光线偏折的两半 / The two halves of light bending | `physics/modern/how-gravity-bends-time/#ch8` |
 | 水星多转的 43 角秒 / Mercury’s extra 43 arcseconds | `physics/modern/how-gravity-bends-time/#ch9` |
 | 广义相对论的边界（2026） / The limits of general relativity (2026) | `physics/modern/how-gravity-bends-time/#ch11` |
+
+### 时间旅行可能吗：祖父悖论怎么破解 / Is Time Travel Possible? The Grandfather Paradox Explained
+
+`physics/modern/is-time-travel-possible/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 闭合类时曲线：绕回自己过去的路 / Closed timelike curves: paths into your own past | `physics/modern/is-time-travel-possible/#ch3` |
+| 时序保护猜想 / The chronology protection conjecture | `physics/modern/is-time-travel-possible/#ch5` |
+| 祖父悖论 / The grandfather paradox | `physics/modern/is-time-travel-possible/#ch6` |
+| 自洽的历史与不动点 / Self-consistent histories and fixed points | `physics/modern/is-time-travel-possible/#ch7` |
+| 多伊奇的规则：平行世界里的时间回路 / Deutsch’s rule: time loops with parallel worlds | `physics/modern/is-time-travel-possible/#ch8` |
+| 没有作者的书：信息悖论 / The bootstrap paradox | `physics/modern/is-time-travel-possible/#ch10` |
+| 时间旅行的前沿（2026） / The time travel frontier (2026) | `physics/modern/is-time-travel-possible/#ch11` |
+
+### 量子纠缠是什么意思：两个粒子是不是事先商量好的 / Quantum Entanglement Explained: Did the Two Particles Agree in Advance?
+
+`physics/modern/what-entanglement-is/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 纠缠态 / The entangled state | `physics/modern/what-entanglement-is/#ch3` |
+| 隐变量：每个粒子自带的纸条 / Hidden variables: the note each particle might carry | `physics/modern/what-entanglement-is/#ch4` |
+| 贝尔定理 / Bell’s theorem | `physics/modern/what-entanglement-is/#ch5` |
+| 贝尔实验的漏洞 / Bell tests and their loopholes | `physics/modern/what-entanglement-is/#ch7` |
+| 贝尔定理之后还剩哪些解释 / What Bell’s theorem leaves open | `physics/modern/what-entanglement-is/#ch9` |
+| 纠缠的用处：密钥与隐形传态 / Using entanglement: keys and teleportation | `physics/modern/what-entanglement-is/#ch10` |
+| 纠缠的前沿（2026） / The entanglement frontier (2026) | `physics/modern/what-entanglement-is/#ch11` |
 
 ### 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away”
 
@@ -9441,6 +10043,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 多数无知：人人都以为别人赞成 / Pluralistic ignorance: everyone thinks everyone else agrees | `psychology/social/why-we-go-along/#ch6` |
 | 从众研究的前沿：线上的从众（2026） / The frontier of conformity research: conformity online (2026) | `psychology/social/why-we-go-along/#ch10` |
 
+### 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain
+
+`signal/systems/how-radar-works/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 脉冲测距：等回波，算距离 / Pulse ranging: time the echo, get the distance | `signal/systems/how-radar-works/#ch1` |
+| 雷达方程和四次方定律 / The radar equation and the fourth-power law | `signal/systems/how-radar-works/#ch2` |
+| 扫频脉冲、脉冲压缩和调频连续波 / Swept pulses, pulse compression and FMCW | `signal/systems/how-radar-works/#ch4` |
+| 看得远还是测得快：多普勒两难 / Far or fast: the Doppler dilemma | `signal/systems/how-radar-works/#ch5` |
+| 天气雷达怎么估雨量，波束为什么越远越高 / How weather radar estimates rain, and why the beam climbs | `signal/systems/how-radar-works/#ch6` |
+| 合成孔径雷达和 InSAR：从太空量地面移动 / Synthetic aperture radar and InSAR: measuring ground movement from space | `signal/systems/how-radar-works/#ch8` |
+| 雷达的前沿：相控阵、新卫星、通感一体（2026） / The radar frontier: phased arrays, new satellites, sensing networks (2026) | `signal/systems/how-radar-works/#ch11` |
+
 ### 城市为什么越来越大，为什么会莫名堵车 / Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason?
 
 `society/cities/why-cities-grow/` · essay
@@ -9592,6 +10208,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 布鲁克斯定律：给延期的项目加人 / Brooks's law: adding people to a late project | `society/work/why-projects-run-late/#ch8` |
 | 参考类预测：同类的项目最后用了计划的几倍 / Reference class forecasting: how similar projects turned out | `society/work/why-projects-run-late/#ch9` |
 | 项目预测的前沿：还不知道什么 / The frontier of project forecasting: what is not known | `society/work/why-projects-run-late/#ch10` |
+
+### 二维码原理：为什么脏了一块还能扫出来 / How Do QR Codes Work, and How Much Can Be Damaged?
+
+`tech/devices/how-qr-codes-work/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 二维码的三个大方框：1:1:3:1:1 / QR finder patterns: the 1:1:3:1:1 squares | `tech/devices/how-qr-codes-work/#ch2` |
+| 歪着拍的二维码怎么摆正 / Straightening a tilted QR code: the homography | `tech/devices/how-qr-codes-work/#ch3` |
+| 二维码怎样把文字写成格子 / How text becomes a QR code | `tech/devices/how-qr-codes-work/#ch4` |
+| 二维码纠错等级 L、M、Q、H / QR code error correction levels L, M, Q and H | `tech/devices/how-qr-codes-work/#ch6` |
+| 二维码的花纹（掩码） / QR code masking and penalty scores | `tech/devices/how-qr-codes-work/#ch8` |
+| 扫码诈骗与看网址 / QR code scams and checking the address | `tech/devices/how-qr-codes-work/#ch11` |
+| 二维码的前沿（2026） / The frontier of two-dimensional codes (2026) | `tech/devices/how-qr-codes-work/#ch10` |
 
 ### 智能手表准吗：心率、血压、睡眠和卡路里是怎么测的 / How Accurate Are Smartwatches? What They Measure and What They Guess
 

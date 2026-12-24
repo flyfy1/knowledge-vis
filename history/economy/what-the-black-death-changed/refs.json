@@ -23,6 +23,11 @@
    "anchor": "c3"
   },
   {
+   "from": "ch4.limit",
+   "to": "what-the-columbian-exchange-changed",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch5.p2",
    "to": "body-in-balance",
    "anchor": "ch9"
@@ -102,6 +107,19 @@
    ]
   },
   {
+   "from": "what-the-columbian-exchange-changed",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch4"
+    },
+    {
+     "from": "ch5",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
    "from": "why-farming-began",
    "links": [
     {
@@ -116,6 +134,15 @@
     {
      "from": "ch1",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-carbon-dating-works",
+   "links": [
+    {
+     "from": "ch11",
+     "to": null
     }
    ]
   },

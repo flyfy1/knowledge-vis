@@ -1,0 +1,152 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-qr-codes-work",
+ "refs": [
+  {
+   "from": "ch3.p1",
+   "to": "how-perspective-works",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "linear-transform",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "sampling",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "how-everything-becomes-bits",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "how-everything-becomes-bits",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "entropy",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "inside-a-phone",
+   "anchor": "ecc"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "how-much-a-wire-can-carry",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "how-qr-codes-work",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch11.p6",
+   "to": "how-web-login-works",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch12.p3",
+   "to": "a-secret-in-public",
+   "anchor": "mod"
+  },
+  {
+   "from": "ch12.limit",
+   "to": "how-much-a-wire-can-carry",
+   "anchor": "ch8"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "how-perspective-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-everything-becomes-bits",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-web-login-works",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "inside-a-phone",
+   "links": [
+    {
+     "from": null,
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-much-a-wire-can-carry",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "linear-transform",
+  "sampling"
+ ],
+ "bindings": [
+  "ch6.tot",
+  "ch6.words",
+  "ch6.h",
+  "ch6.harea",
+  "ch6.hp",
+  "ch7.mspeck",
+  "ch7.mspecka",
+  "ch7.mpatcha",
+  "ch7.hspecka",
+  "ch7.hpatcha",
+  "ch9.L",
+  "ch9.La",
+  "ch9.M",
+  "ch9.Ma",
+  "ch9.Q",
+  "ch9.Qa",
+  "ch9.H",
+  "ch9.Ha",
+  "dg.angle.a",
+  "dg.angle.b",
+  "dg.angle.c",
+  "dg.path.d",
+  "dg.path.e",
+  "dg.levels.L",
+  "dg.levels.Lp",
+  "dg.levels.M",
+  "dg.levels.Mp",
+  "dg.levels.Q",
+  "dg.levels.Qp",
+  "dg.levels.H",
+  "dg.levels.Hp",
+  "dg.spots.a",
+  "dg.spots.b"
+ ]
+}

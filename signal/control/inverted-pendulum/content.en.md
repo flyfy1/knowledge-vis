@@ -60,7 +60,7 @@ nav1: 1 No feedback
 
 Step 1 · A world without feedback {#s1k .step-kicker i18n=text}
 
-On the left, the robot with control off. Set a starting angle and let go — it does not topple “slowly”: it falls **faster and faster**, the tilt growing exponentially like a snowball, while the timer tells you how long it lived. On the right, a swing (a hanging pendulum): the same pendulum equation, except one balance point sits on a hilltop and the other in a valley. Poke the valley one and it merely sways; the hilltop one treats a breath as a disturbance. {#s1e .explain}
+On the left, the robot with control off. Set a starting angle and let go — it does not topple “slowly”: it falls **faster and faster**, the tilt growing exponentially like a snowball, while the timer tells you how long it lived. On the right, a swing (a hanging pendulum): the same pendulum equation, except one balance point sits on a hilltop and the other in a valley. Poke the valley one and it merely sways; the hilltop one treats a breath as a disturbance. For why a leaning ship comes back upright by herself, see [[why-ships-float#ch3|Why Do Ships Float?, chapter 3]]. {#s1e .explain}
 
 ::: html step1-1
 s1ang: Starting angle
@@ -113,7 +113,7 @@ nav2: 2 Closing the loop
 
 Step 2 · Closing the loop {#s2k .step-kicker i18n=text}
 
-Watch the loop diagram above: the signal runs around the ring — the sensor measures the tilt, the controller computes how much force is needed, the motor drives the wheels, the tilt changes, and the sensor measures again… forever. The robot below runs exactly this loop, with the simplest rule a controller can have: **lean one way, drive that way; the harder the lean, the harder the drive.** Drag the gain and get it standing first (swaying is expected). <a class="fourier-link" href="../../systems/lti-systems/#step2">Every box in the loop has its own h: start with the answer to one impulse →</a> {#s2e .explain}
+Watch the loop diagram above: the signal runs around the ring — the sensor measures the tilt, the controller computes how much force is needed, the motor drives the wheels, the tilt changes, and the sensor measures again… forever. The robot below runs exactly this loop, with the simplest rule a controller can have: **lean one way, drive that way; the harder the lean, the harder the drive.** Drag the gain and get it standing first (swaying is expected). <a class="fourier-link" href="../../systems/lti-systems/#step2">Every box in the loop has its own h: start with the answer to one impulse →</a> People ride bicycles this way too, steering a little towards the side they are falling to; see [[why-bicycles-stay-upright#ch6|How Do Bicycles Stay Upright?, chapter 6]]. {#s2e .explain}
 
 ::: html step2-1
 s2gain: Rule gain K
@@ -207,7 +207,7 @@ nav5: 5 I & disturbances
 
 Step 5 · Adding I, and a disturbance {#s5k .step-kicker i18n=text}
 
-Drive the robot onto a slope: PD keeps it up, but forever **leaning at one fixed angle** — steady-state error. P only pushes as hard as the leftover error demands, the way a spring only pushes while it stays compressed. Now switch on **Ki**: it keeps a running ledger of the error, and once the ledger grows, it pushes that extra bit until the error is eaten and the robot stands truly vertical. But crank Ki too far (try past 250) and it over-corrects: the ledger overflows, and the body sinks into a slow, wide, endless sway. {#s5e .explain}
+Drive the robot onto a slope: PD keeps it up, but forever **leaning at one fixed angle** — steady-state error. P only pushes as hard as the leftover error demands, the way a spring only pushes while it stays compressed. Now switch on **Ki**: it keeps a running ledger of the error, and once the ledger grows, it pushes that extra bit until the error is eaten and the robot stands truly vertical. But crank Ki too far (try past 250) and it over-corrects: the ledger overflows, and the body sinks into a slow, wide, endless sway. Some maglev trains also float only because the current is adjusted every instant; see [[how-trains-stay-on-track#ch9|How Do Trains Stay on the Track?, chapter 9]]. {#s5e .explain}
 
 ::: html step5-1
 s5slope: Slope

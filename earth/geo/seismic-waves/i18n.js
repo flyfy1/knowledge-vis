@@ -67,7 +67,7 @@ const STR = {
     s8t: "怎样读地震图，算出震中多远？",
     nav5: "读地震图",
     s8k: "练习 · 读地震图",
-    s8e: "找到第一阵小抖动开始的时刻，那是 P 波；再找到明显变大的那一刻，那是 S 波。两者之差乘以 8.4 km/s，就是距离。",
+    s8e: "找到第一阵小抖动开始的时刻，那是 P 波；再找到明显变大的那一刻，那是 S 波。两者之差乘以 8.4 km/s，就是距离。波到了楼下，会怎样推楼，见<a href=\"../../../engineering/structures/how-buildings-survive-earthquakes/#ch1\">《高楼怎么抗震》第 1 章</a>。",
     wr1: "把第一个实验的 d 设为 200 km：P 波在 33 秒处开始，S 波在 57 秒处开始。",
     wr2: "S − P = 57 − 33 = <b>24 秒</b>。",
     wr3: "距离 ≈ 24 × 8.4 ≈ <b>200 km</b>。只有一个台，知道多远，不知道哪个方向，所以要用<a href=\"#step1\">三个台</a>。",
@@ -246,8 +246,10 @@ const STR = {
     "site.bl.2": "<a href=\"../how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>：<a href=\"../how-rocks-form/#ch6\">该文第 6 章</a>",
     "site.bl.3": "<a href=\"../plate-tectonics/\">板块构造 · 三种边界与证据</a>：<a href=\"../plate-tectonics/#step3\">该课第 3 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../plate-tectonics/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.4": "<a href=\"../what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../what-magnitude-means/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../what-magnitude-means/#ch9\">该文第 9 章</a>",
-    "site.bl.5": "<a href=\"../../../physics/optics/reflection-refraction/\">光的反射与折射：区别、定律和算例</a>：<a href=\"../../../physics/optics/reflection-refraction/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.6": "<a href=\"../../../physics/waves/sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../../../physics/waves/sound-waves/#step8\">该课第 8 步</a>"
+    "site.bl.5": "<a href=\"../why-volcanoes-erupt/\">火山为什么会喷发，为什么有的流、有的炸</a>：<a href=\"../why-volcanoes-erupt/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.6": "<a href=\"../../../engineering/structures/how-buildings-survive-earthquakes/\">高楼怎么抗震？</a>：<a href=\"../../../engineering/structures/how-buildings-survive-earthquakes/#ch11\">该文第 11 章</a>",
+    "site.bl.7": "<a href=\"../../../physics/optics/reflection-refraction/\">光的反射与折射：区别、定律和算例</a>：<a href=\"../../../physics/optics/reflection-refraction/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.8": "<a href=\"../../../physics/waves/sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../../../physics/waves/sound-waves/#step8\">该课第 8 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -315,7 +317,7 @@ const STR = {
     s8t: "How do you read a seismogram to find the distance?",
     nav5: "Read a trace",
     s8k: "Practice · reading a seismogram",
-    s8e: "Find the moment the first small wiggles begin: that is the P wave. Then find where they suddenly grow: that is the S wave. Multiply the gap by 8.4 km/s to get the distance.",
+    s8e: "Find the moment the first small wiggles begin: that is the P wave. Then find where they suddenly grow: that is the S wave. Multiply the gap by 8.4 km/s to get the distance. For how the waves push a building once they arrive, see <a href=\"../../../engineering/structures/how-buildings-survive-earthquakes/#ch1\">How Do Buildings Withstand Earthquakes?, chapter 1</a>.",
     wr1: "In the first lab, set d = 200 km: P begins at 33 s and S begins at 57 s.",
     wr2: "S − P = 57 − 33 = <b>24 s</b>.",
     wr3: "Distance ≈ 24 × 8.4 ≈ <b>200 km</b>. One station gives the distance but not the direction, which is why you need <a href=\"#step1\">three</a>.",
@@ -494,8 +496,10 @@ const STR = {
     "site.bl.2": "<a href=\"../how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>: <a href=\"../how-rocks-form/#ch6\">its chapter 6</a>",
     "site.bl.3": "<a href=\"../plate-tectonics/\">Plate Tectonics · Boundaries, Causes and Evidence</a>: <a href=\"../plate-tectonics/#step3\">its step 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../plate-tectonics/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.4": "<a href=\"../what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../what-magnitude-means/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../what-magnitude-means/#ch9\">its chapter 9</a>",
-    "site.bl.5": "<a href=\"../../../physics/optics/reflection-refraction/\">Reflection vs Refraction: Differences, Laws and Examples</a>: <a href=\"../../../physics/optics/reflection-refraction/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.6": "<a href=\"../../../physics/waves/sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../../../physics/waves/sound-waves/#step8\">its step 8</a>"
+    "site.bl.5": "<a href=\"../why-volcanoes-erupt/\">Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes</a>: <a href=\"../why-volcanoes-erupt/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.6": "<a href=\"../../../engineering/structures/how-buildings-survive-earthquakes/\">How Do Buildings Withstand Earthquakes?</a>: <a href=\"../../../engineering/structures/how-buildings-survive-earthquakes/#ch11\">its chapter 11</a>",
+    "site.bl.7": "<a href=\"../../../physics/optics/reflection-refraction/\">Reflection vs Refraction: Differences, Laws and Examples</a>: <a href=\"../../../physics/optics/reflection-refraction/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.8": "<a href=\"../../../physics/waves/sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../../../physics/waves/sound-waves/#step8\">its step 8</a>"
   }
 };
 let currentLang = 'en';

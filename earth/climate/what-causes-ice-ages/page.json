@@ -1,0 +1,47 @@
+{
+  "slug": "what-causes-ice-ages",
+  "kind": "essay",
+  "category": "earth",
+  "subtopic": "climate",
+  "stage": "senior",
+  "status": "live",
+  "path": "earth/climate/what-causes-ice-ages/",
+  "tags": [
+    { "zh": "冰期", "en": "Ice Ages" },
+    { "zh": "米兰科维奇循环", "en": "Milankovitch Cycles" },
+    { "zh": "古气候", "en": "Past Climate" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-24",
+  "category": "earth",
+  "subtopic": "climate",
+  "stage": "senior",
+  "path": "earth/climate/what-causes-ice-ages/",
+  "tags": [
+    { "zh": "冰期", "en": "Ice Ages" },
+    { "zh": "米兰科维奇循环", "en": "Milankovitch Cycles" },
+    { "zh": "古气候", "en": "Past Climate" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["orbit-terms.js", "records.js", "models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；写作时对照过公开来源，清单见 BRIEF.md，其中许多论文只读了摘要，正文在用到的地方注明。轨道曲线由页面按 Berger 1978 年的公式算出，并和他自己的数表及 Laskar 2004 年的解对照过；模型数字有测试钉住。由另一个独立的 Claude Code 会话评审过，还没有古气候学家审过。",
+    "en": "Written by Claude Code (claude-opus-5-6). Claims were checked against public sources while writing, listed in BRIEF.md; many papers were read only as abstracts, and the text says so where they are used. The orbital curves are computed by the page from Berger's formulas of 1978 and compared with his own tables and with Laskar's solution of 2004; model numbers are pinned by tests. Reviewed by a separate Claude Code session; no palaeoclimatologist has reviewed the page."
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "dynamicKeys": {
+    "u": ["pct", "deg", "degN", "c", "w", "day", "yr", "yrs", "kyr", "x"],
+    "mon": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11"],
+    "ch4.cv": ["mar", "jun", "sep", "decs"],
+    "ch4.say": ["same", "low", "mid", "high", "out"],
+    "ch5.say": ["cap", "dark", "free", "all", "stuck"],
+    "ch6.cv": ["f", "t", "c"],
+    "ch6.say": ["none", "some"],
+    "ch7.say": ["sym", "saw"],
+    "ch8.say": ["p100", "p41", "p21", "mix", "made"],
+    "ch11.cv": ["noise", "cave"],
+    "ch11.say": ["noise0", "noise1", "cave0", "cave1"]
+  }
+}

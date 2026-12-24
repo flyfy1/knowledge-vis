@@ -1,0 +1,121 @@
+{
+  "slug": "how-cells-make-energy",
+  "path": "biology/cells/how-cells-make-energy/",
+  "category": "biology",
+  "subtopic": "cells",
+  "stage": "senior",
+  "title": {
+    "zh": "细胞呼吸：食物是怎么变成 ATP 的",
+    "en": "Cellular Respiration Explained: How Cells Turn Food into ATP"
+  },
+  "desc": {
+    "zh": "吃下去的糖怎么变成肌肉能用的 ATP？从糖酵解、三羧酸循环、电子传递到会转的 ATP 合酶，讲清一个葡萄糖换几个 ATP、没有氧怎么办，以及“ATP 的能量存在键里”错在哪，附五个可动手的模型。",
+    "en": "Cellular respiration step by step: glycolysis, the Krebs cycle, electron transport and the spinning ATP synthase, and why books say 38, 32 or 30 ATP."
+  },
+  "tags": [
+    { "zh": "细胞呼吸", "en": "Cellular Respiration" },
+    { "zh": "线粒体", "en": "Mitochondria" },
+    { "zh": "生物化学", "en": "Biochemistry" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "cellular-respiration-overview",
+      "anchor": "#ch1",
+      "title": { "zh": "细胞呼吸的全过程", "en": "The stages of cellular respiration" },
+      "desc": {
+        "zh": "食物交出电子，电子推出质子，质子转动机器，机器装好 ATP；氧在末端接住电子，变成水。",
+        "en": "Food gives up electrons, electrons push out protons, protons turn a machine that makes ATP, and oxygen catches the electrons at the end."
+      },
+      "aliases": {
+        "zh": ["细胞呼吸的三个阶段", "细胞呼吸过程示意图", "有氧呼吸的过程", "细胞呼吸和呼吸的区别", "植物的呼吸作用", "atp是什么"],
+        "en": ["cellular respiration steps", "cellular respiration equation", "stages of cellular respiration", "aerobic respiration", "cellular respiration vs breathing", "cellular respiration vs photosynthesis", "products of cellular respiration"]
+      },
+      "relatedPages": ["photosynthesis", "cell-structure", "blood-circulation"]
+    },
+    {
+      "id": "glycolysis-krebs-carriers",
+      "anchor": "#ch3",
+      "title": { "zh": "糖酵解与三羧酸循环", "en": "Glycolysis and the Krebs cycle" },
+      "desc": {
+        "zh": "糖先切成两半，再把碳一个个拆成二氧化碳，电子装进 NADH 这样的载体。",
+        "en": "Sugar is cut in half, its carbon leaves as carbon dioxide, and its electrons are loaded into carriers such as NADH."
+      },
+      "aliases": {
+        "zh": ["糖酵解", "糖酵解的过程", "三羧酸循环", "柠檬酸循环", "克雷布斯循环", "呼出的二氧化碳从哪来", "NADH 是什么"],
+        "en": ["glycolysis", "Krebs cycle", "citric acid cycle", "TCA cycle", "where does exhaled carbon dioxide come from", "what is NADH"]
+      },
+      "relatedPages": ["enzymes", "membrane-transport"]
+    },
+    {
+      "id": "electron-transport-proton-gradient",
+      "anchor": "#ch5",
+      "title": { "zh": "电子传递链与质子梯度", "en": "The electron transport chain and the proton gradient" },
+      "desc": {
+        "zh": "电子往氧走，放出的能量把质子推到膜外；浓度差加电压，就是装 ATP 的动力。",
+        "en": "Electrons run down to oxygen and push protons across a membrane; the concentration difference and the voltage together drive ATP synthesis."
+      },
+      "aliases": {
+        "zh": ["电子传递链", "化学渗透学说", "质子梯度", "质子动力势", "米切尔化学渗透假说", "氰化物为什么致命"],
+        "en": ["electron transport chain", "chemiosmosis", "proton gradient", "proton motive force", "chemiosmotic theory", "how does cyanide kill"]
+      },
+      "relatedPages": ["membrane-transport", "photosynthesis"]
+    },
+    {
+      "id": "atp-synthase-rotary-motor",
+      "anchor": "#ch6",
+      "title": { "zh": "会转的 ATP 合酶", "en": "ATP synthase, a rotary motor" },
+      "desc": {
+        "zh": "质子推着膜里的环转，每转一圈放出三个 ATP；1997 年有人在显微镜下拍到它在转。",
+        "en": "Protons turn a ring in the membrane, and each turn releases three ATP; in 1997 the rotation was seen under a microscope."
+      },
+      "aliases": {
+        "zh": ["ATP 合酶", "ATP 合酶怎么工作", "最小的马达", "结合变构机制"],
+        "en": ["ATP synthase", "how does ATP synthase work", "rotary motor protein", "binding change mechanism"]
+      },
+      "relatedPages": ["why-atoms-stick-together", "photosynthesis"]
+    },
+    {
+      "id": "atp-yield-per-glucose",
+      "anchor": "#ch7",
+      "title": { "zh": "一个葡萄糖换几个 ATP", "en": "How many ATP per glucose" },
+      "desc": {
+        "zh": "旧书 38 或 36，今天多写 32 或 30：差别在一车电子能换几个 ATP，以及外面的电子怎样进线粒体。",
+        "en": "Older books say 38 or 36, today's say 32 or 30: the difference is how many ATP a load of electrons buys and which way the outside loads get in."
+      },
+      "aliases": {
+        "zh": ["一个葡萄糖产生多少 ATP", "38 个 ATP 还是 32 个", "一分子葡萄糖彻底氧化生成多少 ATP", "P/O 比"],
+        "en": ["how many ATP per glucose", "36 or 38 ATP", "30 or 32 ATP", "ATP yield of cellular respiration", "P/O ratio"]
+      },
+      "relatedPages": ["which-way-reactions-go"]
+    },
+    {
+      "id": "fermentation-carrier-recycling",
+      "anchor": "#ch8",
+      "title": { "zh": "发酵与乳酸：没有氧的时候", "en": "Fermentation and lactate: life without oxygen" },
+      "desc": {
+        "zh": "发酵不产新的 ATP，它的用处是把满载体卸空，好让糖酵解继续；乳酸是燃料，不是酸痛的原因。",
+        "en": "Fermentation makes no new ATP; it empties the carriers so that glycolysis can go on. Lactate is a fuel and not the cause of soreness."
+      },
+      "aliases": {
+        "zh": ["无氧呼吸", "乳酸发酵", "酒精发酵", "科里循环", "没有氧细胞怎么产生能量"],
+        "en": ["lactic acid fermentation", "alcoholic fermentation", "anaerobic glycolysis", "Cori cycle", "what happens to pyruvate without oxygen"]
+      },
+      "relatedPages": ["what-exercise-changes", "how-bread-rises"]
+    },
+    {
+      "id": "mitochondria-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "线粒体的起源与前沿", "en": "Where mitochondria came from, and open questions" },
+      "desc": {
+        "zh": "线粒体来自细菌已有定论；房东是谁、泵抱团有没有用、生命是否始于热泉，仍在争论或只是假说。",
+        "en": "That mitochondria descend from bacteria is settled; the host, the use of supercomplexes and an origin of life at hot vents are disputed or only hypotheses."
+      },
+      "aliases": {
+        "zh": ["线粒体的起源", "内共生学说", "马古利斯", "呼吸链超级复合体", "碱性热泉生命起源"],
+        "en": ["origin of mitochondria", "endosymbiotic theory", "Lynn Margulis", "respiratory supercomplex", "alkaline hydrothermal vents origin of life"]
+      },
+      "relatedPages": ["how-bacteria-beat-antibiotics"]
+    }
+  ]
+}

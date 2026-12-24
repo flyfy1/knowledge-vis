@@ -118,7 +118,7 @@ const STR = {
     nav4: "4 金字塔的体积",
     s4step: "第 4 步 · ",
     s4k: "体积从哪来",
-    s4e: "这一步要回答：怎样得到金字塔（棱锥）的体积？把金字塔沿高度切成 k 层很薄的片，每片近似一个薄的方块：离塔尖越远（越靠近底），截面越大；在高度 y 处，截面是边长 (1 − y/H) 的正方形，面积 (1 − y/H)²（底为边长 1 的正方形，高为 H）。把各层“面积 × 层厚”加起来，就是体积的估计。<strong>观察：</strong>增加层数 k：蓝色阶梯越来越贴近橙色曲线，估计值越来越接近 H/3；k = 50 时已经几乎一样。这说明金字塔体积是同底同高柱体的三分之一。",
+    s4e: "这一步要回答：怎样得到金字塔（棱锥）的体积？把金字塔沿高度切成 k 层很薄的片，每片近似一个薄的方块：离塔尖越远（越靠近底），截面越大；在高度 y 处，截面是边长 (1 − y/H) 的正方形，面积 (1 − y/H)²（底为边长 1 的正方形，高为 H）。把各层“面积 × 层厚”加起来，就是体积的估计。<strong>观察：</strong>增加层数 k：蓝色阶梯越来越贴近橙色曲线，估计值越来越接近 H/3；k = 50 时已经几乎一样。这说明金字塔体积是同底同高柱体的三分之一。胡夫金字塔用了多少块石头，就是这样估的，见<a href=\"../../../history/technology/how-the-pyramids-were-built/#ch1\">《金字塔是怎么建成的》第 1 章</a>。",
     s4cv: "左：各层截面积（蓝色阶梯）与精确曲线（橙）；右：从侧面看金字塔和各层薄片",
     slicesL: "分成的层数 k",
     heightL: "金字塔高 H",
@@ -204,7 +204,8 @@ const STR = {
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "几何",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../similarity-scaling/\">相似与缩放 · 长度、面积、体积各变几倍</a>：<a href=\"../similarity-scaling/#step2\">该课第 2 步</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.1": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">金字塔是怎么建成的：石头、坡道和人力的账</a>：<a href=\"../../../history/technology/how-the-pyramids-were-built/#ch1\">该文第 1 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.2": "<a href=\"../similarity-scaling/\">相似与缩放 · 长度、面积、体积各变几倍</a>：<a href=\"../similarity-scaling/#step2\">该课第 2 步</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -323,7 +324,7 @@ const STR = {
     nav4: "4 Volume of a pyramid",
     s4step: "STEP 4 · ",
     s4k: "Where volume comes from",
-    s4e: "This step asks: how do we get the volume of a pyramid? Cut the pyramid into k thin slices along its height and treat each slice as a thin block: the farther from the tip (the closer to the base) the larger the cross-section; at height y the section is a square of side (1 − y/H), area (1 − y/H)² (a 1×1 square base and height H). Adding “area × thickness” over the slices estimates the volume. <strong>What to do:</strong> raise the number of slices k: the blue staircase hugs the orange curve ever more closely and the estimate approaches H/3; at k = 50 it is almost exact. So a pyramid holds a third of the prism with the same base and height.",
+    s4e: "This step asks: how do we get the volume of a pyramid? Cut the pyramid into k thin slices along its height and treat each slice as a thin block: the farther from the tip (the closer to the base) the larger the cross-section; at height y the section is a square of side (1 − y/H), area (1 − y/H)² (a 1×1 square base and height H). Adding “area × thickness” over the slices estimates the volume. <strong>What to do:</strong> raise the number of slices k: the blue staircase hugs the orange curve ever more closely and the estimate approaches H/3; at k = 50 it is almost exact. So a pyramid holds a third of the prism with the same base and height. The number of blocks in the Great Pyramid is estimated this way; see <a href=\"../../../history/technology/how-the-pyramids-were-built/#ch1\">How Were the Pyramids Built?, chapter 1</a>.",
     s4cv: "Left: cross-section area of each slice (blue staircase) and the exact curve (orange); right: the pyramid and its slices from the side",
     slicesL: "Number of slices k",
     heightL: "Pyramid height H",
@@ -409,7 +410,8 @@ const STR = {
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Geometry",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../similarity-scaling/\">Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently</a>: <a href=\"../similarity-scaling/#step2\">its step 2</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.1": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour</a>: <a href=\"../../../history/technology/how-the-pyramids-were-built/#ch1\">its chapter 1</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.2": "<a href=\"../similarity-scaling/\">Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently</a>: <a href=\"../similarity-scaling/#step2\">its step 2</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';

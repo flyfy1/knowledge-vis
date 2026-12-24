@@ -1,0 +1,158 @@
+{
+  "slug": "how-poems-keep-time",
+  "kind": "essay",
+  "category": "language",
+  "subtopic": "poetry",
+  "stage": "senior",
+  "status": "live",
+  "path": "language/poetry/how-poems-keep-time/",
+  "tags": [
+    { "zh": "平仄", "en": "Chinese Tonal Verse" },
+    { "zh": "五步抑扬格", "en": "Iambic Pentameter" },
+    { "zh": "格律诗", "en": "Poetic Metre" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-24",
+  "category": "language",
+  "subtopic": "poetry",
+  "stage": "senior",
+  "path": "language/poetry/how-poems-keep-time/",
+  "tags": [
+    {
+      "zh": "平仄",
+      "en": "Chinese Tonal Verse"
+    },
+    {
+      "zh": "五步抑扬格",
+      "en": "Iambic Pentameter"
+    },
+    {
+      "zh": "格律诗",
+      "en": "Poetic Metre"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "data.js",
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224b",
+  "dynamicKeys": {
+    "u": [
+      "pct",
+      "ms",
+      "s",
+      "onein",
+      "mid",
+      "big",
+      "vast",
+      "huge",
+      "l",
+      "o"
+    ],
+    "ch3.foot": [
+      "iamb",
+      "trochee",
+      "pyrrhic",
+      "spondee"
+    ],
+    "ch3.v": [
+      "w",
+      "s"
+    ],
+    "ch3.src": [
+      "summer",
+      "clock",
+      "rough",
+      "window",
+      "batter",
+      "desert",
+      "minds",
+      "alice"
+    ],
+    "ch3.say": [
+      "strict",
+      "usual",
+      "heavy",
+      "conf"
+    ],
+    "ch4.type": [
+      "A",
+      "B",
+      "a",
+      "b"
+    ],
+    "ch4.br": [
+      "rhyme",
+      "end",
+      "dui",
+      "nian"
+    ],
+    "ch4.say": [
+      "start",
+      "go",
+      "bad",
+      "done",
+      "doneBad"
+    ],
+    "ch6.cls": [
+      "P",
+      "S",
+      "Q",
+      "R"
+    ],
+    "ch6.mk": [
+      "ok",
+      "free",
+      "special",
+      "bend",
+      "rescue",
+      "off"
+    ],
+    "ch6.say": [
+      "clean",
+      "odd",
+      "now",
+      "nowsame",
+      "nowsame0",
+      "links"
+    ],
+    "ch8.say": [
+      "one",
+      "many"
+    ],
+    "ch8.ctl": [
+      "pe",
+      "pz"
+    ],
+    "ch9.say": [
+      "even0",
+      "raw",
+      "mid",
+      "full",
+      "pause"
+    ],
+    "ch9.cv": [
+      "next"
+    ],
+    "au": [
+      "play",
+      "stop"
+    ]
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ]
+}

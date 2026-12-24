@@ -9,7 +9,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261223b",
+  "version": "20261224a",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，中英文两版由同一个模型写成；六个模型都是页面上能运行的玩具调度器，文中的数字由它们算出并有测试钉住。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), which wrote both the Chinese and the English edition; the six models are toy schedulers that run on the page, and every number in the text comes from them and is pinned by tests."

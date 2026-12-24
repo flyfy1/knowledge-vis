@@ -33,6 +33,16 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch2.limit",
+   "to": "what-the-columbian-exchange-changed",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "what-caused-the-french-revolution",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch4.p3",
    "to": "how-the-keju-selected-officials",
    "anchor": "ch2"
@@ -56,6 +66,11 @@
    "from": "ch9.p7",
    "to": "overfitting",
    "anchor": null
+  },
+  {
+   "from": "ch10.d2",
+   "to": "why-volcanoes-erupt",
+   "anchor": "ch9"
   }
  ],
  "backlinks": [
@@ -78,6 +93,15 @@
    ]
   },
   {
+   "from": "why-volcanoes-erupt",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
    "from": "can-a-country-go-bankrupt",
    "links": [
     {
@@ -92,6 +116,15 @@
     {
      "from": "ch10",
      "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "what-the-columbian-exchange-changed",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch2"
     }
    ]
   },
@@ -119,6 +152,28 @@
     {
      "from": "ch11",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "what-caused-the-french-revolution",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch8"
+    },
+    {
+     "from": "ch3",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-the-pyramids-were-built",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch3"
     }
    ]
   },

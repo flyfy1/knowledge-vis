@@ -52,7 +52,7 @@ s1er: Note that the F3 of “heard” /ɝ/ is only {f3} Hz, clearly below the ot
 
 Table: F1 and F2 of ten American English vowels {#s1h .sub tag=h3 i18n=text}
 
-Averages from Peterson and Barney’s 1952 recordings of 33 men, 28 women and 15 children. As a rough guide, F1 rises as the mouth opens and the tongue drops, and F2 rises as the tongue moves forward. {#s1a .explain}
+Averages from Peterson and Barney’s 1952 recordings of 33 men, 28 women and 15 children. As a rough guide, F1 rises as the mouth opens and the tongue drops, and F2 rises as the tongue moves forward. For what a voice and a trumpet have in common, and what they do not, see [[how-instruments-make-sound#ch7|How Do Instruments Make Sound?, chapter 7]]. {#s1a .explain}
 
 ::: html step1-2
 fvH1: "Vowel"

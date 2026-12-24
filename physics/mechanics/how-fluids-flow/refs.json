@@ -18,6 +18,11 @@
    "anchor": "step0"
   },
   {
+   "from": "ch1.limit",
+   "to": "why-volcanoes-erupt",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch2.p6",
    "to": "blood-circulation",
    "anchor": "step2"
@@ -53,9 +58,19 @@
    "anchor": "step2"
   },
   {
+   "from": "ch8.limit",
+   "to": "why-bicycles-stay-upright",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch9.p7",
    "to": "why-planes-fly",
    "anchor": "ch4"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "why-ships-float",
+   "anchor": null
   },
   {
    "from": "ch10.k1",
@@ -116,6 +131,15 @@
    ]
   },
   {
+   "from": "why-volcanoes-erupt",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "why-planes-fly",
    "links": [
     {
@@ -125,6 +149,33 @@
     {
      "from": "ch4",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-bicycles-stay-upright",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "why-ships-float",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-oil-and-water-dont-mix",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
     }
    ]
   },

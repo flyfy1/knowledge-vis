@@ -1,0 +1,76 @@
+{
+  "slug": "is-time-travel-possible",
+  "path": "physics/modern/is-time-travel-possible/",
+  "category": "physics",
+  "subtopic": "modern",
+  "stage": "senior",
+  "title": { "zh": "时间旅行可能吗：祖父悖论怎么破解", "en": "Is Time Travel Possible? The Grandfather Paradox Explained" },
+  "desc": {
+    "zh": "时间旅行可能吗？去未来可以，而且已经用钟量过；回到过去没有人知道办法。讲清楚虫洞、祖父悖论、平行宇宙各说了什么，以及“量子计算机让时间倒流”的新闻错在哪里。",
+    "en": "Is time travel possible? To the future, yes: clocks have measured it. To the past, nobody knows a way. Wormholes, paradoxes and parallel worlds explained."
+  },
+  "tags": [
+    { "zh": "悖论", "en": "Paradoxes" },
+    { "zh": "时间旅行", "en": "Time Travel" },
+    { "zh": "哲学", "en": "Philosophy" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "closed-timelike-curve",
+      "anchor": "#ch3",
+      "title": { "zh": "闭合类时曲线：绕回自己过去的路", "en": "Closed timelike curves: paths into your own past" },
+      "desc": { "zh": "每一步都比光慢，绕一圈却回到出发以前。哥德尔的宇宙、长柱、宇宙弦和虫洞里都有，各要一种没人见过的东西。", "en": "Slower than light at every step, yet a full lap ends before it began. Found in Gödel’s universe, cylinders, cosmic strings and wormholes, each needing something never seen." },
+      "aliases": { "zh": ["闭合类时曲线", "哥德尔宇宙", "蒂普勒圆柱", "虫洞时间机器"], "en": ["closed timelike curve", "CTC", "Gödel universe", "Tipler cylinder", "wormhole time machine"] },
+      "relatedPages": ["relativity", "how-gravity-bends-time", "what-is-a-black-hole"]
+    },
+    {
+      "id": "chronology-protection",
+      "anchor": "#ch5",
+      "title": { "zh": "时序保护猜想", "en": "The chronology protection conjecture" },
+      "desc": { "zh": "霍金 1992 年猜想物理定律不允许时间机器出现。有一部分是定理，关键的一步没有证明。", "en": "Hawking’s conjecture of 1992 that the laws of physics stop time machines from forming. Part is a theorem; the decisive step is unproved." },
+      "aliases": { "zh": ["时序保护", "霍金的时间旅行者派对", "为什么没见过未来来的人"], "en": ["chronology protection", "Hawking's time traveller party", "why haven't we met time travellers"] },
+      "relatedPages": ["how-gravity-bends-time", "where-is-everybody"]
+    },
+    {
+      "id": "grandfather-paradox",
+      "anchor": "#ch6",
+      "title": { "zh": "祖父悖论", "en": "The grandfather paradox" },
+      "desc": { "zh": "矛盾来自“回去了并且成功了”，不来自“回去了”。刘易斯：他“能”又“不能”，因为两句话算进的事实不同。", "en": "The contradiction comes from going back and succeeding, not from going back. Lewis: Tim can and can’t, because the two claims count different facts." },
+      "aliases": { "zh": ["外祖母悖论", "祖父悖论怎么破解", "回到过去杀死祖父"], "en": ["grandfather paradox explained", "killing your grandfather", "can you change the past"] },
+      "relatedPages": ["why-achilles-catches-the-tortoise"]
+    },
+    {
+      "id": "self-consistent-history",
+      "anchor": "#ch7",
+      "title": { "zh": "自洽的历史与不动点", "en": "Self-consistent histories and fixed points" },
+      "desc": { "zh": "结果随起因连续变化，就总有一段和自己对得上的历史；常常不止一段，规律不说是哪一段。", "en": "If the outcome depends continuously on the cause, some history agrees with itself. Often several do, and the laws don’t say which." },
+      "aliases": { "zh": ["自洽性原理", "诺维科夫自洽性原则"], "en": ["self-consistency principle", "Novikov self-consistency principle"] },
+      "relatedPages": ["limits-epsilon"]
+    },
+    {
+      "id": "deutsch-time-loop",
+      "anchor": "#ch8",
+      "title": { "zh": "多伊奇的规则：平行世界里的时间回路", "en": "Deutsch’s rule: time loops with parallel worlds" },
+      "desc": { "zh": "问“多大比例的世界里有人来”，祖父开关就有解，正好一半。代价是没有人回到自己的世界。", "en": "Ask in what share of worlds someone arrives, and the grandfather switch has an answer: one half. The price is that nobody returns to their own world." },
+      "aliases": { "zh": ["平行宇宙时间旅行", "多伊奇时间旅行"], "en": ["parallel worlds time travel", "Deutsch CTC"] },
+      "relatedPages": ["what-entanglement-is", "what-quantum-computers-do"]
+    },
+    {
+      "id": "bootstrap-paradox",
+      "anchor": "#ch10",
+      "title": { "zh": "没有作者的书：信息悖论", "en": "The bootstrap paradox" },
+      "desc": { "zh": "一本书在圈里传来传去，没有人写过它。每一环有原因，整个圈没有；奇怪，但不矛盾。", "en": "A book goes round a loop and nobody wrote it. Every link has a cause and the loop has none: strange, but no contradiction." },
+      "aliases": { "zh": ["信息悖论 时间旅行", "因果循环"], "en": ["bootstrap paradox", "causal loop", "ontological paradox"] },
+      "relatedPages": ["what-computers-cannot-compute"]
+    },
+    {
+      "id": "time-travel-frontier",
+      "anchor": "#ch11",
+      "title": { "zh": "时间旅行的前沿（2026）", "en": "The time travel frontier (2026)" },
+      "desc": { "zh": "截至 2026 年 12 月：时序是否受保护要等量子引力；不用负能量的新解还是预印本；圈里的记忆会被抹掉。", "en": "As of December 2026: chronology protection waits for quantum gravity, new solutions without negative energy are preprints, and memories in a loop are wiped." },
+      "aliases": { "zh": ["时间旅行最新研究"], "en": ["latest time travel research"] },
+      "relatedPages": ["how-gravity-bends-time"]
+    }
+  ]
+}

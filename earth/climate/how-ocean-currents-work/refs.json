@@ -33,6 +33,11 @@
    "anchor": null
   },
   {
+   "from": "ch5.p3",
+   "to": "how-carbon-dating-works",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch5.p4",
    "to": "carbon-cycle",
    "anchor": null
@@ -61,6 +66,11 @@
    "from": "ch8.p7",
    "to": "how-weather-is-forecast",
    "anchor": "ch5"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "what-causes-ice-ages",
+   "anchor": "ch7"
   },
   {
    "from": "ch11.q1",
@@ -114,6 +124,15 @@
    ]
   },
   {
+   "from": "how-hurricanes-form",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "how-weather-is-forecast",
    "links": [
     {
@@ -127,11 +146,33 @@
    ]
   },
   {
+   "from": "what-causes-ice-ages",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch9"
+    },
+    {
+     "from": "ch7",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "why-the-planet-warms",
    "links": [
     {
      "from": "ch7",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-carbon-dating-works",
+   "links": [
+    {
+     "from": "ch7",
+     "to": null
     }
    ]
   },

@@ -53,7 +53,7 @@ s1step: "STEP 1 · "
 s1k: DISPLACED WATER
 :::
 
-This step answers: how is the buoyant force related to displaced water? You push a wooden block (40 cm³, density 0.6) into the water bit by bit: the more of it is under water, the more water it displaces, the higher the water level rises, and buoyant force = weight of the displaced water (1 cm³ of water weighs 1 gf). On the right the x-axis is the fraction submerged and the y-axis is the buoyant force; the flat line is the block’s own weight, 24 gf, and where they cross is where it floats by itself. {#s1e .explain}
+This step answers: how is the buoyant force related to displaced water? You push a wooden block (40 cm³, density 0.6) into the water bit by bit: the more of it is under water, the more water it displaces, the higher the water level rises, and buoyant force = weight of the displaced water (1 cm³ of water weighs 1 gf). On the right the x-axis is the fraction submerged and the y-axis is the buoyant force; the flat line is the block’s own weight, 24 gf, and where they cross is where it floats by itself. For how much deeper a ship sits when she is loaded, see [[why-ships-float#ch2|Why Do Ships Float?, chapter 2]]. {#s1e .explain}
 
 ::: html step1-2
 s1cv: Left: water level as the block is pushed in; right: buoyant force against fraction submerged

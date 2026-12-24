@@ -33,6 +33,11 @@
    "anchor": "step0"
   },
   {
+   "from": "ch3.limit",
+   "to": "how-radar-works",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch4.p1",
    "to": "doppler-effect",
    "anchor": "step2"
@@ -41,6 +46,11 @@
    "from": "ch4.p4",
    "to": "sampling",
    "anchor": "step3"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "why-things-keep-spinning",
+   "anchor": "ch7"
   },
   {
    "from": "ch5.p3",
@@ -75,6 +85,33 @@
  ],
  "backlinks": [
   {
+   "from": "how-lightning-forms",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-the-pyramids-were-built",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-things-keep-spinning",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "doppler-effect",
    "links": [
     {
@@ -98,6 +135,15 @@
     {
      "from": "ch8",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-radar-works",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch3"
     }
    ]
   }

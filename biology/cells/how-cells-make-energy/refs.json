@@ -1,0 +1,188 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-cells-make-energy",
+ "refs": [
+  {
+   "from": "ch1.p1",
+   "to": "blood-circulation",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p1",
+   "to": "cell-structure",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch1.p5",
+   "to": "photosynthesis",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p5",
+   "to": "photosynthesis",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "how-an-engine-moves-a-car",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "carnot-cycle",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "enzymes",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch2.p5",
+   "to": "which-way-reactions-go",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "why-weight-is-hard-to-lose",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "membrane-transport",
+   "anchor": "step10"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "membrane-transport",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "why-atoms-stick-together",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "how-bread-rises",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "what-exercise-changes",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch9.p6",
+   "to": "body-in-balance",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "why-weight-is-hard-to-lose",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch10.n1",
+   "to": "how-bacteria-beat-antibiotics",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch11.m4",
+   "to": "what-exercise-changes",
+   "anchor": "ch4"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "cell-structure",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "membrane-transport",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "photosynthesis",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "which-way-reactions-go",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-bread-rises",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "what-exercise-changes",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "blood-circulation",
+  "enzymes",
+  "why-atoms-stick-together",
+  "how-bacteria-beat-antibiotics"
+ ],
+ "bindings": [
+  "ch2.std",
+  "ch2.cell",
+  "ch2.mult",
+  "ch2.restLo",
+  "ch2.restHi",
+  "ch2.dayLo",
+  "ch2.dayHi",
+  "ch2.wLo",
+  "ch2.wHi",
+  "ch5.ph",
+  "ch5.got",
+  "ch5.each",
+  "ch6.h8",
+  "ch6.h14",
+  "ch6.all",
+  "ch7.full",
+  "ch7.cheap",
+  "ch7.leak",
+  "ch7.effStd",
+  "ch7.effCell",
+  "ch9.sugar",
+  "ch9.fat",
+  "ch9.alc",
+  "ch9.eS",
+  "ch9.eF",
+  "ch9.eA",
+  "ch9.ratio",
+  "ch9.ox"
+ ]
+}

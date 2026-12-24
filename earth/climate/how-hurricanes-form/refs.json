@@ -1,0 +1,150 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-hurricanes-form",
+ "refs": [
+  {
+   "from": "ch2.i2",
+   "to": "how-lightning-forms",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "how-a-heat-pump-moves-heat",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "how-weather-is-forecast",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "atmospheric-circulation",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "how-weather-is-forecast",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "carnot-cycle",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "how-ocean-currents-work",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "how-weather-is-forecast",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "what-causes-tides",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch10.p2",
+   "to": "why-the-planet-warms",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch10.p2",
+   "to": "why-the-planet-warms",
+   "anchor": null
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "what-causes-tides",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "atmospheric-circulation",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-lightning-forms",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-weather-is-forecast",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch8"
+    },
+    {
+     "from": "ch7",
+     "to": "ch2"
+    },
+    {
+     "from": "ch7",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-the-planet-warms",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "how-radar-works",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch9"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "water-cycle",
+  "carnot-cycle",
+  "how-ocean-currents-work"
+ ],
+ "bindings": [
+  "ch1.k",
+  "ch1.ten",
+  "ch4.free",
+  "ch4.drag",
+  "ch4.five",
+  "ch6.V28",
+  "ch6.V86",
+  "ch6.p28",
+  "ch6.V24",
+  "ch6.p24",
+  "ch7.cool",
+  "ch7.drink",
+  "ch8.r24",
+  "ch8.r72",
+  "ch8.r120",
+  "ch9.d100",
+  "ch9.d20",
+  "ch9.d10"
+ ]
+}

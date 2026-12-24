@@ -1,0 +1,23 @@
+<figure class="lab" id="lab10">
+  <h3 data-i18n="ch10.model.title"></h3>
+  <p class="how" data-i18n="ch10.model.how"></p>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch10.ctl.k"></span><input type="range" id="c10K" min="50" max="95" step="1" value="90"><output id="c10Ko" for="c10K"></output></label>
+    <span class="seg" role="radiogroup" data-i18n-aria="ch10.ctl.f"><span class="lbl" data-i18n="ch10.ctl.f"></span>
+      <label><input type="radio" name="c10f" value="coal" checked><span data-i18n="ch10.opt.coal"></span></label>
+      <label><input type="radio" name="c10f" value="gas"><span data-i18n="ch10.opt.gas"></span></label>
+      <label><input type="radio" name="c10f" value="none"><span data-i18n="ch10.opt.none"></span></label>
+    </span>
+    <label class="rng"><span data-i18n="ch10.ctl.c"></span><input type="range" id="c10C" min="0" max="90" step="5" value="0"><output id="c10Co" for="c10C"></output></label>
+  </div>
+  <figure class="shot"><canvas class="cv short" id="c10Cv" role="img" data-i18n-aria="ch10.cv.aaria"></canvas><figcaption data-i18n="ch10.cv.a"></figcaption></figure>
+  <div class="read">
+    <div><span data-i18n="ch10.read.stone"></span><b id="c10S" class="r"></b></div>
+    <div><span data-i18n="ch10.read.fire"></span><b id="c10F" class="g"></b></div>
+    <div><span data-i18n="ch10.read.caught"></span><b id="c10X" class="n"></b></div>
+    <div><span data-i18n="ch10.read.out"></span><b id="c10O" class=""></b></div>
+  </div>
+  <p class="say" id="c10Say" aria-live="polite"></p>
+  <p class="lim" data-i18n="ch10.model.limit"></p>
+  <p class="lim not" data-i18n="lab.not"></p>
+</figure>

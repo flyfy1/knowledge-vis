@@ -1,0 +1,19 @@
+<figure class="lab" id="lab6">
+  <h3 data-i18n="ch6.model.title"></h3>
+  <p class="how" data-i18n="ch6.model.how"></p>
+  <div class="seg" role="radiogroup" data-i18n-aria="ch6.mode.lbl"><span class="lbl" data-i18n="ch6.mode.lbl"></span><label><input type="radio" name="c6m" value="single" checked><span data-i18n="ch6.mode.single"></span></label><label><input type="radio" name="c6m" value="order"><span data-i18n="ch6.mode.order"></span></label><label><input type="radio" name="c6m" value="rings"><span data-i18n="ch6.mode.rings"></span></label></div>
+  <div class="seg" role="radiogroup" data-i18n-aria="ch6.era.lbl"><span class="lbl" data-i18n="ch6.era.lbl"></span><label><input type="radio" name="c6e" value="shang" checked><span data-i18n="ch6.era.shang"></span></label><label><input type="radio" name="c6e" value="flat"><span data-i18n="ch6.era.flat"></span></label></div>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch6.ctl.k"></span><input type="range" id="c6K" min="2" max="8" step="1" value="5"><output id="c6Ko" for="c6K"></output></label>
+    <label class="rng"><span data-i18n="ch6.ctl.gap"></span><input type="range" id="c6G" min="5" max="60" step="5" value="25"><output id="c6Go" for="c6G"></output></label>
+    <label class="rng"><span data-i18n="ch6.ctl.s"></span><input type="range" id="c6S" min="15" max="60" step="1" value="30"><output id="c6So" for="c6S"></output></label>
+  </div>
+  <div class="btns"><button type="button" class="btn" id="c6New" data-i18n="ch6.btn.again"></button></div>
+  <canvas class="cv map" id="c6Cv" role="img" data-i18n-aria="ch6.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch6.read.alone"></span><b id="c6A" class="c"></b></div>
+    <div><span data-i18n="ch6.read.now"></span><b id="c6W" class="g"></b></div>
+    <div><span data-i18n="ch6.read.hit"></span><b id="c6H" class="n"></b></div>
+  </div>
+  <p class="say" id="c6Say" aria-live="polite"></p>
+</figure>

@@ -8,6 +8,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "s5e2",
+   "to": "how-buildings-survive-earthquakes",
+   "anchor": "ch3"
+  },
+  {
    "from": "a3",
    "to": "laplace",
    "anchor": "step2"
@@ -35,6 +40,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-instruments-make-sound",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step5"
+    }
+   ]
+  },
+  {
    "from": "why-notes-sound-good-together",
    "links": [
     {
@@ -55,6 +69,19 @@
   {
    "from": "how-pcie-works",
    "links": [
+    {
+     "from": "ch8",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-buildings-survive-earthquakes",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step5"
+    },
     {
      "from": "ch8",
      "to": null
@@ -111,6 +138,15 @@
     {
      "from": "step5",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-radar-works",
+   "links": [
+    {
+     "from": "ch4",
+     "to": null
     }
    ]
   },

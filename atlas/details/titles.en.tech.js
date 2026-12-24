@@ -7,6 +7,7 @@ Inertia and grid frequency
 Evaporation absorbs heat, condensation releases it: refrigerants and boiling point
 The Otto cycle and compression ratio
 Photoplethysmography: counting heartbeats with light
+QR finder patterns: the 1:1:3:1:1 squares
 Traps and sewer slopes
 Spreading codes and correlation
 X-ray attenuation: why bone shows up white
@@ -17,6 +18,7 @@ CT: rebuilding a slice from projections (Radon transform and filtered back-proje
 Torque, power and the gearbox
 Governor droop and automatic generation control
 Motion artefacts and cadence lock
+Straightening a tilted QR code: the homography
 Satellite geometry and error magnification
 Stokes settling: smaller sinks far more slowly
 The vapour-compression cycle: compress, condense, throttle, evaporate
@@ -29,6 +31,7 @@ Ionospheric delay and dual-frequency correction
 Following the load curve
 How an electric motor makes torque
 Removing nitrogen and phosphorus: eutrophication
+How text becomes a QR code
 Ultrasound: echo timing, acoustic impedance and Doppler
 Adaptive filters and LMS
 Capacitive touch and interpolation
@@ -38,12 +41,14 @@ Why transmission uses high voltage
 MRI: precession, T1/T2 and k-space
 Multipath and urban canyons
 Pulse oximetry: two colours of light, and the evidence on skin tone
+QR code error correction levels L, M, Q and H
 Chlorine residual: why tap water smells
 The oxygen sag and biochemical oxygen demand
 How much heat a house loses: UA, degree days and the heating bill
 Carrier phase and centimetre positioning
 Why calories on a watch are far off
 Passive isolation, and why voices still get through
+QR code masking and penalty scores
 Radiation dose: millisieverts, background and common scans
 Regenerative braking and motorway drag
 Septic tanks and safe sanitation
@@ -54,6 +59,7 @@ Indoor positioning and combined clues
 The medical imaging frontier: photon-counting CT, total-body PET, portable and ultra-high-field MRI
 Metamerism: how a screen fools the eye
 Leaking mains and water hammer
+QR code scams and checking the address
 The refrigerant bill: ozone and global warming potential
 Three-phase power
 Transparency mode
@@ -67,6 +73,7 @@ The heat pump frontier: houses as batteries, cold-climate field data, industrial
 The noise-cancelling frontier: hear earlier, fit each wearer, choose what to remove
 Compression: store only the surprise
 The satellite navigation frontier (2026)
+The frontier of two-dimensional codes (2026)
 The frontier of wastewater (2026)
 Wearable health monitoring: open questions (2026)
 Grid storage and round-trip efficiency

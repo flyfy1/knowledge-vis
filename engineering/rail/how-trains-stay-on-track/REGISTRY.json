@@ -1,0 +1,251 @@
+{
+  "slug": "how-trains-stay-on-track",
+  "path": "engineering/rail/how-trains-stay-on-track/",
+  "category": "engineering",
+  "subtopic": "rail",
+  "stage": "senior",
+  "title": {
+    "zh": "火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮",
+    "en": "How Do Trains Stay on the Track? Wheels, Curves, Rails and Maglev"
+  },
+  "desc": {
+    "zh": "火车不是靠轮缘卡在铁轨上的。车轮有一点斜，两个轮子固定在一根轴上，偏了会自己滚回来。这篇讲清火车怎么转弯、为什么会晃、什么情况会脱轨、铁轨为什么有缝隙、下面为什么铺石子，以及磁悬浮的原理。",
+    "en": "Train wheels are slightly cone-shaped, so they steer themselves. How trains turn, why they sway or derail, why tracks have gaps and rocks, and how maglev works."
+  },
+  "tags": [
+    {
+      "zh": "铁路",
+      "en": "Railways"
+    },
+    {
+      "zh": "高铁",
+      "en": "High-speed Rail"
+    },
+    {
+      "zh": "磁悬浮",
+      "en": "Maglev"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "conical-wheelset-steering",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "锥形轮对与自动导向",
+        "en": "Coned wheelsets and self-steering"
+      },
+      "desc": {
+        "zh": "两个内侧粗、外侧细的轮子固定在一根轴上，偏向哪边，哪边就滚得更远，于是自己拐回中间，也能走过缓弯。",
+        "en": "Two wheels, wider on the inside, are fixed to one axle. Whichever side the axle drifts to rolls farther, so it steers back to the middle and round gentle curves."
+      },
+      "aliases": {
+        "zh": [
+          "火车怎么转弯",
+          "火车轮子为什么是斜的",
+          "火车没有差速器",
+          "轮缘",
+          "轮对"
+        ],
+        "en": [
+          "how do trains turn",
+          "why are train wheels conical",
+          "wheelset",
+          "wheel flange",
+          "train wheels differential"
+        ]
+      },
+      "relatedPages": [
+        "projectile-circular",
+        "how-an-engine-moves-a-car"
+      ]
+    },
+    {
+      "id": "hunting-oscillation",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "蛇行与临界速度",
+        "en": "Hunting oscillation and critical speed"
+      },
+      "desc": {
+        "zh": "让车轴回中的斜面也让它左右晃。低于临界速度，晃动自己消失；高于它，晃动靠前进的能量越变越大。",
+        "en": "The taper that centres an axle also makes it sway. Below a critical speed the sway dies out; above it the sway feeds on the train's own motion and grows."
+      },
+      "aliases": {
+        "zh": [
+          "蛇行运动",
+          "火车为什么会左右晃",
+          "蛇行失稳",
+          "蠕滑力"
+        ],
+        "en": [
+          "hunting oscillation of trains",
+          "why do trains sway",
+          "critical speed of a train",
+          "Klingel formula",
+          "creep force"
+        ]
+      },
+      "relatedPages": [
+        "resonance",
+        "why-bridges-stand",
+        "eigenvectors",
+        "inverted-pendulum"
+      ]
+    },
+    {
+      "id": "flange-climb-derailment",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "脱轨与纳达尔界线",
+        "en": "Derailment and Nadal's limit"
+      },
+      "desc": {
+        "zh": "轮缘爬上钢轨、车轮被抬起、钢轨断裂和超速翻倒是不同的脱轨方式；轮缘会不会开始爬，看它有多陡、接触面有多涩。",
+        "en": "A flange climbing the rail, a lifted wheel, a broken rail and overturning at speed are different ways to derail. Whether a flange starts to climb depends on its angle and on friction."
+      },
+      "aliases": {
+        "zh": [
+          "火车脱轨的原因",
+          "轮缘爬轨",
+          "纳达尔公式",
+          "脱轨系数"
+        ],
+        "en": [
+          "why do trains derail",
+          "what causes train derailments",
+          "Nadal formula",
+          "wheel climb derailment",
+          "L/V ratio"
+        ]
+      },
+      "relatedPages": [
+        "why-bridges-stand"
+      ]
+    },
+    {
+      "id": "continuous-welded-rail",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "无缝线路",
+        "en": "Continuous welded rail"
+      },
+      "desc": {
+        "zh": "钢轨焊成一整根、牢牢压住，热胀变成钢轨里的压力；石子和扣件拦住它，防止被压弯。",
+        "en": "Rails are welded into one length and held down, so heat turns into force inside the steel. Fastenings and ballast keep the rail from buckling."
+      },
+      "aliases": {
+        "zh": [
+          "铁轨为什么有缝隙",
+          "高铁铁轨为什么没有缝",
+          "无缝钢轨",
+          "胀轨跑道"
+        ],
+        "en": [
+          "why do train tracks have gaps",
+          "sun kink",
+          "rail buckling",
+          "welded rail"
+        ]
+      },
+      "relatedPages": [
+        "materials-science",
+        "why-bridges-stand"
+      ]
+    },
+    {
+      "id": "track-ballast",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "道砟与无砟轨道",
+        "en": "Track ballast and slab track"
+      },
+      "desc": {
+        "zh": "铁轨下面的碎石把重量摊开、拦住轨道、让水流走，还方便重新垫平；很多高铁改用混凝土板。",
+        "en": "The crushed stone under a railway spreads the load, holds the track still, drains water and lets the track be levelled again. Many high-speed lines use a concrete slab instead."
+      },
+      "aliases": {
+        "zh": [
+          "铁轨下面为什么铺石子",
+          "道砟",
+          "铁路碎石",
+          "无砟轨道"
+        ],
+        "en": [
+          "why are there rocks on train tracks",
+          "track ballast",
+          "railway ballast",
+          "ballast stones",
+          "slab track"
+        ]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "magnetic-levitation",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "磁悬浮",
+        "en": "Magnetic levitation"
+      },
+      "desc": {
+        "zh": "电磁铁往上吸，天生不稳定，要时刻调节电流；超导磁铁经过线圈感应出电流，自己就能托住车，但要先跑起来。",
+        "en": "Electromagnets that pull up are unstable and need constant control. Superconducting magnets moving past coils induce currents that hold the train up by themselves, once it is moving."
+      },
+      "aliases": {
+        "zh": [
+          "磁浮",
+          "磁悬浮列车原理",
+          "磁悬浮列车怎么浮起来",
+          "超导磁悬浮",
+          "直线电动机"
+        ],
+        "en": [
+          "maglev",
+          "how do maglev trains work",
+          "maglev train",
+          "electromagnetic suspension",
+          "electrodynamic suspension",
+          "linear motor"
+        ]
+      },
+      "relatedPages": [
+        "electromagnetic-induction",
+        "magnets",
+        "inverted-pendulum"
+      ]
+    },
+    {
+      "id": "rail-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "最快的列车（2026）",
+        "en": "The fastest trains (2026)"
+      },
+      "desc": {
+        "zh": "截至 2026 年 12 月，每天载客的轮轨列车最高时速 350 公里，CR450 完成定型，载人磁悬浮的纪录仍是 603 公里。",
+        "en": "As of December 2026, wheeled trains carry passengers daily at up to 350 km/h, the CR450 design has been finalised, and the record for a maglev with people aboard is still 603 km/h."
+      },
+      "aliases": {
+        "zh": [
+          "世界上最快的火车",
+          "CR450",
+          "中央新干线",
+          "高铁最高时速"
+        ],
+        "en": [
+          "fastest train in the world",
+          "CR450 train",
+          "Chuo Shinkansen",
+          "maglev speed record"
+        ]
+      },
+      "relatedPages": [
+        "how-fluids-flow"
+      ]
+    }
+  ]
+}

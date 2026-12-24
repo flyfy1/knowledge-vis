@@ -8,6 +8,11 @@
    "anchor": "step0"
   },
   {
+   "from": "ch3.limit",
+   "to": "how-poems-keep-time",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch5.p3",
    "to": "number-combinatorics",
    "anchor": "step1"
@@ -51,15 +56,50 @@
    "from": "ch10.p9",
    "to": "why-notes-sound-good-together",
    "anchor": "ch9"
+  },
+  {
+   "from": "ch10.limit",
+   "to": "how-instruments-make-sound",
+   "anchor": "ch8"
   }
  ],
  "backlinks": [
+  {
+   "from": "how-instruments-make-sound",
+   "links": [
+    {
+     "from": "ch8",
+     "to": null
+    }
+   ]
+  },
   {
    "from": "why-notes-sound-good-together",
    "links": [
     {
      "from": "ch2",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-poems-keep-time",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch3"
+    },
+    {
+     "from": "ch1",
+     "to": "ch1"
+    },
+    {
+     "from": "ch2",
+     "to": "ch10"
+    },
+    {
+     "from": "ch9",
+     "to": "ch2"
     }
    ]
   },

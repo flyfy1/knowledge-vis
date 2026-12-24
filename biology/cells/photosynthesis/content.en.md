@@ -111,7 +111,7 @@ s2readout: Making {m} g of glucose uses {co2} g of CO₂ and {w} g of water and 
 
 Step 3 · Light {#s3k .step-kicker i18n=text}
 
-The question here: how exactly does sugar-making speed depend on light? We use a simplified model. At the CO₂ level of ordinary air (about 420 ppm, meaning 420 parts in every million parts of air), the sugar-making rate (the **gross photosynthesis rate**) first rises in proportion to light, then stops rising once the CO₂ supply cannot keep up; this is called **light saturation**. Meanwhile the leaf cells are always carrying out **respiration**: they burn part of their sugar for energy, day and night. What the leaf actually banks is the **net photosynthesis rate** = gross rate − respiration. Rates are in illustrative units, for comparison only. {#s3e .explain}
+The question here: how exactly does sugar-making speed depend on light? We use a simplified model. At the CO₂ level of ordinary air (about 420 ppm, meaning 420 parts in every million parts of air), the sugar-making rate (the **gross photosynthesis rate**) first rises in proportion to light, then stops rising once the CO₂ supply cannot keep up; this is called **light saturation**. Meanwhile the leaf cells are always carrying out **respiration**: they burn part of their sugar for energy, day and night. What the leaf actually banks is the **net photosynthesis rate** = gross rate − respiration. Rates are in illustrative units, for comparison only. For how respiration turns sugar into ATP, see [[how-cells-make-energy#ch1|Cellular Respiration Explained, chapter 1]]. {#s3e .explain}
 
 ::: html step3-1
 c3a: Photosynthesis rate against light intensity

@@ -1,0 +1,35 @@
+{
+  "slug": "is-time-travel-possible",
+  "kind": "essay",
+  "category": "physics",
+  "subtopic": "modern",
+  "stage": "senior",
+  "status": "live",
+  "path": "physics/modern/is-time-travel-possible/",
+  "tags": [
+    { "zh": "悖论", "en": "Paradoxes" },
+    { "zh": "时间旅行", "en": "Time Travel" },
+    { "zh": "哲学", "en": "Philosophy" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-24",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；实验数字、方程的解、历史和前沿在 2026-12-24 打开来源核对，只读了摘要的和二手的在文中或文末注明。页面里的模型由代码计算，用独立的算法和已发表的数检验。没有经过真人专家审阅。",
+    "en": "Written by Claude Code (claude-opus-5-6). Measurements, solutions, history and recent results were checked against opened sources on 2026-12-24; the text or the source list marks what was read only as an abstract or second-hand. The models are computed on the page and tested by independent calculation and published figures. No human expert has reviewed it."
+  },
+  "dynamicKeys": {
+    "u": ["pct", "yr", "ly", "year", "sec"],
+    "ch3.say": ["fast", "stay", "future", "turn", "past"],
+    "ch4.say": ["no", "even", "start", "on", "limit"],
+    "ch7.say": ["hit", "off", "one", "many", "none"],
+    "ch7.read": ["out", "in"],
+    "ch7.b.say": ["clash", "clash0", "pass", "miss"],
+    "ch7.b.cv": ["young", "old", "naive"],
+    "ch8.say": ["one0", "one1", "off", "same", "miss", "sieve", "none"],
+    "ch8.cv": ["hit", "miss", "none", "ok", "bad", "zero", "arr", "dep"]
+  }
+}

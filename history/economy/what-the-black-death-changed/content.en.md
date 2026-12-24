@@ -248,7 +248,7 @@ Two kinds of evidence help fill them. One is comparison town by town. Across the
 
 England has the fullest records and a narrower quarrel. Broadberry and colleagues put its population at 4.81 million in 1348 and 2.60 million in 1351, a fall of {=ch4.eng}%. "A third to a half" is the usual phrase, and Benedictow and others go higher, to between 45 and 65%.
 
-So the answer is this. About three to six in ten Europeans died. On a population of about 80 million before the plague, that is roughly 24 to 50 million. Where records survive in western and southern Europe, 40 or 50% is common. For eastern Europe, the Middle East and Asia, Jedwab and colleagues judge that the evidence does not yet support a reliable total. Judging the whole from the records that happened to survive is a form of [[numbers-lie#c3|survivorship bias]]. {.take}
+So the answer is this. About three to six in ten Europeans died. On a population of about 80 million before the plague, that is roughly 24 to 50 million. Where records survive in western and southern Europe, 40 or 50% is common. For eastern Europe, the Middle East and Asia, Jedwab and colleagues judge that the evidence does not yet support a reliable total. Judging the whole from the records that happened to survive is a form of [[numbers-lie#c3|survivorship bias]]. The deaths in the Americas after 1492 also have to be worked back from patchy records; see [[what-the-columbian-exchange-changed#ch4|What Was the Columbian Exchange?, chapter 4]]. {.take}
 
 ## How Did the Black Death End? {#ch5}
 

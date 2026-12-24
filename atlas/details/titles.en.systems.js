@@ -4,38 +4,86 @@
 The energy pyramid and trophic levels
 Conservation of mechanical energy
 Activation energy and the Arrhenius law
+Bicycle self-stability
+Cement hydration: concrete hardens by reaction, not by drying
+Coned wheelsets and self-steering
+Displacement, draught and the load line
 DNA replication, transcription and translation
+Earthquake response spectrum: the force on every building period
+Elevator counterweight: the motor lifts only the difference
 Enzymes: biological catalysts
 Gravity and orbits
 Two accounts of lift: pressure difference and downward momentum
 PID control · present, past and trend
+Pulse ranging: time the echo, get the distance
 The rocket equation and delta-v
 Slicing and the toolpath
 Equilibrium at the joints: which truss members pull and which push
 Second-order step response · damping ratio and natural frequency
 Bending moment, second moment of area and the I-beam
 Circulation and the Kutta condition: why the top is faster
+Ductility: why codes allow damage but not collapse
+Hunting oscillation and critical speed
 Layer bonding: chains cross the boundary
+Metacentre and metacentric height
+The radar equation and the fourth-power law
 Rocket staging
+Steering trail and fork angle
+The traction sheave and the capstan equation
+The water–cement ratio: spare water turns into pores
+Curing concrete: why it is kept wet
+Countersteering
 Euler buckling: slender struts bend before they crush
+Derailment and Nadal's limit
 Gravity turn and ascent losses
+Overspeed governor and safety gear: what stops a falling elevator
 Printed parts are weaker across layers
+Swept pulses, pulse compression and FMCW
+Righting arm curve and angle of loll
+The soft storey: when all the sway gathers in one floor
 Angle of attack and stall
 Arches, cables and cable-stays: shapes in pure compression or pure tension
+Bicycle gears
+Continuous welded rail
+Free surface effect
+How tall can an elevator be? A rope must hold itself first
 Lift-to-drag ratio, two kinds of drag and glide ratio
+Far or fast: the Doppler dilemma
+Reinforced concrete: concrete takes the squeeze, steel the pull
+Soil liquefaction and soft ground: when the ground fails first
 Nozzles and specific impulse
 Cooling shrinkage and warping
+Base isolation: a building on soft bearings
+Carbonation and rusting steel: how rust splits concrete
+Where cycling power goes
+Elevator dispatching: why the wait is so long
 Induced drag, wingtip vortices and aspect ratio
 Melt flow limit
+How weather radar estimates rain, and why the beam climbs
 Re-entry heating and blunt bodies
 Self-weight and the limit on span: the square–cube law applied to bridges
+Track ballast and slab track
+Watertight compartments
+Front brake and pitchover
 The economics of reusable rockets
 The Breguet range equation
+The Taipei 101 damper: strong against wind, limited in earthquakes
+The elevator frontier (December 2026): supertall and ropeless
+Synthetic aperture radar and InSAR: measuring ground movement from space
+Magnetic levitation
+Progressive flooding: how the Titanic sank
 Resin and powder printing
+Roman concrete and lime clasts: can it heal itself?
 Bridge vibration: damping, tuned mass dampers and negative damping
 Open questions in 3D printing
+Open questions about bicycles (2026)
+The frontier of low-carbon cement (December 2026)
+The frontier of earthquake engineering (December 2026): usable right after
 The future of aircraft (2026)
+The radar frontier: phased arrays, new satellites, sensing networks (2026)
+The fastest trains (2026)
 Safety factors, probability of failure and metal fatigue
+Frontier: ship stability in waves
 The spaceflight frontier (2026)
 The bridge frontier (December 2026): record spans, health monitoring and collapse investigations
 Attention mechanism

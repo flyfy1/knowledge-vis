@@ -393,8 +393,9 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../../../health/body/what-sleep-does/\">睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么</a>：<a href=\"../../../health/body/what-sleep-does/#ch3\">该文第 3 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.3": "<a href=\"../../reasoning/how-arguments-work/\">逻辑谬误有哪些：一个论证怎样才算成立</a>：<a href=\"../../reasoning/how-arguments-work/#ch2\">该文第 2 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.4": "<a href=\"../../reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>：<a href=\"../../reasoning/how-science-decides/#ch6\">该文第 6 章</a> → <a href=\"#ch8\">本页第 8 章</a>；<a href=\"../../reasoning/how-science-decides/#ch7\">该文第 7 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
-  "site.bl.5": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">大脑是怎么分工的</a>：<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch7\">该文第 7 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
-  "site.bl.6": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>：<a href=\"../../../psychology/cognition/signal-detection/#step2\">该课第 2 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.5": "<a href=\"../../reasoning/why-achilles-catches-the-tortoise/\">芝诺悖论错在哪里，忒修斯之船还是原来那艘吗</a>：<a href=\"../../reasoning/why-achilles-catches-the-tortoise/#ch7\">该文第 7 章</a> → <a href=\"#ch9\">本页第 9 章</a>；<a href=\"../../reasoning/why-achilles-catches-the-tortoise/#ch9\">该文第 9 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.6": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">大脑是怎么分工的</a>：<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch7\">该文第 7 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.7": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>：<a href=\"../../../psychology/cognition/signal-detection/#step2\">该课第 2 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>"
 };

@@ -48,6 +48,11 @@
    "anchor": "ch9"
   },
   {
+   "from": "ch5.limit",
+   "to": "how-the-pyramids-were-built",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch6.p3",
    "to": "random-walks",
    "anchor": "ch5"
@@ -75,6 +80,19 @@
     {
      "from": "ch5",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-the-pyramids-were-built",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch5"
+    },
+    {
+     "from": "ch7",
+     "to": "ch3"
     }
    ]
   },

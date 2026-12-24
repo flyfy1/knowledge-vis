@@ -1,0 +1,287 @@
+{
+  "slug": "how-instruments-make-sound",
+  "path": "arts/music/how-instruments-make-sound/",
+  "category": "arts",
+  "subtopic": "music",
+  "stage": "senior",
+  "title": {
+    "zh": "乐器发声原理：琴弦、笛子和鼓怎么发出声音",
+    "en": "How Do Instruments Make Sound? Strings, Pipes and Drums"
+  },
+  "desc": {
+    "zh": "琴弦自己几乎不出声，笛子里振动的是空气，普通的鼓皮没有明确音高。从吉他、琵琶、钢琴讲到笛子、单簧管、小号和鼓，说清乐器怎么发声、音色为什么不同。五个可以动手、按了才响的模型，声音都由浏览器现场合成。",
+    "en": "A string alone is almost silent, a flute vibrates only its air, and most drums have no clear pitch. Hear how guitars, pianos, flutes and drums make sound."
+  },
+  "tags": [
+    {
+      "zh": "乐器",
+      "en": "Musical Instruments"
+    },
+    {
+      "zh": "声学",
+      "en": "Acoustics"
+    },
+    {
+      "zh": "音色",
+      "en": "Timbre"
+    },
+    {
+      "zh": "声音合成",
+      "en": "Sound Synthesis"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "instrument-body-radiation",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "琴身怎样把弦的振动变成声音",
+        "en": "How a body turns string vibration into sound"
+      },
+      "desc": {
+        "zh": "琴弦推不动多少空气；它经琴桥带动面板，琴身按自己的共振把有些分音送得多、有些送得少。",
+        "en": "A string moves little air. Through the bridge it drives the top plate, and the body's resonances send some partials out more strongly than others."
+      },
+      "aliases": {
+        "zh": [
+          "吉他发声原理",
+          "琴箱",
+          "共鸣箱",
+          "琴身共振",
+          "吉他为什么有洞",
+          "琵琶发声原理"
+        ],
+        "en": [
+          "how does a guitar make sound",
+          "soundboard",
+          "guitar body resonance",
+          "why do guitars have a hole",
+          "tonewood"
+        ]
+      },
+      "relatedPages": [
+        "resonance",
+        "frequency-response"
+      ]
+    },
+    {
+      "id": "plucked-string-model",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "拨弦与绕圈算法",
+        "en": "Plucked strings and the Karplus–Strong loop"
+      },
+      "desc": {
+        "zh": "拨在哪里，在那一点不动的分音就不响；让一串随机数绕圈并不断取平均，就能合成出拨弦声。",
+        "en": "Partials that stand still at the plucking point stay silent. A list of random numbers sent round and averaged turns into a plucked string."
+      },
+      "aliases": {
+        "zh": [
+          "拨弦合成",
+          "Karplus-Strong 算法"
+        ],
+        "en": [
+          "Karplus-Strong",
+          "plucked string synthesis",
+          "why plucking near the bridge sounds brighter"
+        ]
+      },
+      "relatedPages": [
+        "standing-wave",
+        "why-notes-sound-good-together"
+      ]
+    },
+    {
+      "id": "piano-hammer-action",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "钢琴的发声原理",
+        "en": "How a piano makes sound"
+      },
+      "desc": {
+        "zh": "琴槌离弦几毫米时脱开杠杆，自己飞过去碰一下弦就弹开；弦的振动经琴桥交给音板，由音板推动空气。",
+        "en": "The hammer leaves its levers a few millimetres from the string, strikes and bounces off. The string then drives the soundboard through the bridge, and the soundboard moves the air."
+      },
+      "aliases": {
+        "zh": [
+          "钢琴发声原理",
+          "钢琴怎么发声",
+          "琴槌",
+          "钢琴为什么重弹更亮"
+        ],
+        "en": [
+          "how does a piano work",
+          "how does a piano make sound",
+          "piano hammer",
+          "piano action"
+        ]
+      },
+      "relatedPages": [
+        "why-notes-sound-good-together"
+      ]
+    },
+    {
+      "id": "flute-air-jet",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "笛子的发声原理",
+        "en": "How a flute makes sound"
+      },
+      "desc": {
+        "zh": "气流在吹口边缘一进一出地摆，管里的空气柱决定它摆得多快。",
+        "en": "A stream of breath flips in and out at the edge of the mouth hole, and the air column decides how fast."
+      },
+      "aliases": {
+        "zh": [
+          "笛子的发声原理",
+          "笛子发声原理",
+          "笛膜",
+          "长笛怎么发声"
+        ],
+        "en": [
+          "how does a flute make sound",
+          "dizi membrane",
+          "air jet"
+        ]
+      },
+      "relatedPages": [
+        "standing-wave"
+      ]
+    },
+    {
+      "id": "open-closed-pipe",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "开管与闭管",
+        "en": "Open and closed pipes"
+      },
+      "desc": {
+        "zh": "两头开的管子两趟一个周期，堵一头的要四趟，所以低约一个八度，而且只有单数倍的分音。",
+        "en": "A tube open at both ends repeats after two trips, one closed at an end after four, so it sounds about an octave lower and keeps only odd multiples."
+      },
+      "aliases": {
+        "zh": [
+          "开管闭管",
+          "单簧管为什么比长笛低",
+          "超吹",
+          "管口校正"
+        ],
+        "en": [
+          "open and closed pipes",
+          "why is a clarinet lower than a flute",
+          "overblowing",
+          "end correction"
+        ]
+      },
+      "relatedPages": [
+        "standing-wave"
+      ]
+    },
+    {
+      "id": "drum-membrane-modes",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "鼓皮的振动方式",
+        "en": "How a drumhead vibrates"
+      },
+      "desc": {
+        "zh": "圆皮的分音是 1、1.59、2.14、2.30，凑不成整数倍，所以多数鼓没有明确音高；定音鼓和塔布拉鼓把它们挪到了接近整数倍的位置。",
+        "en": "A round skin's partials stand at 1, 1.59, 2.14 and 2.30, not whole multiples, so most drums have no clear pitch. Timpani and tabla move them close to a whole-number series."
+      },
+      "aliases": {
+        "zh": [
+          "鼓为什么没有音高",
+          "鼓皮振动",
+          "圆膜振动",
+          "定音鼓",
+          "塔布拉鼓"
+        ],
+        "en": [
+          "why drums have no pitch",
+          "circular membrane modes",
+          "drum modes",
+          "timpani pitch",
+          "tabla harmonics"
+        ]
+      },
+      "relatedPages": [
+        "sound-vibration",
+        "why-rhythm-moves-us"
+      ]
+    },
+    {
+      "id": "attack-transient-recognition",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "起音与认出乐器",
+        "en": "The attack and recognising instruments"
+      },
+      "desc": {
+        "zh": "声音开头几十毫秒带着怎样发声的线索；剪掉它更难认，但不等于认不出。",
+        "en": "The first hundredths of a second carry clues to how a sound was made. Cutting them off makes an instrument harder to recognise, not impossible."
+      },
+      "aliases": {
+        "zh": [
+          "起音",
+          "音头",
+          "怎么听出是什么乐器"
+        ],
+        "en": [
+          "attack transient",
+          "onset of a sound",
+          "how to identify instruments by ear"
+        ]
+      },
+      "relatedPages": [
+        "fourier"
+      ]
+    },
+    {
+      "id": "instrument-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "前沿：用算法造乐器",
+        "en": "Frontier: building instruments by algorithm"
+      },
+      "desc": {
+        "zh": "录下来拼、按物理算、从数据里学，三条路各有缺口；2026 年的计算小提琴还只会拨弦。",
+        "en": "Recordings, physics and learning from data each leave a gap; the computational violin of 2026 can still only pluck."
+      },
+      "aliases": {
+        "zh": [
+          "物理建模合成",
+          "虚拟乐器",
+          "计算小提琴"
+        ],
+        "en": [
+          "physical modelling synthesis",
+          "virtual instrument",
+          "computational violin",
+          "DDSP"
+        ]
+      },
+      "relatedPages": []
+    }
+  ],
+  "edges": [
+    "resonance>instrument-body-radiation:foundation",
+    "sound-vibration>instrument-body-radiation:foundation",
+    "instrument-body-radiation>harmonics-and-timbre:connection",
+    "instrument-body-radiation>piano-hammer-action:foundation",
+    "standing-wave>plucked-string-model:foundation",
+    "superposition>plucked-string-model:foundation",
+    "equal-temperament>plucked-string-model:connection",
+    "standing-wave>open-closed-pipe:foundation",
+    "open-closed-pipe>vowel-formants:connection",
+    "standing-wave>drum-membrane-modes:foundation",
+    "harmonics-and-timbre>drum-membrane-modes:connection",
+    "spectrum>attack-transient-recognition:foundation",
+    "harmonics-and-timbre>attack-transient-recognition:foundation",
+    "plucked-string-model>instrument-frontier:foundation",
+    "instrument-body-radiation>instrument-frontier:application"
+  ]
+}

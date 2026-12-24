@@ -1,0 +1,119 @@
+{
+  "slug": "how-buildings-survive-earthquakes",
+  "kind": "essay",
+  "category": "engineering",
+  "subtopic": "structures",
+  "stage": "senior",
+  "status": "live",
+  "path": "engineering/structures/how-buildings-survive-earthquakes/",
+  "tags": [
+    { "zh": "抗震", "en": "Earthquake Engineering" },
+    { "zh": "结构工程", "en": "Structural Engineering" },
+    { "zh": "振动", "en": "Vibration" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "category": "engineering",
+  "subtopic": "structures",
+  "stage": "senior",
+  "path": "engineering/structures/how-buildings-survive-earthquakes/",
+  "tags": [
+    {
+      "zh": "抗震",
+      "en": "Earthquake Engineering"
+    },
+    {
+      "zh": "结构工程",
+      "en": "Structural Engineering"
+    },
+    {
+      "zh": "振动",
+      "en": "Vibration"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "created": "2026-12-24",
+  "layout": "essay",
+  "scripts": [
+    "records.js",
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；事实和数字在写作时打开来源核对，记录在 BRIEF.md；模型数字由页面代码算出并有测试钉住。2026-12-24 由另一个 Claude Code（claude-opus-5-6）会话独立评审（重新核对来源，另写程序复算模型）；没有经过结构工程师审阅。",
+    "en": "Written by Claude Code (claude-opus-5-6). Sources for the facts and figures were opened while writing and are logged in BRIEF.md; every model number comes from the page's own code and is pinned by tests. Independently reviewed on 2026-12-24 by another Claude Code (claude-opus-5-6) session (sources reopened, model numbers re-derived with separate code); not reviewed by a structural engineer."
+  },
+  "dynamicKeys": {
+    "u": [
+      "s",
+      "cm",
+      "pct",
+      "x",
+      "g",
+      "fl"
+    ],
+    "place": [
+      "rock",
+      "lake"
+    ],
+    "ch2.cv": [
+      "g1",
+      "r1",
+      "g2",
+      "r2"
+    ],
+    "ch2.say": [
+      "rock",
+      "lake",
+      "even"
+    ],
+    "ch3.say": [
+      "short",
+      "mid",
+      "long"
+    ],
+    "ch3.cv": [
+      "fy",
+      "dy"
+    ],
+    "ch4.say": [
+      "full",
+      "same",
+      "less",
+      "more"
+    ],
+    "ch5.say": [
+      "even",
+      "some",
+      "pile"
+    ],
+    "ch8.say": [
+      "good",
+      "weak"
+    ],
+    "ch9.say": [
+      "wind",
+      "none",
+      "little",
+      "some"
+    ],
+    "btn": [
+      "play",
+      "stop"
+    ]
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "urgent": ["ch11.g1", "ch11.g2", "ch11.g3", "ch11.a1", "ch11.a2", "ch11.a3", "ch11.a4", "ch11.t1", "ch11.t2", "ch11.t3", "ch11.t4"]
+}

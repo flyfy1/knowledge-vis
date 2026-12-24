@@ -1,7 +1,18 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "cell-structure",
- "refs": [],
+ "refs": [
+  {
+   "from": "s1e",
+   "to": "how-cells-divide",
+   "anchor": "ch3"
+  },
+  {
+   "from": "s2e",
+   "to": "how-cells-make-energy",
+   "anchor": "ch6"
+  }
+ ],
  "backlinks": [
   {
    "from": "blood-circulation",
@@ -27,6 +38,24 @@
     {
      "from": "ch1",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-cells-divide",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-cells-make-energy",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
     }
    ]
   },

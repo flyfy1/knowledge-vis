@@ -1,0 +1,254 @@
+{
+  "slug": "which-shapes-tile-a-floor",
+  "path": "arts/visual/which-shapes-tile-a-floor/",
+  "category": "arts",
+  "subtopic": "visual",
+  "stage": "senior",
+  "title": {
+    "zh": "密铺：哪些图形能铺满地面，为什么只有 17 种花纹",
+    "en": "What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats"
+  },
+  "desc": {
+    "zh": "密铺是什么意思？哪些图形能铺满地面，为什么正五边形不行、任意四边形都行，花纹为什么只有 17 种，还有一块永远铺不出重复的砖。六个可以动手的模型。",
+    "en": "What a tessellation is, with examples: which shapes tile a floor, why there are 17 wallpaper patterns, and the hat, a single tile that never repeats. Six models to try."
+  },
+  "tags": [
+    {
+      "zh": "密铺",
+      "en": "Tessellation"
+    },
+    {
+      "zh": "对称",
+      "en": "Symmetry"
+    },
+    {
+      "zh": "非周期铺砌",
+      "en": "Aperiodic Tiling"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "tessellation-angle-condition",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "密铺与 360° 条件",
+        "en": "Tessellation and the 360° condition"
+      },
+      "desc": {
+        "zh": "不留缝、不重叠地盖满平面；碰头的角合起来必须是 360°，但这还不够。",
+        "en": "Covering the plane without gaps or overlaps; angles at each point make 360°, which is necessary but not sufficient."
+      },
+      "aliases": {
+        "zh": [
+          "密铺图形",
+          "镶嵌图形",
+          "任意四边形都能密铺"
+        ],
+        "en": [
+          "tessellation examples",
+          "tessellation pattern",
+          "shapes that tessellate"
+        ]
+      },
+      "relatedPages": [
+        "polygon-angles",
+        "perimeter-area"
+      ]
+    },
+    {
+      "id": "pentagon-tilings",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "能密铺的五边形：15 个家族",
+        "en": "Pentagons that tile: 15 families"
+      },
+      "desc": {
+        "zh": "凸五边形已知 15 个家族；拉奥 2017 年的计算机证明说没有更多，尚未见期刊发表。",
+        "en": "Fifteen families of convex pentagons tile; Rao's 2017 computer proof says there are no more, still a preprint."
+      },
+      "aliases": {
+        "zh": [
+          "五边形密铺",
+          "正五边形为什么不能密铺",
+          "玛乔丽·赖斯"
+        ],
+        "en": [
+          "pentagon tiling",
+          "pentagonal tiling",
+          "marjorie rice",
+          "cairo tiling"
+        ]
+      },
+      "relatedPages": [
+        "polygon-angles"
+      ]
+    },
+    {
+      "id": "wallpaper-groups",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "17 种墙纸花纹（平面对称群）",
+        "en": "The 17 wallpaper groups"
+      },
+      "desc": {
+        "zh": "按保持花纹不变的动法分类，会重复的平面花纹正好 17 种。",
+        "en": "Sorted by the motions that leave them unchanged, repeating patterns of the plane come in exactly 17 kinds."
+      },
+      "aliases": {
+        "zh": [
+          "墙纸群",
+          "17种平面对称群",
+          "平面晶体群",
+          "阿尔罕布拉宫花纹"
+        ],
+        "en": [
+          "wallpaper group",
+          "17 wallpaper patterns",
+          "plane symmetry groups",
+          "alhambra tessellations"
+        ]
+      },
+      "relatedPages": [
+        "symmetry-rotation",
+        "linear-transform"
+      ]
+    },
+    {
+      "id": "crystallographic-restriction",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "晶体学限制：重复花纹没有五重对称",
+        "en": "The crystallographic restriction"
+      },
+      "desc": {
+        "zh": "会重复的花纹只能有 2、3、4、6 重转动。",
+        "en": "A repeating pattern can only have 2-, 3-, 4- and 6-fold turns."
+      },
+      "aliases": {
+        "zh": [
+          "晶体学限制定理",
+          "为什么晶体没有五重对称"
+        ],
+        "en": [
+          "crystallographic restriction theorem",
+          "why no fivefold symmetry in crystals"
+        ]
+      },
+      "relatedPages": [
+        "symmetry-rotation",
+        "why-atoms-stick-together"
+      ]
+    },
+    {
+      "id": "penrose-tiling-aperiodic",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "彭罗斯密铺",
+        "en": "Penrose tilings"
+      },
+      "desc": {
+        "zh": "两种砖加一条规则，铺满平面却不能重复；准晶（第 8 章）是金属里的同类秩序。",
+        "en": "Two tiles and a rule cover the plane but never repeat; quasicrystals (Chapter 8) show the same order in metal."
+      },
+      "aliases": {
+        "zh": [
+          "彭罗斯密铺",
+          "彭罗斯瓷砖",
+          "彭罗斯镶嵌"
+        ],
+        "en": [
+          "penrose tiling",
+          "penrose tiles"
+        ]
+      },
+      "relatedPages": [
+        "is-the-golden-ratio-real"
+      ]
+    },
+    {
+      "id": "quasicrystals-girih",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "准晶体与伊斯兰几何花纹",
+        "en": "Quasicrystals and girih patterns"
+      },
+      "desc": {
+        "zh": "金属里也有“有序却不重复”的排列；中世纪的工匠是不是也懂这一点，还说不清。",
+        "en": "Order without repetition exists in metal; whether medieval craftsmen had grasped the idea is much less clear."
+      },
+      "aliases": {
+        "zh": [
+          "准晶体",
+          "准晶"
+        ],
+        "en": [
+          "quasicrystal",
+          "girih tiles"
+        ]
+      },
+      "relatedPages": [
+        "why-atoms-stick-together",
+        "is-the-golden-ratio-real"
+      ]
+    },
+    {
+      "id": "aperiodic-monotile",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "“帽子”：一块铺不出重复的砖",
+        "en": "The hat: an aperiodic monotile"
+      },
+      "desc": {
+        "zh": "2023 年证明，2024 年发表：一块十三边的砖能铺满平面，但永远不重复。",
+        "en": "Proved in 2023 and published in 2024: one 13-sided tile covers the plane but never repeats."
+      },
+      "aliases": {
+        "zh": [
+          "爱因斯坦瓷砖",
+          "帽子瓷砖",
+          "非周期单砖",
+          "幽灵瓷砖"
+        ],
+        "en": [
+          "einstein tile",
+          "hat tile",
+          "aperiodic monotile",
+          "spectre tile"
+        ]
+      },
+      "relatedPages": [
+        "is-the-golden-ratio-real"
+      ]
+    },
+    {
+      "id": "tiling-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "前沿：密铺里没有解决的问题（2026 年 12 月）",
+        "en": "Frontier: open tiling questions (December 2026)"
+      },
+      "desc": {
+        "zh": "一组砖能否铺满平面不可判定；只有一种砖时是否如此，还不知道。",
+        "en": "Whether a set of tiles covers the plane is undecidable; for a single tile nobody knows."
+      },
+      "aliases": {
+        "zh": [
+          "密铺问题不可判定",
+          "王氏砖"
+        ],
+        "en": [
+          "wang tiles",
+          "tiling problem undecidable",
+          "heesch number"
+        ]
+      },
+      "relatedPages": [
+        "what-computers-cannot-compute"
+      ]
+    }
+  ]
+}

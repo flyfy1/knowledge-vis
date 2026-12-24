@@ -33,6 +33,16 @@
    "anchor": "step2"
   },
   {
+   "from": "ch4.limit",
+   "to": "how-trains-stay-on-track",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "why-bicycles-stay-upright",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch5.p2",
    "to": "magnetic-force",
    "anchor": "step0"
@@ -80,11 +90,38 @@
  ],
  "backlinks": [
   {
+   "from": "how-cells-make-energy",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "why-batteries-hold-so-little",
    "links": [
     {
      "from": "ch5",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-bicycles-stay-upright",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-trains-stay-on-track",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch4"
     }
    ]
   },
@@ -116,6 +153,15 @@
     {
      "from": "step5",
      "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-things-keep-spinning",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch4"
     }
    ]
   },

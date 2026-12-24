@@ -33,6 +33,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch2.limit",
+   "to": "why-oil-and-water-dont-mix",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch4.p1",
    "to": "why-cooking-times-vary",
    "anchor": "ch9"
@@ -111,6 +116,15 @@
     {
      "from": "ch9",
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-oil-and-water-dont-mix",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
     }
    ]
   },

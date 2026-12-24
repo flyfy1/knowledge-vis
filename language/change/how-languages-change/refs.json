@@ -48,9 +48,24 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch7.limit",
+   "to": "how-poems-keep-time",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "how-poems-keep-time",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch8.limit",
    "to": "how-a-home-language-gets-lost",
    "anchor": "ch8"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "how-many-languages-are-there",
+   "anchor": "ch3"
   },
   {
    "from": "ch9.p2",
@@ -88,6 +103,15 @@
    ]
   },
   {
+   "from": "how-carbon-dating-works",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
    "from": "how-the-keju-selected-officials",
    "links": [
     {
@@ -102,6 +126,27 @@
     {
      "from": "ch1",
      "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-many-languages-are-there",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch8"
+    },
+    {
+     "from": "ch5",
+     "to": "ch3"
+    },
+    {
+     "from": "ch5",
+     "to": "ch9"
+    },
+    {
+     "from": "ch7",
+     "to": null
     }
    ]
   },
@@ -128,6 +173,23 @@
    "links": [
     {
      "from": "step1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-poems-keep-time",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch7"
+    },
+    {
+     "from": "ch6",
+     "to": "ch2"
+    },
+    {
+     "from": "ch6",
      "to": "ch1"
     }
    ]

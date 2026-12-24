@@ -1,0 +1,19 @@
+<figure class="lab" id="lab4">
+  <h3 data-i18n="ch4.model.title"></h3>
+  <p class="how" data-i18n="ch4.model.how"></p>
+  <div class="seg" role="radiogroup" data-i18n-aria="ch4.way.lbl"><span class="lbl" data-i18n="ch4.way.lbl"></span><label><input type="radio" name="c4w" value="plan" checked><span data-i18n="ch4.way.plan"></span></label><label><input type="radio" name="c4w" value="straight"><span data-i18n="ch4.way.straight"></span></label></div>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch4.ctl.v"></span><input type="range" id="c4V" min="8" max="36" step="1" value="25"><output id="c4Vo" for="c4V"></output></label>
+    <label class="rng"><span data-i18n="ch4.ctl.R"></span><input type="range" id="c4R" min="5" max="60" step="1" value="25"><output id="c4Ro" for="c4R"></output></label>
+    <label class="rng"><span data-i18n="ch4.ctl.T"></span><input type="range" id="c4T" min="1" max="3" step="0.1" value="2"><output id="c4To" for="c4T"></output></label>
+  </div>
+  <canvas class="cv" id="c4Cv" role="img" data-i18n-aria="ch4.cv.aria1"></canvas>
+  <canvas class="cv" id="c4Ch" role="img" data-i18n-aria="ch4.cv.aria2"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch4.read.lean"></span><b id="c4L" class="g"></b></div>
+    <div><span data-i18n="ch4.read.left"></span><b id="c4W" class="c"></b></div>
+    <div><span data-i18n="ch4.read.steer"></span><b id="c4S" class="v"></b></div>
+    <div><span data-i18n="ch4.read.grip"></span><b id="c4G" class="r"></b></div>
+  </div>
+  <p class="say" id="c4Say" aria-live="polite"></p>
+</figure>

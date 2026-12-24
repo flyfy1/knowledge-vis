@@ -158,7 +158,7 @@ slow: small grain: too late
 mud: settled mud, cleared away regularly
 :::
 
-The model assumes calm water, round particles, and floc whose looseness depends only on its size. Real tanks have eddies and short cuts, and floc goes on growing or breaking up as it falls. So plants choose the dose of coagulant by testing samples in jars, not from a formula. Too much is bad as well: WHO notes that leftover aluminium can make the water cloudy and discoloured. For when Stokes’ law holds, and why it fails for larger grains, see [[how-fluids-flow#ch8|Bernoulli's Principle, and Laminar vs Turbulent Flow, chapter 8]]. {.take}
+The model assumes calm water, round particles, and floc whose looseness depends only on its size. Real tanks have eddies and short cuts, and floc goes on growing or breaking up as it falls. So plants choose the dose of coagulant by testing samples in jars, not from a formula. Too much is bad as well: WHO notes that leftover aluminium can make the water cloudy and discoloured. For when Stokes’ law holds, and why it fails for larger grains, see [[how-fluids-flow#ch8|Bernoulli's Principle, and Laminar vs Turbulent Flow, chapter 8]]. Oil drops rise by the same arithmetic; see [[why-oil-and-water-dont-mix#ch1|Why Don't Oil and Water Mix?, chapter 1]]. {.take}
 
 ## How can sand catch things smaller than its gaps? {#ch3}
 

@@ -8,6 +8,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch2.p1",
+   "to": "why-things-keep-spinning",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch2.p2",
    "to": "how-stars-live-and-die",
    "anchor": "ch1"
@@ -81,6 +86,11 @@
    "from": "ch10.p3",
    "to": "kepler-orbits",
    "anchor": "step5"
+  },
+  {
+   "from": "ch10.p3",
+   "to": "where-is-everybody",
+   "anchor": "ch3"
   },
   {
    "from": "ch11.q3",
@@ -157,11 +167,33 @@
    ]
   },
   {
+   "from": "where-is-everybody",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch10"
+    },
+    {
+     "from": "ch3",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "how-rocks-form",
    "links": [
     {
      "from": "ch9",
      "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "why-things-keep-spinning",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
     }
    ]
   },

@@ -1,0 +1,145 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-lightning-forms",
+ "refs": [
+  {
+   "from": "ch1.p1",
+   "to": "water-cycle",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p1",
+   "to": "atmospheric-circulation",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p1",
+   "to": "how-hurricanes-form",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "electric-fields",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "simple-circuits",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "mandelbrot",
+   "anchor": null
+  },
+  {
+   "from": "ch2.p4",
+   "to": "random-walks",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "poisson-process",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch5.p1",
+   "to": "sound-waves",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "sound-waves",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "how-a-solar-cell-works",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch10.p3",
+   "to": "how-we-see-inside-the-body",
+   "anchor": "ch1"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "how-hurricanes-form",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "simple-circuits",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "electric-fields",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "sound-waves",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch6"
+    },
+    {
+     "from": "step4",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "poisson-process",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-electricity-reaches-you",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "water-cycle",
+  "how-a-solar-cell-works",
+  "how-we-see-inside-the-body"
+ ],
+ "bindings": [
+  "ch1.g0",
+  "ch1.mid",
+  "ch5.up",
+  "ch5.away",
+  "ch6.k1",
+  "ch7.kwhC",
+  "ch7.w",
+  "ch7.pv",
+  "ch8.r3",
+  "ch8.r5",
+  "ch8.r10",
+  "ch8.r16"
+ ]
+}

@@ -49,7 +49,7 @@ window.ESSAY_COPY.en = {
   "ch1.model.aria": "Chart of voter and candidate positions on two issues",
   "ch1.after1": "In the default setup, B has the most first-place votes (35), because the group in the upper right has only B as a choice, while the voters on the left are split between A and D. In the runoff, C is only one vote behind A (25 to 26) and is eliminated in round one, so A beats B 55 to 44 in the runoff. Instant runoff eliminates D first. Most of D's supporters give their second choice to C, so the one eliminated is A, and C wins 64 to 35 in the end. The Borda count and head-to-head also pick C.",
   "ch1.after2": "Notice that the runoff and the instant runoff differ only in whether the field is cut down to two in one step or one candidate at a time. With this group of voters, that single difference changes the winner.",
-  "ch1.limit": "The voters in this model rank purely by distance, everyone tells the truth, and ties are broken alphabetically. Real people weigh issues differently, abstain, and act strategically. The following chapters bring these back one at a time.",
+  "ch1.limit": "The voters in this model rank purely by distance, everyone tells the truth, and ties are broken alphabetically. Real people weigh issues differently, abstain, and act strategically. The following chapters bring these back one at a time. In 1789 the French first quarrelled for weeks over how to count votes; see <a href=\"../../../history/states/what-caused-the-french-revolution/#ch6\">What Caused the French Revolution?, chapter 6</a>.",
   "ch1.tile.plurality": "{n} first-place votes",
   "ch1.tile.runoff.outright": "Majority in round one, {n} votes",
   "ch1.tile.runoff": "Runoff {a} : {b} over {o}",

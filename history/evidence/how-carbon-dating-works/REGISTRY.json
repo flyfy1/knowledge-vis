@@ -1,0 +1,233 @@
+{
+  "slug": "how-carbon-dating-works",
+  "path": "history/evidence/how-carbon-dating-works/",
+  "category": "history",
+  "subtopic": "evidence",
+  "stage": "senior",
+  "title": {
+    "zh": "碳 14 测年法的原理：能测多老，误差有多大",
+    "en": "How Does Carbon Dating Work, and How Accurate Is It?"
+  },
+  "desc": {
+    "zh": "碳 14 测年数的是死后还剩多少碳 14。最多测到约五万年，测不了恐龙、石头和金属；算出的年份要用树轮校准，常常给出好几段。配五个能动手的模型，讲清误差、污染、海鲜效应、裹尸布和夏商周断代。",
+    "en": "Carbon dating measures how much carbon-14 is left since something died. How far back it goes, how accurate it is, and why it cannot date dinosaurs or rocks."
+  },
+  "tags": [
+    {
+      "zh": "碳 14",
+      "en": "Radiocarbon"
+    },
+    {
+      "zh": "断代",
+      "en": "Dating methods"
+    },
+    {
+      "zh": "考古",
+      "en": "Archaeology"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "radiocarbon-exchange-clock",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "碳 14 时钟：死了就停表",
+        "en": "The radiocarbon clock"
+      },
+      "desc": {
+        "zh": "活物不停换碳，死后只剩碳 14 的衰变，剩多少说明死了多久。",
+        "en": "Living things keep swapping carbon; after death only decay is left, so the share of carbon-14 tells how long ago they died."
+      },
+      "aliases": {
+        "zh": [
+          "放射性碳定年",
+          "碳十四测年",
+          "碳 14 断代"
+        ],
+        "en": [
+          "radiocarbon dating",
+          "carbon-14 dating",
+          "C-14 dating"
+        ]
+      },
+      "relatedPages": [
+        "how-a-reactor-stays-critical",
+        "carbon-cycle"
+      ]
+    },
+    {
+      "id": "radiocarbon-calibration",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "碳 14 校准曲线",
+        "en": "Radiocarbon calibration"
+      },
+      "desc": {
+        "zh": "空气里的碳 14 一直在变，用树轮做成的曲线把碳 14 年龄换成日历年份。",
+        "en": "Carbon-14 in the air has varied, so a curve built from tree rings turns radiocarbon ages into calendar years."
+      },
+      "aliases": {
+        "zh": [
+          "树轮校准",
+          "IntCal20",
+          "碳 14 校正",
+          "BP 是什么意思"
+        ],
+        "en": [
+          "radiocarbon calibration curve",
+          "IntCal20 curve",
+          "cal BP meaning",
+          "tree ring calibration"
+        ]
+      },
+      "relatedPages": [
+        "bayes-updating",
+        "why-farming-began"
+      ]
+    },
+    {
+      "id": "calibration-plateau-ambiguity",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "校准平台与多段年代",
+        "en": "Calibration plateaus and multiple date ranges"
+      },
+      "desc": {
+        "zh": "曲线弯曲或变平时，一个碳 14 年龄对应几段或几百年的日历年份。",
+        "en": "Where the curve bends or flattens, one radiocarbon age matches several ranges or centuries of calendar years."
+      },
+      "aliases": {
+        "zh": [
+          "哈尔施塔特平台",
+          "碳 14 平台期",
+          "摆动匹配"
+        ],
+        "en": [
+          "Hallstatt plateau",
+          "radiocarbon plateau",
+          "wiggle matching"
+        ]
+      },
+      "relatedPages": [
+        "bayes-updating",
+        "what-standard-deviation-means"
+      ]
+    },
+    {
+      "id": "reservoir-effect",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "储库效应",
+        "en": "The reservoir effect"
+      },
+      "desc": {
+        "zh": "海水和硬水里的碳本来就旧，吃水产的人和动物测出来偏老。",
+        "en": "Carbon in the sea and in hard water is old to begin with, so people and animals fed from it look too old."
+      },
+      "aliases": {
+        "zh": [
+          "海洋储库效应",
+          "海鲜让碳 14 变老",
+          "淡水储库效应"
+        ],
+        "en": [
+          "marine reservoir effect",
+          "freshwater reservoir effect",
+          "hard water effect"
+        ]
+      },
+      "relatedPages": [
+        "how-ocean-currents-work",
+        "carbon-cycle"
+      ]
+    },
+    {
+      "id": "carbon-contamination-limit",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "碳 14 污染与测年上限",
+        "en": "Contamination and the limit of radiocarbon"
+      },
+      "desc": {
+        "zh": "样品越老越怕混进新碳，所以大约五万年是头。",
+        "en": "The older the sample, the more a trace of new carbon misleads, which sets the limit near 50,000 years."
+      },
+      "aliases": {
+        "zh": [
+          "碳 14 污染",
+          "都灵裹尸布碳 14",
+          "碳 14 上限"
+        ],
+        "en": [
+          "radiocarbon contamination",
+          "Shroud of Turin carbon dating",
+          "carbon dating limit"
+        ]
+      },
+      "relatedPages": [
+        "how-rocks-form",
+        "what-killed-the-dinosaurs"
+      ]
+    },
+    {
+      "id": "bomb-carbon-pulse",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "核试验碳脉冲",
+        "en": "The bomb pulse"
+      },
+      "desc": {
+        "zh": "大气层核试验让空气里的碳 14 几乎翻倍，给 1955 年以后的生物盖了日期戳。",
+        "en": "Nuclear tests in the atmosphere nearly doubled the carbon-14 in the air and date-stamped life since 1955."
+      },
+      "aliases": {
+        "zh": [
+          "核弹碳 14",
+          "修斯效应",
+          "炸弹碳"
+        ],
+        "en": [
+          "bomb carbon",
+          "bomb pulse dating",
+          "Suess effect"
+        ]
+      },
+      "relatedPages": [
+        "how-a-reactor-stays-critical",
+        "why-the-planet-warms"
+      ]
+    },
+    {
+      "id": "radiocarbon-frontier",
+      "anchor": "#ch11",
+      "title": {
+        "zh": "碳 14 测年：还没有答案的（2026）",
+        "en": "Radiocarbon dating: open questions (2026)"
+      },
+      "desc": {
+        "zh": "下一版曲线怎么加密，还有多少太阳风暴尖峰，锡拉火山哪年喷发，将来怎样给今天断代。",
+        "en": "How to refine the next curve, how many solar spikes remain to be found, when Thera erupted, and how our own time will be dated."
+      },
+      "aliases": {
+        "zh": [
+          "锡拉火山年代",
+          "三宅事件",
+          "下一版 IntCal"
+        ],
+        "en": [
+          "Thera eruption date",
+          "Miyake events",
+          "next IntCal curve"
+        ]
+      },
+      "relatedPages": [
+        "why-farming-began",
+        "how-languages-change"
+      ]
+    }
+  ]
+}

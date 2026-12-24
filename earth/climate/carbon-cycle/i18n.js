@@ -178,7 +178,7 @@ const STR = {
     q6: "种树能抵消我们的排放吗？",
     a6: "只能抵消一部分。生长中的森林会存碳，成熟的森林吸收和放出的差不多相等，火灾或砍伐又会把存下的碳送回空气。和每年 10 GtC 的排放相比，可用的土地也有限。",
     q7: "多出来的 CO₂ 有什么影响？",
-    a7: "在空气里，它加强温室效应：<a href=\"../climate-energy/#step2\">气候能量账本第 2 步</a>讲机制，<a href=\"../why-the-planet-warms/#ch1\">地球为什么变暖</a>一章章讲证据。在海水里，它生成碳酸，工业化以来已让表层海水的 pH 下降约 0.1。",
+    a7: "在空气里，它加强温室效应：<a href=\"../climate-energy/#step2\">气候能量账本第 2 步</a>讲机制，<a href=\"../why-the-planet-warms/#ch1\">地球为什么变暖</a>一章章讲证据。在海水里，它生成碳酸，工业化以来已让表层海水的 pH 下降约 0.1。冰期里，二氧化碳是原因还是结果，见<a href=\"../what-causes-ice-ages/#ch6\">《冰河时期是怎么来的》第 6 章</a>。",
     q8: "要让 CO₂ 浓度停在某个水平，排放要降到多少？",
     a8: "停住浓度不等于停住排放，排放必须一直往下降。在本页的模型里，每年排 10 GtC，约 72 年后到 450 ppm。想从此停在 450 ppm，当年只能排约 6.2 GtC，50 年后只能排约 3.2 GtC，200 年后约 2.4 GtC。原因是陆地和表层海洋慢慢追上了更高的浓度，每年净吸收的越来越少。数字只说明趋势，不是预测。",
     done: "本页完成。",
@@ -193,11 +193,14 @@ const STR = {
     "site.bl.3": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch11\">该文第 11 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.4": "<a href=\"../climate-energy/\">气候能量账本 · 太阳光如何变成温度</a>：<a href=\"../climate-energy/#step2\">该课第 2 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.5": "<a href=\"../how-ocean-currents-work/\">洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别</a>：<a href=\"../how-ocean-currents-work/#ch5\">该文第 5 章</a>",
-    "site.bl.6": "<a href=\"../why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>：<a href=\"../why-the-planet-warms/#ch7\">该文第 7 章</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../why-the-planet-warms/#ch8\">该文第 8 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.7": "<a href=\"../../geo/how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>：<a href=\"../../geo/how-rocks-form/#ch4\">该文第 4 章</a>",
-    "site.bl.8": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.9": "<a href=\"../../../history/economy/why-farming-began/\">新石器革命：人类为什么开始种地</a>：<a href=\"../../../history/economy/why-farming-began/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.10": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch5\">该文第 5 章</a>"
+    "site.bl.6": "<a href=\"../what-causes-ice-ages/\">冰河时期是怎么来的：米兰科维奇循环</a>：<a href=\"../what-causes-ice-ages/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../what-causes-ice-ages/#ch9\">该文第 9 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.7": "<a href=\"../why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>：<a href=\"../why-the-planet-warms/#ch7\">该文第 7 章</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../why-the-planet-warms/#ch8\">该文第 8 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.8": "<a href=\"../../geo/how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>：<a href=\"../../geo/how-rocks-form/#ch4\">该文第 4 章</a>",
+    "site.bl.9": "<a href=\"../../geo/why-volcanoes-erupt/\">火山为什么会喷发，为什么有的流、有的炸</a>：<a href=\"../../geo/why-volcanoes-erupt/#ch9\">该文第 9 章</a>",
+    "site.bl.10": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.11": "<a href=\"../../../history/economy/why-farming-began/\">新石器革命：人类为什么开始种地</a>：<a href=\"../../../history/economy/why-farming-began/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.12": "<a href=\"../../../history/evidence/how-carbon-dating-works/\">碳 14 测年法的原理：能测多老，误差有多大</a>：<a href=\"../../../history/evidence/how-carbon-dating-works/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.13": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch5\">该文第 5 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -376,7 +379,7 @@ const STR = {
     q6: "Can planting trees cancel our emissions?",
     a6: "Only in part. A growing forest stores carbon, but a mature one takes up and releases nearly equal amounts, and fire or felling returns the stored carbon to the air. The land available is also limited compared with 10 GtC of emissions every year.",
     q7: "What does the extra CO₂ do?",
-    a7: "In the air it strengthens the greenhouse effect: <a href=\"../climate-energy/#step2\">Climate Energy Ledger, step 2</a> shows the mechanism, and <a href=\"../why-the-planet-warms/#ch1\">Why the Planet Warms</a> works through the evidence. In the sea it forms carbonic acid, which has lowered the pH of surface water by about 0.1 since before industry.",
+    a7: "In the air it strengthens the greenhouse effect: <a href=\"../climate-energy/#step2\">Climate Energy Ledger, step 2</a> shows the mechanism, and <a href=\"../why-the-planet-warms/#ch1\">Why the Planet Warms</a> works through the evidence. In the sea it forms carbonic acid, which has lowered the pH of surface water by about 0.1 since before industry. For whether carbon dioxide was a cause or an effect in the ice ages, see <a href=\"../what-causes-ice-ages/#ch6\">What Caused the Ice Ages?, chapter 6</a>.",
     q8: "How far must emissions fall to hold CO₂ at a fixed level?",
     a8: "Holding the level steady does not mean holding emissions steady: they have to keep falling. In this page’s model, 10 GtC a year brings the air to 450 ppm after about 72 years. To stay there, emissions must drop at once to about 6.2 GtC a year, to about 3.2 after 50 years and about 2.4 after 200. Land and the surface ocean gradually catch up with the higher level, so each year they take up less. The figures show the trend and are not a forecast.",
     done: "Page complete.",
@@ -391,11 +394,14 @@ const STR = {
     "site.bl.3": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch11\">its chapter 11</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.4": "<a href=\"../climate-energy/\">Climate Energy Ledger · How Sunlight Becomes Temperature</a>: <a href=\"../climate-energy/#step2\">its step 2</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.5": "<a href=\"../how-ocean-currents-work/\">What Causes Ocean Currents? And How El Niño and La Niña Differ</a>: <a href=\"../how-ocean-currents-work/#ch5\">its chapter 5</a>",
-    "site.bl.6": "<a href=\"../why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>: <a href=\"../why-the-planet-warms/#ch7\">its chapter 7</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../why-the-planet-warms/#ch8\">its chapter 8</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.7": "<a href=\"../../geo/how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>: <a href=\"../../geo/how-rocks-form/#ch4\">its chapter 4</a>",
-    "site.bl.8": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">What a Tonne of Carbon Should Cost</a>: <a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.9": "<a href=\"../../../history/economy/why-farming-began/\">The Neolithic Revolution: Why Did Humans Start Farming?</a>: <a href=\"../../../history/economy/why-farming-began/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.10": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch5\">its chapter 5</a>"
+    "site.bl.6": "<a href=\"../what-causes-ice-ages/\">What Caused the Ice Ages? Milankovitch Cycles Explained</a>: <a href=\"../what-causes-ice-ages/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../what-causes-ice-ages/#ch9\">its chapter 9</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.7": "<a href=\"../why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>: <a href=\"../why-the-planet-warms/#ch7\">its chapter 7</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../why-the-planet-warms/#ch8\">its chapter 8</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.8": "<a href=\"../../geo/how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>: <a href=\"../../geo/how-rocks-form/#ch4\">its chapter 4</a>",
+    "site.bl.9": "<a href=\"../../geo/why-volcanoes-erupt/\">Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes</a>: <a href=\"../../geo/why-volcanoes-erupt/#ch9\">its chapter 9</a>",
+    "site.bl.10": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">What a Tonne of Carbon Should Cost</a>: <a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.11": "<a href=\"../../../history/economy/why-farming-began/\">The Neolithic Revolution: Why Did Humans Start Farming?</a>: <a href=\"../../../history/economy/why-farming-began/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.12": "<a href=\"../../../history/evidence/how-carbon-dating-works/\">How Does Carbon Dating Work, and How Accurate Is It?</a>: <a href=\"../../../history/evidence/how-carbon-dating-works/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.13": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch5\">its chapter 5</a>"
   }
 };
 let currentLang = 'en';

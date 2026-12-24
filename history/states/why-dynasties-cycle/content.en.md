@@ -154,7 +154,7 @@ This is Turchin's "demographic-fiscal" model of 2003, with the equations and def
 
 Now for what it cannot show. **First, it produces no cycle.** The equations give one rise and one fall, and then they stop. The 2024 paper makes the same point: another round needs a push from outside. The neat repeating pattern on the chart comes from a rule I added. **Second, the length comes from the parameters.** Push the two rates to their extremes and the same equations give {=ch2.short} years, or {=ch2.long}. So "the model predicts two to three centuries" is not evidence. **Third, the ending is built in.** The model assumes that surplus per head and the rate of population growth move together, so the state's whole income always equals {=ch2.ratio} times the yearly increase in people (in model units). When growth stops, income must stop, exactly as at the gym. Real states can change the tax system, open new land, plant new crops or cut spending. The state in this model can do none of that.
 
-Nor is an empty treasury the same as a fall. A state without money can borrow, raise taxes or refuse to pay, each at a price; on deficits and defaults see [[can-a-country-go-bankrupt#ch2|*Can a Country Go Bankrupt?*, chapter 2]] and [[can-a-country-go-bankrupt#ch5|chapter 5]]. Numbers pressing against the land go back to the first farmers; see [[why-farming-began#ch8|The Neolithic Revolution, chapter 8]]. {.take}
+Nor is an empty treasury the same as a fall. A state without money can borrow, raise taxes or refuse to pay, each at a price; on deficits and defaults see [[can-a-country-go-bankrupt#ch2|*Can a Country Go Bankrupt?*, chapter 2]] and [[can-a-country-go-bankrupt#ch5|chapter 5]]. Numbers pressing against the land go back to the first farmers; see [[why-farming-began#ch8|The Neolithic Revolution, chapter 8]]. For whether maize and sweet potatoes made the Qing population grow, see [[what-the-columbian-exchange-changed#ch8|What Was the Columbian Exchange?, chapter 8]]. {.take}
 
 ## How Does a State Lose Its Tax Base? {#ch3}
 
@@ -206,7 +206,7 @@ I built this model and chose its numbers to make a point. Starting from a loss o
 
 There is strong evidence on the other side. Deng calculates that by the mid-nineteenth century the official tax per person came to only about one to three days' pay for an unskilled city worker. He also argues that the revolts that began in 1627 and ended the Ming were caused not by heavy taxes but by repeated crop failure. Sng's argument connects the two pictures. The empire was too large for the emperor to watch his own collectors, so official rates were kept low, while unofficial extortion fell on people with no protector. An empty treasury and hard-pressed farmers can both be true.
 
-This chapter's model contains land and tax, but no harvests and no wars. It shows why an eroding tax base can turn bad suddenly. It does not show that any particular dynasty died of it. {.take}
+This chapter's model contains land and tax, but no harvests and no wars. It shows why an eroding tax base can turn bad suddenly. It does not show that any particular dynasty died of it. For why the king of France could not raise taxes either, see [[what-caused-the-french-revolution#ch3|What Caused the French Revolution?, chapter 3]]. {.take}
 
 ## What Is Elite Overproduction? {#ch4}
 
@@ -469,7 +469,7 @@ The main progress of the past fifteen years is in data: hundreds of states in a 
 ### Evidence exists, still disputed {#h.demo .sub3}
 
 - **Whether states age.** Scheffer and colleagues (2023) find the risk rising over the first two centuries; Ciliberti (2025), with another list, still finds the data compatible with a constant risk. {#d1}
-- **Volcanoes and collapse.** The statistical link found by Gao and colleagues (2021) is strong. How it works, and how much it explains, is not settled. {#d2}
+- **Volcanoes and collapse.** The statistical link found by Gao and colleagues (2021) is strong. How it works, and how much it explains, is not settled. For how eruptions cool the weather, see [[why-volcanoes-erupt#ch9|Why Do Volcanoes Erupt?, chapter 9]]. {#d2}
 - **Structural-demographic theory applied to the Qing.** Orlandi and colleagues (2023) combine land, degrees and public finance into one index of pressure. It makes sense of the story, but the indicators and the permitted lag were chosen with the ending already known. {#d3}
 
 ### Claimed, with too little evidence {#h.claim .sub3}

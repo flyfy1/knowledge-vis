@@ -97,6 +97,15 @@
    ]
   },
   {
+   "from": "why-concrete-hardens",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "why-bridges-stand",
    "links": [
     {

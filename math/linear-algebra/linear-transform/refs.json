@@ -48,6 +48,15 @@
    ]
   },
   {
+   "from": "which-shapes-tile-a-floor",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "attention-mechanism",
    "links": [
     {
@@ -139,6 +148,15 @@
     },
     {
      "from": "step5",
+     "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-qr-codes-work",
+   "links": [
+    {
+     "from": "ch3",
      "to": "step0"
     }
    ]

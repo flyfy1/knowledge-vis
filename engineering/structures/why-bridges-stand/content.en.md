@@ -126,7 +126,7 @@ t: stretched
 same: all three sections have area 100 cm²
 :::
 
-What makes a section resist bending is its **second moment of area** I: multiply each small piece of area by the square of its distance from the neutral axis, then add everything up. This is an integral (see [[integral#step2|The Definite Integral, Step 2]]). Because distance enters squared, material far from the axis counts much more. The maximum bending stress is σ = M·y/I, where y is the distance from the neutral axis to the outer face. Deflection comes from dividing the bending moment by EI and integrating twice: curvature is the second derivative of the deflection (see [[derivative#step2|The Derivative, Step 2]]). E is the elastic modulus of steel, and EI together is called the flexural rigidity.
+What makes a section resist bending is its **second moment of area** I: multiply each small piece of area by the square of its distance from the neutral axis, then add everything up. This is an integral (see [[integral#step2|The Definite Integral, Step 2]]). Because distance enters squared, material far from the axis counts much more. The maximum bending stress is σ = M·y/I, where y is the distance from the neutral axis to the outer face. Deflection comes from dividing the bending moment by EI and integrating twice: curvature is the second derivative of the deflection (see [[derivative#step2|The Derivative, Step 2]]). E is the elastic modulus of steel, and EI together is called the flexural rigidity. Rotation has a quantity with a similar name, the moment of inertia; see [[why-things-keep-spinning#ch2|Torque, Moment of Inertia and Angular Momentum, chapter 2]].
 
 ::: lab ch2-model
 model.title: A 6 m steel beam, three sections
@@ -152,7 +152,7 @@ The default is a 50 kN load pressed at the centre of a 6 m beam, giving a maximu
 
 That is why the steel beams you see on bridges are I-shaped or box-shaped, and why reinforced concrete beams put their steel bars on the tension side below, since concrete is strong in compression and weak in tension. The truss of the last chapter goes further: it removes the web entirely and keeps only the top and bottom chords and the diagonals in between.
 
-The model assumes a slender beam with small deflections, and that plane sections stay plane after bending, with the material always elastic. A thin I-beam web can wrinkle, and a narrow compression flange can let the whole beam twist sideways. Neither of those instabilities is calculated in the model, and a real design has to check them. For why a 3D print bends by itself as it cools, see [[why-3d-prints-fail#ch4|How 3D Printing Works, and Why Prints Fail, chapter 4]]. {.take}
+The model assumes a slender beam with small deflections, and that plane sections stay plane after bending, with the material always elastic. A thin I-beam web can wrinkle, and a narrow compression flange can let the whole beam twist sideways. Neither of those instabilities is calculated in the model, and a real design has to check them. For why a 3D print bends by itself as it cools, see [[why-3d-prints-fail#ch4|How 3D Printing Works, and Why Prints Fail, chapter 4]]. For why steel bars go on the side that is stretched, see [[why-concrete-hardens#ch6|Why Does Concrete Harden?, chapter 6]]. {.take}
 
 ## Slender columns are not crushed, they buckle {#ch3}
 
@@ -209,7 +209,7 @@ Real columns are never perfectly straight. The model gives the column an initial
 
 In 1907, the Quebec Bridge in Canada collapsed during construction. The royal commission of inquiry concluded that the direct cause was the buckling of a huge compression member in the lower chord, which had been designed with formulas that did not adequately capture how such built-up compression members behave. From then on, stability of compression members became one of the most closely checked items in steel design.
 
-The model considers only overall bending in one plane. Real columns can also buckle by twisting, thin-walled sections can wrinkle locally (the web of Chapter 2 is one example), and residual stresses from welding can make a column yield early. Pinned and fixed ends are both idealisations; real connections lie somewhere between them. {.take}
+The model considers only overall bending in one plane. Real columns can also buckle by twisting, thin-walled sections can wrinkle locally (the web of Chapter 2 is one example), and residual stresses from welding can make a column yield early. Pinned and fixed ends are both idealisations; real connections lie somewhere between them. Rails heated by the sun can bow out suddenly in the same way; see [[how-trains-stay-on-track#ch7|How Do Trains Stay on the Track?, chapter 7]]. {.take}
 
 ## Arches, cables and cable-stays: keeping material in tension or compression {#ch4}
 
@@ -317,7 +317,7 @@ Suspension cables win this race by a wide margin. A cable is only in tension, so
 
 Another approach is to hand the weight to water. A pontoon bridge's floats displace water equal in weight to the bridge and its traffic (see [[buoyancy-archimedes#step1|Buoyancy and Archimedes’ Principle]]), so its length is nearly unlimited by self-weight. What limits it is wind, waves and the need for ships to pass.
 
-The model treats the beam as a solid rectangle and the cable as a parabola, and compares only self-weight. In a real long-span bridge, the share of deck, traffic and wind load changes with span, and the limit of a suspension bridge also depends on tower height, anchorages and aerodynamic stability (Chapter 6). The carbon-fibre parameters are chosen for the model and are not data for any product. {.take}
+The model treats the beam as a solid rectangle and the cable as a parabola, and compares only self-weight. In a real long-span bridge, the share of deck, traffic and wind load changes with span, and the limit of a suspension bridge also depends on tower height, anchorages and aerodynamic stability (Chapter 6). The carbon-fibre parameters are chosen for the model and are not data for any product. Ships have their own problem of scale; see [[why-ships-float#ch2|Why Do Ships Float?, chapter 2]]. An elevator rope also has a length at which it cannot hold itself; see [[how-elevators-work#ch8|Can an Elevator Fall?, chapter 8]]. {.take}
 
 ## Wind, crowds and resonance {#ch6}
 
@@ -387,7 +387,7 @@ The model's sideways mode has a modal mass of 200 tonnes, a frequency of 1.0 Hz 
 
 Wind can do the same. On 7 November 1940, the Tacoma Narrows Bridge in the United States tore itself apart in winds of about 64 km/h, only four months after opening. Many textbooks cite it as an example of resonance. Billah and Scanlan pointed out in the *American Journal of Physics* in 1991 that this was not a periodic wind matching the bridge's frequency, but **flutter**: as the deck twisted, it changed the wind forces acting on it, and those changed forces were in step with the twisting, so the wind was effectively adding negative damping. Every long-span bridge is now wind-tunnel tested at the design stage, to confirm that the critical flutter wind speed is well above any wind the site can realistically produce.
 
-The model has only one vibration mode. A real bridge has many modes, in which vertical, sideways and torsional motion couple together; the forces from pedestrians are not purely sinusoidal, and the mechanism of synchronous lateral excitation is still debated (Chapter 8). The damper is tuned to a single mode, so if the bridge's mass or temperature changes, it is no longer optimal. {.take}
+The model has only one vibration mode. A real bridge has many modes, in which vertical, sideways and torsional motion couple together; the forces from pedestrians are not purely sinusoidal, and the mechanism of synchronous lateral excitation is still debated (Chapter 8). The damper is tuned to a single mode, so if the bridge's mass or temperature changes, it is no longer optimal. Tall buildings carry such dampers too, and they do not help equally against wind and earthquakes; see [[how-buildings-survive-earthquakes#ch9|How Do Buildings Withstand Earthquakes?, chapter 9]]. A train that runs too fast can also sway more and more by itself; see [[how-trains-stay-on-track#ch5|How Do Trains Stay on the Track?, chapter 5]]. {.take}
 
 ## How much margin to leave: safety factors and fatigue {#ch7}
 
@@ -457,7 +457,7 @@ say.inf: All trucks have stress ranges below the cut-off, so on this curve there
 
 The default is detail category 71, a stress range of 60 MPa from the heaviest truck, and 2,000 trucks a day, giving an estimated life of about {=ch7.life} years. If the stress range doubles to 120 MPa, the number of cycles the heaviest class can sustain falls from {=ch7.n60} to {=ch7.n120} cycles, which is exactly one-eighth. The overall life drops to {=ch7.life120} years. Halve the stress range to 30 MPa, and most truck classes fall below the cut-off, so the life becomes {=ch7.life30} years. This is why bridge engineers would rather use a little more steel and grind their welds smooth than let stress ranges climb: in the world of fatigue, lower stress means life grows by a multiple.
 
-The distributions and parameters in the model are chosen for demonstration. Real design codes use partial factors (loads multiplied by a factor above 1, strengths divided by a factor above 1) to reach the target reliability, and those factors are calibrated from extensive statistics. Miner's rule assumes damage adds linearly and does not depend on the order of loading; it is an engineering approximation. Corrosion can greatly shorten fatigue life, and the model does not include it. {.take}
+The distributions and parameters in the model are chosen for demonstration. Real design codes use partial factors (loads multiplied by a factor above 1, strengths divided by a factor above 1) to reach the target reliability, and those factors are calibrated from extensive statistics. Miner's rule assumes damage adds linearly and does not depend on the order of loading; it is an engineering approximation. Corrosion can greatly shorten fatigue life, and the model does not include it. For why one elevator hangs on several ropes, see [[how-elevators-work#ch4|Can an Elevator Fall?, chapter 4]]. {.take}
 
 ## Where the frontier is (December 2026): record spans, health monitoring, collapse investigations {#ch8}
 

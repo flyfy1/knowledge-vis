@@ -202,7 +202,7 @@ s4step: "STEP 4 · "
 s4k: Where volume comes from
 :::
 
-This step asks: how do we get the volume of a pyramid? Cut the pyramid into k thin slices along its height and treat each slice as a thin block: the farther from the tip (the closer to the base) the larger the cross-section; at height y the section is a square of side (1 − y/H), area (1 − y/H)² (a 1×1 square base and height H). Adding “area × thickness” over the slices estimates the volume. **What to do:** raise the number of slices k: the blue staircase hugs the orange curve ever more closely and the estimate approaches H/3; at k = 50 it is almost exact. So a pyramid holds a third of the prism with the same base and height. {#s4e .explain}
+This step asks: how do we get the volume of a pyramid? Cut the pyramid into k thin slices along its height and treat each slice as a thin block: the farther from the tip (the closer to the base) the larger the cross-section; at height y the section is a square of side (1 − y/H), area (1 − y/H)² (a 1×1 square base and height H). Adding “area × thickness” over the slices estimates the volume. **What to do:** raise the number of slices k: the blue staircase hugs the orange curve ever more closely and the estimate approaches H/3; at k = 50 it is almost exact. So a pyramid holds a third of the prism with the same base and height. The number of blocks in the Great Pyramid is estimated this way; see [[how-the-pyramids-were-built#ch1|How Were the Pyramids Built?, chapter 1]]. {#s4e .explain}
 
 ::: html step4-2
 s4cv: Left: cross-section area of each slice (blue staircase) and the exact curve (orange); right: the pyramid and its slices from the side

@@ -1,0 +1,230 @@
+{
+  "slug": "how-many-languages-are-there",
+  "path": "language/change/how-many-languages-are-there/",
+  "category": "language",
+  "subtopic": "change",
+  "stage": "senior",
+  "title": {
+    "zh": "世界上有多少种语言？为什么各家数字不一样",
+    "en": "How Many Languages Are There in the World? Why the Counts Differ"
+  },
+  "desc": {
+    "zh": "世界上有多少种语言？大约 7000 种，可两本权威目录有八百多个条目对不上。语言和方言怎么分，最古老的语言是哪一种，语言消失得有多快。六个可以动手的模型。",
+    "en": "How many languages are there in the world? About 7,000, yet the two main catalogues disagree on over 800. Language or dialect, the oldest, how fast they go."
+  },
+  "tags": [
+    {
+      "zh": "语言数量",
+      "en": "Counting Languages"
+    },
+    {
+      "zh": "语言与方言",
+      "en": "Language or Dialect"
+    },
+    {
+      "zh": "语言多样性",
+      "en": "Language Diversity"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "counting-languages",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "怎么数语言：目录的规矩",
+        "en": "Counting languages: what a catalogue includes"
+      },
+      "desc": {
+        "zh": "总数由收录规矩决定；两本目录总数只差 78，条目却有 848 个对不上。",
+        "en": "The total follows from the rules of inclusion: two catalogues differ by 78 in total and by 848 entries."
+      },
+      "aliases": {
+        "zh": [
+          "语言目录",
+          "语言数量统计",
+          "ISO 639-3 语言代码",
+          "民族语 Ethnologue"
+        ],
+        "en": [
+          "Glottolog",
+          "Ethnologue",
+          "ISO 639-3",
+          "language catalogue",
+          "number of living languages"
+        ]
+      },
+      "relatedPages": [
+        "how-languages-change"
+      ]
+    },
+    {
+      "id": "mutual-intelligibility-threshold",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "互通的界线：一条线切不准",
+        "en": "The intelligibility cut-off: no single line works"
+      },
+      "desc": {
+        "zh": "用词的距离画线分语言和方言，画在哪里都对不上任何一家目录。",
+        "en": "Draw a line by lexical distance and, wherever it goes, it matches neither catalogue."
+      },
+      "aliases": {
+        "zh": [
+          "听得懂的界线",
+          "宏语言",
+          "词汇距离"
+        ],
+        "en": [
+          "lexical distance cut-off",
+          "macrolanguage",
+          "intelligibility threshold"
+        ]
+      },
+      "relatedPages": [
+        "how-languages-change",
+        "why-learning-a-language-is-hard"
+      ]
+    },
+    {
+      "id": "language-density-geography",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "语言密度的地理",
+        "en": "Where languages are densest"
+      },
+      "desc": {
+        "zh": "热带的语言最密，气候解释一部分，新几内亚等地仍比推算的多。",
+        "en": "Languages crowd into the tropics; climate explains part of it, and New Guinea still has more than predicted."
+      },
+      "aliases": {
+        "zh": [
+          "语言多样性分布",
+          "巴布亚新几内亚有多少种语言",
+          "生态风险与语言"
+        ],
+        "en": [
+          "why are there so many languages",
+          "language density",
+          "languages of Papua New Guinea",
+          "ecological risk hypothesis"
+        ]
+      },
+      "relatedPages": [
+        "why-farming-began"
+      ]
+    },
+    {
+      "id": "speakers-rank-share",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "说话人数的排名与份额",
+        "en": "Speakers by rank and share"
+      },
+      "desc": {
+        "zh": "几种大语言占一半人口，但要几种，取决于怎么归类。",
+        "en": "A few large languages cover half the people; how many depends on the grouping."
+      },
+      "aliases": {
+        "zh": [
+          "语言使用人数排名",
+          "说的人最多的语言",
+          "印度有多少种语言"
+        ],
+        "en": [
+          "most spoken languages",
+          "languages by number of speakers",
+          "how many languages are spoken in India"
+        ]
+      },
+      "relatedPages": [
+        "why-a-few-words-do-most-of-the-work"
+      ]
+    },
+    {
+      "id": "oldest-language-question",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "最古老的语言：文字的年代不是话的年代",
+        "en": "The oldest language: writing is not age"
+      },
+      "desc": {
+        "zh": "能定年代的是文字；几乎每种口语都接着更早的话。",
+        "en": "Writing can be dated and speech cannot; almost every spoken language continues an earlier one."
+      },
+      "aliases": {
+        "zh": [
+          "最古老的语言",
+          "世界上最古老的语言",
+          "最早的文字语言"
+        ],
+        "en": [
+          "oldest language in the world",
+          "what is the oldest language",
+          "oldest written language",
+          "youngest language"
+        ]
+      },
+      "relatedPages": [
+        "how-lost-scripts-are-read",
+        "how-languages-change"
+      ]
+    },
+    {
+      "id": "language-extinction-rate",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "语言停用的速度",
+        "en": "The rate at which languages fall silent"
+      },
+      "desc": {
+        "zh": "数出来的是每年约 3.5 到 9 种，“每两周一种”没有数据撑着。",
+        "en": "Counts give about 3.5 to 9 a year; \"one every two weeks\" has no count behind it."
+      },
+      "aliases": {
+        "zh": [
+          "语言消失的速度",
+          "每两周消失一种语言",
+          "濒危语言数量"
+        ],
+        "en": [
+          "a language dies every two weeks",
+          "how many languages are endangered",
+          "language extinction rate"
+        ]
+      },
+      "relatedPages": [
+        "how-a-home-language-gets-lost"
+      ]
+    },
+    {
+      "id": "language-count-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "前沿：记录、复兴和 AI（2026 年 12 月）",
+        "en": "Frontier: records, revival and AI (December 2026)"
+      },
+      "desc": {
+        "zh": "听写覆盖一千六百多种语言；沉睡的语言在醒来；声音归谁还在商量。",
+        "en": "Transcription covers over 1,600 languages, sleeping languages are waking, and who owns a voice is still being worked out."
+      },
+      "aliases": {
+        "zh": [
+          "语言复兴",
+          "AI 保护濒危语言"
+        ],
+        "en": [
+          "language revitalization",
+          "AI for endangered languages",
+          "sleeping languages"
+        ]
+      },
+      "relatedPages": [
+        "how-a-home-language-gets-lost"
+      ]
+    }
+  ]
+}
