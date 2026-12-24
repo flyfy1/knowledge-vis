@@ -1,0 +1,231 @@
+{
+  "slug": "why-achilles-catches-the-tortoise",
+  "path": "philosophy/reasoning/why-achilles-catches-the-tortoise/",
+  "category": "philosophy",
+  "subtopic": "reasoning",
+  "stage": "senior",
+  "title": {
+    "zh": "芝诺悖论错在哪里，忒修斯之船还是原来那艘吗",
+    "en": "Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained"
+  },
+  "desc": {
+    "zh": "阿喀琉斯为什么追得上乌龟？飞矢为什么会动？一堆沙、忒修斯之船和“这句话是假的”又该怎么解？动手拆开五个著名悖论，看每种解法放弃了什么，也看哪些至今没有定论。",
+    "en": "Zeno’s paradox explained, with the Ship of Theseus, the sorites paradox and the liar: choose which claim to give up, and see what each solution costs."
+  },
+  "tags": [
+    {
+      "zh": "悖论",
+      "en": "Paradoxes"
+    },
+    {
+      "zh": "哲学",
+      "en": "Philosophy"
+    },
+    {
+      "zh": "逻辑",
+      "en": "Logic"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "zeno-dichotomy-achilles",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "阿喀琉斯与乌龟：无穷多步，有限的时间",
+        "en": "Achilles and the tortoise: infinitely many steps, finite time"
+      },
+      "desc": {
+        "zh": "每次追赶都比上一次短，无穷多段时间的和是有限的，所以“步骤无穷多”推不出“永远追不上”。芝诺的论证是经亚里士多德和辛普里丘转述的。",
+        "en": "Each catch-up is shorter than the last, and infinitely many times can have a finite sum, so “infinitely many steps” does not give “never”. Zeno is known through Aristotle and Simplicius."
+      },
+      "aliases": {
+        "zh": [
+          "芝诺悖论",
+          "芝诺悖论错在哪里",
+          "芝诺悖论是怎么被推翻的",
+          "阿喀琉斯追乌龟",
+          "两分法悖论"
+        ],
+        "en": [
+          "Zeno's paradox",
+          "Zeno's paradox explained",
+          "Zeno's paradox solution",
+          "Achilles and the tortoise",
+          "dichotomy paradox"
+        ]
+      },
+      "relatedPages": [
+        "sequences-series",
+        "limits-epsilon"
+      ]
+    },
+    {
+      "id": "supertask",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "超任务：无穷多件事能做完吗",
+        "en": "Supertasks: can infinitely many things be finished?"
+      },
+      "desc": {
+        "zh": "求和回答什么时候追上。“做完”有两个意思：每一步都做了，或者做了最后一步。汤姆森的灯说明，知道之前每一刻，不等于知道最后那一刻。",
+        "en": "The sum answers when. “Finished” can mean that every step has been done or that a last step has been done. Thomson’s lamp shows that knowing every earlier moment need not fix the final one."
+      },
+      "aliases": {
+        "zh": [
+          "超任务",
+          "汤姆森的灯"
+        ],
+        "en": [
+          "supertask",
+          "Thomson's lamp"
+        ]
+      },
+      "relatedPages": [
+        "sequences-series"
+      ]
+    },
+    {
+      "id": "sorites-vagueness",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "沙堆悖论与模糊：三种理论",
+        "en": "The sorites paradox and vagueness: three theories"
+      },
+      "desc": {
+        "zh": "少一粒没关系，说一百次就出问题。隐藏的界线、许多条线都可以、真分程度，各保住一样东西，也各付一样代价。",
+        "en": "One grain makes no difference, until you say it a hundred times. A hidden line, many acceptable lines and degrees of truth each keep something and each pay for it."
+      },
+      "aliases": {
+        "zh": [
+          "沙堆悖论",
+          "秃头悖论",
+          "连锁悖论",
+          "模糊性"
+        ],
+        "en": [
+          "sorites paradox",
+          "sorites paradox examples",
+          "paradox of the heap",
+          "vagueness",
+          "supervaluationism",
+          "epistemicism"
+        ]
+      },
+      "relatedPages": [
+        "how-arguments-work",
+        "what-blood-pressure-means"
+      ]
+    },
+    {
+      "id": "identity-over-time",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "忒修斯之船：变了以后还是同一个吗",
+        "en": "The Ship of Theseus: the same thing after change?"
+      },
+      "desc": {
+        "zh": "同样的木料和不中断的历史平时走在一起，霍布斯的第二艘船把它们拆开。主要的回答各有代价，没有公认的赢家。",
+        "en": "Same matter and unbroken history usually go together, and Hobbes’s second ship pulls them apart. The main answers each have a cost, and none is generally accepted."
+      },
+      "aliases": {
+        "zh": [
+          "忒修斯之船",
+          "忒修斯之船是什么意思",
+          "特修斯之船",
+          "同一性"
+        ],
+        "en": [
+          "Ship of Theseus",
+          "Ship of Theseus paradox",
+          "identity over time"
+        ]
+      },
+      "relatedPages": [
+        "what-consciousness-is"
+      ]
+    },
+    {
+      "id": "liar-self-reference",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "说谎者悖论与互相指着的句子",
+        "en": "The liar paradox and sentences that point at each other"
+      },
+      "desc": {
+        "zh": "顺着“谁说谁”绕成一圈时，圈上有单数个“假”就没有说得通的安排，双数个就有两种。主要的解法是分层、不真不假、又真又假。",
+        "en": "When statements form a circle, an odd number of “false” leaves no consistent assignment and an even number leaves two. The main solutions are levels, gaps and gluts."
+      },
+      "aliases": {
+        "zh": [
+          "说谎者悖论",
+          "这句话是假的",
+          "自指"
+        ],
+        "en": [
+          "liar paradox",
+          "this sentence is false",
+          "self-reference"
+        ]
+      },
+      "relatedPages": [
+        "what-computers-cannot-compute"
+      ]
+    },
+    {
+      "id": "paradox-resolution-cost",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "解决一个悖论的代价",
+        "en": "What solving a paradox costs"
+      },
+      "desc": {
+        "zh": "每种解法都要放弃一句看上去对的话。比较解法时看：这句话别处要不要用，能不能解释为什么会上当，换个说法会不会复发，有没有别的用处。",
+        "en": "Every solution gives up something that looked right. Compare them by whether it is needed elsewhere, whether they explain the mistake, whether the paradox returns, and whether they are useful beyond it."
+      },
+      "aliases": {
+        "zh": [
+          "什么是悖论",
+          "悖论是什么意思"
+        ],
+        "en": [
+          "what is a paradox",
+          "famous paradoxes explained",
+          "how to solve a paradox"
+        ]
+      },
+      "relatedPages": [
+        "how-arguments-work",
+        "how-science-decides"
+      ]
+    },
+    {
+      "id": "paradox-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "悖论的前沿（2026 年 12 月）",
+        "en": "Paradoxes: what is still open (December 2026)"
+      },
+      "desc": {
+        "zh": "空间和时间是否无限可分还没有实验答案；关于模糊性和真矛盾，专家意见分散；忒修斯之船在 22 个地方的调查里也没有一致答案。",
+        "en": "Experiment has not shown whether space and time divide without end. Experts are split on vagueness and true contradictions, and a survey in 22 places found no common answer to the ship."
+      },
+      "aliases": {
+        "zh": [
+          "空间是连续的吗",
+          "时间有最小单位吗"
+        ],
+        "en": [
+          "is space continuous",
+          "is time continuous or discrete"
+        ]
+      },
+      "relatedPages": [
+        "how-science-decides"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "slug": "why-achilles-catches-the-tortoise",
+  "kind": "essay",
+  "created": "2026-12-24",
+  "category": "philosophy",
+  "subtopic": "reasoning",
+  "stage": "senior",
+  "path": "philosophy/reasoning/why-achilles-catches-the-tortoise/",
+  "tags": [
+    {
+      "zh": "悖论",
+      "en": "Paradoxes"
+    },
+    {
+      "zh": "哲学",
+      "en": "Philosophy"
+    },
+    {
+      "zh": "逻辑",
+      "en": "Logic"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；古籍引文、哲学上的说法和调查数字在写作时对照过公开来源，清单见 BRIEF.md；模型的结果由页面代码算出，并用另一种算法在测试里重算过。没有经过真人专家审阅。",
+    "en": "Written by Claude Code (claude-opus-5-6). Quotations, philosophical positions and survey figures were checked against published sources while writing, listed in BRIEF.md. The models’ results come from the page’s own code and are recomputed in tests with a different algorithm. No human expert has reviewed it."
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    },
+    {
+      "run": "tools/labs.cjs",
+      "writes": [
+        "figures/ch*-model.html"
+      ]
+    }
+  ],
+  "dynamicKeys": {
+    "u": [
+      "pct",
+      "of",
+      "m",
+      "s",
+      "ms",
+      "gr"
+    ],
+    "ch2.say": [
+      "wait",
+      "zero",
+      "same",
+      "slower",
+      "still",
+      "gap",
+      "many",
+      "ever"
+    ],
+    "ch4.st": [
+      "on",
+      "off",
+      "open"
+    ],
+    "ch4.say": [
+      "wait",
+      "flip.on",
+      "flip.off",
+      "flip.open",
+      "flip.no",
+      "fit",
+      "unfit",
+      "told",
+      "can"
+    ],
+    "ch5.pick": [
+      "rest",
+      "move",
+      "nei"
+    ],
+    "ch5.say": [
+      "wait",
+      "steady",
+      "slow",
+      "top",
+      "wall"
+    ],
+    "ch6.st": [
+      "line",
+      "many",
+      "deg"
+    ],
+    "ch6.c": [
+      "line",
+      "many",
+      "deg"
+    ],
+    "ch6.th": [
+      "line",
+      "many",
+      "deg"
+    ],
+    "ch6.say": [
+      "line",
+      "many",
+      "deg",
+      "thin"
+    ],
+    "ch7.say": [
+      "start",
+      "part",
+      "a",
+      "ajump",
+      "b",
+      "both",
+      "none"
+    ],
+    "ch8.t": [
+      "selfT",
+      "selfF",
+      "otherT",
+      "otherF",
+      "factT",
+      "factF"
+    ],
+    "ch8.say": [
+      "wait",
+      "zero",
+      "one",
+      "more"
+    ]
+  }
+}
