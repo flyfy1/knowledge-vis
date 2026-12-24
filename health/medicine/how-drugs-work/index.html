@@ -137,6 +137,7 @@
     <div class="kicker" data-i18n="hero.kicker">健康与身体 · 医学 · 一篇可以动手的长文</div>
     <h1 data-i18n="hero.title">药是怎么起作用的</h1>
     <p class="sub" data-i18n-html="hero.sub">一粒几毫克的药，怎么知道该去身体的哪里、<br>做什么？</p>
+    <p class="note" data-i18n-html="hero.nodoc"><strong>这篇文章由 AI 写成，没有医生审阅过。</strong>有症状请就医；不要因为读了它，就自己开始吃药、停药或改药。</p>
     <p class="lead" data-i18n-html="hero.lead">咽下一粒十毫克的降压药，里面没有导航，也没有马达，它只是随胃肠蠕动融化、混进血液，被心脏泵到全身每一个角落。十几分钟到一小时后，血压开始往下走，可肝脏、肌肉、头发并没有一起出事。<strong>几毫克的粉末进了一个七十公斤的身体，既不是“指哪打哪”，也不是“全靠玄学”。它靠的是数量巨大的分子在热运动里随机碰撞，只与形状、电荷刚好吻合的那一类蛋白结合；结合以后是打开开关、卡死开关还是只推开一半，决定了药效；而穿过肠壁和肝脏时留下多少、被酶拆掉多少，决定了血液里还剩几成。</strong>第 1 章从一粒药里有多少个分子讲起，看它找的四类靶点。第 2 章讲占位曲线：浓度、亲和力和竞争性拮抗。第 3 章讲激动剂、部分激动剂，以及效价和效能为什么不是一回事。第 4 章讲选择性和副作用为什么是同一枚硬币的两面。第 5 章讲口服药从嘴到血的路：吸收、首过效应和生物利用度。第 6 章讲肝酶、西柚汁和前药。第 7 章讲抗生素为什么对病毒没用。第 8 章讲临床试验里安慰剂、自然恢复和回归均值怎么混在一起。第 9 章讲一个新药怎么走完三期试验、为什么九成会半路死掉，并清点哪些关于吃药的说法站住了。第 10 章是前沿，第 11 章教你读一张药品说明书。</p>
     <p class="note" data-i18n-html="hero.note">这篇文章是 AI 写的。页面上的八个模型都是简化的数学玩具：数字由代码按标准药理学与药代动力学公式现场算出，每章最后写明模型省掉了什么。这里讲的是药物在人体内起作用的机制与证据规则，不是个人用药建议；调整处方药、停药或叠加非处方药前应先咨询医生或药师。读之前最好知道半衰期、稳态平台和治疗窗（<a href="../../../biology/body/body-in-balance/#ch2">《身体怎样守住平衡》第 2 章</a>、<a href="../../../biology/body/body-in-balance/#ch6">第 6 章</a>）、酶怎样加速反应（<a href="../../../biology/cells/enzymes/#step0">《酶》那一课</a>），以及随机对照试验和回归均值（<a href="../../../probability/inference/how-we-know-what-causes-what/#ch2">《怎么知道是 A 导致了 B》第 2 章</a>、<a href="../../../probability/everyday/numbers-lie/#c1">《数字没有说谎，结论却错了》第 1 章</a>）。这些只链接，不重讲。</p>
     <details class="page-provenance" data-developer="Antigravity" data-edition="antigravity-how-drugs-work-20261210" data-source-revision="6c9528b2cdc7066a0ec687dec26d48ca3821bbf6" data-model="gemini-4-hydrogen" data-thinking="thinking medium"><summary><span class="provenance-zh" lang="zh-CN">Antigravity 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Antigravity · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Antigravity（Gemini 4 Hydrogen）基于模型知识撰写，并于 2026-12-10 经 Antigravity（Gemini 4 Hydrogen）独立复核（实证数字来自模型知识，未逐一查证原始文献）。</span><span class="provenance-en" lang="en">Written by Antigravity (Gemini 4 Hydrogen) from model knowledge; independently reviewed by Antigravity (Gemini 4 Hydrogen) on 2026-12-10 (empirical figures recalled from model knowledge without primary-source lookup).</span></p><p><span class="provenance-zh" lang="zh-CN">模型：gemini-4-hydrogen · 思考深度：thinking medium</span><span class="provenance-en" lang="en">Model: gemini-4-hydrogen · Thinking: thinking medium</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：药是怎么起作用的。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: How Drugs Work.</span></p><p>antigravity-how-drugs-work-20261210 · <a href="https://github.com/flyfy1/knowledge-vis/commit/6c9528b2cdc7066a0ec687dec26d48ca3821bbf6"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 6c9528b2</a></p></details>
@@ -332,7 +333,7 @@
   <p class="say" id="c5Say" aria-live="polite"></p>
 </figure></div>
   <div class="wrap">
-    <p class="take" data-i18n-html="ch5.limit">一室模型把整个人体当成一个瞬间混匀的大水桶，也没有考虑食物怎样把胃排空拖慢（降低 $k_a$、延后达峰时间），或者缓释片怎样靠人为把 $k_a$ 压得很低来把锯齿磨平。但它用四个参数就把“为什么有些药一天吃三次、有些一天一次”“为什么漏服通常不建议补双倍”说透了。</p>
+    <p class="take" data-i18n-html="ch5.limit">一室模型把整个人体当成一个瞬间混匀的大水桶，也没有考虑食物怎样把胃排空拖慢（降低 $k_a$、延后达峰时间），或者缓释片怎样靠人为把 $k_a$ 压得很低来把锯齿磨平。但它用四个参数就把“为什么有些药一天吃三次、有些一天一次”“为什么漏服通常不建议补双倍”说透了。真漏服了，按说明书做或问药师：各种药的规矩不一样，避孕药尤其如此。</p>
   </div>
 </section>
 <section class="ch" id="ch6">
@@ -344,7 +345,7 @@
     <p data-i18n-html="ch6.p2">西柚汁（葡萄柚汁）和很多药物说明书上写得吓人的“禁忌”，故事就发生在这第一道门上。西柚汁里的呋喃香豆素会<strong>不可逆地破坏小肠上皮细胞里的 CYP3A4</strong>，但喝进去的这点量通常来不及对肝脏里的大部队造成同等打击。在监管机构常用的机理静态相互作用模型里，如果某个药本来有 $f_m = 90\%$ 靠 CYP3A4 清除、肠壁正常只放行 $F_G = 0.30$（七成在过肠壁时就被拆掉了），喝下一杯西柚汁把肠壁酶活性压到原来的 20%（$a_G = 0.2$、肝脏 $a_H = 1$），肠壁放行率 $F_G'$ 会从 0.30 猛跳到 0.68（肠壁放行率翻了 2.27 倍），导致全身总暴露量（曲线下面积 AUC）一口气翻了 2.27 倍！非洛地平、辛伐他汀、阿托伐他汀和部分免疫抑制剂都吃过这个亏——不是西柚汁毒，而是它把你吃进去的药原本“预算好要浪费掉的那七成”全放进了血里。</p>
     <figure class="dia" id="dg-cyp" data-dg="cyp"><svg viewBox="0 0 360 220" role="img" data-i18n-aria="dg.cyp.aria" aria-label="示意图：对比正常状态与喝西柚汁后小肠壁和肝脏 CYP3A4 酶活性的变化，西柚汁显著压低肠壁酶活性而肝脏酶活性基本不变"><rect x="12" y="18" width="160" height="182" rx="10" fill="#141821" stroke="#2b3242"/><text x="24" y="42" font-size="14" class="c" data-i18n="dg.cyp.normTitle">正常服药</text><text x="24" y="80" font-size="13" data-i18n="dg.cyp.gut">肠壁 CYP3A4</text><rect x="24" y="92" width="136" height="14" rx="4" fill="#2b3242"/><rect x="24" y="92" width="96" height="14" rx="4" fill="#63c7e6"/><text x="24" y="136" font-size="13" data-i18n="dg.cyp.liver">肝脏 CYP3A4</text><rect x="24" y="148" width="136" height="14" rx="4" fill="#2b3242"/><rect x="24" y="148" width="96" height="14" rx="4" fill="#7ad6a0"/><text x="24" y="184" font-size="13" class="m" data-i18n="dg.cyp.normNote">两道门正常拦截</text><rect x="188" y="18" width="160" height="182" rx="10" fill="#141821" stroke="#2b3242"/><text x="200" y="42" font-size="14" class="r" data-i18n="dg.cyp.gfTitle">喝西柚汁后</text><text x="200" y="80" font-size="13" data-i18n="dg.cyp.gut">肠壁 CYP3A4</text><rect x="200" y="92" width="136" height="14" rx="4" fill="#2b3242"/><rect x="200" y="92" width="22" height="14" rx="4" fill="#f07a6d"/><text x="200" y="136" font-size="13" data-i18n="dg.cyp.liver">肝脏 CYP3A4</text><rect x="200" y="148" width="136" height="14" rx="4" fill="#2b3242"/><rect x="200" y="148" width="96" height="14" rx="4" fill="#7ad6a0"/><text x="200" y="184" font-size="13" class="r" data-i18n="dg.cyp.gfNote">肠门被关，药量翻倍</text></svg><figcaption data-i18n-html="dg.cyp.cap">图 5　西柚汁与强肝酶抑制剂的不同打法：西柚汁主要不可逆破坏小肠壁上的 CYP3A4（绿条几乎不受影响，肠壁酶活性大幅掉底），但对高首过损耗的药物来说，光打开肠壁这一道门就足以让血药浓度翻倍。示意。</figcaption></figure>
     <p data-i18n-html="ch6.p3">如果换成一个<strong>全身性肝酶抑制剂</strong>（比如抗真菌药酮康唑、伊曲康唑，或某些大环内酯类抗生素，把肝脏酶活性压到 $a_H = 0.1$），系统清除率跟着暴跌，AUC 可以直接冲上 5.3 倍，连半衰期都会被拉长好几倍。相反，如果是<strong>酶诱导剂</strong>（比如利福平、卡马西平，或者草药圣约翰草），它们会让肝细胞加速合成更多的酶，把合并使用的避孕药、抗凝药或抗排异药拆得太快，导致药效莫名其妙失效。</p>
-    <p data-i18n-html="ch6.p4">还有一种刚好反过来的情况，叫<strong>前药</strong>（Prodrug）：药厂故意造出一个本身没活性的“半成品”，等着人体自己的肝酶把它切一刀变成真正干活的活性代谢物。最著名的两个例子是止痛药可待因（靠 CYP2D6 变成吗啡）和抗血小板药氯吡格雷（靠 CYP2C19 激活）。在模型里勾选“前药”并把肝酶压到 0.1 倍：原本的药物本身在血里虽然没少，但真正干活的活性产物暴跌到原来的 0.53 倍——如果一个做完心脏支架的病人同时吃了强抑制 CYP2C19 的奥美拉唑（或者天生就是慢代谢基因型），氯吡格雷就会像没吃一样。</p>
+    <p data-i18n-html="ch6.p4">还有一种刚好反过来的情况，叫<strong>前药</strong>（Prodrug）：药厂故意造出一个本身没活性的“半成品”，等着人体自己的肝酶把它切一刀变成真正干活的活性代谢物。最著名的两个例子是止痛药可待因（靠 CYP2D6 变成吗啡）和抗血小板药氯吡格雷（靠 CYP2C19 激活）。在模型里勾选“前药”并把肝酶压到 0.1 倍：原本的药物本身在血里虽然没少，但真正干活的活性产物暴跌到原来的 0.53 倍——如果一个做完心脏支架的病人同时吃了会抑制 CYP2C19 的奥美拉唑（或者天生就是慢代谢基因型），氯吡格雷的保护就可能变弱。正在同时吃这两种药的人，请问医生要不要换胃药，<strong>不要自己停掉任何一种，尤其是氯吡格雷：装了支架后停得太早，支架里可能形成血栓。</strong></p>
   </div>
   <div class="wide"><figure class="lab" id="lab6">
   <h3 data-i18n="ch6.model.title">药物相互作用静态模型：肠壁门、肝脏门与前药</h3>
@@ -462,7 +463,7 @@
     <p data-i18n-html="ch9.p3">用前面八章建立起来的靶点、占位、代谢和试验尺子，现在可以给日常生活中最常听到的六条“吃药常识”做一次盘点：</p>
     <figure class="dia" id="dg-ledger" data-dg="ledger"><svg viewBox="0 0 360 250" role="img" data-i18n-aria="dg.ledger.aria" aria-label="示意图：六行表格对照列出六种常见用药说法及其依据结论"><rect x="12" y="14" width="336" height="32" rx="6" fill="#141821" stroke="#2b3242"/><text x="24" y="34" font-size="13" data-i18n="dg.ledger.r1">感冒发烧吃抗生素好的快</text><text x="336" y="34" font-size="13" text-anchor="end" class="r" data-i18n="dg.ledger.v1">站不住（无靶点）</text><rect x="12" y="54" width="336" height="32" rx="6" fill="#141821" stroke="#2b3242"/><text x="24" y="74" font-size="13" data-i18n="dg.ledger.r2">西柚汁配部分降压/降脂药会出事</text><text x="336" y="74" font-size="13" text-anchor="end" class="n" data-i18n="dg.ledger.v2">站住了（肠酶翻倍）</text><rect x="12" y="94" width="336" height="32" rx="6" fill="#141821" stroke="#2b3242"/><text x="24" y="114" font-size="13" data-i18n="dg.ledger.r3">止痛药能“精准找到”哪里痛</text><text x="336" y="114" font-size="13" text-anchor="end" class="r" data-i18n="dg.ledger.v3">站不住（全身分布）</text><rect x="12" y="134" width="336" height="32" rx="6" fill="#141821" stroke="#2b3242"/><text x="24" y="154" font-size="13" data-i18n="dg.ledger.r4">仿制药生物等效性 80%–125%</text><text x="336" y="154" font-size="13" text-anchor="end" class="n" data-i18n="dg.ledger.v4">站住了（含窄窗例外）</text><rect x="12" y="174" width="336" height="32" rx="6" fill="#141821" stroke="#2b3242"/><text x="24" y="194" font-size="13" data-i18n="dg.ledger.r5">天然草药无毒、不跟西药打架</text><text x="336" y="194" font-size="13" text-anchor="end" class="r" data-i18n="dg.ledger.v5">站不住（照样诱抑酶）</text><rect x="12" y="214" width="336" height="32" rx="6" fill="#141821" stroke="#2b3242"/><text x="24" y="234" font-size="13" data-i18n="dg.ledger.r6">维 C 能预防普通感冒</text><text x="336" y="234" font-size="13" text-anchor="end" class="g" data-i18n="dg.ledger.v6">基本站不住</text></svg><figcaption data-i18n-html="dg.ledger.cap">图 7　关于吃药的六条常见说法账本：对照靶点、代谢与对照试验证据，哪些站住了、哪些站不住、哪些要看情况。</figcaption></figure>
     <ol>
-      <li data-i18n-html="ch9.l1"><strong>“感冒发烧吃阿莫西林好得快”</strong>——<strong>站不住</strong>。普通感冒和流感九成以上是病毒，抗生素没有靶点，所谓“吃完三天好了”大多是第 8 章的自然病程。</li>
+      <li data-i18n-html="ch9.l1"><strong>“感冒发烧吃阿莫西林好得快”</strong>——<strong>站不住</strong>。普通感冒绝大多数由病毒引起，流感全是病毒引起的，抗生素没有靶点，所谓“吃完三天好了”大多是第 8 章的自然病程。但医生看过之后给你开了抗生素，就按医嘱吃，不要自己停。</li>
       <li data-i18n-html="ch9.l2"><strong>“吃他汀或氨氯地平/非洛地平别喝西柚汁”</strong>——<strong>站住了</strong>。对经肠壁 CYP3A4 首过代谢比例高的药（尤其是非洛地平、辛伐他汀等），一杯西柚汁真能把吸收量抬高几倍。</li>
       <li data-i18n-html="ch9.l3"><strong>“止痛药知道自己该去膝盖还是去牙龈”</strong>——<strong>站不住</strong>。它随血液去到全身，只是在发炎合成前列腺素的部位恰好碰上了它的酶靶点。</li>
       <li data-i18n-html="ch9.l4"><strong>“仿制药必须和原研药在血液里一模一样才算合格”</strong>——<strong>部分站住、需看标准</strong>。各国药监要求的生物等效性核心指标是曲线下面积（AUC）和峰浓度（$C_{\max}$）的 90% 置信区间落在原研药的 80%–125% 之间（注意这是几何均数比值的区间边界，实测均值差通常在几个百分点内）；对绝大多数药这足够等效，但对治疗指数极窄的药（如左甲状腺素、华法林、部分抗癫痫药），换厂牌时医生仍常建议复查指标。</li>
@@ -490,12 +491,12 @@
     <h2 data-i18n="ch11.title">怎样读一张药品说明书</h2>
     <p class="law" data-i18n-html="ch11.law">拿到一盒新药，不需要把几千字的说明书从头背到尾。带着前面十章的问题，只盯住六个固定栏目，三分钟就能把真正关乎安全和药效的信息挑出来。</p>
     <ul class="qs">
-      <li data-i18n-html="ch11.q1"><strong>先看通用名，不只看商品名。</strong> 盒子上印着大字“某某灵”“某某宁”是商品名，下面括号或小字写的才是成分通用名（比如“对乙酰氨基酚”“布洛芬”）。同时吃两种感冒药或止痛药前先核对通用名——很多复方感冒药里都偷偷装着同一份对乙酰氨基酚，叠在一起很容易把肝脏的谷胱甘肽耗光。</li>
+      <li data-i18n-html="ch11.q1"><strong>先看通用名，不只看商品名。</strong> 盒子上印着大字“某某灵”“某某宁”是商品名，下面括号或小字写的才是成分通用名（比如“对乙酰氨基酚”“布洛芬”）。同时吃两种感冒药或止痛药前先核对通用名——很多复方感冒药里都偷偷装着同一份对乙酰氨基酚，叠在一起很容易超量，伤到肝脏。如果发现吃得超过了说明书的上限，哪怕没有不舒服，也要马上求医：症状可能 12 小时以后才出现。</li>
       <li data-i18n-html="ch11.q2"><strong>核对适应症与禁忌。</strong> 适应症写的是这药在三期临床试验里<strong>被证明过有效</strong>的用途，不是“差不多都能治”；禁忌症写的是已经确认会出大事的人群（比如对成分过敏、特定孕期、严重肝肾衰竭或正在吃某类冲突药），看到禁忌直接停下来问医生。</li>
       <li data-i18n-html="ch11.q3"><strong>看用法用量里的“时间”和“饭前饭后”。</strong> 一天三次通常是指尽量均匀间隔（接近第 5 章的固定 τ），而不是三顿饭挤在白天八小时里吃；写着“空腹”多半是为了避免食物拖慢或抢走吸收（保护 fa），写着“随餐”多半是脂溶性药需要胆汁帮忙溶解，或者为了减少对胃黏膜的刺激；写着“不可掰开或嚼碎”的是缓释/控释或肠溶制剂，一嚼碎就把整天的剂量在半小时内全倒进血里。</li>
       <li data-i18n-html="ch11.q4"><strong>学会读不良反应里的“十分常见 / 常见 / 偶见”和对照表。</strong> 国际通用的频率分档是：十分常见（≥ 10%）、常见（1%–10%）、偶见（0.1%–1%）、罕见（0.01%–0.1%）。更关键的是看后面的临床试验对照表：如果说明书写着“头晕：用药组 8%，安慰剂组 7%”，说明大多数头晕其实来自第 8 章的自然波动和背景噪声，而不是药的锅；相反，如果用药组 12%、安慰剂组 1%，那就是实打实的药物反应。</li>
       <li data-i18n-html="ch11.q5"><strong>扫一眼药物相互作用与肝肾功能调整。</strong> 家里有长期在吃的降压药、降脂药、抗凝药或抗抑郁药，或者平时习惯喝西柚汁、吃圣约翰草保健品，一定要看这一栏有没有提到“CYP3A4 / CYP2D6 / CYP2C19 强抑制剂或诱导剂”，以及“肾小球滤过率（eGFR）低于多少需要减半剂量”。</li>
-      <li data-i18n-html="ch11.q6"><strong>留意黑框警告（如有）和特殊人群。</strong> 妊娠期和哺乳期用药提示、儿童或老年人减量提示，以及放在说明书最顶端的黑框警告，标出的都是第 4 章毒性曲线上虽然少见但后果极重的那一端。读懂它不是为了吓得不敢吃药，而是知道该在什么信号出现时（例如异常出血、黄疸、肌肉剧痛或皮疹）立刻停药就医。</li>
+      <li data-i18n-html="ch11.q6"><strong>留意黑框警告（如有）和特殊人群。</strong> 妊娠期和哺乳期用药提示、儿童或老年人减量提示，以及放在说明书最顶端的黑框警告，标出的都是第 4 章毒性曲线上虽然少见但后果极重的那一端。读懂它不是为了吓得不敢吃药，而是知道出现哪些信号（例如异常出血、黄疸、肌肉剧痛或皮疹）要马上联系医生，问清要不要停药：有些药自己突然停掉反而危险。<strong>嘴唇、脸、舌头或喉咙肿，喘不上气，皮疹起水疱或脱皮，出血止不住，有任何一样就立刻打急救电话（中国大陆 120，美国 911，英国 999，欧盟 112）。</strong></li>
     </ul>
     <p class="sum" data-i18n-html="ch11.sum">一粒几毫克的药，靠阿伏伽德罗数量级的分子在血液里随机碰撞，凭三维形状与电荷找到受体、酶、通道或转运体；它的占位比例服从质量作用定律，效价和效能由内在放大能力与亲和力分别决定，选择性和副作用不过是主靶点与表亲靶点或不同组织之间的浓度落差。穿过肠壁与肝脏首过消除后活下来的比例，与肝酶清除和三期对照试验一起，划出了这粒药真正能帮你、又不会伤你的那条窄窗。</p>
   </div>
@@ -520,10 +521,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p>本文由 Antigravity（Gemini 4 Hydrogen）基于模型知识撰写，尚未经独立复核。数学模型与参考参数详见 <code>BRIEF.md</code> 与 <code>models.js</code>。</p></div></footer>
 
-<script src="models.js?v=20261224a"></script>
-<script src="copy.zh.js?v=20261224a"></script>
-<script src="copy.en.js?v=20261224a" onerror="void 0"></script>
-<script src="app.js?v=20261224a"></script>
+<script src="models.js?v=20261224h1"></script>
+<script src="copy.zh.js?v=20261224h1"></script>
+<script src="copy.en.js?v=20261224h1" onerror="void 0"></script>
+<script src="app.js?v=20261224h1"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>
 </html>

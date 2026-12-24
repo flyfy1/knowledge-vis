@@ -126,3 +126,8 @@ Footer issue/page numbers were written from memory and are flagged as such in bo
   - Exact journal issue numbers and minor unpinned details (e.g., exact Cochrane antenatal steroid trial year span, exact Sumner 2016/2019 follow-up details) were reviewed from model knowledge without live web lookup.
   - Note in `models.js` (`subgroups` ch6): `expWrong` uses `P.rr < 1 ? Phi(zK) : 0.5`, which assumes `P.rr <= 1`; the UI slider `c6Rr` is bounded `[0.6, 1]`, so `P.rr > 1` is unreachable in the lab.
   - Essay remains unregistered draft until the registrar creates `health` / `health/evidence` and moves the `number needed to treat` / `number needed to harm` aliases.
+
+## Safety reading, 2026-12-24
+
+No doctor has reviewed this page. The first screen now says so (key `hero.nodoc`, the same sentence on every medical page).
+- Chapter 9: do not stop a medicine or skip a screening test because of this page. Same principle as medlineplus.gov on clopidogrel and warfarin; the aspirin page was not opened.

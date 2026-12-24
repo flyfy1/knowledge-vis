@@ -20,7 +20,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261224c",
+  "version": "20261224h1",
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成；标准限值、统计数字和事故经过在写作时对照过公开来源，清单见 BRIEF.md；模型数字由页面代码算出并有测试钉住。同日由另一个没有参与写作的 Claude 会话独立评审并改正。",
     "en": "Written by Claude Code (claude-opus-5-6). Limits, statistics and the accounts of incidents were checked against published sources while writing, listed in BRIEF.md. Model numbers come from the page’s own code and are pinned by tests. Reviewed and corrected the same day by a separate Claude session that took no part in the writing."

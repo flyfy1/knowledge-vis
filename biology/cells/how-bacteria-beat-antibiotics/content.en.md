@@ -26,6 +26,8 @@ kicker: Biology · Cells · A hands-on essay
 
 The drug has not changed.<br>So why does it cure less and less? {.sub}
 
+**An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#nodoc .note}
+
 Because the list of bacteria has changed. In a large crowd of bacteria there are often a very few that happen not to be harmed by a given drug. **The drug kills those it can harm, leaves the others, and the others multiply.** Next time you are facing a different crowd. Bacteria can also copy a resistance gene straight to a neighbour, even one of another species. The more a drug is used, the faster the list changes. No bacterium has “learned” to resist, and no human body has “got used to” the drug. What changed is who is still alive. A superbug is simply a bacterium that several drugs no longer harm. It is not necessarily nastier, only harder to treat. {.lead}
 
 An AI wrote this essay. It explains how things work and is not medical advice: whether to take an antibiotic, and for how long, is a question for whoever prescribes it. The models are small toys with rates and units I made up, and I say so where they appear. Real-world numbers were checked against sources, and the notes at the end say where I read only an abstract. Drug levels, doses and the “window” are covered in [[body-in-balance#ch8|How the Body Keeps Things Steady, chapter 8]]. The general story of variation and selection is in [[how-evolution-works|How Evolution Works]]. This page stays with bacteria. {.note}
@@ -498,7 +500,7 @@ Get three things clear: whether it is bacterial, how to take it and until which 
 - **“Is this a bacterial infection? Do I need a test?”** Sometimes it is obvious and sometimes the answer has to wait for a result. “Let's hold off and watch for two days” is a treatment plan as well, not a brush-off. {#q1}
 - **“How much, how often, and which day do I stop?”** Write it down. Ask what to do if you miss a dose. {#q2}
 - **“What should I do if I'm better very soon, or if it makes me feel bad?”** This one question can save you from stopping early on your own. {#q3}
-- **“What should make me come straight back?”** For example getting steadily worse, trouble breathing, confusion or a rash. Emergency signs are listed in [[how-the-immune-system-decides#ch7|How the Immune System Works, chapter 7]]. {#q4}
+- **“What should make me come straight back?”** For example getting steadily worse, a rash, or severe or bloody diarrhoea, even after the course has ended. **For trouble breathing, confusion, swelling of the lips, face, tongue or throat, or a blistering or peeling rash, do not wait to go back: call the emergency number at once (911 in the US, 999 in the UK, 112 in the EU, 120 in mainland China).** More emergency signs are listed in [[how-the-immune-system-decides#ch7|How the Immune System Works, chapter 7]]. {#q4}
 - **Tell them, without being asked,** about any drug allergy and any antibiotics you took recently. It affects which one they choose. {#q5}
 
 The question to leave out is “could I have some antibiotics just to be safe?” Against a virus they do not make you safer. They only put your residents through a round of selection. Do not keep leftovers for next time or give them to anyone else. Ask a pharmacy what to do with them.

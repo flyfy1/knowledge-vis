@@ -125,3 +125,8 @@ Status 2026-12-23 (writer): complete in both languages; waiting for review. Not 
 
 Status 2026-12-23 (reviewer): READY. Not registered.
 Verified-By: Claude Code (claude-opus-5-6, thinking unavailable), independent review: sources, data reproduction, models, both languages, browser at 1280, 390 and 320 px
+
+## Safety reading, 2026-12-24
+
+No doctor has reviewed this page. The first screen now says so (key `hero.nodoc`, the same sentence on every medical page).
+- Chapters 5 and 11: nhs.uk shortness of breath (30 January 2024), heart palpitations (17 March 2026), chest pain; cdc.gov stroke signs (15 December 2026).

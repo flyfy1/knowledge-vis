@@ -85,3 +85,11 @@ Verified-By: Claude Code (claude-opus-5-6), separate session from the writer: mo
 Registered as health/body, stage senior. All 11 proposed edges added after checking each against its chapter. Back-links added on
 how-vaccines-work (ch1, ch2), body-in-balance (ch5), natural-selection (step 2), counting-permutations (step 2) and how-drugs-work (ch7).
 Not added: why-we-age ch6 (its subject is chronic inflammation from senescent cells; ch7 here is about acute infection).
+
+## Safety reading, 2026-12-24
+
+No doctor has reviewed this page. The first screen now says so in both languages (key `hero.nodoc`, the same sentence on every medical page).
+- Emergency numbers: 911, 999, 112 (digital-strategy.ec.europa.eu/en/policies/112, updated 23 November 2026), 120. All opened on 2026-12-24.
+- Chapter 7: nhs.uk sepsis (14 May 2026), meningitis (12 June 2026) and fever in children (3 January 2024). For a high temperature in a baby the first two say 999 or A&E, the third says 111; the text follows the more careful two.
+- Chapter 8: nhs.uk anaphylaxis (21 June 2023) and antibiotics (swelling of the mouth, face and lips).
+- Chapter 11: cdc.gov/cancer-preventing-infections/patients/fever.html (14 November 2024). Extending it to other causes of very low neutrophils is our reading.

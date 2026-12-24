@@ -59,3 +59,9 @@ Draft complete (`content.zh.md` ≈ 27,800 chars, `content.en.md` ≈ 13,000 wor
 - **Remaining caveats**:
   - Per owner's 2026-12-10 rule, primary papers were not opened during review; all recalled clinical trial numbers and 2025 frontier items (CagriSema Ph3, oral GLP-1 Ph3, UK UPF *Nat Med* 2025) remain unverified against primary PDFs.
   - `tests/models.cjs` still asserts `page.json` has no `status` (to be flipped at registration).
+
+## Safety reading, 2026-12-24
+
+No doctor has reviewed this page. The first screen now says so in both languages (key `hero.nodoc`, the same sentence on every medical page).
+- Chapter 8: gov.uk (MHRA), GLP-1 medicines: what you need to know (23 November 2026) for pancreatitis, pregnancy and the two months; acc.org SELECT summary for 8.0% and 6.5%, 40 months, 16.6% and 8.2%; the FDA label of Wegovy, sections 5.4 and 7.1, for low blood sugar with insulin or a sulfonylurea (seen as a search extract, the label itself was not opened).
+- Chapter 11: nimh.nih.gov eating disorders (December 2024). The list of groups who should ask a doctor first is our wording.
