@@ -5,6 +5,7 @@
      PACK_DIR=<package> node tests/urgent-clear-browser.cjs [part of a path]
    URGENT_OFF=1 leaves urgent-clear.js out: then it lists what would be covered. The reader is invented and lives in the
    test browser only: a hint, and a store that says notes are on. No server is asked; port 18951.
+   URGENT_SITE=https://knowledge.integ.life looks at the live pages instead (signed out only, never logs in).
    Also checked: the buttons come back, the keyboard still reaches the notes button beside a sign, a note can be made on
    the words of a sign, and the buttons do not flicker while scrolling. First of all, without a browser: every block with
    an emergency number is marked. */
@@ -13,7 +14,7 @@ const {chromium} = require('playwright');
 const {unmarked} = require('./urgent-signs.cjs');
 const DIR = process.env.PACK_DIR && path.resolve(process.env.PACK_DIR), OFF = !!process.env.URGENT_OFF, ONLY = process.argv[2] || '';
 if (!DIR) throw new Error('PACK_DIR is needed');
-const SITE = 'http://127.0.0.1:18951', SCREENS = process.env.URGENT_SCREENS ? JSON.parse(process.env.URGENT_SCREENS) : [[390, 844], [320, 640], [320, 568], [1180, 800]];
+const LIVE = process.env.URGENT_SITE, SITE = LIVE || 'http://127.0.0.1:18951', SCREENS = process.env.URGENT_SCREENS ? JSON.parse(process.env.URGENT_SCREENS) : [[390, 844], [320, 640], [320, 568], [1180, 800]];
 
 const TYPES = {html: 'text/html; charset=utf-8', js: 'text/javascript', mjs: 'text/javascript', css: 'text/css', json: 'application/json', svg: 'image/svg+xml', png: 'image/png', jpg: 'image/jpeg'};
 const server = http.createServer((q, s) => {
@@ -80,9 +81,9 @@ async function go(page, p, lang, signedIn) {
 (async () => {
   const missing = unmarked(); assert.deepEqual(missing, [], 'blocks with an emergency number that page.json does not list under "urgent"');
   const chosen = pages.filter(p => p.includes(ONLY)); assert.ok(chosen.length, 'no page with the marker');
-  await new Promise((ok, no) => server.listen(18951, '127.0.0.1', ok).on('error', no));
+  if (!LIVE) await new Promise((ok, no) => server.listen(18951, '127.0.0.1', ok).on('error', no));
   const browser = await chromium.launch(), found = {}, jobs = []; let runs = 0, failed = 0;
-  for (const screen of SCREENS) for (const lang of ['zh', 'en']) for (const signedIn of [true, false]) jobs.push([screen, lang, signedIn]);
+  for (const screen of SCREENS) for (const lang of ['zh', 'en']) for (const signedIn of LIVE ? [false] : [true, false]) jobs.push([screen, lang, signedIn]);
   const lane = async () => {
     for (let job; (job = jobs.shift());) {
       const [screen, lang, signedIn] = job, page = await open(browser, screen, lang, signedIn);
@@ -102,7 +103,7 @@ async function go(page, p, lang, signedIn) {
     await Promise.all([lane(), lane(), lane()]);
     for (const [p, l] of Object.entries(found)) { failed++; console.log(p); for (const [what, where] of Object.entries(l)) console.log('   ' + what + '\n      ' + where.join('\n      ')); }
     console.log(`${chosen.length} pages with urgent signs, ${runs} runs, ${failed} pages with a problem`);
-    if (!OFF && !failed) {
+    if (!OFF && !failed && !LIVE) {
       const page = await open(browser, [320, 640], 'zh', true), p = chosen[0]; await go(page, p, 'zh', true);
       const sign = page.locator('[data-urgent]').last(), notes = page.locator('kg-reader .open');
       await sign.evaluate(e => e.scrollIntoView({block: 'center', behavior: 'instant'})); await page.waitForTimeout(500);
