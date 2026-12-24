@@ -4,13 +4,14 @@ One generator makes every page, on the server and (later steps) on a reader's de
 bytes, whoever runs it.
 
 ```
-render(path, lang, sources, siteData) -> { files: { name: text }, single } or null
+render(path, lang, sources, siteData, options) -> { files: { name: text }, single } or null
 build(path, sources, siteData)        -> the committed files, as scripts/build-pages.cjs writes them
 ```
 
 - `sources`: `page.json`, `content.zh.md`, `content.en.md`, `page.css`, `layout.html`, `i18n.shell.js`, `figures/*.html`
-  of one page, as `{ name: text }`. Both languages are needed for either page: the structure check compares them, and
-  `i18n.js` holds both tables.
+  of one page, as `{ name: text }`.
+- `options.oneLanguage`: only `content.<lang>.md` is needed. The HTML is the same byte for byte. `i18n.js` keeps the other
+  language's table as `{}`, `copy.*.js` of the other language and `refs.json` are left out.
 - `siteData`: what a page takes from the rest of the site. Plain JSON, below.
 - `files`: `index.html` in that language and the generated `copy.zh.js`, `copy.en.js` or `i18n.js`, and `refs.json`.
 - `null`: the page has no English address.
