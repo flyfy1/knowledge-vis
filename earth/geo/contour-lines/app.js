@@ -164,7 +164,7 @@ function drawS4() {
   ln(c, ml, y0 + h, W - mr, y0 + h, C.muted, 1.5); ln(c, ml, y0, ml, y0 + h, C.muted, 1.5); tx(c, t('unitM'), ml + 4, y0 - 6, C.muted, 11, 'left');
   c.beginPath(); r.forEach((q, i) => { i ? c.lineTo(Xp(i), Yp(q.z)) : c.moveTo(Xp(i), Yp(q.z)); }); c.strokeStyle = '#4a5d80'; c.lineWidth = 1.5; c.setLineDash([4, 4]); c.stroke(); c.setLineDash([]);
   c.beginPath(); r.slice(0, st.k + 1).forEach((q, i) => { i ? c.lineTo(Xp(i), Yp(q.z)) : c.moveTo(Xp(i), Yp(q.z)); }); c.strokeStyle = C.cyan; c.lineWidth = 3; c.stroke();
-  for (let i = 1; i < r.length; i++) { const a = Math.floor(r[i - 1].z / IV0 + 1e-9), b = Math.floor(r[i].z / IV0 + 1e-9); if (a !== b && i <= st.k && Math.max(a, b) * IV0 < maxH('hill')) dt(c, Xp(i), Yp(Math.max(a, b) * IV0), 3, '#ffd97a'); }
+  for (let i = 1; i < r.length; i++) { const a = Math.floor(r[i - 1].z / IV0 + 1e-9), b = Math.floor(r[i].z / IV0 + 1e-9); if (a !== b && i <= st.k && levels('hill', IV0).includes(Math.max(a, b) * IV0)) dt(c, Xp(i), Yp(Math.max(a, b) * IV0), 3, '#ffd97a'); }
   dt(c, Xp(st.k), Yp(r[st.k].z), 5, C.orange);
 }
 function roS4() {
