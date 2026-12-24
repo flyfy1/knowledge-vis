@@ -236,8 +236,8 @@ function drawSky() {
   ctx.globalAlpha = 1;
   figure(ctx, cx, gy, -Math.PI / 2, 16);
   // compass words in fixed slots outside the arch
-  fitText(ctx, t('east'), cx - Ra - 18, gy + 5, 40, { size: 14, weight: 700, color: C.text, align: 'right' });
-  fitText(ctx, t('west'), cx + Ra + 18, gy + 5, 40, { size: 14, weight: 700, color: C.text, align: 'left' });
+  fitText(ctx, t('east'), cx - Ra - 18, gy - 6, 40, { size: 14, weight: 700, color: C.text, align: 'right' });
+  fitText(ctx, t('west'), cx + Ra + 18, gy - 6, 40, { size: 14, weight: 700, color: C.text, align: 'left' });
   fitText(ctx, t('overhead'), cx, gy - Ra - 22, W / 2, { size: 12, weight: 500, color: C.muted, align: 'center' });
   const p = pos(S.t);
   ctx.save(); ctx.globalAlpha = p.up ? 1 : 0.35; if (p.up) { ctx.shadowColor = C.sun; ctx.shadowBlur = 16; }

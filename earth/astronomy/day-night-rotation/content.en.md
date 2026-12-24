@@ -106,7 +106,7 @@ lampSlider: "Lamp position (around the ball)"
 What to try: drag the lamp all the way round the ball. The lit half always faces the lamp, and the white dashed line (the terminator) always crosses the rays at a right angle. When the lamp is on Sam’s side it is day for him; when it moves to the far side it is night. Then switch the lamp off: with no light, there is no day or night. {#s0hint .hint i18n=text}
 
 ::: strings
-s0readout: "Lamp at {a}°: exactly half of the ball is lit ({pct}%), and the terminator always crosses the light rays at a right angle. Where Sam stands it is {state}."
+s0readout: "Lamp at {a}°: exactly half of the ball is lit ({pct}%), and the terminator always crosses the light rays at a right angle. Where Sam stands: {state}."
 s0off: "Lamp off: the whole ball is dark, and there is no day or night at all."
 :::
 
@@ -125,7 +125,7 @@ Noon, sunset, midnight, sunrise and noon again, all in 24 hours. The Earth turns
 First take a walk round the Earth. Sam stands on the **equator**, the circle round the Earth’s widest part, equally far from both poles. {#x2p2 .explain}
 
 ::: html step2-3
-c8title: "The Earth from the side (move to another place)"
+c8title: "The Earth as you see it (move to another place)"
 s8lgKid: "Sam and the equator"
 s8lgPole: "North Pole"
 el8l: "How high you are (0° beside the equator, 90° above the North Pole)"
@@ -276,7 +276,7 @@ k6: "Speed"
 
 About 1670 km an hour at the equator, less towards the poles and almost nothing at the poles themselves. We do not feel it because the ground, the air and our bodies all move together at a steady speed, and the turning is very slow. {#x6p1 .explain}
 
-The Earth’s radius is about 6371 km, so the equator is 2 × π × radius, about 40 000 km, around. Covering that in 24 hours is faster than a jet plane. The further from the equator, the smaller the circle. **Latitude** says how far from the equator you are: 0° at the equator, 90° at the North Pole; Beijing is at about 40° north. The picture shows the Earth from the side, and the orange ring is the circle a person at that latitude travels round each day. How gentle is the turning? It is just once a day, so the “turning force” needed is less than 0.4% of gravity. It is like sitting in a plane in smooth flight, where the water in your cup stays level. {#s4e .explain}
+The Earth’s radius is about 6371 km, so the equator is 2 × π × radius, about 40,000 km, around. Covering that in 24 hours is faster than a jet plane. The further from the equator, the smaller the circle. **Latitude** says how far from the equator you are: 0° at the equator, 90° at the North Pole; Beijing is at about 40° north. The picture shows the Earth from the side, and the orange ring is the circle a person at that latitude travels round each day. How gentle is the turning? It is just once a day, so the “turning force” needed is less than 0.4% of gravity. It is like sitting in a plane in smooth flight, where the water in your cup stays level. {#s4e .explain}
 
 ::: html step6-2
 c4side: "Earth from the side: orange ring = the daily circle"
