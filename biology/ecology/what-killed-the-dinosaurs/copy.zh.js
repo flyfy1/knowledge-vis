@@ -109,7 +109,7 @@ window.ESSAY_COPY.zh = {
   "dg.crater.peak": "峰环",
   "dg.crater.drill": "2016 年钻孔",
   "dg.crater.wide": "约 180 到 200 公里",
-  "ch4.p3": "日期对得上吗？2013 年用氩测年法重测，撞击和灭绝相差不超过 3.2 万年，也就是在误差以内分不出先后，都在大约 6604 万年前 <span class=\"tag as\">只读摘要</span>（铀和氩怎么计时，见<a href=\"../../../earth/geo/how-rocks-form/#ch9\">怎么知道恐龙是 6600 万年前灭绝的</a>）。2021 年，四个实验室又在坑里的岩芯中找到了同一层铱 <span class=\"tag as\">只读摘要</span>。黏土和坑终于接上了。",
+  "ch4.p3": "日期对得上吗？2013 年用氩测年法重测，撞击和灭绝相差不超过 3.2 万年，也就是在误差以内分不出先后，都在大约 6604 万年前 <span class=\"tag as\">只读摘要</span>（铀和氩怎么计时，见<a href=\"../../../earth/geo/how-rocks-form/#ch9\">怎么知道恐龙是 6600 万年前灭绝的</a>）。2021 年，四个实验室又在坑里的岩芯中找到了同一层铱 <span class=\"tag as\">只读摘要</span>。黏土和坑终于接上了。恐龙骨头为什么不能用碳 14 测，见<a href=\"../../../history/evidence/how-carbon-dating-works/#ch9\">《碳 14 测年法的原理》第 9 章</a>。",
   "ch4.p4": "它是什么石头？2024 年对钌的测量说，它是一颗碳质小行星，来自木星轨道以外，不是彗星 <span class=\"tag as\">只读摘要</span>；2026 年对镍的测量进一步把它缩小到碳质陨石里的一类，叫 CO 球粒陨石，外加少数没有归类的 <span class=\"tag as\">只读摘要</span>。“是小行星”现在证据很强，“是哪一类”还很新，等别的实验室重复。（这些石头从哪来，见<a href=\"../../../earth/astronomy/how-the-solar-system-formed/#ch9\">太阳系剩下的边角料</a>。）",
   "ch4.p5": "撞击有多猛，取决于大小和速度。能量等于质量乘速度平方的一半，所以速度加倍，能量变四倍（<a href=\"../../../physics/mechanics/mechanical-energy/#step5\">为什么是平方</a>）；直径加倍，质量变八倍，能量也变八倍。",
   "ch4.model.title": "用多大的石头，能砸出这个坑？",
@@ -399,6 +399,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.4": "<a href=\"../../../earth/climate/carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>：<a href=\"../../../earth/climate/carbon-cycle/#step3\">该课第 3 步</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.5": "<a href=\"../../../earth/climate/why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>：<a href=\"../../../earth/climate/why-the-planet-warms/#ch7\">该文第 7 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.6": "<a href=\"../../../earth/geo/how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>：<a href=\"../../../earth/geo/how-rocks-form/#ch9\">该文第 9 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.7": "<a href=\"../../../history/evidence/how-carbon-dating-works/\">碳 14 测年法的原理：能测多老，误差有多大</a>：<a href=\"../../../history/evidence/how-carbon-dating-works/#ch9\">该文第 9 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../probability/stochastic/poisson-process/\">泊松过程：定义、公式和算例</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/mechanical-energy/\">机械能守恒 · 过山车的能量账本</a>"

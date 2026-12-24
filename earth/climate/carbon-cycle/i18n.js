@@ -197,7 +197,8 @@ const STR = {
     "site.bl.7": "<a href=\"../../geo/how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>：<a href=\"../../geo/how-rocks-form/#ch4\">该文第 4 章</a>",
     "site.bl.8": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.9": "<a href=\"../../../history/economy/why-farming-began/\">新石器革命：人类为什么开始种地</a>：<a href=\"../../../history/economy/why-farming-began/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.10": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch5\">该文第 5 章</a>"
+    "site.bl.10": "<a href=\"../../../history/evidence/how-carbon-dating-works/\">碳 14 测年法的原理：能测多老，误差有多大</a>：<a href=\"../../../history/evidence/how-carbon-dating-works/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.11": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch5\">该文第 5 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -395,7 +396,8 @@ const STR = {
     "site.bl.7": "<a href=\"../../geo/how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>: <a href=\"../../geo/how-rocks-form/#ch4\">its chapter 4</a>",
     "site.bl.8": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">What a Tonne of Carbon Should Cost</a>: <a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.9": "<a href=\"../../../history/economy/why-farming-began/\">The Neolithic Revolution: Why Did Humans Start Farming?</a>: <a href=\"../../../history/economy/why-farming-began/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.10": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch5\">its chapter 5</a>"
+    "site.bl.10": "<a href=\"../../../history/evidence/how-carbon-dating-works/\">How Does Carbon Dating Work, and How Accurate Is It?</a>: <a href=\"../../../history/evidence/how-carbon-dating-works/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.11": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch5\">its chapter 5</a>"
   }
 };
 let currentLang = 'en';

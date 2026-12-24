@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2060 个概念 · 3561 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2067 个概念 · 3572 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -4232,6 +4232,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 货币的起源：以物易物，还是记账 / The Origin of Money: Barter or Bookkeeping | ../history/economy/how-money-changed-shape/#ch1 | how-money-changed-shape |
 | 音位与最小对立 / Phonemes & minimal pairs | ../language/phonology/phonemes/#step1 | phonemes#step1 |
 | 鼠疫的三条传播途径 / How Plague Spreads: Rats, Fleas and Lungs | ../history/economy/what-the-black-death-changed/#ch2 | what-the-black-death-changed |
+| 碳 14 时钟：死了就停表 / The radiocarbon clock | ../history/evidence/how-carbon-dating-works/#ch1 | how-carbon-dating-works |
 | 实时竞价：网页加载时的拍卖 / Real-time bidding: an auction while the page loads | ../economics/markets/how-online-ads-pay-a-page/#ch1 | how-online-ads-pay-a-page |
 | 音变是成规律的：格林定律 / Regular sound change: Grimm’s law | ../language/change/how-languages-change/#ch2 | how-languages-change |
 | 谢林隔离模型：温和偏好推出强烈格局 / Schelling's segregation model: mild preferences, strong patterns | ../society/networks/how-small-choices-become-big-patterns/#ch1 | how-small-choices-become-big-patterns |
@@ -4262,6 +4263,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 规划谬误：知道以前拖，还是照顺利的样子估 / The planning fallacy: planning for the best case again | ../society/work/why-projects-run-late/#ch4 | why-projects-run-late |
 | 分档卖：基础版、标准版、专业版 / Versioning: basic, standard and pro | ../economics/markets/how-prices-are-chosen/#ch3 | how-prices-are-chosen |
 | 罗塞塔石碑：名字是第一把钥匙 / The Rosetta Stone: names as the first key | ../language/writing/how-lost-scripts-are-read/#ch3 | how-lost-scripts-are-read |
+| 碳 14 校准曲线 / Radiocarbon calibration | ../history/evidence/how-carbon-dating-works/#ch4 | how-carbon-dating-works |
 | 听得懂却不肯说：接受型双语 / Receptive bilingualism: understands but does not speak | ../language/change/how-a-home-language-gets-lost/#ch2 | how-a-home-language-gets-lost |
 | 有失误时要宽容：宽容版以牙还牙 / Forgiving mistakes: generous tit for tat | ../society/cooperation/why-strangers-cooperate/#ch4 | why-strangers-cooperate |
 | 信徒人数的复利增长 / Compound Growth of a Religion | ../society/religion/how-religions-spread/#ch3 | how-religions-spread |
@@ -4277,6 +4279,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 还款表：为什么前几年主要还利息 / The amortisation schedule: why early payments are mostly interest | ../economics/money/where-a-mortgage-payment-goes/#ch3 | where-a-mortgage-payment-goes |
 | 银行挤兑与存款保险 / Bank runs and deposit insurance | ../economics/money/where-money-comes-from/#ch3 | where-money-comes-from |
 | 打包为什么能多赚 / Why bundling can earn more | ../economics/markets/how-prices-are-chosen/#ch5 | how-prices-are-chosen |
+| 校准平台与多段年代 / Calibration plateaus and multiple date ranges | ../history/evidence/how-carbon-dating-works/#ch5 | how-carbon-dating-works |
 | 城市大小的位序规则 / The rank-size rule for cities | ../society/cities/why-cities-grow/#ch5 | why-cities-grow |
 | 减成色：同样的银，更多的钱 / Debasement: More Coins from the Same Silver | ../history/economy/how-money-changed-shape/#ch4 | how-money-changed-shape |
 | 走红里的运气：平行世界的音乐实验 / Luck in hits: the parallel-worlds music experiment | ../society/networks/why-some-things-go-viral/#ch5 | why-some-things-go-viral |
@@ -4334,11 +4337,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 公共品实验：贡献为什么越来越少 / The public goods game: why contributions decline | ../society/cooperation/why-strangers-cooperate/#ch6 | why-strangers-cooperate |
 | 货币数量与通胀 / Money growth and inflation | ../economics/money/where-money-comes-from/#ch4 | where-money-comes-from |
 | r 大于 g 与财富的长尾 / r > g and the tail of the wealth distribution | ../society/inequality/why-the-rich-get-richer/#ch6 | why-the-rich-get-richer |
+| 储库效应 / The reservoir effect | ../history/evidence/how-carbon-dating-works/#ch7 | how-carbon-dating-works |
 | 浮动价与最后几个座位 / Dynamic pricing and the last seats | ../economics/markets/how-prices-are-chosen/#ch7 | how-prices-are-chosen |
 | 《劳工法》：用法律压工资 / The Statute of Labourers: Capping Wages by Law | ../history/economy/what-the-black-death-changed/#ch7 | what-the-black-death-changed |
 | 声调的产生 / Tonogenesis: where tones come from | ../language/change/how-languages-change/#ch7 | how-languages-change |
 | 多少词汇量才能看懂英文 / Vocabulary coverage: how many words you need to understand | ../language/learning/why-learning-a-language-is-hard/#ch5 | why-learning-a-language-is-hard |
 | 布鲁克斯定律：给延期的项目加人 / Brooks's law: adding people to a late project | ../society/work/why-projects-run-late/#ch8 | why-projects-run-late |
+| 碳 14 污染与测年上限 / Contamination and the limit of radiocarbon | ../history/evidence/how-carbon-dating-works/#ch8 | how-carbon-dating-works |
 | 中国的银本位与 1930 年代 / China's silver standard in the 1930s | ../history/economy/what-caused-the-great-depression/#ch8 | what-caused-the-great-depression |
 | 拼音输入法与 Unicode：猜字和统一编号 / Pinyin input and Unicode: guessing characters, numbering them once | ../language/writing/how-chinese-characters-work/#ch9 | how-chinese-characters-work |
 | 交子、会子和宝钞 / Paper Money in Song, Yuan and Ming China | ../history/economy/how-money-changed-shape/#ch6 | how-money-changed-shape |
@@ -4373,6 +4378,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 跟踪值多少钱，谁付代价 / What ad tracking is worth, and who pays | ../economics/markets/how-online-ads-pay-a-page/#ch9 | how-online-ads-pay-a-page |
 | “普及越来越快”里的错觉 / The illusion in 'adoption is getting faster' | ../history/technology/why-inventions-spread-slowly/#ch10 | why-inventions-spread-slowly |
 | 藏着的底线：有得谈为什么还会谈崩 / Hidden limits: why good deals break down | ../society/work/how-negotiation-works/#ch7 | how-negotiation-works |
+| 核试验碳脉冲 / The bomb pulse | ../history/evidence/how-carbon-dating-works/#ch10 | how-carbon-dating-works |
 | 爆款能预测吗 / Can you predict what will go viral? | ../society/networks/why-some-things-go-viral/#ch9 | why-some-things-go-viral |
 | 前沿：释读甲骨文、收齐罕用字、书写在变 / Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting | ../language/writing/how-chinese-characters-work/#ch10 | how-chinese-characters-work |
 | 公地悲剧与公地治理 / The tragedy of the commons and how commons are governed | ../society/cooperation/why-strangers-cooperate/#ch8 | why-strangers-cooperate |
@@ -4422,6 +4428,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 古 DNA 与黑死病：前沿与争论（2026） / Ancient DNA and the Black Death: Open Questions (2026) | ../history/economy/what-the-black-death-changed/#ch11 | what-the-black-death-changed |
 | 个人定价：量到了什么（2026） / Personalized pricing: what has been measured (2026) | ../economics/markets/how-prices-are-chosen/#ch10 | how-prices-are-chosen |
 | 项目预测的前沿：还不知道什么 / The frontier of project forecasting: what is not known | ../society/work/why-projects-run-late/#ch10 | why-projects-run-late |
+| 碳 14 测年：还没有答案的（2026） / Radiocarbon dating: open questions (2026) | ../history/evidence/how-carbon-dating-works/#ch11 | how-carbon-dating-works |
 | 宗教研究里没定论的事 / Open Questions About Religion and Society | ../society/religion/how-religions-spread/#ch11 | how-religions-spread |
 | 用 App 和 AI 学外语：还不知道什么 / Learning a language with apps and AI: what is unknown | ../language/learning/why-learning-a-language-is-hard/#ch10 | why-learning-a-language-is-hard |
 | 推荐系统与传播：公开了什么（2026） / Recommendation systems and spread: what is public (2026) | ../society/networks/why-some-things-go-viral/#ch10 | why-some-things-go-viral |
@@ -4827,7 +4834,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-427 个页面拥有 2057 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+428 个页面拥有 2064 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -8775,6 +8782,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 大分流：英国与江南 / The Great Divergence: Britain and the Yangzi Delta | `history/economy/why-the-industrial-revolution-started-in-britain/#ch6` |
 | 蒸汽机的效率：从纽科门到康沃尔 / Steam Engine Efficiency: From Newcomen to Cornwall | `history/economy/why-the-industrial-revolution-started-in-britain/#ch7` |
 | 工业革命的几种解释：一张账与前沿 / Explaining the Industrial Revolution: A Ledger and the Frontier | `history/economy/why-the-industrial-revolution-started-in-britain/#ch10` |
+
+### 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It?
+
+`history/evidence/how-carbon-dating-works/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 碳 14 时钟：死了就停表 / The radiocarbon clock | `history/evidence/how-carbon-dating-works/#ch1` |
+| 碳 14 校准曲线 / Radiocarbon calibration | `history/evidence/how-carbon-dating-works/#ch4` |
+| 校准平台与多段年代 / Calibration plateaus and multiple date ranges | `history/evidence/how-carbon-dating-works/#ch5` |
+| 储库效应 / The reservoir effect | `history/evidence/how-carbon-dating-works/#ch7` |
+| 碳 14 污染与测年上限 / Contamination and the limit of radiocarbon | `history/evidence/how-carbon-dating-works/#ch8` |
+| 核试验碳脉冲 / The bomb pulse | `history/evidence/how-carbon-dating-works/#ch10` |
+| 碳 14 测年：还没有答案的（2026） / Radiocarbon dating: open questions (2026) | `history/evidence/how-carbon-dating-works/#ch11` |
 
 ### 科举制度：考试流程、录取率和谁考得上 / The Chinese Imperial Examination (Keju): How It Worked and Who Passed
 

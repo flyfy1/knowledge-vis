@@ -20,7 +20,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261224b",
+  "version": "20261224c",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；实验数字逐条查过来源（部分只读到摘要或转述，见 BRIEF.md），1980 年的比赛数据抄自公开论文，模型与独立程序库核对过并有测试钉住。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; experimental figures were checked against sources (some only in abstract or second-hand, see BRIEF.md), the 1980 tournament scores are copied from an open paper, and the strategy model was compared with an independent library and pinned by tests."

@@ -185,7 +185,8 @@ window.KNOWLEDGE_SUBTOPICS = {
   "history": [
     { id: "economy", name: { zh: "经济史", en: "Economic History" } },
     { id: "states", name: { zh: "国家与王朝", en: "States and Dynasties" } },
-    { id: "technology", name: { zh: "技术史", en: "Technology" } }
+    { id: "technology", name: { zh: "技术史", en: "Technology" } },
+    { id: "evidence", name: { zh: "史料与断代", en: "Evidence and Dating" } }
   ],
   "philosophy": [
     { id: "reasoning", name: { zh: "推理与论证", en: "Reasoning" } },
@@ -440,6 +441,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-qr-codes-work",
   "what-caused-the-french-revolution",
   "how-hurricanes-form",
+  "how-carbon-dating-works",
   "scarcity-moves"
 ];
 
@@ -3098,6 +3100,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一千多年里，多出来的粮食几乎都变成了更多的人，普通人的收入原地不动；1760 年以后的英国第一次走出了这个循环。为什么是英国，为什么是那时？这篇文章从马尔萨斯陷阱和大分流的数据讲起，依次摆出几种主要解释：Allen 的高工资与廉价煤，North、Weingast 以及 Acemoglu、Robinson 的制度，Mokyr 的工业启蒙，Pomeranz 的煤与殖民地，Clark 的《告别施舍》，再拿江南做对照；然后看蒸汽机的效率怎样一点点磨出来、起步为什么那么慢、工人的日子是变好还是变坏，以及每种解释各自解释不了什么。四个可以动手的模型，七张示意图。", en: "For more than a thousand years, extra food mostly turned into extra people and ordinary incomes stayed where they were; after 1760 Britain became the first place to break out of that loop. Why Britain, and why then? Starting from the Malthusian trap and the data on the Great Divergence, this essay sets out the main explanations in turn: Allen's high wages and cheap coal, the institutions of North and Weingast and of Acemoglu and Robinson, Mokyr's Industrial Enlightenment, Pomeranz's coal and colonies, and Clark's A Farewell to Alms, with the Yangzi delta as the comparison. Then it looks at how the steam engine's efficiency was ground out step by step, why the take-off was so slow, whether workers' lives got better or worse, and what each explanation cannot explain. Four hands-on models and seven diagrams." },
     tags: [{ zh: "工业革命", en: "Industrial Revolution" }, { zh: "经济史", en: "Economic History" }, { zh: "大分流", en: "Great Divergence" }, { zh: "蒸汽机", en: "Steam Engine" }, { zh: "长文", en: "Long-form Essay" }],
     category: "history", subtopic: "economy", stage: "senior", status: "live", path: "history/economy/why-the-industrial-revolution-started-in-britain/", created: "2026-12-10"
+  },
+  {
+    slug: "how-carbon-dating-works",
+    title: { zh: "碳 14 测年法的原理：能测多老，误差有多大", en: "How Does Carbon Dating Work, and How Accurate Is It?" },
+    desc: { zh: "碳 14 测年数的是死后还剩多少碳 14。最多测到约五万年，测不了恐龙、石头和金属；算出的年份要用树轮校准，常常给出好几段。配五个能动手的模型，讲清误差、污染、海鲜效应、裹尸布和夏商周断代。", en: "Carbon dating measures how much carbon-14 is left since something died. How far back it goes, how accurate it is, and why it cannot date dinosaurs or rocks." },
+    tags: [{ zh: "碳 14", en: "Radiocarbon" }, { zh: "断代", en: "Dating methods" }, { zh: "考古", en: "Archaeology" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "history", subtopic: "evidence", stage: "senior", status: "live", path: "history/evidence/how-carbon-dating-works/", created: "2026-12-24"
   },
   {
     slug: "how-the-keju-selected-officials",

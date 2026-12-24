@@ -14,7 +14,7 @@
   ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261223b",
+  "version": "20261224a",
   "created": "2026-12-22",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；所有门数、延迟和运算结果由页面代码算出并有测试钉住；第 4 章的芯片事实、第 9 章的公司说法和主要年份于 2026-12-23 由另一个 Agent（claude-opus-5-6）独立评审并对照出处核对，其余背景凭作者的知识写成。",

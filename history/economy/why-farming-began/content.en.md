@@ -67,7 +67,7 @@ This essay calls people who live by gathering and hunting **foragers**. It also 
 
 Often all an archaeologist has is one burnt grain. A living plant keeps taking in carbon from the air, and a tiny part of that carbon is carbon-14, which decays. When the plant dies the intake stops, and the carbon-14 falls at a fixed rate, just as in any other [[how-a-reactor-stays-critical#ch1|radioactive decay]]. Measure how much is left and you can work out how long ago the plant died.
 
-The trouble is that the share of carbon-14 in the air has not been constant. Trees help here. They add a ring each year, and each ring keeps the air of its own year, so rings of known age turn "radiocarbon years" into calendar years. This step is called **calibration**, and the answer is always a range.
+The trouble is that the share of carbon-14 in the air has not been constant. Trees help here. They add a ring each year, and each ring keeps the air of its own year, so rings of known age turn "radiocarbon years" into calendar years. This step is called **calibration**, and the answer is always a range. For how the calibration curve is made, see [[how-carbon-dating-works#ch4|How Does Carbon Dating Work?, chapter 4]].
 
 ::: diagram dg-c14 keys=dg.c14
 cap: Fig. 2. How a charred grain becomes a date (a sketch). Skip the third step and a date from 10,000 years ago comes out more than a thousand years too young.

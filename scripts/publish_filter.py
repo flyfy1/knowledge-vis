@@ -31,10 +31,10 @@ def _is_any_dir(parts, idx):
     part = parts[idx]
     if part not in ANY_DIRS:
         return False
-    # health/evidence/ and en/health/evidence/ are a real public subtopic, not internal evidence/ notes.
+    # health/evidence/ and history/evidence/ (and their en/ twins) are real public subtopics, not internal evidence/ notes.
     if part == 'evidence' and (
-        (idx == 1 and parts[0] == 'health') or
-        (idx == 2 and parts[0] == 'en' and parts[1] == 'health')
+        (idx == 1 and parts[0] in ('health', 'history')) or
+        (idx == 2 and parts[0] == 'en' and parts[1] in ('health', 'history'))
     ):
         return False
     return True

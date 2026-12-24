@@ -574,10 +574,10 @@ COMMIT;   -- 或者 ROLLBACK;</pre>
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>凭作者记忆引用，没有在写作时重新打开原文：Härder & Reuter 1983（ACID 的命名）；Gray 1981《The Transaction Concept》；Eswaran, Gray, Lorie & Traiger 1976（两阶段锁与谓词锁）；Gray 1978（两阶段提交）；Berenson, Bernstein, Gray, Melton, O'Neil & O'Neil 1995《A Critique of ANSI SQL Isolation Levels》；Adya 1999 博士论文及 Adya, Liskov & O'Neil 2000（与实现无关的隔离级别定义）；Fekete 等 2005《Making Snapshot Isolation Serializable》；Cahill, Röhm & Fekete 2008（SSI）；Ports & Grittner 2012（PostgreSQL 中的 SSI）；Mohan 等 1992（ARIES）；Gray & Lamport 2006（Paxos Commit）；Kingsbury & Alvaro 2020（Elle）；Kleppmann《设计数据密集型应用》第 7 章（全文的组织方式受它影响）。各条的核对状态见 <code>BRIEF.md</code>。</p><p><strong>模型。</strong>六个模型都在 <code>models.js</code> 里：两事务引擎实现了六档级别（四档用锁、两档用多版本），<code>tests/models.cjs</code> 穷举每一格的全部执行并核对异常表；冲突图与暴力枚举全部串行顺序互相核对；断电模型在每个断电点、每个"恢复中再断电"的位置检查恢复后的值。它们都是玩具，不是任何数据库的源码。本文由 Claude（AI）撰写。</p></div></footer>
 
-<script src="models.js?v=20261223a"></script>
-<script src="copy.zh.js?v=20261223a"></script>
-<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
-<script src="app.js?v=20261223a"></script>
+<script src="models.js?v=20261224a"></script>
+<script src="copy.zh.js?v=20261224a"></script>
+<script src="copy.en.js?v=20261224a" onerror="void 0"></script>
+<script src="app.js?v=20261224a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>
 </html>

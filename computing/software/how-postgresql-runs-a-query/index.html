@@ -550,10 +550,10 @@ UPDATE accounts SET balance = balance - 100 WHERE id = 42;</pre>
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源与版本说明。</strong>本文内部数据结构、位域宽度与默认常数对照 <strong>PostgreSQL 17.6</strong>（2025-08-14 发布）与 <strong>PostgreSQL 18.0</strong>（2025-09-25 发布）源码头文件及实现文件：<code>src/include/pg_config_manual.h</code>（<code>BLCKSZ = 8192</code>）、<code>src/include/storage/bufpage.h</code>（24 B <code>PageHeaderData</code>）、<code>src/include/storage/itemid.h</code>（4 B <code>ItemIdData</code>）、<code>src/include/access/htup_details.h</code>（23 B 固定头与 <code>t_hoff</code> 8 B 对齐）、<code>src/backend/optimizer/path/costsize.c</code>（<code>seq_page_cost = 1.0</code>、<code>random_page_cost = 4.0</code>、<code>cpu_tuple_cost = 0.01</code>、<code>cpu_index_tuple_cost = 0.005</code>、<code>cpu_operator_cost = 0.0025</code> 与 <code>index_pages_fetched</code> Mackert–Lohman 估算）、<code>src/backend/storage/ipc/procarray.c</code> 与 <code>heapam_visibility.c</code>（<code>SnapshotData</code> 与 <code>HeapTupleSatisfiesMVCC</code>）、<code>src/backend/access/transam/varsup.c</code> / <code>transam.c</code>（32 位 XID 模 2³² 比较、<code>autovacuum_freeze_max_age = 200M</code>）、<code>src/backend/storage/buffer/freelist.c</code>（<code>usage_count</code> 0..5 时钟扫描与 <code>BAS_BULKREAD</code> 256 KiB 环形缓冲区）、<code>src/backend/access/nbtree/</code>（Lehman &amp; Yao 16 B <code>BTPageOpaqueData</code>、<code>P_HIKEY</code> 与最右分裂）、<code>src/backend/executor/nodeHash.c</code>（Grace 多批哈希落盘）、<code>src/backend/access/transam/xlog.c</code> 与 <code>src/port/pg_crc32c_sb8.c</code>（16 MiB WAL 段、FPW 全页写与反射多项式 <code>0x82F63B78</code> Castagnoli CRC-32C）。前沿章节发布时间按 PostgreSQL 官方发布公告（17.6、18.0–18.3、19.0 于 2026-11-19）及 pgvector 官方变更日志（v0.8.0 于 2024-10-30、v0.8.1 于 2025-09-04）核实。逐项源码映射与限制记于本页目录 <code>BRIEF.md</code>。</p><p><strong>模型与核对声明。</strong>本机未安装 <code>postgres</code> 或 <code>psql</code> 二进制，页面也不加载外部数据库；<code>models.js</code> 按上述源码定义重写全部八个模型，目录内 <code>tools/crosscheck.cjs</code> 已独立验证 8,192 字节页头与 <code>ItemIdData</code> 位域打包、Castagnoli CRC-32C 测试向量（<code>"123456789"</code> → <code>0xE3069283</code>）、MVCC 快照真值矩阵、32 位模运算回卷边界、<code>costsize.c</code> 代价公式、时钟扫描与多批哈希连接算法。本文由 Antigravity AI 从零编写。</p></div></footer>
 
-<script src="models.js?v=20261223a"></script>
-<script src="copy.zh.js?v=20261223a"></script>
-<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
-<script src="app.js?v=20261223a"></script>
+<script src="models.js?v=20261224a"></script>
+<script src="copy.zh.js?v=20261224a"></script>
+<script src="copy.en.js?v=20261224a" onerror="void 0"></script>
+<script src="app.js?v=20261224a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>
 </html>

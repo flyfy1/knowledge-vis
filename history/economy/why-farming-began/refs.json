@@ -8,6 +8,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch1.p5",
+   "to": "how-carbon-dating-works",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch2.limit",
    "to": "scarcity-moves",
    "anchor": "c1"

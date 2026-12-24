@@ -36,7 +36,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261119b",
+  "version": "20261224a",
   "provenanceNote": {
     "zh": "本文由 Antigravity（Gemini 4 Neon）根据一次真实的 macOS ARM64 本地加密图片排障与逆向实战脱敏整理而成，使用站点 Markdown 模板构建，所有数据模型均经脚本验证。",
     "en": "This essay was written from scratch by Antigravity (Gemini 4 Neon) from a real macOS ARM64 local encrypted-image debugging and reverse-engineering session (fully redacted), built with the site Markdown template, with all models verified by script."

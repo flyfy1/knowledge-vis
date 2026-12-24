@@ -23,6 +23,11 @@
    "anchor": "ch9"
   },
   {
+   "from": "ch4.p3",
+   "to": "how-carbon-dating-works",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch4.p4",
    "to": "how-the-solar-system-formed",
    "anchor": "ch9"
@@ -105,6 +110,15 @@
     {
      "from": "ch9",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-carbon-dating-works",
+   "links": [
+    {
+     "from": "ch9",
+     "to": null
     }
    ]
   }

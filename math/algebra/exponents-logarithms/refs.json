@@ -193,6 +193,15 @@
    ]
   },
   {
+   "from": "how-carbon-dating-works",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "a-fair-price-for-a-bet",
    "links": [
     {

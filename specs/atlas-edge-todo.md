@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3360 linked page pairs · 2136 covered by an atlas edge · 14 with no concept on one side · **1210 to do**.
+3378 linked page pairs · 2142 covered by an atlas edge · 14 with no concept on one side · **1222 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -1892,6 +1892,10 @@ anchor; a link to the page top has no anchor).
 
 - `what-killed-the-dinosaurs#ch1` → `how-evolution-works#ch6`: ? → common-ancestry-phylogeny
 
+## 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions → 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It?
+
+- `what-killed-the-dinosaurs#ch4` → `how-carbon-dating-works#ch9`: chicxulub-impact → ?
+
 ## 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions → 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets
 
 - `what-killed-the-dinosaurs#ch4` → `how-the-solar-system-formed#ch9`: chicxulub-impact → ?
@@ -2983,6 +2987,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-ocean-currents-work#ch2` → `how-fluids-flow#ch10`: ? → turbulence-navier-stokes-frontier
 
+## 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ → 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It?
+
+- `how-ocean-currents-work#ch5` → `how-carbon-dating-works#ch7`: ? → reservoir-effect
+
 ## 天气预报是怎么算出来的 / How Weather Is Forecast → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
 
 - `how-weather-is-forecast#ch3` → `how-fluids-flow#ch10`: numerical-weather-prediction → turbulence-navier-stokes-frontier
@@ -3738,6 +3746,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-farming-began#ch1` → `how-a-reactor-stays-critical#ch1`: ? → radioactive-decay-half-life
 
+## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It?
+
+- `why-farming-began#ch1` → `how-carbon-dating-works#ch4`: ? → radiocarbon-calibration
+
 ## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 碳循环 · 大气里的碳去了哪里 / The Carbon Cycle · Where the Atmosphere’s Carbon Goes
 
 - `why-farming-began#ch3` → `carbon-cycle#step2`: ? → carbon-cycle
@@ -3784,6 +3796,39 @@ anchor; a link to the page top has no anchor).
 ## 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain → 热力学 · 一口气追踪能量 / Thermodynamics · Track Energy Through a Gas
 
 - `why-the-industrial-revolution-started-in-britain#ch7` → `thermodynamics#step3`: steam-engine-duty-efficiency → ?
+
+## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 原子结构：质子、中子、电子和电子层排布 / Atomic Structure: Protons, Neutrons, Electrons, Shells
+
+- `how-carbon-dating-works#ch2` → `atomic-structure`
+
+## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
+
+- `how-carbon-dating-works#ch3` → `exponents-logarithms#step2`: ? → exp-log
+
+## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 统计推断 · 从样本到判断 / Statistical Inference · From Sample to Judgment
+
+- `how-carbon-dating-works#ch5` → `statistical-inference`: calibration-plateau-ambiguity → ?
+
+## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You
+
+- `how-carbon-dating-works#ch5` → `what-standard-deviation-means#ch6`: calibration-plateau-ambiguity → empirical-rule-chebyshev
+- `how-carbon-dating-works#ch11` → `what-standard-deviation-means#ch9`: radiocarbon-frontier → independent-errors-in-quadrature
+
+## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ
+
+- `how-carbon-dating-works#ch7` → `how-ocean-currents-work`: reservoir-effect → ?
+
+## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions
+
+- `how-carbon-dating-works#ch9` → `what-killed-the-dinosaurs`
+
+## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 黑死病是怎么传播、怎么结束的，改变了欧洲什么 / The Black Death: How It Spread, How It Ended and What It Changed
+
+- `how-carbon-dating-works#ch11` → `what-the-black-death-changed`: radiocarbon-frontier → ?
+
+## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 语言为什么会变 / Why Languages Change
+
+- `how-carbon-dating-works#ch11` → `how-languages-change#ch9`: radiocarbon-frontier → glottochronology
 
 ## 科举制度：考试流程、录取率和谁考得上 / The Chinese Imperial Examination (Keju): How It Worked and Who Passed → 语言为什么会变 / Why Languages Change
 
@@ -4494,6 +4539,10 @@ anchor; a link to the page top has no anchor).
 ## 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You → 三门问题和生日悖论：概率为什么总骗人 / Monty Hall Problem and Birthday Paradox: Why Probability Fools Us
 
 - `what-standard-deviation-means#ch6` → `why-probability-fools-us#ch8`: empirical-rule-chebyshev → law-of-truly-large-numbers
+
+## 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You → 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It?
+
+- `what-standard-deviation-means#ch6` → `how-carbon-dating-works#ch5`: empirical-rule-chebyshev → calibration-plateau-ambiguity
 
 ## 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You → 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure?
 

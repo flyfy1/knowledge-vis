@@ -33,6 +33,11 @@
    "anchor": null
   },
   {
+   "from": "ch5.p3",
+   "to": "how-carbon-dating-works",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch5.p4",
    "to": "carbon-cycle",
    "anchor": null
@@ -141,6 +146,15 @@
     {
      "from": "ch7",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-carbon-dating-works",
+   "links": [
+    {
+     "from": "ch7",
+     "to": null
     }
    ]
   },

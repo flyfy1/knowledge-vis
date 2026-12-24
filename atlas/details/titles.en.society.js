@@ -32,6 +32,7 @@ Nominal rate, periodic rate and effective annual rate
 The Origin of Money: Barter or Bookkeeping
 Phonemes & minimal pairs
 How Plague Spreads: Rats, Fleas and Lungs
+The radiocarbon clock
 Real-time bidding: an auction while the page loads
 Regular sound change: Grimm’s law
 Schelling's segregation model: mild preferences, strong patterns
@@ -62,6 +63,7 @@ How Many People Died in the Black Death
 The planning fallacy: planning for the best case again
 Versioning: basic, standard and pro
 The Rosetta Stone: names as the first key
+Radiocarbon calibration
 Receptive bilingualism: understands but does not speak
 Forgiving mistakes: generous tit for tat
 Compound Growth of a Religion
@@ -77,6 +79,7 @@ Zone of possible agreement (ZOPA)
 The amortisation schedule: why early payments are mostly interest
 Bank runs and deposit insurance
 Why bundling can earn more
+Calibration plateaus and multiple date ranges
 The rank-size rule for cities
 Debasement: More Coins from the Same Silver
 Luck in hits: the parallel-worlds music experiment
@@ -134,11 +137,13 @@ Preferential attachment and hubs: scale-free networks
 The public goods game: why contributions decline
 Money growth and inflation
 r > g and the tail of the wealth distribution
+The reservoir effect
 Dynamic pricing and the last seats
 The Statute of Labourers: Capping Wages by Law
 Tonogenesis: where tones come from
 Vocabulary coverage: how many words you need to understand
 Brooks's law: adding people to a late project
+Contamination and the limit of radiocarbon
 China's silver standard in the 1930s
 Pinyin input and Unicode: guessing characters, numbering them once
 Paper Money in Song, Yuan and Ming China
@@ -173,6 +178,7 @@ Monkeys typing obey Zipf too: what counts as an explanation
 What ad tracking is worth, and who pays
 The illusion in 'adoption is getting faster'
 Hidden limits: why good deals break down
+The bomb pulse
 Can you predict what will go viral?
 Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting
 The tragedy of the commons and how commons are governed
@@ -222,6 +228,7 @@ The frontier of performance appraisal: what is not known
 Ancient DNA and the Black Death: Open Questions (2026)
 Personalized pricing: what has been measured (2026)
 The frontier of project forecasting: what is not known
+Radiocarbon dating: open questions (2026)
 Open Questions About Religion and Society
 Learning a language with apps and AI: what is unknown
 Recommendation systems and spread: what is public (2026)

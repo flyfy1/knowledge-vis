@@ -160,7 +160,7 @@ window.ESSAY_COPY.zh = {
   "dg.belt.bottom": "南极来的底层水",
   "ch5.p2": "靠什么回到上面？一部分靠南大洋。那里终年的西风把表层水推向北边，深处的水就被拉上来补。另一部分靠潮汐和风在海里搅拌，把热量一点点带到深处，深水变轻，才浮得起来。所以这条传送带既要有下沉，也要有风和搅拌，三样缺一不可。",
   "ch5.h.age": "一千年是怎么来的？",
-  "ch5.p3": "可以自己估一下。北纬 26.5° 有一排仪器，从 2004 年起量着大西洋这一圈的流量，平均是 16.9 Sv。全球海水约 13.35 亿立方公里。只靠这一股水，把整个海洋换一遍要 2,500 年。美国国家海洋与大气管理局（NOAA）给出的说法是约 1,000 年。两个数同一个量级，这样粗的估算只能做到这一步：它没有算南极洲周围下沉的水，也假设每一份水都排队轮流走。用碳-14 等示踪物推算，北太平洋最老的深水上一次接触空气，是在 1,200 到 1,500 年以前。",
+  "ch5.p3": "可以自己估一下。北纬 26.5° 有一排仪器，从 2004 年起量着大西洋这一圈的流量，平均是 16.9 Sv。全球海水约 13.35 亿立方公里。只靠这一股水，把整个海洋换一遍要 2,500 年。美国国家海洋与大气管理局（NOAA）给出的说法是约 1,000 年。两个数同一个量级，这样粗的估算只能做到这一步：它没有算南极洲周围下沉的水，也假设每一份水都排队轮流走。用碳-14 等示踪物推算，北太平洋最老的深水上一次接触空气，是在 1,200 到 1,500 年以前。深层水为什么会让鱼和吃鱼的人测出来偏老，见<a href=\"../../../history/evidence/how-carbon-dating-works/#ch7\">《碳 14 测年法的原理》第 7 章</a>。",
   "ch5.p4": "这么慢的循环，让海洋成了一个很深的仓库。表层水沉下去时，也把溶在里面的二氧化碳带了下去（<a href=\"../carbon-cycle/\">碳循环</a>），热量也一样，所以<a href=\"../why-the-planet-warms/#ch7\">海洋让变暖慢半拍</a>。",
   "ch5.h.europe": "欧洲冬天暖和，是湾流的功劳吗？",
   "ch5.p5": "在北纬 26.5°，大西洋往北送的热量平均约 1.2 拍瓦，也就是 1,200 万亿瓦。这是真的。但“没有湾流，伦敦就会像同纬度的加拿大一样冷”，这个常见的推论跳过了两步。",
@@ -386,7 +386,8 @@ window.ESSAY_COPY.zh = {
   "site.bl.5": "<a href=\"../how-hurricanes-form/\">台风是怎么形成的，和飓风有什么区别</a>：<a href=\"../how-hurricanes-form/#ch7\">该文第 7 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.6": "<a href=\"../how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#ch1\">本页第 1 章</a>；<a href=\"../how-weather-is-forecast/#ch5\">该文第 5 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.7": "<a href=\"../why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>：<a href=\"../why-the-planet-warms/#ch7\">该文第 7 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
-  "site.bl.8": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：<a href=\"../../../physics/mechanics/how-fluids-flow/#ch10\">该文第 10 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.8": "<a href=\"../../../history/evidence/how-carbon-dating-works/\">碳 14 测年法的原理：能测多老，误差有多大</a>：<a href=\"../../../history/evidence/how-carbon-dating-works/#ch7\">该文第 7 章</a>",
+  "site.bl.9": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：<a href=\"../../../physics/mechanics/how-fluids-flow/#ch10\">该文第 10 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../physics/matter/density/\">密度是什么？公式、单位换算与常见物质密度表</a>"
 };

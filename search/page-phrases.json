@@ -3,5 +3,6 @@
   "investment/basics/how-a-trade-gets-done/": ["how do stock trades work"],
   "engineering/ships/why-ships-float/": ["船为什么不会沉", "船为什么能浮起来"],
   "philosophy/reasoning/why-achilles-catches-the-tortoise/": ["what is a paradox", "一尺之棰"],
-  "earth/climate/how-hurricanes-form/": ["台风怎么形成", "how hurricanes form", "飓风怎么形成", "台风和飓风的区别"]
+  "earth/climate/how-hurricanes-form/": ["台风怎么形成", "how hurricanes form", "飓风怎么形成", "台风和飓风的区别"],
+  "history/evidence/how-carbon-dating-works/": ["碳 14 测年准吗"]
 }

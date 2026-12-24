@@ -1904,6 +1904,14 @@ chapters.push(
   ['台风路径图怎么看', 'cone of uncertainty', STORM + '#ch8'],
   ['风暴潮', 'storm surge', STORM + '#ch9'],
 );
+// how-carbon-dating-works (2026-12-24, history/evidence).
+const CARBON14 = 'history/evidence/how-carbon-dating-works/';
+chapters.push(
+  ['树轮校准', 'radiocarbon calibration curve', CARBON14 + '#ch4'],
+  ['海洋储库效应', 'marine reservoir effect', CARBON14 + '#ch7'],
+  ['都灵裹尸布碳 14', 'Shroud of Turin carbon dating', CARBON14 + '#ch8'],
+  ['核弹碳 14', 'bomb pulse dating', CARBON14 + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2150,6 +2158,11 @@ for (const q of ['法国大革命的原因', 'what caused the french revolution'
 for (const q of ['台风怎么形成', 'how hurricanes form', '飓风怎么形成', 'how typhoons form', '台风和飓风的区别', 'hurricane vs typhoon']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === STORM, `"${q}" opens the page ${STORM} itself (got ${hit && hit.href})`);
+}
+// how-carbon-dating-works: the question of the whole page opens the page itself.
+for (const q of ['碳 14 测年法的原理', 'how does carbon dating work', '碳 14 测年准吗', 'how accurate is carbon dating']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === CARBON14, `"${q}" opens the page ${CARBON14} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

@@ -58,6 +58,11 @@
    "anchor": "ch9"
   },
   {
+   "from": "ch8.limit",
+   "to": "how-carbon-dating-works",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch9.p5",
    "to": "natural-selection",
    "anchor": "step2"
@@ -143,6 +148,23 @@
     {
      "from": "step1",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-carbon-dating-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch7"
+    },
+    {
+     "from": "ch9",
+     "to": "ch8"
+    },
+    {
+     "from": "ch9",
+     "to": "ch9"
     }
    ]
   },

@@ -134,6 +134,15 @@
    ]
   },
   {
+   "from": "how-carbon-dating-works",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "where-wastewater-goes",
    "links": [
     {

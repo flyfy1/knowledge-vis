@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2060,
-    "edges": 3561,
+    "nodes": 2067,
+    "edges": 3572,
     "trails": 14,
     "questions": 124,
-    "fragments": 398
+    "fragments": 399
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -3765,6 +3765,168 @@
       "page": "moon-phases",
       "taughtBy": [
         "moon-phases"
+      ]
+    },
+    {
+      "concept": "radiocarbon-exchange-clock",
+      "page": "how-a-reactor-stays-critical",
+      "taughtBy": [
+        "radioactive-decay-half-life",
+        "fission-chain-reaction-k",
+        "neutron-moderation-cross-section",
+        "delayed-neutrons-reactor-control",
+        "negative-temperature-coefficient",
+        "decay-heat",
+        "spent-fuel-waste",
+        "fission-frontier"
+      ]
+    },
+    {
+      "concept": "radiocarbon-exchange-clock",
+      "page": "carbon-cycle",
+      "taughtBy": [
+        "carbon-cycle"
+      ]
+    },
+    {
+      "concept": "radiocarbon-calibration",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "radiocarbon-calibration",
+      "page": "why-farming-began",
+      "taughtBy": [
+        "foraging-return-rates",
+        "domestication-syndrome",
+        "independent-origins-agriculture",
+        "neolithic-health-cost",
+        "population-ratchet-farming",
+        "farming-spread-wave",
+        "agriculture-origins-frontier"
+      ]
+    },
+    {
+      "concept": "calibration-plateau-ambiguity",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "calibration-plateau-ambiguity",
+      "page": "what-standard-deviation-means",
+      "taughtBy": [
+        "calculate-standard-deviation",
+        "variance",
+        "bessel-correction",
+        "empirical-rule-chebyshev",
+        "sd-vs-standard-error",
+        "independent-errors-in-quadrature",
+        "robust-spread-mad"
+      ]
+    },
+    {
+      "concept": "reservoir-effect",
+      "page": "how-ocean-currents-work",
+      "taughtBy": [
+        "ekman-transport",
+        "ocean-gyres-western-boundary",
+        "thermohaline-circulation",
+        "coastal-upwelling",
+        "el-nino-bjerknes-feedback",
+        "overturning-tipping-point",
+        "ocean-circulation-frontier"
+      ]
+    },
+    {
+      "concept": "reservoir-effect",
+      "page": "carbon-cycle",
+      "taughtBy": [
+        "carbon-cycle"
+      ]
+    },
+    {
+      "concept": "carbon-contamination-limit",
+      "page": "how-rocks-form",
+      "taughtBy": [
+        "three-rock-types",
+        "cooling-rate-crystal-size",
+        "rock-cycle-paths",
+        "stratigraphy-relative-age",
+        "radiometric-dating-uranium-lead",
+        "geological-time-scale",
+        "geochronology-frontier"
+      ]
+    },
+    {
+      "concept": "carbon-contamination-limit",
+      "page": "what-killed-the-dinosaurs",
+      "taughtBy": [
+        "signor-lipps-effect",
+        "iridium-layer",
+        "chicxulub-impact",
+        "impact-winter",
+        "five-mass-extinctions",
+        "background-extinction-rate",
+        "dinosaur-extinction-frontier"
+      ]
+    },
+    {
+      "concept": "bomb-carbon-pulse",
+      "page": "how-a-reactor-stays-critical",
+      "taughtBy": [
+        "radioactive-decay-half-life",
+        "fission-chain-reaction-k",
+        "neutron-moderation-cross-section",
+        "delayed-neutrons-reactor-control",
+        "negative-temperature-coefficient",
+        "decay-heat",
+        "spent-fuel-waste",
+        "fission-frontier"
+      ]
+    },
+    {
+      "concept": "bomb-carbon-pulse",
+      "page": "why-the-planet-warms",
+      "taughtBy": [
+        "planetary-energy-balance",
+        "greenhouse-one-layer",
+        "emission-height",
+        "co2-saturation-log-forcing",
+        "climate-feedbacks",
+        "sensitivity-uncertainty",
+        "ocean-lag"
+      ]
+    },
+    {
+      "concept": "radiocarbon-frontier",
+      "page": "why-farming-began",
+      "taughtBy": [
+        "foraging-return-rates",
+        "domestication-syndrome",
+        "independent-origins-agriculture",
+        "neolithic-health-cost",
+        "population-ratchet-farming",
+        "farming-spread-wave",
+        "agriculture-origins-frontier"
+      ]
+    },
+    {
+      "concept": "radiocarbon-frontier",
+      "page": "how-languages-change",
+      "taughtBy": [
+        "regular-sound-change",
+        "comparative-method",
+        "spread-of-linguistic-forms",
+        "tonogenesis",
+        "dialect-continuum",
+        "glottochronology",
+        "language-change-frontier"
       ]
     },
     {
@@ -26605,10 +26767,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4335178,
+  "sizeBytes": 4345728,
   "questionsBytes": 173006,
-  "combinedBytes": 4508184,
-  "indexBytes": 81499,
+  "combinedBytes": 4518734,
+  "indexBytes": 81754,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 225572,
@@ -26617,13 +26779,13 @@
     "waves.edges": 203818,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
-    "circuits.edges": 94971,
+    "circuits.edges": 95361,
     "circuits.questions": 12351,
     "systems.nodes": 51817,
     "systems.edges": 148922,
     "systems.questions": 21577,
     "measurement.nodes": 77307,
-    "measurement.edges": 277630,
+    "measurement.edges": 278066,
     "measurement.questions": 30126,
     "matter.nodes": 93708,
     "matter.edges": 111720,
@@ -26632,13 +26794,13 @@
     "life.edges": 191205,
     "life.questions": 2806,
     "earth.nodes": 91859,
-    "earth.edges": 132932,
+    "earth.edges": 134175,
     "earth.questions": 6822,
     "computing.nodes": 515786,
     "computing.edges": 493245,
     "computing.questions": 2766,
-    "society.nodes": 436408,
-    "society.edges": 593759,
+    "society.nodes": 440600,
+    "society.edges": 598324,
     "society.questions": 3743,
     "tech.nodes": 90056,
     "tech.edges": 146813,
@@ -26653,7 +26815,7 @@
     "titles.zh.life": 9715,
     "titles.zh.earth": 4095,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 19525,
+    "titles.zh.society": 19711,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
     "titles.en.waves": 5105,
@@ -26664,7 +26826,7 @@
     "titles.en.life": 11732,
     "titles.en.earth": 4936,
     "titles.en.computing": 27455,
-    "titles.en.society": 22691,
+    "titles.en.society": 22904,
     "titles.en.tech": 5175
   },
   "titleBytes": {
@@ -26677,7 +26839,7 @@
     "titles.zh.life": 9715,
     "titles.zh.earth": 4095,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 19525,
+    "titles.zh.society": 19711,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
     "titles.en.waves": 5105,
@@ -26688,12 +26850,12 @@
     "titles.en.life": 11732,
     "titles.en.earth": 4936,
     "titles.en.computing": 27455,
-    "titles.en.society": 22691,
+    "titles.en.society": 22904,
     "titles.en.tech": 5175
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 108954
+  "upfrontBytes": 109209
 }

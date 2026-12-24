@@ -475,7 +475,7 @@ In the starting settings the crystals are 3 billion years old and lost up to 60%
 
 Potassium and argon are another common pair. Potassium-40 has a half-life of about 1.3 billion years and suits volcanic rock. Carbon-14 has a half-life of only about 5,700 years, so after some tens of thousands of years too little is left, and it cannot date dinosaurs or granite.
 
-Always ask which event the age belongs to. A zircon’s age is the time that crystal grew. A zircon found among the sand grains of a sandstone is older than the sandstone. Marble and gneiss can have more than one age, one for the original rock and one for the change. The model also assumes that there was no lead to begin with and only one episode of damage; for real samples both often have to be shown first. Uranium itself was made in violent events among the stars; see [[how-stars-live-and-die#ch9|How Stars Live and Die, chapter 9]]. {.take}
+Always ask which event the age belongs to. A zircon’s age is the time that crystal grew. A zircon found among the sand grains of a sandstone is older than the sandstone. Marble and gneiss can have more than one age, one for the original rock and one for the change. The model also assumes that there was no lead to begin with and only one episode of damage; for real samples both often have to be shown first. Uranium itself was made in violent events among the stars; see [[how-stars-live-and-die#ch9|How Stars Live and Die, chapter 9]]. For why carbon-14 cannot date a rock, see [[how-carbon-dating-works#ch9|How Does Carbon Dating Work?, chapter 9]]. {.take}
 
 ## How do we know the dinosaurs died out 66 million years ago? {#ch9}
 

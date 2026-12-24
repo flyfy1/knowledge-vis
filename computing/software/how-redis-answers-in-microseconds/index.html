@@ -486,10 +486,10 @@ ZRANGEBYSCORE rank 90 150 WITHSCORES
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>数据结构布局、常量与算法对照 <strong>Redis 8.0</strong>（2025 年 5 月 1 日 GA 发布，tag <code>8.0.0</code>）源码与官方规范：<code>src/ae.c</code>（事件循环）、<code>src/networking.c</code>（<code>readQueryFromClient</code>、RESP2/RESP3 解析与 <code>io-threads</code> 异步 I/O）、<code>src/object.c</code> 与 <code>src/sds.h</code>（<code>redisObject</code> 16 B、<code>sdshdr8</code> 3 B、<code>OBJ_ENCODING_EMBSTR_SIZE_LIMIT = 44</code>）、<code>src/listpack.c</code>（紧凑变长编码与 <code>backlen</code>）、<code>src/dict.c</code> 与 <code>src/siphash.c</code>（渐进式 <code>dictRehash</code>、<code>dictScan</code> 逆二进制游标、SipHash-1-2）、<code>src/t_zset.c</code>（<code>ZSKIPLIST_MAXLEVEL = 32</code>、<code>ZSKIPLIST_P = 0.25</code> 与 <code>span</code>）、<code>src/rdb.c</code> 与 <code>src/aof.c</code>（<code>BGSAVE</code> <code>fork()</code> 与 Multi-Part AOF）、<code>src/expire.c</code> 与 <code>src/evict.c</code>（<code>activeExpireCycle</code> 20 键采样与 10% 容忍率、<code>EVPOOL_SIZE = 16</code> 近似 LRU、<code>LFU_INIT_VAL = 5</code> Morris 计数器）、<code>src/cluster.c</code>（CRC16-CCITT/XMODEM 与 <code>{hash-tag}</code> 16,384 槽）。前沿一章另对照 Redis 官方发布日志（Redis 8.0 / 8.2 / 8.8 / 8.10）、antirez 关于 Vector Sets 的设计文章、Valkey 官方博客（Valkey 9.0 / 9.2）及 DragonflyDB 架构说明（均于 2026 年 11 月核对）。详细出处与未验证项见本页目录中的 <code>BRIEF.md</code>。</p><p><strong>模型与交叉验证。</strong>页面不连接后台 <code>redis-server</code>（本构建环境未安装本地 <code>redis-server</code> 二进制），全部 11 个模型由 <code>models.js</code> 以零依赖脚本重现，并由 <code>tools/crosscheck.cjs</code> 核对了 RESP2/RESP3 编解码往返、SipHash-2-4 官方测试向量、CRC16 <code>"123456789" -&gt; 0x31C3</code> 规范向量、扩缩容下的逆二进制 <code>SCAN</code> 零漏键数学性质、跳表 <code>p=1/4</code> 与跨度名次恒等式、以及 <code>LFULogIncr</code> 期望对数表。本文由 Antigravity（AI）从零编写。</p></div></footer>
 
-<script src="models.js?v=20261223a"></script>
-<script src="copy.zh.js?v=20261223a"></script>
-<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
-<script src="app.js?v=20261223a"></script>
+<script src="models.js?v=20261224a"></script>
+<script src="copy.zh.js?v=20261224a"></script>
+<script src="copy.en.js?v=20261224a" onerror="void 0"></script>
+<script src="app.js?v=20261224a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>
 </html>

@@ -338,7 +338,7 @@ If you know nothing about the shape, can you still say anything? Less, but it ho
 
 With enough data, rare things happen every day. Even under a perfect bell curve, about {=ch6.ppm3} in a million lie beyond 3 standard deviations. For that idea see [[why-probability-fools-us#ch8|chapter 8 of the essay on Monty Hall and the birthday paradox]].
 
-**Where this stops.** Chebyshev's inequality needs the true mean and standard deviation of the whole, or else describes only the list in your hand, dividing by n. A standard deviation estimated from a small sample carries no such guarantee. {.take}
+**Where this stops.** Chebyshev's inequality needs the true mean and standard deviation of the whole, or else describes only the list in your hand, dividing by n. A standard deviation estimated from a small sample carries no such guarantee. In dating, one error range can turn into several separate ones; see [[how-carbon-dating-works#ch5|How Does Carbon Dating Work?, chapter 5]]. {.take}
 
 ## What is a z-score, and how does it compare two exams? {#ch7}
 

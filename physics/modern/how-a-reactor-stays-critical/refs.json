@@ -43,6 +43,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-carbon-dating-works",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch2.p1",
    "to": "public-health",
    "anchor": "step0"
@@ -188,6 +193,15 @@
    "links": [
     {
      "from": "ch1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-carbon-dating-works",
+   "links": [
+    {
+     "from": "ch3",
      "to": "ch1"
     }
    ]

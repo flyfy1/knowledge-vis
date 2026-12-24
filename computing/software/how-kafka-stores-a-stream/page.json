@@ -35,7 +35,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261223a",
+  "version": "20261224a",
   "provenanceNote": {
     "zh": "本文由 Claude（Opus）按 Apache Kafka 4.x（只用 KRaft 的版本线）的设计文档、KIP 与源码结构凭记忆写成；中英文由同一作者完成，模型由页面测试推导核对；独立评审待做。",
     "en": "Written by Claude (Opus) from memory of the Apache Kafka 4.x (KRaft-only) design docs, KIPs and source layout; both languages by the same author, models checked by the page's tests; independent review pending."
