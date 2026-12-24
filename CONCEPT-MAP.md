@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2273 个概念 · 3895 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2280 个概念 · 3905 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -4400,6 +4400,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 科举制度 / The imperial examination system (keju) | ../history/states/how-the-keju-selected-officials/#ch1 | how-the-keju-selected-officials |
 | 利率与债券价格 · 利率升，债价跌 / Interest rates & bond prices · rates up, prices down | ../investment/rates/interest-rates-bonds/#step3 | interest-rates-bonds#step3 |
 | 学会一门外语要多少小时 / How many hours it takes to learn a language | ../language/learning/why-learning-a-language-is-hard/#ch1 | why-learning-a-language-is-hard |
+| 机器翻译的三个阶段 / Three stages of machine translation | ../language/statistics/how-machine-translation-works/#ch2 | how-machine-translation-works |
 | 马尔萨斯陷阱：技术进步变成了更多的人 / The Malthusian Trap: Progress Turned into More People | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch1 | why-the-industrial-revolution-started-in-britain |
 | 钱是一张人人都收的欠条 / Money as an IOU everyone accepts | ../economics/money/where-money-comes-from/#ch1 | where-money-comes-from |
 | 汉字是语素音节文字：不是图画，也不是“表意” / Chinese is a morphosyllabic script: neither pictures nor ideographs | ../language/writing/how-chinese-characters-work/#ch1 | how-chinese-characters-work |
@@ -4457,6 +4458,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 城市标度律和它的批评者 / Urban scaling laws and their critics | ../society/cities/why-cities-grow/#ch4 | why-cities-grow |
 | 蜜蜂的 8 字舞：角度是方向，时间是距离 / The waggle dance: angle for direction, time for distance | ../language/origins/do-animals-have-language/#ch2 | do-animals-have-language |
 | 1929 年股市崩盘 / The Wall Street crash of 1929 | ../history/economy/what-caused-the-great-depression/#ch2 | what-caused-the-great-depression |
+| 词对齐：从成对的句子里猜词义 / Word alignment from sentence pairs | ../language/statistics/how-machine-translation-works/#ch3 | how-machine-translation-works |
 | 可能成交的区间（ZOPA） / Zone of possible agreement (ZOPA) | ../society/work/how-negotiation-works/#ch2 | how-negotiation-works |
 | 还款表：为什么前几年主要还利息 / The amortisation schedule: why early payments are mostly interest | ../economics/money/where-a-mortgage-payment-goes/#ch3 | where-a-mortgage-payment-goes |
 | 银行挤兑与存款保险 / Bank runs and deposit insurance | ../economics/money/where-money-comes-from/#ch3 | where-money-comes-from |
@@ -4478,6 +4480,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 语言密度的地理 / Where languages are densest | ../language/change/how-many-languages-are-there/#ch4 | how-many-languages-are-there |
 | 象形文字：记音、记词、提示类别 / Hieroglyphs: signs for sounds, words and kinds of word | ../language/writing/how-lost-scripts-are-read/#ch4 | how-lost-scripts-are-read |
 | 纳什讨价还价解：多出来的怎么分 / Nash bargaining solution: how to split the extra | ../society/work/how-negotiation-works/#ch3 | how-negotiation-works |
+| 统计机器翻译：意思分乘以通顺分 / Statistical machine translation: meaning times fluency | ../language/statistics/how-machine-translation-works/#ch4 | how-machine-translation-works |
 | 形声字：形旁给类别，声旁给一个被磨模糊的读音 / Phono-semantic compounds: a meaning class and a worn sound hint | ../language/writing/how-chinese-characters-work/#ch3 | how-chinese-characters-work |
 | 人口惯性：已经出生的人决定未来几十年 / Population momentum: the people already born set the next decades | ../society/population/why-fewer-babies/#ch4 | why-fewer-babies |
 | 搜索广告的多个位置：广义第二价格 / Search ad slots: the generalized second-price auction | ../economics/markets/how-online-ads-pay-a-page/#ch5 | how-online-ads-pay-a-page |
@@ -4499,6 +4502,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 广告底价 / Floor prices for ads | ../economics/markets/how-online-ads-pay-a-page/#ch6 | how-online-ads-pay-a-page |
 | 动物的叫声组合算不算句法 / Do animal call combinations count as syntax? | ../language/origins/do-animals-have-language/#ch5 | do-animals-have-language |
 | 大西洋奴隶贸易 / The Atlantic Slave Trade | ../history/economy/what-the-columbian-exchange-changed/#ch6 | what-the-columbian-exchange-changed |
+| BLEU 分数：量的是像不像 / BLEU score: likeness, not correctness | ../language/statistics/how-machine-translation-works/#ch6 | how-machine-translation-works |
 | 佛教传入中国与译经 / How Buddhism Took Root in China | ../society/religion/how-religions-spread/#ch6 | how-religions-spread |
 | 字频与覆盖率：几千个字覆盖一本书 / Character frequency and coverage: a few thousand characters cover a book | ../language/writing/how-chinese-characters-work/#ch7 | how-chinese-characters-work |
 | 大陆法系和英美法系的区别 / Common law vs civil law | ../society/law/how-courts-decide/#ch6 | how-courts-decide |
@@ -4570,6 +4574,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 认罪认罚与和解：多数案子怎样结束 / Plea bargains and settlements: how most cases end | ../society/law/how-courts-decide/#ch9 | how-courts-decide |
 | 国家与改信 / States and Conversion | ../society/religion/how-religions-spread/#ch7 | how-religions-spread |
 | 蒸汽机的效率：从纽科门到康沃尔 / Steam Engine Efficiency: From Newcomen to Cornwall | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch7 | why-the-industrial-revolution-started-in-britain |
+| 原文没说，译文必须说：他还是她 / What the original leaves out: he or she | ../language/statistics/how-machine-translation-works/#ch7 | how-machine-translation-works |
 | 唯一解距离：要多少文字才够 / Unicity distance: how much text is enough | ../language/writing/how-lost-scripts-are-read/#ch6 | how-lost-scripts-are-read |
 | 猴子打字也有齐夫律：什么解释才算解释 / Monkeys typing obey Zipf too: what counts as an explanation | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch5 | why-a-few-words-do-most-of-the-work |
 | 跟踪值多少钱，谁付代价 / What ad tracking is worth, and who pays | ../economics/markets/how-online-ads-pay-a-page/#ch9 | how-online-ads-pay-a-page |
@@ -4595,6 +4600,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 语言停用的速度 / The rate at which languages fall silent | ../language/change/how-many-languages-are-there/#ch8 | how-many-languages-are-there |
 | 保住家庭语言，什么做法有证据 / Keeping a home language: what has evidence, and what is unknown | ../language/change/how-a-home-language-gets-lost/#ch10 | how-a-home-language-gets-lost |
 | 前沿：每秒多少比特，每字多少比特 / Frontier: bits per second, bits per character | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch7 | why-a-few-words-do-most-of-the-work |
+| 小语种为什么翻得差：句子少，还不干净 / Why small languages are translated worse | ../language/statistics/how-machine-translation-works/#ch8 | how-machine-translation-works |
 | 单一品种的风险与爱尔兰大饥荒 / Monoculture Risk and the Irish Potato Famine | ../history/economy/what-the-columbian-exchange-changed/#ch9 | what-the-columbian-exchange-changed |
 | 网络上的传播：门槛、枢纽和复杂传染 / Spreading on networks: thresholds, hubs and complex contagion | ../society/networks/how-small-choices-become-big-patterns/#ch6 | how-small-choices-become-big-patterns |
 | 彼得原理：最好的员工不一定是好经理 / The Peter principle: the best worker may not be the best manager | ../society/work/why-performance-ratings-go-wrong/#ch9 | why-performance-ratings-go-wrong |
@@ -4625,6 +4631,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 语言变化的前沿（2026） / The frontier of language change (2026) | ../language/change/how-languages-change/#ch10 | how-languages-change |
 | 前沿：记录、复兴和 AI（2026 年 12 月） / Frontier: records, revival and AI (December 2026) | ../language/change/how-many-languages-are-there/#ch10 | how-many-languages-are-there |
 | 等额本息与提前还款 / Loan amortisation and extra payments | ../economics/money/where-money-comes-from/#ch7 | where-money-comes-from |
+| 前沿：机器翻译赶上人了吗（2026 年 12 月） / Frontier: has machine translation caught up with people? (December 2026) | ../language/statistics/how-machine-translation-works/#ch10 | how-machine-translation-works |
 | 没有黄金以后的钱：前沿与争论（2026） / Money after Gold: Open Questions (2026) | ../history/economy/how-money-changed-shape/#ch10 | how-money-changed-shape |
 | 谈判研究的前沿：还不知道什么 / The frontier of negotiation research: what is not known | ../society/work/how-negotiation-works/#ch11 | how-negotiation-works |
 | 网络广告的未解问题（2026） / Open questions about online ads (2026) | ../economics/markets/how-online-ads-pay-a-page/#ch10 | how-online-ads-pay-a-page |
@@ -5040,7 +5047,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-458 个页面拥有 2270 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+459 个页面拥有 2277 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -9652,6 +9659,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 破格：替换与诗律学者的分歧 / Metrical substitution, and how metrists disagree | `language/poetry/how-poems-keep-time/#ch7` |
 | 碰巧合律的机会 / Metre by accident | `language/poetry/how-poems-keep-time/#ch8` |
 | 前沿：机器写的格律诗（2026 年 12 月） / Frontier: machine verse in metre (December 2026) | `language/poetry/how-poems-keep-time/#ch10` |
+
+### 机器翻译的原理：翻译软件为什么还会翻错 / How Does Google Translate Work, and How Accurate Is It?
+
+`language/statistics/how-machine-translation-works/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 机器翻译的三个阶段 / Three stages of machine translation | `language/statistics/how-machine-translation-works/#ch2` |
+| 词对齐：从成对的句子里猜词义 / Word alignment from sentence pairs | `language/statistics/how-machine-translation-works/#ch3` |
+| 统计机器翻译：意思分乘以通顺分 / Statistical machine translation: meaning times fluency | `language/statistics/how-machine-translation-works/#ch4` |
+| BLEU 分数：量的是像不像 / BLEU score: likeness, not correctness | `language/statistics/how-machine-translation-works/#ch6` |
+| 原文没说，译文必须说：他还是她 / What the original leaves out: he or she | `language/statistics/how-machine-translation-works/#ch7` |
+| 小语种为什么翻得差：句子少，还不干净 / Why small languages are translated worse | `language/statistics/how-machine-translation-works/#ch8` |
+| 前沿：机器翻译赶上人了吗（2026 年 12 月） / Frontier: has machine translation caught up with people? (December 2026) | `language/statistics/how-machine-translation-works/#ch10` |
 
 ### 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work
 

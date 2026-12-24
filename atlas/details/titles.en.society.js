@@ -28,6 +28,7 @@ The rater effect: part of the rating is the rater
 The imperial examination system (keju)
 Interest rates & bond prices · rates up, prices down
 How many hours it takes to learn a language
+Three stages of machine translation
 The Malthusian Trap: Progress Turned into More People
 Money as an IOU everyone accepts
 Chinese is a morphosyllabic script: neither pictures nor ideographs
@@ -85,6 +86,7 @@ Threshold models: how many must go first
 Urban scaling laws and their critics
 The waggle dance: angle for direction, time for distance
 The Wall Street crash of 1929
+Word alignment from sentence pairs
 Zone of possible agreement (ZOPA)
 The amortisation schedule: why early payments are mostly interest
 Bank runs and deposit insurance
@@ -106,6 +108,7 @@ Labour Scarcity and Real Wages
 Where languages are densest
 Hieroglyphs: signs for sounds, words and kinds of word
 Nash bargaining solution: how to split the extra
+Statistical machine translation: meaning times fluency
 Phono-semantic compounds: a meaning class and a worn sound hint
 Population momentum: the people already born set the next decades
 Search ad slots: the generalized second-price auction
@@ -127,6 +130,7 @@ The yard-sale model: fair trades that concentrate wealth
 Floor prices for ads
 Do animal call combinations count as syntax?
 The Atlantic Slave Trade
+BLEU score: likeness, not correctness
 How Buddhism Took Root in China
 Character frequency and coverage: a few thousand characters cover a book
 Common law vs civil law
@@ -198,6 +202,7 @@ The Black Death and Serfdom: Two Paths
 Plea bargains and settlements: how most cases end
 States and Conversion
 Steam Engine Efficiency: From Newcomen to Cornwall
+What the original leaves out: he or she
 Unicity distance: how much text is enough
 Monkeys typing obey Zipf too: what counts as an explanation
 What ad tracking is worth, and who pays
@@ -223,6 +228,7 @@ The frontier of research on the keju (2026)
 The rate at which languages fall silent
 Keeping a home language: what has evidence, and what is unknown
 Frontier: bits per second, bits per character
+Why small languages are translated worse
 Monoculture Risk and the Irish Potato Famine
 Spreading on networks: thresholds, hubs and complex contagion
 The Peter principle: the best worker may not be the best manager
@@ -253,6 +259,7 @@ What ended the Great Depression: open debates (2026)
 The frontier of language change (2026)
 Frontier: records, revival and AI (December 2026)
 Loan amortisation and extra payments
+Frontier: has machine translation caught up with people? (December 2026)
 Money after Gold: Open Questions (2026)
 The frontier of negotiation research: what is not known
 Open questions about online ads (2026)

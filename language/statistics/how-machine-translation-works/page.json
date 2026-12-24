@@ -1,6 +1,7 @@
 {
   "slug": "how-machine-translation-works",
   "kind": "essay",
+  "status": "live",
   "category": "language",
   "subtopic": "statistics",
   "stage": "senior",
@@ -14,7 +15,7 @@
   "created": "2026-12-24",
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261224a",
+  "version": "20261224b",
   "dynamicKeys": {
     "u": ["pct", "of", "sep"],
     "ch3.say": ["none", "zero", "more", "done", "stuck", "allstuck"],

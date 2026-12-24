@@ -137,7 +137,7 @@ Keep only one pair and the numbers don't move. *Der* and *Hund* always appear to
 
 The routine of guess, share, guess again is called **expectation–maximisation**, or EM, and the first of the 1993 models worked this way. Three-pair examples like mine are common in classrooms; I wrote these sentences myself.
 
-This model ignores order completely. Shuffle the words in each sentence and not one number changes. It also assumes that every English word comes from a single German word, so idioms defeat it. The original model lets a word come from nowhere, and I left that out. The table gives the chance of the English word given the German one; the other direction gives different numbers. {.take}
+This model ignores order completely. Shuffle the words in each sentence and not one number changes. It also assumes that every English word comes from a single German word, so idioms defeat it. The original model lets a word come from nowhere, and I left that out. The table gives the chance of the English word given the German one; the other direction gives different numbers. For animal calls nobody has even one matched pair; see [[do-animals-have-language#ch10|Do Animals Have Language?, chapter 10]]. {.take}
 
 ## The words are right. What order do they go in? {#ch4}
 
@@ -360,7 +360,7 @@ In real life the two problems tend to come together. In 2022 a team at Meta buil
 
 Google Translate added 110 languages in 2024 and by April 2026 said that it supported almost 250. **Being on the menu doesn't mean being translated equally well.** WMT 2026 included Ligurian, a small language of Italy. The human translation scored 84.7 and the best system 66.0. The judges reported that several systems used unnatural or archaic forms. The organisers suspect the training text: some of the Ligurian online is copied from medieval manuscripts, and some was written by learners for Wikipedia.
 
-My toy language has 40 words and doesn't care about order, so a thousand sentences are enough. Real languages have tens of thousands of words, in many forms. Real systems can also carry over what they learned from a big language to a related small one, a help that my model doesn't have. {.take}
+My toy language has 40 words and doesn't care about order, so a thousand sentences are enough. Real languages have tens of thousands of words, in many forms. Real systems can also carry over what they learned from a big language to a related small one, a help that my model doesn't have. For which languages have many speakers and which have few, see [[how-many-languages-are-there#ch6|How Many Languages Are There?, chapter 6]]. {.take}
 
 ## Why is a whole document harder than a sentence? {#ch9}
 

@@ -135,6 +135,15 @@
    ]
   },
   {
+   "from": "how-machine-translation-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "why-a-few-words-do-most-of-the-work",
    "links": [
     {

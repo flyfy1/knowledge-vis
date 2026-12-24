@@ -405,7 +405,7 @@ e: only a few elders are left
 
 Every one of those numbers is made of people. A study published in 2021 surveyed 6,190 secondary-school students in Papua New Guinea who between them had 392 different indigenous languages. Of their parents 91% were fluent, and of the students 58%. Yet of the students who were fluent, 88% meant to teach the language to their own children. Often nobody has stopped caring. The parents come from different villages, or school and work need another language. [[how-a-home-language-gets-lost#ch7|How a family loses or keeps a language over three generations]] has an essay of its own, which also has a model of [[how-a-home-language-gets-lost#ch9|whether one of two competing languages must win]].
 
-Words matter here too. UNESCO's atlas of 2010 records that calling a language "extinct" had offended people who were working to bring theirs back. Many communities say that their language is sleeping, because a sleeper can wake. {.take}
+Words matter here too. UNESCO's atlas of 2010 records that calling a language "extinct" had offended people who were working to bring theirs back. Many communities say that their language is sleeping, because a sleeper can wake. For why translation software is worse at languages with few speakers, see [[how-machine-translation-works#ch8|How Does Google Translate Work?, chapter 8]]. {.take}
 
 ## How many languages have never been counted? {#ch9}
 

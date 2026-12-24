@@ -355,8 +355,9 @@ window.ESSAY_COPY.en = {
   "site.bl.2": "<a href=\"../../change/how-a-home-language-gets-lost/\">Can You Forget Your Native Language? How Families Lose or Keep a Home Language</a>: <a href=\"../../change/how-a-home-language-gets-lost/#ch4\">its chapter 4</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.3": "<a href=\"../../phonology/phonemes/\">Speech Sounds & Phonemes · From Mouth to Contrast</a>: <a href=\"../../phonology/phonemes/#step2\">its step 2</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.4": "<a href=\"../../phonology/vowel-space/\">Vowel Formants: F1 and F2 Chart for American English Vowels</a>: <a href=\"../../phonology/vowel-space/#step3\">its step 3</a> → <a href=\"#ch2\">this page chapter 2</a>",
-  "site.bl.5": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch1\">its chapter 1</a> → <a href=\"#ch5\">this page chapter 5</a>",
-  "site.bl.6": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch3\">its chapter 3</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.5": "<a href=\"../../statistics/how-machine-translation-works/\">How Does Google Translate Work, and How Accurate Is It?</a>: <a href=\"../../statistics/how-machine-translation-works/#ch1\">its chapter 1</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.6": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch1\">its chapter 1</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.7": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch3\">its chapter 3</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/memory-attention/\">Psychology & Cognition · Attention, Memory & Interference</a>",
   "site.rel.2": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>"

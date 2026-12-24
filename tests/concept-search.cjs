@@ -2184,6 +2184,17 @@ chapters.push(
   ['折纸公理', 'doubling the cube', PAPER + '#ch8'],
   ['地图折叠问题', 'map folding problem', PAPER + '#ch10'],
 );
+// how-machine-translation-works (2026-12-24, language/statistics).
+const TRANSLATE = 'language/statistics/how-machine-translation-works/';
+chapters.push(
+  ['神经机器翻译', 'rule-based machine translation', TRANSLATE + '#ch2'],
+  ['词对齐', 'word alignment', TRANSLATE + '#ch3'],
+  ['统计机器翻译', 'statistical machine translation', TRANSLATE + '#ch4'],
+  ['BLEU值', 'what is a good BLEU score', TRANSLATE + '#ch6'],
+  ['机器翻译的性别偏见', 'gender bias in machine translation', TRANSLATE + '#ch7'],
+  ['小语种翻译', 'low-resource languages', TRANSLATE + '#ch8'],
+  ['谷歌翻译准确吗', 'is google translate accurate for japanese', TRANSLATE + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2585,6 +2596,11 @@ for (const q of ['奶酪是怎么做的', 'how is cheese made']) {
 for (const q of ['一张纸能对折几次', 'how many times can you fold paper', '一张纸最多能对折几次', 'how many times can you fold a piece of paper']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === PAPER, `"${q}" opens the page ${PAPER} itself (got ${hit && hit.href})`);
+}
+// how-machine-translation-works: the question of the whole page opens the page itself.
+for (const q of ['机器翻译的原理', 'how does google translate work']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === TRANSLATE, `"${q}" opens the page ${TRANSLATE} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

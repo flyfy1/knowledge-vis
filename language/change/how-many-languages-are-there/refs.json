@@ -61,6 +61,11 @@
    "from": "ch8.p5",
    "to": "how-a-home-language-gets-lost",
    "anchor": "ch9"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "how-machine-translation-works",
+   "anchor": "ch8"
   }
  ],
  "backlinks": [
@@ -97,6 +102,15 @@
     {
      "from": "ch1",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-machine-translation-works",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch6"
     }
    ]
   },

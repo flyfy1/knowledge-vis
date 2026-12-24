@@ -272,7 +272,7 @@ window.ESSAY_COPY.zh = {
   "dg.stat.d": "只有祖辈在说",
   "dg.stat.e": "只剩很少的老人",
   "ch8.p5": "每一格后面都是人。2021 年发表的一项研究，问了巴布亚新几内亚的 6,190 名中学生，他们合起来有 392 种不同的本土语言。父母有 91% 说得流利，学生只有 58%。可是说得流利的学生里，88% 打算把自己的语言教给孩子。换一种话说，往往不是不爱惜，是父母来自不同的村子，是上学和找工作要用另一种话。<a href=\"../how-a-home-language-gets-lost/#ch7\">三代人之间怎么丢掉、怎么留住</a>，另有一篇专门讲；<a href=\"../how-a-home-language-gets-lost/#ch9\">两种语言相争，是不是一定只剩一种</a>，那里也有模型。",
-  "ch8.limit": "用词也有讲究。教科文组织 2010 年的图集写道，用“灭绝”这个词曾经冒犯正在努力恢复语言的人。很多社区说自己的语言在“沉睡”，因为睡着的可以醒来。",
+  "ch8.limit": "用词也有讲究。教科文组织 2010 年的图集写道，用“灭绝”这个词曾经冒犯正在努力恢复语言的人。很多社区说自己的语言在“沉睡”，因为睡着的可以醒来。说的人少的语言，翻译软件为什么翻得差，见<a href=\"../../statistics/how-machine-translation-works/#ch8\">《机器翻译的原理》第 8 章</a>。",
   "ch9.title": "还有多少语言没有被数到？",
   "toc.ch9": "还有没被数到的吗",
   "ch9.law": "两份清单重合得越多，漏掉的似乎越少。前提是两份清单没有互相抄。",
@@ -330,8 +330,9 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../how-a-home-language-gets-lost/\">母语会忘吗：孩子为什么慢慢不说家里的语言了</a>：<a href=\"../how-a-home-language-gets-lost/#ch9\">该文第 9 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.3": "<a href=\"../how-languages-change/\">语言为什么会变</a>：<a href=\"../how-languages-change/#ch8\">该文第 8 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.4": "<a href=\"../../origins/do-animals-have-language/\">动物有语言吗：从蜜蜂的舞蹈说起</a>：<a href=\"../../origins/do-animals-have-language/#ch1\">该文第 1 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
-  "site.bl.5": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch1\">该文第 1 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
-  "site.bl.6": "<a href=\"../../writing/how-lost-scripts-are-read/\">古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字</a>：<a href=\"../../writing/how-lost-scripts-are-read/#ch8\">该文第 8 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.5": "<a href=\"../../statistics/how-machine-translation-works/\">机器翻译的原理：翻译软件为什么还会翻错</a>：<a href=\"../../statistics/how-machine-translation-works/#ch8\">该文第 8 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.6": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch1\">该文第 1 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.7": "<a href=\"../../writing/how-lost-scripts-are-read/\">古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字</a>：<a href=\"../../writing/how-lost-scripts-are-read/#ch8\">该文第 8 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../learning/why-learning-a-language-is-hard/\">学会一门外语要多久，成年人为什么学得慢</a>"
 };

@@ -198,7 +198,7 @@ In September 1822 his *Letter to M. Dacier* read out a string of Greek and Roman
 
 In the popular story, he suddenly understood on 14 September 1822, cried out that he had it, and fainted. The fainting is first told in 1856 (second-hand), and Quack seriously doubts that the great insight came that morning. Champollion died in 1832 with many readings still wrong. Lepsius made important corrections in 1837, de Rougé published the first translations of Egyptian literature in 1856, and in 1866 another bilingual text, the Canopus Decree, turned up and confirmed the method (all second-hand).
 
-The experiment turns names into a multiple choice, and lets the stone settle whose ring is whose. In real work the spelling varies, vowels are often left out, and nobody hands you a list of six. {.take}
+The experiment turns names into a multiple choice, and lets the stone settle whose ring is whose. In real work the spelling varies, vowels are often left out, and nobody hands you a list of six. With thousands of matched sentences, a machine can work out by itself which word goes with which; see [[how-machine-translation-works#ch3|How Does Google Translate Work?, chapter 3]]. {.take}
 
 ## Are hieroglyphs pictures or letters? {#ch4}
 

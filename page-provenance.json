@@ -6503,6 +6503,21 @@
       "path": "arts/visual/how-paper-folds/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-machine-translation-works": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-machine-translation-works-20261224",
+      "kind": "original",
+      "sourceRevision": "16ad876e782d13c66dfc5f7731f193b73e5fdfe0",
+      "previousSourceRevision": "16ad876e782d13c66dfc5f7731f193b73e5fdfe0",
+      "scope": {
+        "zh": "整篇长文从零编写：为什么不能一个词一个词地换？；机器翻译走过哪三个阶段？；只看成对的句子，机器怎么猜出词的意思？；词都对了，顺序怎么排？；神经网络翻译换了什么做法？；译文好不好，机器怎么打分？；原文没说是“他”还是“她”，译文怎么办？；为什么有的语言翻得好，有的很差？；整篇文章为什么比单句难？；机器翻译现在有多准，会取代人工翻译吗？（2026 年 12 月）；看不懂的译文，怎么检查？",
+        "en": "Whole essay written from scratch: Why can't a computer translate word for word?; How did Google Translate work before AI? Three stages of machine translation; How can a machine learn what words mean from pairs of sentences?; The words are right. What order do they go in?; What does neural machine translation do differently?; What is a BLEU score, and what does it miss?; Why does machine translation get \"he\" and \"she\" wrong?; Why is machine translation worse for some languages?; Why is a whole document harder than a sentence?; How accurate is machine translation in 2026? Will it replace human translators?; How do you check a translation you can't read?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "language/statistics/how-machine-translation-works/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

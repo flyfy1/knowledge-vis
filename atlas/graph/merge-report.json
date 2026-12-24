@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2273,
-    "edges": 3895,
+    "nodes": 2280,
+    "edges": 3905,
     "trails": 14,
     "questions": 124,
-    "fragments": 429
+    "fragments": 430
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -8248,6 +8248,133 @@
       "page": "overfitting",
       "taughtBy": [
         "overfitting"
+      ]
+    },
+    {
+      "concept": "machine-translation-history",
+      "page": "how-a-chatbot-writes",
+      "taughtBy": [
+        "tokens-bpe",
+        "next-token-bigram",
+        "ngram-sparsity",
+        "word-vectors",
+        "attention-head",
+        "temperature-top-p",
+        "training-cross-entropy",
+        "generation-loop-scale",
+        "using-chatbots-wisely"
+      ]
+    },
+    {
+      "concept": "machine-translation-history",
+      "page": "what-a-neural-network-is",
+      "taughtBy": [
+        "learning-from-examples",
+        "artificial-neuron-perceptron",
+        "hidden-layers-nonlinearity",
+        "universal-approximation",
+        "softmax-loss",
+        "learned-features-representation",
+        "neural-network-scale-frontier"
+      ]
+    },
+    {
+      "concept": "word-alignment-em",
+      "page": "how-lost-scripts-are-read",
+      "taughtBy": [
+        "sign-inventory-script-type",
+        "proper-name-crib",
+        "mixed-logographic-phonetic-script",
+        "decipherment-grid-method",
+        "unicity-distance-decipherment",
+        "undeciphered-scripts",
+        "decipherment-frontier"
+      ]
+    },
+    {
+      "concept": "noisy-channel-translation",
+      "page": "how-a-chatbot-writes",
+      "taughtBy": [
+        "tokens-bpe",
+        "next-token-bigram",
+        "ngram-sparsity",
+        "word-vectors",
+        "attention-head",
+        "temperature-top-p",
+        "training-cross-entropy",
+        "generation-loop-scale",
+        "using-chatbots-wisely"
+      ]
+    },
+    {
+      "concept": "noisy-channel-translation",
+      "page": "counting-permutations",
+      "taughtBy": [
+        "counting-permutations"
+      ]
+    },
+    {
+      "concept": "bleu-score",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "bleu-score",
+      "page": "why-performance-ratings-go-wrong",
+      "taughtBy": [
+        "idiosyncratic-rater-effect",
+        "halo-effect",
+        "interrater-reliability-ratings",
+        "performance-bell-or-long-tail",
+        "forced-distribution-ranking",
+        "peter-principle",
+        "performance-appraisal-frontier"
+      ]
+    },
+    {
+      "concept": "low-resource-translation",
+      "page": "why-a-few-words-do-most-of-the-work",
+      "taughtBy": [
+        "zipf-law",
+        "heaps-law-vocabulary-growth",
+        "word-length-efficient-coding",
+        "language-redundancy-entropy-rate",
+        "zipf-explanations",
+        "language-statistics-frontier"
+      ]
+    },
+    {
+      "concept": "machine-translation-frontier",
+      "page": "what-a-frontier-model-takes",
+      "taughtBy": [
+        "transformer-block",
+        "induction-head",
+        "residual-layernorm",
+        "parameters-flops",
+        "training-loss-curve",
+        "scaling-laws-chinchilla",
+        "training-cost",
+        "lora-finetuning",
+        "benchmark-noise",
+        "kv-cache",
+        "inference-roofline",
+        "quantization",
+        "mixture-of-experts",
+        "speculative-decoding",
+        "interpretability-ablation",
+        "frontier-2026",
+        "reading-ai-news"
       ]
     },
     {
@@ -30321,13 +30448,13 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4665323,
+  "sizeBytes": 4675437,
   "questionsBytes": 173006,
-  "combinedBytes": 4838329,
-  "indexBytes": 89059,
+  "combinedBytes": 4848443,
+  "indexBytes": 89320,
   "chunkBytes": {
     "math.nodes": 76353,
-    "math.edges": 231505,
+    "math.edges": 231860,
     "math.questions": 36438,
     "waves.nodes": 138743,
     "waves.edges": 244319,
@@ -30339,7 +30466,7 @@
     "systems.edges": 175087,
     "systems.questions": 21577,
     "measurement.nodes": 81707,
-    "measurement.edges": 291121,
+    "measurement.edges": 291475,
     "measurement.questions": 30126,
     "matter.nodes": 115005,
     "matter.edges": 131163,
@@ -30351,10 +30478,10 @@
     "earth.edges": 156921,
     "earth.questions": 6822,
     "computing.nodes": 515667,
-    "computing.edges": 496256,
+    "computing.edges": 497063,
     "computing.questions": 2766,
-    "society.nodes": 462085,
-    "society.edges": 619748,
+    "society.nodes": 466524,
+    "society.edges": 623553,
     "society.questions": 3743,
     "tech.nodes": 90041,
     "tech.edges": 149822,
@@ -30369,7 +30496,7 @@
     "titles.zh.life": 10109,
     "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 20886,
+    "titles.zh.society": 21195,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
     "titles.en.waves": 6874,
@@ -30380,7 +30507,7 @@
     "titles.en.life": 12210,
     "titles.en.earth": 6100,
     "titles.en.computing": 27455,
-    "titles.en.society": 24208,
+    "titles.en.society": 24526,
     "titles.en.tech": 5175
   },
   "titleBytes": {
@@ -30393,7 +30520,7 @@
     "titles.zh.life": 10109,
     "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 20886,
+    "titles.zh.society": 21195,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
     "titles.en.waves": 6874,
@@ -30404,12 +30531,12 @@
     "titles.en.life": 12210,
     "titles.en.earth": 6100,
     "titles.en.computing": 27455,
-    "titles.en.society": 24208,
+    "titles.en.society": 24526,
     "titles.en.tech": 5175
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 116514
+  "upfrontBytes": 116775
 }

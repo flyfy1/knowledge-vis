@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3831 linked page pairs · 2416 covered by an atlas edge · 14 with no concept on one side · **1401 to do**.
+3847 linked page pairs · 2427 covered by an atlas edge · 14 with no concept on one side · **1406 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -4791,6 +4791,26 @@ anchor; a link to the page top has no anchor).
 ## 平仄怎么分：格律诗和英文诗的节奏是怎么来的 / What Is Iambic Pentameter? How Poems Keep Time in English and Chinese → 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work
 
 - `how-poems-keep-time#ch8` → `why-a-few-words-do-most-of-the-work`: chance-metre-baseline → ?
+
+## 机器翻译的原理：翻译软件为什么还会翻错 / How Does Google Translate Work, and How Accurate Is It? → 学会一门外语要多久，成年人为什么学得慢 / How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?
+
+- `how-machine-translation-works#ch1` → `why-learning-a-language-is-hard#ch1`: ? → language-distance-hours
+
+## 机器翻译的原理：翻译软件为什么还会翻错 / How Does Google Translate Work, and How Accurate Is It? → 神经网络到底是什么 / What Is a Neural Network?
+
+- `how-machine-translation-works#ch5` → `what-a-neural-network-is`
+
+## 机器翻译的原理：翻译软件为什么还会翻错 / How Does Google Translate Work, and How Accurate Is It? → 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look
+
+- `how-machine-translation-works#ch5` → `attention-mechanism`
+
+## 机器翻译的原理：翻译软件为什么还会翻错 / How Does Google Translate Work, and How Accurate Is It? → 绩效考核为什么常常不准：评分者、强制分布和彼得原理 / Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle
+
+- `how-machine-translation-works#ch6` → `why-performance-ratings-go-wrong#ch3`: bleu-score → interrater-reliability-ratings
+
+## 机器翻译的原理：翻译软件为什么还会翻错 / How Does Google Translate Work, and How Accurate Is It? → 造出并运行一个最前沿的大语言模型，需要什么 / What It Takes to Build and Run a Frontier Large Language Model
+
+- `how-machine-translation-works#ch10` → `what-a-frontier-model-takes#ch7`: machine-translation-frontier → lora-finetuning, benchmark-noise
 
 ## 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work → 语言为什么会变 / Why Languages Change
 

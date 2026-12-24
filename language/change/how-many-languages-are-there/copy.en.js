@@ -272,7 +272,7 @@ window.ESSAY_COPY.en = {
   "dg.stat.d": "only grandparents speak it",
   "dg.stat.e": "only a few elders are left",
   "ch8.p5": "Every one of those numbers is made of people. A study published in 2021 surveyed 6,190 secondary-school students in Papua New Guinea who between them had 392 different indigenous languages. Of their parents 91% were fluent, and of the students 58%. Yet of the students who were fluent, 88% meant to teach the language to their own children. Often nobody has stopped caring. The parents come from different villages, or school and work need another language. <a href=\"../how-a-home-language-gets-lost/#ch7\">How a family loses or keeps a language over three generations</a> has an essay of its own, which also has a model of <a href=\"../how-a-home-language-gets-lost/#ch9\">whether one of two competing languages must win</a>.",
-  "ch8.limit": "Words matter here too. UNESCO's atlas of 2010 records that calling a language \"extinct\" had offended people who were working to bring theirs back. Many communities say that their language is sleeping, because a sleeper can wake.",
+  "ch8.limit": "Words matter here too. UNESCO's atlas of 2010 records that calling a language \"extinct\" had offended people who were working to bring theirs back. Many communities say that their language is sleeping, because a sleeper can wake. For why translation software is worse at languages with few speakers, see <a href=\"../../statistics/how-machine-translation-works/#ch8\">How Does Google Translate Work?, chapter 8</a>.",
   "ch9.title": "How many languages have never been counted?",
   "toc.ch9": "Never counted?",
   "ch9.law": "The more two lists overlap, the less they seem to have missed. That holds only if neither list copied from the other.",
@@ -330,8 +330,9 @@ window.ESSAY_COPY.en = {
   "site.bl.2": "<a href=\"../how-a-home-language-gets-lost/\">Can You Forget Your Native Language? How Families Lose or Keep a Home Language</a>: <a href=\"../how-a-home-language-gets-lost/#ch9\">its chapter 9</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.bl.3": "<a href=\"../how-languages-change/\">Why Languages Change</a>: <a href=\"../how-languages-change/#ch8\">its chapter 8</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.bl.4": "<a href=\"../../origins/do-animals-have-language/\">Do Animals Have Language? What Bees, Birds and Whales Can Say</a>: <a href=\"../../origins/do-animals-have-language/#ch1\">its chapter 1</a> → <a href=\"#ch1\">this page chapter 1</a>",
-  "site.bl.5": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch1\">its chapter 1</a> → <a href=\"#ch6\">this page chapter 6</a>",
-  "site.bl.6": "<a href=\"../../writing/how-lost-scripts-are-read/\">How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read</a>: <a href=\"../../writing/how-lost-scripts-are-read/#ch8\">its chapter 8</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.5": "<a href=\"../../statistics/how-machine-translation-works/\">How Does Google Translate Work, and How Accurate Is It?</a>: <a href=\"../../statistics/how-machine-translation-works/#ch8\">its chapter 8</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.6": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch1\">its chapter 1</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.7": "<a href=\"../../writing/how-lost-scripts-are-read/\">How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read</a>: <a href=\"../../writing/how-lost-scripts-are-read/#ch8\">its chapter 8</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../learning/why-learning-a-language-is-hard/\">How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?</a>"
 };

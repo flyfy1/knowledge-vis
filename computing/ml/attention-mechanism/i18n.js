@@ -118,7 +118,8 @@ const STR = {
     "site.bl.7": "<a href=\"../noise-into-pictures/\">AI 是怎么把一团噪声变成一张图的</a>：<a href=\"../noise-into-pictures/#ch9\">该文第 9 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../noise-into-pictures/#ch11\">该文第 11 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.8": "<a href=\"../what-a-frontier-model-takes/\">造出并运行一个最前沿的大语言模型，需要什么</a>：<a href=\"../what-a-frontier-model-takes/#ch13\">该文第 13 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.9": "<a href=\"../what-a-neural-network-is/\">神经网络到底是什么</a>：<a href=\"../what-a-neural-network-is/#ch9\">该文第 9 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../what-a-neural-network-is/#ch11\">该文第 11 章</a>",
-    "site.bl.10": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch8\">该文第 8 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.10": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch8\">该文第 8 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.11": "<a href=\"../../../language/statistics/how-machine-translation-works/\">机器翻译的原理：翻译软件为什么还会翻错</a>：<a href=\"../../../language/statistics/how-machine-translation-works/#ch5\">该文第 5 章</a>"
   },
   en: {
     docTitle: "Attention · Every Word Decides Where to Look",
@@ -238,7 +239,8 @@ const STR = {
     "site.bl.7": "<a href=\"../noise-into-pictures/\">How a Machine Turns Noise into a Picture</a>: <a href=\"../noise-into-pictures/#ch9\">its chapter 9</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../noise-into-pictures/#ch11\">its chapter 11</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.8": "<a href=\"../what-a-frontier-model-takes/\">What It Takes to Build and Run a Frontier Large Language Model</a>: <a href=\"../what-a-frontier-model-takes/#ch13\">its chapter 13</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.9": "<a href=\"../what-a-neural-network-is/\">What Is a Neural Network?</a>: <a href=\"../what-a-neural-network-is/#ch9\">its chapter 9</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../what-a-neural-network-is/#ch11\">its chapter 11</a>",
-    "site.bl.10": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../../earth/climate/how-weather-is-forecast/#ch8\">its chapter 8</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.10": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../../earth/climate/how-weather-is-forecast/#ch8\">its chapter 8</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.11": "<a href=\"../../../language/statistics/how-machine-translation-works/\">How Does Google Translate Work, and How Accurate Is It?</a>: <a href=\"../../../language/statistics/how-machine-translation-works/#ch5\">its chapter 5</a>"
   }
 };
 let currentLang = 'en';

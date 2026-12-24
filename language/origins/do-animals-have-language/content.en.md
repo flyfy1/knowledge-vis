@@ -502,7 +502,7 @@ At the time of writing I found no system that turns what an animal says into hum
 
 Why is it so hard? In 2023 two Israeli scientists named three obstacles (I read the abstract). We keep guessing what animals say from the human point of view. Whether a guess is right has to be tested on the animals' responses, and recordings alone won't do it. And many animal signals occur in only a few kinds of situation, so there may not be much to translate.
 
-Those who deciphered [[how-lost-scripts-are-read|lost scripts]] at least knew that people had written them, about kings, grain and gods. With whales we don't even know the subject. {.take}
+Those who deciphered [[how-lost-scripts-are-read|lost scripts]] at least knew that people had written them, about kings, grain and gods. With whales we don't even know the subject. For how a machine learns to translate from matched sentences, see [[how-machine-translation-works#ch3|How Does Google Translate Work?, chapter 3]]. {.take}
 
 ## "Scientists decode animal language": what should you ask first? {#ch11}
 

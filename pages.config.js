@@ -478,6 +478,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-onions-make-you-cry",
   "how-cheese-is-made",
   "how-paper-folds",
+  "how-machine-translation-works",
   "scarcity-moves"
 ];
 
@@ -3464,6 +3465,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "平仄怎么分，入声字怎么办，“一三五不论”对不对，什么叫五步抑扬格。把唐诗和莎士比亚并排放，看两种诗各数什么。五个可以动手的模型。", en: "What iambic pentameter is, with examples, how to scan a poem for meter, and how Chinese verse does the same job with tones. Five models to try, from Shakespeare to Du Fu." },
     tags: [{ zh: "平仄", en: "Chinese Tonal Verse" }, { zh: "五步抑扬格", en: "Iambic Pentameter" }, { zh: "格律诗", en: "Poetic Metre" }, { zh: "长文", en: "Long-form Essay" }],
     category: "language", subtopic: "poetry", stage: "senior", status: "live", path: "language/poetry/how-poems-keep-time/", created: "2026-12-24"
+  },
+  {
+    slug: "how-machine-translation-works",
+    title: { zh: "机器翻译的原理：翻译软件为什么还会翻错", en: "How Does Google Translate Work, and How Accurate Is It?" },
+    desc: { zh: "机器翻译的原理是从大量对照的句子里学，再逐词写出译文。它准不准，看语言、看文章。从规则、统计到神经网络三个阶段讲起，附五个可以动手的小模型。", en: "How does Google Translate work? It learns from human translations, then writes word by word. How accurate it is depends on the languages. Five models to try." },
+    tags: [{ zh: "机器翻译", en: "Machine Translation" }, { zh: "神经网络", en: "Neural Networks" }, { zh: "翻译", en: "Translation" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "language", subtopic: "statistics", stage: "senior", status: "live", path: "language/statistics/how-machine-translation-works/", created: "2026-12-24"
   },
   {
     slug: "why-a-few-words-do-most-of-the-work",

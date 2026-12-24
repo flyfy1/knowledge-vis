@@ -13,6 +13,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch3.limit",
+   "to": "do-animals-have-language",
+   "anchor": "ch10"
+  },
+  {
    "from": "ch4.p2",
    "to": "how-a-chatbot-writes",
    "anchor": "ch2"
@@ -63,20 +68,60 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch8.limit",
+   "to": "how-many-languages-are-there",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch10.limit",
    "to": "what-a-frontier-model-takes",
    "anchor": "ch7"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-many-languages-are-there",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "do-animals-have-language",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-words-do-most-of-the-work",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-lost-scripts-are-read",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
  "related": [
   "how-a-chatbot-writes",
   "what-a-neural-network-is",
-  "how-lost-scripts-are-read",
   "counting-permutations",
   "numbers-lie",
   "why-performance-ratings-go-wrong",
-  "why-a-few-words-do-most-of-the-work",
   "what-a-frontier-model-takes"
  ],
  "bindings": [
