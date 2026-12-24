@@ -99,7 +99,7 @@ a7l: "Each interior angle"
 
 ::: strings
 s7yes: "Interior angle {a}°, exterior angle {e}°: 360 ÷ {e} = {q}, a regular polygon with {k} sides."
-s7no: "Interior angle {a}°, exterior angle {e}°: 360 ÷ {e} ≈ {q}, not a whole number. After {k} sides you are not back at the start (orange dot), and one more side (dashed pink) goes past it. No such regular polygon exists."
+s7no: "Interior angle {a}°, exterior angle {e}°: 360 ÷ {e} {eq} {q}, not a whole number. After {k} sides you are not back at the start (orange dot), and one more side (dashed pink) goes past it. No such regular polygon exists."
 :::
 
 What to watch: drag right from 100° and see which angles meet the start exactly. 60°, 90°, 108°, 120°, 135°, 140°, 144° and 150° do; most of those between do not. Then go to 178°: each turn is only 2°, so it takes 180 sides to get round. {#x5p7 .hint i18n=text}
@@ -222,7 +222,9 @@ What to watch: press “Walk one side” a few times. The arrow walks to the nex
 
 ::: strings
 start: "start"
-s3readout: "Walked {k}/{n} sides; turned {s}° in total at {k} corners."
+s3readout: "Walked {k}/{n} sides; turned {s}° in total at {k} {w}."
+cornerOne: "corner"
+cornerMany: "corners"
 s3done: "Back at the start, facing the same way: the {n} exterior angles add up to {s}°, one full turn. At every corner interior = 180° − exterior, so the angle sum = {n} × 180° − 360° = {f}° (measured: {m}°)."
 :::
 
@@ -289,7 +291,7 @@ wrong: "Not quite. Work out one exterior angle first (180° − interior), then 
 gapLbl: "gap {g}°"
 c5a: "Regular {n}-gons sharing one corner"
 s5prog: "{k}/{K} tiles placed · "
-s5readout: "Each angle of a regular {n}-gon = ({n} − 2) × 180° ÷ {n} = {a}°. 360° ÷ {a}° = {q}, so {fit} tiles fit: "
+s5readout: "Each angle of a regular {n}-gon = ({n} − 2) × 180° ÷ {n} = {a}°. 360° ÷ {a}° {eq} {q}, so {fit} tiles fit: "
 s5fit: "they close up exactly — this tile covers a floor."
 s5gap: "a {g}° gap is left, and one more tile would overlap by {o}° — no tiling."
 :::
