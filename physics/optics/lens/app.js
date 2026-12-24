@@ -34,6 +34,8 @@ function fitCanvas(canvas, heightFor) {
 // Label placer: each label tries its candidate centres in order (then a smaller font) and takes the first
 // spot that is inside the canvas and clear of every earlier label or blocked box. A dark plate under the
 // text keeps it legible where it crosses a line.
+// last resort for a label: under the axis, as near to x as there is room
+const below = (V, x) => [16, 32, 48, 64].flatMap(dy => [0, -10, 10, -24, 24, -48, 48].map(dx => [x + dx, V.Y(0) + dy]));
 function labeler(ctx, W, H) {
   const boxes = [];
   const fits = b => b.x0 >= 2 && b.y0 >= 2 && b.x1 <= W - 2 && b.y1 <= H - 2 && !boxes.some(o => b.x0 < o.x1 && b.x1 > o.x0 && b.y0 < o.y1 && b.y1 > o.y0);
@@ -211,7 +213,7 @@ function draw0() {
   // focal-length bracket under the axis
   const by = V.Y(-3.9), fx = V.X(s0.mode === 'beam' ? f : -f);
   line(ctx, [V.X(0), by], [fx, by], C.muted, 1.2); line(ctx, [V.X(0), by - 4], [V.X(0), by + 4], C.muted, 1.2); line(ctx, [fx, by - 4], [fx, by + 4], C.muted, 1.2);
-  L.put('f = ' + fmt(f) + ' cm', [[(V.X(0) + fx) / 2, by - 11], [(V.X(0) + fx) / 2, by + 11], [(V.X(0) + fx) / 2, by - 24], [(V.X(0) + fx) / 2, by + 24]], C.text);
+  L.put('f = ' + fmt(f) + ' cm', [[(V.X(0) + fx) / 2, by - 11], [(V.X(0) + fx) / 2, by + 11], [(V.X(0) + fx) / 2, by - 24], [(V.X(0) + fx) / 2, by + 24], [Math.min(V.X(0), fx) - 36, by], [Math.max(V.X(0), fx) + 36, by]], C.text);
   const cross = M.beamCross(f, ys.filter(y => y !== 0));
   $('r0').textContent = s0.mode === 'beam' ? t('s0beam', { x: fmt(cross[0], 2), f: fmt(f) }) : t('s0point', { f: fmt(f) });
 }
@@ -242,8 +244,8 @@ function draw1() {
   if (seen) { ctx.save(); ctx.strokeStyle = C.text; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(ix, iy, 7, 0, 7); ctx.stroke(); ctx.restore();
   L.block(ix - 8, iy - 8, ix + 8, iy + 8); }
   lensLabels(L, V, f);
-  L.put(t('lbObj'), [[objBox[0] - 18, V.Y(h / 2)], [objBox[2] + 20, V.Y(h / 2)], [V.X(-u), objBox[1] - 10]], C.orange);
-  if (seen) L.put(t(im.type === 'virtual' ? 'lbVirt' : 'lbImg'), [[imgBox[2] + 18, V.Y(im.M * h / 2)], [imgBox[0] - (im.type === 'virtual' ? 34 : 18), V.Y(im.M * h / 2)], [ix, iy + (im.type === 'virtual' ? -18 : 18)], [ix + 26, iy]], C.cyan);
+  L.put(t('lbObj'), [[objBox[0] - 18, V.Y(h / 2)], [objBox[2] + 20, V.Y(h / 2)], [V.X(-u), objBox[1] - 10], ...below(V, V.X(-u))], C.orange);
+  if (seen) L.put(t(im.type === 'virtual' ? 'lbVirt' : 'lbImg'), [[imgBox[2] + 18, V.Y(im.M * h / 2)], [imgBox[0] - (im.type === 'virtual' ? 34 : 18), V.Y(im.M * h / 2)], [ix, iy + (im.type === 'virtual' ? -18 : 18)], [ix + 26, iy], ...below(V, ix)], C.cyan);
   else if (im.type === 'virtual') L.put(t('offPic'), [[V.P.l + 130, V.P.t + 8], [V.P.l + 130, V.P.t + 26]], C.cyan);
   const names = ['①', '②', '③'], gone = im.type === 'infinity', act = [0, 1, 2].filter(i => on[i] && R3[i]), meets = [];
   for (let a = 0; a < act.length; a++) for (let b = a + 1; b < act.length; b++) {
@@ -280,13 +282,14 @@ function draw2() {
   [0, 1].forEach(i => { const r = R3[i], tip = [V.X(-u), V.Y(h)], hit = [V.X(0), V.Y(r.y0)]; line(ctx, tip, hit, RAYC[i], 1.8); L.seg(tip, hit); const [a, b] = afterLens(ctx, V, r, RAYC[i], { back: im.type === 'virtual', lw: 1.8 }); L.seg(a, b); });
   ctx.restore();
   lensLabels(L, V, f);
+  const box = (im.type === 'real' || im.type === 'virtual') && im.v > V.x0 && im.v < V.x1 ? candle(ctx, V, im.v, im.M * h, C.cyan, { dashed: im.type === 'virtual' }) : null;
+  if (box) L.block(...box);
+  L.put(t('lbObj'), [[objBox[0] - 18, V.Y(h / 2)], [objBox[2] + 18, V.Y(h / 2)], [V.X(-u), objBox[1] - 10], ...below(V, V.X(-u))], C.orange);
   if (im.type === 'real' || im.type === 'virtual') {
-    if (im.v > V.x0 && im.v < V.x1) {
-      const box = candle(ctx, V, im.v, im.M * h, C.cyan, { dashed: im.type === 'virtual' }); L.block(...box);
-      L.put(t(im.type === 'real' ? 'lbImg' : 'lbVirt'), [[box[2] + 30, V.Y(im.M * h / 2)], [box[0] - 30, V.Y(im.M * h / 2)], [V.X(im.v), box[1] - 10], [V.X(im.v), box[3] + 10]], C.cyan);
+    if (box) {
+      L.put(t(im.type === 'real' ? 'lbImg' : 'lbVirt'), [[box[2] + 30, V.Y(im.M * h / 2)], [box[0] - 30, V.Y(im.M * h / 2)], [V.X(im.v), box[1] - 10], [V.X(im.v), box[3] + 10], [box[0] - 60, V.Y(im.M * h / 2)], ...below(V, V.X(im.v))], C.cyan);
     } else L.put(t(im.v > 0 ? 'offRight' : 'offLeft', { v: fmt(Math.abs(im.v)) }), im.v > 0 ? [[V.P.r - 120, V.P.t + 8], [V.P.r - 120, V.P.t + 26]] : [[V.P.l + 130, V.P.t + 8], [V.P.l + 130, V.P.t + 26]], C.cyan);
   }
-  L.put(t('lbObj'), [[objBox[0] - 18, V.Y(h / 2)], [objBox[2] + 18, V.Y(h / 2)], [V.X(-u), objBox[1] - 10]], C.orange);
 
   // chart: v against u
   ({ ctx, W, H } = fitCanvas($('c2b'))); L = labeler(ctx, W, H);
