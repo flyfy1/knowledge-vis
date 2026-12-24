@@ -345,6 +345,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Health & the Body",
   "site.crumb.sub": "The Body",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour</a>: <a href=\"../../../history/technology/how-the-pyramids-were-built/#ch10\">its chapter 10</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../biology/body/body-in-balance/\">How the Body Keeps Things Steady</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/thermodynamics/\">Thermodynamics · Track Energy Through a Gas</a>",

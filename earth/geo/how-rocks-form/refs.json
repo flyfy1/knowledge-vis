@@ -192,6 +192,19 @@
    ]
   },
   {
+   "from": "how-the-pyramids-were-built",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch3"
+    },
+    {
+     "from": "ch3",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "how-a-reactor-stays-critical",
    "links": [
     {

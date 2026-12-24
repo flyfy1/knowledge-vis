@@ -43,7 +43,17 @@
    "anchor": "c1"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-the-pyramids-were-built",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch1"
+    }
+   ]
+  }
+ ],
  "related": [
   "body-in-balance",
   "thermodynamics",

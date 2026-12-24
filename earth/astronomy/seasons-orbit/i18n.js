@@ -247,8 +247,9 @@ const STR = {
     "site.bl.9": "<a href=\"../../climate/what-causes-ice-ages/\">冰河时期是怎么来的：米兰科维奇循环</a>：<a href=\"../../climate/what-causes-ice-ages/#ch3\">该文第 3 章</a>",
     "site.bl.10": "<a href=\"../../climate/why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>：<a href=\"../../climate/why-the-planet-warms/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.11": "<a href=\"../../geo/latitude-longitude/\">经度和纬度：怎么读、怎么写，一度有多少千米</a>：<a href=\"../../geo/latitude-longitude/#step0\">该课第 0 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../geo/latitude-longitude/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.12": "<a href=\"../../../physics/mechanics/projectile-circular/\">抛体与圆周 · 一直在掉，但总掉不到地上</a>：<a href=\"../../../physics/mechanics/projectile-circular/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.13": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">一块硅片怎么把阳光变成电</a>：<a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.12": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">金字塔是怎么建成的：石头、坡道和人力的账</a>：<a href=\"../../../history/technology/how-the-pyramids-were-built/#ch8\">该文第 8 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.13": "<a href=\"../../../physics/mechanics/projectile-circular/\">抛体与圆周 · 一直在掉，但总掉不到地上</a>：<a href=\"../../../physics/mechanics/projectile-circular/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.14": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">一块硅片怎么把阳光变成电</a>：<a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -496,8 +497,9 @@ const STR = {
     "site.bl.9": "<a href=\"../../climate/what-causes-ice-ages/\">What Caused the Ice Ages? Milankovitch Cycles Explained</a>: <a href=\"../../climate/what-causes-ice-ages/#ch3\">its chapter 3</a>",
     "site.bl.10": "<a href=\"../../climate/why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>: <a href=\"../../climate/why-the-planet-warms/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.11": "<a href=\"../../geo/latitude-longitude/\">Latitude and Longitude: How to Read and Write Coordinates</a>: <a href=\"../../geo/latitude-longitude/#step0\">its step 0</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../geo/latitude-longitude/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.12": "<a href=\"../../../physics/mechanics/projectile-circular/\">Projectiles & Circular Motion · Always Falling, Never Landing</a>: <a href=\"../../../physics/mechanics/projectile-circular/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.13": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">How a Solar Cell Turns Light into Current</a>: <a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.12": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour</a>: <a href=\"../../../history/technology/how-the-pyramids-were-built/#ch8\">its chapter 8</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.13": "<a href=\"../../../physics/mechanics/projectile-circular/\">Projectiles & Circular Motion · Always Falling, Never Landing</a>: <a href=\"../../../physics/mechanics/projectile-circular/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.14": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">How a Solar Cell Turns Light into Current</a>: <a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

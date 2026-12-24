@@ -65,7 +65,7 @@ s2step: "STEP 2 · "
 s2k: Only the net force counts
 :::
 
-This step asks: with a rough floor, does the whole push go into accelerating? **Friction** resists sliding and cannot exceed μmg (μ is the friction coefficient; this page uses one μ for both static and sliding friction). The **net force** is the vector sum of all forces, and it alone sets the acceleration: a = net force / m. The box is 3 kg. **What to do:** fix μ and raise F slowly. While F ≤ μmg the box does not move (friction equals the push); only above that does a net force appear and the ghosts spread out. Red is friction, orange the push. {#s2e .explain}
+This step asks: with a rough floor, does the whole push go into accelerating? **Friction** resists sliding and cannot exceed μmg (μ is the friction coefficient; this page uses one μ for both static and sliding friction). The **net force** is the vector sum of all forces, and it alone sets the acceleration: a = net force / m. The box is 3 kg. **What to do:** fix μ and raise F slowly. While F ≤ μmg the box does not move (friction equals the push); only above that does a net force appear and the ghosts spread out. Red is friction, orange the push. The ancient Egyptians wetted the sand to cut friction; see [[how-the-pyramids-were-built#ch5|How Were the Pyramids Built?, chapter 5]]. {#s2e .explain}
 
 ::: html step2-2
 s2cv: Stroboscopic picture with push (orange) and friction (red) arrows; the net force decides whether the box accelerates

@@ -13,6 +13,11 @@
    "anchor": "step4"
   },
   {
+   "from": "ch2.p6",
+   "to": "how-carbon-dating-works",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch3.p2",
    "to": "how-rocks-form",
    "anchor": "ch3"
@@ -21,6 +26,11 @@
    "from": "ch3.p2",
    "to": "how-rocks-form",
    "anchor": "ch4"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "how-lost-scripts-are-read",
+   "anchor": null
   },
   {
    "from": "ch5.p2",
@@ -98,17 +108,59 @@
    "anchor": "ch2"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "is-the-golden-ratio-real",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "solid-geometry",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "lever-pulley",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "newton-laws",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-projects-run-late",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
   "how-rocks-form",
-  "newton-laws",
   "mechanical-energy",
-  "lever-pulley",
-  "solid-geometry",
   "what-standard-deviation-means",
   "seasons-orbit",
   "why-dynasties-cycle",
-  "why-projects-run-late",
   "how-we-see-inside-the-body"
  ],
  "bindings": [

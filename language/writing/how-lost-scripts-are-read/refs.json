@@ -69,6 +69,15 @@
    ]
   },
   {
+   "from": "how-the-pyramids-were-built",
+   "links": [
+    {
+     "from": "ch4",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "how-languages-change",
    "links": [
     {

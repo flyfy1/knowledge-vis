@@ -1,6 +1,17 @@
 {
   "slug": "how-the-pyramids-were-built",
   "kind": "essay",
+  "category": "history",
+  "subtopic": "technology",
+  "stage": "senior",
+  "status": "live",
+  "path": "history/technology/how-the-pyramids-were-built/",
+  "tags": [
+    { "zh": "古埃及", "en": "Ancient Egypt" },
+    { "zh": "金字塔", "en": "Pyramids" },
+    { "zh": "考古", "en": "Archaeology" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "created": "2026-12-24",
   "category": "history",
   "subtopic": "technology",
@@ -31,7 +42,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261224a",
+  "version": "20261224b",
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成；数字对照过公开来源，其中一部分只读到摘要或转述，正文里标明，清单见 BRIEF.md；模型数字由页面代码算出并有测试钉住。还没有埃及学家或工程师审过。",
     "en": "Written by Claude Code (claude-opus-5-6). Figures were checked against published sources, some of them only as abstracts or second-hand, which the text marks; the list is in BRIEF.md. Model numbers come from the page’s own code and are pinned by tests. No Egyptologist or engineer has reviewed it yet."

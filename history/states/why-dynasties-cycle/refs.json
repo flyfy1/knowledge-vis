@@ -155,6 +155,15 @@
    ]
   },
   {
+   "from": "how-the-pyramids-were-built",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "numbers-lie",
    "links": [
     {

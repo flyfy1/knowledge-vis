@@ -83,7 +83,7 @@ nav2: 2 The Work Ledger
 
 Step 2 · Saving Force Costs Distance: The Work Ledger {#s2k .step-kicker i18n=text}
 
-This step answers: **the part of the force that vanished — did it really disappear for free?** First, a new ledger entry: **work = force × distance moved along the force**, measured in joules (J). Same pry bar (stone G = 600 N): pick an arm ratio, then press “Pry”. The bar turns through one fixed angle; the distance s your hand travels along its arc and the arc length h the stone is lifted are both computed live as “arm × angle”. Below, two “work ledger” bars grow together: the work you put in, Win = F × s, and the work the stone gains, Wout = G × h — watch whether they end up exactly the same length. {#s2e .explain}
+This step answers: **the part of the force that vanished — did it really disappear for free?** First, a new ledger entry: **work = force × distance moved along the force**, measured in joules (J). Same pry bar (stone G = 600 N): pick an arm ratio, then press “Pry”. The bar turns through one fixed angle; the distance s your hand travels along its arc and the arc length h the stone is lifted are both computed live as “arm × angle”. Below, two “work ledger” bars grow together: the work you put in, Win = F × s, and the work the stone gains, Wout = G × h — watch whether they end up exactly the same length. A ramp saves force but not work in the same way; see [[how-the-pyramids-were-built#ch6|How Were the Pyramids Built?, chapter 6]]. {#s2e .explain}
 
 ::: html step2-1
 s2ratioLab: Arm ratio (effort arm : resistance arm)

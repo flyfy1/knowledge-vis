@@ -345,6 +345,8 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "健康与身体",
   "site.crumb.sub": "身体",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">金字塔是怎么建成的：石头、坡道和人力的账</a>：<a href=\"../../../history/technology/how-the-pyramids-were-built/#ch10\">该文第 10 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../biology/body/body-in-balance/\">身体是怎么稳住的</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/thermodynamics/\">热力学 · 一口气追踪能量</a>",

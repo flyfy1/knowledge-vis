@@ -451,6 +451,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-things-keep-spinning",
   "how-buildings-survive-earthquakes",
   "what-entanglement-is",
+  "how-the-pyramids-were-built",
   "scarcity-moves"
 ];
 
@@ -3172,6 +3173,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一个运转了两百年的国家，是被外面打垮的，还是自己先空了？从 64 个政权的寿命讲起，逐个检验人口与财政、土地逃税、精英过剩、复杂性、团结消退、气候瘟疫和外敌这几种解释，再认真看一遍对“王朝周期”本身的反驳。六个可以动手的模型，九张示意图。", en: "Was a two-hundred-year-old state broken from outside, or already hollow? The dynastic cycle tested against 64 regimes, money, elites, climate and war." },
     tags: [{ zh: "中国历史", en: "Chinese History" }, { zh: "国家兴衰", en: "Rise and Fall of States" }, { zh: "王朝周期", en: "Dynastic Cycle" }, { zh: "长文", en: "Long-form Essay" }],
     category: "history", subtopic: "states", stage: "senior", status: "live", path: "history/states/why-dynasties-cycle/", created: "2026-12-23"
+  },
+  {
+    slug: "how-the-pyramids-were-built",
+    title: { zh: "金字塔是怎么建成的：石头、坡道和人力的账", en: "How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour" },
+    desc: { zh: "胡夫金字塔是怎么建成的？就近采石、尼罗河运石、雪橇和坡道，加上几千到几万名轮班的工人。讲清哪些有实物和日记作证，哪些还不知道，配五个能动手的模型，自己算坡道和人数。", en: "How were the pyramids built? What a foreman’s diary, a workers’ town and wet sand tell us, what is still unknown about the ramps, and five models to try." },
+    tags: [{ zh: "古埃及", en: "Ancient Egypt" }, { zh: "金字塔", en: "Pyramids" }, { zh: "考古", en: "Archaeology" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "history", subtopic: "technology", stage: "senior", status: "live", path: "history/technology/how-the-pyramids-were-built/", created: "2026-12-24"
   },
   {
     slug: "why-inventions-spread-slowly",

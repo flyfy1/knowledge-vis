@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2123 个概念 · 3666 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2130 个概念 · 3678 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -4281,6 +4281,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 货币的起源：以物易物，还是记账 / The Origin of Money: Barter or Bookkeeping | ../history/economy/how-money-changed-shape/#ch1 | how-money-changed-shape |
 | 音位与最小对立 / Phonemes & minimal pairs | ../language/phonology/phonemes/#step1 | phonemes#step1 |
 | 鼠疫的三条传播途径 / How Plague Spreads: Rats, Fleas and Lungs | ../history/economy/what-the-black-death-changed/#ch2 | what-the-black-death-changed |
+| 尼罗河运石与梅勒日记 / River transport and the diary of Merer | ../history/technology/how-the-pyramids-were-built/#ch4 | how-the-pyramids-were-built |
 | 碳 14 时钟：死了就停表 / The radiocarbon clock | ../history/evidence/how-carbon-dating-works/#ch1 | how-carbon-dating-works |
 | 实时竞价：网页加载时的拍卖 / Real-time bidding: an auction while the page loads | ../economics/markets/how-online-ads-pay-a-page/#ch1 | how-online-ads-pay-a-page |
 | 音变是成规律的：格林定律 / Regular sound change: Grimm’s law | ../language/change/how-languages-change/#ch2 | how-languages-change |
@@ -4320,6 +4321,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 信徒人数的复利增长 / Compound Growth of a Religion | ../society/religion/how-religions-spread/#ch3 | how-religions-spread |
 | 三分法则：一个都没有时的上限 / The rule of three: when nobody buys | ../economics/markets/will-anyone-want-it/#ch3 | will-anyone-want-it |
 | 六书与三书：汉字怎样分类 / The six categories and the three: how characters are classified | ../language/writing/how-chinese-characters-work/#ch2 | how-chinese-characters-work |
+| 湿沙上的雪橇 / Sledges on wet sand | ../history/technology/how-the-pyramids-were-built/#ch5 | how-the-pyramids-were-built |
 | 搅局者与无关选项独立 / The spoiler effect and independence of irrelevant alternatives | ../society/civics/same-votes-different-winner/#ch2 | same-votes-different-winner |
 | 证明标准：排除合理怀疑和高度盖然性 / Standard of proof: beyond a reasonable doubt | ../society/law/how-courts-decide/#ch3 | how-courts-decide |
 | 结构性传播度：广播还是接力 / Structural virality: broadcast or relay | ../society/networks/why-some-things-go-viral/#ch4 | why-some-things-go-viral |
@@ -4349,6 +4351,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 人口惯性：已经出生的人决定未来几十年 / Population momentum: the people already born set the next decades | ../society/population/why-fewer-babies/#ch4 | why-fewer-babies |
 | 搜索广告的多个位置：广义第二价格 / Search ad slots: the generalized second-price auction | ../economics/markets/how-online-ads-pay-a-page/#ch5 | how-online-ads-pay-a-page |
 | 检察官谬误：吻合的概率不是无辜的概率 / Prosecutor's fallacy | ../society/law/how-courts-decide/#ch5 | how-courts-decide |
+| 金字塔的坡道方案 / Pyramid ramp designs | ../history/technology/how-the-pyramids-were-built/#ch6 | how-the-pyramids-were-built |
 | 考试的地区名额 / Regional examination quotas | ../history/states/how-the-keju-selected-officials/#ch6 | how-the-keju-selected-officials |
 | 律诗的平仄格式：对与粘 / Regulated verse: opposition and adhesion | ../language/poetry/how-poems-keep-time/#ch4 | how-poems-keep-time |
 | 第二语言的关键期：坎还是坡 / Critical period for second language acquisition: cliff or slope? | ../language/learning/why-learning-a-language-is-hard/#ch4 | why-learning-a-language-is-hard |
@@ -4388,6 +4391,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 员工表现：钟形还是长尾 / Employee performance: bell curve or long tail | ../society/work/why-performance-ratings-go-wrong/#ch5 | why-performance-ratings-go-wrong |
 | 优先连接与枢纽：无标度网络 / Preferential attachment and hubs: scale-free networks | ../society/networks/how-small-choices-become-big-patterns/#ch4 | how-small-choices-become-big-patterns |
 | 公共品实验：贡献为什么越来越少 / The public goods game: why contributions decline | ../society/cooperation/why-strangers-cooperate/#ch6 | why-strangers-cooperate |
+| 金字塔怎么对准正北 / How the pyramids were aligned north | ../history/technology/how-the-pyramids-were-built/#ch8 | how-the-pyramids-were-built |
 | 货币数量与通胀 / Money growth and inflation | ../economics/money/where-money-comes-from/#ch4 | where-money-comes-from |
 | r 大于 g 与财富的长尾 / r > g and the tail of the wealth distribution | ../society/inequality/why-the-rich-get-richer/#ch6 | why-the-rich-get-richer |
 | 储库效应 / The reservoir effect | ../history/evidence/how-carbon-dating-works/#ch7 | how-carbon-dating-works |
@@ -4421,6 +4425,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 种地的棘轮 / The Farming Ratchet | ../history/economy/why-farming-began/#ch8 | why-farming-began |
 | 鼓励生育的政策效果有多大 / How much pro-natal policies achieve | ../society/population/why-fewer-babies/#ch7 | why-fewer-babies |
 | 从广告主的钱到网站的收入 / From advertiser spend to page income | ../economics/markets/how-online-ads-pay-a-page/#ch7 | how-online-ads-pay-a-page |
+| 建金字塔的是什么人 / Who built the pyramids | ../history/technology/how-the-pyramids-were-built/#ch9 | how-the-pyramids-were-built |
 | 革命为什么总是出人意料（库兰） / Why revolutions take everyone by surprise (Kuran) | ../history/states/what-caused-the-french-revolution/#ch8 | what-caused-the-french-revolution |
 | S 形曲线猜不出顶 / An S-curve cannot tell you its ceiling | ../history/technology/why-inventions-spread-slowly/#ch9 | why-inventions-spread-slowly |
 | 黑死病与农奴制：西欧瓦解，东欧加强 / The Black Death and Serfdom: Two Paths | ../history/economy/what-the-black-death-changed/#ch8 | what-the-black-death-changed |
@@ -4455,6 +4460,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 幽灵堵车 / Phantom traffic jams | ../society/cities/why-cities-grow/#ch9 | why-cities-grow |
 | 人口前沿（2026 年 12 月） / The population frontier (December 2026) | ../society/population/why-fewer-babies/#ch10 | why-fewer-babies |
 | 金本位的自动调节 / Price–Specie Flow and the Classical Gold Standard | ../history/economy/how-money-changed-shape/#ch9 | how-money-changed-shape |
+| 建金字塔要多少人 / How many people built the pyramids | ../history/technology/how-the-pyramids-were-built/#ch10 | how-the-pyramids-were-built |
 | 参考类预测：同类的项目最后用了计划的几倍 / Reference class forecasting: how similar projects turned out | ../society/work/why-projects-run-late/#ch9 | why-projects-run-late |
 | 留下、离开与加入 / Religious Switching and Retention | ../society/religion/how-religions-spread/#ch10 | how-religions-spread |
 | 史学家怎样解释法国大革命 / How historians explain the French Revolution | ../history/states/what-caused-the-french-revolution/#ch9 | what-caused-the-french-revolution |
@@ -4483,6 +4489,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 古 DNA 与黑死病：前沿与争论（2026） / Ancient DNA and the Black Death: Open Questions (2026) | ../history/economy/what-the-black-death-changed/#ch11 | what-the-black-death-changed |
 | 个人定价：量到了什么（2026） / Personalized pricing: what has been measured (2026) | ../economics/markets/how-prices-are-chosen/#ch10 | how-prices-are-chosen |
 | 项目预测的前沿：还不知道什么 / The frontier of project forecasting: what is not known | ../society/work/why-projects-run-late/#ch10 | why-projects-run-late |
+| 金字塔未解之处（2026） / What is still unknown about the pyramids (2026) | ../history/technology/how-the-pyramids-were-built/#ch11 | how-the-pyramids-were-built |
 | 碳 14 测年：还没有答案的（2026） / Radiocarbon dating: open questions (2026) | ../history/evidence/how-carbon-dating-works/#ch11 | how-carbon-dating-works |
 | 宗教研究里没定论的事 / Open Questions About Religion and Society | ../society/religion/how-religions-spread/#ch11 | how-religions-spread |
 | 用 App 和 AI 学外语：还不知道什么 / Learning a language with apps and AI: what is unknown | ../language/learning/why-learning-a-language-is-hard/#ch10 | why-learning-a-language-is-hard |
@@ -4890,7 +4897,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-436 个页面拥有 2120 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+437 个页面拥有 2127 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -8962,6 +8969,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 精英过剩 / Elite overproduction | `history/states/why-dynasties-cycle/#ch4` |
 | 复杂性的回报递减（泰恩特） / Diminishing returns on complexity (Tainter) | `history/states/why-dynasties-cycle/#ch5` |
 | 国家兴亡研究的前沿（2026） / The frontier of research on state collapse (2026) | `history/states/why-dynasties-cycle/#ch10` |
+
+### 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour
+
+`history/technology/how-the-pyramids-were-built/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 尼罗河运石与梅勒日记 / River transport and the diary of Merer | `history/technology/how-the-pyramids-were-built/#ch4` |
+| 湿沙上的雪橇 / Sledges on wet sand | `history/technology/how-the-pyramids-were-built/#ch5` |
+| 金字塔的坡道方案 / Pyramid ramp designs | `history/technology/how-the-pyramids-were-built/#ch6` |
+| 金字塔怎么对准正北 / How the pyramids were aligned north | `history/technology/how-the-pyramids-were-built/#ch8` |
+| 建金字塔的是什么人 / Who built the pyramids | `history/technology/how-the-pyramids-were-built/#ch9` |
+| 建金字塔要多少人 / How many people built the pyramids | `history/technology/how-the-pyramids-were-built/#ch10` |
+| 金字塔未解之处（2026） / What is still unknown about the pyramids (2026) | `history/technology/how-the-pyramids-were-built/#ch11` |
 
 ### 创新扩散曲线：好发明为什么要几十年才普及 / The Technology Adoption Curve: Why Good Inventions Spread Slowly
 

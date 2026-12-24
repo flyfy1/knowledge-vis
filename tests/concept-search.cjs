@@ -1978,6 +1978,14 @@ chapters.push(
   ['贝尔实验', 'loophole-free Bell test', ENTANGLE + '#ch7'],
   ['量子隐形传态', 'quantum teleportation', ENTANGLE + '#ch10'],
 );
+// how-the-pyramids-were-built (2026-12-24, history/technology).
+const PYRAMID = 'history/technology/how-the-pyramids-were-built/';
+chapters.push(
+  ['梅勒日记', 'diary of Merer', PYRAMID + '#ch4'],
+  ['金字塔坡道', 'pyramid ramps', PYRAMID + '#ch6'],
+  ['金字塔是奴隶建的吗', 'did slaves build the pyramids', PYRAMID + '#ch9'],
+  ['金字塔大空腔', 'ScanPyramids', PYRAMID + '#ch11'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2269,6 +2277,11 @@ for (const q of ['高楼怎么抗震', 'how do buildings withstand earthquakes']
 for (const q of ['量子纠缠是什么意思', 'quantum entanglement explained', '量子纠缠', 'entanglement', '鬼魅般的超距作用', 'spooky action at a distance']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === ENTANGLE, `"${q}" opens the page ${ENTANGLE} itself (got ${hit && hit.href})`);
+}
+// how-the-pyramids-were-built: the question of the whole page opens the page itself.
+for (const q of ['金字塔是怎么建成的', 'how were the pyramids built']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === PYRAMID, `"${q}" opens the page ${PYRAMID} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

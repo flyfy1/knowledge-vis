@@ -32,6 +32,7 @@ Nominal rate, periodic rate and effective annual rate
 The Origin of Money: Barter or Bookkeeping
 Phonemes & minimal pairs
 How Plague Spreads: Rats, Fleas and Lungs
+River transport and the diary of Merer
 The radiocarbon clock
 Real-time bidding: an auction while the page loads
 Regular sound change: Grimm’s law
@@ -71,6 +72,7 @@ Forgiving mistakes: generous tit for tat
 Compound Growth of a Religion
 The rule of three: when nobody buys
 The six categories and the three: how characters are classified
+Sledges on wet sand
 The spoiler effect and independence of irrelevant alternatives
 Standard of proof: beyond a reasonable doubt
 Structural virality: broadcast or relay
@@ -100,6 +102,7 @@ Phono-semantic compounds: a meaning class and a worn sound hint
 Population momentum: the people already born set the next decades
 Search ad slots: the generalized second-price auction
 Prosecutor's fallacy
+Pyramid ramp designs
 Regional examination quotas
 Regulated verse: opposition and adhesion
 Critical period for second language acquisition: cliff or slope?
@@ -139,6 +142,7 @@ Peeking: stopping at the first win
 Employee performance: bell curve or long tail
 Preferential attachment and hubs: scale-free networks
 The public goods game: why contributions decline
+How the pyramids were aligned north
 Money growth and inflation
 r > g and the tail of the wealth distribution
 The reservoir effect
@@ -172,6 +176,7 @@ Prepaying: shorten the term or lower the payment
 The Farming Ratchet
 How much pro-natal policies achieve
 From advertiser spend to page income
+Who built the pyramids
 Why revolutions take everyone by surprise (Kuran)
 An S-curve cannot tell you its ceiling
 The Black Death and Serfdom: Two Paths
@@ -206,6 +211,7 @@ The Peter principle: the best worker may not be the best manager
 Phantom traffic jams
 The population frontier (December 2026)
 Price–Specie Flow and the Classical Gold Standard
+How many people built the pyramids
 Reference class forecasting: how similar projects turned out
 Religious Switching and Retention
 How historians explain the French Revolution
@@ -234,6 +240,7 @@ The frontier of performance appraisal: what is not known
 Ancient DNA and the Black Death: Open Questions (2026)
 Personalized pricing: what has been measured (2026)
 The frontier of project forecasting: what is not known
+What is still unknown about the pyramids (2026)
 Radiocarbon dating: open questions (2026)
 Open Questions About Religion and Society
 Learning a language with apps and AI: what is unknown

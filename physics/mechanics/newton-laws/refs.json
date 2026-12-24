@@ -8,6 +8,11 @@
    "anchor": "step1"
   },
   {
+   "from": "s2e",
+   "to": "how-the-pyramids-were-built",
+   "anchor": "ch5"
+  },
+  {
    "from": "s4e",
    "to": "momentum-collision",
    "anchor": "step1"
@@ -61,6 +66,19 @@
     {
      "from": "ch1",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-the-pyramids-were-built",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step2"
+    },
+    {
+     "from": "ch5",
+     "to": "step3"
     }
    ]
   },

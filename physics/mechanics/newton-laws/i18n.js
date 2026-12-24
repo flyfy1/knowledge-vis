@@ -30,7 +30,7 @@ const STR = {
     nav2: "2 摩擦与合力",
     s2step: "第 2 步 · ",
     s2k: "合力才算数",
-    s2e: "这一步要回答：地面有摩擦时，推力还全部用来加速吗？<strong>摩擦力</strong>阻碍相对滑动，最大值取 μmg（μ 为摩擦系数，本页静、动摩擦取同一个 μ）。<strong>合力</strong>是所有力的矢量和，只有它决定加速度：a = 合力 / m。箱子 3 kg。<strong>观察：</strong>固定 μ，慢慢加大 F——F 不超过 μmg 时箱子纹丝不动（摩擦力等于推力），一旦超过，合力才出现，残影开始散开；红色箭头是摩擦力，橙色是推力。",
+    s2e: "这一步要回答：地面有摩擦时，推力还全部用来加速吗？<strong>摩擦力</strong>阻碍相对滑动，最大值取 μmg（μ 为摩擦系数，本页静、动摩擦取同一个 μ）。<strong>合力</strong>是所有力的矢量和，只有它决定加速度：a = 合力 / m。箱子 3 kg。<strong>观察：</strong>固定 μ，慢慢加大 F——F 不超过 μmg 时箱子纹丝不动（摩擦力等于推力），一旦超过，合力才出现，残影开始散开；红色箭头是摩擦力，橙色是推力。古埃及人把沙子浇湿来减小摩擦，见<a href=\"../../../history/technology/how-the-pyramids-were-built/#ch5\">《金字塔是怎么建成的》第 5 章</a>。",
     s2cv: "频闪图：推力（橙）与摩擦力（红）箭头，合力决定箱子是否加速",
     muL: "摩擦系数 μ",
     s2ro: "F = {F} N，μ = {mu}（最大摩擦 {fmax} N）→ 摩擦力 {fr} N，合力 {net} N，a = {a} m/s²（{state}）。",
@@ -101,12 +101,13 @@ const STR = {
     "site.bl.2": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">火箭原理：在太空怎么加速，为什么要分级</a>：<a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch1\">该文第 1 章</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch3\">该文第 3 章</a> → <a href=\"#step5\">本页第 5 步</a>",
     "site.bl.3": "<a href=\"../../../engineering/flight/why-planes-fly/\">飞机为什么能飞</a>：→ <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.4": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.5": "<a href=\"../../../math/linear-algebra/vectors/\">向量 · 有方向的量</a>：<a href=\"../../../math/linear-algebra/vectors/#step1\">该课第 1 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../math/linear-algebra/vectors/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.6": "<a href=\"../how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：→ <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.7": "<a href=\"../projectile-circular/\">抛体与圆周 · 一直在掉，但总掉不到地上</a>：<a href=\"../projectile-circular/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.8": "<a href=\"../velocity-vt/\">v-t 图像怎么看？斜率是加速度，面积是位移</a>：<a href=\"../velocity-vt/#step9\">该课第 9 步</a>；<a href=\"../velocity-vt/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.9": "<a href=\"../why-things-keep-spinning/\">转动惯量、力矩和角动量：转起来的东西为什么停不下来</a>：<a href=\"../why-things-keep-spinning/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.10": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step5\">本页第 5 步</a>"
+    "site.bl.5": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">金字塔是怎么建成的：石头、坡道和人力的账</a>：<a href=\"../../../history/technology/how-the-pyramids-were-built/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.6": "<a href=\"../../../math/linear-algebra/vectors/\">向量 · 有方向的量</a>：<a href=\"../../../math/linear-algebra/vectors/#step1\">该课第 1 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../math/linear-algebra/vectors/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.7": "<a href=\"../how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：→ <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.8": "<a href=\"../projectile-circular/\">抛体与圆周 · 一直在掉，但总掉不到地上</a>：<a href=\"../projectile-circular/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.9": "<a href=\"../velocity-vt/\">v-t 图像怎么看？斜率是加速度，面积是位移</a>：<a href=\"../velocity-vt/#step9\">该课第 9 步</a>；<a href=\"../velocity-vt/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.10": "<a href=\"../why-things-keep-spinning/\">转动惯量、力矩和角动量：转起来的东西为什么停不下来</a>：<a href=\"../why-things-keep-spinning/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.11": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step5\">本页第 5 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -137,7 +138,7 @@ const STR = {
     nav2: "2 Friction and net force",
     s2step: "STEP 2 · ",
     s2k: "Only the net force counts",
-    s2e: "This step asks: with a rough floor, does the whole push go into accelerating? <strong>Friction</strong> resists sliding and cannot exceed μmg (μ is the friction coefficient; this page uses one μ for both static and sliding friction). The <strong>net force</strong> is the vector sum of all forces, and it alone sets the acceleration: a = net force / m. The box is 3 kg. <strong>What to do:</strong> fix μ and raise F slowly. While F ≤ μmg the box does not move (friction equals the push); only above that does a net force appear and the ghosts spread out. Red is friction, orange the push.",
+    s2e: "This step asks: with a rough floor, does the whole push go into accelerating? <strong>Friction</strong> resists sliding and cannot exceed μmg (μ is the friction coefficient; this page uses one μ for both static and sliding friction). The <strong>net force</strong> is the vector sum of all forces, and it alone sets the acceleration: a = net force / m. The box is 3 kg. <strong>What to do:</strong> fix μ and raise F slowly. While F ≤ μmg the box does not move (friction equals the push); only above that does a net force appear and the ghosts spread out. Red is friction, orange the push. The ancient Egyptians wetted the sand to cut friction; see <a href=\"../../../history/technology/how-the-pyramids-were-built/#ch5\">How Were the Pyramids Built?, chapter 5</a>.",
     s2cv: "Stroboscopic picture with push (orange) and friction (red) arrows; the net force decides whether the box accelerates",
     muL: "Friction coefficient μ",
     s2ro: "F = {F} N, μ = {mu} (max friction {fmax} N) → friction {fr} N, net force {net} N, a = {a} m/s² ({state}).",
@@ -208,12 +209,13 @@ const STR = {
     "site.bl.2": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit</a>: <a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch1\">its chapter 1</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch3\">its chapter 3</a> → <a href=\"#step5\">this page step 5</a>",
     "site.bl.3": "<a href=\"../../../engineering/flight/why-planes-fly/\">How Do Planes Fly?</a>: → <a href=\"#step4\">this page step 4</a>",
     "site.bl.4": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.5": "<a href=\"../../../math/linear-algebra/vectors/\">Vectors · Quantities With a Direction</a>: <a href=\"../../../math/linear-algebra/vectors/#step1\">its step 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../math/linear-algebra/vectors/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.6": "<a href=\"../how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>: → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.7": "<a href=\"../projectile-circular/\">Projectiles & Circular Motion · Always Falling, Never Landing</a>: <a href=\"../projectile-circular/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.8": "<a href=\"../velocity-vt/\">Velocity–Time Graph: Slope, Area, Distance and Examples</a>: <a href=\"../velocity-vt/#step9\">its step 9</a>; <a href=\"../velocity-vt/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.9": "<a href=\"../why-things-keep-spinning/\">Torque, Moment of Inertia and Angular Momentum Explained</a>: <a href=\"../why-things-keep-spinning/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.10": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step5\">this page step 5</a>"
+    "site.bl.5": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour</a>: <a href=\"../../../history/technology/how-the-pyramids-were-built/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step3\">this page step 3</a>",
+    "site.bl.6": "<a href=\"../../../math/linear-algebra/vectors/\">Vectors · Quantities With a Direction</a>: <a href=\"../../../math/linear-algebra/vectors/#step1\">its step 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../math/linear-algebra/vectors/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.7": "<a href=\"../how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>: → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.8": "<a href=\"../projectile-circular/\">Projectiles & Circular Motion · Always Falling, Never Landing</a>: <a href=\"../projectile-circular/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.9": "<a href=\"../velocity-vt/\">Velocity–Time Graph: Slope, Area, Distance and Examples</a>: <a href=\"../velocity-vt/#step9\">its step 9</a>; <a href=\"../velocity-vt/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.10": "<a href=\"../why-things-keep-spinning/\">Torque, Moment of Inertia and Angular Momentum Explained</a>: <a href=\"../why-things-keep-spinning/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.11": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step5\">this page step 5</a>"
   }
 };
 let currentLang = 'en';

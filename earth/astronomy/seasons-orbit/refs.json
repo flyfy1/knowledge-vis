@@ -162,6 +162,15 @@
    ]
   },
   {
+   "from": "how-the-pyramids-were-built",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "projectile-circular",
    "links": [
     {

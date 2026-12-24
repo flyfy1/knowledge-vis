@@ -51,6 +51,15 @@
    ]
   },
   {
+   "from": "how-the-pyramids-were-built",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "how-fluids-flow",
    "links": [
     {

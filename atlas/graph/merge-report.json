@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2123,
-    "edges": 3666,
+    "nodes": 2130,
+    "edges": 3678,
     "trails": 14,
     "questions": 124,
-    "fragments": 407
+    "fragments": 408
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -11812,6 +11812,111 @@
         "mean-vs-median-long-tail",
         "goodharts-law",
         "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "pyramid-river-logistics",
+      "page": "how-rocks-form",
+      "taughtBy": [
+        "three-rock-types",
+        "cooling-rate-crystal-size",
+        "rock-cycle-paths",
+        "stratigraphy-relative-age",
+        "radiometric-dating-uranium-lead",
+        "geological-time-scale",
+        "geochronology-frontier"
+      ]
+    },
+    {
+      "concept": "sledge-wet-sand-friction",
+      "page": "newton-laws",
+      "taughtBy": [
+        "newton-laws"
+      ]
+    },
+    {
+      "concept": "sledge-wet-sand-friction",
+      "page": "mechanical-energy",
+      "taughtBy": [
+        "mechanical-energy"
+      ]
+    },
+    {
+      "concept": "pyramid-ramp-designs",
+      "page": "lever-pulley",
+      "taughtBy": [
+        "lever-pulley"
+      ]
+    },
+    {
+      "concept": "pyramid-ramp-designs",
+      "page": "solid-geometry",
+      "taughtBy": [
+        "solid-geometry"
+      ]
+    },
+    {
+      "concept": "pyramid-alignment-levelling",
+      "page": "what-standard-deviation-means",
+      "taughtBy": [
+        "calculate-standard-deviation",
+        "variance",
+        "bessel-correction",
+        "empirical-rule-chebyshev",
+        "sd-vs-standard-error",
+        "independent-errors-in-quadrature",
+        "robust-spread-mad"
+      ]
+    },
+    {
+      "concept": "pyramid-alignment-levelling",
+      "page": "seasons-orbit",
+      "taughtBy": [
+        "seasons-orbit"
+      ]
+    },
+    {
+      "concept": "pyramid-workforce-evidence",
+      "page": "why-dynasties-cycle",
+      "taughtBy": [
+        "dynastic-cycle",
+        "demographic-fiscal-model",
+        "tax-base-erosion-spiral",
+        "elite-overproduction",
+        "diminishing-returns-complexity",
+        "state-collapse-frontier-2026"
+      ]
+    },
+    {
+      "concept": "pyramid-labour-arithmetic",
+      "page": "mechanical-energy",
+      "taughtBy": [
+        "mechanical-energy"
+      ]
+    },
+    {
+      "concept": "pyramid-labour-arithmetic",
+      "page": "why-projects-run-late",
+      "taughtBy": [
+        "critical-path-method",
+        "planning-fallacy",
+        "work-handoff-queues",
+        "cost-overrun-long-tail",
+        "brooks-law",
+        "reference-class-forecasting",
+        "project-forecasting-frontier"
+      ]
+    },
+    {
+      "concept": "pyramid-frontier",
+      "page": "how-we-see-inside-the-body",
+      "taughtBy": [
+        "xray-attenuation",
+        "ct-filtered-back-projection",
+        "ultrasound-echo-doppler",
+        "mri-spin-k-space",
+        "radiation-dose-sievert",
+        "medical-imaging-frontier"
       ]
     },
     {
@@ -27847,22 +27952,22 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4437762,
+  "sizeBytes": 4448818,
   "questionsBytes": 173006,
-  "combinedBytes": 4610768,
-  "indexBytes": 83805,
+  "combinedBytes": 4621824,
+  "indexBytes": 84072,
   "chunkBytes": {
     "math.nodes": 76353,
-    "math.edges": 225934,
+    "math.edges": 226705,
     "math.questions": 36438,
     "waves.nodes": 115962,
-    "waves.edges": 216578,
+    "waves.edges": 217323,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
     "circuits.edges": 95361,
     "circuits.questions": 12351,
     "systems.nodes": 57240,
-    "systems.edges": 153540,
+    "systems.edges": 153954,
     "systems.questions": 21577,
     "measurement.nodes": 77307,
     "measurement.edges": 281521,
@@ -27874,16 +27979,16 @@
     "life.edges": 191996,
     "life.questions": 2806,
     "earth.nodes": 107017,
-    "earth.edges": 150981,
+    "earth.edges": 151347,
     "earth.questions": 6822,
     "computing.nodes": 515663,
     "computing.edges": 494359,
     "computing.questions": 2766,
-    "society.nodes": 444773,
-    "society.edges": 602530,
+    "society.nodes": 449376,
+    "society.edges": 607150,
     "society.questions": 3743,
     "tech.nodes": 90041,
-    "tech.edges": 147590,
+    "tech.edges": 147974,
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3345,
@@ -27895,7 +28000,7 @@
     "titles.zh.life": 9715,
     "titles.zh.earth": 4785,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 19937,
+    "titles.zh.society": 20125,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
     "titles.en.waves": 5633,
@@ -27906,7 +28011,7 @@
     "titles.en.life": 11732,
     "titles.en.earth": 5743,
     "titles.en.computing": 27455,
-    "titles.en.society": 23172,
+    "titles.en.society": 23394,
     "titles.en.tech": 5175
   },
   "titleBytes": {
@@ -27919,7 +28024,7 @@
     "titles.zh.life": 9715,
     "titles.zh.earth": 4785,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 19937,
+    "titles.zh.society": 20125,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
     "titles.en.waves": 5633,
@@ -27930,12 +28035,12 @@
     "titles.en.life": 11732,
     "titles.en.earth": 5743,
     "titles.en.computing": 27455,
-    "titles.en.society": 23172,
+    "titles.en.society": 23394,
     "titles.en.tech": 5175
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 111260
+  "upfrontBytes": 111527
 }

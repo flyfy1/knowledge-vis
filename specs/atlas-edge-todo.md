@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3506 linked page pairs · 2219 covered by an atlas edge · 14 with no concept on one side · **1273 to do**.
+3529 linked page pairs · 2232 covered by an atlas edge · 14 with no concept on one side · **1283 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -4005,6 +4005,43 @@ anchor; a link to the page top has no anchor).
 
 - `why-dynasties-cycle#ch10` → `why-volcanoes-erupt#ch9`: state-collapse-frontier-2026 → ?
 
+## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth
+
+- `how-the-pyramids-were-built#ch1` → `is-the-golden-ratio-real#ch8`: ? → golden-ratio-myths
+
+## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It?
+
+- `how-the-pyramids-were-built#ch2` → `how-carbon-dating-works#ch5`: ? → calibration-plateau-ambiguity
+
+## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age
+
+- `how-the-pyramids-were-built#ch3` → `how-rocks-form#ch3`: ? → cooling-rate-crystal-size
+- `how-the-pyramids-were-built#ch3` → `how-rocks-form#ch4`
+
+## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 泊松过程：定义、公式和算例 / Poisson Process: Definition, Formulas and Worked Examples
+
+- `how-the-pyramids-were-built#ch7` → `poisson-process#step1`
+
+## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
+
+- `how-the-pyramids-were-built#ch8` → `seasons-orbit#step2`: pyramid-alignment-levelling → seasons-orbit
+
+## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You
+
+- `how-the-pyramids-were-built#ch8` → `what-standard-deviation-means#ch9`: pyramid-alignment-levelling → independent-errors-in-quadrature
+
+## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle
+
+- `how-the-pyramids-were-built#ch9` → `why-dynasties-cycle#ch3`: pyramid-workforce-evidence → tax-base-erosion-spiral
+
+## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 体重为什么难减 / Why Weight Is Hard to Lose
+
+- `how-the-pyramids-were-built#ch10` → `why-weight-is-hard-to-lose#ch1`: pyramid-labour-arithmetic → ?
+
+## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming?
+
+- `how-the-pyramids-were-built#ch10` → `why-farming-began#ch8`: pyramid-labour-arithmetic → population-ratchet-farming
+
 ## 创新扩散曲线：好发明为什么要几十年才普及 / The Technology Adoption Curve: Why Good Inventions Spread Slowly → 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain
 
 - `why-inventions-spread-slowly#ch3` → `why-the-industrial-revolution-started-in-britain#ch3`: adoption-depends-on-payoff → high-wage-induced-innovation
@@ -4429,6 +4466,10 @@ anchor; a link to the page top has no anchor).
 ## 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth → 一张平的画，为什么看着有远近？ / How Does Perspective Work?
 
 - `is-the-golden-ratio-real#ch8` → `how-perspective-works`: golden-ratio-myths → ?
+
+## 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth → 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour
+
+- `is-the-golden-ratio-real#ch8` → `how-the-pyramids-were-built#ch1`: golden-ratio-myths → ?
 
 ## 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
 

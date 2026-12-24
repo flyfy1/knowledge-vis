@@ -48,6 +48,11 @@
    "anchor": null
   },
   {
+   "from": "ch8.p3",
+   "to": "how-the-pyramids-were-built",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch8.p9",
    "to": "numbers-lie",
    "anchor": "c4"
@@ -65,6 +70,15 @@
     {
      "from": "ch7",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-the-pyramids-were-built",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch8"
     }
    ]
   },

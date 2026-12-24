@@ -373,7 +373,7 @@ gable: dashed gable: peak at about 18 m
 
 A golden rectangle 30.9 metres wide would have to be {=ch8.need} metres high. The figure of 13.72 leaves out the triangular gable. What if we add it? A guidebook quoted by the mathematician George Markowsky gives 59 feet from the platform under the columns to the peak, about {=ch8.apex} metres, so width ÷ height ≈ {=ch8.apr}, which still falls short. Counting some of the steps below would supply the missing height, but the steps are wider than the building above, so they stick out of the frame. Markowsky pointed out in 1992 that in these pictures some of the temple always lies outside the golden rectangle. Where to measure from is up to whoever draws the frame. Photographs also have [[how-perspective-works|perspective]], which makes near parts look larger.
 
-**Next, the Great Pyramid.** Here the evidence is much stronger than for the Parthenon. It was built 280 cubits high with a base of 440. By Pythagoras, the slope from the middle of one side to the top is √(280² + 220²) ≈ {=ch8.slant} cubits. Divide by half the base, 220, and you get {=ch8.pr}. Since φ is {=ch8.phi4}, that is only {=ch8.perr}% off.
+**Next, the Great Pyramid.** Here the evidence is much stronger than for the Parthenon. It was built 280 cubits high with a base of 440. By Pythagoras, the slope from the middle of one side to the top is √(280² + 220²) ≈ {=ch8.slant} cubits. Divide by half the base, 220, and you get {=ch8.pr}. Since φ is {=ch8.phi4}, that is only {=ch8.perr}% off. For how it was built, see [[how-the-pyramids-were-built#ch1|How Were the Pyramids Built?, chapter 1]].
 
 ::: diagram dg-pyr keys=dg.pyr
 cap: Figure 9. Cross-section of the Great Pyramid in cubits, to scale.

@@ -134,6 +134,15 @@
    ]
   },
   {
+   "from": "how-the-pyramids-were-built",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "what-is-eulers-number",
    "links": [
     {

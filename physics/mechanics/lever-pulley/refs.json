@@ -6,6 +6,11 @@
    "from": "s0hint",
    "to": "why-things-keep-spinning",
    "anchor": "ch4"
+  },
+  {
+   "from": "s2e",
+   "to": "how-the-pyramids-were-built",
+   "anchor": "ch6"
   }
  ],
  "backlinks": [
@@ -24,6 +29,15 @@
     {
      "from": "ch2",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-the-pyramids-were-built",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step2"
     }
    ]
   },

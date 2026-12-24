@@ -108,6 +108,15 @@
    ]
   },
   {
+   "from": "how-the-pyramids-were-built",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step4"
+    }
+   ]
+  },
+  {
    "from": "clock-angles",
    "links": [
     {

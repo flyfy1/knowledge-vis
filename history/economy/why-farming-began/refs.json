@@ -140,6 +140,15 @@
    ]
   },
   {
+   "from": "how-the-pyramids-were-built",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "why-inventions-spread-slowly",
    "links": [
     {

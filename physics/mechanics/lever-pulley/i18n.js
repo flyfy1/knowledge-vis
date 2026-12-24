@@ -54,7 +54,7 @@ const STR = {
     s2t: "力省下的那一份，距离得补回来",
     nav2: "2 功的账本",
     s2k: "第 2 步 · 省力必费距离：功的账本",
-    s2e: "这一步要回答：<strong>力省掉的那一部分，是不是凭空消失了？</strong>先认一个新账目：<strong>功 = 力 × 沿力方向移动的距离</strong>，单位焦耳（J）。还是这根撬棍（石头 G = 600 N），先选一档力臂比，再按「撬起」：撬棍转过一个固定角度，手端沿弧线压下的距离 s 与石头被抬起的弧长 h，都由「力臂 × 转角」当场算出。下方两条「功账本」会同步变长：手做的功 W入 = F × s，石头得到的功 W出 = G × h——盯住看它们是不是严丝合缝一样长。",
+    s2e: "这一步要回答：<strong>力省掉的那一部分，是不是凭空消失了？</strong>先认一个新账目：<strong>功 = 力 × 沿力方向移动的距离</strong>，单位焦耳（J）。还是这根撬棍（石头 G = 600 N），先选一档力臂比，再按「撬起」：撬棍转过一个固定角度，手端沿弧线压下的距离 s 与石头被抬起的弧长 h，都由「力臂 × 转角」当场算出。下方两条「功账本」会同步变长：手做的功 W入 = F × s，石头得到的功 W出 = G × h——盯住看它们是不是严丝合缝一样长。斜坡也是省力不省功，见<a href=\"../../../history/technology/how-the-pyramids-were-built/#ch6\">《金字塔是怎么建成的》第 6 章</a>。",
     s2ratioLab: "力臂比（动力臂 : 阻力臂）",
     s2play: "▶ 撬起",
     s2ledgerIn: "手做的功 W入 = F × s",
@@ -140,11 +140,12 @@ const STR = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../engineering/ships/why-ships-float/\">轮船为什么能浮在水面上，泰坦尼克号为什么会沉</a>：<a href=\"../../../engineering/ships/why-ships-float/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.2": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../../matter/float-sink/\">浮与沉 · 排开的水托住了谁</a>：<a href=\"../../matter/float-sink/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.4": "<a href=\"../../matter/pressure/\">压强</a>：<a href=\"../../matter/pressure/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.5": "<a href=\"../mechanical-energy/\">机械能守恒 · 过山车的能量账本</a>：<a href=\"../mechanical-energy/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.6": "<a href=\"../why-things-keep-spinning/\">转动惯量、力矩和角动量：转起来的东西为什么停不下来</a>：<a href=\"../why-things-keep-spinning/#ch4\">该文第 4 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.7": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">发动机和电动机的工作原理：油车和电车差在哪</a>：<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.3": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">金字塔是怎么建成的：石头、坡道和人力的账</a>：<a href=\"../../../history/technology/how-the-pyramids-were-built/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../../matter/float-sink/\">浮与沉 · 排开的水托住了谁</a>：<a href=\"../../matter/float-sink/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.5": "<a href=\"../../matter/pressure/\">压强</a>：<a href=\"../../matter/pressure/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.6": "<a href=\"../mechanical-energy/\">机械能守恒 · 过山车的能量账本</a>：<a href=\"../mechanical-energy/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.7": "<a href=\"../why-things-keep-spinning/\">转动惯量、力矩和角动量：转起来的东西为什么停不下来</a>：<a href=\"../why-things-keep-spinning/#ch4\">该文第 4 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.8": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">发动机和电动机的工作原理：油车和电车差在哪</a>：<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     docTitle: "Levers & Pulleys · Move the Fulcrum, Feel the Trade — One Interaction per Step",
@@ -191,7 +192,7 @@ const STR = {
     s2t: "Whatever force you save, distance pays back",
     nav2: "2 The Work Ledger",
     s2k: "Step 2 · Saving Force Costs Distance: The Work Ledger",
-    s2e: "This step answers: <strong>the part of the force that vanished — did it really disappear for free?</strong> First, a new ledger entry: <strong>work = force × distance moved along the force</strong>, measured in joules (J). Same pry bar (stone G = 600 N): pick an arm ratio, then press “Pry”. The bar turns through one fixed angle; the distance s your hand travels along its arc and the arc length h the stone is lifted are both computed live as “arm × angle”. Below, two “work ledger” bars grow together: the work you put in, Win = F × s, and the work the stone gains, Wout = G × h — watch whether they end up exactly the same length.",
+    s2e: "This step answers: <strong>the part of the force that vanished — did it really disappear for free?</strong> First, a new ledger entry: <strong>work = force × distance moved along the force</strong>, measured in joules (J). Same pry bar (stone G = 600 N): pick an arm ratio, then press “Pry”. The bar turns through one fixed angle; the distance s your hand travels along its arc and the arc length h the stone is lifted are both computed live as “arm × angle”. Below, two “work ledger” bars grow together: the work you put in, Win = F × s, and the work the stone gains, Wout = G × h — watch whether they end up exactly the same length. A ramp saves force but not work in the same way; see <a href=\"../../../history/technology/how-the-pyramids-were-built/#ch6\">How Were the Pyramids Built?, chapter 6</a>.",
     s2ratioLab: "Arm ratio (effort arm : resistance arm)",
     s2play: "▶ Pry it up",
     s2ledgerIn: "Work in Win = F × s",
@@ -277,11 +278,12 @@ const STR = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../engineering/ships/why-ships-float/\">Why Do Ships Float, and Why Did the Titanic Sink?</a>: <a href=\"../../../engineering/ships/why-ships-float/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.2": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../../matter/float-sink/\">Float & Sink · What the Displaced Water Holds Up</a>: <a href=\"../../matter/float-sink/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.4": "<a href=\"../../matter/pressure/\">Pressure</a>: <a href=\"../../matter/pressure/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.5": "<a href=\"../mechanical-energy/\">Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger</a>: <a href=\"../mechanical-energy/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.6": "<a href=\"../why-things-keep-spinning/\">Torque, Moment of Inertia and Angular Momentum Explained</a>: <a href=\"../why-things-keep-spinning/#ch4\">its chapter 4</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.7": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">How Car Engines and Electric Motors Work: Gas vs Electric</a>: <a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.3": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour</a>: <a href=\"../../../history/technology/how-the-pyramids-were-built/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../../matter/float-sink/\">Float & Sink · What the Displaced Water Holds Up</a>: <a href=\"../../matter/float-sink/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.5": "<a href=\"../../matter/pressure/\">Pressure</a>: <a href=\"../../matter/pressure/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.6": "<a href=\"../mechanical-energy/\">Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger</a>: <a href=\"../mechanical-energy/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.7": "<a href=\"../why-things-keep-spinning/\">Torque, Moment of Inertia and Angular Momentum Explained</a>: <a href=\"../why-things-keep-spinning/#ch4\">its chapter 4</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.8": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">How Car Engines and Electric Motors Work: Gas vs Electric</a>: <a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 

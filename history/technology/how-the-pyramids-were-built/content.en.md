@@ -106,7 +106,7 @@ Meidum today looks like a tower standing in a heap of rubble, and it used to be 
 
 The bend is usually explained by weight and instability that forced a gentler slope. But in 2015 Juan Belmonte and Giulio Magli argued that the two pyramids at Dahshur may have been one plan from the start, and that the evidence for a “failure” is far from clear <span class="tag di">Disputed</span> <span class="tag as">Abstract only</span>.
 
-The dates rest on two things: king lists and writing of the time, and radiocarbon. A 2010 study of 211 samples put the start of Djoser’s reign between 2691 and 2625 BC <span class="tag as">Abstract only</span>. Radiocarbon always answers with a span of years; the essay “How Does Carbon Dating Work, and How Accurate Is It?” on this site explains why.
+The dates rest on two things: king lists and writing of the time, and radiocarbon. A 2010 study of 211 samples put the start of Djoser’s reign between 2691 and 2625 BC <span class="tag as">Abstract only</span>. Radiocarbon always answers with a span of years; for why, see [[how-carbon-dating-works#ch5|How Does Carbon Dating Work, and How Accurate Is It?, chapter 5]].
 
 From Djoser to Khufu is about a century, three or four generations. A foreman’s grandchild could learn from every mistake the grandparent made. {.take}
 
@@ -150,7 +150,7 @@ toc: Merer the boatman’s diary
 
 The white stone from Tura came by water. A minor official called Merer, with about forty boatmen, wrote down each day where they went and what they carried. {.law}
 
-In 2013, at the ancient harbour of Wadi el-Jarf on the Red Sea, Pierre Tallet’s team found papyri among the stones that had sealed the storage galleries. They are the oldest papyri with writing yet known, from about the 26th year of Khufu’s reign, the latest year known for him <span class="tag ob">Physical evidence</span>. One of them is a logbook, much like a delivery driver’s record today. (This kind of writing was later forgotten and then read again; the essay “How Were Hieroglyphs Deciphered?” on this site tells that story.)
+In 2013, at the ancient harbour of Wadi el-Jarf on the Red Sea, Pierre Tallet’s team found papyri among the stones that had sealed the storage galleries. They are the oldest papyri with writing yet known, from about the 26th year of Khufu’s reign, the latest year known for him <span class="tag ob">Physical evidence</span>. One of them is a logbook, much like a delivery driver’s record today. (This kind of writing was later forgotten and then read again; see [[how-lost-scripts-are-read|How Were Hieroglyphs Deciphered?]].)
 
 ::: diagram dg-diary keys=dg.diary
 cap: Figure 4. Three days in a row from the log, paraphrased from Tallet’s translation. Akhet-Khufu, “the horizon of Khufu”, is the pyramid site; She-Khufu is a stretch of water in front of it.
