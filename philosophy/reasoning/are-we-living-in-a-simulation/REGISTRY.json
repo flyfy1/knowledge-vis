@@ -1,0 +1,68 @@
+{
+  "slug": "are-we-living-in-a-simulation",
+  "path": "philosophy/reasoning/are-we-living-in-a-simulation/",
+  "category": "philosophy",
+  "subtopic": "reasoning",
+  "stage": "senior",
+  "title": { "zh": "我们是不是活在模拟世界里：缸中之脑和睡美人", "en": "Are We Living in a Simulation? What the Argument Really Says" },
+  "desc": {
+    "zh": "我们是不是活在模拟世界里？模拟世界理论目前没有证据，也没有人能否定。著名的模拟论证说的是三件事里至少有一件为真，不是“我们被模拟了”。讲清它的算式、前提、批评、检验方法，以及缸中之脑和睡美人问题。",
+    "en": "Are we living in a simulation? Nobody knows, and there is no evidence. What Bostrom’s argument claims, its critics, the tests, and the brain in a vat."
+  },
+  "tags": [
+    { "zh": "模拟假说", "en": "Simulation Hypothesis" },
+    { "zh": "思想实验", "en": "Thought Experiments" },
+    { "zh": "哲学", "en": "Philosophy" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "simulation-trilemma",
+      "anchor": "#ch1",
+      "title": { "zh": "模拟论证：三句话里至少一句为真", "en": "The simulation argument: at least one of three" },
+      "desc": { "zh": "几乎都到不了，到了也几乎都不做，或者我们几乎肯定在模拟里。博斯特罗姆 2003 年的论证没有说是哪一句。", "en": "Almost none get there, almost none do it, or we are almost surely in one. Bostrom’s argument of 2003 doesn’t say which." },
+      "aliases": { "zh": ["模拟论证", "模拟假说", "博斯特罗姆三难"], "en": ["simulation argument", "simulation theory explained", "Bostrom trilemma", "simulation hypothesis"] },
+      "relatedPages": ["how-arguments-work", "where-is-everybody"]
+    },
+    {
+      "id": "bland-indifference",
+      "anchor": "#ch3",
+      "title": { "zh": "平淡的无差别原则：从“大多数”到“我”", "en": "The bland principle of indifference: from “most” to “me”" },
+      "desc": { "zh": "如果只知道被模拟的占 x，就给“我是”x 的信心。韦瑟森和阿德拉姆不同意，而你的怀疑定下结果的上限。", "en": "If all you know is that a share x are simulated, believe to degree x that you are. Weatherson and Adlam disagree, and your doubt sets the ceiling." },
+      "aliases": { "zh": ["无差别原则", "活在模拟里的概率"], "en": ["principle of indifference simulation", "probability we live in a simulation"] },
+      "relatedPages": ["where-is-everybody", "bayes-updating"]
+    },
+    {
+      "id": "sleeping-beauty-problem",
+      "anchor": "#ch4",
+      "title": { "zh": "睡美人问题", "en": "The Sleeping Beauty problem" },
+      "desc": { "zh": "正面占抛硬币的一半，只占醒来的三分之一。埃尔加说三分之一，刘易斯说二分之一；数出来不等于争论结束。", "en": "Heads is half of the tosses but a third of the wakings. Elga says one third, Lewis one half, and counting doesn’t end the dispute." },
+      "aliases": { "zh": ["睡美人问题概率", "睡美人悖论"], "en": ["sleeping beauty problem probability", "sleeping beauty paradox", "halfers and thirders"] },
+      "relatedPages": ["bayes-updating"]
+    },
+    {
+      "id": "brain-in-a-vat",
+      "anchor": "#ch7",
+      "title": { "zh": "缸中之脑", "en": "The brain in a vat" },
+      "desc": { "zh": "庄周问界线，笛卡尔问凭什么确定，缸中之脑问词的意思，模拟论证问多不多：同一个起点，四个问题。", "en": "Zhuangzi asks about boundaries, Descartes about certainty, the vat about meaning, the simulation argument about how many: one start, four questions." },
+      "aliases": { "zh": ["缸中大脑", "桶中之脑", "庄周梦蝶"], "en": ["brain in a vat thought experiment", "butterfly dream", "dream argument"] },
+      "relatedPages": ["what-consciousness-is"]
+    },
+    {
+      "id": "semantic-externalism-reply",
+      "anchor": "#ch8",
+      "title": { "zh": "普特南的回答：这句话驳倒了自己", "en": "Putnam’s reply: a sentence that refutes itself" },
+      "desc": { "zh": "一直在缸里的人说的“缸”从来没有指过真的缸，所以“我是缸中之脑”由他说出来总是错的。昨晚才放进去的不算。", "en": "Someone always in a vat never refers to real vats, so “I am a brain in a vat” is false whenever they say it. It doesn’t cover a brain envatted last night." },
+      "aliases": { "zh": ["语义外在论", "普特南缸中之脑"], "en": ["semantic externalism", "Putnam brain in a vat"] },
+      "relatedPages": ["how-arguments-work"]
+    },
+    {
+      "id": "simulation-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "模拟论证的争论现状（2026）", "en": "The simulation debate (2026)" },
+      "desc": { "zh": "截至 2026 年 12 月：没有新的观测；争的是计算机能不能有感受、占比能不能变成信心、要多少计算。", "en": "As of December 2026: no new observations; the dispute is over feeling in computers, turning shares into beliefs, and how much computing it takes." },
+      "aliases": { "zh": ["模拟假说最新进展"], "en": ["latest simulation hypothesis research"] },
+      "relatedPages": ["what-consciousness-is", "what-computers-cannot-compute"]
+    }
+  ]
+}

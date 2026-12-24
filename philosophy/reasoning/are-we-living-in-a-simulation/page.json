@@ -1,0 +1,36 @@
+{
+  "slug": "are-we-living-in-a-simulation",
+  "kind": "essay",
+  "category": "philosophy",
+  "subtopic": "reasoning",
+  "stage": "senior",
+  "path": "philosophy/reasoning/are-we-living-in-a-simulation/",
+  "tags": [
+    { "zh": "模拟假说", "en": "Simulation Hypothesis" },
+    { "zh": "思想实验", "en": "Thought Experiments" },
+    { "zh": "哲学", "en": "Philosophy" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-24",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "version": "20261224a",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；论证、批评、观测和前沿在 2026-12-24 打开来源核对，只读了摘要的和二手的在文中或文末注明。页面里的模型由代码计算，用独立的算法和已发表的数检验。没有经过真人专家审阅。",
+    "en": "Written by Claude Code (claude-opus-5-6). The argument, its critics, observations and recent work were checked against opened sources on 2026-12-24; the text or the source list marks what was read only as an abstract or second-hand. The models are computed on the page and tested by independent calculation and published figures. No human expert has reviewed it."
+  },
+  "dynamicKeys": {
+    "u": ["pct", "copies", "times", "wake", "ops", "deg", "m", "sec", "min", "hour", "day", "yr"],
+    "ch2.say": ["yes", "no", "and", "in", "some", "none"],
+    "ch2.cv": ["sim", "real"],
+    "ch2.b.say": ["same", "less", "flip", "ex"],
+    "ch2.b.cv": ["sim", "run", "other"],
+    "ch3.say": ["zero", "sure", "cap", "below"],
+    "ch4.say": ["both", "one"],
+    "ch4.cv": ["h", "t", "runs", "wakes"],
+    "ch5.say": ["blink", "life", "long", "only"],
+    "ch5.cv": ["s", "y", "age"],
+    "ch6.say": ["big", "small", "hid"]
+  }
+}

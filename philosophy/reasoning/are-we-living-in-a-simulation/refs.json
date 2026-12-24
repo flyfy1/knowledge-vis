@@ -1,0 +1,79 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "are-we-living-in-a-simulation",
+ "refs": [
+  {
+   "from": "ch1.limit",
+   "to": "how-arguments-work",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch2.g1",
+   "to": "what-consciousness-is",
+   "anchor": "ch11"
+  },
+  {
+   "from": "ch3.p4",
+   "to": "where-is-everybody",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "bayes-updating",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "what-computers-cannot-compute",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "how-science-decides",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch6.e1",
+   "to": "double-slit",
+   "anchor": null
+  },
+  {
+   "from": "ch6.p8",
+   "to": "what-computers-cannot-compute",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch10.f1",
+   "to": "what-consciousness-is",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch10.p1",
+   "to": "where-is-everybody",
+   "anchor": null
+  },
+  {
+   "from": "ch11.p2",
+   "to": "how-science-decides",
+   "anchor": "ch5"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "how-arguments-work",
+  "where-is-everybody",
+  "bayes-updating",
+  "what-consciousness-is",
+  "what-computers-cannot-compute"
+ ],
+ "bindings": [
+  "ch2.f",
+  "ch2.s1",
+  "ch2.s2",
+  "ch2.s3",
+  "ch2.enough",
+  "ch5.lo",
+  "ch5.hi",
+  "ch5.top"
+ ]
+}
