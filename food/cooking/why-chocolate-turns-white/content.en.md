@@ -531,7 +531,7 @@ The model compares a surface temperature with a dew point. It doesn't say how lo
 - In one box, the truffles with nut filling bloom first while the solid pieces stay perfect.<br>→ The storage was the same, so look at the filling. Nut oil has seeped into the shells, where the crystals now change faster. That explains the bloom only; for how long filled chocolates keep, go by the date on the box. {#q2}
 - Someone sells chocolate that “needs no tempering” and shows an X-ray chart to prove it is form V. What else should you ask?<br>→ Ask whether it snaps, and whether it still shines after some months and a few warm days. Two form V chocolates can differ fourfold in stiffness, and form V can bloom. {#q3}
 
-This advice is about looks and texture. For use-by dates, allergens and spoilage, go by the label and your local food-safety agency. {.take}
+This advice is about looks and texture. For use-by dates, allergens and spoilage, the label and the local food-safety agency are the source, not this page. {.take}
 
 In one sentence: chocolate blooms because its fat or sugar has moved; tempering lines the fat up in advance, and good storage gives it no chance to line up again some other way. {#sum .sum}
 

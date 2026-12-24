@@ -287,7 +287,7 @@ Comparing countries shows a correlation, not an experiment, since countries that
 toc: Do you have to finish?
 :::
 
-How long a course should be depends on the infection. Official advice differs: the US and UK now say to take it as prescribed, while an official Australian page still lists not finishing as a cause of resistance. For you it comes down to one thing: follow the person who prescribed it, and do not cut it short or stretch it on your own. {.law}
+How long a course should be depends on the infection. Official advice differs: the US and UK now say to take it as prescribed, while an official Australian page still lists not finishing as a cause of resistance. The dispute is about how courses should be set, not about patients choosing their own. {.law}
 
 Many of us grew up with two reasons for finishing. One is that otherwise the illness comes back. The other is that otherwise you breed resistant bacteria. The first matters a great deal for some infections. The second has been argued over hard in recent years.
 
