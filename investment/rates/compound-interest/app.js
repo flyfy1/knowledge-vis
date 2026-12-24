@@ -162,14 +162,15 @@ function draw1() {
   const XINF = 3.05, xOf = m => (m === Infinity ? XINF : Math.log10(m));
   const lo = r, hi = cap - 1, pad = (hi - lo) * 0.15 + 1e-6;
   const yt = [lo, (lo + hi) / 2, hi];
-  const B = panel(ctx, W, { top: 268, bottom: H - 28, left: 56, xMin: -0.15, xMax: XINF + 0.15, yMin: lo - pad, yMax: hi + pad, yTicks: yt, yFmt: v => pct(v, 2), xTickList: [[0, '1'], [Math.log10(4), '4'], [Math.log10(12), '12'], [Math.log10(52), '52'], [Math.log10(365), '365'], [XINF, '∞']], title: t('c1bot') });
+  const B = panel(ctx, W, { top: 268, bottom: H - 28, left: 56, xMin: -0.15, xMax: XINF + 0.15, yMin: lo - pad, yMax: hi + pad, yTicks: yt, yFmt: v => pct(v, hi - lo < 0.0004 ? 3 : 2), xTickList: [[0, '1'], [Math.log10(4), '4'], [Math.log10(12), '12'], [Math.log10(52), '52'], [Math.log10(365), '365'], [XINF, '∞']], title: t('c1bot') });
   ctx.save(); ctx.strokeStyle = C.text; ctx.setLineDash([5, 4]); ctx.lineWidth = 1.4; ctx.beginPath(); ctx.moveTo(B.P.l, B.y(hi)); ctx.lineTo(B.P.r, B.y(hi)); ctx.stroke(); ctx.restore();
   curve(ctx, B, lx => M.ear(r, Math.pow(10, lx)), 0, Math.log10(365), C.grey, 1.4);
   M.FREQS.forEach(m => dot(ctx, B.x(xOf(m)), B.y(M.ear(r, m)), m === mm ? 6.5 : 4.5, C.orange, m === mm ? C.text : C.bg));
   const e = M.ear(r, mm);
   $('rd1').textContent = t('s1readout', { r: pct(r), freq: t(`f${fkey(mm)}`), f: fmt(M.factor(r, mm), 5), ear: pct(e, 3), gain: fmt((e - r) * 100, 3), cap: pct(hi, 3), gap: hi - e > 0 && (hi - e) * 100 < 0.001 ? t('tinyGap') : fmt((hi - e) * 100, 3) }).replace('还差 不', '还差不');
+  const less = (x, y) => (Math.round(x) === Math.round(y) && x > y ? t('underOne') : money(Math.round(x) - Math.round(y)));
   const yrs = num('t1'), D = 10000, A1 = D * M.factor(r, 1, yrs), Am = D * M.factor(r, mm, yrs), Ac = D * M.factor(r, Infinity, yrs); $('t1v').textContent = String(yrs);
-  $('rd1y').textContent = t(mm === 1 ? 's1yearly' : mm === Infinity ? 's1cont' : 's1years', { t: yrs, A: money(Am), A1: money(A1), d: money(Math.round(Am) - Math.round(A1)), g: money(Math.round(Ac) - Math.round(Am)) });
+  $('rd1y').textContent = t(mm === 1 ? 's1yearly' : mm === Infinity ? 's1cont' : 's1years', { t: yrs, A: money(Am), A1: money(A1), d: less(Am, A1), g: less(Ac, Am) });
 }
 
 /* ---------- step 3: discounting ---------- */
