@@ -101,6 +101,11 @@
    "from": "ch11.f4",
    "to": "what-dark-matter-is",
    "anchor": "ch11"
+  },
+  {
+   "from": "ch11.limit",
+   "to": "is-time-travel-possible",
+   "anchor": "ch3"
   }
  ],
  "backlinks": [
@@ -163,6 +168,27 @@
     {
      "from": "ch3",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "is-time-travel-possible",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch3"
+    },
+    {
+     "from": "ch2",
+     "to": "ch10"
+    },
+    {
+     "from": "ch3",
+     "to": "ch2"
+    },
+    {
+     "from": "ch11",
+     "to": "ch11"
     }
    ]
   },

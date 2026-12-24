@@ -2,7 +2,7 @@
   "investment/portfolio/how-leverage-cuts-both-ways/": ["杠杆是什么意思", "what is leverage", "what is leverage in finance"],
   "investment/basics/how-a-trade-gets-done/": ["how do stock trades work"],
   "engineering/ships/why-ships-float/": ["船为什么不会沉", "船为什么能浮起来"],
-  "philosophy/reasoning/why-achilles-catches-the-tortoise/": ["what is a paradox", "一尺之棰"],
+  "philosophy/reasoning/why-achilles-catches-the-tortoise/": ["what is a paradox", "什么是悖论", "一尺之棰"],
   "earth/climate/how-hurricanes-form/": ["台风怎么形成", "how hurricanes form", "飓风怎么形成", "台风和飓风的区别"],
   "history/evidence/how-carbon-dating-works/": ["碳 14 测年准吗"],
   "language/poetry/how-poems-keep-time/": ["what is iambic pentameter"],
@@ -11,5 +11,6 @@
   "biology/cells/how-cells-divide/": ["细胞为什么要分裂"],
   "engineering/machines/how-elevators-work/": ["电梯会掉下来吗"],
   "engineering/machines/why-bicycles-stay-upright/": ["自行车为什么不会倒"],
-  "earth/climate/how-lightning-forms/": ["雷电"]
+  "earth/climate/how-lightning-forms/": ["雷电"],
+  "physics/modern/is-time-travel-possible/": ["时间旅行在物理学上可能吗"]
 }

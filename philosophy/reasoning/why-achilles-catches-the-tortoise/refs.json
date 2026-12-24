@@ -48,8 +48,18 @@
    "anchor": "ch9"
   },
   {
+   "from": "ch7.limit",
+   "to": "is-time-travel-possible",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch8.p8",
    "to": "what-computers-cannot-compute",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "is-time-travel-possible",
    "anchor": "ch6"
   },
   {
@@ -110,6 +120,19 @@
     {
      "from": "ch7",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "is-time-travel-possible",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch8"
+    },
+    {
+     "from": "ch8",
+     "to": "ch7"
     }
    ]
   }

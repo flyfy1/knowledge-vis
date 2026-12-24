@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2228 个概念 · 3821 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2235 个概念 · 3833 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2814,6 +2814,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 声音是波 / Sound Is a Wave | ../physics/waves/sound-waves/#step1 | sound-waves#step1 |
 | 速度–时间图 / Velocity–time graphs | ../physics/mechanics/velocity-vt/#step1 | velocity-vt#step1 |
 | 似动与闪烁融合 / Apparent motion and flicker fusion | ../arts/film/how-film-editing-works/#ch1 | how-film-editing-works |
+| 闭合类时曲线：绕回自己过去的路 / Closed timelike curves: paths into your own past | ../physics/modern/is-time-travel-possible/#ch3 | is-time-travel-possible |
 | 三种视锥，三个数：三色视觉与色盲 / Three cones, three numbers: trichromacy and colour blindness | ../arts/colour/what-colour-is/#ch1 | what-colour-is |
 | 多普勒效应 / The Doppler effect | ../physics/waves/doppler-effect/#step2 | doppler-effect#step2 |
 | 等效原理 / The equivalence principle | ../physics/modern/how-gravity-bends-time/#ch2 | how-gravity-bends-time |
@@ -2839,6 +2840,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 景深：多小的光斑算清楚 / Depth of field: how small a disc counts as sharp | ../arts/visual/how-a-camera-makes-a-picture/#ch3 | how-a-camera-makes-a-picture |
 | 伯努利原理及其适用条件 / Bernoulli's principle and its conditions | ../physics/mechanics/how-fluids-flow/#ch3 | how-fluids-flow |
 | 色度图与颜色空间：品红为什么不在彩虹里 / The chromaticity diagram and colour spaces: why magenta is not in the rainbow | ../arts/colour/what-colour-is/#ch2 | what-colour-is |
+| 时序保护猜想 / The chronology protection conjecture | ../physics/modern/is-time-travel-possible/#ch5 | is-time-travel-possible |
 | 连贯剪辑与切的种类 / Continuity editing and types of cuts | ../arts/film/how-film-editing-works/#ch3 | how-film-editing-works |
 | 下落是自己的钟走得最多的路 / Free fall as the path of most own time | ../physics/modern/how-gravity-bends-time/#ch5 | how-gravity-bends-time |
 | 隐变量：每个粒子自带的纸条 / Hidden variables: the note each particle might carry | ../physics/modern/what-entanglement-is/#ch4 | what-entanglement-is |
@@ -2852,6 +2854,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 180 度轴线 / The 180-degree rule | ../arts/film/how-film-editing-works/#ch4 | how-film-editing-works |
 | 拍与粗糙度 / Beats and roughness | ../arts/music/why-notes-sound-good-together/#ch3 | why-notes-sound-good-together |
 | 贝尔定理 / Bell’s theorem | ../physics/modern/what-entanglement-is/#ch5 | what-entanglement-is |
+| 祖父悖论 / The grandfather paradox | ../physics/modern/is-time-travel-possible/#ch6 | is-time-travel-possible |
 | 泊肃叶定律：流量与半径的四次方 / Poiseuille's law: flow and the fourth power of radius | ../physics/mechanics/how-fluids-flow/#ch5 | how-fluids-flow |
 | 一点、两点、三点透视：同一种投影 / One-, two- and three-point perspective: one projection | ../arts/visual/how-perspective-works/#ch3 | how-perspective-works |
 | 钢琴的发声原理 / How a piano makes sound | ../arts/music/how-instruments-make-sound/#ch4 | how-instruments-make-sound |
@@ -2872,10 +2875,12 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 长卷与平行画法：不用一个视点 / Handscrolls and parallel projection: no single viewpoint | ../arts/visual/how-perspective-works/#ch5 | how-perspective-works |
 | 雷诺数：层流还是湍流 / Reynolds number: laminar or turbulent | ../physics/mechanics/how-fluids-flow/#ch6 | how-fluids-flow |
 | 滚动：圈和盘谁先到底 / Rolling without slipping: ring against disc | ../physics/mechanics/why-things-keep-spinning/#ch5 | why-things-keep-spinning |
+| 自洽的历史与不动点 / Self-consistent histories and fixed points | ../physics/modern/is-time-travel-possible/#ch7 | is-time-travel-possible |
 | 摇摆比与微小时间差 / Swing ratio and microtiming | ../arts/music/why-rhythm-moves-us/#ch6 | why-rhythm-moves-us |
 | 为什么天不是紫的：眼睛的三种视锥 / Why the sky isn't violet: the eye's three cones | ../physics/optics/why-the-sky-is-blue/#ch4 | why-the-sky-is-blue |
 | 拜耳滤镜、去马赛克与白平衡 / Bayer filter, demosaicing and white balance | ../arts/visual/how-a-camera-makes-a-picture/#ch8 | how-a-camera-makes-a-picture |
 | 焦距不改变透视，距离才改变：滑动变焦 / Distance, not focal length, sets perspective: the dolly zoom | ../arts/visual/how-perspective-works/#ch6 | how-perspective-works |
+| 多伊奇的规则：平行世界里的时间回路 / Deutsch’s rule: time loops with parallel worlds | ../physics/modern/is-time-travel-possible/#ch8 | is-time-travel-possible |
 | 贝尔定理之后还剩哪些解释 / What Bell’s theorem leaves open | ../physics/modern/what-entanglement-is/#ch9 | what-entanglement-is |
 | 伽马与感知亮度：为什么一半亮的灰只反射 18% / Gamma and perceived lightness: why mid-grey reflects only 18 percent | ../arts/colour/what-colour-is/#ch5 | what-colour-is |
 | 陀螺为什么不倒：进动 / Why a spinning top does not fall: precession | ../physics/mechanics/why-things-keep-spinning/#ch6 | why-things-keep-spinning |
@@ -2888,6 +2893,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 音色决定哪些音程平滑 / Timbre decides which intervals are smooth | ../arts/music/why-notes-sound-good-together/#ch5 | why-notes-sound-good-together |
 | 卡门涡街与斯特劳哈尔数 / Kármán vortex street and Strouhal number | ../physics/mechanics/how-fluids-flow/#ch7 | how-fluids-flow |
 | 平均镜头长度 / Average shot length | ../arts/film/how-film-editing-works/#ch9 | how-film-editing-works |
+| 没有作者的书：信息悖论 / The bootstrap paradox | ../physics/modern/is-time-travel-possible/#ch10 | is-time-travel-possible |
 | 边界层与阻力 / Boundary layer and drag | ../physics/mechanics/how-fluids-flow/#ch9 | how-fluids-flow |
 | 色温与色彩恒常：同一条裙子为什么有两种颜色 / Colour temperature and colour constancy: why one dress has two colours | ../arts/colour/what-colour-is/#ch6 | what-colour-is |
 | 计算摄影：连拍叠加与算出来的虚化 / Computational photography: merged bursts and synthetic blur | ../arts/visual/how-a-camera-makes-a-picture/#ch9 | how-a-camera-makes-a-picture |
@@ -2911,6 +2917,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 颜料色与结构色：吸收，还是干涉 / Pigment and structural colour: absorption or interference | ../arts/colour/what-colour-is/#ch7 | what-colour-is |
 | 节奏的前沿，和怎么给一首歌数拍子 / Open questions about rhythm, and how to count a song | ../arts/music/why-rhythm-moves-us/#ch11 | why-rhythm-moves-us |
 | 转动的前沿：脉冲星为什么突然加速 / The frontier of rotation: why pulsars glitch | ../physics/mechanics/why-things-keep-spinning/#ch11 | why-things-keep-spinning |
+| 时间旅行的前沿（2026） / The time travel frontier (2026) | ../physics/modern/is-time-travel-possible/#ch11 | is-time-travel-possible |
 | 前沿：湍流与纳维–斯托克斯问题 / Frontier: turbulence and the Navier–Stokes problem | ../physics/mechanics/how-fluids-flow/#ch10 | how-fluids-flow |
 | 为什么一个八度是十二个音 / Why twelve notes to the octave | ../arts/music/why-notes-sound-good-together/#ch7 | why-notes-sound-good-together |
 | 颜色的前沿：量子点、色觉基因治疗与新颜色 / The colour frontier: quantum dots, gene therapy for colour vision and a new colour | ../arts/colour/what-colour-is/#ch8 | what-colour-is |
@@ -4995,7 +5002,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-451 个页面拥有 2225 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+452 个页面拥有 2232 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -9768,6 +9775,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 光线偏折的两半 / The two halves of light bending | `physics/modern/how-gravity-bends-time/#ch8` |
 | 水星多转的 43 角秒 / Mercury’s extra 43 arcseconds | `physics/modern/how-gravity-bends-time/#ch9` |
 | 广义相对论的边界（2026） / The limits of general relativity (2026) | `physics/modern/how-gravity-bends-time/#ch11` |
+
+### 时间旅行可能吗：祖父悖论怎么破解 / Is Time Travel Possible? The Grandfather Paradox Explained
+
+`physics/modern/is-time-travel-possible/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 闭合类时曲线：绕回自己过去的路 / Closed timelike curves: paths into your own past | `physics/modern/is-time-travel-possible/#ch3` |
+| 时序保护猜想 / The chronology protection conjecture | `physics/modern/is-time-travel-possible/#ch5` |
+| 祖父悖论 / The grandfather paradox | `physics/modern/is-time-travel-possible/#ch6` |
+| 自洽的历史与不动点 / Self-consistent histories and fixed points | `physics/modern/is-time-travel-possible/#ch7` |
+| 多伊奇的规则：平行世界里的时间回路 / Deutsch’s rule: time loops with parallel worlds | `physics/modern/is-time-travel-possible/#ch8` |
+| 没有作者的书：信息悖论 / The bootstrap paradox | `physics/modern/is-time-travel-possible/#ch10` |
+| 时间旅行的前沿（2026） / The time travel frontier (2026) | `physics/modern/is-time-travel-possible/#ch11` |
 
 ### 量子纠缠是什么意思：两个粒子是不是事先商量好的 / Quantum Entanglement Explained: Did the Two Particles Agree in Advance?
 

@@ -77,7 +77,7 @@ y7: 2018
 e7: Drake redone with ranges
 :::
 
-Gray thinks Fermi doubted interstellar travel, not the existence of extraterrestrials, and that the name honours the wrong person. That is Gray's reading. What is certain is narrower: "so there are no aliens" is not a conclusion Fermi left behind. {.take}
+Gray thinks Fermi doubted interstellar travel, not the existence of extraterrestrials, and that the name honours the wrong person. That is Gray's reading. What is certain is narrower: "so there are no aliens" is not a conclusion Fermi left behind. The same question can be asked about visitors from the future; see [[is-time-travel-possible#ch5|Is Time Travel Possible?, chapter 5]]. {.take}
 
 ## What does the Drake equation work out? {#ch2}
 

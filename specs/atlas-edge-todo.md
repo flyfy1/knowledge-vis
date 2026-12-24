@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3759 linked page pairs · 2373 covered by an atlas edge · 14 with no concept on one side · **1372 to do**.
+3773 linked page pairs · 2381 covered by an atlas edge · 14 with no concept on one side · **1378 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -3144,6 +3144,10 @@ anchor; a link to the page top has no anchor).
 
 - `what-dark-matter-is#ch12` → `how-the-solar-system-formed`
 
+## 费米悖论：宇宙这么大，外星人在哪里 / The Fermi Paradox Explained: The Drake Equation and Where Everybody Is → 时间旅行可能吗：祖父悖论怎么破解 / Is Time Travel Possible? The Grandfather Paradox Explained
+
+- `where-is-everybody#ch1` → `is-time-travel-possible#ch5`: ? → chronology-protection
+
 ## 费米悖论：宇宙这么大，外星人在哪里 / The Fermi Paradox Explained: The Drake Equation and Where Everybody Is → 恒星的一生 / The Life Cycle of a Star: How Stars Live and Die
 
 - `where-is-everybody#ch3` → `how-stars-live-and-die#ch3`: ? → main-sequence-lifetime
@@ -5049,6 +5053,27 @@ anchor; a link to the page top has no anchor).
 ## 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time → 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy
 
 - `how-gravity-bends-time#ch11` → `what-dark-matter-is#ch11`: general-relativity-frontier → dark-energy
+
+## 时间旅行可能吗：祖父悖论怎么破解 / Is Time Travel Possible? The Grandfather Paradox Explained → 北斗和 GPS 的定位原理，为什么在高楼间会漂移 / How Does GPS Work, and Why Does It Fail Between Tall Buildings?
+
+- `is-time-travel-possible#ch2` → `how-gps-finds-you#ch7`
+
+## 时间旅行可能吗：祖父悖论怎么破解 / Is Time Travel Possible? The Grandfather Paradox Explained → 宇宙膨胀 · 空间本身在变大 / Cosmic Expansion · Space Itself Gets Larger
+
+- `is-time-travel-possible#ch3` → `cosmology-expansion#step1`: closed-timelike-curve → cosmic-expansion
+
+## 时间旅行可能吗：祖父悖论怎么破解 / Is Time Travel Possible? The Grandfather Paradox Explained → 费米悖论：宇宙这么大，外星人在哪里 / The Fermi Paradox Explained: The Drake Equation and Where Everybody Is
+
+- `is-time-travel-possible#ch5` → `where-is-everybody#ch1`: chronology-protection → ?
+
+## 时间旅行可能吗：祖父悖论怎么破解 / Is Time Travel Possible? The Grandfather Paradox Explained → 量子纠缠是什么意思：两个粒子是不是事先商量好的 / Quantum Entanglement Explained: Did the Two Particles Agree in Advance?
+
+- `is-time-travel-possible#ch8` → `what-entanglement-is#ch9`: deutsch-time-loop → entanglement-interpretations
+- `is-time-travel-possible#ch9` → `what-entanglement-is#ch10`: ? → entanglement-uses
+
+## 时间旅行可能吗：祖父悖论怎么破解 / Is Time Travel Possible? The Grandfather Paradox Explained → 量子计算机到底能做什么 / What Quantum Computers Can Actually Do
+
+- `is-time-travel-possible#ch8` → `what-quantum-computers-do#ch1`: deutsch-time-loop → qubit-born-rule
 
 ## 量子纠缠是什么意思：两个粒子是不是事先商量好的 / Quantum Entanglement Explained: Did the Two Particles Agree in Advance? → 概率与频率 · 转得越多，越贴近概率 / Probability & Frequency · The More Spins, the Closer to the Probability
 

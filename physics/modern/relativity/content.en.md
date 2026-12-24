@@ -191,7 +191,7 @@ nav6: "Twins"
 k6: "Twins"
 :::
 
-Because only the ship turns round, so the two histories are not alike. For a trip at 0.8c to a star 4 light-years away and back, 2 × 4 ÷ 0.8 = **10 years** pass on Earth and 10 × 0.6 = **6 years** on the ship, because at 0.8c clocks run at 0.6 of the normal rate. {#x6p1 .explain}
+Because only the ship turns round, so the two histories are not alike. For a trip at 0.8c to a star 4 light-years away and back, 2 × 4 ÷ 0.8 = **10 years** pass on Earth and 10 × 0.6 = **6 years** on the ship, because at 0.8c clocks run at 0.6 of the normal rate. That is a trip to the future; for whether anyone could go back, see [[is-time-travel-possible#ch3|Is Time Travel Possible?, chapter 3]]. {#x6p1 .explain}
 
 Of two twins, one stays on Earth and one flies at speed β to a point D light-years away and turns straight round. How much has each aged when they meet again? The time ticked off by a clock carried along a world line is its **proper time**: add up √((Δct)² − (Δx)²) over every little piece. Earth’s world line is vertical, so its proper time is just ct; the ship’s is a bent line, and each leg’s proper time is only 1/γ of the ground time. Each tick mark is one year on that twin’s own clock. The outward and return legs are two different inertial frames (frames that feel no force and move in a straight line at constant speed), each with its own “same moment” line (cyan dashed). At the turn, the ship’s “same moment” sweeps over a long stretch of Earth’s world line in an instant, and that stretch is where the difference hides. {#s4e .explain}
 

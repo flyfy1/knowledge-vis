@@ -470,6 +470,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-bicycles-stay-upright",
   "how-lightning-forms",
   "do-animals-have-language",
+  "is-time-travel-possible",
   "scarcity-moves"
 ];
 
@@ -3533,6 +3534,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "广义相对论的通俗解释：高处的钟为什么走得快、快多少，为什么这一点点时间差就足以让苹果落地，时空弯曲是什么意思，爱因斯坦方程说了什么，以及水星、1919 年日食和原子钟怎样检验它。", en: "General relativity explained simply. How much faster clocks run higher up, why slow time makes an apple fall, what curved spacetime means, and how it was tested." },
     tags: [{ zh: "广义相对论", en: "General Relativity" }, { zh: "引力", en: "Gravity" }, { zh: "时间膨胀", en: "Time Dilation" }, { zh: "长文", en: "Long-form Essay" }],
     category: "physics", subtopic: "modern", stage: "senior", status: "live", path: "physics/modern/how-gravity-bends-time/", created: "2026-12-24"
+  },
+  {
+    slug: "is-time-travel-possible",
+    title: { zh: "时间旅行可能吗：祖父悖论怎么破解", en: "Is Time Travel Possible? The Grandfather Paradox Explained" },
+    desc: { zh: "时间旅行可能吗？去未来可以，而且已经用钟量过；回到过去没有人知道办法。讲清楚虫洞、祖父悖论、平行宇宙各说了什么，以及“量子计算机让时间倒流”的新闻错在哪里。", en: "Is time travel possible? To the future, yes: clocks have measured it. To the past, nobody knows a way. Wormholes, paradoxes and parallel worlds explained." },
+    tags: [{ zh: "悖论", en: "Paradoxes" }, { zh: "时间旅行", en: "Time Travel" }, { zh: "哲学", en: "Philosophy" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "physics", subtopic: "modern", stage: "senior", status: "live", path: "physics/modern/is-time-travel-possible/", created: "2026-12-24"
   },
   {
     slug: "what-entanglement-is",

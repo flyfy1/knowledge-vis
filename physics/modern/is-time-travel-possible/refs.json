@@ -93,13 +93,58 @@
    "anchor": "ch11"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-is-a-black-hole",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "where-is-everybody",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-achilles-catches-the-tortoise",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch8"
+    },
+    {
+     "from": "ch8",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-gravity-bends-time",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "relativity",
+   "links": [
+    {
+     "from": "step6",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
  "related": [
-  "relativity",
-  "how-gravity-bends-time",
-  "what-is-a-black-hole",
-  "where-is-everybody",
-  "why-achilles-catches-the-tortoise",
   "limits-epsilon",
   "what-entanglement-is",
   "what-quantum-computers-do",

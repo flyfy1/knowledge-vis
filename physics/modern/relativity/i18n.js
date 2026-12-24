@@ -107,7 +107,7 @@ const STR = {
     h6t: "双生子悖论：为什么回来的那个更年轻？",
     nav6: "双生子",
     k6: "双生子",
-    x6p1: "因为只有飞船掉了头，两人的经历并不对称。以 0.8c 去 4 光年外再回来，地球上过了 2 × 4 ÷ 0.8 = <strong>10 年</strong>，飞船上过了 10 × 0.6 = <strong>6 年</strong>：速度 0.8c 时，钟只走平时的 0.6 倍。",
+    x6p1: "因为只有飞船掉了头，两人的经历并不对称。以 0.8c 去 4 光年外再回来，地球上过了 2 × 4 ÷ 0.8 = <strong>10 年</strong>，飞船上过了 10 × 0.6 = <strong>6 年</strong>：速度 0.8c 时，钟只走平时的 0.6 倍。去未来可以，回到过去行不行，见<a href=\"../is-time-travel-possible/#ch3\">《时间旅行可能吗》第 3 章</a>。",
     s4e: "双胞胎一个留在地球，一个乘飞船以速度 β 飞到 D 光年外，立刻掉头回来。重逢时各自老了多少？沿一条世界线走，随身的钟走过的时间叫<strong>固有时</strong>：把每一小段的 √((Δct)² − (Δx)²) 加起来。地球的世界线是竖线，固有时就是 ct；飞船走折线，每一段的固有时只有地面时间的 1/γ。图上每个刻度是这个人自己的钟走过 1 年。去程、回程是两个不同的惯性系（不受力、匀速直线运动的参照系），各有一条「同一时刻」线（青色虚线）。掉头的一瞬，飞船的「同一时刻」在地球世界线上跳过一大段，差距就藏在这一段里。",
     s4t: "去一趟几光年外再回来，谁更年轻？",
     lg4Earth: "地球（每格 1 年）",
@@ -181,11 +181,12 @@ const STR = {
     "site.bl.4": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch3\">该文第 3 章</a>；<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch13\">该文第 13 章</a>",
     "site.bl.5": "<a href=\"../how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../how-a-reactor-stays-critical/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.6": "<a href=\"../how-gravity-bends-time/\">广义相对论：质量怎么让时间变慢、让空间弯曲</a>：<a href=\"../how-gravity-bends-time/#ch3\">该文第 3 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../how-gravity-bends-time/#ch4\">该文第 4 章</a> → <a href=\"#step6\">本页第 6 步</a>",
-    "site.bl.7": "<a href=\"../what-entanglement-is/\">量子纠缠是什么意思：两个粒子是不是事先商量好的</a>：<a href=\"../what-entanglement-is/#ch8\">该文第 8 章</a> → <a href=\"#step5\">本页第 5 步</a>、<a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.8": "<a href=\"../why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../why-fusion-is-hard/#ch1\">该文第 1 章</a>；<a href=\"../why-fusion-is-hard/#ch11\">该文第 11 章</a>",
-    "site.bl.9": "<a href=\"../../waves/doppler-effect/\">多普勒效应：公式、原理、例题与救护车警笛</a>：<a href=\"../../waves/doppler-effect/#step9\">该课第 9 步</a>",
-    "site.bl.10": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.11": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch7\">该文第 7 章</a>"
+    "site.bl.7": "<a href=\"../is-time-travel-possible/\">时间旅行可能吗：祖父悖论怎么破解</a>：<a href=\"../is-time-travel-possible/#ch2\">该文第 2 章</a> → <a href=\"#step6\">本页第 6 步</a>、<a href=\"#step3\">本页第 3 步</a>；<a href=\"../is-time-travel-possible/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../is-time-travel-possible/#ch4\">该文第 4 章</a> → <a href=\"#step6\">本页第 6 步</a>",
+    "site.bl.8": "<a href=\"../what-entanglement-is/\">量子纠缠是什么意思：两个粒子是不是事先商量好的</a>：<a href=\"../what-entanglement-is/#ch8\">该文第 8 章</a> → <a href=\"#step5\">本页第 5 步</a>、<a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.9": "<a href=\"../why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../why-fusion-is-hard/#ch1\">该文第 1 章</a>；<a href=\"../why-fusion-is-hard/#ch11\">该文第 11 章</a>",
+    "site.bl.10": "<a href=\"../../waves/doppler-effect/\">多普勒效应：公式、原理、例题与救护车警笛</a>：<a href=\"../../waves/doppler-effect/#step9\">该课第 9 步</a>",
+    "site.bl.11": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.12": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch7\">该文第 7 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -293,7 +294,7 @@ const STR = {
     h6t: "The twin paradox: why is the traveller younger?",
     nav6: "Twins",
     k6: "Twins",
-    x6p1: "Because only the ship turns round, so the two histories are not alike. For a trip at 0.8c to a star 4 light-years away and back, 2 × 4 ÷ 0.8 = <strong>10 years</strong> pass on Earth and 10 × 0.6 = <strong>6 years</strong> on the ship, because at 0.8c clocks run at 0.6 of the normal rate.",
+    x6p1: "Because only the ship turns round, so the two histories are not alike. For a trip at 0.8c to a star 4 light-years away and back, 2 × 4 ÷ 0.8 = <strong>10 years</strong> pass on Earth and 10 × 0.6 = <strong>6 years</strong> on the ship, because at 0.8c clocks run at 0.6 of the normal rate. That is a trip to the future; for whether anyone could go back, see <a href=\"../is-time-travel-possible/#ch3\">Is Time Travel Possible?, chapter 3</a>.",
     s4e: "Of two twins, one stays on Earth and one flies at speed β to a point D light-years away and turns straight round. How much has each aged when they meet again? The time ticked off by a clock carried along a world line is its <strong>proper time</strong>: add up √((Δct)² − (Δx)²) over every little piece. Earth’s world line is vertical, so its proper time is just ct; the ship’s is a bent line, and each leg’s proper time is only 1/γ of the ground time. Each tick mark is one year on that twin’s own clock. The outward and return legs are two different inertial frames (frames that feel no force and move in a straight line at constant speed), each with its own “same moment” line (cyan dashed). At the turn, the ship’s “same moment” sweeps over a long stretch of Earth’s world line in an instant, and that stretch is where the difference hides.",
     s4t: "A round trip to a star a few light-years away: who comes back younger?",
     lg4Earth: "Earth (one mark per year)",
@@ -367,11 +368,12 @@ const STR = {
     "site.bl.4": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch3\">its chapter 3</a>; <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch13\">its chapter 13</a>",
     "site.bl.5": "<a href=\"../how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../how-a-reactor-stays-critical/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.6": "<a href=\"../how-gravity-bends-time/\">General Relativity Explained: How Mass Bends Space and Time</a>: <a href=\"../how-gravity-bends-time/#ch3\">its chapter 3</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../how-gravity-bends-time/#ch4\">its chapter 4</a> → <a href=\"#step6\">this page step 6</a>",
-    "site.bl.7": "<a href=\"../what-entanglement-is/\">Quantum Entanglement Explained: Did the Two Particles Agree in Advance?</a>: <a href=\"../what-entanglement-is/#ch8\">its chapter 8</a> → <a href=\"#step5\">this page step 5</a>, <a href=\"#step2\">this page step 2</a>",
-    "site.bl.8": "<a href=\"../why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../why-fusion-is-hard/#ch1\">its chapter 1</a>; <a href=\"../why-fusion-is-hard/#ch11\">its chapter 11</a>",
-    "site.bl.9": "<a href=\"../../waves/doppler-effect/\">Doppler Effect: Formula, Examples and Why Sirens Drop</a>: <a href=\"../../waves/doppler-effect/#step9\">its step 9</a>",
-    "site.bl.10": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.11": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch7\">its chapter 7</a>"
+    "site.bl.7": "<a href=\"../is-time-travel-possible/\">Is Time Travel Possible? The Grandfather Paradox Explained</a>: <a href=\"../is-time-travel-possible/#ch2\">its chapter 2</a> → <a href=\"#step6\">this page step 6</a>, <a href=\"#step3\">this page step 3</a>; <a href=\"../is-time-travel-possible/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../is-time-travel-possible/#ch4\">its chapter 4</a> → <a href=\"#step6\">this page step 6</a>",
+    "site.bl.8": "<a href=\"../what-entanglement-is/\">Quantum Entanglement Explained: Did the Two Particles Agree in Advance?</a>: <a href=\"../what-entanglement-is/#ch8\">its chapter 8</a> → <a href=\"#step5\">this page step 5</a>, <a href=\"#step2\">this page step 2</a>",
+    "site.bl.9": "<a href=\"../why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../why-fusion-is-hard/#ch1\">its chapter 1</a>; <a href=\"../why-fusion-is-hard/#ch11\">its chapter 11</a>",
+    "site.bl.10": "<a href=\"../../waves/doppler-effect/\">Doppler Effect: Formula, Examples and Why Sirens Drop</a>: <a href=\"../../waves/doppler-effect/#step9\">its step 9</a>",
+    "site.bl.11": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.12": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch7\">its chapter 7</a>"
   }
 };
 let currentLang = 'en';

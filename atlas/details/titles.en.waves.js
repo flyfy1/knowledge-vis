@@ -13,6 +13,7 @@ Snell relation & total internal reflection
 Sound Is a Wave
 Velocity–time graphs
 Apparent motion and flicker fusion
+Closed timelike curves: paths into your own past
 Three cones, three numbers: trichromacy and colour blindness
 The Doppler effect
 The equivalence principle
@@ -38,6 +39,7 @@ Conservation of angular momentum
 Depth of field: how small a disc counts as sharp
 Bernoulli's principle and its conditions
 The chromaticity diagram and colour spaces: why magenta is not in the rainbow
+The chronology protection conjecture
 Continuity editing and types of cuts
 Free fall as the path of most own time
 Hidden variables: the note each particle might carry
@@ -51,6 +53,7 @@ Additive and subtractive mixing: lights add up, inks multiply down
 The 180-degree rule
 Beats and roughness
 Bell’s theorem
+The grandfather paradox
 Poiseuille's law: flow and the fourth power of radius
 One-, two- and three-point perspective: one projection
 How a piano makes sound
@@ -71,10 +74,12 @@ ISO is gain, not sensitivity
 Handscrolls and parallel projection: no single viewpoint
 Reynolds number: laminar or turbulent
 Rolling without slipping: ring against disc
+Self-consistent histories and fixed points
 Swing ratio and microtiming
 Why the sky isn't violet: the eye's three cones
 Bayer filter, demosaicing and white balance
 Distance, not focal length, sets perspective: the dolly zoom
+Deutsch’s rule: time loops with parallel worlds
 What Bell’s theorem leaves open
 Gamma and perceived lightness: why mid-grey reflects only 18 percent
 Why a spinning top does not fall: precession
@@ -87,6 +92,7 @@ Why sunsets are red: air mass
 Timbre decides which intervals are smooth
 Kármán vortex street and Strouhal number
 Average shot length
+The bootstrap paradox
 Boundary layer and drag
 Colour temperature and colour constancy: why one dress has two colours
 Computational photography: merged bursts and synthetic blur
@@ -110,6 +116,7 @@ From pictures back to three dimensions: the frontier (2026)
 Pigment and structural colour: absorption or interference
 Open questions about rhythm, and how to count a song
 The frontier of rotation: why pulsars glitch
+The time travel frontier (2026)
 Frontier: turbulence and the Navier–Stokes problem
 Why twelve notes to the octave
 The colour frontier: quantum dots, gene therapy for colour vision and a new colour

@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2228,
-    "edges": 3821,
+    "nodes": 2235,
+    "edges": 3833,
     "trails": 14,
     "questions": 124,
-    "fragments": 422
+    "fragments": 423
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -15058,6 +15058,144 @@
       ]
     },
     {
+      "concept": "closed-timelike-curve",
+      "page": "relativity",
+      "taughtBy": [
+        "relativity"
+      ]
+    },
+    {
+      "concept": "closed-timelike-curve",
+      "page": "how-gravity-bends-time",
+      "taughtBy": [
+        "equivalence-principle",
+        "free-fall-longest-own-time",
+        "spacetime-curvature",
+        "einstein-field-equation",
+        "light-bending-two-halves",
+        "mercury-perihelion-43",
+        "general-relativity-frontier"
+      ]
+    },
+    {
+      "concept": "closed-timelike-curve",
+      "page": "what-is-a-black-hole",
+      "taughtBy": [
+        "schwarzschild-radius",
+        "black-hole-size-density",
+        "black-holes-dont-suck",
+        "isco-photon-sphere",
+        "spaghettification",
+        "gravitational-time-dilation",
+        "black-hole-shadow",
+        "sgr-a-star-s2",
+        "gravitational-wave-chirp",
+        "hawking-radiation-limits"
+      ]
+    },
+    {
+      "concept": "chronology-protection",
+      "page": "how-gravity-bends-time",
+      "taughtBy": [
+        "equivalence-principle",
+        "free-fall-longest-own-time",
+        "spacetime-curvature",
+        "einstein-field-equation",
+        "light-bending-two-halves",
+        "mercury-perihelion-43",
+        "general-relativity-frontier"
+      ]
+    },
+    {
+      "concept": "chronology-protection",
+      "page": "where-is-everybody",
+      "taughtBy": [
+        "drake-equation",
+        "fermi-paradox-uncertainty",
+        "galactic-settlement-time",
+        "seti-search-volume",
+        "great-filter",
+        "observation-selection-effect",
+        "life-elsewhere-frontier"
+      ]
+    },
+    {
+      "concept": "grandfather-paradox",
+      "page": "why-achilles-catches-the-tortoise",
+      "taughtBy": [
+        "zeno-dichotomy-achilles",
+        "supertask",
+        "sorites-vagueness",
+        "identity-over-time",
+        "liar-self-reference",
+        "paradox-resolution-cost",
+        "paradox-frontier"
+      ]
+    },
+    {
+      "concept": "self-consistent-history",
+      "page": "limits-epsilon",
+      "taughtBy": [
+        "limit-epsilon-delta"
+      ]
+    },
+    {
+      "concept": "deutsch-time-loop",
+      "page": "what-entanglement-is",
+      "taughtBy": [
+        "quantum-entangled-state",
+        "hidden-variables-instruction-sets",
+        "bell-theorem",
+        "bell-test-loopholes",
+        "entanglement-interpretations",
+        "entanglement-uses",
+        "entanglement-frontier"
+      ]
+    },
+    {
+      "concept": "deutsch-time-loop",
+      "page": "what-quantum-computers-do",
+      "taughtBy": [
+        "qubit-born-rule",
+        "mach-zehnder-interference",
+        "entanglement-chsh",
+        "exponential-amplitudes-holevo",
+        "deutsch-jozsa",
+        "grover-search",
+        "shor-factoring",
+        "quantum-speedup-limits",
+        "decoherence-noise",
+        "quantum-error-correction",
+        "quantum-frontier-2026",
+        "reading-quantum-news"
+      ]
+    },
+    {
+      "concept": "bootstrap-paradox",
+      "page": "what-computers-cannot-compute",
+      "taughtBy": [
+        "turing-machine",
+        "universal-turing-machine",
+        "diagonal-argument",
+        "halting-problem",
+        "rice-theorem-undecidability",
+        "computability-frontier-2026"
+      ]
+    },
+    {
+      "concept": "time-travel-frontier",
+      "page": "how-gravity-bends-time",
+      "taughtBy": [
+        "equivalence-principle",
+        "free-fall-longest-own-time",
+        "spacetime-curvature",
+        "einstein-field-equation",
+        "light-bending-two-halves",
+        "mercury-perihelion-43",
+        "general-relativity-frontier"
+      ]
+    },
+    {
       "concept": "generation-as-sampling",
       "page": "probability-distribution",
       "taughtBy": [
@@ -29603,16 +29741,16 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4596571,
+  "sizeBytes": 4607681,
   "questionsBytes": 173006,
-  "combinedBytes": 4769577,
-  "indexBytes": 87470,
+  "combinedBytes": 4780687,
+  "indexBytes": 87710,
   "chunkBytes": {
     "math.nodes": 76353,
-    "math.edges": 228977,
+    "math.edges": 229380,
     "math.questions": 36438,
-    "waves.nodes": 126101,
-    "waves.edges": 232289,
+    "waves.nodes": 130804,
+    "waves.edges": 236831,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
     "circuits.edges": 97283,
@@ -29621,7 +29759,7 @@
     "systems.edges": 174072,
     "systems.questions": 21577,
     "measurement.nodes": 77307,
-    "measurement.edges": 285254,
+    "measurement.edges": 285976,
     "measurement.questions": 30126,
     "matter.nodes": 102670,
     "matter.edges": 120449,
@@ -29630,7 +29768,7 @@
     "life.edges": 201822,
     "life.questions": 2806,
     "earth.nodes": 112655,
-    "earth.edges": 156519,
+    "earth.edges": 156921,
     "earth.questions": 6822,
     "computing.nodes": 515667,
     "computing.edges": 495887,
@@ -29643,7 +29781,7 @@
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3345,
-    "titles.zh.waves": 5132,
+    "titles.zh.waves": 5356,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 3832,
     "titles.zh.measurement": 3822,
@@ -29654,7 +29792,7 @@
     "titles.zh.society": 20886,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
-    "titles.en.waves": 6156,
+    "titles.en.waves": 6413,
     "titles.en.circuits": 1871,
     "titles.en.systems": 4587,
     "titles.en.measurement": 4379,
@@ -29667,7 +29805,7 @@
   },
   "titleBytes": {
     "titles.zh.math": 3345,
-    "titles.zh.waves": 5132,
+    "titles.zh.waves": 5356,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 3832,
     "titles.zh.measurement": 3822,
@@ -29678,7 +29816,7 @@
     "titles.zh.society": 20886,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
-    "titles.en.waves": 6156,
+    "titles.en.waves": 6413,
     "titles.en.circuits": 1871,
     "titles.en.systems": 4587,
     "titles.en.measurement": 4379,
@@ -29693,5 +29831,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 114925
+  "upfrontBytes": 115165
 }

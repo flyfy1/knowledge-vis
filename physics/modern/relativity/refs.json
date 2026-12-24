@@ -8,6 +8,11 @@
    "anchor": "step0"
   },
   {
+   "from": "x6p1",
+   "to": "is-time-travel-possible",
+   "anchor": "ch3"
+  },
+  {
    "from": "s5e",
    "to": "doppler-effect",
    "anchor": "step1"
@@ -107,6 +112,27 @@
     {
      "from": "ch3",
      "to": "step0"
+    },
+    {
+     "from": "ch4",
+     "to": "step6"
+    }
+   ]
+  },
+  {
+   "from": "is-time-travel-possible",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step6"
+    },
+    {
+     "from": "ch2",
+     "to": "step3"
+    },
+    {
+     "from": "ch3",
+     "to": "step1"
     },
     {
      "from": "ch4",

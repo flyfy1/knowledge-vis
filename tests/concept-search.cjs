@@ -2114,6 +2114,16 @@ chapters.push(
   ['中心嵌套', 'recursion in human language', ANIMAL + '#ch9'],
   ['AI 翻译动物语言', 'can AI decode animal language', ANIMAL + '#ch10'],
 );
+// is-time-travel-possible (2026-12-24, physics/modern).
+const TIMETRAVEL = 'physics/modern/is-time-travel-possible/';
+chapters.push(
+  ['闭合类时曲线', 'wormhole time machine', TIMETRAVEL + '#ch3'],
+  ['霍金的时间旅行者派对', 'chronology protection', TIMETRAVEL + '#ch5'],
+  ['祖父悖论', 'grandfather paradox explained', TIMETRAVEL + '#ch6'],
+  ['自洽性原理', 'Novikov self-consistency principle', TIMETRAVEL + '#ch7'],
+  ['平行宇宙时间旅行', 'parallel worlds time travel', TIMETRAVEL + '#ch8'],
+  ['因果循环', 'bootstrap paradox', TIMETRAVEL + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2480,6 +2490,11 @@ for (const q of ['闪电是怎么形成的', 'how does lightning form', '雷电'
 for (const q of ['动物有语言吗', 'do animals have language']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === ANIMAL, `"${q}" opens the page ${ANIMAL} itself (got ${hit && hit.href})`);
+}
+// is-time-travel-possible: the question of the whole page opens the page itself.
+for (const q of ['时间旅行可能吗', 'is time travel possible', '时间旅行在物理学上可能吗', 'time travel paradoxes']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === TIMETRAVEL, `"${q}" opens the page ${TIMETRAVEL} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);
