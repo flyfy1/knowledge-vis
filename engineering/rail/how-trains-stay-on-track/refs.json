@@ -60,6 +60,15 @@
  ],
  "backlinks": [
   {
+   "from": "why-bicycles-stay-upright",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "why-bridges-stand",
    "links": [
     {

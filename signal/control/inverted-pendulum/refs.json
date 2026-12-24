@@ -8,6 +8,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "s2e",
+   "to": "why-bicycles-stay-upright",
+   "anchor": "ch6"
+  },
+  {
    "from": "s5e",
    "to": "how-trains-stay-on-track",
    "anchor": "ch9"
@@ -101,6 +106,15 @@
     {
      "from": "ch9",
      "to": "step6"
+    }
+   ]
+  },
+  {
+   "from": "why-bicycles-stay-upright",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step2"
     }
    ]
   },

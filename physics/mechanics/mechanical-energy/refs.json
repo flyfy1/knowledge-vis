@@ -51,6 +51,15 @@
    ]
   },
   {
+   "from": "why-bicycles-stay-upright",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "why-bridges-stand",
    "links": [
     {

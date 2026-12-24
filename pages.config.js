@@ -466,6 +466,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-instruments-make-sound",
   "how-elevators-work",
   "how-many-languages-are-there",
+  "why-bicycles-stay-upright",
   "scarcity-moves"
 ];
 
@@ -3039,6 +3040,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "钢丝绳断了，是什么把电梯停住的？从配重、曳引轮到限速器和安全钳，动手试六个模型，看清跳起来有没有用、为什么总要等，以及被困时官方怎么说。", en: "If the cable snaps, what stops an elevator? Try six models of counterweights, grip and safety brakes, see if jumping helps, and read what to do when stuck." },
     tags: [{ zh: "电梯", en: "Elevators" }, { zh: "机械", en: "Machines" }, { zh: "安全", en: "Safety" }, { zh: "长文", en: "Long-form Essay" }],
     category: "engineering", subtopic: "machines", stage: "senior", status: "live", path: "engineering/machines/how-elevators-work/", created: "2026-12-24"
+  },
+  {
+    slug: "why-bicycles-stay-upright",
+    title: { zh: "自行车为什么骑起来不会倒：平衡、转弯、变速和刹车", en: "How Do Bicycles Stay Upright, and How Do Gears Work?" },
+    desc: { zh: "自行车往哪边倒，前轮就往哪边拐，让轮子回到重心下面。不全靠陀螺效应，也不是未解之谜。这篇讲清没人骑的车为什么也能跑一段、右转为什么要先向左一点、变速怎么省力、力气花在哪里，以及刹前轮会不会翻。", en: "A bicycle stays up by steering into each fall, and it is not only the gyroscope. Why riderless bikes balance, how gears save effort, and will the front brake flip you?" },
+    tags: [{ zh: "自行车", en: "Bicycles" }, { zh: "力学", en: "Mechanics" }, { zh: "机械", en: "Machines" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "engineering", subtopic: "machines", stage: "senior", status: "live", path: "engineering/machines/why-bicycles-stay-upright/", created: "2026-12-24"
   },
   {
     slug: "why-3d-prints-fail",

@@ -456,7 +456,7 @@ Both are drops of water. Go from 10 micrometres across to 1 millimetre, 100 time
 
 Bacteria live far beyond the lower left corner of the graph. The physicist Edward Purcell worked out that a bacterium a micrometre in size, once it stops swimming, coasts for only about 0.1 ångström, less than the width of an atom. Inertia hardly exists for it: stop swimming and it stops. A person in water has a Reynolds number of about ten thousand, and one push off the wall of a pool carries them a good way.
 
-The drag coefficients are fits to experiments on smooth, hard balls. Against the raindrops measured in 1949 the model is within 4% from 0.2 to 1.4 mm, and {=ch8.over}% too fast at 4.8 mm, because large drops are not round. Air is taken at 20 °C and sea level. High up, where it is thinner, things fall faster. {.take}
+The drag coefficients are fits to experiments on smooth, hard balls. Against the raindrops measured in 1949 the model is within 4% from 0.2 to 1.4 mm, and {=ch8.over}% too fast at 4.8 mm, because large drops are not round. Air is taken at 20 °C and sea level. High up, where it is thinner, things fall faster. For how much of a cyclist’s effort goes into pushing air aside, see [[why-bicycles-stay-upright#ch8|How Do Bicycles Stay Upright?, chapter 8]]. {.take}
 
 ## What is a boundary layer, and why do golf balls have dimples? {#ch9}
 

@@ -88,7 +88,7 @@ for (const k of Object.keys(B)) ok(`prose ${k}`, B[k] === want[k], `${B[k]} vs $
   ok('no alias collides with a live concept', all.every(a => !taken.has(a)), all.filter(a => taken.has(a)).join());
   // HELD: never link. NOT_YET_LIVE: delete a slug here when its page is live and its link is added (BRIEF.md has the sentences).
   const HELD = ['how-cancer-starts', 'why-teeth-decay', 'what-blood-pressure-means', 'why-food-goes-bad', 'how-kidneys-clean-blood', 'how-digestion-works'];
-  const NOT_YET_LIVE = ['why-things-keep-spinning', 'how-trains-stay-on-track'];
+  const NOT_YET_LIVE = [];
   ok('no link to held or unregistered pages', !new RegExp([...HELD, ...NOT_YET_LIVE].join('|')).test(['content.zh.md', 'content.en.md', 'REGISTRY.json', 'index.html'].map(f => fs.readFileSync(path.join(DIR, f), 'utf8')).join('')));
   for (const c of REG.concepts) { ok(`${c.id} is new`, !SR.concepts[c.id] || SR.concepts[c.id].page === REG.slug); ok(`${c.anchor} exists`, raw.includes(`id="${c.anchor.slice(1)}"`)); ok(`${c.id} related pages live`, c.relatedPages.every(p => SR.pages[p] && SR.pages[p].status === 'live'), c.relatedPages.join()); }
 }

@@ -4,6 +4,7 @@
 The energy pyramid and trophic levels
 Conservation of mechanical energy
 Activation energy and the Arrhenius law
+Bicycle self-stability
 Cement hydration: concrete hardens by reaction, not by drying
 Coned wheelsets and self-steering
 Displacement, draught and the load line
@@ -27,9 +28,11 @@ Layer bonding: chains cross the boundary
 Metacentre and metacentric height
 The radar equation and the fourth-power law
 Rocket staging
+Steering trail and fork angle
 The traction sheave and the capstan equation
 The water–cement ratio: spare water turns into pores
 Curing concrete: why it is kept wet
+Countersteering
 Euler buckling: slender struts bend before they crush
 Derailment and Nadal's limit
 Gravity turn and ascent losses
@@ -40,6 +43,7 @@ Righting arm curve and angle of loll
 The soft storey: when all the sway gathers in one floor
 Angle of attack and stall
 Arches, cables and cable-stays: shapes in pure compression or pure tension
+Bicycle gears
 Continuous welded rail
 Free surface effect
 How tall can an elevator be? A rope must hold itself first
@@ -51,6 +55,7 @@ Nozzles and specific impulse
 Cooling shrinkage and warping
 Base isolation: a building on soft bearings
 Carbonation and rusting steel: how rust splits concrete
+Where cycling power goes
 Elevator dispatching: why the wait is so long
 Induced drag, wingtip vortices and aspect ratio
 Melt flow limit
@@ -59,6 +64,7 @@ Re-entry heating and blunt bodies
 Self-weight and the limit on span: the square–cube law applied to bridges
 Track ballast and slab track
 Watertight compartments
+Front brake and pitchover
 The economics of reusable rockets
 The Breguet range equation
 The Taipei 101 damper: strong against wind, limited in earthquakes
@@ -70,6 +76,7 @@ Resin and powder printing
 Roman concrete and lime clasts: can it heal itself?
 Bridge vibration: damping, tuned mass dampers and negative damping
 Open questions in 3D printing
+Open questions about bicycles (2026)
 The frontier of low-carbon cement (December 2026)
 The frontier of earthquake engineering (December 2026): usable right after
 The future of aircraft (2026)

@@ -68,6 +68,11 @@
    "anchor": null
   },
   {
+   "from": "ch9.limit",
+   "to": "why-bicycles-stay-upright",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch10.p1",
    "to": "what-causes-tides",
    "anchor": "ch9"
@@ -108,6 +113,15 @@
     {
      "from": "ch9",
      "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "why-bicycles-stay-upright",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch6"
     }
    ]
   },

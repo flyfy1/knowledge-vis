@@ -13,6 +13,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "s2hint",
+   "to": "why-bicycles-stay-upright",
+   "anchor": "ch7"
+  },
+  {
    "from": "s3hint",
    "to": "how-elevators-work",
    "anchor": "ch2"
@@ -29,6 +34,15 @@
     {
      "from": "ch2",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "why-bicycles-stay-upright",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step2"
     }
    ]
   },

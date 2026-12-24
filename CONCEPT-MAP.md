@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2207 个概念 · 3791 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2214 个概念 · 3801 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2998,6 +2998,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 能量金字塔与营养级 / The energy pyramid and trophic levels | ../biology/ecology/energy-pyramid/#step1 | energy-pyramid#step1 |
 | 机械能守恒 / Conservation of mechanical energy | ../physics/mechanics/mechanical-energy/#step1 | mechanical-energy#step1 |
 | 活化能与阿伦尼乌斯 / Activation energy and the Arrhenius law | ../chemistry/reactions/activation-energy/#step2 | activation-energy#step2 |
+| 自行车的自稳 / Bicycle self-stability | ../engineering/machines/why-bicycles-stay-upright/#ch1 | why-bicycles-stay-upright |
 | 水泥水化：混凝土变硬靠反应，不靠晾干 / Cement hydration: concrete hardens by reaction, not by drying | ../engineering/materials/why-concrete-hardens/#ch3 | why-concrete-hardens |
 | 锥形轮对与自动导向 / Coned wheelsets and self-steering | ../engineering/rail/how-trains-stay-on-track/#ch2 | how-trains-stay-on-track |
 | 排水量、吃水与载重线 / Displacement, draught and the load line | ../engineering/ships/why-ships-float/#ch2 | why-ships-float |
@@ -3021,9 +3022,11 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 稳心与稳心高 GM / Metacentre and metacentric height | ../engineering/ships/why-ships-float/#ch3 | why-ships-float |
 | 雷达方程和四次方定律 / The radar equation and the fourth-power law | ../signal/systems/how-radar-works/#ch2 | how-radar-works |
 | 火箭分级 / Rocket staging | ../engineering/flight/how-rockets-reach-orbit/#ch4 | how-rockets-reach-orbit |
+| 拖曳距与前叉倾角 / Steering trail and fork angle | ../engineering/machines/why-bicycles-stay-upright/#ch3 | why-bicycles-stay-upright |
 | 曳引轮与绞盘公式：绳子为什么不打滑 / The traction sheave and the capstan equation | ../engineering/machines/how-elevators-work/#ch3 | how-elevators-work |
 | 水灰比：多出来的水变成孔 / The water–cement ratio: spare water turns into pores | ../engineering/materials/why-concrete-hardens/#ch4 | why-concrete-hardens |
 | 混凝土养护：为什么要浇水 / Curing concrete: why it is kept wet | ../engineering/materials/why-concrete-hardens/#ch5 | why-concrete-hardens |
+| 反向转向：右转先向左 / Countersteering | ../engineering/machines/why-bicycles-stay-upright/#ch4 | why-bicycles-stay-upright |
 | 欧拉屈曲：细长的杆是被压弯的 / Euler buckling: slender struts bend before they crush | ../engineering/structures/why-bridges-stand/#ch3 | why-bridges-stand |
 | 脱轨与纳达尔界线 / Derailment and Nadal's limit | ../engineering/rail/how-trains-stay-on-track/#ch6 | how-trains-stay-on-track |
 | 重力转弯与上升损失 / Gravity turn and ascent losses | ../engineering/flight/how-rockets-reach-orbit/#ch5 | how-rockets-reach-orbit |
@@ -3034,6 +3037,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 软弱层：变形挤到一层，整层塌掉 / The soft storey: when all the sway gathers in one floor | ../engineering/structures/how-buildings-survive-earthquakes/#ch5 | how-buildings-survive-earthquakes |
 | 迎角与失速 / Angle of attack and stall | ../engineering/flight/why-planes-fly/#ch4 | why-planes-fly |
 | 拱、悬索与斜拉：只受压或只受拉的形状 / Arches, cables and cable-stays: shapes in pure compression or pure tension | ../engineering/structures/why-bridges-stand/#ch4 | why-bridges-stand |
+| 自行车变速 / Bicycle gears | ../engineering/machines/why-bicycles-stay-upright/#ch7 | why-bicycles-stay-upright |
 | 无缝线路 / Continuous welded rail | ../engineering/rail/how-trains-stay-on-track/#ch7 | how-trains-stay-on-track |
 | 自由液面效应 / Free surface effect | ../engineering/ships/why-ships-float/#ch6 | why-ships-float |
 | 电梯能有多高：绳子先要吊住自己 / How tall can an elevator be? A rope must hold itself first | ../engineering/machines/how-elevators-work/#ch8 | how-elevators-work |
@@ -3045,6 +3049,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 冷却收缩与翘边 / Cooling shrinkage and warping | ../engineering/making/why-3d-prints-fail/#ch4 | why-3d-prints-fail |
 | 基础隔震：把楼放在软支座上 / Base isolation: a building on soft bearings | ../engineering/structures/how-buildings-survive-earthquakes/#ch8 | how-buildings-survive-earthquakes |
 | 碳化与钢筋锈蚀：锈把混凝土胀裂 / Carbonation and rusting steel: how rust splits concrete | ../engineering/materials/why-concrete-hardens/#ch8 | why-concrete-hardens |
+| 骑车的功率分配 / Where cycling power goes | ../engineering/machines/why-bicycles-stay-upright/#ch8 | why-bicycles-stay-upright |
 | 电梯调度：为什么等电梯总要这么久 / Elevator dispatching: why the wait is so long | ../engineering/machines/how-elevators-work/#ch9 | how-elevators-work |
 | 诱导阻力、翼尖涡与展弦比 / Induced drag, wingtip vortices and aspect ratio | ../engineering/flight/why-planes-fly/#ch6 | why-planes-fly |
 | 熔化流量上限 / Melt flow limit | ../engineering/making/why-3d-prints-fail/#ch7 | why-3d-prints-fail |
@@ -3053,6 +3058,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 自重与跨度极限：平方立方用在桥上 / Self-weight and the limit on span: the square–cube law applied to bridges | ../engineering/structures/why-bridges-stand/#ch5 | why-bridges-stand |
 | 道砟与无砟轨道 / Track ballast and slab track | ../engineering/rail/how-trains-stay-on-track/#ch8 | how-trains-stay-on-track |
 | 水密隔舱 / Watertight compartments | ../engineering/ships/why-ships-float/#ch7 | why-ships-float |
+| 前刹与翻车 / Front brake and pitchover | ../engineering/machines/why-bicycles-stay-upright/#ch9 | why-bicycles-stay-upright |
 | 火箭回收的经济账 / The economics of reusable rockets | ../engineering/flight/how-rockets-reach-orbit/#ch9 | how-rockets-reach-orbit |
 | 布雷盖航程公式 / The Breguet range equation | ../engineering/flight/why-planes-fly/#ch9 | why-planes-fly |
 | 台北 101 的阻尼器：抗风很灵，抗震有限 / The Taipei 101 damper: strong against wind, limited in earthquakes | ../engineering/structures/how-buildings-survive-earthquakes/#ch9 | how-buildings-survive-earthquakes |
@@ -3064,6 +3070,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 古罗马混凝土与石灰块：能自己补裂缝吗 / Roman concrete and lime clasts: can it heal itself? | ../engineering/materials/why-concrete-hardens/#ch9 | why-concrete-hardens |
 | 桥的振动：阻尼、调谐质量阻尼器与负阻尼 / Bridge vibration: damping, tuned mass dampers and negative damping | ../engineering/structures/why-bridges-stand/#ch6 | why-bridges-stand |
 | 3D 打印的前沿 / Open questions in 3D printing | ../engineering/making/why-3d-prints-fail/#ch11 | why-3d-prints-fail |
+| 自行车的未解问题（2026） / Open questions about bicycles (2026) | ../engineering/machines/why-bicycles-stay-upright/#ch10 | why-bicycles-stay-upright |
 | 低碳水泥的前沿（2026 年 12 月） / The frontier of low-carbon cement (December 2026) | ../engineering/materials/why-concrete-hardens/#ch10 | why-concrete-hardens |
 | 抗震的前沿（2026 年 12 月）：震后马上能用的楼 / The frontier of earthquake engineering (December 2026): usable right after | ../engineering/structures/how-buildings-survive-earthquakes/#ch10 | how-buildings-survive-earthquakes |
 | 未来的飞机（2026） / The future of aircraft (2026) | ../engineering/flight/why-planes-fly/#ch10 | why-planes-fly |
@@ -4974,7 +4981,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-448 个页面拥有 2204 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+449 个页面拥有 2211 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -8762,6 +8769,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 电梯能有多高：绳子先要吊住自己 / How tall can an elevator be? A rope must hold itself first | `engineering/machines/how-elevators-work/#ch8` |
 | 电梯调度：为什么等电梯总要这么久 / Elevator dispatching: why the wait is so long | `engineering/machines/how-elevators-work/#ch9` |
 | 电梯的前沿（2026 年 12 月）：超高层与无绳电梯 / The elevator frontier (December 2026): supertall and ropeless | `engineering/machines/how-elevators-work/#ch10` |
+
+### 自行车为什么骑起来不会倒：平衡、转弯、变速和刹车 / How Do Bicycles Stay Upright, and How Do Gears Work?
+
+`engineering/machines/why-bicycles-stay-upright/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 自行车的自稳 / Bicycle self-stability | `engineering/machines/why-bicycles-stay-upright/#ch1` |
+| 拖曳距与前叉倾角 / Steering trail and fork angle | `engineering/machines/why-bicycles-stay-upright/#ch3` |
+| 反向转向：右转先向左 / Countersteering | `engineering/machines/why-bicycles-stay-upright/#ch4` |
+| 自行车变速 / Bicycle gears | `engineering/machines/why-bicycles-stay-upright/#ch7` |
+| 骑车的功率分配 / Where cycling power goes | `engineering/machines/why-bicycles-stay-upright/#ch8` |
+| 前刹与翻车 / Front brake and pitchover | `engineering/machines/why-bicycles-stay-upright/#ch9` |
+| 自行车的未解问题（2026） / Open questions about bicycles (2026) | `engineering/machines/why-bicycles-stay-upright/#ch10` |
 
 ### 3D 打印是怎么打出来的，又为什么会失败 / How 3D Printing Works, and Why Prints Fail
 

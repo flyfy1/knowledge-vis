@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3709 linked page pairs · 2341 covered by an atlas edge · 14 with no concept on one side · **1354 to do**.
+3725 linked page pairs · 2354 covered by an atlas edge · 14 with no concept on one side · **1357 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -1586,6 +1586,10 @@ anchor; a link to the page top has no anchor).
 ## 囚徒困境与演化博弈 · 合作怎样活下来 / The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
 
 - `prisoners-dilemma#step5` → `logistic-growth#step2`: ? → logistic-growth
+
+## 抛体与圆周 · 一直在掉，但总掉不到地上 / Projectiles & Circular Motion · Always Falling, Never Landing → 自行车为什么骑起来不会倒：平衡、转弯、变速和刹车 / How Do Bicycles Stay Upright, and How Do Gears Work?
+
+- `projectile-circular#step3` → `why-bicycles-stay-upright#ch4`: ? → countersteering
 
 ## 抛体与圆周 · 一直在掉，但总掉不到地上 / Projectiles & Circular Motion · Always Falling, Never Landing → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
 
@@ -3586,6 +3590,14 @@ anchor; a link to the page top has no anchor).
 ## 电梯会突然坠落吗？ / Can an Elevator Fall? → 牛顿运动定律 · F = ma 是调出来的 / Newton’s Laws of Motion · F = ma, Tuned by Hand
 
 - `how-elevators-work#ch6` → `newton-laws#step5`
+
+## 自行车为什么骑起来不会倒：平衡、转弯、变速和刹车 / How Do Bicycles Stay Upright, and How Do Gears Work? → 抛体与圆周 · 一直在掉，但总掉不到地上 / Projectiles & Circular Motion · Always Falling, Never Landing
+
+- `why-bicycles-stay-upright#ch4` → `projectile-circular#step3`: countersteering → ?
+
+## 自行车为什么骑起来不会倒：平衡、转弯、变速和刹车 / How Do Bicycles Stay Upright, and How Do Gears Work? → 火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮 / How Do Trains Stay on the Track? Wheels, Curves, Rails and Maglev
+
+- `why-bicycles-stay-upright#ch5` → `how-trains-stay-on-track#ch5`: ? → hunting-oscillation
 
 ## 3D 打印是怎么打出来的，又为什么会失败 / How 3D Printing Works, and Why Prints Fail → 气体压强的微观图景 · 撞墙的账本 / The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits
 

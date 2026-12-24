@@ -115,7 +115,7 @@ s2qFree: Back to default \[[2.2,0.6],[0.6,1.0]]
 s2spiralBtn: Watch the iteration spiral
 :::
 
-How to read a negative λ: λ = −1 does not mean “shrunk by −1×”; it means flip the direction, then scale by |λ|. You already dragged one in Step 1’s third preset. Complex λ is not broken math either: it honestly reports a rotation hiding inside the transformation — bridges, AC circuits and quantum mechanics are full of complex eigenvalues. {#s2hint .hint}
+How to read a negative λ: λ = −1 does not mean “shrunk by −1×”; it means flip the direction, then scale by |λ|. You already dragged one in Step 1’s third preset. Complex λ is not broken math either: it honestly reports a rotation hiding inside the transformation — bridges, AC circuits and quantum mechanics are full of complex eigenvalues. The speeds at which a bicycle balances itself are also read off the signs of eigenvalues; see [[why-bicycles-stay-upright#ch5|How Do Bicycles Stay Upright?, chapter 5]]. {#s2hint .hint}
 
 ::: strings
 bdL1: λ₁ = <b class="l1">{v}</b>

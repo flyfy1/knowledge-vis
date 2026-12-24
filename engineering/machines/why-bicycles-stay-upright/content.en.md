@@ -112,7 +112,7 @@ toc: Is it the gyroscopic effect?
 
 Not only that. On an ordinary bicycle the spinning wheels do help. But people have built one with no gyroscopic effect that still balances itself, so the effect is useful, not necessary. {.law}
 
-Hold a fast-spinning wheel by its axle and try to tilt it, and it twists in a different direction. That is the gyroscopic effect. On a bicycle falling to the right, it makes the spinning front wheel turn right, which is just what Chapter 1 called for. Why a spinning thing behaves like this is the subject of the essay on why spinning tops stay up. Here the question is only how much it matters to a bicycle.
+Hold a fast-spinning wheel by its axle and try to tilt it, and it twists in a different direction. That is the gyroscopic effect. On a bicycle falling to the right, it makes the spinning front wheel turn right, which is just what Chapter 1 called for. Why a spinning thing behaves like this is explained in [[why-things-keep-spinning#ch6|why a spinning top does not fall over]]. Here the question is only how much it matters to a bicycle.
 
 The direct way to find out is to take it away. In a model you can: let the wheels roll as usual, but give their spin no effect.
 
@@ -282,7 +282,7 @@ ok: self-stable
 slow: falls slowly
 :::
 
-Numbers show the difference. At 7 km/h, a small error on the benchmark bicycle doubles about every {=ch5.d2} seconds, not far from human reaction time. At 29 km/h it cannot balance itself either, but the error takes {=ch5.d8} seconds to double. So “go faster and it gets steadier” is right for a rider, but not because a bicycle balances itself better the faster it goes.
+Numbers show the difference. At 7 km/h, a small error on the benchmark bicycle doubles about every {=ch5.d2} seconds, not far from human reaction time. At 29 km/h it cannot balance itself either, but the error takes {=ch5.d8} seconds to double. So “go faster and it gets steadier” is right for a rider, but not because a bicycle balances itself better the faster it goes. Trains are the other way round: at low speed a wobble dies out, and [[how-trains-stay-on-track#ch5|above a certain speed it grows]].
 
 Oddly, what makes the bicycle slowly fall over at high speed is the gyroscopic effect. The 2011 paper points out that real bicycles lose their self-stability at high speed because of the terms that come from the spinning wheels. The effect that helps at low speed gets in the way of the front wheel’s turn at high speed.
 

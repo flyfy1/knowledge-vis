@@ -503,7 +503,7 @@ So neither effect is **necessary**. Read on, though, before you retell it:
 
 What is still open: the paper gives no simple rule for which bicycles steer themselves. The authors can calculate it for any one design, and they found conditions that every such bicycle must meet, but no short “it is stable because…”. They call the general statement, that a stable bicycle must turn towards a fall, not yet proved. And how people really balance a bicycle is, in their words, an open question. That was the state in 2011. In 2018 Oleg Kirillov worked out exact conditions for a simplified bicycle with two point masses, but not for bicycles in general. I have not found a source that settles the matter.
 
-“Stays up” here means without a rider. With a rider, balance is mostly steering by hand, and it works on bicycles that could never stay up alone. For a machine that learns to balance a stick, see [[inverted-pendulum]]. {.take}
+“Stays up” here means without a rider. With a rider, balance is mostly steering by hand, and it works on bicycles that could never stay up alone. For a machine that learns to balance a stick, see [[inverted-pendulum]]. For how a bicycle balances itself, see [[why-bicycles-stay-upright#ch1|How Do Bicycles Stay Upright?, chapter 1]]. {.take}
 
 ## Is the Earth’s spin slowing down? {#ch10}
 

@@ -3,9 +3,19 @@
  "page": "why-bicycles-stay-upright",
  "refs": [
   {
+   "from": "ch2.p1",
+   "to": "why-things-keep-spinning",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch4.p2",
    "to": "projectile-circular",
    "anchor": "step3"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "how-trains-stay-on-track",
+   "anchor": "ch5"
   },
   {
    "from": "ch5.p4",
@@ -38,14 +48,72 @@
    "anchor": "step1"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "eigenvectors",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-fluids-flow",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "lever-pulley",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "projectile-circular",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-things-keep-spinning",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "inverted-pendulum",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-an-engine-moves-a-car",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
-  "inverted-pendulum",
-  "eigenvectors",
-  "projectile-circular",
-  "lever-pulley",
-  "how-an-engine-moves-a-car",
-  "how-fluids-flow",
   "mechanical-energy"
  ],
  "bindings": [

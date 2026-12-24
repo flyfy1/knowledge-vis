@@ -92,7 +92,7 @@ s2ledgerIn: Work in Win = F × s
 s2ledgerOut: Work out Wout = G × h
 :::
 
-Conclusion: **saving force always costs distance — save N× the force and your hand travels N× as far; Win = Wout, the work ledger never runs a deficit.** Why it must balance: for one shared angle, arc length = arm × angle, so the arc ratio is the arm ratio — exactly the inverse of the force ratio. It is geometry, not approximation. Conditions: the ideal ledger (no friction, no bar weight). {#s2hint .hint}
+Conclusion: **saving force always costs distance — save N× the force and your hand travels N× as far; Win = Wout, the work ledger never runs a deficit.** Why it must balance: for one shared angle, arc length = arm × angle, so the arc ratio is the arm ratio — exactly the inverse of the force ratio. It is geometry, not approximation. Conditions: the ideal ledger (no friction, no bar weight). Bicycle gears follow the same rule; see [[why-bicycles-stay-upright#ch7|How Do Bicycles Stay Upright?, chapter 7]]. {#s2hint .hint}
 
 ::: strings
 s2replay: Pry again

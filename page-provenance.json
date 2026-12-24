@@ -6353,6 +6353,21 @@
       "path": "language/change/how-many-languages-are-there/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-bicycles-stay-upright": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-bicycles-stay-upright-20261224",
+      "kind": "original",
+      "sourceRevision": "7111c131c95fa971ed21c0a69c5c07188f5a05d9",
+      "previousSourceRevision": "7111c131c95fa971ed21c0a69c5c07188f5a05d9",
+      "scope": {
+        "zh": "整篇长文从零编写：没人骑的自行车为什么也能自己走一段？；自行车不倒，是陀螺效应吗？；自行车的前叉为什么是斜的？；往右拐，为什么要先往左一点？；骑多快才稳？；骑车的人在做什么？；自行车变速是怎么省力的？；骑车时，力气都花在哪里了？；刹前轮会翻过去吗？；前沿：还没解决的问题（2026 年 12 月）；学骑车时，这些知识有用吗？",
+        "en": "Whole essay written from scratch: Why can a bicycle with no rider keep going?; Do bikes stay up because of the gyroscopic effect?; Why is a bicycle’s front fork tilted?; What is countersteering, and why steer left to turn right?; How fast does a bicycle have to go to stay upright?; How do people balance on a bicycle?; How do bike gears work?; Where does your energy go when cycling?; Will the front brake flip you over?; What is still unknown about bicycles? (December 2026); Does knowing this help you learn to ride?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "engineering/machines/why-bicycles-stay-upright/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

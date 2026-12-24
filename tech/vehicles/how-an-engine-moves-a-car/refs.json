@@ -38,6 +38,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch4.limit",
+   "to": "why-bicycles-stay-upright",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch5.p2",
    "to": "magnetic-force",
    "anchor": "step0"
@@ -99,6 +104,15 @@
     {
      "from": "ch5",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-bicycles-stay-upright",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch4"
     }
    ]
   },

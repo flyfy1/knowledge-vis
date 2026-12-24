@@ -11,9 +11,23 @@
    "from": "s3e",
    "to": "how-trains-stay-on-track",
    "anchor": "ch4"
+  },
+  {
+   "from": "s3e",
+   "to": "why-bicycles-stay-upright",
+   "anchor": "ch4"
   }
  ],
  "backlinks": [
+  {
+   "from": "why-bicycles-stay-upright",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step3"
+    }
+   ]
+  },
   {
    "from": "how-trains-stay-on-track",
    "links": [

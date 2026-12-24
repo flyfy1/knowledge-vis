@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2207,
-    "edges": 3791,
+    "nodes": 2214,
+    "edges": 3801,
     "trails": 14,
     "questions": 124,
-    "fragments": 419
+    "fragments": 420
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -23643,6 +23643,82 @@
       ]
     },
     {
+      "concept": "bicycle-self-stability",
+      "page": "inverted-pendulum",
+      "taughtBy": [
+        "feedback"
+      ]
+    },
+    {
+      "concept": "bicycle-self-stability",
+      "page": "eigenvectors",
+      "taughtBy": [
+        "eigen",
+        "vectors"
+      ]
+    },
+    {
+      "concept": "countersteering",
+      "page": "projectile-circular",
+      "taughtBy": [
+        "projectile-circular"
+      ]
+    },
+    {
+      "concept": "bicycle-gear-development",
+      "page": "lever-pulley",
+      "taughtBy": [
+        "lever-pulley"
+      ]
+    },
+    {
+      "concept": "bicycle-gear-development",
+      "page": "how-an-engine-moves-a-car",
+      "taughtBy": [
+        "otto-cycle-compression-ratio",
+        "gearbox-torque-wheel-force",
+        "motor-torque-speed-curve",
+        "car-energy-ledger",
+        "regenerative-braking",
+        "well-to-wheel-emissions",
+        "car-powertrain-frontier-2026"
+      ]
+    },
+    {
+      "concept": "cycling-power-balance",
+      "page": "how-fluids-flow",
+      "taughtBy": [
+        "viscosity-shear-stress",
+        "bernoulli-principle",
+        "hagen-poiseuille-law",
+        "reynolds-number",
+        "vortex-shedding",
+        "boundary-layer-drag",
+        "turbulence-navier-stokes-frontier"
+      ]
+    },
+    {
+      "concept": "cycling-power-balance",
+      "page": "mechanical-energy",
+      "taughtBy": [
+        "mechanical-energy"
+      ]
+    },
+    {
+      "concept": "bicycle-pitchover",
+      "page": "mechanical-energy",
+      "taughtBy": [
+        "mechanical-energy"
+      ]
+    },
+    {
+      "concept": "bicycle-frontier",
+      "page": "inverted-pendulum",
+      "taughtBy": [
+        "feedback"
+      ]
+    },
+    {
       "concept": "static-equilibrium-truss",
       "page": "newton-laws",
       "taughtBy": [
@@ -29337,22 +29413,22 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4566179,
+  "sizeBytes": 4576228,
   "questionsBytes": 173006,
-  "combinedBytes": 4739185,
-  "indexBytes": 86750,
+  "combinedBytes": 4749234,
+  "indexBytes": 86975,
   "chunkBytes": {
     "math.nodes": 76353,
-    "math.edges": 228592,
+    "math.edges": 228977,
     "math.questions": 36438,
     "waves.nodes": 126101,
-    "waves.edges": 230446,
+    "waves.edges": 231549,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
     "circuits.edges": 96513,
     "circuits.questions": 12351,
-    "systems.nodes": 77869,
-    "systems.edges": 170018,
+    "systems.nodes": 82669,
+    "systems.edges": 173701,
     "systems.questions": 21577,
     "measurement.nodes": 77307,
     "measurement.edges": 283782,
@@ -29373,13 +29449,13 @@
     "society.edges": 615581,
     "society.questions": 3743,
     "tech.nodes": 90041,
-    "tech.edges": 148370,
+    "tech.edges": 148730,
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3345,
     "titles.zh.waves": 5132,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 3668,
+    "titles.zh.systems": 3832,
     "titles.zh.measurement": 3822,
     "titles.zh.matter": 4923,
     "titles.zh.life": 10109,
@@ -29390,7 +29466,7 @@
     "titles.en.math": 3935,
     "titles.en.waves": 6156,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 4416,
+    "titles.en.systems": 4587,
     "titles.en.measurement": 4379,
     "titles.en.matter": 5955,
     "titles.en.life": 12210,
@@ -29403,7 +29479,7 @@
     "titles.zh.math": 3345,
     "titles.zh.waves": 5132,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 3668,
+    "titles.zh.systems": 3832,
     "titles.zh.measurement": 3822,
     "titles.zh.matter": 4923,
     "titles.zh.life": 10109,
@@ -29414,7 +29490,7 @@
     "titles.en.math": 3935,
     "titles.en.waves": 6156,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 4416,
+    "titles.en.systems": 4587,
     "titles.en.measurement": 4379,
     "titles.en.matter": 5955,
     "titles.en.life": 12210,
@@ -29427,5 +29503,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 114205
+  "upfrontBytes": 114430
 }

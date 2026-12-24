@@ -2085,6 +2085,15 @@ chapters.push(
   ['最古老的语言', 'oldest language in the world', LANGCOUNT + '#ch7'],
   ['每两周消失一种语言', 'a language dies every two weeks', LANGCOUNT + '#ch8'],
 );
+// why-bicycles-stay-upright (2026-12-24, engineering/machines).
+const BIKE = 'engineering/machines/why-bicycles-stay-upright/';
+chapters.push(
+  ['自行车前叉为什么是斜的', 'why is a bicycle fork angled', BIKE + '#ch3'],
+  ['反向转向', 'countersteering', BIKE + '#ch4'],
+  ['自行车变速原理', 'how do bike gears work', BIKE + '#ch7'],
+  ['骑车风阻', 'cycling power', BIKE + '#ch8'],
+  ['刹前轮会翻车吗', 'will front brake flip bike', BIKE + '#ch9'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2436,6 +2445,11 @@ for (const q of ['电梯会掉下来吗', 'can an elevator fall']) {
 for (const q of ['世界上有多少种语言', 'how many languages are there in the world']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === LANGCOUNT, `"${q}" opens the page ${LANGCOUNT} itself (got ${hit && hit.href})`);
+}
+// why-bicycles-stay-upright: the question of the whole page opens the page itself.
+for (const q of ['自行车为什么不会倒', 'how do bicycles stay upright']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === BIKE, `"${q}" opens the page ${BIKE} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

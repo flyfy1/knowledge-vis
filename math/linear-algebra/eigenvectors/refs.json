@@ -3,6 +3,11 @@
  "page": "eigenvectors",
  "refs": [
   {
+   "from": "s2hint",
+   "to": "why-bicycles-stay-upright",
+   "anchor": "ch5"
+  },
+  {
    "from": "s5e",
    "to": "what-tests-measure",
    "anchor": "ch4"
@@ -72,6 +77,15 @@
     {
      "from": "ch12",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-bicycles-stay-upright",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step2"
     }
    ]
   },
