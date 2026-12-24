@@ -175,7 +175,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-statistical-inference-20261224",
       "kind": "original",
-      "sourceRevision": "d468c1296e07c5e94cd45bd9f46d87cb1e8c2972",
+      "sourceRevision": "3b6823f00facecc9e07cb9c8d2796935cde7326b",
       "scope": {
         "zh": "一批瓶子、抽样分布、z 分数、p 值（含零假设世界的 4000 批模拟）、置信区间的 50 行覆盖率、显著≠重要六个实验及其模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；开头的直接回答与对照表、σ = 6、n = 16、x̄ = 497 的算例、问答由 claude-opus-5-6 新写",
         "en": "The six labs on one batch of bottles, the sampling distribution, the z-score, the p-value against 4000 simulated null batches, the coverage of 50 confidence intervals and significance versus size, with their models, written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 they replace the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct answer with its comparison table, the worked example at σ = 6, n = 16, x̄ = 497, and the questions are new, by claude-opus-5-6"
