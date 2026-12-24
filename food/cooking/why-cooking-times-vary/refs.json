@@ -131,6 +131,15 @@
    ]
   },
   {
+   "from": "how-cheese-is-made",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "why-oil-and-water-dont-mix",
    "links": [
     {

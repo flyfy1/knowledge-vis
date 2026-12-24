@@ -6473,6 +6473,21 @@
       "path": "food/cooking/why-onions-make-you-cry/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-cheese-is-made": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-cheese-is-made-20261224",
+      "kind": "original",
+      "sourceRevision": "0241e4df86b8633e46fd109fd337518c4d4177c3",
+      "previousSourceRevision": "0241e4df86b8633e46fd109fd337518c4d4177c3",
+      "scope": {
+        "zh": "整篇长文从零编写：牛奶里有什么？；牛奶怎么凝住：酸和凝乳酶；酸奶、奶豆腐和奶酪差在哪里？；十斤奶能做多少奶酪？；奶酪为什么会拉丝？；为什么有的奶酪怎么煎都不化？；瑞士奶酪为什么有洞？；放几个月，味道从哪里来？；蓝纹、白皮和洗皮：谁住在上面？；不用牛也能做奶酪吗？（2026 年 12 月）；看一块奶酪，猜它会不会化",
+        "en": "Whole essay written from scratch: What is in milk?; How does milk set? Acid and rennet; What separates yogurt, paneer and other cheeses?; How much cheese does milk make?; Why does cheese melt and stretch?; Why doesn't paneer melt?; Why does Swiss cheese have holes?; Where does the flavour of aged cheese come from?; Blue, white and washed rinds: who lives there?; Can cheese be made without cows? (December 2026); Look at a cheese and guess whether it will melt"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "food/cooking/how-cheese-is-made/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

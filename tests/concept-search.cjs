@@ -2164,6 +2164,16 @@ chapters.push(
   ['苹果怎么不变黄', 'how to keep apples from turning brown', ONION + '#ch8'],
   ['不流泪的洋葱', 'tearless onion', ONION + '#ch10'],
 );
+// how-cheese-is-made (2026-12-24, food/cooking).
+const CHEESE = 'food/cooking/how-cheese-is-made/';
+chapters.push(
+  ['酪蛋白胶束', 'what is casein', CHEESE + '#ch1'],
+  ['凝乳酶', 'what is rennet', CHEESE + '#ch2'],
+  ['奶酪出品率', 'how much milk to make cheese', CHEESE + '#ch4'],
+  ['马苏里拉为什么会拉丝', 'why does mozzarella stretch', CHEESE + '#ch5'],
+  ['奶酪为什么有洞', 'why does cheese have holes', CHEESE + '#ch7'],
+  ['植物奶酪为什么不拉丝', 'animal-free cheese', CHEESE + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2555,6 +2565,11 @@ for (const q of ['爆米花为什么会爆', 'why does popcorn pop', 'how does p
 for (const q of ['切洋葱为什么会流泪', 'why do onions make you cry']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === ONION, `"${q}" opens the page ${ONION} itself (got ${hit && hit.href})`);
+}
+// how-cheese-is-made: the question of the whole page opens the page itself.
+for (const q of ['奶酪是怎么做的', 'how is cheese made']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === CHEESE, `"${q}" opens the page ${CHEESE} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

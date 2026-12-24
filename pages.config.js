@@ -476,6 +476,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-paint-colours-mix",
   "why-popcorn-pops",
   "why-onions-make-you-cry",
+  "how-cheese-is-made",
   "scarcity-moves"
 ];
 
@@ -3119,6 +3120,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "面团为什么会发起来，又为什么有时发不起来？从面筋、含水量、酵母和温度讲到老面、进炉膨胀、蒸和烤的差别，最后给出一套查失败原因的办法。", en: "Yeast makes gas and gluten holds it. How bread rises, why dough sometimes won't, what hydration and sourdough do, and how to find out why a loaf failed." },
     tags: [{ zh: "烘焙", en: "Baking" }, { zh: "食品科学", en: "Food Science" }, { zh: "面包", en: "Bread" }, { zh: "长文", en: "Long-form Essay" }],
     category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/how-bread-rises/", created: "2026-12-23"
+  },
+  {
+    slug: "how-cheese-is-made",
+    title: { zh: "奶酪是怎么做的，为什么有的会拉丝", en: "How Is Cheese Made, and Why Does It Melt?" },
+    desc: { zh: "奶酪是怎么做的：用酸或凝乳酶让牛奶凝住，再排掉乳清。为什么马苏里拉会拉丝，印度奶豆腐和哈罗米煎不化，瑞士奶酪的洞从哪里来，附可动手的模型。", en: "Cheese is milk set by acid or rennet and drained of its whey. Why mozzarella stretches, why paneer and halloumi won't melt, and where Swiss holes come from." },
+    tags: [{ zh: "食品科学", en: "Food Science" }, { zh: "奶酪", en: "Cheese" }, { zh: "蛋白质", en: "Proteins" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/how-cheese-is-made/", created: "2026-12-24"
   },
   {
     slug: "why-browning-tastes-good",

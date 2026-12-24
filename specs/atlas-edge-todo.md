@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3814 linked page pairs · 2401 covered by an atlas edge · 14 with no concept on one side · **1399 to do**.
+3822 linked page pairs · 2407 covered by an atlas edge · 14 with no concept on one side · **1401 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -3739,6 +3739,14 @@ anchor; a link to the page top has no anchor).
 ## 桥为什么不塌 / Why Bridges Stand → 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger
 
 - `why-bridges-stand#ch6` → `mechanical-energy`: structural-dynamics-damping → ?
+
+## 奶酪是怎么做的，为什么有的会拉丝 / How Is Cheese Made, and Why Does It Melt? → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
+
+- `how-cheese-is-made#ch1` → `why-oil-and-water-dont-mix#ch8`: casein-micelle → ?
+
+## 奶酪是怎么做的，为什么有的会拉丝 / How Is Cheese Made, and Why Does It Melt? → 为什么煎过烤过的更香 / Why Browned Food Tastes Better
+
+- `how-cheese-is-made#ch11` → `why-browning-tastes-good#ch1`: ? → maillard-vs-caramelisation
 
 ## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor
 

@@ -12,6 +12,7 @@ Particles & States · Temperature Is How Wildly They Move
 The pH scale
 Buffer solutions & buffer capacity
 Capsaicin and TRPV1: a false heat alarm
+Casein micelles: the hairy balls in milk
 The six crystal forms of cocoa butter
 Extraction yield and strength: the two numbers of a cup
 Reaction rates & collision theory
@@ -36,9 +37,11 @@ Koji: growing a batch of enzymes
 The onion's tear-making molecule
 What temperature does popcorn pop at
 Eggs and meat: the temperatures at which proteins set
+Rennet and acid: how milk sets
 The tingle of Sichuan pepper
 The 100 °C water wall: dry first, brown second
 pH and baking soda: freeing reactive amines
+How much milk makes a kilo of cheese
 Collagen into gelatin: why a braise takes hours
 Droplet spray from cutting: sharp knife, slow cut
 Droplet surface area and interfacial tension
@@ -53,6 +56,7 @@ How yeast makes dough rise
 The aroma window: why too much heat burns aroma
 Burn grows with the log of the dose
 Still cooking off the heat: carry-over and resting
+Why cheese melts and stretches: calcium and acidity
 Emulsifiers: the film around a drop
 The relay in brine: lactic bacteria then yeast
 How to cut onions without crying: which tips were tried
@@ -63,6 +67,7 @@ Sourdough: the balance of yeast and lactic bacteria
 Sugar bloom and the dew point: why to warm chocolate before unwrapping
 Why some kernels never pop
 Building tolerance to spicy food
+Why Swiss cheese has holes
 Why water makes chocolate seize
 Why mayonnaise splits, and how to fix it
 Microplastics: how they are measured and whether they do harm
@@ -78,6 +83,7 @@ Vitamin C buys time; acid and salt slow the enzyme
 The frontier of browning science: asparaginase, PEF and vision control
 Caffeine: how much is in a cup and how long it stays
 Century egg: alkali soaking into an egg
+Cheese without cows, and open questions
 Chocolate without tempering: the frontier
 The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers
 Open questions about popcorn
