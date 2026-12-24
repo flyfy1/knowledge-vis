@@ -115,7 +115,7 @@ function draw0() {
   for (let k = 0; k <= Math.floor(tt + 1e-9); k++) { const X = tr.x(M.distanceAt(M.constant(v), k)); ctx.beginPath(); ctx.moveTo(X, Y - 16); ctx.lineTo(X, Y - 6); ctx.stroke(); }
   ctx.restore();
   dot(ctx, tr.x(M.distanceAt(M.constant(v), tt)), Y, 7, C.cyan);
-  $('r0').textContent = t('s0readout', { v, t: fmt(tt), s: fmt(M.distanceAt(M.constant(v), tt)) });
+  $('r0').textContent = t(tt < 0.05 ? 's0start' : 's0readout', { v, t: fmt(tt), s: fmt(M.distanceAt(M.constant(v), tt)) });
 }
 
 /* ---------- step 1: two runners, track + x–t graph on one clock ---------- */

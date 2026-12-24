@@ -133,6 +133,7 @@ timeT: "Time so far t (s)"
 What to try: drag only the time slider and watch the dot move on, leaving one more mark each second, always the same gap apart. Then drag only the speed and watch every gap widen or shrink together. {#s0hint .hint i18n=text}
 
 ::: strings
+s0start: "Not started yet: only the mark at 0. Each second will add a mark {v} m further on."
 s0readout: "{v} m/s for {t} s: distance = {v} m/s × {t} s = {s} m. Every pair of neighbouring marks is {v} m apart — the same distance each second, which is what “uniform” means."
 :::
 
