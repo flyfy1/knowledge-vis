@@ -1,0 +1,111 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-children-learn-to-count",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "place-value",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "how-children-learn-to-talk",
+   "anchor": null
+  },
+  {
+   "from": "ch3.p4",
+   "to": "binomial-normal",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch3.p4",
+   "to": "signal-detection",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch3.p6",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "how-children-learn-to-talk",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "probability-distribution",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "bayes-updating",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "why-children-draw-that-way",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "place-value",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch7.p1",
+   "to": "memory-attention",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "discipline-that-works",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "place-value",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch9.p5",
+   "to": "exponents-logarithms",
+   "anchor": null
+  },
+  {
+   "from": "ch11.p2",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "memory-attention",
+  "signal-detection",
+  "binomial-normal",
+  "how-children-learn-to-talk",
+  "bayes-updating",
+  "why-children-draw-that-way",
+  "place-value",
+  "discipline-that-works"
+ ],
+ "bindings": [
+  "ch1.all",
+  "ch1.not",
+  "ch3.p816",
+  "ch3.p1632",
+  "ch3.p810",
+  "ch4.a1lo",
+  "ch4.a1hi",
+  "ch4.a5lo",
+  "ch4.a5hi",
+  "ch6.zh",
+  "ch6.en",
+  "ch6.loose",
+  "ch8.all",
+  "ch8.on",
+  "ch8.swap",
+  "ch9.p78",
+  "ch9.p714"
+ ]
+}

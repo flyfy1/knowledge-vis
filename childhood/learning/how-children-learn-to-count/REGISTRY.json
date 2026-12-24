@@ -1,0 +1,76 @@
+{
+  "slug": "how-children-learn-to-count",
+  "path": "childhood/learning/how-children-learn-to-count/",
+  "category": "childhood",
+  "subtopic": "learning",
+  "stage": "senior",
+  "title": { "zh": "孩子是怎么学会数数的？", "en": "How Do Children Learn to Count?" },
+  "desc": {
+    "zh": "会背“一二三”为什么还拿不准三块积木？这篇讲孩子怎样学会数数：一眼认出三个以内，听懂“给我三个”，明白最后一个数就是总数，数手指有没有用，中文数词是不是更好学，以及哪些数数游戏真的有人试过。",
+    "en": "How do children learn to count? Why reciting to ten isn't counting, what \"give me three\" shows, whether finger counting helps, and which games were tested."
+  },
+  "tags": [
+    { "zh": "数感", "en": "Number Sense" },
+    { "zh": "发展心理学", "en": "Developmental Psychology" },
+    { "zh": "育儿", "en": "Parenting" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "subitizing",
+      "anchor": "#ch2",
+      "title": { "zh": "感数：不用数就看出有几个", "en": "Subitizing: seeing how many without counting" },
+      "desc": { "zh": "成年人四个以内每多一个只慢 50 到 80 毫秒，再多就要慢 250 到 350 毫秒；它是不是一套单独的本事还在争。", "en": "Up to about four, each extra item costs an adult 50 to 80 milliseconds; beyond that, 250 to 350. Whether it is a separate ability is disputed." },
+      "aliases": { "zh": ["感数", "一眼看出几个", "不数就知道有几个"], "en": ["subitising", "subitizing range", "seeing how many without counting"] },
+      "relatedPages": ["memory-attention"]
+    },
+    {
+      "id": "approximate-number-sense",
+      "anchor": "#ch3",
+      "title": { "zh": "近似数感：看比例，不看差几个", "en": "The approximate number system: ratios, not differences" },
+      "desc": { "zh": "不靠数词的“大概有多少”，按比例分辨；测出来的精确度随画点的方法变化，训练它没有可靠地提高算术。", "en": "A wordless sense of roughly how many that works by ratio; its measured precision depends on how the dots are drawn, and training it has not reliably improved arithmetic." },
+      "aliases": { "zh": ["近似数感", "数感训练", "婴儿有数感吗"], "en": ["approximate number system", "number sense", "can babies count", "number sense training"] },
+      "relatedPages": ["signal-detection", "binomial-normal"]
+    },
+    {
+      "id": "give-n-knower-levels",
+      "anchor": "#ch4",
+      "title": { "zh": "“给我几个”任务和部分掌握者", "en": "The give-a-number task and subset-knowers" },
+      "desc": { "zh": "孩子多半依次弄懂一、二、三的确切意思，各步的年龄很宽而且重叠；分类是研究用的粗格子，不是家庭测验。", "en": "Children mostly work out the exact meanings of one, two and three in turn, at widely overlapping ages; the groups are a coarse research grid, not a home test." },
+      "aliases": { "zh": ["给我几个任务", "部分掌握者"], "en": ["give-a-number task", "give-N task", "subset-knowers", "knower levels"] },
+      "relatedPages": ["how-children-learn-to-talk", "bayes-updating"]
+    },
+    {
+      "id": "cardinality-principle",
+      "anchor": "#ch5",
+      "title": { "zh": "基数原则：最后一个数就是总数", "en": "The cardinal principle: the last number is the total" },
+      "desc": { "zh": "数到最后的那个词说的是一共有几个；它是一下想通还是逐步凑齐，还在争论。", "en": "The last word of a count says how many there are; whether children grasp it in one leap or piece by piece is still argued over." },
+      "aliases": { "zh": ["基数原则", "最后一个数就是总数"], "en": ["cardinality principle", "cardinal principle", "cardinality in counting", "counting principles"] },
+      "relatedPages": ["why-children-draw-that-way"]
+    },
+    {
+      "id": "number-word-regularity",
+      "anchor": "#ch6",
+      "title": { "zh": "数词的规则性：十一和 eleven", "en": "Regular number words: ten-one and eleven" },
+      "desc": { "zh": "数到 99，中文只要 10 个词，英语要 27 个；规则的数词帮助往后背，别的数量任务上大多没有测出差别。", "en": "Counting to 99 takes 10 words in Chinese and 27 in English; regular words help reciting, with little difference found on other number tasks." },
+      "aliases": { "zh": ["中文数词", "中文数字好学吗", "中国孩子数学好和语言"], "en": ["Chinese number words", "number words in different languages", "why is eleven not oneteen"] },
+      "relatedPages": ["place-value"]
+    },
+    {
+      "id": "finger-counting",
+      "anchor": "#ch7",
+      "title": { "zh": "数手指：替脑子拿着数", "en": "Finger counting: holding numbers for the mind" },
+      "desc": { "zh": "一项 328 个孩子的实验里，原来不用手指的孩子练过以后，加法正确率从 37% 升到 77%；没有证据支持把它当坏习惯。", "en": "In an experiment with 328 children, those not using their fingers went from 37% to 77% correct on additions after being taught to; nothing here supports calling it a bad habit." },
+      "aliases": { "zh": ["数手指", "掰手指算数", "孩子算数数手指"], "en": ["finger counting", "counting on fingers", "should kids count on their fingers"] },
+      "relatedPages": ["memory-attention", "discipline-that-works"]
+    },
+    {
+      "id": "early-number-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "儿童数概念研究的前沿（2026）", "en": "The frontier of research on early number (2026)" },
+      "desc": { "zh": "各实验室开始合并数据，也在检查“给我几个”这把尺子；先说总数还是先数、“大概”怎样接上数词，仍没有一致答案。", "en": "Laboratories are pooling data and testing the give-a-number task itself; whether to say the total first, and how rough amounts become tied to words, remain open." },
+      "aliases": { "zh": ["儿童数概念研究前沿"], "en": ["early number research"] },
+      "relatedPages": []
+    }
+  ]
+}

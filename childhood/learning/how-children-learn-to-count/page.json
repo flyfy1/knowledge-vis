@@ -1,0 +1,26 @@
+{
+  "slug": "how-children-learn-to-count",
+  "kind": "essay",
+  "created": "2026-12-24",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224a",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成。出处在写作时打开核对，许多较早的论文只读到摘要，逐条记录在 BRIEF.md；模型数字由页面代码算出并有测试钉住。",
+    "en": "Written by Claude Code (claude-opus-5-6). Sources were opened while writing; many older papers were read only as abstracts, and BRIEF.md says which. Every model number comes from the page's own code and is pinned by tests."
+  },
+  "dynamicKeys": {
+    "ch1.say": ["ask", "left", "mid", "back", "skip", "twice", "luck", "words", "drop"],
+    "ch2.say": ["ready", "look", "hitSmall", "hitBig", "missSmall", "missBig"],
+    "ch3.say": ["easy", "mid", "hard"],
+    "ch4.lv": ["1", "2", "3", "4", "5"],
+    "ch4.say": ["start", "gave", "pile", "need", "show", "miss", "ages"],
+    "ch4.age": ["ym", "y"],
+    "ch6.cv": ["en", "zh"],
+    "ch6": ["d1", "d2", "d3", "d4", "d5", "d6", "d7", "d8", "d9", "d10", "d100"],
+    "ch6.say": ["same", "more"],
+    "ch8.cv": ["all", "once", "on"],
+    "ch8.say": ["zero", "on", "swap"]
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }]
+}
