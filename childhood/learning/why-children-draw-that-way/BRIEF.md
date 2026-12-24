@@ -169,6 +169,6 @@ Verified-By: Claude Code (claude-opus-5-6); independent review of facts, sources
 
 ## Status 2026-12-25 (popular science only)
 
-Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. The CDC milestone page is reported without our own advice. The child-protection passage stays: it is safety, in official words.
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. The CDC milestone page is reported without our own advice. The child-protection passage in ch8 stays, as dated and linked statements: NSPCC (updated 17 December 2026) and GOV.UK (both opened on 25 December 2026), the Law on the Protection of Minors, articles 11 and 20 (text on cac.gov.cn, opened), and Xinhua on the youth line 12355 (19 February 2024, opened). Our own orders are gone; both paragraphs are in "urgent". No national child-protection number was found in an official source, so 12345 is not named.
 
 Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.
