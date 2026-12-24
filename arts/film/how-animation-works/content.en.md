@@ -311,7 +311,7 @@ say.half: The tip is now exactly half a swing late, so it goes down while the ha
 say.stop: The handle has stopped, but the movement is still travelling down the tail. The last piece stops {d} pictures later. This is follow through.
 :::
 
-One full swing takes 40 pictures and goes 28 degrees each way; both are my choices. The model has no forces and no weight. The delay is simply put in by hand, which is why the tip stops so abruptly. A real soft thing would swing back and forth a few times, less each time. That is the damped vibration in [[resonance#step1|step 1 of "Resonance"]].
+One full swing takes 40 pictures and goes 28 degrees each way; both are my choices. The model has no forces and no weight. The delay is simply put in by hand, which is why the tip stops so abruptly. A real soft thing would swing back and forth a few times, less each time. That is the damped vibration in [[resonance#step1|the section on damping in "Resonance"]].
 
 Delay can also show weight. The heavier a part is, Lasseter says, the farther it drags behind and the longer it takes to settle. The difference between a thick ear and a thin one is a few pictures.
 
