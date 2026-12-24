@@ -438,7 +438,7 @@ Searle’s reasoning goes like this:
 
 His target is the claim that the right program is all it takes for a machine to have a mind. He did not say that machines cannot think. In the paper he asks himself whether a machine could think, and answers that obviously it could: we are such machines ourselves. What is missing, he held, is not a better program but the kind of physical process by which a brain produces understanding.
 
-The lab only lets you feel what the argument appeals to; it proves nothing. Its rule book has three rules and copes with these few slips. A rule book for talking about anything at all would be unimaginably large, and one of the replies in the next chapter starts from exactly that. {.take}
+The lab only lets you feel what the argument appeals to; it proves nothing. Its rule book has three rules and copes with these few slips. A rule book for talking about anything at all would be unimaginably large, and one of the replies in the next chapter starts from exactly that. Translation software has only ever seen pairs of sentences; for how it works out what words mean, see [[how-machine-translation-works#ch3|How Machine Translation Works, chapter 3]]. {.take}
 
 ## What are the replies to the Chinese room? {#ch9}
 

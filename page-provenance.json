@@ -6640,6 +6640,21 @@
       "path": "philosophy/ethics/is-pascals-wager-a-good-bet/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "what-the-turing-test-shows": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-the-turing-test-shows-20261224",
+      "kind": "original",
+      "sourceRevision": "2e711aa4387be4fc958c37a1f9e18574c389bf80",
+      "previousSourceRevision": "2e711aa4387be4fc958c37a1f9e18574c389bf80",
+      "scope": {
+        "zh": "整篇长文从零编写：图灵为什么用一个游戏代替“机器会思考吗”？；图灵测试怎么做？；AI 通过图灵测试了吗？；“通过”到底要多少分？；聊得久一点，就能认出来吗？；为什么六十年代的 ELIZA 也能骗到人？；能不能靠一本超大的答案书通过？；中文房间说的是什么？；对中文房间有哪些反驳？；截至 2026 年 12 月，还有哪些没定论？；和机器聊天时，问什么最有用？",
+        "en": "Whole essay written from scratch: Why did Turing replace “Can machines think?” with a game?; How does the Turing test work?; Has any AI passed the Turing test?; What score counts as passing the Turing test?; Would a longer conversation give the machine away?; Why could ELIZA fool people in the 1960s?; Could a giant answer book pass the Turing test?; What is the Chinese room argument?; What are the replies to the Chinese room?; What is still unsettled, as of December 2026?; How can you tell if you are talking to an AI?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "philosophy/mind/what-the-turing-test-shows/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

@@ -72,7 +72,7 @@ Why something so primitive? Because Turing was not after a useful machine but a 
 
 A side note: Turing called his device an "automatic machine" (a-machine); the name "Turing machine" was coined by Church in his review of the paper. The paper's date is given both as 1936 and 1937, because it appeared in two parts.
 
-The tape in Figure 1 is a metaphor, not a blueprint: nobody has ever built an infinite tape. The model deliberately leaves out everything irrelevant to whether something can be computed: speed, energy and how fast memory can be reached are not in it. It answers one question only: is there a finite, mechanical method for this task at all? {.take}
+The tape in Figure 1 is a metaphor, not a blueprint: nobody has ever built an infinite tape. The model deliberately leaves out everything irrelevant to whether something can be computed: speed, energy and how fast memory can be reached are not in it. It answers one question only: is there a finite, mechanical method for this task at all? Turing later asked how to tell whether a machine can think; see [[what-the-turing-test-shows#ch1|Has Any AI Passed the Turing Test?, chapter 1]]. {.take}
 
 ## Writing a few Turing machines {#ch2}
 

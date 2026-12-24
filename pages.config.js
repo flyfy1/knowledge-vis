@@ -488,6 +488,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-an-hour-has-sixty-minutes",
   "why-you-cannot-divide-by-zero",
   "is-pascals-wager-a-good-bet",
+  "what-the-turing-test-shows",
   "scarcity-moves"
 ];
 
@@ -3593,6 +3594,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "意识是什么，目前没有公认的答案。从难问题讲到全局工作空间和整合信息，看盲视、里贝特实验和对没有反应的病人的研究查明了什么，再看动物和人工智能该用什么标准判断。", en: "What is consciousness? Nobody has an agreed answer. Try the experiments, compare the main views fairly, and see how people judge patients, animals and AI." },
     tags: [{ zh: "心灵哲学", en: "Philosophy of Mind" }, { zh: "神经科学", en: "Neuroscience" }, { zh: "人工智能", en: "Artificial Intelligence" }, { zh: "长文", en: "Long-form Essay" }],
     category: "philosophy", subtopic: "mind", stage: "senior", status: "live", path: "philosophy/mind/what-consciousness-is/", created: "2026-12-23"
+  },
+  {
+    slug: "what-the-turing-test-shows",
+    title: { zh: "图灵测试是什么？AI 通过了吗？", en: "Has Any AI Passed the Turing Test, and What Would That Show?" },
+    desc: { zh: "图灵测试是什么，AI 通过了吗？看规则：2026 年两篇经同行评审的论文，结论正相反。这篇列出每次结果的时长、评判和对照，再讲 ELIZA、答案书和中文房间，附五个可以动手的实验。", en: "Has any AI passed the Turing test? Under some rules yes, under others no. Every result with its rules, then ELIZA, the Chinese room and five labs to try." },
+    tags: [{ zh: "图灵测试", en: "Turing Test" }, { zh: "中文房间", en: "Chinese Room" }, { zh: "ELIZA", en: "ELIZA" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "mind", stage: "senior", status: "live", path: "philosophy/mind/what-the-turing-test-shows/", created: "2026-12-24"
   },
   {
     slug: "are-we-living-in-a-simulation",

@@ -20,14 +20,14 @@
       "id": "imitation-game", "anchor": "#ch1",
       "title": { "zh": "模仿游戏：图灵 1950 年的提问方式", "en": "The imitation game: Turing's question of 1950" },
       "desc": { "zh": "先有男人扮女人的一局，再让机器顶替他，比较评判猜错的次数。", "en": "First a man poses as a woman, then a machine takes his place; compare how often the judge is wrong." },
-      "aliases": { "zh": ["图灵测试", "图灵测试是什么", "图灵测试的规则", "机器能思考吗"], "en": ["Turing test", "what is the Turing test", "can machines think", "Computing Machinery and Intelligence"] },
+      "aliases": { "zh": ["图灵测试", "图灵测试的规则", "机器能思考吗"], "en": ["Turing test", "can machines think", "Computing Machinery and Intelligence"] },
       "relatedPages": ["what-computers-cannot-compute", "what-consciousness-is"]
     },
     {
       "id": "pass-rate-against-chance", "anchor": "#ch4",
       "title": { "zh": "通过率要和什么比", "en": "What a pass rate is compared with" },
       "desc": { "zh": "30%、扔硬币、男人扮女人：三条及格线，局数少时差别看不出来。", "en": "30%, a coin toss, or a man posing as a woman: three marks, and few games hide a difference." },
-      "aliases": { "zh": ["图灵测试的及格线", "图灵测试30%", "AI通过图灵测试了吗"], "en": ["Turing test pass rate", "Turing test 30 percent", "has any AI passed the Turing test"] },
+      "aliases": { "zh": ["图灵测试的及格线", "图灵测试30%"], "en": ["Turing test pass rate", "Turing test 30 percent"] },
       "relatedPages": ["binomial-normal", "signal-detection"]
     },
     {
