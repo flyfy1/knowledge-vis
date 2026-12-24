@@ -88,6 +88,11 @@
    "anchor": "step5"
   },
   {
+   "from": "ch4.limit",
+   "to": "how-radar-works",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch5.p1",
    "to": "chaos-threebody",
    "anchor": "step3"
@@ -287,6 +292,15 @@
    "links": [
     {
      "from": "step8",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-radar-works",
+   "links": [
+    {
+     "from": "ch6",
      "to": "ch4"
     }
    ]

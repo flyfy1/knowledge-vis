@@ -111,10 +111,11 @@ const STRINGS = {
     "site.bl.12": "<a href=\"../why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../why-we-forget/#ch8\">该文第 8 章</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../why-we-forget/#ch10\">该文第 10 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.13": "<a href=\"../../decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：<a href=\"../../decision/why-we-choose-badly/#ch5\">该文第 5 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.14": "<a href=\"../../individual/what-tests-measure/\">智商测试和 MBTI 准吗：它们量的到底是什么</a>：<a href=\"../../individual/what-tests-measure/#ch2\">该文第 2 章</a> → <a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.15": "<a href=\"../../../society/law/how-courts-decide/\">法院怎么判案：疑罪从无，以及两大法系的区别</a>：<a href=\"../../../society/law/how-courts-decide/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.16": "<a href=\"../../../society/work/why-performance-ratings-go-wrong/\">绩效考核为什么常常不准：评分者、强制分布和彼得原理</a>：<a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.17": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.18": "<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/\">智能手表准吗：心率、血压、睡眠和卡路里是怎么测的</a>：<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch9\">该文第 9 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.15": "<a href=\"../../../signal/systems/how-radar-works/\">雷达原理：一声回波怎么说出距离、速度和雨量</a>：<a href=\"../../../signal/systems/how-radar-works/#ch3\">该文第 3 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.16": "<a href=\"../../../society/law/how-courts-decide/\">法院怎么判案：疑罪从无，以及两大法系的区别</a>：<a href=\"../../../society/law/how-courts-decide/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.17": "<a href=\"../../../society/work/why-performance-ratings-go-wrong/\">绩效考核为什么常常不准：评分者、强制分布和彼得原理</a>：<a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.18": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.19": "<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/\">智能手表准吗：心率、血压、睡眠和卡路里是怎么测的</a>：<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch9\">该文第 9 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     pageTitle: "Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”",
@@ -224,10 +225,11 @@ const STRINGS = {
     "site.bl.12": "<a href=\"../why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../why-we-forget/#ch8\">its chapter 8</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../why-we-forget/#ch10\">its chapter 10</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.13": "<a href=\"../../decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>: <a href=\"../../decision/why-we-choose-badly/#ch5\">its chapter 5</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.14": "<a href=\"../../individual/what-tests-measure/\">What Do IQ, Big Five and MBTI Tests Actually Measure?</a>: <a href=\"../../individual/what-tests-measure/#ch2\">its chapter 2</a> → <a href=\"#step5\">this page step 5</a>",
-    "site.bl.15": "<a href=\"../../../society/law/how-courts-decide/\">Beyond a Reasonable Doubt: How Courts Decide, and Common Law vs Civil Law</a>: <a href=\"../../../society/law/how-courts-decide/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.16": "<a href=\"../../../society/work/why-performance-ratings-go-wrong/\">Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle</a>: <a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.17": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.18": "<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/\">How Accurate Are Smartwatches? What They Measure and What They Guess</a>: <a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch9\">its chapter 9</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.15": "<a href=\"../../../signal/systems/how-radar-works/\">How Does Radar Work? Echoes, Range, Speed and Rain</a>: <a href=\"../../../signal/systems/how-radar-works/#ch3\">its chapter 3</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.16": "<a href=\"../../../society/law/how-courts-decide/\">Beyond a Reasonable Doubt: How Courts Decide, and Common Law vs Civil Law</a>: <a href=\"../../../society/law/how-courts-decide/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.17": "<a href=\"../../../society/work/why-performance-ratings-go-wrong/\">Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle</a>: <a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.18": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.19": "<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/\">How Accurate Are Smartwatches? What They Measure and What They Guess</a>: <a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch9\">its chapter 9</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 

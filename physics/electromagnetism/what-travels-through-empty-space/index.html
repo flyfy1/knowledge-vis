@@ -449,7 +449,7 @@
   </figure></div>
   <div class="wrap">
     <p data-i18n-html="ch9.p9">Wi-Fi 的路径损耗是 60 分贝，GPS 是 183，旅行者 1 号是 319。分贝是加法：旅行者比 Wi-Fi 多损失的 259 分贝，意思是功率差了 10 的近 26 次方倍。这个差距是怎么补回来的？两面大天线一共 122 分贝（3.7 米的 48，70 米的 74），冷却接收机降低噪声，再把速率从 Wi-Fi 的每秒几亿比特降到每秒 160 比特。到达地球的功率是 4.3 × 10⁻¹⁹ 瓦。GPS 的例子在<a href="../../../tech/devices/inside-a-phone/#gps">《一部手机里的十个道理》</a>里接着讲定位；信噪比怎样换成比特率，见<a href="../../../tech/devices/inside-a-phone/#radio">同一篇的“距离、噪声与香农”一章</a>。</p>
-    <p class="take" data-i18n-html="ch9.limit">模型的边界：弗里斯公式只管两个天线之间没有任何遮挡的自由空间。地面上的链路还有地面反射、绕射、多径和墙体损耗，实际损耗常常比自由空间大几十分贝，工程上用经验模型修正。四条链路里，天线效率、接收机噪声和日常距离是为模型选的典型值，不是某台设备的实测；GPS 和旅行者号的发射功率、天线和频率取自公开资料。手机怎样把比噪声还弱的 GPS 信号找出来，见<a href="../../../tech/networks/how-gps-finds-you/#ch3">《北斗和 GPS 的定位原理》第 3 章</a>。人类听外星信号听了多少，见<a href="../../../earth/astronomy/where-is-everybody/#ch6">《费米悖论：外星人在哪里》第 6 章</a>。</p>
+    <p class="take" data-i18n-html="ch9.limit">模型的边界：弗里斯公式只管两个天线之间没有任何遮挡的自由空间。地面上的链路还有地面反射、绕射、多径和墙体损耗，实际损耗常常比自由空间大几十分贝，工程上用经验模型修正。四条链路里，天线效率、接收机噪声和日常距离是为模型选的典型值，不是某台设备的实测；GPS 和旅行者号的发射功率、天线和频率取自公开资料。手机怎样把比噪声还弱的 GPS 信号找出来，见<a href="../../../tech/networks/how-gps-finds-you/#ch3">《北斗和 GPS 的定位原理》第 3 章</a>。人类听外星信号听了多少，见<a href="../../../earth/astronomy/where-is-everybody/#ch6">《费米悖论：外星人在哪里》第 6 章</a>。信号还要原路弹回来的时候，弱得更快，见<a href="../../../signal/systems/how-radar-works/#ch2">《雷达原理》第 2 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch10">
@@ -513,7 +513,7 @@
   </figure></div>
   <div class="wrap">
     <p data-i18n-html="ch11.p7">16 个单元、间距半个波长，正前方的波束宽 6.4°；转到 30° 时变宽到 7.3°，因为从斜的方向看过去，阵显得短了。要让波束能转到任何方向而不出<strong>栅瓣</strong>，间距不能超过半个波长：这解释了为什么相控阵用在高频上才划算。28 吉赫的半波长是 5.4 毫米，一个火柴盒大小的面上就能排下 8 × 8 = 64 个单元；每个单元都很小，合起来的口径却不小，正好补上高频更大的路径损耗（第 9 章的公式里，接收面积正比于 λ²）。5G 基站的“大规模天线”、卫星互联网的平板天线、汽车的毫米波雷达，都是相控阵。</p>
-    <p class="take" data-i18n-html="ch11.limit">模型的边界：点源的艾里斑是理想圆形口径、单一波长的结果；真实的望远镜有遮挡、像差和大气抖动。天线阵里每个单元当成各向同性的点，没有算单元自己的方向图和单元之间的耦合；真实的阵转到大角度时增益还会下降。</p>
+    <p class="take" data-i18n-html="ch11.limit">模型的边界：点源的艾里斑是理想圆形口径、单一波长的结果；真实的望远镜有遮挡、像差和大气抖动。天线阵里每个单元当成各向同性的点，没有算单元自己的方向图和单元之间的耦合；真实的阵转到大角度时增益还会下降。不转天线、靠电子转波束的雷达，见<a href="../../../signal/systems/how-radar-works/#ch11">《雷达原理》第 11 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch12">
@@ -579,9 +579,10 @@
       <li data-i18n-html="site.bl.5"><a href="../../../earth/astronomy/where-is-everybody/">费米悖论：宇宙这么大，外星人在哪里</a>：<a href="../../../earth/astronomy/where-is-everybody/#ch6">该文第 6 章</a> → <a href="#ch9">本页第 9 章</a></li>
       <li data-i18n-html="site.bl.6"><a href="../../../food/cooking/why-cooking-times-vary/">一块肉要煮多久</a>：<a href="../../../food/cooking/why-cooking-times-vary/#ch8">该文第 8 章</a> → <a href="#ch7">本页第 7 章</a></li>
       <li data-i18n-html="site.bl.7"><a href="../../modern/what-entanglement-is/">量子纠缠是什么意思：两个粒子是不是事先商量好的</a>：<a href="../../modern/what-entanglement-is/#ch3">该文第 3 章</a> → <a href="#ch6">本页第 6 章</a></li>
-      <li data-i18n-html="site.bl.8"><a href="../../../tech/medical/how-we-see-inside-the-body/">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href="../../../tech/medical/how-we-see-inside-the-body/#ch1">该文第 1 章</a> → <a href="#ch7">本页第 7 章</a></li>
-      <li data-i18n-html="site.bl.9"><a href="../../../tech/networks/how-gps-finds-you/">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href="../../../tech/networks/how-gps-finds-you/#ch3">该文第 3 章</a> → <a href="#ch9">本页第 9 章</a></li>
-      <li data-i18n-html="site.bl.10"><a href="../../../tech/networks/how-much-a-wire-can-carry/">一根线到底能传多少信息</a>：<a href="../../../tech/networks/how-much-a-wire-can-carry/#ch5">该文第 5 章</a> → <a href="#ch9">本页第 9 章</a>；<a href="../../../tech/networks/how-much-a-wire-can-carry/#ch14">该文第 14 章</a></li>
+      <li data-i18n-html="site.bl.8"><a href="../../../signal/systems/how-radar-works/">雷达原理：一声回波怎么说出距离、速度和雨量</a>：<a href="../../../signal/systems/how-radar-works/#ch1">该文第 1 章</a> → <a href="#ch11">本页第 11 章</a>；<a href="../../../signal/systems/how-radar-works/#ch2">该文第 2 章</a> → <a href="#ch9">本页第 9 章</a>；<a href="../../../signal/systems/how-radar-works/#ch10">该文第 10 章</a> → <a href="#ch7">本页第 7 章</a>；<a href="../../../signal/systems/how-radar-works/#ch11">该文第 11 章</a> → <a href="#ch11">本页第 11 章</a></li>
+      <li data-i18n-html="site.bl.9"><a href="../../../tech/medical/how-we-see-inside-the-body/">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href="../../../tech/medical/how-we-see-inside-the-body/#ch1">该文第 1 章</a> → <a href="#ch7">本页第 7 章</a></li>
+      <li data-i18n-html="site.bl.10"><a href="../../../tech/networks/how-gps-finds-you/">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href="../../../tech/networks/how-gps-finds-you/#ch3">该文第 3 章</a> → <a href="#ch9">本页第 9 章</a></li>
+      <li data-i18n-html="site.bl.11"><a href="../../../tech/networks/how-much-a-wire-can-carry/">一根线到底能传多少信息</a>：<a href="../../../tech/networks/how-much-a-wire-can-carry/#ch5">该文第 5 章</a> → <a href="#ch9">本页第 9 章</a>；<a href="../../../tech/networks/how-much-a-wire-can-carry/#ch14">该文第 14 章</a></li>
     </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
@@ -616,8 +617,8 @@
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>常数：CODATA 2022（μ₀、ε₀）；国际天文学联合会 2015 年 B3 号决议（标称太阳光度和太阳常数）。电磁学：D. J. Griffiths，Introduction to Electrodynamics，第 4 版（位移电流、波动方程、坡印廷矢量、拉莫尔公式）；E. Hecht，Optics，第 5 版（菲涅耳公式、马吕斯定律、艾里斑）。时域有限差分：K. S. Yee，IEEE Trans. Antennas Propag. 14(3)，1966；A. Taflove、S. Hagness，Computational Electrodynamics，第 3 版；G. Mur，IEEE Trans. EMC 23(4)，1981。天线：C. A. Balanis，Antenna Theory，第 4 版，第 4、6 章；H. T. Friis，Proc. IRE 34(5)，1946。水的介电弛豫：U. Kaatze，J. Chem. Eng. Data 34，371（1989）。大气吸收：国际电信联盟 ITU-R P.676-13（2022 年 8 月）和 P.835-6。光纤损耗：G. Keiser，Optical Fiber Communications，第 3 章。</p><p>射频与健康：ICNIRP，Guidelines for limiting exposure to electromagnetic fields (100 kHz to 300 GHz)，Health Physics 118(5)，2020；美国联邦法规 47 CFR 1.1310；IARC Monographs 第 102 卷（2013，2011 年评估）；K. Karipidis 等，Environment International 191，108983（2024）；世界卫生组织射频电磁场网页（2026 年 11 月查阅）。</p><p>前沿（2026 年 11 月 18 日查阅，2026 年 12 月 2 日复核）：NASA 旅行者 1 号“一光日”页面（2026-11-18）；NICT 新闻稿（2025-05-29、2026-06-01）；住友电工新闻稿（2017-03-21）与 OFC 2024 报告（0.1397 dB/km）；Miya 等，Electronics Letters 15(4)，1979；阿斯麦新闻稿（2026-07-15）；TrendForce（2025-12-16，转述彭博社）；IEEE 802.11bn 任务组时间表；M. Petrovich 等，Nature Photonics 19，1203（2025）；NTT DOCOMO 等联合新闻稿（2024-04-11）；NASA，DSOC 总结（2025-09-18）；IEEE 802.11be-2024（2025-07-22 发布）；爱立信博客（2026-06-12）；WRC-23 第 256 号决议；ASML 产品页与行业报道；SLAC LCLS 说明会材料（2025-07）；EarthSky（2026-11-17，旅行者 1 号）。</p><p><strong>模型。</strong>第 2 章：圆形平板电容器的解析解，位移电流由电通量的数值导数得到。第 3、4 章：一维 Yee 网格 FDTD，一阶 Mur 吸收边界或理想导体边界。第 5 章：细直偏振子的正弦电流方向图，对球面数值积分。第 6 章：平方反比、坡印廷矢量、马吕斯定律。第 7 章：单弛豫德拜模型。第 8 章：ITU-R P.676-13 附件 1 的逐线求和，天顶方向沿 P.835 参考大气积分。第 9 章：离散傅里叶变换；弗里斯公式加热噪声。第 10 章：瑞利散射加红外吸收。第 11 章：艾里函数；均匀直线阵的阵因子。这篇文章由 Claude（Anthropic 的 AI）写成，还没有经过独立评审。</p></div></footer>
 
 <script src="models.js?v=41d2dd1a"></script>
-<script src="copy.zh.js?v=21ccb539"></script>
-<script src="copy.en.js?v=df7eda0f" onerror="void 0"></script>
+<script src="copy.zh.js?v=cb1c58b4"></script>
+<script src="copy.en.js?v=5c2b44d5" onerror="void 0"></script>
 <script src="app.js?v=8b42cca3"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>

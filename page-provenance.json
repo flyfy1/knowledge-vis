@@ -6198,6 +6198,21 @@
       "path": "history/economy/what-the-columbian-exchange-changed/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-radar-works": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-radar-works-20261224",
+      "kind": "original",
+      "sourceRevision": "574926845e0f9a041c29b8b4b76414ee14707e6d",
+      "previousSourceRevision": "574926845e0f9a041c29b8b4b76414ee14707e6d",
+      "scope": {
+        "zh": "整篇长文从零编写：雷达是怎么工作的？；为什么远一倍，回波只剩十六分之一？；比噪声还弱的回波，雷达怎么听见？；两个目标挨得很近，雷达怎么分开？；雷达怎么测速度？为什么看得远就测不快？；雷达怎么估算雨量，为什么常常不准？；汽车上的雷达和倒车\"雷达\"是一回事吗？；卫星怎么用雷达看出地面动了几厘米？；雷达是谁发明的？；雷达的辐射对人有害吗？；雷达接下来往哪里走？怎么看懂一张雷达图？",
+        "en": "Whole essay written from scratch: How does radar work?; Why does twice the distance leave only a sixteenth of the echo?; How can radar hear an echo weaker than the noise?; How does radar separate two targets that are close together?; How does radar measure speed, and why can't it see far and fast at once?; How does weather radar measure rain, and why is it often wrong?; How does radar work in cars, and are parking sensors radar?; How can a satellite see the ground move by centimetres?; Who invented radar?; Is radar radiation dangerous?; What is next for radar, and how do you read a radar map?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "signal/systems/how-radar-works/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

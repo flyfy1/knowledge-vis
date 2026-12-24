@@ -306,7 +306,8 @@ window.ESSAY_COPY.en = {
   "site.bl.5": "<a href=\"../../../physics/waves/sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../../../physics/waves/sound-waves/#step2\">its step 2</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.bl.6": "<a href=\"../../../signal/systems/convolution/\">Convolution · One Interaction at a Time</a>: <a href=\"../../../signal/systems/convolution/#step5\">its step 5</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.7": "<a href=\"../../../signal/systems/frequency-response/\">Frequency Response & Filters · A Box That Eats by Frequency</a>: <a href=\"../../../signal/systems/frequency-response/#step4\">its step 4</a> → <a href=\"#ch3\">this page chapter 3</a>",
-  "site.bl.8": "<a href=\"../../../signal/systems/lti-systems/\">Impulse & LTI · Slap the System</a>: <a href=\"../../../signal/systems/lti-systems/#step2\">its step 2</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.8": "<a href=\"../../../signal/systems/how-radar-works/\">How Does Radar Work? Echoes, Range, Speed and Rain</a>: <a href=\"../../../signal/systems/how-radar-works/#ch11\">its chapter 11</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.9": "<a href=\"../../../signal/systems/lti-systems/\">Impulse & LTI · Slap the System</a>: <a href=\"../../../signal/systems/lti-systems/#step2\">its step 2</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>"
 };

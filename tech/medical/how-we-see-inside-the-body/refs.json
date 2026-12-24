@@ -33,6 +33,11 @@
    "anchor": "step0"
   },
   {
+   "from": "ch3.limit",
+   "to": "how-radar-works",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch4.p1",
    "to": "doppler-effect",
    "anchor": "step2"
@@ -121,6 +126,15 @@
     {
      "from": "ch8",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-radar-works",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch3"
     }
    ]
   }

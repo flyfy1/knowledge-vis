@@ -163,7 +163,7 @@ Add up for four times as long and the noise is halved relative to the signal. Th
 
 Riding on the code is a very slow stream of data, 50 bits a second, carrying the time and the orbit. One full page is 1,500 bits, which takes 30 seconds. So a receiver that knows nothing must wait at least half a minute or so after switching on. Phones are usually much faster, and chapter 8 explains the shortcut.
 
-The model assumes the carrier wave is already matched and the data bits are known. In a real receiver a data bit may flip every 20 ms, and unless that is dealt with, the sum starts cancelling itself. The loss in decibels is yours to set and does not stand for any particular wall. {.take}
+The model assumes the carrier wave is already matched and the data bits are known. In a real receiver a data bit may flip every 20 ms, and unless that is dealt with, the sum starts cancelling itself. The loss in decibels is yours to set and does not stand for any particular wall. Radar also adds up many weak echoes to hear them; see [[how-radar-works#ch3|How Does Radar Work?, chapter 3]]. {.take}
 
 ## Why do bunched satellites make the error bigger? {#ch4}
 

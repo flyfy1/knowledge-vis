@@ -110,6 +110,15 @@
    ]
   },
   {
+   "from": "how-radar-works",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "fourier",
    "links": [
     {

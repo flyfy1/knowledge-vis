@@ -246,7 +246,7 @@ Building the probe out of dozens to hundreds of tiny crystals lets the machine s
 
 Echo timing also limits real-time frame rate. An echo from 10 cm deep takes {=ch3.t10} µs to return, and the next pulse must wait for it; at 15 cm depth the scanner can send at most {=ch3.lines} pulses per second, which with 128 scan lines gives {=ch3.fps} frames per second—fast enough to watch heart valves open and close.
 
-This model assumes flat interfaces perpendicular to the beam; real tissue boundaries are tilted, sending echoes elsewhere, or rough, scattering in all directions. The fine grain on an ultrasound image—speckle—comes from interference among countless tiny scatterers (see [[interference#step0|Interference, Step 0]]), not real tissue structure. Densities, speeds and attenuation values here are typical textbook figures recalled from memory. {.take}
+This model assumes flat interfaces perpendicular to the beam; real tissue boundaries are tilted, sending echoes elsewhere, or rough, scattering in all directions. The fine grain on an ultrasound image—speckle—comes from interference among countless tiny scatterers (see [[interference#step0|Interference, Step 0]]), not real tissue structure. Densities, speeds and attenuation values here are typical textbook figures recalled from memory. Radar uses the same method with radio waves in place of sound; see [[how-radar-works#ch1|How Does Radar Work?, chapter 1]]. {.take}
 
 ## Doppler: Hearing the Pitch of Blood Flow {#ch4}
 

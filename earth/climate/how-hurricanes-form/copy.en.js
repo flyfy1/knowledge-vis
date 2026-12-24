@@ -339,6 +339,7 @@ window.ESSAY_COPY.en = {
   "site.bl.2": "<a href=\"../atmospheric-circulation/\">Atmospheric Circulation & Monsoons · Where Winds Come From</a>: <a href=\"../atmospheric-circulation/#step2\">its step 2</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.3": "<a href=\"../how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../how-weather-is-forecast/#ch6\">its chapter 6</a> → <a href=\"#ch8\">this page chapter 8</a>; <a href=\"../how-weather-is-forecast/#ch7\">its chapter 7</a> → <a href=\"#ch2\">this page chapter 2</a>, <a href=\"#ch6\">this page chapter 6</a>",
   "site.bl.4": "<a href=\"../why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>: <a href=\"../why-the-planet-warms/#ch8\">its chapter 8</a> → <a href=\"#ch10\">this page chapter 10</a>",
+  "site.bl.5": "<a href=\"../../../signal/systems/how-radar-works/\">How Does Radar Work? Echoes, Range, Speed and Rain</a>: <a href=\"../../../signal/systems/how-radar-works/#ch11\">its chapter 11</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../water-cycle/\">The Water Cycle: Steps in Order, From Evaporation to Runoff</a>",
   "site.rel.2": "<a href=\"../../../physics/thermal/carnot-cycle/\">The Carnot Cycle · The Ceiling on Heat-Engine Efficiency</a>",

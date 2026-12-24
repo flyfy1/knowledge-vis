@@ -129,13 +129,14 @@ const STR = {
     "site.bl.18": "<a href=\"../../sampling/sampling/\">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>：<a href=\"../../sampling/sampling/#step4\">该课第 4 步</a> → <a href=\"#step5\">本页第 5 步</a>；<a href=\"../../sampling/sampling/#step6\">该课第 6 步</a> → <a href=\"#step5\">本页第 5 步</a>",
     "site.bl.19": "<a href=\"../../systems/convolution/\">卷积 · 一步一交互</a>：<a href=\"../../systems/convolution/#step6\">该课第 6 步</a> → <a href=\"#step5\">本页第 5 步</a>",
     "site.bl.20": "<a href=\"../../systems/frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>：<a href=\"../../systems/frequency-response/#step0\">该课第 0 步</a> → <a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.21": "<a href=\"../laplace/\">拉普拉斯与 ROC · 给频率配一个寿命</a>：<a href=\"../laplace/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../laplace/#step6\">该课第 6 步</a> → <a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.22": "<a href=\"../wavelets/\">小波 · 让窗口随频率伸缩</a>：<a href=\"../wavelets/#step5\">该课第 5 步</a> → <a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.23": "<a href=\"../z-transform/\">Z 变换 · 把 s 平面卷成单位圆</a>：<a href=\"../z-transform/#step6\">该课第 6 步</a> → <a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.24": "<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/\">智能手表准吗：心率、血压、睡眠和卡路里是怎么测的</a>：<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch2\">该文第 2 章</a> → <a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.25": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../tech/home/how-noise-cancelling-works/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.26": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch6\">该文第 6 章</a> → <a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.27": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch5\">该文第 5 章</a> → <a href=\"#step5\">本页第 5 步</a>"
+    "site.bl.21": "<a href=\"../../systems/how-radar-works/\">雷达原理：一声回波怎么说出距离、速度和雨量</a>：<a href=\"../../systems/how-radar-works/#ch7\">该文第 7 章</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.22": "<a href=\"../laplace/\">拉普拉斯与 ROC · 给频率配一个寿命</a>：<a href=\"../laplace/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../laplace/#step6\">该课第 6 步</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.23": "<a href=\"../wavelets/\">小波 · 让窗口随频率伸缩</a>：<a href=\"../wavelets/#step5\">该课第 5 步</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.24": "<a href=\"../z-transform/\">Z 变换 · 把 s 平面卷成单位圆</a>：<a href=\"../z-transform/#step6\">该课第 6 步</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.25": "<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/\">智能手表准吗：心率、血压、睡眠和卡路里是怎么测的</a>：<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch2\">该文第 2 章</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.26": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../tech/home/how-noise-cancelling-works/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.27": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch6\">该文第 6 章</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.28": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch5\">该文第 5 章</a> → <a href=\"#step5\">本页第 5 步</a>"
   },
   en: {
     docTitle: "The Fourier Transform · One Interaction at a Time",
@@ -258,13 +259,14 @@ const STR = {
     "site.bl.18": "<a href=\"../../sampling/sampling/\">Nyquist Sampling Theorem and Aliasing, with Examples</a>: <a href=\"../../sampling/sampling/#step4\">its step 4</a> → <a href=\"#step5\">this page step 5</a>; <a href=\"../../sampling/sampling/#step6\">its step 6</a> → <a href=\"#step5\">this page step 5</a>",
     "site.bl.19": "<a href=\"../../systems/convolution/\">Convolution · One Interaction at a Time</a>: <a href=\"../../systems/convolution/#step6\">its step 6</a> → <a href=\"#step5\">this page step 5</a>",
     "site.bl.20": "<a href=\"../../systems/frequency-response/\">Frequency Response & Filters · A Box That Eats by Frequency</a>: <a href=\"../../systems/frequency-response/#step0\">its step 0</a> → <a href=\"#step5\">this page step 5</a>",
-    "site.bl.21": "<a href=\"../laplace/\">Laplace Transform & ROC · Giving Frequencies a Lifespan</a>: <a href=\"../laplace/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../laplace/#step6\">its step 6</a> → <a href=\"#step5\">this page step 5</a>",
-    "site.bl.22": "<a href=\"../wavelets/\">Wavelets · Windows That Stretch With Frequency</a>: <a href=\"../wavelets/#step5\">its step 5</a> → <a href=\"#step5\">this page step 5</a>",
-    "site.bl.23": "<a href=\"../z-transform/\">The Z-Transform · Rolling the s-Plane into the Unit Circle</a>: <a href=\"../z-transform/#step6\">its step 6</a> → <a href=\"#step5\">this page step 5</a>",
-    "site.bl.24": "<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/\">How Accurate Are Smartwatches? What They Measure and What They Guess</a>: <a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch2\">its chapter 2</a> → <a href=\"#step5\">this page step 5</a>",
-    "site.bl.25": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: <a href=\"../../../tech/home/how-noise-cancelling-works/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../tech/home/how-noise-cancelling-works/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.26": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch6\">its chapter 6</a> → <a href=\"#step5\">this page step 5</a>",
-    "site.bl.27": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch5\">its chapter 5</a> → <a href=\"#step5\">this page step 5</a>"
+    "site.bl.21": "<a href=\"../../systems/how-radar-works/\">How Does Radar Work? Echoes, Range, Speed and Rain</a>: <a href=\"../../systems/how-radar-works/#ch7\">its chapter 7</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.22": "<a href=\"../laplace/\">Laplace Transform & ROC · Giving Frequencies a Lifespan</a>: <a href=\"../laplace/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../laplace/#step6\">its step 6</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.23": "<a href=\"../wavelets/\">Wavelets · Windows That Stretch With Frequency</a>: <a href=\"../wavelets/#step5\">its step 5</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.24": "<a href=\"../z-transform/\">The Z-Transform · Rolling the s-Plane into the Unit Circle</a>: <a href=\"../z-transform/#step6\">its step 6</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.25": "<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/\">How Accurate Are Smartwatches? What They Measure and What They Guess</a>: <a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch2\">its chapter 2</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.26": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: <a href=\"../../../tech/home/how-noise-cancelling-works/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../tech/home/how-noise-cancelling-works/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.27": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch6\">its chapter 6</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.28": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch5\">its chapter 5</a> → <a href=\"#step5\">this page step 5</a>"
   }
 };
 

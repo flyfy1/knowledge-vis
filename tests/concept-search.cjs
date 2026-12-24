@@ -1994,6 +1994,15 @@ chapters.push(
   ['爱尔兰大饥荒', 'irish potato famine causes', COLUMBUS + '#ch9'],
   ['梅毒起源', 'origin of syphilis', COLUMBUS + '#ch10'],
 );
+// how-radar-works (2026-12-24, signal/systems).
+const RADAR = 'signal/systems/how-radar-works/';
+chapters.push(
+  ['雷达方程', 'radar equation', RADAR + '#ch2'],
+  ['脉冲压缩', 'pulse compression', RADAR + '#ch4'],
+  ['多普勒雷达', 'Doppler radar', RADAR + '#ch5'],
+  ['天气雷达', 'weather radar', RADAR + '#ch6'],
+  ['合成孔径雷达', 'synthetic aperture radar', RADAR + '#ch8'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2295,6 +2304,11 @@ for (const q of ['金字塔是怎么建成的', 'how were the pyramids built']) 
 for (const q of ['哥伦布大交换', 'columbian exchange', '哥伦布大交换是什么', 'what was the columbian exchange']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === COLUMBUS, `"${q}" opens the page ${COLUMBUS} itself (got ${hit && hit.href})`);
+}
+// how-radar-works: the question of the whole page opens the page itself.
+for (const q of ['雷达原理', 'how does radar work']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === RADAR, `"${q}" opens the page ${RADAR} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

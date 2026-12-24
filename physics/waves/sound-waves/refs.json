@@ -162,6 +162,15 @@
    ]
   },
   {
+   "from": "how-radar-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step4"
+    }
+   ]
+  },
+  {
    "from": "how-noise-cancelling-works",
    "links": [
     {

@@ -223,7 +223,7 @@ slabRo: "Plate set at {dip}°; the line through the earthquakes gives {est}°. D
 
 **Fossils and coastlines.** South America and Africa fit together like puzzle pieces, and fossils of the same small reptile, *Mesosaurus*, which could hardly have swum across an ocean, are found on both. {#s3d .explain}
 
-**Direct measurement.** GPS stations fixed to the ground on different plates drift apart or together by centimetres a year, at rates close to those worked out from the sea floor. {#s3f .explain}
+**Direct measurement.** GPS stations fixed to the ground on different plates drift apart or together by centimetres a year, at rates close to those worked out from the sea floor. Radar satellites can also measure ground movements of centimetres; see [[how-radar-works#ch8|How Does Radar Work?, chapter 8]]. {#s3f .explain}
 
 Three unknown boundaries: which type is each? {#s3uh .sub tag=h3 i18n=text}
 

@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2137,
-    "edges": 3688,
+    "nodes": 2144,
+    "edges": 3699,
     "trails": 14,
     "questions": 124,
-    "fragments": 409
+    "fragments": 410
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -9896,6 +9896,207 @@
         "web-single-sign-on",
         "passkeys-webauthn",
         "web-login-frontier-2026"
+      ]
+    },
+    {
+      "concept": "radar-pulse-ranging",
+      "page": "sound-waves",
+      "taughtBy": [
+        "sound-waves"
+      ]
+    },
+    {
+      "concept": "radar-pulse-ranging",
+      "page": "what-travels-through-empty-space",
+      "taughtBy": [
+        "em-field-as-real-thing",
+        "maxwell-equations-integral",
+        "em-wave-equation",
+        "refractive-index-fresnel",
+        "radiation-accelerating-charge",
+        "poynting-inverse-square-pressure",
+        "em-spectrum-photon-energy",
+        "atmospheric-windows",
+        "friis-link-budget",
+        "optical-fibre-loss-1550",
+        "diffraction-limit-rayleigh",
+        "em-frontier-2026"
+      ]
+    },
+    {
+      "concept": "radar-pulse-ranging",
+      "page": "how-gps-finds-you",
+      "taughtBy": [
+        "spread-spectrum-correlation",
+        "satellite-geometry-dilution",
+        "ionospheric-delay-correction",
+        "multipath-urban-canyon",
+        "carrier-phase-rtk",
+        "indoor-positioning-fusion",
+        "satellite-navigation-frontier"
+      ]
+    },
+    {
+      "concept": "radar-equation-fourth-power",
+      "page": "what-travels-through-empty-space",
+      "taughtBy": [
+        "em-field-as-real-thing",
+        "maxwell-equations-integral",
+        "em-wave-equation",
+        "refractive-index-fresnel",
+        "radiation-accelerating-charge",
+        "poynting-inverse-square-pressure",
+        "em-spectrum-photon-energy",
+        "atmospheric-windows",
+        "friis-link-budget",
+        "optical-fibre-loss-1550",
+        "diffraction-limit-rayleigh",
+        "em-frontier-2026"
+      ]
+    },
+    {
+      "concept": "radar-equation-fourth-power",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "radar-equation-fourth-power",
+      "page": "how-gps-finds-you",
+      "taughtBy": [
+        "spread-spectrum-correlation",
+        "satellite-geometry-dilution",
+        "ionospheric-delay-correction",
+        "multipath-urban-canyon",
+        "carrier-phase-rtk",
+        "indoor-positioning-fusion",
+        "satellite-navigation-frontier"
+      ]
+    },
+    {
+      "concept": "pulse-compression-chirp",
+      "page": "convolution",
+      "taughtBy": [
+        "convolution"
+      ]
+    },
+    {
+      "concept": "pulse-compression-chirp",
+      "page": "fourier",
+      "taughtBy": [
+        "fourier",
+        "spectrum",
+        "superposition"
+      ]
+    },
+    {
+      "concept": "pulse-compression-chirp",
+      "page": "sound-waves",
+      "taughtBy": [
+        "sound-waves"
+      ]
+    },
+    {
+      "concept": "range-velocity-ambiguity",
+      "page": "doppler-effect",
+      "taughtBy": [
+        "doppler-effect"
+      ]
+    },
+    {
+      "concept": "range-velocity-ambiguity",
+      "page": "sampling",
+      "taughtBy": [
+        "sampling"
+      ]
+    },
+    {
+      "concept": "range-velocity-ambiguity",
+      "page": "how-weather-is-forecast",
+      "taughtBy": [
+        "coriolis-geostrophic-wind",
+        "fronts-midlatitude-cyclones",
+        "numerical-weather-prediction",
+        "data-assimilation",
+        "predictability-limit-lorenz",
+        "ensemble-probability-forecast",
+        "tropical-cyclone-heat-engine",
+        "weather-forecast-frontier"
+      ]
+    },
+    {
+      "concept": "radar-rain-rate",
+      "page": "how-weather-is-forecast",
+      "taughtBy": [
+        "coriolis-geostrophic-wind",
+        "fronts-midlatitude-cyclones",
+        "numerical-weather-prediction",
+        "data-assimilation",
+        "predictability-limit-lorenz",
+        "ensemble-probability-forecast",
+        "tropical-cyclone-heat-engine",
+        "weather-forecast-frontier"
+      ]
+    },
+    {
+      "concept": "radar-rain-rate",
+      "page": "water-cycle",
+      "taughtBy": [
+        "water-cycle"
+      ]
+    },
+    {
+      "concept": "insar-ground-motion",
+      "page": "plate-tectonics",
+      "taughtBy": [
+        "plate-tectonics"
+      ]
+    },
+    {
+      "concept": "insar-ground-motion",
+      "page": "seismic-waves",
+      "taughtBy": [
+        "seismic-waves"
+      ]
+    },
+    {
+      "concept": "insar-ground-motion",
+      "page": "interference",
+      "taughtBy": [
+        "interference"
+      ]
+    },
+    {
+      "concept": "radar-frontier",
+      "page": "what-travels-through-empty-space",
+      "taughtBy": [
+        "em-field-as-real-thing",
+        "maxwell-equations-integral",
+        "em-wave-equation",
+        "refractive-index-fresnel",
+        "radiation-accelerating-charge",
+        "poynting-inverse-square-pressure",
+        "em-spectrum-photon-energy",
+        "atmospheric-windows",
+        "friis-link-budget",
+        "optical-fibre-loss-1550",
+        "diffraction-limit-rayleigh",
+        "em-frontier-2026"
+      ]
+    },
+    {
+      "concept": "radar-frontier",
+      "page": "how-weather-is-forecast",
+      "taughtBy": [
+        "coriolis-geostrophic-wind",
+        "fronts-midlatitude-cyclones",
+        "numerical-weather-prediction",
+        "data-assimilation",
+        "predictability-limit-lorenz",
+        "ensemble-probability-forecast",
+        "tropical-cyclone-heat-engine",
+        "weather-forecast-frontier"
       ]
     },
     {
@@ -28099,25 +28300,25 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4459962,
+  "sizeBytes": 4471819,
   "questionsBytes": 173006,
-  "combinedBytes": 4632968,
-  "indexBytes": 84344,
+  "combinedBytes": 4644825,
+  "indexBytes": 84575,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 226705,
     "math.questions": 36438,
     "waves.nodes": 115962,
-    "waves.edges": 217323,
+    "waves.edges": 219137,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
     "circuits.edges": 95361,
     "circuits.questions": 12351,
-    "systems.nodes": 57240,
-    "systems.edges": 153954,
+    "systems.nodes": 62920,
+    "systems.edges": 158080,
     "systems.questions": 21577,
     "measurement.nodes": 77307,
-    "measurement.edges": 281948,
+    "measurement.edges": 282315,
     "measurement.questions": 30126,
     "matter.nodes": 98515,
     "matter.edges": 116292,
@@ -28135,13 +28336,13 @@
     "society.edges": 611286,
     "society.questions": 3743,
     "tech.nodes": 90041,
-    "tech.edges": 147974,
+    "tech.edges": 148370,
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3345,
     "titles.zh.waves": 4635,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 2559,
+    "titles.zh.systems": 2894,
     "titles.zh.measurement": 3822,
     "titles.zh.matter": 4725,
     "titles.zh.life": 9715,
@@ -28152,7 +28353,7 @@
     "titles.en.math": 3935,
     "titles.en.waves": 5633,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 3132,
+    "titles.en.systems": 3503,
     "titles.en.measurement": 4379,
     "titles.en.matter": 5698,
     "titles.en.life": 11732,
@@ -28165,7 +28366,7 @@
     "titles.zh.math": 3345,
     "titles.zh.waves": 4635,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 2559,
+    "titles.zh.systems": 2894,
     "titles.zh.measurement": 3822,
     "titles.zh.matter": 4725,
     "titles.zh.life": 9715,
@@ -28176,7 +28377,7 @@
     "titles.en.math": 3935,
     "titles.en.waves": 5633,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 3132,
+    "titles.en.systems": 3503,
     "titles.en.measurement": 4379,
     "titles.en.matter": 5698,
     "titles.en.life": 11732,
@@ -28189,5 +28390,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 111799
+  "upfrontBytes": 112030
 }

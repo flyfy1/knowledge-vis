@@ -88,19 +88,73 @@
    "anchor": "ch9"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-weather-is-forecast",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "plate-tectonics",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "what-travels-through-empty-space",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch2"
+    },
+    {
+     "from": "ch11",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "doppler-effect",
+   "links": [
+    {
+     "from": "step7",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-we-see-inside-the-body",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-gps-finds-you",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
  "related": [
   "sound-waves",
-  "what-travels-through-empty-space",
-  "how-gps-finds-you",
   "signal-detection",
   "convolution",
   "fourier",
-  "doppler-effect",
   "sampling",
-  "how-weather-is-forecast",
   "water-cycle",
-  "plate-tectonics",
   "seismic-waves",
   "interference"
  ],

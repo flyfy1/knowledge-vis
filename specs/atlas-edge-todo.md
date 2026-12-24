@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3559 linked page pairs · 2249 covered by an atlas edge · 14 with no concept on one side · **1296 to do**.
+3579 linked page pairs · 2258 covered by an atlas edge · 14 with no concept on one side · **1307 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -747,6 +747,10 @@ anchor; a link to the page top has no anchor).
 ## 开普勒三定律：椭圆轨道、面积、周期公式与算例 / Kepler Orbits: Kepler’s Three Laws with Worked Examples → 黑体辐射：普朗克定律、维恩位移定律与辐射曲线 / Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve
 
 - `kepler-orbits#step6` → `blackbody-radiation#step2`
+
+## 板块构造 · 三种边界与证据 / Plate Tectonics · Boundaries, Causes and Evidence → 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain
+
+- `plate-tectonics#step3` → `how-radar-works#ch8`: ? → insar-ground-motion
 
 ## 板块构造 · 三种边界与证据 / Plate Tectonics · Boundaries, Causes and Evidence → 密度是什么？公式、单位换算与常见物质密度表 / Density: Formula, Units, Table and How to Calculate It
 
@@ -3061,6 +3065,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-weather-is-forecast#ch3` → `how-fluids-flow#ch10`: numerical-weather-prediction → turbulence-navier-stokes-frontier
 
+## 天气预报是怎么算出来的 / How Weather Is Forecast → 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain
+
+- `how-weather-is-forecast#ch4` → `how-radar-works#ch6`: data-assimilation → radar-rain-rate
+
 ## 冰河时期是怎么来的：米兰科维奇循环 / What Caused the Ice Ages? Milankovitch Cycles Explained → 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions
 
 - `what-causes-ice-ages#ch1` → `what-killed-the-dinosaurs#ch9`: ? → five-mass-extinctions
@@ -5218,6 +5226,38 @@ anchor; a link to the page top has no anchor).
 
 - `why-we-go-along#ch9` → `what-couples-arguments-predict#ch3`: ? → divorce-prediction-crossvalidation
 
+## 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
+
+- `how-radar-works#ch1` → `sound-waves#step4`: radar-pulse-ranging → ?
+
+## 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain → 频率响应与滤波 · 按频率挑食的盒子 / Frequency Response & Filters · A Box That Eats by Frequency
+
+- `how-radar-works#ch4` → `frequency-response`: pulse-compression-chirp → ?
+
+## 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain → 天气预报是怎么算出来的 / How Weather Is Forecast
+
+- `how-radar-works#ch6` → `how-weather-is-forecast#ch4`: radar-rain-rate → data-assimilation
+
+## 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain → 傅里叶变换 · 一步一交互 / The Fourier Transform · One Interaction at a Time
+
+- `how-radar-works#ch7` → `fourier#step5`: ? → fourier, spectrum
+
+## 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain → X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body
+
+- `how-radar-works#ch7` → `how-we-see-inside-the-body#ch3`: ? → ultrasound-echo-doppler
+
+## 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain → 板块构造 · 三种边界与证据 / Plate Tectonics · Boundaries, Causes and Evidence
+
+- `how-radar-works#ch8` → `plate-tectonics`: insar-ground-motion → ?
+
+## 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain → 降噪耳机原理：声音是怎么被抵消的 / How Does Noise Cancelling Work? Headphones That Subtract Sound
+
+- `how-radar-works#ch11` → `how-noise-cancelling-works#ch1`: radar-frontier → active-noise-cancellation
+
+## 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain → 台风是怎么形成的，和飓风有什么区别 / How Do Hurricanes Form? Hurricane vs Typhoon vs Cyclone
+
+- `how-radar-works#ch11` → `how-hurricanes-form#ch9`: radar-frontier → storm-surge-setup
+
 ## 城市为什么越来越大，为什么会莫名堵车 / Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason? → 基尼系数是什么意思：贫富差距是怎么拉开的 / Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer
 
 - `why-cities-grow#ch5` → `why-the-rich-get-richer#ch5`: city-size-rank-rule → yard-sale-wealth-condensation
@@ -5475,6 +5515,10 @@ anchor; a link to the page top has no anchor).
 ## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
 
 - `how-we-see-inside-the-body#ch3` → `interference#step0`: ultrasound-echo-doppler → ?
+
+## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain
+
+- `how-we-see-inside-the-body#ch3` → `how-radar-works#ch1`: ultrasound-echo-doppler → radar-pulse-ranging
 
 ## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 多普勒效应：公式、原理、例题与救护车警笛 / Doppler Effect: Formula, Examples and Why Sirens Drop
 

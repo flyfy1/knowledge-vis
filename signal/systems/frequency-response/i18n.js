@@ -269,9 +269,10 @@ const STR = {
     "site.bl.7": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../../../physics/waves/resonance/#step3\">该课第 3 步</a> → <a href=\"#step5\">本页第 5 步</a>；<a href=\"../../../physics/waves/resonance/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.8": "<a href=\"../../sampling/modulation/\">调制与频移 · 把信号搬上高频运走</a>：<a href=\"../../sampling/modulation/#step3\">该课第 3 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../sampling/modulation/#step6\">该课第 6 步</a> → <a href=\"#step5\">本页第 5 步</a>",
     "site.bl.9": "<a href=\"../../sampling/sampling/\">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>：<a href=\"../../sampling/sampling/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.10": "<a href=\"../../transforms/fourier/\">傅里叶变换 · 一步一交互</a>：<a href=\"../../transforms/fourier/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.11": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">该文第 1 章</a> → <a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.12": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch5\">该文第 5 章</a> → <a href=\"#step4\">本页第 4 步</a>"
+    "site.bl.10": "<a href=\"../how-radar-works/\">雷达原理：一声回波怎么说出距离、速度和雨量</a>：<a href=\"../how-radar-works/#ch4\">该文第 4 章</a>",
+    "site.bl.11": "<a href=\"../../transforms/fourier/\">傅里叶变换 · 一步一交互</a>：<a href=\"../../transforms/fourier/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.12": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">该文第 1 章</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.13": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch5\">该文第 5 章</a> → <a href=\"#step4\">本页第 4 步</a>"
   },
   en: {
     docTitle: "Frequency Response: Bode Plots, Cutoff and Filter Design",
@@ -534,9 +535,10 @@ const STR = {
     "site.bl.7": "<a href=\"../../../physics/waves/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>: <a href=\"../../../physics/waves/resonance/#step3\">its step 3</a> → <a href=\"#step5\">this page step 5</a>; <a href=\"../../../physics/waves/resonance/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.8": "<a href=\"../../sampling/modulation/\">Modulation · Shipping Signals on a Carrier</a>: <a href=\"../../sampling/modulation/#step3\">its step 3</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../sampling/modulation/#step6\">its step 6</a> → <a href=\"#step5\">this page step 5</a>",
     "site.bl.9": "<a href=\"../../sampling/sampling/\">Nyquist Sampling Theorem and Aliasing, with Examples</a>: <a href=\"../../sampling/sampling/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.10": "<a href=\"../../transforms/fourier/\">The Fourier Transform · One Interaction at a Time</a>: <a href=\"../../transforms/fourier/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.11": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">its chapter 1</a> → <a href=\"#step5\">this page step 5</a>",
-    "site.bl.12": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: <a href=\"../../../tech/home/how-noise-cancelling-works/#ch5\">its chapter 5</a> → <a href=\"#step4\">this page step 4</a>"
+    "site.bl.10": "<a href=\"../how-radar-works/\">How Does Radar Work? Echoes, Range, Speed and Rain</a>: <a href=\"../how-radar-works/#ch4\">its chapter 4</a>",
+    "site.bl.11": "<a href=\"../../transforms/fourier/\">The Fourier Transform · One Interaction at a Time</a>: <a href=\"../../transforms/fourier/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.12": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">its chapter 1</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.13": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: <a href=\"../../../tech/home/how-noise-cancelling-works/#ch5\">its chapter 5</a> → <a href=\"#step4\">this page step 4</a>"
   }
 };
 

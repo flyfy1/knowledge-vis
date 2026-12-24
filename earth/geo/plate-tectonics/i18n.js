@@ -131,7 +131,7 @@
     volcL: "火山",
     slabRo: "板块设为 {dip}°；穿过地震点的直线给出 {est}°。最深的一次在 {max} 公里。火山离海沟 100 公里 ÷ tan {dip}° ≈ {arc} 公里。",
     s3d: "<strong>化石与海岸线。</strong>南美洲和非洲的轮廓能像拼图一样拼上，两边都发现了同一种小型爬行动物中龙（<em>Mesosaurus</em>）的化石，而它不太可能游过大洋。",
-    s3f: "<strong>直接测量。</strong>固定在不同板块上的 GPS 台站，每年彼此远离或靠近几厘米，速度与从海底推算出来的接近。",
+    s3f: "<strong>直接测量。</strong>固定在不同板块上的 GPS 台站，每年彼此远离或靠近几厘米，速度与从海底推算出来的接近。雷达卫星也能量出地面几厘米的移动，见<a href=\"../../../signal/systems/how-radar-works/#ch8\">《雷达原理》第 8 章</a>。",
     s3uh: "三处未知的边界，各是哪一种？",
     s3u: "每一处都有 140 次模拟地震的记录和一段野外笔记。先看深度，再读笔记。给每处选一种类型，然后检查。",
     shuffle: "打乱重来",
@@ -183,7 +183,8 @@
     "site.bl.4": "<a href=\"../what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../what-magnitude-means/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../what-magnitude-means/#ch9\">该文第 9 章</a>",
     "site.bl.5": "<a href=\"../why-volcanoes-erupt/\">火山为什么会喷发，为什么有的流、有的炸</a>：→ <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.6": "<a href=\"../../../engineering/structures/how-buildings-survive-earthquakes/\">高楼怎么抗震？</a>：<a href=\"../../../engineering/structures/how-buildings-survive-earthquakes/#ch11\">该文第 11 章</a>",
-    "site.bl.7": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>：<a href=\"../../../philosophy/reasoning/how-science-decides/#ch9\">该文第 9 章</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.7": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>：<a href=\"../../../philosophy/reasoning/how-science-decides/#ch9\">该文第 9 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.8": "<a href=\"../../../signal/systems/how-radar-works/\">雷达原理：一声回波怎么说出距离、速度和雨量</a>：<a href=\"../../../signal/systems/how-radar-works/#ch8\">该文第 8 章</a>"
   },
   en: {
     back: "← Knowledge index",
@@ -316,7 +317,7 @@
     volcL: "volcanoes",
     slabRo: "Plate set at {dip}°; the line through the earthquakes gives {est}°. Deepest one: {max} km. The volcanoes stand 100 km ÷ tan {dip}° ≈ {arc} km from the trench.",
     s3d: "<strong>Fossils and coastlines.</strong> South America and Africa fit together like puzzle pieces, and fossils of the same small reptile, <em>Mesosaurus</em>, which could hardly have swum across an ocean, are found on both.",
-    s3f: "<strong>Direct measurement.</strong> GPS stations fixed to the ground on different plates drift apart or together by centimetres a year, at rates close to those worked out from the sea floor.",
+    s3f: "<strong>Direct measurement.</strong> GPS stations fixed to the ground on different plates drift apart or together by centimetres a year, at rates close to those worked out from the sea floor. Radar satellites can also measure ground movements of centimetres; see <a href=\"../../../signal/systems/how-radar-works/#ch8\">How Does Radar Work?, chapter 8</a>.",
     s3uh: "Three unknown boundaries: which type is each?",
     s3u: "Each site has a simulated record of 140 earthquakes and a line of field notes. Start with the depths, then read the notes. Choose a type for each and check.",
     shuffle: "Shuffle and start again",
@@ -368,6 +369,7 @@
     "site.bl.4": "<a href=\"../what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../what-magnitude-means/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../what-magnitude-means/#ch9\">its chapter 9</a>",
     "site.bl.5": "<a href=\"../why-volcanoes-erupt/\">Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes</a>: → <a href=\"#step1\">this page step 1</a>",
     "site.bl.6": "<a href=\"../../../engineering/structures/how-buildings-survive-earthquakes/\">How Do Buildings Withstand Earthquakes?</a>: <a href=\"../../../engineering/structures/how-buildings-survive-earthquakes/#ch11\">its chapter 11</a>",
-    "site.bl.7": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>: <a href=\"../../../philosophy/reasoning/how-science-decides/#ch9\">its chapter 9</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.7": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>: <a href=\"../../../philosophy/reasoning/how-science-decides/#ch9\">its chapter 9</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.8": "<a href=\"../../../signal/systems/how-radar-works/\">How Does Radar Work? Echoes, Range, Speed and Rain</a>: <a href=\"../../../signal/systems/how-radar-works/#ch8\">its chapter 8</a>"
   }
 };let lang=localStorage.getItem('knowledge-lang')||((navigator.language||'').startsWith('zh')?'zh':'en');window.t=k=>D[lang][k]||D.zh[k]||k;window.tr=window.t;window.setLang=l=>{lang=l;localStorage.setItem('knowledge-lang',l);document.documentElement.lang=l==='zh'?'zh-CN':'en';document.querySelectorAll('[data-i18n]').forEach(e=>e.textContent=t(e.dataset.i18n));document.querySelectorAll('[data-i18n-html]').forEach(e=>e.innerHTML=t(e.dataset.i18nHtml));document.querySelectorAll('[data-i18n-aria]').forEach(e=>e.setAttribute('aria-label',t(e.dataset.i18nAria)));document.querySelectorAll('[data-lang]').forEach(e=>e.classList.toggle('on',e.dataset.lang===lang));window.dispatchEvent(new Event('langchange'))};document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>setLang(b.dataset.lang));setLang(lang)});})();

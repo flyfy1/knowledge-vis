@@ -169,6 +169,15 @@
    ]
   },
   {
+   "from": "how-radar-works",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "how-courts-decide",
    "links": [
     {

@@ -153,7 +153,7 @@ label.pick select { flex:1 1 0; width:0; min-width:0; min-height:48px; padding:0
 .credit { font-size:14px; line-height:1.65; color:var(--mute) !important; }
 </style>
 <link rel="stylesheet" href="../../../page-provenance.css">
-<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261224a">
+<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261224b">
 </head>
 <body>
 <div class="topbar">
@@ -169,6 +169,7 @@ label.pick select { flex:1 1 0; width:0; min-width:0; min-height:48px; padding:0
     <p class="sub" data-i18n-html="hero.sub">回波比噪声还弱，<br>雷达怎么知道那里有一场雨？</p>
     <p class="lead" data-i18n-html="hero.lead"><strong>雷达发出一小段无线电波，然后听。碰到东西，波会弹回来一点点。回来得多晚，说明它有多远；回波的频率变了多少，说明它靠近或离开得多快；回波有多强，大致说明它有多大，或者雨下得有多密。</strong> 难处在三个地方：回波随距离衰减得极快，往往埋在噪声里；想看得远和想测得快，互相妨碍；回波强不等于雨大。第 1 到 5 章讲这三件事，第 6、7、8 章看雨量雷达、汽车雷达和卫星雷达，第 9 章讲谁发明了它，第 10 章回答"有没有危险"，第 11 章讲新进展，并教你看一张雷达图。</p>
     <p class="note" data-i18n-html="hero.note">这篇文章是 AI 写的。模型的数字由页面自己算出，其余数字对照过文末的来源。<span class="tag ob">实测</span>是观测，<span class="tag mo">推算</span>是模型算的，<span class="tag di">有争议</span>表示专家看法不一。原网页已经打不开或拒绝自动读取、只读了存档副本的，写明<span class="ab">存档</span>。这里只讲天气、空中交通、汽车和卫星上的雷达；军事史只作为历史提到，不讲怎样躲避、干扰或制造武器系统。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-how-radar-works-20261224" data-source-revision="574926845e0f9a041c29b8b4b76414ee14707e6d" data-model="claude-opus-5-6" data-thinking="thinking unavailable"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">由 Claude Code（claude-opus-5-6）写成；写作时对照过公开来源，清单见 BRIEF.md。少数网页已经打不开或拒绝自动读取，相关内容取自存档副本，正文或来源表注明。第 8 章的地面位移是哥白尼哨兵 1 号的真实数据，由 COMET 处理。模型数字由页面代码算出并有测试钉住。没有雷达工程师、气象学家或医生审过。</span><span class="provenance-en" lang="en">Written by Claude Code (claude-opus-5-6). Claims were checked against public sources, listed in BRIEF.md. A few pages no longer open or refuse automated reading, so material from them comes from archive copies, as marked in the text or the source list. The ground movement in Chapter 8 is real Copernicus Sentinel-1 data, processed by COMET. Model numbers come from the page’s own code and are pinned by tests. No radar engineer, meteorologist or physician has checked it.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-6 · 思考深度：thinking unavailable</span><span class="provenance-en" lang="en">Model: claude-opus-5-6 · Thinking: thinking unavailable</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：雷达是怎么工作的？；为什么远一倍，回波只剩十六分之一？；比噪声还弱的回波，雷达怎么听见？；两个目标挨得很近，雷达怎么分开？；雷达怎么测速度？为什么看得远就测不快？；雷达怎么估算雨量，为什么常常不准？；汽车上的雷达和倒车"雷达"是一回事吗？；卫星怎么用雷达看出地面动了几厘米？；雷达是谁发明的？；雷达的辐射对人有害吗？；雷达接下来往哪里走？怎么看懂一张雷达图？。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: How does radar work?; Why does twice the distance leave only a sixteenth of the echo?; How can radar hear an echo weaker than the noise?; How does radar separate two targets that are close together?; How does radar measure speed, and why can't it see far and fast at once?; How does weather radar measure rain, and why is it often wrong?; How does radar work in cars, and are parking sensors radar?; How can a satellite see the ground move by centimetres?; Who invented radar?; Is radar radiation dangerous?; What is next for radar, and how do you read a radar map?.</span></p><p>claude-code-how-radar-works-20261224 · <a href="https://github.com/flyfy1/knowledge-vis/commit/574926845e0f9a041c29b8b4b76414ee14707e6d"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 57492684</a></p></details>
   </div>
 </header>
 
@@ -485,21 +486,25 @@ label.pick select { flex:1 1 0; width:0; min-width:0; min-height:48px; padding:0
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../../earth/climate/how-weather-is-forecast/">天气预报是怎么算出来的</a>：<a href="../../../earth/climate/how-weather-is-forecast/#ch4">该文第 4 章</a> → <a href="#ch6">本页第 6 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../../earth/geo/plate-tectonics/">板块构造 · 三种边界与证据</a>：<a href="../../../earth/geo/plate-tectonics/#step3">该课第 3 步</a> → <a href="#ch8">本页第 8 章</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../../physics/electromagnetism/what-travels-through-empty-space/">信号穿过真空的时候，到底是什么在传</a>：<a href="../../../physics/electromagnetism/what-travels-through-empty-space/#ch9">该文第 9 章</a> → <a href="#ch2">本页第 2 章</a>；<a href="../../../physics/electromagnetism/what-travels-through-empty-space/#ch11">该文第 11 章</a> → <a href="#ch11">本页第 11 章</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../../physics/waves/doppler-effect/">多普勒效应：公式、原理、例题与救护车警笛</a>：<a href="../../../physics/waves/doppler-effect/#step7">该课第 7 步</a> → <a href="#ch5">本页第 5 章</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../../tech/medical/how-we-see-inside-the-body/">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href="../../../tech/medical/how-we-see-inside-the-body/#ch3">该文第 3 章</a> → <a href="#ch1">本页第 1 章</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../../../tech/networks/how-gps-finds-you/">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href="../../../tech/networks/how-gps-finds-you/#ch3">该文第 3 章</a> → <a href="#ch3">本页第 3 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../../physics/waves/sound-waves/">声波是什么？声音的频率、波长、声速、响度和音色</a></li>
-      <li data-i18n-html="site.rel.2"><a href="../../../physics/electromagnetism/what-travels-through-empty-space/">信号穿过真空的时候，到底是什么在传</a></li>
-      <li data-i18n-html="site.rel.3"><a href="../../../tech/networks/how-gps-finds-you/">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a></li>
-      <li data-i18n-html="site.rel.4"><a href="../../../psychology/cognition/signal-detection/">信号检测论 · 分得清，和愿意说“有”，是两回事</a></li>
-      <li data-i18n-html="site.rel.5"><a href="../../../variants/claude-code/convolution/">卷积 · 一步一交互</a></li>
-      <li data-i18n-html="site.rel.6"><a href="../../../variants/claude-code/fourier/">傅里叶变换 · 一步一交互</a></li>
-      <li data-i18n-html="site.rel.7"><a href="../../../physics/waves/doppler-effect/">多普勒效应：公式、原理、例题与救护车警笛</a></li>
-      <li data-i18n-html="site.rel.8"><a href="../../sampling/sampling/">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a></li>
-      <li data-i18n-html="site.rel.9"><a href="../../../earth/climate/how-weather-is-forecast/">天气预报是怎么算出来的</a></li>
-      <li data-i18n-html="site.rel.10"><a href="../../../earth/climate/water-cycle/">水循环：蒸发、凝结、降水、径流的过程和顺序</a></li>
-      <li data-i18n-html="site.rel.11"><a href="../../../earth/geo/plate-tectonics/">板块构造 · 三种边界与证据</a></li>
-      <li data-i18n-html="site.rel.12"><a href="../../../earth/geo/seismic-waves/">地震波：P 波、S 波、面波（L 波）和地核影区</a></li>
-      <li data-i18n-html="site.rel.13"><a href="../../../physics/waves/interference/">波的干涉：加强与抵消的条件、公式和算例</a></li>
+      <li data-i18n-html="site.rel.2"><a href="../../../psychology/cognition/signal-detection/">信号检测论 · 分得清，和愿意说“有”，是两回事</a></li>
+      <li data-i18n-html="site.rel.3"><a href="../../../variants/claude-code/convolution/">卷积 · 一步一交互</a></li>
+      <li data-i18n-html="site.rel.4"><a href="../../../variants/claude-code/fourier/">傅里叶变换 · 一步一交互</a></li>
+      <li data-i18n-html="site.rel.5"><a href="../../sampling/sampling/">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a></li>
+      <li data-i18n-html="site.rel.6"><a href="../../../earth/climate/water-cycle/">水循环：蒸发、凝结、降水、径流的过程和顺序</a></li>
+      <li data-i18n-html="site.rel.7"><a href="../../../earth/geo/seismic-waves/">地震波：P 波、S 波、面波（L 波）和地核影区</a></li>
+      <li data-i18n-html="site.rel.8"><a href="../../../physics/waves/interference/">波的干涉：加强与抵消的条件、公式和算例</a></li>
     </ul>
   </div>
 </section>
@@ -507,11 +512,11 @@ label.pick select { flex:1 1 0; width:0; min-width:0; min-height:48px; padding:0
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong> 工作方式、脉冲、反射率对照表、多普勒两难、美国国家气象局 JetStream 各页；波束高度：该局雷达中心的 WSR-88D 高度表。机场雷达：美国联邦航空局 ASR-11 页（2025 年更新）；例题见麻省理工学院林肯实验室《雷达系统导论》第 2 讲（存档）。雨量：J. S. Marshall 与 W. McK. Palmer（1948，仅题录）；美国国家气象局塔拉哈西办公室的 Z–R 页；S. Hunter 的雷达雨量误差综述（美国国家气象局莫里斯敦办公室）。汽车：德州仪器《毫米波雷达传感器基础》（SPYY005A，2020）；博世雷达和超声波传感器页；S. Yao 等《雷达与摄像头融合综述》（2023，arXiv 2304.10410）。卫星：欧洲空间局 SentiWiki 哨兵 1 号页；LiCSAR 数据（CEDA）；加州大学圣迭戈分校 X. Xu、D. Sandwell 等的里奇克莱斯特页；阿拉斯加卫星设施（ASF）的 NISAR 公告（2026 年 7 月）。历史：IEEE Spectrum（许尔斯迈尔）；美国海军研究实验室《雷达史》（存档，1922 年一条）；爱国者角海军博物馆（1930、1934 年）；IEEE Spectrum（磁控管）；英国太阳系数据中心和伯恩茅斯大学口述史（达文特里）；布赖顿博物馆（赫恩）；澳大利亚 CSIRO（佩恩-斯科特、亚历山大）。健康：WHO 第 226 号实况报道（1999，存档）和电磁场问答（2016）；IARC 第 208 号新闻稿（2011）；ICNIRP 2020 年导则和射频网页。前沿：美国国家强风暴实验室；NOAA《天气雷达后续计划》，提交国会的报告（2020 年 6 月）；国际电信联盟 IMT-2030 页；哥白尼数据空间公告（2026 年 4 月）。</p><p><strong>模型。</strong> 六个模型都是简化的，设定和局限写在各自旁边，代码就在页面里，数字有测试核对。</p><p><strong>作者。</strong> 由 Claude Code（claude-opus-5-6）写成，没有雷达工程师、气象学家或医生审过。</p></div></footer>
 
-<script src="models.js?v=20261224a"></script>
-<script src="data.js?v=20261224a"></script>
-<script src="copy.zh.js?v=20261224a"></script>
-<script src="copy.en.js?v=20261224a" onerror="void 0"></script>
-<script src="app.js?v=20261224a"></script>
-<script defer src="../../../site-nav.js?v=sn-20261224a"></script>
+<script src="models.js?v=6238cd99"></script>
+<script src="data.js?v=5bd2575f"></script>
+<script src="copy.zh.js?v=852b9fb0"></script>
+<script src="copy.en.js?v=60f5488a" onerror="void 0"></script>
+<script src="app.js?v=141c85a6"></script>
+<script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>
 </html>

@@ -28,6 +28,11 @@
    "anchor": "ch4"
   },
   {
+   "from": "x2p3",
+   "to": "how-radar-works",
+   "anchor": "ch5"
+  },
+  {
    "from": "x9p6",
    "to": "relativity",
    "anchor": null
@@ -84,6 +89,15 @@
     {
      "from": "step6",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-radar-works",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step7"
     }
    ]
   },

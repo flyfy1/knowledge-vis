@@ -226,6 +226,15 @@
    ]
   },
   {
+   "from": "how-radar-works",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step5"
+    }
+   ]
+  },
+  {
    "from": "laplace",
    "links": [
     {

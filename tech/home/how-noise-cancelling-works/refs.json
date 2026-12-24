@@ -143,6 +143,15 @@
    ]
   },
   {
+   "from": "how-radar-works",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "lti-systems",
    "links": [
     {

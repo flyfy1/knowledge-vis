@@ -136,7 +136,7 @@ const STR = {
     s4hint: "观察顺序：先把 u 拖到 0，发出和收到的两排刻度一样密，Δf = 0；再加大 u，看回声波峰（橙色）比发出的波峰（青色）挤得更紧，回声那排刻度更密：同样的时间里收回的波峰比发出的多，多出的个数每秒就是 Δf。「拍频 Δf 随车速 u」图里虚线（近似）和实线（精确）在 u 小时重合，u 越大差得越多。条带里波峰位置是按真实速度比画的（u/c 最大约 0.12），只是时间慢放。",
     s4still: "小车不动：回声和发出的一样，都是 {fe} Hz。",
     s4readout: "回声 {fe} Hz，比发出的高 Δf = {beat} Hz；近似 2uf/c = {ap} Hz，偏小 {err}%。由 Δf 反推车速 u = c·Δf/(2f + Δf) = {uback} m/s。同样车速换成交通测速雷达（24.15 GHz 微波，波速换成光速 3×10⁸ m/s）：Δf = {rb} Hz，近似的相对误差只有 {rerr}。",
-    x2p3: "<strong>医生量血流也用它。</strong>探头发出 5 MHz 超声，血液以 0.5 m/s 流动，与声束成 60°，人体组织中声速约 1540 m/s。回波走一来一回，频移加倍：2 × 5 000 000 × 0.5 × cos 60° ÷ 1540 ≈ <strong>1620 Hz</strong>，正好是耳朵听得见的声音。声束与血流垂直时，cos 90° = 0，什么也测不到。详见<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch4\">怎样看见身体内部</a>；天气雷达用同样的办法<a href=\"../../../earth/climate/how-weather-is-forecast/#ch4\">测雨滴的速度</a>。",
+    x2p3: "<strong>医生量血流也用它。</strong>探头发出 5 MHz 超声，血液以 0.5 m/s 流动，与声束成 60°，人体组织中声速约 1540 m/s。回波走一来一回，频移加倍：2 × 5 000 000 × 0.5 × cos 60° ÷ 1540 ≈ <strong>1620 Hz</strong>，正好是耳朵听得见的声音。声束与血流垂直时，cos 90° = 0，什么也测不到。详见<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch4\">怎样看见身体内部</a>；天气雷达用同样的办法<a href=\"../../../earth/climate/how-weather-is-forecast/#ch4\">测雨滴的速度</a>。雷达为什么很难同时看得远又测得快，见<a href=\"../../../signal/systems/how-radar-works/#ch5\">《雷达原理》第 5 章</a>。",
     h4t: "声源快过声音会怎样？马赫锥与音爆",
     nav4: "超过声速",
     k4: "超过声速",
@@ -196,8 +196,9 @@ const STR = {
     "site.bl.3": "<a href=\"../../modern/how-gravity-bends-time/\">广义相对论：质量怎么让时间变慢、让空间弯曲</a>：<a href=\"../../modern/how-gravity-bends-time/#ch3\">该文第 3 章</a>",
     "site.bl.4": "<a href=\"../../modern/relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../../modern/relativity/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../modern/relativity/#step7\">该课第 7 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.5": "<a href=\"../sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../sound-waves/#step1\">该课第 1 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../sound-waves/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.6": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.7": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch3\">该文第 3 章</a>"
+    "site.bl.6": "<a href=\"../../../signal/systems/how-radar-works/\">雷达原理：一声回波怎么说出距离、速度和雨量</a>：<a href=\"../../../signal/systems/how-radar-works/#ch5\">该文第 5 章</a> → <a href=\"#step7\">本页第 7 步</a>",
+    "site.bl.7": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.8": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch3\">该文第 3 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -334,7 +335,7 @@ const STR = {
     s4hint: "What to try: start with u at 0, where the two tick rows match and Δf = 0. Raise u: the echo crests (orange) sit closer together than the outgoing ones (cyan), and the echo’s row of ticks gets denser. In the same time more crests come back than went out; the surplus per second is Δf. In the “Beat Δf vs cart speed u” chart, the dashed approximation hugs the solid exact curve at small u and falls behind as u grows. The strip uses the true speed ratio (u/c up to about 0.12); only time is slowed.",
     s4still: "The cart is standing still: the echo has the same frequency, {fe} Hz.",
     s4readout: "Echo {fe} Hz, Δf = {beat} Hz above what was sent; the approximation 2uf/c = {ap} Hz is {err}% low. Back from Δf: u = c·Δf/(2f + Δf) = {uback} m/s. At the same speed a traffic radar (24.15 GHz microwaves, wave speed now the speed of light, 3×10⁸ m/s) sees Δf = {rb} Hz, and the approximation is off by only {rerr}.",
-    x2p3: "<strong>Doctors measure blood flow this way.</strong> A probe sends 5 MHz ultrasound, blood flows at 0.5 m/s at 60° to the beam, and sound travels at about 1540 m/s in tissue. The echo makes a round trip, so the shift doubles: 2 × 5,000,000 × 0.5 × cos 60° ÷ 1540 ≈ <strong>1620 Hz</strong>, a sound you can hear. At right angles to the flow, cos 90° = 0 and nothing is measured. See <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch4\">how we see inside the body</a>; weather radar finds <a href=\"../../../earth/climate/how-weather-is-forecast/#ch4\">the speed of raindrops</a> the same way.",
+    x2p3: "<strong>Doctors measure blood flow this way.</strong> A probe sends 5 MHz ultrasound, blood flows at 0.5 m/s at 60° to the beam, and sound travels at about 1540 m/s in tissue. The echo makes a round trip, so the shift doubles: 2 × 5,000,000 × 0.5 × cos 60° ÷ 1540 ≈ <strong>1620 Hz</strong>, a sound you can hear. At right angles to the flow, cos 90° = 0 and nothing is measured. See <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch4\">how we see inside the body</a>; weather radar finds <a href=\"../../../earth/climate/how-weather-is-forecast/#ch4\">the speed of raindrops</a> the same way. For why radar struggles to see far and measure high speeds at once, see <a href=\"../../../signal/systems/how-radar-works/#ch5\">How Does Radar Work?, chapter 5</a>.",
     h4t: "What if the source is faster than sound? Mach cones and sonic booms",
     nav4: "Faster than sound",
     k4: "Faster than sound",
@@ -394,8 +395,9 @@ const STR = {
     "site.bl.3": "<a href=\"../../modern/how-gravity-bends-time/\">General Relativity Explained: How Mass Bends Space and Time</a>: <a href=\"../../modern/how-gravity-bends-time/#ch3\">its chapter 3</a>",
     "site.bl.4": "<a href=\"../../modern/relativity/\">Special Relativity and Time Dilation, Explained Visually</a>: <a href=\"../../modern/relativity/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../modern/relativity/#step7\">its step 7</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.5": "<a href=\"../sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../sound-waves/#step1\">its step 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../sound-waves/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.6": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.7": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch3\">its chapter 3</a>"
+    "site.bl.6": "<a href=\"../../../signal/systems/how-radar-works/\">How Does Radar Work? Echoes, Range, Speed and Rain</a>: <a href=\"../../../signal/systems/how-radar-works/#ch5\">its chapter 5</a> → <a href=\"#step7\">this page step 7</a>",
+    "site.bl.7": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.8": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch3\">its chapter 3</a>"
   }
 };
 let currentLang = 'en';

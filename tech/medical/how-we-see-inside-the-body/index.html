@@ -300,7 +300,7 @@
     <p data-i18n-html="ch3.p7">频率决定清晰度和深度的取舍。声波的波长是声速除以频率：3.5 MHz 时 0.44 毫米，10 MHz 时 0.15 毫米，波长越短，分得越细。可是软组织的吸收大约是每厘米每兆赫 0.5 dB：看 10 厘米深的东西，3 MHz 一来一回衰减 30 dB，5 MHz 就是 50 dB。所以看肝、看胎儿用 2 到 5 MHz 的凸阵探头，看甲状腺、乳腺、肌腱用 7 到 15 MHz 的线阵探头。</p>
     <p data-i18n-html="ch3.p8">把探头做成一排几十到上百个小晶体，就能控制声束：让两边的晶体比中间的稍晚发声，各自发出的波在某个深度同时到达、互相加强，声束就在那里聚焦；让一边比另一边依次晚一点，声束就斜着射出去。收回声时也一样，把各晶体收到的信号按距离错开一点再相加。这叫电子聚焦和波束合成，和第 4 章多普勒的“斜着打”、三维超声都靠它。</p>
     <p data-i18n-html="ch3.p9">B 超能“实时”看，也是回声时间决定的。10 厘米深的回声 130 微秒才回来，下一个脉冲要等它回来再发，看 15 厘米深时每秒最多发 5,133 次；一幅图用 128 条扫描线，就是每秒 40 幅。这正好够看清心脏的瓣膜一开一合。</p>
-    <p class="take" data-i18n-html="ch3.limit">这个模型里的界面都是平的、和声束垂直；真实组织的界面有角度，斜着的界面把回声反射到别处，粗糙的界面向四面散射。图上那些细细的颗粒叫“斑点”，是组织里无数个小散射体的回声互相干涉的结果（干涉见<a href="../../../physics/waves/interference/#step0">《波的干涉》第 0 步</a>），不是真实的结构。各组织的密度、声速和吸收系数是教科书里的典型值，凭记忆写入。</p>
+    <p class="take" data-i18n-html="ch3.limit">这个模型里的界面都是平的、和声束垂直；真实组织的界面有角度，斜着的界面把回声反射到别处，粗糙的界面向四面散射。图上那些细细的颗粒叫“斑点”，是组织里无数个小散射体的回声互相干涉的结果（干涉见<a href="../../../physics/waves/interference/#step0">《波的干涉》第 0 步</a>），不是真实的结构。各组织的密度、声速和吸收系数是教科书里的典型值，凭记忆写入。雷达用的是同一个办法，只是把声音换成电波，见<a href="../../../signal/systems/how-radar-works/#ch1">《雷达原理》第 1 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch4">
@@ -563,6 +563,7 @@
       <li data-i18n-html="site.bl.3"><a href="../../../physics/waves/doppler-effect/">多普勒效应：公式、原理、例题与救护车警笛</a>：<a href="../../../physics/waves/doppler-effect/#step7">该课第 7 步</a> → <a href="#ch4">本页第 4 章</a></li>
       <li data-i18n-html="site.bl.4"><a href="../../../physics/waves/sound-waves/">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href="../../../physics/waves/sound-waves/#step1">该课第 1 步</a></li>
       <li data-i18n-html="site.bl.5"><a href="../../../psychology/cognition/how-the-brain-divides-its-work/">大脑是怎么分工的</a>：<a href="../../../psychology/cognition/how-the-brain-divides-its-work/#ch8">该文第 8 章</a> → <a href="#ch5">本页第 5 章</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../../../signal/systems/how-radar-works/">雷达原理：一声回波怎么说出距离、速度和雨量</a>：<a href="../../../signal/systems/how-radar-works/#ch7">该文第 7 章</a> → <a href="#ch3">本页第 3 章</a></li>
     </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
@@ -585,8 +586,8 @@
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源（凭记忆列出，按“先出稿”的要求未逐条重新查证）。</strong>J. T. Bushberg、J. A. Seibert、E. M. Leidholdt、J. M. Boone，The Essential Physics of Medical Imaging（第 3 版，2012）：X 光衰减、CT、超声、核磁、PET 和剂量的总论。A. C. Kak、M. Slaney，Principles of Computerized Tomographic Imaging（IEEE Press，1988）：拉东变换、滤波反投影和斜坡滤波核。L. A. Shepp、B. F. Logan，The Fourier reconstruction of a head section（IEEE Trans. Nucl. Sci.，1974）：假头模型。NIST X-Ray Mass Attenuation Coefficients（J. H. Hubbell、S. M. Seltzer）：质量衰减系数。R. W. Brown 等，Magnetic Resonance Imaging: Physical Principles and Sequence Design（第 2 版，2014）：拉莫尔频率、弛豫、k 空间。ICRP 第 103 号出版物（2007）：有效剂量与名义风险系数；ICRP 第 128 号出版物：放射性药物的剂量系数。UNSCEAR 2008 年报告：天然本底。<strong>剂量的来源（2026 年 12 月 24 日打开核对）</strong>：英国卫生安全局《病人剂量信息》和《电离辐射剂量比较》（gov.uk，均为 2026 年 9 月 28 日更新）；RadiologyInfo《X 光、介入和核医学检查的辐射剂量》（2025 年 4 月 15 日）；美国疾控中心关于乘飞机的说明（2026 年 7 月 15 日）；加拿大核安全委员会《天然本底辐射》（2020 年，引用联合国科学委员会 2008 年报告）；EJNMMI Physics 2023 年关于 FDG 剂量系数的论文（PMC9908780）。每希沃特约 5% 这个系数的原文没有打开。历史部分：伦琴（1895）、拉东（1917）、科马克（1963–64）、豪斯菲尔德（1971–73）、唐纳德等（《柳叶刀》，1958）、布洛赫和珀塞尔（1946）、达马迪安（《科学》，1971）、劳特伯（《自然》，1973）。前沿各条的出处是相应的 FDA 公告、厂商和研究机构的新闻稿。逐条的说明和不确定的地方见本页目录里的 BRIEF.md。</p><p><strong>模型。</strong>第 1 章：单一能量的 X 光穿过几层均匀材料，I = I₀e^(−Σμd)，质量衰减系数在 20–150 keV 之间取八个点做对数插值，软组织密度 1.05、骨 1.92、肺 0.26 g/cm³。第 2 章：改进的 Shepp–Logan 假头，投影是椭圆的精确线积分，平行射线，96×96 像素，Ram–Lak 斜坡核在空间域卷积，线性插值反投影；直接反投影的误差先按最小二乘缩放再算。第 3 章：平面界面、垂直入射，反射率 ((Z₂−Z₁)/(Z₂+Z₁))²，吸收按 dB/(cm·MHz) 线性随频率增加，机器按 1540 m/s 换算深度。第 4 章：Δf = 2f₀v cosθ/c，脉冲重复频率由最深的回声时间决定。第 5 章：自旋回波信号 PD(1−e^(−TR/T1))e^(−TE/T2)，1.5 特斯拉下的典型 T1、T2。第 6 章：128 点的一维物体，离散傅里叶变换和它的逆。第 7 章：扫描时间 = TR × 行数 ÷ 回波链长。第 8 章：指数衰减，氟-18 半衰期 109.8 分钟，飞行时间 Δx = cΔt/2。第 9 章：剂量相加、本底和飞行按剂量率乘时间。所有参数都是为模型挑的典型值。这篇文章由 Claude（Anthropic 的 AI）写成。</p></div></footer>
 
 <script src="models.js?v=e9bbca2f"></script>
-<script src="copy.zh.js?v=b877771d"></script>
-<script src="copy.en.js?v=add8a8e0" onerror="void 0"></script>
+<script src="copy.zh.js?v=34419e0b"></script>
+<script src="copy.en.js?v=3c90a036" onerror="void 0"></script>
 <script src="app.js?v=41af4322"></script>
 <script defer src="../../../urgent-clear.js?v=11da7038"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>

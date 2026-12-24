@@ -97,6 +97,15 @@
      "to": "ch10"
     }
    ]
+  },
+  {
+   "from": "how-radar-works",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch9"
+    }
+   ]
   }
  ],
  "related": [

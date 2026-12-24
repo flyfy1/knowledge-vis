@@ -18,6 +18,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "s3f",
+   "to": "how-radar-works",
+   "anchor": "ch8"
+  },
+  {
    "from": "a1",
    "to": "how-science-decides",
    "anchor": "ch9"
@@ -107,6 +112,15 @@
     {
      "from": "ch9",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-radar-works",
+   "links": [
+    {
+     "from": "ch8",
+     "to": null
     }
    ]
   }

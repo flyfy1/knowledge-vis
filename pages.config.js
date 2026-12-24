@@ -453,6 +453,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-entanglement-is",
   "how-the-pyramids-were-built",
   "what-the-columbian-exchange-changed",
+  "how-radar-works",
   "scarcity-moves"
 ];
 
@@ -3558,6 +3559,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "阿希的线段实验里，三分之一的回答跟了明显错的多数。这篇分清从众的两种理由——别人的选择里有信息，和不想显得不合群——用五个可以动手的模型看群体规模、旁观的人数和多数无知，再看米尔格拉姆实验的重读、斯坦福监狱实验为什么不算证据，以及坚定的少数怎样翻转多数。", en: "A third of the answers in Asch's line experiment followed an obviously wrong majority. This essay separates the two reasons people conform — information in other people's choices, and not wanting to stand out — with five hands-on models of group size, bystanders and pluralistic ignorance; then it rereads Milgram, explains why the Stanford Prison Experiment is not evidence, and shows how a committed minority flips a majority." },
     tags: [{ zh: "社会心理学", en: "Social Psychology" }, { zh: "从众与服从", en: "Conformity and Obedience" }, { zh: "重复危机", en: "Replication Crisis" }, { zh: "长文", en: "Long-form Essay" }],
     category: "psychology", subtopic: "social", stage: "senior", status: "live", path: "psychology/social/why-we-go-along/", created: "2026-12-10"
+  },
+  {
+    slug: "how-radar-works",
+    title: { zh: "雷达原理：一声回波怎么说出距离、速度和雨量", en: "How Does Radar Work? Echoes, Range, Speed and Rain" },
+    desc: { zh: "雷达发出一小段无线电波，再听回波：回来得多晚说明多远，音调变了多少说明多快。从雨量雷达、汽车跟车到卫星测地面，六个能动手的模型讲清雷达工作原理和它会错在哪里。", en: "Radar sends a short burst of radio waves and listens. The delay gives distance, the change in pitch gives speed. Weather, car and satellite radar, with 6 labs." },
+    tags: [{ zh: "雷达", en: "Radar" }, { zh: "信号处理", en: "Signal Processing" }, { zh: "天气", en: "Weather" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "signal", subtopic: "systems", stage: "senior", status: "live", path: "signal/systems/how-radar-works/", created: "2026-12-24"
   },
   {
     slug: "why-cities-grow",

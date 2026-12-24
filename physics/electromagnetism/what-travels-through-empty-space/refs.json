@@ -153,6 +153,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch9.limit",
+   "to": "how-radar-works",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch10.p2",
    "to": "reflection-refraction",
    "anchor": null
@@ -186,6 +191,11 @@
    "from": "ch11.p5",
    "to": "why-chips-are-hard",
    "anchor": "ch6"
+  },
+  {
+   "from": "ch11.limit",
+   "to": "how-radar-works",
+   "anchor": "ch11"
   },
   {
    "from": "ch12.d8",
@@ -334,6 +344,27 @@
     {
      "from": "ch3",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-radar-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch11"
+    },
+    {
+     "from": "ch2",
+     "to": "ch9"
+    },
+    {
+     "from": "ch10",
+     "to": "ch7"
+    },
+    {
+     "from": "ch11",
+     "to": "ch11"
     }
    ]
   },
